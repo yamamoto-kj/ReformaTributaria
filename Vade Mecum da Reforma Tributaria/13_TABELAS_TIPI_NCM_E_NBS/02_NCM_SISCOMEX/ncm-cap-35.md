@@ -1,0 +1,94 @@
+---
+titulo: "NCM, Capítulo 35: Matérias albuminoides; produtos à base de amidos ou de féculas modificados; colas; enzimas"
+norma: "Nomenclatura Comum do Mercosul; ato de início indicado por código"
+area: "Classificação fiscal: TIPI, NCM e NBS"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+orgao: "Portal Único Siscomex"
+tabela: "NCM"
+capitulo: "35"
+norma_origem: "Nomenclatura Comum do Mercosul; ato de início indicado por código"
+atualizado_ate: "Vigente em 01/12/2026"
+baixado_em: "2026-12-01"
+fonte: "https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json"
+versao_texto: "nomenclatura vigente do Portal Único Siscomex"
+palavras_chave:
+  - ncm
+  - nomenclatura comum do mercosul
+  - classificacao fiscal de mercadorias
+  - vigencia do codigo ncm
+  - siscomex
+  - capitulo 35
+---
+
+# NCM, Capítulo 35: Matérias albuminoides; produtos à base de amidos ou de féculas modificados; colas; enzimas
+
+Nomenclatura Comum do Mercosul conforme o Portal Único Siscomex, "Vigente em 01/12/2026", último ato: Resolução Gecex nº 926/2026. Código do capítulo 35: início 01/04/2022, fim 31/12/9999, ato de início Res Gecex 272/2021.
+
+Alíquota do IPI e Ex da TIPI: reguladores/rfb/tabelas/tipi/tipi-cap-35.md. Posições em negrito.
+
+| Código | Descrição | Início | Fim | Ato de início |
+|---|---|---|---|---|
+| **35.01** | **Caseínas, caseinatos e outros derivados das caseínas; colas de caseína.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3501.10.00 | - Caseínas | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3501.90 | - Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3501.90.1 | Caseinatos e outros derivados das caseínas | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3501.90.11 | Caseinato de sódio | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3501.90.19 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3501.90.20 | Colas de caseína | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **35.02** | **Albuminas (incluindo os concentrados de várias proteínas de soro de leite, que contenham, em peso, calculado sobre a matéria seca, mais de 80 % de proteínas de soro de leite), albuminatos e outros derivados das albuminas.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3502.1 | - Ovalbumina: | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3502.11.00 | -- Seca | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3502.19.00 | -- Outra | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3502.20.00 | - Lactalbumina, incluindo os concentrados de duas ou mais proteínas de soro de leite | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3502.90 | - Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3502.90.10 | Soroalbumina | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3502.90.90 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3503.00 | Gelatinas (incluindo as apresentadas em folhas de forma quadrada ou retangular, mesmo trabalhadas na superfície ou coradas) e seus derivados; ictiocola; outras colas de origem animal, exceto colas de caseína da posição 35.01. | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3503.00.1 | Gelatinas e seus derivados | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3503.00.11 | De osseína, com grau de pureza igual ou superior a 99,98 %, em peso | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3503.00.12 | De osseína, com grau de pureza inferior a 99,98 %, em peso | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3503.00.19 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3503.00.90 | Outras | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3504.00 | Peptonas e seus derivados; outras matérias proteicas e seus derivados, não especificados nem compreendidos noutras posições; pó de peles, tratado ou não pelo cromo. | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3504.00.1 | Peptonas e seus derivados | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3504.00.11 | Peptonas e peptonatos | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3504.00.19 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3504.00.20 | Proteínas de soja em pó, com um teor de proteínas igual ou superior a 90 %, em peso, em base seca | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3504.00.30 | Proteínas de batata em pó, com um teor de proteínas igual ou superior a 80 %, em peso, em base seca | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3504.00.90 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **35.05** | **Dextrina e outros amidos e féculas modificados (por exemplo, amidos e féculas pré-gelatinizados ou esterificados); colas à base de amidos ou de féculas, de dextrina ou de outros amidos ou féculas modificados.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3505.10.00 | - Dextrina e outros amidos e féculas modificados | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3505.20.00 | - Colas | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **35.06** | **Colas e outros adesivos preparados, não especificados nem compreendidos noutras posições; produtos de qualquer espécie utilizados como colas ou adesivos, acondicionados para venda a retalho como colas ou adesivos, de peso líquido não superior a 1 kg.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3506.10 | - Produtos de qualquer espécie utilizados como colas ou adesivos, acondicionados para venda a retalho como colas ou adesivos, de peso líquido não superior a 1 kg | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3506.10.10 | À base de cianoacrilatos | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3506.10.90 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3506.9 | - Outros: | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3506.91 | -- Adesivos à base de polímeros das posições 39.01 a 39.13 ou de borracha | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3506.91.10 | À base de borracha | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3506.91.20 | À base de polímeros das posições 39.01 a 39.13, dispersos ou para dispersar em meio aquoso | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3506.91.90 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3506.99.00 | -- Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **35.07** | **Enzimas; enzimas preparadas não especificadas nem compreendidas noutras posições.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.10.00 | - Coalho e seus concentrados | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90 | - Outras | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.1 | Amilases e seus concentrados | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.11 | Alfa-amilase (<i>Aspergillus oryzae</i>) | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.19 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.2 | Proteases e seus concentrados | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.21 | Fibrinucleases | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.22 | Bromelina | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.23 | Estreptoquinase | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.24 | Estreptodornase | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.25 | Mistura de estreptoquinase e estreptodornase | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.26 | Papaína | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.29 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.3 | Outras enzimas e seus concentrados | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.31 | Lisozima e seu cloridrato | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.32 | L-Asparaginase | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.39 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.4 | Enzimas preparadas | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.41 | À base de celulases | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.42 | À base de transglutaminase | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 3507.90.49 | Outras | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |

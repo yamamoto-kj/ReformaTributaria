@@ -1,0 +1,33 @@
+---
+titulo: "Decreto (Regulamento) nº 1.090-R, de 2002-10-25 (ES), parte 95: 08 - Anexos__25 - ANEXO XXV"
+norma: "Decreto (Regulamento) nº 1.090-R, de 2002-10-25 (ES), parte 95: 08 - Anexos__25 - ANEXO XXV"
+area: "Legislação tributária estadual: Estado ES"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+ementa: "Regulamento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - RICMS/ES"
+orgao: "SEFAZ-ES"
+ente: "Estado ES"
+regulamento: "Decreto (Regulamento) nº 1.090-R, de 2002-10-25"
+ordem_no_regulamento: "95"
+indice_do_regulamento: "11_ESTADOS_E_MUNICIPIOS/ES/ricms-decreto-1-090-r-2002/00_INDICE.md"
+fonte: "https://www3.sefaz.es.gov.br/legislacao/doc/RICMS%20%20%20DEC%201090%20R/08%20-%20Anexos/25%20-%20ANEXO%20XXV.htm"
+versao_texto: "texto consolidado da fonte oficial até fonte nao informa"
+situacao: "vigente"
+palavras_chave:
+  - legislacao tributaria estadual
+  - estado es
+  - es
+  - regulamento em partes
+  - icms
+  - decreto regulamento 1 090 r p095 2002
+---
+
+# Decreto (Regulamento) nº 1.090-R, de 2002-10-25 (ES), parte 95: 08 - Anexos__25 - ANEXO XXV
+
+ANEXO XXV
+
+(a que se refere o art. 647, § 2.º do RICMS/ES)
+
+SOLICITAÇÃO PARA IMPRESSÃO DE DOCUMENTOS FISCAIS
+
+Nova redação dada ao Anexo XXVI pelo Dec. n.º 1.182-R, de 04.07.03, efeitos a partir de 07.07.03:

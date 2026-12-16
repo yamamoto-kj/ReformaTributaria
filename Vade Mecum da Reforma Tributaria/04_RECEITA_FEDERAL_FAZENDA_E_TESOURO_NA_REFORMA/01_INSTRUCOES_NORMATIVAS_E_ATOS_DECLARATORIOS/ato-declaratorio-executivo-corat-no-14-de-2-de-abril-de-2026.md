@@ -1,0 +1,33 @@
+---
+titulo: "Ato Declaratório Executivo Corat nº 14, de 2 de abril de 2026"
+norma: "Ato Declaratório Executivo Corat nº 14, de 2 de abril de 2026"
+area: "Reforma Tributária do Consumo (IBS, CBS e IS)"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+orgao: "Coordenação-Geral de Administração do Crédito Tributário"
+fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150347/visao/original"
+conferido_url: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150347/visao/original"
+conferido_fonte: "2026-11-02"
+versao_texto: "publicação original — visão original da fonte"
+publicacao: "Publicado(a) no DOU de 06/04/2026, seção 1, página 56"
+palavras_chave:
+  - reforma tributaria
+  - receita federal
+  - cbs
+  - ibs
+  - ato declaratorio executivo 14 2026
+---
+
+# Ato Declaratório Executivo Corat nº 14, de 2 de abril de 2026
+
+Aprova a versão 3.9 do Programa Gerador da Declaração de Débitos e Créditos Tributários Federais - PGD DCTF.
+
+O COORDENADOR-GERAL DE ADMINISTRAÇÃO DO CRÉDITO TRIBUTÁRIO, no exercício da atribuição prevista no art. 358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, declara:
+
+**Art. 1º** Fica aprovada a versão 3.9 do Programa Gerador da Declaração de Débitos e Créditos Tributários Federais - PGD DCTF, que deve ser utilizada para o preenchimento mensal da DCTF, original ou retificadora, inclusive da declaração a que estão obrigadas as pessoas jurídicas em situação de extinção, incorporação, fusão e cisão, total ou parcial, relativa a fatos geradores ocorridos no período de 1º de agosto de 2014 a 31 de dezembro de 2024.
+
+**Parágrafo único.** A versão do PGD DCTF aprovada por este Ato Declaratório Executivo tem por finalidade atualizar o teor da Multa por Atraso na Entrega da Declaração - Maed, em conformidade com a Lei Complementar nº 227, de 13 de janeiro de 2026.
+
+**Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
+
+JORDÃO NÓBRIGA DA SILVA JUNIOR

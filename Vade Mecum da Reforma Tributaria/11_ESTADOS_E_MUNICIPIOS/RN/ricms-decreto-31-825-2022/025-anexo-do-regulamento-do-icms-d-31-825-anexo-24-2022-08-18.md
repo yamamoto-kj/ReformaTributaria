@@ -1,0 +1,91 @@
+---
+titulo: "Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 24, de 2022-08-18 (RN)"
+norma: "Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 24, de 2022-08-18 (RN)"
+area: "Legislação tributária estadual: Estado RN"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+ementa: "anexo 24 do Regulamento ICMS RN DOE Nº 15.247, DE 19/08/2022. PEDIDO DE USO, ALTERAÇÃO OU CESSAÇÃO DE USO DE ECF"
+orgao: "SEFAZ-RN"
+ente: "Estado RN"
+regulamento: "Decreto (Regulamento do ICMS) nº 31.825, de 2022-08-18"
+ordem_no_regulamento: "25"
+indice_do_regulamento: "11_ESTADOS_E_MUNICIPIOS/RN/ricms-decreto-31-825-2022/00_INDICE.md"
+fonte: "https://www.sefaz.rn.gov.br/wp-json/nextcloud/v1/download?filePath=SEFAZ-GOVRN%2FImpostos%2FLegisla%C3%A7%C3%A3o%2FICMS%2FRegulamentos%2FAnexos%20do%20RICMS%2FAnexos%20do%20RICMS%20-%20Decreto%2031.825%202022%20%28Vigente%29%2Fanexo%2024%20do%20Regulamento%20ICMS%20RN.doc"
+versao_texto: "texto consolidado da fonte oficial até fonte nao informa (data do arquivo na pasta: 29/10/2024 10h52)"
+situacao: "vigente"
+palavras_chave:
+  - legislacao tributaria estadual
+  - estado rn
+  - rn
+  - regulamento em partes
+  - icms
+  - anexo do regulamento do icms decreto 31 825 2022 31 825 anex
+---
+
+# Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 24, de 2022-08-18 (RN)
+
+INCLUDEPICTURE "http://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220730/780445_arquivos/image001.jpg" \* MERGEFORMATINET
+
+RIO GRANDE DO NORTE
+
+ANEXO 024 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022.
+
+PEDIDO DE USO, ALTERAÇÃO OU CESSAÇÃO DE USO DE ECF
+
+PEDIDO DE USO, ALTERAÇÃO OU DE CESSAÇÃO DE USO DE ECF
+
+Protocolo:
+
+2. IDENTIFICAÇÃO DO REQUERENTE
+
+Razão Social:
+
+Inscrição Estadual:
+
+CGC/MF:
+
+Endereço:
+
+Município:
+
+3. PEDIDO
+
+DE USO
+
+DE ALTERAÇÃO
+
+DE CESSAÇÃO DE USO
+
+4. IDENTIFICAÇÃO DO EQUIPAMENTO
+
+Tipo do equipamento:
+
+ECF-MR
+
+ECF-IF
+
+ECF-PDV
+
+Marca:
+
+Modelo:
+
+Número de Fabricação:
+
+Versão de Software Básico:
+
+Número de Ordem Seqüencial no Estabelecimento:
+
+
+
+5. IDENTIFICAÇÃO DO PROGRAMA APLICATIVO (no caso de ECF-IF ou ECF-PDV)
+
+Razão Social da empresa fornecedora do programa aplicativo:
+
+CNPJ:
+
+CRA:
+
+DOE Nº 15.247
+
+Data: 19/08/2022

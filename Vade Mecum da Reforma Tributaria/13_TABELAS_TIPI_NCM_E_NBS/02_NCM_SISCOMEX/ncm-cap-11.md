@@ -1,0 +1,75 @@
+---
+titulo: "NCM, Capítulo 11: Produtos da indústria de moagem; malte; amidos e féculas; inulina; glúten de trigo"
+norma: "Nomenclatura Comum do Mercosul; ato de início indicado por código"
+area: "Classificação fiscal: TIPI, NCM e NBS"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+orgao: "Portal Único Siscomex"
+tabela: "NCM"
+capitulo: "11"
+norma_origem: "Nomenclatura Comum do Mercosul; ato de início indicado por código"
+atualizado_ate: "Vigente em 01/12/2026"
+baixado_em: "2026-12-01"
+fonte: "https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json"
+versao_texto: "nomenclatura vigente do Portal Único Siscomex"
+palavras_chave:
+  - ncm
+  - nomenclatura comum do mercosul
+  - classificacao fiscal de mercadorias
+  - vigencia do codigo ncm
+  - siscomex
+  - capitulo 11
+---
+
+# NCM, Capítulo 11: Produtos da indústria de moagem; malte; amidos e féculas; inulina; glúten de trigo
+
+Nomenclatura Comum do Mercosul conforme o Portal Único Siscomex, "Vigente em 01/12/2026", último ato: Resolução Gecex nº 926/2026. Código do capítulo 11: início 01/04/2022, fim 31/12/9999, ato de início Res Gecex 272/2021.
+
+Alíquota do IPI e Ex da TIPI: reguladores/rfb/tabelas/tipi/tipi-cap-11.md. Posições em negrito.
+
+| Código | Descrição | Início | Fim | Ato de início |
+|---|---|---|---|---|
+| 1101.00 | Farinhas de trigo ou de mistura de trigo com centeio (<i>méteil</i>). | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1101.00.10 | De trigo | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1101.00.20 | De mistura de trigo com centeio (<i>méteil</i>) | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **11.02** | **Farinhas de cereais, exceto de trigo ou de mistura de trigo com centeio (<i>méteil</i>).** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1102.20.00 | - Farinha de milho | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1102.90.00 | - Outras | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **11.03** | **Grumos, sêmolas e <i>pellets</i>, de cereais.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1103.1 | - Grumos e sêmolas: | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1103.11.00 | -- De trigo | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1103.13.00 | -- De milho | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1103.19.00 | -- De outros cereais | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1103.20.00 | - <i>Pellets</i> | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **11.04** | **Grãos de cereais trabalhados de outro modo (por exemplo, descascados, esmagados, em flocos, em pérolas, cortados ou partidos), com exclusão do arroz da posição 10.06; germes de cereais, inteiros, esmagados, em flocos ou moídos.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1104.1 | - Grãos esmagados ou em flocos: | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1104.12.00 | -- De aveia | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1104.19.00 | -- De outros cereais | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1104.2 | - Outros grãos trabalhados (por exemplo, descascados, em pérolas, cortados ou partidos): | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1104.22.00 | -- De aveia | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1104.23.00 | -- De milho | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1104.29.00 | -- De outros cereais | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1104.30.00 | - Germes de cereais, inteiros, esmagados, em flocos ou moídos | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **11.05** | **Farinha, sêmola, pó, flocos, grânulos e <i>pellets</i>, de batata.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1105.10.00 | - Farinha, sêmola e pó | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1105.20.00 | - Flocos, grânulos e <i>pellets</i> | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **11.06** | **Farinhas, sêmolas e pós, dos legumes de vagem, secos, da posição 07.13, de sagu ou das raízes ou tubérculos da posição 07.14 e dos produtos do Capítulo 8.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1106.10.00 | - Dos legumes de vagem, secos, da posição 07.13 | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1106.20.00 | - De sagu ou das raízes ou tubérculos, da posição 07.14 | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1106.30.00 | - Dos produtos do Capítulo 8 | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **11.07** | **Malte, mesmo torrado.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1107.10 | - Não torrado | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1107.10.10 | Inteiro ou partido | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1107.10.20 | Moído ou em farinha | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1107.20 | - Torrado | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1107.20.10 | Inteiro ou partido | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1107.20.20 | Moído ou em farinha | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **11.08** | **Amidos e féculas; inulina.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1108.1 | - Amidos e féculas: | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1108.11.00 | -- Amido de trigo | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1108.12.00 | -- Amido de milho | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1108.13.00 | -- Fécula de batata | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1108.14.00 | -- Fécula de mandioca | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1108.19.00 | -- Outros amidos e féculas | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1108.20.00 | - Inulina | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 1109.00.00 | Glúten de trigo, mesmo seco. | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |

@@ -1,0 +1,37 @@
+---
+titulo: "Decreto (Regulamento) nº 1.090-R, de 2002-10-25 (ES), parte 85: 08 - Anexos__15 - ANEXO XV"
+norma: "Decreto (Regulamento) nº 1.090-R, de 2002-10-25 (ES), parte 85: 08 - Anexos__15 - ANEXO XV"
+area: "Legislação tributária estadual: Estado ES"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+ementa: "Regulamento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - RICMS/ES"
+orgao: "SEFAZ-ES"
+ente: "Estado ES"
+regulamento: "Decreto (Regulamento) nº 1.090-R, de 2002-10-25"
+ordem_no_regulamento: "85"
+indice_do_regulamento: "11_ESTADOS_E_MUNICIPIOS/ES/ricms-decreto-1-090-r-2002/00_INDICE.md"
+fonte: "https://www3.sefaz.es.gov.br/legislacao/doc/RICMS%20%20%20DEC%201090%20R/08%20-%20Anexos/15%20-%20ANEXO%20XV.htm"
+versao_texto: "texto consolidado da fonte oficial até fonte nao informa"
+situacao: "vigente"
+palavras_chave:
+  - legislacao tributaria estadual
+  - estado es
+  - es
+  - regulamento em partes
+  - icms
+  - decreto regulamento 1 090 r p085 2002
+---
+
+# Decreto (Regulamento) nº 1.090-R, de 2002-10-25 (ES), parte 85: 08 - Anexos__15 - ANEXO XV
+
+Revogado o Anexo XV pelo Decreto n.º 2.419-R, de 10.12.09, efeitos a partir de 01.01.10:
+
+ANEXO XV – Revogado
+
+Redação original, efeitos até 31.12.09
+
+ANEXO XV
+
+(a que se refere o art. 300 do RICMS/ES)
+
+CERTIFICADO DE ORIGEM DO ICMS - CAFÉ CRU

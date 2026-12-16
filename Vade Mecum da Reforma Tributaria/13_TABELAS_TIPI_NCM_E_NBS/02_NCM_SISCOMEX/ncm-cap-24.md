@@ -1,0 +1,67 @@
+---
+titulo: "NCM, Capítulo 24: Tabaco e seus sucedâneos manufaturados; produtos, mesmo com nicotina, destinados à inalação sem combustão; outros produtos que contenham nicotina destinados à absorção da nicotina pelo corpo humano"
+norma: "Nomenclatura Comum do Mercosul; ato de início indicado por código"
+area: "Classificação fiscal: TIPI, NCM e NBS"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+orgao: "Portal Único Siscomex"
+tabela: "NCM"
+capitulo: "24"
+norma_origem: "Nomenclatura Comum do Mercosul; ato de início indicado por código"
+atualizado_ate: "Vigente em 01/12/2026"
+baixado_em: "2026-12-01"
+fonte: "https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json"
+versao_texto: "nomenclatura vigente do Portal Único Siscomex"
+palavras_chave:
+  - ncm
+  - nomenclatura comum do mercosul
+  - classificacao fiscal de mercadorias
+  - vigencia do codigo ncm
+  - siscomex
+  - capitulo 24
+---
+
+# NCM, Capítulo 24: Tabaco e seus sucedâneos manufaturados; produtos, mesmo com nicotina, destinados à inalação sem combustão; outros produtos que contenham nicotina destinados à absorção da nicotina pelo corpo humano
+
+Nomenclatura Comum do Mercosul conforme o Portal Único Siscomex, "Vigente em 01/12/2026", último ato: Resolução Gecex nº 926/2026. Código do capítulo 24: início 01/04/2022, fim 31/12/9999, ato de início Res Gecex 272/2021.
+
+Alíquota do IPI e Ex da TIPI: reguladores/rfb/tabelas/tipi/tipi-cap-24.md. Posições em negrito.
+
+| Código | Descrição | Início | Fim | Ato de início |
+|---|---|---|---|---|
+| **24.01** | **Tabaco não manufaturado; desperdícios de tabaco.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.10 | - Tabaco não destalado | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.10.10 | Em folhas, sem secar nem fermentar | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.10.20 | Em folhas secas ou fermentadas tipo capeiro | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.10.30 | Em folhas secas em secador de ar quente (<i>flue cured</i>), do tipo Virgínia | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.10.40 | Em folhas secas, com um conteúdo de óleos voláteis superior a 0,2 %, em peso, do tipo turco | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.10.90 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.20 | - Tabaco total ou parcialmente destalado | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.20.10 | Em folhas, sem secar nem fermentar | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.20.20 | Em folhas secas ou fermentadas tipo capeiro | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.20.30 | Em folhas secas em secador de ar quente (<i>flue cured</i>), do tipo Virgínia | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.20.40 | Em folhas secas (<i>light air cured</i>), do tipo Burley | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.20.90 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2401.30.00 | - Desperdícios de tabaco | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **24.02** | **Charutos, cigarrilhas e cigarros, de tabaco ou dos seus sucedâneos.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2402.10.00 | - Charutos e cigarrilhas, que contenham tabaco | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2402.20.00 | - Cigarros que contenham tabaco | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2402.90.00 | - Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **24.03** | **Outros produtos de tabaco e seus sucedâneos, manufaturados; tabaco "homogeneizado" ou "reconstituído"; extratos e molhos de tabaco.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2403.1 | - Tabaco para fumar, mesmo que contenha sucedâneos do tabaco em qualquer proporção: | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2403.11.00 | -- Tabaco para narguilé (cachimbo de água) mencionado na Nota de subposição 1 do presente Capítulo | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2403.19.00 | -- Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2403.9 | - Outros: | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2403.91.00 | -- Tabaco "homogeneizado" ou "reconstituído" | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2403.99 | -- Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2403.99.10 | Extratos e molhos | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2403.99.90 | Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| **24.04** | **Produtos que contenham tabaco, tabaco reconstituído, nicotina ou sucedâneos do tabaco ou da nicotina, destinados à inalação sem combustão; outros produtos que contenham nicotina destinados à absorção da nicotina pelo corpo humano.** | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2404.1 | - Produtos destinados à inalação sem combustão: | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2404.11.00 | -- Que contenham tabaco ou tabaco reconstituído | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2404.12.00 | -- Outros, que contenham nicotina | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2404.19.00 | -- Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2404.9 | - Outros: | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2404.91.00 | -- Para aplicação oral | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2404.92.00 | -- Para aplicação percutânea | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |
+| 2404.99.00 | -- Outros | 01/04/2022 | 31/12/9999 | Res Gecex 272/2021 |

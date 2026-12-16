@@ -1,0 +1,81 @@
+---
+titulo: "Anexo do Regulamento do ICMS (Decreto 18.930/1997) nº 18.930 / Anexo 87, de 1997-06-19 (PB)"
+norma: "Anexo do Regulamento do ICMS (Decreto 18.930/1997) nº 18.930 / Anexo 87, de 1997-06-19 (PB)"
+area: "Legislação tributária estadual: Estado PB"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+ementa: "ANEXO 87 PEDIDO DE USO OU CESSAÇÃO DE USO DE EQUIPAMENTO EMISSOR DE CUPOM FISCAL"
+orgao: "SEFAZ-PB"
+ente: "Estado PB"
+regulamento: "Decreto (Regulamento do ICMS) nº 18.930, de 1997-06-19"
+ordem_no_regulamento: "84"
+indice_do_regulamento: "11_ESTADOS_E_MUNICIPIOS/PB/ricms-decreto-18-930-1997/00_INDICE.md"
+fonte: "https://www.sefaz.pb.gov.br/attachments/article/3320/ANEXO%2087%20-%20PEDIDO%20DE%20USO%20OU%20CESSA%C3%87%C3%83O%20DE%20USO%20DE%20EQUIPAMENTO%20EMISSOR%20DE%20CUPOM%20FISCAL.pdf"
+versao_texto: "texto consolidado da fonte oficial até ANEXO 87 - PEDIDO DE USO OU CESSAÇÃO DE USO DE EQUIPAMENTO EMISSOR DE CUPOM FISCAL.pdf"
+situacao: "vigente"
+palavras_chave:
+  - legislacao tributaria estadual
+  - estado pb
+  - pb
+  - regulamento em partes
+  - icms
+  - anexo do regulamento do icms decreto 18 930 1997 18 930 anex
+---
+
+# Anexo do Regulamento do ICMS (Decreto 18.930/1997) nº 18.930 / Anexo 87, de 1997-06-19 (PB)
+
+PEDIDO DE USO OU CESSAÇÃO DE USO DE EQUIPAMENTO EMISSOR DE CUPOM FISCAL
+
+IDENTIFICAÇÃO DO USUÁRIO FIRMA OU RAZÃO SOCIAL/NOME: ENDEREÇO: MUNICÍPIO: UF:
+
+INSC. ESTADUAL:
+
+PEDE AUTORIZAÇÃO PARA USO
+
+___ª VIA
+
+CAE: CNPJ/MF:
+
+PARA USO DA REPARTIÇÃO CESSAÇÃO DE USO
+
+ESPECIFICAÇÕES DO EQUIPAMENTO MARCA:
+
+MODELO: Nº DE FABRICAÇÃO: Nº ATRIBUÍDO PELO ESTABELECIMENTO: CAPACIDADE DE ACUMULAÇÃO:
+
+DO TOT. GERAL:
+
+DOCUMENTOS ANEXOS ATESTADO DE INTERVENÇÃO EM ECF Nº CÓPIA DA NF OU DA NFE E/OU DO CONTRATO CERTIFICADO DO FABRICANTE
+
+DOS TOT. PARCIAIS:
+
+FOLHA DEMONSTRATIVA ACOMPANHADA DE
+
+DO CONTADOR DE REDUÇÕES:
+
+CUPONS FISCAIS NOTA FISCAL MODELO ______ SÉRIE _____ DOCUMENTO “SEM VALOR FISCAL” CUPOM DE REDUÇÃO “Z”
+
+DO CONTADOR DE ORDEM DA OPERAÇÃO: CAPACIDADE DE REGISTRO DE ITEM:
+
+CUPOM DE LEITURA “X” APÓS REDUÇÃO
+
+QUANTIDADE DE TOTALIZADORES PARCIAIS: CONTADOR DE REINÍCIO DE OPERAÇÃO:
+
+FITA DETALHE DECODIFICAÇÃO DO TOTALIZADOR GERAL
+
+PARECER COTEPE/ICMS Nº:
+
+CÓPIA DE ATESTADO DE INTERVENÇÃO ANTERIOR
+
+DATA:
+
+INDICAÇÃO DOS SÍMBOLOS CUPOM DE LEITURA DA MEMÓRIA FISCAL OBSERVAÇÕES
+
+DESPACHO
+
+RECEPÇÃO
+
+REQUERENTE LOCAL: NOME: DOCUMENTO DE IDENTIDADE: ESPÉCIE: NÚMERO:
+
+DATA: TELEFONE: ASSINATURA: UF:
+
+1ª VIA: FISCO – 2ª VIA: CONTRIBUINTE – 3ª VIA: COMPROVANTE DE PROTOCOLO

@@ -1,0 +1,69 @@
+---
+titulo: "Página do MF: Regulamentação da reforma"
+natureza: "material de apoio oficial (não é norma)"
+orgao: "MF"
+ente: "União"
+tipo_documento: "pagina oficial"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+fonte: "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria/regulamentacao"
+baixado_em: "2026-11-23"
+sha256_fonte: "b20ad0515aabe2e0b76cf1a32a40beab43c661250ecd28ddbeec6aac5ff9c4d4"
+extracao_metodo: "página HTML do portal oficial convertida para texto (conteúdo principal, sem menus, cabeçalho e rodapé)"
+coleta: "reforma-tributaria-2026-11"
+aviso:
+  - "Material de apoio oficial, não é norma. É a conversão fiel do documento publicado pelo órgão indicado em orgao, na data da coleta. Serve para entender a orientação do órgão; para fundamentar, cite a norma (pastas 01 a 11), nunca este texto."
+palavras_chave:
+  - material de apoio
+  - reforma tributaria
+  - uniao
+  - pagina oficial
+---
+
+# Página do MF: Regulamentação da reforma
+
+Info
+
+### Informações Gerais
+
+- Criação do PAT-RTC Portaria MF nº 34, de 2024
+
+- Apresentação geral sobre a dinâmica do PAT-RTC
+
+Designação de membros das instâncias do PAT-RTC
+
+- Ato Portaria MF nº 104, de 2024
+
+- Portaria de Pessoal MF-Sert nº 163, de 26 de janeiro de 2024
+
+- Portaria de Pessoal MF-Sert nº 166, de 26 de janeiro de 2024
+
+- Portaria de Pessoal MF-Sert nº 184, de 5 de fevereiro de 2024
+
+Contatos
+
+- Programa de Assessoramento Técnico à Implementação da Reforma da Tributação sobre o Consumo (PAT-RTC)
+
+- pat_rtc@fazenda.gov.br
+
+- (61) 3412-1802 | 2358
+
+- Secretaria Extraordinária da Reforma Tributária (SERT/MF)
+
+Confira a agenda de reuniões
+
+### Instâncias do PAT-RTC
+
+Rejeitar
+
+Fale Agora
+
+Refazer a busca
+
+Ajude a melhorar o gov.br
+
+Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você.
+
+Agora não Responder pesquisa
+
+Não exibir esta mensagem novamente.
