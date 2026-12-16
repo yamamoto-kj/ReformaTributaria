@@ -1,0 +1,167 @@
+
+        <!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requisi&#231;&#227;o Bloqueada - SEFAZ</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.116), rgba(255, 255, 255, 0.13)),
+                url('https://images.unsplash.com/photo-1643990331688-68ff3eb61675?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');
+
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            backdrop-filter: blur(15px);
+        }
+        .container .passos { font-size: 14px; line-height: 1.6; margin: 0 0 25px; padding-left: 20px; }
+        .container .passos li { margin-bottom: 6px; }
+        .container {
+            background: rgb(0, 0, 0);
+            padding: 40px;
+            width: 650px;
+            border-radius: 8px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+            z-index: 1;
+
+            h1 {
+                text-align: center;
+                color: #4671ff;
+                font-size: 32px;
+                margin-bottom: 25px;
+            }
+
+            p {
+                font-size: 14px;
+                color: #ffff;
+                margin-bottom: 25px;
+                line-height: 1.5;
+            }
+
+            hr {
+                border: 0;
+                border-top: 1px solid #737372;
+                margin: 25px 0;
+            }
+
+            .info-box {
+                background: rgba(255, 255, 255, 0.05);
+                padding: 20px;
+                border-radius: 8px;
+                text-align: left;
+                font-family: 'Segoe UI', Arial, sans-serif;
+                font-size: 14px;
+            }
+
+            .info-item {
+                margin-bottom: 10px;
+                display: flex;
+                align-items: flex-start;
+                justify-content: flex-start;
+                gap: 8px;
+            }
+
+            .label {
+                color: #b5b5b5;
+                white-space: nowrap;
+            }
+
+            .value {
+                color: #ffffff;
+                font-weight: bold;
+                word-break: break-all;
+            }
+
+
+            .header-logos {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 20px;
+                padding-bottom: 15px;
+                border-bottom: 1px solid #737372;
+            }
+
+            .logo-segura {
+                height: 70px;
+                width: auto;
+            }
+
+            .logo-gov {
+                height: 70px;
+                width: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header-logos">
+            <img src="https://www.sefaz.mt.gov.br/sfz-assets/design-system/img/sefaz-segura-cor-letra-branca.png" alt="Sefaz Segura"
+                class="logo-segura">
+            <img src="https://www.sefaz.mt.gov.br/sfz-assets/design-system/img/gov-mt-logo.png" alt="SEFAZ" class="logo-gov">
+        </div>
+        <h1 style="margin-bottom: 8px;">Requisi&#231;&#227;o Bloqueada</h1>
+        <p style="text-align: center; font-size: 15px; margin-top: 0; margin-bottom: 30px;">
+       <p>Seu acesso foi <b>temporariamente bloqueado</b> pelo sistema de prote&#231;&#227;o contra acessos automatizados da <b>SEFAZ-MT</b>.
+    Isso costuma acontecer quando o navegador n&#227;o consegue concluir a valida&#231;&#227;o do dispositivo.</p>
+
+<p><b>Antes de entrar em contato com o suporte, tente o seguinte:</b></p>
+<ol class="passos">
+    <li><b>Aguarde 5 minutos</b> e tente acessar novamente.</li>
+    <li><b>Desative extens&#245;es de bloqueio</b> (bloqueadores de an&#250;ncios, rastreadores ou scripts) para este site.</li>
+    <li><b>Verifique se o JavaScript est&#225; ativado</b> no navegador. Ele &#233; necess&#225;rio para validarmos o seu dispositivo.</li>
+    <li>Recarregue a p&#225;gina com <b>Ctrl + F5</b> (Windows) ou <b>Cmd + Shift + R</b> (Mac). No celular, feche e abra o navegador novamente.</li>
+</ol>
+
+<p>Se o problema continuar, <b>entre em contato com o suporte enviando um print completo desta tela</b>
+    (certifique-se de que o endere&#231;o do site apare&#231;a na imagem).</p>
+
+        <div class="info-box">
+            <div class="info-item">
+                <span class="label">ID para Suporte:</span>
+                <span class="value" id="supportID">B13438906791254455508</span>
+            </div>
+            <div class="info-item">
+                <span class="label">URL de Origem:</span>
+                <span class="value" id="url">app1.sefaz.mt.gov.br/sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/375b8c284530106704256c9500491df8?OpenDocument</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Seu IP:</span>
+                <span class="value" id="ip">148.222.209.197</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Data/Hora:</span>
+                <span class="value" id="date">Wed Dec 16 10:04:30 -04 2026</span>
+        </div>
+
+        <hr style="margin-top: 0px;">
+        <p style="text-align: center; margin-top: 15px; color: #b5b5b5; font-size: 20px;">
+            Envie um e-mail com um print da tela para:<br>
+
+
+            <a style="text-decoration: none; text-align:center; color: #4671ff;"
+                href="mailto:atendimento.ti@sefaz.mt.gov.br?subject=Falha%20de%20Acesso&body=Ol&#225;,%20prezados,%20estou%20enfrentando%20dificuldades%20para%20acessar%20a%20rede.%20Poderiam%20me%20ajudar?">
+                <b>atendimento.ti@sefaz.mt.gov.br</b>
+            </a>
+        </p>
+
+        </a>
+    </div>
+
+</body>
+
+</html> 
