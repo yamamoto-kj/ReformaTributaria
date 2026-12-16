@@ -11,4 +11,4 @@ A versão em vigor está sempre no topo do `📌_ATUALIZACOES_E_CHANGELOG.md`, c
 
 - **Google Drive para computador, com atalho:** a pasta do acervo é compartilhada com você, e o app só a leva ao computador por um atalho no Meu Drive. Quando as mudanças deixam de chegar, apague o atalho, crie de novo pelo navegador (em "Compartilhados comigo", botão direito na pasta, "Organizar", "Adicionar atalho") e marque outra vez a opção de deixar disponível off-line.
 - **Não use "Fazer uma cópia":** a cópia vira uma pasta sua e não recebe as atualizações.
-- **Sem depender da sincronização:** na pasta `_DOWNLOAD_VERSAO_COMPLETA` fica a versão inteira em um arquivo compactado, com o número da versão no nome. Baixe, descompacte numa pasta sua e troque pela próxima quando sair versão nova. O arquivo traz os mesmos arquivos da pasta, inclusive este guia e o manifesto.
+- **Sem depender da sincronização:** a versão inteira do Vade Mecum está nesta pasta do repositório; para ter uma cópia local, baixe o repositório e atualize com `git pull` quando sair versão nova.

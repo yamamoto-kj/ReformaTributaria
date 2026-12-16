@@ -9,7 +9,7 @@ Fontes:
   - Portal da NFS-e (gov.br/nfse): documentação técnica RTC.
 
 Os arquivos vão para
-  Vade Mecum da Reforma Tributaria/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/<DF-e>/<seção>/
+  acervo/Vade Mecum da Reforma Tributaria/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/<DF-e>/<seção>/
 e cada download é registrado em manifesto.tsv na mesma pasta raiz.
 
 Usa só a biblioteca padrão do Python e o curl do sistema.
@@ -29,6 +29,7 @@ import urllib.parse
 RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DESTINO = os.path.join(
     RAIZ_REPO,
+    "acervo",
     "Vade Mecum da Reforma Tributaria",
     "05_DOCUMENTOS_FISCAIS_ELETRONICOS",
     "04_PORTAIS_OFICIAIS",

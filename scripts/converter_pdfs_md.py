@@ -16,7 +16,7 @@ import sys
 import pymupdf
 
 RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PADRAO = os.path.join(RAIZ_REPO, "Vade Mecum da Reforma Tributaria",
+PADRAO = os.path.join(RAIZ_REPO, "acervo", "Vade Mecum da Reforma Tributaria",
                       "05_DOCUMENTOS_FISCAIS_ELETRONICOS", "04_PORTAIS_OFICIAIS")
 AVISO = ("> Conversão automática do PDF original `{nome}` para facilitar a busca. "
          "Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.\n")
