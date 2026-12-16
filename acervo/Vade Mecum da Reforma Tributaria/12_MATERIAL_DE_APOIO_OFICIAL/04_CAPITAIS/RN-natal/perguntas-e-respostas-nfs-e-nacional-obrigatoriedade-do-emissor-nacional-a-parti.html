@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!--[if gte IE 9]
+        <style type="text/css">
+            .gradient {
+                filter: none;
+            }
+        </style>
+        <![endif]-->
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+        <title>Prefeitura Municipal do Natal</title>
+
+        <meta name="resource-type" content="document">
+        <meta name="revisit-after" content="1">
+        <meta name="classification" content="Internet">
+        <meta name="description" content="Portal da Prefeitura Municipal do Natal - SEFIN - Secretaria Municipal de Finanças">
+        <meta name="keywords" content="Prefeitura do Natal, natal, rn, imposto, semut, sefin, tributação, natal, rn, notícias, serviços, tributos, secretaria de tributação, secretaria de finanças, finanças">
+        <meta name="robots" content="ALL">
+        <meta name="distribution" content="Global">
+        <meta name="rating" content="General">
+        <meta name="author" content="SEFIN, Prefeitura do Natal">
+        <meta name="language" content="pt-br">
+        <meta name="doc-class" content="Completed">
+        <meta name="doc-rights" content="Public">
+        <meta http-equiv="X-UA-Compatible" content="IE=8">
+        <link rel="canonical" href="https://natal.rn.gov.br/">
+
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Prefeitura Municipal do Natal">
+        <meta property="og:title" content="Prefeitura Municipal do Natal">
+        <meta property="og:description" content="Prefeitura Municipal do Natal">
+        <meta property="og:url" content="https://natal.rn.gov.br">
+        <meta property="og:image" content="https://www.natal.rn.gov.br/img/logo_face.png">
+
+        <script src="js/handlebars.min.js"></script>
+        <script src="js/jquery.js"></script>
+        <script src="js/jquery-ui.min.js"></script>
+        <script src="js/datepicker-pt-BR.js"></script>
+
+        <script id="modal-template" type="text/x-handlebars-template">
+          <div class="md-modal md-effect-1" id="{{codigoServico}}">
+              <div class="md-content">
+                  <h3>{{titulo}}</h3>
+                  <div>
+                      <div class="ac-container">
+                          {{#each categorias}}
+                              <div>
+                                  <input id="{{codigo}}" name="accordion-1" type="radio" />
+                                  <label class="titulo-categoria" for="{{codigo}}">{{descricao}}</label>
+                                  <article class="ac-small">
+                                      <ul id="links-conteudo-{{codigo}}">
+                                      </ul>
+                                  </article>
+                              </div>
+                          {{/each}}
+                      </div>
+                      <button class="md-close" onclick="$('.md-show').removeClass('md-show')">Fechar</button>
+                  </div>
+              </div>
+          </div>
+        </script>
+
+        <link type="text/css" rel="stylesheet" href="css/inicializacao.css">
+        <link type="text/css" rel="stylesheet" href="css/grid.css">
+        <link type="text/css" rel="stylesheet" href="css/menu_internet_2013.css">
+        <link type="text/css" rel="stylesheet" href="css/destaque_js.css">
+        <link type="text/css" rel="stylesheet" href="css/socialButtons.css">
+        <link type="text/css" rel="stylesheet" href="css/base_internet_2013_interna.css">
+        <link type="text/css" rel="stylesheet" href="css/destaque_js_internet_2013.css">
+        <link type="text/css" rel="stylesheet" href="css/socialButtons.css">
+        <link type="text/css" rel="stylesheet" href="css/jcarousel.css">
+        <link type="text/css" rel="stylesheet" href="css/accordeon.css">
+        <link type="text/css" rel="stylesheet" href="css/modal.css">
+        <link type="text/css" rel="stylesheet" href="css/style2.css">
+        <link type="text/css" rel="stylesheet" href="css/custom-semut.css">
+        <link type="text/css" rel="stylesheet" href="https://code.jquery.com/ui/1.7.1/themes/smoothness/jquery-ui.css">
+    </head>
+    <body>
+        <div id="bg_menu">
+            <div id="alinha_menu">
+                <ul id="menu">
+                    <li>
+                        <a href="https://natal.rn.gov.br/#">Principal</a>
+                    </li>
+                    <li>
+                        <a href="https://natal.rn.gov.br/ouvidoria/">Ouvidoria</a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0);">Secretarias e Orgãos</a>
+                        <div class="dropdown_3">
+                            <div class="col_1">
+                                <ul>
+                                    <li><a href="https://natal.rn.gov.br/gapre/">Gabinete de Prefeito</a></li>
+                                    <li><a href="https://natal.rn.gov.br/gavipre/">Gabinete do Vice-Prefeito</a></li>
+                                    <li><a href="https://natal.rn.gov.br/segap/">Governo</a></li>
+                                    <li><a href="https://natal.rn.gov.br/semad/">Administração</a></li>
+                                    <li><a href="https://natal.rn.gov.br/sms/">Saúde</a></li>
+                                    <li><a href="https://natal.rn.gov.br/pgm/">Procuradoria</a></li>
+                                    <li><a href="https://natal.rn.gov.br/sempla/">Planejamento</a></li>
+                                    <li><a href="https://natal.rn.gov.br/semurb/">Meio Ambiente e Urbanismo</a></li>
+                                    <li><a href="https://natal.rn.gov.br/urbana/">Limpeza Pública</a></li>
+                                    <li><a href="https://natal.rn.gov.br/sme/">Educação</a></li>
+                                    <li><a href="https://natal.rn.gov.br/sel/">Esporte e Lazer</a></li>
+                                </ul>
+                            </div>
+                            <div class="col_1">
+                                <ul class="">
+                                    <li><a href="https://natal.rn.gov.br/semsur/">Serviços Urbanos</a></li>
+                                    <li><a href="https://natal.rn.gov.br/secom/">Comunicação Social</a></li>
+                                    <li><a href="https://natal.rn.gov.br/arsban/">Agência Reguladora</a></li>
+                                    <li><a href="https://natal.rn.gov.br/funcarte/">Cultura e Arte</a></li>
+                                    <li><a href="https://natal.rn.gov.br/semov/">Obras Públicas</a></li>
+                                    <li><a href="https://natal.rn.gov.br/semtas/">Trabalho e Assistência Social</a></li>
+                                    <li><a href="https://natal.rn.gov.br/sttu/">Mobilidade Urbana</a></li>
+                                    <li><a href="https://natal.rn.gov.br/setur/">Turismo</a></li>
+                                </ul>
+                            </div>
+                            <div class="col_1">
+                                <ul class="">
+                                    <li><a href="https://natal.rn.gov.br/cgm/">Controladoria</a></li>
+                                    <li><a href="https://natal.rn.gov.br/seharpe/">Habitação</a></li>
+                                    <li><a href="https://natal.rn.gov.br/sefin/">Finanças</a></li>
+                                    <li><a href="https://natal.rn.gov.br/ouvidoria/">Ouvidoria</a></li>
+                                    <li><a href="https://natal.rn.gov.br/semdes/">Defesa Social</a></li>
+                                    <li><a href="https://natal.rn.gov.br/natalprev/">Previdência</a></li>
+                                    <li><a href="https://natal.rn.gov.br/procon/">Defesa do Consumidor</a></li>
+                                    <li><a href="https://natal.rn.gov.br/semul/">Políticas para as Mulheres</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="https://correio.natal.rn.gov.br">Webmail</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div id="estrutura">
+            <div id="topo">
+                <a class="logomarca" title="Prefeitura do Natal" href="/">&nbsp;</a>
+                <div id="area_busca">
+                    <span class="chamada">
+                        <p>Faça sua busca pelo site</p>
+                    </span>
+                    <span class="form_busca">
+                        <form action="https://natal.rn.gov.br/buscar/" method="post">
+                            <input type="text" name="nome" value="">
+                            <input type="submit" class="botao" value="Buscar">
+                        </form>
+                    </span>
+                </div>
+            </div>
+            <br />
+        <div id="grid-container">
+            <div class="aba_titulo linha">
+                    <div style="flex-direction: row; display: inline-flex; justify-content: flex-start;">
+                        <div style="width: 530px;">
+                            <h1>TRIBUTAÇÃO</h1>
+                            <p><a href="/">natal.rn.gov.br</a> &raquo; <a href="index.php">Tributação</a> &raquo; FAQ's &raquo; NFS-e Nacional</p>
+                        </div>
+                        <div style="display: flex; align-items: center; height:70px;">
+                            <a style="vertical-align: middle;" href="https://natal.rn.gov.br/sefin/contato.php">
+                                <img src="img/fale-conosco.png" width="150">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            <div class="linha">
+                <div class="barra_lateral col-1">
+    <div id="menuinterno">
+        <div class="espaco">
+        </div>
+        <div class="aba_conteudo">
+            <ul>
+                <li>
+                    <form id="frm" name="frm" method="POST" action="https://www.natal.rn.gov.br/ouvidoria/">
+                        <h2>Secretaria</h2>
+                        <ul>
+                            <li>
+                                <a href="index.php"  target="">Serviços</a>
+                            </li>
+                            <li >
+                                <a href="legislacao.php"  target="_self">Legislação</a>
+                            </li>
+                            <li >
+                                <a href="localizacao.php"  target="">Localização</a>
+                            </li>
+			   <li >
+                                <a href="organograma.php"  target="">Organograma</a>
+                            </li>    
+                            <li class="ultimo">
+                                <a href="contato.php"  target="_self">Contato</a>
+                            </li>
+                        </ul>
+                        <input type="hidden" id="id" name="id" value="3" />
+                    </form>
+                </li>
+            </ul>
+        </div>
+        <div class="aba_conteudo background-destaque background-iptu" style="height:220px">
+            <ul>
+                <li>
+                    <h1 style="display:box;">CARNÊS 2027</h1>
+                    <!--hr style="display: block; height: 1px; border: 0; border-top: 1px solid #ffffff; margin: 1em 0 0.3em; padding: 0; "/>
+                    
+                    <!-- Area Destaque -->
+                    <div class="" style="padding: 10px 0px 0px 0px;">
+                        <!-- Campo 01 -->
+                        <form id="frmIptu" name="frm" method="POST" class="login_directa iptu " action="https://directa.natal.rn.gov.br/logon.do?sys=DIR&idformulario=464569029" target="_blank">
+                            <!-- Campos necessários para o Directa -->
+                                <input name="user" value="publico" type="hidden">
+                                <input name="password" value="publico" type="hidden">
+                            <!--  -->
+                            <!-- Botões Visíveis -->
+                            <input type="submit" id="btn-lateral-01" class="botao" style="font-size:16px;padding: 8px" value="IPTU Antecipado 2027" />
+                        </form>
+                        <!-- Campo 03 -->
+                        <form id="frmParcelamento" name="frm" method="POST" class="login_directa iptu " action="https://directa.natal.rn.gov.br/logon.do?sys=DIR&idformulario=464568949" target="_blank">
+                            <!-- Campos necessários para o Directa -->
+                                <input name="user" value="publico" type="hidden">
+                                <input name="password" value="publico" type="hidden">
+                            <!--  -->
+                            <!-- Botões Visíveis -->
+                            <input type="submit" id="btn-lateral-03" class="botao" style="font-size:16px;padding: 8px" value="Parcelamento" />
+                        </form>
+					</div>    
+                </li>
+            </ul>
+        </div>
+        <!-- <div class="aba_conteudo background-destaque">
+            <ul>
+                <li>
+                    <form id="frm" name="frm" method="POST" class="login_directa" action="https://directa.natal.rn.gov.br/logon.do?sys=DIR&a=wqf45tfes">
+                        <h2>Entrar no portal Directa</h2>
+                        <div class="campos">
+                            <input type="text" class="" name="user" placeholder="CPF / CNPJ / Matrícula"/>
+                            <input type="password" class="" name="password" placeholder="Digite sua senha"/>
+                            <input type="submit" class="botao" style="box-shadow: #d8d8d8 1px 1px 1px 1px;" value="Entrar"/>
+                        </div>
+                    </form>
+
+                    <form id="form-links-directa" name="form-links-directa" class="login_directa" method="post" action="" target="_blank">
+                            <div class="links">
+                                    <span><a href="https://directa.natal.rn.gov.br/logon.do?sys=DIR&idformulario=99" class="link-directa">Esqueceu sua senha? Clique aqui</a></span>
+                                    <span><a href="https://directa.natal.rn.gov.br/logon.do?sys=DIR&idformulario=38" class="link-directa">Solicitar acesso</a></span>
+                            </div>
+                            <input name="user" value="publico" type="hidden">
+                            <input name="password" value="publico" type="hidden">
+                    </form>
+                </li>
+            </ul>
+        </div> -->
+        <!-- <div id="whats">
+            <a style="vertical-align: middle;" href="https://natal.rn.gov.br/sefin/noticia.php?id=28294">
+                <img src="img/fale-conosco.png">
+            </a>
+        </div> -->
+        <!-- <div class="aba_conteudo background-destaque background-amarelo background-mutirao" style="">
+            <ul>
+                <li class="login_directa iptu" style="min-height: 140px">
+                    <div class="campos" style="padding-top: 94px;">
+                        <a href="parcelamento.php" class="botao">Veja mais</a>
+                    </div>
+                </li>
+            </ul>
+        </div> -->
+    </div>
+</div>
+                <div class="col-3">
+                    <div class="espaco">
+                    </div>
+                    <div class="aba_conteudo">
+                        <div class="destaques_interna">
+                            <div id="destaques_sessao">
+                                <ul>
+                                    <li>NFS-e Nacional</li>
+                                </ul>
+                            </div>
+                            <br/>
+
+                            <div class="conteudo">
+                                <div class="texto">
+                                                                          <p>
+                                        <strong>O que muda na emissão da Nota Fiscal de Serviços Eletrônica (NFS&#8209;e) em Natal a partir de 1º de maio de 2026?</strong><br />
+                                        Todas as pessoas jurídicas prestadoras de serviços, bem como os delegatários dos serviços notariais e de registro, estabelecidos ou domiciliados no Município de Natal, ainda que imunes ou isentos, ficam obrigados a emitir a Nota Fiscal de Serviços Eletrônica (NFS-e) exclusivamente por meio do Emissor Nacional da NFS-e, disponível no Portal https://www.gov.br/nfse. 
+Após essa data, não será mais permitida a emissão de NFS-e pelo sistema municipal Portal Directa para fatos geradores posteriores a 31 de dezembro de 2025. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Por que o Município de Natal está migrando para o Emissor Nacional da NFS&#8209;e?</strong><br />
+                                        A migração faz parte do processo de padronização nacional dos documentos fiscais eletrônicos, alinhado às diretrizes da Reforma Tributária do Consumo e às disposições da legislação nacional. O objetivo é uniformizar layouts, regras técnicas e compartilhamento de informações fiscais entre os entes federativos. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>A partir de quando a emissão deverá ser feita no Emissor Nacional?</strong><br />
+                                        A obrigatoriedade passa a valer em 1º de maio de 2026 para fatos geradores do ISS ocorridos a partir de 1º de janeiro de 2026. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Até quando posso emitir NFS&#8209;e no Portal Directa?</strong><br />
+                                        O Portal Directa será utilizado para emissão de NFS&#8209;e referentes a fatos geradores ocorridos até 31 de dezembro de 2025, mesmo após a migração para o Emissor Nacional. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>O Portal Directa deixará de existir?</strong><br />
+                                        Não. O Portal Directa permanecerá disponível para consulta, cancelamento, substituição e demais procedimentos relativos às NFS-e nele emitidas até 30 de abril de 2026, inclusive, para as emissões de NFS-e relativas a fatos geradores ocorridos até 31 de dezembro de 2025. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Como acessar o Emissor Nacional da NFS&#8209;e?</strong><br />
+                                        Existem três formas de acessar o emissor nacional: 
+1) PELA WEB:
+O Portal Nacional é uma plataforma online simples e prática, que permite emitir e gerenciar suas NFS-e diretamente de qualquer navegador: https://www.nfse.gov.br/EmissorNacional
+2) PELO APP SMARTPHONE:
+O aplicativo móvel do Portal Nacional facilita a emissão simplificada de NFS-e, sendo ideal para MEIs e empresas optantes pelo Simples Nacional. Os aplicativos podem ser baixados para as versões Android ou IOS.
+3) POR MEIO DE WEB SERVICE:
+Empresas que utilizam sistemas próprios ou de terceiros poderão integrar suas soluções diretamente ao Emissor Nacional por meio de APIs, garantindo uma emissão automatizada das NFS-e. Os arquivos estão disponíveis no endereço https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/apis-prod-restrita-e-producao.  <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Será necessário realizar cadastro para utilizar o sistema nacional?</strong><br />
+                                        Sim. Para utilizar o Emissor Nacional da NFS-e, o contribuinte deverá realizar cadastro no sistema, criando usuário e senha para acesso à plataforma e efetuando os procedimentos necessários para habilitação. Também é possível acessar o sistema utilizando Certificado Digital.
+O acesso por meio de conta Gov.br está disponível apenas para o Microempreendedor Individual (MEI) no Emissor Nacional. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Quem está obrigado a utilizar o Emissor Nacional?</strong><br />
+                                        A obrigatoriedade aplica-se a:
+- Todas as pessoas jurídicas prestadoras de serviços estabelecidas ou domiciliadas em Natal, Inclusive entidades imunes ou isentas.
+- Tabeliães e Oficiais de Registro (Cartórios). <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Profissionais autônomos (Pessoas Físicas) já poderão emitir suas notas fiscais pelo portal nacional a partir de 1º de maio?</strong><br />
+                                        Não. Nesse primeiro momento da migração apenas as pessoas jurídicas e cartórios estarão autorizados pelo município a migrar para a plataforma nacional. Posteriormente, será anunciada a migração dos profissionais autônomos. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Empresas que utilizam sistemas próprios ou integrados precisam realizar alguma adaptação?</strong><br />
+                                        Sim. Contribuintes que utilizam sistemas próprios, ERPs ou soluções integradas deverão adequar seus sistemas ao padrão técnico nacional, incluindo layouts XML, regras de validação e protocolos definidos na documentação técnica oficial. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>O que acontece se o sistema do contribuinte não estiver adequado ao padrão nacional?</strong><br />
+                                        Notas fiscais emitidas fora do padrão estabelecido poderão ser rejeitadas pelo sistema nacional. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Existe ambiente de testes para integração com o Emissor Nacional?</strong><br />
+                                        Sim. O Emissor Nacional possui ambientes de testes que permitem a realização de testes relacionados à NFS-e Nacional, incluindo emissão, consulta e integração via API. O acesso é liberado apenas para fins de homologação, sem validade fiscal, através dos endereços: 1) EMISSOR NACIONAL (AMBIENTE DE TESTES): Plataforma do Portal Nacional destinada a testar a emissão e o gerenciamento de NFS-e diretamente pelo navegador: https://www.producaorestrita.nfse.gov.br/EmissorNacional/Login?ReturnUrl=%2fEmissorNacional%2f.  2) SWAGGER CONTRIBUINTE (AMBIENTE DE TESTES): Repositório técnico onde estão disponíveis as documentações das APIs para integração das aplicações do contribuinte: https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/apis-prod-restrita-e-producao. 3) CONSULTA PÚBLICA (AMBIENTE DE TESTES): Ambiente dedicado para validar as consultas públicas de NFS-e emitidas no ambiente de produção restrita: https://www.producaorestrita.nfse.gov.br/consultapublica/.  <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>O que é o ambiente de homologação?</strong><br />
+                                        É um ambiente de testes disponibilizado para validação técnica de integrações e emissão de notas sem validade fiscal. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>A migração altera a legislação municipal do ISS?</strong><br />
+                                        Não. A legislação municipal continua sendo aplicada normalmente, inclusive quanto à incidência, apuração e recolhimento do ISS. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Como ficará a apuração do ISS em Natal?</strong><br />
+                                        A apuração do ISS continuará sendo realizada por meio do Portal Directa. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Como será feito o pagamento do ISS?</strong><br />
+                                        O recolhimento continuará sendo realizado por meio do Documento de Arrecadação Municipal (DAM), conforme as regras vigentes. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Será possível cancelar ou substituir notas emitidas antes da migração?</strong><br />
+                                        Sim. Notas fiscais emitidas pelo Portal Directa continuarão sendo consultadas, canceladas ou substituídas no mesmo ambiente, conforme as regras vigentes. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Qual a forma e regras para cancelamento e substituição de NFS-e emitida no Emissor Nacional?</strong><br />
+                                        O cancelamento ou substituição deverá ser feito obrigatoriamente no Emissor Nacional. O procedimento varia conforme o tempo decorrido: 1) ATÉ 60 DIAS APÓS A EMISSÃO: O processo é automatizado diretamente no Portal Nacional. 2) APÓS 60 DIAS DA EMISSÃO: Apenas o cancelamento será possível. O contribuinte deve abrir um processo administrativo no sistema DIRECTA (https://directa.natal.rn.gov.br/) E TAMBÉM registrar a solicitação no ambiente nacional onde a nota foi emitida. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Onde encontrar os manuais e a documentação técnica do Emissor Nacional?</strong><br />
+                                        A documentação técnica está disponível na biblioteca oficial do Portal Nacional da NFS&#8209;e, no endereço: https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>É possível emitir NFS&#8209;e manualmente pelo portal nacional?</strong><br />
+                                        Sim. O Emissor Nacional disponibiliza interface web que permite a emissão manual de NFS&#8209;e diretamente no sistema. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>O Emissor Nacional possui aplicativo móvel?</strong><br />
+                                        O Portal Nacional disponibiliza também aplicativo móvel para emissão e gerenciamento de NFS&#8209;e por prestadores de serviços. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>O que os contribuintes devem fazer para se preparar para a migração?</strong><br />
+                                        A SEFIN Natal recomenda que os contribuintes realizem o acesso ao portal nacional, verifiquem a necessidade de cadastro, adequem seus sistemas e realizem testes técnicos antes da data de obrigatoriedade. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>O que acontece se o contribuinte não realizar a migração até a data estabelecida?</strong><br />
+                                        O contribuinte poderá enfrentar dificuldades ou impossibilidade de emitir notas fiscais de serviços após a data de obrigatoriedade. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>A migração impacta notas fiscais já emitidas?</strong><br />
+                                        Não. As notas emitidas até abril de 2026 continuarão disponíveis no sistema municipal para consulta e gestão. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Onde posso acompanhar atualizações sobre a NFS&#8209;e em Natal?</strong><br />
+                                        As informações oficiais serão publicadas no portal institucional da Secretaria Municipal de Finanças de Natal. Contudo, o contribuinte também deve acompanhar as atualizações publicadas no portal nacional, no endereço: https://www.gov.br/nfse/pt-br/biblioteca. <br /><br />
+                                      </p>
+                                                                          <p>
+                                        <strong>Qual é o canal de atendimento da SEFIN Natal?</strong><br />
+                                        O contribuinte pode entrar em contato com a SEFIN através do e-mail plantaofiscal@natal.rn.gov.br ou pelo WhatsApp (84) 98786-1990, opção 2 - Tributos Mobiliários. <br /><br />
+                                      </p>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- CONTEÚDO DA PÁGINA -->
+
+                </div>
+            </div>
+        </div>
+<!-- Fim da div corpo -->
+
+            <div id="bg_rodape">
+                <div id="alinha_rodape">
+                    Desenvolvido pela SEFIN - Secretaria Municipal de Finanças. 
+                </div>
+            </div>
+        </div>
+        <!-- classie.js by @desandro: https://github.com/desandro/classie -->
+        <script src="js/jquery.cslider.js"></script>
+        <script src="js/ajax.js"></script>
+        <script src="js/script.js"></script>
+        <script src="js/modernizr.custom.js"></script>
+        <script src="js/classie.js"></script>
+        <script src="js/modalEffects.js"></script>
+        <script src="js/pagination.min.js"></script>
+
+        <!-- for the blur effect -->
+        <!-- by @derSchepp https://github.com/Schepp/CSS-Filters-Polyfill -->
+        <script>
+            // this is important for IEs
+            var polyfilter_scriptpath = '/js/';
+        </script>
+        <script src="js/cssParser.js"></script>
+        <script src="js/css-filters-polyfill.js"></script>
+
+        <script type="text/javascript">
+            $(function() {
+                $('#da-slider').cslider({
+                    bgincrement	: 0,
+                    autoplay    : true,
+                    interval	  : 6000
+                });
+
+            });
+        </script>
+
+        <script>
+            $( document ).ready(function() {
+                /* setando as configurações do mapa */
+                var endereco = encodeURIComponent($('#endereco').text());
+                var chave = 'AIzaSyCwJi79lD7p-EdSyW_zXjgtrTAm9LSfMBY';
+                $('#mapa').attr('src', 'https://www.google.com/maps/embed/v1/place?key='+chave+'&q='+endereco);
+
+                /* submetendo o formulário de busca com a data atual */
+                $('#busca-inicial').submit();
+
+                /* links de recuperação de senha e solicitação de acesso */
+                $('.link-directa').on('click', function() {
+                    var caminho = $(this).attr('href');
+                    console.log(caminho);
+                    $('#form-links-directa').attr('action', caminho);
+                    $('#form-links-directa').submit();
+                    return false;
+                })
+
+                /* setando link do directa */
+                $('[data-modal=legislacao]').attr({
+                    href    : 'legislacao.php'
+                });
+
+                $('#esclarecimentos').click(function(e) {
+                    e.preventDefault();
+                    window.open('./orientacoes/iptu2019_orientacoes.pdf','_blank');
+                });
+
+                $('#btn-iptu-calendario').click(function(e) {
+                    e.preventDefault();
+                    window.open('./orientacoes/iptu2019_calendario.pdf','_blank');
+                });
+
+                $('#btn-iptu-orientacoes').click(function(e) {
+                    e.preventDefault();
+                    window.open('./orientacoes/iptu2019_orientacoesgerais.pdf','_blank');
+                });
+            });
+        </script>
+
+        <script>
+            $( "#dtini" ).datepicker( $.datepicker.regional[ "pt-BR" ] );
+            $( "#dtfim" ).datepicker( $.datepicker.regional[ "pt-BR" ] );
+        </script>
+    </body>
+    <!-- Start of Rocket.Chat Livechat Script -->
+<!--	
+    <script type="text/javascript">
+    (function(w, d, s, u) {
+        w.RocketChat = function(c) { w.RocketChat._.push(c) }; w.RocketChat._ = []; w.RocketChat.url = u;
+        var h = d.getElementsByTagName(s)[0], j = d.createElement(s);
+        j.async = true; j.src = 'https://chat.natal.rn.gov.br/livechat/rocketchat-livechat.min.js?_=201903270000';
+        h.parentNode.insertBefore(j, h);
+        w.RocketChat(function() {
+            this.onWidgetShown(function(data) {
+                if (w.innerWidth >= 992) {
+                    w.RocketChat.livechat.maximizeWidget();
+                } else {
+                    w.RocketChat.livechat.minimizeWidget();
+
+                }
+            });
+        });
+    })(window, document, 'script', 'https://chat.natal.rn.gov.br/livechat');
+
+    </script>
+-->	
+    <!-- End of Rocket.Chat Livechat Script -->
+</html>

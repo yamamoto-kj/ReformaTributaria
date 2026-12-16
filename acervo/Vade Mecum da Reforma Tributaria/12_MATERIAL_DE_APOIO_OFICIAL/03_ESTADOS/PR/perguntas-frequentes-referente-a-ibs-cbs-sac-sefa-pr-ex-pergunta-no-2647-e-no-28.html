@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>        
+        <link rel="shortcut icon" href="/sacsefa/images/favicon.ico" type="image/x-icon" />
+        <!-- Global Site Tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-107714505-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-107714505-1');
+</script><title>SAC - Secretaria da Fazenda - Portal de Atendimento</title><meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta http-equiv="content-language" content="pt_BR" />
+<meta name="keywords" content="governo, Paraná, sítio, Fazenda, Atendimento, Perguntas, Receita, ITCMD, SPED, Impostos, IPVA, CADIN, CELEPAR" />
+<meta name="description" content="Portal de atendimento da Secretaria da Fazenda do Estado do Paraná" />
+<meta name="sitenome" content="Portal de Atendimento Secretaria da Fazenda" />
+<meta name="modulonome" content="" />
+<meta name="rating" content="general" />
+<meta name="author" content="CELEPAR" />
+<meta name="copyright" content="Copyright © 2026" />
+
+<script type="text/javascript" src="/sacsefa/js/jquery.min.js"></script>
+<script type="text/javascript" src="/sacsefa/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="/sacsefa/js/jquery-ui.min.js"></script>
+<script type="text/javascript" src="/sacsefa/js/jquery.mask.min.js"></script>
+<script type="text/javascript" src="/sacsefa/js/validators/validate.input.type.js"></script>
+<script type="text/javascript" src="/sacsefa/js/jquery.toaster.js"></script>
+<script type="text/javascript" src="/sacsefa/js/app.js"></script>
+<link rel="stylesheet" type="text/css" href="/sacsefa/css/bootstrap.min.css">
+<link rel="stylesheet" type="text/css" href="/sacsefa/css/bootstrap-theme.min.css">
+<link rel="stylesheet" type="text/css" href="/sacsefa/css/jquery-ui/jquery-ui.min.css">
+<link rel="stylesheet" type="text/css" href="/sacsefa/css/jquery-ui/jquery-ui.structure.min.css">
+<link rel="stylesheet" type="text/css" href="/sacsefa/css/jquery-ui/jquery-ui.theme.min.css">
+<link rel="stylesheet" type="text/css" href="/sacsefa/css/app.css">
+    </head>
+    <body>
+        <header id="header">
+            <div class="container-fluid al">
+    <div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-1"></div>
+        <div class="col-sm-8">
+
+            <header id="page-header">
+                <div class="header-content">
+                    <div class="container" id="access-bar">
+                        <nav id='menuAcessibilidade' >
+                            <ul>
+                                <li id="access-bar-opt-skip01">
+                                    <a id="opt-ir-para-conteudo" title="#conteudo" accesskey="1" href="#main-content">Ir para o conteúdo</a>
+                                </li> 
+                                <li id="access-bar-opt-sitemap">
+                                    <a id="opt-mapa-site-portal" title="Mapa do site" href="/sacsefa/mapa/index">Mapa do site</a>
+                                </li>
+                                <li id="access-bar-opt-acessibilidade">
+                                    <a title="Ir para a página sobre a Acessibilidade deste site - atalho nº4" accesskey="4" href="/sacsefa/accessibilidade/index">Acessibilidade</a>
+                                </li> 
+                                <li id="access-bar-opt-contrast"><a href="#">Contraste</a></li> 
+                                <li id="access-bar-opt-increase-text">
+                                    <a title="Aumentar tamanho do texto" href="#">A+</a>
+                                </li> 
+                                <li id="access-bar-opt-normal-text">
+                                    <a title="Retornar ao tamanho original do texto" href="#">A</a>
+                                </li>
+                                <li id="access-bar-opt-transparencia" style=''>
+                                    <a title="Ir para o portal da Transparência" href="http://www.transparencia.pr.gov.br/" target="_blank">Transparência</a>
+                                </li> 
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </header>
+        </div>
+        <div class="col-sm-3"></div>
+    </div>
+</div>
+<script>
+    $(document).ready(function () {
+        var contraste = false;
+
+        var textStyle = false;
+
+        $('#access-bar-opt-contrast').click(function () {
+            if (!contraste) {
+                contraste = true;
+                modoContraste();
+                modoConstrast(contraste);
+            } else {
+                contraste = false;
+                desligarContraste();
+                modoConstrast(contraste);
+            }
+        });
+
+
+        function modoContraste() {
+            $('h2').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('h3').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('h4').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('b').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('p').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('label').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('small').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('span').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('a').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('li').each(function () {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('#menuPortalSAC').children().each(function (key, element) {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $("#mapaSitePortalSAC").find('a').each(function (key, element) {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $(".customLink").each(function (key, element) {
+                $(this).css('color', 'white');
+                $(this).css('background-color', 'black');
+            });
+            $('body').css('background-color', 'black');
+            $('div').css('background-color', 'black');
+            $('#logoSEFAIMG').attr("src", "/sacsefa/images/logoSefaConstraste.png");
+            $('#logoGovernoIMG').attr("src", "/sacsefa/images/logoGoverno.png");
+            // $('#logoGovernoIMG').attr('height', '119px');
+            // $('#logoGovernoIMG').attr('width', '103px');
+            $(".match").each(function () {
+                $(this).html("<span style='background-color:yellow; color:black'>" + $(this).children().html() + "</span>");
+
+            });
+        }
+
+        function desligarContraste() {
+            $('h2').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('h3').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('h4').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('.referenteAssuntoPerguntaContrast').each(function () {
+                $(this).css('color', '#0073e6');
+                $(this).css('background-color', '');
+            });
+            $('b').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('p').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('label').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('small').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('span').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('a').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('li').each(function () {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('#menuPortalSAC').children().each(function (key, element) {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $("#mapaSitePortalSAC").find('a').each(function (key, element) {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $(".customLink").each(function (key, element) {
+                $(this).css('color', '');
+                $(this).css('background-color', '');
+            });
+            $('body').css('background-color', '');
+            $('div').css('background-color', '');
+            $('#logoGovernoIMG').attr("src", "/sacsefa/images/logoGoverno.png");
+            $('#logoSEFAIMG').attr("src", "/sacsefa/images/logoSefa.png");
+            $(".match").each(function () {
+                $(this).css('color', 'black');
+                $(this).css('background-color', 'yellow');
+            });
+        }
+
+        if (contraste) {
+            modoContraste();
+        } else {
+            desligarContraste();
+        }
+        $('#access-bar-opt-increase-text').click(function () {
+            textStyle = true;
+            $('h2').each(function () {
+                $(this).css('font-size', '50px');
+            });
+            $('h3').each(function () {
+                $(this).css('font-size', '40px');
+            });
+            $('h4').each(function () {
+                $(this).css('font-size', '30px');
+            });
+            $('b').each(function () {
+                $(this).css('font-size', '30px');
+            });
+            $('p').each(function () {
+                $(this).css('font-size', '25px');
+            });
+            $('label').each(function () {
+                $(this).css('font-size', '20px');
+            });
+            $('small').each(function () {
+                $(this).css('font-size', '15px');
+            });
+            $('span').each(function () {
+                $(this).css('font-size', '20px');
+            });
+            $('#menuAcessibilidade').css('font-size', '15px');
+            $('#menuAcessibilidade').css('font-weight', 'bolder');
+            $('#menuAcessibilidade').children().children().each(function (key, element) {
+                $(this).css('margin-left', '0px');
+            });
+            $('#menuPortalSAC').children().each(function (key, element) {
+                $(this).css('font-size', '18px');
+            });
+            $("#mapaSitePortalSAC").find('a').each(function (key, element) {
+                $(this).css('font-size', '20px');
+            });
+            $(".customLink").each(function (key, element) {
+                $(this).css('font-size', '20px');
+            });
+            modoTextStyle(textStyle);
+        });
+        $('#access-bar-opt-normal-text').click(function () {
+            textStyle = false;
+            $('h2').each(function () {
+                $(this).css('font-size', '');
+            });
+            $('h3').each(function () {
+                $(this).css('font-size', '');
+            });
+            $('h4').each(function () {
+                $(this).css('font-size', '');
+            });
+            $('b').each(function () {
+                $(this).css('font-size', '');
+            });
+            $('p').each(function () {
+                $(this).css('font-size', '');
+            });
+            $('label').each(function () {
+                $(this).css('font-size', '');
+            });
+            $('small').each(function () {
+                $(this).css('font-size', '');
+            });
+            $('span').each(function () {
+                $(this).css('font-size', '');
+            });
+            $('#menuAcessibilidade').css('font-size', '');
+            $('#menuAcessibilidade').css('font-weight', '');
+            $('#menuAcessibilidade').children().children().each(function (key, element) {
+                $(this).css('margin-left', '6px');
+            });
+            $('#menuPortalSAC').children().each(function (key, element) {
+                $(this).css('font-size', '');
+            });
+            $("#mapaSitePortalSAC").find('a').each(function (key, element) {
+                $(this).css('font-size', '');
+            });
+            $(".customLink").each(function (key, element) {
+                $(this).css('font-size', '');
+            });
+            modoTextStyle(textStyle);
+        });
+        if (textStyle) {
+            $('#access-bar-opt-increase-text').click();
+        } else {
+            $('#access-bar-opt-normal-text').click();
+        }
+    });
+</script>    <div class="headPanelDiv">
+        <div class="row">
+            <div class="col-sm-1"></div>
+            <div class="col-sm-2">
+                <a href="http://www.cidadao.pr.gov.br" target="_blank">
+                    <img src="/sacsefa/images/logoGoverno.png" id="logoGovernoIMG" alt="Governo do Paraná" style="margin-left: 70px;">                </a>
+            </div>
+            <div class="col-sm-3">
+                <a href="http://www.fazenda.pr.gov.br/" target="_blank">
+                    <img src="/sacsefa/images/logoSefa.png" id="logoSEFAIMG" alt="Secretaria da Fazenda" width="130px" style="margin-top: 30px;">                </a>
+            </div>
+            <div class="col-sm-6">
+                <div style='margin-top: 40px; font-family: sans-serif'>
+                    <h2><b>Portal de Atendimento</b></h2>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="panel-heading" style="margin-top: -11px; margin-bottom: -20px">
+        <nav class="navbar navbar-default">
+            <div class="container-fluid">
+
+                <div class="collapse navbar-collapse" id="menuPortalSAC" style="margin-left: -25px; margin-right: -20px;">
+                    <ul class="nav navbar-nav">
+                        <li class="active menuBack" id="paginaInicialMenu">
+                            <a href="/sacsefa/portal/index">
+                                <span class="glyphicon glyphicon-home"></span>
+                                Página Inicial <span class="sr-only">
+                                </span>
+                            </a>
+                        </li>
+                        <li id="canalAtendimentoMenu" class='menuBack'>
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span class="glyphicon glyphicon-user"></span>
+                                Canais de Atendimento
+                                <span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="http://www.fazenda.pr.gov.br/webservices/sefa/servicos" target="_blank">Fale Conosco</a></li>
+                                <li><a id='atendimentoLink' href="#">Serviço de Atendimento ao Cidadão - SAC</a></li>
+                                <li><a href="/sacsefa/agendamento/index">Agendamento</a></li>
+                                <li><a href="https://linktr.ee/receitaestadual" target="_blank">Aplicativo Receita Paraná</a></li>
+                                <!-- <li><a href="http://pdp.fazenda.pr.gov.br/pdp/" target="_blank">Atendimento Presencial</a></li> -->
+                            </ul>
+                        </li>
+                        <li id='protocoloGeralEstadoMenu' class='menuBack'>
+                            <a href="/sacsefa/protocolo/consultar">
+                                <span class="glyphicon glyphicon-list-alt"></span>
+                                Consulta Protocolo
+                            </a>
+                        </li>
+                        <li id='calendarioExpedienteMenu' class='menuBack'>
+                            <a href="http://www.fazenda.pr.gov.br/Pagina/Prazos-processuais" target="_blank">
+                                <span class="glyphicon glyphicon-calendar"></span>
+                                Calendário de Expediente
+                            </a>
+                        </li>
+                        <li id='boletimInformativoMenu' class='menuBack'>
+                            <a href="http://boletim.fazenda.pr.gov.br/" target="_blank">
+                                <span class="glyphicon glyphicon-list"></span>
+                                Boletim Informativo
+                            </a>
+                        </li>
+                        <li id='receitaprMenu' class='menuBack'>
+                            <a href="https://receita.pr.gov.br/" target="_blank" title='Receita/PR'>
+                                <img src="/sacsefa/images/receitaprIcon.png" id="logoReceitaPRICON" alt="Receita/PR" height="20px" width="100px">                            </a>
+                        </li>
+                        <li id='notaparanaMenu' class='menuBack'>
+                            <a href="http://www.notaparana.pr.gov.br" target="_blank" title='Nota Paraná'>
+                                <center style="width: 50px">
+                                    <img src="/sacsefa/images/notaparanaIcon.png" id="logoNotaParanaICON" alt="Nota Paraná" height="47px" width="52px" style="margin: -15px">                                </center>
+                            </a>
+                        </li>
+                        <li id='cadinMenu' class='menuBack'>
+                            <a href="http://www.cadin.pr.gov.br/" target="_blank" title='Cadin'>
+                                <center style="width: 90px">
+                                    <img src="/sacsefa/images/cadinIcon.jpg" id="logoCADINICON" alt="Cadin" height="30px" width="100px" style="margin: -15px">                                </center>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="nav navbar-nav navbar-right" class='menuBack'>
+                        <!-- <li id='chromeRedirecionamento' class='menuBack'>
+                            <a href="/sacsefa/chrome/index">
+                                Chrome
+                            </a>
+                        </li> -->
+                        <li class="dropdown menuBack" id='linksUteisMenu'>
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span class="glyphicon glyphicon-link"></span>
+                                Links Úteis<span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="http://www.pr.gov.br" target="_blank">Governo do Estado</a></li>
+                                <li><a href="http://www.imprensaoficial.pr.gov.br" target="_blank">Imprensa Oficial</a></li>
+                                <!-- <li><a href="http://www.fazenda.pr.gov.br/modules/conteudo/conteudo.php?conteudo=330" target="_blank">Secretarias da Fazenda de outros Estados</a></li> -->
+                                <li role="separator" class="divider"></li>
+                                <li><a href="http://www.transparencia.pr.gov.br/pte/home?windowId=68b" target="_blank">Portal de Transparência</a></li>
+                                <li><a href="http://www.fazenda.pr.gov.br/Pagina/Fale-com-o-Ouvidor" target="_blank">Ouvidoria da SEFA</a></li>
+                                <li role="separator" class="divider"></li>
+                                <li><a href="http://www.detran.pr.gov.br/" target="_blank">DETRAN</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+    </div>
+</div>
+<div id="confirmarAtendimentoAction" title="SAC" style='display: none'>
+    <p>
+        Caso a sua dúvida não esteja contemplada nas Perguntas Frequentes,
+        entre em contato conosco através do SAC:
+        <br><br>
+        (41) 3200-5009 (celular ou fixo)
+        <br />
+        0800-041-1528 (apenas fixo).<br>
+        Atendimento de segunda a sexta-feira das 7 às 19 horas.
+        <br><br>
+        Ou, se preferir, envie sua dúvida por escrito pelo
+        <a href="http://www.fazenda.pr.gov.br/webservices/sefa/servicos" target="_blank">Fale Conosco.</a>
+    </p>
+</div>
+<script>
+    $(document).ready(function() {
+        var menuAtivo = 'paginaInicialMenu';
+        $('li').each(function(key, element) {
+            if ($(this).attr('id') != undefined) {
+                $(this).removeClass('active');
+                if ($(this).attr('id') == menuAtivo) {
+                    $(this).addClass('active');
+                }
+            }
+        });
+
+        $('#atendimentoLink').click(function() {
+            $("#confirmarAtendimentoAction").dialog({
+                resizable: false,
+                height: "auto",
+                width: 550,
+                modal: true,
+                buttons: {
+                    "Perguntas Frequentes": function() {
+                        window.location.href = "/sacsefa/portal/index";
+                    }
+                }
+            });
+        });
+
+    });
+</script>        </header>
+        <div class="container-fluid" role="main">
+                        <div class="container-fluid al">
+                <div class="row">
+                    <div class="col-sm-4" style="border-right: 1px dashed lightgray">
+                        <div class="maincontent">
+    <h4 id="procurandoTitleLayout"><b>O que você está procurando ?</b></h4>
+    <form action="/sacsefa/portal/procurar" id="formProcurarPerguntasFrequentes" method="post">    <div class="form-group">
+        <input type="text" class="form-control" id="palavrasChave" name="palavrasChave" placeholder="Digite sua busca" data-toggle="popover">
+    </div>
+    <div class="form-group">
+        <label for="tpProcurar">Opções para Busca</label><br>
+        <div class="radio" id="procurarRadioGroup">
+            <label for="opcaoNormalPalavrasChave" style="margin: 0px 0px 0px 20px" id="opcaoNormalPalavrasChaveLabel">
+                <input style="margin-top: 0px" type="radio" name="tpProcurar" value="qualquer" id="opcaoNormalPalavrasChave">
+                Contendo Qualquer Palavra
+            </label>
+            <br>
+            <label for="opcaoExataPalavrasChave" style="margin: 0px 0px 0px 20px;" id="opcaoExataPalavrasChaveLabel">
+                <input style="margin-top: 0px" type="radio" name="tpProcurar" value="exata" id="opcaoExataPalavrasChave" checked>
+                Contendo Exatamente a Expressão
+            </label>
+            <br>
+            <label for="opcaoInteiroPalavrasChave" style="margin: 0px 0px 0px 20px" id="opcaoInteiroPalavrasChaveLabel">
+                <input style="margin-top: 0px" type="radio" name="tpProcurar" value="inteiro" id="opcaoInteiroPalavrasChave">
+                Contendo Todas as Palavras
+            </label>
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="idReferente">Referente a:</label>
+        <select id="idReferente" name="idReferente" class="form-control">
+	<option value="">Selecione uma referência...</option>
+	<option value="49">ADRC-ST </option>
+	<option value="1">AIDF</option>
+	<option value="3">Arquivos Magnéticos</option>
+	<option value="5">Auto de Infração e PAF</option>
+	<option value="4">Autorregularização</option>
+	<option value="34">CADIN</option>
+	<option value="47">CTe </option>
+	<option value="6">Cadastro de Contribuintes de ICMS</option>
+	<option value="7">Certidões</option>
+	<option value="51">Combustíveis</option>
+	<option value="57">Confia Paraná</option>
+	<option value="8">Contabilista</option>
+	<option value="58">DC-e - Declaração de Conteúdo Eletrônica</option>
+	<option value="61">DEIM - Sistema de Desembaraço Eletrônico de Importação</option>
+	<option value="48">DEVEC - Declaração de Valor de Aquisição de Energia Elétrica</option>
+	<option value="12">DIFAL</option>
+	<option value="11">DeSTDA</option>
+	<option value="44">Decretos 442/2015 e 953/2015</option>
+	<option value="43">Devolução de Mercadorias por Pessoa Física ou Pessoa Jurídica não Contribuinte do ICMS</option>
+	<option value="38">EFD - Valor Adicionado</option>
+	<option value="14">EFD/ICMS</option>
+	<option value="15">Energia Elétrica e Serviços de Comunicação</option>
+	<option value="16">FECOP</option>
+	<option value="17">GIA</option>
+	<option value="55">Guias de Recolhimento</option>
+	<option value="56">IBS/CBS</option>
+	<option value="18">IPVA</option>
+	<option value="60">ITCMD</option>
+	<option value="42">Isenção de ICMS na Aquisição de Veículo Novo</option>
+	<option value="53">Leilão</option>
+	<option value="20">NFAe</option>
+	<option value="21">NFAe - Orientações para MEI</option>
+	<option value="22">NFCe</option>
+	<option value="50">NFF - Aplicativo Nota Fiscal Fácil</option>
+	<option value="23">NFe</option>
+	<option value="62">NFe ABI - Nota Fiscal Eletrônica de Alienação de Bens Imóveis</option>
+	<option value="24">Parcelamentos</option>
+	<option value="45">Produtor Rural</option>
+	<option value="59">Programa Regulariza Paraná - IAT</option>
+	<option value="35">Protesto de Dívidas Ativas</option>
+	<option value="28">ROe</option>
+	<option value="26">Receita/PR</option>
+	<option value="27">Restituição de Tributos</option>
+	<option value="29">SISCRED</option>
+	<option value="39">SPED-Fiscal</option>
+	<option value="46">Simples Nacional</option>
+	<option value="30">Substituição Tributária e Contribuintes de outra UF</option>
+	<option value="37">Transporte </option>
+	<option value="25">UPD - Processamento de Dados</option>
+	<option value="33">Veículos</option>
+</select>    </div>
+    <div class="form-group">
+        <label for="idAssunto">Assunto:</label>
+        <select id='idAssunto' name='idAssunto' class="form-control" disabled="true">
+            <option value=''>...</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <center>
+            <button type="submit" class="btn btn-primary" style="width: 50%">
+                <span class="glyphicon glyphicon-search"></span> Procurar
+            </button>
+            <button type="button" class="btn btn-default" style="width: 48%" onclick="javascript:location.href = '/sacsefa/portal/index';">
+                <span class="glyphicon glyphicon glyphicon-refresh"></span> Limpar Filtros
+            </button>
+        </center>
+    </div>
+    </form>    <hr>
+    <a href="/sacsefa/agendamento/index" class='linkNoDecoration'>
+        <div class="panel panel-default sideBlock" id='agendamentoPanelInfo'>
+            <div class="fontFamilyRoboto sideBlockAdjust">
+                <h4><b>Agendamento</b></h4>
+            </div>
+        </div>
+    </a>
+    <a href="/sacsefa/faleconosco/index" class='linkNoDecoration'>
+        <div class="panel panel-default sideBlock" id='faleConoscoPanelInfo'>
+            <div class="fontFamilyRoboto sideBlockAdjust">
+                <h4><b>Fale Conosco</b></h4>
+            </div>
+        </div>
+    </a>
+    <a href="https://linktr.ee/receitaestadual" class='linkNoDecoration' target="_blank">
+        <div class="panel panel-default sideBlock" id='appReceitaPR'>
+            <div class="fontFamilyRoboto sideBlockAdjust">
+                <h4><b>Aplicativo Receita Paraná</b></h4>
+            </div>
+        </div>
+    </a>
+    <!-- <a href="/sacsefa/agendamento/cascavel" class='linkNoDecoration'>
+        <div class="panel panel-default sideBlock" id='agendamentoCascavelPanelInfo'>
+            <div class="fontFamilyRoboto sideBlockAdjust">
+                <h4><b>Agendamento - Outros Serviços</b></h4>
+            </div>
+        </div>
+    </a> -->
+    <a href="http://www.fazenda.pr.gov.br/Pagina/Legislacao-Tributaria" class='linkNoDecoration' target="_blank">
+        <div class="panel panel-default sideBlock" id='legislacaoPanelInfo'>
+            <div class="fontFamilyRoboto sideBlockAdjust">
+                <h4><b>Legislação</b></h4>
+            </div>
+        </div>
+    </a>
+    <a href="http://www.arinternet.pr.gov.br/portalsefa/_l_DownloadLegislacao2.asp?eTpDoc=16&eTpPer=9&eDtPublicacaoIni=&eDtPublicacaoFim=&eNrDocumento=&eAnoDocumento=&eTpMod=1" class='linkNoDecoration' target="_blank">
+        <div class="panel panel-default sideBlock" id='consultasTributariasPanelInfo'>
+            <div class="fontFamilyRoboto sideBlockAdjust">
+                <h4><b>Consultas Tributárias</b></h4>
+            </div>
+        </div>
+    </a>
+    <a href="http://pdp.fazenda.pr.gov.br/pdp/" class='linkNoDecoration' target="_blank">
+        <div class="panel panel-default sideBlock" id='unidadesAtendimentoPanelInfo'>
+            <div class="fontFamilyRoboto sideBlockAdjust">
+                <h4><b>Unidades de Atendimento</b></h4>
+            </div>
+        </div>
+    </a>
+    <div class="panel panel-default" id='sacPanelInfo'>
+        <a href="http://www.fazenda.pr.gov.br/Pagina/Canais-de-atendimento" target="blank" class='linkNoDecoration'>
+            <div class="panel-body fontFamilyRoboto sideBlockSAC">
+                <h4 style="text-align: center"><b>SAC</b></h4>
+                <p style="text-align: center;">
+                    <small>Servi&ccedil;o de Atendimento ao Cidad&atilde;o</small>
+                </p>
+                <p style="text-align: center;">
+                    (41) 3200-5009 (celular ou fixo)
+                    <br />
+                    0800-041-1528 (apenas fixo)
+                    <br />
+                    <br />
+                    De segunda a sexta-feira das 7h às 19h
+                    <br />
+                </p>
+                <p style="text-align: center;">
+                    <img src="/sacsefa/images/horariosSAC.JPG" id="hrsSACIMG" alt="Horários de Pico SAC" style="width: 95%;">                </p>
+            </div>
+        </a>
+    </div>
+    <hr>
+</div>
+<div style='display: none;' id='popoverHtmlTitle'>
+    <div style="width:400px">
+        <center><b><span class="formspaninfo" id='popoverHtmlTitleText'></span></b></center>
+    </div>
+</div>
+<script type="text/javascript">
+    $(document).ready(function() {
+
+        $("#palavrasChave").popover({
+            title: '<div style="width:400px; height: 10px; margin:-5px 0px 0px 30px"><center><b><h4 class="formspaninfo">Como usar a Busca</h4></b></center></div>',
+            html: true,
+            trigger: 'focus',
+        });
+        var textPalavraChave = '<p style="text-align:justify">Este filtro irá pesquisar as palavras digitadas de acordo com as opções de busca abaixo.</p>';
+        $("#palavrasChave").attr('data-content', textPalavraChave);
+
+        $("#opcaoNormalPalavrasChaveLabel").popover({
+            title: '<div style="width:400px; height: 10px; margin:-5px 0px 0px 30px"><center><b><h4 class="formspaninfo">Contendo Qualquer Palavra-Chave</h4></b></center></div>',
+            html: true,
+            trigger: 'hover',
+            container: '#main-content'
+        });
+        var textQualquerPalavra = '<p style="text-align:justify">Para encontrar uma pergunta/resposta que contenha <b>qualquer</b> dos termos pesquisados. Ex.: crédito tributário. A busca retorna “crédito” ou “tributário”</p>';
+        $("#opcaoNormalPalavrasChaveLabel").attr('data-content', textQualquerPalavra);
+
+        $("#opcaoExataPalavrasChaveLabel").popover({
+            title: '<div style="width:400px; height: 10px; margin:-5px 0px 0px 30px"><center><b><h4 class="formspaninfo">Contendo Exatamente a Palavra-Chave</h4></b></center></div>',
+            html: true,
+            trigger: 'hover',
+            container: '#main-content'
+        });
+        var textTermoExato = '<p style="text-align:justify">Para encontrar uma pergunta/resposta que contenha <b>exatamente</b> o termo pesquisado. Ex: crédito tributário – a busca será nessa ordem.</p>';
+        $("#opcaoExataPalavrasChaveLabel").attr('data-content', textTermoExato);
+
+        $("#opcaoInteiroPalavrasChaveLabel").popover({
+            title: '<div style="width:400px; height: 10px; margin:-5px 0px 0px 30px"><center><b><h4 class="formspaninfo">Contendo Toda a Palavra-Chave</h4></b></center></div>',
+            html: true,
+            trigger: 'hover',
+            container: '#main-content'
+        });
+        var textTodaPalavra = '<p style="text-align:justify">Para encontrar uma pergunta/resposta que contenha <b>todos</b> os termos pesquisados em qualquer ordem. Ex: crédito tributário. A busca retorna “crédito” e “tributário” em uma mesma pergunta/resposta.</p>';
+        $("#opcaoInteiroPalavrasChaveLabel").attr('data-content', textTodaPalavra);
+
+        $("#idReferente").popover({
+            title: '<div style="width:400px"><center><b><h4 class="formspaninfo">Referente</h4></b></center></div>',
+            html: true,
+            trigger: 'focus',
+        });
+        var textReferente = '<p style="text-align:justify">O filtro de <span class="formspaninfo"><b>Referente</b></span> é uma lista ';
+        textReferente += 'de todos os temas disponíveis para pesquisa</p><hr><p style="text-align:justify">';
+        textReferente += '<b>Por exemplo:</b> <u>AIDF</u><br>Trará todos as perguntas frequentes dos assuntos que este tema possa abordar ';
+        textReferente += 'dentre eles Inutilização de Documentos Fiscais e outros</p><hr><p style="text-align:justify">';
+        textReferente += 'Quando é selecionado um item neste filtro, o outro filtro abaixo <span class="formspaninfo"><b>Assunto</b></span> ';
+        textReferente += 'é carregado com os assuntos referentes</p>';
+        $("#idReferente").attr('data-content', textReferente);
+
+        $("#idAssunto").popover({
+            title: '<div style="width:400px"><center><b><h4 class="formspaninfo">Assunto</h4></b></center></div>',
+            html: true,
+            trigger: 'focus',
+        });
+        var textAssunto = '<p style="text-align:justify">O filtro de <span class="formspaninfo"><b>Assunto</b></span> é uma lista ';
+        textAssunto += 'de todos os assuntos relacionados ao filtro <span class="formspaninfo"><b>Referente</b></span> selecionado acima</p><hr>';
+        textAssunto += '<p style="text-align:justify"><b>Por exemplo:</b> Ao selecionar AIDF no filtro <span class="formspaninfo"><b>Referente</b></span>, neste filtro será ';
+        textAssunto += 'carregado todos os assuntos disponíveis sobre AIDF, dentre eles <u>Inutilização de Documentos Fiscais</u>, que quando selecionado ';
+        textAssunto += 'e pesquisado, trará todos as perguntas frequentes sobre este assunto e referência</p>';
+        $("#idAssunto").attr('data-content', textAssunto);
+
+        $("#legislacaoPanelInfo").popover({
+            html: true,
+            trigger: 'hover',
+            placement: 'right'
+        });
+        var textLegislação = '<p style="width:400px;text-align:justify">Saiba mais sobre a legislação do Estado do Paraná.</p>';
+        $("#legislacaoPanelInfo").attr('data-content', textLegislação);
+
+        $("#agendamentoPanelInfo").popover({
+            html: true,
+            trigger: 'hover',
+            placement: 'right'
+        });
+        var textAgendamento = '<p style="width:400px;text-align:justify">Clique para agendar atendimento.</p>';
+        $("#agendamentoPanelInfo").attr('data-content', textAgendamento);
+
+        $("#faleConoscoPanelInfo").popover({
+            html: true,
+            trigger: 'hover',
+            placement: 'right'
+        });
+
+        $("#faleConoscoPanelInfo").attr('data-content', '<p style="width:400px;text-align:justify">Envie sua dúvida por escrito.</p>');
+
+
+        $("#appReceitaPR").popover({
+            html: true,
+            trigger: 'hover',
+            placement: 'right'
+        });
+        $("#appReceitaPR").attr('data-content', '<p style="width:400px;text-align:justify">Baixe o APP de Serviços Rápidos da Receita Estadual.</p>');
+
+        $("#agendamentoCascavelPanelInfo").popover({
+            html: true,
+            trigger: 'hover',
+            placement: 'right'
+        });
+        var textAgendamentoCascavel = '<p style="width:400px;text-align:justify">Clique para agendar atendimento.</p>';
+        $("#agendamentoCascavelPanelInfo").attr('data-content', textAgendamentoCascavel);
+
+        $("#consultasTributariasPanelInfo").popover({
+            html: true,
+            trigger: 'hover',
+            placement: 'right'
+        });
+        var textConsultasTributarias = '<p style="width:400px;text-align:justify">Respostas de Consultas Tributárias</p>';
+        $("#consultasTributariasPanelInfo").attr('data-content', textConsultasTributarias);
+
+        $("#unidadesAtendimentoPanelInfo").popover({
+            html: true,
+            trigger: 'hover',
+            placement: 'right'
+        });
+        var textUnidadesAtendimento = '<p style="width:400px;text-align:justify">Obtenha informações sobre localização e horários de atendimento das Repartições da Receita Estadual do Paraná.<p>';
+        $("#unidadesAtendimentoPanelInfo").attr('data-content', textUnidadesAtendimento);
+        $("#unidadesAtendimentoPanelInfo").attr('data-toogle', 'popover');
+
+        $("#idReferente").on('change', function() {
+            if ($(this).val() == '' || $(this).val() == undefined) {
+                $("#idAssunto").html("<option value='' >...</option>");
+                $("#idAssunto").prop('disabled', true);
+                $('#procurarAssunto').html('Para procurar por um assunto, selecione algo no campo referente acima');
+            } else {
+                listarAssuntoPorReferencia($(this).val(), $("#idReferente option:selected").text());
+                $("#idAssunto").prop('disabled', false);
+                $('#procurarAssunto').html('Procurar filtrando por um assunto <b>(' + $("#idReferente option:selected").text() + ')</b> específico');
+            }
+        });
+
+        $('#idReferente').keypress(function(e) {
+            if (e.keyCode === 13 && $(this).val() != '' && $(this).val() != undefined) {
+                $('#formProcurarPerguntasFrequentes').submit();
+            }
+        });
+
+        $('#idAssunto').keypress(function(e) {
+            if (e.keyCode === 13 && $(this).val() != '' && $(this).val() != undefined) {
+                $('#formProcurarPerguntasFrequentes').submit();
+            }
+        });
+
+        adicionarSeparadorCategoriaSelect('#idReferente', 'Selecione uma referência...');
+        if ($("#idReferente").val() != '' && $("#idReferente").val() != undefined) {
+            listarAssuntoPorReferencia($("#idReferente").val(), $("#idReferente option:selected").text());
+            $("#idAssunto").prop('disabled', false);
+            $('#procurarAssunto').html('Procurar filtrando por um assunto <b>(' + $("#idReferente option:selected").text() + ')</b> específico');
+        }
+
+        $('#formProcurarPerguntasFrequentes').submit(function() {
+            if ($('#palavrasChave').val() != '' && $('#palavrasChave').val().length < 3) {
+                alert('Para pesquisar por palavras-chave, digite no mínimo 3 caracteres e tente novamente.');
+                return false;
+            }
+        });
+
+    });
+</script>                    </div>
+                    <div class="col-sm-8" id='main-content'>
+                        <div class="maincontent">
+    <div class="container-fluid" id="resultadoBusca">
+        <center><h2 class="titleLayout">Perguntas Frequentes</h2></center>
+        <div class="row">
+            <div class="col-sm-8">
+                <h3 class="subtitleLayout">Referente a: IBS/CBS</h3>
+            </div>
+            <div class="col-sm-4">
+                <button type="button" class="btn btn-info buttonExpandCollapseAction" style='width: 250px'>
+                    <span id="spanExpandCollapse" class="glyphicon glyphicon-collapse-down"></span> Expandir Perguntas Frequentes
+                </button>
+            </div>
+        </div>
+        <div class="blockAssuntosReferentes">
+    <div id="accordionAssunto" role="tablist" aria-multiselectable="true">
+        <div class="card">
+            <div class="card-header" role="tab" id="headPanel337">
+                <h5 class="mb-0">
+                    <a class='linkActionPanel collapsed' data-toggle="collapse" data-parent="#accordionAssunto" href="#collapsePanel337" aria-expanded="false" aria-controls="collapsePanel337">
+                        <h4 referenteAssuntoPerguntaContrast style="color: #0073e6"><b>Aspectos Gerais</b></h4>
+                    </a>
+                </h5>
+            </div>
+
+            <div id="collapsePanel337" class="collapsed collapse" role="tabpanel" aria-labelledby="headPanel337">
+                <div class="card-block"><div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+    <div class="panel panel-default">
+        <div class="panel-heading perguntaFrequentePanelHeader customPanelHeading" role="tab" id="heading2647">
+            <h4 class="panel-title">
+
+                <a class="expandirRetrairAction collapsed" role="button" data-toggle="collapse" href="#collapse2647" 
+                   aria-expanded="false" aria-controls="collapse2647">
+
+                    <div class="row">
+                        <div class="col-md-10">
+                            <h4 style="color: #0073e6" class='referenteAssuntoPerguntaContrast'>
+                                Os valores do IBS e da CBS integrarão a base de cálculo do ICMS em 2026?                            </h4>
+                        </div>
+                        <div class="col-md-2 text-right">
+                            <small>
+                                <b>Pergunta Nº 2647</b> 
+                            </small>
+                        </div>
+                    </div>
+                </a>
+            </h4>
+        </div>
+    </div>
+    <div id="collapse2647" class="panel-collapse collapse expandirRetrairAction" 
+         role="tabpanel" aria-labelledby="heading2647" 
+         aria-expanded="false" >
+        <div class="panel-body perguntaFrequentePanelBody">
+            <div class="row">    
+                <div class="col-md-12">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <small>
+                                <b>
+                                    Referente: IBS/CBS                                </b>
+                            </small>    
+                        </div>
+                        <div class="col-md-6 text-right">
+                            <small>
+                                <b>
+                                    Assunto: Aspectos Gerais                                </b>
+                            </small>
+                        </div>
+                        <hr>
+                    </div>
+                    <small>
+                        <b>
+
+                        </b>
+                    </small>
+                    <p style="text-align: justify;">
+                        Não. No exercício de 2026, não haverá aumento de carga tributária para o contribuinte em decorrência do IBS ou da CBS, independentemente de haver ou não o recolhimento desses tributos.<br>Em razão disso, os valores correspondentes ao IBS e à CBS não integrarão a base de cálculo do ICMS em 2026. Nesse período, a base de cálculo do ICMS continuará considerando a contribuição ao PIS e à COFINS por suas alíquotas integrais, sem qualquer acréscimo relacionado ao novo sistema.<br>Nos termos dos artigos 343 e 346, c/c inciso III do artigo 348 da LC nº 214/2025, as alíquotas de teste serão:<br>IBS: 0,1%<br>CBS: 0,9%<br>O § 1º do artigo 348 dispensa o recolhimento do IBS e da CBS pelos contribuintes que cumprirem corretamente as obrigações acessórias.<br>Além disso, conforme o inciso I do artigo 348 da LC nº 214/2025, nos casos em que houver recolhimento, os valores pagos deverão ser integralmente compensados mediante redução equivalente do PIS e da COFINS, neutralizando qualquer impacto financeiro.                    </p>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+    <div class="panel panel-default">
+        <div class="panel-heading perguntaFrequentePanelHeader customPanelHeading" role="tab" id="heading2854">
+            <h4 class="panel-title">
+
+                <a class="expandirRetrairAction collapsed" role="button" data-toggle="collapse" href="#collapse2854" 
+                   aria-expanded="false" aria-controls="collapse2854">
+
+                    <div class="row">
+                        <div class="col-md-10">
+                            <h4 style="color: #0073e6" class='referenteAssuntoPerguntaContrast'>
+                                Os valores do IBS e da CBS integrarão a base de cálculo do ICMS a partir de 2027?                            </h4>
+                        </div>
+                        <div class="col-md-2 text-right">
+                            <small>
+                                <b>Pergunta Nº 2854</b> 
+                            </small>
+                        </div>
+                    </div>
+                </a>
+            </h4>
+        </div>
+    </div>
+    <div id="collapse2854" class="panel-collapse collapse expandirRetrairAction" 
+         role="tabpanel" aria-labelledby="heading2854" 
+         aria-expanded="false" >
+        <div class="panel-body perguntaFrequentePanelBody">
+            <div class="row">    
+                <div class="col-md-12">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <small>
+                                <b>
+                                    Referente: IBS/CBS                                </b>
+                            </small>    
+                        </div>
+                        <div class="col-md-6 text-right">
+                            <small>
+                                <b>
+                                    Assunto: Aspectos Gerais                                </b>
+                            </small>
+                        </div>
+                        <hr>
+                    </div>
+                    <small>
+                        <b>
+
+                        </b>
+                    </small>
+                    <p style="text-align: justify;">
+                        Sim. A partir do ano de 2027 os valores relativos ao IBS e à CBS integrarão a base de cálculo do ICMS, por comporem o valor da operação.<br>A partir do valor da mercadoria sem tributos, acrescido do Imposto Seletivo, quando devido, calcula-se o IBS e a CBS "por fora" e, sobre a soma do montante obtido, deve ser aplicada a alíquota efetiva do ICMS "por dentro" para a determinação da base de cálculo.<br><br><b>Exemplo simplificado</b><br>Considere-se uma operação sem incidência de Imposto Seletivo:<br><br><b>Informação</b><br>Preço do produto sem ICMS, IBS e CBS = R$ 100,00<br>Alíquota do IBS (estadual  municipal) = 0,10%<br>Alíquota da CBS = 8,70%*<br>Alíquota do ICMS = 12,00%<br>* Alíquota da CBS utilizada exclusivamente para fins exemplificativos.<br><br><b>1. Cálculo do IBS</b><br>R$ 100,00 × 0,10% = <b>R$ 0,10</b><br><br><b>2. Cálculo da CBS</b><br>R$ 100,00 × 8,70% = <b>R$ 8,70</b><br><br><b>3. Cálculo do ICMS</b><br>Primeiramente, somam-se ao valor básico da operação os valores do IBS e da CBS:<br>R$ 100,00 mais R$ 0,10 mais R$ 8,70 = <b>R$ 108,80</b><br>Em seguida, obtém-se a base de cálculo do ICMS:<br>Base de cálculo do ICMS = R$ 108,80 ÷ (1 - 12%) = <b>R$ 123,64</b><br>Finalmente, calcula-se o ICMS:<br><b>ICMS = R$ 123,64 × 12%<br>ICMS = R$ 14,84</b><br>Portanto, nesse exemplo, o valor do ICMS da operação será de <b>R$ 14,84</b>.<br><br>O exemplo apresentado aplica-se aos contribuintes que apuram o ICMS pelo Regime Normal.<br><br>Fonte: Setor Consultivo SEFA/PR, Consulta nº 48/2026.                    </p>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>                </div>
+            </div>
+        </div>
+    </div>
+</div>    </div>
+</div>
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('.buttonExpandCollapseAction').click(function () {
+            var html = $(this).html().toString();
+            var actionType = '';
+            if (html.indexOf('Expandir Perguntas Frequentes') > -1) {
+                actionType = 'open';
+                $(this).html('<span id="spanExpandCollapse" class="glyphicon glyphicon-collapse-up"></span> Retrair Perguntas Frequentes');
+            } else if (html.indexOf('Retrair Perguntas Frequentes') > -1) {
+                actionType = 'close';
+                $(this).html('<span id="spanExpandCollapse" class="glyphicon glyphicon-collapse-down"></span> Expandir Perguntas Frequentes');
+            }
+            $('.linkActionPanel').each(function () {
+                if ($(this).attr('aria-expanded') == 'false' && actionType == 'open') {
+                    $(this).click();
+                    $(this).attr('aria-expanded', 'true');
+                } else if ($(this).attr('aria-expanded') == 'true' && actionType == 'close') {
+                    $(this).click();
+                    $(this).attr('aria-expanded', 'false');
+                }
+            });
+            $('.expandirRetrairAction').each(function () {
+                if ($(this).attr('aria-expanded') == 'false' && actionType == 'open') {
+                    $(this).click();
+                } else if ($(this).attr('aria-expanded') == 'true' && actionType == 'close') {
+                    $(this).click();
+                }
+            });
+            
+            $('.linkActionPanel').attr('aria-expanded', (actionType == 'open'? 'true': 'false'));
+            $('.expandirRetrairAction').attr('aria-expanded', (actionType == 'open'? 'true': 'false'));
+        });
+    });
+</script>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer id="footer">
+            <div class="container-fluid al">
+    <div class="panel-footer fontFamilyRoboto">
+
+        <div class="row">
+            <div class="col-sm-3">
+                <!-- <address class="adr">
+                    <p style="text-align: center">
+                        <span class="tel"></span>
+                        <a href="http://maps.google.com.br/maps?q=Av.+Vicente+Machado,+445&amp;hl=pt-BR&amp;ie=UTF8&amp;sll=-14.239424,-53.186502&amp;sspn=39.218169,107.138672&amp;vpsrc=0&amp;hnear=Av.+Vicente+Machado,+445+-+Centro,+Curitiba+-+Paran%C3%A1,+80420-010&amp;t=m&amp;z=16" 
+                           title="Localize no mapa" target="_blank" class="linkNoDecoration">
+                                                           <br>
+                            <span class="street-address">Av. Vicente Machado, 445 - Centro</span>
+                            <br>
+                            <span class="postal-code">80.420-010</span> - 
+                            <span class="locality">Curitiba</span> - 
+                            <span title="Paraná" class="region">PR</span>
+                        </a>
+                    </p>
+                </address> -->
+
+            </div>
+            <div class="col-sm-1">
+
+            </div>
+            <div class="col-sm-5">
+                <center>
+                    <p style="margin: revert">
+                        © 
+                        <span class="fn org">
+                            <b>
+                                Secretaria de Estado da Fazenda - SEFA - 2026                            </b>
+                        </span>
+                    </p>
+                </center>
+            </div>
+            <div class="col-sm-1">
+
+            </div>
+            <div class="col-sm-2">
+                <div class="logos" style="display: grid; grid-template-columns: 1fr; width: 100%; justify-content: center; align-content: start;">
+                    <a href="http://www.celepar.pr.gov.br/" target="_blank" title="url">
+                        <img src="https://www.pr.gov.br/logos/celepar/logo-celepar-h.svg" id="logoCELEPARIMG" width="130" height="50" alt="Desenvolvido pela Celepar" title="Desenvolvido pela Celepar">                    </a>
+                </div>
+            </div>
+            <p></p> 
+        </div>
+    </div>
+</div>        </footer>
+    </body>
+</html>
