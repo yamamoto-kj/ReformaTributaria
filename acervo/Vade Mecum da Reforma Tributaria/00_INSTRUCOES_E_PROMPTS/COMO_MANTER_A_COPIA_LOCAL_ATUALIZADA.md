@@ -1,6 +1,6 @@
 # Como manter a cópia local atualizada
 
-A versão em vigor está sempre no topo do `📌_ATUALIZACOES_E_CHANGELOG.md`, com a lista dos arquivos que entraram, mudaram ou saíram. Os IDs das pastas no Google Drive não mudam entre versões: cada atualização troca os arquivos dentro das mesmas pastas.
+A versão em vigor está sempre no topo do `atualizacoes-e-changelog.md`, com a lista dos arquivos que entraram, mudaram ou saíram. Os IDs das pastas no Google Drive não mudam entre versões: cada atualização troca os arquivos dentro das mesmas pastas.
 
 ## Como conferir se o seu computador recebeu a versão
 

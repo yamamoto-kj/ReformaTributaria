@@ -587,7 +587,7 @@ IR e CSLL, PIS/Cofins, IPI, IOF, contribuições previdenciárias e a terceiros,
 
 - `01_IMPOSTO_DE_RENDA_E_CSLL/decreto-lei-1598-1977-lucro-real.md`: Decreto-Lei 1.598/1977 (legislação do imposto sobre a renda; lucro real)
 - `01_IMPOSTO_DE_RENDA_E_CSLL/in-rfb-2350-2026-irrf-remessas-ao-exterior.md`: Instrução Normativa RFB 2.350/2026 (altera a IN RFB 1.645/2016: IRRF sobre remessas ao exterior)
-- `01_IMPOSTO_DE_RENDA_E_CSLL/in-rfb-2351-2026-csll-regras-globais-gloBE.md`: Instrução Normativa RFB 2.351/2026 (altera a IN RFB 2.228/2024: CSLL e as regras globais contra a erosão da base)
+- `01_IMPOSTO_DE_RENDA_E_CSLL/in-rfb-2351-2026-csll-regras-globais-globe.md`: Instrução Normativa RFB 2.351/2026 (altera a IN RFB 2.228/2024: CSLL e as regras globais contra a erosão da base)
 - `01_IMPOSTO_DE_RENDA_E_CSLL/instrucao-normativa-rfb-no-1037-de-4-de-junho-de-2010.md`: Instrução Normativa RFB nº 1037, de 4 de junho de 2010
 - `01_IMPOSTO_DE_RENDA_E_CSLL/instrucao-normativa-rfb-no-1234-de-11-de-janeiro-de-2012.md`: Instrução Normativa RFB nº 1234, de 11 de janeiro de 2012
 - `01_IMPOSTO_DE_RENDA_E_CSLL/instrucao-normativa-rfb-no-1455-de-6-de-marco-de-2014.md`: Instrução Normativa RFB nº 1455, de 6 de março de 2014
