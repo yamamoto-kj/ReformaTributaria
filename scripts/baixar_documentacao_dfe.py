@@ -46,7 +46,8 @@ NFE_SECOES = [
     ("Documentos/Diversos", "/NJarYc9nus="),
 ]
 SVRS = "https://dfe-portal.svrs.rs.gov.br"
-SVRS_TIPOS = {"1": "Documentos/Manuais", "2": "Documentos/Schemas", "3": "Documentos/Notas Tecnicas"}
+SVRS_TIPOS = {"1": "Documentos/Manuais", "2": "Documentos/Schemas", "3": "Documentos/Notas Tecnicas",
+              "12": "Documentos/Tabelas", "16": "Documentos/Informes Tecnicos"}
 NFSE_PAGINAS = [
     "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc",
 ]
@@ -267,7 +268,7 @@ def main():
             print(f"NF-e / {secao}: {len(itens)} documentos")
             for sub, titulo, url, post in itens:
                 baixar("NF-e", sub, titulo, url, man, ja, corpo_post=post)
-        for pag, portal in (("Cte", "CT-e"), ("Mdfe", "MDF-e")):
+        for pag, portal in (("Cte", "CT-e"), ("Mdfe", "MDF-e"), ("DFe", "DF-e (SVRS)")):
             itens = links_svrs(pag)
             print(f"{portal}: {len(itens)} documentos")
             for secao, titulo, url in itens:
