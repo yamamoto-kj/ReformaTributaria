@@ -8,7 +8,9 @@ ementa: "Publicada NT que especifica os campos de preenchimento para os contribu
 orgao: "Portal DF-e SVRS (SEFAZ-RS, autorizador nacional)"
 fonte: "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.00.pdf"
 versao_texto: "publicação original"
-situacao: "vigente"
+situacao: "desatualizada"
+versao_vigente: "v1.01, de 02/12/2026"
+versao_vigente_arquivo: "04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas Tecnicas/CTe_Nota_Tecnica_2026_005_SN_v1.01.md"
 palavras_chave:
   - documentos fiscais eletronicos
   - nf-e
@@ -18,6 +20,8 @@ palavras_chave:
   - cbs
   - nota tecnica null 2026
 ---
+
+> **Desatualizada.** A versão vigente é a v1.01, de 02/12/2026: `04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas Tecnicas/CTe_Nota_Tecnica_2026_005_SN_v1.01.md`. Este texto fica como histórico.
 
 # Nota Técnica 2026.005 - Simples Nacional
 
