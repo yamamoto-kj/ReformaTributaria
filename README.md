@@ -85,7 +85,7 @@ Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à r
 
 ### 07_SIMPLES_NACIONAL (62 arquivos)
 
-LC 123/2006 compilada, Resolução CGSN 140/2018 (texto vigente), resoluções CGSN de 2025 e 2026 sobre IBS e CBS e as demais resoluções e atos do CGSN que a Legis tem (pasta resolucoes-e-atos-do-cgsn)
+Em 01_LEIS_COMPLEMENTARES, a LC 123/2006 compilada e a LC 238/2026; em 02_RESOLUCOES_E_ATOS_DO_CGSN, a Resolução CGSN 140/2018 (texto vigente), as resoluções CGSN de 2025 e 2026 sobre IBS e CBS e as demais resoluções e atos do CGSN que a Legis tem
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
@@ -93,16 +93,6 @@ LC 123/2006 compilada, Resolução CGSN 140/2018 (texto vigente), resoluções C
 | www.in.gov.br | 5 | [link](https://www.in.gov.br/web/dou/-/resolucao-n-156-de-29-de-setembro-de-2020-281063233) |
 | normas.leg.br | 2 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-10-21;238) |
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=21&data=14/06/2019&captchafield=firstAccess) |
-
-### 08A_LEIS_ALTERADAS_PELA_REFORMA (64 arquivos)
-
-Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 a 10, cada uma com o dispositivo da reforma e a data de efeito no cabeçalho
-
-| Origem | Arquivos | Exemplo |
-|---|---:|---|
-| normas.leg.br | 62 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:2004-07-23;10925) |
-| www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html) |
-| www.planalto.gov.br | 1 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
 
 ### 08_TRIBUTOS_FEDERAIS (328 arquivos)
 
@@ -123,7 +113,7 @@ IR e CSLL, PIS/Cofins, IPI, IOF, contribuições previdenciárias e a terceiros,
 
 ### 09_PROCESSO_E_ADMINISTRACAO_TRIBUTARIA (52 arquivos)
 
-Regulamento do processo administrativo fiscal, CARF, consulta e compensação, execução fiscal, transação, parcelamento, crimes tributários, mandado de segurança, CPC, Código de Defesa do Contribuinte e, em atos-infralegais, os atos da Receita, do Ministério da Fazenda e da PGFN sobre contencioso, consulta, cobrança, transação e representação fiscal para fins penais
+Regulamento do processo administrativo fiscal, CARF, consulta e compensação, execução fiscal, transação, parcelamento, crimes tributários, mandado de segurança, CPC, Código de Defesa do Contribuinte (em 01_LEIS_DECRETOS_E_REGIMENTOS) e, em 02_ATOS_INFRALEGAIS, os atos da Receita, do Ministério da Fazenda e da PGFN sobre contencioso, consulta, cobrança, transação e representação fiscal para fins penais
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
@@ -142,7 +132,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 
 ### 11_ESTADOS_E_MUNICIPIOS (1335 arquivos)
 
-Por UF: na pasta da UF, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em estado/, as normas estaduais da reforma; na subpasta da capital, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
+Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
@@ -282,15 +272,27 @@ Tabelas de classificação fiscal: TIPI por capítulo (código NCM, Ex, descriç
 | normasinternet2.receita.fazenda.gov.br | 31 |  |
 | normas.leg.br | 7 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2023-10-31;11764) |
 
-Documentos fiscais eletrônicos baixados dos portais: `acervo/Vade Mecum da Reforma Tributaria/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/` (mantidos separadamente).
+Documentos fiscais eletrônicos baixados dos portais: `Acervo/Reforma Tributaria/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/` (mantidos separadamente).
+
+### 14_LEIS_ALTERADAS_PELA_REFORMA (64 arquivos)
+
+Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 a 10, cada uma com o dispositivo da reforma e a data de efeito no cabeçalho
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| normas.leg.br | 62 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:2004-07-23;10925) |
+| www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html) |
+| www.planalto.gov.br | 1 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
 
 ## Jurisprudência Tributária Administrativa (CARF e RFB)
+
+Pasta `Acervo/Reforma Tributaria/15_JURISPRUDENCIA_ADMINISTRATIVA_CARF_E_RFB/`, com roteador, catálogo e prompts próprios em `00_INSTRUCOES_E_PROMPTS/`.
 
 CARF: https://carf.economia.gov.br/ · Receita Federal: https://normasinternet2.receita.fazenda.gov.br/
 
 ## Arquivos originais
 
-Cada original baixado fica ao lado do `.md`. O índice `acervo/Vade Mecum da Reforma Tributaria/_ORIGINAIS.csv` mostra, para cada `.md`, o original, o endereço usado e o resultado.
+Cada original baixado fica ao lado do `.md`. O índice `Acervo/Reforma Tributaria/_ORIGINAIS.csv` mostra, para cada `.md`, o original, o endereço usado e o resultado.
 
 ## Pendências conhecidas
 
