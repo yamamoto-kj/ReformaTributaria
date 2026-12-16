@@ -1,0 +1,299 @@
+# Reforma Tributária: fontes oficiais
+
+Este repositório reúne a legislação da reforma tributária. A URL exata de cada documento está no campo `fonte` do cabeçalho do próprio `.md`.
+
+## Órgãos oficiais
+
+| Órgão | Endereço |
+|---|---|
+| Planalto (Constituição, leis, LCs, decretos, MPs) | https://www.planalto.gov.br/ccivil_03/ |
+| Senado Federal (normas.leg.br, resoluções) | https://normas.leg.br/ e https://legis.senado.leg.br/ |
+| Câmara dos Deputados | https://www2.camara.leg.br/legin/ |
+| Diário Oficial da União | https://www.in.gov.br/ |
+| Comitê Gestor do IBS | https://www.cgibs.gov.br/ |
+| Receita Federal (normas) | https://normasinternet2.receita.fazenda.gov.br/ |
+| CONFAZ | https://www.confaz.fazenda.gov.br/legislacao |
+| Portais de documentos fiscais eletrônicos | https://www.nfe.fazenda.gov.br/portal/ e https://dfe-portal.svrs.rs.gov.br/ |
+| CARF | https://carf.economia.gov.br/ |
+| Siscomex (NCM) | https://portalunico.siscomex.gov.br/ |
+| Conselho Federal de Contabilidade | https://cfc.org.br/ |
+
+## Vade Mecum, pasta por pasta
+
+Origens registradas nos cabeçalhos dos arquivos. O número é a quantidade de `.md` de cada origem.
+
+### 01_CONSTITUICAO_CTN_E_REFORMA (7 arquivos)
+
+Constituição compilada, CTN, EC 132/2023, LC 214/2025, LC 227/2026 e LC 235/2026
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| www.planalto.gov.br | 3 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm) |
+| normas.leg.br | 2 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:emenda.constitucional:2023-12-20;132) |
+| (sem URL) | 1 |  |
+| www.in.gov.br | 1 | [link](https://www.in.gov.br/web/dou/-/lei-complementar-n-239-de-24-de-novembro-de-2026-745996277) |
+
+### 02_REGULAMENTOS_DA_REFORMA (9 arquivos)
+
+Regulamento da CBS (Decreto 12.955/2026) e decretos alteradores, Regulamento do IBS (Resolução CGIBS 6/2026), demais decretos e a MP 1.399/2026 (Imposto Seletivo em 2027)
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| normas.leg.br | 6 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2025-12-26;12799) |
+| www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm) |
+| www.cgibs.gov.br | 1 | [link](https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf) |
+
+### 03_COMITE_GESTOR_DO_IBS (64 arquivos)
+
+Resoluções, portarias, atos conjuntos e atos técnicos conjuntos do Comitê Gestor do IBS (com a Receita Federal)
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| www.cgibs.gov.br | 37 | [link](https://www.cgibs.gov.br/upload/arquivos/202611/23114620-portaria-cgibs-n-13-2026.pdf) |
+| normasinternet2.receita.fazenda.gov.br | 26 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153091/visao/original) |
+| www.sefaz.ba.gov.br | 1 | [link](https://www.sefaz.ba.gov.br/docs/prt/resolucao_no_01_2025_gce_pcg_ibs_11.pdf) |
+
+### 04_RECEITA_FEDERAL_FAZENDA_E_TESOURO_NA_REFORMA (87 arquivos)
+
+Instruções normativas, portarias, soluções de consulta e outros atos da Receita Federal, do Ministério da Fazenda, do Tesouro e do CGSIM sobre a reforma
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| normasinternet2.receita.fazenda.gov.br | 79 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154144/visao/original) |
+| www.in.gov.br | 7 | [link](https://www.in.gov.br/web/dou/-/portaria-cgsim-n-6-de-21-de-outubro-de-2026-740399015) |
+| pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=529&pagina=45&data=22/04/2026&captchafield=firstAccess) |
+
+### 05_DOCUMENTOS_FISCAIS_ELETRONICOS (43 arquivos)
+
+Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito presumido) e resoluções dos documentos fiscais eletrônicos com IBS e CBS
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| www.gov.br | 21 | [link](https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf) |
+| www.nfe.fazenda.gov.br | 16 | [link](https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=PVjdIcA/H2s=) |
+| dfe-portal.svrs.rs.gov.br | 5 | [link](https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.00.pdf) |
+| normasinternet2.receita.fazenda.gov.br | 1 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145343/visao/original) |
+
+### 06_CONFAZ (18 arquivos)
+
+Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à reforma
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| www.confaz.fazenda.gov.br | 15 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
+| www.in.gov.br | 3 | [link](https://www.in.gov.br/web/dou/-/ato-cotepe/icms-n-9-de-24-de-janeiro-de-2024-539623927) |
+
+### 07_SIMPLES_NACIONAL (62 arquivos)
+
+LC 123/2006 compilada, Resolução CGSN 140/2018 (texto vigente), resoluções CGSN de 2025 e 2026 sobre IBS e CBS e as demais resoluções e atos do CGSN que a Legis tem (pasta resolucoes-e-atos-do-cgsn)
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| normasinternet2.receita.fazenda.gov.br | 54 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146769/visao/original) |
+| www.in.gov.br | 5 | [link](https://www.in.gov.br/web/dou/-/resolucao-n-156-de-29-de-setembro-de-2020-281063233) |
+| normas.leg.br | 2 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-10-21;238) |
+| pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=21&data=14/06/2019&captchafield=firstAccess) |
+
+### 08A_LEIS_ALTERADAS_PELA_REFORMA (64 arquivos)
+
+Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 a 10, cada uma com o dispositivo da reforma e a data de efeito no cabeçalho
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| normas.leg.br | 62 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:2004-07-23;10925) |
+| www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html) |
+| www.planalto.gov.br | 1 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
+
+### 08_TRIBUTOS_FEDERAIS (328 arquivos)
+
+IR e CSLL, PIS/Cofins, IPI, IOF, contribuições previdenciárias e a terceiros, ITR, CIDEs e taxas, aduaneiro (com atos da Receita, da Secex e da Gecex), contabilidade e obrigações acessórias (Normas Brasileiras de Contabilidade do CFC, atos do SPED e manuais e leiautes da ECD, ECF, EFD, EFD-Reinf, eSocial e DCTFWeb), regimes especiais
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| www1.cfc.org.br | 115 | [link](https://www1.cfc.org.br/sisweb/SRE/docs/CTG2002.pdf) |
+| normasinternet2.receita.fazenda.gov.br | 87 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133782/visao/original) |
+| normas.leg.br | 77 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:1995-06-20;9065) |
+| www.in.gov.br | 26 | [link](https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.350-de-16-de-novembro-de-2026-744958349) |
+| sped.rfb.gov.br | 9 | [link](http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%c3%a3o%202.1.2.1.pdf) |
+| www.planalto.gov.br | 6 | [link](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm) |
+| www.gov.br | 3 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026-pdf.zip) |
+| www.confaz.fazenda.gov.br | 2 | [link](https://www.confaz.fazenda.gov.br/legislacao/ajustes/2009/AJ_002_09) |
+| pesquisa.in.gov.br | 2 | [link](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=15&data=07/12/2026&totalArquivos=47) |
+| www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2228-1-6-setembro-2001-404188-normaatualizada-pe.html) |
+
+### 09_PROCESSO_E_ADMINISTRACAO_TRIBUTARIA (52 arquivos)
+
+Regulamento do processo administrativo fiscal, CARF, consulta e compensação, execução fiscal, transação, parcelamento, crimes tributários, mandado de segurança, CPC, Código de Defesa do Contribuinte e, em atos-infralegais, os atos da Receita, do Ministério da Fazenda e da PGFN sobre contencioso, consulta, cobrança, transação e representação fiscal para fins penais
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| normasinternet2.receita.fazenda.gov.br | 31 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135413/visao/original) |
+| normas.leg.br | 19 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:2023-11-29;14740) |
+| www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm) |
+
+### 10_NORMAS_GERAIS_DE_ICMS_ISS_E_ITCMD (16 arquivos)
+
+Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Senado sobre alíquotas de ICMS e ITCMD
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
+| www2.camara.leg.br | 4 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
+
+### 11_ESTADOS_E_MUNICIPIOS (1335 arquivos)
+
+Por UF: na pasta da UF, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em estado/, as normas estaduais da reforma; na subpasta da capital, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| www3.sefaz.es.gov.br | 399 | [link](https://www3.sefaz.es.gov.br/legislacao/doc/RITCMD/_FILES_DIRECT_/Dec3469-R.htm) |
+| www.sefaz.mt.gov.br | 323 | [link](http://www.sefaz.mt.gov.br/legislacao/subindice.aspx?id=336) |
+| www.sefaz.pb.gov.br | 128 | [link](https://www.sefaz.pb.gov.br/legislacao/34-leis/64-icms/13798-lei-n-6-379-de-2-de-dezembro-de-1996-atualizada-em-06-09-2023) |
+| aacpdappls.net.ms.gov.br | 75 | [link](https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/448b683bce4ca84704256c0b00651e9d/c9372c5aaa429c1d04258e330040a5c9?OpenDocument) |
+| www.sefaz.rn.gov.br | 63 | [link](https://www.sefaz.rn.gov.br/wp-json/nextcloud/v1/download?filePath=SEFAZ-GOVRN%2FImpostos%2FLegisla%C3%A7%C3%A3o%2FPAT%2FRegulamentos%2FRegulamento%20do%20PAT%20-%20consolidado.doc) |
+| appasp.economia.go.gov.br | 34 | [link](https://appasp.economia.go.gov.br/legislacao/arquivos/Rcte/Anexos/ANEXO_07_Margem_de_Lucro.htm) |
+| legislacao.sef.sc.gov.br | 25 | [link](https://legislacao.sef.sc.gov.br/html/regulamentos/icms/ricms_01_09.htm) |
+| sapl.joaopessoa.pb.leg.br | 24 | [link](https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2026/22731/lc_179_-_23.04.26_-_altera__lc_53_codigo_tributario_-_disponto_sobre_transacoes.pdf) |
+| legislacao.sefin.ro.gov.br | 23 | [link](https://legislacao.sefin.ro.gov.br/documentos/2893) |
+| sistemas.vitoria.es.gov.br | 21 | [link](https://sistemas.vitoria.es.gov.br/atosnormativos/arquivos/agrupadas/1/D13314.PDF) |
+| legislacao.fazenda.sp.gov.br | 14 | [link](https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx) |
+| legisladocexterno.curitiba.pr.gov.br | 14 | [link](https://legisladocexterno.curitiba.pr.gov.br/DownloadAnexo.ashx?id=67766&tipo=pdf) |
+| mbusca.sefaz.ba.gov.br | 11 | [link](http://mbusca.sefaz.ba.gov.br/DITRI/leis/leis_estaduais/legest_1996_7014_icmscomnotas.pdf) |
+| www.sefaz.pe.gov.br | 10 | [link](https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/44650/Para%20Download/Lei10849_92.pdf) |
+| app1.sefaz.mt.gov.br | 9 | [link](https://app1.sefaz.mt.gov.br/sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/c2e26eacd1d0d99a042573cd0040ba91?OpenDocument) |
+| sefaz.ac.gov.br | 9 | [link](https://sefaz.ac.gov.br/2021/?p=12089) |
+| legislacao.sefaz.rs.gov.br | 9 | [link](https://legislacao.sefaz.rs.gov.br/Site/DocumentView.aspx?inpCodDispositive=0&inpDsKeywords=&inpKey=109360) |
+| www2.sefaz.salvador.ba.gov.br | 9 | [link](https://www2.sefaz.salvador.ba.gov.br/storage/9596/IN-08.2025-EMISS%C3%83O-NFS-e.pdf) |
+| legislacaoonline.sefaz.se.gov.br | 7 | [link](https://legislacaoonline.sefaz.se.gov.br/ICMS/Leis/1996/lei3796-96.pdf) |
+| legislacao.prefeitura.sp.gov.br | 7 | [link](https://legislacao.prefeitura.sp.gov.br/instrucao-normativa-secretaria-municipal-da-fazenda-sf-surem-7-de-30-de-julho-de-2026) |
+| fazenda.pbh.gov.br | 7 | [link](https://fazenda.pbh.gov.br/legislacao/formkey.asp?key=542) |
+| sistemas.sefaz.am.gov.br | 6 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
+| sapl.cmm.am.gov.br | 6 | [link](https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2021/3137/lei_n_2833_de_20_dez_2021.pdf) |
+| sapl.boavista.rr.leg.br | 6 | [link](https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/2021/3571/lei_complementar_no019-2021-exe-_dom_5539.pdf) |
+| antigo.sefa.pa.gov.br | 6 | [link](https://antigo.sefa.pa.gov.br/legislacao/interna/lei/lp1996_06017.pdf) |
+| www.saoluis.ma.gov.br | 5 | [link](https://www.saoluis.ma.gov.br/publicos/in_5_2026_20121808.pdf) |
+| www.sefaz.rr.gov.br | 5 | [link](https://www.sefaz.rr.gov.br/downloads/legislacao?file=02%20-%20LEGISLACAO%20ESTADUAL%2F02%20-%20CODIGO%20TRIBUTARIO%20ESTADUAL%20-%20ATUALIZADO%20-%20LEI%20N%2059-93%2FCODIGO%20TRIBUTARIO%20ESTADUAL%20Lei%20n.%20059%20de%2028.12.93%20-%20Atualizado%20at%20MAIO%202025.pdf) |
+| natal.rn.gov.br | 5 | [link](https://natal.rn.gov.br/sefin/legislacao/decreto/decreto11.175_7.pdf) |
+| prefeitura.poa.br | 5 | [link](https://prefeitura.poa.br/sites/default/files/usu_doc/sites/smf/IN%20SMF%202023%20-%2006%20-%20Forma%20de%20acesso%20ao%20ambiente%20da%20NFS-e%20de%20padr%C3%A3o%20nacional%20%28atualizada%20at%C3%A9%20a%20IN%20SMF%2017-2026%29_0.pdf) |
+| alerjln1.alerj.rj.gov.br | 5 | [link](http://alerjln1.alerj.rj.gov.br/CONTLEI.NSF/c8aa0900025feef6032564ec0060dfff/fa1a422b516211130325657a0064293f?OpenDocument) |
+| s3cache.dom.sc.gov.br | 4 | [link](https://s3cache.dom.sc.gov.br/atos/2026/05/1779811665_portaria_n_004.smf.gab.2026.pdf) |
+| www2.rio.rj.gov.br | 4 | [link](http://www2.rio.rj.gov.br/smf/fcet/arquivos/dreg_iss.zip) |
+| recifeemdia.recife.pe.gov.br | 3 | [link](https://recifeemdia.recife.pe.gov.br/sites/default/files/CTM_COMPILADO.pdf) |
+| sigdoc.ap.gov.br | 3 | [link](https://sigdoc.ap.gov.br/public/arquivo/d4fce266-e8ba-4540-a65d-940302f7d456/download) |
+| www.al.to.leg.br | 3 | [link](https://www.al.to.leg.br/arquivos/lei_1287-2001_68306.PDF) |
+| sistemas.sc.gov.br | 2 | [link](https://sistemas.sc.gov.br/cmf/pesquisa/docs/2003/DPMF/DEC2154_03.doc) |
+| cdn.campogrande.ms.gov.br | 2 | [link](https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/29/2017/02/20131003110018.pdf) |
+| www.goiania.go.gov.br | 2 | [link](https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2022/dc_20220915_000003794.html) |
+| macapa.ap.gov.br | 2 | [link](https://macapa.ap.gov.br/portal/wp-content/uploads/2026/01/LEI_COMPLEMENTAR_209_2025_COMPLETA0064.pdf) |
+| www.fazenda.mg.gov.br | 2 | [link](https://www.fazenda.mg.gov.br/export/sites/fazenda/empresas/legislacao_tributaria/ricms_2023_seco/anexox2023seco.pdf) |
+| legislacao.portoalegre.rs.gov.br | 2 | [link](https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/49638/lc1030.pdf) |
+| sapl.portovelho.ro.leg.br | 2 | [link](https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/23694/decreto_no_18.749-2023_regulamenta_o_ctrm.pdf) |
+| dom.pmt.pi.gov.br | 2 | [link](https://dom.pmt.pi.gov.br/admin/upload/DOM2037-A-30032017.pdf) |
+| sapl.al.pi.leg.br | 2 | [link](https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2025/6913/sei_0021691171_lei_8899.pdf) |
+| www.sefaz.ba.gov.br | 2 | [link](https://www.sefaz.ba.gov.br/docs/prt/port_67_de_160525.pdf) |
+| www.sefin.fortaleza.ce.gov.br | 2 | [link](https://www.sefin.fortaleza.ce.gov.br/anexoCT/27/fjkmz54o4.20c1003/pdf/Regulamento%20CTMF%20-%20Consolidado%20at%C3%A9%2026-12-2023%2C%20anotado%20e%20comentado) |
+| legislativo.palmas.to.gov.br | 2 | [link](https://legislativo.palmas.to.gov.br/media/leis/decreto-1667-2018-12-06-23-10-2025-15-48-28.pdf) |
+| portalreformatributaria.sefaz.se.gov.br | 1 | [link](https://portalreformatributaria.sefaz.se.gov.br/wp-content/uploads/2026/08/Portaria-239.2026-Nova-composicao-dos-GTIs.pdf) |
+| leis.alesc.sc.gov.br | 1 | [link](https://leis.alesc.sc.gov.br/ato-normativo/22654) |
+| assets.imprensaoficial.ms.gov.br | 1 | [link](https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/09/01/DO12267_01_09_2026.pdf) |
+| portalfazenda.cuiaba.mt.gov.br | 1 | [link](https://portalfazenda.cuiaba.mt.gov.br/portalfazenda/Assets/Documentos/LeisIptu/1%20-%20Lei%20Complementar%20n%C2%B0%2043%20de%2023%20de%20dezembro%20de%201997.pdf) |
+| gazetamunicipal.cuiaba.mt.gov.br | 1 | [link](https://gazetamunicipal.cuiaba.mt.gov.br/api/editions/viewPdf/11877) |
+| legisla.casacivil.go.gov.br | 1 | [link](https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/118719/pdf) |
+| diario.ac.gov.br | 1 | [link](https://diario.ac.gov.br/download.php?arquivo=KEQxQHI3IyEpRE8xNzk2MjEzMzkwNzUyMy5wZGY=) |
+| legis.ac.gov.br | 1 | [link](https://legis.ac.gov.br/detalhar/2467) |
+| www2.manaus.am.gov.br | 1 | [link](https://www2.manaus.am.gov.br/docs/portal/secretarias/manausatende/DECRETO%206844%20ISSQN%2020.07.2026.pdf) |
+| diariooficial.saoluis.ma.gov.br | 1 | [link](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/13448/-Fbmxs-bX-PrYK3A5hLOEPbA8ftkvW6Z.pdf) |
+| dflegis.df.gov.br | 1 | [link](https://dflegis.df.gov.br/ato.php?p=decreto-18955-de-22-de-dezembro-de-1997) |
+| www.sinj.df.gov.br | 1 | [link](https://www.sinj.df.gov.br/sinj/Diario/f9e8f12c-41e2-3963-943a-1618b28b8d80/DODF%20221%2024-11-2025%20INTEGRA.pdf) |
+| diario.imprensaoficial.al.gov.br | 1 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
+| diof.ro.gov.br | 1 | [link](https://diof.ro.gov.br/data/uploads/2026/11/DOE-25-11-2026.pdf) |
+| www.sefanet.pr.gov.br | 1 | [link](https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/116202602026.pdf) |
+| www.legislacao.pr.gov.br | 1 | [link](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibirImpressao&codAto=372761) |
+| mid.curitiba.pr.gov.br | 1 | [link](https://mid.curitiba.pr.gov.br/2025/00461179.pdf) |
+| sefaz.es.gov.br | 1 | [link](https://sefaz.es.gov.br/Media/GETRI/Informativo%20GETRI%20-%20014.pdf) |
+| www3.al.es.gov.br | 1 | [link](https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEC11552026.html) |
+| diariooficial.vitoria.es.gov.br | 1 | [link](https://diariooficial.vitoria.es.gov.br/ExibirArquivo.aspx?qs=nnmrXIDe5L4hR81FZwDXlD95Q%2FWHOCtXgeCw%2FnRIrFMxQA7S5mwuf0RM3mOCPGtiwqKwtsQd8WTWmli6Dukj2VKFMBBYZObELOM959GHZtPcJTCPzaSmA2cOKZZJNSMI) |
+| sefazlegis.sefaz.ce.gov.br | 1 | [link](https://sefazlegis.sefaz.ce.gov.br/api/openFile?id=aeff1beb-4ed8-4838-a490-d42366231da6) |
+| ibs.sefin.fortaleza.ce.gov.br | 1 | [link](https://ibs.sefin.fortaleza.ce.gov.br/upload/conteudo/3695/flffzfhyt.jqp1381.pdf) |
+| legislacao.fazenda.rj.gov.br | 1 | [link](https://legislacao.fazenda.rj.gov.br/portaria-supcief-no-27-de-13-de-novembro-de-2026/) |
+| diariooficial.palmas.to.gov.br | 1 | [link](https://diariooficial.palmas.to.gov.br/media/diario/3948-11-5-2026-22-52-15.pdf) |
+
+### 12_MATERIAL_DE_APOIO_OFICIAL (217 arquivos)
+
+Páginas, manuais, perguntas e respostas, cartilhas e comunicados oficiais (RFB, MF, CGIBS, secretarias de Fazenda e prefeituras) e os pronunciamentos do Comitê de Pronunciamentos Contábeis (CPC), comitê privado cuja força normativa vem da NBC do CFC. Não é norma
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| s3.sa-east-1.amazonaws.com | 86 | [link](https://s3.sa-east-1.amazonaws.com/static.cpc.aatb.com.br/Documentos/591_OCPC%2009.pdf) |
+| www.gov.br | 23 | [link](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/piloto-da-reforma-tributaria-do-consumo) |
+| ibsceara.sefaz.ce.gov.br | 14 | [link](https://ibsceara.sefaz.ce.gov.br/wp-content/uploads/2026/06/2026-06-08-SEFAZCE-Reforma-Tributaria-na-Pratica-Novo-Regulamento-do-IBS-e-seus-Impactos.pdf) |
+| www.sefaz.ba.gov.br | 12 | [link](https://www.sefaz.ba.gov.br/docs/prt/02_momento_e_local_v1.2_05_03_2026.pdf) |
+| ibs.sefin.fortaleza.ce.gov.br | 9 | [link](https://ibs.sefin.fortaleza.ce.gov.br/upload/conteudo/3835/fcrwqodcu.dq21445.pdf) |
+| www.cgibs.gov.br | 5 | [link](https://www.cgibs.gov.br/conselho-superior) |
+| natal.rn.gov.br | 4 | [link](https://natal.rn.gov.br/sefin/faq.php?faqTemas=5&tema=NFS-e+Nacional) |
+| portalreformatributaria.sefaz.se.gov.br | 4 | [link](https://portalreformatributaria.sefaz.se.gov.br/) |
+| www.fazenda.mg.gov.br | 4 | [link](https://www.fazenda.mg.gov.br/reforma-tributaria/) |
+| reformatributaria.sefin.ro.gov.br | 4 | [link](https://reformatributaria.sefin.ro.gov.br/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTgyLCJwdXIiOiJibG9iX2lkIn19--69f7f9984b0df77df1cab5bde6fb4f7e80c6faf7/Emissor-NFAe-Campos-IBS_CBS.pdf?disposition=attachment) |
+| sefaz.es.gov.br | 4 | [link](https://sefaz.es.gov.br/Noticia/reforma-tributaria-sefaz-orienta-contribuintes-sobre-preenchimento-de-ibs-e-cbs-nas-notas-fiscais-eletronicas) |
+| prefeitura.sp.gov.br | 3 | [link](https://prefeitura.sp.gov.br/web/fazenda/w/usoemissornacional) |
+| servicos.portovelho.ro.gov.br | 3 | [link](https://servicos.portovelho.ro.gov.br/semec/nf/perguntas-respostas) |
+| www.vitoria.es.gov.br | 3 | [link](https://www.vitoria.es.gov.br/noticia/vitoria-adota-sistema-emissor-nacional-de-nota-eletronica-55000) |
+| ibs.curitiba.pr.gov.br | 3 | [link](https://ibs.curitiba.pr.gov.br/conteudo/representantes-no-comite-gestor-do-ibs/2679) |
+| legislacao.sef.sc.gov.br | 2 | [link](https://legislacao.sef.sc.gov.br/html/expo_mo/2026/dec_26_1500_em_26_0045.pdf) |
+| www.receita.fazenda.df.gov.br | 2 | [link](https://www.receita.fazenda.df.gov.br/aplicacoes/CartaServicos/servico.cfm?codTipoPessoa=7&codServico=1408&codSubCategoria=149) |
+| www.economia.df.gov.br | 2 | [link](https://www.economia.df.gov.br/documents/d/seec/comunicado-remessa-completo-pdf) |
+| receita.fazenda.rs.gov.br | 2 | [link](https://receita.fazenda.rs.gov.br/piloto-rtc-ibs) |
+| www.fazenda.pr.gov.br | 2 | [link](https://www.fazenda.pr.gov.br/Pagina/Reforma-Tributaria) |
+| www2.sefaz.salvador.ba.gov.br | 1 | [link](https://www2.sefaz.salvador.ba.gov.br/reforma-tributaria) |
+| www.online.maceio.al.gov.br | 1 | [link](https://www.online.maceio.al.gov.br/n/FAQ%20REFORMA%20TRIBUTA%CC%81RIA%20-%20SEFAZ_V2.pdf) |
+| www.campogrande.ms.gov.br | 1 | [link](https://www.campogrande.ms.gov.br/sefaz/reforma-tributaria-do-consumo/) |
+| www.joaopessoa.pb.gov.br | 1 | [link](https://www.joaopessoa.pb.gov.br/noticias/secretaria-da-receita-vai-adequar-emissao-de-notas-fiscais-a-novo-padrao-nacional/) |
+| www2.manaus.am.gov.br | 1 | [link](https://www2.manaus.am.gov.br/docs/portal/manutencao/aviso/comunicado-oficial.html) |
+| nota.manaus.am.gov.br | 1 | [link](https://nota.manaus.am.gov.br/storage/webdisco/2025/11/25/outros/b92f7a155785845048a6a5cf68d90a26.pdf) |
+| notadomilhao.sf.prefeitura.sp.gov.br | 1 | [link](https://notadomilhao.sf.prefeitura.sp.gov.br/categoria_perguntas_respostas/reforma-tributaria/) |
+| www.goiania.go.gov.br | 1 | [link](https://www.goiania.go.gov.br/sing_servicos/nota-fiscal-eletronica/) |
+| carioca.rio | 1 | [link](https://carioca.rio/servicos/iss-cadastro-de-contribuintes-autonomos-no-emissor-nacional-nfs-e/) |
+| nfsenacional.prefeitura.rio | 1 | [link](https://nfsenacional.prefeitura.rio/) |
+| fazenda.pbh.gov.br | 1 | [link](https://fazenda.pbh.gov.br/nfse/FAQ/) |
+| prefeitura.pbh.gov.br | 1 | [link](https://prefeitura.pbh.gov.br/fazenda/bhiss/avisos) |
+| www.teresina.pi.gov.br | 1 | [link](https://www.teresina.pi.gov.br/encaminhamento-de-consultas-formais-relativas-ao-imposto-sobre-bens-e-servicos-ibs/) |
+| www.pmf.sc.gov.br | 1 | [link](https://www.pmf.sc.gov.br/arquivos/arquivos/pdf/25_09_2026_15.17.32.aff94ce95e49366c5bc30bdc459da380.pdf) |
+| nfse.saoluis.ma.gov.br | 1 | [link](https://nfse.saoluis.ma.gov.br/index.html) |
+| recifeemdia.recife.pe.gov.br | 1 | [link](https://recifeemdia.recife.pe.gov.br/nfsetransicao) |
+| nfse.vitoria.es.gov.br | 1 | [link](https://nfse.vitoria.es.gov.br/doc/refTributaria.cfm) |
+| www.prefeitura.poa.br | 1 | [link](https://www.prefeitura.poa.br/pgm/diretoria-de-licitacoes-e-contratos/orientacoes-gerais) |
+| www.se.gov.br | 1 | [link](https://www.se.gov.br/agencia/noticias/governo/secretaria_de_estado_da_fazenda_alerta_contribuintes_sobre_mudancas_causadas_pela_reforma_tributaria) |
+| www.sefaz.ms.gov.br | 1 | [link](https://www.sefaz.ms.gov.br/empresas-devem-se-adequar-para-a-reforma-tributaria-e-ajustar-sistemas-de-emissao-de-documentos-fiscais-eletronicos-2/) |
+| www5.sefaz.mt.gov.br | 1 | [link](https://www5.sefaz.mt.gov.br/w/contribuintes-devem-ficar-atentos-%C3%A0s-regras-para-implanta%C3%A7%C3%A3o-da-cbs-e-do-ibs-a-partir-de-2026) |
+| goias.gov.br | 1 | [link](https://goias.gov.br/economia/estado-garante-prazo-de-adaptacao-a-reforma-tributaria-para-contribuintes-goianos/) |
+| www.sefaz.am.gov.br | 1 | [link](https://www.sefaz.am.gov.br/noticias/31733) |
+| economia.df.gov.br | 1 | [link](https://economia.df.gov.br/w/comunicado-disponibilizacao-do-ambiente-de-producao-da-nfs-e-no-padrao-nacional) |
+| atendimento.fazenda.pr.gov.br | 1 | [link](https://atendimento.fazenda.pr.gov.br/sacsefa/portal/assuntosReferente/56) |
+| s1-internet.sefaz.es.gov.br | 1 | [link](https://s1-internet.sefaz.es.gov.br/ReceitaOrienta/categoria/Assunto/1362/Reforma%20Tribut%C3%A1ria/63) |
+
+### 13_TABELAS_TIPI_NCM_E_NBS (232 arquivos)
+
+Tabelas de classificação fiscal: TIPI por capítulo (código NCM, Ex, descrição e alíquota do IPI, com as notas de seção e de capítulo e as regras gerais de interpretação), NCM vigente do Siscomex com o início de vigência e o ato de cada código, NBS 2.0 e NEBS, e os decretos, portarias e atos declaratórios que instituem e atualizam essas tabelas
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| www.gov.br | 97 | [link](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/documentos-e-arquivos/tipi.xlsx) |
+| portalunico.siscomex.gov.br | 97 | [link](https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json) |
+| normasinternet2.receita.fazenda.gov.br | 31 |  |
+| normas.leg.br | 7 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2023-10-31;11764) |
+
+Documentos fiscais eletrônicos baixados dos portais: `acervo/Vade Mecum da Reforma Tributaria/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/` (mantidos separadamente).
+
+## Jurisprudência Tributária Administrativa (CARF e RFB)
+
+CARF: https://carf.economia.gov.br/ · Receita Federal: https://normasinternet2.receita.fazenda.gov.br/
+
+## Arquivos originais
+
+Cada original baixado fica ao lado do `.md`. O índice `acervo/Vade Mecum da Reforma Tributaria/_ORIGINAIS.csv` mostra, para cada `.md`, o original, o endereço usado e o resultado.
+
+## Pendências conhecidas
+
+- 2003 de 2521 `.md` com URL têm original; faltam 518 (ver `status` no índice).
+- Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
+- Falta incluir a Resolução do Senado Federal nº 61, de 10/12/2026 (alíquota de referência da CBS para 2027), a confirmar no DOU.
