@@ -146,6 +146,9 @@ def baixar(portal, secao, titulo, url, manifesto, ja_baixados, corpo_post=None):
     cab = tmp + ".hdr"
     try:
         curl(url, saida=tmp, cabecalhos=cab, corpo_post=corpo_post)
+        if os.path.getsize(tmp) == 0:
+            os.remove(tmp)
+            raise RuntimeError("servidor devolve arquivo vazio (0 bytes)")
     except RuntimeError as e:
         print(f"  ERRO {titulo[:70]}: {e}", file=sys.stderr)
         manifesto.write("\t".join([portal, secao, titulo, chave, "ERRO", "0", str(e)]) + "\n")
@@ -244,7 +247,7 @@ def links_nfse(url_pagina):
     out = []
     for href, rotulo in re.findall(r'<a[^>]+href="([^"]+@@(?:display-file|download)/file)"[^>]*>(.*?)</a>', h, re.S):
         titulo = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", rotulo))).strip()
-        out.append((titulo or href.split("/")[-3], html.unescape(href)))
+        out.append((titulo or href.split("/")[-3], urllib.parse.urljoin(url_pagina, html.unescape(href))))
     return out
 
 
