@@ -49,7 +49,8 @@ SVRS = "https://dfe-portal.svrs.rs.gov.br"
 SVRS_TIPOS = {"1": "Documentos/Manuais", "2": "Documentos/Schemas", "3": "Documentos/Notas Tecnicas",
               "12": "Documentos/Tabelas", "16": "Documentos/Informes Tecnicos"}
 NFSE_PAGINAS = [
-    "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc",
+    ("https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc", "Documentacao Tecnica/RTC"),
+    ("https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita", "Documentacao Tecnica/Producao Restrita"),
 ]
 
 
@@ -276,11 +277,11 @@ def main():
             print(f"{portal}: {len(itens)} documentos")
             for secao, titulo, url in itens:
                 baixar(portal, secao, titulo, url, man, ja)
-        for pag in NFSE_PAGINAS:
+        for pag, secao in NFSE_PAGINAS:
             itens = links_nfse(pag)
-            print(f"NFS-e: {len(itens)} documentos")
+            print(f"NFS-e / {secao}: {len(itens)} documentos")
             for titulo, url in itens:
-                baixar("NFS-e", "Documentacao Tecnica/RTC", titulo, url, man, ja)
+                baixar("NFS-e", secao, titulo, url, man, ja)
     for f in (COOKIES, COOKIES + ".post"):
         if os.path.exists(f):
             os.remove(f)
