@@ -64,6 +64,8 @@ def converter(pdf):
     md = pdf[:-4] + ".md"
     if os.path.exists(md) and os.path.getmtime(md) >= os.path.getmtime(pdf):
         return "pulado"
+    if os.path.exists(md) and "Conversão automática do PDF" not in open(md, encoding="utf-8", errors="replace").read(2000):
+        return "pulado: já existe um .md que não foi gerado por este script"
     with pymupdf.open(pdf) as doc:
         partes = [f"# {os.path.basename(pdf)[:-4]}\n", AVISO.format(nome=os.path.basename(pdf))]
         for i, pg in enumerate(doc, 1):
