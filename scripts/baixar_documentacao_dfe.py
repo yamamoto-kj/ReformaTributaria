@@ -2,8 +2,9 @@
 """Baixa a documentação técnica oficial dos documentos fiscais eletrônicos.
 
 Fontes:
-  - Portal Nacional da NF-e (nfe.fazenda.gov.br): Manuais, Esquemas XML,
-    Notas Técnicas, Informes Técnicos e Diversos (só a parte "vigentes").
+  - Portal Nacional da NF-e (nfe.fazenda.gov.br), menu Documentos: Manuais
+    (com o histórico de versões), Esquemas XML, Notas Técnicas, Informes
+    Técnicos e Diversos, vigentes e não vigentes, na mesma organização do portal.
   - Portal DF-e SVRS: CT-e e MDF-e (Manuais, Schemas e Notas Técnicas).
   - Portal da NFS-e (gov.br/nfse): documentação técnica RTC.
 
@@ -36,25 +37,32 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 COOKIES = tempfile.NamedTemporaryFile(prefix="dfe-cookies", delete=False).name
 
 NFE_BASE = "https://www.nfe.fazenda.gov.br/portal/"
+# Mesma organização do menu Documentos do portal da NF-e.
 NFE_SECOES = [
-    ("Manuais", "ndIjl+iEFdE="),
-    ("Esquemas_XML", "BMPFMBoln3w="),
-    ("Notas_Tecnicas", "04BIflQt1aY="),
-    ("Informes_Tecnicos", "hXzemuyNHW4="),
-    ("Diversos", "/NJarYc9nus="),
+    ("Documentos/Manuais", "ndIjl+iEFdE="),
+    ("Documentos/Esquemas XML", "BMPFMBoln3w="),
+    ("Documentos/Notas Tecnicas", "04BIflQt1aY="),
+    ("Documentos/Informes Tecnicos", "hXzemuyNHW4="),
+    ("Documentos/Diversos", "/NJarYc9nus="),
 ]
 SVRS = "https://dfe-portal.svrs.rs.gov.br"
-SVRS_TIPOS = {"1": "Manuais", "2": "Schemas", "3": "Notas_Tecnicas"}
+SVRS_TIPOS = {"1": "Documentos/Manuais", "2": "Documentos/Schemas", "3": "Documentos/Notas Tecnicas"}
 NFSE_PAGINAS = [
     "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc",
 ]
 
 
-def curl(url, saida=None, cabecalhos=None):
+def curl(url, saida=None, cabecalhos=None, corpo_post=None):
     cmd = ["curl", "-sSL", "--fail", "--retry", "4", "--retry-delay", "3",
            "--max-time", "600", "-A", UA, "-b", COOKIES, "-c", COOKIES]
     if cabecalhos:
         cmd += ["-D", cabecalhos]
+    if corpo_post is not None:
+        arq_corpo = COOKIES + ".post"
+        with open(arq_corpo, "w", encoding="utf-8") as f:
+            f.write(corpo_post)
+        cmd += ["-H", "Content-Type: application/x-www-form-urlencoded",
+                "--data-binary", "@" + arq_corpo]
     cmd += ["-o", saida if saida else "-", url]
     r = subprocess.run(cmd, capture_output=True)
     if r.returncode != 0:
@@ -124,18 +132,30 @@ def sniff_ext(caminho):
     return ""
 
 
-def baixar(portal, secao, titulo, url, manifesto, ja_baixados):
-    if url in ja_baixados:
+HASHES = {}
+
+
+def baixar(portal, secao, titulo, url, manifesto, ja_baixados, corpo_post=None):
+    chave = url + ("#" + titulo if corpo_post is not None else "")
+    if chave in ja_baixados:
         return
     pasta = os.path.join(DESTINO, portal, secao)
     os.makedirs(pasta, exist_ok=True)
     tmp = os.path.join(pasta, ".download.tmp")
     cab = tmp + ".hdr"
     try:
-        curl(url, saida=tmp, cabecalhos=cab)
+        curl(url, saida=tmp, cabecalhos=cab, corpo_post=corpo_post)
     except RuntimeError as e:
         print(f"  ERRO {titulo[:70]}: {e}", file=sys.stderr)
-        manifesto.write("\t".join([portal, secao, titulo, url, "ERRO", "0", str(e)]) + "\n")
+        manifesto.write("\t".join([portal, secao, titulo, chave, "ERRO", "0", str(e)]) + "\n")
+        return
+    sha_tmp = hashlib.sha256(open(tmp, "rb").read()).hexdigest()
+    if sha_tmp in HASHES:  # mesmo arquivo já baixado (ex.: histórico repete o vigente)
+        os.remove(tmp)
+        if os.path.exists(cab):
+            os.remove(cab)
+        manifesto.write("\t".join([portal, secao, titulo, chave, "DUPLICADO:" + HASHES[sha_tmp], "0", sha_tmp]) + "\n")
+        print(f"  dup {titulo[:70]} = {HASHES[sha_tmp]}")
         return
     nome, tipo = nome_do_cabecalho(cab)
     os.remove(cab)
@@ -157,28 +177,53 @@ def baixar(portal, secao, titulo, url, manifesto, ja_baixados):
     dados = open(destino, "rb").read()
     sha = hashlib.sha256(dados).hexdigest()
     rel = os.path.relpath(destino, DESTINO)
-    manifesto.write("\t".join([portal, secao, titulo, url, rel, str(len(dados)), sha]) + "\n")
+    HASHES[sha] = rel
+    manifesto.write("\t".join([portal, secao, titulo, chave, rel, str(len(dados)), sha]) + "\n")
     manifesto.flush()
     print(f"  ok {rel} ({len(dados)//1024} KB)")
     time.sleep(0.4)
 
 
+def _rotulo(txt):
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", txt))).strip()
+    return t.lstrip("-> ").strip()
+
+
 def links_nfe(secao, codigo):
+    """Devolve (subpasta, titulo, url, corpo_post) de tudo o que a seção lista:
+    documentos vigentes, não vigentes e, nos Manuais, o histórico de versões."""
     url = NFE_BASE + "listaConteudo.aspx?tipoConteudo=" + urllib.parse.quote(codigo, safe="")
     h = pagina(url)
     if "exibirArquivo" not in h:  # primeira visita pode só gravar o cookie
         h = pagina(url)
     ini = max(h.find('id="conteudoDinamico"'), 0)
-    m = re.search(r"n(ã|&atilde;)o vigentes|VERS(Õ|&Otilde;)ES ANTERIORES", h[ini:], re.I)
-    seg = h[ini: ini + m.start()] if m else h[ini:]
+    corpo = h[ini:]
+    m = re.search(r"n(ã|&atilde;)o vigentes|VERS(Õ|&Otilde;)ES ANTERIORES", corpo, re.I)
+    corte = m.start() if m else len(corpo)
     out = []
-    for cod, rotulo in re.findall(r'href="exibirArquivo\.aspx\?conteudo=([^"]+)"[^>]*>(.*?)</a>', seg, re.S):
-        titulo = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", rotulo))).strip()
-        titulo = titulo.lstrip("-> ").strip()
-        if not titulo or re.search(r"hist[óo]rico", titulo, re.I):
+    for mm in re.finditer(r'href="exibirArquivo\.aspx\?conteudo=([^"]+)"[^>]*>(.*?)</a>', corpo, re.S):
+        titulo = _rotulo(mm.group(2))
+        if not titulo:
             continue
-        cod = html.unescape(cod).replace(" ", "+")
-        out.append((titulo, NFE_BASE + "exibirArquivo.aspx?conteudo=" + urllib.parse.quote(cod, safe="")))
+        cod = html.unescape(mm.group(1)).replace(" ", "+")
+        sub = secao + ("/Vigentes" if mm.start() < corte else "/Nao vigentes")
+        out.append((sub, titulo, NFE_BASE + "exibirArquivo.aspx?conteudo=" + urllib.parse.quote(cod, safe=""), None))
+    # Histórico de versões (só existe nos Manuais): links por postback ASP.NET
+    vistos = set()
+    for cod_hist in re.findall(r'href="listaHistorico\.aspx\?tipoConteudo=([^"]+)"', corpo):
+        cod_hist = html.unescape(cod_hist).replace(" ", "+")
+        if cod_hist in vistos:
+            continue
+        vistos.add(cod_hist)
+        url_h = NFE_BASE + "listaHistorico.aspx?tipoConteudo=" + urllib.parse.quote(cod_hist, safe="")
+        hh = pagina(url_h)
+        ocultos = dict((html.unescape(n), html.unescape(v)) for n, v in re.findall(
+            r'<input type="hidden" name="([^"]+)" id="[^"]*" value="([^"]*)"', hh))
+        for alvo, rot in re.findall(r"__doPostBack\(&#39;(ctl00\$ContentPlaceHolder1\$gdvHistorico\$ctl\d+\$lbtConteudo)&#39;,&#39;&#39;\)\">(.*?)</a>", hh, re.S):
+            campos = dict(ocultos)
+            campos["__EVENTTARGET"] = alvo
+            campos["__EVENTARGUMENT"] = ""
+            out.append((secao + "/Historico de versoes", _rotulo(rot), url_h, urllib.parse.urlencode(campos)))
     return out
 
 
@@ -211,6 +256,8 @@ def main():
             p = linha.rstrip("\n").split("\t")
             if len(p) > 4 and p[4] != "ERRO":
                 ja.add(p[3])
+                if p[4].startswith("DUPLICADO") is False and len(p) > 6:
+                    HASHES[p[6]] = p[4]
     novo = not os.path.exists(arq_manifesto)
     with open(arq_manifesto, "a", encoding="utf-8") as man:
         if novo:
@@ -218,8 +265,8 @@ def main():
         for secao, codigo in NFE_SECOES:
             itens = links_nfe(secao, codigo)
             print(f"NF-e / {secao}: {len(itens)} documentos")
-            for titulo, url in itens:
-                baixar("NF-e", secao, titulo, url, man, ja)
+            for sub, titulo, url, post in itens:
+                baixar("NF-e", sub, titulo, url, man, ja, corpo_post=post)
         for pag, portal in (("Cte", "CT-e"), ("Mdfe", "MDF-e")):
             itens = links_svrs(pag)
             print(f"{portal}: {len(itens)} documentos")
@@ -229,8 +276,10 @@ def main():
             itens = links_nfse(pag)
             print(f"NFS-e: {len(itens)} documentos")
             for titulo, url in itens:
-                baixar("NFS-e", "RTC", titulo, url, man, ja)
-    os.remove(COOKIES)
+                baixar("NFS-e", "Documentacao Tecnica/RTC", titulo, url, man, ja)
+    for f in (COOKIES, COOKIES + ".post"):
+        if os.path.exists(f):
+            os.remove(f)
     print("Concluído. Manifesto em", arq_manifesto)
 
 
