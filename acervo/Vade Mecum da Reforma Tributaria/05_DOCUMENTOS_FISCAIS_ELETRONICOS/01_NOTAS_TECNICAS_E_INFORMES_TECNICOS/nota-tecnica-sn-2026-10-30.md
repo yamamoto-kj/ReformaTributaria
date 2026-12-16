@@ -10,7 +10,7 @@ fonte: "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=C
 versao_texto: "publicação original"
 situacao: "desatualizada"
 versao_vigente: "v1.01, de 02/12/2026"
-versao_vigente_arquivo: "04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas Tecnicas/CTe_Nota_Tecnica_2026_005_SN_v1.01.md"
+versao_vigente_arquivo: "acervo/Vade Mecum da Reforma Tributaria/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas Tecnicas/CTe_Nota_Tecnica_2026_005_SN_v1.01.md"
 palavras_chave:
   - documentos fiscais eletronicos
   - nf-e
@@ -21,7 +21,7 @@ palavras_chave:
   - nota tecnica null 2026
 ---
 
-> **Desatualizada.** A versão vigente é a v1.01, de 02/12/2026: `04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas Tecnicas/CTe_Nota_Tecnica_2026_005_SN_v1.01.md`. Este texto fica como histórico.
+> **Desatualizada.** A versão vigente é a v1.01, de 02/12/2026: `acervo/Vade Mecum da Reforma Tributaria/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas Tecnicas/CTe_Nota_Tecnica_2026_005_SN_v1.01.md`. Este texto fica como histórico.
 
 # Nota Técnica 2026.005 - Simples Nacional
 
