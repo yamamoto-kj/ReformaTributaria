@@ -1,0 +1,33 @@
+---
+titulo: "Súmula CARF nº 141"
+produto: "Jurisprudência Tributária Administrativa (CARF e Receita Federal)"
+tipo: "Súmula do CARF"
+tribunal: "CARF (Conselho Administrativo de Recursos Fiscais)"
+numero: 141
+situacao: "vigente"
+revogada: false
+vinculante: true
+efeito_vinculante: "VINCULANTE para a administração tributária federal (conforme a nota oficial abaixo)"
+aprovacao: "Aprovada pela 1ª Turma da CSRF em 03/09/2019"
+versao_texto: "publicação oficial (página consolidada das súmulas do CARF)"
+fonte: "https://www.gov.br/carf/pt-br/jurisprudencia/sumulas-carf/sumulas-consolidadas-com-os-acordaos-precedentes"
+fonte_modificada_em: "2026-10-09T12:06:40+00:00"
+data_coleta: "2026-11-23"
+licenca: "CC BY-ND 4.0 (dados abertos do CARF/Ministério da Fazenda); atribuição obrigatória, sem obra derivada"
+licenca_url: "https://creativecommons.org/licenses/by-nd/4.0/deed.pt-br"
+atribuicao: "Fonte: Conselho Administrativo de Recursos Fiscais (CARF), Ministério da Fazenda. Licença CC BY-ND 4.0 com atribuição obrigatória. Texto oficial convertido para Markdown sem alteração do conteúdo."
+origem_na_legis: "jurisprudencia/carf/sumulas/sumula-141.md"
+gerado_em: "2026-11-28"
+---
+
+# Súmula CARF nº 141
+
+As aplicações financeiras realizadas por cooperativas de crédito constituem atos cooperativos, o que afasta a incidência de IRPJ e CSLL sobre os respectivos resultados.
+
+## Notas oficiais
+
+- (Vinculante, conforme Portaria ME nº 410, de 16/12/2020, DOU de 18/12/2020).
+
+## Acórdãos precedentes
+
+9101-002.782, 9101-001.518, 1803-001.507, 9101-000.950, 1802-001.060, 1401-002.052, 1402-001.541, 103-23.202 e 9101-003.985.
