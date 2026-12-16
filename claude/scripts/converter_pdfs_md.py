@@ -5,7 +5,7 @@ Texto corrido vira parágrafos; tabelas detectadas pelo PyMuPDF viram tabelas
 Markdown, na ordem em que aparecem na página. O PDF continua sendo o original.
 Pula PDFs que já têm .md mais novo que eles.
 
-Uso:  python3 scripts/converter_pdfs_md.py [pasta ...]
+Uso:  python3 claude/scripts/converter_pdfs_md.py [pasta ...]
       (padrão: .../05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS)
 """
 import html
@@ -15,7 +15,7 @@ import sys
 
 import pymupdf
 
-RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # claude/scripts/ -> raiz
 PADRAO = os.path.join(RAIZ_REPO, "Acervo",
                       "05_DOCUMENTOS_FISCAIS_ELETRONICOS", "04_PORTAIS_OFICIAIS")
 AVISO = ("> Conversão automática do PDF original `{nome}` para facilitar a busca. "

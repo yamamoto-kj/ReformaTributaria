@@ -13,7 +13,7 @@ Os arquivos vão para
 e cada download é registrado em manifesto.tsv na mesma pasta raiz.
 
 Usa só a biblioteca padrão do Python e o curl do sistema.
-Uso:  python3 scripts/baixar_documentacao_dfe.py
+Uso:  python3 claude/scripts/baixar_documentacao_dfe.py
 """
 import hashlib
 import html
@@ -26,7 +26,7 @@ import time
 import unicodedata
 import urllib.parse
 
-RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # claude/scripts/ -> raiz
 DESTINO = os.path.join(
     RAIZ_REPO,
     "Acervo",
