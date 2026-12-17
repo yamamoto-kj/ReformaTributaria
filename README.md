@@ -76,6 +76,9 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 11/11 | AC 7 adia parte dos documentos para janeiro e março/2027 | AC 7 |
 | 24/11 | LC 239 | LC239 |
 | 01/12 | NF-e obrigatória para contribuintes de IBS/CBS que não são do ICMS | AC 4, art. 1º, §4º |
+| 09/12 | Ato Conjunto 12: regras de emissão dos DF-e dos arts. 113 e 114 do Decreto 12.955/2026 | AC 12 |
+| 14/12 | IPCA atualiza os valores fixos dos regulamentos; fatores de serviços financeiros importados; prazos de recolhimento de CBS/IBS de jan a out/2027 | AC 13, 14 e 15 |
+| 15/12 | Retorno de bens ao País (360/720 dias); drawback sem habilitação até 30/06/2027; transferência de bens do Reporto | AC 16, 17 e 18 |
 
 ### 2027: CBS e Imposto Seletivo passam a valer
 
@@ -86,13 +89,14 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 01/01 | Cobrança da CBS; extinção de PIS/Cofins; IPI zero; cashback da CBS | EC (ADCT arts. 126–127); LC |
 | 01/01 | Obrigatórios: NFS-e (bens imateriais, condomínio, locação, demais), NFGas, NFAg, Duimp, NF-e de combustíveis monofásicos, eventos transacionais da DeRE | AC 7 |
 | 01/01 | CNPJ e documento fiscal para pessoa física contribuinte e produtor rural PF | RCBS arts. 105, 115; CGIBS 13 |
-| 01/01 | Simples: novos anexos com CBS/IBS. MEI: limite de R$ 110 mil | CGSN 190; LC 123; LC 238 |
+| 01/01 | Simples: novos anexos com CBS/IBS. MEI: limite de R$ 110 mil e até 2 empregados | CGSN 190 e 198; LC 123; LC 238 |
 | 01/01 | Split payment previsto a partir de 2027; tolerância de 1% de desconformidade nos primeiros 24 meses | LC art. 471-D |
 | 01/01 | NFS-e: falta de IBS/CBS passa a gerar rejeição | Guia do Emissor Nacional |
 | 08/01 (calculado) | Alíquotas de CBS sobre combustíveis (Portaria MF 3.074) | Portaria MF 3.074 |
 | 20/01 | Simples: informar no PGDAS-D a receita de dez/2026 | CGSN 190 |
 | 29/01 | MEI: último dia útil para optar pelo Simei | CGSN 190 |
 | 31/01 | Regulamento eleitoral do CGIBS (CNM/FNP) | LC227 |
+| Último dia útil de cada mês | Recolhimento do saldo estimado de CBS/IBS (débitos menos créditos) do mês anterior, de jan a out/2027 | AC 15 |
 | **02/02** | **Imposto Seletivo passa a produzir efeitos pelas alíquotas da MP** | MP art. 19 |
 | 15/02 | DeRE: 1ª entrega dos eventos D-1121 e D-2102 | AC 7 |
 | 01/03 | Obrigatórios: NFS-e de plataformas digitais e subitens 1.03/1.05/1.09/16.01, BP-e aéreo e metropolitano, NF-e ABI, demais documentos do Simples | AC 7 |
@@ -100,10 +104,13 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 22/03 e 26/04 | NF-e: regras de validação da v1.60 em produção | NT 2025.002 |
 | 01 a 31/03 | Simples: optar ou renunciar ao regime regular de IBS/CBS (2º semestre) | CGSN 190 |
 | 31/03 | Fim dos mandatos provisórios do CGIBS | LC227 |
+| Último dia útil de abril | Pagamento do IBS de jan a mar/2027; depois, CBS de jan a mai e IBS de abr e mai vencem no último dia útil do 2º mês seguinte, e jun a out no dia 15 do 2º mês seguinte | AC 15 |
 | 31/05 | Executivo envia o projeto das alíquotas do IS de 2028 | MP art. 15 |
+| 30/06 | Fim da dispensa de habilitação à suspensão de CBS/IBS no drawback | AC 17 |
 | 30/06 | Limite para apurar o crédito presumido de CBS sobre o estoque (uso em 12 parcelas) | LC art. 381; RCBS art. 607 |
 | 31/07 | Alíquota de referência de 2028: RFB envia a proposta ao TCU (ciclo anual) | LC art. 349 |
 | Setembro | Simples: opção anual e opção semestral do regime regular (janeiro) | LC arts. 517; LC 123 arts. 13 e 16 |
+| 31/12 | Fim da autorização tácita do IBS para transferência de bens do Reporto | AC 18 |
 
 ### 2028
 
