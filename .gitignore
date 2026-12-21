@@ -1,2 +1,5 @@
 __pycache__/
 .DS_Store
+# clones dos repositórios públicos da Receita (github.com/ReceitaFederal/calculadora-rtc-*)
+Calculadora/
+.download.tmp*

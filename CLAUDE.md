@@ -12,7 +12,8 @@ Uma vez por dia, na primeira interação da sessão, confira se saiu nota técni
    - se for uma versão mais nova de um documento, mova a anterior para `Nao vigentes/` e deixe a nova em `Vigentes/`;
    - atualize as contagens e as tabelas da seção 05 do `README.md`.
 5. Grave a data de hoje em `claude/ultima_verificacao_dfe.txt`.
-6. Diga ao usuário, em poucas linhas, o que chegou e o que mudou de versão vigente. Se não houve nada, diga isso.
+6. Documento novo obriga a rever o código: abra uma linha por documento em `../countify-dfe/specs/revisao-da-documentacao.md` e siga o "Como revisar" de lá.
+7. Diga ao usuário, em poucas linhas, o que chegou e o que mudou de versão vigente. Se não houve nada, diga isso.
 
 Regras:
 - Não faça commit nem push sem o usuário pedir.

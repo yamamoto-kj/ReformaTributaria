@@ -20,9 +20,11 @@ Este repositório reúne a legislação da reforma tributária. A URL exata de c
 
 ## Calendário da Reforma Tributária (IBS, CBS e Imposto Seletivo)
 
-Posição em **16/12/2026**, com base no acervo deste repositório. Antes de usar um prazo, confira o texto oficial.
+Posição em **21/12/2026**, com base no acervo deste repositório. Antes de usar um prazo, confira o texto oficial.
 
-**Fontes (siglas):** EC = EC 132/2023 · LC = LC 214/2025 (compilada) · LC227, LC235, LC239 · RCBS = Decreto 12.955/2026 · RIBS = Res. CGIBS 6/2026 · AC = Ato Conjunto RFB/CGIBS · CGIBS = resoluções do Comitê Gestor · CGSN = resoluções do Simples Nacional · NT = nota técnica de documento fiscal · MP = MP 1.399/2026
+**Fontes (siglas):** EC = EC 132/2023 · LC = LC 214/2025 (compilada) · LC227, LC235, LC239, LC242 · Lei 15.588 = Lei 15.588/2026 (Imposto Seletivo de 2027) · RCBS = Decreto 12.955/2026 · RIBS = Res. CGIBS 6/2026 · AC = Ato Conjunto RFB/CGIBS · CGIBS = resoluções do Comitê Gestor · CGSN = resoluções do Simples Nacional · NT = nota técnica de documento fiscal · MP = MP 1.399/2026
+
+> **Adiamento para 01/03/2027 (STF, 21/12/2026).** O ministro Dias Toffoli homologou o acordo que leva de 01/01 para 01/03/2027 o início da cobrança da CBS, do IBS e do Imposto Seletivo. Tem efeito imediato, mas falta o referendo do Plenário. PIS, Cofins, IPI e IOF-Seguros valem até 28/02/2027, e os testes seguem em janeiro e fevereiro. As datas de 2027 abaixo são as de **antes** do acordo: ainda não saiu ato que as refaça. Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) e [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria). A íntegra da decisão não está no acervo.
 
 ### Vence agora
 
@@ -30,7 +32,7 @@ Posição em **16/12/2026**, com base no acervo deste repositório. Antes de usa
 |---|---|---|
 | 14/12/2026 (já vigente) | NF-e v1.60 e NTs de CT-e, BP-e, NFCom, NF3e, NFAg e NFGas em produção | NT; ATC 13/2026 |
 | 15/12/2026 (já passou) | DeRE: 1ª entrega dos eventos mensais (nov/2026); depois, todo dia 15 | AC 4 e 7 |
-| 11/12/2026 (já vigente) | Alíquota de referência da CBS de 2027 fixada em **10,5%** (10,4% após o desconto de 0,1 p.p.) | Res. do Senado 61/2026 (fora do acervo; fonte: imprensa) |
+| 11/12/2026 (já vigente) | Alíquota de referência da CBS de 2027 fixada em **10,5%** (10,4% após o desconto de 0,1 p.p.) | Res. do Senado 61/2026 |
 | **20/12/2026 (domingo)** | Último dia para **cancelar** a opção pelo Simples 2027 ou pelo regime regular de IBS/CBS (jan–jun/2027) | CGSN 186 e 194 |
 | **20/12/2026** | Simples: confirmar no PGDAS-D as receitas de dez/2025 a nov/2026 | CGSN 190 e 196 |
 | 20/12 a 20/01 | Suspensão anual dos prazos do processo administrativo federal (inclui CBS) | LC227 art. 173 |
@@ -79,6 +81,11 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 09/12 | Ato Conjunto 12: regras de emissão dos DF-e dos arts. 113 e 114 do Decreto 12.955/2026 | AC 12 |
 | 14/12 | IPCA atualiza os valores fixos dos regulamentos; fatores de serviços financeiros importados; prazos de recolhimento de CBS/IBS de jan a out/2027 | AC 13, 14 e 15 |
 | 15/12 | Retorno de bens ao País (360/720 dias); drawback sem habilitação até 30/06/2027; transferência de bens do Reporto | AC 16, 17 e 18 |
+| 15/12 | Lei 15.588: alíquotas e regras do Imposto Seletivo de 2027; CIDE-Digital | Lei 15.588 |
+| 18/12 | LC 242: transporte aéreo e crédito presumido de resíduos sólidos na LC 214 | LC242 |
+| 18/12 | NT 2026.013 e IT 2026.004: o Imposto Seletivo na NF-e e na NFC-e | NT |
+| 21/12 | Esquemas da NF-e PL_010i v1.03 | Portal da NF-e |
+| 21/12 | STF homologa o acordo que adia a cobrança para 01/03/2027 (falta o Plenário) | Agência Brasil |
 
 ### 2027: CBS e Imposto Seletivo passam a valer
 
@@ -97,7 +104,7 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 29/01 | MEI: último dia útil para optar pelo Simei | CGSN 190 |
 | 31/01 | Regulamento eleitoral do CGIBS (CNM/FNP) | LC227 |
 | Último dia útil de cada mês | Recolhimento do saldo estimado de CBS/IBS (débitos menos créditos) do mês anterior, de jan a out/2027 | AC 15 |
-| **02/02** | **Imposto Seletivo passa a produzir efeitos pelas alíquotas da MP** | MP art. 19 |
+| **02/02** | **Imposto Seletivo passa a produzir efeitos (NF-e e NFC-e: campos em teste desde 25/01)** | Lei 15.588 art. 19; NT 2026.013 |
 | 15/02 | DeRE: 1ª entrega dos eventos D-1121 e D-2102 | AC 7 |
 | 01/03 | Obrigatórios: NFS-e de plataformas digitais e subitens 1.03/1.05/1.09/16.01, BP-e aéreo e metropolitano, NF-e ABI, demais documentos do Simples | AC 7 |
 | 01/03 | Novas alíquotas de CBS sobre combustíveis | Portaria MF 3.543 |
@@ -105,7 +112,7 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 01 a 31/03 | Simples: optar ou renunciar ao regime regular de IBS/CBS (2º semestre) | CGSN 190 |
 | 31/03 | Fim dos mandatos provisórios do CGIBS | LC227 |
 | Último dia útil de abril | Pagamento do IBS de jan a mar/2027; depois, CBS de jan a mai e IBS de abr e mai vencem no último dia útil do 2º mês seguinte, e jun a out no dia 15 do 2º mês seguinte | AC 15 |
-| 31/05 | Executivo envia o projeto das alíquotas do IS de 2028 | MP art. 15 |
+| 31/05 | Executivo envia o projeto das alíquotas do IS de 2028 | Lei 15.588 art. 31 |
 | 30/06 | Fim da dispensa de habilitação à suspensão de CBS/IBS no drawback | AC 17 |
 | 30/06 | Limite para apurar o crédito presumido de CBS sobre o estoque (uso em 12 parcelas) | LC art. 381; RCBS art. 607 |
 | 31/07 | Alíquota de referência de 2028: RFB envia a proposta ao TCU (ciclo anual) | LC art. 349 |
@@ -116,7 +123,7 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 
 | Data | Marco | Fonte |
 |---|---|---|
-| 01/01 | Alíquotas do IS passam a ser fixadas em lei; MEI: limite de R$ 140 mil | MP art. 15; LC 238 |
+| 01/01 | Alíquotas do IS passam a ser fixadas em lei; MEI: limite de R$ 140 mil | Lei 15.588 art. 31; LC 238 |
 | 31/07 | CGIBS envia ao TCU a proposta das alíquotas de referência do IBS de 2029 | RIBS art. 598 |
 | 31/12 | Fim do Reporto, da habilitação dos benefícios de ICMS e das dispensas de CNPJ (nanoempreendedor, produtor rural PF, transportador autônomo) | LC; AC 6 e 8 |
 | 31/12 | Split payment: tolerância cai para 0,5% | LC art. 471-D |
@@ -153,7 +160,10 @@ Fontes: ADCT art. 128; EC arts. 12 e 13; LC art. 233. Valores dos fundos corrigi
 
 ### Pontos em aberto
 
-- **Resolução do Senado 61/2026:** ainda não está no acervo; os dados vêm de notícias. Falta baixar o texto oficial.
+- **Adiamento para 01/03/2027:** falta o referendo do Plenário do STF e o texto da decisão. Sem ato novo, não se sabe como ficam o Ato Conjunto 15, o estoque de abertura de 31/12 e o Simples.
+- **MP 1.399/2026:** a Lei 15.588 trata do mesmo Imposto Seletivo; não há no texto revogação nem conversão expressa da MP.
+- **LC 214 compilada:** o arquivo ainda não tem as mudanças da LC 242.
+- **Res. CGSN 198:** citada no calendário, mas o arquivo não está na pasta 07 (vai até a 197).
 - **Rejeição de NF-e e CT-e sem IBS/CBS:** a obrigação legal já vale, mas a regra de validação em produção está como "implementação futura" (NT 2025.002).
 - **Combustíveis, jan–fev/2027:** a contagem de 91 dias da Portaria MF 3.074 pode dar 07 ou 08/01.
 - **Datas depois de 1º/01/2027:** a Res. CGIBS 16/2026 limita a obrigatoriedade a 1º/01/2027, mas o AC 7 fixou datas em março/2027.
@@ -163,13 +173,13 @@ Fontes: ADCT art. 128; EC arts. 12 e 13; LC art. 233. Valores dos fundos corrigi
 
 Origens registradas nos cabeçalhos dos arquivos. O número é a quantidade de `.md` de cada origem.
 
-### 01_CONSTITUICAO_CTN_E_REFORMA (7 arquivos)
+### 01_CONSTITUICAO_CTN_E_REFORMA (9 arquivos)
 
-Constituição compilada, CTN, EC 132/2023, LC 214/2025, LC 227/2026 e LC 235/2026
+Constituição compilada, CTN, EC 132/2023, LC 214/2025, LC 227, 235, 239 e 242/2026 e Lei 15.588/2026 (Imposto Seletivo de 2027)
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.planalto.gov.br | 3 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm) |
+| www.planalto.gov.br | 5 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm) |
 | normas.leg.br | 2 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:emenda.constitucional:2023-12-20;132) |
 | (sem URL) | 1 |  |
 | www.in.gov.br | 1 | [link](https://www.in.gov.br/web/dou/-/lei-complementar-n-239-de-24-de-novembro-de-2026-745996277) |
@@ -184,17 +194,17 @@ Regulamento da CBS (Decreto 12.955/2026) e decretos alteradores, Regulamento do 
 | www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm) |
 | www.cgibs.gov.br | 1 | [link](https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf) |
 
-### 03_COMITE_GESTOR_DO_IBS (71 arquivos)
+### 03_COMITE_GESTOR_DO_IBS (73 arquivos)
 
 Resoluções, portarias, atos conjuntos e atos técnicos conjuntos do Comitê Gestor do IBS (com a Receita Federal)
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.cgibs.gov.br | 37 | [link](https://www.cgibs.gov.br/upload/arquivos/202611/23114620-portaria-cgibs-n-13-2026.pdf) |
+| www.cgibs.gov.br | 39 | [link](https://www.cgibs.gov.br/upload/arquivos/202611/23114620-portaria-cgibs-n-13-2026.pdf) |
 | normasinternet2.receita.fazenda.gov.br | 26 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153091/visao/original) |
 | www.sefaz.ba.gov.br | 1 | [link](https://www.sefaz.ba.gov.br/docs/prt/resolucao_no_01_2025_gce_pcg_ibs_11.pdf) |
 
-### 04_RECEITA_FEDERAL_FAZENDA_E_TESOURO_NA_REFORMA (87 arquivos)
+### 04_RECEITA_FEDERAL_FAZENDA_E_TESOURO_NA_REFORMA (89 arquivos)
 
 Instruções normativas, portarias, soluções de consulta e outros atos da Receita Federal, do Ministério da Fazenda, do Tesouro e do CGSIM sobre a reforma
 
@@ -202,6 +212,7 @@ Instruções normativas, portarias, soluções de consulta e outros atos da Rece
 |---|---:|---|
 | normasinternet2.receita.fazenda.gov.br | 79 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154144/visao/original) |
 | www.in.gov.br | 7 | [link](https://www.in.gov.br/web/dou/-/portaria-cgsim-n-6-de-21-de-outubro-de-2026-740399015) |
+| www.cgibs.gov.br | 2 | [link](https://www.cgibs.gov.br/upload/arquivos/202612/18123400-sei-mgi-66617137-portaria-conjunta.zip) |
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=529&pagina=45&data=22/04/2026&captchafield=firstAccess) |
 
 ### 05_DOCUMENTOS_FISCAIS_ELETRONICOS (43 arquivos)
@@ -215,13 +226,13 @@ Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito p
 | dfe-portal.svrs.rs.gov.br | 5 | [link](https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.00.pdf) |
 | normasinternet2.receita.fazenda.gov.br | 1 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145343/visao/original) |
 
-### 06_CONFAZ (18 arquivos)
+### 06_CONFAZ (44 arquivos)
 
 Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à reforma
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.confaz.fazenda.gov.br | 15 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
+| www.confaz.fazenda.gov.br | 41 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
 | www.in.gov.br | 3 | [link](https://www.in.gov.br/web/dou/-/ato-cotepe/icms-n-9-de-24-de-janeiro-de-2024-539623927) |
 
 ### 07_SIMPLES_NACIONAL (62 arquivos)
@@ -262,14 +273,14 @@ Regulamento do processo administrativo fiscal, CARF, consulta e compensação, e
 | normas.leg.br | 19 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:2023-11-29;14740) |
 | www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm) |
 
-### 10_NORMAS_GERAIS_DE_ICMS_ISS_E_ITCMD (16 arquivos)
+### 10_NORMAS_GERAIS_DE_ICMS_ISS_E_ITCMD (17 arquivos)
 
 Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Senado sobre alíquotas de ICMS e ITCMD
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
-| www2.camara.leg.br | 4 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
+| www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
 ### 11_ESTADOS_E_MUNICIPIOS (1335 arquivos)
 
@@ -415,7 +426,7 @@ Tabelas de classificação fiscal: TIPI por capítulo (código NCM, Ex, descriç
 
 Documentos fiscais eletrônicos baixados dos portais: `Acervo/Reforma Tributaria/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/` (mantidos separadamente).
 
-### 14_LEIS_ALTERADAS_PELA_REFORMA (64 arquivos)
+### 14_LEIS_ALTERADAS_PELA_REFORMA (65 arquivos)
 
 Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 a 10, cada uma com o dispositivo da reforma e a data de efeito no cabeçalho
 
@@ -423,7 +434,7 @@ Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 
 |---|---:|---|
 | normas.leg.br | 62 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:2004-07-23;10925) |
 | www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html) |
-| www.planalto.gov.br | 1 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
+| www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
 
 ## Jurisprudência Tributária Administrativa (CARF e RFB)
 
@@ -439,4 +450,4 @@ Cada original baixado fica ao lado do `.md`. O índice `Acervo/Reforma Tributari
 
 - 2003 de 2521 `.md` com URL têm original; faltam 518 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
-- Falta incluir a Resolução do Senado Federal nº 61, de 10/12/2026 (alíquota de referência da CBS para 2027), a confirmar no DOU.
+- Fora do acervo, vistas só em notícia ou sem texto aberto: IN RFB 2.352, 2.355 e 2.356, ADI RFB 9 e 10, Portaria MF 3.709 e Res. CGSN 198. O site de normas da Receita não abre por programa.

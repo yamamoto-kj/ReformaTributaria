@@ -6,7 +6,8 @@ Fontes:
     (com o histórico de versões), Esquemas XML, Notas Técnicas, Informes
     Técnicos e Diversos, vigentes e não vigentes, na mesma organização do portal.
   - Portal DF-e SVRS: CT-e e MDF-e (Manuais, Schemas e Notas Técnicas).
-  - Portal da NFS-e (gov.br/nfse): documentação técnica RTC.
+  - Portal da NFS-e (gov.br/nfse): documentação técnica RTC, de produção e de produção
+    restrita.
 
 Os arquivos vão para
   Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/<DF-e>/<seção>/
@@ -17,6 +18,7 @@ Uso:  python3 claude/scripts/baixar_documentacao_dfe.py
 """
 import hashlib
 import html
+import json
 import os
 import re
 import subprocess
@@ -50,6 +52,7 @@ SVRS_TIPOS = {"1": "Documentos/Manuais", "2": "Documentos/Schemas", "3": "Docume
               "12": "Documentos/Tabelas", "16": "Documentos/Informes Tecnicos"}
 NFSE_PAGINAS = [
     ("https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc", "Documentacao Tecnica/RTC"),
+    ("https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual", "Documentacao Tecnica/Producao"),
     ("https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita", "Documentacao Tecnica/Producao Restrita"),
 ]
 
@@ -151,6 +154,8 @@ def baixar(portal, secao, titulo, url, manifesto, ja_baixados, corpo_post=None):
             os.remove(tmp)
             raise RuntimeError("servidor devolve arquivo vazio (0 bytes)")
     except RuntimeError as e:
+        if os.path.exists(cab):
+            os.remove(cab)
         print(f"  ERRO {titulo[:70]}: {e}", file=sys.stderr)
         manifesto.write("\t".join([portal, secao, titulo, chave, "ERRO", "0", str(e)]) + "\n")
         return
@@ -244,11 +249,15 @@ def links_svrs(sistema_pagina):
 
 
 def links_nfse(url_pagina):
-    h = pagina(url_pagina)
+    """Os arquivos da pasta, pela API do portal: a página nem sempre traz os links no HTML."""
+    api = url_pagina.replace("gov.br/nfse/pt-br/", "gov.br/nfse/++api++/pt-br/")
     out = []
-    for href, rotulo in re.findall(r'<a[^>]+href="([^"]+@@(?:display-file|download)/file)"[^>]*>(.*?)</a>', h, re.S):
-        titulo = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", rotulo))).strip()
-        out.append((titulo or href.split("/")[-3], urllib.parse.urljoin(url_pagina, html.unescape(href))))
+    # b_size: sem ele a API devolve só a primeira página de itens
+    for item in json.loads(pagina(api + "?b_size=500")).get("items", []):
+        if item.get("@type") == "File":
+            out.append((item.get("title") or item["@id"].split("/")[-1], item["@id"] + "/@@download/file"))
+    if not out:
+        print(f"  ERRO {url_pagina}: nenhum documento; a página ou a API do portal mudou", file=sys.stderr)
     return out
 
 
