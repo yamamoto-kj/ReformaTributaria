@@ -254,8 +254,11 @@ def links_nfse(url_pagina):
     out = []
     # b_size: sem ele a API devolve só a primeira página de itens
     for item in json.loads(pagina(api + "?b_size=500")).get("items", []):
-        if item.get("@type") == "File":
-            out.append((item.get("title") or item["@id"].split("/")[-1], item["@id"] + "/@@download/file"))
+        url = item.get("@id", "")
+        # só arquivo da própria pasta: o endereço vem da resposta do portal
+        if item.get("@type") == "File" and url.startswith(url_pagina + "/"):
+            titulo = re.sub(r"\s+", " ", item.get("title") or url.split("/")[-1]).strip()
+            out.append((titulo, url + "/@@download/file"))
     if not out:
         print(f"  ERRO {url_pagina}: nenhum documento; a página ou a API do portal mudou", file=sys.stderr)
     return out
