@@ -70,8 +70,8 @@ https://colaboragov.sei.gov.br/sei/controlador.php?acao=documento_imprimir_web&a
                                                    Ministro de Estado da Fazenda
                                                                            Assinado de forma digital por
                                                  FLAVIO CESAR         FLAVIO CESAR MENDES DE
-                                                 MENDES DE            OLIVEIRA:39055043168
-                                                 OLIVEIRA:39055043168 Dados:
+                                                 MENDES DE            OLIVEIRA
+                                                 OLIVEIRA Dados:
                                                                       -04'00'
                                                                               2026.12.16 16:48:37
 

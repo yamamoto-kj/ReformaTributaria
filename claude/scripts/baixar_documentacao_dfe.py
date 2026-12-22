@@ -138,6 +138,7 @@ def sniff_ext(caminho):
 
 
 HASHES = {}
+ERROS = set()  # endereços com o erro já no manifesto: não repetir a linha a cada execução
 
 
 def baixar(portal, secao, titulo, url, manifesto, ja_baixados, corpo_post=None):
@@ -157,7 +158,8 @@ def baixar(portal, secao, titulo, url, manifesto, ja_baixados, corpo_post=None):
         if os.path.exists(cab):
             os.remove(cab)
         print(f"  ERRO {titulo[:70]}: {e}", file=sys.stderr)
-        manifesto.write("\t".join([portal, secao, titulo, chave, "ERRO", "0", str(e)]) + "\n")
+        if chave not in ERROS:
+            manifesto.write("\t".join([portal, secao, titulo, chave, "ERRO", "0", str(e)]) + "\n")
         return
     sha_tmp = hashlib.sha256(open(tmp, "rb").read()).hexdigest()
     if sha_tmp in HASHES:  # mesmo arquivo já baixado (ex.: histórico repete o vigente)
@@ -271,7 +273,9 @@ def main():
     if os.path.exists(arq_manifesto):
         for linha in open(arq_manifesto, encoding="utf-8"):
             p = linha.rstrip("\n").split("\t")
-            if len(p) > 4 and p[4] != "ERRO":
+            if len(p) > 4 and p[4] == "ERRO":
+                ERROS.add(p[3])
+            elif len(p) > 4:
                 ja.add(p[3])
                 if p[4].startswith("DUPLICADO") is False and len(p) > 6:
                     HASHES[p[6]] = p[4]

@@ -20,11 +20,11 @@ Este repositório reúne a legislação da reforma tributária. A URL exata de c
 
 ## Calendário da Reforma Tributária (IBS, CBS e Imposto Seletivo)
 
-Posição em **21/12/2026**, com base no acervo deste repositório. Antes de usar um prazo, confira o texto oficial.
+Posição em **22/12/2026**, com base no acervo deste repositório. Antes de usar um prazo, confira o texto oficial.
 
-**Fontes (siglas):** EC = EC 132/2023 · LC = LC 214/2025 (compilada) · LC227, LC235, LC239, LC242 · Lei 15.588 = Lei 15.588/2026 (Imposto Seletivo de 2027) · RCBS = Decreto 12.955/2026 · RIBS = Res. CGIBS 6/2026 · AC = Ato Conjunto RFB/CGIBS · CGIBS = resoluções do Comitê Gestor · CGSN = resoluções do Simples Nacional · NT = nota técnica de documento fiscal · MP = MP 1.399/2026
+**Fontes (siglas):** EC = EC 132/2023 · EC143 = EC 143/2026 · LC = LC 214/2025 (compilada) · LC227, LC235, LC239, LC242 · Lei 15.588 = Lei 15.588/2026 (Imposto Seletivo de 2027) · RCBS = Decreto 12.955/2026 · RIBS = Res. CGIBS 6/2026 · AC = Ato Conjunto RFB/CGIBS · CGIBS = resoluções do Comitê Gestor · CGSN = resoluções do Simples Nacional · NT = nota técnica de documento fiscal · MP = MP 1.399/2026
 
-> **Adiamento para 01/03/2027 (STF, 21/12/2026).** O ministro Dias Toffoli homologou o acordo que leva de 01/01 para 01/03/2027 o início da cobrança da CBS, do IBS e do Imposto Seletivo. Tem efeito imediato, mas falta o referendo do Plenário. PIS, Cofins, IPI e IOF-Seguros valem até 28/02/2027, e os testes seguem em janeiro e fevereiro. As datas de 2027 abaixo são as de **antes** do acordo: ainda não saiu ato que as refaça. Fontes: [Agência Brasil](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) e [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria). A íntegra da decisão não está no acervo.
+> **Adiamento para 01/03/2027 (STF, 21/12/2026).** O ministro Dias Toffoli homologou o acordo que leva de 01/01 para 01/03/2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, em data "única e improrrogável". A decisão já produz efeito ([íntegra](Acervo/01_CONSTITUICAO_CTN_E_REFORMA/2026-12-21_stf-adi-8053-e-8071-homologa-acordo-adiamento-01-03-2027.md)). Falta o referendo: a sessão virtual começou em 21/12, mas o ministro Flávio Dino pediu destaque no mesmo dia, e o caso vai ao Plenário presencial, ainda sem data em 22/12. Em janeiro e fevereiro de 2027 vale o regime em vigor em 31/12/2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS, com os testes de CBS e IBS. As datas de 2027 abaixo são as de **antes** do acordo: ainda não saiu ato que as refaça.
 
 ### Vence agora
 
@@ -33,12 +33,12 @@ Posição em **21/12/2026**, com base no acervo deste repositório. Antes de usa
 | 14/12/2026 (já vigente) | NF-e v1.60 e NTs de CT-e, BP-e, NFCom, NF3e, NFAg e NFGas em produção | NT; ATC 13/2026 |
 | 15/12/2026 (já passou) | DeRE: 1ª entrega dos eventos mensais (nov/2026); depois, todo dia 15 | AC 4 e 7 |
 | 11/12/2026 (já vigente) | Alíquota de referência da CBS de 2027 fixada em **10,5%** (10,4% após o desconto de 0,1 p.p.) | Res. do Senado 61/2026 |
-| **20/12/2026 (domingo)** | Último dia para **cancelar** a opção pelo Simples 2027 ou pelo regime regular de IBS/CBS (jan–jun/2027) | CGSN 186 e 194 |
-| **20/12/2026** | Simples: confirmar no PGDAS-D as receitas de dez/2025 a nov/2026 | CGSN 190 e 196 |
+| 20/12/2026 (já passou) | Último dia para **cancelar** a opção pelo Simples 2027 ou pelo regime regular de IBS/CBS (jan–jun/2027) | CGSN 186 e 194 |
+| 20/12/2026 (já passou) | Simples: confirmar no PGDAS-D as receitas de dez/2025 a nov/2026 | CGSN 190 e 196 |
 | 20/12 a 20/01 | Suspensão anual dos prazos do processo administrativo federal (inclui CBS) | LC227 art. 173 |
 | **31/12/2026** | **Inventário do estoque de abertura** (crédito presumido de CBS) | RCBS arts. 606 e 608 |
 | **31/12/2026** | Saldo a recuperar de CBS/IBS existente nesta data é desconsiderado | RCBS art. 465; RIBS art. 466 |
-| 31/12/2026 | Último dia de fatos geradores de PIS/Cofins | RCBS art. 616 |
+| 31/12/2026 | Último dia de fatos geradores de PIS/Cofins no texto do regulamento. Pela decisão do STF, passa a 28/02/2027 | RCBS art. 616; STF |
 | 31/12/2026 | Imóveis: data-base do redutor de ajuste; fim do prazo do CIB para Estados e demais Municípios | RCBS arts. 375 e 386 |
 | 31/12/2026 | Prazo para sanar inconsistências e permanecer no programa de conformidade (PNCT) 2026 | AC 5 |
 
@@ -85,26 +85,30 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 18/12 | LC 242: transporte aéreo e crédito presumido de resíduos sólidos na LC 214 | LC242 |
 | 18/12 | NT 2026.013 e IT 2026.004: o Imposto Seletivo na NF-e e na NFC-e | NT |
 | 21/12 | Esquemas da NF-e PL_010i v1.03 | Portal da NF-e |
-| 21/12 | STF homologa o acordo que adia a cobrança para 01/03/2027 (falta o Plenário) | Agência Brasil |
+| 11/12 | EC 143: o IPI dos produtos sujeitos ao Imposto Seletivo só cessa quando as alíquotas dele produzirem efeito; cria a CIDE sobre serviços digitais | EC143, arts. 1º e 5º |
+| 18/12 | Atos Conjuntos 19 a 23: base na importação, créditos na incorporação e no loteamento, redutor de ajuste, alíquota zero no automóvel de PCD e TEA, base dos seguros | AC 19 a 23 |
+| 21/12 | STF homologa o acordo que adia a cobrança para 01/03/2027 (falta o Plenário) | ADIs 8.053 e 8.071 |
 
 ### 2027: CBS e Imposto Seletivo passam a valer
 
-**PIS/Cofins extintos. IPI zerado, salvo produtos incentivados na Zona Franca de Manaus. CBS = 10,4% (referência de 10,5% menos 0,1 p.p.). IBS = 0,05% estadual + 0,05% municipal (2027–2028).**
+**PIS/Cofins extintos. IPI zerado, salvo produtos incentivados na Zona Franca de Manaus e, até as alíquotas do Imposto Seletivo produzirem efeito, os produtos sujeitos a ele. CBS = 10,4% (referência de 10,5% menos 0,1 p.p.). IBS = 0,05% estadual + 0,05% municipal (2027–2028).**
 
 | Data | Marco | Fonte |
 |---|---|---|
-| 01/01 | Cobrança da CBS; extinção de PIS/Cofins; IPI zero; cashback da CBS | EC (ADCT arts. 126–127); LC |
+| 01/01 (01/03 pela decisão do STF) | Cobrança da CBS; extinção de PIS/Cofins; IPI zero; cashback da CBS | EC (ADCT arts. 126–127); EC143; LC |
 | 01/01 | Obrigatórios: NFS-e (bens imateriais, condomínio, locação, demais), NFGas, NFAg, Duimp, NF-e de combustíveis monofásicos, eventos transacionais da DeRE | AC 7 |
 | 01/01 | CNPJ e documento fiscal para pessoa física contribuinte e produtor rural PF | RCBS arts. 105, 115; CGIBS 13 |
 | 01/01 | Simples: novos anexos com CBS/IBS. MEI: limite de R$ 110 mil e até 2 empregados | CGSN 190 e 198; LC 123; LC 238 |
 | 01/01 | Split payment previsto a partir de 2027; tolerância de 1% de desconformidade nos primeiros 24 meses | LC art. 471-D |
 | 01/01 | NFS-e: falta de IBS/CBS passa a gerar rejeição | Guia do Emissor Nacional |
 | 08/01 (calculado) | Alíquotas de CBS sobre combustíveis (Portaria MF 3.074) | Portaria MF 3.074 |
+| 01/01 | ICMS-ST: novas regras do Convênio 142/2018 | Conv. ICMS 166/2026 |
 | 20/01 | Simples: informar no PGDAS-D a receita de dez/2026 | CGSN 190 |
 | 29/01 | MEI: último dia útil para optar pelo Simei | CGSN 190 |
 | 31/01 | Regulamento eleitoral do CGIBS (CNM/FNP) | LC227 |
 | Último dia útil de cada mês | Recolhimento do saldo estimado de CBS/IBS (débitos menos créditos) do mês anterior, de jan a out/2027 | AC 15 |
-| **02/02** | **Imposto Seletivo passa a produzir efeitos (NF-e e NFC-e: campos em teste desde 25/01)** | Lei 15.588 art. 19; NT 2026.013 |
+| 01/02 | Novos valores do ICMS monofásico de combustíveis | Conv. ICMS 127 e 128/2026 |
+| **02/02 (01/03 pela decisão do STF)** | **Imposto Seletivo passa a produzir efeitos (NF-e e NFC-e: campos em teste desde 25/01)** | Lei 15.588 art. 40, III; NT 2026.013 |
 | 15/02 | DeRE: 1ª entrega dos eventos D-1121 e D-2102 | AC 7 |
 | 01/03 | Obrigatórios: NFS-e de plataformas digitais e subitens 1.03/1.05/1.09/16.01, BP-e aéreo e metropolitano, NF-e ABI, demais documentos do Simples | AC 7 |
 | 01/03 | Novas alíquotas de CBS sobre combustíveis | Portaria MF 3.543 |
@@ -112,6 +116,8 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 01 a 31/03 | Simples: optar ou renunciar ao regime regular de IBS/CBS (2º semestre) | CGSN 190 |
 | 31/03 | Fim dos mandatos provisórios do CGIBS | LC227 |
 | Último dia útil de abril | Pagamento do IBS de jan a mar/2027; depois, CBS de jan a mai e IBS de abr e mai vencem no último dia útil do 2º mês seguinte, e jun a out no dia 15 do 2º mês seguinte | AC 15 |
+| 05/04 | NFC-e: mudanças do Ajuste Sinief 43/2026 | Ajuste 43/2026 |
+| 05/05 | NF-e: demais mudanças do Ajuste Sinief 41/2026 | Ajuste 41/2026 |
 | 31/05 | Executivo envia o projeto das alíquotas do IS de 2028 | Lei 15.588 art. 31 |
 | 30/06 | Fim da dispensa de habilitação à suspensão de CBS/IBS no drawback | AC 17 |
 | 30/06 | Limite para apurar o crédito presumido de CBS sobre o estoque (uso em 12 parcelas) | LC art. 381; RCBS art. 607 |
@@ -160,10 +166,11 @@ Fontes: ADCT art. 128; EC arts. 12 e 13; LC art. 233. Valores dos fundos corrigi
 
 ### Pontos em aberto
 
-- **Adiamento para 01/03/2027:** falta o referendo do Plenário do STF e o texto da decisão. Sem ato novo, não se sabe como ficam o Ato Conjunto 15, o estoque de abertura de 31/12 e o Simples.
-- **MP 1.399/2026:** a Lei 15.588 trata do mesmo Imposto Seletivo; não há no texto revogação nem conversão expressa da MP.
-- **LC 214 compilada:** o arquivo ainda não tem as mudanças da LC 242.
-- **Res. CGSN 198:** citada no calendário, mas o arquivo não está na pasta 07 (vai até a 197).
+- **Adiamento para 01/03/2027:** falta o julgamento no Plenário presencial do STF. Sem ato novo, não se sabe como ficam o Ato Conjunto 15, o estoque de abertura de 31/12, a IN RFB 2.356 e o Simples.
+- **MP 1.399/2026:** a Lei 15.588 trata do mesmo Imposto Seletivo; não há no texto revogação nem conversão expressa da MP, que segue em tramitação, com prazo até 12/02/2027.
+- **LC 214 compilada:** em 22/12/2026, o próprio Planalto ainda não tinha incorporado a LC 242. Leia junto o art. 3º dela, que muda os arts. 10-A, 12, 80, 170, 170-A, 283, 284 e 287.
+- **Constituição compilada:** a EC 143 foi aplicada só na parte tributária; o arquivo indica os demais artigos alterados.
+- **Textos anteriores às últimas mudanças:** Regulamento do IBS (sem as Res. CGIBS 13 e 23), INs RFB 1.234/2012 e 459/2004 (revogadas a partir de 01/01/2027 pela IN 2.356), INs 1.700, 2.055, 2.121 e 2.228, Leis 9.393/1996 e 9.998/2000 e Portaria RFB 309/2023. Leia junto os atos que as alteram.
 - **Rejeição de NF-e e CT-e sem IBS/CBS:** a obrigação legal já vale, mas a regra de validação em produção está como "implementação futura" (NT 2025.002).
 - **Combustíveis, jan–fev/2027:** a contagem de 91 dias da Portaria MF 3.074 pode dar 07 ou 08/01.
 - **Datas depois de 1º/01/2027:** a Res. CGIBS 16/2026 limita a obrigatoriedade a 1º/01/2027, mas o AC 7 fixou datas em março/2027.
@@ -173,16 +180,17 @@ Fontes: ADCT art. 128; EC arts. 12 e 13; LC art. 233. Valores dos fundos corrigi
 
 Origens registradas nos cabeçalhos dos arquivos. O número é a quantidade de `.md` de cada origem.
 
-### 01_CONSTITUICAO_CTN_E_REFORMA (9 arquivos)
+### 01_CONSTITUICAO_CTN_E_REFORMA (15 arquivos)
 
-Constituição compilada, CTN, EC 132/2023, LC 214/2025, LC 227, 235, 239 e 242/2026 e Lei 15.588/2026 (Imposto Seletivo de 2027)
+Constituição compilada, CTN, EC 132/2023, 142 e 143/2026, decisões do STF sobre o adiamento (ADIs 8.053 e 8.071), LC 214/2025, LC 227, 235, 239 e 242/2026 e Lei 15.588/2026 (Imposto Seletivo de 2027)
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.planalto.gov.br | 5 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm) |
+| www.planalto.gov.br | 7 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm) |
 | normas.leg.br | 2 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:emenda.constitucional:2023-12-20;132) |
 | (sem URL) | 1 |  |
 | www.in.gov.br | 1 | [link](https://www.in.gov.br/web/dou/-/lei-complementar-n-239-de-24-de-novembro-de-2026-745996277) |
+| portal.stf.jus.br | 4 | [link](https://portal.stf.jus.br/processos/downloadPeca.asp?id=15393162956&ext=.pdf) |
 
 ### 02_REGULAMENTOS_DA_REFORMA (9 arquivos)
 
@@ -194,23 +202,23 @@ Regulamento da CBS (Decreto 12.955/2026) e decretos alteradores, Regulamento do 
 | www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm) |
 | www.cgibs.gov.br | 1 | [link](https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf) |
 
-### 03_COMITE_GESTOR_DO_IBS (73 arquivos)
+### 03_COMITE_GESTOR_DO_IBS (78 arquivos)
 
 Resoluções, portarias, atos conjuntos e atos técnicos conjuntos do Comitê Gestor do IBS (com a Receita Federal)
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.cgibs.gov.br | 39 | [link](https://www.cgibs.gov.br/upload/arquivos/202611/23114620-portaria-cgibs-n-13-2026.pdf) |
+| www.cgibs.gov.br | 51 | [link](https://www.cgibs.gov.br/upload/arquivos/202611/23114620-portaria-cgibs-n-13-2026.pdf) |
 | normasinternet2.receita.fazenda.gov.br | 26 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153091/visao/original) |
 | www.sefaz.ba.gov.br | 1 | [link](https://www.sefaz.ba.gov.br/docs/prt/resolucao_no_01_2025_gce_pcg_ibs_11.pdf) |
 
-### 04_RECEITA_FEDERAL_FAZENDA_E_TESOURO_NA_REFORMA (89 arquivos)
+### 04_RECEITA_FEDERAL_FAZENDA_E_TESOURO_NA_REFORMA (94 arquivos)
 
 Instruções normativas, portarias, soluções de consulta e outros atos da Receita Federal, do Ministério da Fazenda, do Tesouro e do CGSIM sobre a reforma
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| normasinternet2.receita.fazenda.gov.br | 79 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154144/visao/original) |
+| normasinternet2.receita.fazenda.gov.br | 84 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154144/visao/original) |
 | www.in.gov.br | 7 | [link](https://www.in.gov.br/web/dou/-/portaria-cgsim-n-6-de-21-de-outubro-de-2026-740399015) |
 | www.cgibs.gov.br | 2 | [link](https://www.cgibs.gov.br/upload/arquivos/202612/18123400-sei-mgi-66617137-portaria-conjunta.zip) |
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=529&pagina=45&data=22/04/2026&captchafield=firstAccess) |
@@ -226,52 +234,52 @@ Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito p
 | dfe-portal.svrs.rs.gov.br | 5 | [link](https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.00.pdf) |
 | normasinternet2.receita.fazenda.gov.br | 1 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145343/visao/original) |
 
-### 06_CONFAZ (44 arquivos)
+### 06_CONFAZ (86 arquivos)
 
 Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à reforma
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.confaz.fazenda.gov.br | 41 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
+| www.confaz.fazenda.gov.br | 83 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
 | www.in.gov.br | 3 | [link](https://www.in.gov.br/web/dou/-/ato-cotepe/icms-n-9-de-24-de-janeiro-de-2024-539623927) |
 
-### 07_SIMPLES_NACIONAL (62 arquivos)
+### 07_SIMPLES_NACIONAL (63 arquivos)
 
 Em 01_LEIS_COMPLEMENTARES, a LC 123/2006 compilada e a LC 238/2026; em 02_RESOLUCOES_E_ATOS_DO_CGSN, a Resolução CGSN 140/2018 (texto vigente), as resoluções CGSN de 2025 e 2026 sobre IBS e CBS e as demais resoluções e atos do CGSN que a Legis tem
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| normasinternet2.receita.fazenda.gov.br | 54 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146769/visao/original) |
+| normasinternet2.receita.fazenda.gov.br | 55 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146769/visao/original) |
 | www.in.gov.br | 5 | [link](https://www.in.gov.br/web/dou/-/resolucao-n-156-de-29-de-setembro-de-2020-281063233) |
 | normas.leg.br | 2 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-10-21;238) |
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=21&data=14/06/2019&captchafield=firstAccess) |
 
-### 08_TRIBUTOS_FEDERAIS (328 arquivos)
+### 08_TRIBUTOS_FEDERAIS (338 arquivos)
 
 IR e CSLL, PIS/Cofins, IPI, IOF, contribuições previdenciárias e a terceiros, ITR, CIDEs e taxas, aduaneiro (com atos da Receita, da Secex e da Gecex), contabilidade e obrigações acessórias (Normas Brasileiras de Contabilidade do CFC, atos do SPED e manuais e leiautes da ECD, ECF, EFD, EFD-Reinf, eSocial e DCTFWeb), regimes especiais
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
 | www1.cfc.org.br | 115 | [link](https://www1.cfc.org.br/sisweb/SRE/docs/CTG2002.pdf) |
-| normasinternet2.receita.fazenda.gov.br | 87 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133782/visao/original) |
+| normasinternet2.receita.fazenda.gov.br | 93 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133782/visao/original) |
 | normas.leg.br | 77 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:1995-06-20;9065) |
 | www.in.gov.br | 26 | [link](https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.350-de-16-de-novembro-de-2026-744958349) |
 | sped.rfb.gov.br | 9 | [link](http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%c3%a3o%202.1.2.1.pdf) |
-| www.planalto.gov.br | 6 | [link](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm) |
+| www.planalto.gov.br | 10 | [link](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm) |
 | www.gov.br | 3 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026-pdf.zip) |
 | www.confaz.fazenda.gov.br | 2 | [link](https://www.confaz.fazenda.gov.br/legislacao/ajustes/2009/AJ_002_09) |
 | pesquisa.in.gov.br | 2 | [link](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=15&data=07/12/2026&totalArquivos=47) |
 | www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2228-1-6-setembro-2001-404188-normaatualizada-pe.html) |
 
-### 09_PROCESSO_E_ADMINISTRACAO_TRIBUTARIA (52 arquivos)
+### 09_PROCESSO_E_ADMINISTRACAO_TRIBUTARIA (65 arquivos)
 
 Regulamento do processo administrativo fiscal, CARF, consulta e compensação, execução fiscal, transação, parcelamento, crimes tributários, mandado de segurança, CPC, Código de Defesa do Contribuinte (em 01_LEIS_DECRETOS_E_REGIMENTOS) e, em 02_ATOS_INFRALEGAIS, os atos da Receita, do Ministério da Fazenda e da PGFN sobre contencioso, consulta, cobrança, transação e representação fiscal para fins penais
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| normasinternet2.receita.fazenda.gov.br | 31 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135413/visao/original) |
+| normasinternet2.receita.fazenda.gov.br | 43 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135413/visao/original) |
 | normas.leg.br | 19 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:2023-11-29;14740) |
-| www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm) |
+| www.planalto.gov.br | 3 | [link](https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm) |
 
 ### 10_NORMAS_GERAIS_DE_ICMS_ISS_E_ITCMD (17 arquivos)
 
@@ -282,34 +290,34 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1335 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1435 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www3.sefaz.es.gov.br | 399 | [link](https://www3.sefaz.es.gov.br/legislacao/doc/RITCMD/_FILES_DIRECT_/Dec3469-R.htm) |
+| www3.sefaz.es.gov.br | 400 | [link](https://www3.sefaz.es.gov.br/legislacao/doc/RITCMD/_FILES_DIRECT_/Dec3469-R.htm) |
 | www.sefaz.mt.gov.br | 323 | [link](http://www.sefaz.mt.gov.br/legislacao/subindice.aspx?id=336) |
-| www.sefaz.pb.gov.br | 128 | [link](https://www.sefaz.pb.gov.br/legislacao/34-leis/64-icms/13798-lei-n-6-379-de-2-de-dezembro-de-1996-atualizada-em-06-09-2023) |
-| aacpdappls.net.ms.gov.br | 75 | [link](https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/448b683bce4ca84704256c0b00651e9d/c9372c5aaa429c1d04258e330040a5c9?OpenDocument) |
+| www.sefaz.pb.gov.br | 130 | [link](https://www.sefaz.pb.gov.br/legislacao/34-leis/64-icms/13798-lei-n-6-379-de-2-de-dezembro-de-1996-atualizada-em-06-09-2023) |
+| aacpdappls.net.ms.gov.br | 80 | [link](https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/448b683bce4ca84704256c0b00651e9d/c9372c5aaa429c1d04258e330040a5c9?OpenDocument) |
 | www.sefaz.rn.gov.br | 63 | [link](https://www.sefaz.rn.gov.br/wp-json/nextcloud/v1/download?filePath=SEFAZ-GOVRN%2FImpostos%2FLegisla%C3%A7%C3%A3o%2FPAT%2FRegulamentos%2FRegulamento%20do%20PAT%20-%20consolidado.doc) |
-| appasp.economia.go.gov.br | 34 | [link](https://appasp.economia.go.gov.br/legislacao/arquivos/Rcte/Anexos/ANEXO_07_Margem_de_Lucro.htm) |
-| legislacao.sef.sc.gov.br | 25 | [link](https://legislacao.sef.sc.gov.br/html/regulamentos/icms/ricms_01_09.htm) |
+| appasp.economia.go.gov.br | 36 | [link](https://appasp.economia.go.gov.br/legislacao/arquivos/Rcte/Anexos/ANEXO_07_Margem_de_Lucro.htm) |
+| legislacao.sef.sc.gov.br | 28 | [link](https://legislacao.sef.sc.gov.br/html/regulamentos/icms/ricms_01_09.htm) |
 | sapl.joaopessoa.pb.leg.br | 24 | [link](https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2026/22731/lc_179_-_23.04.26_-_altera__lc_53_codigo_tributario_-_disponto_sobre_transacoes.pdf) |
 | legislacao.sefin.ro.gov.br | 23 | [link](https://legislacao.sefin.ro.gov.br/documentos/2893) |
 | sistemas.vitoria.es.gov.br | 21 | [link](https://sistemas.vitoria.es.gov.br/atosnormativos/arquivos/agrupadas/1/D13314.PDF) |
 | legislacao.fazenda.sp.gov.br | 14 | [link](https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx) |
 | legisladocexterno.curitiba.pr.gov.br | 14 | [link](https://legisladocexterno.curitiba.pr.gov.br/DownloadAnexo.ashx?id=67766&tipo=pdf) |
 | mbusca.sefaz.ba.gov.br | 11 | [link](http://mbusca.sefaz.ba.gov.br/DITRI/leis/leis_estaduais/legest_1996_7014_icmscomnotas.pdf) |
-| www.sefaz.pe.gov.br | 10 | [link](https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/44650/Para%20Download/Lei10849_92.pdf) |
+| www.sefaz.pe.gov.br | 12 | [link](https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/44650/Para%20Download/Lei10849_92.pdf) |
 | app1.sefaz.mt.gov.br | 9 | [link](https://app1.sefaz.mt.gov.br/sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/c2e26eacd1d0d99a042573cd0040ba91?OpenDocument) |
-| sefaz.ac.gov.br | 9 | [link](https://sefaz.ac.gov.br/2021/?p=12089) |
+| sefaz.ac.gov.br | 10 | [link](https://sefaz.ac.gov.br/2021/?p=12089) |
 | legislacao.sefaz.rs.gov.br | 9 | [link](https://legislacao.sefaz.rs.gov.br/Site/DocumentView.aspx?inpCodDispositive=0&inpDsKeywords=&inpKey=109360) |
 | www2.sefaz.salvador.ba.gov.br | 9 | [link](https://www2.sefaz.salvador.ba.gov.br/storage/9596/IN-08.2025-EMISS%C3%83O-NFS-e.pdf) |
 | legislacaoonline.sefaz.se.gov.br | 7 | [link](https://legislacaoonline.sefaz.se.gov.br/ICMS/Leis/1996/lei3796-96.pdf) |
 | legislacao.prefeitura.sp.gov.br | 7 | [link](https://legislacao.prefeitura.sp.gov.br/instrucao-normativa-secretaria-municipal-da-fazenda-sf-surem-7-de-30-de-julho-de-2026) |
 | fazenda.pbh.gov.br | 7 | [link](https://fazenda.pbh.gov.br/legislacao/formkey.asp?key=542) |
-| sistemas.sefaz.am.gov.br | 6 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
+| sistemas.sefaz.am.gov.br | 9 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
 | sapl.cmm.am.gov.br | 6 | [link](https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2021/3137/lei_n_2833_de_20_dez_2021.pdf) |
 | sapl.boavista.rr.leg.br | 6 | [link](https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/2021/3571/lei_complementar_no019-2021-exe-_dom_5539.pdf) |
 | antigo.sefa.pa.gov.br | 6 | [link](https://antigo.sefa.pa.gov.br/legislacao/interna/lei/lp1996_06017.pdf) |
@@ -317,17 +325,17 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | www.sefaz.rr.gov.br | 5 | [link](https://www.sefaz.rr.gov.br/downloads/legislacao?file=02%20-%20LEGISLACAO%20ESTADUAL%2F02%20-%20CODIGO%20TRIBUTARIO%20ESTADUAL%20-%20ATUALIZADO%20-%20LEI%20N%2059-93%2FCODIGO%20TRIBUTARIO%20ESTADUAL%20Lei%20n.%20059%20de%2028.12.93%20-%20Atualizado%20at%20MAIO%202025.pdf) |
 | natal.rn.gov.br | 5 | [link](https://natal.rn.gov.br/sefin/legislacao/decreto/decreto11.175_7.pdf) |
 | prefeitura.poa.br | 5 | [link](https://prefeitura.poa.br/sites/default/files/usu_doc/sites/smf/IN%20SMF%202023%20-%2006%20-%20Forma%20de%20acesso%20ao%20ambiente%20da%20NFS-e%20de%20padr%C3%A3o%20nacional%20%28atualizada%20at%C3%A9%20a%20IN%20SMF%2017-2026%29_0.pdf) |
-| alerjln1.alerj.rj.gov.br | 5 | [link](http://alerjln1.alerj.rj.gov.br/CONTLEI.NSF/c8aa0900025feef6032564ec0060dfff/fa1a422b516211130325657a0064293f?OpenDocument) |
+| alerjln1.alerj.rj.gov.br | 7 | [link](http://alerjln1.alerj.rj.gov.br/CONTLEI.NSF/c8aa0900025feef6032564ec0060dfff/fa1a422b516211130325657a0064293f?OpenDocument) |
 | s3cache.dom.sc.gov.br | 4 | [link](https://s3cache.dom.sc.gov.br/atos/2026/05/1779811665_portaria_n_004.smf.gab.2026.pdf) |
 | www2.rio.rj.gov.br | 4 | [link](http://www2.rio.rj.gov.br/smf/fcet/arquivos/dreg_iss.zip) |
 | recifeemdia.recife.pe.gov.br | 3 | [link](https://recifeemdia.recife.pe.gov.br/sites/default/files/CTM_COMPILADO.pdf) |
 | sigdoc.ap.gov.br | 3 | [link](https://sigdoc.ap.gov.br/public/arquivo/d4fce266-e8ba-4540-a65d-940302f7d456/download) |
-| www.al.to.leg.br | 3 | [link](https://www.al.to.leg.br/arquivos/lei_1287-2001_68306.PDF) |
+| www.al.to.leg.br | 5 | [link](https://www.al.to.leg.br/arquivos/lei_1287-2001_68306.PDF) |
 | sistemas.sc.gov.br | 2 | [link](https://sistemas.sc.gov.br/cmf/pesquisa/docs/2003/DPMF/DEC2154_03.doc) |
 | cdn.campogrande.ms.gov.br | 2 | [link](https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/29/2017/02/20131003110018.pdf) |
 | www.goiania.go.gov.br | 2 | [link](https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2022/dc_20220915_000003794.html) |
 | macapa.ap.gov.br | 2 | [link](https://macapa.ap.gov.br/portal/wp-content/uploads/2026/01/LEI_COMPLEMENTAR_209_2025_COMPLETA0064.pdf) |
-| www.fazenda.mg.gov.br | 2 | [link](https://www.fazenda.mg.gov.br/export/sites/fazenda/empresas/legislacao_tributaria/ricms_2023_seco/anexox2023seco.pdf) |
+| www.fazenda.mg.gov.br | 28 | [link](https://www.fazenda.mg.gov.br/export/sites/fazenda/empresas/legislacao_tributaria/ricms_2023_seco/anexox2023seco.pdf) |
 | legislacao.portoalegre.rs.gov.br | 2 | [link](https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/49638/lc1030.pdf) |
 | sapl.portovelho.ro.leg.br | 2 | [link](https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2023/23694/decreto_no_18.749-2023_regulamenta_o_ctrm.pdf) |
 | dom.pmt.pi.gov.br | 2 | [link](https://dom.pmt.pi.gov.br/admin/upload/DOM2037-A-30032017.pdf) |
@@ -337,28 +345,47 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | legislativo.palmas.to.gov.br | 2 | [link](https://legislativo.palmas.to.gov.br/media/leis/decreto-1667-2018-12-06-23-10-2025-15-48-28.pdf) |
 | portalreformatributaria.sefaz.se.gov.br | 1 | [link](https://portalreformatributaria.sefaz.se.gov.br/wp-content/uploads/2026/08/Portaria-239.2026-Nova-composicao-dos-GTIs.pdf) |
 | leis.alesc.sc.gov.br | 1 | [link](https://leis.alesc.sc.gov.br/ato-normativo/22654) |
-| assets.imprensaoficial.ms.gov.br | 1 | [link](https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/09/01/DO12267_01_09_2026.pdf) |
+| assets.imprensaoficial.ms.gov.br | 2 | [link](https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/09/01/DO12267_01_09_2026.pdf) |
 | portalfazenda.cuiaba.mt.gov.br | 1 | [link](https://portalfazenda.cuiaba.mt.gov.br/portalfazenda/Assets/Documentos/LeisIptu/1%20-%20Lei%20Complementar%20n%C2%B0%2043%20de%2023%20de%20dezembro%20de%201997.pdf) |
 | gazetamunicipal.cuiaba.mt.gov.br | 1 | [link](https://gazetamunicipal.cuiaba.mt.gov.br/api/editions/viewPdf/11877) |
-| legisla.casacivil.go.gov.br | 1 | [link](https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/118719/pdf) |
+| legisla.casacivil.go.gov.br | 3 | [link](https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/118719/pdf) |
 | diario.ac.gov.br | 1 | [link](https://diario.ac.gov.br/download.php?arquivo=KEQxQHI3IyEpRE8xNzk2MjEzMzkwNzUyMy5wZGY=) |
 | legis.ac.gov.br | 1 | [link](https://legis.ac.gov.br/detalhar/2467) |
 | www2.manaus.am.gov.br | 1 | [link](https://www2.manaus.am.gov.br/docs/portal/secretarias/manausatende/DECRETO%206844%20ISSQN%2020.07.2026.pdf) |
 | diariooficial.saoluis.ma.gov.br | 1 | [link](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/13448/-Fbmxs-bX-PrYK3A5hLOEPbA8ftkvW6Z.pdf) |
-| dflegis.df.gov.br | 1 | [link](https://dflegis.df.gov.br/ato.php?p=decreto-18955-de-22-de-dezembro-de-1997) |
-| www.sinj.df.gov.br | 1 | [link](https://www.sinj.df.gov.br/sinj/Diario/f9e8f12c-41e2-3963-943a-1618b28b8d80/DODF%20221%2024-11-2025%20INTEGRA.pdf) |
-| diario.imprensaoficial.al.gov.br | 1 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
-| diof.ro.gov.br | 1 | [link](https://diof.ro.gov.br/data/uploads/2026/11/DOE-25-11-2026.pdf) |
-| www.sefanet.pr.gov.br | 1 | [link](https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/116202602026.pdf) |
-| www.legislacao.pr.gov.br | 1 | [link](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibirImpressao&codAto=372761) |
+| dflegis.df.gov.br | 6 | [link](https://dflegis.df.gov.br/ato.php?p=decreto-18955-de-22-de-dezembro-de-1997) |
+| www.sinj.df.gov.br | 7 | [link](https://www.sinj.df.gov.br/sinj/Diario/f9e8f12c-41e2-3963-943a-1618b28b8d80/DODF%20221%2024-11-2025%20INTEGRA.pdf) |
+| diario.imprensaoficial.al.gov.br | 4 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
+| diof.ro.gov.br | 2 | [link](https://diof.ro.gov.br/data/uploads/2026/11/DOE-25-11-2026.pdf) |
+| www.sefanet.pr.gov.br | 2 | [link](https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/116202602026.pdf) |
+| www.legislacao.pr.gov.br | 2 | [link](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibirImpressao&codAto=372761) |
 | mid.curitiba.pr.gov.br | 1 | [link](https://mid.curitiba.pr.gov.br/2025/00461179.pdf) |
 | sefaz.es.gov.br | 1 | [link](https://sefaz.es.gov.br/Media/GETRI/Informativo%20GETRI%20-%20014.pdf) |
-| www3.al.es.gov.br | 1 | [link](https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEC11552026.html) |
+| www3.al.es.gov.br | 2 | [link](https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEC11552026.html) |
 | diariooficial.vitoria.es.gov.br | 1 | [link](https://diariooficial.vitoria.es.gov.br/ExibirArquivo.aspx?qs=nnmrXIDe5L4hR81FZwDXlD95Q%2FWHOCtXgeCw%2FnRIrFMxQA7S5mwuf0RM3mOCPGtiwqKwtsQd8WTWmli6Dukj2VKFMBBYZObELOM959GHZtPcJTCPzaSmA2cOKZZJNSMI) |
 | sefazlegis.sefaz.ce.gov.br | 1 | [link](https://sefazlegis.sefaz.ce.gov.br/api/openFile?id=aeff1beb-4ed8-4838-a490-d42366231da6) |
 | ibs.sefin.fortaleza.ce.gov.br | 1 | [link](https://ibs.sefin.fortaleza.ce.gov.br/upload/conteudo/3695/flffzfhyt.jqp1381.pdf) |
 | legislacao.fazenda.rj.gov.br | 1 | [link](https://legislacao.fazenda.rj.gov.br/portaria-supcief-no-27-de-13-de-novembro-de-2026/) |
 | diariooficial.palmas.to.gov.br | 1 | [link](https://diariooficial.palmas.to.gov.br/media/diario/3948-11-5-2026-22-52-15.pdf) |
+| www.al.sp.gov.br | 4 | [link](https://www.al.sp.gov.br/repositorio/legislacao/lei/1989/lei-6374-01.03.1989.html) |
+| arquivos.al.ma.leg.br:8443 | 4 | [link](https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7799) |
+| www2.al.ce.gov.br | 2 | [link](https://www2.al.ce.gov.br/legislativo/ementario/lc37.htm) |
+| www.al.mt.gov.br | 2 | [link](https://www.al.mt.gov.br/storage/webdisco/cp/20251021104808125200.pdf) |
+| www.almg.gov.br | 2 | [link](https://www.almg.gov.br/legislacao-mineira/texto/LEI/19990/2011/?cons=1) |
+| www.legislabahia.ba.gov.br | 2 | [link](https://www.legislabahia.ba.gov.br/documentos/lei-no-7988-de-21-de-dezembro-de-2001) |
+| www.al.rn.leg.br | 2 | [link](https://www.al.rn.leg.br/storage/legislacao/2019/07/15/c090c4e0fbe64a9dec4f19456b6dcd4c.pdf) |
+| sapl.al.pb.leg.br | 1 | [link](https://sapl.al.pb.leg.br/media/sapl/public/materialegislativa/2026/154794/plo_8.171.pdf) |
+| assistenciasocial.se.gov.br | 1 | [link](https://assistenciasocial.se.gov.br/wp-content/uploads/2023/06/LEI-4731_2002-27_12_2002-LEI-DO-FUNCEP.pdf) |
+| sapl.al.al.leg.br | 1 | [link](https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3699/lei_no_9.776_de_22_de_dezembro_de_2025.pdf) |
+| imagens.seplag.ce.gov.br | 1 | [link](http://imagens.seplag.ce.gov.br/PDF/20191031/do20191031p01.pdf) |
+| sapl.al.rr.leg.br | 1 | [link](https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/2021/3857/lei_no_1608_de_30_de_dezembro_de_2021.pdf) |
+| al.to.leg.br | 1 | [link](https://al.to.leg.br/arquivo/56502) |
+| belt.al.ce.gov.br | 1 | [link](https://belt.al.ce.gov.br/index.php/component/k2/item/download/8359_15b75377d39c8bc32dc0a3cabd2fb0f7) |
+| www.al.rs.gov.br | 1 | [link](https://www.al.rs.gov.br/filerepository/replegiscomp/Lei%20n%C2%BA%2014.742.pdf) |
+| sapl.al.am.leg.br | 1 | [link](https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9755/9755_texto_integral.pdf) |
+| bancodeleis.alepa.pa.gov.br | 1 | [link](https://bancodeleis.alepa.pa.gov.br/arquivos/lei8315_2015_34348.pdf) |
+| (sem URL) | 1 |  |
+| legis.alepe.pe.gov.br | 1 | [link](https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=1&numero=19362&complemento=0&ano=2026&tipo=) |
 
 ### 12_MATERIAL_DE_APOIO_OFICIAL (217 arquivos)
 
@@ -421,10 +448,11 @@ Tabelas de classificação fiscal: TIPI por capítulo (código NCM, Ex, descriç
 |---|---:|---|
 | www.gov.br | 97 | [link](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/documentos-e-arquivos/tipi.xlsx) |
 | portalunico.siscomex.gov.br | 97 | [link](https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json) |
-| normasinternet2.receita.fazenda.gov.br | 31 |  |
+| normasinternet2.receita.fazenda.gov.br | 19 |  |
 | normas.leg.br | 7 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2023-10-31;11764) |
+| (sem URL) | 12 |  |
 
-Documentos fiscais eletrônicos baixados dos portais: `Acervo/Reforma Tributaria/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/` (mantidos separadamente).
+Documentos fiscais eletrônicos baixados dos portais: `Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS/` (mantidos separadamente).
 
 ### 14_LEIS_ALTERADAS_PELA_REFORMA (65 arquivos)
 
@@ -438,16 +466,18 @@ Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 
 
 ## Jurisprudência Tributária Administrativa (CARF e RFB)
 
-Pasta `Acervo/Reforma Tributaria/15_JURISPRUDENCIA_ADMINISTRATIVA_CARF_E_RFB/`, com roteador, catálogo e prompts próprios em `00_INSTRUCOES_E_PROMPTS/`.
+Pasta `Acervo/15_JURISPRUDENCIA_ADMINISTRATIVA_CARF_E_RFB/`, com roteador, catálogo e prompts próprios em `00_INSTRUCOES_E_PROMPTS/`.
 
 CARF: https://carf.economia.gov.br/ · Receita Federal: https://normasinternet2.receita.fazenda.gov.br/
 
 ## Arquivos originais
 
-Cada original baixado fica ao lado do `.md`. O índice `Acervo/Reforma Tributaria/_ORIGINAIS.csv` mostra, para cada `.md`, o original, o endereço usado e o resultado.
+O repositório guarda o `.md`. Os originais não são versionados, salvo os das pastas que os trazem ao lado do texto, como `05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS`. O índice `Acervo/_ORIGINAIS.csv` mostra, para cada `.md`, o original, o endereço usado e o resultado.
 
 ## Pendências conhecidas
 
-- 2003 de 2521 `.md` com URL têm original; faltam 518 (ver `status` no índice).
+- 2190 de 2708 `.md` com URL têm original; faltam 518 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
-- Fora do acervo, vistas só em notícia ou sem texto aberto: IN RFB 2.352, 2.355 e 2.356, ADI RFB 9 e 10, Portaria MF 3.709 e Res. CGSN 198. O site de normas da Receita não abre por programa.
+- Fora do acervo: anexos em PDF da IN RFB 2.356 (inclusive o Anexo X, a tabela de alíquotas de retenção) e da Portaria MF 3.709; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas; Guia Prático da EFD 3.2.5.
+- O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`). O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
+- Atos publicados só no DOU (Gecex, Secex, STN) não foram varridos em 22/12/2026.

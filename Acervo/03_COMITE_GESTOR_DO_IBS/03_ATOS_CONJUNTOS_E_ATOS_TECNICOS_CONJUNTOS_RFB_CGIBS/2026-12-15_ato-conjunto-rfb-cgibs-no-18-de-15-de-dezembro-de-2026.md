@@ -121,7 +121,7 @@ União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviç
                                                                      FLAVIO CESAR Assinado de forma
                                                                                    digital por FLAVIO
                                                                      MENDES DE CESAR MENDES DE
-                                                                     OLIVEIRA:3905 OLIVEIRA:39055043168
+                                                                     OLIVEIRA:3905 OLIVEIRA
                                                                                    Dados: 2026.12.16
                                                                      5043168       11:25:10 -04'00'
 

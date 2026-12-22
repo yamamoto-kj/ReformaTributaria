@@ -38,6 +38,8 @@ palavras_chave:
 
 > Fonte: [texto compilado do Planalto](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm), obtido em 2026-10-20. Redações tachadas foram omitidas; indicações de revogação, vigência e decisões judiciais foram preservadas. A compilação não dispensa a consulta às regras de transição e de produção de efeitos das emendas.
 
+> A EC 143/2026 (em vigor desde 13/12/2026) foi aplicada só na parte tributária: art. 149, § 5º, e arts. 126 e 126-A do ADCT, a partir do [texto oficial da emenda](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm). Ela também altera ou cria os arts. 17, 37, 100, 109, 164-B, 164-C, 165-A, 165-B, 166, 175-A, 195 e 212-A; para esses, leia junto o [arquivo da emenda](2026-12-11_emenda-constitucional-143-2026.md).
+
 > A EC 142/2026 (segurança pública, em vigor desde 3/12/2026) foi aplicada a partir do [texto oficial da emenda](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm), antes de o Planalto atualizar o texto compilado. Ela altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144, cria os arts. 144-A e 144-B e altera o art. 76 e cria os arts. 139 e 140 do ADCT; o art. 140 do ADCT tem vigência escalonada de 2027 a 2029. Os arts. 2º e 3º da emenda (polícias municipais e profissionais da segurança ferroviária) ficam só no texto da emenda.
 
 > No art. 7º, a EC 141/2026 prevê implementação gradual da jornada semanal (art. 6º) e vigência diferida da alteração do inciso XV (art. 10, I). Consulte as [regras e prazos da emenda](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm); a redação de 40 horas no inciso XIII não significa aplicação imediata desse limite a todos os contratos.
@@ -3536,6 +3538,8 @@ b) específica, tendo por base a unidade de medida adotada. (Incluído pela Emen
 
 **§ 4º** A lei definirá as hipóteses em que as contribuições incidirão uma única vez. (Incluído pela Emenda Constitucional nº 33, de 2001)
 
+**§ 5º** A União instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no inciso I do § 4º do art. 177 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
 **Art. 149-A.** Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
 **Parágrafo único.** É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica. (Incluído pela Emenda Constitucional nº 39, de 2002)
@@ -6940,19 +6944,25 @@ II - compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscai
 
 **Art. 126.** A partir de 2027: (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-I - serão cobrados:
+I - será cobrada a contribuição prevista no inciso V do caput do art. 195 da Constituição Federal; (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-a) a contribuição prevista no art. 195, V, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+a) (revogada); (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-b) o imposto previsto no art. 153, VIII, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+b) (revogada); (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea "a" do inciso I; (Incluído pela Emenda Constitucional nº 132, de 2023)
+II - serão extintas as contribuições previstas na alínea "b" do inciso I e no inciso IV do caput do art. 195 e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida no inciso I deste caput; (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-III - o imposto previsto no art. 153, IV, da Constituição Federal: (Incluído pela Emenda Constitucional nº 132, de 2023)
+III - o imposto previsto no inciso IV do caput do art. 153 da Constituição Federal terá suas alíquotas reduzidas a 0 (zero), exceto em relação aos produtos: (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e (Incluído pela Emenda Constitucional nº 132, de 2023)
+a) que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e (Redação dada pela Emenda Constitucional nº 143, de 2026)
 
-b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)
+b) enquadrados nas hipóteses de bens considerados prejudiciais à saúde ou ao meio ambiente para fins de incidência do imposto previsto no inciso VIII do caput do art. 153 da Constituição Federal, nos termos da lei complementar que o instituiu, observado o disposto no inciso II do caput do art. 126-A deste Ato das Disposições Constitucionais Transitórias. (Redação dada pela Emenda Constitucional nº 143, de 2026)
+
+**Art. 126-A.** A partir da produção de efeito das alíquotas a que se refere o inciso VI do § 6º do art. 153 da Constituição Federal: (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+I - será cobrado o imposto previsto no inciso VIII do caput do art. 153 da Constituição Federal; e (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+II - cessará a incidência do imposto previsto no inciso IV do caput do art. 153 sobre os produtos de que trata a alínea "b" do inciso III do caput do art. 126 deste Ato das Disposições Constitucionais Transitórias. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 **Art. 127.** Em 2027 e 2028, o imposto previsto no art. 156-A da Constituição Federal será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento). (Incluído pela Emenda Constitucional nº 132, de 2023)
 
