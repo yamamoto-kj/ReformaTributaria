@@ -20,317 +20,139 @@ palavras_chave:
 
 # NBC TG ESTRUTURA CONCEITUAL
 
-NORMA BRASILEIRA DE CONTABILIDADE, NBC TG ESTRUTURA CONCEITUAL, DE 21 DE NOVEMBRO DE 2019 Dá nova redação à NBC TG ESTRUTURA CONCEITUAL, que dispõe sobre a estrutura conceitual para relatório financeiro.
+NORMA BRASILEIRA DE CONTABILIDADE, NBC TG ESTRUTURA CONCEITUAL, DE 21 DE NOVEMBRO DE 2019
+
+Dá nova redação à NBC TG ESTRUTURA CONCEITUAL, que dispõe sobre a estrutura conceitual para relatório financeiro. O CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribuições legais e regimentais e com fundamento no disposto na alínea “f” do Art. 6º do Decreto-Lei n.º 9.295/1946, alterado pela Lei n.º 12.249/2010, faz saber que foi aprovada em seu Plenário a seguinte Norma Brasileira de Contabilidade (NBC), em consonância com a sua equivalente internacional Conceptual Framework do Iasb:
+
+NBC TG ESTRUTURA CONCEITUAL – ESTRUTURA CONCEITUAL PARA RELATÓRIO
+
+FINANCEIRO
+
+| Sumário | Item |
+| --- | --- |
+| SITUAÇÃO E FINALIDADE DA ESTRUTURA CONCEITUAL | SP1.1 – SP1.5 |
+| CAPÍTULO 1 – OBJETIVO DO RELATÓRIO FINANCEIRO PARA FINS GERAIS |  |
+| INTRODUÇÃO | 1.1 |
+| OBJETIVO, UTILIDADE E LIMITAÇÕES DO RELATÓRIO FINANCEIRO PARA FINS GERAIS | 1.2 – 1.11 |
+| INFORMAÇÕES SOBRE RECURSOS ECONÔMICOS DA ENTIDADE QUE REPORTA, REIVINDICAÇÕES CONTRA A ENTIDADE E ALTERAÇÕES EM RECURSOS E REIVINDICAÇÕES | 1.12 |
+| Recursos econômicos e reivindicações | 1.13 – 1.14 |
+| Alterações em recursos econômicos e reivindicações | 1.15 – 1.16 |
+| Desempenho financeiro refletido pela contabilização pelo regime de competência | 1.17 – 1.19 |
+| Desempenho financeiro refletido por fluxos de caixa passados | 1.20 |
+| Alterações em recursos econômicos e reivindicações não resultantes do desempenho financeiro | 1.21 |
+| INFORMAÇÕES SOBRE O USO DE RECURSOS ECONÔMICOS DA ENTIDADE | 1.22 – 1.23 |
+| CAPÍTULO 2 – CARACTERÍSTICAS QUALITATIVAS DE INFORMAÇÕES FINANCEIRAS ÚTEIS |  |
+| INTRODUÇÃO | 2.1 – 2.3 |
+| CARACTERÍSTICAS QUALITATIVAS DE INFORMAÇÕES FINANCEIRAS ÚTEIS | 2.4 – 2.38 |
+| Características qualitativas fundamentais | 2.5 – 2.22 |
+| Características qualitativas de melhoria | 2.23 – 2.38 |
+| RESTRIÇÕES DO CUSTO SOBRE RELATÓRIOS FINANCEIROS ÚTEIS | 2.39 – 2.43 |
+| CAPÍTULO 3 – DEMONSTRAÇÕES CONTÁBEIS E A ENTIDADE QUE REPORTA |  |
+| DEMONSTRAÇÕES CONTÁBEIS | 3.1 – 3.9 |
+| Objetivo e alcance das demonstrações contábeis | 3.2 – 3.3 |
+| Período de relatório | 3.4 – 3.7 |
+
+| Perspectiva adotada nas demonstrações contábeis | 3.8 |
+| --- | --- |
+| Premissa de continuidade operacional | 3.9 |
+| ENTIDADE QUE REPORTA | 3.10 – 3.18 |
+| Demonstrações contábeis consolidadas e não consolidadas | 3.15 – 3.18 |
+| CAPÍTULO 4 – ELEMENTOS DAS DEMONSTRAÇÕES CONTÁBEIS |  |
+| INTRODUÇÃO | 4.1 – 4.2 |
+| DEFINIÇÃO DE ATIVO | 4.3 – 4.25 |
+| Direito | 4.6 – 4.13 |
+| Potencial de produzir benefícios econômicos | 4.14 – 4.18 |
+| Controle | 4.19 – 4.25 |
+| DEFINIÇÃO DE PASSIVO | 4.26 – 4.47 |
+| Obrigação | 4.28 – 4.35 |
+| Transferência de recurso econômico | 4.36 – 4.41 |
+| Obrigação presente como resultado de eventos passados | 4.42 – 4.47 |
+| ATIVO E PASSIVO | 4.48 – 4.62 |
+| Unidade de conta | 4.48 – 4.55 |
+| Contrato executório | 4.56 – 4.58 |
+| Essência de direito contratual e obrigação contratual | 4.59 – 4.62 |
+| DEFINIÇÃO DE PATRIMÔNIO LÍQUIDO | 4.63 – 4.67 |
+| DEFINIÇÃO DE RECEITA E DESPESA | 4.68 – 4.72 |
+| CAPÍTULO 5 – RECONHECIMENTO E DESRECONHECIMENTO |  |
+| PROCESSO DE RECONHECIMENTO | 5.1 – 5.5 |
+| CRITÉRIOS DE RECONHECIMENTO | 5.6 – 5.25 |
+| Relevância | 5.12 – 5.17 |
+| Representação fidedigna | 5.18 – 5.25 |
+| DESRECONHECIMENTO | 5.26 – 5.33 |
+| CAPÍTULO 6 – MENSURAÇÃO |  |
+| INTRODUÇÃO | 6.1 – 6.3 |
+| BASES DE MENSURAÇÃO | 6.4 – 6.22 |
+| Custo histórico | 6.4 – 6.9 |
+| Valor atual | 6.10 – 6.22 |
+| INFORMAÇÕES FORNECIDAS POR BASES DE MENSURAÇÃO ESPECÍFICAS | 6.23 – 6.42 |
+| Custo histórico | 6.24 – 6.31 |
+| Valor atual | 6.32 – 6.42 |
+| FATORES A SEREM CONSIDERADOS AO SELECIONAR A BASE DE MENSURAÇÃO | 6.43 – 6.86 |
+| Relevância | 6.49 – 6.57 |
+| Representação fidedigna | 6.58 – 6.62 |
+
+| Características qualitativas de melhoria e a restrição de custo | 6.63 – 6.76 |
+| --- | --- |
+| Fatores específicos para mensuração inicial | 6.77 – 6.82 |
+| Mais de uma base de mensuração | 6.83 – 6.86 |
+| MENSURAÇÃO DE PATRIMÔNIO LÍQUIDO | 6.87 – 6.90 |
+| TÉCNICAS DE MENSURAÇÃO BASEADAS EM FLUXO DE CAIXA | 6.91 – 6.95 |
+| CAPÍTULO 7 – APRESENTAÇÃO E DIVULGAÇÃO |  |
+| APRESENTAÇÃO E DIVULGAÇÃO COMO FERRAMENTAS DE COMUNICAÇÃO | 7.1 – 7.3 |
+| OBJETIVOS E PRINCÍPIOS DE APRESENTAÇÃO E DIVULGAÇÃO | 7.4 – 7.6 |
+| CLASSIFICAÇÃO | 7.7 – 7.19 |
+| Classificação de ativos e passivos | 7.9 – 7.11 |
+| Classificação de patrimônio líquido | 7.12 – 7.13 |
+| Classificação de receitas e despesas | 7.14 – 7.19 |
+| AGREGAÇÃO | 7.20 – 7.22 |
+| CAPÍTULO 8 – CONCEITOS DE CAPITAL E MANUTENÇÃO DE CAPITAL |  |
+| CONCEITO DE CAPITAL | 8.1 – 8.2 |
+| CONCEITOS DE MANUTENÇÃO DE CAPITAL E DETERMINAÇÃO DO LUCRO | 8.3 – 8.9 |
+| AJUSTES PARA MANUTENÇÃO DE CAPITAL | 8.10 |
+| VIGÊNCIA |  |
+| APÊNDICE – DEFINIÇÕES DE TERMOS |  |
+
+SITUAÇÃO E FINALIDADE DA ESTRUTURA CONCEITUAL SP1.1 A Estrutura Conceitual para Relatório Financeiro (Estrutura Conceitual) descreve o
+
+objetivo do, e os conceitos para, relatório financeiro para fins gerais.
+
+A finalidade desta Estrutura Conceitual é: (a) auxiliar o desenvolvimento das Normas Internacionais de Contabilidade (IFRS) para
+
+que tenham base em conceitos consistentes; (b) auxiliar os responsáveis pela elaboração (preparadores) dos relatórios financeiros a
+
+desenvolver políticas contábeis consistentes quando nenhuma norma se aplica à determinada transação ou outro evento, ou quando a norma permite uma escolha de política contábil; e (c) auxiliar todas as partes a entender e interpretar as normas. O Conselho Federal de Contabilidade (CFC), considerando o seu objetivo de promover e manter a plena convergência das práticas contábeis adotadas no Brasil às Normas Internacionais de Contabilidade (IFRS) emitidas pelo IASB, decidiu desde 2008, adotar a Estrutura Conceitual para Relatório Financeiro emitida pelo Iasb no desenvolvimento de suas normas.
 
-O CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribuições legais e regimentais e com fundamento no disposto na alínea “f” do Art. 6º do Decreto-Lei n.º 9.295/1946, alterado pela Lei n.º 12.249/2010, faz saber que foi aprovada em seu Plenário a seguinte Norma Brasileira de Contabilidade (NBC), em consonância com a sua equivalente internacional Conceptual Framework do Iasb: NBC TG ESTRUTURA CONCEITUAL – ESTRUTURA CONCEITUAL PARA RELATÓRIO FINANCEIRO Sumário SITUAÇÃO E FINALIDADE DA ESTRUTURA CONCEITUAL
+A presente Estrutura Conceitual revisada foi emitida pelo Iasb em março de 2018.
 
-Item SP1.1 – SP1.5
+SP1.2 Esta Estrutura Conceitual não é uma norma propriamente dita. Nada contido nesta
 
-CAPÍTULO 1 – OBJETIVO DO RELATÓRIO FINANCEIRO PARA FINS GERAIS INTRODUÇÃO
+Estrutura Conceitual se sobrepõe a qualquer norma ou qualquer requisito em norma.
 
-1.1
+SP1.3 Para atingir o objetivo de relatório financeiro, para fins gerais, o Iasb pode algumas vezes
 
-OBJETIVO, UTILIDADE E LIMITAÇÕES DO RELATÓRIO FINANCEIRO PARA FINS GERAIS
+especificar requisitos que divergem de aspectos desta Estrutura Conceitual. Se isso for feito, ele explicará a divergência na Base para Conclusões em tal norma. SP1.4 Esta Estrutura Conceitual pode ser revisada de tempos a tempos com base na
 
-1.2 – 1.11
+experiência com a sua utilização. As revisões desta Estrutura Conceitual não levarão automaticamente a mudanças nas normas. Qualquer decisão de alterar uma norma exige que seja conduzido o devido processo para acrescentar um projeto à sua agenda e desenvolver a alteração a essa norma. SP1.5 Esta Estrutura Conceitual contribui para a missão declarada da IFRS Foundation e do
 
-INFORMAÇÕES SOBRE RECURSOS ECONÔMICOS DA ENTIDADE QUE REPORTA, REIVINDICAÇÕES CONTRA A ENTIDADE E ALTERAÇÕES EM RECURSOS E REIVINDICAÇÕES
+Iasb, que faz parte da IFRS Foundation. Essa missão é desenvolver normas que tragam transparência, prestação de contas (accountability) e eficiência aos mercados financeiros em todo o mundo. O trabalho do Iasb atende ao interesse público ao promover a confiança, o crescimento e a estabilidade financeira de longo prazo na economia mundial. Esta Estrutura Conceitual estabelece a base para normas que: (a) contribuem para a transparência ao melhorar a comparabilidade internacional e a
 
-1.12
+qualidade de informações financeiras, permitindo que os investidores e outros participantes do mercado tomem decisões econômicas fundamentadas; (b) reforçam a prestação de contas, reduzindo a lacuna de informações entre os
 
-Recursos econômicos e reivindicações
+provedores de capital e as pessoas a quem confiaram o seu dinheiro. As normas baseadas nesta Estrutura Conceitual fornecem informações necessárias para responsabilizar a administração. Como fonte de informações mundialmente comparáveis, essas normas também são de vital importância para os reguladores em todo o mundo; (c) contribuem para a eficiência econômica, ajudando os investidores a identificar
 
-1.13 – 1.14
+oportunidades e riscos em todo o mundo, melhorando assim a alocação de capital. Para os negócios, o uso de uma linguagem de contabilidade única e confiável derivada das normas com base nesta Estrutura Conceitual diminui o custo do capital e reduz os custos de relatórios internacionais.
 
-Alterações em recursos econômicos e reivindicações
-
-1.15 – 1.16
-
-Desempenho financeiro refletido pela contabilização pelo regime de competência
-
-1.17 – 1.19
-
-Desempenho financeiro refletido por fluxos de caixa passados
-
-1.20
-
-Alterações em recursos econômicos e reivindicações não resultantes do desempenho financeiro
-
-1.21
-
-INFORMAÇÕES SOBRE O USO DE RECURSOS ECONÔMICOS DA ENTIDADE
-
-1.22 – 1.23
-
-CAPÍTULO 2 – CARACTERÍSTICAS QUALITATIVAS DE INFORMAÇÕES FINANCEIRAS ÚTEIS INTRODUÇÃO
-
-2.1 – 2.3
-
-CARACTERÍSTICAS QUALITATIVAS DE INFORMAÇÕES FINANCEIRAS ÚTEIS
-
-2.4 – 2.38
-
-Características qualitativas fundamentais
-
-2.5 – 2.22
-
-Características qualitativas de melhoria
-
-2.23 – 2.38
-
-RESTRIÇÕES DO CUSTO SOBRE RELATÓRIOS FINANCEIROS ÚTEIS
-
-2.39 – 2.43
-
-CAPÍTULO 3 – DEMONSTRAÇÕES CONTÁBEIS E A ENTIDADE QUE REPORTA DEMONSTRAÇÕES CONTÁBEIS
-
-3.1 – 3.9
-
-Objetivo e alcance das demonstrações contábeis
-
-3.2 – 3.3
-
-Período de relatório
-
-3.4 – 3.7
-
-Perspectiva adotada nas demonstrações contábeis
-
-3.8
-
-Premissa de continuidade operacional
-
-3.9
-
-ENTIDADE QUE REPORTA
-
-3.10 – 3.18
-
-Demonstrações contábeis consolidadas e não consolidadas
-
-3.15 – 3.18
-
-CAPÍTULO 4 – ELEMENTOS DAS DEMONSTRAÇÕES CONTÁBEIS INTRODUÇÃO
-
-4.1 – 4.2
-
-DEFINIÇÃO DE ATIVO
-
-4.3 – 4.25
-
-Direito
-
-4.6 – 4.13
-
-Potencial de produzir benefícios econômicos
-
-4.14 – 4.18
-
-Controle
-
-4.19 – 4.25
-
-DEFINIÇÃO DE PASSIVO
-
-4.26 – 4.47
-
-Obrigação
-
-4.28 – 4.35
-
-Transferência de recurso econômico
-
-4.36 – 4.41
-
-Obrigação presente como resultado de eventos passados
-
-4.42 – 4.47
-
-ATIVO E PASSIVO
-
-4.48 – 4.62
-
-Unidade de conta
-
-4.48 – 4.55
-
-Contrato executório
-
-4.56 – 4.58
-
-Essência de direito contratual e obrigação contratual
-
-4.59 – 4.62
-
-DEFINIÇÃO DE PATRIMÔNIO LÍQUIDO
-
-4.63 – 4.67
-
-DEFINIÇÃO DE RECEITA E DESPESA
-
-4.68 – 4.72
-
-CAPÍTULO 5 – RECONHECIMENTO E DESRECONHECIMENTO PROCESSO DE RECONHECIMENTO
-
-5.1 – 5.5
-
-CRITÉRIOS DE RECONHECIMENTO
-
-5.6 – 5.25
-
-Relevância
-
-5.12 – 5.17
-
-Representação fidedigna
-
-5.18 – 5.25
-
-DESRECONHECIMENTO
-
-5.26 – 5.33
-
-CAPÍTULO 6 – MENSURAÇÃO INTRODUÇÃO
-
-6.1 – 6.3
-
-BASES DE MENSURAÇÃO
-
-6.4 – 6.22
-
-Custo histórico
-
-6.4 – 6.9
-
-Valor atual
-
-6.10 – 6.22
-
-INFORMAÇÕES FORNECIDAS POR BASES DE MENSURAÇÃO ESPECÍFICAS
-
-6.23 – 6.42
-
-Custo histórico
-
-6.24 – 6.31
-
-Valor atual
-
-6.32 – 6.42
-
-FATORES A SEREM CONSIDERADOS AO SELECIONAR A BASE DE MENSURAÇÃO
-
-6.43 – 6.86
-
-Relevância
-
-6.49 – 6.57
-
-Representação fidedigna
-
-6.58 – 6.62
-
-Características qualitativas de melhoria e a restrição de custo
-
-6.63 – 6.76
-
-Fatores específicos para mensuração inicial
-
-6.77 – 6.82
-
-Mais de uma base de mensuração
-
-6.83 – 6.86
-
-MENSURAÇÃO DE PATRIMÔNIO LÍQUIDO
-
-6.87 – 6.90
-
-TÉCNICAS DE MENSURAÇÃO BASEADAS EM FLUXO DE CAIXA
-
-6.91 – 6.95
-
-CAPÍTULO 7 – APRESENTAÇÃO E DIVULGAÇÃO APRESENTAÇÃO E DIVULGAÇÃO COMO FERRAMENTAS DE COMUNICAÇÃO
-
-7.1 – 7.3
-
-OBJETIVOS E PRINCÍPIOS DE APRESENTAÇÃO E DIVULGAÇÃO
-
-7.4 – 7.6
-
-CLASSIFICAÇÃO
-
-7.7 – 7.19
-
-Classificação de ativos e passivos
-
-7.9 – 7.11
-
-Classificação de patrimônio líquido
-
-7.12 – 7.13
-
-Classificação de receitas e despesas
-
-7.14 – 7.19
-
-AGREGAÇÃO
-
-7.20 – 7.22
-
-CAPÍTULO 8 – CONCEITOS DE CAPITAL E MANUTENÇÃO DE CAPITAL CONCEITO DE CAPITAL
-
-8.1 – 8.2
-
-CONCEITOS DE MANUTENÇÃO DE CAPITAL E DETERMINAÇÃO DO LUCRO
-
-8.3 – 8.9
-
-AJUSTES PARA MANUTENÇÃO DE CAPITAL
-
-8.10
-
-VIGÊNCIA APÊNDICE – DEFINIÇÕES DE TERMOS
-
-SITUAÇÃO E FINALIDADE DA ESTRUTURA CONCEITUAL SP1.1 A Estrutura Conceitual para Relatório Financeiro (Estrutura Conceitual) descreve o objetivo do, e os conceitos para, relatório financeiro para fins gerais. A finalidade desta Estrutura Conceitual é: (a) auxiliar o desenvolvimento das Normas Internacionais de Contabilidade (IFRS) para que tenham base em conceitos consistentes; (b) auxiliar os responsáveis pela elaboração (preparadores) dos relatórios financeiros a desenvolver políticas contábeis consistentes quando nenhuma norma se aplica à determinada transação ou outro evento, ou quando a norma permite uma escolha de política contábil; e (c) auxiliar todas as partes a entender e interpretar as normas. O Conselho Federal de Contabilidade (CFC), considerando o seu objetivo de promover e manter a plena convergência das práticas contábeis adotadas no Brasil às Normas Internacionais de Contabilidade (IFRS) emitidas pelo IASB, decidiu desde 2008, adotar a Estrutura Conceitual para Relatório Financeiro emitida pelo Iasb no desenvolvimento de suas normas. A presente Estrutura Conceitual revisada foi emitida pelo Iasb em março de 2018. SP1.2 Esta Estrutura Conceitual não é uma norma propriamente dita. Nada contido nesta Estrutura Conceitual se sobrepõe a qualquer norma ou qualquer requisito em norma.
-
-SP1.3 Para atingir o objetivo de relatório financeiro, para fins gerais, o Iasb pode algumas vezes especificar requisitos que divergem de aspectos desta Estrutura Conceitual. Se isso for feito, ele explicará a divergência na Base para Conclusões em tal norma. SP1.4 Esta Estrutura Conceitual pode ser revisada de tempos a tempos com base na experiência com a sua utilização. As revisões desta Estrutura Conceitual não levarão automaticamente a mudanças nas normas. Qualquer decisão de alterar uma norma exige que seja conduzido o devido processo para acrescentar um projeto à sua agenda e desenvolver a alteração a essa norma. SP1.5 Esta Estrutura Conceitual contribui para a missão declarada da IFRS Foundation e do Iasb, que faz parte da IFRS Foundation. Essa missão é desenvolver normas que tragam transparência, prestação de contas (accountability) e eficiência aos mercados financeiros em todo o mundo. O trabalho do Iasb atende ao interesse público ao promover a confiança, o crescimento e a estabilidade financeira de longo prazo na economia mundial. Esta Estrutura Conceitual estabelece a base para normas que: (a) contribuem para a transparência ao melhorar a comparabilidade internacional e a qualidade de informações financeiras, permitindo que os investidores e outros participantes do mercado tomem decisões econômicas fundamentadas; (b) reforçam a prestação de contas, reduzindo a lacuna de informações entre os provedores de capital e as pessoas a quem confiaram o seu dinheiro. As normas baseadas nesta Estrutura Conceitual fornecem informações necessárias para responsabilizar a administração. Como fonte de informações mundialmente comparáveis, essas normas também são de vital importância para os reguladores em todo o mundo; (c) contribuem para a eficiência econômica, ajudando os investidores a identificar oportunidades e riscos em todo o mundo, melhorando assim a alocação de capital. Para os negócios, o uso de uma linguagem de contabilidade única e confiável derivada das normas com base nesta Estrutura Conceitual diminui o custo do capital e reduz os custos de relatórios internacionais.
-
-Sumário
-
-Item
-
-CAPÍTULO 1 – OBJETIVO DO RELATÓRIO FINANCEIRO PARA FINS GERAIS INTRODUÇÃO
-
-1.1
-
-OBJETIVO, UTILIDADE E LIMITAÇÕES DO RELATÓRIO FINANCEIRO PARA FINS GERAIS
-
-1.2 – 1.11
-
-INFORMAÇÕES SOBRE RECURSOS ECONÔMICOS DA ENTIDADE QUE REPORTA, REIVINDICAÇÕES CONTRA A ENTIDADE E ALTERAÇÕES EM RECURSOS E REIVINDICAÇÕES
-
-1.12
-
-Recursos econômicos e reivindicações
-
-1.13 – 1.14
-
-Alterações em recursos econômicos e reivindicações
-
-1.15 – 1.16
-
-Desempenho financeiro refletido pela contabilização pelo regime de competência
-
-1.17 – 1.19
-
-Desempenho financeiro refletido por fluxos de caixa passados
-
-1.20
-
-Alterações em recursos econômicos e reivindicações não resultantes do
-
-1.21
+| Sumário | Item |
+| --- | --- |
+| CAPÍTULO 1 – OBJETIVO DO RELATÓRIO FINANCEIRO PARA FINS GERAIS |  |
+| INTRODUÇÃO | 1.1 |
+| OBJETIVO, UTILIDADE E LIMITAÇÕES DO RELATÓRIO FINANCEIRO PARA FINS GERAIS | 1.2 – 1.11 |
+| INFORMAÇÕES SOBRE RECURSOS ECONÔMICOS DA ENTIDADE QUE REPORTA, REIVINDICAÇÕES CONTRA A ENTIDADE E ALTERAÇÕES EM RECURSOS E REIVINDICAÇÕES | 1.12 |
+| Recursos econômicos e reivindicações | 1.13 – 1.14 |
+| Alterações em recursos econômicos e reivindicações | 1.15 – 1.16 |
+| Desempenho financeiro refletido pela contabilização pelo regime de competência | 1.17 – 1.19 |
+| Desempenho financeiro refletido por fluxos de caixa passados | 1.20 |
+| Alterações em recursos econômicos e reivindicações não resultantes do | 1.21 |
 
 desempenho financeiro INFORMAÇÕES SOBRE O USO DE RECURSOS ECONÔMICOS DA ENTIDADE
 
@@ -378,93 +200,39 @@ A administração da entidade que reporta também está interessada em informaç
 
 futuros fluxos de caixa serão distribuídos entre aqueles que tiverem reivindicações contra a entidade que reporta. 1.14 Diferentes tipos de recursos econômicos afetam diferentemente a avaliação, por usuário, das perspectivas de fluxos de caixa futuros da entidade que reporta. Alguns fluxos de caixa futuros resultam diretamente de recursos econômicos existentes, tais como contas a receber. Outros fluxos de caixa resultam da utilização de vários recursos em conjunto para produzir e comercializar produtos ou serviços a clientes. Embora esses fluxos de caixa não possam ser identificados com recursos econômicos (ou reivindicações) individuais, os usuários de relatórios financeiros precisam conhecer a natureza e o valor dos recursos disponíveis para uso nas operações da entidade que reporta. Alterações em recursos econômicos e reivindicações 1.15 Alterações nos recursos econômicos e reivindicações da entidade que reporta resultam do desempenho financeiro dessa entidade (ver itens de 1.17 a 1.20) e de outros eventos ou transações, como a emissão de instrumentos de dívida ou de instrumentos patrimoniais (ver item 1.21). Para avaliar adequadamente tanto as perspectivas de fluxos de entrada de caixa futuros para a entidade que reporta quanto à gestão de recursos da administração sobre os recursos econômicos da entidade, os usuários precisam ser capazes de identificar esses dois tipos de mudanças. 1.16 Informações sobre o desempenho financeiro da entidade que reporta ajudam os usuários a compreender o retorno produzido pela entidade sobre seus recursos econômicos. Informações sobre o retorno produzido pela entidade podem ajudar os usuários a avaliar a gestão de recursos da administração sobre os recursos econômicos da entidade. Informações sobre a variação e os componentes desse retorno também são importantes, especialmente na avaliação da incerteza dos fluxos de caixa futuros. Informações sobre o desempenho financeiro passado da entidade que reporta e sobre como a sua administração cumpriu suas responsabilidades de gestão de recursos são normalmente úteis para prever os retornos futuros da entidade sobre seus recursos econômicos. Desempenho financeiro refletido pela contabilização pelo regime de competência 1.17 O regime de competência reflete os efeitos de transações e outros eventos e circunstâncias sobre reivindicações e recursos econômicos da entidade que reporta nos períodos em que esses efeitos ocorrem, mesmo que os pagamentos e recebimentos à vista resultantes ocorram em período diferente. Isso é importante porque informações sobre os recursos econômicos e reivindicações da entidade que reporta e mudanças em seus recursos econômicos e reivindicações durante o período fornecem uma base melhor para a avaliação do desempenho passado e futuro da entidade do que informações exclusivamente sobre recebimentos e pagamentos à vista durante esse período. 1.18 Informações sobre o desempenho financeiro da entidade que reporta durante o período, refletidas por mudanças em seus recursos econômicos e reivindicações, exceto aquelas resultantes da obtenção de recursos adicionais diretamente de investidores e credores (ver item 1.21), são úteis na avaliação da capacidade passada e futura da entidade de gerar fluxos de entrada de caixa líquidos. Essas informações indicam em que medida a entidade que reporta aumentou seus recursos econômicos disponíveis e, assim, a sua capacidade de gerar fluxos de entrada de caixa líquidos por meio de suas operações e, não, pela obtenção de recursos adicionais diretamente de investidores e credores. Informações sobre o desempenho financeiro da entidade que reporta durante o período também podem ajudar os usuários a avaliar a gestão de recursos da administração sobre os recursos econômicos da entidade. 1.19 Informações sobre o desempenho financeiro da entidade que reporta durante o período podem indicar também em que medida eventos como alterações nos preços de mercado ou
 
-nas taxas de juros aumentaram ou diminuíram os recursos econômicos e reivindicações da entidade, afetando assim a capacidade da entidade de gerar fluxos de entrada de caixa líquidos. Desempenho financeiro refletido por fluxos de caixa passados 1.20 Informações sobre os fluxos de caixa da entidade que reporta durante o período também auxiliam os usuários a avaliar a capacidade da entidade de gerar futuros fluxos de entrada de caixa líquidos e avaliar a gestão de recursos da administração sobre os recursos econômicos da entidade. Essas informações indicam como a entidade que reporta obtém e despende caixa, incluindo informações sobre contratação e amortização de dívida, dividendos em dinheiro ou outras distribuições de caixa a investidores, e outros fatores que podem afetar a liquidez ou solvência da entidade. Informações sobre fluxos de caixa auxiliam os usuários a compreender as operações da entidade que reporta, avaliar suas atividades de financiamento e investimento, avaliar sua liquidez ou solvência e interpretar outras informações sobre o desempenho financeiro. Alterações em recursos econômicos e reivindicações não resultantes do desempenho financeiro 1.21 Os recursos econômicos e reivindicações da entidade que reporta podem sofrer alterações também por outras razões além do desempenho financeiro, como, por exemplo, a emissão de instrumentos de dívida ou de instrumentos patrimoniais. Informações sobre este tipo de alteração são necessárias para propiciar aos usuários pleno entendimento do motivo para as alterações nos recursos econômicos e reivindicações da entidade que reporta e das implicações dessas alterações em seu desempenho financeiro futuro. Informações sobre o uso de recursos econômicos da entidade 1.22 Informações sobre a eficiência e a eficácia da administração da entidade que reporta no cumprimento de suas responsabilidades sobre o uso dos recursos econômicos da entidade ajudam os usuários a avaliar a gestão de recursos da administração sobre esses recursos. Essas informações também são úteis para prever quão eficiente e eficazmente a administração usará os recursos econômicos da entidade em períodos futuros. Portanto, podem ser úteis para avaliar as perspectivas da entidade de futuros fluxos de entrada de caixa líquidos. 1.23 Exemplos de responsabilidades da administração sobre o uso dos recursos econômicos da entidade incluem proteger esses recursos contra efeitos desfavoráveis de fatores econômicos, como mudanças de preços e tecnológicas, e garantir que a entidade cumpra as leis, regulamentos e disposições contratuais aplicáveis.
+nas taxas de juros aumentaram ou diminuíram os recursos econômicos e reivindicações da entidade, afetando assim a capacidade da entidade de gerar fluxos de entrada de caixa líquidos.
 
-Sumário
+Desempenho financeiro refletido por fluxos de caixa passados 1.20 Informações sobre os fluxos de caixa da entidade que reporta durante o período também auxiliam os usuários a avaliar a capacidade da entidade de gerar futuros fluxos de entrada de caixa líquidos e avaliar a gestão de recursos da administração sobre os recursos econômicos da entidade. Essas informações indicam como a entidade que reporta obtém e despende caixa, incluindo informações sobre contratação e amortização de dívida, dividendos em dinheiro ou outras distribuições de caixa a investidores, e outros fatores que podem afetar a liquidez ou solvência da entidade. Informações sobre fluxos de caixa auxiliam os usuários a compreender as operações da entidade que reporta, avaliar suas atividades de financiamento e investimento, avaliar sua liquidez ou solvência e interpretar outras informações sobre o desempenho financeiro.
 
-Item
+Alterações em recursos econômicos e reivindicações não resultantes do desempenho financeiro 1.21 Os recursos econômicos e reivindicações da entidade que reporta podem sofrer alterações também por outras razões além do desempenho financeiro, como, por exemplo, a emissão de instrumentos de dívida ou de instrumentos patrimoniais. Informações sobre este tipo de alteração são necessárias para propiciar aos usuários pleno entendimento do motivo para as alterações nos recursos econômicos e reivindicações da entidade que reporta e das implicações dessas alterações em seu desempenho financeiro futuro. Informações sobre o uso de recursos econômicos da entidade 1.22 Informações sobre a eficiência e a eficácia da administração da entidade que reporta no cumprimento de suas responsabilidades sobre o uso dos recursos econômicos da entidade ajudam os usuários a avaliar a gestão de recursos da administração sobre esses recursos. Essas informações também são úteis para prever quão eficiente e eficazmente a administração usará os recursos econômicos da entidade em períodos futuros. Portanto, podem ser úteis para avaliar as perspectivas da entidade de futuros fluxos de entrada de caixa líquidos. 1.23 Exemplos de responsabilidades da administração sobre o uso dos recursos econômicos da entidade incluem proteger esses recursos contra efeitos desfavoráveis de fatores econômicos, como mudanças de preços e tecnológicas, e garantir que a entidade cumpra as leis, regulamentos e disposições contratuais aplicáveis.
 
-CAPÍTULO 2 – CARACTERÍSTICAS QUALITATIVAS DE INFORMAÇÕES FINANCEIRAS ÚTEIS INTRODUÇÃO
+| Sumário | Item |
+| --- | --- |
+| CAPÍTULO 2 – CARACTERÍSTICAS QUALITATIVAS DE INFORMAÇÕES FINANCEIRAS ÚTEIS |  |
+| INTRODUÇÃO | 2.1 – 2.3 |
+| CARACTERÍSTICAS QUALITATIVAS DE INFORMAÇÕES FINANCEIRAS ÚTEIS | 2.4 – 2.38 |
+| Características qualitativas fundamentais | 2.5 – 2.22 |
+| Relevância | 2.6 – 2.10 |
+| Materialidade | 2.11 |
+| Representação fidedigna | 2.12 – 2.19 |
 
-2.1 – 2.3
+| Aplicação das características qualitativas fundamentais | 2.20 – 2.22 |
+| --- | --- |
+| Características qualitativas de melhoria | 2.23 – 2.38 |
+| Comparabilidade | 2.24 – 2.29 |
+| Capacidade de verificação | 2.30 – 2.32 |
+| Tempestividade | 2.33 |
+| Compreensibilidade | 2.34 – 2.36 |
+| Aplicação das características qualitativas de melhoria | 2.37 – 2.38 |
+| RESTRIÇÕES DO CUSTO SOBRE RELATÓRIOS FINANCEIROS ÚTEIS | 2.39 – 2.43 |
 
-CARACTERÍSTICAS QUALITATIVAS DE INFORMAÇÕES FINANCEIRAS ÚTEIS
+Introdução 2.1 As características qualitativas de informações financeiras úteis discutidas neste Capítulo identificam os tipos de informações que tendem a ser mais úteis a investidores, credores por empréstimos e outros credores, existentes e potenciais, para que tomem decisões sobre a entidade que reporta com base nas informações contidas em seu relatório financeiro (informações financeiras). 2.2 Relatórios financeiros fornecem informações sobre os recursos econômicos da entidade que reporta, reivindicações contra a entidade que reporta e os efeitos de transações e outros eventos e condições que alteram esses recursos e reivindicações. (Essas informações são referidas nesta Estrutura Conceitual como informações sobre os fenômenos econômicos.) Alguns relatórios financeiros incluem também material explicativo sobre as expectativas e estratégias da administração para a entidade que reporta e outros tipos de informações prospectivas. 2.3 As características qualitativas de informações financeiras úteis5 se aplicam a informações financeiras fornecidas nas demonstrações contábeis, bem como a informações financeiras fornecidas de outras formas. O custo, que é uma restrição generalizada sobre a capacidade da entidade que reporta de fornecer informações financeiras úteis, se aplica de forma similar. Contudo, as considerações, ao se aplicarem as características qualitativas e a restrição de custo, podem ser diferentes para tipos diferentes de informações. Por exemplo, aplicá-las a informações prospectivas pode ser diferente de aplicá-las a informações sobre recursos econômicos e reivindicações existentes e a alterações nesses recursos e reivindicações. Características qualitativas de informações financeiras úteis 2.4 Se informações financeiras devem ser úteis, elas devem ser relevantes e representar fidedignamente aquilo que pretendem representar. A utilidade das informações financeiras é aumentada se forem comparáveis, verificáveis, tempestivas e compreensíveis.
 
-2.4 – 2.38
+Características qualitativas fundamentais 2.5 As características qualitativas fundamentais são relevância e representação fidedigna.
 
-Características qualitativas fundamentais
+Relevância 2.6 Informações financeiras relevantes são capazes de fazer diferença nas decisões tomadas pelos usuários. Informações podem ser capazes de fazer diferença em uma decisão ainda
 
-2.5 – 2.22
-
-Relevância
-
-2.6 – 2.10
-
-Materialidade
-
-2.11
-
-Representação fidedigna
-
-2.12 – 2.19
-
-Aplicação das características qualitativas fundamentais
-
-2.20 – 2.22
-
-Características qualitativas de melhoria
-
-2.23 – 2.38
-
-Comparabilidade
-
-2.24 – 2.29
-
-Capacidade de verificação
-
-2.30 – 2.32
-
-Tempestividade
-
-2.33
-
-Compreensibilidade
-
-2.34 – 2.36
-
-Aplicação das características qualitativas de melhoria
-
-2.37 – 2.38
-
-RESTRIÇÕES DO CUSTO SOBRE RELATÓRIOS FINANCEIROS ÚTEIS
-
-2.39 – 2.43
-
-Introdução 2.1
-
-As características qualitativas de informações financeiras úteis discutidas neste Capítulo identificam os tipos de informações que tendem a ser mais úteis a investidores, credores por empréstimos e outros credores, existentes e potenciais, para que tomem decisões sobre a entidade que reporta com base nas informações contidas em seu relatório financeiro (informações financeiras).
-
-2.2
-
-Relatórios financeiros fornecem informações sobre os recursos econômicos da entidade que reporta, reivindicações contra a entidade que reporta e os efeitos de transações e outros eventos e condições que alteram esses recursos e reivindicações. (Essas informações são referidas nesta Estrutura Conceitual como informações sobre os fenômenos econômicos.) Alguns relatórios financeiros incluem também material explicativo sobre as expectativas e estratégias da administração para a entidade que reporta e outros tipos de informações prospectivas.
-
-2.3
-
-As características qualitativas de informações financeiras úteis5 se aplicam a informações financeiras fornecidas nas demonstrações contábeis, bem como a informações financeiras fornecidas de outras formas. O custo, que é uma restrição generalizada sobre a capacidade da entidade que reporta de fornecer informações financeiras úteis, se aplica de forma similar. Contudo, as considerações, ao se aplicarem as características qualitativas e a restrição de custo, podem ser diferentes para tipos diferentes de informações. Por exemplo, aplicá-las a informações prospectivas pode ser diferente de aplicá-las a informações sobre recursos econômicos e reivindicações existentes e a alterações nesses recursos e reivindicações.
-
-Características qualitativas de informações financeiras úteis 2.4
-
-Se informações financeiras devem ser úteis, elas devem ser relevantes e representar fidedignamente aquilo que pretendem representar. A utilidade das informações financeiras é aumentada se forem comparáveis, verificáveis, tempestivas e compreensíveis. Características qualitativas fundamentais
-
-2.5
-
-As características qualitativas fundamentais são relevância e representação fidedigna. Relevância
-
-2.6
-
-Informações financeiras relevantes são capazes de fazer diferença nas decisões tomadas pelos usuários. Informações podem ser capazes de fazer diferença em uma decisão ainda
-
-Ao longo da Estrutura Conceitual, os termos “características qualitativas” e “restrição de custo” referem-se às características qualitativas de informações financeiras úteis e às restrições de custo sobre essas informações.
+5 Ao longo da Estrutura Conceitual, os termos “características qualitativas” e “restrição de custo” referem-se às características qualitativas de informações financeiras úteis e às restrições de custo sobre essas informações.
 
 que alguns usuários optem por não tirar vantagem delas ou já tenham conhecimento delas a partir de outras fontes. 2.7
 
@@ -490,51 +258,30 @@ restrição de custo, os quais não são considerados neste exemplo). Em primeir
 
 buscar o auxílio de consultor para compreender informações sobre fenômenos econômicos complexos. Aplicação das características qualitativas de melhoria 2.37 As características qualitativas de melhoria devem ser maximizadas tanto quanto possível. Contudo, as características qualitativas de melhoria, seja individualmente ou como grupo, não podem tornar informações úteis se essas informações forem irrelevantes ou não fornecerem representação fidedigna do que pretendem representar. 2.38 A aplicação das características qualitativas de melhoria é um processo iterativo que não segue uma ordem prescrita. Algumas vezes, a característica qualitativa de melhoria pode ter de ser diminuída para maximizar outra característica qualitativa de melhoria. Por exemplo, a redução temporária na comparabilidade como resultado da aplicação prospectiva de nova norma pode ser vantajosa para aumentar a relevância ou a representação fidedigna em longo prazo. Divulgações apropriadas podem compensar parcialmente a não comparabilidade. Restrições do custo sobre relatórios financeiros úteis 2.39 O custo é uma restrição generalizada sobre as informações que podem ser fornecidas pelo relatório financeiro. O relatório de informações financeiras impõe custos, e é importante que esses custos sejam justificados pelos benefícios de apresentar essas informações. Há vários tipos de custos e benefícios a serem considerados. 2.40 Os fornecedores de informações financeiras gastam a maior parte dos esforços envolvidos na coleta, processamento, verificação e disseminação de informações financeiras, mas, em última instância, os usuários arcam com esses custos na forma de retornos reduzidos. Os usuários de informações financeiras podem também incorrer em custos de análise e interpretação das informações fornecidas. Se as informações necessárias não são fornecidas, os usuários incorrem em custos adicionais para obter essas informações em qualquer outra parte ou para estimá-las. 2.41 A apresentação de informações financeiras que sejam relevantes e representem de forma fidedigna aquilo que pretendem representar ajuda os usuários a tomar decisões com mais confiança. Isso resulta no funcionamento mais eficiente dos mercados de capitais e no menor custo de capital para a economia como um todo. O investidor, mutuante ou outro credor individual recebe também os benefícios ao tomar decisões mais informadas. Contudo, não é possível aos relatórios financeiros para fins gerais fornecer todas as informações que cada usuário acredita serem relevantes. 2.42 Ao aplicar a restrição de custo, deve-se avaliar se é provável que os benefícios do relatório de informações específicas justificam os custos incorridos para fornecer e utilizar essas informações. Ao aplicar a restrição de custo no desenvolvimento da norma proposta, buscam-se informações de fornecedores de informações financeiras, usuários, auditores, acadêmicos e outros sobre a natureza e a quantidade esperada dos benefícios e custos dessa norma. Na maior parte das situações, as avaliações se baseiam na combinação de informações quantitativas e qualitativas. 2.43 Devido à subjetividade inerente, as avaliações de diferentes indivíduos sobre os custos e benefícios da apresentação de itens específicos de informações financeiras variam. Portanto, procura-se considerar custos e benefícios em relação ao relatório financeiro, de modo geral, e, não apenas, em relação a entidades individuais que reportam. Isto não significa que as avaliações de custos e benefícios sempre justificam os mesmos requisitos de relatório para todas as entidades. Diferenças podem ser apropriadas por conta dos diferentes portes das entidades, diferentes formas de obtenção de capital (pública ou privada), diferentes necessidades dos usuários ou outros fatores.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| CAPÍTULO 3 – DEMONSTRAÇÕES CONTÁBEIS E A ENTIDADE QUE REPORTA |  |
+| DEMONSTRAÇÕES CONTÁBEIS | 3.1 – 3.9 |
+| Objetivo e alcance das demonstrações contábeis | 3.2 – 3.3 |
+| Período de relatório | 3.4 – 3.7 |
+| Perspectiva adotada nas demonstrações contábeis | 3.8 |
+| Premissa de continuidade operacional | 3.9 |
+| ENTIDADE QUE REPORTA | 3.10 – 3.18 |
+| Demonstrações contábeis consolidadas e não consolidadas | 3.15 – 3.18 |
 
-Item
+Demonstrações contábeis 3.1 Os Capítulos 1 e 2 discutem as informações fornecidas em relatórios financeiros para fins gerais e os Capítulos 3 a 8 discutem as informações fornecidas nas demonstrações contábeis para fins gerais, que são uma forma específica de relatórios financeiros para fins gerais. As demonstrações contábeis7 fornecem informações sobre recursos econômicos da entidade que reporta; reivindicações contra a entidade e alterações nesses recursos; e reivindicações que atendem às definições dos elementos das demonstrações contábeis (ver Tabela 4.1).
 
-CAPÍTULO 3 – DEMONSTRAÇÕES CONTÁBEIS E A ENTIDADE QUE REPORTA DEMONSTRAÇÕES CONTÁBEIS
+Objetivo e alcance das demonstrações contábeis 3.2 O objetivo das demonstrações contábeis é fornecer informações financeiras sobre os ativos, passivos, patrimônio líquido, receitas e despesas da entidade que reporta8 que sejam úteis aos usuários das demonstrações contábeis na avaliação das perspectivas para futuros fluxos de entrada de caixa líquidos para a entidade que reporta e na avaliação da gestão de recursos da administração sobre os recursos econômicos da entidade (ver item 1.3). 3.3 Essas informações são fornecidas: (a) no balanço patrimonial, ao reconhecer ativos, passivos e patrimônio líquido; (b) na demonstração do resultado e na demonstração do resultado abrangente,9 ao
 
-3.1 – 3.9
+reconhecer receitas e despesas; e (c) em outras demonstrações e notas explicativas, ao apresentar e divulgar informações
 
-Objetivo e alcance das demonstrações contábeis
+sobre: (i) ativos, passivos, patrimônio líquido, receitas e despesas reconhecidos (ver item
 
-3.2 – 3.3
+5.1), incluindo informações sobre sua natureza e sobre os riscos resultantes desses ativos e passivos reconhecidos; (ii) ativos e passivos que não foram reconhecidos (ver item 5.6), incluindo informações
 
-Período de relatório
+sobre sua natureza e sobre os riscos resultantes deles; (iii) fluxos de caixa; (iv) contribuições de detentores de direitos sobre o patrimônio e distribuições a eles; e
 
-3.4 – 3.7
-
-Perspectiva adotada nas demonstrações contábeis
-
-3.8
-
-Premissa de continuidade operacional
-
-3.9
-
-ENTIDADE QUE REPORTA
-
-3.10 – 3.18
-
-Demonstrações contábeis consolidadas e não consolidadas
-
-3.15 – 3.18
-
-Demonstrações contábeis 3.1
-
-Os Capítulos 1 e 2 discutem as informações fornecidas em relatórios financeiros para fins gerais e os Capítulos 3 a 8 discutem as informações fornecidas nas demonstrações contábeis para fins gerais, que são uma forma específica de relatórios financeiros para fins gerais. As demonstrações contábeis7 fornecem informações sobre recursos econômicos da entidade que reporta; reivindicações contra a entidade e alterações nesses recursos; e reivindicações que atendem às definições dos elementos das demonstrações contábeis (ver Tabela 4.1). Objetivo e alcance das demonstrações contábeis
-
-3.2
-
-O objetivo das demonstrações contábeis é fornecer informações financeiras sobre os ativos, passivos, patrimônio líquido, receitas e despesas da entidade que reporta8 que sejam úteis aos usuários das demonstrações contábeis na avaliação das perspectivas para futuros fluxos de entrada de caixa líquidos para a entidade que reporta e na avaliação da gestão de recursos da administração sobre os recursos econômicos da entidade (ver item 1.3).
-
-3.3
-
-Essas informações são fornecidas: (a) no balanço patrimonial, ao reconhecer ativos, passivos e patrimônio líquido; (b) na demonstração do resultado e na demonstração do resultado abrangente,9 ao reconhecer receitas e despesas; e (c) em outras demonstrações e notas explicativas, ao apresentar e divulgar informações sobre: (i) ativos, passivos, patrimônio líquido, receitas e despesas reconhecidos (ver item 5.1), incluindo informações sobre sua natureza e sobre os riscos resultantes desses ativos e passivos reconhecidos; (ii) ativos e passivos que não foram reconhecidos (ver item 5.6), incluindo informações sobre sua natureza e sobre os riscos resultantes deles; (iii) fluxos de caixa; (iv) contribuições de detentores de direitos sobre o patrimônio e distribuições a eles; e
-
-Ao longo da Estrutura Conceitual, o termo “demonstrações contábeis” refere-se a demonstrações contábeis para fins gerais. Ativos, passivos, patrimônio líquido, receitas e despesas estão definidos na Tabela 4.1. Eles são elementos das demonstrações contábeis. A Estrutura Conceitual não especifica se a(s) demonstração(ões) de desempenho financeiro compreende(m) uma única demonstração ou duas demonstrações.
+7 Ao longo da Estrutura Conceitual, o termo “demonstrações contábeis” refere-se a demonstrações contábeis para fins gerais. 8 Ativos, passivos, patrimônio líquido, receitas e despesas estão definidos na Tabela 4.1. Eles são elementos das demonstrações contábeis. 9 A Estrutura Conceitual não especifica se a(s) demonstração(ões) de desempenho financeiro compreende(m) uma única demonstração ou duas demonstrações.
 
 (v) os métodos, premissas e julgamentos utilizados na estimativa dos valores apresentados ou divulgados, e mudanças nesses métodos, premissas e julgamentos. Período de relatório 3.4
 
@@ -566,125 +313,52 @@ Entidade que reporta 3.10 A entidade que reporta é a entidade que é obrigada a
 
 3.18 As informações fornecidas nas demonstrações contábeis não consolidadas normalmente não são suficientes para atender às necessidades de informações de investidores, mutuante e outros credores, existentes e potenciais, da controladora. Consequentemente, quando demonstrações contábeis consolidadas são requeridas, demonstrações contábeis não consolidadas não podem substituir demonstrações contábeis consolidadas. Não obstante, a controladora pode ser obrigada a, ou escolher, elaborar demonstrações contábeis não consolidadas adicionalmente às demonstrações contábeis consolidadas.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| CAPÍTULO 4 – ELEMENTOS DAS DEMONSTRAÇÕES CONTÁBEIS |  |
+| INTRODUÇÃO | 4.1 – 4.2 |
+| DEFINIÇÃO DE ATIVO | 4.3 – 4.25 |
+| Direito | 4.6 – 4.13 |
+| Potencial de produzir benefícios econômicos | 4.14 – 4.18 |
+| Controle | 4.19 – 4.25 |
+| DEFINIÇÃO DE PASSIVO | 4.26 – 4.47 |
+| Obrigação | 4.28 – 4.35 |
+| Transferência de recurso econômico | 4.36 – 4.41 |
+| Obrigação presente como resultado de eventos passados | 4.42 – 4.47 |
+| ATIVO E PASSIVO | 4.48 – 4.62 |
+| Unidade de conta | 4.48 – 4.55 |
+| Contrato executório | 4.56 – 4.58 |
+| Essência de direito contratual e obrigação contratual | 4.59 – 4.62 |
+| DEFINIÇÃO DE PATRIMÔNIO LÍQUIDO | 4.63 – 4.67 |
+| DEFINIÇÃO DE RECEITA E DESPESA | 4.68 – 4.72 |
 
-Item
+Introdução 4.1 Os elementos das demonstrações contábeis definidos nesta Estrutura Conceitual são: (a) ativos, passivos e patrimônio líquido, que se referem à posição financeira da entidade
 
-CAPÍTULO 4 – ELEMENTOS DAS DEMONSTRAÇÕES CONTÁBEIS INTRODUÇÃO
+que reporta; e (b) receitas e despesas, que se referem ao desempenho financeiro da entidade que
 
-4.1 – 4.2
+reporta. 4.2 Esses elementos estão vinculados aos recursos econômicos, reivindicações e mudanças em recursos econômicos e reivindicações discutidos no Capítulo 1 e são definidos na Tabela 4.1.
 
-DEFINIÇÃO DE ATIVO
+Tabela 4.1 – Elementos das demonstrações contábeis
 
-4.3 – 4.25
+| Item discutido no Capítulo 1 | Elemento | Definição ou descrição |
+| --- | --- | --- |
+| Recurso econômico | Ativo | Recurso econômico presente controlado pela entidade como resultado de eventos passados. Recurso econômico é um direito que tem o potencial de produzir benefícios econômicos. |
+| Reivindicação | Passivo | Obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados. |
+|  | Patrimônio líquido | Participação residual nos ativos da entidade após a dedução de todos os seus passivos. |
+| Alterações em recursos econômicos e reivindicações, refletindo o desempenho financeiro | Receitas | Aumentos nos ativos, ou reduções nos passivos, que resultam em aumento no patrimônio líquido, exceto aqueles referentes a contribuições de detentores de direitos sobre o patrimônio. |
+|  | Despesas | Reduções nos ativos, ou aumentos nos passivos, que resultam em reduções no patrimônio líquido, exceto aqueles referentes a distribuições aos detentores de direitos sobre o patrimônio. |
+| Outras alterações em recursos econômicos e reivindicações | – | Contribuições de detentores de direitos sobre o patrimônio e distribuições a eles. |
+|  | – | Troca de ativos ou passivos que não resultam em aumentos ou reduções no patrimônio líquido. |
 
-Direito
+Definição de ativo 4.3 Ativo é um recurso econômico presente controlado pela entidade como resultado de eventos passados. 4.4 Recurso econômico é um direito que tem o potencial de produzir benefícios econômicos. 4.5 Esta seção discute três aspectos dessas definições: (a) direito (ver itens de 4.6 a 4.13); (b) potencial de produzir benefícios econômicos (ver itens de 4.14 a 4.18); e (c) controle (ver itens de 4.19 a 4.25).
 
-4.6 – 4.13
+Direito 4.6 Direitos que têm o potencial de produzir benefícios econômicos assumem muitas formas, incluindo: (a) direitos que correspondem à obrigação de outra parte (ver item 4.39), por exemplo:
 
-Potencial de produzir benefícios econômicos
+(i) direitos de receber caixa; (ii) direitos de receber produtos ou serviços; (iii) direitos de trocar recursos econômicos com outra parte em condições favoráveis.
 
-4.14 – 4.18
+Esses direitos incluem, por exemplo, contrato a termo para comprar um recurso econômico em condições que são atualmente favoráveis ou a opção de comprar um recurso econômico; (iv) direitos de beneficiar-se de obrigação de outra parte para transferir um recurso
 
-Controle
-
-4.19 – 4.25
-
-DEFINIÇÃO DE PASSIVO
-
-4.26 – 4.47
-
-Obrigação
-
-4.28 – 4.35
-
-Transferência de recurso econômico
-
-4.36 – 4.41
-
-Obrigação presente como resultado de eventos passados
-
-4.42 – 4.47
-
-ATIVO E PASSIVO
-
-4.48 – 4.62
-
-Unidade de conta
-
-4.48 – 4.55
-
-Contrato executório
-
-4.56 – 4.58
-
-Essência de direito contratual e obrigação contratual
-
-4.59 – 4.62
-
-DEFINIÇÃO DE PATRIMÔNIO LÍQUIDO
-
-4.63 – 4.67
-
-DEFINIÇÃO DE RECEITA E DESPESA
-
-4.68 – 4.72
-
-Introdução 4.1
-
-Os elementos das demonstrações contábeis definidos nesta Estrutura Conceitual são: (a) ativos, passivos e patrimônio líquido, que se referem à posição financeira da entidade que reporta; e (b) receitas e despesas, que se referem ao desempenho financeiro da entidade que reporta.
-
-4.2
-
-Esses elementos estão vinculados aos recursos econômicos, reivindicações e mudanças em recursos econômicos e reivindicações discutidos no Capítulo 1 e são definidos na Tabela 4.1. Tabela 4.1 – Elementos das demonstrações contábeis
-
-Item discutido Elemento no Capítulo 1
-
-Definição ou descrição
-
-Recurso econômico
-
-Recurso econômico presente controlado pela entidade como resultado de eventos passados.
-
-Ativo
-
-Recurso econômico é um direito que tem o potencial de produzir benefícios econômicos. Reivindicação
-
-Passivo
-
-Obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados.
-
-Patrimônio líquido
-
-Participação residual nos ativos da entidade após a dedução de todos os seus passivos.
-
-Alterações em Receitas recursos econômicos e reivindicações, refletindo o Despesas desempenho financeiro
-
-Aumentos nos ativos, ou reduções nos passivos, que resultam em aumento no patrimônio líquido, exceto aqueles referentes a contribuições de detentores de direitos sobre o patrimônio.
-
-Outras alterações – em recursos econômicos e – reivindicações
-
-Contribuições de detentores de direitos sobre o patrimônio e distribuições a eles.
-
-Reduções nos ativos, ou aumentos nos passivos, que resultam em reduções no patrimônio líquido, exceto aqueles referentes a distribuições aos detentores de direitos sobre o patrimônio.
-
-Troca de ativos ou passivos que não resultam em aumentos ou reduções no patrimônio líquido.
-
-Definição de ativo 4.3
-
-Ativo é um recurso econômico presente controlado pela entidade como resultado de eventos passados.
-
-4.4
-
-Recurso econômico é um direito que tem o potencial de produzir benefícios econômicos.
-
-4.5
-
-Esta seção discute três aspectos dessas definições: (a) direito (ver itens de 4.6 a 4.13); (b) potencial de produzir benefícios econômicos (ver itens de 4.14 a 4.18); e (c) controle (ver itens de 4.19 a 4.25). Direito
-
-4.6
-
-Direitos que têm o potencial de produzir benefícios econômicos assumem muitas formas, incluindo: (a) direitos que correspondem à obrigação de outra parte (ver item 4.39), por exemplo: (i) direitos de receber caixa; (ii) direitos de receber produtos ou serviços; (iii) direitos de trocar recursos econômicos com outra parte em condições favoráveis. Esses direitos incluem, por exemplo, contrato a termo para comprar um recurso econômico em condições que são atualmente favoráveis ou a opção de comprar um recurso econômico; (iv) direitos de beneficiar-se de obrigação de outra parte para transferir um recurso econômico se ocorrer evento futuro incerto especificado (ver item 4.37); (b) direitos que não correspondem à obrigação de outra parte, por exemplo:
+econômico se ocorrer evento futuro incerto especificado (ver item 4.37); (b) direitos que não correspondem à obrigação de outra parte, por exemplo:
 
 (i)
 
@@ -716,41 +390,19 @@ até uma data futura. De modo similar, a obrigação contratual para a entidade 
 
 econômico. Esse direito é um ativo. Se a outra parte efetua o cumprimento primeiro, esse cumprimento é o evento que altera o direito e a obrigação da entidade que reporta de trocar recursos econômicos pela obrigação de transferir um recurso econômico. Essa obrigação é um passivo. Essência de direito contratual e obrigação contratual 4.59 Os termos de contrato criam direitos e obrigações para a entidade que seja parte desse contrato. Para representar fidedignamente esses direitos e obrigações, as demonstrações contábeis informam sua essência (ver item 2.12). Em alguns casos, a essência dos direitos e obrigações é clara com base na forma legal do contrato. Em outros casos, os termos do contrato, grupo ou série de contratos exigem análise para identificar a essência dos direitos e obrigações. 4.60 Todos os termos do contrato – sejam implícitos ou explícitos – devem ser considerados, salvo se não tiverem substância. Os termos implícitos podem incluir, por exemplo, obrigações impostas por lei, tais como obrigações de garantia legais impostas sobre entidades que celebram contratos para vender produtos a clientes. 4.61 Os termos que não têm substância são desconsiderados. O termo não tem substância se não tiver efeito discernível sobre a economia do contrato. Os termos que não têm substância podem incluir, por exemplo: (a) termos que não vinculam nenhuma das partes; ou (b) direitos, incluindo opções, que o titular não terá a capacidade prática de exercer em quaisquer circunstâncias. 4.62 Um grupo ou série de contratos pode obter, ou ser destinado a obter, efeito comercial geral. Para informar a substância desses contratos, pode ser necessário tratar os direitos e obrigações decorrentes desse grupo ou série de contratos como uma única unidade de conta. Por exemplo, se os direitos ou obrigações no contrato simplesmente invalidam todos os direitos ou obrigações em outro contrato celebrado ao mesmo tempo com a mesma contraparte, o efeito combinado é que dois contratos não criam direitos ou obrigações. Por outro lado, se um único contrato cria dois ou mais conjuntos de direitos ou obrigações que podem ter sido criados por meio de dois ou mais contratos separados, a entidade pode precisar contabilizar cada conjunto como se resultasse de contratos separados a fim de representar fidedignamente os direitos e obrigações (ver itens de 4.48 a 4.55). Definição de patrimônio líquido 4.63 Patrimônio líquido é a participação residual nos ativos da entidade após a dedução de todos os seus passivos. 4.64 Direitos sobre o patrimônio líquido são direitos sobre a participação residual nos ativos da entidade após a dedução de todos os seus passivos. Em outras palavras, são reivindicações contra a entidade que não atendem à definição de passivo. Essas reivindicações podem ser estabelecidas por contrato, legislação ou meios similares, e incluem, na medida em que não atendem à definição de passivo: (a) ações de diversos tipos emitidas pela entidade; e (b) algumas obrigações da entidade de emitir outro direito sobre o patrimônio líquido. 4.65 Diferentes classes de direitos sobre o patrimônio líquido, tais como ações ordinárias e ações preferenciais, podem conferir a seus titulares diferentes direitos, por exemplo, direitos de receber a totalidade ou parte dos seguintes itens do patrimônio líquido: (a) dividendos, se a entidade decide pagar dividendos aos titulares elegíveis; (b) proventos pelo cumprimento dos direitos sobre o patrimônio líquido, seja integralmente na liquidação, ou parcialmente em outras ocasiões; ou (c) outros direitos sobre o patrimônio líquido.
 
-4.66 Algumas vezes, requisitos legais, regulatórios ou outros requisitos afetam determinados componentes do patrimônio líquido, tais como capital acionário ou lucros acumulados. Por exemplo, alguns desses requisitos permitem que a entidade faça distribuições aos titulares de direitos sobre o patrimônio líquido somente se a entidade tiver reservas suficientes que esses requisitos especificam como sendo distribuíveis. 4.67 As atividades de negócios são frequentemente executadas por entidades, tais como firmas individuais, sociedades de pessoas, instituições fiduciárias ou vários tipos de entidades governamentais. As estruturas legais e regulatórias dessas entidades são frequentemente diferentes daquelas aplicáveis a pessoas jurídicas. Por exemplo, pode haver poucas, se houver, restrições sobre a distribuição aos titulares de direitos sobre o patrimônio líquido contra essas entidades. Não obstante, a definição de patrimônio líquido no item 4.63 desta Estrutura Conceitual aplica-se a todas as entidades que reportam. Definição de receita e despesa 4.68 Receitas são aumentos nos ativos, ou reduções nos passivos, que resultam em aumentos no patrimônio líquido, exceto aqueles referentes a contribuições de detentores de direitos sobre o patrimônio. 4.69 Despesas são reduções nos ativos, ou aumentos nos passivos, que resultam em reduções no patrimônio líquido, exceto aqueles referentes a distribuições aos detentores de direitos sobre o patrimônio. 4.70 Decorre dessas definições de receitas e despesas que contribuições de detentores de direitos sobre o patrimônio não são receitas, e distribuições a detentores de direitos sobre o patrimônio não são despesas. 4.71 Receitas e despesas são os elementos das demonstrações contábeis que se referem ao desempenho financeiro da entidade. Os usuários das demonstrações contábeis precisam de informações tanto sobre a posição financeira da entidade como de seu desempenho financeiro. Assim, embora receitas e despesas sejam definidas em termos de mudanças em ativos e passivos, informações sobre receitas e despesas são tão importantes como informações sobre ativos e passivos. 4.72 Transações diferentes e outros eventos geram receitas e despesas com diferentes características. Fornecer informações separadamente sobre receitas e despesas com diferentes características pode ajudar os usuários das demonstrações contábeis a compreenderem o desempenho financeiro da entidade (ver itens de 7.14 a 7.19). Sumário
+4.66 Algumas vezes, requisitos legais, regulatórios ou outros requisitos afetam determinados componentes do patrimônio líquido, tais como capital acionário ou lucros acumulados. Por exemplo, alguns desses requisitos permitem que a entidade faça distribuições aos titulares de direitos sobre o patrimônio líquido somente se a entidade tiver reservas suficientes que esses requisitos especificam como sendo distribuíveis. 4.67 As atividades de negócios são frequentemente executadas por entidades, tais como firmas individuais, sociedades de pessoas, instituições fiduciárias ou vários tipos de entidades governamentais. As estruturas legais e regulatórias dessas entidades são frequentemente diferentes daquelas aplicáveis a pessoas jurídicas. Por exemplo, pode haver poucas, se houver, restrições sobre a distribuição aos titulares de direitos sobre o patrimônio líquido contra essas entidades. Não obstante, a definição de patrimônio líquido no item 4.63 desta Estrutura Conceitual aplica-se a todas as entidades que reportam. Definição de receita e despesa 4.68 Receitas são aumentos nos ativos, ou reduções nos passivos, que resultam em aumentos no patrimônio líquido, exceto aqueles referentes a contribuições de detentores de direitos sobre o patrimônio. 4.69 Despesas são reduções nos ativos, ou aumentos nos passivos, que resultam em reduções no patrimônio líquido, exceto aqueles referentes a distribuições aos detentores de direitos sobre o patrimônio. 4.70 Decorre dessas definições de receitas e despesas que contribuições de detentores de direitos sobre o patrimônio não são receitas, e distribuições a detentores de direitos sobre o patrimônio não são despesas. 4.71 Receitas e despesas são os elementos das demonstrações contábeis que se referem ao desempenho financeiro da entidade. Os usuários das demonstrações contábeis precisam de informações tanto sobre a posição financeira da entidade como de seu desempenho financeiro. Assim, embora receitas e despesas sejam definidas em termos de mudanças em ativos e passivos, informações sobre receitas e despesas são tão importantes como informações sobre ativos e passivos. 4.72 Transações diferentes e outros eventos geram receitas e despesas com diferentes características. Fornecer informações separadamente sobre receitas e despesas com diferentes características pode ajudar os usuários das demonstrações contábeis a compreenderem o desempenho financeiro da entidade (ver itens de 7.14 a 7.19).
 
-Item
-
-CAPÍTULO 5 – RECONHECIMENTO E DESRECONHECIMENTO PROCESSO DE RECONHECIMENTO
-
-5.1 – 5.5
-
-CRITÉRIOS DE RECONHECIMENTO
-
-5.6 – 5.25
-
-Relevância
-
-5.12 – 5.17
-
-Incerteza de existência
-
-5.14
-
-Baixa probabilidade de entrada ou saída de benefícios econômicos
-
-5.15 – 5.17
-
-Representação fidedigna
-
-5.18 – 5.25
-
-Incerteza na mensuração
-
-5.19 – 5.23
-
-Outros fatores
-
-5.24 – 5.25
+| Sumário | Item |
+| --- | --- |
+| CAPÍTULO 5 – RECONHECIMENTO E DESRECONHECIMENTO |  |
+| PROCESSO DE RECONHECIMENTO | 5.1 – 5.5 |
+| CRITÉRIOS DE RECONHECIMENTO | 5.6 – 5.25 |
+| Relevância | 5.12 – 5.17 |
+| Incerteza de existência | 5.14 |
+| Baixa probabilidade de entrada ou saída de benefícios econômicos | 5.15 – 5.17 |
+| Representação fidedigna | 5.18 – 5.25 |
+| Incerteza na mensuração | 5.19 – 5.23 |
+| Outros fatores | 5.24 – 5.25 |
 
 DESRECONHECIMENTO
 
@@ -808,123 +460,62 @@ Não é possível definir precisamente quando o reconhecimento de um ativo ou pa
 
 Desreconhecimento 5.26 Desreconhecimento é a retirada de parte ou da totalidade de ativo ou passivo reconhecido do balanço patrimonial da entidade. O desreconhecimento normalmente ocorre quando esse item não atende mais à definição de ativo ou passivo: (a) para o ativo, o desreconhecimento normalmente ocorre quando a entidade perde o controle da totalidade ou de parte do ativo reconhecido; e (b) para o passivo, o desreconhecimento normalmente ocorre quando a entidade não possui mais uma obrigação presente pela totalidade ou parte do passivo reconhecido. 5.27 Os requisitos de contabilização para o desreconhecimento visam a representar fidedignamente tanto: (a) quaisquer ativos e passivos retidos após a transação ou outro evento que levou ao desreconhecimento (incluindo qualquer ativo ou passivo adquirido, incorrido ou criado como parte da transação ou de outro evento); como (b) a mudança nos ativos e passivos da entidade como resultado dessa transação ou outro evento. 5.28 Os objetivos descritos no item 5.27 normalmente são alcançados: (a) desreconhecendo quaisquer ativos ou passivos que expiraram ou foram consumidos, recebidos, executados ou transferidos, e reconhecendo quaisquer receitas ou despesas resultantes. No restante deste Capítulo, o termo “componente transferido” refere-se a todos esses ativos e passivos; (b) continuando a reconhecer os ativos ou passivos retidos, denominados “componente retido”, se houver. Esse componente retido torna-se uma unidade de conta separada do componente transferido. Dessa forma, nenhuma receita ou despesa deve ser reconhecida no componente retido como resultado do desreconhecimento do componente transferido, salvo se o reconhecimento resulta na mudança nos requisitos de mensuração aplicáveis ao componente retido; e (c) aplicando um ou mais dos seguintes procedimentos, se isso for necessário para alcançar um ou ambos os objetivos descritos no item 5.27: (i) apresentar qualquer componente retido separadamente no balanço patrimonial; (ii) apresentar separadamente na demonstração do resultado e na demonstração do resultado abrangente quaisquer receitas ou despesas reconhecidas como resultado do desreconhecimento do componente transferido; ou (iii) fornecer informações explicativas. 5.29 Em alguns casos, a entidade pode parecer transferir o ativo ou passivo, mas esse ativo ou passivo, não obstante, pode permanecer sendo ativo ou passivo da entidade. Por exemplo: (a) se a entidade aparentemente tiver transferido o ativo, mas mantém exposição a significativas variações positivas ou negativas no valor dos benefícios econômicos que podem ser produzidos pelo ativo, isso algumas vezes indica que a entidade pode continuar controlando esse ativo (ver item 4.24); ou (b) se a entidade tiver transferido o ativo a outra parte que detém o ativo como um agente da entidade, o transferente ainda controla o ativo (ver item 4.25). 5.30 Nos casos descritos no item 5.29, o desreconhecimento desse ativo ou passivo não é apropriado porque não alcançaria nenhum dos dois objetivos descritos no item 5.27. 5.31 Quando a entidade não possui mais o componente transferido, o desreconhecimento do componente transferido representa fidedignamente esse fato. Contudo, em alguns casos, o desreconhecimento pode não representar fidedignamente quanto à transação ou outro evento mudou o ativo ou passivo da entidade, mesmo quando apoiada por um ou mais dos procedimentos descritos no item 5.28(c). Nesses casos, o desreconhecimento do componente transferido pode implicar que a posição financeira da entidade mudou mais significativamente do que o indicado. Isso pode ocorrer, por exemplo:
 
-(a) se a entidade tiver transferido o ativo e, ao mesmo tempo, celebrado outra transação que resulta em direito presente ou obrigação presente de readquirir o ativo. Esses direitos presentes ou obrigações presentes podem resultar, por exemplo, de contrato a termo, opção de venda lançada, ou opção de compra comprada; (b) se a entidade tiver mantido exposição a variações positivas ou negativas significativas no valor dos benefícios econômicos que podem ser produzidos por componente transferido que a entidade não controla mais. 5.32 Se o desreconhecimento não é suficiente para alcançar os dois objetivos descritos no item 5.27, mesmo quando suportada por um ou mais dos procedimentos descritos no item 5.28(c), esses dois objetivos podem às vezes ser alcançados continuando-se a reconhecer o componente transferido. Isso tem as seguintes consequências: (a) nenhuma receita ou despesa deve ser reconhecida no componente retido ou no componente transferido como resultado da transação ou outro evento; (b) os proventos recebidos (ou pagos) mediante transferência do ativo (ou passivo) devem ser tratados como empréstimo recebido (ou concedido); e (c) a apresentação separada do componente transferido no balanço patrimonial, ou fornecimento de informação explicativa, é necessária para refletir o fato de que a entidade não possui mais quaisquer direitos ou obrigações decorrentes do componente transferido. Similarmente, pode ser necessário fornecer informações sobre receitas ou despesas decorrentes do componente transferido após a transferência. 5.33 Um caso em que as questões sobre desreconhecimento surgem é quando o contrato é modificado de tal forma que reduz ou elimina direitos ou obrigações existentes. Ao decidir como contabilizar modificações de contrato, é necessário considerar que unidade de conta fornece aos usuários das demonstrações contábeis informações mais úteis sobre os ativos e passivos mantidos após a modificação, e sobre como a modificação alterou os ativos e passivos da entidade: (a) se a modificação do contrato somente elimina direitos ou obrigações existentes, a discussão nos itens de 5.26 a 5.32 é considerada ao decidir se esses direitos ou obrigações devem ser desreconhecidos; (b) se a modificação do contrato somente acrescenta novos direitos ou obrigações, é necessário decidir se os direitos ou obrigações acrescentados devem ser tratados como ativo ou passivo separado, ou como parte da mesma unidade de conta dos direitos e obrigações existentes (ver itens de 4.48 a 4.55); e (c) se a modificação de contrato tanto elimina direitos ou obrigações existentes como acrescenta novos direitos ou obrigações, é necessário considerar tanto o efeito separado como o efeito combinado dessas modificações. Em alguns desses casos, o contrato foi modificado de tal forma que, em essência, a modificação substitui o antigo ativo ou passivo por um novo ativo ou passivo. Nos casos dessa modificação extensa, a entidade pode precisar desreconhecer o ativo ou passivo original e reconhecer o novo ativo ou passivo.
+(a) se a entidade tiver transferido o ativo e, ao mesmo tempo, celebrado outra transação
 
-Sumário
+que resulta em direito presente ou obrigação presente de readquirir o ativo. Esses direitos presentes ou obrigações presentes podem resultar, por exemplo, de contrato a termo, opção de venda lançada, ou opção de compra comprada; (b) se a entidade tiver mantido exposição a variações positivas ou negativas significativas
 
-Item
+no valor dos benefícios econômicos que podem ser produzidos por componente transferido que a entidade não controla mais. 5.32 Se o desreconhecimento não é suficiente para alcançar os dois objetivos descritos no item 5.27, mesmo quando suportada por um ou mais dos procedimentos descritos no item 5.28(c), esses dois objetivos podem às vezes ser alcançados continuando-se a reconhecer o componente transferido. Isso tem as seguintes consequências: (a) nenhuma receita ou despesa deve ser reconhecida no componente retido ou no
 
-CAPÍTULO 6 – MENSURAÇÃO INTRODUÇÃO
+componente transferido como resultado da transação ou outro evento; (b) os proventos recebidos (ou pagos) mediante transferência do ativo (ou passivo) devem
 
-6.1 – 6.3
+ser tratados como empréstimo recebido (ou concedido); e (c) a apresentação separada do componente transferido no balanço patrimonial, ou
 
-BASES DE MENSURAÇÃO
+fornecimento de informação explicativa, é necessária para refletir o fato de que a entidade não possui mais quaisquer direitos ou obrigações decorrentes do componente transferido. Similarmente, pode ser necessário fornecer informações sobre receitas ou despesas decorrentes do componente transferido após a transferência. 5.33 Um caso em que as questões sobre desreconhecimento surgem é quando o contrato é modificado de tal forma que reduz ou elimina direitos ou obrigações existentes. Ao decidir como contabilizar modificações de contrato, é necessário considerar que unidade de conta fornece aos usuários das demonstrações contábeis informações mais úteis sobre os ativos e passivos mantidos após a modificação, e sobre como a modificação alterou os ativos e passivos da entidade: (a) se a modificação do contrato somente elimina direitos ou obrigações existentes, a
 
-6.4 – 6.22
+discussão nos itens de 5.26 a 5.32 é considerada ao decidir se esses direitos ou obrigações devem ser desreconhecidos; (b) se a modificação do contrato somente acrescenta novos direitos ou obrigações, é
 
-Custo histórico
+necessário decidir se os direitos ou obrigações acrescentados devem ser tratados como ativo ou passivo separado, ou como parte da mesma unidade de conta dos direitos e obrigações existentes (ver itens de 4.48 a 4.55); e (c) se a modificação de contrato tanto elimina direitos ou obrigações existentes como
 
-6.4 – 6.9
+acrescenta novos direitos ou obrigações, é necessário considerar tanto o efeito separado como o efeito combinado dessas modificações. Em alguns desses casos, o contrato foi modificado de tal forma que, em essência, a modificação substitui o antigo ativo ou passivo por um novo ativo ou passivo. Nos casos dessa modificação extensa, a entidade pode precisar desreconhecer o ativo ou passivo original e reconhecer o novo ativo ou passivo.
 
-Valor atual
+| Sumário | Item |
+| --- | --- |
+| CAPÍTULO 6 – MENSURAÇÃO |  |
+| INTRODUÇÃO | 6.1 – 6.3 |
+| BASES DE MENSURAÇÃO | 6.4 – 6.22 |
+| Custo histórico | 6.4 – 6.9 |
+| Valor atual | 6.10 – 6.22 |
+| Valor justo | 6.12 – 6.16 |
+| Valor em uso e valor de cumprimento | 6.17 – 6.20 |
 
-6.10 – 6.22
+| Custo corrente | 6.21 – 6.22 |
+| --- | --- |
+| INFORMAÇÕES FORNECIDAS POR BASES DE MENSURAÇÃO ESPECÍFICAS | 6.23 – 6.42 |
+| Custo histórico | 6.24 – 6.31 |
+| Valor atual | 6.32 – 6.42 |
+| Valor justo | 6.32 – 6.36 |
+| Valor em uso e valor de cumprimento | 6.37 – 6.39 |
+| Custo corrente | 6.40 – 6.42 |
+| FATORES A SEREM CONSIDERADOS AO SELECIONAR A BASE DE MENSURAÇÃO | 6.43 – 6.86 |
+| Relevância | 6.49 – 6.57 |
+| Características do ativo ou passivo | 6.50 – 6.53 |
+| Contribuição a fluxos de caixa futuros | 6.54 – 6.57 |
+| Representação fidedigna | 6.58 – 6.62 |
+| Características qualitativas de melhoria e a restrição de custo | 6.63 – 6.76 |
+| Custo histórico | 6.69 – 6.71 |
+| Valor atual | 6.72 – 6.76 |
+| Fatores específicos para mensuração inicial | 6.77 – 6.82 |
+| Mais de uma base de mensuração | 6.83 – 6.86 |
+| MENSURAÇÃO DE PATRIMÔNIO LÍQUIDO | 6.87 – 6.90 |
+| TÉCNICAS DE MENSURAÇÃO BASEADAS EM FLUXO DE CAIXA | 6.91 – 6.95 |
 
-Valor justo
+Introdução 6.1 Os elementos reconhecidos nas demonstrações contábeis são quantificados em termos monetários. Isso exige a seleção de uma base de mensuração. A base de mensuração é uma característica identificada – por exemplo, custo histórico, valor justo ou valor de cumprimento – de item sendo mensurado. Aplicar a base de mensuração a ativo ou passivo cria uma mensuração para esse ativo ou passivo e para as respectivas receitas e despesas. 6.2 É provável que a consideração das características qualitativas de informações financeiras úteis e da restrição de custo resulte na seleção de diferentes bases de mensuração para diferentes ativos, passivos, receitas e despesas. 6.3 Uma norma pode precisar descrever como implantar a base de mensuração selecionada nesta Estrutura Conceitual. Essa descrição pode incluir: (a) especificar técnicas que podem ou devem ser usadas para estimar a mensuração,
 
-6.12 – 6.16
+aplicando uma base de mensuração específica; (b) especificar uma abordagem de mensuração simplificada que provavelmente forneça
 
-Valor em uso e valor de cumprimento
+informações similares às fornecidas pela base de mensuração preferida; ou (c) explicar como modificar a base de mensuração, por exemplo, excluindo do valor de
 
-6.17 – 6.20
-
-Custo corrente
-
-6.21 – 6.22
-
-INFORMAÇÕES FORNECIDAS POR BASES DE MENSURAÇÃO ESPECÍFICAS
-
-6.23 – 6.42
-
-Custo histórico
-
-6.24 – 6.31
-
-Valor atual
-
-6.32 – 6.42
-
-Valor justo
-
-6.32 – 6.36
-
-Valor em uso e valor de cumprimento
-
-6.37 – 6.39
-
-Custo corrente
-
-6.40 – 6.42
-
-FATORES A SEREM CONSIDERADOS AO SELECIONAR A BASE DE MENSURAÇÃO
-
-6.43 – 6.86
-
-Relevância
-
-6.49 – 6.57
-
-Características do ativo ou passivo
-
-6.50 – 6.53
-
-Contribuição a fluxos de caixa futuros
-
-6.54 – 6.57
-
-Representação fidedigna
-
-6.58 – 6.62
-
-Características qualitativas de melhoria e a restrição de custo
-
-6.63 – 6.76
-
-Custo histórico
-
-6.69 – 6.71
-
-Valor atual
-
-6.72 – 6.76
-
-Fatores específicos para mensuração inicial
-
-6.77 – 6.82
-
-Mais de uma base de mensuração
-
-6.83 – 6.86
-
-MENSURAÇÃO DE PATRIMÔNIO LÍQUIDO
-
-6.87 – 6.90
-
-TÉCNICAS DE MENSURAÇÃO BASEADAS EM FLUXO DE CAIXA
-
-6.91 – 6.95
-
-Introdução 6.1
-
-Os elementos reconhecidos nas demonstrações contábeis são quantificados em termos monetários. Isso exige a seleção de uma base de mensuração. A base de mensuração é uma característica identificada – por exemplo, custo histórico, valor justo ou valor de cumprimento – de item sendo mensurado. Aplicar a base de mensuração a ativo ou passivo cria uma mensuração para esse ativo ou passivo e para as respectivas receitas e despesas.
-
-6.2
-
-É provável que a consideração das características qualitativas de informações financeiras úteis e da restrição de custo resulte na seleção de diferentes bases de mensuração para diferentes ativos, passivos, receitas e despesas.
-
-6.3
-
-Uma norma pode precisar descrever como implantar a base de mensuração selecionada nesta Estrutura Conceitual. Essa descrição pode incluir: (a) especificar técnicas que podem ou devem ser usadas para estimar a mensuração, aplicando uma base de mensuração específica; (b) especificar uma abordagem de mensuração simplificada que provavelmente forneça informações similares às fornecidas pela base de mensuração preferida; ou (c) explicar como modificar a base de mensuração, por exemplo, excluindo do valor de cumprimento de passivo o efeito da possibilidade que a entidade pode deixar de cumprir esse passivo (risco de crédito próprio).
+cumprimento de passivo o efeito da possibilidade que a entidade pode deixar de cumprir esse passivo (risco de crédito próprio).
 
 Bases de mensuração Custo histórico 6.4
 
@@ -960,247 +551,50 @@ normalmente não será maior do que o valor da contraprestação recebida menos 
 
 6.33 Receitas e despesas que refletem as atuais expectativas dos participantes do mercado podem ter algum valor preditivo, pois essas receitas e despesas podem ser usadas como dado para prever futuras receitas e despesas. Essas receitas e despesas também podem ajudar na avaliação da eficiência e eficácia da administração da entidade no cumprimento de suas responsabilidades sobre o uso dos recursos econômicos da entidade. 6.34 A mudança no valor justo de ativo ou passivo pode resultar de vários fatores identificados no item 6.14. Quando esses fatores possuem diferentes características, identificar separadamente receitas e despesas que resultam desses fatores pode fornecer informações úteis aos usuários das demonstrações contábeis (ver item 7.14(b)). 6.35 Se a entidade adquiriu o ativo em mercado e determina o valor justo utilizando preços de mercado diferente (mercado em que a entidade venderia o ativo), qualquer diferença entre os preços nesses dois mercados é reconhecida como receita quando esse valor justo é inicialmente determinado. 6.36 A venda de ativo ou a transferência de passivo normalmente é pela contraprestação de valor similar ao seu valor justo, se a transação tivesse ocorrido no mercado que foi a fonte dos preços utilizados ao mensurar esse valor justo. Nesses casos, se o ativo ou passivo é mensurado ao valor justo, as receitas ou despesas líquidas resultantes no momento da venda ou transferência normalmente são pequenas, salvo se o efeito dos custos de transação for significativo. Valor em uso e valor de cumprimento 6.37 O valor em uso fornece informações sobre o valor presente dos fluxos de caixa estimados do uso de ativo e de sua alienação final. Essas informações podem ter valor preditivo porque podem ser utilizadas ao avaliar as perspectivas de futuros fluxos de entrada de caixa líquidos. 6.38 O valor de cumprimento fornece informações sobre o valor presente dos fluxos de caixa estimados necessários para satisfazer o passivo. Assim, o valor de cumprimento pode ter valor preditivo, particularmente se a obrigação for cumprida, em vez de transferida ou liquidada por negociação. 6.39 As estimativas atualizadas de valor em uso ou valor de cumprimento, combinadas com informações sobre estimativas do valor, época e incerteza de fluxos de caixa futuros, também podem ter valor confirmatório porque fornecem feedback sobre as estimativas anteriores de valor em uso ou valor de cumprimento. Custo corrente 6.40 As informações sobre ativos e passivos mensurados ao custo corrente podem ser relevantes porque o custo corrente reflete o custo pelo qual ativo equivalente poderia ser adquirido ou criado na data de mensuração ou a contraprestação que seria recebida por incorrer ou assumir passivo equivalente. 6.41 Assim como o custo histórico, o custo corrente fornece informações sobre o custo de ativo consumido ou sobre receita do cumprimento de passivos. Essas informações podem ser utilizadas para obter as margens correntes e podem ser utilizadas como dado para prever margens futuras. Diferentemente do custo histórico, o custo corrente reflete os preços vigentes no momento do consumo ou cumprimento. Quando as mudanças de preço são significativas, as margens baseadas em custo corrente podem ser mais úteis para prever margens futuras do que as margens baseadas em custo histórico.
 
-6.42 Para informar o custo corrente de consumo (ou receita corrente do cumprimento), é necessário separar a mudança no valor contábil no período de relatório em custo corrente de consumo (ou receita corrente do cumprimento) e o efeito de mudanças nos preços. O efeito de mudança nos preços às vezes é denominado “ganho de manutenção” ou “perda de manutenção”. Tabela 6.1 – Resumo de informações fornecidas por bases de mensuração específicas Ativos Balanço patrimonial
-
-Valor contábil
-
-Custo histórico
-
-Valor justo (premissas de participantes do mercado)
-
-Valor em uso (premissas específicas da entidade)(a)
-
-Custo corrente
-
-Custo histórico (incluindo custos de transação), na medida do não consumido ou não cobrado, e recuperável.
-
-Preço que seria recebido para vender o ativo (sem deduzir custos de transação na alienação).
-
-Valor presente de fluxos de caixa futuros do uso do ativo e de sua alienação final (após deduzir o valor presente de custos de transação na alienação).
-
-Custo corrente (incluindo custos de transação), na medida do não consumido ou não cobrado, e recuperável.
-
-(Inclui juros provisionados sobre qualquer componente de financiamento.) Demonstração do resultado e demonstração do resultado abrangente Evento
-
-Reconheciment o inicial(b)
-
-Venda ou consumo do ativo(d), (e)
-
-Custo histórico
-
-Despesas equivalentes ao custo histórico do ativo vendido ou consumido.
-
-Valor justo (premissas de participantes do mercado)
-
-Valor em uso (premissas específicas da entidade)
-
-Diferença entre a contraprestação paga e o valor justo do ativo adquirido.(c)
-
-Diferença entre a contraprestação paga e o valor em uso do ativo adquirido.
-
-Custos de transação na aquisição do ativo.
-
-Custos de transação na aquisição do ativo.
-
-Despesas equivalentes ao valor justo do ativo vendido ou consumido.
-
-Despesas equivalentes ao valor em uso do ativo vendido ou consumido.
-
-Custo corrente
-
-Despesas equivalentes ao custo corrente do ativo vendido ou consumido.
-
-Receita de juros
-
-Redução ao valor recuperável
-
-Mudanças no valor
-
-Receita recebida.
-
-Receita recebida.
-
-Receita recebida.
-
-Receita recebida.
-
-(Pode ser apresentada bruta ou líquida.)
-
-(Pode ser apresentada bruta ou líquida.)
-
-(Pode ser apresentada bruta ou líquida.)
-
-(Pode ser apresentada bruta ou líquida.)
-
-Despesas por custos de transação na venda do ativo.
-
-Despesas por custos de transação na venda do ativo.
-
-Receita de juros, a taxas históricas, atualizada se o ativo estiver sujeito à incidência de juros variáveis.
-
-Refletido em receitas e despesas de mudanças no valor justo.
-
-Refletido em receitas e despesas de mudanças no valor em uso.
-
-(Pode ser identificada separadamente.)
-
-(Pode ser identificada separadamente.)
-
-Refletida em receitas e despesas de mudanças no valor justo.
-
-Refletida em receitas e despesas de mudanças no valor em uso.
-
-(Pode ser identificada separadamente.)
-
-(Pode ser identificada separadamente.)
-
-Refletidas em receitas e despesas de mudanças no valor justo.
-
-Refletidas em receitas e despesas de mudanças no valor em uso.
-
-Despesas incorridas devido ao custo histórico não ser mais recuperável.
-
-Não reconhecidas, exceto para refletir a redução ao valor recuperável. Para ativos financeiros – receitas e despesas de mudanças nos fluxos de caixa estimados.
-
-Despesas por custos de transação na venda do ativo. Receita de juros, a taxas correntes.
-
-Despesas incorridas devido ao custo corrente não ser mais recuperável.
-
-Receitas e despesas refletindo o efeito das mudanças nos preços (ganhos de manutenção e perdas de manutenção).
-
-(a) Esta coluna resume as informações fornecidas se o valor em uso é utilizado como base de mensuração. Contudo, conforme observado no item 6.75, valor em uso pode não ser base de mensuração prática para remensurações regulares. (b) Receitas ou despesas podem surgir no reconhecimento inicial de ativo não adquirido em termos de mercado. (c) Receitas ou despesas podem surgir se o mercado em que o ativo é adquirido for diferente do mercado que é a origem dos preços utilizados ao mensurar o valor justo do ativo. (d) O consumo do ativo normalmente é informado por meio do custo de vendas, depreciação ou amortização. (e) A receita recebida geralmente é igual à contraprestação recebida, mas depende da base de mensuração utilizada para qualquer passivo correspondente.
-
-Passivos Balanço patrimonial
-
-Valor contábil
-
-Custo histórico
-
-Valor justo (premissas de participantes do mercado)
-
-Valor de cumprimento (premissas específicas da entidade)
-
-Custo corrente
-
-A contraprestação recebida (líquida de custos de transação) por assumir a parte não cumprida do passivo, acrescida pelo excedente de fluxos de saída de caixa estimados sobre a contraprestação recebida.
-
-Preço que seria pago para transferir a parte não cumprida do passivo (não incluindo custos de transação que seriam incorridos na transferência).
-
-Valor presente de fluxos de caixa futuros que surgirá no cumprimento da parte não cumprida do passivo (incluindo valor presente de custos de transação a serem incorridos no cumprimento ou transferência).
-
-A contraprestação (líquida de custos de transação) que seria atualmente recebida por assumir a parte não cumprida do passivo, acrescida pelo excedente de fluxos de saída de caixa estimados sobre essa contraprestação.
-
-(Inclui juros provisionados sobre qualquer componente de financiamento.) Demonstração do resultado e demonstração do resultado abrangente Evento
-
-Reconheciment o inicial(a)
-
-Custo histórico
-
-Valor justo (premissas de participantes do mercado)
-
-Valor de cumprimento (premissas específicas da entidade)
-
-Diferença entre a contraprestação recebida e o valor justo do passivo.(b)
-
-Diferença entre a contraprestação recebida e o valor de cumprimento do passivo.
-
-Custo corrente
-
-Cumprimento do passivo
-
-Transferência do passivo
-
-Custos de transação ao incorrer ou assumir o passivo.
-
-Custos de transação ao incorrer ou assumir o passivo.
-
-Receita igual ao custo histórico do passivo cumprido (reflete a contraprestação histórica).
-
-Receita igual ao valor justo do passivo cumprido.
-
-Receita igual ao valor de cumprimento do passivo cumprido.
-
-Receita igual ao custo corrente do passivo cumprido (reflete a contraprestação corrente).
-
-Despesas por custos incorridos no cumprimento do passivo.
-
-Despesas por custos incorridos no cumprimento do passivo.
-
-Despesas por custos incorridos no cumprimento do passivo.
-
-Despesas por custos incorridos no cumprimento do passivo.
-
-(Podem ser apresentadas líquidas ou brutas.)
-
-(Podem ser apresentadas líquidas ou brutas. Se forem brutas, a contraprestação histórica pode ser apresentada separadamente.)
-
-(Podem ser apresentadas líquidas ou brutas. Se forem brutas, a contraprestação histórica pode ser apresentada separadamente.)
-
-(Podem ser apresentadas líquidas ou brutas. Se forem brutas, a contraprestação histórica pode ser apresentada separadamente.)
-
-Receita igual ao custo histórico do passivo transferido (reflete a contraprestação histórica).
-
-Receita igual ao valor justo do passivo transferido.
-
-Receita igual ao valor de cumprimento do passivo transferido.
-
-Receita igual ao custo corrente do passivo transferido (reflete a contraprestação corrente).
-
-Despesas por custos pagos (incluindo custos de transação) para transferir o passivo.
-
-Despesas por custos pagos (incluindo custos de transação) para transferir o passivo.
-
-Despesas por custos pagos (incluindo custos de transação) para transferir o passivo.
-
-Despesas por custos pagos (incluindo custos de transação) para transferir o passivo.
-
-(Podem ser apresentadas líquidas ou brutas.)
-
-(Podem ser apresentadas líquidas ou brutas.)
-
-(Podem ser apresentadas líquidas ou brutas.)
-
-(Podem ser apresentadas líquidas ou brutas.)
-
-Despesas de juros
-
-Efeito de eventos que fazem com que o passivo se torne oneroso
-
-Mudanças no valor
-
-Despesas de juros, a taxas históricas, atualizadas se o passivo estiver sujeito à incidência de juros variáveis.
-
-Despesas iguais ao excedente dos fluxos de saída de caixa estimados sobre o custo histórico do passivo, ou a mudança subsequente nesse excedente.
-
-Não reconhecidas, exceto na medida em que o passivo é oneroso.
-
-Refletidas em receitas e despesas de mudanças no valor justo.
-
-Refletidas em receitas e despesas de mudanças no valor de cumprimento.
-
-(Podem ser identificadas separadamente.)
-
-(Podem ser identificadas separadamente.)
-
-Refletidas em receitas e despesas de mudanças no valor justo.
-
-Refletidas em receitas e despesas de mudanças no valor de cumprimento.
-
-(Podem ser identificadas separadamente.)
-
-(Podem ser identificadas separadamente.)
-
-Refletidas em receitas e despesas de mudanças no valor justo.
-
-Refletidas em receitas e despesas de mudanças no valor de cumprimento.
-
-Despesas de juros, a taxas correntes.
-
-Despesas iguais ao excedente dos fluxos de saída de caixa estimados sobre o custo corrente do passivo, ou a mudança subsequente nesse excedente.
-
-Receitas e despesas refletindo o efeito das mudanças nos preços (ganhos de manutenção e perdas de manutenção).
-
-Para passivos financeiros – receitas e despesas de mudanças nos fluxos de caixa estimados. (a) Receitas ou despesas podem surgir no reconhecimento inicial de passivo incorrido ou assumido não em termos de mercado. (b) Receitas ou despesas podem surgir se o mercado em que o passivo é incorrido ou assumido for diferente do mercado que é a origem dos preços utilizados ao mensurar o valor justo do passivo.
+6.42 Para informar o custo corrente de consumo (ou receita corrente do cumprimento), é necessário separar a mudança no valor contábil no período de relatório em custo corrente de consumo (ou receita corrente do cumprimento) e o efeito de mudanças nos preços. O efeito de mudança nos preços às vezes é denominado “ganho de manutenção” ou “perda de manutenção”. Tabela 6.1 – Resumo de informações fornecidas por bases de mensuração específicas Ativos
+
+| Balanço patrimonial |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Custo histórico | Valor justo (premissas de participantes do mercado) | Valor em uso (premissas específicas da entidade)(a) |  | Custo corrente |
+| Valor contábil | Custo histórico (incluindo custos de transação), na medida do não consumido ou não cobrado, e recuperável. (Inclui juros provisionados sobre qualquer componente de financiamento.) | Preço que seria recebido para vender o ativo (sem deduzir custos de transação na alienação). | Valor presente de fluxos de caixa futuros do uso do ativo e de sua alienação final (após deduzir o valor presente de custos de transação na alienação). |  | Custo corrente (incluindo custos de transação), na medida do não consumido ou não cobrado, e recuperável. |
+| Demonstração do resultado e demonstração do resultado abrangente |  |  |  |  |  |
+| Evento | Custo histórico | Valor justo (premissas de participantes do mercado) |  | Valor em uso (premissas específicas da entidade) | Custo corrente |
+| Reconheciment o inicial(b) | — | Diferença entre a contraprestação paga e o valor justo do ativo adquirido.(c) Custos de transação na aquisição do ativo. |  | Diferença entre a contraprestação paga e o valor em uso do ativo adquirido. Custos de transação na aquisição do ativo. | — |
+| Venda ou consumo do ativo(d), (e) | Despesas equivalentes ao custo histórico do ativo vendido ou consumido. | Despesas equivalentes ao valor justo do ativo vendido ou consumido. |  | Despesas equivalentes ao valor em uso do ativo vendido ou consumido. | Despesas equivalentes ao custo corrente do ativo vendido ou consumido. |
+
+|  | Receita recebida. (Pode ser apresentada bruta ou líquida.) Despesas por custos de transação na venda do ativo. | Receita recebida. (Pode ser apresentada bruta ou líquida.) Despesas por custos de transação na venda do ativo. | Receita recebida. (Pode ser apresentada bruta ou líquida.) | Receita recebida. (Pode ser apresentada bruta ou líquida.) Despesas por custos de transação na venda do ativo. |
+| --- | --- | --- | --- | --- |
+| Receita de juros | Receita de juros, a taxas históricas, atualizada se o ativo estiver sujeito à incidência de juros variáveis. | Refletido em receitas e despesas de mudanças no valor justo. (Pode ser identificada separadamente.) | Refletido em receitas e despesas de mudanças no valor em uso. (Pode ser identificada separadamente.) | Receita de juros, a taxas correntes. |
+| Redução ao valor recuperável | Despesas incorridas devido ao custo histórico não ser mais recuperável. | Refletida em receitas e despesas de mudanças no valor justo. (Pode ser identificada separadamente.) | Refletida em receitas e despesas de mudanças no valor em uso. (Pode ser identificada separadamente.) | Despesas incorridas devido ao custo corrente não ser mais recuperável. |
+| Mudanças no valor | Não reconhecidas, exceto para refletir a redução ao valor recuperável. Para ativos financeiros – receitas e despesas de mudanças nos fluxos de caixa estimados. | Refletidas em receitas e despesas de mudanças no valor justo. | Refletidas em receitas e despesas de mudanças no valor em uso. | Receitas e despesas refletindo o efeito das mudanças nos preços (ganhos de manutenção e perdas de manutenção). |
+
+(a) Esta coluna resume as informações fornecidas se o valor em uso é utilizado como base de mensuração. Contudo,
+
+conforme observado no item 6.75, valor em uso pode não ser base de mensuração prática para remensurações regulares. (b) Receitas ou despesas podem surgir no reconhecimento inicial de ativo não adquirido em termos de mercado. (c) Receitas ou despesas podem surgir se o mercado em que o ativo é adquirido for diferente do mercado que é a
+
+origem dos preços utilizados ao mensurar o valor justo do ativo. (d) O consumo do ativo normalmente é informado por meio do custo de vendas, depreciação ou amortização. (e) A receita recebida geralmente é igual à contraprestação recebida, mas depende da base de mensuração utilizada
+
+para qualquer passivo correspondente.
+
+Passivos
+
+| Balanço patrimonial |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Custo histórico | Valor justo (premissas de participantes do mercado) | Valor de cumprimento (premissas específicas da entidade) | Custo corrente |
+| Valor contábil | A contraprestação recebida (líquida de custos de transação) por assumir a parte não cumprida do passivo, acrescida pelo excedente de fluxos de saída de caixa estimados sobre a contraprestação recebida. (Inclui juros provisionados sobre qualquer componente de financiamento.) | Preço que seria pago para transferir a parte não cumprida do passivo (não incluindo custos de transação que seriam incorridos na transferência). | Valor presente de fluxos de caixa futuros que surgirá no cumprimento da parte não cumprida do passivo (incluindo valor presente de custos de transação a serem incorridos no cumprimento ou transferência). | A contraprestação (líquida de custos de transação) que seria atualmente recebida por assumir a parte não cumprida do passivo, acrescida pelo excedente de fluxos de saída de caixa estimados sobre essa contraprestação. |
+| Demonstração do resultado e demonstração do resultado abrangente |  |  |  |  |
+| Evento | Custo histórico | Valor justo (premissas de participantes do mercado) | Valor de cumprimento (premissas específicas da entidade) | Custo corrente |
+| Reconheciment o inicial(a) | — | Diferença entre a contraprestação recebida e o valor justo do passivo.(b) | Diferença entre a contraprestação recebida e o valor de cumprimento do passivo. | — |
+
+|  |  | Custos de transação ao incorrer ou assumir o passivo. | Custos de transação ao incorrer ou assumir o passivo. |  |
+| --- | --- | --- | --- | --- |
+| Cumprimento do passivo | Receita igual ao custo histórico do passivo cumprido (reflete a contraprestação histórica). Despesas por custos incorridos no cumprimento do passivo. (Podem ser apresentadas líquidas ou brutas.) | Receita igual ao valor justo do passivo cumprido. Despesas por custos incorridos no cumprimento do passivo. (Podem ser apresentadas líquidas ou brutas. Se forem brutas, a contraprestação histórica pode ser apresentada separadamente.) | Receita igual ao valor de cumprimento do passivo cumprido. Despesas por custos incorridos no cumprimento do passivo. (Podem ser apresentadas líquidas ou brutas. Se forem brutas, a contraprestação histórica pode ser apresentada separadamente.) | Receita igual ao custo corrente do passivo cumprido (reflete a contraprestação corrente). Despesas por custos incorridos no cumprimento do passivo. (Podem ser apresentadas líquidas ou brutas. Se forem brutas, a contraprestação histórica pode ser apresentada separadamente.) |
+| Transferência do passivo | Receita igual ao custo histórico do passivo transferido (reflete a contraprestação histórica). Despesas por custos pagos (incluindo custos de transação) para transferir o passivo. (Podem ser apresentadas líquidas ou brutas.) | Receita igual ao valor justo do passivo transferido. Despesas por custos pagos (incluindo custos de transação) para transferir o passivo. (Podem ser apresentadas líquidas ou brutas.) | Receita igual ao valor de cumprimento do passivo transferido. Despesas por custos pagos (incluindo custos de transação) para transferir o passivo. (Podem ser apresentadas líquidas ou brutas.) | Receita igual ao custo corrente do passivo transferido (reflete a contraprestação corrente). Despesas por custos pagos (incluindo custos de transação) para transferir o passivo. (Podem ser apresentadas líquidas ou brutas.) |
+
+| Despesas de juros | Despesas de juros, a taxas históricas, atualizadas se o passivo estiver sujeito à incidência de juros variáveis. | Refletidas em receitas e despesas de mudanças no valor justo. (Podem ser identificadas separadamente.) | Refletidas em receitas e despesas de mudanças no valor de cumprimento. (Podem ser identificadas separadamente.) | Despesas de juros, a taxas correntes. |
+| --- | --- | --- | --- | --- |
+| Efeito de eventos que fazem com que o passivo se torne oneroso | Despesas iguais ao excedente dos fluxos de saída de caixa estimados sobre o custo histórico do passivo, ou a mudança subsequente nesse excedente. | Refletidas em receitas e despesas de mudanças no valor justo. (Podem ser identificadas separadamente.) | Refletidas em receitas e despesas de mudanças no valor de cumprimento. (Podem ser identificadas separadamente.) | Despesas iguais ao excedente dos fluxos de saída de caixa estimados sobre o custo corrente do passivo, ou a mudança subsequente nesse excedente. |
+| Mudanças no valor Não reconhecidas, exceto na medida em que o passivo é oneroso. Refletidas em receitas e despesas de mudanças no valor justo. Refletidas em receitas e despesas de mudanças no valor de cumprimento. Receitas e despesas refletindo o efeito das mudanças nos preços (ganhos de manutenção e perdas de manutenção). Para passivos financeiros – receitas e despesas de mudanças nos fluxos de caixa estimados. (a) Receitas ou despesas podem surgir no reconhecimento inicial de passivo incorrido ou assumido não em termos de mercado. (b) Receitas ou despesas podem surgir se o mercado em que o passivo é incorrido ou assumido for diferente do mercado que é a origem dos preços utilizados ao mensurar o valor justo do passivo. |  |  |  |  |
 
 Fatores a serem considerados ao selecionar a base de mensuração 6.43 Ao escolher a base de mensuração para ativo ou passivo e para as respectivas receitas e despesas, é necessário considerar a natureza das informações que a base de mensuração produzirá tanto no balanço patrimonial como na demonstração do resultado e na
 
@@ -1220,39 +614,24 @@ subsequentemente, essa base de mensuração normalmente também é apropriada no
 
 A Estrutura Conceitual não especifica se a(s) demonstração(ões) de desempenho financeiro compreende(m) uma única demonstração ou duas demonstrações. A Estrutura Conceitual utiliza o termo “demonstração de lucro ou prejuízo” para referir-se tanto a demonstração separada como a seção separada dentro de uma única demonstração de desempenho financeiro.
 
-aplicação de base de mensuração. Consequentemente, ao utilizar tal técnica, é necessário identificar qual base de mensuração é utilizada e até que ponto a técnica reflete os fatores aplicáveis a essa base de mensuração. Por exemplo, se a base de mensuração é valor justo, os fatores aplicáveis são aqueles descritos no item 6.14. 6.92 As técnicas de mensuração baseadas em fluxos de caixa podem ser utilizadas na aplicação de base de mensuração modificada, por exemplo, valor de cumprimento modificado para excluir o efeito da possibilidade de que a entidade possa descumprir uma obrigação (risco de crédito próprio). Modificar bases de mensuração às vezes pode resultar em informações que são mais relevantes para os usuários das demonstrações contábeis ou que podem ser menos custosas para produzir ou compreender. Contudo, bases de mensuração modificadas também podem ser mais difíceis para os usuários das demonstrações contábeis compreenderem. 6.93 A incerteza de resultado (ver item 6.61(a)) decorre de incertezas sobre o valor ou época dos fluxos de caixa futuros. Essas incertezas são características importantes de ativos e passivos. Ao mensurar ativo ou passivo por referência a estimativas de fluxos de caixa futuros incertos, um fator a ser considerado são as possíveis variações na estimativa do valor ou época desses fluxos de caixa (ver item 6.14(b)). Essas variações são consideradas ao escolher um único valor dentro do intervalo de possíveis fluxos de caixa. O valor escolhido, às vezes, é ele mesmo o valor de possível resultado, mas esse nem sempre é o caso. O valor que fornece as informações mais relevantes geralmente é aquele no centro do intervalo (estimativa central). Diferentes estimativas centrais fornecem diferentes informações. Por exemplo: (a) o valor esperado (média ponderada por probabilidade, também conhecida como média estatística) reflete todo o intervalo de resultados e dá mais peso aos resultados que são mais prováveis. O valor esperado não pretende prever o fluxo de entrada ou de saída de caixa definitivo ou outros benefícios econômicos resultantes desse ativo ou passivo; (b) o valor máximo com mais probabilidade de ocorrer (similar à média estatística) indica que a probabilidade de perda subsequente não é superior a 50% e que a probabilidade de ganho subsequente não é superior a 50%; (c) o resultado mais provável (modo estatístico) é o único fluxo de entrada ou saída mais provável resultante de ativo ou passivo. 6.94 A estimativa central depende de estimativas de fluxos de caixa futuros e possíveis variações em seus valores ou época. Ela não capta o preço de suportar a incerteza de que o resultado final pode diferir dessa estimativa central (ou seja, o fator descrito no item 6.14(d)). 6.95 Nenhuma estimativa central fornece informações completas sobre o intervalo de possíveis resultados. Consequentemente, os usuários podem precisar de informações sobre o intervalo de possíveis resultados.
+aplicação de base de mensuração. Consequentemente, ao utilizar tal técnica, é necessário identificar qual base de mensuração é utilizada e até que ponto a técnica reflete os fatores aplicáveis a essa base de mensuração. Por exemplo, se a base de mensuração é valor justo, os fatores aplicáveis são aqueles descritos no item 6.14. 6.92 As técnicas de mensuração baseadas em fluxos de caixa podem ser utilizadas na aplicação de base de mensuração modificada, por exemplo, valor de cumprimento modificado para excluir o efeito da possibilidade de que a entidade possa descumprir uma obrigação (risco de crédito próprio). Modificar bases de mensuração às vezes pode resultar em informações que são mais relevantes para os usuários das demonstrações contábeis ou que podem ser menos custosas para produzir ou compreender. Contudo, bases de mensuração modificadas também podem ser mais difíceis para os usuários das demonstrações contábeis compreenderem. 6.93 A incerteza de resultado (ver item 6.61(a)) decorre de incertezas sobre o valor ou época dos fluxos de caixa futuros. Essas incertezas são características importantes de ativos e passivos. Ao mensurar ativo ou passivo por referência a estimativas de fluxos de caixa futuros incertos, um fator a ser considerado são as possíveis variações na estimativa do valor ou época desses fluxos de caixa (ver item 6.14(b)). Essas variações são consideradas ao escolher um único valor dentro do intervalo de possíveis fluxos de caixa. O valor escolhido, às vezes, é ele mesmo o valor de possível resultado, mas esse nem sempre é o caso. O valor que fornece as informações mais relevantes geralmente é aquele no centro do intervalo (estimativa central). Diferentes estimativas centrais fornecem diferentes informações. Por exemplo: (a) o valor esperado (média ponderada por probabilidade, também conhecida como média
 
-Sumário
+estatística) reflete todo o intervalo de resultados e dá mais peso aos resultados que são mais prováveis. O valor esperado não pretende prever o fluxo de entrada ou de saída de caixa definitivo ou outros benefícios econômicos resultantes desse ativo ou passivo; (b) o valor máximo com mais probabilidade de ocorrer (similar à média estatística) indica
 
-Item
+que a probabilidade de perda subsequente não é superior a 50% e que a probabilidade de ganho subsequente não é superior a 50%; (c) o resultado mais provável (modo estatístico) é o único fluxo de entrada ou saída mais
 
-CAPÍTULO 7 – APRESENTAÇÃO E DIVULGAÇÃO APRESENTAÇÃO E DIVULGAÇÃO COMO FERRAMENTAS DE COMUNICAÇÃO
+provável resultante de ativo ou passivo. 6.94 A estimativa central depende de estimativas de fluxos de caixa futuros e possíveis variações em seus valores ou época. Ela não capta o preço de suportar a incerteza de que o resultado final pode diferir dessa estimativa central (ou seja, o fator descrito no item 6.14(d)). 6.95 Nenhuma estimativa central fornece informações completas sobre o intervalo de possíveis resultados. Consequentemente, os usuários podem precisar de informações sobre o intervalo de possíveis resultados.
 
-7.1 – 7.3
-
-OBJETIVOS E PRINCÍPIOS DE APRESENTAÇÃO E DIVULGAÇÃO
-
-7.4 – 7.6
-
-CLASSIFICAÇÃO
-
-7.7 – 7.19
-
-Classificação de ativos e passivos
-
-7.9 – 7.11
-
-Compensação
-
-7.10 – 7.11
-
-Classificação de patrimônio líquido
-
-7.12 – 7.13
-
-Classificação de receitas e despesas
-
-7.14 – 7.19
+| Sumário | Item |
+| --- | --- |
+| CAPÍTULO 7 – APRESENTAÇÃO E DIVULGAÇÃO |  |
+| APRESENTAÇÃO E DIVULGAÇÃO COMO FERRAMENTAS DE COMUNICAÇÃO | 7.1 – 7.3 |
+| OBJETIVOS E PRINCÍPIOS DE APRESENTAÇÃO E DIVULGAÇÃO | 7.4 – 7.6 |
+| CLASSIFICAÇÃO | 7.7 – 7.19 |
+| Classificação de ativos e passivos | 7.9 – 7.11 |
+| Compensação | 7.10 – 7.11 |
+| Classificação de patrimônio líquido | 7.12 – 7.13 |
+| Classificação de receitas e despesas | 7.14 – 7.19 |
 
 Demonstração do resultado e demonstração do resultado abrangente
 
@@ -1308,37 +687,20 @@ A Estrutura Conceitual não especifica se a(s) demonstração(ões) de desempenh
 
 7.22 Podem ser necessários diferentes níveis de agregação em diferentes partes das demonstrações contábeis. Por exemplo, normalmente, o balanço patrimonial, a demonstração do resultado e a demonstração do resultado abrangente fornecem informações resumidas e informações mais detalhadas são fornecidas nas notas explicativas.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| CAPÍTULO 8 – CONCEITOS DE CAPITAL E MANUTENÇÃO DE CAPITAL |  |
+| CONCEITO DE CAPITAL | 8.1 – 8.2 |
+| CONCEITOS DE MANUTENÇÃO DE CAPITAL E DETERMINAÇÃO DO LUCRO | 8.3 – 8.9 |
+| AJUSTES PARA MANUTENÇÃO DE CAPITAL | 8.10 |
 
-Item
+O material incluído no Capítulo 8 foi mantido inalterado desta Estrutura Conceitual para Relatório Financeiro emitida em 2011 (itens de 4.57 a 4.65).
 
-CAPÍTULO 8 – CONCEITOS DE CAPITAL E MANUTENÇÃO DE CAPITAL CONCEITO DE CAPITAL
+Conceito de capital 8.1 O conceito financeiro de capital é adotado pela maioria das entidades na elaboração de suas demonstrações contábeis. Sob o conceito financeiro de capital, tal como caixa investido ou poder de compra investido, capital é sinônimo de ativos líquidos ou patrimônio líquido da entidade. Sob o conceito físico de capital, tal como a capacidade operacional, o capital é considerado como a capacidade produtiva da entidade com base, por exemplo, nas unidades de produção diária. 8.2 A seleção do conceito apropriado de capital pela entidade deve ser baseada nas necessidades dos usuários de suas demonstrações contábeis. Desse modo, o conceito financeiro de capital deve ser adotado se os usuários das demonstrações contábeis estiverem principalmente preocupados com a manutenção de capital nominal investido ou com o poder de compra do capital investido. Se, contudo, a principal preocupação dos usuários for com a capacidade operacional da entidade, deve ser usado um conceito físico de capital. O conceito escolhido indica a meta a ser atingida na determinação do lucro, ainda que possa haver algumas dificuldades de mensuração para tornar o conceito operacional. Conceitos de manutenção de capital e determinação do lucro 8.3 Os conceitos de capital do item 8.1 originam os seguintes conceitos de manutenção de capital: (a) Manutenção de capital financeiro. Sob esse conceito, o lucro é auferido somente se o
 
-8.1 – 8.2
+montante financeiro (ou dinheiro) dos ativos líquidos no final do período exceder o montante financeiro (ou dinheiro) dos ativos líquidos no início do período, após excluir quaisquer distribuições para, e contribuições de, sócios durante o período. A manutenção de capital financeiro pode ser mensurada em unidades monetárias nominais ou em unidades de poder aquisitivo constante. (b) Manutenção de capital físico. Sob esse conceito, o lucro é auferido somente se a
 
-CONCEITOS DE MANUTENÇÃO DE CAPITAL E DETERMINAÇÃO DO LUCRO
-
-8.3 – 8.9
-
-AJUSTES PARA MANUTENÇÃO DE CAPITAL
-
-8.10
-
-O material incluído no Capítulo 8 foi mantido inalterado desta Estrutura Conceitual para Relatório Financeiro emitida em 2011 (itens de 4.57 a 4.65). Conceito de capital 8.1
-
-O conceito financeiro de capital é adotado pela maioria das entidades na elaboração de suas demonstrações contábeis. Sob o conceito financeiro de capital, tal como caixa investido ou poder de compra investido, capital é sinônimo de ativos líquidos ou patrimônio líquido da entidade. Sob o conceito físico de capital, tal como a capacidade operacional, o capital é considerado como a capacidade produtiva da entidade com base, por exemplo, nas unidades de produção diária.
-
-8.2
-
-A seleção do conceito apropriado de capital pela entidade deve ser baseada nas necessidades dos usuários de suas demonstrações contábeis. Desse modo, o conceito financeiro de capital deve ser adotado se os usuários das demonstrações contábeis estiverem principalmente preocupados com a manutenção de capital nominal investido ou com o poder de compra do capital investido. Se, contudo, a principal preocupação dos usuários for com a capacidade operacional da entidade, deve ser usado um conceito físico de capital. O conceito escolhido indica a meta a ser atingida na determinação do lucro, ainda que possa haver algumas dificuldades de mensuração para tornar o conceito operacional.
-
-Conceitos de manutenção de capital e determinação do lucro 8.3
-
-Os conceitos de capital do item 8.1 originam os seguintes conceitos de manutenção de capital: (a) Manutenção de capital financeiro. Sob esse conceito, o lucro é auferido somente se o montante financeiro (ou dinheiro) dos ativos líquidos no final do período exceder o montante financeiro (ou dinheiro) dos ativos líquidos no início do período, após excluir quaisquer distribuições para, e contribuições de, sócios durante o período. A manutenção de capital financeiro pode ser mensurada em unidades monetárias nominais ou em unidades de poder aquisitivo constante. (b) Manutenção de capital físico. Sob esse conceito, o lucro é auferido somente se a capacidade produtiva física (ou capacidade operacional) da entidade (ou os recursos ou fundos necessários para alcançar essa capacidade) no final do período exceder a capacidade produtiva física no início do período, após excluir quaisquer distribuições para, e contribuições de, sócios durante o período.
-
-8.4
-
-O conceito de manutenção de capital está preocupado em como a entidade define o capital que busca manter. Ele fornece a ligação entre os conceitos de capital e os conceitos de lucro, pois fornece o ponto de referência por meio do qual o lucro é mensurado; ele é prérequisito para distinguir entre o retorno sobre o capital da entidade e seu retorno de capital;
+capacidade produtiva física (ou capacidade operacional) da entidade (ou os recursos ou fundos necessários para alcançar essa capacidade) no final do período exceder a capacidade produtiva física no início do período, após excluir quaisquer distribuições para, e contribuições de, sócios durante o período. 8.4 O conceito de manutenção de capital está preocupado em como a entidade define o capital que busca manter. Ele fornece a ligação entre os conceitos de capital e os conceitos de lucro, pois fornece o ponto de referência por meio do qual o lucro é mensurado; ele é pré- requisito para distinguir entre o retorno sobre o capital da entidade e seu retorno de capital;
 
 somente os fluxos de entrada de ativos que excedem os valores necessários para a manutenção de capital podem ser considerados como lucro e, portanto, como retorno sobre o capital. Portanto, lucro é o valor residual que permanece após as despesas (incluindo ajustes para manutenção de capital, quando apropriado) terem sido deduzidas da receita. Se as despesas excederem a receita, o valor residual é uma perda. 8.5
 

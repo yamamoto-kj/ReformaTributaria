@@ -106,7 +106,53 @@ II - as pessoas jurídicas imunes e isentas do Imposto sobre a Renda da Pessoa J
 
 Guia Prático da EFD Contribuições – Versão 1.35: Atualização em 18/06/2021 Exemplo 1: PJ Imunes e Isentas - situações de dispensa de escrituração digital.
 
+<!-- figura 9f22bdd6c296 -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Tabela: obrigatoriedade de EFD-Contribuições, ECD e ECF por valores mensais (exemplo)
+>
+> | MÊS | PIS / COFINS / CPRB | PIS FOLHA | EFD-CONT | ECD | ECF |
+> |---|---|---|---|---|---|
+> | JAN | 0 | 0 | Não | Não | Não |
+> | FEV | 0 | 1.000.000 | Não |  |  |
+> | MAR | 8.000 | 1.000.000 | Não |  |  |
+> | ABRIL | 9.000 | 0 | Não |  |  |
+> | MAIO | 0 | 0 | Não |  |  |
+> | JUN | 10.000 | 1.000.000 | Não |  |  |
+> | JUL | 10.000 | 0 | Não |  |  |
+> | AGO | 5.000 | 980.000 | Não |  |  |
+> | SET | 1.000 | 950.000 | Não |  |  |
+> | OUT | 1.000 | 1.100.000 | Não |  |  |
+> | NOV | 1.000 | 1.000.000 | Não |  |  |
+> | DEZ | 1.000 | 1.000.000 | Não |  |  |
+>
+> As colunas ECD e ECF têm uma única célula "Não" para o ano inteiro.
+
 Exemplo 2: PJ Imunes e Isentas - situações de obrigatoriedade de escrituração digital
+
+<!-- figura d231863ed28b -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Tabela: obrigatoriedade de EFD-Contribuições, ECD e ECF por valores mensais (exemplo)
+>
+> | MÊS | PIS / COFINS / CPRB | PIS FOLHA | EFD-CONT | ECD | ECF |
+> |---|---|---|---|---|---|
+> | JAN | 0 | 0 | Não | Não | Não |
+> | FEV | 0 | 1.000.000 | Não |  |  |
+> | MAR | 8.000 | 1.000.000 | Não |  |  |
+> | ABRIL | 9.000 | 0 | Não |  |  |
+> | MAIO | 0 | 0 | Não |  |  |
+> | JUN | 10.000 | 1.000.000 | Não |  |  |
+> | JUL | 10.000 | 0 | Não |  |  |
+> | AGO | 5.000 | 980.000 | Não |  |  |
+> | SET | 1.000 | 950.000 | Não |  |  |
+> | OUT | 1.000 | 1.100.000 | Não |  |  |
+> | NOV | 1.000 | 1.000.000 | Não |  |  |
+> | DEZ | 1.000 | 1.000.000 | Não |  |  |
+>
+> As colunas ECD e ECF têm uma única célula "Não" para o ano inteiro.
 
 III - as pessoas jurídicas que se mantiveram inativas desde o início do ano-calendário ou desde a data de início de atividades, relativamente às escriturações correspondentes aos meses em que se encontravam nessa condição;
 
@@ -9391,6 +9437,27 @@ Guia Prático da EFD Contribuições – Versão 1.35: Atualização em 18/06/20
 MIGRAÇÃO DA ESCRITURAÇÃO DA CPRB PARA A EFD-REINF:
 
 Guia Prático da EFD Contribuições – Versão 1.35: Atualização em 18/06/2021 Considerando que o art. 4º da Instrução Normativa RFB nº 1.252/2012 estabelece a obrigatoriedade de escrituração mensal da CPRB, na EFD-Contribuições, para todas as pessoas jurídicas optantes desta contribuição, em relação aos fatos geradores mensais do ano calendário de 2018; Considerando que o art. 2º da Instrução Normativa RFB nº 1.701/2017 estabelece igual obrigatoriedade de escrituração mensal da CPRB , na EFD-Reinf, para todas as pessoas jurídicas optantes desta contribuição, em relação aos fatos geradores mensais, de conformidade com o cronograma definido para cada grupo de contribuíntes; Considerando as demais disposições contidas na Nota Técnica da EFD-Contribuições nº 07/2018, disponível no portal do SPED, na área de download da EFD-Contribuições, devem as pessoas jurídicas sujeitas ao Grupo 1 oberservar o seguinte cronograma de escrituração:
+
+<!-- figura c3f8dc47a26b -->
+
+> **[Figura, página 366, descrita em texto a partir da imagem]**
+>
+> Tabela: APURAÇÃO DA CPRB REFERENTE O ANO CALENDÁRIO DE 2018
+>
+> | Período de Apuração | Escrituração no Sped | Declaração do débido |
+> |---|---|---|
+> | Janeiro | EFD-Contribuições | DCTF (Convencional) |
+> | Fevereiro | EFD-Contribuições | DCTF (Convencional) |
+> | Março | EFD-Contribuições | DCTF (Convencional) |
+> | Abril | EFD-Contribuições | DCTF (Convencional) |
+> | Maio | EFD-Contribuições | DCTF (Convencional) |
+> | Junho | EFD-Contribuições | DCTF (Convencional) |
+> | Julho | EFD-Reinf | DCTF (Convencional) |
+> | Agosto | EFD-Reinf | DCTFWeb |
+> | Setembro | EFD-Reinf | DCTFWeb |
+> | Outubro | EFD-Reinf | DCTFWeb |
+> | Novembro | EFD-Reinf | DCTFWeb |
+> | Dezembro | EFD-Reinf | DCTFWeb |
 
 Além disso, devem as demais pessoas jurídicas não mais proceder à regular apuração e escrituração da CPRB, no Bloco P da EFD-Contribuições, passando a apuração e escrituração da referida contribuição a ser efetuada apenas na EFD-Reinf, a partir do mês de apuração em que houver o início da obrigatoriedade de escrituração na EFD-Reinf.
 

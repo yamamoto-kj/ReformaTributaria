@@ -1,6 +1,6 @@
 # NT2016-001-V1-30---Altera-Tabela-Utrib---Unidades-de-Medidas-Tributaveis-no-Comercio-Exterior_docx
 
-> Conversão automática do PDF original `NT2016-001-V1-30---Altera-Tabela-Utrib---Unidades-de-Medidas-Tributaveis-no-Comercio-Exterior_docx.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT2016-001-V1-30---Altera-Tabela-Utrib---Unidades-de-Medidas-Tributaveis-no-Comercio-Exterior_docx.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -29,6 +29,8 @@ Abril 2017
 Nota Fiscal eletrônica
 
 NT 2016.001 (Tabela de Unidades de Medidas Tributáveis no Comércio Exterior)
+
+1. Histórico de Alteração:
 
 | Versão 1.10 | Incluir regra de validação I14-10 e nota orientando para não diferenciar o uso de maiúsculas e minúsculas. |  |
 | --- | --- | --- |
@@ -80,12 +82,14 @@ NT 2016.001 (Tabela de Unidades de Medidas Tributáveis no Comércio Exterior)
 
 O Brasil é representado na OMA pela Secretaria da Receita Federal do Brasil (RFB) com o apoio do Ministério das Relações Exteriores (MRE).
 
-O SH (Sistema Harmonizado) ou Sistema Harmonizado de Designação e Codificação de Mercadoria é um sistema de classificação internacional de mercadorias, criado e mantido pela OMA, que contém uma estrutura de códigos com a descrição de características específicas dos produtos, como por exemplo, materiais que o compõe e sua aplicação, para ser utilizado pelos fabricantes, transportadores, exportadores, importadores e alfândegas, de maneira a permitir uma classificação uniformizada das mercadorias no mercado internacional. Esse sistema é utilizado por mais de 190 países para elaborar suas tarifas aduaneiras e estabelecer estatísticas comerciais internacionais. Mais de 98% das mercadorias comercializadas no mundo são classificadas com base na nomenclatura do SH.
+O SH (Sistema Harmonizado) ou Sistema Harmonizado de Designação e Codificação de
 
-| Mercadoria é um sistema de classificação internacional de mercadorias, criado e mantido pela OMA, que contém uma estrutura de códigos com a descrição de características específicas |  | internacional | de mercadorias, criado e mantido pela |  |
+| Mercadoria é um sistema de classificação OMA, |  | internacional | de mercadorias, criado e mantido pela |  |
 | --- | --- | --- | --- | --- |
 |  | que contém uma estrutura de códigos com a descrição de características específicas |  |  |  |
 | dos produtos, como por exemplo, materiais que o compõe e sua aplicação, |  |  |  | para ser utilizado |
+
+pelos fabricantes, transportadores, exportadores, importadores e alfândegas, de maneira a permitir uma classificação uniformizada das mercadorias no mercado internacional. Esse sistema é utilizado por mais de 190 países para elaborar suas tarifas aduaneiras e estabelecer estatísticas comerciais internacionais. Mais de 98% das mercadorias comercializadas no mundo são classificadas com base na nomenclatura do SH.
 
 O SH possibilita a classificação de todo e qualquer produto em um código de 6 dígitos.
 
@@ -97,6 +101,22 @@ A NCM foi criada no âmbito do Mercosul, para uso próprio do bloco, e teve como
 | acordo com regulamentos do Mercosul. |  |
 
 Dos 8 dígitos que compõem a NCM, os 6 primeiros são classificações do SH. Os dois últimos dígitos fazem parte das especificações próprias do Mercosul.
+
+<!-- figura be66daac9579 -->
+
+> **[Figura, página 3, descrita em texto a partir da imagem]**
+>
+> Diagrama: composição dos 8 dígitos do código NCM
+>
+> Estrutura `00 00 00 0 0`, da esquerda para a direita:
+>
+> | Parte do código | Nome | Significado |
+> |---|---|---|
+> | 1º e 2º dígitos (`00`) | Capítulo | 2 primeiros dígitos do SH |
+> | 3º e 4º dígitos (`00`) | Posição | 4 primeiros dígitos do SH |
+> | 5º e 6º dígitos (`00`) | Subposição | 6 primeiros dígitos do SH |
+> | 7º dígito (`0`) | Item | 7º dígito do NCM |
+> | 8º dígito (`0`) | Subitem | 8º dígito do NCM |
 
 3. Objeto
 
@@ -129,7 +149,7 @@ As datas de início de vigência desta Nota Técnica são:
 
 Observação: A Secretaria da Receita Federal do Brasil – RFB emitirá ato normativo para regulamentar o uso da Tabela de Unidades de Medida Tributáveis no Comércio Exterior a partir de janeiro de 2017.
 
-5. Regras de Validações de Negócio Campo
+5. Regras de Validações de Negócio
 
 |  | Campo |  | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -146,7 +166,7 @@ NT 2016.001 (Tabela de Unidades de Medidas Tributáveis no Comércio Exterior)
 |  |  | 5501, 5502, 5504, 5505, 6501, 6502, 6504 ou 6505 Observação: Tabela de Unidades Tributáveis no Comércio Exterior publicada na aba “Documentos”, opção “Diversos” do Portal Nacional da NF-e (www.nfe.fazenda.gov.br) Nota: O uso diferenciado de maiúsculas ou minúsculas não deve ser considerado na validação. |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 
-6. Tabela de códigos de erros e descrições de mensagens de erros Código MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO
+6. Tabela de códigos de erros e descrições de mensagens de erros
 
 |  | Código |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |  |
 | --- | --- | --- | --- | --- | --- |

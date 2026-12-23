@@ -896,135 +896,68 @@ d) Endereço: logradouro, número e complemento do endereço do contribuinte;
 
 e) Município: Município do domicilio do contribuinte;
 
-f) UF: sigla da unidade da Federação do contribuinte;
-
-g) CEP: Código de Endereçamento Postal do contribuinte;
-
-h) DDD/Telefone: código DDD e número do telefone do contribuinte;
-
-XV - Dados do Destinatário:
-
-a)
-
-CNPJ/CPF: número do CNPJ ou CPF, conforme o caso;
-
-b)
-
-Inscrição Estadual: número da Inscrição Estadual;
-
-c)
-
-Município: Município do contribuinte destinatário;
-
-XVI - Informações à Fiscalização:
-
-a)
-
-Convênio/Protocolo: número do Convênio ou Protocolo que criou a obrigação tributária;
-
-b)
-
-Produto: especificação da mercadoria correspondente ao pagamento do tributo;
-
-XVII - Informações Complementares: outras informações exigidas pela legislação tributária ou que se façam necessárias, tais como o detalhamento da receita;
-
-XVIII - Documento válido para pagamento até: data limite para recolhimento da receita pelo agente arrecadador;
-
-XIX - Autenticação: chancela indicativa do recolhimento da receita pelo agente arrecadador quando o pagamento for efetivado na boca do caixa;
-
-XX - Representação Numérica do Código de Barras: espaço reservado para impressão do Código de Barras;
-
-XXI - Código de Barras: espaço reservado para impressão do Código de Barras.
-
-**§ 1º.** A emissão da GNRE On-Line obedecerá às seguintes tabelas: (Convênio SINIEF 06/89, art. 88A, § 1º, inciso I)
-
-I - Especificações / Códigos de Receita:
-
-a) ICMS Comunicação
-
-b) ICMS Energia Elétrica
-
-c) ICMS Transporte
-
-d) ICMS Substituição Tributária por Apuração
-
-e) ICMS Importação
-
-f) ICMS Autuação Fiscal
-
-g) ICMS Parcelamento
-
-h) ICMS Dívida Ativa
-
-i) Multa p/infração à obrigação acessória
-
-j) Taxa
-
-Código 10001-3 Código 10002-1 Código 10003-0 Código 10004-8 Código 10005-6 Código 10006-4 Código 10007-2 Código 15001-0 Código 50001-1 Código 60001-6
-
-l) ICMS recolhimentos especiais
-
-m) ICMS Substituição Tributária por Operação
-
-n) ICMS Consumidor Final não contribuinte outra UF por Operação
-
-o) ICMS Consumidor Final não contribuinte outra UF por Apuração
-
-p) ICMS DeSTDA
-
-Código 10008-0 Código 10009-9 Código 10010-2 Código 10011-0 Código 10014-5
-
-II - Código de Identificação da Unidade da Federação favorecida, que deve constar no código de barras: (Convênio SINIEF 06/89, art. 88-A, § 1º, inciso II) 0290 0291 0292 0293 0294 0295 0296 0297 0298 0299 0300 0301 0302 0303 0304 0305 0306 0307 0308 0309 0310 0311 0312
-
-SECRETARIA DA FAZENDA DO ESTADO DO ACRE EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE ALAGOAS EMISSÃO ON - LINE SECRETARIA DA RECEITA DO ESTADO DO AMAPÁ EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO AMAZONAS - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DA BAHIA EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO CEARÁ EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO ESPÍRITO SANTO - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE GOIÁS EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO DISTRITO FEDERAL EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO MARANHÃO - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE MATO GROSSO - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE MATO GROSSO DO SUL - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE MINAS GERAIS - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO PARÁ EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DA PARAÍBA EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO PARANÁ EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE PERNAMBUCO - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO PIAUÍ EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO RIO DE JANEIRO - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO RIO GRANDE DO NORTE - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DO RIO GRANDE DO SUL - EMISSÃO ON - LINE SECRETARIA DE ESTADO DE FINANÇAS DE RONDÔNIA EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE RORAIMA -
-
-AC AL AP AM BA CE ES GO DF MA MT MS MG PA PB PR PE PI RJ RN RS RO RR
-
-0313 0314 0315 0316
-
-EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE SANTA CATARINA - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE SÃO PAULO - EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE SERGIPE EMISSÃO ON - LINE SECRETARIA DA FAZENDA DO ESTADO DE TOCANTINS - EMISSÃO ON - LINE
-
-SC SP SE TO
-
-**§ 2º.** A emissão da GNRE On-Line obedecerá o seguinte:
-
-I - emitida exclusivamente através do Portal GNRE no sitio www.gnre.pe.gov.br , com validação nos sistemas internos da CRE;
-
-II - será impressa em 03 (três) vias, exclusivamente em papel formato A4.
-
-**§ 3º.** As vias impressas da GNRE On-Line terão a seguinte destinação:
-
-I - agente arrecadador;
-
-II - sujeito passivo;
-
-III - Fisco federal, por ocasião do despacho aduaneiro ou da liberação da mercadoria na importação ou Fisco estadual da unidade da Federação destinatária, no caso da exigência do recolhimento imediato, hipótese em que acompanhará o trânsito da mercadoria.
-
-**§ 4º.** Cada via conterá impressa a sua própria destinação na parte inferior direita do documento, observando, ainda, que as vias não se substituem nas suas respectivas destinações.
-
-**Art. 55-A.** O documento de que trata o artigo 55 deste capítulo, poderá ser utilizado para recolhimento de tributos com mais de um código de receita e para mais de um documento de origem, mesmo no caso de operações que envolvam destinatários distintos. (AC pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.09.18 – AJ. SINIEF 09/18)
-
-**Parágrafo único.** Na hipótese prevista no caput, preservado o sigilo fiscal, a Guia Nacional de Recolhimento de Tributos Estaduais On-Line - GNRE On-Line será acrescida de campos contendo as seguintes informações:
-
-I - Número de Controle: número de controle do documento gerado pela unidade federada favorecida;
-
-II - UF Favorecida: sigla da unidade federada favorecida;
-
-III - Data/Hora Emissão;
-
-IV - Identificação do Emitente: CNPJ, CPF ou IE;
-
-V - Razão Social/Nome: razão social ou nome do contribuinte;
-
-VI - Item: ordem de preenchimento da receita ou do documento de origem na GNRE;
-
-VII - Dados do Item: contendo o nº do documento de origem ou período de referência e data de vencimento;
-
-VIII - Receita e Fundo Estadual de Combate e Erradicação da Pobreza de Rondônia - FECOEP/RO;
-
-IX - Valor Principal: valor nominal histórico do tributo;
-
-X - Multa + Juros: valor da multa de mora ou da multa aplicada em decorrência da infração acrescida do valor dos juros de mora;
+f) UF: sigla da unidade da Federação do contribuinte; g) CEP: Código de Endereçamento Postal do contribuinte; h) DDD/Telefone: código DDD e número do telefone do contribuinte; XV - Dados do Destinatário: a) CNPJ/CPF: número do CNPJ ou CPF, conforme o caso; b) Inscrição Estadual: número da Inscrição Estadual;
+
+c) Município: Município do contribuinte destinatário; XVI - Informações à Fiscalização:
+
+a) Convênio/Protocolo: número do Convênio ou Protocolo que criou a obrigação tributária;
+
+b) Produto: especificação da mercadoria correspondente ao pagamento do tributo; XVII - Informações Complementares: outras informações exigidas pela legislação tributária ou que se façam necessárias, tais como o detalhamento da receita; XVIII - Documento válido para pagamento até: data limite para recolhimento da receita pelo agente arrecadador; XIX - Autenticação: chancela indicativa do recolhimento da receita pelo agente arrecadador quando o pagamento for efetivado na boca do caixa; XX - Representação Numérica do Código de Barras: espaço reservado para impressão do Código de Barras; XXI - Código de Barras: espaço reservado para impressão do Código de Barras. § 1º. A emissão da GNRE On-Line obedecerá às seguintes tabelas: (Convênio SINIEF 06/89, art. 88- A, § 1º, inciso I) I - Especificações / Códigos de Receita:
+
+| a) ICMS Comunicação | Código 10001-3 |
+| --- | --- |
+| b) ICMS Energia Elétrica | Código 10002-1 |
+| c) ICMS Transporte | Código 10003-0 |
+| d) ICMS Substituição Tributária por Apuração | Código 10004-8 |
+| e) ICMS Importação | Código 10005-6 |
+| f) ICMS Autuação Fiscal | Código 10006-4 |
+| g) ICMS Parcelamento | Código 10007-2 |
+| h) ICMS Dívida Ativa | Código 15001-0 |
+| i) Multa p/infração à obrigação acessória | Código 50001-1 |
+| j) Taxa | Código 60001-6 |
+
+| l) ICMS recolhimentos especiais | Código 10008-0 |
+| --- | --- |
+| m) ICMS Substituição Tributária por Operação | Código 10009-9 |
+| n) ICMS Consumidor Final não contribuinte outra UF por Operação | Código 10010-2 |
+| o) ICMS Consumidor Final não contribuinte outra UF por Apuração | Código 10011-0 |
+| p) ICMS DeSTDA | Código 10014-5 |
+
+II - Código de Identificação da Unidade da Federação favorecida, que deve constar no código de barras: (Convênio SINIEF 06/89, art. 88-A, § 1º, inciso II)
+
+| 0290 | SECRETARIA DA FAZENDA DO ESTADO DO ACRE - EMISSÃO ON - LINE | AC |
+| --- | --- | --- |
+| 0291 | SECRETARIA DA FAZENDA DO ESTADO DE ALAGOAS - EMISSÃO ON - LINE | AL |
+| 0292 | SECRETARIA DA RECEITA DO ESTADO DO AMAPÁ - EMISSÃO ON - LINE | AP |
+| 0293 | SECRETARIA DA FAZENDA DO ESTADO DO AMAZONAS - EMISSÃO ON - LINE | AM |
+| 0294 | SECRETARIA DA FAZENDA DO ESTADO DA BAHIA - EMISSÃO ON - LINE | BA |
+| 0295 | SECRETARIA DA FAZENDA DO ESTADO DO CEARÁ - EMISSÃO ON - LINE | CE |
+| 0296 | SECRETARIA DA FAZENDA DO ESTADO DO ESPÍRITO SANTO - EMISSÃO ON - LINE | ES |
+| 0297 | SECRETARIA DA FAZENDA DO ESTADO DE GOIÁS - EMISSÃO ON - LINE | GO |
+| 0298 | SECRETARIA DA FAZENDA DO DISTRITO FEDERAL - EMISSÃO ON - LINE | DF |
+| 0299 | SECRETARIA DA FAZENDA DO ESTADO DO MARANHÃO - EMISSÃO ON - LINE | MA |
+| 0300 | SECRETARIA DA FAZENDA DO ESTADO DE MATO GROSSO - EMISSÃO ON - LINE | MT |
+| 0301 | SECRETARIA DA FAZENDA DO ESTADO DE MATO GROSSO DO SUL - EMISSÃO ON - LINE | MS |
+| 0302 | SECRETARIA DA FAZENDA DO ESTADO DE MINAS GERAIS - EMISSÃO ON - LINE | MG |
+| 0303 | SECRETARIA DA FAZENDA DO ESTADO DO PARÁ - EMISSÃO ON - LINE | PA |
+| 0304 | SECRETARIA DA FAZENDA DO ESTADO DA PARAÍBA - EMISSÃO ON - LINE | PB |
+| 0305 | SECRETARIA DA FAZENDA DO ESTADO DO PARANÁ - EMISSÃO ON - LINE | PR |
+| 0306 | SECRETARIA DA FAZENDA DO ESTADO DE PERNAMBUCO - EMISSÃO ON - LINE | PE |
+| 0307 | SECRETARIA DA FAZENDA DO ESTADO DO PIAUÍ - EMISSÃO ON - LINE | PI |
+| 0308 | SECRETARIA DA FAZENDA DO ESTADO DO RIO DE JANEIRO - EMISSÃO ON - LINE | RJ |
+| 0309 | SECRETARIA DA FAZENDA DO ESTADO DO RIO GRANDE DO NORTE - EMISSÃO ON - LINE | RN |
+| 0310 | SECRETARIA DA FAZENDA DO ESTADO DO RIO GRANDE DO SUL - EMISSÃO ON - LINE | RS |
+| 0311 | SECRETARIA DE ESTADO DE FINANÇAS DE RONDÔNIA - EMISSÃO ON - LINE | RO |
+| 0312 | SECRETARIA DA FAZENDA DO ESTADO DE RORAIMA - | RR |
+
+|  | EMISSÃO ON - LINE |  |
+| --- | --- | --- |
+| 0313 | SECRETARIA DA FAZENDA DO ESTADO DE SANTA CATARINA - EMISSÃO ON - LINE | SC |
+| 0314 | SECRETARIA DA FAZENDA DO ESTADO DE SÃO PAULO - EMISSÃO ON - LINE | SP |
+| 0315 | SECRETARIA DA FAZENDA DO ESTADO DE SERGIPE - EMISSÃO ON - LINE | SE |
+| 0316 | SECRETARIA DA FAZENDA DO ESTADO DE TOCANTINS - EMISSÃO ON - LINE | TO |
+
+§ 2º. A emissão da GNRE On-Line obedecerá o seguinte: I - emitida exclusivamente através do Portal GNRE no sitio www.gnre.pe.gov.br , com validação nos sistemas internos da CRE; II - será impressa em 03 (três) vias, exclusivamente em papel formato A4. § 3º. As vias impressas da GNRE On-Line terão a seguinte destinação: I - agente arrecadador; II - sujeito passivo; III - Fisco federal, por ocasião do despacho aduaneiro ou da liberação da mercadoria na importação ou Fisco estadual da unidade da Federação destinatária, no caso da exigência do recolhimento imediato, hipótese em que acompanhará o trânsito da mercadoria. § 4º. Cada via conterá impressa a sua própria destinação na parte inferior direita do documento, observando, ainda, que as vias não se substituem nas suas respectivas destinações. Art. 55-A. O documento de que trata o artigo 55 deste capítulo, poderá ser utilizado para recolhimento de tributos com mais de um código de receita e para mais de um documento de origem, mesmo no caso de operações que envolvam destinatários distintos. (AC pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.09.18 – AJ. SINIEF 09/18) Parágrafo único. Na hipótese prevista no caput, preservado o sigilo fiscal, a Guia Nacional de Recolhimento de Tributos Estaduais On-Line - GNRE On-Line será acrescida de campos contendo as seguintes informações: I - Número de Controle: número de controle do documento gerado pela unidade federada favorecida; II - UF Favorecida: sigla da unidade federada favorecida; III - Data/Hora Emissão; IV - Identificação do Emitente: CNPJ, CPF ou IE; V - Razão Social/Nome: razão social ou nome do contribuinte; VI - Item: ordem de preenchimento da receita ou do documento de origem na GNRE; VII - Dados do Item: contendo o nº do documento de origem ou período de referência e data de vencimento; VIII - Receita e Fundo Estadual de Combate e Erradicação da Pobreza de Rondônia - FECOEP/RO; IX - Valor Principal: valor nominal histórico do tributo; X - Multa + Juros: valor da multa de mora ou da multa aplicada em decorrência da infração acrescida do valor dos juros de mora;
 
 XI - Valor Total: será indicado o valor do somatório dos campos Valor Principal e Multa + Juros;
 

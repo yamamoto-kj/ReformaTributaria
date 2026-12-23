@@ -29,3 +29,7 @@ Anexo XXXVII-A incluído pelo Decreto n.º 3.201-R, de 10.01.13, efeitos a parti
 “XXXVII-A
 
 (a que se refere o art. 786 do RICMS/ES)
+
+> **[Imagem que a fonte não entrega: https://www3.sefaz.es.gov.br/legislacao/doc_asset/RICMS%20-%20Dec%201090-R/08%20-%20Anexos/37.1%2520-%2520ANEXO%2520XXXVII%2520-%2520A_arquivos/image001.png (erro 404 em 22/12/2026)]** O modelo está só na imagem; consulte a publicação original.
+
+> **[Imagem que a fonte não entrega: https://www3.sefaz.es.gov.br/legislacao/doc_asset/RICMS%20-%20Dec%201090-R/08%20-%20Anexos/37.1%2520-%2520ANEXO%2520XXXVII%2520-%2520A_arquivos/image002.png (erro 404 em 22/12/2026)]** O modelo está só na imagem; consulte a publicação original.

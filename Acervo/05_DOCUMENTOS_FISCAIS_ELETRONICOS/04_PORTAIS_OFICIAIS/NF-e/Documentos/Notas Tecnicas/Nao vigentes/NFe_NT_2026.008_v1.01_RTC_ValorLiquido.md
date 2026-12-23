@@ -1,11 +1,11 @@
 # NFe_NT_2026.008_v1.01_RTC_ValorLiquido
 
-> Conversão automática do PDF original `NFe_NT_2026.008_v1.01_RTC_ValorLiquido.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NFe_NT_2026.008_v1.01_RTC_ValorLiquido.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Reforma Tributária do Consumo – Valor Líquido  Nota Técnica 2026.008 - Versão 1.01
+Reforma Tributária do Consumo – Valor Líquido Nota Técnica 2026.008 - Versão 1.01
 
 Outubro de 2026
 
@@ -14,7 +14,7 @@ Outubro de 2026
 
 Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Valor Líquido NT 2026.008
 
-Sumário   Histórico de Alterações / Cronograma .................................................................................... 3
+Sumário Histórico de Alterações / Cronograma .................................................................................... 3
 
 1. Introdução ....................................................................................................................... 4
 
@@ -51,13 +51,13 @@ Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Valor Líquido NT 2026.008
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
-| 1.00 |  |  |  |  |  | - Criação dos campos que representam os valores líquidos do produto. |  |  |  |  |  |  |  | 05/10/2026 Até 26/10/2026 |  |  |  |  | 03/11/2026 16/11/2026 |  |  |  |  |  |  |
+| 1.00 |  |  |  |  |  | - Criação dos campos que representam os valores líquidos do produto. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | - Criação do campo para informar o ICMS previsto no Pagamento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Antecipado. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -66,18 +66,18 @@ Produção
 |  |  |  |  |  |  | - Regras de validação alteradas: B25-80, VB01-10, VB01-20. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | - Regras de validação removidas: UB16-10. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 1.00 |  |  |  |  | - Regra de validação incluída: NB01-30. |  |  |  |  |  |  |  |  | 01/02/2027 |  |  |  |  | 01/03/2027 |  |  |  |  |  |
-| 1.01 |  | 1.01 |  |  |  | - Alteração das datas de implantação em Homologação e Produção |  |  |  |  |  |  |  | Até 26/10/2026 | Até 26/10/2026 |  |  |  | 16/11/2026 |  | 16/11/2026 |  |  |  |  |
+|  |  | 1.01 |  |  |  | - Alteração das datas de implantação em Homologação e Produção |  |  |  |  |  |  |  |  | Até 26/10/2026 |  |  |  |  |  | 16/11/2026 |  |  |  |  |
 |  |  |  |  |  |  |  | (exceto RV NB01-30) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1.01 |  |  |  |  |  | - Retirado item “Composição do valor do produto com informações de |  |  |  |  |  |  |  | - |  |  |  |  | - |  |  |  |  |  |  |
+|  |  |  |  |  |  | - Retirado item “Composição do valor do produto com informações de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | IBS e CBS”. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 1.01 |  |  |  |  | - Regras de validação alteradas: VB01-10, VB01-20. | - Regras de validação alteradas: VB01-10, VB01-20. |  |  |  |  |  |  |  |  | Implementação |  |  |  |  | Implementação |  |  |  |  |  |
+|  |  |  |  |  |  | - Regras de validação alteradas: VB01-10, VB01-20. |  |  |  |  |  |  |  |  | Implementação |  |  |  |  | Implementação |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Futura |  |  |  |  |  | Futura |  |  |  |
 
-|  | 05/10/2026 |  |
+|  | ~~05/10/2026~~ |  |
 | --- | --- | --- |
 | Até 26/10/2026 |  |  |
 
-|  | 03/11/2026 |  |
+|  | ~~03/11/2026~~ |  |
 | --- | --- | --- |
 |  | 16/11/2026 |  |
 
@@ -95,6 +95,7 @@ Produção
 
 Página 3 / 8
 
+> **Riscado no original (texto retirado nesta versão):** 05/10/2026 · 03/11/2026
 
 <!-- página 4 -->
 
@@ -102,7 +103,7 @@ Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Valor Líquido NT 2026.008
 
 1. Introdução
 
-Criação de campos para o valor líquido do produto  Com o objetivo de ampliar a transparência na formação do preço da operação, foram criados
+Criação de campos para o valor líquido do produto Com o objetivo de ampliar a transparência na formação do preço da operação, foram criados
 
 os campos Valor Líquido Unitário e Valor Líquido do Produto. Esses campos permitem
 
@@ -146,7 +147,7 @@ No total do documento fiscal:
 
 itens (vItem).
 
-Criação de campo para informar o ICMS previsto  O novo campo “Valor do ICMS Previsto no Pagamento Antecipado” (tag: vICMSPrevisto)
+Criação de campo para informar o ICMS previsto O novo campo “Valor do ICMS Previsto no Pagamento Antecipado” (tag: vICMSPrevisto)
 
 deverá ser informado quando o documento fiscal emitido for referente a um pagamento
 
@@ -170,8 +171,8 @@ Grupo I. Produtos e Serviços da NF-e
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 110 | I11 | vProd | Valor Total Bruto dos Produtos ou Serviços. | E | I01 | N | 1-1 | 13v2 | O valor do ICMS faz parte do Valor Total Bruto, exceto nas notas de importação (NT 2020.005) |  |
-|  |  |  |  |  |  |  |  |  | Observação: A partir de 2027, os valores de IBS, CBS e IS |  |
-|  |  |  |  |  |  |  |  |  |  | compõem o Valor Total Bruto, exceto nas notas de importação. |
+|  |  |  |  |  |  |  |  |  | ~~Observação: A partir de 2027, os valores de IBS, CBS e IS~~ |  |
+|  |  |  |  |  |  |  |  |  |  | ~~compõem o Valor Total Bruto, exceto nas notas de importação.~~ |
 | 110.01 | I11a | -x- | Sequência XML | G | I01 |  | 0-1 |  | Observação: Futuramente essa sequência será obrigatória. |  |
 | 110.02 | I11b | vUnComLiq | Valor Líquido Unitário do Produto ou Serviço (sem tributos) | E | I11a | N | 1-1 | 11v0-10 | Valor unitário de comercialização do produto ou serviço, sem a inclusão de tributos. |  |
 | 110.03 | I11c | vProdLiq | Valor Líquido do Produto ou Serviço (sem tributos) | E | I11a | N | 1-1 | 13v2 | Valor líquido do produto ou serviço, sem a inclusão de tributos. |  |
@@ -188,7 +189,7 @@ Grupo NB. ICMS Previsto no Pagamento Antecipado
 |  |  |  |  |  |  |  |  |  | fornecimento posterior. |
 | 245b.02 | NB02 | vICMSPrevisto | Valor do ICMS Previsto | E | NB01 | N | 1-1 | 13v2 | Valor do ICMS que incidirá no momento do fornecimento futuro. Observação 1: Em cenários onde não haverá valor de ICMS devido no fornecimento, informar 0. |
 
-devido no fornecimento, informar 0.  Grupo W. Total da NF-e
+Grupo W. Total da NF-e
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -196,6 +197,7 @@ devido no fornecimento, informar 0.  Grupo W. Total da NF-e
 
 Página 5 / 8
 
+> **Riscado no original (texto retirado nesta versão):** Observação: A partir de 2027, os valores de IBS, CBS e IS · compõem o Valor Total Bruto, exceto nas notas de importação.
 
 <!-- página 6 -->
 
@@ -238,15 +240,16 @@ Grupo VB. Total do item da NF-e
 
 | Campo | Modelo | Regra de Validação | Aplic. | Msg | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| VB01-10 | 55/65 | Se vItem informado: Se não é operação de Faturamento Direto para veículos novos (tpOp = nulo ou tpOp &lt;&gt; 2, id:J02): - Valor total do Item (vItem) deve ser igual ao somatório: (+) vProd (contém vIBS, vCBS e vIS) (-) vDesc (-) vICMSDeson, se indDeduzDeson=1 (+) vICMSST (+) vICMSMonoReten (+) vFCPST (+) vFrete (+) vSeg (+) vOutro (+) vII (+) vIPI (+) vIPIDevol (+) vServ (+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1 (+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT 2020.005) (+) vIBS (+) vCBS (+) vIS (+) vTotIBSMonoItem (+) vTotCBSMonoItem Exceção 1: Em 2025 e 2026 não somar vIBS, vCBS, vIS, vTotIBSMonoItem, vTotCBSMonoItem. Exceção 2: Esta regra não se aplica nas operações de importação (CFOP inicia com “3"). Observação: Implementação Futura. | Obrig. | 1105 | Rejeição: Valor total do Item (vItem) difere do somatório dos valores que o compõem [nItem: 999] |
+| VB01-10 | 55/65 | Se vItem informado: Se não é operação de Faturamento Direto para veículos novos (tpOp = nulo ou tpOp &lt;&gt; 2, id:J02): - Valor total do Item (vItem) deve ser igual ao somatório: (+) vProd ~~(contém vIBS, vCBS e vIS)~~ (-) vDesc (-) vICMSDeson, se indDeduzDeson=1 (+) vICMSST (+) vICMSMonoReten (+) vFCPST (+) vFrete (+) vSeg (+) vOutro (+) vII (+) vIPI (+) vIPIDevol (+) vServ (+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1 (+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT 2020.005) (+) vIBS (+) vCBS (+) vIS (+) vTotIBSMonoItem (+) vTotCBSMonoItem Observação: Implementação Futura. | Obrig. | 1105 | Rejeição: Valor total do Item (vItem) difere do somatório dos valores que o compõem [nItem: 999] |
 
 | Exceção 1: Em 2025 e 2026 não somar vIBS, vCBS, vIS, vTotIBSMonoItem, |  |
 | --- | --- |
 |  | vTotCBSMonoItem. |
-| Exceção 2: Esta regra não se aplica nas operações de importação (CFOP inicia com “3") |  |
+| Exceção 2: Esta regra não se aplica nas operações de importação (CFOP inicia com “3"). |  |
 
 Página 7 / 8
 
+> **Riscado no original (texto retirado nesta versão):** (contém vIBS, vCBS e vIS)
 
 <!-- página 8 -->
 
@@ -254,7 +257,7 @@ Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Valor Líquido NT 2026.008
 
 | Campo | Modelo | Regra de Validação | Aplic. | Msg | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| VB01-20 | 55 | Se vItem informado: Se informada operação de Faturamento Direto para veículos novos (tpOp = 2, id:J02): - Valor total do Item (vItem) deve ser igual ao somatório: (+) vProd (contém vIBS, vCBS e vIS) (-) vDesc (-) vICMSDeson, se indDeduzDeson=1 (+) vFrete (+) vSeg (+) vOutro (+) vII (+) vIPI (+) vServ (+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1 (+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT 2020.005) (+) vIBS (+) vCBS (+) vIS Exceção 1: Em 2025 e 2026, não somar vIBS, vCBS, vIS. Exceção 2: Esta regra não se aplica nas operações de importação (CFOP inicia com “3"). Observação: Implementação Futura. | Obrig. | 1105 | Rejeição: Valor total do Item (vItem) difere do somatório dos valores que o compõem [nItem: 999] |
+| VB01-20 | 55 | Se vItem informado: Se informada operação de Faturamento Direto para veículos novos (tpOp = 2, id:J02): - Valor total do Item (vItem) deve ser igual ao somatório: (+) vProd ~~(contém vIBS, vCBS e vIS)~~ (-) vDesc (-) vICMSDeson, se indDeduzDeson=1 (+) vFrete (+) vSeg (+) vOutro (+) vII (+) vIPI (+) vServ (+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1 (+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT 2020.005) (+) vIBS (+) vCBS (+) vIS Exceção 1: Em 2025 e 2026, não somar vIBS, vCBS, vIS. Exceção 2: Esta regra não se aplica nas operações de importação (CFOP inicia com “3"). Observação: Implementação Futura. | Obrig. | 1105 | Rejeição: Valor total do Item (vItem) difere do somatório dos valores que o compõem [nItem: 999] |
 
 Grupo W. Total da NF-e
 
@@ -264,3 +267,6 @@ Grupo W. Total da NF-e
 | W01a-20 | 55/65 | Se informado vProdLiqTot (id:W01a): - vProdLiqTot (id:W01a) difere do somatório do vProdLiq (id:I11c) dos itens | Obrig. | 1283 | Rejeição: Total Líquido difere do somatório dos itens |
 
 Página 8 / 8
+
+> **Riscado no original (texto retirado nesta versão):** (contém vIBS, vCBS e vIS)
+

@@ -208,6 +208,20 @@ A não informação dos valores de IBS e CBS dentro do cronograma definido pela 
 
 NOTAS TÉCNICAS - CGIBS
 
+<!-- figura e430f9d9c69c -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: cartaz "Preencha a Nota Fiscal Eletrônica corretamente"
+>
+> **Preencha a Nota Fiscal Eletrônica CORRETAMENTE!**
+>
+> A partir de **3 de agosto**, os campos de IBS e CBS serão obrigatórios!
+>
+> Ilustração de uma Nota Fiscal Eletrônica "AUTORIZADA": Emitente, Destinatário, Data de Emissão, Chave de Acesso, Tributos IBS/CBS (IBS 0,1%; CBS 0,9%), Total.
+>
+> Fonte: Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS). Nota Técnica 2025.002-RTC - Versão 1.40
+
 NOTÍCIAS
 
 - 29 de outubro de 2026

@@ -1,6 +1,6 @@
 # NT-007--SE-CGNFSe---V1.0
 
-> Conversão automática do PDF original `NT-007--SE-CGNFSe---V1.0.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-007--SE-CGNFSe---V1.0.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -45,9 +45,9 @@ portal da NFS-e (https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica),
 
 dois anexos listados abaixo:
 
-• AnexoVI-LeiautesRN_RTC_IBSCBS-V1.03.00 – NT007.xlsx Este anexo possui o layout da NFS-e com os novos grupos referentes ao IBS e à CBS (“Leiaute DPS_NFS-e - RT”) e regras de negócio da NFS-e;  • AnexoVII-IndOp_IBSCBS_V1.01.00.xlsx Composto por uma tabela com os códigos indicadores da operação que são referenciados no campo “cIndOp” da DPS. A tabela foi baseada no art. 11 da Lei Complementar – LC Nº 214, de 16 de janeiro de 2025.
+• AnexoVI-LeiautesRN_RTC_IBSCBS-V1.03.00 – NT007.xlsx Este anexo possui o layout da NFS-e com os novos grupos referentes ao IBS e à CBS (“Leiaute DPS_NFS-e - RT”) e regras de negócio da NFS-e; • AnexoVII-IndOp_IBSCBS_V1.01.00.xlsx Composto por uma tabela com os códigos indicadores da operação que são referenciados no campo “cIndOp” da DPS. A tabela foi baseada no art. 11 da Lei Complementar – LC Nº 214, de 16 de janeiro de 2025.
 
-2. Atualizações   a) Inserção do campo “indZFMALC”
+2. Atualizações a) Inserção do campo “indZFMALC”
 
 Observou-se a necessidade de inclusão de um campo, na Declaração de Prestação de Serviços
 
@@ -68,6 +68,12 @@ situações, o contribuinte terá a alíquota da Contribuição Social sobre Ben
 |  |  |  |  |  |  | 214/2025) |
 |  |  |  |  |  |  | 0 - Não; |
 |  |  |  |  |  |  | 1 - Sim. |
+
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/DPS/infDPS/
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
 
 3
 
@@ -192,6 +198,12 @@ Atualização do domínio no campo “CST”.
 |  |  |  |  |  |  |  |  | 98 - Outras Operações de Entrada; |
 |  |  |  |  |  |  |  |  | 99 - Outras Operações. |
 
+DESCRIÇÃO
+
+Grupo de informações dos tributos PIS/COFINS
+
+NFSe/infNFSe/DPS/infDPS/valores/trib/ tribFed/piscofins/
+
 • Tipo de Retenção PIS/COFINS e CSLL
 
 Também foi alterado o domínio do campo “tpRetPisCofins”. Foram conservados os valores
@@ -236,6 +248,12 @@ Lucro Líquido), PIS e COFINS, ou seja, códigos 0 e 3 a 9.
 |  |  |  |  |  |  |  |  | 8 - PIS/COFINS Não Retidos, CSLL Retido; |
 |  |  |  |  |  |  |  |  | 9 - COFINS Não Retido, PIS/CSLL Retidos; |
 
+DESCRIÇÃO
+
+Grupo de informações dos tributos PIS/COFINS
+
+NFSe/infNFSe/DPS/infDPS/valores/trib/ tribFed/piscofins/
+
 Observação: Em que pese o atual AnexoI com o layout da NFS-e prever quatro informações possíveis
 
 para o campo “tpRetPisCofins” (1 - PIS/COFINS Retido; 2 - PIS/COFINS Não Retido; 3 - PIS
@@ -269,7 +287,7 @@ RETIDOS desses respectivos tributos.
 
 <!-- página 7 -->
 
-3. Esclarecimentos  a) Novos Fatos Geradores
+3. Esclarecimentos a) Novos Fatos Geradores
 
 Em relação às operações que serão formalizadas por NFS-e e que são enquadradas como novos
 

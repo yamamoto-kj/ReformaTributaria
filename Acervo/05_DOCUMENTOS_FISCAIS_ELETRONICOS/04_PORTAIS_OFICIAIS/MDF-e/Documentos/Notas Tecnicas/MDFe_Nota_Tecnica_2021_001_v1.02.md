@@ -1,11 +1,11 @@
 # MDFe_Nota_Tecnica_2021_001_v1.02
 
-> Conversão automática do PDF original `MDFe_Nota_Tecnica_2021_001_v1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_Nota_Tecnica_2021_001_v1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2021.001
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2021.001
 
 Adequação do Vale Pedágio e Ajustes nas RV
 
@@ -65,9 +65,9 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.001 v1.02
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -104,14 +104,16 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.001 v1.02
 | --- | --- |
 | visando padronizar o entendimento em todos os DF-e. |  |
 
+E por fim, o novo padrão de placas do Mercosul não traz mais no registro do licenciamento a informação da UF de emplacamento do veículo, tornando facultativo o preenchimento desse campo.
+
 2 Validação de duplicidade da chave natural
 
-A Autorização do MDF-e prevê um ambiente centralizado de autorização, hospedado na SEFAZ Virtual Rio Grande do Sul (SVRS). Em um cenário de um banco de dados centralizado, a validação atual garante que um mesmo CNPJ/CPF, Modelo, Série e Número não sejam autorizados.  Prevendo a possibilidade futura de existirem múltiplos ambientes de autorização, faz-se necessário esclarecer que essa validação considera o ambiente de autorização para o qual o documento foi transmitido, identificado pela Forma de Emissão e endereço do serviço de recepção acionado.  Em caso de autorização da mesma numeração em sites distintos, cabe ao emitente tomar as providências em relação a duplicidade ou não do fato gerador representado pela numeração dos DF-e autorizados.
+A Autorização do MDF-e prevê um ambiente centralizado de autorização, hospedado na SEFAZ Virtual Rio Grande do Sul (SVRS). Em um cenário de um banco de dados centralizado, a validação atual garante que um mesmo CNPJ/CPF, Modelo, Série e Número não sejam autorizados. Prevendo a possibilidade futura de existirem múltiplos ambientes de autorização, faz-se necessário esclarecer que essa validação considera o ambiente de autorização para o qual o documento foi transmitido, identificado pela Forma de Emissão e endereço do serviço de recepção acionado. Em caso de autorização da mesma numeração em sites distintos, cabe ao emitente tomar as providências em relação a duplicidade ou não do fato gerador representado pela numeração dos DF-e autorizados.
 
 | Validações das Regras de Negócio MDF-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Acesso BD MDF-e (Chave: CNPJ / CPF Emit, Modelo, Serie, Nro.) - Verificar duplicidade de MDF-e Retornar o número do protocolo e data de autorização do MDF-e: G068 [nProt:999999999999999] Obrig. 204 Rej. [dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e |  |  |  |  |
+| G068 Acesso BD MDF-e (Chave: CNPJ / CPF Emit, Modelo, Serie, Nro.) - Verificar duplicidade de MDF-e Retornar o número do protocolo e data de autorização do MDF-e: [nProt:999999999999999] [dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e Obrig. 204 Rej. |  |  |  |  |
 
 3 Alterações no Schema do Modal Rodoviário
 
@@ -153,6 +155,10 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.001 v1.02
 | 14 | vValePed |  | 4 | Valor do Vale Pedágio | E | N | 1 - 1 | 13, 2 | Valor do Vale-Pedágio obrigatório necessário à livre circulação, desde a origem da operação de transporte até o destino, do transportador contratado. |
 | 15 | tpValePed |  | 4 | Tipo do Vale Pedágio | E | N | 0 - 1 | 2 | Preencher com: |
 | 16 | categCombVeic |  | 3 | Categoria de Combinação Veicular | E | N | 0 - 1 | 2 | Preencher com: |
+
+01 - TAG; 02 - Cupom; 03 - Cartão
+
+02 Veículo Comercial 2 eixos; 04 Veículo Comercial 3 eixos; 06 Veículo Comercial 4 eixos; 07 Veículo Comercial 5 eixos; 08 Veículo Comercial 6 eixos; 10 Veículo Comercial 7 eixos; 11 Veículo Comercial 8 eixos; 12 Veículo Comercial 9 eixos; 13 Veículo Comercial 10 eixos;
 
 Página 6 / 11
 
@@ -233,6 +239,10 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.001 v1.02
 | 60 | CPF |  | 3 | CPF do Condutor |  | E | N | 1 - 1 | 11 |  |
 | 61 | tpRod |  | 2 | Tipo de Rodado |  | E | N | 1 - 1 | 2 | Preencher com: 01 - Truck; 02 - Toco; 03 - Cavalo Mecânico; 04 - VAN; 05 - Utilitário; 06 - Outros. |
 
+instituição.
+
+do Veículo. Só preenchido quando o veículo não pertencer à empresa emitente do MDF-e
+
 Página 8 / 11
 
 
@@ -264,6 +274,8 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.001 v1.02
 | 82 |  | lacRodo | 1 | Lacres |  | G |  | 0 - n |  |  |
 | 83 | nLacre |  | 2 | Número do Lacre |  | E | C | 1 - 1 | 1 - 20 |  |
 
+do Veículo. Só preenchido quando o veículo não pertencer à empresa emitente do MDF-e
+
 Página 9 / 11
 
 
@@ -275,7 +287,7 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.001 v1.02
 
 |  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 1 |  | evPagtoOperMDFe | evPagtoOperMDFe |  | G | G |  | - | - |  | - | - |  | 1-1 | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |  |
+|  | 1 |  |  | evPagtoOperMDFe |  |  | G |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | pagamento da operação de transporte |  |  |
 | 2 descEvento E evPagtoMDFe C 1-1 24 Pagamento Operação MDF-e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3 nProt E evPagtoMDFe N 1-1 15 Informar o nº do Protocolo de Autorização do MDF-e. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -287,15 +299,15 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.001 v1.02
 | 6 |  |  | nroViagem |  |  | E |  |  | infViagens |  |  | N |  |  | 1-1 |  |  | 5 |  |  |  | Número de referência da viagem do MDF-e |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | referenciado. |  |  |
 |  | 7 |  |  | infPag |  |  | G |  |  | evPagtoMDFe |  |  | - |  |  | 1 - n |  |  |  |  |  | Grupo de Informações dos pgto do MDF-e |  |  |
-| 8 | 8 |  | xNome | xNome |  | E | E |  | infPag | infPag |  | C | C |  | 0 – 1 | 0 – 1 |  |  | 2 - |  | Nome do contratante | Nome do contratante |  |  |
+|  | 8 |  |  | xNome |  |  | E |  |  | infPag |  |  | C |  |  | 0 – 1 |  |  | 2 - |  |  | Nome do contratante |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 60 |  |  |  |  |  |
 | 9 CPF CE infPag N 1 – 1 11 Número do CPF do contratante do serviço |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 10 CNPJ CE infPag N 1 – 1 14 Número do CNPJ do contratante do serviço |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 11 idEstrangeiro CE infPag C 1 – 1 2 - Identificador do contratante em caso de 20 contratante estrangeiro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11 idEstrangeiro CE infPag C 1 – 1 2 - 20 Identificador do contratante em caso de contratante estrangeiro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 12 |  |  | Comp |  |  | G |  |  | infPag |  |  | - |  |  | 1 - n |  |  |  |  |  | Componentes do Pagamento do Frete |  |  |  |
 | 13 tpComp E Comp N 1 – 1 2 Tipo do Componente: 01 - Vale Pedágio 02 - Impostos, taxas e contribuições 03 - Despesas (bancárias, meios de pagamento, outras) 99 – Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 14 vComp E Comp N 1 – 1 13, 2 Valor do Componente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 15 xComp E Comp C 0 – 1 2 - Descrição do componente do tipo Outros 60 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 15 xComp E Comp C 0 – 1 2 - 60 Descrição do componente do tipo Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 16 vContrato E infPag N 1 – 1 13, 2 Valor total do contrato |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 17 indPag E infPag N 1 – 1 1 Indicador da Forma de Pagamento: 0-Pagamento à Vista; 1-Pagamento à Prazo; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 18 |  |  | infPrazo |  |  | G |  |  | infPag |  |  | - |  |  | 0 – n |  |  |  |  |  |  | Informações do pagamento a prazo. |  |  |
@@ -307,12 +319,14 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.001 v1.02
 | 22 |  |  | infBanc |  |  | G |  |  | infPag |  |  | - |  |  | 1 – 1 |  |  |  |  |  | Informações bancárias. |  |  |  |
 | # ----- X ---- --- Sequência XML CE --- 1 - 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 23 codBanco CE infBanc C 1 – 1 3 - 5 Número do banco |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 24 codAgencia CE infBanc C 1 – 1 1 – Número da Agência 10 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 24 codAgencia CE infBanc C 1 – 1 1 – 10 Número da Agência |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 25 CNPJIPEF CE infBanc N 1 - 1 14 Número do CNPJ da Instituição de pagamento Eletrônico do Frete |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 26 PIX CE infBanc C 1 – 1 2 - 60 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Informar a chave PIX para recebimento do frete. |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Pode ser email, CPF/ CNPJ (somente numeros), |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Telefone com a seguinte formatação |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | pela instituição. |  |  |
+
+(+5599999999999) ou a chave aleatória gerada
 
 Página 10 / 11
 
@@ -323,17 +337,17 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.001 v1.02
 
 5 Alteração da tag Tonelada Útil do modal Ferroviário
 
-A tag TU (Tonelada útil) do  grupo vag (vagões) do schema do modal ferroviário passa a aceitar valores com 3 inteiros e 2 decimais (3,2) e 3 inteiros e 3 decimais (3,3), respondendo a expressão regular [0- 9]{1,3}(\.[0-9]{2,3})?
+A tag TU (Tonelada útil) do grupo vag (vagões) do schema do modal ferroviário passa a aceitar valores com 3 inteiros e 2 decimais (3,2) e 3 inteiros e 3 decimais (3,3), respondendo a expressão regular [0- 9]{1,3}(\.[0-9]{2,3})?
 
 6 Regras de validação associadas ao vale pedágio
 
 | Validações das Regras de Negócio MDF-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Se modal rodoviário e informado o grupo de informações do vale pedágio # (infANTT/valePed). Obrig. 731 Rej. A informação da categoria de combinação veicular deverá ser preenchida (tag: categCombVeic) |  |  |  |  |
-| Se modal Rodoviário e informado grupo de informações do vale pedágio (grupo: valePed): # Obrig. 732 Rej. Rejeitar se o CNPJ do fornecedor do vale pedágio informado estiver inválido (dígito de controle, zeros) |  |  |  |  |
-| Se modal rodoviário, informado grupo de informações do vale pedágio (grupo: valePed): # Para cada dispositivo deverá ser verificado se o CNPJ do Fornecedor do Vale Pedágio Obrig.. 733 Rej. existe na base de dados compartilhada da ANTT. |  |  |  |  |
-| Se modal rodoviário, informado grupo de informações do vale pedágio (grupo: valePed): # Rejeitar se o CPF ou CNPJ do responsável pelo pagamento do vale pedágio informado Obrig. 734 Rej. estiver inválido (dígito de controle, zeros) |  |  |  |  |
+| # Se modal rodoviário e informado o grupo de informações do vale pedágio (infANTT/valePed). A informação da categoria de combinação veicular deverá ser preenchida (tag: categCombVeic) Obrig. 731 Rej. |  |  |  |  |
+| # Se modal Rodoviário e informado grupo de informações do vale pedágio (grupo: valePed): Rejeitar se o CNPJ do fornecedor do vale pedágio informado estiver inválido (dígito de controle, zeros) Obrig. 732 Rej. |  |  |  |  |
+| # Se modal rodoviário, informado grupo de informações do vale pedágio (grupo: valePed): Para cada dispositivo deverá ser verificado se o CNPJ do Fornecedor do Vale Pedágio existe na base de dados compartilhada da ANTT. Obrig.. 733 Rej. |  |  |  |  |
+| # Se modal rodoviário, informado grupo de informações do vale pedágio (grupo: valePed): Rejeitar se o CPF ou CNPJ do responsável pelo pagamento do vale pedágio informado estiver inválido (dígito de controle, zeros) Obrig. 734 Rej. |  |  |  |  |
 
 Observação: as regras de validação passam a ser aplicadas em produção no dia 07/06/2021
 

@@ -85,6 +85,19 @@ recolhido a título de split payment foi utilizado para extinguir o débito refe
 (NF-e 2). Isso ocorreu porque, no procedimento padrão do split payment, a extinção do débito 
 vincula-se à respectiva operação (art. 27, p. ú., II, da LC nº 214/25).
 
+<!-- figura be4fa01e94c4 -->
+
+> **[Figura, página 2, descrita em texto a partir da imagem]**
+>
+> Exemplo: fornecimentos do atacadista à loja de móveis
+>
+> "Móveis Atacadão" → "Galeria do Móvel". "Fornecimentos efetuados para a loja de móveis. Notas Fiscais emitidas pelo atacadista. Total: valor dos bens + IBS."
+>
+> | Nota | Data | Descrição | Valor dos Bens | IBS (Imposto) | Total |
+> |---|---|---|---|---|---|
+> | NF-e 1 | 15/08 | 10 Conjuntos de Mesas com cadeiras | R$ 12.000,00 | R$ 1.800,00 | R$ 13.800,00 |
+> | NF-e 2 | 18/08 | 5 Sofás | R$ 5.000,00 | R$ 750,00 | R$ 5.750,00 |
+
 <!-- página 3 -->
 Como os prestadores de serviços de pagamentos eletrônicos têm acesso às informações 
 necessárias para efetuar a segregação do IBS?
@@ -242,6 +255,19 @@ valor ficará em aberto até que venha a ocorrer a sua extinção por alguma das
 art. 27 da LC nº 214/25.
 Em 07/05, após o processamento das informações da NF-e 2, constará na apuração da loja também 
 o débito de R$ 105,00. Entretanto, tendo em vista que Maria efetuou o pagamento da sua compra
+
+<!-- figura b2663b39c7ee -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Exemplo: duas vendas de uma loja de utilidades, IBS calculado por fora
+>
+> | Nota | Data | Item | Destinatário | Valor do Bem | IBS (15%) | Total da Nota |
+> |---|---|---|---|---|---|---|
+> | NF-e 1 | 02/05 | 2 Baldes Plásticos | Tiago | R$ 36,00 | R$ 5,40 | R$ 41,40 |
+> | NF-e 2 | 07/05 | 2 Conjuntos de Xícaras | Maria | R$ 700,00 | R$ 105,00 | R$ 805,00 |
+>
+> "Obs.: total da nota = valor dos bens + IBS (lembre-se que o IBS é calculado por fora)".
 
 <!-- página 8 -->
 com cartão de débito, na liquidação financeira da operação, o prestador de serviço de pagamento 

@@ -4846,6 +4846,16 @@ III - relativamente ao diferencial de alíquotas, o contribuinte deve calcular o
 
 NOTA: O Decreto n°8.845/16 de 14.12.16 (DOE 16.12.16) disciplinou a convalidação do cáculo do imposto devido, relativo ao diferencial de alíquotas efetuado no período de 1º de janeiro de 2016 a 30 de setembro de 2016, de acordo com a regra constante do neste inciso do RCTE, antes da alteração efetuada pelo Decreto nº 8.519, de 29 de dezembro de 2015.
 
+<!-- figura f07fb2a2681e -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: base de cálculo do diferencial de alíquotas (BCDIFAL)
+>
+> `BCDIFAL = VTN_ANTES_DIFAL / (1 − A_ICMS_INTRA)`
+>
+> `BCDIFAL`: base de cálculo do diferencial de alíquotas; `VTN_ANTES_DIFAL`: valor total da nota antes da obtenção do valor do diferencial; `A_ICMS_INTRA`: índice "ICMS INTRA" da fórmula (alíquota interna do ICMS).
+
 Onde:
 
 BCDIFAL = base de cálculo do diferencial de alíquotas;
@@ -4859,6 +4869,16 @@ NOTA: Redação com vigência de 01.01.16 a 04.04.22.
 Conferida nova redação ao INCISO III do art. 65 pelo art. 1º do Decreto nº 10.611, de 18.12.24 - vigência: 05.04.22.
 
 III – relativamente ao diferencial de alíquotas devido pela aquisição de bens ou mercadorias para uso, consumo final ou integração ao ativo imobilizado, o contribuinte deve calcular o montante do imposto devido em cada operação ou prestação, mediante a aplicação do percentual correspondente à diferença entre a alíquota prevista para as operações e as prestações internas e a prevista para as operações e as prestações interestaduais destinadas a este Estado sobre a base de cálculo obtida a partir da seguinte fórmula:
+
+<!-- figura 1948e7f0d569 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: base de cálculo do diferencial de alíquotas (BCDIFAL)
+>
+> `BCDIFAL = VTN_ANTES_DIFAL / (1 − A_ICMS_INTRA)`
+>
+> `BCDIFAL`: base de cálculo do diferencial de alíquotas; `VTN_ANTES_DIFAL`: valor total da nota antes da obtenção do valor do diferencial; `A_ICMS_INTRA`: índice "ICMS INTRA" da fórmula (alíquota interna do ICMS).
 
 Onde:
 

@@ -22,9 +22,15 @@ palavras_chave:
 
 ESTADO DO AMAPÁ ASSEMBLEIA LEGISLATIVA Referente ao Projeto de Lei nº 0034/97 - GEA
 
-LEI Nº 0400, DE 22 DE DEZEMBRO DE 1997 Publicada no Diário Oficial do Estado nº 1717, de 29.12.97 (Alterada pelas Leis 0471, de 20.09.99; 0493, de 21.12.99; 0553, de 23.05.00; 0562, de 23.05.00; 0602, de 30.04.01; 0775, de 30.09.03; 0868, de 31.12.2004; 0906, de 18.07.2005; 1070 de 21.03.2007; 1101, de 28.06.2007; 1108, de 31.07.2007; 1292, de 05.01.2009; 1776, de 24.10.2013; 1.948, de 29.10.2015; 1.949, de 29.10.2015; 1.974, de 31.12.2015; 2.217, de 23.08.2017; 2.326, de 09.04.2018; 2.352, de 21.06.2018; 2.740, de 02.07.2022; 2.741, de 02.07.2022) Dispõe sobre a consolidação e alterações, dando nova redação ao Código Tributário do Estado do Amapá, Lei n.º 0194, de 29 de dezembro de 1994. O GOVERNADOR DO ESTADO DO AMAPÁ, Faço saber que a Assembleia Legislativa do Estado do Amapá decreta e eu sanciono a seguinte Lei: DISPOSIÇÃO PRELIMINAR TÍTULO I DO SISTEMA TRIBUTÁRIO
+LEI Nº 0400, DE 22 DE DEZEMBRO DE 1997 Publicada no Diário Oficial do Estado nº 1717, de 29.12.97 (Alterada pelas Leis 0471, de 20.09.99; 0493, de 21.12.99; 0553, de 23.05.00; 0562, de 23.05.00; 0602, de 30.04.01; 0775, de 30.09.03; 0868, de 31.12.2004; 0906, de 18.07.2005; 1070 de 21.03.2007; 1101, de 28.06.2007; 1108, de 31.07.2007; 1292, de 05.01.2009; 1776, de 24.10.2013; 1.948, de 29.10.2015; 1.949, de 29.10.2015; 1.974, de 31.12.2015; 2.217, de 23.08.2017; 2.326, de 09.04.2018; 2.352, de 21.06.2018; 2.740, de 02.07.2022; 2.741, de 02.07.2022) Dispõe sobre a consolidação e alterações, dando nova redação ao Código Tributário do Estado do Amapá, Lei n.º 0194, de 29 de dezembro de 1994. O GOVERNADOR DO ESTADO DO AMAPÁ, Faço saber que a Assembleia Legislativa do Estado do Amapá decreta e eu sanciono a seguinte Lei: DISPOSIÇÃO PRELIMINAR
 
-**Art. 1º** Esta Lei dispõe quanto aos Tributos Estaduais, em especial o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, instituído pela Lei n.º 0194, de 29 de dezembro de 1994 e atualmente disciplinado com base na Lei Complementar n.º 87 de 13 de setembro de 1996 tudo de conformidade com as disposições contidas nos artigos 146 e 155 da Constituição Federal, de 05 de outubro de 1988. LIVRO PRIMEIRO PARTE ESPECIAL TÍTULO I DO SISTEMA TRIBUTÁRIO
+TÍTULO I DO SISTEMA TRIBUTÁRIO
+
+**Art. 1º** Esta Lei dispõe quanto aos Tributos Estaduais, em especial o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, instituído pela Lei n.º 0194, de 29 de dezembro de 1994 e atualmente disciplinado com base na Lei Complementar n.º 87 de 13 de setembro de 1996 tudo de conformidade com as disposições contidas nos artigos 146 e 155 da Constituição Federal, de 05 de outubro de 1988.
+
+LIVRO PRIMEIRO PARTE ESPECIAL
+
+TÍTULO I DO SISTEMA TRIBUTÁRIO
 
 **Art. 2º** Integram o Sistema Tributário do Estado do Amapá:
 
@@ -58,7 +64,9 @@ III - contribuição de melhorias.
 
 **Art. 5º** Contribuição de melhoria é o tributo devido pelos proprietários ou possuidores, a qualquer título, de imóveis que venham a ser beneficiados por obras públicas de que decorra valorização imobiliária, tendo como limite total a despesa realizada e como
 
-limite individual o acréscimo de valor que da obra resultar para cada imóvel beneficiado. TÍTULO II DOS IMPOSTOS
+limite individual o acréscimo de valor que da obra resultar para cada imóvel beneficiado.
+
+TÍTULO II DOS IMPOSTOS
 
 CAPÍTULO I DO IMPOSTO SOBRE OPERAÇÕES RELATIVAS À CIRCULAÇÃO DE MERCADORIAS E SOBRE PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO (ICMS)
 
@@ -468,7 +476,55 @@ j) 12% (doze por cento) nas operações com carne bovina frescas, refrigeradas o
 
 k) 13 % (treze por cento) nas exportações de mercadorias e serviços de comunicação,
 
-quando tributáveis, na hipótese do artigo 8º, § 2º; (alterada pela Lei nº 0775, de 30.09.2003) l - As operações internas com os seguintes produtos que compõem a cesta básica, essenciais ao consumo popular ficam isentas de ICMS: arroz, classificado na subposição 1006 da NCM/SH, exceto para semeadura; carne de aves, classificada na posição 0207.1 NCM/SH; carne suína, classificada na posição 0203 da NCM/SH; café torrado e moído, classificado na subposição 0901.21.00 da NCM/SH; açúcar de cana de qualquer espécie ou embalagem, classificado nas subposições 1701.13.00, 1701.14.00 e 1701.99.00 da NCM/SH; carne em conserva, classificada na subposição 1602.50.00 da NCM/SH; salsicha, classificada na subposição 1601.00.00 da NCM/ SH; mortadela, classificada na subposição 1601.00.00 da NCM/SH; linguiça, classificada na subposição 1601.00.00 da NCM/SH; farinha de mandioca, classificada na subposição 1106.20.00 da NCM/SH; tapioca e seus sucedâneos classificados na subposição 1903.00.00 da NCM/SH; leite em pó, classificado na posição 0402 da NCM/SH; margarina vegetal, creme vegetal e halvarina, classificados na subposição 1517.10.00 da NCM/ SH; óleo comestível de soja, classificado na posição 1507.90.11 da NCM/SH; óleo comestível de algodão, classificado na posição 1512.29.10 da NCM/SH; ovos, classificados na posição 0407.2 da NCM/SH; sabão em barra, classificado na subposição 3401.19.00 da NCM/ SH; absorventes higiênicos externos, classificados na subposição 9619.00.00 da NCM/SH; sal de mesa, classificado na subposição 2501.00 da NCM/SH; feijão, classificado na subposição 0713.3 da NCM/SH, exceto para semeadura; fubá de milho, classificado na subposição 1102.20.00 da NCM/SH; biscoitos e bolachas, dos tipos “cream cracker”, “água e sal”, “maisena”, “maria” e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, classificados na subposição 1905.31.00 da NCM/SH; macarrão e massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, classificadas na posição 1902.1 da NCM/SH; sardinha em conserva, classificada nas subposições 1604.13.10 e 1604.20.30 da NCM/SH; charque, classificado na subposição 0210.20.00 da NCM/SH; vinagre, classificado na subposição 2209.00.00 da NCM/SH; e composto lácteo, classificado na subposição 1901.1010 da NCM/ SH. (Redação dada pela Lei n° 2.741, de 02.07.2022) l - As operações internas com os seguintes produtos que compõem a cesta básica, essenciais ao consumo popular ficam isentas de ICMS: arroz, classificado na subposição 1006 da NCM/SH, exceto para semeadura; carne de aves, classificada na posição 0207.1 NCM/SH; carne suína, classificada na posição 0203 da NCM/SH; café torrado e moído, classificado na subposição 0901.21.00 da NCM/SH; açúcar de cana de qualquer espécie ou embalagem, classificado nas subposições 1701.13.00, 1701.14.00 e 1701.99.00 da NCM/SH; carne em conserva, classificada na subposição 1602.50.00 da NCM/SH; salsicha, classificada na subposição 1601.00.00 da NCM/SH; mortadela, classificada na subposição 1601.00.00 da NCM/SH; linguiça, classificada na subposição 1601.00.00 da NCM/SH; farinha de mandioca, classificada na subposição 1106.20.00 da NCM/SH; tapioca e seus sucedâneos classificados na subposição 1903.00.00 da NCM/SH; leite em pó, classificado na posição 0402 da NCM/SH; margarina vegetal, creme vegetal e halvarina, classificados na subposição 1517.10.00 da NCM/SH; óleo comestível de soja, classificado na posição 1507.90.11 da NCM/SH; óleo comestível de algodão, classificado na posição 1512.29.10 da NCM/SH; ovos, classificados na posição 0407.2 da NCM/SH; sabão em barra,
+|  | quando tributáveis, na hipótese do artigo 8º, § 2º; (alterada pela Lei nº 0775, de |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | 30.09.2003) |  |  |  |
+|  | l - As operações internas com os seguintes produtos que compõem a cesta básica, |  |  |  |
+|  | essenciais ao consumo popular ficam isentas de ICMS: arroz, classificado na |  |  |  |
+|  | subposição 1006 da NCM/SH, exceto para semeadura; carne de aves, classificada na |  |  |  |
+|  | posição 0207.1 NCM/SH; carne suína, classificada na posição 0203 da NCM/SH; café |  |  |  |
+|  | torrado e moído, classificado na subposição 0901.21.00 da NCM/SH; açúcar de cana |  |  |  |
+|  | de qualquer espécie ou embalagem, classificado nas subposições 1701.13.00, |  |  |  |
+|  | 1701.14.00 e 1701.99.00 da NCM/SH; carne em conserva, classificada na subposição |  |  |  |
+|  | 1602.50.00 da NCM/SH; salsicha, classificada na subposição 1601.00.00 da NCM/ |  |  |  |
+|  | SH; mortadela, classificada na subposição 1601.00.00 da NCM/SH; linguiça, |  |  |  |
+|  | classificada na subposição 1601.00.00 da NCM/SH; farinha de mandioca, classificada |  |  |  |
+|  | na subposição 1106.20.00 da NCM/SH; tapioca e seus sucedâneos classificados na |  |  |  |
+|  | subposição 1903.00.00 da NCM/SH; leite em pó, classificado na posição 0402 da |  |  |  |
+|  | NCM/SH; margarina vegetal, creme vegetal e halvarina, classificados na subposição |  |  |  |
+|  | 1517.10.00 da NCM/ SH; óleo comestível de soja, classificado na posição 1507.90.11 |  |  |  |
+|  | da NCM/SH; óleo comestível de algodão, classificado na posição 1512.29.10 da |  |  |  |
+|  | NCM/SH; ovos, classificados na posição 0407.2 da NCM/SH; sabão em barra, |  |  |  |
+|  | classificado na subposição 3401.19.00 da NCM/ SH; | absorventes higiênicos externos, |  |  |
+|  | classificados na subposição 9619.00.00 da NCM/SH; |  | sal de mesa, classificado na |  |
+|  | subposição 2501.00 da NCM/SH; feijão, classificado na subposição 0713.3 da |  |  |  |
+|  | NCM/SH, exceto para semeadura; fubá de milho, classificado na subposição |  |  |  |
+|  | 1102.20.00 da NCM/SH; biscoitos e bolachas, dos tipos “cream cracker”, “água e sal”, |  |  |  |
+|  | “maisena”, “maria” e outros de consumo popular que não sejam adicionados de cacau, |  |  |  |
+|  | nem recheados, cobertos ou amanteigados, independentemente de sua denominação |  |  |  |
+|  | comercial, classificados na subposição 1905.31.00 da NCM/SH; macarrão e massas |  |  |  |
+|  | alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro |  |  |  |
+|  | modo, classificadas na posição 1902.1 da NCM/SH; sardinha em conserva, |  |  |  |
+|  | classificada nas subposições 1604.13.10 e 1604.20.30 da NCM/SH; charque, |  |  |  |
+|  | classificado na subposição 0210.20.00 da NCM/SH; vinagre, classificado na |  |  |  |
+|  | subposição 2209.00.00 da NCM/SH; e composto lácteo, classificado na subposição |  |  |  |
+|  | 1901.1010 da NCM/ SH. (Redação dada pela Lei n° 2.741, de 02.07.2022) |  |  |  |
+|  | l - As operações internas com os seguintes produtos que compõem a cesta básica, |  |  |  |
+|  | essenciais ao consumo popular ficam isentas de ICMS: arroz, classificado na |  |  |  |
+|  | subposição 1006 da NCM/SH, exceto para semeadura; carne de aves, classificada na |  |  |  |
+|  | posição 0207.1 NCM/SH; carne suína, classificada na posição 0203 da NCM/SH; café |  |  |  |
+|  | torrado e moído, classificado na subposição 0901.21.00 da NCM/SH; açúcar de cana |  |  |  |
+|  | de qualquer espécie ou embalagem, classificado nas subposições 1701.13.00, |  |  |  |
+|  | 1701.14.00 e 1701.99.00 da NCM/SH; carne em conserva, classificada na subposição |  |  |  |
+|  | 1602.50.00 da NCM/SH; salsicha, classificada na subposição 1601.00.00 da NCM/SH; |  |  |  |
+|  | mortadela, classificada na subposição 1601.00.00 da NCM/SH; linguiça, classificada |  |  |  |
+|  | na subposição 1601.00.00 da NCM/SH; farinha de mandioca, classificada na |  |  |  |
+|  | subposição 1106.20.00 da NCM/SH; tapioca e seus sucedâneos classificados na |  |  |  |
+|  | subposição 1903.00.00 da NCM/SH; leite em pó, classificado na posição 0402 da |  |  |  |
+|  | NCM/SH; margarina vegetal, creme vegetal e halvarina, classificados na subposição |  |  |  |
+|  | 1517.10.00 da NCM/SH; óleo comestível de soja, classificado na posição 1507.90.11 |  |  |  |
+|  | da NCM/SH; óleo comestível de algodão, classificado na posição 1512.29.10 da |  |  |  |
+|  | NCM/SH; ovos, classificados na posição 0407.2 da NCM/SH; sabão em barra, |  |  |  |
 
 classificado na subposição 3401.19.00 da NCM/SH; sal de mesa, classificado na subposição 2501.00 da NCM/SH; feijão, classificado na subposição 0713.3 da NCM/SH, exceto para semeadura; fubá de milho, classificado na subposição 1102.20.00 da NCM/SH; biscoitos e bolachas, dos tipos "cream cracker", "água e sal", "maisena", "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, classificados na subposição 1905.31.00 da NCM/SH; macarrão e massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, classificadas na posição 1902.1 da NCM/SH; sardinha em conserva, classificada nas subposições 1604.13.10 e 1604.20.30 da NCM/SH; charque, classificado na subposição 0210.20.00 da NCM/SH; vinagre, classificado na subposição 2209.00.00 da NCM/SH; e composto lácteo, classificado na subposição 1901.1010 da NCM/SH. (incluída pela Lei nº 2.326, de 09.04.2018)
 
@@ -982,9 +1038,7 @@ SEÇÃO XV DA FORMA E DOS PRAZOS DE RECOLHIMENTO
 
 **Art. 61.** Quando o pagamento do imposto estiver subordinado a regime de substituição tributária ou diferimento, o Regulamento poderá dispor que o recolhimento do imposto seja feito independentemente do prazo de pagamento relativo às operações normais do responsável.
 
-**Art. 62.** Os débitos decorrentes do não recolhimento de tributos estaduais no prazo legal terão seus valores atualizados monetariamente com base na variação da Unidade Padrão Fiscal - UPF/AP. (alterado pela Lei nº 0868, de 31.12.2004)
-
-SEÇAO XVI DAS MERCADORIAS, BENS E DOCUMENTOS APREENDIDOS
+**Art. 62.** Os débitos decorrentes do não recolhimento de tributos estaduais no prazo legal terão seus valores atualizados monetariamente com base na variação da Unidade Padrão Fiscal - UPF/AP. (alterado pela Lei nº 0868, de 31.12.2004) SEÇAO XVI DAS MERCADORIAS, BENS E DOCUMENTOS APREENDIDOS
 
 **Art. 63.** Ficam sujeitos à apreensão pela autoridade fiscal competente, obedecidas às formalidades legais, as mercadorias, os bens móveis, livros, documentos e papéis que constituam prova de infração às disposições da legislação do imposto.
 
@@ -1088,9 +1142,7 @@ e) nas demais transmissões, a título oneroso, de bens móveis ou de direitos r
 
 I - tratando-se de imóveis e de direitos a eles relativos, da situação do bem;
 
-II - tratando-se de bens imóveis, direitos, títulos e créditos, onde tiver domicílio:
-
-a)
+II - tratando-se de bens imóveis, direitos, títulos e créditos, onde tiver domicílio: a)
 
 o doador ou onde se processar o inventário ou arrolamento;
 
@@ -1130,9 +1182,7 @@ SEÇÃO IV DA BASE DE CÁLCULO
 
 imposto será o valor dos mesmos.
 
-**§ 2º** Discordando o contribuinte da avaliação fiscal, proceder-se-á avaliação contraditória, nos termos dos artigos 84 desta lei.
-
-SEÇAO V DA ALÍQUOTA
+**§ 2º** Discordando o contribuinte da avaliação fiscal, proceder-se-á avaliação contraditória, nos termos dos artigos 84 desta lei. SEÇAO V DA ALÍQUOTA
 
 **Art. 78.** As alíquotas do ITCD são as seguintes:
 
@@ -1414,7 +1464,9 @@ II - os juros de mora, seja qual for o motivo determinante da inadimplência, se
 
 SEÇÃO VII DA DESTINAÇÃO DO PRODUTO ARRECADADO
 
-**Art. 110.** Do produto da arrecadação do imposto, 50% (cinquenta por cento) constituirão receitas do Estado, e 50% (cinquenta por cento) do Município onde estiver licenciado o veículo, incluído naqueles percentuais os valores correspondentes á correção monetária do imposto pago fora do prazo, bem como os respectivos acréscimos. TÍTULO III DAS TAXAS
+**Art. 110.** Do produto da arrecadação do imposto, 50% (cinquenta por cento) constituirão receitas do Estado, e 50% (cinquenta por cento) do Município onde estiver licenciado o veículo, incluído naqueles percentuais os valores correspondentes á correção monetária do imposto pago fora do prazo, bem como os respectivos acréscimos.
+
+TÍTULO III DAS TAXAS
 
 CAPÍTULO I DA INCIDENCIA
 
@@ -1500,7 +1552,9 @@ II - quando for lançada por período certo de tempo:
 
 a) sendo este mensal, até o décimo dia do mês a que se refira;
 
-b) sendo este anual, até o último dia útil do mês seguinte àquele em que o fato gerador tenha se iniciado. TÍTULO IV DA CONTRIBUIÇÃO DE MELHORIA
+b) sendo este anual, até o último dia útil do mês seguinte àquele em que o fato gerador tenha se iniciado.
+
+TÍTULO IV DA CONTRIBUIÇÃO DE MELHORIA
 
 CAPÍTULO I DO FATO GERADOR
 
@@ -1522,9 +1576,7 @@ III - orçamento total ou parcial do custo da obra;
 
 IV - determinação da parcela do custo da obra a ser ressarcida pela contribuição, com o correspondente plano de rateio entre os imóveis beneficiados.
 
-**Art. 123.** Os proprietários dos imóveis beneficiados terão o prazo de 30 (trinta) dias para impugnação de qualquer dos elementos constantes do edital referido no artigo anterior.
-
-CAPITULO IV DA ISENÇÃO
+**Art. 123.** Os proprietários dos imóveis beneficiados terão o prazo de 30 (trinta) dias para impugnação de qualquer dos elementos constantes do edital referido no artigo anterior. CAPITULO IV DA ISENÇÃO
 
 **Art. 124.** E isento da Contribuição de Melhoria o imóvel que constitua patrimônio:
 
@@ -1534,17 +1586,15 @@ II - de partido político;
 
 III - de templo de qualquer culto;
 
-IV - de instituição de assistência social, educacional ou cultural, devidamente reconhecida como de atividade pública, pela União, pelo Estado ou por Município deste Estado.
-
-CAPITULO V DO CONTRIBUINTE E RESPONSÁVEL
+IV - de instituição de assistência social, educacional ou cultural, devidamente reconhecida como de atividade pública, pela União, pelo Estado ou por Município deste Estado. CAPITULO V DO CONTRIBUINTE E RESPONSÁVEL
 
 **Art. 125.** O contribuinte é o proprietário do imóvel ao tempo do lançamento do tributo.
 
 **Art. 126.** É responsável pelo pagamento da Contribuição de Melhoria, o sucessor a qualquer título, sempre que decorra a transmissão da propriedade, do domínio útil ou da posse do imóvel.
 
-**Parágrafo único.** As infrações serão punidas como dispuser o Regulamento. LIVRO SEGUNDO TITULO I DOS REGIMES FISCAIS ESPECIAIS
+**Parágrafo único.** As infrações serão punidas como dispuser o Regulamento.
 
-CAPITULO I DA IMPORTAÇÃO DE MERCADORIAS ESTRANGEIRAS
+LIVRO SEGUNDO TITULO I DOS REGIMES FISCAIS ESPECIAIS CAPITULO I DA IMPORTAÇÃO DE MERCADORIAS ESTRANGEIRAS
 
 **Art. 127.** Equipara-se a industrial, para exigência do ICMS, o estabelecimento importador de mercadorias estrangeiras adquiridas sem os favores fiscais previstos na Lei n.º 8.387, de 30 de dezembro de 1991 e legislação complementar.
 
@@ -1560,9 +1610,7 @@ CAPITULO I DA IMPORTAÇÃO DE MERCADORIAS ESTRANGEIRAS
 
 **Art. 131.** Nas operações internas, realizadas com mercadorias importadas de acordo com as disposições do artigo 127, aplicar-se-á na exigência do ICMS, a alíquota de 12% (doze por cento).
 
-**Art. 132.** Para fruição dos benefícios deste capítulo os contribuintes deverão submeter-se a regime especial de registro, apuração, recolhimento, emissão e escrituração de documentos fiscais, a ser regulamentado por ato do Poder Executivo.
-
-CAPITULO II DA ÁREA DE LIVRE COMÉRCIO DE MACAPÁ E SANTANA (ALCMS)
+**Art. 132.** Para fruição dos benefícios deste capítulo os contribuintes deverão submeter-se a regime especial de registro, apuração, recolhimento, emissão e escrituração de documentos fiscais, a ser regulamentado por ato do Poder Executivo. CAPITULO II DA ÁREA DE LIVRE COMÉRCIO DE MACAPÁ E SANTANA (ALCMS)
 
 SEÇÃO I DA INCIDÊNCIA
 
@@ -1698,15 +1746,9 @@ d) 12% (doze por cento) para as demais mercadorias e serviços. (alterada pela L
 
 **Art. 142.** Nas operações de importação diretamente do exterior de bens e
 
-mercadorias, que entrarem com os benefícios da área de livre comércio de Macapá e Santana, as alíquotas são as seguintes: (alterado pela Lei nº 1.974, de 31.12.2015)
+mercadorias, que entrarem com os benefícios da área de livre comércio de Macapá e Santana, as alíquotas são as seguintes: (alterado pela Lei nº 1.974, de 31.12.2015) a) 25% (vinte e cinco por cento) para joias e ouro, produtos de joalherias; fogos de artifícios, peleterias; artigo de antiquário, aviões de uso não comercial, asas-deltas e ultraleves, suas peças e acessórios; (alterado pela Lei nº 1.974, de 31.12.2015) b) 17% (dezessete por cento para refrigerante, classificados na posição 2202 da nomenclatura Comum do MERCOSUL (NCM) e perfumarias nas posições 3301 a 3305 e 3307 da Nomenclatura Comum do MERCOSUL (NCM) e; (alterado pela Lei nº 1.974, de 31.12.2015)
 
-a) 25% (vinte e cinco por cento) para joias e ouro, produtos de joalherias; fogos de artifícios, peleterias; artigo de antiquário, aviões de uso não comercial, asas-deltas e ultraleves, suas peças e acessórios; (alterado pela Lei nº 1.974, de 31.12.2015)
-
-b) 17% (dezessete por cento para refrigerante, classificados na posição 2202 da nomenclatura Comum do MERCOSUL (NCM) e perfumarias nas posições 3301 a 3305 e 3307 da Nomenclatura Comum do MERCOSUL (NCM) e; (alterado pela Lei nº 1.974, de 31.12.2015)
-
-b) 17% (dezessete por cento) para refrigerante, classificado na posição 2202 da Nomenclatura Comum do Mercosul (NCM) e os produtos de perfumaria ou de toucador, preparados e preparações cosméticas, classificados nas posições 3301 a 3302 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado (NBM/SH); (redação dada pela Lei nº 2217, de 23.08.2017)
-
-c) 12% (doze por cento) para as demais mercadorias e serviços. (alterado pela Lei nº 1.974, de 31.12.2015)
+b) 17% (dezessete por cento) para refrigerante, classificado na posição 2202 da Nomenclatura Comum do Mercosul (NCM) e os produtos de perfumaria ou de toucador, preparados e preparações cosméticas, classificados nas posições 3301 a 3302 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado (NBM/SH); (redação dada pela Lei nº 2217, de 23.08.2017) c) 12% (doze por cento) para as demais mercadorias e serviços. (alterado pela Lei nº 1.974, de 31.12.2015)
 
 **Parágrafo único.** As alíquotas previstas neste artigo aplicam-se também na determinação do valor do ICMS – Antecipação, quando devido. (alterado pela Lei nº 1.974, de 31.12.2015)
 
@@ -1870,7 +1912,11 @@ IV - o direito a restituição de que trata este artigo se aplica também na hip
 
 **Parágrafo único.** A responsabilidade pelo pagamento do imposto, a partir das operações ou prestações subsequentes ao descredenciamento, ficará transferida para o adquirente da mercadoria ou prestador de serviço conforme se dispuser em regulamento. (acrescentado pela Lei nº 0493, de 21.12.1999) (revogado pela Lei nº 2.352, de 21.06.2018)
 
-**Art. 146-D.** As mercadorias sujeitas ao regime de substituição tributária são aquelas dispostas no anexo único desta Lei, podendo o Poder Executivo assinar protocolos com outras Unidades da Federação, com outras mercadorias não previstas. (acrescentado pela Lei nº 0493, de 21.12.1999) LIVRO TERCEIRO PARTE GERAL TÍTULO I
+**Art. 146-D.** As mercadorias sujeitas ao regime de substituição tributária são aquelas dispostas no anexo único desta Lei, podendo o Poder Executivo assinar protocolos com outras Unidades da Federação, com outras mercadorias não previstas. (acrescentado pela Lei nº 0493, de 21.12.1999)
+
+LIVRO TERCEIRO PARTE GERAL
+
+TÍTULO I
 
 DA ADMINISTRAÇÃO TRIBUTÁRIA
 
@@ -2666,7 +2712,9 @@ II - de contribuinte que haja falecido sem deixar bens que exprimam valor.
 
 **Art. 172.** A dívida ativa será cobrada, por procedimento amigável ou judicial, através da Procuradoria Fiscal do Governo do Estado do Amapá.
 
-**Parágrafo único.** Encaminhados os débitos à Dívida Ativa, serão cobrados honorários advocatícios sobre o valor do débito atualizado e com os demais acréscimos legais. (acrescentado pela Lei nº 1776, de 24.10.2013) TÍTULO III DO PROCESSO ADMINISTRATIVO FISCAL
+**Parágrafo único.** Encaminhados os débitos à Dívida Ativa, serão cobrados honorários advocatícios sobre o valor do débito atualizado e com os demais acréscimos legais. (acrescentado pela Lei nº 1776, de 24.10.2013)
+
+TÍTULO III DO PROCESSO ADMINISTRATIVO FISCAL
 
 CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
@@ -3128,22 +3176,62 @@ DAS DISPOSIÇÕES FINAIS
 
 **Parágrafo único.** Enquanto não forem editados os Atos a que se refere este artigo, continua em vigor, no que não colidirem com esta Lei, o atual Regulamento do ICMS, aprovado pelo Decreto nº 3174, de 20 de novembro de 1995, e os demais atos normativos que o complementam.
 
-**Art. 251-A.** Nas operações e prestações de que trata o § 3º, do art. 6º, o imposto será partilhado entre as unidades federadas de origem e destino, nas seguintes proporções: (acrescentado pela Lei nº 1.948, de 29.10.2015)
+|  | Art. 251-A. Nas operações e prestações de que trata o § 3º, do art. 6º, o imposto será |  |  |
+| --- | --- | --- | --- |
+|  | partilhado entre as unidades federadas de origem e destino, nas seguintes |  |  |
+|  | proporções: (acrescentado pela Lei nº 1.948, de 29.10.2015) |  |  |
+|  | I - para o exercício de 2016, 40% (quarenta por cento) para a unidade federada de |  |  |
+|  | destino e 60% (sessenta por cento) para a unidade federada de origem; (acrescentado |  |  |
+|  | pela Lei nº 1.948, de 29.10.2015) |  |  |
+|  | II - para o exercício de 2017, 60% (sessenta por cento) para a unidade federada de |  |  |
+|  | destino e 40% (quarenta por cento) para a unidade federada de origem; (acrescentado |  |  |
+|  | pela Lei nº 1.948, de 29.10.2015) |  |  |
+|  | III - para o exercício de 2018, 80% (oitenta por cento) para a unidade federada de |  |  |
+|  | destino e 20% (vinte por cento) para unidade federada de origem; (acrescentado pela |  |  |
+|  | Lei nº 1.948, de 29.10.2015) |  |  |
+|  | IV - a partir de 1º de janeiro de 2019, 100% (cem por cento) para unidade federada de |  |  |
+|  | destino. (acrescentado pela Lei nº 1.948, de 29.10.2015) |  |  |
+|  | Art. 252. Esta Lei entra em vigor no primeiro dia do mês de janeiro de um mil |  |  |
+|  | novecentos e noventa e oito, revogando-se as disposições em contrário, |  |  |
+|  | especialmente as Leis de nºs. 18, de 26 de junho de 1992; 0292, de 28 de junho de |  |  |
+|  | 1996; 0249, de 22 de dezembro de 1995; 0308, de 03 de dezembro de 1996; 0316, de |  |  |
+|  | 19 de dezembro de 1996; 0368, de 03 de outubro de 1997 e o Artigo 4º da Lei n.0 |  |  |
+|  | 0194, de 29 de dezembro de 1994. |  |  |
+|  | Macapá - AP, 22 de dezembro de 1997. |  |  |
+|  | JOÃO ALBERTO RODRIGUES CAPIBERIBE |  |  |
+|  | Governador |  |  |
+|  | ANEXO ÚNICO DA LEI Nº 0400, DE 22 DE DEZEMBRO DE 1997 |  |  |
+|  | (Art. 145 da Lei nº 400) |  |  |
+|  | Relação de Mercadorias sujeitas à substituição tributária |  |  |
+|  | ITENS | MERCADORIAS |  |
+|  | 01 | Aguardente de cana; |  |
+|  | 02 | Álcool hidratado e anidro, óleo diesel e gasolina automotiva; |  |
+|  | 03 | Derivados de petróleo e demais combustíveis, aditivo, agentes de limpeza, |  |
+|  |  | anticorrosivos, desengraxantes, desinfetantes, fluídos, graxas, removedores |  |
+|  |  | (exceto, o classificado no código 3814.00.0000, da MBM/SH), e óleos de |  |
+|  |  | têmpera, protetivos e para transformadores, ainda que não derivados de |  |
+|  |  | petróleo, para uso em aparelhos, equipamentos, máquinas, motores e |  |
+|  |  | veículos (convênio ICMS 105/92, 112/93, 06/94); |  |
 
-I - para o exercício de 2016, 40% (quarenta por cento) para a unidade federada de destino e 60% (sessenta por cento) para a unidade federada de origem; (acrescentado pela Lei nº 1.948, de 29.10.2015)
-
-II - para o exercício de 2017, 60% (sessenta por cento) para a unidade federada de destino e 40% (quarenta por cento) para a unidade federada de origem; (acrescentado pela Lei nº 1.948, de 29.10.2015)
-
-III - para o exercício de 2018, 80% (oitenta por cento) para a unidade federada de destino e 20% (vinte por cento) para unidade federada de origem; (acrescentado pela Lei nº 1.948, de 29.10.2015)
-
-IV - a partir de 1º de janeiro de 2019, 100% (cem por cento) para unidade federada de destino. (acrescentado pela Lei nº 1.948, de 29.10.2015)
-
-**Art. 252.** Esta Lei entra em vigor no primeiro dia do mês de janeiro de um mil novecentos e noventa e oito, revogando-se as disposições em contrário, especialmente as Leis de nºs. 18, de 26 de junho de 1992; 0292, de 28 de junho de 1996; 0249, de 22 de dezembro de 1995; 0308, de 03 de dezembro de 1996; 0316, de 19 de dezembro de 1996; 0368, de 03 de outubro de 1997 e o Artigo 4º da Lei n.0 0194, de 29 de dezembro de 1994. Macapá - AP, 22 de dezembro de 1997. JOÃO ALBERTO RODRIGUES CAPIBERIBE Governador
-
-ANEXO ÚNICO DA LEI Nº 0400, DE 22 DE DEZEMBRO DE 1997 (Art. 145 da Lei nº 400) Relação de Mercadorias sujeitas à substituição tributária ITENS 01 02 03
-
-MERCADORIAS Aguardente de cana; Álcool hidratado e anidro, óleo diesel e gasolina automotiva; Derivados de petróleo e demais combustíveis, aditivo, agentes de limpeza, anticorrosivos, desengraxantes, desinfetantes, fluídos, graxas, removedores (exceto, o classificado no código 3814.00.0000, da MBM/SH), e óleos de têmpera, protetivos e para transformadores, ainda que não derivados de petróleo, para uso em aparelhos, equipamentos, máquinas, motores e veículos (convênio ICMS 105/92, 112/93, 06/94);
-
-04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20
-
-Cimento de qualquer espécie (protocolo ICM 15/85 e 2/87, protocolo ICMS 17/92, 18/92); Cerveja, chope, refrigerante, água mineral ou potável e gelo (protocolo ICMS 11/91, 10/92, 34/92); Açúcar (protocolo ICMS 33/91, 21/92, 51/92); Produtos farmacêuticos (convênios ICMS 76/94, 99/94); Pneus, câmaras de ar e protetores (convênios ICMS 85/93 e 127/94, e protocolo ICMS 32/93); Veículos de duas rodas motorizados (convênios ICMS 52/93, 88 93 e 44/94); Veículos automotores (convênios ICMS 107/89, 132/92 e suas alterações); Cigarro e outros derivados do fumo (convênio ICMS 37/94); Tintas, vernizes e outras mercadorias da indústria química (convênios ICMS 74/94, 99/94 e 153/94); Discos fotográficos, fita virgem ou gravada; Filmes fotográficos, cinematográficos e slides; Farinha de Trigo; Hidratantes; Lâminas de barbear, aparelhos descartáveis e isqueiros; Lâmpadas elétricas, pilhas e baterias elétricas; Leite em pó; Frango e embutidos.
+|  | 04 | Cimento de qualquer espécie (protocolo ICM 15/85 e 2/87, protocolo ICMS |  |
+| --- | --- | --- | --- |
+|  |  | 17/92, 18/92); |  |
+|  | 05 | Cerveja, chope, refrigerante, água mineral ou potável e gelo (protocolo ICMS |  |
+|  |  | 11/91, 10/92, 34/92); |  |
+|  | 06 | Açúcar (protocolo ICMS 33/91, 21/92, 51/92); |  |
+|  | 07 | Produtos farmacêuticos (convênios ICMS 76/94, 99/94); |  |
+|  | 08 | Pneus, câmaras de ar e protetores (convênios ICMS 85/93 e 127/94, e |  |
+|  |  | protocolo ICMS 32/93); |  |
+|  | 09 | Veículos de duas rodas motorizados (convênios ICMS 52/93, 88 93 e 44/94); |  |
+|  | 10 | Veículos automotores (convênios ICMS 107/89, 132/92 e suas alterações); |  |
+|  | 11 | Cigarro e outros derivados do fumo (convênio ICMS 37/94); |  |
+|  | 12 | Tintas, vernizes e outras mercadorias da indústria química (convênios ICMS |  |
+|  |  | 74/94, 99/94 e 153/94); |  |
+|  | 13 | Discos fotográficos, fita virgem ou gravada; |  |
+|  | 14 | Filmes fotográficos, cinematográficos e slides; |  |
+|  | 15 | Farinha de Trigo; |  |
+|  | 16 | Hidratantes; |  |
+|  | 17 | Lâminas de barbear, aparelhos descartáveis e isqueiros; |  |
+|  | 18 | Lâmpadas elétricas, pilhas e baterias elétricas; |  |
+|  | 19 | Leite em pó; |  |
+|  | 20 | Frango e embutidos. |  |

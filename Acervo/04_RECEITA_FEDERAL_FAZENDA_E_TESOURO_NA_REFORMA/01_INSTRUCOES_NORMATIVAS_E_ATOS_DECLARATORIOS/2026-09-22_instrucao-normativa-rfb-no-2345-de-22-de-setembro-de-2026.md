@@ -37,7 +37,7 @@ ANEXO ÚNICO (Anexo III da Instrução Normativa RFB nº 2.119, de 6 de dezembro
 
 MODELO I
 
-![Modelo I do comprovante](rfb-sijut-153688-anexo-modelo-1.jpg)
+> **[Imagem que falta neste acervo: Modelo I do Comprovante de Inscrição e de Situação Cadastral]** O modelo está só no "Anexo Único.pdf" da norma, que a página da Receita abre no navegador e não entrega por endereço direto (tentado em 22/12/2026). Consulte a publicação original.
 
 Aprovado pela Instrução Normativa RFB nº 2.119, de 6 de dezembro de 2022.
 
@@ -45,7 +45,7 @@ Emitido no dia XX/XX/XXXX às XX:XX:XX (data e hora de Brasília)
 
 MODELO II
 
-![Modelo II do comprovante](rfb-sijut-153688-anexo-modelo-2.jpg)
+> **[Imagem que falta neste acervo: Modelo II do Comprovante de Inscrição e de Situação Cadastral]** O modelo está só no "Anexo Único.pdf" da norma, que a página da Receita abre no navegador e não entrega por endereço direto (tentado em 22/12/2026). Consulte a publicação original.
 
 Aprovado pela Instrução Normativa RFB nº 2.119 de 6 de dezembro de 2022. Informações vigentes na data da emissão.
 

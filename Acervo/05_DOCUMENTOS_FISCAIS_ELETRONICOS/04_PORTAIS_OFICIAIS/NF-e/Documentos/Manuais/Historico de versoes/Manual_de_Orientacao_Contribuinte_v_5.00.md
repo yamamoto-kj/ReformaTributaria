@@ -1,6 +1,6 @@
 # Manual_de_Orientacao_Contribuinte_v_5.00
 
-> Conversão automática do PDF original `Manual_de_Orientacao_Contribuinte_v_5.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Manual_de_Orientacao_Contribuinte_v_5.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -26,16 +26,18 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
-Controle de Versões  Versão Data Ato COTEPE 0.1.0 16/12/2005 – SC  1.0.0 06/01/2006 – SP Ato COTEPE/ICMS Nº 72, de 20.12.2005 1.0.1 11/01/2006 – GO  1.0.2 19/01/2006 – SP  1.1.0 26/01/2006 – SP  1.1.1 30/05/2006 – SP consolidação das seguintes erratas: - Errata 13-03-2006
+Controle de Versões
 
 | Versão | Data | Ato COTEPE |
 | --- | --- | --- |
+
+0.1.0 16/12/2005 – SC 1.0.0 06/01/2006 – SP Ato COTEPE/ICMS Nº 72, de 20.12.2005 1.0.1 11/01/2006 – GO 1.0.2 19/01/2006 – SP 1.1.0 26/01/2006 – SP 1.1.1 30/05/2006 – SP consolidação das seguintes erratas: - Errata 13-03-2006
 
 - Errata 21-03-2006 - Errata 05-05-2006
 
 - Errata 08-05-2006 - Errata 25-05-2006
 
-2.0.0 27/11/2006 – SP/RS  2.0.1 23/04/2007 – SP/RS/GO  2.0.2 29/06/2007 - SP/RS Ato COTEPE/ICMS Nº 14, de 12.11.2007 2.0.2a 16/06/2008 - SP Ato COTEPE/ICMS Nº 22, de 25.06.2008 3.0 16/03/2009 – SP/RS Ato COTEPE/ICMS nº 3, de 19.03.2009 4.0 21/09/2009 – SP/RS Ato COTEPE/ICMS nº 39, de 19.11.2009 4.0.1 03/11/2009 – SP/RS Errata da versão 4.0 Ato COTEPE/ICMS Nº 49, de 27.11.2009 4.0.1-NT 2009/06 Dez/2009 – com atualizações da NT 2009/006
+2.0.0 27/11/2006 – SP/RS 2.0.1 23/04/2007 – SP/RS/GO 2.0.2 29/06/2007 - SP/RS Ato COTEPE/ICMS Nº 14, de 12.11.2007 2.0.2a 16/06/2008 - SP Ato COTEPE/ICMS Nº 22, de 25.06.2008 3.0 16/03/2009 – SP/RS Ato COTEPE/ICMS nº 3, de 19.03.2009 4.0 21/09/2009 – SP/RS Ato COTEPE/ICMS nº 39, de 19.11.2009 4.0.1 03/11/2009 – SP/RS Errata da versão 4.0 Ato COTEPE/ICMS Nº 49, de 27.11.2009 4.0.1-NT 2009/06 Dez/2009 – com atualizações da NT 2009/006
 
 5.0 Março 2012 – SP/RS com atualizações das NT 2010/001, 2010/002, 2010/004, 2010/005, 2010/007, 2010/008, 2010/009, 2010/010, 2011/001, 2011/002, 2011/003, 2011/004, 2011/005, 2011/007, 2012/001
 
@@ -57,6 +59,8 @@ Identificação e vigência do Manual
 |  | Pacote de liberação de Schema XML |  |  |  |
 |  | Data de início de vigência no ambiente de homologação |  |  |  |
 |  | Data de início de vigência no ambiente de produção |  |  |  |
+
+Versões de leiautes do PL_006i
 
 | Leiaute | versão | Observação |
 | --- | --- | --- |
@@ -280,6 +284,22 @@ conexão, havendo a devolução de uma mensagem de resposta com um recibo que ap
 
 O diagrama a seguir ilustra o fluxo conceitual de comunicação entre o aplicativo do contribuinte e o Portal da Secretaria de Fazenda Estadual:
 
+<!-- figura 69e80a33d2f6 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Diagrama: Arquitetura de Comunicação – Visão Conceitual (NF-e)
+>
+> - **Contribuinte** (contorno tracejado):
+>   - Cliente NFe (ERP ou software específico)
+>   - base de dados "Notas Fiscais"
+>   - Aplicativo de Faturamento (ERP ou software específico)
+> - **Fluxo de Comunicação** por `HTTPS`: seta larga do Contribuinte para a Secretaria de Fazenda Estadual.
+> - **Secretaria de Fazenda Estadual** (contorno tracejado):
+>   - Web Services, Serviços Síncronos (três pontos de entrada): seta dupla ("Transações") com a Aplicação NFE
+>   - Web Services, Serviços Assíncronos (três pontos de entrada): ligados à Aplicação NFE por "Filas de Msgs", uma fila de ida (Serviços Assíncronos → fila → Aplicação NFE) e outra de volta (Aplicação NFE → fila → Serviços Assíncronos)
+>   - Aplicação NFE, ligada por seta dupla à base de dados `NFEs`
+
 Arquitetura de Comunicação – Visão
 
 Contribuinte Secretaria de Fazenda Estadual
@@ -289,11 +309,13 @@ Web Services Transações
 | HTTPS |  |
 | --- | --- |
 
-Cliente NFe ( ERP ou software específico )
-
 Serviços Síncronos
 
-Aplicação  NFE
+Cliente NFe ( ERP ou software específico )
+
+Fluxo de Comunicação
+
+Aplicação NFE
 
 Serviços Assíncronos
 
@@ -411,7 +433,7 @@ Exemplo de uma mensagem requisição padrão SOAP:
 
 xml&lt;/nfeDadosMsg&gt; &lt;/nfeRecepcao&gt;
 
-&lt;/soap12:Body&gt; &lt;/soap12:Envelope&gt;  Exemplo de uma mensagem de retorno padrão SOAP:
+&lt;/soap12:Body&gt; &lt;/soap12:Envelope&gt; Exemplo de uma mensagem de retorno padrão SOAP:
 
 &lt;?xml version="1.0" encoding="utf-8"?&gt; &lt;soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope"&gt; &lt;soap12:Header&gt;
 
@@ -479,8 +501,8 @@ Schema XML: xmldsig-core-schema_v1.01.xsd
 | XS07 | Reference | G | XS02 | - | 1-1 |  | Grupo Reference |
 | XS08 | URI | A | XS07 | C | 1-1 |  | Atributo URI da tag Reference |
 | XS10 | Transforms | G | XS07 | - | 1-1 |  | Grupo do algorithm de Transform |
-| XS11 | unique Transf Alg | RC | XS10 | - | 1-1 |  | Regra para o atributo Algorithm do Transform ser |
-|  | _ _ |  |  |  |  |  | único. |
+| XS11 | unique_Transf_Alg | RC | XS10 | - | 1-1 |  | Regra para o atributo Algorithm do Transform ser |
+|  |  |  |  |  |  |  | único. |
 | XS12 | Transform | G | XS10 | - | 2-2 |  | Grupo de Transform |
 | XS13 | Algorithm | A | XS12 | C | 1-1 |  | Atributos válidos Algorithm do Transform: |
 |  |  |  |  |  |  |  | http://www.w3.org/TR/2001/REC-xml-c14n-20010315 |
@@ -496,7 +518,7 @@ Schema XML: xmldsig-core-schema_v1.01.xsd
 | XS20 | X509Data | G | XS19 | - | 1-1 |  | Grupo X509 |
 | XS21 | X509Certificate | E | XS20 | C | 1-1 |  | Certificado Digital X509 em Base64 |
 
-XS21 X509Certificate E XS20 C 1-1  Certificado Digital X509 em Base64  A assinatura do Contribuinte na NF-e será feita na TAG &lt;infNFe&gt; identificada pelo atributo Id, cujo conteúdo deverá ser um identificador único (chave de acesso) precedido do literal „NFe‟ para cada NF-e conforme leiaute descrito no Anexo I. O identificador único precedido do literal „#NFe‟ deverá ser informado no atributo URI da TAG &lt;Reference&gt;. Para as demais mensagens a serem assinadas, o processo é o mesmo mantendo sempre um identificador único para o atributo Id na TAG a ser assinada. Segue abaixo um exemplo:
+A assinatura do Contribuinte na NF-e será feita na TAG &lt;infNFe&gt; identificada pelo atributo Id, cujo conteúdo deverá ser um identificador único (chave de acesso) precedido do literal „NFe‟ para cada NF-e conforme leiaute descrito no Anexo I. O identificador único precedido do literal „#NFe‟ deverá ser informado no atributo URI da TAG &lt;Reference&gt;. Para as demais mensagens a serem assinadas, o processo é o mesmo mantendo sempre um identificador único para o atributo Id na TAG a ser assinada. Segue abaixo um exemplo:
 
 &lt;NFe xmlns="http://www.portalfiscal.inf.br/nfe" &gt; &lt;infNFe Id="NFe31060243816719000108550000000010001234567897" versao="1.01"&gt; ... &lt;/infNFe&gt; &lt;Signature xmlns="http://www.w3.org/2000/09/xmldsig#"&gt; &lt;SignedInfo&gt; &lt;CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/&gt; &lt;SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /&gt; &lt;Reference URI="#NFe31060243816719000108550000000010001234567897"&gt; &lt;Transforms&gt; &lt;Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/&gt; &lt;Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/&gt; &lt;/Transforms&gt; &lt;DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/ &lt;DigestValue&gt;vFL68WETQ+mvj1aJAMDx+oVi928=&lt;/DigestValue&gt; &lt;/Reference&gt; &lt;/SignedInfo&gt; &lt;SignatureValue&gt;IhXNhbdL1F9UGb2ydVc5v/gTB/y6r0KIFaf5evUi1i ...&lt;/SignatureValue&gt; &lt;KeyInfo&gt; &lt;X509Data&gt; &lt;X509Certificate&gt;MIIFazCCBFOgAwIBAgIQaHEfNaxSeOEvZGlVDANB ... &lt;/X509Certificate&gt; &lt;/X509Data&gt; &lt;/KeyInfo&gt; &lt;/Signature&gt; &lt;/NFe&gt;
 
@@ -561,8 +583,6 @@ Manual de Orientação – Contribuinte NF-e
 | Validação de assinatura digital | Será validada além da integridade e autoria, a cadeia de confiança com a validação das LCR. |
 | Padrões de preenchimento XML |  Campos não obrigatórios do Schema que não possuam conteúdo terão suas tags suprimidas no arquivo XML.  Máscara de números decimais e datas estão definidas no Schema XML.  Nos campos numéricos inteiro, não incluir a vírgula ou ponto decimal.  Nos campos numéricos com casas decimais, utilizar o “ponto decimal” na separação da parte inteira. |
 
-“ponto decimal” na separação da parte inteira.
-
 Pág. 18 / 216
 
 
@@ -596,21 +616,36 @@ As solicitações de serviços de implementação síncrona são processadas ime
 
 Abaixo, o fluxo simplificado de funcionamento:
 
+<!-- figura 25bc0fbeb37b -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviço de Implementação síncrona
+>
+> Participantes: **Contribuinte** (Aplicativo Cliente) e **Secretaria de Fazenda Estadual** (Web Service e Processamento de Serviços).
+>
+> 1. Aplicativo Cliente → Web Service: (1) Solicitação de serviço
+> 2. Web Service → Processamento de Serviços: (2) Solicitação de serviço
+> 3. Processamento de Serviços → Web Service: (3) Resultado
+> 4. Web Service → Aplicativo Cliente: (4) Resultado
+
 Serviço de Implementação síncrona
 
 Contribuinte Secretaria de Fazenda Estadual
 
-| Aplicativo Cliente | ( | 1) Solicitação de serviço |  |
+| Aplicativo Cliente |  | (1) Solicitação de serviço |  |
 | --- | --- | --- | --- |
 |  |  | (4) Resultado |  |
 
-(1) Solicitação de serviço (2) Solicitação de serviço
+(2) Solicitação de serviço
 
 Processamento
 
+Web Service
+
 de Serviços
 
-(4) Resultado (3) Resultado
+(3) Resultado
 
 Etapas do processo ideal:
 
@@ -637,16 +672,77 @@ Pág. 19 / 216
 
 <!-- página 20 -->
 
-| Nota Fiscal Eletrônica Manual de Orientação – Contribuinte NF-e |  |  |
+|  | Nota Fiscal Eletrônica Manual de Orientação – Contribuinte NF-e |  |
 | --- | --- | --- |
-|  | Manual de Orientação – Contribuinte NF-e |  |
-| Et |  |  |
 
-| (1 |  | ) Solicitação de serviç |  |
+Serviço de Implementação assíncrona
+
+<!-- figura 864f7d5e95a9 -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Fluxo: serviço de implementação assíncrona
+>
+> Participantes: **Contribuinte** e **Secretaria de Fazenda Estadual**.
+>
+> 1. Contribuinte (Envio de Solicitação de Serviços) → SEFAZ (Web Service "Recebe Solicitação de Serviços"): (1) Solicitação de serviço.
+> 2. Web Service → Fila de serviços solicitados: (2) Solicitação de serviço.
+> 3. Web Service → Contribuinte: (3) Recibo.
+> 4. (4) Envio de Solicitação → Fila de recibos (no contribuinte).
+> 5. (5) Fila de serviços solicitados → Processamento de Serviços.
+> 6. (6) Processamento de Serviços → Fila de serviços processados.
+> 7. (7) Fila de recibos → Consulta Recibo.
+> 8. Consulta Recibo → Web Service "Consulta recibo": (8) Consulta recibo.
+> 9. Fila de serviços processados → Web Service "Consulta recibo": (9) Resultado processamento.
+> 10. Web Service → Contribuinte: (10) Resultado processamento.
+
+Contribuinte Secretaria de Fazenda Estadual
+
+Web Service
+
+Fila de serviços solicitados
+
+Envio de Solicitação de Serviços
+
+| (1) |  | Solicitação de serviço |  |
 | --- | --- | --- | --- |
 |  |  | (3) Recibo |  |
 |  |  | (8) Consulta recibo |  |
-|  |  | (10) Resultado processame | nto |
+|  |  | (10) Resultado processamento |  |
+
+(2) Solicitação de serviço
+
+Recebe Solicitação
+
+de Serviços
+
+(4)
+
+(5)
+
+Fila de recibos
+
+Processamento
+
+de Serviços
+
+(6)
+
+(7)
+
+Fila de serviços processados
+
+Web Service
+
+Consulta
+
+(9) Resultado processamento
+
+Recibo
+
+Consulta recibo
+
+Etapas do processo ideal:
 
 (1) O aplicativo do contribuinte inicia a conexão enviando uma mensagem de solicitação de serviço
 
@@ -693,6 +789,17 @@ Estrutura de um item da fila:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | Área de controle Área de mensagem |  |  |  |  |
 
+<!-- figura 5d4d9c9f70cd -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura de um item de fila (área de controle e área de mensagem)
+>
+> | Área | Campos, em ordem |
+> |---|---|
+> | Área de controle | CNPJ do Transmissor; Número do Recibo; data e hora recebimento |
+> | Área de mensagem | XML de Cabeçalho; XML de Dados |
+
 A estrutura de um item é composta pela área de controle (identificador) e pela área de detalhe. As seguintes informações são adotadas como atributos de controle:
 
  CNPJ do transmissor: CNPJ da empresa que enviou a mensagem que não necessita estar
@@ -717,10 +824,36 @@ Nota: O termo fila é utilizado apenas para designar um repositório de recibos 
 
 As chamadas dos Web Services disponibilizados pelos Web Service da NF-e e os respectivos resultados do processamento são realizadas através das mensagens com o seguinte padrão:
 
+<!-- figura a5f925c42f06 -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão de Mensagem de chamada/retorno de Web Service (NF-e)
+>
+> A mensagem é uma faixa com dois blocos, lado a lado:
+>
+> | Parte da mensagem | Conteúdo do bloco |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do Web Service |
+
 Padrão de Mensagem de chamada/retorno de Web Service
 
 | versaoDados |  | Estrutura XML definida na documentação do Web Service |
 | --- | --- | --- |
+
+<!-- figura de22603c32b5 -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão da mensagem de chamada e retorno do Web Service
+>
+> Barra única com dois blocos, da esquerda para a direita:
+>
+> | Parte da mensagem | Conteúdo |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do *Web Service* |
 
 Elemento nfeCabecMsg (SOAP Header) Área de dados (SOAP Body)
 
@@ -739,7 +872,7 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
-&lt;soap12:Header&gt; &lt;nfeCabecMsg xmlns="http://www.portalfiscal.inf.br/nfe/wsdl/NFeRecepcao"&gt; &lt;versaoDados&gt;string&lt;/versaoDados&gt; &lt;cUF&gt;string&lt;cUF&gt; &lt;/nfeCabecMsg&gt; &lt;/soap12:Header&gt;  A informação armazenada na área de dados é um documento XML que deve atender o leiaute definido na documentação do Web Service acessado:
+&lt;soap12:Header&gt; &lt;nfeCabecMsg xmlns="http://www.portalfiscal.inf.br/nfe/wsdl/NFeRecepcao"&gt; &lt;versaoDados&gt;string&lt;/versaoDados&gt; &lt;cUF&gt;string&lt;cUF&gt; &lt;/nfeCabecMsg&gt; &lt;/soap12:Header&gt; A informação armazenada na área de dados é um documento XML que deve atender o leiaute definido na documentação do Web Service acessado:
 
 &lt;soap12:Body&gt; &lt;nfeRecepcaoResponse xmlns="http://www.portalfiscal.inf.br/nfe/wsdl/NFeRecepcao"&gt; &lt;nfeRetornoMsg&gt;xml&lt;/nfeRetornoMsg&gt; &lt;/nfeRecepcaoResponse&gt;
 
@@ -787,12 +920,14 @@ Manual de Orientação – Contribuinte NF-e
 |  | xmlns="http://www.portalfiscal.inf.br/nfe" targetNamespace="http://www.portalfiscal.inf.br/nfe" |  |
 |  | elementFormDefault="qualified" attributeFormDefault="unqualified"&gt; |  |
 |  | &lt;xs:import namespace="http://www.w3.org/2000/09/xmldsig#" schemaLocation="xmldsig-core- |  |
-|  | schema v1.01.xsd"/&gt; |  |
-|  | _ &lt;xs:include schemaLocation="tiposBasico v1.00.xsd"/&gt; |  |
-|  | _ &lt;xs:element name="NFe"&gt; |  |
+|  | schema_v1.01.xsd"/&gt; |  |
+|  | &lt;xs:include schemaLocation="tiposBasico_v1.00.xsd"/&gt; |  |
+|  | &lt;xs:element name="NFe"&gt; |  |
 |  | &lt;xs:annotation&gt; |  |
 |  | &lt;xs:documentation&gt;Nota Fiscal Eletrônica&lt;/xs:documentation&gt; |  |
 |  | &lt;/xs:annotation&gt; |  |
+
+As modificações de leiaute das mensagens dos Web Services podem ser causadas por necessidades técnicas ou em razão da modificação de alguma legislação. As modificações decorrentes de alteração da legislação deverão ser implementadas nos prazos previstos no ato normativo que introduziu a alteração. As modificações de ordem técnica serão divulgadas pela Coordenação Técnica do Sistema e poderão ocorrer sempre que se fizerem necessárias.
 
 3.5 Versão dos Schemas
 
@@ -810,15 +945,15 @@ Para identificar quais os schemas que sofreram alteração em um determinado pac
 
 Exemplificando:
 
-| PACOTE | PL 001.ZIP | PL 002.ZIP |
+| PACOTE | PL_001.ZIP | PL_002.ZIP |
 | --- | --- | --- |
-| DATA LIBERAÇÃO | _ 01/04/2006 | _ 01/06/2006 |
-| SCHEMAS | enviNFe v1.00.xsd | enviNFe v1.30.xsd |
-|  | _ inutNFe v1.00.xsd | _ inutNFe v1.00.xsd |
-|  | _ cancNFe v1.00.xsd | _ cancNFe v1.00.xsd |
-|  | _ tiposBasico v1.00.xsd | _ tiposBasico v1.01.xsd |
+| DATA LIBERAÇÃO | 01/04/2006 | 01/06/2006 |
+| SCHEMAS | enviNFe_v1.00.xsd | enviNFe_v1.30.xsd |
+|  | inutNFe_v1.00.xsd | inutNFe_v1.00.xsd |
+|  | cancNFe_v1.00.xsd | cancNFe_v1.00.xsd |
+|  | tiposBasico_v1.00.xsd | tiposBasico_v1.01.xsd |
 
-PACOTE PL_001.ZIP PL_002.ZIP DATA LIBERAÇÃO 01/04/2006 01/06/2006 SCHEMAS enviNFe_v1.00.xsd enviNFe_v1.30.xsd inutNFe_v1.00.xsd inutNFe_v1.00.xsd cancNFe_v1.00.xsd cancNFe_v1.00.xsd tiposBasico_v1.00.xsd tiposBasico_v1.01.xsd  Para as atualizações de versões que decorrem de correção de regra de validação, modificação da obrigatoriedade de campo, etc., que não modificam a estrutura do Schema através da inclusão ou exclusão de campos, serão liberados novos pacotes de liberação sem a atualização do número do pacote. Nestas situações os pacotes mais recentes serão identificados com o acréscimo de letras minúscula do alfabeto, como por exemplo: PL_002a.ZIP, indicando que se trata da primeira versão corrigida do PL_002.ZIP.
+Para as atualizações de versões que decorrem de correção de regra de validação, modificação da obrigatoriedade de campo, etc., que não modificam a estrutura do Schema através da inclusão ou exclusão de campos, serão liberados novos pacotes de liberação sem a atualização do número do pacote. Nestas situações os pacotes mais recentes serão identificados com o acréscimo de letras minúscula do alfabeto, como por exemplo: PL_002a.ZIP, indicando que se trata da primeira versão corrigida do PL_002.ZIP.
 
 Pág. 23 / 216
 
@@ -884,6 +1019,19 @@ Uma exceção ao descrito no item “a” são os registros de eventos, que pode
 
 4.1 Web Service – NfeRecepcao2
 
+<!-- figura 20c317e99da8 -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Fluxo: Lote de NF-e (NfeRecepcao)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeRecepcao`, Filas de Entrada e Aplicação NF-e).
+>
+> 1. Client NFe → Web Service **NfeRecepcao**, método `nfeRecepcaoLote`: "Envio do lote de NF-e".
+> 2. Secretaria de Fazenda Estadual → Client NFe: "Recibo". A seta sai da borda da Secretaria, abaixo do Web Service, e não do Processamento.
+> 3. Web Service → Filas de Entrada (duas filas): `msgs`.
+> 4. Filas de Entrada → Aplicação NF-e, bloco Processamento: `Proc.`
+
 Lote de NF-e
 
 Contribuinte
@@ -894,7 +1042,7 @@ Web Service: NfeRecepcao
 
 Filas de Entrada.
 
-|  | Envio do lote de NF- |  |
+|  | Envio do lote de NF-e |  |
 | --- | --- | --- |
 |  | Recibo |  |
 
@@ -905,11 +1053,9 @@ nfeRecepcaoLote
 
 msgs Proc.
 
-Processamento Envio do lote de NF-e
-
 Client NFe
 
-Aplicação  NF-e
+Aplicação NF-e
 
 Função: serviço destinado à recepção de mensagens de lote de NF-e.
 
@@ -976,6 +1122,8 @@ Schema XML: retEnviNFe_v2.00.xsd
 |  |  |  |  |  |  |  |  | informado como 1 segundo. Arredondar as |
 |  |  |  |  |  |  |  |  | frações de segundos para cima. |
 
+As mensagens recebidas com erro geram uma mensagem de erro. Nas demais hipóteses será retornado um recibo com número, data, hora local de recebimento e tempo médio de resposta do serviço nos últimos 5 minutos.
+
 O número do recibo gerado pelo Portal da Secretaria de Fazenda Estadual será a chave de acesso do serviço de consulta ao resultado do processamento do lote.
 
 4.1.3 Descrição do Processo de Recepção de Lotes de NF-e
@@ -1018,7 +1166,7 @@ As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo SSL e
 | B03 | Verifica se o Servidor de Processamento está Paralisado Momentaneamente | Obrig. | 108 | Rej. |
 | B04 | Verifica se o Servidor de Processamento está Paralisado sem Previsão | Obrig. | 109 | Rej. |
 
-B04 Verifica se o Servidor de Processamento está Paralisado sem Previsão Obrig. 109 Rej.  A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214.
+A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214.
 
 As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado.
 
@@ -1098,6 +1246,8 @@ Manual de Orientação – Contribuinte NF-e
 |  | mensagem ou entre as tags |  |  |  |
 | D02 | Verifica o uso de prefixo no namespace | Obrig. | 404 | Rej. |
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. |
+
+As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML.
 
 Como a validação do Schema XML é realizada em toda mensagem de entrada, a existência de um erro em uma NF-e implica na rejeição de todo o lote.
 
@@ -1787,18 +1937,33 @@ Consulta Processamento de Lote de NF-e
 
 Secretaria de Fazenda Estadual
 
+<!-- figura dff988be0875 -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Processamento de Lote de NF-e (NfeRetRecepcao)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeRetRecepcao`, método `nfeRetRecepcao`, e Aplicação NF-e, com o bloco "Consulta Processamento").
+>
+> 1. Client NFe → Web Service `NfeRetRecepcao`, método `nfeRetRecepcao`: Consulta Lote de Nota Fiscal
+> 2. Web Service → Aplicação NF-e, bloco "Consulta Processamento": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Contribuinte
 
 Web Service: NfeRetRecepcao
 
-| P | Consulta rocessamento |
+|  | Consulta Processamento |
 | --- | --- |
 
 Proc. nfeRetRecepcao
 
 Consulta Lote de Nota Fiscal
 
-Aplicação  NF-e
+Ret
+
+Aplicação NF-e
 
 Client NFe
 
@@ -1862,6 +2027,8 @@ Manual de Orientação – Contribuinte NF-e
 | BR06c | xMsg | E | BR01 | C | 0-1 | 1-200 |  | Mensagem da SEFAZ para o emissor. (v2.0) |
 | Os protocolos são retornados para os lotes processados cStat = 104 |  |  |  |  |  |  |  |  |
 | BR07 | protNFe* | xml | BR01 | - | 0-50 | - |  | Conjunto de resultado do processamento de cada NF-e (vide leiaute abaixo). Estas informações são retornadas apenas para o código do status do lote = 104 (Lote processado) |
+
+* Para cada Protocolo de uma NF-e processada teremos o seguinte leiaute:
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Dec. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2038,6 +2205,19 @@ Manual de Orientação – Contribuinte NF-e
 
 Cancelamento de NF-e
 
+<!-- figura 60d010de8ffe -->
+
+> **[Figura, página 49, descrita em texto a partir da imagem]**
+>
+> Fluxo: Cancelamento de NF-e (NfeCancelamento)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeCancelamento`, método `nfeCancelamentoNF`, e Aplicação NF-e, com o bloco "Cancelamento").
+>
+> 1. Client NFe → Web Service `NfeCancelamento`, método `nfeCancelamentoNF`: Cancelamento da NF-e
+> 2. Web Service → Aplicação NF-e, bloco "Cancelamento": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Contribuinte
 
 Secretaria de Fazenda Estadual
@@ -2046,14 +2226,12 @@ Web Service: NfeCancelamento
 
 Proc.
 
-|  | Cancelamento da NF- |  |
+|  | Cancelamento da NF-e |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 |  | Cancelamento |
 | --- | --- |
-
-Cancelamento Cancelamento da NF-e
 
 nfeCancelamentoNF
 
@@ -2061,7 +2239,7 @@ Ret
 
 Client NFe
 
-Aplicação  NF-e
+Aplicação NF-e
 
 Função: serviço destinado ao atendimento de solicitações de cancelamento de Notas Fiscais Eletrônicas.
 
@@ -2080,7 +2258,7 @@ Schema XML: cancNFe_v2.00.xsd
 | CP01 | cancNFe | Raiz | - | - | - | - |  | TAG raiz |
 | CP02 | versao | A | CP01 | N | 1-1 | 1-4 | 2 | Versão do leiaute |
 | CP03 | infCanc | G | CP01 | - | 1-1 | - |  | Dados do Pedido - TAG a ser assinada |
-| CP04 | Id | ID | CP03 | C | 1-1 | 46 |  | Identificador da TAG a ser assinada Informar a chave de acesso precedida do litera “ID” |
+| CP04 | Id | ID | CP03 | C | 1-1 | 46 |  | Identificador da TAG a ser assinada Informar a chave de acesso precedida do literal “ID” |
 | CP05 | tpAmb | E | CP03 | N | 1-1 | 1 |  | Identificação do Ambiente: |
 |  |  |  |  |  |  |  |  | 1 – Produção / 2 - Homologação |
 | CP06 | xServ | E | CP03 | C | 1-1 | 8 |  | Serviço solicitado „CANCELAR‟ |
@@ -2294,6 +2472,8 @@ Manual de Orientação – Contribuinte NF-e
 | H12 | - Verificar recebimento da NF-e pelo Destinatário* | Obrig. | 221 | Rej. |
 | H13 | - Verificar registro de Circulação de Mercadoria | Obrig. | 219 | Rej. |
 
+* Obs. A regra de validação H12 será implementada oportunamente.
+
 O cancelamento só poderá ser realizado nota a nota e para cada cancelamento homologado é criado um novo protocolo de status para NF-e, com a atribuição de um número de protocolo único (vide item 5.6).
 
 4.3.8 Final do Processamento
@@ -2313,6 +2493,19 @@ Manual de Orientação – Contribuinte NF-e
 
 Inutilização de numeração de NF-e
 
+<!-- figura e662dc5e40a4 -->
+
+> **[Figura, página 55, descrita em texto a partir da imagem]**
+>
+> Fluxo: Inutilização de Numeração (NfeInutilizacao)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeInutilizacao`, método `nfeInutilizacaoNF`, e Aplicação NF-e, com o bloco "Inutilização").
+>
+> 1. Client NFe → Web Service `NfeInutilizacao`, método `nfeInutilizacaoNF`: Inutilização de Numeração
+> 2. Web Service → Aplicação NF-e, bloco "Inutilização": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Contribuinte
 
 Secretaria de Fazenda Estadual
@@ -2321,15 +2514,12 @@ Web Service: NfeInutilizacao
 
 Proc.
 
-|  | Inutilização de Numeraç |  |
+|  | Inutilização de Numeração |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
-|  | InInuutilt izliazçaãcoa o |
+|  | Inutilizacao Inutilização |
 | --- | --- |
-|  | InInuutilt izliazçaãcoa o |
-
-Inutilizacao Inutilização de Numeração
 
 nfeInutilizacaoNF
 
@@ -2337,7 +2527,7 @@ Ret
 
 Client NFe
 
-Aplicação  NF-e
+Aplicação NF-e
 
 Função: serviço destinado ao atendimento de solicitações de inutilização de numeração.
 
@@ -2588,6 +2778,19 @@ Manual de Orientação – Contribuinte NF-e
 
 Consulta situação atual da NF-e
 
+<!-- figura 4dc55dcac7d4 -->
+
+> **[Figura, página 61, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta NF-e (NfeConsulta)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeConsulta`, método `nfeConsultaNF`, e Aplicação NF-e, com o bloco "Consulta NF-e").
+>
+> 1. Client NFe → Web Service `NfeConsulta`, método `nfeConsultaNF`: Consulta NF-e
+> 2. Web Service → Aplicação NF-e, bloco "Consulta NF-e": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Contribuinte
 
 Secretaria de Fazenda Estadual
@@ -2603,15 +2806,13 @@ Proc.
 |  | Consulta NF-e |
 | --- | --- |
 
-Consulta NF-e Consulta NF-e
-
 nfeConsultaNF
 
 Ret
 
 Client NFe
 
-Aplicação  NF-e
+Aplicação NF-e
 
 Função: serviço destinado ao atendimento de solicitações de consulta da situação atual da NF-e na Base de Dados do Portal da Secretaria de Fazenda Estadual.
 
@@ -2845,6 +3046,19 @@ Função: serviço destinado à consulta do status do serviço prestado pelo Por
 
 Consulta Status do Serviço
 
+<!-- figura 45844fa484aa -->
+
+> **[Figura, página 66, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Status (NfeStatusServico)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeStatusServico`, método `nfeStatusServicoNF`, e Aplicação NF-e, com o bloco "Consulta Status").
+>
+> 1. Client NFe → Web Service `NfeStatusServico`, método `nfeStatusServicoNF`: Consulta Status
+> 2. Web Service → Aplicação NF-e, bloco "Consulta Status": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Contribuinte
 
 Secretaria de Fazenda Estadual
@@ -2860,15 +3074,13 @@ Proc.
 |  | Consulta Status |
 | --- | --- |
 
-Consulta Status Consulta Status
-
 nfeStatusServicoNF
 
 Ret
 
 Client NFe
 
-Aplicação  NF-e
+Aplicação NF-e
 
 Processo: síncrono.
 
@@ -3047,6 +3259,19 @@ Manual de Orientação – Contribuinte NF-e
 
 4.7 Web Service – CadConsultaCadastro2
 
+<!-- figura 7de74bbdac73 -->
+
+> **[Figura, página 70, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Cadastro (CadConsultaCadastro)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `CadConsultaCadastro` e Cadastro de Contribuintes).
+>
+> 1. Client NFe → Web Service **CadConsultaCadastro**, método `consultaCadastro`: "Consulta Cadastro".
+> 2. Web Service → Cadastro de Contribuintes, bloco Consulta: `Proc.`
+> 3. Cadastro de Contribuintes → Web Service: "Re" (rótulo da seta de retorno, cortado assim no próprio original).
+> 4. Web Service → Client NFe: "Retorno".
+
 Consulta Cadastro
 
 Contribuinte
@@ -3054,10 +3279,6 @@ Contribuinte
 Secretaria de Fazenda Estadual
 
 Web Service : CadConsultaCadastro
-
-consultaCadastro
-
-Consulta Consulta Cadastro
 
 Proc.
 
@@ -3067,6 +3288,8 @@ Proc.
 
 |  | Consulta |
 | --- | --- |
+
+consultaCadastro
 
 Re
 
@@ -3090,7 +3313,7 @@ Schema XML: consCad_v2.00.xsd
 
 |  | # |  |  | Campo |  |  | Ele |  |  | Pai |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Dec. |  | Descrição / Observações |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | GP01 |  |  | ConsCad |  |  | Raiz |  |  | - |  | - |  |  | - |  |  | - |  |  | - |  | TAG raiz da solicitação |  |
+|  | GP01 |  |  | ConsCad |  |  | Raiz |  | - |  |  | - |  |  | - |  |  | - |  |  | - |  | TAG raiz da solicitação |  |
 | GP02 |  |  | versao |  |  | A |  |  | GP01 |  | N |  |  | 1-1 |  |  | 1-4 |  |  | 2 |  |  | Versão do leiaute |  |
 |  | GP03 |  |  | infCons |  |  | G |  |  | GP01 |  | - |  |  | 1-1 |  |  | - |  |  | - |  | Dados da consulta |  |
 | GP04 |  |  | xServ |  |  | E |  |  | GP03 |  | C |  |  | 1-1 |  |  | 8 |  |  |  |  |  | Serviço solicitado „CONS-CAD‟ |  |
@@ -3301,7 +3524,7 @@ O campo versaoDados contém a versão do Schema XML da mensagem contida na área
 | D02 | Verifica o uso de prefixo no namespace | Obrig. | 404 | Rej. |
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. |
 
-D03 XML utiliza codificação diferente de UTF-8 Obrig. 402 Rej. As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML.
+As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML.
 
 4.7.7.2 Validação das Regras de Negócio da Consulta Cadastro
 
@@ -3337,21 +3560,47 @@ Manual de Orientação – Contribuinte NF-e
 
 4.8 Web Service – RecepcaoEvento – Carta de Correção
 
+<!-- figura d13bce9585e6 -->
+
+> **[Figura, página 76, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Registro de Eventos, envio de evento pelo Emissor NF-e (RecepcaoEvento)
+>
+> Participantes: **Emissor NF-e** (Cliente SRE) e **WS da Fazenda** (Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`, e Aplicação SRE, com o bloco "Recepção").
+>
+> 1. Cliente SRE → Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`: Envio de Evento da NF-e
+> 2. Web Service → Aplicação SRE, bloco "Recepção": `Proc.` (com um documento de entrada)
+> 3. Aplicação SRE → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente SRE: Retorno
+
 Sistema de Registro de Eventos
 
 Emissor NF-e
 
 WS da Fazenda
 
+<!-- figura 0069ff76144f -->
+
+> **[Figura, página 76, descrita em texto a partir da imagem]**
+>
+> Fluxo: Envio de Evento da NF-e (RecepcaoEvento)
+>
+> Participantes: Cliente SRE e a Fazenda (Web Service e Aplicação SRE).
+>
+> 1. Cliente SRE → Web Service **RecepcaoEvento**, método `nfeRecepcaoEvento`: Envio de Evento da NF-e
+> 2. Web Service → Aplicação SRE, bloco Recepção: `Proc.`
+> 3. Aplicação SRE → Web Service: `Ret`
+> 4. Web Service → Cliente SRE: Retorno
+>
+> Recorte parcial (sem o título e o topo dos quadros).
+
 Web Service : RecepcaoEvento
 
-|  | Envio de Evento da NF- |  |
+|  | Envio de Evento da NF-e |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 Proc.
-
-Recepção Envio de Evento da NF-e
 
 |  | Recepção |
 | --- | --- |
@@ -3364,7 +3613,7 @@ Cliente
 
 SRE
 
-Aplicação  SRE
+Aplicação SRE
 
 Função: serviço destinado à recepção de mensagem de Evento da NF-e
 
@@ -3737,6 +3986,26 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
+<!-- figura 9c681c1c60e8 -->
+
+> **[Figura, página 84, descrita em texto a partir da imagem]**
+>
+> Diagrama: estrutura XML de ProcEvento (evento mais o retorno)
+>
+> - `ProcEvento` (procEvento)
+>   - atributo `versao`
+>   - em ordem:
+>     - `evento`, tipo `TEvento`
+>       - atributos (não abertos na figura)
+>       - em ordem:
+>         - `infEvento` (não aberto na figura)
+>         - `ds:Signature`, tipo `ds:SignatureType`
+>     - `retEvento`, tipo `TretEvento`
+>       - atributos (não abertos na figura)
+>       - em ordem:
+>         - `infEvento` (não aberto na figura)
+>         - `ds:Signature`, tipo `ds:SignatureType`, opcional
+
 O arquivo digital da Carta de Correção com a respectiva informação de Registro do Evento da SEFAZ faz parte integrante da NF-e e também deve ser disponibilizado para o destinatário e para o transportador..
 
 Pág. 84 / 216
@@ -3768,6 +4037,8 @@ As regras de validação aplicadas nos Web Service estão agrupadas da seguinte 
 | J |  | Validação do Pedido de Consulta de situação de NF-e |  | específica |  |  |
 | K |  | Validação do Pedido de Consulta de Status de Serviço |  | específica |  |  |
 | L |  | Validação do Pedido de Consulta de Cadastro de Contribuintes |  | específica |  |  |
+
+As regras do grupo A, B, C, D, E e F são de aplicação geral e aplicadas em todos os Web Services existentes, as regras do grupo G, H, I, J, K e L são específicos de cada Web Service existente.
 
 5.1.1 Tabela de Códigos de Erros e Descrições de Mensagens de Erros
 
@@ -4123,6 +4394,8 @@ Manual de Orientação – Contribuinte NF-e
 | 999 | Rejeição: Erro não catalogado (informar a mensagem de erro capturado no tratamento da |
 |  | exceção) |
 
+OBS.:
+
 1. Recomendamos a não utilização de caracteres especiais ou acentuação nos textos das mensagens de erro.
 
 2. Recomendamos que o campo xMotivo da mensagem de erro para o código 999 seja informado com a mensagem de erro do aplicativo ou do sistema que gerou a exceção não prevista.
@@ -4343,6 +4616,8 @@ O conjunto de caracteres representativos do Código de Barras CODE-128C encontra
 
 Margem
 
+clara Margem
+
 clara
 
  Margem Clara: espaço claro que não contém nenhuma marca legível por máquina, localizado à
@@ -4357,7 +4632,7 @@ O código de barras deverá ser impresso com os padrões próprios residentes da
 
 com 44 posições):
 
-o  6 cm para impressoras de Não Impacto (Laser de Jato de Tinta); o 11,5 cm para impressora de impacto (Matricial e de linha)
+o 6 cm para impressoras de Não Impacto (Laser de Jato de Tinta); o 11,5 cm para impressora de impacto (Matricial e de linha)
 
  Altura mínima da barra: 0,8 cm;  Largura mínima da barra: 0,02 cm, conforme explicado a seguir:
 
@@ -4404,6 +4679,8 @@ Assim o dígito verificador será:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | B |  |  | S |  |  | B |  | S |  |  | B |  |  | S |  |  | B |  |  | S |  |  | B |  |  | S |  |  | B |  |  | S |  |  | B |  |  | S |  |  | B |  |  | S |  |  | B |  |  | S |  |  | B |  | S |  |  | B |  |  | S |  |  | B |  |  | S |  | B |  |  | S |  |  | B |  | S |  |  | B |  |  | S |  |  | B | S |  |  | B |  |  | S |  |  | B |  | S |  |  | B |  | S |  | B |  |  | S |  |  | B |  | S |  |  | B |  |
 | 2 |  |  | 1 |  |  | 1 |  |  | 2 |  | 3 |  |  | 2 |  |  | 2 |  |  | 2 |  |  | 1 |  |  | 2 |  |  | 1 |  |  | 3 |  |  | 2 |  |  | 4 |  |  | 1 |  |  | 2 |  |  | 1 |  |  | 1 |  |  | 1 |  |  | 1 |  | 4 |  |  | 2 |  |  | 1 |  |  | 2 |  | 1 |  |  | 1 |  |  | 1 |  |  | 4 |  | 2 |  |  | 2 |  |  | 3 |  | 1 |  | 3 |  |  | 1 |  |  | 2 |  | 1 |  |  | 2 |  |  | 3 | 3 |  |  | 1 |  |  | 1 |  | 1 |  |  | 2 |  |  |
+
+A sequência de barras está descrita na tabela do Anexo VII deste manual.
 
 B = barra preta S = espaço ou barra branca
 
@@ -4860,6 +5137,8 @@ Manual de Orientação – Contribuinte NF-e
 | RESERVADO AO FISCO |  |  |  |  |  |  | Invisível |  |  |  |
 |  | RESERVADO AO FISCO |  | 3,07 | 7,62 | 13,17 | 26,33 |  |  |  |  |
 
+Obs 1: Permite-se a inclusão dos dados de duplicatas das TAG do grupo Y07 Obs 2: Detalhamento específicos de produtos/serviços (outras TAG do grupo H) Obs 3: Total Bruto (TAG) ou Líquido (Mod.1/1-A)? Obs 4: Colunas apresentadas na ordem descrita Obs 5: TAG: C03, C04, C06, C07, C08, C09, C11, C12, C13, C16 Obs 6: TAG: B11 Obs 7: TAG: B07, B08 Obs 8: TAG: X02 Obs 9: Campo utilizado exclusivamente no Modelo de Contingência
+
 7.8.2 Formulário A-4 em Modo Paisagem
 
 O eixo 0 (zero) é no início da folha no canto superior esquerdo.
@@ -4990,17 +5269,25 @@ Manual de Orientação – Contribuinte NF-e
 | RESERVADO AO FISCO |  |  |  |  |  |  |  |  |  |  |
 |  | RESERVADO AO FISCO |  | 2,94 | 7,49 | 21,97 | 17,95 |  |  |  |  |
 
-das TAG BLOCO CAMPO Altura Largura Esquerda Superior DADOS ADICIONAIS  2,94 0,51 2,41 17,95    INFORMAÇÕES COMPLEMENTARES Z02 2,94 19,05 2,92 17,95 Z03  5256 RESERVADO AO FISCO         RESERVADO AO FISCO  2,94 7,49 21,97 17,95    Obs 1: Permite-se a inclusão dos dados de duplicatas das TAG do grupo Y07 Obs 2: Detalhamento específicos de produtos/serviços (outras TAG do grupo H) Obs 3: Total Bruto sem desconto Obs 4: Colunas apresentadas na ordem descrita Obs 5: TAG: C03, C04, C06, C07, C08, C09, C11, C12, C13, C16 Obs 6: TAG: B11 Obs 7: TAG: B07, B08 Obs 8: TAG: X02 Obs 9 :Campo utilizado exclusivamente no Modelo de Contingência
+Obs 1: Permite-se a inclusão dos dados de duplicatas das TAG do grupo Y07 Obs 2: Detalhamento específicos de produtos/serviços (outras TAG do grupo H) Obs 3: Total Bruto sem desconto Obs 4: Colunas apresentadas na ordem descrita Obs 5: TAG: C03, C04, C06, C07, C08, C09, C11, C12, C13, C16 Obs 6: TAG: B11 Obs 7: TAG: B07, B08 Obs 8: TAG: X02 Obs 9 :Campo utilizado exclusivamente no Modelo de Contingência
 
 7.9 Campos de Conteúdo Variável
 
 O leiaute de impressão DANFE prevê dois campos de conteúdo variável logo abaixo do local onde é impressa a chave de acesso, de acordo com a seguinte disposição:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1 1- SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |  |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1- SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |  |  |
 | --- | --- | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |  |  |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |  |  |
 |  |  | Campo 1 de conteúdo variável |  |
 |  |  | Campo 2 de conteúdo variável |  |
+
+<!-- figura 2a1e29a44a71 -->
+
+> **[Figura, página 106, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
 
 O conteúdo destes campos é função da forma de emissão da NF-e.
 
@@ -5010,11 +5297,19 @@ A emissão de NF-e normal e emissão com a utilização do Sistema de Contingên
 
 Nestes casos, após a obtenção da autorização de uso da NF-e o emissor poderá imprimir o DANFE em papel comum, informando o número do protocolo de autorização de uso e a data e a hora de autorização no Campo 2, de acordo com a seguinte disposição:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  | Consulta de autenticidade no portal nacional da NF-e www.nfe.fazenda.gov.br/portal ou no site da Sefaz Autorizadora |
-|  | PROTOCOLO DE AUTORIZAÇÃO DE USO 11090123456789 12/03/2009 10:00:00 |
+|  | 11090123456789 12/03/2009 10:00:00 PROTOCOLO DE AUTORIZAÇÃO DE USO |
+
+<!-- figura 2a1e29a44a71 -->
+
+> **[Figura, página 106, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
 
 O Campo 1 conterá a mensagem informando onde pode ser consultada a autenticidade da NF-e a partir do valor da chave de acesso.
 
@@ -5033,10 +5328,19 @@ O uso do formulário de segurança (FS ou FS-DA) para impressão do DANFE é a f
 
 Neste caso, o emissor deverá gerar o Código de Barras Adicional “Dados da NF-e” no Campo 1 e a representação numérica deste Código de Barras Adicional no Campo 2:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1 1-SAÍDA Nº 999.999.999 |  |
+<!-- figura 4d8259dd02d0 -->
+
+> **[Figura, página 107, descrita em texto a partir da imagem]**
+>
+> Modelo: cabeçalho do DANFE com dois códigos de barras, sobre fundo de formulário de segurança
+>
+> - Coluna da esquerda: **DANFE**; "DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA"; "0-ENTRADA / 1-SAÍDA" com caixa preenchida com "1"; "Nº 999.999.999".
+> - Coluna da direita, de cima para baixo: código de barras (exemplo); "9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999" com o rótulo "CHAVE DE ACESSO"; segundo código de barras; campo "DADOS DA NF-E" com "9999 9999 9999 9999 9999 9999 9999 9999 9999".
+
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1-SAÍDA Nº 999.999.999 1 |  |
 | --- | --- |
 |  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
-|  | DADOS DA NF-E 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 DADOS DA NF-E |
 
 O Código de Barras Adicional dos Dados da NF-e será formado pelo seguinte conteúdo, em um total de 36 caracteres:
 
@@ -5077,11 +5381,19 @@ Manual de Orientação – Contribuinte NF-e
 
 Após o registro da DPEC o emissor poderá imprimir o DANFE em papel comum devendo consignar o número e data e hora do registro do DPEC no campo 2:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  | Consulta de autenticidade no portal da NF-e www.nfe.fazenda.gov.br/portal |
-|  | NÚMERO DE REGISTRO DPEC 11090123456789 12/03/2009 10:00:00 |
+|  | 11090123456789 12/03/2009 10:00:00 NÚMERO DE REGISTRO DPEC |
+
+<!-- figura 2a1e29a44a71 -->
+
+> **[Figura, página 108, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
 
 7.10 Outros
 
@@ -5155,6 +5467,20 @@ A alta disponibilidade é uma das premissas básicas do sistema da NF-e e os sis
 
 Atualmente existem as seguintes modalidades de emissão de NF-e:
 
+<!-- figura 91b73f16f436 -->
+
+> **[Figura, página 110, descrita em texto a partir da imagem]**
+>
+> Diagrama: Formas de emissão da NF-e
+>
+> No centro, **EMISSÃO**, com cinco setas para:
+>
+> - Normal
+> - FS
+> - FS-DA
+> - SCAN
+> - DPEC
+
 Normal
 
 FS-DA
@@ -5211,6 +5537,20 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
+<!-- figura d666112ead86 -->
+
+> **[Figura, página 112, descrita em texto a partir da imagem]**
+>
+> Fluxo: Emissão de NF-e – modalidade normal
+>
+> Participantes: Contribuinte (operador, servidor e impressora) e SEFAZ Autorizadora.
+>
+> 1. Contribuinte: gera a NF-e (operador → servidor)
+> 2. Contribuinte → SEFAZ Autorizadora: transmite a NF-e
+> 3. Contribuinte: imprime o DANFE (servidor → impressora)
+>
+> DANFE impresso em PAPEL COMUM.
+
 Emissão de NF-e – modalidade normal
 
 Contribuinte SEFAZ Autorizadora
@@ -5249,7 +5589,7 @@ tributária para a guarda dos documentos fiscais.
 
 transmissão da NF-e, observando o prazo limite de transmissão na legislação;
 
-1 Se a empresa estiver utilizando seu estoque de FS-IA nos termos do Convênio ICMS 58/95, deverá utilzar o o campo tpEmis com valor  “2”1
+1 Se a empresa estiver utilizando seu estoque de FS-IA nos termos do Convênio ICMS 58/95, deverá utilzar o o campo tpEmis com valor “2”1
 
 Pág. 112 / 216
 
@@ -5263,6 +5603,26 @@ Manual de Orientação – Contribuinte NF-e
  tratar as NF-e transmitidas por ocasião da ocorrência dos problemas técnicos que estão
 
 pendentes de retorno.
+
+<!-- figura 92b7db047996 -->
+
+> **[Figura, página 113, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência FS - Formulário de Segurança
+>
+> Participantes: Contribuinte (usuário e servidor) e SEFAZ Autorizadora (o caminho até ela está bloqueado, com símbolo de proibido).
+>
+> - (1) Usuário → servidor do contribuinte.
+> - (2) Servidor → impressora: DANFE impresso em FS.
+> - (3) Servidor → SEFAZ Autorizadora: transmissão posterior.
+>
+> Quadro de passos:
+>
+> 1. Gerar NF-e;
+> 2. Imprimir DANFE;
+> 3. transmitir NF-e após superados os problemas técnicos.
+>
+> Legenda: "DANFE Impresso em FS", com miniatura de uma nota em formulário de segurança com estampa fiscal (exemplo).
 
 Contingência FS – Formulário de Segurança
 
@@ -5309,6 +5669,23 @@ Se o SCAN estiver desabilitado para a UF, qualquer mensagem enviada pela empresa
 A identificação de que o SCAN foi ativado pela SEFAZ será através do serviço Consulta ao Status do SCAN que poderá retornar os seguintes códigos de situação:
 
  107 - Serviço em Operação;  113 - SCAN será desabilitado para a UF às hh:mm;  114 - SCAN desabilitado pela SEFAZ Origem;
+
+<!-- figura 1f3d3632eebc -->
+
+> **[Figura, página 114, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência SCAN - Sistema de Contingência do Ambiente Nacional
+>
+> Participantes: emitente (usuário e seu servidor), SEFAZ Autorizadora (caixa no alto à direita, com o símbolo de proibido sobre o servidor: indisponível) e SCAN (RFB).
+>
+> - Usuário → servidor do emitente.
+> - Servidor do emitente → SCAN (RFB): envio da NF-e.
+> - Passo (3), no emitente, com impressão do DANFE:
+>   1. Gerar NF-e;
+>   2. Transmitir NF-e;
+>   3. Imprimir DANFE.
+>
+> Legenda junto à impressora e à miniatura do DANFE: ".DANFE impresso em PAPEL COMUM".
 
 Contingência SCAN – Sistema de Contingência do Ambiente Nacional
 
@@ -5361,6 +5738,19 @@ O modelo de Contingência Eletrônica foi idealizado como alternativa que permit
 
 Esta modalidade de contingência é baseada no conceito de Declaração Prévia de Emissão em Contingência – DPEC, que contem as principais informações da NF-e que serão emitidas em contingência, que será prestada pelo emissor para SEFAZ.
 
+<!-- figura 1d94fd191e7c -->
+
+> **[Figura, página 115, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Contingência Eletrônica – SCE – visão geral
+>
+> Participantes: Emissor de NF-e, Sistema de Recepção de NF-e da SEFAZ e Sistema de Contingência Eletrônica.
+>
+> 1. Emissor → gera a NF-e.
+> 2. NF-e → Sistema de Recepção de NF-e da SEFAZ: seta interrompida, "Impossibilidade de transmissão".
+> 3. NF-e → DPEC: "Gerar DPEC".
+> 4. DPEC → Sistema de Contingência Eletrônica: "Transmissão da DPEC ao SCE" (ícones de celulares e telefone sobre a seta).
+
 Sistema de Contingência Eletrônica – SCE – visão geral
 
 NF-e
@@ -5381,9 +5771,9 @@ Transmissão da DPEC ao SCE
 
 Sistema de
 
-A Contingência Eletrônica poderá ser adotada por qualquer emissor que esteja impossibilitado de transmissão e/ou recepção das autorizações de uso de suas NF-e, adotando os seguintes passos:
-
 Contingência Eletrônica
+
+A Contingência Eletrônica poderá ser adotada por qualquer emissor que esteja impossibilitado de transmissão e/ou recepção das autorizações de uso de suas NF-e, adotando os seguintes passos:
 
  atribuir novo número de NF-e para as NF-e transmitidas que estão pendentes de retorno;  alterar o tpEmis das NF-e que deseja emitir para “4”;  informar o motivo de entrada em contingência na NF-e com data, hora com minutos e segundos
 
@@ -5430,12 +5820,37 @@ prazo limite de transmissão na legislação; o tratar as NF-e transmitidas por 
 
 pendentes de retorno;
 
-| Contingência DPEC – Declaração Prévia de Emissão em CCoonnttriinbugiênntec ia SEFAZ Autorizador |  |  |  |
+| Contribuinte SEFAZ Autorizador Contingência DPEC – Declaração Prévia de Emissão em Contingência |  |  |  |
 | --- | --- | --- | --- |
-| D (3 ) 1. Gerar NF-e; 2. Gerar e Transmitir DPEC; 3. Imprimir DANFE; 4. transmitir NF-e após 5. superados os problemas DANFE impresso e6m. P tAécPnEicLos C OMUM |  |  |  |
-|  | 1. Gerar NF-e; 2. Gerar e Transmitir DPEC; 3. Imprimir DANFE; 4. transmitir NF-e após 5. superados os problemas DANFE impresso e6m. P tAécPnEicLos C OMUM |  |  |
+| (3 ) D |  |  |  |
+|  | 1. Gerar NF-e; 2. Gerar e Transmitir DPEC; 3. Imprimir DANFE; 4. transmitir NF-e após 5. superados os problemas 6. técnicos DANFE impresso em PAPEL COMUM |  |  |
 
-o  WS da DPEC do ambiente de homologação:
+<!-- figura aba8b9e72350 -->
+
+> **[Figura, página 116, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência DPEC - Declaração Prévia de Emissão em Contingência
+>
+> Participantes: emitente (usuário e seu servidor), a autorizadora (caixa no alto à direita, com o caminho até ela bloqueado pelo símbolo de proibido) e DPEC (RFB).
+>
+> - Usuário → servidor do emitente.
+> - Servidor do emitente → autorizadora: bloqueado.
+> - Servidor do emitente → DPEC (RFB): envio de um documento (ícone rotulado com "D").
+> - Passo (3), no emitente:
+>   1. Gerar NF-e;
+>   2. Gerar e Transmitir DPEC;
+>   3. Imprimir DANFE;
+>   4. transmitir NF-e após
+>   5. superados os problemas
+>   6. técnicos.
+>
+> Legenda junto à impressora e à miniatura do DANFE: "DANFE impresso em PAPEL COMUM".
+
+a
+
+DPEC (RFB)
+
+o WS da DPEC do ambiente de homologação:
 
  https://hom.nfe.fazenda.gov.br/SCERecepcaoRFB/SCERecepcaoRFB.asmx  https://hom.nfe.fazenda.gov.br/SCEConsultaRFB/SCEConsultaRFB.asmx
 
@@ -5463,6 +5878,20 @@ Página Web da DPEC do ambiente de produção:
 8.1.5 Quadro Resumo das modalidades de emissão da NF-e
 
 A seguir resumimos os principais procedimentos necessários para adequar a NF-e para a modalidade de emissão desejada.
+
+<!-- figura aaced1df6269 -->
+
+> **[Figura, página 117, descrita em texto a partir da imagem]**
+>
+> Fluxo: Modalidades de emissão da NF-e (normal e contingências)
+>
+> Todos os caminhos partem de "Geração da NF-e" e terminam em "Despacho Mercadoria".
+>
+> 1. **Normal (tpEmis=1):** Geração da NF-e → Transmissão da NF-e → DANFE Papel comum → Despacho Mercadoria.
+> 2. **Contingência em Formulário de Segurança (tpEmis=2):** Alteração Tipo de Emissão → Regeração da NF-e → dois ramos: (a) DANFE FS → Despacho Mercadoria, e DANFE FS → Arquivar uma via; (b) Transmissão da NF-e.
+> 3. **Contingência SCAN (tpEmis=3):** Alteração Tipo de Emissão → Alteração Série e Número → Regeração da NF-e → Transmissão da NF-e SCAN → DANFE Papel comum → Despacho Mercadoria.
+> 4. **Contingência Eletrônica (tpEmis=4):** Alteração Tipo de Emissão → Regeração da NF-e → dois ramos: (a) Geração DPEC → Transmissão DPEC → DANFE Papel comum → Despacho Mercadoria, e DANFE Papel comum → Arquivar uma via; (b) Transmissão da NF-e.
+> 5. **Contingência em Formulário de Segurança - FS-DA (tpEmis=5):** Alteração Tipo de Emissão → Regeração da NF-e → dois ramos: (a) DANFE FS-DA → Despacho Mercadoria, e DANFE FS-DA → Arquivar uma via; (b) Transmissão da NF-e.
 
 8.2 Documento Auxiliar da Nota Fiscal Eletrônica - DANFE
 
@@ -5509,6 +5938,26 @@ A diferenciação entre o FS-IA e FS-DA produzidos por calcografia é estabeleci
 
 O FS-IA tem o fundo numismático impresso na cor de tonalidade predominante esverdeada combinada com as Armas da República e estampa fiscal na cor azul pantone. O FS-DA tem o fundo numismático impresso na cor de tonalidade predominante Salmão pantone nº 155 combinada com as Armas da República ao lado do logotipo que caracteriza o Documento Auxiliar de Documento Fiscal Eletrônico e estampa fiscal na cor Vinho Pantone, conforme exemplos visualizados na figura abaixo.
 
+<!-- figura ceaa4e945b6f -->
+
+> **[Figura, página 118, descrita em texto a partir da imagem]**
+>
+> Exemplo: Nota fiscal impressa em formulário com estampa fiscal
+>
+> Imagem digitalizada de uma nota fiscal série (saída assinalada) preenchida, com código de barras no alto e no rodapé e, no canto inferior direito, a "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", SÉRIE BA, Nº 442339329. Os dados preenchidos são de exemplo e não são reproduzidos.
+
+<!-- figura 38b40d502f48 -->
+
+> **[Figura, página 118, descrita em texto a partir da imagem]**
+>
+> Modelo: Formulário de segurança com estampa fiscal - Modelo Paisagem
+>
+> - Folha: 297 mm (largura) x 210 mm (altura, "com 10 mm de área branca no rodapé").
+> - Brasão da República ao fundo, no lado esquerdo-central: largura "Aprox. 77 mm", altura "Proxim. 83 mm".
+> - Fundo com padrão de segurança e marcas "DA-e" à esquerda.
+> - Canto inferior direito: caixa de 85 mm (largura) x 40 mm (altura) com a "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", "SÉRIE XX", "Nº 000000000".
+> - Abaixo da caixa, faixa de 10 mm com a legenda "IMPRESSÃO DE CÓDIGO DE BARRAS MODELO COD. 39, POR IMPRESSÃO ELETRÔNICA DE DADOS VARIÁVEIS" seguida de um código de barras de exemplo.
+
 Exemplo de FS Exemplo de FS-DA
 
 A identificação do formulário de segurança fabricado em papel de segurança não é tão evidente como é o formulário com calcografia, pois a primeira vista é um papel branco facilmente confundido com um papel comum.
@@ -5530,6 +5979,40 @@ O FS –IA possui filigrana caracterizada com o brasão de Armas da República i
 | --- | --- |
 | Modelo da filigrana característica do papel de segurança exclusivo para o FS-DA |  |
 
+<!-- figura 76f19e955468 -->
+
+> **[Figura, página 119, descrita em texto a partir da imagem]**
+>
+> Exemplo: Foto de uma nota fiscal em papel com SÉRIE FA
+>
+> Fotografia de um formulário de Nota Fiscal preenchido. Blocos, de cima para baixo:
+>
+> - Cabeçalho: "NOTA FISCAL SÉRIE", marcação [X] SAÍDA / [ ] ENTRADA; dados do emitente, CNPJ e inscrição estadual (dado de exemplo)
+> - Destinatário/Remetente (dado de exemplo)
+> - Dados do produto (uma linha; valores [ilegível])
+> - Descrição dos serviços
+> - Cálculo do imposto (valores [ilegível])
+> - Transportador/volumes transportados
+> - Dados adicionais e "Reservado ao fisco"
+>
+> No canto inferior direito, em destaque: "SÉRIE FA" e "Nº 030367366". Na base, códigos de barras e anotação manuscrita [ilegível].
+
+<!-- figura dbd393050e84 -->
+
+> **[Figura, página 119, descrita em texto a partir da imagem]**
+>
+> Exemplo: Foto do mesmo formulário série FA mostrando o fundo de segurança
+>
+> Outra fotografia da nota fiscal (série FA, "Nº 030367366"), em iluminação que deixa visível o fundo de segurança impresso no papel (brasão e inscrições). Os dados preenchidos são de exemplo e não são reproduzidos.
+
+<!-- figura 924375b7f2d3 -->
+
+> **[Figura, página 119, descrita em texto a partir da imagem]**
+>
+> Modelo: Marca "DA-e" do FS-DA
+>
+> Marca gráfica "DA-e": letras "DA" e um "e" dentro de uma elipse inclinada, sobre o mapa do Brasil, em tons de cinza.
+
 8.2.1 localização da Estampa Fiscal no FS -DA
 
 A estampa fiscal é impressa na área reservado ao fisco que está localizada no canto inferior direito do formulário de segurança.
@@ -5545,7 +6028,42 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
+<!-- figura 6ea173e2ede1 -->
+
+> **[Figura, página 120, descrita em texto a partir da imagem]**
+>
+> Modelo: Padrão de fundo de segurança do FS-DA (brasão e marca DA-e) com medidas
+>
+> Fundo cinza com padrão repetido de brasões da República ("REPÚBLICA FEDERATIVA DO BRASIL - 15 DE NOVEMBRO DE 1889") alternados com a marca "DA-e" sobre o mapa do Brasil. Medidas indicadas:
+>
+> - "Aprox. 128 mm": distância horizontal entre os centros de dois brasões.
+> - "Aprox. 75 mm": altura do brasão.
+> - "Aprox. 40 mm": altura da marca "DA-e".
+> - "Aprox. 52 mm": largura da marca "DA-e".
+> - "Aprox. 128 mm": distância vertical entre brasões.
+> - "Aprox. 68 mm": largura do brasão.
+
 Modelo das dimensões e posicionamento das filigranas no papel de segurança para FS-DA
+
+<!-- figura d2640f076711 -->
+
+> **[Figura, página 120, descrita em texto a partir da imagem]**
+>
+> Exemplo: DANFE impresso em formulário de segurança com estampa fiscal
+>
+> DANFE em retrato, preenchido com dados de exemplo, impresso sobre papel com fundo de segurança (brasão e marcas "DA-e"). Blocos de cima para baixo: canhoto de recebimento com "NF-e Nº 000.000.001 SÉRIE: 100"; identificação do emitente, quadro "DANFE Documento Auxiliar da Nota Fiscal Eletrônica", entrada/saída = 1, "Página 1 / 1" e código de barras da chave de acesso; natureza da operação; destinatário/remetente; fatura; cálculo do imposto; transportador/volumes; dados do produto; cálculo do ISSQN; dados adicionais. No canto inferior direito, "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", "SÉRIE XX", "000000000", e abaixo um código de barras.
+
+<!-- figura dedefe493c44 -->
+
+> **[Figura, página 120, descrita em texto a partir da imagem]**
+>
+> Modelo: Formulário de segurança com estampa fiscal - Modelo Retrato
+>
+> - Folha: 210 mm (largura) x 297 mm (altura, "com 10 mm de área branca no rodapé").
+> - Brasão da República ao fundo: largura "Aprox. 77 mm", altura "Proxim. 83 mm".
+> - Fundo com padrão de segurança e marcas "DA-e" à esquerda.
+> - Canto inferior direito: caixa de 85 mm (largura) x 40 mm (altura) com a "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", "SÉRIE XX", "Nº 000000000".
+> - Abaixo da caixa, faixa de 10 mm com a legenda "IMPRESSÃO DE CÓDIGO DE BARRAS MODELO COD. 39, POR IMPRESSÃO ELETRÔNICA DE DADOS VARIÁVEIS" seguida de um código de barras de exemplo.
 
 Ex. de DANFE com recibo deslocado para a parte superior.
 
@@ -5576,6 +6094,20 @@ O formulário de segurança pode ser utilizado para impressão do DANFE em qualq
 | em FS-IA (Convênio ICMS 58/57) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | em FS-DA (Convênio ICMS 110/08) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | DANFE regular / DANFE irregular / DANFE regular, mas requer opção do emissor |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+<!-- figura 62e32b90c63f -->
+
+> **[Figura, página 121, descrita em texto a partir da imagem]**
+>
+> Tabela: situação do DANFE por tipo de papel e modalidade de emissão da NF-e (na figura, ícones: certo verde = DANFE regular; X vermelho = DANFE irregular; polegar verde = DANFE regular, mas requer opção do emissor)
+>
+> | Impressão do DANFE | Normal | FS-IA | FS-DA | SVC ou SCAN | EPEC ou DPEC |
+> |---|---|---|---|---|---|
+> | em papel comum | regular | irregular | irregular | regular | regular |
+> | em FS-IA (Convênio ICMS 58/57) | regular, mas requer opção do emissor | regular | irregular | regular, mas requer opção do emissor | regular, mas requer opção do emissor |
+> | em FS-DA (Convênio ICMS 110/08) | regular, mas requer opção do emissor | irregular | regular | regular, mas requer opção do emissor | regular, mas requer opção do emissor |
+>
+> As colunas 4 e 5 são SVC e EPEC na versão 6.00 do manual, e SCAN e DPEC na versão 5.00.
 
 8.3 Ações que devem ser tomadas após a recuperação da falha
 
@@ -5769,10 +6301,36 @@ A tabela a seguir resume os principais padrões de tecnologia utilizados:
 
 As chamadas dos Web Services disponibilizados pelo Ambiente Nacional e os respectivos resultados do processamento são realizadas através das mensagens com o seguinte padrão:
 
+<!-- figura a5f925c42f06 -->
+
+> **[Figura, página 125, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão de Mensagem de chamada/retorno de Web Service (NF-e)
+>
+> A mensagem é uma faixa com dois blocos, lado a lado:
+>
+> | Parte da mensagem | Conteúdo do bloco |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do Web Service |
+
 Padrão de Mensagem de chamada/retorno de Web Service
 
 | versaoDados |  | Estrutura XML definida na documentação do Web Service |
 | --- | --- | --- |
+
+<!-- figura de22603c32b5 -->
+
+> **[Figura, página 125, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão da mensagem de chamada e retorno do Web Service
+>
+> Barra única com dois blocos, da esquerda para a direita:
+>
+> | Parte da mensagem | Conteúdo |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do *Web Service* |
 
 Elemento sceCabecMsg (SOAP Header) Área de dados (SOAP Body)
 
@@ -5829,7 +6387,7 @@ Por exemplo, o tipo numérico de 15 posições com 2 decimais é definido no Sch
 
 |  | Exemplo de Schema XML |  |
 | --- | --- | --- |
-| &lt;?xml version="1.0" encoding="UTF-8"?&gt; &lt;xs:schema xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://www.portalfiscal.inf.br/nfe" targetNamespace="http://www.portalfiscal.inf.br/nfe" elementFormDefault="qualified" attributeFormDefault="unqualified"&gt; &lt;xs:import namespace="http://www.w3.org/2000/09/xmldsig#" schemaLocation="xmldsig-core- schema v1.01.xsd"/&gt; _ &lt;xs:include schemaLocation="leiauteDPEC v1.00.xsd"/&gt; _ &lt;xs:element name="envDPEC"&gt; &lt;xs:annotation&gt; &lt;xs:documentation&gt;mensagem de envio de DPEC&lt;/xs:documentation&gt; &lt;/xs:annotation&gt; |  |  |
+| &lt;?xml version="1.0" encoding="UTF-8"?&gt; &lt;xs:schema xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://www.portalfiscal.inf.br/nfe" targetNamespace="http://www.portalfiscal.inf.br/nfe" elementFormDefault="qualified" attributeFormDefault="unqualified"&gt; &lt;xs:import namespace="http://www.w3.org/2000/09/xmldsig#" schemaLocation="xmldsig-core- schema_v1.01.xsd"/&gt; &lt;xs:include schemaLocation="leiauteDPEC_v1.00.xsd"/&gt; &lt;xs:element name="envDPEC"&gt; &lt;xs:annotation&gt; &lt;xs:documentation&gt;mensagem de envio de DPEC&lt;/xs:documentation&gt; &lt;/xs:annotation&gt; |  |  |
 
 Pág. 126 / 216
 
@@ -5858,12 +6416,12 @@ Para identificar quais os schemas que sofreram alteração em um determinado pac
 
 Exemplificando:
 
-| PACOTE | PL SCE 1.00.ZIP _ _ | PL SCE 1.01.ZIP _ _ |
+| PACOTE | PL_ SCE_ 1.00.ZIP | PL_SCE_ 1.01.ZIP |
 | --- | --- | --- |
 | DATA LIBERAÇÃO | 01/09/2008 | 01/10/2009 |
-| SCHEMAS | envDPEC v1.00.xsd _ | envDPEC v1.30.xsd _ |
-|  | retDPEC v1.00.xsd _ | retDPEC v1.00.xsd _ |
-|  | leiauteDPEC v1.00.xsd _ | leiauteDPEC v1.01.xsd _ |
+| SCHEMAS | envDPEC_v1.00.xsd | envDPEC_v1.30.xsd |
+|  | retDPEC_v1.00.xsd | retDPEC_v1.00.xsd |
+|  | leiauteDPEC_v1.00.xsd | leiauteDPEC_v1.01.xsd |
 
 8.4.4.2 Pacote de Liberação Preliminar
 
@@ -5943,6 +6501,19 @@ O Serviço de Recepção de DPEC é o serviço oferecido pelo WS do Sistema de C
 
 Web Service – SCERecepcaoRFB
 
+<!-- figura ccafe5308b20 -->
+
+> **[Figura, página 129, descrita em texto a partir da imagem]**
+>
+> Fluxo: Recepção Sistema de Contingência Eletrônica (SCERecepcaoRFB)
+>
+> Participantes: **Emissor NF-e** (Cliente) e **Receita Federal do Brasil** (Web Service `SCERecepcaoRFB` e Aplicação SCE).
+>
+> 1. Cliente → Web Service **SCERecepcaoRFB**, método `sceRecepcaoDPEC`: "Envio de Declaração Prévia de Emissão em Contingência".
+> 2. Web Service → Aplicação SCE, bloco Recepção: `Proc.`
+> 3. Aplicação SCE → Web Service: `Ret`
+> 4. Web Service → Cliente: "Retorno".
+
 Recepção Sistema de Contingência Eletrônica
 
 Emissor NF-e
@@ -5951,13 +6522,11 @@ Receita Federal do Brasil
 
 Web Service : SCERecepcaoRFB
 
-| d | Envio de Declaração Pré e Emissão em Contingên |  |
+|  | Envio de Declaração Prévia de Emissão em Contingência |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 Proc.
-
-Recepção Envio de Declaração Prévia de Emissão em Contingência
 
 |  | Recepção |
 | --- | --- |
@@ -5968,7 +6537,7 @@ Ret
 
 Cliente
 
-Aplicação  SCE
+Aplicação SCE
 
 Função: serviço destinado à recepção de mensagens de envio de DPEC.
 
@@ -6024,6 +6593,35 @@ Manual de Orientação – Contribuinte NF-e
 
 Diagrama simplificado do Schema XML: envDPEC_v9.99.xsd
 
+<!-- figura bee0e2ecdb97 -->
+
+> **[Figura, página 130, descrita em texto a partir da imagem]**
+>
+> Diagrama: envDPEC – envio da Declaração Prévia de Emissão em Contingência
+>
+> - `envDPEC` – Envio de Declaração Prévia de Emissão em Contingência - DPEC
+>   - atributo `versao`
+>   - Em ordem:
+>     - `infDPEC` – Informações da Declaração Prévia de Emissão em Contingência
+>       - atributo `Id`
+>       - Em ordem:
+>         - `ideDec` – Identificação do Declarante, deve ser informado com os dados do emissor das NF-e emitidas em contingência eletrônica. Em ordem:
+>           - `cUF` – Código da UF do emitente do Documento Fiscal. Utilizar a Tabela do IBGE.
+>           - `tpAmb` – Identificação do Ambiente: 1 - Produção; 2 - Homologação
+>           - `verProc` – versão do aplicativo utilizado no processo de emissãodo DPEC
+>           - `CNPJ` – Número do CNPJ do emitente
+>           - `IE` – Inscrição Estadual do emitente
+>         - `resNFe` (`1..50`) – Resumo das NF-e emitidas no Sistema de Contingência Eletrônica (até 50 NF-e com tpEmiss = "4"). Em ordem:
+>           - `chNFe` – Chave de Acesso da NF-e emitida em contingência eletrônica
+>           - Identificação do Destinatário (um destes):
+>             - `CNPJ` – CNPJ do destinatário
+>             - `CPF` – CPF do destintário
+>           - `UF` – Sigla da UF de destinto da mercadoria
+>           - `vNF` – Valor Total da NF-e
+>           - `vICMS` – Valor Total do ICMS da operação própria
+>           - `vST` – Valor Total do ICMS retido por Subsituição Tributária
+>     - `ds:Signature` (recolhido)
+
 8.5.3 Leiaute Mensagem de Retorno
 
 Retorno: Estrutura XML com a mensagem do resultado da transmissão.
@@ -6063,6 +6661,31 @@ Schema XML: retDPEC_v9.99.xsd
 |  |  |  |  |  |  |  |  | deverá ser aplicada no elemento infDPECReg. |
 
 Diagrama Simplificado do retorno
+
+<!-- figura aa1fea5ed9cc -->
+
+> **[Figura, página 131, descrita em texto a partir da imagem]**
+>
+> Diagrama: retDPEC – retorno da Declaração Prévia de Emissão em Contingência
+>
+> - `retDPEC` – Retorno da Declaração Prévia de Emissão em Contignência - DPEC
+>   - atributo `versao`
+>   - Em ordem:
+>     - `infDPECReg`
+>       - atributo `Id`
+>       - Em ordem:
+>         - `tpAmb` – Identificação do Ambiente: 1 - Produção; 2 - Homologação
+>         - `verAplic` – Versão do Aplicativo que recebeu o DPEC
+>         - `cStat` – Código do status da recepção do DPEC
+>         - `xMotivo` – Descrição literal do status da recepção do DPEC
+>         - Um destes (grupo opcional):
+>           - Sequência:
+>             - `dhRegDPEC` – Data e Hora de registro da DPEC
+>             - `nRegDPEC` – Número do registro do DPEC
+>             - `envDPEC` – Declaração Prévia de Emissão em Contingência (recolhido)
+>           - Sequência:
+>             - `chNFe` – Chave de Acesso da primeira NF-e que causou o erro, se aplicável
+>     - `ds:Signature` (recolhido)
 
 Pág. 131 / 216
 
@@ -6282,6 +6905,25 @@ A mensagem de retorno do processamento será sempre assinada digitalmente pelo S
 
 Diagrama Simplificado do retorno em caso de Falha na validação do Schema XML, Assinatura Digital, etc. (validações dos blocos A, B, C, D, E, F e G01 a G06)
 
+<!-- figura 637590bc817d -->
+
+> **[Figura, página 136, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura XML retDPEC
+>
+> `retDPEC` — Retorno da Declaração Prévia de Emissão em Contignência DPEC
+>
+> - attributes: `versao`
+> - filhos em ordem:
+>   - `infDPECReg`
+>     - attributes: `Id`
+>     - em ordem:
+>       - `tpAmb`: Identificação do Ambiente: 1 - Produção; 2 - Homologação
+>       - `verAplic`: Versão do Aplicativo que recebeu o DPEC
+>       - `cStat`: Código do status da recepção do DPEC
+>       - `xMotivo`: Descrição literal do status da recepção do DPEC
+>   - `ds:Signature` (referência, não expandida)
+
 Pág. 136 / 216
 
 
@@ -6293,6 +6935,26 @@ Manual de Orientação – Contribuinte NF-e
 
 Diagrama simplificado de retorno na Falha na validação das regras de negócios relacionadas com o resumo da NF-e contidas na DPEC (regras G07 a G13)
 
+<!-- figura 2a1b7595921a -->
+
+> **[Figura, página 137, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura XML retDPEC (com chNFe)
+>
+> `retDPEC` — Retorno da Declaração Prévia de Emissão em Contignência DPEC
+>
+> - attributes: `versao`
+> - filhos em ordem:
+>   - `infDPECReg`
+>     - attributes: `Id`
+>     - em ordem:
+>       - `tpAmb`: Identificação do Ambiente: 1 - Produção; 2 - Homologação
+>       - `verAplic`: Versão do Aplicativo que recebeu o DPEC
+>       - `cStat`: Código do status da recepção do DPEC
+>       - `xMotivo`: Descrição literal do status da recepção do DPEC
+>       - `chNFe`: Chave de Acesso da primeira NF-e que causou o erro
+>   - `ds:Signature` (referência, não expandida)
+
 Pág. 137 / 216
 
 
@@ -6303,6 +6965,27 @@ Nota Fiscal Eletrônica
 Manual de Orientação – Contribuinte NF-e
 
 Diagrama simplificado do retorno da DPEC processada com sucesso
+
+<!-- figura d77621667aeb -->
+
+> **[Figura, página 138, descrita em texto a partir da imagem]**
+>
+> Diagrama: retDPEC – retorno da Declaração Prévia de Emissão em Contingência (versão sem a escolha)
+>
+> - `retDPEC` – Retorno da Declaração Prévia de Emissão em Contignência DPEC
+>   - atributo `versao`
+>   - Em ordem:
+>     - `infDPECReg`
+>       - atributo `Id`
+>       - Em ordem:
+>         - `tpAmb` – Identificação do Ambiente: 1 - Produção; 2 - Homologação
+>         - `verAplic` – Versão do Aplicativo que recebeu o DPEC
+>         - `cStat` – Código do status da recepção do DPEC
+>         - `xMotivo` – Descrição literal do status da recepção do DPEC
+>         - `dhRegDPEC` – Data e Hora de registro da DPEC
+>         - `nRegDPEC` – Número do registro do DPEC
+>         - `envDPEC` – Declaração Prévia de Emissão em Contingência (recolhido)
+>     - `ds:Signature` (recolhido)
 
 8.6 Serviço de Consulta de DPEC
 
@@ -6321,6 +7004,19 @@ Manual de Orientação – Contribuinte NF-e
 
 8.6.1 Web Service – SCEConsultaRFB
 
+<!-- figura a10bcdf43b29 -->
+
+> **[Figura, página 139, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta do Sistema de Contingência (SCEConsultaRFB)
+>
+> Participantes: **Emissor NF-e** (Cliente) e **Receita Federal do Brasil** (Web Service `SCEConsultaRFB` e Aplicação SCE).
+>
+> 1. Cliente → Web Service **SCEConsultaRFB**, método `sceConsultaDPEC`: "Solicitação de Consulta de DPEC".
+> 2. Web Service → Aplicação SCE, bloco Consulta: `Proc.`
+> 3. Aplicação SCE → Web Service: `Ret`
+> 4. Web Service → Cliente: "Retorno (DPEC)".
+
 Consulta do Sistema de Contingência
 
 Emissor NF-e
@@ -6335,8 +7031,6 @@ Web Service : SCEConsultaRFB
 
 Proc.
 
-Consulta Solicitação de
-
 |  | Consulta |
 | --- | --- |
 
@@ -6346,7 +7040,7 @@ Ret
 
 Cliente
 
-Aplicação  SCE
+Aplicação SCE
 
 Função: serviço destinado à consulta de DPEC.
 
@@ -6368,6 +7062,21 @@ Schema XML: distNFe_v9.99.xsd
 | BP06 | nRegDPEC | CE | BP01 | N | 1-1 | 15 |  | Número de registro da DPEC |
 
 Diagrama simplificado do Schema XML: consNFe_v9.99.xsd
+
+<!-- figura d79e258a010e -->
+
+> **[Figura, página 139, descrita em texto a partir da imagem]**
+>
+> Diagrama: Consulta de DPEC (`consDPEC`)
+>
+> - `consDPEC`: Consulta Declaração prévia de Emissão em Contingência - DPEC
+>   - Atributos (não mostrados)
+>   - Em ordem:
+>     - `tpAmb`: Identificação do Ambiente: 1 - Produção; 2 - Homologação
+>     - `verAplic`: Versão do Aplicativo que solicitou a Consulta
+>     - Um destes:
+>       - `chNFe`: Chave de Acesso da NF-e
+>       - `nRegDPEC`: Número de registro do DPEC
 
 8.6.3 Leiaute Mensagem de Retorno
 
@@ -6397,6 +7106,38 @@ Schema XML: retConsDPEC_v9.99.xsd
 |  |  |  |  |  |  |  |  | retDPEC |
 
 Diagrama simplificado do Schema XML: retConsDPEC_v9.99.xsd
+
+<!-- figura 0ed38849b3dc -->
+
+> **[Figura, página 140, descrita em texto a partir da imagem]**
+>
+> Diagrama: retConsDPEC – retorno da consulta da DPEC
+>
+> - `retConsDPEC` – Tipo Retorno da Consulta da Declaração Prévia de Emissão em Contignência - DPEC
+>   - atributo `versao`
+>   - Em ordem:
+>     - `tpAmb` – Identificação do Ambiente: 1 - Produção; 2 - Homologação
+>     - `verAplic` – Versão do Aplicativo que recebeu o DPEC
+>     - `cStat` – Código do status da recepção do DPEC
+>     - `xMotivo` – Descrição literal do status da recepção do DPEC
+>     - `retDPEC` (opcional) – DPEC localizado (tipo `TRetDPEC`)
+>       - atributos (recolhido)
+>       - Em ordem:
+>         - `infDPECReg`
+>           - atributo `Id`
+>           - Em ordem:
+>             - `tpAmb` – Identificação do Ambiente: 1 - Produção; 2 - Homologação
+>             - `verAplic` – Versão do Aplicativo que recebeu o DPEC
+>             - `cStat` – Código do status da recepção do DPEC
+>             - `xMotivo` – Descrição literal do status da recepção do DPEC
+>             - Um destes (grupo opcional):
+>               - Sequência:
+>                 - `dhRegDPEC` – Data e Hora de registro da DPEC
+>                 - `nRegDPEC` – Número do registro do DPEC
+>                 - `envDPEC` – Declaração Prévia de Emissão em Contingência (recolhido)
+>               - Sequência:
+>                 - `chNFe` – Chave de Acesso da primeira NF-e que causou o erro, se aplicável
+>         - `ds:Signature` (recolhido)
 
 8.6.4 Descrição do Processo de Consulta de DPEC
 
@@ -6557,6 +7298,27 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
+<!-- figura 9452a91c979b -->
+
+> **[Figura, página 144, descrita em texto a partir da imagem]**
+>
+> Tela: Upload DPEC, no Portal Nacional da Nota Fiscal Eletrônica
+>
+> Página do portal para enviar o arquivo da DPEC. Menu do alto: Página Principal, Consultas, Legislação e Documentos, Download, DPEC.
+>
+> Campos:
+>
+> - Arquivo: campo de texto com o botão "Procurar..."
+> - Código impresso ao lado: campo de texto, com a imagem de 4 caracteres à direita (exemplo) e, embaixo dela, "Clique aqui se não conseguir visualizar a imagem."
+>
+> Botões: "Continuar" e "Limpar".
+>
+> Observações:
+>
+> 1. Upload DPEC: (sem texto)
+> 2. Código impresso ao lado: digite os 4 caracteres da imagem. Essa informação ajuda a evitar consultas por programas automáticos, que dificultam a utilização do aplicativo pelos demais contribuintes.
+> 3. Para que a upload funcione corretamente, é necessário que seu navegador esteja habilitado para gravação de "cookies".
+
 8.7.2 Consulta de DPEC por página WEB
 
 O controle de acesso à consulta de DPEC por página WEB será realizado através da exigência do certificado digital do usuário. A verificação da legitimidade da consulta será realizada através da comparação do CNPJ base do certificado digital utilizado com o CNPJ base do emissor da DPEC consultado.
@@ -6570,6 +7332,30 @@ https://hom.nfe.fazenda.gov.br/PORTAL/DPEC/ConsultaDPEC.aspx
 URL da página web para consulta de DPEC do ambiente de produção:
 
 https://www.nfe.fazenda.gov.br/portal/DPEC/ConsultaDPEC.aspx
+
+<!-- figura bea7b71322e1 -->
+
+> **[Figura, página 144, descrita em texto a partir da imagem]**
+>
+> Tela: Consulta DPEC, no Portal Nacional da Nota Fiscal Eletrônica
+>
+> Página do portal para consultar uma DPEC. Menu do alto: Página Principal, Consultas, Legislação e Documentos, Download, DPEC.
+>
+> Campos (marcar um dos dois primeiros):
+>
+> - Número de Registro do DPEC (marcado)
+> - Chave de Acesso NF-e
+> - Código impresso ao lado: campo de texto, com a imagem de 4 caracteres à direita (exemplo) e, embaixo dela, "Clique aqui se não conseguir visualizar a imagem."
+>
+> Botões: "Continuar" e "Limpar".
+>
+> Observações:
+>
+> 1. Consulta DPEC: deve ser informado o número de registro do DPEC ou a chave de acesso da NF-e.
+> 2. Chave de Acesso NF-e: deve ser informado o número de 44 dígitos presentes no DANFE (Documento Auxiliar de Nota Fiscal Eletrônica).
+> 3. Número de Registro do DPEC: deve ser informado o número de 44 dígitos presentes no DANFE (Documento Auxiliar de Nota Fiscal Eletrônica).
+> 4. Código impresso ao lado: digite os 4 caracteres da imagem. Essa informação ajuda a evitar consultas por programas automáticos, que dificultam a utilização do aplicativo pelos demais contribuintes.
+> 5. Para que a consulta funcione corretamente, é necessário que seu navegador esteja habilitado para gravação de "cookies".
 
 Pág. 144 / 216
 
@@ -6658,6 +7444,51 @@ Anexo I – Leiaute da NF-e
 
 Diagrama simplificado dos grupos de informações da NF-e
 
+<!-- figura 92f58091d342 -->
+
+> **[Figura, página 147, descrita em texto a partir da imagem]**
+>
+> Diagrama: XML `NFe` - visão geral dos grupos
+>
+> - `NFe`
+>   - (sequência, em ordem)
+>     - `infNFe`
+>       - (sequência, em ordem)
+>         - `ide`
+>         - `emit`
+>         - `avulsa` (opcional)
+>         - `dest`
+>         - `retirada` (opcional)
+>         - `entrega` (opcional)
+>         - `det` (`1..990`)
+>           - (sequência, em ordem)
+>             - `prod`
+>               - (escolha, um destes; todos opcionais)
+>                 - `veicProd` (opcional)
+>                 - `med` (opcional)
+>                 - `arma` (opcional)
+>                 - `comb` (opcional)
+>             - `imposto`
+>               - (sequência, em ordem)
+>                 - (escolha, um destes)
+>                   - (sequência, em ordem)
+>                     - `ICMS`
+>                     - `IPI` (opcional)
+>                     - `II` (opcional)
+>                   - `ISSQN`
+>                 - `PIS`
+>                 - `PISST` (opcional)
+>                 - `COFINS`
+>                 - `COFINSST` (opcional)
+>         - `total`
+>         - `transp`
+>         - `cobr` (opcional)
+>         - `infAdic` (opcional)
+>         - `exporta` (opcional)
+>         - `compra` (opcional)
+>         - `cana` (opcional)
+>     - `Signature`
+
 Schema XML: nfe_v99.99.xsd
 
 Página 147 de 216
@@ -6678,7 +7509,7 @@ Manual de Orientação – Contribuinte NF-e
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | NF-e |  |
 | 2 |  |  | A02 |  |  | versao |  |  | Versão do leiaute |  |  | A |  |  | A01 |  |  | N |  |  | 1-1 |  |  | 1-4 |  |  | 2 |  |  | Versão do leiaute (v2.0) |  |  |
 | 3 |  |  | A03 |  |  | Id |  |  | Identificador da TAG a ser assinada |  |  | ID |  |  | A01 |  |  | C |  |  | 1-1 |  |  | 47 |  |  |  |  |  | informar a chave de acesso da NF-e precedida do literal „NFe‟, acrescentada a validação do formato (v2.0). |  |  |
-| 4 |  |  | A04 |  |  | pk nItem _ |  |  | regra para que a numeração do item de detalhe da NF-e seja única. |  |  | RC |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  |  |  |  | Regra de validação do item de detalhe da NF-e, campo de controle do Schema XML, o contribuinte não deve se preocupar com o preenchimento deste campo. |  |  |
+| 4 |  |  | A04 |  |  | pk_nItem |  |  | regra para que a numeração do item de detalhe da NF-e seja única. |  |  | RC |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  |  |  |  | Regra de validação do item de detalhe da NF-e, campo de controle do Schema XML, o contribuinte não deve se preocupar com o preenchimento deste campo. |  |  |
 | B - Identificação da Nota Fiscal eletrônica |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | # |  |  |  | ID |  |  | Campo |  |  | Descrição |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocorrência |  |  | tamanho |  |  | Dec |  |  | Observação |  |
 |  | 5 |  |  | B01 |  |  | ide |  |  | Grupo das informações de |  |  | G |  |  | A01 |  |  |  |  |  | 1-1 |  |  |  |  |  |  |  |  |  |  |
@@ -6806,6 +7637,16 @@ Manual de Orientação – Contribuinte NF-e
 | 31 |  |  | C02 |  |  | CNPJ |  |  | CNPJ do emitente |  |  | CE |  |  | C01 |  |  | C |  |  | 1-1 |  |  | 14 |  |  |  |  |  | Informar o CNPJ do emitente. Em se tratando de emissão de NF-e avulsa pelo Fisco, as informações do remetente serão informadas neste grupo. O CNPJ ou CPF deverão ser informados com os zeros não significativos. |  |  |
 | 31a |  |  | C02a |  |  | CPF |  |  | CPF do remetente |  |  | CE |  |  | C01 |  |  | C |  |  | 1-1 |  |  | 11 |  |  |  |  |  |  |  |  |
 
+<!-- figura 9a159813b380 -->
+
+> **[Figura, página 153, descrita em texto a partir da imagem]**
+>
+> Diagrama: Escolha entre CNPJ e CPF
+>
+> - (escolha, um destes)
+>   - `nfe:CNPJ` - Número do CNPJ
+>   - `nfe:CPF` - Número do CPF
+
 Página 153 de 216
 
 
@@ -6891,6 +7732,16 @@ Manual de Orientação – Contribuinte NF-e
 | 71 |  |  | E10 |  |  | cMun |  |  | Código do município |  |  | E |  |  | E05 |  |  | N |  |  | 1-1 |  |  | 7 |  |  |  |  |  | Utilizar a Tabela do IBGE (Anexo IX - Tabela de UF, Município e País). Informar „9999999 „para operações com o exterior. |  |  |
 | 72 |  |  | E11 |  |  | xMun |  |  | Nome do município |  |  | E |  |  | E05 |  |  | C |  |  | 1-1 |  |  | 2-60 |  |  |  |  |  | Informar „EXTERIOR „para operações com o exterior. |  |  |
 
+<!-- figura 9a159813b380 -->
+
+> **[Figura, página 156, descrita em texto a partir da imagem]**
+>
+> Diagrama: Escolha entre CNPJ e CPF
+>
+> - (escolha, um destes)
+>   - `nfe:CNPJ` - Número do CNPJ
+>   - `nfe:CPF` - Número do CPF
+
 Página 156 de 216
 
 
@@ -6933,6 +7784,16 @@ Manual de Orientação – Contribuinte NF-e
 | 84 |  |  | F05 |  |  | xCpl |  |  | Complemento |  |  | E |  |  | F01 |  |  | C |  |  | 0-1 |  |  | 1-60 |  |  |  |  |  |  |  |  |
 | 85 |  |  | F06 |  |  | xBairro |  |  | Bairro |  |  | E |  |  | F01 |  |  | C |  |  | 1-1 |  |  | 1-60 |  |  |  |  |  |  |  |  |
 
+<!-- figura 9a159813b380 -->
+
+> **[Figura, página 158, descrita em texto a partir da imagem]**
+>
+> Diagrama: Escolha entre CNPJ e CPF
+>
+> - (escolha, um destes)
+>   - `nfe:CNPJ` - Número do CNPJ
+>   - `nfe:CPF` - Número do CPF
+
 Página 158 de 216
 
 
@@ -6963,6 +7824,16 @@ Manual de Orientação – Contribuinte NF-e
 | H - Detalhamento de Produtos e Serviços da NF-e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | # |  |  |  | ID |  |  | Campo |  |  | Descrição |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocorrência |  |  | tamanho |  |  | Dec |  |  | Observação |  |
 
+<!-- figura 9a159813b380 -->
+
+> **[Figura, página 159, descrita em texto a partir da imagem]**
+>
+> Diagrama: Escolha entre CNPJ e CPF
+>
+> - (escolha, um destes)
+>   - `nfe:CNPJ` - Número do CNPJ
+>   - `nfe:CPF` - Número do CPF
+
 Página 159 de 216
 
 
@@ -6985,7 +7856,7 @@ Manual de Orientação – Contribuinte NF-e
 | 102 |  |  | I03 |  |  | cEAN |  |  | GTIN (Global Trade Item Number) do produto, antigo código EAN ou código de barras |  |  | E |  |  | I01 |  |  | N |  |  | 1-1 |  |  | 0,8,12,13,14 |  |  |  |  |  | Preencher com o código GTIN-8, GTIN-12, GTIN-13 ou GTIN-14 (antigos códigos EAN, UPC e DUN-14), não informar o conteúdo da TAG em caso de o produto não possuir este código. |  |  |
 | 103 |  |  | I04 |  |  | xProd |  |  | Descrição do produto ou serviço |  |  | E |  |  | I01 |  |  | C |  |  | 1-1 |  |  | 1-120 |  |  |  |  |  |  |  |  |
 | 104 |  |  | I05 |  |  | NCM |  |  | Código NCM com 8 dígitos ou 2 dígitos (gênero) |  |  | E |  |  | I01 |  |  | N |  |  | 1-1 |  |  | 2, 8 |  |  |  |  |  | Código NCM (8 posições), informar o gênero (posição do capítulo do NCM) quando a operação não for de comércio exterior (importação/exportação) ou o produto não seja tributado pelo IPI. Em caso de item de serviço ou item que não tenham produto (Ex. transferência de crédito, crédito do ativo imobilizado, etc.), informar o código 00 (zeros) (v2.0) |  |  |
-| 105 |  |  | I06 |  |  | EXTIPI |  |  | EX TIPI _ |  |  | E |  |  | I01 |  |  | N |  |  | 0-1 |  |  | 2-3 |  |  |  |  |  | Preencher de acordo com o código EX da TIPI. Em caso de serviço, não incluir a TAG. |  |  |
+| 105 |  |  | I06 |  |  | EXTIPI |  |  | EX_TIPI |  |  | E |  |  | I01 |  |  | N |  |  | 0-1 |  |  | 2-3 |  |  |  |  |  | Preencher de acordo com o código EX da TIPI. Em caso de serviço, não incluir a TAG. |  |  |
 | 107 |  |  | I08 |  |  | CFOP |  |  | Código Fiscal de Operações e Prestações |  |  | E |  |  | I01 |  |  | N |  |  | 1-1 |  |  | 4 |  |  |  |  |  | Utilizar Tabela de CFOP. |  |  |
 
 Página 160 de 216
@@ -7167,6 +8038,24 @@ Manual de Orientação – Contribuinte NF-e
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | isto é se ISSQN for informado os |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | grupos ICMS, IPI e II não serão |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | informados e vice-versa (v2.0). |  |
+
+<!-- figura 117e06c7cca8 -->
+
+> **[Figura, página 167, descrita em texto a partir da imagem]**
+>
+> Diagrama: filhos do grupo de impostos do item (caixa com borda vermelha)
+>
+> Em ordem:
+> - um destes:
+>   - grupo (em ordem):
+>     - `ICMS`: Dados do ICMS Normal e ST
+>     - `IPI` (opcional): Dados do IPI
+>     - `II` (opcional): Dados do Imposto de Importação
+>   - `ISSQN`: ISSQN
+> - `PIS`: Dados do PIS
+> - `PISST` (opcional): Dados do PIS Substituição Tributária
+> - `COFINS`: Dados do COFINS
+> - `COFINSST` (opcional): Dados do COFINS da Substituição Tributaria;
 
 Página 167 de 216
 
@@ -7565,6 +8454,24 @@ Manual de Orientação – Contribuinte NF-e
 | 255 |  |  | O11 |  |  | qUnid |  |  | Quantidade total na unidade padrão para tributação (somente para os produtos tributados por unidade) |  |  | CE |  |  | O07 |  |  | N |  |  | 1-1 |  |  | 16 |  |  | 4 |  |  |  |  |  |
 | 256 |  |  | O12 |  |  | vUnid |  |  | Valor por Unidade Tributável |  |  | CE |  |  | O07 |  |  | N |  |  | 1-1 |  |  | 15 |  |  | 4 |  |  |  |  |  |
 
+<!-- figura 0b80c9534969 -->
+
+> **[Figura, página 182, descrita em texto a partir da imagem]**
+>
+> Diagrama: XML `IPITrib`
+>
+> - `IPITrib`
+>   - (sequência, em ordem)
+>     - `CST` - Código da Situação Tributária do IPI: 00-Entrada com recuperação de crédito; 49 - Outras entradas; 50-Saída tributada; 99-Outras saídas
+>     - (escolha, um destes)
+>       - (sequência, em ordem)
+>         - `vBC` - Valor da BC do IPI
+>         - `pIPI` - Alíquota do IPI
+>       - (sequência, em ordem)
+>         - `qUnid` - Quantidade total na unidade padrão para tributação
+>         - `vUnid` - Valor por Unidade Tributável. Informar o valor do imposto Pauta por unidade de medida.
+>     - `vIPI` - Valor do IPI
+
 Página 182 de 216
 
 
@@ -7610,6 +8517,28 @@ Manual de Orientação – Contribuinte NF-e
 | 269 |  |  | Q06 |  |  | CST |  |  | Código de Situação Tributária do PIS |  |  | E |  |  | Q02 |  |  | N |  |  | 1-1 |  |  | 2 |  |  |  |  |  | 01 – Operação Tributável (base de cálculo = valor da operação alíquota normal (cumulativo/não cumulativo)); 02 - Operação Tributável (base de cálculo = valor da operação (alíquota diferenciada)); |  |  |
 | 270 |  |  | Q07 |  |  | vBC |  |  | Valor da Base de Cálculo do PIS |  |  | E |  |  | Q02 |  |  | N |  |  | 1-1 |  |  | 15 |  |  | 2 |  |  |  |  |  |
 | 271 |  |  | Q08 |  |  | pPIS |  |  | Alíquota do PIS (em percentual) |  |  | E |  |  | Q02 |  |  | N |  |  | 1-1 |  |  | 5 |  |  | 2 |  |  |  |  |  |
+
+<!-- figura b473e356eab9 -->
+
+> **[Figura, página 184, descrita em texto a partir da imagem]**
+>
+> Diagrama: grupo PIS da NF-e e os códigos de situação tributária de cada subgrupo
+>
+> - `nfe:PIS`: Dados do PIS. Filhos, um destes:
+>   - `nfe:PISAliq`: Código de Situação Tributária do PIS.
+>     - 01 – Operação Tributável - Base de Cálculo = Valor da Operação Alíquota Normal (Cumulativo/Não Cumulativo);
+>     - 02 - Operação Tributável - Base de Calculo = Valor da Operação (Alíquota Diferenciada);
+>   - `nfe:PISQtde`: Código de Situação Tributária do PIS.
+>     - 03 - Operação Tributável - Base de Calculo = Quantidade Vendida x Alíquota por Unidade de Produto;
+>   - `nfe:PISNT`: Código de Situação Tributária do PIS.
+>     - 04 - Operação Tributável - Tributação Monofásica - (Alíquota Zero);
+>     - 05 - Operação Tributável - Substituição Tributaria;
+>     - 06 - Operação Tributável - Alíquota Zero;
+>     - 07 - Operação Isenta da contribuição;
+>     - 08 - Operação Sem Incidência da contribuição;
+>     - 09 - Operação com suspensão da contribuição;
+>   - `nfe:PISOutr`: Código de Situação Tributária do PIS.
+>     - 99 - Outras Operações.
 
 Página 184 de 216
 
@@ -7671,6 +8600,20 @@ Manual de Orientação – Contribuinte NF-e
 | 289 |  |  | R03 |  |  | pPIS |  |  | Alíquota do PIS (em percentual) |  |  | CE |  |  | R01 |  |  | N |  |  | 1-1 |  |  | 5 |  |  | 2 |  |  |  |  |  |
 | 290 |  |  | R04 |  |  | qBCProd |  |  | Quantidade Vendida |  |  | CE |  |  | R01 |  |  | N |  |  | 1-1 |  |  | 16 |  |  | 0-4 |  |  |  |  |  |
 
+<!-- figura 600cc329eb36 -->
+
+> **[Figura, página 187, descrita em texto a partir da imagem]**
+>
+> Diagrama: XML - cálculo do PIS por percentual ou por quantidade
+>
+> - (escolha, um destes)
+>   - (sequência, em ordem)
+>     - `vBC` - Valor da BC do PIS
+>     - `pPIS` - Alíquota do PIS (em percentual)
+>   - (sequência, em ordem)
+>     - `qBCProd` - Quantidade Vendida
+>     - `vAliqProd` - Alíquota do PIS (em reais)
+
 Página 187 de 216
 
 
@@ -7686,6 +8629,20 @@ Manual de Orientação – Contribuinte NF-e
 | 292 |  |  | R06 |  |  | vPIS |  |  | Valor do PIS |  |  | E |  |  | R01 |  |  | N |  |  | 1-1 |  |  | 15 |  |  | 2 |  |  |  |  |  |
 | S – COFINS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | # |  |  | ID |  |  | Campo |  |  | Descrição |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocorrência |  |  | tamanho |  |  | Dec |  |  | Observação |  |
+
+<!-- figura 600cc329eb36 -->
+
+> **[Figura, página 188, descrita em texto a partir da imagem]**
+>
+> Diagrama: XML - cálculo do PIS por percentual ou por quantidade
+>
+> - (escolha, um destes)
+>   - (sequência, em ordem)
+>     - `vBC` - Valor da BC do PIS
+>     - `pPIS` - Alíquota do PIS (em percentual)
+>   - (sequência, em ordem)
+>     - `qBCProd` - Quantidade Vendida
+>     - `vAliqProd` - Alíquota do PIS (em reais)
 
 Página 188 de 216
 
@@ -7705,6 +8662,28 @@ Manual de Orientação – Contribuinte NF-e
 |  | 294 |  |  | S02 |  |  | COFINSAliq |  |  | Grupo de COFINS tributado pela |  |  | CG |  |  | S01 |  |  |  |  |  | 1-1 |  |  |  |  |  |  |  |  | CST = 01 ou 02 |  |
 |  |  |  |  |  |  |  |  |  |  | alíquota |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 295 |  |  | S06 |  |  | CST |  |  | Código de Situação Tributária da COFINS |  |  | E |  |  | S02 |  |  | N |  |  | 1-1 |  |  | 2 |  |  |  |  |  | 01 – Operação Tributável (base de cálculo = valor da operação alíquota normal (cumulativo/não cumulativo)); 02 - Operação Tributável (base de cálculo = valor da operação (alíquota diferenciada)); |  |  |
+
+<!-- figura 0c9b09e93248 -->
+
+> **[Figura, página 189, descrita em texto a partir da imagem]**
+>
+> Diagrama: grupo COFINS da NF-e e os códigos de situação tributária de cada subgrupo
+>
+> - `nfe:COFINS`: Dados do COFINS. Filhos, um destes:
+>   - `nfe:COFINSAliq`: Código de Situação Tributária do COFINS.
+>     - 01 – Operação Tributável - Base de Cálculo = Valor da Operação Alíquota Normal (Cumulativo/Não Cumulativo);
+>     - 02 - Operação Tributável - Base de Calculo = Valor da Operação (Alíquota Diferenciada);
+>   - `nfe:COFINSQtde`: Código de Situação Tributária do COFINS.
+>     - 03 - Operação Tributável - Base de Calculo = Quantidade Vendida x Alíquota por Unidade de Produto;
+>   - `nfe:COFINSNT`: Código de Situação Tributária do COFINS.
+>     - 04 - Operação Tributável - Tributação Monofásica - (Alíquota Zero);
+>     - 05 - Operação Tributável - Substituição Tributaria;
+>     - 06 - Operação Tributável - Alíquota Zero;
+>     - 07 - Operação Isenta da contribuição;
+>     - 08 - Operação Sem Incidência da contribuição;
+>     - 09 - Operação com suspensão da contribuição;
+>   - `nfe:COFINSOutr`: Código de Situação Tributária do COFINS.
+>     - 99 - Outras Operações.
 
 Página 189 de 216
 
@@ -8113,6 +9092,23 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
+<!-- figura 5b1da4b783ad -->
+
+> **[Figura, página 203, descrita em texto a partir da imagem]**
+>
+> Diagrama: Exemplo de notação de um schema XML
+>
+> `E` (elemento raiz do exemplo):
+>
+> - attributes: `A`, `ID`
+> - sequência (em ordem):
+>   - `E`
+>   - `G`, com sequência: `E`, `E`
+>   - **um destes**:
+>     - `CE`
+>     - `CG`, com sequência: `E`, `E`
+> - constraints: keyref `RC` (campo "refer" vazio)
+
 A - indica que o campo é um atributo do Elemento anterior;
 
 E - indica que o campo é um Elemento;
@@ -8238,6 +9234,28 @@ Manual de Orientação - Contribuinte
 
 Anexo II – DANFE Tamanho A-4 em Modo Retrato, Folhas Soltas
 
+<!-- figura 51f7c816e359 -->
+
+> **[Figura, página 206, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE (retrato)
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto**: "RECEBEMOS DE (RAZÃO SOCIAL DO EMITENTE), OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO."; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; à direita: NF-e, Nº, SÉRIE:. Separado por linha de corte.
+> 2. **Cabeçalho**: LOGO; identificação do Emitente (Nome ou Razão Social, Endereço, bairro, município, UF, Telefone/Fax e CEP); quadro DANFE ("DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA", 0 - ENTRADA / 1 - SAÍDA com quadrado, Nº, SÉRIE, FOLHA); à direita, área em branco (topo), CHAVE DE ACESSO e outra área em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE**: NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA DA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA SAÍDA.
+> 6. **FATURA / DUPLICATA** (área em branco).
+> 7. **CÁLCULO DO IMPOSTO**: BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS**: NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CALC. ICMS; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN**: INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS**: INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Pág. 206 / 216
 
 
@@ -8248,6 +9266,28 @@ Nota Fiscal Eletrônica
 Manual de Orientação - Contribuinte
 
 Anexo III – DANFE Tamanho A-4 em Modo Retrato, Formulário Contínuo
+
+<!-- figura 244e15652d0f -->
+
+> **[Figura, página 207, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE retrato em formulário contínuo
+>
+> Folha com remalina (furos) nas duas laterais. Blocos de cima para baixo:
+>
+> 1. **Canhoto:** "RECEBEMOS DE (RAZÃO SOCIAL DO EMITENTE), OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; à direita "NF-e", Nº, SÉRIE.
+> 2. **Identificação:** LOGO; "Identificação do Emitente (Nome ou Razão Social, Endereço, bairro, município, UF, Telefone/Fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco (para código de barras), CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA DA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA SAÍDA.
+> 6. **FATURA / DUPLICATA.**
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
 
 Pág. 207 / 216
 
@@ -8260,6 +9300,28 @@ Manual de Orientação - Contribuinte
 
 Anexo IV – DANFE Tamanho A-4 em Modo Paisagem, Folhas Soltas
 
+<!-- figura 6e4845176a7b -->
+
+> **[Figura, página 208, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE paisagem
+>
+> A folha é mostrada girada 90 graus. Blocos, na ordem de leitura:
+>
+> 1. **Canhoto** (faixa vertical na margem esquerda): "RECEBEMOS DE RAZÃO SOCIAL DO EMITENTE, OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; "NOTA FISCAL Nº".
+> 2. **Identificação:** LOGOTIPO; "Identificação do emitente (nome ou razão social, endereço, bairro, município, UF, telefone/fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DE NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco, CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA ENTRADA / SAÍDA.
+> 6. **FATURA** (faixa em branco).
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; BASE CÁLC. ICMS SUBST. TRIB.; VALOR ICMS SUBST. TRIB.; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
+
 Pág. 208 / 216
 
 
@@ -8270,6 +9332,28 @@ Nota Fiscal Eletrônica
 Manual de Orientação - Contribuinte
 
 Anexo V – DANFE Tamanho A-4 em Modo Paisagem, Formulário Contínuo
+
+<!-- figura 36277b61f04b -->
+
+> **[Figura, página 209, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE paisagem em formulário contínuo
+>
+> Folha com remalina (furos) em duas bordas (no alto e embaixo da imagem). A folha é mostrada girada 90 graus. Blocos, na ordem de leitura:
+>
+> 1. **Canhoto** (faixa vertical na margem esquerda): "RECEBEMOS DE RAZÃO SOCIAL DO EMITENTE, OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; "NOTA FISCAL Nº".
+> 2. **Identificação:** LOGOTIPO; "Identificação do emitente (nome ou razão social, endereço, bairro, município, UF, telefone/fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DE NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco, CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA ENTRADA / SAÍDA.
+> 6. **FATURA** (faixa em branco).
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; BASE CÁLC. ICMS SUBST. TRIB.; VALOR ICMS SUBST. TRIB.; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
 
 Pág. 209 / 216
 
@@ -8607,6 +9691,8 @@ Exemplo de codificação:
 | Chile |  |  | 1589 |  |  | Itália |  |  | 3867 |  |  | Coréia, República da, |  | 1902 |  |  |
 | Paraguai |  |  | 5860 |  |  | Portugal |  |  | 6076 |  |  | Formosa |  | 1619 |  |  |
 | Uruguai |  |  | 8451 |  |  | Reino Unido |  |  | 6289 |  |  | Japão |  | 3999 |  |  |
+
+3.1. Validação do Código de País
 
 Composição do Código de País:
 

@@ -28,47 +28,51 @@ Versão 2.7
 
 Outubro de 2025
 
-Histórico de Versões Data Versão Descrição 13/06/2018 1.3.03 - inclusão URL para os dois ambientes em a) Dados para a chamada ao Webservice de Envio de Lote de Eventos - inclusão do item Recuperação do RECIBO DE ENTREGA do evento. - inclusão do item Retorno dos eventos totalizadores - alterado item Dados para a chamada ao Webservice de Consulta Evento de Fechamento. - inclusão do item b.2) consulta do evento de fechamento (R-2099) - inclusão do item Comportamento sistêmico para controle do ID dos eventos - alteração de descrição em campo tpAmb, tag ideEvento - inclusão de orientação de URL dos dois ambientes em item URL dos Web Services - inclusão do item Visão Global
+Histórico de Versões
 
-20/11/2018 1.04.00 - Inclusão dos itens ‘WebService de Consulta de Recibo de Entrega do Evento’ (R1000,R-1070,R-2010,R-2020,R-2030,R-2040,R-2050,R-2060,R-2098,R-2099,R-3010)
+| Data | Versão | Descrição |
+| --- | --- | --- |
+| 13/06/2018 | 1.3.03 | - inclusão URL para os dois ambientes em a) Dados para a chamada ao Webservice de |
+|  |  | Envio de Lote de Eventos |
+|  |  | - inclusão do item Recuperação do RECIBO DE ENTREGA do evento. |
+|  |  | - inclusão do item Retorno dos eventos totalizadores |
+|  |  | - alterado item Dados para a chamada ao Webservice de Consulta Evento de Fechamento. |
+|  |  | - inclusão do item b.2) consulta do evento de fechamento (R-2099) |
+|  |  | - inclusão do item Comportamento sistêmico para controle do ID dos eventos |
+|  |  | - alteração de descrição em campo tpAmb, tag ideEvento |
+|  |  | - inclusão de orientação de URL dos dois ambientes em item URL dos Web Services |
+|  |  | - inclusão do item Visão Global |
+| 20/11/2018 | 1.04.00 | - Inclusão dos itens ‘WebService de Consulta de Recibo de Entrega do Evento’ (R- |
+|  |  | 1000,R-1070,R-2010,R-2020,R-2030,R-2040,R-2050,R-2060,R-2098,R-2099,R-3010) |
+| 19/04/2021 | 1.05.01 | - Alteração da versão dos schemas para 1.05.01; |
+|  |  | - Alteração do Item Alteração no nome do serviço de consulta ao R-5011 |
+|  |  | - Alteração do Item Alteração nos nomes dos parâmetros utilizados para a chamada ao |
+|  |  | serviço de consulta ao R-5011 |
+|  |  | - Inclusão no Item Identificação da Escrituração enviada para a DCTF |
+|  |  | - Inclusão do item WebService de Consulta a Recibo de Entrega do Evento R-2055 |
+| 24/10/2022 | 2.0 | - Geração da versão unificada do manual anterior (transmissão síncrona) com as novas |
+|  |  | informações para transmissão assíncrona (especialmente da família 4000) |
+|  |  | - Adicionados itens relacionados a transmissão de lotes no modelo assíncrono. |
+|  |  | - Simplificação dos itens e melhorias diversas na redação. |
+| 03/02/2023 | 2.1 | - Atualização itens 5.4 e 7.2 relativos aos retornos HTTP esperados nas novas APIs do |
+|  |  | modelo assíncrono. |
+|  |  | - Atualização item “9.Consulta Recibo Evento”, adicionando a nova API REST para |
+|  |  | consultas dos recibo de entrega dos eventos. |
+| 08/02/2023 | 2.2 | - Atualização item “9.2”, para os novos endpoints de consulta a recibo de eventos da série |
+|  |  | R-4000 |
+| 01/08/2023 | 2.3 | - Atualização item “3.6”, relativo a assinatura digital para certificados de raiz ICP Brasil |
+|  |  | V10 |
+|  |  | - Atualização URLs produção das APIs de envio e consulta do modelo assíncrono. |
+|  |  | - Atualização dos principais códigos de retorno HTTP e seu significado para as novas APIs |
+|  |  | do modelo assíncrono. |
+| 27/12/2023 | 2.4 | - Atualização de informações sobre o protocolo TLS 1.2 e cifras criptográficas (item 3.4.1) |
+|  |  | - Ajuste na orientação para tratamento dos erros HTTP 500 |
+| 14/05/2024 | 2.5 | - Atualização de url para consulta de recibos para produção |
+| 26/02/2025 | 2.6 | - Limitação da quantidade de eventos possíveis de serem recebidos com sucesso no |
+|  |  | ambiente de Produção Restrita, e tempo de guarda dos dados neste ambiente (itens 11.2 e |
+|  |  | 11.3). |
 
-19/04/2021 1.05.01 - Alteração da versão dos schemas para 1.05.01; - Alteração do Item Alteração no nome do serviço de consulta ao R-5011 - Alteração do Item Alteração nos nomes dos parâmetros utilizados para a chamada ao serviço de consulta ao R-5011 - Inclusão no Item Identificação da Escrituração enviada para a DCTF - Inclusão do item WebService de Consulta a Recibo de Entrega do Evento R-2055 - Geração da versão unificada do manual anterior (transmissão síncrona) com as novas informações para transmissão assíncrona (especialmente da família 4000) - Adicionados itens relacionados a transmissão de lotes no modelo assíncrono. - Simplificação dos itens e melhorias diversas na redação. - Atualização itens 5.4 e 7.2 relativos aos retornos HTTP esperados nas novas APIs do modelo assíncrono. - Atualização item “9.Consulta Recibo Evento”, adicionando a nova API REST para consultas dos recibo de entrega dos eventos. - Atualização item “9.2”, para os novos endpoints de consulta a recibo de eventos da série R-4000
-
-24/10/2022
-
-2.0
-
-03/02/2023
-
-2.1
-
-08/02/2023
-
-2.2
-
-01/08/2023
-
-2.3
-
-- Atualização item “3.6”, relativo a assinatura digital para certificados de raiz ICP Brasil V10 - Atualização URLs produção das APIs de envio e consulta do modelo assíncrono. - Atualização dos principais códigos de retorno HTTP e seu significado para as novas APIs do modelo assíncrono.
-
-27/12/2023
-
-2.4
-
-- Atualização de informações sobre o protocolo TLS 1.2 e cifras criptográficas (item 3.4.1) - Ajuste na orientação para tratamento dos erros HTTP 500
-
-14/05/2024
-
-2.5
-
-- Atualização de url para consulta de recibos para produção
-
-26/02/2025
-
-2.6
-
-- Limitação da quantidade de eventos possíveis de serem recebidos com sucesso no ambiente de Produção Restrita, e tempo de guarda dos dados neste ambiente (itens 11.2 e 11.3).
+2
 
 01/10/2025
 
@@ -118,153 +122,97 @@ Estabelece que o XSD é de um evento da EFD-REINF. Identificação do tipo do ev
 
 A imagem abaixo ilustra a estrutura básica de um evento:
 
-tag:
-
-REINF
-
-descrição:
-
-Tag raiz do documento da EFD-REINF
-
-obrigatório? Sim ocorrência
-
-Única
-
-campo
-
-obrigatoriedade ocorrência valores válidos
-
-xmlns
-
-obrigatório
-
-tag:
-
-evtInfoContri
-
-descrição:
-
-Tag que identifica o tipo do evento (O nome dessa tag está presente também no namespace do Xsd da estrutura do evento).
-
-Namespace
-
-descrição Namespace do Xsd que representa o leiaute do tipo do evento.
-
-Em cada tipo de evento essa tag tem um nome específico. obrigatório? Sim ocorrência
-
-Única
-
-campo
-
-obrigatoriedade ocorrência valores válidos
-
-Id
-
-obrigatório
-
-tag:
-
-ideEvento
-
-descrição:
-
-Contém informações gerais do evento.
-
-descrição Identificação única do evento.
-
-obrigatório? Sim ocorrência
-
-Única
-
-campo
-
-obrigatoriedade ocorrência valores válidos
-
-tpAmb
-
-obrigatório
-
-1=Produção; 2=Pré-produção
-
-descrição Identificação do ambiente para o qual o evento está sendo transmitido. OBSERVAÇÃO: Não basta informar o código para encaminhar para o ambiente desejado (produção / produção restrita). É necessário utilizar a URL correspondente ao ambiente informado em tpAmb.
-
-procEmi
-
-obrigatório
-
-1 - Aplicativo do contribuinte;
-
-Origem do documento.
-
-2 - Aplicativo governamental. verProc
-
-obrigatório
-
-Versão do aplicativo emissor do evento.
-
-tag:
-
-ideContri
-
-descrição:
-
-Contém identificação e informações do contribuinte.
-
-obrigatório? Sim ocorrência
-
-Única
-
-campo
-
-obrigatoriedade ocorrência valores válidos
-
-tpInsc
-
-obrigatório
-
-1 – CNPJ; 2 – CPF
-
-nrInsc
-
-obrigatório
-
-descrição Contém o tipo de inscrição do contribuinte. Contém o número de inscrição do
-
-contribuinte.
-
-tag:
-
-infoContri
-
-descrição:
-
-Identificação da operação (inclusão, alteração ou exclusão) e das respectivas informações do contribuinte. Em cada tipo de evento essa "tag" tem um nome específico.
-
-obrigatório? Sim ocorrência
-
-Única
-
-tag:
-
-Signature
-
-descrição:
-
-Contém a assinatura do evento.
-
-obrigatório? Obrigatório ocorrência
-
-Única
-
-Observações: O padrão de assinatura do evento está descrito no item “3.7. Padrão de Assinatura Digital”
-
-Identificação do evento Cada evento da EFD-REINF possui uma identificação única, gerada pelo próprio declarante, conforme o padrão abaixo: Campo Fixo ID
-
-Parte Numérica Conforme regra de formação abaixo: T - Tipo de Inscrição do Contribuinte (1 - CNPJ; 2 - CPF); NNNNNNNNNNNNNN - Número do CNPJ ou CPF do empregador - Completar com zeros à direita; AAAAMMDD - Ano, mês e dia da geração do evento; HHMMSS - Hora, minuto e segundo da geração do evento;
-
-2 posições
-
-QQQQQ - Número sequencial da chave. Incrementar somente quando ocorrer geração de eventos na mesma data/hora. 34 posições 10
+<!-- figura 1d8489f7ea00 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Diagrama: XSD do evento evtInfoContri (EFD-Reinf)
+>
+> - `Reinf` (sequence, em ordem):
+>   - `evtInfoContri`:
+>     - `@id` (atributo, xs:ID)
+>     - sequence (em ordem):
+>       - `ideEvento` (sequence):
+>         - `tpAmb` (xs:unsignedInt)
+>         - `procEmi` (xs:unsignedInt)
+>         - `verProc` (xs:string)
+>       - `ideContri` (sequence):
+>         - `tpInsc` (xs:unsignedInt)
+>         - `nrInsc` (xs:string)
+>       - `infoContri` (sequence, choice: um destes):
+>         - `inclusao` [0..1]
+>         - `alteracao` [0..1]
+>         - `exclusao` [0..1]
+>   - `ds:Signature` (ds:SignatureType)
+
+|  | tag: |  | REINF |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | descrição: |  | Tag raiz do documento da EFD-REINF |  |  |  |  |  |  |  |  |  |  |  |
+|  | obrigatório? |  | Sim |  |  |  |  |  |  |  |  |  |  |  |
+|  | ocorrência |  | Única |  |  |  |  |  |  |  |  |  |  |  |
+|  | campo |  |  | obrigatoriedade |  |  | ocorrência |  |  | valores válidos |  |  | descrição |  |
+| xmlns |  |  | obrigatório |  |  | 1 |  |  | Namespace |  |  | Namespace do Xsd que representa o leiaute do tipo do evento. |  |  |
+
+|  | tag: |  | evtInfoContri |
+| --- | --- | --- | --- |
+|  | descrição: |  | Tag que identifica o tipo do evento (O nome dessa tag está presente também no namespace do Xsd da estrutura do evento). Em cada tipo de evento essa tag tem um nome específico. |
+|  | obrigatório? |  | Sim |
+|  | ocorrência |  | Única |
+
+8
+
+|  | campo |  |  | obrigatoriedade |  |  | ocorrência |  |  | valores válidos | descrição |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Id |  |  | obrigatório |  |  | 1 |  |  | - |  | Identificação única do evento. |  |
+
+|  | tag: |  | ideEvento |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | descrição: |  | Contém informações gerais do evento. |  |  |  |  |  |  |  |  |  |
+|  | obrigatório? |  | Sim |  |  |  |  |  |  |  |  |  |
+|  | ocorrência |  | Única |  |  |  |  |  |  |  |  |  |
+|  | campo |  |  | obrigatoriedade |  |  | ocorrência |  |  | valores válidos | descrição |  |
+| tpAmb |  |  | obrigatório |  |  | 1 |  |  | 1=Produção; 2=Pré-produção |  | Identificação do ambiente para o qual o evento está sendo transmitido. OBSERVAÇÃO: Não basta informar o código para encaminhar para o ambiente desejado (produção / produção restrita). É necessário utilizar a URL correspondente ao ambiente informado em tpAmb. |  |
+| procEmi |  |  | obrigatório |  |  | 1 |  |  | 1 - Aplicativo do contribuinte; 2 - Aplicativo governamental. |  | Origem do documento. |  |
+| verProc |  |  | obrigatório |  |  | 1 |  |  | - |  | Versão do aplicativo emissor do evento. |  |
+
+|  | tag: |  | ideContri |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | descrição: |  | Contém identificação e informações do contribuinte. |  |  |  |  |  |  |  |  |  |
+|  | obrigatório? |  | Sim |  |  |  |  |  |  |  |  |  |
+|  | ocorrência |  | Única |  |  |  |  |  |  |  |  |  |
+|  | campo |  |  | obrigatoriedade |  |  | ocorrência |  |  | valores válidos | descrição |  |
+| tpInsc |  |  | obrigatório |  |  | 1 |  |  | 1 – CNPJ; 2 – CPF |  | Contém o tipo de inscrição do contribuinte. |  |
+| nrInsc |  |  | obrigatório |  |  | 1 |  |  | - |  | Contém o número de inscrição do |  |
+
+9
+
+|  |  |  |  | contribuinte. |
+| --- | --- | --- | --- | --- |
+
+|  | tag: | infoContri |
+| --- | --- | --- |
+|  | descrição: | Identificação da operação (inclusão, alteração ou exclusão) e das respectivas informações do contribuinte. Em cada tipo de evento essa "tag" tem um nome específico. |
+|  | obrigatório? | Sim |
+|  | ocorrência | Única |
+
+|  | tag: | Signature |  |
+| --- | --- | --- | --- |
+|  | descrição: | Contém a assinatura do evento. |  |
+|  | obrigatório? | Obrigatório |  |
+|  | ocorrência | Única |  |
+|  | Observações: |  |  |
+| O padrão de assinatura do evento está descrito no item “3.7. Padrão de Assinatura Digital” |  |  |  |
+
+Identificação do evento
+
+Cada evento da EFD-REINF possui uma identificação única, gerada pelo próprio declarante, conforme o padrão abaixo:
+
+|  | Campo Fixo | Parte Numérica |  |
+| --- | --- | --- | --- |
+| ID |  | Conforme regra de formação abaixo: T - Tipo de Inscrição do Contribuinte (1 - CNPJ; 2 - CPF); NNNNNNNNNNNNNN - Número do CNPJ ou CPF do empregador - Completar com zeros à direita; AAAAMMDD - Ano, mês e dia da geração do evento; HHMMSS - Hora, minuto e segundo da geração do evento; QQQQQ - Número sequencial da chave. Incrementar somente quando ocorrer geração de eventos na mesma data/hora. |  |
+| 2 posições |  | 34 posições |  |
+
+10
 
 Exemplo: ID2333901700001892014020213424700001. (36 posições)
 
@@ -350,21 +298,40 @@ VI – A verificação da correção do número único do processo deve ser real
 
 14
 
-Um arquivo XML poderá ter uma única declaração <?xml version="1.0" encoding="UTF8"?>. Mesmo nas situações em que um documento XML contenha outros documentos XML, como ocorre no documento de Lotes de Eventos, deve-se atentar para que exista uma única declaração no início do documento. Os caracteres especiais abaixo quando forem inseridos como dado de conteúdo deverão ser substituídos pelos seus respectivos caracteres de escape conforme detalhado a seguir:
+Um arquivo XML poderá ter uma única declaração &lt;?xml version="1.0" encoding="UTF- 8"?&gt;. Mesmo nas situações em que um documento XML contenha outros documentos XML, como ocorre no documento de Lotes de Eventos, deve-se atentar para que exista uma única declaração no início do documento.
 
-Caractere > (sinal de maior)
+Os caracteres especiais abaixo quando forem inseridos como dado de conteúdo deverão ser substituídos pelos seus respectivos caracteres de escape conforme detalhado a seguir:
 
-Escape &gt;
-
-< (sinal de menor) & (e comercial)
-
-&lt; &amp;
+|  | Caractere |  |  | Escape |  |
+| --- | --- | --- | --- | --- | --- |
+| &gt; (sinal de maior) |  |  | &amp;gt; |  |  |
+| &lt; (sinal de menor) |  |  | &amp;lt; |  |  |
+| &amp; (e comercial) |  |  | &amp;amp; |  |  |
 
 Demais caracteres especiais não são aceitos como informação relativa a conteúdo.
 
-3.2. Declaração namespace Cada evento XML deverá ter uma única declaração de namespace no elemento raiz do evento, conforme tipo do evento, com o seguinte padrão: <REINF xmlns="http://www.reinf.esocial.gov.br/schemas/[NOME_DO_EVENTO]/[VERSAO] " >
+3.2. Declaração namespace
 
-O trecho [NOME_DO_EVENTO] deve ser substituído pelo nome do evento enviado, conforme o leiaute vigente da EFD-REINF. Não é permitido o uso de declaração de namespace diferente do padrão estabelecido. O trecho referente à versão do leiaute ([VERSAO]) deve ser atualizado sempre que necessário, quando houver atualizações do Schema .xsd. A declaração do namespace da assinatura digital deverá ser realizada na própria tag <Signature>, conforme exemplo abaixo: <Reinf xmlns="http://www.reinf.esocial.gov.br/schemas/[NOME_DO_EVENTO]/[VERSAO] "> <!-- Xml do Evento --> <Signature xmlns="http://www.w3.org/2000/09/xmldsig#"> <.../> </Signature> </Reinf>
+Cada evento XML deverá ter uma única declaração de namespace no elemento raiz do evento, conforme tipo do evento, com o seguinte padrão:
+
+|  | &lt;REINF xmlns="http://www.reinf.esocial.gov.br/schemas/[NOME_DO_EVENTO]/[VERSAO] " &gt; |  |
+| --- | --- | --- |
+
+O trecho [NOME_DO_EVENTO] deve ser substituído pelo nome do evento enviado, conforme o leiaute vigente da EFD-REINF. Não é permitido o uso de declaração de namespace diferente do padrão estabelecido. O trecho referente à versão do leiaute ([VERSAO]) deve ser atualizado sempre que necessário, quando houver atualizações do Schema .xsd.
+
+A declaração do namespace da assinatura digital deverá ser realizada na própria tag &lt;Signature&gt;, conforme exemplo abaixo:
+
+|  | &lt;Reinf xmlns="http://www.reinf.esocial.gov.br/schemas/[NOME_DO_EVENTO]/[VERSAO] |  | "&gt; |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | &lt;!-- Xml do Evento --&gt; |  |  |  |  |
+
+&lt;Signature xmlns="http://www.w3.org/2000/09/xmldsig#"&gt;
+
+&lt;.../&gt;
+
+&lt;/Signature&gt;
+
+&lt;/Reinf&gt;
 
 15
 
@@ -428,139 +395,118 @@ As informações necessárias à identificação do assinante estão presentes d
 
 O procedimento de validação da assinatura digital adotado pelo sistema EFD-REINF é: 1. extrair a chave pública do certificado; 2. verificar o prazo de validade do certificado utilizado; 20
 
-3. montar e validar a cadeia de confiança dos certificados validando também a LCR (Lista de Certificados Revogados) de cada certificado da cadeia; 4. validar o uso da chave utilizada (assinatura digital) de forma a aceitar certificados somente do tipo A (não serão aceitos certificados do tipo S); 5. garantir que o certificado utilizado é de um usuário final e não de uma autoridade certificadora; 6. adotar as regras definidas pelo RFC 3280 para as LCR e cadeia de confiança; 7. validar a integridade de todas as LCR utilizadas pelo sistema; 8. validar datas inicial e final do prazo de validade de cada LCR utilizada.
+3. montar e validar a cadeia de confiança dos certificados validando também a LCR (Lista de Certificados Revogados) de cada certificado da cadeia;
 
-4. Envio de Lote – modelo assíncrono A princípio para os lotes no modelo assíncrono a quantidade máxima será de 50 (cinquenta) eventos. Essa quantidade poderá ser alterada durante os testes e até o efetivo início da recepção em produção. Neste caso o manual será atualizado. A comunicação será baseada em API’s REST. O meio físico de comunicação utilizado será a internet, com o uso do protocolo HTTPS (TLS), com autenticação mútua, que além de garantir um duto de comunicação seguro na internet, permite a identificação do servidor e do cliente através de certificados digitais. Caso seja necessário transmitir vários eventos em sequência sugere-se a utilização de conexão HTTPS persistente, conforme estabelecido na versão 1.1 do protocolo HTTP, evitando assim fechar e reestabelecer a conexão HTTPS para cada evento enviado.
+4. validar o uso da chave utilizada (assinatura digital) de forma a aceitar certificados somente do tipo A (não serão aceitos certificados do tipo S);
+
+5. garantir que o certificado utilizado é de um usuário final e não de uma autoridade certificadora;
+
+6. adotar as regras definidas pelo RFC 3280 para as LCR e cadeia de confiança;
+
+7. validar a integridade de todas as LCR utilizadas pelo sistema;
+
+8. validar datas inicial e final do prazo de validade de cada LCR utilizada.
+
+4. Envio de Lote – modelo assíncrono
+
+A princípio para os lotes no modelo assíncrono a quantidade máxima será de 50 (cinquenta) eventos. Essa quantidade poderá ser alterada durante os testes e até o efetivo início da recepção em produção. Neste caso o manual será atualizado.
+
+A comunicação será baseada em API’s REST.
+
+O meio físico de comunicação utilizado será a internet, com o uso do protocolo HTTPS (TLS), com autenticação mútua, que além de garantir um duto de comunicação seguro na internet, permite a identificação do servidor e do cliente através de certificados digitais.
+
+Caso seja necessário transmitir vários eventos em sequência sugere-se a utilização de conexão HTTPS persistente, conforme estabelecido na versão 1.1 do protocolo HTTP, evitando assim fechar e reestabelecer a conexão HTTPS para cada evento enviado.
 
 4.1. API envio lote modelo assíncrono
 
-Método HTTP
+|  | Método HTTP |  | POST |
+| --- | --- | --- | --- |
+|  | Body / Media Type |  | application/xml |
+|  | Requer Certificado |  | Sim |
+|  | de Cliente? |  |  |
+|  | Schema Envio |  | envioLoteEventosAssincrono-v1_00_00.xsd |
+|  | Schema Retorno |  | retornoLoteEventosAssincrono-v1_00_00.xsd |
+| URL |  |  | Ambiente de Produção: https://reinf.receita.economia.gov.br/recepcao/lotes |
 
-POST
+21
 
-Body / Media Type
+|  | Ambiente de Produção Restrita: https://pre-reinf.receita.economia.gov.br/recepcao/lotes |
+| --- | --- |
+| Documentação Swagger | (Será disponibilizada somente em produção restrita) https://pre-reinf.receita.economia.gov.br/recepcao/swagger/index.html |
 
-application/xml
+4.2. Protocolo de Recebimento do Lote Assíncrono
 
-Requer Certificado de Cliente?
+Para cada lote assíncrono recebido a EFD-REINF retornará um número de protocolo para consulta posterior ao resultado de seu processamento.
 
-Sim
+4.3. Namespace de envio de Lote Assíncrono
 
-Schema Envio
+O lote deverá ter uma única declaração de namespace no elemento raiz, com o seguinte padrão: &lt;Reinf xmlns="http://www.reinf.esocial.gov.br/schemas/envioLoteEventosAssincrono/v1_00_00"&gt;
 
-envioLoteEventosAssincrono-v1_00_00.xsd
+4.4. Processo de Envio e Recepção Lote Assíncrono
 
-Schema Retorno
+Para realizar o envio de um lote assíncrono, o sistema cliente deve : - Utilizar certificado digital na conexão HTTPS à API. - Efetuar um HTTP POST no endpoint passando no body o conteúdo do XML de Lote Assíncrono.
 
-retornoLoteEventosAssincrono-v1_00_00.xsd
+- Usar media type "application/xml" e encoding UTF-8. - Tamanho máximo da mensagem : 54 MB
 
-URL
+Principais códigos de retorno HTTP
 
-Ambiente de Produção: https://reinf.receita.economia.gov.br/recepcao/lotes 21
-
-Ambiente de Produção Restrita: https://pre-reinf.receita.economia.gov.br/recepcao/lotes
-
-Documentação Swagger
-
-(Será disponibilizada somente em produção restrita) https://pre-reinf.receita.economia.gov.br/recepcao/swagger/index.html
-
-4.2. Protocolo de Recebimento do Lote Assíncrono Para cada lote assíncrono recebido a EFD-REINF retornará um número de protocolo para consulta posterior ao resultado de seu processamento.
-
-4.3. Namespace de envio de Lote Assíncrono O lote deverá ter uma única declaração de namespace no elemento raiz, com o seguinte padrão: <Reinf xmlns="http://www.reinf.esocial.gov.br/schemas/envioLoteEventosAssincrono/v1_00_00">
-
-4.4. Processo de Envio e Recepção Lote Assíncrono Para realizar o envio de um lote assíncrono, o sistema cliente deve : - Utilizar certificado digital na conexão HTTPS à API. - Efetuar um HTTP POST no endpoint passando no body o conteúdo do XML de Lote Assíncrono. - Usar media type "application/xml" e encoding UTF-8. - Tamanho máximo da mensagem : 54 MB
-
-Principais códigos de retorno HTTP HTTP 201 HTTP 405
-
-Lote recebido com sucesso pela API da EFD-Reinf. No body é retornado o XML contendo o protocolo do lote recebido. Método HTTP incorreto. Use o método POST para enviar lotes.
-
-HTTP 413
-
-Tamanho da mensagem é maior que o permitido. Tamanho máximo : 54 MB
-
-HTTP 415
-
-media type não é 'application/xml', ou o conteúdo do body informado não é um XML.
+| HTTP 201 | Lote recebido com sucesso pela API da EFD-Reinf. No body é retornado o XML contendo o protocolo do lote recebido. |
+| --- | --- |
+| HTTP 405 | Método HTTP incorreto. Use o método POST para enviar lotes. |
+| HTTP 413 | Tamanho da mensagem é maior que o permitido. Tamanho máximo : 54 MB |
+| HTTP 415 | media type não é 'application/xml', ou o conteúdo do body informado não é um XML. |
 
 22
 
-HTTP 429
+| HTTP 429 | Excesso de conexões em sequência. Aguarde alguns minutos e tente novamente. |
+| --- | --- |
+| HTTP 422 | Lote não foi recebido pois possui inconsistências. No body é retornado o XML com as ocorrências a serem resolvidas pela instituição declarante. |
+| HTTP 495,496 | Certificado não aceito na conexão à API. Verifique se o certificado está expirado ou revogado. |
+| HTTP 500 | Erro interno na recepção da escrituração EFD-REINF. Aguarde alguns minutos e tente enviar o lote novamente. |
+| HTTP 503 | Serviço indisponível momentaneamente. Aguarde alguns minutos e tente novamente. |
 
-Excesso de conexões em sequência. Aguarde alguns minutos e tente novamente.
+Retorno recepção XML Lote Assíncrono - campo cdResposta
 
-HTTP 422
+O XML no body de retorno seguirá o schema definido neste manual. Valores possíveis para a tag cdResposta : - 1 : Indica que o lote está em processamento pela EFD-REINF. - 7 : Lote não foi recebido pois possui ocorrências a serem corrigidas. - 99 : Erro interno na EFD-REINF.
 
-Lote não foi recebido pois possui inconsistências. No body é retornado o XML com as ocorrências a serem resolvidas pela instituição declarante.
+5. Consulta Lote
 
-HTTP 495,496
+A partir da entrada dos novos eventos da série R-4000, a EFD-REINF possuirá o modelo de envio de lote assíncrono.
 
-Certificado não aceito na conexão à API. Verifique se o certificado está expirado ou revogado.
+Para obter o resultado do processado de um lote assíncrono, o sistema cliente efetuar a chamada à API REST abaixo.
 
-HTTP 500
+5.1. API consulta lote modelo assíncrono
 
-Erro interno na recepção da escrituração EFD-REINF. Aguarde alguns minutos e tente enviar o lote novamente. Serviço indisponível momentaneamente. Aguarde alguns minutos e tente novamente.
-
-HTTP 503
-
-Retorno recepção XML Lote Assíncrono - campo cdResposta O XML no body de retorno seguirá o schema definido neste manual. Valores possíveis para a tag cdResposta : - 1 : Indica que o lote está em processamento pela EFD-REINF. - 7 : Lote não foi recebido pois possui ocorrências a serem corrigidas. - 99 : Erro interno na EFD-REINF.
-
-5. Consulta Lote A partir da entrada dos novos eventos da série R-4000, a EFD-REINF possuirá o modelo de envio de lote assíncrono. Para obter o resultado do processado de um lote assíncrono, o sistema cliente efetuar a chamada à API REST abaixo.
-
-5.1. API consulta lote modelo assíncrono Método HTTP
-
-GET
-
-Requer Certificado de Cliente?
-
-Sim.
-
-Parâmetro/uri
-
-numeroProtocolo
-
-Schema Retorno
-
-retornoLoteEventosAssincrono-v1_00_00.xsd
+|  | Método HTTP |  | GET |
+| --- | --- | --- | --- |
+|  | Requer Certificado |  | Sim. |
+|  | de Cliente? |  |  |
+|  | Parâmetro/uri |  | numeroProtocolo |
+|  | Schema Retorno |  | retornoLoteEventosAssincrono-v1_00_00.xsd |
 
 23
 
-Ambiente de Produção: https://reinf.receita.economia.gov.br/consulta/lotes/{numeroProtocolo} URL Ambiente de Produção Restrita: https://pre-reinf.receita.economia.gov.br/consulta/lotes/{numeroProtocolo} Documentação Swagger
+| URL | Ambiente de Produção: https://reinf.receita.economia.gov.br/consulta/lotes/{numeroProtocolo} Ambiente de Produção Restrita: https://pre-reinf.receita.economia.gov.br/consulta/lotes/{numeroProtocolo} |
+| --- | --- |
+| Documentação Swagger | (Será disponibilizada somente em produção restrita) https://pre-reinf.receita.economia.gov.br/consulta/swagger/index.html |
 
-(Será disponibilizada somente em produção restrita) https://pre-reinf.receita.economia.gov.br/consulta/swagger/index.html
+5.2. Processo de consulta de um lote assíncrono
 
-5.2. Processo de consulta de um lote assíncrono Para realizar a consulta de um lote assíncrono, o sistema cliente deve: • •
+Para realizar a consulta de um lote assíncrono, o sistema cliente deve:
 
-Utilizar certificado digital na conexão HTTPS à API. Efetuar um HTTP GET no endpoint passando o 'numeroProtocolo' na uri.
+• Utilizar certificado digital na conexão HTTPS à API. • Efetuar um HTTP GET no endpoint passando o 'numeroProtocolo' na uri.
 
-Principais códigos de retorno HTTP HTTP 200
+Principais códigos de retorno HTTP
 
-Lote encontrado. No body é retornado o XML com o resultado dos eventos do lote processados e seus respectivos recibos. Caso o lote ainda não tenha sido processado, será retornado o XML de lote informando que ainda está em andamento.
-
-HTTP 404
-
-Lote não encontrado com o protocolo informado. No body é retornado o XML contendo a informação de lote não encontrado.
-
-HTTP 405
-
-Método HTTP incorreto. Use o método GET para efetuar consultas.
-
-HTTP 422
-
-A consulta realizada possui inconsistências. No body é retornado o XML com as ocorrências a serem resolvidas pelo sistema consultante.
-
-HTTP 429
-
-Excesso de consultas/conexões em sequência. Aguarde alguns minutos e tente novamente.
-
-HTTP 495, 496
-
-Certificado não aceito na conexão a API. Verifique se o certificado está expirado ou revogado.
-
-HTTP 500
-
-Erro interno na EFD-REINF. Aguarde alguns minutos e tente realizar a consulta novamente. Serviço indisponível momentaneamente. Aguarde alguns minutos e tente novamente.
-
-HTTP 503
+| HTTP 200 | Lote encontrado. No body é retornado o XML com o resultado dos eventos do lote processados e seus respectivos recibos. Caso o lote ainda não tenha sido processado, será retornado o XML de lote informando que ainda está em andamento. |
+| --- | --- |
+| HTTP 404 | Lote não encontrado com o protocolo informado. No body é retornado o XML contendo a informação de lote não encontrado. |
+| HTTP 405 | Método HTTP incorreto. Use o método GET para efetuar consultas. |
+| HTTP 422 | A consulta realizada possui inconsistências. No body é retornado o XML com as ocorrências a serem resolvidas pelo sistema consultante. |
+| HTTP 429 | Excesso de consultas/conexões em sequência. Aguarde alguns minutos e tente novamente. |
+| HTTP 495, 496 | Certificado não aceito na conexão a API. Verifique se o certificado está expirado ou revogado. |
+| HTTP 500 | Erro interno na EFD-REINF. Aguarde alguns minutos e tente realizar a consulta novamente. |
+| HTTP 503 | Serviço indisponível momentaneamente. Aguarde alguns minutos e tente novamente. |
 
 24
 
@@ -572,1193 +518,545 @@ Retorno consulta XML Lote Assíncrono Quando a API retornar um XML no body de re
 
 6.1. API REST para Consulta a Recibo de Entrega de Evento Para cada tipo de evento, há um endpoint e parâmetros específicos. 25
 
-O endereço para consultas terá o seguinte padrão:
+O endereço para consultas terá o seguinte padrão: https://[dominio]/consulta/reciboevento/[endpoint]/[parametros] Onde : [dominio] : ambiente (produção restrita/produção) conforme URL base abaixo. [endpoint] : endpoint específico de cada evento [parametros] : parâmetros específicos de cada evento. Conforme definidos abaixo neste documento. Exemplo (para uma consulta de evento R-1000 em produção restrita) : https://pre-reinf.receita.economia.gov.br/consulta/reciboevento/R1000/1/12345678 Neste caso será consultado um evento R-1000, para tpInsc = 1 e nrInsc = 12345678
 
-https://[dominio]/consulta/reciboevento/[endpoint]/[parametros] Onde : [dominio] : ambiente (produção restrita/produção) conforme URL base abaixo. [endpoint] : endpoint específico de cada evento [parametros] : parâmetros específicos de cada evento. Conforme definidos abaixo neste documento.
+|  | Método HTTP |  | GET |
+| --- | --- | --- | --- |
+|  | Requer Certificado de |  | Sim. |
+|  | Cliente? |  |  |
+|  | Parâmetro/uri |  | Específicos por tipo de evento |
+|  | Schema Retorno |  | retornoRecibosChaveEvento-v1_05_01.xsd |
+| URL base |  |  | Ambiente de Produção: https://reinf.receita.economia.gov.br/consulta/reciboevento/ + [endpoint e parâmetros específicos de cada evento] Ambiente de Produção Restrita: https://pre-reinf.receita.economia.gov.br/consulta/reciboevento/ + [endpoint e parâmetros específicos de cada evento] |
+| Documentação Swagger |  |  | (Será disponibilizada somente em produção restrita) https://pre-reinf.receita.economia.gov.br/consulta/swagger/index.html |
 
-Exemplo (para uma consulta de evento R-1000 em produção restrita) : https://pre-reinf.receita.economia.gov.br/consulta/reciboevento/R1000/1/12345678 Neste caso será consultado um evento R-1000, para tpInsc = 1 e nrInsc = 12345678
+Retornos HTTP esperados
 
-Método HTTP
-
-GET
-
-Requer Certificado de Sim. Cliente? Parâmetro/uri
-
-Específicos por tipo de evento
-
-Schema Retorno
-
-retornoRecibosChaveEvento-v1_05_01.xsd Ambiente de Produção: https://reinf.receita.economia.gov.br/consulta/reciboevento/ + [endpoint e parâmetros específicos de cada evento]
-
-URL base Ambiente de Produção Restrita: https://pre-reinf.receita.economia.gov.br/consulta/reciboevento/ + [endpoint e parâmetros específicos de cada evento] Documentação Swagger
-
-(Será disponibilizada somente em produção restrita) https://pre-reinf.receita.economia.gov.br/consulta/swagger/index.html
-
-Retornos HTTP esperados - HTTP 200 : Foram encontrados dados para os parâmetros informados. No body é retornado o xml conforme o schema Retorno.
+- HTTP 200 : Foram encontrados dados para os parâmetros informados. No body é retornado o xml conforme o schema Retorno.
 
 26
 
-- HTTP 404 : Endpoint não encontrado ou não forma encontradas informações de eventos transmitidos que atendessem aos parâmetros informados. Verifique se foi montado o endpoint com todos os parâmetros corretamente, e em caso positivo, no body será retornado o xml contendo a informação de dados não encontrados. - HTTP 422 : Consulta realizada gerou ocorrências. No body é retornado o xml com as ocorrências a serem resolvidas pelo cliente. - HTTP 495,496 : Certificado não aceito na conexão a API. Verifique se o certificado está expirado ou revogado. - HTTP 500 : Erro interno na EFD-REINF. Aguarde alguns minutos e tente novamente.
+- HTTP 404 : Endpoint não encontrado ou não forma encontradas informações de eventos transmitidos que atendessem aos parâmetros informados. Verifique se foi montado o endpoint com todos os parâmetros corretamente, e em caso positivo, no body será retornado o xml contendo a informação de dados não encontrados.
 
-Endpoint REST Consulta Recibo - Evento R-1000 Endpoint
+- HTTP 422 : Consulta realizada gerou ocorrências. No body é retornado o xml com as ocorrências a serem resolvidas pelo cliente.
 
-/R1000/{tpInsc}/{nrInsc}
+- HTTP 495,496 : Certificado não aceito na conexão a API. Verifique se o certificado está expirado ou revogado.
 
-Parâmetro
+- HTTP 500 : Erro interno na EFD-REINF. Aguarde alguns minutos e tente novamente.
 
-obrigatoriedade
+Endpoint REST Consulta Recibo - Evento R-1000
 
-tpInsc
-
-nrInsc
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}.
-
-Obrigatório
-
-Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições).
-
-Obrigatório
+| Endpoint |  |  | /R1000/{tpInsc}/{nrInsc} |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | Parâmetro | obrigatoriedade |  | descrição |  |
+|  | tpInsc |  | Obrigatório | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |  |  |
+|  | nrInsc |  | Obrigatório | Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). |  |  |
 
 Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os períodos válidos para o contribuinte informado na pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Parâmetro
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Início do Período (iniValid) | Texto | 7 | AAAA-MM |
+| Fim do Período (fimValid) | Texto | 7 | AAAA-MM (ou brancos, caso não tenha sido informado no evento) |
 
-Tipo
+Endpoint REST Consulta Recibo - Evento R-1050
 
-Tamanho Formato
+| Endpoint | /R1050/{tpInsc}/{nrInsc} |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| parâmetro | obrigatoriedade |  |  | descrição |  |
 
-Início do Período (iniValid) Texto
+27
 
-AAAA-MM
+tpInsc Obrigatório Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF).
 
-Fim do Período (fimValid)
+| nrInsc | Obrigatório | Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). |
+| --- | --- | --- |
 
-AAAA-MM (ou brancos, caso não tenha sido informado no evento)
+Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os períodos válidos para o contribuinte informado na pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Texto
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Classificação da entidade ligada (tpEntLig) | Numérico | 1 | 1 - Fundo de investimento; 2 - Fundo de investimento imobiliário; 3 - Clube de investimento; 4 - Sociedade em conta de participação. Valores válidos: 1, 2, 3, 4. |
+| CNPJ da Entidade Ligada (cnpjLig) | Texto | 14 | Apenas números |
+| Início do Período (iniValid) | Texto | 7 | AAAA-MM |
+| Fim do Período (fimValid) | Texto | 7 | AAAA-MM (ou branco, caso não tenha sido informado no evento) |
 
-Endpoint REST Consulta Recibo - Evento R-1050 Endpoint parâmetro
+Endpoint REST Consulta Recibo - Evento R-1070
 
-/R1050/{tpInsc}/{nrInsc} obrigatoriedade
-
-descrição 27
-
-tpInsc
-
-nrInsc
-
-Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}.
-
-Obrigatório
-
-Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições).
-
-Obrigatório
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os períodos válidos para o contribuinte informado na pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
-
-Tipo
-
-Classificação da entidade ligada (tpEntLig)
-
-Numérico
-
-Texto
-
-14
-
-Apenas números
-
-Texto
-
-AAAA-MM
-
-Texto
-
-AAAA-MM (ou branco, caso não tenha sido informado no evento)
-
-CNPJ da Entidade Ligada (cnpjLig) Início do Período (iniValid) Fim do Período (fimValid)
-
-Tamanho
-
-Formato 1 - Fundo de investimento; 2 - Fundo de investimento imobiliário; 3 - Clube de investimento; 4 - Sociedade em conta de participação. Valores válidos: 1, 2, 3, 4.
-
-Endpoint REST Consulta Recibo - Evento R-1070 Endpoint parâmetro tpInsc
-
-nrInsc
-
-/R1070/{tpInsc}/{nrInsc} obrigatoriedade Obrigatório
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições).
+|  | Endpoint |  |  |  | /R1070/{tpInsc}/{nrInsc} |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  | obrigatoriedade |  |  |  | descrição |  |
+| tpInsc |  | Obrigatório |  |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |  |  |
+| nrInsc |  | Obrigatório |  |  |  | Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). |  |  |
 
 28
 
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os períodos válidos para o contribuinte informado na pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
+Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os períodos válidos para o contribuinte informado na pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Tipo
-
-Tamanho Formato
-
-Tipo de Processo (tpProc)
-
-Numérico
-
-Número do processo (nrProc)
-
-Texto
-
-21
-
-Início do Período (iniValid) Texto
-
-AAAA-MM
-
-Fim do Período (fimValid)
-
-AAAA-MM (ou brancos, caso não tenha sido informado no evento)
-
-Texto
-
-1 - Administrativo ou 2 - Judicial.
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Tipo de Processo (tpProc) | Numérico | 1 | 1 - Administrativo ou 2 - Judicial. |
+| Número do processo (nrProc) | Texto | 21 |  |
+| Início do Período (iniValid) | Texto | 7 | AAAA-MM |
+| Fim do Período (fimValid) | Texto | 7 | AAAA-MM (ou brancos, caso não tenha sido informado no evento) |
 
 Endpoint REST Consulta Recibo - Evento R-2010
 
-Endpoint parâmetro
+|  | Endpoint |  | /R2010/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab}/{cnpjPrestador} |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  |  | Obrigatório |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |  |  |
+| nrInsc |  |  | Obrigatório |  | Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). |  |  |
+| perApur |  |  | Obrigatório |  | Período de Apuração Formato: “AAAA-MM” |  |  |
+| tpInscEstab |  |  | Obrigatório |  | Tipo de Inscrição do Estabelecimento Valores válidos: “1” (CNPJ) ou “4” (CNO). |  |  |
+| nrInscEstab |  |  | Obrigatório |  | Número de inscrição do estabelecimento conforme o tipo informado (14 posições completado com zeros à esquerda) |  |  |
+| cnpjPrestador |  |  | Obrigatório |  | CNPJ do Prestador de Serviços (14 posições completado com zeros à esquerda) |  |  |
 
-/R2010/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab}/{cnpjPrestador} obrigatoriedade
+Leiaute da Mensagem de Retorno
 
-tpInsc
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Obrigatório
+29
 
-nrInsc
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-Obrigatório
+Endpoint REST Consulta Recibo - Evento R-2020
 
-perApur
+| Endpoint |  |  | /R2020/{tpInsc}/{nrInsc}/{perApur}/{nrInscEstabPrest}/{tpInscTomado r}/{nrInscTomador} |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) |  |  |
+| nrInsc |  |  | Obrigatório |  |  | Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104- 0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) |  |  |
+| perApur |  |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
+| nrInscEstabPrest |  |  | Obrigatório |  |  | Número de inscrição do estabelecimento prestador de serviços (14 posições completado com zeros à esquerda). |  |  |
+| tpInscTomador |  |  | Obrigatório |  |  | Tipo de inscrição do tomador Valores válidos: “1” (CNPJ) ou “4” (CNO). |  |  |
+| nrInscTomador |  |  | Obrigatório |  |  | Número de inscrição do tomador de serviços (14 posições completado com zeros à esquerda) |  |  |
 
-Obrigatório
+Leiaute da Mensagem de Retorno
 
-tpInscEstab
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Obrigatório
-
-nrInscEstab
-
-Obrigatório
-
-cnpjPrestador
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). Período de Apuração Formato: “AAAA-MM” Tipo de Inscrição do Estabelecimento Valores válidos: “1” (CNPJ) ou “4” (CNO). Número de inscrição do estabelecimento conforme o tipo informado (14 posições completado com zeros à esquerda) CNPJ do Prestador de Serviços (14 posições completado com zeros à esquerda)
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. 29
-
-Parâmetro
-
-Tipo
-
-Tamanho Formato
-
-Data/hora de recebimento do evento Texto pelo sistema
-
-14
-
-Número do recibo gerado na recepção do evento
-
-Alfanumérico
-
-52
-
-ID do evento
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-2020 Endpoint
-
-/R2020/{tpInsc}/{nrInsc}/{perApur}/{nrInscEstabPrest}/{tpInscTomado r}/{nrInscTomador}
-
-parâmetro
-
-obrigatoriedade
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-nrInscEstabPrest
-
-Obrigatório
-
-tpInscTomador
-
-Obrigatório
-
-nrInscTomador
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 1040, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) Período de Apuração Formato “AAAA-MM” Número de inscrição do estabelecimento prestador de serviços (14 posições completado com zeros à esquerda). Tipo de inscrição do tomador Valores válidos: “1” (CNPJ) ou “4” (CNO). Número de inscrição do tomador de serviços (14 posições completado com zeros à esquerda)
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
-
-Tipo
-
-Tamanho Formato
-
-Data/hora de recebimento do evento Texto pelo sistema
-
-14
-
-Número do recibo gerado na recepção do evento
-
-52
-
-Alfanumérico
-
-AAAAMMDDHHMMSS
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
 
 30
 
-ID do evento
+| ID do evento | Alfanumérico | 36 |  |
+| --- | --- | --- | --- |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-Alfanumérico
+Endpoint REST Consulta Recibo - Evento R-2030
 
-36
+|  | Endpoint |  | /R2030/{tpInsc}/{nrInsc}/{perApur}/{nrInscEstab} |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  |  |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  |  |  |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) |  |  |
+| nrInsc |  |  |  |  | Obrigatório |  |  | Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) |  |  |
+| perApur |  |  |  |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
+| nrInscEstab |  |  |  |  | Obrigatório |  |  | Número de Inscrição do Estabelecimento da Associação Desportiva que Recebeu os Recursos (14 posições completado com zeros à esquerda). |  |  |
 
-Situação do Evento
+Leiaute da Mensagem de Retorno
 
-Numérico
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Aplicação de recepção
-
-Numérico
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-2030 Endpoint parâmetro
-
-/R2030/{tpInsc}/{nrInsc}/{perApur}/{nrInscEstab} obrigatoriedade
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-nrInscEstab
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) Período de Apuração Formato “AAAA-MM” Número de Inscrição do Estabelecimento da Associação Desportiva que Recebeu os Recursos (14 posições completado com zeros à esquerda).
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
-
-Tipo
-
-Tamanho Formato
-
-Data/hora de recebimento do evento Texto pelo sistema
-
-14
-
-Número do recibo gerado na recepção do evento
-
-Alfanumérico
-
-52
-
-ID do evento
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
 31
 
-Endpoint REST Consulta Recibo - Evento R-2040 Endpoint
+Endpoint REST Consulta Recibo - Evento R-2040
 
-/R2040/{tpInsc}/{nrInsc}/{perApur}/{nrInscEstab}
+|  | Endpoint |  | /R2040/{tpInsc}/{nrInsc}/{perApur}/{nrInscEstab} |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  |  |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  |  |  |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) |  |  |
+| nrInsc |  |  |  |  | Obrigatório |  |  | Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) |  |  |
+| perApur |  |  |  |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
+| nrInscEstab |  |  |  |  | Obrigatório |  |  | Número de Inscrição do Estabelecimento que Repassou Recursos (14 posições completado com zeros à esquerda). |  |  |
 
-parâmetro
+Leiaute da Mensagem de Retorno
 
-obrigatoriedade
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-tpInsc
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-Obrigatório
+Endpoint REST Consulta Recibo - Evento R-2050
 
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-nrInscEstab
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) Período de Apuração Formato “AAAA-MM” Número de Inscrição do Estabelecimento que Repassou Recursos (14 posições completado com zeros à esquerda).
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
-
-Tipo
-
-Tamanho Formato
-
-Data/hora de recebimento do evento Texto pelo sistema
-
-14
-
-Número do recibo gerado na recepção do evento
-
-Alfanumérico
-
-52
-
-ID do evento
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-2050 Endpoint parâmetro
-
-/R2050/{tpInsc}/{nrInsc}/{perApur}/{nrInscEstab} obrigatoriedade
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ). Número de inscrição do contribuinte.
+|  | Endpoint |  |  |  |  | /R2050/{tpInsc}/{nrInsc}/{perApur}/{nrInscEstab} |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  | obrigatoriedade |  |  |  |  | descrição |  |
+| tpInsc |  |  | Obrigatório |  |  |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ). |  |  |
+| nrInsc |  |  | Obrigatório |  |  |  |  | Número de inscrição do contribuinte. |  |  |
 
 32
 
-perApur
+Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições)
 
-Obrigatório
+| perApur | Obrigatório | Período de Apuração Formato “AAAA-MM” |
+| --- | --- | --- |
+| nrInscEstab | Obrigatório | Número de Inscrição do Estabelecimento que Comercializou a Produção (14 posições completado com zeros à esquerda). |
 
-nrInscEstab
+Leiaute da Mensagem de Retorno
 
-Obrigatório
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) Período de Apuração Formato “AAAA-MM” Número de Inscrição do Estabelecimento que Comercializou a Produção (14 posições completado com zeros à esquerda).
+| Parâmetro | Tipo |  | Tamanho | Formato |
+| --- | --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto |  | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico |  | 52 |  |
+| ID do evento | Alfanumérico |  | 36 |  |
+| Situação do Evento | Numérico |  | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico |  | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
+Endpoint REST Consulta Recibo - Evento R-2055
 
-Tipo
-
-Tamanho Formato
-
-Data/hora de recebimento do evento Texto pelo sistema
-
-14
-
-Número do recibo gerado na recepção do evento
-
-Alfanumérico
-
-52
-
-ID do evento
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-2055 Endpoint parâmetro
-
-/R2055/{tpInsc}/{nrInsc}/{perApur}/{tpInscAdq}/{nrInscAdq}/{tpInscProd}/{n rInscProd} obrigatoriedade
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-tpInscAdq
-
-Obrigatório
-
-nrInscAdq
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ). Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) Período de Apuração Formato “AAAA-MM” Tipo de inscrição do estabelecimento adquirente da produção. Deve ser igual a “1” (CNPJ) ou "3" (CAEPF). Número de Inscrição do Estabelecimento adquirente da produção (14 posições completado com zeros à esquerda).
+| Endpoint |  |  | /R2055/{tpInsc}/{nrInsc}/{perApur}/{tpInscAdq}/{nrInscAdq}/{tpInscProd}/{n rInscProd} |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ). |  |  |
+| nrInsc |  |  | Obrigatório |  |  | Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) |  |  |
+| perApur |  |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
+| tpInscAdq |  |  | Obrigatório |  |  | Tipo de inscrição do estabelecimento adquirente da produção. Deve ser igual a “1” (CNPJ) ou "3" (CAEPF). |  |  |
+| nrInscAdq |  |  | Obrigatório |  |  | Número de Inscrição do Estabelecimento adquirente da produção (14 posições completado com zeros à esquerda). |  |  |
 
 33
 
-tpInscProd
+tpInscProd Obrigatório Tipo de inscrição do produtor rural. Deve ser igual a “1” (CNPJ) ou "2" (CPF).
 
-Obrigatório
+| nrInscProd | Obrigatório | Número de Inscrição do produtor rural. |
+| --- | --- | --- |
 
-nrInscProd
+Leiaute da Mensagem de Retorno
 
-Obrigatório
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Tipo de inscrição do produtor rural. Deve ser igual a “1” (CNPJ) ou "2" (CPF). Número de Inscrição do produtor rural.
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
+Endpoint REST Consulta Recibo - Evento R-2060
 
-Tipo
-
-Tamanho Formato
-
-Data/hora de recebimento do evento Texto pelo sistema
-
-14
-
-Número do recibo gerado na recepção do evento
-
-Alfanumérico
-
-52
-
-ID do evento
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-2060 Endpoint parâmetro
-
-/R2060/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab} obrigatoriedade
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-tpInscEstab
-
-Obrigatório
-
-nrInscEstab
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ). Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) Período de Apuração Formato “AAAA-MM” Tipo de inscrição do estabelecimento que auferiu a receita bruta. Número de inscrição do estabelecimento que auferiu a receita bruta (12 ou14 posições, completadas com zeros à esquerda).
+|  | Endpoint | /R2060/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab} |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  | Obrigatório |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ). |  |  |
+| nrInsc |  | Obrigatório |  | Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) |  |  |
+| perApur |  | Obrigatório |  | Período de Apuração Formato “AAAA-MM” |  |  |
+| tpInscEstab |  | Obrigatório |  | Tipo de inscrição do estabelecimento que auferiu a receita bruta. |  |  |
+| nrInscEstab |  | Obrigatório |  | Número de inscrição do estabelecimento que auferiu a receita bruta (12 ou14 posições, completadas com zeros à esquerda). |  |  |
 
 34
 
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
+Leiaute da Mensagem de Retorno
 
-Tipo
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Tamanho Formato
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-Data/hora de recebimento do evento Texto pelo sistema
+Endpoint REST Consulta Recibo - Evento R-2098
 
-14
+|  | Endpoint |  | /R2098/{tpInsc}/{nrInsc}/{perApur} |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |  |  |
+| nrInsc |  |  | Obrigatório |  |  | Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) |  |  |
+| perApur |  |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
 
-Número do recibo gerado na recepção do evento
+Leiaute da Mensagem de Retorno
 
-Alfanumérico
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-52
-
-ID do evento
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-2098 Endpoint parâmetro
-
-/R2098/{tpInsc}/{nrInsc}/{perApur} obrigatoriedade
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) Período de Apuração Formato “AAAA-MM”
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
-
-Tipo
-
-Tamanho Formato
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
 
 35
 
-Data/hora de recebimento do evento Texto pelo sistema
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| --- | --- | --- | --- |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-14
+Endpoint REST Consulta Recibo - Evento R-2099
 
-Número do recibo gerado na recepção do evento
+|  | Endpoint | /R2099/{tpInsc}/{nrInsc}/{perApur} |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |  |  |
+| nrInsc |  | Obrigatório |  |  | Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) |  |  |
+| perApur |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
 
-Alfanumérico
+Leiaute da Mensagem de Retorno
 
-52
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-ID do evento
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-2099 Endpoint parâmetro
-
-/R2099/{tpInsc}/{nrInsc}/{perApur} obrigatoriedade
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) Período de Apuração Formato “AAAA-MM”
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
-
-Tipo
-
-Tamanho Formato
-
-Data/hora de recebimento do evento Texto pelo sistema
-
-14
-
-Número do Protocolo de entrega do Alfanumérico evento
-
-49
-
-Número do recibo gerado na recepção do evento
-
-Alfanumérico
-
-52
-
-AAAAMMDDHHMMSS
-
-Retornado apenas se o fechamento foi processado com sucesso, ou seja, se a situação = 1 - Ativo.
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do Protocolo de entrega do evento | Alfanumérico | 49 |  |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 | Retornado apenas se o fechamento foi processado com sucesso, ou seja, se a situação = 1 - Ativo. |
 
 36
 
-Id do Evento
+| Id do Evento | Alfanumérico | 36 |  |
+| --- | --- | --- | --- |
+| Situação do Evento | Numérico | 1 | 1 - Ativo 4 - Em processamento 5 - Recusado |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-Alfanumérico
+Endpoint REST Consulta Recibo - Evento R-3010
 
-36
+|  | Endpoint |  |  |  |  | /R3010/{tpInsc}/{nrInsc}/{dtApur}/{nrInscEstabelecimento} |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  | obrigatoriedade |  |  |  |  | descrição |  |
+| tpInsc |  |  | Obrigatório |  |  |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ). |  |  |
+| nrInsc |  |  | Obrigatório |  |  |  |  | Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) |  |  |
+| dtApur |  |  | Obrigatório |  |  |  |  | Data de realização do espetáculo desportivo consultada. Formato AAAA-MM-DD |  |  |
+| nrInscEstabelecimento |  |  | Obrigatório |  |  |  |  | Número de inscrição do estabelecimento (14 posições completado com zeros à esquerda). |  |  |
 
-Situação do Evento
+Leiaute da Mensagem de Retorno
 
-Numérico
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Aplicação de recepção
-
-Numérico
-
-1 - Ativo 4 - Em processamento 5 - Recusado 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-3010 /R3010/{tpInsc}/{nrInsc}/{dtApur}/{nrInscEstabelecimento}
-
-Endpoint parâmetro
-
-obrigatoriedade
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-dtApur
-
-Obrigatório
-
-nrInscEstabelecimento
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ). Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições) Data de realização do espetáculo desportivo consultada. Formato
-
-AAAA-MM-DD Número de inscrição do estabelecimento (14 posições completado com zeros à esquerda).
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro
-
-Tipo
-
-Tamanho Formato
-
-Data/hora de recebimento do evento Texto pelo sistema
-
-14
-
-Número do recibo gerado na recepção do evento
-
-Alfanumérico
-
-52
-
-ID do evento
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
 37
 
 Endpoint REST Consulta Recibo - Evento R-4010
 
-Endpoint
+|  | Endpoint | /R4010/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab}/{cpfBenef} |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |  |  |
+| nrInsc |  | Obrigatório |  |  | Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). |  |  |
+| perApur |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
+| tpInscEstab |  | Obrigatório |  |  | Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ; 2 - CPF; 3 - CAEPF. Valores válidos: 1, 2, 3. |  |  |
+| nrInscEstab |  | Obrigatório |  |  | Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 ou 11 posições). |  |  |
+| cpfBenef |  | Obrigatório |  |  |  |  |  |
 
-/R4010/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab}/{cpfBenef}
+CPF do beneficiário
 
-parâmetro
+Leiaute da Mensagem de Retorno
 
-obrigatoriedade
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-tpInscEstab
-
-Obrigatório
-
-nrInscEstab
-
-Obrigatório
-
-cpfBenef
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). Período de Apuração Formato “AAAA-MM” Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ; 2 - CPF; 3 - CAEPF. Valores válidos: 1, 2, 3. Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 ou 11 posições). CPF do beneficiário
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro Data/hora de recebimento do evento pelo sistema Número do recibo gerado na recepção do evento ID do evento
-
-Tipo Texto
-
-Tamanho Formato 14
-
-Alfanumérico
-
-52
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
 38
 
-Endpoint REST Consulta Recibo - Evento R-4010 (para eventos onde não foi informado o CPF do beneficiário) Endpoint /R4010/semCpfBeneficiario/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab} parâmetr o
+Endpoint REST Consulta Recibo - Evento R-4010
 
-obrigatoriedade
+(para eventos onde não foi informado o CPF do beneficiário)
 
-tpInsc
+|  | Endpoint | /R4010/semCpfBeneficiario/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab} |  |
+| --- | --- | --- | --- |
+|  | parâmetr o | obrigatoriedade | descrição |
+| tpInsc |  | Obrigatório | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |
+| nrInsc |  | Obrigatório | Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). |
+| perApur |  | Obrigatório | Período de Apuração Formato “AAAA-MM” |
+| tpInscEstab |  | Obrigatório | Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ; 2 - CPF; 3 - CAEPF. Valores válidos: 1, 2, 3. |
+| nrInscEstab |  | Obrigatório | Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 ou 11 posições). |
 
-Obrigatório
+Leiaute da Mensagem de Retorno
 
-nrInsc
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Obrigatório
-
-perApur
-
-Obrigatório
-
-tpInscEstab
-
-Obrigatório
-
-nrInscEstab
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Informar o número de inscrição do contribuinte de acordo com o tipo de inscrição indicado no campo {tpInsc}. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). Período de Apuração Formato “AAAA-MM” Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ; 2 - CPF; 3 - CAEPF. Valores válidos: 1, 2, 3. Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 ou 11 posições).
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro Data/hora de recebimento do evento pelo sistema Número do recibo gerado na recepção do evento ID do evento
-
-Tipo Texto
-
-Tamanho Formato 14
-
-Alfanumérico
-
-52
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
 39
 
 Endpoint REST Consulta Recibo - Evento R-4020
 
-Endpoint
+|  | Endpoint |  | /R4020/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab}/{cnpfBenef} |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  |  |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |  |  |
+| nrInsc |  |  |  | Obrigatório |  |  | Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). |  |  |
+| perApur |  |  |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
+| tpInscEstab |  |  |  | Obrigatório |  |  | Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ; 2 - CPF; 3 - CAEPF. Valores válidos: 1, 2, 3. |  |  |
+| nrInscEstab cnpjBenef |  |  |  | Obrigatório Obrigatório |  |  | Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 ou 11 posições) CNPJ do beneficiário |  |  |
 
-/R4020/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab}/{cnpfBenef}
+Leiaute da Mensagem de Retorno
 
-parâmetro
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-obrigatoriedade
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-tpInsc
+Endpoint REST Consulta Recibo - Evento R-4020
 
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-tpInscEstab
-
-Obrigatório
-
-nrInscEstab
-
-Obrigatório
-
-cnpjBenef
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). Período de Apuração Formato “AAAA-MM” Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ; 2 - CPF; 3 CAEPF. Valores válidos: 1, 2, 3. Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 ou 11 posições) CNPJ do beneficiário
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro Data/hora de recebimento do evento pelo sistema Número do recibo gerado na recepção do evento ID do evento
-
-Tipo Texto
-
-Tamanho Formato 14
-
-Alfanumérico
-
-52
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-4020 (para eventos onde não foi informado o CNPJ do beneficiário)
+(para eventos onde não foi informado o CNPJ do beneficiário)
 
 40
 
-Endpoint /R4020/semCnpjBeneficiario/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab} parâmetr o
+|  | Endpoint |  | /R4020/semCnpjBeneficiario/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab} |  |
+| --- | --- | --- | --- | --- |
+|  | parâmetr |  | obrigatoriedade | descrição |
+|  | o |  |  |  |
+| tpInsc |  |  | Obrigatório | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |
+| nrInsc |  |  | Obrigatório | Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). |
+| perApur |  |  | Obrigatório | Período de Apuração Formato “AAAA-MM” |
+| tpInscEstab |  |  | Obrigatório | Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ; 2 - CPF; 3 - CAEPF. Valores válidos: 1, 2, 3. |
 
-obrigatoriedade
+nrInscEstab Obrigatório Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 ou 11 posições)
 
-tpInsc
+Leiaute da Mensagem de Retorno
 
-Obrigatório
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-tpInscEstab
-
-Obrigatório
-
-nrInscEstab
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). Período de Apuração Formato “AAAA-MM” Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ; 2 - CPF; 3 - CAEPF. Valores válidos: 1, 2, 3. Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 ou 11 posições)
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro Data/hora de recebimento do evento pelo sistema Número do recibo gerado na recepção do evento ID do evento
-
-Tipo Texto
-
-Tamanho Formato 14
-
-Alfanumérico
-
-52
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
 Endpoint REST Consulta Recibo - Evento R-4040
 
 41
 
-/R4040/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab}
+|  | Endpoint | /R4040/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab} |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) |  |  |
+| nrInsc |  | Obrigatório |  |  | Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de administração pública direta federal, situação em que o campo deve ser informado com o CNPJ completo (14 posições). |  |  |
+| perApur |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
+| tpInscEstab |  | Obrigatório |  |  | Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ |  |  |
+| nrInscEstab |  | Obrigatório |  |  | Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 posições). |  |  |
 
-Endpoint parâmetro
+Leiaute da Mensagem de Retorno
 
-obrigatoriedade
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-tpInsc
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-Obrigatório
+Endpoint REST Consulta Recibo - Evento R-4080
 
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-tpInscEstab
-
-Obrigatório
-
-nrInscEstab
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) Número de inscrição do contribuinte. Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de administração pública direta federal, situação em que o campo deve ser informado com o CNPJ completo (14 posições). Período de Apuração Formato “AAAA-MM” Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 posições).
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro Data/hora de recebimento do evento pelo sistema Número do recibo gerado na recepção do evento ID do evento
-
-Tipo Texto
-
-Tamanho Formato 14
-
-Alfanumérico
-
-52
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-Endpoint REST Consulta Recibo - Evento R-4080 Endpoint parâmetro
-
-/R4080/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab}/{cnpjFonte} obrigatorieda de
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) Número de inscrição do contribuinte.
+|  | Endpoint |  | /R4080/{tpInsc}/{nrInsc}/{perApur}/{tpInscEstab}/{nrInscEstab}/{cnpjFonte} |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  |  | obrigatorieda |  | descrição |
+|  |  |  |  |  | de |  |  |
+| tpInsc |  |  |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) |
+| nrInsc |  |  |  | Obrigatório |  |  | Número de inscrição do contribuinte. |
 
 42
 
-perApur
+Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições).
 
-Obrigatório
+| perApur | Obrigatório | Período de Apuração Formato “AAAA-MM” |
+| --- | --- | --- |
+| tpInscEstab | Obrigatório | Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ |
+| nrInscEstab cnpjFonte | Obrigatório Obrigatório | Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 posições) Cnpj da fonte pagadora |
 
-tpInscEstab
+Leiaute da Mensagem de Retorno
 
-Obrigatório
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-nrInscEstab
-
-Obrigatório
-
-cnpjFonte
-
-Obrigatório
-
-Deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). Período de Apuração Formato “AAAA-MM” Tipo de inscrição do estabelecimento Código correspondente ao tipo de inscrição: 1 - CNPJ Número de inscrição do estabelecimento de acordo com o tipo de inscrição indicado no campo {tpInscEstab} (14 posições) Cnpj da fonte pagadora
-
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro Data/hora de recebimento do evento pelo sistema Número do recibo gerado na recepção do evento ID do evento
-
-Tipo Texto
-
-Tamanho Formato 14
-
-Alfanumérico
-
-52
-
-Alfanumérico
-
-36
-
-Situação do Evento
-
-Numérico
-
-Aplicação de recepção
-
-Numérico
-
-AAAAMMDDHHMMSS
-
-1Ativo 2 - Retificado 3 - Excluído 1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 2 - Retificado 3 - Excluído |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
 Endpoint REST Consulta Recibo - Evento R-4099
 
-Endpoint parâmetro
-
-/R4099/{tpInsc}/{nrInsc}/{perApur} obrigatoriedade
-
-tpInsc
-
-Obrigatório
-
-nrInsc
-
-Obrigatório
-
-perApur
-
-Obrigatório
-
-descrição Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). Período de Apuração Formato “AAAA-MM”
+|  | Endpoint |  |  | /R4099/{tpInsc}/{nrInsc}/{perApur} |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | parâmetro |  |  | obrigatoriedade |  |  | descrição |  |
+| tpInsc |  |  | Obrigatório |  |  | Tipo de inscrição do contribuinte. Deve ser igual a “1” (CNPJ) ou “2” (CPF). |  |  |
+| nrInsc |  |  | Obrigatório |  |  | Número de inscrição do contribuinte. Se {tpInsc} for igual a [1], deve ser um número de CNPJ válido. Se {tpInsc} for igual a [2], deve ser um CPF válido. Se for um CNPJ deve ser informada a raiz/base de oito posições, exceto se a natureza jurídica do contribuinte declarante for de Administração Pública Direta Federal, ou seja, [101-5, 104-0, 107-4, 116-3 ou 134-1], situação em que o campo deve ser informado com o CNPJ completo (14 posições). |  |  |
+| perApur |  |  | Obrigatório |  |  | Período de Apuração Formato “AAAA-MM” |  |  |
 
 43
 
-Leiaute da Mensagem de Retorno A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo. Parâmetro Data/hora de recebimento do evento pelo sistema Número do recibo gerado na recepção do evento ID do evento
+Leiaute da Mensagem de Retorno
 
-Tipo Texto
+A consulta deve retornar as informações abaixo, relativas a todos os eventos encontrados que atendam aos critérios de pesquisa. Ou seja, o sistema deve retornar uma estrutura com zero ou mais grupos das informações abaixo.
 
-Tamanho Formato 14
+| Parâmetro | Tipo | Tamanho | Formato |
+| --- | --- | --- | --- |
+| Data/hora de recebimento do evento pelo sistema | Texto | 14 | AAAAMMDDHHMMSS |
+| Número do recibo gerado na recepção do evento | Alfanumérico | 52 |  |
+| ID do evento | Alfanumérico | 36 |  |
+| Situação do Evento | Numérico | 1 | 1- Ativo 5 - Recusado |
+| Aplicação de recepção | Numérico | 1 | 1 – Webservice Lote Síncrono 2 - Portal Web 3- Api Lote Assíncrono |
 
-AAAAMMDDHHMMSS
+7. Recomendações e boas práticas
 
-Alfanumérico
+O objetivo desta seção é orientar os usuários dos Webservices a utilizarem a EFD-REINF seguindo boas práticas, facilitando a integração com o sistema.
 
-52
+7.1. Respeitar a ordem de precedência no envio dos eventos em lotes
 
-Alfanumérico
+A EFD-REINF controla a precedência do recebimento dos eventos, de acordo com as regras estabelecidas pelo leiaute, com o objetivo de garantir a integridade dos dados declarados.
 
-36
+Os eventos iniciais e de tabelas são dados que constituem o contribuinte na EFD-REINF, sendo referenciados por praticamente todos os eventos. Por isso, quando são processados, requerem maior atenção quanto as regras de precedência.
 
-Situação do Evento
+Recomenda-se fortemente que o transmissor faça primeiramente a transmissão dos seus eventos iniciais e de tabelas. Em seguida, envie os eventos periódicos. Caso as regras de precedência não forem seguidas, a EFD-REINF rejeitará o evento.
 
-Numérico
+7.2. Envio de eventos de fechamento
 
-1Ativo 5 - Recusado
-
-Aplicação de recepção
-
-Numérico
-
-1 – Webservice Lote Síncrono 2 - Portal Web 3Api Lote Assíncrono
-
-7. Recomendações e boas práticas O objetivo desta seção é orientar os usuários dos Webservices a utilizarem a EFD-REINF seguindo boas práticas, facilitando a integração com o sistema.
-
-7.1. Respeitar a ordem de precedência no envio dos eventos em lotes A EFD-REINF controla a precedência do recebimento dos eventos, de acordo com as regras estabelecidas pelo leiaute, com o objetivo de garantir a integridade dos dados declarados. Os eventos iniciais e de tabelas são dados que constituem o contribuinte na EFD-REINF, sendo referenciados por praticamente todos os eventos. Por isso, quando são processados, requerem maior atenção quanto as regras de precedência. Recomenda-se fortemente que o transmissor faça primeiramente a transmissão dos seus eventos iniciais e de tabelas. Em seguida, envie os eventos periódicos. Caso as regras de precedência não forem seguidas, a EFD-REINF rejeitará o evento.
-
-7.2. Envio de eventos de fechamento Recomenda-se que o evento de fechamento seja enviado em lote separado, e somente após a confirmação de recibo de todos os eventos periódicos do período de apuração.
+Recomenda-se que o evento de fechamento seja enviado em lote separado, e somente após a confirmação de recibo de todos os eventos periódicos do período de apuração.
 
 44
 
@@ -1774,25 +1072,32 @@ não incluir "zeros não significativos" para campos numéricos, exceto quando o
 
 8. Sobre a Produção Restrita O ambiente de Produção Restrita da EFD-REINF tem o objetivo de disponibilizar uma infraestrutura para as empresas realizarem os testes funcionais de suas aplicações. 45
 
-A Produção Restrita terá a mesma versão da EFD-REINF que será disponibilizada em ambiente de produção. Toda evolução da EFD-REINF será implantada primeiramente no ambiente de Produção Restrita, onde ficará disponível para os testes das empresas por um determinado tempo a ser definido de acordo a característica/tamanho da mudança. Em seguida, será implantada no ambiente de Produção. Com isso, as empresas farão uso do ambiente de produção, somente após as suas aplicações estarem amadurecidas e estabilizadas diante dos testes realizados na Produção Restrita. É muito importante ressaltar que a Produção Restrita não é um ambiente para as Empresas realizarem testes de carga ou de performance antes de transmitirem para a Produção. Seguem abaixo as características dos ambientes: Ambiente de Produção Restrita
+A Produção Restrita terá a mesma versão da EFD-REINF que será disponibilizada em ambiente de produção. Toda evolução da EFD-REINF será implantada primeiramente no ambiente de Produção Restrita, onde ficará disponível para os testes das empresas por um determinado tempo a ser definido de acordo a característica/tamanho da mudança. Em seguida, será implantada no ambiente de Produção.
 
-Ambiente de Produção
+Com isso, as empresas farão uso do ambiente de produção, somente após as suas aplicações estarem amadurecidas e estabilizadas diante dos testes realizados na Produção Restrita.
 
-Menor capacidade de processamento
+É muito importante ressaltar que a Produção Restrita não é um ambiente para as Empresas realizarem testes de carga ou de performance antes de transmitirem para a Produção.
 
-Grande capacidade de processamento
+Seguem abaixo as características dos ambientes:
 
-Disponibilidade 24 x 7 (com maior flexibilidade para realização de janelas de manutenção)
+|  | Ambiente de Produção Restrita |  |  | Ambiente de Produção |  |
+| --- | --- | --- | --- | --- | --- |
+| Menor capacidade de processamento |  |  | Grande capacidade de processamento |  |  |
+| Disponibilidade 24 x 7 (com maior flexibilidade para realização de janelas de manutenção) |  |  | Disponibilidade 24 x7 |  |  |
+| Tempo limitado de guarda dos dados. (ver seção "Tempo de guarda dos dados" deste documento) |  |  | Tempo de guarda dos dados conforme legislação. |  |  |
+| Limitação da quantidade de eventos permitidos por contribuinte e tipo de evento (ver seção "Quantidade de eventos permitidos" deste documento) |  |  | Sem limite na quantidade de eventos permitidos |  |  |
+| Este ambiente não dá validade jurídica às informações recebidas. Dessa forma, os dados transmitidos pelas empresas podem ser reais ou fictícios. |  |  | As informações recebidas possuem validade jurídica. |  |  |
+| Testes funcionais |  |  | - |  |  |
 
-Disponibilidade 24 x7
+8.1. Restrições
 
-Tempo limitado de guarda dos dados. (ver seção "Tempo de guarda dos dados" deste documento) Limitação da quantidade de eventos permitidos por contribuinte e tipo de evento (ver seção "Quantidade de eventos permitidos" deste documento) Este ambiente não dá validade jurídica às informações recebidas. Dessa forma, os dados transmitidos pelas empresas podem ser reais ou fictícios. Testes funcionais
+O ambiente de Produção Restrita da EFD-REINF obrigará que o certificado digital usado para assinar os eventos seja do mesmo contribuinte (CNPJ) declarado nos eventos a serem enviados. Não serão aceitos certificados digitais do representante legal nem do procurador do contribuinte declarante.
 
-Tempo de guarda dos dados conforme legislação. Sem limite na quantidade de eventos permitidos
+Especificamente para os eventos abaixo serão aplicadas as seguintes restrições: R-2010 – Retenção Contribuição Previdenciária - Serviços Tomados:
 
-As informações recebidas possuem validade jurídica. -
+• o grupo idePrestServ poderá ter no máximo 5 ocorrências; • o grupo nfs poderá ter no máximo 10 ocorrências;
 
-8.1. Restrições O ambiente de Produção Restrita da EFD-REINF obrigará que o certificado digital usado para assinar os eventos seja do mesmo contribuinte (CNPJ) declarado nos eventos a serem enviados. Não serão aceitos certificados digitais do representante legal nem do procurador do contribuinte declarante. Especificamente para os eventos abaixo serão aplicadas as seguintes restrições: R-2010 – Retenção Contribuição Previdenciária - Serviços Tomados: • o grupo idePrestServ poderá ter no máximo 5 ocorrências; • o grupo nfs poderá ter no máximo 10 ocorrências; 46
+46
 
 R-2020 – Retenção Contribuição Previdenciária - Serviços Prestados • o grupo ideTomador poderá ter no máximo 5 ocorrências; • o grupo nfs poderá ter no máximo 10 ocorrências;
 

@@ -22,117 +22,69 @@ palavras_chave:
 
 # CPC 02 - Efeitos das mudanças nas taxas de câmbio e conversão de demonstrações contábeis
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 02 (R2) Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis Correlação às Normas Internacionais de Contabilidade – IAS 21 (BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 02 (R2)
+
+Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis
+
+Correlação às Normas Internacionais de Contabilidade – IAS 21 (BV2010)
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 2 |
+| ALCANCE | 3 – 7 |
+| DEFINIÇÕES | 8 – 16 |
+| Detalhamento das definições | 9 – 16 |
+| Moeda funcional | 9 – 14 |
+| Investimento líquido em entidade no exterior | 15 – 15A |
+| Item monetário | 16 |
+| RESUMO DA ABORDAGEM REQUERIDA POR ESTE PRONUNCIAMENTO | 17 – 19 |
+| ESTIMATIVA DA TAXA DE CÂMBIO À VISTA QUANDO UMA MOEDA NÃO É CONVERSÍVEL (ITENS A11 A A17) | 19A |
+| APRESENTAÇÃO DE TRANSAÇÃO EM MOEDA ESTRANGEIRA NA MOEDA FUNCIONAL | 20 – 37 |
+| Reconhecimento inicial | 20 – 22 |
+| Apresentação ao término de períodos de reporte subsequentes | 23 – 26 |
+| Reconhecimento de variação cambial | 27 - 34 |
+| Alteração na moeda funcional | 35 - 37 |
 
-Item
-
-OBJETIVO
-
-1–2
-
-ALCANCE
-
-3–7
-
-DEFINIÇÕES
-
-8 – 16
-
-Detalhamento das definições
-
-9 – 16
-
-Moeda funcional
-
-9 – 14
-
-Investimento líquido em entidade no exterior
-
-15 – 15A
-
-Item monetário
-
-16
-
-RESUMO DA ABORDAGEM REQUERIDA POR ESTE PRONUNCIAMENTO
-
-17 – 19
-
-ESTIMATIVA DA TAXA DE CÂMBIO À VISTA QUANDO UMA MOEDA NÃO É CONVERSÍVEL (ITENS A11 A A17)
-
-19A
-
-APRESENTAÇÃO DE TRANSAÇÃO EM MOEDA ESTRANGEIRA NA MOEDA FUNCIONAL
-
-20 – 37
-
-Reconhecimento inicial
-
-20 – 22
-
-Apresentação ao término de períodos de reporte subsequentes
-
-23 – 26
-
-Reconhecimento de variação cambial
-
-27 - 34
-
-Alteração na moeda funcional
-
-35 - 37
+1
 
 CPC_02(R2)_rev_27
 
-USO DE MOEDA DE APRESENTAÇÃO DIFERENTE DA MOEDA FUNCIONAL
+| USO DE MOEDA DE APRESENTAÇÃO DIFERENTE DA MOEDA FUNCIONAL | 38 – 49 |
+| --- | --- |
+| Conversão para a moeda de apresentação | 38 – 43 |
+| Conversão de entidade no exterior | 44 – 47 |
+| Baixa total ou parcial de entidade no exterior | 48 – 49 |
+| EFEITOS FISCAIS DE TODAS AS VARIAÇÕES CAMBIAIS | 50 |
+| DIVULGAÇÃO | 51 – 57B |
+| DISPOSIÇÕES TRANSITÓRIAS | 58 – 60C |
+| REVOGAÇÃO DE OUTRO PRONUNCIAMENTO | 61 - 62 |
+| APÊNDICE A – Orientação de aplicação - Conversibilidade |  |
 
-38 – 49
+Objetivo 1. Uma entidade pode manter atividades em moeda estrangeira de duas formas. Ela pode ter transações em moedas estrangeiras ou pode ter operações no exterior. Adicionalmente, a entidade pode apresentar suas demonstrações contábeis em uma moeda estrangeira. O objetivo deste Pronunciamento Técnico é orientar acerca de como incluir transações em moeda estrangeira e operações no exterior nas demonstrações contábeis da entidade e como converter demonstrações contábeis para moeda de apresentação. 2. Os principais pontos envolvem quais taxas de câmbio devem ser usadas e como reportar os efeitos das mudanças nas taxas de câmbio nas demonstrações contábeis. Alcance 3. Este pronunciamento deve ser adotado:
 
-Conversão para a moeda de apresentação
+(a) na contabilização de transações e saldos em moedas estrangeiras, exceto para aquelas
 
-38 – 43
+transações com derivativos e saldos dentro do alcance do Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração e da Orientação OCPC 03 – Instrumentos Financeiros: Reconhecimento, Mensuração e Evidenciação;
 
-Conversão de entidade no exterior
+(a) na contabilização de transações e saldos em moeda estrangeira, exceto para aquelas
 
-44 – 47
+transações com derivativos e saldos dentro do alcance do CPC 48 – Instrumentos Financeiros; (Alterada pela Revisão CPC 12)
 
-Baixa total ou parcial de entidade no exterior
+(b) na conversão de resultados e posição financeira de operações no exterior que são incluídos
 
-48 – 49
+nas demonstrações contábeis de uma entidade por meio de Consolidação, Consolidação Proporcional ou pela aplicação do Método de Equivalência Patrimonial; e
 
-EFEITOS FISCAIS DE TODAS AS VARIAÇÕES CAMBIAIS
+(b) na conversão de resultados e posição financeira de operações no exterior que são incluídas
 
-50
+nas demonstrações contábeis da entidade por meio de consolidação ou pela aplicação do método da equivalência patrimonial; e (Alterada pela Revisão CPC 03)
 
-DIVULGAÇÃO
-
-51 – 57B
-
-DISPOSIÇÕES TRANSITÓRIAS
-
-58 – 60C
-
-REVOGAÇÃO DE OUTRO PRONUNCIAMENTO
-
-61 - 62
-
-APÊNDICE A – Orientação de aplicação - Conversibilidade
-
-Objetivo 1.
-
-Uma entidade pode manter atividades em moeda estrangeira de duas formas. Ela pode ter transações em moedas estrangeiras ou pode ter operações no exterior. Adicionalmente, a entidade pode apresentar suas demonstrações contábeis em uma moeda estrangeira. O objetivo deste Pronunciamento Técnico é orientar acerca de como incluir transações em moeda estrangeira e operações no exterior nas demonstrações contábeis da entidade e como converter demonstrações contábeis para moeda de apresentação.
-
-2.
-
-Os principais pontos envolvem quais taxas de câmbio devem ser usadas e como reportar os efeitos das mudanças nas taxas de câmbio nas demonstrações contábeis.
-
-Alcance 3.
-
-Este pronunciamento deve ser adotado: (a) na contabilização de transações e saldos em moedas estrangeiras, exceto para aquelas transações com derivativos e saldos dentro do alcance do Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração e da Orientação OCPC 03 – Instrumentos Financeiros: Reconhecimento, Mensuração e Evidenciação; (a) na contabilização de transações e saldos em moeda estrangeira, exceto para aquelas transações com derivativos e saldos dentro do alcance do CPC 48 – Instrumentos Financeiros; (Alterada pela Revisão CPC 12) (b) na conversão de resultados e posição financeira de operações no exterior que são incluídos nas demonstrações contábeis de uma entidade por meio de Consolidação, Consolidação Proporcional ou pela aplicação do Método de Equivalência Patrimonial; e (b) na conversão de resultados e posição financeira de operações no exterior que são incluídas nas demonstrações contábeis da entidade por meio de consolidação ou pela aplicação do método da equivalência patrimonial; e (Alterada pela Revisão CPC 03) 2
+2
 
 CPC_02(R2)_rev_27
 
@@ -493,6 +445,19 @@ O objetivo do diagrama a seguir é ajudar as entidades a avaliarem se uma moeda 
 21
 
 CPC_02(R2)_rev_27
+
+<!-- figura 5c3661e5df85 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Fluxo: moeda conversível (CPC 02), duas etapas
+>
+> **Etapa I: Avaliar se uma moeda é conversível**
+> 1. Pergunta: "A moeda é conversível em outra moeda na data de mensuração para finalidade específica (ver itens 8, 8A, 8B e A2 a A10)?"
+> 2. Sim → "Aplicar os requesitos aplicáveis pelo CPC 02".
+>
+> **Etapa II: Estimar a taxa de câmbio à vista quando uma moeda não é conversível**
+> 3. Não → "Na data de mensuração, estimar a taxa de câmbio à vista que atenda ao objetivo do item 19A usando: (a) Uma taxa de câmbio observável sem ajuste (ver itens A11 a A16); ou (b) Outra técnica de estimativa (ver item A17)."
 
 Etapa I: Avaliar se uma moeda é conversível (itens 8, 8A e 8B) A2
 

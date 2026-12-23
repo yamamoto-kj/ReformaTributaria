@@ -32,6 +32,10 @@ Redação original, efeitos até 31.12.09
 
 ANEXO XVIII
 
+> **[Imagem que a fonte não entrega: https://www3.sefaz.es.gov.br/legislacao/doc_asset/RICMS%20-%20Dec%201090-R/08%20-%20Anexos/18%2520-%2520ANEXO%2520XVIII_arquivos/image001.png (erro 404 em 22/12/2026)]** O modelo está só na imagem; consulte a publicação original.
+
 (a que se refere o art. 311 do RICMS/ES)
 
 DEMONSTRATIVO DO ESTOQUE DE CAFÉ E SACARIA NOVA
+
+> **[Imagem que a fonte não entrega: https://www3.sefaz.es.gov.br/legislacao/doc_asset/RICMS%20-%20Dec%201090-R/08%20-%20Anexos/18%2520-%2520ANEXO%2520XVIII_arquivos/image002.png (erro 404 em 22/12/2026)]** O modelo está só na imagem; consulte a publicação original.

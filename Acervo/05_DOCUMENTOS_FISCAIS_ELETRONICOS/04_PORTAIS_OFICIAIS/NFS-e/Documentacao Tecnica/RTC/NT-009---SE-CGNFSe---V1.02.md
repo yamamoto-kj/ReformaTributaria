@@ -1,6 +1,6 @@
 # NT-009---SE-CGNFSe---V1.02
 
-> Conversão automática do PDF original `NT-009---SE-CGNFSe---V1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-009---SE-CGNFSe---V1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -22,8 +22,6 @@ de Padrão Nacional (SE/CGNFS-e)
 
 Sumário
 
-1. Introdução ............................................................................................................................................. 3
-
 | 1. Introdução ............................................................................................................................................. 3 |  |  |
 | --- | --- | --- |
 | 2. Atualizações ........................................................................................................................................... 3 |  |  |
@@ -43,7 +41,7 @@ Sumário
 | 2.12 Inclusão de novos campos e atualizações do grupo de informações sobre transações entre residentes |  |  |
 | ou domiciliados no Brasil com residentes ou domiciliados no exterior (“comExt”) ........................................ 15 |  |  |
 | 2.13 Criação do campo “vAjusteBCIBSCBSComExt” .................................................................................... 17 |  |  |
-| 2.14 Atualizações no grupo de informações relativas às atviidades de eventos ......................................... 18 |  |  |
+| 2.14 Atualizações no grupo de informações relativas às atividades de eventos ......................................... 18 |  |  |
 | 2.15 Inserção do grupo de informações relativas às operações de condomínios ....................................... 19 |  |  |
 | 2.16 Reposicionamento dos campos “CST” e “cClassTrib” e Adequação das Regras de Ocorrência dos |  |  |
 | Grupos IBS/CBS ................................................................................................................................................ 21 |  |  |
@@ -85,8 +83,6 @@ Atualização dos campos “CNPJ” para o “TIPO” caractere (C) para contemp
 
 |  | NFSe/infNFSe/ |  |  | valores |  |  | G |  |  | - |  |  | 0-1 |  |  | - |  |  | Grupo de valores referentes ao serviço prestado |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-
-NFSe/infNFSe/ valores G - 0-1 - Grupo de valores referentes ao serviço prestado
 
 • Criação da planilha “NFS-e_AJUSTE_LEIAUTE” com os tipos de notas de ajuste que serão possíveis no contexto da NFS-e e seus respectivos grupos/campos: marcados com X quando não deverão ser informados (DPS) ou não existirão no documento ou com V quando poderão ser
 
@@ -147,18 +143,19 @@ Na DPS:
 
 4
 
+> **Riscado no original (texto retirado nesta versão):** tachadas
 
 <!-- página 5 -->
 
-|  | NFSe/infNFSe/DPS/infDPS/v |  | docAjusteBC | G | - |  | 1- |  | - | Grupo de informações de documento utilizado para ajuste dos valores de base de cálculo (ISSQN e/ou IBS/CBS). |  |  |
+|  | NFSe/infNFSe/DPS/infDPS/v |  | docAjusteBC | G | - |  | 1- |  | - |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | alores/vAjusteBC/documento |  |  |  |  |  | 10 |  |  |  | Grupo de informações de documento utilizado para ajuste dos |  |
 |  | s |  |  |  |  |  | 00 |  |  |  | valores de base de cálculo (ISSQN e/ou IBS/CBS). |  |
 | NFSe/infNFSe/DPS/infDPS/valore s/vAjusteBC/documentos/docAjus teBC/ |  |  | tpAjusteBC | E | N | 1-1 |  |  | 1-3 |  | Tipo de Ajuste: |  |
-|  |  |  |  |  |  |  |  |  |  |  | 1 – Alimentação e bebidas/frigobar; |  |
+|  |  |  |  |  |  |  |  |  |  |  | ~~1 – Alimentação e bebidas/frigobar;~~ |  |
 |  |  |  |  |  |  |  |  |  |  |  | 2 – Materiais; |  |
-|  |  |  |  |  |  |  |  |  |  |  | 3 - Produção Externa; |  |
-|  |  |  |  |  |  |  |  |  |  |  | 4 - Reembolso de despesas; |  |
+|  |  |  |  |  |  |  |  |  |  |  | ~~3 - Produção Externa;~~ |  |
+|  |  |  |  |  |  |  |  |  |  |  | ~~4 - Reembolso de despesas;~~ |  |
 |  |  |  |  |  |  |  |  |  |  |  | 5 – Repasse consorciado; |  |
 |  |  |  |  |  |  |  |  |  |  |  | 6 – Repasse plano de saúde; |  |
 |  |  |  |  |  |  |  |  |  |  |  | 7 – Serviços; |  |
@@ -204,8 +201,49 @@ Na DPS:
 |  | s/docAjusteBC/ |  |  |  |  |  |  |  |  |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/valore s/vAjusteBC/documentos/docAjus teBC/docOutro/ |  |  | nDoc | E | C | 1-1 |  |  | 1-255 |  |  |  |
 
+Descrição do ajuste quando o tipo informado (tpAjusteBC) é "99 – Outras
+
+deduções exclusivas do ISSQN"
+
+ou "199 – Outros reembolsos ou ressarcimentos recebidos por valores pagos
+
+relativos a operações por conta e ordem de terceiro".
+
+Data da emissão do documento dedutível.
+
+Ano, mês e dia (AAAA-MM-DD)
+
+Data da competência do documento dedutível.
+
+Ano, mês e dia (AAAA-MM-DD)
+
+Documento fiscal a que se refere a chaveDfe que seja um dos documentos
+
+do Repositório Nacional:
+
+1 = NFS-e; 2 = NF-e; 3 = CT-e; 9 = Outro;
+
+Descrição da DF-e a que se refere a chaveDfe que seja um dos documentos do Repositório Nacional. Deve ser preenchido apenas quando tipoChaveDFe
+
+= 9 (Outro).
+
+Chave do Documento Fiscal eletrônico do repositório nacional referenciado
+
+para os casos de operações já tributadas.
+
+Código do município emissor do documento fiscal que não se encontra no
+
+repositório nacional
+
+Número do documento fiscal que não se encontra no repositório nacional
+
+Descrição do documento fiscal
+
+Número do documento não fiscal.
+
 5
 
+> **Riscado no original (texto retirado nesta versão):** 1 – Alimentação e bebidas/frigobar; · 3 - Produção Externa; · 4 - Reembolso de despesas;
 
 <!-- página 6 -->
 
@@ -220,10 +258,10 @@ Na DPS:
 |  | NFSe/infNFSe/DPS/infDPS/valore |  | CPF | CE | N | 1-1 | 11 | Número da inscrição federal (CPF) do fornecedor do serviço. |  |  |
 |  | s/vAjusteBC/documentos/docAjus |  |  |  |  |  |  |  |  |  |
 |  | teBC/fornec/ |  |  |  |  |  |  |  |  |  |
-|  | NFSe/infNFSe/DPS/infDPS/valore |  | NIF | CE | C | 1-1 | 40 | Este elemento só deverá ser preenchido para fornecedores não residentes no Brasil. |  |  |
+|  | NFSe/infNFSe/DPS/infDPS/valore |  | NIF | CE | C | 1-1 | 40 |  |  |  |
 |  | s/vAjusteBC/documentos/docAjus |  |  |  |  |  |  |  | Este elemento só deverá ser preenchido para fornecedores não residentes |  |
 |  | teBC/fornec/ |  |  |  |  |  |  |  | no Brasil. |  |
-| NFSe/infNFSe/DPS/infDPS/valore s/vAjusteBC/documentos/docAjus teBC/fornec/ |  |  | cNaoNIF | CE | N | 1-1 | 1 |  | Motivo para não informação do NIF: |  |
+|  |  |  | cNaoNIF | CE | N | 1-1 | 1 |  | Motivo para não informação do NIF: |  |
 |  | NFSe/infNFSe/DPS/infDPS/valore |  |  |  |  |  |  |  | 0 - Não informado na nota de origem; |  |
 |  | s/vAjusteBC/documentos/docAjus |  |  |  |  |  |  |  | 1 - Dispensado do NIF; |  |
 |  | teBC/fornec/ |  |  |  |  |  |  |  | 2 - Não exigência do NIF; |  |
@@ -266,10 +304,10 @@ Na DPS:
 |  | NFSe/infNFSe/DPS/infDPS/valore |  | xCpl | E | C | 0-1 | 1-156 | Complemento do endereço do fornecedor. |  |  |
 |  | s/vAjusteBC/documentos/docAjus |  |  |  |  |  |  |  |  |  |
 |  | teBC/fornec/ |  |  |  |  |  |  |  |  |  |
-|  | NFSe/infNFSe/DPS/infDPS/valore |  | xBairro | E | C | 1-1 | 1-60 | Bairro do endereço do fornecedor. |  |  |
+|  | NFSe/infNFSe/DPS/infDPS/valore |  | xBairro | E | C | 1-1 | 1-60 |  |  |  |
 |  | s/vAjusteBC/documentos/docAjus |  |  |  |  |  |  |  |  |  |
 |  | teBC/fornec/ |  |  |  |  |  |  |  | Bairro do endereço do fornecedor. |  |
-| NFSe/infNFSe/DPS/infDPS/valore s/vAjusteBC/documentos/docAjus teBC/fornec/ |  |  | fone | E | N | 0-1 | 6-20 |  | Número do telefone do fornecedor. |  |
+|  |  |  | fone | E | N | 0-1 | 6-20 |  | Número do telefone do fornecedor. |  |
 |  | NFSe/infNFSe/DPS/infDPS/valore |  |  |  |  |  |  |  | (Preencher com o Código DDD + número do telefone. |  |
 |  | s/vAjusteBC/documentos/docAjus |  |  |  |  |  |  |  | Nas operações com exterior é permitido informar o código do país + código |  |
 |  | teBC/fornec/ |  |  |  |  |  |  |  | da localidade + número do telefone) |  |
@@ -277,7 +315,9 @@ Na DPS:
 |  | s/vAjusteBC/documentos/docAjus |  |  |  |  |  |  |  |  |  |
 |  | teBC/fornec/ |  |  |  |  |  |  |  |  |  |
 
-E C 0-1 1-80 E-mail do fornecedor.
+Descrição do documento não fiscal.
+
+E-mail do fornecedor.
 
 • Para melhor compreensão acerca do novo grupo, foi criada, no AnexoVI- LeiautesRN_RTC_IBSCBS-V1.04.00 – NT009, a tabela “AJUSTE_BC_REPERCUSSÃO” com os tipos de ajuste e os seus respectivos efeitos nas bases de cálculo do ISSQN, do IBS/CBS e na Receita Bruta do Simples Nacional;
 
@@ -322,7 +362,7 @@ OBS: Importante esclarecer que, em razão das evoluções trazidas neste tópico
 |  |  |  |  |  |  |  | vBC = vServ - descIncond - (vAjusteBCISSQN + vCalcAjusteBCISSQN) - |  |
 |  |  |  |  |  |  |  | (vRedBCBM ou VCalcBM) |  |
 
-(vRedBCBM ou VCalcBM) • Alteração do nome do campo “vCalcReeRepRes” para “vCalcAjusteBCIBSCBS” visando maior clareza na descrição e na fórmula da base de cálculo do IBS e da CBS, que passa a contemplar os ajustes (deduções/reduções ou reembolso, repasse ou ressarcimento) incidentes sobre a base de cálculo destes tributos:
+• Alteração do nome do campo “vCalcReeRepRes” para “vCalcAjusteBCIBSCBS” visando maior clareza na descrição e na fórmula da base de cálculo do IBS e da CBS, que passa a contemplar os ajustes (deduções/reduções ou reembolso, repasse ou ressarcimento) incidentes sobre a base de cálculo destes tributos:
 
 | NFSe/infNFSe/IBSCBS/valores/ | vCalcAjusteBCIBSCBS | E | N | 0-1 | 1-15V2 |
 | --- | --- | --- | --- | --- | --- |
@@ -341,8 +381,6 @@ cálculo (BC) do IBS e da CBS.
 |  | vCalcAjusteBCLocImoveis |  |  |  |  |  |  |
 |  |  |  |  |  |  | cessão onerosa ou arrendamento de bens imóveis. Apenas para os subitens |  |
 |  |  |  |  |  |  | 99.03. |  |
-
-99.03.
 
 • Atualização da fórmula de base de cálculo do IBS/CBS (NFSe/infNFSe/IBSCBS/valores/vBC):
 
@@ -397,15 +435,16 @@ Na NFS-e:
 
 • Inserção do campo “vReceitaBrutaSN” que representará o valor da receita bruta para os optantes pelo regime do Simples Nacional e servirá de base para a apuração dos tributos abarcados por este regime:
 
-| NFSe/infNFSe/IBSCBS/valores/ | vReceitaBrutaSN | E | N | 0-1 | 1-15V2 | Valor da Receita Bruta para os Optantes do Simples Nacional. |  |
+| NFSe/infNFSe/IBSCBS/valores/ | vReceitaBrutaSN | E | N | 0-1 | 1-15V2 | ~~Valor da Receita Bruta para os Optantes do Simples Nacional.~~ |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  | vReceitaBrutaSN = vServ - descIncond - vCalcAjusteBCIBSCBS - |  |
-|  |  |  |  |  |  | vCalcAjusteBCISSQN* |  |
-|  |  |  |  |  |  | *apenas quando o valor calculado se referir à soma a partir de |  |
-|  |  |  |  |  |  | docAjusteBC/tpAjusteBC do tipo = "9 - Profissional parceiro" |  |
+|  |  |  |  |  |  | ~~vReceitaBrutaSN = vServ - descIncond - vCalcAjusteBCIBSCBS -~~ |  |
+|  |  |  |  |  |  | ~~vCalcAjusteBCISSQN*~~ |  |
+|  |  |  |  |  |  | ~~*apenas quando o valor calculado se referir à soma a partir de~~ |  |
+|  |  |  |  |  |  | ~~docAjusteBC/tpAjusteBC do tipo = "9 - Profissional parceiro"~~ |  |
 
 9
 
+> **Riscado no original (texto retirado nesta versão):** Valor da Receita Bruta para os Optantes do Simples Nacional. · vReceitaBrutaSN = vServ - descIncond - vCalcAjusteBCIBSCBS - · vCalcAjusteBCISSQN* · *apenas quando o valor calculado se referir à soma a partir de · docAjusteBC/tpAjusteBC do tipo = "9 - Profissional parceiro"
 
 <!-- página 10 -->
 
@@ -416,7 +455,7 @@ Na NFS-e:
 |  | indicador “tpRBSN”, presente junto ao cClassTrib informado (de acordo com os indicadores |  |
 |  | vinculados ao respectivo código); |  |
 
-| Valor da Receita Bruta para os Optantes do Simples Nacional. Se o indicador tpRBSN para o código da classificação tributária (cClassTrib) informado for igual a 0 (Não é receita bruta), então vReceitaBrutaSN = 0. Se o indicador tpRBSN para o código da classificação tributária (cClassTrib) informado for diferente de 0 (Não é receita bruta), então vReceitaBrutaSN = vServ - descIncond - vCalcAjusteBCIBSCBS - vCalcAjusteBCISSQN* *apenas quando o valor calculado se referir à soma a partir de docAjusteBC/tpAjusteBC do tipo = "9 - Profissional parceiro" |  | A segregação entre Receita Interna e Externa se dará pelo indicador "tpRBSN" do cClassTrib, descritos abaixo: 1 - Receita bruta - interna 2 - Receita bruta - interna sem cálculo de IBS e CBS 3 - Receita bruta - exportação direta 4 - Receita bruta - exportação indireta 5 - Receita Bruta - mercado interno e exportação (50/50) 0 - Não é receita bruta 9 - Fornecimento incompatível com SN Deve-se deduzir da receita bruta os valores informados pelo salão quando tpAjusteBC = 9 ("Profissional parceiro") |  |
+| Valor da Receita Bruta para os Optantes do Simples Nacional. Se o indicador tpRBSN para o código da classificação tributária (cClassTrib) informado for igual a 0 (Não é receita bruta), então vReceitaBrutaSN = 0. Se o indicador tpRBSN para o código da classificação tributária (cClassTrib) informado for diferente de 0 (Não é receita bruta), então vReceitaBrutaSN = vServ - descIncond - vCalcAjusteBCIBSCBS - vCalcAjusteBCISSQN* *apenas quando o valor calculado se referir à soma a partir de docAjusteBC/tpAjusteBC do tipo = "9 - Profissional parceiro" |  | A segregação entre Receita Interna e Externa se dará pelo indicador "tpRBSN" do cClassTrib, descritos abaixo: 1 - Receita bruta - interna 2 - Receita bruta - interna sem cálculo de IBS e CBS 3 - Receita bruta - exportação direta ~~4 - Receita bruta - exportação indireta~~ ~~5 - Receita Bruta - mercado interno e exportação (50/50)~~ 0 - Não é receita bruta 9 - Fornecimento incompatível com SN Deve-se deduzir da receita bruta os valores informados pelo salão quando tpAjusteBC = 9 ("Profissional parceiro") |  |
 | --- | --- | --- | --- |
 
 • Criação do grupo “gTribSN” que conterá as informações da composição do valor do IBS e da CBS para os optantes pelo regime do Simples Nacional com regime de apuração da CBS e/ou do IBS por esse regime de apuração:
@@ -451,6 +490,7 @@ Reinserção do campo “indFinal” para indicação de operações que se conf
 
 10
 
+> **Riscado no original (texto retirado nesta versão):** 4 - Receita bruta - exportação indireta · 5 - Receita Bruta - mercado interno e exportação (50/50)
 
 <!-- página 11 -->
 
@@ -541,8 +581,6 @@ Reestruturação do grupo “imovel”:
 |  |  |  |  |  |  |  |  |  | IPTU, Condomínio, Redutor social, etc. -, não devendo ser inserido o |  |
 |  |  |  |  |  |  |  |  |  | valor proporcional do coproprietário) |  |
 
-valor proporcional do coproprietário)
-
 • Em razão da criação do grupo “gLocacao” em “imovel”, foram promovidas alterações nas regras de validação dos campos “vServ”, “vDescIncond” e “vDescCond”:
 
 | NFSe/infNFSe/DPS/infDPS/valore s/vServPrest/ |  |  | vServ | E | N | 1-1 | 1-15V2 |  | Valor monetário do serviço (R$). |  |
@@ -557,8 +595,6 @@ valor proporcional do coproprietário)
 | NFSe/infNFSe/DPS/infDPS/valore s/vDescCondIncond/ |  |  | vDescCond | E | N | 0-1 | 1-15V2 |  | Valor monetário do desconto condicionado (R$). |  |
 |  |  |  |  |  |  |  |  |  | (Para os códigos de tributação nacional do subitem 99.03, vDescCond = |  |
 |  |  |  |  |  |  |  |  |  | pCopropriedade x vDescCondTot) |  |
-
-pCopropriedade x vDescCondTot)
 
 2.7 Alteração do nome do grupo “gLocBensMoveis” para “bensMoveis”
 
@@ -699,6 +735,22 @@ Declaração de Prestação de Serviços – DPS (“infDPS”), logo após os c
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | + número do telefone) |  |
 |  | NFSe/infNFSe/DPS/infDPS/dest/ |  |  | email |  | E |  |  | C |  |  | 0-1 |  |  | 1-80 |  |  |  |  |  |
 
+Número da inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) do
+
+destinatário de serviço
+
+Número da inscrição no Cadastro Nacional de Pessoa Física (CPF) do
+
+destinatário do serviço
+
+Número de identificação fiscal fornecido por órgão de administração
+
+tributária no exterior
+
+Nome / Nome Empresarial do destinatário
+
+E-mail do destinatário.
+
 2.12 Inclusão de novos campos e atualizações do grupo de informações sobre transações entre residentes ou domiciliados no Brasil com residentes ou domiciliados no exterior (“comExt”)
 
 Por exigência dos regulamentos do IBS e da CBS (Resolução CGIBS Nº 6, de 30 de abril de 2026, e Decreto Nº 12.955, de 29 de abril de 2026), foram criados os campos “nFatura”, “vFatura” e “nContCambio”, de forma a permitir a inclusão do número da fatura ou de documento que comprove a transação de comércio exterior, seu respectivo valor, além do número do contrato de câmbio ou documento que acobertou o pagamento da operação.
@@ -813,8 +865,6 @@ Por fim, a partir de 01/01/2027, o domínio "Desconhecido (tipo não informado n
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ABRIL DE 2026, que Regulamenta a Contribuição Social sobre Bens e |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Serviços – CBS e dá outras providências.) |  |
 
-Serviços – CBS e dá outras providências.)
-
 2.13 Criação do campo “vAjusteBCIBSCBSComExt”
 
 Com o objetivo de viabilizar o correto cálculo da base de cálculo do IBS e da CBS em situações específicas previstas na legislação, foi criado no layout da NFS-e o campo “vAjusteBCIBSCBSComExt”.
@@ -824,8 +874,6 @@ O referido campo destina-se a registrar ajustes positivos ou negativos aplicáve
 | NFSe/infNFSe/DPS/infDPS/valores/vAjusteBC/ |  | vAjusteBCIBSCBSComE |  | E | N | 0-1 | 1-15V2 |  | Valor monetário padrão para ajuste dos valores de base de |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | xt |  |  |  |  |  |  | cálculo do IBS/CBS nos casos de Comércio Exterior. |  |
-
-cálculo do IBS/CBS nos casos de Comércio Exterior.
 
 Hipóteses de Utilização:
 
@@ -869,8 +917,6 @@ Em decorrência da criação desse campo, foram revistas as fórmulas de cálcul
 |  |  |  |  |  |  |  | ou |  |
 |  |  |  |  |  |  |  | vBC = vServ - descIncond – (vCalcAjusteBCIBSCBS ou vCalcAjusteBCLocImoveis) – vISSQN + |  |
 |  |  |  |  |  |  |  | (vAjusteBCIBSCBSComExt) (a partir de 2027 até 2032) |  |
-
-(vAjusteBCIBSCBSComExt) (a partir de 2027 até 2032)
 
 2.14 Atualizações no grupo de informações relativas às atividades de eventos
 
@@ -1113,7 +1159,7 @@ Em decorrência dessa alteração, o código aleatório gerado automaticamente p
 
 A alteração tem por objetivo reduzir a possibilidade de ocorrência de duplicidades na geração do identificador da NFS-e, especialmente em cenários em que o contribuinte precisa migrar entre ambientes de emissão. A título de exemplo, destacam-se situações de desenquadramento do Microempreendedor Individual (MEI), quando o contribuinte deixa de utilizar o Emissor Nacional e passa a utilizar o sistema próprio disponibilizado pelo município de sua jurisdição.
 
-| NFSe/infNFSe/ | id | ID | C | 1-1 | 53 | Informar o identificador precedido do literal ‘ID’. A formação do identificador de 53 posições da NFS-e é: "NFS" + Cód.Mun. (7) + Amb.Ger. (1) + Tipo de Inscrição Federal (1) + Inscrição Federal (14 - CPF completar com 000 à esquerda) + nNFSe (13) + AnoMes Emis. (4) + Série da DPS (5) + Cód. Aleat. (4) + DV (1) Código numérico de 9 de 4 posições, aleatório, gerado automaticamente pelo sistema gerador da NFS-e. |
+| NFSe/infNFSe/ | id | ID | C | 1-1 | 53 | Informar o identificador precedido do literal ‘ID’. A formação do identificador de 53 posições da NFS-e é: "NFS" + Cód.Mun. (7) + Amb.Ger. (1) + Tipo de Inscrição Federal (1) + Inscrição Federal (14 - CPF completar com 000 à esquerda) + nNFSe (13) + AnoMes Emis. (4) + Série da DPS (5) + Cód. Aleat. (4) + DV (1) Código ~~numérico de 9~~ de 4 posições, aleatório, gerado automaticamente pelo sistema gerador da NFS-e. |
 | --- | --- | --- | --- | --- | --- | --- |
 
 2.18 Criação do grupo de informações referente a emissões por representação do emitente da NFS-e
@@ -1124,6 +1170,7 @@ A implementação está inserida no contexto da funcionalidade de Procuração/R
 
 23
 
+> **Riscado no original (texto retirado nesta versão):** numérico de 9
 
 <!-- página 24 -->
 
@@ -1137,8 +1184,6 @@ O referido grupo será gerado pela Sefin Nacional e exclusivamente nas hipótese
 |  | NFSe/infNFSe/emitRepres/ |  |  | CNPJ |  |  | CE |  |  | C |  |  | 1-1 | 14 |  |  | Número da inscrição federal (CNPJ) do representante do emitente da NFS-e. |  |
 |  | NFSe/infNFSe/emitRepres/ |  |  | CPF |  |  | CE |  |  | N |  |  | 1-1 | 11 |  |  | Número da inscrição federal (CPF) do representante do emitente da NFS-e. |  |
 
-NFSe/infNFSe/emitRepres/ CPF CE N 1-1 11 Número da inscrição federal (CPF) do representante do emitente da NFS-e.
-
 2.19 Reordenação dos campos "xTpDesconto" e "vDesconto" do grupo “gDesconto”
 
 Visando padronizar a ordenação dos campos que compõem o layout da NFS-e, os campos "xTpDesconto" e "vDesconto", do grupo de informações dos descontos concedidos nas taxas e demais valores condominiais cobrados do condômino ("gDesconto"), foram reordenados, seguindo a lógica sequencial dos demais grupos de informações do layout da NFS-e.
@@ -1150,8 +1195,6 @@ Visando padronizar a ordenação dos campos que compõem o layout da NFS-e, os c
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDesconto/ | tpDesconto | E | N | 1-1 | 1 | 1 - Desconto Incondicionado 2 - Desconto Condicionado |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDesconto/ | xTpDesconto | E | C | 1-1 | 1-150 | Descrição do tipo do desconto aplicado pelo Condomínio. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDesconto/ | vDesconto | E | N | 1-1 | 1-15V2 | Valor do desconto em R$. |  |
-
-NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDesconto/ vDesconto E N 1-1 1-15V2 Valor do desconto em R$.
 
 2.20 Mudanças nas regras do campo Tipo de Operação (“tpOper”)
 
@@ -1168,11 +1211,14 @@ A alteração também reforça a correta aplicação do regime tributário espec
 
 <!-- página 25 -->
 
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/ | tpOper | E | N | 0-1 | 1 | Tipo de Operação com Entes Governamentais, ou outros serviços sobre bens imóveis ou operação/serviço continuado: 1 – Fornecimento com pagamento posterior; 2 - Recebimento do pagamento com fornecimento já realizado; 3 – Fornecimento com pagamento já realizado; 4 – Recebimento do pagamento com fornecimento posterior; 5 – Fornecimento e recebimento do pagamento concomitantes; | Campo deve ser informado para as seguintes situações previstas na LC 214/2025: Aquisição de serviços pela administração pública direta, por autarquias e por fundações públicas: Art. 10 §2º (Qualquer serviço); Cessão onerosa de bem imóvel: Art. 254 III (Serviço 25.05 da LC 116/2003); Arrendamento de bem imóvel: Art. 254 III (Serviço 15.09 da LC 116/2003); Administração de bem imóvel: Art. 254 IV (Serviço 17.12 da LC 116/2003); Intermediação de bem imóvel: Art. 254 IV (Serviço 10.05 da LC 116/2003); Serviço Continuado ("indServCont" = 1). |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/ | tpOper | E | N | 0-1 | 1 | Tipo de Operação com Entes Governamentais, ou outros serviços sobre bens imóveis ou operação/serviço continuado: 1 – Fornecimento com pagamento posterior; 2 - Recebimento do pagamento com fornecimento já realizado; 3 – Fornecimento com pagamento já realizado; 4 – Recebimento do pagamento com fornecimento posterior; 5 – Fornecimento e recebimento do pagamento concomitantes; | Campo deve ser informado para as seguintes situações previstas na LC 214/2025: Aquisição de serviços pela administração pública direta, por autarquias e por fundações públicas: Art. 10 §2º (Qualquer serviço); ~~Cessão onerosa de bem imóvel: Art. 254 III~~ ~~(Serviço 25.05 da LC 116/2003);~~ ~~Arrendamento de bem imóvel: Art. 254 III~~ ~~(Serviço 15.09 da LC 116/2003);~~ Administração de bem imóvel: Art. 254 IV (Serviço 17.12 da LC 116/2003); Intermediação de bem imóvel: Art. 254 IV (Serviço 10.05 da LC 116/2003); Serviço Continuado ("indServCont" = 1). |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
-10.05 da LC 116/2003); Serviço Continuado ("indServCont" = 1).    CARLOS EDUARDO BURKLE Auditor Fiscal de Tributos – Londrina/PR Secretário-Executivo da Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço
+CARLOS EDUARDO BURKLE Auditor Fiscal de Tributos – Londrina/PR Secretário-Executivo da Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço
 
 Eletrônica de Padrão Nacional (SE/CGNFS-e)
 
 25
+
+> **Riscado no original (texto retirado nesta versão):** ou · Cessão onerosa de bem imóvel: Art. 254 III · (Serviço 25.05 da LC 116/2003); · Arrendamento de bem imóvel: Art. 254 III · (Serviço 15.09 da LC 116/2003);
+

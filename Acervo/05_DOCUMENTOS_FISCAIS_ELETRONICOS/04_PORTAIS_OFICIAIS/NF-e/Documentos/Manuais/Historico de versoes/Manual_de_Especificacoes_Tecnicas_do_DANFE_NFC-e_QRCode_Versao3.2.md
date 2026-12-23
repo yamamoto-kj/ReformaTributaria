@@ -1,6 +1,6 @@
 # Manual_de_Especificacoes_Tecnicas_do_DANFE_NFC-e_QRCode_Versao3.2
 
-> Conversão automática do PDF original `Manual_de_Especificacoes_Tecnicas_do_DANFE_NFC-e_QRCode_Versao3.2.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Manual_de_Especificacoes_Tecnicas_do_DANFE_NFC-e_QRCode_Versao3.2.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -191,13 +191,31 @@ detalhadas dos itens de mercadorias, que serão apresentadas na divisão do Deta
 
 Venda ou no resultado da consulta pública da NFC-e no portal da Secretaria de Fazenda.
 
+<!-- figura 7fd1bb374f92 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e – divisões de I a VIII
+>
+> | Divisão | Conteúdo |
+> |---|---|
+> | I | Logotipo "NFC-e"; Razão Social da Empresa; CNPJ - 99.999.999/9999-99; Inscrição Municipal - CCCCCCCCCCCCCC; Inscrição Estadual - CCCCCCCCCCCCCC; Endereço Completo (Logradouro, nº, bairro, Município, Sigla UF) |
+> | II | DANFE NFC-e - Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica; "Não permite aproveitamento de crédito de ICMS" |
+> | III | ÁREA DO DETALHE DA VENDA |
+> | IV | QTD. TOTAL DE ITENS 999; VALOR TOTAL R$ 999999999999999.99; FORMA DE PAGAMENTO / Valor Pago; Dinheiro 999999999999999.99; Cheque 999999999999999.99 |
+> | V | Informação dos Tributos Totais Incidentes (Lei Federal 12.741 /2012) 999999999999999.99 |
+> | Va | ÁREA DE MENSAGEM DE INTERESSE DO CONTRIBUINTE |
+> | VI | ÁREA DE MENSAGEM FISCAL; Número 999999999 Série 999 Emissão DD/MM/AAAA HH:MM:SS; Consulte pela Chave de Acesso em www.; CHAVE DE ACESSO; 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+> | VII | CONSUMIDOR; CNPJ: ou CPF: ou Id. Estrangeiro: CCCCCCCCCCCCCCCCCCCC NOME DO CONSUMIDOR; Endereço Consumidor (Logradouro, nº, bairro, Município) |
+> | VIII | "Consulta via leitor de QR Code"; QR Code (exemplo); Protocolo de Autorização: 999999999999999 DD/MM/AAAA HH:MM:SS |
+
 Figura 1: DANFE NFC-e com suas divisões
 
 2.3.1 Divisão I - Informações do Cabeçalho
 
 O cabeçalho deverá conter as seguintes informações:
 
-Logo NFC-e (opcional) Logo do Contribuinte (opcional) Razão social do Emitente CNPJ do Emitente Inscrição Estadual do Emitente    Inscrição Municipal do Emitente (se houver) Endereço Completo do Emitente
+Logo NFC-e (opcional) Logo do Contribuinte (opcional) Razão social do Emitente CNPJ do Emitente Inscrição Estadual do Emitente  Inscrição Municipal do Emitente (se houver) Endereço Completo do Emitente
 
 Pág. 5/ 25
 
@@ -214,6 +232,14 @@ Na divisão das informações do DANFE NFC-e o texto deverá ser exibido de form
 
 centralizada, conforme Figura 2 do modelo mostrado a seguir:
 
+<!-- figura a903cde411e3 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Modelo: divisão II do DANFE NFC-e
+>
+> Centralizado: "DANFE NFC-e – Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica" / "Não permite aproveitamento de crédito de ICMS".
+
 Figura 2: Divisão das informação fixa no DANFE NFC-e
 
 É obrigatório constar nesta divisão a seguinte informação “Não permite aproveitamento
@@ -227,6 +253,14 @@ A divisão III exibida na Figura 3 corresponde ao único local onde poderá vir 
 incluído no DANFE NFC-e, a critério do contribuinte emissor e da respectiva Unidade
 
 Federada, o conteúdo do Detalhe da Venda.
+
+<!-- figura 884b22d368a0 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Modelo: divisão III do DANFE NFC-e
+>
+> Caixa com o texto "ÁREA DO DETALHE DA VENDA".
 
 Figura 3: Divisão das informações do detalhe da venda
 
@@ -254,6 +288,20 @@ em dinheiro, em cheque, etc.
 
 imediatamente acima.
 
+<!-- figura 42f486cb438d -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Modelo: divisão IV do DANFE NFC-e (totais e pagamento)
+>
+> | Rótulo (à esquerda) | Valor (à direita) |
+> |---|---|
+> | QTD. TOTAL DE ITENS | 999 |
+> | VALOR TOTAL R$ | 999999999999999.99 |
+> | FORMA DE PAGAMENTO | Valor Pago |
+> | Dinheiro | 999999999999999.99 |
+> | Cheque | 999999999999999.99 |
+
 Figura 4: Divisão das informações de total do DANFE NFC-e
 
 Pág. 6/ 25
@@ -280,6 +328,14 @@ Deverá ser informado o texto “Informação dos Tributos Totais Incidentes (Le
 12.741 /2012)” seguido do valor em reais do total dos tributos da operação/prestação
 
 contemplando toda a cadeia de fornecimento;
+
+<!-- figura 6e66cba6ae8a -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Modelo: divisão V do DANFE NFC-e
+>
+> "Informação dos Tributos Totais Incidentes (Lei Federal 12.741/2012)" à esquerda e "999999999999999.99" à direita.
 
 Figura 5: Divisão das informações dos tributos incidentes
 
@@ -350,7 +406,7 @@ Todas as informações da divisão VI serão centralizadas, conforme Figura 6, d
 
 conter as seguintes informações:
 
- Área de Mensagem Fiscal. Quando for o caso deve ser incluídas  as seguintes
+ Área de Mensagem Fiscal. Quando for o caso deve ser incluídas as seguintes
 
 mensagens: “EMITIDA EM CONTINGÊNCIA”, “EMITIDA EM AMBIENTE DE
 
@@ -378,6 +434,20 @@ do contribuinte;
 
 entre cada bloco;
 
+<!-- figura 84ea1ff3984d -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Modelo: divisão VI do DANFE NFC-e (mensagem fiscal)
+>
+> Centralizado, de cima para baixo:
+>
+> 1. **ÁREA DE MENSAGEM FISCAL**
+> 2. Número: 999999999 Série: 999 Emissão: DD/MM/AAAA HH:MM:SS - Via Consumidor
+> 3. Consulte pela Chave de Acesso em www.
+> 4. **CHAVE DE ACESSO**
+> 5. 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999
+
 Figura 6: Divisão das informações da consulta via chave de acesso
 
 No caso de emissão em contingência, é obrigatória a impressão do Detalhe da Venda e
@@ -403,6 +473,20 @@ autorizada a respectiva NFC-e emitida em contingência. Esta obrigação poderá
 
 Unidade Federada, ser dispensada.
 
+<!-- figura d3ad8b1a368a -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Modelo: mensagem fiscal em contingência – via do consumidor
+>
+> Centralizado, de cima para baixo:
+>
+> 1. **EMITIDA EM CONTINGÊNCIA**
+> 2. Número: 999999999 Série: 999 Emissão: DD/MM/AAAA HH:MM:SS - Via Consumidor
+> 3. Consulte pela Chave de Acesso em www.
+> 4. **CHAVE DE ACESSO**
+> 5. 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999
+
 Figura 7: Divisão das informações da consulta via chave de acesso – Emitida em contingência
 
 Esta segunda via deverá estar identificada como “Via do Estabelecimento” conforme
@@ -412,6 +496,20 @@ modelo constante da Figura 8 a seguir. Alternativamente a impressão da segunda 
 DANFE NFC-e, quando de emissão em contingência, o contribuinte poderá optar pela
 
 guarda eletrônica do respectivo arquivo XML da NFC-e.
+
+<!-- figura 07264dc534e1 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Modelo: mensagem fiscal em contingência – via do estabelecimento
+>
+> Centralizado, de cima para baixo:
+>
+> 1. **EMITIDA EM CONTINGÊNCIA**
+> 2. Número: 999999999 Série: 999 Emissão: DD/MM/AAAA HH:MM:SS - Via Estabelecimento
+> 3. Consulte pela Chave de Acesso em www.
+> 4. **CHAVE DE ACESSO**
+> 5. 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999
 
 Figura 8: Divisão das informações da consulta via chave de acesso – Contingência – Via do Estabelecimento
 
@@ -446,6 +544,20 @@ Nota Fiscal de Consumidor Eletrônica – NFC-e
 
 Manual de Padrões
 
+<!-- figura 204727d9a739 -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Modelo: mensagem fiscal em ambiente de homologação
+>
+> Centralizado, de cima para baixo:
+>
+> 1. **EMITIDA EM AMBIENTE DE HOMOLOGAÇÃO – SEM VALOR FISCAL**
+> 2. Número: 999999999 Série: 999 Emissão: DD/MM/AAAA HH:MM:SS - Via Consumidor
+> 3. Consulte pela Chave de Acesso em www.
+> 4. **CHAVE DE ACESSO**
+> 5. 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999
+
 Figura 9: Divisão das informações da consulta via chave de acesso – Emitida em ambiente de homologação
 
 2.3.8 Divisão VII – Informações sobre o Consumidor
@@ -462,13 +574,29 @@ Opcionalmente poderá ser incluída nesta divisão também o nome do consumidor 
 
 seu endereço, conforme Figura 11.
 
+<!-- figura ecf6812338db -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Modelo: divisão VII do DANFE NFC-e – consumidor só com identificação
+>
+> **CONSUMIDOR** / "CNPJ: ou CPF: ou Id. Estrangeiro: CCCCCCCCCCCCCCCCCCCC".
+
 Figura 10: Divisão das informações sobre o consumidor
+
+<!-- figura 799de40f379f -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Modelo: divisão VII do DANFE NFC-e – consumidor com nome e endereço
+>
+> **CONSUMIDOR** / "CNPJ: ou CPF: ou Id. Estrangeiro: CCCCCCCCCCCCCCCCCCCC NOME DO CONSUMIDOR" / "Endereço Consumidor (Logradouro, nº, bairro, Município)".
 
 Figura 11: Divisão das informações sobre o consumidor com indicação de nome e endereço
 
 Na hipótese do não preenchimento das informações de identificação do consumidor na
 
-NFCe, deverá ser impressa na área reservada apenas  a mensagem “CONSUMIDOR NÃO
+NFCe, deverá ser impressa na área reservada apenas a mensagem “CONSUMIDOR NÃO
 
 IDENTIFICADO”.
 
@@ -498,6 +626,14 @@ Manual de Padrões
 obtido para NFC-e e a data e hora da autorização. No caso de emissão em
 
 contingência a informação sobre o protocolo de autorização será suprimida.
+
+<!-- figura a79b19dbd027 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Modelo: divisão VIII do DANFE NFC-e
+>
+> De cima para baixo, centralizado: "Consulta via leitor de QR Code"; QR Code (exemplo); "Protocolo de Autorização: 999999999999999 DD/MM/AAAA HH:MM:SS".
 
 Figura 12: Divisão das informações da cosnulta via QR Code
 
@@ -558,6 +694,22 @@ O QR code a ser impresso na Nota Fiscal do Consumidor Eletrônica – NFC-e segu
 
 padrão internacional ISO/IEC 18004.
 
+<!-- figura 9db438732ce1 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Diagrama: estrutura de um QR Code
+>
+> Desenho de um QR Code com as áreas coloridas e a legenda (em inglês):
+>
+> 1. **Version Information** (azul): dois blocos, um à esquerda do marcador do canto superior direito e outro acima do marcador do canto inferior esquerdo.
+> 2. **Format Information** (vermelho): faixas junto aos três marcadores de posição.
+> 3. **Data and Error Correction Keys** (cinza): o restante da área.
+> 4. **Required Patterns** (preto e branco):
+>    - 4.1. **Position**: os três quadrados grandes, nos cantos superior esquerdo, superior direito e inferior esquerdo.
+>    - 4.2. **Alignment**: o quadrado menor, próximo ao canto inferior direito.
+>    - 4.3. **Timing**: as linhas pontilhadas que ligam os marcadores de posição.
+
 Figura 14: Padrão da imagem do QRCode – Fonte: Wikipedia
 
 O QR Code deverá existir no DANFE NFC-e relativo à emissão em operação normal ou
@@ -586,6 +738,17 @@ Pág. 12/ 25
 Nota Fiscal de Consumidor Eletrônica – NFC-e
 
 Manual de Padrões
+
+<!-- figura f5e945ad4bbc -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Fluxo: consulta do DANFE NFC-e pelo QR Code
+>
+> 1. **Celular**: a pessoa aponta a câmera do celular para o QR Code impresso no **DANFE NFC-e**.
+> 2. **Foto QRCode**: o celular captura a imagem do QR Code.
+> 3. **Decodificando**: o celular decodifica o QR Code (barra de progresso).
+> 4. **Website**: o celular abre a página de consulta com a NFC-e.
 
 Figura 15: Processo de leitura do QRCode (adaptado) – Fonte: Wikipedia
 
@@ -803,7 +966,7 @@ A critério da UF poderá o CSC ser fornecido também por Web Service, segundo
 
 especificações técnicas padronizadas nacionalmente.
 
-O contribuinte pode solicitar até 2 CSC para toda a empresa no Estado.  Todavia, se
+O contribuinte pode solicitar até 2 CSC para toda a empresa no Estado. Todavia, se
 
 a empresa necessitar de um terceiro CSC deverá indicar, previamente, qual dos dois outros
 
@@ -894,7 +1057,7 @@ No caso do parâmetro referente ao digest value (digVal), o valor do parâmetro
 
 deverá corresponder a conversão para hexadecimal do valor constante para este campo do
 
-arquivo xml da respectiva NFC-e quando se tratar de um  NFCe normal (tpEmis = 1). Já
+arquivo xml da respectiva NFC-e quando se tratar de um NFCe normal (tpEmis = 1). Já
 
 para o caso da emissão em contingência off-line (tpEmis=9) o digest value corresponde ao
 
@@ -947,7 +1110,7 @@ pela SEFAZ do Estado onde a empresa esta localizada);
 
 do algoritmo SHA-1 deve estar em HEXA e em CAIXA ALTA;
 
-6º - Juntar o resultado aos parâmetros sem o CSC  e gerar a imagem do QR Code
+6º - Juntar o resultado aos parâmetros sem o CSC e gerar a imagem do QR Code
 
 conforme a sequência: 1º Parte (endereço de consulta na SEFAZ) + 2º parte (itens da tabela
 
@@ -1008,7 +1171,7 @@ Seguindo a sequencia descrita no item 3.5.1:
 
 Obs.: O Documento de Identificação do Consumidor (CPF ou CNPJ ou Id.
 
-Estrangeiro)  deve ser adicionado aos parâmetros sem máscara, ou seja, somente
+Estrangeiro) deve ser adicionado aos parâmetros sem máscara, ou seja, somente
 
 os números.
 
@@ -1022,7 +1185,7 @@ menu/servicos/validadorSHA1HEXA.htm;
 
 Entrada: 2012-09-27T16:20:34-03:00
 
-Saída   : 323031322d30392d32375431363a32303a33342d30333a3030
+Saída : 323031322d30392d32375431363a32303a33342d30333a3030
 
 Passo 2: Converter o valor do Digest Value da NFC-e (digVal) para HEXADECIMAL.
 
@@ -1034,7 +1197,7 @@ menu/servicos/validadorSHA1HEXA.htm;
 
 Entrada: 72qQa+b0taoQO9fAJwfdlXuqQv8=
 
-Saída   : 37327151612b623074616f514f3966414a7766646c5875715176383d
+Saída : 37327151612b623074616f514f3966414a7766646c5875715176383d
 
 Passo 3: Substituir os valores (“dhEmi” e “digVal”) nos parâmetros;
 
@@ -1097,7 +1260,7 @@ b=1&amp;cDest=43708379006485&amp;dhEmi=323031322d30392d32375431363a32303a333
 
 B247-791207C6CF50
 
-Saída    : 80f5d4a1e4b12bc97aae0e971a61bff73270fd81
+Saída : 80f5d4a1e4b12bc97aae0e971a61bff73270fd81
 
 Passo 6: Adicione o resultado sem o CSC e gere a imagem do QR Code: 1º parte
 

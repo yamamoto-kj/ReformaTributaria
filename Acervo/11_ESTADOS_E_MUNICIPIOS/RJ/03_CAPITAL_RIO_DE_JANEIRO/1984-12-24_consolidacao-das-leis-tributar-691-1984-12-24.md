@@ -18976,6 +18976,14 @@ Publicada no D.O.RIO em 16.09.2021. Vigência: na data de sua publicação (art.
 
 ANEXO ÚNICO
 
+<!-- figura e20ade5dc6d8 -->
+
+> **[Figura, página 705, descrita em texto a partir da imagem]**
+>
+> Modelo: selo "Empreendedor Amigo do Rio" (Anexo Único)
+>
+> Emblema redondo. Metade de cima: meia engrenagem cinza em volta do desenho do Pão de Açúcar em azul, com o sol laranja e o mar. Metade de baixo: três faixas verdes com letras brancas: "EMPREENDEDOR", "AMIGO", "DO RIO".
+
 LEI Nº 7.047 DE 23 DE SETEMBRO DE 2021
 
 Publicada no D.O.RIO em 24.09.2021. Vigência: na data de sua publicação (art. 2º). Prorroga o prazo para concessão do benefício previsto no Decreto nº 28.247 de 30 de julho de 2007, aos imóveis de interesse histórico e cultural no Município do Rio de Janeiro.

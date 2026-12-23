@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2022_001_v1.02
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2022_001_v1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2022_001_v1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2022.001
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2022.001
 
 Versão 1.02 – junho de 2022
 
@@ -57,8 +57,6 @@ Versão Publicação Descrição
 | 1.02 | 06/2022 | Alteração no status da rejeição da RV do CFOP para 908 |
 | --- | --- | --- |
 
-1.02 06/2022 Alteração no status da rejeição da RV do CFOP para 908
-
 3
 
 
@@ -68,9 +66,9 @@ Página 4 de 7
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -115,7 +113,22 @@ garantia de disponibilidade.
 
 2 Criação da tag Código do Regime Tributário
 
-A tag CRT será disponibilizada de forma opcional para o grupo emit do CTe e CTeOS aceitando os seguintes valores:  1 - Simples Nacional; 2 - Simples Nacional, excesso sublimite de receita bruta; 3 - Regime Normal.
+A tag CRT será disponibilizada de forma opcional para o grupo emit do CTe e CTeOS aceitando os seguintes valores: 1 - Simples Nacional; 2 - Simples Nacional, excesso sublimite de receita bruta; 3 - Regime Normal.
+
+<!-- figura b0ed6a5ebf4d -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `emit` do CT-e OS, com o novo campo `CRT`
+>
+> - `emit`: Identificação do Emitente do CT-e OS. Filhos em ordem:
+>   - `CNPJ`: CNPJ do emitente
+>   - `IE`: Inscrição Estadual do Emitente
+>   - `IEST` (opcional): Inscrição Estadual do Substituto Tributário
+>   - `xNome`: Razão social ou Nome do emitente
+>   - `xFant` (opcional): Nome fantasia
+>   - `enderEmit`: Endereço do emitente (tem filhos não mostrados)
+>   - `CRT` (opcional; destacado em azul): Código do Regime Tributário
 
 3 Novo Tipo de Autorizador - Site Alternativo
 
@@ -156,7 +169,7 @@ protocolo com o dígito 2 e na própria sequência numérica do protocolo que se
 
 ambiente.
 
-Alteração na Formação do Número do Recibo do Lote  O número do Recibo do Lote será gerado pelo Portal da Secretaria da Fazenda, com a seguinte regra
+Alteração na Formação do Número do Recibo do Lote O número do Recibo do Lote será gerado pelo Portal da Secretaria da Fazenda, com a seguinte regra
 
 de formação:
 
@@ -195,7 +208,7 @@ Página 7 de 7
 
 4 Nova regra de validação para CTe em relação ao CFOP
 
-Para CT-e do tipo Normal, complementar ou Substituição, se UF do emitente for igual a UF de início da prestação e UF de início e fim da prestação forem diferentes de EX:   CFOP não pode ser 5932 e 6932  Rejeição: CFOP inválido, não informar 5932 ou 6932
+Para CT-e do tipo Normal, complementar ou Substituição, se UF do emitente for igual a UF de início da prestação e UF de início e fim da prestação forem diferentes de EX: CFOP não pode ser 5932 e 6932 Rejeição: CFOP inválido, não informar 5932 ou 6932
 
 G052a
 
@@ -214,14 +227,14 @@ Validações da Assinatura Digital (Eventos)
 | Validações da Assinatura Digital do Evento |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| CNPJ-Base do Autor difere do CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do CT-e for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura DEVERÁ ser o e-CNPJ da SVRS para os eventos do emissor (por F03 exemplo: Cancelamento, Comprovante de Entrega e Canc. Comprovante de entrega) Obrig. 213 Rej. Exceção 2: O evento Prestação de Serviço em desacordo poderá ser assinado pelo certificado digital da SVRS/PROCERGS quando usuário estiver identificado pela plataforma gov.br, nesse caso essa regra não deverá ser aplicada. |  |  |  |  |
+| F03 CNPJ-Base do Autor difere do CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do CT-e for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura DEVERÁ ser o e-CNPJ da SVRS para os eventos do emissor (por exemplo: Cancelamento, Comprovante de Entrega e Canc. Comprovante de entrega) Exceção 2: O evento Prestação de Serviço em desacordo poderá ser assinado pelo certificado digital da SVRS/PROCERGS quando usuário estiver identificado pela plataforma gov.br, nesse caso essa regra não deverá ser aplicada. Obrig. 213 Rej. |  |  |  |  |
 
-Validações do Sistema de Registro de Eventos (parte Geral)  # Regra de Validação Aplic cStat Efeito Mensagem
+Validações do Sistema de Registro de Eventos (parte Geral)
 
 |  | # |  |  | Regra de Validação |  |  | Aplic |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| N04 Validar CNPJ do autor do evento (DV ou zeros) Obrig. 627 Rej. Rejeição: CNPJ do autor do evento inválido Exceção: Se o evento for de emissor (por exemplo: Cancelamento, Comprovante de entrega, Canc. Comprovante de Entrega) quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3), no lugar do CNPJ será informado o CPF do TAC emitente Exceção: Se for evento do Tomador existe previsão para informar a tag CPF do Autor quando o tomador for pessoa física |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| N05 Se forma de emissão da chave de acesso do CTe for Obrig. 905 Rej. Rejeição: CPF do autor inválido Regime Especial da Nota Fiscal Fácil e o tipo de evento for do emissor ou quando for evento do Tomador e o autor for pessoa física: - Validar CPF do autor do evento (DV ou zeros) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| N19 Se evento do Tomador: Obrig. 755 Rej. Rejeição: Autor do evento prestação - Verificar se o CNPJ/CPF do Autor é diferente do do serviço em desacordo deve ser o CNPJ/CPF do tomador do CTe tomador do serviço do CTe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N04 Validar CNPJ do autor do evento (DV ou zeros) Exceção: Se o evento for de emissor (por exemplo: Cancelamento, Comprovante de entrega, Canc. Comprovante de Entrega) quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3), no lugar do CNPJ será informado o CPF do TAC emitente Exceção: Se for evento do Tomador existe previsão para informar a tag CPF do Autor quando o tomador for pessoa física Obrig. 627 Rej. Rejeição: CNPJ do autor do evento inválido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N05 Se forma de emissão da chave de acesso do CTe for Regime Especial da Nota Fiscal Fácil e o tipo de evento for do emissor ou quando for evento do Tomador e o autor for pessoa física: - Validar CPF do autor do evento (DV ou zeros) Obrig. 905 Rej. Rejeição: CPF do autor inválido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N19 Se evento do Tomador: - Verificar se o CNPJ/CPF do Autor é diferente do CNPJ/CPF do tomador do CTe Obrig. 755 Rej. Rejeição: Autor do evento prestação do serviço em desacordo deve ser o tomador do serviço do CTe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 7

@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2026_004_v1.02
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2026_004_v1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2026_004_v1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2026.004 – Valor Líquido
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2026.004 – Valor Líquido
 
 Versão 1.02 de novembro de 2026
 
@@ -14,7 +14,7 @@ Versão 1.02 de novembro de 2026
 
 Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02
 
-Sumário   Histórico de Alterações / Cronograma .................................................................................... 3
+Sumário Histórico de Alterações / Cronograma .................................................................................... 3
 
 1 Introdução ....................................................................................................................... 4
 
@@ -57,9 +57,9 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -94,7 +94,7 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 
 1 Introdução
 
-Criação de campos para o valor líquido do produto  Com o objetivo de ampliar a transparência na formação do preço da operação, foi criado o campo Valor Líquido
+Criação de campos para o valor líquido do produto Com o objetivo de ampliar a transparência na formação do preço da operação, foi criado o campo Valor Líquido
 
 da Prestação. Esse campo permite identificar o valor da prestação do serviço antes da incorporação dos tributos
 
@@ -124,15 +124,15 @@ No total do documento fiscal:
 
  No campo vTotDFe deve ser informado o valor correspondente a soma do vTPrest + IBS + CBS.
 
-Criação de campo para informar o ICMS previsto  O novo campo “Valor do ICMS Previsto no Pagamento Antecipado” (tag: vICMSPrevisto) deverá ser informado
+Criação de campo para informar o ICMS previsto O novo campo “Valor do ICMS Previsto no Pagamento Antecipado” (tag: vICMSPrevisto) deverá ser informado
 
 quando o documento fiscal emitido for referente a um pagamento realizado antes do fornecimento. O objetivo do
 
 campo é permitir a correta tributação do IBS e da CBS no pagamento antecipado, com a identificação do valor do
 
-ICMS que incidirá no momento do fornecimento futuro.  2 Alterações no Leiaute do DFe
+ICMS que incidirá no momento do fornecimento futuro. 2 Alterações no Leiaute do DFe
 
-Valor Líquido da Prestação do Serviço de Transporte sem tributos  CTe e CTeOS # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+Valor Líquido da Prestação do Serviço de Transporte sem tributos CTe e CTeOS
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ Valor Líquido da Prestação do Serviço de Transporte sem tributos  CTe e CTeO
 | vTPrest E vPrest N 1-1 13v2 Valor Total da Prestação do Serviço |  |  |  |  |  |  |  |
 | vTPrestLiq E vPrest N 0-1 13v2 Valor Líquido total da Prestação SEM tributos |  |  |  |  |  |  |  |
 
-CTeSimp # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+CTeSimp
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -157,18 +157,18 @@ Página 4 / 19
 
 Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02
 
-Grupo Totais do CTe Simplificado # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+Grupo Totais do CTe Simplificado
 
-| # | Campo | Ele | Pai | Tipo | Ocor | Ocor | . Tam. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai | Tipo |  | Ocor. |  | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | vTPrest E total N 1-1 13v2 Valor Total da Prestação do Serviço |  |  |  |  |  |  |  |  |  |
 | vTPrestLiq E total N 0-1 13v2 Valor Total Líquido da Prestação do Serviço sem tributos |  |  |  |  |  |  |  |  |  |
 
-vTPrestLiq E total N 0-1 13v2 Valor Total Líquido da Prestação do Serviço sem tributos  Validações do total líquido Regra de Validação Aplic. cStat Efeito Mensagem
+Validações do total líquido
 
-|  | Regra de Validação |  |  | Aplic. |  |  | cStat |  | Efeito |  | M | ensagem |  |
+|  | Regra de Validação |  |  | Aplic. |  |  | cStat |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total Líquido da Prestação sem tributos (tag: Obrig. 1054 Rej. Rejeição: Total Líquido da prestação sem tributos total\vTPrestLiq) difere do somatório do valor líquido da difere do somatório dos itens prestação sem tributos declarada nos itens (vPrestLiq). |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Total Líquido da Prestação sem tributos (tag: total\vTPrestLiq) difere do somatório do valor líquido da prestação sem tributos declarada nos itens (vPrestLiq). Obrig. 1054 Rej. Rejeição: Total Líquido da prestação sem tributos difere do somatório dos itens |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Criação de campo para informar o ICMS Previsto Pagamento Antecipado
 
@@ -192,13 +192,13 @@ do pagamento antecipado, com a identificação do valor do ICMS que incidirá no
 |  |  |  |  |  |  |  |  | posterior. |  |
 | vICMSPrevisto E gICMSPrevistoPagtoAntecip E 1-1 13v2 Valor do ICMS a incidir no momento do fornecimento futuro. Observação: Em cenários onde não há valor de ICMS devido, informar 0. |  |  |  |  |  |  |  |  |  |
 
-Validações do ICMS Previsto em Pagamento Antecipado Regra de Validação Aplic. cStat Efeito Mensagem
+Validações do ICMS Previsto em Pagamento Antecipado
 
 |  | Regra de Validação |  |  | Aplic. |  |  | cStat | Efeito |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Se o DFe não for de compra governamental ou de Obrig. 1051 Rej. Rejeição: Grupo do ICMS Previsto no Pagamento pagamento antecipado: Antecipado informado indevidamente - Grupo ICMSPrevistoPagtoAntecip não deve ser informado |  |  |  |  |  |  |  |  |  |  |  |
-| Se DFe for de compra governamento ou de pagamento Obrig. 1052 Rej. Rejeição: Grupo do ICMS Previsto no Pagamento antecipado: Antecipado informado indevidamente - Se tipo pagamento antecipado (tpPagAnt) for DIFERENTE de: 1 - Pagamento Antecipado E - Se tipo de operação (tpOperGov) com ente governamental for DIFERENTE de 4-Recebimento do pagamento com fornecimento posterior E informado Grupo ICMSPrevistoPagtoAntecip |  |  |  |  |  |  |  |  |  |  |  |
-| Se DFe for de compra governamento ou de pagamento Obrig. 1053 Rej. Rejeição: Grupo do ICMS Previsto no Pagamento antecipado: Antecipado DEVE SER informado - Se tipo pagamento antecipado (tpPagAnt) for IGUAL a 1 - Pagamento Antecipado OU - Se tipo de operação (tpOperGov) com ente governamental for IGUAL de 4-Recebimento do pagamento com fornecimento posterior E NÃO informado Grupo ICMSPrevistoPagtoAntecip Observação: Implantação em homologação em 01/02/2027. Implantação em produção em 01/03/2027. |  |  |  |  |  |  |  |  |  |  |  |
+| Se o DFe não for de compra governamental ou de pagamento antecipado: - Grupo ICMSPrevistoPagtoAntecip não deve ser informado Obrig. 1051 Rej. Rejeição: Grupo do ICMS Previsto no Pagamento Antecipado informado indevidamente |  |  |  |  |  |  |  |  |  |  |  |
+| Se DFe for de compra governamento ou de pagamento antecipado: - Se tipo pagamento antecipado (tpPagAnt) for DIFERENTE de: 1 - Pagamento Antecipado E - Se tipo de operação (tpOperGov) com ente governamental for DIFERENTE de 4-Recebimento do pagamento com fornecimento posterior E informado Grupo ICMSPrevistoPagtoAntecip Obrig. 1052 Rej. Rejeição: Grupo do ICMS Previsto no Pagamento Antecipado informado indevidamente |  |  |  |  |  |  |  |  |  |  |  |
+| Se DFe for de compra governamento ou de pagamento antecipado: - Se tipo pagamento antecipado (tpPagAnt) for IGUAL a 1 - Pagamento Antecipado OU - Se tipo de operação (tpOperGov) com ente governamental for IGUAL de 4-Recebimento do pagamento com fornecimento posterior E NÃO informado Grupo ICMSPrevistoPagtoAntecip Observação: Implantação em homologação em 01/02/2027. Implantação em produção em 01/03/2027. Obrig. 1053 Rej. Rejeição: Grupo do ICMS Previsto no Pagamento Antecipado DEVE SER informado |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 5 / 19
 
@@ -223,18 +223,18 @@ ser declarado com CST 41.
 |  | gMultaJuros | G | Ide | G | 0-1 | - | Grupo de informações de multa e juros |
 | chCTeRef E gMultaJuros E 1-1 44 Chave de acesso do CTe de referenciado |  |  |  |  |  |  |  |
 
-Validações da Multa e Juros Regra de Validação Aplic. cStat Efeito Mensagem
+Validações da Multa e Juros
 
 |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Se informado grupo de Multa e Juros do CTe: Obrig. 1072 Rej. Rejeição: CTe de multa e juros não pode ser tributado pelo ICMS - O CST do ICMS informado deverá ser 41 (grupo ICMS45) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Se informado grupo de Multa e Juros do CTe: Obrig. 1073 Rej. Rejeição: Chave de acesso do CTe referenciado em - Validar chave de acesso do CTe Referenciado Multa e Juros inválida Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chCTe: 99999999999999999999999999999999999999999999 ][Motivo: XXXXXXXXXXXX] Observação: No CTeOS essa regra deve validar modelo 67, no CTe e CTe Simplificado deve validar modelo 57 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Se informado grupo de Multa e Juros do CTe: Facult. 1074 Rej. Rejeição: CTe referenciado em Multa e Juros - Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, inexistente na base de dados da SEFAZ Modelo, Série, Nro): [chCTe: - O CTe referenciado (chCTeRef) deve existir 999999999999999999999999999999999999999999 99] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Se informado grupo de Multa e Juros do CTe: Facult. 1075 Rej. Rejeição: CTe referenciado em Multa e Juros existe com diferença de chave de acesso -Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, [chCTe: Modelo, Série, Nro): 999999999999999999999999999999999999999999 - O CTe referenciado (chCTeRef) não pode existir 99] com diferença de chave de acesso [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Se informado grupo de Multa e Juros do CTe: Facult. 1076 Rej. Rejeição: CTe referenciado em Multa e juros não pode estar cancelado -Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - O CTe referenciado (chCTeRef) não pode estar cancelados |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Se informado grupo de Multa e Juros do CTe: Facult. 1077 Rej. Rejeição: CTe referenciado em Multa e juros não -Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, pode estar substituído Modelo, Série, Nro): - O CTe referenciado (chCTeRef) não pode estar substituído |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Se informado grupo de Multa e Juros do CTe: Obrig. 1078 Rej. Rejeição: O emitente do CTe referenciado deve ser o mesmo do CTe de Multa e Juros O Emitente do CTe referenciado em multa e juros deve ser igual ao emitente do CTe de Multa e Juros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Se informado grupo de Multa e Juros do CTe: Obrig. 1079 Rej. Rejeição: O tomador do CTe referenciado deve ser O Tomador do CTe referenciado em multa e juros deve o mesmo do CTe de Multa e Juros ser igual ao tomador do CTe de Multa e Juros Observação: o indicador do tomador (toma/toma4) também deve ser o mesmo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo de Multa e Juros do CTe: - O CST do ICMS informado deverá ser 41 (grupo ICMS45) Obrig. 1072 Rej. Rejeição: CTe de multa e juros não pode ser tributado pelo ICMS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo de Multa e Juros do CTe: - Validar chave de acesso do CTe Referenciado Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chCTe: 99999999999999999999999999999999999999999999 ][Motivo: XXXXXXXXXXXX] Observação: No CTeOS essa regra deve validar modelo 67, no CTe e CTe Simplificado deve validar modelo 57 Obrig. 1073 Rej. Rejeição: Chave de acesso do CTe referenciado em Multa e Juros inválida |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo de Multa e Juros do CTe: - Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - O CTe referenciado (chCTeRef) deve existir Facult. 1074 Rej. Rejeição: CTe referenciado em Multa e Juros inexistente na base de dados da SEFAZ [chCTe: 999999999999999999999999999999999999999999 99] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo de Multa e Juros do CTe: -Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - O CTe referenciado (chCTeRef) não pode existir com diferença de chave de acesso Facult. 1075 Rej. Rejeição: CTe referenciado em Multa e Juros existe com diferença de chave de acesso [chCTe: 999999999999999999999999999999999999999999 99] [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo de Multa e Juros do CTe: -Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - O CTe referenciado (chCTeRef) não pode estar cancelados Facult. 1076 Rej. Rejeição: CTe referenciado em Multa e juros não pode estar cancelado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo de Multa e Juros do CTe: -Acessar BD CHAVES CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - O CTe referenciado (chCTeRef) não pode estar substituído Facult. 1077 Rej. Rejeição: CTe referenciado em Multa e juros não pode estar substituído |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo de Multa e Juros do CTe: O Emitente do CTe referenciado em multa e juros deve ser igual ao emitente do CTe de Multa e Juros Obrig. 1078 Rej. Rejeição: O emitente do CTe referenciado deve ser o mesmo do CTe de Multa e Juros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo de Multa e Juros do CTe: O Tomador do CTe referenciado em multa e juros deve ser igual ao tomador do CTe de Multa e Juros Observação: o indicador do tomador (toma/toma4) também deve ser o mesmo Obrig. 1079 Rej. Rejeição: O tomador do CTe referenciado deve ser o mesmo do CTe de Multa e Juros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 6 / 19
 
@@ -243,37 +243,38 @@ Página 6 / 19
 
 Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02
 
+Se informado grupo de Multa e Juros do CTe: As UF de início e fim da prestação devem ser as mesmas do CTe de Multa e Juros e do CTe referenciado Observação: Quando as UF´s estiverem informadas nos 2 CTe
+
 Obrig. 1080 Rej. Rejeição: Início e fim de prestação do CTe referenciado em Multa e Juros deve ser o mesmo do CTe de Multa e Juros
 
-Se informado grupo de Multa e Juros do CTe:  As UF de início e fim da prestação devem ser as mesmas do CTe de Multa e Juros e do CTe referenciado  Observação: Quando as UF´s estiverem informadas nos 2 CTe
+Se informado grupo de Multa e Juros do CTe: O CST e o cClassTrib do grupo IBSCBS deve ser o mesmo do CTe referenciado Observação: Regra aplicável a CTe e CTeOS, para o CTe Simplificado não validar
 
 Obrig. 1081 Rej. Rejeição: Classificação tributária do CTe referenciado deve ser a mesma do CTe de Multa e Juros
 
-Se informado grupo de Multa e Juros do CTe:  O CST e o cClassTrib do grupo IBSCBS deve ser o mesmo do CTe referenciado  Observação: Regra aplicável a CTe e CTeOS, para o CTe Simplificado não validar
+Se informado grupo de Multa e Juros do CTe: ~~O tipo de CTe do CTe referenciado deve ser o mesmo~~ do CTe de Multa e Juros O tipo de CTe de Multa e Juros deve ser Normal
 
-Obrig. 1082 Rej. Rejeição: Tipo de CTe do CTe referenciado deve ser o mesmo do CTe de Multa e Juros  Tipo de CTe de Multa e Juros deve ser Normal
+Obrig. 1082 Rej. ~~Rejeição: Tipo de CTe do CTe referenciado deve~~ ser o mesmo do CTe de Multa e Juros Tipo de CTe de Multa e Juros deve ser Normal
 
-Se informado grupo de Multa e Juros do CTe:  O tipo de CTe do CTe referenciado deve ser o mesmo do CTe de Multa e Juros  O tipo de CTe de Multa e Juros deve ser Normal
+Se informado grupo de Multa e Juros do CTe: ~~O tipo de Serviço do CTe referenciado deve ser o~~ mesmo do CTe de Multa e Juros O Modal do CTe referenciado deve ser o mesmo do CTe de Multa e Juros
 
-Obrig. 1083 Rej. Rejeição: Tipo de Serviço do CTe referenciado deve ser o mesmo do CTe de Multa e Juros  Rejeição: Modal do CTe referenciado deve ser o mesmo do CTe de Multa e Juros
-
-Se informado grupo de Multa e Juros do CTe:  O tipo de Serviço do CTe referenciado deve ser o mesmo do CTe de Multa e Juros  O Modal do CTe referenciado deve ser o mesmo do CTe de Multa e Juros
+Obrig. 1083 Rej. ~~Rejeição: Tipo de Serviço do CTe referenciado deve~~ ser o mesmo do CTe de Multa e Juros Rejeição: Modal do CTe referenciado deve ser o mesmo do CTe de Multa e Juros
 
 3 Validações dos campos do IBS e CBS
 
 |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Se informado grupo IBS de competência das Unidades Obrig. 316 Rej. Rejeição: Alíquota do IBS da UF inválida Federadas (gIBSUF): A alíquota de IBS da UF (pIBSUF) deverá ser:  0,1% para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  0.05% para documento com data de emissão no ano de 2027 e 2028. (Art. 344 da LC 214/25)  Alíquota de referência ou específica da UF a ser publicada para anos posteriores a 2028. Exceção: Se o cClassTrib possuir indicador de tributação regular o pIBSUF deve ser igual a zero EXCEÇÂO: Em 2026 será permitido informar as alíquotas de 2026 e 2027 APENAS no AMBIENTE DE HOMOLOGAÇÃO (tpAmb=2) viabilizando testes das empresas. Exceção: Se informado grupo de compras governamentais (grupo gComprasGov informado): Se ano de da data de emissão for 2027 ou 2028: - Se tpEnteGov = “1-União” ou “4-Município”: - pIBSUF deve ser igual a zero - Se tpEnteGov = “2-Estado” ou “3-Distrito Federal”: -pIBSUF deve ser a soma das alíquotas de IBSUF e IBSMun vigentes na data de emissão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Se informado grupo IBS de competência dos Obrig. 321 Rej. Rejeição: Alíquota do IBS do Município inválida Municípios (gIBSMun): A alíquota de IBS Municipal deverá ser:  0% para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  0.05% para documento com data de emissão no ano de 2027 e 2028. (Art. 344 da LC 214/25)  Alíquota de referência ou específica do Município a ser publicada para anos posteriores a 2028 Exceção: Se o cClassTrib possuir indicador de tributação regular o pIBSMun deve ser igual a zero |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo IBS de competência das Unidades Federadas (gIBSUF): A alíquota de IBS da UF (pIBSUF) deverá ser:  0,1% para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  0.05% para documento com data de emissão no ano de 2027 e 2028. (Art. 344 da LC 214/25)  Alíquota de referência ou específica da UF a ser publicada para anos posteriores a 2028. Exceção: Se o cClassTrib possuir indicador de tributação regular o pIBSUF deve ser igual a zero EXCEÇÂO: Em 2026 será permitido informar as alíquotas de 2026 e 2027 APENAS no AMBIENTE DE HOMOLOGAÇÃO (tpAmb=2) viabilizando testes das empresas. Exceção: Se informado grupo de compras governamentais (grupo gComprasGov informado): Se ano de da data de emissão for 2027 ou 2028: - Se tpEnteGov = “1-União” ou “4-Município”: - pIBSUF deve ser igual a zero - Se tpEnteGov = “2-Estado” ou “3-Distrito Federal”: -pIBSUF deve ser a soma das alíquotas de IBSUF e IBSMun vigentes na data de emissão Obrig. 316 Rej. Rejeição: Alíquota do IBS da UF inválida |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Se informado grupo IBS de competência dos Municípios (gIBSMun): A alíquota de IBS Municipal deverá ser:  0% para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  0.05% para documento com data de emissão no ano de 2027 e 2028. (Art. 344 da LC 214/25)  Alíquota de referência ou específica do Município a ser publicada para anos posteriores a 2028 Exceção: Se o cClassTrib possuir indicador de tributação regular o pIBSMun deve ser igual a zero Obrig. 321 Rej. Rejeição: Alíquota do IBS do Município inválida |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 7 / 19
 
+> **Riscado no original (texto retirado nesta versão):** O tipo de CTe do CTe referenciado deve ser o mesmo · do CTe de Multa e Juros · Rejeição: Tipo de CTe do CTe referenciado deve · ser o mesmo do CTe de Multa e Juros · O tipo de Serviço do CTe referenciado deve ser o · mesmo do CTe de Multa e Juros · Rejeição: Tipo de Serviço do CTe referenciado deve · ser o mesmo do CTe de Multa e Juros
 
 <!-- página 8 -->
 
 Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02
 
-| EXCEÇÂO: Em 2026 será permitido informar as alíquotas de 2026 e 2027 APENAS no AMBIENTE DE HOMOLOGAÇÃO (tpAmb=2) viabilizando testes das empresas. Exceção: Se informado grupo de compras governamentais (grupo gComprasGov informado): Se ano de da data de emissão for 2027 ou 2028: - Se tpEnteGov = “1-União” ou “2-Estado” ou “3- Distrito Federal”: - pIBSMun deve ser igual a zero - Se tpEnteGov = “4-Município”: -pIBSMun deve ser a soma das alíquotas de IBSUF e IBSMun vigentes na data de emissão |  |  |  |  |  |  |  |  |  |
+| EXCEÇÂO: Em 2026 será permitido informar as alíquotas de 2026 e 2027 APENAS no AMBIENTE DE HOMOLOGAÇÃO (tpAmb=2) viabilizando testes das empresas. |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Exceção: Se informado grupo de compras |  |  |  |  |  |  |  |  |
 |  | governamentais (grupo gComprasGov informado): |  |  |  |  |  |  |  |  |
@@ -373,22 +374,21 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 vTotDFe E imp (CTe/CTeOS) e E 0-1 13,2 Valor total do documento fiscal total (CTeSimp) vTPrest + total do IBS + total da CBS |  |  |  |  |  |  |  |
-
-vTPrest + total do IBS + total da CBS  # Regra de Validação Aplic. cStat Efeito Mensagem
+| 01 vTotDFe E imp (CTe/CTeOS) e total (CTeSimp) E 0-1 13,2 Valor total do documento fiscal vTPrest + total do IBS + total da CBS |  |  |  |  |  |  |  |
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| 01 O total geral do DFe deverá ser INFORMADO com Obrig. 365 Rej. Rejeição: Total do DFe inválido a soma do total da prestação + IBS + CBS vTotDFe = vPrest/vTPrest + gIBSCBS/vIBS + gCBS/vCBS Exceção: Em 2026 não somar IBS e CBS, usando a fórmula: vTotDFe = vPrest/vTPrest |  |  |  |  |  |
+| 01 O total geral do DFe deverá ser INFORMADO com a soma do total da prestação + IBS + CBS vTotDFe = vPrest/vTPrest + gIBSCBS/vIBS + gCBS/vCBS Exceção: Em 2026 não somar IBS e CBS, usando a fórmula: vTotDFe = vPrest/vTPrest Obrig. 365 Rej. Rejeição: Total do DFe inválido |  |  |  |  |  |
 
 5 Alteração na RV de valor a receber
 
 | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- |
-| Valor a receber (vRec) deve ser menor ou igual ao Obrig. 531 Rej. Rejeição: Valor a receber deve ser menor ou igual Valor da Prestação do Serviço (vtPrest) Valor Total Valor da Prestação. do DFe (vTotDFe) |  |  |  |  |
+| Valor a receber (vRec) deve ser menor ou igual ao ~~Valor da Prestação do Serviço (vtPrest)~~ Valor Total do DFe (vTotDFe) Obrig. 531 Rej. Rejeição: Valor a receber deve ser menor ou igual Valor da Prestação. |  |  |  |  |
 
 Página 9 / 19
 
+> **Riscado no original (texto retirado nesta versão):** Valor da Prestação do Serviço (vtPrest)
 
 <!-- página 10 -->
 
@@ -408,7 +408,9 @@ Novo tipo de emissão Contingência OffLine (tpEmis=2) passa a ser aceito no CTe
 
 | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- |
-| tpEmis E Ide E 1-1 1 Preencher com: 1 - Normal; 3 - Regime Especial NFF; 2 - Contingência Offline; 4 - EPEC pela SVC (em desativação); 5 - Contingência FSDA; 7 - Autorização pela SVC-RS; 8 - Autorização pela SVC-SP |  |  |  |  |  |  |
+| tpEmis E Ide E 1-1 1 Preencher com: 1 - Normal; 3 - Regime Especial NFF; 2 - Contingência Offline; 4 - EPEC pela SVC (em desativação); ~~5 - Contingência FSDA;~~ 7 - Autorização pela SVC-RS; 8 - Autorização pela SVC-SP |  |  |  |  |  |  |
+
+Os eventos EPEC (110113) e Liberação de EPEC (24160) deixam de fazer parte da listagem de eventos aceitos
 
 no ambiente de autorização, se eventos destes tipos forem enviados, deverá ocorrer a rejeição de 629 - Rejeição:
 
@@ -418,52 +420,53 @@ Todo bloco de especificação destes eventos fica revogado do MOC do CTe.
 
 Alteração em Regras de validação (Grupo G CTe / Grupo H CTeOS) G008 H004
 
-Obrig. 586 Rej .
+Rejeição: Data e Justificativa de entrada em contingência não devem ser informadas para tipo de emissão diferente de Contingência Offline FS-DA. G009 H005
 
 Se forma de emissão do CTe for diferente de 2 (Contingência OffLine) 5 (FS-DA): dhCont e xJust não devem ser informados
 
-Rejeição: Data e Justificativa de entrada em contingência não devem ser informadas para tipo de emissão diferente de Contingência Offline FS-DA. G009 H005
+Obrig. 586 Rej .
+
+Se forma de emissão do CTe for igual a 2 (Contingência OffLine) 5 (FS-DA): dhCont e xJust devem ser informados
 
 Obrig. 587 Rej .
 
 Rejeição: Data e Justificativa de entrada em contingência devem ser informadas
 
-Se forma de emissão do CTe for igual a 2 (Contingência OffLine) 5 (FS-DA): dhCont e xJust devem ser informados
-
 G008a H004a
+
+Com a mudança de schema impedindo FSDA a regra fica obsoleta: ~~Rejeitar tipo de emissão (tag:tpEmis) igual a 5 (FS-~~ DA) ~~Exceção: A exceção permite-se uso do FS-DA para~~ ~~CTe emitidos da SEFAZ Minas Gerais~~
 
 Obrig 928 Rej .
 
-Rejeição: Tipo de emissão FS-DA não é permitido
-
-Com a mudança de schema impedindo FSDA a regra fica obsoleta: Rejeitar tipo de emissão (tag:tpEmis) igual a 5 (FS- DA) Exceção: A exceção permite-se uso do FS-DA para CTe emitidos da SEFAZ Minas Gerais
-
-Rejeição: Data de Emissão muito atrasada
+~~Rejeição: Tipo de emissão FS-DA não é~~ ~~permitido~~
 
 G103 H077
 
+Se tipo de emissão for diferente de Contingência OffLine (tpEmis=2) e EPEC (tpEmis=4): Data-Hora de Emissão com atraso superior a 168 horas em relação ao horário de recepção na SEFAZ Autorizadora. Exceção: Esta regra mantem a redação somente para SEFAZ MG Exceção: CTe com Data de Emissão muito atrasada será aceito, desde que tenha sido emitido em contingência Off-Line (tag:tpEmis=2) ou EPEC. O CTe transmitido para a SEFAZ Autorizadora após o prazo de 168 horas deve retornar: cStat=”150- Autorizado Uso de CTe, autorização fora de prazo”. Exceção 2: Essa regra não será aplicada se informado grupo de Juros e Multa (gMultaJuros) ou grupo de Antecipação de Pagamento (gPagAntecipado)
+
 Obrig. 228 Rej .
 
-Se tipo de emissão for diferente de Contingência OffLine (tpEmis=2) e EPEC (tpEmis=4): Data-Hora de Emissão com atraso superior a 168 horas em relação ao horário de recepção na SEFAZ Autorizadora. Exceção: Esta regra mantem a redação somente para SEFAZ MG Exceção: CTe com Data de Emissão muito atrasada será aceito, desde que tenha sido emitido em contingência Off-Line (tag:tpEmis=2) ou EPEC. O CTe transmitido para a SEFAZ Autorizadora após o prazo de 168 horas deve retornar: cStat=”150- Autorizado Uso de CTe, autorização fora de prazo”.  Exceção 2: Essa regra não será aplicada se informado grupo de Juros e Multa (gMultaJuros) ou grupo de Antecipação de Pagamento (gPagAntecipado)
+Rejeição: Data de Emissão muito atrasada
 
 G215 H131
+
+Se tipo de emissão for igual a Contingência OffLine (tpEmis=2) ou EPEC (tpEmis=4): O parâmetro sign deve informado no QR-Code Exceção: Esta regra mantem a redação somente para SEFAZ MG
 
 Obrig. 853 Rej .
 
 Rejeição: Parâmetro sign não informado no QR Code para emissão em contingência
 
-Se tipo de emissão for igual a Contingência OffLine (tpEmis=2) ou EPEC (tpEmis=4): O parâmetro sign deve informado no QR-Code Exceção: Esta regra mantem a redação somente para SEFAZ MG
-
 G217 H133
+
+Se tipo de emissão for igual Contingência OffLine (tpEmis=2) ou EPEC (tpEmis=4): Valor da assinatura (sign) do QR-Code difere do valor calculado Exceção: Esta regra mantem a redação somente para SEFAZ MG
 
 Obrig. 855 Rej .
 
 Rejeição: Assinatura do QR-Code difere do calculado
 
-Se tipo de emissão for igual Contingência OffLine (tpEmis=2) ou EPEC (tpEmis=4): Valor da assinatura (sign) do QR-Code difere do valor calculado Exceção: Esta regra mantem a redação somente para SEFAZ MG
-
 Página 10 / 19
 
+> **Riscado no original (texto retirado nesta versão):** 5 - Contingência FSDA; · 5 (FS-DA) · FS-DA · 5 (FS-DA): · G008a · H004a · Rejeitar tipo de emissão (tag:tpEmis) igual a 5 (FS- · DA) · Exceção: A exceção permite-se uso do FS-DA para · CTe emitidos da SEFAZ Minas Gerais · Obrig · 928 · Rej · Rejeição: Tipo de emissão FS-DA não é · permitido · Exceção: Esta regra mantem a redação somente para · SEFAZ MG · Exceção: Esta regra mantem a redação somente para · SEFAZ MG · Exceção: Esta regra mantem a redação somente para · SEFAZ MG
 
 <!-- página 11 -->
 
@@ -473,14 +476,32 @@ Alteração nas regras de validação de Eventos N09 Se ambiente de Autorizaçã
 
 Obrig. 530 Rej. Rejeição: Se ambiente SVC, rejeitar eventos diferentes de EPEC, Liberação EPEC e Cancelamento
 
-- Rejeitar se Tipo de Evento for diferente de EPEC (110113) ou Cancelamento (110111)
+- Rejeitar se Tipo de Evento for diferente de ~~EPEC (110113)~~ ou Cancelamento (110111)
 
 7 Criação do campo de data referência Pgto no Dutoviário
 
 Criação da tag opcional dRefPgto (tipo Data) no leiaute específico do modal dutoviário
 
+<!-- figura 5937717a5287 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `duto` (modal dutoviário) com o novo campo `dRefPgto`
+>
+> - `duto`: Informações do modal Dutoviário. Filhos em ordem:
+>   - `vTar` (opcional): Valor da tarifa
+>   - `dIni`: Data de Início da prestação do serviço
+>   - `dFim`: Data de Fim da prestação do serviço
+>   - `dRefPgto` (opcional; novo, destacado em azul): Data de referência do pagamento
+>   - `classDuto` (opcional): Classificação do Dutoviário
+>   - `tpContratacao` (opcional): Tipo de contratação do serviço de transporte (apenas para gasoduto)
+>   - `codPontoEntrada` (opcional): Código do Ponto de Entrada
+>   - `codPontoSaida` (opcional): Código do Ponto de Saída
+>   - `nContrato` (opcional): Número do Contrato de Capacidade
+
 Página 11 / 19
 
+> **Riscado no original (texto retirado nesta versão):** EPEC (110113) · EPEC,
 
 <!-- página 12 -->
 
@@ -518,6 +539,33 @@ Ao realocar o grupo de IBS e CBS no detalhamento das viagens, o CTe pode ser uti
 
 prestações com diversos destinos, mantendo a ideia de único tomador do serviço.
 
+<!-- figura d94d6ee64140 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Diagrama: CT-e Simplificado, mudança do grupo `IBSCBS` de `imp` para `det`
+>
+> O grupo `IBSCBS` de `imp` está riscado com um X vermelho, e uma seta vermelha vai dele até o `IBSCBS` de `det`: o IBS e a CBS deixam de ser informados nos impostos do documento e passam para cada item. Recorte da árvore, cortada em cima e embaixo.
+>
+> - `infCte`: Informações do CT-e. Entre os filhos, em ordem:
+>   - `det` (`1..999`): Detalhamento das entregas / prestações do CTe Simplificado. Entre os filhos, em ordem (os primeiros estão cortados na figura):
+>     - `vPrest`: Valor da Prestação do Serviço
+>     - `vRec`: Valor a Receber
+>     - `Comp` (opcional, `0..∞`): Componentes do Valor da Prestação (tem filhos não mostrados)
+>     - `IBSCBS` (opcional; **novo local**): Grupo de Informações do IBS e CBS (tem filhos não mostrados)
+>     - escolha, um destes:
+>       - `infNFe` (`1..∞`): Informações das NF-e (tem filhos não mostrados)
+>       - `infDocAnt` (`1..∞`): Documentos anteriores (tem filhos não mostrados)
+>   - `infModal`: Informações do modal (tem filhos não mostrados)
+>   - `cobr` (opcional): Dados da cobrança do CT-e (tem filhos não mostrados)
+>   - `infCteSub` (opcional): Informações do CT-e de substituição (tem filhos não mostrados)
+>   - `imp`: Informações relativas aos Impostos. Filhos em ordem:
+>     - `ICMS`: Informações relativas ao ICMS (tem filhos não mostrados)
+>     - `vTotTrib` (opcional): Valor Total dos Tributos
+>     - `infAdFisco` (opcional): Informações adicionais de interesse do Fisco
+>     - `ICMSUFFim` (opcional): Informações do ICMS de partilha com a UF de término do serviço de transporte na operação interestadual (tem filhos não mostrados)
+>     - ~~`IBSCBS` (opcional): Grupo de Informações do IBS e CBS~~ (riscado: **retirado daqui**)
+
 Página 12 / 19
 
 
@@ -525,7 +573,7 @@ Página 12 / 19
 
 Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1.02
 
-Alterações nas regras de validação do CTe Simplificado  Com a mudança da localização do grupo IBSCBS, as regras de validação previstas nas NTs da Reforma Tributária
+Alterações nas regras de validação do CTe Simplificado Com a mudança da localização do grupo IBSCBS, as regras de validação previstas nas NTs da Reforma Tributária
 
 passam a atuar neste tipo de CTe no nível do item (det), em caso de rejeição deverá ser retornado o [nItem] em
 
@@ -533,9 +581,28 @@ que foi detectada a rejeição.
 
 Revoga-se a regra de validação:
 
-G101a O município de fim de prestação em todos os itens do CTe Simplificado (det:cMunFim) devem ser iguais
+G101a ~~O município de fim de prestação em todos os itens do~~ ~~CTe Simplificado (det:cMunFim) devem ser iguais~~
 
-Obrig. 370 Rej. Rejeição: O CTe Simplificado deve ter a prestação terminada em apenas um município  Alteração no grupo total do CTe Simplificado
+Obrig. 370 Rej. ~~Rejeição: O CTe Simplificado deve ter a~~ ~~prestação terminada em apenas um~~ município Alteração no grupo total do CTe Simplificado
+
+<!-- figura 5ca5fb7ea789 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `total` do CT-e Simplificado com o novo campo `vTPrestLiq`
+>
+> - `total`: Valores Totais do CTe. Filhos em ordem:
+>   - `vTPrest`: Valor Total da Prestação do Serviço
+>   - `vTPrestLiq` (obrigatório na figura; novo, destacado em azul): Valor Total Liquido da Prestação do Serviço sem impostos
+>   - `vTRec`: Valor total a Receber
+>   - `IBSCBSTot` (opcional): Totais de IBS e CBS. Tipo `TIBSCBSTot`, filhos em ordem:
+>     - `vBCIBSCBS`: Total Base de Calculo
+>     - `gIBS`: Totalização do IBS (tem filhos não mostrados)
+>     - `gCBS`: Totalização da CBS (tem filhos não mostrados)
+>     - `gEstornoCred` (opcional): Totalização do estorno de crédito. Filhos em ordem:
+>       - `vIBSEstCred`: Valor total do IBS estornado
+>       - `vCBSEstCred`: Valor total da CBS estornada
+>   - `vTotDFe` (opcional): Valor total do documento fiscal
 
 Deverá ser adicionado ao grupo de totais do CTe Simplificado, um grupo de totalização do IBS/CBS
 
@@ -564,6 +631,7 @@ em relação ao declarado nos itens (det).
 
 Página 13 / 19
 
+> **Riscado no original (texto retirado nesta versão):** G101a · O município de fim de prestação em todos os itens do · CTe Simplificado (det:cMunFim) devem ser iguais · Obrig. · 370 · Rej. · Rejeição: O CTe Simplificado deve ter a · prestação terminada em apenas um · município
 
 <!-- página 14 -->
 
@@ -572,28 +640,30 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 | 18 | gEstornoCred | G | IBSCBSTot | - | 0-1 | - |
 | --- | --- | --- | --- | --- | --- | --- |
 
+Total do Estorno de crédito
+
 19 vIBSEstCred E gEstornoCred N 1-1 13,2 Total do Estorno de crédito IBS
 
 20 vCBSEstCred E gEstornoCred N 1-1 13,2 Total do Estorno de crédito CBS
 
-Regras de Validação do Grupo de Totais IBS e CBS no CTe Simplificado # Regra de Validação Aplic. cStat Efeito Mensagem
+Regras de Validação do Grupo de Totais IBS e CBS no CTe Simplificado
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| 001 O grupo de totais do IBS e CBS (IBSCBSTot) só Obrig. 348 Rej. Rejeição: Total de IBS/CBS só deve ser informado deve ser informado se existir pelo menos uma se existir IBS/CBS declarado nos itens do DFe ocorrência de IBS/CBS nos itens |  |  |  |  |  |
-| 002 O grupo de totais do IBS e CBS (IBSCBSTot) Obrig. 349 Rej. Rejeição: Total de IBS/CBS deve ser informado se deve ser informado se existir pelo menos uma existir IBS/CBS declarado nos itens do DFe ocorrência de IBS/CBS nos itens |  |  |  |  |  |
-| 003 O total do Diferimento do IBS UF deverá ser a Obrig. 350 Rej. Rejeição: Total de Diferimento do IBS UF difere da soma do campo vDif do IBS UF informados nos soma dos itens itens |  |  |  |  |  |
-| 004 O total Devolvido do IBS UF deverá ser a soma do Obrig. 351 Rej. Rejeição: Total Devolvido do IBS UF difere da soma campo vDevTrib do IBS UF informados nos itens dos itens |  |  |  |  |  |
-| 005 O total do IBS UF deverá ser a soma do campo Obrig. 352 Rej. Rejeição: Total de IBS UF difere da soma dos itens vIBSUF informados nos itens |  |  |  |  |  |
-| 006 O total do Diferimento do IBS Municipal deverá ser Obrig. 353 Rej. Rejeição: Total de Diferimento do IBS Municipal a soma do campo vDif do IBS Municipal difere da soma dos itens informados nos itens |  |  |  |  |  |
-| 007 O total Devolvido do IBS Municipal deverá ser a Obrig. 354 Rej. Rejeição: Total Devolvido do IBS Municipal difere da soma do campo vDevTrib do IBS Municipal soma dos itens informados nos itens |  |  |  |  |  |
-| 008 O total do IBS Municipal deverá ser a soma do Obrig. 355 Rej. Rejeição: Total de IBS Municipal difere da soma dos campo vIBSMun informados nos itens itens |  |  |  |  |  |
-| 009 O Total do IBS deverá ser a soma do IBS das UF Obrig. 356 Rej. Rejeição: Total do IBS difere da soma do IBS UF e e do IBS Municipal (vIBSUF + vIBSMun) IBS Municipal |  |  |  |  |  |
-| 010 O total do Diferimento do CBS deverá ser a soma Obrig. 357 Rej. Rejeição: Total de Diferimento do CBS difere da soma do campo vDif do CBS informados nos itens dos itens |  |  |  |  |  |
-| 011 O total Devolvido do CBS deverá ser a soma do Obrig. 358 Rej. Rejeição: Total Devolvido do CBS difere da soma dos campo vDevTrib do CBS informados nos itens itens |  |  |  |  |  |
-| 012 O total do CBS deverá ser a soma do campo vCBS Obrig. 359 Rej. Rejeição: Total de CBS difere da soma dos itens informados nos itens |  |  |  |  |  |
-| 013 Se informado grupo de estorno de crédito nos itens Obrig. 305 Rej. Rejeição: Total de IBS estornado difere da soma dos (gEstornoCred) o total do IBS estornado deverá itens ser igual a soma campo valor do IBS estornado nos itens (gEstornoCred/vIBS) |  |  |  |  |  |
-| 014 Se informado grupo de estorno de crédito nos itens Obrig. 306 Rej. Rejeição: Total de CBS estornada difere da soma dos (gEstornoCred) o total da CBS estornada deverá itens ser igual a soma campo valor da CBS estornada nos itens (gEstornoCred/vCBS) |  |  |  |  |  |
+| 001 O grupo de totais do IBS e CBS (IBSCBSTot) só deve ser informado se existir pelo menos uma ocorrência de IBS/CBS nos itens Obrig. 348 Rej. Rejeição: Total de IBS/CBS só deve ser informado se existir IBS/CBS declarado nos itens do DFe |  |  |  |  |  |
+| 002 O grupo de totais do IBS e CBS (IBSCBSTot) deve ser informado se existir pelo menos uma ocorrência de IBS/CBS nos itens Obrig. 349 Rej. Rejeição: Total de IBS/CBS deve ser informado se existir IBS/CBS declarado nos itens do DFe |  |  |  |  |  |
+| 003 O total do Diferimento do IBS UF deverá ser a soma do campo vDif do IBS UF informados nos itens Obrig. 350 Rej. Rejeição: Total de Diferimento do IBS UF difere da soma dos itens |  |  |  |  |  |
+| 004 O total Devolvido do IBS UF deverá ser a soma do campo vDevTrib do IBS UF informados nos itens Obrig. 351 Rej. Rejeição: Total Devolvido do IBS UF difere da soma dos itens |  |  |  |  |  |
+| 005 O total do IBS UF deverá ser a soma do campo vIBSUF informados nos itens Obrig. 352 Rej. Rejeição: Total de IBS UF difere da soma dos itens |  |  |  |  |  |
+| 006 O total do Diferimento do IBS Municipal deverá ser a soma do campo vDif do IBS Municipal informados nos itens Obrig. 353 Rej. Rejeição: Total de Diferimento do IBS Municipal difere da soma dos itens |  |  |  |  |  |
+| 007 O total Devolvido do IBS Municipal deverá ser a soma do campo vDevTrib do IBS Municipal informados nos itens Obrig. 354 Rej. Rejeição: Total Devolvido do IBS Municipal difere da soma dos itens |  |  |  |  |  |
+| 008 O total do IBS Municipal deverá ser a soma do campo vIBSMun informados nos itens Obrig. 355 Rej. Rejeição: Total de IBS Municipal difere da soma dos itens |  |  |  |  |  |
+| 009 O Total do IBS deverá ser a soma do IBS das UF e do IBS Municipal (vIBSUF + vIBSMun) Obrig. 356 Rej. Rejeição: Total do IBS difere da soma do IBS UF e IBS Municipal |  |  |  |  |  |
+| 010 O total do Diferimento do CBS deverá ser a soma do campo vDif do CBS informados nos itens Obrig. 357 Rej. Rejeição: Total de Diferimento do CBS difere da soma dos itens |  |  |  |  |  |
+| 011 O total Devolvido do CBS deverá ser a soma do campo vDevTrib do CBS informados nos itens Obrig. 358 Rej. Rejeição: Total Devolvido do CBS difere da soma dos itens |  |  |  |  |  |
+| 012 O total do CBS deverá ser a soma do campo vCBS informados nos itens Obrig. 359 Rej. Rejeição: Total de CBS difere da soma dos itens |  |  |  |  |  |
+| 013 Se informado grupo de estorno de crédito nos itens (gEstornoCred) o total do IBS estornado deverá ser igual a soma campo valor do IBS estornado nos itens (gEstornoCred/vIBS) Obrig. 305 Rej. Rejeição: Total de IBS estornado difere da soma dos itens |  |  |  |  |  |
+| 014 Se informado grupo de estorno de crédito nos itens (gEstornoCred) o total da CBS estornada deverá ser igual a soma campo valor da CBS estornada nos itens (gEstornoCred/vCBS) Obrig. 306 Rej. Rejeição: Total de CBS estornada difere da soma dos itens |  |  |  |  |  |
 
 Página 14 / 19
 
@@ -608,64 +678,104 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 | --- | --- |
 |  | Rejeitar se informado o indicador de CTe Globalizado |
 |  | (indGlobalizado) |
-| Validações do CTe Globalizado |  |
-| G197 | Se informado indicador de CTe globalizado |
-|  | (indGlobalizado) |
-|  | - UF de início deve ser igual a UF de fim da prestação |
-| G198 | Se informado indicador de CTe globalizado |
-|  | (indGlobalizado) |
-|  | - Tomador do CTe deve ser Remetente ou Destinatár |
-| G199 | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
+| ~~Validações do CTe Globalizado~~ |  |
+| G197 |  |
+|  | Se informado indicador de CTe globalizado |
+|  | (indGlobalizado): |
+|  | ~~- UF de início deve ser igual a UF de fim da prestação~~ |
+| G198 |  |
+|  | Se informado indicador de CTe globalizado |
+|  | (indGlobalizado): |
+|  | ~~- Tomador do CTe deve ser Remetente ou Destinatário~~ |
+| G199 |  |
+|  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
 |  | informado indicador de CTe globalizado |
-|  | (indGlobalizado) |
-|  | transportados do tipo NFe (infDoc/infNFe) |
-| G200 Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e Facul. 724 Rej. Rejeição: CTe Globalizado deve conter informado indicador de CTe globalizado (indGlobalizado) NFe com CNPJ diferentes para múltiplos e Tomador do Serviço for Destinatário: remetentes - O número de remetentes (CNPJ diferentes) nas chaves de acesso das NFe transportadas deve ser superior ou igual a 5. * Verificar pelo CNPJ que compõe a chave de acesso | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
+|  | (indGlobalizado): |
+|  | ~~transportados do tipo NFe (infDoc/infNFe)~~ |
+| G200 Facul. 724 Rej. Rejeição: CTe Globalizado deve conter ~~NFe com CNPJ diferentes para múltiplos~~ remetentes |  |
+|  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
 |  | informado indicador de CTe globalizado (indGlobalizado) |
-|  | e Tomador do Serviço for Destinatário: |
-|  | - O número de remetentes (CNPJ diferentes) nas chaves |
-|  | de acesso das NFe transportadas deve ser superior o |
-|  | igual a 5. |
+|  | ~~e Tomador do Serviço for Destinatário:~~ |
+|  | ~~- O número de remetentes (CNPJ diferentes) nas chaves~~ |
+|  | ~~de acesso das NFe transportadas deve ser superior ou~~ |
+|  | ~~igual a 5.~~ |
 |  | * Verificar pelo CNPJ que compõe a chave de acesso |
-| G201 | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
+| G201 |  |
+|  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
 |  | informado indicador de CTe globalizado (indGlobalizado) |
 |  | e Tomador do Serviço for remetente: |
-|  | - Todas NFe transportadas devem ser do mesmo |
+|  | ~~- Todas NFe transportadas devem ser do mesmo~~ |
 |  | emitente |
 |  | * Verificar pelo CNPJ que compõe a chave de acesso |
-| G202 | Se informado indicador de CTe globalizado |
+| G202 |  |
+|  | Se informado indicador de CTe globalizado |
 |  | (indGlobalizado), Tomador do Serviço for Destinatário |
 |  | ambiente for Produção: |
-|  | deve ser informada com a literal: |
+|  | ~~deve ser informada com a literal:~~ |
 |  | “DIVERSOS” |
-| G203 | Se informado indicador de CTe globalizado |
-|  | (indGlobalizado), Tomador do Serviço for remetente e |
+| G203 |  |
+|  | Se informado indicador de CTe globalizado |
+|  | ~~(indGlobalizado), Tomador do Serviço for remetente e~~ |
 |  | ambiente for Produção: |
-|  | - O campo razão social do Destinatário (dest/xNome) |
-|  | deve ser informado com a literal: |
+|  | ~~- O campo razão social do Destinatário (dest/xNome)~~ |
+|  | ~~deve ser informado com a literal:~~ |
 |  | “DIVERSOS” |
-| G204 | Se informado indicador de CTe globalizado |
-|  | (indGlobalizado), Tomador do Serviço for Destinatário |
-|  | - O campo CNPJ do remetente (rem/CNPJ) deve ser |
-|  | informado com o CNPJ do emitente do CTe |
-| G205 | Se informado indicador de CTe globalizado |
-|  | - O campo CNPJ do Destinatário (dest/CNPJ) deve s |
-|  | informado com o CNPJ do Emitente do CTe |
-| G206 | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
+| G204 |  |
+|  | Se informado indicador de CTe globalizado |
+|  | ~~(indGlobalizado), Tomador do Serviço for Destinatário:~~ |
+|  | ~~- O campo CNPJ do remetente (rem/CNPJ) deve ser~~ |
+|  | ~~informado com o CNPJ do emitente do CTe~~ |
+| G205 |  |
+|  | Se informado indicador de CTe globalizado |
+|  | ~~- O campo CNPJ do Destinatário (dest/CNPJ) deve ser~~ |
+|  | ~~informado com o CNPJ do Emitente do CTe~~ |
+| G206 |  |
+|  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
 |  | informado indicador de CTe globalizado (indGlobalizado) |
 |  | e Tomador do Serviço for remetente: |
-|  | - A quantidade de NFe relacionadas deve ser superio |
-|  | ou igual a 5 |
-| G207 | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e NÃ |
-|  | for informado indicador de CTe globalizado e informa |
-|  | grupo de NFe em documentos transportado |
-|  | (infDoc/infNFe): |
+|  | ~~- A quantidade de NFe relacionadas deve ser superior~~ |
+|  | ~~ou igual a 5~~ |
+| G207 |  |
+|  | ~~Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e NÃO~~ |
+|  | ~~for informado indicador de CTe globalizado e informado~~ |
+|  | ~~grupo de NFe em documentos transportados~~ |
+|  | ~~(infDoc/infNFe):~~ |
 |  | - Não devem existir diversos remetentes nas chaves |
-|  | acesso das NFe informadas. |
+|  | ~~acesso das NFe informadas.~~ |
 |  | acesso |
-| G208 | Se não for informado indicador de CTe globalizado Facul. 730 Rej. Rejeição: Razão Social inválida para (indGlobalizado): remetente/destinatário sem indicador de - Rejeitar CTe se estiver informada razão social de CTe Globalizado remetente ou destinatário com a literal “DIVERSOS” |
+| G208 | ~~Se não for informado indicador de CTe globalizado~~ (indGlobalizado): ~~- Rejeitar CTe se estiver informada razão social de~~ ~~remetente ou destinatário com a literal “DIVERSOS”~~ Facul. 730 Rej. ~~Rejeição: Razão Social inválida para~~ ~~remetente/destinatário sem indicador de~~ CTe Globalizado |
+
+Obrig. 1085 Rej. Rejeição: CTe Globalizado não pode ser utilizado
+
+Facul. 743 Rej. Rejeição: CTe Globalizado não pode ser ~~utilizado para operação interestadual~~
+
+Facul. 722 Rej. ~~Rejeição: Tomador do serviço deve ser~~ ~~remetente ou destinatário para CTe~~ Globalizado ~~- Deve existir grupo de informações de documentos~~
+
+Facul. 723 Rej. Rejeição: CTe Globalizado deve conter ~~apenas NFe nos documentos~~ transportados
+
+Facul. 744 Rej. ~~Rejeição: CTe Globalizado para tomador~~ ~~remetente com NFe de emitentes~~ diferentes
+
+Facul. 725 Rej. ~~Rejeição: Razão Social do Remetente do~~ CTe Globalizado inválido
+
+e ~~- O campo razão social do Remetente (rem/xNome)~~
+
+Facul. 726 Rej. ~~Rejeição: Razão Social do Destinatário do~~ CTe Globalizado inválido
+
+Facul. 727 Rej. ~~Rejeição: CNPJ do remetente do CTe~~ Globalizado deve ser o mesmo do emitente do CTe
+
+Facul. 728 Rej. ~~Rejeição: CNPJ do destinatário do CTe~~ Globalizado deve ser o mesmo do emitente do CTe
+
+~~(indGlobalizado), Tomador do Serviço for remetente:~~
+
+Facul. 737 Rej. ~~Rejeição: O CTe globalizado deve conter~~ ~~pelo menos 5 NFe para o mesmo emitente~~
+
+Facul. 729 Rej. ~~Rejeição: NFe de múltiplos emitentes~~ ~~informadas nos documentos transportados~~ sem indicador de CTe Globalizado
+
+de ~~* Verificar pelo CNPJ/CPF que compõe a chave de~~
 
 Página 15 / 19
 
+> **Riscado no original (texto retirado nesta versão):** Validações do CTe Globalizado · G197 · Se informado indicador de CTe globalizado · (indGlobalizado): · - UF de início deve ser igual a UF de fim da prestação · Facul. · 743 · Rej. · Rejeição: CTe Globalizado não pode ser · utilizado para operação interestadual · G198 · Se informado indicador de CTe globalizado · (indGlobalizado): · - Tomador do CTe deve ser Remetente ou Destinatário · Facul. · 722 · Rej. · Rejeição: Tomador do serviço deve ser · remetente ou destinatário para CTe · Globalizado · G199 · Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e · informado indicador de CTe globalizado · (indGlobalizado): · - Deve existir grupo de informações de documentos · transportados do tipo NFe (infDoc/infNFe) · Facul. · 723 · Rej. · Rejeição: CTe Globalizado deve conter · apenas NFe nos documentos · transportados · G200 · Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e · informado indicador de CTe globalizado (indGlobalizado) · e Tomador do Serviço for Destinatário: · - O número de remetentes (CNPJ diferentes) nas chaves · de acesso das NFe transportadas deve ser superior ou · igual a 5. · * Verificar pelo CNPJ que compõe a chave de acesso · Facul. · 724 · Rej. · Rejeição: CTe Globalizado deve conter · NFe com CNPJ diferentes para múltiplos · remetentes · G201 · Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e · informado indicador de CTe globalizado (indGlobalizado) · e Tomador do Serviço for remetente: · - Todas NFe transportadas devem ser do mesmo · emitente · * Verificar pelo CNPJ que compõe a chave de acesso · Facul. · 744 · Rej. · Rejeição: CTe Globalizado para tomador · remetente com NFe de emitentes · diferentes · G202 · Se informado indicador de CTe globalizado · (indGlobalizado), Tomador do Serviço for Destinatário e · ambiente for Produção: · - O campo razão social do Remetente (rem/xNome) · deve ser informada com a literal: · “DIVERSOS” · Facul. · 725 · Rej. · Rejeição: Razão Social do Remetente do · CTe Globalizado inválido · G203 · Se informado indicador de CTe globalizado · (indGlobalizado), Tomador do Serviço for remetente e · ambiente for Produção: · - O campo razão social do Destinatário (dest/xNome) · deve ser informado com a literal: · “DIVERSOS” · Facul. · 726 · Rej. · Rejeição: Razão Social do Destinatário do · CTe Globalizado inválido · G204 · Se informado indicador de CTe globalizado · (indGlobalizado), Tomador do Serviço for Destinatário: · - O campo CNPJ do remetente (rem/CNPJ) deve ser · informado com o CNPJ do emitente do CTe · Facul. · 727 · Rej. · Rejeição: CNPJ do remetente do CTe · Globalizado deve ser o mesmo do emitente · do CTe · G205 · Se informado indicador de CTe globalizado · (indGlobalizado), Tomador do Serviço for remetente: · - O campo CNPJ do Destinatário (dest/CNPJ) deve ser · informado com o CNPJ do Emitente do CTe · Facul. · 728 · Rej. · Rejeição: CNPJ do destinatário do CTe · Globalizado deve ser o mesmo do emitente · do CTe · G206 · Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e · informado indicador de CTe globalizado (indGlobalizado) · e Tomador do Serviço for remetente: · - A quantidade de NFe relacionadas deve ser superior · ou igual a 5 · Facul. · 737 · Rej. · Rejeição: O CTe globalizado deve conter · pelo menos 5 NFe para o mesmo emitente · G207 · Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e NÃO · for informado indicador de CTe globalizado e informado · grupo de NFe em documentos transportados · (infDoc/infNFe): · - Não devem existir diversos remetentes nas chaves de · acesso das NFe informadas. · * Verificar pelo CNPJ/CPF que compõe a chave de · acesso · Facul. · 729 · Rej. · Rejeição: NFe de múltiplos emitentes · informadas nos documentos transportados · sem indicador de CTe Globalizado · G208 · Se não for informado indicador de CTe globalizado · (indGlobalizado): · - Rejeitar CTe se estiver informada razão social de · remetente ou destinatário com a literal “DIVERSOS” · Facul. · 730 · Rej. · Rejeição: Razão Social inválida para · remetente/destinatário sem indicador de · CTe Globalizado
 
 <!-- página 16 -->
 
@@ -685,7 +795,7 @@ Função: Evento a ser gerado pelo tomador do serviço de transporte realizado p
 | de cancelamento. Em caso de erro, poderá ser utilizado o evento de Estorno de Apropriação de Crédito |  |
 | Presumido |  |
 
-Autor do Evento: Tomador do Serviço do CTe emitido pelo TAC (NFF ou PAA) e pelo MEI (CRT=4)  Modelo: CTe (modelo 57)  Código do Tipo de Evento: 211110 (Este serviço exige CTe autorizado)  Autorização do Evento: Exclusiva no ambiente da SVRS  Schema: evApropriaCredPres.xsd # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+Autor do Evento: Tomador do Serviço do CTe emitido pelo TAC (NFF ou PAA) e pelo MEI (CRT=4) Modelo: CTe (modelo 57) Código do Tipo de Evento: 211110 (Este serviço exige CTe autorizado) Autorização do Evento: Exclusiva no ambiente da SVRS Schema: evApropriaCredPres.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -702,7 +812,7 @@ Autor do Evento: Tomador do Serviço do CTe emitido pelo TAC (NFF ou PAA) e pelo
 |  |  |  |  |  |  |  |  | CBS |  |
 | pCredPres E gCBSCredPres N 1-1 3v2-4 Percentual do Crédito Presumido |  |  |  |  |  |  |  |  |  |
 | vCredPres E gCBSCredPres N 1-1 13v2 Valor do Crédito Presumido |  |  |  |  |  |  |  |  |  |
-| xDecPag E evApropriaCredPres C 0-1 - Declaração de Pagamento ao TAC/MEI. Preencher conforme exigência do indicador ind xDecPag da tabela cCredPres, mediante o _ uso de um dos literais apresentados a seguir: “Declaro, para fins de apropriação do crédito presumido solicitado, relativo à operação registrada no documento fiscal eletrônico a que se refere este evento: I – já ter efetuado o pagamento integral do valor da prestação do serviço ao transportador, nos termos do art. 126, § 5º, II, da Lei Complementar nº 214, de 16 de janeiro de 2025; II – estar ciente de que a prestação de declaração falsa sujeita-me às penalidades administrativas e sanções penais previstas na legislação, sem prejuízo do estorno do crédito indevidamente apropriado com os acréscimos legais.” (texto com acentuação) ou “Declaro, para fins de apropriacao do credito presumido solicitado, relativo a operacao registrada no documento fiscal eletronico a que se refere este evento: I – ja ter efetuado o pagamento integral do valor da prestacao do servico ao transportador, nos termos do art. 126, paragrafo 5o, II, da Lei Complementar no 214, de 16 de janeiro de 2025; II – estar ciente de que a prestacao de declaracao falsa sujeita-me as |  |  |  |  |  |  |  |  |  |
+| xDecPag E evApropriaCredPres C 0-1 - Declaração de Pagamento ao TAC/MEI. Preencher conforme exigência do indicador ind_xDecPag da tabela cCredPres, mediante o uso de um dos literais apresentados a seguir: “Declaro, para fins de apropriação do crédito presumido solicitado, relativo à operação registrada no documento fiscal eletrônico a que se refere este evento: I – já ter efetuado o pagamento integral do valor da prestação do serviço ao transportador, nos termos do art. 126, § 5º, II, da Lei Complementar nº 214, de 16 de janeiro de 2025; II – estar ciente de que a prestação de declaração falsa sujeita-me às penalidades administrativas e sanções penais previstas na legislação, sem prejuízo do estorno do crédito indevidamente apropriado com os acréscimos legais.” (texto com acentuação) ou “Declaro, para fins de apropriacao do credito presumido solicitado, relativo a operacao registrada no documento fiscal eletronico a que se refere este evento: I – ja ter efetuado o pagamento integral do valor da prestacao do servico ao transportador, nos termos do art. 126, paragrafo 5o, II, da Lei Complementar no 214, de 16 de janeiro de 2025; II – estar ciente de que a prestacao de declaracao falsa sujeita-me as |  |  |  |  |  |  |  |  |  |
 
 Página 16 / 19
 
@@ -715,22 +825,22 @@ penalidades administrativas e sancoes penais previstas na legislacao, sem prejui
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| 01 Verificar se o nSeqEvento é maior que o valor permitido Obrig. 636 Rej. Rejeição: O número sequencial do (1-999) evento é maior que o permitido |  |  |  |  |  |
+| 01 Verificar se o nSeqEvento é maior que o valor permitido (1-999) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
 | 02 Verificar se CTe já está cancelado Obrig. 218 Rej. Rejeição: CTe já está cancelado na base de dados da SEFAZ [nProt:999999999999999][dhCanc: AAAA- MM-DDTHH:MM:SS TZD]. |  |  |  |  |  |
 | 03 Verificar se CTe possui CTe de substituição associado Obrig. 664 Rej. Rejeição: Evento não permitido para CTe Substituído |  |  |  |  |  |
-| 04 - Verificar se o CNPJ/CPF do Autor é diferente do Obrig. 755 Rej. Rejeição: Autor do evento deve ser o CNPJ/CPF do tomador do CTe tomador do serviço do CTe |  |  |  |  |  |
-| 05 Verificar se o CTe é do tipo de emissão Nota Fiscal Fácil Obrig. 1060 Rej. Rejeição: Apropriação de crédito (tpEmis=3), gerado pelo Provedor de Assinatura e presumido permitida apenas para CTe Autorização – PAA (procEmi=4) ou se o CRT informado emitido por TAC ou MEI. pelo emitente é igual a MEI (CRT=4) |  |  |  |  |  |
-| 06 O código de crédito Presumido informado deve existir Obrig. 1061 Rej. Rejeição: Código de Crédito Presumido Observação: Consultar tabela de Crédito Presumido do (cCredPres) inexistente IBS e da CBS. |  |  |  |  |  |
-| 07 O cCredPres informado deve permitir apropriação via Obrig. 1062 Rej. Rejeição: Código de Crédito Presumido evento (cCredPres) não aceita apropriação por evento |  |  |  |  |  |
-| 08 O cCredPres informado deve possuir indicador de Obrig, 1063 Rej. Rejeição: Código de Crédito Presumido utilização com CTe (cCredPres) não permitido para CTe |  |  |  |  |  |
-| 09 Se cCredPres possui indicador que NÃO PERMITE o uso Obrig. 1064 Rej. Rejeição: Crédito Presumido para o IBS de crédito presumido para o IBS, o grupo gIBSCredPres informado indevidamente NÃO DEVE ser informado. |  |  |  |  |  |
-| 10 Se cCredPres possui indicador que EXIGE o uso de Obrig, 1065 Rej. Rejeição: Crédito Presumido para o IBS crédito presumido para o IBS, o grupo gCredPresIBS não informado DEVERÁ SER INFORMADO |  |  |  |  |  |
-| 11 Se informado gIBSCredPres: Obrig, 1066 Rej. Rejeição: Valor do crédito presumido do - O valor de gIBSCredPres/vCredPres deve IBS difere do calculado corresponder ao resultado de vBCCredPres multiplicado por gIBSCredPres/pCredPres. Observação: Aceitar uma tolerância de 0,01 a mais ou a menos. |  |  |  |  |  |
-| 12 Se cCredPres possui indicador que NÃO PERMITE o uso Obrig. 1067 Rej. Rejeição: Crédito Presumido para a de crédito presumido para o CBS, o grupo CBS informado indevidamente gCBSCredPres NÃO DEVE ser informado. |  |  |  |  |  |
-| 13 Se cCredPres possui indicador que EXIGE o uso de Obrig. 1068 Rej. Rejeição: Crédito Presumido para a crédito presumido para o CBS, o grupo gCredPresCBS CBS não informado DEVERÁ SER INFORMADO |  |  |  |  |  |
-| 14 Se informado gCBSCredPres: Obrig, 1069 Rej. Rejeição: Valor do crédito presumido da - O valor de gCBSCredPres/vCredPres deve CBS difere do calculado corresponder ao resultado de vBCCredPres multiplicado por gCBSCredPres/pCredPres. Observação: Aceitar uma tolerância de 0,01 a mais ou a menos. |  |  |  |  |  |
-| 15 Se o cCredPres possuir indicador que EXIGE o Obrig. 1070 Rej. Rejeição: Declaração de Pagamento ao preenchimento da Declaração de Pagamento ao Fornecedor não informada Fornecedor: A Declaração de Pagamento ao Fornecedor DEVERÁ SER informada. (campo: xDecPag) |  |  |  |  |  |
-| 16 Se o cCredPres possuir indicador que NÃO PERMITE o Obrig. 1071 Rej. Rejeição: Declaração de Pagamento ao preenchimento da Declaração de Pagamento ao Fornecedor informada indevidamente Fornecedor: A Declaração de Pagamento ao Fornecedor NÃO DEVERÀ SER INFORMADA. (campo: xDecPag) |  |  |  |  |  |
+| 04 - Verificar se o CNPJ/CPF do Autor é diferente do CNPJ/CPF do tomador do CTe Obrig. 755 Rej. Rejeição: Autor do evento deve ser o tomador do serviço do CTe |  |  |  |  |  |
+| 05 Verificar se o CTe é do tipo de emissão Nota Fiscal Fácil (tpEmis=3), gerado pelo Provedor de Assinatura e Autorização – PAA (procEmi=4) ou se o CRT informado pelo emitente é igual a MEI (CRT=4) Obrig. 1060 Rej. Rejeição: Apropriação de crédito presumido permitida apenas para CTe emitido por TAC ou MEI. |  |  |  |  |  |
+| 06 O código de crédito Presumido informado deve existir Observação: Consultar tabela de Crédito Presumido do IBS e da CBS. Obrig. 1061 Rej. Rejeição: Código de Crédito Presumido (cCredPres) inexistente |  |  |  |  |  |
+| 07 O cCredPres informado deve permitir apropriação via evento Obrig. 1062 Rej. Rejeição: Código de Crédito Presumido (cCredPres) não aceita apropriação por evento |  |  |  |  |  |
+| 08 O cCredPres informado deve possuir indicador de utilização com CTe Obrig, 1063 Rej. Rejeição: Código de Crédito Presumido (cCredPres) não permitido para CTe |  |  |  |  |  |
+| 09 Se cCredPres possui indicador que NÃO PERMITE o uso de crédito presumido para o IBS, o grupo gIBSCredPres NÃO DEVE ser informado. Obrig. 1064 Rej. Rejeição: Crédito Presumido para o IBS informado indevidamente |  |  |  |  |  |
+| 10 Se cCredPres possui indicador que EXIGE o uso de crédito presumido para o IBS, o grupo gCredPresIBS DEVERÁ SER INFORMADO Obrig, 1065 Rej. Rejeição: Crédito Presumido para o IBS não informado |  |  |  |  |  |
+| 11 Se informado gIBSCredPres: - O valor de gIBSCredPres/vCredPres deve corresponder ao resultado de vBCCredPres multiplicado por gIBSCredPres/pCredPres. Observação: Aceitar uma tolerância de 0,01 a mais ou a menos. Obrig, 1066 Rej. Rejeição: Valor do crédito presumido do IBS difere do calculado |  |  |  |  |  |
+| 12 Se cCredPres possui indicador que NÃO PERMITE o uso de crédito presumido para o CBS, o grupo gCBSCredPres NÃO DEVE ser informado. Obrig. 1067 Rej. Rejeição: Crédito Presumido para a CBS informado indevidamente |  |  |  |  |  |
+| 13 Se cCredPres possui indicador que EXIGE o uso de crédito presumido para o CBS, o grupo gCredPresCBS DEVERÁ SER INFORMADO Obrig. 1068 Rej. Rejeição: Crédito Presumido para a CBS não informado |  |  |  |  |  |
+| 14 Se informado gCBSCredPres: - O valor de gCBSCredPres/vCredPres deve corresponder ao resultado de vBCCredPres multiplicado por gCBSCredPres/pCredPres. Observação: Aceitar uma tolerância de 0,01 a mais ou a menos. Obrig, 1069 Rej. Rejeição: Valor do crédito presumido da CBS difere do calculado |  |  |  |  |  |
+| 15 Se o cCredPres possuir indicador que EXIGE o preenchimento da Declaração de Pagamento ao Fornecedor: A Declaração de Pagamento ao Fornecedor DEVERÁ SER informada. (campo: xDecPag) Obrig. 1070 Rej. Rejeição: Declaração de Pagamento ao Fornecedor não informada |  |  |  |  |  |
+| 16 Se o cCredPres possuir indicador que NÃO PERMITE o preenchimento da Declaração de Pagamento ao Fornecedor: A Declaração de Pagamento ao Fornecedor NÃO DEVERÀ SER INFORMADA. (campo: xDecPag) Obrig. 1071 Rej. Rejeição: Declaração de Pagamento ao Fornecedor informada indevidamente |  |  |  |  |  |
 
 Final do Processamento Se o evento de apropriação de crédito presumido do DFe for homologado o status de retorno deverá ser cStat=135.
 
@@ -754,26 +864,26 @@ de Crédito Presumido
 | somando os valores estornados, um evento posterior não substitui o anterior e este evento não é passível de |  |
 | cancelamento |  |
 
-Autor do Evento: Tomador do Serviço do CTe emitido pelo TAC (NFF ou PAA) e pelo MEI (CRT=4)  Modelo: CTe (modelo 57)  Código do Tipo de Evento: 211111 (Este serviço exige o evento CTe apropriação de crédito presumido)  Autorização do Evento: Exclusiva no ambiente da SVRS  Schema XML: evEstornoApropCredPres_v9.99.xsd
+Autor do Evento: Tomador do Serviço do CTe emitido pelo TAC (NFF ou PAA) e pelo MEI (CRT=4) Modelo: CTe (modelo 57) Código do Tipo de Evento: 211111 (Este serviço exige o evento CTe apropriação de crédito presumido) Autorização do Evento: Exclusiva no ambiente da SVRS Schema XML: evEstornoApropCredPres_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| IP01 | evEstornoApropCredPres | G | detEvento | - | - | - | TAG raiz |  |
-| IP02 descEvento E evEstornoApropCredPres C 1-1 44 |  |  |  |  |  |  |  | Descrição do Evento: “Estorn |
-|  |  |  |  |  |  |  |  | Presumido |
-| IP03 nProt E evEstornoApropCredPres N 1-1 15 |  |  |  |  |  |  |  | Informar o número do protoco |
+|  | evEstornoApropCredPres | G |  | - | - | - |  |  |
+| IP02 descEvento E evEstornoApropCredPres C 1-1 44 |  |  |  |  |  |  |  | Descrição do Evento: “Estorno |
+|  |  |  |  |  |  |  |  | Presumido” |
+| IP03 nProt E evEstornoApropCredPres N 1-1 15 |  |  |  |  |  |  |  | Informar o número do protocolo |
 |  |  |  |  |  |  |  |  | de autorização do DFe |
-| IP04 nProtApropCredPres E evEstornoApropCredPres N 1-1 15 |  |  |  |  |  |  |  | Informar o número do protoco |
+| IP04 nProtApropCredPres E evEstornoApropCredPres N 1-1 15 |  |  |  |  |  |  |  | Informar o número do protocolo |
 |  |  |  |  |  |  |  |  | apropriação de crédito |
-|  |  |  |  |  |  |  |  | presumido que será cancelad |
+|  |  |  |  |  |  |  |  | presumido que será cancelado |
 | IP05 idEvento E evEstornoApropCredPres N 1-1 53 |  |  |  |  |  |  |  | Identificação do evento |
-|  |  |  |  |  |  |  |  | composta por Chave d |
-|  |  |  |  |  |  |  |  | Código do tipo de evento (tam |
+|  |  |  |  |  |  |  |  | composta por Chave de |
+|  |  |  |  |  |  |  |  | Código do tipo de evento (tam. |
 |  |  |  |  |  |  |  |  | 6) + Número sequencial (tam. |
 |  |  |  |  |  |  |  |  | 3) |
-| IP10 vCredPresIBS E evEstornoApropCredPres N 1-1 13v2 |  |  |  |  |  |  |  | Valor do Estorno de Crédito Presumido IBS |
+| IP10 vCredPresIBS E evEstornoApropCredPres N 1-1 13v2 |  |  |  |  |  |  |  | Valor do Estorno de Crédito |
 |  |  |  |  |  |  |  |  | Presumido IBS |
-| IP13 vCredPresCBS E evEstornoApropCredPres N 1-1 13v2 |  |  |  |  |  |  |  | Valor do Estorno de Crédito Presumido CBS |
+| IP13 vCredPresCBS E evEstornoApropCredPres N 1-1 13v2 |  |  |  |  |  |  |  | Valor do Estorno de Crédito |
 |  |  |  |  |  |  |  |  | Presumido CBS |
 
 | IP01 |  |
@@ -785,20 +895,22 @@ Autor do Evento: Tomador do Serviço do CTe emitido pelo TAC (NFF ou PAA) e pelo
 | TAG raiz |  |
 | --- | --- |
 
+da Apropriação do Crédito de autorização do evento de Acesso do CTe (tam. 44) + Validação das Regras Específicas do Evento
+
 | # | Regra de Validação |  | Aplic. | cStat | Efeito | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 |  | Verificar se o nSeqEvento é maior que o valor |  |  |  |  | Rejeição: O número sequencial do evento é |
 |  |  | permitido (1-999) |  |  |  |  | maior que o permitido |
-| 02 Verificar se CTe já está cancelado Obrig. 218 Rej. |  | Verificar se CTe já está cancelado |  |  |  |  | Rejeição: CTe já está cancelado na base de |
+| 02 Obrig. 218 Rej. |  | Verificar se CTe já está cancelado |  |  |  |  | Rejeição: CTe já está cancelado na base de |
 |  |  |  |  |  |  |  | dados da SEFAZ |
-|  |  |  |  |  |  |  | [nProt:999999999999999][dhCanc: AAAA-M |
+|  |  |  |  |  |  |  | [nProt:999999999999999][dhCanc: AAAA-MM- |
 |  |  |  |  |  |  |  | DDTHH:MM:SS TZD]. |
-| 03 |  | Verificar se CTe possui CTe de substituição |  |  |  |  | Rejeição: Evento não permitido para CTe Substituído |
+| 03 |  | Verificar se CTe possui CTe de substituição |  |  |  |  | Rejeição: Evento não permitido para CTe |
 |  |  | associado |  |  |  |  | Substituído |
-| 04 |  | - Verificar se o CNPJ/CPF do Autor é diferente |  |  |  |  | Rejeição: Autor do evento deve ser o tomado |
+| 04 - |  | Verificar se o CNPJ/CPF do Autor é diferente |  |  |  |  | Rejeição: Autor do evento deve ser o tomador |
 |  |  | do CNPJ/CPF do tomador do CTe |  |  |  |  | do serviço do CTe |
 | 05 |  | Verificar se o CTe é do tipo de emissão Nota |  |  |  |  | Rejeição: Estorno da Apropriação de crédito |
-|  |  | Fiscal Fácil (tpEmis=3), gerado pelo Provedor |  |  |  |  | presumido permitida apenas para CTe emitid |
+|  |  | Fiscal Fácil (tpEmis=3), gerado pelo Provedor |  |  |  |  | presumido permitida apenas para CTe emitido |
 |  |  | de Assinatura e Autorização – PAA |  |  |  |  | por TAC ou MEI. |
 |  |  | (procEmi=4) ou se o CRT informado pelo |  |  |  |  |  |
 |  |  | emitente é igual a MEI (CRT=4) |  |  |  |  |  |
@@ -808,6 +920,18 @@ Autor do Evento: Tomador do Serviço do CTe emitido pelo TAC (NFF ou PAA) e pelo
 |  |  | apropriação de crédito presumido a ser |  |  |  |  |  |
 |  |  | cancelado existe para o DFe e encontra-se na |  |  |  |  |  |
 |  |  | situação autorizado |  |  |  |  |  |
+
+Obrig. 636 Rej.
+
+Obrig. 664 Rej.
+
+Obrig. 755 Rej.
+
+Obrig. 1089 Rej.
+
+Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado
+
+Obrig. 1002 Rej. Rejeição: Protocolo do evento a ser cancelado não existe, não está associado ao DFe ou já está cancelado
 
 Página 18 / 19
 
@@ -830,11 +954,11 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 
 Obrig. 1086 Rej. Rejeição: A chave de acesso do idEvento deve ser igual a chave de acesso do CTe
 
-Obrig. 1087 Rej. Rejeição: Tipo de evento não permitido para ser referenciado no evento de estorno de apropriação de crédito presumido 08 Acessar Banco de Dados e verificar se o evento existe (utilizar o idEvento como chave de pesquisa)
+Obrig. 1087 Rej. Rejeição: Tipo de evento não permitido para ser referenciado no evento de estorno de apropriação de crédito presumido
 
 Obrig. 1088 Rej. Rejeição: Evento informado em idEvento não existe
 
-Final do Processamento  Se o evento de Estorno da apropriação do crédito presumido do CTe for homologado o status de retorno deverá ser cStat=135
+Final do Processamento Se o evento de Estorno da apropriação do crédito presumido do CTe for homologado o status de retorno deverá ser cStat=135
 
 e o evento cancelado passará a condição de anulado.
 

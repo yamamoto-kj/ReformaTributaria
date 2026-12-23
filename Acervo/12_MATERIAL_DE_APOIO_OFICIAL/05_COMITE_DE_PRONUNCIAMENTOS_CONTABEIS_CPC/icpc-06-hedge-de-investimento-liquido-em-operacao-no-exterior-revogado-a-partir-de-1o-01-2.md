@@ -186,6 +186,21 @@ CONTROLADA A Moeda funcional JPY
 
 CONTROLADA B Moeda funcional GBP US$ 300 milhões (£ 159 milhões equivalentes) CONTROLADA C Moeda funcional USD
 
+<!-- figura cc650b2a6865 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura do grupo usada no exemplo de hedge de investimento líquido (ICPC 06)
+>
+> Organograma dentro de uma moldura. Cada seta desce de quem controla; ao lado da seta está o valor do investimento líquido:
+>
+> - CONTROLADORA – moeda funcional EUR
+>   - → CONTROLADA A – moeda funcional JPY (valor ao lado da seta: ¥ 400,000 milhões)
+>   - → CONTROLADA B – moeda funcional GBP (valor ao lado da seta: £ 500 milhões)
+>     - → CONTROLADA C – moeda funcional USD (valor ao lado da seta: US$ 300 milhões, £ 159 milhões equivalentes)
+>
+> A controladora chega à Controlada C só por meio da Controlada B; não há ligação entre A e B nem entre A e C.
+
 Montante do item objeto de hedge para o qual uma relação de hedge pode ser designada (itens 10 a 13) AG3.
 
 A controladora deseja proteger o risco de variação cambial de seu investimento na controlada C. Assuma que a controlada A tem um empréstimo externo de USD 300 milhões. Os ativos líquidos da controlada A no início do período são de ¥ 400,000 milhões incluindo os recursos do empréstimo externo de US$ 300 milhões.

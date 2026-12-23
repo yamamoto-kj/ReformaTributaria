@@ -22,37 +22,26 @@ palavras_chave:
 
 # ICPC 21 - Transação em Moeda Estrangeira e Adiantamento
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS INTERPRETAÇÃO TÉCNICA ICPC 21 TRANSAÇÃO EM MOEDA ESTRANGEIRA E ADIANTAMENTO Correlação às Normas Internacionais de Contabilidade – IFRIC 22 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Sumário
+INTERPRETAÇÃO TÉCNICA ICPC 21
+
+TRANSAÇÃO EM MOEDA ESTRANGEIRA E ADIANTAMENTO
+
+Correlação às Normas Internacionais de Contabilidade – IFRIC 22 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Item
+| Sumário | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| CONTEXTO | 1 – 3 |
+| ALCANCE | 4 – 6 |
+| QUESTÃO | 7 |
+| CONSENSO | 8 – 9 |
+| Apêndice A – Data de vigência e transição |  |
 
-REFERÊNCIAS CONTEXTO
-
-1–3
-
-ALCANCE
-
-4–6
-
-QUESTÃO
-
-CONSENSO
-
-8–9
-
-Apêndice A – Data de vigência e transição
-
-Referências • CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro • CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) • CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis • CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro Contexto 1.
-
-O item 21 do CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis requer que a entidade registre a transação em moeda estrangeira, no reconhecimento inicial na sua moeda funcional, aplicando ao valor em moeda estrangeira a taxa de câmbio à vista entre a moeda funcional e a moeda estrangeira (taxa de câmbio) na data da transação. O item 22 do CPC 02 estabelece que a data da transação é a data em que ela se qualifica, pela primeira vez, para reconhecimento de acordo com os pronunciamentos, interpretações e orientações.
-
-2.
-
-Quando a entidade paga ou recebe, antecipadamente, contraprestação em moeda estrangeira, geralmente reconhece um ativo não monetário ou um passivo não monetário(1) antes do reconhecimento do respectivo ativo, despesa ou receita. O respectivo ativo, despesa ou receita (ou parte dele) é o montante reconhecido, aplicando o pronunciamento específico, o que resulta no desreconhecimento do ativo não monetário ou do passivo não monetário resultante da contraprestação antecipada.
+Referências • CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro • CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) • CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis • CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro Contexto 1. O item 21 do CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis requer que a entidade registre a transação em moeda estrangeira, no reconhecimento inicial na sua moeda funcional, aplicando ao valor em moeda estrangeira a taxa de câmbio à vista entre a moeda funcional e a moeda estrangeira (taxa de câmbio) na data da transação. O item 22 do CPC 02 estabelece que a data da transação é a data em que ela se qualifica, pela primeira vez, para reconhecimento de acordo com os pronunciamentos, interpretações e orientações. 2. Quando a entidade paga ou recebe, antecipadamente, contraprestação em moeda estrangeira, geralmente reconhece um ativo não monetário ou um passivo não monetário(1) antes do reconhecimento do respectivo ativo, despesa ou receita. O respectivo ativo, despesa ou receita (ou parte dele) é o montante reconhecido, aplicando o pronunciamento específico, o que resulta no desreconhecimento do ativo não monetário ou do passivo não monetário resultante da contraprestação antecipada.
 
 (1)
 

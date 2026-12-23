@@ -275,115 +275,45 @@ SEI 00009.012092/2025-57 / pg. 5
 
 SEI nº 0021667675
 
-Disponibilizado: 16/12/2025 21:59:14
+Disponibilizado: 16/12/2025 21:59:14 Publicado: 17/12/2025 00:00:00
 
-OTIMIZAÇÃO DO SISTEMA 46202.26.783.0105.5064 METROVIÁRIO, FERROVIÁRIO E HIDROVIÁRIO ADMINISTRAÇÃO DA 47101.23.122.0109.2000 UNIDADE RESPOSTA AO 49101.06.182.0103.6245 SOCORRO ASSISTENCIAL ADMINISTRAÇÃO DA 51101.13.122.0109.2000 UNIDADE ADMINISTRAÇÃO DA 52101.20.122.0109.2000 UNIDADE ADMINISTRAÇÃO DA 52101.20.122.0109.2000 UNIDADE ADMINISTRAÇÃO DA 52101.20.122.0109.2000 UNIDADE ADMINISTRAÇÃO DA 52101.20.122.0109.2000 UNIDADE ADMINISTRAÇÃO DA 56101.20.122.0109.2000 UNIDADE TOTAL
+| 46202.26.783.0105.5064 | OTIMIZAÇÃO DO SISTEMA METROVIÁRIO, FERROVIÁRIO E HIDROVIÁRIO | 000001 | TD4 | I | 4.4.90.52 | 1 | 754 |  | 0000.E0000 | 6.099.717,00 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 47101.23.122.0109.2000 | ADMINISTRAÇÃO DA UNIDADE | 000001 | TD0 | F | 3.3.90.37 | 1 | 500 |  | 0000.E0000 | 1.641.402,00 |
+| 49101.06.182.0103.6245 | RESPOSTA AO SOCORRO ASSISTENCIAL | 000001 | TD0 | F | 4.4.90.51 | 1 | 500 |  | 2025.I0058 | 699.998,00 |
+| 51101.13.122.0109.2000 | ADMINISTRAÇÃO DA UNIDADE | 000001 | TD0 | F | 3.3.90.37 | 1 | 500 |  | 0000.E0000 | 1.456.593,00 |
+| 52101.20.122.0109.2000 | ADMINISTRAÇÃO DA UNIDADE | 000001 | TD4 | F | 3.3.90.14 | 1 | 500 |  | 0000.E0000 | 6.949,37 |
+| 52101.20.122.0109.2000 | ADMINISTRAÇÃO DA UNIDADE | 000001 | TD0 | F | 3.3.90.39 | 1 | 500 |  | 0000.E0000 | 139.947,00 |
+| 52101.20.122.0109.2000 | ADMINISTRAÇÃO DA UNIDADE | 000001 | TD4 | F | 3.3.90.39 | 1 | 500 |  | 0000.E0000 | 199.583,00 |
+| 52101.20.122.0109.2000 | ADMINISTRAÇÃO DA UNIDADE | 000001 | TD4 | F | 4.4.90.52 | 1 | 500 |  | 0000.E0000 | 17.154,00 |
+| 56101.20.122.0109.2000 | ADMINISTRAÇÃO DA UNIDADE | 000001 | TD0 | F | 3.3.90.37 | 1 | 500 |  | 0000.E0000 | 1.934.062,00 |
+| TOTAL |  |  |  |  |  |  |  | 79.668.988,36 |  |  |
 
-Publicado: 17/12/2025 00:00:00
+SEI nº 0021670733
 
-000001
+(Transcrição da nota DECRETOS de Nº 31440, datada de 16 de dezembro de 2025.)
 
-TD4
+_EMENDA CONSTITUCIONAL_
 
-4.4.90.52
+EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025
 
-754
+Altera a Constituição Estadual do Piauí para adequá-la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional.
 
-0000.E0000 6.099.717,00
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
-000001
+Art. 1º Os dispositivos a seguir indicados da Constituição do Estado do Piauí passam a vigorar com as seguintes redações:
 
-TD0
+“Art. 164. ...............................................................................................................
 
-3.3.90.37
+............................................................................................................................... § 3º Os tributos do Estado e dos Municípios deverão observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. § 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos.” (NR)
 
-500
+“Art. 165-A Os Municípios poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação
 
-0000.E0000 1.641.402,00
-
-000001
-
-TD0
-
-4.4.90.51
-
-500
-
-2025.I0058 699.998,00
-
-000001
-
-TD0
-
-3.3.90.37
-
-500
-
-0000.E0000 1.456.593,00
-
-000001
-
-TD4
-
-3.3.90.14
-
-500
-
-0000.E0000 6.949,37
-
-000001
-
-TD0
-
-3.3.90.39
-
-500
-
-0000.E0000 139.947,00
-
-000001
-
-TD4
-
-3.3.90.39
-
-500
-
-0000.E0000 199.583,00
-
-000001
-
-TD4
-
-4.4.90.52
-
-500
-
-0000.E0000 17.154,00
-
-000001
-
-TD0
-
-3.3.90.37
-
-500
-
-0000.E0000 1.934.062,00 79.668.988,36
-
-SEI nº 0021670733 (Transcrição da nota DECRETOS de Nº 31440, datada de 16 de dezembro de 2025.)
-
-_EMENDA CONSTITUCIONAL_ EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025 Altera a Constituição Estadual do Piauí para adequá-la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional. A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
-
-**Art. 1º** Os dispositivos a seguir indicados da Constituição do Estado do Piauí passam a vigorar com as seguintes redações: “Art. 164. ............................................................................................................... ...............................................................................................................................
-
-**§ 3º** Os tributos do Estado e dos Municípios deverão observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente.
-
-**§ 4º** As alterações na legislação tributária buscarão atenuar efeitos regressivos.” (NR) “Art. 165-A Os Municípios poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação
-
-Diário nº 243/2025, 16 de dezembro de 2025. *** Iniciado: 16/12/2025 08:32:04 *** contPageBreak
+Diário nº 243/2025, 16 de dezembro de 2025.
 
 Página 7/322
+
+*** Iniciado: 16/12/2025 08:32:04 *** contPageBreak
 
 Disponibilizado: 16/12/2025 21:59:14
 

@@ -1,6 +1,6 @@
 # NT-008--SE-CGNFSe---DANFSe-v1.03
 
-> Conversão automática do PDF original `NT-008--SE-CGNFSe---DANFSe-v1.03.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-008--SE-CGNFSe---DANFSe-v1.03.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -18,7 +18,7 @@ Eletrônica de Padrão Nacional (SE/CGNFS-e)
 
 <!-- página 2 -->
 
-Lista de Abreviaturas e Siglas  API – Application Programming Interface (Interface de Programação de Aplicações)
+Lista de Abreviaturas e Siglas API – Application Programming Interface (Interface de Programação de Aplicações)
 
 ATM – Administração Tributária Municipal
 
@@ -692,7 +692,7 @@ OPERAÇÃO NÃO IDENTIFICADO NA NFS-e", "DESTINATÁRIO DA
 
 OPERAÇÃO NÃO IDENTIFICADO NA NFS-e", "INTERMEDIÁRIO DA
 
-OPERAÇÃO NÃO IDENTIFICADO NA NFS-e" e/ou  “TRIBUTAÇÃO
+OPERAÇÃO NÃO IDENTIFICADO NA NFS-e" e/ou “TRIBUTAÇÃO
 
 13
 
@@ -851,6 +851,25 @@ nove (9) pontos, fonte Arial e em vermelho sólido (M100/Y100), abaixo do títul
 
 Auxiliar da NFS-e”, conforme modelo abaixo:
 
+<!-- figura 32c98f904c4c -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.1, cabeçalho (sem validade jurídica)
+>
+> Topo, três colunas:
+> - Logotipo "NFSe Nota Fiscal de Serviço eletrônica".
+> - "DANFSe v2.1" / "Documento Auxiliar da NFS-e" / **"NFS-e SEM VALIDADE JURÍDICA"** (em vermelho).
+> - "Município: Cccc Cccc cc Cccccccccc Ccccccccc - CC"; "Ambiente Gerador:"; "Tipo de Ambiente:".
+>
+> Abaixo de um filete, campos em linhas:
+> 1. `CHAVE DE ACESSO DA NFS-e`
+> 2. `NÚMERO DA NFS-e` \| `COMPETÊNCIA DA NFS-e` \| `DATA E HORA DA EMISSÃO DA NFS-e`
+> 3. `NÚMERO DA DPS` \| `SÉRIE DA DPS` \| `DATA E HORA DA EMISSÃO DA DPS`
+> 4. `EMITENTE DA NFS-e` (fundo cinza) \| `SITUAÇÃO DA NFS-e` \| `FINALIDADE`
+>
+> À direita: QR Code (exemplo) e o texto "A autenticidade desta NFS-e pode ser verificada pela leitura deste código QR ou pela consulta da chave de acesso no portal nacional da NFS-e".
+
 2.4.4 Conteúdo dos Campos dos Demais Blocos
 
 O conteúdo dos campos dos demais blocos do DANFSe deverá observar:
@@ -872,9 +891,9 @@ Esta seção apresenta a sugestão de tamanho e posição de cada campo. Todas a
 
 centímetros:
 
-| NOME |  |  |  |  | Caminho no XML |  |  | Campo |  |  | Tamanhos Mínimos |  |  |  |  |  |  | Posição c/ relação à |  |  |  |  | Outros Campos / Observações |  |  | Tam. do Campo |  |
+| NOME |  |  |  |  | Caminho no XML |  |  | Campo |  |  | Tamanhos Mínimos |  |  |  |  |  |  | Posição c/ |  |  |  |  | Outros Campos / Observações |  |  | Tam. do Campo |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BLOCO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | margem |  |  |  |  |  |  |  |  |  |
+| BLOCO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | relação à margem |  |  |  |  |  |  |  |  |  |
 |  |  |  | CAMPO |  |  |  |  |  |  |  |  | Alt. |  |  | Larg. |  |  | Esq. |  |  | Sup. |  |  |  |  |  |  |
 |  | CABEÇALHO |  |  |  |  |  |  |  |  |  |  | 1,16 |  |  | 20,40 |  |  | 0,30 |  |  | 0,30 |  |  |  |  |  |  |
 | LOGOMARCA DA NFS-e |  |  |  |  |  |  |  |  |  |  | 0,85 |  |  | 4,00 |  |  | 0,49 |  |  | 0,44 |  |  |  |  |  |  |  |
@@ -911,7 +930,7 @@ centímetros:
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | descrição supere 37 caracteres. |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Ex.: NFS-e de Decisão Judicial ou |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Administ... |  |  |  |
-|  |  | FINALIDADE |  |  | NFSe/infNFSe/DPS /infDPS/ |  |  | finNFSe |  |  | 0,67 |  |  | 5,09 |  |  | 10,51 |  |  | 3,65 |  |  |  | Utilizar a descrição das opções |  | 40 |  |
+|  |  | FINALIDADE |  |  |  |  |  | finNFSe |  |  | 0,67 |  |  | 5,09 |  |  | 10,51 |  |  | 3,65 |  |  |  | Utilizar a descrição das opções |  | 40 |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | previstas no leiaute. Preencher |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | com reticências (...), caso a |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | descrição supere 37 caracteres. |  |  |  |
@@ -1006,7 +1025,7 @@ centímetros:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BENEFÍCIO MUNICIPAL |  |  |  | NFSe/infNFSe/valo res/ |  |  | tpBM |  |  | 0,63 |  |  | 5,09 |  |  | 0,30 |  |  | 16,40 |  |  | Leiaute prevê 4 opções, que são indicadas pelos números 1 a 4. Utilizar a descrição destas opções. Ex.: Isenção. Nota 6 |  |  | 40 |  |  |
 | CÁLCULO DO BM |  |  |  | NFSe/infNFSe/valo res/ ou NFSe/infNFSe/DPS /infDPS/valores/tri b/tribMun/BM/ |  |  | vCalcBM ou vRedBCB M |  |  | 0,63 |  |  | 5,09 |  |  | 5,41 |  |  | 16,40 |  |  | Nota 6 |  |  | 1-15V2 |  |  |
-| TOTAL DE AJUSTES (DEDUÇÕES/REDUÇÕES) |  |  |  | NFSe/infNFSe/DPS /infDPS/valores/v AjusteBC/ ou NFSe/infNFSe/valo res/ + NFSe/infNFSe/IBS CBS/valores/ |  |  | vAjuste BCISSQ N ou vCalcAj usteBCI SSQN + vCalcAj usteBCI BSCBS |  |  | 0,63 |  |  | 5,09 |  |  | 10,51 |  |  | 16,40 |  |  | Nota 6 |  |  | 1-15V2 |  |  |
+| TOTAL DE AJUSTES (DEDUÇÕES/REDUÇÕES) |  |  |  |  |  |  | vAjuste BCISSQ N ou vCalcAj usteBCI SSQN + vCalcAj usteBCI BSCBS |  |  | 0,63 |  |  | 5,09 |  |  | 10,51 |  |  | 16,40 |  |  | Nota 6 |  |  | 1-15V2 |  |  |
 | DESCONTO INCONDICIONADO |  |  |  | NFSe/infNFSe/DPS /infDPS/valores/v DescCondIncond/ |  |  | vDescInc ond |  |  | 0,63 |  |  | 5,09 |  |  | 15,62 |  |  | 16,40 |  |  | Nota 6 |  |  | 1-15V2 |  |  |
 | BC ISSQN |  |  |  | NFSe/infNFSe/valo res/ |  |  | vBC |  |  | 0,63 |  |  | 5,09 |  |  | 0,30 |  |  | 17,04 |  |  |  |  |  | 1-15V2 |  |  |
 | ALÍQUOTA APLICADA |  |  |  | NFSe/infNFSe/valo res/ |  |  | pAliqApli c |  |  | 0,63 |  |  | 5,09 |  |  | 5,41 |  |  | 17,04 |  |  |  |  |  | 1-2V2 |  |  |
@@ -1074,7 +1093,7 @@ centímetros:
 
 <!-- página 21 -->
 
-| AJUSTES DA BASE DE CÁLCULO |  |  |  |  | NFSe/infNFSe/DPS /infDPS/valores/v DescCondIncond/ + NFSe/infNFSe/IBS CBS/valores/ + NFSe/infNFSe/valo res/ + NFSe/infNFSe/DPS /infDPS/valores/tri b/tribFed/piscofins / + NFSe/infNFSe/DPS /infDPS/valores/tri b/tribFed/piscofins / + NFSe/infNFSe/D PS/infDPS/valor es/vAjusteBC/ |  |  | vDescInc ond + vCalcAj usteBCI BSCBS + vISSQN + vPIS + vCOFINS + (vAjuste BCIBSC BSComE xt) |  |  | 0,63 |  |  | 5,09 |  |  |  | 0,30 |  |  |  | 19,63 |  |  |  | Somatório de todos estes campos. O resultado do somatório dos componentes deste campo poderá ser positivo ou negativo, em decorrência da inclusão da tag "vAjusteBCIBSCBSComExt". No entanto, independentemente de o valor apurado ser positivo ou negativo, deverá ser apresentado no DANFSe sem a respectiva indicação do sinal algébrico. |  |  |  |  | 1-15V2 |  |  |
+| AJUSTES DA BASE DE CÁLCULO |  |  |  |  | NFSe/infNFSe/DPS /infDPS/valores/v DescCondIncond/ + NFSe/infNFSe/IBS CBS/valores/ + NFSe/infNFSe/valo res/ + NFSe/infNFSe/DPS /infDPS/valores/tri b/tribFed/piscofins / + NFSe/infNFSe/DPS /infDPS/valores/tri b/tribFed/piscofins / + NFSe/infNFSe/D PS/infDPS/valor es/vAjusteBC/ |  |  | vDescInc ond + vCalcAj usteBCI BSCBS + vISSQN + vPIS + vCOFINS + |  |  | 0,63 |  |  | 5,09 |  |  |  | 0,30 |  |  |  | 19,63 |  |  |  | Somatório de todos estes campos. O resultado do somatório dos componentes deste campo poderá ser positivo ou negativo, em decorrência da inclusão da tag "vAjusteBCIBSCBSComExt". No entanto, independentemente de o valor apurado ser positivo ou negativo, deverá ser apresentado no DANFSe sem a respectiva indicação do sinal algébrico. |  |  |  |  | 1-15V2 |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BASE DE CÁLCULO APÓS AJUSTES |  |  |  |  | NFSe/infNFSe/IBS CBS/valores/ |  |  | vBC |  |  | 0,63 |  |  | 5,09 |  |  |  | 5,41 |  |  |  | 19,63 |  |  |  |  |  |  |  |  | 1-15V2 |  |  |
 |  |  | RED. ALÍQUOTA IBS / RED. ALÍQUOTA CBS |  |  |  | NFSe/infNFSe/IBS |  | pRedAliq UF + pRedAliq Mun + pRedAliq CBS |  |  | 0,63 |  |  | 5,09 |  |  |  | 10,51 |  |  |  | 19,63 |  |  |  | % / % / % |  |  |  |  | 1-2V2 / 1-2V2 / 1-2V2 |  |  |
@@ -1130,11 +1149,11 @@ centímetros:
 
 <!-- página 22 -->
 
-| VALOR LÍQUIDO DA NFS-e + IBS/CBS |  |  | NFSe/infNFSe/IBS CBS/totCIBS/ |  |  | vTotNF |  |  | 0,67 |  | 5,09 |  |  | 15,62 |  |  | 23,56 |  |  | Se o grupo "IBSCBS" (NFSe/infNFSe/DPS/infDPS/) não for informado na DPS, então este campo do DANFSe refletirá o valor gerado em "vLiq" na NFS-e. |  |  |  |  | 1-15V2 |  |  |
+| VALOR LÍQUIDO DA NFS-e + IBS/CBS |  |  | NFSe/infNFSe/IBS CBS/totCIBS/ |  |  | vTotNF |  |  | 0,67 |  | 5,09 |  |  | 15,62 |  |  | 23,56 |  |  |  |  |  |  |  | 1-15V2 |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | INFORMAÇÕES COMPLEMENTARES |  |  |  |  |  |  |  | 0,39 |  |  | 20,40 |  |  | 0,30 |  |  | 24,25 |  |  |  |  |  |  |  |  |  |
-| INFORMAÇÕES COMPLEMENTARES |  |  | NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/ + NFSe/infNFSe/DPS /infDPS/subst + NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/ + NFSe/infNFSe/DPS /infDPS/serv/obra / + NFSe/infNFSe/DPS /infDPS/IBSCBS/i movel/ + NFSe/infNFSe/DPS /infDPS/serv/atvE vento/ + NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/ + NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/ + NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/gItemPed/ + NFSe/infNFSe/ + NFSe/infNFSe/DPS /infDPS/valores/tri b/totTrib/vTotTrib / ou NFSe/infNFSe/DPS /infDPS/valores/tri b/totTrib/pTotTrib / ou NFSe/infNFSe/DPS /infDPS/valores/tri b/totTrib/ |  |  | xInfCom p + chSubstd a + docRef + cObra ou cCIB ou CEP ou cEndPost + inscImob Fisc + cCIB ou CEP + inscImob Fisc + idAtvEvt + idDocTec + xPed + xItemPe d + xOutInf + vTotTribF ed, vTotTrib Est e vTotTrib Mun ou pTotTrib Fed, pTotTrib Est e pTotTrib Mun ou pTotTrib SN |  |  | 0,39 |  | 20,40 |  |  | 0,30 |  |  | 24,65 |  |  | União de todos os campos de informações complementares. As informações devem ser descritas e dispostas na seguinte ordem: Inf. Cont.:; NFS-e Subst.: (Nota 8); Doc. Ref.:; Inf. Obra: (Nota 9); Inf. Imóvel: (Nota 10); Insc. Imob.: (Nota 9 e Nota 10); Cod. Evt.: (Nota 11); Doc. Tec.:; Núm. Ped.:; Item Ped.:; Inf. A. T. Mun.:; Obrigatoriamente, deve-se constar a informação de Totais Aproximados dos Tributos (Nota 12). As informações devem ser separadas por pipes ( \| ). Todos os campos de informações complementares, se preenchidos, devem ser exibidos por completo, salvo o campo "xInfCom", que deve ser abreviado priorizando os demais. Utilizar reticências (...), caso a descrição supere 1997 caracteres, sem prejuízo à linha de “Totais Aproximados dos Tributos”, que é fixa. |  |  |  |  | 2000 |  |  |
-|  | CANHOTO |  |  |  |  |  |  |  | 0,67 |  |  | 20,40 |  |  | 0,30 |  |  | 28,14 |  |  |  | Nota 1 | 3 |  |  |  |  |
+| INFORMAÇÕES COMPLEMENTARES |  |  | NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/ + NFSe/infNFSe/DPS /infDPS/subst + NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/ + NFSe/infNFSe/DPS /infDPS/serv/obra / + NFSe/infNFSe/DPS /infDPS/IBSCBS/i movel/ + NFSe/infNFSe/DPS /infDPS/serv/atvE vento/ + NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/ + NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/ + NFSe/infNFSe/DPS /infDPS/serv/infoC ompl/gItemPed/ + NFSe/infNFSe/ + NFSe/infNFSe/DPS /infDPS/valores/tri b/totTrib/vTotTrib / ou NFSe/infNFSe/DPS /infDPS/valores/tri b/totTrib/pTotTrib / ou NFSe/infNFSe/DPS /infDPS/valores/tri b/totTrib/ |  |  | xInfCom p + chSubstd a + docRef + cObra ou cCIB ou CEP ou cEndPost + inscImob Fisc + cCIB ou CEP + inscImob Fisc + idAtvEvt + idDocTec + xPed + xItemPe d + xOutInf + vTotTribF ed, vTotTrib Est e vTotTrib Mun ou pTotTrib Fed, pTotTrib Est e pTotTrib Mun ou pTotTrib SN |  |  | 0,39 |  | 20,40 |  |  | 0,30 |  |  | 24,65 |  |  | União de todos os campos de informações complementares. As informações devem ser descritas e dispostas na seguinte ordem: Inf. Cont.:; NFS-e Subst.: (Nota 8); Doc. Ref.:; Inf. Obra: (Nota 9); Inf. Cod. Evt.: (Nota 11); Doc. Tec.:; Núm. Ped.:; Item Ped.:; Inf. A. T. Mun.:; Obrigatoriamente, deve-se constar a informação de Totais Aproximados dos Tributos As informações devem ser separadas por pipes ( \| ). Todos os campos de informações complementares, se preenchidos, devem ser exibidos por completo, salvo o campo "xInfCom", que deve ser abreviado priorizando os demais. Utilizar reticências (...), caso a descrição supere 1997 caracteres, sem prejuízo à linha de “Totais Aproximados dos Tributos”, que é fixa. |  |  |  |  | 2000 |  |  |
+|  | CANHOTO |  |  |  |  |  |  |  | 0,67 |  |  | 20,40 |  |  | 0,30 |  |  | 28,14 |  |  |  | Nota 13 |  |  |  |  |  |
 | DATA CIENTIFICAÇÃO |  |  |  |  |  |  |  |  | 0,67 |  | 5,09 |  |  | 0,30 |  |  | 28,14 |  |  |  |  |  |  |  |  |  |  |
 | IDENTIFICAÇÃO E ASSINATURA |  |  |  |  |  |  |  |  | 0,67 |  | 5,09 |  |  | 5,41 |  |  | 28,14 |  |  |  |  |  |  |  |  |  |  |
 | Nº NFS-E / CHAVE NFS-E |  |  | NFSe/infNFSe/ |  |  |  | nNFSe + |  | 0,67 |  | 10,19 |  |  | 10,51 |  |  | 28,14 |  |  | Informar o id da NFS-e sem o prefixo "NFS". Ex.: nnn / nnn |  |  |  |  | 66 |  |  |
@@ -1147,14 +1166,12 @@ centímetros:
 | campo do DANFSe refletirá o |  |  |
 | valor gerado em "vLiq" na NFS-e. |  |  |
 
-| móvel: (Nota | 10 | ); Insc. Imob. |
+| Imóvel: (Nota | 10); | Insc. Imob.: |
 | --- | --- | --- |
-| (Nota 9 e Nota |  | 10 |
+| (Nota 9 e Nota |  | 10); |
 
-| (Nota 12 | ). |
+| (Nota | 12). |
 | --- | --- |
-
-prefixo "NFS". Ex.: nnn / nnn 66
 
 Notas:
 
@@ -1270,9 +1287,48 @@ ou “Alíquota no Simples Nacional: %”
 
 Nota 2:
 
+<!-- figura 92dfa8d07cf9 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe, prestador e blocos não identificados
+>
+> Bloco `PRESTADOR / FORNECEDOR` (título em fundo cinza):
+> - `CNPJ / CPF / NIF` \| `Indicador Municipal` \| `Telefone`
+> - `Nome / Nome Empresarial` \| `Município / Sigla UF` \| `Código IBGE / CEP`
+> - `*Endereço` \| `E-mail`
+> - `Simples Nacional na Data de Competência` \| `Regime de Apuração Tributária pelo SN` \| `Reg. Apur. Tributária pelo SN para IBS/CBS`
+>
+> Três faixas de uma linha, centralizadas, separadas por filetes:
+> - "TOMADOR/ADQUIRENTE DA OPERAÇÃO NÃO IDENTIFICADO NA NFS-e"
+> - "DESTINATÁRIO DA OPERAÇÃO NÃO IDENTIFICADO NA NFS-e"
+> - "INTERMEDIÁRO DA OPERAÇÃO NÃO IDENTIFICADO NA NFS-e" (grafia como na figura)
+>
+> Início do bloco `SERVIÇO PRESTADO`: `Código de Tributação Nacional / Municipal` \| `Código da NBS` \| `Local da Prestação / Sigla UF / País`.
+
 Nota 3:
 
+<!-- figura 78cdd98a7c67 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.0, destinatário igual ao tomador
+>
+> `TOMADOR / ADQUIRENTE`: `CNPJ / CPF / NIF` \| `Indicador Municipal` \| `Telefone`; `Nome / Nome Empresarial` \| `Município / Sigla UF` \| `Código IBGE / CEP`; `*Endereço` \| `E-mail`.
+>
+> Faixa de uma linha centralizada: "O DESTINATÁRIO É O PRÓPRIO TOMADOR/ADQUIRENTE DA OPERAÇÃO".
+
 Nota 4:
+
+<!-- figura 24bd21f58fe7 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.0, operação não sujeita ao ISSQN
+>
+> - `Descrição do Serviço` (área grande em branco).
+> - Faixa centralizada: "TRIBUTAÇÃO MUNICIPAL (ISSQN) - OPERAÇÃO NÃO SUJEITA AO ISSQN".
+> - `TRIBUTAÇÃO FEDERAL (EXCETO CBS)`: `IRRF` R$ \| `Contribuição Previdenciária - Retida` R$ \| `Contribuições Sociais – Retidas` R$.
 
 24
 
@@ -1289,6 +1345,20 @@ A marca d’água será disposta na diagonal, impressa em formato normal, com ta
 
 mínimo de cinquenta (50) pontos, fonte Arial e em cinza (K35), conforme modelo abaixo:
 
+<!-- figura fa2f48e86691 -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe com marca-d'água CANCELADA
+>
+> Trecho do DANFSe com "CANCELADA" em marca-d'água diagonal.
+>
+> - `DESTINATÁRIO DA OPERAÇÃO`: `CNPJ / CPF / NIF`, `Telefone`; `Nome / Nome Empresarial`, `Município / Sigla UF`, `Código IBGE / CEP`; `*Endereço`, `E-mail`.
+> - `INTERMEDIÁRIO DA OPERAÇÃO`: `CNPJ / CPF / NIF`, `Indicador Municipal (Inscrição)`, `Telefone`; `Nome / Nome Empresarial`, `Município / Sigla UF`, `Código IBGE / CEP`; `*Endereço`, `E-mail`.
+> - `SERVIÇO PRESTADO`: `Código de Tributação Nacional / Municipal`, `Código da NBS`, `Local da Prestação / Sigla UF / País`; em cinza: "Descrição do Código de Tributação Nacional / Municipal: SE xTribMun <> '' ENTAO Descrição Municipal SENAO Descrição Nacional"; `Descrição do Serviço`.
+> - `TRIBUTAÇÃO MUNICIPAL (ISSQN)`: `Tipo de Tributação do ISSQN`, `Município / Sigla UF / País de Incidência do ISSQN`; `** Regime Especial de Tributação do ISSQN`, `Tipo de Imunidade do ISSQN`, `Suspenção da Exigibilidade do ISSQN`, `Número Processo Suspensão`; `** Benefício Municipal`, `Cálculo do BM`, `Total de Ajustes (Deduções/Reduções)`, `Desconto Incondicionado`; `BC ISSQN` R$, `Alíquota Aplicada` %, `Retenção do ISSQN`, `ISSQN Apurado` R$.
+> - `TRIBUTAÇÃO FEDERAL (EXCETO CBS)`: `IRRF` R$, `Contribuição Previdenciária - Retida` R$, `Contribuições Sociais – Retidas` R$; `*** PIS - Débito Apuração Própria` R$, `COFINS - Débito Apuração Própria` R$, `Descrição Contrib. Sociais – Retidas`.
+
 2.5.2 Substituição da NFS-e
 
 Quando da substituição da NFS-e, deverá constar no DANFSe marca d’água com a
@@ -1298,6 +1368,20 @@ descrição “SUBSTITUÍDA”.
 A marca d’água será disposta na diagonal, impressa em formato normal, com tamanho
 
 mínimo de cinquenta (50) pontos, fonte Arial e em cinza (K35), conforme modelo abaixo:
+
+<!-- figura 36c3edf17729 -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe com marca-d'água SUBSTITUÍDA
+>
+> Mesmo trecho do DANFSe, com "SUBSTITUÍDA" em marca-d'água diagonal.
+>
+> - `DESTINATÁRIO DA OPERAÇÃO`: `CNPJ / CPF / NIF`, `Telefone`; `Nome / Nome Empresarial`, `Município / Sigla UF`, `Código IBGE / CEP`; `*Endereço`, `E-mail`.
+> - `INTERMEDIÁRIO DA OPERAÇÃO`: `CNPJ / CPF / NIF`, `Indicador Municipal (Inscrição)`, `Telefone`; `Nome / Nome Empresarial`, `Município / Sigla UF`, `Código IBGE / CEP`; `*Endereço`, `E-mail`.
+> - `SERVIÇO PRESTADO`: `Código de Tributação Nacional / Municipal`, `Código da NBS`, `Local da Prestação / Sigla UF / País`; em cinza: "Descrição do Código de Tributação Nacional / Municipal: SE xTribMun <> '' ENTAO Descrição Municipal SENAO Descrição Nacional"; `Descrição do Serviço`.
+> - `TRIBUTAÇÃO MUNICIPAL (ISSQN)`: `Tipo de Tributação do ISSQN`, `Município / Sigla UF / País de Incidência do ISSQN`; `** Regime Especial de Tributação do ISSQN`, `Tipo de Imunidade do ISSQN`, `Suspenção da Exigibilidade do ISSQN`, `Número Processo Suspensão`; `** Benefício Municipal`, `Cálculo do BM`, `Total de Ajustes (Deduções/Reduções)`, `Desconto Incondicionado`; `BC ISSQN` R$, `Alíquota Aplicada` %, `Retenção do ISSQN`, `ISSQN Apurado` R$.
+> - `TRIBUTAÇÃO FEDERAL (EXCETO CBS)`: `IRRF` R$, `Contribuição Previdenciária - Retida` R$, `Contribuições Sociais – Retidas` R$; `*** PIS - Débito Apuração Própria` R$, `COFINS - Débito Apuração Própria` R$, `Descrição Contrib. Sociais – Retidas`.
 
 25
 
@@ -1597,6 +1681,22 @@ Arial e em vermelho sólido (M100/Y100), abaixo do título “Documento Auxiliar
 
 conforme modelo abaixo:
 
+<!-- figura d5c9f4c188f4 -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe Especial v1.0, cabeçalho (sem validade jurídica)
+>
+> Topo, três colunas: logotipo NFSe; "DANFSe Especial – v1.0" / "Documento Auxiliar da NFS-e" / **"NFS-e SEM VALIDADE JURÍDICA"** (vermelho); "Operação Não Sujeita ao ISSQN" / "Tipo de Ambiente:".
+>
+> Campos:
+> 1. `CHAVE DE ACESSO DA NFS-e`
+> 2. `NÚMERO DA NFS-e` \| `COMPETÊNCIA DA NFS-e` \| `DATA E HORA DA EMISSÃO DA NFS-e`
+> 3. `NÚMERO DA DPS` \| `SÉRIE DA DPS` \| `DATA E HORA DA EMISSÃO DA DPS`
+> 4. `EMITENTE DA NFS-e` \| `SITUAÇÃO DA NFS-e` \| `FINALIDADE`
+>
+> À direita, QR Code (exemplo) e "A autenticidade desta NFS-e pode ser verificada pela leitura deste código QR ou pela consulta da chave de acesso no portal nacional da NFS-e".
+
 30
 
 
@@ -1852,9 +1952,9 @@ União de todos os campos de informações complementares.
 
 NFSe/infNFSe/DPS/ infDPS/serv/infoCo mpl/ + NFSe/infNFSe/DPS/ infDPS/subst + NFSe/infNFSe/DPS/ infDPS/serv/infoCo mpl/ + NFSe/infNFSe/DPS/ infDPS/serv/infoCo mpl/ + NFSe/infNFSe/DPS/ infDPS/serv/infoCo mpl/ + NFSe/infNFSe/DPS/ infDPS/serv/infoCo mpl/gItemPed/ + NFSe/infNFSe/DPS/ infDPS/valores/trib/ totTrib/vTotTrib/ ou NFSe/infNFSe/DPS/ infDPS/valores/trib/ totTrib/pTotTrib/ ou NFSe/infNFSe/DPS/ infDPS/valores/trib/ totTrib/
 
-As informações devem ser descritas e dispostas na seguinte
-
 xInfCom
+
+As informações devem ser descritas e dispostas na seguinte
 
 p + chSubstd
 
@@ -1876,15 +1976,15 @@ Aproximados dos Tributos
 
 vTotTribF
 
-As informações devem ser
-
 INFORMAÇÕES COMPLEMENTARES
+
+ed, vTotTrib
 
 0,39 20,40 0,30 27,25
 
-2000
+As informações devem ser
 
-ed, vTotTrib
+2000
 
 separadas por pipes ( | ).
 
@@ -2019,7 +2119,63 @@ Nota 5:
 
 a) Bloco “Imóveis Objeto da Operação”
 
+<!-- figura 1f2bc993a4b1 -->
+
+> **[Figura, página 38, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe, bloco Imóveis objeto da operação (preenchido)
+>
+> Título `IMÓVEIS OBJETO DA OPERAÇÃO`.
+> - `Código IBGE / Município / Sigla UF`: 3304557 / Rio de Janeiro / RJ; `Data de Vencimento Original`: 06/11/2026.
+> - `Percentual de Copropriedade`: 100,00%; `Valor Total da Operação com Bem Imóvel`: R$ 1.000,00; `Valor Total do Desconto Incondicionado`: R$ 100,00; `Valor Total do Desconto Condicionado`: -.
+>
+> | CIB(s) / Endereço(s) | Inscrição(ões) Imobliária(s) |
+> |---|---|
+> | 12345678 | 583920174618502937461850293746 |
+> | 90123456 | - |
+> | Avenida Erasmo Braga, 11-A, Centro, CEP 12.345-578 | 917405826391740582639174058263 |
+> | Avenida Erasmo Braga, 11-B, Centro, CEP 12.345-578 | 240896531742089653174208965317 |
+> | Avenida Erasmo Braga, 11-C, Centro, CEP 12.345-578 | 768154920376815492037681549203 |
+> | (...) | (...) |
+
 b) Bloco “Imóveis Objeto da Operação” c/c “Operações de Condomínios”
+
+<!-- figura 9a42ada79d61 -->
+
+> **[Figura, página 38, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe, blocos Imóveis e Operações de Condomínios (preenchidos)
+>
+> `IMÓVEIS OBJETO DA OPERAÇÃO`: `Código IBGE / Município / Sigla UF` 3304557 / Rio de Janeiro / RJ; `Data de Vencimento Original` -.
+>
+> | CIB(s) / Endereço(s) | Inscrição(ões) Imobliária(s) |
+> |---|---|
+> | 12345678 | 583920174618502937461850293746 |
+> | 90123456 | - |
+> | Avenida Erasmo Braga, 11-A, Centro, CEP 12.345-578 | 917405826391740582639174058263 |
+> | Avenida Erasmo Braga, 11-B, Centro, CEP 12.345-578 | 240896531742089653174208965317 |
+> | Avenida Erasmo Braga, 11-C, Centro, CEP 12.345-578 | 768154920376815492037681549203 |
+> | (...) | (...) |
+>
+> `OPERAÇÕES DE CONDOMÍNIOS`: `Data de Vencimento` 10/11/2026.
+>
+> | Tipo(s) de Cobrança | Descrição do(s) Tipo(s) de Cobrança | Valor da(s) Cobrança(s) |
+> |---|---|---|
+> | Condomínio Ordinário | - | R$ 1.000,00 |
+> | Condomínio Privativo | - | R$ 1.000,00 |
+> | Impostos e Taxas | - | R$ 1.000,00 |
+> | Fundo de Reserva | - | R$ 1.000,00 |
+> | Outra Cobrança | Exemplo de Outra Cobrança | R$ 1.000,00 |
+> | (...) | (...) | (...) |
+>
+> | Tipo(s) de Desconto | Descrição do(s) Tipo(s) de Desconto | Valor do(s) Desconto(s) |
+> |---|---|---|
+> | Desconto Incondicionado | Exemplo de Desconto Incondicionado 1 | R$ 100,00 |
+> | Desconto Incondicionado | Exemplo de Desconto Incondicionado 2 | R$ 100,00 |
+> | Desconto Incondicionado | Exemplo de Desconto Incondicionado 3 | R$ 100,00 |
+> | Desconto Condicionado | Exemplo de Desconto Condicionado 1 | R$ 100,00 |
+> | Desconto Condicionado | Exemplo de Desconto Condicionado 2 | R$ 100,00 |
+> | (...) | (...) | (...) |
 
 Obs.: Nesse exemplo, a linha com as informações de percentual de copropriedade e
 
@@ -2035,6 +2191,28 @@ na DPS.
 <!-- página 39 -->
 
 Nota 6:
+
+<!-- figura 9104b222fcd4 -->
+
+> **[Figura, página 39, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe, bloco Bens Móveis objeto da operação (preenchido)
+>
+> Título `BENS MÓVEIS OBJETO DA OPERAÇÃO`.
+>
+> | Código NCM do(s) Bem(ns) Móvel(is) | Descrição do(s) Bem(ns) Móvel(is) | Quantidade do(s) Bem(ns) Móvel(is) |
+> |---|---|---|
+> | 8471.30.00 | Plataforma móvel para apoio logístico temporário, fabricante x, modelo y, cap... | 5 |
+> | 8517.62.00 | Descrição 2 | 10 |
+> | 8459.70.00 | Descrição 3 | 15 |
+> | 8472.90.10 | Descrição 4 | 20 |
+> | 8471.41.90 | Descrição 5 | 25 |
+> | 8479.89.99 | Descrição 6 | 30 |
+> | 8423.82.10 | Descrição 7 | 35 |
+> | 8471.60.00 | Descrição 8 | 40 |
+> | 8471.80.00 | Descrição 9 | 45 |
+> | 8479.82.00 | Descrição 10 | 50 |
+> | (...) | (...) | (...) |
 
 3.5 Outros
 
@@ -2052,6 +2230,60 @@ Eletrônica de Padrão Nacional (SE/CGNFS-e)
 <!-- página 40 -->
 
 Anexo I – Modelo de DANFSe Padrão
+
+<!-- figura ea22b96127ea -->
+
+> **[Figura, página 40, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.1 completo (leiaute em branco)
+>
+> Página em retrato com moldura; blocos separados por filetes; grade de quatro colunas; títulos de bloco em negrito sobre fundo cinza na 1ª coluna.
+>
+> **Cabeçalho:** logotipo NFSe \| "DANFSe v2.1 / Documento Auxiliar da NFS-e" \| "Município: Cccc Cccc cc Cccccccccc Ccccccccc - CC", "Ambiente Gerador:", "Tipo de Ambiente:".
+>
+> **Identificação** (QR Code à direita com "A autenticidade desta NFS-e pode ser verificada pela leitura deste código QR ou pela consulta da chave de acesso no portal nacional da NFS-e"):
+> - CHAVE DE ACESSO DA NFS-e
+> - NÚMERO DA NFS-e \| COMPETÊNCIA DA NFS-e \| DATA E HORA DA EMISSÃO DA NFS-e
+> - NÚMERO DA DPS \| SÉRIE DA DPS \| DATA E HORA DA EMISSÃO DA DPS
+> - EMITENTE DA NFS-e \| SITUAÇÃO DA NFS-e \| FINALIDADE
+>
+> **PRESTADOR / FORNECEDOR:** CNPJ / CPF / NIF \| Indicador Municipal (Inscrição) \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail; Simples Nacional na Data de Competência \| Regime de Apuração Tributária pelo SN \| Reg. Apur. Tributária pelo SN para IBS/CBS.
+>
+> **TOMADOR / ADQUIRENTE:** CNPJ / CPF / NIF \| Indicador Municipal (Inscrição) \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail.
+>
+> **DESTINATÁRIO DA OPERAÇÃO:** CNPJ / CPF / NIF \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail.
+>
+> **INTERMEDIÁRIO DA OPERAÇÃO:** CNPJ / CPF / NIF \| Indicador Municipal (Inscrição) \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail.
+>
+> **SERVIÇO PRESTADO:** Código de Tributação Nacional / Municipal \| Código da NBS \| Local da Prestação / Sigla UF / País; em cinza: "Descrição do Código de Tributação Nacional / Municipal: SE xTribMun <> "" ENTAO Descrição Municipal SENAO Descrição Nacional"; **Código da Atividade do Simples Nacional; Descrição do Serviço.
+>
+> **TRIBUTAÇÃO MUNICIPAL (ISSQN):**
+> - Tipo de Tributação do ISSQN \| Município / Sigla UF / País de Incidência do ISSQN
+> - **Regime Especial de Tributação do ISSQN \| Tipo de Imunidade do ISSQN \| Suspensão da Exigibilidade do ISSQN \| Número Processo Suspensão
+> - **Benefício Municipal \| Cálculo do BM \| Total de Ajustes (Deduções/Reduções) R$ \| Desconto Incondicionado
+> - BC ISSQN R$ \| Alíquota Aplicada % \| Retenção do ISSQN \| ISSQN Apurado R$
+>
+> **TRIBUTAÇÃO FEDERAL (EXCETO CBS):** IRRF R$ \| Contribuição Previdenciária - Retida R$ \| Contribuições Sociais – Retidas R$; ***PIS - Débito Apuração Própria R$ \| COFINS - Débito Apuração Própria R$ \| Descrição Contrib. Sociais – Retidas.
+>
+> **TRIBUTAÇÃO IBS / CBS:**
+> - CST / cClassTrib \| Indicador de Operação / Código IBGE Incidência / Município Incidência / Sigla UF
+> - Ajustes da Base de Cálculo R$ \| Base de Cálculo Após Ajustes R$ \| Red. Alíquota IBS / Red. Alíquota CBS (% / % / %) \| Alíquota – IBS UF / IBS Mun (% / %)
+> - Alíq. Efetiva Municipal – IBS % \| Valor Apurado Municipal – IBS R$ \| Alíq. Efetiva Estadual – IBS % \| Valor Apurado Estadual – IBS R$
+> - Valor Total Apurado – IBS R$ \| Alíquota - CBS % \| Alíquota Efetiva – CBS % \| Valor Total Apurado – CBS R$
+>
+> **SIMPLES NACIONAL:** Receita Bruta no Simples Nacional R$; **Alíq. Total do IBS no Simples Nacional % \| Valor Apurado do IBS no Simples Nacional R$ \| Alíq. da CBS no Simples Nacional % \| Valor Apurado da CBS no Simples Nacional R$.
+>
+> **VALOR TOTAL DA NFS-e:** VALOR DA OPERAÇÃO / SERVIÇO R$ \| Desconto Incondicionado R$ \| Desconto Condicionado R$; Total das Retenções (ISSQN / Federais) R$ \| VALOR LÍQUIDO DA NFS-e R$ \| Total do IBS/CBS R$ \| VALOR LÍQUIDO DA NFS-e + IBS/CBS R$ (destacado em cinza).
+>
+> **INFORMAÇÕES COMPLEMENTARES:**
+> - Imóvel (Dados do bloco do Imóvel);
+> - Obra (Dados do bloco Obra);
+> - Evento (Dados do bloco do Evento);
+> - Informações complementares do contribuinte (Dados do bloco InfoCompl);
+> - Informações específicas para dados adicionais do município quando emitido pelo município com base em leiaute próprio;
+> - Totais Aproximados dos Tributos cfe. Lei nº12.741/2012: Federais: R$ ou %; Estaduais: R$ ou %; Municipais: R$ ou %; **ou** "Alíquota no Simples Nacional:"
+>
+> **Rodapé** (quadro de três células): ****DATA CIENTIFICAÇÃO \| IDENTIFICAÇÃO E ASSINATURA \| Nº NFS-e / CHAVE NFS-e (nnnnnnnnnnnnn / nnnn..., só "n").
 
 OBS: Não imprimir os asteriscos. Eles são somente indicadores das notas abaixo.
 
@@ -2080,6 +2312,50 @@ ano-calendário de 2026.
 <!-- página 42 -->
 
 Anexo II – Modelo de DANFSe Especial
+
+<!-- figura 3359610f1d4c -->
+
+> **[Figura, página 42, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe Especial v1.0 completo, operação não sujeita ao ISSQN
+>
+> Página em retrato com moldura, grade de quatro colunas.
+>
+> **Cabeçalho:** logotipo NFSe \| "DANFSe Especial – v1.0 / Documento Auxiliar da NFS-e" \| "Operação Não Sujeita ao ISSQN", "Tipo de Ambiente:".
+>
+> **Identificação** (QR Code à direita com o texto de autenticidade: "A autenticidade desta NFS-e pode ser verificada pela leitura deste código QR ou pela consulta da chave de acesso no portal nacional da NFS-e"):
+> - CHAVE DE ACESSO DA NFS-e
+> - NÚMERO DA NFS-e \| COMPETÊNCIA DA NFS-e \| DATA E HORA DA EMISSÃO DA NFS-e
+> - NÚMERO DA DPS \| SÉRIE DA DPS \| DATA E HORA DA EMISSÃO DA DPS
+> - EMITENTE DA NFS-e \| SITUAÇÃO DA NFS-e \| FINALIDADE
+>
+> **FORNECEDOR:** CNPJ / CPF / NIF \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail; Simples Nacional na Data de Competência \| Regime de Apuração Tributária pelo SN \| Reg. Apur. Tributária pelo SN para IBS/CBS.
+>
+> **ADQUIRENTE**, **DESTINATÁRIO DA OPERAÇÃO** e **INTERMEDIÁRIO DA OPERAÇÃO** (cada um): CNPJ / CPF / NIF \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail.
+>
+> **OPERAÇÃO / FORNECIMENTO:** Código de Tributação Nacional \| Código da NBS \| Local da Operação / Sigla UF / País; em cinza: "Descrição do Código de Tributação Nacional" e "Descrição da NBS"; **Código da Atividade do Simples Nacional; Descrição da Operação.
+>
+> **\*\*IMÓVEIS OBJETO DA OPERAÇÃO:** Código IBGE / Município / Sigla UF \| Data de Vencimento Original; **Percentual de Copropriedade % \| Valor Total da Operação com Bem Imóvel R$ \| Valor Total do Desconto Incondicionado R$ \| Valor Total do Desconto Condicionado R$; **CIB(s) / Endereço(s) \| Inscrição(ões) Imobiliária(s).
+>
+> **\*\*BENS MÓVEIS OBJETO DA OPERAÇÃO:** **Código NCM do(s) Bem(ns) Móvel(is) \| Descrição do(s) Bem(ns) Móvel(is) \| Quantidade do(s) Bem(ns) Móvel(is).
+>
+> **\*\*OPERAÇÕES DE CONDOMÍNIOS:** Data de Vencimento Original; **Tipo(s) de Cobrança \| Descrição do(s) Tipo(s) de Cobrança \| Valor da(s) Cobrança(s); **Tipo(s) de Desconto \| Descrição do(s) Tipo(s) de Desconto \| Valor do(s) Desconto(s).
+>
+> **TRIBUTAÇÃO FEDERAL (EXCETO CBS):** IRRF R$ \| Contribuição Previdenciária - Retida R$ \| Contribuições Sociais – Retidas R$; ***PIS - Débito Apuração Própria R$ \| COFINS - Débito Apuração Própria R$ \| Descrição Contrib. Sociais – Retidas.
+>
+> **TRIBUTAÇÃO IBS / CBS:**
+> - CST / cClassTrib \| Indicador de Operação / Código IBGE Incidência / Município Incidência / Sigla UF
+> - Ajustes da Base de Cálculo R$ \| Base de Cálculo Após Ajustes R$ \| Red. alíquota IBS / Red. alíquota CBS % \| Alíquota – IBS UF / IBS Mun %
+> - Alíq. Efetiva Municipal – IBS % \| Valor Apurado Municipal – IBS R$ \| Alíq. Efetiva Estadual – IBS % \| Valor Apurado Estadual – IBS R$
+> - Valor Total Apurado – IBS R$ \| Alíquota - CBS % \| Alíquota Efetiva – CBS % \| Valor Total Apurado – CBS R$
+>
+> **\*\*SIMPLES NACIONAL:** Receita Bruta no Simples Nacional R$; **Alíq. Total do IBS no Simples Nacional % \| Valor Apurado do IBS no Simples Nacional R$ \| Alíq. da CBS no Simples Nacional % \| Valor Apurado da CBS no Simples Nacional R$.
+>
+> **VALOR TOTAL DA NFS-e:** VALOR DA OPER. / FORNECIMENTO R$ \| Desconto Incondicionado R$ \| Desconto Condicionado R$; Total das Retenções Federais R$ \| VALOR LÍQUIDO DA NFS-e R$ \| Total do IBS/CBS R$ \| VALOR LÍQUIDO DA NFS-e + IBS/CBS R$.
+>
+> **INFORMAÇÕES COMPLEMENTARES:** Informações complementares do contribuinte (Dados do bloco InfoCompl); Totais Aproximados dos Tributos cfe. Lei nº12.741/2012: "Federais: R$ ou %; Estaduais: R$ ou %; Municipais: R$ ou %"; **ou** "Alíquota no Simples Nacional:".
+>
+> **Rodapé:** DATA CIENTIFICAÇÃO \| IDENTIFICAÇÃO E ASSINATURA \| Nº NFS-e / CHAVE NFS-e (só "n").
 
 OBS: Não imprimir os asteriscos. Eles são somente indicadores das notas abaixo.
 

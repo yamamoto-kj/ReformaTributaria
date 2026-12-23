@@ -11616,2053 +11616,404 @@ Regulamento do Código Tributário do Município de Fortaleza - Página
 
 32. Serviços de desenhos técnicos.
 
-TABELA I - TIPOS DE LICENÇAS TAXADOS 47 NOTAS: (1) TL = Taxa de Licença; (2) Os índices A e L da coluna “Referência” representam os valores unitários a pagar em Real (R$), previstos nas tabelas III e IV, multiplicado pela respectiva unidade de medida estabelecida para cada tipo de licença taxada.
-
-Item
-
-Tipo de Licença
-
-Referência
-
-Aprovação de projeto de concessão de alvará de construção sem consulta prévia, TL 01 = L3 + A acréscimo de obra antiga
-
-Aprovação de projeto e concessão de alvará de construção com consulta prévia
-
-Aprovação de projeto e concessão de alvará de construção com parcelamento de solo, sem consulta prévia, aprovação de conjunto habitacional, sem consulta prévia, TL 03 = L5 + A aprovação de projeto arquitetônico com parcelamento de solo, sem consulta prévia
-
-Aprovação de projeto e concessão de alvará de construção com parcelamento de solo, com consulta prévia, aprovação de conjunto habitacional, com consulta prévia, TL 04 = L6 + A aprovação de projeto arquitetônico com parcelamento de solo, com consulta prévia
-
-Alteração ou substituição de projeto com acréscimo de área, antes e durante a obra TL 05 = L7 + A
-
-Alteração ou substituição de projeto sem acréscimo de área, antes e durante a obra TL 06 = L8 + A
-
-TL 02 = L4 + A
-
-11
-
-Autorização para funcionamento, transferência de permissionário e/ou de local de TE 07 = A28 banca de revista, quiosques e similares Autorização para exercício de atividade, transferência de permissionário e/ou de TE 08 = A local de comércio ambulante. Concessão de alvará de funcionamento sem consulta prévia TL 09 = L12 + A TL 10 = L12 + Concessão de alvará de funcionamento com consulta prévia A33 Desmembramento de área loteada até 1 hectare TL 11 = 2 x A
-
-12
-
-Desmembramento de área loteada acima de 1 hectare
-
-TL 12 = L17 + A
-
-13
-
-Expedição de habite-se
-
-TL 13 = L9 + A
-
-14
-
-Licença para demolição de edificação
-
-TL 14 = L10 + A
-
-15
-
-Licenciamento de obras de infraestrutura em loteamento
-
-TL 15 = L16 + A
-
-7 8 9 10
-
-16 17 18
-
-Licenciamento de obras de infraestrutura em logradouros públicos, drenos, sarjetas, TL 16 = L18 + A canalização e qualquer outro tipo de escavação (C.C.O.) Licenciamento de obras de pavimentação de logradouros e reforma de praças TL 17 = L19 + A (C.C.O.) Licenciamento de obras de drenagem executada através de galerias (Largura da TL 18 = L20 + A altura média)
-
-Anexo parcialmente revogado em razão da revogação dos artigos 884 a 890 que ele se referiam. Sendo, no entanto. mantida a Tabela 1 para a cobrança da taxa relativa ao licenciamento para localização e funcionamento de atividades temporárias e para taxa sanitária do licenciamento de estabelecimentos destinados ao abate de animais, conforme Decreto nº 14.231/2018. 46 Além das Tabelas I e II deste Anexo, a Lei Complementar nº 269, de 23 de julho de 2019, por meio do art. 7º e Anexo Único, acrescentou a Tabela III, tratando da parâmetros e valores da taxa de licença para execução de obras particulares (alvará de construção). 47 Esta tabela foi modificada pelo art. 31 e Anexo I da Lei Complementar nº 241/ 2017. 45
-
-297 Regulamento do Código Tributário do Município de Fortaleza - Página
-
-ANEXO II - TABELA DE APURAÇÃO DAS TAXAS DE LICENÇAS E DE EXPEDIENTE E SERVIÇOS DIVERSOS 45; 46
-
-TL 19 = L21
-
-20
-
-Licenciamento de obra de piscina, por m
-
-TL 20 = L21
-
-21
-
-Licenciamento de obras de marquises, toldos ou cobertas, muralhas de sustentação, TL 21 = L21 muros e paredes, fachadas, tapumes e outras obras, por m2
-
-22 23
-
-Licenciamento de obras de colocação ou substituição de bombas de combustíveis TL 22 = L22 e lubrificantes, inclusive tanques, por unidade Licenciamento de instalação de elevadores, por 100 quilogramas de capacidade ou TL 23 = L23 fração
-
-24
-
-Licenciamento de instalação de máquinas, motores em geral, por potência
-
-25
-
-Licenciamento de escavação em vias públicas para ligação, corte ou religação de TL 25 = A + A35 água e esgoto, por unidade
-
-TL 24 = L24
-
-26
-
-Licenciamento de obra de construção de residência unifamiliar de até 40m² e de TL 26 = A21 reparos gerais sem acréscimo ou com acréscimo de até 40 m² (Alvará de construção)
-
-27
-
-Licenciamento para localização e funcionamento de parque de diversões, de circos TE 27 = A41 e de outras atividades temporárias, pelo prazo de trinta dias
-
-28
-
-Licenciamento para abate de suínos, caprinos, ovinos ou assemelhado (por unidade) TL 28 = A43
-
-29
-
-Licenciamento para abate de bovinos ou assemelhado (por unidade)
-
-TL 29 = A30
-
-TABELA II - TIPOS DE SERVIÇOS TAXADOS 48 NOTAS:
-
-(1) TE = Taxa de Expediente; (2) Os índices A e L da coluna “Referência” representam os valores unitários a pagar em Real (R$), previstos nas tabelas III e IV, multiplicado pela respectiva unidade de medida estabelecida para cada tipo de serviço taxado.
-
-Item Tipo de Serviços
-
-Referência
-
-Alinhamento com numeração, por lote
-
-Alinhamento, por quadra TE 02 = A + A25 Alteração de cláusulas contratuais quando proposta pelo sujeito passivo, por TE 03 = A + A42 contrato Alteração do número de imóvel no logradouro, por unidade habitacional TE 04 = A + A23
-
-Análise de pedido de licença de balões
-
-TE 05 = A + A29
-
-Análise de pedido de licença de boia, por unidade
-
-TE 06 = A
-
-Análise de pedido de licença de dispositivo de transmissão de mensagens
-
-TE 07 = A + A41
-
-Análise de pedido de licença de engenho acoplado a termômetro ou relógio
-
-TE 08 = A + A30
-
-Análise de pedido de licença de faixa, bandeira, estandarte e cartaz
-
-TE 09 = A + A33
-
-10
-
-Análise de pedido de licença de letreiro
-
-TE 10 = A + A30
-
-11
-
-Análise de pedido de licença de painel ou placa
-
-TE 11 = A + A29
-
-12
-
-Análise de pedido de licença de tabuleta ou outdoor
-
-TE 12 = A + A32
-
-TE 01 = A + A24
-
-Apreensão e depósito de animais, bens e mercadorias 1. Apreensão por unidade de animal, bem e mercadoria 13
-
-48
-
-TE 13 (1) A + A43
-
-2. Depósito por dia ou fração 2.1 Veículo ou mercadoria, por unidade
-
-TE 13 (2) = A38
-
-2.2 Animais, por cabeça
-
-TE 13 (3) = A45
-
-14
-
-Autenticação de documentos
-
-TE 14 = A30 + A36
-
-15
-
-Autenticação de projeto arquitetônico e de projeto hidrossanitário
-
-TE 15 = A + A27
-
-16
-
-Autenticação de projeto arquitetônico ou de projeto hidrossanitário
-
-TE 16 = A + A26
-
-Esta tabela foi modificada pelo art. 31 e Anexo I da Lei Complementar nº 241/ 2017.
-
-298
-
-Licenciamento de obra de caixa d’água isolada, por 1000 litros
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-19
-
-TE 17 = A + A34
-
-18
-
-Autorização para poda ou corte de árvore
-
-TE 18 = A + A33
-
-19
-
-Avaliação de imóveis
-
-TE 19 = A41
-
-20
-
-Cancelamento de alvará de funcionamento ou de cadastro de elevadores
-
-TE 20 = A21
-
-21
-
-Consulta prévia para funcionamento de banca de revista, quiosques e similares
-
-TE 21 = A
-
-27
-
-Consulta prévia para projeto estação tratamento esgoto com digestor aeróbio TE 22 = L14 + A sumidouro ou ligado em boca de lobo (ETE I) Consulta prévia para projeto estação tratamento esgoto com lodos ativados (ETE TE 23 = L15 + A II) Consulta prévia para projetos de instalações hidrossanitárias com coletor público TE 24 = L13 + A Consulta prévia para projetos de instalações hidrossanitárias com fossa e TE 25 = L14 + A sondagem Consulta prévia para projetos de instalações hidrossanitárias com fossa sem TE 26 = L13 + A sondagem Cópia de livros TE 27 = A + A37
-
-28
-
-Desarquivamento de concessão de alvará de funcionamento
-
-TE 28 = A30
-
-29
-
-Desarquivamento em geral
-
-TE 29 = A
-
-30
-
-Desentranhamento ou restituição de documentos de processos administrativos TE 30 = A + A36
-
-31
-
-Emissão de boleto de pagamento por órgão ou entidade municipal
-
-TE 31 = A46
-
-32
-
-Emissão de nota fiscal de serviço avulsa
-
-TE 32 = A36
-
-33
-
-Emissão de segunda via de alvará de construção
-
-TE 33 = 2 x A
-
-34
-
-Emissão de segunda via de alvará de funcionamento
-
-TE 34 = 2 x A
-
-35
-
-Emissão de segunda via de habite-se, por unidade habitacional
-
-TE 35 = 2 x A
-
-36
-
-Expedição de atestado, certidão ou de declaração em geral
-
-TE 36 = A30
-
-37
-
-Expedição de certidão para esclarecimento de situação de interesse pessoal dos TE 37 = A21 cidadãos fortalezenses
-
-22 23 24 25 26
-
-38
-
-40
-
-Expedição de laudo de vistoria de prédios TE 38 = A + A29 Expedição de segunda via de documentos expedidos em papel com itens de TE 39 = A30 + A38 segurança Expedição de segunda via de documentos expedidos em papel comum TE 40 = A30
-
-41
-
-Outros documentos, despachos e demais atos emanados dos órgãos municipais TE 41 = A + A36
-
-42
-
-Realização de cadastro ou de vistoria de elevador
-
-TE 42 = A + A28
-
-43
-
-Registro de animais, por cabeça
-
-TE 43 = A38
-
-44
-
-47
-
-Registro e profilaxia de cães, por cabeça TE 44 = A37 Renovação de projeto arquitetônico de construção, conjunto habitacional, projeto hidrossanitário, estação de tratamento de esgotos, exploração recursos TE 45 = A + A22 naturais Rescisão de contrato de obras ou de serviços municipais, sobre o valor do TE 46 = A + A42 contrato Reserva e manutenção do direito a vaga de taxi TE 47 = A47
-
-48
-
-Resposta à consulta prévia de projeto arquitetônico
-
-49
-
-Resposta à consulta prévia para alvará de construção com parcelamento de solo, à consulta prévia para conjunto habitacional, à consulta prévia de projeto TE 49 = L2 + A arquitetônico com parcelamento de solo
-
-50
-
-Retirada ou substituição de responsabilidade técnica
-
-TE 50 = 2 x A
-
-51
-
-Revalidação de consulta prévia
-
-TE 51 = A + A28
-
-52
-
-Solicitações em geral
-
-TE 52 = A28
-
-53
-
-Transferência de propriedade de imóvel
-
-TE 53 = 2 x A
-
-39
-
-45 46
-
-TE 48 = L1 + A
-
-299
-
-Autorização para exploração de recursos naturais, por hectare ou fração
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-17
-
-55
-
-Transferência de titularidade de vaga de taxi TE 55 = A48 Transferência de permissão de linha de transporte coletivo regular de TE 56 = A50 passageiros Transferência de permissão de linha de transporte coletivo complementar de TE 57= A51 passageiros
-
-56 57
-
-TE 54 = A49
+| ANEXO II - TABELA DE APURAÇÃO DAS TAXAS DE LICENÇAS E DE EXPEDIENTE E SERVIÇOS DIVERSOS45;46 TABELA I - TIPOS DE LICENÇAS TAXADOS47 NOTAS: (1) TL = Taxa de Licença; (2) Os índices A e L da coluna “Referência” representam os valores unitários a pagar em Real (R$), previstos nas tabelas III e IV, multiplicado pela respectiva unidade de medida estabelecida para cada tipo de licença taxada. |  |  |  |  |  |  |  |  | Regulamento do Código Tributário do Município de Fortaleza - Página 297 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Item |  |  | Tipo de Licença |  |  | Referência |  |  |
+| 1 |  |  | Aprovação de projeto de concessão de alvará de construção sem consulta prévia, acréscimo de obra antiga |  |  | TL 01 = L3 + A |  |  |  |
+| 2 |  |  | Aprovação de projeto e concessão de alvará de construção com consulta prévia |  |  | TL 02 = L4 + A |  |  |  |
+| 3 |  |  | Aprovação de projeto e concessão de alvará de construção com parcelamento de solo, sem consulta prévia, aprovação de conjunto habitacional, sem consulta prévia, aprovação de projeto arquitetônico com parcelamento de solo, sem consulta prévia |  |  | TL 03 = L5 + A |  |  |  |
+| 4 |  |  | Aprovação de projeto e concessão de alvará de construção com parcelamento de solo, com consulta prévia, aprovação de conjunto habitacional, com consulta prévia, aprovação de projeto arquitetônico com parcelamento de solo, com consulta prévia |  |  | TL 04 = L6 + A |  |  |  |
+| 5 |  |  | Alteração ou substituição de projeto com acréscimo de área, antes e durante a obra |  |  | TL 05 = L7 + A |  |  |  |
+| 6 |  |  | Alteração ou substituição de projeto sem acréscimo de área, antes e durante a obra |  |  | TL 06 = L8 + A |  |  |  |
+| 7 |  |  | Autorização para funcionamento, transferência de permissionário e/ou de local de banca de revista, quiosques e similares |  |  | TE 07 = A28 |  |  |  |
+| 8 |  |  | Autorização para exercício de atividade, transferência de permissionário e/ou de local de comércio ambulante. |  |  | TE 08 = A |  |  |  |
+| 9 |  |  | Concessão de alvará de funcionamento sem consulta prévia |  |  | TL 09 = L12 + A |  |  |  |
+| 10 |  |  | Concessão de alvará de funcionamento com consulta prévia |  |  | TL 10 = L12 + A33 |  |  |  |
+| 11 |  |  | Desmembramento de área loteada até 1 hectare |  |  | TL 11 = 2 x A |  |  |  |
+| 12 |  |  | Desmembramento de área loteada acima de 1 hectare |  |  | TL 12 = L17 + A |  |  |  |
+| 13 |  |  | Expedição de habite-se |  |  | TL 13 = L9 + A |  |  |  |
+| 14 |  |  | Licença para demolição de edificação |  |  | TL 14 = L10 + A |  |  |  |
+| 15 |  |  | Licenciamento de obras de infraestrutura em loteamento |  |  | TL 15 = L16 + A |  |  |  |
+| 16 |  |  | Licenciamento de obras de infraestrutura em logradouros públicos, drenos, sarjetas, canalização e qualquer outro tipo de escavação (C.C.O.) |  |  | TL 16 = L18 + A |  |  |  |
+| 17 |  |  | Licenciamento de obras de pavimentação de logradouros e reforma de praças (C.C.O.) |  |  | TL 17 = L19 + A |  |  |  |
+| 18 |  |  | Licenciamento de obras de drenagem executada através de galerias (Largura da altura média) |  |  | TL 18 = L20 + A |  |  |  |
+
+45 Anexo parcialmente revogado em razão da revogação dos artigos 884 a 890 que ele se referiam. Sendo, no entanto. mantida a Tabela 1 para a cobrança da taxa relativa ao licenciamento para localização e funcionamento de atividades temporárias e para taxa sanitária do licenciamento de estabelecimentos destinados ao abate de animais, conforme Decreto nº 14.231/2018. 46 Além das Tabelas I e II deste Anexo, a Lei Complementar nº 269, de 23 de julho de 2019, por meio do art. 7º e Anexo Único, acrescentou a Tabela III, tratando da parâmetros e valores da taxa de licença para execução de obras particulares (alvará de construção). 47 Esta tabela foi modificada pelo art. 31 e Anexo I da Lei Complementar nº 241/ 2017.
+
+| 19 |  |  | Licenciamento de obra de caixa d’água isolada, por 1000 litros |  |  |  |  | TL 19 = L21 | Regulamento do Código Tributário do Município de Fortaleza - Página 298 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20 |  |  | Licenciamento de obra de piscina, por m2 |  |  |  |  | TL 20 = L21 |  |
+| 21 |  |  | Licenciamento de obras de marquises, toldos ou cobertas, muralhas de sustentação, muros e paredes, fachadas, tapumes e outras obras, por m2 |  |  |  |  | TL 21 = L21 |  |
+| 22 |  |  | Licenciamento de obras de colocação ou substituição de bombas de combustíveis e lubrificantes, inclusive tanques, por unidade |  |  |  |  | TL 22 = L22 |  |
+| 23 |  |  | Licenciamento de instalação de elevadores, por 100 quilogramas de capacidade ou fração |  |  |  |  | TL 23 = L23 |  |
+| 24 |  |  | Licenciamento de instalação de máquinas, motores em geral, por potência |  |  |  |  | TL 24 = L24 |  |
+| 25 |  |  | Licenciamento de escavação em vias públicas para ligação, corte ou religação de água e esgoto, por unidade |  |  |  |  | TL 25 = A + A35 |  |
+| 26 |  |  | Licenciamento de obra de construção de residência unifamiliar de até 40m² e de reparos gerais sem acréscimo ou com acréscimo de até 40 m² (Alvará de construção) |  |  |  |  | TL 26 = A21 |  |
+| 27 |  |  | Licenciamento para localização e funcionamento de parque de diversões, de circos e de outras atividades temporárias, pelo prazo de trinta dias |  |  |  |  | TE 27 = A41 |  |
+| 28 |  |  | Licenciamento para abate de suínos, caprinos, ovinos ou assemelhado (por unidade) |  |  |  |  | TL 28 = A43 |  |
+| 29 |  |  | Licenciamento para abate de bovinos ou assemelhado (por unidade) |  |  |  |  | TL 29 = A30 |  |
+| TABELA II - TIPOS DE SERVIÇOS TAXADOS48 NOTAS: (1) TE = Taxa de Expediente; (2) Os índices A e L da coluna “Referência” representam os valores unitários a pagar em Real (R$), previstos nas tabelas III e IV, multiplicado pela respectiva unidade de medida estabelecida para cada tipo de serviço taxado. |  |  |  |  |  |  |  |  |  |
+|  | Item |  |  | Tipo de Serviços |  |  | Referência |  |  |
+| 1 |  |  | Alinhamento com numeração, por lote |  |  | TE 01 = A + A24 |  |  |  |
+| 2 |  |  | Alinhamento, por quadra |  |  | TE 02 = A + A25 |  |  |  |
+| 3 |  |  | Alteração de cláusulas contratuais quando proposta pelo sujeito passivo, por contrato |  |  | TE 03 = A + A42 |  |  |  |
+| 4 |  |  | Alteração do número de imóvel no logradouro, por unidade habitacional |  |  | TE 04 = A + A23 |  |  |  |
+| 5 |  |  | Análise de pedido de licença de balões |  |  | TE 05 = A + A29 |  |  |  |
+| 6 |  |  | Análise de pedido de licença de boia, por unidade |  |  | TE 06 = A |  |  |  |
+| 7 |  |  | Análise de pedido de licença de dispositivo de transmissão de mensagens |  |  | TE 07 = A + A41 |  |  |  |
+| 8 |  |  | Análise de pedido de licença de engenho acoplado a termômetro ou relógio |  |  | TE 08 = A + A30 |  |  |  |
+| 9 |  |  | Análise de pedido de licença de faixa, bandeira, estandarte e cartaz |  |  | TE 09 = A + A33 |  |  |  |
+| 10 |  |  | Análise de pedido de licença de letreiro |  |  | TE 10 = A + A30 |  |  |  |
+| 11 |  |  | Análise de pedido de licença de painel ou placa |  |  | TE 11 = A + A29 |  |  |  |
+| 12 |  |  | Análise de pedido de licença de tabuleta ou outdoor |  |  | TE 12 = A + A32 |  |  |  |
+| 13 |  |  | Apreensão e depósito de animais, bens e mercadorias |  |  |  |  |  |  |
+|  |  |  | 1. Apreensão por unidade de animal, bem e mercadoria |  |  | TE 13 (1) A + A43 |  |  |  |
+|  |  |  | 2. Depósito por dia ou fração |  |  |  |  |  |  |
+|  |  |  | 2.1 Veículo ou mercadoria, por unidade |  |  | TE 13 (2) = A38 |  |  |  |
+|  |  |  | 2.2 Animais, por cabeça |  |  | TE 13 (3) = A45 |  |  |  |
+| 14 |  |  | Autenticação de documentos |  |  | TE 14 = A30 + A36 |  |  |  |
+| 15 |  |  | Autenticação de projeto arquitetônico e de projeto hidrossanitário |  |  | TE 15 = A + A27 |  |  |  |
+| 16 |  |  | Autenticação de projeto arquitetônico ou de projeto hidrossanitário |  |  | TE 16 = A + A26 |  |  |  |
+
+48 Esta tabela foi modificada pelo art. 31 e Anexo I da Lei Complementar nº 241/ 2017.
+
+| 17 | Autorização para exploração de recursos naturais, por hectare ou fração | TE 17 = A + A34 |  | Regulamento do Código Tributário do Município de Fortaleza - Página 299 |
+| --- | --- | --- | --- | --- |
+| 18 | Autorização para poda ou corte de árvore | TE 18 = A + A33 |  |  |
+| 19 | Avaliação de imóveis | TE 19 = A41 |  |  |
+| 20 | Cancelamento de alvará de funcionamento ou de cadastro de elevadores | TE 20 = A21 |  |  |
+| 21 | Consulta prévia para funcionamento de banca de revista, quiosques e similares | TE 21 = A |  |  |
+| 22 | Consulta prévia para projeto estação tratamento esgoto com digestor aeróbio sumidouro ou ligado em boca de lobo (ETE I) | TE 22 = L14 + A |  |  |
+| 23 | Consulta prévia para projeto estação tratamento esgoto com lodos ativados (ETE II) | TE 23 = L15 + A |  |  |
+| 24 | Consulta prévia para projetos de instalações hidrossanitárias com coletor público | TE 24 = L13 + A |  |  |
+| 25 | Consulta prévia para projetos de instalações hidrossanitárias com fossa e sondagem | TE 25 = L14 + A |  |  |
+| 26 | Consulta prévia para projetos de instalações hidrossanitárias com fossa sem sondagem | TE 26 = L13 + A |  |  |
+| 27 | Cópia de livros | TE 27 = A + A37 |  |  |
+| 28 | Desarquivamento de concessão de alvará de funcionamento | TE 28 = A30 |  |  |
+| 29 | Desarquivamento em geral | TE 29 = A |  |  |
+| 30 | Desentranhamento ou restituição de documentos de processos administrativos | TE 30 = A + A36 |  |  |
+| 31 | Emissão de boleto de pagamento por órgão ou entidade municipal | TE 31 = A46 |  |  |
+| 32 | Emissão de nota fiscal de serviço avulsa | TE 32 = A36 |  |  |
+| 33 | Emissão de segunda via de alvará de construção | TE 33 = 2 x A |  |  |
+| 34 | Emissão de segunda via de alvará de funcionamento | TE 34 = 2 x A |  |  |
+| 35 | Emissão de segunda via de habite-se, por unidade habitacional | TE 35 = 2 x A |  |  |
+| 36 | Expedição de atestado, certidão ou de declaração em geral |  | TE 36 = A30 |  |
+| 37 | Expedição de certidão para esclarecimento de situação de interesse pessoal dos cidadãos fortalezenses | TE 37 = A21 |  |  |
+| 38 | Expedição de laudo de vistoria de prédios | TE 38 = A + A29 |  |  |
+| 39 | Expedição de segunda via de documentos expedidos em papel com itens de segurança | TE 39 = A30 + A38 |  |  |
+| 40 | Expedição de segunda via de documentos expedidos em papel comum | TE 40 = A30 |  |  |
+| 41 | Outros documentos, despachos e demais atos emanados dos órgãos municipais | TE 41 = A + A36 |  |  |
+| 42 | Realização de cadastro ou de vistoria de elevador | TE 42 = A + A28 |  |  |
+| 43 | Registro de animais, por cabeça | TE 43 = A38 |  |  |
+| 44 | Registro e profilaxia de cães, por cabeça | TE 44 = A37 |  |  |
+| 45 | Renovação de projeto arquitetônico de construção, conjunto habitacional, projeto hidrossanitário, estação de tratamento de esgotos, exploração recursos naturais | TE 45 = A + A22 |  |  |
+| 46 | Rescisão de contrato de obras ou de serviços municipais, sobre o valor do contrato | TE 46 = A + A42 |  |  |
+| 47 | Reserva e manutenção do direito a vaga de taxi | TE 47 = A47 |  |  |
+| 48 | Resposta à consulta prévia de projeto arquitetônico | TE 48 = L1 + A |  |  |
+| 49 | Resposta à consulta prévia para alvará de construção com parcelamento de solo, à consulta prévia para conjunto habitacional, à consulta prévia de projeto arquitetônico com parcelamento de solo | TE 49 = L2 + A |  |  |
+| 50 | Retirada ou substituição de responsabilidade técnica | TE 50 = 2 x A |  |  |
+| 51 | Revalidação de consulta prévia | TE 51 = A + A28 |  |  |
+| 52 | Solicitações em geral | TE 52 = A28 |  |  |
+| 53 | Transferência de propriedade de imóvel | TE 53 = 2 x A |  |  |
+
+| 54 | Transferência de titularidade de vaga de mototáxi | TE 54 = A49 | Regulamento do Código Tributário do Município de Fortaleza - Página 300 |
+| --- | --- | --- | --- |
+| 55 | Transferência de titularidade de vaga de taxi | TE 55 = A48 |  |
+| 56 | Transferência de permissão de linha de transporte coletivo regular de passageiros | TE 56 = A50 |  |
+| 57 | Transferência de permissão de linha de transporte coletivo complementar de passageiros | TE 57= A51 |  |
 
 TABELA III - REFERÊNCIAS DE TAXAS (L)
 
-L-1
-
-L-2
-
-L-3
-
-Até 40 m² - R$ 0,13/m²
-
-Até 40 m² - R$ 0,16/m²
-
-Até 40 m² - R$ 0,33/m²
-
-41 a 120m² R$ 0,16/m²
-
-41 a 120m² - R$ 0,18/m²
-
-41 a 120m² - R$ 0,39/m²
-
-121 a 200m² - R$ 0,18/m²
-
-121 a 200m² - R$ 0,22/m²
-
-121 a 200m² - R$ 0,45/m²
-
-201 a 500m² - R$ 0,22/m²
-
-201 a 500m² - R$ 0,25/m²
-
-201 a 500m² - R$ 0,53/m²
-
-501 a 900m² - R$ 0,25/m²
-
-501 a 900m² - R$ 0,30/m²
-
-501 a 900m² - R$ 0,63/m²
-
-901 a 2500m² - R$ 0,30/m²
-
-901 a 2500m² - R$ 0,35/m²
-
-901 a 2500m² - R$ 0,74/m²
-
->2500m² - R$ 0,35/m²
-
->2500m² - R$ 0,42/m²
-
->2500m² - R$ 0,87/m²
-
-L-4
-
-L-5
-
-L-6
-
-Até 40 m² - R$ 0,21/m²
-
-Até 40 m² - R$ 0,40/m²
-
-Até 40 m² - R$ 0,24/m²
-
-41 a 120m² - R$ 0,23/m²
-
-41 a 120m² - R$ 0,46/m²
-
-41 a 120m² - R$ 0,28/m²
-
-121 a 200m² - R$ 0,27/m²
-
-121 a 200m² - R$ 0,54/m²
-
-121 a 200m² - R$ 0,33/m²
-
-201 a 500m² - R$ 0,33/m²
-
-201 a 500m² - R$ 0,64/m²
-
-201 a 500m² - R$ 0,40/m²
-
-501 a 900m² - R$ 0,38/m²
-
-501 a 900m² - R$ 0,77/m²
-
-501 a 900m² - R$ 0,47/m²
-
-901 a 2500m² - R$ 0,45/m²
-
-901 a 2500m² - R$ 0,91/m²
-
-901 a 2500m² - R$ 0,54/m²
-
->2500m² - R$ 0,52/m²
-
->2500m² - R$ 1,03/m²
-
->2500m² - R$ 0,62/m²
-
-L-7
-
-L-8
-
-L-9
-
-Até 40 m² - R$ 0,23/m²
-
-Até 40 m² - R$ 0,04/m²
-
-Até 40 m² - R$ 0,24/m²
-
-41 a 120m² - R$ 0,27/m²
-
-41 a 120m² - R$ 0,05/m²
-
-41 a 120m² - R$ 0,28/m²
-
-121 a 200m² - R$ 0,31/m²
-
-121 a 200m² - R$ 0,06/m²
-
-121 a 200m² - R$ 0,34/m²
-
-201 a 500m² - R$ 0,38/m²
-
-201 a 500m² - R$ 0,07/m²
-
-201 a 500m² - R$ 0,40/m²
-
-501 a 900m² - R$ 0,45/m²
-
-501 a 900m² - R$ 0,08/m²
-
-501 a 900m² - R$ 0,47/m²²
-
-901 a 2500m² - R$ 0,52/m²
-
-901 a 2500m² - R$ 0,11/m²
-
-901 a 2500m² - R$ 0,54/m²
-
->2500m² - R$ 0,62/m²
-
->2500m² - R$ 0,12/m²
-
->2500m² - R$ 0,64/m²
-
-L-10 R$ 0,33/m²
-
-L-11
-
-L-12
-
-Até 40 m² - R$ 64,58
-
-Até 40 m² - R$ 129,16
-
-41 a 120m² - R$ 96,85
-
-41 a 120m² - R$ 193,73
-
-121 a 200m² - R$ 129,16
-
-121 a 200m² - R$ 258,30
-
-201 a 500m² - R$ 193,73
-
-201 a 500m² - R$ 387,45
-
-501 a 900m² - R$ 258,30
-
-501 a 900m² - R$ 516,61
-
-901 a 2500m² - R$ 387,45
-
-901 a 2500m² - R$ 774,91
-
->2500m² - R$ 645,75
-
->2500m² - R$ 1.291,52
-
-L-13
-
-L-14
-
-L-15
-
-L-16
-
-L-17
-
-300
-
-Transferência de titularidade de vaga de mototáxi
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-54
-
-R$ 322,88 / Jogo
-
-R$ 322,88 / Hectare
-
-R$ 258,30 / Hectare
-
-L-18
-
-L-19
-
-L-20
-
-L-21
-
-Até 200mm – R$ 0,64/M 201 a 500mm – R$ 1,29/M >500mm – R$ 1,94/M
-
-R$ 0,25/M²
-
-Até 200mm – R$ 1,29/M 201 a 1000mm - R$ 1,97/M >1000 mm – R$ 2,58/M
-
-R$ 0,30
-
-L-22
-
-L-23
-
-L-24
-
-R$ 226,00
-
-R$ 19,37
-
-Até 10 HP - R$ 16,14 De 11 até 40 HP - R$ 32,27 De 41 até 160 HP - R$ 64,58 Acima de 160 HP - R$ 96,85
-
-TABELA IV - REFERÊNCIAS DE TAXAS (A) A-1
-
-A-2
-
-A-3
-
-Até 40 m² - R$ 0,02/m²
-
-Até 40 m² - R$ 0,04/m²
-
-Até 40 m² - R$ 0,10/m²
-
-41 a 120m² - R$ 0,04/m²
-
-41 a 120m² - R$ 0,05/m²
-
-41 a 120m² - R$ 0,12/m²
-
-121 a 200m² - R$ 0,05/m²
-
-121 a 200m² - R$ 0,06/m²
-
-121 a 200m² - R$ 0,13/m²
-
-201 a 500m² - R$ 0,06/m²
-
-201 a 500m² - R$ 0,07/m²
-
-201 a 500m² - R$ 0,16/m²
-
-501 a 900m² - R$ 0,07/m²
-
-501 a 900m² - R$ 0,08/m²
-
-501 a 900m² - R$ 0,19/m²
-
-901 a 2500m² - R$ 0,08/m²
-
-901 a 2500m² - R$ 0,11/m²
-
-901 a 2500m² - R$ 0,23/m²
-
->2500m² - R$ 0,11/m²
-
->2500m² - R$ 0,13/m²
-
->2500m² - R$ 0,27/m²
-
-A-4
-
-A-5
-
-A-6
-
-Até 40 m² - R$ 0,06/m²
-
-Até 40 m² - R$ 0,12/m²
-
-Até 40 m² - R$ 0,07/m²
-
-41 a 120m² - R$ 0,07/m²
-
-41 a 120m² - R$ 0,15/m²
-
-41 a 120m² - R$ 0,08/m²
-
-121 a 200m² - R$ 0,08/m²
-
-121 a 200m² - R$ 0,16/m²
-
-121 a 200m² - R$ 0,10/m²
-
-201 a 500m² - R$ 0,10/m²
-
-201 a 500m² - R$ 0,19/m²
-
-201 a 500m² - R$ 0,12/m²
-
-501 a 900m² - R$ 0,12/m²
-
-501 a 900m² - R$ 0,23/m²
-
-501 a 900m² - R$ 0,15/m²
-
-901 a 2500m² - R$ 0,13/m²
-
-901 a 2500m² - R$ 0,27/m²
-
-901 a 2500m² - R$ 0,17/m²
-
->2500m² - R$ 0,16/m²
-
->2500m² - R$ 0,31/m²
-
->2500m² - R$ 0,18/m²
-
-A-7
-
-A-8
-
-A-9
-
-Até 40 m² - R$ 0,07/m²
-
-Até 40 m² - R$ 0,01/m²
-
-Até 40 m² - R$ 0,07/m²
-
-41 a 120m² - R$ 0,08/m²
-
-41 a 120m² - R$ 0,02/m²
-
-41 a 120m² - R$ 0,08/m²
-
-121 a 200m² - R$ 0,10/m²
-
-121 a 200m² - R$ 0,04/m²
-
-121 a 200m² - R$ 0,11/m²
-
-201 a 500m² - R$ 0,11/m²
-
-201 a 500m² - R$ 0,05/m²
-
-201 a 500m² - R$ 0,12/m²
-
-501 a 900m² - R$ 0,13/m²
-
-501 a 900m² - R$ 0,06/m²
-
-501 a 900m² - R$ 0,15/m²
-
-901 a 2500m² - R$ 0,16/m²
-
-901 a 2500m² - R$ 0,07/m²
-
-901 a 2500m² - R$ 0,17/m²
-
->2500m² - R$ 0,18/m²
-
->2500m² - R$ 0,08/m²
-
->2500m² - R$ 0,19/m²
-
-A-10 R$ 0,10/m²
-
-A-11
-
-A-12
-
-A-13
-
-ATÉ 40 m² - R$ 32,27
-
-ATÉ 40 m² - R$ 64,58
-
-ATÉ 40 m² - R$ 32,27
-
-41 a 120m² - R$ 64,58
-
-41 a 120m² - R$ 77,49
-
-41 a 120m² - R$ 64,58
-
-121 a 200m² - R$ 96,85
-
-121 a 200m² - R$ 129,16
-
-121 a 200m² - R$ 96,85
-
-201 a 500m² - R$ 129,16
-
-201 a 500m² - R$ 193,73
-
-201 a 500m² - R$ 129,16
-
-501 a 900m² - R$ 161,43
-
-501 a 900m² - R$ 258,30
-
-501 a 900m² - R$ 161,43
-
-901 a 2500m² - R$ 193,73 901 a 2500m² - R$ 387,45 901 a 2500m² - R$ 226,00
-
-301
-
-R$ 258,30 / Jogo
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-R$ 193,73 / Jogo
-
->2500m² - R$ 387,45
-
-A-14
-
-A-15
-
-A-16
-
-A-17
-
-R$ 64,58/Jogo
-
-R$ 129,16/Jogo
-
-R$ 161,43/Jogo
-
-R$ 129,16/Hectare
-
-A-18
-
-A-19
-
-A-20
-
-A-21
-
-Até 200mm – R$ 0,19/M 201 a 500mm – R$ 0,39/M >500mm – R$ 0,58/M
-
-R$ 0,07/M2
-
-Até 200mm – R$ 0,39/M 201 a 500mm – R$ 0,58/M >500mm – R$ 0,77/M
-
-Isento
-
-R$ 64,58
-
-A-22
-
-A-23
-
-A-24
-
-A-25
-
-A-26
-
-A-27
-
-R$ 2.451,29
-
-R$ 64,58/Unid. Habitacional
-
-R$ 64,58/Lote
-
-R$ 129,16/Quadra
-
-R$ 96,85/Jogo
-
-R$ 161,43/Jogo
-
-A-28
-
-A-29
-
-A-30
-
-A-31
-
-A-32
-
-R$ 129,16
-
-R$ 161,43/Unid.
-
-R$ 32,27/Unid.
-
-R$ 64,58/Placa
-
-R$ 130,76/Unid.
-
-A-33
-
-A-34
-
-A-35
-
-A-36
-
-A-37
-
-R$ 19,36/Unid.
-
-R$ 226,00
-
-R$ 0,64
-
-R$ 6,45/Folha
-
-R$ 12,91/Página
-
-A-38
-
-A-39
-
-A-40
-
-A-41
-
-A-42
-
-A-43
-
-R$ 10,31
-
-R$ 25,82/tare
-
-R$ 51,64
-
-R$ 645,75/unid.
-
-R$ 193,73/Contrato
-
-R$ 12,91/Cabeça
-
-A-44
-
-A-45
-
-A-46
-
-A-47
-
-A-48
-
-A-49
-
-R$ 12,91/Bloco
-
-R$ 6,45/Cabeça
-
-R$ 2,80
-
-R$ 65,00
-
-R$ 323,71
-
-R$ 207,19
-
-A-50
-
-A-51
-
-R$ 1.682,00/Linha
-
-R$ 1.121,00/Linha
-
-302
-
->2500m² - R$ 645,75
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
->2500m² - R$ 258,30
-
-Dimensão da Área Licenciada Até 25 m2
-
-38,27
-
-De 26 m2 a 50 m2
-
-76,54
-
-De 51 m a 100 m 2
-
-153,09
-
-De 101 m2 a 150 m2
-
-229,62
-
-De 151 m a 200 m
-
-306,17
-
-De 201 m2 a 250 m2
-
-382,71
-
-De 251 m2 a 500 m2
-
-459,26
-
-De 501 m a 700 m
-
-535,79
-
-De 701 m2 a 1000 m2
-
-612,33
-
-De 1001 m a 1500 m
-
-688,88
-
-Acima de 1500 m2
-
-765,42
-
-Este Anexo já havia sido revogado pelo art. 58, inciso XII, da Lei Complementar nº 241/2017 e, posteriormente, houve revogação dos artigos 901 a 906 que ele se referiam.
-
-49
+|  | L-1 |  |  |  | L-2 |  |  |  |  |  |  |  | L-3 |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Até 40 m² - R$ 0,13/m² |  |  |  | Até 40 m² - R$ 0,16/m² |  |  |  |  |  |  |  | Até 40 m² - R$ 0,33/m² |  |  |  |
+| 41 a 120m² R$ 0,16/m² |  |  |  | 41 a 120m² - R$ 0,18/m² |  |  |  |  |  |  |  | 41 a 120m² - R$ 0,39/m² |  |  |  |
+| 121 a 200m² - R$ 0,18/m² |  |  |  | 121 a 200m² - R$ 0,22/m² |  |  |  |  |  |  |  | 121 a 200m² - R$ 0,45/m² |  |  |  |
+| 201 a 500m² - R$ 0,22/m² |  |  |  | 201 a 500m² - R$ 0,25/m² |  |  |  |  |  |  |  | 201 a 500m² - R$ 0,53/m² |  |  |  |
+| 501 a 900m² - R$ 0,25/m² |  |  |  | 501 a 900m² - R$ 0,30/m² |  |  |  |  |  |  |  | 501 a 900m² - R$ 0,63/m² |  |  |  |
+| 901 a 2500m² - R$ 0,30/m² |  |  |  | 901 a 2500m² - R$ 0,35/m² |  |  |  |  |  |  |  | 901 a 2500m² - R$ 0,74/m² |  |  |  |
+| &gt;2500m² - R$ 0,35/m² |  |  |  | &gt;2500m² - R$ 0,42/m² |  |  |  |  |  |  |  | &gt;2500m² - R$ 0,87/m² |  |  |  |
+|  | L-4 |  |  |  | L-5 |  |  |  |  |  |  |  | L-6 |  |  |
+| Até 40 m² - R$ 0,21/m² |  |  |  | Até 40 m² - R$ 0,40/m² |  |  |  |  |  |  |  | Até 40 m² - R$ 0,24/m² |  |  |  |
+| 41 a 120m² - R$ 0,23/m² |  |  |  | 41 a 120m² - R$ 0,46/m² |  |  |  |  |  |  |  | 41 a 120m² - R$ 0,28/m² |  |  |  |
+| 121 a 200m² - R$ 0,27/m² |  |  |  | 121 a 200m² - R$ 0,54/m² |  |  |  |  |  |  |  | 121 a 200m² - R$ 0,33/m² |  |  |  |
+| 201 a 500m² - R$ 0,33/m² |  |  |  | 201 a 500m² - R$ 0,64/m² |  |  |  |  |  |  |  | 201 a 500m² - R$ 0,40/m² |  |  |  |
+| 501 a 900m² - R$ 0,38/m² |  |  |  | 501 a 900m² - R$ 0,77/m² |  |  |  |  |  |  |  | 501 a 900m² - R$ 0,47/m² |  |  |  |
+| 901 a 2500m² - R$ 0,45/m² |  |  |  | 901 a 2500m² - R$ 0,91/m² |  |  |  |  |  |  |  | 901 a 2500m² - R$ 0,54/m² |  |  |  |
+| &gt;2500m² - R$ 0,52/m² |  |  |  | &gt;2500m² - R$ 1,03/m² |  |  |  |  |  |  |  | &gt;2500m² - R$ 0,62/m² |  |  |  |
+|  | L-7 |  |  |  | L-8 |  |  |  |  |  |  | L-9 |  |  |  |
+| Até 40 m² - R$ 0,23/m² |  |  |  | Até 40 m² - R$ 0,04/m² |  |  |  |  |  |  |  | Até 40 m² - R$ 0,24/m² |  |  |  |
+| 41 a 120m² - R$ 0,27/m² |  |  |  | 41 a 120m² - R$ 0,05/m² |  |  |  |  |  |  |  | 41 a 120m² - R$ 0,28/m² |  |  |  |
+| 121 a 200m² - R$ 0,31/m² |  |  |  | 121 a 200m² - R$ 0,06/m² |  |  |  |  |  |  |  | 121 a 200m² - R$ 0,34/m² |  |  |  |
+| 201 a 500m² - R$ 0,38/m² |  |  |  | 201 a 500m² - R$ 0,07/m² |  |  |  |  |  |  |  | 201 a 500m² - R$ 0,40/m² |  |  |  |
+| 501 a 900m² - R$ 0,45/m² |  |  |  | 501 a 900m² - R$ 0,08/m² |  |  |  |  |  |  |  | 501 a 900m² - R$ 0,47/m²² |  |  |  |
+| 901 a 2500m² - R$ 0,52/m² |  |  |  | 901 a 2500m² - R$ 0,11/m² |  |  |  |  |  |  |  | 901 a 2500m² - R$ 0,54/m² |  |  |  |
+| &gt;2500m² - R$ 0,62/m² |  |  |  | &gt;2500m² - R$ 0,12/m² |  |  |  |  |  |  |  | &gt;2500m² - R$ 0,64/m² |  |  |  |
+| L-10 R$ 0,33/m² |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | L-11 |  |  |  |  |  |  |  | L-12 |  |  |  |  |  |  |
+| Até 40 m² - R$ 64,58 |  |  |  |  |  |  |  | Até 40 m² - R$ 129,16 |  |  |  |  |  |  |  |
+| 41 a 120m² - R$ 96,85 |  |  |  |  |  |  |  | 41 a 120m² - R$ 193,73 |  |  |  |  |  |  |  |
+| 121 a 200m² - R$ 129,16 |  |  |  |  |  |  |  | 121 a 200m² - R$ 258,30 |  |  |  |  |  |  |  |
+| 201 a 500m² - R$ 193,73 |  |  |  |  |  |  |  | 201 a 500m² - R$ 387,45 |  |  |  |  |  |  |  |
+| 501 a 900m² - R$ 258,30 |  |  |  |  |  |  |  | 501 a 900m² - R$ 516,61 |  |  |  |  |  |  |  |
+| 901 a 2500m² - R$ 387,45 |  |  |  |  |  |  |  | 901 a 2500m² - R$ 774,91 |  |  |  |  |  |  |  |
+| &gt;2500m² - R$ 645,75 |  |  |  |  |  |  |  | &gt;2500m² - R$ 1.291,52 |  |  |  |  |  |  |  |
+| L-13 |  | L-14 |  |  |  | L-15 |  |  |  | L-16 |  |  |  | L-17 |  |
+
+| R$ 193,73 / Jogo | R$ 258,30 / Jogo |  |  | R$ 322,88 / Jogo |  | R$ 322,88 / Hectare |  |  | R$ 258,30 / Hectare |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L-18 Até 200mm – R$ 0,64/M 201 a 500mm – R$ 1,29/M &gt;500mm – R$ 1,94/M |  | L-19 R$ 0,25/M² |  |  | L-20 Até 200mm – R$ 1,29/M 201 a 1000mm - R$ 1,97/M &gt;1000 mm – R$ 2,58/M |  |  | L-21 R$ 0,30 |  |
+| L-22 R$ 226,00 |  |  | L-23 R$ 19,37 |  |  |  | L-24 Até 10 HP - R$ 16,14 De 11 até 40 HP - R$ 32,27 De 41 até 160 HP - R$ 64,58 Acima de 160 HP - R$ 96,85 |  |  |
+
+Município de Fortaleza - Página 301
+
+TABELA IV - REFERÊNCIAS DE TAXAS (A)
+
+Regulamento do Código Tributário do
+
+|  | A-1 |  |  |  |  |  | A-2 |  |  |  |  |  | A-3 |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Até 40 m² - R$ 0,02/m² |  |  |  |  |  | Até 40 m² - R$ 0,04/m² |  |  |  |  |  | Até 40 m² - R$ 0,10/m² |  |  |  |  |  |
+| 41 a 120m² - R$ 0,04/m² |  |  |  |  |  | 41 a 120m² - R$ 0,05/m² |  |  |  |  |  | 41 a 120m² - R$ 0,12/m² |  |  |  |  |  |
+| 121 a 200m² - R$ 0,05/m² |  |  |  |  |  | 121 a 200m² - R$ 0,06/m² |  |  |  |  |  | 121 a 200m² - R$ 0,13/m² |  |  |  |  |  |
+| 201 a 500m² - R$ 0,06/m² |  |  |  |  |  | 201 a 500m² - R$ 0,07/m² |  |  |  |  |  | 201 a 500m² - R$ 0,16/m² |  |  |  |  |  |
+| 501 a 900m² - R$ 0,07/m² |  |  |  |  |  | 501 a 900m² - R$ 0,08/m² |  |  |  |  |  | 501 a 900m² - R$ 0,19/m² |  |  |  |  |  |
+| 901 a 2500m² - R$ 0,08/m² |  |  |  |  |  | 901 a 2500m² - R$ 0,11/m² |  |  |  |  |  | 901 a 2500m² - R$ 0,23/m² |  |  |  |  |  |
+| &gt;2500m² - R$ 0,11/m² |  |  |  |  |  | &gt;2500m² - R$ 0,13/m² |  |  |  |  |  | &gt;2500m² - R$ 0,27/m² |  |  |  |  |  |
+|  | A-4 |  |  |  |  |  | A-5 |  |  |  |  |  | A-6 |  |  |  |  |
+| Até 40 m² - R$ 0,06/m² |  |  |  |  |  | Até 40 m² - R$ 0,12/m² |  |  |  |  |  | Até 40 m² - R$ 0,07/m² |  |  |  |  |  |
+| 41 a 120m² - R$ 0,07/m² |  |  |  |  |  | 41 a 120m² - R$ 0,15/m² |  |  |  |  |  | 41 a 120m² - R$ 0,08/m² |  |  |  |  |  |
+| 121 a 200m² - R$ 0,08/m² |  |  |  |  |  | 121 a 200m² - R$ 0,16/m² |  |  |  |  |  | 121 a 200m² - R$ 0,10/m² |  |  |  |  |  |
+| 201 a 500m² - R$ 0,10/m² |  |  |  |  |  | 201 a 500m² - R$ 0,19/m² |  |  |  |  |  | 201 a 500m² - R$ 0,12/m² |  |  |  |  |  |
+| 501 a 900m² - R$ 0,12/m² |  |  |  |  |  | 501 a 900m² - R$ 0,23/m² |  |  |  |  |  | 501 a 900m² - R$ 0,15/m² |  |  |  |  |  |
+| 901 a 2500m² - R$ 0,13/m² |  |  |  |  |  | 901 a 2500m² - R$ 0,27/m² |  |  |  |  |  | 901 a 2500m² - R$ 0,17/m² |  |  |  |  |  |
+| &gt;2500m² - R$ 0,16/m² |  |  |  |  |  | &gt;2500m² - R$ 0,31/m² |  |  |  |  |  | &gt;2500m² - R$ 0,18/m² |  |  |  |  |  |
+|  | A-7 |  |  |  |  |  | A-8 |  |  |  |  |  | A-9 |  |  |  |  |
+| Até 40 m² - R$ 0,07/m² |  |  |  |  |  | Até 40 m² - R$ 0,01/m² |  |  |  |  |  | Até 40 m² - R$ 0,07/m² |  |  |  |  |  |
+| 41 a 120m² - R$ 0,08/m² |  |  |  |  |  | 41 a 120m² - R$ 0,02/m² |  |  |  |  |  | 41 a 120m² - R$ 0,08/m² |  |  |  |  |  |
+| 121 a 200m² - R$ 0,10/m² |  |  |  |  |  | 121 a 200m² - R$ 0,04/m² |  |  |  |  |  | 121 a 200m² - R$ 0,11/m² |  |  |  |  |  |
+| 201 a 500m² - R$ 0,11/m² |  |  |  |  |  | 201 a 500m² - R$ 0,05/m² |  |  |  |  |  | 201 a 500m² - R$ 0,12/m² |  |  |  |  |  |
+| 501 a 900m² - R$ 0,13/m² |  |  |  |  |  | 501 a 900m² - R$ 0,06/m² |  |  |  |  |  | 501 a 900m² - R$ 0,15/m² |  |  |  |  |  |
+| 901 a 2500m² - R$ 0,16/m² |  |  |  |  |  | 901 a 2500m² - R$ 0,07/m² |  |  |  |  |  | 901 a 2500m² - R$ 0,17/m² |  |  |  |  |  |
+| &gt;2500m² - R$ 0,18/m² |  |  |  |  |  | &gt;2500m² - R$ 0,08/m² |  |  |  |  |  | &gt;2500m² - R$ 0,19/m² |  |  |  |  |  |
+|  | A-10 |  |  | A-11 |  |  |  |  |  | A-12 |  |  |  |  |  | A-13 |  |
+| R$ 0,10/m² |  |  | ATÉ 40 m² - R$ 32,27 |  |  |  |  |  | ATÉ 40 m² - R$ 64,58 |  |  |  |  |  | ATÉ 40 m² - R$ 32,27 |  |  |
+|  |  |  | 41 a 120m² - R$ 64,58 |  |  |  |  |  | 41 a 120m² - R$ 77,49 |  |  |  |  |  | 41 a 120m² - R$ 64,58 |  |  |
+|  |  |  | 121 a 200m² - R$ 96,85 |  |  |  |  |  | 121 a 200m² - R$ 129,16 |  |  |  |  |  | 121 a 200m² - R$ 96,85 |  |  |
+|  |  |  | 201 a 500m² - R$ 129,16 |  |  |  |  |  | 201 a 500m² - R$ 193,73 |  |  |  |  |  | 201 a 500m² - R$ 129,16 |  |  |
+|  |  |  | 501 a 900m² - R$ 161,43 |  |  |  |  |  | 501 a 900m² - R$ 258,30 |  |  |  |  |  | 501 a 900m² - R$ 161,43 |  |  |
+|  |  |  | 901 a 2500m² - R$ 193,73 |  |  |  |  |  | 901 a 2500m² - R$ 387,45 |  |  |  |  |  | 901 a 2500m² - R$ 226,00 |  |  |
+
+|  | &gt;2500m² - R$ 258,30 |  | &gt;2500m² - R$ 645,75 |  | &gt;2500m² - R$ 387,45 |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| A-14 R$ 64,58/Jogo |  | A-15 R$ 129,16/Jogo |  | A-16 R$ 161,43/Jogo |  | A-17 R$ 129,16/Hectare |
+
+Página 302
+
+| A-18 Até 200mm – R$ 0,19/M 201 a 500mm – R$ 0,39/M &gt;500mm – R$ 0,58/M |  |  | A-19 R$ 0,07/M2 |  |  |  | A-20 Até 200mm – R$ 0,39/M 201 a 500mm – R$ 0,58/M &gt;500mm – R$ 0,77/M |  |  |  |  | A-21 Isento |  |  |  | A R$ 64,58 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A-22 R$ 2.451,29 | A-23 R$ 64,58/Unid. Habitacional |  |  | A-24 R$ 64,58/Lote |  |  |  |  | A-25 R$ 129,16/Quadra |  |  | A-26 R$ 96,85/Jogo |  |  | A-27 R$ 161,43/Jogo |  |
+| A-28 R$ 129,16 | A-29 R$ 161,43/Unid. |  |  |  |  | A-30 R$ 32,27/Unid. |  |  |  | A-31 R$ 64,58/Placa |  |  | A-32 R$ 130,76/Unid. |  |  |  |
+| A-33 R$ 19,36/Unid. | A-34 R$ 226,00 |  |  |  |  | A-35 R$ 0,64 |  |  |  | A-36 R$ 6,45/Folha |  |  | A-37 R$ 12,91/Página |  |  |  |
+| A-38 R$ 10,31 |  | A-39 R$ 25,82/tare |  |  | A-40 R$ 51,64 |  |  |  | A-41 R$ 645,75/unid. |  | A-42 R$ 193,73/Contrato |  |  | A-43 R$ 12,91/Cabeça |  |  |
+| A-44 R$ 12,91/Bloco |  | A-45 R$ 6,45/Cabeça |  |  | A-46 R$ 2,80 |  |  |  | A-47 R$ 65,00 |  | A-48 R$ 323,71 |  |  | A-49 R$ 207,19 |  |  |
+| A-50 R$ 1.682,00/Linha |  |  |  |  |  |  |  | A-51 R$ 1.121,00/Linha |  |  |  |  |  |  |  |  |
+
+Regulamento do Código Tributário do Município de Fortaleza -
+
+ANEXO III - TABELA DE APURAÇÃO DA TAXA DE LICENÇA SANITÁRIA49
 
 303
 
-Valor da Taxa (R$)
+| Dimensão da Área Licenciada |  | Valor da Taxa |  |
+| --- | --- | --- | --- |
+|  |  | (R$) |  |
+| Até 25 m2 | 38,27 |  |  |
+| De 26 m2 a 50 m2 | 76,54 |  |  |
+| De 51 m2 a 100 m2 | 153,09 |  |  |
+| De 101 m2 a 150 m2 | 229,62 |  |  |
+| De 151 m2 a 200 m2 | 306,17 |  |  |
+| De 201 m2 a 250 m2 | 382,71 |  |  |
+| De 251 m2 a 500 m2 | 459,26 |  |  |
+| De 501 m2 a 700 m2 | 535,79 |  |  |
+| De 701 m2 a 1000 m2 | 612,33 |  |  |
+| De 1001 m2 a 1500 m2 | 688,88 |  |  |
+| Acima de 1500 m2 | 765,42 |  |  |
 
 Regulamento do Código Tributário do Município de Fortaleza - Página
 
-ANEXO III - TABELA DE APURAÇÃO DA TAXA DE LICENÇA SANITÁRIA 49
-
-Natureza do Empreendimento
-
-Parcelamento do solo
-
-304
-
-Coeficiente (R$)
-
-Porte
-
-LP
-
-Conjunto habitacional
-
-Construção civil em área de Interesse Ambiental (Unidade Unifamiliar)
-
-Construção CIVIL em área de Interesse Ambiental (Unidade Multifamiliar)
-
-401,80
-
-803,62
-
->10 ≤ 50 ha
-
-602,71
-
-1.205,43
-
->50 ≤ 100 ha
-
-803,62
-
-1.607,24
-
-1.004,53
-
-2.009,05
-
-Até 10 ha
-
-200,91
-
-401,80
-
-602,71
-
->10 ≤ 25 ha
-
-401,80
-
-602,71
-
-803,62
-
->25 ≤ 50 ha
-
-602,71
-
-803,62
-
-1.004,53
-
-Superior a 50 ha
-
-803,62
-
-1.004,53
-
-1.205,43
-
-Até 100 unid. hab.
-
-401,80
-
-803,62
-
->100 ≤ 500
-
-602,71
-
-1.205,43
-
->500 ≤ 1000
-
-803,62
-
-1.607,24
-
-Superior a 1000
-
-1.004,53
-
-2.009,05
-
-Até 50 m2
-
-68,96
-
-68,96
-
->50 ≤ 150 m2
-
-229,86
-
-229,86
-
-Superior a 150 m2
-
-803,62
-
-803,62
-
-Até 100 m2
-
-401,80
-
-401,80
-
-401,80
-
-602,71
-
-803,62
-
-803,62
-
-803,62
-
-1.406,33
-
-1.406,33
-
-Até 0,5 ha
-
-602,71
-
-803,62
-
-1.004,53
-
->0,5 ≤ 3 ha
-
-1.004,53
-
-1.204,51
-
-1.406,33
-
-> 3 ≤ 10 ha
-
-1.406,33
-
-1.607,24
-
-1.808,15
-
->10 ≤ 30 ha
-
-1.812,74
-
-2.009,05
-
-2.209,96
-
-Superior a 30 ha
-
-2.009,05
-
-2.410,86
-
-2.611,30
-
->100 ≤ 200 m
-
-Superior a 200 m
-
-Outras atividades, obras ou empreendimentos modificadores do ambiente
-
-LO
-
-Até 10 ha
-
-Superior a 100 ha
-
-Salina e Aquicultura
-
-LI
-
-TABELA II - SERVIÇOS DE UTILIDADE PÚBLICA DE INFRAESTRUTURA E CORRELATOS SUJEITOS AO LICENCIAMENTO AMBIENTAL Obras Civis Porte Pequeno
-
-Médio
-
-Grande
-
-Excepcional
-
-Nível de Poluição
-
-Vias (implantação/alteração de traçado/ampliação de pistas) (km)
-
-<1
-
->1≤ 5
-
->5≤10
-
->10
-
-Médio
-
-Pavimentação de vias (km)
-
-<1
-
->1≤ 5
-
->5≤10
-
->10
-
-Pequeno
-
-Canais para drenagem (km)
-
-<2
-
->2≤10
-
->10≤20
-
->20
-
-Alto
-
-Retificação/canalização de cursos d’água (km)
-
-<0,5
-
->0,5≤ 5
-
->5≤10
-
->10
-
-Alto
-
-Pontes e outras obras de arte (km)
-
-<0,5
-
->0,5≤1
-
->1≤5
-
->5
-
-Médio
-
-Obras de urbanização (muros, calçadão etc.) (km)
-
-<1
-
->1≤50
-
->50≤100
-
->100
-
-Médio
-
-Atividades
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-ANEXO IV - TABELAS DE APURAÇÃO DA TAXA DE LICENÇA AMBIENTAL TABELA I – EMPREENDIMENTOS E OBRAS SUJEITAS AO LICENCIAMENTO AMBIENTAL
-
-Atividades
-
-Pequeno
-
-Estação rádio-base de telefonia celular (unidade)
-
-Elemento de antena <6
-
-Antenas de telefonia (móvel/fixa), radio e de televisão (frequência)
-
-Frequência <30KHz
-
-Excepcional
-
-Nível de poluição
-
-Elemento de antena >6≤12 Frequência >30Khz 300MHz
-
-Elemento de antena >12≤18 Frequência >300Mhz ≤30GHz
-
-Elemento de antena >18
-
-Médio
-
-Frequência >30GHz
-
-Médio
-
->50≤100
-
->100
-
-Médio
-
->50≤100
-
->100
-
-Pequeno
-
->1.200
-
-Médio
-
->250.000
-
-Médio
-
->100
-
-Médio
-
-Instalação de rede de distribuição de TV a cabo e fibra óptica (m)
-
-<20
-
->20≤50
-
-Transmissão de energia elétrica (km)
-
-<20
-
->20≤50
-
-Subestação/transmissão de energia elétrica (m )
-
-<300
-
->300≤600
-
-Sistema de abastecimento de água (população atendida)
-
-<50.000
-
->50.000 ≤150.000
-
->600≤1.20 0 >150.000 ≤250.000
-
-Rede de distribuição de água/gás/drenagem (m)
-
-<20
-
->20≤50
-
->50≤100 >7.500 ≤15.000 >150.000 ≤250.000 >7.500 ≤15.000
-
->15.000
-
-Pequeno
-
->250.000
-
-Alto
-
-<1.000
-
->1.000 ≤7.500 >50.000 ≤150.000 >1.000 ≤7.500
-
->15.000
-
-Alto
-
-<1
-
->1≤10
-
->10≤20
-
->20
-
-Médio
-
-<500
-
->500 ≤5.000
-
->5.000 ≤15.000
-
->15.000
-
-Alto
-
-<1
-
->1≤10
-
->10≤20
-
->20
-
-Médio
-
-Estação de tratamento de água (m ) (vazão efluente m3/dia) Sistemas de esgoto sanitário (população atendida) Coleta/tratamento centralizado de efluente líquido industrial (vazão efluente m3/dia) Limpeza e/ou dragagem de cursos d’água correntes (m) Limpeza e/ou dragagem de cursos d’água dormentes (m2) 2
-
-Limpeza de canais urbanos (m)
-
-<1.000 <50.000
-
-Resíduos Sólidos A - Resíduos sólidos industriais (conforme Normas da ABNT) Atividades Destinação final de resíduos sólidos industriais classe III (m3/mês) Classificação/seleção de resíduos sólidos industriais classe III (m2) Beneficiamento de resíduos sólidos industriais classe III (m3/mês) Recuperação de área degradada por resíduos sólidos industriais classe III (m2) Armazenamento/comércio de resíduos sólidos industriais classe III (m2) Monitoramento de área degradada por resíduos sólidos industriais classe III (m2)
-
-Porte Pequeno <300 <500 <150 <500 <500 <500
-
-Médio
-
-Grande
-
->300 ≤3.000 >500 ≤2.500 >150 ≤3.000 >500 ≤1.000 >500 ≤1.000 >500 ≤1.000
-
->3.000 ≤5.000 >2.500 ≤5.000 >3.000 ≤5.000 >1.000 ≤5.000 >1.000 ≤5.000 >1.000 ≤5.000
-
-Excepcional
-
-Nível de poluição
-
->5.000
-
-Pequeno
-
->5.000
-
-Pequeno
-
->5.000
-
-Pequeno
-
->5.000
-
-Pequeno
-
->5.000
-
-Alto
-
->5.000
-
-Médio
-
-Excepcional
-
-Nível de poluição
-
->200.000
-
-Alto
-
->10.000
-
-Médio
-
-B - Resíduos sólidos urbanos Atividades Tratamento e/ou destinação final de resíduos sólidos urbanos (população atendida) Classificação/seleção de resíduos sólidos urbanos (m2)
-
-Porte Pequeno <50.000 <500
-
-Médio
-
-Grande
-
->50.000 ≤100.000 >500 ≤2.500
-
->100.000 ≤200.000 >2.500 ≤10.000
-
-Beneficiamento de resíduos sólidos urbanos (exceto qualquer processo industrial) (m3/mês)
-
-<375
-
->375 ≤750
-
->750 ≤1.500
-
->1.500
-
-Médio
-
-Destinação de resíduos provenientes de fossas (m3)
-
-<100
-
->100 ≤250
-
->250 ≤500
-
->500
-
-Alto
-
-Recuperação de área degradada por resíduos sólidos urbanos (m2)
-
-<500
-
->500 ≤1.000
-
->1.000 ≤5.000
-
->5.000
-
-Médio
-
-305
-
-Porte Médio Grande
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-Serviços de Infraestrutura
-
-Pequeno
-
-Médio
-
-Grande
-
-Excepcional
-
-Nível de poluição
-
-<100
-
->100 ≤300
-
->300 ≤750
-
->750
-
-Alto
-
-Destinação final de resíduos sólidos de serviços de saúde (kg/dia)
-
-Porte e Grau de Poluição Tipo de Licença LP LI LO
-
-LEGENDA:
-
-Mínimo
-
-Pequeno
-
-Médio
-
-Grande
-
-Excepcional
-
-45 12 10
-
-90 240 210
-
-145 408 205
-
-200 555 390
-
-290 800 685
-
-230 655 325
-
-355 1.000 705
-
-585 1.600 1.375
-
-370 1.045 525
-
-645 1.805 1.270
-
-1.170 3.200 2.750
-
-Tipo de Licença:
-
-Grau de Poluição:
-
-LP - Licença Prévia
-
-LI - Licença de Instalação LO - Licença de Operação
-
-A - Alto B - Baixo M - Médio
-
-TABELA III - ATIVIDADES POTENCIALMENTE POLUIDORAS E UTILIZADORAS DE RECURSOS AMBIENTAIS SUJEITAS AO LICENCIAMENTO AMBIENTAL Código
-
-Categoria
-
-01
-
-Extração e Tratamento de Minerais
-
-02
-
-Indústria de Produtos Minerais Não Metálicos
-
-03
-
-Indústria Metalúrgica
-
-04
-
-Indústria Mecânica
-
-05
-
-Indústria de Material Elétrico, Eletrônico e Comunicações
-
-06
-
-Indústria de Material de Transporte
-
-07
-
-Indústria de Madeira
-
-08
-
-Indústria de Papel e Celulose
-
-09
-
-Indústria de Borracha
-
-10
-
-Indústria de Couros e Peles
-
-Descrição Pesquisa mineral com guia de utilização; lavra a céu aberto, inclusive de aluvião, com ou sem beneficiamento; lavra subterrânea com ou sem beneficiamento, lavra garimpeira, perfuração de poços e produção de petróleo e gás natural. Beneficiamento de minerais não metálicos, não associados à extração; fabricação e elaboração de produtos minerais não metálicos tais como produção de material cerâmico, cimento, gesso, amianto, vidro e similares. Fabricação de aço e de produtos siderúrgicos, produção de fundidos de ferro e aço, forjados, arames, relaminados com ou sem tratamento; de superfície, inclusive galvanoplastia, metalurgia dos metais nãoferrosos, em formas primárias e secundárias, inclusive ouro; produção de laminados, ligas, artefatos de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia; relaminação de metais não-ferrosos, inclusive ligas, produção de soldas e anodos; metalurgia de metais preciosos; metalurgia do pó, inclusive peças moldadas; fabricação de estruturas metálicas com ou sem tratamento de superfície, inclusive galvanoplastia, fabricação de artefatos de ferro, aço e de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia, têmpera e cementação de aço, recozimento de arames, tratamento de superfície. Fabricação de máquinas, aparelhos, peças, utensílios e acessórios com e sem tratamento térmico ou de superfície. Fabricação de pilhas, baterias e outros acumuladores, fabricação de material elétrico, eletrônico e equipamentos para telecomunicação e informática; fabricação de aparelhos elétricos e eletrodomésticos. Fabricação e montagem de veículos rodoviários e ferroviários, peças e acessórios; fabricação e montagem de aeronaves; fabricação e reparo de embarcações e estruturas flutuantes. Serraria e desdobramento de madeira; preservação de madeira; fabricação de chapas, placas de madeira aglomerada, prensada e compensada; fabricação de estruturas de madeira e de móveis. Fabricação de celulose e pasta mecânica; fabricação de papel e papelão; fabricação de artefatos de papel, papelão, cartolina, cartão e fibra prensada. Beneficiamento de borracha natural, fabricação de câmara de ar, fabricação e recondicionamento de pneumáticos; fabricação de laminados e fios de borracha; fabricação de espuma de borracha e de artefatos de espuma de borracha, inclusive látex. Secagem e salga de couros e peles, curtimentos e outras preparações de couros e peles; fabricação de artefatos diversos de couros e peles; fabricação de cola animal.
-
-Nível de poluição Alto
-
-Médio
-
-Alto
-
-Médio Médio
-
-Médio Médio Alto
-
-Pequeno
-
-Alto
-
-306
-
-Porte
-
-Atividades
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-C - Resíduos sólidos de serviços de saúde
-
-Indústria de Produtos de Matéria Plástica
-
-13
-
-Indústria do Fumo
-
-14
-
-Indústrias Diversas
-
-Médio
-
-Pequeno Médio Pequeno
-
-Indústria Química
-
-Produção de substâncias e fabricação de produtos químicos, fabricação de produtos derivados do processamento de petróleo, de rochas betuminosas e da madeira; fabricação de combustíveis não derivados de petróleo, produção de óleos, gorduras, ceras, vegetais e animais, óleos essenciais, vegetais e produtos similares, da destilação da madeira, fabricação de resinas e de fibras e fios artificiais e sintéticos e de borracha e látex sintéticos, fabricação de pólvora, explosivos, detonantes, munição para caça e desporto, fósforos de segurança e artigos pirotécnicos; recuperação e refino de solventes, óleos minerais, vegetais e animais; fabricação de concentrados aromáticos naturais, artificiais e sintéticos; fabricação de preparados para limpeza e polimento, desinfetantes, inseticidas, germicidas e fungicidas; fabricação de tintas, esmaltes, lacas, vernizes, impermeabilizantes, solventes e secantes; fabricação de fertilizantes e agroquímicos; fabricação de produtos farmacêuticos e veterinários; fabricação de sabões, detergentes e velas; fabricação de perfumarias e cosméticos; produção de álcool etílico, metanol e similares.
-
-Alto
-
-16
-
-Indústria de Produtos Alimentares e Bebidas
-
-Beneficiamento, moagem, torrefação e fabricação de produtos alimentares; matadouros, abatedouros, frigoríficos, charqueadas e derivados de origem animal; fabricação de conservas; preparação de pescados e fabricação de conservas de pescados; beneficiamento e industrialização de leite e derivados; fabricação e refinação de açúcar; refino e preparação de óleo e gorduras vegetais; produção de manteiga, cacau, gorduras de origem animal para alimentação; fabricação de fermentos e leveduras; fabricação de rações balanceadas e de alimentos preparados para animais; fabricação de vinhos e vinagre; fabricação de cervejas, chopes e maltes; fabricação de bebidas não-alcóolicas, bem como engarrafamento e gaseificação e águas minerais; fabricação de bebidas alcoólicas.
-
-Médio
-
-17
-
-Transporte, Terminais, Depósitos e Comércio
-
-Transporte de cargas perigosas, transporte por dutos; marinas, portos e aeroportos; terminais de minério, petróleo e derivados e produtos químicos; depósitos de produtos químicos e produtos perigosos; comércio de combustíveis, derivados de petróleo e produtos químicos e produtos perigosos.
-
-Alto
-
-18
-
-Turismo
-
-Complexos turísticos e de lazer, inclusive parques temáticos.
-
-Médio
-
-Uso de Recursos Naturais
-
-Silvicultura; exploração econômica da madeira ou lenha e subprodutos florestais; importação ou exportação da fauna e flora nativas brasileiras; atividade de criação e exploração econômica de fauna exótica e de fauna silvestre; utilização do patrimônio genético natural; exploração de recursos aquáticos vivos; introdução de espécies exóticas ou geneticamente modificadas; uso da diversidade biológica pela biotecnologia.
-
-Médio
-
-15
-
-19
-
-307
-
-12
-
-Beneficiamento de fibras têxteis, vegetais, de origem animal e sintéticos; fabricação e acabamento de fios e tecidos; tingimento; estamparia e outros acabamentos em peças do vestuário e artigos diversos de tecidos; fabricação de calçados e componentes para calçados. Fabricação de laminados plásticos, fabricação de artefatos de material plástico. Fabricação de cigarros, charutos, cigarrilhas e outras atividades de beneficiamento do fumo. Usina de produção de concreto e de asfalto
-
-TABELA IV - NATUREZA DO EMPREENDIMENTO E CUSTO DAS LICENÇAS (EM R$) Atividades Poluidoras Pequeno porte
-
-Médio porte
-
-Grande porte
-
-Excepcional
-
-Nível de poluição
-
-Nível de poluição
-
-Nível de poluição
-
-Nível de poluição
-
-Tipo
-
-Pequeno
-
-Médio
-
-Grande
-
-Pequeno
-
-LP
-
-Médio
-
-Grande
-
-Pequeno
-
-Médio
-
-Grande
-
-1.205,43
-
-1.406,33
-
-1.205,43
-
-1.406,33
-
-1.607,24
-
-400,43
-
-602,71
-
-803,62
-
-1.004,53
-
-LI
-
-803,62
-
-1.004,53
-
-1.205,43
-
-2.009,05
-
-2.410,86
-
-3.013,58
-
-2.410,86
-
-3.013,58
-
-3.616,29
-
-4.100,86
-
-LO
-
-602,71
-
-803,62
-
-1.004,53
-
-1.607,24
-
-2.009,05
-
-3.131,27
-
-2.009,05
-
-2.410,86
-
-3.014,04
-
-3.616,29
-
-3.013,58
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-11
-
-Indústria Têxtil, de Vestuário, Calçados e Artefatos de Tecidos
-
-Área Construída
-
-Parâmetros de Avaliação Capital (R$) Nº de Empregados
-
-Pequena
-
-< ou = 2.000
-
-< ou = 1.265,15
-
-< ou = 50
-
-Média
-
-> 2.000 < ou = 10.000
-
-> 600 < ou = 16.868,72
-
-> 50 < ou = 100
-
-Grande
-
-> 10.000 < ou = 40.000
-
-> 8.000 < ou = 168.687,20
-
-> 100 < ou = 1.000
-
-> 40.000
-
-> 168.687,20
-
-> 1.000
-
-Excepcional
-
-NOTA: A atividade poluidora será enquadrada pelo parâmetro de maior dimensão indicado dentre aqueles disponíveis no processo de pedido de licenciamento.
-
-TABELA VI - OUTROS SERVIÇOS Atividade Consulta prévia Recarimbação de processo Declaração/Certificado 2ª via de licença Relatório técnico Laudo técnico Perícia Levantamentos, vistorias e avaliações Medições e coletas de análises técnicas e de controle
-
-Valor (R$) 602,71 399,97 200,91 401,80 401,80 401,80 401,80 401,80 401,80
-
-308
-
-Porte do Empreendimento
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-TABELA V - CLASSIFICAÇÃO DAS ATIVIDADES SEGUNDO O PORTE
-
-50
-
-Item
-
-Tipo de Licença
-
-Periodicidade
-
-Valor (R$)
-
-01
-
-Vistoria de ônibus, micro-ônibus e vans (regular, complementar, fretamento, turismo e translado)
-
-Mensal
-
-R$ 258,60 por veículo
-
-02
-
-Vistoria de transporte escolar
-
-Anual
-
-R$ 77,66 por veículo
-
-03
-
-Vistoria de taxi
-
-Anual
-
-R$ 64,72 por veículo
-
-04
-
-Vistoria de mototáxi
-
-Anual
-
-R$ 38,83 por veículo
-
-05
-
-Licenciamento e cadastramento de profissional de operação de transportes urbanos
-
-Bienal
-
-R$ 21,90 por profissional
-
-06
-
-Permissão para operar vaga de taxi
-
-Na concessão
-
-R$ 323,60 por vaga
-
-07
-
-Permissão para operar vaga de mototáxi
-
-Na concessão
-
-R$ 191,65 por vaga
-
-08
-
-Inclusão, permuta ou substituição de veículo de transporte escolar
-
-Por evento
-
-R$ 77,66 por veículo
-
-09
-
-Inclusão, permuta ou substituição de veículo de taxi
-
-Por evento
-
-R$ 64,72 por veículo
-
-10
-
-Inclusão, permuta ou substituição de veículo de mototáxi
-
-Por evento
-
-R$ 38,83 por veículo
-
-Este Anexo teve nova redação dada pelo art. 31 e Anexo II, da Lei Complementar nº 241/2017.
-
-309 Regulamento do Código Tributário do Município de Fortaleza - Página
-
-ANEXO V - TABELA DE APURAÇÃO DA TAXA DE VISTORIA E CONTROLE OPERACIONAL DE TRANSPORTES URBANOS 50
-
-Natureza do Engenho/Publicidade EM IMÓVEIS OU LOGRADOUROS ESPECIAL (Altura máxima > 9,00m) EM IMÓVEIS OU LOGRADOUROS COMPLEXO (Altura máxima < ou = 9,00m)
-
-Valor da TFA/Ano/Unid. (R$)
-
-Dispositivo de transmissão de mensagens
-
-968,65
-
-Painel ou Placa
-
-322,88
-
-Engenhos acoplados a termômetros ou relógios
-
-193,73
-
-Letreiros
-
-193,73
-
-Tabuleta ou Outdoor
-
-258,95
-
-Painel ou Placa
-
-193,73
-
-Letreiro
-
-129,16
-
-EM IMÓVEIS OU LOGRADOUROS – SIMPLES EM VEÍCULOS (EXTERNO OU INTERNO)
-
-51
-
-Isento
-
-Ônibus e micro-ônibus de transporte coletivo regular, complementar e de fretamento
-
-258,95
-
-Taxi e transporte escolar de pessoa jurídica
-
-64,72
-
-Taxi e transporte escolar de pessoa física
-
-32,36
-
-Este Anexo teve nova redação dada pelo art. 31 e Anexo III, da Lei Complementar nº 241/2017.
-
-310
-
-Parâmetros de Avaliação
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-ANEXO VI - TABELA DE APURAÇÃO DA TAXA DE FISCALIZAÇÃO DE ANÚNCIOS 51
+49 Este Anexo já havia sido revogado pelo art. 58, inciso XII, da Lei Complementar nº 241/2017 e, posteriormente, houve revogação dos artigos 901 a 906 que ele se referiam.
+
+| ANEXO IV - TABELAS DE APURAÇÃO DA TAXA DE LICENÇA AMBIENTAL TABELA I – EMPREENDIMENTOS E OBRAS SUJEITAS AO LICENCIAMENTO AMBIENTAL |  |  |  |  |  |  |  |  | Regulamento do Código Tributário do Município de Fortaleza - Página 304 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Natureza do Empreendimento | Porte |  |  | Coeficiente (R$) |  |  |  |  |  |
+|  |  |  |  | LP |  | LI |  | LO |  |
+| Parcelamento do solo | Até 10 ha &gt;10 ≤ 50 ha &gt;50 ≤ 100 ha Superior a 100 ha | 401,80 602,71 803,62 1.004,53 |  |  | 803,62 1.205,43 1.607,24 2.009,05 |  | - - - - |  |  |
+| Salina e Aquicultura | Até 10 ha &gt;10 ≤ 25 ha &gt;25 ≤ 50 ha Superior a 50 ha | 200,91 401,80 602,71 803,62 |  |  | 401,80 602,71 803,62 1.004,53 |  | 602,71 803,62 1.004,53 1.205,43 |  |  |
+| Conjunto habitacional | Até 100 unid. hab. &gt;100 ≤ 500 &gt;500 ≤ 1000 Superior a 1000 | 401,80 602,71 803,62 1.004,53 |  |  | 803,62 1.205,43 1.607,24 2.009,05 |  | - - - - |  |  |
+| Construção civil em área de Interesse Ambiental (Unidade Unifamiliar) | Até 50 m2 &gt;50 ≤ 150 m2 Superior a 150 m2 | 68,96 229,86 803,62 |  |  | 68,96 229,86 803,62 |  | - - - |  |  |
+| Construção CIVIL em área de Interesse Ambiental (Unidade Multifamiliar) | Até 100 m2 &gt;100 ≤ 200 m2 Superior a 200 m2 | 401,80 602,71 803,62 |  |  | 401,80 803,62 1.406,33 |  | 401,80 803,62 1.406,33 |  |  |
+| Outras atividades, obras ou empreendimentos modificadores do ambiente | Até 0,5 ha &gt;0,5 ≤ 3 ha &gt; 3 ≤ 10 ha &gt;10 ≤ 30 ha Superior a 30 ha | 602,71 1.004,53 1.406,33 1.812,74 2.009,05 |  |  | 803,62 1.204,51 1.607,24 2.009,05 2.410,86 |  | 1.004,53 1.406,33 1.808,15 2.209,96 2.611,30 |  |  |
+
+TABELA II - SERVIÇOS DE UTILIDADE PÚBLICA DE INFRAESTRUTURA E CORRELATOS SUJEITOS AO
+
+LICENCIAMENTO AMBIENTAL
+
+|  | Obras Civis |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Atividades |  |  | Porte |  |  |  |  |  |  |  |  |  |  |  | Nível de |
+|  |  |  | Pequeno |  |  | Médio |  |  | Grande |  |  | Excepcional |  |  | Poluição |
+| Vias (implantação/alteração de traçado/ampliação de pistas) (km) |  | &lt;1 |  |  | &gt;1≤ 5 |  |  | &gt;5≤10 |  |  | &gt;10 |  |  | Médio |  |
+| Pavimentação de vias (km) |  | &lt;1 |  |  | &gt;1≤ 5 |  |  | &gt;5≤10 |  |  | &gt;10 |  |  | Pequeno |  |
+| Canais para drenagem (km) |  | &lt;2 |  |  | &gt;2≤10 |  |  | &gt;10≤20 |  |  | &gt;20 |  |  | Alto |  |
+| Retificação/canalização de cursos d’água (km) |  | &lt;0,5 |  |  | &gt;0,5≤ 5 |  |  | &gt;5≤10 |  |  | &gt;10 |  |  | Alto |  |
+| Pontes e outras obras de arte (km) |  | &lt;0,5 |  |  | &gt;0,5≤1 |  |  | &gt;1≤5 |  |  | &gt;5 |  |  | Médio |  |
+| Obras de urbanização (muros, calçadão etc.) (km) |  | &lt;1 |  |  | &gt;1≤50 |  |  | &gt;50≤100 |  |  | &gt;100 |  |  | Médio |  |
+
+|  | Serviços de Infraestrutura |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Atividades |  |  | Porte |  |  |  |  |  |  |  |  |  |  |  | Nível de |  |
+|  |  |  | Pequeno |  |  | Médio |  |  | Grande |  |  | Excepcional |  |  | poluição |  |
+| Estação rádio-base de telefonia celular (unidade) |  | Elemento de antena &lt;6 |  |  | Elemento de antena &gt;6≤12 |  |  | Elemento de antena &gt;12≤18 |  |  | Elemento de antena &gt;18 |  |  | Médio |  |  |
+| Antenas de telefonia (móvel/fixa), radio e de televisão (frequência) |  | Frequência &lt;30KHz |  |  | Frequência &gt;30Khz 300MHz |  |  | Frequência &gt;300Mhz ≤30GHz |  |  | Frequência &gt;30GHz |  |  | Médio |  |  |
+| Instalação de rede de distribuição de TV a cabo e fibra óptica (m) |  | &lt;20 |  |  | &gt;20≤50 |  |  | &gt;50≤100 |  |  | &gt;100 |  |  | Médio |  |  |
+| Transmissão de energia elétrica (km) |  | &lt;20 |  |  | &gt;20≤50 |  |  | &gt;50≤100 |  |  | &gt;100 |  |  | Pequeno |  |  |
+| Subestação/transmissão de energia elétrica (m2) |  | &lt;300 |  |  | &gt;300≤600 |  |  | &gt;600≤1.20 0 |  |  | &gt;1.200 |  |  | Médio |  |  |
+| Sistema de abastecimento de água (população atendida) |  | &lt;50.000 |  |  | &gt;50.000 ≤150.000 |  |  | &gt;150.000 ≤250.000 |  |  | &gt;250.000 |  |  | Médio |  |  |
+| Rede de distribuição de água/gás/drenagem (m) |  | &lt;20 |  |  | &gt;20≤50 |  |  | &gt;50≤100 |  |  | &gt;100 |  |  | Médio |  |  |
+| Estação de tratamento de água (m2) (vazão efluente m3/dia) |  | &lt;1.000 |  |  | &gt;1.000 ≤7.500 |  |  | &gt;7.500 ≤15.000 |  |  | &gt;15.000 |  |  | Pequeno |  |  |
+| Sistemas de esgoto sanitário (população atendi- da) |  | &lt;50.000 |  |  | &gt;50.000 ≤150.000 |  |  | &gt;150.000 ≤250.000 |  |  | &gt;250.000 |  |  | Alto |  |  |
+| Coleta/tratamento centralizado de efluente líquido industrial (vazão efluente m3/dia) |  | &lt;1.000 |  |  | &gt;1.000 ≤7.500 |  |  | &gt;7.500 ≤15.000 |  |  | &gt;15.000 |  |  | Alto |  |  |
+| Limpeza e/ou dragagem de cursos d’água cor- rentes (m) |  | &lt;1 |  |  | &gt;1≤10 |  |  | &gt;10≤20 |  |  | &gt;20 |  |  | Médio |  |  |
+| Limpeza e/ou dragagem de cursos d’água dor- mentes (m2) |  | &lt;500 |  |  | &gt;500 ≤5.000 |  |  | &gt;5.000 ≤15.000 |  |  | &gt;15.000 |  |  | Alto |  |  |
+| Limpeza de canais urbanos (m) |  | &lt;1 |  |  | &gt;1≤10 |  |  | &gt;10≤20 |  |  | &gt;20 |  |  | Médio |  |  |
+
+Regulamento do Código Tributário do Município de Fortaleza - Página 305
+
+|  | Resíduos Sólidos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | A - Resíduos sólidos industriais (conforme Normas da ABNT) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Atividades |  |  | Porte |  |  |  |  |  |  |  |  |  |  |  | Nível de |  |
+|  |  |  | Pequeno |  |  | Médio |  |  | Grande |  |  | Excepcional |  |  | poluição |  |
+| Destinação final de resíduos sólidos industriais classe III (m3/mês) |  | &lt;300 |  |  | &gt;300 ≤3.000 |  |  | &gt;3.000 ≤5.000 |  |  | &gt;5.000 |  |  | Pequeno |  |  |
+| Classificação/seleção de resíduos sólidos industriais classe III (m2) |  | &lt;500 |  |  | &gt;500 ≤2.500 |  |  | &gt;2.500 ≤5.000 |  |  | &gt;5.000 |  |  | Pequeno |  |  |
+| Beneficiamento de resíduos sólidos industriais classe III (m3/mês) |  | &lt;150 |  |  | &gt;150 ≤3.000 |  |  | &gt;3.000 ≤5.000 |  |  | &gt;5.000 |  |  | Pequeno |  |  |
+| Recuperação de área degradada por resíduos sólidos industriais classe III (m2) |  | &lt;500 |  |  | &gt;500 ≤1.000 |  |  | &gt;1.000 ≤5.000 |  |  | &gt;5.000 |  |  | Pequeno |  |  |
+| Armazenamento/comércio de resíduos sólidos industriais classe III (m2) |  | &lt;500 |  |  | &gt;500 ≤1.000 |  |  | &gt;1.000 ≤5.000 |  |  | &gt;5.000 |  |  | Alto |  |  |
+| Monitoramento de área degradada por resíduos sólidos industriais classe III (m2) |  | &lt;500 |  |  | &gt;500 ≤1.000 |  |  | &gt;1.000 ≤5.000 |  |  | &gt;5.000 |  |  | Médio |  |  |
+
+|  | B - Resíduos sólidos urbanos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Atividades |  |  | Porte |  |  |  |  |  |  |  |  |  |  | Nível de poluição |  |
+|  |  |  | Pequeno |  |  | Médio |  |  | Grande |  |  | Excepcional |  |  |  |
+| Tratamento e/ou destinação final de resíduos sólidos urbanos (população atendida) |  | &lt;50.000 |  |  | &gt;50.000 ≤100.000 |  |  | &gt;100.000 ≤200.000 |  |  | &gt;200.000 |  |  | Alto |  |
+| Classificação/seleção de resíduos sólidos urbanos (m2) |  | &lt;500 |  |  | &gt;500 ≤2.500 |  |  | &gt;2.500 ≤10.000 |  |  | &gt;10.000 |  |  | Médio |  |
+| Beneficiamento de resíduos sólidos urbanos (exceto qualquer processo industrial) (m3/mês) |  | &lt;375 |  |  | &gt;375 ≤750 |  |  | &gt;750 ≤1.500 |  |  | &gt;1.500 |  |  | Médio |  |
+| Destinação de resíduos provenientes de fossas (m3) |  | &lt;100 |  |  | &gt;100 ≤250 |  |  | &gt;250 ≤500 |  |  | &gt;500 |  |  | Alto |  |
+| Recuperação de área degradada por resíduos sólidos urbanos (m2) |  | &lt;500 |  |  | &gt;500 ≤1.000 |  |  | &gt;1.000 ≤5.000 |  |  | &gt;5.000 |  |  | Médio |  |
+
+|  | C - Resíduos sólidos de serviços de saúde |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Regulamento do Código Tributário do Município de Fortaleza - Página 306 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Atividades |  |  |  |  |  |  |  |  |  |  |  |  |  | Porte |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Nível de poluição |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | Pequeno |  |  |  |  |  |  |  |  |  | Médio |  |  |  |  |  |  |  |  | Grande |  |  |  |  | Excepcional |  |  |  |  |  |  |  |  |  |  |  |  |
+| Destinação final de resíduos sólidos de serviços de saúde (kg/dia) |  |  |  |  |  |  |  |  |  |  |  |  | &lt;100 |  |  |  |  |  |  |  |  |  | &gt;100 ≤300 |  |  |  |  |  |  |  |  | &gt;300 ≤750 |  |  |  |  |  | &gt;750 |  |  |  |  |  |  | Alto |  |  |  |  |  |
+| Tipo de Licença |  |  | Porte e Grau de Poluição |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Mínimo |  |  |  |  |  |  |  |  | Pequeno |  |  |  |  |  |  |  |  |  | Médio |  |  |  |  |  |  |  |  |  |  |  | Grande |  |  |  |  |  |  | Excepcional |  |  |  |  |  |  |  |  |  |
+|  |  |  | B |  |  | M |  |  | A |  |  | B |  |  | M |  |  |  | A |  |  | B |  |  |  |  | M |  |  | A |  |  |  | B |  |  | M | A |  |  | B |  |  |  | M |  |  | A |  |  |
+| LP |  | - |  |  | - |  |  | 45 |  |  | - |  |  | - |  |  |  | 90 |  |  | 145 |  |  |  |  | 200 |  |  | 290 |  |  |  | 230 |  |  | 355 |  | 585 |  | 370 |  |  |  | 645 |  |  | 1.170 |  |  |  |
+| LI |  | - |  |  | - |  |  | 12 |  |  | - |  |  | - |  |  |  | 240 |  |  | 408 |  |  |  |  | 555 |  |  | 800 |  |  |  | 655 |  |  |  | 1.000 | 1.600 |  |  | 1.045 |  |  |  | 1.805 |  | 3.200 |  |  |  |
+| LO |  | - |  |  | - |  |  | 10 |  |  | - |  |  | - |  |  |  | 210 |  |  | 205 |  |  |  |  | 390 |  |  | 685 |  |  |  | 325 |  |  | 705 |  | 1.375 |  | 525 |  |  |  | 1.270 |  |  | 2.750 |  |  |  |
+| LEGENDA: Tipo de Licença: Grau de Poluição: LP - Licença Prévia A - Alto LI - Licença de Instalação B - Baixo LO - Licença de Operação M - Médio TABELA III - ATIVIDADES POTENCIALMENTE POLUIDORAS E UTILIZADORAS DE RECURSOS AMBIENTAIS SUJEITAS AO LICENCIAMENTO AMBIENTAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Código |  | Categoria |  |  |  |  |  |  |  |  |  |  |  |  |  | Descrição |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Nível de |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | poluição |  |  |  |  |  |  |  |
+| 01 |  | Extração e Tratamento de Minerais |  |  |  |  |  |  |  |  |  |  |  |  |  | Pesquisa mineral com guia de utilização; lavra a céu aberto, inclusive de aluvião, com ou sem beneficiamento; lavra subterrânea com ou sem beneficiamento, lavra garimpeira, perfuração de poços e produção de petróleo e gás natural. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Alto |  |  |  |  |  |  |  |  |
+| 02 |  | Indústria de Produtos Minerais Não Metálicos |  |  |  |  |  |  |  |  |  |  |  |  |  | Beneficiamento de minerais não metálicos, não associados à extração; fabricação e elaboração de produtos minerais não metálicos tais como produção de material cerâmico, cimento, gesso, amianto, vidro e similares. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Médio |  |  |  |  |  |  |  |  |
+| 03 |  | Indústria Metalúrgica |  |  |  |  |  |  |  |  |  |  |  |  |  | Fabricação de aço e de produtos siderúrgicos, produção de fundidos de ferro e aço, forjados, arames, relaminados com ou sem tratamento; de superfície, inclusive galvanoplastia, metalurgia dos metais não- ferrosos, em formas primárias e secundárias, inclusive ouro; produção de laminados, ligas, artefatos de me- tais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia; relaminação de metais não-ferrosos, inclusive ligas, produção de soldas e anodos; metalurgia de metais preciosos; metalurgia do pó, inclusive peças moldadas; fabricação de estruturas metálicas com ou sem tratamento de superfície, inclusive galvanoplastia, fabricação de artefatos de ferro, aço e de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia, têmpera e cementação de aço, recozimento de arames, tratamento de superfície. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Alto |  |  |  |  |  |  |  |  |
+| 04 |  | Indústria Mecânica |  |  |  |  |  |  |  |  |  |  |  |  |  | Fabricação de máquinas, aparelhos, peças, utensílios e acessórios com e sem tratamento térmico ou de superfície. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Médio |  |  |  |  |  |  |  |  |
+| 05 |  | Indústria de Material Elétrico, Eletrônico e Comunicações |  |  |  |  |  |  |  |  |  |  |  |  |  | Fabricação de pilhas, baterias e outros acumuladores, fabricação de material elétrico, eletrônico e equipamentos para telecomunicação e informática; fabricação de aparelhos elétricos e eletrodomésticos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Médio |  |  |  |  |  |  |  |  |
+| 06 |  | Indústria de Material de Transporte |  |  |  |  |  |  |  |  |  |  |  |  |  | Fabricação e montagem de veículos rodoviários e ferroviários, peças e acessórios; fabricação e montagem de aeronaves; fabricação e reparo de embarcações e estruturas flutuantes. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Médio |  |  |  |  |  |  |  |  |
+| 07 |  | Indústria de Madeira |  |  |  |  |  |  |  |  |  |  |  |  |  | Serraria e desdobramento de madeira; preservação de madeira; fabricação de chapas, placas de madeira aglomerada, prensa- da e compensada; fabricação de estruturas de madeira e de móveis. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Médio |  |  |  |  |  |  |  |  |
+| 08 |  | Indústria de Papel e Celulose |  |  |  |  |  |  |  |  |  |  |  |  |  | Fabricação de celulose e pasta mecânica; fabricação de papel e papelão; fabricação de artefatos de papel, papelão, cartolina, cartão e fibra prensada. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Alto |  |  |  |  |  |  |  |  |
+| 09 |  | Indústria de Borracha |  |  |  |  |  |  |  |  |  |  |  |  |  | Beneficiamento de borracha natural, fabricação de câmara de ar, fabricação e recondicionamento de pneumáticos; fabricação de laminados e fios de borracha; fabricação de espuma de borracha e de artefatos de espuma de borracha, inclusive látex. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Pequeno |  |  |  |  |  |  |  |  |
+| 10 |  | Indústria de Couros e Peles |  |  |  |  |  |  |  |  |  |  |  |  |  | Secagem e salga de couros e peles, curtimentos e outras preparações de couros e peles; fabricação de artefatos diversos de couros e peles; fabricação de cola animal. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Alto |  |  |  |  |  |  |  |  |
+
+| 11 | Indústria Têxtil, de Vestuário, Calçados e Artefatos de Tecidos | Beneficiamento de fibras têxteis, vegetais, de origem animal e sintéticos; fabricação e acabamento de fios e tecidos; tingimento; estamparia e outros acabamentos em peças do vestuário e artigos diversos de tecidos; fabricação de calçados e componentes para calçados. | Médio | Regulamento do Código Tributário do Município de Fortaleza - Página 307 |
+| --- | --- | --- | --- | --- |
+| 12 | Indústria de Produtos de Matéria Plástica | Fabricação de laminados plásticos, fabricação de artefatos de material plástico. | Pequeno |  |
+| 13 | Indústria do Fumo | Fabricação de cigarros, charutos, cigarrilhas e outras atividades de beneficiamento do fumo. | Médio |  |
+| 14 | Indústrias Diversas | Usina de produção de concreto e de asfalto | Pequeno |  |
+| 15 | Indústria Química | Produção de substâncias e fabricação de produtos químicos, fabricação de produtos derivados do processamento de petróleo, de rochas betuminosas e da madeira; fabricação de combustíveis não derivados de petróleo, produção de óleos, gorduras, ceras, vegetais e animais, óleos essenciais, vegetais e produtos similares, da destilação da madeira, fabricação de resinas e de fibras e fios artificiais e sintéticos e de borracha e látex sintéticos, fabricação de pólvora, explosivos, detonantes, munição para caça e desporto, fósforos de segurança e artigos pirotécnicos; recuperação e refino de solventes, óleos minerais, vegetais e animais; fabricação de concentrados aromáticos naturais, artificiais e sintéticos; fabricação de preparados para limpeza e polimento, desinfetantes, inseticidas, germicidas e fungicidas; fabricação de tintas, esmaltes, lacas, vernizes, impermeabilizantes, solventes e secantes; fabricação de fertilizantes e agroquímicos; fabricação de produtos farmacêuticos e veterinários; fabricação de sabões, detergentes e velas; fabricação de perfumarias e cosméticos; produção de álcool etílico, metanol e similares. | Alto |  |
+| 16 | Indústria de Produtos Alimentares e Bebidas | Beneficiamento, moagem, torrefação e fabricação de produtos alimentares; matadouros, abatedouros, frigoríficos, charqueadas e derivados de origem animal; fabricação de conservas; preparação de pescados e fabricação de conservas de pesca- dos; beneficiamento e industrialização de leite e derivados; fabricação e refinação de açúcar; refino e preparação de óleo e gorduras vegetais; produção de manteiga, cacau, gorduras de origem animal para alimentação; fabricação de fermentos e leveduras; fabricação de rações balanceadas e de alimentos preparados para animais; fabricação de vinhos e vinagre; fabricação de cervejas, chopes e maltes; fabricação de bebidas não-alcóolicas, bem como engarrafamento e gaseificação e águas minerais; fabricação de bebidas alcoólicas. | Médio |  |
+| 17 | Transporte, Terminais, Depósitos e Comércio | Transporte de cargas perigosas, transporte por dutos; marinas, portos e aeroportos; terminais de minério, petróleo e derivados e produtos químicos; depósitos de produtos químicos e produtos perigosos; comércio de combustíveis, derivados de petróleo e produtos químicos e produtos perigosos. | Alto |  |
+| 18 | Turismo | Complexos turísticos e de lazer, inclusive parques temáticos. | Médio |  |
+| 19 | Uso de Recursos Naturais | Silvicultura; exploração econômica da madeira ou lenha e subprodutos florestais; importação ou exportação da fauna e flora nativas brasileiras; atividade de criação e exploração econômica de fauna exótica e de fauna silvestre; utilização do patrimônio genético natural; exploração de recursos aquáticos vivos; introdução de espécies exóticas ou geneticamente modificadas; uso da diversidade biológica pela biotecnologia. | Médio |  |
+
+TABELA IV - NATUREZA DO EMPREENDIMENTO E CUSTO DAS LICENÇAS (EM R$)
+
+|  | Atividades Poluidoras |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Pequeno porte |  |  |  |  |  |  |  |  |  |  |  | Médio porte |  |  |  |  |  |  |  |  | Grande porte |  |  |  |  |  |  |  |  | Excepcional |  |
+| Nível de poluição |  |  |  |  |  |  |  |  |  |  |  | Nível de poluição |  |  |  |  |  |  |  |  | Nível de poluição |  |  |  |  |  |  |  |  |  | Nível de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | poluição |  |
+|  | Tipo |  |  | Pequeno |  |  | Médio |  |  | Grande |  |  | Pequeno |  |  | Médio |  |  | Grande |  |  | Pequeno |  |  | Médio |  |  | Grande |  |  | - |  |
+| LP |  |  | 400,43 |  |  | 602,71 |  |  | 803,62 |  |  | 1.004,53 |  |  | 1.205,43 |  |  | 1.406,33 |  |  | 1.205,43 |  |  | 1.406,33 |  |  | 1.607,24 |  |  | 3.013,58 |  |  |
+| LI |  |  | 803,62 |  |  | 1.004,53 |  |  | 1.205,43 |  |  | 2.009,05 |  |  | 2.410,86 |  |  | 3.013,58 |  |  | 2.410,86 |  |  | 3.013,58 |  |  | 3.616,29 |  |  | 4.100,86 |  |  |
+| LO |  |  | 602,71 |  |  | 803,62 |  |  | 1.004,53 |  |  | 1.607,24 |  |  | 2.009,05 |  |  | 3.131,27 |  |  | 2.009,05 |  |  | 2.410,86 |  |  | 3.014,04 |  |  | 3.616,29 |  |  |
+
+| TABELA V - CLASSIFICAÇÃO DAS ATIVIDADES SEGUNDO O PORTE |  |  |  |  |  |  |  |  |  | Regulamento do Código Tributário do Município de Fortaleza - Página 308 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Porte do Empreendimento |  |  | Parâmetros de Avaliação |  |  |  |  |  |  |  |
+|  |  |  | Área Construída |  |  | Capital (R$) |  |  | Nº de Empregados |  |
+| Pequena |  | &lt; ou = 2.000 |  |  | &lt; ou = 1.265,15 |  |  | &lt; ou = 50 |  |  |
+| Média |  | &gt; 2.000 &lt; ou = 10.000 |  |  | &gt; 600 &lt; ou = 16.868,72 |  |  | &gt; 50 &lt; ou = 100 |  |  |
+| Grande |  | &gt; 10.000 &lt; ou = 40.000 |  |  | &gt; 8.000 &lt; ou = 168.687,20 |  |  | &gt; 100 &lt; ou = 1.000 |  |  |
+| Excepcional |  | &gt; 40.000 |  |  | &gt; 168.687,20 |  |  | &gt; 1.000 |  |  |
+| NOTA: A atividade poluidora será enquadrada pelo parâmetro de maior dimensão indicado dentre aqueles disponíveis no processo de pedido de licenciamento. TABELA VI - OUTROS SERVIÇOS |  |  |  |  |  |  |  |  |  |  |
+|  | Atividade |  |  |  |  |  |  | Valor (R$) |  |  |
+| Consulta prévia |  |  |  |  |  |  |  | 602,71 |  |  |
+| Recarimbação de processo |  |  |  |  |  |  |  | 399,97 |  |  |
+| Declaração/Certificado |  |  |  |  |  |  |  | 200,91 |  |  |
+| 2ª via de licença |  |  |  |  |  |  |  | 401,80 |  |  |
+| Relatório técnico |  |  |  |  |  |  |  | 401,80 |  |  |
+| Laudo técnico |  |  |  |  |  |  |  | 401,80 |  |  |
+| Perícia |  |  |  |  |  |  |  | 401,80 |  |  |
+| Levantamentos, vistorias e avaliações |  |  |  |  |  |  |  | 401,80 |  |  |
+| Medições e coletas de análises técnicas e de controle |  |  |  |  |  |  |  | 401,80 |  |  |
+
+| ANEXO V - TABELA DE APURAÇÃO DA TAXA DE VISTORIA E CONTROLE OPERACIONAL DE TRANSPORTES URBANOS50 |  |  |  |  |  |  |  |  |  |  |  | Regulamento do Código Tributário do Município de Fortaleza - Página 309 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Item |  |  | Tipo de Licença |  |  | Periodicidade |  |  | Valor (R$) |  |  |
+| 01 |  |  | Vistoria de ônibus, micro-ônibus e vans (regular, complementar, fretamento, turismo e translado) |  |  | Mensal |  |  | R$ 258,60 por veículo |  |  |  |
+| 02 |  |  | Vistoria de transporte escolar |  |  | Anual |  |  | R$ 77,66 por veículo |  |  |  |
+| 03 |  |  | Vistoria de taxi |  |  | Anual |  |  | R$ 64,72 por veículo |  |  |  |
+| 04 |  |  | Vistoria de mototáxi |  |  | Anual |  |  | R$ 38,83 por veículo |  |  |  |
+| 05 |  |  | Licenciamento e cadastramento de profissional de operação de transportes urbanos |  |  | Bienal |  |  | R$ 21,90 por profissional |  |  |  |
+| 06 |  |  | Permissão para operar vaga de taxi |  |  | Na concessão |  |  | R$ 323,60 por vaga |  |  |  |
+| 07 |  |  | Permissão para operar vaga de mototáxi |  |  | Na concessão |  |  | R$ 191,65 por vaga |  |  |  |
+| 08 |  |  | Inclusão, permuta ou substituição de veículo de transporte escolar |  |  | Por evento |  |  | R$ 77,66 por veículo |  |  |  |
+| 09 |  |  | Inclusão, permuta ou substituição de veículo de taxi |  |  | Por evento |  |  | R$ 64,72 por veículo |  |  |  |
+| 10 |  |  | Inclusão, permuta ou substituição de veículo de mototáxi |  |  | Por evento |  |  | R$ 38,83 por veículo |  |  |  |
+
+50 Este Anexo teve nova redação dada pelo art. 31 e Anexo II, da Lei Complementar nº 241/2017.
+
+| ANEXO VI - TABELA DE APURAÇÃO DA TAXA DE FISCALIZAÇÃO DE ANÚNCIOS51 |  |  |  |  | Regulamento do Código Tributário do Município de Fortaleza - Página 310 |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Parâmetros de Avaliação |  |  |  |  |  |
+| Natureza do Engenho/Publicidade |  |  |  | Valor da TFA/Ano/Unid. |  |  |
+|  |  |  |  | (R$) |  |  |
+| EM IMÓVEIS OU LOGRADOUROS - ESPECIAL (Altura máxima &gt; 9,00m) |  | Dispositivo de transmissão de mensagens | 968,65 |  |  |  |
+|  |  | Painel ou Placa | 322,88 |  |  |  |
+|  |  | Engenhos acoplados a termômetros ou relógios | 193,73 |  |  |  |
+|  |  | Letreiros | 193,73 |  |  |  |
+| EM IMÓVEIS OU LOGRADOUROS - COMPLEXO (Altura máxima &lt; ou = 9,00m) |  | Tabuleta ou Outdoor | 258,95 |  |  |  |
+|  |  | Painel ou Placa | 193,73 |  |  |  |
+|  |  | Letreiro | 129,16 |  |  |  |
+| EM IMÓVEIS OU LOGRADOUROS – SIMPLES |  |  | Isento |  |  |  |
+| EM VEÍCULOS (EXTERNO OU INTERNO) |  | Ônibus e micro-ônibus de transporte coletivo regular, complementar e de fretamento | 258,95 |  |  |  |
+|  |  | Taxi e transporte escolar de pessoa jurídica | 64,72 |  |  |  |
+|  |  | Taxi e transporte escolar de pessoa física | 32,36 |  |  |  |
+
+51 Este Anexo teve nova redação dada pelo art. 31 e Anexo III, da Lei Complementar nº 241/2017.
 
 311 Regulamento do Código Tributário do Município de Fortaleza - Página
 
@@ -13683,6 +12034,67 @@ Alíquota (%)
 031 – 100
 
 1,07
+
+<!-- figura 608a17246dc3 -->
+
+> **[Figura, página 314, descrita em texto a partir da imagem]**
+>
+> Tabela: TABELA I - MODALIDADES DE CREDENCIAMENTO (itens 1 a 3)
+>
+> | Item | Modalidade | Referência | N. de Veículos | Valor |
+> |---|---|---|---|---|
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | Até 4 (Quatro) | A + R$ 275,00 |
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | De 5 (Cinco) a 8 (Oito) | A + R$ 550,00 |
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | De 9 (Nove) a 12 (Doze) | A + R$ 825,00 |
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | De 13 (Treze) a 16 (Dezesseis) | A + R$ 1.100,00 |
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | De 17 (Dezessete) a 20 (Vinte) | A + R$ 1.375,00 |
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | De 21 (Vinte e um) a 24 (Vinte e quatro) | A + R$ 1.650,00 |
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | De 25 (Vinte e cinco) a 28 (Vinte e oito) | A + R$ 1.925,00 |
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | De 29 (Vinte e nove) a 32 (Trinta e dois) | A + R$ 2.200,00 |
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | De 33 (Trinta e três) a 50 (Cinquenta) | A + R$ 3.437,50 |
+> | 1. | Coleta e Transporte de Resíduos Sólidos não Perigosos. | A | Acima de 50 (Cinquenta) | A + R$ 6.875,00 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | Até 4 (Quatro) | B + R$ 275,00 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | De 5 (Cinco) a 8 (Oito) | B + R$ 343,75 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | De 9 (Nove) a 12 (Doze) | B + R$ 618,75 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | De 13 (Treze) a 16 (Dezesseis) | B + R$ 893,75 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | De 17 (Dezessete) a 20 (Vinte) | B + R$ 1.168,75 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | De 21 (Vinte e um) a 24 (Vinte e quatro) | B + R$ 1.443,75 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | De 25 (Vinte e cinco) a 28 (Vinte e oito) | B + R$ 1.718,75 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | De 29 (Vinte e nove) a 32 (Trinta e dois) | B + R$ 1.993,75 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | De 33 (Trinta e três) a 50 (Cinquenta) | B + R$ 2.268,75 |
+> | 2. | Coleta e Transporte de Resíduos Vegetais e da Construção Civil. | B | Acima de 50 (Cinquenta) | B + R$ 3.437,50 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | Até 4 (Quatro) | C + R$ 275,00 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | De 5 (Cinco) a 8 (Oito) | C + R$ 550,00 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | De 9 (Nove) a 12 (Doze) | C + R$ 825,00 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | De 13 (Treze) a 16 (Dezesseis) | C + R$ 1.100,00 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | De 17 (Dezessete) a 20 (Vinte) | C + R$ 1.375,00 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | De 21 (Vinte e um) a 24 (Vinte e quatro) | C + R$ 1.650,00 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | De 25 (Vinte e cinco) a 28 (Vinte e oito) | C + R$ 1.925,00 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | De 29 (Vinte e nove) a 32 (Trinta e dois) | C + R$ 2.200,00 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | De 33 (Trinta e três) a 50 (Cinquenta) | C + R$ 3.437,50 |
+> | 3. | Coleta e Transporte de Resíduos Sólidos Perigosos. | C | Acima de 50 (Cinquenta) | C + R$ 6.875,00 |
+
+<!-- figura 397d00b2a225 -->
+
+> **[Figura, página 315, descrita em texto a partir da imagem]**
+>
+> Tabela: TABELA I - MODALIDADES DE CREDENCIAMENTO (itens 4 e 5, continuação)
+>
+> | Item | Modalidade | Referência | N. de Veículos | Valor |
+> |---|---|---|---|---|
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | Até 4 (Quatro) | D + R$ 275,00 |
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | De 5 (Cinco) a 8 (Oito) | D + R$ 550,00 |
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | De 9 (Nove) a 12 (Doze) | D + R$ 825,00 |
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | De 13 (Treze) a 16 (Dezesseis) | D + R$ 1.100,00 |
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | De 17 (Dezessete) a 20 (Vinte) | D + R$ 1.375,00 |
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | De 21 (Vinte e um) a 24 (Vinte e quatro) | D + R$ 1.650,00 |
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | De 25 (Vinte e cinco) a 28 (Vinte e oito) | D + R$ 1.925,00 |
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | De 29 (Vinte e nove) a 32 (Trinta e dois) | D + R$ 2.200,00 |
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | De 33 (Trinta e três) a 50 (Cinquenta) | D + R$ 3.437,50 |
+> | 4. | Coleta e Transporte de Resíduos Perigosos de Serviços de Saúde. | D | Acima de 50 (Cinquenta) | D + R$ 6.875,00 |
+> | 5. | Coleta e Transporte de Resíduos Sólidos Recicláveis. | E | A CADA VEÍCULO | E + (R$ 34,38 por veículo) |
+>
+> Nota: O valor da Taxa é a soma do valor correspondente ao pleito de credenciamento, conforme modalidade, mais o valor correspondente ao número de veículos coletores que se pretende credenciar.
 
 101 – 150
 
@@ -13796,367 +12208,37 @@ NOTAS: 1. Em virtude da extensão desta tabela, a mesma não foi transcrita na �
 
 64 423 12.99 01 LOT PQ VERDE 74 408 23.45 74 409 23.45 74 410 23.45 74 411 23.45 9886 RU 01 LOT ROCHA I 71 858 16.58 71 859 16.58 9959 RU 01 LOT SITIO PIRIRITIBA III 44 197 56.80 44 198 56.80 9859 RU 01 LOT VL ESPERANCA 71 131 16.58 9254 RU 01 PARQUE SANTANA I 71 784 16.58 71 785 16.58 71 802 3.24 71 966 16.58 71 988 16.58 71 990 3.24 71 995 16.58 71 996 16.58 71 1025 16.58 71 1325 16.58 9679 RU 01 PQ SAO MATEUS 71 827 16.58 10489 RU 02 (CJ GUARARAPES) 56 319 117.58 8214 RU 02 (CJ JARDIM MESSEJANA) 65 299 13.25 65 302 13.25 65 303 13.25 9158 RU 02 (CJ RES VILA VERDE) 71 748 16.58 71 749 16.58 9632 RU 02 (ESPLANADA CASTELAO III) 62 324 22.61 11117 RU 02 (GRENVILLE) 64 504 20.79 64 505 20.79 11309 RU 02 (LOT BAIRRO NOVO) 69 292 9.26 69 293 9.26 69 294 9.26 10380 RU 02 (LOT BOA VENTURA) 71 130 16.58 71 131 16.58 9556 RU 02 (LOT CIDADE SUL) 60 50 22.43 60 203 32.08 60 204 32.08 60 205 32.08 60 220 32.08 60 224 32.08 60 225 32.08 60 233 32.08 60 309 48.16 60 310 48.16 60 311 48.16 60 312 48.16 60 313 48.16 60 314 32.08 60 316 48.16 9953 RU 02 (LOT EXPEDIC I) 68 499 35.41 68 502 35.41 68 505 35.41 68 507 35.41 68 510 35.41 68 512 35.41 68 514 35.41 68 515 35.41 68 519 35.41 68 526 35.41 9976 RU 02 (LOT RECREIO TROPICAL) 58 226 11.28 58 227 11.28 10582 RU 02 (LOT VILA RICA) 62 414 22.61 62 415 22.61 62 416 22.61 62 417 22.61 62 418 22.61 10934 RU 02 (LOTEAMENTO PARQUE VERDE) 74 2 23.45 74 404 23.45 74 405 23.45 74 408 23.45 74 409 23.45 74 410 23.45 10451 RU 02 (LOTEAMENTO STO EMILIO) 71 952 8.65 71 953 8.65 71 956 8.65 71 957 8.65 10534 RU 02 (LOTEAMENTO URUCUTUBA) 50 159 9.93 10232 RU 02 (MUTIRAO RENASCER) 72 494 16.58 72 495 12.74 9810 RU 02 (PLAN ARACAPE 71 1 3.24 71 846 16.58 71 847 16.58 10408 RU 02 (RES APOLO I) 68 295 24.80 11828 RU 02 (RESIDENCIAL MARAPONGA) 43 134 37.86 43 135 37.86 9326 RU 02 ALPHA PARK 64 239 5.15 50172 R 02 C (CID JD GLEBA C) 66 176 28.19 66 177 28.19 66 178 28.19 66 181 37.62 66 183 37.62 10324 AV 02 DE MAIO (CJ JARDIM UNIAO) 68 468 17.67 11405 RU 02 GJ NOVO HORIZONTE 72 29 16.58 11714 RU 02 H (CIDADE JARDIM FORTALEZA) 66 137 37.62 66 138 37.62 10099 RU 02 LOT ALTO DA BOA VISTA 65 338 13.25 65 339 13.25 65 340 13.25 65 341 13.25 9755 RU 02 LOT DEDE BRASIL 45 199 16.02 45 203 16.02 -----------------------------------------------------------------------------------10943 RU
 
-VARIAÇÃO DO FATOR DE EDIFICAÇÃO
-
-Choça/ Barraco (Tipo 1)
-
-Casa (Tipo 2)
-
-Apartamento (Tipo 3)
-
-Apartament o Cobertura (Tipo 4)
-
-Sala (Tipo 5)
-
-Conjunto Salas (Tipo 6)
-
-Loja (Tipo 7)
-
-Sobreloja (Tipo 8)
-
-Subsolo (Tipo 9)
-
-Galpão Fechado (Tipo 10)
-
-316 Galpão Aberto (Tipo 11)
-
-Estacionamento Coberto (Tipo 12)
-
-Arquitetura Especial (Tipo 13)
-
-CLASS E
-
-PADRÃO LUXO > 1,39 1,31 A 1,39 1,22 A 1,30
-
-588,24
-
-1.055,8 8
-
-924,09
-
-924,09
-
-614,38
-
-614,38
-
-798,73
-
-614,38
-
-331,75
-
-430,07
-
-213,76
-
-331,75
-
-924,09
-
-12
-
-471,80
-
-846,89
-
-737,25
-
-737,25
-
-491,48
-
-491,48
-
-638,97
-
-491,48
-
-265,35
-
-344,04
-
-171,97
-
-265,35
-
-737,25
-
-11
-
-377,85
-
-678,23
-
-592,26
-
-592,26
-
-393,17
-
-393,17
-
-511,14
-
-393,17
-
-213,76
-
-275,18
-
-137,55
-
-213,76
-
-592,26
-
-10
-
-PADRÃO ALTO 1,13 A 1,21 1,04 A 1,12 0,95 A 1,03
-
-302,26
-
-542,59
-
-474,27
-
-474,27
-
-314,51
-
-314,51
-
-407,90
-
-314,51
-
-169,52
-
-221,14
-
-108,03
-
-169,52
-
-474,27
-
-240,96
-
-432,55
-
-378,44
-
-378,44
-
-253,08
-
-253,08
-
-326,78
-
-253,08
-
-135,09
-
-176,86
-
-88,38
-
-135,09
-
-378,44
-
-193,95
-
-348,19
-
-245,68
-
-302,25
-
-201,46
-
-201,46
-
-262,90
-
-201,46
-
-108,03
-
-140,02
-
-68,73
-
-108,03
-
-302,25
-
-PADRÃO NORMAL 0,86 A 0,94 0,77 A 0,85 0,68 A 0,76
-
-155,14
-
-219,87
-
-196,56
-
-243,22
-
-162,12
-
-162,12
-
-208,83
-
-162,12
-
-85,93
-
-112,97
-
-56,45
-
-85,93
-
-243,22
-
-122,47
-
-179,56
-
-157,20
-
-194,09
-
-130,20
-
-130,20
-
-167,04
-
-130,20
-
-68,73
-
-90,83
-
-44,18
-
-68,73
-
-194,09
-
-97,98
-
-139,23
-
-125,28
-
-154,78
-
-103,15
-
-103,15
-
-132,61
-
-103,15
-
-56,45
-
-71,18
-
-36,76
-
-56,45
-
-154,78
-
-PADRÃO BAIXO 0,59 A 0,67 0,50 A 0,58 ATÉ 0,49
-
-79,55
-
-109,89
-
-81,00
-
-122,80
-
-81,00
-
-81,00
-
-108,03
-
-81,00
-
-44,18
-
-58,88
-
-29,38
-
-44,18
-
-122,80
-
-63,23
-
-87,88
-
-63,82
-
-98,21
-
-63,82
-
-63,82
-
-85,93
-
-63,82
-
-36,76
-
-46,61
-
-22,03
-
-36,76
-
-98,21
-
-50,97
-
-69,56
-
-51,51
-
-78,53
-
-51,51
-
-51,51
-
-68,73
-
-51,51
-
-29,38
-
-36,76
-
-17,12
-
-29,38
-
-78,53
+Página 316
+
+ANEXO X - TABELA DE VALOR UNITÁRIO DE M2 DE EDIFICAÇÃO
+
+(Classificação Arquitetônica - Tipo - Padrão e Valores)
+
+|  | VARIAÇÃO |  | Choça/ Barraco (Tipo 1) | Casa (Tipo 2) | Apartamento (Tipo 3) |  | Apartament |  | Sala (Tipo 5) | Conjunto Salas (Tipo 6) | Loja (Tipo 7) | Sobreloja (Tipo 8) | Subsolo (Tipo 9) | Galpão Fechado (Tipo 10) | Galpão Aberto (Tipo 11) | Estacionamento Coberto (Tipo 12) | Arquitetura Especial (Tipo 13) | CLASS E |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | DO FATOR |  |  |  |  |  | o |  |  |  |  |  |  |  |  |  |  |  |
+|  | DE |  |  |  |  |  | Cobertura |  |  |  |  |  |  |  |  |  |  |  |
+|  | EDIFICAÇÃO |  |  |  |  |  | (Tipo 4) |  |  |  |  |  |  |  |  |  |  |  |
+| PADRÃO LUXO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| &gt; 1,39 |  |  | 588,24 | 1.055,8 8 | 924,09 | 924,09 |  |  | 614,38 | 614,38 | 798,73 | 614,38 | 331,75 | 430,07 | 213,76 | 331,75 | 924,09 | 12 |
+| 1,31 A 1,39 |  |  | 471,80 | 846,89 | 737,25 | 737,25 |  |  | 491,48 | 491,48 | 638,97 | 491,48 | 265,35 | 344,04 | 171,97 | 265,35 | 737,25 | 11 |
+| 1,22 A 1,30 |  |  | 377,85 | 678,23 | 592,26 | 592,26 |  |  | 393,17 | 393,17 | 511,14 | 393,17 | 213,76 | 275,18 | 137,55 | 213,76 | 592,26 | 10 |
+| PADRÃO ALTO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1,13 A 1,21 |  |  | 302,26 | 542,59 | 474,27 | 474,27 |  |  | 314,51 | 314,51 | 407,90 | 314,51 | 169,52 | 221,14 | 108,03 | 169,52 | 474,27 | 9 |
+| 1,04 A 1,12 |  |  | 240,96 | 432,55 | 378,44 | 378,44 |  |  | 253,08 | 253,08 | 326,78 | 253,08 | 135,09 | 176,86 | 88,38 | 135,09 | 378,44 | 8 |
+| 0,95 A 1,03 |  |  | 193,95 | 348,19 | 245,68 | 302,25 |  |  | 201,46 | 201,46 | 262,90 | 201,46 | 108,03 | 140,02 | 68,73 | 108,03 | 302,25 | 7 |
+| PADRÃO NORMAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 0,86 A 0,94 |  |  | 155,14 | 219,87 | 196,56 | 243,22 |  |  | 162,12 | 162,12 | 208,83 | 162,12 | 85,93 | 112,97 | 56,45 | 85,93 | 243,22 | 6 |
+| 0,77 A 0,85 |  |  | 122,47 | 179,56 | 157,20 | 194,09 |  |  | 130,20 | 130,20 | 167,04 | 130,20 | 68,73 | 90,83 | 44,18 | 68,73 | 194,09 | 5 |
+| 0,68 A 0,76 |  |  | 97,98 | 139,23 | 125,28 | 154,78 |  |  | 103,15 | 103,15 | 132,61 | 103,15 | 56,45 | 71,18 | 36,76 | 56,45 | 154,78 | 4 |
+| PADRÃO BAIXO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 0,59 A 0,67 |  |  | 79,55 | 109,89 | 81,00 | 122,80 |  |  | 81,00 | 81,00 | 108,03 | 81,00 | 44,18 | 58,88 | 29,38 | 44,18 | 122,80 | 3 |
+| 0,50 A 0,58 |  |  | 63,23 | 87,88 | 63,82 | 98,21 |  |  | 63,82 | 63,82 | 85,93 | 63,82 | 36,76 | 46,61 | 22,03 | 36,76 | 98,21 | 2 |
+| ATÉ 0,49 |  |  | 50,97 | 69,56 | 51,51 | 78,53 |  |  | 51,51 | 51,51 | 68,73 | 51,51 | 29,38 | 36,76 | 17,12 | 29,38 | 78,53 | 1 |
+
+Regulamento do Código Tributário do Município de Fortaleza -
 
 NOTAS: 1. Os valores constantes nesta tabela são os previstos na Lei n° 8.703, de 30 de abril de 2003, atualizados pelo IPCA-E acumulado no período compreendido entre 1° de janeiro de 2003 e 31 de dezembro de 2014; 2. Conforme o valor venal do imóvel em que os valores forem empregados, no momento do lançamento do IPTU, eles serão majorados pelos respectivos percentuais de reajustes definidos pela Lei Complementar n° 73, de 28 de dezembro de 2009 e pela Lei Complementar n° 155, de 13 de dezembro de 2013.
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-ANEXO X - TABELA DE VALOR UNITÁRIO DE M2 DE EDIFICAÇÃO (Classificação Arquitetônica - Tipo - Padrão e Valores)
 
 ANEXO XI - TABELA DE DISTRITOS DISTRITO 01 - Inicia na confluência das ruas Sena Madureira e rua Pedro Pereira, seguindo por esta até encontrar a rua Senador Pompeu; continuando pela rua Senador Pompeu até o Oceano Atlântico; seguindo por este até encontrar a rua Ipu; seguindo pela rua Ipu até encontrar a rua Conde D’Eu; seguindo por esta até encontrar a rua Sena Madureira; seguindo por esta até encontrar o ponto inicial. DISTRITO 02 - Inicia na confluência da rua Senador Pompeu com a rua Antonio Pompeu, seguindo por esta até encontrar a Av. Imperador; seguindo por esta até encontrar a rua Dr. João Moreira; seguindo deste ponto pelas ruas Dr. João Moreira, Av. Tristão Gonçalves, rua Castro e Silva, rua 24 de Maio, rua Dr. João Moreira, até encontrar a rua Senador Pompeu; seguindo por esta até encontrar o ponto inicial. DISTRITO 03 - Inicia na confluência da rua Antônio Pompeu com a Av. Dom Manuel, seguindo pela rua Antônio Pompeu até encontrar a rua Senador Pompeu; seguindo por esta até encontrar a Rua Pedro Pereira; seguindo por esta até encontrar a rua Sena Madureira, continuando pela rua Sena Madureira até encontrar a rua Conde D’Eu; seguindo por esta até encontrar a rua Rufino de Alencar; seguindo por esta até encontrar a Av. Dom Manuel; seguindo por esta até encontrar o ponto inicial. DISTRITO 04 - Inicia na confluência da Av. Imperador com a Av. Duque de Caxias, seguindo por esta até encontrar a Av. José Bastos; seguindo por esta até encontrar a rua Jacinto de Matos; seguindo por esta até encontrar o Oceano Atlântico; seguindo por este até encontrar a rua Senador Pompeu; seguindo por esta até encontrar a rua Dr. João Moreira, seguindo deste ponto pelas ruas Dr. João Moreira, rua 24 de Maio, rua Castro e Silva, Av. Tristão Gonçalves, rua Dr. João Moreira até encontrar a Av. do Imperador; seguindo por esta até encontrar o ponto inicial. DISTRITO 05 - Inicia na confluência das ruas Carlos Vasconcelos com Tenente Benévolo, seguindo por esta até encontrar uma pequena deflexão; depois encontrando a rua Rufino de Alencar, seguindo por esta até encontrar a rua Conde D’Eu, seguindo por esta até encontrar a rua Ipu e por esta até o Oceano Atlântico; seguindo por este até a rua Carlos Vasconcelos, seguindo por esta até encontrar o ponto inicial. DISTRITO 06 - Inicia na confluência da rua Senador Pompeu com a Av. 13 de maio, seguindo por esta até encontrar a rua Caio Carlos; seguindo por esta até encontrar a Av. José Bastos; seguindo por esta até encontrar a Av. Duque de Caxias; seguindo por esta até encontrar a Av. Imperador; seguindo por esta até a rua Antônio Pompeu; seguindo por esta até a rua Senador Pompeu; seguindo por esta até o ponto inicial. DISTRITO 07 - Inicia na confluência da rua Carlos Vasconcelos com a Av. Heráclito Graça, seguindo por esta até encontrar a Av. Dom Manoel, seguindo por esta rua até a rua Tenente Benévolo, seguindo por esta até encontrar a rua Carlos Vasconcelos, seguindo por esta até encontrar o ponto inicial. DISTRITO 08 - inicia na confluência da Av. José Bastos com a Av. Jovita Feitosa; seguindo por esta até encontrar a rua Dom Lino; seguindo por esta até encontrar a rua Eretides Martins; seguindo por esta até encontrar a Av. Sargento Hermínio, seguindo por esta até encontrar a Av. José Bastos, seguindo por esta até encontrar o ponto inicial. DISTRITO 09 - inicia na confluência da Av. Des. Moreira com a Av. Santos Dumont, seguindo por esta até encontrar com a rua Carlos Vasconcelos; seguindo por esta até o Oceano Atlântico (Av. Beira Mar); seguindo por este até encontrar a Av. Des. Moreira; seguindo por esta até o ponto inicial.
 
@@ -14212,93 +12294,30 @@ DISTRITO 72 - Inicia na confluência da Av. Expedicionários com o limite do Mun
 
 DISTRITO 71 - inicia na confluência da estrada da Pajuçara com o limite do Município de Maracanaú, seguindo por este até a Av. Gen. Osório de Paiva, seguindo por esta até a rua Luiz Vieira, seguindo por esta até a rua Padre Rodolfo, seguindo por esta até alcançar a rua 21 de Abril, seguindo por esta até a Estrada de Ferro, seguindo por esta até alcançar a Av. Venefrido de Melo, seguindo por esta até a rua do Asfalto, que se prolonga como estrada da Pajuçara, e por esta até o ponto inicial.
 
-64
+| ANEXO XII - FÓRMULA DE CÁLCULO DO IPTU E FATORES 1. FÓRMULA DE CÁLCULO DO VALOR VENAL DO IPTU | Regulamento do Código Tributário do Município de Fortaleza - Página 326 |
+| --- | --- |
+| 64 Vv = {[0.8415814466 x (At x Tp x Tp) x At] x Fi x Vt x Fl} + (Au x Ve x Fd) |  |
 
-Vv = {[0.8415814466 x
+Onde: Vv – Valor Venal Vt – Valor metro quadrado do terreno Fl – Fator correção do lote Au – Área edificada da unidade Ve – Valor do metro quadrado da edificação At – Área do terreno Tp – Testada principal Au – Área edificada da unidade Ae – Área total edificada Fd – Fator de Depreciação Fi – Fração Ideal Se Au &gt; 0 e Ae &gt; 0  Fi = (Au / Ae)
 
-(At x Tp x Tp) x At] x Fi x Vt x Fl} + (Au x Ve x Fd)
+2. FATOR DE DEPRECIAÇÃO
 
-Onde: Vv – Valor Venal Vt – Valor metro quadrado do terreno Fl – Fator correção do lote Au – Área edificada da unidade Ve – Valor do metro quadrado da edificação At – Área do terreno Tp – Testada principal Au – Área edificada da unidade Ae – Área total edificada Fd – Fator de Depreciação Fi – Fração Ideal Se Au > 0 e Ae > 0  Fi = (Au / Ae) 2. FATOR DE DEPRECIAÇÃO Depreciação (%)
-
-Fator de Depreciação (Fd)
-
-Menor ou igual a 5
-
-00
-
-1,00
-
-Maior que 5 e menor ou igual a 10
-
-05
-
-0,95
-
-Maior que 10 e menor ou igual a 15
-
-10
-
-0,90
-
-Maior que 15 e menor ou igual a 20
-
-15
-
-0,85
-
-Maior que 20 e menor ou igual a 25
-
-20
-
-0,80
-
-Maior que 25 e menor ou igual a 30
-
-25
-
-0,75
-
-Maior que 30 e menor ou igual a 35
-
-30
-
-0,70
-
-Maior que 35 e menor ou igual a 40
-
-35
-
-0,65
-
-Maior que 40 e menor ou igual a 45
-
-40
-
-0,60
-
-Maior que 45 e menor ou igual a 50
-
-45
-
-0,55
-
-Acima de 50
-
-50
-
-0,50
-
-Faixa em anos
+| Faixa em anos | Depreciação (%) |  | Fator de Depreciação |  |
+| --- | --- | --- | --- | --- |
+|  |  |  | (Fd) |  |
+| Menor ou igual a 5 | 00 | 1,00 |  |  |
+| Maior que 5 e menor ou igual a 10 | 05 | 0,95 |  |  |
+| Maior que 10 e menor ou igual a 15 | 10 | 0,90 |  |  |
+| Maior que 15 e menor ou igual a 20 | 15 | 0,85 |  |  |
+| Maior que 20 e menor ou igual a 25 | 20 | 0,80 |  |  |
+| Maior que 25 e menor ou igual a 30 | 25 | 0,75 |  |  |
+| Maior que 30 e menor ou igual a 35 | 30 | 0,70 |  |  |
+| Maior que 35 e menor ou igual a 40 | 35 | 0,65 |  |  |
+| Maior que 40 e menor ou igual a 45 | 40 | 0,60 |  |  |
+| Maior que 45 e menor ou igual a 50 | 45 | 0,55 |  |  |
+| Acima de 50 | 50 | 0,50 |  |  |
 
 3. FATOR DE VERTICALIZAÇÃO DE PRÉDIOS COM ELEVADOR FVCE = 1 + (0,005 x (Ad - 1))
-
-326
-
-1. FÓRMULA DE CÁLCULO DO VALOR VENAL DO IPTU
-
-Regulamento do Código Tributário do Município de Fortaleza - Página
-
-ANEXO XII - FÓRMULA DE CÁLCULO DO IPTU E FATORES
 
 FVSE = 1 - (0,005 x (Ad - 1)) Onde Ad = Número do andar 5. FATOR DE CORREÇÃO DO LOTE (FL = Soma dos pesos / 12) Pesos: Situação do lote: 1) 2) 3) 4) 5) 6)
 
@@ -14512,78 +12531,54 @@ Regulamento do Código Tributário do Município de Fortaleza - Página
 
 13.12. Cilos de armazenagem; 13.13. Rodoviárias; 13.14. Portos e aeroportos; 13.15. Estádios e ginásios e demais complexos esportivos; 13.16. Casas de shows; 13.17. Aquário; 13.18. Clubes recreativos, autódromos, kartódromos e congêneres; 13.19. Centros de convenção e demais locais de espetáculos, eventos e feiras.
 
-Dados do Cadastro Imobiliário Dados do CUB Classe dos VALOR Tipologias Número de %Valor Projetos Padrão de 2 Fatores (R$/M ) Construtivas Pavimentos M2 Construtivos (PC) Acabamento de CUB Edificação Choca ou Barraco Projeto de Interesse (Tipo 1) 1 1 a 12 1 Social (PIS) X Casa (Tipo 2)
+| ANEXO XV - TABELA DE CORRELAÇÃO ENTRE O CADASTRO IMOBILIÁRIO E O CUSTO UNITÁRIO BÁSICO DA CONSTRUÇÃO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Regulamento do Código Tributário do Município de Fortaleza - Página 337 |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Dados do Cadastro Imobiliário |  |  |  |  |  |  |  |  |  | Dados do CUB |  |  |  |  |  |  |  |  |  |
+| Tipologias Construtivas |  |  | Número de Pavimentos |  | Classe |  | %Valor M2 |  |  | Projetos Construtivos (PC) |  |  | Padrão de Acabamento |  |  |  |  |  |  |  |
+|  |  |  |  |  | dos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | Fatores |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | Edificação |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Choca ou Barraco |  | 1 | 1 a 12 |  |  | 1 |  |  |  | Projeto de Interesse |  | - |  |  |  |  |  |  |  |
+|  | (Tipo 1) |  |  |  |  |  |  |  |  |  | Social (PIS) |  |  |  |  |  | X |  |  |  |
+| Casa (Tipo 2) |  |  | 1 | 1 a 4 |  |  | 1 |  |  | Residência Unifamiliar (R-1) |  |  | Baixo |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+|  |  |  | 1 | 5 a 8 |  |  | 1 |  |  |  |  |  | Normal |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+|  |  |  | 1 | 9 a 12 |  |  | 1 |  |  |  |  |  | Alto |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+| Apartamento (Tipo 3) |  |  | 2 a 4 | 1 a 6 |  |  | 1 |  |  | Prédio Popular (PP- 4) |  |  | Baixo |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+|  |  |  |  | 7 a 12 |  |  | 1 |  |  |  |  |  | Normal |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+|  |  |  | 5 a 8 | 1 a 4 |  |  | 1 |  |  | Residência Multifamiliar (R-8) |  |  | Baixo |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+|  |  |  |  | 5 a 8 |  |  | 1 |  |  |  |  |  | Normal |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+|  |  |  |  |  | 9 a 12 |  |  | 1 |  |  |  |  |  | Alto |  |  | X |  |  |  |
+|  | Apartamento |  | &gt; 8 |  | 1 a 6 |  |  | 1 |  | Residência Multifamiliar (R-16) |  |  |  | Normal |  |  | X |  |  |  |
+|  | (Tipo 3) e |  |  | 7 a 12 |  |  | 1 |  |  |  |  |  | Alto |  |  |  |  |  |  |  |
+|  | Apartamento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Cobertura (Tipo 4) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+|  | Loja (Tipo 7) e |  | - | 1 a 6 |  |  | 1 |  |  | Comercial Andares Livres (CAL-8) |  |  | Normal |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+|  | Arquitetura |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | especial (Tipo 13) |  |  |  | 7 a 12 |  |  | 1 |  |  |  |  |  | Alto |  |  | X |  |  |  |
+| Sala (Tipo 5), Conjunto de Salas (Tipo 6) e Sobreloja (Tipo 8) |  |  | 1 a 8 |  | 1 a 6 |  |  | 1 |  |  | Comercial Salas e |  |  | Normal |  |  | X |  |  |  |
+|  |  |  |  |  | 7 a 12 |  |  | 1 |  |  | Lojas (CAL-8) |  |  | Alto |  |  | X |  |  |  |
+|  |  |  | &gt; 8 |  | 1 a 6 |  |  | 1 |  |  | Comercial Salas e |  |  | Normal |  |  | X |  |  |  |
+|  |  |  |  |  | 7 a 12 |  |  | 1 |  |  | Lojas (CSL-16) |  |  | Alto |  |  | X |  |  |  |
+|  | Galpão Fechado |  | - | 1 a 12 |  |  | 1 |  |  | Galpão Industrial (GI) |  |  | - |  |  | X |  |  |  |  |
+|  | (Tipo 10) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Galpão Aberto |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | (Tipo 11) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Galpão Industrial |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | (Tipo 12) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Subsolo (Tipo 8) |  |  | - | 1 a 12 |  |  | 0,5 |  |  | X |  |  | - |  |  | X |  |  |  |  |
 
-1a4
-
-5a8
-
-9 a 12
-
-1a6
-
-7 a 12
-
-1a4
-
-5a8
-
-9 a 12 1a6
-
-1 1
-
-7 a 12
-
-1a6
-
-7 a 12 1a6 7 a 12 1a6 7 a 12
-
-1 1 1 1 1
-
-1 a 12
-
-1 a 12
-
-0,5
-
-2a4 Apartamento (Tipo 3) 5a8 Apartamento (Tipo 3) e Apartamento Cobertura (Tipo 4) Loja (Tipo 7) e Arquitetura especial (Tipo 13) Sala (Tipo 5), Conjunto de Salas (Tipo 6) e Sobreloja (Tipo 8) Galpão Fechado (Tipo 10) Galpão Aberto (Tipo 11) Galpão Industrial (Tipo 12) Subsolo (Tipo 8)
-
->8
-
-1a8 >8
-
-Residência Unifamiliar (R-1) Prédio Popular (PP4) Residência Multifamiliar (R-8)
-
-Residência Multifamiliar (R-16) Comercial Andares Livres (CAL-8) Comercial Salas e Lojas (CAL-8) Comercial Salas e Lojas (CSL-16) Galpão Industrial (GI)
-
-Baixo
-
-Normal
-
-Alto
-
-Baixo
-
-Normal
-
-Baixo
-
-Normal
-
-Alto Normal
-
-X X
-
-Alto
-
-Normal
-
-Alto Normal Alto Normal Alto
-
-X X X X X
+| VALOR |  |
+| --- | --- |
+| (R$/M2) |  |
+| CUB |  |
 
 Observação: X – É a variável a ser indenizada conforme normas da Subseção VI, da Seção II, do Capítulo II, do Título I, do Livro Terceiro deste Regulamento.
-
-337 Regulamento do Código Tributário do Município de Fortaleza - Página
-
-ANEXO XV - TABELA DE CORRELAÇÃO ENTRE O CADASTRO IMOBILIÁRIO E O CUSTO UNITÁRIO BÁSICO DA CONSTRUÇÃO

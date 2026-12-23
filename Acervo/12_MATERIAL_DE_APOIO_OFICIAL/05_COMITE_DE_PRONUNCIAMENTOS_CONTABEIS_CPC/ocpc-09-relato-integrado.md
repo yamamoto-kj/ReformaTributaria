@@ -22,21 +22,54 @@ palavras_chave:
 
 # OCPC 09 - Relato Integrado
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS ORIENTAÇÃO TÉCNICA CPC 09 RELATO INTEGRADO
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Correlação à Estrutura Conceitual Básica do Relato Integrado, elaborada pelo Internacional Integrated Reporting Council (IIRC) SUMÁRIO
+ORIENTAÇÃO TÉCNICA CPC 09
 
-Item
+RELATO INTEGRADO
 
-SITUAÇÃO E PRINCÍPIOS GERAIS
+Correlação à Estrutura Conceitual Básica do Relato Integrado, elaborada pelo
 
-1–6
+Internacional Integrated Reporting Council (IIRC)
 
-PARTE I – INTRODUÇÃO 1. UTILIZAÇÃO DA ORIENTAÇÃO A. Definição de Relato Integrado B. Objetivo da Orientação C. Propósito e usuários do Relato Integrado D. Abordagem baseada em princípios E. Formato do Relato Integrado e relação com outras informações F. Aplicação da presente Orientação G. Responsabilidade pelo Relato Integrado 2. CONCEITOS FUNDAMENTAIS A. Introdução B. Geração de valor para a organização e para terceiros C. Capitais D. Processo de geração de valor PARTE II – O RELATO INTEGRADO 3. PRINCÍPIOS DE ORIENTAÇÃO A. Foco estratégico e orientação para o futuro B. Conectividade de Informações C. Relação com as partes interessadas (stakeholders) D. Materialidade (relevância) E. Concisão F. Confiabilidade e completude G. Uniformidade e comparabilidade 4. ELEMENTOS DE CONTEÚDO A. Visão geral da organização e de seu ambiente externo B. Governança C. Modelo de negócios D. Riscos e oportunidades E. Estratégia e alocação de recursos F. Desempenho G. Perspectiva H. Base para elaboração e apresentação I. Orientações gerais sobre o Relato Integrado
+| SUMÁRIO | Item |
+| --- | --- |
+| SITUAÇÃO E PRINCÍPIOS GERAIS | 1 – 6 |
+| PARTE I – INTRODUÇÃO |  |
+| 1. UTILIZAÇÃO DA ORIENTAÇÃO |  |
+| A. Definição de Relato Integrado | 1.1 – 1.2 |
+| B. Objetivo da Orientação | 1.3 – 1.6 |
+| C. Propósito e usuários do Relato Integrado | 1.7 – 1.8 |
+| D. Abordagem baseada em princípios | 1.9 – 1.11 |
+| E. Formato do Relato Integrado e relação com outras informações | 1.12 – 1.16 |
+| F. Aplicação da presente Orientação | 1.17 – 1.19 |
+| G. Responsabilidade pelo Relato Integrado | 1.20 – 1.21 |
+| 2. CONCEITOS FUNDAMENTAIS | 2.1 |
+| A. Introdução | 2.2 – 2.3 |
+| B. Geração de valor para a organização e para terceiros | 2.4 – 2.9 |
+| C. Capitais | 2.10 – 2.19 |
+| D. Processo de geração de valor | 2.20 – 2.29 |
+| PARTE II – O RELATO INTEGRADO |  |
+| 3. PRINCÍPIOS DE ORIENTAÇÃO | 3.1 – 3.2 |
+| A. Foco estratégico e orientação para o futuro | 3.3 – 3.5 |
+| B. Conectividade de Informações | 3.6 – 3.9 |
+| C. Relação com as partes interessadas (stakeholders) | 3.10 – 3.16 |
+| D. Materialidade (relevância) | 3.17 – 3.35 |
+| E. Concisão | 3.36 – 3.38 |
+| F. Confiabilidade e completude | 3.39 – 3.53 |
+| G. Uniformidade e comparabilidade | 3.54 – 3.57 |
+| 4. ELEMENTOS DE CONTEÚDO | 4.1 – 4.3 |
+| A. Visão geral da organização e de seu ambiente externo | 4.4 – 4.7 |
+| B. Governança | 4.8 – 4.9 |
+| C. Modelo de negócios | 4.10 – 4.22 |
+| D. Riscos e oportunidades | 4.23 – 4.26 |
+| E. Estratégia e alocação de recursos | 4.27 – 4.29 |
+| F. Desempenho | 4.30 – 4.33 |
+| G. Perspectiva | 4.34 – 4.39 |
+| H. Base para elaboração e apresentação | 4.40 – 4.48 |
+| I. Orientações gerais sobre o Relato Integrado | 4.49 – 4.62 |
 
-1.1 – 1.2 1.3 – 1.6 1.7 – 1.8 1.9 – 1.11 1.12 – 1.16 1.17 – 1.19 1.20 – 1.21 2.1 2.2 – 2.3 2.4 – 2.9 2.10 – 2.19 2.20 – 2.29
-
-3.1 – 3.2 3.3 – 3.5 3.6 – 3.9 3.10 – 3.16 3.17 – 3.35 3.36 – 3.38 3.39 – 3.53 3.54 – 3.57 4.1 – 4.3 4.4 – 4.7 4.8 – 4.9 4.10 – 4.22 4.23 – 4.26 4.27 – 4.29 4.30 – 4.33 4.34 – 4.39 4.40 – 4.48 4.49 – 4.62 1
+1
 
 GLOSSÁRIO APÊNDICE A – SUMÁRIO DAS EXIGÊNCIAS APÊNDICE B - LISTA DE FIGURAS
 
@@ -321,5 +354,26 @@ Modelo de negócios 4.10 O Relato Integrado deve responder à pergunta: Qual é 
 36
 
 APÊNDICE B – LISTA DE FIGURAS Figura 1: Valor gerado para a organização e para terceiros:
+
+<!-- figura 21deff5900ec -->
+
+> **[Figura, página 37, descrita em texto a partir da imagem]**
+>
+> Diagrama: valor criado para a organização e para os outros
+>
+> Elipse grande "Valor criado para os outros" contendo uma elipse menor "Valor criado para a organização". Três setas de mão dupla ligam as duas: "Atividades", "Relacionamentos" e "Interações".
+
+<!-- figura 719ec2b1d511 -->
+
+> **[Figura, página 37, descrita em texto a partir da imagem]**
+>
+> Diagrama: Figura 2 - O processo de geração de valor
+>
+> - Entradas à esquerda (seis capitais): Financeiro, Manufaturado, Intelectual, Humano, Social e Relacionamento, Natural. Convergem para "Insumos".
+> - Centro: "Missão e Visão"; círculo com "Governança", "Riscos e Oportunidades", "Estratégia e Alocação de Recursos", "Desempenho", "Perspectiva"; faixa "Modelo de Negócio": Insumos → Atividades de Negócio (Processamento) → Produtos e Serviços → Resultado.
+> - Saídas à direita: os mesmos seis capitais (Financeiro, Manufaturado, Intelectual, Humano, Social e Relacionamento, Natural).
+> - Uma seta de retorno vai das saídas de volta às entradas.
+> - Tudo dentro do "Ambiente Externo".
+> - Abaixo, seta do tempo: "Criação (preservação/redução) de Valor ao longo do tempo".
 
 37

@@ -378,33 +378,19 @@ Regras de divulgação 141. O CPC salienta que regras específicas de divulgaç�
 
 Orientação Técnica OCPC 01 – Entidades de Incorporação Imobiliária 142. O CPC lembra a emissão dessa Orientação especialmente dirigida a esses tipos de entidades, aprovada pela Deliberação CVM nº. 561/08 e Resolução CFC nº. 1.154/09, também de vigência obrigatória para a partir de 2008.
 
-Nova classificação do balanço 143. O CPC lembra que a classificação do balanço foi alterada a partir de 2008, sendo a seguinte, conforme a Lei nº. 6.404/76 (das Sociedades por Ações), após as alterações introduzidas pela Lei nº. 11.638/07 e pela Medida Provisória nº. 449/08, e após os Pronunciamentos emitidos por este CPC até 31 de dezembro de 2008, com itemização maior no Patrimônio Líquido: ATIVO
+Nova classificação do balanço 143. O CPC lembra que a classificação do balanço foi alterada a partir de 2008, sendo a seguinte, conforme a Lei nº. 6.404/76 (das Sociedades por Ações), após as alterações introduzidas pela Lei nº. 11.638/07 e pela Medida Provisória nº. 449/08, e após os Pronunciamentos emitidos por este CPC até 31 de dezembro de 2008, com itemização maior no Patrimônio Líquido:
 
-PASSIVO + PATRIMÔNIO LÍQUIDO
+| ATIVO | PASSIVO + PATRIMÔNIO LÍQUIDO |
+| --- | --- |
+| Ativo Circulante | Passivo Circulante |
+| Ativo Não-Circulante | Passivo Não-Circulante |
+| Realizável a Longo Prazo | Patrimônio Líquido |
+| Investimento | Capital Social |
+| Imobilizado | (-) Gastos com Emissão de Ações |
+| Intangível | Reservas de Capital |
+|  | Opções Outorgadas Reconhecidas |
 
-Ativo Circulante
-
-Passivo Circulante
-
-Ativo Não-Circulante
-
-Passivo Não-Circulante
-
-Realizável a Longo Prazo
-
-Patrimônio Líquido
-
-Investimento
-
-Capital Social
-
-Imobilizado
-
-(-) Gastos com Emissão de Ações
-
-Intangível
-
-Reservas de Capital Opções Outorgadas Reconhecidas 30
+30
 
 OCPC_02
 

@@ -5056,6 +5056,23 @@ Outros créditos
 
 11.6. Recibo de Entrega
 
+<!-- figura d1d1087fa18b -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Recibo de Entrega de Arquivo, Convênio XX/03
+>
+> Cabeçalho: "Governo do Estado de xxxxxxxxxxxx", "Secretaria de Estado xxxxxxxxxxxxxxxxxxxxxxx", "Recibo de Entrega de Arquivo - Convênio XX/03".
+>
+> - A. CONTRIBUINTE: Razão Social, Inscrição Estadual, Endereço, CNPJ, Bairro, Município, CEP, UF.
+> - B. ARQUIVO MESTRE DE DOCUMENTO FISCAL: Qtde de registros, Nome do Arquivo, Código de Autenticação Digital do Arquivo, Status, Qtde de NF canceladas, Data emissão 1ª NF, Data emissão última NF, Número da 1ª NF, Número da última NF; Somatórios: Valor Total; Valor da Base de Cálculo ICMS; Valor do ICMS; Operações Isentas e Não Tributadas; Outros Valores.
+> - C. ARQUIVO ITEM DE DOCUMENTO FISCAL: mesmos campos de identificação do item B; Somatórios: Valor Total; Descontos e Redutores; Acréscimos e Despesas Acessórias; Valor da Base de Cálculo ICMS; Valor do ICMS; Operações Isentas e Não Tributadas; Outros Valores.
+> - D. ARQUIVO DESTINATÁRIO DE DOCUMENTO FISCAL: Qtde de registros, Nome do Arquivo, Código de Autenticação Digital do Arquivo, Status.
+> - E. TERMO DE ACORDO: "A integridade das informações digitais contidas nos arquivos eletrônicos, relacionados neste recibo, é assegurada através de vinculação de Códigos de Autenticação Digital obtidos através do uso do algoritmo hash MD5 (Message Digest 5), de domínio público, que conhecemos e aceitamos, sem qualquer ressalvas, como meio válido de comprovação de integridade." Nome, Data, Cargo, Assinatura, Telefone, e-mail.
+> - F. RECEBIMENTO: Ocorrência (caixas: arquivos consistentes; arquivos inconsistentes; sujeito a verificação posterior; outras ocorrências, relatar), Local e Data, Assinatura e Carimbo.
+>
+> Rodapé: "Recibo v.beta 2003.00".
+
 11.7. MD5 - Message Digest 5
 
 11.7.1. O MD5 é um algoritmo projetado por Ron Rivest da RSA Data Security e é de domínio público. A função do algoritmo é produzir uma chave de codificação digital (hash code) de 128 bits, para uma mensagem (cadeia de caracteres) de entrada de qualquer tamanho. A chave de codificação digital é utilizada basicamente para a validação da integridade dos dados e assinaturas digitais.

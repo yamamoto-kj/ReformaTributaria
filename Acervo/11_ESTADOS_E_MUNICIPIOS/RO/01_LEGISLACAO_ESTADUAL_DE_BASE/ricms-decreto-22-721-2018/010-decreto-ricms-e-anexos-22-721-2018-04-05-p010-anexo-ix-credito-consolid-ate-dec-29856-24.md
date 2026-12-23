@@ -198,39 +198,47 @@ a) cópia do livro Registro de Inventário preenchido conforme previsto no Anexo
 
 b) demonstrativo previsto no Anexo VIII;
 
+c)
+
 c) nota fiscal de entrada emitida para transferência do crédito, na qual deverá constar o exato valor a ser transferido para o Conta Corrente de Créditos Fiscais.
 
-**Art. 6º.** O processo será distribuído a AFTE para emissão de relatório conclusivo sobre a formalidade do processo e do direito ao crédito fiscal, adotando as seguintes medidas:
+Art. 6º. O processo será distribuído a AFTE para emissão de relatório conclusivo sobre a formalidade do processo e do direito ao crédito fiscal, adotando as seguintes medidas:
 
-I - análise e verificação da autenticidade dos documentos fiscais que deram origem a crédito;
+I - análise e verificação da autenticidade dos documentos fiscais que deram origem a crédito; II - lançamento no SITAFE do valor do crédito fiscal autorizado, quando existir, sujeito ao posterior deferimento, sem efeito vinculante, pelo Delegado Regional da Receita Estadual;
 
-II - lançamento no SITAFE do valor do crédito fiscal autorizado, quando existir, sujeito ao posterior deferimento, sem efeito vinculante, pelo Delegado Regional da Receita Estadual;
-
-III - realizar anotação em controle mantido pela DRRE quanto ao resultado da análise relativamente a cada documento fiscal do sujeito passivo, objeto de solicitação de transferência;
+|  | III - realizar anotação em controle mantido pela DRRE quanto ao resultado da análise relativamente |  |
+| --- | --- | --- |
+| a cada documento fiscal do sujeito passivo, objeto de solicitação de transferência; |  |  |
 
 IV - lavratura de Auto de Infração para aplicação da penalidade cabível, em relação aos créditos fiscais apropriados indevidamente, quando for o caso;
 
 V - encaminhamento do processo para a autoridade competente para homologação.
 
-**Art. 7°** A autorização para utilização desvinculada da conta gráfica compete ao Delegado Regional da Receita Estadual da circunscrição do contribuinte, ao Gerente de Fiscalização e ao Coordenador-Geral da Receita Estadual, obedecendo os limites de alçada previstos nas alíneas “b”, “c” e “d” do inciso I do § 2° do art. 101 do Anexo XII deste Regulamento. (NR dada pelo Dec. 27351, de 20.07.22 - efeitos a partir de 21.07.22) Redação Original: Art. 7º. A autorização para utilização desvinculada da conta gráfica compete à autoridade a ser definida em norma específica para homologar o crédito.
+| Art. 7° | A autorização para utilização desvinculada da conta gráfica compete ao Delegado Regional |  |
+| --- | --- | --- |
+| da Receita Estadual da circunscrição do contribuinte, ao Gerente de Fiscalização e ao Coordenador-Geral |  |  |
+| da Receita Estadual, obedecendo os limites de alçada previstos nas alíneas “b”, “c” e “d” do inciso I do § |  |  |
+| 2° do art. 101 do Anexo XII deste Regulamento. |  | (NR dada pelo Dec. 27351, de 20.07.22 - efeitos a |
 
-**Art. 8°** Compete à Autoridade Administrativa de que trata o art. 7° a decisão do processo e, no caso de: (NR dada pelo Dec. 27351, de 20.07.22 - efeitos a partir de 21.07.22) Redação anterior: Art. 8°. Compete ao Delegado Regional a decisão do processo e, no caso de: (NR dada pelo Dec. 25447/20 – efeitos a partir de 13.10.2020) Redação original: Art. 8º. Compete ao Delegado regional, no caso de:
+partir de 21.07.22)
 
-I - deferimento da transferência, o registro no SITAFE;
+| Redação Original: Art. 7º. A autorização para utilização desvinculada da conta gráfica compete à |  |
+| --- | --- |
+| autoridade a ser definida em norma específica para homologar o crédito. |  |
 
-II - indeferimento, a devolução do processo à origem, mediante despacho justificativo.
+Art. 8° Compete à Autoridade Administrativa de que trata o art. 7° a decisão do processo e, no caso de: (NR dada pelo Dec. 27351, de 20.07.22 - efeitos a partir de 21.07.22)
 
-**Art. 9º.** Após as providências indicadas nos artigos anteriores, a Agência de Rendas, de posse do processo, tomará as seguintes providências, conforme o caso:
+| Redação anterior: Art. 8°. Compete ao Delegado Regional a decisão do processo e, no caso de: |  |
+| --- | --- |
+| (NR dada pelo Dec. 25447/20 – efeitos a partir de 13.10.2020) |  |
 
-I - dará ciência da decisão ao contribuinte;
+Redação original: Art. 8º. Compete ao Delegado regional, no caso de: I - deferimento da transferência, o registro no SITAFE; II - indeferimento, a devolução do processo à origem, mediante despacho justificativo. Art. 9º. Após as providências indicadas nos artigos anteriores, a Agência de Rendas, de posse do processo, tomará as seguintes providências, conforme o caso:
 
-II - devolverá os documentos fiscais originais que deram origem ao crédito fiscal, se for o caso;
+I - dará ciência da decisão ao contribuinte; II - devolverá os documentos fiscais originais que deram origem ao crédito fiscal, se for o caso; III - encaminhará para arquivamento. Art. 10. Para liquidar débitos fiscais na forma prevista neste Capítulo, o contribuinte deverá apresentar, na unidade de atendimento de sua circunscrição, independentemente do pagamento de taxa, requerimento dirigido ao Agente de Rendas onde deverão constar os números dos DARE que se pretende liquidar.
 
-III - encaminhará para arquivamento.
+7
 
-**Art. 10.** Para liquidar débitos fiscais na forma prevista neste Capítulo, o contribuinte deverá apresentar, na unidade de atendimento de sua circunscrição, independentemente do pagamento de taxa, requerimento dirigido ao Agente de Rendas onde deverão constar os números dos DARE que se pretende liquidar. 7
-
-**§ 1º.** Para liquidação de débito desvinculada de conta gráfica, diretamente na conta de crédito, o interessado apresentará o Certificado de Crédito, o qual será baixado contra o DARE a ser liquidado.
+1º.** Para liquidação de débito desvinculada de conta gráfica, diretamente na conta de crédito, o interessado apresentará o Certificado de Crédito, o qual será baixado contra o DARE a ser liquidado.
 
 **§ 2º.** Caso o DARE ainda não esteja disponível no conta corrente do contribuinte, o mesmo será gerado na Agência de Rendas de seu domicílio.
 

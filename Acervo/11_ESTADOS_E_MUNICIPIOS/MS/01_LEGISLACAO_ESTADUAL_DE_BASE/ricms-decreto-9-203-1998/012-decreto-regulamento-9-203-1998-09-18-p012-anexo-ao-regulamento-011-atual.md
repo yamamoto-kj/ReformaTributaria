@@ -174,6 +174,23 @@ Redação vigente até 22.10.2003.
 
 Modelo previsto no art.12 deste Anexo
 
+<!-- figura c2c0280adbce -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Auto de Infração Simplificado (MS)
+>
+> - Cabeçalho: ESTADO DE MATO GROSSO DO SUL, SECRETARIA DE ESTADO DE RECEITA E CONTROLE; AUTO DE INFRAÇÃO SIMPLIFICADO N. 00000000; Circunscrição Fiscal, Data, Hora.
+> - CONTRIBUINTE: Nome ou Razão Social; Endereço (rua, av., praça, etc.), Número, Complemento; Bairro/Distrito, Município, U.F., CEP, Fone; CNPJ/CPF, Cadastro ICMS.
+> - SÓCIO, GERENTE OU DIRETOR: Nome; Endereço, Número, Complemento; Bairro/Distrito, Município, U.F., CEP; CNPJ/CPF, Identidade RG N., Órgão Emissor, U.F.
+> - Descrição do Fato (campo livre).
+> - Enquadramento Legal: Infração, Penalidade.
+> - Cálculo da Multa: Quant. UFERMS ou Valor da Operação ou Prestação; Percentual ou Valor da UFERMS; Valor da Multa em R$.
+> - Intimação: "Fica o contribuinte intimado a recolher o valor da multa acima no prazo de vinte dias contados da ciência deste auto de infração, na repartição fiscal ou na agência bancária credenciada, do seu domicílio fiscal, ou a apresentar, no mesmo prazo e na referida repartição fiscal, impugnação a esta exigência fiscal."
+> - Fiscal de Rendas, Matrícula, Assinatura.
+> - Contribuinte ou Representante Legal, Cargo, Data, Assinatura.
+> - Para uso do órgão preparador: Processo Número, Data do Registro, Nome do Funcionário Encarregado, Matrícula.
+
 Secretaria de Estado de Receita e Controle
 
 http://www.sefaz.ms.gov.br

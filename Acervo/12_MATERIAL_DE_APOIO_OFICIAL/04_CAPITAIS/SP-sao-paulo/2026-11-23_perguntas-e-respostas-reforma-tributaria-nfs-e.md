@@ -31,6 +31,19 @@ A emissão de Notas Fiscais de Serviços – NFS-e será alterada no município 
 
 Sim. A Reforma Tributária irá impactar a emissão de notas fiscais de serviços na medida em que será necessário incorporar as informações relativas aos novos tributos. Isso exigirá adaptações nos sistemas de emissão de NFS-e para contemplar a nova estrutura tributária que estará em vigência a partir de 01 de janeiro de 2026.
 
+<!-- figura 3850dcc9943a -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fluxo: NFS-e paulistana até o ambiente nacional
+>
+> 1. **Emissor NFS-e Paulistana:** a emissão da NFS-e continua ocorrendo por meio do sistema da NFS-e do município de São Paulo. O contribuinte deve preencher corretamente os novos campos, relacionados aos novos tributos. A NFS-e emitida conterá as informações relativas ao ISS e aos novos tributos. A apuração do ISS não sofrerá alterações.
+> 2. → **Rotina de conversão para layout Nacional:** após a emissão, a NFS-e é processada pelo Sistema Paulistano de forma a adequar o layout ao padrão nacional da NFS-e. Este processamento é feito logo após a emissão.
+> 3. → **Envio para Ambiente de Dados Nacional (ADN):** após a conversão a NFS-e é enviada para o Ambiente de Dados Nacional (ADN), via WebService. Será possível consultar esta nota no Sistema Nacional, utilizando um ID gerado na emissão da nota (campo novo).
+> 4. → **Plataforma do Comitê Gestor do IBS/RFB:** os dados necessários são encaminhados para os ambientes tecnológicos do IBS e da CBS.
+>
+> *Observação: o diagrama apresentado foi baseado nas definições existentes até o momento, podendo sofrer alterações.
+
 O município de São Paulo manterá o emissor próprio de notas fiscais, ou seja, as empresas estabelecidas neste município continuarão a utilizar a NFS-e através do sistema municipal atualmente disponível, seja no endereço eletrônico (https://nfe.prefeitura.sp.gov.br/login.aspx) ou na forma de emissão via WebService,. Entretanto, o layout de emissão será alterado para incorporar os novos campos relacionados ao IBS e à CBS. Nesse contexto, a partir de 01 de janeiro de 2026, a emissão da NFS-e deverá ser realizada com campos adicionais relacionados à tributação do IBS e da CBS e, para que ocorra a apuração dos novos tributos, a Prefeitura de São Paulo fará o envio das informações ao ambiente de dados nacional (ADN).
 
 A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (ISS) publicaram, no dia 2 de dezembro de 2025, a orientações sobre a entrada em vigor da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) a partir de 1º de janeiro de 2026. Confira as orientações clicando neste link.

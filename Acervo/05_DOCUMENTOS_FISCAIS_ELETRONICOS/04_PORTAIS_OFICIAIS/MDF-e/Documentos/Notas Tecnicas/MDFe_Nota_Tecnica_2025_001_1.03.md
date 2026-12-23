@@ -1,11 +1,11 @@
 # MDFe_Nota_Tecnica_2025_001_1.03
 
-> Conversão automática do PDF original `MDFe_Nota_Tecnica_2025_001_1.03.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_Nota_Tecnica_2025_001_1.03.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2025.001
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2025.001
 
 Altera Schema e regras de validação do MDFe
 
@@ -53,9 +53,9 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2025.001 v1.03
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -87,27 +87,27 @@ Esta Nota Técnica visa adequar o leiaute e as regras de validação do MDFe
 
 2 Regras solicitadas pela ANTT
 
-Obrig. 301 Rej. Rejeição: O NCM do produto predominante da carga lotação deve ser informado
-
 F55a Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CTe globalizado (tpEmit=3) ou Transportador Próprio que informou o Tipo de Transportador (tpEmi=2 com tag tpTransp informada) e MDFe possuir apenas um DF-e transportado no grupo infDoc: O campo NCM do grupo produto predominante deverá ser informado
 
-Obrigt. 302 Rej. Rejeição: As informações de pagamento devem ser informadas para carga lotação
+Obrig. 301 Rej. Rejeição: O NCM do produto predominante da carga lotação deve ser informado
 
 F55b Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CTe globalizado (tpEmit=3) ou Transportador Próprio que informou o Tipo de Transportador (tpEmi=2 com tag tpTransp informada) e MDFe possuir apenas um DF-e transportado no grupo infDoc:
 
-O grupo de informações do pagamento deve ser informado (infPag)
+Obrigt. 302 Rej. Rejeição: As informações de pagamento devem ser informadas para carga lotação
 
-Facult 303 Rej. Rejeição: Dados Bancários e de pagamento devem ser informados para TAC e equiparado a TAC
+O grupo de informações do pagamento deve ser informado (infPag)
 
 F113a Se modal rodoviário, informado RNTRC (do emitente ou do proprietário) no caso de TAC ou Equiparado a TAC (ver cadastro do RNTRC da ANTT) os grupos de informações bancárias (infBanc) e de pagamento (infPag) devem ser informados.
 
-Facult 304 Rej. Rejeição: CIOT deve ser informado para TAC e equiparado a TAC
+Facult 303 Rej. Rejeição: Dados Bancários e de pagamento devem ser informados para TAC e equiparado a TAC
 
 F113b Se modal rodoviário, informado RNTRC (do emitente ou do proprietário) no caso de TAC ou Equiparado a TAC (ver cadastro do RNTRC da ANTT) o grupo infCIOT deve ser informado
 
+Facult 304 Rej. Rejeição: CIOT deve ser informado para TAC e equiparado a TAC
+
 3 Alteração no leiaute do MDFe
 
-Produto Predominante  A tag Tipo de Carga do grupo produto predominante do MDFe (prodPred/tpCarga) passa a aceitar
+Produto Predominante A tag Tipo de Carga do grupo produto predominante do MDFe (prodPred/tpCarga) passa a aceitar
 
 também o valor 12 – Granel Pressurizada, ficando com as seguintes opções:
 
@@ -142,13 +142,34 @@ Página 4 / 7
 
 Projeto Manifesto Eletrônico de Documentos Fiscais NT 2025.001 v1.03
 
-Tag nCompra  A tag nCompra do grupo vale pedágio no schema do modal rodoviário passa a ter a seguinte definição:
+Tag nCompra A tag nCompra do grupo vale pedágio no schema do modal rodoviário passa a ter a seguinte definição:
 
 “Identificador do vale pedagio obrigatório – IDVPO.
 
-Descrição do infPag e Comp  Os grupos infPag e Comp do leuaite do modal rodoviário passam a ter a seguinte definição,
+Descrição do infPag e Comp Os grupos infPag e Comp do leuaite do modal rodoviário passam a ter a seguinte definição,
 
 respectivamente: “Informações do pagamento do contrato” e “Componentes do pagamento do contrato”
+
+<!-- figura b30db278176e -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Diagrama: Parte do grupo `infANTT` / `infPag` do MDF-e (Informações do Pagamento do Contrato)
+>
+> Recorte da árvore, cortada em cima e embaixo. Setas vermelhas apontam para as descrições de `infPag` e de `Comp`, que agora falam em "Contrato".
+>
+> - `infANTT` (opcional): Grupo de informações para Agência Reguladora. Entre os filhos:
+>   - `infPag` (opcional, `0..∞`): Informações do Pagamento do Contrato. Entre os filhos, em ordem (os primeiros e os últimos estão cortados na figura):
+>     - escolha, um destes:
+>       - `CPF`: Número do CPF do responsável pelo pgto
+>       - `CNPJ`: Número do CNPJ do responsável pelo pgto
+>       - `idEstrangeiro`: Identificador do responsável pelo pgto em caso de ser estrangeiro
+>     - `Comp` (`1..∞`): Componentes do Pagamentoi do Contrato. Filhos em ordem:
+>       - `tpComp` (destacado em cinza): Tipo do Componente
+>       - `vComp`: Valor do componente
+>       - `xComp` (opcional): Descrição do componente do tipo Outros
+>     - `vContrato`: Valor Total do Contrato
+>     - `indAltoDesemp` (opcional): Indicador de operação de transporte de alto desempenho
 
 Tipo Componente do Pagamento
 
@@ -170,7 +191,7 @@ Observação: esta alteração afeta os leiautes do modal rodoviário e dos even
 
 de alteração do pagamento do serviço de transporte
 
-Tipo de Vale Pedágio  A tag tipo do vale pedágio (valePed/disp/tpValePed) passa a aceitar os seguintes valores:  01 - TAG; 04 - Leitura de placa (pela placa de identificação veicular)  Os valores 02 (cupom) e 03 (cartão) deixam de ser aceitos.
+Tipo de Vale Pedágio A tag tipo do vale pedágio (valePed/disp/tpValePed) passa a aceitar os seguintes valores: 01 - TAG; 04 - Leitura de placa (pela placa de identificação veicular) Os valores 02 (cupom) e 03 (cartão) deixam de ser aceitos.
 
 Página 5 / 7
 
@@ -179,13 +200,50 @@ Página 5 / 7
 
 Projeto Manifesto Eletrônico de Documentos Fiscais NT 2025.001 v1.03
 
-Campo CIOT  A tag CIOT do grupo infCIOT passa a ser opcional (cardinalidade 0-1)
+Campo CIOT A tag CIOT do grupo infCIOT passa a ser opcional (cardinalidade 0-1)
 
-Campo MMSI no modal Aquaviário  Criação do campo Maritime Mobile Service Identify (MMSI) opcional de tamanho 9 aceitando apenas
+<!-- figura b4e7669290bf -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infCIOT` do MDF-e com `CIOT` opcional
+>
+> Uma seta vermelha aponta para `CIOT`, destacado em cinza e desenhado como opcional (caixa tracejada).
+>
+> - `infCIOT` (opcional, `0..∞`): Dados do CIOT. Filhos em ordem:
+>   - `CIOT` (opcional): Código Identificador da Operação de Transporte
+>   - escolha, um destes:
+>     - `CPF`: Número do CPF responsável pela geração do CIOT
+>     - `CNPJ`: Número do CNPJ responsável pela geração do CIOT
+
+Campo MMSI no modal Aquaviário Criação do campo Maritime Mobile Service Identify (MMSI) opcional de tamanho 9 aceitando apenas
 
 números no schema do modal aquaviário. Obs: Futuramente será obrigatório por regra de
 
 validação
+
+<!-- figura 88d1217a1818 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `aquav` (modal aquaviário) do MDF-e com o novo campo `MMSI`
+>
+> - `aquav`: Informações do modal Aquaviário. Filhos em ordem:
+>   - `irin`: Irin do navio sempre deverá ser informado
+>   - `tpEmb`: Código do tipo de embarcação
+>   - `cEmbar`: Código da embarcação
+>   - `xEmbar`: Nome da embarcação
+>   - `nViag`: Número da Viagem
+>   - `cPrtEmb`: Código do Porto de Embarque
+>   - `cPrtDest`: Código do Porto de Destino
+>   - `prtTrans` (opcional): Porto de Transbordo
+>   - `tpNav` (opcional): Tipo de Navegação
+>   - `infTermCarreg` (opcional, `0..5`): Grupo de informações dos terminais de carregamento. (tem filhos não mostrados)
+>   - `infTermDescarreg` (opcional, `0..5`): Grupo de informações dos terminais de descarregamento. (tem filhos não mostrados)
+>   - `infEmbComb` (opcional, `0..30`): Informações das Embarcações do Comboio (tem filhos não mostrados)
+>   - `infUnidCargaVazia` (opcional, `0..∞`): Informações das Undades de Carga vazias (tem filhos não mostrados)
+>   - `infUnidTranspVazia` (opcional, `0..∞`): Informações das Undades de Transporte vazias (tem filhos não mostrados)
+>   - `MMSI` (opcional; destacado em azul): Maritime Mobile Service Identify
 
 Página 6 / 7
 
@@ -224,6 +282,6 @@ A expressão regular que define a tag cStat dos schemas de retorno de todos os s
 
 suportar até códigos com 4 dígitos.
 
-Nova expressão regular para o tipo TStat do arquivo Tipos Geral: [0-9]{3,4}  A expressão regular do QR Code também seguirá essa regra de formação na parte da chave de acesso.
+Nova expressão regular para o tipo TStat do arquivo Tipos Geral: [0-9]{3,4} A expressão regular do QR Code também seguirá essa regra de formação na parte da chave de acesso.
 
 Página 7 / 7

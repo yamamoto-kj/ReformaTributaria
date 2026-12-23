@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2026_002-v1.01
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2026_002-v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2026_002-v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2026.002 – Reforma Tributária do Consumo
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2026.002 – Reforma Tributária do Consumo
 
 Versão 1.01 de 16 de julho de 2026
 
@@ -41,20 +41,20 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção 1.00  Obrigatoriedade do preenchimento dos campos da RTC 01/07/2026 03/08/2026
 
-| 1.00  Campo da inscrição SUFRAMA do emitente para operações ALC 03/08/2026 31/08/2026  Atualização de regras de validação  Regras da CBS com alíquota zero  Antecipação de Pagamento 1.01  Alteração da data de exigência do preenchimento dos campos da RTC Implantada Implementação futura |  |  Campo da inscrição SUFRAMA do emitente para operações ALC |  | 03/08/2026 | 31/08/2026 |
+| 1.00 1.01 Implantada Implementação futura |  |  Campo da inscrição SUFRAMA do emitente para operações ALC |  | 03/08/2026 | 31/08/2026 |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  Atualização de regras de validação |  |  |  |
 |  |  |  Regras da CBS com alíquota zero |  |  |  |
 |  |  |  Antecipação de Pagamento |  |  |  |
 |  |  |  Alteração da data de exigência do preenchimento dos campos da RTC |  |  |  |
 
-futura Observação: Esta NT tem 2 datas, uma para a Regra de Preenchimento dos campos da RTC e outra para o restante das definições desta NT
+Observação: Esta NT tem 2 datas, uma para a Regra de Preenchimento dos campos da RTC e outra para o restante das definições desta NT
 
 1 Introdução
 
@@ -72,7 +72,7 @@ Esta NT é aplicável a CTe / CTe Simplificado (mod. 57) e CTe OS (mod. 67)
 
 |  | # |  |  | Regra de Validação |  |  |  | Aplic. |  |  | cStat |  | Efeito |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 001 | 001 |  |  | Não informado grupo de imposto IBS e CBS (grupo: |  |  | Obrig. | Obrig. |  | 310 | 310 |  | Rej. |  | Rejeição: IBS / CBS não informado |  |
+|  | 001 |  |  | Não informado grupo de imposto IBS e CBS (grupo: |  |  |  | Obrig. |  |  | 310 |  | Rej. |  | Rejeição: IBS / CBS não informado |  |
 |  |  |  |  | imp/IBSCBS) |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | HOMOLOGAÇÃO: 01/07/2026 |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | PRODUÇÃO: implementação futura |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -81,21 +81,21 @@ Esta NT é aplicável a CTe / CTe Simplificado (mod. 57) e CTe OS (mod. 67)
 
 3 Campos do grupo IBS/CBS
 
-| # | Campo | Ele | Pai |  | Tipo | Ocor. | Ocor. | Tam. | Tam. | Descrição/Observação |  |  |
+| # | Campo | Ele | Pai |  | Tipo |  | Ocor. |  | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| # | IBSCBS | G | imp | imp | - | 0-1 | 0-1 | - | - | Grupo de informações da Tributação IBS/CBS |  |  |
+| # | IBSCBS | G |  | imp | - |  | 0-1 |  | - | Grupo de informações da Tributação IBS/CBS |  |  |
 | 1 CST E IBSCBS N 1-1 3 Código da Situação Tributária do IBS/CBS |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2 cClassTrib E IBSCBS N 1-1 6 Código da Classificação Tributária do IBS/CBS |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3 indDoacao E IBSCBS N 0-1 1 Informar quando doação |  |  |  |  |  |  |  |  |  |  |  |  |
-| 4 | gIBSCBS | G | IBSCBS |  | - | 0-1 | 0-1 | - | - | Grupo de informações específicas do IBS/CBS |  |  |
+| 4 | gIBSCBS | G | IBSCBS |  | - |  | 0-1 |  | - | Grupo de informações específicas do IBS/CBS |  |  |
 | 5 vBC E gIBSCBS N 1-1 13,2 Valor da Base de cálculo comum a IBS/CBS |  |  |  |  |  |  |  |  |  |  |  |  |
-| 6 | gIBSUF | G | gIBSCBS |  | - | 1-1 | 1-1 | - | - |  | Grupo de informações do IBS/CBS de competência |  |
+| 6 | gIBSUF | G | gIBSCBS |  | - |  | 1-1 |  | - |  | Grupo de informações do IBS/CBS de competência |  |
 |  |  |  |  |  |  |  |  |  |  |  | das Unidades Federadas |  |
 | 7 pIBSUF E gIBSUF N 1-1 3,2/3,4 Alíquota do IBS Estadual |  |  |  |  |  |  |  |  |  |  |  |  |
-| 8 | gDif | G | gIBSUF |  | - | 0-1 | 0-1 | - | - | Grupo de campos do diferimento |  |  |
+| 8 | gDif | G | gIBSUF |  | - |  | 0-1 |  | - | Grupo de campos do diferimento |  |  |
 | 9 pDif E gDif N 1-1 3,2/3,4 Percentual de diferimento |  |  |  |  |  |  |  |  |  |  |  |  |
 | 10 vDif E gDif N 1-1 13,2 Valor do diferimento |  |  |  |  |  |  |  |  |  |  |  |  |
-| 11 | gDevTrib | G | gIBSUF |  | - | 0-1 | 0-1 | - | - | Grupo de informações da devolução de tributos |  |  |
+| 11 | gDevTrib | G | gIBSUF |  | - |  | 0-1 |  | - | Grupo de informações da devolução de tributos |  |  |
 
 Página 3 / 12
 
@@ -185,16 +185,32 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 4 Novo campo Inscrição Suframa do Emitente
 
-| # | Campo | Ele | Pai | Tipo | Ocor. | Ocor. | Tam. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai | Tipo |  | Ocor. |  | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 ISUFEmit E Emit C 0-1 8-9 Informar o número do Cadastro do emitente na Suframa. Campo obrigatório nas operações que se beneficiam de incentivos fiscais existentes nas áreas sob controle da SUFRAMA com alíquota zero da CBS referente aos arts. 451 e 466 da LC 214/25. |  |  |  |  |  |  |  |  |  |
 
-# Regra de Validação Aplic. cStat Efeito Mensagem
+<!-- figura 69047f368c7c -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `emit` com o novo campo `ISUFEmit`
+>
+> Uma seta vermelha aponta para `ISUFEmit`. Os outros campos estão borrados de propósito na figura; os nomes abaixo com `[?]` são a leitura mais provável.
+>
+> - `emit`: Identificação do Emitente do documento fiscal. Filhos em ordem:
+>   - `CNPJ` [?]: CNPJ do emitente [?]
+>   - `IE` [?]: Inscrição Estadual do emitente [?]
+>   - `IEUFDest` [?] (opcional): Inscrição Estadual Virtual do emitente na UF de Destino da partilha (IE Virtual) [?]
+>   - `CRT` [?]: Código do Regime Tributário [?]
+>   - `xNome` [?]: Razão social ou Nome do emitente [?]
+>   - `xFant` [?] (opcional): Nome fantasia do emitente [?]
+>   - `enderEmit` [?]: Endereço do emitente [?]
+>   - `ISUFEmit` (opcional; novo, destacado em azul): Inscrição do emitente da Suframa
 
 |  | # |  |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  | Efeito |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 001 Se Inscrição do emitente na SUFRAMA (emit/ISUFemit) Obrig. 1015 Rej. Rejeição: Município do Emitente não pertence à informada: área incentivada - CBS - Município do Emitente (tag:emit/cMun) diferente de: ZFM: 1302603-Manaus, 1303569-Rio Preto da Eva, 1301902-Itacoatiara ALC: 1304062-Tabatinga (AM), 1600303-Macapá (AP), 1600600-Santana (AP), 1100106-Guajará-Mirim (RO), 1400100-Boa Vista (RR), 1400159-Bonfim (RR), 1200104-Brasileia (AC), 1200252-Epitaciolândia (AC), 1200203-Cruzeiro do Sul (AC) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 002 Se inscrição do emitente na SUFRAMA Obrig. 1016 Rej. Rejeição: Inscrição do emitente na Suframa com (emit/ISUFemit) informada: dígito verificador inválido - Validar inscrição com dígito verificador inválido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 001 Se Inscrição do emitente na SUFRAMA (emit/ISUFemit) informada: - Município do Emitente (tag:emit/cMun) diferente de: ZFM: 1302603-Manaus, 1303569-Rio Preto da Eva, 1301902-Itacoatiara ALC: 1304062-Tabatinga (AM), 1600303-Macapá (AP), 1600600-Santana (AP), 1100106-Guajará-Mirim (RO), 1400100-Boa Vista (RR), 1400159-Bonfim (RR), 1200104-Brasileia (AC), 1200252-Epitaciolândia (AC), 1200203-Cruzeiro do Sul (AC) Obrig. 1015 Rej. Rejeição: Município do Emitente não pertence à área incentivada - CBS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 002 Se inscrição do emitente na SUFRAMA (emit/ISUFemit) informada: - Validar inscrição com dígito verificador inválido Obrig. 1016 Rej. Rejeição: Inscrição do emitente na Suframa com dígito verificador inválido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 6 / 12
 
@@ -207,7 +223,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 |  | # |  |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 001 | 001 |  |  | Se informado grupo de Devolução do IBS da UF |  | Obrig. | Obrig. |  | 1017 | 1017 |  | Rej. | Rej. |  | Rejeição: Grupo de devolução não permitido para este modelo de DFe | Rejeição: Grupo de devolução não permitido para |  |
+|  | 001 |  |  | Se informado grupo de Devolução do IBS da UF |  |  | Obrig. |  |  | 1017 |  |  | Rej. |  |  | Rejeição: Grupo de devolução não permitido para |  |
 |  |  |  |  | (gIBSUF/gDevTrib): |  |  |  |  |  |  |  |  |  |  |  | este modelo de DFe |  |
 |  |  |  |  | - Grupo de devolução do IBS da UF informado |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | indevidamente |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -230,7 +246,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 |  | # |  |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 001 | 001 |  |  | VÁLIDA PARA 2026: |  | Obrig. | Obrig. |  | 326 | 326 |  | Rej. | Rej. |  | Rejeição: Alíquota da CBS inválida | Rejeição: Alíquota da CBS inválida |  |
+|  | 001 |  |  | VÁLIDA PARA 2026: |  |  | Obrig. |  |  | 326 |  |  | Rej. |  |  | Rejeição: Alíquota da CBS inválida |  |
 |  |  |  |  | Se informado grupo CBS (gCBS), a alíquota de CBS |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | deverá ser de 0,90 % para documento com data de |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | emissão no ano de 2026. (Art. 346 da LC 214/25) |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -305,8 +321,8 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 |  |  | Exceção 2: Se o grupo gALCZFMCBS estiver |  |  |  |  |  |  |  |
 |  |  | preenchido, o pCBS deve ser igual a zero. |  |  |  |  |  |  |  |
 |  |  | Observação: Consultar Tabela de Alíquotas da CBS. |  |  |  |  |  |  |  |
-| 003 Se informado gCBS/gALCZFMCBS: Obrig. 1021 Rej. Rejeição: Inscrição do emitente na Suframa não informado Inscrição do emitente na Suframa (tag:emit/ISUFemit) DEVE SER informada |  |  |  |  |  |  |  |  |  |
-| 004 Se informado gCBS/gALCZFMCBS: Obrig. 1022 Rej. Rejeição: Grupo de operações em áreas incentivadas (ALC/ZFM) - CBS (alíquota zero) não Somente aceitar o preenchimento deste grupo se: permitido Para CTe e CTe Simplificado (mod 57): - Município de Início, Fim da Prestação, Emitente e Tomador (se informado e for Pessoa Jurídica) devem pertencer a um município da ZFM OU |  |  |  |  |  |  |  |  |  |
+| 003 Se informado gCBS/gALCZFMCBS: Inscrição do emitente na Suframa (tag:emit/ISUFemit) DEVE SER informada Obrig. 1021 Rej. Rejeição: Inscrição do emitente na Suframa não informado |  |  |  |  |  |  |  |  |  |
+| 004 Se informado gCBS/gALCZFMCBS: Somente aceitar o preenchimento deste grupo se: Para CTe e CTe Simplificado (mod 57): - Município de Início, Fim da Prestação, Emitente e Tomador (se informado e for Pessoa Jurídica) devem pertencer a um município da ZFM OU Obrig. 1022 Rej. Rejeição: Grupo de operações em áreas incentivadas (ALC/ZFM) - CBS (alíquota zero) não permitido |  |  |  |  |  |  |  |  |  |
 
 Página 8 / 12
 
@@ -396,19 +412,28 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 7 Antecipação de Pagamento
 
-| # | Campo | Ele | Pai | Tipo | Ocor. | Ocor. | Tam. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai | Tipo |  | Ocor. |  | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 tpPagAnt E ide N 0-1 1 Tipo Pagamento ou Pagamento Antecipado Informar: 1 - Pagamento Antecipado 3 - Fornecimento com pagamento realizado anteriormente Este campo é opcional e apenas deve ser informado em caso de Antecipação de Pagamento e no CTe de fornecimento associada a esses pagamentos antecipados, demais hipóteses de prestação de serviço sem antecipação não devem preencher. |  |  |  |  |  |  |  |  |  |
 | 2 gPagAntecipado G ide - 0-1 - Grupo de antecipação de pagamento Permite informar apenas quando tpPagAnt=3 |  |  |  |  |  |  |  |  |  |
 | 3 chDFePagAnt E gPagAntecipado C 1-99 44 Chave de acesso do DFe de antecipação de pagamento (com tpPagAnt=1) Referência a DFe emitido anteriormente, referente a pagamento antecipado |  |  |  |  |  |  |  |  |  |
 
+<!-- figura 07d6031c7dd4 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `gPagAntecipado`
+>
+> - `gPagAntecipado` (opcional): Grupo de antecipação de pagamento. Permite informar apenas quando `tpPagAnt=3`. Sequência que se repete `1..99`:
+>   - `chDFePagAnt` (destacado em azul): Chave de acesso do DFe de antecipação de pagamento (com `tpPagAnt=1`)
+
 |  | # |  |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  | Efeito |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 001 Se Tipo de Antecipação de pagamento Obrig. 1026 Rej. Rejeição: Grupo de pagamento antecipado não (tag:ide\tpPagAnt) não estiver informado ou estiver deve ser informado informado e for igual a 1 (Pagamento Antecipado): O grupo gPagAntecipado NÃO DEVE SER Informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 002 Se Tipo de Antecipação de pagamento Obrig. 1027 Rej. Rejeição: Grupo de pagamento antecipado deve ser (tag:ide\tpPagAnt) estiver informado e for igual a 3 informado (Fornecimento com pagamento realizado anteriormente): O grupo gPagAntecipado DEVE SER Informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 003 Se o grupo de antecipação de pagamento (grupo: Obrig 1030 Rej. Rejeição: Chave de acesso do CTe de pagamento ide\gPagAntecipado) estiver informado: antecipado inválida Para cada chave de acesso de CTe informado verificar: - Validar chave de acesso do CTe de Pagamento antecipado Retornar o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chCTe:99999999999999999999999999999999999999 999999] [Motivo: XXXXXXXXXXXX] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 004 Se o grupo de antecipação de pagamento (grupo: Obrig 1031 Rej. Rejeição: CTe de pagamento antecipado inexistente ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar: - Verificar se existe o CTe de Pagamento antecipado. Acesso BD CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 005 Se o grupo de antecipação de pagamento (grupo: Obrig 1032 Rej. Rejeição: CTe de pagamento antecipado com ide\gPagAntecipado) estiver informado: diferença de Chave de Acesso Para cada chave de acesso de CTe informado verificar: [chCTe: 99999999999999999999999999999999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 001 Se Tipo de Antecipação de pagamento (tag:ide\tpPagAnt) não estiver informado ou estiver informado e for igual a 1 (Pagamento Antecipado): O grupo gPagAntecipado NÃO DEVE SER Informado Obrig. 1026 Rej. Rejeição: Grupo de pagamento antecipado não deve ser informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 002 Se Tipo de Antecipação de pagamento (tag:ide\tpPagAnt) estiver informado e for igual a 3 (Fornecimento com pagamento realizado anteriormente): O grupo gPagAntecipado DEVE SER Informado Obrig. 1027 Rej. Rejeição: Grupo de pagamento antecipado deve ser informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 003 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar: - Validar chave de acesso do CTe de Pagamento antecipado Retornar o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chCTe:99999999999999999999999999999999999999 999999] [Motivo: XXXXXXXXXXXX] Obrig 1030 Rej. Rejeição: Chave de acesso do CTe de pagamento antecipado inválida |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 004 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar: - Verificar se existe o CTe de Pagamento antecipado. Acesso BD CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro) Obrig 1031 Rej. Rejeição: CTe de pagamento antecipado inexistente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 005 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar: Obrig 1032 Rej. Rejeição: CTe de pagamento antecipado com diferença de Chave de Acesso [chCTe: 99999999999999999999999999999999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 11 / 12
 
@@ -429,32 +454,32 @@ Retornar a chave de acesso já autorizada, o número do protocolo e data de auto
 
 [[nProt:999999999999999][dhAut:AAAA-MM- DDTHH:MM:SS TZD].
 
-Obrig 1033 Rej. Rejeição: CTe de pagamento antecipado é diferente de Normal ou Substituição
+006 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar: CTe de pagamento antecipado deve ser do tipo Normal ou Substituição.
 
-006 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar:  CTe de pagamento antecipado deve ser do tipo Normal ou Substituição.
+Obrig 1033 Rej. Rejeição: CTe de pagamento antecipado é diferente de Normal ou Substituição
 
 Acessar BD CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro)
 
-Obrig 1034 Rej. Rejeição: CTe de pagamento antecipado deve estar com a situação autorizada (não pode estar cancelado)
+007 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar: - Verificar se o CTe de pagamento antecipado está com Situação: Autorizado o Uso.
 
-007 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar:  - Verificar se o CTe de pagamento antecipado está com Situação: Autorizado o Uso.
+Obrig 1034 Rej. Rejeição: CTe de pagamento antecipado deve estar com a situação autorizada (não pode estar cancelado)
 
 Acesso BD CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro)
 
+008 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar: - Verificar se o CTe de pagamento antecipado foi substituído.
+
 Obrig. 1035 Rej. Rejeição: CTe de pagamento antecipado não pode ter sido substituído
 
-008 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar:  - Verificar se o CTe de pagamento antecipado foi substituído.
+009 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar: - Verificar se o CTe de pagamento antecipado possui tpPagAnt = 1 (Pagamento antecipado).
 
 Obrig. 1039 Rej. Rejeição: CTe referenciado deve ser do tipo de pagamento igual a Pagamento Antecipado
 
-009 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar:  - Verificar se o CTe de pagamento antecipado possui tpPagAnt = 1 (Pagamento antecipado).
+010 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar: - O CNPJ-Base da chave de acesso do CTe de pagamento antecipado deve ser do mesmo CNPJ-Base do emitente do CTe de fornecimento
 
 Obrig. 1020 Rej. Rejeição: CNPJ Base do DFe de antecipação deve ser igual ao CNPJ Base do DFe de fornecimento
 
-010 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: Para cada chave de acesso de CTe informado verificar:  - O CNPJ-Base da chave de acesso do CTe de pagamento antecipado deve ser do mesmo CNPJ-Base do emitente do CTe de fornecimento
+011 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado: - Não aceitar chaves de acesso repetidas dentro do grupo gPagAntecipado
 
 Obrig. 1046 Rej. Rejeição: Chave de acesso de DFe de antecipação repetida no grupo de informações do Pagamento antecipado
-
-011 Se o grupo de antecipação de pagamento (grupo: ide\gPagAntecipado) estiver informado:  - Não aceitar chaves de acesso repetidas dentro do grupo gPagAntecipado
 
 Página 12 / 12

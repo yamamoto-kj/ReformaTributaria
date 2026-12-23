@@ -22,49 +22,26 @@ palavras_chave:
 
 # CPC 35 - Demonstrações Separadas
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 35 (R2) Demonstrações Separadas Correlação às Normas Internacionais de Contabilidade – IAS 27 (IASB - BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 35 (R2)
+
+Demonstrações Separadas
+
+Correlação às Normas Internacionais de Contabilidade – IAS 27 (IASB - BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 3 |
+| DEFINIÇÕES | 4 – 8 |
+| ELABORAÇÃO DAS DEMONSTRAÇÕES SEPARADAS | 9 – 14 |
+| DIVULGAÇÃO | 15 – 17 |
+| DISPOSIÇÕES TRANSITÓRIAS | 18 – 20 |
 
-Item
-
-OBJETIVO
-
-ALCANCE
-
-2–3
-
-DEFINIÇÕES
-
-4–8
-
-ELABORAÇÃO DAS DEMONSTRAÇÕES SEPARADAS
-
-9 – 14
-
-DIVULGAÇÃO
-
-15 – 17
-
-DISPOSIÇÕES TRANSITÓRIAS
-
-18 – 20
-
-Objetivo 1.
-
-O objetivo deste Pronunciamento é estabelecer o tratamento contábil e as divulgações requeridas para investimentos em controladas, em coligadas e em empreendimentos controlados em conjunto, quando da elaboração de demonstrações separadas.
-
-Alcance 2.
-
-Este Pronunciamento deve ser aplicado na contabilização de investimentos em controladas, em coligadas e em empreendimentos controlados em conjunto, sempre quando a entidade investidora eleger, ou for requerida pela legislação local, a apresentar demonstrações separadas.
-
-3.
-
-Este Pronunciamento não determina quais entidades devem elaborar demonstrações separadas. Ele deve ser aplicado sempre que a entidade elaborar demonstrações separadas que devem estar em consonância com os Pronunciamentos Técnicos, Interpretações e Orientações do Comitê de Pronunciamentos Contábeis.
-
-Definições
+Objetivo 1. O objetivo deste Pronunciamento é estabelecer o tratamento contábil e as divulgações requeridas para investimentos em controladas, em coligadas e em empreendimentos controlados em conjunto, quando da elaboração de demonstrações separadas. Alcance 2. Este Pronunciamento deve ser aplicado na contabilização de investimentos em controladas, em coligadas e em empreendimentos controlados em conjunto, sempre quando a entidade investidora eleger, ou for requerida pela legislação local, a apresentar demonstrações separadas. 3. Este Pronunciamento não determina quais entidades devem elaborar demonstrações separadas. Ele deve ser aplicado sempre que a entidade elaborar demonstrações separadas que devem estar em consonância com os Pronunciamentos Técnicos, Interpretações e Orientações do Comitê de Pronunciamentos Contábeis. Definições
 
 4.
 

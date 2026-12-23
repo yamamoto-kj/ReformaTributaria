@@ -1,11 +1,11 @@
 # MDFe_Nota_Tecnica_2022_01_v1.00
 
-> Conversão automática do PDF original `MDFe_Nota_Tecnica_2022_01_v1.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_Nota_Tecnica_2022_01_v1.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2022.001
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2022.001
 
 Adequação do grupo Pagamento, Novos eventos,
 
@@ -56,8 +56,6 @@ Versão Publicação Descrição
 | 1.00 | 02/2022 | Versão inicial da NT |
 | --- | --- | --- |
 
-1.00 02/2022 Versão inicial da NT
-
 Página 3 / 15
 
 
@@ -67,9 +65,9 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2022.001 v1.00
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -165,6 +163,8 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2022.001 v1.00
 | 25 |  | infPag | 2 | Informações do Pagamento do Frete | G |  | 0 - n |  |  |
 | 26 | xNome |  | 3 | Razão social ou Nome do responsável pelo pagamento | E | C | 0 - 1 | 2 - 60 |  |
 
+Utilizar somente no pagamento a prazo
+
 Página 6 / 15
 
 
@@ -196,6 +196,8 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2022.001 v1.00
 | # | ----- X ---- |  | --- | Sequência XML | CE | --- | 1 - 1 |  |  |
 | 45 | codBanco |  | 4 | Número do banco | E | C | 1 - 1 | 3 - 5 |  |
 | 46 | codAgencia |  | 4 | Número da agência bancária | E | C | 1 - 1 | 1 - 10 |  |
+
+adiantamento
 
 Página 7 / 15
 
@@ -270,7 +272,7 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2022.001 v1.00
 
 |  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 1 |  | evPagtoOperMDFe | evPagtoOperMDFe |  | G | G |  | - | - |  | - | - |  | 1-1 | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
+|  | 1 |  |  | evPagtoOperMDFe |  |  | G |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | pagamento da operação de transporte |  |
 | 2 descEvento E evPagtoMDFe C 1-1 24 Pagamento Operação MDF-e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3 nProt E evPagtoMDFe N 1-1 15 Informar o nº do Protocolo de Autorização do MDF-e. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -280,7 +282,7 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2022.001 v1.00
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | pagamento do Frete |  |
 | 6 |  |  | nroViagem |  |  | E |  |  | infViagens |  |  | N |  |  | 1-1 |  |  | 5 |  |  |  | Número de referência da viagem do MDF-e |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | referenciado. |  |
-| 7 |  |  | infPag |  |  | G |  |  | evPagtoMDFe |  |  | - |  |  | 1 - n |  |  |  |  |  | Grupo de Informações dos pgto do MDF-e | Grupo de Informações dos pgto do MDF-e |  |
+| 7 |  |  | infPag |  |  | G |  |  | evPagtoMDFe |  |  | - |  |  | 1 - n |  |  |  |  |  |  | Grupo de Informações dos pgto do MDF-e |  |
 |  | 8 |  |  | xNome |  |  | E |  |  | infPag |  |  | C |  |  | 0 – 1 |  |  | 2 - 60 |  |  | Nome do contratante |  |
 | 9 CPF CE infPag N 1 – 1 11 Número do CPF do contratante do serviço |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 10 CNPJ CE infPag N 1 – 1 14 Número do CNPJ do contratante do serviço |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -307,6 +309,8 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2022.001 v1.00
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | confirmação |  |
 | 25 |  |  | infBanc |  |  | G |  |  | infPag |  |  | - |  |  | 1 – 1 |  |  |  |  |  | Informações bancárias. |  |  |
 
+# ----- X ---- --- Sequência XML CE --- 1 - 1
+
 26 codBanco CE infBanc C 1 – 1 3 - 5 Número do banco
 
 27 codAgencia CE infBanc C 1 – 1 1 – 10 Número da Agência
@@ -326,26 +330,26 @@ Função: evento que deverá permitir ao contratante confirmar o serviço de tra
 
 Autor do Evento: O autor é o contratante do MDF-e.
 
-Código do Tipo de Evento: 110117 (Exige MDF-e)  Schema XML: evConfirmaServMDFe_v9.99.xsd
+Código do Tipo de Evento: 110117 (Exige MDF-e) Schema XML: evConfirmaServMDFe_v9.99.xsd
 
-|  | # |  |  | Campo |  |  | Ele |  |  | _ Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
+|  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HP01 | HP01 |  | evConfirmaServMDFe | evConfirmaServMDFe |  | G | G |  | - | - |  | - | - |  | 1-1 | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
+|  | HP01 |  |  | evConfirmaServMDFe |  |  | G |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | confirmação do serviço de transporte |  |
 | HP02 descEvento E HP01 C 1-1 31 Confirmação Serviço Transporte |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | HP03 nProt E HP01 N 1-1 15 Informar o nº do Protocolo de Autorização do MDFe. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-Validação das Regras Específicas do Evento  # Regra de Validação Aplic. cStat Efeito Mensagem
+Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| K01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (1 até 99) maior que o permitido |  |  |  |  |  |
-| K02 Verificar se número do Protocolo informado Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do número do Protocolo do MDF-e difere do cadastrado |  |  |  |  |  |
+| K01 Verificar se o nSeqEvento é maior que o valor permitido (1 até 99) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| K02 Verificar se número do Protocolo informado difere do número do Protocolo do MDF-e Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
 | K03 Verificar se MDFe já está cancelado. Obrig. 218 Rej. Rejeição: MDFe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
 | K04 Verificar se o MDFe é do modal Rodoviário Obrig. 747 Rej. Rejeição: MDFe deve ser do modal rodoviário para o evento Confirmação da operação de transporte |  |  |  |  |  |
-| K05 Autor do Evento deve ser um dos contratantes Obrig. 748 Rej. Rejeição: Contratante não relacionado no do MDFe MDFe |  |  |  |  |  |
+| K05 Autor do Evento deve ser um dos contratantes do MDFe Obrig. 748 Rej. Rejeição: Contratante não relacionado no MDFe |  |  |  |  |  |
 
-Obrig. 748 Rej. Rejeição: Contratante não relacionado no MDFe  Observação: o controle do número sequencial do evento (nSeq) é feita pelo autor, em caso de duplicidade de eventos com o mesmo número será informado na mensagem de retorno (631) qual autor já utilizou essa numeração. Nesse caso, o autor do evento deverá incrementar o nSeq e fazer nova tentativa. Essa situação poderá ocorrer no caso em que o MDFe que possuir múltiplos contratantes e receber eventos deste tipo de mais de um autor.
+Observação: o controle do número sequencial do evento (nSeq) é feita pelo autor, em caso de duplicidade de eventos com o mesmo número será informado na mensagem de retorno (631) qual autor já utilizou essa numeração. Nesse caso, o autor do evento deverá incrementar o nSeq e fazer nova tentativa. Essa situação poderá ocorrer no caso em que o MDFe que possuir múltiplos contratantes e receber eventos deste tipo de mais de um autor.
 
 Página 11 / 15
 
@@ -364,11 +368,11 @@ Autor do Evento: O autor é o emitente do MDF-e.
 
 Implantação: 06/06/2022
 
-Código do Tipo de Evento: 110118 (Exige MDF-e)  Schema XML: evAlteracaoPagtoServMDFe_v9.99.xsd
+Código do Tipo de Evento: 110118 (Exige MDF-e) Schema XML: evAlteracaoPagtoServMDFe_v9.99.xsd
 
-|  | # |  |  | Campo |  |  | Ele |  |  | _ Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
+|  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HP01 | HP01 |  | evAlteracaoPagtoServMDFe | evAlteracaoPagtoServMDFe |  | G | G |  | - | - |  | - | - |  | 1-1 | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
+|  | HP01 |  |  | evAlteracaoPagtoServMDFe |  |  | G |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | alteração do pagamento do serviço de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | transporte |  |
 | HP02 descEvento E HP01 C 1-1 31 Alteração Pagamento Serviço MDFe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -407,23 +411,23 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2022.001 v1.00
 
 HP27 PIX CE HP04 C 1 – 1 2 - 60 Informar a chave PIX para recebimento do frete. Pode ser email, CPF/ CNPJ (somente números), Telefone com a seguinte formatação (+5599999999999) ou a chave aleatória gerada pela instituição.
 
-Validação das Regras Específicas do Evento  # Regra de Validação Aplic. cStat Efeito Mensagem
+Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| K01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (1 até 99) maior que o permitido |  |  |  |  |  |
-| K02 Verificar se número do Protocolo informado Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do número do Protocolo do MDFe difere do cadastrado |  |  |  |  |  |
+| K01 Verificar se o nSeqEvento é maior que o valor permitido (1 até 99) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| K02 Verificar se número do Protocolo informado difere do número do Protocolo do MDFe Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
 | K03 Verificar se MDFe já está cancelado. Obrig. 218 Rej. Rejeição: MDFe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
 | K04 Verificar se o MDFe é do modal Rodoviário Obrig. 749 Rej. Rejeição: MDFe deve ser do modal rodoviário para o evento de Alteração do Pagamento de MDFe |  |  |  |  |  |
-| K05 Se indicador de pagamento for a prazo Obrig. 724 Rej. Rejeição: Grupo de informações do (tag:indPag=1), o grupo de informações a prazo pagamento a prazo deve ser informado deve ser informado (grupo:infPrazo) |  |  |  |  |  |
-| K06 Se indicador de pagamento for a vista Obrig. 729 Rej. Rejeição: Grupo de informações do (tag:indPag=0), o grupo de informações a prazo pagamento a prazo não deve ser informado NÃO deve ser informado (grupo:infPrazo) |  |  |  |  |  |
-| K07 Se informado grupo de pagamento, rejeitar se Obrig. 727 Rej. Rejeição: CNPJ/CPF do responsável pelo CNPJ/CPF do responsável pelo pagamento pagamento do frete inválido estiver inválido |  |  |  |  |  |
-| K08 Se informado grupo de pagamento, rejeitar se Obrig. 728 Rej. Rejeição: CNPJ da instituição de pagamento CNPJ do IPEF estiver inválido eletrônico do frete inválido |  |  |  |  |  |
-| K09 O somatório dos componentes (tag: Obrig. 746 Rej. Rejeição: A soma dos componentes do infPag/Comp/vComp) deve ser igual ao valor do pagamento deve ser igual ao valor do contrato contrato (tag: infPag/vContrato) Observação: tolerar uma diferença de R$ 0,01 a mais ou a menos |  |  |  |  |  |
-| K10 Se o pagamento estiver informado com Obrig. 735 Rej. Rejeição: Número da parcela inválido pagamento a prazo (tag: indPag=1): [nParcela:999] O número da parcela deve ser informado com três algarismos, sequenciais e consecutivos entre as parcelas (ex: 001, 002, 003) Observação: informar o número da parcela com problema [nParcela: 999] |  |  |  |  |  |
-| K11 Se o pagamento estiver informado com Obrig. 736 Rej. Rejeição: Data de vencimento da parcela pagamento a prazo (tag: indPag=1): menor que a data de emissão [nParcela:999] Nenhuma parcela pode ser anterior a data de emissão do MDF-e Observação: informar o número da parcela com problema [nParcela: 999] |  |  |  |  |  |
-| K12 Se o pagamento estiver informado com Obrig. 737 Rej. Rejeição: Data de vencimento da parcela pagamento a prazo (tag: indPag=1): menor que a data da parcela anterior A data informada em cada parcela deve ser [nParcela: 999] posterior a parcela anterior Observação: informar o número da parcela com problema [nParcela: 999] |  |  |  |  |  |
-| K13 Se o pagamento estiver informado com Obrig. 738 Rej. Rejeição: Somatório do valor das parcelas pagamento a prazo (tag: indPag=1): diferente do valor do contrato O somatório do valor das parcelas (tag: |  |  |  |  |  |
+| K05 Se indicador de pagamento for a prazo (tag:indPag=1), o grupo de informações a prazo deve ser informado (grupo:infPrazo) Obrig. 724 Rej. Rejeição: Grupo de informações do pagamento a prazo deve ser informado |  |  |  |  |  |
+| K06 Se indicador de pagamento for a vista (tag:indPag=0), o grupo de informações a prazo NÃO deve ser informado (grupo:infPrazo) Obrig. 729 Rej. Rejeição: Grupo de informações do pagamento a prazo não deve ser informado |  |  |  |  |  |
+| K07 Se informado grupo de pagamento, rejeitar se CNPJ/CPF do responsável pelo pagamento estiver inválido Obrig. 727 Rej. Rejeição: CNPJ/CPF do responsável pelo pagamento do frete inválido |  |  |  |  |  |
+| K08 Se informado grupo de pagamento, rejeitar se CNPJ do IPEF estiver inválido Obrig. 728 Rej. Rejeição: CNPJ da instituição de pagamento eletrônico do frete inválido |  |  |  |  |  |
+| K09 O somatório dos componentes (tag: infPag/Comp/vComp) deve ser igual ao valor do contrato (tag: infPag/vContrato) Observação: tolerar uma diferença de R$ 0,01 a mais ou a menos Obrig. 746 Rej. Rejeição: A soma dos componentes do pagamento deve ser igual ao valor do contrato |  |  |  |  |  |
+| K10 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1): O número da parcela deve ser informado com três algarismos, sequenciais e consecutivos entre as parcelas (ex: 001, 002, 003) Observação: informar o número da parcela com problema [nParcela: 999] Obrig. 735 Rej. Rejeição: Número da parcela inválido [nParcela:999] |  |  |  |  |  |
+| K11 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1): Nenhuma parcela pode ser anterior a data de emissão do MDF-e Observação: informar o número da parcela com problema [nParcela: 999] Obrig. 736 Rej. Rejeição: Data de vencimento da parcela menor que a data de emissão [nParcela:999] |  |  |  |  |  |
+| K12 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1): A data informada em cada parcela deve ser posterior a parcela anterior Observação: informar o número da parcela com problema [nParcela: 999] Obrig. 737 Rej. Rejeição: Data de vencimento da parcela menor que a data da parcela anterior [nParcela: 999] |  |  |  |  |  |
+| K13 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1): O somatório do valor das parcelas (tag: Obrig. 738 Rej. Rejeição: Somatório do valor das parcelas diferente do valor do contrato |  |  |  |  |  |
 
 Página 13 / 15
 
@@ -438,7 +442,7 @@ Obrig. 739 Rej. Rejeição: Valor do adiantamento não pode ser informado para p
 
 6 Novo Tipo de Autorizador – Site Alternativo
 
-Justificativa  O ambiente de autorização dos documentos fiscais eletrônicos é uma parte importante do processo de
+Justificativa O ambiente de autorização dos documentos fiscais eletrônicos é uma parte importante do processo de
 
 faturamento das empresas e por isso demanda uma constante evolução e garantia de estabilidade,
 
@@ -468,7 +472,7 @@ protocolo com o dígito 2 e na própria sequência numérica do protocolo que se
 
 ambiente.
 
-Alteração na regra de formação Número do Recibo de Lote  O número do Recibo do Lote será gerado pelo Ambiente Autorizador, com a seguinte regra de
+Alteração na regra de formação Número do Recibo de Lote O número do Recibo do Lote será gerado pelo Ambiente Autorizador, com a seguinte regra de
 
 formação:
 
@@ -491,7 +495,7 @@ Página 14 / 15
 
 Projeto Manifesto Eletrônico de Documentos Fiscais NT 2022.001 v1.00
 
-Alteração na regra de formação do número do protocolo  O número do protocolo é gerado pelo Ambiente Autorizador para identificar univocamente as
+Alteração na regra de formação do número do protocolo O número do protocolo é gerado pelo Ambiente Autorizador para identificar univocamente as
 
 transações realizadas de autorização de uso e registro de eventos do MDFe.
 

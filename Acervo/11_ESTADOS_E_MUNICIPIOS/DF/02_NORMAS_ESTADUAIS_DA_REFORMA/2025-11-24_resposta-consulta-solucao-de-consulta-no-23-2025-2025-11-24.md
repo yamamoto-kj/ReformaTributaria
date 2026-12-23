@@ -21,225 +21,50 @@ palavras_chave:
 
 # resposta_consulta nº Solução de Consulta nº 23/2025 (Processo SEI 04044-00038195/2025-53), de 2025-11-24
 
-ANO LIV EDIÇÃO Nº 221
-
-BRASÍLIA - DF, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-AVISO: Esta Edição será acompanhada de Suplemento. SUMÁRIO
-
-PAG.
-
-Poder Legislativo....................................................... Casa Civil................................................................... Secretaria de Estado de Governo...............................
-
-SEÇÃO I
-
-SEÇÃO I SEÇÃO II SEÇÃO III PAG.
-
-PAG.
-
-67
-
-92
-
-67 1
-
-68
-
-92
-
-Secretaria Extraordinária de Relações Internacionais..............................................................
-
-69
-
-Secretaria de Estado de Economia..............................
-
-69
-
-95
-
-Secretaria de Estado de Saúde....................................
-
-71
-
-97
-
-Secretaria de Estado de Educação..............................
-
-75
-
-98
-
-Universidade do Distrito Federal Professor Jorge Amaury Maia Nunes...................................................
-
-75
-
-Secretaria de Estado de Segurança Pública................
-
-21
-
-Secretaria de Estado de Administração Penitenciária.
-
-56
-
-Secretaria de Estado de Transporte e Mobilidade...... Secretaria de Estado de Justiça e Cidadania...............
-
-75
-
-99 100
-
-79 56
-
-Secretaria Extraordinária do Consumidor...................
-
-79
-
-100
-
-81
-
-Secretaria de Estado de Proteção da Ordem Urbanística - DF LEGAL...........................................
-
-81
-
-100
-
-Secretaria de Estado de Obras e Infraestrutura...........
-
-56
-
-82
-
-101
-
-Secretaria de Estado da Mulher..................................
-
-57
-
-83
-
-Desenvolvimento Rural...........................................
-
-57
-
-84
-
-101
-
-Secretaria de Estado de Atendimento à Comunidade.
-
-58
-
-85
-
-102
-
-85
-
-105
-
-Secretaria de Estado da Agricultura, Abastecimento e
-
-Inovação...................................................................... Secretaria de Estado da Família..................................
-
-106
-
-Secretaria de Estado de Comunicação........................
-
-106 58
-
-Secretaria de Estado de Desenvolvimento Social.......
-
-86
-
-106
-
-87
-
-107
-
-Secretaria de Estado de Desenvolvimento Urbano e Habitação....................................................................
-
-62
-
-87
-
-108
-
-Secretaria de Estado de Esporte e Lazer.....................
-
-64
-
-88
-
-109
-
-88
-
-109
-
-Secretaria de Estado do Meio Ambiente..................... Secretaria Extraordinária de Proteção Animal............
-
-64
-
-Secretaria de Estado de Turismo................................
-
-65
-
-89
-
-65
-
-89
-
-Secretaria de Estado de Desenvolvimento Econômico, Trabalho e Renda.................................... Controladoria-Geral.................................................... Defensoria Pública......................................................
-
-Ineditorial....................................................................
-
-110
-
-90 65
-
-Procuradoria-Geral..................................................... Tribunal de Contas......................................................
-
-SECRETARIA EXECUTIVA DAS CIDADES ORDEM DE SERVIÇO Nº 281, DE 18 DE NOVEMBRO DE 2025 O SECRETÁRIO EXECUTIVO DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso das atribuições que lhe são conferidas pelo inciso VII, Artigo 18, da Portaria nº 60, de 08 de fevereiro de 2022, resolve:
-
-**Art. 1º** Extinguir, a pedido, conforme requerimento (187208296) datado de 23 de setembro de 2025, a Termo Autorização de Uso Não Qualificado nº 186/2024, constante no Processo Administrativo nº 04018-00002705/2023-91, em nome de IVANEIDE SIMÕES MONTEIRO, CPF nº ***.008.041-**, referente ao mobiliário urbano do tipo box de feira nº A34/02 localizado na Feira Modelo de Sobradinho, tendo seus efeitos suspensos a partir de 13 de novembro de 2025, conforme Ofício constante no bojo do processo.
-
-**Art. 2º** Esta Ordem de Serviço entra em vigor na data de sua publicação. TAKANE KIYOTSUKA DO NASCIMENTO ORDEM DE SERVIÇO Nº 282, DE 18 DE NOVEMBRO DE 2025 O SECRETÁRIO EXECUTIVO DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso das atribuições que lhe são conferidas pelo inciso VII, Artigo 18, da Portaria nº 60, de 08 de fevereiro de 2022, resolve:
-
-**Art. 1º** Extinguir, a pedido, conforme requerimento (187204854) datado de 23 de setembro de 2025, a Termo Autorização de Uso Não Qualificado nº 79/2018, 2712/2018, 58/2021 e 1052/2024 constantes no Processo Administrativo nº 00394-00001791/2017-74, em nome de WEDSON ANDRE ANTONIO DE BRITO, CPF nº ***.070.021-**, referente ao mobiliário urbano do tipo box de feira nº 14 Bloco A localizado na Feira Modelo de Sobradinho, tendo seus efeitos suspensos a partir de 13 de novembro de 2025, conforme Ofício constante no bojo do processo.
-
-**Art. 2º** Esta Ordem de Serviço entra em vigor na data de sua publicação. TAKANE KIYOTSUKA DO NASCIMENTO
-
-ADMINISTRAÇÃO REGIONAL DO PLANO PILOTO
-
-Secretaria de Estado de Ciência, Tecnologia e
-
-Secretaria de Estado de Cultura e Economia Criativa
-
-SECRETARIA DE ESTADO DE GOVERNO
-
-90
-
-111
-
-91 66
-
-91
-
-111 112
-
-ORDEM DE SERVIÇO Nº 247, DE 17 DE NOVEMBRO DE 2025. O ADMINISTRADOR REGIONAL DO PLANO PILOTO DO DISTRITO FEDERAL, no uso das atribuições regimentais que lhe confere o Decreto nº 38.094/2017 e com base no Decreto nº 30.634/2009, resolve:
-
-**Art. 1º** Homologar a dispensa do pagamento do preço público correspondente a ocupação de área pública localizada no Eixo Monumental, Térreo da Torre de TV, Brasília–DF, pelo(a) Confederação Brasileira do Desporto Universitário, CNPJ/CPF 42.467.787/000146, para a realização do evento 2025 FISU University World Cup 3x3 Basketball ocorrerá no(s) dia(s) 13, 14, 15 E 16/11/2025, objeto dos autos do processo SEI-GDF nº 0014100006001/2025-19.
-
-**Art. 2º** Esta Ordem de Serviço entra em vigor na data de sua publicação. BRUNO JOSÉ BANDIM OLIMPIO ORDEM DE SERVIÇO Nº 252, DE 18 DE NOVEMBRO DE 2025 O ADMINISTRADOR REGIONAL DO PLANO PILOTO DO DISTRITO FEDERAL, no uso das atribuições regimentais que lhe confere o Decreto nº 38.094/2017 e com base no Decreto nº 30.634/2009, resolve:
-
-**Art. 1º** Homologar a dispensa do pagamento do preço público correspondente a ocupação de área pública localizada no Eixo Monumental, Térreo da Torre de TV, Brasília–DF, pelo(a) Confederação Brasileira do Desporto Universitário, CNPJ/CPF 42.467.787/000146, para a realização do evento 2025 FISU University World Cup 3x3 Basketball ocorrerá no(s) dia(s) 13, 14, 15 E 16/11/2025, objeto dos autos do processo SEI-GDF nº 0014100006001/2025-19.
-
-**Art. 2º** Esta Ordem de Serviço entra em vigor na data de sua publicação. BRUNO JOSÉ BANDIM OLIMPIO
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+|  | ANO LIV EDIÇÃO Nº 221 BRASÍLIA - DF, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | AVISO: Esta Edição será acompanhada de Suplemento. SEÇÃO I SECRETARIA EXECUTIVA DAS CIDADES ORDEM DE SERVIÇO Nº 281, DE 18 DE NOVEMBRO DE 2025 O SECRETÁRIO EXECUTIVO DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso das atribuições que lhe são conferidas pelo inciso VII, Artigo 18, da Portaria nº 60, de 08 de fevereiro de 2022, resolve: Art. 1º Extinguir, a pedido, conforme requerimento (187208296) datado de 23 de setembro de 2025, a Termo Autorização de Uso Não Qualificado nº 186/2024, constante no Processo Administrativo nº 04018-00002705/2023-91, em nome de IVANEIDE SIMÕES MONTEIRO, CPF nº ***.008.041-**, referente ao mobiliário urbano do tipo box de feira nº A34/02 localizado na Feira Modelo de Sobradinho, tendo seus efeitos suspensos a partir de 13 de novembro de 2025, conforme Ofício constante no bojo do processo. Art. 2º Esta Ordem de Serviço entra em vigor na data de sua publicação. TAKANE KIYOTSUKA DO NASCIMENTO ORDEM DE SERVIÇO Nº 282, DE 18 DE NOVEMBRO DE 2025 O SECRETÁRIO EXECUTIVO DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso das atribuições que lhe são conferidas pelo inciso VII, Artigo 18, da Portaria nº 60, de 08 de fevereiro de 2022, resolve: Art. 1º Extinguir, a pedido, conforme requerimento (187204854) datado de 23 de setembro de 2025, a Termo Autorização de Uso Não Qualificado nº 79/2018, 2712/2018, 58/2021 e 1052/2024 constantes no Processo Administrativo nº 00394-00001791/2017-74, em nome de WEDSON ANDRE ANTONIO DE BRITO, CPF nº ***.070.021-**, referente ao mobiliário urbano do tipo box de feira nº 14 Bloco A localizado na Feira Modelo de Sobradinho, tendo seus efeitos suspensos a partir de 13 de novembro de 2025, conforme Ofício constante no bojo do processo. Art. 2º Esta Ordem de Serviço entra em vigor na data de sua publicação. TAKANE KIYOTSUKA DO NASCIMENTO ADMINISTRAÇÃO REGIONAL DO PLANO PILOTO ORDEM DE SERVIÇO Nº 247, DE 17 DE NOVEMBRO DE 2025. O ADMINISTRADOR REGIONAL DO PLANO PILOTO DO DISTRITO FEDERAL, no uso das atribuições regimentais que lhe confere o Decreto nº 38.094/2017 e com base no Decreto nº 30.634/2009, resolve: Art. 1º Homologar a dispensa do pagamento do preço público correspondente a ocupação de área pública localizada no Eixo Monumental, Térreo da Torre de TV, Brasília–DF, pelo(a) Confederação Brasileira do Desporto Universitário, CNPJ/CPF 42.467.787/0001- 46, para a realização do evento 2025 FISU University World Cup 3x3 Basketball ocorrerá no(s) dia(s) 13, 14, 15 E 16/11/2025, objeto dos autos do processo SEI-GDF nº 00141- 00006001/2025-19. Art. 2º Esta Ordem de Serviço entra em vigor na data de sua publicação. BRUNO JOSÉ BANDIM OLIMPIO ORDEM DE SERVIÇO Nº 252, DE 18 DE NOVEMBRO DE 2025 O ADMINISTRADOR REGIONAL DO PLANO PILOTO DO DISTRITO FEDERAL, no uso das atribuições regimentais que lhe confere o Decreto nº 38.094/2017 e com base no Decreto nº 30.634/2009, resolve: Art. 1º Homologar a dispensa do pagamento do preço público correspondente a ocupação de área pública localizada no Eixo Monumental, Térreo da Torre de TV, Brasília–DF, pelo(a) Confederação Brasileira do Desporto Universitário, CNPJ/CPF 42.467.787/0001- 46, para a realização do evento 2025 FISU University World Cup 3x3 Basketball ocorrerá no(s) dia(s) 13, 14, 15 E 16/11/2025, objeto dos autos do processo SEI-GDF nº 00141- 00006001/2025-19. Art. 2º Esta Ordem de Serviço entra em vigor na data de sua publicação. BRUNO JOSÉ BANDIM OLIMPIO |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
+
+| SUMÁRIO | SEÇÃO I PAG. | SEÇÃO II PAG. | SEÇÃO III PAG. |
+| --- | --- | --- | --- |
+| Poder Legislativo....................................................... |  | 67 | 92 |
+| Casa Civil................................................................... |  | 67 |  |
+| Secretaria de Estado de Governo............................... | 1 | 68 | 92 |
+| Secretaria Extraordinária de Relações Internacionais.............................................................. |  | 69 |  |
+| Secretaria de Estado de Economia.............................. | 2 | 69 | 95 |
+| Secretaria de Estado de Saúde.................................... | 7 | 71 | 97 |
+| Secretaria de Estado de Educação.............................. | 7 | 75 | 98 |
+| Universidade do Distrito Federal Professor Jorge Amaury Maia Nunes................................................... |  | 75 |  |
+| Secretaria de Estado de Segurança Pública................ | 21 | 75 | 99 |
+| Secretaria de Estado de Administração Penitenciária. | 56 |  | 100 |
+| Secretaria de Estado de Transporte e Mobilidade...... |  | 79 |  |
+| Secretaria de Estado de Justiça e Cidadania............... | 56 | 79 | 100 |
+| Secretaria Extraordinária do Consumidor................... |  | 81 |  |
+| Secretaria de Estado de Proteção da Ordem Urbanística - DF LEGAL........................................... |  | 81 | 100 |
+| Secretaria de Estado de Obras e Infraestrutura........... | 56 | 82 | 101 |
+| Secretaria de Estado da Mulher.................................. | 57 | 83 |  |
+| Secretaria de Estado da Agricultura, Abastecimento e Desenvolvimento Rural........................................... | 57 | 84 | 101 |
+| Secretaria de Estado de Atendimento à Comunidade. | 58 | 85 | 102 |
+| Secretaria de Estado de Ciência, Tecnologia e Inovação...................................................................... |  | 85 | 105 |
+| Secretaria de Estado da Família.................................. |  |  | 106 |
+| Secretaria de Estado de Comunicação........................ |  |  | 106 |
+| Secretaria de Estado de Cultura e Economia Criativa | 58 | 86 | 106 |
+| Secretaria de Estado de Desenvolvimento Social....... |  | 87 | 107 |
+| Secretaria de Estado de Desenvolvimento Urbano e Habitação.................................................................... | 62 | 87 | 108 |
+| Secretaria de Estado de Esporte e Lazer..................... | 64 | 88 | 109 |
+| Secretaria de Estado do Meio Ambiente..................... |  | 88 | 109 |
+| Secretaria Extraordinária de Proteção Animal............ | 64 |  |  |
+| Secretaria de Estado de Turismo................................ | 65 | 89 |  |
+| Secretaria de Estado de Desenvolvimento Econômico, Trabalho e Renda.................................... | 65 | 89 | 110 |
+| Controladoria-Geral.................................................... |  | 90 |  |
+| Defensoria Pública...................................................... | 65 | 90 | 111 |
+| Procuradoria-Geral..................................................... |  | 91 |  |
+| Tribunal de Contas...................................................... | 66 | 91 | 111 |
+| Ineditorial.................................................................... |  |  | 112 |
+
+| SECRETARIA DE ESTADO DE GOVERNO |  |
+| --- | --- |
 
 PÁGINA 2
 
@@ -266,6 +91,20 @@ SECRETARIA DE ESTADO DE ECONOMIA PORTARIA Nº 931, DE 18 DE NOVEMBRO DE 2025 O S
 **Art. 1º** Alterar o Quadro de Detalhamento de Despesa de diversas unidades orçamentárias, aprovado pelo Decreto nº 46.756, de 16 de janeiro de 2025, conforme anexos I e II.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação. DANIEL IZAIAS DE CARVALHO
+
+<!-- figura 135496b26b36 -->
+
+> **[Figura, página 2, descrita em texto a partir da imagem]**
+>
+> Tabela: ANEXO I - alteração de QDD, redução de despesa
+>
+> ANEXO I - DESPESA - R$ 1,00. ALTERAÇÃO DE QDD, REDUÇÃO, ORÇAMENTO FISCAL, RECURSOS DE TODAS AS FONTES. ANEXO À PORTARIA Nº
+>
+> | Código | Programa/Ref. | Subtítulo | ESPECIFICAÇÃO | REG | NATUREZA | IDUSO | FONTE | DETALHADO | TOTAL |
+> |---|---|---|---|---|---|---|---|---|---|
+> | 190108/00001 (9108) | 15.452.6209.8508; Ref.018450 | 0028 | ADM. REG. DE PLANALTINA - MANUTENÇÃO DE ÁREAS URBANIZADAS E AJARDINADAS - (***) MANUTENÇÃO DE ÁREAS URBANIZADAS E AJARDINADAS-ADMINISTRAÇÃO REGIONAL-PLANALTINA; ÁREA URBANIZADA MANTIDA (METRO QUADRADO) 0 | 6 | 33.91.39 | 0 | 1500.100 | 33.583 | 33.583 |
+> | 210101/00001 (14101) | 20.606.6201.3467; Ref.018649 | 0041 | SECRETARIA DE ESTADO DA AGRICULTURA, ABASTECIMENTO E DESENVOLVIMENTO RURAL DO DISTRITO FEDERAL - AQUISIÇÃO DE EQUIPAMENTOS - AQUISIÇÃO DE EQUIPAMENTOS--DISTRITO FEDERAL; EQUIPAMENTO ADQUIRIDO (UNIDADE) 0 | 99 | 44.90.52 | 4 | 1500.100 | 665.000 | 665.000 |
+> | 180203/18203 (18203) | 12.122.8221.8502; Ref.022897 | 0120 | UNIVERSIDADE DO DISTRITO FEDERAL PROFESSOR JORGE AMAURY MAIA NUNES - ADMINISTRAÇÃO DE PESSOAL - ADMINISTRAÇÃO DE PESSOAL-UNDF-DISTRITO FEDERAL; SERVIDOR REMUNERADO - MES (UNIDADE) 0 | 99 | 31.90.07 | 0 | 1500.100 | 200.000 | 200.000 |
 
 IBANEIS ROCHA
 
@@ -296,6 +135,56 @@ PÁGINA 4
 Diário Oficial do Distrito Federal
 
 SECRETARIA EXECUTIVA DE FAZENDA DESPACHO DE AUTORIZAÇÃO DE ABATIMENTO DO CRÉDITO OUTORGADO (Processo SEI nº 00150-00001070/2024-38) O Secretário-Executivo de Fazenda, no uso de suas atribuições, e com fundamento no art. 4º da Portaria SEEC nº 170/2021, de 17 de junho de 2021; no art. 1º da Portaria SEEC n.º 905, de 12 de dezembro de 2024; e na Declaração de Capacidade de Financiamento publicada pela Secretaria Executiva da Fazenda da Secretaria de Estado de Economia do Distrito Federal no DODF nº 46, em 10/03/2025, pág. 2, AUTORIZA a sociedade empresária Claro NXT Telecomunicações S/A, CFDF nº 07.404.653/002-20 e no CNPJ nº 66.970.229/0018-05, a aproveitar o crédito outorgado do ICMS, da seguinte forma: - R$ 684.948,43, correspondente ao incentivo cultural concedido ao agente cultural Instituto Alvorada Brasil, CNPJ nº 11.099.289/0001-64 e CFDF 08.251.891/001-05, relativo ao projeto "58º Festival Brasília de Cinema Brasileiro" (Processo SEI n.º0015000009281/2025-08) ANDERSON BORGES ROEPKE DESPACHO DE AUTORIZAÇÃO DE ABATIMENTO DO CRÉDITO OUTORGADO (Processo SEI nº 00150-00001685/2020-31) O Secretário-Executivo de Fazenda, no uso de suas atribuições, e com fundamento no art. 4º da Portaria SEEC nº 170/2021, de 17 de junho de 2021; no art. 1º da Portaria SEEC nº 905, de 12 de dezembro de 2024; e na Declaração de Capacidade de Financiamento publicada pela Secretaria Executiva de Fazenda da Secretaria de Estado de Economia do Distrito Federal no DODF nº 64, em 03/04/2025, pág. 7, AUTORIZA a sociedade empresária Souza Cruz S.A, CNPJ nº 33.009.911/0024-25 e CFDF nº 07.313.458/002-35, a aproveitar o crédito outorgado do ICMS, da seguinte forma: •R$ 370.500,00, correspondente ao incentivo cultural concedido ao agente cultural "FORMIGA PRODUÇÕES E ORGANIZAÇÃO DE EVENTOS", CNPJ nº 26.960.164/0001-54, relativo ao projeto "BRASÍLIA CONVIDA" (Processo SEI nº 0015000005359/2025-15); ANDERSON BORGES ROEPKE
+
+<!-- figura 3cf840ddad36 -->
+
+> **[Figura, página 3, descrita em texto a partir da imagem]**
+>
+> Tabela: ANEXO I - alteração de QDD, redução de despesa
+>
+> ANEXO I - DESPESA - R$ 1,00. ALTERAÇÃO DE QDD, REDUÇÃO, ORÇAMENTO FISCAL, RECURSOS DE TODAS AS FONTES. ANEXO À PORTARIA Nº
+>
+> | Código | Programa/Ref. | Subtítulo | ESPECIFICAÇÃO | REG | NATUREZA | IDUSO | FONTE | DETALHADO | TOTAL |
+> |---|---|---|---|---|---|---|---|---|---|
+> | 280208/28208 (21208) | 18.122.8210.8502; Ref.018229 | 8744 | INSTITUTO DO MEIO AMBIENTE E DOS RECURSOS HÍDRICOS DO DISTRITO FEDERAL - ADMINISTRAÇÃO DE PESSOAL - ADMINISTRAÇÃO DE PESSOAL-INSTITUTO DO MEIO AMBIENTE E DOS RECURSOS HÍDRICOS-DISTRITO FEDERAL; SERVIDOR REMUNERADO - MES (UNIDADE) 0 | 99 | 31.91.13 | 0 | 1500.100 | 2.000.000 | 2.000.000 |
+> | 190101/00001 (22101) | 15.122.8209.8517; Ref.025620 | 0034 | SECRETARIA DE ESTADO DE OBRAS E INFRAESTRUTURA DO DISTRITO FEDERAL - MANUTENÇÃO DE SERVIÇOS ADMINISTRATIVOS GERAIS - MANUTENÇÃO DE SERVIÇOS ADMINISTRATIVOS GERAIS - DISTRITO FEDERAL; UNIDADE MANTIDA (UNIDADE) 0 | 99 | 33.90.30 | 0 | 1500.100 | 2.345 | 2.345 |
+> | 200101/00001 (26101) | 26.122.8216.8502; Ref.019650 | 0105 | SECRETARIA DE ESTADO DE TRANSPORTE E MOBILIDADE DO DISTRITO FEDERAL - ADMINISTRAÇÃO DE PESSOAL - ADMINISTRAÇÃO DE PESSOAL--DISTRITO FEDERAL; SERVIDOR REMUNERADO - MES (UNIDADE) 0 | 99 | 31.90.11 | 0 | 1500.100 | 1.000.000 | 1.000.000 |
+>
+> 2025AC00479 — TOTAL: 3.900.928
+>
+> Legenda: (*) Prioridade LDO; (**) Projeto em Andamento; (***) Conservação de Patrimônio; (EP) Emendas Parlamentares ao PLOA; (EPP) Emendas Parlamentares às Prioridades de PLDO; (EPE) Emendas Parlamentares na Execução.
+
+<!-- figura 79beafe12aa5 -->
+
+> **[Figura, página 3, descrita em texto a partir da imagem]**
+>
+> Tabela: ANEXO II - alteração de QDD, acréscimo de despesa
+>
+> ANEXO II - DESPESA - R$ 1,00. ALTERAÇÃO DE QDD, ACRÉSCIMO, ORÇAMENTO FISCAL, RECURSOS DE TODAS AS FONTES. ANEXO À PORTARIA Nº
+>
+> | Código | Programa/Ref. | Subtítulo | ESPECIFICAÇÃO | REG | NATUREZA | IDUSO | FONTE | DETALHADO | TOTAL |
+> |---|---|---|---|---|---|---|---|---|---|
+> | 190108/00001 (9108) | 15.452.6209.8508; Ref.018450 | 0028 | ADM. REG. DE PLANALTINA - MANUTENÇÃO DE ÁREAS URBANIZADAS E AJARDINADAS - (***) MANUTENÇÃO DE ÁREAS URBANIZADAS E AJARDINADAS-ADMINISTRAÇÃO REGIONAL-PLANALTINA; ÁREA URBANIZADA MANTIDA (METRO QUADRADO) 0 | 6 | 33.90.39 | 0 | 1500.100 | 33.583 | 33.583 |
+> | 210101/00001 (14101) | 20.606.6201.3467; Ref.018649 | 0041 | SECRETARIA DE ESTADO DA AGRICULTURA, ABASTECIMENTO E DESENVOLVIMENTO RURAL DO DISTRITO FEDERAL - AQUISIÇÃO DE EQUIPAMENTOS - AQUISIÇÃO DE EQUIPAMENTOS--DISTRITO FEDERAL; EQUIPAMENTO ADQUIRIDO (UNIDADE) 0 | 99 | 44.90.52 | 0 | 1500.100 | 665.000 | 665.000 |
+> | 180203/18203 (18203) | 12.122.8221.8502; Ref.022897 | 0120 | UNIVERSIDADE DO DISTRITO FEDERAL PROFESSOR JORGE AMAURY MAIA NUNES - ADMINISTRAÇÃO DE PESSOAL - ADMINISTRAÇÃO DE PESSOAL-UNDF-DISTRITO FEDERAL; SERVIDOR REMUNERADO - MES (UNIDADE) 0 | 99 | 31.91.13 | 0 | 1500.100 | 200.000 | 200.000 |
+
+<!-- figura 6e098c22cc01 -->
+
+> **[Figura, página 3, descrita em texto a partir da imagem]**
+>
+> Tabela: ANEXO I - alteração de QDD, redução de despesa
+>
+> ANEXO I - DESPESA - R$ 1,00. ALTERAÇÃO DE QDD, REDUÇÃO, ORÇAMENTO FISCAL, RECURSOS DE TODAS AS FONTES. ANEXO À PORTARIA Nº
+>
+> | Código | Programa/Ref. | Subtítulo | ESPECIFICAÇÃO | REG | NATUREZA | IDUSO | FONTE | DETALHADO | TOTAL |
+> |---|---|---|---|---|---|---|---|---|---|
+> | 280208/28208 (21208) | 18.122.8210.8502; Ref.018229 | 8744 | INSTITUTO DO MEIO AMBIENTE E DOS RECURSOS HÍDRICOS DO DISTRITO FEDERAL - ADMINISTRAÇÃO DE PESSOAL - ADMINISTRAÇÃO DE PESSOAL-INSTITUTO DO MEIO AMBIENTE E DOS RECURSOS HÍDRICOS-DISTRITO FEDERAL; SERVIDOR REMUNERADO - MES (UNIDADE) 0 | 99 | 31.91.13 | 0 | 1500.100 | 2.000.000 | 2.000.000 |
+> | 190101/00001 (22101) | 15.122.8209.8517; Ref.025620 | 0034 | SECRETARIA DE ESTADO DE OBRAS E INFRAESTRUTURA DO DISTRITO FEDERAL - MANUTENÇÃO DE SERVIÇOS ADMINISTRATIVOS GERAIS - MANUTENÇÃO DE SERVIÇOS ADMINISTRATIVOS GERAIS - DISTRITO FEDERAL; UNIDADE MANTIDA (UNIDADE) 0 | 99 | 33.90.30 | 0 | 1500.100 | 2.345 | 2.345 |
+> | 200101/00001 (26101) | 26.122.8216.8502; Ref.019650 | 0105 | SECRETARIA DE ESTADO DE TRANSPORTE E MOBILIDADE DO DISTRITO FEDERAL - ADMINISTRAÇÃO DE PESSOAL - ADMINISTRAÇÃO DE PESSOAL--DISTRITO FEDERAL; SERVIDOR REMUNERADO - MES (UNIDADE) 0 | 99 | 31.90.11 | 0 | 1500.100 | 1.000.000 | 1.000.000 |
+>
+> 2025AC00479 — TOTAL: 3.900.928
+>
+> Legenda: (*) Prioridade LDO; (**) Projeto em Andamento; (***) Conservação de Patrimônio; (EP) Emendas Parlamentares ao PLOA; (EPP) Emendas Parlamentares às Prioridades de PLDO; (EPE) Emendas Parlamentares na Execução.
 
 SUBSECRETARIA DA RECEITA COORDENAÇÃO DE TRIBUTAÇÃO SOLUÇÃO DE CONSULTA Nº 23/2025 PROCESSO SEI Nº 04044-00038195/2025-53 ICMS. Base de cálculo do imposto no ano de 2026, em face do início do início da implementação do sistema tributário previsto pela EC nº 132/2023. Exclusão da CBS e do IBS de sua composição.
 
@@ -5407,155 +5296,109 @@ I - Elaborar por meio da Assessoria de Acervos da SECEC, os Laudo do Estado de C
 
 Documento assinado digitalmente, original em https://www.dodf.df.gov.br
 
-Diário Oficial do Distrito Federal
-
-PÁGINA 60
-
-incluindo as respectivas imagens das peças conforme formulário próprio que constituirão nos anexos V e VI deste Termo de Autorização. O Laudo do Estado de Conservação só será executado pela SECEC se negociado entre as partes. Uma cópia da Ficha de Movimentação ficará no local de cada uma das peças dentro da Reserva Técnica; e
-
-II - - reserva-se o direito de utilização e autorização de reprodução em outras manifestações culturais da SECEC/DF, das imagens mencionadas no item XVI da Cláusula 4.1 deste instrumento e/ou outros produtos, registros ou manifestações culturais eventualmente produzidos. Cláusula Quinta – Da Alteração 5.1 Toda e qualquer alteração deverá ser processada mediante a celebração de Termo Aditivo, vedada a alteração do objeto, assim como quaisquer modificações na destinação ou utilização. Cláusula Sexta – Da Dissolução 6.1 A Autorização poderá ser dissolvida de comum acordo, bastando, para tanto, manifestação escrita de uma das partes, com antecedência mínima de 30 (trinta) dias. Cláusula Sétima – Da Rescisão Unilateral 7.1 O Distrito Federal poderá rescindir, unilateralmente, a Autorização, verificado o descumprimento de quaisquer das cláusulas constantes deste Termo ou, ainda, a superveniência de norma legal que impeça sua continuidade. Cláusula Oitava – Do Executor 8.1 O Distrito Federal, por meio de Ordem de Serviço, designará um Executor para a Autorização, que desempenhará as atribuições previstas nas Normas de Execução Orçamentária, Financeira e Contábil. Cláusula Nona - Da Publicação e do Registro 9.1 A eficácia do Termo de Autorização de Uso fica condicionada à publicação resumida do instrumento pela Administração, na Imprensa Oficial, até o quinto dia útil do mês seguinte ao de sua assinatura, para ocorrer no prazo de vinte dias daquela data, após o que deverá ser providenciado o registro do instrumento pela Secretaria de Estado de Cultura e Economia Criativa do Distrito Federal - SECEC. Cláusula Décima – Da Aplicação do Estatuto de Museus 10.1 Aplica-se a este Termo de Autorização de Uso o disposto na Lei nº 11.904, de 14 de janeiro de 2009, que institui o Estatuto de Museus, principalmente quanto à proteção do Bem Cultural Móvel. Cláusula Décima Primeira - Cumprimento ao Decreto Distrital nº. 34.031/2012 11.1 Havendo irregularidades neste instrumento entre em contato com a Ouvidoria de Combate à Corrupção, no telefone 0800.6449060 (Decreto nº 34.031/2012). Cláusula Décima Segunda – Do Foro 12.1 Fica eleito o foro de Brasília, Distrito Federal, para dirimir quaisquer dúvidas relativas ao cumprimento do presente Contrato. Brasília, de de . Pelo Distrito Federal, Autorizante: Pela Autorizatária:
-
-ANEXO II GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS LISTAGEM DE PEÇAS MUSEU/ESPAÇO CULTURAL FINALIDADE TÍTULO EXPOSIÇÃO Nº DE REGISTRO
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-1. Listar itens de segurança itens de segurança instalados no local (circuito interno TV, detectores de incêndio e presença, extintores). 2. A Instituição está situada numa área sujeita a enchentes ou outros desastres naturais? 3. O espaço a ser utilizado foi construído ou adaptado com o propósito de ser utilizado como galeria de arte? Sim ( ) Não ( ) 4. Qual é o tipo de solo? É gramado? Há calçamento? 5. Há alguma obra em andamento ou planejada para o próximo ano? 6. Qual a área total do espaço? 7. Há inspeções rotineiras para verificar a ocorrência de problemas com roedores, insetos e microrganismos? 8. A instituição realiza exterminação/fumigação com frequência? ÁREA DE EXPOSIÇÃO
-
-9. Quando a área de exposição foi inaugurada ou reformada pela última vez? 10. As obras são expostas em: 11. Quais os métodos utilizados para fixar as obras nas paredes, divisórias etc? Serão colocadas em solo? Que tipo de solo? 12. Como a instituição controla o número de visitantes nas áreas de exposição? 13. É permitido comer ou fumar? 14. São realizados eventos (concertos, recepções) nas áreas de exposição? 15. O espaço para exposição se encontra em área de atividade pública como biblioteca, lanchonete, etc? 16. É usado algum sistema de barreira ou método de proteção física para o material em exposição? 17. Forneça detalhes de como a área de exposição é administrada durante uma exposição em relação à situação rotineira de procedimentos de limpeza e verificação de equipamentos. 18. Há algum dispositivo com água ou algum acessório como encanamentos, sistemas de irrigação, bebedouros, etc, localizados no local de exposição? 19. Há alguma limitação do tamanho das bolsas/volumes que o visitante pode carregar? 20. A área expositiva possui vigilância? 21 . Quem tem acesso à área de exposição?
-
-ACESSO (CARGA E DESCARGA) 22. Há alguma restrição para o veículo de carga acessar as dependências da instituição, como, por exemplo, passagens baixas, restrição de tamanho e peso do veículo etc.? 23. A instituição possui área de carga/ descarga coberta?. 24. Indique o que for aplicável e forneça os detalhes solicitados, se estiverem relacionados aos itens de empréstimo em questão. Plataforma de carga elevada: Sim ( ) Não ( ) Nivelador de plataforma de carga: Sim ( ) Não ( ) Elevador de carga: Sim ( ) Não ( ) 25. Qual o tamanho máximo de caixa/ objeto que pode ser levado para o espaço de exposição pela rota usual? MANUSEIO E EMBALAGEM 26. Quem transporta e manuseia as obras emprestadas? 27. Onde é realizada a embalagem/desembalagem das obras emprestadas para a exposição? 28. Quem será o responsável pelo acompanhamento da equipe da Assessoria de Acervos/SUPAC durante a verificação dos laudos de conservação na entrada e saída de obras? 29. Há vistorias regulares para verificar danos/sujidades nas obras? É necessário requisitar este serviço especializado?
-
-Doação ☐ Exposição ☐ Ocorrência ☐ Empréstimo ☐ Outro:
-
-CONDIÇÕES AMBIENTAIS
-
-IMAGEM PEÇA
-
-30. Há algum controle de temperatura, umidade e/ou radiação solar no local? 31. O local onde as obras serão expostas é coberto? Que tipo de cobertura? 32. Há medidas de controle de poluentes atmosféricos? 33. A iluminação é natural ou artificial? Como a luz natural é controlada? 34. Quantas horas por semana as obras são expostas à luz?
-
-DA DA ARTISTA/AUTOR E TÍTULO TÉCNICA DA OBRA MEDIDAS
-
-SEGURANÇA
-
-Cidade
-
-35. Descreva as medidas de segurança adotadas na área de carga/ descarga: 36. Quantos funcionários têm chaves das portas internas? 37. São realizadas verificações/fiscalizações dos perímetros externos do prédio?. 38. Se sim, por quem e com que frequência? 39. Seus funcionários (pagos e voluntários) e convidados especiais usam crachás de identificação quando estão em áreas do prédio que não estão abertas ao público? 40. Há um sistema de alarme de segurança eletrônico em operação no prédio todo? 41. As portas externas abrem diretamente no local da exposição? 42. Todas as aberturas externas do prédio (inclusive portas de entrada/saída, janelas, telhado, portas do telhado e dutos de ar) estão travadas e com o alarme ligado? 43. O prédio todo está protegido por um sistema de detecção/alarme de incêndio e/ou fumaça? 44. lndique o(s) tipo(s) de sistema(s) de combate a incêndio em operação onde as obras e objetos de arte são recebidos, armazenados e expostos: 45. Há brigadistas no prédio? 46. Há funcionários de segurança estacionados em todas as entradas e saídas do prédio durante os horários de expediente? 47. Há um guarda designado durante a montagem e desmontagem da exposição?
-
-ESTRUTURA FÍSICA
-
-Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 https://www.cultura.df.gov.br
-
-Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 https://www.cultura.df.gov.br
-
-ANEXO III GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS FACILITY REPORT Exposição Local
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
-
-Diário Oficial do Distrito Federal
-
-PÁGINA 61
-
-ANEXO IV GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS VALORAÇÃO DE PEÇAS
-
-OBSERVAÇÕES:
-
-OBSERVAÇÕES: Estado de conservação: Bom
-
-COLETA - B
-
-MUSEU/ESPAÇO CULTURAL FINALIDADE
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-CHEGADA-B
-
-LOCAL: Doação ☐ Exposição ☐ Ocorrência ☐ Empréstimo ☐ Outro:
-
-LOCAL: CONSERVADOR:
-
-CONSERVADOR:
-
-TÍTULO DA EXPOSIÇÃO Nº DE REGISTRO
-
-IMAGEM PEÇA
-
-DA ARTISTA/AUTOR E TÍTULO VALOR DA OBRA PEÇA
-
-DA
-
-Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 https://www.cultura.df.gov.br
-
-ANEXO V GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS LAUDO TÉCNICO DO ESTADO DE CONSERVAÇÃO (CONDITION REPORT) EXPOSIÇÃO
-
-DATA:
-
-OBSERVAÇÕES:
-
-OBSERVAÇÕES:
-
-Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 https://www.cultura.df.gov.br
-
-ANEXO VI GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS FICHA DE MOVIMENTAÇÃO NÚMERO DE REGISTRO:
-
-ARTISTA TÍTULO E DATA
-
-REGISTRO Nº
-
-TÉCNICA
-
-TIPO DE EMBALAGEM Nº
-
-DIMENSÕES (CM)
-
-CAIXA ( ) ______ SOFTPACKING ( ) ______ OUTROS ( ) _____
-
-EMPRESTADOR
-
-DATA:
-
-SITUAÇÃO:
-
-ESTADO DE CONSERVAÇÃO
-
-(iMAGEM DE FRENTE)
-
-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32
-
-Acréscimo Alterações cromáticas Amarelecimento Arranhão/Risco Assinatura e/ou data Ataque de insetos Corrosão Craquelê Cunhas (falta) Deformação Desgaste/Abrasão Desprendimento/Descolamento Empenamento Etiqueta Fungo Furo/Orifícios Inscrições Intervenção anterior Mancha Marca Material aderido Mossa Ondulações Oxidação Perda Problemas de encaixe Próprio da obra/Técnica Quebrado Rachadura/Fissura Rasgo Sujidade Vindo/dobra
-
-(IMAGEM VERSO) (IMAGEM DETALHES) EXPOSIÇÃO: COLETA - A
-
-CHEGADA-A
-
-LOCAL: Brasília/DF
-
-LOCAL:
-
-CONSERVADOR: Marcos Faria Matr. 2386127
-
-CONSERVADOR:
-
-DATA:
-
-DATA:
-
-( ) Decoração gabinete/residência oficial ( ) Empréstimo ( ) Em processo de restauro ( ) Exposição ( ) Outro: DATA DE SAÍDA:
-
-DATA PREVISTA PARA RETORNO:
-
-NÚMERO PARA CONTATO: OBSERVAÇÕES:
-
-Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 https://www.cultura.df.gov.br
-
-ANEXO VII Termo de Autorização de Uso do Bem Cultural Móvel Processo nº - SEI Cláusula Primeira – Das Partes 1.1 O Distrito Federal, pessoa jurídica de direito público interno, por meio da Secretaria de Estado de Cultura e Economia Criativa do Distrito Federal, representada por Francisco Claudio de Abrantes,, na qualidade de Secretário de Estado, nomeado pelo Decreto de 04 de julho de 2023, com delegação de competência prevista nas Normas de Execução Orçamentária, Financeira e Contábil do Distrito Federal, doravante denominada AUTORIZANTE, e o (a) __________________________________________, CNPJ:____________________________ representada por__________________, estado civil ____________, RG ___________, CPF _____________, doravante denominada AUTORIZATÁRIA, por este instrumento, firmam o presente TERMO DE AUTORIZAÇÃO DE USO, que se regerá em conformidade com a Lei nº. 11.904, de 14 de janeiro de 2009 e com as cláusulas e condições deste termo. Cláusula Segunda – Do Objeto 2.1 O Termo de Autorização tem por objeto o uso da coleção do __________________________________, com discriminação/descrição no formulário Lista de Peças, Anexo I do presente Termo. Cláusula Terceira – Do Prazo de Vigência 3.1 O Termo de Autorização de Uso terá vigência da data da assinatura até xx/xx/xxxx, facultada sua prorrogação mediante manifestação escrita, com antecedência mínima de 30 (trinta) dias. Cláusula Quarta – Das obrigações e Responsabilidades das Partes 4.1 A Autorizatária se obriga:
-
-I – a cobrir toda e qualquer despesa relativa à manutenção e à conservação do objeto desta Autorização, bem como os danos porventura causados por seus agentes;
-
-II – a entregar ao Distrito Federal, o objeto desta Autorização no estado de funcionamento e uso em que o recebeu, ressalvadas as deteriorações naturais do uso regular;
-
-III - retirar as peças descritas no Anexo I – Lista de Peças deste instrumento, devendo ser enviada a relação com todas as peças desta Autorização para autuação do Termo de Transferência e Guarda de Responsabilidade, no SISGEPAT;
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+|  | PÁGINA 60 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | incluindo as respectivas imagens das peças conforme formulário próprio que constituirão nos anexos V e VI deste Termo de Autorização. O Laudo do Estado de Conservação só será executado pela SECEC se negociado entre as partes. Uma cópia da Ficha de Movimentação ficará no local de cada uma das peças dentro da Reserva Técnica; e II - - reserva-se o direito de utilização e autorização de reprodução em outras manifestações culturais da SECEC/DF, das imagens mencionadas no item XVI da Cláusula 4.1 deste instrumento e/ou outros produtos, registros ou manifestações culturais eventualmente produzidos. Cláusula Quinta – Da Alteração 5.1 Toda e qualquer alteração deverá ser processada mediante a celebração de Termo Aditivo, vedada a alteração do objeto, assim como quaisquer modificações na destinação ou utilização. Cláusula Sexta – Da Dissolução 6.1 A Autorização poderá ser dissolvida de comum acordo, bastando, para tanto, manifestação escrita de uma das partes, com antecedência mínima de 30 (trinta) dias. Cláusula Sétima – Da Rescisão Unilateral 7.1 O Distrito Federal poderá rescindir, unilateralmente, a Autorização, verificado o descumprimento de quaisquer das cláusulas constantes deste Termo ou, ainda, a superveniência de norma legal que impeça sua continuidade. Cláusula Oitava – Do Executor 8.1 O Distrito Federal, por meio de Ordem de Serviço, designará um Executor para a Autorização, que desempenhará as atribuições previstas nas Normas de Execução Orçamentária, Financeira e Contábil. Cláusula Nona - Da Publicação e do Registro 9.1 A eficácia do Termo de Autorização de Uso fica condicionada à publicação resumida do instrumento pela Administração, na Imprensa Oficial, até o quinto dia útil do mês seguinte ao de sua assinatura, para ocorrer no prazo de vinte dias daquela data, após o que deverá ser providenciado o registro do instrumento pela Secretaria de Estado de Cultura e Economia Criativa do Distrito Federal - SECEC. Cláusula Décima – Da Aplicação do Estatuto de Museus 10.1 Aplica-se a este Termo de Autorização de Uso o disposto na Lei nº 11.904, de 14 de janeiro de 2009, que institui o Estatuto de Museus, principalmente quanto à proteção do Bem Cultural Móvel. Cláusula Décima Primeira - Cumprimento ao Decreto Distrital nº. 34.031/2012 11.1 Havendo irregularidades neste instrumento entre em contato com a Ouvidoria de Combate à Corrupção, no telefone 0800.6449060 (Decreto nº 34.031/2012). Cláusula Décima Segunda – Do Foro 12.1 Fica eleito o foro de Brasília, Distrito Federal, para dirimir quaisquer dúvidas relativas ao cumprimento do presente Contrato. Brasília, de de . Pelo Distrito Federal, Autorizante: Pela Autorizatária: ANEXO II GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS LISTAGEM DE PEÇAS Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 - https://www.cultura.df.gov.br ANEXO III GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS FACILITY REPORT Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 - https://www.cultura.df.gov.br |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
+
+| 1. Listar itens de segurança itens de segurança instalados no local (circuito interno TV, detectores de incêndio e presença, extintores). 2. A Instituição está situada numa área sujeita a enchentes ou outros desastres naturais? 3. O espaço a ser utilizado foi construído ou adaptado com o propósito de ser utilizado como galeria de arte? Sim ( ) Não ( ) 4. Qual é o tipo de solo? É gramado? Há calçamento? 5. Há alguma obra em andamento ou planejada para o próximo ano? 6. Qual a área total do espaço? 7. Há inspeções rotineiras para verificar a ocorrência de problemas com roedores, insetos e microrganismos? 8. A instituição realiza exterminação/fumigação com frequência? |  |
+| --- | --- |
+| ÁREA DE EXPOSIÇÃO |  |
+| 9. Quando a área de exposição foi inaugurada ou reformada pela última vez? 10. As obras são expostas em: 11. Quais os métodos utilizados para fixar as obras nas paredes, divisórias etc? Serão colocadas em solo? Que tipo de solo? 12. Como a instituição controla o número de visitantes nas áreas de exposição? 13. É permitido comer ou fumar? 14. São realizados eventos (concertos, recepções) nas áreas de exposição? 15. O espaço para exposição se encontra em área de atividade pública como biblioteca, lanchonete, etc? 16. É usado algum sistema de barreira ou método de proteção física para o material em exposição? 17. Forneça detalhes de como a área de exposição é administrada durante uma exposição em relação à situação rotineira de procedimentos de limpeza e verificação de equipamentos. 18. Há algum dispositivo com água ou algum acessório como encanamentos, sistemas de irrigação, bebedouros, etc, localizados no local de exposição? 19. Há alguma limitação do tamanho das bolsas/volumes que o visitante pode carregar? 20. A área expositiva possui vigilância? 21 . Quem tem acesso à área de exposição? |  |
+| ACESSO (CARGA E DESCARGA) |  |
+| 22. Há alguma restrição para o veículo de carga acessar as dependências da instituição, como, por exemplo, passagens baixas, restrição de tamanho e peso do veículo etc.? 23. A instituição possui área de carga/ descarga coberta?. 24. Indique o que for aplicável e forneça os detalhes solicitados, se estiverem relacionados aos itens de empréstimo em questão. Plataforma de carga elevada: Sim ( ) Não ( ) Nivelador de plataforma de carga: Sim ( ) Não ( ) Elevador de carga: Sim ( ) Não ( ) 25. Qual o tamanho máximo de caixa/ objeto que pode ser levado para o espaço de exposição pela rota usual? |  |
+| MANUSEIO E EMBALAGEM |  |
+| 26. Quem transporta e manuseia as obras emprestadas? 27. Onde é realizada a embalagem/desembalagem das obras emprestadas para a exposição? 28. Quem será o responsável pelo acompanhamento da equipe da Assessoria de Acervos/SUPAC durante a verificação dos laudos de conservação na entrada e saída de obras? 29. Há vistorias regulares para verificar danos/sujidades nas obras? É necessário requisitar este serviço especializado? |  |
+| CONDIÇÕES AMBIENTAIS |  |
+| 30. Há algum controle de temperatura, umidade e/ou radiação solar no local? 31. O local onde as obras serão expostas é coberto? Que tipo de cobertura? 32. Há medidas de controle de poluentes atmosféricos? 33. A iluminação é natural ou artificial? Como a luz natural é controlada? 34. Quantas horas por semana as obras são expostas à luz? |  |
+| SEGURANÇA |  |
+| 35. Descreva as medidas de segurança adotadas na área de carga/ descarga: 36. Quantos funcionários têm chaves das portas internas? 37. São realizadas verificações/fiscalizações dos perímetros externos do prédio?. 38. Se sim, por quem e com que frequência? 39. Seus funcionários (pagos e voluntários) e convidados especiais usam crachás de identificação quando estão em áreas do prédio que não estão abertas ao público? 40. Há um sistema de alarme de segurança eletrônico em operação no prédio todo? 41. As portas externas abrem diretamente no local da exposição? 42. Todas as aberturas externas do prédio (inclusive portas de entrada/saída, janelas, telhado, portas do telhado e dutos de ar) estão travadas e com o alarme ligado? 43. O prédio todo está protegido por um sistema de detecção/alarme de incêndio e/ou fumaça? 44. lndique o(s) tipo(s) de sistema(s) de combate a incêndio em operação onde as obras e objetos de arte são recebidos, armazenados e expostos: 45. Há brigadistas no prédio? 46. Há funcionários de segurança estacionados em todas as entradas e saídas do prédio durante os horários de expediente? 47. Há um guarda designado durante a montagem e desmontagem da exposição? |  |
+
+| MUSEU/ESPAÇO CULTURAL |  |  |  |
+| --- | --- | --- | --- |
+| FINALIDADE | Doação ☐ Exposição ☐ Ocorrência ☐ Empréstimo ☐ Outro: |  |  |
+| TÍTULO DA EXPOSIÇÃO |  |  |  |
+| Nº DE REGISTRO | IMAGEM DA PEÇA | ARTISTA/AUTOR E TÍTULO DA OBRA | TÉCNICA E MEDIDAS |
+
+| Exposição |  |
+| --- | --- |
+| Local |  |
+| Cidade |  |
+| ESTRUTURA FÍSICA |  |
+
+|  | PÁGINA 61 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | ANEXO IV GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS VALORAÇÃO DE PEÇAS Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 - https://www.cultura.df.gov.br ANEXO V GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS LAUDO TÉCNICO DO ESTADO DE CONSERVAÇÃO (CONDITION REPORT) Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 - https://www.cultura.df.gov.br ANEXO VI GOVERNO DO DISTRITO FEDERAL SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL SUBSECRETARIA DE PATRIMÔNIO CULTURAL ASSESSORIA DE ACERVOS FICHA DE MOVIMENTAÇÃO Assessoria de Acervos - Biblioteca Nacional de Brasília - +55 61 33256258 - https://www.cultura.df.gov.br ANEXO VII Termo de Autorização de Uso do Bem Cultural Móvel Processo nº - SEI Cláusula Primeira – Das Partes 1.1 O Distrito Federal, pessoa jurídica de direito público interno, por meio da Secretaria de Estado de Cultura e Economia Criativa do Distrito Federal, representada por Francisco Claudio de Abrantes,, na qualidade de Secretário de Estado, nomeado pelo Decreto de 04 de julho de 2023, com delegação de competência prevista nas Normas de Execução Orçamentária, Financeira e Contábil do Distrito Federal, doravante denominada AUTORIZANTE, e o (a) __________________________________________, CNPJ:____________________________ representada por__________________, estado civil ____________, RG ___________, CPF _____________, doravante denominada AUTORIZATÁRIA, por este instrumento, firmam o presente TERMO DE AUTORIZAÇÃO DE USO, que se regerá em conformidade com a Lei nº. 11.904, de 14 de janeiro de 2009 e com as cláusulas e condições deste termo. Cláusula Segunda – Do Objeto 2.1 O Termo de Autorização tem por objeto o uso da coleção do __________________________________, com discriminação/descrição no formulário Lista de Peças, Anexo I do presente Termo. Cláusula Terceira – Do Prazo de Vigência 3.1 O Termo de Autorização de Uso terá vigência da data da assinatura até xx/xx/xxxx, facultada sua prorrogação mediante manifestação escrita, com antecedência mínima de 30 (trinta) dias. Cláusula Quarta – Das obrigações e Responsabilidades das Partes 4.1 A Autorizatária se obriga: I – a cobrir toda e qualquer despesa relativa à manutenção e à conservação do objeto desta Autorização, bem como os danos porventura causados por seus agentes; II – a entregar ao Distrito Federal, o objeto desta Autorização no estado de funcionamento e uso em que o recebeu, ressalvadas as deteriorações naturais do uso regular; III - retirar as peças descritas no Anexo I – Lista de Peças deste instrumento, devendo ser enviada a relação com todas as peças desta Autorização para autuação do Termo de Transferência e Guarda de Responsabilidade, no SISGEPAT; |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
+
+| OBSERVAÇÕES: Estado de conservação: Bom | OBSERVAÇÕES: |
+| --- | --- |
+| COLETA - B | CHEGADA-B |
+| LOCAL: | LOCAL: |
+| CONSERVADOR: | CONSERVADOR: |
+| DATA: | DATA: |
+| OBSERVAÇÕES: | OBSERVAÇÕES: |
+
+| MUSEU/ESPAÇO CULTURAL |  |  |  |
+| --- | --- | --- | --- |
+| FINALIDADE | Doação ☐ Exposição ☐ Ocorrência ☐ Empréstimo ☐ Outro: |  |  |
+| TÍTULO DA EXPOSIÇÃO |  |  |  |
+| Nº DE REGISTRO | IMAGEM DA PEÇA | ARTISTA/AUTOR E TÍTULO DA OBRA | VALOR DA PEÇA |
+
+| EXPOSIÇÃO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| ARTISTA |  |  |  |  |  |
+| TÍTULO E DATA |  | REGISTRO Nº |  |  |  |
+| TÉCNICA |  | TIPO DE EMBALAGEM Nº CAIXA ( ) ______ SOFTPACKING ( ) ______ OUTROS ( ) _____ |  |  |  |
+| DIMENSÕES (CM) |  |  |  |  |  |
+| EMPRESTADOR |  |  |  |  |  |
+| ESTADO DE CONSERVAÇÃO |  |  |  |  |  |
+| (iMAGEM DE FRENTE) |  |  | 1 | Acréscimo |  |
+|  |  |  | 2 | Alterações cromáticas |  |
+|  |  |  | 3 | Amarelecimento |  |
+|  |  |  | 4 | Arranhão/Risco |  |
+|  |  |  | 5 | Assinatura e/ou data |  |
+|  |  |  | 6 | Ataque de insetos |  |
+|  |  |  | 7 | Corrosão |  |
+|  |  |  | 8 | Craquelê |  |
+|  |  |  | 9 | Cunhas (falta) |  |
+|  |  |  | 10 | Deformação |  |
+|  |  |  | 11 | Desgaste/Abrasão |  |
+|  |  |  | 12 | Desprendimento/Descolamento |  |
+|  |  |  | 13 | Empenamento |  |
+|  |  |  | 14 | Etiqueta |  |
+|  |  |  | 15 | Fungo |  |
+|  |  |  | 16 | Furo/Orifícios |  |
+|  |  |  | 17 | Inscrições |  |
+|  |  |  | 18 | Intervenção anterior |  |
+|  |  |  | 19 | Mancha |  |
+|  |  |  | 20 | Marca |  |
+|  |  |  | 21 | Material aderido |  |
+|  |  |  | 22 | Mossa |  |
+|  |  |  | 23 | Ondulações |  |
+|  |  |  | 24 | Oxidação |  |
+|  |  |  | 25 | Perda |  |
+|  |  |  | 26 | Problemas de encaixe |  |
+|  |  |  | 27 | Próprio da obra/Técnica |  |
+|  |  |  | 28 | Quebrado |  |
+|  |  |  | 29 | Rachadura/Fissura |  |
+|  |  |  | 30 | Rasgo |  |
+|  |  |  | 31 | Sujidade |  |
+|  |  |  | 32 | Vindo/dobra |  |
+| (IMAGEM VERSO) |  |  |  |  |  |
+| (IMAGEM DETALHES) |  |  |  |  |  |
+| EXPOSIÇÃO: |  |  |  |  |  |
+| COLETA - A |  |  |  |  | CHEGADA-A |
+| LOCAL: Brasília/DF |  |  |  |  | LOCAL: |
+| CONSERVADOR: Marcos Faria Matr. 238612- 7 |  |  |  |  | CONSERVADOR: |
+| DATA: |  |  |  |  | DATA: |
+
+| NÚMERO DE REGISTRO: |  |
+| --- | --- |
+| SITUAÇÃO: ( ) Decoração gabinete/residência oficial ( ) Empréstimo ( ) Em processo de restauro ( ) Exposição ( ) Outro: |  |
+| DATA DE SAÍDA: | DATA PREVISTA PARA RETORNO: |
+| NÚMERO PARA CONTATO: |  |
+| OBSERVAÇÕES: |  |
 
 PÁGINA 62
 
@@ -5889,89 +5732,35 @@ II - O segundo turno terá início às 12h00min e término às 19h00min.
 
 Documento assinado digitalmente, original em https://www.dodf.df.gov.br
 
-Diário Oficial do Distrito Federal
+|  | PÁGINA 65 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | Art. 4º. O controle da frequência mensal do servidor compete à chefia imediata e ocorrerá mediante a assinatura da folha de ponto pelo servidor com o registro diário do horário de entrada e saída, atestada pela chefia imediata e endossada pelo dirigente de nível hierárquico imediatamente superior. Parágrafo único. O controle da frequência e pontualidade são de inteira responsabilidade da chefia imediata do servidor. Art. 5º. No cumprimento da jornada de trabalho, deverão ser observadas, além do disposto nesta Portaria, as normas que tratam do assunto, em especial, o Decreto nº 29.018, de 02 de maio de 2008. Art. 6º. O servidor deverá, preferencialmente, agendar seu comparecimento a serviços médicos, odontológicos ou laboratoriais em horários que não coincidam com sua carga horária de trabalho. § 1º Em dia de juntada de atestado de comparecimento o servidor deverá, conforme o caso, cumprir a jornada de 7 ou de 8 horas e não fará jus à acumulação de horas nem à compensação das horas não cumpridas. § 2º O atestado de comparecimento abonará as horas habituais trabalhadas pelo servidor no turno matutino ou vespertino, conforme o caso, cabendo ao servidor complementar sua jornada diária no turno diverso ao do afastamento. Art. 7º. Em dia de evento de capacitação ou atividade externa no interesse da administração, para fins de cumprimento da jornada diária, o servidor computará as horas do evento mais as horas trabalhadas na sua unidade administrativa. Art. 8º. Compete ao titular da Secretaria Extraordinária de Proteção Animal do Distrito Federal dirimir as dúvidas e os casos omissos suscitados na aplicação desta Portaria. Art. 9º. O descumprimento de jornada de trabalho pode caracterizar falta injustificada, inassiduidade habitual, abandono de cargo ou impontualidade, sujeitando-se o servidor à apuração disciplinar nos termos estabelecidos pela Lei Complementar nº 840, de 23 de dezembro de 2011. § 1º Em caso de não cumprimento da jornada pactuada, o servidor não fará mais jus ao regime de sobreaviso, cabendo ao seu chefe imediato comunicar o descumprimento à Diretoria de Gestão de Pessoas da Secretaria de Estado, a qual deverá informar ao servidor a perda do usufruto da jornada de trabalho em turno ininterrupto. § 2º A verificação dos aspectos de assiduidade e de pontualidade, no âmbito das avaliações periódicas de desempenho e da avaliação especial para fins de aquisição de estabilidade, nos termos da legislação específica, observará, no que couber, o disposto nesta Portaria. Art. 10. Esta Portaria entra em vigor na data de sua publicação. RICARDO VILLAFANE Anexo Único Requerimento de jornada de trabalho em Regime de Sobreaviso DECISÃO Nº 42/2025 Consubstanciado no Parecer Técnico - Relatório Execução Objeto(MROSC) SEI-GDF Nº 57/2025 - SETUR/GTPC2019-2024 (164894777), bem como nas informações contidas nos autos (04009-00001412/2021-34), DECIDO pela APROVAÇÃO DAS CONTAS COM RESSALVAS do Termo de Fomento (MROSC) N.º 61/2021, celebrado entre a SECRETARIA DE ESTADO DE TURISMO e o INSTITUTO CULTURAL CAMINHOS, cuja parceria previa a realização do Projeto intitulado de "3º PROGRAMAÇO ONLINE", contido no Processo 04009-00001412/2021-34, baseado no Art. 69 do Decreto 37.843/2016: Art. 69. A decisão final de julgamento das contas pelo administrador público será de: I - aprovação das contas; II - aprovação das contas com ressalvas; ou III - rejeição das contas e imediata instauração da tomada de contas especial. § 1º A aprovação das contas com ressalvas ocorrerá quando, apesar de cumpridos os objetivos e metas da parceria, for constatada impropriedade ou qualquer outra falta que não resulte em dano ao erário. § 2º A rejeição das contas ocorrerá quando comprovado: I - omissão no dever de prestar contas; II - descumprimento injustificado do objeto da parceria; III - dano ao erário decorrente de ato de gestão ilegítimo ou antieconômico; ou IV - desfalque ou desvio de dinheiro, bens ou valores públicos. Em atendimento ao Art. 70, do Decreto 37.843/2016, a decisão final de julgamento das contas deverá ser encaminhada para ciência da organização da sociedade civil. CHRISTIANNO NOGUEIRA ARAÚJO Secretário de Estado GABINETE ORDEM DE SERVIÇO Nº 73, DE 19 DE NOVEMBRO DE 2025 O CHEFE DE GABINETE, DA SECRETARIA DE ESTADO DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RENDA DO DISTRITO FEDERAL, no uso das competências delegadas pelo art. 6º, inciso V, da Portaria nº 107, de 10 de agosto de 2023, republicada no DODF nº 217, de 12 de novembro de 2024, página 13, c/c o art. 244, §2º, da Lei Complementar nº 840, de 23 de dezembro de 2011, e considerando o Relatório 9 (181618365), no Processo nº 04035-00001993/2025-39, resolve: Art. 1º Aplicar a penalidade de ADVERTÊNCIA ESCRITA (Art. 199, LC nº 840/2011), em observância aos princípios da proporcionalidade, da razoabilidade, da tipicidade material e em face do reconhecimento das circunstâncias atenuantes (Art. 197, incisos I e II, LC nº 840/2011), e em DIVERGÊNCIA com a penalidade de Destituição do Cargo em Comissão (Art. 205, LC nº 840/2011) proposta pela Comissão Processante; Art. 2º Dar ciência à interessada, nos termos da lei. Art. 3º Esta Ordem de Serviço entra em vigor na data de sua publicação. RICARDO NINA E SILVA PORTARIA Nº 354, DE 18 DE NOVEMBRO DE 2025 O DEFENSOR PÚBLICO-GERAL DA DEFENSORIA PÚBLICA DO DISTRITO FEDERAL, nos termos do art. 134, §§ 1º, 2º e 3º, da Constituição Federal; art. 114, §1º, da Lei Orgânica do Distrito Federal; art. 2º, § 7ª, da Emenda à Lei Orgânica nº 61/2012; e no uso das atribuições que lhe conferem os artigos 97-A, incisos I e III, e 100, da Lei Complementar Federal nº 80/94, e nos artigos 9º, incisos III, VII e XV, e 21, incisos I e XIII, da Lei Complementar Distrital nº 828/2010, com as alterações promovidas pela Lei Complementar Distrital nº 908/2016, resolve: Art. 1º A Unidade de Gestão de Pessoas, da Defensoria Pública - Geral, da Defensoria Pública do Distrito Federal, para a denominar-se Subsecretaria de Gestão de Pessoas, da Defensoria Pública - Geral, da Defensoria Pública do Distrito Federal. Art. 2º Ficam extintos na estrutura administrativa da Defensoria Pública do Distrito Federal: 02 (dois) Cargos Comissionados Especiais, Símbolo CCEDPDF 05, Chefe, da Unidade de Gestão de Pessoas, da Defensoria Pública - Geral e de Chefe de Gabinete, da Defensoria Pública - Geral. Art. 3º Ficam criados, sem aumento de despesas, na estrutura administrativa da Defensoria Pública do Distrito Federal: 01 (um) Cargo Comissionado Especial, Símbolo CCEDPDF – 02, de Subsecretário(a), da Subsecretaria de Gestão de Pessoas, da Defensoria Pública - Geral; 01 (um) Cargo Comissionado Especial, Símbolo CCEDPDF – 02, de Chefe de Gabinete, da Defensoria Pública - Geral. |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
 
-PÁGINA 65
+| SECRETARIA DE ESTADO DE TURISMO |  |
+| --- | --- |
 
-**Art. 4º.** O controle da frequência mensal do servidor compete à chefia imediata e ocorrerá mediante a assinatura da folha de ponto pelo servidor com o registro diário do horário de entrada e saída, atestada pela chefia imediata e endossada pelo dirigente de nível hierárquico imediatamente superior.
+| SECRETARIA DE ESTADO DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RENDA |  |
+| --- | --- |
 
-**Parágrafo único.** O controle da frequência e pontualidade são de inteira responsabilidade da chefia imediata do servidor.
+| DADOS DO SERVIDOR |  |
+| --- | --- |
+| Nome: |  |
+| CPF: |  |
+| Cargo: |  |
+| Unidade de Exercício: |  |
+| Data de Início da Flexibilização: |  |
+| JORNADA DE TRABALHO DIÁRIA |  |
+| 7 HORAS |  |
+| ( ) 08:00 - 15:00 | ( ) 12:00 - 19:00 |
+| OBSERVAÇÕES |  |
+| 1) Este requerimento deve ser protocolado digitalmente via SEI e enviado à Gerência de Gestão e Desenvolvimento de Pessoas, estando devidamente assinado pelo servidor e pelo Chefe Imediato do setor. 2) O descumprimento da convocação da chefia imediata ou superior hierárquico ensejará o desconto na remuneração, equivalente às 05 (cinco) horas semanais do regime de sobreaviso. 3) Em caso de apresentação de atestado de comparecimento, o servidor deverá, conforme o caso, cumprir a jornada de 07 (sete) ou de 08 (oito) horas e não fará jus à acumulação de horas nem à compensação das horas não cumpridas. 4) Em caso de apresentação de atestado de comparecimento, serão abonadas as horas habituais trabalhadas pelo servidor no turno matutino ou vespertino, conforme o caso, cabendo ao servidor complementar sua jornada diária no turno diverso ao do afastamento. 5) Em dia de evento de capacitação ou atividade externa no interesse da Administração, para fins de cumprimento da jornada diária, o servidor computará as horas do evento mais as horas trabalhadas na sua unidade administrativa. 6) Em caso de não cumprimento da jornada pactuada, o servidor não fará mais jus ao regime de sobreaviso, cabendo ao seu chefe imediato comunicar o descumprimento à Diretoria de Gestão de Pessoas da Secretaria de Estado, a qual deverá informar ao servidor a perda do usufruto da jornada de trabalho em turno ininterrupto. |  |
+| ASSINATURAS |  |
+| Assinatura do Servidor | Assinatura do Chefe Imediato |
+| Data: / / | Data: / / |
 
-**Art. 5º.** No cumprimento da jornada de trabalho, deverão ser observadas, além do disposto nesta Portaria, as normas que tratam do assunto, em especial, o Decreto nº 29.018, de 02 de maio de 2008.
-
-**Art. 6º.** O servidor deverá, preferencialmente, agendar seu comparecimento a serviços médicos, odontológicos ou laboratoriais em horários que não coincidam com sua carga horária de trabalho.
-
-**§ 1º** Em dia de juntada de atestado de comparecimento o servidor deverá, conforme o caso, cumprir a jornada de 7 ou de 8 horas e não fará jus à acumulação de horas nem à compensação das horas não cumpridas.
-
-**§ 2º** O atestado de comparecimento abonará as horas habituais trabalhadas pelo servidor no turno matutino ou vespertino, conforme o caso, cabendo ao servidor complementar sua jornada diária no turno diverso ao do afastamento.
-
-**Art. 7º.** Em dia de evento de capacitação ou atividade externa no interesse da administração, para fins de cumprimento da jornada diária, o servidor computará as horas do evento mais as horas trabalhadas na sua unidade administrativa.
-
-**Art. 8º.** Compete ao titular da Secretaria Extraordinária de Proteção Animal do Distrito Federal dirimir as dúvidas e os casos omissos suscitados na aplicação desta Portaria.
-
-**Art. 9º.** O descumprimento de jornada de trabalho pode caracterizar falta injustificada, inassiduidade habitual, abandono de cargo ou impontualidade, sujeitando-se o servidor à apuração disciplinar nos termos estabelecidos pela Lei Complementar nº 840, de 23 de dezembro de 2011.
-
-**§ 1º** Em caso de não cumprimento da jornada pactuada, o servidor não fará mais jus ao regime de sobreaviso, cabendo ao seu chefe imediato comunicar o descumprimento à Diretoria de Gestão de Pessoas da Secretaria de Estado, a qual deverá informar ao servidor a perda do usufruto da jornada de trabalho em turno ininterrupto.
-
-**§ 2º** A verificação dos aspectos de assiduidade e de pontualidade, no âmbito das avaliações periódicas de desempenho e da avaliação especial para fins de aquisição de estabilidade, nos termos da legislação específica, observará, no que couber, o disposto nesta Portaria.
-
-**Art. 10.** Esta Portaria entra em vigor na data de sua publicação. RICARDO VILLAFANE Anexo Único Requerimento de jornada de trabalho em Regime de Sobreaviso DADOS DO SERVIDOR Nome: CPF: Cargo: Unidade de Exercício: Data de Início da Flexibilização: JORNADA DE TRABALHO DIÁRIA 7 HORAS ( ) 08:00 - 15:00
-
-( ) 12:00 - 19:00
-
-OBSERVAÇÕES
-
-1) Este requerimento deve ser protocolado digitalmente via SEI e enviado à Gerência de Gestão e Desenvolvimento de Pessoas, estando devidamente assinado pelo servidor e pelo Chefe Imediato do setor. 2) O descumprimento da convocação da chefia imediata ou superior hierárquico ensejará o desconto na remuneração, equivalente às 05 (cinco) horas semanais do regime de sobreaviso. 3) Em caso de apresentação de atestado de comparecimento, o servidor deverá, conforme o caso, cumprir a jornada de 07 (sete) ou de 08 (oito) horas e não fará jus à acumulação de horas nem à compensação das horas não cumpridas. 4) Em caso de apresentação de atestado de comparecimento, serão abonadas as horas habituais trabalhadas pelo servidor no turno matutino ou vespertino, conforme o caso, cabendo ao servidor complementar sua jornada diária no turno diverso ao do afastamento. 5) Em dia de evento de capacitação ou atividade externa no interesse da Administração, para fins de cumprimento da jornada diária, o servidor computará as horas do evento mais as horas trabalhadas na sua unidade administrativa. 6) Em caso de não cumprimento da jornada pactuada, o servidor não fará mais jus ao regime de sobreaviso, cabendo ao seu chefe imediato comunicar o descumprimento à Diretoria de Gestão de Pessoas da Secretaria de Estado, a qual deverá informar ao servidor a perda do usufruto da jornada de trabalho em turno ininterrupto.
-
-ASSINATURAS Assinatura do Servidor
-
-Assinatura do Chefe Imediato
-
-Data: / /
-
-Data: / /
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-SECRETARIA DE ESTADO DE TURISMO DECISÃO Nº 42/2025 Consubstanciado no Parecer Técnico - Relatório Execução Objeto(MROSC) SEI-GDF Nº 57/2025 - SETUR/GTPC2019-2024 (164894777), bem como nas informações contidas nos autos (04009-00001412/2021-34), DECIDO pela APROVAÇÃO DAS CONTAS COM RESSALVAS do Termo de Fomento (MROSC) N.º 61/2021, celebrado entre a SECRETARIA DE ESTADO DE TURISMO e o INSTITUTO CULTURAL CAMINHOS, cuja parceria previa a realização do Projeto intitulado de "3º PROGRAMAÇO ONLINE", contido no Processo 04009-00001412/2021-34, baseado no Art. 69 do Decreto 37.843/2016:
-
-**Art. 69.** A decisão final de julgamento das contas pelo administrador público será de:
-
-I - aprovação das contas;
-
-II - aprovação das contas com ressalvas; ou
-
-III - rejeição das contas e imediata instauração da tomada de contas especial.
-
-**§ 1º** A aprovação das contas com ressalvas ocorrerá quando, apesar de cumpridos os objetivos e metas da parceria, for constatada impropriedade ou qualquer outra falta que não resulte em dano ao erário.
-
-**§ 2º** A rejeição das contas ocorrerá quando comprovado:
-
-I - omissão no dever de prestar contas;
-
-II - descumprimento injustificado do objeto da parceria;
-
-III - dano ao erário decorrente de ato de gestão ilegítimo ou antieconômico; ou
-
-IV - desfalque ou desvio de dinheiro, bens ou valores públicos. Em atendimento ao Art. 70, do Decreto 37.843/2016, a decisão final de julgamento das contas deverá ser encaminhada para ciência da organização da sociedade civil. CHRISTIANNO NOGUEIRA ARAÚJO Secretário de Estado
-
-SECRETARIA DE ESTADO DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RENDA GABINETE ORDEM DE SERVIÇO Nº 73, DE 19 DE NOVEMBRO DE 2025 O CHEFE DE GABINETE, DA SECRETARIA DE ESTADO DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RENDA DO DISTRITO FEDERAL, no uso das competências delegadas pelo art. 6º, inciso V, da Portaria nº 107, de 10 de agosto de 2023, republicada no DODF nº 217, de 12 de novembro de 2024, página 13, c/c o art. 244, §2º, da Lei Complementar nº 840, de 23 de dezembro de 2011, e considerando o Relatório 9 (181618365), no Processo nº 04035-00001993/2025-39, resolve:
-
-**Art. 1º** Aplicar a penalidade de ADVERTÊNCIA ESCRITA (Art. 199, LC nº 840/2011), em observância aos princípios da proporcionalidade, da razoabilidade, da tipicidade material e em face do reconhecimento das circunstâncias atenuantes (Art. 197, incisos I e II, LC nº 840/2011), e em DIVERGÊNCIA com a penalidade de Destituição do Cargo em Comissão (Art. 205, LC nº 840/2011) proposta pela Comissão Processante;
-
-**Art. 2º** Dar ciência à interessada, nos termos da lei.
-
-**Art. 3º** Esta Ordem de Serviço entra em vigor na data de sua publicação. RICARDO NINA E SILVA
-
-DEFENSORIA PÚBLICA PORTARIA Nº 354, DE 18 DE NOVEMBRO DE 2025 O DEFENSOR PÚBLICO-GERAL DA DEFENSORIA PÚBLICA DO DISTRITO FEDERAL, nos termos do art. 134, §§ 1º, 2º e 3º, da Constituição Federal; art. 114, §1º, da Lei Orgânica do Distrito Federal; art. 2º, § 7ª, da Emenda à Lei Orgânica nº 61/2012; e no uso das atribuições que lhe conferem os artigos 97-A, incisos I e III, e 100, da Lei Complementar Federal nº 80/94, e nos artigos 9º, incisos III, VII e XV, e 21, incisos I e XIII, da Lei Complementar Distrital nº 828/2010, com as alterações promovidas pela Lei Complementar Distrital nº 908/2016, resolve:
-
-**Art. 1º** A Unidade de Gestão de Pessoas, da Defensoria Pública - Geral, da Defensoria Pública do Distrito Federal, para a denominar-se Subsecretaria de Gestão de Pessoas, da Defensoria Pública - Geral, da Defensoria Pública do Distrito Federal.
-
-**Art. 2º** Ficam extintos na estrutura administrativa da Defensoria Pública do Distrito Federal: 02 (dois) Cargos Comissionados Especiais, Símbolo CCEDPDF 05, Chefe, da Unidade de Gestão de Pessoas, da Defensoria Pública - Geral e de Chefe de Gabinete, da Defensoria Pública - Geral.
-
-**Art. 3º** Ficam criados, sem aumento de despesas, na estrutura administrativa da Defensoria Pública do Distrito Federal: 01 (um) Cargo Comissionado Especial, Símbolo CCEDPDF – 02, de Subsecretário(a), da Subsecretaria de Gestão de Pessoas, da Defensoria Pública Geral; 01 (um) Cargo Comissionado Especial, Símbolo CCEDPDF – 02, de Chefe de Gabinete, da Defensoria Pública - Geral.
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+| DEFENSORIA PÚBLICA |  |
+| --- | --- |
 
 PÁGINA 66
 
@@ -6101,61 +5890,16 @@ ORDEM DE SERVIÇO Nº 110, DE 10 DE NOVEMBRO DE 2025 O ADMINISTRADOR REGIONAL DO
 
 Documento assinado digitalmente, original em https://www.dodf.df.gov.br
 
-Diário Oficial do Distrito Federal
+|  | PÁGINA 69 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | SECRETARIA EXTRAORDINÁRIA DE RELAÇÕES INTERNACIONAIS DESPACHO DO SECRETÁRIO Em 19 de novembro de 2025 PROCESSO SEI: 04037-00000480/2025-54. Interessados: PAULO CESAR PAGI CHAVES. Assunto: AUTORIZAÇÃO DE AFASTAMENTO. AUTORIZO, nos termos previstos no Decreto nº 29.290, de 22 de julho de 2008, combinado com o Decreto nº 45.001, de 26 de setembro de 2023, o deslocamento do Secretário Executivo de Relações Internacionais, PAULO CESAR PAGI CHAVES, matrícula 1.714.631-3, a fim de participar do "Fórum de Negócios Etiópia–Brasil" e outros desdobramentos da agenda, no período de 24 a 26 de novembro de 2025, na cidade de São Paulo/SP, com ônus total para o Distrito Federal, conforme consta nos autos em epígrafe. Após publicado, encaminhe-se à Casa Civil do Distrito Federal, para ciência e adoção das providências pertinentes. MARCUS VINICIUS BRITTO DE ALBUQUERQUE DIAS SECRETARIA DE ESTADO DE ECONOMIA PORTARIA Nº 932, DE 18 DE NOVEMBRO DE 2025 O SECRETÁRIO DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da atribuição que lhe confere o art. 105, parágrafo único, incisos I, III e V da Lei Orgânica do Distrito Federal, considerando o disposto no art. 190 da Lei nº 14.133, de 1º de abril de 2021, que assegura a continuidade do regime jurídico dos contratos celebrados sob a legislação revogada, com fundamento no art. 67 da Lei nº 8.666, de 21 de junho de 1993, resolve: Art. 1º Designar os servidores indicados no Anexo Único desta Portaria, com a respectiva indicação das localidades, para atuarem no âmbito do(s) contrato(s) celebrado(s) entre o Distrito Federal e a(s) empresa(s) especificada(s), cujo objeto é a contratação de agente de integração para operacionalização do Programa de Estágio da Secretaria de Estado de Economia do Distrito Federal - SEECDF mediante concessão de Bolsa-Auxílio, para alunos regularmente matriculados e com frequência efetiva em cursos de ensino regular oferecidos por instituições de educação superior, de educação profissional, de ensino médio e de educação especial, vinculados à estrutura do ensino público e particular, para atendimento das necessidades dos órgãos e entidades que compõem a administração pública direta e indireta do Distrito Federal e demais órgãos e entidades que venham a ser criados, sem interrupções ou descontinuidade. Art. 2º Os servidores de que trata o art. 1º devem observar o disposto no art. 67 da Lei nº 8.666, de 21 de junho de 1993; no inciso II e § 5º do art. 41 do Decreto nº 32.598, de 15 de dezembro de 2010; na Portaria nº 29-SGA, de 25 de fevereiro de 2004, alterada pela Portaria nº 125-SGA, de 30 de abril de 2004; e na Portaria nº 222-SEPLAG, de 31 de dezembro de 2010 e Portaria n° 576, de 28 de dezembro de 2018. Art. 3º Esta Portaria entra em vigor na data de sua publicação. Art. 4º Revogam-se as disposições em contrário. DANIEL IZAIAS DE CARVALHO ANEXO ÚNICO SECRETARIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA ORDEM DE SERVIÇO Nº 557, DE 13 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelas alíneas "c" e "f", inciso II, artigo 2°- A, da Portaria nº 235, de 30 de agosto de 2021, alterado pela Portaria nº 70, de 14 de fevereiro de 2024 e, ainda, todos do Decreto nº 29.290, de 22 de julho de 2008, resolve: AUTORIZAR o afastamento, mediante Dispensa de Ponto, do servidor ROSSINI DIAS DE SOUZA, matrícula nº 46.180-6, Auditor-Fiscal da Receita do Distrito Federal, para participar do evento "80º Encontro Nacional de Coordenadores e Administradores Tributários Estaduais - ENCAT", no dia 26 de novembro de 2025, a ser realizado na cidade de Goiânia/GO, com ônus limitado, mantida a percepção do vencimento e vantagens fixas, nos termos do artigo 1° e inciso II, do artigo 2° e artigo 18, do Decreto n° 29.290, de 22 de julho de 2008. Processo SEI n° 04044-00053948/2025-51. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 571, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04033-00002197/2023-16, resolve: DESIGNAR THAIS RODRIGUES DUTRA, matrícula nº 283.627-5, para substituir o(a) Diretor(a), Símbolo CNE-07, da Diretoria de Administração de Contratos, da Coordenação de Gestão de Contratos e Convênios, da Subsecretaria de Compras Governamentais, da Secretaria Executiva de Contratos, da Secretaria de Estado de Economia do Distrito Federal, no período de 06 e 07 de novembro de 2025, por motivo de afastamento legal do(a) titular. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 572, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04044-00060104/2025-66, resolve: DESIGNAR THIAGO BRANDÃO SANTOS, matrícula nº 272.529-0, para substituir o(a) Chefe, Símbolo CPE-05, da Unidade de Orientação, Controle e Análise Contábil da Administração Direta, da Contadoria Geral do Distrito Federal, da Secretaria Executiva da Finanças, Orçamento e Planejamento, da Secretaria de Estado de Economia do Distrito Federal, nos seguintes períodos: de 13 de dezembro de 2025 a 23 de dezembro de 2025, por motivo de afastamento legal do(a) titular; e 26, 29, 30 e 31 de dezembro de 2025, por motivo de abono anual. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 573, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04044-00060236/2025-98, resolve: DESIGNAR EDSON DE OLIVEIRA JÚNIOR, matrícula nº 91.376-6, para substituir o(a) Gerente, Símbolo CPC-08, da Gerência de Bens Inservíveis, da Diretoria de Patrimônio Mobiliário, da Unidade de Gastão Patrimonial, da Subsecretaria de Administração Geral, da Secretaria Executiva de Administração e Logística, da Secretaria de Estado de Economia do Distrito Federal, no período de 03 de dezembro de 2025 a 12 de dezembro de 2025, por motivo de férias regulamentares. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 574, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04044-00060099/2025-91, resolve: DESIGNAR SALMA NOGUEIRA FARIA DE MELO, matrícula nº 43.614-3, para substituir o(a) Diretor(a), Símbolo CPE-07, da Diretoria de Registro de Acesso aos Sistemas Contábeis, da Unidade de Procedimentos e de Controle de Sistemas Contábeis, da Contadoria Geral do Distrito Federal, da Secretaria Executiva da Finanças, Orçamento e Planejamento, da Secretaria de Estado de Economia do Distrito Federal, no período de 24 de novembro de 2025 a 04 de dezembro de 2025, por motivo de férias regulamentares. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 575, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04044-00060270/2025-62, resolve: DESIGNAR MÁRCIA RÉGIA DE SOUZA CARNAÚBA, matrícula nº 38.734-7, para substituir o(a) Chefe, Símbolo CPC-06, do Núcleo de Controle de Frequência, da Gerência de Cadastro, da Diretoria de Gestão de Pessoas, da Coordenação de Gestão de Pessoas, da Subsecretaria de Administração Geral, da Secretaria Executiva de Administração e Logística, da Secretaria de Estado de Economia do Distrito Federal, em seus afastamentos ou impedimentos legais. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 576, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
 
-PÁGINA 69
-
-SECRETARIA EXTRAORDINÁRIA DE RELAÇÕES INTERNACIONAIS DESPACHO DO SECRETÁRIO Em 19 de novembro de 2025 PROCESSO SEI: 04037-00000480/2025-54. Interessados: PAULO CESAR PAGI CHAVES. Assunto: AUTORIZAÇÃO DE AFASTAMENTO. AUTORIZO, nos termos previstos no Decreto nº 29.290, de 22 de julho de 2008, combinado com o Decreto nº 45.001, de 26 de setembro de 2023, o deslocamento do Secretário Executivo de Relações Internacionais, PAULO CESAR PAGI CHAVES, matrícula 1.714.631-3, a fim de participar do "Fórum de Negócios Etiópia–Brasil" e outros desdobramentos da agenda, no período de 24 a 26 de novembro de 2025, na cidade de São Paulo/SP, com ônus total para o Distrito Federal, conforme consta nos autos em epígrafe. Após publicado, encaminhe-se à Casa Civil do Distrito Federal, para ciência e adoção das providências pertinentes. MARCUS VINICIUS BRITTO DE ALBUQUERQUE DIAS
-
-SECRETARIA DE ESTADO DE ECONOMIA PORTARIA Nº 932, DE 18 DE NOVEMBRO DE 2025 O SECRETÁRIO DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da atribuição que lhe confere o art. 105, parágrafo único, incisos I, III e V da Lei Orgânica do Distrito Federal, considerando o disposto no art. 190 da Lei nº 14.133, de 1º de abril de 2021, que assegura a continuidade do regime jurídico dos contratos celebrados sob a legislação revogada, com fundamento no art. 67 da Lei nº 8.666, de 21 de junho de 1993, resolve:
-
-**Art. 1º** Designar os servidores indicados no Anexo Único desta Portaria, com a respectiva indicação das localidades, para atuarem no âmbito do(s) contrato(s) celebrado(s) entre o Distrito Federal e a(s) empresa(s) especificada(s), cujo objeto é a contratação de agente de integração para operacionalização do Programa de Estágio da Secretaria de Estado de Economia do Distrito Federal - SEECDF mediante concessão de Bolsa-Auxílio, para alunos regularmente matriculados e com frequência efetiva em cursos de ensino regular oferecidos por instituições de educação superior, de educação profissional, de ensino médio e de educação especial, vinculados à estrutura do ensino público e particular, para atendimento das necessidades dos órgãos e entidades que compõem a administração pública direta e indireta do Distrito Federal e demais órgãos e entidades que venham a ser criados, sem interrupções ou descontinuidade.
-
-**Art. 2º** Os servidores de que trata o art. 1º devem observar o disposto no art. 67 da Lei nº 8.666, de 21 de junho de 1993; no inciso II e § 5º do art. 41 do Decreto nº 32.598, de 15 de dezembro de 2010; na Portaria nº 29-SGA, de 25 de fevereiro de 2004, alterada pela Portaria nº 125-SGA, de 30 de abril de 2004; e na Portaria nº 222-SEPLAG, de 31 de dezembro de 2010 e Portaria n° 576, de 28 de dezembro de 2018.
-
-**Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
-
-**Art. 4º** Revogam-se as disposições em contrário. DANIEL IZAIAS DE CARVALHO
-
-ANEXO ÚNICO PROCESSO:
-
-CONTRATO:
-
-EMPRESA
-
-04044-00021630/2024-20
-
-052037/2024
-
-Centro de Integração EmpresaEscola - CIEE
-
-ÓRGÃO/UNIDADE
-
-EXECUTOR TITULAR
-
-MATRÍCULA
-
-EXECUTOR SUPLENTE
-
-MATRÍCULA
-
-Junta Comercial, Industrial e Serviços do Distrito Federal
-
-JESSIA ALLANA DIAS MOREIRA
-
-275.910-1
-
-JESSYCA SOARES ALENCAR
-
-285.291-8
-
-SECRETARIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA ORDEM DE SERVIÇO Nº 557, DE 13 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelas alíneas "c" e "f", inciso II, artigo 2°- A, da Portaria nº 235, de 30 de agosto de 2021, alterado pela Portaria nº 70, de 14 de fevereiro de 2024 e, ainda, todos do Decreto nº 29.290, de 22 de julho de 2008, resolve: AUTORIZAR o afastamento, mediante Dispensa de Ponto, do servidor ROSSINI DIAS DE SOUZA, matrícula nº 46.180-6, Auditor-Fiscal da Receita do Distrito Federal, para participar do evento "80º Encontro Nacional de Coordenadores e Administradores Tributários Estaduais - ENCAT", no dia 26 de novembro de 2025, a ser realizado na cidade de Goiânia/GO, com ônus limitado, mantida a percepção do vencimento e vantagens fixas, nos termos do artigo 1° e inciso II, do artigo 2° e artigo 18, do Decreto n° 29.290, de 22 de julho de 2008. Processo SEI n° 04044-00053948/2025-51. MAGDA DOS SANTOS VOLPE
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-ORDEM DE SERVIÇO Nº 571, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04033-00002197/2023-16, resolve: DESIGNAR THAIS RODRIGUES DUTRA, matrícula nº 283.627-5, para substituir o(a) Diretor(a), Símbolo CNE-07, da Diretoria de Administração de Contratos, da Coordenação de Gestão de Contratos e Convênios, da Subsecretaria de Compras Governamentais, da Secretaria Executiva de Contratos, da Secretaria de Estado de Economia do Distrito Federal, no período de 06 e 07 de novembro de 2025, por motivo de afastamento legal do(a) titular. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 572, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04044-00060104/2025-66, resolve: DESIGNAR THIAGO BRANDÃO SANTOS, matrícula nº 272.529-0, para substituir o(a) Chefe, Símbolo CPE-05, da Unidade de Orientação, Controle e Análise Contábil da Administração Direta, da Contadoria Geral do Distrito Federal, da Secretaria Executiva da Finanças, Orçamento e Planejamento, da Secretaria de Estado de Economia do Distrito Federal, nos seguintes períodos: de 13 de dezembro de 2025 a 23 de dezembro de 2025, por motivo de afastamento legal do(a) titular; e 26, 29, 30 e 31 de dezembro de 2025, por motivo de abono anual. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 573, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04044-00060236/2025-98, resolve: DESIGNAR EDSON DE OLIVEIRA JÚNIOR, matrícula nº 91.376-6, para substituir o(a) Gerente, Símbolo CPC-08, da Gerência de Bens Inservíveis, da Diretoria de Patrimônio Mobiliário, da Unidade de Gastão Patrimonial, da Subsecretaria de Administração Geral, da Secretaria Executiva de Administração e Logística, da Secretaria de Estado de Economia do Distrito Federal, no período de 03 de dezembro de 2025 a 12 de dezembro de 2025, por motivo de férias regulamentares. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 574, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04044-00060099/2025-91, resolve: DESIGNAR SALMA NOGUEIRA FARIA DE MELO, matrícula nº 43.614-3, para substituir o(a) Diretor(a), Símbolo CPE-07, da Diretoria de Registro de Acesso aos Sistemas Contábeis, da Unidade de Procedimentos e de Controle de Sistemas Contábeis, da Contadoria Geral do Distrito Federal, da Secretaria Executiva da Finanças, Orçamento e Planejamento, da Secretaria de Estado de Economia do Distrito Federal, no período de 24 de novembro de 2025 a 04 de dezembro de 2025, por motivo de férias regulamentares. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 575, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de agosto de 2021, e; com base no Art. 3º do Decreto nº 39.002, de 24 de abril de 2018, que regulamenta os arts. 44 e 45 da Lei Complementar nº 840, de 23 de dezembro de 2011, e diante do contido no Processo nº 04044-00060270/2025-62, resolve: DESIGNAR MÁRCIA RÉGIA DE SOUZA CARNAÚBA, matrícula nº 38.734-7, para substituir o(a) Chefe, Símbolo CPC-06, do Núcleo de Controle de Frequência, da Gerência de Cadastro, da Diretoria de Gestão de Pessoas, da Coordenação de Gestão de Pessoas, da Subsecretaria de Administração Geral, da Secretaria Executiva de Administração e Logística, da Secretaria de Estado de Economia do Distrito Federal, em seus afastamentos ou impedimentos legais. MAGDA DOS SANTOS VOLPE ORDEM DE SERVIÇO Nº 576, DE 18 DE NOVEMBRO DE 2025 A SECRETÁRIA EXECUTIVA DE ADMINISTRAÇÃO E LOGÍSTICA, DA SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL, no uso da competência delegada pelo art. 2º - A, inciso II, alínea "a", da Portaria nº 235, de 30 de
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+| PROCESSO: | CONTRATO: |  | EMPRESA |  |
+| --- | --- | --- | --- | --- |
+| 04044-00021630/2024-20 | 052037/2024 |  | Centro de Integração Empresa- Escola - CIEE |  |
+| ÓRGÃO/UNIDADE | EXECUTOR TITULAR | MATRÍCULA | EXECUTOR SUPLENTE | MATRÍCULA |
+| Junta Comercial, Industrial e Serviços do Distrito Federal | JESSIA ALLANA DIAS MOREIRA | 275.910-1 | JESSYCA SOARES ALENCAR | 285.291-8 |
 
 PÁGINA 70
 
@@ -6665,71 +6409,16 @@ II - MERCÚRIO JOAQUIM RÊGO, Gerente de Serviços e Reformas, da Diretoria de S
 
 Documento assinado digitalmente, original em https://www.dodf.df.gov.br
 
-PÁGINA 82
+|  | PÁGINA 82 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | SECRETARIA DE ESTADO DE OBRAS E INFRAESTRUTURA PORTARIA Nº 136, DE 19 DE NOVEMBRO DE 2025 O SECRETÁRIO DE ESTADO DE OBRAS E INFRAESTRUTURA DO DISTRITO FEDERAL, no uso das atribuições que lhe confere o artigo 105, incisos I e VII, da Lei Orgânica do Distrito Federal, e nos termos do artigo 140, inciso I, b, da Lei nº 14.133/2021, de 1º de abril de 2021, resolve: Art. 1º Instituir Comissão para o Recebimento Definitivo do Contrato nº 017/2023 - SODF (115815726), cujo objeto é a “execução de serviços de remanejamento de redes de distribuição de energia elétrica, aéreas, primárias na classe de 15kV, e secundárias, na classe de 1kV, com fornecimento de materiais, interferentes com o projeto de reformulação do Sistema Viário, SIV 085/2021, para duplicação de trecho da Via de Ligação Guará - Núcleo Bandeirante, entre a ponte sobre o Córrego Vicente Pires e a rotatória de acesso à DF 079”, que faz a Secretaria de Estado de Obras e Infraestrutura do Distrito Federal e a empresa Lighting Engenharia e Comercio LTDA-EPP. Art. 2º A Comissão mencionada no artigo anterior será composta por: a) VILMAR AZEVEDO, matrícula nº 274.497-X; b) VITOR HERMES DE CASTRO, matrícula nº 284.946-1; e c) CRISTHIAN CARVALHO NOGUEIRA MENDES MARTINS, matrícula nº 286.396-0. Art. 3º Compete a esta Comissão receber a entrega definitiva da obra objeto do contrato mencionado no Art. 1º, bem como emitir documento de Termo de Recebimento Definitivo. Art. 4º A Comissão será coordenada pelo Servidor VILMAR AZEVEDO. Art. 5º Esta Portaria entra em vigor na data de sua publicação. Art. 6º Revogam-se as disposições em contrário. VALTER CASIMIRO SILVEIRA COMPANHIA URBANIZADORA DA NOVA CAPITAL DO BRASIL DESPACHO DO DIRETOR-PRESIDENTE Em 19 de novembro de 2025 PROCESSOS N.°s 00112-00019047/2025-73 e 00112-00014497/2024-99. INTERESSADO: RONALDO BARROS DE ARAÚJO. ASSUNTO: EXTRATO DO JULGAMENTO DE PROCESSO ADMINISTRATIVO DISCIPLINAR (185361847).APLICAR a penalidade de demissão, por justa causa, ao empregado público RONALDO BARROS DE ARAÚJO, matrícula n.° 73.529-9, Agente Operacional, Técnico em Laboratório, com desligamento a contar de 07/11/2025, conforme Parecer SEI-GDF n.° 359/2025 - NOVACAP/PRES/DJ/DCO (175551153), fundamentado no art. 194, VI, da Lei Complementar n° 840/2011, c/c art. 482, alínea "c", da CLT, e no art. 297, do Código Penal brasileiro c/c art. 482, 'a', da CLT, diante das infrações comprovadas nos autos do processo SEI/GDF n.° 00112-00014497/2024-99. FERNANDO RODRIGUES FERREIRA LEITE DESPACHO DO DIRETOR-PRESIDENTE Em 19 de novembro de 2025 PROCESSOS N.°s 00112-00019052/2025-86 e 00112-00001455/2024-98. INTERESSADO: JOSÉ MARIA EDVIGES DA SILVA. ASSUNTO: EXTRATO DO JULGAMENTO DE PROCESSO ADMINISTRATIVO DISCIPLINAR (184661815).APLICAR a penalidade de demissão, por justa causa, ao empregado público JOSÉ MARIA EDVIGES DA SILVA, matrícula n.° 73.924-3, Auxiliar Operacional - Lubrificador, com desligamento a contar de 05/11/2025, conforme Parecer SEI-GDF n.° 455/2025 - NOVACAP/PRES/DJ/DCO (180488268), fundamentado no art. 12, inciso II, art. 13, III, § 1°, e art. 17, do Regulamento Disciplinar; no art. 482, alínea "a", da CLT; arts 9°, 10 e 11 da Lei Federal n° 14.230/2021; art. 9°, inciso IV, do Código de Ética e Conduta e art. 18, item 5, do Regulamento de Pessoal da NOVACAP, diante das infrações comprovadas nos autos do processo SEI/GDF n.° 00112-00001455/2024-98. FERNANDO RODRIGUES FERREIRA LEITE DEPARTAMENTO DE ESTRADAS DE RODAGEM SUPERINTENDÊNCIA ADMINISTRATIVA E FINANCEIRA ORDEM DE SERVIÇO Nº 633, DE 18 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe são conferidas no art. 89, do Regimento Interno, aprovado pelo Decreto nº 37.949, de 12/01/2017, c/c a Instrução nº 26, de 09/03/2017 – DER/DF, e de acordo com as disposições contidas na Instrução Normativa nº 5, de 26/05/2017 – SG/MPDG, e no Decreto nº 32.598, de 15/12/2010, resolve: Art. 1º Designar os servidores abaixo relacionados para atuarem como equipe Equipe de Planejamento da Contratação para Projeto de Contratação de Recursos de Dispositivos Móveis, tipo tablet, para atender demanda institucional do DER-DF, Processo SEI/GDF n.º 00113-00022637/2025-55. Art. 2º Os servidores deverão exercer as atividade conforme disposto na Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022. Art. 3º Esta Ordem de Serviço entra em vigor na data de sua publicação. MAURICIO THEODOSIO MATTOS MARQUES ORDEM DE SERVIÇO Nº 634, DE 18 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o servidor RODRIGO DE SOUZA COUTO, matrícula nº 01855948, para substituir a servidora LUZINETE FERNANDES NOGUEIRA, matrícula nº 02443767, no cargo de CHEFE DO NÚCLEO ADMINISTRATIVO DA DIRETORIA DE MEIO AMBIENTE. do DER/DF, Símbolo CC-08, no período de 18/11/2025 à 27/11/2025, por motivo de FÉRIAS DA TITULAR DE CARGO. MAURICIO THEODOSIO MATTOS MARQUES ORDEM DE SERVIÇO Nº 635, DE 19 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o servidor EDSON SOUSA DE ALMEIDA, matrícula nº 93.702-9, para substituir o servidor IVANILDO PEREIRA DA ROCHA, matrícula nº 94.310-X, no cargo de ENCARREGADO DE ELÉTRICA DE VEÍCULO do DER/DF, Símbolo CPC-06, no período de 04/12/2025 a 05/12/2025, 08/12/2025 a 26/12/2025, 29/12/2025 a 31/12/2025, 01/01/2026 a 02/01/2026, e, 05/01/2026 a 16/01/2026, por motivo de abono de ponto anual, recesso e férias do titular do cargo. MAURICIO THEODOSIO MATTOS MARQUES ORDEM DE SERVIÇO Nº 636, DE 19 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o servidor JOÃO HENRIQUE XAVIER, matrícula nº 01856456, para substituir o servidor DIVINO MONTEIRO DA SILVA, matrícula nº 02220075, no cargo de Chefe do Núcleo de Fiscalização de Faixas de Domínio do DER/DF, Símbolo CPC-08, no período de 15/12/2025 a 22/12/2025, por motivo de férias regulamentares do(a) titular do cargo. MAURICIO THEODOSIO MATTOS MARQUES ORDEM DE SERVIÇO Nº 637, DE 19 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o servidor VIVIAN DE ATAÍDES ROSA BORGES, matrícula nº 223869-1, para substituir o servidor GUSTAVO DE SOUSA ESTEVAM, matrícula nº 223895-0, no cargo de Chefe de Núcleo do DER/DF, Símbolo CPC-08, no período de 08/12 a 17/12/2025 e 22/12 a 26/12/2025, por motivo de Férias regulares do Titular e Recesso de Final de Ano do titular. MAURICIO THEODOSIO MATTOS MARQUES ORDEM DE SERVIÇO Nº 638, DE 19 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o(a) servidor(a) ELVANE GONZAGA, matrícula nº 93.847-5, para substituir o servidor SAULO JACINTO DA SILVA, matrícula nº 94.230-8, no cargo de Encarregado de Veículos a Gasolina do DER/DF, Símbolo CPC-06, no período de 24/11 e 25/11/25, por motivo de Abono de Ponto Anual. MAURICIO THEODOSIO MATTOS MARQUES |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
 
-Diário Oficial do Distrito Federal SECRETARIA DE ESTADO DE OBRAS E INFRAESTRUTURA
-
-PORTARIA Nº 136, DE 19 DE NOVEMBRO DE 2025 O SECRETÁRIO DE ESTADO DE OBRAS E INFRAESTRUTURA DO DISTRITO FEDERAL, no uso das atribuições que lhe confere o artigo 105, incisos I e VII, da Lei Orgânica do Distrito Federal, e nos termos do artigo 140, inciso I, b, da Lei nº 14.133/2021, de 1º de abril de 2021, resolve:
-
-**Art. 1º** Instituir Comissão para o Recebimento Definitivo do Contrato nº 017/2023 SODF (115815726), cujo objeto é a “execução de serviços de remanejamento de redes de distribuição de energia elétrica, aéreas, primárias na classe de 15kV, e secundárias, na classe de 1kV, com fornecimento de materiais, interferentes com o projeto de reformulação do Sistema Viário, SIV 085/2021, para duplicação de trecho da Via de Ligação Guará - Núcleo Bandeirante, entre a ponte sobre o Córrego Vicente Pires e a rotatória de acesso à DF 079”, que faz a Secretaria de Estado de Obras e Infraestrutura do Distrito Federal e a empresa Lighting Engenharia e Comercio LTDA-EPP.
-
-**Art. 2º** A Comissão mencionada no artigo anterior será composta por:
-
-a) VILMAR AZEVEDO, matrícula nº 274.497-X;
-
-b) VITOR HERMES DE CASTRO, matrícula nº 284.946-1; e
-
-c) CRISTHIAN CARVALHO NOGUEIRA MENDES MARTINS, matrícula nº 286.396-0.
-
-**Art. 3º** Compete a esta Comissão receber a entrega definitiva da obra objeto do contrato mencionado no Art. 1º, bem como emitir documento de Termo de Recebimento Definitivo.
-
-**Art. 4º** A Comissão será coordenada pelo Servidor VILMAR AZEVEDO.
-
-**Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
-
-**Art. 6º** Revogam-se as disposições em contrário. VALTER CASIMIRO SILVEIRA
-
-COMPANHIA URBANIZADORA DA NOVA CAPITAL DO BRASIL DESPACHO DO DIRETOR-PRESIDENTE Em 19 de novembro de 2025 PROCESSOS N.°s 00112-00019047/2025-73 e 00112-00014497/2024-99. INTERESSADO: RONALDO BARROS DE ARAÚJO. ASSUNTO: EXTRATO DO JULGAMENTO DE PROCESSO ADMINISTRATIVO DISCIPLINAR (185361847).APLICAR a penalidade de demissão, por justa causa, ao empregado público RONALDO BARROS DE ARAÚJO, matrícula n.° 73.529-9, Agente Operacional, Técnico em Laboratório, com desligamento a contar de 07/11/2025, conforme Parecer SEI-GDF n.° 359/2025 - NOVACAP/PRES/DJ/DCO (175551153), fundamentado no art. 194, VI, da Lei Complementar n° 840/2011, c/c art. 482, alínea "c", da CLT, e no art. 297, do Código Penal brasileiro c/c art. 482, 'a', da CLT, diante das infrações comprovadas nos autos do processo SEI/GDF n.° 00112-00014497/2024-99. FERNANDO RODRIGUES FERREIRA LEITE DESPACHO DO DIRETOR-PRESIDENTE Em 19 de novembro de 2025 PROCESSOS N.°s 00112-00019052/2025-86 e 00112-00001455/2024-98. INTERESSADO: JOSÉ MARIA EDVIGES DA SILVA. ASSUNTO: EXTRATO DO JULGAMENTO DE PROCESSO ADMINISTRATIVO DISCIPLINAR (184661815).APLICAR a penalidade de demissão, por justa causa, ao empregado público JOSÉ MARIA EDVIGES DA SILVA, matrícula n.° 73.924-3, Auxiliar Operacional Lubrificador, com desligamento a contar de 05/11/2025, conforme Parecer SEI-GDF n.° 455/2025 - NOVACAP/PRES/DJ/DCO (180488268), fundamentado no art. 12, inciso II, art. 13, III, § 1°, e art. 17, do Regulamento Disciplinar; no art. 482, alínea "a", da CLT; arts 9°, 10 e 11 da Lei Federal n° 14.230/2021; art. 9°, inciso IV, do Código de Ética e Conduta e art. 18, item 5, do Regulamento de Pessoal da NOVACAP, diante das infrações comprovadas nos autos do processo SEI/GDF n.° 00112-00001455/2024-98. FERNANDO RODRIGUES FERREIRA LEITE
-
-NOME
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 MATRÍCULA TIPO DE DESIGNAÇÃO
-
-JESSE GOUVEA DE OLIVEIRA
-
-0094151-4
-
-INTEGRANTE DEMANDANTE
-
-WILLIAM ALVES CASTRO
-
-0218809-0
-
-INTEGRANTE TÉCNICO
-
-VERÔNICA DA SILVA LOPES
-
-0220803-2
-
-INTEGRANTE ADMINISTRATIVO/FINANCEIRO
-
-**Art. 2º** Os servidores deverão exercer as atividade conforme disposto na Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022.
-
-**Art. 3º** Esta Ordem de Serviço entra em vigor na data de sua publicação. MAURICIO THEODOSIO MATTOS MARQUES ORDEM DE SERVIÇO Nº 634, DE 18 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o servidor RODRIGO DE SOUZA COUTO, matrícula nº 01855948, para substituir a servidora LUZINETE FERNANDES NOGUEIRA, matrícula nº 02443767, no cargo de CHEFE DO NÚCLEO ADMINISTRATIVO DA DIRETORIA DE MEIO AMBIENTE. do DER/DF, Símbolo CC-08, no período de 18/11/2025 à 27/11/2025, por motivo de FÉRIAS DA TITULAR DE CARGO. MAURICIO THEODOSIO MATTOS MARQUES ORDEM DE SERVIÇO Nº 635, DE 19 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o servidor EDSON SOUSA DE ALMEIDA, matrícula nº 93.702-9, para substituir o servidor IVANILDO PEREIRA DA ROCHA, matrícula nº 94.310-X, no cargo de ENCARREGADO DE ELÉTRICA DE VEÍCULO do DER/DF, Símbolo CPC-06, no período de 04/12/2025 a 05/12/2025, 08/12/2025 a 26/12/2025, 29/12/2025 a 31/12/2025, 01/01/2026 a 02/01/2026, e, 05/01/2026 a 16/01/2026, por motivo de abono de ponto anual, recesso e férias do titular do cargo. MAURICIO THEODOSIO MATTOS MARQUES ORDEM DE SERVIÇO Nº 636, DE 19 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o servidor JOÃO HENRIQUE XAVIER, matrícula nº 01856456, para substituir o servidor DIVINO MONTEIRO DA SILVA, matrícula nº 02220075, no cargo de Chefe do Núcleo de Fiscalização de Faixas de Domínio do DER/DF, Símbolo CPC-08, no período de 15/12/2025 a 22/12/2025, por motivo de férias regulamentares do(a) titular do cargo. MAURICIO THEODOSIO MATTOS MARQUES
-
-SUPERINTENDÊNCIA ADMINISTRATIVA E FINANCEIRA
-
-ORDEM DE SERVIÇO Nº 637, DE 19 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o servidor VIVIAN DE ATAÍDES ROSA BORGES, matrícula nº 223869-1, para substituir o servidor GUSTAVO DE SOUSA ESTEVAM, matrícula nº 223895-0, no cargo de Chefe de Núcleo do DER/DF, Símbolo CPC-08, no período de 08/12 a 17/12/2025 e 22/12 a 26/12/2025, por motivo de Férias regulares do Titular e Recesso de Final de Ano do titular. MAURICIO THEODOSIO MATTOS MARQUES
-
-ORDEM DE SERVIÇO Nº 633, DE 18 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe são conferidas no art. 89, do Regimento Interno, aprovado pelo Decreto nº 37.949, de 12/01/2017, c/c a Instrução nº 26, de 09/03/2017 – DER/DF, e de acordo com as disposições contidas na Instrução Normativa nº 5, de 26/05/2017 – SG/MPDG, e no Decreto nº 32.598, de 15/12/2010, resolve:
-
-**Art. 1º** Designar os servidores abaixo relacionados para atuarem como equipe Equipe de Planejamento da Contratação para Projeto de Contratação de Recursos de Dispositivos Móveis, tipo tablet, para atender demanda institucional do DER-DF, Processo SEI/GDF n.º 00113-00022637/2025-55.
-
-ORDEM DE SERVIÇO Nº 638, DE 19 DE NOVEMBRO DE 2025 O SUPERINTENDENTE ADMINISTRATIVO E FINANCEIRO, DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO DISTRITO FEDERAL, no uso das atribuições que lhe confere a Instrução nº 01, de 16 /04/2018, publicada no Diário Oficial nº 74 de 18/04/2018 e em conformidade com os termos dos artigos 44 e 45, da Lei Complementar n.º 840, de 23/12/2011 e do Decreto nº 39.002, de 24/04/2018, resolve: DESIGNAR o(a) servidor(a) ELVANE GONZAGA, matrícula nº 93.847-5, para substituir o servidor SAULO JACINTO DA SILVA, matrícula nº 94.230-8, no cargo de Encarregado de Veículos a Gasolina do DER/DF, Símbolo CPC-06, no período de 24/11 e 25/11/25, por motivo de Abono de Ponto Anual. MAURICIO THEODOSIO MATTOS MARQUES
-
-DEPARTAMENTO DE ESTRADAS DE RODAGEM
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+| NOME | MATRÍCULA | TIPO DE DESIGNAÇÃO |
+| --- | --- | --- |
+| JESSE GOUVEA DE OLIVEIRA | 0094151-4 | INTEGRANTE DEMANDANTE |
+| WILLIAM ALVES CASTRO | 0218809-0 | INTEGRANTE TÉCNICO |
+| VERÔNICA DA SILVA LOPES | 0220803-2 | INTEGRANTE ADMINISTRATIVO/FINANCEIRO |
 
 PÁGINA 83
 
@@ -7363,181 +7052,46 @@ PORTARIA N° 459, DE 18 DE NOVEMBRO DE 2025 O PRESIDENTE DO TRIBUNAL DE CONTAS D
 
 Documento assinado digitalmente, original em https://www.dodf.df.gov.br
 
-Diário Oficial do Distrito Federal
-
-PÁGINA 92
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-RELAÇÃO DE 10 VENDEDORES AMBULANTES CONTEMPLADOS, PELO EDITAL Nº 62/2025-SEGOV MODALIDADE BARRACA, PARA ÁREA PÚBLICA NO ESTACIONAMENTO PÚBLICO DA BIBLIOTECA NACIONAL DE BRASÍLIA, ESPLANADA DOS MINISTÉRIOS - BRASÍLIA/DF, PARA EVENTO "MARCHA DAS MULHERES NEGRAS 2025", DIA 25/11/2025
-
-SEÇÃO III PODER LEGISLATIVO CÂMARA LEGISLATIVA MESA DIRETORA GABINETE DA MESA DIRETORA SECRETARIA GERAL ACORDO DE COOPERAÇÃO TÉCNICA Processo: 00001-00040779/2025-34. Favorecido: Centro Universitário de Brasília – UniCEUB. Objeto: O presente Acordo de Cooperação Técnica tem por finalidade a realização de ações conjuntas entre a Câmara Legislativa do Distrito Federal (CLDF) e o Centro Universitário de Brasília (UniCEUB), conforme disposto no Documento SEI nº 2421502. Vigência: Este instrumento entra em vigor na data de sua assinatura pelos respectivos órgãos e terá duração de 24 (vinte e quatro) meses. O acordo poderá ser rescindido a qualquer tempo, mediante notificação formal, por manifestação unilateral da parte interessada, com antecedência mínima de 60 (sessenta) dias. Fundamentação Legal: O presente acordo observa as disposições da Lei nº 14.133, de 1º de abril de 2021, do Decreto nº 11.531, de 16 de maio de 2023, e suas alterações. Assinaturas: João Monteiro Neto – Secretário-Geral da Mesa Diretora da CLDF, e o Prof. Dr. Pio Pacelli Moreira Lopes – Reitor do UniCEUB
-
-FUNDO DE ASSISTÊNCIA À SAÚDE DOS DEPUTADOS DISTRITAIS E SERVIDORES DA CÂMARA LEGISLATIVA EXTRATO DE TERMO ADITIVO Processo nº SEI 00001-00037221/2020-67. Segundo Termo Aditivo ao Termo de Credenciamento nº 9/2022, firmado entre o Fundo de Assistência à Saúde dos Deputados Distritais e Servidores da Câmara Legislativa do Distrito Federal – FASCAL e o HOME HOSPITAL ORTOPÉDICO E MEDICINA ESPECIALIZADA LTDA. Objeto: Inclusão do pacote de materiais descartáveis de uso comum no rol de procedimentos dos serviços prestados pela Credenciada. Vigência: a partir da publicação deste extrato de Termo Aditivo no Diário Oficial do Distrito Federal - DODF. Legislação: art. 124, II, da Lei n° 14.133/2021. Partes: pelo FASCAL, Sr. Geovane de Freitas Oliveira e, pela Credenciada, Sr. Nabil Nazir El Haje.
-
-SECRETARIA DE ESTADO DE GOVERNO SECRETARIA EXECUTIVA DAS CIDADES RELAÇÃO COM 20 VENDEDORES AMBULANTES CONTEMPLADOS DE ACORDO COM O EDITAL Nº 62/2025 MODALIDADE CAIXEIRO, PARA O LICENCIAMENTO EVENTUAL, NO ESTACIONAMENTO DO SESI LAB, PRÓXIMO AS BARRACAS E ACOMPANHANDO A MARCHA, PARA O EVENTO "MARCHA DAS MULHERES NEGRAS 2025", QUE OCORRERÁ NO DIA 25/11/2025 Nº
-
-VENDEDORES AMBULANTES - CAIXEIRO
-
-CPF
-
-ANTONIA CARVALHO DA SILVA
-
-XXX.869.531-XX
-
-CHARLES CRUZ DE ARAUJO
-
-XXX.171.821-XX
-
-CLAUDIANE DE NAZARE SILVA
-
-XXX.670.843-XX
-
-CLEIDE SIRINO DE SOUZA
-
-XXX.769.785-XX
-
-DANIELA TEODORO BARBOSA
-
-XXX.610.351-XX
-
-FLAVIO PEREIRA DA SILVA
-
-XXX.489.961-XX
-
-FRANCISCA IDELIA DA SILVA SANTOS
-
-XXX.730.233-XX
-
-FRANCISCA JUCIANA DOS SANTOS DUTRA
-
-XXX.591.343-XX
-
-FRANCISCO DJENIVAN RIBEIRO FREIRE
-
-XXX.947.513-XX
-
-10
-
-JEAN CARLOS MACIEL COSTA
-
-XXX.132.271-XX
-
-11
-
-JEFFERSON DE SOUZA FERREIRA
-
-XXX.380.471-XX
-
-12
-
-JULIO CESAR BANDEIRA GOMES
-
-XXX.954.131-XX
-
-13
-
-JULIO CESAR BISPO
-
-XXX.483.311-XX
-
-14
-
-MARLON MARQUES DA SILVA
-
-XXX.974.241-XX
-
-15
-
-ROSANGELA ALVES DA COSTA
-
-XXX.092.993-XX
-
-16
-
-ROZELIA DE SIQUEIRA SILVA
-
-XXX.752.933-XX
-
-17
-
-THALISSON NUNES DA SILVA
-
-XXX.248.091-XX
-
-18
-
-TOMAZ PEREIRA DE CASTRO FILHO
-
-XXX.567.291-XX
-
-19
-
-WALKIRIA APARECIDA PEREIRA CUNHA
-
-XXX.807.661-XX
-
-20
-
-WERBERT DA SILVA SANTOS
-
-XXX.719.911-XX
-
-TAKANE KIYOTSUKA DO NASCIMENTO Secretário Executivo
-
-Nº
-
-VENDEDORES AMBULANTES - BARRACA
-
-CPF
-
-ANA PAULA SILVA FONTENELE
-
-XXX.817.741-XX
-
-ANTONIA FERREIRA SOUZA
-
-XXX.967.201-XX
-
-ELIOMAR FERREIRA DOS SANTOS
-
-XXX.744.561-XX
-
-ELISANGELA OLIVEIRA INÁCIO
-
-XXX.471.245-XX
-
-JOÃO VITOR FERREIRA DOS SANTOS
-
-XXX.287.061-XX
-
-LOURIVAL DA SILVA CARVALHO
-
-XXX.695.001-XX
-
-MARIA CLARA SOARES DOS SANTOS
-
-XXX.320.731-XX
-
-ODETE DE ASSIS TAVARES
-
-XXX.181.221-XX
-
-THALIA DA SILVA ALVES
-
-XXX.245.551-XX
-
-10
-
-VIRGINIA CORREIA VIANA
-
-XXX.788.731-XX
-
-TAKANE KIYOTSUKA DO NASCIMENTO Secretário Executivo
-
-COMISSÃO PERMANENTE DE LICITAÇÃO DE FEIRAS TERMO DE HOMOLOGAÇÃO E ADJUDICAÇÃO DE LICITAÇÃO EDITAL DE CONCORRÊNCIA PÚBLICA Nº 05/2025 PROCESSO SEI-GDF nº: 0401800001090/2025-48. TIPO: Maior Lance ou Oferta. OBJETO: seleção de pessoas físicas ou pessoas jurídicas para a exploração comercial dos mobiliários urbanos desocupados, localizados na Feira Permanente da 202 de Samambaia. A PRESIDENTE DA COMISSÃO DE LICITAÇÃO DE FEIRA, DA SECRETARIA EXECUTIVA DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso de suas atribuições regimentais, delegadas pela Ordem de Serviço nº 99, de 08 de maio de 2025, nos termos da Lei nº 14.133/2021 e Decreto nº 44.330/2023, TORNA PÚBLICO a ADJUDICAÇÃO E HOMOLOGAÇÃO do objeto do Certame, sendo vencedores os seguintes licitantes que apresentaram proposta mais vantajosa para a Administração Pública do Distrito Federal, com o box arrematado, nome completo e CPF/CNPJ, nesta ordem: 05C, KEDMA NEVES RODRIGUES, 042.***.***-78; 14-C, SILVARNEY QUEDES RAMOS, 728.***.***-91; 07-D, 08-D, FRANCISCO JOSE PAZ DE CARVALHO, 183.***.***-82; 21-D, DARIO GENERINO DE LIMA, 277.***.***-20; 08-F, 23-F, MARIA DILVA SANTOS OLIVEIRA, 539.***.***-53; 9K, FABIANO PEDROSO DEL CARTILO GOES, 908.***.***-78; 15-K, PEDRO NUNES COSTA, 151.***.***-00; Brasília/DF, 19 de novembro de 2025. ANTÔNIA SOUSA SILVA Presidente da Comissão TERMO HOMOLOGAÇÃO E ADJUDICAÇÃO DE LICITAÇÃO EDITAL DE CONCORRÊNCIA PÚBLICA Nº 06/2025 PROCESSO SEI-GDF nº: 0401800001089/2025-13. TIPO: Maior Lance ou Oferta. OBJETO: seleção de pessoas físicas ou pessoas jurídicas para a exploração comercial dos mobiliários urbanos desocupados, localizados na Feira Permanente da 210 de Samambaia. A PRESIDENTE DA COMISSÃO DE LICITAÇÃO DE FEIRA, DA SECRETARIA EXECUTIVA DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso de suas atribuições regimentais, delegadas pela Ordem de Serviço nº 99, de 08 de maio de 2025, nos termos da Lei nº 14.133/2021 e Decreto nº 44.330/2023, TORNA PÚBLICO a ADJUDICAÇÃO E HOMOLOGAÇÃO do objeto do Certame, sendo vencedores os seguintes licitantes que apresentaram proposta mais vantajosa para a Administração Pública do Distrito Federal, com o box arrematado, nome completo e CPF/CNPJ, nesta ordem: 3-A, 4A, 5 -A, LEANDRO ARAUJO FONSECA, 722.***.***-00; 8A, FABIO DANILLO DA SILVA TELES, 064.***.***-80; 14A, 15 -A, VALBER OLIVEIRA VELOSO, 041.***.***-36; 30A, SULIVANDA MOUZINHO DA SILVA, 005.***.***-66; 134-E, 148-E, ADEMAR RODRIGUES VIEIRA FILHO, 537.***.***-78; 146-E, 147-E, ROSANIA SERPA RODRIGUES, 212.***.***-91; 170-F, UILIAM GOMES BARBOSA, 014.***.***-36; 171-F, MARILENA DA SILVA SOUZA; 417.***.***-53. Brasília/DF, 19 de novembro de 2025. ANTÔNIA SOUSA SILVA Presidente da Comissão TERMO DE HOMOLOGAÇÃO E ADJUDICAÇÃO DE LICITAÇÃO EDITAL DE CONCORRÊNCIA PÚBLICA Nº 10/2025 PROCESSO SEI-GDF nº: 0401800001092/2025-37. TIPO: Maior Lance ou Oferta. OBJETO: seleção de pessoas físicas ou pessoas jurídicas para a exploração comercial dos mobiliários urbanos desocupados, localizados na Feira Permanente da Guariroba. A PRESIDENTE DA COMISSÃO DE LICITAÇÃO DE FEIRA, DA SECRETARIA EXECUTIVA DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso de suas atribuições regimentais, delegadas pela Ordem de Serviço nº 99, de 08 de maio de 2025, nos termos da Lei nº 14.133/2021 e Decreto nº 44.330/2023, TORNA PÚBLICO a ADJUDICAÇÃO E HOMOLOGAÇÃO do objeto do Certame, sendo vencedores os seguintes licitantes que apresentaram proposta mais vantajosa para a Administração Pública do Distrito Federal, com o box arrematado, nome completo e CPF/CNPJ, nesta ordem: 16-A, 16-B, 16-C, 16-D, ELDER EFRAIN ALCOJORADO BERNARDO, 044.***.***-75; 17-A, 17-B, 17-C, 17-D, REBECCA ALCOJORADO
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+|  | PÁGINA 92 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | SEÇÃO III PODER LEGISLATIVO CÂMARA LEGISLATIVA MESA DIRETORA GABINETE DA MESA DIRETORA SECRETARIA GERAL ACORDO DE COOPERAÇÃO TÉCNICA Processo: 00001-00040779/2025-34. Favorecido: Centro Universitário de Brasília – UniCEUB. Objeto: O presente Acordo de Cooperação Técnica tem por finalidade a realização de ações conjuntas entre a Câmara Legislativa do Distrito Federal (CLDF) e o Centro Universitário de Brasília (UniCEUB), conforme disposto no Documento SEI nº 2421502. Vigência: Este instrumento entra em vigor na data de sua assinatura pelos respectivos órgãos e terá duração de 24 (vinte e quatro) meses. O acordo poderá ser rescindido a qualquer tempo, mediante notificação formal, por manifestação unilateral da parte interessada, com antecedência mínima de 60 (sessenta) dias. Fundamentação Legal: O presente acordo observa as disposições da Lei nº 14.133, de 1º de abril de 2021, do Decreto nº 11.531, de 16 de maio de 2023, e suas alterações. Assinaturas: João Monteiro Neto – Secretário-Geral da Mesa Diretora da CLDF, e o Prof. Dr. Pio Pacelli Moreira Lopes – Reitor do UniCEUB FUNDO DE ASSISTÊNCIA À SAÚDE DOS DEPUTADOS DISTRITAIS E SERVIDORES DA CÂMARA LEGISLATIVA EXTRATO DE TERMO ADITIVO Processo nº SEI 00001-00037221/2020-67. Segundo Termo Aditivo ao Termo de Credenciamento nº 9/2022, firmado entre o Fundo de Assistência à Saúde dos Deputados Distritais e Servidores da Câmara Legislativa do Distrito Federal – FASCAL e o HOME - HOSPITAL ORTOPÉDICO E MEDICINA ESPECIALIZADA LTDA. Objeto: Inclusão do pacote de materiais descartáveis de uso comum no rol de procedimentos dos serviços prestados pela Credenciada. Vigência: a partir da publicação deste extrato de Termo Aditivo no Diário Oficial do Distrito Federal - DODF. Legislação: art. 124, II, da Lei n° 14.133/2021. Partes: pelo FASCAL, Sr. Geovane de Freitas Oliveira e, pela Credenciada, Sr. Nabil Nazir El Haje. SECRETARIA DE ESTADO DE GOVERNO SECRETARIA EXECUTIVA DAS CIDADES RELAÇÃO COM 20 VENDEDORES AMBULANTES CONTEMPLADOS DE ACORDO COM O EDITAL Nº 62/2025 MODALIDADE CAIXEIRO, PARA O LICENCIAMENTO EVENTUAL, NO ESTACIONAMENTO DO SESI LAB, PRÓXIMO AS BARRACAS E ACOMPANHANDO A MARCHA, PARA O EVENTO "MARCHA DAS MULHERES NEGRAS 2025", QUE OCORRERÁ NO DIA 25/11/2025 TAKANE KIYOTSUKA DO NASCIMENTO Secretário Executivo RELAÇÃO DE 10 VENDEDORES AMBULANTES CONTEMPLADOS, PELO EDITAL Nº 62/2025-SEGOV MODALIDADE BARRACA, PARA ÁREA PÚBLICA NO ESTACIONAMENTO PÚBLICO DA BIBLIOTECA NACIONAL DE BRASÍLIA, ESPLANADA DOS MINISTÉRIOS - BRASÍLIA/DF, PARA EVENTO "MARCHA DAS MULHERES NEGRAS 2025", DIA 25/11/2025 TAKANE KIYOTSUKA DO NASCIMENTO Secretário Executivo COMISSÃO PERMANENTE DE LICITAÇÃO DE FEIRAS TERMO DE HOMOLOGAÇÃO E ADJUDICAÇÃO DE LICITAÇÃO EDITAL DE CONCORRÊNCIA PÚBLICA Nº 05/2025 PROCESSO SEI-GDF nº: 04018- 00001090/2025-48. TIPO: Maior Lance ou Oferta. OBJETO: seleção de pessoas físicas ou pessoas jurídicas para a exploração comercial dos mobiliários urbanos desocupados, localizados na Feira Permanente da 202 de Samambaia. A PRESIDENTE DA COMISSÃO DE LICITAÇÃO DE FEIRA, DA SECRETARIA EXECUTIVA DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso de suas atribuições regimentais, delegadas pela Ordem de Serviço nº 99, de 08 de maio de 2025, nos termos da Lei nº 14.133/2021 e Decreto nº 44.330/2023, TORNA PÚBLICO a ADJUDICAÇÃO E HOMOLOGAÇÃO do objeto do Certame, sendo vencedores os seguintes licitantes que apresentaram proposta mais vantajosa para a Administração Pública do Distrito Federal, com o box arrematado, nome completo e CPF/CNPJ, nesta ordem: 05- C, KEDMA NEVES RODRIGUES, 042.***.***-78; 14-C, SILVARNEY QUEDES RAMOS, 728.***.***-91; 07-D, 08-D, FRANCISCO JOSE PAZ DE CARVALHO, 183.***.***-82; 21-D, DARIO GENERINO DE LIMA, 277.***.***-20; 08-F, 23-F, MARIA DILVA SANTOS OLIVEIRA, 539.***.***-53; 9K, FABIANO PEDROSO DEL CARTILO GOES, 908.***.***-78; 15-K, PEDRO NUNES COSTA, 151.***.***-00; Brasília/DF, 19 de novembro de 2025. ANTÔNIA SOUSA SILVA Presidente da Comissão TERMO HOMOLOGAÇÃO E ADJUDICAÇÃO DE LICITAÇÃO EDITAL DE CONCORRÊNCIA PÚBLICA Nº 06/2025 PROCESSO SEI-GDF nº: 04018- 00001089/2025-13. TIPO: Maior Lance ou Oferta. OBJETO: seleção de pessoas físicas ou pessoas jurídicas para a exploração comercial dos mobiliários urbanos desocupados, localizados na Feira Permanente da 210 de Samambaia. A PRESIDENTE DA COMISSÃO DE LICITAÇÃO DE FEIRA, DA SECRETARIA EXECUTIVA DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso de suas atribuições regimentais, delegadas pela Ordem de Serviço nº 99, de 08 de maio de 2025, nos termos da Lei nº 14.133/2021 e Decreto nº 44.330/2023, TORNA PÚBLICO a ADJUDICAÇÃO E HOMOLOGAÇÃO do objeto do Certame, sendo vencedores os seguintes licitantes que apresentaram proposta mais vantajosa para a Administração Pública do Distrito Federal, com o box arrematado, nome completo e CPF/CNPJ, nesta ordem: 3-A, 4- A, 5 -A, LEANDRO ARAUJO FONSECA, 722.***.***-00; 8- A, FABIO DANILLO DA SILVA TELES, 064.***.***-80; 14- A, 15 -A, VALBER OLIVEIRA VELOSO, 041.***.***-36; 30- A, SULIVANDA MOUZINHO DA SILVA, 005.***.***-66; 134-E, 148-E, ADEMAR RODRIGUES VIEIRA FILHO, 537.***.***-78; 146-E, 147-E, ROSANIA SERPA RODRIGUES, 212.***.***-91; 170-F, UILIAM GOMES BARBOSA, 014.***.***-36; 171-F, MARILENA DA SILVA SOUZA; 417.***.***-53. Brasília/DF, 19 de novembro de 2025. ANTÔNIA SOUSA SILVA Presidente da Comissão TERMO DE HOMOLOGAÇÃO E ADJUDICAÇÃO DE LICITAÇÃO EDITAL DE CONCORRÊNCIA PÚBLICA Nº 10/2025 PROCESSO SEI-GDF nº: 04018- 00001092/2025-37. TIPO: Maior Lance ou Oferta. OBJETO: seleção de pessoas físicas ou pessoas jurídicas para a exploração comercial dos mobiliários urbanos desocupados, localizados na Feira Permanente da Guariroba. A PRESIDENTE DA COMISSÃO DE LICITAÇÃO DE FEIRA, DA SECRETARIA EXECUTIVA DAS CIDADES, DA SECRETARIA DE ESTADO DE GOVERNO DO DISTRITO FEDERAL, no uso de suas atribuições regimentais, delegadas pela Ordem de Serviço nº 99, de 08 de maio de 2025, nos termos da Lei nº 14.133/2021 e Decreto nº 44.330/2023, TORNA PÚBLICO a ADJUDICAÇÃO E HOMOLOGAÇÃO do objeto do Certame, sendo vencedores os seguintes licitantes que apresentaram proposta mais vantajosa para a Administração Pública do Distrito Federal, com o box arrematado, nome completo e CPF/CNPJ, nesta ordem: 16-A, 16-B, 16-C, 16-D, ELDER EFRAIN ALCOJORADO BERNARDO, 044.***.***-75; 17-A, 17-B, 17-C, 17-D, REBECCA ALCOJORADO |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
+
+| Nº | VENDEDORES AMBULANTES - BARRACA | CPF |
+| --- | --- | --- |
+| 1 | ANA PAULA SILVA FONTENELE | XXX.817.741-XX |
+| 2 | ANTONIA FERREIRA SOUZA | XXX.967.201-XX |
+| 3 | ELIOMAR FERREIRA DOS SANTOS | XXX.744.561-XX |
+| 4 | ELISANGELA OLIVEIRA INÁCIO | XXX.471.245-XX |
+| 5 | JOÃO VITOR FERREIRA DOS SANTOS | XXX.287.061-XX |
+| 6 | LOURIVAL DA SILVA CARVALHO | XXX.695.001-XX |
+| 7 | MARIA CLARA SOARES DOS SANTOS | XXX.320.731-XX |
+| 8 | ODETE DE ASSIS TAVARES | XXX.181.221-XX |
+| 9 | THALIA DA SILVA ALVES | XXX.245.551-XX |
+| 10 | VIRGINIA CORREIA VIANA | XXX.788.731-XX |
+
+| Nº | VENDEDORES AMBULANTES - CAIXEIRO | CPF |
+| --- | --- | --- |
+| 1 | ANTONIA CARVALHO DA SILVA | XXX.869.531-XX |
+| 2 | CHARLES CRUZ DE ARAUJO | XXX.171.821-XX |
+| 3 | CLAUDIANE DE NAZARE SILVA | XXX.670.843-XX |
+| 4 | CLEIDE SIRINO DE SOUZA | XXX.769.785-XX |
+| 5 | DANIELA TEODORO BARBOSA | XXX.610.351-XX |
+| 6 | FLAVIO PEREIRA DA SILVA | XXX.489.961-XX |
+| 7 | FRANCISCA IDELIA DA SILVA SANTOS | XXX.730.233-XX |
+| 8 | FRANCISCA JUCIANA DOS SANTOS DUTRA | XXX.591.343-XX |
+| 9 | FRANCISCO DJENIVAN RIBEIRO FREIRE | XXX.947.513-XX |
+| 10 | JEAN CARLOS MACIEL COSTA | XXX.132.271-XX |
+| 11 | JEFFERSON DE SOUZA FERREIRA | XXX.380.471-XX |
+| 12 | JULIO CESAR BANDEIRA GOMES | XXX.954.131-XX |
+| 13 | JULIO CESAR BISPO | XXX.483.311-XX |
+| 14 | MARLON MARQUES DA SILVA | XXX.974.241-XX |
+| 15 | ROSANGELA ALVES DA COSTA | XXX.092.993-XX |
+| 16 | ROZELIA DE SIQUEIRA SILVA | XXX.752.933-XX |
+| 17 | THALISSON NUNES DA SILVA | XXX.248.091-XX |
+| 18 | TOMAZ PEREIRA DE CASTRO FILHO | XXX.567.291-XX |
+| 19 | WALKIRIA APARECIDA PEREIRA CUNHA | XXX.807.661-XX |
+| 20 | WERBERT DA SILVA SANTOS | XXX.719.911-XX |
 
 PÁGINA 93
 
@@ -7559,123 +7113,38 @@ UN
 
 QUANTIDADE
 
-Diário Oficial do Distrito Federal
+|  | PÁGINA 94 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | A Administração Regional de Planaltina estará recebendo as propostas no prazo de 5 dias úteis após a data de publicação no DODF, em meio digital para o e-mail: proposta.adm@planaltina.df.gov.br; ou poderá ser dada entrada, em suporte físico, no Núcleo de Atendimento, Protocolo e Arquivo, localizado na SEDE da Administração Regional de Planaltina, situada à Av. Uberdan Cardoso Setor Administrativo - CEP 73.380-000, Planaltina, Brasília/DF, durante o prazo normal de atendimento, das 08:00 às 12:00 e das 13:00 às 17:00, exceto feriados e pontos facultativos. As dúvidas poderão ser esclarecidas, junto à Coordenação da Administração Geral, pelo e-mail acima indicado, ou pelo telefone (61) 3550-6337. O Termo de Referência e os requisitos para proposta estarão disponíveis no site: https://www.planaltina.df.gov.br. Aqueles que desejarem, poderão requerer presencialmente os arquivos junto à Coordenação de Administração Geral, desde que em pen-drive ou outro dispositivo de armazenamento próprios no horário comercial. WESLEY FONSECA FRAGA Administrador Regional ADMINISTRAÇÃO REGIONAL DO LAGO SUL EDITAL DE CHAMAMENTO PÚBLICO Nº 02 – COMDEMA 2025 CHAMAMENTO PÚBLICO PARA COMPOSIÇÃO DA COMISSÃO DE DEFESA DO MEIO AMBIENTE - COMDEMA DA REGIÃO ADMINISTRATIVA DO LAGO SUL O ADMINISTRADOR REGIONAL DO LAGO SUL DO DISTRITO FEDERAL, no exercício de sua competência fixada pelo Artigo 42, inciso XI do Decreto n. 38.094/2017 e o Artigo 15 do Decreto n. 12.960, de 28 de dezembro de 1990, que aprova o Regulamento da Lei n° 41, de 13 de setembro de 1989, que dispõe sobre a Política Ambiental do Distrito Federal e sobre a formação da Comissão de Defesa do Meio Ambiente, resolve TORNAR PÚBLICO o presente Edital de Chamamento, conforme condições a seguir apresentados: I - DAS DISPOSIÇÕES GERAIS Art. 1º A Comissão de Defesa do Meio Ambiente do Lago Sul, COMDEMA-LS, será composta de 12 membros, além do Administrador Regional. Art. 2º O presente chamamento público se refere aos 7 membros da sociedade civil que serão escolhidos entre as representações da comunidade, entidades de classe e/ou clubes de serviços locais, sendo os outros 5 representantes da Administração Pública e de órgãos envolvidos com a execução da Política Ambiental do Distrito Federal. Art. 3º Os membros da Comissão não serão remunerados, mas suas funções serão consideradas de relevante interesse público. II - DA COMISSÃO DE DEFESA DO MEIO AMBIENTE - COMDEMA-LS Art. 3º À Comissão de Defesa do Meio Ambiente do Lago Sul, COMDEMA-LS, incumbe promover a participação da comunidade e assessorar diretamente o Administrador Regional do Lago Sul, no que se refere ao planejamento, controle e fiscalização do uso racional dos recursos ambientais locais, propiciando a preservação e melhoria da qualidade de vida da comunidade. Art. 4º À Comissão de Defesa do Meio Ambiente, COMDEMA-LS, compete: I - elaborar plano de trabalho; II - cooperar ativamente na implantação da Política Ambiental do Distrito Federal, nos termos da Lei n° 41, de 13/09/89, e demais normas legais vigentes; III - elaborar, manter atualizadas e divulgar relação de fontes e focos de poluição, atuais e potenciais, na área sob jurisdição da Região Administrativa do Lago Sul; IV - receber, analisar e encaminhar à SEMA, denúncias de degradação da qualidade ambiental, efetiva ou potencial; V - propor à SEMA soluções para sanar a degradação ambiental existente ou potencial; VI - propor às autoridades administrativas locais medidas para sanar a degradação ambiental; VII - acompanhar e aferir a eficácia da aplicação das medidas de controle e recuperação ambientais; VIII - propor à SEMA e às autoridades locais, quando couber, a aplicação das medidas administrativas e/ou sanções previstas na legislação ambiental vigente no Distrito Federal; IX - comunicar irregularidades ao Administrador Regional que, oficiará o Ministério Público através da Procuradoria Geral do Distrito Federal, que, por sua vez, ouvirá a SEMA tendo em vista a adoção das medidas cautelares e propositura das medidas judiciais cabíveis para a apuração de responsabilidade de dano ambiental efetivo ou potencial; X - sugerir ao Governo do Distrito Federal, através da SEMA a execução de programas e atividades de educação ambiental, a adoção de normas, padrões e parâmetros ambientais e a criação de unidades de conservação; XI - promover atividades de educação ambiental em nível local, integrando-as ao Plano Anual de Educação Ambiental do Distrito Federal; XII - auxiliar as autoridades competentes na fiscalização das atividades utilizadoras de recursos ambientais, comunicando as irregularidades constatadas; XIII - estimular a criação de associações de defesa ambiental; XIV - eleger o representante da COMDEMA-LS a ter assento no Conselho de Política Ambiental do Distrito Federal – CPA. Art. 5º A Comissão de Defesa do Meio Ambiente, COMDEMA-LS, terá sua composição de 7 membros escolhidos entre as representações da comunidade, entidades de classe e/ou clubes de serviços locais, definidas pelo presente edital. §1º Os integrantes da COMDEMA-LS terão mandato de 2 anos, permitida a recondução, que será exercido a título de serviço público relevante, não cabendo remunerações de qualquer tipo. |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
 
-PÁGINA 94 TAXAS ART/RRT do contrato
-
-vb 1,00
-
-TOTAL DO ITEM SERVIÇOS PRELIMINARES PROTEÇÃO E SINALIZAÇÃO PLACA DE OBRA (PARA CONSTRUCAO CIVIL) EM CHAPA GALVANIZADA *N. 22*, ADESIVADA, DE *2,0 X 1,125* M
-
-m² 3,00
-
-LIMPEZA MECANIZADA DE CAMADA VEGETAL, VEGETAÇÃO E PEQUENAS ÁRVORES (DIÂMETRO DE TRONCO MENOR QUE 0,20 M), COM TRATOR DE m² 169,00 ESTEIRAS.AF_05/2018
-
-REGULARIZAÇÃO E COMPACTAÇÃO DE SUBLEITO DE SOLO PREDOMINANTEMENTE ARGILOSO. AF_11/2019
-
-A Administração Regional de Planaltina estará recebendo as propostas no prazo de 5 dias úteis após a data de publicação no DODF, em meio digital para o e-mail: proposta.adm@planaltina.df.gov.br; ou poderá ser dada entrada, em suporte físico, no Núcleo de Atendimento, Protocolo e Arquivo, localizado na SEDE da Administração Regional de Planaltina, situada à Av. Uberdan Cardoso Setor Administrativo - CEP 73.380-000, Planaltina, Brasília/DF, durante o prazo normal de atendimento, das 08:00 às 12:00 e das 13:00 às 17:00, exceto feriados e pontos facultativos. As dúvidas poderão ser esclarecidas, junto à Coordenação da Administração Geral, pelo e-mail acima indicado, ou pelo telefone (61) 3550-6337. O Termo de Referência e os requisitos para proposta estarão disponíveis no site: https://www.planaltina.df.gov.br. Aqueles que desejarem, poderão requerer presencialmente os arquivos junto à Coordenação de Administração Geral, desde que em pen-drive ou outro dispositivo de armazenamento próprios no horário comercial. WESLEY FONSECA FRAGA Administrador Regional
-
-ADMINISTRAÇÃO REGIONAL DO LAGO SUL m² 169,00
-
-PAVIMENTAÇÃO CALÇADAS Camada de brita 1, com espessura estimada em 3cm, espalhada manualmente.
-
-m² 69,00
-
-EXECUÇÃO DE PASSEIO (CALÇADA) OU PISO DE CONCRETO COM CONCRETO MOLDADO IN LOCO, USINADO, ACABAMENTO CONVENCIONAL, ESPESSURA 6,00 CM, ARMADO AF_07/2016
-
-m² 69,00
-
-Cordao de concreto simples, com seccao de (10x25)cm, moldados no local, inclusive escavacao e reaterro
-
-55,00
-
-Meio-fio de concreto pre-moldado (fck=15MPa), medindo 0,15m na base e com altura de 0,45m, rejuntamento com argamassa de cimento e areia no traco 1:4, inclusive o fornecimento de todos os materiais, escavacao e reaterro.
-
-45,00
-
-DRENO PROFUNDO (SEÇÃO 0,50 X 1,50 M), COM TUBO DE PEAD CORRUGADO PERFURADO, DN 100 MM, ENCHIMENTO COM BRITA, ENVOLVIDO COM MANTA GEOTÊXTIL, COM SELO DE ARGILA. AF_07/2021
-
-10,00
-
-ANEL EM CONCRETO ARMADO, LISO, PARA POCOS DE VISITA, POCOS DE INSPECAO, FOSSAS SEPTICAS E SUMIDOUROS, SEM FUNDO, DIAMETRO INTERNO DE 1,20 M E ALTURA DE 0,50 M
-
-un 2,00
-
-FORNECIMENTO AREIA MEDIA - POSTO JAZIDA/FORNECEDOR (RETIRADO NA JAZIDA, SEM TRANSPORTE)
-
-m³ 32,00
-
-CARGA, MANOBRA E DESCARGA DE SOLOS E MATERIAIS GRANULARES EM CAMINHÃO BASCULANTE 6 M³ - CARGA COM ESCAVADEIRA HIDRÁULICA (CAÇAMBA DE 1,20 M³ / 155 HP) E DESCARGA LIVRE (UNIDADE: M3). AF_07/2020
-
-m3 50,00
-
-ESPALHAMENTO DE MATERIAL DE 1A CATEGORIA
-
-m³ 48,00
-
-TOTAL DO ITEM PARQUE INFANTIL BASE
-
-EQUIPAMENTOS
-
-CONJUNTO DE BRINQUEDOS com: 1 Escada rotomoldado com 5 degraus1 Balanço est. Ferro com assentos rotomoldado1 Escorregador reto 2,35m rotomoldado h 1,20m1 Fechamento rotomoldado1 Tubo curvado 90°1 Jogo da velha1 Rampa escalada un 1,00 rotomoldado 6 degraus1 Coqueiro decorativo1 Rampa de cordas metal h 1,40m3 Acabamentos de coluna
-
-ALAMBRADO PARA QUADRA POLIESPORTIVA, ESTRUTURADO POR TUBOS DE ACO GALVANIZADO, (MONTANTES COM DIAMETRO 2", TRAVESSAS E ESCORAS COM DIÂMETRO 1 ¼”), COM TELA DE ARAME GALVANIZADO, FIO 14 BWG E MALHA QUADRADA 5X5CM (EXCETO MURETA). AF_03/2021
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-m² 40,00
-
-Pintura interna ou externa sobre ferro, com tinta alquidica esmaltada Condor ou similar, inclusive lixamento, limpeza, demao de tinta anti oxido Ferrolack ou similar e 2 demaos m² 80,00 de acabamento
-
-EDITAL DE CHAMAMENTO PÚBLICO Nº 02 – COMDEMA 2025 CHAMAMENTO PÚBLICO PARA COMPOSIÇÃO DA COMISSÃO DE DEFESA DO MEIO AMBIENTE - COMDEMA DA REGIÃO ADMINISTRATIVA DO LAGO SUL O ADMINISTRADOR REGIONAL DO LAGO SUL DO DISTRITO FEDERAL, no exercício de sua competência fixada pelo Artigo 42, inciso XI do Decreto n. 38.094/2017 e o Artigo 15 do Decreto n. 12.960, de 28 de dezembro de 1990, que aprova o Regulamento da Lei n° 41, de 13 de setembro de 1989, que dispõe sobre a Política Ambiental do Distrito Federal e sobre a formação da Comissão de Defesa do Meio Ambiente, resolve TORNAR PÚBLICO o presente Edital de Chamamento, conforme condições a seguir apresentados:
-
-I - DAS DISPOSIÇÕES GERAIS
-
-**Art. 1º** A Comissão de Defesa do Meio Ambiente do Lago Sul, COMDEMA-LS, será composta de 12 membros, além do Administrador Regional.
-
-**Art. 2º** O presente chamamento público se refere aos 7 membros da sociedade civil que serão escolhidos entre as representações da comunidade, entidades de classe e/ou clubes de serviços locais, sendo os outros 5 representantes da Administração Pública e de órgãos envolvidos com a execução da Política Ambiental do Distrito Federal.
-
-**Art. 3º** Os membros da Comissão não serão remunerados, mas suas funções serão consideradas de relevante interesse público.
-
-II - DA COMISSÃO DE DEFESA DO MEIO AMBIENTE - COMDEMA-LS
-
-**Art. 3º** À Comissão de Defesa do Meio Ambiente do Lago Sul, COMDEMA-LS, incumbe promover a participação da comunidade e assessorar diretamente o Administrador Regional do Lago Sul, no que se refere ao planejamento, controle e fiscalização do uso racional dos recursos ambientais locais, propiciando a preservação e melhoria da qualidade de vida da comunidade.
-
-**Art. 4º** À Comissão de Defesa do Meio Ambiente, COMDEMA-LS, compete:
-
-I - elaborar plano de trabalho;
-
-II - cooperar ativamente na implantação da Política Ambiental do Distrito Federal, nos termos da Lei n° 41, de 13/09/89, e demais normas legais vigentes;
-
-III - elaborar, manter atualizadas e divulgar relação de fontes e focos de poluição, atuais e potenciais, na área sob jurisdição da Região Administrativa do Lago Sul;
-
-IV - receber, analisar e encaminhar à SEMA, denúncias de degradação da qualidade ambiental, efetiva ou potencial;
-
-V - propor à SEMA soluções para sanar a degradação ambiental existente ou potencial;
-
-VI - propor às autoridades administrativas locais medidas para sanar a degradação ambiental;
-
-VII - acompanhar e aferir a eficácia da aplicação das medidas de controle e recuperação ambientais;
-
-VIII - propor à SEMA e às autoridades locais, quando couber, a aplicação das medidas administrativas e/ou sanções previstas na legislação ambiental vigente no Distrito Federal;
-
-IX - comunicar irregularidades ao Administrador Regional que, oficiará o Ministério Público através da Procuradoria Geral do Distrito Federal, que, por sua vez, ouvirá a SEMA tendo em vista a adoção das medidas cautelares e propositura das medidas judiciais cabíveis para a apuração de responsabilidade de dano ambiental efetivo ou potencial;
-
-X - sugerir ao Governo do Distrito Federal, através da SEMA a execução de programas e atividades de educação ambiental, a adoção de normas, padrões e parâmetros ambientais e a criação de unidades de conservação;
-
-XI - promover atividades de educação ambiental em nível local, integrando-as ao Plano Anual de Educação Ambiental do Distrito Federal;
-
-XII - auxiliar as autoridades competentes na fiscalização das atividades utilizadoras de recursos ambientais, comunicando as irregularidades constatadas;
-
-XIII - estimular a criação de associações de defesa ambiental;
-
-XIV - eleger o representante da COMDEMA-LS a ter assento no Conselho de Política Ambiental do Distrito Federal – CPA.
-
-**Art. 5º** A Comissão de Defesa do Meio Ambiente, COMDEMA-LS, terá sua composição de 7 membros escolhidos entre as representações da comunidade, entidades de classe e/ou clubes de serviços locais, definidas pelo presente edital.
-
-**§1º** Os integrantes da COMDEMA-LS terão mandato de 2 anos, permitida a recondução, que será exercido a título de serviço público relevante, não cabendo remunerações de qualquer tipo.
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+| TAXAS |  |  |
+| --- | --- | --- |
+| ART/RRT do contrato | vb | 1,00 |
+| TOTAL DO ITEM |  |  |
+| SERVIÇOS PRELIMINARES |  |  |
+| PROTEÇÃO E SINALIZAÇÃO |  |  |
+| PLACA DE OBRA (PARA CONSTRUCAO CIVIL) EM CHAPA GALVANIZADA *N. 22*, ADESIVADA, DE *2,0 X 1,125* M | m² | 3,00 |
+| LIMPEZA MECANIZADA DE CAMADA VEGETAL, VEGETAÇÃO E PEQUENAS ÁRVORES (DIÂMETRO DE TRONCO MENOR QUE 0,20 M), COM TRATOR DE ESTEIRAS.AF_05/2018 | m² | 169,00 |
+| REGULARIZAÇÃO E COMPACTAÇÃO DE SUBLEITO DE SOLO PREDOMINANTEMENTE ARGILOSO. AF_11/2019 | m² | 169,00 |
+| PAVIMENTAÇÃO |  |  |
+| CALÇADAS |  |  |
+| Camada de brita 1, com espessura estimada em 3cm, espalhada manualmente. | m² | 69,00 |
+| EXECUÇÃO DE PASSEIO (CALÇADA) OU PISO DE CONCRETO COM CONCRETO MOLDADO IN LOCO, USINADO, ACABAMENTO CONVENCIONAL, ESPESSURA 6,00 CM, ARMADO AF_07/2016 | m² | 69,00 |
+| Cordao de concreto simples, com seccao de (10x25)cm, moldados no local, inclusive escavacao e reaterro | m | 55,00 |
+| TOTAL DO ITEM |  |  |
+| PARQUE INFANTIL |  |  |
+| BASE |  |  |
+| Meio-fio de concreto pre-moldado (fck=15MPa), medindo 0,15m na base e com altura de 0,45m, rejuntamento com argamassa de cimento e areia no traco 1:4, inclusive o fornecimento de todos os materiais, escavacao e reaterro. | m | 45,00 |
+| DRENO PROFUNDO (SEÇÃO 0,50 X 1,50 M), COM TUBO DE PEAD CORRUGADO PERFURADO, DN 100 MM, ENCHIMENTO COM BRITA, ENVOLVIDO COM MANTA GEOTÊXTIL, COM SELO DE ARGILA. AF_07/2021 | m | 10,00 |
+| ANEL EM CONCRETO ARMADO, LISO, PARA POCOS DE VISITA, POCOS DE INSPECAO, FOSSAS SEPTICAS E SUMIDOUROS, SEM FUNDO, DIAMETRO INTERNO DE 1,20 M E ALTURA DE 0,50 M | un | 2,00 |
+| FORNECIMENTO AREIA MEDIA - POSTO JAZIDA/FORNECEDOR (RETIRADO NA JAZIDA, SEM TRANSPORTE) | m³ | 32,00 |
+| CARGA, MANOBRA E DESCARGA DE SOLOS E MATERIAIS GRANULARES EM CAMINHÃO BASCULANTE 6 M³ - CARGA COM ESCAVADEIRA HIDRÁULICA (CAÇAMBA DE 1,20 M³ / 155 HP) E DESCARGA LIVRE (UNIDADE: M3). AF_07/2020 | m3 | 50,00 |
+| ESPALHAMENTO DE MATERIAL DE 1A CATEGORIA | m³ | 48,00 |
+| EQUIPAMENTOS |  |  |
+| CONJUNTO DE BRINQUEDOS com: 1 Escada rotomoldado com 5 degraus1 Balanço est. Ferro com assentos rotomoldado1 Escorregador reto 2,35m rotomoldado h 1,20m1 Fechamento rotomoldado1 Tubo curvado 90°1 Jogo da velha1 Rampa escalada rotomoldado 6 degraus1 Coqueiro decorativo1 Rampa de cordas metal h 1,40m3 Acabamentos de coluna | un | 1,00 |
+| ALAMBRADO PARA QUADRA POLIESPORTIVA, ESTRUTURADO POR TUBOS DE ACO GALVANIZADO, (MONTANTES COM DIAMETRO 2", TRAVESSAS E ESCORAS COM DIÂMETRO 1 ¼”), COM TELA DE ARAME GALVANIZADO, FIO 14 BWG E MALHA QUADRADA 5X5CM (EXCETO MURETA). AF_03/2021 | m² | 40,00 |
+| Pintura interna ou externa sobre ferro, com tinta alquidica esmaltada Condor ou similar, inclusive lixamento, limpeza, demao de tinta anti oxido Ferrolack ou similar e 2 demaos de acabamento | m² | 80,00 |
 
 PÁGINA 95
 
@@ -7789,47 +7258,18 @@ SECRETARIA DE ESTADO DE EDUCAÇÃO EXTRATO DO 1º TERMO ADITIVO AO CONTRATO ADMI
 
 Documento assinado digitalmente, original em https://www.dodf.df.gov.br
 
-PÁGINA 99
+|  | PÁGINA 99 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | 12.361.8221.2396.5294. Natureza de Despesa: 3.3.90.39. Nota de Empenho: 2025NE09422. Valor total do Termo Aditivo: R$ 6.961.854,27 (seis milhões, novecentos e sessenta e um mil, oitocentos e cinquenta e quatro reais e vinte e sete centavos). Produção de efeitos: a partir de 12/12/2025 até 11/12/2026. Assinatura: 17/11/2025. Assinantes: Pela SEE/DF: HÉLVIA MIRIDAN PARANAGUÁ FRAGA. Pela CONSTRUTORA BURITY LTDA.: GABRIEL MORAIS RORIZ. SECRETARIA EXECUTIVA EXTRATO DO CONTRATO DE AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DA AGRICULTURA FAMILIAR PARA A ALIMENTAÇÃO ESCOLAR Nº 155/2025 Processo nº: 00080-00287336/2025-45 - Partes: SEE/DF X COOPERATIVA MISTA DA AGRICULTURA FAMILIAR DO MEIO AMBIENTE E DA CULTURA DO BRASIL (Coopbrasil). Objeto: a aquisição exclusiva de 11.412 kg de mel, produzidos por Agricultores e Empreendedores de Base Familiar Rural Organizados em Grupo Formal destinada ao preparo das refeições oferecidas aos alunos matriculados nas Unidades Escolares da Rede Pública de Ensino e das Entidades Filantrópicas Conveniadas do Distrito Federal, em atendimento ao Programa Nacional de Alimentação Escolar (Pnae). Unidade Orçamentária: 18101. Programa de Trabalho: 12.361.6221.2964.0001. Natureza da Despesa: 3.3.90.30. Fonte de Recursos: 340. Nota de Empenho: nº 2025NE09537. Valor total do Contrato: R$ 399.990,60 (trezentos e noventa e nove mil, novecentos e noventa reais e sessenta centavos). Vigência: 12 meses, contados a partir da assinatura do ajuste, não podendo ser prorrogado por interesse das partes, conforme Parecer Jurídico nº 322/2023 - PGDF/PGCONS. Assinatura: 18/11/2025. Assinantes: Pela SEE/DF: JEAN FRANÇOIS DE FIGUEIREDO SIRINO. Pela COOPERATIVA MISTA DA AGRICULTURA FAMILIAR DO MEIO AMBIENTE E DA CULTURA DO BRASIL (Coopbrasil): LUCIANO ANDRADE DE CARVALHO e ANA MARIA GOMES DE ANDRADE. SUBSECRETARIA DE ADMINISTRAÇÃO GERAL UNIDADE DE GESTÃO E ACOMPANHAMENTO DAS LICITAÇÕES E AJUSTES DIRETORIA DE PROCEDIMENTOS LICITATÓRIOS GERÊNCIA DE COMPRAS E ATAS EXTRATO DO 1ª TERMO ADITIVO À ATA DE REGISTRO DE PREÇOS Nº 74/2024 - UASG 450432 Processo: 00080-00209526/2025-21 - Pregão Eletrônico nº 90024/2024. Objeto: contratação de empresa especializada, por meio de Sistema de Registro de Preço, para aplicação de testes de proficiência em Língua Inglesa, de acordo com o Quadro Europeu Comum de Referência para Línguas (CEFR), para administrar e certificar a proficiência em Língua Inglesa dos estudantes (nos currículos pleno e específico) matriculados nos Centros Interescolares de Línguas (CIL) da rede pública de ensino da Secretaria de Educação do Distrito Federal, e aos professores de língua inglesa do CIL que tiverem interesse em realizar o certame. Empresa: PEARSON EDUCATION DO BRASIL LTDA, inscrita no CNPJ nº 01.404.158/0018-38, valor total da Ata R$ 2.441.500,00 (dois milhões, quatrocentos e quarenta e um mil e quinhentos reais). A prorrogação da Ata visa garantir a continuidade na aplicação do teste de proficiência em Língua Inglesa, permitindo um direcionamento pedagógico mais eficaz, a prorrogação será por igual período, conforme comprovada a vantajosidade dos preços. Além disso, requer-se a renovação dos quantitativos registrados até o limite original. A ata e o Termo Aditivo encontram-se disponibilizados na integra para consulta no site https://www.educacao.df.gov.br/atas-de-registro-de-precos/. Alan Moraes Araujo. Gerente de Compras e Atas, Substituto. COMISSÃO PERMANENTE DE LICITAÇÃO AVISO DE RESULTADO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 90038/2025 - (UASG 450432) O Pregoeiro da Secretaria de Estado de Educação do Distrito Federal vem comunicar aos interessados que, após a conclusão do Pregão Eletrônico nº 90038/2025, processo SEI nº 00080-00281486/2024-64, que tem por objeto a aquisição de kits material escolar para subsidiar a alfabetização de pessoas jovens, adultas e idosas participantes do Programa DF Alfabetizado da Secretaria de Estado de Educação do Distrito Federal – SEEDF, os lotes 1 e 2 tiveram como vencedor a empresa JOSE ADEILDO ALVES SIQUEIRA/J@@S COMERCIAL, cnpj nº 26.780.991/0001-66 no valor total de R$ 128.189,06 (cento e vinte e oito mil cento e oitenta e nove reais e seis centavos). Sagrou-se vencedora do lote 3 a licitante EXPERT COMERCIAL LTDA, inscrita no cnpj nº 00.411.452/0001-66 com o valor total de R$ 43.114,00 (quarenta e três mil cento e quatorze reais). O presente resultado, juntamente com a documentação, decisões e análises pertinentes, estão disponíveis nos sites: https://www.gov.br/compras/pt-br e https://www.educacao.df.gov.br/pregao-eletronico/. CAIO CAMILO SANTOS Pregoeiro POLÍCIA MILITAR DO DISTRITO FEDERAL DEPARTAMENTO DE GESTÃO DE PESSOAL EDITAL Nº 173 DGP/PMDF, DE 18 DE NOVEMBRO DE 2025 CONCURSO PÚBLICO DE ADMISSÃO AO CURSO DE FORMAÇÃO DE PRAÇAS DA POLÍCIA MILITAR DO DISTRITO FEDERAL RETIFICAÇÃO DO EDITAL Nº 157/2025 - DGP/PMDF O CHEFE DO DEPARTAMENTO DE GESTÃO DE PESSOAL, DA POLÍCIA MILITAR DO DISTRITO FEDERAL, no uso de suas atribuições legais, que lhe são conferidas no inciso VI do artigo 1º da Portaria PMDF nº 670 de 3 de junho de 2009, em conformidade com o disposto na Lei Distrital nº 4.949, de 15 de outubro de 2012, torna pública a retificação da convocação para entrega de documentos de candidata aprovada dentro do quantitativo de vagas do concurso público de admissão ao Curso de Formação de Praças (CFP), com graduação de Soldado Policial Militar da Polícia Militar do Distrito Federal do Quadro de Praças Policiais Militares Combatentes - QPPMC, regido pelo Edital Normativo nº 04/DGP, do dia 23 de janeiro de 2023 e suas alterações, convocada por meio do edital nº 157/2025 DGP/PMDF, de 30 de outubro de 2025, Publicado no DODF nº 207, de 31 de outubro de 2025, conforme a seguir: 1 DA CONVOCAÇÃO. 1.1 Tornar sem efeito a convocação para entrega de documentação da candidata abaixo relacionada, por erro material. 1.2. Candidata ao Curso de Formação de Praças - Combatente – QPPMC 1.3 As demais disposições do Edital nº 157/DGP, de 30 de outubro de 2025, permanecem inalteradas. JOSÉ ITALO SOARES TOMAZ CORPO DE BOMBEIROS MILITAR SUBCOMANDO GERAL DEPARTAMENTO DE ADMINISTRAÇÃO, LOGÍSTICA E FINANCEIRA DIRETORIA DE CONTRATAÇÕES E AQUISIÇÕES AVISO DE LICITAÇÃO - ABERTURA PREGÃO ELETRÔNICO Nº 90012/2025 - DICOA/DEALF/CBMDF PROCESSO SEI Nº 00053-00014028/2025-20 - CBMDF. TIPO: Menor preço. OBJETO: Registro de preços para aquisição de material de divulgação institucional, conforme Edital e anexos. VALOR MÁXIMO DA CONTRATAÇÃO: R$ 156.786,50; PROGRAMA DE TRABALHO: 28.845.0903.00NR.0053; ELEMENTO DE DESPESA: 33.90.00; FONTE DO RECURSO: 100 FCDF. O Pregoeiro informa a ABERTURA da licitação para o dia 04/12/2025, às 14:00h. LOCAL: site: www.gov.br/compras/pt-br. RETIRADA DO EDITAL pela internet, nos sites www.cbm.df.gov.br e www.gov.br/compras/pt-br. UASG: 170394. Inf.: (61) 31930190. ANTONIO EMANUEL RAMALHO DE ALBUQUERQUE Pregoeiro DEPARTAMENTO DE RECURSOS HUMANOS DIRETORIA DE SAÚDE EXTRATO DA HABILITAÇÃO DE EMPRESA PROCESSO SEI/GDF Nº 00053-00051243/2025-10. Corpo de Bombeiros Militar do Distrito Federal (CBMDF), neste ato representado pelo Diretor de Saúde, no uso de suas atribuições previstas no art. 30 do Decreto Federal 7.163/2010, que regulamenta o inciso I do art. 10-B da Lei no 8.255, de 20 de novembro de 1991, que dispõe sobre a organização básica do Corpo de Bombeiros Militar do Distrito Federal, c/c item 9.4 do Edital de Credenciamento nº 5/2024 RESOLVE credenciar de acordo com o subitem 3.1 (estabelecimentos do tipo clínica especializada, consultório ou atendimento ambulatorial ou emergencial para oferta de consultas, exames e procedimentos médicos na especialidade de oftalmologia) a empresa INSTITUTO PANAMERICANO DE OFTALMOLOGIA LTDA, nome fantasia INSTITUTO PANAMERICANO DE OFTALMOLOGIA LTDA, inscrita sob o CNPJ 00.922.423/0001-69, situada na SC/SUL Quadra 7 bloco A N 100 salas 1014, 1016, Brasília - DF, CEP 70.307-000, estando ela apta a ser contratada para futura prestação de serviços aos usuários do Sistema de Saúde do CBMDF. Pelo CBMDF SUELI BOMFIM DE MATOS PEREIRA - Cel. QOBM/Comb. - Matr.01400139, Diretora de Saúde. Brasília/DF, 11/11/2025. |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
 
-Diário Oficial do Distrito Federal
+| SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA |  |
+| --- | --- |
 
-12.361.8221.2396.5294. Natureza de Despesa: 3.3.90.39. Nota de Empenho: 2025NE09422. Valor total do Termo Aditivo: R$ 6.961.854,27 (seis milhões, novecentos e sessenta e um mil, oitocentos e cinquenta e quatro reais e vinte e sete centavos). Produção de efeitos: a partir de 12/12/2025 até 11/12/2026. Assinatura: 17/11/2025. Assinantes: Pela SEE/DF: HÉLVIA MIRIDAN PARANAGUÁ FRAGA. Pela CONSTRUTORA BURITY LTDA.: GABRIEL MORAIS RORIZ.
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA POLÍCIA MILITAR DO DISTRITO FEDERAL DEPARTAMENTO DE GESTÃO DE PESSOAL
-
-SECRETARIA EXECUTIVA EXTRATO DO CONTRATO DE AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DA AGRICULTURA FAMILIAR PARA A ALIMENTAÇÃO ESCOLAR Nº 155/2025 Processo nº: 00080-00287336/2025-45 - Partes: SEE/DF X COOPERATIVA MISTA DA AGRICULTURA FAMILIAR DO MEIO AMBIENTE E DA CULTURA DO BRASIL (Coopbrasil). Objeto: a aquisição exclusiva de 11.412 kg de mel, produzidos por Agricultores e Empreendedores de Base Familiar Rural Organizados em Grupo Formal destinada ao preparo das refeições oferecidas aos alunos matriculados nas Unidades Escolares da Rede Pública de Ensino e das Entidades Filantrópicas Conveniadas do Distrito Federal, em atendimento ao Programa Nacional de Alimentação Escolar (Pnae). Unidade Orçamentária: 18101. Programa de Trabalho: 12.361.6221.2964.0001. Natureza da Despesa: 3.3.90.30. Fonte de Recursos: 340. Nota de Empenho: nº 2025NE09537. Valor total do Contrato: R$ 399.990,60 (trezentos e noventa e nove mil, novecentos e noventa reais e sessenta centavos). Vigência: 12 meses, contados a partir da assinatura do ajuste, não podendo ser prorrogado por interesse das partes, conforme Parecer Jurídico nº 322/2023 PGDF/PGCONS. Assinatura: 18/11/2025. Assinantes: Pela SEE/DF: JEAN FRANÇOIS DE FIGUEIREDO SIRINO. Pela COOPERATIVA MISTA DA AGRICULTURA FAMILIAR DO MEIO AMBIENTE E DA CULTURA DO BRASIL (Coopbrasil): LUCIANO ANDRADE DE CARVALHO e ANA MARIA GOMES DE ANDRADE.
-
-EDITAL Nº 173 DGP/PMDF, DE 18 DE NOVEMBRO DE 2025 CONCURSO PÚBLICO DE ADMISSÃO AO CURSO DE FORMAÇÃO DE PRAÇAS DA POLÍCIA MILITAR DO DISTRITO FEDERAL RETIFICAÇÃO DO EDITAL Nº 157/2025 - DGP/PMDF O CHEFE DO DEPARTAMENTO DE GESTÃO DE PESSOAL, DA POLÍCIA MILITAR DO DISTRITO FEDERAL, no uso de suas atribuições legais, que lhe são conferidas no inciso VI do artigo 1º da Portaria PMDF nº 670 de 3 de junho de 2009, em conformidade com o disposto na Lei Distrital nº 4.949, de 15 de outubro de 2012, torna pública a retificação da convocação para entrega de documentos de candidata aprovada dentro do quantitativo de vagas do concurso público de admissão ao Curso de Formação de Praças (CFP), com graduação de Soldado Policial Militar da Polícia Militar do Distrito Federal do Quadro de Praças Policiais Militares Combatentes - QPPMC, regido pelo Edital Normativo nº 04/DGP, do dia 23 de janeiro de 2023 e suas alterações, convocada por meio do edital nº 157/2025 DGP/PMDF, de 30 de outubro de 2025, Publicado no DODF nº 207, de 31 de outubro de 2025, conforme a seguir: 1 DA CONVOCAÇÃO. 1.1 Tornar sem efeito a convocação para entrega de documentação da candidata abaixo relacionada, por erro material. 1.2. Candidata ao Curso de Formação de Praças - Combatente – QPPMC 403 - SOLDADO QPPMC - AMPLA CONCORRÊNCIA
-
-SUBSECRETARIA DE ADMINISTRAÇÃO GERAL UNIDADE DE GESTÃO E ACOMPANHAMENTO DAS LICITAÇÕES E AJUSTES DIRETORIA DE PROCEDIMENTOS LICITATÓRIOS GERÊNCIA DE COMPRAS E ATAS EXTRATO DO 1ª TERMO ADITIVO À ATA DE REGISTRO DE PREÇOS Nº 74/2024 - UASG 450432 Processo: 00080-00209526/2025-21 - Pregão Eletrônico nº 90024/2024. Objeto: contratação de empresa especializada, por meio de Sistema de Registro de Preço, para aplicação de testes de proficiência em Língua Inglesa, de acordo com o Quadro Europeu Comum de Referência para Línguas (CEFR), para administrar e certificar a proficiência em Língua Inglesa dos estudantes (nos currículos pleno e específico) matriculados nos Centros Interescolares de Línguas (CIL) da rede pública de ensino da Secretaria de Educação do Distrito Federal, e aos professores de língua inglesa do CIL que tiverem interesse em realizar o certame. Empresa: PEARSON EDUCATION DO BRASIL LTDA, inscrita no CNPJ nº 01.404.158/0018-38, valor total da Ata R$ 2.441.500,00 (dois milhões, quatrocentos e quarenta e um mil e quinhentos reais). A prorrogação da Ata visa garantir a continuidade na aplicação do teste de proficiência em Língua Inglesa, permitindo um direcionamento pedagógico mais eficaz, a prorrogação será por igual período, conforme comprovada a vantajosidade dos preços. Além disso, requer-se a renovação dos quantitativos registrados até o limite original. A ata e o Termo Aditivo encontram-se disponibilizados na integra para consulta no site https://www.educacao.df.gov.br/atas-de-registro-de-precos/. Alan Moraes Araujo. Gerente de Compras e Atas, Substituto.
-
-COMISSÃO PERMANENTE DE LICITAÇÃO AVISO DE RESULTADO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 90038/2025 - (UASG 450432) O Pregoeiro da Secretaria de Estado de Educação do Distrito Federal vem comunicar aos interessados que, após a conclusão do Pregão Eletrônico nº 90038/2025, processo SEI nº 00080-00281486/2024-64, que tem por objeto a aquisição de kits material escolar para subsidiar a alfabetização de pessoas jovens, adultas e idosas participantes do Programa DF Alfabetizado da Secretaria de Estado de Educação do Distrito Federal – SEEDF, os lotes 1 e 2 tiveram como vencedor a empresa JOSE ADEILDO ALVES SIQUEIRA/J@@S COMERCIAL, cnpj nº 26.780.991/0001-66 no valor total de R$ 128.189,06 (cento e vinte e oito mil cento e oitenta e nove reais e seis centavos). Sagrou-se vencedora do lote 3 a licitante EXPERT COMERCIAL LTDA, inscrita no cnpj nº 00.411.452/0001-66 com o valor total de R$ 43.114,00 (quarenta e três mil cento e quatorze reais). O presente resultado, juntamente com a documentação, decisões e análises pertinentes, estão disponíveis nos sites: https://www.gov.br/compras/pt-br e https://www.educacao.df.gov.br/pregao-eletronico/. CAIO CAMILO SANTOS Pregoeiro
-
-NOME
-
-INSCRIÇÃO
-
-CLASSIFICAÇÃO
-
-SUB JUDICE
-
-Tatiana Alves Sousa
-
-4630016353
-
-1993
-
-não
-
-1.3 As demais disposições do Edital nº 157/DGP, de 30 de outubro de 2025, permanecem inalteradas. JOSÉ ITALO SOARES TOMAZ
-
-CORPO DE BOMBEIROS MILITAR SUBCOMANDO GERAL DEPARTAMENTO DE ADMINISTRAÇÃO, LOGÍSTICA E FINANCEIRA DIRETORIA DE CONTRATAÇÕES E AQUISIÇÕES AVISO DE LICITAÇÃO - ABERTURA PREGÃO ELETRÔNICO Nº 90012/2025 - DICOA/DEALF/CBMDF PROCESSO SEI Nº 00053-00014028/2025-20 - CBMDF. TIPO: Menor preço. OBJETO: Registro de preços para aquisição de material de divulgação institucional, conforme Edital e anexos. VALOR MÁXIMO DA CONTRATAÇÃO: R$ 156.786,50; PROGRAMA DE TRABALHO: 28.845.0903.00NR.0053; ELEMENTO DE DESPESA: 33.90.00; FONTE DO RECURSO: 100 FCDF. O Pregoeiro informa a ABERTURA da licitação para o dia 04/12/2025, às 14:00h. LOCAL: site: www.gov.br/compras/pt-br. RETIRADA DO EDITAL pela internet, nos sites www.cbm.df.gov.br e www.gov.br/compras/pt-br. UASG: 170394. Inf.: (61) 31930190. ANTONIO EMANUEL RAMALHO DE ALBUQUERQUE Pregoeiro
-
-DEPARTAMENTO DE RECURSOS HUMANOS DIRETORIA DE SAÚDE EXTRATO DA HABILITAÇÃO DE EMPRESA PROCESSO SEI/GDF Nº 00053-00051243/2025-10. Corpo de Bombeiros Militar do Distrito Federal (CBMDF), neste ato representado pelo Diretor de Saúde, no uso de suas atribuições previstas no art. 30 do Decreto Federal 7.163/2010, que regulamenta o inciso I do art. 10-B da Lei no 8.255, de 20 de novembro de 1991, que dispõe sobre a organização básica do Corpo de Bombeiros Militar do Distrito Federal, c/c item 9.4 do Edital de Credenciamento nº 5/2024 RESOLVE credenciar de acordo com o subitem 3.1 (estabelecimentos do tipo clínica especializada, consultório ou atendimento ambulatorial ou emergencial para oferta de consultas, exames e procedimentos médicos na especialidade de oftalmologia) a empresa INSTITUTO PANAMERICANO DE OFTALMOLOGIA LTDA, nome fantasia INSTITUTO PANAMERICANO DE OFTALMOLOGIA LTDA, inscrita sob o CNPJ 00.922.423/0001-69, situada na SC/SUL Quadra 7 bloco A N 100 salas 1014, 1016, Brasília - DF, CEP 70.307-000, estando ela apta a ser contratada para futura prestação de serviços aos usuários do Sistema de Saúde do CBMDF. Pelo CBMDF SUELI BOMFIM DE MATOS PEREIRA - Cel. QOBM/Comb. - Matr.01400139, Diretora de Saúde. Brasília/DF, 11/11/2025.
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+| 403 - SOLDADO QPPMC - AMPLA CONCORRÊNCIA |  |  |  |
+| --- | --- | --- | --- |
+| NOME | INSCRIÇÃO | CLASSIFICAÇÃO | SUB JUDICE |
+| Tatiana Alves Sousa | 4630016353 | 1993 | não |
 
 PÁGINA 100
 
@@ -7873,45 +7313,14 @@ FUNDO DISTRITAL DE DESENVOLVIMENTO RURAL SECRETARIA EXECUTIVA EDITAL DE ACOLHIME
 
 Documento assinado digitalmente, original em https://www.dodf.df.gov.br
 
-Diário Oficial do Distrito Federal
+|  | PÁGINA 102 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | CENTRAIS DE ABASTECIMENTO DO DISTRITO FEDERAL EXTRATO DE CONTRATO Espécie: Contrato 24/2025. Partes: CEASA/DF e IBRASILL Store, Midia, Educacional e Participacoes LTDA, CNPJ 47.603.710/0002-50. Objeto: aquisição de equipamentos de informática contemplando os procedimentos necessários para entrega, bem como garantia, para a CEASA/DF. Valor: R$ 143.700,00. Prazo: 12 meses, contado a partir da assinatura do presente instrumento. Executor: Leandro Alves Moura, matr. 1056 (titular) e Raiundo Nonato Rodrigues Vasconcelos, matr. 1114 - designação id 176798789. Data: 18 de novembro de 2025. Assinaturas: pela CEASA/DF Bruno Sena Rodrigues, matr. 121-5 (presidente) e Augusto Pedro Silva - matr. 121-6 (diretor administrativo-financeiro); pela contratada: Sergio Leonardo Villar Pinto (representante legal). Processo Sei! 00071- 00000954/2025-08. SECRETARIA DE ESTADO DE ATENDIMENTO À COMUNIDADE AVISO DE CONTRATAÇÃO DIRETA Nº 18/2025 (Processo Administrativo SEI n° 04015-00001875/2025-03) Torna-se público que o Distrito Federal, por intermédio da Secretaria de Estado de Atendimento à Comunidade do Distrito Federal - SEAC/DF, realizará dispensa de licitação, com critério de julgamento menor preço, na hipótese do art. 75, inciso II, da Lei nº 14.133, de 1º de abril de 2021, e art. 234 do Decreto Distrital nº 44.330, de 16 de março de 2023, e demais normas aplicáveis. OBJETO DA CONTRATAÇÃO 1.1. Contratação de empresa especializada para a prestação de serviço de locação de ônibus para realização do evento "Hip Hop na comunidade" - 2025, pela Secretaria de Estado de Atendimento à Comunidade - SEAC/DF, conforme as condições, quantidades e exigências estabelecidas no Termo de Referência 72 (187405087). 1.1.1. Em caso de eventual divergência entre o Código BR (CATMAT/CATSER) e a descrição do item, prevalecerão as especificações constantes no Termo de Referência. 1.2. O critério de julgamento adotado será o menor preço, observadas as exigências contidas neste Aviso de Contratação Direta e seus Anexos quanto às especificações do objeto. VEDAÇÕES À PARTICIPAÇÃO NA DISPENSA 2.1. Não poderão participar desta dispensa de licitação os fornecedores: 2.1.1. que não atendam às condições deste Aviso de Contratação Direta e seus anexos; 2.1.2. estrangeiros que não tenham representação legal no Brasil com poderes expressos para receber citação e responder administrativa ou judicialmente; 2.1.3. Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa condição (Acórdão nº 746/2014-TCU-Plenário); e 2.1.4. que se enquadrem nas seguintes vedações: a) autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica, quando a contratação versar sobre obra, serviços ou fornecimento de bens a ele relacionados; b) empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a voto, responsável técnico ou subcontratado, quando a contratação versar sobre obra, serviços ou fornecimento de bens a ela necessários; c) pessoa física ou jurídica que se encontre, ao tempo da contratação, impossibilitada de contratar em decorrência de sanção que lhe foi imposta; d) aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau; e) empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15 de dezembro de 1976, concorrendo entre si; f) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do aviso, tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de trabalhadores a condições análogas às de escravo ou por contratação de adolescentes nos casos vedados pela legislação trabalhista. 2.2. Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico. 2.3. O disposto na alínea “c” aplica-se também ao fornecedor que atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do fornecedor. 2.4. Será permitida a participação de cooperativas, desde que apresentem demonstrativo de atuação em regime cooperado, com repartição de receitas e despesas entre os cooperados e atendam ao art. 16 da Lei nº 14.133/2021. Serão estendidas a elas os benefícios previstos para as microempresas e empresas de pequeno porte quando elas atenderem ao disposto no art. 34 da Lei nº 11.488/2007. 2.5. Não poderá participar, direta ou indiretamente, da dispensa ou da execução do contrato agente público do órgão ou entidade contratante, devendo ser observadas as situações que possam configurar conflito de interesses no exercício ou após o exercício do cargo ou emprego, nos termos da legislação que disciplina a matéria, conforme § 1º do art. 9º da Lei nº 14.133/2021. PARTICIPAÇÃO NA DISPENSA E CADASTRAMENTO DA PROPOSTA 3.1. A participação do fornecedor na dispensa ocorrerá com o cadastramento de sua proposta, na forma deste item. 3.2. O fornecedor interessado, após a divulgação do Aviso de Contratação Direta, encaminhará, exclusivamente por meio eletrônico para o e-mail (suag@seac.df.gov.br), a proposta com a descrição do objeto ofertado, a marca do produto, quando for o caso, e o preço ou o desconto, até 3 (três) dias úteis após a publicação do presente Aviso no Diário Oficial do Distrito Federal - DODF e sítio eletrônico da Secretaria de Estado de Atendimento à Comunidade do Distrito Federal (www.seac.df.gov.br). 3.3. Todas as especificações do objeto contidas na proposta, em especial o preço ou o desconto ofertados, vinculam a CONTRATADA. 3.4. Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na execução do objeto. 3.4.1. A proposta deverá conter declaração de que compreende a integralidade dos custos para atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega das propostas. 3.4.2. Os preços ofertados na proposta inicial serão de exclusiva responsabilidade do fornecedor, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro, omissão ou qualquer outro pretexto. 3.5. Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais variáveis, a cotação adequada será aquela correspondente à média dos efetivos recolhimentos da empresa nos últimos 12 (doze) meses. 3.6. Independentemente do percentual do tributo que constar da planilha, no pagamento serão retidos na fonte os percentuais estabelecidos pela legislação vigente. 3.7. A apresentação das propostas implica obrigatoriedade do cumprimento das disposições nelas contidas, em conformidade com o que dispõe o Termo de Referência, assumindo o proponente o compromisso de executar os serviços nos seus termos, bem como de fornecer os materiais, equipamentos, ferramentas e utensílios necessários, em quantidades e qualidades adequadas à perfeita execução contratual, promovendo, quando requerido, sua substituição. JULGAMENTO DAS PROPOSTAS DE PREÇO 4.1. Encerrado o prazo constante no item 3.2, será verificada a conformidade da proposta classificada em primeiro lugar quanto à adequação do objeto e à compatibilidade do preço em relação ao estipulado para a contratação. 4.2. No caso de o preço da proposta do primeiro colocado estar acima do preço máximo definido para a contratação, poderá haver a negociação de condições mais vantajosas. 4.2.1. Neste caso, será encaminhada contraproposta ao fornecedor que tenha apresentado o melhor preço, para que seja obtida a melhor proposta com preço compatível ao estipulado pela Administração. 4.2.2. A negociação poderá ser feita com os demais fornecedores classificados, exclusivamente por meio eletrônico (e-mail), respeitada a ordem de classificação, quando o primeiro colocado, mesmo após a negociação, for desclassificado em razão de sua proposta permanecer acima do preço máximo definido para a contratação. 4.3. Em qualquer caso, concluída a negociação, se houver, todas as correspondências eletrônicas deverão ser anexadas aos autos do processo de contratação. 4.4. Constatada a compatibilidade entre o valor da proposta e o estipulado para a contratação, será solicitada ao fornecedor a adequação da proposta ao valor negociado, acompanhada de documentos complementares, se necessários. 4.5. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da data de sua apresentação. 4.6. Será desclassificada a proposta vencedora que: 4.6.1. contiver vícios insanáveis; 4.6.2. não obedecer às especificações técnicas pormenorizadas neste Aviso ou em seus anexos; |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
 
-PÁGINA 102
-
-CENTRAIS DE ABASTECIMENTO DO DISTRITO FEDERAL EXTRATO DE CONTRATO Espécie: Contrato 24/2025. Partes: CEASA/DF e IBRASILL Store, Midia, Educacional e Participacoes LTDA, CNPJ 47.603.710/0002-50. Objeto: aquisição de equipamentos de informática contemplando os procedimentos necessários para entrega, bem como garantia, para a CEASA/DF. Valor: R$ 143.700,00. Prazo: 12 meses, contado a partir da assinatura do presente instrumento. Executor: Leandro Alves Moura, matr. 1056 (titular) e Raiundo Nonato Rodrigues Vasconcelos, matr. 1114 - designação id 176798789. Data: 18 de novembro de 2025. Assinaturas: pela CEASA/DF Bruno Sena Rodrigues, matr. 121-5 (presidente) e Augusto Pedro Silva - matr. 121-6 (diretor administrativo-financeiro); pela contratada: Sergio Leonardo Villar Pinto (representante legal). Processo Sei! 0007100000954/2025-08.
-
-SECRETARIA DE ESTADO DE ATENDIMENTO À COMUNIDADE AVISO DE CONTRATAÇÃO DIRETA Nº 18/2025 (Processo Administrativo SEI n° 04015-00001875/2025-03) Torna-se público que o Distrito Federal, por intermédio da Secretaria de Estado de Atendimento à Comunidade do Distrito Federal - SEAC/DF, realizará dispensa de licitação, com critério de julgamento menor preço, na hipótese do art. 75, inciso II, da Lei nº 14.133, de 1º de abril de 2021, e art. 234 do Decreto Distrital nº 44.330, de 16 de março de 2023, e demais normas aplicáveis. OBJETO DA CONTRATAÇÃO 1.1. Contratação de empresa especializada para a prestação de serviço de locação de ônibus para realização do evento "Hip Hop na comunidade" - 2025, pela Secretaria de Estado de Atendimento à Comunidade - SEAC/DF, conforme as condições, quantidades e exigências estabelecidas no Termo de Referência 72 (187405087).
-
-ITEM CATSER
-
-25089
-
-DESCRIÇÃO
-
-VALOR VALOR UNIDADE QUANTIDADE UNITÁRIO TOTAL DE MEDIDA ESTIMADO ESTIMADO
-
-Locação de ônibus, com capacidade para até 50 passageiros, equipado com unidade/diária rampas ou elevadores para facilitar o acesso de cadeirantes, incluso a diária do motorista.
-
-R$ 1.535,00
-
-R$ 7.675,00
-
-1.1.1. Em caso de eventual divergência entre o Código BR (CATMAT/CATSER) e a descrição do item, prevalecerão as especificações constantes no Termo de Referência. 1.2. O critério de julgamento adotado será o menor preço, observadas as exigências contidas neste Aviso de Contratação Direta e seus Anexos quanto às especificações do objeto. VEDAÇÕES À PARTICIPAÇÃO NA DISPENSA 2.1. Não poderão participar desta dispensa de licitação os fornecedores: 2.1.1. que não atendam às condições deste Aviso de Contratação Direta e seus anexos; 2.1.2. estrangeiros que não tenham representação legal no Brasil com poderes expressos para receber citação e responder administrativa ou judicialmente; 2.1.3. Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa condição (Acórdão nº 746/2014-TCU-Plenário); e 2.1.4. que se enquadrem nas seguintes vedações:
-
-a) autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica, quando a contratação versar sobre obra, serviços ou fornecimento de bens a ele relacionados;
-
-b) empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a voto, responsável técnico ou subcontratado, quando a contratação versar sobre obra, serviços ou fornecimento de bens a ela necessários;
-
-c) pessoa física ou jurídica que se encontre, ao tempo da contratação, impossibilitada de contratar em decorrência de sanção que lhe foi imposta;
-
-d) aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau;
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-e) empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15 de dezembro de 1976, concorrendo entre si;
-
-f) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do aviso, tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de trabalhadores a condições análogas às de escravo ou por contratação de adolescentes nos casos vedados pela legislação trabalhista. 2.2. Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico. 2.3. O disposto na alínea “c” aplica-se também ao fornecedor que atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do fornecedor. 2.4. Será permitida a participação de cooperativas, desde que apresentem demonstrativo de atuação em regime cooperado, com repartição de receitas e despesas entre os cooperados e atendam ao art. 16 da Lei nº 14.133/2021. Serão estendidas a elas os benefícios previstos para as microempresas e empresas de pequeno porte quando elas atenderem ao disposto no art. 34 da Lei nº 11.488/2007. 2.5. Não poderá participar, direta ou indiretamente, da dispensa ou da execução do contrato agente público do órgão ou entidade contratante, devendo ser observadas as situações que possam configurar conflito de interesses no exercício ou após o exercício do cargo ou emprego, nos termos da legislação que disciplina a matéria, conforme § 1º do art. 9º da Lei nº 14.133/2021. PARTICIPAÇÃO NA DISPENSA E CADASTRAMENTO DA PROPOSTA 3.1. A participação do fornecedor na dispensa ocorrerá com o cadastramento de sua proposta, na forma deste item. 3.2. O fornecedor interessado, após a divulgação do Aviso de Contratação Direta, encaminhará, exclusivamente por meio eletrônico para o e-mail (suag@seac.df.gov.br), a proposta com a descrição do objeto ofertado, a marca do produto, quando for o caso, e o preço ou o desconto, até 3 (três) dias úteis após a publicação do presente Aviso no Diário Oficial do Distrito Federal - DODF e sítio eletrônico da Secretaria de Estado de Atendimento à Comunidade do Distrito Federal (www.seac.df.gov.br). 3.3. Todas as especificações do objeto contidas na proposta, em especial o preço ou o desconto ofertados, vinculam a CONTRATADA. 3.4. Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na execução do objeto. 3.4.1. A proposta deverá conter declaração de que compreende a integralidade dos custos para atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega das propostas. 3.4.2. Os preços ofertados na proposta inicial serão de exclusiva responsabilidade do fornecedor, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro, omissão ou qualquer outro pretexto. 3.5. Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais variáveis, a cotação adequada será aquela correspondente à média dos efetivos recolhimentos da empresa nos últimos 12 (doze) meses. 3.6. Independentemente do percentual do tributo que constar da planilha, no pagamento serão retidos na fonte os percentuais estabelecidos pela legislação vigente. 3.7. A apresentação das propostas implica obrigatoriedade do cumprimento das disposições nelas contidas, em conformidade com o que dispõe o Termo de Referência, assumindo o proponente o compromisso de executar os serviços nos seus termos, bem como de fornecer os materiais, equipamentos, ferramentas e utensílios necessários, em quantidades e qualidades adequadas à perfeita execução contratual, promovendo, quando requerido, sua substituição. JULGAMENTO DAS PROPOSTAS DE PREÇO 4.1. Encerrado o prazo constante no item 3.2, será verificada a conformidade da proposta classificada em primeiro lugar quanto à adequação do objeto e à compatibilidade do preço em relação ao estipulado para a contratação. 4.2. No caso de o preço da proposta do primeiro colocado estar acima do preço máximo definido para a contratação, poderá haver a negociação de condições mais vantajosas. 4.2.1. Neste caso, será encaminhada contraproposta ao fornecedor que tenha apresentado o melhor preço, para que seja obtida a melhor proposta com preço compatível ao estipulado pela Administração. 4.2.2. A negociação poderá ser feita com os demais fornecedores classificados, exclusivamente por meio eletrônico (e-mail), respeitada a ordem de classificação, quando o primeiro colocado, mesmo após a negociação, for desclassificado em razão de sua proposta permanecer acima do preço máximo definido para a contratação. 4.3. Em qualquer caso, concluída a negociação, se houver, todas as correspondências eletrônicas deverão ser anexadas aos autos do processo de contratação. 4.4. Constatada a compatibilidade entre o valor da proposta e o estipulado para a contratação, será solicitada ao fornecedor a adequação da proposta ao valor negociado, acompanhada de documentos complementares, se necessários. 4.5. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da data de sua apresentação. 4.6. Será desclassificada a proposta vencedora que: 4.6.1. contiver vícios insanáveis; 4.6.2. não obedecer às especificações técnicas pormenorizadas neste Aviso ou em seus anexos;
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+| ITEM | CATSER | DESCRIÇÃO | UNIDADE DE MEDIDA | QUANTIDADE | VALOR UNITÁRIO ESTIMADO | VALOR TOTAL ESTIMADO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 25089 | Locação de ônibus, com capacidade para até 50 passageiros, equipado com rampas ou elevadores para facilitar o acesso de cadeirantes, incluso a diária do motorista. | unidade/diária | 5 | R$ 1.535,00 | R$ 7.675,00 |
 
 PÁGINA 103
 
@@ -7989,193 +7398,66 @@ SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA EDITAL Nº 27/2025 (*) CHAMA
 
 Documento assinado digitalmente, original em https://www.dodf.df.gov.br
 
-Diário Oficial do Distrito Federal
-
-PÁGINA 107 Proposta
-
-Nota Final
-
-Status
-
-INSTITUTO MISSAO HOJE - IMH
-
-18,75
-
-Selecionada
-
-INSTITUTO ALVORADA BRASIL DE ARTE, CULTURA, COMUNICACAO E CIDADANIA - INSTITUTO ALVORADA BRASIL
-
-17,35
-
-Não Selecionada
-
-1.1.Em conformidade com o Item 9 do Edital, fica convocado o INSTITUTO MISSÃO HOJE – IMH para, no prazo de até 05 (cinco) dias, contados da publicação deste resultado definitivo, apresentar a documentação de habilitação prevista no Item 10 do Edital de Chamamento Público nº 27/2025. 1.2. Os documentos de habilitação deverão ser apresentados exclusivamente por meio da plataforma Parcerias GDF MROSC (https://parcerias.df.gov.br). Brasília/DF, 19 de novembro de 2025 CLAUDIO ABRANTES Secretário de Estado ___________________ (*) Republicado por ter sido encaminhado com incorreção no original, publicado no DODF edição Extra nº 111-A, de 19 de Novembro de 2025, página 21.
-
-SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL SECRETARIA EXECUTIVA DE DESENVOLVIMENTO SOCIAL EXTRATO DO CONTRATO Nº 055387/2025 Processo: 00431-00023527/2025-53. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e NUTRI BRASIL LTDA, inscrita no CNPJ nº 69.626.349/0001-30. DO OBJETO: contratação de empresa especializada na prestação do serviço continuado de alimentação e nutrição, sem dedicação de mão de obra exclusiva, para gestão do Restaurante Comunitário do DF, localizado na Região Administrativa do ARNIQUEIRA, a partir do preparo, fornecimento e distribuição de refeições nutricionalmente adequadas e saudáveis do tipo café da manhã, almoço e jantar, visando o atendimento das demandas da Secretaria de Estado de Desenvolvimento Social (Sedes). DO VALOR: Valor total anual da contratação é de R$ 9.113.590,80 (nove milhões, cento e treze mil quinhentos e noventa reais e oitenta centavos) . O valor total do subsídio é de R$ 8.078.410,80 (oito milhões, setenta e oito mil quatrocentos e dez reais e oitenta centavos). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.306.6228.4175.0002; ND: 33.90.39.41; Fontes: 100, conforme Nota de Empenho nº 2025NE00868 no valor de R$ 673.200,90 (seiscentos e setenta e três mil e duzentos reais e noventa centavos, na modalidade 02 - Estimativo, emitida em 17/09/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, prorrogável por até 10 anos, na forma do §20 do art. 179, do Decreto nº 44.330/2023 e dos artigos 106 e 107 da Lei n° 14.133, de 2021. DATA DE ASSINATURA: 19/09/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: RUBENS DA SILVA BEZERRA, na qualidade de Representante Legal. EXTRATO DO CONTRATO Nº 055388/2025 Processo: 00431-00006427/2025-62. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e NUTRI BRASIL LTDA, inscrita no CNPJ nº 69.626.349/0001-30. DO OBJETO: contratação de empresa especializada na prestação do serviço continuado de alimentação e nutrição, sem dedicação de mão de obra exclusiva, para gestão do Restaurante Comunitário do DF, localizado na Região Administrativa do SÃO SEBASTIÃO, a partir do preparo, fornecimento e distribuição de refeições nutricionalmente adequadas e saudáveis do tipo café da manhã, almoço e jantar, visando o atendimento das demandas da Secretaria de Estado de Desenvolvimento Social (Sedes). DO VALOR: Valor total anual da contratação é de R$ 9.113.590,80 (nove milhões, cento e treze mil quinhentos e noventa reais e oitenta centavos) . Valor total anual da contratação é de R$ 9.706.294,80 (nove milhões, setecentos e seis mil duzentos e noventa e quatro reais e oitenta centavos) . O valor total do subsídio é de R$ 8.635.654,80 (oito milhões, seiscentos e trinta e cinco mil seiscentos e cinquenta e quatro reais e oitenta centavos). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.306.6228.4175.0002; ND: 33.90.39.41; Fontes: 100, conforme Nota de Empenho nº 2025NE00870 no valor de R$ 719.637,90 (setecentos e dezenove mil seiscentos e trinta e sete reais e noventa centavos), na modalidade 02 - Estimativo, emitida em 17/09/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, prorrogável por até 10 anos, na forma do §20 do art. 179, do Decreto nº 44.330/2023 e dos artigos 106 e 107 da Lei n° 14.133, de 2021. DATA DE ASSINATURA: 19/09/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: RUBENS DA SILVA BEZERRA, na qualidade de Representante Legal.
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-EXTRATO DO CONTRATO Nº 055691/2025 Processo: 00431-00019915/2025-30. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e FK GRUPO S/A, inscrita no CNPJ nº 55.088.157/0010-01. DO OBJETO: aquisição de material permanente, mobiliário em geral (cadeiras, longarinas e poltronas), incluindo a montagem, visando atender às necessidades da Secretaria de Estado de Desenvolvimento Social - SEDES. DO VALOR: Valor total da contratação é de R$ 1.392.101,00 (um milhão, trezentos e noventa e dois mil cento e um reais). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.122.8228.8517.0139; ND: 44.90.52; Fontes: 100, conforme Nota de Empenho nº 2025NE01033 no valor de R$ 97.645,00 (noventa e sete mil seiscentos e quarenta e cinco reais), na modalidade 02 - Estimativo, emitida em 20/10/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, improrrogável e não sujeito a repactuação e, regra geral, também descabendo reajustamento. DATA DE ASSINATURA: 18/11/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: PAULO CRISTIANO BONATELLI, na qualidade de Representante Legal. EXTRATO DO CONTRATO Nº 055733/2025 Processo: 00431-00020521/2025-24. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e EQUIPAR COMÉRCIO E SERVIÇOS LTDA, inscrita no CNPJ nº 30.372.538/0001-98. DO OBJETO: aquisição de mesas, para atender a demanda das unidades administrativas e operacionais da Secretaria de Estado de Desenvolvimento Social - SEDES. DO VALOR: Valor total da contratação é de R$ 74.000,00 (setenta e quatro mil reais). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.122.8228.8517.0139; ND: 44.90.52; Fontes: 100, conforme Nota de Empenho nº 2025NE01032 no valor de R$ 18.500,00 (dezoito mil e quinhentos reais), na modalidade 02 - Estimativo, emitida em 20/10/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, improrrogável, na forma do artigo 105 da Lei n° 14.133, de 2021. DATA DE ASSINATURA: 18/11/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: BRUNNO LEONARDO MIRANDA VIANA, na qualidade de Representante Legal. EXTRATO DO CONTRATO Nº 055764/2025 Processo: 00431-00020215/2025-98. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e DENTECK LTDA, inscrita no CNPJ nº 11.319.557/0003-78. DO OBJETO: aquisição máquinas, utensílios e equipamentos diversos (ar condicionado po split hi-wall), incluindo à instalação, visando atender às necessidades da Secretaria de Estado de Desenvolvimento Social - SEDES. DO VALOR: Valor total da contratação é de R$ 1.672.700,00 (um milhão, seiscentos e setenta e dois mil e setecentos reais). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.122.8228.8517.0139; ND: 44.90.52; Fontes: 100, conforme Nota de Empenho nº 2025NE01092 no valor de R$ 110.250,00 (cento e dez mil duzentos e cinquenta reais), na modalidade 02 - Estimativo, emitida em 30/10/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, improrrogável e não sujeito a repactuação e, regra geral, também descabendo reajustamento. DATA DE ASSINATURA: 17/11/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: PAULO RICARDO ARTUS, na qualidade de Representante Legal. EXTRATO DO CONTRATO Nº 055948/2025 Processo: 00431-00016485/2025-02. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e NUTRI BRASIL LTDA, inscrita no CNPJ nº 69.626.349/0001-30. DO OBJETO: Contratação de empresa especializada na prestação do serviço continuado de alimentação e nutrição, sem dedicação de mão de obra exclusiva, para gestão do Restaurante Comunitário do DF, localizado na Região Administrativa do GAMA/DF, a partir do preparo, fornecimento e distribuição de refeições nutricionalmente adequadas e saudáveis do tipo café da manhã, almoço e jantar, visando o atendimento das demandas da Secretaria de Estado de Desenvolvimento Social (Sedes). DO VALOR: Valor total anual da contratação é de R$ 9.641.934,00 (nove milhões, seiscentos e quarenta e um mil novecentos e trinta e quatro reais). O valor total do subsídio é de R$ 8.589.834,00 (oito milhões, quinhentos e oitenta e nove mil oitocentos e trinta e quatro reais) DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.306.6228.4175.0002; ND: 33.90.39.41; Fontes: 100, conforme Nota de Empenho nº 2025NE01114 no valor de R$ 1.431.639,00 (um milhão, quatrocentos e trinta e um mil seiscentos e trinta e nove reais), na modalidade 02 - Estimativo, emitida em 10/11/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da assinatura, prorrogável por até 10 anos, na forma do §20 do art. 179, do Decreto nº 44.330/2023 e dos artigos 106 e 107 da Lei n° 14.133, de 2021 DATA DE ASSINATURA: 18/11/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: RUBENS DA SILVA BEZERRA, na qualidade de Representante Legal.
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
-
-PÁGINA 108
-
-Diário Oficial do Distrito Federal
-
-SUBSECRETARIA DE ADMINISTRAÇÃO GERAL EXTRATO DE PRONUNCIAMENTO DE PRESTAÇÃO DE CONTAS DE CONVÊNIO Nº DO PROCESSO: 0380-002388/2010. PRONUNCIAMENTO Nº 25/2025 SEDES/SEEDS/SUAG. INTERESSADO: CENTRO ESPÍRITA SEBASTIÃO O MÁRTIR – CRECHE IRMÃ ELVIRA, CNPJ nº 00.065.060/0001-92. Nº DO CONVÊNIO: 40/2009, PERÍODO DE 01.05.2010 A 30.04.2011. SITUAÇÃO DA PRESTAÇÃO DE CONTAS: REPROVADA. EDWARD FONSECA DE LIMA Subsecretário
-
-COORDENAÇÃO DE LICITAÇÕES, CONTRATOS E CONVÊNIOS RESULTADO DE LICITAÇÃO PREGÃO ELETRÔNICO SRP Nº 90002/2025 Processo SEI-GDF nº 00431-00022095/2025-63. A Secretaria de Estado de Desenvolvimento Social do Distrito Federal (SEDES/DF) torna público o resultado da contratação de licitante remanescente do Pregão em referência, cujo objeto é a aquisição de urnas mortuárias, destinadas a utilização em sepultamentos de usuários desta Secretaria. A presente aquisição enquadra-se na modalidade bens de consumo, a fim de atender às disposições previstas enquanto Benefício Eventual – Modalidade Por Morte, instituído pela Lei nº 5.165, Decreto nº 35.191/2014 e Portaria nº 39/2014, observadas as condições e especificações constantes no Termo de Referência – Anexo I do Edital. O Grupo/Lote 3 foi adjudicado e homologado em favor da empresa S. H. MACIEL LOPES LTDA., inscrita no CNPJ nº 05.944.156/0001-44, no valor de R$ 148.032,00 (cento e quarenta e oito mil e trinta e dois reais). Os Termos de Adjudicação e Homologação foram lavrados em conformidade com o art. 46 do Decreto Federal nº 10.024/2019, recepcionado no Distrito Federal pelo Decreto Distrital nº 40.205/2019, e encontram-se disponíveis no sítio eletrônico: www.compras.gov.br. UASG 450858. LEIDIANE DA SILVA SILVÉRIO Pregoeira
-
-SECRETARIA DE ESTADO DE DESENVOLVIMENTO URBANO E HABITAÇÃO AUTORIZAÇÃO DE INEXIGIBILIDADE DE LICITAÇÃO Havendo irregularidades neste instrumento, entre em contato com a Ouvidoria de Combate à Corrupção, no telefone 0800-6449060 Processo: 00390-00004526/2025-61; Interessado: Torres do Brasil S.A.; Assunto: Concessão de uso de área pública para a implantação de infraestrutura de telecomunicações. O Secretário de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, no exercício das atribuições que lhe confere o § 1º do art. 29 do Decreto Distrital nº 41.446, de 10 de novembro de 2020, que regulamenta a Lei Complementar nº 971, de 10 de julho de 2020, resolve: AUTORIZAR a Inexigibilidade de Licitação justificada pela Subsecretaria de Projetos e Licenciamento de Infraestrutura, da Secretaria de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, por meio do Termo de Reconhecimento e Justificativa de Inexigibilidade de Licitação (182600133), nos autos do processo administrativo em epígrafe, para celebração de Contrato de Concessão de Uso da área pública no Setor Leste, Quadra 37 próximo ao Lote 83, Gama/DF, fundamentado pelo Decreto Distrital nº. 41.446, de 10 de novembro de 2020, que regulamenta a Lei Complementar nº 971, de 10 de julho de 2020, pela Lei Complementar nº 755, de 28 de janeiro de 2008 e conforme o inciso VIII do art. 72 da Lei nº 14.133, de 1º de abril de 2021, regulamentada pelo Decreto Distrital nº 44.330, de 16 de março de 2023. DETERMINO a publicação do presente ato em sítio eletrônico oficial, em observância ao parágrafo único do art. 72 da Lei nº 14.133, de 1º de abril de 2021. MARCELO VAZ MEIRA DA SILVA Secretário de Estado LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES Nº 40/2025 Esta Licença Distrital de Implantação de Infraestrutura de Telecomunicações nº 40/2025 foi emitida pela Secretaria de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, para a implantação de equipamentos de infraestrutura de Telecomunicações, Estação Rádio Base - ERB, modelo Celposte, localizada em área pública no Setor de Habitações Individuais Sul - SHIS, QL 22, conjunto 6, Lago Sul/DF, pela empresa Clemar Engenharia Ltda., CNPJ nº 83.932.418/0001-64, em conformidade com os documentos acostados ao processo administrativo nº 00390-00001507/2025-82. Referências de contato: Sr. Alexandre Malva – Gerente de Filial Clemar Engenharia LTDA - Rua Vereador Osvaldo Bittencourt, n. 276, Carianos, Florianópolis/SC, CEP 88047-700. Telefone: (48) 3331-3000 E-mail: amalva@clemar.com.br
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-ALTURA DO EQUIPAMENTO VOLUMÉTRICO FIXADO (m)
-
-ALTURA DA INFRAESTRUTURA DE SUPORTE (m)
-
-30,00
-
-EXTENSÃO DO EQUIPAMENTO – LINEAR EM SUBSOLO (m)
-
-21,47
-
-TOTAL DA ÁREA OCUPADA – SUPERFÍCIE (m3)
-
-TOTAL DA ÁREA OCUPADA – SUPERFÍCIE E SUBSOLO (m2)
-
-16,88
-
-TOTAL DA ÁREA OCUPADA – ESPAÇO AÉREO (m3) CONCESSÃO DE USO DE ÁREA PÚBLICA
-
-sim
-
-não
-
-MARCELO VAZ MEIRA DA SILVA Secretário de Estado ESTA LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES TEM VALIDADE POR 10 ANOS A PARTIR DA DATA DE SUA PUBLICAÇÃO NO DIÁRIO OFICIAL DO DISTRITO FEDERAL - DODF.
-
-LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES Nº 51/2025 Esta Licença Distrital de Implantação de Infraestrutura de Telecomunicações nº 51/2025 foi emitida pela Secretaria de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, para a implantação de equipamentos de infraestrutura de telecomunicações, Estação Rádio Base - ERB, modelo celposte, localizada em área pública entre o Setor de Administração Federal Norte e a Vila Planalto, Acampamento Tamboril Rua 1, Plano Piloto/DF, pela empresa Clemar Engenharia Ltda., CNPJ nº 83.932.418/0001-64, em conformidade com os documentos acostados ao processo administrativo nº 0039000001546/2025-80. Referências de contato: Sr. Alexandre Malva – Gerente de Filial Clemar Engenharia LTDA - Rua Vereador Osvaldo Bittencourt, n. 276, Carianos, Florianópolis/SC, CEP 88047-700. Telefone: (48) 3331-3000 E-mail: amalva@clemar.com.br ALTURA DO EQUIPAMENTO VOLUMÉTRICO FIXADO (m)
-
-ALTURA DA INFRAESTRUTURA DE SUPORTE (m)
-
-30,00
-
-EXTENSÃO DO EQUIPAMENTO – LINEAR EM SUBSOLO (m)
-
-24,78
-
-TOTAL DA ÁREA OCUPADA – SUPERFÍCIE (m3)
-
-TOTAL DA ÁREA OCUPADA – SUPERFÍCIE E SUBSOLO (m2)
-
-25,47
-
-TOTAL DA ÁREA OCUPADA – ESPAÇO AÉREO (m3)
-
-0,57
-
-CONCESSÃO DE USO DE ÁREA PÚBLICA
-
-sim
-
-não
-
-MARCELO VAZ MEIRA DA SILVA Secretário de Estado ESTA LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES TEM VALIDADE POR 10 ANOS A PARTIR DA DATA DE SUA PUBLICAÇÃO NO DIÁRIO OFICIAL DO DISTRITO FEDERAL - DODF.
-
-LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES Nº 55/2025 Esta Licença Distrital de Implantação de Infraestrutura de Telecomunicações nº 55/2025 foi emitida pela Secretaria de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, para a implantação de equipamentos de infraestrutura de Telecomunicações, Estação Rádio Base - ERB, celposte, localizada em área pública no Setor de Mansões Dom Bosco, Conjunto 12 A, Lote 7, Lago Sul/DF, pela empresa Clemar Engenharia Ltda., CNPJ nº 83.932.418/0001-64, em conformidade com os documentos acostados ao processo administrativo nº 00390-00002967/2025-28. Referências de contato: Sr. Alexandre Malva – Gerente de Filial Clemar Engenharia LTDA - Rua Vereador Osvaldo Bittencourt, n. 276, Carianos, Florianópolis/SC, CEP 88047-700. Telefone: (48) 3331-3000 - E-mail: amalva@clemar.com.br ALTURA DO EQUIPAMENTO VOLUMÉTRICO FIXADO (m)
-
-ALTURA DA INFRAESTRUTURA DE SUPORTE (m)
-
-30,00
-
-EXTENSÃO DO EQUIPAMENTO – LINEAR EM SUBSOLO (m)
-
-29,41
-
-TOTAL DA ÁREA OCUPADA – SUPERFÍCIE (m3)
-
-TOTAL DA ÁREA OCUPADA – SUPERFÍCIE E SUBSOLO (m2)
-
-27,64
-
-TOTAL DA ÁREA OCUPADA – ESPAÇO AÉREO (m3)
-
-CONCESSÃO DE USO DE ÁREA PÚBLICA
-
-sim
-
-não
-
-MARCELO VAZ MEIRA DA SILVA Secretário de Estado ESTA LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES TEM VALIDADE POR 10 ANOS A PARTIR DA DATA DE SUA PUBLICAÇÃO NO DIÁRIO OFICIAL DO DISTRITO FEDERAL - DODF.
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
-
-Diário Oficial do Distrito Federal
-
-PÁGINA 109
-
-COMPANHIA DE DESENVOLVIMENTO HABITACIONAL EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO Nº 017/2024 Processo: 00392-00003273/2020-47 - Contratante: Companhia de Desenvolvimento Habitacional do Distrito Federal – CODHAB/DF, CNPJ 09.335.575/0001-30. Contratada: UNIK Construtora e Incorporadora Ltda., CNPJ 00.437.182/0001-62. Objeto: aditamento ao Contrato nº 017/2024, que tem por objeto a construção de empreendimento habitacional localizado na Quadra 105, Setor Habitacional Sol Nascente, Trecho 02, em Ceilândia – DF, totalizando 420 unidades habitacionais. Dotação Orçamentária: o aporte para obtenção dos recursos necessários à implantação do empreendimento será de responsabilidade integral da contratada, seja por recursos próprios ou mediante financiamento junto a instituição financeira, não cabendo à CODHAB qualquer pagamento ou ressarcimento. Prazo de execução das obras: até 18/05/2026. Vigência contratual: até 18/05/2026. Signatários: Marcelo Fagundes Gomide – Diretor-Presidente; Carlos Antônio Leal – Diretor de Produção Habitacional; José Antonio Martins Júnior – Procurador Jurídico. (Contrato publicado no DODF nº 227, de 28 de novembro de 2024, pág. 159). EDITAL Nº 750/2025 A Companhia de Desenvolvimento Habitacional do Distrito Federal - CODHAB/DF, no uso das atribuições legais, RESOLVE: TORNAR PÚBLICO para o conhecimento de Terceiro Interessado, sobre a transferência do imóvel descrito como Qr 414 CJ 012 CS 019 – Samambaia-DF, que é tratado nos autos 00392-00009018/2025-12, conforme os documentos 176564051, 176572958 e 186864713, dos promitentes compradores originários (Cedentes) Miguel Gonçalves Filho casado com Ana Batista Lima Gonçalves,PARA a (Cessionária) Sebastião dos Santos Duarte casado com Eunira de Medeiros Duarte, nos termos da Resolução CODHAB-SEI-GEI n° 150/2020, de 22 de Junho de 2020, constante dos autos 00392-00005530/2020-85, possui este Edital, e, com o intuito de garantir/anuir o negócio de boa-fé verificado, com adjudicação administrativa do imóvel, pela CODHABDF. Em atenção ao princípio do contraditório e da ampla defesa, salienta-se que o prazo para apresentação de contestação é de 10 (dez) dias, contados da publicação deste Edital. Brasília/DF, 19 de novembro de 2025 MARCELO FAGUNDES GOMIDE Diretor-Presidente
-
-DIRETORIA IMOBILIÁRIA EDITAL Nº 745/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERALCODHAB/DF, no uso das atribuições legais, com fundamentação na Lei distrital nº 3.877/06, de 26 de junho de 2006, que dispõe sobre a Política Habitacional do Distrito Federal, resolve: Habilitar 01 (uma) candidata, tendo em vista o cumprimento dos requisitos da Lei Distrital nº 3.877/2006, para compor EXCLUSIVAMENTE a demanda do projeto Varjão, pela entidade ARENASCER Edital de Convocação nº 03/2017. A situação cadastral dos candidatos encontra-se disponível no portal http://www.codhab.df.gov.br/candidato/pesquisa-cpf. Brasília/DF, 18 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário EDITAL Nº 746/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERAL - CODHAB/DF, no uso das atribuições legais, com fundamentação na Lei distrital nº 3.877/06, de 26 de junho de 2006, que dispõe sobre a Política Habitacional do Distrito Federal, resolve: HABILITAR 25 (Vinte e Cinco) indicados pelas associações credenciadas na Companhia, tendo em vista a entrega de documentos e formalização de processo, em atendimento aos requisitos legais, com o objetivo de compor EXCLUSIVAMENTE a demanda do projeto Reserva do Parque, conforme o Edital de Chamamento nº 01/2022. Brasília/DF, 18 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário EDITAL Nº 747/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERAL - CODHAB/DF, no uso das atribuições legais, notadamente da Lei nº 4.020/2007, da Lei nº 3.877/2006 e do Decreto nº 33.965/2012. RESOLVE: Tornar pública a migração de 75 (setenta e cinco) candidatos habilitados pela Relação de Inscrição Individual – RII para Lista de Vulnerabilidade Social, de pleno acordo com a Resolução CODHAB SEI-GDF nº 076/2021, constantes no Proc. SEI nº: 00392-00009683/2021-82 e Memorando Nº 350/2025 CODHAB/PRESI/DIMOB/GEMOB. Brasília/DF, 19 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário
-
-Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025
-
-EDITAL Nº 748/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERAL - CODHAB/DF, no uso das atribuições legais, com fundamentação na Lei distrital nº 3.877/06, de 26 de junho de 2006, que dispõe sobre a Política Habitacional do Distrito Federal, resolve: HABILITAR 04 associados, indicados pela entidade AQB, tendo em vista a entrega da documentação e processos formalizados em cumprimento dos requisitos estabelecidos na Lei Distrital nº 3.877/2006, para compor EXCLUSIVAMENTE a demanda do projeto Samambaia, Edital de Convocação - sorteio nº 03/2018. Brasília/DF, 19 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário EDITAL Nº 749/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERALCODHAB/DF, no uso das atribuições legais, RESOLVE: Habilitar 18 (dezoito) candidatos, aptos para habilitação no Programa Habitacional do DF, visto que atenderam aos requisitos da Lei Distrital nº 3.877/2006 e em conformidade com a Instrução nº 148, de 25 de junho de 2024. A relação dos candidatos encontra-se disponibilizada no site eletrônico www.codhab.df.gov.br/candidato/pesquisa-cpf. Brasília/DF, 19 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário
-
-SECRETARIA DE ESTADO DE ESPORTE E LAZER 3º TERMO ADITIVO AO CONTRATO DE PRESTAÇÃO DE SERVIÇOS Nº 61/2022 - SEL PROCESSO SEI N° 00220-00005591/2022-68. DAS PARTES: DISTRITO FEDERAL/ SECRETARIA DE ESTADO DE ESPORTE E LAZER DO DISTRITO FEDERAL X B2 CONSTRUÇÕES E SERVIÇOS EIRELI, CNPJ: 33.852.688/0001-97. DO OBJETO: prorrogação da vigência do contrato por mais 12 (doze) meses. DA DOTAÇÃO ORÇAMENTÁRIA: Unidade Orçamentária: 34101, Nota de Empenho n° 2025NE01170, emitida em 03/11/2025, sob o evento nº 400092, na modalidade estimativo, sob o Programa de Trabalho: 27812.6206.4170.0007. Natureza da Despesa: 339039. DA DOTAÇÃO ORÇAMENTÁRIA: Unidade Orçamentária: 34101, Nota de Empenho n° 2025NE01171, emitida em 03/11/2025, sob o evento nº 400091, na modalidade estimativo, sob o Programa de Trabalho: 27812.6206.4170.0006. Natureza da Despesa: 339039. VIGÊNCIA: 02/12/2025 a 01/12/2026 DATA DA ASSINATURA: 18/11/2025 SIGNATÁRIOS: Pelo DISTRITO FEDERAL: MATEUS CELESTINO BAHIA na qualidade de Secretário de Estado Substituto. Pela CONTRATADA: RAFAEL DE MATOS BERTASSO na qualidade de Representante Legal.
-
-SECRETARIA DE ESTADO DO MEIO AMBIENTE INSTITUTO DO MEIO AMBIENTE E DOS RECURSOS HÍDRICOS - BRASÍLIA AMBIENTAL SUPERINTENDÊNCIA DE ADMINISTRAÇÃO GERAL NOTIFICAÇÃO Nº 939/2025 - IBRAM/PRESI/SUAG/DIORF/GEAR O SUPERINTENDENTE DE ADMINISTRAÇÃO GERAL, DO INSTITUTO DO MEIO AMBIENTE E DOS RECURSOS HÍDRICOS DO DISTRITO FEDERAL – BRASÍLIA AMBIENTAL, com base na Instrução Normativa Nº 03 de 05 de outubro de 2007, resolve: Tornar sem efeito a Notificação n.º 267/2025 - IBRAM/PRESI/SUAG/DIORF/GEAR, para correção dos trimestres e valores expressos, e NOTIFICAR DO LANÇAMENTO DO CRÉDITO TRIBUTÁRIO, CHURRASCARIA PRESENÇA DO SUL LTDA EPP, CNPJ: 05.569.342/0001-40, referente à Taxa de Controle e Fiscalização Ambiental do Distrito Federal - TCFA-DF, instituída pela Lei Distrital nº 6.435 de 20/12/2019, constante nos autos do Processo SEI-GDF nº 00391-00001034/2024-12, conforme detalhamento abaixo: Ano
-
-Trimestre
-
-Valor Trimestre
-
-Valor Principal Total
-
-2020
-
-02, 03 e 04
-
-R$ 278,24
-
-R$ 834,72
-
-2021
-
-01, 02, 03 e 04
-
-R$ 278,24
-
-R$ 1.112,96
-
-2022
-
-01, 02, 03 e 04
-
-R$ 278,24
-
-R$ 1.112,96
-
-2023
-
-01, 02, 03 e 04
-
-R$ 278,24
-
-R$ 1.112,96
-
-2024
-
-01, 02, 03 e 04
-
-R$ 278,24
-
-R$ 1.112,96
-
-O Prazo para a impugnação do referido lançamento é de até 30 (trinta) dias, conforme art. 7º da Lei Distrital nº 4.567 de 09/05/2011. O valor principal da TCFA-DF será atualizado nos termos da Lei Complementar Distrital nº 435, de 27 de dezembro de 2001. RICARDO RORIZ
-
-Documento assinado digitalmente, original em https://www.dodf.df.gov.br
+|  | PÁGINA 107 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | 1.1.Em conformidade com o Item 9 do Edital, fica convocado o INSTITUTO MISSÃO HOJE – IMH para, no prazo de até 05 (cinco) dias, contados da publicação deste resultado definitivo, apresentar a documentação de habilitação prevista no Item 10 do Edital de Chamamento Público nº 27/2025. 1.2. Os documentos de habilitação deverão ser apresentados exclusivamente por meio da plataforma Parcerias GDF MROSC (https://parcerias.df.gov.br). Brasília/DF, 19 de novembro de 2025 CLAUDIO ABRANTES Secretário de Estado ___________________ (*) Republicado por ter sido encaminhado com incorreção no original, publicado no DODF edição Extra nº 111-A, de 19 de Novembro de 2025, página 21. SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL SECRETARIA EXECUTIVA DE DESENVOLVIMENTO SOCIAL EXTRATO DO CONTRATO Nº 055387/2025 Processo: 00431-00023527/2025-53. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e NUTRI BRASIL LTDA, inscrita no CNPJ nº 69.626.349/0001-30. DO OBJETO: contratação de empresa especializada na prestação do serviço continuado de alimentação e nutrição, sem dedicação de mão de obra exclusiva, para gestão do Restaurante Comunitário do DF, localizado na Região Administrativa do ARNIQUEIRA, a partir do preparo, fornecimento e distribuição de refeições nutricionalmente adequadas e saudáveis do tipo café da manhã, almoço e jantar, visando o atendimento das demandas da Secretaria de Estado de Desenvolvimento Social (Sedes). DO VALOR: Valor total anual da contratação é de R$ 9.113.590,80 (nove milhões, cento e treze mil quinhentos e noventa reais e oitenta centavos) . O valor total do subsídio é de R$ 8.078.410,80 (oito milhões, setenta e oito mil quatrocentos e dez reais e oitenta centavos). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.306.6228.4175.0002; ND: 33.90.39.41; Fontes: 100, conforme Nota de Empenho nº 2025NE00868 no valor de R$ 673.200,90 (seiscentos e setenta e três mil e duzentos reais e noventa centavos, na modalidade 02 - Estimativo, emitida em 17/09/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, prorrogável por até 10 anos, na forma do §20 do art. 179, do Decreto nº 44.330/2023 e dos artigos 106 e 107 da Lei n° 14.133, de 2021. DATA DE ASSINATURA: 19/09/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: RUBENS DA SILVA BEZERRA, na qualidade de Representante Legal. EXTRATO DO CONTRATO Nº 055388/2025 Processo: 00431-00006427/2025-62. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e NUTRI BRASIL LTDA, inscrita no CNPJ nº 69.626.349/0001-30. DO OBJETO: contratação de empresa especializada na prestação do serviço continuado de alimentação e nutrição, sem dedicação de mão de obra exclusiva, para gestão do Restaurante Comunitário do DF, localizado na Região Administrativa do SÃO SEBASTIÃO, a partir do preparo, fornecimento e distribuição de refeições nutricionalmente adequadas e saudáveis do tipo café da manhã, almoço e jantar, visando o atendimento das demandas da Secretaria de Estado de Desenvolvimento Social (Sedes). DO VALOR: Valor total anual da contratação é de R$ 9.113.590,80 (nove milhões, cento e treze mil quinhentos e noventa reais e oitenta centavos) . Valor total anual da contratação é de R$ 9.706.294,80 (nove milhões, setecentos e seis mil duzentos e noventa e quatro reais e oitenta centavos) . O valor total do subsídio é de R$ 8.635.654,80 (oito milhões, seiscentos e trinta e cinco mil seiscentos e cinquenta e quatro reais e oitenta centavos). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.306.6228.4175.0002; ND: 33.90.39.41; Fontes: 100, conforme Nota de Empenho nº 2025NE00870 no valor de R$ 719.637,90 (setecentos e dezenove mil seiscentos e trinta e sete reais e noventa centavos), na modalidade 02 - Estimativo, emitida em 17/09/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, prorrogável por até 10 anos, na forma do §20 do art. 179, do Decreto nº 44.330/2023 e dos artigos 106 e 107 da Lei n° 14.133, de 2021. DATA DE ASSINATURA: 19/09/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: RUBENS DA SILVA BEZERRA, na qualidade de Representante Legal. EXTRATO DO CONTRATO Nº 055691/2025 Processo: 00431-00019915/2025-30. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e FK GRUPO S/A, inscrita no CNPJ nº 55.088.157/0010-01. DO OBJETO: aquisição de material permanente, mobiliário em geral (cadeiras, longarinas e poltronas), incluindo a montagem, visando atender às necessidades da Secretaria de Estado de Desenvolvimento Social - SEDES. DO VALOR: Valor total da contratação é de R$ 1.392.101,00 (um milhão, trezentos e noventa e dois mil cento e um reais). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.122.8228.8517.0139; ND: 44.90.52; Fontes: 100, conforme Nota de Empenho nº 2025NE01033 no valor de R$ 97.645,00 (noventa e sete mil seiscentos e quarenta e cinco reais), na modalidade 02 - Estimativo, emitida em 20/10/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, improrrogável e não sujeito a repactuação e, regra geral, também descabendo reajustamento. DATA DE ASSINATURA: 18/11/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: PAULO CRISTIANO BONATELLI, na qualidade de Representante Legal. EXTRATO DO CONTRATO Nº 055733/2025 Processo: 00431-00020521/2025-24. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e EQUIPAR COMÉRCIO E SERVIÇOS LTDA, inscrita no CNPJ nº 30.372.538/0001-98. DO OBJETO: aquisição de mesas, para atender a demanda das unidades administrativas e operacionais da Secretaria de Estado de Desenvolvimento Social - SEDES. DO VALOR: Valor total da contratação é de R$ 74.000,00 (setenta e quatro mil reais). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.122.8228.8517.0139; ND: 44.90.52; Fontes: 100, conforme Nota de Empenho nº 2025NE01032 no valor de R$ 18.500,00 (dezoito mil e quinhentos reais), na modalidade 02 - Estimativo, emitida em 20/10/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, improrrogável, na forma do artigo 105 da Lei n° 14.133, de 2021. DATA DE ASSINATURA: 18/11/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: BRUNNO LEONARDO MIRANDA VIANA, na qualidade de Representante Legal. EXTRATO DO CONTRATO Nº 055764/2025 Processo: 00431-00020215/2025-98. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e DENTECK LTDA, inscrita no CNPJ nº 11.319.557/0003-78. DO OBJETO: aquisição máquinas, utensílios e equipamentos diversos (ar condicionado po split hi-wall), incluindo à instalação, visando atender às necessidades da Secretaria de Estado de Desenvolvimento Social - SEDES. DO VALOR: Valor total da contratação é de R$ 1.672.700,00 (um milhão, seiscentos e setenta e dois mil e setecentos reais). DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.122.8228.8517.0139; ND: 44.90.52; Fontes: 100, conforme Nota de Empenho nº 2025NE01092 no valor de R$ 110.250,00 (cento e dez mil duzentos e cinquenta reais), na modalidade 02 - Estimativo, emitida em 30/10/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 12 (doze) meses contados da assinatura, improrrogável e não sujeito a repactuação e, regra geral, também descabendo reajustamento. DATA DE ASSINATURA: 17/11/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: PAULO RICARDO ARTUS, na qualidade de Representante Legal. EXTRATO DO CONTRATO Nº 055948/2025 Processo: 00431-00016485/2025-02. DAS PARTES: SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL DO DISTRITO FEDERAL e NUTRI BRASIL LTDA, inscrita no CNPJ nº 69.626.349/0001-30. DO OBJETO: Contratação de empresa especializada na prestação do serviço continuado de alimentação e nutrição, sem dedicação de mão de obra exclusiva, para gestão do Restaurante Comunitário do DF, localizado na Região Administrativa do GAMA/DF, a partir do preparo, fornecimento e distribuição de refeições nutricionalmente adequadas e saudáveis do tipo café da manhã, almoço e jantar, visando o atendimento das demandas da Secretaria de Estado de Desenvolvimento Social (Sedes). DO VALOR: Valor total anual da contratação é de R$ 9.641.934,00 (nove milhões, seiscentos e quarenta e um mil novecentos e trinta e quatro reais). O valor total do subsídio é de R$ 8.589.834,00 (oito milhões, quinhentos e oitenta e nove mil oitocentos e trinta e quatro reais) DA DOTAÇÃO ORÇAMENTÁRIA: UO:17101; PT: 08.306.6228.4175.0002; ND: 33.90.39.41; Fontes: 100, conforme Nota de Empenho nº 2025NE01114 no valor de R$ 1.431.639,00 (um milhão, quatrocentos e trinta e um mil seiscentos e trinta e nove reais), na modalidade 02 - Estimativo, emitida em 10/11/2025. DA VIGÊNCIA: O prazo de vigência da contratação é de 24 (vinte e quatro) meses contados da assinatura, prorrogável por até 10 anos, na forma do §20 do art. 179, do Decreto nº 44.330/2023 e dos artigos 106 e 107 da Lei n° 14.133, de 2021 DATA DE ASSINATURA: 18/11/2025. SIGNATÁRIOS: pela CONTRATANTE: FERNANDO MODESTO MAGALHÃES VIEIRA, na qualidade de Secretário-Executivo de Desenvolvimento Social, da Secretaria de Estado de Desenvolvimento Social do Distrito Federal, e pela CONTRATADA: RUBENS DA SILVA BEZERRA, na qualidade de Representante Legal. |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
+
+| Proposta | Nota Final | Status |
+| --- | --- | --- |
+| INSTITUTO MISSAO HOJE - IMH | 18,75 | Selecionada |
+| INSTITUTO ALVORADA BRASIL DE ARTE, CULTURA, COMUNICACAO E CIDADANIA - INSTITUTO ALVORADA BRASIL | 17,35 | Não Selecionada |
+
+|  | PÁGINA 108 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | SUBSECRETARIA DE ADMINISTRAÇÃO GERAL EXTRATO DE PRONUNCIAMENTO DE PRESTAÇÃO DE CONTAS DE CONVÊNIO Nº DO PROCESSO: 0380-002388/2010. PRONUNCIAMENTO Nº 25/2025 - SEDES/SEEDS/SUAG. INTERESSADO: CENTRO ESPÍRITA SEBASTIÃO O MÁRTIR – CRECHE IRMÃ ELVIRA, CNPJ nº 00.065.060/0001-92. Nº DO CONVÊNIO: 40/2009, PERÍODO DE 01.05.2010 A 30.04.2011. SITUAÇÃO DA PRESTAÇÃO DE CONTAS: REPROVADA. EDWARD FONSECA DE LIMA Subsecretário COORDENAÇÃO DE LICITAÇÕES, CONTRATOS E CONVÊNIOS RESULTADO DE LICITAÇÃO PREGÃO ELETRÔNICO SRP Nº 90002/2025 Processo SEI-GDF nº 00431-00022095/2025-63. A Secretaria de Estado de Desenvolvimento Social do Distrito Federal (SEDES/DF) torna público o resultado da contratação de licitante remanescente do Pregão em referência, cujo objeto é a aquisição de urnas mortuárias, destinadas a utilização em sepultamentos de usuários desta Secretaria. A presente aquisição enquadra-se na modalidade bens de consumo, a fim de atender às disposições previstas enquanto Benefício Eventual – Modalidade Por Morte, instituído pela Lei nº 5.165, Decreto nº 35.191/2014 e Portaria nº 39/2014, observadas as condições e especificações constantes no Termo de Referência – Anexo I do Edital. O Grupo/Lote 3 foi adjudicado e homologado em favor da empresa S. H. MACIEL LOPES LTDA., inscrita no CNPJ nº 05.944.156/0001-44, no valor de R$ 148.032,00 (cento e quarenta e oito mil e trinta e dois reais). Os Termos de Adjudicação e Homologação foram lavrados em conformidade com o art. 46 do Decreto Federal nº 10.024/2019, recepcionado no Distrito Federal pelo Decreto Distrital nº 40.205/2019, e encontram-se disponíveis no sítio eletrônico: www.compras.gov.br. UASG 450858. LEIDIANE DA SILVA SILVÉRIO Pregoeira SECRETARIA DE ESTADO DE DESENVOLVIMENTO URBANO E HABITAÇÃO AUTORIZAÇÃO DE INEXIGIBILIDADE DE LICITAÇÃO Havendo irregularidades neste instrumento, entre em contato com a Ouvidoria de Combate à Corrupção, no telefone 0800-6449060 Processo: 00390-00004526/2025-61; Interessado: Torres do Brasil S.A.; Assunto: Concessão de uso de área pública para a implantação de infraestrutura de telecomunicações. O Secretário de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, no exercício das atribuições que lhe confere o § 1º do art. 29 do Decreto Distrital nº 41.446, de 10 de novembro de 2020, que regulamenta a Lei Complementar nº 971, de 10 de julho de 2020, resolve: AUTORIZAR a Inexigibilidade de Licitação justificada pela Subsecretaria de Projetos e Licenciamento de Infraestrutura, da Secretaria de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, por meio do Termo de Reconhecimento e Justificativa de Inexigibilidade de Licitação (182600133), nos autos do processo administrativo em epígrafe, para celebração de Contrato de Concessão de Uso da área pública no Setor Leste, Quadra 37 próximo ao Lote 83, Gama/DF, fundamentado pelo Decreto Distrital nº. 41.446, de 10 de novembro de 2020, que regulamenta a Lei Complementar nº 971, de 10 de julho de 2020, pela Lei Complementar nº 755, de 28 de janeiro de 2008 e conforme o inciso VIII do art. 72 da Lei nº 14.133, de 1º de abril de 2021, regulamentada pelo Decreto Distrital nº 44.330, de 16 de março de 2023. DETERMINO a publicação do presente ato em sítio eletrônico oficial, em observância ao parágrafo único do art. 72 da Lei nº 14.133, de 1º de abril de 2021. MARCELO VAZ MEIRA DA SILVA Secretário de Estado LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES Nº 40/2025 Esta Licença Distrital de Implantação de Infraestrutura de Telecomunicações nº 40/2025 foi emitida pela Secretaria de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, para a implantação de equipamentos de infraestrutura de Telecomunicações, Estação Rádio Base - ERB, modelo Celposte, localizada em área pública no Setor de Habitações Individuais Sul - SHIS, QL 22, conjunto 6, Lago Sul/DF, pela empresa Clemar Engenharia Ltda., CNPJ nº 83.932.418/0001-64, em conformidade com os documentos acostados ao processo administrativo nº 00390-00001507/2025-82. Referências de contato: Sr. Alexandre Malva – Gerente de Filial Clemar Engenharia LTDA - Rua Vereador Osvaldo Bittencourt, n. 276, Carianos, Florianópolis/SC, CEP 88047-700. Telefone: (48) 3331-3000 E-mail: amalva@clemar.com.br MARCELO VAZ MEIRA DA SILVA Secretário de Estado ESTA LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES TEM VALIDADE POR 10 ANOS A PARTIR DA DATA DE SUA PUBLICAÇÃO NO DIÁRIO OFICIAL DO DISTRITO FEDERAL - DODF. LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES Nº 51/2025 Esta Licença Distrital de Implantação de Infraestrutura de Telecomunicações nº 51/2025 foi emitida pela Secretaria de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, para a implantação de equipamentos de infraestrutura de telecomunicações, Estação Rádio Base - ERB, modelo celposte, localizada em área pública entre o Setor de Administração Federal Norte e a Vila Planalto, Acampamento Tamboril Rua 1, Plano Piloto/DF, pela empresa Clemar Engenharia Ltda., CNPJ nº 83.932.418/0001-64, em conformidade com os documentos acostados ao processo administrativo nº 00390- 00001546/2025-80. Referências de contato: Sr. Alexandre Malva – Gerente de Filial Clemar Engenharia LTDA - Rua Vereador Osvaldo Bittencourt, n. 276, Carianos, Florianópolis/SC, CEP 88047-700. Telefone: (48) 3331-3000 E-mail: amalva@clemar.com.br MARCELO VAZ MEIRA DA SILVA Secretário de Estado ESTA LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES TEM VALIDADE POR 10 ANOS A PARTIR DA DATA DE SUA PUBLICAÇÃO NO DIÁRIO OFICIAL DO DISTRITO FEDERAL - DODF. LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES Nº 55/2025 Esta Licença Distrital de Implantação de Infraestrutura de Telecomunicações nº 55/2025 foi emitida pela Secretaria de Estado de Desenvolvimento Urbano e Habitação do Distrito Federal, para a implantação de equipamentos de infraestrutura de Telecomunicações, Estação Rádio Base - ERB, celposte, localizada em área pública no Setor de Mansões Dom Bosco, Conjunto 12 A, Lote 7, Lago Sul/DF, pela empresa Clemar Engenharia Ltda., CNPJ nº 83.932.418/0001-64, em conformidade com os documentos acostados ao processo administrativo nº 00390-00002967/2025-28. Referências de contato: Sr. Alexandre Malva – Gerente de Filial Clemar Engenharia LTDA - Rua Vereador Osvaldo Bittencourt, n. 276, Carianos, Florianópolis/SC, CEP 88047-700. Telefone: (48) 3331-3000 - E-mail: amalva@clemar.com.br MARCELO VAZ MEIRA DA SILVA Secretário de Estado ESTA LICENÇA DISTRITAL DE IMPLANTAÇÃO DE INFRAESTRUTURA DE TELECOMUNICAÇÕES TEM VALIDADE POR 10 ANOS A PARTIR DA DATA DE SUA PUBLICAÇÃO NO DIÁRIO OFICIAL DO DISTRITO FEDERAL - DODF. |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
+
+| ALTURA DO EQUIPAMENTO VOLUMÉTRICO FIXADO (m) |  |  | - |  |
+| --- | --- | --- | --- | --- |
+| ALTURA DA INFRAESTRUTURA DE SUPORTE (m) |  |  | 30,00 |  |
+| EXTENSÃO DO EQUIPAMENTO – LINEAR EM SUBSOLO (m) |  |  | 21,47 |  |
+| TOTAL DA ÁREA OCUPADA – SUPERFÍCIE (m3) |  |  | - |  |
+| TOTAL DA ÁREA OCUPADA – SUPERFÍCIE E SUBSOLO (m2) |  |  | 16,88 |  |
+| TOTAL DA ÁREA OCUPADA – ESPAÇO AÉREO (m3) |  |  |  |  |
+| CONCESSÃO DE USO DE ÁREA PÚBLICA | X | sim |  | não |
+
+| ALTURA DO EQUIPAMENTO VOLUMÉTRICO FIXADO (m) |  |  | - |  |
+| --- | --- | --- | --- | --- |
+| ALTURA DA INFRAESTRUTURA DE SUPORTE (m) |  |  | 30,00 |  |
+| EXTENSÃO DO EQUIPAMENTO – LINEAR EM SUBSOLO (m) |  |  | 24,78 |  |
+| TOTAL DA ÁREA OCUPADA – SUPERFÍCIE (m3) |  |  | - |  |
+| TOTAL DA ÁREA OCUPADA – SUPERFÍCIE E SUBSOLO (m2) |  |  | 25,47 |  |
+| TOTAL DA ÁREA OCUPADA – ESPAÇO AÉREO (m3) |  |  | 0,57 |  |
+| CONCESSÃO DE USO DE ÁREA PÚBLICA | X | sim |  | não |
+
+| ALTURA DO EQUIPAMENTO VOLUMÉTRICO FIXADO (m) |  |  | - |  |
+| --- | --- | --- | --- | --- |
+| ALTURA DA INFRAESTRUTURA DE SUPORTE (m) |  |  | 30,00 |  |
+| EXTENSÃO DO EQUIPAMENTO – LINEAR EM SUBSOLO (m) |  |  | 29,41 |  |
+| TOTAL DA ÁREA OCUPADA – SUPERFÍCIE (m3) |  |  | - |  |
+| TOTAL DA ÁREA OCUPADA – SUPERFÍCIE E SUBSOLO (m2) |  |  | 27,64 |  |
+| TOTAL DA ÁREA OCUPADA – ESPAÇO AÉREO (m3) |  |  | - |  |
+| CONCESSÃO DE USO DE ÁREA PÚBLICA | X | sim |  | não |
+
+|  | PÁGINA 109 Diário Oficial do Distrito Federal Nº 221, SEGUNDA-FEIRA, 24 DE NOVEMBRO DE 2025 |  |
+| --- | --- | --- |
+|  | COMPANHIA DE DESENVOLVIMENTO HABITACIONAL EXTRATO DO PRIMEIRO TERMO ADITIVO AO CONTRATO Nº 017/2024 Processo: 00392-00003273/2020-47 - Contratante: Companhia de Desenvolvimento Habitacional do Distrito Federal – CODHAB/DF, CNPJ 09.335.575/0001-30. Contratada: UNIK Construtora e Incorporadora Ltda., CNPJ 00.437.182/0001-62. Objeto: aditamento ao Contrato nº 017/2024, que tem por objeto a construção de empreendimento habitacional localizado na Quadra 105, Setor Habitacional Sol Nascente, Trecho 02, em Ceilândia – DF, totalizando 420 unidades habitacionais. Dotação Orçamentária: o aporte para obtenção dos recursos necessários à implantação do empreendimento será de responsabilidade integral da contratada, seja por recursos próprios ou mediante financiamento junto a instituição financeira, não cabendo à CODHAB qualquer pagamento ou ressarcimento. Prazo de execução das obras: até 18/05/2026. Vigência contratual: até 18/05/2026. Signatários: Marcelo Fagundes Gomide – Diretor-Presidente; Carlos Antônio Leal – Diretor de Produção Habitacional; José Antonio Martins Júnior – Procurador Jurídico. (Contrato publicado no DODF nº 227, de 28 de novembro de 2024, pág. 159). EDITAL Nº 750/2025 A Companhia de Desenvolvimento Habitacional do Distrito Federal - CODHAB/DF, no uso das atribuições legais, RESOLVE: TORNAR PÚBLICO para o conhecimento de Terceiro Interessado, sobre a transferência do imóvel descrito como Qr 414 CJ 012 CS 019 – Samambaia-DF, que é tratado nos autos 00392-00009018/2025-12, conforme os documentos 176564051, 176572958 e 186864713, dos promitentes compradores originários (Cedentes) Miguel Gonçalves Filho casado com Ana Batista Lima Gonçalves,PARA a (Cessionária) Sebastião dos Santos Duarte casado com Eunira de Medeiros Duarte, nos termos da Resolução CODHAB-SEI-GEI n° 150/2020, de 22 de Junho de 2020, constante dos autos 00392-00005530/2020-85, possui este Edital, e, com o intuito de garantir/anuir o negócio de boa-fé verificado, com adjudicação administrativa do imóvel, pela CODHAB- DF. Em atenção ao princípio do contraditório e da ampla defesa, salienta-se que o prazo para apresentação de contestação é de 10 (dez) dias, contados da publicação deste Edital. Brasília/DF, 19 de novembro de 2025 MARCELO FAGUNDES GOMIDE Diretor-Presidente DIRETORIA IMOBILIÁRIA EDITAL Nº 745/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERAL- CODHAB/DF, no uso das atribuições legais, com fundamentação na Lei distrital nº 3.877/06, de 26 de junho de 2006, que dispõe sobre a Política Habitacional do Distrito Federal, resolve: Habilitar 01 (uma) candidata, tendo em vista o cumprimento dos requisitos da Lei Distrital nº 3.877/2006, para compor EXCLUSIVAMENTE a demanda do projeto Varjão, pela entidade ARENASCER Edital de Convocação nº 03/2017. A situação cadastral dos candidatos encontra-se disponível no portal http://www.codhab.df.gov.br/candidato/pesquisa-cpf. Brasília/DF, 18 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário EDITAL Nº 746/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERAL - CODHAB/DF, no uso das atribuições legais, com fundamentação na Lei distrital nº 3.877/06, de 26 de junho de 2006, que dispõe sobre a Política Habitacional do Distrito Federal, resolve: HABILITAR 25 (Vinte e Cinco) indicados pelas associações credenciadas na Companhia, tendo em vista a entrega de documentos e formalização de processo, em atendimento aos requisitos legais, com o objetivo de compor EXCLUSIVAMENTE a demanda do projeto Reserva do Parque, conforme o Edital de Chamamento nº 01/2022. Brasília/DF, 18 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário EDITAL Nº 747/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERAL - CODHAB/DF, no uso das atribuições legais, notadamente da Lei nº 4.020/2007, da Lei nº 3.877/2006 e do Decreto nº 33.965/2012. RESOLVE: Tornar pública a migração de 75 (setenta e cinco) candidatos habilitados pela Relação de Inscrição Individual – RII para Lista de Vulnerabilidade Social, de pleno acordo com a Resolução CODHAB SEI-GDF nº 076/2021, constantes no Proc. SEI nº: 00392-00009683/2021-82 e Memorando Nº 350/2025 - CODHAB/PRESI/DIMOB/GEMOB. Brasília/DF, 19 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário EDITAL Nº 748/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERAL - CODHAB/DF, no uso das atribuições legais, com fundamentação na Lei distrital nº 3.877/06, de 26 de junho de 2006, que dispõe sobre a Política Habitacional do Distrito Federal, resolve: HABILITAR 04 associados, indicados pela entidade AQB, tendo em vista a entrega da documentação e processos formalizados em cumprimento dos requisitos estabelecidos na Lei Distrital nº 3.877/2006, para compor EXCLUSIVAMENTE a demanda do projeto Samambaia, Edital de Convocação - sorteio nº 03/2018. Brasília/DF, 19 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário EDITAL Nº 749/2025 O DISTRITO FEDERAL, representado pela COMPANHIA DE DESENVOLVIMENTO HABITACIONAL DO DISTRITO FEDERAL- CODHAB/DF, no uso das atribuições legais, RESOLVE: Habilitar 18 (dezoito) candidatos, aptos para habilitação no Programa Habitacional do DF, visto que atenderam aos requisitos da Lei Distrital nº 3.877/2006 e em conformidade com a Instrução nº 148, de 25 de junho de 2024. A relação dos candidatos encontra-se disponibilizada no site eletrônico www.codhab.df.gov.br/candidato/pesquisa-cpf. Brasília/DF, 19 de novembro de 2025 LUCIANO MARINHO Diretor Imobiliário 3º TERMO ADITIVO AO CONTRATO DE PRESTAÇÃO DE SERVIÇOS Nº 61/2022 - SEL PROCESSO SEI N° 00220-00005591/2022-68. DAS PARTES: DISTRITO FEDERAL/ SECRETARIA DE ESTADO DE ESPORTE E LAZER DO DISTRITO FEDERAL X B2 CONSTRUÇÕES E SERVIÇOS EIRELI, CNPJ: 33.852.688/0001-97. DO OBJETO: prorrogação da vigência do contrato por mais 12 (doze) meses. DA DOTAÇÃO ORÇAMENTÁRIA: Unidade Orçamentária: 34101, Nota de Empenho n° 2025NE01170, emitida em 03/11/2025, sob o evento nº 400092, na modalidade estimativo, sob o Programa de Trabalho: 27812.6206.4170.0007. Natureza da Despesa: 339039. DA DOTAÇÃO ORÇAMENTÁRIA: Unidade Orçamentária: 34101, Nota de Empenho n° 2025NE01171, emitida em 03/11/2025, sob o evento nº 400091, na modalidade estimativo, sob o Programa de Trabalho: 27812.6206.4170.0006. Natureza da Despesa: 339039. VIGÊNCIA: 02/12/2025 a 01/12/2026 DATA DA ASSINATURA: 18/11/2025 SIGNATÁRIOS: Pelo DISTRITO FEDERAL: MATEUS CELESTINO BAHIA na qualidade de Secretário de Estado Substituto. Pela CONTRATADA: RAFAEL DE MATOS BERTASSO na qualidade de Representante Legal. INSTITUTO DO MEIO AMBIENTE E DOS RECURSOS HÍDRICOS - BRASÍLIA AMBIENTAL SUPERINTENDÊNCIA DE ADMINISTRAÇÃO GERAL NOTIFICAÇÃO Nº 939/2025 - IBRAM/PRESI/SUAG/DIORF/GEAR O SUPERINTENDENTE DE ADMINISTRAÇÃO GERAL, DO INSTITUTO DO MEIO AMBIENTE E DOS RECURSOS HÍDRICOS DO DISTRITO FEDERAL – BRASÍLIA AMBIENTAL, com base na Instrução Normativa Nº 03 de 05 de outubro de 2007, resolve: Tornar sem efeito a Notificação n.º 267/2025 - IBRAM/PRESI/SUAG/DIORF/GEAR, para correção dos trimestres e valores expressos, e NOTIFICAR DO LANÇAMENTO DO CRÉDITO TRIBUTÁRIO, CHURRASCARIA PRESENÇA DO SUL LTDA EPP, CNPJ: 05.569.342/0001-40, referente à Taxa de Controle e Fiscalização Ambiental do Distrito Federal - TCFA-DF, instituída pela Lei Distrital nº 6.435 de 20/12/2019, constante nos autos do Processo SEI-GDF nº 00391-00001034/2024-12, conforme detalhamento abaixo: O Prazo para a impugnação do referido lançamento é de até 30 (trinta) dias, conforme art. 7º da Lei Distrital nº 4.567 de 09/05/2011. O valor principal da TCFA-DF será atualizado nos termos da Lei Complementar Distrital nº 435, de 27 de dezembro de 2001. RICARDO RORIZ |  |
+|  | Documento assinado digitalmente, original em https://www.dodf.df.gov.br |  |
+
+| SECRETARIA DE ESTADO DE ESPORTE E LAZER |  |
+| --- | --- |
+
+| SECRETARIA DE ESTADO DO MEIO AMBIENTE |  |
+| --- | --- |
+
+| Ano | Trimestre | Valor Trimestre | Valor Principal Total |
+| --- | --- | --- | --- |
+| 2020 | 02, 03 e 04 | R$ 278,24 | R$ 834,72 |
+| 2021 | 01, 02, 03 e 04 | R$ 278,24 | R$ 1.112,96 |
+| 2022 | 01, 02, 03 e 04 | R$ 278,24 | R$ 1.112,96 |
+| 2023 | 01, 02, 03 e 04 | R$ 278,24 | R$ 1.112,96 |
+| 2024 | 01, 02, 03 e 04 | R$ 278,24 | R$ 1.112,96 |
 
 PÁGINA 110
 

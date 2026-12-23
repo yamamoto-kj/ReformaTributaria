@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2020_001_NFF_1.05
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2020_001_NFF_1.05.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2020_001_NFF_1.05.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2020.001
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2020.001
 
 Nota Fiscal Fácil (NFF)
 
@@ -87,9 +87,9 @@ Projeto Conhecimento de Transporte Eletrônico NT 2020.001 - NFF
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -108,7 +108,7 @@ Produção
 | 1.04 |  Ajuste na validação da série reservada | 02/2021 | 03/2021 |
 | --- | --- | --- | --- |
 
-Os prazos apresentados serão implementados à critério da UF, portanto, eventualmente a não disponibilização desta NT por alguma UF implica em não participação do Regime Especial da Nota Fiscal Fácil até que a NT seja implantada.  A SEFAZ Virtual RS autorizará de forma centralizada os CT-e do regime especial da NFF gerados pelo aplicativo emissor de NFF. O modelo de autorização seguirá o processo igual da SVC e o protocolo de autorização da NFF terá o tipo autorizador = 7 (SVCRS).
+Os prazos apresentados serão implementados à critério da UF, portanto, eventualmente a não disponibilização desta NT por alguma UF implica em não participação do Regime Especial da Nota Fiscal Fácil até que a NT seja implantada. A SEFAZ Virtual RS autorizará de forma centralizada os CT-e do regime especial da NFF gerados pelo aplicativo emissor de NFF. O modelo de autorização seguirá o processo igual da SVC e o protocolo de autorização da NFF terá o tipo autorizador = 7 (SVCRS).
 
 Página 4 / 12
 
@@ -119,7 +119,7 @@ Projeto Conhecimento de Transporte Eletrônico NT 2020.001 - NFF
 
 1 Resumo
 
-O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de emissão de documentos fiscais eletrônicos, de vendas de mercadorias e prestação de serviços de transportes, mais simples para os contribuintes, deixando a complexidade trazida pela legislação fiscal sob a responsabilidade de um sistema centralizado, disponível no Portal Nacional da NFF, que a partir de sua “inteligência fiscal” possibilita uma emissão fácil e completamente intuitiva do documento.  Para atingir este ambicioso objetivo, as Secretarias de Fazenda dos Estados estão disponibilizando um aplicativo de geração da solicitação de emissão de documentos fiscais, denominado Aplicativo Emissor de Documentos Fiscais Eletrônicos (App NFF), cuja principal funcionalidade é coletar as informações necessárias e suficientes para esta finalidade.  A primeira versão do aplicativo disponibiliza a emissão de documentos fiscais de transporte (CT-e e MDF-e) para o transportador autônomo de cargas (TAC), portanto, faz-se necessária uma nota técnica para adequar o ambiente de autorização do CT-e na autorização desses documentos.  Uma das premissas do projeto NFF é a não rejeição de documentos fiscais originadas no aplicativo emissor, nesse sentido, esta Nota Técnica visa criar condições para que o XML, gerado exclusivamente pelo portal da NFF, seja autorizado em todos os cenários possíveis. Como a geração será em ambiente controlado e ainda, transmitida e assinada pelo e-CNPJ da SEFAZ Virtual, existem as garantias que são necessárias para os controles da emissão do CT-e.
+O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de emissão de documentos fiscais eletrônicos, de vendas de mercadorias e prestação de serviços de transportes, mais simples para os contribuintes, deixando a complexidade trazida pela legislação fiscal sob a responsabilidade de um sistema centralizado, disponível no Portal Nacional da NFF, que a partir de sua “inteligência fiscal” possibilita uma emissão fácil e completamente intuitiva do documento.
 
 | Para atingir este ambicioso objetivo, as Secretarias de Fazenda dos Estados estão disponibilizando um |  |
 | --- | --- |
@@ -141,7 +141,7 @@ O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de e
 
 2 Regra de formação da chave de acesso do CT-e
 
-Chave de acesso  A chave de acesso do CT-e deverá ser gerada pelo aplicativo da NFF, que controlará a série e a numeração de ambas.  A Chave de Acesso da NFF será composta da seguinte forma:
+Chave de acesso A chave de acesso do CT-e deverá ser gerada pelo aplicativo da NFF, que controlará a série e a numeração de ambas. A Chave de Acesso da NFF será composta da seguinte forma:
 
 Código
 
@@ -151,15 +151,15 @@ CPF do
 
 Modelo
 
-Forma de
-
-DV
+Série (serie)
 
 Número (Dia Emi. +
 
-Série (serie)
+Forma de
 
 Código Numérico
+
+DV
 
 da UF
 
@@ -229,12 +229,12 @@ módulo 11
 
 3 Alterações de Schema
 
-Forma de emissão  A forma de emissão do CT-e modelo 57 passa a aceitar o valor 3 – Regime Especial da NFF na tag tpEmis, consequentemente a chave de acesso passa a poder receber esse valor na posição 35.
+Forma de emissão A forma de emissão do CT-e modelo 57 passa a aceitar o valor 3 – Regime Especial da NFF na tag tpEmis, consequentemente a chave de acesso passa a poder receber esse valor na posição 35.
 
 | tpEmis | Forma de emissão do CT-e | Preencher com: 1 - Normal; 3 – Regime Especial da NFF 4 - EPEC pela SVC; 5 - Contingência FSDA; 7 - Autorização pela SVC-RS; 8 - Autorização pela SVC-SP. |
 | --- | --- | --- |
 
-Emitente do CT-e  O emitente passa a poder ser identificado pelo CPF do transportador autônomo de cargas (TAC), desde que atendidas as regras da NFF. A IE do emitente passa a ser uma tag opcional, que não será informada somente no caso da NFF.
+Emitente do CT-e O emitente passa a poder ser identificado pelo CPF do transportador autônomo de cargas (TAC), desde que atendidas as regras da NFF. A IE do emitente passa a ser uma tag opcional, que não será informada somente no caso da NFF.
 
 |  | emit | Identificação do Emitente do CT-e | G |  | 1 - 1 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -252,9 +252,48 @@ Página 6 / 12
 
 Projeto Conhecimento de Transporte Eletrônico NT 2020.001 - NFF
 
-Criação do grupo de informações do pedido de emissão da NFF  O pedido de emissão da NFF existirá somente na hipótese de forma de emissão = 3 e será gerado exclusivamente pelo aplicativo emissor. Essa tag deverá conter todos os campos e valores preenchidos pelo usuário do aplicativo no formato JSON.  A estrutura a seguir será adicionada ao schema do CT-e e do pedido de Evento.
+<!-- figura 01974af5b5f4 -->
 
-Autor do evento do CT-e  O Schema geral dos eventos passa a aceitar CPF para autor dos eventos de CT-e com forma de emissão Regime Especial da Nota Fiscal Fácil (tpEmis=3).
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Diagrama: Parte do grupo `emit` do CT-e
+>
+> Recorte da árvore: a figura corta depois de `xNome`.
+>
+> - `emit`: Identificação do Emitente do CT-e. Filhos em ordem:
+>   - escolha, um destes:
+>     - `CNPJ`: CNPJ do emitente
+>     - `CPF`: CPF do emitente
+>   - `IE` (opcional): Inscrição Estadual do Emitente
+>   - `IEST` (opcional): Inscrição Estadual do Substituto Tributário
+>   - `xNome` (o resto está cortado na figura)
+
+Criação do grupo de informações do pedido de emissão da NFF O pedido de emissão da NFF existirá somente na hipótese de forma de emissão = 3 e será gerado exclusivamente pelo aplicativo emissor. Essa tag deverá conter todos os campos e valores preenchidos pelo usuário do aplicativo no formato JSON. A estrutura a seguir será adicionada ao schema do CT-e e do pedido de Evento.
+
+<!-- figura 120fbd5caad7 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infSolicNFF`
+>
+> - `infSolicNFF` (opcional; destacado em azul): Grupo de informações do pedido de emissão da Nota Fiscal Fácil. Filho:
+>   - `xSolic`: Solicitação do pedido de emissão da NFF.
+
+Autor do evento do CT-e O Schema geral dos eventos passa a aceitar CPF para autor dos eventos de CT-e com forma de emissão Regime Especial da Nota Fiscal Fácil (tpEmis=3).
+
+<!-- figura ec75c64932b4 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Diagrama: Parte do grupo `infEvento` (autor do evento)
+>
+> Recorte da árvore, cortada em cima e embaixo.
+>
+> - `infEvento`. Entre os filhos, em ordem:
+>   - `tpAmb`: Identificação do Ambiente: 1 - Produção; 2 - Homologação
+>   - escolha, um destes:
+>     - `CNPJ`: CNPJ do emissor do evento
+>     - `CPF`: CPF do emissor do evento
 
 Página 7 / 12
 
@@ -268,27 +307,27 @@ Projeto Conhecimento de Transporte Eletrônico NT 2020.001 - NFF
 | Validação do Certificado Digital do Transmissor (protocolo TLS) |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| A08 Se a forma de emissão (tpEmis) do CT-e for Regime Especial da Nota Fiscal Fácil Obrig. 900 Rej. (3): No ambiente de autorização da SVRS: Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS |  |  |  |  |
-| A09 Se ambiente de autorização diferente da SVRS, rejeitar quando a forma de emissão Obrig. 906 Rej. (tpEmis) do CT-e for Regime Especial da Nota Fiscal Fácil |  |  |  |  |
+| A08 Se a forma de emissão (tpEmis) do CT-e for Regime Especial da Nota Fiscal Fácil (3): No ambiente de autorização da SVRS: Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS Obrig. 900 Rej. |  |  |  |  |
+| A09 Se ambiente de autorização diferente da SVRS, rejeitar quando a forma de emissão (tpEmis) do CT-e for Regime Especial da Nota Fiscal Fácil Obrig. 906 Rej. |  |  |  |  |
 
 | Validações do Certificado utilizado na Assinatura Digital do CT-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Se a forma de emissão (tpEmis) do CT-e for Regime Especial da Nota Fiscal Fácil (3): E08 Obrig. 901 Rej. Rejeitar se o certificado de assinatura for diferente do certificado da SEFAZ Virtual RS |  |  |  |  |
+| E08 Se a forma de emissão (tpEmis) do CT-e for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de assinatura for diferente do certificado da SEFAZ Virtual RS Obrig. 901 Rej. |  |  |  |  |
 
 | Validações da Assinatura Digital do CT-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital F03 Obrig. 213 Rej. Exceção: Se a forma de emissão do CT-e for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS |  |  |  |  |
+| F03 CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do CT-e for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS Obrig. 213 Rej. |  |  |  |  |
 
 | Validações das Regras de Negócio CT-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Se Tipo do Ambiente for igual 2 (homologação) e existir remetente, o campo razão social (xNome) deve ser informado com a literal: G002 Obrig. 646 Rej. “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |
-| Se Tipo do Ambiente for igual 2 (homologação) e existir expedidor, o campo razão social (xNome) deve ser informado com a literal: G003 Obrig. 647 Rej. “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |
-| Se Tipo do Ambiente for igual 2 (homologação) e existir recebedor, o campo razão social (xNome) deve ser informado com a literal: G004 Obrig. 648 Rej. “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |
-| Se Tipo do Ambiente for igual 2 (homologação) e existir destinatário, o campo razão social (xNome) deve ser informado com a literal: G005 Obrig. 649 Rej. “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |
-| A série informada não deve estar na faixa entre 890-899 (reservada) G006 Obrig. 670 Rej. Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |
+| G002 Se Tipo do Ambiente for igual 2 (homologação) e existir remetente, o campo razão social (xNome) deve ser informado com a literal: “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 646 Rej. |  |  |  |  |
+| G003 Se Tipo do Ambiente for igual 2 (homologação) e existir expedidor, o campo razão social (xNome) deve ser informado com a literal: “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 647 Rej. |  |  |  |  |
+| G004 Se Tipo do Ambiente for igual 2 (homologação) e existir recebedor, o campo razão social (xNome) deve ser informado com a literal: “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 648 Rej. |  |  |  |  |
+| G005 Se Tipo do Ambiente for igual 2 (homologação) e existir destinatário, o campo razão social (xNome) deve ser informado com a literal: “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 649 Rej. |  |  |  |  |
+| G006 A série informada não deve estar na faixa entre 890-899 (reservada) Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 670 Rej. |  |  |  |  |
 
 Página 8 / 12
 
@@ -323,7 +362,7 @@ Obrig. 516 Rej.
 
 Observação: CT-e da forma emissão NFF poderá ser autorizado na SVRS no modo SVC por opção da UF autorizadora
 
-Para CT-e do tipo Normal, complementar ou Substituição, se UF do emitente for diferente da UF de início da prestação e UF de início e fim da prestação forem diferentes de EX:   CFOP deve ser igual a 5932 ou 6932
+Para CT-e do tipo Normal, complementar ou Substituição, se UF do emitente for diferente da UF de início da prestação e UF de início e fim da prestação forem diferentes de EX: CFOP deve ser igual a 5932 ou 6932
 
 G052
 
@@ -367,7 +406,7 @@ G068
 
 Facult. 750 Rej.
 
-Validar CNPJ Emitente (dígito controle, zeros ou nulo)  Exceção: O CNPJ não será informado se a forma de emissão (tpEmis) do CT-e for Regime Especial da Nota Fiscal Fácil (3), em seu lugar será informado o CPF do TAC, conforme alteração de schema descrita no item 3.3
+Validar CNPJ Emitente (dígito controle, zeros ou nulo) Exceção: O CNPJ não será informado se a forma de emissão (tpEmis) do CT-e for Regime Especial da Nota Fiscal Fácil (3), em seu lugar será informado o CPF do TAC, conforme alteração de schema descrita no item 3.3
 
 G125
 
@@ -420,7 +459,7 @@ G133
 
 Obrig.
 
-Município do Emitente diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF é compatível com a sigla da UF informada)  Exceção: regra não será aplicada na hipótese de Regime Especial da NFF
+Município do Emitente diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF é compatível com a sigla da UF informada) Exceção: regra não será aplicada na hipótese de Regime Especial da NFF
 
 G134
 
@@ -449,15 +488,15 @@ Obrig. 902 Rej.
 | Validações de Forma Aplicadas ao CT-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| D09 Rejeitar se no lote existir CT-e que possua a forma de emissão (tpEmis) do Regime Obrig. 903 Rej. Especial da Nota Fiscal Fácil (3) |  |  |  |  |
+| D09 Rejeitar se no lote existir CT-e que possua a forma de emissão (tpEmis) do Regime Especial da Nota Fiscal Fácil (3) Obrig. 903 Rej. |  |  |  |  |
 
 6 Serviço de consulta situação do CT-e
 
 | Validações das Regras de Negócio da Consulta Situação |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| J04 - Validar chave de acesso Obrig. 236 Rej. Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67, Número zerado, Forma de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] |  |  |  |  |
-| J05 Acesso BD CT-e (Chave: CNPJ/CPF Emit, Modelo, Série, Nro): Obrig. 217 Rej. - Verificar se CT-e não existe |  |  |  |  |
+| J04 - Validar chave de acesso Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67, Número zerado, Forma de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] Obrig. 236 Rej. |  |  |  |  |
+| J05 Acesso BD CT-e (Chave: CNPJ/CPF Emit, Modelo, Série, Nro): - Verificar se CT-e não existe Obrig. 217 Rej. |  |  |  |  |
 
 Página 10 / 12
 
@@ -472,22 +511,22 @@ Observação: SE o CT-e não existir, deverá ser verificado em BD CTE-EVENTOS (
 
 | # | Regra de Validação | Crítica | Msg | Efeito |
 | --- | --- | --- | --- | --- |
-| A08 Se a forma de emissão (tpEmis) da chave de acesso do CT-e for Regime Especial da Obrig. 904 Rej. Nota Fiscal Fácil (3): Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS para os eventos do emissor (por exemplo: Cancelamento, Comprovante de entrega e Cancelamento do Comprovante de entrega) |  |  |  |  |
+| A08 Se a forma de emissão (tpEmis) da chave de acesso do CT-e for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS para os eventos do emissor (por exemplo: Cancelamento, Comprovante de entrega e Cancelamento do Comprovante de entrega) Obrig. 904 Rej. |  |  |  |  |
 
 | Validações da Assinatura Digital do Evento |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| CNPJ-Base do Autor difere do CNPJ-Base do Certificado Digital F03 Exceção: Se a forma de emissão do CT-e for Regime Especial da Nota Fiscal Fácil, o Obrig. 213 Rej. CNPJ de assinatura DEVERÁ ser o e-CNPJ da SVRS para os eventos do emissor (por exemplo: Cancelamento, Comprovante de Entrega e Canc. Comprovante de entrega) |  |  |  |  |
+| F03 CNPJ-Base do Autor difere do CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do CT-e for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura DEVERÁ ser o e-CNPJ da SVRS para os eventos do emissor (por exemplo: Cancelamento, Comprovante de Entrega e Canc. Comprovante de entrega) Obrig. 213 Rej. |  |  |  |  |
 
 | Validações das Regras de Negócio dos Eventos – Parte Geral |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| L04 Validar CNPJ do autor do evento (DV ou zeros) Obrig. 627 Rej. Exceção: Se o evento for de emissor (por exemplo: Cancelamento, Comprovante de entrega, Canc. Comprovante de Entrega) quando a forma de emissão do CT-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3), no lugar do CNPJ será informado o CPF do TAC emitente, conforme alteração de schema descrita no item 3.5 |  |  |  |  |
-| L04c Se forma de emissão da chave de acesso do CT-e for Regime Especial da Nota Fiscal Obrig. 905 Rej. Fácil e o tipo de evento for do emissor: - Validar CPF do autor do evento (DV ou zeros) |  |  |  |  |
-| L10 - Validar chave de acesso do CT-e Obrig. 236 Rej. Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67, Número zerado, Forma de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] |  |  |  |  |
-| L14 Se evento do emissor verificar se CNPJ/CPF do Autor diferente do CNPJ/CPF da Obrig. 632 Rej. chave de acesso do CT-e |  |  |  |  |
-| L17 Se evento exige CT-e: Obrig. 217 Rej. Acesso BD CT-e (Chave: CNPJ/CPF Emit, Modelo, Série, Nº): - Verificar se CT-e não existe |  |  |  |  |
-| L23 Se a forma de emissão do CT-e (tpEmis) for diferente de Regime Especial da Nota Obrig. 902 Rej. Fiscal Fácil (3): - O grupo de informações do pedido de registro de evento da NFF (infSolicNFF) não pode estar preenchido |  |  |  |  |
+| L04 Validar CNPJ do autor do evento (DV ou zeros) Exceção: Se o evento for de emissor (por exemplo: Cancelamento, Comprovante de entrega, Canc. Comprovante de Entrega) quando a forma de emissão do CT-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3), no lugar do CNPJ será informado o CPF do TAC emitente, conforme alteração de schema descrita no item 3.5 Obrig. 627 Rej. |  |  |  |  |
+| L04c Se forma de emissão da chave de acesso do CT-e for Regime Especial da Nota Fiscal Fácil e o tipo de evento for do emissor: - Validar CPF do autor do evento (DV ou zeros) Obrig. 905 Rej. |  |  |  |  |
+| L10 - Validar chave de acesso do CT-e Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67, Número zerado, Forma de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] Obrig. 236 Rej. |  |  |  |  |
+| L14 Se evento do emissor verificar se CNPJ/CPF do Autor diferente do CNPJ/CPF da chave de acesso do CT-e Obrig. 632 Rej. |  |  |  |  |
+| L17 Se evento exige CT-e: Acesso BD CT-e (Chave: CNPJ/CPF Emit, Modelo, Série, Nº): - Verificar se CT-e não existe Obrig. 217 Rej. |  |  |  |  |
+| L23 Se a forma de emissão do CT-e (tpEmis) for diferente de Regime Especial da Nota Fiscal Fácil (3): - O grupo de informações do pedido de registro de evento da NFF (infSolicNFF) não pode estar preenchido Obrig. 902 Rej. |  |  |  |  |
 
 Página 11 / 12
 
@@ -501,15 +540,15 @@ Projeto Conhecimento de Transporte Eletrônico NT 2020.001 - NFF
 | Validações das Regras Específicas |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| M03 Emitente deve estar habilitado na base de dados para emissão do CT-e Obrig. 203 Rej. Exceção: Esta regra não será aplicada quando a forma de emissão do CT-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) |  |  |  |  |
-| M04 Verificar Situação Fiscal irregular do Emitente Obrig. 240 Rej. Exceção: Esta regra não será aplicada quando a forma de emissão do CT-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) |  |  |  |  |
+| M03 Emitente deve estar habilitado na base de dados para emissão do CT-e Exceção: Esta regra não será aplicada quando a forma de emissão do CT-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Obrig. 203 Rej. |  |  |  |  |
+| M04 Verificar Situação Fiscal irregular do Emitente Exceção: Esta regra não será aplicada quando a forma de emissão do CT-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Obrig. 240 Rej. |  |  |  |  |
 
 9 Evento Comprovante de Entrega do CT-e
 
 | Validações das Regras Específicas |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| M11 Se o CT-e for do tipo de serviço diferente de Normal Obrig. 871 Rej. O grupo infEntrega não deve ser informado Exceção: Esta regra não será aplicada quando a forma de emissão do CT-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) e o CT-e for de Subcontratação |  |  |  |  |
+| M11 Se o CT-e for do tipo de serviço diferente de Normal O grupo infEntrega não deve ser informado Exceção: Esta regra não será aplicada quando a forma de emissão do CT-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) e o CT-e for de Subcontratação Obrig. 871 Rej. |  |  |  |  |
 
 10 Mensagens de Rejeição
 

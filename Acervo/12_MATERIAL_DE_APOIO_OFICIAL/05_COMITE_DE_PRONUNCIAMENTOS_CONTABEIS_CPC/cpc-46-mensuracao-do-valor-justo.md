@@ -22,79 +22,38 @@ palavras_chave:
 
 # CPC 46 - Mensuração do Valor Justo
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 46 MENSURAÇÃO DO VALOR JUSTO Correlação às Normas Internacionais de Contabilidade – IFRS 13 (IASB - BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 46
+
+MENSURAÇÃO DO VALOR JUSTO
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 13 (IASB - BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-1–4
-
-ALCANCE
-
-5–8
-
-MENSURAÇÃO
-
-9 – 90
-
-Definição de valor justo
-
-9 – 10
-
-Ativo ou passivo
-
-11 – 14
-
-Transação
-
-15 – 21
-
-Participantes do mercado
-
-22 – 23
-
-Preço
-
-24 – 26
-
-Aplicação a ativos não financeiros
-
-27 – 33
-
-Aplicação a passivos e a instrumentos patrimoniais próprios da entidade
-
-34 – 47
-
-Aplicação a ativos financeiros e passivos financeiros com posições de compensação em riscos de mercado ou risco de crédito da contraparte
-
-48 – 56
-
-Valor justo no reconhecimento inicial
-
-57 – 60
-
-Técnicas de avaliação
-
-61 – 66
-
-Informações para técnicas de avaliação
-
-67 – 71
-
-Hierarquia de valor justo
-
-72 – 90
-
-DIVULGAÇÃO
-
-91 – 99
-
-APÊNDICE A – Definição de termos APÊNDICE B – Guia de aplicação APÊNDICE C – Disposições transitórias EXEMPLOS ILUSTRATIVOS
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 4 |
+| ALCANCE | 5 – 8 |
+| MENSURAÇÃO | 9 – 90 |
+| Definição de valor justo | 9 – 10 |
+| Ativo ou passivo | 11 – 14 |
+| Transação | 15 – 21 |
+| Participantes do mercado | 22 – 23 |
+| Preço | 24 – 26 |
+| Aplicação a ativos não financeiros | 27 – 33 |
+| Aplicação a passivos e a instrumentos patrimoniais próprios da entidade | 34 – 47 |
+| Aplicação a ativos financeiros e passivos financeiros com posições de compensação em riscos de mercado ou risco de crédito da contraparte | 48 – 56 |
+| Valor justo no reconhecimento inicial | 57 – 60 |
+| Técnicas de avaliação | 61 – 66 |
+| Informações para técnicas de avaliação | 67 – 71 |
+| Hierarquia de valor justo | 72 – 90 |
+| DIVULGAÇÃO | 91 – 99 |
+| APÊNDICE A – Definição de termos |  |
+| APÊNDICE B – Guia de aplicação |  |
+| APÊNDICE C – Disposições transitórias |  |
+| EXEMPLOS ILUSTRATIVOS |  |
 
 CPC_46_rev 14
 
@@ -674,35 +633,30 @@ estiver sendo mensurado, pode ser possível obter uma taxa de desconto utilizand
 
 CPC_46_rev 14
 
-(a) risco não sistemático (diversificável), que é o risco específico de ativo ou passivo em particular; (b) risco sistemático (não diversificável), que é o risco comum compartilhado por ativo ou passivo com os demais itens de carteira diversificada. A teoria da carteira afirma que, em mercado em equilíbrio, os participantes do mercado são compensados somente por sustentar o risco sistemático inerente aos fluxos de caixa. (Em mercados que são ineficientes ou fora de equilíbrio, outras formas de retorno ou compensação podem estar disponíveis.) B25. O Método 1 da técnica de valor presente esperado ajusta os fluxos de caixa esperados de ativo para refletir o risco sistemático (ou seja, de mercado) pela subtração do prêmio de risco de caixa (ou seja, fluxos de caixa esperados ajustados pelo risco). Esses fluxos de caixa esperados ajustados pelo risco representam um equivalente certo do fluxo de caixa, o qual é descontado a uma taxa de juros livre de risco. O equivalente certo do fluxo de caixa refere-se ao fluxo de caixa esperado (conforme definido), ajustado para refletir o risco, de modo que um participante do mercado seja indiferente negociar determinado fluxo de caixa por um fluxo de caixa esperado. Por exemplo, se um participante do mercado estava interessado em negociar um fluxo de caixa esperado de $ 1.200 por determinado fluxo de caixa de $ 1.000, os $ 1.000 são o equivalente certo dos $ 1.200 (ou seja, os $ 200 representariam o prêmio de risco de caixa). Nesse caso, o participante do mercado seria indiferente ao ativo mantido. B26. Em contraste, o Método 2 da técnica de valor presente esperado efetua ajuste para refletir o risco sistemático (ou seja, de mercado) pela aplicação de prêmio de risco à taxa de juros livre de risco. Consequentemente, os fluxos de caixa esperados são descontados a uma taxa que corresponde à taxa esperada associada a fluxos de caixa ponderados por probabilidade (ou seja, taxa de retorno esperada). Os modelos utilizados para a precificação de ativos de risco, como o modelo de precificação de ativos financeiros, podem ser utilizados para estimar a taxa de retorno esperada. Como a taxa de desconto utilizada na técnica de ajuste de taxa de desconto é uma taxa de retorno relativa a fluxos de caixa condicionais, é provável que ela seja maior que a taxa de desconto utilizada no Método 2 da técnica de valor presente esperado, que é a taxa de retorno esperada relativa a fluxos de caixa esperados ou ponderados por probabilidade. B27. Para ilustrar os Métodos 1 e 2, suponha-se que um ativo tenha fluxos de caixa esperados de $ 780 em um ano, determinados com base nos fluxos de caixa possíveis e probabilidades apresentadas abaixo. A taxa de juros livre de risco aplicável para fluxos de caixa com horizonte de um ano é de 5% e o prêmio de risco sistemático para ativo com o mesmo perfil de risco é de 3%. Fluxos de caixa possíveis
+(a) risco não sistemático (diversificável), que é o risco específico de ativo ou passivo em
 
-Probabilidade
+particular; (b) risco sistemático (não diversificável), que é o risco comum compartilhado por ativo ou
 
-Fluxos de caixa ponderados por probabilidade
+passivo com os demais itens de carteira diversificada. A teoria da carteira afirma que, em mercado em equilíbrio, os participantes do mercado são compensados somente por sustentar o risco sistemático inerente aos fluxos de caixa. (Em mercados que são ineficientes ou fora de equilíbrio, outras formas de retorno ou compensação podem estar disponíveis.) B25. O Método 1 da técnica de valor presente esperado ajusta os fluxos de caixa esperados de
 
-$ 500
+ativo para refletir o risco sistemático (ou seja, de mercado) pela subtração do prêmio de risco de caixa (ou seja, fluxos de caixa esperados ajustados pelo risco). Esses fluxos de caixa esperados ajustados pelo risco representam um equivalente certo do fluxo de caixa, o qual é descontado a uma taxa de juros livre de risco. O equivalente certo do fluxo de caixa refere-se ao fluxo de caixa esperado (conforme definido), ajustado para refletir o risco, de modo que um participante do mercado seja indiferente negociar determinado fluxo de caixa por um fluxo de caixa esperado. Por exemplo, se um participante do mercado estava interessado em negociar um fluxo de caixa esperado de $ 1.200 por determinado fluxo de caixa de $ 1.000, os $ 1.000 são o equivalente certo dos $ 1.200 (ou seja, os $ 200 representariam o prêmio de risco de caixa). Nesse caso, o participante do mercado seria indiferente ao ativo mantido. B26. Em contraste, o Método 2 da técnica de valor presente esperado efetua ajuste para refletir o
 
-15%
+risco sistemático (ou seja, de mercado) pela aplicação de prêmio de risco à taxa de juros livre de risco. Consequentemente, os fluxos de caixa esperados são descontados a uma taxa que corresponde à taxa esperada associada a fluxos de caixa ponderados por probabilidade (ou seja, taxa de retorno esperada). Os modelos utilizados para a precificação de ativos de risco, como o modelo de precificação de ativos financeiros, podem ser utilizados para estimar a taxa de retorno esperada. Como a taxa de desconto utilizada na técnica de ajuste de taxa de desconto é uma taxa de retorno relativa a fluxos de caixa condicionais, é provável que ela seja maior que a taxa de desconto utilizada no Método 2 da técnica de valor presente esperado, que é a taxa de retorno esperada relativa a fluxos de caixa esperados ou ponderados por probabilidade. B27. Para ilustrar os Métodos 1 e 2, suponha-se que um ativo tenha fluxos de caixa esperados
 
-$ 75
+de $ 780 em um ano, determinados com base nos fluxos de caixa possíveis e probabilidades apresentadas abaixo. A taxa de juros livre de risco aplicável para fluxos de caixa com horizonte de um ano é de 5% e o prêmio de risco sistemático para ativo com o mesmo perfil de risco é de 3%.
 
-$ 800
+| Fluxos de caixa possíveis | Probabilidade | Fluxos de caixa ponderados por probabilidade |
+| --- | --- | --- |
+| $ 500 | 15% | $ 75 |
+| $ 800 | 60% | $ 480 |
+| $ 900 | 25% | $ 225 |
+| Fluxos de caixa esperados |  | $ 780 |
 
-60%
+B28. Nesta ilustração simples, os fluxos de caixa esperados ($ 780) representam a média
 
-$ 480
+ponderada por probabilidade dos três resultados possíveis. Em situações mais realistas, poderia haver muitos resultados possíveis. Contudo, para aplicar a técnica de valor presente esperado, nem sempre é necessário levar em conta distribuições de todos os
 
-$ 900
-
-25%
-
-$ 225
-
-Fluxos de caixa esperados
-
-$ 780
-
-B28. Nesta ilustração simples, os fluxos de caixa esperados ($ 780) representam a média ponderada por probabilidade dos três resultados possíveis. Em situações mais realistas, poderia haver muitos resultados possíveis. Contudo, para aplicar a técnica de valor presente esperado, nem sempre é necessário levar em conta distribuições de todos os CPC_46_rev 14
+CPC_46_rev 14
 
 fluxos de caixa possíveis utilizando modelos e técnicas complexos. Em vez disso, pode ser possível desenvolver um número limitado de cenários e probabilidades discretos que capturem o conjunto de fluxos de caixa possíveis. Por exemplo, a entidade poderia utilizar fluxos de caixa realizados referentes a um período passado relevante, ajustado para refletir mudanças nas circunstâncias ocorridas posteriormente (por exemplo, mudanças em fatores externos, incluindo condições econômicas ou de mercado, tendências do setor e concorrência, bem como mudanças em fatores internos que afetem a entidade mais especificamente), levando em conta as premissas dos participantes do mercado. B29. Teoricamente, o valor presente (ou seja, o valor justo) dos fluxos de caixa do ativo é o mesmo, seja ele determinado utilizando-se o Método 1 ou o Método 2, como segue: (a) Utilizando o Método 1, os fluxos de caixa esperados são ajustados para refletir o risco sistemático (ou seja, de mercado). Na ausência de dados de mercado que indiquem diretamente o valor do ajuste de risco, esse ajuste poderia ser obtido a partir de modelo de precificação de ativos, utilizando-se o conceito de equivalentes certos. Por exemplo, o ajuste de risco (ou seja, o prêmio de risco de caixa de $ 22) poderia ser determinado utilizando-se o prêmio de risco sistemático de 3% ($ 780 - [$ 780 × (1,05/1,08)]), que resulta em fluxos de caixa esperados ajustados pelo risco de $ 758 ($ 780 - $ 22). Os $ 758 são o equivalente certo de $ 780 e são descontados à taxa de juros livre de risco (5%). O valor presente (ou seja, o valor justo) do ativo é $ 722 ($ 758/1,05). (b) Utilizando o Método 2, os fluxos de caixa esperados não são ajustados para refletir o risco sistemático (ou seja, de mercado). Em vez disso, o ajuste para refletir esse risco é incluído na taxa de desconto. Assim, os fluxos de caixa esperados são descontados à taxa de retorno esperada de 8% (ou seja, a taxa de juros livre de risco de 5% mais o prêmio de risco sistemático de 3%). O valor presente (ou seja, o valor justo) do ativo é $ 722 ($ 780/1,08). B30. Ao utilizar uma técnica de valor presente esperado para mensurar o valor justo, pode ser utilizado tanto o Método 1 quanto o Método 2. A escolha do Método 1 ou do Método 2 depende de fatos e circunstâncias específicos do ativo ou passivo que estiver sendo mensurado, do grau de disponibilidade de dados suficientes e dos julgamentos aplicados. Aplicação de técnicas de valor presente a passivos e aos instrumentos patrimoniais próprios da entidade não mantidos por outras partes como ativos (itens 40 e 41) B31. Ao utilizar uma técnica de valor presente para mensurar o valor justo de passivo que não seja mantido por outra parte como ativo (por exemplo, passivo por desativação), a entidade, entre outras coisas, estima as saídas de caixa futuras que os participantes do mercado esperariam incorrer ao satisfazer a obrigação. Essas saídas de caixa futuras incluem as expectativas dos participantes do mercado em relação aos custos para satisfazer a obrigação e a compensação que o participante do mercado exigiria por assumir a obrigação. Essa compensação inclui o retorno que o participante do mercado exigiria pelo seguinte: (a) realizar a atividade (ou seja, o valor para satisfazer a obrigação, por exemplo, utilizando recursos que poderiam ser utilizados para outras atividades); e (b) assumir o risco associado à obrigação (ou seja, o prêmio de risco que reflita o risco de que as saídas de caixa reais possam diferir das saídas de caixa esperadas; vide item B33). B32. Por exemplo, um passivo não financeiro não contém uma taxa de retorno contratual e não há nenhum rendimento de mercado observável para esse passivo. Em alguns casos, os componentes do retorno que os participantes do mercado exigiriam são indistinguíveis entre si (por exemplo, ao utilizar o preço que um terceiro contratado cobraria com base em taxa fixa). Em outros casos, a entidade precisa estimar esses componentes separadamente (por exemplo, ao utilizar o preço que um terceiro contratado cobraria com base no custo mais CPC_46_rev 14
 
@@ -758,29 +712,36 @@ Exemplo 9 – Restrições sobre o uso de ativo EI29. Um doador contribui com um
 
 entidade incorpora a situação de crédito dessa entidade. EI33. Os exemplos 10 a 13 ilustram a mensuração de passivos e o efeito do risco de descumprimento (non-performance) (incluindo o risco de crédito próprio da entidade) sobre a mensuração do valor justo. Exemplo 10 – Título estruturado EI34. Em 1º de janeiro de 20X7, a Entidade A, banco de investimento com classificação de crédito AA, emite um título de taxa fixa de cinco anos à Entidade B. O valor do principal contratual a ser pago pela Entidade A no vencimento está atrelado a um índice de patrimônio. Nenhum instrumento de melhoria de crédito é emitido em conjunto com o contrato ou, de outro modo, relacionado com ele (ou seja, nenhuma garantia é prestada e não há nenhuma garantia de terceiros). A Entidade A designa esse título como ao valor justo por meio do resultado. O valor justo do título (ou seja, a obrigação da Entidade A) durante 20X7 é mensurada utilizando-se a técnica de valor presente esperado. As mudanças no valor justo são as seguintes: (a) Valor justo em 1º de janeiro de 20X7. Os fluxos de caixa esperados utilizados na técnica de valor presente esperado são descontados à taxa livre de risco utilizando-se a curva de títulos de dívida do governo em 1º de janeiro de 20X7, mais o spread corrente de mercado de títulos de dívida corporativos AA observáveis para títulos de dívida do governo, se o risco de descumprimento (non-performance) ainda não estiver refletido nos fluxos de caixa, ajustados (para cima ou para baixo) para refletir o risco de crédito específico da Entidade A (ou seja, resultando na taxa livre de risco ajustada pelo crédito). Portanto, o valor justo da obrigação da Entidade A no reconhecimento inicial leva em conta o risco de descumprimento (non-performance), incluindo o risco de crédito dessa entidade, que se presume que esteja refletido nos proventos. (b) Valor justo em 31 de março de 20X7. Durante março de 20X7, o spread de crédito para títulos de dívida corporativos AA se amplia, sem nenhuma mudança no risco de crédito específico da Entidade A. Os fluxos de caixa esperados utilizados na técnica de valor presente esperado são descontados à taxa livre de risco utilizando-se a curva de títulos de dívida do governo em 31 de março de 20X7, mais o spread corrente de mercado de títulos de dívida corporativos AA observáveis para títulos de dívida do governo, se o risco de descumprimento (non-performance) ainda não estiver refletido nos fluxos de caixa, ajustados para refletir o risco de crédito específico da Entidade A (ou seja, resultando na taxa livre de risco ajustada pelo crédito). O risco de crédito específico da Entidade A permanece inalterado desde o reconhecimento inicial. Portanto, o valor justo da obrigação da Entidade A se altera como resultado de mudanças nos spreads de crédito de modo geral. Mudanças em spreads de crédito refletem premissas atuais dos participantes do mercado sobre mudanças no risco de descumprimento (nonperformance) de modo geral, mudanças no risco de liquidez e sobre a compensação exigida por assumir esses riscos. (c) Valor justo em 30 de junho de 20X7. Em 30 de junho de 20X7, não houve nenhuma mudança nos spreads de títulos de dívida corporativos AA. Contudo, com base em emissões de títulos estruturados, corroboradas por outras informações qualitativas, a Entidade A determina que sua própria capacidade de crédito específica se fortaleceu dentro do spread de crédito AA. Os fluxos de caixa esperados utilizados na técnica de valor presente esperado são descontados à taxa livre de risco utilizando-se a curva de rendimento de títulos de dívida do governo em 30 de junho de 20X7, mais o spread corrente de mercado de títulos de dívida corporativos AA observáveis para títulos de dívida do governo (inalterado desde 31 de março de 20X7), se o risco de descumprimento (non-performance) ainda não estiver refletido nos fluxos de caixa, ajustados para refletir o risco de crédito específico da Entidade A (ou seja, resultando na taxa livre de risco ajustada pelo crédito). Portanto, o valor justo da obrigação da CPC_46_rev 14
 
-Entidade A se altera como resultado da mudança em seu próprio risco de crédito específico dentro do spread de títulos de dívida corporativos AA. Exemplo 11 – Passivo por desativação EI35. Em janeiro de 20X1, a Entidade A assume um passivo por desativação em combinação de negócios. A entidade é legalmente requerida a desmontar e remover uma plataforma de petróleo offshore no fim de sua vida útil, que é estimada em 10 anos. EI36. Com base nos itens B23 a B30 do Pronunciamento Técnico CPC 46, a Entidade A utiliza a técnica de valor presente esperado para mensurar o valor justo do passivo por desativação. EI37. Se a Entidade A tivesse permissão, contratualmente, de transferir seu passivo por desativação a um participante do mercado, a Entidade A conclui que um participante do mercado utilizaria todas as informações abaixo, ponderadas por probabilidade conforme apropriado, ao estimar o preço que esperaria receber: (a) custos de mão de obra; (b) alocação de custos gerais; (c) a compensação que um participante do mercado exigiria por realizar a atividade e por assumir o risco associado à obrigação de desmontar e remover o ativo. Essa compensação inclui ambos os itens a seguir: (i) lucro sobre custos de mão de obra e gerais; e (ii) risco de que os fluxos de saída de caixa reais poderiam diferir daqueles esperados, excluindo a inflação; (d) efeito da inflação sobre custos e lucros estimados; (e) valor temporal do dinheiro, representado pela taxa livre de risco; e (f) risco de descumprimento (non-performance) relativo ao risco de que a Entidade A não cumprirá a obrigação, incluindo o risco de crédito próprio da Entidade A. EI38. As premissas significativas utilizadas pela Entidade A para mensurar o valor justo são as seguintes: (a) Custos de mão de obra são desenvolvidos com base nos salários atuais de mercado, ajustado pelas expectativas de futuros aumentos salariais, requeridos para contratar empreiteiras para desmontar e remover plataformas de petróleo offshore. A Entidade A atribui avaliações de probabilidade a uma faixa de estimativas de fluxo de caixa conforme segue: Estimativa de Fluxo de caixa ($)
+Entidade A se altera como resultado da mudança em seu próprio risco de crédito específico dentro do spread de títulos de dívida corporativos AA.
 
-Avaliação de probabilidade
+Exemplo 11 – Passivo por desativação
 
-Fluxos de caixa esperados ($)
+EI35. Em janeiro de 20X1, a Entidade A assume um passivo por desativação em combinação de
 
-100.000
+negócios. A entidade é legalmente requerida a desmontar e remover uma plataforma de petróleo offshore no fim de sua vida útil, que é estimada em 10 anos. EI36. Com base nos itens B23 a B30 do Pronunciamento Técnico CPC 46, a Entidade A utiliza a
 
-25%
+técnica de valor presente esperado para mensurar o valor justo do passivo por desativação. EI37. Se a Entidade A tivesse permissão, contratualmente, de transferir seu passivo por
 
-25.000
+desativação a um participante do mercado, a Entidade A conclui que um participante do mercado utilizaria todas as informações abaixo, ponderadas por probabilidade conforme apropriado, ao estimar o preço que esperaria receber: (a) custos de mão de obra; (b) alocação de custos gerais; (c) a compensação que um participante do mercado exigiria por realizar a atividade e por
 
-125.000
+assumir o risco associado à obrigação de desmontar e remover o ativo. Essa compensação inclui ambos os itens a seguir: (i) lucro sobre custos de mão de obra e gerais; e (ii) risco de que os fluxos de saída de caixa reais poderiam diferir daqueles esperados,
 
-50%
+excluindo a inflação; (d) efeito da inflação sobre custos e lucros estimados; (e) valor temporal do dinheiro, representado pela taxa livre de risco; e (f) risco de descumprimento (non-performance) relativo ao risco de que a Entidade A não
 
-62.500
+cumprirá a obrigação, incluindo o risco de crédito próprio da Entidade A. EI38. As premissas significativas utilizadas pela Entidade A para mensurar o valor justo são as
 
-175.000
+seguintes:
 
-25%
+(a) Custos de mão de obra são desenvolvidos com base nos salários atuais de mercado,
 
-43.750 $ 131.250
+ajustado pelas expectativas de futuros aumentos salariais, requeridos para contratar empreiteiras para desmontar e remover plataformas de petróleo offshore. A Entidade A atribui avaliações de probabilidade a uma faixa de estimativas de fluxo de caixa conforme segue:
+
+| Estimativa de Fluxo de caixa ($) | Avaliação de probabilidade | Fluxos de caixa esperados ($) |
+| --- | --- | --- |
+| 100.000 | 25% | 25.000 |
+| 125.000 | 50% | 62.500 |
+| 175.000 | 25% | 43.750 |
+|  |  | $ 131.250 |
 
 As avaliações de probabilidade são desenvolvidas com base na experiência da Entidade A em cumprir obrigações desse tipo e seu conhecimento do mercado.
 
@@ -970,113 +931,41 @@ Total de ganhos (perdas)
 
 [a] Com base em sua análise da natureza, características e riscos dos títulos, a entidade determinou que é adequado apresentá-las por indústria. [b] Com base em sua análise da natureza, características e riscos dos títulos, a entidade determinou que é adequado CPC_46_rev 14
 
-apresentá-las como uma única classe. [c] De acordo com o Pronunciamento Técnico CPC31, ativos mantidos para venda com um valor contábil de $35 milhões foram reduzidos ao seu valor justo de $26 milhões, menos custos para vender de $ 6 milhões (ou $20 milhões), resultando em uma perda de $15 milhões, que foi incluída em lucros e perdas para o período. (Observação: Uma tabela similar deve ser apresentada para passivos, exceto se outro formato for considerado mais adequado pela entidade).
+apresentá-las como uma única classe.
 
-Exemplo 16 – Conciliação de mensurações do valor justo classificadas no Nível 3 da hierarquia de valor justo EI61. Para mensurações do valor justo recorrentes classificadas no Nível 3 da hierarquia de valor justo, o Pronunciamento requer uma conciliação dos saldos de abertura com os saldos de fechamento para cada classe de ativos e passivos. A entidade poderia divulgar o seguinte para ativos, para cumprir o item 93(e) e (f) do Pronunciamento:
+[c] De acordo com o Pronunciamento Técnico CPC31, ativos mantidos para venda com um valor contábil de $35
 
-($ em milhões)
+milhões foram reduzidos ao seu valor justo de $26 milhões, menos custos para vender de $ 6 milhões (ou $20 milhões), resultando em uma perda de $15 milhões, que foi incluída em lucros e perdas para o período.
 
-Saldo de abertura Transferências para Nível 3 Transferências do Nível 3 Total de ganhos ou perdas do período Incluído no resultado Incluído em outros resultados abrangentes Compras, emissões, vendas e liquidações Compras Emissões Vendas Liquidações Saldo de fechamento Mudança em ganhos ou perdas não realizadas do período incluídos em no resultado para ativos mantidos no final do período de relatório
+(Observação: Uma tabela similar deve ser apresentada para passivos, exceto se outro formato for considerado mais
 
-Outros títulos patrimoniais Setor de assistência médica
+adequado pela entidade).
 
-Setor de energia
+Exemplo 16 – Conciliação de mensurações do valor justo classificadas no Nível 3 da hierarquia de valor justo EI61. Para mensurações do valor justo recorrentes classificadas no Nível 3 da hierarquia de valor
 
-Fundo de títulos patrimoniais privados
+justo, o Pronunciamento requer uma conciliação dos saldos de abertura com os saldos de fechamento para cada classe de ativos e passivos. A entidade poderia divulgar o seguinte para ativos, para cumprir o item 93(e) e (f) do Pronunciamento:
 
-49
+| ($ em milhões) | Outros títulos patrimoniais |  |  | Títulos de dívida |  |  | Investimentos de fundo de cobertura | Derivativos | Propriedades para investimento |  | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Setor de assistência médica | Setor de energia | Fundo de títulos patrimoniais privados | Títulos lastreados em hipoteca residencial | Títulos lastreados em hipoteca comercial | Obrigações de dívida garantidas | Títulos de dívida de elevado rendimento | Contratos de crédito | Ásia | Europa |  |
+| Saldo de abertura Transferências para Nível 3 Transferências do Nível 3 Total de ganhos ou perdas do período Incluído no resultado Incluído em outros resultados abrangentes Compras, emissões, vendas e liquidações Compras Emissões Vendas Liquidações Saldo de fechamento Mudança em ganhos ou perdas não realizadas do período incluídos em no resultado para ativos mantidos no final do período de relatório | 49 3 1 53 | 28 1 3 32 | 20 5 25 | 105 60 [a] [b] (5) [b] [c] (23) (12) 125 | 39 (5) 16 50 | 25 (7) 17 35 | 145 7 (62) 90 | 30 5 18 (15) 38 | 28 3 31 | 26 1 27 | 495 60 (5) (14) 4 55 (74) (15) 506 |
+|  |  |  | 5 | (3) | (5) | (7) | (5) | 2 | 3 | 1 | (9) |
 
-28
+[a] Transferido do Nível 2 para o Nível 3 devido a falta de dados de mercado observáveis, resultante da redução na
 
-20
+atividade de mercado para os títulos.
 
-5 3
+[b] A política da entidade é reconhecer transferências para e do Nível 3 na data do evento ou mudança nas
 
-Investimentos de fundo de cobertura
+circunstâncias que causaram a transferência.
 
-Títulos de dívida Títulos lastreados em hipoteca residencial 105 60 [a] [b] (5) [b] [c]
+[c] Transferido do Nível 3 para o Nível 2 devido a dados de mercado observáveis terem sido disponibilizados para os
 
-(23)
+títulos.
 
-Títulos lastreados em hipoteca comercial 39
+(Observação: Uma tabela similar deve ser apresentada para passivos, exceto se outro formato for considerado mais
 
-32
-
-Propriedades para investimento
-
-Obrigações de dívida garantidas
-
-Títulos de dívida de elevado rendimento
-
-Contratos de crédito
-
-Ásia
-
-Europa
-
-Total
-
-25
-
-145
-
-30
-
-28
-
-26
-
-495 60 (5)
-
-(5)
-
-(7)
-
-(14) 4
-
-16
-
-17
-
-(12) 53
-
-Derivativos
-
-18
-
-55
-
-31
-
-27
-
-(74) (15) 506
-
-(9)
-
-(62)
-
-25
-
-125
-
-50
-
-35
-
-90
-
-(15) 38
-
-(3)
-
-(5)
-
-(7)
-
-(5)
-
-[a] Transferido do Nível 2 para o Nível 3 devido a falta de dados de mercado observáveis, resultante da redução na atividade de mercado para os títulos. [b] A política da entidade é reconhecer transferências para e do Nível 3 na data do evento ou mudança nas circunstâncias que causaram a transferência. [c] Transferido do Nível 3 para o Nível 2 devido a dados de mercado observáveis terem sido disponibilizados para os títulos. (Observação: Uma tabela similar deve ser apresentada para passivos, exceto se outro formato for considerado mais CPC_46_rev 14
+CPC_46_rev 14
 
 adequado pela entidade).
 

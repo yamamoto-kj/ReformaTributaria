@@ -74,3 +74,24 @@ VI - Outros documentos necessários à fundamentação do pedido.
 INSTRUÇÃO NORMATIVA SEFAZ/DRM Nº 05/2026
 
 ANEXO ÚNICO
+
+<!-- figura 501055915e6b -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Tabela: RELAÇÃO DOS POSTOS DE ATENDIMENTO AO CONTRIBUINTE (Salvador)
+>
+> | Localização | Endereço | Horário |
+> |---|---|---|
+> | Posto Central | Rua das Vassouras, nº 01 – Centro Histórico, Salvador-BA, (dado de exemplo: telefone) | Segunda a Sexta - 09h às 16h |
+> | SAC Barra | Shopping Barra Loja 1, Piso, Av. Centenário, 2992 - l1 - Chame-Chame, Salvador - BA, (dado de exemplo: telefone) | Segunda a Sexta - 09h às 18h |
+> | SAC Bela Vista | Shopping Bela Vista - Piso L 1, Loja 78-1 Alameda Euvaldo Luz, 92 - Horto Bela Vista, Salvador-BA, (dado de exemplo: telefone) | Segunda a Sexta - 09h às 18h |
+> | SAC Cajazeiras | Estr. do Coqueiro Grande, S/N - Cajazeiras, Salvador - BA, (dado de exemplo: telefone) | Segunda a Sexta – 07h às 16h |
+> | SAC Comércio | Av. Terminal da França, s/nº, Instituto do Cacau, 1º andar - Comércio | Segunda a Sexta - das 07h às 16h |
+> | SAC Periperi | R. Osvaldo Deway, 62-136 - 62-136 - Periperi, Salvador - BA, Fone: (dado de exemplo) | Segunda a Sexta - 07h às 16h |
+> | SAC Pituaçu | Rua São João Da, R. São Jorge da Vila Nova Pituaçu, 22 - Pituaçu, Salvador – BA | Segunda a Sexta - 07h às 16h |
+> | SAC do Empreendedor | Av. José Joaquim Seabra, 151 - Nazaré, Salvador – BA | Terça-feira - 08h às 17h. Mediante agendamento |
+>
+> NOTAS:
+> SAC Barra, SAC Cajazeiras, SAC Comércio, SAC Periperi e SAC Pituaçu, atendimento por ordem de chegada.
+> SAC Bela Vista: atendimento exclusivamente por agendamento através do SAC Digital.

@@ -87,3 +87,16 @@ Anexo XL-A incluído pelo Decreto n.º 3.201-R, de 10.01.13, efeitos a partir de
 “ANEXO XLIII-A
 
 (a que se refere o art. 814, § 3.º, do RICMS/ES)
+
+<!-- figura 6e97d6c2cbc9 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Anexo XLIII-A, Conversão de crédito tributário em VRTE (ES)
+>
+> - Cabeçalho: GOVERNO DO ESTADO DO ESPÍRITO SANTO, SECRETARIA DE ESTADO DA FAZENDA, SUBSECRETARIA DE ESTADO DA RECEITA; Receita Estadual ES; "Anexo XLIII-A - CONVERSÃO DE CRÉDITO TRIBUTÁRIO EM VRTE", Nº.
+> - Tabela: Data/Referência; "Valores da época do fato gerador": Tributo, Vencimento, Multa, Vencimento; "Valores em VRTE": Tributo, Multa. Linha Totais. Linha "Nº da ordem de fiscalização".
+> - Informações Complementares; Levantamentos; Documentos.
+> - Auditor Fiscal da Receita Estadual: Nome, Nº Funcional, Assinatura.
+> - Sujeito passivo ou representante legal: Nome, Data, Assinatura, CPF.
+> - Rodapé: Auto de Infração Nº: 0.000-0, Processo Nº.

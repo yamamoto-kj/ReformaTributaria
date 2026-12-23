@@ -22,73 +22,32 @@ palavras_chave:
 
 # CPC 09 - Demonstração do Valor Adicionado (DVA)
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 09 (R1) DEMONSTRAÇÃO DO VALOR ADICIONADO
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Sumário
+PRONUNCIAMENTO TÉCNICO CPC 09 (R1)
 
-Item
+DEMONSTRAÇÃO DO VALOR ADICIONADO
 
-OBJETIVO
-
-1–2
-
-ALCANCE E APRESENTAÇÃO
-
-3–8
-
-DEFINIÇÕES
-
-CARACTERÍSTICAS DAS INFORMAÇÕES DA DVA FORMAÇÃO DA RIQUEZA
-
-10 – 14
-
-DISTRIBUIÇÃO DA RIQUEZA
-
-15
-
-CASOS ESPECIAIS – ALGUNS EXEMPLOS
-
-16 – 27
-
-ATIVIDADE DE INTERMEDIAÇÃO FINANCEIRA (BANCÁRIA) FORMAÇÃO DA RIQUEZA
-
-28 – 29
-
-DISTRIBUIÇÃO DA RIQUEZA
-
-30
-
-ATIVIDADE DE SEGURO E RESSEGURO FORMAÇÃO DA RIQUEZA
-
-31 – 32
-
-DISTRIBUIÇÃO DA RIQUEZA
-
-33
-
-MODELOS ORIGEM E RAZÕES DIVULGAÇÃO DA DVA
-
-CONCEITUAIS
-
-PARA
-
-ELABORAÇÃO
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 2 |
+| ALCANCE E APRESENTAÇÃO | 3 – 8 |
+| DEFINIÇÕES | 9 |
+| CARACTERÍSTICAS DAS INFORMAÇÕES DA DVA FORMAÇÃO DA RIQUEZA | 10 – 14 |
+| DISTRIBUIÇÃO DA RIQUEZA | 15 |
+| CASOS ESPECIAIS – ALGUNS EXEMPLOS | 16 – 27 |
+| ATIVIDADE DE INTERMEDIAÇÃO FINANCEIRA (BANCÁRIA) FORMAÇÃO DA RIQUEZA | 28 – 29 |
+| DISTRIBUIÇÃO DA RIQUEZA | 30 |
+| ATIVIDADE DE SEGURO E RESSEGURO FORMAÇÃO DA RIQUEZA | 31 – 32 |
+| DISTRIBUIÇÃO DA RIQUEZA | 33 |
+| MODELOS |  |
+| ORIGEM E RAZÕES CONCEITUAIS PARA A ELABORAÇÃO E DIVULGAÇÃO DA DVA |  |
 
 Objetivo
 
-1.
+1. O objetivo deste Pronunciamento Técnico é estabelecer critérios para elaboração e apresentação da Demonstração do Valor Adicionado (DVA), a qual está relacionada com informações econômicas, além da interface com a comunicação de elementos ambientais, sociais e de governança (ASG), e tem por finalidade evidenciar a riqueza criada pela entidade e sua distribuição, durante determinado período. 2. Sua elaboração deve levar em conta o Pronunciamento CPC 00 (R2) intitulado Estrutura Conceitual para Relatório Financeiro, e seus dados, em sua grande maioria, são obtidos principalmente a partir da Demonstração do Resultado do Período. Valores que componham a Demonstração do Resultado Abrangente só afetarão a DVA se e quando forem reclassificados para a Demonstração do Resultado do Período. Alcance e Apresentação 3. A entidade deve elaborar a DVA e apresentá-la como parte integrante das suas demonstrações
 
-O objetivo deste Pronunciamento Técnico é estabelecer critérios para elaboração e apresentação da Demonstração do Valor Adicionado (DVA), a qual está relacionada com informações econômicas, além da interface com a comunicação de elementos ambientais, sociais e de governança (ASG), e tem por finalidade evidenciar a riqueza criada pela entidade e sua distribuição, durante determinado período.
-
-2.
-
-Sua elaboração deve levar em conta o Pronunciamento CPC 00 (R2) intitulado Estrutura Conceitual para Relatório Financeiro, e seus dados, em sua grande maioria, são obtidos principalmente a partir da Demonstração do Resultado do Período. Valores que componham a Demonstração do Resultado Abrangente só afetarão a DVA se e quando forem reclassificados para a Demonstração do Resultado do Período.
-
-Alcance e Apresentação
-
-3.
-
-A entidade deve elaborar a DVA e apresentá-la como parte integrante das suas demonstrações CPC_09R1
+CPC_09R1
 
 contábeis divulgadas ao final de cada exercício social.
 
@@ -226,79 +185,38 @@ CPC_09R1
 
 CPC_09R1
 
-ORIGEM E RAZÕES CONCEITUAIS PARA A ELABORAÇÃO E DIVULGAÇÃO DA DEMONSTRAÇÃO DO VALOR ADICIONADO Sumário
+ORIGEM E RAZÕES CONCEITUAIS PARA A ELABORAÇÃO E DIVULGAÇÃO DA
 
-Item
+DEMONSTRAÇÃO DO VALOR ADICIONADO
 
-1. INTRODUÇÃO
+| Sumário | Item |
+| --- | --- |
+| 1. INTRODUÇÃO | 1 – 4 |
+| 2. PRESSUPOSTOS PARA A ELABORAÇÃO DA DVA | 5 – 18 |
+| Conceito de Valor Adicionado e sua Destinação | 5 – 10 |
+| Diferenças entre Critérios Econômicos e Critérios Contábeis | 11 – 15 |
+| DRE é a base fundamental para a elaboração da DVA | 16 – 18 |
+| 3. MODELOS | 19 – 43 |
+| Modelo Geral | 21 – 38 |
+| Modelo para Instituições Financeiras | 39 – 41 |
+| Modelo para Seguradoras e Resseguradoras | 42 – 43 |
+| 4. BASES PARA CONCLUSÕES | 44 – 46 |
+| 5. UTILIDADE DA DVA E SUA RELAÇÃO COM AS INFORMAÇÕES AMBIENTAIS, SOCIAIS E DE GOVERNANÇA (ASG) | 47 – 52 |
+| HISTÓRICO DA DVA | IN1 – IN13 |
 
-1–4
+INTRODUÇÃO 1. O Pronunciamento Técnico CPC 09 – Demonstração do Valor Adicionado (DVA), em sua primeira versão, foi emitido por este CPC em 30/10/2008. Naquela época, havia sido aprovada a Lei no 11.638/07, que alterou o art. 176 da Lei das Sociedades por Ações (6.404/76) e passou a exigir, a partir de 2008, para companhias abertas, a elaboração e divulgação da DVA.
 
-2. PRESSUPOSTOS PARA A ELABORAÇÃO DA DVA
+2. Desse modo, o objetivo do CPC 09 foi, e continua sendo, o de estabelecer critérios para elaboração e divulgação da Demonstração do Valor Adicionado (DVA), que tem por finalidade evidenciar a riqueza criada pela entidade e sua distribuição, durante determinado período.
 
-5 – 18
+3. Não obstante todos os esforços que já foram e continuam sendo realizados no Brasil para o alinhamento do padrão contábil brasileiro ao internacional, a DVA destaca-se como uma Demonstração exigida em nosso ambiente local, mas fora do alcance das IFRS (conforme destacado no item 14 da IAS 11). Por essa razão, o CPC 09 não possui equivalente nas normas internacionais.
 
-Conceito de Valor Adicionado e sua Destinação
+4. Tendo em vista as particularidades locais da DVA, este CPC entendeu ser necessário apresentar aos preparadores, auditores e usuários das demonstrações contábeis as origens e razões conceituais para a elaboração e divulgação da DVA, destacando os pressupostos fundamentais utilizados na elaboração da DVA, bem como as bases para conclusões e a utilidade da DVA e a sua relação com as informações ambientais, sociais e de governança (ASG). Ao final, apresenta-se contexto para o surgimento da DVA no Brasil.
 
-5 – 10
+PRESSUPOSTOS PARA A ELABORAÇÃO DA DVA Conceito de Valor Adicionado e Sua Destinação
 
-Diferenças entre Critérios Econômicos e Critérios Contábeis
+5. De acordo com a literatura econômica, valor adicionado, ou valor agregado, é uma forma prática
 
-11 – 15
-
-DRE é a base fundamental para a elaboração da DVA
-
-16 – 18
-
-3. MODELOS
-
-19 – 43
-
-Modelo Geral
-
-21 – 38
-
-Modelo para Instituições Financeiras
-
-39 – 41
-
-Modelo para Seguradoras e Resseguradoras
-
-42 – 43
-
-4. BASES PARA CONCLUSÕES
-
-44 – 46
-
-5. UTILIDADE DA DVA E SUA RELAÇÃO COM AS INFORMAÇÕES AMBIENTAIS, SOCIAIS E DE GOVERNANÇA (ASG)
-
-47 – 52
-
-HISTÓRICO DA DVA
-
-IN1 – IN13
-
-INTRODUÇÃO 1.
-
-O Pronunciamento Técnico CPC 09 – Demonstração do Valor Adicionado (DVA), em sua primeira versão, foi emitido por este CPC em 30/10/2008. Naquela época, havia sido aprovada a Lei no 11.638/07, que alterou o art. 176 da Lei das Sociedades por Ações (6.404/76) e passou a exigir, a partir de 2008, para companhias abertas, a elaboração e divulgação da DVA.
-
-2.
-
-Desse modo, o objetivo do CPC 09 foi, e continua sendo, o de estabelecer critérios para elaboração e divulgação da Demonstração do Valor Adicionado (DVA), que tem por finalidade evidenciar a riqueza criada pela entidade e sua distribuição, durante determinado período.
-
-3.
-
-Não obstante todos os esforços que já foram e continuam sendo realizados no Brasil para o alinhamento do padrão contábil brasileiro ao internacional, a DVA destaca-se como uma Demonstração exigida em nosso ambiente local, mas fora do alcance das IFRS (conforme destacado no item 14 da IAS 11). Por essa razão, o CPC 09 não possui equivalente nas normas internacionais.
-
-4.
-
-Tendo em vista as particularidades locais da DVA, este CPC entendeu ser necessário apresentar aos preparadores, auditores e usuários das demonstrações contábeis as origens e razões conceituais para a elaboração e divulgação da DVA, destacando os pressupostos fundamentais utilizados na elaboração da DVA, bem como as bases para conclusões e a utilidade da DVA e a sua relação com as informações ambientais, sociais e de governança (ASG). Ao final, apresenta-se contexto para o surgimento da DVA no Brasil.
-
-PRESSUPOSTOS PARA A ELABORAÇÃO DA DVA Conceito de Valor Adicionado e Sua Destinação 5.
-
-De acordo com a literatura econômica, valor adicionado, ou valor agregado, é uma forma prática
-
-14. Many entities also present, outside the financial statements, reports and statements such as environmental reports and value added statements, particularly in industries in which environmental factors are significant and when employees are regarded as an important user group. Reports and statements presented outside financial statements are outside the scope of IFRS.
+1 14. Many entities also present, outside the financial statements, reports and statements such as environmental reports and value added statements, particularly in industries in which environmental factors are significant and when employees are regarded as an important user group. Reports and statements presented outside financial statements are outside the scope of IFRS.
 
 CPC 09(R1)
 

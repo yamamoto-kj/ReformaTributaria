@@ -1212,27 +1212,26 @@ LXXXII - as operações realizadas com os seguintes fármacos e medicamentos der
 
 50
 
-NCM Fármacos
+| Item | Fármacos | NCM Fármacos | Medicamentos | NCM Medicamentos |
+| --- | --- | --- | --- | --- |
+| I | Albumina Humana | 3504.00.90 | Soroalbumina humana a 20% - Frasco Ampola 200mg/ml | 3002.10.37 |
+| II | Concentrado de Fator IX | 3504.00.90 | Concentrado de Fator IX da Coagulação Frasco de 500 UI | 3002.10.39 |
+| III | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Frasco de 250 UI | 3002.10.39 |
+| IV | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Frasco de 500 UI | 3002.10.39 |
+| V | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Frasco de 1.000 UI | 3002.10.39 |
+| VI | Concentrado de Fator de Von Willebrand | 3504.00.90 | Concentrado de Fator de Von Willebrand Frasco de 1.000 UI | 3002.10.39 |
+| Acrescentado o item VII à tabela do inciso LXXXII do art. 5º pelo art. 1º do Decreto nº 33.673/13 - DOE de 20.01.13 (Convênio ICMS 134/12). Efeitos a partir de 08.01.13 |  |  |  |  |
+| VII | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Recombinante Frasco de 250 UI | 3002.10.39 |
+| Acrescentado o item VIII à tabela do inciso LXXXII do art. 5º pelo art. 1º do Decreto nº 33.673/13 - DOE de 20.01.13 (Convênio ICMS 134/12). Efeitos a partir de 08.01.13 |  |  |  |  |
+| VIII | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Recombinante Frasco de 500 UI | 3002.10.39 |
+| Acrescentado o item IX à tabela do inciso LXXXII do art. 5º pelo art. 1º do Decreto nº 33.673/13 - DOE de 20.01.13 (Convênio ICMS 134/12). Efeitos a partir de 08.01.13 |  |  |  |  |
+| IX | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Recombinante Frasco de 1.000 UI | 3002.10.39 |
 
-Item
+Acrescentado o inciso LXXXIII ao art. 5º pelo art. 2° do Decreto nº 32.982/12(DOE de 29.05.12). LXXXIII - as prestações de serviço de comunicação referentes ao acesso à internet por conectividade em banda larga prestadas no âmbito do Programa Internet Popular, observado o disposto no § 40 deste artigo e no inciso XXXVI do art. 87 (Convênios ICMS 38/09 e 25/12);
 
-Fármacos
+Acrescentado o inciso LXXXIV ao “caput” do art. 5º pelo inciso I do art. 2° do Decreto nº 34.551/13 - DOE de 28.11.13. (Convênio ICMS 58/99). LXXXIV - as operações de importação amparadas pelo Regime Especial Aduaneiro de Admissão Temporária, previsto na legislação federal específica, quando sobre o respectivo desembaraço aduaneiro houver suspensão total dos impostos federais, nos termos da mencionada legislação, observado o disposto no § 41 (Convênio ICMS 58/99);
 
-Albumina Humana
-
-Medicamentos
-
-Soroalbumina humana a 20% Frasco Ampola 200mg/ml de Concentrado de Fator IX da 3504.00.90 Coagulação Frasco de 500 UI de Concentrado de Fator VIII da 3504.00.90 Coagulação Frasco de 250 UI de Concentrado de Fator VIII da 3504.00.90 Coagulação Frasco de 500 UI de Concentrado de Fator VIII da 3504.00.90 Coagulação Frasco de 1.000 UI de Concentrado de Fator de Von Von 3504.00.90 Willebrand Frasco de 1.000 UI 3504.00.90
-
-NCM Medicamentos 3002.10.37
-
-Concentrado 3002.10.39 Fator IX Concentrado III 3002.10.39 Fator VIII Concentrado IV 3002.10.39 Fator VIII Concentrado V 3002.10.39 Fator VIII Concentrado VI Fator 3002.10.39 de Willebrand Acrescentado o item VII à tabela do inciso LXXXII do art. 5º pelo art. 1º do Decreto nº 33.673/13 - DOE de 20.01.13 (Convênio ICMS 134/12). Efeitos a partir de 08.01.13 VII Concentrado de 3504.00.90 Concentrado de Fator VIII da 3002.10.39 Fator VIII Coagulação Recombinante Frasco de 250 UI Acrescentado o item VIII à tabela do inciso LXXXII do art. 5º pelo art. 1º do Decreto nº 33.673/13 - DOE de 20.01.13 (Convênio ICMS 134/12). Efeitos a partir de 08.01.13 VIII Concentrado de 3504.00.90 Concentrado de Fator VIII da 3002.10.39 Fator VIII Coagulação Recombinante Frasco de 500 UI Acrescentado o item IX à tabela do inciso LXXXII do art. 5º pelo art. 1º do Decreto nº 33.673/13 - DOE de 20.01.13 (Convênio ICMS 134/12). Efeitos a partir de 08.01.13 IX Concentrado de 3504.00.90 Concentrado de Fator VIII da 3002.10.39 Fator VIII Coagulação Recombinante Frasco de 1.000 UI II
-
-Acrescentado o inciso LXXXIII ao art. 5º pelo art. 2° do Decreto nº 32.982/12(DOE de 29.05.12).
-
-LXXXIII - as prestações de serviço de comunicação referentes ao acesso à internet por conectividade em banda larga prestadas no âmbito do Programa Internet Popular, observado o disposto no § 40 deste artigo e no inciso XXXVI do art. 87 (Convênios ICMS 38/09 e 25/12); Acrescentado o inciso LXXXIV ao “caput” do art. 5º pelo inciso I do art. 2° do Decreto nº 34.551/13 - DOE de 28.11.13. (Convênio ICMS 58/99).
-
-LXXXIV - as operações de importação amparadas pelo Regime Especial Aduaneiro de Admissão Temporária, previsto na legislação federal específica, quando sobre o respectivo desembaraço aduaneiro houver suspensão total dos impostos federais, nos termos da mencionada legislação, observado o disposto no § 41 (Convênio ICMS 58/99); Nova redação dada ao inciso LXXXIV do art. 5º pelo inciso I do art. 1º do Decreto nº 46.991/25 - DOE de 23.08.2025 (Convênios ICMS 58/99 e 89/25).
+Nova redação dada ao inciso LXXXIV do art. 5º pelo inciso I do art. 1º do Decreto nº 46.991/25 - DOE de 23.08.2025 (Convênios ICMS 58/99 e 89/25).
 
 51
 
@@ -1288,75 +1287,65 @@ XCIV - as saídas internas de biogás proveniente de aterros sanitários quando 
 
 XCV - as operações com unidades de entrada de dados tipo mouse controláveis pelo movimento dos olhos, destinados a pessoas com deficiência, classificados nos códigos 8471.49.00 e 8471.60.53 da Nomenclatura Comum do Mercosul - NCM, observado o disposto no § 54 deste artigo (Convênio ICMS 160/19); 54
 
-Acrescido o inciso XCVI ao art. 5º pela alínea “a” do inciso II do art. 1º do Decreto nº 40.640/20 - DOE de 15.10.2020 (Convênios ICMS 52/20 e 80/20).
+Acrescido o inciso XCVI ao art. 5º pela alínea “a” do inciso II do art. 1º do Decreto nº 40.640/20 - DOE de 15.10.2020 (Convênios ICMS 52/20 e 80/20). XCVI - as operações com o medicamento Zolgensma (princípio ativo Onasemnogene Abeparvovec-xioi), classificado no código 3002.90.92 da Nomenclatura Comum do Mercosul - NCM, destinado a tratamento da Atrofia Muscular Espinal - AME, observado o § 55 deste artigo (Convênios ICMS 52/20 e 80/20); Acrescido o inciso XCVII ao art. 5º pelo inciso I do art. 1º do Decreto nº 40.980/21 - DOE de 14.01.2021 (Convênios ICMS 03/90 e 135/20).
 
-XCVI - as operações com o medicamento Zolgensma (princípio ativo Onasemnogene Abeparvovec-xioi), classificado no código 3002.90.92 da Nomenclatura Comum do Mercosul - NCM, destinado a tratamento da Atrofia Muscular Espinal - AME, observado o § 55 deste artigo (Convênios ICMS 52/20 e 80/20); Acrescido o inciso XCVII ao art. 5º pelo inciso I do art. 1º do Decreto nº 40.980/21 - DOE de 14.01.2021 (Convênios ICMS 03/90 e 135/20). OBS: conforme disposto no art. 4º do Decreto nº 40.980/21, ficam convalidados os procedimentos adotados com base no inciso XCVII do art. 5º no período de 29.12.2020 até 14.01.2021.
+OBS: conforme disposto no art. 4º do Decreto nº 40.980/21, ficam convalidados os procedimentos adotados com base no inciso XCVII do art. 5º no período de 29.12.2020 até 14.01.2021.
 
-XCVII - as saídas de óleo lubrificantes usado ou contaminado para estabelecimento re-refinador ou coletor revendedor autorizado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP, observado o § 56 (Convênios ICMS 03/90 e 135/20);
-
-Nova redação dada ao “caput” do inciso XCVII do art. 5º pelo inciso I do art. 1º do Decreto nº 46.490/25 - DOE de 30.04.2025 (Convênio ICMS 38/00).
+XCVII - as saídas de óleo lubrificantes usado ou contaminado para estabelecimento re-refinador ou coletor revendedor autorizado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP, observado o § 56 (Convênios ICMS 03/90 e 135/20); Nova redação dada ao “caput” do inciso XCVII do art. 5º pelo inciso I do art. 1º do Decreto nº 46.490/25 - DOE de 30.04.2025 (Convênio ICMS 38/00).
 
 XCVII - as saídas de óleo lubrificante usado ou contaminado para estabelecimento rerrefinador ou coletor-revendedor autorizado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP, observados os §§ 56, 56-A, 56-B deste artigo (Convênios ICMS 03/90, 38/00 e 135/20); Acrescido o inciso XCVIII ao art. 5º pela alínea “b” do inciso I do art. 1º do Decreto nº 41.513/21 - DOE de 19.08.2021 (Convênio ICMS 100/21).
 
 XCVIII - as operações com o princípio ativo e medicamento relacionado abaixo, destinados a tratamento da Atrofia Muscular Espinal - AME, observado o § 57 deste artigo (Convênio ICMS 100/21):
 
-Nova redação dada ao “caput” do inciso XCVIII do art. 5º pelo art. 1º do Decreto nº 44.268/23 - DOE de 27.10.2023 (Convênio ICMS 145/23). OBS: conforme disposto no art. 2º do Decreto nº 44.268/23, ficam convalidados os procedimentos adotados com base nas disposições contidas no referido Decreto no período de 20.10.2023 até 27.10.2023.
+Nova redação dada ao “caput” do inciso XCVIII do art. 5º pelo art. 1º do Decreto nº 44.268/23 - DOE de 27.10.2023 (Convênio ICMS 145/23).
 
-XCVIII - as operações com medicamentos que contenham o princípio ativo relacionado abaixo, destinados a tratamento da Atrofia Muscular Espinal - AME, observado o § 57 deste artigo (Convênio ICMS 145/23): Item
+OBS: conforme disposto no art. 2º do Decreto nº 44.268/23, ficam convalidados os procedimentos adotados com base nas disposições contidas no referido Decreto no período de 20.10.2023 até 27.10.2023.
 
-Princípio Ativo Risdiplam
+XCVIII - as operações com medicamentos que contenham o princípio ativo relacionado abaixo, destinados a tratamento da Atrofia Muscular Espinal - AME, observado o § 57 deste artigo (Convênio ICMS 145/23):
 
-Apresentação
+| Item |  |  | Princípio Ativo |  |  | Apresentação |  |  | NCM Medicamento |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 |  | Risdiplam |  |  | 0,75 mg/mL x 80 mL - pó para solução oral |  |  |  | 3003.90.99 |  |
+|  |  |  |  |  |  |  |  |  | 3004.90.99 |  |
+|  | Nova redação dada ao item 1 do inciso XCVIII do art. 5º pelo art. 1º |  |  |  |  |  |  |  |  |  |
+|  | do Decreto nº 44.140/23 - DOE de 28.09.2023 (Convênio ICMS 93/23). |  |  |  |  |  |  |  |  |  |
+|  | Efeitos a partir de 1º de outubro de 2023. |  |  |  |  |  |  |  |  |  |
 
-0,75 mg/mL x 80 mL - pó para solução oral
+55
 
-NCM Medicamento 3003.90.99 3004.90.99
+| 1 | Risdiplam |  |  |  | 3004.90.69 |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | 0,75 mg/mL x 80 mL - pó para |  |  |
+|  |  |  | solução oral |  |  |
 
-Nova redação dada ao item 1 do inciso XCVIII do art. 5º pelo art. 1º do Decreto nº 44.140/23 - DOE de 28.09.2023 (Convênio ICMS 93/23). Efeitos a partir de 1º de outubro de 2023. 55
+Acrescido o inciso XCIX ao “caput” do art. 5º pela alínea “b” do inciso II do art. 1º do Decreto nº 41.884/21 - DOE de 19.11.2021. Republicado por omissão gráfica no DOE de 23.11.2021 (Convênio ICMS 131/21).
 
-Risdiplam
-
-0,75 mg/mL x 80 mL - pó para solução oral
-
-3004.90.69
-
-Acrescido o inciso XCIX ao “caput” do art. 5º pela alínea “b” do inciso II do art. 1º do Decreto nº 41.884/21 - DOE de 19.11.2021. Republicado por omissão gráfica no DOE de 23.11.2021 (Convênio ICMS 131/21). Efeitos a partir de 1º de janeiro de 2023.
+Efeitos a partir de 1º de janeiro de 2023.
 
 XCIX - as operações realizadas com os seguintes radiofármacos, radioisótopos e fármacos utilizados exclusivamente para radiomarcação empregados em procedimentos de medicina nuclear, realizadas no âmbito do Sistema Único de Saúde - SUS, observados os §§ 58 e 59 deste artigo (Convênio ICMS 131/21):
 
-ITEM
+| ITEM |  |  |  | RADIOFÁRMACOS, |  | NCM/SH |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | RADIOISÓTOPOS E FÁRMACOS |  |  |  |  |
+|  | 1 |  |  | Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F-PSMA, F18, NaF |  |  | 2844.40.90 |  |
+|  | Nova redação dada ao item 1 da tabela do inciso XCIX do art. 5º pelo inciso I |  |  |  |  |  |  |  |
+|  | do art. 1º do Decreto nº 43.781/23 - DOE de 08.06.2023. Republicado por |  |  |  |  |  |  |  |
+|  | incorreção no DOE de 13.06.2023 (Convênio ICMS 43/23). |  |  |  |  |  |  |  |
+|  | OBS: conforme disposto no art. 2º do Decreto nº 43.781/23, ficam |  |  |  |  |  |  |  |
+|  | convalidados os atos praticados com base na nova redação dada ao item 1 da |  |  |  |  |  |  |  |
+|  | tabela do inciso XCIX do art. 5º no período de 05.05.2023 até 08.06.2023. |  |  |  |  |  |  |  |
+|  | 1 |  |  | Agentes Radioativos Marcados com Fluor-18 |  | 2844.43.90 |  |  |
+|  |  |  |  | (18F): FDG, F-PSMA, F18, NaF |  |  |  |  |
+| 2 |  |  |  | Agentes Radioativos Marcados com Gálio-68 |  | 2844.40.90 |  |  |
+|  |  |  |  | (68Ga): Ga-PSMA, Ga-DOTA |  |  |  |  |
+| 3 |  |  |  | Agentes Radioativos Marcados com Lutécio- |  | 2844.40.90 |  |  |
+|  |  |  |  | 177 (177Lu): Lu-PSMA, Lu-DOTA |  |  |  |  |
+| 4 |  |  |  | Agentes Radioativos Marcados com Iodo-131 |  | 2844.40.30 |  |  |
+|  |  |  |  | (131l) |  |  |  |  |
+|  | 5 |  |  | Gerador de Tecnécio- 99m (99m-Tc) |  |  | 2844.40.10 |  |
+|  | 6 |  |  | Radio-223 (223Ra) |  |  | 2844.40.90 |  |
 
-RADIOFÁRMACOS, RADIOISÓTOPOS E FÁRMACOS
-
-Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F-PSMA, F18, NaF
-
-NCM/SH 2844.40.90
-
-Nova redação dada ao item 1 da tabela do inciso XCIX do art. 5º pelo inciso I do art. 1º do Decreto nº 43.781/23 - DOE de 08.06.2023. Republicado por incorreção no DOE de 13.06.2023 (Convênio ICMS 43/23). OBS: conforme disposto no art. 2º do Decreto nº 43.781/23, ficam convalidados os atos praticados com base na nova redação dada ao item 1 da tabela do inciso XCIX do art. 5º no período de 05.05.2023 até 08.06.2023. 1
-
-Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F-PSMA, F18, NaF
-
-2844.43.90
-
-Agentes Radioativos Marcados com Gálio-68 (68Ga): Ga-PSMA, Ga-DOTA
-
-2844.40.90
-
-Agentes Radioativos Marcados com Lutécio177 (177Lu): Lu-PSMA, Lu-DOTA
-
-2844.40.90
-
-Agentes Radioativos Marcados com Iodo-131 (131l)
-
-2844.40.30
-
-Gerador de Tecnécio99m (99m-Tc)
-
-2844.40.10
-
-Radio-223 (223Ra)
-
-2844.40.90
+56
 
 56
 
@@ -2254,45 +2243,27 @@ Prorrogado até 31.03.2022 o prazo do inciso XVIII do art. 6º pelo inciso I do 
 
 102
 
-Efeitos a partir de 1º de abril de 2021. Prorrogado até 30.04.2024 o prazo do inciso XVIII do art. 6º pelo inciso I do art. 1º do Decreto nº 41.947/21 - DOE de 27.11.2021 (Convênio ICMS 178/21). Prorrogado até 30.04.2026 o prazo do inciso XVIII do art. 6º pelo inciso I do art. 2º do Decreto nº 44.803/24 DOE de 05.03.2024 (Convênio ICMS 226/23).
+Efeitos a partir de 1º de abril de 2021. Prorrogado até 30.04.2024 o prazo do inciso XVIII do art. 6º pelo inciso I do art. 1º do Decreto nº 41.947/21 - DOE de 27.11.2021 (Convênio ICMS 178/21). Prorrogado até 30.04.2026 o prazo do inciso XVIII do art. 6º pelo inciso I do art. 2º do Decreto nº 44.803/24 - DOE de 05.03.2024 (Convênio ICMS 226/23).
 
-Prorrogado até 31.12.2026 o prazo do inciso XVIII do art. 6º pelo inciso I do art. 1º do Decreto nº 47.945/26 - DOE de 04.03.2026 (Convênio ICMS 21/26). DESCRIÇÃO DOS PRODUTOS
+Prorrogado até 31.12.2026 o prazo do inciso XVIII do art. 6º pelo inciso I do art. 1º do Decreto nº 47.945/26 - DOE de 04.03.2026 (Convênio ICMS 21/26).
 
-POSIÇÃO NBM/SH
+| DESCRIÇÃO DOS PRODUTOS | POSIÇÃO NBM/SH |
+| --- | --- |
+| 1. Da linha de imunohematologia Reagentes, painéis de hemácias e diluentes destinados à determinação dos grupos ou dos fatores sangüíneos pela técnica de Gel-Teste. | 3006.20.00 |
+| 2. Da linha de sorologia Reagentes para diagnósticos de enfermidades transmissíveis pela técnica ID-PaGIA. | 3822.00.00 |
 
-1. Da linha de imunohematologia Reagentes, painéis de hemácias e diluentes destinados à determinação dos grupos ou dos fatores sangüíneos pela técnica de Gel-Teste. 2. Da linha de sorologia Reagentes para diagnósticos de enfermidades transmissíveis pela técnica ID-PaGIA.
+Nova redação dada ao item 2 do inciso XVIII do art. 6º pelo art. 2º do Decreto nº 21.889/01 (DOE de 16.05.01).
 
-3006.20.00
+| 2. Da linha de sorologia Reagentes para diagnósticos de enfermidades transmissíveis pela técnica ID- PaGIA; Reagentes para diagnóstico de malária, em qualquer suporte. | 3822.00.00 3822.00.90 |  |
+| --- | --- | --- |
+| Nova redação dada ao item 2 do inciso XVIII do art. 6º pelo art. 2º do Decreto nº 24.300/03 - DOE de 15.08.03 (Convênio ICMS 55/03). |  |  |
 
-3822.00.00
+| 2. Da linha de sorologia Reagentes para diagnósticos de enfermidades transmissíveis pela técnica ID-PaGIA; Reagentes para diagnóstico de malária e leishmaniose pelas técnicas de Elisa, Imunocromatografia ou em qualquer suporte. | 3822.00.00 3822.00.90 |
+| --- | --- |
+| 3. Da linha de coagulação Reagentes para diagnósticos de coagulação pelas técnicas de Gel-Teste e ID-PaGIA. | 3006.20.00 |
+| 4. Equipamentos: a) centrífugas para diagnósticos em |  |
 
-Nova redação dada ao item 2 do inciso XVIII do art. 6º pelo art. 2º do Decreto nº 21.889/01 (DOE de 16.05.01). 2. Da linha de sorologia Reagentes para diagnósticos de enfermidades transmissíveis pela técnica ID-
-
-3822.00.00
-
-PaGIA; 3822.00.90 Reagentes para diagnóstico de malária, em qualquer suporte.
-
-Nova redação dada ao item 2 do inciso XVIII do art. 6º pelo art. 2º do Decreto nº 24.300/03 - DOE de 15.08.03 (Convênio ICMS 55/03). 2. Da linha de sorologia Reagentes para diagnósticos de enfermidades transmissíveis pela técnica ID-PaGIA;
-
-3822.00.00
-
-Reagentes para diagnóstico de malária e leishmaniose pelas técnicas de Elisa, Imunocromatografia ou em qualquer suporte.
-
-3822.00.90
-
-3. Da linha de coagulação Reagentes para diagnósticos de coagulação pelas técnicas de Gel-Teste e ID-PaGIA. 4. Equipamentos:
-
-a)
-
-centrífugas
-
-para 103
-
-diagnósticos
-
-em
-
-3006.20.00
+103
 
 imunohematologia / sorologia / coagulação pelas técnicas de GelTeste e ID-PaGIA;
 
@@ -2438,77 +2409,79 @@ XXI - até 31 de julho de 2007, as operações com os produtos a seguir indicado
 
 106
 
-de 26.09.07 (Convênio ICMS 106/07). Prorrogado até 31.10.07, o prazo do inciso XXI do art. 6º pelo inciso I do art. 2º do Decreto nº 28.706/07 - DOE de 27.10.07 (Convênio ICMS 117/07). Prorrogado até 31.12.07, o prazo do inciso XXI do art. 6º pelo inciso I do art. 1º do Decreto nº 28.780/07 - DOE de 15.11.07 (Convênio ICMS 124/07). Prorrogado até 30.04.08 o prazo do inciso XXI do art. 6º pelo inciso I do art. 5º do Decreto nº 29.030/08 - DOE de 29.01.08 - (Convênio ICMS 148/07). Prorrogado até 31.07.08, o prazo do inciso XXI do art. 6º pelo inciso I do art. 6º do Decreto nº 29.341/08 - DOE de 14.06.08 (Convênio ICMS 53/08). Prorrogado até 31.12.08 o prazo do inciso XXI do art. 6º pelo inciso I do art. 8º do Decreto nº 29.535/08 - DOE de 07.08.08 (Convênio ICMS 71/08). Prorrogado até 31.07.09 o prazo do inciso XXI do art. 6º pelo inciso I do art. 3º do Decreto nº 30.193/09 - DOE de 10.02.09 (Convênio ICMS 138/08). Prorrogado até 31.12.09 o prazo do inciso XXI do art. 6º pelo inciso I do art. 4º do Decreto nº 30.927/09 - DOE de 29.11.09 (Convênio ICMS 69/09). Prorrogado até 31.12.12 o prazo do inciso XXI do art. 6º pelo inciso I do art. 3º do Decreto nº 31.115/10 - DOE de 02.03.10 (Convênios ICMS 119/09 e 01/10).
+de 26.09.07 (Convênio ICMS 106/07).
 
-DISCRIMINAÇÃO
+Prorrogado até 31.10.07, o prazo do inciso XXI do art. 6º pelo inciso I do art. 2º do Decreto nº 28.706/07 - DOE de 27.10.07 (Convênio ICMS 117/07).
 
-CÓDIGO NBM/SH
+Prorrogado até 31.12.07, o prazo do inciso XXI do art. 6º pelo inciso I do art. 1º do Decreto nº 28.780/07 - DOE de 15.11.07 (Convênio ICMS 124/07).
 
-Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos 8412.80.00 Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP 8413.81.00 Aquecedores solares de água
+Prorrogado até 30.04.08 o prazo do inciso XXI do art. 6º pelo inciso I do art. 5º do Decreto nº 29.030/08 - DOE
 
-8419.19.10
+de 29.01.08 - (Convênio ICMS 148/07).
 
-Gerador fotovoltaico de potência não superior a 750W
+Prorrogado até 31.07.08, o prazo do inciso XXI do art. 6º pelo inciso I do art. 6º do Decreto nº 29.341/08 - DOE de 14.06.08 (Convênio ICMS 53/08).
 
-8501.31.20
+Prorrogado até 31.12.08 o prazo do inciso XXI do art. 6º pelo inciso I do art. 8º do Decreto nº 29.535/08 - DOE de 07.08.08 (Convênio ICMS 71/08).
 
-Gerador fotovoltaico de potência superior a 750W, mas não superior a 75Kw
+Prorrogado até 31.07.09 o prazo do inciso XXI do art. 6º pelo inciso I do art. 3º do Decreto nº 30.193/09 - DOE de 10.02.09 (Convênio ICMS 138/08).
 
-8501.32.20 Gerador fotovoltaico de potência superior a 75Kw, mas não superior a
+Prorrogado até 31.12.09 o prazo do inciso XXI do art. 6º pelo inciso I do art. 4º do Decreto nº 30.927/09 - DOE de 29.11.09 (Convênio ICMS 69/09).
 
-375Kw
+Prorrogado até 31.12.12 o prazo do inciso XXI do art. 6º pelo inciso I do art. 3º do Decreto nº 31.115/10 - DOE de 02.03.10 (Convênios ICMS 119/09 e 01/10).
 
-8501.33.20 Gerador fotovoltaico de potência superior a 375Kw
+| DISCRIMINAÇÃO | CÓDIGO NBM/SH |
+| --- | --- |
+| Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos | 8412.80.00 |
+| Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP | 8413.81.00 |
+| Aquecedores solares de água | 8419.19.10 |
+| Gerador fotovoltaico de potência não superior a 750W | 8501.31.20 |
+| Gerador fotovoltaico de potência superior a 750W, mas não superior a 75Kw | 8501.32.20 |
+| Gerador fotovoltaico de potência superior a 75Kw, mas não superior a 375Kw | 8501.33.20 |
+| Gerador fotovoltaico de potência superior a 375Kw | 8501.34.20 |
+| Aerogeradores de energia eólica | 8502.31.00 |
+| Células solares não montadas | 8541.40.16 |
+| Células solares em módulos ou painéis | 8541.40.32; |
+| Torre para suporte de gerador de energia eólica | 7308.20.00 |
 
-8501.34.20
+Nova redação dada ao inciso XXI do art. 6º pelo art. 1º do Decreto nº 31.271/10 (DOE de 12.05.10). XXI - até 31 de dezembro de 2012, as operações com os produtos a seguir indicados, classificados na posição ou código da Nomenclatura Comum do Mercosul –Sistema Harmonizado - NCM/SH, observado o disposto no § 21 (Convênios ICMS 101/97 e 19/10): Prorrogado até 31.12.15 o prazo do inciso XXI do art. 6º pelo art. 5º do Decreto nº 32.335/11 - DOE de 12.08.11 (Convênios ICMS 75/11). Efeitos a partir de 01.10.11.
 
-Aerogeradores de energia eólica
-
-8502.31.00
-
-Células solares não montadas
-
-8541.40.16
-
-Células solares em módulos ou painéis
-
-8541.40.32;
-
-Torre para suporte de gerador de energia eólica
-
-7308.20.00
-
-Nova redação dada ao inciso XXI do art. 6º pelo art. 1º do Decreto nº 31.271/10 (DOE de 12.05.10).
-
-XXI - até 31 de dezembro de 2012, as operações com os produtos a seguir indicados, classificados na posição ou código da Nomenclatura Comum do Mercosul –Sistema Harmonizado - NCM/SH, observado o disposto no § 21 (Convênios ICMS 101/97 e 19/10): Prorrogado até 31.12.15 o prazo do inciso XXI do art. 6º pelo art. 5º do Decreto nº 32.335/11 - DOE de 12.08.11 (Convênios ICMS 75/11). Efeitos a partir de 01.10.11.
-
-ITEM
-
-DISCRIMINAÇÃO
+| ITEM | DISCRIMINAÇÃO | CÓDIGO NBM/SH |
+| --- | --- | --- |
 
 107
 
-CÓDIGO NBM/SH
+| I | Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos | 8412.80.00 |
+| --- | --- | --- |
+| II | Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP | 8413.81.00 |
+| III | Aquecedores solares de água | 8419.19.10 |
+| IV | Gerador fotovoltaico de potência não superior a 750W | 8501.31.20 |
+| V | Gerador fotovoltaico de potência superior a 750W, mas não superior a 75Kw | 8501.32.20 |
+| VI | Gerador fotovoltaico de potência superior a 75Kw, mas não superior a 375Kw | 8501.33.20 |
+| VII | Gerador fotovoltaico de potência superior a 375Kw | 8501.34.20 |
+| VIII | Aerogeradores de energia eólica | 8502.31.00 |
+| IX | Células solares não montadas | 8541.40.16 |
+| X | Células solares em módulos ou painéis | 8541.40.32 |
+| XI | Torre para suporte de gerador de energia eólica | 7308.20.00 e 9406.00.99; |
+| Acrescentado o item XII ao inciso XXI do art. 6º pelo art. 3º do Decreto nº 32.022/11 (DOE de 24.02.11 Efeitos a partir de 01.02.11. |  |  |
+| XII | Pá de motor ou turbina eólica | 8412.90.90 (Convênio ICMS 187/10)”. |
+| Nova redação dada ao item XII do inciso XXI do art. 6º pelo inciso I do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) – Convênio ICMS 25/11 Efeitos a partir de 01.06.11 |  |  |
+| XII | Pá de motor ou turbina eólica | 8503.00.90 |
+| Acrescentado o item XIII ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 25/11 Efeitos a partir de 01.06.11 |  |  |
+| XIII | Partes e peças utilizadas exclusiva ou principalmente em aerogeradores | 8502.31.00 e 8503.00.90 |
+| Acrescentado o item XIV ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 11/11 Efeitos a partir de 01.06.11 |  |  |
+| XIV | Chapas de Aço | 7308.90.10 |
+| Acrescentado o item XV ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 11/11 Efeitos a partir de 01.06.11 |  |  |
+| XV | Cabos de Controle | 8544.49.00 |
+| Acrescentado o item XVI ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 11/11 Efeitos a partir de 01.06.11 |  |  |
+| XVI | Cabos de Potência | 8544.49.00 |
+| Acrescentado o item XVII ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 11/11 Efeitos a partir de 01.06.11 |  |  |
+| XVII | Anéis de Modelagem | 8479.89.99 |
 
-II
+Nova redação dada ao inciso XXI do art. 6º pelo inciso I do art. 1º do Decreto nº 35.023/14 - DOE de 29.05.14. (Convênios ICMS 101/97 e 10/14).
 
-Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de 8412.80.00 bombeamento de água e/ou moagem de grãos Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, 8413.81.00 com potência não superior a 2 HP
+Efeitos a partir de 01.06.14. XXI - até 31 de dezembro de 2021, as operações com os produtos a seguir indicados e respectivas classificações na Nomenclatura Comum do Mercosul - Sistema Harmonizado - NCM/SH, observado o disposto no § 21 (Convênios ICMS 101/97 e 10/14):
 
-III IV V VI VII VIII IX X XI
-
-Aquecedores solares de água Gerador fotovoltaico de potência não superior a 750W Gerador fotovoltaico de potência superior a 750W, mas não superior a 75Kw Gerador fotovoltaico de potência superior a 75Kw, mas não superior a 375Kw Gerador fotovoltaico de potência superior a 375Kw Aerogeradores de energia eólica Células solares não montadas Células solares em módulos ou painéis Torre para suporte de gerador de energia eólica
-
-Acrescentado o item XII ao inciso XXI do art. 6º pelo art. 3º do Decreto nº 32.022/11 (DOE de 24.02.11 partir de 01.02.11. XII Pá de motor ou turbina eólica
-
-8419.19.10 8501.31.20 8501.32.20 8501.33.20 8501.34.20 8502.31.00 8541.40.16 8541.40.32 7308.20.00 e 9406.00.99; Efeitos a
-
-8412.90.90 (Convênio ICMS 187/10)”. Nova redação dada ao item XII do inciso XXI do art. 6º pelo inciso I do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) – Convênio ICMS 25/11 Efeitos a partir de 01.06.11 XII Pá de motor ou turbina eólica 8503.00.90 Acrescentado o item XIII ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 25/11 Efeitos a partir de 01.06.11 XIII Partes e peças utilizadas exclusiva ou principalmente em aerogeradores 8502.31.00 e 8503.00.90 Acrescentado o item XIV ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 11/11 Efeitos a partir de 01.06.11 XIV Chapas de Aço 7308.90.10 Acrescentado o item XV ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 11/11 Efeitos a partir de 01.06.11 XV Cabos de Controle 8544.49.00 Acrescentado o item XVI ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 11/11 Efeitos a partir de 01.06.11 XVI Cabos de Potência 8544.49.00 Acrescentado o item XVII ao inciso XXI do art. 6º pelo inciso II do art. 3º do Decreto nº 32.138/11 (DOE de 12.05.11) - Convênio ICMS 11/11 Efeitos a partir de 01.06.11 XVII Anéis de Modelagem 8479.89.99
-
-Nova redação dada ao inciso XXI do art. 6º pelo inciso I do art. 1º do Decreto nº 35.023/14 - DOE de 29.05.14. (Convênios ICMS 101/97 e 10/14). Efeitos a partir de 01.06.14.
-
-XXI - até 31 de dezembro de 2021, as operações com os produtos a seguir indicados e respectivas classificações na Nomenclatura Comum do Mercosul - Sistema Harmonizado - NCM/SH, observado o disposto no § 21 (Convênios ICMS 101/97 e 10/14): Prorrogado até 31.12.28 o prazo do inciso XXI do “caput” do art. 6º pelo inciso III do art. 1º do Decreto nº 37.953/17 - DOE de 15.12.17 (Convênio ICMS 156/17).
-
-a) aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos - 8412.80.00;
+Prorrogado até 31.12.28 o prazo do inciso XXI do “caput” do art. 6º pelo inciso III do art. 1º do Decreto nº 37.953/17 - DOE de 15.12.17 (Convênio ICMS 156/17). a) aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos - 8412.80.00;
 
 b) bomba para líquidos, para uso em sistema de energia solar fotovoltaico em corrente contínua, com potência não superior a 2 HP - 8413.81.00;
 
@@ -3616,79 +3589,71 @@ X - nas saídas de frutas frescas de estabelecimento de produtor para estabeleci
 
 Nova redação dada ao inciso X do “caput” do art. 10 pela alínea “c” do inciso I do art. 1º do Decreto nº 37.536/17 - DOE de 03.08.17. 162
 
-X - nas saídas de frutas frescas de estabelecimento de produtor para estabelecimento industrial, localizado neste Estado, observado o § 18 deste artigo; Acrescentado o inciso XI ao art. 10 pelo art. 2º do Decreto nº 19.311/97 (DOE de 26.11.97).
+X - nas saídas de frutas frescas de estabelecimento de produtor para estabelecimento industrial, localizado neste Estado, observado o § 18 deste artigo;
 
-XI - nas operações internas entre produtores de aves e produtos resultantes de sua matança, observado o disposto no § 11 (Decreto nº 19.311/97); Acrescentado o inciso XII ao art. 10 pelo art. 2º do Decreto nº 21.148/00 (DOE de 05.07.00).
+Acrescentado o inciso XI ao art. 10 pelo art. 2º do Decreto nº 19.311/97 (DOE de 26.11.97). XI - nas operações internas entre produtores de aves e produtos resultantes de sua matança, observado o disposto no § 11 (Decreto nº 19.311/97);
 
-XII - nas saídas internas de algodão em pluma da usina de beneficiamento para estabelecimento industrial, como matéria-prima; Acrescentado o inciso XIII ao art. 10 pelo art. 2º do Decreto nº 23.527/02 (DOE de 30.10.02).
+Acrescentado o inciso XII ao art. 10 pelo art. 2º do Decreto nº 21.148/00 (DOE de 05.07.00). XII - nas saídas internas de algodão em pluma da usina de beneficiamento para estabelecimento industrial, como matéria-prima;
 
-XIII - nas operações internas com lagosta, camarão e pescado, realizadas entre produtores ou pescadores e estabelecimentos beneficiadores, industriais ou comerciais, para o momento em que acorrerem as saídas nas operações subseqüentes, observado o disposto no § 12; Acrescentado o inciso XIV ao art. 10 pelo art. 2º do Decreto nº 23.777/02 (DOE de 21.12.02).
+Acrescentado o inciso XIII ao art. 10 pelo art. 2º do Decreto nº 23.527/02 (DOE de 30.10.02). XIII - nas operações internas com lagosta, camarão e pescado, realizadas entre produtores ou pescadores e estabelecimentos beneficiadores, industriais ou comerciais, para o momento em que acorrerem as saídas nas operações subseqüentes, observado o disposto no § 12;
 
-XIV - nas operações com material de embalagem para fins de acondicionamento de produtos destinados, exclusivamente, a operações de exportação para o exterior, observado o disposto nos arts. 625 a 631 e no § 13 deste artigo; Acrescentado o inciso XV ao art. 10 pelo art. 1º do Decreto nº 24.975/04 (DOE de 31.03.04).
+Acrescentado o inciso XIV ao art. 10 pelo art. 2º do Decreto nº 23.777/02 (DOE de 21.12.02). XIV - nas operações com material de embalagem para fins de acondicionamento de produtos destinados, exclusivamente, a operações de exportação para o exterior, observado o disposto nos arts. 625 a 631 e no § 13 deste artigo;
 
-XV - nas importações do exterior do País dos produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias – Sistema Harmonizado – NBM/SH, destinados a estabelecimentos localizados neste Estado, onde sejam industrializados adubos simples e/ou compostos e fertilizantes, observado o disposto no § 14:
+Acrescentado o inciso XV ao art. 10 pelo art. 1º do Decreto nº 24.975/04 (DOE de 31.03.04). XV - nas importações do exterior do País dos produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias – Sistema Harmonizado – NBM/SH, destinados a estabelecimentos localizados neste Estado, onde sejam industrializados adubos simples e/ou compostos e fertilizantes, observado o disposto no § 14:
 
 Nova redação dada ao “caput” do inciso XV do art. 10 pelo art. 1º do Decreto nº 27.122/06 (DOE de 16.05.06).
 
-XV - nas importações do exterior do País dos produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, destinados a estabelecimentos industriais localizados neste Estado, observado o disposto no § 14: DISCRIMINAÇÃO Uréia Nitrato de amônio Nitrato de cálcio Sulfato de amônio
+XV - nas importações do exterior do País dos produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, destinados a estabelecimentos industriais localizados neste Estado, observado o disposto no § 14:
 
-CÓDIGO NBM/SH 3102.10.0200 3102.30.0000 2834.29.0300 3102.21.0000 163
+| DISCRIMINAÇÃO | CÓDIGO NBM/SH |
+| --- | --- |
+| Uréia | 3102.10.0200 |
+| Nitrato de amônio | 3102.30.0000 |
+| Nitrato de cálcio | 2834.29.0300 |
+| Sulfato de amônio | 3102.21.0000 |
 
-Fosfato natural bruto Superfosfato simples Superfosfato triplo MAP (Diidrogeno-ortofosfato de
+163
 
-2510.20.0000 3103.10.0100 3103.10.0200 3105.40.0000
+Fosfato natural bruto 2510.20.0000 Superfosfato simples 3103.10.0100 Superfosfato triplo 3103.10.0200 MAP (Diidrogeno-ortofosfato de amônio)
 
-Cloreto de potássio Enxofre
+3105.40.0000
 
-3104.20.0200 2503.10.0100.
+Cloreto de potássio 3104.20.0200 Enxofre 2503.10.0100. Acrescentado o inciso XVI ao art. 10 pelo art. 1º do Decreto nº 27.820/06 - DOE de 29.11.06 e 02.12.06. Revogado o inciso XVI do art. 10 pelo inciso I do art. 2º do Decreto nº 30.229/09 (DOE de 13.03.09). XVI – nas saídas internas de mel de abelha do produtor para a operação subseqüente realizada pelo estabelecimento adquirente, observado o disposto nos §§ 15 e 16.
 
-amônio)
+Acrescentado o inciso XVII ao art. 10 pelo art. 1º do Decreto nº 37.963/17 (DOE de 19.12.17). Revogado o inciso XVII do art. 10 pelo inciso I do art. 1º do Decreto nº 38.695/18 - DOE de 03.10.18.
 
-Acrescentado o inciso XVI ao art. 10 pelo art. 1º do Decreto nº 27.820/06 - DOE de 29.11.06 e 02.12.06.
+| XVII - nas operações de aquisição interestaduais relativamente ao diferencial de alíquota, e de importação de |  |  |  |
+| --- | --- | --- | --- |
+| máquinas, equipamentos e materiais sem similar nacional, indicados na tabela a seguir, destinados à captação, geração e transmissão |  |  |  |
+| de energia solar ou eólica, incorporados ao ativo permanente de estabelecimentos geradores de energia solar ou eólica, observados os |  |  |  |
+| §§ 20 a 23 (Convênio ICMS 109/14): |  |  |  |
+| ITEM | DESCRIÇÃO | NCM |  |
+| I | FIO-MÁQ.DENT./NERV./SUL./REL.OBTIDO – LAMINAGEM | 7213.10.00 |  |
+| II | BARRAS FERRO/AÇO,LAM.QUEN.DENT.P/LAMINAG. | 7214.20.00 |  |
+| III | OUTS.BARRAS,FERRO/AÇO OBTIDAS,ACAB.A FRIO | 7215.50.00 |  |
+| IV | TUBOS RÍGIDOS DE POLÍMEROS DE ETILENO | 3917.21.00 |  |
+| V | OUTRAS OBRAS DE FERRO OU AÇO | 7326.90.90 |  |
+| VI | OUTRAS OBRAS DE COBRE | 7419.99.90 |  |
+| VII | TORRES E PÓRTICOS,FER.FUND./AÇO EXC.9406 | 7308.20.00 |  |
+| VIII | OUTS.TRANÇAS,LINGAS,SEMELH.FER./AÇO Ñ ISOL. | 7312.90.00 |  |
+| IX | OUTRAS OBRAS MOLDADAS, DE AÇO | 7325.99.10 |  |
+| X | OUTS.TUBOS NÃO REFORÇADOS D/POLIPROPILENO | 3917.32.29 |  |
+| XI | ISOLADORES DE VIDRO,P/USO ELÉTRICOS | 8546.10.00 |  |
+| XII | OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914 | 3917.32.29 |  |
+| XIII | ISOLADORES DE VIDRO,P/USO ELÉTRICOS | 8546.10.00 |  |
+| XIV | OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914 |  | 3926.90.90 |
+| XV | OUTRAS OBRAS DE ALUMÍNIO |  | 7616.99.00 |
+| XVI | EQUIP.TERM./REP.FIB.ÓTICAS.VELOC.&gt;2,5GBITS/S. | 8517.62.52 |  |
+| XVII | TRANSFORMADOR.DIELÉTR.LÍQ.POT.&gt;650&lt;10.000KVA | 8504.22.00 |  |
+| XVIII | DISJUNT’ORES P/TENSÕES SUP.1000V,INF.A 72,5KV | 8535.21.00 |  |
 
-Revogado o inciso XVI do art. 10 pelo inciso I do art. 2º do Decreto nº 30.229/09 (DOE de 13.03.09).
-
-XVI – nas saídas internas de mel de abelha do produtor para a operação subseqüente realizada pelo estabelecimento adquirente, observado o disposto nos §§ 15 e 16. Acrescentado o inciso XVII ao art. 10 pelo art. 1º do Decreto nº 37.963/17 (DOE de 19.12.17).
-
-Revogado o inciso XVII do art. 10 pelo inciso I do art. 1º do Decreto nº 38.695/18 - DOE de 03.10.18.
-
-XVII - nas operações de aquisição interestaduais relativamente ao diferencial de alíquota, e de importação de máquinas, equipamentos e materiais sem similar nacional, indicados na tabela a seguir, destinados à captação, geração e transmissão de energia solar ou eólica, incorporados ao ativo permanente de estabelecimentos geradores de energia solar ou eólica, observados os
-
-§§ 20 a 23 (Convênio ICMS 109/14):
-
-ITEM
-
-DESCRIÇÃO FIO-MÁQ.DENT./NERV./SUL./REL.OBTIDO – LAMINAGEM
-
-NCM
-
-II III IV V VI VII VIII IX X XI XII XIII XIV
-
-BARRAS FERRO/AÇO,LAM.QUEN.DENT.P/LAMINAG. OUTS.BARRAS,FERRO/AÇO OBTIDAS,ACAB.A FRIO TUBOS RÍGIDOS DE POLÍMEROS DE ETILENO OUTRAS OBRAS DE FERRO OU AÇO OUTRAS OBRAS DE COBRE TORRES E PÓRTICOS,FER.FUND./AÇO EXC.9406 OUTS.TRANÇAS,LINGAS,SEMELH.FER./AÇO Ñ ISOL. OUTRAS OBRAS MOLDADAS, DE AÇO OUTS.TUBOS NÃO REFORÇADOS D/POLIPROPILENO ISOLADORES DE VIDRO,P/USO ELÉTRICOS OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914 ISOLADORES DE VIDRO,P/USO ELÉTRICOS OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914
-
-7213.10.00 7214.20.00 7215.50.00 3917.21.00 7326.90.90 7419.99.90 7308.20.00 7312.90.00 7325.99.10 3917.32.29 8546.10.00 3917.32.29 8546.10.00 3926.90.90
-
-XV
-
-OUTRAS OBRAS DE ALUMÍNIO
-
-7616.99.00
-
-XVI XVII XVIII
-
-EQUIP.TERM./REP.FIB.ÓTICAS.VELOC.>2,5GBITS/S. TRANSFORMADOR.DIELÉTR.LÍQ.POT.>650<10.000KVA DISJUNT’ORES P/TENSÕES SUP.1000V,INF.A 72,5KV
-
-8517.62.52 8504.22.00 8535.21.00
-
-Acrescentado o inciso XVIII ao “caput” do art. 10 pelo inciso II do art. 1º do Decreto nº 39.436/19 - DOE de 11.09.19.
-
-XVIII - nas aquisições em outra unidade da federação e na importação de bens, produtos, ou seus similares, não industrializados e/ou não produzidos neste Estado, destinados ao ativo imobilizado, uso ou consumo, na fase de implantação dos estabelecimentos comerciais para o momento em que ocorrer, quando aplicável, as seguintes hipóteses, sem prejuízo do disposto nos
-
-§§ 24 a 27 deste artigo:
+Acrescentado o inciso XVIII ao “caput” do art. 10 pelo inciso II do art. 1º do Decreto nº 39.436/19 - DOE de 11.09.19. XVIII - nas aquisições em outra unidade da federação e na importação de bens, produtos, ou seus similares, não industrializados e/ou não produzidos neste Estado, destinados ao ativo imobilizado, uso ou consumo, na fase de implantação dos estabelecimentos comerciais para o momento em que ocorrer, quando aplicável, as seguintes hipóteses, sem prejuízo do disposto nos §§ 24 a 27 deste artigo:
 
 Nova redação dada ao “caput” do inciso XVIII do art. 10 pelo art. 1º do Decreto nº 45.980/24 - DOE de 10.12.2024.
 
-XVIII - nas aquisições em outra unidade da federação e na importação de bens, produtos, ou seus similares, não industrializados e/ou não 164
+XVIII - nas aquisições em outra unidade da federação e na importação de bens, produtos, ou seus similares, não industrializados e/ou não
+
+164
 
 produzidos neste Estado, destinados ao ativo imobilizado, uso ou consumo, na fase de implantação dos estabelecimentos comerciais para o momento em que ocorrer, quando aplicável, as seguintes hipóteses, sem prejuízo do disposto nos §§ 24 a 28 deste artigo:
 

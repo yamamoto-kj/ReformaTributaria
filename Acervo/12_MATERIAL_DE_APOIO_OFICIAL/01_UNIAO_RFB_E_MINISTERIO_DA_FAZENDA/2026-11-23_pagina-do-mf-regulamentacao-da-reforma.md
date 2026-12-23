@@ -55,6 +55,23 @@ Confira a agenda de reuniões
 
 ### Instâncias do PAT-RTC
 
+<!-- figura ab26be847095 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: slide PAT-RTC, diálogo com sociedade civil e órgãos de governo
+>
+> **PAT-RTC | Diálogo com sociedade civil e órgãos de governo**
+>
+> Todas as instâncias do PAT-RTC poderão convidar participantes de órgãos e entidades, públicos e privados, e especialistas para contribuir para a discussão de assuntos específicos.
+>
+> Cooperação com outras instâncias já constituídas:
+> - Grupo de Trabalho "Procuradorias na Reforma Tributária" (Portaria AGU 112/2023)
+> - Grupo de Trabalho Interinstitucional (GTI), Portaria CGIT 1/2023 - ENAT
+> - Subgrupos de trabalho da Cotepe/Confaz, Ato COTEPE/ICMS 1842023 [?]
+>
+> Ministério da Fazenda, Governo Federal.
+
 Rejeitar
 
 Fale Agora

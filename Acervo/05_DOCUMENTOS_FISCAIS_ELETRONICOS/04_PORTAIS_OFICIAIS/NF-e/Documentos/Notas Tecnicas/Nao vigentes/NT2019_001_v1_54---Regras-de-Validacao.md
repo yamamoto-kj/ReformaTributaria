@@ -1,11 +1,11 @@
 # NT2019_001_v1_54---Regras-de-Validacao
 
-> Conversão automática do PDF original `NT2019_001_v1_54---Regras-de-Validacao.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT2019_001_v1_54---Regras-de-Validacao.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Sistema Nota Fiscal Eletrônica  Nota Técnica 2019.001
+Sistema Nota Fiscal Eletrônica Nota Técnica 2019.001
 
 Criação e Atualização de Regras de Validação
 
@@ -14,7 +14,7 @@ Versão 1.54 – Dezembro de 2023
 
 <!-- página 2 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 Sumário Controle de Versões ............................................................................................................................ 4
 
@@ -34,9 +34,9 @@ Histórico de Alterações / Cronograma ........................................
 
 1.6 Criação de Novo Valor para o Campo N18 ............................................................................. 6
 
-1.7 Comentários Sobre o Código de Benefício Fiscal ................................................................... 6
+~~1.7 Comentários Sobre o Código de Benefício Fiscal~~ ................................................................... 6
 
-1.8 Novas Datas de Vigência para Algumas Regras de Validação ................................................ 7
+~~1.8 Novas Datas de Vigência para Algumas Regras de Validação~~ ................................................ 7
 
 1.9 Criação da Regra de Validação N12-98 .................................................................................. 7
 
@@ -44,15 +44,15 @@ Histórico de Alterações / Cronograma ........................................
 
 1.11 Quadro com datas de ativação das RV, respectivas exceções e possíveis modelos para UF que ativaram/estão ativando tais RV ............................................................................................. 8
 
-1.12  Prorrogação de implantação em Produção .......................................................................... 8
+1.12 Prorrogação de implantação em Produção .......................................................................... 8
 
-1.13  Publicidade das Tabelas cBenef x CST................................................................................ 8
+1.13 Publicidade das Tabelas cBenef x CST................................................................................ 8
 
-1.14  Exceção na Regra de Validação N12-98 .............................................................................. 8
+1.14 Exceção na Regra de Validação N12-98 .............................................................................. 8
 
-1.15  Alteração na Regra de Validação N28-20 ............................................................................ 9
+1.15 Alteração na Regra de Validação N28-20 ............................................................................ 9
 
-1.16  Ativação da Regra de Validação N12-98 para o Distrito Federal .......................................... 9
+1.16 Ativação da Regra de Validação N12-98 para o Distrito Federal .......................................... 9
 
 1.17 Ativação das Regras de Validação N12-85, N12-86, N12-90, N12-94, N12-97 e N12-98 para Goiás ............................................................................................................................................ 9
 
@@ -64,9 +64,9 @@ Histórico de Alterações / Cronograma ........................................
 | --- | --- |
 | regras de validação N12-85, N12-86, N12-90 (GO), N12-94 e N12-97 (GO) | ................................ 9 |
 
-1.21  Inclusão da Regra de Validação I08-171 .............................................................................. 9
+1.21 Inclusão da Regra de Validação I08-171 .............................................................................. 9
 
-1.22  Inclusão da obrigatoriedade para Santa Catarina ................................................................. 9
+1.22 Inclusão da obrigatoriedade para Santa Catarina ................................................................. 9
 
 2 Detalhamento das Validações ..................................................................................................... 10
 
@@ -86,10 +86,11 @@ Histórico de Alterações / Cronograma ........................................
 
 Página 2 / 28
 
+> **Riscado no original (texto retirado nesta versão):** 1.7 Comentários Sobre o Código de Benefício Fiscal · 1.8 Novas Datas de Vigência para Algumas Regras de Validação
 
 <!-- página 3 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 3.6.1 Datas, Exceções e Modelos para Regras de Validação: N12-85, N12-86, N12-90, N12-94, N12-97, N12-98 .......................................................................................................................... 23
 
@@ -130,7 +131,7 @@ Página 3 / 28
 
 <!-- página 4 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 Controle de Versões
 
@@ -166,7 +167,7 @@ Página 4 / 28
 
 <!-- página 5 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 Histórico de Alterações / Cronograma
 
@@ -174,17 +175,17 @@ Histórico de Alterações / Cronograma
 | --- | --- | --- | --- | --- |
 | Versão | Histórico de atualizações |  |  |  |
 |  |  | Teste |  | Produção |
-| • Alteração da data de ativação em produção para NF-e, pelo DF, das regras de validação N12-85, N12-86 e N12-94 05/10/2020 04/09/2023 • Alteração da data de ativação em produção para NF-e, por Goiás, 01/10/2022 01/07/2023 das regras de validação N12-85, N12-86, N12-90, N12-94, N1297 e N12-98 1.54 • Incluída a RV I08-171 para rejeitar a NF-e com CFOP de aquisição 12/01/2024 01/04/2024 ou prestações de serviço que estão fora do campo de incidência do ICMS, dentro do grupo de tributação do ICMS (CFOP 1.933, 2.933, 5.933 e 6.933) • Inclusão da obrigatoriedade para Santa Catarina. | • Alteração da data de ativação em produção para NF-e, pelo DF, das |  |  |  |
+| 1.54 regras de validação N12-85, N12-86 e N12-94 • Alteração da data de ativação em produção para NF-e, por Goiás, das regras de validação N12-85, N12-86, N12-90, N12-94, N1297 e N12-98 • • Inclusão da obrigatoriedade para Santa Catarina. 05/10/2020 01/10/2022 12/01/2024 04/09/2023 01/07/2023 01/04/2024 | • Alteração da data de ativação em produção para NF-e, pelo DF, das |  |  |  |
 |  | • Alteração da data de ativação em produção para NF-e, pelo DF, das |  |  |  |
 | 1.53 |  |  | 05/10/2020 | 01/03/2023 |
 |  | regras de validação N12-85, N12-86 e N12-94 |  |  |  |
-| • GO ativará as regras de validações N12-85, N12-86, N12-90, N12- 94, N1297 e N12-98 1.52 • Correção do texto relativo a ativação da regra de validação do DF na 01/10/2022 01/01/2023 versão 1.51 • DF ativará as regras de validações N12-85, N12-86 e N12-94 |  |  |  |  |
+| 1.52 • GO ativará as regras de validações N12-85, N12-86, N12-90, N12- 94, N1297 e N12-98 • Correção do texto relativo a ativação da regra de validação do DF na versão 1.51 • DF ativará as regras de validações N12-85, N12-86 e N12-94 01/10/2022 01/01/2023 |  |  |  |  |
 |  | • DF ativará a regra de validação N12-98 |  |  |  |
 |  | • Inclusão de novos CFOP na regra de validação N28-20. Como |  |  |  |
 | 1.51 | EXCEÇÃO, a alteração nessa regra entrará em homologação e | 05/10/2020 02/11/2020 |  |  |
 |  | produção no dia 28/9/2020. |  |  |  |
 |  | • Alteração do texto da N12-86 |  |  |  |
-| • Prorroga a implantação em Produção • Informa como e onde serão publicadas as tabelas de cBenef x CST 1.50 de cada UF (na data de publicação desta versão da NT) 16/03/2020 10/08/2020 • Adiciona exceção à RV N12-98, informando que não se aplica ao Simples Nacional |  |  |  |  |
+| 1.50 • Prorroga a implantação em Produção • Informa como e onde serão publicadas as tabelas de cBenef x CST de cada UF (na data de publicação desta versão da NT) • Adiciona exceção à RV N12-98, informando que não se aplica ao Simples Nacional 16/03/2020 10/08/2020 |  |  |  |  |
 |  | • Modifica a RV N12-94 para deixar mais específica a rejeição, criando |  |  |  |
 |  | assim a RV N12-98 com sua respectiva rejeição |  |  |  |
 |  | • Adiciona as exceções e modelos para as RV N12-85, N12-86, N12- |  |  |  |
@@ -192,26 +193,26 @@ Histórico de Alterações / Cronograma
 |  | • Informa as Exceções e Datas aplicáveis as UF que ativaram as RV |  |  |  |
 |  | N12-85, N12-86, N12-90, N12-94 e N12-97; e que ativarão a N12-98 |  |  |  |
 |  | • Retira o modelo 65 da validação da RV B03-10 |  |  |  |
-| • Informados os locais de publicação das tabelas de códigos de benefícios fiscais e de regras de validação opcionais por unidade 1.30 Ver item 1.8 federada • Novas datas de vigência para algumas regras de validação |  |  |  |  |
+| 1.30 • Informados os locais de publicação das tabelas de códigos de benefícios fiscais e de regras de validação opcionais por unidade federada • Novas datas de vigência para algumas regras de validação Ver item 1.8 |  |  |  |  |
 |  | • Remoção da Regra 1C03-10 |  |  |  |
 |  | • Correção na Descrição da Regra de Validação N12-90 |  |  |  |
 | 1.20 |  | Até 26/08/2019 02/09/2019 |  |  |
 |  | • Torna facultativas as regras N18-10 e N18-20 |  |  |  |
 |  | • Criado novo Valor para o Campo N18 |  |  |  |
-| • Criação/Alteração de regras de validação referentes a CST e a Código de Benefício Fiscal, corrigindo algumas regras da versão anterior. 1.10 Até 22/07/2019 02/09/2019 • Criação de regra de validação correspondente rejeição 927, para informar os números dos itens em ordem sequencial. |  |  |  |  |
+| 1.10 • Criação/Alteração de regras de validação referentes a CST e a Código de Benefício Fiscal, corrigindo algumas regras da versão anterior. • Criação de regra de validação correspondente rejeição 927, para informar os números dos itens em ordem sequencial. Até 22/07/2019 02/09/2019 |  |  |  |  |
 
 | Incluída a RV I08-171 para rejeitar a NF-e com CFOP de aquisição |  |
 | --- | --- |
 | ou prestações de serviço que estão fora do campo de incidência do |  |
 | ICMS, dentro do grupo de tributação do ICMS (CFOP 1.933, 2.933, |  |
-| 5.933 e 6.933 | ) |
+| 5.933 e 6.933) |  |
 
 Página 5 / 28
 
 
 <!-- página 6 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 | • Define que a regra de validação referente ao valor máximo da base de cálculo é por modelo de DF-e. |  |  |
 | --- | --- | --- |
@@ -237,18 +238,19 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 
 A tag modBCST passa a aceitar a opção “6=Valor da Operação”.
 
-1.7 Comentários Sobre o Código de Benefício Fiscal O código de benefício fiscal (tag: cBenef), por tratar de situações particulares de cada unidade federada, tem sua definição também especificada pelas UF que o utilizam.  Estas definições constam de tabela publicada no Portal Nacional da NF-e, na área “Diversos” da aba
+~~1.7 Comentários Sobre o Código de Benefício Fiscal~~ ~~O código de benefício fiscal (tag: cBenef), por tratar de situações particulares de cada unidade~~ ~~federada, tem sua definição também especificada pelas UF que o utilizam.~~ ~~Estas definições constam de tabela publicada no Portal Nacional da NF-e, na área “Diversos” da aba~~
 
 Página 6 / 28
 
+> **Riscado no original (texto retirado nesta versão):** 1.7 Comentários Sobre o Código de Benefício Fiscal · O código de benefício fiscal (tag: cBenef), por tratar de situações particulares de cada unidade · federada, tem sua definição também especificada pelas UF que o utilizam. · Estas definições constam de tabela publicada no Portal Nacional da NF-e, na área “Diversos” da aba
 
 <!-- página 7 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-“Documentos”.
+~~“Documentos”.~~
 
-Esta tabela tem sofrido atualizações com frequência maior do que a desejável, em virtude do fato que o uso dos códigos pelas empresas no ambiente de homologação tem evidenciado a necessidade de ações de correção de natureza emergencial por parte das Administrações Tributárias envolvidas. É esperado que em futuro próximo a tabela tenha a estabilidade necessária.     1.8 Novas Datas de Vigência para Algumas Regras de Validação Em função de necessidades ditadas pelas legislações de algumas unidades federadas, e atendendo a pleitos de contribuintes e de entidades associativas, as datas de início de exigência das regras de validação N12-85, N12-86, N12-90, N12-94 e N12-97 obedecerão ao disposto na tabela a seguir:
+~~Esta tabela tem sofrido atualizações com frequência maior do que a desejável, em virtude do fato que~~ ~~o uso dos códigos pelas empresas no ambiente de homologação tem evidenciado a necessidade de~~ ~~ações de correção de natureza emergencial por parte das Administrações Tributárias envolvidas. É~~ ~~esperado que em futuro próximo a tabela tenha a estabilidade necessária.~~ ~~1.8 Novas Datas de Vigência para Algumas Regras de Validação~~ ~~Em função de necessidades ditadas pelas legislações de algumas unidades federadas, e atendendo a~~ ~~pleitos de contribuintes e de entidades associativas, as datas de início de exigência das regras de~~ ~~validação N12-85, N12-86, N12-90, N12-94 e N12-97 obedecerão ao disposto na tabela a seguir:~~
 
 | UF | Regra de validação |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -257,43 +259,46 @@ Esta tabela tem sofrido atualizações com frequência maior do que a desejável
 | PR | (1) | (1) | (*) | (2) | (1) |
 | RJ | (2) | (2) | (2) | (2) | (2) |
 | RS | (2) | (2) | (2) | (2) | (2) |
-| demais UF | (*) | (*) | (*) | (*) | (*) |
+| ~~demais UF~~ | (*) | (*) | (*) | (*) | (*) |
 
-(*) Regra de validação não será aplicada
+~~Onde a respectiva data de início de vigência corresponde a:~~
 
-(1) Aplicação a partir de 02/09/2019 (2) Aplicação a partir de 01/10/2019 (3) Aplicação a partir de 01/01/2020  As datas aqui definidas, juntamente com todas as demais informações a respeito das regras de validação opcionais por UF, podem ser consultadas em tabela publicada no Portal Nacional da NFCe, na área “Regras de Validação” da aba “Desenvolvedor”.  Para contribuintes estabelecidos no estado do Rio Grande do Sul, no caso das regras N12-85, N1286 e N12-94, o ambiente de autorização em produção, até 31/3/2020, e o ambiente de autorização em homologação até 09/2/2020, aceitarão três situações para o campo cBenef:
+~~(*) Regra de validação não será aplicada~~
 
-• NULO (sem preenchimento do campo); • com a descrição "SEM CBENEF"; ou • com o código do benefício; neste último caso, é realizada a devida validação de compatibilidade com o CST informado.
+~~(1) Aplicação a partir de 02/09/2019~~ ~~(2) Aplicação a partir de 01/10/2019~~ ~~(3) Aplicação a partir de 01/01/2020~~ ~~As datas aqui definidas, juntamente com todas as demais informações a respeito das regras de~~ ~~validação opcionais por UF, podem ser consultadas em tabela publicada no Portal Nacional da NFCe,~~ ~~na área “Regras de Validação” da aba “Desenvolvedor”.~~ ~~Para contribuintes estabelecidos no estado do Rio Grande do Sul, no caso das regras N12-85, N1286~~ ~~e N12-94, o ambiente de autorização em produção, até 31/3/2020, e o ambiente de autorização em~~ ~~homologação até 09/2/2020, aceitarão três situações para o campo cBenef:~~
+
+• ~~NULO (sem preenchimento do campo);~~ • ~~com a descrição "SEM CBENEF"; ou~~ • ~~com o código do benefício; neste último caso, é realizada a devida validação de compatibilidade~~ ~~com o CST informado.~~
 
 1.9 Criação da Regra de Validação N12-98 Criada a Regra de Validação N12-98 a ser ativada a partir de 11/05/2020 em produção, verificando a existência e a vigência do cBenef. Assim, a RV N12-94, a partir dessa data, passará a verificar apenas se o cBenef é compatível com o CST. Essa nova regra permite que determinada UF possa validar apenas a existência do cBenef, caso não opte por validar a compatibilidade com o CST. A criação da RV N12-98 não traz impacto para os sistemas emissores que já estão preparados para a validação da RV N12-94, salvo o possível tratamento da mensagem da rejeição.
 
 Página 7 / 28
 
+> **Riscado no original (texto retirado nesta versão):** “Documentos”. · Esta tabela tem sofrido atualizações com frequência maior do que a desejável, em virtude do fato que · o uso dos códigos pelas empresas no ambiente de homologação tem evidenciado a necessidade de · ações de correção de natureza emergencial por parte das Administrações Tributárias envolvidas. É · esperado que em futuro próximo a tabela tenha a estabilidade necessária. · 1.8 Novas Datas de Vigência para Algumas Regras de Validação · Em função de necessidades ditadas pelas legislações de algumas unidades federadas, e atendendo a · pleitos de contribuintes e de entidades associativas, as datas de início de exigência das regras de · validação N12-85, N12-86, N12-90, N12-94 e N12-97 obedecerão ao disposto na tabela a seguir: · UF · Regra de validação · N12-85 · N12-86 · N12-90 · N12-94 · N12-97 · MT · (3) · (3) · (2) · (3) · PR · (1) · (1) · (2) · (1) · RJ · (2) · (2) · (2) · (2) · (2) · RS · (2) · (2) · (2) · (2) · (2) · demais UF · Onde a respectiva data de início de vigência corresponde a: · (*) Regra de validação não será aplicada · (1) Aplicação a partir de 02/09/2019 · (2) Aplicação a partir de 01/10/2019 · (3) Aplicação a partir de 01/01/2020 · As datas aqui definidas, juntamente com todas as demais informações a respeito das regras de · validação opcionais por UF, podem ser consultadas em tabela publicada no Portal Nacional da NFCe, · na área “Regras de Validação” da aba “Desenvolvedor”. · Para contribuintes estabelecidos no estado do Rio Grande do Sul, no caso das regras N12-85, N1286 · e N12-94, o ambiente de autorização em produção, até 31/3/2020, e o ambiente de autorização em · homologação até 09/2/2020, aceitarão três situações para o campo cBenef: · NULO (sem preenchimento do campo); · com a descrição "SEM CBENEF"; ou · com o código do benefício; neste último caso, é realizada a devida validação de compatibilidade · com o CST informado.
 
 <!-- página 8 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 1.10 Criação de Exceções para as Regras de Validação N12-85, N12-86, N1290, N12-94, N12-97 e N12-98 Trata-se de exceções que já haviam sido criadas e implementadas, tendo sido comunicadas por meio de aviso disponibilizado no Portal Nacional da NF-e.
 
 1.11 Quadro com datas de ativação das RV, respectivas exceções e possíveis modelos para UF que ativaram/estão ativando tais RV Quadro já disponibilizado no Portal da NF-e. A única diferença é a indicação das opções de modelos (55; 65; ou 55/65). Tal quadro demonstra quais UF estão ativando as RV, bem como as exceções aplicadas e os modelos que de DF-e (55 e 65) em que se aplicam a tais RV.
 
-1.12  Prorrogação de implantação em Produção A pedido das empresas de sistemas, em decorrência da COVID-19, fica prorrogada a implantação em produção das alterações realizadas na versão 1.40 para 10/8/2020.  Observação 1: a Regra de Validação N12-98 (que passará a verificar a existência e a validade do cBenef) já está em homologação, tendo sua produção para 10/8/2020.  Observação 2: a Regra de Validação N12-94, em produção, continua verificando: existência e validade do cBenef, bem como sua a compatibilidade com o CST. Em 10/8/2020, verificará apenas a compatibilidade com o CST.  Observação 3: Datas, Exceções e Modelos para Regras de Validação: N12-85, N12-86, N12-90, N1294, N12-97, que já tinham sido informadas por aviso no Portal da NF-e e trazidas para a versão 1.40 já estão em produção.
+1.12 Prorrogação de implantação em Produção A pedido das empresas de sistemas, em decorrência da COVID-19, fica prorrogada a implantação em produção das alterações realizadas na versão 1.40 para 10/8/2020. Observação 1: a Regra de Validação N12-98 (que passará a verificar a existência e a validade do cBenef) já está em homologação, tendo sua produção para 10/8/2020. Observação 2: a Regra de Validação N12-94, em produção, continua verificando: existência e validade do cBenef, bem como sua a compatibilidade com o CST. Em 10/8/2020, verificará apenas a compatibilidade com o CST. Observação 3: Datas, Exceções e Modelos para Regras de Validação: N12-85, N12-86, N12-90, N1294, N12-97, que já tinham sido informadas por aviso no Portal da NF-e e trazidas para a versão 1.40 já estão em produção.
 
-1.13  Publicidade das Tabelas cBenef x CST  O código de benefício fiscal (tag: cBenef), por tratar de situações particulares de cada unidade federada, tem sua definição também especificada pelas UF que o utilizam.  Considerando a necessidade de atualizações constantes que virão durante e depois da COVID-19 e a existência de apenas três UF que utilizam essa tabela e respectivas Regras de Validação, as Secretarias de Fazenda dos Estados do Paraná, Rio de Janeiro e Rio Grande do Sul disponibilizarão endereços eletrônicos em suas páginas contendo as respectivas tabelas para download, a partir da data de publicação dessa versão 1.50 desta NT.
+1.13 Publicidade das Tabelas cBenef x CST O código de benefício fiscal (tag: cBenef), por tratar de situações particulares de cada unidade federada, tem sua definição também especificada pelas UF que o utilizam. Considerando a necessidade de atualizações constantes que virão durante e depois da COVID-19 e a existência de apenas três UF que utilizam essa tabela e respectivas Regras de Validação, as Secretarias de Fazenda dos Estados do Paraná, Rio de Janeiro e Rio Grande do Sul disponibilizarão endereços eletrônicos em suas páginas contendo as respectivas tabelas para download, a partir da data de publicação dessa versão 1.50 desta NT.
 
-1.14  Exceção na Regra de Validação N12-98 Depois de criada a Regra de Validação N12-98, verificou-se a necessidade de explicitar que tal Regra não se aplica às empresas do Simples Nacional. Nas RV que explicitam o termo CST, não há necessidade de colocar essa exceção, visto que empresas do Simples Nacional utilizam CSOSN.
+1.14 Exceção na Regra de Validação N12-98 Depois de criada a Regra de Validação N12-98, verificou-se a necessidade de explicitar que tal Regra não se aplica às empresas do Simples Nacional. Nas RV que explicitam o termo CST, não há necessidade de colocar essa exceção, visto que empresas do Simples Nacional utilizam CSOSN.
 
 Página 8 / 28
 
 
 <!-- página 9 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-1.15  Alteração na Regra de Validação N28-20  Alterada a Regra de Validação N28-20, incluindo os CFOP 6.905 e 6.923, para serem utilizados nas operações isentas destinadas à Zona Franca de Manaus. É uma EXCEÇÃO às datas previstas nesta NT; assim, a alteração dessa regra de validação entrará em homologação e produção no dia 28/9/2020.
+1.15 Alteração na Regra de Validação N28-20 Alterada a Regra de Validação N28-20, incluindo os CFOP 6.905 e 6.923, para serem utilizados nas operações isentas destinadas à Zona Franca de Manaus. É uma EXCEÇÃO às datas previstas nesta NT; assim, a alteração dessa regra de validação entrará em homologação e produção no dia 28/9/2020.
 
-1.16  Ativação da Regra de Validação N12-98 para o Distrito Federal Conforme legislação interna o Distrito Federal ativará a regra de validação N12-98.
+1.16 Ativação da Regra de Validação N12-98 para o Distrito Federal Conforme legislação interna o Distrito Federal ativará a regra de validação N12-98.
 
 1.17 Ativação das Regras de Validação N12-85, N12-86, N12-90, N12-94, N12-97 e N12-98 para Goiás
 
@@ -303,10 +308,14 @@ Conforme legislação interna o Estado de Goiás ativará as regras de validaç�
 
 1.19 Alteração da data de ativação em produção para NF-e, pelo Distrito Federal, das regras de validação N12-85, N12-86 e N12-94 Alterada a data de ativação em produção das regras de validação N12-85, N12-86 e N12-94 para NF– e. A nova data está estabelecida no item 3.6.1, opção D6
 
+1.20 Alteração da data de ativação em produção para NF-e, pelo Distrito Federal e Goiás, das regras de validação N12-85, N12-86, N12-90 (GO), N12-94 e N12-97 (GO)
+
 | Alteradas as datas de ativação em produção das regras de validação N12-85, N12-86, N12-90 (GO), |  |
 | --- | --- |
 | N12-94 e N12-97 (GO) para NF-e. As novas datas estão estabelecidas nos itens 3.6.1, opções D5 e |  |
 | D6 |  |
+
+1.21 Inclusão da Regra de Validação I08-171 Incluída regra de validação para NF-e, vedando o uso de CFOPs específicos no grupo de tributação do ICMS (tag:imposto/ICMS). 1.22 Inclusão da obrigatoriedade para Santa Catarina
 
 Incluída a obrigatoriedade de preenchimento do código de benefício fiscal e valor desonerado para Santa Catarina conforme legislação interna do estado.
 
@@ -315,7 +324,7 @@ Página 9 / 28
 
 <!-- página 10 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 2 Detalhamento das Validações • Grupo B. Identificação da NF-e: criada a Regra de Validação B03-10, para dificultar a utilização de um código de segurança fraco. • Grupo BA. Documento Referenciado:
 
@@ -333,15 +342,15 @@ identificação de estrangeiro para o destinatário. o criada a Regra de Valida�
 
 consumidor final” quando se indica que a operação é destinada a não contribuinte.
 
-• Detalhamento Produtos e Serviços: criada a Regra de Validação H02-10, com o objetivo de informar os números do item em ordem sequencial. • Grupo I. Produtos e Serviços da NF-e: criadas regras de validação tornando obrigatória a informação do Motivo da Desoneração e do Valor do ICMS desonerado, caso seja informado o Código do Benefício Fiscal:
+• Detalhamento Produtos e Serviços: criada a Regra de Validação H02-10, com o objetivo de informar os números do item em ordem sequencial. • ~~Grupo I. Produtos e Serviços da NF-e: criadas regras de validação tornando obrigatória a~~ ~~informação do Motivo da Desoneração e do Valor do ICMS desonerado, caso seja informado o~~ ~~Código do Benefício Fiscal:~~
 
-o criada a Regra de Validação I05f-10, impedindo a informação de um código de benefício
+o ~~criada a Regra de Validação I05f-10, impedindo a informação de um código de benefício~~
 
-fiscal juntamente com um CST que não prevê benefício fiscal, a critério da unidade federada. o criada a Regra de Validação I05f-20, impedindo a informação de um código de benefício
+~~fiscal juntamente com um CST que não prevê benefício fiscal, a critério da unidade~~ federada. o ~~criada a Regra de Validação I05f-20, impedindo a informação de um código de benefício~~
 
-fiscal que não corresponda ao CST utilizado, a critério da unidade federada. o criada a Regra de Validação I05f-30, exigindo que seja informado o valor do ICMS
+~~fiscal que não corresponda ao CST utilizado, a critério da unidade federada.~~ o ~~criada a Regra de Validação I05f-30, exigindo que seja informado o valor do ICMS~~
 
-desonerado ou o motivo de desoneração quando se utiliza um código de benefício fiscal, a critério da unidade federada
+~~desonerado ou o motivo de desoneração quando se utiliza um código de benefício fiscal,~~ a critério da unidade federada
 
 • Grupo N. Item / Tributo: ICMS:
 
@@ -349,7 +358,7 @@ o criada a Regra de Validação N12-97 N07-10, exigindo informações sobre o di
 
 quando se utiliza um CST de diferimento, a critério da unidade federada. o criada a Regra de Validação N12-85 N12-84, exigindo o código de benefício fiscal
 
-quando se utiliza um CST de benefício fiscal, a critério da unidade federada. o criada a Regra de Validação N12-86, impedindo que se informe o código de benefício fiscal para CST de benefício fiscal, a critério da unidade federada. o criada a Regra de Validação N12-94  N12-88, exigindo que o CST corresponda ao tipo
+quando se utiliza um CST de benefício fiscal, a critério da unidade federada. o criada a Regra de Validação N12-86, impedindo que se informe o código de benefício fiscal para CST de benefício fiscal, a critério da unidade federada. o criada a Regra de Validação N12-94 N12-88, exigindo que o CST corresponda ao tipo
 
 de código de benefício fiscal informado, a critério da unidade federada. o criada a Regra de Validação N12-98, que verifica a existência do cBenef, a critério da
 
@@ -359,10 +368,11 @@ de valor Adicionado do ICMS ST Informada caso a modalidade de determinação da 
 
 10 / 28
 
+> **Riscado no original (texto retirado nesta versão):** Grupo I. Produtos e Serviços da NF-e: criadas regras de validação tornando obrigatória a · informação do Motivo da Desoneração e do Valor do ICMS desonerado, caso seja informado o · Código do Benefício Fiscal: · criada a Regra de Validação I05f-10, impedindo a informação de um código de benefício · fiscal juntamente com um CST que não prevê benefício fiscal, a critério da unidade · federada. · criada a Regra de Validação I05f-20, impedindo a informação de um código de benefício · fiscal que não corresponda ao CST utilizado, a critério da unidade federada. · criada a Regra de Validação I05f-30, exigindo que seja informado o valor do ICMS · desonerado ou o motivo de desoneração quando se utiliza um código de benefício fiscal, · a critério da unidade federada · N07-10 · N12-84 · N12-88
 
 <!-- página 11 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 Página
 
@@ -370,14 +380,15 @@ o criada a Regra de Validação N18-20, não permitindo informação do percentu
 
 margem de valor Adicionado do ICMS ST Informada caso a modalidade de determinação da BC da ST não for MVA, a critério da unidade federada. o alterada a Regra de Validação N28-20, incluindo os CFOP 6.905 e 6.923. Entrará em homologação e produção no dia 28/9/2020. o alterado o texto da Regra de Validação N12-86.
 
-• Grupo W. Total da NF-e: Criada a Regra de Validação W03-20, por modelo de DF-e, impedindo a informação de um valor de Base de Cálculo superior ao valor máximo estabelecido pela respectiva SEFAZ. • Banco de Dados: Emitente: Criada a Regra de Validação 1C03-10, impedindo a informação de Razão Social do emitente diferente da existente no cadastro da Sefaz. • Banco de Dados: Destinatário: Criadas as Regras de Validação 5E17-10, 5E17-20, 5E17-30, 5E17-40, 5E17-43, 5E17-46, 5E17-50, 5E17-60, 5E17-63, 5E17-70 e 5E17-80, para verificar se o destinatário está sendo informado corretamente ou se está em situação que o impeça de constar na NF-e como destinatário na operação com mercadoria ou prestação de serviços. • Serviço Autorização EPEC: Criadas as Regras de Validação 6P31-10, 6P31-20, 6P31-30, 6P31-40, 6P31-43, 6P31-46, 6P31-50, 6P31-60 e 6P31-63, para verificar se o destinatário está sendo informado corretamente ou se está em situação que o impeça de constar na NF-e como destinatário na operação com mercadoria ou prestação de serviços.
+• Grupo W. Total da NF-e: Criada a Regra de Validação W03-20, por modelo de DF-e, impedindo a informação de um valor de Base de Cálculo superior ao valor máximo estabelecido pela respectiva SEFAZ. • ~~Banco de Dados: Emitente: Criada a Regra de Validação 1C03-10, impedindo a informação~~ ~~de Razão Social do emitente diferente da existente no cadastro da Sefaz.~~ • Banco de Dados: Destinatário: Criadas as Regras de Validação 5E17-10, 5E17-20, 5E17-30, 5E17-40, 5E17-43, 5E17-46, 5E17-50, 5E17-60, 5E17-63, 5E17-70 e 5E17-80, para verificar se o destinatário está sendo informado corretamente ou se está em situação que o impeça de constar na NF-e como destinatário na operação com mercadoria ou prestação de serviços. • Serviço Autorização EPEC: Criadas as Regras de Validação 6P31-10, 6P31-20, 6P31-30, 6P31-40, 6P31-43, 6P31-46, 6P31-50, 6P31-60 e 6P31-63, para verificar se o destinatário está sendo informado corretamente ou se está em situação que o impeça de constar na NF-e como destinatário na operação com mercadoria ou prestação de serviços.
 
 11 / 28
 
+> **Riscado no original (texto retirado nesta versão):** Banco de Dados: Emitente: Criada a Regra de Validação 1C03-10, impedindo a informação · de Razão Social do emitente diferente da existente no cadastro da Sefaz.
 
 <!-- página 12 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 Página
 
@@ -386,7 +397,7 @@ Página
 
 <!-- página 13 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 3 Regras de Validação – Serviço de Autorização NF-e
 
@@ -404,10 +415,11 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 | BA10-50 | 55 | Contranota de Produtor só pode referenciar NF-e (tag: refNFe) ou NF de Produtor Modelo 4 (tag: refNFP): Observação 1: Identificação de Contranota de Produtor conforme Observação 1 da regra BA10-20. Observação 2: Regra opcional, a critério da UF. | Facult . | 922 | Rej. | Rejeição: Contranota de Produtor só pode referenciar NF-e ou NF de Produtor Modelo 4 |
 | BA20-20 | 55 | Informado Cupom Fiscal referenciado (tag: refECF) ou informado NF modelo 1 ou 2 referenciada (tag: refNF) em NF-e de operação interestadual ou com o exterior (tag: idDest&lt;&gt;1) | Facult . | 923 | Rej. | Rejeição: Referenciado documento de operação interna em operação interestadual ou com o exterior |
 
+> **Riscado no original (texto retirado nesta versão):** /65
 
 <!-- página 14 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -415,20 +427,21 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| I05f-10 | 55/65 | Informado código de benefício fiscal (tag: cBenef) para CST sem benefício fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada no Portal Nacional da NF-e Observação: Implementação a critério da UF, por CST e por modelo de | Facul. | 928 | Rej | Rejeição: Informado código de benefício fiscal para CST sem benefício |
-|  |  |  |  |  |  | fiscal [nItem: nnn] |
+| I05f-10 | 55/65 | ~~Informado código de benefício fiscal (tag: cBenef) para CST sem~~ ~~benefício fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada~~ ~~no Portal Nacional da NF-e~~ ~~Observação: Implementação a critério da UF, por CST e por modelo de~~ | Facul. | 928 | Rej | ~~Rejeição: Informado código de benefício fiscal para CST sem benefício~~ |
+|  |  |  |  |  |  | ~~fiscal [nItem: nnn]~~ |
 |  |  | DF-e. |  |  |  |  |
 
+> **Riscado no original (texto retirado nesta versão):** /65 · I05f-10 · 55/65 · Informado código de benefício fiscal (tag: cBenef) para CST sem · benefício fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada · no Portal Nacional da NF-e · Observação: Implementação a critério da UF, por CST e por modelo de · DF-e. · Facul. · 928 · Rej · Rejeição: Informado código de benefício fiscal para CST sem benefício · fiscal [nItem: nnn]
 
 <!-- página 15 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-| I05f-20 | 55/65 | Se informado código de benefício fiscal (tag: cBenef): - verificar se tipo de código do benefício corresponde ao CST com | Facult . | 931 | Rej. | Rejeição: CST não corresponde ao tipo de código de benefício fiscal |
+| I05f-20 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com~~ | Facult . | 931 | Rej. | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal~~ |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | [nItem: nnn] |
-|  |  | benefício fiscal. Exemplo: Código de benefício fiscal de isenção deve ser utilizado com |  |  |  |  |
-|  |  | CST de isenção. Observação 1: Implementação a critério da UF, por modelo de DF-e. Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e |  |  |  |  |
+|  |  | ~~benefício fiscal.~~ ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com~~ |  |  |  |  |
+|  |  | ~~CST de isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada~~ ~~no Portal Nacional da NF-e~~ |  |  |  |  |
 
 3.3 Grupo E. Identificação do Destinatário
 
@@ -438,6 +451,8 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 | E14-30 | 55/65 | Se endereço do destinatário é no Exterior (tag: dest/UF = “EX"): - Código do país “cPais” (id: E14) não pode ser 1058 (Brasil). | Obrig | 926 | Rej | Rejeição: Operação com Exterior e país de destino igual a Brasil |
 | E16a-40 | 55 | Informado indicador de IE do Destinatário não-contribuinte (tag: indIEDest=9) e não é operação com consumidor final (tag: indFinal&lt;&gt;1) em operação de saída (tag: tpNF=1) que não é com exterior (tag:idDest&lt;&gt;3). | Obrig. | 696 | Rej. | Rejeição: Operação com não contribuinte deve indicar operação com consumidor final |
 
+3.4 Detalhamento Produtos e Serviços
+
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
 | H02-10 | 55/65 | Número sequencial do item no arquivo XML “nItem” fora de ordem incremental, consecutiva, a partir de 1. Observação: Regra de validação opcional, a critério da UF. | Obrig | 927 | Rej. | Rejeição: Número do item fora da ordem sequencial. |
@@ -446,85 +461,91 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| I05f-30 | 55/65 | Se informado código de benefício fiscal (tag: cBenef), obrigatório | Facult . | 934 | Rej. | Rejeição: Não informado valor do ICMS desonerado ou o Motivo de |
-|  |  | informar valor do ICMS desonerado (tag: vICMSDeson) e o motivo de |  |  |  | desoneração [nItem: nnn] |
-|  |  | desoneração (tag: motDesICMS) Observações: Implementação a critério da UF |  |  |  |  |
+| I05f-30 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef), obrigatório~~ | Facult . | 934 | Rej. | ~~Rejeição: Não informado valor do ICMS desonerado ou o Motivo de~~ |
+|  |  | ~~informar valor do ICMS desonerado (tag: vICMSDeson) e o motivo de~~ |  |  |  | ~~desoneração [nItem: nnn]~~ |
+|  |  | ~~desoneração (tag: motDesICMS)~~ ~~Observações: Implementação a critério da UF~~ |  |  |  |  |
 | I08-171 | 55 | NF-e (mod=55) com os CFOP=1.933, 2.933, 5.933 e 6.933 | Obrig. | 374 | Rej | Rejeição: CFOP incompatível com o grupo de tributação |
 |  |  | (Aquisição ou prestação de serviço), no grupo de tributação do |  |  |  | [nItem:nnn] |
 |  |  | ICMS (tag:imposto/ICMS). |  |  |  |  |
 
+> **Riscado no original (texto retirado nesta versão):** I05f-30 · 55/65 · Se informado código de benefício fiscal (tag: cBenef), obrigatório · informar valor do ICMS desonerado (tag: vICMSDeson) e o motivo de · desoneração (tag: motDesICMS) · Observações: Implementação a critério da UF · Facult · 934 · Rej. · Rejeição: Não informado valor do ICMS desonerado ou o Motivo de · desoneração [nItem: nnn] · I05f-20 · 55/65 · Se informado código de benefício fiscal (tag: cBenef): · - verificar se tipo de código do benefício corresponde ao CST com · benefício fiscal. · Exemplo: Código de benefício fiscal de isenção deve ser utilizado com · CST de isenção. · Observação 1: Implementação a critério da UF, por modelo de DF-e. · Observação 2: Tabela de código de benefício fiscal por UF publicada · no Portal Nacional da NF-e · Facult · 931 · Rej. · Rejeição: CST não corresponde ao tipo de código de benefício fiscal · [nItem: nnn]
 
 <!-- página 16 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 3.6 Grupo N. Item / Tributo: ICMS
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| N07-10 | 55 | Não informados campos de valores do CST 51 (Diferimento): - modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16), | Facult . | 929 | Rej. | Rejeição: Informado CST de diferimento sem as informações de |
-|  |  |  |  |  |  | diferimento [nItem: nnn] |
-|  |  | vICMSOp (id: N16a), pDif (id: N16b), vICMSDif (id: N16c), vICMS (id: N17) Observações: Implementação a critério da UF |  |  |  |  |
-| N12-84 | 55/65 | Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51, | Facult . | 930 | Rej. | Rejeição: CST com benefício fiscal e não informado o código de |
-|  |  | 60, 70 ou 90): - Obrigatório informar o código de benefício fiscal (tag: cBenef) Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST. Observação 2: Tabela de código de benefício fiscal por UF publicada |  |  |  | benefício fiscal [nItem: nnn] |
-|  |  | no Portal Nacional da NF-e Exceção: Não se aplica esta regra de validação no caso de CST=90 e: |  |  |  |  |
-|  |  | - Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a zero; - e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag: pRedBCST) igual a zero e operação interna (idDest=1). |  |  |  |  |
+| N07-10 | 55 | ~~Não informados campos de valores do CST 51 (Diferimento):~~ ~~- modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16),~~ | Facult . | 929 | Rej. | ~~Rejeição: Informado CST de diferimento sem as informações de~~ |
+|  |  |  |  |  |  | ~~diferimento [nItem: nnn]~~ |
+|  |  | ~~vICMSOp (id: N16a), pDif (id: N16b), vICMSDif (id: N16c), vICMS (id:~~ N17) ~~Observações: Implementação a critério da UF~~ |  |  |  |  |
+| N12-84 | 55/65 | ~~Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51,~~ | Facult . | 930 | Rej. | ~~Rejeição: CST com benefício fiscal e não informado o código de~~ |
+|  |  | ~~60, 70 ou 90):~~ ~~- Obrigatório informar o código de benefício fiscal (tag: cBenef)~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e~~ ~~por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada~~ |  |  |  | ~~benefício fiscal [nItem: nnn]~~ |
+|  |  | ~~no Portal Nacional da NF-e~~ ~~Exceção: Não se aplica esta regra de validação no caso de CST=90 e:~~ |  |  |  |  |
+|  |  | ~~- Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a~~ zero; ~~- e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag:~~ ~~pRedBCST) igual a zero e operação interna (idDest=1).~~ |  |  |  |  |
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
 
+> **Riscado no original (texto retirado nesta versão):** N07-10 · 55 · Não informados campos de valores do CST 51 (Diferimento): · - modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16), · vICMSOp (id: N16a), pDif (id: N16b), vICMSDif (id: N16c), vICMS (id: · N17) · Observações: Implementação a critério da UF · Facult · 929 · Rej. · Rejeição: Informado CST de diferimento sem as informações de · diferimento [nItem: nnn] · N12-84 · 55/65 · Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51, · 60, 70 ou 90): · - Obrigatório informar o código de benefício fiscal (tag: cBenef) · Observação 1: Implementação a critério da UF, por modelo de DF-e e · por CST. · Observação 2: Tabela de código de benefício fiscal por UF publicada · no Portal Nacional da NF-e · Exceção: Não se aplica esta regra de validação no caso de CST=90 e: · - Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a · zero; · - e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag: · pRedBCST) igual a zero e operação interna (idDest=1). · Facult · 930 · Rej. · Rejeição: CST com benefício fiscal e não informado o código de · benefício fiscal [nItem: nnn]
 
 <!-- página 17 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-| N12-85 | 55/65 | Se informado CST e não informado código de benefício fiscal: - Verificar se CST exige código de benefício fiscal (tag: cBenef), conforme tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e da Fazenda da respectiva UF. Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST. Observação 2: Para o CST informado, o sistema autorizador apenas verifica se existe qualquer cBenef na tabela publicada no Portal da NFe Fazenda da respectiva UF, sem verificar a compatibilidade. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior; Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. | Facult . | 930 | Rej. | Rejeição: CST com benefício fiscal e não informado o código de benefício fiscal [nItem: nnn] |
+| N12-85 | 55/65 | Se informado CST e não informado código de benefício fiscal: - Verificar se CST exige código de benefício fiscal (tag: cBenef), conforme tabela de código de benefício fiscal por UF publicada no Portal ~~Nacional da NF-e~~ da Fazenda da respectiva UF. Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST. Observação 2: Para o CST informado, o sistema autorizador apenas verifica se existe qualquer cBenef na tabela publicada no Portal da NFe Fazenda da respectiva UF, sem verificar a compatibilidade. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior; Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. | Facult . | 930 | Rej. | Rejeição: CST com benefício fiscal e não informado o código de benefício fiscal [nItem: nnn] |
 | --- | --- | --- | --- | --- | --- | --- |
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
 
+> **Riscado no original (texto retirado nesta versão):** Nacional da NF-e · NFe
 
 <!-- página 18 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 | N12-86 | 55/65 | Se informado CST e informado código de benefício fiscal: - Verificar se CST não possui código de benefício fiscal, conforme tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e da Fazenda da respectiva UF. Observação 1: Implementação a critério da UF, e por modelo de DF-e e CST. Observação 2: Para o CST informado, o sistema apenas verifica se não existe qualquer cBenef na tabela publicada no Portal da NF-e Fazenda da respectiva UF, sem verificar a compatibilidade. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. | Facult . | 928 | Rej. | Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal [nItem: nnn] |
 | --- | --- | --- | --- | --- | --- | --- |
-| N12-88 | 55/65 | Se informado código de benefício fiscal (tag: cBenef): - verificar se tipo de código do benefício corresponde ao CST com | Facult . | 931 | Rej. | Rejeição: CST não corresponde ao tipo de código de benefício fiscal |
+| N12-88 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com~~ | Facult . | 931 | Rej. | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal~~ |
 |  |  |  |  |  |  | [nItem: nnn] |
-|  |  | benefício fiscal. Exemplo: Código de benefício fiscal de isenção deve ser utilizado com |  |  |  |  |
-|  |  | CST de isenção. Observação 1: Implementação a critério da UF, por modelo de DF-e e |  |  |  |  |
-|  |  | por CST. Observação 2: Tabela de código de benefício fiscal por UF publicada |  |  |  |  |
+|  |  | ~~benefício fiscal.~~ ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com~~ |  |  |  |  |
+|  |  | ~~CST de isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e~~ |  |  |  |  |
+|  |  | ~~por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada~~ |  |  |  |  |
 |  |  | no Portal Nacional da NF-e |  |  |  |  |
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
 
+> **Riscado no original (texto retirado nesta versão):** Nacional da NF-e · e · NF-e · N12-88 · 55/65 · Se informado código de benefício fiscal (tag: cBenef): · - verificar se tipo de código do benefício corresponde ao CST com · benefício fiscal. · Exemplo: Código de benefício fiscal de isenção deve ser utilizado com · CST de isenção. · Observação 1: Implementação a critério da UF, por modelo de DF-e e · por CST. · Observação 2: Tabela de código de benefício fiscal por UF publicada · no Portal Nacional da NF-e · Facult · 931 · Rej. · Rejeição: CST não corresponde ao tipo de código de benefício fiscal · [nItem: nnn]
 
 <!-- página 19 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-| N12-90 | 55/65 | Se CST de ICMS = (20, 30, 40, 41, 50, 70 ou 90): - Verificar se informado Obrigatório informar o valor do ICMS desonerado (tag:vICMSDeson) e o Motivo da Desoneração (tag: motDesICMS). Observação1: Implementação a critério da UF, por modelo de DF-e e por CST. Observação 2: Tabela de código de benefício fiscal por UF publicada | Facult . | 934 | Rej. | Rejeição: Não informado valor do ICMS desonerado ou o Motivo de desoneração [nItem: nnn] |
+| N12-90 | 55/65 | Se CST de ICMS = (20, 30, 40, 41, 50, 70 ou 90): - Verificar se informado ~~Obrigatório informar~~ o valor do ICMS desonerado (tag:vICMSDeson) e o Motivo da Desoneração (tag: motDesICMS). Observação1: Implementação a critério da UF, por modelo de DF-e e por CST. ~~Observação 2: Tabela de código de benefício fiscal por UF publicada~~ | Facult . | 934 | Rej. | Rejeição: Não informado valor do ICMS desonerado ou o Motivo de desoneração [nItem: nnn] |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  | no Portal Nacional da NF-e Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior; Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. Exceção 1 5: Não se aplica esta regra de validação no caso de CST=90 e: - Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a zero; - e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag: pRedBCST) igual a zero e operação interna (idDest=1) |  |  |  |  |
+|  |  | ~~no Portal Nacional da NF-e~~ Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior; Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. Exceção 1 5: Não se aplica esta regra de validação no caso de CST=90 e: - Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a zero; - e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag: pRedBCST) igual a zero ~~e operação interna (idDest=1)~~ |  |  |  |  |
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
 
+> **Riscado no original (texto retirado nesta versão):** Obrigatório informar · 1 · Observação 2: Tabela de código de benefício fiscal por UF publicada · no Portal Nacional da NF-e · 1 · e operação interna (idDest=1)
 
 <!-- página 20 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-| N12-94 | 55/65 | Se informado CST e informado código de benefício fiscal: - Verificar se código de benefício fiscal está vigente e corresponde ao CST informado, conforme tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e da Fazenda da respectiva UF. Observação: Implementação a critério da UF, por modelo de DF-e e por CST. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. Nota: Para itens sem benefício fiscal, a UF poderá exigir a informação da literal “SEM CBENEF” para alguns CST, vide tabela publicada no Portal Nacional da NF-e da Fazenda da respectiva UF. | Facult . | 931 | Rej. | Rejeição: Informado código de benefício fiscal incompatível com CST e UF [nItem: nnn] |
+| N12-94 | 55/65 | Se informado CST e informado código de benefício fiscal: - Verificar se código de benefício fiscal ~~está vigente e~~ corresponde ao CST informado, conforme tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e da Fazenda da respectiva UF. Observação: Implementação a critério da UF, por modelo de DF-e e por CST. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. Nota: Para itens sem benefício fiscal, a UF poderá exigir a informação da literal “SEM CBENEF” para alguns CST, vide tabela publicada no Portal Nacional da NF-e da Fazenda da respectiva UF. | Facult . | 931 | Rej. | Rejeição: Informado código de benefício fiscal incompatível com CST e UF [nItem: nnn] |
 | --- | --- | --- | --- | --- | --- | --- |
 
+> **Riscado no original (texto retirado nesta versão):** está vigente e · Nacional da NF-e · Nacional da NF-e
 
 <!-- página 21 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -533,21 +554,22 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 
 <!-- página 22 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-| N12-98 | 55/65 | Se informado código de benefício fiscal: - Verificar se código de benefício fiscal existe e está vigente, conforme tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e da Fazenda da respectiva UF. Observação: Implementação a critério da UF e por modelo de DF-e. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. Exceção 5: essa RV não se aplica quando informado CSOSN (Simples Nacional). | Facult . | 946 | Rej. | Rejeição: Informado código de benefício fiscal incorreto ou inexistente na UF [nItem: nnn] |
+| N12-98 | 55/65 | Se informado código de benefício fiscal: - Verificar se código de benefício fiscal existe e está vigente, conforme tabela de código de benefício fiscal por UF publicada no Portal ~~Nacional da NF-e~~ da Fazenda da respectiva UF. Observação: Implementação a critério da UF e por modelo de DF-e. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. Exceção 5: essa RV não se aplica quando informado CSOSN (Simples Nacional). | Facult . | 946 | Rej. | Rejeição: Informado código de benefício fiscal incorreto ou inexistente na UF [nItem: nnn] |
 | --- | --- | --- | --- | --- | --- | --- |
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | N18-10 | 55 | Se o campo modBCST = “4” Margem Valor Agregado, obrigatório o preenchimento do campo pMVAST Nota: Regra de Validação opcional a critério da UF. | Facult . | 932 | Rej. | Rejeição: Informada modalidade de determinação da BC da ST como MVA e não informado o campo pMVAST [nItem: nnn] |
 | N18-20 | 55 | Se o campo modBCST &lt;&gt; “4” Margem Valor Agregado, não deverá ser preenchido o campo pMVAST Nota: Regra de Validação opcional a critério da UF. | Facult . | 933 | Rej. | Rejeição: Informada modalidade de determinação da BC da ST diferente de MVA e informado o campo pMVAST [nItem: nnn] |
 | N28-20 | 55 | Se informado tag:motDesICMS = 7 (desoneração Suframa): – deve ser informado um dos CFOP abaixo: 1203, 1204, 1208, 1209, 2203, 2204, 2208, 2209, 5109, 5110, 5120, 5151, 5152, 5651, 5652, 5654, 5655, 5658, 5659, 5910, 6905, 6109, 6110, 6120, 6122, 6123, 6151, 6152, 6651, 6652, 6654, 6655, 6658, 6659, 6910, 6923 (NT2012.003) (NT2013.005 v1.10) | Facul. | 626 | Rej. | Rejeição: CFOP de operação isenta para ZFM diferente do previsto [nItem: 999] |
 
+> **Riscado no original (texto retirado nesta versão):** Nacional da NF-e
 
 <!-- página 23 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-3.6.1 Datas, Exceções e Modelos para Regras de Validação: N12-85, N12-86, N12-90, N12-94, N12-97, N12-98  A tabela a seguir substitui a do item anterior (1.8), pois adiciona exceções e modelo aplicável. Na tabela a seguir encontram-se as Unidades da Federação que implementarão as Regras de Validação N12-85, N12-86, N12-90, N12-94, N12-97 e N1298, previstas nesta Nota Técnica. Na legenda são encontradas as datas de aplicação, as exceções e os modelos aplicáveis (55/65), a critério da UF.
+3.6.1 Datas, Exceções e Modelos para Regras de Validação: N12-85, N12-86, N12-90, N12-94, N12-97, N12-98 A tabela a seguir substitui a do item anterior (1.8), pois adiciona exceções e modelo aplicável. Na tabela a seguir encontram-se as Unidades da Federação que implementarão as Regras de Validação N12-85, N12-86, N12-90, N12-94, N12-97 e N1298, previstas nesta Nota Técnica. Na legenda são encontradas as datas de aplicação, as exceções e os modelos aplicáveis (55/65), a critério da UF.
 
 | UF | Regra de validação - Aplicação e Exceções |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -569,24 +591,25 @@ Datas para aplicação das Regras de validação (D), com respectivo Modelo de D
 
 <!-- página 24 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-(D2) - Aplicação a partir de 01/10/2019 (D3) - Aplicação a partir de 11/05/2020 10/8/2020 em Produção (Homologação: 16/03/2020) (D4) – Aplicação a partir de 01/02/2021 em Produção (Homologação: 05/10/2020) (D5) – Aplicação a partir de 01/01/2023 01/07/2023  em Produção (Homologação: 01/10/2022) (D6) – Aplicação a partir de: NF-e – 01/02/2023 01/03/2023 04/09/2023  em Produção (Homologação: 05/10/2020); NFC-e – 01/06/2023 01/04/2024   em Produção (Homologação: 05/10/2020)    Aplicação aos Modelos de DF-e: (55); (65); ou (55/65)
+(D2) - Aplicação a partir de 01/10/2019 (D3) - Aplicação a partir de ~~11/05/2020~~ 10/8/2020 em Produção (Homologação: 16/03/2020) (D4) – Aplicação a partir de 01/02/2021 em Produção (Homologação: 05/10/2020) (D5) – Aplicação a partir de ~~01/01/2023~~ 01/07/2023 em Produção (Homologação: 01/10/2022) (D6) – Aplicação a partir de: NF-e – ~~01/02/2023~~ ~~01/03/2023~~ 04/09/2023 em Produção (Homologação: 05/10/2020); NFC-e – ~~01/06/2023~~ 01/04/2024 em Produção (Homologação: 05/10/2020) Aplicação aos Modelos de DF-e: (55); (65); ou (55/65)
 
-Exceções constantes nas Regras de Validação, a critério da UF: (E1) - Exceção 1: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. (E2) - Exceção 2: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; (E3) - Exceção 3: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de ajuste; (E4) - Exceção 4: a RV não se aplica quando Tipo de Operação (tag: tpNF) igual a Entrada.  Observação: A Exceção 1, constante nas respectivas Regras de Validação, aplica-se a todas as UF. Assim, não necessita estar no quadro acima.
+Exceções constantes nas Regras de Validação, a critério da UF: (E1) - Exceção 1: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. (E2) - Exceção 2: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; (E3) - Exceção 3: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de ajuste; (E4) - Exceção 4: a RV não se aplica quando Tipo de Operação (tag: tpNF) igual a Entrada. Observação: A Exceção 1, constante nas respectivas Regras de Validação, aplica-se a todas as UF. Assim, não necessita estar no quadro acima.
 
-As datas aqui definidas, juntamente com todas as demais informações a respeito das regras de validação opcionais por UF, podem ser consultadas em tabela publicada no Portal Nacional da NFC-e, na área “Regras de Validação” da aba “Desenvolvedor”.  Para contribuintes estabelecidos no Estado do Rio Grande do Sul, as Regras de Validação N12-85 e N12-86 permitirão informar qualquer CST até 31/03/2020 09/08/2020 no ambiente de autorização em produção, conforme tabela disponibilizada no Portal da NF-e. Em homologação, o contribuinte já pode testar a validação dessa Regras.
+As datas aqui definidas, juntamente com todas as demais informações a respeito das regras de validação opcionais por UF, podem ser consultadas em tabela publicada no Portal Nacional da NFC-e, na área “Regras de Validação” da aba “Desenvolvedor”. Para contribuintes estabelecidos no Estado do Rio Grande do Sul, as Regras de Validação N12-85 e N12-86 permitirão informar qualquer CST até ~~31/03/2020~~ 09/08/2020 no ambiente de autorização em produção, conforme tabela disponibilizada no Portal da NF-e. Em homologação, o contribuinte já pode testar a validação dessa Regras.
 
 ▪ A RV N12-94 será desativada para o Rio Grande do Sul a partir da publicação desta NT.
 
 ▪ A RV N12-98 será ativada conforme as datas de homologação e produção previstas nesta NT.
 
-3.6.2 Arquivo no Portal Nacional da NF-e contendo os endereços das tabelas de “cBenef x CST” das UF:  Na área “Diversos” da aba “Documentos” no Portal Nacional da NF-e, consta o arquivo contendo os endereços onde estão disponibilizadas as Tabelas de “cBenef x CST” nos portais das Secretarias de Fazenda do Distrito Federal e dos Estados do Paraná, Rio de Janeiro e Rio Grande do Sul.
+3.6.2 Arquivo no Portal Nacional da NF-e contendo os endereços das tabelas de “cBenef x CST” das UF: Na área “Diversos” da aba “Documentos” no Portal Nacional da NF-e, consta o arquivo contendo os endereços onde estão disponibilizadas as Tabelas de “cBenef x CST” nos portais das Secretarias de Fazenda do Distrito Federal e dos Estados do Paraná, Rio de Janeiro e Rio Grande do Sul.
 
+> **Riscado no original (texto retirado nesta versão):** 11/05/2020 · 01/01/2023 · 01/02/2023 · 01/03/2023 · 01/06/2023 · 31/03/2020
 
 <!-- página 25 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 3.7 Grupo W. Total da NF-e
 
@@ -598,8 +621,8 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1C03-10 | 55/65 | Razão Social (tag: emit\xNome) do emitente diverge do informado no | Facult . | 936 | Rej | Rejeição: Razão Social do emitente diverge do informado no cadastro da SEFAZ |
-|  |  | cadastro da SEFAZ. Observação: Regra de validação opcional, a critério da UF. |  |  |  |  |
+| 1C03-10 | 55/65 | ~~Razão Social (tag: emit\xNome) do emitente diverge do informado no~~ | Facult . | 936 | Rej | ~~Rejeição: Razão Social do emitente diverge do informado no cadastro~~ da SEFAZ |
+|  |  | ~~cadastro da SEFAZ.~~ ~~Observação: Regra de validação opcional, a critério da UF.~~ |  |  |  |  |
 
 3.9 Banco de Dados: Destinatário
 
@@ -612,10 +635,11 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 | 5E17-43 | 55 | - Destinatário bloqueado na UF (CCC.cSitCNPJ=2-Bloqueado) | Obrig. | 305 | Rej. | Rejeição: Destinatário bloqueado na UF |
 | 5E17-46 | 55 | - IE do Destinatário não está ativa na UF (CCC.cSitIE=0-Não habilitado) (*7) | Obrig. | 306 | Rej. | Rejeição: IE do destinatário não está ativa na UF |
 
+> **Riscado no original (texto retirado nesta versão):** 1C03-10 · 55/65 · Razão Social (tag: emit\xNome) do emitente diverge do informado no · cadastro da SEFAZ. · Observação: Regra de validação opcional, a critério da UF. · Facult · 936 · Rej · Rejeição: Razão Social do emitente diverge do informado no cadastro · da SEFAZ
 
 <!-- página 26 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 | 5E17-50 | 55 | Se IE Destinatário não informada e informado CNPJ do destinatário: - Acessar Cadastro Contribuinte da UF (Chave: UF-Dest, CNPJ-Dest) (*6) – Destinatário possui IE ativa na UF (CCC.cSitIE=1-Habilitado) e CCC.IndIEDestOpc = 0 – Obrigatório | Obrig. | 232 | Rej. | Rejeição: IE do destinatário não informada |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -624,7 +648,7 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 | 5E17-70 | 55 | Mensagens opcionais se informada IE do destinatário e IE não vinculada ao CNPJ/CPF. - Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: – CNPJ destinatário não cadastrado | Facult . | 246 | Rej. | Rejeição: CNPJ Destinatário não cadastrado |
 | 5E17-80 | 55 | – CPF destinatário não cadastrado (*7) | Facult . | 623 | Rej. | Rejeição: CPF Destinatário não cadastrado |
 
-(*5) Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC-Cadastro Centralizado de Contribuintes. (*6) Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC. Pesquisar todas as IE vinculadas com o CNPJ informado. (*7) Algumas UF ainda não cadastraram no CCC os Contribuintes Pessoa Física (IE e CPF). Portanto, as SEFAZ Autorizadoras que utilizam o CCC para validar o destinatário somente poderão efetuar as validações assinaladas se o Contribuinte (IE e CPF) existir no CCC.  4 Regras de Validação - Serviço Autorização Evento Prévio de Emissão em Contingência
+(*5) Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC-Cadastro Centralizado de Contribuintes. (*6) Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC. Pesquisar todas as IE vinculadas com o CNPJ informado. (*7) Algumas UF ainda não cadastraram no CCC os Contribuintes Pessoa Física (IE e CPF). Portanto, as SEFAZ Autorizadoras que utilizam o CCC para validar o destinatário somente poderão efetuar as validações assinaladas se o Contribuinte (IE e CPF) existir no CCC. 4 Regras de Validação - Serviço Autorização Evento Prévio de Emissão em Contingência
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -641,13 +665,13 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atuali
 
 <!-- página 27 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 (*5) Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC-Cadastro Centralizado de Contribuintes. Nota:
 
 A validação do destinatário do EPEC não gera denegação, mas simplesmente uma rejeição. (*6) Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC. Pesquisar todas as IE vinculadas com o CNPJ informado. (*7) Algumas UF ainda não cadastraram no CCC os Contribuintes Pessoa Física (IE e CPF). Portanto, o Ambiente de Contingência EPEC que utiliza o CCC para validar o destinatário somente
 
-poderá efetuar as validações assinaladas se o Contribuinte (IE e CPF) existir no CCC.   5 Novos Códigos de Rejeição
+poderá efetuar as validações assinaladas se o Contribuinte (IE e CPF) existir no CCC. 5 Novos Códigos de Rejeição
 
 |  | CÓDIGO |  |  | MOTIVO DE NÃO ATENDIMENTO DA SOLICITAÇÃO |  |
 | --- | --- | --- | --- | --- | --- |
@@ -668,23 +692,30 @@ poderá efetuar as validações assinaladas se o Contribuinte (IE e CPF) existir
 | 933 |  |  | Rejeição: Informada modalidade de determinação da BC da ST diferente de MVA e informado o campo pMVAST [nItem: nnn] |  |  |
 | 934 |  |  | Rejeição: Não informado valor do ICMS desonerado ou o Motivo de desoneração [nItem: nnn] |  |  |
 | 935 |  |  | Rejeição: Valor total da Base de Cálculo superior ao valor limite estabelecido [Valor Limite: R$ XXX.XXX,XX] (valor definido pela UF) |  |  |
-| 936 |  |  | Rejeição: Razão Social do emitente diverge do informado no cadastro da SEFAZ |  |  |
+| 936 |  |  | ~~Rejeição: Razão Social do emitente diverge do informado no cadastro da SEFAZ~~ |  |  |
 | 946 |  |  | Rejeição: Informado código de benefício fiscal incorreto ou inexistente na UF [nItem: nnn] |  |  |
+
+6 Alteração de Leiaute A tag modBCST passa a admitir uma sexta modalidade de determinação, que é o próprio valor da operação.
 
 Esta alteração viabiliza, entre outras necessidades, o preenchimento da NF-e em operações realizadas por contribuintes substitutos tributários responsáveis pelo pagamento:
 
 • do diferencial de alíquota, na venda de mercadorias destinadas a integrar o ativo fixo do adquirente/contribuinte do ICMS
 
+> **Riscado no original (texto retirado nesta versão):** 936 · Rejeição: Razão Social do emitente diverge do informado no cadastro da SEFAZ
 
 <!-- página 28 -->
 
-Nota Fiscal Eletrônica Nota Técnica 2019.001   v1.54  –   Criação e Atualização de Regras de Validação
+Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
 • da ST, como na saída interestadual não tributada de energia ou de combustível e entrada no outro território tributada, com retenção por ST (Convênios ICMS 83/2000 e 110/2007).
+
+6.1 Grupo N. Grupo Tributação do ICMS= 10
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 179 | N18 | modBCST | Modalidade de determinação da BC do ICMS ST | E | N03 | N | 1-1 | 1 | 0=Preço tabelado ou máximo sugerido; 1=Lista Negativa (valor); 2=Lista Positiva (valor); 3=Lista Neutra (valor); 4=Margem Valor Agregado (%); 5=Pauta (valor); 6=Valor da Operação |
+
+6.2 Grupo N. Grupo Tributação do ICMS= 30
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

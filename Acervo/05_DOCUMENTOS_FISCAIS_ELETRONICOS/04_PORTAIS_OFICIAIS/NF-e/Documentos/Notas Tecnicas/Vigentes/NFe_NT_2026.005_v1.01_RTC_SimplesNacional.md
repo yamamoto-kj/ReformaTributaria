@@ -1,11 +1,11 @@
 # NFe_NT_2026.005_v1.01_RTC_SimplesNacional
 
-> Conversão automática do PDF original `NFe_NT_2026.005_v1.01_RTC_SimplesNacional.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NFe_NT_2026.005_v1.01_RTC_SimplesNacional.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Reforma Tributária do Consumo – Simples Nacional  Nota Técnica 2026.005 - Versão 1.01
+Reforma Tributária do Consumo – Simples Nacional Nota Técnica 2026.005 - Versão 1.01
 
 Novembro de 2026
 
@@ -14,7 +14,7 @@ Novembro de 2026
 
 Nota Fiscal Eletrônica - NF-e Reforma Tributária – Lei Complementar nº 214/2025 NT 2026.005
 
-Sumário  1. Introdução ................................................................................................................................ 4
+Sumário 1. Introdução ................................................................................................................................ 4
 
 2. Orientações gerais ................................................................................................................... 5
 
@@ -73,11 +73,11 @@ Teste
 
 Produção
 
-|  | 1.00 |  |  | Criação de campos relacionados a tributação do Simples Nacional |  |  |  |  | Até 26/10/2026 |  |  |  | 16/11/2026 |  |  |
+|  | 1.00 |  |  | Criação de campos relacionados a tributação do Simples Nacional |  |  |  |  | Até 26/10/2026 |  |  |  | ~~16/11/2026~~ |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1.00 | 1.00 |  | Criação do Evento Tributação do Simples Nacional | Criação do Evento Tributação do Simples Nacional |  |  |  |  | Implementação |  |  | Implementação |  |  |  |
+|  | 1.00 |  |  | Criação do Evento Tributação do Simples Nacional |  |  |  |  | Implementação |  |  | Implementação |  |  |  |
 |  |  |  |  |  |  |  |  |  | Futura |  |  | Futura |  |  |  |
-| 1.01 |  |  |  | Alteração da data de implantação em Produção dos campos relacionados a |  |  |  | - | - |  | 14/12/2026 |  | 14/12/2026 |  |  |
+|  |  |  |  | Alteração da data de implantação em Produção dos campos relacionados a |  |  |  |  | - |  |  |  | 14/12/2026 |  |  |
 |  |  |  |  | tributação do Simples Nacional |  |  |  |  |  |  |  |  |  |  |  |
 
 |  | 1.01 |  |
@@ -85,6 +85,7 @@ Produção
 
 Página 3 / 12
 
+> **Riscado no original (texto retirado nesta versão):** 16/11/2026
 
 <!-- página 4 -->
 
@@ -139,11 +140,11 @@ Nota Fiscal Eletrônica - NF-e Reforma Tributária – Lei Complementar nº 214/
 
 2. Orientações gerais
 
-2.1 Criação do campo tpRegimeIBSCBS (tag: C21a)  Os contribuintes do Simples Nacional (CRT = 1 ou 2) que tenham optado pelo Regime Regular
+2.1 Criação do campo tpRegimeIBSCBS (tag: C21a) Os contribuintes do Simples Nacional (CRT = 1 ou 2) que tenham optado pelo Regime Regular
 
 do IBS/CBS devem informar:
 
-• tpRegimeIBSCBS = 1.  Os contribuintes do Regime Normal (CRT = 3) que tenham solicitado opção pelo Simples
+• tpRegimeIBSCBS = 1. Os contribuintes do Regime Normal (CRT = 3) que tenham solicitado opção pelo Simples
 
 Nacional e cujo pedido tenha sido indeferido, estando este indeferimento em discussão na esfera
 
@@ -167,7 +168,7 @@ transferência de crédito, devolução e apuração), como pertencentes ao regi
 
 A tag não deve ser informada para situações diversas das mencionadas acima.
 
-2.2 Criação do campo cAtivSN (tag: I17d)  Os contribuintes optantes pelo Simples Nacional (CRT = 1 ou 2), bem como os contribuintes do
+2.2 Criação do campo cAtivSN (tag: I17d) Os contribuintes optantes pelo Simples Nacional (CRT = 1 ou 2), bem como os contribuintes do
 
 Regime Normal com solicitação pendente de opção pelo Simples Nacional (CRT = 3 e
 
@@ -175,7 +176,7 @@ tpRegimeIBSCBS = 2, 3 ou 4), devem informar, para cada item da NF-e/NFC-e, o có
 
 atividade do Simples Nacional (cAtivSN).
 
-2.3. Orientação de preenchimento do grupo IBSCBS no fornecimento  O preenchimento das informações de tributação do IBS e da CBS serão conforme a tabela abaixo,
+2.3. Orientação de preenchimento do grupo IBSCBS no fornecimento O preenchimento das informações de tributação do IBS e da CBS serão conforme a tabela abaixo,
 
 exceto no caso de Tributação Monofásica de Combustíveis (art. 172 da LC 214/25).
 
@@ -212,7 +213,7 @@ O Simples Nacional - Microempreendedor Individual - MEI (CRT = 4) não deve info
 
 IBSCBS.
 
-2.4. Preenchimento do grupo IBSCBS na devolução/retorno por recusa  Nas notas com as finalidades e tipos apresentados a seguir, o grupo de tributação IBSCBS do item
+2.4. Preenchimento do grupo IBSCBS na devolução/retorno por recusa Nas notas com as finalidades e tipos apresentados a seguir, o grupo de tributação IBSCBS do item
 
 deve ser espelho do item da nota de fornecimento referenciada.
 
@@ -243,15 +244,11 @@ Grupo C. Identificação do Emitente da Nota Fiscal eletrônica
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 49b | C21a | tpRegimeIBSCBS | Tipo de Regime de Apuração do IBS e da CBS | E | C01 | N | 0-1 | 1 | 1=Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime regular do IBS e da CBS; 2=Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”1-Simples Nacional” sem regime regular do IBS e da CBS; 3=Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”2-Simples Nacional, excesso sublimite de receita bruta” sem regime regular do IBS e da CBS; 4=Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS. |
 
-regime regular do IBS e da CBS.
-
 Grupo I. Produtos e Serviços da NF-e
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 116d | I17d | cAtivSN | Código de atividade do Simples Nacional | E | I01 | C | 0-1 | 2 | Código de atividade do Simples Nacional para cálculo dos tributos IBS/CBS. 01=Revenda de mercadorias, venda de mercadorias industrializadas pelo contribuinte - Anexo I. 02=Operações com os demais bens materiais, sem incidência de ICMS – Anexo I. 03=Venda de mercadorias industrializadas pelo contribuinte, com industrialização incentivada na Zona Franca de Manaus - Anexo II. 04=Operações com os demais bens materiais, com industrialização incentivada na Zona Franca de Manaus, sem incidência de ICMS - Anexo II. 90=Operações não Tributáveis. Observação: informar somente quando o emitente for optante do Simples Nacional ou estiver com opção pendente. |
-
-Simples Nacional ou estiver com opção pendente.
 
 Página 8 / 12
 
@@ -315,13 +312,13 @@ Nota Fiscal Eletrônica - NF-e Reforma Tributária – Lei Complementar nº 214/
 
 5. Evento: Tributação do Simples Nacional
 
-4.1 Visão Geral  O evento “Tributação do Simples Nacional” (tpEvento = 412140) será gerado automaticamente pela Administração Tributária, com base nas NF-e e NFC-e recebidas e emitidas por contribuintes enquadrados no Simples Nacional ou por contribuintes do Regime Normal que estejam com a opção pelo Simples Nacional pendente. O CGIBS e RFB usarão os mesmos algoritmos para cálculo dos tributos e conformidade.  O Web Service de Registro de Evento possui uma parte geral, complementada por uma área específica para cada tipo de evento.  A parte geral se mantém a mesma para envio de todos os eventos e está especificada na seção 5.8 do Manual de Orientação do Contribuinte (MOC) e na seção Web Service – NFeRecepcaoEvento – Parte Geral do MOC Online.  A mensagem de retorno será a padrão, especificada no Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2 do MOC.
+4.1 Visão Geral O evento “Tributação do Simples Nacional” (tpEvento = 412140) será gerado automaticamente pela Administração Tributária, com base nas NF-e e NFC-e recebidas e emitidas por contribuintes enquadrados no Simples Nacional ou por contribuintes do Regime Normal que estejam com a opção pelo Simples Nacional pendente. O CGIBS e RFB usarão os mesmos algoritmos para cálculo dos tributos e conformidade. O Web Service de Registro de Evento possui uma parte geral, complementada por uma área específica para cada tipo de evento. A parte geral se mantém a mesma para envio de todos os eventos e está especificada na seção 5.8 do Manual de Orientação do Contribuinte (MOC) e na seção Web Service – NFeRecepcaoEvento – Parte Geral do MOC Online. A mensagem de retorno será a padrão, especificada no Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2 do MOC.
 
 4.2 Especificação do Evento
 
-• Função: Evento do fisco com informações da tributação do Simples Nacional para fins de composição da receita bruta, confissão de dívida e eventual geração de crédito de IBS/CBS nos termos do art. 23 da LC 123/06. O CGIBS e RFB usarão os mesmos algoritmos para cálculo dos tributos e conformidade. • Autor: Administração Tributária • Modelo: NF-e modelo 55/65 • Código do Tipo de Evento: 412140  4.2.1 Leiaute Mensagem de Entrada Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8 do MOC.  Schema XML: envEventoNFe_v9.99.xsd Schema XML - parte específica: e412140_v1.00.xsd
+• Função: Evento do fisco com informações da tributação do Simples Nacional para fins de composição da receita bruta, confissão de dívida e eventual geração de crédito de IBS/CBS nos termos do art. 23 da LC 123/06. O CGIBS e RFB usarão os mesmos algoritmos para cálculo dos tributos e conformidade. • Autor: Administração Tributária • Modelo: NF-e modelo 55/65 • Código do Tipo de Evento: 412140 4.2.1 Leiaute Mensagem de Entrada Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8 do MOC. Schema XML: envEventoNFe_v9.99.xsd Schema XML - parte específica: e412140_v1.00.xsd
 
-| # | Campo | Ele | Pai | _ Tipo | Ocor. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P17 | detEvento | G | P06 | - | 1-1 | - | Detalhes do Evento |
 | P18 | versao | A | P17 | N | 1-1 | 2v2 | Versão do leiaute do evento (P16) |

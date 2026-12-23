@@ -404,79 +404,44 @@ repartição do ICMS aos Municípios.
 3 
  
  
-§ 5º A comissão responsável pela produção e 
-apuração do índice “IPM Ambiental” de que trata o 
-§ 2º deste artigo: 
-................................................................................ 
- 
-III – será composta, no mínimo, por representantes 
-dos seguintes órgãos e das seguintes entidades 
-ou por representantes das estruturas que vierem a 
-substituí-los: 
- 
-a) SEF; 
- 
-b) SEMAE; 
- 
-c) Instituto do Meio Ambiente do Estado de Santa 
-Catarina (IMA); 
- 
-d) TCE/SC; 
- 
-e) MPSC; 
- 
-f) Alesc; 
- 
-g) FECAM; e 
- 
-h) CONFAZ-M/SC 
- 
-................................................................................ 
-  
- 
-Parágrafo único. A relação nominal de que trata 
-o caput deste artigo será publicada de forma 
-consolidada por meio de portaria do Secretário 
-de Estado da Fazenda. 
- 
-Art. 4º Este Decreto entra em vigor na data de 
-sua publicação. 
- 
-Art. 5º Fica revogado o Decreto nº 2.157, de 13 
-de setembro de 2022. 
- 
- 
- 
- 
- 
-Isso porque a repartição do ICMS pelo 
-critério educacional será feita agora de 
-acordo com o mesmo índice apurado para 
-repartição do IBS, conforme dispõe a nova 
-redação do inciso II do caput do art. 2º da 
-Lei nº 18.489, de 22 de agosto de 2022, 
-conferida pelo art. 4º da Lei nº 20.059, de 
-2026. 
- 
- 
- 
- 
-  
-Lei nº 18.489, de 2022 - art. 2º 
- 
-Art. 2º O produto da arrecadação do ICMS de que 
-trata o art. 1º desta Lei será distribuído de acordo 
-com Índice de Participação dos Municípios - 
-Imposto sobre Operações Relativas à Circulação 
-de Mercadorias e sobre Prestações de Serviços de 
-Transporte Interestadual e Intermunicipal e de 
-Comunicação (IPM-ICMS), definido mediante os 
-seguintes percentuais e critérios:
+§
 
-<!-- página 6 -->
-4 
- 
- 
+EM nº 115/2026
+
+ANEXO ÚNICO COMPARATIVO DA LEGISLAÇÃO E JUSTIFICATIVA DA ALTERAÇÃO
+
+|  | Redação Atual |  | Redação Proposta | Justificativa |
+| --- | --- | --- | --- | --- |
+|  | Lei nº 20.059, de 2026 - art. 2º |  |  |  |
+| Art. 2º O produto da arrecadação do IBS de que trata o art. 1º desta Lei será repartido de acordo com o Índice de Participação dos Municípios - Imposto sobre Bens e Serviços (IPM-IBS), definido mediante os seguintes percentuais e critérios: ................................................................................ II – 10% (dez por cento) com base no índice “IPM Educacional”, composto por indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos, nos termos da fórmula final constante do: ................................................................................ III – 5% (cinco por cento) com base no índice “IPM Ambiental”, composto por indicadores de preservação ambiental, nos termos da fórmula final constante do Anexo III desta Lei; e ................................................................................ § 2º A produção e apuração dos índices “IPM Educacional” e “IPM Ambiental” de que tratam os incisos II e III do caput deste artigo serão realizadas por comissões instituídas por meio de decreto do Governador do Estado e coordenadas pelo Poder Executivo, que definirão os parâmetros de cálculo para cada índice, assegurada a participação dos Municípios ou de suas associações. |  |  | Art. 1º Fica instituída a comissão responsável pela produção e apuração do índice “IPM Educacional” de que trata os §§ 2º e 4º do art. 2º da Lei nº 20.059, de 14 de agosto de 2026, que será composta de um representante titular e respectivo suplente indicados pelos seguintes órgãos e entidades: I – Secretaria de Estado da Fazenda (SEF), cujo representante presidirá e coordenará a comissão; II – Secretaria de Estado da Educação (SED); III – Tribunal de Contas do Estado de Santa Catarina (TCE/SC); IV – Ministério Público de Santa Catarina (MPSC); V – Conselho Estadual de Educação (CEE); VI – Assembleia Legislativa do Estado de Santa Catarina (Alesc); VII – Federação de Consórcios, Associações de Municípios e Municípios de Santa Catarina (FECAM); VIII – Conselho de Órgãos Fazendários Municipais de Santa Catarina (CONFAZ- M/SC); e | A presente minuta de Decreto regulamenta os repartição do produto da arrecadação do Imposto sobre Bens e Serviços (IBS) pertencente aos Municípios. Nos termos do § 2º do art. 2º da mencionada Lei, tais comissões devem ser O art. 1º institui a comissão responsável pelo |
+
+|  | §§ 2º, 4º e 5º do art. 2º da |
+| --- | --- |
+| Lei nº 20.059, de 14 de agosto de 2026, |  |
+| instituindo as comissões responsáveis |  |
+| pela produção e apuração dos índices |  |
+| “IPM Educacional” e “IPM Ambiental” |  |
+| previstos nos incisos II e III do caput do art. |  |
+| 1º da mencionada Lei, que servirão como |  |
+| base para determinar a |  |
+
+|  | instituídas por meio de decreto do |
+| --- | --- |
+| Governador do Estado, serão |  |
+| coordenadas pelo Poder Executivo e |  |
+| definirão os parâmetros de cálculo para |  |
+| cada índice. |  |
+
+|  | “IPM Educacional”, que será |
+| --- | --- |
+| presidida e coordenada pelo |  |
+| representante da Secretaria de Estado da |  |
+| Fazenda e composta por representantes |  |
+| das entidades relacionadas no inciso III do |  |
+| § 4º da mencionada Lei. |  |
+
+1
+
 II – 10% (dez por cento) com base no índice ‘IPM 
 Educacional’ de que trata a lei que dispõe sobre a 
 repartição do produto da arrecadação do Imposto 

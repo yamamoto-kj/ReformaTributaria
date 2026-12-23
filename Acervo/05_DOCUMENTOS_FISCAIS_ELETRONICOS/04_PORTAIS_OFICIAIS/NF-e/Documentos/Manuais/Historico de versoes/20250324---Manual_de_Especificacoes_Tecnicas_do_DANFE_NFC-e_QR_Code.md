@@ -1,6 +1,6 @@
 # 20250324---Manual_de_Especificacoes_Tecnicas_do_DANFE_NFC-e_QR_Code
 
-> Conversão automática do PDF original `20250324---Manual_de_Especificacoes_Tecnicas_do_DANFE_NFC-e_QR_Code.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `20250324---Manual_de_Especificacoes_Tecnicas_do_DANFE_NFC-e_QR_Code.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -24,6 +24,16 @@ Manual de Padrões
 |  | pág. 10 Possibilidade de inclusão no DANFE NFC-e de informações IDs: I15, I16, I17 e I17a, tags: vFrete, vSeg, vDesc e vOutro, a critério da UF, poderem estar discriminadas por item. Adicionado modelo de DANFE NFC-e para a ocorrência. |
 |  | pág. 13 de: Esta divisão é reservada para a impressão de mensagens de interesse fiscal que constem do campo informações fiscais do arquivo eletrônico da NFC-e (tag: infAdFisco). Para: Esta divisão é reservada para a impressão de mensagens de interesse fiscal que constem do campo informações fiscais do arquivo eletrônico da NFC-e (tag: infAdFisco) ou, a critério da UF, a tagxMsg contida no XML de retorno da autorização da NFC-e. |
 | Março/2025 | Item 3.1.1 – Informações de Cabeçalho |
+
+Inclusão de CPF como emissor de NFC-e.
+
+Item 4.4 - Geração da imagem do QR Code para NFC-e – Leiaute Versão 3.00
+
+Inclusão da versão 3.00 do QR Code do DANFE NFC-e
+
+Item 5.3 – Relação de mensagens de validações
+
+Exclusão da denegação
 
 Manual de Padrões
 
@@ -74,7 +84,7 @@ Sumário
 
 4.3 Geração da imagem do QR Code para NFC-e – Versão 2.00 ....................................... 20
 
-4.3.1 Parâmetros da URL do QR Code na emissão ONLINE  – Versão 2.00 .................... 21
+4.3.1 Parâmetros da URL do QR Code na emissão ONLINE – Versão 2.00 .................... 21
 
 4.3.2 Parâmetros da URL do QR Code na emissão em contingência OFFLINE – Versão 2.00
 
@@ -82,13 +92,13 @@ Sumário
 
 4.3.3 Conceito e objetivo do hash do QR Code – Versão 2.00 .......................................... 23
 
-4.3.4 Geração do Hash do QR Code na emissão ONLINE  – Versão 2.00 ........................ 23
+4.3.4 Geração do Hash do QR Code na emissão ONLINE – Versão 2.00 ........................ 23
 
 4.3.5 Geração do Hash do QR Code na emissão em contingência OFFLINE – Versão 2.00
 
 24
 
-4.3.6 Exemplo de QR Code e Hash QR Code  – Versão 2.00 ........................................... 24
+4.3.6 Exemplo de QR Code e Hash QR Code – Versão 2.00 ........................................... 24
 
 4.4 Geração da imagem do QR Code para NFC-e – Versão 3.00 ....................................... 28
 
@@ -150,7 +160,7 @@ no que concerne à alteração da versão do QR Code:
 
 ▪ 04/06/2018 - Início da homologação da versão 4.00 do XML para a NFC-e
 
-▪ 02/07/2018 – Início da produção da versão 4.00 do XML para a NFC-e  – início da
+▪ 02/07/2018 – Início da produção da versão 4.00 do XML para a NFC-e – início da
 
 concomitância com a versão 1.00 do QR Code (a versão 4.00 do XML da NFC-e aceitará
 
@@ -250,9 +260,96 @@ Seguem abaixo nas Figuras 1A e 1B as divisões de informações que compõem o
 
 DANFE NFC-e.
 
-Figura 1A:  Modelo DANFE NFC-e – QR Code na lateral
+Figura 1A: Modelo DANFE NFC-e – QR Code na lateral
+
+<!-- figura 60f42814f045 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e com QR Code na lateral (Figura 1A)
+>
+> Blocos de cima para baixo, com o nome que a figura dá a cada um. Os valores são de exemplo.
+>
+> **1. Cabeçalho** (centralizado)
+>
+> - CNPJ: 00.000.000/000-99 **Razão Social da Empresa**
+> - Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ
+> - Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica
+>
+> **2. Detalhes de produtos/serviços**
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | PRODUTO | 1 | CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 | LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 | CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 | LT | 30,00 | 30,00 |
+>
+> **3. Informações de totais do DANFE NFC-e** (rótulo à esquerda, valor à direita)
+>
+> | Rótulo | Valor |
+> |---|---|
+> | Qtde. total de itens | 4 |
+> | Valor total R$ | 138,74 |
+> | Desconto R$ | 8,00 |
+> | **Valor a Pagar R$** | **130,74** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Dinheiro | 150,74 |
+> | Troco R$ | 20,00 |
+>
+> **4. Consulta via chave de acesso** (centralizado)
+>
+> - **Consulte pela Chave de Acesso em**
+> - www.fazenda.rj.gov.br/nfce/consulta
+> - 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+>
+> **5. Consulta via QR Code**: QR Code de exemplo, à esquerda. Os blocos 6 e 7 ficam à direita dele.
+>
+> **6. Informações sobre o consumidor**
+>
+> - **CONSUMIDOR - CPF 000.000.000-00** - nome e endereço (dado de exemplo)
+>
+> **7. Identificação da NFC-e**
+>
+> - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+> - **Protocolo de autorização:** 314 1300004001 80
+> - **Data de autorização** 10/03/2015 15:03:53
+>
+> **8. Mensagem de interesse do contribuinte** (centralizado, no rodapé)
+>
+> - Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62
 
 Figura 1B: QR Code centralizado
+
+<!-- figura b3e8e8a3738d -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e com QR Code centralizado (Figura 1B)
+>
+> A figura mostra só a parte de baixo do DANFE NFC-e, tudo centralizado. Blocos de cima para baixo, com o nome que a figura dá a cada um. Os valores são de exemplo.
+>
+> **1. Consulta via chave de acesso**
+>
+> - **Consulte pela Chave de Acesso em**
+> - www.fazenda.rj.gov.br/nfce/consulta
+> - 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+>
+> **2. Informações sobre o consumidor**
+>
+> - **CONSUMIDOR - CPF 000.000.000-00**
+>
+> **3. Identificação da NFC-e**
+>
+> - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+> - **Protocolo de autorização:** 314 1300004001 80
+> - **Data de autorização** 10/03/2015 15:03:53
+>
+> **4. Consulta via QR Code centralizado**: QR Code de exemplo, abaixo da identificação.
+>
+> **5. Mensagem de interesse do contribuinte**
+>
+> - Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62
 
 Manual de Padrões
 
@@ -267,13 +364,28 @@ O cabeçalho deverá conter as seguintes informações:
 
 ▪ CNPJ do Emitente – formatado com a máscara 99.999.999/9999-99 (ID: C02, tag: CNPJ)
 
-| CPF do Emitente – formatado com a máscara 999.999.999-99 (ID: C02a, tag: CPF) |  |  |
+| CPF do Emitente – formatado com a máscara 999.999.999-99 (ID: C02a, tag: CPF); |  |  |
 | --- | --- | --- |
-| zão Social | ou Nome do Emitente | (ID: C03, tag: xNome); |
+| Razão Social | ou Nome do Emitente | (ID: C03, tag: xNome); |
 
-ou CPF do Emitente – formatado com a máscara 999.999.999-99 (ID: C02a, tag: CPF); ▪ Razão Social ou Nome do Emitente (ID: C03, tag: xNome); ▪ Endereço Completo do Emitente sem a indicação do país ▪ Texto: “Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica”.  A critério do emissor da NFC-e poderá ser incluído, no canto esquerdo desta divisão, o logotipo da empresa ou o logotipo da NFC-e.
+ou ▪ ▪ Endereço Completo do Emitente sem a indicação do país ▪ Texto: “Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica”. A critério do emissor da NFC-e poderá ser incluído, no canto esquerdo desta divisão, o logotipo da empresa ou o logotipo da NFC-e.
 
 3.1.2 Divisão II – Informações de detalhes de produtos/serviços
+
+<!-- figura 2f410481dee4 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Exemplo: Detalhes de produtos/serviços no DANFE NFC-e
+>
+> | Código | Descrição | Qtde UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|
+> | 003277 | PRODUTO | 1 CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 LT | 30,00 | 30,00 |
+>
+> Uma seta com o rótulo "Detalhes de produtos/serviços" aponta para o bloco.
 
 Figura 2: Detalhes de produtos/serviços
 
@@ -318,6 +430,24 @@ Manual de Padrões
 
 3.1.3 Divisão III – Informações de Totais do DANFE NFC-e
 
+<!-- figura e3a0d7610272 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Modelo: informações de totais do DANFE NFC-e
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 4 |
+> | Valor total R$ | 138,74 |
+> | Desconto R$ | 8,00 |
+> | **Valor a Pagar R$** | **130,74** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Dinheiro | 150,74 |
+> | Troco R$ | 20,00 |
+>
+> Uma seta identifica este bloco como "Informações de totais do DANFE NFC-e".
+
 Figura 3: informações de totais do DANFE NFC-e
 
 Esta divisão define os totais que deverão ser impressos no DANFE NFC-e de
@@ -343,6 +473,36 @@ vFrete, vSeg, vDesc e vOutro);
 OBS.: Estas informações, a critério da UF, podem estar discriminadas por item (IDs: I15,
 
 I16, I17 e I17a, tags: vFrete, vSeg, vDesc e vOutro).
+
+<!-- figura 19bcfa1f4710 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e com itens, frete e desconto por item (exemplo)
+>
+> Blocos de cima para baixo:
+>
+> 1. Cabeçalho: caixa "LOGO da EMPRESA"; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; "Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ"; "Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica".
+> 2. Itens (colunas Código, Descrição, Qtde UN, Vl Unit, Vl Total). Frete e desconto de item aparecem em itálico, logo abaixo do item, na coluna Vl Total:
+>
+> | Código | Descrição | Qtde UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|
+> | 003277 | Cadeira Est. Comtemp. | 2 Peça | 500,00 | 1.000,00 |
+> | | *Frete* | | | *25,00* |
+> | 085273 | Mesa | 1 Peça | 1.500,00 | 1.500,00 |
+> | | *Desconto* | | | *-500,00* |
+> | | *Frete* | | | *25,00* |
+>
+> 3. Totais: Qtde. total de itens 2; Valor total R$ 2.500,00; Desconto total R$ -500,00; Frete total R$ 50,00; **Valor a Pagar R$ 2.050,00** (negrito).
+> 4. Pagamento (FORMA PAGAMENTO / VALOR PAGO R$): Cartão de crédito 1.050,00; Cartão de crédito 1.000,00.
+> 5. Centralizado: **Consulte pela Chave de Acesso em**, www.fazenda.rj.gov.br/nfce/consulta, chave em 11 grupos de 0000.
+> 6. QR Code à esquerda; à direita:
+>    - **CONSUMIDOR** CPF: 099.999.999-99 - Rua Dois de Fevereiro, 30, Icaraí - Niterói - RJ - CEP: 88.999-999
+>    - **NFC-e nº 000000001  Série 001  10/03/2015 15:03:53**
+>    - **Via empresa**
+>    - **Protocolo de autorização:** 314 1300004001 80
+>    - **Data de autorização** 10/03/2015 15:03:53
+> 7. Rodapé centralizado: "Tributos Totais Incidentes (Lei Federal 12.741/2012) - Total R$200,00 10%Federal 40%Estadual 30%Municipal 30%".
 
 Figura C: DANFE NFC-e
 
@@ -381,7 +541,7 @@ e, conforme NT 2016.002.
 
 3.1.4 Divisão IV – Informações da consulta via chave de acesso
 
-Esta divisão contém as informações referentes à consulta NFC-e.  Deve iniciar
+Esta divisão contém as informações referentes à consulta NFC-e. Deve iniciar
 
 com o texto “Consulte pela Chave de Acesso em” seguido do endereço eletrônico para
 
@@ -416,7 +576,54 @@ Manual de Padrões
 
 11
 
+<!-- figura 2e643b1ba838 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Modelo: parte inferior do DANFE NFC-e, com QR Code, consumidor e identificação da nota
+>
+> Blocos, de cima para baixo:
+>
+> 1. Centralizado: **Consulte pela Chave de Acesso em**; `www.fazenda.rj.gov.br/nfce/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 2. QR Code à esquerda. Legenda: "Consulta via QR Code à esquerda".
+> 3. À direita do QR Code:
+>    - **CONSUMIDOR - CPF 000.000.000-00** - (nome de exemplo) - Rua Esperança, 100, Bairro Maré, Guarujá - SP. Legenda: "Informações sobre o consumidor".
+>    - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+>    - **Protocolo de autorização:** 314 1300004001 80. Legenda: "Identificação da NFC-e".
+>    - **Data de autorização** 10/03/2015 15:03:53
+> 4. Rodapé, abaixo do QR Code: `Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62`. Legenda: "Mensagem de interesse do contribuinte".
+
 Figura 4: layout DANFE NFC-eQR Code à esquerda
+
+<!-- figura 10c63d7e41ab -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e com QR Code centralizado (Figura 1B)
+>
+> A figura mostra só a parte de baixo do DANFE NFC-e, tudo centralizado. Blocos de cima para baixo, com o nome que a figura dá a cada um. Os valores são de exemplo.
+>
+> **1. Consulta via chave de acesso**
+>
+> - **Consulte pela Chave de Acesso em**
+> - www.fazenda.rj.gov.br/nfce/consulta
+> - 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+>
+> **2. Informações sobre o consumidor**
+>
+> - **CONSUMIDOR - CPF 000.000.000-00**
+>
+> **3. Identificação da NFC-e**
+>
+> - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+> - **Protocolo de autorização:** 314 1300004001 80
+> - **Data de autorização** 10/03/2015 15:03:53
+>
+> **4. Consulta via QR Code centralizado**: QR Code de exemplo, abaixo da identificação.
+>
+> **5. Mensagem de interesse do contribuinte**
+>
+> - Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62
 
 Figura 5: layout DANFE NFC-eQR Code centralizado
 
@@ -487,7 +694,7 @@ PR09, tag: nProt) obtido para NFC-e e a data e hora da autorização (ID: PR08, 
 
 dhRecbto). A data de autorização é fornecida pela SEFAZ no formato UTC e deve ser
 
-impressa no DANFE NFC-e convertida para o horário local.  No caso de emissão em
+impressa no DANFE NFC-e convertida para o horário local. No caso de emissão em
 
 contingência a informação sobre o protocolo de autorização será suprimida.
 
@@ -519,6 +726,58 @@ Manual de Padrões
 <!-- página 13 -->
 
 13
+
+<!-- figura 81368f80be82 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e em contingência off-line, nas duas disposições do QR Code (via consumidor)
+>
+> A figura mostra dois modelos lado a lado com o mesmo conteúdo. Nos dois, setas marcam as duas áreas em que a contingência é impressa, com a legenda "Área de mensagem fiscal -contingência-".
+>
+> Partes comuns, de cima para baixo:
+>
+> 1. Cabeçalho: logotipo da NFC-e à esquerda; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. **Primeira área de mensagem fiscal**, faixa com fundo cinza entre o cabeçalho e os itens: **EMITIDA EM CONTINGÊNCIA** e, abaixo, **Pendente de autorização**.
+> 3. Itens:
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | PRODUTO | 1 | CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 | LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 | CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 | LT | 30,00 | 30,00 |
+>
+> 4. Totais e pagamento:
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 6 |
+> | Valor total R$ | 138,74 |
+> | Desconto R$ | 8,00 |
+> | Frete R$ | 10,00 |
+> | **Valor a Pagar R$** | **140,74** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Dinheiro | 150,74 |
+> | Troco R$ | 10,00 |
+>
+> 5. Consulta, centralizada: **Consulte pela Chave de Acesso em**; `http://nfce.fazenda.rj.gov.br/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+>
+> Modelo da esquerda (QR Code ao lado das informações):
+>
+> 6. QR Code à esquerda e, à direita dele:
+>    - **CONSUMIDOR** - CPF 000.000.000-00 - (nome de exemplo) - Rua Esperança, 100, Bairro Maré, Guarujá - SP
+>    - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53** e, abaixo, **Via consumidor**
+>    - **Segunda área de mensagem fiscal**: **EMITIDA EM CONTINGÊNCIA** e, abaixo, Pendente de autorização
+> 7. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62`.
+>
+> Modelo da direita (QR Code abaixo das informações, tudo centralizado):
+>
+> 6. **CONSUMIDOR** - CPF 000.000.000-00 - (nome de exemplo) - Rua Esperança, 100, Bairro Maré, Guarujá - SP
+> 7. **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53 - Via consumidor**
+> 8. **Segunda área de mensagem fiscal**: **EMITIDA EM CONTINGÊNCIA** e, abaixo, Pendente de autorização
+> 9. QR Code
+> 10. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62`.
 
 Figura 6: DANFE NFC-e emitida em contingência
 
@@ -638,7 +897,74 @@ Exemplo 1: DANFE NFC-e normal com vários itens e sem identificação do consumi
 
 DANFE NFC-e completo
 
+<!-- figura 5bc4df0cddb7 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e completo, consumidor não identificado
+>
+> Blocos, de cima para baixo:
+>
+> 1. Cabeçalho centralizado: `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Itens:
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | PRODUTO | 1 | CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 | LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 | CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 | LT | 30,00 | 30,00 |
+>
+> 3. Totais e pagamento:
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 4 |
+> | Valor total R$ | 138,74 |
+> | Desconto R$ | 8,00 |
+> | **Valor a Pagar R$** | **130,74** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Dinheiro | 150,74 |
+> | Troco R$ | 20,00 |
+>
+> 4. Consulta, centralizada: **Consulte pela Chave de Acesso em**; `www.fazenda.rj.gov.br/nfce/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 5. QR Code de exemplo à esquerda e, à direita dele:
+>    - **CONSUMIDOR NÃO IDENTIFICADO**
+>    - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+>    - **Protocolo de autorização:** 314 1300004001 80
+>    - **Data de autorização** 10/03/2015 15:03:53
+> 6. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62`.
+
 DANFE NFC-e Resumido
+
+<!-- figura f60d98aadda1 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e resumido (sem o detalhe dos itens), com consumidor identificado
+>
+> Blocos, de cima para baixo, tudo centralizado salvo os totais:
+>
+> 1. Cabeçalho: `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Totais e pagamento (não há lista de itens):
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 4 |
+> | Valor total R$ | 138,74 |
+> | Desconto R$ | 8,00 |
+> | **Valor a Pagar R$** | **130,74** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Dinheiro | 150,74 |
+> | Troco R$ | 20,00 |
+>
+> 3. Consulte pela Chave de Acesso em `www.fazenda.rj.gov.br/nfce/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 4. **CONSUMIDOR** - CPF 000.000.000-00 - (nome de exemplo) - Rua Esperança, 100, Bairro Maré, Guarujá - SP.
+> 5. **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+> 6. **Protocolo de autorização:** 314 1300004001 80
+> 7. **Data de autorização** 10/03/2015 15:03:53
+> 8. QR Code de exemplo, centralizado, abaixo das informações.
+> 9. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62`.
 
 Manual de Padrões
 
@@ -655,7 +981,76 @@ entrega)
 
 DANFE NFC-e completo
 
+<!-- figura da27e626f50e -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e completo com logotipo, desconto e frete nos totais (via empresa)
+>
+> Blocos, de cima para baixo:
+>
+> 1. Cabeçalho: quadro "LOGO da EMPRESA" à esquerda; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Itens (como impresso na figura):
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | Cadeira Est. Comtemp. | 2 | Peça | 500,00 | 1.000,00 |
+> | 085273 | Mesa | 1 | Peça | 1.500,00 | 1.000,00 |
+>
+> 3. Totais e pagamento:
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 2 |
+> | Valor total R$ | 2.500,00 |
+> | Desconto R$ | 500,00 |
+> | Frete R$ | 50,00 |
+> | **Valor a Pagar R$** | **2.050,00** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Cartão de crédito | 1.050,00 |
+> | Cartão de crédito | 1.000,00 |
+>
+> 4. Consulta, centralizada: **Consulte pela Chave de Acesso em**; `www.fazenda.rj.gov.br/nfce/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 5. QR Code de exemplo à esquerda e, à direita dele:
+>    - **CONSUMIDOR** `CPF: 099.999.999-99 - Rua Dois de Fevereiro, 30, Icaraí - Niterói - RJ - CEP: 88.999-999`
+>    - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+>    - **Via empresa**
+>    - **Protocolo de autorização:** 314 1300004001 80
+>    - **Data de autorização** 10/03/2015 15:03:53
+> 6. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012) - Total R$200,00 10% Federal 40% Estadual 30% Municipal 30%`.
+
 DANFE NFC-e Resumido
+
+<!-- figura 03cf1d94cfe4 -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e resumido (sem o detalhe dos itens), com desconto e frete (via consumidor)
+>
+> Blocos, de cima para baixo, tudo centralizado salvo os totais:
+>
+> 1. Cabeçalho: `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Totais e pagamento (não há lista de itens):
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 2 |
+> | Valor total R$ | 2.500,00 |
+> | Desconto R$ | 500,00 |
+> | Frete R$ | 50,00 |
+> | **Valor a Pagar R$** | **2.050,00** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Cartão de crédito | 1.050,00 |
+> | Cartão de crédito | 1.000,00 |
+>
+> 3. Consulte pela Chave de Acesso em `www.fazenda.rj.gov.br/nfce/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 4. **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+> 5. **Via consumidor**
+> 6. **CONSUMIDOR** `CPF: 099.999.999-99 - Rua Dois de Fevereiro, 30, Icaraí - Niterói - RJ - CEP: 88.999-999`
+> 7. **Protocolo de autorização:** 314 1300004001 80
+> 8. **Data de autorização** 10/03/2015 15:03:53
+> 9. QR Code de exemplo, centralizado, abaixo das informações.
+> 10. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012) - Total R$200,00 10% Federal 40% Estadual 30% Municipal 30%`.
 
 Manual de Padrões
 
@@ -670,7 +1065,81 @@ formas de pagamento e com identificação do consumidor
 
 Via Consumidor
 
+<!-- figura dd8f3013c48f -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e emitido em contingência (via consumidor)
+>
+> Blocos, de cima para baixo:
+>
+> 1. Cabeçalho: quadro "LOGO da EMPRESA" à esquerda; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Faixa com fundo cinza, entre o cabeçalho e os itens: **EMITIDA EM CONTINGÊNCIA** e, abaixo, **Pendente de autorização**.
+> 3. Itens (como impresso na figura):
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | Tablet | 2 | Peça | 500,00 | 1.000,00 |
+> | 085273 | Smartphone | 1 | Peça | 1.500,00 | 1.000,00 |
+>
+> 4. Totais e pagamento:
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 2 |
+> | Valor total R$ | 2.500,00 |
+> | Desconto R$ | 500,00 |
+> | **Valor a Pagar R$** | **2.000,00** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Cartão de crédito | 1.000,00 |
+> | Cartão de crédito | 1.000,00 |
+>
+> 5. Consulta, centralizada: **Consulte pela Chave de Acesso em**; `www.fazenda.rj.gov.br/nfce/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 6. QR Code de exemplo à esquerda e, à direita dele:
+>    - **CONSUMIDOR** `CNPJ: 99.999.999/00001-99`
+>    - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+>    - **Via consumidor**
+>    - **EMITIDA EM CONTINGÊNCIA** e, abaixo, Pendente de autorização (no lugar do protocolo e da data de autorização)
+> 7. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012) - Total R$200,00 10% Federal 40% Estadual 30% Municipal 30%`.
+
 Via Empresa
+
+<!-- figura 11f735f11fd7 -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e emitido em contingência (via consumidor)
+>
+> Blocos, de cima para baixo:
+>
+> 1. Cabeçalho: quadro "LOGO da EMPRESA" à esquerda; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Faixa com fundo cinza, entre o cabeçalho e os itens: **EMITIDA EM CONTINGÊNCIA** e, abaixo, **Pendente de autorização**.
+> 3. Itens (como impresso na figura):
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | Tablet | 2 | Peça | 500,00 | 1.000,00 |
+> | 085273 | Smartphone | 1 | Peça | 1.500,00 | 1.000,00 |
+>
+> 4. Totais e pagamento:
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 2 |
+> | Valor total R$ | 2.500,00 |
+> | Desconto R$ | 500,00 |
+> | **Valor a Pagar R$** | **2.000,00** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Cartão de crédito | 1.000,00 |
+> | Cartão de crédito | 1.000,00 |
+>
+> 5. Consulta, centralizada: **Consulte pela Chave de Acesso em**; `www.fazenda.rj.gov.br/nfce/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 6. QR Code de exemplo à esquerda e, à direita dele:
+>    - **CONSUMIDOR** `CNPJ: 99.999.999/00001-99`
+>    - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+>    - **Via consumidor**
+>    - **EMITIDA EM CONTINGÊNCIA** e, abaixo, Pendente de autorização (no lugar do protocolo e da data de autorização)
+> 7. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012) - Total R$200,00 10% Federal 40% Estadual 30% Municipal 30%`.
 
 Manual de Padrões
 
@@ -740,6 +1209,22 @@ O QR code a ser impresso na Nota Fiscal do Consumidor eletrônica – NFC-e
 
 seguirá o padrão internacional ISO/IEC 18004.
 
+<!-- figura 9db438732ce1 -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Diagrama: estrutura de um QR Code
+>
+> Desenho de um QR Code com as áreas coloridas e a legenda (em inglês):
+>
+> 1. **Version Information** (azul): dois blocos, um à esquerda do marcador do canto superior direito e outro acima do marcador do canto inferior esquerdo.
+> 2. **Format Information** (vermelho): faixas junto aos três marcadores de posição.
+> 3. **Data and Error Correction Keys** (cinza): o restante da área.
+> 4. **Required Patterns** (preto e branco):
+>    - 4.1. **Position**: os três quadrados grandes, nos cantos superior esquerdo, superior direito e inferior esquerdo.
+>    - 4.2. **Alignment**: o quadrado menor, próximo ao canto inferior direito.
+>    - 4.3. **Timing**: as linhas pontilhadas que ligam os marcadores de posição.
+
 Figura 7: Padrão da imagem do QR Code – Fonte: Wikipédia
 
 O QR Code deverá existir no DANFE NFC-e relativo à emissão em operação
@@ -768,6 +1253,16 @@ Manual de Padrões
 <!-- página 20 -->
 
 20
+
+<!-- figura 4da8629a57dd -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Fluxo: consulta da NFC-e pela leitura do QR Code
+>
+> 1. DANFE NFC-e impresso → celular: o consumidor fotografa o QR Code ("foto QRCode").
+> 2. Celular: o aplicativo decodifica o QR Code ("Decodificando").
+> 3. Celular → Site: abre a página de consulta da NFC-e, com os itens e os totais da compra ("Site").
 
 Figura 8: Processo de leitura do QR Code (adaptado)
 
@@ -801,7 +1296,7 @@ informações:
 | --- | --- | --- | --- |
 |  |  | NFC-e. Exemplo: http://www.sefazexemplo.gov.br/NFC-e/QR Code?p= |  |
 
-2ª parte: Parâmetros constantes da tabela 2 para emissão online (seção 4.3.1) e  da
+2ª parte: Parâmetros constantes da tabela 2 para emissão online (seção 4.3.1) e da
 
 tabela 3 para emissão em contingência off-line (seção 4.3.2), utilizando query
 
@@ -844,7 +1339,7 @@ NFC-e emitidas de forma online (sem contingência), e outra para as NFC-e emitid
 
 contingência off-line.
 
-4.3.1 Parâmetros da URL do QR Code na emissão ONLINE  – Versão 2.00
+4.3.1 Parâmetros da URL do QR Code na emissão ONLINE – Versão 2.00
 
 Posição Discrição do
 
@@ -890,9 +1385,9 @@ quantidade de bytes indicada.
 
 Dessa forma, o modelo da URL na emissão online, será:
 
-|  | http://&lt;dominio&gt;/nfce/qrcode?p=&lt;chave acesso&gt;\|&lt;versao qrcode&gt;\|&lt;tipo ambien _ _ _ |  |
+|  | http://&lt;dominio&gt;/nfce/qrcode?p=&lt;chave_acesso&gt;\|&lt;versao_qrcode&gt;\|&lt;tipo_ambien |  |
 | --- | --- | --- |
-|  | te&gt;\|&lt;identificador csc&gt;\|&lt;codigo hash&gt; _ _ |  |
+|  | te&gt;\|&lt;identificador_csc&gt;\|&lt;codigo_hash&gt; |  |
 
 Manual de Padrões
 
@@ -903,9 +1398,9 @@ Manual de Padrões
 
 4.3.2 Parâmetros da URL do QR Code na emissão em contingência OFFLINE – Versão 2.00
 
-Byte
-
 Posição Descrição do
+
+Byte
 
 Orientações de preenchimento
 
@@ -991,7 +1486,7 @@ Manual de Padrões
 
 A fim de garantir maior segurança ao processo da NFC-e no que diz respeito à
 
-impressão do DANFE NFC-e e à geração de QR Code, foi incluído o  parâmetro “hash do QR
+impressão do DANFE NFC-e e à geração de QR Code, foi incluído o parâmetro “hash do QR
 
 Code”.
 
@@ -1033,7 +1528,7 @@ no Portal Nacional NFC-e - Desenvolvedor (http://nfce.encat.org/desenvolvedor/) 
 
 "Validador de SHA1 e HEXA".
 
-4.3.4 Geração do Hash do QR Code na emissão ONLINE  – Versão 2.00
+4.3.4 Geração do Hash do QR Code na emissão ONLINE – Versão 2.00
 
 Os passos para geração do Hash do QR Code na emissão online estão descritos
 
@@ -1078,7 +1573,7 @@ empresa está localizada);
 
 correspondendo a 40 bytes.
 
-4.3.6 Exemplo de QR Code e Hash QR Code  – Versão 2.00
+4.3.6 Exemplo de QR Code e Hash QR Code – Versão 2.00
 
 A seguir se apresentam exemplos de QR Code para facilitar as implementações
 
@@ -1088,7 +1583,7 @@ hipotético serve para orientá-lo no desenvolvimento da montagem da URL de cons
 
 Code, como também na geração da imagem do QR Code.
 
-4.3.6.1 Exemplo de QR Code para NFC-e ONLINE  – Versão 2.00
+4.3.6.1 Exemplo de QR Code para NFC-e ONLINE – Versão 2.00
 
 Considere uma situação hipotética de emissão de NFC-e em ambiente de
 
@@ -1151,7 +1646,7 @@ O resultado da URL formada deverá ser incluída na imagem QR Code:
 
 |  | 1ª parte |  | http://www.sefazexemplo.gov.br/nfce/qrcode?p= |
 | --- | --- | --- | --- |
-| 2ª parte | 2ª parte |  | 28170800156225000131650110000151341562040824\|2\|1\|1\|DC6AE2C2B9A9 92BE59679AC365E29922DE6B7511 |
+|  | 2ª parte |  | 28170800156225000131650110000151341562040824\|2\|1\|1\|DC6AE2C2B9A9 92BE59679AC365E29922DE6B7511 |
 
 Tabela 4: Demonstração das partes componentes da URL da consulta via QR Code
 
@@ -1165,7 +1660,15 @@ E59679AC365E29922DE6B7511
 
 A Erro! Fonte de referência não encontrada.09 foi gerada com a URL
 
-apresentada acima. Se desejar, você pode testar efetuando a leitura  do QR Code da Figura.
+apresentada acima. Se desejar, você pode testar efetuando a leitura do QR Code da Figura.
+
+<!-- figura cde117f4d695 -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Exemplo: QR Code gerado do exemplo hipotético (NFC-e on-line)
+>
+> Só a imagem do QR Code, sem texto junto.
 
 Figura 9: QR Code gerado do exemplo hipotético
 
@@ -1176,7 +1679,7 @@ Manual de Padrões
 
 26
 
-4.3.6.2 Exemplo de QR Code e Hash QR Code para NFC-e OFFLINE  – Versão 2.00
+4.3.6.2 Exemplo de QR Code e Hash QR Code para NFC-e OFFLINE – Versão 2.00
 
 Considere uma situação hipotética de emissão de NFC-e em ambiente de
 
@@ -1273,7 +1776,7 @@ O resultado da URL formada deverá ser incluída na imagem QR Code:
 
 |  | 1ª parte |  | http://www.sefazexemplo.gov.br/nfce/qrcode?p= |  |  |
 | --- | --- | --- | --- | --- | --- |
-| 2ª parte | 2ª parte |  |  | 28170800156225000131650110000151349562040824\|2\|1\|02\|60.90\|797a4759 |  |
+|  | 2ª parte |  |  | 28170800156225000131650110000151349562040824\|2\|1\|02\|60.90\|797a4759 |  |
 |  |  |  |  | 685578312f5859597a6b7357422b6650523351633530633d\|1\|4615A93BB0D7 |  |
 |  |  |  |  | C4E780F8D30EE77EDD5BA55C7D66 |  |
 
@@ -1290,6 +1793,14 @@ http://www.sefazexemplo.gov.br/nfce/qrcode?p=28170800156225000131650110000151349
 A Erro! Fonte de referência não encontrada.10 foi gerada com a URL
 
 apresentada acima. Se desejar, você pode testar efetuando a leitura do QR Code da Figura.
+
+<!-- figura c7343ce7a790 -->
+
+> **[Figura, página 27, descrita em texto a partir da imagem]**
+>
+> Exemplo: QR Code gerado do exemplo hipotético (NFC-e off-line)
+>
+> Só a imagem do QR Code, sem texto junto.
 
 Figura 10: QR Code gerado do exemplo hipotético
 
@@ -1322,6 +1833,8 @@ informações:
 | --- | --- | --- | --- | --- | --- |
 |  | Exemplo: http://www.sefazexemplo.gov.br/nfce/qrcode?p= |  |  |  |  |
 | 2ª parte Parâmetros constantes da |  | tabela 6 | para emissão online e da | tabela 7 | para emissão |
+
+em contingência off-line, utilizando query string. Parâmetros da consulta a chave de acesso da NFC-e separados pelo caractere “|”.
 
 Os endereços de consulta a serem utilizados no QR Code para as Unidades
 
@@ -1400,9 +1913,11 @@ para o CNPJ de Produtor Rural, quanto para o CNPJ de uma Inscrição Estadual no
 
 4.4.1 Parâmetros da URL do QR Code na emissão ONLINE – Versão 3.00
 
+Posição Descrição do Parâmetro Bytes Orientações de preenchimento
+
 | 1º | Chave de Acesso da NFC-e | 44* | Informar a chave de acesso da NFC-e |  |  |
 | --- | --- | --- | --- | --- | --- |
-| 2º Versão do QR Code 1* Para esta versão de documento, preencher o com “ |  |  |  | 3 | ”. |
+| 2º Versão do QR Code 1* Para esta versão de documento, preencher o com |  |  |  | “3”. |  |
 | 3º | Identificação do Ambiente (1 – | 1* | Informar valor do campo B24 do leiaute NFC-e - tpAmb |  |  |
 |  | Produção, 2 – Homologação) |  |  |  |  |
 
@@ -1414,8 +1929,16 @@ quantidade de bytes indicada.
 
 Dessa forma, o modelo da URL na emissão online, será:
 
-|  | http://www.sefazexemplo.gov.br/nfce/qrcode?p=&lt;chave acesso&gt;\| | &lt;3&gt;\| |
+|  | http://www.sefazexemplo.gov.br/nfce/qrcode?p=&lt;chave_acesso&gt;\|&lt;3&gt;\|&lt;tpAmb&gt; |  |
 | --- | --- | --- |
+
+<!-- figura bea9ac61ac4c -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Exemplo: QR Code gerado do exemplo hipotético (versão 3.00, emissão on-line)
+>
+> Só a imagem do QR Code, sem texto junto.
 
 Manual de Padrões
 
@@ -1428,38 +1951,53 @@ Figura 11: QR Code gerado do exemplo hipotético
 
 4.4.2 Parâmetros da URL do QR Code na emissão em contingência OFFLINE – Versão 3.00
 
+Posição Descrição do Parâmetro Bytes Orientações de preenchimento
+
 | 1º | Chave de Acesso da NFC-e | 44* | Informar a chave de acesso da NFC-e |  |  |
 | --- | --- | --- | --- | --- | --- |
-| 2º Versão do QR Code 1* Para esta versão de documento, preencher o com “ |  |  |  | 3 | ”. |
+| 2º Versão do QR Code 1* Para esta versão de documento, preencher o com |  |  |  | “3”. |  |
 | 3º | Identificação do Ambiente | 1* | Informar valor do campo B24 do leiaute NFC-e-tpAmb |  |  |
 |  | (1 – Produção, 2 – |  |  |  |  |
 |  | Homologação) |  |  |  |  |
 
 4º Dia da data de emissão 2* Informar o dia da data de emissão, que consta no campo B09 do
 
+leiaute NFC-e. O valor deverá ter exatamente dois dígitos.
+
 | 5º |  |  | Valor Total da NFC-e |  |  |  |  | 15 |  |  | Informar valor do campo W16 do leiaute NFC-e. O valor deve ser |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  | informado com ponto (“.”) como separador decimal; não informar |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  | separador de milhar ou sinais. |  |  |  |  |  |  |
-| 6º Tipo de Identificação do 1 Destinatário |  |  |  |  |  |  |  |  |  |  | 1=CNPJ; 2=CPF; 3=idEstrangeiro; |  |  |  |  |  |  |
+| 6º Tipo de Identificação do Destinatário 1 |  |  |  |  |  |  |  |  |  |  | 1=CNPJ; 2=CPF; 3=idEstrangeiro; |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  | Caso Destinatário não identificado, informar apenas o separador “\|”. |  |  |  |  |  |  |
 |  | 7º |  |  | Identificação do |  |  |  |  | 3-14 |  | Identificação do Destinatário CPF ou CNPJ na NFC-e. |  |  |  |  |  |  |
 |  |  |  |  |  | Destinatário |  |  |  |  |  | Caso Destinatário estrangeiro ou não identificado, informar apenas o |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  | separador “\|”. |  |  |  |  |  |  |
-| 8º Assinatura |  |  |  |  |  |  |  |  |  |  | Assinatura digital da concatenação dos parâmetros de 1 a 7 |  |  |  |  |  |  |
+| 8º Assinatura |  |  |  |  |  |  |  |  |  |  | Assinatura digital da concatenação dos parâmetros de 1 a 7, |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  | mantendo os separadores (“\|”). |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  | Assinatura no padrão RSA SHA-1 (Base64), com o mesmo |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  | certificado digital que assina a NFC-e. |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  | Este parâmetro deve ser adicionado aos demais usando um |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  | caractere “\|” como separador. |  |  |  |  |  |  |
 
+Tabela 7: Relação de Parâmetros da URL do QR Code para NFC-e OFFLINE
+
 O asterisco (*) na tabela acima indica que o preenchimento deve ser exato com a quantidade de bytes indicada.
 
 Dessa forma, o modelo da URL na emissão contingência offline, será:
 
-|  | http://www.sefazexemplo.gov.br/nfce/qrcode?p=&lt;chave acesso&gt; |  |  |  | \|&lt;3&gt;\| | &lt;tpAmb&gt; |
+|  | http://www.sefazexemplo.gov.br/nfce/qrcode?p=&lt;chave_acesso&gt;\|&lt;3&gt;\|&lt;tpAmb&gt;\|&lt;dia_data_ |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | emissao&gt; | \|&lt;vNF&gt; | \|&lt;tp idDest&gt;\| | &lt;idDest&gt;\| |  |  |
+
+emissao&gt;|&lt;vNF&gt;|&lt;tp_idDest&gt;|&lt;idDest&gt;|ZZSKiypy7fkg22MUv6TUh71EI+wLYWr/fUHJy3Py WnL7d5mzEqtxu6bVbhE7AeNiDTirh1u9gVfC2Hw+Lsno2XNL5FRUc5NcuMTT2hA6E9HY C9gryvtWAIgiCZUNG5cWWLCh0G62QdnNe8iSrlSooQu9Z5g1vbGaTFMxaugzzvo=
+
+<!-- figura 1ced46eae34f -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Exemplo: QR Code gerado do exemplo hipotético (versão 3.00, contingência off-line)
+>
+> Só a imagem do QR Code, sem texto junto.
 
 Figura 12: QR Code gerado do exemplo hipotético
 
@@ -1659,6 +2197,18 @@ Nesta hipótese o consumidor deverá acessá-los pela internet e digitar a chave
 
 acesso composta por 44 caracteres numéricos.
 
+<!-- figura e9abf83a1749 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Consulta NFC-e e NF-e por chave de acesso
+>
+> - `Chave de acesso` *
+> - `Ambiente` *: **Produção** (marcado) / Teste (ambiente de testes para contribuinte)
+> - reCAPTCHA; botão Consultar
+>
+> Texto: "**Chave de Acesso:** Deve ser informado o número de 44 dígitos presentes no DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) ou no DANFE NFC-e - Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica. (?) Caso se trate de CT-e(modelo 57), acesse."
+
 Figura 13: Tela de consulta da NFC-e com digitação da chave de acesso
 
 Como resultado da consulta pública, deverá ser apresentado ao consumidor na
@@ -1680,6 +2230,37 @@ A opção visualização por abas apresentará os dados da mesma NFC-e todavia
 
 com apresentação similar à consulta pública atual da NF-e modelo 55.
 
+<!-- figura 38cf45e9d31c -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Tela: resultado da consulta pública da NFC-e
+>
+> Página que mostra ao consumidor os dados da NFC-e consultada.
+>
+> - Botões no alto: "Nova consulta", "Visualizar NFC-e detalhada", "Download do documento*" (*Requer certificado digital) e "Imprimir DANFE".
+> - Texto: "Confira as informações da sua compra na NFC-e abaixo."
+> - Logotipo da NFC-e e título "DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA".
+> - Emitente: EMPRESA EXEMPLO EMPRESA; `CNPJ: 99.999.999/9999-99/0001-77`; RUA DO MARECHAL, 127, LOJA 1, MEIER, RIO DE JANEIRO, RJ.
+> - Campo de busca "Filtrar itens...".
+> - Itens:
+>
+> | Descrição | Código | Qtde. | UN | Vl. Unit. | Vl. Total |
+> |---|---|---|---|---|---|
+> | LAPIS | 00000000000034 | 20 | DV | 1 | 20,00 |
+> | PAPEL A4 REPORT | 07891191003733 | 1 | UN | 14,5 | 14,50 |
+> | PASTA OFICIO FINA POLIBRAS | 00000000000169 | 1 | UN | 2,5 | 2,50 |
+> | LAPIS COR 12 CORES FABER C/14 | 07891360564843 | 1 | UN | 15,1 | 15,10 |
+> | CANETA | 00000000000033 | 50 | DV | 1 | 50,00 |
+>
+> - Totais: Qtd. total de itens: 5; Valor a pagar R$: 102,10; Forma de pagamento: Cartão de Crédito, Valor pago R$: 102,10.
+> - Seções que abrem e fecham:
+>   - **Informações gerais da Nota**: EMISSÃO NORMAL; Número: 988888 Série: 1 Emissão: 07/03/2015 10:43:24 - Via Consumidor; Protocolo de Autorização: 999999999999999 07/03/2015 10:43:32; Ambiente de Produção - Versão XML: 3.10 - Versão XSLT: 2.02.
+>   - **Chave de acesso**: Consulte pela Chave de Acesso em www.fazenda.rj.gov.br/nfce/consulta; Chave de acesso: `9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999`.
+>   - **Consumidor**: Consumidor não identificado.
+>   - **Informações de interesse do contribuinte**: "Venda Comum - via do Consumidor;Val Aproximado Tributos 49,69 (48,66%) Fonte: IBOPE OBRIGADO PELA PREFERENCIA ;VOLTE SEMPRE".
+> - Rodapé: Data/Hora da Consulta: 07/06/2016 11:19:02.
+
 Figura 12: Resultado da consulta da NFC-e com digitação da chave de acesso
 
 Manual de Padrões
@@ -1694,6 +2275,26 @@ Na hipótese da consulta pública de um NFC-e que esteja com status de cancelada
 (Figura 14), será apresentado o dado da respectiva NFC-e consultada, todavia com
 
 mensagem ao consumidor indicativa de que se trata de documento inválido – sem valor fiscal.
+
+<!-- figura 76caf4786c8b -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Tela: consulta de NFC-e inválida (página web)
+>
+> Botões no alto: "Nova consulta", "Visualizar NFC-e detalhada", "Download do documento*" ("*Requer certificado digital"), "Imprimir DANFE". "Confira as informações da sua compra na NFC-e abaixo."
+>
+> Aviso em vermelho: **"Documento fiscal eletrônico cancelado em 23/06/2015 13:16:17. Protocolo: 999999999999999"**
+>
+> Abaixo: logotipo NFC-e, "DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA" e o documento, coberto por um carimbo vermelho **INVÁLIDO – Nota cancelada pelo emitente**:
+>
+> - NOME DA EMPRESA EXEMPLO; CNPJ: 99.999.999/0001-99; EST DAS MARGARIDAS, 19, LOJA, CAMPO GRANDE, RIO DE JANEIRO, RJ.
+> - Item: "BOMBA DAGUA CORSA EFI/MPFI 8V CELTA (Código: NP021451)", Qtde.: 1, UN: UND, Vl. Unit.: 69,8, Vl. Total 69,80. Qtd. total de itens: 1.
+> - Demais totais parcialmente cobertos pelo carimbo (69,80; tributos totais da Lei Federal 12.741/2012 com final ",02").
+> - "Informações gerais da Nota": EMISSÃO NORMAL; Número: 9999 Série: 2 Emissão: 22/06/2015 17:51:56 - Via Consumidor; Protocolo de Autorização: 999999999999999 22/06/2015 17:52:25; Ambiente de Produção - Versão XML: 3.10 - Versão XSLT: 2.02.
+> - "Chave de acesso": Consulte pela Chave de Acesso em www.fazenda.rj.gov.br/nfce/consulta; chave com 11 grupos de 9999.
+> - "Consumidor": Consumidor não identificado.
+> - "Data/Hora da Consulta: 08/06/2016 09:33:56".
 
 Figura 14: Resultado da consulta da NFC-e com status CANCELADA
 
@@ -1721,6 +2322,16 @@ e entregue pelo operador do caixa. O leitor de QR Code se encarregará de interp
 imagem e efetuar a consulta da NFC-e da URL recuperada no Portal da SEFAZ da Unidade
 
 Federada da emissão do documento.
+
+<!-- figura 4da8629a57dd -->
+
+> **[Figura, página 37, descrita em texto a partir da imagem]**
+>
+> Fluxo: consulta da NFC-e pela leitura do QR Code
+>
+> 1. DANFE NFC-e impresso → celular: o consumidor fotografa o QR Code ("foto QRCode").
+> 2. Celular: o aplicativo decodifica o QR Code ("Decodificando").
+> 3. Celular → Site: abre a página de consulta da NFC-e, com os itens e os totais da compra ("Site").
 
 Figura 15: Processo de leitura do QR Code (adaptado)
 
@@ -1772,7 +2383,7 @@ Manual de Padrões
 
 |  | Tabela do item 5.3 - Relação de mensagens de validações na consulta de NFC-e |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Código | Código |  | Mensagem |  |  | Exibir para o Consumidor | Exibir para o Consumidor |  |
+|  | Código |  | Mensagem |  |  |  | Exibir para o Consumidor |  |
 | 100 |  |  | Hash QR Code inválido. |  |  | QR Code Inválido |  |  |
 |  | 101 |  |  | CSC inválido para o contribuinte. |  |  | QR Code Inválido |  |
 | 102 |  |  | CSC revogado. |  |  | QR Code Inválido |  |  |
@@ -1814,7 +2425,7 @@ Manual de Padrões
 | 238 |  |  |  | NFC-e emitida ainda não consta na nossa base de dados. Favor volte a consultar em outra hora. |  |  |  | Regra de negócios da NFC-e |  |  |  |
 |  | 239 |  |  |  | A UF da chave de acesso está diferente do código da UF |  |  |  | Problemas na Chave de Acesso daNFC-e |  |  |
 | 240 |  |  |  | NFC-e CANCELADA - Documento cancelado pelo emitente. |  |  |  | Documento Inválido - Sem Valor Fiscal |  |  |  |
-|  | 241 |  |  |  | NFC-e DENEGADA - Emitente não autorizado pelo fisco. |  |  |  | Documento Inválido - Sem Valor Fiscal |  |  |
+|  | 241 |  |  |  | ~~NFC-e DENEGADA - Emitente não autorizado pelo fisco.~~ |  |  |  | Documento Inválido - Sem Valor Fiscal |  |  |
 | 242 |  |  |  | Dia da data de emissão informada é inválido. |  |  |  | Inconsistência de Informações |  |  |  |
 | 245 |  |  |  | Chave de Acesso da NFC-e inválida. |  |  |  | Problema na Chave de Acesso |  |  |  |
 | 246 |  |  |  | A chave de acesso informada não é de uma NFC-e (modelo 65). Verifique o modelo do documento fiscal eletrônico (DF-e). |  |  |  | Problema na Chave de Acesso |  |  |  |
@@ -1823,3 +2434,6 @@ Manual de Padrões
 Tabela 8:Mensagens de validações de consulta da NFC-e
 
 Manual de Padrões
+
+> **Riscado no original (texto retirado nesta versão):** 241 · NFC-e DENEGADA - Emitente não autorizado pelo fisco. · Documento Inválido - Sem Valor Fiscal
+

@@ -46,6 +46,16 @@ NOTAS:
 
 **Art. 2º** O remetente deve apurar o valor do diferencial de alíquotas a pagar ao Estado de Goiás mediante aplicação das seguintes fórmulas (Convênio ICMS 93/15, cláusula segunda):
 
+<!-- figura ec48047fd461 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS de origem
+>
+> `ICMS_ORIGEM = BC × A_ICMS_INTER`
+>
+> `ICMS_ORIGEM`: ICMS correspondente à operação ou prestação própria do remetente ou prestador; `BC`: base de cálculo; `A_ICMS_INTER`: índice "ICMS INTER" da fórmula (alíquota interestadual).
+
 onde:
 
 ICMS ORIGEM = ICMS correspondente à operação ou prestação própria do remetente ou prestador;
@@ -144,6 +154,16 @@ NOTA: Ação Direta de Inconstitucionalidade (ADI) 5464, suspende a cláusula no
 
 **Art. 11.** Até o dia 31 de dezembro de 2018, o valor do imposto correspondente ao diferencial de alíquotas a pagar ao Estado de Goiás deve ser obtido por meio da aplicação dos percentuais a seguir especificados sobre o valor obtido de acordo com o inciso I do art. 5º (Convênio ICMS 93/15, cláusula décima):
 
+<!-- figura b46b6a96c995 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS devido a Goiás (diferencial de alíquotas)
+>
+> `ICMS_GOIAS = BC × A_ICMS_INTRA − ICMS_ORIGEM`
+>
+> `BC`: base de cálculo; `A_ICMS_INTRA`: índice "ICMS INTRA" da fórmula (alíquota interna).
+
 I - para o ano de 2016: 40% (quarenta por cento);
 
 II - para o ano de 2017: 60% (sessenta por cento);
@@ -204,6 +224,16 @@ c) recolher para ao Estado de Goiás o imposto correspondente à diferença entr
 
 **§ 5º** Os benefícios fiscais da redução da base de cálculo ou de isenção do ICMS autorizados por meio de convênios ICMS com base na Lei Complementar nº 24, de 7 de janeiro de 1975, ou na Lei Complementar nº 160, de 7 de agosto de 2017, e implementados na unidade federada de origem ou no Estado de Goiás serão considerados no cálculo do valor da DIFAL nos termos do Convênio ICMS nº 153, de 11 de dezembro de 2015.
 
+<!-- figura 0c3572b14d8b -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS devido a Goiás com carga tributária (CT), sem adicional
+>
+> `ICMS_GOIAS = (CT / A_ICMS_INTRA) × BC × A_ICMS_INTRA_SEM_ADICIONAL − ICMS_ORIGEM`
+>
+> `BC`: base de cálculo do diferencial de alíquotas calculada de acordo com o caput do artigo; `CT`: carga tributária (o texto da definição continua fora da figura).
+
 **Art. 3º** As operações e as prestações de que tratam este Anexo devem ser acobertadas por documentos fiscais eletrônicos, conforme ajustes SINIEF (Convênio ICMS nº 236/21, cláusula quarta).
 
 **Art. 4º** O recolhimento da DIFAL a que se refere a alínea “c” dos incisos I e II do caput do art. 2º deve ser efetuado por meio da Guia Nacional de Recolhimento de Tributos Estaduais – GNRE ou do Documento de Arrecadação de Receitas Estaduais – DARE , de acordo com a legislação tributária goiana, por ocasião da saída da mercadoria ou do bem ou do início da prestação de serviço, em relação a cada operação ou prestação (Convênio ICMS nº 236/21, cláusula quinta).
@@ -244,8 +274,52 @@ II – de Nota Fiscal Eletrônica – NF-e emitida pela Secretaria de Estado da 
 
 **Parágrafo único.** O contribuinte remetente pode, na hipótese prevista neste artigo:
 
+<!-- figura cf438f701ba3 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS Goiás sem adicional
+>
+> `ICMS_GOIAS_SEM_ADICIONAL = BC × A_ICMS_INTRA_SEM_ADICIONAL − ICMS_ORIGEM`
+>
+> `ICMS_GOIAS_SEM_ADICIONAL`: diferencial de alíquotas sem a parte correspondente ao adicional de 2% (dois por cento).
+
 I – deduzir o valor do ICMS correspondente ao diferencial de alíquotas do montante que tiver que pagar ao Estado de Goiás no período de apuração seguinte ao da devolução ou da não aceitação da mercadoria ou do bem, na hipótese de remetente inscrito no CCE de Goiás; e
 
+<!-- figura 57aa97767451 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS Goiás adicional
+>
+> `ICMS_GOIAS_ADICIONAL = BC × A_ICMS_INTRA_ADICIONAL`
+>
+> `ICMS_GOIAS_ADICIONAL`: parte do diferencial de alíquotas correspondente ao adicional de 2% (dois por cento).
+
 II – solicitar restituição do valor pago, na forma prevista na legislação tributária, na hipótese de remetente não inscrito no CCE de Goiás.
+
+<!-- figura 1455b0f0cc53 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS Goiás total com carga tributária (CT)
+>
+> `ICMS_GOIAS_TOTAL = (CT / A_ICMS_INTRA) × BC × A_ICMS_INTRA − ICMS_ORIGEM`
+
+<!-- figura 661f437a7698 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS Goiás sem adicional com carga tributária (CT)
+>
+> `ICMS_GOIAS_SEM_ADICIONAL = (CT / A_ICMS_INTRA) × BC × A_ICMS_INTRA_SEM_ADICIONAL − ICMS_ORIGEM`
+
+<!-- figura f35ff0adc481 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS Goiás adicional com carga tributária (CT)
+>
+> `ICMS_GOIAS_ADICIONAL = (CT / A_ICMS_INTRA) × BC × A_ICMS_INTRA_ADICIONAL`
 
 **Art. 11.** Aplicam-se ao diferencial de alíquotas de que trata este Anexo as demais normas previstas no Decreto nº 4.852, de 29 de dezembro de 1997, excetuadas aquelas aqui disciplinadas.

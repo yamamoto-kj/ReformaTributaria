@@ -22,304 +22,124 @@ palavras_chave:
 
 # Decreto (Regulamento do ICMS, Anexos I a IX) nº 48.589, de 2023-03-22 (MG), parte 5: Anexo V
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026 Anexo V
 
-Anexo V
-
-ANEXO V
-(ÚLTIMA ATUALIZAÇÃO DESTE ANEXO - DECRETO Nº 49.326, de 03/12/2026)
+ANEXO V (ÚLTIMA ATUALIZAÇÃO DESTE ANEXO - DECRETO Nº 49.326, de 03/12/2026)
 
 DAS DISPOSIÇÕES RELATIVAS A DOCUMENTOS
-FISCAIS E À ESCRITURAÇÃO FISCAL
-(a que se referem os arts. 91 a 93 e 103 deste regulamento)
+
+FISCAIS E À ESCRITURAÇÃO FISCAL (a que se referem os arts. 91 a 93 e 103 deste regulamento)
 
 SUMÁRIO
-PARTE 1
-TÍTULO I
 
-DAS DISPOSIÇÕES RELATIVAS A DOCUMENTOS FISCAIS
-DOS DOCUMENTOS REFERENTES ÀS OPERAÇÕES RELATIVAS
-À CIRCULAÇÃO DE MERCADORIAS
-CAPÍTULO I
-DA NOTA FISCAL ELETRÔNICA – NF-e
-Seção I
-Das Disposições Gerais
-Seção II
-Das Características da NF-e e da Concessão da Autorização de Uso
-Seção III
-Do Documento Auxiliar da NF-e
-Seção IV
-Do Cancelamento de NF-e e da Inutilização de Números de NF-e
-Seção V
-Da Contingência
-CAPÍTULO II DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA – NFC-e
-Seção I
-Das Disposições Gerais
-Seção II
-Das Características da NFC-e e da Concessão da Autorização de Uso
-Seção III
-Do Documento Auxiliar da NFC-e
-Seção IV
-Do Cancelamento de NFC-e e da Inutilização de Números de NFC-e
-Seção V
-Da Contingência
-CAPÍTULO III DAS NOTAS FISCAIS AVULSAS
-Seção I
-Da Nota Fiscal Avulsa Eletrônica – NFA-e
-Subseção I
-Disposições Gerais
-Subseção II
-Da Emissão Especial de Nota Fiscal Avulsa Eletrônica por meio do
-SIARE
-Seção II
-Da Nota Fiscal Avulsa
-CAPÍTULO IV DA NOTA FISCAL DE ENERGIA ELÉTRICA ELETRÔNICA – NF3e
-Seção I
-Das Disposições Gerais
-Seção II
-Das Características da NF3e e da Concessão da Autorização de Uso
-Seção III
-Do Documento Auxiliar da NF3e
-Seção IV
-Do Cancelamento da NF3e
-Seção V
-Da Contingência
-CAPÍTULO V DO PRAZO DE VALIDADE DA NOTA FISCAL
-CAPÍTULO VI DO SELO FISCAL DE CONTROLE E PROCEDÊNCIA DA ÁGUA
-CAPÍTULO
-DA NOTA FISCAL FATURA DE SERVIÇOS DE COMUNICAÇÃO
-VII
-ELETRÔNICA – NFCom
-Seção I
-Das Disposições Gerais
-Seção II
-Das Características da NFCom e da Concessão da Autorização de
-Uso
-Seção III
-Do Cancelamento da NFCom
-Seção IV
-Da Contingência
-CAPÍTULO
-DA DECLARAÇÃO DE CONTEÚDO ELETRÔNICA – DC-e E DA
-VIII
-DECLARAÇÃO AUXILIAR DE CONTEÚDO ELETRÔNICA –
-DACE
-Seção I
-Disposições Gerais
-Seção II
-Da Emissão e Uso da DC-e
-Seção III
-Do Cancelamento da DC-e
-Seção IV
-Da DACE
-
-ARTIGOS
-PARTE 1
-
-1º a 15
-16 a 20
-21
-22 e 23
-24 a 26
-27 e 28
-29 a 38
-39
-40 e 41
-42 a 44
-
-45 a 47
-48 a 51
-52 a 54
-55 e 56
-57 a 66
-67
-68
-69 e 70
-71 a 79
-80 a 90
-90-A e 90-B
-90-C a 90-J
-90-K
-90-L e 90-M
-
-90-N e 90-O
-90-P
-90-Q
-90-R
+|  |  | ARTIGOS |
+| --- | --- | --- |
+| PARTE 1 | DAS DISPOSIÇÕES RELATIVAS A DOCUMENTOS FISCAIS | PARTE 1 |
+| TÍTULO I | DOS DOCUMENTOS REFERENTES ÀS OPERAÇÕES RELATIVAS À CIRCULAÇÃO DE MERCADORIAS |  |
+| CAPÍTULO I | DA NOTA FISCAL ELETRÔNICA – NF-e |  |
+| Seção I | Das Disposições Gerais | 1º a 15 |
+| Seção II | Das Características da NF-e e da Concessão da Autorização de Uso | 16 a 20 |
+| Seção III | Do Documento Auxiliar da NF-e | 21 |
+| Seção IV | Do Cancelamento de NF-e e da Inutilização de Números de NF-e | 22 e 23 |
+| Seção V | Da Contingência | 24 a 26 |
+| CAPÍTULO II | DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA – NFC-e |  |
+| Seção I | Das Disposições Gerais | 27 e 28 |
+| Seção II | Das Características da NFC-e e da Concessão da Autorização de Uso | 29 a 38 |
+| Seção III | Do Documento Auxiliar da NFC-e | 39 |
+| Seção IV | Do Cancelamento de NFC-e e da Inutilização de Números de NFC-e | 40 e 41 |
+| Seção V | Da Contingência | 42 a 44 |
+| CAPÍTULO III | DAS NOTAS FISCAIS AVULSAS |  |
+| Seção I | Da Nota Fiscal Avulsa Eletrônica – NFA-e |  |
+| Subseção I | Disposições Gerais | 45 a 47 |
+| Subseção II | Da Emissão Especial de Nota Fiscal Avulsa Eletrônica por meio do SIARE | 48 a 51 |
+| Seção II | Da Nota Fiscal Avulsa | 52 a 54 |
+| CAPÍTULO IV | DA NOTA FISCAL DE ENERGIA ELÉTRICA ELETRÔNICA – NF3e |  |
+| Seção I | Das Disposições Gerais | 55 e 56 |
+| Seção II | Das Características da NF3e e da Concessão da Autorização de Uso | 57 a 66 |
+| Seção III | Do Documento Auxiliar da NF3e | 67 |
+| Seção IV | Do Cancelamento da NF3e | 68 |
+| Seção V | Da Contingência | 69 e 70 |
+| CAPÍTULO V | DO PRAZO DE VALIDADE DA NOTA FISCAL | 71 a 79 |
+| CAPÍTULO VI | DO SELO FISCAL DE CONTROLE E PROCEDÊNCIA DA ÁGUA | 80 a 90 |
+| CAPÍTULO VII | DA NOTA FISCAL FATURA DE SERVIÇOS DE COMUNICAÇÃO ELETRÔNICA – NFCom |  |
+| Seção I | Das Disposições Gerais | 90-A e 90-B |
+| Seção II | Das Características da NFCom e da Concessão da Autorização de Uso | 90-C a 90-J |
+| Seção III | Do Cancelamento da NFCom | 90-K |
+| Seção IV | Da Contingência | 90-L e 90-M |
+| CAPÍTULO VIII | DA DECLARAÇÃO DE CONTEÚDO ELETRÔNICA – DC-e E DA DECLARAÇÃO AUXILIAR DE CONTEÚDO ELETRÔNICA – DACE |  |
+| Seção I | Disposições Gerais | 90-N e 90-O |
+| Seção II | Da Emissão e Uso da DC-e | 90-P |
+| Seção III | Do Cancelamento da DC-e | 90-Q |
+| Seção IV | Da DACE | 90-R |
 
 ______________________________________________________________________________________________________
+
 Página 1 de 55
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026 Anexo V
 
-Anexo V
-
-ARTIGOS
-TÍTULO II
-CAPÍTULO I
-Seção I
-Seção II
-Seção III
-CAPÍTULO II
-CAPÍTULO III
-Seção I
-Seção II
-Seção III
-Seção IV
-Seção V
-CAPÍTULO IV
-Seção I
-Seção II
-Seção III
-Seção IV
-TÍTULO III
-CAPÍTULO I
-CAPÍTULO II
-CAPÍTULO III
-TÍTULO IV
-CAPÍTULO I
-Seção I
-Seção II
-Seção III
-Seção IV
-CAPÍTULO II
-TÍTULO V
-CAPÍTULO I
-CAPÍTULO II
-CAPÍTULO III
-CAPÍTULO IV
-
-DOS DOCUMENTOS RELATIVOS ÀS PRESTAÇÕES DE
-SERVIÇOS
-DO CONHECIMENTO DE TRANSPORTE ELETRÔNICO – CT-e E
-DO CONHECIMENTO DE TRANSPORTE ELETRÔNICO PARA
-OUTROS SERVIÇOS – CT-e OS
-Das Disposições Gerais
-Do CT-e
-Do CT-e OS
-DO BILHETE DE PASSAGEM ELETRÔNICO – BP-e
-DO MANIFESTO ELETRÔNICO DE DOCUMENTOS FISCAIS –
-MDF-e
-Das Disposições Gerais
-Das Características do MDF-e e da Concessão da Autorização de Uso
-Do Documento Auxiliar do MDF-e
-Do Cancelamento do MDF-e e Do Encerramento do MDF-e
-Da Contingência
-DA GUIA DE TRANSPORTE DE VALORES ELETRÔNICA – GTVe
-Das Disposições Gerais
-Das Características da GTV-e e da Concessão da Autorização de Uso
-Do Cancelamento da GTV-e
-Da Contingência
-DOS FORMULÁRIOS DE SEGURANÇA
-DAS DISPOSIÇÕES GERAIS
-DA AUTORIZAÇÃO PARA AQUISIÇÃO DE FORMULÁRIO DE
-SEGURANÇA
-DA UTILIZAÇÃO DO FORMULÁRIO DE SEGURANÇA
-DOS DOCUMENTOS FISCAIS RELATIVOS À APURAÇÃO DO
-ICMS E À INFORMAÇÃO DO MOVIMENTO ECONÔMICO E
-FISCAL
-DOS DOCUMENTOS FISCAIS RELATIVOS À APURAÇÃO DO
-ICMS
-Das Disposições Gerais
-Da Declaração de Apuração e Informação do ICMS – Dapi, modelo
-1
-Da Guia Nacional de Informação e Apuração do ICMS Substituição
-Tributária – GIA-ST
-Da Declaração de Substituição Tributária, Diferencial de Alíquota e
-Antecipação – DeSTDA
-DA DECLARAÇÃO ANUAL DO MOVIMENTO ECONÔMICO E
-FISCAL
-DA TRANSMISSÃO DE DOCUMENTOS FISCAIS POR
-INTERMÉDIO DA INTERNET
-DAS DISPOSIÇÕES GERAIS
-DAS OBRIGAÇÕES DO USUÁRIO
-DO PRAZO PARA TRANSMISSÃO
-DA VALIDAÇÃO E DA RECUSA DE TRANSMISSÃO DE
-DOCUMENTOS FISCAIS PELA INTERNET
-
-91 a 96
-97 a 99
-100 a 104
-105 a 110
-111 a 114
-115
-116
-117 e 118
-119
-120
-121 a 129
-130
-131
-132 e 133
-134 e 135
-136 e 137
-
-138 a 140
-141 e 142
-143
-144 a 146
-147 a 149
-
-150 a 152
-153 a 155
-156
-157 a 159
+|  |  | ARTIGOS |
+| --- | --- | --- |
+| TÍTULO II | DOS DOCUMENTOS RELATIVOS ÀS PRESTAÇÕES DE SERVIÇOS |  |
+| CAPÍTULO I | DO CONHECIMENTO DE TRANSPORTE ELETRÔNICO – CT-e E DO CONHECIMENTO DE TRANSPORTE ELETRÔNICO PARA OUTROS SERVIÇOS – CT-e OS |  |
+| Seção I | Das Disposições Gerais | 91 a 96 |
+| Seção II | Do CT-e | 97 a 99 |
+| Seção III | Do CT-e OS | 100 a 104 |
+| CAPÍTULO II | DO BILHETE DE PASSAGEM ELETRÔNICO – BP-e | 105 a 110 |
+| CAPÍTULO III | DO MANIFESTO ELETRÔNICO DE DOCUMENTOS FISCAIS – MDF-e |  |
+| Seção I | Das Disposições Gerais | 111 a 114 |
+| Seção II | Das Características do MDF-e e da Concessão da Autorização de Uso | 115 |
+| Seção III | Do Documento Auxiliar do MDF-e | 116 |
+| Seção IV | Do Cancelamento do MDF-e e Do Encerramento do MDF-e | 117 e 118 |
+| Seção V | Da Contingência | 119 |
+| CAPÍTULO IV | DA GUIA DE TRANSPORTE DE VALORES ELETRÔNICA – GTV- e |  |
+| Seção I | Das Disposições Gerais | 120 |
+| Seção II | Das Características da GTV-e e da Concessão da Autorização de Uso | 121 a 129 |
+| Seção III | Do Cancelamento da GTV-e | 130 |
+| Seção IV | Da Contingência | 131 |
+| TÍTULO III | DOS FORMULÁRIOS DE SEGURANÇA |  |
+| CAPÍTULO I | DAS DISPOSIÇÕES GERAIS | 132 e 133 |
+| CAPÍTULO II | DA AUTORIZAÇÃO PARA AQUISIÇÃO DE FORMULÁRIO DE SEGURANÇA | 134 e 135 |
+| CAPÍTULO III | DA UTILIZAÇÃO DO FORMULÁRIO DE SEGURANÇA | 136 e 137 |
+| TÍTULO IV | DOS DOCUMENTOS FISCAIS RELATIVOS À APURAÇÃO DO ICMS E À INFORMAÇÃO DO MOVIMENTO ECONÔMICO E FISCAL |  |
+| CAPÍTULO I | DOS DOCUMENTOS FISCAIS RELATIVOS À APURAÇÃO DO ICMS |  |
+| Seção I | Das Disposições Gerais | 138 a 140 |
+| Seção II | Da Declaração de Apuração e Informação do ICMS – Dapi, modelo 1 | 141 e 142 |
+| Seção III | Da Guia Nacional de Informação e Apuração do ICMS Substituição Tributária – GIA-ST | 143 |
+| Seção IV | Da Declaração de Substituição Tributária, Diferencial de Alíquota e Antecipação – DeSTDA | 144 a 146 |
+| CAPÍTULO II | DA DECLARAÇÃO ANUAL DO MOVIMENTO ECONÔMICO E FISCAL | 147 a 149 |
+| TÍTULO V | DA TRANSMISSÃO DE DOCUMENTOS FISCAIS POR INTERMÉDIO DA INTERNET |  |
+| CAPÍTULO I | DAS DISPOSIÇÕES GERAIS | 150 a 152 |
+| CAPÍTULO II | DAS OBRIGAÇÕES DO USUÁRIO | 153 a 155 |
+| CAPÍTULO III | DO PRAZO PARA TRANSMISSÃO | 156 |
+| CAPÍTULO IV | DA VALIDAÇÃO E DA RECUSA DE TRANSMISSÃO DE DOCUMENTOS FISCAIS PELA INTERNET | 157 a 159 |
 
 ______________________________________________________________________________________________________
+
 Página 2 de 55
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026 Anexo V
 
-PARTE 2
-TÍTULO I
-CAPÍTULO I
-CAPÍTULO II
-CAPÍTULO III
-
-DAS DISPOSIÇÕES RELATIVAS À ESCRITURAÇÃO FISCAL
-DA ESCRITURAÇÃO FISCAL DIGITAL
-DAS DISPOSIÇÕES GERAIS
-A OBRIGAÇÃO DE ESCRITURAÇÃO FISCAL DIGITAL
-DA GERAÇÃO, TRANSMISSÃO E GUARDA DO ARQUIVO
-RELATIVO À ESCRITURAÇÃO FISCAL DIGITAL
-CAPÍTULO IV DA RETIFICAÇÃO DA ESCRITURAÇÃO FISCAL DIGITAL
-TÍTULO II
-DOS ARQUIVOS ELETRÔNICOS
-CAPÍTULO I
-DAS DISPOSIÇÕES ESPECÍFICAS ÀS ADMINISTRADORAS DE
-CARTÕES, INSTITUIDORAS DE ARRANJOS DE PAGAMENTO,
-INSTITUIÇÕES E INTERMEDIADORAS DE PAGAMENTO,
-CREDENCIADORAS DE ESTABELECIMENTOS COMERCIAIS
-PARA ACEITAÇÃO DE CARTÕES, EMPRESAS SIMILARES E
-INTERMEDIADORES DE SERVIÇOS E DE NEGÓCIOS.
-CAPÍTULO II DA GERAÇÃO, TRANSMISSÃO E GUARDA DOS ARQUIVOS
-ELETRÔNICOS
-Seção I
-Da Obrigatoriedade de Manter o Arquivo Eletrônico
-Seção II
-Da Forma e Local de Apresentação e da Devolução do Arquivo
-Eletrônico
-TÍTULO III
-DA FISCALIZAÇÃO
-
-Anexo V
-
-ARTIGOS
-PARTE 2
-1º a 3º
-4º a 7º
-8º a 15
-16
-17 e 18
-
-19
-20 e 21
-22 e 23
+|  |  | ARTIGOS |
+| --- | --- | --- |
+| PARTE 2 | DAS DISPOSIÇÕES RELATIVAS À ESCRITURAÇÃO FISCAL | PARTE 2 |
+| TÍTULO I | DA ESCRITURAÇÃO FISCAL DIGITAL |  |
+| CAPÍTULO I | DAS DISPOSIÇÕES GERAIS | 1º a 3º |
+| CAPÍTULO II | A OBRIGAÇÃO DE ESCRITURAÇÃO FISCAL DIGITAL | 4º a 7º |
+| CAPÍTULO III | DA GERAÇÃO, TRANSMISSÃO E GUARDA DO ARQUIVO RELATIVO À ESCRITURAÇÃO FISCAL DIGITAL | 8º a 15 |
+| CAPÍTULO IV | DA RETIFICAÇÃO DA ESCRITURAÇÃO FISCAL DIGITAL | 16 |
+| TÍTULO II | DOS ARQUIVOS ELETRÔNICOS |  |
+| CAPÍTULO I | DAS DISPOSIÇÕES ESPECÍFICAS ÀS ADMINISTRADORAS DE CARTÕES, INSTITUIDORAS DE ARRANJOS DE PAGAMENTO, INSTITUIÇÕES E INTERMEDIADORAS DE PAGAMENTO, CREDENCIADORAS DE ESTABELECIMENTOS COMERCIAIS PARA ACEITAÇÃO DE CARTÕES, EMPRESAS SIMILARES E INTERMEDIADORES DE SERVIÇOS E DE NEGÓCIOS. | 17 e 18 |
+| CAPÍTULO II | DA GERAÇÃO, TRANSMISSÃO E GUARDA DOS ARQUIVOS ELETRÔNICOS |  |
+| Seção I | Da Obrigatoriedade de Manter o Arquivo Eletrônico | 19 |
+| Seção II | Da Forma e Local de Apresentação e da Devolução do Arquivo Eletrônico | 20 e 21 |
+| TÍTULO III | DA FISCALIZAÇÃO | 22 e 23 |
 
 ______________________________________________________________________________________________________
+
 Página 3 de 55
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026
 
 Anexo V
 
@@ -1362,228 +1182,48 @@ Parágrafo único – O solicitante poderá emitir a NFA-e após autorização p
 ______________________________________________________________________________________________________
 Página 19 de 55
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026 Anexo V
 
-Anexo V
+Art. 51 – A NFA-e prevista nesta subseção será deferida automaticamente, com impressão imediata, observado o seguinte:
 
-Art. 51 – A NFA-e prevista nesta subseção será deferida automaticamente, com impressão imediata, observado o
-seguinte:
-I – no caso de operação ou prestação tributada pelo ICMS, o Documento de Arrecadação Estadual – DAE será gerado
-e o imposto deverá ser recolhido em até dez dias úteis contados a partir do primeiro dia útil seguinte ao da data de emissão da
-NFA-e;
-II – na falta de pagamento no prazo previsto no inciso I, o solicitante da NFA-e e o remetente produtor rural inscrito no
-Cadastro de Produtor Rural Pessoa Física ficarão impedidos de novas emissões.
-Parágrafo único – Na hipótese do inciso II do caput, o produtor rural pessoa física poderá utilizar a NFA-e prevista no
-art. 45 desta parte.
-Seção II
-Da Nota Fiscal Avulsa
-Art. 52 – A SEF poderá autorizar a emissão off-line da Nota Fiscal Avulsa para acobertar as operações internas
-promovidas pelo produtor rural inscrito no Cadastro de Produtor Rural Pessoa Física.
-§ 1º – A Nota Fiscal Avulsa de que trata o caput será emitida mediante utilização do aplicativo NFA Offline,
-disponibilizado
-pela
-SEF
-no
-endereço
-eletrônico
-http://www.fazenda.mg.gov.br/empresas/documentos_fiscais/notafiscalavulsa_offline.html.
+I – no caso de operação ou prestação tributada pelo ICMS, o Documento de Arrecadação Estadual – DAE será gerado e o imposto deverá ser recolhido em até dez dias úteis contados a partir do primeiro dia útil seguinte ao da data de emissão da NFA-e;
+
+II – na falta de pagamento no prazo previsto no inciso I, o solicitante da NFA-e e o remetente produtor rural inscrito no Cadastro de Produtor Rural Pessoa Física ficarão impedidos de novas emissões.
+
+Parágrafo único – Na hipótese do inciso II do caput, o produtor rural pessoa física poderá utilizar a NFA-e prevista no art. 45 desta parte.
+
+Seção II Da Nota Fiscal Avulsa
+
+Art. 52 – A SEF poderá autorizar a emissão off-line da Nota Fiscal Avulsa para acobertar as operações internas promovidas pelo produtor rural inscrito no Cadastro de Produtor Rural Pessoa Física.
+
+§ 1º – A Nota Fiscal Avulsa de que trata o caput será emitida mediante utilização do aplicativo NFA Offline, disponibilizado pela SEF no endereço eletrônico http://www.fazenda.mg.gov.br/empresas/documentos_fiscais/notafiscalavulsa_offline.html.
+
 § 2º – Na Nota Fiscal Avulsa de que trata o caput serão lançadas as indicações do quadro a seguir:
-QUADRO
-EMITENTE
 
-REMETENTE/
-DESTINATÁRIO
-
-DADOS DO
-PRODUTO/
-SERVIÇO
-
-CÁLCULO DO
-IMPOSTO
-
-CAMPOS
-1 – o código da unidade administrativa emitente e a
-descrição da respectiva Superintendência Regional da
-Fazenda – SRF;
-2 – a descrição da unidade administrativa emitente;
-3 – o município e unidade administrativa ou entidade
-autorizada à emissão;
-4 – a natureza da operação;
-5 – o CFOP;
-6 – a inscrição estadual do substituto tributário, se for o
-caso;
-7 – a data da emissão;
-8 – a data da saída/entrada;
-9 – a hora da saída
-1 – o nome ou nome empresarial;
-2 – o número de inscrição no CNPJ, ou no CPF;
-3 – o endereço;
-4 – o bairro ou distrito;
-5 – o Código de Endereçamento Postal - CEP;
-6 – o código e o nome do município;
-7 – o telefone ou fax;
-8 – o número de inscrição estadual.
-1 – número de ordem do item;
-2 – a descrição dos produtos/serviços, compreendendo:
-nome, marca, tipo, modelo, série, espécie, qualidade e
-demais elementos que permitam sua perfeita
-identificação;
-3 – o Código de Situação Tributária – CST;
-4 – a unidade de medida utilizada para a quantificação dos
-produtos/serviços;
-5 – a quantidade dos produtos/serviços;
-6 – o valor unitário dos produtos/serviços;
-7 – o valor total dos produtos/serviços;
-8 – a alíquota do ICMS
-1 – a base de cálculo do ICMS da operação ou prestação;
-2 – o valor do ICMS incidente sobre a operação ou
-prestação;
-3 – a base de cálculo aplicada para a determinação do
-valor do ICMS retido por substituição tributária, quando
-for o caso;
-4 – o valor do ICMS retido por substituição tributária,
-quando for o caso;
-5 – o valor total dos produtos ou das prestações;
-6 – o valor do frete;
-7 – o valor do seguro;
-
-OBSERVAÇÕES
-
-1 – Tratando-se de operação com
-produto ou subproduto florestal
-constante do Anexo II do Decreto nº
-47.580/18,
-que
-estabelece
-o
-Regulamento da Taxa Florestal, deverá
-constar, ainda, no campo destinado à
-descrição dos produtos, a informação
-relativa à sua origem (floresta nativa,
-manejo florestal ou floresta plantada).
+| QUADRO | CAMPOS | OBSERVAÇÕES |
+| --- | --- | --- |
+| EMITENTE | 1 – o código da unidade administrativa emitente e a descrição da respectiva Superintendência Regional da Fazenda – SRF; 2 – a descrição da unidade administrativa emitente; 3 – o município e unidade administrativa ou entidade autorizada à emissão; 4 – a natureza da operação; 5 – o CFOP; 6 – a inscrição estadual do substituto tributário, se for o caso; 7 – a data da emissão; 8 – a data da saída/entrada; 9 – a hora da saída |  |
+| REMETENTE/ DESTINATÁRIO | 1 – o nome ou nome empresarial; 2 – o número de inscrição no CNPJ, ou no CPF; 3 – o endereço; 4 – o bairro ou distrito; 5 – o Código de Endereçamento Postal - CEP; 6 – o código e o nome do município; 7 – o telefone ou fax; 8 – o número de inscrição estadual. |  |
+| DADOS DO PRODUTO/ SERVIÇO | 1 – número de ordem do item; 2 – a descrição dos produtos/serviços, compreendendo: nome, marca, tipo, modelo, série, espécie, qualidade e demais elementos que permitam sua perfeita identificação; 3 – o Código de Situação Tributária – CST; 4 – a unidade de medida utilizada para a quantificação dos produtos/serviços; 5 – a quantidade dos produtos/serviços; 6 – o valor unitário dos produtos/serviços; 7 – o valor total dos produtos/serviços; 8 – a alíquota do ICMS | 1 – Tratando-se de operação com produto ou subproduto florestal constante do Anexo II do Decreto nº 47.580/18, que estabelece o Regulamento da Taxa Florestal, deverá constar, ainda, no campo destinado à descrição dos produtos, a informação relativa à sua origem (floresta nativa, manejo florestal ou floresta plantada). |
+| CÁLCULO DO IMPOSTO | 1 – a base de cálculo do ICMS da operação ou prestação; 2 – o valor do ICMS incidente sobre a operação ou prestação; 3 – a base de cálculo aplicada para a determinação do valor do ICMS retido por substituição tributária, quando for o caso; 4 – o valor do ICMS retido por substituição tributária, quando for o caso; 5 – o valor total dos produtos ou das prestações; 6 – o valor do frete; 7 – o valor do seguro; |  |
 
 ______________________________________________________________________________________________________
+
 Página 20 de 55
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026
-QUADRO
+RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026 Anexo V
 
-TRANSPORTADOR
-/ VOLUMES
-TRANSPORTADOS
-
-DADOS
-ADICIONAIS
-
-CAMPOS
-8 – o valor das despesas acessórias;
-9 – o valor total do IPI, se for o caso;
-10 – o valor total da nota fiscal;
-11 – o número do documento de arrecadação relativo à
-operação ou à prestação;
-12 – o número do documento de arrecadação relativo à
-prestação de serviço de transporte (frete).
-1 – o nome ou nome empresarial do transportador;
-2 – o número de inscrição do transportador no CNPJ ou
-no CPF;
-3 - o número de inscrição estadual do transportador,
-quando for o caso;
-4 - o endereço do transportador;
-5 - o bairro ou distrito do transportador;
-6 - o Código de Endereçamento Postal - CEP;
-7 - o município do transportador;
-8 - a unidade da Federação do domicílio do transportador;
-9 - a placa do veículo, no caso de transporte rodoviário
-ou outro elemento identificado nos demais casos;
-10 - o código Renavam do veículo;
-11 - a indicação do tomador do serviço;
-12 - com relação aos volumes transportados: a) a
-quantidade;
-b) a espécie;
-c) a marca;
-d) a numeração;
-e) o peso bruto;
-f) o peso líquido.
-1 – no campo Informações Complementares/Motivo de
-Emissão, o motivo de seu fornecimento e outras
-indicações exigidas neste regulamento;
-2 – campo reservado ao IEF;
-3 – no campo Reservado ao Fisco, aposição de carimbo,
-se for o caso;
-4 – Código de Barras/Código de Acesso;
-5 – a expressão “Declaro estar ciente e de acordo com os
-dados apostos neste documento.”, com campo para
-assinatura e documento de identidade;
-6 – o número do Termo de Apreensão e Depósito ou do
-Auto de Infração, se for o caso
-
-Anexo V
-OBSERVAÇÕES
-
-1 – No momento da emissão da Nota
-Fiscal Avulsa, não sendo possível
-identificar o transportador, no campo
-Informações Complementares/Motivo
-da Emissão do quadro Dados
-Adicionais será feita a observação: “O
-requerente deverá informar os dados do
-transportador no verso da NFA”.
-2 – Quando o serviço de transporte tiver
-início no mesmo município de destino
-da mercadoria, será dispensada a
-identificação do transportador.
-3 – Os campos 4 a 8 são de
-preenchimento opcional.
-4 – No campo “Placa do Veículo”
-deverá ser indicada a placa do veículo
-tracionado, quando se tratar de reboque
-ou semi-reboque deste tipo de veículo,
-devendo a placa do veículo tracionado,
-quando houver, ser indicada no campo
-Informações Complementares/Motivo
-de Emissão do quadro Dados
-Adicionais.
-1 – Na emissão de nota fiscal na saída
-de mercadorias em retorno, ou em
-devolução, deverão ser indicados,
-ainda,
-no
-campo
-Informações
-Complementares, o número, a data de
-emissão e o valor da operação do
-documento original.
-2 – Caso o campo Informações
-Complementares/Motivo de Emissão
-não seja suficiente para conter as
-indicações exigidas, poderá ser
-utilizado, excepcionalmente, o quadro
-Dados do Produto/Serviços, desde que
-não prejudique a clareza do documento.
-3 – No rodapé do documento será
-impresso o código de controle, que
-servirá para certificar o documento e o
-número da folha e número total de
-folhas.
-4 – Tratando-se de operação com
-produto ou subproduto florestal
-constantes do Anexo II do Regulamento
-da Taxa Florestal, aprovado pelo
-Decreto nº 47.580/18, no campo
-Informações Complementares /Motivo
-de Emissão, informar o Documento
-Autorizativo da Intervenção Ambiental
-– DAIA.
-5 – Tratando-se de operação com
-animais, no campo Informações
-Complementares/Motivo de Emissão,
-informar o número da Guia de Trânsito
-Animal – GTA.
+| QUADRO | CAMPOS | OBSERVAÇÕES |
+| --- | --- | --- |
+|  | 8 – o valor das despesas acessórias; 9 – o valor total do IPI, se for o caso; 10 – o valor total da nota fiscal; 11 – o número do documento de arrecadação relativo à operação ou à prestação; 12 – o número do documento de arrecadação relativo à prestação de serviço de transporte (frete). |  |
+| TRANSPORTADOR / VOLUMES TRANSPORTADOS | 1 – o nome ou nome empresarial do transportador; 2 – o número de inscrição do transportador no CNPJ ou no CPF; 3 - o número de inscrição estadual do transportador, quando for o caso; 4 - o endereço do transportador; 5 - o bairro ou distrito do transportador; 6 - o Código de Endereçamento Postal - CEP; 7 - o município do transportador; 8 - a unidade da Federação do domicílio do transportador; 9 - a placa do veículo, no caso de transporte rodoviário ou outro elemento identificado nos demais casos; 10 - o código Renavam do veículo; 11 - a indicação do tomador do serviço; 12 - com relação aos volumes transportados: a) a quantidade; b) a espécie; c) a marca; d) a numeração; e) o peso bruto; f) o peso líquido. | 1 – No momento da emissão da Nota Fiscal Avulsa, não sendo possível identificar o transportador, no campo Informações Complementares/Motivo da Emissão do quadro Dados Adicionais será feita a observação: “O requerente deverá informar os dados do transportador no verso da NFA”. 2 – Quando o serviço de transporte tiver início no mesmo município de destino da mercadoria, será dispensada a identificação do transportador. 3 – Os campos 4 a 8 são de preenchimento opcional. 4 – No campo “Placa do Veículo” deverá ser indicada a placa do veículo tracionado, quando se tratar de reboque ou semi-reboque deste tipo de veículo, devendo a placa do veículo tracionado, quando houver, ser indicada no campo Informações Complementares/Motivo de Emissão do quadro Dados Adicionais. |
+| DADOS ADICIONAIS | 1 – no campo Informações Complementares/Motivo de Emissão, o motivo de seu fornecimento e outras indicações exigidas neste regulamento; 2 – campo reservado ao IEF; 3 – no campo Reservado ao Fisco, aposição de carimbo, se for o caso; 4 – Código de Barras/Código de Acesso; 5 – a expressão “Declaro estar ciente e de acordo com os dados apostos neste documento.”, com campo para assinatura e documento de identidade; 6 – o número do Termo de Apreensão e Depósito ou do Auto de Infração, se for o caso | 1 – Na emissão de nota fiscal na saída de mercadorias em retorno, ou em devolução, deverão ser indicados, ainda, no campo Informações Complementares, o número, a data de emissão e o valor da operação do documento original. 2 – Caso o campo Informações Complementares/Motivo de Emissão não seja suficiente para conter as indicações exigidas, poderá ser utilizado, excepcionalmente, o quadro Dados do Produto/Serviços, desde que não prejudique a clareza do documento. 3 – No rodapé do documento será impresso o código de controle, que servirá para certificar o documento e o número da folha e número total de folhas. 4 – Tratando-se de operação com produto ou subproduto florestal constantes do Anexo II do Regulamento da Taxa Florestal, aprovado pelo Decreto nº 47.580/18, no campo Informações Complementares /Motivo de Emissão, informar o Documento Autorizativo da Intervenção Ambiental – DAIA. 5 – Tratando-se de operação com animais, no campo Informações Complementares/Motivo de Emissão, informar o número da Guia de Trânsito Animal – GTA. |
 
 ______________________________________________________________________________________________________
+
 Página 21 de 55
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.326, de 3 de dezembro de 2026
 
 Anexo V
 

@@ -1,6 +1,6 @@
 # Nota-Tecnica-010-SE-CGNFS-e-v-1.00
 
-> Conversão automática do PDF original `Nota-Tecnica-010-SE-CGNFS-e-v-1.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Nota-Tecnica-010-SE-CGNFS-e-v-1.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -61,7 +61,7 @@ layout do Evento de Manifestação do Adquirente.
 
 O documento LeiautesRN_ADN-SNNFSeVia_V1.00.04- é composto por 6 planilhas:
 
-1)  “Leiaute_NFSeVia-ADN_NFSeVia”; 2) “RN_NFSeVia-ADN_NFSeVia”; 3) “LEIAUTE_EVENTO_CANC_NFS-e_Via”; 4) “RN_EVENTO_CANC_NFS-e_Via”; 5) “LEIAUTE_EVENTO_MANIFE_NFS-e_Via”; e 6) “RN_EVENTO_MANIFEST_NFS-e_VIA”.
+1) “Leiaute_NFSeVia-ADN_NFSeVia”; 2) “RN_NFSeVia-ADN_NFSeVia”; 3) “LEIAUTE_EVENTO_CANC_NFS-e_Via”; 4) “RN_EVENTO_CANC_NFS-e_Via”; 5) “LEIAUTE_EVENTO_MANIFE_NFS-e_Via”; e 6) “RN_EVENTO_MANIFEST_NFS-e_VIA”.
 
 2 Atualizações
 

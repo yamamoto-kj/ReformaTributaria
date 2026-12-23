@@ -1,6 +1,6 @@
 # Manual-de-Especificacoes-Tecnicas-do-DANFE-NFCeQRCode_Versao3.3
 
-> Conversão automática do PDF original `Manual-de-Especificacoes-Tecnicas-do-DANFE-NFCeQRCode_Versao3.3.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Manual-de-Especificacoes-Tecnicas-do-DANFE-NFCeQRCode_Versao3.3.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -151,13 +151,32 @@ para indicação das divisões e que na impressão de DANFE NFCe estas linhas n�
 
 devem ser impressas.
 
+<!-- figura d52088a99b1c -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Modelo: divisões do DANFE NFC-e (leiaute em blocos numerados de I a IX), imagem corrompida na parte de cima
+>
+> A parte superior da imagem está danificada (faixas cinza e texto embaralhado).
+>
+> | Divisão | Conteúdo |
+> |---|---|
+> | I | Razão Social da Empresa; CNPJ - 99.999.999/9999-99 |
+> | II e III | [ilegível] |
+> | IV | linhas de totais e pagamento, parcialmente legíveis: quantidade total de itens [?]; VALOR TOTAL R$; DESCONTOS R$ (SE HOUVER) [?]; VALOR A PAGAR R$ [?]; Dinheiro; Cheque; valores preenchidos com 9 |
+> | V | ÁREA DE MENSAGEM FISCAL |
+> | VI | Número 999999999 Série 999 Emissão DD/MM/AAAA HH:MM:SS; Consulte pela Chave de Acesso em www.; 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999; Protocolo de Autorização: 999999999999999 DD/MM/AAAA HH:MM:SS |
+> | VII | CONSUMIDOR CNPJ: ou CPF: ou Id. Estrangeiro: CCCCCCCCCCCCCCCCCCCC NOME DO CONSUMIDOR; Endereço Consumidor (Logradouro, nº, bairro, Município) |
+> | VIII (rotulada "VIIII" [?]) | QR Code (imagem de exemplo) |
+> | IX | ÁREA DE MENSAGEM DE INTERESSE DO CONTRIBUINTE |
+
 Figura 1: Divisões de informações no DANFE NFC-e
 
 3.1.1 Divisão I - Informações do Cabeçalho
 
 O cabeçalho deverá conter as seguintes informações:
 
-Razão social do Emitente CNPJ do Emitente – formatado com a máscara 99.999.999/9999-99 Endereço Completo do Emitente sem a indicação do país  Observação: a critério do emissor da NFC-e poderá ser incluído, no canto esquerdo
+Razão social do Emitente CNPJ do Emitente – formatado com a máscara 99.999.999/9999-99 Endereço Completo do Emitente sem a indicação do país Observação: a critério do emissor da NFC-e poderá ser incluído, no canto esquerdo
 
 desta divisão, o logotipo da empresa ou o logotipo da NFC-e.
 
@@ -184,7 +203,7 @@ as informações de detalhamento dos produtos/serviços adquiridos.
 
 Lembramos que, a critério da Unidade Federada poderá ser autorizado ao emissor
 
-de NFC-e, pela legislação estadual,  imprimir o DANFE NFC-e sem o detalhamento dos
+de NFC-e, pela legislação estadual, imprimir o DANFE NFC-e sem o detalhamento dos
 
 itens de mercadoria/serviço, desde que o consumidor esteja de acordo. Nesta hipótese
 
@@ -336,7 +355,7 @@ de autorização obtido para NFC-e e a data e hora da autorização. A data de
 
 autorização é fornecida pela SEFAZ no formato UTC e deve ser impressa no
 
-DANFE NFCe convertida para o horário local.  No caso de emissão em
+DANFE NFCe convertida para o horário local. No caso de emissão em
 
 contingência a informação sobre o protocolo de autorização será suprimida.
 
@@ -401,7 +420,7 @@ mínimo 25 mm x 25 mm, sendo 22mm de conteúdo para 3mm de margem segura
 
 3.1.9 Divisão IX – Mensagem de Interesse do Contribuinte
 
-Esta divisão corresponde a parte final do DANFE NFCe e corresponde  a área em
+Esta divisão corresponde a parte final do DANFE NFCe e corresponde a área em
 
 que poderão ser impressas mensagens de interesse do contribuinte que façam parte do
 
@@ -464,7 +483,52 @@ Para facilitar aos emissores e aos desenvolvedores de NFC-e apresentamos a
 
 seguir alguns exemplos hipotéticos de DANFE NFC-e.
 
+<!-- figura 03074442b757 -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e (exemplo de preenchimento)
+>
+> De cima para baixo:
+>
+> - Empresa Emissora Exemplo; CNPJ - 12.345.678/0001-99; Rua da Felicidade, 100, Bairro Paz, Guarujá - SP.
+> - DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA.
+> - Itens:
+>
+> | Cód | Descr. | Qtd. | Unid. | Preço | Total |
+> |---|---|---|---|---|---|
+> | XYZ | Televisor | 2 | Peça | 500,00 | 1.000,00 |
+>
+> - QTD. TOTAL DE ITENS 1; VALOR TOTAL R$ 1.000,00; VALOR A PAGAR R$ 1.000,00.
+> - Pagamento: Dinheiro 1.000,00.
+> - Número 000001234 Série 001 Emissão 23/08/2015 10:35:30
+> - Consulte pela Chave de Acesso em www.sefaz.xx.gov.br/nfce; chave de acesso (44 dígitos, dado de exemplo).
+> - Protocolo de Autorização: 123456789123456 23/08/2015 10:35:48
+> - CONSUMIDOR NÃO IDENTIFICADO
+> - QR Code centralizado.
+> - Rodapé: "Tributos Incidentes Lei Federal 12.741/12 - Total R$ 100,00 10% Federal 40% Estadual 30% Municipal 30%".
+
 Figura 2 - DANFE NFC-e Completo NFC-e normal com 1 item e sem identificação do consumidor
+
+<!-- figura bc76d692d50b -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e (exemplo de preenchimento)
+>
+> De cima para baixo:
+>
+> - Empresa Emissora Exemplo; CNPJ - 12.345.678/0001-99; Rua da Felicidade, 100, Bairro Paz, Guarujá - SP.
+> - DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA.
+> - Sem o detalhe dos itens.
+> - QTD. TOTAL DE ITENS 1; VALOR TOTAL R$ 1.000,00; VALOR A PAGAR R$ 1.000,00.
+> - Pagamento: Dinheiro 1.000,00.
+> - Número 000001234 Série 001 Emissão 23/08/2015 10:35:30
+> - Consulte pela Chave de Acesso em www.sefaz.xx.gov.br/nfce; chave de acesso (44 dígitos, dado de exemplo).
+> - Protocolo de Autorização: 123456789123456 23/08/2015 10:35:48
+> - CONSUMIDOR NÃO IDENTIFICADO
+> - QR Code centralizado.
+> - Rodapé: "Tributos Incidentes Lei Federal 12.741/12 - Total R$ 100,00 10% Federal 40% Estadual 30% Municipal 30%".
 
 Figura 3 - DANFE NFC-e Resumido NFC-e normal com 1 item e sem identificação do
 
@@ -479,9 +543,57 @@ Nota Fiscal de Consumidor Eletrônica – NFC-e
 
 Manual de Padrões
 
+<!-- figura 5edc928bd261 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e (exemplo de preenchimento)
+>
+> De cima para baixo:
+>
+> - Desenho de um rosto sorridente no canto superior esquerdo (no lugar do logotipo).
+> - Empresa Emissora Exemplo; CNPJ - 12.345.678/0001-99; Rua da Felicidade, 100, Bairro Paz, Guarujá - SP.
+> - DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA.
+> - Itens:
+>
+> | Cód | Descr. | Qtd. | Unid. | Preço | Total |
+> |---|---|---|---|---|---|
+> | XYZ | Televisor | 2 | Peça | 500,00 | 1.000,00 |
+> | WE2ZX | Geladeira | 1 | Peça | 1.500,00 | 1.500,00 |
+>
+> - QTD. TOTAL DE ITENS 2; VALOR TOTAL R$ 2.500,00; DESCONTO R$ 500,00; VALOR A PAGAR R$ 2.000,00.
+> - Pagamento: Dinheiro 1.000,00; Cheque 1.000,00.
+> - Número 000001234 Série 001 Emissão 23/08/2015 10:35:30
+> - Consulte pela Chave de Acesso em www.sefaz.xx.gov.br/nfce; chave de acesso (44 dígitos, dado de exemplo).
+> - Protocolo de Autorização: 123456789123456 23/08/2015 10:35:48
+> - CONSUMIDOR CPF: (dado de exemplo)
+> - QR Code centralizado.
+> - Rodapé: "Tributos Incidentes Lei Federal 12.741/12 - Total R$ 200,00 10% Federal 40% Estadual 30% Municipal 30%".
+
 Figura 4 - DANFE NFC-e Completo com Logo Empresa, NFC-e normal com 2 itens, 2 formas de
 
 pagamento, desconto e com identificação do consumidor
+
+<!-- figura a828d943802b -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e (exemplo de preenchimento)
+>
+> De cima para baixo:
+>
+> - Desenho de um rosto sorridente no canto superior esquerdo (no lugar do logotipo).
+> - Empresa Emissora Exemplo; CNPJ - 12.345.678/0001-99; Rua da Felicidade, 100, Bairro Paz, Guarujá - SP.
+> - DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA.
+> - Sem o detalhe dos itens.
+> - QTD. TOTAL DE ITENS 2; VALOR TOTAL R$ 2.500,00; DESCONTO R$ 500,00; VALOR A PAGAR R$ 2.000,00.
+> - Pagamento: Dinheiro 800,00; Cartão de Crédito 1.200,00.
+> - Número 000001234 Série 001 Emissão 23/08/2015 10:35:30
+> - Consulte pela Chave de Acesso em www.sefaz.xx.gov.br/nfce; chave de acesso (44 dígitos, dado de exemplo).
+> - Protocolo de Autorização: 123456789123456 23/08/2015 10:35:48
+> - CONSUMIDOR CPF: (dado de exemplo) José da Silva; Rua da Esperança, 100, Bairro Maré, Guarujá - SP
+> - QR Code centralizado.
+> - Rodapé: "Tributos Incidentes Lei Federal 12.741/12 - Total R$ 200,00 10% Federal 40% Estadual 30% Municipal 30%".
 
 Figura 5 - DANFE NFC-e Resumido com Logo Empresa, NFC-e normal com 2 itens, 2 formas de
 
@@ -496,9 +608,68 @@ Nota Fiscal de Consumidor Eletrônica – NFC-e
 
 Manual de Padrões
 
+<!-- figura 708305552baa -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e (exemplo de preenchimento)
+>
+> De cima para baixo:
+>
+> - Desenho de um rosto sorridente no canto superior esquerdo (no lugar do logotipo).
+> - Empresa Emissora Exemplo; CNPJ - 12.345.678/0001-99; Rua da Felicidade, 100, Bairro Paz, Guarujá - SP.
+> - DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA.
+> - Itens:
+>
+> | Cód | Descr. | Qtd. | Unid. | Preço | Total |
+> |---|---|---|---|---|---|
+> | XYZ | Televisor | 2 | Peça | 500,00 | 1.000,00 |
+> | WE2ZX | Geladeira | 1 | Peça | 1.500,00 | 1.500,00 |
+>
+> - QTD. TOTAL DE ITENS 2; VALOR TOTAL R$ 2.500,00; DESCONTO R$ 500,00; VALOR A PAGAR R$ 2.000,00.
+> - Pagamento: Cartão de Crédito 1.000,00; Cartão de Crédito 1.000,00.
+> - EMITIDA EM CONTINGÊNCIA
+> - Número 000001234 Série 001 Emissão 23/08/2015 10:35:30 - Via Consumidor
+> - Consulte pela Chave de Acesso em www.sefaz.xx.gov.br/nfce; chave de acesso (44 dígitos, dado de exemplo).
+> - CONSUMIDOR CNPJ: 12.123.123/0001-88
+> - QR Code centralizado.
+> - Rodapé: "Tributos Incidentes Lei Federal 12.741/12 - Total R$ 200,00 10% Federal 40% Estadual 30% Municipal 30%".
+
 Figura 6 - DANFE NFC-e Completo com Logo Empresa, NFC-e Contingência – Via Consumidor, com 2
 
 itens, 2 formas de pagamento e com identificação do consumidor
+
+<!-- figura 695eeb2e1cab -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e de exemplo, emitido em contingência
+>
+> De cima para baixo:
+>
+> ```
+> [logotipo: rosto sorridente]  Empresa Emissora Exemplo   CNPJ - 12.345.678/0001-99
+> Rua da Felicidade, 100, Bairro Paz, Guarujá - SP
+> DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETRÔNICA
+> Cód     Descr.      Qtd.  Unid.  Preço      Total
+> XYZ     Televisor   2     Peça   500,00     1.000,00
+> WE2ZX   Geladeira   1     Peça   1.500,00   1.500,00
+> QTD. TOTAL DE ITENS                         2
+> VALOR TOTAL R$                              2.500,00
+> DESCONTO R$                                 500,00
+> VALOR A PAGAR R$                            2.000,00
+> Cartão de Crédito                           1.000,00
+> Cartão de Crédito                           1.000,00
+> EMITIDA EM CONTINGÊNCIA
+> Número 000001234 Série 001   Emissão 23/08/2015 10:35:30 - Via Estabelecimento
+> Consulte pela Chave de Acesso em www.sefaz.xx.gov.br/nfce
+> 3515 0812 3456 7800 0199 6500 1000 0012 3491 2345 6780
+> CONSUMIDOR CNPJ: 12.123.123/0001-88
+> [QR Code]
+> Tributos Incidentes: Lei Federal 12.741/12 [...] [ilegível]
+> ```
+>
+> A última linha está cortada/distorcida. A figura não traz medidas.
 
 Figura 7 - DANFE NFC-e Completo com Logo Empresa, NFC-e Contingência – Via Empresa, com 2 itens, 2
 
@@ -580,6 +751,22 @@ O QR code a ser impresso na Nota Fiscal do Consumidor Eletrônica – NFC-e segu
 
 padrão internacional ISO/IEC 18004.
 
+<!-- figura 9db438732ce1 -->
+
+> **[Figura, página 14, descrita em texto a partir da imagem]**
+>
+> Diagrama: estrutura de um QR Code
+>
+> Desenho de um QR Code com as áreas coloridas e a legenda (em inglês):
+>
+> 1. **Version Information** (azul): dois blocos, um à esquerda do marcador do canto superior direito e outro acima do marcador do canto inferior esquerdo.
+> 2. **Format Information** (vermelho): faixas junto aos três marcadores de posição.
+> 3. **Data and Error Correction Keys** (cinza): o restante da área.
+> 4. **Required Patterns** (preto e branco):
+>    - 4.1. **Position**: os três quadrados grandes, nos cantos superior esquerdo, superior direito e inferior esquerdo.
+>    - 4.2. **Alignment**: o quadrado menor, próximo ao canto inferior direito.
+>    - 4.3. **Timing**: as linhas pontilhadas que ligam os marcadores de posição.
+
 Figura 8: Padrão da imagem do QRCode – Fonte: Wikipédia
 
 O QR Code deverá existir no DANFE NFC-e relativo à emissão em operação normal ou
@@ -608,6 +795,19 @@ Pág. 14/ 34
 Nota Fiscal de Consumidor Eletrônica – NFC-e
 
 Manual de Padrões
+
+<!-- figura f9e1f4660937 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Diagrama: Consulta da NFC-e pelo QR Code
+>
+> Sequência, da esquerda para a direita:
+>
+> 1. **Celular** fotografa o QR Code do **DANFE NFC-e** (cupom)
+> 2. → **Foto QRCode**
+> 3. → **Decodificando** (barra de progresso)
+> 4. → **Website** (a nota aparece na tela do celular)
 
 Figura 9: Processo de leitura do QRCode (adaptado)
 
@@ -1162,11 +1362,27 @@ Nota Fiscal de Consumidor Eletrônica – NFC-e
 
 Manual de Padrões
 
+<!-- figura 8cbd128c0c99 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Exemplo: QR Code
+>
+> Apenas um QR Code de exemplo, sem texto junto.
+
 Figura 10: QRCode gerado do exemplo hipotético
 
 A Figura 11 foi gerada utilizando-se o exemplo hipotético como referência. O QR
 
 Code é de uma NFC-e com status “CANCELADA PELO EMITENTE”.
+
+<!-- figura 27ea64abefab -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Exemplo: QR Code
+>
+> Apenas um QR Code de exemplo, sem texto junto.
 
 Figura 11: QRCode gerado utilizando o exemplo hipotético como referência
 
@@ -1283,6 +1499,20 @@ consulta pública da NFC-e da Unidade Federada que consta impresso no DANFE
 
 NFC-e e digitar a chave de acesso composta por 44 caracteres numéricos.
 
+<!-- figura 67f1a4169a6e -->
+
+> **[Figura, página 27, descrita em texto a partir da imagem]**
+>
+> Tela: formulário de consulta do DANFE NFC-e pela chave de acesso
+>
+> Título "Consultar DANFE NFC-e". À esquerda, imagem de captcha (exemplo "Gj7S8c") e "Clique aqui se não conseguir visualizar a imagem." À direita: "O campo com (*) é obrigatório."; campo "Chave de Acesso do DANFE NFC-e(*)"; campo "Digite o código da imagem ao lado(*)"; botões "Consultar", "Limpar", "Exibir Data Hora".
+>
+> **Observações**
+>
+> 1. **Chave de Acesso:** Deve ser informado o número de 44 dígitos presentes no DANFE NFC-e - Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica.
+> 2. **Código impresso ao lado:** Digite os 6 caracteres da imagem. Essa informação ajuda a evitar consultas por programas automáticos, que dificultam a utilização do aplicativo pelos demais contribuintes.
+> 3. **Data e hora de Emissão:** Digite a data e hora de emissão impresso no DANFE NFC-e no formato dd/mm/aaaa hh:mm
+
 Figura 12: Tela de consulta da NFC-e com digitação da chave de acesso
 
 Pág. 27/ 34
@@ -1306,6 +1536,33 @@ A opção visualização por abas apresentará os dados da mesma NFC-e
 
 todavia com apresentação similar à consulta pública atual da NF-e modelo 55.
 
+<!-- figura 28dc8c14c37b -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Tela: resultado da consulta de um DANFE NFC-e válido
+>
+> Título "Consultar DANFE NFC-e"; botões "Imprimir NFC-e", "Nova Consulta", "Exibir em Abas". Abaixo, o DANFE:
+>
+> - Logotipo NFC-e; razão social (dado de exemplo); CNPJ (dado de exemplo); Inscrição Estadual (dado de exemplo); "Av Pres Tancredo Neves, 3550, , Ponto Novo, Aracaju, SE".
+> - "DANFE NFC-e - Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica"; "NFC-e não permite aproveitamento de crédito de ICMS".
+> - Itens:
+>
+> | Código | Descrição | Qtde | Un | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 757120 | LAVA ROUPA ARIEL C/AMA | 1 | UN | 14,69 | 14,69 |
+> | 465049 | DEO SPRAY GIO BABY ROS | 6 | UN | 4,19 | 25,14 |
+> | 514518 | ESC SANIFIL POCKET MC | 1 | UN | 2,25 | 2,25 |
+>
+> - Qtd. Total de Itens 3; Valor Total R$ 40,88; Valor Descontos R$ 1,20; FORMA PAGAMENTO / VALOR PAGO: Dinheiro 40,88.
+> - "EMITIDA EM AMBIENTE DE HOMOLOGAÇÃO - SEM VALOR FISCAL"; "EMITIDA EM CONTINGÊNCIA".
+> - "INFORMAÇÕES ADICIONAIS DE INTERESSE DO FISCO": "MD-5:0759c55c6a976dbb61b2271b75715851" [?].
+> - "Número: 5558 Série: 2 Data de Emissão: 15/01/2014 11:20:33 - Via Consumidor".
+> - "Consulte pela Chave de Acesso em http://www.hom.nfe.se.gov.br/portal"; CHAVE DE ACESSO (dado de exemplo).
+> - CONSUMIDOR: "Consumidor não identificado".
+> - "Protocolo de Autorização: (dado de exemplo) 27/01/2014 16:51:51".
+> - Rodapé: "Ambiente de Homologação | Versão XML: 3.00 | Versão XSLT: 1.13".
+
 Figura 13: Resultado da consulta da NFC-e com digitação da chave de acesso
 
 Na hipótese da consulta pública de um NFC-e que esteja com status de
@@ -1325,6 +1582,28 @@ Nota Fiscal de Consumidor Eletrônica – NFC-e
 
 Manual de Padrões
 
+<!-- figura dcd3aa564ff8 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Tela: consulta do DANFE NFC-e de documento inválido
+>
+> Caixa **MENSAGEM**: "Documento Inválido – Sem Valor Fiscal". Caixa **ATENÇÃO**: "240 - NFC-e CANCELADA - Documento cancelado pelo emitente.". Botões: "Imprimir NFC-e", "Nova Consulta", "Exibir em Abas".
+>
+> Abaixo, o DANFE NFC-e exibido, atravessado por um carimbo vermelho tracejado: **INVÁLIDO / DOCUMENTO CANCELADO PELO EMITENTE**.
+>
+> - Logotipo NFC-e; razão social (dado de exemplo); CNPJ (dado de exemplo); Inscrição Estadual (dado de exemplo); "Av Pres Tancredo Neves, 3550, , Ponto Novo, Aracaju, SE".
+> - "DANFE NFC-e - Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica"; "NFC-e não permite aproveitamento de crédito de ICMS".
+> - Itens (Código, Descrição, Qtde, Un, Vl Unit, Vl Total): 296244 MAION PREDILECTA SCH 1, 1 UN, 13,19, 13,19; 546305 CATCHUP ARO SCH 182X7O [?], 1, 12,49, 12,49; 546305 (mesma descrição), 12,49, 12,49.
+> - Qtd. Total de Itens 3; Valor Total R$ 38,17; Valor Desconto R$ 0,00; FORMA PAGAMENTO / VALOR PAGO: Dinheiro 38,17.
+> - "EMITIDA EM AMBIENTE DE HOMOLOGAÇÃO - SEM VALOR FISCAL"; "EMITIDA EM CONTINGÊNCIA".
+> - "INFORMAÇÕES ADICIONAIS DE INTERESSE DO FISCO": "MD-5:0759c55c6a976dbb61b2271b75715851" [?].
+> - "Número: 4996 Série: 2 Data de Emissão: 09/01/2014 16:19:33 - Via Consumidor".
+> - "Consulte pela Chave de Acesso em http://www.hom.nfe.se.gov.br/portal"; CHAVE DE ACESSO (dado de exemplo, 44 dígitos).
+> - CONSUMIDOR: "Consumidor não identificado".
+> - "Protocolo de Autorização: (dado de exemplo) 27/01/2014 16:32:50".
+> - Rodapé: "Ambiente de Homologação | Versão XML: 3.00 | Versão XSLT: 1.13".
+
 Figura 14: Resultado da consulta da NFC-e com status CANCELADA
 
 Pág. 29/ 34
@@ -1335,6 +1614,28 @@ Pág. 29/ 34
 Nota Fiscal de Consumidor Eletrônica – NFC-e
 
 Manual de Padrões
+
+<!-- figura faf72cbc5239 -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: consulta do DANFE NFC-e de documento inválido
+>
+> Faixa de título "Consultar DANFE NFC-e". Caixa **MENSAGEM**: "Documento Inválido – Sem Valor Fiscal". Caixa **ATENÇÃO**: "241 - NFC-e DENEGADA - Emitente não autorizado pelo fisco.". Botões: "Imprimir NFC-e", "Nova Consulta", "Exibir em Abas".
+>
+> Abaixo, o DANFE NFC-e exibido, atravessado por um carimbo vermelho tracejado: **INVÁLIDO / EMITENTE NÃO AUTORIZADO PELO FISCO**.
+>
+> - Logotipo NFC-e; razão social (dado de exemplo); CNPJ (dado de exemplo); Inscrição Estadual (dado de exemplo); "Av Pres Tancredo Neves, 3550, , Ponto Novo, Aracaju, SE".
+> - "DANFE NFC-e - Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica"; "NFC-e não permite aproveitamento de crédito de ICMS".
+> - Itens (Código, Descrição, Qtde, Un, Vl Unit, Vl Total): 296244 MAION PREDILECTA SCH 1, 1 UN, 13,19, 13,19; 546305 CATCHUP ARO SCH 182X7O [?], 1, 12,49, 12,49; 546305 (mesma descrição), 12,49, 12,49.
+> - Qtd. Total de Itens 3; Valor Total R$ 38,17; Valor Desconto R$ 0,00; FORMA PAGAMENTO / VALOR PAGO: Dinheiro 38,17.
+> - "EMITIDA EM AMBIENTE DE HOMOLOGAÇÃO - SEM VALOR FISCAL"; "EMITIDA EM CONTINGÊNCIA".
+> - "INFORMAÇÕES ADICIONAIS DE INTERESSE DO FISCO": "MD-5:0759c55c6a976dbb61b2271b75715851" [?].
+> - "Número: 4996 Série: 2 Data de Emissão: 09/01/2014 16:19:33 - Via Consumidor".
+> - "Consulte pela Chave de Acesso em http://www.hom.nfe.se.gov.br/portal"; CHAVE DE ACESSO (dado de exemplo, 44 dígitos).
+> - CONSUMIDOR: "Consumidor não identificado".
+> - "Protocolo de Autorização: (dado de exemplo) 27/01/2014 16:32:50".
+> - Rodapé: "Ambiente de Homologação | Versão XML: 3.00 | Versão XSLT: 1.13".
 
 Figura 15: Resultado da consulta da NFC-e com status DENEGADA
 
@@ -1361,7 +1662,7 @@ A intenção é que eventuais divergências encontradas entre as informações d
 
 NFC-e constantes dos parâmetros do QR Code ou problemas na validação do Hash
 
-do QR Code  deverão ser informadas ao consumidor em área de mensagem a ser
+do QR Code deverão ser informadas ao consumidor em área de mensagem a ser
 
 disponibilizada na tela de resposta da consulta pública sem, todavia, um
 
@@ -1382,6 +1683,19 @@ constante impressa no DANFE NFC-e entregue pelo operador do caixa. O leitor de
 QR Code se encarregará de interpretar a imagem e efetuar a consulta da NFC-e da
 
 URL recuperada no Portal da SEFAZ do Estado da emissão do documento.
+
+<!-- figura f9e1f4660937 -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Diagrama: Consulta da NFC-e pelo QR Code
+>
+> Sequência, da esquerda para a direita:
+>
+> 1. **Celular** fotografa o QR Code do **DANFE NFC-e** (cupom)
+> 2. → **Foto QRCode**
+> 3. → **Decodificando** (barra de progresso)
+> 4. → **Website** (a nota aparece na tela do celular)
 
 Figura 16: Processo de leitura do QRCode (adaptado)
 
@@ -1425,8 +1739,6 @@ Manual de Padrões
 
 |  | Relação de mensagens de validações na consulta de NFC-e |  |
 | --- | --- | --- |
-
-Relação de mensagens de validações na consulta de NFC-e
 
 |  | Código |  |  | Mensagem |  |  | Exibir para o Consumidor |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

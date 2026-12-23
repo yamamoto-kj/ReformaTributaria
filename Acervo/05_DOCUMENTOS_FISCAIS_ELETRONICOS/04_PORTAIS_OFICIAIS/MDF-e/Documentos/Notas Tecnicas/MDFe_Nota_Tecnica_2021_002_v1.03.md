@@ -1,11 +1,11 @@
 # MDFe_Nota_Tecnica_2021_002_v1.03
 
-> Conversão automática do PDF original `MDFe_Nota_Tecnica_2021_002_v1.03.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_Nota_Tecnica_2021_002_v1.03.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2021.002
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2021.002
 
 Adequação do grupo Pagamento e Ajustes nas RV
 
@@ -69,9 +69,9 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.002 v1.03
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -107,7 +107,7 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.002 v1.03
 | regras de validação, com o objetivo de melhorar a qualidade das informações a serem utilizadas para |  |
 | o lastro de recebíveis de transportes, a serem operacionalizados por instituições do segmento |  |
 | financeiro e Escrituradores de Duplicatas Escriturais, a partir da Plataforma de Consultas para |  |
-| Antecipações de Recebíveis dos Estados (PLAC dos Estados | ). |
+| Antecipações de Recebíveis dos Estados (PLAC dos Estados). |  |
 
 2 Alterações no Schema do Modal Rodoviário
 
@@ -249,7 +249,7 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.002 v1.03
 
 | # |  | Campo |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | evPagtoOperMDFe |  | G | G |  | - | - |  | - | - |  | 1-1 | 1-1 |  |  |  |  | Schema XML de validação do evento de |  |
+| 1 | evPagtoOperMDFe |  |  | G |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  | Schema XML de validação do evento de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | pagamento da operação de transporte |  |
 | 2 descEvento E evPagtoMDFe C 1-1 24 Pagamento Operação MDF-e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3 nProt E evPagtoMDFe N 1-1 15 Informar o nº do Protocolo de Autorização do MDF-e. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -261,14 +261,14 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.002 v1.03
 | 6 | nroViagem |  | E |  |  | infViagens |  |  | N |  |  | 1-1 |  |  | 5 |  |  | Número de referência da viagem do MDF-e |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | referenciado. |  |
 | 7 |  | infPag |  | G |  |  | evPagtoMDFe |  |  | - |  |  | 1 - n |  |  |  |  | Grupo de Informações dos pgto do MDF-e |  |
-| 8 | xNome |  | E | E |  | infPag | infPag |  | C | C |  | 0 – 1 | 0 – 1 |  |  | 2 - 60 | Nome do contratante | Nome do contratante |  |
+| 8 | xNome |  |  | E |  |  | infPag |  |  | C |  |  | 0 – 1 |  |  | 2 - 60 |  | Nome do contratante |  |
 | 9 CPF CE infPag N 1 – 1 11 Número do CPF do contratante do serviço |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 10 CNPJ CE infPag N 1 – 1 14 Número do CNPJ do contratante do serviço |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 11 idEstrangeiro CE infPag C 1 – 1 2 - Identificador do contratante em caso de 20 contratante estrangeiro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11 idEstrangeiro CE infPag C 1 – 1 2 - 20 Identificador do contratante em caso de contratante estrangeiro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 12 | Comp |  | G |  |  | infPag |  |  | - |  |  | 1 - n |  |  |  |  | Componentes do Pagamento do Frete |  |  |
 | 13 tpComp E Comp N 1 – 1 2 Tipo do Componente: 01 - Vale Pedágio 02 - Impostos, taxas e contribuições 03 - Despesas (bancárias, meios de pagamento, outras) 99 – Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 14 vComp E Comp N 1 – 1 13, 2 Valor do Componente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 15 xComp E Comp C 0 – 1 2 - Descrição do componente do tipo Outros 60 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 15 xComp E Comp C 0 – 1 2 - 60 Descrição do componente do tipo Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 16 vContrato E infPag N 1 – 1 13, 2 Valor total do contrato |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 9 / 13
@@ -289,6 +289,8 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.002 v1.03
 | 21 dVenc E infPrazo D 1 – 1 10 Data de vencimento da Parcela (AAAA- MM-DD) |  |  |  |  |  |  |  |  |  |
 | 22 vParcela E infPrazo N 1 – 1 13, 2 Valor da parcela |  |  |  |  |  |  |  |  |  |
 | 23 | infBanc | G | infPag | - | 1 – 1 |  | Informações bancárias. |  |  |
+
+# ----- X ---- --- Sequência XML CE --- 1 - 1
 
 24 codBanco CE infBanc C 1 – 1 3 - 5 Número do banco
 
@@ -353,26 +355,27 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.002 v1.03
 
 As seguintes regras de validação deixam de ser aplicadas:
 
-Obrig. 457 Rej.
+~~Se tipo emitente informado for igual a Prestador de Serviço de Transporte (tpEmit=1)~~ ~~ou transportador que emitirá CT-e globalizado (tpEmit=3), modal = Rodoviário e~~ CNPJ do proprietário do veículo não for informado ou for igual ao CNPJ do Emitente do MDF-e: ~~A informação do tipo de transportador (tpTransp) deverá ser diferente de TAC (2)~~
 
-Se tipo emitente informado for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3), modal = Rodoviário e CNPJ do proprietário do veículo não for informado ou for igual ao CNPJ do Emitente do MDF-e: A informação do tipo de transportador (tpTransp) deverá ser diferente de TAC (2)
+Obrig. 457 Rej.
 
 G019
 
-Obrig. 458 Rej.
+Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2), ~~modal = Rodoviário e CNPJ do proprietário do veículo não for informado ou for igual~~ ao CNPJ do Emitente do MDF-e: ~~A informação do tipo de transportador (tpTransp) não deverá ser preenchida~~
 
-Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2), modal = Rodoviário e CNPJ do proprietário do veículo não for informado ou for igual ao CNPJ do Emitente do MDF-e: A informação do tipo de transportador (tpTransp) não deverá ser preenchida
+Obrig. 458 Rej.
 
 G020
 
-Obrig. 454 Rej.
+Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2), ~~modal = Rodoviário e CNPJ do proprietário do veículo for informado diferente do~~ CNPJ do Emitente do MDF-e: ~~A informação do tipo de transportador (tpTransp) deverá ser preenchida com TAC~~ (2)
 
-Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2), modal = Rodoviário e CNPJ do proprietário do veículo for informado diferente do CNPJ do Emitente do MDF-e: A informação do tipo de transportador (tpTransp) deverá ser preenchida com TAC (2)
+Obrig. 454 Rej.
 
 G021
 
 Página 12 / 13
 
+> **Riscado no original (texto retirado nesta versão):** G019 · Se tipo emitente informado for igual a Prestador de Serviço de Transporte (tpEmit=1) · ou transportador que emitirá CT-e globalizado (tpEmit=3), modal = Rodoviário e · CNPJ do proprietário do veículo não for informado ou for igual ao CNPJ do Emitente · do MDF-e: · A informação do tipo de transportador (tpTransp) deverá ser diferente de TAC (2) · Obrig. · 457 · Rej. · G020 · Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2), · modal = Rodoviário e CNPJ do proprietário do veículo não for informado ou for igual · ao CNPJ do Emitente do MDF-e: · A informação do tipo de transportador (tpTransp) não deverá ser preenchida · Obrig. · 458 · Rej. · G021 · Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2), · modal = Rodoviário e CNPJ do proprietário do veículo for informado diferente do · CNPJ do Emitente do MDF-e: · A informação do tipo de transportador (tpTransp) deverá ser preenchida com TAC · (2) · Obrig. · 454 · Rej.
 
 <!-- página 13 -->
 

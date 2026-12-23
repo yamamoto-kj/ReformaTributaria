@@ -1,11 +1,11 @@
 # MDFe_NotaTecnica_2015_002_WS_Distribuicao_DFE_v1.03
 
-> Conversão automática do PDF original `MDFe_NotaTecnica_2015_002_WS_Distribuicao_DFE_v1.03.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_NotaTecnica_2015_002_WS_Distribuicao_DFE_v1.03.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2015.002
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2015.002
 
 Serviço de distribuição de DF-e de interesse dos atores do MDF-e
 
@@ -93,9 +93,9 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2015.002 – WS Distribui
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -304,10 +304,36 @@ As chamadas dos Web Services disponibilizados pelo Ambiente Autorizador e os res
 
 resultados do processamento são realizadas através das mensagens com o seguinte padrão:
 
+<!-- figura 31fe66870a0b -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão de Mensagem de chamada/retorno de Web Service (MDF-e)
+>
+> Mensagem em blocos, da esquerda para a direita:
+>
+> | Parte | Blocos |
+> |---|---|
+> | Elemento `mdfeCabecMsg` (SOAP Header) | `cUF`, `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do Web Service |
+
 Padrão de Mensagem de chamada/retorno de Web Service
 
 | cUF | versaoDados |  | Estrutura XML definida na documentação do Web Service |
 | --- | --- | --- | --- |
+
+<!-- figura aff4b39f2827 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão da mensagem de chamada e retorno do Web Service
+>
+> Barra única com três blocos, da esquerda para a direita:
+>
+> | Parte da mensagem | Conteúdo |
+> |---|---|
+> | Elemento `mdfeCabecMsg` (SOAP Header) | `cUF` e `versaoDados`, nesta ordem |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do *Web Service* |
 
 Elemento mdfeCabecMsg (SOAP Header) Área de dados (SOAP Body)
 
@@ -441,7 +467,7 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2015.002 – WS Distribui
 
 3 Serviço de Distribuição MDF-e Atores (MDFeDistribuicaoDFe)
 
-Função: Serviço destinado à distribuição de informações de documentos fiscais eletrônicos de interesse de um ator, seja esta pessoa física ou jurídica.  Processo: síncrono.  Método: mdfeDistDFeInteresse  Este serviço permite que um ator do MDF-e tenha acesso aos documentos fiscais eletrônicos (DF-e) que não tenham sido gerados por ele e que sejam de seu interesse. Pode ser consumido por qualquer ator de MDF-e, Pessoa Jurídica ou Pessoa Física, que possua um certificado digital de PJ ou PF. No caso de Pessoa Jurídica, a empresa será autenticada pelo CNPJ base e poderá realizar a consulta com qualquer CNPJ da empresa desde que o CNPJ base consultado seja o mesmo do certificado digital.  Os documentos fiscais eletrônicos estarão disponíveis para distribuição por até 6 meses após sua recepção pelo Ambiente Nacional do MDF-e. Os documentos que serão disponibilizados para terceiros (informado na tag autXML) seguem a tabela abaixo:
+Função: Serviço destinado à distribuição de informações de documentos fiscais eletrônicos de interesse de um ator, seja esta pessoa física ou jurídica. Processo: síncrono. Método: mdfeDistDFeInteresse Este serviço permite que um ator do MDF-e tenha acesso aos documentos fiscais eletrônicos (DF-e) que não tenham sido gerados por ele e que sejam de seu interesse. Pode ser consumido por qualquer ator de MDF-e, Pessoa Jurídica ou Pessoa Física, que possua um certificado digital de PJ ou PF. No caso de Pessoa Jurídica, a empresa será autenticada pelo CNPJ base e poderá realizar a consulta com qualquer CNPJ da empresa desde que o CNPJ base consultado seja o mesmo do certificado digital. Os documentos fiscais eletrônicos estarão disponíveis para distribuição por até 6 meses após sua recepção pelo Ambiente Nacional do MDF-e. Os documentos que serão disponibilizados para terceiros (informado na tag autXML) seguem a tabela abaixo:
 
 Documento
 
@@ -501,7 +527,7 @@ Retorno: Estrutura XML com o resultado da Consulta. Schema XML: retDistDFeInt_v9
 |  |  |  |  |  |  |  |  | desta tag estará compactado no padrão gZip. O |  |
 |  |  |  |  |  |  |  |  | tipo do campo é base64Binary. |  |
 | AR12 NSU A AR11 N 1-1 1-15 NSU do documento fiscal |  |  |  |  |  |  |  |  |  |
-| AR13 schema A AR11 C 1-1 Identificação do Schema XML que será utilizado para validar o XML existente no campo seguinte. Vai identificar o tipo do documento e sua versão. Exemplos: - procMDFe v3.00.xsd _ - procEventoMDFe v3.00.xsd |  |  |  |  |  |  |  |  |  |
+| AR13 schema A AR11 C 1-1 Identificação do Schema XML que será utilizado para validar o XML existente no campo seguinte. Vai identificar o tipo do documento e sua versão. Exemplos: - procMDFe_v3.00.xsd - procEventoMDFe_v3.00.xsd |  |  |  |  |  |  |  |  |  |
 
 3.3 Mensagem de Retorno Compactada
 
@@ -701,7 +727,7 @@ Documento localizado”.
 | Validação do Certificado Digital do Transmissor (protocolo TLS) |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| A01 Certificado de Transmissor Inválido: Obrig. 280 Rej. - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" |  |  |  |  |
+| A01 Certificado de Transmissor Inválido: - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" Obrig. 280 Rej. |  |  |  |  |
 
 Página 16 / 21
 
@@ -714,9 +740,9 @@ A02 Validade do Certificado (data início e data fim) Obrig. 281 Rej. A03 Verifi
 
 Obrig. 283 Rej.
 
-Obrig. 286 Rej.
-
 A04 LCR do Certificado de Transmissor - Falta o endereço da LCR (CRL DistributionPoint) - LCR indisponível - LCR inválida
+
+Obrig. 286 Rej.
 
 A05 Certificado do Transmissor revogado Obrig. 284 Rej. A06 Certificado Raiz difere da "ICP-Brasil" Obrig. 285 Rej. A07 Falta a extensão de CNPJ (OtherName - OID=2.16.76.1.3.3) ou a extensão de CPF (OtherName - OID=2.16.76.1.3.1) no Certificado
 
@@ -790,8 +816,8 @@ a solicitação recebida em caso de informações inexistentes ou inválidas.
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
 | D01 Verificar Schema XML da Área de Dados Obrig. 215 Rej. |  |  |  |  |
-| D02 Verificar a existência de qualquer namespace diverso do namespace padrão do Obrig. 598 Rej. projeto (http://www.portalfiscal.inf.br/mdfe) |  |  |  |  |
-| D03 Verificar a existência de caracteres de edição no início ou fim da mensagem ou Obrig. 599 Rej. entre as tags |  |  |  |  |
+| D02 Verificar a existência de qualquer namespace diverso do namespace padrão do projeto (http://www.portalfiscal.inf.br/mdfe) Obrig. 598 Rej. |  |  |  |  |
+| D03 Verificar a existência de caracteres de edição no início ou fim da mensagem ou entre as tags Obrig. 599 Rej. |  |  |  |  |
 | D04 Verificar o uso de prefixo no namespace Obrig. 404 Rej. |  |  |  |  |
 | D05 Verificar se o XML utiliza codificação diferente de UTF-8 Obrig. 402 Rej. |  |  |  |  |
 
@@ -803,10 +829,10 @@ a solicitação recebida em caso de informações inexistentes ou inválidas.
 | H01 Tipo do ambiente do MDF-e difere do ambiente do Web Service Obrig. 252 Rej. |  |  |  |  |
 | H02 CNPJ do interessado na distribuição inválido (DV ou zeros) Obrig. 489 Rej. |  |  |  |  |
 | H03 CPF do interessado na distribuição inválido (DV ou zeros) Obrig. 490 Rej. |  |  |  |  |
-| CNPJ do Certificado Digital utilizado na transmissão não tem o mesmo CNPJ base Obrig. 491 Rej. H04 do CNPJ consultado |  |  |  |  |
+| H04 CNPJ do Certificado Digital utilizado na transmissão não tem o mesmo CNPJ base do CNPJ consultado Obrig. 491 Rej. |  |  |  |  |
 | H05 CPF do Certificado Digital utilizado na transmissão diferente do CPF consultado Obrig. 492 Rej. |  |  |  |  |
 | H06 Número do NSU informado superior ao maior NSU disponível para consulta Obrig. 493 Rej. |  |  |  |  |
-| NSU informado corresponde a documento autorizado há mais de seis meses Obrig. 730 Rej. H07 Retornar o menor NSU aceito para busca para o solicitante [NSUMin: 999999999999999] |  |  |  |  |
+| H07 NSU informado corresponde a documento autorizado há mais de seis meses Retornar o menor NSU aceito para busca para o solicitante [NSUMin: 999999999999999] Obrig. 730 Rej. |  |  |  |  |
 
 3.11 Recomendações Para Evitar o Uso Indevido
 
@@ -840,7 +866,7 @@ Página 19 / 21
 
 Projeto Manifesto de Documentos Fiscais Eletrônico NT 2015.002 – WS Distribuição DF-e
 
-4  Endereço do Web Service
+4 Endereço do Web Service
 
 O endereço do Web Service de Distribuição do Ambiente Nacional está publicado no Portal dos
 
@@ -848,7 +874,7 @@ Documentos Fiscais Eletrônicos da SVRS (http://dfe-portal.svrs.gov.br/MDFe), no
 
 “Relação de Serviços Web”.
 
-Produção: https://mdfe.svrs.rs.gov.br/WS/MDFeDistribuicaoDFe/MDFeDistribuicaoDFe.asmx  Homologação: https://mdfe-homologacao.svrs.rs.gov.br/WS/MDFeDistribuicaoDFe/MDFeDistribuicaoDFe.asmx
+Produção: https://mdfe.svrs.rs.gov.br/WS/MDFeDistribuicaoDFe/MDFeDistribuicaoDFe.asmx Homologação: https://mdfe-homologacao.svrs.rs.gov.br/WS/MDFeDistribuicaoDFe/MDFeDistribuicaoDFe.asmx
 
 Página 20 / 21
 
@@ -890,10 +916,10 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2015.002 – WS Distribui
 |  | 492 |  |  | Rejeição: CPF consultado difere do CPF do Certificado Digital |  |
 |  | 493 |  |  | Rejeição: Número do NSU informado superior ao maior NSU da base de dados do Ambiente Nacional |  |
 |  | 598 |  |  | Rejeição: Usar somente o namespace padrao do MDF-e |  |
-| 599 | 599 |  |  | Rejeição: Não é permitida a presença de caracteres de edição no início/fim da mensagem ou entre as tags |  |
+|  | 599 |  |  | Rejeição: Não é permitida a presença de caracteres de edição no início/fim da mensagem ou entre as tags |  |
 |  |  |  |  | da mensagem |  |
 |  | 678 |  |  | Rejeição: Consumo indevido |  |
-| 730 | 730 |  |  | Rejeição: NSU solicitado muito antigo |  |
+|  | 730 |  |  | Rejeição: NSU solicitado muito antigo |  |
 |  |  |  |  | [NSUMin: 999999999999999] |  |
 
 Página 21 / 21

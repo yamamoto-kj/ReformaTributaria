@@ -1,6 +1,6 @@
 # Manual_de_especificacoes_tecnicas_da_Contingencia_Offline_versao_1.2_30_04_2013
 
-> Conversão automática do PDF original `Manual_de_especificacoes_tecnicas_da_Contingencia_Offline_versao_1.2_30_04_2013.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Manual_de_especificacoes_tecnicas_da_Contingencia_Offline_versao_1.2_30_04_2013.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -38,7 +38,7 @@ a possibilidade de uso de uma nova forma chamada de “Contingência Off-line NF
 
 Nesta modalidade, o contribuinte que estiver com problemas técnicos para autorização
 
-da NFC-e poderá emitir a NFC-e  em contingência off-line, imprimir o DANFE NFC-e e
+da NFC-e poderá emitir a NFC-e em contingência off-line, imprimir o DANFE NFC-e e
 
 depois de superado o problema técnico, transmitir o arquivo XML da NFC-e para
 
@@ -52,7 +52,7 @@ Unidade Federada que poderá vir a não autorizar esta modalidade de contingênc
 
 todos ou determinados contribuintes emissores de NFC-e. Para tanto, foi definida regra de
 
-validação específica no  leiaute 3.0 possibilitando a implementação desta decisão pela UF.
+validação específica no leiaute 3.0 possibilitando a implementação desta decisão pela UF.
 
 A futura legislação nacional da NFC-e deverá prever a possibilidade, inclusive, que, a
 
@@ -80,7 +80,7 @@ informações que impeçam a autorização da NFC-e em tempo real. Não existe e
 
 obtenção, pelo contribuinte, de autorização prévia do Fisco para entrada em contingência,
 
-nem tampouco de efetuar qualquer termo de início e término de contingência  no livro
+nem tampouco de efetuar qualquer termo de início e término de contingência no livro
 
 modelo 6 – RUDFTO.
 
@@ -296,7 +296,7 @@ emissão em contingência off-line:
 
  dhCont = data e hora de entrada em contingência;
 
- xJust  = preencher com a justificativa da entrada em contingência;
+ xJust = preencher com a justificativa da entrada em contingência;
 
  idDest = 1 (operação interna);
 

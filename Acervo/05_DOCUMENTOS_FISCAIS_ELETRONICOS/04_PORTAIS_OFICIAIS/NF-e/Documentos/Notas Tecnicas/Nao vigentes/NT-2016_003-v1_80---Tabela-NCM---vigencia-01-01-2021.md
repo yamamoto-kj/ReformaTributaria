@@ -1,13 +1,13 @@
 # NT-2016_003-v1_80---Tabela-NCM---vigencia-01-01-2021
 
-> Conversão automática do PDF original `NT-2016_003-v1_80---Tabela-NCM---vigencia-01-01-2021.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-2016_003-v1_80---Tabela-NCM---vigencia-01-01-2021.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Nota Fiscal Eletrônica        Nota Técnica 2016.003  Nova Tabela de NCM e Tabelas de Unidades de
+Projeto Nota Fiscal Eletrônica Nota Técnica 2016.003 Nova Tabela de NCM e Tabelas de Unidades de
 
-Medidas Tributáveis no Comércio Exterior - Utrib   Versão 1.80 - Outubro 2020
+Medidas Tributáveis no Comércio Exterior - Utrib Versão 1.80 - Outubro 2020
 
 
 <!-- página 2 -->
@@ -20,8 +20,6 @@ Versão Publicação Descrição
 
 |  | 1.80 |  |  | Outubro/2020 |  |  | Altera tabela de NCM para incluir e excluir códigos de NCM |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-
-1.80 Outubro/2020 Altera tabela de NCM para incluir e excluir códigos de NCM
 
 Página 2 / 4
 
@@ -38,7 +36,7 @@ Produção
 
 |  | 1.80 |  |  | Altera tabela de NCM para incluir e excluir códigos de NCM |  |  | 31/10/2020 |  | 01/01/2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1.70 | 1.70 |  |  | Altera tabela de NCM para incluir e excluir códigos de NCM, |  | 22/06/2020 |  |  | 01/07/2020 |
+|  | 1.70 |  |  | Altera tabela de NCM para incluir e excluir códigos de NCM, |  | 22/06/2020 |  |  | 01/07/2020 |
 |  |  |  |  | nos termos da Resolução GMC nº 55/2019 |  |  |  |  |  |
 | 1.60 |  |  |  | Alterou tabela de NCM para incluir 49 códigos e excluir outros |  | 01/12/2019 |  |  | 01/01/2020 |
 |  |  |  |  | 19, nos termos das Resoluções Camex nº 4, de 24 de outubro |  |  |  |  |  |
@@ -66,26 +64,28 @@ A “Tabela de NCM e Respectiva Utrib (Comércio Exterior)” será atualizada n
 
 2 Objetivo
 
-Divulgar a publicação da Nova “Tabela de NCM e respectiva Utrib  – Vigência a partir de 01-01-2021, no portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;, aba “Documentos”, opção “Diversos”.  Os códigos incluídos na tabela de NCM publicada no Portal da NF-e estão realçados em verde com a informação de início de vigência em 01/01/2021. O código excluído na tabela de NCM publicada no Portal da NF-e está realçada em vermelho com a informação de fim de vigência em 31/12/2020.
+Divulgar a publicação da Nova “Tabela de NCM e respectiva Utrib – Vigência a partir de 01-01-2021, no portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;, aba “Documentos”, opção “Diversos”.
+
+Os códigos incluídos na tabela de NCM
 
 |  | publicada no Portal da NF-e estão realçados em verde com a |  |  |
 | --- | --- | --- | --- |
 | informação de início de vigência em 01/01/2021. |  | O código excluído na tabela de NCM | publicada no |
 | Portal da NF-e está realçada em vermelho com a informação de fim de vigência em 31/12/2020. |  |  |  |
 
-3  Divulgação
-
-De forma adicional, a partir de 15/12/2020 serão publicados alertas acerca dessas alterações no Portal Nacional da NF-e (www.nfe.fazenda.gov.br) e/ou das Administrações Tributárias Estaduais e Federal.  4     Prazo de implantação
+3 Divulgação
 
 | De forma adicional, a partir de 15/12/2020 serão publicados alertas acerca dessas alterações no Portal |  |
 | --- | --- |
 | Nacional da NF-e (www.nfe.fazenda.gov.br) e/ou das Administrações Tributárias Estaduais e Federal. |  |
 
+4 Prazo de implantação
+
  Ambiente de Homologação (ambiente de testes das empresas): 31/10/2020
 
  Ambiente de Produção: 01/01/2021
 
-5. Tabela de códigos de NCM incluídas e excluidas    Ato Normativo NCM excluído
+5. Tabela de códigos de NCM incluídas e excluidas
 
 | Ato Normativo | NCM excluído | Descrição | NCM Incluído | Descrição |
 | --- | --- | --- | --- | --- |
@@ -94,6 +94,6 @@ De forma adicional, a partir de 15/12/2020 serão publicados alertas acerca dess
 | Resolução GMC 03/2020 1 | 8207.19.00 | -- Outras, incluindo as partes | 8207.19.10 | Brocas (drill bits) |
 |  |  |  | 8207.19.90 | Outras |
 
-8207.19.10 Brocas (drill bits) 8207.19.90 Outras   1  Alterações de NCM ainda pendentes de Resolução do Grupo Mercado Comum (GMC), a se reunir em novembro/2020
+1 Alterações de NCM ainda pendentes de Resolução do Grupo Mercado Comum (GMC), a se reunir em novembro/2020
 
 Página 4 / 4

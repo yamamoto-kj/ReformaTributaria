@@ -1,11 +1,11 @@
 # MDFe_Nota_Tecnica_2020_001_MDFe-Integrado_v1.04
 
-> Conversão automática do PDF original `MDFe_Nota_Tecnica_2020_001_MDFe-Integrado_v1.04.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_Nota_Tecnica_2020_001_MDFe-Integrado_v1.04.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2020.001
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2020.001
 
 MDF-e Integrado
 
@@ -58,8 +58,6 @@ Versão Publicação Descrição
 | 1.04 | 03/2020 | Adiamento RV em produção [COVID-19] |
 | --- | --- | --- |
 
-1.04 03/2020 Adiamento RV em produção [COVID-19]
-
 Página 3 / 14
 
 
@@ -69,9 +67,9 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2020.001
 
 Histórico de Alterações / Cronograma
 
-Implantação Produção
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação Produção
 
 | 1.00 |  |  MDF-e Integrado |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -87,7 +85,7 @@ Versão Histórico de atualizações Implantação Homologação
 
 1.03  Criação da rejeição 729  Correção nas ocorrências da tag indPag (1-1)  Correção nas ocorrências do grupo infPag do evento (1-1)
 
-| 1.04 |  Adiamento das RVs de rejeição 725 e 726 em virtude da pandemia [COVID-19] | 09/03/2020 |  |  |  |
+| 1.04 |  | 09/03/2020 |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | 06/04/2020 – schema e |  |
 |  |  |  |  | evento pagamento |  |
@@ -95,6 +93,8 @@ Versão Histórico de atualizações Implantação Homologação
 |  Adiamento das RVs de rejeição 725 e 726 em virtude da |  |  |  |
 | --- | --- | --- | --- |
 |  | pandemia [COVID-19] |  |  |
+
+06/07/2020 – RV´s 725 e 726
 
 Página 4 / 14
 
@@ -113,9 +113,9 @@ emissão de documentos fiscais eletrônicos de transporte e integração, dentro
 
 digital, que permite às Empresas Transportadoras de Cargas (ETC), Transportadores Autônomos
 
-de Cargas (TAC),  ANTT, Administradores de Meios de Pagamentos e as próprias Secretarias de
+de Cargas (TAC), ANTT, Administradores de Meios de Pagamentos e as próprias Secretarias de
 
-Fazenda,  o aperfeiçoamento dos seus processos e compartilhamento de informações entre todos
+Fazenda, o aperfeiçoamento dos seus processos e compartilhamento de informações entre todos
 
 estes atores, a partir de um único documento e infraestrutura já consolidada e em uso por todos os
 
@@ -180,13 +180,27 @@ interferência de atravessadores.
 
 O grupo de informações do município de descarregamento foi ampliado para até 10000 ocorrências.
 
-Foi criado o grupo produto predominante na parte geral do MDF-e.  # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+<!-- figura 17b961a660af -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infDoc` do MDF-e com limite de 10000 documentos
+>
+> - `infDoc`: Informações dos Documentos fiscais vinculados ao manifesto. Filho:
+>   - `infMunDescarga` (`1..1000`; destacado em azul): Informações dos Municípios de descarregamento. Filhos em ordem:
+>     - `cMunDescarga`: Código do Município de Descarregamento
+>     - `xMunDescarga`: Nome do Município de Descarregamento
+>     - `infCTe` (opcional, `0..10000`): Conhecimentos de Tranporte - usar este grupo quando for prestador de serviço de transporte (tem filhos não mostrados)
+>     - `infNFe` (opcional, `0..10000`): Nota Fiscal Eletronica (tem filhos não mostrados)
+>     - `infMDFeTransp` (opcional, `0..10000`): Manifesto Eletrônico de Documentos Fiscais. Somente para modal Aquaviário (vide regras MOC) (tem filhos não mostrados)
+
+Foi criado o grupo produto predominante na parte geral do MDF-e.
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | # prodPred G infMDFe 0-1 Grupo de informações do Produto predominante da carga do MDF-e |  |  |  |  |  |  |  |
 | # tpCarga E prodPred N 1-1 2 Tipo da Carga. Conforme Resolução ANTT nº. 5.849/2019. 01-Granel sólido; 02-Granel líquido; 03-Frigorificada; 04-Conteinerizada; 05-Carga Geral; 06-Neogranel; 07-Perigosa (granel sólido); 08-Perigosa (granel líquido); 09-Perigosa (carga frigorificada); 10-Perigosa (conteinerizada); 11-Perigosa (carga geral). |  |  |  |  |  |  |  |
-| # xProd E prodPred C 1-1 2- Descrição do produto predominante 120 |  |  |  |  |  |  |  |
+| # xProd E prodPred C 1-1 2- 120 Descrição do produto predominante |  |  |  |  |  |  |  |
 
 Página 6 / 14
 
@@ -197,7 +211,7 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2020.001
 
 # cEAN E prodPred C 0-1 14 GTIN (Global Trade Item Number) do produto, antigo código EAN ou código de barras # NCM E prodPred C 0-1 8 Código NCM
 
-# infLotacao G prodPred  0-1  Informações da carga lotação. Informar somente quando MDF-e for de carga lotação # infLocalCarrega G infLotacao G 1-1  Informações da localização do carregamento do MDF-e de carga lotação
+# infLotacao G prodPred 0-1 Informações da carga lotação. Informar somente quando MDF-e for de carga lotação # infLocalCarrega G infLotacao G 1-1 Informações da localização do carregamento do MDF-e de carga lotação
 
 # CEP CE infLocalCarrega N 1-1 8 CEP onde foi carregado o MDF-e
 
@@ -205,11 +219,34 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2020.001
 
 # Longitude CE infLocalCarrega N 1-1 [-]3,6 Longitude do ponto geográfico onde foi carregado o MDF-e
 
-# infLocalDescarrega G infLotacao G 1-1  Informações da localização do descarregamento do MDF-e de carga lotação # CEP CE infLocalDescarrega N 1-1 8 CEP onde foi descarregado o MDF-e
+# infLocalDescarrega G infLotacao G 1-1 Informações da localização do descarregamento do MDF-e de carga lotação # CEP CE infLocalDescarrega N 1-1 8 CEP onde foi descarregado o MDF-e
 
 # latitude CE infLocalDescarrega N 1-1 [-]2,6 Latitude do ponto geográfico onde foi descarregado o MDF-e
 
 # Longitude CE infLocalDescarrega N 1-1 [-]3,6 Longitude do ponto geográfico onde foi descarregado o MDF-e
+
+<!-- figura a18e34bde13c -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `prodPred` (produto predominante) do MDF-e
+>
+> - `prodPred` (opcional): Produto predominante. Filhos em ordem:
+>   - `tpCarga`: Tipo de Carga
+>   - `xProd`: Descrição do produto
+>   - `cEAN` (opcional): GTIN (Global Trade Item Number) do produto, antigo código EAN ou código de barras
+>   - `NCM` (opcional): Código NCM
+>   - `infLotacao` (opcional): Informações da carga lotação. Informar somente quando MDF-e for de carga lotação. Filhos em ordem:
+>     - `infLocalCarrega`: Informações da localização de carregamento do MDF-e de carga lotação. Escolha, um destes:
+>       - `CEP`: CEP onde foi carregado o MDF-e
+>       - sequência, em ordem:
+>         - `latitude` (destacado em cinza): Latitude do ponto geográfico onde foi carregado o MDF-e
+>         - `longitude`: "Latitude do ponto geográfico onde foi carregado o MDF-e" (a figura repete "Latitude")
+>     - `infLocalDescarrega`: Informações da localização de descarregamento do MDF-e de carga lotação. Escolha, um destes:
+>       - `CEP`: CEP onde foi descarregado o MDF-e
+>       - sequência, em ordem:
+>         - `latitude`: Latitude do ponto geográfico onde foi descarregado o MDF-e
+>         - `longitude`: "Latitude do ponto geográfico onde foi descarregado o MDF-e" (a figura repete "Latitude")
 
 Página 7 / 14
 
@@ -221,6 +258,19 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2020.001
 3 Alterações de Schema do Modal Rodoviário
 
 Alteração no grupo informações do contratante, inclusão dos campos xNome e do idEstrangeiro.
+
+<!-- figura 5b54d2c842f8 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infContratante` do MDF-e
+>
+> - `infContratante` (opcional, `0..∞`): Grupo de informações dos contratantes do serviço de transporte. Filhos em ordem:
+>   - `xNome` (opcional): Razão social ou Nome do contratante
+>   - escolha, um destes:
+>     - `CPF`: Número do CPF do contratente do serviço
+>     - `CNPJ`: Número do CNPJ do contratante do serviço
+>     - `idEstrangeiro`: Identificador do contratante em caso de contratante estrangeiro
 
 No modal rodoviário foi criado o grupo informações do pagamento do frete (infPag)
 
@@ -255,6 +305,34 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2020.001
 | # codAgencia CE infBanc C 1 – 1 1 - 10 Número da Agência |  |  |  |  |  |  |  |
 | # CNPJIPEF CE infBanc N 1 - 1 14 Número do CNPJ da Instituição de pagamento Eletrônico do Frete |  |  |  |  |  |  |  |
 
+<!-- figura 5d7ab460430d -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infPag` (pagamento do frete) do MDF-e
+>
+> - `infPag` (opcional, `0..∞`): Informações do Pagamento do Frete. Filhos em ordem:
+>   - `xNome` (opcional): Razão social ou Nome do respnsável pelo pagamento
+>   - escolha, um destes:
+>     - `CPF`: Número do CPF do responsável pelo pgto
+>     - `CNPJ`: Número do CNPJ do responsável pelo pgto
+>     - `idEstrangeiro`: Identificador do responsável pelo pgto em caso de ser estrangeiro
+>   - `Comp` (`1..∞`): Componentes do Pagamentoi do Frete. Filhos em ordem:
+>     - `tpComp`: Tipo do Componente
+>     - `vComp`: Valor do componente
+>     - `xComp` (opcional): Descrição do componente do tipo Outros
+>   - `vContrato`: Valor Total do Contrato
+>   - `indPag`: Indicador da Forma de Pagamento: 0-Pagamento à Vista; 1-Pagamento à Prazo;
+>   - `infPrazo` (opcional, `0..∞`): Informações do pagamento a prazo. Filhos em ordem:
+>     - `nParcela` (opcional): Número da Parcela
+>     - `dVenc` (opcional): Data de vencimento da Parcela (AAAA-MM-DD)
+>     - `vParcela`: Valor da Parcela
+>   - `infBanc`: Informações bancárias. Escolha, um destes:
+>     - sequência, em ordem:
+>       - `codBanco`: Número do banco
+>       - `codAgencia`: Número da agência bancária
+>     - `CNPJIPEF`: Número do CNPJ da Instituição de Pagamento Eletrônico do Frete
+
 Página 9 / 14
 
 
@@ -267,12 +345,12 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2020.001
 | Validações das Regras dos Modais |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte Obrig. 724 Rej. (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e indicador de pagamento for a prazo (tag:indPag=1): O grupo de informações a prazo deve ser informado (grupo:infPrazo) |  |  |  |  |
-| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte Obrig. 729 Rej. (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e indicador de pagamento for a vista (tag:indPag=0): O grupo de informações a prazo NÃO deve ser informado (grupo:infPrazo) |  |  |  |  |
-| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte Facult. 725 Rej. (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3), o grupo produto predominante deve estar informado (grupo: prodPred) Observação: regra de validação aplicável em produção a partir de 06/07/2020 [COVID-19] |  |  |  |  |
-| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte Facult. 726 Rej. (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e MDF-e possuir apenas um DF-e transportado no grupo infDoc: O grupo de informações da carga lotação (infLotacao) deve estar informado Observação: regra de validação aplicável em produção a partir de 06/07/2020 [COVID-19] |  |  |  |  |
-| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte Obrig. 727 Rej. (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e informado grupo de pagamento, rejeitar se CNPJ/CPF do responsável pelo pagamento estiver inválido |  |  |  |  |
-| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte Obrig. 728 Rej. (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e informado grupo de pagamento, rejeitar se CNPJ do IPEF estiver inválido |  |  |  |  |
+| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e indicador de pagamento for a prazo (tag:indPag=1): O grupo de informações a prazo deve ser informado (grupo:infPrazo) Obrig. 724 Rej. |  |  |  |  |
+| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e indicador de pagamento for a vista (tag:indPag=0): O grupo de informações a prazo NÃO deve ser informado (grupo:infPrazo) Obrig. 729 Rej. |  |  |  |  |
+| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3), o grupo produto predominante deve estar informado (grupo: prodPred) Observação: regra de validação aplicável em produção a partir de 06/07/2020 [COVID-19] Facult. 725 Rej. |  |  |  |  |
+| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e MDF-e possuir apenas um DF-e transportado no grupo infDoc: O grupo de informações da carga lotação (infLotacao) deve estar informado Observação: regra de validação aplicável em produção a partir de 06/07/2020 [COVID-19] Facult. 726 Rej. |  |  |  |  |
+| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e informado grupo de pagamento, rejeitar se CNPJ/CPF do responsável pelo pagamento estiver inválido Obrig. 727 Rej. |  |  |  |  |
+| Se modal rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e informado grupo de pagamento, rejeitar se CNPJ do IPEF estiver inválido Obrig. 728 Rej. |  |  |  |  |
 
 Página 10 / 14
 
@@ -293,11 +371,11 @@ constante do MDF-e rodoviário.
 
 Autor do Evento: O autor é o emissor do MDF-e que contratou o TAC para o transporte da carga.
 
-Código do Tipo de Evento: 110116 (Exige MDF-e)  Schema XML: evPagtoOperMDFe_v9.99.xsd
+Código do Tipo de Evento: 110116 (Exige MDF-e) Schema XML: evPagtoOperMDFe_v9.99.xsd
 
-|  | # |  |  | Campo |  |  | Ele |  |  | _ Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
+|  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 1 |  | evPagtoOperMDFe | evPagtoOperMDFe |  | G | G |  | - | - |  | - | - |  | 1-1 | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
+|  | 1 |  |  | evPagtoOperMDFe |  |  | G |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | pagamento da operação de transporte |  |
 | 2 descEvento E evPagtoMDFe C 1-1 24 Pagamento Operação MDF-e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3 nProt E evPagtoMDFe N 1-1 15 Informar o nº do Protocolo de Autorização do MDF-e. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -338,6 +416,37 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2020.001
 
 5.1.1 Layout Simplificado do Evento
 
+<!-- figura 52e77e229584 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Diagrama: Evento `evPagtoOperMDFe` (pagamento da operação de transporte, 110116)
+>
+> - `evPagtoOperMDFe` (destacado em azul): Schema XML de validação do evento de pagamento da operação de transporte 110116. Filhos em ordem:
+>   - `descEvento`: Descrição do Evento - "Pagamento Operação MDF-e"
+>   - `nProt`: Número do Protocolo de Status do MDF-e. 1 posição tipo de autorizador (9 - SEFAZ Nacional); 2 posições ano; 10 seqüencial no ano.
+>   - `infViagens`: Informações do total de viagens acobertadas pelo Evento "pagamento do frete". Filhos em ordem:
+>     - `qtdViagens`: Quantidade total de viagens realizadas com o pagamento do Frete
+>     - `nroViagem`: Número de referência da viagem do MDFe referenciado.
+>   - `infPag` (`1..∞`): Informações do Pagamento do Frete. Filhos em ordem:
+>     - `xNome` (opcional): Razão social ou Nome do responsavel pelo pagamento
+>     - escolha, um destes:
+>       - `CPF`: Número do CPF do responsável pelo pgto
+>       - `CNPJ`: Número do CNPJ do responsável pelo pgto
+>       - `idEstrangeiro`: Identificador do responsável pelo pgto em caso de ser estrangeiro
+>     - `Comp` (`1..∞`): Componentes do Pagamentoi do Frete (tem filhos não mostrados)
+>     - `vContrato`: Valor Total do Contrato
+>     - `indPag`: Indicador da Forma de Pagamento: 0-Pagamento à Vista; 1-Pagamento à Prazo;
+>     - `infPrazo` (opcional, `0..∞`): Informações do pagamento a prazo. Filhos em ordem:
+>       - `nParcela` (opcional): Número da Parcela
+>       - `dVenc` (opcional): Data de vencimento da Parcela (AAAA-MM-DD)
+>       - `vParcela`: Valor da Parcela
+>     - `infBanc`: Informações bancárias. Escolha, um destes:
+>       - sequência, em ordem:
+>         - `codBanco`: Número do banco
+>         - `codAgencia`: Número da agência bancária
+>       - `CNPJIPEF`: Número do CNPJ da Instituição de Pagamento Eletrônico do Frete
+
 Página 12 / 14
 
 
@@ -353,16 +462,16 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2020.001
 | K01 UF da chave de acesso difere da UF do Webservice Obrig. 249 Rej. |  |  |  |  |
 | K02 Verificar se o nSeqEvento é maior que o valor permitido (=1) Obrig. 636 Rej. |  |  |  |  |
 | K03 Emitente deve estar habilitado na base de dados para emissão de MDF-e Obrig. 203 Rej. |  |  |  |  |
-| K04 Verificar se número do Protocolo informado difere do número do Protocolo do Obrig. 222 Rej. MDF-e |  |  |  |  |
+| K04 Verificar se número do Protocolo informado difere do número do Protocolo do MDF-e Obrig. 222 Rej. |  |  |  |  |
 | K05 Verificar se MDF-e já está cancelado Obrig. 218 Rej. |  |  |  |  |
 | K06 Verificar se o MDF-e é do modal Rodoviário Obrig. 722 Rej. |  |  |  |  |
-| K07 Verificar se o MDF-e informado possui proprietário do veículo de tração informado Obrig. 723 Rej. com tipo de Proprietário TAC Agregado (tag: tpProp=0). |  |  |  |  |
-| K08 Se indicador de pagamento for a prazo (tag:indPag=1), o grupo de informações a Obrig. 724 Rej. prazo deve ser informado (grupo:infPrazo) |  |  |  |  |
-| K09 Se indicador de pagamento for a vista (tag:indPag=0), o grupo de informações a Obrig. 729 Rej. prazo NÃO deve ser informado (grupo:infPrazo) |  |  |  |  |
-| K10 Se informado grupo de pagamento, rejeitar se CNPJ/CPF do responsável pelo Obrig. 727 Rej. pagamento estiver inválido |  |  |  |  |
+| K07 Verificar se o MDF-e informado possui proprietário do veículo de tração informado com tipo de Proprietário TAC Agregado (tag: tpProp=0). Obrig. 723 Rej. |  |  |  |  |
+| K08 Se indicador de pagamento for a prazo (tag:indPag=1), o grupo de informações a prazo deve ser informado (grupo:infPrazo) Obrig. 724 Rej. |  |  |  |  |
+| K09 Se indicador de pagamento for a vista (tag:indPag=0), o grupo de informações a prazo NÃO deve ser informado (grupo:infPrazo) Obrig. 729 Rej. |  |  |  |  |
+| K10 Se informado grupo de pagamento, rejeitar se CNPJ/CPF do responsável pelo pagamento estiver inválido Obrig. 727 Rej. |  |  |  |  |
 | K11 Se informado grupo de pagamento, rejeitar se CNPJ do IPEF estiver inválido Obrig. 728 Rej. |  |  |  |  |
 
-5.1.3 Final do Processamento  Se o evento de Pagamento da operação de transporte do MDF-e for homologado, o status de
+5.1.3 Final do Processamento Se o evento de Pagamento da operação de transporte do MDF-e for homologado, o status de
 
 retorno será “135 – Evento vinculado a MDF-e”.
 
@@ -380,6 +489,6 @@ Projeto Manifesto de Documentos Fiscais Eletrônico NT 2020.001
 | 203 Rejeição: Emissor não habilitado para emissão do MDF-e |  |
 | 218 Rejeição: MDF-e já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM-DDTHH:MM:SS TZD]. |  |
 
-CÓDIGO MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO 203 Rejeição: Emissor não habilitado para emissão do MDF-e 218 Rejeição: MDF-e já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM-DDTHH:MM:SS TZD]. 222 Rejeição: Protocolo de Autorização de Uso difere do cadastrado 249 Rejeição: UF da Chave de Acesso diverge da UF autorizadora 636 Rejeição: O número sequencial do evento é maior que o permitido 722 Rejeição: MDF-e deve ser do modal rodoviário para o evento Pagamento de MDF-e 723 Rejeição: O tipo do proprietário do MDF-e deve ser do tipo TAC Agregado 724 Rejeição: Grupo de informações do pagamento a prazo deve ser informado 725 Rejeição: Grupo produto predominante deve ser informado para modal rodoviário 726 Rejeição: O grupo de informações da carga lotação deve ser informado 727 Rejeição: CNPJ/CPF do responsável pelo pagamento do frete inválido 728 Rejeição: CNPJ da instituição de pagamento eletrônico do frete inválido 729 Rejeição: Grupo de informações do pagamento a prazo não deve ser informado
+222 Rejeição: Protocolo de Autorização de Uso difere do cadastrado 249 Rejeição: UF da Chave de Acesso diverge da UF autorizadora 636 Rejeição: O número sequencial do evento é maior que o permitido 722 Rejeição: MDF-e deve ser do modal rodoviário para o evento Pagamento de MDF-e 723 Rejeição: O tipo do proprietário do MDF-e deve ser do tipo TAC Agregado 724 Rejeição: Grupo de informações do pagamento a prazo deve ser informado 725 Rejeição: Grupo produto predominante deve ser informado para modal rodoviário 726 Rejeição: O grupo de informações da carga lotação deve ser informado 727 Rejeição: CNPJ/CPF do responsável pelo pagamento do frete inválido 728 Rejeição: CNPJ da instituição de pagamento eletrônico do frete inválido 729 Rejeição: Grupo de informações do pagamento a prazo não deve ser informado
 
 Página 14 / 14

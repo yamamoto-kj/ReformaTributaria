@@ -1,11 +1,11 @@
 # MOC_MDFe_VisaoGeral_v3.00b
 
-> Conversão automática do PDF original `MOC_MDFe_VisaoGeral_v3.00b.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MOC_MDFe_VisaoGeral_v3.00b.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Manual de Orientação do Contribuinte
+Projeto Manifesto Eletrônico de Documentos Fiscais Manual de Orientação do Contribuinte
 
 Padrões Técnicos de Comunicação do MDFe
 
@@ -173,8 +173,6 @@ Versão Publicação Descrição
 | 3.00b | 08/2022 | Revisão do MOC 3.00a (Consolidação de NT´s) |
 | --- | --- | --- |
 
-3.00b 08/2022 Revisão do MOC 3.00a (Consolidação de NT´s)
-
 Página 5 / 82
 
 
@@ -186,9 +184,9 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -245,7 +243,7 @@ integrada pelas Secretarias de Fazenda das Unidades Federadas, Receita Federal d
 
 Superintendência da Zona Franca de Manaus – SUFRAMA e representantes das transportadoras e
 
-Agências Reguladoras do segmento de transporte,  a partir da assinatura do Protocolo ENAT, que
+Agências Reguladoras do segmento de transporte, a partir da assinatura do Protocolo ENAT, que
 
 atribuiu ao Encontro Nacional de Coordenadores e Administradores Tributários Estaduais (ENCAT)
 
@@ -253,7 +251,7 @@ a coordenação e a responsabilidade pelo desenvolvimento e implantação do Pro
 
 2.1 Conceitos
 
-2.1.1 MDFe (modelo 58)  Manifesto Eletrônico de Documentos Fiscais (MDFe) é o documento emitido e armazenado
+2.1.1 MDFe (modelo 58) Manifesto Eletrônico de Documentos Fiscais (MDFe) é o documento emitido e armazenado
 
 eletronicamente, de existência apenas digital, para vincular os documentos fiscais utilizados na
 
@@ -288,13 +286,13 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-2.1.2 DAMDFE  O DAMDFE (Documento Auxiliar do Manifesto Eletrônico de Documentos Fiscais) é um documento
+2.1.2 DAMDFE O DAMDFE (Documento Auxiliar do Manifesto Eletrônico de Documentos Fiscais) é um documento
 
 auxiliar impresso em papel e sua especificação/modelos de leiaute encontram-se disponíveis no
 
 documento Anexo II: Manual de Orientações do Contribuinte – DAMDFE.
 
-2.1.3 Chave de Acesso do MDFe  A Chave de Acesso do MDFe é composta pelos seguintes campos que se encontram dispersos no
+2.1.3 Chave de Acesso do MDFe A Chave de Acesso do MDFe é composta pelos seguintes campos que se encontram dispersos no
 
 leiaute do MDFe (vide Anexo I):
 
@@ -306,23 +304,23 @@ CNPJ/CPF
 
 Modelo
 
-Forma de
-
-DV
-
 Série (serie)
 
 Número do MDFe
 
+Forma de
+
 Código Numérico
+
+DV
 
 da UF
 
 emissão
 
-(mod)
-
 do Emitente
+
+(mod)
 
 emissão do MDFe
 
@@ -353,7 +351,7 @@ O Dígito Verificador (DV) irá garantir a integridade da chave de acesso, prote
 
 principalmente contra digitações erradas.
 
-2.1.4 Chave Natural do MDFe  A Chave Natural do MDFe é composta pelos campos de UF, CNPJ/CPF do Emitente, Série e
+2.1.4 Chave Natural do MDFe A Chave Natural do MDFe é composta pelos campos de UF, CNPJ/CPF do Emitente, Série e
 
 Número do MDFe, além do modelo do documento fiscal eletrônico e sua forma de emissão. O
 
@@ -372,7 +370,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-2.1.5 Emitentes do MDFe  O emitente do MDFe pode ser uma empresa transportadora de cargas emitente de Conhecimento
+2.1.5 Emitentes do MDFe O emitente do MDFe pode ser uma empresa transportadora de cargas emitente de Conhecimento
 
 de Transportes com CNPJ e inscrição estadual, pode ser um Transportador Autônomo de Cargas
 
@@ -410,7 +408,7 @@ pelo Certificado da SEFAZ Virtual RS, na hipótese de transportador autônomo us
 
 Nota Fiscal Fácil.
 
-2.1.6 Série reservada  O MDFe de carga própria, emitido por pessoa física com inscrição deverá ser autorizado utilizando
+2.1.6 Série reservada O MDFe de carga própria, emitido por pessoa física com inscrição deverá ser autorizado utilizando
 
 uma faixa especial de série reservada para esta finalidade entre 920 e 969. Desta forma, as regras
 
@@ -427,7 +425,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-2.1.7 Regime Especial da Nota Fiscal Fácil (NFF)  O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de emissão de
+2.1.7 Regime Especial da Nota Fiscal Fácil (NFF) O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de emissão de
 
 documentos fiscais eletrônicos, de vendas de mercadorias e prestação de serviços de transportes,
 
@@ -502,7 +500,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-2.1.8 Encerramento do MDFe  Entende-se como encerramento do MDFe o ato de informar ao fisco, através de Web Service de
+2.1.8 Encerramento do MDFe Entende-se como encerramento do MDFe o ato de informar ao fisco, através de Web Service de
 
 registro de eventos o fim de sua vigência, que poderá ocorrer pelo término do trajeto acobertado ou
 
@@ -518,7 +516,7 @@ carga, documentação etc.), este deverá ser encerrado e ser emitido um novo MD
 
 configuração.
 
-2.1.9 MDFe com carregamento posterior  É permitida a emissão do MDFe quando, por ocasião do início da viagem, o emitente do MDFe de
+2.1.9 MDFe com carregamento posterior É permitida a emissão do MDFe quando, por ocasião do início da viagem, o emitente do MDFe de
 
 carga própria não tiver acesso aos documentos fiscais transportados e tratar-se de operação
 
@@ -536,7 +534,7 @@ Assim, os documentos passarão a compor a carga à medida em que ocorrerem os ca
 
 no percurso da viagem.
 
-2.1.10 Provedor de Assinatura e Autorização  O contribuinte emitente de Documento Fiscal Eletrônico, pessoa física ou Microempreendedor
+2.1.10 Provedor de Assinatura e Autorização O contribuinte emitente de Documento Fiscal Eletrônico, pessoa física ou Microempreendedor
 
 Individual - MEI, poderá utilizar os serviços de um Provedor de Assinatura e Autorização de
 
@@ -585,7 +583,7 @@ rejeitado, devendo o PAA guardar o protocolo de autorização e atuar nos casos 
 
 rejeição.
 
-2.1.10.1 Assinatura RSA e Geração do DFe pelo PAA  A empresa usuária do serviço de Provedor de Assinatura e Autorização deverá solicitar o vínculo a
+2.1.10.1 Assinatura RSA e Geração do DFe pelo PAA A empresa usuária do serviço de Provedor de Assinatura e Autorização deverá solicitar o vínculo a
 
 um Provedor homologado no portal da SEFAZ Virtual RS, o resultado dessa solicitação entregará
 
@@ -597,7 +595,7 @@ Evento (convertido para array de bytes) com padrão de assinatura assimétrica R
 
 originando um SignatureValue no formato base64.
 
-A chave pública deverá ser informada no grupo RSAKeyValue no padrão XML Signature para chaves RSA.  Passos a executar:
+A chave pública deverá ser informada no grupo RSAKeyValue no padrão XML Signature para chaves RSA. Passos a executar:
 
 1. Solicitar o vínculo com o Provedor de Assinatura e Autorização no portal DFe da SVRS com CPF do responsável pelo MEI autenticado na plataforma gov.br
 
@@ -628,21 +626,21 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
 2.1.10.2 Estrutura das informações do PAA no XML do DFe
 
-| Tag | Tag |  |  |  | Pai | Descrição | Ele | Tipo | Ocorr. | Tam. | Observação |
+|  | Tag |  |  |  | Pai | Descrição | Ele |  | TipoOcorr. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| infPAA | infPAA |  |  |  | infMDFe | Grupo de Informação do Provedor | G |  | 0 - 1 |  |  |
+|  | infPAA |  |  |  | infMDFe | Grupo de Informação do Provedor | G |  | 0 - 1 |  |  |
 |  |  |  |  |  |  | de Assinatura e Autorização |  |  |  |  |  |
-| CNPJPAA |  | CNPJPAA |  |  | infPAA | CNPJ do Provedor de Assinatura e | E | C | 1 - 1 | 14 |  |
+|  |  | CNPJPAA |  |  | infPAA | CNPJ do Provedor de Assinatura e | E | C | 1 - 1 | 14 |  |
 |  |  |  |  |  |  | Autorização |  |  |  |  |  |
-| PAASignature |  | PAASignature |  |  | infPAA | Assinatura RSA do Emitente para | G |  | 1 - 1 |  |  |
+|  |  | PAASignature |  |  | infPAA | Assinatura RSA do Emitente para | G |  | 1 - 1 |  |  |
 |  |  |  |  |  |  | DFe gerados por PAA |  |  |  |  |  |
-| SignatureValue |  |  | SignatureValue |  | PAASignature | Assinatura digital padrão RSA | E | B64 | 1 - 1 |  | Converter o atributo Id do DFe para array de bytes e |
+|  |  |  | SignatureValue |  | PAASignature | Assinatura digital padrão RSA | E | B64 | 1 - 1 |  | Converter o atributo Id do DFe para array de bytes e |
 |  |  |  |  |  |  |  |  |  |  |  | assinar com a chave privada do RSA com algoritmo |
 |  |  |  |  |  |  |  |  |  |  |  | SHA1 gerando um valor no formato base64. |
-| RSAKeyValue |  |  | RSAKeyValue |  | PAASignature | Chave Pública no padrão XML RSA | G |  | 1 - 1 |  |  |
+|  |  |  | RSAKeyValue |  | PAASignature | Chave Pública no padrão XML RSA | G |  | 1 - 1 |  |  |
 |  |  |  |  |  |  | Key |  |  |  |  |  |
-| Modulus |  |  |  | Modulus | RSAKeyValue |  | E | B64 | 1 - 1 |  |  |
-| Exponent |  |  |  | Exponent | RSAKeyValue |  | E | B64 | 1 - 1 |  |  |
+|  |  |  |  | Modulus | RSAKeyValue |  | E | B64 | 1 - 1 |  |  |
+|  |  |  |  | Exponent | RSAKeyValue |  | E | B64 | 1 - 1 |  |  |
 
 Página 13 / 82
 
@@ -655,9 +653,9 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
 3 Arquitetura de Comunicação com Contribuinte
 
-3.1 Modelo Conceitual  O ambiente autorizador de MDFe irá disponibilizar os seguintes serviços:
+3.1 Modelo Conceitual O ambiente autorizador de MDFe irá disponibilizar os seguintes serviços:
 
-a) Recepção de MDFe (Modelo 58) – Modelo síncrono; b) Consulta da Situação Atual do MDFe; c) Consulta do status do serviço. d) Registro de Eventos e) Consulta MDFe não encerrados  Para cada serviço oferecido existirá um Web Service específico. O fluxo de comunicação é sempre
+a) Recepção de MDFe (Modelo 58) – Modelo síncrono; b) Consulta da Situação Atual do MDFe; c) Consulta do status do serviço. d) Registro de Eventos e) Consulta MDFe não encerrados Para cada serviço oferecido existirá um Web Service específico. O fluxo de comunicação é sempre
 
 iniciado pelo aplicativo do contribuinte através do envio de uma mensagem ao Web Service com a
 
@@ -685,6 +683,22 @@ O diagrama a seguir ilustra o fluxo conceitual de comunicação entre o aplicati
 
 Ambiente Autorizador:
 
+<!-- figura 0ef4915458ce -->
+
+> **[Figura, página 14, descrita em texto a partir da imagem]**
+>
+> Diagrama: Arquitetura de Comunicação – Visão Conceitual (MDF-e)
+>
+> - **Contribuinte** (contorno tracejado):
+>   - Client MDFe (ERP ou software específico)
+>   - base de dados `MDFe`
+>   - Aplicativo de Faturamento (ERP ou software específico)
+> - **Fluxo de Comunicação** por `HTTPS`: seta larga do Contribuinte para o Ambiente Autorizador.
+> - **Ambiente Autorizador** (contorno tracejado):
+>   - **Web Services**: só um bloco, Serviços Síncronos
+>   - **Transações**: seta dupla entre os Serviços Síncronos e a Aplicação MDFe
+>   - Aplicação MDFe ↔ base de dados `MDFe` (seta dupla)
+
 Arquitetura de Comunicação – Visão Conceitual
 
 Contribuinte Ambiente Autorizador
@@ -696,7 +710,9 @@ Web Services Transações
 
 Serviços Síncronos
 
-Client  MDFe
+Client MDFe
+
+Fluxo de Comunicação
 
 ( ERP ou software específico )
 
@@ -719,7 +735,7 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
 3.2 Padrões Técnicos
 
-3.2.1 Padrão de documento XML  a) Padrão de Codificação
+3.2.1 Padrão de documento XML a) Padrão de Codificação
 
 A especificação do documento XML adotada é a recomendação W3C para XML 1.0, disponível em
 
@@ -852,7 +868,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-3.2.2 Padrão de Comunicação  A comunicação entre o contribuinte e a Secretaria de Fazenda Estadual será baseada em Web
+3.2.2 Padrão de Comunicação A comunicação entre o contribuinte e a Secretaria de Fazenda Estadual será baseada em Web
 
 Services disponíveis no ambiente autorizador da SEFAZ Virtual Rio Grande do Sul.
 
@@ -894,7 +910,7 @@ Os certificados digitais serão exigidos em 3 (três) momentos distintos para o 
 
 a) Assinatura de Mensagens: O certificado digital utilizado para essa função deverá conter:
 
-a.  O CNPJ de um dos estabelecimentos da empresa emissora do MDFe;
+a. O CNPJ de um dos estabelecimentos da empresa emissora do MDFe;
 
 b. O CPF do emitente pessoa física (carga própria);
 
@@ -939,7 +955,7 @@ hipótese de emissão em contingência off-line, conforme será descrito em item
 
 manual.
 
-3.2.4 Padrão da Assinatura Digital  As mensagens enviadas ao Ambiente Autorizador são documentos eletrônicos elaborados no
+3.2.4 Padrão da Assinatura Digital As mensagens enviadas ao Ambiente Autorizador são documentos eletrônicos elaborados no
 
 padrão XML e devem ser assinados digitalmente com um certificado digital que contenha o CPF do
 
@@ -997,7 +1013,7 @@ http://www.w3.org/TR/xmldsig-core/, que tem o seguinte leiaute:
 | XS07 Reference G XS02 - 1-1 Grupo de Reference |  |  |  |  |  |  |
 | XS08 URI A XS07 C 1-1 Atributo URI da tag Reference |  |  |  |  |  |  |
 | XS10 Transforms G XS07 - 1-1 Grupo do algorithm de Transform |  |  |  |  |  |  |
-| XS11 unique Transf Alg RC XS10 - 1-1 Regra para o atributo Algorithm do Transform ser _ _ único. |  |  |  |  |  |  |
+| XS11 unique_Transf_Alg RC XS10 - 1-1 Regra para o atributo Algorithm do Transform ser único. |  |  |  |  |  |  |
 | XS12 Transform G XS10 - 2-2 Grupo de Transform |  |  |  |  |  |  |
 | XS13 Algorithm A XS12 C 1-1 Atributos válidos Algorithm do Transform: http://www.w3.org/TR/2001/REC-xml-c14n-20010315 http://www.w3.org/2000/09/xmldsig#enveloped-signature |  |  |  |  |  |  |
 | XS14 XPath E XS12 C 0-N XPath |  |  |  |  |  |  |
@@ -1068,7 +1084,7 @@ validação correta da Assinatura Digital. São elas:
 
 (2) C14N (http://www.w3.org/TR/2001/REC-xml-c14n-20010315)
 
-3.2.5 Validação da Assinatura Digital pelo Ambiente Autorizador  Para a validação da assinatura digital, seguem as regras que serão adotadas pelo Ambiente
+3.2.5 Validação da Assinatura Digital pelo Ambiente Autorizador Para a validação da assinatura digital, seguem as regras que serão adotadas pelo Ambiente
 
 Autorizador:
 
@@ -1121,21 +1137,47 @@ Protocolo Internet TLS versão 1.2, com autenticação mútua através de certif
 
 Campos não obrigatórios do Schema que não possuam conteúdo terão suas tags suprimidas no arquivo XML. Máscara de números decimais e datas estão definidas no Schema XML. Nos campos numéricos inteiro, não incluir a vírgula ou ponto decimal. Nos campos numéricos com casas decimais, utilizar o “ponto decimal” na separação da parte inteira.
 
-3.3 Modelo Operacional  A forma de processamento das solicitações de serviços no MDFe será síncrona, com o
+3.3 Modelo Operacional A forma de processamento das solicitações de serviços no MDFe será síncrona, com o
 
 atendimento da solicitação de serviço realizado na mesma conexão.
 
 A seguir, o fluxo simplificado de funcionamento:
 
+<!-- figura 16dabd4fbf8d -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviço de Implementação Síncrona
+>
+> Participantes: **Contribuinte** (Aplicativo Cliente) e **Secretaria de Fazenda Estadual** (Web Service e Processamento de Serviços).
+>
+> 1. Aplicativo Cliente → Web Service: (1) Solicitação de serviço
+> 2. Web Service → Processamento de Serviços: (2) Solicitação de serviço
+> 3. Processamento de Serviços → Web Service: (3) Resultado
+> 4. Web Service → Aplicativo Cliente: (4) Resultado
+
 Serviço de Implementação Síncrona
 
-| Contribuinte Secretaria de Fazenda Estadual (1) Solicitação de serviço (2) Solicitação de serviço Processamento Aplicativo Web Service de Serviços Cliente (4) Resultado (3) Resultado |  |  |
+| Web Service Processamento de Serviços (2) Solicitação de serviço (3) Resultado Contribuinte |  |  |
 | --- | --- | --- |
 |  | Secretaria de Fazenda Estadual |  |
 
 | Aplicativo Cliente |  | (1) Solicitação de serviço |  |
 | --- | --- | --- | --- |
 |  |  | (4) Resultado |  |
+
+<!-- figura 00f05c367161 -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviço de implementação síncrona (Aplicativo Cliente e Web Service)
+>
+> Participantes: **Contribuinte** (Aplicativo Cliente) e **Secretaria de Fazenda Estadual** (Web Service e Processamento de Serviços).
+>
+> 1. Aplicativo Cliente → Web Service: "(1) Solicitação de serviço".
+> 2. Web Service → Processamento de Serviços: "(2) Solicitação de serviço".
+> 3. Processamento de Serviços → Web Service: "(3) Resultado".
+> 4. Web Service → Aplicativo Cliente: "(4) Resultado".
 
 Etapas do processo ideal:
 
@@ -1159,6 +1201,7 @@ aplicativo do contribuinte;
 
 Página 21 / 82
 
+> **Riscado no original (texto retirado nesta versão):** Secretaria de Fazenda Estadual
 
 <!-- página 22 -->
 
@@ -1172,7 +1215,7 @@ não exista outra mensagem, encerra a conexão.
 
 3.4 Padrão de Mensagens dos Web Services
 
-3.4.1 Informações de controle e área de dados das mensagens  A informação armazenada na área de dados &lt;Body&gt; da mensagem SOAP é um documento que
+3.4.1 Informações de controle e área de dados das mensagens A informação armazenada na área de dados &lt;Body&gt; da mensagem SOAP é um documento que
 
 deve atender o leiaute definido na documentação do Web Service acessado.
 
@@ -1184,7 +1227,7 @@ aproximadamente 70%, conforme abaixo:
 
 &lt;soap12:Body&gt; &lt;mdfeDadosMsg
 
-xmlns="http://www.portalfiscal.inf.br/mdfe/wsdl/MDFeRecepcaoSinc"&gt;string&lt;/mdfeDadosMsg&gt; &lt;/soap12:Body&gt;  Para os demais serviços (Consulta, Recepção Eventos e Status), a mensagem deverá utilizar XML
+xmlns="http://www.portalfiscal.inf.br/mdfe/wsdl/MDFeRecepcaoSinc"&gt;string&lt;/mdfeDadosMsg&gt; &lt;/soap12:Body&gt; Para os demais serviços (Consulta, Recepção Eventos e Status), a mensagem deverá utilizar XML
 
 sem compactação:
 
@@ -1198,7 +1241,7 @@ mais utilizada e recomenda-se que o emitente não envie esses dados, reduzindo a
 
 da mensagem.
 
-3.4.2 Validação da estrutura XML das Mensagens dos Web Services  As informações são enviadas ou recebidas dos Web Services através de mensagens no padrão
+3.4.2 Validação da estrutura XML das Mensagens dos Web Services As informações são enviadas ou recebidas dos Web Services através de mensagens no padrão
 
 XML definido na documentação de cada Web Service.
 
@@ -1241,7 +1284,7 @@ correspondente em cada mensagem.
 
 &lt;MDFe xmlns="http://www.portalfiscal.inf.br/mdfe"&gt; &lt;infMDFe Id="MDFe43081808467115000100580010757245731000000010" versao="3.00"&gt; …. &lt;/infMDFe&gt; &lt;/MDFe&gt;
 
-3.4.3 Schemas XML das Mensagens dos Web Services  Toda mudança de leiaute das mensagens dos Web Services implica na atualização do seu
+3.4.3 Schemas XML das Mensagens dos Web Services Toda mudança de leiaute das mensagens dos Web Services implica na atualização do seu
 
 respectivo Schema XML.
 
@@ -1288,7 +1331,7 @@ Técnica do ENCAT e poderão ocorrer sempre que se fizerem necessárias.
 
 3.5 Versão dos Schemas XML
 
-3.5.1 Liberação das versões dos schemas para o MDFe  Os schemas válidos para o MDFe serão disponibilizados no site nacional do Projeto (dfe-
+3.5.1 Liberação das versões dos schemas para o MDFe Os schemas válidos para o MDFe serão disponibilizados no site nacional do Projeto (dfe-
 
 portal.svrs.rs.gov.br/MDFe), e serão liberados após autorização da equipe de Gestão do Projeto
 
@@ -1320,7 +1363,7 @@ Para identificar quais os schemas que sofreram alteração em um determinado pac
 
 deve-se comparar o número da versão do schema deste pacote com o do pacote anterior.
 
-3.5.2 Correção de Pacote de Liberação  Em alguma situação pode surgir a necessidade de correção de um Schema XML por um erro de
+3.5.2 Correção de Pacote de Liberação Em alguma situação pode surgir a necessidade de correção de um Schema XML por um erro de
 
 implementação de regra de validação, obrigatoriedade de campo, nome de tag divergente do
 
@@ -1349,13 +1392,13 @@ alfabeto, como por exemplo: MDFe_PL_3.00a.ZIP, indicando que se trata da primeir
 
 corrigida do MDFe_PL_3.00.ZIP.
 
-3.5.3 Divulgação de novos Pacotes de Liberação  A divulgação de novos pacotes de liberação ou atualizações de pacote de liberação será realizada
+3.5.3 Divulgação de novos Pacotes de Liberação A divulgação de novos pacotes de liberação ou atualizações de pacote de liberação será realizada
 
 através da publicação de Notas Técnicas no Portal Nacional do MDFe com as informações
 
 necessárias para a implementação dos novos pacotes de liberação.
 
-3.5.4 Controle de Versão  O controle de versão de cada um dos schemas válidos do MDFe compreende uma definição
+3.5.4 Controle de Versão O controle de versão de cada um dos schemas válidos do MDFe compreende uma definição
 
 nacional sobre:
 
@@ -1383,7 +1426,7 @@ Mensagens recebidas com uma versão de leiaute não suportada serão rejeitadas 
 
 mensagem de erro específica na versão do leiaute de resposta mais recente em uso.
 
-3.6 Schema XML – estrutura genérica e estrutura específica do modal  A estrutura do Schema XML do MDFe foi criada como sendo composta de uma parte genérica do
+3.6 Schema XML – estrutura genérica e estrutura específica do modal A estrutura do Schema XML do MDFe foi criada como sendo composta de uma parte genérica do
 
 schema e uma parte específica para cada modal, com o objetivo de criar uma maior independência
 
@@ -1400,7 +1443,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-3.6.1 Parte Genérica  A estrutura genérica é a parte que possui os campos (tags) de uso comum a serem utilizados por
+3.6.1 Parte Genérica A estrutura genérica é a parte que possui os campos (tags) de uso comum a serem utilizados por
 
 todos os modais.
 
@@ -1410,9 +1453,40 @@ elemento do tipo any que permite a inserção do XML específico do modal, confo
 
 na figura a seguir:
 
+<!-- figura 795aae7d8490 -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura do MDF-e (`TMDFe`), com destaque no atributo `versaoModal`
+>
+> Recorte da árvore, cortada embaixo. Uma seta vermelha aponta para o atributo `versaoModal` de `infModal`.
+>
+> - `TMDFe`: Tipo Manifesto de Documentos Fiscais Eletrônicos. Sequência, com outros filhos cortados na figura:
+>   - `infMDFe`: Informações do MDF-e
+>     - atributos (recolhidos na figura, não mostrados)
+>     - filhos em ordem (há outros, cortados na figura):
+>       - `ide`: Identificação do MDF-e (tem filhos não mostrados)
+>       - `emit`: Identificação do Emitente do Manifesto (tem filhos não mostrados)
+>       - `infModal` (destacado em azul): Informações do modal
+>         - atributo `versaoModal`: Versão do leiaute específico para o Modal
+>         - `any` (sequência): XML do modal. Insira neste local o XML específico do modal (rodoviário, aéreo, ferroviário ou aquaviário).
+>       - `infDoc`: Informações dos Documentos fiscais vinculados ao manifesto (sequência recolhida na figura)
+
 A versão do schema XML a ser utilizada na parte específica do modal será identificada com um
 
 atributo de versão próprio (tag versaoModal), conforme figura a seguir:
+
+<!-- figura 9a20fa6cff98 -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Diagrama: Atributo `versaoModal` do grupo `infModal`
+>
+> Uma seta vermelha aponta para o atributo `versaoModal`.
+>
+> - `infModal`: Informações do modal
+>   - atributo `versaoModal`: Versão do leiaute específico para o Modal
+>   - `any` (sequência)
 
 Página 26 / 82
 
@@ -1423,7 +1497,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-3.6.2 Parte Específica para cada Modal  A estrutura específica é a parte que possui os campos (tags) exclusivos do modal.
+3.6.2 Parte Específica para cada Modal A estrutura específica é a parte que possui os campos (tags) exclusivos do modal.
 
 A parte específica do schema XML para cada modal será distribuída no mesmo pacote de
 
@@ -1445,9 +1519,9 @@ Segue exemplo de nomes de arquivos de schema XML da parte específica de cada mo
 
  mdfeModalAquaviario_v3.00.xsd (modal aquaviário, versão 3.00).
 
-3.6.3 Parte Genérica e Parte Específica para cada Modal - Versões  Uma versão da parte genérica deverá suportar mais de uma versão da parte específica de cada
+3.6.3 Parte Genérica e Parte Específica para cada Modal - Versões Uma versão da parte genérica deverá suportar mais de uma versão da parte específica de cada
 
-modal.  Normalmente esta relação deve ser de uma para uma (1:1). Apenas em momentos de
+modal. Normalmente esta relação deve ser de uma para uma (1:1). Apenas em momentos de
 
 transição poderemos ter empresas de um modal utilizando uma versão mais atualizada, enquanto
 
@@ -1457,7 +1531,7 @@ O Ambiente autorizador deverá manter na sua aplicação o controle de versões 
 
 suportadas pela parte genérica.
 
-3.7 Sistema de Registro de Eventos  O Sistema de Registro de Eventos do MDFe – SRE é o modelo genérico que permite o registro de
+3.7 Sistema de Registro de Eventos O Sistema de Registro de Eventos do MDFe – SRE é o modelo genérico que permite o registro de
 
 evento de interesse do MDFe originado a partir do próprio contribuinte ou da administração
 
@@ -1541,7 +1615,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-3.7.1 Relação dos Tipos de Evento  Os eventos identificados abaixo serão construídos gradativamente pelo ambiente autorizador,
+3.7.1 Relação dos Tipos de Evento Os eventos identificados abaixo serão construídos gradativamente pelo ambiente autorizador,
 
 assim como novos eventos poderão ser identificados e acrescentados nesta tabela em futuras
 
@@ -1573,7 +1647,7 @@ versões deste MOC.
 | 900136 | Baixa de Ativo Financeiro em Garantia | 9-SVBA | 1=via WS Evento | Sim |
 | 900137 | Cancelamento de Baixa de Ativo Financeiro em Garantia | 9-SVBA | 1=via WS Evento | Sim |
 
-3.7.2 Eventos de Marcação  Serão gerados eventos de marcação a partir do MDFe para os casos em que o documento
+3.7.2 Eventos de Marcação Serão gerados eventos de marcação a partir do MDFe para os casos em que o documento
 
 referenciar outro, seja CTe, NFe ou outro MDFe.
 
@@ -1608,7 +1682,7 @@ estes forem inseridos pelo evento de Inclusão de DF-e (110115) no MDFe com indi
 
 carregamento posterior.
 
-3.8 Data e hora de emissão e outros horários  Todos os campos que representam Data e Hora no leiaute das mensagens do MDFe seguem o
+3.8 Data e hora de emissão e outros horários Todos os campos que representam Data e Hora no leiaute das mensagens do MDFe seguem o
 
 formato UTC completo com a informação do TimeZone. Este tipo de representação de dados é
 
@@ -1626,7 +1700,7 @@ Noronha), -03:00 (Brasília) ou -04:00 (Manaus), no horário de verão serão -0
 
 Exemplo: "2010-08-19T13:00:15-03:00".
 
-3.9 SEFAZ virtual  Os serviços de autorização serão providos pelo Ambiente Autorizador da SEFAZ Virtual RS, que
+3.9 SEFAZ virtual Os serviços de autorização serão providos pelo Ambiente Autorizador da SEFAZ Virtual RS, que
 
 prestará o serviço para todos os Estados, mediante Protocolo de Cooperação assinado entre as
 
@@ -1688,23 +1762,23 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-4.1 Regras de Validação Gerais  Os quadros a seguir representam as regras de validação genéricas para os serviços do MDFe. Os
+4.1 Regras de Validação Gerais Os quadros a seguir representam as regras de validação genéricas para os serviços do MDFe. Os
 
 quadros serão relacionados a cada serviço conforme a necessidade, além das regras específicas
 
 de cada Web Service.
 
-4.1.1 Grupo A: Validação do Certificado de Transmissão (protocolo TLS)  # Regra de Validação Aplic. cStat Efeito Mensagem
+4.1.1 Grupo A: Validação do Certificado de Transmissão (protocolo TLS)
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| A01 Certificado de Transmissor Inválido: Obrig. 280 Rej. Rejeição: Certificado Transmissor inválido - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" |  |  |  |  |  |
+| A01 Certificado de Transmissor Inválido: - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" Obrig. 280 Rej. Rejeição: Certificado Transmissor inválido |  |  |  |  |  |
 | A02 Validade do Certificado (data início e data fim) Obrig. 281 Rej. Rejeição: Certificado Transmissor Data Validade |  |  |  |  |  |
-| A03 Verificar a Cadeia de Certificação: Obrig. 283 Rej. Rejeição: Certificado Transmissor - erro - Certificado da AC emissora não cadastrado na Cadeia de Certificação SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado |  |  |  |  |  |
-| A04 LCR do Certificado de Transmissor Obrig. 286 Rej. Rejeição: Certificado Transmissor erro no - Falta o endereço da LCR (CRL DistributionPoint) acesso a LCR - LCR indisponível - LCR inválida |  |  |  |  |  |
+| A03 Verificar a Cadeia de Certificação: - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado Obrig. 283 Rej. Rejeição: Certificado Transmissor - erro Cadeia de Certificação |  |  |  |  |  |
+| A04 LCR do Certificado de Transmissor - Falta o endereço da LCR (CRL DistributionPoint) - LCR indisponível - LCR inválida Obrig. 286 Rej. Rejeição: Certificado Transmissor erro no acesso a LCR |  |  |  |  |  |
 | A05 Certificado do Transmissor revogado Obrig. 284 Rej. Rejeição: Certificado Transmissor revogado |  |  |  |  |  |
 | A06 Certificado Raiz difere da "ICP-Brasil" Obrig. 285 Rej. Rejeição: Certificado Transmissor difere ICP-Brasil |  |  |  |  |  |
-| A07 Falta a extensão de CNPJ no Certificado Obrig. 282 Rej. Rejeição: Certificado Transmissor sem (OtherName - OID=2.16.76.1.3.3) ou a extensão de CNPJ / CPF CPF (OtherName - OID=2.16.76.1.3.1). |  |  |  |  |  |
+| A07 Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3) ou a extensão de CPF (OtherName - OID=2.16.76.1.3.1). Obrig. 282 Rej. Rejeição: Certificado Transmissor sem CNPJ / CPF |  |  |  |  |  |
 
 As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo TLS e não precisam ser
 
@@ -1714,9 +1788,11 @@ existirem outros certificados digitais de Autoridade Certificadora Raiz que não
 
 repositório de certificados digitais do servidor de Web Service da SEFAZ.
 
+4.1.2 Grupo A-1: Validação do Certificado de Transmissão (Regime Especial NFF)
+
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| A08 Se a forma de emissão (tpEmis) do MDFe for Regime Obrig. 900 Rej. Rejeição: MDFe do Regime Especial da Especial da Nota Fiscal Fácil (3): Nota fiscal fácil deve ser transmitido Rejeitar se o certificado de transmissor for diferente exclusivamente pelo e-CNPJ da SVRS do certificado e-CNPJ da SEFAZ Virtual RS |  |  |  |  |  |
+| A08 Se a forma de emissão (tpEmis) do MDFe for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS Obrig. 900 Rej. Rejeição: MDFe do Regime Especial da Nota fiscal fácil deve ser transmitido exclusivamente pelo e-CNPJ da SVRS |  |  |  |  |  |
 
 Página 32 / 82
 
@@ -1727,24 +1803,26 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
+4.1.3 Grupo A-2: Validação do Certificado de Transmissão (Regime Especial NFF)
+
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| A09 Se a forma de emissão (tpEmis) da chave de acesso Obrig. 904 Rej. Rejeição: Evento de emitente do MDFe do MDFe for Regime Especial da Nota Fiscal Fácil do Regime Especial da Nota fiscal fácil (3): deve ser transmitido exclusivamente pelo Rejeitar se o certificado de transmissor for diferente e-CNPJ da SVRS do certificado e-CNPJ da SEFAZ Virtual RS para os eventos do emissor (por exemplo: Cancelamento, Encerramento) |  |  |  |  |  |
+| A09 Se a forma de emissão (tpEmis) da chave de acesso do MDFe for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS para os eventos do emissor (por exemplo: Cancelamento, Encerramento) Obrig. 904 Rej. Rejeição: Evento de emitente do MDFe do Regime Especial da Nota fiscal fácil deve ser transmitido exclusivamente pelo e-CNPJ da SVRS |  |  |  |  |  |
 
-4.1.4 Grupo B-0: Validação da Compactação da Mensagem  O sistema do autorizador deverá descompactar mensagem da área de Dados. Todas as validações serão aplicadas sobre o XML já descompactado
+4.1.4 Grupo B-0: Validação da Compactação da Mensagem O sistema do autorizador deverá descompactar mensagem da área de Dados. Todas as validações serão aplicadas sobre o XML já descompactado
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| B00 Verificar compactação da mensagem da área de Obrig. 244 Rej. Rejeição: Falha na descompactação da dados área de dados |  |  |  |  |  |
+| B00 Verificar compactação da mensagem da área de dados Obrig. 244 Rej. Rejeição: Falha na descompactação da área de dados |  |  |  |  |  |
 
 4.1.5 Grupo B: Validação Inicial da Mensagem no Web Service
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| B01 Tamanho do XML de Dados superior ao limite Obrig. 214 Rej. Rejeição: Tamanho da mensagem excedeu o limite estabelecido previsto |  |  |  |  |  |
+| B01 Tamanho do XML de Dados superior ao limite previsto Obrig. 214 Rej. Rejeição: Tamanho da mensagem excedeu o limite estabelecido |  |  |  |  |  |
 | B02 XML de Dados Malformado Obrig. 243 Rej. Rejeição: XML Mal-formado |  |  |  |  |  |
-| B03 Verificar se o Serviço de processamento está Obrig. 108 Rej. Serviço Paralisado Momentaneamente Paralisado Momentaneamente (curto prazo) |  |  |  |  |  |
-| B04 Verificar se o Serviço de processamento está Obrig. 109 Rej. Serviço Paralisado sem Previsão Paralisado sem Previsão |  |  |  |  |  |
+| B03 Verificar se o Serviço de processamento está Paralisado Momentaneamente Obrig. 108 Rej. Serviço Paralisado Momentaneamente (curto prazo) |  |  |  |  |  |
+| B04 Verificar se o Serviço de processamento está Paralisado sem Previsão Obrig. 109 Rej. Serviço Paralisado sem Previsão |  |  |  |  |  |
 
 A mensagem será descartada se o tamanho exceder o limite previsto (2048 KB) A aplicação do
 
@@ -1764,11 +1842,13 @@ paralisado, deverá implementar as verificações 108 e 109. Estas validações 
 
 dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado.
 
+4.1.6 Grupo C: Validação da área de dados da mensagem
+
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
 | C01 Verificar Schema XML da Área de Dados Obrig. 215 Rej. Rejeição: Falha no schema XML |  |  |  |  |  |
-| C02 Verificar a existência de qualquer namespace diverso Obrig. 598 Rej. Rejeição: Usar somente o namespace do namespace padrão do projeto padrão do MDFe (http://www.portalfiscal.inf.br/mdfe) |  |  |  |  |  |
-| C03 Verificar a existência de caracteres de edição no Obrig. 599 Rej. Rejeição: Não é permitida a presença de início ou fim da mensagem ou entre as tags caracteres de edição no início/fim da mensagem ou entre as tags da mensagem |  |  |  |  |  |
+| C02 Verificar a existência de qualquer namespace diverso do namespace padrão do projeto (http://www.portalfiscal.inf.br/mdfe) Obrig. 598 Rej. Rejeição: Usar somente o namespace padrão do MDFe |  |  |  |  |  |
+| C03 Verificar a existência de caracteres de edição no início ou fim da mensagem ou entre as tags Obrig. 599 Rej. Rejeição: Não é permitida a presença de caracteres de edição no início/fim da mensagem ou entre as tags da mensagem |  |  |  |  |  |
 
 Página 33 / 82
 
@@ -1781,7 +1861,7 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
 C04 Verificar o uso de prefixo no namespace Obrig. 404 Rej. Rejeição: Uso de prefixo de namespace não permitido C05 Verificar se o XML utiliza codificação diferente de UTF-8
 
-Obrig. 402 Rej. Rejeição: XML da área de dados com codificação diferente de UTF-8 C06 Verificar se a versão do XML é suportada Obrig. 239 Rej. Rejeição: Versão informada para o MDFe não suportada  A existência de qualquer erro na validação de forma da área de dados implica a rejeição do MDFe.
+Obrig. 402 Rej. Rejeição: XML da área de dados com codificação diferente de UTF-8 C06 Verificar se a versão do XML é suportada Obrig. 239 Rej. Rejeição: Versão informada para o MDFe não suportada A existência de qualquer erro na validação de forma da área de dados implica a rejeição do MDFe.
 
 A validação do schema XML do MDFe pelo Ambiente Autorizador deverá ser feita em duas etapas:
 
@@ -1793,22 +1873,24 @@ o schema XML definido para ele. Em caso de erro, retornar o código 215;
 
 Em caso de erro, retornar o código 580.
 
+4.1.7 Grupo D: Validações do Certificado de Assinatura Digital
+
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| D01 Certificado de Assinatura Inválido: Obrig. 290 Rej. Rejeição: Certificado Assinatura inválido - Certificado de Assinatura inexistente na mensagem - Versão difere “3” - Basic Constraint = true (não pode ser Certificado de AC) - KeyUsage não define “Autenticação Cliente” |  |  |  |  |  |
+| D01 Certificado de Assinatura Inválido: - Certificado de Assinatura inexistente na mensagem - Versão difere “3” - Basic Constraint = true (não pode ser Certificado de AC) - KeyUsage não define “Autenticação Cliente” Obrig. 290 Rej. Rejeição: Certificado Assinatura inválido |  |  |  |  |  |
 | D02 Validade do Certificado (data início e data fim) Obrig. 291 Rej. Rejeição: Certificado Assinatura Data Validade |  |  |  |  |  |
-| D03 Falta a extensão de CNPJ no Certificado Obrig. 292 Rej. Rejeição: Certificado Assinatura sem (OtherName - OID=2.16.76.1.3.3 ou a extensão de CNPJ / CPF CPF (OtherName - OID=2.16.76.1.3.1). |  |  |  |  |  |
-| D04 Verificar a Cadeia de Certificação: Obrig. 293 Rej. Rejeição: Certificado Assinatura - erro - Certificado da AC emissora não cadastrado na Cadeia de Certificação SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado |  |  |  |  |  |
-| D05 LCR do Certificado de Assinatura Obrig. 296 Rej. Rejeição: Certificado Assinatura erro no - Falta o endereço da LCR (CRL DistributionPoint) acesso a LCR - Erro no acesso à LCR |  |  |  |  |  |
+| D03 Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3 ou a extensão de CPF (OtherName - OID=2.16.76.1.3.1). Obrig. 292 Rej. Rejeição: Certificado Assinatura sem CNPJ / CPF |  |  |  |  |  |
+| D04 Verificar a Cadeia de Certificação: - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado Obrig. 293 Rej. Rejeição: Certificado Assinatura - erro Cadeia de Certificação |  |  |  |  |  |
+| D05 LCR do Certificado de Assinatura - Falta o endereço da LCR (CRL DistributionPoint) - Erro no acesso à LCR Obrig. 296 Rej. Rejeição: Certificado Assinatura erro no acesso a LCR |  |  |  |  |  |
 | D06 Certificado de Assinatura revogado Obrig. 294 Rej. Rejeição: Certificado Assinatura revogado |  |  |  |  |  |
-| D07 Certificado Raiz difere da “ICP-Brasil” Obrig. 295 Rej Rejeição: Certificado Assinatura difere . ICP-Brasil |  |  |  |  |  |
+| D07 Certificado Raiz difere da “ICP-Brasil” Obrig. 295 Rej . Rejeição: Certificado Assinatura difere ICP-Brasil |  |  |  |  |  |
 
 4.1.8 Grupo E: Validações da Assinatura Digital
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| E01 Assinatura difere do padrão do Projeto: Obrig. 298 Rej. Rejeição: Assinatura difere do padrão do - Não assinado o atributo “ID” (falta “Reference URI” Projeto na assinatura) (*validado também pelo Schema) - Faltam os “Transform Algorithm” previstos na assinatura (“C14N” e “Enveloped”) Estas validações são implementadas pelo Schema XML da Signature |  |  |  |  |  |
-| E02 Valor da assinatura (SignatureValue) difere do valor Obrig. 297 Rej. Rejeição: Assinatura difere do calculado calculado |  |  |  |  |  |
+| E01 Assinatura difere do padrão do Projeto: - Não assinado o atributo “ID” (falta “Reference URI” na assinatura) (*validado também pelo Schema) - Faltam os “Transform Algorithm” previstos na assinatura (“C14N” e “Enveloped”) Estas validações são implementadas pelo Schema XML da Signature Obrig. 298 Rej. Rejeição: Assinatura difere do padrão do Projeto |  |  |  |  |  |
+| E02 Valor da assinatura (SignatureValue) difere do valor calculado Obrig. 297 Rej. Rejeição: Assinatura difere do calculado |  |  |  |  |  |
 
 Página 34 / 82
 
@@ -1819,9 +1901,9 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-Obrig. 213 Rej. Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital
+E03 Se Certificado conter CNPJ do emitente: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do MDFe for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS para o serviço de recepção ou para os eventos do emitente (por exemplo: Cancelamento e encerramento) Exceção 2: Se o MDFe / Evento possuir indicação de uso do Provedor de Assinatura e Autorização (grupo: infPAA) esta regra não será aplicada.
 
-E03 Se Certificado conter CNPJ do emitente: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital  Exceção: Se a forma de emissão do MDFe for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS para o serviço de recepção ou para os eventos do emitente (por exemplo: Cancelamento e encerramento)  Exceção 2: Se o MDFe / Evento possuir indicação de uso do Provedor de Assinatura e Autorização (grupo: infPAA) esta regra não será aplicada.
+Obrig. 213 Rej. Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital
 
 E04 Se Certificado conter CPF do emitente: CPF do Emitente difere do CPF do Certificado Digital
 
@@ -1831,18 +1913,18 @@ Obrig. 202 Rej. Rejeição: CPF do Emitente difere do CPF do Certificado Digital
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| E05 Se a forma de emissão (tpEmis) do MDFe for Obrig. 901 Rej. Rejeição: MDFe do Regime Especial da Regime Especial da Nota Fiscal Fácil (3): Nota fiscal fácil deve ser assinado Rejeitar se o certificado de assinatura for diferente do exclusivamente pelo e-CNPJ da SVRS certificado da SEFAZ Virtual RS |  |  |  |  |  |
+| E05 Se a forma de emissão (tpEmis) do MDFe for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de assinatura for diferente do certificado da SEFAZ Virtual RS Obrig. 901 Rej. Rejeição: MDFe do Regime Especial da Nota fiscal fácil deve ser assinado exclusivamente pelo e-CNPJ da SVRS |  |  |  |  |  |
 
 4.1.10 Grupo E-2: Validações da Assinatura Digital (PAA)
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| E06 Se MDFe / Evento for gerado por PAA (grupo: infPAA): Obrig. 909 Rej. Rejeição: CNPJ do PAA inválido O CNPJ do PAA dever ser válido (zeros, DV) |  |  |  |  |  |
-| E07 Se MDFe / Evento for gerado por PAA (grupo: infPAA): Obrig. 910 Rej. Rejeição: CNPJ do PAA difere do CNPJ de O CNPJ do certificado de assinatura ICP Brasil deverá ser assinatura igual ao CNPJ do PAA (tag: CNPJPAA) |  |  |  |  |  |
-| E08 Se MDFe / Evento for gerado por PAA (grupo: infPAA): Obrig 911 Rej. Rejeição: Provedor de Assinatura e Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na Autorização não existe na base da SEFAZ relação de Provedores de Autorização e Assinatura homologados pelo ENCAT |  |  |  |  |  |
-| E09 Se MDFe / Evento for gerado por PAA (grupo: infPAA) Obrig. 912 Rej. Rejeição: Emitente não associado ao PAA Verificar se o CNPJ do Emitente (tag: CNPJ grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) Observação: Verificar no banco de dados de Vínculo de PAA distribuído pela SVRS |  |  |  |  |  |
-| E10 Se MDFe / Evento for gerado por PAA (grupo: infPAA): Obrig. 913 Rej Rejeição: Chave RSA não corresponde a Verificar se a chave pública RSA (grupo: RSAKeyValue) relação contribuinte x PAA pertence ao vínculo CNPJ do Emitente x CNPJ PAA no banco de dados de Vínculo PAA distribuído pela SVRS |  |  |  |  |  |
-| E11 Se MDFe / Evento for gerado por PAA (grupo: infPAA) Obrig. 914 Rej. Rejeição: Assinatura RSA do MEI inválida Validar assinatura RSA (tag:SignatureValue) com a chave pública do MEI (grupo: RSAKeyValue) |  |  |  |  |  |
+| E06 Se MDFe / Evento for gerado por PAA (grupo: infPAA): O CNPJ do PAA dever ser válido (zeros, DV) Obrig. 909 Rej. Rejeição: CNPJ do PAA inválido |  |  |  |  |  |
+| E07 Se MDFe / Evento for gerado por PAA (grupo: infPAA): O CNPJ do certificado de assinatura ICP Brasil deverá ser igual ao CNPJ do PAA (tag: CNPJPAA) Obrig. 910 Rej. Rejeição: CNPJ do PAA difere do CNPJ de assinatura |  |  |  |  |  |
+| E08 Se MDFe / Evento for gerado por PAA (grupo: infPAA): Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT Obrig 911 Rej. Rejeição: Provedor de Assinatura e Autorização não existe na base da SEFAZ |  |  |  |  |  |
+| E09 Se MDFe / Evento for gerado por PAA (grupo: infPAA) Verificar se o CNPJ do Emitente (tag: CNPJ grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) Observação: Verificar no banco de dados de Vínculo de PAA distribuído pela SVRS Obrig. 912 Rej. Rejeição: Emitente não associado ao PAA |  |  |  |  |  |
+| E10 Se MDFe / Evento for gerado por PAA (grupo: infPAA): Verificar se a chave pública RSA (grupo: RSAKeyValue) pertence ao vínculo CNPJ do Emitente x CNPJ PAA no banco de dados de Vínculo PAA distribuído pela SVRS Obrig. 913 Rej Rejeição: Chave RSA não corresponde a relação contribuinte x PAA |  |  |  |  |  |
+| E11 Se MDFe / Evento for gerado por PAA (grupo: infPAA) Validar assinatura RSA (tag:SignatureValue) com a chave pública do MEI (grupo: RSAKeyValue) Obrig. 914 Rej. Rejeição: Assinatura RSA do MEI inválida |  |  |  |  |  |
 
 Página 35 / 82
 
@@ -1853,7 +1935,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-4.2 Serviço de Recepção MDFe  O Serviço de Recepção de MDFe é o serviço oferecido pelo Ambiente autorizador para recepção
+4.2 Serviço de Recepção MDFe O Serviço de Recepção de MDFe é o serviço oferecido pelo Ambiente autorizador para recepção
 
 dos MDFe emitidos pelos contribuintes credenciados para emissão deste documento.
 
@@ -1863,11 +1945,11 @@ O contribuinte deve transmitir um MDFe através do Web Service de recepção de 
 
 o resultado do processamento na mesma conexão.
 
-Função: serviço destinado à recepção de mensagens de envio de MDFe.  Processo: síncrono.  Nome Serviço: MDFeRecepcaoSinc  Método: mdfeRecepcao  Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
+Função: serviço destinado à recepção de mensagens de envio de MDFe. Processo: síncrono. Nome Serviço: MDFeRecepcaoSinc Método: mdfeRecepcao Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
 
-4.2.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML do MDFe está definido no documento Anexo I: Manual de Orientações do Contribuinte – Layout e Regras de Validação. Schema XML: MDFe_v9.99.xsd
+4.2.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML do MDFe está definido no documento Anexo I: Manual de Orientações do Contribuinte – Layout e Regras de Validação. Schema XML: MDFe_v9.99.xsd
 
-4.2.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com a mensagem do resultado do envio do MDFe Schema XML: retMDFe_v9.99.xsd
+4.2.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com a mensagem do resultado do envio do MDFe Schema XML: retMDFe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1880,7 +1962,7 @@ Função: serviço destinado à recepção de mensagens de envio de MDFe.  Proce
 | BR07 xMotivo E BR01 C 1-1 1-255 Descrição literal do status da resposta |  |  |  |  |  |  |  |
 | BR08 protMDFe E BR01 G 0-1 XML Resposta ao processamento do MDFe |  |  |  |  |  |  |  |
 
-4.2.3 Leiaute do MDFe processado # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+4.2.3 Leiaute do MDFe processado
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,11 +1994,11 @@ Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 | B | Validação Inicial da Mensagem no Web Service |
 | C | Validação da Área de Dados da mensagem |
 
-4.2.5 Validação das regras de negócio do MDFe  As regras de negócio que serão aplicadas ao MDFe estão descritas Grupo F constante do Anexo I:
+4.2.5 Validação das regras de negócio do MDFe As regras de negócio que serão aplicadas ao MDFe estão descritas Grupo F constante do Anexo I:
 
 Manual de Orientações do Contribuinte – Leiaute e Regras de Validação.
 
-4.2.6 Final do Processamento do MDFe  A validação do MDFe poderá resultar em:
+4.2.6 Final do Processamento do MDFe A validação do MDFe poderá resultar em:
 
  Rejeição – o MDFe será descartado, não sendo armazenada no Banco de Dados podendo
 
@@ -1953,9 +2035,9 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-4.3 Serviço de Consulta Situação do MDFe  Função: serviço destinado ao atendimento de solicitações de consulta da situação atual do MDFe na Base de Dados do Ambiente Autorizador.  Processo: síncrono.  Nome Serviço: MDFeConsulta  Método: mdfeConsultaMDF  Parâmetro da Mensagem da área de dados: XML sem compactação
+4.3 Serviço de Consulta Situação do MDFe Função: serviço destinado ao atendimento de solicitações de consulta da situação atual do MDFe na Base de Dados do Ambiente Autorizador. Processo: síncrono. Nome Serviço: MDFeConsulta Método: mdfeConsultaMDF Parâmetro da Mensagem da área de dados: XML sem compactação
 
-4.3.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML contendo a consulta por chave de acesso do MDFe Schema XML: consSitMDFe_v9.99.xsd
+4.3.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML contendo a consulta por chave de acesso do MDFe Schema XML: consSitMDFe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1965,7 +2047,7 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | DP04 xServ E DP01 C 1-1 9 Serviço solicitado: ‘CONSULTAR’ |  |  |  |  |  |  |  |
 | DP05 chMDFe E DP01 N 1-1 44 Chave de acesso do MDFe |  |  |  |  |  |  |  |
 
-4.3.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com o resultado da consulta situação. Schema XML: retConsSitMDFe_v9.99.xsd
+4.3.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com o resultado da consulta situação. Schema XML: retConsSitMDFe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1974,12 +2056,12 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | DR03 tpAmb E DR01 N 1-1 1 Identificação do Ambiente: 1 – Produção / 2 - Homologação |  |  |  |  |  |  |  |
 | DR04 verAplic E DR01 C 1-1 1-20 Versão do Aplicativo que processou a consulta |  |  |  |  |  |  |  |
 | DR05 cStat E DR01 N 1-1 3 Código do status da resposta |  |  |  |  |  |  |  |
-| DR06 xMotivo E DR01 C 1-1 1- Descrição literal do status da resposta 255 |  |  |  |  |  |  |  |
+| DR06 xMotivo E DR01 C 1-1 1- 255 Descrição literal do status da resposta |  |  |  |  |  |  |  |
 | DR07 cUF E DR01 N 1-1 2 Código da UF que atendeu à solicitação |  |  |  |  |  |  |  |
 | DR08 protMDFe G DR01 XML 0-1 - Protocolo de autorização de uso do MDFe |  |  |  |  |  |  |  |
 | DR09 procEventoMDFe G DR01 XML 0-N - Informações dos eventos e respectivo protocolo de registro de evento. |  |  |  |  |  |  |  |
 
-4.3.3 Descrição do Processo de Web Service  Este método será responsável por receber as solicitações referentes à consulta de situação de
+4.3.3 Descrição do Processo de Web Service Este método será responsável por receber as solicitações referentes à consulta de situação de
 
 MDFe enviados para o Ambiente Autorizador. Seu acesso é permitido apenas pela chave única de
 
@@ -2008,7 +2090,7 @@ O processamento da requisição das consultas deste Web Service será limitado n
 
 consulta para 180 dias da data de emissão do MDFe.
 
-4.3.4 Regras de Validação Básicas do Serviço  Deverão ser aplicadas as validações gerais conforme quadro abaixo:
+4.3.4 Regras de Validação Básicas do Serviço Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 
 | Grupo | Descrição |
 | --- | --- |
@@ -2016,18 +2098,18 @@ consulta para 180 dias da data de emissão do MDFe.
 | B | Validação Inicial da Mensagem no Web Service |
 | C | Validação da Área de Dados da mensagem |
 
-4.3.5 Validação das Regras de Negócio da Consulta Situação  # Regra de Validação Aplic. cStat Efeito Mensagem
+4.3.5 Validação das Regras de Negócio da Consulta Situação
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| G01 Tipo do ambiente informado difere do ambiente do Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Web Service Ambiente de recebimento |  |  |  |  |  |
-| G02 Verificar se o ano – mês da chave de acesso está Obrig. 460 Rej. Rejeição: Consulta a uma Chave de com atraso superior a 6 meses em relação ao ano – Acesso muito antiga mês atual |  |  |  |  |  |
-| G03 - Validar chave de acesso Obrig. 236 Rej. Rejeição: Chave de Acesso inválida Retornar motivo da rejeição da Chave de Acesso: [Motivo: XXXXXXXXX] CNPJ / CPF zerado ou inválido, Ano &lt; 2012 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 58, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] |  |  |  |  |  |
-| G04 Acesso BD MDFe (Chave: CNPJ / CPF Emit, Modelo, Obrig. 217 Rej. Rejeição: MDFe não consta na base de Série, Nro): dados da SEFAZ - Verificar se MDFe não existe |  |  |  |  |  |
-| G05 Verificar se campo “Código Numérico” informado na Obrig. 216 Rej. Rejeição: Chave de Acesso difere da Chave de Acesso é diferente do existente no BD cadastrada |  |  |  |  |  |
-| G06 Chave de Acesso difere da existente em BD Obrig. 600 Rej. Rejeição: Chave de Acesso difere da (opcionalmente a descrição do erro, campo xMotivo, existente em BD tem concatenada a Chave de Acesso, quando o autor da consulta for o emissor) |  |  |  |  |  |
+| G01 Tipo do ambiente informado difere do ambiente do Web Service Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Ambiente de recebimento |  |  |  |  |  |
+| G02 Verificar se o ano – mês da chave de acesso está com atraso superior a 6 meses em relação ao ano – mês atual Obrig. 460 Rej. Rejeição: Consulta a uma Chave de Acesso muito antiga |  |  |  |  |  |
+| G03 - Validar chave de acesso Retornar motivo da rejeição da Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; 2012 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 58, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] Obrig. 236 Rej. Rejeição: Chave de Acesso inválida [Motivo: XXXXXXXXX] |  |  |  |  |  |
+| G04 Acesso BD MDFe (Chave: CNPJ / CPF Emit, Modelo, Série, Nro): - Verificar se MDFe não existe Obrig. 217 Rej. Rejeição: MDFe não consta na base de dados da SEFAZ |  |  |  |  |  |
+| G05 Verificar se campo “Código Numérico” informado na Chave de Acesso é diferente do existente no BD Obrig. 216 Rej. Rejeição: Chave de Acesso difere da cadastrada |  |  |  |  |  |
+| G06 Chave de Acesso difere da existente em BD (opcionalmente a descrição do erro, campo xMotivo, tem concatenada a Chave de Acesso, quando o autor da consulta for o emissor) Obrig. 600 Rej. Rejeição: Chave de Acesso difere da existente em BD |  |  |  |  |  |
 
-4.3.6 Final do Processamento  No processamento do pedido de consulta situação de MDFe pode resultar em uma mensagem de
+4.3.6 Final do Processamento No processamento do pedido de consulta situação de MDFe pode resultar em uma mensagem de
 
 erro, caso o MDFe não seja localizado. Ou, caso localizado, retornar à situação atual do MDFe
 
@@ -2046,9 +2128,9 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-4.4 Serviço de Consulta MDFe não encerrados  Função: serviço destinado à consulta MDFe não encerrados na base de dados do ambiente autorizador  Processo: síncrono.  Nome Serviço: MDFeConsNaoEnc  Método: mdfeConsNaoEnc  Parâmetro da Mensagem da área de dados: XML sem compactação
+4.4 Serviço de Consulta MDFe não encerrados Função: serviço destinado à consulta MDFe não encerrados na base de dados do ambiente autorizador Processo: síncrono. Nome Serviço: MDFeConsNaoEnc Método: mdfeConsNaoEnc Parâmetro da Mensagem da área de dados: XML sem compactação
 
-4.4.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML contendo a consulta de MDFe não encerrados do emitente Schema XML: consMDFeNaoEnc_v9.99.xsd
+4.4.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML contendo a consulta de MDFe não encerrados do emitente Schema XML: consMDFeNaoEnc_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2059,7 +2141,7 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | EP05 CNPJ CE EP01 N 1-1 14 Informar zeros não significativos |  |  |  |  |  |  |  |
 | EP06 CPF CE EP01 N 1-1 11 Informar zeros não significativos Apenas para emitente pessoa física com inscrição estadual |  |  |  |  |  |  |  |
 
-4.4.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com o resultado da consulta status serviço. Schema XML: retConsMDFeNaoEnc_v9.99.xsd
+4.4.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com o resultado da consulta status serviço. Schema XML: retConsMDFeNaoEnc_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2068,7 +2150,7 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | ER03 tpAmb E ER01 N 1-1 1 Identificação do Ambiente: 1 – Produção / 2 - Homologação |  |  |  |  |  |  |  |
 | ER04 verAplic E ER01 C 1-1 1-20 Versão do Aplicativo que processou a consulta |  |  |  |  |  |  |  |
 | ER05 cStat E ER01 N 1-1 3 Código do status da resposta |  |  |  |  |  |  |  |
-| ER06 xMotivo E ER01 C 1-1 1- Descrição literal do status da resposta 255 |  |  |  |  |  |  |  |
+| ER06 xMotivo E ER01 C 1-1 1- 255 Descrição literal do status da resposta |  |  |  |  |  |  |  |
 | ER07 cUF E ER01 N 1-1 2 Código da UF que atendeu à solicitação |  |  |  |  |  |  |  |
 | ER08 infMDFe G ER01 0-N - Grupo da relação de MDFe não encerrados |  |  |  |  |  |  |  |
 | ER09 chMDFe E ER08 N 1-1 44 Chave de acesso do MDFe não encerrado |  |  |  |  |  |  |  |
@@ -2083,7 +2165,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-4.4.3 Descrição do Processo de Web Service  Este método será responsável por receber as solicitações referentes à consulta de MDFe não
+4.4.3 Descrição do Processo de Web Service Este método será responsável por receber as solicitações referentes à consulta de MDFe não
 
 encerrados pelo emitente (Situação Autorizado). Seu acesso é permitido apenas pelo CNPJ / CPF
 
@@ -2097,7 +2179,7 @@ validando o CNPJ / CPF do emitente, e retornará mensagem contendo a relação d
 
 acesso e número de protocolo dos MDFe não encerrados na Base de Dados
 
-4.4.4 Regras de Validação Básicas do Serviço  Deverão ser aplicadas as validações gerais conforme quadro abaixo:
+4.4.4 Regras de Validação Básicas do Serviço Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 
 | Grupo | Descrição |
 | --- | --- |
@@ -2105,16 +2187,16 @@ acesso e número de protocolo dos MDFe não encerrados na Base de Dados
 | B | Validação Inicial da Mensagem no Web Service |
 | C | Validação da Área de Dados da mensagem |
 
-4.4.5 Validação das Regras de Negócio da Consulta Não Encerrados  # Regra de Validação Aplic. cStat Efeito Mensagem
+4.4.5 Validação das Regras de Negócio da Consulta Não Encerrados
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| H01 Tipo do ambiente informado difere do ambiente do Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Web Service Ambiente de recebimento |  |  |  |  |  |
-| H02 Se informado CNPJ do emitente: Obrig. 207 Rej. Rejeição: CNPJ do emitente inválido Validar CNPJ Emitente (dígito controle, zeros ou nulo). |  |  |  |  |  |
-| H03 Se informado CPF do emitente: Obrig. 210 Rej. Rejeição: CPF do emitente inválido Validar CPF Emitente (dígito controle, zeros ou nulo). |  |  |  |  |  |
-| H04 Se Certificado conter CNPJ do emitente: Obrig. 213 Rej. Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Emitente difere do CNPJ-Base do CNPJ-Base do Certificado Digital Certificado Digital. Exceção: Esta regra não se aplica a CNPJ Emitente que possui vínculo ativo no cadastro de PAA da SVRS |  |  |  |  |  |
-| H05 Se Certificado conter CPF do emitente: Obrig. 202 Rej. Rejeição: CPF do Emitente difere do CPF do CPF do Emitente difere do CPF do Certificado Certificado Digital Digital. |  |  |  |  |  |
-| H06 Emitente não credenciado a emissão de MDFe Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe Exceção: Esta regra não se aplica a CNPJ Emitente que possui vínculo ativo no cadastro de PAA da SVRS |  |  |  |  |  |
+| H01 Tipo do ambiente informado difere do ambiente do Web Service Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Ambiente de recebimento |  |  |  |  |  |
+| H02 Se informado CNPJ do emitente: Validar CNPJ Emitente (dígito controle, zeros ou nulo). Obrig. 207 Rej. Rejeição: CNPJ do emitente inválido |  |  |  |  |  |
+| H03 Se informado CPF do emitente: Validar CPF Emitente (dígito controle, zeros ou nulo). Obrig. 210 Rej. Rejeição: CPF do emitente inválido |  |  |  |  |  |
+| H04 Se Certificado conter CNPJ do emitente: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital. Exceção: Esta regra não se aplica a CNPJ Emitente que possui vínculo ativo no cadastro de PAA da SVRS Obrig. 213 Rej. Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital |  |  |  |  |  |
+| H05 Se Certificado conter CPF do emitente: CPF do Emitente difere do CPF do Certificado Digital. Obrig. 202 Rej. Rejeição: CPF do Emitente difere do CPF do Certificado Digital |  |  |  |  |  |
+| H06 Emitente não credenciado a emissão de MDFe Exceção: Esta regra não se aplica a CNPJ Emitente que possui vínculo ativo no cadastro de PAA da SVRS Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe |  |  |  |  |  |
 
 Página 42 / 82
 
@@ -2125,7 +2207,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-4.4.6 Final do Processamento  A mensagem de retorno poderá ser:
+4.4.6 Final do Processamento A mensagem de retorno poderá ser:
 
  MDFe não encerrados localizados – cStat=111, com a relação de chaves de acesso e
 
@@ -2142,9 +2224,9 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-4.5 Serviço de Consulta Status do Serviço de Autorização  Função: serviço destinado à consulta do status do serviço prestado pelo Ambiente Autorizador.  Processo: síncrono.  Nome Serviço: MDFeStatusServico  Método: mdfeStatusServicoMDF  Parâmetro da Mensagem da área de dados: XML sem compactação
+4.5 Serviço de Consulta Status do Serviço de Autorização Função: serviço destinado à consulta do status do serviço prestado pelo Ambiente Autorizador. Processo: síncrono. Nome Serviço: MDFeStatusServico Método: mdfeStatusServicoMDF Parâmetro da Mensagem da área de dados: XML sem compactação
 
-4.5.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML contendo a consulta do status do serviço Schema XML: consStatServMDFe_v9.99.xsd
+4.5.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML contendo a consulta do status do serviço Schema XML: consStatServMDFe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2153,7 +2235,7 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | FP03 tpAmb E FP01 N 1-1 1 Identificação do Ambiente: 1 – Produção / 2 - Homologação |  |  |  |  |  |  |  |
 | FP04 xServ E FP01 C 1-1 6 Serviço solicitado: ‘STATUS’ |  |  |  |  |  |  |  |
 
-4.5.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com o resultado da consulta status serviço. Schema XML: retConsStatServMDFe_v9.99.xsd
+4.5.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com o resultado da consulta status serviço. Schema XML: retConsStatServMDFe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2162,14 +2244,14 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | FR03 tpAmb E FR01 N 1-1 1 Identificação do Ambiente: 1 – Produção / 2 - Homologação |  |  |  |  |  |  |  |
 | FR04 verAplic E FR01 C 1-1 1-20 Versão do Aplicativo que processou a consulta |  |  |  |  |  |  |  |
 | FR05 cStat E FR01 N 1-1 3 Código do status da resposta |  |  |  |  |  |  |  |
-| FR06 xMotivo E FR01 C 1-1 1- Descrição literal do status da resposta 255 |  |  |  |  |  |  |  |
+| FR06 xMotivo E FR01 C 1-1 1- 255 Descrição literal do status da resposta |  |  |  |  |  |  |  |
 | FR07 cUF E FR01 N 1-1 2 Código da UF que atendeu à solicitação |  |  |  |  |  |  |  |
 | FR08 dhRecbto E FR01 D 1-1 - Data e hora de recebimento do pedido Formato = AAAA-MM-DDTHH:MM:SS TZD |  |  |  |  |  |  |  |
 | FR09 tMed E FR01 N 0-1 1-4 Tempo médio de resposta do serviço (em segundos) dos últimos 5 minutos |  |  |  |  |  |  |  |
 | FR10 dhRetorno E FR01 D 0-1 - Preencher com data e hora previstas para o retorno do Web Service, no formato AAA-MM- DDTHH:MM:SS |  |  |  |  |  |  |  |
-| FR11 xObs E FR01 C 0-1 1- Informações adicionais ao contribuinte 255 |  |  |  |  |  |  |  |
+| FR11 xObs E FR01 C 0-1 1- 255 Informações adicionais ao contribuinte |  |  |  |  |  |  |  |
 
-4.5.3 Descrição do Processo de Web Service  Este método será responsável por receber as solicitações referentes à consulta do status do
+4.5.3 Descrição do Processo de Web Service Este método será responsável por receber as solicitações referentes à consulta do status do
 
 serviço do Ambiente Autorizador.
 
@@ -2194,7 +2276,7 @@ Service, deverá aguardar um tempo mínimo de 3 minutos entre uma consulta e out
 
 sobrecarga desnecessária dos servidores do Ambiente Autorizador.
 
-4.5.4 Regras de Validação Básicas do Serviço  Deverão ser aplicadas as validações gerais conforme quadro abaixo:
+4.5.4 Regras de Validação Básicas do Serviço Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 
 | Grupo | Descrição |
 | --- | --- |
@@ -2202,15 +2284,15 @@ sobrecarga desnecessária dos servidores do Ambiente Autorizador.
 | B | Validação Inicial da Mensagem no Web Service |
 | C | Validação da Área de Dados da mensagem |
 
-4.5.5 Validação das Regras de Negócio da Consulta Status Serviço  # Regra de Validação Aplic. cStat Efeito Mensagem
+4.5.5 Validação das Regras de Negócio da Consulta Status Serviço
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| I01 Tipo do ambiente informado difere do ambiente do Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Web Service Ambiente de recebimento |  |  |  |  |  |
-| I02 Verifica se o Servidor de Processamento está Obrig. 108 - Serviço Paralisado Momentaneamente Paralisado Momentaneamente (curto prazo) |  |  |  |  |  |
-| I03 Verifica se o Servidor de Processamento está Obrig. 109 - Serviço Paralisado sem Previsão Paralisado sem Previsão |  |  |  |  |  |
+| I01 Tipo do ambiente informado difere do ambiente do Web Service Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Ambiente de recebimento |  |  |  |  |  |
+| I02 Verifica se o Servidor de Processamento está Paralisado Momentaneamente Obrig. 108 - Serviço Paralisado Momentaneamente (curto prazo) |  |  |  |  |  |
+| I03 Verifica se o Servidor de Processamento está Paralisado sem Previsão Obrig. 109 - Serviço Paralisado sem Previsão |  |  |  |  |  |
 
-4.5.6 Final do Processamento  O processamento do pedido de consulta de status de Serviço pode resultar em uma mensagem de
+4.5.6 Final do Processamento O processamento do pedido de consulta de status de Serviço pode resultar em uma mensagem de
 
 erro ou retornar à situação atual do Servidor de Processamento, códigos de situação 107 (“Serviço
 
@@ -2233,7 +2315,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-4.6 Serviço de Consulta Cadastro (NFeConsultaCadastro)  Função: Serviço para consultar o cadastro de contribuintes do ICMS da unidade federada. Processo: síncrono. Método: consultaCadastro  Esse Web Service oferece a consulta pública do cadastro de contribuintes do ICMS de uma
+4.6 Serviço de Consulta Cadastro (NFeConsultaCadastro) Função: Serviço para consultar o cadastro de contribuintes do ICMS da unidade federada. Processo: síncrono. Método: consultaCadastro Esse Web Service oferece a consulta pública do cadastro de contribuintes do ICMS de uma
 
 unidade federada.
 
@@ -2267,13 +2349,13 @@ retornará mensagem contendo a situação cadastral atual do contribuinte no cad
 
 contribuintes do ICMS.
 
-4.6.1 Onde obter as Definições deste Web Service  As definições do Web Service de Consulta Cadastro encontram-se centralizadas no manual da
+4.6.1 Onde obter as Definições deste Web Service As definições do Web Service de Consulta Cadastro encontram-se centralizadas no manual da
 
 Nota Fiscal Eletrônica. Para informações mais detalhadas, consultar o Manual de Orientações do
 
 Contribuinte da NFe, disponível em http://www.nfe.fazenda.gov.br.
 
-4.6.2 Onde obter os Schemas XML deste Web Service  Os schemas XML utilizados pelo Web Service de Consulta Cadastro encontram-se disponíveis no
+4.6.2 Onde obter os Schemas XML deste Web Service Os schemas XML utilizados pelo Web Service de Consulta Cadastro encontram-se disponíveis no
 
 endereço http://www.nfe.fazenda.gov.br.
 
@@ -2288,16 +2370,16 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
 5 Sistema de Registro de Eventos (Parte Geral)
 
-Função: serviço destinado à recepção de mensagem de evento de MDFe.  Processo: síncrono.  Nome Serviço: MDFeRecepcaoEvento  Método: mdfeRecepcaoEvento  Parâmetro da Mensagem da área de dados: XML sem compactação
+Função: serviço destinado à recepção de mensagem de evento de MDFe. Processo: síncrono. Nome Serviço: MDFeRecepcaoEvento Método: mdfeRecepcaoEvento Parâmetro da Mensagem da área de dados: XML sem compactação
 
-5.1.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML contendo a consulta do status do serviço Schema XML: eventoMDFe_v9.99.xsd
+5.1.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML contendo a consulta do status do serviço Schema XML: eventoMDFe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | GP01 | eventoMDFe | Raiz | - | - | - | - | TAG raiz |
 | GP02 versao A GP01 N 1-1 2v2 Versão do leiaute |  |  |  |  |  |  |  |
 | GP03 infEvento G GP01 - 1-1 Grupo de informações do registro de eventos |  |  |  |  |  |  |  |
-| GP04 Id ID GP03 C 1-1 54 - Identificador da TAG a ser assinada, a regra de 55 formação do Id é: “ID” + tpEvento+ chave do MDFe+ nSeqEvento Obs: O nSeqEvento deve ser preenchido com zeros à esquerda para fechar 2 (até 99) ou 3 (até 999) dígitos |  |  |  |  |  |  |  |
+| GP04 Id ID GP03 C 1-1 54 - 55 Identificador da TAG a ser assinada, a regra de formação do Id é: “ID” + tpEvento+ chave do MDFe+ nSeqEvento Obs: O nSeqEvento deve ser preenchido com zeros à esquerda para fechar 2 (até 99) ou 3 (até 999) dígitos |  |  |  |  |  |  |  |
 | GP05 cOrgao E GP03 N 1-1 2 Código do órgão de recepção do Evento. Utilizar a Tabela do IBGE estendida |  |  |  |  |  |  |  |
 | GP06 tpAmb E GP03 N 1-1 1 Identificação do Ambiente: 1 – Produção 2 – Homologação |  |  |  |  |  |  |  |
 | GP07 CNPJ CE GP03 N 1-1 14 Informar o CNPJ do autor do Evento |  |  |  |  |  |  |  |
@@ -2320,9 +2402,9 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-GP17 xSolic E GP16 C 1-1 2- 2000 Solicitação do pedido de registro de evento da NFF GP18 infPAA G GP03 - 0-1  Grupo de Informação do Provedor de Assinatura e Autorização GP19 CNPJPAA E GP18 N 1-1 14 CNPJ do Provedor de Assinatura e Autorização GP20 PAASignature G GP19 - 1-1  Assinatura RSA do Emitente para DFe gerados por PAA GP21 SignatureValue E GP20 Base64 1-1 - Assinatura digital padrão RSA  Observação: Converter o atributo Id do DFe para array de bytes e assinar com a chave privada do RSA com algoritmo SHA1 gerando um valor no formato base64. GP22 RSAKeyValue G GP20 - 1-1  Chave Pública no padrão XML RSA Key GP23 Modulus E GP22 Base64 1-1 -  GP24 Exponent E GP22 Base64 1-1   GP25 Signature G GP01 XML 1-1 - Assinatura XML do grupo identificado pelo atributo “Id”
+GP17 xSolic E GP16 C 1-1 2- 2000 Solicitação do pedido de registro de evento da NFF GP18 infPAA G GP03 - 0-1 Grupo de Informação do Provedor de Assinatura e Autorização GP19 CNPJPAA E GP18 N 1-1 14 CNPJ do Provedor de Assinatura e Autorização GP20 PAASignature G GP19 - 1-1 Assinatura RSA do Emitente para DFe gerados por PAA GP21 SignatureValue E GP20 Base64 1-1 - Assinatura digital padrão RSA Observação: Converter o atributo Id do DFe para array de bytes e assinar com a chave privada do RSA com algoritmo SHA1 gerando um valor no formato base64. GP22 RSAKeyValue G GP20 - 1-1 Chave Pública no padrão XML RSA Key GP23 Modulus E GP22 Base64 1-1 - GP24 Exponent E GP22 Base64 1-1 GP25 Signature G GP01 XML 1-1 - Assinatura XML do grupo identificado pelo atributo “Id”
 
-5.1.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com o resultado do pedido de evento. Schema XML: retEventoMDFe_v9.99.xsd
+5.1.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com o resultado do pedido de evento. Schema XML: retEventoMDFe_v9.99.xsd
 
 | # |  | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2354,7 +2436,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-5.1.3 Descrição do Processo de Web Service  Este método é responsável por receber as solicitações referentes ao registro de eventos de MDFe.
+5.1.3 Descrição do Processo de Web Service Este método é responsável por receber as solicitações referentes ao registro de eventos de MDFe.
 
 Ao receber a solicitação do transmissor, a aplicação do Ambiente Autorizador realiza o
 
@@ -2364,7 +2446,7 @@ O WS de Eventos é acionado pelo interessado (emissor ou órgão público) que d
 
 mensagem de registro de evento.
 
-5.1.4 Regras de Validação Básicas do Serviço  Deverão ser aplicadas as validações gerais conforme quadro abaixo:
+5.1.4 Regras de Validação Básicas do Serviço Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 
 | Grupo | Descrição |
 | --- | --- |
@@ -2377,16 +2459,18 @@ mensagem de registro de evento.
 | E-1 | Validação da Assinatura Digital (Regime Especial NFF) |
 | E-2 | Validação da Assinatura Digital (PAA) |
 
+5.1.5 Validação das Regras de Negócio do Serviço de Registro de Eventos
+
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| J01 Tipo do ambiente informado difere do ambiente do Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Web Service Ambiente de recebimento |  |  |  |  |  |
-| J02 Se informado CNPJ: Obrig. 627 Rej. Rejeição: CNPJ do autor do evento Validar CNPJ do autor do evento (DV ou zeros) inválido |  |  |  |  |  |
-| J03 Se informado CPF: Obrig. 700 Rej. Rejeição: CPF do autor do evento inválido Validar CPF do autor do evento (DV ou zeros) |  |  |  |  |  |
-| J04 Validar se atributo Id corresponde à concatenação Obrig. 628 Rej. Rejeição: Erro Atributo ID do evento não dos campos evento (“ID” + tpEvento + chMDFe + corresponde à concatenação dos campos nSeqEvento) (“ID” + tpEvento + chMDFe + nSeqEvento) Observação: o atributo ID poderá ter 54 ou 55 dígitos, a variação ocorre no nSeqEvento que pode ter 2 ou 3 posições. |  |  |  |  |  |
+| J01 Tipo do ambiente informado difere do ambiente do Web Service Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Ambiente de recebimento |  |  |  |  |  |
+| J02 Se informado CNPJ: Validar CNPJ do autor do evento (DV ou zeros) Obrig. 627 Rej. Rejeição: CNPJ do autor do evento inválido |  |  |  |  |  |
+| J03 Se informado CPF: Validar CPF do autor do evento (DV ou zeros) Obrig. 700 Rej. Rejeição: CPF do autor do evento inválido |  |  |  |  |  |
+| J04 Validar se atributo Id corresponde à concatenação dos campos evento (“ID” + tpEvento + chMDFe + nSeqEvento) Observação: o atributo ID poderá ter 54 ou 55 dígitos, a variação ocorre no nSeqEvento que pode ter 2 ou 3 posições. Obrig. 628 Rej. Rejeição: Erro Atributo ID do evento não corresponde à concatenação dos campos (“ID” + tpEvento + chMDFe + nSeqEvento) |  |  |  |  |  |
 | J05 Verificar se o tpEvento é válido Obrig. 629 Rej. Rejeição: O tpEvento informado inválido |  |  |  |  |  |
-| J06 Verificar Schema da parte específica do Evento Obrig. 630 Rej. Rejeição: Falha no Schema XML OBS: Utilizar o tpEvento + o atributo versaoEvento específico para o evento para identificar qual schema deve ser validado. |  |  |  |  |  |
-| J07 - Validar chave de acesso do MDFe Obrig. 236 Rej. Rejeição: Chave de Acesso inválida Retornar motivo da rejeição da Chave de Acesso: [Motivo: XXXXXXXXX] CNPJ/ CPF zerado ou inválido, Ano &lt; 2012 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 58, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX |  |  |  |  |  |
-| J08 Verificar duplicidade do evento (cOrgao + tpEvento + Obrig. 631 Rej. Rejeição: Duplicidade de evento chMDFe + nSeqEvento) [nProt:999999999999999][dhRegEvento: AAAA-MM-DDTHH:MM:SS TZD] |  |  |  |  |  |
+| J06 Verificar Schema da parte específica do Evento OBS: Utilizar o tpEvento + o atributo versaoEvento para identificar qual schema deve ser validado. Obrig. 630 Rej. Rejeição: Falha no Schema XML específico para o evento |  |  |  |  |  |
+| J07 - Validar chave de acesso do MDFe Retornar motivo da rejeição da Chave de Acesso: CNPJ/ CPF zerado ou inválido, Ano &lt; 2012 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 58, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX Obrig. 236 Rej. Rejeição: Chave de Acesso inválida [Motivo: XXXXXXXXX] |  |  |  |  |  |
+| J08 Verificar duplicidade do evento (cOrgao + tpEvento + chMDFe + nSeqEvento) Obrig. 631 Rej. Rejeição: Duplicidade de evento [nProt:999999999999999][dhRegEvento: AAAA-MM-DDTHH:MM:SS TZD] |  |  |  |  |  |
 
 Página 49 / 82
 
@@ -2397,45 +2481,45 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-Obrig. 632 Rej. Rejeição: O autor do evento diverge do emissor do MDFe
+J09 Se evento do emissor verificar se CNPJ / CPF do Autor diferente do CNPJ / CPF da chave de acesso do MDFe Observação: Verificar CPF se a série estiver na faixa 920-969 ou para Regime Especial da Nota Fiscal Fácil (tpEmis=3) para todas as demais verificar como CNPJ
 
-J09 Se evento do emissor verificar se CNPJ / CPF do Autor diferente do CNPJ / CPF da chave de acesso do MDFe  Observação: Verificar CPF se a série estiver na faixa 920-969 ou para Regime Especial da Nota Fiscal Fácil (tpEmis=3) para todas as demais verificar como CNPJ
+Obrig. 632 Rej. Rejeição: O autor do evento diverge do emissor do MDFe
 
 J10 Se evento Fisco / RFB / Outros: Rejeitar se informado CPF do autor
 
 Obrig. 701 Rej. Rejeição: Tipo de evento incompatível com emitente pessoa física
 
-Obrig. 633 Rej. Rejeição: O autor do evento não é um órgão autorizado a gerar o evento
-
 J11 Se evento do Fisco/Outros órgãos, verificar se CNPJ do Autor consta da tabela de órgãos autorizados a gerar evento.
 
-Obrig. 217 Rej. Rejeição: MDFe não consta na base de dados da SEFAZ
+Obrig. 633 Rej. Rejeição: O autor do evento não é um órgão autorizado a gerar o evento
 
 J12 Se evento exige MDFe: Acesso BD MDFe (Chave: CNP / CPF Emit, Modelo, Série, Nº): - Verificar se MDFe não existe
 
-Obrig. 600 Rej. Rejeição: Chave de Acesso difere da existente em BD
+Obrig. 217 Rej. Rejeição: MDFe não consta na base de dados da SEFAZ
 
 J13 Se existir a MDFe: (Independente do evento exigir) Verificar se a Chave de Acesso difere da existente em BD (opcionalmente a descrição do erro, campo xMotivo, tem concatenada a Chave de Acesso)
 
-Obrig. 634 Rej. Rejeição: A data do evento não pode ser menor que a data de emissão do MDFe
+Obrig. 600 Rej. Rejeição: Chave de Acesso difere da existente em BD
 
 J14 Data do evento não pode ser menor que a data de emissão do MDFe, se existir. A SEFAZ deve tolerar uma diferença máxima de 5 minutos em função da sincronização de horário de servidores.
 
-Obrig. 637 Rej. Rejeição: A data do evento não pode ser menor que a data de autorização do MDFe
+Obrig. 634 Rej. Rejeição: A data do evento não pode ser menor que a data de emissão do MDFe
 
 J15 Data do evento não pode ser menor que a data de autorização do MDFe, se existir A SEFAZ deve tolerar uma diferença máxima de 5 minutos em função da sincronização de horário de servidores.
 
-Obrig. 635 Rej. Rejeição: A data do evento não pode ser maior que a data do processamento
+Obrig. 637 Rej. Rejeição: A data do evento não pode ser menor que a data de autorização do MDFe
 
 J16 Data do evento não pode ser maior que a data de processamento. A SEFAZ deve tolerar uma diferença máxima de 5 minutos em função da sincronização de horário de servidores.
 
-Obrig. 902 Rej. Rejeição: Grupo de informações do pedido de emissão da NFF deve ser preenchido apenas para forma de emissão NFF
+Obrig. 635 Rej. Rejeição: A data do evento não pode ser maior que a data do processamento
 
 J17 Se a forma de emissão do MDFe (tpEmis) for diferente de Regime Especial da Nota Fiscal Fácil (3): - O grupo de informações do pedido de registro de evento da NFF (infSolicNFF) não pode estar preenchido
 
-5.1.6 Processamento das validações específicas de cada evento  Serão definidas no item 6 deste Manual correspondentes a cada evento.
+Obrig. 902 Rej. Rejeição: Grupo de informações do pedido de emissão da NFF deve ser preenchido apenas para forma de emissão NFF
 
-5.1.7 Final do Processamento do Evento  O processamento do evento pode resultar em:
+5.1.6 Processamento das validações específicas de cada evento Serão definidas no item 6 deste Manual correspondentes a cada evento.
+
+5.1.7 Final do Processamento do Evento O processamento do evento pode resultar em:
 
  Rejeição – o Evento será descartado, com retorno do código do status do motivo da
 
@@ -2487,26 +2571,26 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
 6 Sistema de Registro de Eventos (Parte Específica)
 
-6.1 Evento de Cancelamento  Função: evento destinado ao atendimento de solicitações de cancelamento de MDFe.  Autor do Evento: O autor do evento é o emissor do MDFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base / CPF do Emissor do MDFe.  Código do Tipo de Evento: 110111  Schema XML: evCancMDFe_v9.99.xsd
+6.1 Evento de Cancelamento Função: evento destinado ao atendimento de solicitações de cancelamento de MDFe. Autor do Evento: O autor do evento é o emissor do MDFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base / CPF do Emissor do MDFe. Código do Tipo de Evento: 110111 Schema XML: evCancMDFe_v9.99.xsd
 
-| # | Campo | _ Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | HP01 | evCancMDFe | G | - | - | - | - | TAG raiz |
 | HP02 descEvento E GP01 C 1-1 12 Descrição do Evento: ‘Cancelamento’ |  |  |  |  |  |  |  |
 | HP03 nProt E GP01 N 1-1 15 Informar o número do protocolo de autorização do MDFe a ser cancelado |  |  |  |  |  |  |  |
 | HP04 xJust E GP01 C 1-1 1-255 Informar a justificativa do cancelamento |  |  |  |  |  |  |  |
 
-6.1.1 Validação das Regras Específicas do Evento # Regra de Validação Aplic. cStat Efeito Mensagem
+6.1.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| K01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (=1) maior que o permitido |  |  |  |  |  |
-| K02 Emitente deve estar habilitado na base de Obrig. 203 Rej. Rejeição: Emissor não habilitado para dados para emissão do MDFe emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB |  |  |  |  |  |
+| K01 Verificar se o nSeqEvento é maior que o valor permitido (=1) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| K02 Emitente deve estar habilitado na base de dados para emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe |  |  |  |  |  |
 | K03 Verificar se MDFe já está cancelado. Obrig. 218 Rej. Rejeição: MDFe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| K04 Verificar MDFe autorizado há mais de 24 horas Obrig. 220 Rej. Rejeição: MDFe autorizado há mais de 24 horas Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento” Exceção: Não aplicar validação para MDFe emitido com a indicação de carregamento posterior (indCarregaPosterior=1) e não possuir evento de inclusão de DF-e |  |  |  |  |  |
-| K05 Verificar se número do Protocolo informado Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do número do Protocolo do MDFe difere do cadastrado |  |  |  |  |  |
+| K04 Verificar MDFe autorizado há mais de 24 horas Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento” Exceção: Não aplicar validação para MDFe emitido com a indicação de carregamento posterior (indCarregaPosterior=1) e não possuir evento de inclusão de DF-e Obrig. 220 Rej. Rejeição: MDFe autorizado há mais de 24 horas |  |  |  |  |  |
+| K05 Verificar se número do Protocolo informado difere do número do Protocolo do MDFe Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
 | K06 Verificar se houve encerramento do manifesto Obrig. 609 Rej. Rejeição: MDFe já está encerrado na base de dados da SEFAZ [nProt:999999999999999][dhEnc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| K07 Verificar se houve registro de circulação do Obrig. 219 Rej. Rejeição: Circulação do MDFe verificada MDFe |  |  |  |  |  |
+| K07 Verificar se houve registro de circulação do MDFe Obrig. 219 Rej. Rejeição: Circulação do MDFe verificada |  |  |  |  |  |
 
 Página 52 / 82
 
@@ -2517,15 +2601,15 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-Obrig. 710 Rej. Rejeição: Cancelamento não é permitido para MDFe com indicação de carregamento posterior que já realizou inserção de DF-e
-
 K08 Se MDFe emitido com indicador de carregamento posterior (indCarregaPosterior=1): - Verificar se existe evento de inclusão de DF-e associado com município de carregamento diferente do município de carregamento do MDFe
+
+Obrig. 710 Rej. Rejeição: Cancelamento não é permitido para MDFe com indicação de carregamento posterior que já realizou inserção de DF-e
 
 O Fisco poderá liberar o cancelamento fora de prazo através do evento de Manifestação do Fisco
 
 do tipo “Liberação do Prazo de Cancelamento”
 
-6.1.2 Final do Processamento  Se o evento de cancelamento for homologado, a situação do MDFe para efeito de consulta
+6.1.2 Final do Processamento Se o evento de cancelamento for homologado, a situação do MDFe para efeito de consulta
 
 situação passará para “101 – Cancelamento homologado”
 
@@ -2538,9 +2622,9 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-6.2 Evento de Encerramento  Função: evento destinado ao atendimento de solicitações de encerramento de MDFe.  Autor do Evento: O autor do evento é o emissor do MDFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base / CPF do Emissor do MDFe.  Código do Tipo de Evento: 110112  Schema XML: evEncMDFe_v9.99.xsd
+6.2 Evento de Encerramento Função: evento destinado ao atendimento de solicitações de encerramento de MDFe. Autor do Evento: O autor do evento é o emissor do MDFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base / CPF do Emissor do MDFe. Código do Tipo de Evento: 110112 Schema XML: evEncMDFe_v9.99.xsd
 
-| # | Campo | _ Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | HP01 | evEncMDFe | G | - | - | - | - | TAG raiz |
 | HP02 descEvento E HP01 C 1-1 12 Descrição do Evento: ‘Encerramento’ |  |  |  |  |  |  |  |
@@ -2549,20 +2633,20 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | HP05 cUF E HP01 N 1-1 2 Informar a UF de encerramento do manifesto |  |  |  |  |  |  |  |
 | HP06 cMUn E HP01 N 1-1 7 Informar o código do município de encerramento do manifesto |  |  |  |  |  |  |  |
 
-6.2.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic. cStat Efeito Mensagem
+6.2.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| K01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (=1) maior que o permitido |  |  |  |  |  |
-| K02 Código do município de encerramento Obrig. 714 Rej. Rejeição: Município de encerramento inexistente (tabela de municípios do IBGE) inexistente |  |  |  |  |  |
-| K03 Município de encerramento diverge da UF Obrig. 614 Rej. Rejeição: Código de Município diverge da UF (verificar se as 2 posições da esquerda do de encerramento do MDFe código de município que identifica o código da UF estão de acordo com a UF informada) |  |  |  |  |  |
-| K04 Se UF de encerramento for Exterior (cUF=99), o Obrig. 689 Rej. Rejeição: Município de encerramento deve ser município de encerramento deve ser 9999999 9999999 para encerramento no exterior |  |  |  |  |  |
-| K05 Emitente deve estar habilitado na base de Obrig. 203 Rej. Rejeição: Emissor não habilitado para dados para emissão do MDFe emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB |  |  |  |  |  |
+| K01 Verificar se o nSeqEvento é maior que o valor permitido (=1) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| K02 Código do município de encerramento inexistente (tabela de municípios do IBGE) Obrig. 714 Rej. Rejeição: Município de encerramento inexistente |  |  |  |  |  |
+| K03 Município de encerramento diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a UF informada) Obrig. 614 Rej. Rejeição: Código de Município diverge da UF de encerramento do MDFe |  |  |  |  |  |
+| K04 Se UF de encerramento for Exterior (cUF=99), o município de encerramento deve ser 9999999 Obrig. 689 Rej. Rejeição: Município de encerramento deve ser 9999999 para encerramento no exterior |  |  |  |  |  |
+| K05 Emitente deve estar habilitado na base de dados para emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe |  |  |  |  |  |
 | K06 Verificar se MDFe já está cancelado. Obrig. 218 Rej. Rejeição: MDFe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| K07 Verificar se a data de encerramento é anterior à Obrig. 615 Rej. Rejeição: Data de encerramento anterior à data de emissão do manifesto. data de autorização do MDFe |  |  |  |  |  |
-| K08 Verificar se número do Protocolo informado Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do número do Protocolo do MDFe difere do cadastrado |  |  |  |  |  |
+| K07 Verificar se a data de encerramento é anterior à data de emissão do manifesto. Obrig. 615 Rej. Rejeição: Data de encerramento anterior à data de autorização do MDFe |  |  |  |  |  |
+| K08 Verificar se número do Protocolo informado difere do número do Protocolo do MDFe Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
 | K09 Verificar se houve encerramento do manifesto Obrig. 609 Rej. Rejeição: MDFe já está encerrado na base de dados da SEFAZ [nProt:999999999999999][dhEnc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| K10 Verificar se o MDFe possui a indicação de Obrig. 715 Rej. Rejeição: Não é permitido encerrar MDFe com carregamento posterior (indCarregaPosterior=1) indicação de carregamento posterior sem sem evento de inclusão de DF-e inclusão de DF-e associada |  |  |  |  |  |
+| K10 Verificar se o MDFe possui a indicação de carregamento posterior (indCarregaPosterior=1) sem evento de inclusão de DF-e Obrig. 715 Rej. Rejeição: Não é permitido encerrar MDFe com indicação de carregamento posterior sem inclusão de DF-e associada |  |  |  |  |  |
 
 Página 54 / 82
 
@@ -2573,7 +2657,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-6.2.2 Final do Processamento  Se o evento de encerramento for homologado, a situação do MDFe para efeito de consulta
+6.2.2 Final do Processamento Se o evento de encerramento for homologado, a situação do MDFe para efeito de consulta
 
 situação passará para “132 – Encerramento homologado”
 
@@ -2586,7 +2670,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-6.3 Evento de Inclusão de Condutor  Função: evento destinado ao atendimento de solicitações de inclusão de condutor do veículo de MDFe rodoviário.  Autor do Evento: O autor do evento é o emissor do MDFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base / CPF do Emissor do MDFe.  Código do Tipo de Evento: 110114  Schema XML: evIncCondutorMDFe_v9.99.xsd
+6.3 Evento de Inclusão de Condutor Função: evento destinado ao atendimento de solicitações de inclusão de condutor do veículo de MDFe rodoviário. Autor do Evento: O autor do evento é o emissor do MDFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base / CPF do Emissor do MDFe. Código do Tipo de Evento: 110114 Schema XML: evIncCondutorMDFe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2596,18 +2680,18 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | HP04 xNome E HP03 C 1-1 2-60 Nome do condutor |  |  |  |  |  |  |  |
 | HP05 CPF E HP03 N 1-1 11 CPF do condutor |  |  |  |  |  |  |  |
 
-6.3.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic. cStat Efeito Mensagem
+6.3.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| K01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (até 99) maior que o permitido |  |  |  |  |  |
-| K02 Emitente deve estar habilitado na base de Obrig. 203 Rej. Rejeição: Emissor não habilitado para dados para emissão de MDFe emissão do MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB |  |  |  |  |  |
+| K01 Verificar se o nSeqEvento é maior que o valor permitido (até 99) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| K02 Emitente deve estar habilitado na base de dados para emissão de MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe |  |  |  |  |  |
 | K03 Verificar se MDFe já está cancelado. Obrig. 218 Rej. Rejeição: MDFe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA- MM-DDTHH:MM:SS TZD]. |  |  |  |  |  |
 | K04 Verificar se houve encerramento do manifesto Obrig. 609 Rej. Rejeição: MDFe já está encerrado na base de dados da SEFAZ [nProt:999999999999999][dhEnc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
 | K05 Verificar se MDFe é do modal rodoviário Obrig. 644 Rej. Rejeição: Evento de inclusão de condutor só pode ser registrado para o modal rodoviário |  |  |  |  |  |
-| K06 CPF do condutor: CPF inválido (dígito de Obrig. 645 Rej. Rejeição: CPF do condutor inválido controle, zeros) |  |  |  |  |  |
+| K06 CPF do condutor: CPF inválido (dígito de controle, zeros) Obrig. 645 Rej. Rejeição: CPF do condutor inválido |  |  |  |  |  |
 
-6.3.2 Final do Processamento  Se o evento de inclusão de condutor for homologado, a situação de retorno será “135 –
+6.3.2 Final do Processamento Se o evento de inclusão de condutor for homologado, a situação de retorno será “135 –
 
 Evento vinculado a MDFe”
 
@@ -2620,9 +2704,9 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-6.4 Evento de Inclusão de DF-e  Função: evento destinado à inclusão de documentos fiscais no MDFe com a indicação de carregamento posterior (indCarregaPosterior=1) indicando as coletas realizadas ao longo do percurso.  Autor do Evento: O autor do evento é o emissor do MDFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base / CPF do Emissor do MDFe.  Código do Tipo de Evento: 110115  Schema XML: evInclusaoDFeMDFe_v9.99.xsd
+6.4 Evento de Inclusão de DF-e Função: evento destinado à inclusão de documentos fiscais no MDFe com a indicação de carregamento posterior (indCarregaPosterior=1) indicando as coletas realizadas ao longo do percurso. Autor do Evento: O autor do evento é o emissor do MDFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base / CPF do Emissor do MDFe. Código do Tipo de Evento: 110115 Schema XML: evInclusaoDFeMDFe_v9.99.xsd
 
-| # | Campo | Ele | Pai | _ Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
+| # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | HP01 | evIncDFeMDFe | G | - | - | 1-1 |  |  | Schema XML de validação do evento de inclusão |  |
 |  |  |  |  |  |  |  |  | de DF-e |  |
@@ -2635,18 +2719,18 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | HP08 xMunDescarga E HP06 C 1-1 2-60 Nome do Município de Descarregamento |  |  |  |  |  |  |  |  |  |
 | HP09 chNFe E HP06 N 1-1 44 Chave de acesso da NFe incluída no MDFe com indicação de carregamento posterior |  |  |  |  |  |  |  |  |  |
 
-6.4.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic. cStat Efeito Mensagem
+6.4.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| K01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (até 99) maior que o permitido |  |  |  |  |  |
-| K02 Emitente deve estar habilitado na base de Obrig. 203 Rej. Rejeição: Emissor não habilitado para dados para emissão de MDFe emissão do MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB |  |  |  |  |  |
+| K01 Verificar se o nSeqEvento é maior que o valor permitido (até 99) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| K02 Emitente deve estar habilitado na base de dados para emissão de MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe |  |  |  |  |  |
 | K03 Verificar se MDFe já está cancelado. Obrig. 218 Rej. Rejeição: MDFe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA- MM-DDTHH:MM:SS TZD]. |  |  |  |  |  |
 | K04 Verificar se houve encerramento do manifesto Obrig. 609 Rej. Rejeição: MDFe já está encerrado na base de dados da SEFAZ [nProt:999999999999999][dhEnc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| K05 Verificar se o MDFe possui a indicação de Obrig. 708 Rej. Rejeição: MDFe deve possui indicação de carregamento posterior (indCarregaPosterior=1) carregamento posterior para inclusão de DF-e |  |  |  |  |  |
-| K06 Município de carregamento diverge da UF de Obrig. 456 Rej. Rejeição: Código de Município diverge da UF carregamento do MDFe (verificar se as 2 de Carregamento do MDFe posições da esquerda do código do município que identifica o código da UF estão de acordo com a UF informada) |  |  |  |  |  |
-| K07 Código do município de carregamento Obrig. 405 Rej. Rejeição: Município de Carregamento inexistente (Tabela de Municípios do IBGE) inexistente |  |  |  |  |  |
-| K08 Município de descarregamento diverge da UF Obrig. 612 Rej. Rejeição: Código de Município diverge da UF de descarregamento do MDFe (verificar se as 2 de descarregamento do MDFe posições da esquerda do código do município |  |  |  |  |  |
+| K05 Verificar se o MDFe possui a indicação de carregamento posterior (indCarregaPosterior=1) Obrig. 708 Rej. Rejeição: MDFe deve possui indicação de carregamento posterior para inclusão de DF-e |  |  |  |  |  |
+| K06 Município de carregamento diverge da UF de carregamento do MDFe (verificar se as 2 posições da esquerda do código do município que identifica o código da UF estão de acordo com a UF informada) Obrig. 456 Rej. Rejeição: Código de Município diverge da UF de Carregamento do MDFe |  |  |  |  |  |
+| K07 Código do município de carregamento inexistente (Tabela de Municípios do IBGE) Obrig. 405 Rej. Rejeição: Município de Carregamento inexistente |  |  |  |  |  |
+| K08 Município de descarregamento diverge da UF de descarregamento do MDFe (verificar se as 2 posições da esquerda do código do município Obrig. 612 Rej. Rejeição: Código de Município diverge da UF de descarregamento do MDFe |  |  |  |  |  |
 
 Página 57 / 82
 
@@ -2661,25 +2745,25 @@ que identifica o código da UF estão de acordo com a UF informada) K09 Código 
 
 Obrig. 406 Rej. Rejeição: Município de Descarregamento inexistente K10 Para cada NFe relacionada: - Validar chave de acesso Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2006 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 55, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX]
 
-Obrig. 709 Rej. Rejeição: Chave de acesso de NFe inválida no evento de inclusão [Motivo: CNPJ/CPF inválido / Modelo diferente de 55  / Ano inválido (&lt; 2006) / Mês inválido (0 ou &gt; 12) / Tipo de emissão inválido / UF inválida / Número zerado / DV inválido]
+Obrig. 709 Rej. Rejeição: Chave de acesso de NFe inválida no evento de inclusão [Motivo: CNPJ/CPF inválido / Modelo diferente de 55 / Ano inválido (&lt; 2006) / Mês inválido (0 ou &gt; 12) / Tipo de emissão inválido / UF inválida / Número zerado / DV inválido]
+
+K11 Para cada NFe relacionada: Acesso BD NFe da SEFAZ Autorizadora (Chave: CNPJ / CPF Emit, Modelo, Serie, Nro.) com as informações da chave chNFe indicada. - Verificar se NFe existe Observação: Retornar a chave do NFe inexistente NFe em contingência fica dispensada dessa validação
 
 Obrig. 675 Rej. Rejeição: NFe informada não existe na base de dados da SEFAZ [chNFe: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXX]
 
-K11 Para cada NFe relacionada: Acesso BD NFe da SEFAZ Autorizadora (Chave: CNPJ / CPF Emit, Modelo, Serie, Nro.) com as informações da chave chNFe indicada. - Verificar se NFe existe  Observação: Retornar a chave do NFe inexistente NFe em contingência fica dispensada dessa validação
+K12 Para cada NFe relacionada: - NFe não pode existir com diferença de chave de acesso Observação: Retornar a chave de acesso de NFe com diferença na chave. NFe em contingência fica dispensada dessa validação
 
 Obrig. 676 Rej. Rejeição: NFe informada com diferença de chave de acesso [chNFe: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXX]
 
-K12 Para cada NFe relacionada: - NFe não pode existir com diferença de chave de acesso  Observação: Retornar a chave de acesso de NFe com diferença na chave. NFe em contingência fica dispensada dessa validação
+K13 Para cada NFe relacionada: - Verificar se NFe indicada está cancelada ou denegada Observação: Retornar a chave da NFe com situação irregular NFe em contingência fica dispensada dessa validação
 
 Obrig. 677 Rej. Rejeição: NFe informada não pode estar cancelada/denegada na base da SEFAZ [chNFe: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXX]
 
-K13 Para cada NFe relacionada: - Verificar se NFe indicada está cancelada ou denegada  Observação: Retornar a chave da NFe com situação irregular NFe em contingência fica dispensada dessa validação
+K14 Para cada NFe relacionada: - Verificar se a chave de acesso da NFe já existe vinculada ao MDFe por outro evento de inclusão de DF-e Observação: retornar o número do protocolo do evento autorizado
 
 Obrig. 711 Rej. Rejeição: NFe já está vinculada ao MDFe por outro evento
 
-K14 Para cada NFe relacionada: - Verificar se a chave de acesso da NFe já existe vinculada ao MDFe por outro evento de inclusão de DF-e  Observação: retornar o número do protocolo do evento autorizado
-
-6.4.2 Final do Processamento  Se o evento de inclusão de condutor for homologado, a situação de retorno será “135 –
+6.4.2 Final do Processamento Se o evento de inclusão de condutor for homologado, a situação de retorno será “135 –
 
 Evento vinculado a MDFe”
 
@@ -2692,7 +2776,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-6.5 Evento de Pagamento da Operação de Transporte  Função: evento que deverá permitir informar o pagamento do TAC-Agregado ou equiparado a TAC
+6.5 Evento de Pagamento da Operação de Transporte Função: evento que deverá permitir informar o pagamento do TAC-Agregado ou equiparado a TAC
 
 a ocorrer no final do período conforme a relação de viagens realizadas. Neste evento será
 
@@ -2702,11 +2786,11 @@ constante do MDFe rodoviário.
 
 Autor do Evento: O autor é o emissor do MDFe que contratou o TAC para o transporte da carga.
 
-Código do Tipo de Evento: 110116 (Exige MDFe)  Schema XML: evPagtoOperMDFe_v9.99.xsd
+Código do Tipo de Evento: 110116 (Exige MDFe) Schema XML: evPagtoOperMDFe_v9.99.xsd
 
-|  | # |  |  | Campo |  |  | Ele |  |  | _ Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
+|  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HP01 | HP01 |  | evPagtoOperMDFe | evPagtoOperMDFe |  | G | G |  | - | - |  | - | - |  | 1-1 | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
+|  | HP01 |  |  | evPagtoOperMDFe |  |  | G |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | pagamento da operação de transporte |  |
 | HP02 descEvento E HP01 C 1-1 24 Pagamento Operação MDFe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | HP03 nProt E HP01 N 1-1 15 Informar o nº do Protocolo de Autorização do MDFe. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2718,15 +2802,15 @@ Código do Tipo de Evento: 110116 (Exige MDFe)  Schema XML: evPagtoOperMDFe_v9.9
 | HP06 |  |  | nroViagem |  |  | E |  |  | HP04 |  |  | N |  |  | 1-1 |  |  | 5 |  |  |  | Número de referência da viagem do MDFe |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | referenciado. |  |
 |  | HP07 |  |  | infPag |  |  | G |  |  | HP01 |  |  | - |  |  | 1 - n |  |  |  |  |  | Grupo de Informações dos pgto do MDFe |  |
-| HP08 | HP08 |  | xNome | xNome |  | E | E |  | HP07 | HP07 |  | C | C |  | 0 – 1 | 0 – 1 |  |  | 2 - |  | Nome do contratante | Nome do contratante |  |
+|  | HP08 |  |  | xNome |  |  | E |  |  | HP07 |  |  | C |  |  | 0 – 1 |  |  | 2 - |  |  | Nome do contratante |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 60 |  |  |  |  |
 | HP09 CPF CE HP07 N 1 – 1 11 Número do CPF do contratante do serviço |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | HP10 CNPJ CE HP07 N 1 – 1 14 Número do CNPJ do contratante do serviço |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| HP11 idEstrangeiro CE HP07 C 1 – 1 2 - Identificador do contratante em caso de 20 contratante estrangeiro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| HP11 idEstrangeiro CE HP07 C 1 – 1 2 - 20 Identificador do contratante em caso de contratante estrangeiro |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | HP12 |  |  | Comp |  |  | G |  |  | HP07 |  |  | - |  |  | 1 - n |  |  |  |  |  | Componentes do Pagamento do Frete |  |  |
 | HP13 tpComp E HP12 N 1 – 1 2 Tipo do Componente: 01 - Vale Pedágio 02 - Impostos, taxas e contribuições 03 - Despesas (bancárias, meios de pagamento, outras) 99 – Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | HP14 vComp E HP12 N 1 – 1 13, 2 Valor do Componente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| HP15 xComp E HP12 C 0 – 1 2 - Descrição do componente do tipo outros 60 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| HP15 xComp E HP12 C 0 – 1 2 - 60 Descrição do componente do tipo outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | HP16 vContrato E HP07 N 1 – 1 13, 2 Valor total do contrato |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | HP17 indPag E HP07 N 1 – 1 1 Indicador da Forma de Pagamento: 0-Pagamento à Vista; 1-Pagamento à Prazo; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | HP18 vAdiant E HP07 N 0 – 1 13,2 Valor do Adiantamento Informar apenas para pgto. a Prazo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2751,26 +2835,26 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | HP24 tpAntecip E HP07 N 0 – 1 1 Tipo de Permissão em relação a antecipação das parcelas 0 - Não permite antecipar 1 - Permite antecipar as parcelas 2 - Permite antecipar as parcelas mediante confirmação |  |  |  |  |  |  |  |
 | HP25 | infBanc | G | HP07 | - | 1 – 1 |  | Informações bancárias. |
 | HP26 codBanco CE HP25 C 1 – 1 3 - 5 Número do banco |  |  |  |  |  |  |  |
-| HP27 codAgencia CE HP25 C 1 – 1 1 – Número da Agência 10 |  |  |  |  |  |  |  |
+| HP27 codAgencia CE HP25 C 1 – 1 1 – 10 Número da Agência |  |  |  |  |  |  |  |
 | HP28 CNPJIPEF CE HP25 N 1 - 1 14 Número do CNPJ da Instituição de pagamento Eletrônico do Frete |  |  |  |  |  |  |  |
-| HP29 PIX CE HP25 C 1 – 1 2 – Informar a chave PIX para recebimento do frete. 60 Pode ser email, CPF/ CNPJ (somente numeros), Telefone com a seguinte formatação (+5599999999999) ou a chave aleatória gerada pela instituição. |  |  |  |  |  |  |  |
+| HP29 PIX CE HP25 C 1 – 1 2 – 60 Informar a chave PIX para recebimento do frete. Pode ser email, CPF/ CNPJ (somente numeros), Telefone com a seguinte formatação (+5599999999999) ou a chave aleatória gerada pela instituição. |  |  |  |  |  |  |  |
 
-6.5.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic. cStat Efeito Mensagem
+6.5.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| K01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (=1) maior que o permitido |  |  |  |  |  |
-| K02 Emitente deve estar habilitado na base de Obrig. 203 Rej. Rejeição: Emissor não habilitado para dados para emissão de MDFe emissão do MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB |  |  |  |  |  |
-| K03 Verificar se número do Protocolo informado Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do número do Protocolo do MDFe difere do cadastrado |  |  |  |  |  |
+| K01 Verificar se o nSeqEvento é maior que o valor permitido (=1) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| K02 Emitente deve estar habilitado na base de dados para emissão de MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe |  |  |  |  |  |
+| K03 Verificar se número do Protocolo informado difere do número do Protocolo do MDFe Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
 | K04 Verificar se MDFe já está cancelado. Obrig. 218 Rej. Rejeição: MDFe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
 | K05 Verificar se o MDFe é do modal Rodoviário Obrig. 722 Rej. Rejeição: MDFe deve ser do modal rodoviário para o evento Pagamento de MDFe |  |  |  |  |  |
-| K06 Verificar se o MDFe informado possui Obrig. 723 Rej. Rejeição: O tipo do proprietário do MDFe deve proprietário do veículo de tração informado com ser do tipo TAC Agregado tipo de Proprietário TAC Agregado (tag: tpProp=0). |  |  |  |  |  |
-| K07 Se indicador de pagamento for a prazo Obrig. 724 Rej. Rejeição: Grupo de informações do (tag:indPag=1), o grupo de informações a prazo pagamento a prazo deve ser informado deve ser informado (grupo:infPrazo) |  |  |  |  |  |
-| K08 Se indicador de pagamento for a vista Obrig. 729 Rej. Rejeição: Grupo de informações do (tag:indPag=0), o grupo de informações a prazo pagamento a prazo não deve ser informado NÃO deve ser informado (grupo:infPrazo) |  |  |  |  |  |
-| K09 Se informado grupo de pagamento, rejeitar se Obrig. 727 Rej. Rejeição: CNPJ/CPF do responsável pelo CNPJ/CPF do responsável pelo pagamento pagamento do frete inválido estiver inválido |  |  |  |  |  |
-| K10 Se informado grupo de pagamento, rejeitar se Obrig. 728 Rej. Rejeição: CNPJ da instituição de pagamento CNPJ do IPEF estiver inválido eletrônico do frete inválido |  |  |  |  |  |
-| K11 Obrig. 746 Rej. Rejeição: A soma dos componentes do O somatório dos componentes (tag: pagamento deve ser igual ao valor do contrato infPag/Comp/vComp) deve ser igual ao valor do contrato (tag: infPag/vContrato) Observação: tolerar uma diferença de R$ 0,01 a mais ou a menos |  |  |  |  |  |
-| K12 Obrig. 735 Rej. Rejeição: Número da parcela inválido Se o pagamento estiver informado com [nParcela:999] pagamento a prazo (tag: indPag=1): |  |  |  |  |  |
+| K06 Verificar se o MDFe informado possui proprietário do veículo de tração informado com tipo de Proprietário TAC Agregado (tag: tpProp=0). Obrig. 723 Rej. Rejeição: O tipo do proprietário do MDFe deve ser do tipo TAC Agregado |  |  |  |  |  |
+| K07 Se indicador de pagamento for a prazo (tag:indPag=1), o grupo de informações a prazo deve ser informado (grupo:infPrazo) Obrig. 724 Rej. Rejeição: Grupo de informações do pagamento a prazo deve ser informado |  |  |  |  |  |
+| K08 Se indicador de pagamento for a vista (tag:indPag=0), o grupo de informações a prazo NÃO deve ser informado (grupo:infPrazo) Obrig. 729 Rej. Rejeição: Grupo de informações do pagamento a prazo não deve ser informado |  |  |  |  |  |
+| K09 Se informado grupo de pagamento, rejeitar se CNPJ/CPF do responsável pelo pagamento estiver inválido Obrig. 727 Rej. Rejeição: CNPJ/CPF do responsável pelo pagamento do frete inválido |  |  |  |  |  |
+| K10 Se informado grupo de pagamento, rejeitar se CNPJ do IPEF estiver inválido Obrig. 728 Rej. Rejeição: CNPJ da instituição de pagamento eletrônico do frete inválido |  |  |  |  |  |
+| K11 O somatório dos componentes (tag: infPag/Comp/vComp) deve ser igual ao valor do contrato (tag: infPag/vContrato) Observação: tolerar uma diferença de R$ 0,01 a mais ou a menos Obrig. 746 Rej. Rejeição: A soma dos componentes do pagamento deve ser igual ao valor do contrato |  |  |  |  |  |
+| K12 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1): Obrig. 735 Rej. Rejeição: Número da parcela inválido [nParcela:999] |  |  |  |  |  |
 
 Página 60 / 82
 
@@ -2795,19 +2879,19 @@ Obrig. 737 Rej. Rejeição: Data de vencimento da parcela menor que a data da pa
 
 A data informada em cada parcela deve ser posterior a parcela anterior Observação: informar o número da parcela com problema [nParcela: 999]
 
-Obrig. 738 Rej. Rejeição: Somatório do valor das parcelas diferente do valor do contrato
-
 K15 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1):
+
+Obrig. 738 Rej. Rejeição: Somatório do valor das parcelas diferente do valor do contrato
 
 O somatório do valor das parcelas (tag: vParcela) + valor do adiantamento (tag: vAdiant) não pode ser diferente do valor do Contrato (tag: vContrato)
 
 Observação: tolerar uma diferença de R$ 0,01 a mais ou a menos
 
-Obrig. 739 Rej. Rejeição: Valor do adiantamento não pode ser informado para pagamento a vista
-
 K16 Se o pagamento estiver informado com pagamento a vista (tag: indPag=0): O valor do adiantamento não pode ser informado (tag: vAdiant)
 
-6.5.2 Final do Processamento  Se o evento de Pagamento da operação de transporte do MDFe for homologado, o status de
+Obrig. 739 Rej. Rejeição: Valor do adiantamento não pode ser informado para pagamento a vista
+
+6.5.2 Final do Processamento Se o evento de Pagamento da operação de transporte do MDFe for homologado, o status de
 
 retorno será “135 – Evento vinculado a MDFe”.
 
@@ -2820,30 +2904,30 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-6.6 Evento de Confirmação do Serviço de Transporte  Função: evento que deverá permitir ao contratante confirmar o serviço de transporte.
+6.6 Evento de Confirmação do Serviço de Transporte Função: evento que deverá permitir ao contratante confirmar o serviço de transporte.
 
 Autor do Evento: O autor é o contratante do MDFe.
 
-Código do Tipo de Evento: 110117 (Exige MDFe)  Schema XML: evConfirmaServMDFe_v9.99.xsd
+Código do Tipo de Evento: 110117 (Exige MDFe) Schema XML: evConfirmaServMDFe_v9.99.xsd
 
-|  | # |  |  | Campo |  |  | Ele |  |  | _ Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
+|  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HP01 | HP01 |  | evConfirmaServMDFe | evConfirmaServMDFe |  | G | G |  | - | - |  | - | - |  | 1-1 | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
+|  | HP01 |  |  | evConfirmaServMDFe |  |  | G |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | confirmação do serviço de transporte |  |
 | HP02 descEvento E HP01 C 1-1 31 Confirmação Serviço Transporte |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | HP03 nProt E HP01 N 1-1 15 Informar o nº do Protocolo de Autorização do MDFe. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-Validação das Regras Específicas do Evento  # Regra de Validação Aplic. cStat Efeito Mensagem
+Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| K01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (1 até 99) maior que o permitido |  |  |  |  |  |
-| K02 Verificar se número do Protocolo informado Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do número do Protocolo do MDFe difere do cadastrado |  |  |  |  |  |
+| K01 Verificar se o nSeqEvento é maior que o valor permitido (1 até 99) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| K02 Verificar se número do Protocolo informado difere do número do Protocolo do MDFe Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
 | K03 Verificar se MDFe já está cancelado. Obrig. 218 Rej. Rejeição: MDFe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
 | K04 Verificar se o MDFe é do modal Rodoviário Obrig. 747 Rej. Rejeição: MDFe deve ser do modal rodoviário para o evento Confirmação da operação de transporte |  |  |  |  |  |
-| K05 Autor do Evento deve ser um dos contratantes Obrig. 748 Rej. Rejeição: Contratante não relacionado no do MDFe MDFe |  |  |  |  |  |
+| K05 Autor do Evento deve ser um dos contratantes do MDFe Obrig. 748 Rej. Rejeição: Contratante não relacionado no MDFe |  |  |  |  |  |
 
-Obrig. 748 Rej. Rejeição: Contratante não relacionado no MDFe  Observação: o controle do número sequencial do evento (nSeq) é feita pelo autor, em caso de duplicidade de eventos com o mesmo número será informado na mensagem de retorno (631) qual autor já utilizou essa numeração. Nesse caso, o autor do evento deverá incrementar o nSeq e fazer nova tentativa. Essa situação poderá ocorrer no caso em que o MDFe que possuir múltiplos contratantes e receber eventos deste tipo de mais de um autor.
+Observação: o controle do número sequencial do evento (nSeq) é feita pelo autor, em caso de duplicidade de eventos com o mesmo número será informado na mensagem de retorno (631) qual autor já utilizou essa numeração. Nesse caso, o autor do evento deverá incrementar o nSeq e fazer nova tentativa. Essa situação poderá ocorrer no caso em que o MDFe que possuir múltiplos contratantes e receber eventos deste tipo de mais de um autor.
 
 Página 62 / 82
 
@@ -2854,7 +2938,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-6.7 Evento de Alteração do Pagamento do Serviço de Transporte  Função: evento que deverá permitir ao transportador modificar os dados do pagamento do serviço
+6.7 Evento de Alteração do Pagamento do Serviço de Transporte Função: evento que deverá permitir ao transportador modificar os dados do pagamento do serviço
 
 de transporte em relação a um contratante nos casos em que for necessário.
 
@@ -2862,9 +2946,9 @@ Autor do Evento: O autor é o emitente do MDFe.
 
 Código do Tipo de Evento: 110118 (Exige MDFe) Schema XML: evAlteracaoPagtoServMDFe_v9.99.xsd
 
-|  | # |  |  | Campo |  |  | Ele |  |  | Pai | _ |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
+|  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HP01 | HP01 |  | evAlteracaoPagtoServMDFe | evAlteracaoPagtoServMDFe |  | G | G |  | - | - |  | - | - |  | 1-1 | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
+|  | HP01 |  |  | evAlteracaoPagtoServMDFe |  |  | G |  |  | - |  |  | - |  |  | 1-1 |  |  |  |  |  | Schema XML de validação do evento de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | alteração do pagamento do serviço de |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | transporte |  |
 | HP02 descEvento E HP01 C 1-1 31 Alteração Pagamento Serviço MDFe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2904,23 +2988,23 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-Validação das Regras Específicas do Evento  # Regra de Validação Aplic. cStat Efeito Mensagem
+Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| K01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (1 até 99) maior que o permitido |  |  |  |  |  |
-| K02 Verificar se número do Protocolo informado Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do número do Protocolo do MDFe difere do cadastrado |  |  |  |  |  |
+| K01 Verificar se o nSeqEvento é maior que o valor permitido (1 até 99) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| K02 Verificar se número do Protocolo informado difere do número do Protocolo do MDFe Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
 | K03 Verificar se MDFe já está cancelado. Obrig. 218 Rej. Rejeição: MDFe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
 | K04 Verificar se o MDFe é do modal Rodoviário Obrig. 749 Rej. Rejeição: MDFe deve ser do modal rodoviário para o evento de Alteração do Pagamento de MDFe |  |  |  |  |  |
-| K05 Se indicador de pagamento for a prazo Obrig. 724 Rej. Rejeição: Grupo de informações do (tag:indPag=1), o grupo de informações a prazo pagamento a prazo deve ser informado deve ser informado (grupo:infPrazo) |  |  |  |  |  |
-| K06 Se indicador de pagamento for a vista Obrig. 729 Rej. Rejeição: Grupo de informações do (tag:indPag=0), o grupo de informações a prazo pagamento a prazo não deve ser informado NÃO deve ser informado (grupo:infPrazo) |  |  |  |  |  |
-| K07 Se informado grupo de pagamento, rejeitar se Obrig. 727 Rej. Rejeição: CNPJ/CPF do responsável pelo CNPJ/CPF do responsável pelo pagamento pagamento do frete inválido estiver inválido |  |  |  |  |  |
-| K08 Se informado grupo de pagamento, rejeitar se Obrig. 728 Rej. Rejeição: CNPJ da instituição de pagamento CNPJ do IPEF estiver inválido eletrônico do frete inválido |  |  |  |  |  |
-| K09 O somatório dos componentes (tag: Obrig. 746 Rej. Rejeição: A soma dos componentes do infPag/Comp/vComp) deve ser igual ao valor do pagamento deve ser igual ao valor do contrato contrato (tag: infPag/vContrato) Observação: tolerar uma diferença de R$ 0,01 a mais ou a menos |  |  |  |  |  |
-| K10 Se o pagamento estiver informado com Obrig. 735 Rej. Rejeição: Número da parcela inválido pagamento a prazo (tag: indPag=1): [nParcela:999] O número da parcela deve ser informado com três algarismos, sequenciais e consecutivos entre as parcelas (ex: 001, 002, 003) Observação: informar o número da parcela com problema [nParcela: 999] |  |  |  |  |  |
-| K11 Se o pagamento estiver informado com Obrig. 736 Rej. Rejeição: Data de vencimento da parcela pagamento a prazo (tag: indPag=1): menor que a data de emissão [nParcela:999] Nenhuma parcela pode ser anterior a data de emissão do MDFe Observação: informar o número da parcela com problema [nParcela: 999] |  |  |  |  |  |
-| K12 Se o pagamento estiver informado com Obrig. 737 Rej. Rejeição: Data de vencimento da parcela pagamento a prazo (tag: indPag=1): menor que a data da parcela anterior A data informada em cada parcela deve ser [nParcela: 999] posterior a parcela anterior Observação: informar o número da parcela com problema [nParcela: 999] |  |  |  |  |  |
-| K13 Se o pagamento estiver informado com Obrig. 738 Rej. Rejeição: Somatório do valor das parcelas pagamento a prazo (tag: indPag=1): diferente do valor do contrato O somatório do valor das parcelas (tag: vParcela) + valor do adiantamento (tag: vAdiant) não pode ser diferente do valor do Contrato (tag: vContrato) Observação: tolerar uma diferença de R$ 0,01 a mais ou a menos |  |  |  |  |  |
+| K05 Se indicador de pagamento for a prazo (tag:indPag=1), o grupo de informações a prazo deve ser informado (grupo:infPrazo) Obrig. 724 Rej. Rejeição: Grupo de informações do pagamento a prazo deve ser informado |  |  |  |  |  |
+| K06 Se indicador de pagamento for a vista (tag:indPag=0), o grupo de informações a prazo NÃO deve ser informado (grupo:infPrazo) Obrig. 729 Rej. Rejeição: Grupo de informações do pagamento a prazo não deve ser informado |  |  |  |  |  |
+| K07 Se informado grupo de pagamento, rejeitar se CNPJ/CPF do responsável pelo pagamento estiver inválido Obrig. 727 Rej. Rejeição: CNPJ/CPF do responsável pelo pagamento do frete inválido |  |  |  |  |  |
+| K08 Se informado grupo de pagamento, rejeitar se CNPJ do IPEF estiver inválido Obrig. 728 Rej. Rejeição: CNPJ da instituição de pagamento eletrônico do frete inválido |  |  |  |  |  |
+| K09 O somatório dos componentes (tag: infPag/Comp/vComp) deve ser igual ao valor do contrato (tag: infPag/vContrato) Observação: tolerar uma diferença de R$ 0,01 a mais ou a menos Obrig. 746 Rej. Rejeição: A soma dos componentes do pagamento deve ser igual ao valor do contrato |  |  |  |  |  |
+| K10 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1): O número da parcela deve ser informado com três algarismos, sequenciais e consecutivos entre as parcelas (ex: 001, 002, 003) Observação: informar o número da parcela com problema [nParcela: 999] Obrig. 735 Rej. Rejeição: Número da parcela inválido [nParcela:999] |  |  |  |  |  |
+| K11 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1): Nenhuma parcela pode ser anterior a data de emissão do MDFe Observação: informar o número da parcela com problema [nParcela: 999] Obrig. 736 Rej. Rejeição: Data de vencimento da parcela menor que a data de emissão [nParcela:999] |  |  |  |  |  |
+| K12 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1): A data informada em cada parcela deve ser posterior a parcela anterior Observação: informar o número da parcela com problema [nParcela: 999] Obrig. 737 Rej. Rejeição: Data de vencimento da parcela menor que a data da parcela anterior [nParcela: 999] |  |  |  |  |  |
+| K13 Se o pagamento estiver informado com pagamento a prazo (tag: indPag=1): O somatório do valor das parcelas (tag: vParcela) + valor do adiantamento (tag: vAdiant) não pode ser diferente do valor do Contrato (tag: vContrato) Observação: tolerar uma diferença de R$ 0,01 a mais ou a menos Obrig. 738 Rej. Rejeição: Somatório do valor das parcelas diferente do valor do contrato |  |  |  |  |  |
 
 Página 64 / 82
 
@@ -2931,9 +3015,9 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-Obrig. 739 Rej. Rejeição: Valor do adiantamento não pode ser informado para pagamento a vista
-
 K14 Se o pagamento estiver informado com pagamento a vista (tag: indPag=0): O valor do adiantamento não pode ser informado (tag: vAdiant)
+
+Obrig. 739 Rej. Rejeição: Valor do adiantamento não pode ser informado para pagamento a vista
 
 Página 65 / 82
 
@@ -2946,7 +3030,7 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
 7 Web Services – Informações Adicionais
 
-7.1 Ambiente de Homologação / Produção  O Ambiente Autorizador Nacional deverá manter dois ambientes para recepção de MDFe. O
+7.1 Ambiente de Homologação / Produção O Ambiente Autorizador Nacional deverá manter dois ambientes para recepção de MDFe. O
 
 ambiente de homologação é específico para a realização de testes e integração das aplicações do
 
@@ -2962,7 +3046,7 @@ performance de seu sistema de emissão de MDFe no ambiente de homologação. Uma
 
 aprovados os testes em homologação, pode o contribuinte habilitar-se ao ambiente de produção.
 
-7.1.1 Sobre as condições de teste para as empresas  O ambiente de homologação deve ser usado para que as empresas possam efetuar os testes
+7.1.1 Sobre as condições de teste para as empresas O ambiente de homologação deve ser usado para que as empresas possam efetuar os testes
 
 necessários nas suas aplicações, antes de passar a consumir os serviços no ambiente de
 
@@ -2978,7 +3062,7 @@ empresa podem disparar os mecanismos de controle de uso indevido, causando bloqu
 
 administrativos na utilização dos serviços.
 
-7.2 Tratamento de caracteres especiais no texto de XML  Todos os textos de um documento XML passam por uma análise do “parser” específico da
+7.2 Tratamento de caracteres especiais no texto de XML Todos os textos de um documento XML passam por uma análise do “parser” específico da
 
 linguagem. Alguns caracteres afetam o funcionamento deste “parser”, não podendo aparecer no
 
@@ -3023,7 +3107,7 @@ XML para não afetar o funcionamento do "parser".
 | " &amp;quot; |  |
 | ' &amp;#39; |  |
 
-7.3 Cálculo do dígito verificador da chave de acesso do MDFe  O dígito verificador da chave de acesso do MDFe é baseado em um cálculo do módulo 11. O
+7.3 Cálculo do dígito verificador da chave de acesso do MDFe O dígito verificador da chave de acesso do MDFe é baseado em um cálculo do módulo 11. O
 
 módulo 11 de um número é calculado multiplicando-se cada algarismo pela sequência de
 
@@ -3071,7 +3155,7 @@ O projeto utiliza a codificação da UF definida pelo IBGE:
 | --- | --- | --- | --- | --- |
 | 11-Rondônia 12-Acre 13-Amazonas 14-Roraima 15-Pará 16-Amapá 17-Tocantins | 21-Maranhão 22-Piauí 23-Ceará 24-Rio Grande do Norte 25-Paraíba 26-Pernambuco 27-Alagoas 28-Sergipe 29-Bahia | 31-Minas Gerais 32-Espírito Santo 33-Rio de Janeiro 35-São Paulo | 41-Paraná 42-Santa Catarina 43-Rio Grande do Sul | 50-Mato Grosso do Sul 51-Mato Grosso 52-Goiás 53-Distrito Federal |
 
-7.5 Número do protocolo  O número do protocolo é gerado pelo Ambiente Autorizador para identificar univocamente as
+7.5 Número do protocolo O número do protocolo é gerado pelo Ambiente Autorizador para identificar univocamente as
 
 transações realizadas de autorização de uso e registro de eventos do MDFe.
 
@@ -3081,13 +3165,13 @@ A regra de formação do número do protocolo é:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tipo de Autorizador | Código da UF |  | Ano |  | Sequencial de 10 posições |  |  |  |  |  |  |  |  |  |
 
- 1 posição com o Tipo de Autorizador (9 = Ambiente Nacional do MDFe ou 2=Site Alternativo do Ambiente Nacional do MDFe);  2 posições para o código da UF do IBGE;  2 posições para o ano;  10 posições numéricas sequenciais no ano.  A geração do número de protocolo deverá ser única, sendo utilizada por todos os Web Services
+ 1 posição com o Tipo de Autorizador (9 = Ambiente Nacional do MDFe ou 2=Site Alternativo do Ambiente Nacional do MDFe);  2 posições para o código da UF do IBGE;  2 posições para o ano;  10 posições numéricas sequenciais no ano. A geração do número de protocolo deverá ser única, sendo utilizada por todos os Web Services
 
 que precisam atribuir um número de protocolo para o resultado do processamento.
 
 Juntamente ao protocolo, no DAMDFE aparecerá a data (DD/MM/AAAA) e hora (hh:mm:ss).
 
-7.6 Tempo médio de resposta  O tempo médio de resposta é um indicador que mede a performance do serviço de processamento
+7.6 Tempo médio de resposta O tempo médio de resposta é um indicador que mede a performance do serviço de processamento
 
 nos últimos 5 minutos.
 
@@ -3130,7 +3214,7 @@ de sucessivas tentativas de busca de registros já disponibilizados anteriorment
 
 As novas tentativas serão rejeitadas com o erro “678–Rejeição: Consumo Indevido”.
 
-8.1 Erros e problemas comuns  O erro e problema mais comum encontrado nos ambientes de autorização é o envio repetido (em
+8.1 Erros e problemas comuns O erro e problema mais comum encontrado nos ambientes de autorização é o envio repetido (em
 
 looping) de requisições para os Web Services dos sistemas autorizadores de documentos fiscais
 
@@ -3165,18 +3249,18 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-8.2 Regras de Validação de Consumo Indevido Autorização de MDFe
+8.2 Regras de Validação de Consumo Indevido
 
 | Autorização de MDFe |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| MDFe enviado com mais de 30* rejeições iguais: - Contribuinte ficará com o WS de autorização recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma) * hora o contribuinte envie novamente o mesmo MDFe e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 678 por até 1 (uma) * hora, e isso se repetirá até ele parar de enviar o MDFe com a mesma rejeição. CI01 Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser Facult.. 678 Rej. feita em tempo de conexão pela identificação do CNPJ / CPF do certificado digital de transmissão mais o endereço IP (CNPJ/CPF + IP) ou pela identificação do CNP/CPF do emitente. Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 678 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. |  |  |  |  |
+| CI01 MDFe enviado com mais de 30* rejeições iguais: - Contribuinte ficará com o WS de autorização recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma) * hora o contribuinte envie novamente o mesmo MDFe e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 678 por até 1 (uma) * hora, e isso se repetirá até ele parar de enviar o MDFe com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser feita em tempo de conexão pela identificação do CNPJ / CPF do certificado digital de transmissão mais o endereço IP (CNPJ/CPF + IP) ou pela identificação do CNP/CPF do emitente. Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 678 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. Facult.. 678 Rej. |  |  |  |  |
 | Consulta Situação |  |  |  |  |
-| MDFe consultado mais de 10* vezes em 1 (uma) * hora: - Contribuinte ficará com o WS de Consulta Protocolo recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Após o tempo de 1 (uma) * hora o contribuinte poderá fazer novamente mais 10* consultas da mesma chave de acesso. CI02 Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser Facult. 678 Rej. feita em tempo de conexão pela identificação do CNPJ / CPF do certificado digital de transmissão mais o endereço IP (CNPJ / CPF + IP) ou pela identificação do CNPJ / CPF do emitente. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. |  |  |  |  |
+| CI02 MDFe consultado mais de 10* vezes em 1 (uma) * hora: - Contribuinte ficará com o WS de Consulta Protocolo recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Após o tempo de 1 (uma) * hora o contribuinte poderá fazer novamente mais 10* consultas da mesma chave de acesso. Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser feita em tempo de conexão pela identificação do CNPJ / CPF do certificado digital de transmissão mais o endereço IP (CNPJ / CPF + IP) ou pela identificação do CNPJ / CPF do emitente. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. Facult. 678 Rej. |  |  |  |  |
 | Registro de Eventos |  |  |  |  |
-| Evento enviado com mais de 20 * rejeições iguais: - Contribuinte ficará com o WS de Eventos recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma) * hora o contribuinte envie novamente o mesmo Evento e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 678 por até 1 (uma) * hora, e isso se repetirá até ele parar de enviar o Evento com a mesma rejeição. CI03 Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser Facult. 678 Rej. feita em tempo de conexão pela identificação do CNPJ / CPF do certificado digital de transmissão mais o endereço IP (CNPJ / CPF + IP) ou pela identificação do CNPJ / CPF do autor. Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 678 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. |  |  |  |  |
+| CI03 Evento enviado com mais de 20 * rejeições iguais: - Contribuinte ficará com o WS de Eventos recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma) * hora o contribuinte envie novamente o mesmo Evento e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 678 por até 1 (uma) * hora, e isso se repetirá até ele parar de enviar o Evento com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser feita em tempo de conexão pela identificação do CNPJ / CPF do certificado digital de transmissão mais o endereço IP (CNPJ / CPF + IP) ou pela identificação do CNPJ / CPF do autor. Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 678 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. Facult. 678 Rej. |  |  |  |  |
 | Outros Serviços |  |  |  |  |
-| Se for verificado algum tipo de envio em looping (mais de 60* envios repetidos) no período de 5 minutos em outro Web Service que gere erro ou onere o sistema autorizador: - Contribuinte ficará com o Web Service recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. CI04 Observação 1: A verificação do contribuinte para receber a rejeição 678 poderá ser Facult. 678 Rej. feita em tempo de conexão pela identificação do CNPJ / CPF do certificado digital de transmissão mais o endereço IP (CNPJ / CPF + IP) ou pela identificação do CNPJ / CPFdo emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. |  |  |  |  |
+| CI04 Se for verificado algum tipo de envio em looping (mais de 60* envios repetidos) no período de 5 minutos em outro Web Service que gere erro ou onere o sistema autorizador: - Contribuinte ficará com o Web Service recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: A verificação do contribuinte para receber a rejeição 678 poderá ser feita em tempo de conexão pela identificação do CNPJ / CPF do certificado digital de transmissão mais o endereço IP (CNPJ / CPF + IP) ou pela identificação do CNPJ / CPFdo emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. Facult. 678 Rej. |  |  |  |  |
 
 * A parametrização dos valores definidos como referência para a rejeição 678 poderão ser alterados a
 
@@ -3191,7 +3275,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-8.3 Aplicação de Uso Indevido para rejeições relacionadas ao não encerramento do MDFe  O não encerramento do MDFe no momento em que é concluído o descarregamento acarreta uma
+8.3 Aplicação de Uso Indevido para rejeições relacionadas ao não encerramento do MDFe O não encerramento do MDFe no momento em que é concluído o descarregamento acarreta uma
 
 série de problemas operacionais para os controles de trânsito das Secretarias de Fazenda.
 
@@ -3254,6 +3338,22 @@ Binário (8 bits): 2.953
 
 O QR Code a ser impresso no MDFe seguirá o padrão internacional ISO/IEC 18004.
 
+<!-- figura 78f05ee68e45 -->
+
+> **[Figura, página 72, descrita em texto a partir da imagem]**
+>
+> Diagrama: partes da imagem do QR Code
+>
+> QR Code de exemplo com as partes coloridas e a legenda:
+>
+> 1. Version Information (azul): dois blocos, um à esquerda do quadrado de posição do alto à direita e outro acima do quadrado de posição de baixo à esquerda.
+> 2. Format Information (vermelho): faixas ao lado dos três quadrados de posição.
+> 3. Data and Error Correction Keys (cinza): o resto da imagem.
+> 4. Required Patterns:
+>    - 4.1. Position: três quadrados grandes, nos cantos do alto à esquerda, do alto à direita e de baixo à esquerda.
+>    - 4.2. Alignment: quadrado menor, perto do canto de baixo à direita.
+>    - 4.3. Timing: linhas de módulos alternados entre os quadrados de posição.
+
 Padrão da imagem do QR Code – Fonte: WiHipédia
 
 O QR Code deverá existir no DAMDFE relativo à emissão em operação normal ou em contingência
@@ -3272,6 +3372,16 @@ Esta tecnologia tem sido amplamente difundida e é de crescente utilização com
 
 comunicação.
 
+<!-- figura 63f4919eb16e -->
+
+> **[Figura, página 72, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta do MDF-e pelo QR Code do DAMDFe
+>
+> 1. DAMDFe: o usuário fotografa o QR Code impresso ("foto QRCode")
+> 2. Celular: decodifica o QR Code ("Decodificando")
+> 3. Celular: abre a página de consulta ("Site")
+
 Processo de leitura do QR Code (adaptado)
 
 Página 72 / 82
@@ -3283,13 +3393,13 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-9.1 Licença  O uso do código QR é livre, sendo definido e publicado como um padrão ISO. Os direitos de
+9.1 Licença O uso do código QR é livre, sendo definido e publicado como um padrão ISO. Os direitos de
 
 patente pertencem a Denso Wave, mas a empresa escolheu não os exercer, sendo que o termo
 
 QR Code é uma marca registrada da Denso WaveIncorporated.
 
-9.2 Imagem do QR Code para MDFe  A imagem do QR Code, que será impressa no DAMDFE conterá uma URL composta com as
+9.2 Imagem do QR Code para MDFe A imagem do QR Code, que será impressa no DAMDFE conterá uma URL composta com as
 
 seguintes informações:
 
@@ -3359,9 +3469,17 @@ parâmetro deve ser adicionado aos demais usando um caractere “&amp;” como s
 
 Gerar o QR Code com as concatenações das três partes (URL + parâmetros + assinatura):
 
-9.3 Configurações para QR Code  O QR Code permite algumas configurações adicionais conforme descrito a seguir:
+<!-- figura fa5b547046ab -->
 
-9.3.1 Capacidade de armazenamento  As configurações para capacidade de armazenamento de caracteres do QR Code:
+> **[Figura, página 74, descrita em texto a partir da imagem]**
+>
+> Modelo: Exemplo de QR Code
+>
+> QR Code de exemplo, sem texto junto.
+
+9.3 Configurações para QR Code O QR Code permite algumas configurações adicionais conforme descrito a seguir:
+
+9.3.1 Capacidade de armazenamento As configurações para capacidade de armazenamento de caracteres do QR Code:
 
 1 - Numérica - máx. 7089 caracteres
 
@@ -3382,7 +3500,7 @@ Projeto
 
 Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 
-9.3.2 Capacidade de correção de erros  Seguem as configurações para correções de erros do QR Code:
+9.3.2 Capacidade de correção de erros Seguem as configurações para correções de erros do QR Code:
 
  Nível L (Low) 7% das palavras do código podem ser recuperadas;
 
@@ -3396,7 +3514,7 @@ Fonte: http://en.wiHipedia.org/wiHi/QR_code
 
 Para o QR Code do DAMDFE será utilizado Nível M.
 
-9.3.3 Tipo de caracteres  Existem dois padrões de caracteres que podem ser configurados na geração do QR Code,
+9.3.3 Tipo de caracteres Existem dois padrões de caracteres que podem ser configurados na geração do QR Code,
 
 conforme visto abaixo:
 
@@ -3459,7 +3577,7 @@ obrigatoriamente deve estar figurando entre um dos atores relacionados no arquiv
 
 (emitente, contratante ou relacionados no grupo autXML).
 
-10.1 Consulta Pública Resumida de MDFe via Digitação de Chave de Acesso  O endereço que deve estar impresso no DAMDFE destinado à consulta utilizando a chave de
+10.1 Consulta Pública Resumida de MDFe via Digitação de Chave de Acesso O endereço que deve estar impresso no DAMDFE destinado à consulta utilizando a chave de
 
 acesso, está indicado no Portal Nacional MDFe (http://dfe-portal.svrs.rs.gov.br/MDFe).
 
@@ -3471,7 +3589,7 @@ Como resultado da consulta pública, deverá ser apresentado ao usuário na tela
 
 informações resumidas.
 
-10.2 Consulta Pública Resumida de MDFe via QR Code  A aplicação de consulta pública resumida de MDFe via QR Code será disponibilizada pelo Portal
+10.2 Consulta Pública Resumida de MDFe via QR Code A aplicação de consulta pública resumida de MDFe via QR Code será disponibilizada pelo Portal
 
 Nacional do MDFe e efetuará validações do conteúdo de informações constantes do QR Code
 
@@ -3494,6 +3612,16 @@ de interpretar a imagem e efetuar a consulta do MDFe da URL recuperada no Portal
 
 Unidade Federada da emissão do documento.
 
+<!-- figura 03852af8976c -->
+
+> **[Figura, página 77, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta pelo QR Code impresso no documento auxiliar
+>
+> 1. Documento impresso: o usuário fotografa o QR Code ("foto QRCode")
+> 2. Celular: decodifica o QR Code ("Decodificando")
+> 3. Celular: abre a página de consulta ("Site")
+
 Figura 7: Processo de leitura do QR Code
 
 Como resultado da consulta QR Code, deverá ser apresentado ao usuário do serviço na tela do
@@ -3512,7 +3640,7 @@ Assim, será apresentado na tela ao usuário o código do erro e uma mensagem de
 
 genérica.
 
-10.3 Tabela padronizada com os códigos e mensagens na consulta do MDFe  A tabela a seguir relaciona todas as mensagens de validações utilizadas na consulta de MDFe seja
+10.3 Tabela padronizada com os códigos e mensagens na consulta do MDFe A tabela a seguir relaciona todas as mensagens de validações utilizadas na consulta de MDFe seja
 
 por digitação em tela ou via QR Code. Estas mensagens somente serão utilizadas na
 
@@ -3520,12 +3648,12 @@ implementação da consulta pelo Portal Nacional do MDFe.
 
 |  | Relação de mensagens de validações na consulta de MDFe |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Código | Código | Regra de Validação |  |  | Exibir na Consulta | Exibir na Consulta |  |
+|  | Código | Regra de Validação |  |  |  | Exibir na Consulta |  |
 | 201 |  |  | Se a Chave de Acesso do MDFe não preenchida ou com menos |  |  | Problemas no preenchimento da Chave |  |
 |  |  |  | de 44 caracteres. |  |  | de Acesso do MDFe |  |
-| 202 |  | Se dígito verificador da Chave de Acesso do MDFe inválido | Se dígito verificador da Chave de Acesso do MDFe inválido |  |  | Problemas na Chave de Acesso do MDFe |  |
+| 202 |  |  | Se dígito verificador da Chave de Acesso do MDFe inválido |  |  | Problemas na Chave de Acesso do MDFe |  |
 |  |  |  |  |  |  | (dígito verificador inválido) |  |
-| 203 |  |  | Se o modelo constante da Chave de Acesso difere de 58 (MDFe) |  | Problemas na Chave de Acesso do MDFe (modelo ou CNPJ/CPF ou UF inválido) | Problemas na Chave de Acesso do MDFe |  |
+| 203 |  |  | Se o modelo constante da Chave de Acesso difere de 58 (MDFe) |  |  | Problemas na Chave de Acesso do MDFe |  |
 |  |  |  | ou CNPJ / CPF do emitente constante na Chave de Acesso com |  |  | (modelo ou CNPJ/CPF ou UF inválido) |  |
 |  |  |  | dígito verificador inválido ou UF da chave de acesso diferente do |  |  |  |  |
 |  |  |  | código da UF da consulta. |  |  |  |  |
@@ -3553,13 +3681,13 @@ Manifesto Eletrônico de Documentos Fiscais MOC 3.00b
 | 208 | Se MDFe possuir evento de encerramento. |  | O MDFe foi encerrado |  |
 |  |  |  | Exibir a consulta |  |
 
-10.4 Padronização dos endereços das consultas públicas  Os endereços de consulta pública resumida e completa por chave de acesso e a consulta QR Code
+10.4 Padronização dos endereços das consultas públicas Os endereços de consulta pública resumida e completa por chave de acesso e a consulta QR Code
 
 deverão seguir uma padronização visando facilitar seu acesso pelo contribuinte.
 
 Os endereços disponibilizados deverão seguir a seguinte estrutura:
 
-http(s)://dfe-portal.svrs.rs.gov.br/MDFe/consulta http(s):// dfe-portal.svrs.rs.gov.br/MDFe/qrcode  A relação de endereços dos serviços de consulta encontra-se no Portal Nacional do MDFe (https://dfe-portal.svrs.rs.gov.br/MDFe/Servicos)
+http(s)://dfe-portal.svrs.rs.gov.br/MDFe/consulta http(s):// dfe-portal.svrs.rs.gov.br/MDFe/qrcode A relação de endereços dos serviços de consulta encontra-se no Portal Nacional do MDFe (https://dfe-portal.svrs.rs.gov.br/MDFe/Servicos)
 
 Página 78 / 82
 
@@ -3643,7 +3771,7 @@ MDFe emitidos em contingência, até que os mesmos constem da base de dados do F
 
 Na autorização online do MDFe a informação já está segura na base de dados do Fisco;
 
-11.1 Detalhes técnicos da Contingência  Ao emitir um MDFe em contingência Off-line, algumas modificações deverão ser realizadas no
+11.1 Detalhes técnicos da Contingência Ao emitir um MDFe em contingência Off-line, algumas modificações deverão ser realizadas no
 
 arquivo XML, caracterizando esse tipo de emissão.
 

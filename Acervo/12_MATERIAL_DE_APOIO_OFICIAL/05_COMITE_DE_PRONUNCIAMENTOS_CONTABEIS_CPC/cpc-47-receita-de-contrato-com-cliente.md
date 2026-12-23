@@ -22,99 +22,43 @@ palavras_chave:
 
 # CPC 47 - Receita de Contrato com Cliente
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 47 RECEITA DE CONTRATO COM CLIENTE Correlação às Normas Internacionais de Contabilidade – IFRS 15 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 47
+
+RECEITA DE CONTRATO COM CLIENTE
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 15 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 4 |
+| ALCANCE | 5 – 8 |
+| RECONHECIMENTO | 9 – 45 |
+| Identificação do contrato | 9 – 16 |
+| Combinação de contrato | 17 |
+| Modificação de contrato | 18 – 21 |
+| Identificação de obrigação de performance | 22 – 30 |
+| Satisfação de obrigação de performance | 31 – 45 |
+| MENSURAÇÃO | 46 – 90 |
+| Determinação do preço da transação | 47 – 72 |
+| Alocação do preço da transação a obrigação de performance | 73 – 86 |
+| Alterações no preço da transação | 87 – 90 |
+| CUSTOS DO CONTRATO | 91 – 104 |
+| Custo incremental para obtenção de contrato | 91 – 94 |
+| Custo para cumprir o contrato | 95 – 98 |
+| Amortização e redução ao valor recuperável | 99 – 104 |
+| APRESENTAÇÃO | 105 – 109 |
+| DIVULGAÇÃO | 110 – 129 |
+| Contrato com cliente | 113 – 122 |
+| Julgamentos significativos na aplicação deste pronunciamento | 123 – 126 |
+| Ativos reconhecidos a partir dos custos para obter ou cumprir contrato com cliente | 127 – 128 |
+| Expedientes práticos | 129 |
+| Apêndice A – Definição de termos |  |
 
-Item
-
-OBJETIVO
-
-1–4
-
-ALCANCE
-
-5–8
-
-RECONHECIMENTO
-
-9 – 45
-
-Identificação do contrato
-
-9 – 16
-
-Combinação de contrato
-
-17
-
-Modificação de contrato
-
-18 – 21
-
-Identificação de obrigação de performance
-
-22 – 30
-
-Satisfação de obrigação de performance
-
-31 – 45
-
-MENSURAÇÃO
-
-46 – 90
-
-Determinação do preço da transação
-
-47 – 72
-
-Alocação do preço da transação a obrigação de performance
-
-73 – 86
-
-Alterações no preço da transação
-
-87 – 90
-
-CUSTOS DO CONTRATO
-
-91 – 104
-
-Custo incremental para obtenção de contrato
-
-91 – 94
-
-Custo para cumprir o contrato
-
-95 – 98
-
-Amortização e redução ao valor recuperável
-
-99 – 104
-
-APRESENTAÇÃO
-
-105 – 109
-
-DIVULGAÇÃO
-
-110 – 129
-
-Contrato com cliente
-
-113 – 122
-
-Julgamentos significativos na aplicação deste pronunciamento
-
-123 – 126
-
-Ativos reconhecidos a partir dos custos para obter ou cumprir contrato com cliente 127 – 128 Expedientes práticos
-
-129
-
-Apêndice A – Definição de termos CPC47_Rev_20
+CPC47_Rev_20
 
 Apêndice B – Orientação de aplicação Apêndice C – Data de vigência e transição
 

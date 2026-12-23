@@ -982,75 +982,143 @@ I - o exercício regular do poder de polícia, nos casos especificados no Anexo 
 
 II - a prestação, efetiva ou potencial, de serviços públicos específicos e divisíveis, na área do Poder legest_1981_3956_codtribbahia_texto
 
-Executivo, constantes do Anexo II desta Lei;
+Executivo, constantes do Anexo II desta Lei; III - a prestação, efetiva ou potencial, de serviços públicos específicos e divisíveis, na área do Poder Judiciário, indicados no Anexo III desta Lei."
 
-III - a prestação, efetiva ou potencial, de serviços públicos específicos e divisíveis, na área do Poder Judiciário, indicados no Anexo III desta Lei."
+Art. 83-A. Revogado
 
-**Art. 83-A.** Revogado Nota: O art. 83-A foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação anterior dada ao art. 83-A pela Lei nº 9.832, de 05/12/05, DOE de 06/12/99, efeitos de 05/03/06 a 30/12/09: "Art. 83. As taxas a que se refere o artigo anterior não incidem nos casos de exercício do poder de polícia e prestação de serviços públicos, quando destinados a órgãos públicos da Administração Direta, Indireta e Fundacional do Estado, da União e dos Municípios." Redação anterior dada ao art. 83-A, tendo sido acrescentado pela Lei nº 7.504, de 26/08/99, DOE de 27/08/99, efeitos de 27/08/99 a 04/03/06: "Art. 83-A. As taxas a que se refere o artigo anterior não incidem nos casos de exercício do poder de polícia e prestação de serviços públicos, quando destinados a órgãos públicos da Administração Direta, Indireta e Fundacional do Estado."
+Nota: O art. 83-A foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação anterior dada ao art. 83-A pela Lei nº 9.832, de 05/12/05, DOE de 06/12/99, efeitos de 05/03/06 a 30/12/09: "Art. 83. As taxas a que se refere o artigo anterior não incidem nos casos de exercício do poder de polícia e prestação de serviços públicos, quando destinados a órgãos públicos da Administração Direta, Indireta e Fundacional do Estado, da União e dos Municípios." Redação anterior dada ao art. 83-A, tendo sido acrescentado pela Lei nº 7.504, de 26/08/99, DOE de 27/08/99, efeitos de 27/08/99 a 04/03/06: "Art. 83-A. As taxas a que se refere o artigo anterior não incidem nos casos de exercício do poder de polícia e prestação de serviços públicos, quando destinados a órgãos públicos da Administração Direta, Indireta e Fundacional do Estado."
 
-**Art. 83-B.** Revogado Nota: O art. 83-B foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação anterior dada ao art. 83-B tendo sido acrescentado pela Lei nº 9.832, de 05/12/05, DOE de 06/12/99 efeitos de 05/03/06 a 30/12/09: "Art. 83-B. A taxa pelo exercício do poder de polícia relativa a Fiscalização de Atividades Utilizadoras de Recursos Naturais e de Atividades Potencialmente Poluidoras do Meio Ambiente será aplicada de acordo com a receita bruta, prevista no item 05.05 do Anexo I desta Lei, e a classificação do estabelecimento, conforme a seguir:" CATEGORIA
+Art. 83-B. Revogado
 
-Extração e Tratamento de Minerais
+Nota: O art. 83-B foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação anterior dada ao art. 83-B tendo sido acrescentado pela Lei nº 9.832, de 05/12/05, DOE de 06/12/99 efeitos de 05/03/06 a 30/12/09: "Art. 83-B. A taxa pelo exercício do poder de polícia relativa a Fiscalização de Atividades Utilizadoras de Recursos Naturais e de Atividades Potencialmente Poluidoras do Meio Ambiente será aplicada de acordo com a receita bruta, prevista no item 05.05 do Anexo I desta Lei, e a classificação do estabelecimento, conforme a seguir:"
 
-DESCRIÇÃO
-
-Pesquisa mineral com guia de utilização; lavra a céu aberto, inclusive de aluvião, com ou sem beneficiamento; lavra subterrânea com ou sem beneficiamento; lavra garimpeira; perfuração de poços e produção de petróleo e gás natural. Indústria Fabricação de aço e de produtos siderúrgicos; produção de fundidos de ferro Metalúrgica e aço; forjados; arames; relaminados com ou sem tratamento de superfície, inclusive galvanoplastia; metalurgia dos metais não-ferrosos, em formas primárias e secundárias, inclusive ouro; produção de laminados, ligas, artefatos de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia; relaminação de metais não-ferrosos, inclusive ligas, produção de soldas e anodos; metalurgia de metais preciosos; metalurgia do pó, inclusive peças moldadas; fabricação de estruturas metálicas com ou sem tratamento de superfície, inclusive galvanoplastia; fabricação de artefatos de ferro, aço e de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia, têmpera e cementação de aço, recozimento de arames, tratamento de superfície. Indústria de Papel Fabricação de celulose e pasta mecânica; fabricação de papel e papelão; e Celulose fabricação de artefatos de papel, papelão, cartolina, cartão e fibra prensada. Indústria de Secagem e salga de couros e peles, curtimento e outras preparações de Couros e Peles couros e peles; fabricação de artefatos diversos de couros e peles; fabricação de cola animal. Indústria Química Produção de substâncias e fabricação de produtos químicos; fabricação de produtos derivados do processamento de petróleo, de rochas betuminosas e da madeira; fabricação de combustíveis não derivados de petróleo; produção de óleos, gorduras, ceras, vegetais e animais, óleos essenciais, vegetais e
-
-POTENCIAL POLUIDOR/ GRAU DE UTILIZAÇÃO Alto
-
-Alto
-
-Alto Alto Alto
+| CATEGORIA | DESCRIÇÃO | POTENCIAL |
+| --- | --- | --- |
+|  |  | POLUIDOR/ |
+|  |  | GRAU DE |
+|  |  | UTILIZAÇÃO |
+| Extração e | Pesquisa mineral com guia de utilização; lavra a céu aberto, inclusive de | Alto |
+| Tratamento de | aluvião, com ou sem beneficiamento; lavra subterrânea com ou sem |  |
+| Minerais | beneficiamento; lavra garimpeira; perfuração de poços e produção de |  |
+|  | petróleo e gás natural. |  |
+| Indústria | Fabricação de aço e de produtos siderúrgicos; produção de fundidos de ferro | Alto |
+| Metalúrgica | e aço; forjados; arames; relaminados com ou sem tratamento de superfície, |  |
+|  | inclusive galvanoplastia; metalurgia dos metais não-ferrosos, em formas |  |
+|  | primárias e secundárias, inclusive ouro; produção de laminados, ligas, |  |
+|  | artefatos de metais não-ferrosos com ou sem tratamento de superfície, |  |
+|  | inclusive galvanoplastia; relaminação de metais não-ferrosos, inclusive ligas, |  |
+|  | produção de soldas e anodos; metalurgia de metais preciosos; metalurgia do |  |
+|  | pó, inclusive peças moldadas; fabricação de estruturas metálicas com ou sem |  |
+|  | tratamento de superfície, inclusive galvanoplastia; fabricação de artefatos de |  |
+|  | ferro, aço e de metais não-ferrosos com ou sem tratamento de superfície, |  |
+|  | inclusive galvanoplastia, têmpera e cementação de aço, recozimento de |  |
+|  | arames, tratamento de superfície. |  |
+| Indústria de Papel | Fabricação de celulose e pasta mecânica; fabricação de papel e papelão; | Alto |
+| e Celulose | fabricação de artefatos de papel, papelão, cartolina, cartão e fibra prensada. |  |
+| Indústria de | Secagem e salga de couros e peles, curtimento e outras preparações de | Alto |
+| Couros e Peles | couros e peles; fabricação de artefatos diversos de couros e peles; fabricação |  |
+|  | de cola animal. |  |
+| Indústria Química | Produção de substâncias e fabricação de produtos químicos; fabricação de | Alto |
+|  | produtos derivados do processamento de petróleo, de rochas betuminosas e |  |
+|  | da madeira; fabricação de combustíveis não derivados de petróleo; produção |  |
+|  | de óleos, gorduras, ceras, vegetais e animais, óleos essenciais, vegetais e |  |
 
 legest_1981_3956_codtribbahia_texto
 
-produtos similares, da destilação da madeira; fabricação de resinas e de fibras e fios artificiais e sintéticos e de borracha e látex sintéticos; fabricação de pólvora, explosivos, detonantes, munição para caça e desporto, fósforo de segurança e artigos pirotécnicos; recuperação e refino de solventes, óleos minerais, vegetais e animais; fabricação de concentrados aromáticos naturais, artificiais e sintéticos; fabricação de preparados para limpeza e polimento, desinfetantes, inseticidas, germicidas e fungicidas; fabricação de tintas, esmaltes, lacas, vernizes, impermeabilizantes, solventes e secantes; fabricação de fertilizantes e agroquímicos; fabricação de produtos farmacêuticos e veterinários; fabricação de sabões, detergentes e velas; fabricação de perfumarias e cosméticos; produção de álcool etílico, metanol e similares. Transporte, Transporte de cargas perigosas, transporte por dutos, marinas, portos e Terminais, aeroportos; terminais de minério, petróleo e derivados e produtos químicos; Depósitos e depósitos de produtos químicos e produtos perigosos; comércio de Comércio combustíveis, derivados de petróleo e produtos químicos e produtos perigosos. Indústria de Beneficiamento de minerais não-metálicos, não associados à extração; Produtos Minerais fabricação e elaboração de produtos minerais não-metálicos, tais como: NãoMetálicos produção de material cerâmico, cimento, gesso, amianto, vidro e similares. Indústria Mecânica Fabricação de máquinas, aparelhos, peças, utensílios e acessórios com e sem tratamento térmico ou de superfície. Indústria de Fabricação de pilhas, baterias e outros acumuladores; fabricação de material Material Elétrico, elétrico, eletrônico e equipamentos para telecomunicação e informática; Eletrônico e fabricação de aparelhos elétricos e eletrodomésticos. Comunicações Indústria de Fabricação e montagem de veículos rodoviários e ferroviários, peças e Material de acessórios; fabricação e montagem de aeronaves; fabricação e reparo de Transporte embarcações e estruturas flutuantes. Indústria de Serraria e desdobramento de madeira; preservação de madeira; fabricação de Madeira chapas, placas de madeira aglomerada, prensada e compensada; fabricação de estruturas de madeira e de móveis. Indústria Têxtil, de Beneficiamento de fibras têxteis, vegetais, de origem animal e sintéticos; Vestuário, fabricação e acabamento de fios e tecidos; tingimento, estamparia e outros Calçados e acabamentos em peças do vestuário e artigos diversos de tecidos; fabricação Artefatos de de calçados e componentes para calçados. Tecidos Indústria do Fumo Fabricação de cigarros, charutos, cigarrilhas e outras atividades de beneficiamento do fumo. Indústria de Beneficiamento, moagem, torrefação e fabricação de produtos alimentares; Produtos matadouros, abatedouros, frigoríficos, charqueadas e derivados de origem Alimentares e animal; fabricação de conservas; preparação de pescados e fabricação de Bebidas conservas de pescados; beneficiamento e industrialização de leite e derivados; fabricação e refinação de açúcar; refino e preparação de óleo e gorduras vegetais; produção de manteiga, cacau, gorduras de origem animal para alimentação; fabricação de fermentos e leveduras; fabricação de rações balanceadas e de alimentos preparados para animais; fabricação de vinhos e vinagre; fabricação de cervejas, chopes e maltes; fabricação de bebidas nãoalcoólicas, bem como engarrafamento e gaseificação de águas minerais; fabricação de bebidas alcoólicas. Serviços de Produção de energia termoelétrica; tratamento e destinação de resíduos Utilidade industriais líquidos e sólidos; disposição de resíduos especiais, tais como: de agroquímicos e suas embalagens usadas, e de serviço de saúde e similares; destinação de resíduos de esgotos sanitários e de resíduos sólidos urbanos, inclusive aqueles provenientes de fossas; dragagem e derrocamentos em corpos d’água; recuperação de áreas contaminadas ou degradadas. Uso de Recursos Silvicultura; exploração econômica da madeira ou lenha e subprodutos Naturais florestais; importação ou exportação da fauna e flora nativas brasileiras; atividade de criação e exploração econômica de fauna exótica e de fauna silvestre; utilização do patrimônio genético natural; exploração de recursos aquáticos vivos; introdução de espécies exóticas ou geneticamente modificadas; uso da diversidade biológica pela biotecnologia.
-
-Alto
-
-Médio Médio Médio
-
-Médio Médio Médio
-
-Médio Médio
-
-Médio
-
-Médio
+|  | produtos similares, da destilação da madeira; fabricação de resinas e de |  |
+| --- | --- | --- |
+|  | fibras e fios artificiais e sintéticos e de borracha e látex sintéticos; fabricação |  |
+|  | de pólvora, explosivos, detonantes, munição para caça e desporto, fósforo de |  |
+|  | segurança e artigos pirotécnicos; recuperação e refino de solventes, óleos |  |
+|  | minerais, vegetais e animais; fabricação de concentrados aromáticos |  |
+|  | naturais, artificiais e sintéticos; fabricação de preparados para limpeza e |  |
+|  | polimento, desinfetantes, inseticidas, germicidas e fungicidas; fabricação de |  |
+|  | tintas, esmaltes, lacas, vernizes, impermeabilizantes, solventes e secantes; |  |
+|  | fabricação de fertilizantes e agroquímicos; fabricação de produtos |  |
+|  | farmacêuticos e veterinários; fabricação de sabões, detergentes e velas; |  |
+|  | fabricação de perfumarias e cosméticos; produção de álcool etílico, metanol |  |
+|  | e similares. |  |
+| Transporte, | Transporte de cargas perigosas, transporte por dutos, marinas, portos e | Alto |
+| Terminais, | aeroportos; terminais de minério, petróleo e derivados e produtos químicos; |  |
+| Depósitos e | depósitos de produtos químicos e produtos perigosos; comércio de |  |
+| Comércio | combustíveis, derivados de petróleo e produtos químicos e produtos |  |
+|  | perigosos. |  |
+| Indústria de | Beneficiamento de minerais não-metálicos, não associados à extração; | Médio |
+| Produtos Minerais | fabricação e elaboração de produtos minerais não-metálicos, tais como: |  |
+| Não- Metálicos | produção de material cerâmico, cimento, gesso, amianto, vidro e similares. |  |
+| Indústria Mecânica | Fabricação de máquinas, aparelhos, peças, utensílios e acessórios com e sem | Médio |
+|  | tratamento térmico ou de superfície. |  |
+| Indústria de | Fabricação de pilhas, baterias e outros acumuladores; fabricação de material | Médio |
+| Material Elétrico, | elétrico, eletrônico e equipamentos para telecomunicação e informática; |  |
+| Eletrônico e | fabricação de aparelhos elétricos e eletrodomésticos. |  |
+| Comunicações |  |  |
+| Indústria de | Fabricação e montagem de veículos rodoviários e ferroviários, peças e | Médio |
+| Material de | acessórios; fabricação e montagem de aeronaves; fabricação e reparo de |  |
+| Transporte | embarcações e estruturas flutuantes. |  |
+| Indústria de | Serraria e desdobramento de madeira; preservação de madeira; fabricação de | Médio |
+| Madeira | chapas, placas de madeira aglomerada, prensada e compensada; fabricação |  |
+|  | de estruturas de madeira e de móveis. |  |
+| Indústria Têxtil, de | Beneficiamento de fibras têxteis, vegetais, de origem animal e sintéticos; | Médio |
+| Vestuário, | fabricação e acabamento de fios e tecidos; tingimento, estamparia e outros |  |
+| Calçados e | acabamentos em peças do vestuário e artigos diversos de tecidos; fabricação |  |
+| Artefatos de | de calçados e componentes para calçados. |  |
+| Tecidos |  |  |
+| Indústria do Fumo | Fabricação de cigarros, charutos, cigarrilhas e outras atividades de | Médio |
+|  | beneficiamento do fumo. |  |
+| Indústria de | Beneficiamento, moagem, torrefação e fabricação de produtos alimentares; | Médio |
+| Produtos | matadouros, abatedouros, frigoríficos, charqueadas e derivados de origem |  |
+| Alimentares e | animal; fabricação de conservas; preparação de pescados e fabricação de |  |
+| Bebidas | conservas de pescados; beneficiamento e industrialização de leite e |  |
+|  | derivados; fabricação e refinação de açúcar; refino e preparação de óleo e |  |
+|  | gorduras vegetais; produção de manteiga, cacau, gorduras de origem animal |  |
+|  | para alimentação; fabricação de fermentos e leveduras; fabricação de rações |  |
+|  | balanceadas e de alimentos preparados para animais; fabricação de vinhos e |  |
+|  | vinagre; fabricação de cervejas, chopes e maltes; fabricação de bebidas não- |  |
+|  | alcoólicas, bem como engarrafamento e gaseificação de águas minerais; |  |
+|  | fabricação de bebidas alcoólicas. |  |
+| Serviços de | Produção de energia termoelétrica; tratamento e destinação de resíduos | Médio |
+| Utilidade | industriais líquidos e sólidos; disposição de resíduos especiais, tais como: de |  |
+|  | agroquímicos e suas embalagens usadas, e de serviço de saúde e similares; |  |
+|  | destinação de resíduos de esgotos sanitários e de resíduos sólidos urbanos, |  |
+|  | inclusive aqueles provenientes de fossas; dragagem e derrocamentos em |  |
+|  | corpos d’água; recuperação de áreas contaminadas ou degradadas. |  |
+| Uso de Recursos | Silvicultura; exploração econômica da madeira ou lenha e subprodutos | Médio |
+| Naturais | florestais; importação ou exportação da fauna e flora nativas brasileiras; |  |
+|  | atividade de criação e exploração econômica de fauna exótica e de fauna |  |
+|  | silvestre; utilização do patrimônio genético natural; exploração de recursos |  |
+|  | aquáticos vivos; introdução de espécies exóticas ou geneticamente |  |
+|  | modificadas; uso da diversidade biológica pela biotecnologia. |  |
 
 legest_1981_3956_codtribbahia_texto
 
-Indústria de Borracha
+| Indústria de | Beneficiamento de borracha natural, fabricação de câmara de ar, fabricação e | Pequeno |
+| --- | --- | --- |
+| Borracha | recondicionamento de pneumáticos; fabricação de laminados e fios de |  |
+|  | borracha; fabricação de espuma de borracha e de artefatos de espuma de |  |
+|  | borracha, inclusive látex. |  |
+| Indústria de | Fabricação de laminados plásticos e fabricação de artefatos de material | Pequeno |
+| Produtos de | plástico. |  |
+| Matéria Plástica. |  |  |
+| Indústrias Diversas | Usinas de produção de concreto e de asfalto. | Pequeno |
+| Turismo | Complexos turísticos e de lazer, inclusive parques temáticos. | Pequeno |
 
-Beneficiamento de borracha natural, fabricação de câmara de ar, fabricação e recondicionamento de pneumáticos; fabricação de laminados e fios de borracha; fabricação de espuma de borracha e de artefatos de espuma de borracha, inclusive látex. Fabricação de laminados plásticos e fabricação de artefatos de material plástico.
+CAPÍTULO II - DOS CONTRIBUINTES E DOS RESPONSÁVEIS
 
-Indústria de Produtos de Matéria Plástica. Indústrias Diversas Usinas de produção de concreto e de asfalto. Turismo Complexos turísticos e de lazer, inclusive parques temáticos.
+Art. 84. Revogado
 
-Pequeno
+Nota: O art. 84 foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação original, efeitos até 30/12/09: "Art. 84. São contribuintes: "I - da taxa pelo exercício regular do poder de polícia as pessoas que estiverem sujeitas ao exercício regular deste poder por órgão estadual, conforme as hipóteses previstas no Anexo I desta Lei; II - da taxa de prestação de serviços da área do Poder Executivo quaisquer pessoas que requeiram ou se utilizem dos serviços constantes do Anexo II desta Lei; III - da taxa de prestação de serviços da área do Poder Judiciário: a) as pessoas que provoquem, requeiram ou se utilizem dos serviços indicados no Anexo III desta Lei; b) a parte contrária a pessoa isenta, quando vencida, quando celebrar acordo judicial ou reconhecer o pedido."
 
-Pequeno Pequeno Pequeno
+Art. 85. Revogado
 
-CAPÍTULO II DOS CONTRIBUINTES E DOS RESPONSÁVEIS
+Nota: O art. 85 foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação anterior dada ao parágrafo único tendo sido acrescentado ao art. 85 pela Lei nº 4.193, de 09/12/83, DOE de 10/12/83, efeitos de 01/01/84 a 30/12/09: "Parágrafo único. As empresas que exploram as linhas de transporte intermunicipal de passageiros ficam responsáveis, na condição de contribuinte substituto em lugar do usuário, pelo recolhimento da taxa de que trata o item 3.14 do Anexo I desta Lei." Redação original, efeitos até 30/12/09: "Art. 85. Além dos casos de responsabilidade previstos no Código Tributário Nacional, aplicáveis às taxas em geral, são responsáveis subsidiariamente pelo pagamento da taxa de prestação de serviços na área do Poder Judiciário: I - a parte vencida nos processos promovidos por pessoas não contempladas com isenção; II - os serventuários da Justiça nas hipóteses previstas no inciso II do artigo 91 desta Lei, pela ação ou omissão que derem causa."
 
-**Art. 84.** Revogado Nota: O art. 84 foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação original, efeitos até 30/12/09: "Art. 84. São contribuintes: "I - da taxa pelo exercício regular do poder de polícia as pessoas que estiverem sujeitas ao exercício regular deste poder por órgão estadual, conforme as hipóteses previstas no Anexo I desta Lei;
+CAPÍTULO III - DAS ISENÇÕES
 
-II - da taxa de prestação de serviços da área do Poder Executivo quaisquer pessoas que requeiram ou se utilizem dos serviços constantes do Anexo II desta Lei;
+Art. 86. Revogado
 
-III - da taxa de prestação de serviços da área do Poder Judiciário:
+Nota: O art. 86 foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação anterior dada à alínea "d", do inciso I do caput do art. 86 pela Lei nº 10.646, de 03/07/07, DOE de 04/07/07, efeitos de 01/07/07 a 30/12/09: "d) as empresas inscritas no cadastro de contribuintes do ICMS do Estado da Bahia, na condição de Microempresa e Empresa de Pequeno Porte;"
 
-a) as pessoas que provoquem, requeiram ou se utilizem dos serviços indicados no Anexo III desta Lei;
-
-b) a parte contrária a pessoa isenta, quando vencida, quando celebrar acordo judicial ou reconhecer o pedido."
-
-**Art. 85.** Revogado Nota: O art. 85 foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação anterior dada ao parágrafo único tendo sido acrescentado ao art. 85 pela Lei nº 4.193, de 09/12/83, DOE de 10/12/83, efeitos de 01/01/84 a 30/12/09: "Parágrafo único. As empresas que exploram as linhas de transporte intermunicipal de passageiros ficam responsáveis, na condição de contribuinte substituto em lugar do usuário, pelo recolhimento da taxa de que trata o item 3.14 do Anexo I desta Lei." Redação original, efeitos até 30/12/09: "Art. 85. Além dos casos de responsabilidade previstos no Código Tributário Nacional, aplicáveis às taxas em geral, são responsáveis subsidiariamente pelo pagamento da taxa de prestação de serviços na área do Poder Judiciário:
-
-I - a parte vencida nos processos promovidos por pessoas não contempladas com isenção;
-
-II - os serventuários da Justiça nas hipóteses previstas no inciso II do artigo 91 desta Lei, pela ação ou omissão que derem causa."
-
-CAPÍTULO III DAS ISENÇÕES
-
-**Art. 86.** Revogado Nota: O art. 86 foi revogado pela Lei nº 11.631, de 30/12/09, DOE de 31/12/09, efeitos a partir de 31/12/09. Redação anterior dada à alínea "d", do inciso I do caput do art. 86 pela Lei nº 10.646, de 03/07/07, DOE de 04/07/07, efeitos de 01/07/07 a 30/12/09: "d) as empresas inscritas no cadastro de contribuintes do ICMS do Estado da Bahia, na condição de Microempresa e Empresa de Pequeno Porte;" legest_1981_3956_codtribbahia_texto
+legest_1981_3956_codtribbahia_texto
 
 Redação anterior dada às alínea abaixo, tendo sido acrescentadas ao inciso II do art. 86 pela Lei nº 9.832, de 05/12/05, DOE de 06/12/99, efeitos 05/03/06 a 30/12/09: "g) a expedição da 1ª (primeira) via da Cédula de Identidade;
 

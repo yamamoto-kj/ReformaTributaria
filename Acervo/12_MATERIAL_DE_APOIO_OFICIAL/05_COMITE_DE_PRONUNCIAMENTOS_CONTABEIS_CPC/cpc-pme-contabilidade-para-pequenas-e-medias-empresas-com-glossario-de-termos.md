@@ -22,181 +22,71 @@ palavras_chave:
 
 # CPC PME - Contabilidade para Pequenas e Médias Empresas com Glossário de Termos
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO PME CONTABILIDADE PARA PEQUENAS E MÉDIAS EMPRESAS Correlação às Normas Internacionais de Contabilidade – The International Financial Reporting Standard for Small and Medium-sized Entities (IFRS for SMEs) Seção
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Sumário INTRODUÇÃO
+PRONUNCIAMENTO TÉCNICO PME
 
-Seção 1
+CONTABILIDADE PARA PEQUENAS E MÉDIAS EMPRESAS
 
-PEQUENAS E MÉDIAS EMPRESAS
+Correlação às Normas Internacionais de Contabilidade – The International Financial
 
-Seção 2
+Reporting Standard for Small and Medium-sized Entities (IFRS for SMEs)
 
-CONCEITOS E PRINCÍPIOS GERAIS
-
-Seção 3
-
-APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS
-
-Seção 4
-
-BALANÇO PATRIMONIAL
-
-Seção 5
-
-DEMONSTRAÇÃO DO RESULTADO E DEMONSTRAÇÃO DO RESULTADO ABRANGENTE
-
-Seção 6
-
-DEMONSTRAÇÃO DAS MUTAÇÕES DO PATRIMÔNIO LÍQUIDO E DEMONSTRAÇÃO DE LUCROS OU PREJUÍZOS ACUMULADOS
-
-Seção 7
-
-DEMONSTRAÇÃO DOS FLUXOS DE CAIXA
-
-Seção 8
-
-NOTAS EXPLICATIVAS ÀS DEMONSTRAÇÕES CONTÁBEIS
-
-Seção 9
-
-DEMONSTRAÇÕES CONSOLIDADAS E SEPARADAS
-
-Seção 10
-
-POLÍTICAS CONTÁBEIS, MUDANÇA DE ESTIMATIVA E RETIFICAÇÃO DE ERRO
-
-Seção 11
-
-INSTRUMENTOS FINANCEIROS BÁSICOS
-
-Seção 12
-
-OUTROS TÓPICOS SOBRE INSTRUMENTOS FINANCEIROS
-
-Seção 13
-
-ESTOQUES
-
-Seção 14
-
-INVESTIMENTO EM CONTROLADA E EM COLIGADA
-
-Seção 15
-
-INVESTIMENTO EM EMPREENDIMENTO CONTROLADO EM CONJUNTO (JOINT VENTURE)
-
-Seção 16
-
-PROPRIEDADE PARA INVESTIMENTO
-
-Seção 17
-
-ATIVO IMOBILIZADO
-
-Seção 18
-
-ATIVO INTANGÍVEL EXCETO ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL)
-
-Seção 19
-
-COMBINAÇÃO DE NEGÓCIOS E ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL)
-
-Seção 20
-
-OPERAÇÕES DE ARRENDAMENTO
-
-Seção 21
-
-PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES
-
-Apêndice
-
-Guia sobre reconhecimento e mensuração de provisão
-
-Seção 22
-
-PASSIVO E PATRIMÔNIO LÍQUIDO
-
-Apêndice
-
-Exemplos de tratamento contábil para o emissor de instrumento de dívida
+| Seção | Sumário |
+| --- | --- |
+|  | INTRODUÇÃO |
+| Seção 1 | PEQUENAS E MÉDIAS EMPRESAS |
+| Seção 2 | CONCEITOS E PRINCÍPIOS GERAIS |
+| Seção 3 | APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS |
+| Seção 4 | BALANÇO PATRIMONIAL |
+| Seção 5 | DEMONSTRAÇÃO DO RESULTADO E DEMONSTRAÇÃO DO RESULTADO ABRANGENTE |
+| Seção 6 | DEMONSTRAÇÃO DAS MUTAÇÕES DO PATRIMÔNIO LÍQUIDO E DEMONSTRAÇÃO DE LUCROS OU PREJUÍZOS ACUMULADOS |
+| Seção 7 | DEMONSTRAÇÃO DOS FLUXOS DE CAIXA |
+| Seção 8 | NOTAS EXPLICATIVAS ÀS DEMONSTRAÇÕES CONTÁBEIS |
+| Seção 9 | DEMONSTRAÇÕES CONSOLIDADAS E SEPARADAS |
+| Seção 10 | POLÍTICAS CONTÁBEIS, MUDANÇA DE ESTIMATIVA E RETIFICAÇÃO DE ERRO |
+| Seção 11 | INSTRUMENTOS FINANCEIROS BÁSICOS |
+| Seção 12 | OUTROS TÓPICOS SOBRE INSTRUMENTOS FINANCEIROS |
+| Seção 13 | ESTOQUES |
+| Seção 14 | INVESTIMENTO EM CONTROLADA E EM COLIGADA |
+| Seção 15 | INVESTIMENTO EM EMPREENDIMENTO CONTROLADO EM CONJUNTO (JOINT VENTURE) |
+| Seção 16 | PROPRIEDADE PARA INVESTIMENTO |
+| Seção 17 | ATIVO IMOBILIZADO |
+| Seção 18 | ATIVO INTANGÍVEL EXCETO ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL) |
+| Seção 19 | COMBINAÇÃO DE NEGÓCIOS E ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL) |
+| Seção 20 | OPERAÇÕES DE ARRENDAMENTO |
+| Seção 21 | PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES |
+| Apêndice | Guia sobre reconhecimento e mensuração de provisão |
+| Seção 22 | PASSIVO E PATRIMÔNIO LÍQUIDO |
+| Apêndice | Exemplos de tratamento contábil para o emissor de instrumento de dívida |
 
 CPC_PME_R1_rev 25
 
-conversível Seção 23
+|  | conversível |
+| --- | --- |
+| Seção 23 | RECEITAS |
+| Apêndice | Exemplos de reconhecimento de receita |
+| Seção 24 | SUBVENÇÃO GOVERNAMENTAL |
+| Seção 25 | CUSTOS DE EMPRÉSTIMOS |
+| Seção 26 | PAGAMENTO BASEADO EM AÇÕES |
+| Seção 27 | REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS |
+| Seção 28 | BENEFÍCIOS A EMPREGADOS |
+| Seção 29 | TRIBUTOS SOBRE O LUCRO |
+| Seção 30 | EFEITOS DAS MUDANÇAS NAS TAXAS DE CÂMBIO E CONVERSÃO DE DEMONSTRAÇÕES CONTÁBEIS |
+| Seção 31 | HIPERINFLAÇÃO |
+| Seção 32 | EVENTO SUBSEQUENTE |
+| Seção 33 | DIVULGAÇÃO SOBRE PARTES RELACIONADAS |
+| Seção 34 | ATIVIDADES ESPECIALIZADAS |
+| Seção 35 | ADOÇÃO INICIAL DESTE PRONUNCIAMENTO |
+|  | GLOSSÁRIO DE TERMOS |
 
-RECEITAS
+O Pronunciamento Técnico PME Contabilidade para Pequenas e Médias Empresas (Contabilidade para PMEs) é apresentado nas Seções de 1 a 35.
 
-Apêndice
+Introdução
 
-Exemplos de reconhecimento de receita
+P1 O Comitê de Pronunciamentos Contábeis (CPC) alcança seus objetivos primariamente por meio do desenvolvimento e publicação dos seus Pronunciamentos Técnicos, Interpretações e Orientações de forma convergente com as Normas Internacionais de Contabilidade emitidas pelo IASB e promoção do uso desses documentos em demonstrações contábeis para fins gerais no Brasil e outros relatórios financeiros. Outros relatórios financeiros compreendem informações fornecidas fora das demonstrações contábeis que auxiliam na interpretação do conjunto completo de demonstrações contábeis ou melhoram a capacidade do usuário de tomar decisões econômicas eficientes. P2 Os Pronunciamentos, Interpretações e Orientações definem as exigências de reconhecimento, mensuração, apresentação e divulgação relacionados a transações e outros eventos e condições que são importantes em demonstrações contábeis para fins gerais. Elas também podem definir as exigências para transações, eventos e condições que surgem principalmente em segmentos específicos. São baseadas no Pronunciamento Conceitual Básico – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, que aborda os conceitos subjacentes à informação apresentada em demonstrações contábeis para fins gerais. P2 Os Pronunciamentos, Interpretações e Orientações definem as exigências de reconhecimento, mensuração, apresentação e divulgação relacionados a transações e outros eventos e condições que são importantes em demonstrações contábeis para fins gerais. Eles também podem definir as exigências para transações, eventos e condições que surgem principalmente em segmentos específicos. São baseados no Pronunciamento Conceitual Básico – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, que aborda os conceitos subjacentes à informação apresentada em
 
-Seção 24
-
-SUBVENÇÃO GOVERNAMENTAL
-
-Seção 25
-
-CUSTOS DE EMPRÉSTIMOS
-
-Seção 26
-
-PAGAMENTO BASEADO EM AÇÕES
-
-Seção 27
-
-REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS
-
-Seção 28
-
-BENEFÍCIOS A EMPREGADOS
-
-Seção 29
-
-TRIBUTOS SOBRE O LUCRO
-
-Seção 30
-
-EFEITOS DAS MUDANÇAS NAS TAXAS DE CÂMBIO E CONVERSÃO DE DEMONSTRAÇÕES CONTÁBEIS
-
-Seção 31
-
-HIPERINFLAÇÃO
-
-Seção 32
-
-EVENTO SUBSEQUENTE
-
-Seção 33
-
-DIVULGAÇÃO SOBRE PARTES RELACIONADAS
-
-Seção 34
-
-ATIVIDADES ESPECIALIZADAS
-
-Seção 35
-
-ADOÇÃO INICIAL DESTE PRONUNCIAMENTO GLOSSÁRIO DE TERMOS
-
-O Pronunciamento Técnico PME Contabilidade para Pequenas (Contabilidade para PMEs) é apresentado nas Seções de 1 a 35.
-
-Médias
-
-Empresas
-
-Introdução P1
-
-O Comitê de Pronunciamentos Contábeis (CPC) alcança seus objetivos primariamente por meio do desenvolvimento e publicação dos seus Pronunciamentos Técnicos, Interpretações e Orientações de forma convergente com as Normas Internacionais de Contabilidade emitidas pelo IASB e promoção do uso desses documentos em demonstrações contábeis para fins gerais no Brasil e outros relatórios financeiros. Outros relatórios financeiros compreendem informações fornecidas fora das demonstrações contábeis que auxiliam na interpretação do conjunto completo de demonstrações contábeis ou melhoram a capacidade do usuário de tomar decisões econômicas eficientes.
-
-P2
-
-Os Pronunciamentos, Interpretações e Orientações definem as exigências de reconhecimento, mensuração, apresentação e divulgação relacionados a transações e outros eventos e condições que são importantes em demonstrações contábeis para fins gerais. Elas também podem definir as exigências para transações, eventos e condições que surgem principalmente em segmentos específicos. São baseadas no Pronunciamento Conceitual Básico – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, que aborda os conceitos subjacentes à informação apresentada em demonstrações contábeis para fins gerais.
-
-P2
-
-Os Pronunciamentos, Interpretações e Orientações definem as exigências de reconhecimento, mensuração, apresentação e divulgação relacionados a transações e outros eventos e condições que são importantes em demonstrações contábeis para fins gerais. Eles também podem definir as exigências para transações, eventos e condições que surgem principalmente em segmentos específicos. São baseados no Pronunciamento Conceitual Básico – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, que aborda os conceitos subjacentes à informação apresentada em CPC_PME_R1_rev 25
+CPC_PME_R1_rev 25
 
 demonstrações contábeis para fins gerais. (Alterado pela Revisão CPC 11) P3
 
@@ -724,11 +614,23 @@ preferenciais não resgatáveis devem ser mensurados conforme abaixo (os itens 1
 
 CPC_PME_R1_rev 25
 
-outros prêmios ou descontos durante a vida esperada do instrumento, exceto o seguinte. A entidade usa um período mais curto se esse for o período a que estão relacionadas as taxas, encargos financeiros pagos ou recebidos, custos de transação, prêmios ou descontos. É esse o caso quando a variável à qual tais taxas, encargos financeiros pagos ou recebidos, custos de transação, prêmios ou descontos estão relacionados são atualizados às taxas de mercado, antes do vencimento esperado do instrumento. Em tal caso, o período de amortização apropriado é o da próxima data de atualização. 11.19 Para os ativos e passivos financeiros de taxa variável, a nova estimativa periódica dos fluxos de caixa, a fim de refletir as mudanças nas taxas de juros de mercado, altera a taxa efetiva de juros. Se um ativo ou passivo financeiro de taxa variável é reconhecido, inicialmente, com base no valor igual ao principal recebível ou a pagar no vencimento, nova estimativa dos pagamentos de juros futuros normalmente não tem efeito significativo sobre o valor contábil do ativo ou passivo. 11.20 Se a entidade revisa suas estimativas de pagamentos ou recebimentos, ela ajusta o valor contábil do ativo ou passivo financeiro (ou grupo de instrumentos financeiros) para refletir os fluxos de caixa estimados, atuais e revisados. A entidade recalcula o valor contábil computando o valor presente dos fluxos de caixa futuros estimados com base na taxa efetiva de juros original dos instrumentos financeiros. A entidade reconhece o ajuste como rendimento ou despesa no resultado na data da revisão. Exemplo de determinação do custo amortizado para empréstimo de cinco anos, usando o método da taxa efetiva de juros No dia 1º de janeiro de 20X0, a entidade adquire um título por $ 900, incorrendo em $ 50 de custos da transação. Os juros no valor de $ 40 são recebidos anualmente, no final do período, nos próximos cinco anos (de 31 de dezembro de 20X0 a 31 de dezembro de 20X4). O título possui resgate obrigatório de $ 1.100 em 31 de dezembro de 20X4. Ano
+outros prêmios ou descontos durante a vida esperada do instrumento, exceto o seguinte. A entidade usa um período mais curto se esse for o período a que estão relacionadas as taxas, encargos financeiros pagos ou recebidos, custos de transação, prêmios ou descontos. É esse o caso quando a variável à qual tais taxas, encargos financeiros pagos ou recebidos, custos de transação, prêmios ou descontos estão relacionados são atualizados às taxas de mercado, antes do vencimento esperado do instrumento. Em tal caso, o período de amortização apropriado é o da próxima data de atualização. 11.19 Para os ativos e passivos financeiros de taxa variável, a nova estimativa periódica dos fluxos de caixa, a fim de refletir as mudanças nas taxas de juros de mercado, altera a taxa efetiva de juros. Se um ativo ou passivo financeiro de taxa variável é reconhecido, inicialmente, com base no valor igual ao principal recebível ou a pagar no vencimento, nova estimativa dos pagamentos de juros futuros normalmente não tem efeito significativo sobre o valor contábil do ativo ou passivo. 11.20 Se a entidade revisa suas estimativas de pagamentos ou recebimentos, ela ajusta o valor contábil do ativo ou passivo financeiro (ou grupo de instrumentos financeiros) para refletir os fluxos de caixa estimados, atuais e revisados. A entidade recalcula o valor contábil computando o valor presente dos fluxos de caixa futuros estimados com base na taxa efetiva de juros original dos instrumentos financeiros. A entidade reconhece o ajuste como rendimento ou despesa no resultado na data da revisão. Exemplo de determinação do custo amortizado para empréstimo de cinco anos, usando o método da taxa efetiva de juros No dia 1º de janeiro de 20X0, a entidade adquire um título por $ 900, incorrendo em $ 50 de custos da transação. Os juros no valor de $ 40 são recebidos anualmente, no final do período, nos próximos cinco anos (de 31 de dezembro de 20X0 a 31 de dezembro de 20X4). O título possui resgate obrigatório de $ 1.100 em 31 de dezembro de 20X4.
 
-Valor contábil no início do exercício $ 950,00 976,11 1.004,03 1.033,89 1.065,83
+| Ano | Valor contábil | Rendimento |  | Fluxo de | Valor contábil no |
+| --- | --- | --- | --- | --- | --- |
+|  | no início do | de juros a |  | entrada de | fim do exercício |
+|  | exercício | 6,9583%* |  | caixa |  |
+|  | $ |  | $ | $ | $ |
+| 20X0 | 950,00 |  | 66,10 | (40,00) | 976,11 |
+| 20X1 | 976,11 |  | 67,92 | (40,00) | 1.004,03 |
+| 20X2 | 1.004,03 |  | 69,86 | (40,00) | 1.033,89 |
+| 20X3 | 1.033,89 |  | 71,94 | (40,00) | 1.065,83 |
+| 20X4 | 1.065,83 |  | 74,16 | (40,00) | 1.100,00 |
+|  |  |  |  | (1.100,00) | 0 |
 
-Rendimento Fluxo de Valor contábil no de juros a entrada de fim do exercício 6,9583%* caixa $ $ $ 20X0 66,10 (40,00) 976,11 20X1 67,92 (40,00) 1.004,03 20X2 69,86 (40,00) 1.033,89 20X3 71,94 (40,00) 1.065,83 20X4 74,16 (40,00) 1.100,00 (1.100,00) 0 * A taxa efetiva de juros de 6,9583% é a taxa que desconta os fluxos de caixa esperados, em relação ao título, sobre o valor contábil inicial: $ 40/(1.069583)1 + $ 40/(1.069583)2 + $ 40/(1.069583)3 + $ 40/(1.069583)4 + 1,140/(1.069583)5 = $ 950 Valor recuperável de instrumentos financeiros, mensurado com base no custo ou custo amortizado Reconhecimento 11.21 No final de cada período de divulgação, a entidade avalia a existência de evidências objetivas quanto ao valor recuperável dos ativos financeiros avaliados com base no custo ou custo amortizado. Se houver, a entidade reconhece, imediatamente, uma redução no valor recuperável no resultado. 11.22 As evidências objetivas de que um ativo financeiro, ou grupo de ativos, sofreu redução no CPC_PME_R1_rev 25
+* A taxa efetiva de juros de 6,9583% é a taxa que desconta os fluxos de caixa esperados, em relação ao título, sobre o valor contábil inicial: $ 40/(1.069583)1 + $ 40/(1.069583)2 + $ 40/(1.069583)3 + $ 40/(1.069583)4 + 1,140/(1.069583)5 = $ 950 Valor recuperável de instrumentos financeiros, mensurado com base no custo ou custo amortizado Reconhecimento 11.21 No final de cada período de divulgação, a entidade avalia a existência de evidências objetivas quanto ao valor recuperável dos ativos financeiros avaliados com base no custo ou custo amortizado. Se houver, a entidade reconhece, imediatamente, uma redução no valor recuperável no resultado. 11.22 As evidências objetivas de que um ativo financeiro, ou grupo de ativos, sofreu redução no
+
+CPC_PME_R1_rev 25
 
 valor recuperável inclui dados observáveis que chamam a atenção do titular do ativo em relação aos seguintes eventos de perda: (a) dificuldade financeira significativa do emissor ou devedor; (b) quebra de contrato, como não pagamento ou inadimplência em relação ao pagamento dos juros ou do principal; (c) o credor, por razões econômicas ou legais relacionadas à dificuldade financeira do devedor, concede a este algo que, em outro caso, nem consideraria; (d) tornou-se provável que o devedor declare falência ou outra forma de reorganização financeira; (e) dados observáveis indicando que houve redução mensurável nos fluxos de caixa futuros estimados de grupo de ativos financeiros desde seu reconhecimento inicial, mesmo que essa redução ainda não possa ser identificada em relação aos ativos financeiros do grupo, individualmente, tais como condições econômicas negativas, locais ou nacionais, ou mudanças negativas nas condições do setor. 11.23 Outros fatores também podem ser evidências de redução no valor recuperável, incluindo mudanças significativas, com efeitos negativos que tiveram lugar no ambiente tecnológico, mercadológico, econômico ou legal em que o emissor opere. 11.24 A entidade avalia os seguintes ativos financeiros individualmente quanto ao seu valor recuperável: (a) todos os instrumentos patrimoniais, independentemente de sua importância; e (b) outros ativos financeiros que são, individualmente, significativos. A entidade avalia outros ativos financeiros quanto ao seu valor recuperável, individualmente ou em grupo, com base em características de risco de crédito semelhantes. Mensuração 11.25 A entidade mede uma perda no valor recuperável com base nos seguintes instrumentos avaliados ao custo ou custo amortizado, como segue: (a) para instrumento avaliado pelo custo amortizado que satisfaça as condições do item 11.14(a), a perda no valor recuperável é a diferença entre o valor contábil do ativo e o valor presente dos fluxos de caixa estimados, descontados pela taxa efetiva de juros original do ativo. Se tal instrumento financeiro tem taxa de juros variável, a taxa de desconto para avaliar qualquer perda no valor recuperável é a taxa de juros corrente efetiva determinada no contrato; (b) para instrumento avaliado com base no custo menos redução no valor recuperável, segundo o item 11.14(b) e (c)(ii), a perda no valor recuperável é a diferença entre o valor contábil do ativo e a melhor estimativa (que necessariamente será uma aproximação) do valor (que pode ser nulo) que a entidade receberia pelo ativo se o vendesse na data de divulgação. Reversão 11.26 Se, no exercício subsequente, a perda no valor recuperável diminui, e essa diminuição puder ser relacionada objetivamente a um evento que ocorreu após o reconhecimento dessa perda (como melhora na classificação de crédito do devedor), a entidade reverte a perda reconhecida anteriormente, seja diretamente ou pelo ajuste de conta de provisão. A reversão não resulta em valor contábil do ativo financeiro (líquido de qualquer conta de provisão) que exceda o valor contábil que seria contabilizado caso a perda no valor recuperável não tivesse sido reconhecida. A entidade reconhece, imediatamente, o valor da reversão no resultado. Valor justo 11.27 O item 11.14(c)(i) exige que o investimento em ações ordinárias ou ações preferenciais seja avaliado com base no valor justo se esse valor puder ser avaliado de modo confiável. A CPC_PME_R1_rev 25
 
@@ -938,31 +840,32 @@ Apêndice da Seção 21 Guia sobre reconhecimento e mensuração de provisão Es
 
 Obrigação presente, como resultado de evento passado que gera obrigação — Não existe evento passado que obrigue a entidade a desembolsar recursos. Conclusão — A entidade não reconhece provisão para perdas operacionais futuras. As perdas futuras esperadas não atendem à definição de um passivo. A expectativa de perdas operacionais futuras pode ser um indicador de que um ou mais ativos estão desvalorizados — ver Seção 27 – Redução ao Valor Recuperável de Ativos. Exemplo 2 – Contrato oneroso Contrato oneroso é um contrato em que os custos inevitáveis para atender às obrigações previstas no contrato excedem os benefícios econômicos esperados a serem recebidos previstos no mesmo. Os custos inevitáveis previstos em contrato refletem o menor custo líquido de saída desse contrato, que é o menor entre os custos de atendê-lo e quaisquer remunerações ou penalidades provenientes do seu não cumprimento. Por exemplo, a entidade pode ser exigida contratualmente, sob arrendamento operacional, a realizar pagamentos para arrendar um ativo que não tenha mais qualquer utilização. Obrigação presente como resultado de evento passado que gera obrigação – A entidade é exigida contratualmente a desembolsar recursos para os quais ela não recebe benefícios proporcionais. Conclusão – Se a entidade possui um contrato que seja oneroso, a entidade reconhece e mensura a obrigação presente prevista no contrato como uma provisão. Exemplo 3 – Reestruturação Reestruturação é um programa que é planejado e controlado pela administração e que altera materialmente o escopo de um negócio empreendido por entidade ou a maneira pela qual esse negócio é conduzido. Obrigação presente, como resultado de evento passado que gera obrigação – Uma obrigação não formalizada (não construtiva) para reestruturação surge apenas quando a entidade: (a) tem um plano formal detalhado para a reestruturação, que identifica pelo menos: (i) o negócio ou a parte do negócio envolvido; (ii) as principais localidades afetadas; (iii) o local, a função e o número aproximado de empregados que serão remunerados pelo término de seus serviços; (iv) os gastos que serão realizados; e (v) quando o plano será implementado; e (b) tenha gerado expectativa válida naqueles afetados de que conduzirá a reestruturação, por meio do início da implementação desse plano ou por meio da comunicação das suas características principais para os afetados pela reestruturação. Conclusão – A entidade reconhece uma provisão para os custos de reestruturação apenas quando, na data das demonstrações contábeis, tiver a obrigação legal ou não formalizada de conduzir a reestruturação. Exemplo 4 – Garantias Um fabricante fornece garantias no momento da venda para os compradores do seu produto. De acordo com os termos do contrato de venda, o fabricante se compromete a consertar, por reparo ou substituição, os defeitos do produto que se tornarem aparentes dentro de três anos a partir data da venda. De acordo com a sua experiência passada, é provável (ou seja, mais provável que sim do que não) que haverá algumas reclamações dentro das garantias. Obrigação presente, como resultado de evento passado que gera obrigação – O evento que gera CPC_PME_R1_rev 25
 
-a obrigação é a venda do produto com a garantia, que dá origem a uma obrigação legal. Saída de recursos envolvendo benefícios futuros na liquidação – Provável para as garantias como um todo. Conclusão – A entidade reconhece uma provisão pela melhor estimativa dos custos para consertos de produtos com garantia vendidos antes da data das demonstrações contábeis. Ilustração dos cálculos: Em 20X0, produtos são vendidos por $ 1.000.000. A experiência passada indica que 90% dos produtos vendidos não requerem reparos dentro da garantias; 6% dos produtos vendidos requerem reparos pequenos, que custam 30% do preço de venda; e 4% dos produtos vendidos requerem reparos maiores ou substituição, que custam 70% do preço de venda. Portanto os custos estimados de garantia são: $ 1.000.000 × 90% × 0 = $ 0 $ 1.000.000 × 6% × 30% = $ 18.000 $ 1.000.000 × 4% × 70% = $ 28.000 Total = $ 46.000 Os gastos com reparos e substituições dentro da garantia, para os produtos vendidos em 20X0 devem ser realizados 60% em 20X1, 30% em 20X2, e 10% em 20X3, em todos os casos ao final do período. Em razão dos fluxos de caixa estimados já refletirem as probabilidades de saídas de caixa, e assumindo que não haja quaisquer outros riscos ou incertezas que necessitem ser refletidos, para determinar o valor presente daqueles fluxos de caixa a entidade deve utilizar uma taxa de desconto “livre de risco” com base em títulos do governo com os mesmos períodos das saídas de caixa esperadas (6% para o títulos de um ano e 7% para o títulos de dois e três anos, como exemplo). O cálculo do valor presente, ao final de 20X0, dos fluxos de caixa estimados referentes às garantias para os produtos vendidos em 20X0, é o seguinte: Ano
+a obrigação é a venda do produto com a garantia, que dá origem a uma obrigação legal.
 
-1 2 3
+Saída de recursos envolvendo benefícios futuros na liquidação – Provável para as garantias como um todo.
 
-60% × $ 46.000 30% × $ 46.000 10% × $ 46.000
+Conclusão – A entidade reconhece uma provisão pela melhor estimativa dos custos para consertos de produtos com garantia vendidos antes da data das demonstrações contábeis.
 
-Pagamentos Taxa de de caixa desconto esperados ($) 27.600 6% 13.800
+Ilustração dos cálculos:
 
-7%
+Em 20X0, produtos são vendidos por $ 1.000.000. A experiência passada indica que 90% dos produtos vendidos não requerem reparos dentro da garantias; 6% dos produtos vendidos requerem reparos pequenos, que custam 30% do preço de venda; e 4% dos produtos vendidos requerem reparos maiores ou substituição, que custam 70% do preço de venda. Portanto os custos estimados de garantia são:
 
-4.600
+$ 1.000.000 × 90% × 0 = $ 0 $ 1.000.000 × 6% × 30% = $ 18.000 $ 1.000.000 × 4% × 70% = $ 28.000 Total = $ 46.000 Os gastos com reparos e substituições dentro da garantia, para os produtos vendidos em 20X0 devem ser realizados 60% em 20X1, 30% em 20X2, e 10% em 20X3, em todos os casos ao final do período. Em razão dos fluxos de caixa estimados já refletirem as probabilidades de saídas de caixa, e assumindo que não haja quaisquer outros riscos ou incertezas que necessitem ser refletidos, para determinar o valor presente daqueles fluxos de caixa a entidade deve utilizar uma taxa de desconto “livre de risco” com base em títulos do governo com os mesmos períodos das saídas de caixa esperadas (6% para o títulos de um ano e 7% para o títulos de dois e três anos, como exemplo). O cálculo do valor presente, ao final de 20X0, dos fluxos de caixa estimados referentes às garantias para os produtos vendidos em 20X0, é o seguinte:
 
-7%
+| Ano |  | Pagamentos de caixa esperados ($) | Taxa de desconto | Fator de desconto | Valor presente ($) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 60% × $ 46.000 | 27.600 | 6% | 0,9434 (6% para 1 ano) | 26.038 |
+| 2 | 30% × $ 46.000 | 13.800 | 7% | 0,8734 (7% para 2 anos) | 12.053 |
+| 3 | 10% × $ 46.000 | 4.600 | 7% | 0,8163 (7% para 3 anos) | 3.755 |
+| Total |  |  |  |  | 41.846 |
 
-Total
+A entidade irá reconhecer uma “provisão para garantia” de $ 41.846 ao final de 20X0 pelos produtos vendidos em 20X0. Exemplo 5 – Política de reembolso
 
-Fator de desconto
+Uma loja de varejo tem como política reembolsar compras de clientes insatisfeitos, embora não haja obrigação legal para isso. Sua política de efetuar reembolsos é amplamente conhecida.
 
-Valor presente ($)
+Obrigação presente como resultado de evento passado que gera obrigação – O evento que gera a obrigação é a venda do produto, que dá origem à obrigação não formalizada porque a conduta da loja criou uma expectativa válida nos seus clientes de que a loja irá reembolsar as compras.
 
-0,9434 (6% para 1 ano) 0,8734 (7% para 2 anos) 0,8163 (7% para 3 anos)
-
-26.038 12.053 3.755 41.846
-
-A entidade irá reconhecer uma “provisão para garantia” de $ 41.846 ao final de 20X0 pelos produtos vendidos em 20X0. Exemplo 5 – Política de reembolso Uma loja de varejo tem como política reembolsar compras de clientes insatisfeitos, embora não haja obrigação legal para isso. Sua política de efetuar reembolsos é amplamente conhecida. Obrigação presente como resultado de evento passado que gera obrigação – O evento que gera a obrigação é a venda do produto, que dá origem à obrigação não formalizada porque a conduta da loja criou uma expectativa válida nos seus clientes de que a loja irá reembolsar as compras. Saída de recursos envolvendo benefícios futuros na liquidação – Provável que certa proporção
+Saída de recursos envolvendo benefícios futuros na liquidação – Provável que certa proporção
 
 CPC_PME_R1_rev 25
 
@@ -998,67 +901,56 @@ CPC_PME_R1_rev 25
 
 entidade deve divulgar esse fato e os motivos pelos quais a mensuração confiável do valor justo implicaria custo ou esforço excessivo. (Incluído pela Revisão CPC 11)
 
-Apêndice da Seção 22 Exemplos de tratamento contábil para o emissor de instrumento de dívida conversível Este Apêndice acompanha, mas não é parte da Seção 22. Ele fornece direcionamentos para a aplicação das exigências dos itens 22.13 a 22.15. Em janeiro de 20X5, a entidade emite 500 títulos conversíveis. Os títulos são emitidos com o valor de face de $ 100 para cada título, com duração de 5 anos, sem custos de transação. O total de recebimentos pela emissão é de $ 50.000. Os juros são pagáveis, ao final de cada período, à taxa de juros anual de 4%. Cada título é conversível, pela opção do detentor, em 25 ações ordinárias em qualquer época até o vencimento. No momento em que os títulos são emitidos, a taxa de juros de mercado para uma dívida similar, que não tenha a opção de conversão, é de 6% ao ano. No momento da emissão do instrumento, o componente de passivo necessita ser avaliado primeiro, e a diferença entre o total de recebimento da emissão (que é o valor justo do instrumento na sua totalidade) e o valor justo do componente de passivo, é atribuída ao componente de patrimônio líquido. O valor justo do componente de passivo é calculado por meio da determinação de seu valor presente, utilizando a taxa de desconto de 6%. Os cálculos e os lançamentos contábeis são apresentados a seguir:
+Apêndice da Seção 22
 
-Recebimentos pela emissão do títulos (A) Valor presente do principal ao final de cinco anos (ver os cálculos abaixo) Valor presente dos juros a pagar anualmente, ao final do período, ao longo dos cinco anos Valor presente do passivo, que é o valor justo do componente passivo (B) Residual, que é o valor justo do componente de patrimônio líquido (A) – (B)
+Exemplos de tratamento contábil para o emissor de instrumento de dívida conversível Este Apêndice acompanha, mas não é parte da Seção 22. Ele fornece direcionamentos para a aplicação das exigências dos itens 22.13 a 22.15. Em janeiro de 20X5, a entidade emite 500 títulos conversíveis. Os títulos são emitidos com o valor de face de $ 100 para cada título, com duração de 5 anos, sem custos de transação. O total de recebimentos pela emissão é de $ 50.000. Os juros são pagáveis, ao final de cada período, à taxa de juros anual de 4%. Cada título é conversível, pela opção do detentor, em 25 ações ordinárias em qualquer época até o vencimento. No momento em que os títulos são emitidos, a taxa de juros de mercado para uma dívida similar, que não tenha a opção de conversão, é de 6% ao ano. No momento da emissão do instrumento, o componente de passivo necessita ser avaliado primeiro, e a diferença entre o total de recebimento da emissão (que é o valor justo do instrumento na sua totalidade) e o valor justo do componente de passivo, é atribuída ao componente de patrimônio líquido. O valor justo do componente de passivo é calculado por meio da determinação de seu valor presente, utilizando a taxa de desconto de 6%. Os cálculos e os lançamentos contábeis são apresentados a seguir:
 
-$ 50.000 37.363 8.425 45.788 4.212
+|  | $ |
+| --- | --- |
+| Recebimentos pela emissão do títulos (A) | 50.000 |
+| Valor presente do principal ao final de cinco anos (ver os cálculos abaixo) | 37.363 |
+| Valor presente dos juros a pagar anualmente, ao final do período, ao longo dos cinco anos | 8.425 |
+| Valor presente do passivo, que é o valor justo do componente passivo (B) | 45.788 |
+| Residual, que é o valor justo do componente de patrimônio líquido (A) – (B) | 4.212 |
 
-O emissor dos títulos faz os seguintes lançamentos contábeis em 1º de janeiro de 2005: D – Caixa
+O emissor dos títulos faz os seguintes lançamentos contábeis em 1º de janeiro de 2005: D – Caixa $ 50.000 C – Passivo Financeiro – Títulos conversíveis $ 45.788 C – Patrimônio Líquido $ 4.212 Após a emissão, o emissor irá amortizar o desconto na emissão dos títulos de acordo com a seguinte tabela:
 
-C – Passivo Financeiro – Títulos conversíveis
-
-C – Patrimônio Líquido
-
-$ 50.000 $ 45.788 $ 4.212
-
-Após a emissão, o emissor irá amortizar o desconto na emissão dos títulos de acordo com a seguinte tabela: (a) Pagament o de juros ($)
-
-1/1/20X5 31/12/20X5 31/12/20X6 31/12/20X7 31/12/20X8 31/12/20X9
-
-2.000 2.000 2.000 2.000 2.000
-
-(b) Total da despesa de juros ($) = 6% x (e)
-
-(c) Amortizaçã o do desconto da emissão do títulos ($) = (b) – (a)
-
-2.747 2.792 2.840 2.890 2.943
-
-747 792 840 890 943
-
-(d) Desconto da emissão dos títulos ($) = (d) – (c) 4.212 3.465 2.673 1.833 943 0
-
-(e) Passivo líquido ($) = 50.000 – (d)
-
-45.788 46.535 47.327 48.167 49.057 50.000
+|  | (a) Pagament o de juros ($) | (b) Total da despesa de juros ($) = 6% x (e) | (c) Amortizaçã o do desconto da emissão do títulos ($) = (b) – (a) | (d) Desconto da emissão dos títulos ($) = (d) – (c) | (e) Passivo líquido ($) = 50.000 – (d) |
+| --- | --- | --- | --- | --- | --- |
+| 1/1/20X5 |  |  |  | 4.212 | 45.788 |
+| 31/12/20X5 | 2.000 | 2.747 | 747 | 3.465 | 46.535 |
+| 31/12/20X6 | 2.000 | 2.792 | 792 | 2.673 | 47.327 |
+| 31/12/20X7 | 2.000 | 2.840 | 840 | 1.833 | 48.167 |
+| 31/12/20X8 | 2.000 | 2.890 | 890 | 943 | 49.057 |
+| 31/12/20X9 | 2.000 | 2.943 | 943 | 0 | 50.000 |
 
 CPC_PME_R1_rev 25
 
-Totais
+| Totais | 10.000 | 14.212 | 4.212 |  |  |
+| --- | --- | --- | --- | --- | --- |
 
-10.000
+Ao final de 20X5, o emissor faria o seguinte lançamento contábil: D – Despesa de juros $ 2.747 C – Desconto na emissão do títulos $ 747 C – Caixa $ 2.000 Cálculos Valor presente do principal de $ 50.000 à taxa de 6%. 50.000/(1,06)^5 = $ 37.363 Valor presente dos juros anuais de $ 2.000 (=50.000 × 4%) pagáveis ao final de cada um dos cinco anos Os pagamento de juros anuais de $ 2.000 são uma anuidade – uma série de fluxos de caixa com um número limitado (n) de pagamento periódicos (PMT), recebíveis nas datas 1 até n. Para calcular o valor presente dessa anuidade, os pagamentos futuros são descontados pela taxa de juros periódica (i) utilizando a seguinte fórmula: PV = (PMT/i) × [1 – [(1/1+ i)^n] Portanto, o valor presente dos pagamentos de juros anuais de $ 2.000 é ($ 2.000/0,06) × [1 – [(1/1,06)^5] = $ 8.425 Isso é equivalente a soma dos valores presentes de cinco pagamentos individuas de 2.000, conforme a tabela a seguir:
 
-14.212
-
-4.212
-
-Ao final de 20X5, o emissor faria o seguinte lançamento contábil: D – Despesa de juros $ 2.747
-
-C – Desconto na emissão do títulos
-
-C – Caixa
-
-$ 747 $ 2.000
-
-Cálculos Valor presente do principal de $ 50.000 à taxa de 6%. 50.000/(1,06)^5 = $ 37.363 Valor presente dos juros anuais de $ 2.000 (=50.000 × 4%) pagáveis ao final de cada um dos cinco anos Os pagamento de juros anuais de $ 2.000 são uma anuidade – uma série de fluxos de caixa com um número limitado (n) de pagamento periódicos (PMT), recebíveis nas datas 1 até n. Para calcular o valor presente dessa anuidade, os pagamentos futuros são descontados pela taxa de juros periódica (i) utilizando a seguinte fórmula: PV = (PMT/i) × [1 – [(1/1+ i)^n] Portanto, o valor presente dos pagamentos de juros anuais de $ 2.000 é ($ 2.000/0,06) × [1 – [(1/1,06)^5] = $ 8.425 Isso é equivalente a soma dos valores presentes de cinco pagamentos individuas de 2.000, conforme a tabela a seguir:
-
-Valor presente do pagamento de juros - Dezembro de 20X5 = 2,000/1,06 Valor presente do pagamento de juros - Dezembro de 20X6 = 2,000/1,06^2 Valor presente do pagamento de juros - Dezembro de 20X7 = 2,000/1,06^3 Valor presente do pagamento de juros - Dezembro de 20X8 = 2,000/1,06^4 Valor presente do pagamento de juros - Dezembro de 20X9 = 2,000/1,06^5 Total
-
-$ 1.887 1.780 1.679 1.584 1.495 8.425
+|  | $ |
+| --- | --- |
+| Valor presente do pagamento de juros - Dezembro de 20X5 = 2,000/1,06 | 1.887 |
+| Valor presente do pagamento de juros - Dezembro de 20X6 = 2,000/1,06^2 | 1.780 |
+| Valor presente do pagamento de juros - Dezembro de 20X7 = 2,000/1,06^3 | 1.679 |
+| Valor presente do pagamento de juros - Dezembro de 20X8 = 2,000/1,06^4 | 1.584 |
+| Valor presente do pagamento de juros - Dezembro de 20X9 = 2,000/1,06^5 | 1.495 |
+| Total | 8.425 |
 
 Além disso, outra maneira de realizar este cálculo é por meio da utilização de tabela de valor presente de uma anuidade ordinária, paga ao final do período, por cinco períodos, a uma taxa de 6% ao período. (Tais tabelas podem ser facilmente encontradas na internet). O fator de valor presente é 4,2124. Ao se multiplicar este fator pelo pagamento anual de $ 2.000, encontra-se o valor presente de $ 8.425.
 
-Seção 23 Receitas Alcance desta seção 23.1 Esta seção deve ser aplicada na contabilização de receitas originadas das seguintes transações e eventos: (a) venda de produtos (sejam produzidos pela empresa com o propósito de venda ou comprados para revenda); (b) prestação de serviços; (c) contratos de construção nos quais a empresa é o empreiteiro; (d) uso por outros dos ativos da empresa rendendo juros, royalties ou dividendos (ou outra forma de distribuição de resultado).
+Seção 23
+
+Receitas Alcance desta seção
+
+23.1 Esta seção deve ser aplicada na contabilização de receitas originadas das seguintes transações e eventos: (a) venda de produtos (sejam produzidos pela empresa com o propósito de venda ou
+
+comprados para revenda); (b) prestação de serviços; (c) contratos de construção nos quais a empresa é o empreiteiro; (d) uso por outros dos ativos da empresa rendendo juros, royalties ou dividendos (ou outra
+
+forma de distribuição de resultado).
 
 CPC_PME_R1_rev 25
 

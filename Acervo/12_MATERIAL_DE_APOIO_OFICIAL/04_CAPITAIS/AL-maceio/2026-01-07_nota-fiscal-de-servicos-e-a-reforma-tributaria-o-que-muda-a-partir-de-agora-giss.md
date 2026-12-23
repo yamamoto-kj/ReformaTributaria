@@ -75,6 +75,18 @@ o serviço que mais se adeque ao que foi efetivamente prestado. Os
 demais campos (CST, Classificação Tributária e Código Indicador da
 Operação) são preenchidos automaticamente.
 
+<!-- figura 2f1fd4fd3ff9 -->
+
+> **[Figura, página 2, descrita em texto a partir da imagem]**
+>
+> Tela: Emitir NFS-e, etapa 1 (Serviço Prestado)
+>
+> Etapas: 1 Serviço Prestado (destaque azul), 2 Local da Prestação, 3 Deduções, 4 Resumo.
+>
+> "Informe os dados referente a Prestação de Serviço": Data Prestação do Serviço (05/01/2026); Serviço / Atividade (destaque azul; "17.01 / 8211300 - serviços combinados de escritório e apoio administrativo"); caixa "Exportação"; `NBS *` (destaque azul, com seta; "1.1303.10.00 - Serviços de consultoria tributária para pessoas jurídicas"); destaques vermelhos: `Código Indicador da Operação *` ("100301 - Local do domicílio principal do adquirente (3)"), `Código de Situação Tributária - CST-IBS/CBS *` ("000 - Tributação integral"), `Classificação Tributária *` ("000001 - Situações tributadas integralmente pelo IBS e CBS.").
+>
+> "Dados do Tomador de Serviço": busca "Pesquisar por CPF/CNPJ, Insc Municipal, Razão Social ou Identificador do Contribuinte", botão `Pesquisar`. "Valores": Valor do Serviço (R$), Outras Retenções (R$), Desconto Condicionado (R$), todos 0,00.
+
 <!-- página 3 -->
 SECRETARIA MUNICIPAL
 DE FAZENDA

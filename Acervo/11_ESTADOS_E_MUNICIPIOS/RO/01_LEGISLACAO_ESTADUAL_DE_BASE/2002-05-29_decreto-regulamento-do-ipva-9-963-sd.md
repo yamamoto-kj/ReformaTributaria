@@ -1268,61 +1268,23 @@ _______________________________________________ assinatura e carimbo funcional d
 
 38
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
+GOVERNO DO ESTADO DE RONDÔNIA
 
-ANEXO III TABELA DE CONVERSÃO DO ALFABETO EM NÚMEROS PARA USO EM DAREs DE IPVA - 1º EMPLACAMENTO
+GOVERNADORIA
 
-A 01
+ANEXO III
 
-B 02
+TABELA DE CONVERSÃO DO ALFABETO EM NÚMEROS
 
-C 03
+PARA USO EM DAREs DE IPVA - 1º EMPLACAMENTO
 
-D 04
+| A | B | C | D | E | F | G | H | I | J | K | L | M |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | 02 | 03 | 04 | 05 | 06 | 07 | 08 | 09 | 10 | 11 | 12 | 13 |
 
-E 05
-
-F 06
-
-G 07
-
-H 08
-
-I 09
-
-J 10
-
-K 11
-
-L 12
-
-M 13
-
-N 14
-
-O 15
-
-P 16
-
-Q 17
-
-R 18
-
-S 19
-
-T 20
-
-U 21
-
-V 22
-
-W 23
-
-X 24
-
-Y 25
-
-Z 26
+| N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 |
 
 39
 

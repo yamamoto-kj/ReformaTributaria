@@ -22,71 +22,39 @@ palavras_chave:
 
 # CPC 31 - Ativo Não Circulante Mantido para Venda e Operação Descontinuada
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 31 Ativo Não Circulante Mantido para Venda e Operação Descontinuada Correlação às Normas Internacionais de Contabilidade – IFRS 5 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 31
+
+Ativo Não Circulante Mantido para Venda e Operação Descontinuada
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 5 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 5B |
+| CLASSIFICAÇÃO DE ATIVO NÃO CIRCULANTE COMO MANTIDO PARA VENDA | 6 – 14 |
+| Ativo não circulante a ser baixado | 13 – 14 |
+| MENSURAÇÃO DE ATIVO NÃO CIRCULANTE CLASSIFICADO COMO MANTIDO PARA VENDA | 15 – 29 |
+| Mensuração de ativo não circulante mantido para venda | 15 – 19 |
+| Reconhecimento de perda por redução ao valor recuperável e reversão | 20 – 25 |
+| Alteração em plano de venda | 26 – 29 |
+| APRESENTAÇÃO E DIVULGAÇÃO | 30 – 42 |
+| Apresentação de operação descontinuada | 31 – 36A |
+| Ganho ou perda relacionada com operação em continuidade | 37 |
+| Apresentação de ativo não circulante classificado como mantido para venda | 38 – 40 |
+| Divulgações adicionais | 41 – 42 |
+| DISPOSIÇÃO TRANSITÓRIA | 43 |
+| APÊNDICE A – Definição de termos |  |
+| APÊNDICE B – Suplemento de aplicação |  |
+| APÊNDICE C – Guia de implementação |  |
 
-Item
+Objetivo
 
-OBJETIVO
-
-ALCANCE
-
-2 – 5B
-
-CLASSIFICAÇÃO DE ATIVO NÃO CIRCULANTE COMO MANTIDO PARA VENDA
-
-6 – 14
-
-Ativo não circulante a ser baixado
-
-13 – 14
-
-MENSURAÇÃO DE ATIVO NÃO CIRCULANTE CLASSIFICADO COMO MANTIDO PARA VENDA
-
-15 – 29
-
-Mensuração de ativo não circulante mantido para venda
-
-15 – 19
-
-Reconhecimento de perda por redução ao valor recuperável e reversão
-
-20 – 25
-
-Alteração em plano de venda
-
-26 – 29
-
-APRESENTAÇÃO E DIVULGAÇÃO
-
-30 – 42
-
-Apresentação de operação descontinuada
-
-31 – 36A
-
-Ganho ou perda relacionada com operação em continuidade
-
-37
-
-Apresentação de ativo não circulante classificado como mantido para venda
-
-38 – 40
-
-Divulgações adicionais
-
-41 – 42
-
-DISPOSIÇÃO TRANSITÓRIA
-
-43
-
-APÊNDICE A – Definição de termos APÊNDICE B – Suplemento de aplicação APÊNDICE C – Guia de implementação
-
-Objetivo CPC_31_rev 21
+CPC_31_rev 21
 
 1.
 
@@ -532,61 +500,43 @@ Atribuível a: 20
 
 CPC_31
 
-(em milhares de $)
-
-20X2
-
-20X1
-
-Lucro do período proveniente de operações em continuidade
-
-Lucro do período proveniente de operações descontinuadas
-
-Lucro do período atribuível a proprietários da controladora
-
-Lucro do período proveniente de operações em continuidade
-
-Lucro do período proveniente de operações descontinuadas
-
-Lucro do período atribuível a participações não controladores
+(em milhares de $) 20X2 20X1
 
 Proprietários da controladora
 
+Lucro do período proveniente de operações em continuidade X X
+
+Lucro do período proveniente de operações descontinuadas X X
+
+Lucro do período atribuível a proprietários da controladora X X
+
 Participações de não controladores
+
+Lucro do período proveniente de operações em continuidade X X
+
+Lucro do período proveniente de operações descontinuadas X X
+
+Lucro do período atribuível a participações não controladores X X
+
+X X
 
 (a) A análise necessária seria dada nas notas explicativas.
 
-Apresentação de ativos não circulantes ou grupos de ativos classificados como mantidos para venda O item 38 do Pronunciamento exige que a entidade apresente um ativo não circulante classificado como mantido para venda e os ativos de grupo de ativos classificados como mantidos para venda separadamente de outros ativos, no balanço patrimonial. Os passivos de grupo de ativos classificados como mantidos para venda também são apresentados separadamente de outros passivos no balanço. Esses ativos e passivos não são compensados e apresentados como um único valor. O exemplo 12 ilustra esses requisitos. Exemplo 12 No final de 20X5, a entidade decide alienar parte de seus ativos (e diretamente passivos associados). A alienação, que atende aos critérios dos itens 7 e 8 para ser classificada como mantida para venda, assume a forma de dois grupos de alienação, conforme abaixo: Valor contábil após a classificação como mantido para venda
+Apresentação de ativos não circulantes ou grupos de ativos classificados como mantidos para venda O item 38 do Pronunciamento exige que a entidade apresente um ativo não circulante classificado como mantido para venda e os ativos de grupo de ativos classificados como mantidos para venda separadamente de outros ativos, no balanço patrimonial. Os passivos de grupo de ativos classificados como mantidos para venda também são apresentados separadamente de outros passivos no balanço. Esses ativos e passivos não são compensados e apresentados como um único valor. O exemplo 12 ilustra esses requisitos.
 
-Grupo de ativos I:
+Exemplo 12 No final de 20X5, a entidade decide alienar parte de seus ativos (e diretamente passivos associados). A alienação, que atende aos critérios dos itens 7 e 8 para ser classificada como mantida para venda, assume a forma de dois grupos de alienação, conforme abaixo:
 
-Grupo de ativos II:
-
-4.900
-
-1.700
-
-Ativo financeiro
-
-1.400(a)
-
-Passivos
-
-(2.400)
-
-(900)
-
-Valor contábil líquido do grupo de ativos
-
-3.900
-
-800
-
-Imobilizado
-
-21
+|  | Valor contábil após a classificação como mantido para venda |  |
+| --- | --- | --- |
+|  | Grupo de ativos I: $ | Grupo de ativos II: $ |
+| Imobilizado | 4.900 | 1.700 |
+| Ativo financeiro | 1.400(a) | – |
+| Passivos | (2.400) | (900) |
+| Valor contábil líquido do grupo de ativos | 3.900 | 800 |
 
 CPC_31
+
+21
 
 (a) o valor de $ 400 relativo a esses ativos foi reconhecido em outros resultados abrangentes e acumulado no patrimônio líquido. A apresentação no balanço da entidade dos grupos de ativos classificados como mantidos para venda pode ser mostrada conforme a seguir: 20X5
 

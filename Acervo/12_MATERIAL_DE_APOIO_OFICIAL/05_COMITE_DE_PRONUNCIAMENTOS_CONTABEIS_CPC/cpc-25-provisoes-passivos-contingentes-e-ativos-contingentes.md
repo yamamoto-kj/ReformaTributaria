@@ -22,141 +22,63 @@ palavras_chave:
 
 # CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 25 PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES Correlação às Normas Internacionais de Contabilidade – IAS 37 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 25
+
+PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES
+
+Correlação às Normas Internacionais de Contabilidade – IAS 37 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO ALCANCE
-
-1–9
-
-DEFINIÇÕES
-
-10 – 13
-
-Provisão e outros passivos
-
-11
-
-Relação entre provisão e passivo contingente
-
-12 – 13
-
-RECONHECIMENTO
-
-14 – 35
-
-Provisão
-
-14 – 26
-
-Obrigação presente
-
-15 – 16
-
-Evento passado
-
-17 – 22
-
-Saída provável de recursos que incorporam benefícios econômicos
-
-23 – 24
-
-Estimativa confiável da obrigação
-
-25 – 26
-
-Passivo contingente
-
-27 – 30
-
-Ativo contingente
-
-31 – 35
-
-MENSURAÇÃO
-
-36 – 52
-
-Melhor estimativa
-
-36 – 41
-
-Risco e incerteza
-
-42 – 44
-
-Valor presente
-
-45 – 47
-
-Evento futuro
-
-48 – 50
-
-Alienação esperada de ativo
-
-51 – 52
-
-REEMBOLSO
-
-53 – 58
-
-MUDANÇA NA PROVISÃO
-
-59 – 60
-
-USO DE PROVISÃO
-
-61 – 62
-
-APLICAÇÃO DE REGRAS DE RECONHECIMENTO E DE MENSURAÇÃO
-
-63 – 83
-
-Perda operacional futura
-
-63 – 65
-
-Contrato oneroso
-
-66 – 69 CPC_25_Rev_21
-
-Reestruturação
-
-70 – 83
-
-DIVULGAÇÃO
-
-84 – 92
-
-APÊNDICE A - Tabelas – Provisões, passivos contingentes e ativos contingentes e reembolso Apêndice B - Árvore de decisão Apêndice C - Exemplos: reconhecimento Apêndice D - Exemplos: divulgação Objetivo O objetivo deste Pronunciamento Técnico é estabelecer que sejam aplicados critérios de reconhecimento e bases de mensuração apropriados a provisões e a passivos e ativos contingentes e que seja divulgada informação suficiente nas notas explicativas para permitir que os usuários entendam a sua natureza, oportunidade e valor. Alcance 1.
-
-Este pronunciamento deve ser aplicado por todas as entidades na contabilização de provisões, e de passivos e ativos contingentes, exceto: (a) os que resultem de contratos a executar, a menos que o contrato seja oneroso; e (b) os cobertos por outro pronunciamento.
-
-2.
-
-Este Pronunciamento Técnico não se aplica a instrumentos financeiros (incluindo garantias) que se encontrem dentro do alcance do Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração.
-
-2.
-
-Este pronunciamento não se aplica a instrumentos financeiros (incluindo garantias) que se encontrem dentro do alcance do CPC 48 – Instrumentos Financeiros. (Alterado pela Revisão CPC 12)
-
-3.
-
-Contratos a executar são contratos pelos quais nenhuma parte cumpriu qualquer das suas obrigações ou ambas as partes só tenham parcialmente cumprido as suas obrigações em igual extensão. Este Pronunciamento Técnico não se aplica a contratos a executar a menos que eles sejam onerosos.
-
-4.
-
-(Eliminado).
-
-5.
-
-Quando outro pronunciamento tratar de um tipo específico de provisão ou de passivo ou ativo contingente, a entidade deve aplicar esse pronunciamento em vez do presente pronunciamento. Por exemplo, certos tipos de provisões são tratados nos pronunciamentos relativos a: (a) contratos de construção (ver o Pronunciamento Técnico CPC 17 - Contratos de Construção); (Eliminada pela Revisão CPC 12) (b) tributos sobre o lucro (ver o Pronunciamento Técnico CPC 32 – Tributos sobre o Lucro); (c) arrendamento mercantil (ver o Pronunciamento Técnico CPC 06 - Operações de Arrendamento Mercantil). Porém, como esse CPC 06 não contém requisitos específicos para tratar arrendamentos mercantis operacionais que tenham se tornado onerosos, este Pronunciamento Técnico aplica-se a tais casos; (c) arrendamento mercantil (ver o CPC 06 – Operações de Arrendamento Mercantil). No entanto, este pronunciamento aplica-se a qualquer arrendamento que se torne oneroso antes da data de início do arrendamento, conforme definido no CPC 06. Este 2
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO |  |
+| ALCANCE | 1 – 9 |
+| DEFINIÇÕES | 10 – 13 |
+| Provisão e outros passivos | 11 |
+| Relação entre provisão e passivo contingente | 12 – 13 |
+| RECONHECIMENTO | 14 – 35 |
+| Provisão | 14 – 26 |
+| Obrigação presente | 15 – 16 |
+| Evento passado | 17 – 22 |
+| Saída provável de recursos que incorporam benefícios econômicos | 23 – 24 |
+| Estimativa confiável da obrigação | 25 – 26 |
+| Passivo contingente | 27 – 30 |
+| Ativo contingente | 31 – 35 |
+| MENSURAÇÃO | 36 – 52 |
+| Melhor estimativa | 36 – 41 |
+| Risco e incerteza | 42 – 44 |
+| Valor presente | 45 – 47 |
+| Evento futuro | 48 – 50 |
+| Alienação esperada de ativo | 51 – 52 |
+| REEMBOLSO | 53 – 58 |
+| MUDANÇA NA PROVISÃO | 59 – 60 |
+| USO DE PROVISÃO | 61 – 62 |
+| APLICAÇÃO DE REGRAS DE RECONHECIMENTO E DE MENSURAÇÃO | 63 – 83 |
+| Perda operacional futura | 63 – 65 |
+| Contrato oneroso | 66 – 69 |
+
+CPC_25_Rev_21
+
+| Reestruturação | 70 – 83 |
+| --- | --- |
+| DIVULGAÇÃO | 84 – 92 |
+| APÊNDICE A - Tabelas – Provisões, passivos contingentes e ativos contingentes e reembolso |  |
+| Apêndice B - Árvore de decisão |  |
+| Apêndice C - Exemplos: reconhecimento |  |
+| Apêndice D - Exemplos: divulgação |  |
+
+Objetivo O objetivo deste Pronunciamento Técnico é estabelecer que sejam aplicados critérios de reconhecimento e bases de mensuração apropriados a provisões e a passivos e ativos contingentes e que seja divulgada informação suficiente nas notas explicativas para permitir que os usuários entendam a sua natureza, oportunidade e valor. Alcance 1. Este pronunciamento deve ser aplicado por todas as entidades na contabilização de provisões, e de passivos e ativos contingentes, exceto: (a) os que resultem de contratos a executar, a menos que o contrato seja oneroso; e (b) os cobertos por outro pronunciamento. 2. Este Pronunciamento Técnico não se aplica a instrumentos financeiros (incluindo garantias) que se encontrem dentro do alcance do Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração. 2. Este pronunciamento não se aplica a instrumentos financeiros (incluindo garantias) que se encontrem dentro do alcance do CPC 48 – Instrumentos Financeiros. (Alterado pela Revisão CPC 12) 3. Contratos a executar são contratos pelos quais nenhuma parte cumpriu qualquer das suas obrigações ou ambas as partes só tenham parcialmente cumprido as suas obrigações em igual extensão. Este Pronunciamento Técnico não se aplica a contratos a executar a menos que eles sejam onerosos. 4. (Eliminado). 5. Quando outro pronunciamento tratar de um tipo específico de provisão ou de passivo ou ativo contingente, a entidade deve aplicar esse pronunciamento em vez do presente pronunciamento. Por exemplo, certos tipos de provisões são tratados nos pronunciamentos relativos a: (a) contratos de construção (ver o Pronunciamento Técnico CPC 17 - Contratos de
+
+Construção); (Eliminada pela Revisão CPC 12) (b) tributos sobre o lucro (ver o Pronunciamento Técnico CPC 32 – Tributos sobre o Lucro); (c) arrendamento mercantil (ver o Pronunciamento Técnico CPC 06 - Operações de
+
+Arrendamento Mercantil). Porém, como esse CPC 06 não contém requisitos específicos para tratar arrendamentos mercantis operacionais que tenham se tornado onerosos, este Pronunciamento Técnico aplica-se a tais casos; (c) arrendamento mercantil (ver o CPC 06 – Operações de Arrendamento Mercantil). No
+
+entanto, este pronunciamento aplica-se a qualquer arrendamento que se torne oneroso antes da data de início do arrendamento, conforme definido no CPC 06. Este
+
+2
 
 CPC_25_Rev_21
 
@@ -572,15 +494,35 @@ CPC_25_Rev_21
 
 CPC_25_Rev_21
 
-Apêndice A Tabelas – Provisões, passivos contingentes e ativos contingentes e reembolso Este apêndice é apenas ilustrativo e não faz parte do Pronunciamento Técnico. Seu propósito é resumir os principais requerimentos do Pronunciamento. Provisão e passivo contingente São caracterizados em situações nas quais, como resultado de eventos passados, pode haver uma saída de recursos envolvendo benefícios econômicos futuros na liquidação de: (a) obrigação presente; ou (b) obrigação possível cuja existência será confirmada apenas pela ocorrência ou não de um ou mais eventos futuros incertos não totalmente sob controle da entidade. Há obrigação possível ou Há obrigação Há obrigação obrigação presente possível ou presente que que pode requerer, obrigação presente provavelmente mas provavelmente cuja probabilidade requer uma saída de não irá requerer, de uma saída de recursos. uma saída de recursos é remota. recursos. A provisão é Nenhuma provisão é Nenhuma provisão é reconhecida (item 14). reconhecida (item 27). reconhecida (item 27). Divulgação é exigida Divulgação é exigida Nenhuma divulgação para a provisão (itens para o passivo é exigida (item 86). 84 e 85). contingente (item 86).
+Apêndice A Tabelas – Provisões, passivos contingentes e ativos contingentes e reembolso Este apêndice é apenas ilustrativo e não faz parte do Pronunciamento Técnico. Seu propósito é resumir os principais requerimentos do Pronunciamento.
 
-Uma contingência passiva também é originada em casos extremamente raros nos quais há um passivo que não pode ser reconhecido porque não pode ser mensurado confiavelmente. Divulgação é requerida para o passivo contingente. Ativo contingente São caracterizados em situações nas quais, como resultado de eventos passados, há um ativo possível cuja existência será confirmada apenas pela ocorrência ou não de um ou mais eventos futuros incertos não totalmente sob controle da entidade. A entrada de A entrada de benefícios benefícios A entrada não é econômicos é econômicos é provável. provável, mas não praticamente certa. praticamente certa. O ativo não é Nenhum ativo é Nenhum ativo é contingente (item 33). reconhecido (item 31). reconhecido (item 31). Divulgação é exigida Nenhuma divulgação (item 89). é exigida (item 89). Reembolso
+Provisão e passivo contingente
+
+| São caracterizados em situações nas quais, como resultado de eventos passados, pode haver uma saída de recursos envolvendo benefícios econômicos futuros na liquidação de: (a) obrigação presente; ou (b) obrigação possível cuja existência será confirmada apenas pela ocorrência ou não de um ou mais eventos futuros incertos não totalmente sob controle da entidade. |  |  |
+| --- | --- | --- |
+| Há obrigação presente que provavelmente requer uma saída de recursos. | Há obrigação possível ou obrigação presente que pode requerer, mas provavelmente não irá requerer, uma saída de recursos. | Há obrigação possível ou obrigação presente cuja probabilidade de uma saída de recursos é remota. |
+| A provisão é reconhecida (item 14). | Nenhuma provisão é reconhecida (item 27). | Nenhuma provisão é reconhecida (item 27). |
+| Divulgação é exigida para a provisão (itens 84 e 85). | Divulgação é exigida para o passivo contingente (item 86). | Nenhuma divulgação é exigida (item 86). |
+
+Uma contingência passiva também é originada em casos extremamente raros nos quais há um passivo que não pode ser reconhecido porque não pode ser mensurado confiavelmente. Divulgação é requerida para o passivo contingente. Ativo contingente
+
+| São caracterizados em situações nas quais, como resultado de eventos passados, há um ativo possível cuja existência será confirmada apenas pela ocorrência ou não de um ou mais eventos futuros incertos não totalmente sob controle da entidade. |  |  |
+| --- | --- | --- |
+| A entrada de benefícios econômicos é praticamente certa. | A entrada de benefícios econômicos é provável, mas não praticamente certa. | A entrada não é provável. |
+| O ativo não é contingente (item 33). | Nenhum ativo é reconhecido (item 31). | Nenhum ativo é reconhecido (item 31). |
+|  | Divulgação é exigida (item 89). | Nenhuma divulgação é exigida (item 89). |
+
+Reembolso
 
 18
 
 CPC_25_Rev_21
 
-São caracterizados em situações nas quais se espera que parte ou todo o desembolso necessário para liquidar a provisão seja reembolsado por outra parte. O passivo relativo O passivo relativo ao valor que se ao valor que se espera ser espera ser A entidade não tem reembolsado reembolsado obrigação em permanece com a permanece com a relação à parcela do entidade e é entidade e não é desembolso a ser praticamente certo praticamente certo reembolsado pela que o reembolso que o reembolso outra parte. será recebido se a será recebido se a entidade liquidar a entidade liquidar a provisão. provisão. O reembolso é reconhecido como ativo separado no balanço patrimonial e A entidade não tem pode ser compensado O reembolso passivo em relação contra a despesa na esperado não é ao valor a ser demonstração de reconhecido como reembolsado (item resultados. O valor ativo (item 53). 57). reconhecido para o reembolso esperado não ultrapassa o passivo (itens 53 e 54). O reembolso é O reembolso divulgado juntamente esperado é divulgado Nenhuma divulgação com o valor (item 85(c)). é exigida. reconhecido para o desembolso (item 85(c)).
+| São caracterizados em situações nas quais se espera que parte ou todo o desembolso necessário para liquidar a provisão seja reembolsado por outra parte. |  |  |
+| --- | --- | --- |
+| A entidade não tem obrigação em relação à parcela do desembolso a ser reembolsado pela outra parte. | O passivo relativo ao valor que se espera ser reembolsado permanece com a entidade e é praticamente certo que o reembolso será recebido se a entidade liquidar a provisão. | O passivo relativo ao valor que se espera ser reembolsado permanece com a entidade e não é praticamente certo que o reembolso será recebido se a entidade liquidar a provisão. |
+| A entidade não tem passivo em relação ao valor a ser reembolsado (item 57). | O reembolso é reconhecido como ativo separado no balanço patrimonial e pode ser compensado contra a despesa na demonstração de resultados. O valor reconhecido para o reembolso esperado não ultrapassa o passivo (itens 53 e 54). | O reembolso esperado não é reconhecido como ativo (item 53). |
+| Nenhuma divulgação é exigida. | O reembolso é divulgado juntamente com o valor reconhecido para o desembolso (item 85(c)). | O reembolso esperado é divulgado (item 85(c)). |
 
 19
 
@@ -623,6 +565,41 @@ Reconhecer
 Divulgar o passivo contingente
 
 Não fazer nada
+
+<!-- figura e9632f45289d -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Fluxo: Árvore de decisão para provisões e passivos contingentes (CPC 25, Apêndice B)
+>
+> 1. Início → passo 2.
+> 2. Obrigação presente como resultado de evento que gera obrigação?
+>    - Sim → passo 3.
+>    - Não → passo 5.
+> 3. Saída provável?
+>    - Sim → passo 4.
+>    - Não → passo 6.
+> 4. Estimativa confiável?
+>    - Sim → **Reconhecer**.
+>    - Não (raro) → **Divulgar o passivo contingente**.
+> 5. Obrigação possível?
+>    - Sim → passo 6.
+>    - Não → **Não fazer nada**.
+> 6. Remota?
+>    - Sim → **Não fazer nada**.
+>    - Não → **Divulgar o passivo contingente**.
+>
+> Caminhos completos até cada resultado:
+>
+> | Resultado | Caminho |
+> |---|---|
+> | Reconhecer | obrigação presente (sim) → saída provável (sim) → estimativa confiável (sim) |
+> | Divulgar o passivo contingente | obrigação presente (sim) → saída provável (sim) → estimativa confiável (não, raro) |
+> | Divulgar o passivo contingente | obrigação presente (sim) → saída provável (não) → remota (não) |
+> | Divulgar o passivo contingente | obrigação presente (não) → obrigação possível (sim) → remota (não) |
+> | Não fazer nada | obrigação presente (sim) → saída provável (não) → remota (sim) |
+> | Não fazer nada | obrigação presente (não) → obrigação possível (sim) → remota (sim) |
+> | Não fazer nada | obrigação presente (não) → obrigação possível (não) |
 
 Nota: em casos raros, não é claro se há uma obrigação presente. Nesses casos, presume-se que um evento passado dá origem a uma obrigação presente se, levando em consideração toda a evidência disponível, é mais provável que sim do que não que existe obrigação presente na data do balanço (item 15 desse Pronunciamento Técnico).
 

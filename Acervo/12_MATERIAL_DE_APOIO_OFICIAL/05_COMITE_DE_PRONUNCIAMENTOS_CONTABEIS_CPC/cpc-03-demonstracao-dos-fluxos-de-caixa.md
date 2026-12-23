@@ -22,133 +22,54 @@ palavras_chave:
 
 # CPC 03 - Demonstração dos Fluxos de Caixa
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 03 (R2) DEMONSTRAÇÃO DOS FLUXOS DE CAIXA Correlação às Normas Internacionais de Contabilidade – IAS 7 (IASB – BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 03 (R2)
+
+DEMONSTRAÇÃO DOS FLUXOS DE CAIXA
+
+Correlação às Normas Internacionais de Contabilidade – IAS 7 (IASB – BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO ALCANCE
-
-1–3
-
-BENEFÍCIOS DA INFORMAÇÃO DOS FLUXOS DE CAIXA
-
-4–5
-
-DEFINIÇÕES
-
-6–9
-
-Caixa e equivalentes de caixa
-
-7–9
-
-APRESENTAÇÃO DA DEMONSTRAÇÃO DOS FLUXOS DE CAIXA
-
-10 – 17
-
-Atividades operacionais
-
-13 – 15
-
-Atividades de investimento
-
-16
-
-Atividades de financiamento
-
-17
-
-APRESENTAÇÃO DOS FLUXOS DE CAIXA DAS ATIVIDADES OPERACIONAIS
-
-18 – 20A
-
-APRESENTAÇÃO DOS FLUXOS DE CAIXA DAS ATIVIDADES DE INVESTIMENTO E DE FINANCIAMENTO
-
-21
-
-APRESENTAÇÃO DOS FLUXOS DE CAIXA EM BASE LÍQUIDA
-
-22 – 24
-
-FLUXOS DE CAIXA EM MOEDA ESTRANGEIRA
-
-25 – 30
-
-JUROS E DIVIDENDOS
-
-31 – 34A
-
-IMPOSTO DE RENDA E CONTRIBUIÇÃO SOCIAL SOBRE O LUCRO LÍQUIDO
-
-35 – 36
-
-INVESTIMENTO EM CONTROLADA, COLIGADA E EMPREENDIMENTO CONTROLADO EM CONJUNTO
-
-37 – 38
-
-ALTERAÇÃO DA PARTICIPAÇÃO EM CONTROLADA E EM OUTROS NEGÓCIOS
-
-39 – 42B
-
-TRANSAÇÃO QUE NÃO ENVOLVE CAIXA OU EQUIVALENTES DE CAIXA
-
-43 – 44
-
-ALTERAÇÃO
-
-44A – 44E
-
-DO
-
-PASSIVO
-
-DECORRENTE
-
-DE
-
-ATIVIDADE
-
-DE
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO |  |
+| ALCANCE | 1 – 3 |
+| BENEFÍCIOS DA INFORMAÇÃO DOS FLUXOS DE CAIXA | 4 – 5 |
+| DEFINIÇÕES | 6 – 9 |
+| Caixa e equivalentes de caixa | 7 – 9 |
+| APRESENTAÇÃO DA DEMONSTRAÇÃO DOS FLUXOS DE CAIXA | 10 – 17 |
+| Atividades operacionais | 13 – 15 |
+| Atividades de investimento | 16 |
+| Atividades de financiamento | 17 |
+| APRESENTAÇÃO DOS FLUXOS DE CAIXA DAS ATIVIDADES OPERACIONAIS | 18 – 20A |
+| APRESENTAÇÃO DOS FLUXOS DE CAIXA DAS ATIVIDADES DE INVESTIMENTO E DE FINANCIAMENTO | 21 |
+| APRESENTAÇÃO DOS FLUXOS DE CAIXA EM BASE LÍQUIDA | 22 – 24 |
+| FLUXOS DE CAIXA EM MOEDA ESTRANGEIRA | 25 – 30 |
+| JUROS E DIVIDENDOS | 31 – 34A |
+| IMPOSTO DE RENDA E CONTRIBUIÇÃO SOCIAL SOBRE O LUCRO LÍQUIDO | 35 – 36 |
+| INVESTIMENTO EM CONTROLADA, COLIGADA E EMPREENDIMENTO CONTROLADO EM CONJUNTO | 37 – 38 |
+| ALTERAÇÃO DA PARTICIPAÇÃO EM CONTROLADA E EM OUTROS NEGÓCIOS | 39 – 42B |
+| TRANSAÇÃO QUE NÃO ENVOLVE CAIXA OU EQUIVALENTES DE CAIXA | 43 – 44 |
+| ALTERAÇÃO DO PASSIVO DECORRENTE DE ATIVIDADE DE | 44A – 44E |
 
 CPC_03(R2)_Rev_24
 
-FINANCIAMENTO COMPOMENTES DE CAIXA E EQUIVALENTES DE CAIXA
+| FINANCIAMENTO |  |
+| --- | --- |
+| COMPOMENTES DE CAIXA E EQUIVALENTES DE CAIXA | 45 – 47 |
+| OUTRAS DIVULGAÇÕES | 48 – 52A |
+| DISPOSIÇÕES TRANSITÓRIAS | 53 – 56 |
+| REVOGAÇÃO DE OUTRO PRONUNCIAMENTO | 57 |
+| EXEMPLOS ILUSTRATIVOS |  |
+| A. Demonstração dos fluxos de caixa de entidade que não é instituição financeira |  |
+| B. Demonstração dos fluxos de caixa para instituição financeira |  |
+| NOTA EXPLICATIVA AO PRONUNCIAMENTO |  |
 
-45 – 47
+Objetivo Informações sobre o fluxo de caixa de uma entidade são úteis para proporcionar aos usuários das demonstrações contábeis uma base para avaliar a capacidade de a entidade gerar caixa e equivalentes de caixa, bem como as necessidades da entidade de utilização desses fluxos de caixa. As decisões econômicas que são tomadas pelos usuários exigem avaliação da capacidade de a entidade gerar caixa e equivalentes de caixa, bem como da época de sua ocorrência e do grau de certeza de sua geração. O objetivo deste Pronunciamento Técnico é requerer a prestação de informações acerca das alterações históricas de caixa e equivalentes de caixa da entidade por meio de demonstração dos fluxos de caixa que classifique os fluxos de caixa do período por atividades operacionais, de investimento e de financiamento. Alcance 1. A entidade deve elaborar a demonstração dos fluxos de caixa de acordo com os requisitos deste Pronunciamento Técnico e deve apresentá-la como parte integrante das suas demonstrações contábeis apresentadas ao final de cada período. 2. (Eliminado) 3. Os usuários das demonstrações contábeis de uma entidade estão interessados em saber como a entidade gera e utiliza caixa e equivalentes de caixa. Esse é o ponto, independentemente da natureza das atividades da entidade, e ainda que o caixa seja considerado como produto da entidade, como pode ser o caso de instituição financeira. As entidades necessitam de caixa essencialmente pelas mesmas razões, por mais diferentes que sejam as suas principais atividades geradoras de receita. Elas precisam de caixa para levar a efeito suas operações, pagar suas obrigações e proporcionar um retorno para seus investidores. Assim sendo, este Pronunciamento Técnico requer que todas as entidades apresentem demonstração dos fluxos de caixa. Benefícios da informação dos fluxos de caixa 4. A demonstração dos fluxos de caixa, quando usada em conjunto com as demais
 
-OUTRAS DIVULGAÇÕES
-
-48 – 52A
-
-DISPOSIÇÕES TRANSITÓRIAS
-
-53 – 56
-
-REVOGAÇÃO DE OUTRO PRONUNCIAMENTO
-
-57
-
-EXEMPLOS ILUSTRATIVOS A. Demonstração dos fluxos de caixa de entidade que não é instituição financeira B. Demonstração dos fluxos de caixa para instituição financeira NOTA EXPLICATIVA AO PRONUNCIAMENTO
-
-Objetivo Informações sobre o fluxo de caixa de uma entidade são úteis para proporcionar aos usuários das demonstrações contábeis uma base para avaliar a capacidade de a entidade gerar caixa e equivalentes de caixa, bem como as necessidades da entidade de utilização desses fluxos de caixa. As decisões econômicas que são tomadas pelos usuários exigem avaliação da capacidade de a entidade gerar caixa e equivalentes de caixa, bem como da época de sua ocorrência e do grau de certeza de sua geração. O objetivo deste Pronunciamento Técnico é requerer a prestação de informações acerca das alterações históricas de caixa e equivalentes de caixa da entidade por meio de demonstração dos fluxos de caixa que classifique os fluxos de caixa do período por atividades operacionais, de investimento e de financiamento. Alcance 1.
-
-A entidade deve elaborar a demonstração dos fluxos de caixa de acordo com os requisitos deste Pronunciamento Técnico e deve apresentá-la como parte integrante das suas demonstrações contábeis apresentadas ao final de cada período.
-
-2.
-
-(Eliminado)
-
-3.
-
-Os usuários das demonstrações contábeis de uma entidade estão interessados em saber como a entidade gera e utiliza caixa e equivalentes de caixa. Esse é o ponto, independentemente da natureza das atividades da entidade, e ainda que o caixa seja considerado como produto da entidade, como pode ser o caso de instituição financeira. As entidades necessitam de caixa essencialmente pelas mesmas razões, por mais diferentes que sejam as suas principais atividades geradoras de receita. Elas precisam de caixa para levar a efeito suas operações, pagar suas obrigações e proporcionar um retorno para seus investidores. Assim sendo, este Pronunciamento Técnico requer que todas as entidades apresentem demonstração dos fluxos de caixa.
-
-Benefícios da informação dos fluxos de caixa 4.
-
-A demonstração dos fluxos de caixa, quando usada em conjunto com as demais CPC_03(R2)_Rev_24
+CPC_03(R2)_Rev_24
 
 demonstrações contábeis, proporciona informações que permitem que os usuários avaliem as mudanças nos ativos líquidos da entidade, sua estrutura financeira (inclusive sua liquidez e solvência) e sua capacidade para mudar os montantes e a época de ocorrência dos fluxos de caixa, a fim de adaptá-los às mudanças nas circunstâncias e oportunidades. As informações sobre os fluxos de caixa são úteis para avaliar a capacidade de a entidade gerar caixa e equivalentes de caixa e possibilitam aos usuários desenvolver modelos para avaliar e comparar o valor presente dos fluxos de caixa futuros de diferentes entidades. A demonstração dos fluxos de caixa também concorre para o incremento da comparabilidade na apresentação do desempenho operacional por diferentes entidades, visto que reduz os efeitos decorrentes do uso de diferentes critérios contábeis para as mesmas transações e eventos. 5.
 
@@ -564,173 +485,68 @@ Total
 
 Fluxos de caixa de: CPC_03(R2)_Rev_24
 
-Atividades operacionais Atividades de investimento Atividades de financiamento
+Atividades operacionais 1.520 (140) 1.380 Atividades de investimento (640) 160 (480) Atividades de financiamento (570) (220) (790) $ 310 $ (200) $ 110 APRESENTAÇÃO ALTERNATIVA (MÉTODO INDIRETO) Como alternativa, na demonstração dos fluxos de caixa pelo método indireto, o lucro operacional antes das mudanças no capital circulante é, por vezes, demonstrado como segue:
 
-1.520 (640) (570) $ 310
+Receitas, excluído o resultado de equivalência patrimonial 30.650 Despesas operacionais, excluída a depreciação (26.910) Lucro operacional antes das mudanças no capital circulante $ 3.740 E. Conciliação de passivos resultantes de atividades de financiamento (Incluído pela Revisão CPC
 
-(140) 160 (220) $ (200)
+10)
 
-1.380 (480) (790) $ 110
+|  | 20X1 | Fluxo de caixa | Alterações em não caixa |  | 20X2 |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Aquisição | Novos arrendamentos |  |
+| Empréstimos de longo prazo | 1.040 | 250 | 200 | – | 1.490 |
+| Obrigações de arrendamento | – | (90) | – | 900 | 810 |
+| Dívida de longo prazo | 1.040 | 160 | 200 | 900 | 2.300 |
 
-APRESENTAÇÃO ALTERNATIVA (MÉTODO INDIRETO) Como alternativa, na demonstração dos fluxos de caixa pelo método indireto, o lucro operacional antes das mudanças no capital circulante é, por vezes, demonstrado como segue: Receitas, excluído o resultado de equivalência patrimonial Despesas operacionais, excluída a depreciação
+B. Demonstração dos fluxos de caixa para instituição financeira 1. O exemplo mostra somente os saldos do período corrente. Os saldos comparativos do período anterior devem ser apresentados, de acordo com o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis.
 
-30.650 (26.910)
-
-Lucro operacional antes das mudanças no capital circulante
-
-$ 3.740
-
-E. Conciliação de passivos resultantes de atividades de financiamento (Incluído pela Revisão CPC 10)
-
-20X1
-
-Fluxo de caixa
-
-Alterações em não caixa
-
-20X2
-
-Aquisição
-
-Novos arrendamentos
-
-Empréstimos de longo prazo
-
-1.040
-
-250
-
-200
-
-1.490
-
-Obrigações de arrendamento
-
-(90)
-
-900
-
-810
-
-1.040
-
-160
-
-200
-
-900
-
-2.300
-
-Dívida de longo prazo
-
-B. Demonstração dos fluxos de caixa para instituição financeira 1.
-
-O exemplo mostra somente os saldos do período corrente. Os saldos comparativos do período anterior devem ser apresentados, de acordo com o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis.
-
-2.
-
-O exemplo é apresentado conforme o método direto.
-
-Fluxo de caixa das atividades operacionais Juros e comissões recebidas Juros pagos Recuperação de empréstimos anteriormente baixados como perda Pagamentos a empregados e fornecedores (Aumento) diminuição em ativos operacionais: Recursos de curto prazo Depósitos compulsórios Adiantamentos a clientes
-
-20X2 28.447 (23.463) 237 (997) 4.224 (650) 234 (288) CPC_03(R2)_Rev_24
-
-Aumento líquido em contas a receber de cartões de crédito Outros títulos negociáveis a curto prazo
-
-(360) (120)
-
-Aumento (diminuição) em passivos operacionais: Depósitos de clientes Certificados de depósito negociáveis Caixa líquido das atividades operacionais antes do IR e da CSLL Imposto de renda e contribuição social pagos Caixa líquido das atividades operacionais
-
-600 (200) 3.440 (100)
-
-Fluxos de caixa das atividades de investimento Venda de controlada Y Dividendos recebidos Juros recebidos Produto da venda de títulos (títulos não negociáveis) Compra de títulos (títulos não negociáveis) Compra de ativo imobilizado Caixa líquido das atividades de investimento
-
-50 200 300 1.200 (600) (500)
-
-$ 3.340
-
-$ 650
-
-Fluxos de caixa das atividades de financiamento Emissão de instrumento de dívida Emissão de ações preferenciais por controlada Amortização de empréstimo a longo prazo Redução líquida em outros empréstimos Dividendos pagos Caixa líquido das atividades de financiamento Efeitos da variação das taxas de câmbio sobre o caixa e equivalentes de caixa Aumento líquido de caixa e equivalentes de caixa Caixa e equivalentes de caixa no início do período Caixa e equivalentes de caixa no fim do período
-
-1.000 800 (200) (1.000) (400) $ 200 $ 600 $ 4.790 $ 4.050 $ 8.840
-
-C. Conciliação de passivos resultantes de atividades de financiamento (Incluído pela Revisão CPC 10)
-
-1. Este exemplo ilustra uma forma possível de fornecer as divulgações exigidas pelos itens 44A a 44E. 2. O exemplo mostra apenas os valores do período corrente. Os valores correspondentes do período anterior devem ser apresentados, de acordo com o CPC 26 – Apresentação das Demonstrações Contábeis.
-
-20X1
-
-Empréstimos de longo
-
-22.000
-
-Fluxo de caixa
-
-(1.000)
-
-Alterações de não caixa
-
-20X2
-
-Aquisição
-
-Movimento de taxa de câmbio
-
-Alteração no valor justo
-
-21.000
+2. O exemplo é apresentado conforme o método direto. 20X2 Fluxo de caixa das atividades operacionais Juros e comissões recebidas 28.447 Juros pagos (23.463) Recuperação de empréstimos anteriormente baixados como perda 237 Pagamentos a empregados e fornecedores (997) 4.224 (Aumento) diminuição em ativos operacionais: Recursos de curto prazo (650) Depósitos compulsórios 234 Adiantamentos a clientes (288)
 
 CPC_03(R2)_Rev_24
 
-prazo Empréstimos de curto prazo
+Aumento líquido em contas a receber de cartões de crédito (360) Outros títulos negociáveis a curto prazo (120) Aumento (diminuição) em passivos operacionais: Depósitos de clientes 600 Certificados de depósito negociáveis (200) Caixa líquido das atividades operacionais antes do IR e da CSLL 3.440 Imposto de renda e contribuição social pagos (100) Caixa líquido das atividades operacionais $ 3.340 Fluxos de caixa das atividades de investimento Venda de controlada Y 50 Dividendos recebidos 200 Juros recebidos 300 Produto da venda de títulos (títulos não negociáveis) 1.200 Compra de títulos (títulos não negociáveis) (600) Compra de ativo imobilizado (500) Caixa líquido das atividades de investimento $ 650
 
-10.000
+Fluxos de caixa das atividades de financiamento
 
-(500)
+Emissão de instrumento de dívida 1.000 Emissão de ações preferenciais por controlada 800 Amortização de empréstimo a longo prazo (200) Redução líquida em outros empréstimos (1.000) Dividendos pagos (400) Caixa líquido das atividades de financiamento $ 200 Efeitos da variação das taxas de câmbio sobre o caixa e equivalentes de caixa $ 600 Aumento líquido de caixa e equivalentes de caixa $ 4.790 Caixa e equivalentes de caixa no início do período $ 4.050 Caixa e equivalentes de caixa no fim do período $ 8.840 C. Conciliação de passivos resultantes de atividades de financiamento (Incluído pela Revisão CPC
 
-200
+10)
 
-9.700
+1. Este exemplo ilustra uma forma possível de fornecer as divulgações exigidas pelos itens 44A a 44E.
 
-Obrigações arrendamento
+2. O exemplo mostra apenas os valores do período corrente. Os valores correspondentes do período anterior devem ser apresentados, de acordo com o CPC 26 – Apresentação das Demonstrações Contábeis.
 
-de
+|  | 20X1 | Fluxo de caixa | Alterações de não caixa |  |  | 20X2 |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | Aquisição | Movimento de taxa de câmbio | Alteração no valor justo |  |
+| Empréstimos de longo | 22.000 | (1.000) | – | – | – | 21.000 |
 
-4.000
+CPC_03(R2)_Rev_24
 
-(800)
+| prazo |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Empréstimos de curto prazo | 10.000 | (500) | – | 200 | – | 9.700 |
+| Obrigações de arrendamento | 4.000 | (800) | 300 | – | – | 3.500 |
+| Ativos mantidos para proteção de empréstimos de longo prazo | (675) | 150 | – | – | (25) | (550) |
+| Total de passivos de atividades de financiamento | 35.325 | (2.150) | 300 | 200 | (25) | 33.650 |
 
-300
+NOTA EXPLICATIVA AO PRONUNCIAMENTO NE1. Esta nota explicativa acompanha, mas não é parte integrante do Pronunciamento. Destina-se
 
-3.500
+esta nota a evidenciar situações em que o Pronunciamento possui certas diferenças com relação às Normas Internacionais de Contabilidade emitidas pelo IASB e, após isso, comentá-las. NE2. No item 18 do Pronunciamento não é dada preferência ao método direto ou ao método
 
-Ativos mantidos para proteção de empréstimos de longo prazo
+indireto na apresentação da Demonstração dos Fluxos de Caixa. O IASB menciona, nesse item, sua preferência pelo método direto e o incentiva. NE3. O item 20A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não
 
-(675)
+necessariamente em outras jurisdições. NE4. O item 34A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não
 
-150
+necessariamente em outras jurisdições. NE4. O item 50(e) não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não
 
-(25)
+necessariamente em outras jurisdições. NE5. O item 52A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não
 
-(550)
+necessariamente em outras jurisdições. NE6. O IASB, por meio do seu documento denominado Statement of Best Practice: Working
 
-Total de passivos de atividades de financiamento
+Relationships between the IASB and other Accounting Standard-Setters, admite que as jurisdições limitem as opções por ele dadas, bem como que as jurisdições façam exigências de informações adicionais às requeridas por ele e declara que isso não impede que as demonstrações contábeis assim elaboradas possam ser declaradas como estando conforme as Normas Internacionais de Contabilidade por ele emitidas.
 
-35.325
-
-(2.150)
-
-300
-
-200
-
-(25)
-
-33.650
-
-NOTA EXPLICATIVA AO PRONUNCIAMENTO NE1. Esta nota explicativa acompanha, mas não é parte integrante do Pronunciamento. Destina-se esta nota a evidenciar situações em que o Pronunciamento possui certas diferenças com relação às Normas Internacionais de Contabilidade emitidas pelo IASB e, após isso, comentá-las. NE2. No item 18 do Pronunciamento não é dada preferência ao método direto ou ao método indireto na apresentação da Demonstração dos Fluxos de Caixa. O IASB menciona, nesse item, sua preferência pelo método direto e o incentiva. NE3. O item 20A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições. NE4. O item 34A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições. NE4. O item 50(e) não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições. NE5. O item 52A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições. NE6. O IASB, por meio do seu documento denominado Statement of Best Practice: Working Relationships between the IASB and other Accounting Standard-Setters, admite que as jurisdições limitem as opções por ele dadas, bem como que as jurisdições façam exigências de informações adicionais às requeridas por ele e declara que isso não impede que as demonstrações contábeis assim elaboradas possam ser declaradas como estando conforme as Normas Internacionais de Contabilidade por ele emitidas. CPC_03(R2)_Rev_24
+CPC_03(R2)_Rev_24
 
 NE7. Assim, a existência das diferenças comentadas nos itens NE2 a NE5 não faz com que as demonstrações dos fluxos de caixa elaboradas conforme este Pronunciamento não estejam em conformidade com as normas do IASB.
 

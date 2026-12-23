@@ -1,6 +1,6 @@
 # manual-contribuintes-emissor-publico-API-emissao-decisao-administrativa-e-judicial
 
-> Conversão automática do PDF original `manual-contribuintes-emissor-publico-API-emissao-decisao-administrativa-e-judicial.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `manual-contribuintes-emissor-publico-API-emissao-decisao-administrativa-e-judicial.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -29,7 +29,7 @@ Resumo do Documento
 
 <!-- página 3 -->
 
-1.  Emissão por Decisão Administrativa ou Judicial
+1. Emissão por Decisão Administrativa ou Judicial
 
 A emissão da Nota Fiscal de Serviço Eletrônica (NFS-e) por decisão administrativa ou judicial utiliza um fluxo específico criado na plataforma para atender a determinações judiciais ou administrativas que exigem o desvio das regras padrão de validação do documento fiscal.
 
@@ -95,7 +95,7 @@ A seguir, listamos alguns campos que podem gerar dúvida quanto ao preenchimento
 |  |  |  |  |  |  |  | documento, facilitando o processamento |  |
 |  |  |  |  |  |  |  | adequado em fluxos específicos e evitando erros |  |
 |  |  |  |  |  |  |  | na validação do lote de RPS. |  |
-| nNFSe Gerado pelo sistema de Representa o número único da NFS-e. No fluxo forma sequencial no fluxo operacional padrão, é gerado automaticamente normal; controlado e pelo sistema para garantir unicidade. Em preenchido pelo cenários de decisão administrativa ou judicial, o contribuinte de forma contribuinte assume o controle sequencial, o que sequencial no fluxo de é crucial para manter a integridade dos registros decisão administrativa ou e evitar duplicidades. judicial, sem coincidir com NFS-e existentes |  |  |  |  |  |  |  |  |
+| nNFSe Gerado pelo sistema de forma sequencial no fluxo normal; controlado e preenchido pelo contribuinte de forma sequencial no fluxo de decisão administrativa ou judicial, sem coincidir com NFS-e existentes Representa o número único da NFS-e. No fluxo operacional padrão, é gerado automaticamente pelo sistema para garantir unicidade. Em cenários de decisão administrativa ou judicial, o contribuinte assume o controle sequencial, o que é crucial para manter a integridade dos registros e evitar duplicidades. |  |  |  |  |  |  |  |  |
 | ambGer |  |  | 2 |  |  |  | Especifica o ambiente de geração do documento, |  |
 |  |  |  |  |  |  |  | com o valor '2' indicando emissão pela Sefin |  |
 |  |  |  |  |  |  |  | nacional. Isso é importante para contextualizar a |  |
@@ -121,17 +121,17 @@ A seguir, listamos alguns campos que podem gerar dúvida quanto ao preenchimento
 |  |  |  |  |  |  |  |  | temporalidade consistente nos registros, |  |
 |  |  |  |  |  |  |  |  | especialmente em fluxos judiciais onde a data |  |
 |  |  |  |  |  |  |  |  | pode influenciar prazos e prescrições fiscais. |  |
-| cLocIncid Código de 7 dígitos da Código do local de incidência do ISSQN, obtido localidade de incidência do anexo IBGE. No fluxo de decisão do ISSQN, conforme administrativa / judicial, o contribuinte deve ANEXO A- informar este dado em conformidade com a _ MUNICIPIO IBGE- decisão. Caso esta decisão não se refira ao local _ PAISES ISO2-v1.00- de incidência do ISSQN, deve-se seguir as regras _ SNNFSe-20251210 da LC 116/2003, com exceções para imunidade (sem incidência), exportação de serviços ou serviços sem ISSQN (cTribNac=990101), onde não há destaque do imposto. Fundamental para determinar competência tributária em disputas judiciais sobre alíquota e base de cálculo. |  |  |  |  |  |  |  |  |  |
+| cLocIncid Código de 7 dígitos da localidade de incidência do ISSQN, conforme ANEXO_A- MUNICIPIO_IBGE- PAISES_ISO2-v1.00- SNNFSe-20251210 Código do local de incidência do ISSQN, obtido do anexo IBGE. No fluxo de decisão administrativa / judicial, o contribuinte deve informar este dado em conformidade com a decisão. Caso esta decisão não se refira ao local de incidência do ISSQN, deve-se seguir as regras da LC 116/2003, com exceções para imunidade (sem incidência), exportação de serviços ou serviços sem ISSQN (cTribNac=990101), onde não há destaque do imposto. Fundamental para determinar competência tributária em disputas judiciais sobre alíquota e base de cálculo. |  |  |  |  |  |  |  |  |  |
 | xLocPrestacao |  | Nome do município |  |  |  |  | Descrição textual do local de prestação, extraída do anexo IBGE, referente ao código do município informado no campo cLocPrestacao. |  |  |
 |  |  | referente ao local da |  |  |  |  |  |  |  |
 |  |  | prestação do serviço, |  |  |  |  |  |  |  |
-|  |  | conforme | ANEXO A- _ |  |  |  |  |  |  |
-|  |  | MUNICIPIO IBGE- _ |  |  |  |  |  |  |  |
-|  |  | PAISES ISO2-v1.00- _ |  |  |  |  |  |  |  |
+|  |  | conforme | ANEXO_A- |  |  |  |  |  |  |
+|  |  | MUNICIPIO_IBGE- |  |  |  |  |  |  |  |
+|  |  | PAISES_ISO2-v1.00- |  |  |  |  |  |  |  |
 |  |  | SNNFSe-20251210 |  |  |  |  |  |  |  |
 |  |  | (correspondente a |  |  |  |  |  |  |  |
 |  |  | cLocPrestacao da DPS) |  |  |  |  |  |  |  |
-| xLocEmi Nome do município da Descrição textual do local de emissão da NFS-e, localidade emissora, baseado no anexo IBGE, referente ao código do conforme ANEXO A- município informado no campo cLocEmi. _ MUNICIPIO IBGE- _ PAISES ISO2-v1.00- _ SNNFSe-20251210 (correspondente a cLocEmi da DPS) |  |  |  |  |  |  |  |  |  |
+| xLocEmi Nome do município da localidade emissora, conforme ANEXO_A- MUNICIPIO_IBGE- PAISES_ISO2-v1.00- SNNFSe-20251210 (correspondente a cLocEmi da DPS) Descrição textual do local de emissão da NFS-e, baseado no anexo IBGE, referente ao código do município informado no campo cLocEmi. |  |  |  |  |  |  |  |  |  |
 | pAliq | Quando aplicável, é obrigatório na emissão por decisão administrativa/judicial: Valor da alíquota (%) do |  |  |  |  |  |  | Percentual da alíquota aplicável ao ISSQN. |  |
 |  |  |  |  |  |  |  |  | Obrigatório em NFS-e de decisões |  |
 |  |  |  |  |  |  |  |  | administrativas/judiciais (apesar de opcional na |  |
@@ -145,20 +145,20 @@ A seguir, listamos alguns campos que podem gerar dúvida quanto ao preenchimento
 
 |  | ISSQN relativo ao município de incidência; |  |  | aplicável. O emitente deve verificar a alíquota aplicável no município de incidência do ISSQN. |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| xTribNac Descrição do código de Descrição textual do código nacional para o tributação nacional do ISSQN, baseada na lista disponível na plataforma ISSQN referente ao da NFS-e nacional, referente ao código serviço prestado, informado no campo cTribNac. conforme disponibilizado na plataforma nacional |  |  |  |  |  |  |
+| xTribNac Descrição do código de tributação nacional do ISSQN referente ao serviço prestado, conforme disponibilizado na plataforma nacional Descrição textual do código nacional para o ISSQN, baseada na lista disponível na plataforma da NFS-e nacional, referente ao código informado no campo cTribNac. |  |  |  |  |  |  |
 | xTribMun |  | Descrição do código de |  | Descrição do código de tributação municipal para o ISSQN, específico do município de incidência, referente ao código informado no campo cTribMun. |  |  |
 |  |  | tributação municipal do |  |  |  |  |
 |  |  | ISSQN, conforme definido |  |  |  |  |
 |  |  | pelo município de |  |  |  |  |
 |  |  | incidência |  |  |  |  |
-| verAplic Versão da aplicação que Versão do aplicativo ou software usado para gerou a NFS-e (à escolha gerar a NFS-e, para controle do contribuinte. do contribuinte) |  |  |  |  |  |  |
+| verAplic Versão da aplicação que gerou a NFS-e (à escolha do contribuinte) Versão do aplicativo ou software usado para gerar a NFS-e, para controle do contribuinte. |  |  |  |  |  |  |
 | versao | Versão do leiaute da NFS- e utilizada como referência (no nível raiz do XML) |  |  |  | Versão do schema ou leiaute da NFS-e adotado |  |
 |  |  |  |  |  | (ex.: no elemento NFSe/). Garante alinhamento |  |
 |  |  |  |  |  | à versão vigente, sendo crítico validar a |  |
 |  |  |  |  |  | conformidade técnica e evitar rejeições por |  |
 |  |  |  |  |  | obsolescência no processamento do documento |  |
 |  |  |  |  |  | fiscal. |  |
-| id Precedido de 'ID': Identificador único da NFS-e (no elemento Formação de 53 posições: NFSe/infNFSe/id), precedido de 'ID' para fins de 'NFS' + Cód.Mun. (7) + assinatura digital. Deve ser montado e Amb.Ger. (1) + Tipo informado pelo contribuinte no fluxo de decisão Inscr. Federal (1) + Inscr. administrativa / judicial. Estrutura fixa garante Federal (14, CPF com unicidade e rastreabilidade, integrando dados zeros à esquerda) + do emitente, emissão e verificação. O código nNFSe (13) + AnoMes aleatório de 9 dígitos deve ser gerado pelo Emis. (4) + Cód.Num. contribuinte. aleatório (9, gerado pelo O dígito verificador deve ser calculado segundo contribuinte) + DV (1); o algoritmo do módulo 11. montado conforme ANEXO I-SEFIN ADN- _ _ DPS NFSe-SNNFSe _ |  |  |  |  |  |  |
+| id Precedido de 'ID': Formação de 53 posições: 'NFS' + Cód.Mun. (7) + Amb.Ger. (1) + Tipo Inscr. Federal (1) + Inscr. Federal (14, CPF com zeros à esquerda) + nNFSe (13) + AnoMes Emis. (4) + Cód.Num. aleatório (9, gerado pelo contribuinte) + DV (1); montado conforme ANEXO_I-SEFIN_ADN- DPS_NFSe-SNNFSe Identificador único da NFS-e (no elemento NFSe/infNFSe/id), precedido de 'ID' para fins de assinatura digital. Deve ser montado e informado pelo contribuinte no fluxo de decisão administrativa / judicial. Estrutura fixa garante unicidade e rastreabilidade, integrando dados do emitente, emissão e verificação. O código aleatório de 9 dígitos deve ser gerado pelo contribuinte. O dígito verificador deve ser calculado segundo o algoritmo do módulo 11. |  |  |  |  |  |  |
 
 1.3 Consulta e cancelamento de NFS-e emitida por decisão administrativa / judicial
 
@@ -169,6 +169,6 @@ Após o envio e a geração da nota pela plataforma, a NFS-e de decisão adminis
 
 1.4 Ambiente de produção restrita
 
-Foi disponibilizada uma Swagger em ambiente de produção restrita destinada a testes por parte dos municípios conveniados.  Link ambiente de produção restrita:
+Foi disponibilizada uma Swagger em ambiente de produção restrita destinada a testes por parte dos municípios conveniados. Link ambiente de produção restrita:
 
 https://sefin.producaorestrita.nfse.gov.br/API/SefinNacional/docs/index

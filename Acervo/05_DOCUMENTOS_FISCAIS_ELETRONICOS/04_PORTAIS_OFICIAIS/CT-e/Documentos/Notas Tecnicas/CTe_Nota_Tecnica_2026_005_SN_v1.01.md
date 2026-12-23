@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2026_005_SN_v1.01
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2026_005_SN_v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2026_005_SN_v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2026.005 – Simples Nacional
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2026.005 – Simples Nacional
 
 Versão 1.01 de novembro de 2026
 
@@ -49,9 +49,9 @@ Projeto Conhecimento de Transporte Eletrônico – Simples Nacional NT 2026.005 
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção 1.00 Criação de campos da tributação de IBS e da CBS no Simples Nacional
 
@@ -59,7 +59,7 @@ Produção 1.00 Criação de campos da tributação de IBS e da CBS no Simples N
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.00 | Evento de Tributação do SN |  |  |  | Implementação |  |  |  |  | Implementação |  |  |  |
 |  |  |  |  |  | Futura |  |  |  |  | Futura |  |  |  |
-| 1.01 | Ajusta datas de produção da criação dos campos e Regras de validação |  |  | Implantada |  | Implantada |  |  | 14/12/2026 |  | 14/12/2026 |  |  |
+|  |  |  |  |  |  | Implantada |  |  |  |  | 14/12/2026 |  |  |
 
 |  | 1.01 |  |
 | --- | --- | --- |
@@ -108,11 +108,11 @@ Projeto Conhecimento de Transporte Eletrônico – Simples Nacional NT 2026.005 
 
 2 Orientações Gerais
 
-2.1 Criação do campo tpRegimeIBSCBS  Os contribuintes do Simples Nacional (CRT = 1 ou 2) que tenham optado pelo Regime Regular do IBS/CBS devem
+2.1 Criação do campo tpRegimeIBSCBS Os contribuintes do Simples Nacional (CRT = 1 ou 2) que tenham optado pelo Regime Regular do IBS/CBS devem
 
 informar:
 
- tpRegimeIBSCBS = 1.  Os contribuintes do Regime Normal (CRT = 3) que tenham solicitado opção pelo Simples Nacional e cujo pedido tenha
+ tpRegimeIBSCBS = 1. Os contribuintes do Regime Normal (CRT = 3) que tenham solicitado opção pelo Simples Nacional e cujo pedido tenha
 
 sido indeferido, estando este indeferimento em discussão na esfera administrativa ou judicial, devem informar:
 
@@ -152,7 +152,7 @@ A tag não deve ser informada para situações diversas das mencionadas acima.
 
 3 Novo campo no grupo de identificação do Emitente
 
-| # | Campo | Ele | Pai | Tipo | Ocor. | Ocor. | Tam. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai | Tipo |  | Ocor. |  | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 tpRegimeIBSCBS E emit C 0-1 1 Tipo de Regime de Apuração do IBS e da CBS 1 - Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime regular do IBS e da CBS; 2 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”1 - Simples Nacional” sem regime regular do IBS e da CBS; 3 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT=”2-Simples Nacional, excesso sublimite de receita bruta” sem regime regular do IBS e da CBS; 4 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS. |  |  |  |  |  |  |  |  |  |
 
@@ -160,21 +160,21 @@ A tag não deve ser informada para situações diversas das mencionadas acima.
 
 |  | # |  |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  | Efeito |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Se CRT do emitente for igual a 1 (Simples Nacional) ou Obrig. 1090 Rej. Rejeição: Tipo de Regime de Apuração incompatível 2 (Simples Nacional, excesso sublimite) e a tag com contribuinte Optante pelo Simples Nacional tpRegimeIBSCBS estiver informada: o valor DEVE ser igual a 1. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 02 Se CRT do emitente for igual a 3 (Regime Normal) e a Obrig. 1091 Rej. Rejeição: Tipo de Regime de Apuração incompatível tag tpRegimeIBSCBS estiver informada: o valor DEVE com contribuinte do Regime Normal ser igual a 2, 3 ou 4. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 03 Se CRT do emitente for igual a 4 (MEI - Obrig. 1092 Rej. Rejeição: Tipo de Regime de Apuração não deve ser Microempreendedor Individual): o campo informado para MEI tpRegimeIBSCBS NÃO DEVE ser informado. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 01 Se CRT do emitente for igual a 1 (Simples Nacional) ou 2 (Simples Nacional, excesso sublimite) e a tag tpRegimeIBSCBS estiver informada: o valor DEVE ser igual a 1. Obrig. 1090 Rej. Rejeição: Tipo de Regime de Apuração incompatível com contribuinte Optante pelo Simples Nacional |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 02 Se CRT do emitente for igual a 3 (Regime Normal) e a tag tpRegimeIBSCBS estiver informada: o valor DEVE ser igual a 2, 3 ou 4. Obrig. 1091 Rej. Rejeição: Tipo de Regime de Apuração incompatível com contribuinte do Regime Normal |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 03 Se CRT do emitente for igual a 4 (MEI - Microempreendedor Individual): o campo tpRegimeIBSCBS NÃO DEVE ser informado. Obrig. 1092 Rej. Rejeição: Tipo de Regime de Apuração não deve ser informado para MEI |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 5 Grupo de informações da composição do valor de IBS e CBS para SN
 
-| # | Campo | Ele | Pai | Tipo | Ocor. | Ocor. | Tam. | Tam. | Descrição/Observação |  |  |
+| # | Campo | Ele | Pai | Tipo |  | Ocor. |  | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | gTribSN | G | IBSCBS | - | 0-1 | 0-1 |  |  |  | Grupo de informações da composição do valor do |  |
+| 1 | gTribSN | G | IBSCBS | - |  | 0-1 |  |  |  | Grupo de informações da composição do valor do |  |
 |  |  |  |  |  |  |  |  |  |  | IBS e da CBS para o Simples Nacional |  |
-| 2 | gIBSSN | G | gTribSN | - | 0-1 | 0-1 |  |  |  | Grupo de informações da composição do valor do |  |
+| 2 | gIBSSN | G | gTribSN | - |  | 0-1 |  |  |  | Grupo de informações da composição do valor do |  |
 |  |  |  |  |  |  |  |  |  |  | IBS para o Simples Nacional |  |
 | 3 pIBSSN E gIBSSN N 1-1 3v2-4 Alíquota efetiva do IBS para os Optantes do Simples Observação: nos anos de 2027 e 2028, no caso de Compra Governamental: - Se tpEnteGov igual a ”1-União”, pIBSSN deve ser zero; - Se tpEnteGov diferente de ”1-União”, pIBSSN deve ser a alíquota efetiva do Simples Nacional para o IBS. |  |  |  |  |  |  |  |  |  |  |  |
 | 4 vIBSSN E gIBSSN N 1-1 13v2 Valor do IBS para os Optantes do Simples Nacional |  |  |  |  |  |  |  |  |  |  |  |
-| 5 | gCBSSN | G | gTribSN | - | 0-1 | 0-1 |  |  |  | Grupo de informações da composição do valor da |  |
+| 5 | gCBSSN | G | gTribSN | - |  | 0-1 |  |  |  | Grupo de informações da composição do valor da |  |
 |  |  |  |  |  |  |  |  |  |  | CBS para o Simples Nacional |  |
 | 6 pCBSSN E gCBSSN N 1-1 3v2-4 Alíquota efetiva da CBS para os Optantes do Simples Observação: nos anos de 2027 e 2028, no caso de Compra Governamental: - Se tpEnteGov igual a ”1-União”, pCBSSN deve ser a soma das alíquotas efetivas de IBS e CBS para o Simples Nacional; - Se tpEnteGov diferente de ”1-União”, pCBSSN deve ser a alíquota efetiva do Simples Nacional para a CBS. |  |  |  |  |  |  |  |  |  |  |  |
 | 7 vCBSSN E gCBSSN N 1-1 13v2 Valor do CBS para os Optantes do Simples Nacional |  |  |  |  |  |  |  |  |  |  |  |
@@ -184,11 +184,31 @@ A tag não deve ser informada para situações diversas das mencionadas acima.
 
 Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo NT 2026.005 v1.00
 
+<!-- figura 7f7b3b359d25 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `IBSCBS` com a tributação do Simples Nacional (`gTribSN`)
+>
+> - `IBSCBS`: Grupo de informações do IBS e CBS. Filhos em ordem:
+>   - `CST`: Código Situação Tributária do IBS/CBS
+>   - `cClassTrib`
+>   - `indDoacao` (opcional)
+>   - `gIBSCBS` (opcional; tem filhos não mostrados)
+>   - `gTribSN` (opcional). Tipo `TTribSN`, filhos em ordem:
+>     - `gIBSSN` (opcional): Tributação SN do IBS. Filhos em ordem:
+>       - `pIBSSN`: Alíquota do IBS SN
+>       - `vIBSSN`: Valor do IBS SN
+>     - `gCBSSN` (opcional; destacado em azul): Tributação SN do CBS. Filhos em ordem:
+>       - `pCBSSN`: Alíquota do CBS SN
+>       - `vCBSSN`: Valor do CBS SN
+>   - `gEstornoCred` (opcional): Informado conforme indicador no cClassTrib (tem filhos não mostrados)
+
 6 Regras de Validação do SN
 
 |  | # |  |  | Regra de Validação |  |  |  | Aplic. |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Se o CST informado possuir indicador que EXIGE Obrig 315 Rej. Rejeição: Grupo IBS/CBS deve ser preenchido para o preenchimento do grupo de informações específicas do CST informado IBS/CBS, este grupo DEVE estar informado (grupo: gIBSCBS) Exceção: Se o CRT informado pelo emitente for 1- Simples Nacional, 2- Simples Nacional, excesso sublimite de receita bruta ou 4 -MEI, o grupo gIBSCBS NÃO será exigido Exceção: Esta RV não se aplica quando CRT=”1- Simples Nacional” e tpRegimeIBSCBS não informado. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 01 Se o CST informado possuir indicador que EXIGE preenchimento do grupo de informações específicas do IBS/CBS, este grupo DEVE estar informado (grupo: gIBSCBS) ~~Exceção: Se o CRT informado pelo emitente for 1-~~ ~~Simples Nacional, 2- Simples Nacional, excesso~~ ~~sublimite de receita bruta ou 4 -MEI, o grupo gIBSCBS~~ ~~NÃO será exigido~~ Obrig 315 Rej. Rejeição: Grupo IBS/CBS deve ser preenchido para o CST informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | Exceção: Esta RV não se aplica quando CRT=”1- |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | Simples Nacional” e tpRegimeIBSCBS não informado. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 02 |  |  |  | Se CRT = 1 e tpRegimeIBSCBS NÃO estiver informado |  |  | Obrig. |  |  | 1100 |  |  | Rej. |  |  | Rejeição: Grupo de informações do IBS e CBS (gIBSCBS) NÃO PODE ser informado para optante sem regime regular |  |  |
@@ -224,6 +244,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 Página 6 / 12
 
+> **Riscado no original (texto retirado nesta versão):** Exceção: Se o CRT informado pelo emitente for 1- · Simples Nacional, 2- Simples Nacional, excesso · sublimite de receita bruta ou 4 -MEI, o grupo gIBSCBS · NÃO será exigido
 
 <!-- página 7 -->
 
@@ -332,7 +353,7 @@ Página 8 / 12
 
 Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo NT 2026.005 v1.00
 
-7 Grupo de Totais do DFe (CTe Simplificado)  # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+7 Grupo de Totais do DFe (CTe Simplificado)
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,13 +362,26 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 | 4 vIBSSN E gTribSN N 1-1 13v2 Valor Total do IBS para os Optantes do Simples Nacional |  |  |  |  |  |  |  |  |  |
 | 7 vCBSSN E gTribSN N 1-1 13v2 Valor Total do CBS para os Optantes do Simples Nacional |  |  |  |  |  |  |  |  |  |
 
-# Regra de Validação Aplic. cStat Efeito Mensagem
+<!-- figura c101cafd633a -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `IBSCBSTot` com os totais do Simples Nacional (`gTribSN`)
+>
+> - `IBSCBSTot` (opcional; destacado em azul): Total de IBS e CBS. Tipo `TIBSCBSTot`, filhos em ordem:
+>   - `vBCIBSCBS`: Total Base de Calculo
+>   - `gIBS`: Totalização do IBS (tem filhos não mostrados)
+>   - `gCBS`: Totalização da CBS (tem filhos não mostrados)
+>   - `gTribSN` (opcional): "Totalização da CBS" (descrição como está na figura). Filhos em ordem:
+>     - `vIBSSN`: Valor total de IBS SN
+>     - `vCBSSN`: Valor total da CBS SN
+>   - `gEstornoCred` (opcional): Totalização do estorno de crédito (tem filhos não mostrados)
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| 01 O grupo total da tributação do Simples Nacional Obrig. 1110 Rej. Rejeição: Total de Tributação SN deve ser informada deverá ser informado se pelo menos um dos itens se existir tributação de Simples Nacional no apresentar o grupo gTribSN (IBSCBS\gTribSN) documento |  |  |  |  |  |
-| 02 O total de IBS SN (Se informando) deverá ser a Obrig. 1111 Rej. Rejeição: Total de IBS SN difere da soma dos itens soma do campo vIBSSN informados nos itens |  |  |  |  |  |
-| 03 O total do CBS SN (Se informando) deverá ser a Obrig. 1112 Rej. Rejeição: Total de CBS SN difere da soma dos itens soma do campo vCBSSN informados nos itens |  |  |  |  |  |
+| 01 O grupo total da tributação do Simples Nacional deverá ser informado se pelo menos um dos itens apresentar o grupo gTribSN (IBSCBS\gTribSN) Obrig. 1110 Rej. Rejeição: Total de Tributação SN deve ser informada se existir tributação de Simples Nacional no documento |  |  |  |  |  |
+| 02 O total de IBS SN (Se informando) deverá ser a soma do campo vIBSSN informados nos itens Obrig. 1111 Rej. Rejeição: Total de IBS SN difere da soma dos itens |  |  |  |  |  |
+| 03 O total do CBS SN (Se informando) deverá ser a soma do campo vCBSSN informados nos itens Obrig. 1112 Rej. Rejeição: Total de CBS SN difere da soma dos itens |  |  |  |  |  |
 
 Página 9 / 12
 
@@ -376,7 +410,7 @@ e da eventual necessidade de constituição de crédito tributário.
 
 Autor do Evento: Administração Tributária
 
-Código do Tipo de Evento: 412140  Schema XML: evTributacaoSN_v9.99.xsd # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+Código do Tipo de Evento: 412140 Schema XML: evTributacaoSN_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -425,7 +459,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 Função: Evento para indicar o cancelamento de um evento de Tributação do Simples Nacional nas ocasiões em que ocorrer erro na geração do evento.
 
-Autor do Evento: Administração Tributária  Código do Tipo de Evento: 412141 (Este evento exige existência do DFe em situação autorizado)  Schema XML: evCancTribSN_v9.99.xsd
+Autor do Evento: Administração Tributária Código do Tipo de Evento: 412141 (Este evento exige existência do DFe em situação autorizado) Schema XML: evCancTribSN_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,10 +467,12 @@ Autor do Evento: Administração Tributária  Código do Tipo de Evento: 412141 
 | IP02 descEvento E IP01 C 1-1 46 Descrição do Evento: “Cancelamento da Tributação do Simples Nacional” |  |  |  |  |  |  |  |
 | IP03 nProt E IP01 N 1-1 15 Informar o número do protocolo de autorização do DFe |  |  |  |  |  |  |  |
 
+IP04 nProtEvTribSN E IP01 N 1-1 15 Informar o número do protocolo de autorização do evento de tributação do SN que será cancelado
+
 10 Regra de Validação para CTe Complementar
 
-Obrig. 909 Rej. Rejeição: As chaves de acesso de todos os CTes complementados devem corresponder ao mesmo período (ano e mês).
+Se Tipo do CTe=1 (Complementar) e emitente com CRT 1=Simples Nacional OU 2 = Simples Nacional, excesso sublimite de receita bruta OU 3 = Regime Normal com indicador de SN Pendente (tag tpRegimeIBSCBS = 2) OU CRT 4=Simples Nacional - Microempreendedor Individual – MEI: Quando Informados múltiplos CTes para serem complementados - Chaves de acesso dos CTes complementados com ano e mês de emissão diferentes.
 
-Se Tipo do CTe=1 (Complementar) e emitente com CRT 1=Simples Nacional OU 2 = Simples Nacional, excesso sublimite de receita bruta OU 3 = Regime Normal com indicador de SN Pendente (tag tpRegimeIBSCBS = 2) OU CRT 4=Simples Nacional - Microempreendedor Individual – MEI:  Quando Informados múltiplos CTes para serem complementados - Chaves de acesso dos CTes complementados com ano e mês de emissão diferentes.
+Obrig. 909 Rej. Rejeição: As chaves de acesso de todos os CTes complementados devem corresponder ao mesmo período (ano e mês).
 
 Página 12 / 12

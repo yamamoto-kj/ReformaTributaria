@@ -1,11 +1,23 @@
 # CTe_Nota_Tecnica_2021_001
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2021_001.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2021_001.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2021.001
+<!-- figura 89d67b2aad7b -->
+
+> **[Figura, página 1, descrita em texto a partir da imagem]**
+>
+> Texto: Capa da Nota Técnica 2021.001 do CT-e
+>
+> Logotipos: CTe (Conhecimento de Transporte Eletrônico), GTVe (Guia de Transporte de Valores Eletrônico), CTeOS (Conhecimento de Transporte Eletrônico - Outros serviços) e ENCAT.
+>
+> Projeto Conhecimento de Transporte Eletrônico
+> Nota Técnica 2021.001
+> Versão 1.00 – janeiro de 2021
+
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2021.001
 
 Versão 1.00 – janeiro de 2021
 
@@ -42,8 +54,6 @@ Versão Publicação Descrição
 | 1.00 |  | 01/2021 |  |  | Versão inicial da NT |  |
 | --- | --- | --- | --- | --- | --- | --- |
 
-1.00 01/2021 Versão inicial da NT
-
 3
 
 
@@ -53,9 +63,9 @@ Página 4 de 7
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -89,14 +99,14 @@ Página 5 de 7
 
 2 Validação de duplicidade da chave natural
 
-A Autorização de CT-e, CT-e OS e GTVe apresenta uma regra de validação que garante a unicidade da chave natural do Documento Fiscal Eletrônico composta por CNPJ/CPF, Modelo, Série e Número.  Essa validação, no entanto, tolera a autorização em duplicidade em ambiente de contingência SVC desde que a chave de acesso seja diferenciada pela Forma de Emissão SVC.  Prevendo a possibilidade futura de existirem múltiplos ambientes de autorização ativos, faz-se necessário esclarecer que essa validação, de modo geral, deve considerar o ambiente de autorização para o qual o documento foi transmitido, identificado pela Forma de Emissão e endereço do serviço de recepção acionado.  Em caso de autorização da mesma numeração em sites distintos, cabe ao emitente tomar as providências em relação a duplicidade ou não do fato gerador representado pela numeração dos DF-e autorizados.
+A Autorização de CT-e, CT-e OS e GTVe apresenta uma regra de validação que garante a unicidade da chave natural do Documento Fiscal Eletrônico composta por CNPJ/CPF, Modelo, Série e Número. Essa validação, no entanto, tolera a autorização em duplicidade em ambiente de contingência SVC desde que a chave de acesso seja diferenciada pela Forma de Emissão SVC. Prevendo a possibilidade futura de existirem múltiplos ambientes de autorização ativos, faz-se necessário esclarecer que essa validação, de modo geral, deve considerar o ambiente de autorização para o qual o documento foi transmitido, identificado pela Forma de Emissão e endereço do serviço de recepção acionado. Em caso de autorização da mesma numeração em sites distintos, cabe ao emitente tomar as providências em relação a duplicidade ou não do fato gerador representado pela numeração dos DF-e autorizados.
 
 | Validações das Regras de Negócio CT-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de CT-e Retornar Protocolo e data de autorização. G181 Obrig. 204 Rej. [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e |  |  |  |  |
-| Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de CT-e Retornar Protocolo e data de autorização. N104 Obrig. 204 Rej. [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e |  |  |  |  |
-| Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de GTVe Retornar Protocolo e data de autorização. Q57 Obrig. 204 Rej. [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e |  |  |  |  |
+| G181 Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de CT-e Retornar Protocolo e data de autorização. [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e Obrig. 204 Rej. |  |  |  |  |
+| N104 Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de CT-e Retornar Protocolo e data de autorização. [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e Obrig. 204 Rej. |  |  |  |  |
+| Q57 Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de GTVe Retornar Protocolo e data de autorização. [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e Obrig. 204 Rej. |  |  |  |  |
 
 5
 
@@ -112,18 +122,76 @@ As seguintes regras de validação deixam de ser aplicadas, valendo o entendimen
 | Validações das Regras de Negócio CT-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Se Tipo de Emissão diferente de EPEC (tpEmis&lt;&gt;4): G184 Acessar BD CTE-Inutilização Obrig. 206 Rej. - Número do CT-e não deve estar inutilizado |  |  |  |  |
-| Acessar BD CTE-Inutilização N107 Obrig. 206 Rej. - Número do CT-e não deve estar inutilizado |  |  |  |  |
+| G184 ~~Se Tipo de Emissão diferente de EPEC (tpEmis&lt;&gt;4):~~ Acessar BD CTE-Inutilização - Número do CT-e não deve estar inutilizado Obrig. 206 Rej. |  |  |  |  |
+| N107 Acessar BD CTE-Inutilização - Número do CT-e não deve estar inutilizado Obrig. 206 Rej. |  |  |  |  |
 
 4 Alterações no Schema XML
 
 As tags de UF de emplacamento de veículo do leiaute do CT-e OS rodoviário e da GTVe passam a ser de preenchimento opcional em virtude dessa informação não existir mais no emplacamento de veículo para a placa padrão Mercosul.
 
+<!-- figura ddfe04508f89 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `rodoOS` (modal rodoviário do CT-e OS), com `UF` do veículo opcional
+>
+> Uma seta vermelha aponta para a `UF` de `veic`, destacada em azul e desenhada como opcional (caixa tracejada).
+>
+> - `rodoOS`: Informações do modal Rodoviário. Filhos em ordem:
+>   - escolha, um destes:
+>     - `TAF`: Termo de Autorização de Fretamento – TAF
+>     - `NroRegEstadual`: Número do Registro Estadual
+>   - `veic` (opcional): Dados do Veículo. Filhos em ordem:
+>     - `placa`: Placa do veículo
+>     - `RENAVAM` (opcional): RENAVAM do veículo
+>     - `prop` (opcional): Proprietário ou possuidor do Veículo. Só preenchido quando o veículo não pertencer à empresa emitente do CT-e OS. Filhos em ordem:
+>       - escolha, um destes:
+>         - `CPF`: Número do CPF
+>         - `CNPJ`: Número do CNPJ
+>       - escolha, um destes:
+>         - `TAF`: Termo de Autorização de Fretamento – TAF
+>         - `NroRegEstadual`: Número do Registro Estadual
+>       - `xNome`: Razão Social ou Nome do proprietário
+>       - sequência opcional:
+>         - `IE`: Inscrição Estadual
+>         - `UF`: UF
+>       - `tpProp`: Tipo Proprietário ou possuidor
+>     - `UF` (opcional; destacado): UF em que veículo está licenciado
+>   - `infFretamento` (opcional; tem filhos não mostrados; descrição cortada na figura)
+
 6
 
+> **Riscado no original (texto retirado nesta versão):** G184 · Se Tipo de Emissão diferente de EPEC (tpEmis&lt;&gt;4): · Acessar BD CTE-Inutilização · - Número do CT-e não deve estar inutilizado · Obrig. · 206 · Rej. · N107 · Acessar BD CTE-Inutilização · - Número do CT-e não deve estar inutilizado · Obrig. · 206 · Rej.
 
 <!-- página 7 -->
 
 Página 7 de 7
+
+<!-- figura 41f04848ddd5 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura da GTV-e (`TGTVe`), com `UF` do veículo opcional
+>
+> Recorte da árvore, cortada em cima e embaixo. Uma seta vermelha aponta para a `UF` de `infVeiculo`, destacada em azul e desenhada como opcional (caixa tracejada).
+>
+> - `TGTVe`: Tipo Guia de Transporte de Valores Eletrônica (Modelo 64). Sequência, com outros filhos cortados na figura:
+>   - `infCte`: Informações do CT-e do tipo GTV-e. Filhos em ordem:
+>     - `ide`: Identificação da GTV-e
+>     - `compl` (opcional): Dados complementares da GTV-e para fins operacionais ou comerciais
+>     - `emit`: Identificação do Emitente da GTV-e
+>     - `rem`: Informações do Remetente
+>     - `dest`: Informações do Destinatário
+>     - `origem` (opcional): Informações do endereço da origem do serviço
+>     - `destino` (opcional): Informações do endereço do destino do serviço
+>     - `detGTV`: Grupo de informações detalhadas da GTV-e. Filhos em ordem:
+>       - `infEspecie` (`1..∞`): Informações das Espécies transportadas (tem filhos não mostrados)
+>       - `qCarga`: Quantidade de volumes/malotes
+>       - `infVeiculo` (`1..∞`): Grupo de informações dos veículos utilizados no transporte de valores. Filhos em ordem:
+>         - `placa`: Placa do veículo
+>         - `UF` (opcional; destacado): UF em que veículo está licenciado
+>         - `RNTRC` (opcional): RNTRC do transportador
+>     - `autXML` (opcional, `0..10`): Autorizados para download do XML do DF-e
+>     - `infRespTec` (opcional): Informações do Responsável Técnico pela emissão do DF-e
 
 7

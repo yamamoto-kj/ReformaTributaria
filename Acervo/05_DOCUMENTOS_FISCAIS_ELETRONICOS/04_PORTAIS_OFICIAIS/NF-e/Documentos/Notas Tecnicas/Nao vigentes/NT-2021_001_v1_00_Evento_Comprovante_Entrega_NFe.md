@@ -1,11 +1,11 @@
 # NT-2021_001_v1_00_Evento_Comprovante_Entrega_NFe
 
-> Conversão automática do PDF original `NT-2021_001_v1_00_Evento_Comprovante_Entrega_NFe.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-2021_001_v1_00_Evento_Comprovante_Entrega_NFe.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Sistema Nota Fiscal Eletrônica    Nota Técnica 2021.001    Evento Comprovante de Entrega da NF-e          Versão 1.00 - Fevereiro 2021
+Sistema Nota Fiscal Eletrônica Nota Técnica 2021.001 Evento Comprovante de Entrega da NF-e Versão 1.00 - Fevereiro 2021
 
 
 <!-- página 2 -->
@@ -101,13 +101,13 @@ Projeto Nota Fiscal Eletrônica NT 2021.001 – Evento Comprovante de Entrega da
 
 1 Resumo
 
-As empresas e as transportadoras continuam utilizando o tradicional “Canhoto da Nota Fiscal” contido na representação impressa da NF-e para comprovação da entrega da mercadoria ao destinatário.  O “Comprovante de Entrega da NF-e” auxilia a instrução de processos administrativos, judiciais e financeiros que envolvem a relação emissor/destinatário da NF-e, ou transportador responsável pela entrega da Mercadoria (emissor CT-e).  Esta nota técnica tem o objetivo instituir uma infraestrutura digital de comprovação de entrega/recebimento de mercadorias, a partir da captura de imagens e registros de eventos nos documentos fiscais eletrônicos utilizados pelas empresas emitentes de NF-e.  Para a NF-e, quando a entrega não estiver relacionada com um Conhecimento de Transporte Eletrônico (CT-e), criam-se os eventos abaixo a serem gerados pela empresa emitente da NF-e:
+As empresas e as transportadoras continuam utilizando o tradicional “Canhoto da Nota Fiscal” contido na representação impressa da NF-e para comprovação da entrega da mercadoria ao destinatário. O “Comprovante de Entrega da NF-e” auxilia a instrução de processos administrativos, judiciais e financeiros que envolvem a relação emissor/destinatário da NF-e, ou transportador responsável pela entrega da Mercadoria (emissor CT-e). Esta nota técnica tem o objetivo instituir uma infraestrutura digital de comprovação de entrega/recebimento de mercadorias, a partir da captura de imagens e registros de eventos nos documentos fiscais eletrônicos utilizados pelas empresas emitentes de NF-e. Para a NF-e, quando a entrega não estiver relacionada com um Conhecimento de Transporte Eletrônico (CT-e), criam-se os eventos abaixo a serem gerados pela empresa emitente da NF-e:
 
- Comprovante de Entrega da NF-e (tpEvento=110130);  Cancelamento do Comprovante de Entrega da NF-e (tpEvento=110131).   2 Definições Gerais
+ Comprovante de Entrega da NF-e (tpEvento=110130);  Cancelamento do Comprovante de Entrega da NF-e (tpEvento=110131). 2 Definições Gerais
 
 2.1 Webservice de Evento
 
-O Ambiente Nacional disponibiliza um Webservice geral de Eventos que é utilizado para Manifestação do Destinatário e outros tipos de Eventos.  Este evento de “Comprovante de Entrega da NF-e” será implementado unicamente no Webservice de Eventos do Ambiente Nacional, na URL: https://www.nfe.fazenda.gov.br/NFeRecepcaoEvento4/NFeRecepcaoEvento4.asmx.   2.2 Prazo da versão em homologação
+O Ambiente Nacional disponibiliza um Webservice geral de Eventos que é utilizado para Manifestação do Destinatário e outros tipos de Eventos. Este evento de “Comprovante de Entrega da NF-e” será implementado unicamente no Webservice de Eventos do Ambiente Nacional, na URL: https://www.nfe.fazenda.gov.br/NFeRecepcaoEvento4/NFeRecepcaoEvento4.asmx. 2.2 Prazo da versão em homologação
 
 A implementação prevista nesta NT é facultativa, portanto as empresas interessadas nesse assunto podem praticar os prazos que julgarem conveniente em relação a implantação em homologação e a posterior implantação em produção.
 
@@ -122,7 +122,7 @@ Projeto Nota Fiscal Eletrônica NT 2021.001 – Evento Comprovante de Entrega da
 
 3.1 Leiaute Mensagem de Entrada
 
-O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue o leiaute da mensagem de entrada deste evento.  Schema XML: envEventoEntregaNFe_v9.99.xsd
+O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue o leiaute da mensagem de entrada deste evento. Schema XML: envEventoEntregaNFe_v9.99.xsd
 
 | # | Campo | Ele |  | Pai | Tipo | Ocor | Tam | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,9 +169,9 @@ Projeto Nota Fiscal Eletrônica NT 2021.001 – Evento Comprovante de Entrega da
 | P91 | Signature | G |  | P04 | XML | 1-1 | - | Assinatura Digital do documento XML, a assinatura |
 |  |  |  |  |  |  |  |  | deverá ser aplicada no elemento infEvento |
 
-E  P17 D 0-1 - Data e hora da geração do hash do Comprovante de Entrega da NF-e. Formato AAAA-MMDDThh:mm:ssTZD. P91 Signature G  P04 XML 1-1 - Assinatura Digital do documento XML, a assinatura deverá ser aplicada no elemento infEvento   3.2 Leiaute Mensagem de Retorno
+3.2 Leiaute Mensagem de Retorno
 
-O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue o leiaute da mensagem de retorno (resposta) deste evento.  Schema XML: retEnvEventoEntregaNFe_v1.0.xsd
+O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue o leiaute da mensagem de retorno (resposta) deste evento. Schema XML: retEnvEventoEntregaNFe_v1.0.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocorr | Tam | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -214,15 +214,15 @@ Projeto Nota Fiscal Eletrônica NT 2021.001 – Evento Comprovante de Entrega da
 
 3.3 Descrição do Processo de Recepção de Evento
 
-O Web Service de Evento é acionado pelo interessado, emissor de NF-e, que deve enviar mensagem com o pedido de autorização do evento da NF-e.  O processo de Registro de Eventos recebe eventos em uma estrutura de lotes, que pode conter de 1 a 20 eventos.   3.4 Validação do Certificado de Transmissão
+O Web Service de Evento é acionado pelo interessado, emissor de NF-e, que deve enviar mensagem com o pedido de autorização do evento da NF-e. O processo de Registro de Eventos recebe eventos em uma estrutura de lotes, que pode conter de 1 a 20 eventos. 3.4 Validação do Certificado de Transmissão
 
 Regras de validação idênticas aos demais Web Services, podendo gerar os erros:
 
- 280: “Rejeição: Certificado Transmissor inválido”  281: “Rejeição: Certificado Transmissor Data Validade”  283: “Rejeição: Certificado Transmissor – erro Cadeia de Certificação”  286: “Rejeição: Certificado Transmissor erro no acesso a LCR”  284: “Rejeição: Certificado Transmissor revogado”  285: “Rejeição: Certificado Transmissor difere ICP-Brasil”  282: “Rejeição: Certificado Transmissor sem CNPJ/CPF”   3.5 Validação Inicial da Mensagem no Web Service
+ 280: “Rejeição: Certificado Transmissor inválido”  281: “Rejeição: Certificado Transmissor Data Validade”  283: “Rejeição: Certificado Transmissor – erro Cadeia de Certificação”  286: “Rejeição: Certificado Transmissor erro no acesso a LCR”  284: “Rejeição: Certificado Transmissor revogado”  285: “Rejeição: Certificado Transmissor difere ICP-Brasil”  282: “Rejeição: Certificado Transmissor sem CNPJ/CPF” 3.5 Validação Inicial da Mensagem no Web Service
 
 Regras de validação idênticas aos demais Web Services, podendo gerar os erros:
 
- 214: “Rejeição: Tamanho da mensagem excedeu o limite estabelecido”  108: “Serviço Paralisado Momentaneamente (curto prazo)”  109: “Serviço Paralisado sem Previsão”  410: “Rejeição: UF informada no campo cUF não é atendida pelo WebService”  239: “Rejeição: Versão do arquivo XML não suportada”   3.6 Validação da área de Dados
+ 214: “Rejeição: Tamanho da mensagem excedeu o limite estabelecido”  108: “Serviço Paralisado Momentaneamente (curto prazo)”  109: “Serviço Paralisado sem Previsão”  410: “Rejeição: UF informada no campo cUF não é atendida pelo WebService”  239: “Rejeição: Versão do arquivo XML não suportada” 3.6 Validação da área de Dados
 
 a) Validação de forma da área de dados
 
@@ -230,11 +230,11 @@ Regras de validação idênticas aos demais Web Services, podendo gerar os erros
 
  516: “Rejeição: Falha Schema XML, inexiste a tag raiz esperada para a mensagem”  517: “Rejeição: Falha Schema XML, inexiste atributo versão na tag raiz da mensagem”  215: “Rejeição: Falha Schema XML”  587: “Rejeição: Usar somente o namespace padrão da NF-e”  588: “Rejeição: Não é permitida a presença de caracteres de edição no início/fim da
 
-mensagem ou entre as tags da mensagem”  404: “Rejeição: Uso de prefixo de namespace não permitido”  402: “Rejeição: XML da área de dados com codificação diferente de UTF-8”  b) Extração dos eventos do lote e validação do Schema XML do evento
+mensagem ou entre as tags da mensagem”  404: “Rejeição: Uso de prefixo de namespace não permitido”  402: “Rejeição: XML da área de dados com codificação diferente de UTF-8” b) Extração dos eventos do lote e validação do Schema XML do evento
 
 Regras de validação idênticas aos demais Eventos, podendo gerar os erros:
 
- 491: “Rejeição: O tpEvento informado invalido”  492: “Rejeição: O verEvento informado invalido”  493: “Rejeição: Evento não atende o Schema XML específico”  c) Validação do Certificado Digital de Assinatura
+ 491: “Rejeição: O tpEvento informado invalido”  492: “Rejeição: O verEvento informado invalido”  493: “Rejeição: Evento não atende o Schema XML específico” c) Validação do Certificado Digital de Assinatura
 
 Regras de validação idênticas aos demais Web Services, podendo gerar os erros:
 
@@ -245,11 +245,11 @@ Página 7 / 14
 
 Projeto Nota Fiscal Eletrônica NT 2021.001 – Evento Comprovante de Entrega da NF-e
 
- 290: “Rejeição: Certificado Assinatura inválido”  291: “Rejeição: Certificado Assinatura Data Validade”  292: “Rejeição: Certificado Assinatura sem CNPJ/CPF”  293: “Rejeição: Certificado Assinatura – erro Cadeia de Certificação”  296: “Rejeição: Certificado Assinatura erro no acesso a LCR”  294: “Rejeição: Certificado Assinatura revogado”  295: “Rejeição: Certificado Assinatura difere ICP-Brasil”  d) Validação da Assinatura Digital
+ 290: “Rejeição: Certificado Assinatura inválido”  291: “Rejeição: Certificado Assinatura Data Validade”  292: “Rejeição: Certificado Assinatura sem CNPJ/CPF”  293: “Rejeição: Certificado Assinatura – erro Cadeia de Certificação”  296: “Rejeição: Certificado Assinatura erro no acesso a LCR”  294: “Rejeição: Certificado Assinatura revogado”  295: “Rejeição: Certificado Assinatura difere ICP-Brasil” d) Validação da Assinatura Digital
 
 Regras de validação idênticas aos demais Web Services, podendo gerar os erros:
 
- 298: “Rejeição: Assinatura difere do padrão do Sistema”  297: “Rejeição: Assinatura difere do calculado”  213: “Rejeição: CNPJ-Base do Autor difere do CNPJ-Base do Certificado Digital”  227: “Rejeição: ”CPF do Autor difere do CPF do Certificado Digital”   3.7 Validação das Regras de Negócio
+ 298: “Rejeição: Assinatura difere do padrão do Sistema”  297: “Rejeição: Assinatura difere do calculado”  213: “Rejeição: CNPJ-Base do Autor difere do CNPJ-Base do Certificado Digital”  227: “Rejeição: ”CPF do Autor difere do CPF do Certificado Digital” 3.7 Validação das Regras de Negócio
 
 | # | Regra de Validação | Aplic. | Msg | Descrição Erro |
 | --- | --- | --- | --- | --- |
@@ -337,7 +337,7 @@ de dados. Retornar cStat=”136-Evento registrado, mas não vinculado a NF-e”;
 
 4.1 Leiaute Mensagem de Entrada
 
-O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue o leiaute da mensagem de entrada deste evento.  Schema XML: envEventoCancEntregaNFe_v9.99.xsd
+O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue o leiaute da mensagem de entrada deste evento. Schema XML: envEventoCancEntregaNFe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor | Tam | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,6 +376,8 @@ Projeto Nota Fiscal Eletrônica NT 2021.001 – Evento Comprovante de Entrega da
 | P23 | nProtEvento | E | P17 | N | 1-1 | 15 | Informar o número do Protocolo de Autorização do Evento da NF-e a que se refere este cancelamento. |
 | P91 | Signature | G | P04 | XML | 1-1 | - | Assinatura Digital do documento XML, a assinatura |
 |  |  |  |  |  |  |  | deverá ser aplicada no elemento infEvento |
+
+4.2 Leiaute Mensagem de Retorno
 
 O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue o leiaute da mensagem de retorno (resposta) deste evento.
 
@@ -428,7 +430,7 @@ Projeto Nota Fiscal Eletrônica NT 2021.001 – Evento Comprovante de Entrega da
 
 4.6 Validação da área de Dados
 
-Idem descrição anterior para o Evento de “Comprovante de Entrega da NF-e”.   4.7 Validação das Regras de Negócio
+Idem descrição anterior para o Evento de “Comprovante de Entrega da NF-e”. 4.7 Validação das Regras de Negócio
 
 | # | Regra de Validação | Aplic. | Msg | Descrição Erro |
 | --- | --- | --- | --- | --- |
@@ -478,7 +480,7 @@ Projeto Nota Fiscal Eletrônica NT 2021.001 – Evento Comprovante de Entrega da
 | 4P15-10 | Acesso BD de Eventos (Chave: Chave de Acesso, tpEvento=110130, nSeqEvento): - Evento inexistente | Obrig. | 459 | Rejeição: Cancelamento de Evento inexistente |
 | 4P23-10 | - Número do Protocolo não encontrado | Obrig. | 460 | Rejeição: Protocolo do Evento difere do cadastrado |
 
-Evento inexistente 4P23-10 - Número do Protocolo não encontrado Obrig. 460 Rejeição: Protocolo do Evento difere do cadastrado  Nota: (*1) Validações genéricas do Registro de Evento.   4.8 Final do Processamento do Lote
+Nota: (*1) Validações genéricas do Registro de Evento. 4.8 Final do Processamento do Lote
 
 O processamento do lote pode resultar em:
 
@@ -524,7 +526,7 @@ A existência de um evento de “Comprovante de Entrega da NF-e”, não cancela
 | --- | --- |
 | 460 | Rejeição: Protocolo do Evento difere do cadastrado |
 
-460 Rejeição: Protocolo do Evento difere do cadastrado   6.2 Códigos de Rejeição Novos
+6.2 Códigos de Rejeição Novos
 
 | Código | Motivo de não atendimento da solicitação |
 | --- | --- |

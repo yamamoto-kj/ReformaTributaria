@@ -103,17 +103,58 @@ CAPÍTULO IV ...................................................................
 
 CAPÍTULO V .................................................................................................... 96 DOS PROCEDIMENTOS FISCAIS .................................................................. 96 Seção I.......................................................................................................... 96 Das Disposições Preliminares ................................................................... 96 Seção II......................................................................................................... 96 Da Ação Fiscal ............................................................................................. 96 Seção III........................................................................................................ 98 Do Auto de Infração .................................................................................... 98 Seção IV ....................................................................................................... 99 Da Estimativa Fiscal e do Arbitramento .................................................... 99 Subseção I ................................................................................................... 99 7
 
-PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS Da Apuração da Base de Cálculo .............................................................. 99 Subseção II ................................................................................................ 101 Da Estimativa Fiscal.................................................................................. 101 Subseção III ............................................................................................... 103 Do Arbitramento ........................................................................................ 103 Seção V ...................................................................................................... 105 Da Diligência e da Inspeção ..................................................................... 105 Seção VI ..................................................................................................... 105 Da Apreensão ............................................................................................ 105 Seção VII .................................................................................................... 107 Da Representação ..................................................................................... 107 Seção VIII ................................................................................................... 107 Do Regime Especial de Fiscalização ....................................................... 107 Seção IX ..................................................................................................... 108 Da Desclassificação da Escrita Contábil ................................................ 108 Seção X ...................................................................................................... 109 Do Ajuste Fiscal ........................................................................................ 109
+PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-CAPÍTULO VI ................................................................................................. 110 DA DÍVIDA ATIVA .......................................................................................... 110 TÍTULO VII ......................................................................................................... 111 DAS DISPOSIÇÕES FINAIS ............................................................................. 111
+Da Apuração da Base de Cálculo .............................................................. 99
 
-ANEXOS
+Subseção II ................................................................................................ 101
 
-ANEXO I - CALENDÁRIO FISCAL
+Da Estimativa Fiscal.................................................................................. 101
 
-ANEXO II - TABELAS PARA PARCELAMENTO DE DÉBITOS
+Subseção III ............................................................................................... 103
 
-ANEXO III -MODELO E ELEMENTOS DA NOTA FISCAL DE SERVIÇOS ELETRÔNICA - NFS-e
+Do Arbitramento ........................................................................................ 103
+
+Seção V ...................................................................................................... 105
+
+Da Diligência e da Inspeção ..................................................................... 105
+
+Seção VI ..................................................................................................... 105
+
+Da Apreensão ............................................................................................ 105
+
+Seção VII .................................................................................................... 107
+
+Da Representação ..................................................................................... 107
+
+Seção VIII ................................................................................................... 107
+
+Do Regime Especial de Fiscalização ....................................................... 107
+
+Seção IX ..................................................................................................... 108
+
+Da Desclassificação da Escrita Contábil ................................................ 108
+
+Seção X ...................................................................................................... 109
+
+Do Ajuste Fiscal ........................................................................................ 109
+
+CAPÍTULO VI ................................................................................................. 110
+
+DA DÍVIDA ATIVA .......................................................................................... 110
+
+TÍTULO VII ......................................................................................................... 111
+
+DAS DISPOSIÇÕES FINAIS ............................................................................. 111
+
+|  | ANEXOS |  |  | ANEXO I - CALENDÁRIO FISCAL |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | ANEXO II - TABELAS PARA PARCELAMENTO DE |  |
+|  |  |  |  | DÉBITOS |  |
+|  |  |  |  | ANEXO III -MODELO E ELEMENTOS DA NOTA |  |
+|  |  |  |  | FISCAL DE SERVIÇOS ELETRÔNICA - NFS-e |  |
+
+8
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS TÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
@@ -3361,97 +3402,134 @@ PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS por meio de órgãos de 
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-ANEXO I AO REGULAMENTO DO CÓDIGO TRIBUTÁRIO DO MUNICÍPIO DE PALMAS, INSTITUÍDO PELA LEI COMPLEMENTAR Nº 285, DE 31 DE OUTUBRO DE 2013. CALENDÁRIO FISCAL TABELA 1 - IMPOSTOS TABELA 1.1 - ISS Fato Gerador
+ANEXO I AO REGULAMENTO DO CÓDIGO TRIBUTÁRIO DO MUNICÍPIO DE
 
-Normal Vencimento
+PALMAS, INSTITUÍDO PELA LEI COMPLEMENTAR Nº 285, DE 31 DE
 
-Regime de Apuração Retenção e/ou Substituição Estimativa Tributária Vencimento Vencimento
+OUTUBRO DE 2013.
 
-Jan
+CALENDÁRIO FISCAL TABELA 1 - IMPOSTOS TABELA 1.1 - ISS
 
-10/02
+|  | Regime de Apuração |  |  |  |
+| --- | --- | --- | --- | --- |
+|  |  | Retenção e/ou |  |  |
+| Fato |  |  |  |  |
+|  | Normal | Substituição | Estimativa | Alíquota Fixa |
+| Gerador |  |  |  |  |
+|  |  | Tributária |  |  |
+|  | Vencimento | Vencimento | Vencimento | Vencimento |
+|  |  |  |  | 31/01 (1ª parcela |
+| Jan | 10/02 | 15/02 | 10/02 |  |
+|  |  |  |  | ou parcela única) |
+| Fev | 10/03 | 15/03 | 10/03 | 28/02 (2ª parcela) |
+| Mar | 10/04 | 15/04 | 10/04 | 31/03 (3ª parcela) |
+| Abr | 10/05 | 15/05 | 10/05 | 30/04 (4ª parcela) |
+| Maio | 10/06 | 15/06 | 10/06 | 31/05 (5ª parcela) |
+| Jun | 10/07 | 15/07 | 10/07 | 30/06 (6ª parcela) |
+| Jul | 10/08 | 15/08 | 10/08 | 31/07 (7ª parcela) |
+| Ago | 10/09 | 15/09 | 10/09 | 31/08 (8ª parcela) |
+| Set | 10/10 | 15/10 | 10/10 | 30/09 (9ª parcela) |
+| Out | 10/11 | 15/11 | 10/11 | 31/10 (10ª |
+|  |  |  |  | parcela) |
+| Nov | 10/12 | 15/12 | 10/12 | 30/11 (11ª |
+|  |  |  |  | parcela) |
+| Dez | 10/01 | 15/01 | 10/01 | 31/12 (12ª |
+|  |  |  |  | parcela) |
+| Conceituações: |  |  |  |  |
+| - Apuração Normal- ISS devido pelos contribuintes em relação aos serviços |  |  |  |  |
+| próprios; |  |  |  |  |
+| - Apuração por Retenção e/ou Substituição Tributária - ISS devido: |  |  |  |  |
+| a) por todos os que efetuarem a retenção na fonte; e/ou |  |  |  |  |
+| b) pelos substitutos tributários, independentemente de retenção na fonte; |  |  |  |  |
+| - Apuração por Estimativa -ISS lançado e cobrado pelo regime de estimativa; |  |  |  |  |
+| - Apuração por Alíquota Fixa -ISS devido pelos profissionais autônomos ou |  |  |  |  |
+| sociedades de profissionais devidamente enquadradas nesse regime. |  |  |  |  |
+| Observações: |  |  |  |  |
+| 1) As datas para pagamento do ISS devido pela apuração normal, retenção, |  |  |  |  |
+| substituição tributária e estimativa se referem ao mês subsequente ao do fato |  |  |  |  |
+| gerador; |  |  |  |  |
 
-15/02
+112
 
-10/02
+PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-Fev Mar Abr Maio Jun Jul Ago Set Out
+2) O pagamento do ISS estimado, quando se tratar de atividades com venda de ingressos, bilhetes, convites, fichas para admissão em jogos, cartelas, couvert, consumação mínima e congêneres, deverá ser feito antecipadamente, em até 2 (dois) dias úteis antes do evento, sob pena de sujeição a ação fiscal. TABELA 1.2 - IPTU
 
-10/03 10/04 10/05 10/06 10/07 10/08 10/09 10/10 10/11
+| Referência | Vencimento |
+| --- | --- |
+| 1ª parcela ou parcela única | 15/03 |
+| 2ª parcela | 15/04 |
+| 3ª parcela | 15/05 |
+| 4ª parcela | 15/06 |
+| 5ª parcela | 15/07 |
+| 6ª parcela | 15/08 |
+| 7ª parcela | 15/09 |
+| 8ª parcela | 15/10 |
+| 9ª parcela | 15/11 |
+| 10ª parcela | 15/12 |
 
-15/03 15/04 15/05 15/06 15/07 15/08 15/09 15/10 15/11
+TABELA 1.3 - ITBI
 
-10/03 10/04 10/05 10/06 10/07 10/08 10/09 10/10 10/11
+| Situação | Pagamento |
+| --- | --- |
+| Realização do ato ou da lavratura do instrumento público ou particular que configurar a obrigação | Antes da realização ou da lavratura |
 
-Nov
+2 - TAXAS TABELA 2.1. - TAXAS DE EXPEDIENTE E SERVIÇOS DIVERSOS
 
-10/12
+Pagamento Antes da realização dos respectivos atos ou serviços. TABELA 2.2. - TAXA DE COLETA DE LIXO
 
-15/12
-
-10/12
-
-Dez
-
-10/01
-
-15/01
-
-10/01
-
-Alíquota Fixa Vencimento 31/01 (1ª parcela ou parcela única) 28/02 (2ª parcela) 31/03 (3ª parcela) 30/04 (4ª parcela) 31/05 (5ª parcela) 30/06 (6ª parcela) 31/07 (7ª parcela) 31/08 (8ª parcela) 30/09 (9ª parcela) 31/10 (10ª parcela) 30/11 (11ª parcela) 31/12 (12ª parcela)
-
-Conceituações: - Apuração NormalISS devido pelos contribuintes em relação aos serviços próprios; - Apuração por Retenção e/ou Substituição Tributária - ISS devido:
-
-a) por todos os que efetuarem a retenção na fonte; e/ou
-
-b) pelos substitutos tributários, independentemente de retenção na fonte; - Apuração por Estimativa -ISS lançado e cobrado pelo regime de estimativa; - Apuração por Alíquota Fixa -ISS devido pelos profissionais autônomos ou sociedades de profissionais devidamente enquadradas nesse regime. Observações: 1) As datas para pagamento do ISS devido pela apuração normal, retenção, substituição tributária e estimativa se referem ao mês subsequente ao do fato gerador; 112
-
-PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS 2) O pagamento do ISS estimado, quando se tratar de atividades com venda de ingressos, bilhetes, convites, fichas para admissão em jogos, cartelas, couvert, consumação mínima e congêneres, deverá ser feito antecipadamente, em até 2 (dois) dias úteis antes do evento, sob pena de sujeição a ação fiscal.
-
-TABELA 1.2 - IPTU Referência 1ª parcela ou parcela única 2ª parcela 3ª parcela 4ª parcela 5ª parcela 6ª parcela 7ª parcela 8ª parcela 9ª parcela 10ª parcela
-
-Vencimento 15/03 15/04 15/05 15/06 15/07 15/08 15/09 15/10 15/11 15/12
-
-TABELA 1.3 - ITBI Situação Pagamento Realização do ato ou da lavratura do Antes da realização ou da instrumento público ou particular que lavratura configurar a obrigação 2 - TAXAS TABELA 2.1. - TAXAS DE EXPEDIENTE E SERVIÇOS DIVERSOS Pagamento Antes da realização dos respectivos atos ou serviços. TABELA 2.2. - TAXA DE COLETA DE LIXO Vencimento Nas mesmas datas determinadas para o IPTU, conforme Tabela 1.2 deste Anexo.
+Vencimento Nas mesmas datas determinadas para o IPTU, conforme Tabela 1.2 deste Anexo.
 
 113
 
-PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS TABELA 2.3. - TAXAS PELO PODER DE POLÍCIA Descrição Localização
+PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-Funcionamento
+TABELA 2.3. - TAXAS PELO PODER DE POLÍCIA
 
-Referência Na instalação, com estabelecimento Anual, para atividades licenciadas Na alteração
+| Descrição |  | Referência |  | Pagamento / |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Vencimento |  |
+| Localização |  | Na instalação, com |  | Antes do |  |
+|  |  | estabelecimento |  | licenciamento |  |
+| Funcionamento |  | Anual, para atividades |  | 31/01 |  |
+|  |  | licenciadas |  |  |  |
+|  |  | Na alteração |  | Antes do |  |
+|  |  |  |  | licenciamento |  |
+| Horário Especial de Funcionamento |  | Na instalação, com |  | Antes do |  |
+|  |  | estabelecimento |  | licenciamento |  |
+|  |  | Anual, para atividades |  | 31/01 |  |
+|  |  | licenciadas |  |  |  |
+|  |  | Na alteração |  | Antes do |  |
+|  |  |  |  | licenciamento |  |
+| Divertimentos Públicos |  | Por atividade |  | Antes do |  |
+|  |  |  |  | licenciamento |  |
+| Ocupação de Solo nas Vias e Logradouros |  | Por espécie |  | Antes do |  |
+|  |  |  |  | licenciamento |  |
+|  |  | Anual, para atividades |  | 31/01 |  |
+|  |  | licenciadas |  |  |  |
+| Propaganda e Publicidade |  | Por tipo |  | Antes do |  |
+|  |  |  |  | licenciamento |  |
+|  |  | Anual, para atividades |  | 31/01 |  |
+|  |  | licenciadas |  |  |  |
+| Comércio em Logradouro |  | Pela natureza dos produtos |  | Antes do |  |
+| Público |  |  |  | licenciamento |  |
+| Vigilância Sanitária |  | Na instalação ou liberação |  | Antes do |  |
+|  |  |  |  | licenciamento |  |
+|  |  | Anual, para atividades já |  | 31/01 |  |
+|  |  | licenciadas |  |  |  |
+| Execução de Obras e |  | Por tipo |  | Antes do |  |
+| Termo de Habite-se |  |  |  | licenciamento |  |
+| Loteamentos, |  | Por tipo |  | Antes do licenciamento |  |
+| Remanejamentos ou |  |  |  |  |  |
+| Desmembramentos de |  |  |  |  |  |
+| Área |  |  |  |  |  |
+| Licenciamento Ambiental |  | Por tipo |  | Antes do |  |
+|  |  |  |  | licenciamento |  |
+| Trânsito e Transportes |  | Por tipo |  | Antes do |  |
+|  |  |  |  | licenciamento |  |
+| Observação: |  |  |  |  |  |
 
-Horário Especial de Funcionamento
-
-Na instalação, com estabelecimento Anual, para atividades licenciadas Na alteração
-
-Divertimentos Públicos Ocupação de Solo nas Vias e Logradouros
-
-Por atividade Por espécie Anual, para atividades licenciadas Por tipo
-
-Propaganda e Publicidade Comércio em Logradouro Público
-
-Anual, para atividades licenciadas Pela natureza dos produtos Na instalação ou liberação
-
-Vigilância Sanitária Execução de Obras e Termo de Habite-se Loteamentos, Remanejamentos ou Desmembramentos de Área
-
-Anual, para atividades já licenciadas Por tipo
-
-Por tipo
-
-Licenciamento Ambiental
-
-Por tipo
-
-Trânsito e Transportes
-
-Por tipo
-
-Pagamento / Vencimento Antes do licenciamento 31/01 Antes do licenciamento Antes do licenciamento 31/01 Antes do licenciamento Antes do licenciamento Antes do licenciamento 31/01 Antes do licenciamento 31/01 Antes do licenciamento Antes do licenciamento 31/01 Antes do licenciamento Antes do licenciamento Antes do licenciamento Antes do licenciamento
-
-Observação: 114
+114
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS Pagamento / Vencimento As taxas anuais, quando devidas no decorrer do exercício financeiro, serão calculadas proporcionalmente a partir da ocorrência do fato gerador. Descrição
 
@@ -3463,7 +3541,43 @@ Referência
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-ANEXO II AO REGULAMENTO DO CÓDIGO TRIBUTÁRIO DO MUNICÍPIO DE PALMAS, INSTITUÍDO PELA LEI COMPLEMENTAR Nº 285, DE 31 DE OUTUBRO DE 2013. TABELAS PARA PARCELAMENTO DE DÉBITOS Tabela 1 - PARCELAMENTO DE DÉBITOS DE CONTRIBUINTES - PESSOA FÍSICA Número Máximo de Faixa Valor do Débito Fiscal - Em UFIP Parcelas 1 até 60,00 2 2 de 60,01 a 180,00 4 3 de 180,01 a 450,00 6 4 de 450,01 a 800,00 8 5 de 800,01 a 1.500,00 12 6 de 1.500,01 a 3.000,00 18 7 de 3.000,01 a 6.000,00 24 8 de 6.000,01 a 12.000,00 36 9 de 12.000,01 a 25.000,00 48 10 acima de 25.000,00 60 Tabela 2 - PARCELAMENTO DE DÉBITOS DE CONTRIBUINTES - PESSOA JURÍDICA Número Máximo de Faixa Valor do Débito Fiscal - Em UFIP Parcelas 1 até 180,00 2 2 de 180,01 a 540,00 4 3 de 540,01 a 1.350,00 6 4 de 1.350,01 a 2.400,00 8 5 de 2.400,01 a 4.500,00 12 6 de 4.500,01 a 8.100,00 18 7 de 8.100,01 a 14.500,00 24 8 de 14.500,01 a 26.500,00 36 9 de 26.500,01 a 50.000,00 48 10 de 50.000,01 a 80.000,00 60 11 de 80.000,01 a 125.000,00 72 12 acima de 125.000,00 96
+ANEXO II AO REGULAMENTO DO CÓDIGO TRIBUTÁRIO DO MUNICÍPIO DE
+
+PALMAS, INSTITUÍDO PELA LEI COMPLEMENTAR Nº 285, DE 31 DE
+
+OUTUBRO DE 2013.
+
+TABELAS PARA PARCELAMENTO DE DÉBITOS Tabela 1 - PARCELAMENTO DE DÉBITOS DE CONTRIBUINTES - PESSOA FÍSICA
+
+| Faixa | Valor do Débito Fiscal - Em UFIP | Número Máximo de Parcelas |
+| --- | --- | --- |
+| 1 | até 60,00 | 2 |
+| 2 | de 60,01 a 180,00 | 4 |
+| 3 | de 180,01 a 450,00 | 6 |
+| 4 | de 450,01 a 800,00 | 8 |
+| 5 | de 800,01 a 1.500,00 | 12 |
+| 6 | de 1.500,01 a 3.000,00 | 18 |
+| 7 | de 3.000,01 a 6.000,00 | 24 |
+| 8 | de 6.000,01 a 12.000,00 | 36 |
+| 9 | de 12.000,01 a 25.000,00 | 48 |
+| 10 | acima de 25.000,00 | 60 |
+
+Tabela 2 - PARCELAMENTO DE DÉBITOS DE CONTRIBUINTES - PESSOA JURÍDICA
+
+| Faixa | Valor do Débito Fiscal - Em UFIP | Número Máximo de Parcelas |
+| --- | --- | --- |
+| 1 | até 180,00 | 2 |
+| 2 | de 180,01 a 540,00 | 4 |
+| 3 | de 540,01 a 1.350,00 | 6 |
+| 4 | de 1.350,01 a 2.400,00 | 8 |
+| 5 | de 2.400,01 a 4.500,00 | 12 |
+| 6 | de 4.500,01 a 8.100,00 | 18 |
+| 7 | de 8.100,01 a 14.500,00 | 24 |
+| 8 | de 14.500,01 a 26.500,00 | 36 |
+| 9 | de 26.500,01 a 50.000,00 | 48 |
+| 10 | de 50.000,01 a 80.000,00 | 60 |
+| 11 | de 80.000,01 a 125.000,00 | 72 |
+| 12 | acima de 125.000,00 | 96 |
 
 116
 
@@ -3471,8 +3585,74 @@ PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
 ANEXO III AO REGULAMENTO DO CÓDIGO TRIBUTÁRIO DO MUNICÍPIO DE PALMAS, INSTITUÍDO PELA LEI COMPLEMENTAR Nº 285, DE 31 DE OUTUBRO DE 2013. MODELO DE NOTA FISCAL DE SERVIÇOS ELETRÔNICA (NFS-e)
 
+<!-- figura 07f3768e48a9 -->
+
+> **[Figura, página 117, descrita em texto a partir da imagem]**
+>
+> Modelo: NFS-e do Município de Palmas
+>
+> - Cabeçalho: brasão; "MUNICÍPIO DE PALMAS, Secretaria Municipal de Finanças, 104 Norte - Avenida JK Edifício Via Nobre Empresarial, Lote 28-A – Palmas - TO, CEP: 77.066-014; Telefone: (dado de exemplo)". À direita: "Nota: 2018000 00000001", "Código Verificação" (QR/quadro); "PREFEITURA MUNICIPAL - ISSQN".
+> - "NOTA FISCAL DE SERVIÇOS ELETRÔNICA - NFS-e": Emissão (Horário de Brasília), Período de Competência, Município de Prestação do Serviço, Reg. Especial Tributação, Exigibilidade do ISS.
+> - PRESTADOR DE SERVIÇOS: Razão Social, Nome Fantasia, E-mail, CPF/CNPJ, Inscrição Municipal, Inscrição Estadual, Simples Nacional, Incentivador Cultural, Fone/Fax, Endereço.
+> - TOMADOR DE SERVIÇOS: Nome/Razão Social, CPF/CNPJ, Inscrição Municipal, Inscrição Estadual, Fone/Fax, E-mail, Endereço.
+> - SERVIÇO PRESTADO. DESCRIÇÃO DOS SERVIÇOS.
+> - RETENÇÕES FEDERAIS: PIS (R$), COFINS (R$), INSS (R$), IR (R$), CSLL (R$), Outras Retenções (R$).
+> - VALORES: Valor dos Serviços (R$), Deduções (R$), Desconto Incondicionado (R$), Base de Cálculo (R$), Alíquota (%), ISS (R$), ISS Retido (R$), Desconto Condicionado (R$), Valor Líquido (R$), Valor Total da Nota (R$).
+> - OUTRAS INFORMAÇÕES.
+
 117
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS ELEMENTOS NOTA FISCAL DE SERVIÇOS ELETRÔNICA (NFS-e)
 
 118
+
+<!-- figura b9a99cf12c8e -->
+
+> **[Figura, página 118, descrita em texto a partir da imagem]**
+>
+> Texto: conteúdo obrigatório da NFS-e (decreto de Palmas, página digitalizada)
+>
+> I - dados do Município
+> II - número sequencial composto de quinze algarismos, iniciados pelo ano de emissão e reiniciado a cada ano;
+> III - código de verificação de autenticidade e QRCode;
+> IV - data e hora da emissão;
+> V - período de competência;
+> VI - município da prestação do serviço;
+> VII - regime especial de tributação
+> VIII - exigibilidade do ISS;
+> IX - identificação do prestador de serviços, com:
+> a) razão social;
+> b) Nome Fantasia
+> c) CPF ou CNPJ;
+> d) inscrição no Cadastro Mobiliário de Contribuintes - CMC;
+> e) inscrição estadual
+> f) simples nacional indicação sim ou não;
+> g) incentivador cultural, indicação sim ou não;
+> h) e-mail;
+> i) telefone e ou fax;
+> j) endereço;
+> X - identificação do tomador de serviços, com:
+> a) nome ou razão social;
+> b) CPF ou CNPJ;
+> c) inscrição no Cadastro Mobiliário de Contribuintes - CMC;
+> d) inscrição estadual
+> e) telefone ou fax;
+> f) e-mail;
+> g) endereço;
+> XI - serviço prestado - item da lista de serviços;
+> XII - cnae;
+> XIII - descrição dos serviços;
+> XIV - retenções federais PIS, COFINS, INSS, IR, CSLL e outras retenções;
+> XV - valores
+> a) valor dos serviços;
+> b) deduções (se houver);
+> c) desconto incondicionado (se houver);
+> d) base de cálculo;
+> e) alíquota;
+> f) ISS;
+> g) ISS retido;
+> h) desconto condicionado (se houver);
+> i) valor líquido;
+> j) valor total da nota;
+> XVI - outras informações;
+> O número da NFS-e será gerado pelo sistema, em ordem crescente sequencial sendo específico para cada estabelecimento do prestador de serviços.

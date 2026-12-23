@@ -1,6 +1,6 @@
 # manual-contribuintes-api-adn-snnfse-v1.1-20261103
 
-> Conversão automática do PDF original `manual-contribuintes-api-adn-snnfse-v1.1-20261103.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `manual-contribuintes-api-adn-snnfse-v1.1-20261103.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -32,9 +32,9 @@ Resumo do Documento
 
 <!-- página 3 -->
 
-1.1.  Descrição  As APIs descritas neste manual permitem que o contribuinte consulte documentos fiscais de serviços em que figure como emitente, tomador ou intermediário. Além disso, está disponível uma API para a consulta de eventos vinculados a um documento específico, mediante o uso da chave de acesso.  As consultas da API de Distribuição dos Contribuintes agora podem ser realizadas utilizando um certificado cujo CNPJ tenha o mesmo CNPJ Raiz do contribuinte para o qual se deseja consultar. No caso da consulta por NSU, um novo parâmetro foi adicionado, para que possa ser possível informar um CNPJ de consulta diferente do CNPJ do certificado utilizado para estabelecer a conexão (é feita a validação do CNPJ Raiz nesse caso, entre o parâmetro informado e o CNPJ do certificado utilizado).  1.1.1.  Métodos
+1.1. Descrição As APIs descritas neste manual permitem que o contribuinte consulte documentos fiscais de serviços em que figure como emitente, tomador ou intermediário. Além disso, está disponível uma API para a consulta de eventos vinculados a um documento específico, mediante o uso da chave de acesso. As consultas da API de Distribuição dos Contribuintes agora podem ser realizadas utilizando um certificado cujo CNPJ tenha o mesmo CNPJ Raiz do contribuinte para o qual se deseja consultar. No caso da consulta por NSU, um novo parâmetro foi adicionado, para que possa ser possível informar um CNPJ de consulta diferente do CNPJ do certificado utilizado para estabelecer a conexão (é feita a validação do CNPJ Raiz nesse caso, entre o parâmetro informado e o CNPJ do certificado utilizado). 1.1.1. Métodos
 
-a) GET /DFe/{NSU}  Retorna os documentos fiscais de serviço correspondente ao NSU informado. O solicitante informa um NSU e o sistema nacional retorna o DF-e associado. Este método foi atualizado para atender a alternância de perfis e procurações, sendo disponibilizados os seguintes tipos de consultas:  Consulta do próprio contribuinte: sem informar cnpjConsulta/cpfConsulta, são retornados os documentos do contribuinte identificado pelo certificado de transmissão.  Consulta por CNPJ do mesmo CNPJ base: cnpjConsulta deve ser sempre informado com 14 dígitos (CNPJ completo, com dígito verificador válido). Se os 8 primeiros dígitos (CNPJ base) coincidirem com o CNPJ base do certificado de transmissão, a consulta é autorizada sem necessidade de procuração.  Consulta mediante procuração: é necessária para consultar os documentos de outro contribuinte, ou seja:  * cnpjConsulta (14 dígitos) com CNPJ base diferente do CNPJ base do certificado de transmissão; ou  * cpfConsulta (11 dígitos) diferente do CPF do certificado de transmissão.  Nesses casos, a inscrição consultada deve ter outorgado procuração válida ao titular do certificado. Sem procuração, a requisição é rejeitada com o erro E2245. As procurações devem ser cadastradas pelo outorgante no Portal de Serviços da Receita Federal (https://servicos.receitafederal.gov.br/).  Atenção: os parâmetros cnpjConsulta e cpfConsulta não podem ser informados juntos. Se ambos forem preenchidos, a requisição é rejeitada com o erro E2244.  Lista completa de mensagens de erro, verificar item 1.1.2  Tipo da consulta: a resposta informa, na propriedade TipoConsulta, como a consulta foi autorizada: InscricaoCertificado (documentos do próprio titular do certificado), CnpjBase (CNPJ consultado com o mesmo CNPJ base do certificado) ou Procuracao (consulta de outra inscrição mediante procuração). Nas respostas de rejeição, o valor padrão é InscricaoCertificado.
+a) GET /DFe/{NSU} Retorna os documentos fiscais de serviço correspondente ao NSU informado. O solicitante informa um NSU e o sistema nacional retorna o DF-e associado. Este método foi atualizado para atender a alternância de perfis e procurações, sendo disponibilizados os seguintes tipos de consultas: Consulta do próprio contribuinte: sem informar cnpjConsulta/cpfConsulta, são retornados os documentos do contribuinte identificado pelo certificado de transmissão. Consulta por CNPJ do mesmo CNPJ base: cnpjConsulta deve ser sempre informado com 14 dígitos (CNPJ completo, com dígito verificador válido). Se os 8 primeiros dígitos (CNPJ base) coincidirem com o CNPJ base do certificado de transmissão, a consulta é autorizada sem necessidade de procuração. Consulta mediante procuração: é necessária para consultar os documentos de outro contribuinte, ou seja: * cnpjConsulta (14 dígitos) com CNPJ base diferente do CNPJ base do certificado de transmissão; ou * cpfConsulta (11 dígitos) diferente do CPF do certificado de transmissão. Nesses casos, a inscrição consultada deve ter outorgado procuração válida ao titular do certificado. Sem procuração, a requisição é rejeitada com o erro E2245. As procurações devem ser cadastradas pelo outorgante no Portal de Serviços da Receita Federal (https://servicos.receitafederal.gov.br/). Atenção: os parâmetros cnpjConsulta e cpfConsulta não podem ser informados juntos. Se ambos forem preenchidos, a requisição é rejeitada com o erro E2244. Lista completa de mensagens de erro, verificar item 1.1.2 Tipo da consulta: a resposta informa, na propriedade TipoConsulta, como a consulta foi autorizada: InscricaoCertificado (documentos do próprio titular do certificado), CnpjBase (CNPJ consultado com o mesmo CNPJ base do certificado) ou Procuracao (consulta de outra inscrição mediante procuração). Nas respostas de rejeição, o valor padrão é InscricaoCertificado.
 
 b) GET – /NFSe/{ChaveAcesso}/Eventos
 
@@ -45,7 +45,7 @@ Retorna os Documentos Fiscais de Serviço do tipo Evento vinculados à chave de 
 
 Consulta eventos por chave de acesso. O solicitante informa a chave de acesso de uma NFS-e e a API retorna todos os eventos vinculados à chave de acesso de NFS-e informada na consulta.
 
-1.1.2.  Mensagens de erro
+1.1.2. Mensagens de erro
 
 Os erros e alertas são retornados nas propriedades Erros e Alertas do corpo da resposta, no formato Codigo + Descricao. Lista das mensagens específicas da distribuição para contribuintes:
 
@@ -80,6 +80,6 @@ Os erros e alertas são retornados nas propriedades Erros e Alertas do corpo da 
 | E999 |  |  | 400 |  |  |  | Falha não tratada. A descrição traz um identificador para |  |
 |  |  |  |  |  |  |  | acionamento do suporte. |  |
 
-1.2.  Ambiente de produção restrita  Foi disponibilizada uma Swagger em ambiente de produção restrita destinada a testes por parte dos contribuintes.  Link ambiente de produção restrita:
+1.2. Ambiente de produção restrita Foi disponibilizada uma Swagger em ambiente de produção restrita destinada a testes por parte dos contribuintes. Link ambiente de produção restrita:
 
 https://adn.producaorestrita.nfse.gov.br/contribuintes/docs/index.html

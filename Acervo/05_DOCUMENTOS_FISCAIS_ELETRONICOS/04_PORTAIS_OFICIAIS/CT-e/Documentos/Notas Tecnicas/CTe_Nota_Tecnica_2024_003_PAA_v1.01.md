@@ -1,6 +1,6 @@
 # CTe_Nota_Tecnica_2024_003_PAA_v1.01
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2024_003_PAA_v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2024_003_PAA_v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -61,9 +61,9 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.003 PAA 1.01
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -77,7 +77,7 @@ Página 3 / 9
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.003 PAA 1.01
 
-1  Provedor de Assinatura e Autorização
+1 Provedor de Assinatura e Autorização
 
 O contribuinte emitente de Documento Fiscal Eletrônico poderá utilizar os serviços de um Provedor de
 
@@ -146,7 +146,7 @@ privada) no formato PEM RSA 1024 bits.
 
 As chaves são transformadas na estrutura RSA para assinatura digital XML com a seguinte definição:
 
-Chave Privada RSA (PrivateKey):  # Campo Ele Pai Tipo Ocor. Descrição/Observação
+Chave Privada RSA (PrivateKey):
 
 |  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -160,7 +160,7 @@ Chave Privada RSA (PrivateKey):  # Campo Ele Pai Tipo Ocor. Descrição/Observa�
 | Priv08 InverseQ E Priv01 Base64 1-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Priv09 D E Priv01 Base64 1-1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-Chave Pública RSA (PublicKey):  # Campo Ele Pai Tipo Ocor. Descrição/Observação
+Chave Pública RSA (PublicKey):
 
 |  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -254,12 +254,12 @@ documentos fiscais eletrônicos.
 
 |  | Grupo/Elemento |  |  |  | Pai | Descrição | Elem | Tipo | Ocorr | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| infPAA | nfPAA |  |  |  | infCte | Grupo de Informação do Provedor de | G |  | 0 - 1 |  |  |
+|  | infPAA |  |  |  | infCte | Grupo de Informação do Provedor de | G |  | 0 - 1 |  |  |
 |  |  |  |  |  |  | Assinatura e Autorização |  |  |  |  |  |
 |  |  | CNPJPAA |  |  | infPAA | CNPJ do Provedor de Assinatura e Autorização | E | C | 1 - 1 | 14 |  |
-| PAASignature |  | PAASignature |  |  | infPAA | Assinatura RSA do Emitente para DFe gerados | G |  | 1 - 1 |  |  |
+|  |  | PAASignature |  |  | infPAA | Assinatura RSA do Emitente para DFe gerados | G |  | 1 - 1 |  |  |
 |  |  |  |  |  |  | por PAA |  |  |  |  |  |
-| SignatureValue |  |  | SignatureValue |  | PAASignature | Assinatura digital padrão RSA | E | C | 1 - 1 |  | Converter o atributo Id |
+|  |  |  | SignatureValue |  | PAASignature | Assinatura digital padrão RSA | E | C | 1 - 1 |  | Converter o atributo Id |
 |  |  |  |  |  |  |  |  |  |  |  | do DFe para array de |
 |  |  |  |  |  |  |  |  |  |  |  | bytes e assinar com a |
 |  |  |  |  |  |  |  |  |  |  |  | chave privada do RSA |
@@ -279,9 +279,64 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.003 PAA 1.01
 
 Esquema gráfico do leiaute contemplando o PAA.
 
+<!-- figura 14458567c0dd -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infPAA` do MDF-e (Provedor de Assinatura e Autorização)
+>
+> - `infPAA` (opcional): Grupo de Informação do Provedor de Assinatura e Autorização. Filhos em ordem:
+>   - `CNPJPAA`: CNPJ do Provedor de Assinatura e Autorização
+>   - `PAASignature`: Assinatura RSA do Emitente para DFe gerados por PAA. Filhos em ordem:
+>     - `SignatureValue`: Assinatura digital padrão RSA
+>     - `RSAKeyValue` (destacado em azul): Chave Publica no padrão XML RSA Key. Tipo `TRSAKeyValueType`, filhos em ordem:
+>       - `Modulus`
+>       - `Exponent`
+
 Esquema gráfico do leiaute do evento contemplando o PAA.
 
+<!-- figura 30123553656d -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infPAA` no evento do MDF-e
+>
+> Recorte da árvore do evento, cortada em cima. Filhos em ordem:
+>
+> - `verEvento`: Versão do Tipo do Evento
+> - `detEvento`: Schema XML de validação do evento do cancelamento 1101111 (número como está na figura; tem filhos não mostrados)
+> - `infPAA` (opcional): Grupo de Informação do Provedor de Assinatura e Autorização. Filhos em ordem:
+>   - `CNPJPAA`: CNPJ do Provedor de Assinatura e Autorização
+>   - `PAASignature`: Assinatura RSA do Emitente para DFe gerados por PAA. Filhos em ordem:
+>     - `SignatureValue`: Assinatura digital padrão RSA
+>     - `RSAKeyValue` (destacado em azul): Chave Publica no padrão XML RSA Key. Tipo `TRSAKeyValueType`, filhos em ordem:
+>       - `nfe:Modulus`
+>       - `nfe:Exponent`
+
 8 Fluxo simplificado de funcionamento do PAA
+
+<!-- figura cfd734888f69 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Fluxo: funcionamento do PAA (Provedor de Assinatura e Autorização)
+>
+> **Fluxo de Funcionamento do PAA: Simplificando a Emissão de DF-e.** O PAA (Provedor de Assinatura e Autorização) atua como um intermediário técnico que realiza a assinatura digital e solicita a autorização de documentos fiscais em nome do emissor. Este modelo reduz a complexidade técnica para o contribuinte, mantendo a validade jurídica através de chaves criptográficas RSA e certificados ICP-Brasil.
+>
+> Participantes: contribuinte (emitente), PAA e Ambiente de Autorização SVRS.
+>
+> **Preparação e Vinculação**
+>
+> 1. **Autenticação e Vínculo via gov.br**: o contribuinte acessa o portal da SEFAZ Virtual RS (SVRS) e solicita o vínculo com um PAA homologado pelo ENCAT.
+> 2. **Geração do Par de Chaves RSA**: após o vínculo, o sistema gera chaves exclusivas (pública e privada) no padrão PEM RSA 1024 bits para a relação Contribuinte-PAA. Saem duas chaves: Chave Pública RSA 1024 bits (Contribuinte-PAA) e Chave Privada RSA 1024 bits (Contribuinte-PAA).
+>
+> **Segurança Híbrida**: o modelo utiliza assinatura avançada (RSA) do emitente combinada com a assinatura qualificada (ICP-Brasil) do provedor.
+>
+> **Ciclo de Emissão e Autorização**
+>
+> 1. **Assinatura de Documento (XML)**: Documento Fiscal Eletrônico (NF-e/NFC-e) em XML → Chave Privada RSA 1024 bits → XML com `SignaturaValue` (escrito assim no desenho). A aplicação do PAA utiliza a chave privada do emitente para assinar o valor do atributo "ID" da nota, gerando o `SignatureValue` no XML.
+> 2. **Assinatura e Transmissão pelo PAA**: PAA → Ambiente de Autorização SVRS. O PAA assina o arquivo com seu próprio certificado digital ICP-Brasil e transmite o lote para o ambiente de autorização da SVRS.
+> 3. **Validação e Protocole** (escrito assim): a administração tributária valida as assinaturas e o vínculo; se aprovado, o PAA recebe e armazena o protocolo de autorização para o cliente.
 
 Página 7 / 9
 
@@ -292,13 +347,13 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.003 PAA 1.01
 
 9 Regras de Validação (CTe e CTe Simplificado)
 
-Grupo E: Validações da Assinatura Digital do DFe # Regra de Validação Aplic. cStat Efeito Mensagem
+Grupo E: Validações da Assinatura Digital do DFe
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| E03 Se Certificado conter CNPJ do emitente: Obrig. 213 Rej. Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Emitente deverá ser o mesmo CNPJ-Base CNPJ-Base do Certificado Digital do Certificado Digital Exceção: Se a forma de emissão do CTe for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS para o serviço de recepção ou para os eventos de emitente (por exemplo: Cancelamento e comprovante de entrega) Exceção 2: O evento Prestação de Serviço em desacordo poderá ser assinado pelo certificado digital da SVRS/PROCERGS quando usuário estiver identificado pela plataforma gov.br, nesse caso essa regra não deverá ser aplicada. Exceção 3: Se o CTe ou CTe Simplificado (modelo 57) / Evento possuir indicação de uso do Provedor de Assinatura e Autorização (grupo: infPAA preenchido) esta regra não será aplicada. |  |  |  |  |  |
+| E03 Se Certificado conter CNPJ do emitente: CNPJ-Base do Emitente deverá ser o mesmo CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do CTe for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS para o serviço de recepção ou para os eventos de emitente (por exemplo: Cancelamento e comprovante de entrega) Exceção 2: O evento Prestação de Serviço em desacordo poderá ser assinado pelo certificado digital da SVRS/PROCERGS quando usuário estiver identificado pela plataforma gov.br, nesse caso essa regra não deverá ser aplicada. Exceção 3: Se o CTe ou CTe Simplificado (modelo 57) / Evento possuir indicação de uso do Provedor de Assinatura e Autorização (grupo: infPAA preenchido) esta regra não será aplicada. Obrig. 213 Rej. Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital |  |  |  |  |  |
 
-Validação do CTe Regra de Validação Aplic. cStat Efeito Mensagem
+Validação do CTe
 
 |  | Regra de Validação |  | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -320,8 +375,8 @@ Validação do CTe Regra de Validação Aplic. cStat Efeito Mensagem
 |  | deverá estar na faixa 970-979 para emitente CPF ou 980-989 para |  |  |  |  |  |
 |  | emitente CNPJ; atribuída ao vínculo entre o PAA e o emitente do |  |  |  |  |  |
 |  | CTe |  |  |  |  |  |
-| Se o grupo de informações do Provedor de Assinatura e Autorização Obrig. 913 Rej. Rejeição: Utilização de PAA não permitida estiver informado (grupo: infPAA) e o CRT (tag: emit/CRT) for para contribuinte enquadrado no regime diferente de 1 ou 4 normal. |  |  |  |  |  |  |
-| IE Emitente deve ser informada (zeros ou nulo) Obrig. 229 Rej. Rejeição: IE do emitente não informada Exceção: A IE não será informada se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3) Exceção 2: Se CTe gerado por PAA (grupo: infPAA) com procEmi =4 e CRT igual 4, a IE do Emitente é opcional (MEI não inscrito na UF ou TAC Pessoa Física) |  |  |  |  |  |  |
+| Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA) e o CRT (tag: emit/CRT) for diferente de 1 ou 4 Obrig. 913 Rej. Rejeição: Utilização de PAA não permitida para contribuinte enquadrado no regime normal. |  |  |  |  |  |  |
+| IE Emitente deve ser informada (zeros ou nulo) Exceção: A IE não será informada se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3) Exceção 2: Se CTe gerado por PAA (grupo: infPAA) com procEmi =4 e CRT igual 4, a IE do Emitente é opcional (MEI não inscrito na UF ou TAC Pessoa Física) Obrig. 229 Rej. Rejeição: IE do emitente não informada |  |  |  |  |  |  |
 
 Página 8 / 9
 
@@ -330,22 +385,22 @@ Página 8 / 9
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.003 PAA 1.01
 
-Validações do Registro de Eventos (parte geral) Regra de Validação Aplic. cStat Efeito Mensagem
+Validações do Registro de Eventos (parte geral)
 
 | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- |
-| Se o grupo de informações do Provedor de Assinatura e Obrig. 909 Rej. Rejeição: Ambiente de autorização inválido para Autorização estiver informado (grupo: infPAA): O ambiente emissão pelo PAA. de autorização do evento de CTe deverá ser o da SEFAZ Virtual RS. Observação: Deve ser implementado em todos os ambientes autorizadores de CTe, exceto a SVRS. |  |  |  |  |
-| O Processo de emissão do CTe relacionado ao evento deve Obrig. 910 Rej. Rejeição: processo de emissão incompatível com PAA ser 4- emissão de CTe por Provedor de Assinatura e Autorização – PAA |  |  |  |  |
-| Se o grupo de informações do Provedor de Assinatura e Obrig. 912 Rej. Rejeição: Emissão por PAA com série inválida Autorização estiver informado (grupo: infPAA): A série de emissão do CTe deverá estar na faixa 970-979 para emitente CPF ou 980-989 para emitente CNPJ; atribuída ao vínculo entre o PAA e o emitente do CTe |  |  |  |  |
+| Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): O ambiente de autorização do evento de CTe deverá ser o da SEFAZ Virtual RS. Observação: Deve ser implementado em todos os ambientes autorizadores de CTe, exceto a SVRS. Obrig. 909 Rej. Rejeição: Ambiente de autorização inválido para emissão pelo PAA. |  |  |  |  |
+| O Processo de emissão do CTe relacionado ao evento deve ser 4- emissão de CTe por Provedor de Assinatura e Autorização – PAA Obrig. 910 Rej. Rejeição: processo de emissão incompatível com PAA |  |  |  |  |
+| Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): A série de emissão do CTe deverá estar na faixa 970-979 para emitente CPF ou 980-989 para emitente CNPJ; atribuída ao vínculo entre o PAA e o emitente do CTe Obrig. 912 Rej. Rejeição: Emissão por PAA com série inválida |  |  |  |  |
 
-Validações do PAA (Sempre que informado infPAA em CTe e Evento)  # Regra de Validação Aplic. cStat Efeito Mensagem
+Validações do PAA (Sempre que informado infPAA em CTe e Evento)
 
 | # |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  |  | Efeito |  |  | Mensagem |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PAA01 Se o grupo de informações do Provedor de Assinatura e Obrig. 914 Rej. Rejeição: CNPJ do PAA inválido Autorização estiver informado (grupo: infPAA), o CNPJ do PAA dever ser válido (zeros, DV) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PAA02 Se o grupo de informações do Provedor de Assinatura e Obrig 915 Rej. Rejeição: Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Autorização não existe na base da SEFAZ Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PAA03 Se o grupo de informações do Provedor de Assinatura e Obrig. 916 Rej. Rejeição: Emitente não associado ao PAA Autorização estiver informado (grupo: infPAA): Verificar se o Emitente (tag: CNPJ/CPF grupo emit) possui vínculo com o PAA (tag: CNPJPAA) Observação: no serviço de recepção de MDFe o vínculo deve estar em situação ativo, para o caso de evento, essa condição não será exigida |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PAA04 Se o grupo de informações do Provedor de Assinatura e Obrig. 917 Rej. Rejeição: Emissão por PAA deve ser assinada Autorização estiver informado (grupo: infPAA): pelo CNPJ do Provedor de Assinatura O CNPJ-base do certificado de assinatura DEVE ser igual ao CNPJ-base do PAA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PAA05 Se o grupo de informações do Provedor de Assinatura e Obrig. 959 Rej. Rejeição: Assinatura RSA inválida Autorização estiver informado (grupo: infPAA): Validar assinatura RSA (tag:SignatureValue) com a chave pública do emitente (grupo: RSAKeyValue) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA01 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA), o CNPJ do PAA dever ser válido (zeros, DV) Obrig. 914 Rej. Rejeição: CNPJ do PAA inválido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA02 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT Obrig 915 Rej. Rejeição: Provedor de Assinatura e Autorização não existe na base da SEFAZ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA03 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Verificar se o Emitente (tag: CNPJ/CPF grupo emit) possui vínculo com o PAA (tag: CNPJPAA) Observação: no serviço de recepção de MDFe o vínculo deve estar em situação ativo, para o caso de evento, essa condição não será exigida Obrig. 916 Rej. Rejeição: Emitente não associado ao PAA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA04 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): O CNPJ-base do certificado de assinatura DEVE ser igual ao CNPJ-base do PAA Obrig. 917 Rej. Rejeição: Emissão por PAA deve ser assinada pelo CNPJ do Provedor de Assinatura |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA05 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Validar assinatura RSA (tag:SignatureValue) com a chave pública do emitente (grupo: RSAKeyValue) Obrig. 959 Rej. Rejeição: Assinatura RSA inválida |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 9 / 9

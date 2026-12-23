@@ -1,11 +1,11 @@
 # DFe-NTCJ-2025.001_CNPJ-Alfa_v1.00
 
-> Conversão automática do PDF original `DFe-NTCJ-2025.001_CNPJ-Alfa_v1.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `DFe-NTCJ-2025.001_CNPJ-Alfa_v1.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Nota Técnica Conjunta CNPJ Alfanumérico  Nota Técnica 2025.001
+Nota Técnica Conjunta CNPJ Alfanumérico Nota Técnica 2025.001
 
 Versão 1.00 de 25 de abril de 2025
 
@@ -99,6 +99,23 @@ e identificam os dígitos verificadores deste CNPJ alfanumérico. O desenho abai
 
 identificação numérica para alfanumérica:
 
+<!-- figura 567527887bdc -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Diagrama: formato do CNPJ numérico e do CNPJ alfanumérico
+>
+> "Solução CNPJ Alfanumérico"
+>
+> | | Formato | Partes |
+> |---|---|---|
+> | CNPJ Número | `NN.NNN.NNN/NNNN-NN` | RAIZ / ORDEM - DV |
+> | CNPJ Alfanumérico | `SS.SSS.SSS/SSSS-NN` | RAIZ / ORDEM - DV |
+>
+> - RAIZ: as 8 primeiras posições. ORDEM: as 4 seguintes. DV: as 2 últimas.
+> - MESMO TAMANHO nos dois formatos.
+> - Onde: N – Número; S – Letra ou Número. O DV continua só numérico (`NN`).
+
 A fórmula de cálculo do dígito verificador do CNPJ Alfanumérico não muda: foi mantido o cálculo pelo módulo
 
 11. Porém, para garantir a utilização dos atuais números do CNPJ (tipo numérico), será necessária a alteração
@@ -126,10 +143,118 @@ iniciarem a identificação alfanumérica.
 
 <!-- página 5 -->
 
+<!-- figura feb8e6408fc7 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Tabela: cálculo do primeiro dígito verificador do CNPJ alfanumérico (valor de cada caractere)
+>
+> **Cálculo do primeiro dígito verificador**
+>
+> Para cada um dos caracteres do CNPJ, atribuir o valor da coluna "Valor para cálculo do DV", conforme a tabela abaixo (ou subtrair 48 do "Valor ASCII"):
+>
+> Tabela Resumo:
+>
+> | CNPJ Alfanumérico (números e letras) | Valor ASCII | Valor para cálculo do DV |
+> |---|---|---|
+> | 0 | 48 | 0 |
+> | 1 | 49 | 1 |
+> | 2 | 50 | 2 |
+> | 3 | 51 | 3 |
+> | 4 | 52 | 4 |
+> | 5 | 53 | 5 |
+> | 6 | 54 | 6 |
+> | 7 | 55 | 7 |
+> | 8 | 56 | 8 |
+> | 9 | 57 | 9 |
+> | A | 65 | 17 |
+> | B | 66 | 18 |
+> | C | 67 | 19 |
+> | D | 68 | 20 |
+> | E | 69 | 21 |
+> | F | 70 | 22 |
+> | G | 71 | 23 |
+> | H | 72 | 24 |
+> | I | 73 | 25 |
+> | J | 74 | 26 |
+> | K | 75 | 27 |
+> | L | 76 | 28 |
+> | M | 77 | 29 |
+> | N | 78 | 30 |
+> | O | 79 | 31 |
+> | P | 80 | 32 |
+> | Q | 81 | 33 |
+> | R | 82 | 34 |
+> | S | 83 | 35 |
+> | T | 84 | 36 |
+> | U | 85 | 37 |
+> | V | 86 | 38 |
+> | W | 87 | 39 |
+> | X | 88 | 40 |
+> | Y | 89 | 41 |
+> | Z | 90 | 42 |
+>
+> Exemplo:
+>
+> | CNPJ | 1 | 2 | A | B | C | 3 | 4 | 5 | 0 | 1 | D | E |
+> |---|---|---|---|---|---|---|---|---|---|---|---|---|
+> | Valor | 1 | 2 | 17 | 18 | 19 | 3 | 4 | 5 | 0 | 1 | 20 | 21 |
+
 5
 
 
 <!-- página 6 -->
+
+<!-- figura 7f0ab67a7416 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Texto: cálculo do primeiro e do segundo dígito verificador do CNPJ alfanumérico (pesos, soma e resto)
+>
+> Distribuir os pesos de 2 a 9 da direita para a esquerda (recomeçando depois do oitavo caracter), conforme o exemplo:
+>
+> | CNPJ | 1 | 2 | A | B | C | 3 | 4 | 5 | 0 | 1 | D | E |
+> |---|---|---|---|---|---|---|---|---|---|---|---|---|
+> | Valor | 1 | 2 | 17 | 18 | 19 | 3 | 4 | 5 | 0 | 1 | 20 | 21 |
+> | **Peso** | 5 | 4 | 3 | 2 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 |
+>
+> Multiplicar valor e peso de cada coluna e somar todos os resultados:
+>
+> | CNPJ | 1 | 2 | A | B | C | 3 | 4 | 5 | 0 | 1 | D | E |
+> |---|---|---|---|---|---|---|---|---|---|---|---|---|
+> | Valor | 1 | 2 | 17 | 18 | 19 | 3 | 4 | 5 | 0 | 1 | 20 | 21 |
+> | Peso | 5 | 4 | 3 | 2 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 |
+> | **Multiplicação** | 5 | 8 | 51 | 36 | 171 | 24 | 28 | 30 | 0 | 4 | 60 | 42 |
+>
+> **Somatório (5+8+...+42) = 459**
+>
+> Obter o resto da divisão do somatório por 11.
+>
+> - Se o resto da divisão for igual a 1 ou 0, o primeiro dígito será igual a 0 (zero).
+> - Senão, o primeiro dígito será igual ao resultado de 11 – resto.
+>
+> No exemplo:
+>
+> - **Resto da divisão 459/11 = 8.**
+> - **1º DV = 3** (resultado de 11-8)
+>
+> **Cálculo do segundo dígito verificador**
+>
+> Para o cálculo do segundo dígito é necessário acrescentar o primeiro DV ao final do CNPJ, formando assim treze caracteres, e repetir os passos realizados para o primeiro dígito.
+>
+> Assim, no exemplo, temos:
+>
+> | CNPJ | 1 | 2 | A | B | C | 3 | 4 | 5 | 0 | 1 | D | E | 3 |
+> |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+> | Atribuição de Valor | 1 | 2 | 17 | 18 | 19 | 3 | 4 | 5 | 0 | 1 | 20 | 21 | 3 |
+> | Atribuição de Peso | 6 | 5 | 4 | 3 | 2 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 |
+> | Multiplicação | 6 | 10 | 68 | 54 | 38 | 27 | 32 | 35 | 0 | 5 | 80 | 63 | 6 |
+>
+> **Somatório (6+10+...+6) = 424**
+>
+> - **Resto da divisão 424/11 = 6**
+> - **2º DV = 5** (resultado de 11-6)
+> - **Resultado final: `12.ABC.345/01DE-35`**
 
 6
 
@@ -213,7 +338,11 @@ A chave de Acesso de qualquer DFe possui uma estrutura composta pela concatenaç
 
 identificação do DFe com 44 posições:
 
+Código da
+
 AAMM da
+
+CNPJ do Emitente
 
 Modelo
 
@@ -223,13 +352,9 @@ Número
 
 Forma de
 
-DV
-
-Código da
-
-CNPJ do Emitente
-
 Código Numérico
+
+DV
 
 UF
 
@@ -244,7 +369,7 @@ emissão
 | Qtd Digitos | 02 | 04 | 14 | 02 | 03 | 09 | 01 | 08 | 01 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
- cUF - Código da UF do emitente do Documento Fiscal  AAMM - Ano e Mês de emissão do DFe  CNPJ - CNPJ do emitente (* em alguns DFe nessas posições poderá existir CPF)  mod - Modelo do Documento Fiscal  serie - Série do Documento Fiscal  nNF - Número do Documento Fiscal  tpEmis - forma de emissão do DFe (diz respeito a emissão normal ou as contingências)  cXXX - Código Numérico que compõe a Chave de Acesso  cDV - Dígito Verificador da Chave de Acesso  A expressão regular que verifica a chave de acesso passa a suportar letras nas 12 primeiras posições do
+ cUF - Código da UF do emitente do Documento Fiscal  AAMM - Ano e Mês de emissão do DFe  CNPJ - CNPJ do emitente (* em alguns DFe nessas posições poderá existir CPF)  mod - Modelo do Documento Fiscal  serie - Série do Documento Fiscal  nNF - Número do Documento Fiscal  tpEmis - forma de emissão do DFe (diz respeito a emissão normal ou as contingências)  cXXX - Código Numérico que compõe a Chave de Acesso  cDV - Dígito Verificador da Chave de Acesso A expressão regular que verifica a chave de acesso passa a suportar letras nas 12 primeiras posições do
 
 CNPJ: [0-9]{6}[A-Z0-9]{12}[0-9]{26}
 
@@ -331,6 +456,14 @@ referenciado baixo. Para a sua impressão será considerada a seguinte estrutura
 
 
 <!-- página 10 -->
+
+<!-- figura 1498a66323a8 -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Diagrama: estrutura do código de barras CODE-128C
+>
+> Da esquerda para a direita: Margem Clara | Start C | Dados Representados | DV | Stop | Margem Clara.
 
  Margem
 
@@ -520,7 +653,7 @@ Conjunto de caracteres representativos do Código de Barras pode ser obtido em:
 
 Anexo I – Exemplo de validação do CNPJ Alfa em JavaScript
 
-class CNPJ { static tamanhoCNPJSemDV = 12; static regexCNPJSemDV = /^([A-Z\d]){12}$/; static regexCNPJ = /^([A-Z\d]){12}(\d){2}$/; static regexCaracteresMascara = /[./-]/g; static regexCaracteresNaoPermitidos = /[^A-Z\d./-]/i; static valorBase = "0".charCodeAt(0); static pesosDV = [6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2]; static cnpjZerado = "00000000000000";  static isValid(cnpj) { if (!this.regexCaracteresNaoPermitidos.test(cnpj)) { let cnpjSemMascara = this.removeMascaraCNPJ(cnpj); if (this.regexCNPJ.test(cnpjSemMascara) &amp;&amp; cnpjSemMascara !== this.cnpjZerado) { const dvInformado = cnpjSemMascara.substring(this.tamanhoCNPJSemDV); const dvCalculado = this.calculaDV(cnpjSemMascara.substring(0, this.tamanhoCNPJSemDV)); return dvInformado === dvCalculado; } } return false; }  static calculaDV(cnpj) { if (!this.regexCaracteresNaoPermitidos.test(cnpj)) { let cnpjSemMascara = this.removeMascaraCNPJ(cnpj); if (this.regexCNPJSemDV.test(cnpjSemMascara) &amp;&amp; cnpjSemMascara !== this.cnpjZerado.substring(0, this.tamanhoCNPJSemDV)) { let somatorioDV1 = 0; let somatorioDV2 = 0; for (let i = 0; i &lt; this.tamanhoCNPJSemDV; i++) { const asciiDigito = cnpjSemMascara.charCodeAt(i) - this.valorBase; somatorioDV1 += asciiDigito * this.pesosDV[i + 1]; somatorioDV2 += asciiDigito * this.pesosDV[i]; } const dv1 = somatorioDV1 % 11 &lt; 2 ? 0 : 11 - (somatorioDV1 % 11); somatorioDV2 += dv1 * this.pesosDV[this.tamanhoCNPJSemDV]; const dv2 = somatorioDV2 % 11 &lt; 2 ? 0 : 11 - (somatorioDV2 % 11); return `${dv1}${dv2}`; } } throw new Error("Não é possível calcular o DV pois o CNPJ fornecido é inválido"); }  static removeMascaraCNPJ(cnpj) { return cnpj.replace(this.regexCaracteresMascara, ""); }  }
+class CNPJ { static tamanhoCNPJSemDV = 12; static regexCNPJSemDV = /^([A-Z\d]){12}$/; static regexCNPJ = /^([A-Z\d]){12}(\d){2}$/; static regexCaracteresMascara = /[./-]/g; static regexCaracteresNaoPermitidos = /[^A-Z\d./-]/i; static valorBase = "0".charCodeAt(0); static pesosDV = [6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2]; static cnpjZerado = "00000000000000"; static isValid(cnpj) { if (!this.regexCaracteresNaoPermitidos.test(cnpj)) { let cnpjSemMascara = this.removeMascaraCNPJ(cnpj); if (this.regexCNPJ.test(cnpjSemMascara) &amp;&amp; cnpjSemMascara !== this.cnpjZerado) { const dvInformado = cnpjSemMascara.substring(this.tamanhoCNPJSemDV); const dvCalculado = this.calculaDV(cnpjSemMascara.substring(0, this.tamanhoCNPJSemDV)); return dvInformado === dvCalculado; } } return false; } static calculaDV(cnpj) { if (!this.regexCaracteresNaoPermitidos.test(cnpj)) { let cnpjSemMascara = this.removeMascaraCNPJ(cnpj); if (this.regexCNPJSemDV.test(cnpjSemMascara) &amp;&amp; cnpjSemMascara !== this.cnpjZerado.substring(0, this.tamanhoCNPJSemDV)) { let somatorioDV1 = 0; let somatorioDV2 = 0; for (let i = 0; i &lt; this.tamanhoCNPJSemDV; i++) { const asciiDigito = cnpjSemMascara.charCodeAt(i) - this.valorBase; somatorioDV1 += asciiDigito * this.pesosDV[i + 1]; somatorioDV2 += asciiDigito * this.pesosDV[i]; } const dv1 = somatorioDV1 % 11 &lt; 2 ? 0 : 11 - (somatorioDV1 % 11); somatorioDV2 += dv1 * this.pesosDV[this.tamanhoCNPJSemDV]; const dv2 = somatorioDV2 % 11 &lt; 2 ? 0 : 11 - (somatorioDV2 % 11); return `${dv1}${dv2}`; } } throw new Error("Não é possível calcular o DV pois o CNPJ fornecido é inválido"); } static removeMascaraCNPJ(cnpj) { return cnpj.replace(this.regexCaracteresMascara, ""); } }
 
 14
 
@@ -533,6 +666,6 @@ Public Class ChaveAcesso Private Const TamanhoChaveAcessoSemDV = 43 Public Share
 
 Public Shared Function CalculaDigitoVerificadorChaveAcesso(chaveAcesso As String) As Integer
 
-‘Converte a string em um array de bytes, onde cada byte representa o código ASCII do caractere subtraído de 48 Dim chAcessoBytes(TamanhoChaveAcessoSemDV - 1) As Byte For i As Integer = 0 To TamanhoChaveAcessoSemDV - 1 chAcessoBytes(i) = CByte(Asc(chaveAcesso(i)) - 48) Next  Dim soma As Integer = 0 Dim peso As Integer = 2 ' multiplicador vai de 9 a 2  'Começa do final For i As Integer = TamanhoChaveAcessoSemDV - 1 To 0 Step -1 soma = soma + Convert.ToInt32(chAcessoBytes(i)) * peso  peso += 1 If peso &gt; 9 Then peso = 2 Next  Dim dv As Integer = 11 - (soma Mod 11) If dv &gt;= 10 Then dv = 0 End If  Return dv  End Function End Class
+‘Converte a string em um array de bytes, onde cada byte representa o código ASCII do caractere subtraído de 48 Dim chAcessoBytes(TamanhoChaveAcessoSemDV - 1) As Byte For i As Integer = 0 To TamanhoChaveAcessoSemDV - 1 chAcessoBytes(i) = CByte(Asc(chaveAcesso(i)) - 48) Next Dim soma As Integer = 0 Dim peso As Integer = 2 ' multiplicador vai de 9 a 2 'Começa do final For i As Integer = TamanhoChaveAcessoSemDV - 1 To 0 Step -1 soma = soma + Convert.ToInt32(chAcessoBytes(i)) * peso peso += 1 If peso &gt; 9 Then peso = 2 Next Dim dv As Integer = 11 - (soma Mod 11) If dv &gt;= 10 Then dv = 0 End If Return dv End Function End Class
 
 15

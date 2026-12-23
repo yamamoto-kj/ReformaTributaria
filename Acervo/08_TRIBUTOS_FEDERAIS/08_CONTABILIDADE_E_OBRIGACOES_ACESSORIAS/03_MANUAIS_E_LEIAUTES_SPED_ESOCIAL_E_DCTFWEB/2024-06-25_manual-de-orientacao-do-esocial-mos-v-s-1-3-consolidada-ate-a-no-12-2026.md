@@ -268,25 +268,107 @@ Para o envio de eventos ao eSocial por webservice é necessária a utilização 
 
 8.2.1.1. Certificação Digital padrão ICP-Brasil
 
-O certificado digital utilizado no sistema eSocial deve ser emitido por Autoridade Certificadora credenciada pela ICP-Brasil. Este deve pertencer à série “A”, do tipo A1 ou A3. Certificados digitais de tipo A1 ficam armazenados no próprio computador a partir do qual ele é utilizado. Certificados digitais do tipo A3 são armazenados em dispositivo portátil inviolável do tipo smart card ou token, que possuem um chip com capacidade de realizar a assinatura digital. Os certificados digitais são exigidos em dois momentos distintos: 1. Transmissão: antes de ser iniciada a transmissão de solicitações ao sistema eSocial, o certificado digital do solicitante é utilizado para garantir a segurança do tráfego das informações na internet. Para que um certificado seja aceito na função de transmissor de solicitações este deve ser do tipo e-CPF (e-PF) ou e-CNPJ (e-PJ). 2. Assinatura de eventos: o declarante deve consultar as regras constantes nas Perguntas frequentes do eSocial, no item “Assinatura digital/Procuração eletrônica”. Os certificados digitais utilizados para assinar os eventos enviados ao eSocial devem estar habilitados para a função de assinatura digital, respeitando a política do certificado. São aceitas somente procurações outorgadas perante a RFB. Está prevista a utilização de procuração com diferentes níveis de perfis, conforme tabela a seguir, valendo destacar que cada perfil que o outorgado possuir, permite a inclusão, alteração e exclusão. Com isso, por exemplo, para o evento S-3000 (Exclusão), o eSocial verifica qual o tipo de evento que se pretende excluir e identifica se há permissão no perfil outorgado na procuração. Para mais informações sobre outorga de procuração perante a RFB, consultar as orientações contidas na página: https://www.gov.br/esocial/pt-br/acesso-ao-sistema/orientacoes-assinaturadigital-e-procuracao-eletronica Descrição S-2190 S-1010 S-1020 S-1070 S-1200 S-1202 S-1207 S-1210 S-1260
+O certificado digital utilizado no sistema eSocial deve ser emitido por Autoridade Certificadora
 
-Grupo Perfil Nome do perfil Registro Preliminar de Trabalhador Grupo Preliminar Tabela de Rubricas Tabela de Lotações Tributárias Tabela de Processos Administrativos/Judiciais Remuneração do Trabalhador vinculado a Regime Geral de Previdência Social – RGPS Remuneração do Trabalhador vinculado a Regime Próprio de Previdência Social – RPPS Benefícios Previdenciários – RPPS Pagamentos de Rendimentos do Trabalho Comercialização da Produção Rural Pessoa Física 17
+credenciada pela ICP-Brasil. Este deve pertencer à série “A”, do tipo A1 ou A3. Certificados digitais de
 
-Número 1
+tipo A1 ficam armazenados no próprio computador a partir do qual ele é utilizado. Certificados digitais
 
-S-1270 S-2190 S-2200 S-2205 S-2206 S-2230 S-2231 S-2298 S-2300 S-2306 S-2400 S-2405 S-2410 S-2416 S-2418 S-2420 S-2210 S-2220 S-2230 S-2240 S-2299
+do tipo A3 são armazenados em dispositivo portátil inviolável do tipo smart card ou token, que
 
-Contratação de Trabalhadores Avulsos Não Portuários Grupo Rotinas Registro Preliminar de Trabalhador Cadastramento Inicial do Vínculo e Admissão/Ingresso] de Trabalhador Alteração de Dados Cadastrais do Trabalhador Alteração de Contrato de Trabalho Afastamento Temporário Cessão/Exercício em outro órgão Reintegração Trabalhador Sem Vínculo de Emprego/Estatutário – Início Trabalhador Sem Vínculo de Emprego/Estatutário Alteração Contratual Cadastro de Beneficiário - Entes Públicos – Início Cadastro de Beneficiário - Entes Públicos – Alteração Cadastro de Benefício - Entes Públicos – Início Cadastro de Benefício - Entes Públicos – Alteração Reativação de Benefício - Entes Públicos Cadastro de Benefício - Entes Públicos – Término
+possuem um chip com capacidade de realizar a assinatura digital.
 
-Comunicação de Acidente de Trabalho Monitoramento da saúde do trabalhador Grupo SST Afastamento Temporário Condições Ambientais do Trabalho - Agentes Nocivos Desligamento Trabalhador Sem Vínculo de Emprego/Estatutário – Grupo Desligamento S-2399 Término S-1298 Reabertura dos Eventos Periódicos S-1299 Fechamento dos Eventos Periódicos Informações do Empregador/Contribuinte e Órgão Grupo Especial S-1000 Público Tabela de Estabelecimentos, Obras de Construção S-1005 Civil ou Unidades de Órgãos Públicos Todos os Acesso WEB Grupo Acesso Web eventos Download Download (*) S-2500 Processo Trabalhista Informações dos Tributos Decorrentes de Processo S-2501 Trabalhista Processo trabalhista Solicitação de Consolidação das Informações de (**) S-2555 Tributos Decorrentes de Processo Trabalhista S-3500 Exclusão de Eventos – Processo Trabalhista Exame Toxicológico do Motorista Profissional Exame toxicológico S-2221 Empregado
+Os certificados digitais são exigidos em dois momentos distintos:
 
-6 7
+1. Transmissão: antes de ser iniciada a transmissão de solicitações ao sistema eSocial, o
 
-Observações: (*) para acesso à ferramenta de download e ao módulo de emissão de relatórios gerenciais do eSocial,
+certificado digital do solicitante é utilizado para garantir a segurança do tráfego das informações na
 
-além desse perfil, o procurador deve ter também o perfil Acesso Web. 18
+internet. Para que um certificado seja aceito na função de transmissor de solicitações este deve ser do
 
-(**) os poderes concedidos no perfil “Grupo Processos Trabalhistas” não abrangem a possibilidade de alteração de dados do RET do trabalhador.
+tipo e-CPF (e-PF) ou e-CNPJ (e-PJ).
+
+2. Assinatura de eventos: o declarante deve consultar as regras constantes nas Perguntas
+
+frequentes do eSocial, no item “Assinatura digital/Procuração eletrônica”.
+
+Os certificados digitais utilizados para assinar os eventos enviados ao eSocial devem estar
+
+habilitados para a função de assinatura digital, respeitando a política do certificado.
+
+São aceitas somente procurações outorgadas perante a RFB.
+
+Está prevista a utilização de procuração com diferentes níveis de perfis, conforme tabela a
+
+seguir, valendo destacar que cada perfil que o outorgado possuir, permite a inclusão, alteração e
+
+exclusão. Com isso, por exemplo, para o evento S-3000 (Exclusão), o eSocial verifica qual o tipo de
+
+evento que se pretende excluir e identifica se há permissão no perfil outorgado na procuração.
+
+Para mais informações sobre outorga de procuração perante a RFB, consultar as orientações
+
+contidas na página: https://www.gov.br/esocial/pt-br/acesso-ao-sistema/orientacoes-assinatura-
+
+digital-e-procuracao-eletronica
+
+| Descrição |  | Grupo Perfil |  | Nome do perfil |  | Número |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| S-2190 |  | Registro Preliminar de Trabalhador |  | Grupo Preliminar |  | 1 |  |
+| S-1010 |  | Tabela de Rubricas |  |  |  |  |  |
+| S-1020 |  | Tabela de Lotações Tributárias |  |  |  |  |  |
+| S-1070 |  | Tabela de Processos Administrativos/Judiciais |  |  |  |  |  |
+| S-1200 |  | Remuneração do Trabalhador vinculado a Regime Geral de Previdência Social – RGPS |  |  |  |  |  |
+| S-1202 |  | Remuneração do Trabalhador vinculado a Regime Próprio de Previdência Social – RPPS |  |  |  |  |  |
+| S-1207 |  | Benefícios Previdenciários – RPPS |  |  |  |  |  |
+| S-1210 |  | Pagamentos de Rendimentos do Trabalho |  |  |  |  |  |
+| S-1260 |  | Comercialização da Produção Rural Pessoa Física |  |  |  |  |  |
+
+17
+
+|  | S-1270 |  | Contratação de Trabalhadores Avulsos Não Portuários | Grupo Rotinas | 2 |
+| --- | --- | --- | --- | --- | --- |
+|  | S-2190 |  | Registro Preliminar de Trabalhador |  |  |
+|  | S-2200 |  | Cadastramento Inicial do Vínculo e Admissão/Ingresso] de Trabalhador |  |  |
+|  | S-2205 |  | Alteração de Dados Cadastrais do Trabalhador |  |  |
+|  | S-2206 |  | Alteração de Contrato de Trabalho |  |  |
+|  | S-2230 |  | Afastamento Temporário |  |  |
+|  | S-2231 |  | Cessão/Exercício em outro órgão |  |  |
+|  | S-2298 |  | Reintegração |  |  |
+|  | S-2300 |  | Trabalhador Sem Vínculo de Emprego/Estatutário – Início |  |  |
+|  | S-2306 |  | Trabalhador Sem Vínculo de Emprego/Estatutário - Alteração Contratual |  |  |
+|  | S-2400 |  | Cadastro de Beneficiário - Entes Públicos – Início |  |  |
+|  | S-2405 |  | Cadastro de Beneficiário - Entes Públicos – Alteração |  |  |
+|  | S-2410 |  | Cadastro de Benefício - Entes Públicos – Início |  |  |
+|  | S-2416 |  | Cadastro de Benefício - Entes Públicos – Alteração |  |  |
+|  | S-2418 |  | Reativação de Benefício - Entes Públicos |  |  |
+|  | S-2420 |  | Cadastro de Benefício - Entes Públicos – Término |  |  |
+|  | S-2210 |  | Comunicação de Acidente de Trabalho | Grupo SST | 3 |
+|  | S-2220 |  | Monitoramento da saúde do trabalhador |  |  |
+|  | S-2230 |  | Afastamento Temporário |  |  |
+|  | S-2240 |  | Condições Ambientais do Trabalho - Agentes Nocivos |  |  |
+|  | S-2299 |  | Desligamento | Grupo Desligamento | 4 |
+|  | S-2399 |  | Trabalhador Sem Vínculo de Emprego/Estatutário – Término |  |  |
+|  | S-1298 |  | Reabertura dos Eventos Periódicos | Grupo Especial | 5 |
+|  | S-1299 |  | Fechamento dos Eventos Periódicos |  |  |
+|  | S-1000 |  | Informações do Empregador/Contribuinte e Órgão Público |  |  |
+|  | S-1005 |  | Tabela de Estabelecimentos, Obras de Construção Civil ou Unidades de Órgãos Públicos |  |  |
+|  | Todos os eventos |  | Acesso WEB | Grupo Acesso Web | 6 |
+|  |  |  | Download (*) | Download | 7 |
+|  | S-2500 |  | Processo Trabalhista | Processo trabalhista (**) | 8 |
+|  | S-2501 |  | Informações dos Tributos Decorrentes de Processo Trabalhista |  |  |
+|  | S-2555 |  | Solicitação de Consolidação das Informações de Tributos Decorrentes de Processo Trabalhista |  |  |
+|  | S-3500 |  | Exclusão de Eventos – Processo Trabalhista |  |  |
+|  | S-2221 |  | Exame Toxicológico do Motorista Profissional Empregado | Exame toxicológico | 9 |
+| Observações: |  |  |  |  |  |
+
+(*) para acesso à ferramenta de download e ao módulo de emissão de relatórios gerenciais do eSocial,
+
+além desse perfil, o procurador deve ter também o perfil Acesso Web.
+
+18
+
+os poderes concedidos no perfil “Grupo Processos Trabalhistas” não abrangem a possibilidade de alteração de dados do RET do trabalhador.
 
 8.2.1.1.1. Utilização de e-CNPJ ou e-CPF
 
@@ -332,25 +414,108 @@ As informações constantes do eSocial são recepcionadas pelo Ambiente Nacional
 
 Ao processar um evento o eSocial pode encontrar inconsistências impeditivas ou não impeditivas para sua recepção. Quando a inconsistência é impeditiva o usuário recebe a descrição da ocorrência 22
 
-com o tipo "1 - Erro" e o evento é recusado, ou seja, o usuário precisa corrigir o defeito apontado para que ele seja posteriormente recepcionado. Quando o processamento encontra uma inconsistência não impeditiva, o usuário recebe uma mensagem de sucesso, mas com uma ou mais ocorrências do tipo "2 - Advertência". Essas advertências não interferem na recepção com sucesso dos eventos. Seu objetivo é apenas chamar a atenção do usuário para situações de prováveis incongruências. Exemplo de advertência não impeditiva: recepção de um evento S-1299 com ausência de evento de remuneração de um trabalhador ativo no RET na correspondente competência. Nos leiautes do eSocial e neste manual as referências a “alerta” e “advertência” têm o mesmo significado. 9.
+com o tipo "1 - Erro" e o evento é recusado, ou seja, o usuário precisa corrigir o defeito apontado para
 
-Tabelas do eSocial
+que ele seja posteriormente recepcionado. Quando o processamento encontra uma inconsistência não
 
-O eSocial trabalha com dois grupos de tabelas: eventos de tabelas ou tabelas do empregador e as tabelas do eSocial. As tabelas do eSocial são um grupo de tabelas padronizadas, constantes no anexo I do Leiaute do eSocial. Seu conteúdo não sofre alteração pelo declarante e sim apenas mediante publicação de nova versão desse anexo do Leiaute. As tabelas do eSocial são as adiante listadas. TABELA Tabela 1 Tabela 2 Tabela 3 Tabela 4 Tabela 5 Tabela 6 Tabela 7 Tabela 8 Tabela 9 Tabela 10 Tabela 11 Tabela 12 Tabela 13 Tabela 14 Tabela 15
+impeditiva, o usuário recebe uma mensagem de sucesso, mas com uma ou mais ocorrências do tipo "2
 
-Tabela 17
+- Advertência". Essas advertências não interferem na recepção com sucesso dos eventos. Seu objetivo
 
-DESCRIÇÃO Categorias de Trabalhadores Financiamento da Aposentadoria Especial e Redução do Tempo de Contribuição Natureza das Rubricas da Folha de Pagamento Códigos e Alíquotas de FPAS/Terceiros Tipos de Inscrição Países Tipos de Dependente Classificação Tributária Tipos de Arquivo do eSocial Tipos de Lotação Tributária Compatibilidade entre Categoria de Trabalhadores, Classif. Tributária e Tipos de Lotação Compatibilidade entre Tipos de Lotação e Classificação Tributária Parte do corpo atingida Agente causador do Acidente de Trabalho Agente Causador/Situação Geradora de Doença Profissional ou do Acidente de Trabalho Excluído Descrição da Natureza da Lesão 23
+é apenas chamar a atenção do usuário para situações de prováveis incongruências. Exemplo de
 
-Tabela 18 Tabela 19 Tabela 20 Tabela 21 Tabela 22 Tabela 23 Tabela 24 Tabela 25 Tabela 26 Tabela 27 Tabela 28 Tabela 29 Tabela 30
+advertência não impeditiva: recepção de um evento S-1299 com ausência de evento de remuneração
 
-10.
+de um trabalhador ativo no RET na correspondente competência.
 
-Motivos de Afastamento Motivos de Desligamento Tipos de Logradouros Códigos de incidência tributária da rubrica para IRRF Compatibilidade entre FPAS e Classificação Tributária Relacionamento entre tipo de valor do FGTS, Categoria, Origem, Código de incidência do FGTS e condição Agentes Nocivos e Atividades - Aposentadoria Especial Tipos de Benefícios Motivos de Cessação de Benefícios Procedimentos Diagnósticos Treinamentos, Capacitações, Exercícios simulados e outras anotações Códigos de Receita - Reclamatória Trabalhista Formas de Tributação para Rendimentos de Beneficiários no Exterior
+Nos leiautes do eSocial e neste manual as referências a “alerta” e “advertência” têm o mesmo
 
-Eventos do eSocial
+significado.
 
-As informações são prestadas ao eSocial por meio de eventos. Trata-se esses eventos de arquivos com informações dos declarantes, elaborados de acordo com uma estrutura específica e prédeterminada. A forma como os dados devem ser dispostos num evento, as regras de validação de preenchimento dos campos e a estrutura dessas informações, necessárias à composição de um evento, são chamadas de leiaute. Todos os eventos (de tabelas, não periódicos e periódicos) possuem um leiaute específico e o conjunto desses leiautes, com seus anexos, são publicados e ficam disponíveis no sítio do eSocial. As informações requeridas nos eventos devem ser preenchidas com a observância de dois tipos de regras: as regras de validação constantes nos próprios grupos e campos do leiaute e as regras gerais, constantes de uma tabela específica de regras, publicadas em documento anexo ao arquivo onde constam os leiautes dos eventos (Anexo II). As regras são dispostas de forma clara nesses documentos e, portanto, não são repetidas neste manual a não ser que demandem algum esclarecimento adicional ou sua referência seja necessária para o entendimento de algum outro conceito.
+9. Tabelas do eSocial
+
+O eSocial trabalha com dois grupos de tabelas: eventos de tabelas ou tabelas do empregador e
+
+as tabelas do eSocial.
+
+As tabelas do eSocial são um grupo de tabelas padronizadas, constantes no anexo I do Leiaute
+
+do eSocial. Seu conteúdo não sofre alteração pelo declarante e sim apenas mediante publicação de
+
+nova versão desse anexo do Leiaute. As tabelas do eSocial são as adiante listadas.
+
+|  | TABELA |  |  | DESCRIÇÃO |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Tabela 1 |  |  | Categorias de Trabalhadores |  |
+|  | Tabela 2 |  |  | Financiamento da Aposentadoria Especial e Redução do Tempo de |  |
+|  |  |  |  | Contribuição |  |
+|  | Tabela 3 |  |  | Natureza das Rubricas da Folha de Pagamento |  |
+|  | Tabela 4 |  |  | Códigos e Alíquotas de FPAS/Terceiros |  |
+|  | Tabela 5 |  |  | Tipos de Inscrição |  |
+|  | Tabela 6 |  |  | Países |  |
+|  | Tabela 7 |  |  | Tipos de Dependente |  |
+|  | Tabela 8 |  |  | Classificação Tributária |  |
+|  | Tabela 9 |  |  | Tipos de Arquivo do eSocial |  |
+|  | Tabela 10 |  |  | Tipos de Lotação Tributária |  |
+|  | Tabela 11 |  |  | Compatibilidade entre Categoria de Trabalhadores, Classif. Tributária e Tipos |  |
+|  |  |  |  | de Lotação |  |
+|  | Tabela 12 |  |  | Compatibilidade entre Tipos de Lotação e Classificação Tributária |  |
+|  | Tabela 13 |  |  | Parte do corpo atingida |  |
+|  | Tabela 14 |  |  | Agente causador do Acidente de Trabalho |  |
+|  | Tabela 15 |  |  | Agente Causador/Situação Geradora de Doença Profissional ou do Acidente de |  |
+|  |  |  |  | Trabalho |  |
+|  |  |  |  | Excluído |  |
+|  | Tabela 17 |  |  | Descrição da Natureza da Lesão |  |
+
+23
+
+|  | Tabela 18 |  |  | Motivos de Afastamento |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Tabela 19 |  |  | Motivos de Desligamento |  |
+|  | Tabela 20 |  |  | Tipos de Logradouros |  |
+|  | Tabela 21 |  |  | Códigos de incidência tributária da rubrica para IRRF |  |
+|  | Tabela 22 |  |  | Compatibilidade entre FPAS e Classificação Tributária |  |
+|  | Tabela 23 |  |  | Relacionamento entre tipo de valor do FGTS, Categoria, Origem, Código de |  |
+|  |  |  |  | incidência do FGTS e condição |  |
+|  | Tabela 24 |  |  | Agentes Nocivos e Atividades - Aposentadoria Especial |  |
+|  | Tabela 25 |  |  | Tipos de Benefícios |  |
+|  | Tabela 26 |  |  | Motivos de Cessação de Benefícios |  |
+|  | Tabela 27 |  |  | Procedimentos Diagnósticos |  |
+|  | Tabela 28 |  |  | Treinamentos, Capacitações, Exercícios simulados e outras anotações |  |
+|  | Tabela 29 |  |  | Códigos de Receita - Reclamatória Trabalhista |  |
+|  | Tabela 30 |  |  | Formas de Tributação para Rendimentos de Beneficiários no Exterior |  |
+
+10. Eventos do eSocial
+
+As informações são prestadas ao eSocial por meio de eventos. Trata-se esses eventos de arquivos
+
+com informações dos declarantes, elaborados de acordo com uma estrutura específica e pré-
+
+determinada.
+
+A forma como os dados devem ser dispostos num evento, as regras de validação de
+
+preenchimento dos campos e a estrutura dessas informações, necessárias à composição de um evento,
+
+são chamadas de leiaute.
+
+Todos os eventos (de tabelas, não periódicos e periódicos) possuem um leiaute específico e o
+
+conjunto desses leiautes, com seus anexos, são publicados e ficam disponíveis no sítio do eSocial.
+
+As informações requeridas nos eventos devem ser preenchidas com a observância de dois tipos
+
+de regras: as regras de validação constantes nos próprios grupos e campos do leiaute e as regras gerais,
+
+constantes de uma tabela específica de regras, publicadas em documento anexo ao arquivo onde
+
+constam os leiautes dos eventos (Anexo II).
+
+As regras são dispostas de forma clara nesses documentos e, portanto, não são repetidas neste
+
+manual a não ser que demandem algum esclarecimento adicional ou sua referência seja necessária
+
+para o entendimento de algum outro conceito.
 
 24
 
@@ -360,167 +525,101 @@ As informações são prestadas ao eSocial por meio de eventos. Trata-se esses e
 
 25
 
-Não há necessidade de ser informada ao eSocial a baixa do CNPJ. Mas, em caso de o declarante optar por prestar essa informação, deve primeiro encerrar todas as suas tabelas e, na sequência, enviar o evento S-1000, com o grupo de informações relativas à alteração, com a data fim de validade, do subgrupo nova validade, preenchida.
+Não há necessidade de ser informada ao eSocial a baixa do CNPJ. Mas, em caso de o declarante
+
+optar por prestar essa informação, deve primeiro encerrar todas as suas tabelas e, na sequência,
+
+enviar o evento S-1000, com o grupo de informações relativas à alteração, com a data fim de validade,
+
+do subgrupo nova validade, preenchida.
 
 10.2. Eventos Não Periódicos
 
-São aqueles que não têm uma data pré-fixada para ocorrer, pois dependem de acontecimentos na relação entre o declarante e o trabalhador que influenciam no reconhecimento de direitos e no cumprimento de deveres trabalhistas, previdenciários e fiscais como, por exemplo, a admissão/ingresso de um empregado/servidor, a alteração de salário, a exposição do trabalhador a agentes nocivos e o desligamento, dentre outros. Inclui-se neste grupo o cadastramento inicial dos vínculos dos empregados ativos, servidores ativos, mesmo que afastados, dos militares e dos beneficiários dos RPPS. Tais informações são enviadas no evento S-2200 após o envio do grupo de eventos de tabelas. O cadastramento inicial é enviado pelo declarante no início da implantação do eSocial, com todos os vínculos ativos, com seus dados cadastrais atualizados, e servem de base para construção do RET, o qual é utilizado para validação dos eventos de folha de pagamento e demais eventos enviados posteriormente.
+São aqueles que não têm uma data pré-fixada para ocorrer, pois dependem de acontecimentos
+
+na relação entre o declarante e o trabalhador que influenciam no reconhecimento de direitos e no
+
+cumprimento de deveres trabalhistas, previdenciários e fiscais como, por exemplo, a
+
+admissão/ingresso de um empregado/servidor, a alteração de salário, a exposição do trabalhador a
+
+agentes nocivos e o desligamento, dentre outros.
+
+Inclui-se neste grupo o cadastramento inicial dos vínculos dos empregados ativos, servidores
+
+ativos, mesmo que afastados, dos militares e dos beneficiários dos RPPS. Tais informações são enviadas
+
+no evento S-2200 após o envio do grupo de eventos de tabelas. O cadastramento inicial é enviado pelo
+
+declarante no início da implantação do eSocial, com todos os vínculos ativos, com seus dados cadastrais
+
+atualizados, e servem de base para construção do RET, o qual é utilizado para validação dos eventos
+
+de folha de pagamento e demais eventos enviados posteriormente.
 
 10.2.1. Tabela de categorias elegíveis para os eventos S-2190, S-2200 e S-2300
 
-Nos eventos S-2190, S-2200 e S-2300, podem ser informados trabalhadores/estagiários vinculados às categorias, conforme indicado na tabela adiante: Grupo
+Nos eventos S-2190, S-2200 e S-2300, podem ser informados trabalhadores/estagiários
 
-Empregado e Trabalhador Temporário
+vinculados às categorias, conforme indicado na tabela adiante:
 
-Código e Descrição da Categoria 101 Empregado - Geral, inclusive o empregado público da administração direta ou indireta contratado pela CLT
-
-S-2190
-
-S-2200
-
-S-2300
-
-Facultativo
-
-Obrigatório
-
-102 Empregado - Trabalhador rural por pequeno prazo da Lei 11.718/2008 103 Empregado – Aprendiz 104 Empregado – Doméstico
-
-Facultativo Facultativo Facultativo
-
-Obrigatório Obrigatório Obrigatório
-
-105 Empregado - Contrato a termo firmado nos termos da Lei 9.601/1998
-
-Facultativo
-
-Obrigatório
-
-106 Trabalhador temporário - Contrato nos termos da Lei 6.019/1974
-
-Facultativo
-
-Obrigatório
+| Grupo | Código e Descrição da Categoria | S-2190 | S-2200 | S-2300 |
+| --- | --- | --- | --- | --- |
+| Empregado e Trabalhador Temporário | 101 Empregado - Geral, inclusive o empregado público da administração direta ou indireta contratado pela CLT | Facultativo | Obrigatório | - |
+|  | 102 Empregado - Trabalhador rural por pequeno prazo da Lei 11.718/2008 | Facultativo | Obrigatório | - |
+|  | 103 Empregado – Aprendiz | Facultativo | Obrigatório | - |
+|  | 104 Empregado – Doméstico | Facultativo | Obrigatório | - |
+|  | 105 Empregado - Contrato a termo firmado nos termos da Lei 9.601/1998 | Facultativo | Obrigatório | - |
+|  | 106 Trabalhador temporário - Contrato nos termos da Lei 6.019/1974 | Facultativo | Obrigatório | - |
 
 26
 
-Avulso
+|  | 111 Empregado - Contrato de trabalho intermitente | Facultativo | Obrigatório | - |
+| --- | --- | --- | --- | --- |
+| Avulso | 201 Trabalhador avulso portuário | Facultativo | - | Obrigatório |
+|  | 202 Trabalhador avulso não portuário | Facultativo | - | Obrigatório |
+| Agente público | 301 Servidor público titular de cargo efetivo, magistrado, ministro de Tribunal de Contas, conselheiro de Tribunal de Contas e membro do Ministério Público | - | Obrigatório | - |
+|  | 302 Servidor público ocupante de cargo exclusivo em comissão | Facultativo | Obrigatório | - |
+|  | 303 Exercente de mandato eletivo | - | Obrigatório | - |
+|  | 304 Servidor público exercente de mandato eletivo, inclusive com exercício de cargo em comissão | - | - | Obrigatório |
+|  | 305 Servidor público indicado para conselho ou órgão deliberativo, na condição de representante do governo, órgão ou entidade da administração pública | - | - | Obrigatório |
+|  | 306 Servidor público contratado por tempo determinado, sujeito a regime administrativo especial definido em lei própria | Facultativo | Obrigatório | - |
+|  | 307 Militar | - | Obrigatório | - |
+|  | (Excluído) |  |  |  |
+|  | 309 Agente público - Outros | Facultativo | Obrigatório | - |
+|  | 310 Servidor público eventual | Facultativo | Obrigatório | - |
+|  | 311 Ministros, juízes, procuradores, promotores ou oficiais de justiça à disposição da Justiça Eleitoral | - | - | Facultativo |
+|  | 312 Auxiliar local | Facultativo | Obrigatório | - |
+|  | 313 Servidor público exercente de atividade de instrutoria, curso ou concurso, convocado para pareceres técnicos, depoimentos, aditância no exterior ou demais atividades vinculadas ao regime próprio. | - | - | Facultativo |
+|  | 314 Militar das Forças Armadas | - | Obrigatório | - |
+| Cessão | 401 Dirigente sindical - Informação prestada pelo sindicato | Facultativo | - | Obrigatório |
+|  | 410 Trabalhador cedido/exercício em outro órgão/juiz auxiliar - Informação prestada pelo cessionário/destino | Facultativo | - | Obrigatório |
+| Segurado especial | 501 Dirigente sindical - Segurado especial | - | - | Facultativo |
+| Contribuinte individual | 701 Contribuinte individual - Autônomo em geral, exceto se enquadrado em uma das demais categorias de contribuinte individual | - | - | Facultativo |
+|  | 711 Contribuinte individual - Transportador autônomo de passageiros | - | - | Facultativo |
 
-Agente público
+27
 
-Cessão
-
-Segurado especial
-
-Contribuinte individual
-
-111 Empregado - Contrato de trabalho intermitente 201 Trabalhador avulso portuário 202 Trabalhador avulso não portuário 301 Servidor público titular de cargo efetivo, magistrado, ministro de Tribunal de Contas, conselheiro de Tribunal de Contas e membro do Ministério Público 302 Servidor público ocupante de cargo exclusivo em comissão 303 Exercente de mandato eletivo 304 Servidor público exercente de mandato eletivo, inclusive com exercício de cargo em comissão 305 Servidor público indicado para conselho ou órgão deliberativo, na condição de representante do governo, órgão ou entidade da administração pública 306 Servidor público contratado por tempo determinado, sujeito a regime administrativo especial definido em lei própria 307 Militar (Excluído) 309 Agente público - Outros 310 Servidor público eventual 311 Ministros, juízes, procuradores, promotores ou oficiais de justiça à disposição da Justiça Eleitoral 312 Auxiliar local 313 Servidor público exercente de atividade de instrutoria, curso ou concurso, convocado para pareceres técnicos, depoimentos, aditância no exterior ou demais atividades vinculadas ao regime próprio. 314 Militar das Forças Armadas 401 Dirigente sindical - Informação prestada pelo sindicato 410 Trabalhador cedido/exercício em outro órgão/juiz auxiliar - Informação prestada pelo cessionário/destino 501 Dirigente sindical - Segurado especial 701 Contribuinte individual - Autônomo em geral, exceto se enquadrado em uma das demais categorias de contribuinte individual 711 Contribuinte individual Transportador autônomo de passageiros 27
-
-Facultativo Facultativo Facultativo
-
-Obrigatório -
-
-Obrigatório Obrigatório
-
-Obrigatório
-
-Facultativo -
-
-Obrigatório Obrigatório
-
-Obrigatório
-
-Obrigatório
-
-Facultativo -
-
-Obrigatório Obrigatório
-
-Facultativo Facultativo
-
-Obrigatório Obrigatório
-
-Facultativo
-
-Obrigatório
-
-Facultativo -
-
-Obrigatório
-
-Facultativo -
-
-Facultativo
-
-Obrigatório
-
-Facultativo -
-
-Obrigatório Facultativo
-
-Facultativo
-
-Facultativo
-
-712 Contribuinte individual Transportador autônomo de carga
-
-721 Contribuinte individual - Diretor não empregado, com FGTS 722 Contribuinte individual - Diretor não empregado, sem FGTS 723 Contribuinte individual - Empresário, sócio e membro de conselho de administração ou fiscal 731 Contribuinte individual - Cooperado que presta serviços por intermédio de cooperativa de trabalho 734 Contribuinte individual Transportador cooperado que presta serviços por intermédio de cooperativa de trabalho 738 Contribuinte individual - Cooperado filiado a cooperativa de produção
-
-Bolsista
-
-741 Contribuinte individual Microempreendedor individual 751 Contribuinte individual - Magistrado classista temporário da Justiça do Trabalho ou da Justiça Eleitoral que seja aposentado de qualquer regime previdenciário 761 Contribuinte individual - Associado eleito para direção de cooperativa, associação ou entidade de classe de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde que recebam remuneração 771 Contribuinte individual - Membro de conselho tutelar, nos termos da Lei 8.069/1990 781 Ministro de confissão religiosa ou membro de vida consagrada, de congregação ou de ordem religiosa 901 Estagiário 902 Médico residente, residente em área profissional de saúde ou médico em curso de formação 903 Bolsista 904 Participante de curso de formação, como etapa de concurso público, sem vínculo de emprego/estatutário 906 Beneficiário do Programa Nacional de Prestação de Serviço Civil Voluntário
+|  | 712 Contribuinte individual - Transportador autônomo de carga | - | - | Facultativo |
+| --- | --- | --- | --- | --- |
+|  | 721 Contribuinte individual - Diretor não empregado, com FGTS | Facultativo | - | Obrigatório |
+|  | 722 Contribuinte individual - Diretor não empregado, sem FGTS | Facultativo | - | Obrigatório |
+|  | 723 Contribuinte individual - Empresário, sócio e membro de conselho de administração ou fiscal | Facultativo | - | Obrigatório |
+|  | 731 Contribuinte individual - Cooperado que presta serviços por intermédio de cooperativa de trabalho | Facultativo | - | Obrigatório |
+|  | 734 Contribuinte individual - Transportador cooperado que presta serviços por intermédio de cooperativa de trabalho | Facultativo | - | Obrigatório |
+|  | 738 Contribuinte individual - Cooperado filiado a cooperativa de produção | Facultativo | - | Obrigatório |
+|  | 741 Contribuinte individual - Microempreendedor individual | - | - | Facultativo |
+|  | 751 Contribuinte individual - Magistrado classista temporário da Justiça do Trabalho ou da Justiça Eleitoral que seja aposentado de qualquer regime previdenciário | - | - | Facultativo |
+|  | 761 Contribuinte individual - Associado eleito para direção de cooperativa, associação ou entidade de classe de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde que recebam remuneração | Facultativo | - | Obrigatório |
+|  | 771 Contribuinte individual - Membro de conselho tutelar, nos termos da Lei 8.069/1990 | Facultativo | - | Obrigatório |
+|  | 781 Ministro de confissão religiosa ou membro de vida consagrada, de congregação ou de ordem religiosa |  | - | Facultativo |
+| Bolsista | 901 Estagiário | Facultativo | - | Obrigatório |
+|  | 902 Médico residente, residente em área profissional de saúde ou médico em curso de formação | Facultativo | - | Obrigatório |
+|  | 903 Bolsista | - | - | Facultativo |
+|  | 904 Participante de curso de formação, como etapa de concurso público, sem vínculo de emprego/estatutário | - | - | Facultativo |
+|  | 906 Beneficiário do Programa Nacional de Prestação de Serviço Civil Voluntário | - | - | Obrigatório |
 
 28
-
-Facultativo
-
-Facultativo
-
-Obrigatório
-
-Facultativo
-
-Obrigatório
-
-Facultativo
-
-Obrigatório
-
-Facultativo
-
-Obrigatório
-
-Facultativo
-
-Obrigatório
-
-Facultativo
-
-Obrigatório
-
-Facultativo
-
-Facultativo
-
-Facultativo
-
-Obrigatório
-
-Facultativo
-
-Obrigatório
-
-Facultativo
-
-Facultativo Obrigatório
-
-Facultativo -
-
-Obrigatório Facultativo
-
-Facultativo
-
-Obrigatório
 
 10.3. Eventos Periódicos
 
@@ -628,27 +727,66 @@ Na implantação do eSocial existem eventos em que a data inicial se refere a pe
 
 14.3. Data-início-validade e Data-fim-validade nas Tabelas
 
-Todos os eventos de tabela do eSocial, S-1005 a S-1070, incluindo ainda o evento S-1000, possuem um atributo de vigência ou “Período de validade das informações” representado nos campos início de validade {iniValid} e {fimValid}, preenchidos no formato AAAA-MM. Esses eventos de tabelas “guardam um histórico” das informações transmitidas, vinculado ao respectivo “período de validade”. A regra para esses casos é que não deve existir outro registro na tabela com o mesmo código de identificação (chave) em período de vigência conflitante com o período informado no registro atual. Neste sentido, todos os eventos de tabela possuem 4 grupos de informações:
+Todos os eventos de tabela do eSocial, S-1005 a S-1070, incluindo ainda o evento S-1000,
 
-a) Inclusão: utilizada para inserir item na tabela ou modificar um atributo de um item já existente, com uma nova vigência;
+possuem um atributo de vigência ou “Período de validade das informações” representado nos campos
 
-b) Alteração: utilizada para alterar os atributos de um item que estavam incorretos para um determinado período que se quer alterar;
+início de validade {iniValid} e {fimValid}, preenchidos no formato AAAA-MM.
 
-c) Nova validade: utilizada para modificar a validade de uma ocorrência da tabela e, inclusive, para informar data fim de validade de uma ocorrência;
+Esses eventos de tabelas “guardam um histórico” das informações transmitidas, vinculado ao
 
-d) Exclusão: utilizada para excluir uma determinada ocorrência de uma tabela. Exemplo de informação de início e fim de validade de tabelas: Identificador Tabela de Início de Validade Rubricas Rubrica 001 2015.10 Rubrica 001 2016.01 Rubrica 002 2015.10 Rubrica 003 2015.10
+respectivo “período de validade”.
 
-Fim de validade 2015.12 2016.01
+A regra para esses casos é que não deve existir outro registro na tabela com o mesmo código de
 
-Incidência Contr. Incidência Previdenciária FGTS SIM NÃO SIM SIM
+identificação (chave) em período de vigência conflitante com o período informado no registro atual.
 
-NÃO NÃO SIM SIM
+Neste sentido, todos os eventos de tabela possuem 4 grupos de informações:
 
-Sendo: I. Itens da tabela: rubricas 001, 002, 003; II. Ocorrências da rubrica 001: períodos 2015.10 a 2015.12 e a partir de 2016.01; III. Atributos: incidência de contribuição previdenciária e incidência de FGTS; IV. Chave: identificador, início e fim de validade. Observações:
+a) Inclusão: utilizada para inserir item na tabela ou modificar um atributo de um item já
 
-a) Para inserir uma rubrica 004 na tabela de rubricas, o declarante deve utilizar o grupo [inclusão];
+existente, com uma nova vigência;
 
-b) Para o declarante modificar o atributo incidência da contribuição previdenciária da rubrica 40
+b) Alteração: utilizada para alterar os atributos de um item que estavam incorretos para um
+
+determinado período que se quer alterar;
+
+c) Nova validade: utilizada para modificar a validade de uma ocorrência da tabela e, inclusive,
+
+para informar data fim de validade de uma ocorrência;
+
+d) Exclusão: utilizada para excluir uma determinada ocorrência de uma tabela.
+
+Exemplo de informação de início e fim de validade de tabelas:
+
+|  | Identificador |  | Início de Validade | Fim de validade | Incidência Contr. Previdenciária | Incidência FGTS |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Tabela de |  |  |  |  |  |
+|  | Rubricas |  |  |  |  |  |
+| Rubrica 001 |  |  | 2015.10 | 2015.12 | SIM | NÃO |
+| Rubrica 001 |  |  | 2016.01 |  | NÃO | NÃO |
+| Rubrica 002 |  |  | 2015.10 | 2016.01 | SIM | SIM |
+| Rubrica 003 |  |  | 2015.10 |  | SIM | SIM |
+
+Sendo:
+
+I. Itens da tabela: rubricas 001, 002, 003;
+
+II. Ocorrências da rubrica 001: períodos 2015.10 a 2015.12 e a partir de 2016.01;
+
+III. Atributos: incidência de contribuição previdenciária e incidência de FGTS;
+
+IV. Chave: identificador, início e fim de validade.
+
+Observações:
+
+a) Para inserir uma rubrica 004 na tabela de rubricas, o declarante deve utilizar o grupo
+
+[inclusão];
+
+b) Para o declarante modificar o atributo incidência da contribuição previdenciária da rubrica
+
+40
 
 001, a partir de 2016.01, foi utilizado o grupo [inclusão], com a nova ocorrência da rubrica 001;
 
@@ -798,105 +936,119 @@ Informações Gerais Sobre os Eventos de Segurança e Saúde no Trabalho – SST
 
 São definidos como eventos de Segurança e Saúde no Trabalho – SST os adiante elencados: • S-2210 - Comunicação de Acidente de Trabalho; • S-2220 - Monitoramento da Saúde do Trabalhador; • S-2240 - Condições Ambientais do Trabalho - Agentes Nocivos; Os eventos de SST constituem a nova forma de cumprimento das obrigações tributárias acessórias referentes ao dever de emissão da CAT e da elaboração e atualização do PPP e, por essa razão, substituirão os atuais formulários utilizados para o cumprimento dessas obrigações. Tais eventos estão diretamente relacionados à SST, porém existem dados em outros eventos que são utilizados para compor as informações exigidas pelos formulários substituídos. 55
 
-Os eventos de SST estão estruturados na forma adiante descrita: •
+Os eventos de SST estão estruturados na forma adiante descrita:
 
-Evento S-2210: utilizado para o envio da CAT pelo empregador/tomador de mão-de-obra de
+• Evento S-2210: utilizado para o envio da CAT pelo empregador/tomador de mão-de-obra de
 
-trabalhador avulso e empregador doméstico. •
+trabalhador avulso e empregador doméstico.
 
-Evento S-2220: neste evento é feito o acompanhamento da saúde do trabalhador durante o
+• Evento S-2220: neste evento é feito o acompanhamento da saúde do trabalhador durante o
 
-seu contrato de trabalho, com as informações relativas aos ASO e seus exames complementares. •
+seu contrato de trabalho, com as informações relativas aos ASO e seus exames complementares.
 
-Evento S-2240: são prestadas as informações da exposição do trabalhador aos agentes
+• Evento S-2240: são prestadas as informações da exposição do trabalhador aos agentes
 
-nocivos, conforme “Tabela 24 – Agentes Nocivos e Atividades - Aposentadoria Especial” do eSocial e identificados os agentes nocivos aos quais o trabalhador está exposto. Deve também ser declarada a existência de EPC instalados, bem como os EPI disponibilizados. A informação relativa aos EPIs não substitui a obrigatoriedade do registro de entrega destes equipamentos conforme disposição normativa. Importante esclarecer que nos eventos acima elencados é constituído o histórico das exposições a agentes nocivos para fins de aposentadoria especial, sendo que a declaração relativa ao adicional para o financiamento da aposentadoria especial é feita quando informado o grau de exposição no evento S-1200, utilizando-se dos códigos previstos na “Tabela 02 - Financiamento da Aposent. Especial e Redução do Tempo de Contrib. do eSocial”. Destaca-se que a “Tabela 24 – Agentes Nocivos e Atividades – Aposentadoria Especial”, inclui somente os agentes nocivos e atividades elencados no anexo IV do Decreto nº 3.048, de 1999. Ressalta-se ainda que, para os estagiários, não é obrigatório o envio dos eventos de SST. As informações são obrigatórias só para segurados vinculados ao RGPS, mas é possível a informação relativa a servidores vinculados a RPPS, para fins de cumprimento do que dispõe a Nota Técnica 2/2014/CGNAL/DRPSP/SPPS/MPS. Resumo da obrigatoriedade de envio das informações de SST, por categoria: Categoria
+nocivos, conforme “Tabela 24 – Agentes Nocivos e Atividades - Aposentadoria Especial” do eSocial e
 
-S-2210
+identificados os agentes nocivos aos quais o trabalhador está exposto. Deve também ser declarada a
 
-S-2220
+existência de EPC instalados, bem como os EPI disponibilizados. A informação relativa aos EPIs não
 
-S-2240
+substitui a obrigatoriedade do registro de entrega destes equipamentos conforme disposição
 
-1XX
+normativa.
 
-Obrigatório
+Importante esclarecer que nos eventos acima elencados é constituído o histórico das exposições
 
-Obrigatório, exceto para
+a agentes nocivos para fins de aposentadoria especial, sendo que a declaração relativa ao adicional
 
-Obrigatório, exceto para
+para o financiamento da aposentadoria especial é feita quando informado o grau de exposição no
 
-domésticos
+evento S-1200, utilizando-se dos códigos previstos na “Tabela 02 - Financiamento da Aposent. Especial
 
-domésticos
+e Redução do Tempo de Contrib. do eSocial”.
 
-2XX
+Destaca-se que a “Tabela 24 – Agentes Nocivos e Atividades – Aposentadoria Especial”, inclui
 
-Obrigatório
+somente os agentes nocivos e atividades elencados no anexo IV do Decreto nº 3.048, de 1999.
 
-Facultativo
+Ressalta-se ainda que, para os estagiários, não é obrigatório o envio dos eventos de SST.
 
-Obrigatório
+As informações são obrigatórias só para segurados vinculados ao RGPS, mas é possível a
 
-3XX
+informação relativa a servidores vinculados a RPPS, para fins de cumprimento do que dispõe a Nota
 
-Obrigatório, em relação
+Técnica 2/2014/CGNAL/DRPSP/SPPS/MPS.
 
-Facultativo
+Resumo da obrigatoriedade de envio das informações de SST, por categoria:
 
-Obrigatório, em relação
-
-4XX
-
-a servidores vinculados
-
-a servidores vinculados
-
-ao RGPS. Facultativo em
-
-ao RGPS. Facultativo em
-
-relação aos demais
-
-relação aos demais
-
-Facultativo
-
-Facultativo
+| Categoria | S-2210 | S-2220 | S-2240 |
+| --- | --- | --- | --- |
+| 1XX | Obrigatório | Obrigatório, exceto para domésticos | Obrigatório, exceto para domésticos |
+| 2XX | Obrigatório | Facultativo | Obrigatório |
+| 3XX | Obrigatório, em relação a servidores vinculados ao RGPS. Facultativo em relação aos demais | Facultativo | Obrigatório, em relação a servidores vinculados ao RGPS. Facultativo em relação aos demais |
+| 4XX | Facultativo | Facultativo | Facultativo |
 
 56
 
-Facultativo
+| 701 a 781, exceto 731, 734 e 738 | Facultativo | Facultativo | Facultativo |
+| --- | --- | --- | --- |
+| 731, 734 e 738 | Facultativo | Facultativo | Obrigatório |
+| 9XX | Facultativo | Facultativo | Facultativo |
 
-701 a 781, exceto 731,
+Observação: nos casos em que nessa tabela é indicada a obrigatoriedade do envio do evento S-
 
-Facultativo
+2240 o evento deve ser enviado mesmo nos casos de ausência de exposição a riscos.
 
-Facultativo
+19.1. Eventos de SST no âmbito dos órgãos públicos
 
-Facultativo
+As regras acima explicitadas são gerais, no entanto, no caso dos órgãos públicos, algumas
 
-731, 734 e 738
+particularidades devem ser observadas, pois existem diferentes modalidades de contratação e de
 
-Facultativo
+Regimes de Previdência coexistindo em um mesmo período, motivo pelo qual esses contribuintes
 
-Facultativo
+devem atender às seguintes regras:
 
-Obrigatório
+• Órgão público que contrata pelas regras da CLT (emprego público) e que, consequentemente,
 
-9XX
+possui empregados vinculados ao RGPS: nessa hipótese o envio de todas as informações de segurança
 
-Facultativo
+e saúde no trabalho é obrigatório;
 
-Facultativo
+• Órgão público no qual seus servidores, embora sejam estatutários, encontram-se vinculados
 
-Facultativo
+ao RGPS: devem ser enviados todos os eventos de SST, exceto o evento S-2220;
 
-734 e 738
+• Órgão público que instituiu RPPS, mas possua servidores obrigatoriamente vinculados ao
 
-Observação: nos casos em que nessa tabela é indicada a obrigatoriedade do envio do evento S2240 o evento deve ser enviado mesmo nos casos de ausência de exposição a riscos. 19.1. Eventos de SST no âmbito dos órgãos públicos
+RGPS: nesse caso aplica-se a mesma regra de obrigatoriedade do item anterior.
 
-As regras acima explicitadas são gerais, no entanto, no caso dos órgãos públicos, algumas particularidades devem ser observadas, pois existem diferentes modalidades de contratação e de Regimes de Previdência coexistindo em um mesmo período, motivo pelo qual esses contribuintes devem atender às seguintes regras: • Órgão público que contrata pelas regras da CLT (emprego público) e que, consequentemente, possui empregados vinculados ao RGPS: nessa hipótese o envio de todas as informações de segurança e saúde no trabalho é obrigatório; • Órgão público no qual seus servidores, embora sejam estatutários, encontram-se vinculados ao RGPS: devem ser enviados todos os eventos de SST, exceto o evento S-2220; • Órgão público que instituiu RPPS, mas possua servidores obrigatoriamente vinculados ao RGPS: nesse caso aplica-se a mesma regra de obrigatoriedade do item anterior. • Órgão público cujos servidores estatutários estejam vinculados a um RPPS: não há obrigatoriedade de envio dos eventos de SST. As regras elencadas nos itens acima aplicam-se aos servidores conforme o seu regime de contratação (ex.: celetista ou estatutário) e o seu regime de previdência (RGPS ou RPPS), sendo que diferentes regimes e combinações podem coexistir em um mesmo órgão público. Assim, para conhecer a regra de obrigatoriedade do envio dos eventos de SST, deve ser analisado o regime de contratação e de previdência de cada servidor, e não do órgão como um todo. Para exemplificar o acima exposto, podemos citar o caso de um órgão público que instituiu o Regime Estatutário e o RPPS e que possui 2 servidores em cargo em comissão sem vínculo efetivo, ou seja, vinculados ao RGPS. Nesse caso, somente é necessário enviar os eventos S-2210 e S-2240 desses dois servidores vinculados ao RGPS. Para os demais servidores, vinculados ao RPPS, não há obrigatoriedade de enviar os eventos de SST. 57
+• Órgão público cujos servidores estatutários estejam vinculados a um RPPS: não há
+
+obrigatoriedade de envio dos eventos de SST.
+
+As regras elencadas nos itens acima aplicam-se aos servidores conforme o seu regime de
+
+contratação (ex.: celetista ou estatutário) e o seu regime de previdência (RGPS ou RPPS), sendo que
+
+diferentes regimes e combinações podem coexistir em um mesmo órgão público. Assim, para conhecer
+
+a regra de obrigatoriedade do envio dos eventos de SST, deve ser analisado o regime de contratação e
+
+de previdência de cada servidor, e não do órgão como um todo.
+
+Para exemplificar o acima exposto, podemos citar o caso de um órgão público que instituiu o
+
+Regime Estatutário e o RPPS e que possui 2 servidores em cargo em comissão sem vínculo efetivo, ou
+
+seja, vinculados ao RGPS. Nesse caso, somente é necessário enviar os eventos S-2210 e S-2240 desses
+
+dois servidores vinculados ao RGPS. Para os demais servidores, vinculados ao RPPS, não há
+
+obrigatoriedade de enviar os eventos de SST.
+
+57
 
 Tais especificidades existem, pois, o PPP e a CAT, obrigações previdenciárias/tributárias que são substituídas pelo eSocial, somente se aplicam para segurados vinculados ao RGPS. Ainda sobre órgãos públicos, é importante esclarecer que para os casos em que há cessão de servidor/empregado público vinculado ao RGPS para outro órgão, seja ele celetista ou estatutário, a obrigação de comunicar os acidentes de trabalho (S-2210) e de registrar as condições ambientais do trabalho (S-2240) permanece com o cedente, por ausência de previsão normativa que permita repassar tal ônus ao cessionário. Isso porque, no âmbito do RGPS, os órgãos e entidades da administração pública direta, indireta ou fundacional são considerados empresas por força do art. 14 da Lei nº. 8.213, de 1991, possuindo as mesmas obrigações que as demais empresas. Assim, considerando que o instituto jurídico da cessão não rompe o vínculo com o cedente e que o vínculo com o cessionário possui natureza diversa do que enseja a vinculação ao RGPS, não há respaldo jurídico para orientação diversa da acima apresentada.
 
@@ -1462,57 +1614,59 @@ a) Se houver apenas o número [1], o grupo/campo é obrigatório (quantidade mí
 
 b) Se houver 2 números separados por hífen, o número antes do hífen indica a quantidade mínima e o número depois do hífen indica a quantidade máxima de registros. Se a quantidade mínima for zero, o declarante somente deve prestar informação se, de fato, ela existir, caso contrário nada deve ser informado, nem mesmo informação zerada. Se o numeral da direita indicar um valor maior do que 1 esse é o limite máximo de registros de informação para esse grupo/campo. Seguem alguns exemplos: 1: significa que deve conter no mínimo um (portanto, é obrigatório) e no máximo um registro; 0-1: grupo/campo não obrigatório ou com no máximo um registro; 1-99: deve existir no mínimo um (portanto, é obrigatório) e no máximo noventa e nove registros; 79
 
-0-999: campo não obrigatório com o máximo de 999 registros. Chave - É o conjunto de um ou mais campos, cujo conteúdo, considerando a sua combinação nunca se repete e pode ser usado como um índice para os demais campos da tabela do banco de dados. Condição - refere-se à obrigatoriedade ou não da existência de registro para determinado grupo de informações. As condições podem ser: "O" = obrigatoriedade de prestação de informações naquele grupo; "N" = não pode ser informado; “F” = facultativo; "OC" = obrigatório se existir informação. Em relação à condição, pode haver regras baseadas em informações prestadas em outros campos ou grupos. Por exemplo: “O”, se tipo de inscrição for CNPJ, ou seja, somente é obrigatório em determinada situação, sendo não obrigatório nas demais. Na Tabela de Resumo dos Registros, quando há 2 grupos com todos os filhos iguais no mesmo evento (Grupo, Descrição, Ocorrência, Chave e Condição), a segunda ocorrência dos grupos filhos não é repetida explicitamente, aparecendo apenas "..." e a indicação da primeira ocorrência: "Ver 'grupo avô' > 'grupo pai'). Exemplo: na Tabela de Resumo dos Registros do evento S-1000, o grupo [inclusao/infoCadastro] possui os grupos filhos [dadosIsencao] e [infoOrgInternacional]. O grupo [alteracao/infoCadastro] também possui os grupos filhos [dadosIsencao] e [infoOrgInternacional], com as mesmas características
+0-999: campo não obrigatório com o máximo de 999 registros.
 
-(Grupo,
+Chave - É o conjunto de um ou mais campos, cujo conteúdo, considerando a sua combinação
 
-Descrição,
+nunca se repete e pode ser usado como um índice para os demais campos da tabela do banco de dados.
 
-Ocorrência,
+Condição - refere-se à obrigatoriedade ou não da existência de registro para determinado grupo
 
-grupos [alteracao/infoCadastro/dadosIsencao]
+de informações. As condições podem ser:
 
-Chave
+"O" = obrigatoriedade de prestação de informações naquele grupo;
 
-Condição).
+"N" = não pode ser informado;
 
-Por
+“F” = facultativo;
 
-isso,
+"OC" = obrigatório se existir informação.
 
-os
+Em relação à condição, pode haver regras baseadas em informações prestadas em outros campos
 
-e [alteracao/infoCadastro/infoOrgInternacional] não
+ou grupos. Por exemplo: “O”, se tipo de inscrição for CNPJ, ou seja, somente é obrigatório em
+
+determinada situação, sendo não obrigatório nas demais.
+
+Na Tabela de Resumo dos Registros, quando há 2 grupos com todos os filhos iguais no mesmo
+
+evento (Grupo, Descrição, Ocorrência, Chave e Condição), a segunda ocorrência dos grupos filhos não
+
+é repetida explicitamente, aparecendo apenas "..." e a indicação da primeira ocorrência: "Ver 'grupo
+
+avô' &gt; 'grupo pai').
+
+Exemplo: na Tabela de Resumo dos Registros do evento S-1000, o grupo [inclusao/infoCadastro]
+
+possui os grupos filhos [dadosIsencao] e [infoOrgInternacional]. O grupo [alteracao/infoCadastro]
+
+também possui os grupos filhos [dadosIsencao] e [infoOrgInternacional], com as mesmas
+
+características (Grupo, Descrição, Ocorrência, Chave e Condição). Por isso, os
+
+grupos [alteracao/infoCadastro/dadosIsencao] e [alteracao/infoCadastro/infoOrgInternacional] não
 
 foram repetidos explicitamente.
 
 1.2. Estrutura de registro dos eventos propriamente ditos
 
-Relaciona todos os campos que fazem parte do evento com a seguinte representação: #
+Relaciona todos os campos que fazem parte do evento com a seguinte representação:
 
-Campo
-
-Pai
-
-Ele
-
-Tipo
-
-Ocor
-
-G - grupo
-
-C - caract A - atributo N - num E D – data
+| # | Campo | Pai | Ele | Tipo | Ocor | Tam | Dec | Desc |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | G - grupo A - atributo E | C - caract N - num D – data |  | Tamanho | decimal | breve descrição do conteúdo do campo e de sua regra de validação |
 
 80
-
-Tam
-
-Dec
-
-Desc
-
-Tamanho decimal breve descrição do conteúdo do campo e de sua regra de validação
 
 Exemplo: Fap
 
@@ -1536,73 +1690,171 @@ A obrigatoriedade de envio de informação para cada grupo é determinada na Tab
 
 82
 
-informação zerada. Contudo se esta informação for obrigatória de forma condicional descrita na coluna "Condição", uma vez efetivada a condição, a informação deve ser prestada. Exemplo: Na Tabela de Resumo dos Registros o “Reg” {dadosProcJud} do evento S-1070 tem ocorrência 01, significando se o campo deve ser preenchido ou não. Na coluna "condição" consta "O" de obrigatório se tipo de processo {tpProc} for preenchido com [2] e "N" de não informar (vedado) para os demais casos. Ou seja, se o campo {tpProc} for preenchido com [2], o preenchimento das Informações Complementares do Processo Judicial é obrigatório, caso contrário, o preenchimento do registro é vedado. Tabela de Resumo dos Registros Reg. Pai Nível ... ... ... dadosProcJud dadosProcesso 6
+informação zerada. Contudo se esta informação for obrigatória de forma condicional descrita na coluna
 
-Descrição ... Informações complementares Processo Judicial
+"Condição", uma vez efetivada a condição, a informação deve ser prestada.
 
-Ocor. ... 0-1
+Exemplo:
 
-Chave ... -
+Na Tabela de Resumo dos Registros o “Reg” {dadosProcJud} do evento S-1070 tem ocorrência 0-
 
-do
+1, significando se o campo deve ser preenchido ou não.
 
-Condição ... O (se {tpProc} = [2]) N (nos demais casos)
+Na coluna "condição" consta "O" de obrigatório se tipo de processo {tpProc} for preenchido com
+
+[2] e "N" de não informar (vedado) para os demais casos. Ou seja, se o campo {tpProc} for preenchido
+
+com [2], o preenchimento das Informações Complementares do Processo Judicial é obrigatório, caso
+
+contrário, o preenchimento do registro é vedado.
+
+|  | Tabela de Resumo dos Registros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Reg. |  |  | Pai |  |  | Nível |  |  | Descrição |  |  | Ocor. |  |  | Chave |  |  | Condição |  |
+| ... |  |  | ... |  |  | ... |  |  | ... |  |  | ... |  |  | ... |  |  | ... |  |  |
+| dadosProcJud |  |  | dadosProcesso |  |  | 6 |  |  | Informações complementares do Processo Judicial |  |  | 0-1 |  |  | - |  |  | O (se {tpProc} = [2]) N (nos demais casos) |  |  |
 
 1.3.2. Formato dos registros nos arquivos
 
-Alguns caracteres especiais devem ser evitados para não gerar erros quanto à codificação do documento enviado ao sistema eSocial. Para isto é necessário substituir os caracteres pelas sequências de “caracteres x escape” adequadas, conforme a tabela diante demonstrada: Caractere
+Alguns caracteres especiais devem ser evitados para não gerar erros quanto à codificação do
 
-Escape
+documento enviado ao sistema eSocial. Para isto é necessário substituir os caracteres pelas sequências
 
-> (sinal de maior)
+de “caracteres x escape” adequadas, conforme a tabela diante demonstrada:
 
-&gt;
+| Caractere | Escape |
+| --- | --- |
+| &gt; (sinal de maior) | &amp;gt; |
+| &lt; (sinal de menor) | &amp;lt; |
+| &amp; (e comercial) | &amp;amp; |
+| ” (aspas duplas) | &amp;quot; |
+| (sinal de apóstrofe ou aspas simples) | &amp;#39; |
 
-< (sinal de menor)
+Alguns desses caracteres, no entanto, podem constar especialmente no campo de Razão Social
 
-&lt;
+ou Endereço, entre outros. Por exemplo, a denominação DIAS &amp; DIAS LTDA deve ser informada como:
 
-& (e comercial)
+DIAS &amp;amp; DIAS LTDA no arquivo XML gerado.
 
-&amp;
+O sistema do declarante pode fazer o processo de substituição de forma automática, a fim de
 
-” (aspas duplas)
+evitar a necessidade de alterações nas informações constantes das bases dos declarantes e
 
-&quot;
+contribuintes.
 
-̕(sinal de apóstrofe ou aspas simples)
+83
 
-&#39;
+No Capítulo seguinte deste Manual são apresentadas as orientações específicas para cada
 
-Alguns desses caracteres, no entanto, podem constar especialmente no campo de Razão Social ou Endereço, entre outros. Por exemplo, a denominação DIAS & DIAS LTDA deve ser informada como: DIAS &amp; DIAS LTDA no arquivo XML gerado. O sistema do declarante pode fazer o processo de substituição de forma automática, a fim de evitar a necessidade de alterações nas informações constantes das bases dos declarantes e contribuintes. 83
+Evento, as quais foram estruturadas em cinco partes, conforme os itens a seguir:
 
-No Capítulo seguinte deste Manual são apresentadas as orientações específicas para cada Evento, as quais foram estruturadas em cinco partes, conforme os itens a seguir: • Conceito; • Quem está obrigado; • Prazo de envio; • Pré-requisitos; e • Informações adicionais.
+• Conceito;
 
-1.3.3. Esclarecimentos referentes à utilização de casa decimais em campos numéricos do leiaute do eSocial
+• Quem está obrigado;
 
-Todos os campos numéricos do eSocial têm a definição de um tamanho máximo, ou seja, de um número máximo de algarismos que podem formar aquele número. Exemplo 1 O campo {dia} do evento S-1200 tem tamanho igual a 002, conforme recorte adiante: #
+• Prazo de envio;
 
-Registro/Campo dia
+• Pré-requisitos; e
 
-Registro Pai infoInterm
+• Informações adicionais.
 
-Ele Tipo Ocorr Tam Dec Descrição E N 1-1 002 - Dia do mês efetivamente trabalhado pelo empregado com contrato de trabalho intermitente. Caso não tenha havido trabalho no mês, informar 0(zero). Validação: Deve ser um número entre 0 e 31, de acordo com o calendário anual. Retornar alerta caso seja informado 0 (zero).
+1.3.3. Esclarecimentos referentes à utilização de casa decimais em campos numéricos do leiaute do
 
-O declarante deve informar, nesse campo, os dias trabalhados pelo empregado intermitente no mês e, portanto, como o valor máximo que pode ser informado nesse campo é 31, o tamanho máximo do campo é um numeral formado por dois algarismos, sem casas decimais. Exemplo 2 O número de casas decimais integra a quantidade máxima de algarismos do tamanho do campo. E, além disso, a informação de casas decimais não é obrigatória, ou seja, num campo de tamanho 1-4, se forem informados 4 algarismos sem ponto para separar casas decimais, o sistema entende aqueles 4 algarismos como um número inteiro. Tomemos o exemplo do campo adiante {qtdHrsSem} do evento de admissão: # Registro/Campo Registro Pai 133 qtdHrsSem horContratual
+eSocial
 
-Ele Tipo OcorrTam Dec Descrição E N 0-1 004 2 Quantidade média de horas relativas à jornada semanal do trabalhador. Validação: Deve ser preenchida se {codCateg} for diferente de [111]. Se informada, deve ser maior que 0 (zero). 84
+Todos os campos numéricos do eSocial têm a definição de um tamanho máximo, ou seja, de um
 
-O campo permite a informação de um número com 1 a 4 algarismos podendo ter 2 casas decimais. Então, se o declarante informar 4400, está informando que a quantidade média de horas semanais do empregado é de 4400 (quatro mil e quatrocentas) horas. Caso ele queira informar 44 (quarenta e quatro) horas semanais ele pode informar de uma destas três maneiras: 44 (quarenta e quatro inteiros sem casas decimais); 44.0 (quarenta e quatro inteiros com uma casa decimal); ou 44.00 (quarenta e quatro inteiros com duas casas decimais. Em resumo, é importante destacar aos declarantes que, se o número informado possuir casas decimais, estas devem ser separadas da parte inteira do numeral por meio de um ponto, respeitando o tamanho máximo do campo. Caso contrário, o declarante está informando um numeral constituído de um número inteiro formado por todos os algarismos informados. Exemplo 3 Nos casos em que o campo numérico pode ser informado com casas decimais, o leiaute define, além do tamanho mínimo e máximo do campo, o número de casas decimais que podem compor o numeral a ser informado. Vejamos o exemplo do campo {percAliment} adiante: # 23
+número máximo de algarismos que podem formar aquele número.
 
-Registro/Campo percAliment
+Exemplo 1
 
-Registro Pai infoDeslig
+O campo {dia} do evento S-1200 tem tamanho igual a 002, conforme recorte adiante:
 
-Ele Tipo Ocorr Tam Dec Descrição E N 0-1 005 2 Percentual a ser destinado a pensão alimentícia. Validação: Deve ser maior que 0 (zero) e menor ou igual a 100 (cem). Informação obrigatória e exclusiva se {pensAlim} = [1, 3].
+| # | Registro/Campo | Registro Pai | Ele | Tipo | Ocorr | Tam | Dec | Descrição |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | dia | infoInterm | E | N | 1-1 | 002 | - | Dia do mês efetivamente trabalhado pelo empregado com contrato de trabalho intermitente. Caso não tenha havido trabalho no mês, informar 0(zero). Validação: Deve ser um número entre 0 e 31, de acordo com o calendário anual. Retornar alerta caso seja informado 0 (zero). |
 
-O declarante, nesse caso, deve informar o percentual de FGTS destinado à pensão alimentícia e, portanto, o campo pode ter até duas casas decimais, ex.: 33,33%. Nesse exemplo, o campo tem tamanho mínimo de 1 e máximo de 5 porque o valor máximo que pode ser informado, com duas casas decimais, é 100,00. Ou seja, um numeral formado por cinco algarismos, podendo ter até duas casas decimais, lembrando que o ponto não é considerado como caractere. Nesse exemplo, o declarante que queira enviar o percentual de 33,33% pode fazê-lo preenchendo o campo do seguinte modo: [33.33] ou [033.33]. 1.3.4. Configuração padrão de caracteres utilizada no eSocial
+O declarante deve informar, nesse campo, os dias trabalhados pelo empregado intermitente no
 
-A configuração padrão utilizada no eSocial é "Case Insensitive" para diferenciação entre maiúsculo e minúsculo. Isso significa que a utilização de letras maiúsculas ou minúsculas no preenchimento dos campos é indiferente para a base de dados. Por exemplo, os códigos de rubrica a 85
+mês e, portanto, como o valor máximo que pode ser informado nesse campo é 31, o tamanho máximo
+
+do campo é um numeral formado por dois algarismos, sem casas decimais.
+
+Exemplo 2
+
+O número de casas decimais integra a quantidade máxima de algarismos do tamanho do campo.
+
+E, além disso, a informação de casas decimais não é obrigatória, ou seja, num campo de tamanho 1-4,
+
+se forem informados 4 algarismos sem ponto para separar casas decimais, o sistema entende aqueles
+
+4 algarismos como um número inteiro. Tomemos o exemplo do campo adiante {qtdHrsSem} do evento
+
+de admissão:
+
+| # | Registro/Campo | Registro Pai | Ele | Tipo | OcorrTam |  | Dec | Descrição |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 133 | qtdHrsSem | horContratual | E | N | 0-1 | 004 | 2 | Quantidade média de horas relativas à jornada semanal do trabalhador. Validação: Deve ser preenchida se {codCateg} for diferente de [111]. Se informada, deve ser maior que 0 (zero). |
+
+84
+
+O campo permite a informação de um número com 1 a 4 algarismos podendo ter 2 casas
+
+decimais. Então, se o declarante informar 4400, está informando que a quantidade média de horas
+
+semanais do empregado é de 4400 (quatro mil e quatrocentas) horas. Caso ele queira informar 44
+
+(quarenta e quatro) horas semanais ele pode informar de uma destas três maneiras:
+
+44 (quarenta e quatro inteiros sem casas decimais);
+
+44.0 (quarenta e quatro inteiros com uma casa decimal); ou
+
+44.00 (quarenta e quatro inteiros com duas casas decimais.
+
+Em resumo, é importante destacar aos declarantes que, se o número informado possuir casas
+
+decimais, estas devem ser separadas da parte inteira do numeral por meio de um ponto, respeitando
+
+o tamanho máximo do campo. Caso contrário, o declarante está informando um numeral constituído
+
+de um número inteiro formado por todos os algarismos informados.
+
+Exemplo 3
+
+Nos casos em que o campo numérico pode ser informado com casas decimais, o leiaute define,
+
+além do tamanho mínimo e máximo do campo, o número de casas decimais que podem compor o
+
+numeral a ser informado. Vejamos o exemplo do campo {percAliment} adiante:
+
+| # | Registro/Campo | Registro Pai | Ele | Tipo | Ocorr | Tam | Dec | Descrição |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 | percAliment | infoDeslig | E | N | 0-1 | 005 | 2 | Percentual a ser destinado a pensão alimentícia. Validação: Deve ser maior que 0 (zero) e menor ou igual a 100 (cem). Informação obrigatória e exclusiva se {pensAlim} = [1, 3]. |
+
+O declarante, nesse caso, deve informar o percentual de FGTS destinado à pensão alimentícia e,
+
+portanto, o campo pode ter até duas casas decimais, ex.: 33,33%. Nesse exemplo, o campo tem
+
+tamanho mínimo de 1 e máximo de 5 porque o valor máximo que pode ser informado, com duas casas
+
+decimais, é 100,00. Ou seja, um numeral formado por cinco algarismos, podendo ter até duas casas
+
+decimais, lembrando que o ponto não é considerado como caractere.
+
+Nesse exemplo, o declarante que queira enviar o percentual de 33,33% pode fazê-lo
+
+preenchendo o campo do seguinte modo: [33.33] ou [033.33].
+
+1.3.4. Configuração padrão de caracteres utilizada no eSocial
+
+A configuração padrão utilizada no eSocial é "Case Insensitive" para diferenciação entre
+
+maiúsculo e minúsculo. Isso significa que a utilização de letras maiúsculas ou minúsculas no
+
+preenchimento dos campos é indiferente para a base de dados. Por exemplo, os códigos de rubrica a
+
+85
 
 serem informados na tabela de rubricas não diferencia: "Rubrica001" de "rubrica001" e de "RUBRICA001". Caso seja enviada uma rubrica com o código (codRubr) “Rubrica001” e, na sequência, o empregador tentar enviar outra rubrica com o código “RUBRICA001”, o sistema deve informar que já existe registro com o mesmo código de identificação. Entretanto, é importante destacar que, embora a base de dados não seja sensível a caracteres maiúsculos ou minúsculos, as regras de validação dos arquivos XML definidos no esquema XSD (XML Schema Definition) do eSocial podem exigir determinado formato de dados que envolvam maiúsculos ou minúsculos. Exemplo: campo {evtRemun} do evento S-1299 permite preenchimento apenas com as opções "S" ou "N" (Sim/Não). Este campo deve ser preenchido com [S] ou com [N] em letra maiúscula. Se for preenchido com letra minúscula haverá erro. O mesmo ocorre com os estados brasileiros, cuja sigla também deve ser preenchida com letras maiúsculas. Exemplo: "AM", "RJ", "SP". Além disso, como regra geral, os campos do tipo C (caractere) não devem possuir quebra de linha. Excepcionalmente, os campos do tipo C de tamanho máximo 80, 100, 150, 200, 255 e 999 permitem quebra de linha no meio do texto. No entanto, esses campos não podem começar com espaço ou quebras de linha. Outra configuração padrão utilizada na base de dados do eSocial refere-se ao caractere “Espaço”. Tal caractere é considerado tanto quando digitado antes da sequência de caracteres quanto ao final da sequência de caracteres (string). Exemplo: o espaço digitado à esquerda da sequência de caracteres “ Vendedor” é aceito na base de dados. Caso haja uma nova inclusão com os caracteres "Vendedor", o eSocial aceita a inclusão como uma descrição de cargo diferente, ambas válidas: " Vendedor" e "Vendedor". (Excluído) Observação: cabe destacar que de acordo com a REGRA_CARACTERE_ESPECIAL a utilização do "Espaço" à direita ou à esquerda da sequência de caracteres é vedada nos seguintes campos: S-1010: {codRubr} e {ideTabRubr} no grupo [inclusao]; S-1020: {codLotacao} no grupo [inclusao]; S-1200, S-1202, S-1207, S-2299 e S-2399: {ideDmDev}; S-2190, S-2200 e S-2300: {matrícula}.
 
@@ -1690,73 +1942,121 @@ simplificados de empregadores rurais, embora possuam CNPJ, deve ser enviado com 
 
 91
 
-7.
+7. Órgãos públicos
 
-Órgãos públicos
+7.1. Se a natureza jurídica do declarante for da Administração Pública Federal (naturezas 101-5,
 
-7.1.
+104-0, 107-4, 116-3 ou 134-1) o campo {nrInsc} deve ser preenchido com o CNPJ completo, ou seja,
 
-Se a natureza jurídica do declarante for da Administração Pública Federal (naturezas 101-5,
+com 14 posições. Nos demais casos, deve ser informado o CNPJ com 8 posições.
 
-104-0, 107-4, 116-3 ou 134-1) o campo {nrInsc} deve ser preenchido com o CNPJ completo, ou seja, com 14 posições. Nos demais casos, deve ser informado o CNPJ com 8 posições. 7.2.
+7.2. O campo {cnpjEFR}, referente ao EFR, deve ser preenchido com a inscrição no CNPJ da União,
 
-O campo {cnpjEFR}, referente ao EFR, deve ser preenchido com a inscrição no CNPJ da União,
+Estado, Distrito Federal ou Município ao qual se vincula o órgão declarante. Esse campo é de
 
-Estado, Distrito Federal ou Município ao qual se vincula o órgão declarante. Esse campo é de preenchimento obrigatório para declarantes com natureza da administração pública. 7.3.
+preenchimento obrigatório para declarantes com natureza da administração pública.
 
-No eSocial, a orientação é que as informações dos órgãos públicos da administração direta,
+7.3. No eSocial, a orientação é que as informações dos órgãos públicos da administração direta,
 
-vinculados
+vinculados a um mesmo Ente Federativo, possam ser transmitidas com
 
-um
+S-1000 próprio ou como estabelecimento (S-1005) vinculado a outro S-1000, conforme exemplos
 
-mesmo
+adiante:
 
-Ente
+| CNPJ | NATUREZA JURÍDICA | RAZÃO SOCIAL |
+| --- | --- | --- |
+| AA.AAA.AAA/0001-AA (EFR) | 124-4 | Município de Guajará-Mirim |
+| BB.BBB.BBB/0001-BB | 106-6 | Câmara Municipal de Guajará-Mirim |
+| CC.CCC.CCC/0001-CC | 124-4 | Secretaria de Saúde do Município de Guajará-Mirim |
 
-Federativo,
+Exemplos:
 
-possam
+1 – Forma Unificada: O evento S-1000 tem o campo {nrInsc} preenchido com o valor [AAAAAAAAA]
 
-ser
+e o campo {cnpjEFR} com o valor [AAAAAAAA0001AA]. Já os órgãos vinculados a esse Ente
 
-transmitidas
+Federativo são incluídos no evento S-1005, mesmo possuindo CNPJ raiz diferente da informada no
 
-com
+S-1000. Nesse caso, mesmo assim, cada CNPJ raiz, exceto aqueles dispensados da DCTFWeb,
 
-S-1000 próprio ou como estabelecimento (S-1005) vinculado a outro S-1000, conforme exemplos adiante: CNPJ AA.AAA.AAA/0001-AA (EFR) BB.BBB.BBB/0001-BB CC.CCC.CCC/0001-CC
+conforme lista constante no item 12 do Capítulo I deste Manual, deve enviar o evento S-1000 e, na
 
-NATUREZA JURÍDICA 124-4 106-6 124-4
+primeira competência dos eventos periódicos, o S-1299 na situação “sem movimento” em relação
 
-RAZÃO SOCIAL Município de Guajará-Mirim Câmara Municipal de Guajará-Mirim Secretaria de Saúde do Município de Guajará-Mirim
+a cada um deles.
 
-Exemplos: 1 – Forma Unificada: O evento S-1000 tem o campo {nrInsc} preenchido com o valor [AAAAAAAAA] e o campo {cnpjEFR} com o valor [AAAAAAAA0001AA]. Já os órgãos vinculados a esse Ente Federativo são incluídos no evento S-1005, mesmo possuindo CNPJ raiz diferente da informada no S-1000. Nesse caso, mesmo assim, cada CNPJ raiz, exceto aqueles dispensados da DCTFWeb, conforme lista constante no item 12 do Capítulo I deste Manual, deve enviar o evento S-1000 e, na primeira competência dos eventos periódicos, o S-1299 na situação “sem movimento” em relação a cada um deles. 2 – Forma não Unificada: O evento S-1000 tem o campo {nrInsc} preenchido com o número de inscrição do CNPJ de cada órgão e o campo {cnpjEFR} com o valor [AAAAAAAA0001AA]. Nesse caso, cada CNPJ raiz envia seu evento S-1000 e presta as demais informações, inclusive o fechamento mensal. Os CNPJ raiz referentes a entidades dispensadas da DCTFWeb, conforme lista constante no item 12 do Capítulo I deste Manual, não precisam enviar o evento S-1000. 7.4.
+2 – Forma não Unificada: O evento S-1000 tem o campo {nrInsc} preenchido com o número de
 
-Os órgãos públicos federais, vinculados ao mesmo EFR (União), devem encaminhar o S-1000 de
+inscrição do CNPJ de cada órgão e o campo {cnpjEFR} com o valor [AAAAAAAA0001AA]. Nesse caso,
+
+cada CNPJ raiz envia seu evento S-1000 e presta as demais informações, inclusive o fechamento
+
+mensal. Os CNPJ raiz referentes a entidades dispensadas da DCTFWeb, conforme lista constante no
+
+item 12 do Capítulo I deste Manual, não precisam enviar o evento S-1000.
+
+7.4. Os órgãos públicos federais, vinculados ao mesmo EFR (União), devem encaminhar o S-1000 de
 
 forma unificada ou não unificada, ainda que os órgãos declarantes possuam CNPJ com a mesma raiz.
 
 92
 
-Exemplo: CNPJ 26.989.715/0001-02 26.989.715/0002-93 26.989.715/0003-74 26.989.715/0004-55 26.989.715/0005-36 26.989.715/0016-99 26.989.715/0034-70
+Exemplo:
 
-Natureza jurídica 107-4 107-4 107-4 107-4 107-4 107-4 107-4
+| CNPJ | Natureza jurídica | Razão Social |
+| --- | --- | --- |
+| 26.989.715/0001-02 | 107-4 | Ministério Público da União |
+| 26.989.715/0002-93 | 107-4 | Ministério Público do DF e dos Territórios |
+| 26.989.715/0003-74 | 107-4 | Ministério Público Federal |
+| 26.989.715/0004-55 | 107-4 | Ministério Público Militar |
+| 26.989.715/0005-36 | 107-4 | Ministério Público do Trabalho |
+| 26.989.715/0016-99 | 107-4 | Procuradoria da República no Estado de MG |
+| 26.989.715/0034-70 | 107-4 | Procuradoria Regional do Trabalho 3ª Região |
 
-Razão Social Ministério Público da União Ministério Público do DF e dos Territórios Ministério Público Federal Ministério Público Militar Ministério Público do Trabalho Procuradoria da República no Estado de MG Procuradoria Regional do Trabalho 3ª Região
+Nesse exemplo, o Ministério Público da União pode optar por enviar um único S-1000, incluir cada
 
-Nesse exemplo, o Ministério Público da União pode optar por enviar um único S-1000, incluir cada uma das suas unidades (CNPJ com 14 posições) no S-1005 e fazer fechamento de eventos periódicos único (forma unificada), ou cada uma de suas unidades enviar um S-1000 e, mensalmente, fazer seu fechamento dos eventos periódicos (forma não unificada). Se a opção for pela forma unificada, deve enviar, mesmo assim, um evento S-1000 para cada uma das unidades, exceto as dispensadas da DCTFWeb, listadas no item 12 do Capítulo I deste Manual e, na primeira competência dos eventos periódicos, o S-1299 na situação “sem movimento” em relação a cada uma delas. 7.5.
+uma das suas unidades (CNPJ com 14 posições) no S-1005 e fazer fechamento de eventos periódicos
 
-O campo {classTrib} deve ser preenchido utilizando um dos códigos [80, 85 ou 99] da Tabela
+único (forma unificada), ou cada uma de suas unidades enviar um S-1000 e, mensalmente, fazer seu
 
-8, no caso de declarante com natureza jurídica de administração pública, observadas as Tabelas 11 e 12 de compatibilidade da classificação tributária, todas do eSocial. O código 99 deve ser utilizado para pessoas jurídicas de direito privado. O código 80 para as Entidades Beneficentes de Assistência Social e o código 85 para as demais. 7.6.
+fechamento dos eventos periódicos (forma não unificada). Se a opção for pela forma unificada, deve
 
-Conforme mencionado no item 12 destas informações adicionais, só é possível a informação
+enviar, mesmo assim, um evento S-1000 para cada uma das unidades, exceto as dispensadas da
 
-do campo {indOptRegEletron} se a data do início de validade deste evento for anterior a 2026-02.. Para prestação de informações anteriores a essa data, devem ser observadas as seguintes orientações: se o órgão público não mantinha empregados regidos pela CLT deve informar o referido campo preenchido com [0]. Caso o órgão público posteriormente contratou empregados e optou pelo registro eletrônico de empregados, deve enviar novo evento S-1000 com a opção [1]. 7.7.
+DCTFWeb, listadas no item 12 do Capítulo I deste Manual e, na primeira competência dos eventos
 
-O IRRF apurado pelos órgãos da Administração Direta dos Estados e Municípios e pelas suas
+periódicos, o S-1299 na situação “sem movimento” em relação a cada uma delas.
 
-Autarquias e Fundações pertencem aos entes. Assim, quando do encerramento dos eventos periódicos, o eSocial não enviará para a DCTFWeb os códigos de receita de IRRF. Isto se aplica às seguintes naturezas jurídicas:
+7.5. O campo {classTrib} deve ser preenchido utilizando um dos códigos [80, 85 ou 99] da Tabela
+
+8, no caso de declarante com natureza jurídica de administração pública, observadas as Tabelas 11 e
+
+12 de compatibilidade da classificação tributária, todas do eSocial. O código 99 deve ser utilizado para
+
+pessoas jurídicas de direito privado. O código 80 para as Entidades Beneficentes de Assistência Social
+
+e o código 85 para as demais.
+
+7.6. Conforme mencionado no item 12 destas informações adicionais, só é possível a informação
+
+do campo {indOptRegEletron} se a data do início de validade deste evento for anterior a 2026-02..
+
+Para prestação de informações anteriores a essa data, devem ser observadas as seguintes
+
+orientações: se o órgão público não mantinha empregados regidos pela CLT deve informar o referido
+
+campo preenchido com [0]. Caso o órgão público posteriormente contratou empregados e optou pelo
+
+registro eletrônico de empregados, deve enviar novo evento S-1000 com a opção [1].
+
+7.7. O IRRF apurado pelos órgãos da Administração Direta dos Estados e Municípios e pelas suas
+
+Autarquias e Fundações pertencem aos entes. Assim, quando do encerramento dos eventos
+
+periódicos, o eSocial não enviará para a DCTFWeb os códigos de receita de IRRF. Isto se aplica às
+
+seguintes naturezas jurídicas:
 
 93
 
@@ -1972,73 +2272,116 @@ As rubricas informativas “9908– Valor Depósito FGTS”, “9902 – Total d
 
 “9904 – Total de Base de Cálculo FGTS Rescisório”, “9901 – Base de cálculo da contribuição 100
 
-previdenciária”, “9903 - Total da base de cálculo do IRRF” e “9907: Total da contribuição previdenciária patronal RPPS” devem, obrigatoriamente, ter o código de incidência [00] nos campos {codIncCP}, {codIncCPRP} e {codIncFGTS} e [9] no campo {codIncIRRF}, uma vez que são rubricas apenas de conferência da base de cálculo do FGTS, de contribuição previdenciária e do imposto de renda. O declarante não é obrigado a informar valores nessas rubricas nos eventos periódicos. 1.5.
+previdenciária”, “9903 - Total da base de cálculo do IRRF” e “9907: Total da contribuição previdenciária
 
-É vedado o uso de naturezas salariais para as verbas de caráter meramente informativo, para
+patronal RPPS” devem, obrigatoriamente, ter o código de incidência [00] nos campos {codIncCP},
 
-as quais não há obrigatoriedade de declaração. Elas devem ser lançadas sob a natureza “9989 - Outros valores informativos”, salvo as que tem natureza própria, como por exemplo, as mencionadas no item 1.4. Por exemplo, se o salário base for informado apenas para fins de controle interno, sem representar um valor a ser pago, nem um benefício entregue ao trabalhador, deve-se utilizar a natureza 9989 em vez da 1000. 2.
+{codIncCPRP} e {codIncFGTS} e [9] no campo {codIncIRRF}, uma vez que são rubricas apenas de
 
-Cadastramento, alteração, inclusão de nova vigência e fim de validade das rubricas
+conferência da base de cálculo do FGTS, de contribuição previdenciária e do imposto de renda. O
 
-2.1.
+declarante não é obrigado a informar valores nessas rubricas nos eventos periódicos.
 
-Na Tabela de Rubricas não pode haver dados diferentes para a mesma rubrica e o mesmo
+1.5. É vedado o uso de naturezas salariais para as verbas de caráter meramente informativo, para
 
-período de validade. Havendo necessidade de correção de um atributo de uma rubrica, deve ser enviado o evento com o mesmo código da rubrica informado no grupo [alteracao], podendo ou não ser mantida a data de início de vigência. Sendo necessária modificação nos dados de alguma rubrica, a partir de uma determinada data, faz-se necessário enviar o evento com o mesmo código da rubrica e novo período de validade informado no grupo [inclusao]. 2.2.
+as quais não há obrigatoriedade de declaração. Elas devem ser lançadas sob a natureza “9989 - Outros
 
-As rubricas precisam ser cadastradas uma única vez e elas são utilizadas nos eventos de
+valores informativos”, salvo as que tem natureza própria, como por exemplo, as mencionadas no item
 
-remuneração a partir do início de sua validade. Não é necessário que as rubricas sejam cadastradas em cada competência, ou seja, com início e fim de validade no mesmo mês. A informação apenas do início de validade permite a utilização da rubrica indefinidamente. 2.3.
+1.4. Por exemplo, se o salário base for informado apenas para fins de controle interno, sem representar
 
-Caso a rubrica deixe de ser utilizada em definitivo, o declarante pode simplesmente deixar de
+um valor a ser pago, nem um benefício entregue ao trabalhador, deve-se utilizar a natureza 9989 em
 
-referenciá-la nos eventos de remuneração ou, caso julgue necessário, informar a data fim de validade. 2.4.
+vez da 1000.
 
-Se houver mudança de qualquer informação relativa a uma rubrica, por exemplo, incidência ou
+2. Cadastramento, alteração, inclusão de nova vigência e fim de validade das rubricas
+
+2.1. Na Tabela de Rubricas não pode haver dados diferentes para a mesma rubrica e o mesmo
+
+período de validade. Havendo necessidade de correção de um atributo de uma rubrica, deve ser
+
+enviado o evento com o mesmo código da rubrica informado no grupo [alteracao], podendo ou não
+
+ser mantida a data de início de vigência. Sendo necessária modificação nos dados de alguma rubrica, a
+
+partir de uma determinada data, faz-se necessário enviar o evento com o mesmo código da rubrica e
+
+novo período de validade informado no grupo [inclusao].
+
+2.2. As rubricas precisam ser cadastradas uma única vez e elas são utilizadas nos eventos de
+
+remuneração a partir do início de sua validade. Não é necessário que as rubricas sejam cadastradas em
+
+cada competência, ou seja, com início e fim de validade no mesmo mês. A informação apenas do início
+
+de validade permite a utilização da rubrica indefinidamente.
+
+2.3. Caso a rubrica deixe de ser utilizada em definitivo, o declarante pode simplesmente deixar de
+
+referenciá-la nos eventos de remuneração ou, caso julgue necessário, informar a data fim de validade.
+
+2.4. Se houver mudança de qualquer informação relativa a uma rubrica, por exemplo, incidência ou
 
 descrição, ela pode ser alterada mediante os seguintes procedimentos:
 
-a) Enviar a mesma rubrica, com a mesma vigência e atributos diferentes (grupo [alteração]): Data do envio 01/08/2018 01/08/2019
+a) Enviar a mesma rubrica, com a mesma vigência e atributos diferentes (grupo [alteração]):
 
-Ação Inclusão Alteração
-
-Código da rubrica Sal01 Sal01
-
-Descrição da rubrica Salário Salário mensal
-
-Início de validade 08/2018 08/2018
-
-Fim
-
-de validade
+| Data do envio | Ação | Código da rubrica | Descrição da rubrica | Início de validade | Fim de validade |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01/08/2018 | Inclusão | Sal01 | Salário | 08/2018 |  |  |  |
+| 01/08/2019 | Alteração | Sal01 | Salário mensal | 08/2018 |  |  |  |
 
 Observação: no exemplo acima, prevalece a informação do evento enviado em 01/08/2019, substituindo o evento enviado em 01/08/2018.
 
 101
 
-b) Enviar a mesma rubrica, com modificação de atributo a partir de uma determinada data (grupo [inclusao]), sem informação de fim da vigência anterior: Data do Ação Código da Descrição da Início de Fim de envio rubrica rubrica validade validade 01/08/2018 Inclusão Sal01 Salário 08/2018 * 01/08/2019 Inclusão Sal01 Salário mensal 08/2019 (*) Após a inclusão de nova vigência em data posterior, o eSocial presume o fim da validade da rubrica na competência imediatamente anterior, ou seja, em 07/2019. Caso o evento com início de validade em 08/2019 seja excluído, o anterior volta a ter vigência indefinida.
+b) Enviar a mesma rubrica, com modificação de atributo a partir de uma determinada data
 
-c) Informar o fim de validade da rubrica e, posteriormente, enviar a mesma rubrica com as novas características e novo início de validade (grupo [inclusao]): Data do Ação Código da Descrição da Início de Fim de envio rubrica rubrica validade validade 01/08/2018 Inclusão Sal01 Salário 08/2018 31/07/2019 Alteração Sal01 Salário 08/2018 07/2019 01/08/2019 Inclusão Sal01 Salário mensal 08/2019 (*) Caso o evento com início de validade em 08/2019 seja excluído, o anterior não volta a ter vigência indefinida.
+(grupo [inclusao]), sem informação de fim da vigência anterior:
 
-2.5.
+| Data do envio | Ação | Código da rubrica | Descrição da rubrica | Início de validade | Fim de validade |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01/08/2018 | Inclusão | Sal01 | Salário | 08/2018 |  | * |  |
+| 01/08/2019 | Inclusão | Sal01 | Salário mensal | 08/2019 |  |  |  |
 
-Para que a modificação de atributo de alguma rubrica tenha efeito em evento remuneratório e
+(*) Após a inclusão de nova vigência em data posterior, o eSocial presume o fim da validade da rubrica na competência imediatamente anterior, ou seja, em 07/2019. Caso o evento com início de validade em 08/2019 seja excluído, o anterior volta a ter vigência indefinida.
 
-seu respectivo totalizador é necessário que ela ocorra antes do envio deste evento. Caso contrário, é necessário que após a modificação dos atributos da rubrica o evento de remuneração seja retificado ou, ainda, excluído e reenviado. (ver mais detalhes no item 16.1.4 do Capítulo I deste Manual). 3.
+c) Informar o fim de validade da rubrica e, posteriormente, enviar a mesma rubrica com as novas
 
-Tipos de rubricas
+características e novo início de validade (grupo [inclusao]):
 
-3.1.
+| Data do envio | Ação | Código da rubrica | Descrição da rubrica | Início de validade | Fim de validade |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01/08/2018 | Inclusão | Sal01 | Salário | 08/2018 |  |  |  |
+| 31/07/2019 | Alteração | Sal01 | Salário | 08/2018 | 07/2019 |  |  |
+| 01/08/2019 | Inclusão | Sal01 | Salário mensal | 08/2019 |  |  |  |
 
-No detalhamento das informações das rubricas, além da descrição da rubrica e do código de
+(*) Caso o evento com início de validade em 08/2019 seja excluído, o anterior não volta a ter vigência indefinida. 2.5. Para que a modificação de atributo de alguma rubrica tenha efeito em evento remuneratório e
 
-classificação da rubrica, após a correlação mencionada no item acima, o declarante deve informar o tipo da rubrica, conforme quadro adiante: Tipo de rubrica 1 – Vencimento, provento ou pensão 2 – Desconto 3 – Informativa
+seu respectivo totalizador é necessário que ela ocorra antes do envio deste evento. Caso contrário, é
 
-4 – dedutora
+necessário que após a modificação dos atributos da rubrica o evento de remuneração seja retificado
 
-Conceito Valor pago ao trabalhador que integra ou não a base de cálculo da contribuição previdenciária, do imposto de renda retido na fonte ou do FGTS Valor deduzido do montante pago ao trabalhador Valor não pago como provento nem descontado do trabalhador, mas que pode ser base de cálculo de tributos ou do FGTS, bem como valores que devam constar na folha de pagamento, mas que não influenciam o valor líquido. Exemplos: saláriomaternidade pago pelo INSS, remuneração que seria devida durante afastamento para serviço militar obrigatório, benefícios previdenciários de natureza acidentária, valor relativo a plano de saúde, seguro de vida, alimentação e outros Informativa Valor não pago como provento nem descontado do trabalhador, mas que pode reduzir alguma base de cálculo de tributos ou do FGTS
+ou, ainda, excluído e reenviado. (ver mais detalhes no item 16.1.4 do Capítulo I deste Manual).
 
-Observação: em regra, os valores de rubricas informativas e informativas dedutoras não são considerados no processamento do abono salarial, exceto aquelas com natureza 1016 ou 1020, com incidências 11, 15, 21, 91, 93, 95 ou 97 para trabalhadores vinculados ao RGPS e incidência 11 para trabalhadores vinculados a RPPS. 102
+3. Tipos de rubricas
+
+3.1. No detalhamento das informações das rubricas, além da descrição da rubrica e do código de
+
+classificação da rubrica, após a correlação mencionada no item acima, o declarante deve informar o
+
+tipo da rubrica, conforme quadro adiante:
+
+| Tipo de rubrica | Conceito |
+| --- | --- |
+| 1 – Vencimento, provento ou pensão | Valor pago ao trabalhador que integra ou não a base de cálculo da contribuição previdenciária, do imposto de renda retido na fonte ou do FGTS |
+| 2 – Desconto | Valor deduzido do montante pago ao trabalhador |
+| 3 – Informativa | Valor não pago como provento nem descontado do trabalhador, mas que pode ser base de cálculo de tributos ou do FGTS, bem como valores que devam constar na folha de pagamento, mas que não influenciam o valor líquido. Exemplos: salário- maternidade pago pelo INSS, remuneração que seria devida durante afastamento para serviço militar obrigatório, benefícios previdenciários de natureza acidentária, valor relativo a plano de saúde, seguro de vida, alimentação e outros |
+| 4 – Informativa dedutora | Valor não pago como provento nem descontado do trabalhador, mas que pode reduzir alguma base de cálculo de tributos ou do FGTS |
+
+Observação: em regra, os valores de rubricas informativas e informativas dedutoras não são considerados no processamento do abono salarial, exceto aquelas com natureza 1016 ou 1020, com incidências 11, 15, 21, 91, 93, 95 ou 97 para trabalhadores vinculados ao RGPS e incidência 11 para trabalhadores vinculados a RPPS.
+
+102
 
 3.2.
 
@@ -2070,95 +2413,97 @@ Embora a regra seja a unicidade da base de cálculo da contribuição previdenci
 
 havendo a incidência em determinada rubrica, esta deve servir para a apuração da contribuição do segurado e das contribuições patronais, pode acontecer, principalmente com base no art. 19 da Lei nº 10.522, de 2002, de a União Federal regrar por uma incidência exclusiva para um determinado grupo 103
 
-(patronal ou segurados). Ocorrendo esta hipótese, o declarante deve utilizar os códigos de incidência exclusivos [13,14,15,16]. Por sua vez, a utilização dos códigos de incidência [95,96,97,98] deve ser feita quando houver processo judicial que envolva a discussão de rubrica cujo código de incidência original seja [13,14,21,22]. 4.5.
+(patronal ou segurados). Ocorrendo esta hipótese, o declarante deve utilizar os códigos de incidência
 
-Deve-se atentar que, caso o declarante tenha uma decisão judicial (sem os efeitos do art. 19 da
+exclusivos [13,14,15,16]. Por sua vez, a utilização dos códigos de incidência [95,96,97,98] deve ser feita
 
-Lei nº 10.522, de 2002) que assegure a suspensão da incidência para apenas um dos grupos (patronal ou segurado) não deve utilizar os códigos [95,96,97,98], mas sim os códigos [91,92,93,94], uma vez que a decisão ainda não vincula a RFB. 5.
+quando houver processo judicial que envolva a discussão de rubrica cujo código de incidência original
 
-Identificador da tabela de rubricas
+seja [13,14,21,22].
 
-5.1.
+4.5. Deve-se atentar que, caso o declarante tenha uma decisão judicial (sem os efeitos do art. 19 da
 
-O declarante pode ter uma ou mais tabelas de rubricas, de acordo com sua necessidade ou
+Lei nº 10.522, de 2002) que assegure a suspensão da incidência para apenas um dos grupos (patronal
 
-conveniência, por exemplo, existência de filiais em localidades diferentes e atendidas por escritórios de contabilidade distintos, cada um com sua organização interna. 5.2.
+ou segurado) não deve utilizar os códigos [95,96,97,98], mas sim os códigos [91,92,93,94], uma vez que
 
-Cada tabela de rubricas deve possuir um identificador próprio, indicado no campo
+a decisão ainda não vincula a RFB.
 
-{ideTabRubr}. Na utilização das rubricas, além do seu código é informado, também, o identificador da respectiva tabela. 5.3.
+5. Identificador da tabela de rubricas
 
-Não é possível o cadastramento de duas rubricas com o mesmo código na mesma tabela, porém
+5.1. O declarante pode ter uma ou mais tabelas de rubricas, de acordo com sua necessidade ou
 
-é possível cadastrar duas rubricas com o mesmo código, desde que pertençam a tabelas distintas. 6.
+conveniência, por exemplo, existência de filiais em localidades diferentes e atendidas por escritórios
 
-Utilização das rubricas cadastradas
+de contabilidade distintos, cada um com sua organização interna.
 
-6.1.
+5.2. Cada tabela de rubricas deve possuir um identificador próprio, indicado no campo
 
-As rubricas cadastradas neste evento são utilizadas para a informação dos seguintes eventos:
+{ideTabRubr}. Na utilização das rubricas, além do seu código é informado, também, o identificador da
 
-S-1200, S-1202, S-1207, S-2299 e S-2399. 7.
+respectiva tabela.
 
-Salário-maternidade
+5.3. Não é possível o cadastramento de duas rubricas com o mesmo código na mesma tabela, porém
 
-7.1.
+é possível cadastrar duas rubricas com o mesmo código, desde que pertençam a tabelas distintas.
 
-No caso de salário maternidade, pago diretamente pelo INSS, o declarante deve preencher o
+6. Utilização das rubricas cadastradas
 
-campo código de incidência tributária {codIncCP} com uma das seguintes opções: [25] – “Salário Maternidade Mensal pago pelo INSS”; [26] – “Salário Maternidade – 13º Salário pago pelo INSS”. 7.2.
+6.1. As rubricas cadastradas neste evento são utilizadas para a informação dos seguintes eventos:
 
-Os códigos de incidência a serem adotados, em relação aos empregados vinculados ao RGPS,
+S-1200, S-1202, S-1207, S-2299 e S-2399.
 
-em função dos motivos de afastamento referentes à licença maternidade, são os descritos no quadro adiante: Motivos de afastamento (Tabela 18 do eSocial) Licença Maternidade (em caso de salário 17 maternidade pago pela empresa) Licença Maternidade - Antecipação e/ou prorrogação mediante atestado médico 35 (em caso de salário maternidade pago pela empresa) 43 Licença Maternidade - Prorrogação por
+7. Salário-maternidade
 
-{codIncCP}
+7.1. No caso de salário maternidade, pago diretamente pelo INSS, o declarante deve preencher o
 
-{codIncIRRF}
+campo código de incidência tributária {codIncCP} com uma das seguintes opções: [25] – “Salário
 
-21 11 Salário Remuneração maternidade mensal mensal pago pelo Empregador 104
+Maternidade Mensal pago pelo INSS”; [26] – “Salário Maternidade – 13º Salário pago pelo INSS”.
 
-{codIncFGTS} 11 Base de Cálculo do FGTS
+7.2. Os códigos de incidência a serem adotados, em relação aos empregados vinculados ao RGPS,
 
-17
+em função dos motivos de afastamento referentes à licença maternidade, são os descritos no quadro
 
-20
+adiante:
 
-35
+| Motivos de afastamento (Tabela 18 do eSocial) |  | {codIncCP} | {codIncIRRF} | {codIncFGTS} |
+| --- | --- | --- | --- | --- |
+| 17 | Licença Maternidade (em caso de salário maternidade pago pela empresa) | 21 - Salário maternidade mensal pago pelo Empregador | 11 - Remuneração mensal | 11 - Base de Cálculo do FGTS |
+| 35 | Licença Maternidade - Antecipação e/ou prorrogação mediante atestado médico (em caso de salário maternidade pago pela empresa) |  |  |  |
+| 43 | Licença Maternidade - Prorrogação por |  |  |  |
 
-43
+104
 
-18
+|  | 60 dias Lei 15.156/2025 - Criança com deficiência permanente decorrente de síndrome congênita associada à Zika (em caso de salário maternidade pago pela empresa) |  |  |  |
+| --- | --- | --- | --- | --- |
+| 17 | Licença Maternidade (em caso de salário maternidade pago pelo INSS) | 25 – Salário maternidade mensal pago pelo INSS, conforme o caso | 9 - Verba transitada pela folha de pagamento de natureza diversa de rendimento ou retenção/isenç ão/dedução de IR | 11 - Base de Cálculo do FGTS |
+| 20 | Licença Maternidade - Afastamento temporário por motivo de licença- maternidade para o cônjuge sobrevivente ou decorrente de adoção ou de guarda judicial de criança |  |  |  |
+| 35 | Licença Maternidade - Antecipação e/ou prorrogação mediante atestado médico (em caso de salário maternidade pago pelo INSS) |  |  |  |
+| 43 | Licença Maternidade - Prorrogação por 60 dias Lei 15.156/2025 - Criança com deficiência permanente decorrente de síndrome congênita associada à Zika (em caso de salário maternidade pago pelo INSS) |  |  |  |
+| 18 | Licença Maternidade - 121 dias a 180 dias – Servidora estatutária vinculada a RGPS | 15 – Exclusiva do segurado - Mensal | 11 - Remuneração mensal | 00 - Não é base de Cálculo do FGTS |
+| 18 | Licença Maternidade - 121 dias a 180 dias, Lei 11.770/2008 (Empresa Cidadã), inclusive para o cônjuge sobrevivente | 15 – Exclusiva do segurado - Mensal | 11 - Remuneração mensal | 11 - Base de Cálculo do FGTS |
+| 19 | Licença Maternidade - Afastamento temporário por motivo de aborto não criminoso | 21 - Salário maternidade mensal pago pelo Empregador | 11 - Remuneração mensal | 11 - Base de Cálculo do FGTS |
 
-18
+8. Valores relacionados a parcelas in natura
 
-19
+8.1. Os valores de parcelas salariais in natura, a exemplo das informadas em rubricas atreladas às
 
-60 dias Lei 15.156/2025 - Criança com deficiência permanente decorrente de síndrome congênita associada à Zika (em caso de salário maternidade pago pela empresa) Licença Maternidade (em caso de salário maternidade pago pelo INSS) Licença Maternidade - Afastamento temporário por motivo de licençamaternidade para o cônjuge sobrevivente ou decorrente de adoção ou de guarda judicial de criança Licença Maternidade - Antecipação e/ou prorrogação mediante atestado médico (em caso de salário maternidade pago pelo INSS) Licença Maternidade - Prorrogação por 60 dias Lei 15.156/2025 - Criança com deficiência permanente decorrente de síndrome congênita associada à Zika (em caso de salário maternidade pago pelo INSS) Licença Maternidade - 121 dias a 180 dias – Servidora estatutária vinculada a RGPS Licença Maternidade - 121 dias a 180 dias, Lei 11.770/2008 (Empresa Cidadã), inclusive para o cônjuge sobrevivente
+naturezas 1010 - Salário in natura - Pagos em bens ou serviços, 1806 - Alimentação em ticket ou cartão,
 
-9 - Verba transitada pela folha de 25 – Salário pagamento de maternidade 11 natureza mensal pago pelo Base de Cálculo diversa de INSS, conforme o do FGTS rendimento ou caso retenção/isenç ão/dedução de IR
+vinculada ao PAT, 1807 - Alimentação em ticket ou cartão, não vinculada ao PAT, 1808 - Cesta básica
 
-15 – Exclusiva do 11 segurado - Remuneração Mensal mensal
+ou refeição, vinculada ao PAT, 1809 - Cesta básica ou refeição, não vinculada ao PAT, 2903 - Vestuário
 
-00 Não é base de Cálculo do FGTS
+e equipamentos, 9910 - Seguros ou 9911 - Assistência Médica devem ser informados pelo valor total e
 
-15 – Exclusiva do 11 segurado - Remuneração Mensal mensal
+não apenas em relação à parte custeada pelo empregador. Exemplos:
 
-11 Base de Cálculo do FGTS
+1) se o declarante cadastrado no PAT fornece cartão alimentação de R$ 200,00 e desconta o
 
-21 Salário Licença Maternidade - Afastamento 11 maternidade temporário por motivo de aborto não Remuneração mensal pago pelo criminoso mensal Empregador
+correspondente a R$ 30,00 do empregado, deve informar o valor de R$ 200,00 em rubrica atrelada a
 
-11 Base de Cálculo do FGTS
-
-8.
-
-Valores relacionados a parcelas in natura
-
-8.1.
-
-Os valores de parcelas salariais in natura, a exemplo das informadas em rubricas atreladas às
-
-naturezas 1010 - Salário in natura - Pagos em bens ou serviços, 1806 - Alimentação em ticket ou cartão, vinculada ao PAT, 1807 - Alimentação em ticket ou cartão, não vinculada ao PAT, 1808 - Cesta básica ou refeição, vinculada ao PAT, 1809 - Cesta básica ou refeição, não vinculada ao PAT, 2903 - Vestuário e equipamentos, 9910 - Seguros ou 9911 - Assistência Médica devem ser informados pelo valor total e não apenas em relação à parte custeada pelo empregador. Exemplos: 1) se o declarante cadastrado no PAT fornece cartão alimentação de R$ 200,00 e desconta o correspondente a R$ 30,00 do empregado, deve informar o valor de R$ 200,00 em rubrica atrelada a natureza 1806 e o desconto de R$ 30,00 em rubrica atrelada a natureza 9241.
+natureza 1806 e o desconto de R$ 30,00 em rubrica atrelada a natureza 9241.
 
 105
 
@@ -2214,71 +2559,67 @@ Processo judicial do trabalhador
 
 108
 
-esta informação não é prestada no evento S-1010. O declarante deve cadastrar o processo no evento S-1070 e informá-lo no evento de remuneração do trabalhador. 15.
+esta informação não é prestada no evento S-1010. O declarante deve cadastrar o processo no evento
 
-Devolução de tributos ou outros descontos a trabalhadores
+S-1070 e informá-lo no evento de remuneração do trabalhador.
 
-15.1. Se o declarante tiver de efetuar uma devolução em função de descontos realizados a maior (referente a tributos ou não) dos seus empregados/servidores, essa devolução deve ser feita utilizando-se uma rubrica com a mesma natureza e o mesmo código de incidência da rubrica em que o desconto foi realizado. Por exemplo, no mês de 04/2021 o empregador efetuou desconto indevido de farmácia, no valor de R$ 220,00. No mês seguinte, a devolução deve ser registrada em rubrica com a mesma natureza da que foi feito o desconto, conforme demonstrado abaixo: 04/2021 Nat. Tipo de Rubrica Rubrica 1000 Venc. 1003 Venc. 9201 Desc. 9258 Desc. 05/2021
+15. Devolução de tributos ou outros descontos a trabalhadores
 
-Tp Descrição
+15.1. Se o declarante tiver de efetuar uma devolução em função de descontos realizados a maior
 
-Nat. Rubrica 1000 1003 9258
+(referente a tributos ou não) dos seus empregados/servidores, essa devolução deve ser feita
 
-Tipo de Rubrica Venc. Venc. Venc.
+utilizando-se uma rubrica com a mesma natureza e o mesmo código de incidência da rubrica em que o
 
-Tp Descrição
+desconto foi realizado. Por exemplo, no mês de 04/2021 o empregador efetuou desconto indevido de
 
-9201
+farmácia, no valor de R$ 220,00. No mês seguinte, a devolução deve ser registrada em rubrica com a
 
-Desc.
+mesma natureza da que foi feito o desconto, conforme demonstrado abaixo:
 
-Salário Hora Extra Desconto de Contr.Previd. Desconto de farmácia
+04/2021
 
-Salário Hora Extra Devolução de desconto de farmácia Desconto de Contr. Previd.
+| Nat. Rubrica | Tipo de Rubrica | Tp Descrição | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1000 | Venc. | Salário | 11 | 11 | 11 | 2.000,00 |
+| 1003 | Venc. | Hora Extra | 11 | 11 | 11 | 100,00 |
+| 9201 | Desc. | Desconto de Contr.Previd. | 31 | 41 | 00 | 172,50 |
+| 9258 | Desc. | Desconto de farmácia | 00 | 09 | 00 | 220,00 |
 
-IncCP
+05/2021
 
-IncIRRF
+| Nat. Rubrica | Tipo de Rubrica | Tp Descrição | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1000 | Venc. | Salário | 11 | 11 | 11 | 2.000,00 |
+| 1003 | Venc. | Hora Extra | 11 | 11 | 11 | 100,00 |
+| 9258 | Venc. | Devolução de desconto de farmácia | 00 | 09 | 00 | 220,00 |
+| 9201 | Desc. | Desconto de Contr. Previd. | 31 | 41 | 00 | 172,50 |
 
-IncFGTS
+15.2. A adoção do procedimento mencionado nos itens 15.1 e 15.3 não afasta a necessidade de,
 
-Valor
+eventualmente, o evento de remuneração em que o desconto indevido foi lançado, ter de ser
 
-11 11 31 00
+retificado, para que sejam alterados os valores de base de incidências de tributos e do FGTS, como por
 
-11 11 41 09
+exemplo devolução de desconto indevido de faltas.
 
-11 11 00 00
+15.3. Os descontos de verbas pagas indevidamente ao trabalhador em meses anteriores devem ser
 
-IncCP
+informados em rubrica com a mesma natureza e código de incidência da rubrica em que o pagamento
 
-IncIRRF
+foi informado.
 
-IncFGTS
+16. Reintegração e apuração de FGTS
 
-11 11 00
+16.1. Se o aviso prévio indenizado recebido pelo trabalhador reintegrado for descontado de suas
 
-11 11 09
+remunerações mensais posteriores, é preciso observar que o código de incidência de FGTS da parcela
 
-11 11 00
+a ser descontada não deve ser igual a [21 - Base de cálculo do FGTS aviso prévio indenizado] e sim o
 
-2.000,00 100,00 220,00
+mesmo da remuneração mensal da qual está sendo subtraída a parcela (codIncFGTS = [11- Base de
 
-31
-
-41
-
-00
-
-172,50
-
-2.000,00 100,00 172,50 220,00 Valor
-
-15.2. A adoção do procedimento mencionado nos itens 15.1 e 15.3 não afasta a necessidade de, eventualmente, o evento de remuneração em que o desconto indevido foi lançado, ter de ser retificado, para que sejam alterados os valores de base de incidências de tributos e do FGTS, como por exemplo devolução de desconto indevido de faltas. 15.3. Os descontos de verbas pagas indevidamente ao trabalhador em meses anteriores devem ser informados em rubrica com a mesma natureza e código de incidência da rubrica em que o pagamento foi informado. 16.
-
-Reintegração e apuração de FGTS
-
-16.1. Se o aviso prévio indenizado recebido pelo trabalhador reintegrado for descontado de suas remunerações mensais posteriores, é preciso observar que o código de incidência de FGTS da parcela a ser descontada não deve ser igual a [21 - Base de cálculo do FGTS aviso prévio indenizado] e sim o mesmo da remuneração mensal da qual está sendo subtraída a parcela (codIncFGTS = [11Base de 109
+109
 
 cálculo do FGTS mensal]). Caso contrário, a base de cálculo da parcela mensal não sofre a devida redução. 16.2. O mesmo se aplica ao 13º salário proporcional. Caso o empregador não considere o valor como adiantamento do décimo terceiro e queira descontar o valor em remuneração mensal posterior, não deve utilizar para esse desconto o código de incidência igual a [12 - Base de cálculo do FGTS 13° salário] e sim o mesmo da remuneração mensal da qual está sendo subtraída a parcela (codIncFGTS = [11]). 16.3. Caso os valores rescisórios pagos a título de férias indenizadas (proporcionais ou vencidas) não sejam restituídos ao empregador, para que sejam considerados como adiantamento das férias a serem gozadas pelo empregado é preciso observar que as férias indenizadas na rescisão não são base de recolhimento de FGTS e que as férias gozadas são, portanto o empregador deve acrescentar, nos meses de gozo das férias, rubricas informativas com incidência de FGTS com as parcelas de férias já pagas. 17.
 
@@ -2312,435 +2653,157 @@ Contribuição para o PIS/Pasep
 
 111
 
-22.
+22. Auxílio-moradia
 
-Auxílio-moradia
+22.1. A natureza 1805 só deve ser usada para informação de valores relativos a auxílio-moradia com
 
-22.1. A natureza 1805 só deve ser usada para informação de valores relativos a auxílio-moradia com natureza indenizatória. Nos casos em que esse auxílio tem natureza salarial, o valor deve ser informado em rubrica vinculada à natureza “1099 – Outras parcelas salariais”. 23.
+natureza indenizatória. Nos casos em que esse auxílio tem natureza salarial, o valor deve ser informado
 
-Valores relativos a férias
+em rubrica vinculada à natureza “1099 – Outras parcelas salariais”.
 
-23.1. A natureza 1015 – Adiantamento de férias deve ser usada para informar valor de pagamento de adiantamento de férias em período de apuração anterior ao do período de gozo. Nos casos em que o pagamento é feito no mesmo mês do período do gozo, a escrituração das férias pode ser feita em um único demonstrativo, utilizando apenas as naturezas 1016 – Férias e 1017 – Terço constitucional de férias, desde que as rubricas contenham a indicação de que há incidência de contribuição previdenciária e de imposto de renda e, se relativa a empregado, também de FGTS. Exemplos (são demonstradas apenas as rubricas diretamente relacionadas às férias):
+23. Valores relativos a férias
 
-a) Pagamento efetuado no mês anterior ao do gozo do empregado: Empregado com gozo de férias iniciado no dia 01/12/2025 e terminado em 30/12/2025, com recebimento da remuneração das férias no dia 28/11/2025: Evento S-1200 – Período de apuração 11/2025: Rubrica Adiantamento de férias
+23.1. A natureza 1015 – Adiantamento de férias deve ser usada para informar valor de pagamento
 
-Natureza
+de adiantamento de férias em período de apuração anterior ao do período de gozo. Nos casos em que
 
-Tipo
+o pagamento é feito no mesmo mês do período do gozo, a escrituração das férias pode ser feita em
 
-{codIncCP}
+um único demonstrativo, utilizando apenas as naturezas 1016 – Férias e 1017 – Terço constitucional
 
-1015
+de férias, desde que as rubricas contenham a indicação de que há incidência de contribuição
 
-Venc.
+previdenciária e de imposto de renda e, se relativa a empregado, também de FGTS.
 
-00
+Exemplos (são demonstradas apenas as rubricas diretamente relacionadas às férias):
 
-{codIncFGTS} {codIncIRRF} 00
+a) Pagamento efetuado no mês anterior ao do gozo do empregado: Empregado com gozo de férias
 
-13
+iniciado no dia 01/12/2025 e terminado em 30/12/2025, com recebimento da remuneração das férias
 
-Evento S-1200 – Período de apuração 12/2025: Rubrica
+no dia 28/11/2025:
 
-Natureza
+Evento S-1200 – Período de apuração 11/2025:
 
-Tipo
+| Rubrica | Natureza | Tipo | {codIncCP} | {codIncFGTS} | {codIncIRRF} |
+| --- | --- | --- | --- | --- | --- |
+| Adiantamento de férias | 1015 | Venc. | 00 | 00 | 13 |
 
-{codIncCP} {codIncFGTS} {codIncIRRF}
+Evento S-1200 – Período de apuração 12/2025:
 
-Remuneração de férias
+| Rubrica | Natureza | Tipo | {codIncCP} | {codIncFGTS} | {codIncIRRF} |
+| --- | --- | --- | --- | --- | --- |
+| Remuneração de férias | 1016 | Venc. | 11 | 11 | 13 |
+| Terço constitucional de férias | 1017 | Venc. | 11 | 11 | 13 |
+| Adiantamento de férias | 9221 | Desc. | 00 | 00 | 13 |
 
-1016
+b) Pagamento efetuado no mesmo mês do gozo do empregado: Empregado com gozo de férias
 
-Venc.
+iniciado no dia 10/11/2025 e terminado no dia 30/11/2025 com recebimento da remuneração das
 
-11
+férias no dia 07/11/2025:
 
-11
+Evento S-1200 – Período de apuração 11/2025:
 
-13
+Opção 1:
 
-Terço constitucional de férias
-
-1017
-
-Venc.
-
-11
-
-11
-
-13
-
-Adiantamento de férias
-
-9221
-
-Desc.
-
-00
-
-00
-
-13
-
-b) Pagamento efetuado no mesmo mês do gozo do empregado: Empregado com gozo de férias iniciado no dia 10/11/2025 e terminado no dia 30/11/2025 com recebimento da remuneração das férias no dia 07/11/2025: Evento S-1200 – Período de apuração 11/2025: Opção 1: Rubrica
-
-Natureza
-
-Tipo
-
-{codIncCP}
-
-Adiantamento de férias
-
-1015
-
-Venc.
-
-00
-
-00
-
-13
-
-Remuneração de férias
-
-1016
-
-Venc.
-
-11
-
-11
-
-13
+| Rubrica | Natureza | Tipo | {codIncCP} | {codIncFGTS} | {codIncIRRF} |
+| --- | --- | --- | --- | --- | --- |
+| Adiantamento de férias | 1015 | Venc. | 00 | 00 | 13 |
+| Remuneração de férias | 1016 | Venc. | 11 | 11 | 13 |
 
 112
 
-{codIncFGTS} {codIncIRRF}
+| Terço constitucional de férias | 1017 | Venc. | 11 | 11 | 13 |
+| --- | --- | --- | --- | --- | --- |
+| Adiantamento de férias | 9221 | Desc. | 00 | 00 | 13 |
 
-Terço constitucional de férias
+Opção 2:
 
-1017
+| Rubrica | Natureza | Tipo | {codIncCP} | {codIncFGTS} | {codIncIRRF} |
+| --- | --- | --- | --- | --- | --- |
+| Remuneração de férias | 1016 | Venc. | 11 | 11 | 13 |
+| Terço constitucional de férias | 1017 | Venc. | 11 | 11 | 13 |
 
-Venc.
+c) Pagamento efetuado no mês anterior, com gozo parcial no mesmo mês e o gozo do restante no
 
-11
+mês seguinte: Empregado com gozo de férias iniciado no dia 10/11/2025 e terminado no dia
 
-11
+10/12/2025 com recebimento da remuneração das férias no dia 07/11/2025:
 
-13
+Opção 1:
 
-Adiantamento de férias
+Evento S-1200 – Período de apuração 11/2025:
 
-9221
+| Rubrica | Natureza | Tipo | {codIncCP} | {codIncFGTS} | {codIncIRRF} |
+| --- | --- | --- | --- | --- | --- |
+| Adiantamento de férias (relativo a 30 dias) | 1015 | Venc. | 00 | 00 | 13 |
+| Remuneração de férias (relativo a 20 dias) | 1016 | Venc. | 11 | 11 | 13 |
+| Terço constitucional de férias (relativo a 20 dias) | 1017 | Venc. | 11 | 11 | 13 |
+| Adiantamento de férias (relativo a 20 dias) | 9221 | Desc. | 00 | 00 | 13 |
 
-Desc.
+Evento S-1200 – Período de apuração 12/2025:
 
-00
+| Rubrica | Natureza | Tipo | {codIncCP} | {codIncFGTS} | {codIncIRRF} |
+| --- | --- | --- | --- | --- | --- |
+| Remuneração de férias (relativo a 10 dias) | 1016 | Venc. | 11 | 11 | 13 |
+| Terço constitucional de férias (relativo a 10 dias) | 1017 | Venc. | 11 | 11 | 13 |
+| Adiantamento de férias (relativo a 10 dias) | 9221 | Desc. | 00 | 00 | 13 |
 
-00
+Opção 2:
 
-13
+Evento S-1200 – Período de apuração 11/2025:
 
-Natureza
-
-Tipo
-
-{codIncCP}
-
-Remuneração de férias
-
-1016
-
-Venc.
-
-11
-
-11
-
-13
-
-Terço constitucional de férias
-
-1017
-
-Venc.
-
-11
-
-11
-
-13
-
-Opção 2: Rubrica
-
-{codIncFGTS} {codIncIRRF}
-
-c) Pagamento efetuado no mês anterior, com gozo parcial no mesmo mês e o gozo do restante no mês seguinte: Empregado com gozo de férias iniciado no dia 10/11/2025 e terminado no dia 10/12/2025 com recebimento da remuneração das férias no dia 07/11/2025: Opção 1: Evento S-1200 – Período de apuração 11/2025: Rubrica
-
-Natureza
-
-Tipo
-
-{codIncCP}
-
-{codIncFGTS} {codIncIRRF}
-
-Adiantamento de férias (relativo a
-
-1015
-
-Venc.
-
-00
-
-00
-
-13
-
-1016
-
-Venc.
-
-11
-
-11
-
-13
-
-férias
-
-1017
-
-Venc.
-
-11
-
-11
-
-13
-
-Adiantamento de férias (relativo a
-
-9221
-
-Desc.
-
-00
-
-00
-
-13
-
-30 dias) Remuneração de férias (relativo a 20 dias) Terço
-
-constitucional
-
-de
-
-(relativo a 20 dias)
-
-20 dias) Evento S-1200 – Período de apuração 12/2025: Rubrica
-
-Natureza
-
-Tipo
-
-{codIncCP} {codIncFGTS} {codIncIRRF}
-
-Remuneração de férias (relativo a
-
-1016
-
-Venc.
-
-11
-
-11
-
-13
-
-férias
-
-1017
-
-Venc.
-
-11
-
-11
-
-13
-
-Adiantamento de férias (relativo a
-
-9221
-
-Desc.
-
-00
-
-00
-
-13
-
-Tipo
-
-{codIncCP}
-
-10 dias) Terço
-
-constitucional
-
-de
-
-(relativo a 10 dias)
-
-10 dias) Opção 2: Evento S-1200 – Período de apuração 11/2025: Rubrica
-
-Natureza
+| Rubrica | Natureza | Tipo | {codIncCP} | {codIncFGTS} | {codIncIRRF} |
+| --- | --- | --- | --- | --- | --- |
 
 113
 
-{codIncFGTS} {codIncIRRF}
+| Adiantamento de férias (relativo a 10 dias) | 1015 | Venc. | 00 | 00 | 13 |
+| --- | --- | --- | --- | --- | --- |
+| Remuneração de férias (relativo a 20 dias) | 1016 | Venc. | 11 | 11 | 13 |
+| Terço constitucional de férias (relativo a 20 dias) | 1017 | Venc. | 11 | 11 | 13 |
 
-Adiantamento de férias (relativo a
+Evento S-1200 – Período de apuração 12/2025:
 
-1015
+| Rubrica | Natureza | Tipo | {codIncCP} | {codIncFGTS} | {codIncIRRF} |
+| --- | --- | --- | --- | --- | --- |
+| Remuneração de férias (relativo a 10 dias) | 1016 | Venc. | 11 | 11 | 13 |
+| Terço constitucional de férias (relativo a 10 dias) | 1017 | Venc. | 11 | 11 | 13 |
+| Adiantamento de férias (relativo a 10 dias) | 9221 | Desc. | 00 | 00 | 13 |
 
-Venc.
+d) Pagamento efetuado após o gozo das férias, exclusivo para servidor estatutário RGPS: Servidor
 
-00
+estatutário com gozo de férias iniciado no dia 01/11/2025 e terminado no dia 30/11/2025 com
 
-00
+recebimento da remuneração das férias na folha do mês de 11/2025, paga no dia 02/12/2025:
 
-13
+Evento S-1200 – Período de apuração 11/2025:
 
-1016
+| Rubrica | Natureza | Tipo | {codIncCP} | {codIncFGTS} | {codIncIRRF} |
+| --- | --- | --- | --- | --- | --- |
+| Remuneração de férias | 1016 | Venc. | 11 | 00 | 13 |
+| Terço constitucional de férias | 1017 | Venc. | 11 | 00 | 13 |
 
-Venc.
+24. Salário-paternidade
 
-11
+24.1. As orientações relativas aos códigos de incidências das rubricas referentes ao salário-
 
-11
+paternidade só serão inseridas no MOS após a publicação da regulamentação do pagamento deste
 
-13
+benefício.
 
-1017
+S-1020 – Tabela de Lotações Tributárias
 
-Venc.
+Conceito: identifica a classificação da atividade para fins de atribuição do código FPAS quando uma
 
-11
+determinada unidade do declarante possui código de FPAS/Outras Entidades e Fundos distintos e
 
-11
+identifica ainda a obra de construção civil, o contratante de serviço ou outra condição diferenciada de
 
-13
+tributação.
 
-10 dias) Remuneração de férias (relativo a 20 dias) Terço
-
-constitucional
-
-de
-
-férias
-
-(relativo a 20 dias) Evento S-1200 – Período de apuração 12/2025: Rubrica
-
-Natureza
-
-Tipo
-
-{codIncCP} {codIncFGTS} {codIncIRRF}
-
-Remuneração de férias (relativo a
-
-1016
-
-Venc.
-
-11
-
-11
-
-13
-
-férias
-
-1017
-
-Venc.
-
-11
-
-11
-
-13
-
-Adiantamento de férias (relativo a
-
-9221
-
-Desc.
-
-00
-
-00
-
-13
-
-10 dias) Terço
-
-constitucional
-
-de
-
-(relativo a 10 dias)
-
-10 dias)
-
-d) Pagamento efetuado após o gozo das férias, exclusivo para servidor estatutário RGPS: Servidor estatutário com gozo de férias iniciado no dia 01/11/2025 e terminado no dia 30/11/2025 com recebimento da remuneração das férias na folha do mês de 11/2025, paga no dia 02/12/2025: Evento S-1200 – Período de apuração 11/2025: Rubrica
-
-Natureza
-
-Tipo
-
-{codIncCP}
-
-Remuneração de férias
-
-1016
-
-Venc.
-
-11
-
-00
-
-13
-
-Terço constitucional de férias
-
-1017
-
-Venc.
-
-11
-
-00
-
-13
-
-24.
-
-{codIncFGTS} {codIncIRRF}
-
-Salário-paternidade
-
-24.1. As orientações relativas aos códigos de incidências das rubricas referentes ao saláriopaternidade só serão inseridas no MOS após a publicação da regulamentação do pagamento deste benefício. S-1020 – Tabela de Lotações Tributárias
-
-Conceito: identifica a classificação da atividade para fins de atribuição do código FPAS quando uma determinada unidade do declarante possui código de FPAS/Outras Entidades e Fundos distintos e identifica ainda a obra de construção civil, o contratante de serviço ou outra condição diferenciada de tributação. 114
+114
 
 Lotação tem conceito estritamente tributário. Influi no método de cálculo da contribuição previdenciária para um grupo de segurados específicos. Não se confunde, por conseguinte, com o local de trabalho do empregado. Quem está obrigado: o declarante na primeira vez que utilizar o eSocial e toda vez que for criada, alterada ou excluída uma determinada lotação. Prazo de envio: este evento deve ser enviado antes dos eventos que utilizem essa informação. Pré-requisitos: cadastro completo das Informações do evento S-1000. Informações adicionais: 1.
 
@@ -3196,27 +3259,70 @@ a) os valores dos rendimentos no mês, discriminados em rubricas próprias conte
 
 b) os valores das deduções, separadamente, conforme se refiram à previdência oficial, 138
 
-previdência complementar e Fundo de Aposentadoria Programada Individual (FAPI), dependentes ou pensão alimentícia;
+previdência complementar e Fundo de Aposentadoria Programada Individual (FAPI), dependentes ou
+
+pensão alimentícia;
 
 c) o valor do IRRF que tenha deixado de ser retido; e
 
-d) o valor do IRRF que tenha sido depositado judicialmente; 12.
+d) o valor do IRRF que tenha sido depositado judicialmente;
 
-Trabalho em atividades com exposição a agente nocivo
+12. Trabalho em atividades com exposição a agente nocivo
 
-12.1. O campo informação de agente nocivo {infoAgNocivo} deve ser preenchido exclusivamente em relação à remuneração de trabalhador enquadrado em uma das categorias relativas:
+12.1. O campo informação de agente nocivo {infoAgNocivo} deve ser preenchido exclusivamente
 
-a) ao empregado, servidor público filiado exclusivamente ao RGPS, trabalhador avulso ou cooperado filiado à cooperativa de produção, o que permitirá a identificação do grau de exposição do trabalhador aos agentes nocivos que ensejam a cobrança da contribuição adicional para financiamento do benefício de aposentadoria especial e o preenchimento do PPP com essa informação; e
+em relação à remuneração de trabalhador enquadrado em uma das categorias relativas:
 
-b) ao cooperado filiado à cooperativa de trabalho, o que permitirá a identificação do grau de exposição desse cooperado aos agentes nocivos e o preenchimento do PPP com essa informação. 12.2. O campo {infoAgNocivo} deve ser preenchido com o código que representa o grau de exposição a agentes nocivos, conforme tabela: Código 1 2 3 4
+a) ao empregado, servidor público filiado exclusivamente ao RGPS, trabalhador avulso ou cooperado
 
-Descrição Não exposto a agente nocivo na atividade atual Exposição a agente nocivo – aposentadoria especial aos 15 anos de trabalho Exposição a agente nocivo – aposentadoria especial aos 20 anos de trabalho Exposição a agente nocivo – aposentadoria especial aos 25 anos de trabalho
+filiado à cooperativa de produção, o que permitirá a identificação do grau de exposição do
 
-12.3. A informação deve ser prestada, quando for o caso, em relação à atividade exercida no tomador, ou no local por ele indicado. 13.
+trabalhador aos agentes nocivos que ensejam a cobrança da contribuição adicional para
 
-Valores relacionados a parcelas in natura
+financiamento do benefício de aposentadoria especial e o preenchimento do PPP com essa
 
-13.1. Os valores de parcelas salariais in natura, a exemplo das informadas em rubricas atreladas às naturezas 1010 - Salário in natura - Pagos em bens ou serviços, 1806 - Alimentação em ticket ou cartão, vinculada ao PAT, 1807 - Alimentação em ticket ou cartão, não vinculada ao PAT, 1808 - Cesta básica ou refeição, vinculada ao PAT, 1809 - Cesta básica ou refeição, não vinculada ao PAT, 2903 Vestuário e equipamentos, 9910 - Seguros ou 9911 - Assistência Médica devem ser informados pelo valor total e não apenas em relação à parte custeada pelo empregador. Exemplos: 1) se o declarante cadastrado no PAT fornece cartão alimentação de R$ 200,00 e desconta o correspondente a R$ 30,00 do empregado, deve informar o valor de R$ 200,00 em rubrica atrelada à natureza 1806 e o desconto de R$ 30,00 em rubrica atrelada à natureza 9241. 139
+informação; e
+
+b) ao cooperado filiado à cooperativa de trabalho, o que permitirá a identificação do grau de
+
+exposição desse cooperado aos agentes nocivos e o preenchimento do PPP com essa informação.
+
+12.2. O campo {infoAgNocivo} deve ser preenchido com o código que representa o grau de
+
+exposição a agentes nocivos, conforme tabela:
+
+| Código | Descrição |
+| --- | --- |
+| 1 | Não exposto a agente nocivo na atividade atual |
+| 2 | Exposição a agente nocivo – aposentadoria especial aos 15 anos de trabalho |
+| 3 | Exposição a agente nocivo – aposentadoria especial aos 20 anos de trabalho |
+| 4 | Exposição a agente nocivo – aposentadoria especial aos 25 anos de trabalho |
+
+12.3. A informação deve ser prestada, quando for o caso, em relação à atividade exercida no
+
+tomador, ou no local por ele indicado.
+
+13. Valores relacionados a parcelas in natura
+
+13.1. Os valores de parcelas salariais in natura, a exemplo das informadas em rubricas atreladas às
+
+naturezas 1010 - Salário in natura - Pagos em bens ou serviços, 1806 - Alimentação em ticket ou
+
+cartão, vinculada ao PAT, 1807 - Alimentação em ticket ou cartão, não vinculada ao PAT, 1808 - Cesta
+
+básica ou refeição, vinculada ao PAT, 1809 - Cesta básica ou refeição, não vinculada ao PAT, 2903 -
+
+Vestuário e equipamentos, 9910 - Seguros ou 9911 - Assistência Médica devem ser informados pelo
+
+valor total e não apenas em relação à parte custeada pelo empregador. Exemplos:
+
+1) se o declarante cadastrado no PAT fornece cartão alimentação de R$ 200,00 e desconta o
+
+correspondente a R$ 30,00 do empregado, deve informar o valor de R$ 200,00 em rubrica atrelada à
+
+natureza 1806 e o desconto de R$ 30,00 em rubrica atrelada à natureza 9241.
+
+139
 
 2) se o declarante contrata apólice de seguro beneficiando seus empregados e cujo valor mensal corresponde a R$ 80,00, sem que seja feito quaisquer descontos de seus empregados, deve informar o valor de R$ 80,00 em rubrica atrelada à natureza 9910. 3) se o declarante fornece vales-transporte ao seu empregado, no valor R$ 200,00 mensais e desconta R$ 70,00 do empregado relativo a esses vales, deve informar o valor de R$ 200,00 em rubrica atrelada à natureza 1810 e R$ 70,00 em rubrica atrelada à natureza 9216. 13.2. Com relação à assistência à saúde, cujos valores devem ser informados em rubricas com natureza 9911, esses devem corresponder ao valor total da fatura relativa ao empregado, incluindo a parte custeada pelo trabalhador, ainda que integralmente, e os valores relativos à sua coparticipação. Exemplos: 1) a empresa concede plano de saúde coletivo empresarial aos seus empregados, no valor per-capita de R$ 250,00, dando-lhes o direito de incluir um dependente e, caso desejem incluir mais, eles arcam com 100% do custo. A empresa efetua desconto de R$ 50,00 do empregado e R$ 150,00 relativo ao dependente que tem direito de ser incluído no plano com custeio parcial pelo empregador. Se um empregado inclui dois dependentes no plano, a empresa deve prestar as seguintes informações: R$ 750,00 em rubrica informativa com natureza 9911; R$ 450,00 (R$ 50,00 relativo ao empregado, R$ 150,00 relativo ao primeiro dependente e R$ 250,00 relativo ao segundo) em rubrica de desconto com natureza 9219. 2) a empresa concede plano de saúde coletivo empresarial aos seus empregados, no valor per-capita de R$ 250,00, e efetua desconto de R$ 50,00 do empregado. Num determinado mês, a fatura do plano de saúde indica que deve ser descontado do empregado o valor de R$ 80,00 referente à co-participação pela utilização desse plano. Nesse mês, a empresa deve prestar as seguintes informações relativas a esse empregado: R$ 330,00 em rubrica informativa com natureza 9911; R$ 130,00 em rubrica de desconto com natureza 9219. 13.3. A natureza 2903 deve ser utilizada para informação de valores correspondentes a Vestuário e equipamentos concedidos pelo trabalho. 14.
 
@@ -3232,55 +3338,356 @@ Quantidade de dias trabalhados
 
 15.1. O campo {qtdDiasTrab} deve ser preenchido com a quantidade de dias trabalhados por contribuinte individual contratado por segurado especial, independentemente da quantidade de horas neles trabalhados. 140
 
-15.2. O campo {qtdDiasTrab} deve ser obrigatoriamente informado quando se referir a trabalhador autônomo contratado por Segurado Especial (classificação tributária 22). Dessa forma, como esse campo só pode ser preenchido quando a categoria 701 for declarada exclusivamente no evento S-1200, sem a previa declaração do evento S-2300, esse trabalhador não deve ter seus dados informados por meio do evento S-2300 e sim apenas no evento S-1200. 16.
+15.2. O campo {qtdDiasTrab} deve ser obrigatoriamente informado quando se referir a trabalhador
 
-Trabalhador intermitente
+autônomo contratado por Segurado Especial (classificação tributária 22). Dessa forma, como esse
 
-16.1. No caso de evento relativo a trabalhador intermitente, devem ser informados no campo {dia} do grupo [infoInterm], individualmente, os dias trabalhados no período de apuração. Por exemplo, se no mês de apuração o empregado intermitente tiver trabalhado nos dias 6, 8 e 20, este evento deve conter o campo {dia} informado três vezes, uma com o valor [6], outra com [8] e outra com [20]. Caso não tenha havido trabalho no mês, e sendo necessário, por algum motivo, o envio deste evento, esse campo deve ser informado com [0]. Mesmo havendo essa informação, o eSocial irá retornar um alerta. 16.2. Devem ser informados no campo {hrsTrab}, individualmente, para cada {dia} informado, as horas trabalhadas no período de apuração. Considerando o exemplo do item anterior, se as horas trabalhadas nos dias 6, 8 e 20 foram de 8h, 6h e 4h, este evento deve conter o campo {hrsTrab} para cada {dia} com os valores [0800], [0600] e [0400] respectivamente. 17.
+campo só pode ser preenchido quando a categoria 701 for declarada exclusivamente no evento
 
-Informação de valores devidos a trabalhador falecido
+S-1200, sem a previa declaração do evento S-2300, esse trabalhador não deve ter seus dados
 
-17.1. Em caso de serem informados valores devidos a trabalhador falecido, o CPF que deve constar neste evento é o desse empregado. Não sendo feito o pagamento ao empregado falecido, o campo {indApurIR} deste evento deve ser preenchido com [1]. Dessa forma, os valores informados não serão considerados para apuração do IRRF no eSocial. Não deve ser enviado o evento S-1210. A identificação das pessoas que efetivamente receberão os valores será feita na EFD-Reinf. 18.
+informados por meio do evento S-2300 e sim apenas no evento S-1200.
 
-Declaração de valores referentes a períodos de apuração anteriores
+16. Trabalhador intermitente
 
-18.1. Os valores referentes a competências anteriores ao período de apuração devem ser informados em rubricas próprias no grupo [infoPerAnt], e o período a que se referem deve ser informado no campo {perRef}. 18.2. No campo {tpAcConv} deve ser informado qual foi o fato gerador da remuneração retroativa a competências anteriores, indicando um dos tipos constantes na tabela adiante. Tipo A B C
+16.1. No caso de evento relativo a trabalhador intermitente, devem ser informados no campo {dia}
 
-Descrição Acordo Coletivo de Trabalho Legislação Federal, Estadual, Municipal ou Distrital Convenção Coletiva de Trabalho 141
+do grupo [infoInterm], individualmente, os dias trabalhados no período de apuração. Por exemplo, se
 
-D E F G H I J
+no mês de apuração o empregado intermitente tiver trabalhado nos dias 6, 8 e 20, este evento deve
 
-Sentença Normativa (dissídio) Conversão de Licença Saúde em Acidente de Trabalho Outras verbas de natureza salarial ou não salarial devidas após o desligamento Antecipação de diferenças de Acordo, Convenção ou Dissídio Coletivo Declaração de base de cálculo de FGTS anterior ao início do FGTS Digital Sentença judicial (exceto reclamatória trabalhista) Parcelas complementares conhecidas após o fechamento da folha
+conter o campo {dia} informado três vezes, uma com o valor [6], outra com [8] e outra com [20]. Caso
 
-18.3. O tipo [G] deve ser utilizado quando, no curso de uma negociação coletiva, fica decidido que devem ser antecipadas parcelas a título de reajuste salarial relativas a competências anteriores ao do período de apuração do S-1200. 18.4. No campo {dsc} deve ser identificada a norma, decisão, instrumento coletivo ou situação que motivou a obrigação da remuneração retroativa. 18.5. O campo {remunSuc} deve ser preenchido apenas se o pagamento estiver sendo feito a empregado que foi demitido antes de ocorrer uma sucessão empresarial em que o declarante sucessor fica responsável pelo pagamento ao trabalhador que não chegou a ser transferido para ela. Nesse caso o declarante deve preencher um grupo adicional de informações complementares de identificação do trabalhador {infoComplem}. 18.6. O campo {dtAcConv} deve ser preenchido com a data em que foi publicado o fato gerador da remuneração retroativa a competências anteriores, obedecendo ao que segue: Para os tipos A e C, a data da celebração do acordo ou convenção; Para o tipo B, a data da publicação da lei; Para o tipo D, a data da publicação da sentença normativa; e Para o tipo E, a data da notificação da decisão administrativa ou judicial. 18.7. As mesmas regras para a remuneração mensal devem ser aplicadas às remunerações para os períodos anteriores, inclusive as informações de exposição a agente nocivo. 18.8. Para o tipo [E], o declarante deve utilizar uma rubrica informativa contendo indicação de incidência de FGTS. 18.9. A competência de recolhimento da contribuição previdenciária relativa a valores informados nesse grupo é a mesma da competência do evento S-1200 - campo {perApur}. Por sua vez, será considerada a competência do evento S-1200 para o recolhimento de FGTS relativo aos valores informados neste grupo com indicação dos tipos A, B, C, D, F, G e J. Para os valores informados nos tipos E, H e I, será considerada a competência informada em {perRef} para recolhimento, com a consequente cobrança de encargos desde essa competência até a data da quitação. 142
+não tenha havido trabalho no mês, e sendo necessário, por algum motivo, o envio deste evento, esse
 
-18.10. Com relação ao envio de informações referentes a valores retroativos, em observância a Instrumentos Coletivos (acordo coletivo, convenção coletiva, sentença normativa), cabe informar que o que determina a utilização do campo {infoPerAnt} do evento S-1200 ou do evento S-2299 é a competência em que houve a celebração do instrumento coletivo. Mesmo que o instrumento coletivo seja publicado na competência do desligamento, e já tenha havido o envio do evento S-2299, esse não precisa ser retificado, já que não houve qualquer erro em suas informações. Nesse caso, o valor pode ser informado pelo grupo [infoPerAnt] do evento S-1200, referente à competência em que o instrumento coletivo foi publicado. A validação da existência desse empregado no RET é feita pelo {perRef} (período de referência) deste evento. Seguem exemplos: Exemplo 1: - Data-base – 01/01/2018 - Convenção Coletiva publicada em 01/04/2018 determinando o pagamento retroativo desde a data base de percentual de reajuste que corresponde a R$ 100,00 por mês na competência de celebração da CCT. Preenchimento dos campos (InfoPerAnt – S-1200 do período de apuração 04/2018): {dtAcConv}: “2018-04-01” {tpAcConv}: “C – Convenção Coletiva de Trabalho” {dsc}: “Convenção Coletiva – Comerciários de Belo Horizonte/MG 2018/2019” {remunSuc}: “N – Não” Campo Preenchimento {ideDmDev} 12345 {perRef} 2018-01 {codRubr} 001 {ideTabRubr} 001 {vrRubr} 100.00 {perRef} 2018-02 {codRubr} 001 {ideTabRubr} 001 {vrRubr} 100.00 {perRef} 2018-03 {codRubr} 001 {ideTabRubr} 001 {vrRubr} 100.00 Obs: nesse quadro estão sendo demonstrados apenas os valores que devem ser informados no grupo [infoPerAnt]. No caso desse exemplo, as parcelas normais referentes ao mês 04/2018 são informadas no grupo [infoPerApur]. Exemplo 2: - Data-base – 01/01/2018 - Acordo Coletivo publicado em 01/05/2018 determinando o pagamento retroativo desde a data base de percentual de reajuste que corresponde a R$ 75,00 por mês (janeiro a abril). - ACT permite o pagamento em duas parcelas: o retroativo referente a 01/2018 e 02/2018 em 06/2018 e o retroativo referente a 03/2018 e 04/2018 em 07/2018. 143
+campo deve ser informado com [0]. Mesmo havendo essa informação, o eSocial irá retornar um
 
-Preenchimento dos campos (InfoPerAnt – S-1200 do período de apuração 05/2018): {dtAcConv}: “2018-05-01” {tpAcConv}: “A – Acordo Coletivo de Trabalho” {dsc}: “Acordo Coletivo de Trabalho firmado entre empregador e sindicato dos comerciários de Belo Horizonte/MG - ano base 2018” {remunSuc}: “N – Não” Campo Preenchimento {ideDmDev} 23456 {perRef} 2018-01 {codRubr} 001 {ideTabRubr} 001 {vrRubr} 75,00 {perRef} 2018-02 {codRubr} 001 {ideTabRubr} 001 {vrRubr} 75,00 {ideDmDev} 34567 {perRef} 2018-03 {codRubr} 001 {ideTabRubr} 001 {vrRubr} 75,00 {perRef} 2018-04 {codRubr} 001 {ideTabRubr} 001 {vrRubr} 75,00 Obs: 1) nesse quadro estão sendo demonstrados apenas os valores que devem ser informados no grupo [infoPerAnt]. No caso desse exemplo, as parcelas normais referentes ao mês 05/2018 são informadas no grupo [infoPerApur]. 2) No evento S-1210 referente a 06/2018 deve ser informada a data do pagamento referente ao valor líquido do ideDmDev 23456 constante no S-1200 da competência 05/2018. No evento S-1210 referente a 07/2018 deve ser informada a data do pagamento referente ao valor líquido do ideDmDev 34567 constante no S-1200 da competência 05/2018. Exemplo 3: - Data-base – 01/01/2018 - Acordo Coletivo publicado em 01/06/2018 determinando o pagamento retroativo desde a data base de percentual de reajuste que corresponde a R$ 90,00 por mês (janeiro a maio) a todos os empregados. - Empregado admitido em 01/03/2018 e desligado em 15/04/2018 por término de contrato tem direito apenas ao retroativo referente a 03/2018 e 04/2018 Preenchimento dos campos (InfoPerAnt – S-1200 do período de apuração 06/2018): {dtAcConv}: “2018-06-01” {tpAcConv}: “A – Acordo Coletivo de Trabalho” {dsc}: “Acordo Coletivo de Trabalho firmado entre empregador e sindicato dos comerciários de Belo Horizonte/MG - ano base 2018” {remunSuc}: “N – Não” 144
+alerta.
 
-Campo {ideDmDev} {perRef} {codRubr} {ideTabRubr} {vrRubr} {perRef} {codRubr} {ideTabRubr} {vrRubr} {codRubr} {ideTabRubr} {vrRubr} {codRubr} {ideTabRubr} {vrRubr} {codRubr} {ideTabRubr} {vrRubr}
+16.2. Devem ser informados no campo {hrsTrab}, individualmente, para cada {dia} informado,
 
-Preenchimento 34567 2018-03 001 001 90.00 2018-04 006 001 45.00 007 001 15.00 008 001 15.00 009 001 5.00
+as horas trabalhadas no período de apuração. Considerando o exemplo do item anterior, se as
 
-Observação
+horas trabalhadas nos dias 6, 8 e 20 foram de 8h, 6h e 4h, este evento deve conter o campo
 
-Diferença salarial
+{hrsTrab} para cada {dia} com os valores [0800], [0600] e [0400] respectivamente.
 
-Diferença de saldo de salário
+17. Informação de valores devidos a trabalhador falecido
 
-Diferença de 13º salário proporcional
+17.1. Em caso de serem informados valores devidos a trabalhador falecido, o CPF que deve constar
 
-Diferença de férias proporcionais
+neste evento é o desse empregado. Não sendo feito o pagamento ao empregado falecido, o campo
 
-Diferença de terço de férias
+{indApurIR} deste evento deve ser preenchido com [1]. Dessa forma, os valores informados não serão
 
-Exemplo 4: - Data-base – 01/07/2018 - Convenção Coletiva publicada em 01/09/2018 determinando o pagamento retroativo desde a data base de percentual de reajuste que corresponde a R$ 80,00 por mês na competência de celebração da CCT. - Empregado admitido em 01/01/2018 e desligado em 30/09/2018 por pedido de demissão Preenchimento dos campos (S-2299): {dtAcConv}: “2018-09-01” {tpAcConv}: “C – Convenção Coletiva de Trabalho” {dsc}: “Convenção Coletiva – Motoristas de Belo Horizonte/MG 2018/2019” {remunSuc}: “N – Não” Campo Preenchimento Observação {ideDmDev} 45678 {perRef} 2018-07 {codRubr} 001 Diferença salarial {ideTabRubr} 001 {vrRubr} 80.00 {perRef} 2018-08 {codRubr} 001 Diferença salarial {ideTabRubr} 001 {vrRubr} 80.00 Obs: nesse quadro estão sendo demonstrados apenas os valores que devem ser informados no grupo [infoPerAnt]. No caso desse exemplo, as demais verbas rescisórias devidas ao empregado são informadas no grupo [infoPerApur]. Exemplo 5: - Empregado afastado desde 01/02/2018 por doença não relacionada ao trabalho. Em 30/04/2018, o empregador recebeu notificação do INSS, cientificando-lhe da conversão do 145
+considerados para apuração do IRRF no eSocial. Não deve ser enviado o evento S-1210. A identificação
 
-auxílio-doença (atual auxílio por incapacidade temporária) em auxílio-doença acidentário (atual auxílio por incapacidade temporária de natureza acidentária). O salário do empregado é de R$ 1.500,00. Com essa conversão, o empregador deve enviar informações ao eSocial para que efetue o recolhimento do FGTS durante todo o período de afastamento, inclusive relativo aos meses de 02/2018 e 03/2018. Preenchimento dos campos (InfoPerAnt – S-1200 do período de apuração 04/2018): {tpAcConv}: “E - Conversão de licença saúde em acidente de trabalho” Campo Preenchimento Observação {ideDmDev} 56789 {perRef} 2018-02 {codRubr} 003 Rubrica informativa relativa a Auxiliodoença acidentário, com código de incidência apenas para o FGTS {ideTabRubr} 001 {vrRubr} 1500.00 {perRef} 2018-03 {codRubr} 003 Rubrica informativa relativa a Auxiliodoença acidentário, com código de incidência apenas para o FGTS {ideTabRubr} 001 {vrRubr} 1500.00 Obs: nesse quadro estão sendo demonstrados apenas os valores que devem ser informados no grupo [infoPerAnt]. No caso desse exemplo, deve ser lançada, também, a rubrica informativa no grupo [infoPerApur] no mês da publicação da decisão e nos posteriores, enquanto durar o afastamento. 18.11. No caso de pagamento de diferenças salariais decorrentes de instrumento coletivo ou de lei, o declarante deve informar a alteração contratual correspondente, conforme exemplo constante no evento S-2206 (Alterações contratuais) no item 3.1 das Informações adicionais. 18.12. Só devem ser informados no tipo [F] – “Verbas de natureza salarial ou não salarial devidas após o desligamento” parcelas que legalmente não poderiam ser apuradas em competência igual ou anterior ao {perApur} informado neste evento. Para os demais casos, deve ser feita a retificação do evento remuneratório correspondente: S-1200, S-2299 ou S-2399. A competência informada no campo {perRef} deve estar dentro do período do vínculo. Nos casos em que o declarante mantém trabalhador vinculado a plano de saúde após seu desligamento a informação relativa ao valor mensal do plano de saúde não é prestada por meio do eSocial e sim pela EFD-Reinf. 18.13. Nas hipóteses em que forem devidas diferenças de 13º salário decorrentes de instrumento coletivo ou de lei, o declarante deve utilizar o grupo [InfoPerAnt] para lançar esses valores, indicando a competência a que se referem. Não é possível indicação de período de apuração anual (AAAA) como
+das pessoas que efetivamente receberão os valores será feita na EFD-Reinf.
+
+18. Declaração de valores referentes a períodos de apuração anteriores
+
+18.1. Os valores referentes a competências anteriores ao período de apuração devem ser
+
+informados em rubricas próprias no grupo [infoPerAnt], e o período a que se referem deve ser
+
+informado no campo {perRef}.
+
+18.2. No campo {tpAcConv} deve ser informado qual foi o fato gerador da remuneração retroativa
+
+a competências anteriores, indicando um dos tipos constantes na tabela adiante.
+
+| Tipo | Descrição |
+| --- | --- |
+| A | Acordo Coletivo de Trabalho |
+| B | Legislação Federal, Estadual, Municipal ou Distrital |
+| C | Convenção Coletiva de Trabalho |
+
+141
+
+| D | Sentença Normativa (dissídio) |
+| --- | --- |
+| E | Conversão de Licença Saúde em Acidente de Trabalho |
+| F | Outras verbas de natureza salarial ou não salarial devidas após o desligamento |
+| G | Antecipação de diferenças de Acordo, Convenção ou Dissídio Coletivo |
+| H | Declaração de base de cálculo de FGTS anterior ao início do FGTS Digital |
+| I | Sentença judicial (exceto reclamatória trabalhista) |
+| J | Parcelas complementares conhecidas após o fechamento da folha |
+
+18.3. O tipo [G] deve ser utilizado quando, no curso de uma negociação coletiva, fica decidido que
+
+devem ser antecipadas parcelas a título de reajuste salarial relativas a competências anteriores ao do
+
+período de apuração do S-1200.
+
+18.4. No campo {dsc} deve ser identificada a norma, decisão, instrumento coletivo ou situação que
+
+motivou a obrigação da remuneração retroativa.
+
+18.5. O campo {remunSuc} deve ser preenchido apenas se o pagamento estiver sendo feito a
+
+empregado que foi demitido antes de ocorrer uma sucessão empresarial em que o declarante
+
+sucessor fica responsável pelo pagamento ao trabalhador que não chegou a ser transferido para ela.
+
+Nesse caso o declarante deve preencher um grupo adicional de informações complementares de
+
+identificação do trabalhador {infoComplem}.
+
+18.6. O campo {dtAcConv} deve ser preenchido com a data em que foi publicado o fato gerador da
+
+remuneração retroativa a competências anteriores, obedecendo ao que segue:
+
+Para os tipos A e C, a data da celebração do acordo ou convenção;
+
+Para o tipo B, a data da publicação da lei;
+
+Para o tipo D, a data da publicação da sentença normativa; e
+
+Para o tipo E, a data da notificação da decisão administrativa ou judicial.
+
+18.7. As mesmas regras para a remuneração mensal devem ser aplicadas às remunerações para os
+
+períodos anteriores, inclusive as informações de exposição a agente nocivo.
+
+18.8. Para o tipo [E], o declarante deve utilizar uma rubrica informativa contendo indicação de
+
+incidência de FGTS.
+
+18.9. A competência de recolhimento da contribuição previdenciária relativa a valores informados
+
+nesse grupo é a mesma da competência do evento S-1200 - campo {perApur}.
+
+Por sua vez, será considerada a competência do evento S-1200 para o recolhimento de FGTS relativo
+
+aos valores informados neste grupo com indicação dos tipos A, B, C, D, F, G e J. Para os valores
+
+informados nos tipos E, H e I, será considerada a competência informada em {perRef} para
+
+recolhimento, com a consequente cobrança de encargos desde essa competência até a data da
+
+quitação.
+
+142
+
+18.10. Com relação ao envio de informações referentes a valores retroativos, em observância a
+
+Instrumentos Coletivos (acordo coletivo, convenção coletiva, sentença normativa), cabe informar que
+
+o que determina a utilização do campo {infoPerAnt} do evento S-1200 ou do evento S-2299 é a
+
+competência em que houve a celebração do instrumento coletivo. Mesmo que o instrumento coletivo
+
+seja publicado na competência do desligamento, e já tenha havido o envio do evento S-2299, esse
+
+não precisa ser retificado, já que não houve qualquer erro em suas informações. Nesse caso, o valor
+
+pode ser informado pelo grupo [infoPerAnt] do evento S-1200, referente à competência em que o
+
+instrumento coletivo foi publicado. A validação da existência desse empregado no RET é feita pelo
+
+{perRef} (período de referência) deste evento. Seguem exemplos:
+
+Exemplo 1:
+
+- Data-base – 01/01/2018 - Convenção Coletiva publicada em 01/04/2018 determinando o pagamento retroativo desde a data base de percentual de reajuste que corresponde a R$ 100,00 por mês na competência de celebração da CCT. Preenchimento dos campos (InfoPerAnt – S-1200 do período de apuração 04/2018):
+
+{dtAcConv}: “2018-04-01” {tpAcConv}: “C – Convenção Coletiva de Trabalho” {dsc}: “Convenção Coletiva – Comerciários de Belo Horizonte/MG 2018/2019” {remunSuc}: “N – Não”
+
+| Campo | Preenchimento |
+| --- | --- |
+| {ideDmDev} | 12345 |
+| {perRef} | 2018-01 |
+| {codRubr} | 001 |
+| {ideTabRubr} | 001 |
+| {vrRubr} | 100.00 |
+| {perRef} | 2018-02 |
+| {codRubr} | 001 |
+| {ideTabRubr} | 001 |
+| {vrRubr} | 100.00 |
+| {perRef} | 2018-03 |
+| {codRubr} | 001 |
+| {ideTabRubr} | 001 |
+| {vrRubr} | 100.00 |
+
+Obs: nesse quadro estão sendo demonstrados apenas os valores que devem ser informados no grupo [infoPerAnt]. No caso desse exemplo, as parcelas normais referentes ao mês 04/2018 são informadas no grupo [infoPerApur].
+
+Exemplo 2:
+
+- Data-base – 01/01/2018 - Acordo Coletivo publicado em 01/05/2018 determinando o pagamento retroativo desde a data base de percentual de reajuste que corresponde a R$ 75,00 por mês (janeiro a abril). - ACT permite o pagamento em duas parcelas: o retroativo referente a 01/2018 e 02/2018 em 06/2018 e o retroativo referente a 03/2018 e 04/2018 em 07/2018.
+
+143
+
+Preenchimento dos campos (InfoPerAnt – S-1200 do período de apuração 05/2018):
+
+{dtAcConv}: “2018-05-01” {tpAcConv}: “A – Acordo Coletivo de Trabalho” {dsc}: “Acordo Coletivo de Trabalho firmado entre empregador e sindicato dos comerciários de Belo Horizonte/MG - ano base 2018” {remunSuc}: “N – Não”
+
+| Campo | Preenchimento |
+| --- | --- |
+| {ideDmDev} | 23456 |
+| {perRef} | 2018-01 |
+| {codRubr} | 001 |
+| {ideTabRubr} | 001 |
+| {vrRubr} | 75,00 |
+| {perRef} | 2018-02 |
+| {codRubr} | 001 |
+| {ideTabRubr} | 001 |
+| {vrRubr} | 75,00 |
+| {ideDmDev} | 34567 |
+| {perRef} | 2018-03 |
+| {codRubr} | 001 |
+| {ideTabRubr} | 001 |
+| {vrRubr} | 75,00 |
+| {perRef} | 2018-04 |
+| {codRubr} | 001 |
+| {ideTabRubr} | 001 |
+| {vrRubr} | 75,00 |
+
+Obs: 1) nesse quadro estão sendo demonstrados apenas os valores que devem ser informados no grupo [infoPerAnt]. No caso desse exemplo, as parcelas normais referentes ao mês 05/2018 são informadas no grupo [infoPerApur]. 2) No evento S-1210 referente a 06/2018 deve ser informada a data do pagamento referente ao valor líquido do ideDmDev 23456 constante no S-1200 da competência 05/2018. No evento S-1210 referente a 07/2018 deve ser informada a data do pagamento referente ao valor líquido do ideDmDev 34567 constante no S-1200 da competência 05/2018.
+
+Exemplo 3:
+
+- Data-base – 01/01/2018 - Acordo Coletivo publicado em 01/06/2018 determinando o pagamento retroativo desde a data base de percentual de reajuste que corresponde a R$ 90,00 por mês (janeiro a maio) a todos os empregados. - Empregado admitido em 01/03/2018 e desligado em 15/04/2018 por término de contrato tem direito apenas ao retroativo referente a 03/2018 e 04/2018 Preenchimento dos campos (InfoPerAnt – S-1200 do período de apuração 06/2018):
+
+{dtAcConv}: “2018-06-01” {tpAcConv}: “A – Acordo Coletivo de Trabalho” {dsc}: “Acordo Coletivo de Trabalho firmado entre empregador e sindicato dos comerciários de Belo Horizonte/MG - ano base 2018” {remunSuc}: “N – Não”
+
+144
+
+| Campo | Preenchimento | Observação |
+| --- | --- | --- |
+| {ideDmDev} | 34567 |  |
+| {perRef} | 2018-03 |  |
+| {codRubr} | 001 | Diferença salarial |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 90.00 |  |
+| {perRef} | 2018-04 |  |
+| {codRubr} | 006 | Diferença de saldo de salário |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 45.00 |  |
+| {codRubr} | 007 | Diferença de 13º salário proporcional |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 15.00 |  |
+| {codRubr} | 008 | Diferença de férias proporcionais |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 15.00 |  |
+| {codRubr} | 009 | Diferença de terço de férias |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 5.00 |  |
+
+Exemplo 4:
+
+- Data-base – 01/07/2018 - Convenção Coletiva publicada em 01/09/2018 determinando o pagamento retroativo desde a data base de percentual de reajuste que corresponde a R$ 80,00 por mês na competência de celebração da CCT. - Empregado admitido em 01/01/2018 e desligado em 30/09/2018 por pedido de demissão Preenchimento dos campos (S-2299):
+
+{dtAcConv}: “2018-09-01” {tpAcConv}: “C – Convenção Coletiva de Trabalho” {dsc}: “Convenção Coletiva – Motoristas de Belo Horizonte/MG 2018/2019” {remunSuc}: “N – Não”
+
+| Campo | Preenchimento | Observação |
+| --- | --- | --- |
+| {ideDmDev} | 45678 |  |
+| {perRef} | 2018-07 |  |
+| {codRubr} | 001 | Diferença salarial |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 80.00 |  |
+| {perRef} | 2018-08 |  |
+| {codRubr} | 001 | Diferença salarial |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 80.00 |  |
+
+Obs: nesse quadro estão sendo demonstrados apenas os valores que devem ser informados no grupo [infoPerAnt]. No caso desse exemplo, as demais verbas rescisórias devidas ao empregado são informadas no grupo [infoPerApur].
+
+Exemplo 5:
+
+- Empregado afastado desde 01/02/2018 por doença não relacionada ao trabalho. Em 30/04/2018, o empregador recebeu notificação do INSS, cientificando-lhe da conversão do
+
+145
+
+auxílio-doença (atual auxílio por incapacidade temporária) em auxílio-doença acidentário (atual auxílio por incapacidade temporária de natureza acidentária). O salário do empregado é de R$ 1.500,00. Com essa conversão, o empregador deve enviar informações ao eSocial para que efetue o recolhimento do FGTS durante todo o período de afastamento, inclusive relativo aos meses de 02/2018 e 03/2018. Preenchimento dos campos (InfoPerAnt – S-1200 do período de apuração 04/2018):
+
+{tpAcConv}: “E - Conversão de licença saúde em acidente de trabalho”
+
+| Campo | Preenchimento | Observação |
+| --- | --- | --- |
+| {ideDmDev} | 56789 |  |
+| {perRef} | 2018-02 |  |
+| {codRubr} | 003 | Rubrica informativa relativa a Auxilio- doença acidentário, com código de incidência apenas para o FGTS |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 1500.00 |  |
+| {perRef} | 2018-03 |  |
+| {codRubr} | 003 | Rubrica informativa relativa a Auxilio- doença acidentário, com código de incidência apenas para o FGTS |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 1500.00 |  |
+
+Obs: nesse quadro estão sendo demonstrados apenas os valores que devem ser informados no grupo [infoPerAnt]. No caso desse exemplo, deve ser lançada, também, a rubrica informativa no grupo [infoPerApur] no mês da publicação da decisão e nos posteriores, enquanto durar o afastamento. 18.11. No caso de pagamento de diferenças salariais decorrentes de instrumento coletivo ou de lei,
+
+o declarante deve informar a alteração contratual correspondente, conforme exemplo constante no
+
+evento S-2206 (Alterações contratuais) no item 3.1 das Informações adicionais.
+
+18.12. Só devem ser informados no tipo [F] – “Verbas de natureza salarial ou não salarial devidas
+
+após o desligamento” parcelas que legalmente não poderiam ser apuradas em competência igual ou
+
+anterior ao {perApur} informado neste evento. Para os demais casos, deve ser feita a retificação do
+
+evento remuneratório correspondente: S-1200, S-2299 ou S-2399. A competência informada no
+
+campo {perRef} deve estar dentro do período do vínculo.
+
+Nos casos em que o declarante mantém trabalhador vinculado a plano de saúde após seu
+
+desligamento a informação relativa ao valor mensal do plano de saúde não é prestada por meio do
+
+eSocial e sim pela EFD-Reinf.
+
+18.13. Nas hipóteses em que forem devidas diferenças de 13º salário decorrentes de instrumento
+
+coletivo ou de lei, o declarante deve utilizar o grupo [InfoPerAnt] para lançar esses valores, indicando
+
+a competência a que se referem. Não é possível indicação de período de apuração anual (AAAA) como
 
 146
 
-{perRef} do grupo [InfoPerAnt], a informação deve sempre ser com o formato (AAAA-MM). Esses valores devem constar em rubricas cujo campo {codIncCP} deve ser preenchido com [12]. Exemplo: - Data-base – 01/11/2018 - Convenção Coletiva publicada em 01/02/2019 determinando o pagamento retroativo, em dezembro de 2018, desde a data base de percentual de reajuste que corresponde a R$ 100,00 por mês e a do 13º salário. Preenchimento dos campos: InfoPerAnt – S-1200 do período de apuração fevereiro/2019 {dtAcConv}: “2019-01-01” {tpAcConv}: “C – Convenção Coletiva de Trabalho” {dsc}: “Convenção Coletiva – Comerciários de Belo Horizonte/MG 2018/2019” {remunSuc}: “N – Não” Campo Preenchimento Observação: {ideDmDev} 9520 {perRef} 2018-11 {codRubr} 001 Essa rubrica deve ter o campo codIncCP preenchido com [11} {ideTabRubr} 001 {vrRubr} 100,00 {perRef} 2018-12 {codRubr} 001 Essa rubrica deve ter o campo codIncCP preenchido com [11] {ideTabRubr} 001 {vrRubr} 100.00 {perRef} 2018-12 {codRubr} 002 Essa rubrica deve ter o campo codIncCP preenchido com [12] {ideTabRubr} 001 {vrRubr} 100.00 {perRef} 2019-01 {codRubr} 002 Essa rubrica deve ter o campo codIncCP preenchido com [12] {ideTabRubr} 001 {vrRubr} 100.00 18.14. A letra [H] foi criada para preparar o eSocial para receber remunerações de competências anteriores à entrada em produção do FGTS Digital (mesmo que a remuneração já tenha sido informada por meio do envio dos eventos periódicos do eSocial ou da SEFIP), com o fim exclusivo de alimentar futuramente o sistema FGTS Digital e permitir pedido de parcelamento ou recolhimento do FGTS por um único canal. Não deve ser utilizada até que ocorra sua regulamentação. 18.15. No caso de decisões judiciais proferidas no âmbito da Justiça Comum, Federal ou Estadual, reconhecendo o direito a percepção de remunerações referentes a períodos anteriores de servidores 147
+{perRef} do grupo [InfoPerAnt], a informação deve sempre ser com o formato (AAAA-MM). Esses
+
+valores devem constar em rubricas cujo campo {codIncCP} deve ser preenchido com [12].
+
+Exemplo:
+
+- Data-base – 01/11/2018 - Convenção Coletiva publicada em 01/02/2019 determinando o pagamento retroativo, em dezembro de 2018, desde a data base de percentual de reajuste que corresponde a R$ 100,00 por mês e a do 13º salário. Preenchimento dos campos: InfoPerAnt – S-1200 do período de apuração fevereiro/2019 {dtAcConv}: “2019-01-01” {tpAcConv}: “C – Convenção Coletiva de Trabalho” {dsc}: “Convenção Coletiva – Comerciários de Belo Horizonte/MG 2018/2019” {remunSuc}: “N – Não”
+
+| Campo | Preenchimento | Observação: |
+| --- | --- | --- |
+| {ideDmDev} | 9520 |  |
+| {perRef} | 2018-11 |  |
+| {codRubr} | 001 | Essa rubrica deve ter o campo codIncCP preenchido com [11} |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 100,00 |  |
+| {perRef} | 2018-12 |  |
+| {codRubr} | 001 | Essa rubrica deve ter o campo codIncCP preenchido com [11] |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 100.00 |  |
+| {perRef} | 2018-12 |  |
+| {codRubr} | 002 | Essa rubrica deve ter o campo codIncCP preenchido com [12] |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 100.00 |  |
+| {perRef} | 2019-01 |  |
+| {codRubr} | 002 | Essa rubrica deve ter o campo codIncCP preenchido com [12] |
+| {ideTabRubr} | 001 |  |
+| {vrRubr} | 100.00 |  |
+
+18.14. A letra [H] foi criada para preparar o eSocial para receber remunerações de competências
+
+anteriores à entrada em produção do FGTS Digital (mesmo que a remuneração já tenha sido
+
+informada por meio do envio dos eventos periódicos do eSocial ou da SEFIP), com o fim exclusivo de
+
+alimentar futuramente o sistema FGTS Digital e permitir pedido de parcelamento ou recolhimento do
+
+FGTS por um único canal. Não deve ser utilizada até que ocorra sua regulamentação.
+
+18.15. No caso de decisões judiciais proferidas no âmbito da Justiça Comum, Federal ou Estadual,
+
+reconhecendo o direito a percepção de remunerações referentes a períodos anteriores de servidores
+
+147
 
 públicos vinculados ao RGPS, e que não se enquadram na obrigatoriedade do envio do evento S-2500, as informações devem ser prestadas com o campo {tpAcConv} preenchido com [I]. Registre-se que com relação a remunerações devidas decorrentes de decisões proferidas pela Justiça do Trabalho, as informações não devem ser prestadas por meio do envio deste evento e sim mediante o envio dos eventos S-2500 e S-2501. 18.16. Após a entrada em produção da Nota Técnica S-1.2 nº 01/2023, os declarantes que utilizarem da faculdade prevista no § 3º do art. 27 da IN RFB º 2.110, de 2022 e no Capítulo V-A da Portaria MTP 671, de 2021, devem escriturar os valores das parcelas complementares no grupo [infoPerAnt] indicando no campo {tpAcConv} o tipo [J] – Parcelas complementares conhecidas após o fechamento da folha, e no campo {dsc} a descrição “§ 3º do art. 27 da IN RFB nº 2.110/22”. Até antes da entrada em produção da referida Nota Técnica, esses valores devem ser escriturados no grupo [infoPerAnt] indicando no campo {tpAcConv} o tipo [B] – Legislação federal, estadual, municipal ou distrital e no campo {dsc} a descrição “§ 3º do art. 27 da IN RFB nº 2.110/22”. A informação da remuneração deve ser discriminada em cada período de referência {perRef}, possibilitando o registro da remuneração do trabalhador no mês em que a parcela era devida. As contribuições são calculadas e enviadas para a DCTFWeb no mês da escrituração, utilizando os critérios vigentes no período de apuração {perApur}. Saliente-se que a utilização da faculdade ora disciplinada não importará na aplicação de acréscimos legais. Considerando que o eSocial não efetua o cálculo da contribuição do segurado quando há informação de períodos anteriores, o empregador deve calcular o valor da contribuição do segurado e informá-lo em rubrica própria - código de incidência previdenciária = [31 ou 32]. 18.17. A informação relativa ao campo {infoAgNocivo} deve se referir ao mês do período de apuração deste evento. Exemplos:
 
@@ -3290,47 +3697,187 @@ b) Valores devidos em 02/2022, retroativos a 11/2021. O empregado trabalhou expo
 
 148
 
-18.19. O objetivo do grupo [perAnt] é lançar valores complementares relativos a períodos anteriores, não conhecidos na época do fechamento da folha correspondente. Ressalve-se, contudo, que as informações desse grupo, se gerarem saldo negativo, não abatem os valores informados nos [perRef] informados em [perApur]. Esse grupo não deve ser usado para retificação de valores já informados, devendo tal procedimento ser feito por meio de retificação do evento original. 18.20. Nos casos em que o pagamento de parcelas decorrentes de saldo de banco de horas ou de comissões só seja exigível em mês abrangido por período de afastamento do trabalhador, o valor da parcela deve ser informado neste evento referente ao período de apuração relativo ao mês em que é devido, devendo ser lançado no grupo {infoperAnt}, com o campo {tpAcConv} preenchido com [J] – Parcelas complementares conhecidas após o fechamento da folha, e com o campo {dsc} preenchido com “Saldo de banco de horas” ou “Comissões apuradas em período superior a um mês”, respectivamente. O campo {perRef} deve ser preenchido com o último mês trabalhado antes de iniciado o afastamento. 19.
+18.19. O objetivo do grupo [perAnt] é lançar valores complementares relativos a períodos anteriores,
 
-Declaração da folha de pagamento do 13º salário
+não conhecidos na época do fechamento da folha correspondente. Ressalve-se, contudo, que as
 
-19.1. O declarante deve informar a folha do 13º salário (folha anual, formato AAAA), obrigatoriamente, no mês de dezembro, com o valor total do 13º salário e o valor do desconto do adiantamento de 13º salário. O adiantamento de 13º salário deve ser realizado até novembro e informado em rubrica específica na folha mensal (AAAA-MM), referente ao mês em que o adiantamento for pago. Exemplo: Um trabalhador recebeu R$ 5.600,00 de salário mensal em novembro e houve pagamento de adiantamento do 13º salário no valor de R$ 2.800,00. Em dezembro, o trabalhador recebeu R$ 6.000,00 de salário e houve o pagamento do restante do 13º salário no valor de R$ 3.200,00. Folha de novembro Rubrica com natureza "5504 – 13º salário – adiantamento" igual a R$ 2.800,00 (somente com incidência de FGTS) Folha anual (13º salário) Rubrica com natureza “5001 – 13º salário” igual a R$ 6.000,00 (com incidência de Imposto de Renda, FGTS e Contribuição Previdenciária) Rubrica com natureza “9214 – 13º salário – desconto de adiantamento” igual a R$ 2.800,00 (somente com incidência de FGTS) Nesse caso, o recolhimento do FGTS é apurado na competência dezembro, relativo ao 13º salário, pela diferença entre as rubricas de natureza "5001" e "9214", quando houver (no exemplo, sobre o valor de R$ 3.200,00). FGTS FOLHA RUBRICA VALOR INCIDÊNCIA Base de Competência de Cálculo recolhimento 149
+informações desse grupo, se gerarem saldo negativo, não abatem os valores informados nos [perRef]
 
-Novembro (AAAA-11)
+informados em [perApur]. Esse grupo não deve ser usado para retificação de valores já informados,
 
-5504 – 13º Salário – adiantamento 5001 – 13º Salário
+devendo tal procedimento ser feito por meio de retificação do evento original.
 
-2.800,00 FGTS
+18.20. Nos casos em que o pagamento de parcelas decorrentes de saldo de banco de horas ou de
 
-2.800,00 11/AAAA
+comissões só seja exigível em mês abrangido por período de afastamento do trabalhador, o valor da
 
-6.000,00 IRRF, FGTS e CP
+parcela deve ser informado neste evento referente ao período de apuração relativo ao mês em que
 
-13º salário (AAAA) 3.200,00 12/AAAA 9214 – 13º – desconto de 2.800,00 FGTS adiantamento * Na folha mensal de dezembro não há informação relativa ao 13º salário 19.2. Ressalte-se que o FGTS, ao contrário da contribuição previdenciária e imposto de renda retido na fonte, incide sobre a parcela do adiantamento do 13º salário no mês em que for paga. Por exemplo, um adiantamento feito em novembro tem incidência de FGTS, mas não de contribuição previdenciária ou IRRF. Assim, o FGTS incidente sobre a folha do 13º salário é calculado apenas sobre a diferença entre o valor da gratificação natalina e a primeira parcela (no exemplo, o adiantamento feito em novembro). Caso haja ajustes de 13º salário decorrentes do recebimento de remuneração variável (comissões sobre vendas, por exemplo), o complemento deve ser pago até o dia 10 de janeiro e informado na folha mensal da respectiva competência (dezembro ou no grupo [infoPerAnt] deste evento referente ao período de apuração de “janeiro”, com a indicação do código [J] no campo {tpAcConv} e o campo {perRef} preenchido com [XXXX-12]), em rubrica específica (natureza de rubrica 5005 – 13º salário complementar) previamente cadastrada no evento S-1010 com as incidências de 13º para codIncCP, codIncFGTS e codIncIRRF. 19.3. (Excluído) 20.
+é devido, devendo ser lançado no grupo {infoperAnt}, com o campo {tpAcConv} preenchido com [J] –
 
-Empresas optantes pelo Simples Nacional
+Parcelas complementares conhecidas após o fechamento da folha, e com o campo {dsc} preenchido
 
-20.1. Apenas as empresas optantes pelo Simples Nacional com a contribuição previdenciária substituída e não substituída concomitantemente (Código 03 na “Tabela 8 - Classificação Tributária” do eSocial) devem informar no campo indicador de contribuição substituída {indSimples} se a remuneração de cada um dos seus empregados está substituída, parcialmente, totalmente ou se não há substituição da contribuição patronal. 20.2. No caso de remuneração informada no grupo {infoPerAnt}, o eSocial verifica a classificação tributária vigente no período de apuração deste evento. Por exemplo, caso o declarante tenha classificação tributária [01, 02 ou 99] no período de apuração do evento e o {perRef} do grupo {infoPerAnt} abranger período em que a classificação tributária era [03], o campo {indSimples} não deve ser informado.
+com “Saldo de banco de horas” ou “Comissões apuradas em período superior a um mês”,
+
+respectivamente. O campo {perRef} deve ser preenchido com o último mês trabalhado antes de
+
+iniciado o afastamento.
+
+19. Declaração da folha de pagamento do 13º salário
+
+19.1. O declarante deve informar a folha do 13º salário (folha anual, formato AAAA),
+
+obrigatoriamente, no mês de dezembro, com o valor total do 13º salário e o valor do desconto do
+
+adiantamento de 13º salário. O adiantamento de 13º salário deve ser realizado até novembro e
+
+informado em rubrica específica na folha mensal (AAAA-MM), referente ao mês em que o
+
+adiantamento for pago.
+
+Exemplo:
+
+Um trabalhador recebeu R$ 5.600,00 de salário mensal em novembro e houve pagamento de adiantamento do 13º salário no valor de R$ 2.800,00. Em dezembro, o trabalhador recebeu R$ 6.000,00 de salário e houve o pagamento do restante do 13º salário no valor de R$ 3.200,00. Folha de novembro Rubrica com natureza "5504 – 13º salário – adiantamento" igual a R$ 2.800,00 (somente com incidência de FGTS) Folha anual (13º salário) Rubrica com natureza “5001 – 13º salário” igual a R$ 6.000,00 (com incidência de Imposto de Renda, FGTS e Contribuição Previdenciária) Rubrica com natureza “9214 – 13º salário – desconto de adiantamento” igual a R$ 2.800,00 (somente com incidência de FGTS) Nesse caso, o recolhimento do FGTS é apurado na competência dezembro, relativo ao 13º salário, pela diferença entre as rubricas de natureza "5001" e "9214", quando houver (no exemplo, sobre o valor de R$ 3.200,00).
+
+|  |  |  |  | FGTS |  |
+| --- | --- | --- | --- | --- | --- |
+| FOLHA | RUBRICA | VALOR | INCIDÊNCIA | Base de | Competência de |
+|  |  |  |  | Cálculo | recolhimento |
+
+149
+
+| Novembro | 5504 – 13º Salário – | 2.800,00 | FGTS | 2.800,00 | 11/AAAA |
+| --- | --- | --- | --- | --- | --- |
+| (AAAA-11) | adiantamento |  |  |  |  |
+|  | 5001 – 13º Salário | 6.000,00 | IRRF, FGTS e |  |  |
+| 13º salário |  |  | CP |  |  |
+| (AAAA) | 9214 – 13º – |  |  | 3.200,00 | 12/AAAA |
+|  | desconto de | 2.800,00 | FGTS |  |  |
+|  | adiantamento |  |  |  |  |
+
+* Na folha mensal de dezembro não há informação relativa ao 13º salário
+
+19.2. Ressalte-se que o FGTS, ao contrário da contribuição previdenciária e imposto de renda retido
+
+na fonte, incide sobre a parcela do adiantamento do 13º salário no mês em que for paga. Por exemplo,
+
+um adiantamento feito em novembro tem incidência de FGTS, mas não de contribuição previdenciária
+
+ou IRRF. Assim, o FGTS incidente sobre a folha do 13º salário é calculado apenas sobre a diferença
+
+entre o valor da gratificação natalina e a primeira parcela (no exemplo, o adiantamento feito em
+
+novembro). Caso haja ajustes de 13º salário decorrentes do recebimento de remuneração variável
+
+(comissões sobre vendas, por exemplo), o complemento deve ser pago até o dia 10 de janeiro e
+
+informado na folha mensal da respectiva competência (dezembro ou no grupo [infoPerAnt] deste
+
+evento referente ao período de apuração de “janeiro”, com a indicação do código [J] no campo
+
+{tpAcConv} e o campo {perRef} preenchido com [XXXX-12]), em rubrica específica (natureza de rubrica
+
+5005 – 13º salário complementar) previamente cadastrada no evento S-1010 com as incidências de
+
+13º para codIncCP, codIncFGTS e codIncIRRF.
+
+19.3. (Excluído)
+
+20. Empresas optantes pelo Simples Nacional
+
+20.1. Apenas as empresas optantes pelo Simples Nacional com a contribuição previdenciária
+
+substituída e não substituída concomitantemente (Código 03 na “Tabela 8 - Classificação Tributária”
+
+do eSocial) devem informar no campo indicador de contribuição substituída {indSimples} se a
+
+remuneração de cada um dos seus empregados está substituída, parcialmente, totalmente ou se não
+
+há substituição da contribuição patronal.
+
+20.2. No caso de remuneração informada no grupo {infoPerAnt}, o eSocial verifica a classificação
+
+tributária vigente no período de apuração deste evento. Por exemplo, caso o declarante tenha
+
+classificação tributária [01, 02 ou 99] no período de apuração do evento e o {perRef} do grupo
+
+{infoPerAnt} abranger período em que a classificação tributária era [03], o campo {indSimples} não
+
+deve ser informado.
 
 150
 
-21.
+21. Declaração de serviço prestado no exterior
 
-Declaração de serviço prestado no exterior
+21.1. O empregado transferido para prestar serviços no exterior, nos termos da Lei nº 7.064, de
 
-21.1. O empregado transferido para prestar serviços no exterior, nos termos da Lei nº 7.064, de 1982, pode, no todo ou em parte, ter sua remuneração paga no exterior, em moeda estrangeira. Todavia, mesmo que a remuneração seja integralmente paga no exterior, o declarante deve obrigatoriamente convertê-la em moeda nacional, e informá-la neste evento, em harmonia com as informações prestadas nos eventos S-1010 e S-1020, conforme adiante demonstrado: Evento
+1982, pode, no todo ou em parte, ter sua remuneração paga no exterior, em moeda estrangeira.
 
-Recebe Exterior
+Todavia, mesmo que a remuneração seja integralmente paga no exterior, o declarante deve
 
-apenas
+obrigatoriamente convertê-la em moeda nacional, e informá-la neste evento, em harmonia com as
 
-no Recebe apenas no Brasil Recebe no Brasil e no Exterior
+informações prestadas nos eventos S-1010 e S-1020, conforme adiante demonstrado:
 
-Folha Normal (remuneração Rubrica informativa Folha normal recebida no Brasil) Evento Natureza 9906 da (remuneração recebida Rubrica Informativa Natureza S-1200 Tabela 3 (remuneração no Brasil) 9906 da Tabela 3 (remuneração recebida no exterior) recebida no exterior) Informar lotação Informar lotação Informar lotação tributária Evento tributária - código 90 tributária - código 90 código 90 (Tabela 10) e FPAS S-1020 (Tabela 10) e FPAS 590 (Tabela 10) e FPAS 590 590 (Tabela 4) (Tabela 4) (Tabela 4) 22. Contratação de Microempreendedor individual - MEI 22.1. Na contratação de MEI, quando esse prestar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos, a pessoas jurídicas, o contratante deve identificá-lo na categoria 741 da “Tabela 1 – Categoria de Trabalhadores” do eSocial. Nesse caso, o MEI deve ser tratado como contribuinte individual, sem sofrer, no entanto, a retenção da contribuição previdenciária devida por esta espécie de segurado. Além disso, ele deve ser identificado pelo CPF. Essa informação deve ser prestada, inclusive pelas empresas com tributação previdenciária substituída. O valor da contribuição previdenciária patronal, quando devida, é apurado automaticamente pelo eSocial e totalizado no correspondente evento S-5011. 22.2. Na contratação de MEI que não se enquadre no item 22.1 acima o contratante nada informa no eSocial, pois nesse caso o MEI é considerado como pessoa jurídica. 23.
+| Evento | Recebe apenas no | Recebe apenas no Brasil | Recebe no Brasil e no Exterior |
+| --- | --- | --- | --- |
+|  | Exterior |  |  |
+|  |  |  | Folha Normal (remuneração |
+|  | Rubrica informativa - |  |  |
+|  |  | Folha normal | recebida no Brasil) |
+| Evento | Natureza 9906 da |  |  |
+|  |  | (remuneração recebida | Rubrica Informativa Natureza |
+| S-1200 | Tabela 3 (remuneração |  |  |
+|  |  | no Brasil) | 9906 da Tabela 3 (remuneração |
+|  | recebida no exterior) |  |  |
+|  |  |  | recebida no exterior) |
+|  | Informar lotação | Informar lotação |  |
+|  |  |  | Informar lotação tributária - |
+| Evento | tributária - código 90 | tributária - código 90 |  |
+|  |  |  | código 90 (Tabela 10) e FPAS |
+| S-1020 | (Tabela 10) e FPAS 590 | (Tabela 10) e FPAS 590 |  |
+|  |  |  | 590 (Tabela 4) |
+|  | (Tabela 4) | (Tabela 4) |  |
 
-Declaração de valores devidos a contribuintes individuais
+22. Contratação de Microempreendedor individual - MEI
 
-23.1. Para o envio de remuneração dos contribuintes individuais classificados nas categorias (701, 711, 712, 741, 751, 781, 903 e 904) o envio prévio do evento S-2300 (TSVE – Início) não é obrigatório. Nesse caso, são exigidas, no próprio evento S-1200, informações complementares, cadastrais e contratuais, respectivamente nos grupos [infoComplem] e [infoComplCont]. No caso de contribuinte individual contratado por segurado especial, não deve ser enviado o evento S-2300, devendo as informações serem prestadas apenas no evento S-1200, para possibilitar a informação do campo {qtdDiasTrab}. 151
+22.1. Na contratação de MEI, quando esse prestar serviços de hidráulica, eletricidade, pintura,
+
+alvenaria, carpintaria e de manutenção ou reparo de veículos, a pessoas jurídicas, o contratante deve
+
+identificá-lo na categoria 741 da “Tabela 1 – Categoria de Trabalhadores” do eSocial. Nesse caso, o
+
+MEI deve ser tratado como contribuinte individual, sem sofrer, no entanto, a retenção da contribuição
+
+previdenciária devida por esta espécie de segurado. Além disso, ele deve ser identificado pelo CPF.
+
+Essa informação deve ser prestada, inclusive pelas empresas com tributação previdenciária
+
+substituída. O valor da contribuição previdenciária patronal, quando devida, é apurado
+
+automaticamente pelo eSocial e totalizado no correspondente evento S-5011.
+
+22.2. Na contratação de MEI que não se enquadre no item 22.1 acima o contratante nada informa
+
+no eSocial, pois nesse caso o MEI é considerado como pessoa jurídica.
+
+23. Declaração de valores devidos a contribuintes individuais
+
+23.1. Para o envio de remuneração dos contribuintes individuais classificados nas categorias (701,
+
+711, 712, 741, 751, 781, 903 e 904) o envio prévio do evento S-2300 (TSVE – Início) não é obrigatório.
+
+Nesse caso, são exigidas, no próprio evento S-1200, informações complementares, cadastrais e
+
+contratuais, respectivamente nos grupos [infoComplem] e [infoComplCont]. No caso de contribuinte
+
+individual contratado por segurado especial, não deve ser enviado o evento S-2300, devendo as
+
+informações serem prestadas apenas no evento S-1200, para possibilitar a informação do campo
+
+{qtdDiasTrab}.
+
+151
 
 23.2. As informações cadastrais são aproveitadas caso haja, para o trabalhador, o registro de um outro vínculo qualquer (S-2200 ou S-2300). Portanto, o preenchimento do grupo [infoComplem] é vedado para o trabalhador que já possua qualquer vínculo ativo no RET e opcional para os trabalhadores que constam no RET, mas não estão mais ativos. Em todos esses casos, o grupo [infoComplCont] é de preenchimento obrigatório. 23.3. O proprietário ou dono de obra de construção civil, quando pessoa física, deve informar os valores das remunerações devidas aos contribuintes individuais contratados para executarem serviços relacionados à edificação da obra. Mesmo com essa informação, o eSocial não calcula retenção de contribuição previdenciária do trabalhador, sendo calculada a contribuição previdenciária patronal. Para que essa informação seja prestada, é necessário que o CNO tenha sido informado no evento S-1005 desse declarante pessoa física. 24.
 
@@ -3344,13 +3891,69 @@ transportador autônomo 25.1. As contribuições para SEST/SENAT devem ser calcu
 
 152
 
-A configuração da folha de pagamento do transportador de carga fica assim: Rubrica Tp Descrição IncCP IncIRRF IncFGTS Valor X 1 Frete Remun CP 11 701 00 2.000,00 XX 1 Frete Remun IRRF 00 11 00 1.000,00 XXX 1 Frete Remun 00 701 00 7.000,00 Y 2 Desc CP 31 41 00 220,00 YY 2 Desc Sest 34 09 00 30,00 YYY 2 Desc Senat 35 09 00 20,00 A configuração da folha de pagamento do transportador de passageiros fica assim: Rubrica Tp Descrição IncCP IncIRRF IncFGTS Valor X 1 Frete Remun CP 11 701 00 2.000,00 XX 1 Frete Remun IRRF 00 11 00 6.000,00 XXX 1 Frete Remun 00 701 00 2.000,00 Y 2 Desc CP 31 41 00 220,00 YY 2 Desc Sest 34 09 00 30,00 YYY 2 Desc Senat 35 09 00 20,00 26. Declaração de remuneração devida a exercente de mandato sindical 26.1. Este evento deve ser enviado pelo responsável direto pelo pagamento de remuneração ao dirigente sindical, que pode ser exclusivamente o declarante do vínculo de origem ou a entidade sindical ou ainda a responsabilidade pode partilhada entre ambos. 26.2. No caso de trabalhador/servidor afastado para exercício de mandato sindical, com pagamento de remuneração realizado diretamente pela entidade sindical:
+A configuração da folha de pagamento do transportador de carga fica assim:
 
-a) o declarante do vínculo de origem deve enviar o evento S-2230, com o código 24 da Tabela 18 do eSocial e com o campo {infOnusRemun} preenchido com [2] – “Apenas do sindicato"; e enviar o evento S-1200 quando houver dias trabalhados no mês do afastamento e nos meses em que porventura houver, a seu ônus, pagamento de remuneração ao trabalhador. Após o encerramento do mandato sindical, deve enviar o evento S-2230 para informar a data do término do afastamento;
+| Rubrica | Tp Descrição | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- |
+| X | 1 Frete Remun CP | 11 | 701 | 00 | 2.000,00 |
+| XX | 1 Frete Remun IRRF | 00 | 11 | 00 | 1.000,00 |
+| XXX | 1 Frete Remun | 00 | 701 | 00 | 7.000,00 |
+| Y | 2 Desc CP | 31 | 41 | 00 | 220,00 |
+| YY | 2 Desc Sest | 34 | 09 | 00 | 30,00 |
+| YYY | 2 Desc Senat | 35 | 09 | 00 | 20,00 |
 
-b) a entidade sindical deve enviar o evento S-2300 com a informação da data do início do exercício do mandato e o evento S-1200 relativo a cada uma das competências enquanto durar o afastamento. No mês em que terminar o afastamento, a entidade sindical deve enviar o evento S-2399, com a informação da data do término do mandato sindical. 26.3. No caso de trabalhador/servidor afastado para exercício de mandato sindical, com pagamento feito pelo declarante de origem, com ou sem reembolso pela entidade sindical:
+A configuração da folha de pagamento do transportador de passageiros fica assim:
 
-a) o declarante do vínculo de origem deve enviar o evento S-2230, com o código 24 da Tabela 18 do eSocial e com o campo {infOnusRemun} preenchido com [1] – “Apenas do empregador"; e enviar o evento S-1200 nos meses em que durar o afastamento para o exercício do mandato. Após o 153
+| Rubrica | Tp Descrição | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- |
+| X | 1 Frete Remun CP | 11 | 701 | 00 | 2.000,00 |
+| XX | 1 Frete Remun IRRF | 00 | 11 | 00 | 6.000,00 |
+| XXX | 1 Frete Remun | 00 | 701 | 00 | 2.000,00 |
+| Y | 2 Desc CP | 31 | 41 | 00 | 220,00 |
+| YY | 2 Desc Sest | 34 | 09 | 00 | 30,00 |
+| YYY | 2 Desc Senat | 35 | 09 | 00 | 20,00 |
+
+26. Declaração de remuneração devida a exercente de mandato sindical
+
+26.1. Este evento deve ser enviado pelo responsável direto pelo pagamento de remuneração ao
+
+dirigente sindical, que pode ser exclusivamente o declarante do vínculo de origem ou a entidade
+
+sindical ou ainda a responsabilidade pode partilhada entre ambos.
+
+26.2. No caso de trabalhador/servidor afastado para exercício de mandato sindical, com pagamento
+
+de remuneração realizado diretamente pela entidade sindical:
+
+a) o declarante do vínculo de origem deve enviar o evento S-2230, com o código 24 da Tabela
+
+18 do eSocial e com o campo {infOnusRemun} preenchido com [2] – “Apenas do sindicato"; e enviar o
+
+evento S-1200 quando houver dias trabalhados no mês do afastamento e nos meses em que
+
+porventura houver, a seu ônus, pagamento de remuneração ao trabalhador. Após o encerramento do
+
+mandato sindical, deve enviar o evento S-2230 para informar a data do término do afastamento;
+
+b) a entidade sindical deve enviar o evento S-2300 com a informação da data do início do
+
+exercício do mandato e o evento S-1200 relativo a cada uma das competências enquanto durar o
+
+afastamento. No mês em que terminar o afastamento, a entidade sindical deve enviar o evento S-2399,
+
+com a informação da data do término do mandato sindical.
+
+26.3. No caso de trabalhador/servidor afastado para exercício de mandato sindical, com pagamento
+
+feito pelo declarante de origem, com ou sem reembolso pela entidade sindical:
+
+a) o declarante do vínculo de origem deve enviar o evento S-2230, com o código 24 da Tabela
+
+18 do eSocial e com o campo {infOnusRemun} preenchido com [1] – “Apenas do empregador"; e enviar
+
+o evento S-1200 nos meses em que durar o afastamento para o exercício do mandato. Após o
+
+153
 
 encerramento do mandato sindical, deve enviar o evento S-2230 para informar a data do término do afastamento;
 
@@ -3370,109 +3973,254 @@ Declaração de pagamento a Ministro de confissão religiosa
 
 27.1. Quando o Ministro de confissão religiosa receber retribuição por tarefa ele deve ser cadastrado na categoria [701] – “Contribuinte individual - Autônomo em geral, exceto se enquadrado 154
 
-em uma das demais categorias de contribuinte individual” e não na categoria [781] – “Ministro de confissão religiosa ou membro de vida consagrada, de congregação ou de ordem religiosa”, que é reservada apenas para aquele que, em face do seu mister religioso ou para sua subsistência, recebe valor fornecido em condições que independam da natureza e da quantidade do trabalho executado. 27.2. A entidade religiosa que remunerar ministro de confissão religiosa deve diferenciar, por meio de rubricas específicas, os valores que integram a base de cálculo da contribuição (quando a remuneração paga depender da quantidade de trabalho) daqueles que são isentos (quando a remuneração é paga em face de seu mister religioso ou para a sua subsistência). 28.
+em uma das demais categorias de contribuinte individual” e não na categoria [781] – “Ministro de
 
-Declaração de remuneração devida a trabalhador estrangeiro vinculado a Regime de
+confissão religiosa ou membro de vida consagrada, de congregação ou de ordem religiosa”, que é
 
-Previdência do país de origem 28.1. O declarante que mantiver trabalhador estrangeiro vinculado a regime de previdência no país de origem com acordo internacional de previdência com o Brasil deve criar uma lotação tributária tipo [91] – “Atividades desenvolvidas por trabalhador estrangeiro vinculado a Regime de Previdência Social Estrangeiro”. Esta hipótese deve ser utilizada apenas no período em que o trabalhador mantém o recolhimento das contribuições no país de origem. Nesse caso, a remuneração paga aos empregados estrangeiros informados no referido tipo de lotação não compõe a base de cálculo da contribuição previdenciária do segurado empregado, nem tampouco da empresa. 29.
+reservada apenas para aquele que, em face do seu mister religioso ou para sua subsistência, recebe
 
-Exemplo de relação S-1200 x S-1210
+valor fornecido em condições que independam da natureza e da quantidade do trabalho executado.
 
-29.1. Exemplos de informações a serem prestadas nos eventos S-1200 e S-1210 (os valores de IRRF são fictícios e não foram apurados conforme a tabela progressiva). É possível que outras formas de demonstração possam ser utilizadas desde que a soma dos valores finais, das bases de incidências e dos descontos, sejam os mesmos aqui descritos: 1) Salário de 03/2019 pago em 02/04/2019; férias com início em 08/04/2019 e término 07/05/2019; pagamento total das férias em 06/04/2019; salário de 04/2019 pago em 05/05/2019 e salário de 05/2019 pago em 05/06/2019. S-1200 (perApur: 2019-03) ideDmDev 3331 RemunPerApur codRubr v001 vrRubr 3000.00 codRubr d400 vrRubr 330.00 codRubr d301 vrRubr 57.45
+27.2. A entidade religiosa que remunerar ministro de confissão religiosa deve diferenciar, por meio
 
-(Folha de pagamento de março) Salário (vencimento) codInc CP = 11 / IRRF = 11 / FGTS = 11 Desconto de CP (desconto) codInc CP = 31 / IRRF = 41 / FGTS = 00 Desconto de IR (desconto) codInc CP = 00 / IRRF = 31 / FGTS = 00
+de rubricas específicas, os valores que integram a base de cálculo da contribuição (quando a
+
+remuneração paga depender da quantidade de trabalho) daqueles que são isentos (quando a
+
+remuneração é paga em face de seu mister religioso ou para a sua subsistência).
+
+28. Declaração de remuneração devida a trabalhador estrangeiro vinculado a Regime de
+
+Previdência do país de origem
+
+28.1. O declarante que mantiver trabalhador estrangeiro vinculado a regime de previdência no país
+
+de origem com acordo internacional de previdência com o Brasil deve criar uma lotação tributária
+
+tipo [91] – “Atividades desenvolvidas por trabalhador estrangeiro vinculado a Regime de Previdência
+
+Social Estrangeiro”. Esta hipótese deve ser utilizada apenas no período em que o trabalhador mantém
+
+o recolhimento das contribuições no país de origem. Nesse caso, a remuneração paga aos
+
+empregados estrangeiros informados no referido tipo de lotação não compõe a base de cálculo da
+
+contribuição previdenciária do segurado empregado, nem tampouco da empresa.
+
+29. Exemplo de relação S-1200 x S-1210
+
+29.1. Exemplos de informações a serem prestadas nos eventos S-1200 e S-1210 (os valores de IRRF
+
+são fictícios e não foram apurados conforme a tabela progressiva). É possível que outras formas de
+
+demonstração possam ser utilizadas desde que a soma dos valores finais, das bases de incidências e
+
+dos descontos, sejam os mesmos aqui descritos:
+
+1) Salário de 03/2019 pago em 02/04/2019; férias com início em 08/04/2019 e término 07/05/2019;
+
+pagamento total das férias em 06/04/2019; salário de 04/2019 pago em 05/05/2019 e salário de
+
+05/2019 pago em 05/06/2019.
+
+|  | S-1200 (perApur: 2019-03) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev 3331 (Folha de pagamento de março) RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+|  | vrRubr |  |  | 3000.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |
+| codRubr d400 Desconto de CP (desconto) vrRubr 330.00 codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d301 |  |  | Desconto de IR (desconto) |  |
+|  | vrRubr |  |  | 57.45 |  |  | codInc CP = 00 / IRRF = 31 / FGTS = 00 |  |
 
 155
 
-S-1200 (perApur: 2019-04) ideDmDev 4441 RemunPerApur codRubr v100 vrRubr 3000.00 codRubr v103 vrRubr 1000.00 codRubr d201 VrRubr 440,00 codRubr d300 vrRubr 179.20
+|  | S-1200 (perApur: 2019-04) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev 4441 (Antecipação de férias) RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v100 |  |  | Antecipação de férias (vencimento) |  |
+|  | vrRubr |  |  | 3000.00 |  |  | codInc CP = 00 / IRRF = 13 / FGTS = 00 |  |
+| codRubr v103 Antecipação de terço de férias (venc) vrRubr 1000.00 codInc CP = 00 / IRRF = 13 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d201 |  |  | Provisão de CP (desconto) |  |
+|  | VrRubr |  |  | 440,00 |  |  | codInc CP = 00 / IRRF = 43 / FGTS = 00 |  |
+| codRubr d300 Desconto de IR férias (desconto) vrRubr 179.20 codInc CP = 00 / IRRF = 33 / FGTS = 00 |  |  |  |  |  |  |  |  |
+| ideDmDev 4442 (Folha de pagamento de abril) remunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+|  | vrRubr |  |  | 700.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |
+| codRubr v010 Férias no mês (vencimento) vrRubr 2300.00 codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v020 |  |  | Terço de férias no mês (vencimento) |  |
+|  | vrRubr |  |  | 766.67 |  |  | codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |
+| codRubr d011 Adiantamento férias (desconto) vrRubr 2550.13 codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d200 |  |  | Desconto de provisão CP férias 04/2019 |  |
+|  | vrRubr |  |  | 337.34 |  |  | codInc CP = 31 / IRRF = 9 / FGTS = 00 |  |
+| codRubr d400 Desconto de CP (desconto) vrRubr 76.99 codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d309 |  |  | Desconto de provisão IR 04/2019 |  |
+|  | vrRubr |  |  | 179.20 |  |  | codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |
 
-ideDmDev remunPerApur codRubr vrRubr codRubr vrRubr codRubr vrRubr codRubr vrRubr codRubr vrRubr codRubr vrRubr codRubr vrRubr
+|  | S-1210 (perApur: 2019-04) |  |
+| --- | --- | --- |
+| infoPgto dtPgto 2019-04-02 tpPgto 1 perRef 2019-03 ideDmDev 3331 vrLiq 2612.55 infoPgto dtPgto 2019-04-06 tpPgto 1 perRef 2019-04 ideDmDev 4441 vrLiq 3380.80 |  |  |
 
-(Antecipação de férias) Antecipação de férias (vencimento) codInc CP = 00 / IRRF = 13 / FGTS = 00 Antecipação de terço de férias (venc) codInc CP = 00 / IRRF = 13 / FGTS = 00 Provisão de CP (desconto) codInc CP = 00 / IRRF = 43 / FGTS = 00 Desconto de IR férias (desconto) codInc CP = 00 / IRRF = 33 / FGTS = 00
+|  | S-1200 (perApur: 2019-05) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev 5551 (Folha de pagamento de maio) remunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+|  | vrRubr |  |  | 2300.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |
+| codRubr v010 Férias no mês (vencimento) vrRubr 700.00 codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v020 |  |  | Terço de férias no mês (vencimento) |  |
+|  | vrRubr |  |  | 233.33 |  |  | codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |
+| codRubr d011 Adiantamento férias (desconto) vrRubr 830.67 codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d200 |  |  | Desconto de provisão CP férias 05/2019 |  |
+|  | vrRubr |  |  | 102.66 |  |  | codInc CP = 31 / IRRF = 9 / FGTS = 00 |  |
+| codRubr d400 Desconto de CP (desconto) vrRubr 253,00 codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d301 |  |  | Desconto de IR (desconto) |  |
+|  | vrRubr |  |  | 10.73 |  |  | codInc CP = 00 / IRRF = 31 / FGTS = 00 |  |
 
-4442
+|  | S-1210 (perApur: 2019-05) |  |  |
+| --- | --- | --- | --- |
+| dtPgto tpPgto 1 perRef 2019-04 ideDmDev 4442 vrLiq 623.01 |  | 2019-05-05 |  |
 
-(Folha de pagamento de abril)
+156
 
-v001 700.00 v010 2300.00 v020 766.67 d011 2550.13 d200 337.34 d400 76.99 d309 179.20
+|  | S-1210 (perApur: 2019-06) |  |  |
+| --- | --- | --- | --- |
+| dtPgto tpPgto 1 perRef 2019-05 ideDmDev 5551 vrLiq 2036.27 |  | 2019-06-05 |  |
 
-Salário (vencimento) codInc CP = 11 / IRRF = 11 / FGTS = 11 Férias no mês (vencimento) codInc CP = 11 / IRRF = 9 / FGTS = 11 Terço de férias no mês (vencimento) codInc CP = 11 / IRRF = 9 / FGTS = 11 Adiantamento férias (desconto) codInc CP = 00 / IRRF = 9 / FGTS = 00 Desconto de provisão CP férias 04/2019 codInc CP = 31 / IRRF = 9 / FGTS = 00 Desconto de CP (desconto) codInc CP = 31 / IRRF = 41 / FGTS = 00 Desconto de provisão IR 04/2019 codInc CP = 00 / IRRF = 9 / FGTS = 00
+2) Salário de 02/2019, pago em 05/03/2019; salário de 03/2019 pago em 02/04/2019; férias com início
 
-S-1200 (perApur: 2019-05) ideDmDev 5551 remunPerApur codRubr v001 vrRubr 2300.00 codRubr v010 vrRubr 700.00 codRubr v020 vrRubr 233.33 codRubr d011 vrRubr 830.67 codRubr d200 vrRubr 102.66 codRubr d400 vrRubr 253,00 codRubr d301 vrRubr 10.73
+em 01/04/2019 e término 30/04/2019; pagamento total das férias em 30/03/2019.
 
-(Folha de pagamento de maio) Salário (vencimento) codInc CP = 11 / IRRF = 11 / FGTS = 11 Férias no mês (vencimento) codInc CP = 11 / IRRF = 9 / FGTS = 11 Terço de férias no mês (vencimento) codInc CP = 11 / IRRF = 9 / FGTS = 11 Adiantamento férias (desconto) codInc CP = 00 / IRRF = 9 / FGTS = 00 Desconto de provisão CP férias 05/2019 codInc CP = 31 / IRRF = 9 / FGTS = 00 Desconto de CP (desconto) codInc CP = 31 / IRRF = 41 / FGTS = 00 Desconto de IR (desconto) codInc CP = 00 / IRRF = 31 / FGTS = 00 156
+|  | S-1200 (perApur: 2019-02) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev |  |  | 2221 |  |  | (Folha de pagamento de fevereiro) |  |  |
+| RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+|  | vrRubr |  |  | 3000.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |
+| codRubr |  |  | d400 |  |  | Desconto de CP (desconto) |  |  |
+| vrRubr |  |  | 330.00 |  |  | codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |
+|  | codRubr |  |  | d301 |  |  | Desconto de IR (desconto) |  |
+|  | vrRubr |  |  | 57.45 |  |  | codInc CP = 00 / IRRF = 31 / FGTS = 00 |  |
 
-S-1210 (perApur: 2019-04) infoPgto dtPgto 2019-04-02 tpPgto 1 perRef 2019-03 ideDmDev 3331 vrLiq 2612.55 infoPgto dtPgto 2019-04-06 tpPgto 1 perRef 2019-04 ideDmDev 4441 vrLiq 3380.80
+|  | S-1200 (perApur: 2019-03) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev |  |  | 3331 |  |  | (Folha de pagamento de março) |  |  |
+| RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+| vrRubr |  |  | 3000.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |  |
+| codRubr |  |  | d400 |  |  | Desconto de CP (desconto) |  |  |
+| vrRubr |  |  | 330.00 |  |  | codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |
+|  | codRubr |  |  | d301 |  |  | Desconto de IR (desconto) |  |
+|  | vrRubr |  |  | 57.45 |  |  | codInc CP = 00 / IRRF = 31 / FGTS = 00 |  |
+| ideDmDev |  |  | 3332 |  |  | (Antecipação de férias) |  |  |
+| RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v100 |  |  | Antecipação de férias (vencimento) |  |
+|  | vrRubr |  |  | 3000.00 |  |  | codInc CP = 00 / IRRF = 13 / FGTS = 00 |  |
+| codRubr |  |  | v103 |  |  | Antecipação de terço de férias (venc) |  |  |
+| vrRubr |  |  | 1000.00 |  |  | codInc CP = 00 / IRRF = 13 / FGTS = 00 |  |  |
+|  | codRubr |  |  | d201 |  |  | Provisão de CP (desconto) |  |
+|  | VrRubr |  |  | 440.00 |  |  | codInc CP = 00 / IRRF = 43 / FGTS = 00 |  |
+| codRubr |  |  | d300 |  |  | Desconto de IR férias (desconto) |  |  |
+| vrRubr |  |  | 179.20 |  |  | codInc CP = 00 / IRRF = 33 / FGTS = 00 |  |  |
 
-S-1210 (perApur: 2019-05) dtPgto 2019-05-05 tpPgto 1 perRef 2019-04 ideDmDev 4442 vrLiq 623.01
+|  | S-1210 (perApur: 2019-03) |  |  |
+| --- | --- | --- | --- |
+| infoPgto |  |  |  |
+| dtPgto |  | 05/03/2019 |  |
+| tpPgto |  | 1 |  |
+| perRef |  | 2019-02 |  |
+| ideDmDev |  | 2221 |  |
+| vrLiq |  | 2612.55 |  |
+| infoPgto |  |  |  |
+| dtPgto |  | 30/03/2019 |  |
+| tpPgto |  | 1 |  |
+| perRef |  | 2019-03 |  |
+| ideDmDev |  | 3332 |  |
+| vrLiq |  | 3380.80 |  |
 
-S-1210 (perApur: 2019-06) dtPgto 2019-06-05 tpPgto 1 perRef 2019-05 ideDmDev 5551 vrLiq 2036.27
+|  | S-1200 (perApur: 2019-04) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev |  |  | 4441 |  |  | (Folha de pagamento de abril) |  |  |
+| RemunPerApur |  |  |  |  |  |  |  |  |
+| codRubr |  |  | v010 |  |  | Férias no mês (vencimento) |  |  |
+| vrRubr |  |  | 3000.00 |  |  | codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |  |
+|  | codRubr |  |  | v020 |  |  | Terço de férias no mês (vencimento) |  |
 
-2) Salário de 02/2019, pago em 05/03/2019; salário de 03/2019 pago em 02/04/2019; férias com início em 01/04/2019 e término 30/04/2019; pagamento total das férias em 30/03/2019. S-1200 (perApur: 2019-02) ideDmDev 2221 (Folha de pagamento de fevereiro) RemunPerApur codRubr v001 Salário (vencimento) vrRubr 3000.00 codInc CP = 11 / IRRF = 11 / FGTS = 11 codRubr d400 Desconto de CP (desconto) vrRubr 330.00 codInc CP = 31 / IRRF = 41 / FGTS = 00 codRubr d301 Desconto de IR (desconto) vrRubr 57.45 codInc CP = 00 / IRRF = 31 / FGTS = 00 S-1200 (perApur: 2019-03) ideDmDev 3331 (Folha de pagamento de março) RemunPerApur codRubr v001 Salário (vencimento)
+|  | S-1210 (perApur: 2019-04) |  |  |
+| --- | --- | --- | --- |
+| infoPgto |  |  |  |
+| dtPgto |  | 02/04/2019 |  |
+| tpPgto |  | 1 |  |
+| perRef |  | 2019-03 |  |
+| ideDmDev |  | 3331 |  |
 
-S-1210 (perApur: 2019-03) infoPgto dtPgto 05/03/2019 tpPgto 1
+157
 
-vrRubr
+|  | vrRubr |  |  | 1000.00 |  |  | codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| codRubr |  |  | d011 |  |  | Adiantamento férias (desconto) |  |  |
+| vrRubr |  |  | 3380.80 |  |  | codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |  |
+|  | codRubr |  |  | d200 |  |  | Desconto de provisão CP férias 04/2019 |  |
+|  | vrRubr |  |  | 440.00 |  |  | codInc CP = 31 / IRRF = 9 / FGTS = 00 |  |
+| codRubr |  |  | d309 |  |  | Desconto de provisão IR 04/2019 |  |  |
+| vrRubr |  |  | 179.20 |  |  | codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |  |
 
-3000.00 codInc CP = 11 / IRRF = 11 / FGTS = 11
+| vrLiq | 2612.55 |
+| --- | --- |
 
-perRef
+Observação: em razão de não ter havido pagamento no mês de 05/2019, o evento S-1210 relativo a
 
-codRubr
+esse período de apuração (05/2019) não é enviado. É possível que em determinado período de
 
-d400
+apuração não seja necessário enviar o S-1210, desde que não exista remuneração declarada no eSocial,
 
-Desconto de CP (desconto)
+paga dentro do período de apuração em questão, conforme consta no item 1.10 do evento S-1210.
 
-ideDmDev 2221
+30. Indicativo de guia (indGuia)
 
-vrRubr
+30.1. Esse campo é destinado a ser informado apenas por empregadores pessoas físicas, que
 
-330.00
+recolhem por meio de DAE nas seguintes situações:
 
-codInc CP = 31 / IRRF = 41 / FGTS = 00
+a) caso seja empregador doméstico, somente deve ser preenchido se gerado pelo Simplificado
 
-vrLiq
+doméstico e pelo APP doméstico; e
 
-2612.55
+b) caso seja segurado especial, sempre deve ser preenchido.
 
-codRubr vrRubr
+30.2. O objetivo desse campo é direcionar o tratamento das informações que gerarão apurações
 
-d301 57.45
+autônomas para recolhimento em documentos de arrecadação distintos, quais sejam, DAE ou DARF.
 
-Desconto de IR (desconto) codInc CP = 00 / IRRF = 31 / FGTS = 00
+30.3. Por exemplo, caso o declarante pessoa física seja empregador doméstico e produtor rural
 
-infoPgto dtPgto tpPgto perRef ideDmDev vrLiq
+pessoa física, deve proceder conforme adiante:
 
-30/03/2019 1 2019-03 3332 3380.80
+a) as informações relativas aos empregados domésticos são prestadas no Módulo simplificado,
 
-ideDmDev 3332 RemunPerApur codRubr v100 vrRubr 3000.00 codRubr v103 vrRubr 1000.00 codRubr d201 VrRubr 440.00 codRubr d300 vrRubr 179.20
+com envio do campo {indGuia} preenchido com [1], com fechamento independente, gerando os
 
-(Antecipação de férias) Antecipação de férias (vencimento) codInc CP = 00 / IRRF = 13 / FGTS = 00 Antecipação de terço de férias (venc) codInc CP = 00 / IRRF = 13 / FGTS = 00 Provisão de CP (desconto) codInc CP = 00 / IRRF = 43 / FGTS = 00 Desconto de IR férias (desconto) codInc CP = 00 / IRRF = 33 / FGTS = 00
+valores devidos para recolhimento em DAE;
 
-S-1200 (perApur: 2019-04) ideDmDev 4441 (Folha de pagamento de abril) RemunPerApur codRubr v010 Férias no mês (vencimento) vrRubr 3000.00 codInc CP = 11 / IRRF = 9 / FGTS = 11 codRubr v020 Terço de férias no mês (vencimento) 157
+b) as informações relativas aos empregados rurais são prestadas por meio de WS-Webservice
 
-2019-02
+ou do Web Geral, sem envio do campo {indGuia}, para que sejam apuradas com fechamento
 
-S-1210 (perApur: 2019-04) infoPgto dtPgto 02/04/2019 tpPgto 1 perRef 2019-03 ideDmDev 3331
+independente, para recolhimento em DARF.
 
-vrRubr 1000.00 codInc CP = 11 / IRRF = 9 / FGTS = 11 vrLiq 2612.55 codRubr d011 Adiantamento férias (desconto) vrRubr 3380.80 codInc CP = 00 / IRRF = 9 / FGTS = 00 codRubr d200 Desconto de provisão CP férias 04/2019 vrRubr 440.00 codInc CP = 31 / IRRF = 9 / FGTS = 00 codRubr d309 Desconto de provisão IR 04/2019 vrRubr 179.20 codInc CP = 00 / IRRF = 9 / FGTS = 00 Observação: em razão de não ter havido pagamento no mês de 05/2019, o evento S-1210 relativo a esse período de apuração (05/2019) não é enviado. É possível que em determinado período de apuração não seja necessário enviar o S-1210, desde que não exista remuneração declarada no eSocial, paga dentro do período de apuração em questão, conforme consta no item 1.10 do evento S-1210. 30.
+30.4. Para pessoas jurídicas, esse campo não deve ser informado.
 
-Indicativo de guia (indGuia)
+31. Retificação
 
-30.1. Esse campo é destinado a ser informado apenas por empregadores pessoas físicas, que recolhem por meio de DAE nas seguintes situações:
+31.1. Em regra, a retificação ou exclusão de um evento S-1200 (ou qualquer evento remuneratório)
 
-a) caso seja empregador doméstico, somente deve ser preenchido se gerado pelo Simplificado doméstico e pelo APP doméstico; e
+somente é aceita se não houver evento S-1210 relacionado a qualquer demonstrativo desse evento.
 
-b) caso seja segurado especial, sempre deve ser preenchido. 30.2. O objetivo desse campo é direcionar o tratamento das informações que gerarão apurações autônomas para recolhimento em documentos de arrecadação distintos, quais sejam, DAE ou DARF. 30.3. Por exemplo, caso o declarante pessoa física seja empregador doméstico e produtor rural pessoa física, deve proceder conforme adiante:
+Caso haja evento de pagamento (S-1210) associado, impõe-se excluir previamente o evento S-1210.
 
-a) as informações relativas aos empregados domésticos são prestadas no Módulo simplificado, com envio do campo {indGuia} preenchido com [1], com fechamento independente, gerando os valores devidos para recolhimento em DAE;
+Todavia, a partir do período de apuração 09/2025 é possível a retificação de um evento S-1200 (ou
 
-b) as informações relativas aos empregados rurais são prestadas por meio de WS-Webservice ou do Web Geral, sem envio do campo {indGuia}, para que sejam apuradas com fechamento independente, para recolhimento em DARF. 30.4. Para pessoas jurídicas, esse campo não deve ser informado. 31.
+qualquer evento remuneratório) para acrescentar novo demonstrativo, sem alterar os
 
-Retificação
-
-31.1. Em regra, a retificação ou exclusão de um evento S-1200 (ou qualquer evento remuneratório) somente é aceita se não houver evento S-1210 relacionado a qualquer demonstrativo desse evento. Caso haja evento de pagamento (S-1210) associado, impõe-se excluir previamente o evento S-1210. Todavia, a partir do período de apuração 09/2025 é possível a retificação de um evento S-1200 (ou qualquer evento remuneratório) para acrescentar novo demonstrativo, sem alterar os 158
+158
 
 demonstrativos já enviados, sem a prévia exclusão do correspondente evento S-1210. É possível, também, excluir um demonstrativo em relação ao qual não há S-1210 relacionado. 31.2. Um evento retificador pode modificar qualquer informação prestada em um evento original, exceto CPF do trabalhador e período de apuração. Caso haja necessidade de corrigir uma dessas informações, o evento deve ser excluído e enviado um novo. 31.3. Caso o evento periódico que está sendo retificado/excluído seja relativo a um movimento já encerrado, a retificação/exclusão só é aceita se enviada após o evento S-1298. 31.4. No caso de necessidade de retificação deste evento que resulta na redução da base de cálculo de contribuição previdenciária e do FGTS, deve ser adotado o procedimento do item 15.2.1 do Capítulo I deste MOS. 32.
 
@@ -3510,131 +4258,135 @@ Dirigente sindical – segurado especial
 
 160
 
-36.
+36. Afastamentos em que é devido recolhimento de FGTS
 
-Afastamentos em que é devido recolhimento de FGTS
+36.1. Nos casos de afastamentos em que, embora não seja devido pagamento de salário por parte
 
-36.1. Nos casos de afastamentos em que, embora não seja devido pagamento de salário por parte do empregador, é devido recolhimento de FGTS, deve ser incluído o valor que serve de base para esse recolhimento. É o caso dos afastamentos motivados por: a - acidente ou doença relacionados ao trabalho; b - serviço militar obrigatório; c - licença maternidade, nos casos em que o salário maternidade é pago diretamente pelo INSS. Nesses casos, embora o empregador não tenha de efetuar pagamento dos salários correspondentes aos dias de afastamento, ele tem de informar o valor desses salários em rubrica informativa para fins de apuração da base de cálculo do FGTS. Por exemplo, um empregado com salário de R$ 3.000,00 inicia afastamento para cumprir serviço militar obrigatório de 08/06/2019 a 07/06/2020. Em 01/2020 o empregador reajustou o salário de todos os empregados em 5%. Posteriormente, em 05/08/2021 ele foi dispensado. O empregador deve inserir nos eventos de remuneração as seguintes rubricas de vencimento e informativas: S-1200 – 2019-06: Rubrica X XX
+do empregador, é devido recolhimento de FGTS, deve ser incluído o valor que serve de base para esse
 
-Tp Descrição Salário Salário base do militar obrigatório
+recolhimento. É o caso dos afastamentos motivados por:
 
-Natureza 1000 serviço 9905
+a - acidente ou doença relacionados ao trabalho;
 
-IncCP 11 00
+b - serviço militar obrigatório;
 
-IncIRRF 11 9
+c - licença maternidade, nos casos em que o salário maternidade é pago diretamente pelo INSS.
 
-IncFGTS 11 11
+Nesses casos, embora o empregador não tenha de efetuar pagamento dos salários correspondentes
 
-Valor 700,00 2.300,00
+aos dias de afastamento, ele tem de informar o valor desses salários em rubrica informativa para fins
 
-Natureza 9905
+de apuração da base de cálculo do FGTS. Por exemplo, um empregado com salário de R$ 3.000,00
 
-IncCP 00
+inicia afastamento para cumprir serviço militar obrigatório de 08/06/2019 a 07/06/2020. Em 01/2020
 
-IncIRRF 9
+o empregador reajustou o salário de todos os empregados em 5%. Posteriormente, em 05/08/2021
 
-IncFGTS 11
+ele foi dispensado.
 
-Valor 3.000,00
+O empregador deve inserir nos eventos de remuneração as seguintes rubricas de vencimento e
 
-Natureza serviço 9905
+informativas:
 
-IncCP 00
+S-1200 – 2019-06:
 
-IncIRRF 9
+| Rubrica | Tp Descrição | Natureza | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- | --- |
+| X | Salário | 1000 | 11 | 11 | 11 | 700,00 |
+| XX | Salário base do serviço militar obrigatório | 9905 | 00 | 9 | 11 | 2.300,00 |
 
-IncFGTS 11
+S-1200 – 2019-07 a 2019-12:
 
-Valor 3.150,00
+| Rubrica | Tp Descrição | Natureza | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- | --- |
+| XX | Salário base do serviço militar obrigatório | 9905 | 00 | 9 | 11 | 3.000,00 |
 
-Natureza 1000 serviço 9905
+S-1200 – 2020-01 a 2020-05:
 
-IncCP 11 00
+| Rubrica | Tp Descrição | Natureza | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- | --- |
+| XX | Salário base do serviço militar obrigatório | 9905 | 00 | 9 | 11 | 3.150,00 |
 
-IncIRRF 11 9
+S-1200 – 2020 – 06:
 
-IncFGTS 11 11
+| Rubrica | Tp Descrição | Natureza | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- | --- |
+| X | Salário | 1000 | 11 | 11 | 11 | 2.415,00 |
+| XX | Salário base do serviço militar obrigatório | 9905 | 00 | 9 | 11 | 735,00 |
 
-Valor 2.415,00 735,00
+S-1200 – 2019:
 
-Tp Descrição Natureza 13º salário 5001 Salário base do serviço 9905 militar obrigatório – 13º salário
-
-IncCP 11 00
-
-IncIRRF 11 9
-
-IncFGTS 11 12
-
-Valor 1.250,00 1.750,00
-
-S-1200 – 2019-07 a 2019-12: Rubrica XX
-
-Tp Descrição Salário base do militar obrigatório
-
-serviço
-
-S-1200 – 2020-01 a 2020-05: Rubrica XX
-
-Tp Descrição Salário base do militar obrigatório
-
-S-1200 – 2020 – 06: Rubrica X XX
-
-Tp Descrição Salário Salário base do militar obrigatório
-
-S-1200 – 2019: Rubrica X XX
+| Rubrica | Tp Descrição | Natureza | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- | --- |
+| X | 13º salário | 5001 | 11 | 11 | 11 | 1.250,00 |
+| XX | Salário base do serviço militar obrigatório – 13º salário | 9905 | 00 | 9 | 12 | 1.750,00 |
 
 161
 
-S-1200 – 2020: Rubrica X XX
+S-1200 – 2020:
 
-37.
+| Rubrica | Tp Descrição | Natureza | IncCP | IncIRRF | IncFGTS | Valor |
+| --- | --- | --- | --- | --- | --- | --- |
+| X | 13º salário | 5001 | 11 | 11 | 11 | 1.837,50 |
+| XX | Salário base do serviço militar obrigatório – 13º salário | 9905 | 00 | 9 | 12 | 1.312,50 |
 
-Tp Descrição Natureza 13º salário 5001 Salário base do serviço 9905 militar obrigatório – 13º salário
+37. Estabelecimento ao qual se refere a remuneração do trabalhador
 
-IncCP 11 00
+37.1. Não há vinculação entre a informação do estabelecimento ao qual a remuneração do
 
-IncIRRF 11 9
+empregado faz referência e a que consta como local de trabalho no evento S-2200. Sendo assim, por
 
-IncFGTS 11 12
+exemplo, se um empregado tem como local de trabalho informado no S-2200 o estabelecimento 0001
 
-Valor 1.837,50 1.312,50
+e, em um determinado mês ele trabalhou nos estabelecimentos 0001 e 0002, é possível a informação
 
-Estabelecimento ao qual se refere a remuneração do trabalhador
+neste evento, indicando os valores correspondentes a cada um dos estabelecimentos.
 
-37.1. Não há vinculação entre a informação do estabelecimento ao qual a remuneração do empregado faz referência e a que consta como local de trabalho no evento S-2200. Sendo assim, por exemplo, se um empregado tem como local de trabalho informado no S-2200 o estabelecimento 0001 e, em um determinado mês ele trabalhou nos estabelecimentos 0001 e 0002, é possível a informação neste evento, indicando os valores correspondentes a cada um dos estabelecimentos. 38.
+38. Programa “Crédito do Trabalhador” (eConsignado)
 
-Programa “Crédito do Trabalhador” (eConsignado)
+38.1. A informação de desconto referente à parcela do eConsignado deve ser feita mediante
 
-38.1.
+utilização de rubrica com natureza [9253]. Com esse procedimento, o valor descontado irá constar no
 
-A informação de desconto referente à parcela do eConsignado deve ser feita mediante
+evento S-5003 e será incluído na guia de recolhimento do FGTS Digital.
 
-utilização de rubrica com natureza [9253]. Com esse procedimento, o valor descontado irá constar no evento S-5003 e será incluído na guia de recolhimento do FGTS Digital. 38.2. Com relação à competência de apuração de fevereiro de 2026 em diante, o empregador conseguirá quitar parcelas vencidas do consignado por meio do FGTS Digital. Todavia, havendo retificação na folha para constar valor de parcela superior à já quitada, não será gerada guia para o pagamento dessa diferença. Registre-se que com relação à competência de apuração até janeiro de 2026, não haverá o efeito de inclusão dos valores do eConsignado na guia do FGTS Digital em algumas situações, como por exemplo, quando este evento for:
+38.2. Com relação à competência de apuração de fevereiro de 2026 em diante, o empregador
 
-a)
+conseguirá quitar parcelas vencidas do consignado por meio do FGTS Digital. Todavia, havendo
 
-enviado após o vencimento mensal do consignado, que segue o vencimento mensal do FGTS,
+retificação na folha para constar valor de parcela superior à já quitada, não será gerada guia para o
+
+pagamento dessa diferença.
+
+Registre-se que com relação à competência de apuração até janeiro de 2026, não haverá o efeito de
+
+inclusão dos valores do eConsignado na guia do FGTS Digital em algumas situações, como por exemplo,
+
+quando este evento for:
+
+a) enviado após o vencimento mensal do consignado, que segue o vencimento mensal do FGTS,
 
 relativo à competência do referido evento;
 
-b)
+b) retificado após o vencimento mensal do consignado, que segue o vencimento mensal do FGTS,
 
-retificado após o vencimento mensal do consignado, que segue o vencimento mensal do FGTS,
+relativo à competência do referido evento para inclusão/retificação dos dados constantes no grupo
 
-relativo à competência do referido evento para inclusão/retificação dos dados constantes no grupo relativo ao eConsignado;
+relativo ao eConsignado;
 
-c)
-
-enviado após o pagamento de parcela do consignado do trabalhador referente à competência
+c) enviado após o pagamento de parcela do consignado do trabalhador referente à competência
 
 do referido evento; ou
 
-d)
+d) retificado após o pagamento de parcela do consignado do trabalhador referente à competência
 
-retificado após o pagamento de parcela do consignado do trabalhador referente à competência
+do referido evento para inclusão/retificação dos dados constantes no grupo relativo ao eConsignado.
 
-do referido evento para inclusão/retificação dos dados constantes no grupo relativo ao eConsignado. 38.3. As informações relativas ao eConsignado devem ser enviadas a partir da competência de apuração de maio de 2025. 162
+38.3. As informações relativas ao eConsignado devem ser enviadas a partir da competência de
+
+apuração de maio de 2025.
+
+162
 
 39.
 
@@ -4110,39 +4862,72 @@ Conceito: são as informações prestadas relativas aos pagamentos feitos a trab
 
 183
 
-Quem está obrigado: o declarante que efetuou pagamento a trabalhadores e entes públicos que efetuaram pagamento de benefícios. Prazo de envio: deve ser transmitido até o dia 15 (quinze) do mês subsequente ao mês de referência do evento. Caso a data do término do prazo de envio do evento caia em dia não útil para fins fiscais, será postergada para o dia útil imediatamente posterior. Pré-requisitos: envio dos eventos S-1000 e, conforme o caso, do S-1200, S-1202, S-1207, S-2299 ou do S-2399. Informações adicionais: 1.
+Quem está obrigado: o declarante que efetuou pagamento a trabalhadores e entes públicos que
 
-Assuntos gerais
+efetuaram pagamento de benefícios.
 
-1.1.
+Prazo de envio: deve ser transmitido até o dia 15 (quinze) do mês subsequente ao mês de referência
 
-Para efeitos deste evento entende-se por trabalhador beneficiário a Pessoa Física (CPF) que
+do evento. Caso a data do término do prazo de envio do evento caia em dia não útil para fins fiscais,
 
-recebeu qualquer pagamento vinculado a um evento de remuneração, proventos e pensões. 1.2.
+será postergada para o dia útil imediatamente posterior.
 
-Deve ser enviado um único evento S-1210 por mês de apuração para cada beneficiário, exceto
+Pré-requisitos: envio dos eventos S-1000 e, conforme o caso, do S-1200, S-1202, S-1207, S-2299 ou
 
-o empregador com {classTrib} = [21] (empregador PF que não seja segurado especial) que tem o mesmo empregado em duas categorias diferentes (e uma dessas categorias é doméstico). Esse empregador pode enviar dois eventos S-1210 para esse mesmo empregado, sendo um exclusivo para as informações relativas ao vínculo de doméstico. 1.3.
+do S-2399.
 
-Todo pagamento informado neste evento deve ser previamente informado em um dos
+Informações adicionais:
 
-eventos relacionados adiante. Tipo de {tpPgto} 1 2 3 4 5
+1. Assuntos gerais
 
-1.4.
+1.1. Para efeitos deste evento entende-se por trabalhador beneficiário a Pessoa Física (CPF) que
 
-pagamento Evento remuneratório correspondente Pagamento de remuneração, conforme apurado em {dmDev} do S-1200 Pagamento de verbas rescisórias conforme apurado em {dmDev} do S-2299 Pagamento de verbas rescisórias conforme apurado em {dmDev} do S-2399 Pagamento de remuneração conforme apurado em {dmDev} do S-1202 Pagamento de Benefícios Previdenciários apurado em {dmDev} do S-1207
+recebeu qualquer pagamento vinculado a um evento de remuneração, proventos e pensões.
 
-Podem ocorrer até 999 informações de pagamento, contendo data e tipo de pagamento, valor
+1.2. Deve ser enviado um único evento S-1210 por mês de apuração para cada beneficiário, exceto
 
-líquido, período de referência e, também, identificador do demonstrativo, referido no correspondente evento de remuneração. 1.5.
+o empregador com {classTrib} = [21] (empregador PF que não seja segurado especial) que tem o
 
-No evento S-1210 o declarante informa o identificador do demonstrativo {ideDmDev} de
+mesmo empregado em duas categorias diferentes (e uma dessas categorias é doméstico). Esse
 
-valores devidos ao trabalhador já informado no evento remuneratório e o período de referência {perRef} onde aquele demonstrativo foi originalmente declarado, bem como o valor líquido {vrLiq} e a data {dtPgto} daquele pagamento. 1.6.
+empregador pode enviar dois eventos S-1210 para esse mesmo empregado, sendo um exclusivo para
 
-Quando houver mais de um pagamento no mês, com datas distintas, deve ser enviado um
+as informações relativas ao vínculo de doméstico.
 
-único evento S-1210 informando todos os pagamentos, cada um com sua data e características próprias. Por exemplo: é informado um único evento S-1210 no caso de pagamento de salário da 184
+1.3. Todo pagamento informado neste evento deve ser previamente informado em um dos
+
+eventos relacionados adiante.
+
+|  | Tipo de pagamento |  | Evento remuneratório correspondente |
+| --- | --- | --- | --- |
+|  | {tpPgto} |  |  |
+| 1 |  |  | Pagamento de remuneração, conforme apurado em {dmDev} do S-1200 |
+| 2 |  |  | Pagamento de verbas rescisórias conforme apurado em {dmDev} do S-2299 |
+| 3 |  |  | Pagamento de verbas rescisórias conforme apurado em {dmDev} do S-2399 |
+| 4 |  |  | Pagamento de remuneração conforme apurado em {dmDev} do S-1202 |
+| 5 |  |  | Pagamento de Benefícios Previdenciários apurado em {dmDev} do S-1207 |
+
+1.4. Podem ocorrer até 999 informações de pagamento, contendo data e tipo de pagamento, valor
+
+líquido, período de referência e, também, identificador do demonstrativo, referido no
+
+correspondente evento de remuneração.
+
+1.5. No evento S-1210 o declarante informa o identificador do demonstrativo {ideDmDev} de
+
+valores devidos ao trabalhador já informado no evento remuneratório e o período de referência
+
+{perRef} onde aquele demonstrativo foi originalmente declarado, bem como o valor líquido {vrLiq} e
+
+a data {dtPgto} daquele pagamento.
+
+1.6. Quando houver mais de um pagamento no mês, com datas distintas, deve ser enviado um
+
+único evento S-1210 informando todos os pagamentos, cada um com sua data e características
+
+próprias. Por exemplo: é informado um único evento S-1210 no caso de pagamento de salário da
+
+184
 
 competência anterior no dia 05; adiantamento, pago no dia 20; e PLR, paga no dia 25, identificados por distintos demonstrativos de pagamento {ideDmDev} no evento S-1200 (ver “Informações adicionais” do evento S1200 deste Manual). 1.7.
 
@@ -4180,153 +4965,234 @@ verbas/remunerações/benefícios foram informadas nos eventos S-2299/S-1200/S-1
 
 185
 
-4.
+4. Exemplo de relação S-1200 x S-1210
 
-Exemplo de relação S-1200 x S-1210
+4.1. Exemplos de informações a serem prestadas nos eventos S-1200 e S-1210 (os valores de IRRF
 
-4.1.
+são fictícios e não foram apurados conforme a tabela progressiva). É possível que outras formas de
 
-Exemplos de informações a serem prestadas nos eventos S-1200 e S-1210 (os valores de IRRF
+demonstração possam ser utilizadas desde que a soma dos valores finais, das bases de incidências e
 
-são fictícios e não foram apurados conforme a tabela progressiva). É possível que outras formas de demonstração possam ser utilizadas desde que a soma dos valores finais, das bases de incidências e dos descontos, sejam os mesmos aqui descritos: 1) Salário de 03/2019 pago em 02/04/2019; férias com início em 08/04/2019 e término 07/05/2019; pagamento total das férias em 06/04/2019; salário de 04/2019 pago em 05/05/2019 e salário de 05/2019 pago em 05/06/2019. S-1200 (perApur: 2019-03) ideDmDev 3331 RemunPerApur codRubr v001 vrRubr 3000.00 codRubr d400 vrRubr 330.00 codRubr d301 vrRubr 57.45 S-1200 (perApur: 2019-04) ideDmDev 4441 RemunPerApur codRubr v100 vrRubr 3000.00 codRubr v103 vrRubr 1000.00 codRubr d201 VrRubr 440,00 codRubr d300 vrRubr 179.20
+dos descontos, sejam os mesmos aqui descritos:
 
-ideDmDev remunPerApur codRubr vrRubr codRubr vrRubr codRubr vrRubr codRubr vrRubr codRubr vrRubr codRubr
+1) Salário de 03/2019 pago em 02/04/2019; férias com início em 08/04/2019 e término 07/05/2019;
 
-(Folha de pagamento de março) Salário (vencimento) codInc CP = 11 / IRRF = 11 / FGTS = 11 Desconto de CP (desconto) codInc CP = 31 / IRRF = 41 / FGTS = 00 Desconto de IR (desconto) codInc CP = 00 / IRRF = 31 / FGTS = 00
+pagamento total das férias em 06/04/2019; salário de 04/2019 pago em 05/05/2019 e salário de
 
-(Antecipação de férias) Antecipação de férias (vencimento) codInc CP = 00 / IRRF = 13 / FGTS = 00 Antecipação de terço de férias (venc) codInc CP = 00 / IRRF = 13 / FGTS = 00 Provisão de CP (desconto) codInc CP = 00 / IRRF = 43 / FGTS = 00 Desconto de IR férias (desconto) codInc CP = 00 / IRRF = 33 / FGTS = 00
+05/2019 pago em 05/06/2019.
 
-4442
+|  | S-1200 (perApur: 2019-03) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev 3331 (Folha de pagamento de março) RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+|  | vrRubr |  |  | 3000.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |
+| codRubr d400 Desconto de CP (desconto) vrRubr 330.00 codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d301 |  |  | Desconto de IR (desconto) |  |
+|  | vrRubr |  |  | 57.45 |  |  | codInc CP = 00 / IRRF = 31 / FGTS = 00 |  |
 
-(Folha de pagamento de abril)
+|  | S-1200 (perApur: 2019-04) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev 4441 (Antecipação de férias) RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v100 |  |  | Antecipação de férias (vencimento) |  |
+|  | vrRubr |  |  | 3000.00 |  |  | codInc CP = 00 / IRRF = 13 / FGTS = 00 |  |
+| codRubr v103 Antecipação de terço de férias (venc) vrRubr 1000.00 codInc CP = 00 / IRRF = 13 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d201 |  |  | Provisão de CP (desconto) |  |
+|  | VrRubr |  |  | 440,00 |  |  | codInc CP = 00 / IRRF = 43 / FGTS = 00 |  |
+| codRubr d300 Desconto de IR férias (desconto) vrRubr 179.20 codInc CP = 00 / IRRF = 33 / FGTS = 00 |  |  |  |  |  |  |  |  |
+| ideDmDev 4442 (Folha de pagamento de abril) remunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+|  | vrRubr |  |  | 700.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |
+| codRubr v010 Férias no mês (vencimento) vrRubr 2300.00 codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v020 |  |  | Terço de férias no mês (vencimento) |  |
+|  | vrRubr |  |  | 766.67 |  |  | codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |
+| codRubr d011 Adiantamento férias (desconto) vrRubr 2550.13 codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d200 |  |  | Desconto de provisão CP férias 04/2019 |  |
+|  | vrRubr |  |  | 337.34 |  |  | codInc CP = 31 / IRRF = 9 / FGTS = 00 |  |
+| codRubr d400 Desconto de CP (desconto) |  |  |  |  |  |  |  |  |
 
-v001 700.00 v010 2300.00 v020 766.67 d011 2550.13 d200 337.34 d400
+|  | S-1210 (perApur: 2019-04) |  |
+| --- | --- | --- |
+| infoPgto dtPgto 2019-04-02 tpPgto 1 perRef 2019-03 ideDmDev 3331 vrLiq 2612.55 infoPgto dtPgto 2019-04-06 tpPgto 1 perRef 2019-04 ideDmDev 4441 vrLiq 3380.80 |  |  |
 
-Salário (vencimento) codInc CP = 11 / IRRF = 11 / FGTS = 11 Férias no mês (vencimento) codInc CP = 11 / IRRF = 9 / FGTS = 11 Terço de férias no mês (vencimento) codInc CP = 11 / IRRF = 9 / FGTS = 11 Adiantamento férias (desconto) codInc CP = 00 / IRRF = 9 / FGTS = 00 Desconto de provisão CP férias 04/2019 codInc CP = 31 / IRRF = 9 / FGTS = 00 Desconto de CP (desconto) 186
+186
 
-S-1210 (perApur: 2019-04) infoPgto dtPgto 2019-04-02 tpPgto 1 perRef 2019-03 ideDmDev 3331 vrLiq 2612.55 infoPgto dtPgto 2019-04-06 tpPgto 1 perRef 2019-04 ideDmDev 4441 vrLiq 3380.80
+| vrRubr 76.99 codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | codRubr |  |  | d309 |  |  | Desconto de provisão IR 04/2019 |  |
+|  | vrRubr |  |  | 179.20 |  |  | codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |
 
-vrRubr codRubr vrRubr
+|  | S-1200 (perApur: 2019-05) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev 5551 (Folha de pagamento de maio) remunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+|  | vrRubr |  |  | 2300.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |
+| codRubr v010 Férias no mês (vencimento) vrRubr 700.00 codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v020 |  |  | Terço de férias no mês (vencimento) |  |
+|  | vrRubr |  |  | 233.33 |  |  | codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |
+| codRubr d011 Adiantamento férias (desconto) vrRubr 830.67 codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d200 |  |  | Desconto de provisão CP férias 05/2019 |  |
+|  | vrRubr |  |  | 102.66 |  |  | codInc CP = 31 / IRRF = 9 / FGTS = 00 |  |
+| codRubr d400 Desconto de CP (desconto) vrRubr 253,00 codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | d301 |  |  | Desconto de IR (desconto) |  |
+|  | vrRubr |  |  | 10.73 |  |  | codInc CP = 00 / IRRF = 31 / FGTS = 00 |  |
 
-76.99 d309 179.20
+|  | S-1210 (perApur: 2019-05) |  |  |
+| --- | --- | --- | --- |
+| dtPgto tpPgto 1 perRef 2019-04 ideDmDev 4442 vrLiq 623.01 |  | 2019-05-05 |  |
 
-S-1200 (perApur: 2019-05) ideDmDev 5551 remunPerApur codRubr v001 vrRubr 2300.00 codRubr v010 vrRubr 700.00 codRubr v020 vrRubr 233.33 codRubr d011 vrRubr 830.67 codRubr d200 vrRubr 102.66 codRubr d400 vrRubr 253,00 codRubr d301 vrRubr 10.73
+|  | S-1210 (perApur: 2019-06) |  |  |
+| --- | --- | --- | --- |
+| dtPgto tpPgto 1 perRef 2019-05 ideDmDev 5551 vrLiq 2036.27 |  | 2019-06-05 |  |
 
-codInc CP = 31 / IRRF = 41 / FGTS = 00 Desconto de provisão IR 04/2019 codInc CP = 00 / IRRF = 9 / FGTS = 00
+2) Salário de 02/2019, pago em 05/03/2019; salário de 03/2019 pago em 02/04/2019; férias com início
 
-(Folha de pagamento de maio) Salário (vencimento) codInc CP = 11 / IRRF = 11 / FGTS = 11 Férias no mês (vencimento) codInc CP = 11 / IRRF = 9 / FGTS = 11 Terço de férias no mês (vencimento) codInc CP = 11 / IRRF = 9 / FGTS = 11 Adiantamento férias (desconto) codInc CP = 00 / IRRF = 9 / FGTS = 00 Desconto de provisão CP férias 05/2019 codInc CP = 31 / IRRF = 9 / FGTS = 00 Desconto de CP (desconto) codInc CP = 31 / IRRF = 41 / FGTS = 00 Desconto de IR (desconto) codInc CP = 00 / IRRF = 31 / FGTS = 00
+em 01/04/2019 e término 30/04/2019; pagamento total das férias em 30/03/2019.
 
-S-1210 (perApur: 2019-05) dtPgto 2019-05-05 tpPgto 1 perRef 2019-04 ideDmDev 4442 vrLiq 623.01
+|  | S-1200 (perApur: 2019-02) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev |  |  | 2221 |  |  | (Folha de pagamento de fevereiro) |  |  |
+| RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+|  | vrRubr |  |  | 3000.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |
+| codRubr |  |  | d400 |  |  | Desconto de CP (desconto) |  |  |
+| vrRubr |  |  | 330.00 |  |  | codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |
+|  | codRubr |  |  | d301 |  |  | Desconto de IR (desconto) |  |
+|  | vrRubr |  |  | 57.45 |  |  | codInc CP = 00 / IRRF = 31 / FGTS = 00 |  |
 
-S-1210 (perApur: 2019-06) dtPgto 2019-06-05 tpPgto 1 perRef 2019-05 ideDmDev 5551 vrLiq 2036.27
+|  | S-1200 (perApur: 2019-03) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev |  |  | 3331 |  |  | (Folha de pagamento de março) |  |  |
+| RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v001 |  |  | Salário (vencimento) |  |
+| vrRubr |  |  | 3000.00 |  |  | codInc CP = 11 / IRRF = 11 / FGTS = 11 |  |  |
+| codRubr |  |  | d400 |  |  | Desconto de CP (desconto) |  |  |
 
-2) Salário de 02/2019, pago em 05/03/2019; salário de 03/2019 pago em 02/04/2019; férias com início em 01/04/2019 e término 30/04/2019; pagamento total das férias em 30/03/2019. S-1200 (perApur: 2019-02) ideDmDev 2221 (Folha de pagamento de fevereiro) RemunPerApur codRubr v001 Salário (vencimento) vrRubr 3000.00 codInc CP = 11 / IRRF = 11 / FGTS = 11 codRubr d400 Desconto de CP (desconto) vrRubr 330.00 codInc CP = 31 / IRRF = 41 / FGTS = 00 codRubr d301 Desconto de IR (desconto) vrRubr 57.45 codInc CP = 00 / IRRF = 31 / FGTS = 00 S-1200 (perApur: 2019-03) ideDmDev 3331 (Folha de pagamento de março) RemunPerApur codRubr v001 Salário (vencimento)
+|  | S-1210 (perApur: 2019-03) |  |  |
+| --- | --- | --- | --- |
+| infoPgto |  |  |  |
+| dtPgto |  | 05/03/2019 |  |
+| tpPgto |  | 1 |  |
+| perRef |  | 2019-02 |  |
+| ideDmDev |  | 2221 |  |
 
-S-1210 (perApur: 2019-03) infoPgto dtPgto 05/03/2019 tpPgto 1
+187
 
-vrRubr
+| vrRubr |  |  | 330.00 |  |  | codInc CP = 31 / IRRF = 41 / FGTS = 00 |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | codRubr |  |  | d301 |  |  | Desconto de IR (desconto) |  |
+|  | vrRubr |  |  | 57.45 |  |  | codInc CP = 00 / IRRF = 31 / FGTS = 00 |  |
+| ideDmDev |  |  | 3332 |  |  | (Antecipação de férias) |  |  |
+| RemunPerApur |  |  |  |  |  |  |  |  |
+|  | codRubr |  |  | v100 |  |  | Antecipação de férias (vencimento) |  |
+|  | vrRubr |  |  | 3000.00 |  |  | codInc CP = 00 / IRRF = 13 / FGTS = 00 |  |
+| codRubr |  |  | v103 |  |  | Antecipação de terço de férias (venc) |  |  |
+| vrRubr |  |  | 1000.00 |  |  | codInc CP = 00 / IRRF = 13 / FGTS = 00 |  |  |
+|  | codRubr |  |  | d201 |  |  | Provisão de CP (desconto) |  |
+|  | VrRubr |  |  | 440.00 |  |  | codInc CP = 00 / IRRF = 43 / FGTS = 00 |  |
+| codRubr |  |  | d300 |  |  | Desconto de IR férias (desconto) |  |  |
+| vrRubr |  |  | 179.20 |  |  | codInc CP = 00 / IRRF = 33 / FGTS = 00 |  |  |
 
-3000.00 codInc CP = 11 / IRRF = 11 / FGTS = 11
+| vrLiq | 2612.55 |
+| --- | --- |
+| infoPgto |  |
+| dtPgto | 30/03/2019 |
+| tpPgto | 1 |
+| perRef | 2019-03 |
+| ideDmDev | 3332 |
+| vrLiq | 3380.80 |
 
-perRef
+|  | S-1200 (perApur: 2019-04) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ideDmDev |  |  | 4441 |  |  | (Folha de pagamento de abril) |  |  |
+| RemunPerApur |  |  |  |  |  |  |  |  |
+| codRubr |  |  | v010 |  |  | Férias no mês (vencimento) |  |  |
+| vrRubr |  |  | 3000.00 |  |  | codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |  |
+|  | codRubr |  |  | v020 |  |  | Terço de férias no mês (vencimento) |  |
+|  | vrRubr |  |  | 1000.00 |  |  | codInc CP = 11 / IRRF = 9 / FGTS = 11 |  |
+| codRubr |  |  | d011 |  |  | Adiantamento férias (desconto) |  |  |
+| vrRubr |  |  | 3380.80 |  |  | codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |  |
+|  | codRubr |  |  | d200 |  |  | Desconto de provisão CP férias 04/2019 |  |
+|  | vrRubr |  |  | 440.00 |  |  | codInc CP = 31 / IRRF = 9 / FGTS = 00 |  |
+| codRubr |  |  | d309 |  |  | Desconto de provisão IR 04/2019 |  |  |
+| vrRubr |  |  | 179.20 |  |  | codInc CP = 00 / IRRF = 9 / FGTS = 00 |  |  |
 
-codRubr
+|  | S-1210 (perApur: 2019-04) |  |  |
+| --- | --- | --- | --- |
+| infoPgto |  |  |  |
+| dtPgto |  | 02/04/2019 |  |
+| tpPgto |  | 1 |  |
+| perRef |  | 2019-03 |  |
+| ideDmDev |  | 3331 |  |
+| vrLiq |  | 2612.55 |  |
 
-d400
+Observação: em razão de não ter havido pagamento no mês de 05/2019, o evento S-1210 relativo a
 
-ideDmDev 2221
+esse período de apuração (05/2019) não é enviado. É possível que em determinado período de
 
-Desconto de CP (desconto) 187
+apuração não seja necessário enviar o S-1210, desde que não exista remuneração declarada no eSocial,
 
-2019-02
+paga dentro do período de apuração em questão, conforme consta no item 1.10 deste evento.
 
-vrRubr
+4.2. Exemplos de prazos a cumprir no envio de informações referentes ao gozo de férias nos
 
-330.00
+eventos S-2230, S-1200 e S-1210:
 
-codInc CP = 31 / IRRF = 41 / FGTS = 00
-
-vrLiq
-
-2612.55
-
-codRubr vrRubr
-
-d301 57.45
-
-Desconto de IR (desconto) codInc CP = 00 / IRRF = 31 / FGTS = 00
-
-infoPgto dtPgto tpPgto perRef ideDmDev vrLiq
-
-30/03/2019 1 2019-03 3332 3380.80
-
-ideDmDev 3332 RemunPerApur codRubr v100 vrRubr 3000.00 codRubr v103 vrRubr 1000.00 codRubr d201 VrRubr 440.00 codRubr d300 vrRubr 179.20
-
-(Antecipação de férias) Antecipação de férias (vencimento) codInc CP = 00 / IRRF = 13 / FGTS = 00 Antecipação de terço de férias (venc) codInc CP = 00 / IRRF = 13 / FGTS = 00 Provisão de CP (desconto) codInc CP = 00 / IRRF = 43 / FGTS = 00 Desconto de IR férias (desconto) codInc CP = 00 / IRRF = 33 / FGTS = 00
-
-S-1200 (perApur: 2019-04) S-1210 (perApur: 2019-04) ideDmDev 4441 (Folha de pagamento de abril) infoPgto RemunPerApur dtPgto 02/04/2019 codRubr v010 Férias no mês (vencimento) tpPgto 1 vrRubr 3000.00 codInc CP = 11 / IRRF = 9 / FGTS = 11 perRef 2019-03 codRubr v020 Terço de férias no mês (vencimento) ideDmDev 3331 vrRubr 1000.00 codInc CP = 11 / IRRF = 9 / FGTS = 11 vrLiq 2612.55 codRubr d011 Adiantamento férias (desconto) vrRubr 3380.80 codInc CP = 00 / IRRF = 9 / FGTS = 00 codRubr d200 Desconto de provisão CP férias 04/2019 vrRubr 440.00 codInc CP = 31 / IRRF = 9 / FGTS = 00 codRubr d309 Desconto de provisão IR 04/2019 vrRubr 179.20 codInc CP = 00 / IRRF = 9 / FGTS = 00 Observação: em razão de não ter havido pagamento no mês de 05/2019, o evento S-1210 relativo a esse período de apuração (05/2019) não é enviado. É possível que em determinado período de apuração não seja necessário enviar o S-1210, desde que não exista remuneração declarada no eSocial, paga dentro do período de apuração em questão, conforme consta no item 1.10 deste evento. 4.2.
-
-Exemplos de prazos a cumprir no envio de informações referentes ao gozo de férias nos
-
-eventos S-2230, S-1200 e S-1210: do Prazo para envio do Prazo para envio do Prazo para envio do evento S-2230 evento S-1200 evento S-1210 15/04/2019 (S-1200 contendo as informações 01/04/2019 a relativas ao 30/04/2019 – 30 30/03/2019 15/05/2019 15/04/2019 adiantamento das dias férias – 03/2019) 15/05/2019 (S-1200 contendo as Férias
-
-Data Pagamento
+| Férias | Data do Pagamento | Prazo para envio do evento S-2230 | Prazo para envio do evento S-1200 | Prazo para envio do evento S-1210 |
+| --- | --- | --- | --- | --- |
+| 01/04/2019 a 30/04/2019 – 30 dias | 30/03/2019 | 15/05/2019 | 15/04/2019 (S-1200 contendo as informações relativas ao adiantamento das férias – 03/2019) 15/05/2019 (S-1200 contendo as | 15/04/2019 |
 
 188
 
-10/06/2019 a 09/07/2019 – 30 08/06/2019 dias
+|  |  |  | informações relativas à remuneração dos dias gozados de férias no mês 04/2019) |  |
+| --- | --- | --- | --- | --- |
+| 10/06/2019 a 09/07/2019 – 30 dias | 08/06/2019 | 15/07/2019 | 15/07/2019 para o envio do S-1200 ref. aos 21 dias gozados em 06/2019 e 15/08/2019 para o envio do S-1200 ref. aos 9 dias gozados em 07/2019 | 15/07/2019 |
+| 10/09/2019 a 29/09/2019 | 08/08/2019 | 15/10/2019 | 15/10/2019 | 15/10/2019 |
 
-15/07/2019
+5. Indicativo de guia (indGuia)
 
-10/09/2019 29/09/2019
-
-15/10/2019
-
-08/08/2019
-
-informações relativas à remuneração dos dias gozados de férias no mês 04/2019) 15/07/2019 para o envio do S-1200 ref. aos 21 dias gozados em 06/2019 e 15/07/2019 15/08/2019 para o envio do S-1200 ref. aos 9 dias gozados em 07/2019 15/10/2019
-
-15/10/2019
-
-5.
-
-Indicativo de guia (indGuia)
-
-5.1.
-
-Esse campo é destinado a ser informado apenas por empregadores pessoas físicas, que
+5.1. Esse campo é destinado a ser informado apenas por empregadores pessoas físicas, que
 
 recolhem por meio de DAE nas seguintes situações:
 
-a) caso seja empregador doméstico, somente deve ser preenchido se gerado pelo Simplificado doméstico e pelo APP doméstico; e
+a) caso seja empregador doméstico, somente deve ser preenchido se gerado pelo Simplificado
 
-b) caso seja segurado especial, sempre deve ser preenchido. 5.2.
+doméstico e pelo APP doméstico; e
 
-O objetivo desse campo é direcionar o tratamento das informações que gerarão apurações
+b) caso seja segurado especial, sempre deve ser preenchido.
 
-autônomas para recolhimento em documentos de arrecadação distintos, quais sejam, DAE ou DARF. 5.3.
+5.2. O objetivo desse campo é direcionar o tratamento das informações que gerarão apurações
 
-Por exemplo, caso o declarante pessoa física seja empregador doméstico e produtor rural
+autônomas para recolhimento em documentos de arrecadação distintos, quais sejam, DAE ou DARF.
+
+5.3. Por exemplo, caso o declarante pessoa física seja empregador doméstico e produtor rural
 
 pessoa física, deve proceder conforme adiante:
 
-a) as informações relativas aos empregados domésticos são prestadas no Módulo simplificado, com envio do campo {indGuia} preenchido com [1], com fechamento independente, gerando os valores devidos para recolhimento em DAE;
+a) as informações relativas aos empregados domésticos são prestadas no Módulo simplificado,
 
-b) as informações relativas aos empregados rurais são prestadas por meio de WS-Webservice ou do Web Geral, sem envio do campo {indGuia}, para que sejam apuradas com fechamento independente, para recolhimento em DARF. 5.4.
+com envio do campo {indGuia} preenchido com [1], com fechamento independente, gerando os
 
-Para pessoas jurídicas, esse campo não deve ser informado.
+valores devidos para recolhimento em DAE;
 
-6.
+b) as informações relativas aos empregados rurais são prestadas por meio de WS-Webservice
 
-Retificações
+ou do Web Geral, sem envio do campo {indGuia}, para que sejam apuradas com fechamento
 
-6.1.
+independente, para recolhimento em DARF.
 
-Um evento retificador pode modificar qualquer informação prestada em um evento original,
+5.4. Para pessoas jurídicas, esse campo não deve ser informado.
 
-exceto CPF do trabalhador e período de apuração. Caso haja necessidade de corrigir uma dessas informações, o evento deve ser excluído e enviado um novo. 6.2.
+6. Retificações
 
-(Excluído) 189
+6.1. Um evento retificador pode modificar qualquer informação prestada em um evento original,
+
+exceto CPF do trabalhador e período de apuração. Caso haja necessidade de corrigir uma dessas
+
+informações, o evento deve ser excluído e enviado um novo.
+
+6.2. (Excluído)
+
+189
 
 6.3.
 
@@ -4400,189 +5266,172 @@ alterar dados do grupo [infoIRComplem] referente ao ano anterior, destacando que
 
 194
 
-conforme abaixo, preenchendo integralmente o grupo [penAlim] (e não apenas o campo {cpfDep}), além dos grupos [perAnt] e [infoIRCR], conforme abaixo: perAnt
+conforme abaixo, preenchendo integralmente o grupo [penAlim] (e não apenas o campo {cpfDep}),
 
-infoIRComplem
+além dos grupos [perAnt] e [infoIRCR], conforme abaixo:
 
-perRefAjuste
+|  | perAnt |  |  | infoIRComplem |
+| --- | --- | --- | --- | --- |
+| perRefAjuste |  |  | 2025-03 |  |
+| nrRec1210Orig |  |  | Nº do recibo original |  |
+| infoIRCR |  |  | infoIRComplem |  |
+| tpCR |  |  |  | Preencher com o código de Receita - CR relativo ao Imposto de Renda |
+|  |  |  |  | Retido na Fonte sobre rendimentos do trabalho. |
+|  | penAlim |  | infoIRCR |  |
+| tpRend |  |  | Preencher com a mesma informação do evento original |  |
+| cpfDep |  |  | Preencher com o CPF correto |  |
+| vlrDedPenAlim |  |  | Preencher com a mesma informação do evento original |  |
 
-2025-03
+|  | perAnt |  |  | infoIRComplem |
+| --- | --- | --- | --- | --- |
+| perRefAjuste |  |  | 2025-04 |  |
+| nrRec1210Orig |  |  | Nº do recibo original |  |
+| infoIRCR |  |  | infoIRComplem |  |
+| tpCR |  |  |  | Preencher com o código de Receita - CR relativo ao Imposto de Renda |
+|  |  |  |  | Retido na Fonte sobre rendimentos do trabalho. |
+|  | penAlim |  | infoIRCR |  |
+| tpRend |  |  | Preencher com a mesma informação do evento original |  |
+| cpfDep |  |  | Preencher com o CPF correto |  |
+| vlrDedPenAlim |  |  | Preencher com a mesma informação do evento original |  |
 
-nrRec1210Orig
+9.3. Essa retificação poderá ser enviada ainda que não existam valores a pagar no período de
 
-Nº do recibo original
+apuração janeiro. Para isso foi alterada a condição do grupo [infoPgto] quando o período de apuração
 
-infoIRCR
+(perApur) for na competência janeiro (AAAA-01) e houver pelo menos uma informação preenchida
 
-infoIRComplem
+no grupo [infoIRComplem] do grupo [perAnt].
 
-penAlim
+Exemplo: o exemplo do item 9.2 também se aplica ao item 9.3.
 
-Preencher com o código de Receita - CR relativo ao Imposto de Renda Retido na Fonte sobre rendimentos do trabalho. infoIRCR
+9.4. Se no evento de pagamento de janeiro houver informação complementar somente para o
 
-tpRend
+campo {perApur}, haverá apenas uma ocorrência no grupo [infoIRComplem]. Se além disso, houver
 
-Preencher com a mesma informação do evento original
+necessidade de enviar retificação de dados do ano anterior, em perAnt, nesse caso será incluída nova
 
-cpfDep
+ocorrência para cada Período de Apuração, que se pretende retificar. Com isso, pode haver até 13
 
-Preencher com o CPF correto
+ocorrências no evento.
 
-vlrDedPenAlim
+Exemplo: Se no exemplo do item 9.2, ocorrido em janeiro de 2026, o contribuinte além de ter
 
-Preencher com a mesma informação do evento original
+percebido que enviou o CPF errado de um beneficiário de pensão alimentícia no evento de pagamento
 
-perAnt
+das competências março e abril de 2025, também precisar enviar informações complementares ao
 
-infoIRComplem
+195
 
-perRefAjuste
+IR, como a data da moléstia grave prevista no laudo médico, referentes ao PA janeiro de 2026, deverá
 
-2025-04
+proceder conforme abaixo:
 
-nrRec1210Orig
+Ocorrência 01:
 
-Nº do recibo original
+|  | ideEvento |  | evtPgtos |
+| --- | --- | --- | --- |
+| perApur |  | Preencher com 2026-01 |  |
+| Demais campos |  | Preencher os demais campos do evento |  |
+| infoIRComplem |  | ideBenef |  |
+| dtLaudo |  | Preencher com a data da moléstia grave atribuída pelo laudo. |  |
 
-infoIRCR
+Ocorrência 02:
 
-infoIRComplem
+|  | perAnt |  |  | infoIRComplem |
+| --- | --- | --- | --- | --- |
+| perRefAjuste |  |  | 2025-03 |  |
+| nrRec1210Orig |  |  | Nº do recibo original |  |
+| infoIRCR |  |  | infoIRComplem |  |
+| tpCR |  |  |  | Preencher com o código de Receita - CR relativo ao Imposto de Renda |
+|  |  |  |  | Retido na Fonte sobre rendimentos do trabalho. |
+|  | penAlim |  | infoIRCR |  |
+| tpRend |  |  | Preencher com a mesma informação do evento original |  |
+| cpfDep |  |  | Preencher com o CPF correto |  |
+| vlrDedPenAlim |  |  | Preencher com a mesma informação do evento original |  |
 
-tpCR
+Ocorrência 03:
 
-penAlim
+|  | perAnt |  |  | infoIRComplem |
+| --- | --- | --- | --- | --- |
+| perRefAjuste |  |  | 2025-04 |  |
+| nrRec1210Orig |  |  | Nº do recibo original |  |
+| infoIRCR |  |  | infoIRComplem |  |
+| tpCR |  |  |  | Preencher com o código de Receita - CR relativo ao Imposto de Renda |
+|  |  |  |  | Retido na Fonte sobre rendimentos do trabalho. |
+|  | penAlim |  | infoIRCR |  |
+| tpRend |  |  | Preencher com a mesma informação do evento original |  |
+| cpfDep |  |  | Preencher com o CPF correto |  |
+| vlrDedPenAlim |  |  | Preencher com a mesma informação do evento original |  |
 
-Preencher com o código de Receita - CR relativo ao Imposto de Renda Retido na Fonte sobre rendimentos do trabalho. infoIRCR
+9.5. Havendo necessidade de retificar dados, a partir de fevereiro do ano seguinte, de um
 
-tpRend
+pagamento referente a um PA que foi incluído no grupo [perAnt], antes de realizar tal procedimento,
 
-Preencher com a mesma informação do evento original
+será necessário retificar o evento de janeiro, retirando do grupo [perAnt] as informações do PA que
 
-cpfDep
-
-Preencher com o CPF correto
-
-vlrDedPenAlim
-
-Preencher com a mesma informação do evento original
-
-tpCR
-
-9.3.
-
-Essa retificação poderá ser enviada ainda que não existam valores a pagar no período de
-
-apuração janeiro. Para isso foi alterada a condição do grupo [infoPgto] quando o período de apuração (perApur) for na competência janeiro (AAAA-01) e houver pelo menos uma informação preenchida no grupo [infoIRComplem] do grupo [perAnt]. Exemplo: o exemplo do item 9.2 também se aplica ao item 9.3. 9.4.
-
-Se no evento de pagamento de janeiro houver informação complementar somente para o
-
-campo {perApur}, haverá apenas uma ocorrência no grupo [infoIRComplem]. Se além disso, houver necessidade de enviar retificação de dados do ano anterior, em perAnt, nesse caso será incluída nova ocorrência para cada Período de Apuração, que se pretende retificar. Com isso, pode haver até 13 ocorrências no evento. Exemplo: Se no exemplo do item 9.2, ocorrido em janeiro de 2026, o contribuinte além de ter percebido que enviou o CPF errado de um beneficiário de pensão alimentícia no evento de pagamento das competências março e abril de 2025, também precisar enviar informações complementares ao 195
-
-IR, como a data da moléstia grave prevista no laudo médico, referentes ao PA janeiro de 2026, deverá proceder conforme abaixo: Ocorrência 01: ideEvento
-
-evtPgtos
-
-perApur
-
-Preencher com 2026-01
-
-Demais campos
-
-Preencher os demais campos do evento
-
-infoIRComplem
-
-ideBenef
-
-dtLaudo
-
-Preencher com a data da moléstia grave atribuída pelo laudo.
-
-Ocorrência 02: perAnt
-
-infoIRComplem
-
-perRefAjuste
-
-2025-03
-
-nrRec1210Orig
-
-Nº do recibo original
-
-infoIRCR
-
-infoIRComplem
-
-penAlim
-
-Preencher com o código de Receita - CR relativo ao Imposto de Renda Retido na Fonte sobre rendimentos do trabalho. infoIRCR
-
-tpRend
-
-Preencher com a mesma informação do evento original
-
-cpfDep
-
-Preencher com o CPF correto
-
-vlrDedPenAlim
-
-Preencher com a mesma informação do evento original
-
-tpCR
-
-Ocorrência 03: perAnt
-
-infoIRComplem
-
-perRefAjuste
-
-2025-04
-
-nrRec1210Orig
-
-Nº do recibo original
-
-infoIRCR
-
-infoIRComplem
-
-penAlim
-
-Preencher com o código de Receita - CR relativo ao Imposto de Renda Retido na Fonte sobre rendimentos do trabalho. infoIRCR
-
-tpRend
-
-Preencher com a mesma informação do evento original
-
-cpfDep
-
-Preencher com o CPF correto
-
-vlrDedPenAlim
-
-Preencher com a mesma informação do evento original
-
-tpCR
-
-9.5.
-
-Havendo necessidade de retificar dados, a partir de fevereiro do ano seguinte, de um
-
-pagamento referente a um PA que foi incluído no grupo [perAnt], antes de realizar tal procedimento, será necessário retificar o evento de janeiro, retirando do grupo [perAnt] as informações do PA que se deseja alterar.
+se deseja alterar.
 
 196
 
 S-1260 – Comercialização da Produção Rural Pessoa Física
 
-Conceito: são as informações relativas à comercialização da produção rural, prestadas pelo produtor rural pessoa física e pelo segurado especial. Quem está obrigado: o produtor rural pessoa física contribuinte individual e o segurado especial, nos casos em que forem responsáveis pelo recolhimento das suas contribuições previdenciárias e as devidas ao Senar, incidentes sobre a receita bruta auferida na comercialização das suas produções rurais; Observação: Quando o segurado especial não for o responsável pelo recolhimento das contribuições previdenciárias e pela contribuição devida ao Senar ({tpComerc}=3 e 8), embora não seja obrigatório, o envio do evento S-1260 auxiliará, na forma definida pelo INSS, o reconhecimento dos seus direitos previdenciários. Vale destacar que o conceito de produção rural é o previsto em Instrução Normativa da RFB e que o consórcio simplificado de produtores rurais se equipara, nos termos do art. 25A da Lei nº 8.212, de 1991, ao produtor rural pessoa física. Prazo de envio: este evento deve ser transmitido até o dia 15 (quinze) do mês subsequente ao mês de referência do evento. O envio deste evento deve ocorrer antes do envio do correspondente evento S-1299, observados os prazos acima. Caso a data do término do prazo de envio do evento caia em dia não útil para fins fiscais, será postergada para o dia útil imediatamente posterior, exceto em relação ao segurado especial, cujo prazo deve ser antecipado para o dia útil anterior. Pré-requisitos: envio do evento S-1000, S-1005 e, quando há processos, o envio do evento S-1070. Informações adicionais: 1. Tipos de comercialização 1.1.
+Conceito: são as informações relativas à comercialização da produção rural, prestadas pelo produtor
 
-As informações deste evento devem ser consolidadas e enviadas ao eSocial, identificando a
+rural pessoa física e pelo segurado especial.
 
-inscrição do estabelecimento rural que comercializou a produção, por meio do número de inscrição no CAEPF, agrupadas por tipo de comercialização, a saber: 1.2. IndComerc 2 3 7
+Quem está obrigado: o produtor rural pessoa física contribuinte individual e o segurado especial, nos
 
-Descrição Comercialização da Produção efetuada diretamente no varejo a consumidor final ou a outro produtor rural pessoa física por Produtor Rural Pessoa Física, inclusive por Segurado Especial ou por Pessoa Física não produtor rural; Comercialização da Produção por Prod. Rural PF/Seg. Especial - Vendas a PJ (exceto Entidade inscrita no Programa de Aquisição de Alimentos - PAA) ou a Intermediário PF; Comercialização da Produção Isenta de acordo com a Lei n° 13.606/2018; 197
+casos em que forem responsáveis pelo recolhimento das suas contribuições previdenciárias e as
+
+devidas ao Senar, incidentes sobre a receita bruta auferida na comercialização das suas produções
+
+rurais;
+
+Observação: Quando o segurado especial não for o responsável pelo recolhimento das contribuições
+
+previdenciárias e pela contribuição devida ao Senar ({tpComerc}=3 e 8), embora não seja obrigatório,
+
+o envio do evento S-1260 auxiliará, na forma definida pelo INSS, o reconhecimento dos seus direitos
+
+previdenciários.
+
+Vale destacar que o conceito de produção rural é o previsto em Instrução Normativa da RFB e que o
+
+consórcio simplificado de produtores rurais se equipara, nos termos do art. 25A da Lei nº 8.212, de
+
+1991, ao produtor rural pessoa física.
+
+Prazo de envio: este evento deve ser transmitido até o dia 15 (quinze) do mês subsequente ao mês
+
+de referência do evento. O envio deste evento deve ocorrer antes do envio do correspondente evento
+
+S-1299, observados os prazos acima. Caso a data do término do prazo de envio do evento caia em dia
+
+não útil para fins fiscais, será postergada para o dia útil imediatamente posterior, exceto em relação
+
+ao segurado especial, cujo prazo deve ser antecipado para o dia útil anterior.
+
+Pré-requisitos: envio do evento S-1000, S-1005 e, quando há processos, o envio do evento S-1070.
+
+Informações adicionais:
+
+1. Tipos de comercialização
+
+1.1. As informações deste evento devem ser consolidadas e enviadas ao eSocial, identificando a
+
+inscrição do estabelecimento rural que comercializou a produção, por meio do número de inscrição
+
+no CAEPF, agrupadas por tipo de comercialização, a saber:
+
+1.2.
+
+| IndComerc | Descrição |
+| --- | --- |
+| 2 | Comercialização da Produção efetuada diretamente no varejo a consumidor final ou a outro produtor rural pessoa física por Produtor Rural Pessoa Física, inclusive por Segurado Especial ou por Pessoa Física não produtor rural; |
+| 3 | Comercialização da Produção por Prod. Rural PF/Seg. Especial - Vendas a PJ (exceto Entidade inscrita no Programa de Aquisição de Alimentos - PAA) ou a Intermediário PF; |
+| 7 | Comercialização da Produção Isenta de acordo com a Lei n° 13.606/2018; |
+
+197
 
 Comercialização da Produção da Pessoa Física/Segurado Especial para Entidade inscrita no Programa de Aquisição de Alimentos - PAA; Comercialização da Produção no Mercado Externo.
 
@@ -5012,29 +5861,60 @@ a) as informações relativas aos empregados domésticos são prestadas no Módu
 
 209
 
-b) as informações relativas aos empregados rurais são prestadas por meio de WS-Webservice ou do Web Geral, sem envio do campo {indGuia}, para que sejam apuradas com fechamento independente, para recolhimento em DARF. 2.4.
+b) as informações relativas aos empregados rurais são prestadas por meio de WS-Webservice
 
-Para pessoas jurídicas, esse campo não deve ser informado.
+ou do Web Geral, sem envio do campo {indGuia}, para que sejam apuradas com fechamento
+
+independente, para recolhimento em DARF.
+
+2.4. Para pessoas jurídicas, esse campo não deve ser informado.
 
 S-2190 – Registro Preliminar de Trabalhador
 
-Conceito: este evento é opcional, a ser utilizado alternativamente ao envio do evento S-2200. Tratase de um evento preliminar, contendo informações básicas do vínculo/contrato, podendo ser utilizado tanto em relação ao evento S-2200 quanto ao S-2300, sendo imprescindível complementar as informações da admissão para regularizar o registro do empregado ou o cadastro do trabalhador temporário ou sem vínculo. Não se aplica ao ingresso de servidores estatutários, independentemente do regime previdenciário. Quem está obrigado: este evento é opcional. Prazo de envio: até o final do dia imediatamente anterior ao do início da prestação do serviço pelo empregado admitido ou antes do envio de informação relativa à remuneração dos demais trabalhadores cuja transmissão pelo S-2300 seja obrigatória. Para os trabalhadores temporários (Lei nº 6.019, de 1974) o prazo de envio deste evento é de 5 dias úteis após a data do início das suas atividades. Pré-requisitos: envio do evento S-1000. Informações adicionais: 1.
+Conceito: este evento é opcional, a ser utilizado alternativamente ao envio do evento S-2200. Trata-
 
-Assuntos gerais
+se de um evento preliminar, contendo informações básicas do vínculo/contrato, podendo ser
 
-1.1.
+utilizado tanto em relação ao evento S-2200 quanto ao S-2300, sendo imprescindível complementar
 
-São informações obrigatórias para a recepção deste evento: CPF, data de nascimento, data de
+as informações da admissão para regularizar o registro do empregado ou o cadastro do trabalhador
 
-admissão ou do início da prestação do serviço, matrícula e código de categoria. A informação da natureza da atividade do trabalhador é obrigatória para o empregado, o agente público, o trabalhador avulso e para os trabalhadores das categorias listadas adiante: Categoria
+temporário ou sem vínculo. Não se aplica ao ingresso de servidores estatutários, independentemente
 
-Descrição
+do regime previdenciário.
 
-401 731
+Quem está obrigado: este evento é opcional.
 
-Dirigente Sindical - informação prestada pelo sindicato Contribuinte individual - Cooperado que presta serviços por intermédio de cooperativa de trabalho Contribuinte individual - Transportador cooperado que presta serviços por intermédio de cooperativa de trabalho Contribuinte individual - Cooperado filiado a cooperativa de produção
+Prazo de envio: até o final do dia imediatamente anterior ao do início da prestação do serviço pelo
 
-734 738
+empregado admitido ou antes do envio de informação relativa à remuneração dos demais
+
+trabalhadores cuja transmissão pelo S-2300 seja obrigatória. Para os trabalhadores temporários (Lei
+
+nº 6.019, de 1974) o prazo de envio deste evento é de 5 dias úteis após a data do início das suas
+
+atividades.
+
+Pré-requisitos: envio do evento S-1000.
+
+Informações adicionais:
+
+1. Assuntos gerais
+
+1.1. São informações obrigatórias para a recepção deste evento: CPF, data de nascimento, data de
+
+admissão ou do início da prestação do serviço, matrícula e código de categoria. A informação da
+
+natureza da atividade do trabalhador é obrigatória para o empregado, o agente público, o trabalhador
+
+avulso e para os trabalhadores das categorias listadas adiante:
+
+|  | Categoria |  |  | Descrição |  |
+| --- | --- | --- | --- | --- | --- |
+| 401 |  |  | Dirigente Sindical - informação prestada pelo sindicato |  |  |
+| 731 |  |  | Contribuinte individual - Cooperado que presta serviços por intermédio de cooperativa de trabalho |  |  |
+| 734 |  |  | Contribuinte individual - Transportador cooperado que presta serviços por intermédio de cooperativa de trabalho |  |  |
+| 738 |  |  | Contribuinte individual - Cooperado filiado a cooperativa de produção |  |  |
 
 210
 
@@ -6150,125 +7030,77 @@ A obrigatoriedade da informação dos afastamentos deve seguir o quadro adiante:
 
 252
 
-Código Descrição
-
-Indicação de obrigatoriedade Obrigatória, independentemente da quantidade de dias de afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], igual a [3XX] e {tpRegPrev} for igual a [1] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos
-
-Acidente/Doença do trabalho
-
-Acidente/Doença trabalho
-
-Afastamento/licença de servidor público Obrigatória para trabalhadores cujo {codCateg} for igual prevista em estatuto, sem remuneração a [3XX] ou [410]. Não deve ser enviada nos demais casos
-
-10
-
-11
-
-12
-
-13
-
-15
-
-16
-
-não
-
-relacionada
-
-ao
-
-Ver item 5.1 das “Informações adicionais” deste evento
-
-Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX] ou [3XX] Aposentadoria por invalidez (atual e {tpRegTrab} for igual a [1]. Facultativa nos casos em aposentadoria por incapacidade que o afastamento de trabalhadores cujo {codCateg} for permanente) igual a [3XX] e {tpRegTrab} for igual a [2]. Não deve ser enviada nos demais casos Acompanhamento Licença para acompanhamento de membro da família Facultativa enfermo Obrigatória para trabalhadores cujo {codCateg} for igual Afastamento/licença de servidor público a [410] ou [3XX] e {tpRegTrab} for igual a [2] e duração prevista em estatuto, com remuneração superior a 30 dias. Não deve ser enviada nos demais casos Obrigatória, nos casos que geram direito ao auxílioCárcere reclusão do RGPS ou benefício congênere do RPPS Obrigatória, nos casos em que o afastamento de Cargo Eletivo - Candidato a cargo eletivo - Lei trabalhadores cujo {codCateg} for igual a [1XX] ou [3XX] 7.664/1988 - art. 25, parágrafo único e {tpRegTrab} for igual a [1]. Não deve ser enviada nos Celetistas em geral demais casos Cargo Eletivo - Candidato a cargo eletivo - Lei Complementar 64/1990 - art. 1°, inciso II, alínea “l” - Servidor público, estatutário ou Obrigatória para trabalhadores cujo {codCateg} for igual não, dos órgãos ou entidades da a [1XX] ou [3XX] e {tpRegTrab} for igual a [1]. Não deve Administração Direta ou Indireta da União, ser enviada nos demais casos dos Estados, do Distrito Federal, dos Municípios e dos Territórios, inclusive das fundações mantidas pelo Poder Público Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], Gozo de férias ou recesso - Afastamento [901 ou 902], igual a [3XX] e {tpRegTrab} for igual a [1] temporário para o gozo de férias ou recesso ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos Licença remunerada - Lei, liberalidade da empresa ou Acordo/Convenção Coletiva de Facultativa Trabalho
+| Código | Descrição | Indicação de obrigatoriedade |
+| --- | --- | --- |
+| 1 | Acidente/Doença do trabalho | Obrigatória, independentemente da quantidade de dias de afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], igual a [3XX] e {tpRegPrev} for igual a [1] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| 3 | Acidente/Doença não relacionada ao trabalho | Ver item 5.1 das “Informações adicionais” deste evento |
+| 5 | Afastamento/licença de servidor público prevista em estatuto, sem remuneração | Obrigatória para trabalhadores cujo {codCateg} for igual a [3XX] ou [410]. Não deve ser enviada nos demais casos |
+| 6 | Aposentadoria por invalidez (atual aposentadoria por incapacidade permanente) | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX] ou [3XX] e {tpRegTrab} for igual a [1]. Facultativa nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [3XX] e {tpRegTrab} for igual a [2]. Não deve ser enviada nos demais casos |
+| 7 | Acompanhamento - Licença para acompanhamento de membro da família enfermo | Facultativa |
+| 10 | Afastamento/licença de servidor público prevista em estatuto, com remuneração | Obrigatória para trabalhadores cujo {codCateg} for igual a [410] ou [3XX] e {tpRegTrab} for igual a [2] e duração superior a 30 dias. Não deve ser enviada nos demais casos |
+| 11 | Cárcere | Obrigatória, nos casos que geram direito ao auxílio- reclusão do RGPS ou benefício congênere do RPPS |
+| 12 | Cargo Eletivo - Candidato a cargo eletivo - Lei 7.664/1988 - art. 25, parágrafo único - Celetistas em geral | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX] ou [3XX] e {tpRegTrab} for igual a [1]. Não deve ser enviada nos demais casos |
+| 13 | Cargo Eletivo - Candidato a cargo eletivo - Lei Complementar 64/1990 - art. 1°, inciso II, alínea “l” - Servidor público, estatutário ou não, dos órgãos ou entidades da Administração Direta ou Indireta da União, dos Estados, do Distrito Federal, dos Municípios e dos Territórios, inclusive das fundações mantidas pelo Poder Público | Obrigatória para trabalhadores cujo {codCateg} for igual a [1XX] ou [3XX] e {tpRegTrab} for igual a [1]. Não deve ser enviada nos demais casos |
+| 15 | Gozo de férias ou recesso - Afastamento temporário para o gozo de férias ou recesso | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [901 ou 902], igual a [3XX] e {tpRegTrab} for igual a [1] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| 16 | Licença remunerada - Lei, liberalidade da empresa ou Acordo/Convenção Coletiva de Trabalho | Facultativa |
 
 253
 
-17
+| 17 | Licença Maternidade | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| --- | --- | --- |
+| 18 | Licença-maternidade - Prorrogação por 60 dias, Lei11.770/2008 (Empresa Cidadã), inclusive para o responsável parental sobrevivente | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos |
+| 19 | Licença Maternidade - Afastamento temporário por motivo de aborto não criminoso | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| 20 | Licença-maternidade - Afastamento temporário por motivo de licença- maternidade decorrente de adoção ou guarda judicial de criança, inclusive para o cônjuge sobrevivente | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| 21 | Licença não remunerada ou suspensão contratual decorrente de obrigação legal incompatível com a continuação do serviço | Obrigatória, nos casos em que o afastamento ocorreu durante todo o mês calendário, sem remuneração, referente a trabalhadores das categorias [1XX], [2XX] [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| 22 | Mandato Eleitoral - Afastamento temporário para o exercício de mandato eleitoral | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX] em se tratando exclusivamente de empregado público, ou [3XX]. Não deve ser enviada nos demais casos |
+| 24 | Mandato Sindical - Afastamento temporário para exercício de mandato sindical | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [3XX] ou [721]. Não deve ser enviada nos demais casos |
+| 25 | Mulher vítima de violência - Lei 11.340/2006 - art. 9º, §2o, II - Lei Maria da Penha | Obrigatória, nos casos de afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| 26 | Participação de empregado no Conselho Nacional de Previdência Social-CNPS (art. 3º, Lei 8.213/1991) | Facultativa |
+| 27 | Qualificação - Afastamento por suspensão do contrato de acordo com o art 476-A da CLT | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX] ou igual a [3XX] e {tpRegTrab} for igual a [1]. Não deve ser enviada nos demais casos |
+| 28 | Representante Sindical - Afastamento pelo tempo que se fizer necessário, quando, na qualidade de representante de entidade sindical, estiver participando de reunião oficial de organismo internacional do qual o Brasil seja membro | Facultativa |
+| 29 | Serviço Militar - Afastamento temporário para prestar serviço militar obrigatório; | Obrigatória, nos casos em que o afastamento ocorreu durante todo o mês calendário, sem remuneração, |
 
-18
+254
 
-19
-
-20
-
-21
-
-22
-
-24
-
-25
-
-26
-
-27
-
-28
-
-29
-
-Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], Licença Maternidade [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos Obrigatória, nos casos em que o afastamento de Licença-maternidade - Prorrogação por 60 trabalhadores cujo {codCateg} for igual a [1XX], [2XX], dias, Lei11.770/2008 (Empresa Cidadã), [410] (apenas nos casos em que o ônus é do cessionário) inclusive para o responsável parental ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos sobrevivente demais casos Obrigatória, nos casos em que o afastamento de Licença Maternidade - Afastamento trabalhadores cujo {codCateg} for igual a [1XX], [2XX], temporário por motivo de aborto não [3XX] ou [410] (apenas nos casos em que o ônus é do criminoso cessionário). Facultativa, nos demais casos Licença-maternidade Afastamento Obrigatória, nos casos em que o afastamento de temporário por motivo de licençatrabalhadores cujo {codCateg} for igual a [1XX], [2XX], maternidade decorrente de adoção ou [3XX] ou [410] (apenas nos casos em que o ônus é do guarda judicial de criança, inclusive para o cessionário). Facultativa, nos demais casos cônjuge sobrevivente Obrigatória, nos casos em que o afastamento ocorreu Licença não remunerada ou suspensão durante todo o mês calendário, sem remuneração, contratual decorrente de obrigação legal referente a trabalhadores das categorias [1XX], [2XX] incompatível com a continuação do serviço [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos Obrigatória, nos casos em que o afastamento de Mandato Eleitoral - Afastamento temporário trabalhadores cujo {codCateg} for igual a [1XX] em se para o exercício de mandato eleitoral tratando exclusivamente de empregado público, ou [3XX]. Não deve ser enviada nos demais casos Obrigatória, nos casos em que o afastamento de Mandato Sindical - Afastamento temporário trabalhadores cujo {codCateg} for igual a [1XX], [2XX], para exercício de mandato sindical [3XX] ou [721]. Não deve ser enviada nos demais casos Obrigatória, nos casos de afastamento de trabalhadores Mulher vítima de violência - Lei 11.340/2006 cujo {codCateg} for igual a [1XX], [2XX], [3XX] ou [410] - art. 9º, §2o, II - Lei Maria da Penha (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos Participação de empregado no Conselho Nacional de Previdência Social-CNPS (art. 3º, Facultativa Lei 8.213/1991) Obrigatória, nos casos em que o afastamento de Qualificação - Afastamento por suspensão trabalhadores cujo {codCateg} for igual a [1XX] ou igual do contrato de acordo com o art 476-A da a [3XX] e {tpRegTrab} for igual a [1]. Não deve ser CLT enviada nos demais casos Representante Sindical - Afastamento pelo tempo que se fizer necessário, quando, na qualidade de representante de entidade Facultativa sindical, estiver participando de reunião oficial de organismo internacional do qual o Brasil seja membro Serviço Militar - Afastamento temporário Obrigatória, nos casos em que o afastamento ocorreu para prestar serviço militar obrigatório; durante todo o mês calendário, sem remuneração, 254
-
-31
-
-34
-
-35
-
-36
-
-37
-
-38
-
-39
-
-40
-
-41
-
-42
-
-43
-
-44
-
-45
-
-Servidor Público em Disponibilidade
-
-referente atrabalhadores das categorias [1XX], [2XX], [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [301] ou [307]. Não deve ser enviada nos demais casos
-
-Inatividade do trabalhador avulso (portuário Obrigatória, nos casos em que o afastamento de ou não portuário) por período superior a 90 trabalhadores cujo {codCateg} for igual a [2XX]. Não dias deve ser enviada nos demais casos Obrigatória, nos casos em que o afastamento de Licença Maternidade - Antecipação e/ou trabalhadores cujo {codCateg} for igual a [1XX], [2XX], prorrogação mediante atestado médico [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos Obrigatória, nos casos em que o afastamento de Afastamento temporário de exercente de trabalhadores cujo {codCateg} for igual a [303] ou [304]. mandato eletivo para cargo em comissão Não deve ser enviada nos demais casos Obrigatória, nos casos em que o afastamento de Suspensão temporária do contrato de trabalhadores cujo {codCateg} for igual a [1XX]. Não trabalho nos termos da MP 936/2020 deve ser enviada nos demais casos Obrigatória, nos casos em que o afastamento de Impedimento de concorrência à escala para trabalhadores cujo {codCateg} for igual a [2XX]. Não trabalho avulso deve ser enviada nos demais casos Obrigatória, nos casos em que o afastamento de Suspensão de pagamento de servidor por trabalhadores cujo {codCateg} for igual a [3XX] ou [410] não recadastramento (quando a categoria de origem for igual a [3XX]). Não deve ser enviada nos demais casos Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [410], a Exercício em outro órgão de servidor ou categoria de origem for igual a [3XX] e o órgão empregado público cedido declarante continua informando remuneração. Não deve ser enviada nos demais casos. Qualificação - Afastamento por suspensão Obrigatória, nos casos em que o afastamento de do contrato de acordo com o art. 15 da Lei trabalhadores cujo {codCateg} for igual a [1XX]. Não 14.457/2022 deve ser enviada nos demais casos. Qualificação - Afastamento por suspensão Obrigatória, nos casos em que o afastamento de do contrato de acordo com o art. 17 da Lei trabalhadores cujo {codCateg} for igual a [1XX]. Não 14.457/2022 deve ser enviada nos demais casos. Licença Maternidade - Prorrogação por 60 Obrigatória, nos casos em que o afastamento de dias Lei 15.156/2025 - Criança com trabalhadores cujo {codCateg} for igual a [1XX], [2XX], deficiência permanente decorrente de [3XX] ou [410] (apenas nos casos em que o ônus é do síndrome congênita associada ao vírus Zika cessionário). Facultativa, nos demais casos Suspensão contratual decorrente de Obrigatória, nos casos em que o afastamento de ajuizamento de reclamação trabalhista trabalhadores das categorias [1XX] ou [3XX] com pleiteando rescisão indireta do contrato tpRegTrab [1]. Não deve ser enviada nos demais casos Obrigatória, nos casos em que o afastamento de Suspensão contratual para ajuizamento de trabalhadores das categorias [1XX] ou [3XX] com inquérito para apuração de falta grave tpRegTrab [1]. Não deve ser enviada nos demais casos
+|  |  | referente atrabalhadores das categorias [1XX], [2XX], [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| --- | --- | --- |
+| 31 | Servidor Público em Disponibilidade | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [301] ou [307]. Não deve ser enviada nos demais casos |
+| 34 | Inatividade do trabalhador avulso (portuário ou não portuário) por período superior a 90 dias | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [2XX]. Não deve ser enviada nos demais casos |
+| 35 | Licença Maternidade - Antecipação e/ou prorrogação mediante atestado médico | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| 36 | Afastamento temporário de exercente de mandato eletivo para cargo em comissão | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [303] ou [304]. Não deve ser enviada nos demais casos |
+| 37 | Suspensão temporária do contrato de trabalho nos termos da MP 936/2020 | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX]. Não deve ser enviada nos demais casos |
+| 38 | Impedimento de concorrência à escala para trabalho avulso | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [2XX]. Não deve ser enviada nos demais casos |
+| 39 | Suspensão de pagamento de servidor por não recadastramento | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [3XX] ou [410] (quando a categoria de origem for igual a [3XX]). Não deve ser enviada nos demais casos |
+| 40 | Exercício em outro órgão de servidor ou empregado público cedido | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [410], a categoria de origem for igual a [3XX] e o órgão declarante continua informando remuneração. Não deve ser enviada nos demais casos. |
+| 41 | Qualificação - Afastamento por suspensão do contrato de acordo com o art. 15 da Lei 14.457/2022 | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX]. Não deve ser enviada nos demais casos. |
+| 42 | Qualificação - Afastamento por suspensão do contrato de acordo com o art. 17 da Lei 14.457/2022 | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX]. Não deve ser enviada nos demais casos. |
+| 43 | Licença Maternidade - Prorrogação por 60 dias Lei 15.156/2025 - Criança com deficiência permanente decorrente de síndrome congênita associada ao vírus Zika | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [3XX] ou [410] (apenas nos casos em que o ônus é do cessionário). Facultativa, nos demais casos |
+| 44 | Suspensão contratual decorrente de ajuizamento de reclamação trabalhista pleiteando rescisão indireta do contrato | Obrigatória, nos casos em que o afastamento de trabalhadores das categorias [1XX] ou [3XX] com tpRegTrab [1]. Não deve ser enviada nos demais casos |
+| 45 | Suspensão contratual para ajuizamento de inquérito para apuração de falta grave | Obrigatória, nos casos em que o afastamento de trabalhadores das categorias [1XX] ou [3XX] com tpRegTrab [1]. Não deve ser enviada nos demais casos |
 
 255
 
-46
+| 46 | Licença paternidade | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos |
+| --- | --- | --- |
+| 47 | Licença-paternidade - Prorrogação prevista na Lei 11.770/2008 (Empresa Cidadã), inclusive para o responsável parental sobrevivente | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos |
+| 48 | Licença-paternidade - Afastamento temporário por motivo de licença- paternidade para o responsável parental sobrevivente ou decorrente de adoção ou de guarda judicial de criança ou adolescente | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos |
+| 49 | Licença-paternidade - Antecipação e/ou prorrogação mediante atestado médico | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos |
+| 50 | Licença-paternidade - Prorrogação de 1/3 do período em razão de nascimento ou adoção de criança ou adolescente com deficiência (art. 12 da Lei 15.371/2026) | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos |
+| 51 | Licença-paternidade - Equiparação à licença- maternidade por ausência materna no registro civil de nascimento | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos |
+| 52 | Licença-paternidade - Equiparação à licença- maternidade por adoção ou guarda judicial para fins de adoção apenas pelo pai | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [410] a(penas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos |
+| 53 | Licença-maternidade - Afastamento de atividade insalubre em caso de inexistência de atividade/local salubre, enquanto durara gestação/lactação (art. 394-A, § 3º, da CLT) | Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos |
 
-47
+2.2. Os afastamentos não elencados na Tabela 18 não devem ser informados, a menos que o
 
-48
+declarante opte por enquadrá-los nos tipos “16 – Licença remunerada – Lei, liberalidade da empresa
 
-49
+ou Acordo/Convenção Coletiva de Trabalho” ou “21 - Licença não remunerada ou suspensão
 
-50
+contratual decorrente de obrigação legal incompatível com a continuação do serviço”, conforme o
 
-51
+caso.
 
-52
-
-53
-
-2.2.
-
-Obrigatória, nos casos em que o afastamento de trabalhadores cujo {codCateg} for igual a [1XX], [2XX], Licença paternidade [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos Licença-paternidade - Prorrogação prevista Obrigatória, nos casos em que o afastamento de na Lei 11.770/2008 (Empresa Cidadã), trabalhadores cujo {codCateg} for igual a [1XX], [2XX], inclusive para o responsável parental [410] (apenas nos casos em que o ônus é do cessionário) sobrevivente ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos Licença-paternidade Afastamento Obrigatória, nos casos em que o afastamento de temporário por motivo de licençatrabalhadores cujo {codCateg} for igual a [1XX], [2XX], paternidade para o responsável parental [410] (apenas nos casos em que o ônus é do cessionário) sobrevivente ou decorrente de adoção ou de ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos guarda judicial de criança ou adolescente demais casos Obrigatória, nos casos em que o afastamento de Licença-paternidade - Antecipação e/ou trabalhadores cujo {codCateg} for igual a [1XX], [2XX], prorrogação mediante atestado médico [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos Licença-paternidade - Prorrogação de 1/3 do Obrigatória, nos casos em que o afastamento de período em razão de nascimento ou adoção trabalhadores cujo {codCateg} for igual a [1XX], [2XX], de criança ou adolescente com deficiência [410] (apenas nos casos em que o ônus é do cessionário) (art. 12 da Lei 15.371/2026) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos Licença-paternidade - Equiparação à licençaObrigatória, nos casos em que o afastamento de maternidade por ausência materna no trabalhadores cujo {codCateg} for igual a [1XX], [2XX], registro civil de nascimento [410] (apenas nos casos em que o ônus é do cessionário) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos Obrigatória, nos casos em que o afastamento de Licença-paternidade - Equiparação à licençatrabalhadores cujo {codCateg} for igual a [1XX], [2XX], maternidade por adoção ou guarda judicial [410] a(penas nos casos em que o ônus é do cessionário) para fins de adoção apenas pelo pai ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos Licença-maternidade - Afastamento de Obrigatória, nos casos em que o afastamento de atividade insalubre em caso de inexistência trabalhadores cujo {codCateg} for igual a [1XX], [2XX], de atividade/local salubre, enquanto durara [410] (apenas nos casos em que o ônus é do cessionário) gestação/lactação (art. 394-A, § 3º, da CLT) ou [3XX] e {tpRegPrev} for igual a [1]. Facultativa, nos demais casos
-
-Os afastamentos não elencados na Tabela 18 não devem ser informados, a menos que o
-
-declarante opte por enquadrá-los nos tipos “16 – Licença remunerada – Lei, liberalidade da empresa ou Acordo/Convenção Coletiva de Trabalho” ou “21 - Licença não remunerada ou suspensão contratual decorrente de obrigação legal incompatível com a continuação do serviço”, conforme o caso. 3.
-
-Informação da data do início e do término do afastamento
+3. Informação da data do início e do término do afastamento
 
 256
 
@@ -7198,25 +8030,54 @@ tributária vigente no período de apuração desse evento. Por exemplo, caso o 
 
 S-2300 – Trabalhador Sem Vínculo de Emprego/Estatutário - Início
 
-Conceito: este evento é utilizado para prestar informações cadastrais relativas a trabalhadores que não possuem vínculo de emprego/estatutário com o declarante e a estagiários. Quem está obrigado: o empregador/órgão público, órgão gestor de mão de obra, o sindicato de trabalhadores avulsos não portuários e a cooperativa, quando utilizarem mão de obra dos seguintes trabalhadores, sem vínculo de emprego ou estatutário e o concedente de estágio: Código 201 202 304 305
+Conceito: este evento é utilizado para prestar informações cadastrais relativas a trabalhadores que
 
-401 410 721 722 723 731
+não possuem vínculo de emprego/estatutário com o declarante e a estagiários.
 
-Descrição Trabalhador Avulso Portuário Trabalhador Avulso Não Portuário Servidor público exercente de mandato eletivo, inclusive com exercício de cargo em comissão Servidor Público indicado para conselho ou órgão deliberativo, na condição de representante do governo, órgão ou entidade da administração pública (Excluído) Dirigente Sindical - informação prestada pelo Sindicato Trabalhador cedido/exercício em outro órgão/juiz auxiliar - Informação prestada pelo cessionário/destino Contribuinte individual - Diretor não empregado, com FGTS Contribuinte individual - Diretor não empregado, sem FGTS
+Quem está obrigado: o empregador/órgão público, órgão gestor de mão de obra, o sindicato de
 
-901 902
+trabalhadores avulsos não portuários e a cooperativa, quando utilizarem mão de obra dos seguintes
 
-Contribuinte individual - Empresários, sócios e membro de conselho de administração ou fiscal Contribuinte individual - Cooperado que presta serviços por intermédio de Cooperativa de Trabalho Contribuinte individual - Transportador Cooperado que presta serviços por intermédio de cooperativa de trabalho Contribuinte individual - Cooperado filiado a Cooperativa de Produção Contribuinte individual - Associado eleito para direção de Cooperativa, associação ou entidade de classe de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde que recebam remuneração Contribuinte individual - Membro de conselho tutelar, nos termos da Lei nº 8.069, de 13 de julho de 1990 Estagiário Médico residente, residente em área profissional de saúde ou médico em curso de formação
+trabalhadores, sem vínculo de emprego ou estatutário e o concedente de estágio:
 
-906
+|  | Código |  |  | Descrição |  |
+| --- | --- | --- | --- | --- | --- |
+| 201 |  |  | Trabalhador Avulso Portuário |  |  |
+| 202 |  |  | Trabalhador Avulso Não Portuário |  |  |
+| 304 |  |  | Servidor público exercente de mandato eletivo, inclusive com exercício de cargo em comissão |  |  |
+| 305 |  |  | Servidor Público indicado para conselho ou órgão deliberativo, na condição de representante do governo, órgão ou entidade da administração pública |  |  |
+|  |  |  | (Excluído) |  |  |
+| 401 |  |  | Dirigente Sindical - informação prestada pelo Sindicato |  |  |
+| 410 |  |  | Trabalhador cedido/exercício em outro órgão/juiz auxiliar - Informação prestada pelo cessionário/destino |  |  |
+| 721 |  |  | Contribuinte individual - Diretor não empregado, com FGTS |  |  |
+| 722 |  |  | Contribuinte individual - Diretor não empregado, sem FGTS |  |  |
+| 723 |  |  | Contribuinte individual - Empresários, sócios e membro de conselho de administração ou fiscal |  |  |
+| 731 |  |  | Contribuinte individual - Cooperado que presta serviços por intermédio de Cooperativa de Trabalho |  |  |
+| 734 |  |  | Contribuinte individual - Transportador Cooperado que presta serviços por intermédio de cooperativa de trabalho |  |  |
+| 738 |  |  | Contribuinte individual - Cooperado filiado a Cooperativa de Produção |  |  |
+| 761 |  |  | Contribuinte individual - Associado eleito para direção de Cooperativa, associação ou entidade de classe de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde que recebam remuneração |  |  |
+| 771 |  |  | Contribuinte individual - Membro de conselho tutelar, nos termos da Lei nº 8.069, de 13 de julho de 1990 |  |  |
+| 901 |  |  | Estagiário |  |  |
+| 902 |  |  | Médico residente, residente em área profissional de saúde ou médico em curso de formação |  |  |
+| 906 |  |  | Beneficiário do Programa Nacional de Prestação de Serviço Civil Voluntário |  |  |
 
-Beneficiário do Programa Nacional de Prestação de Serviço Civil Voluntário
+Além dos trabalhadores relacionados acima, o declarante pode cadastrar, opcionalmente, outros
 
-734 738 761
+contribuintes individuais, que achar necessário, para facilitar seu controle interno, bem como outros
 
-771
+trabalhadores (em sentido amplo), como os das categorias 903 (bolsista) e 904 (participante de curso
 
-Além dos trabalhadores relacionados acima, o declarante pode cadastrar, opcionalmente, outros contribuintes individuais, que achar necessário, para facilitar seu controle interno, bem como outros trabalhadores (em sentido amplo), como os das categorias 903 (bolsista) e 904 (participante de curso de formação, como etapa de concurso público, sem vínculo de emprego/estatutário). A parte concedente de estágio é obrigada a enviar os dados dos estagiários, independentemente da sua relação civil com o agente de integração e de eles receberem bolsa. Da mesma forma, deve informar os eventos S-1200 e S-1210. Por conseguinte, o agente de integração fica desobrigado de enviar os dados dos estagiários de seus clientes. 294
+de formação, como etapa de concurso público, sem vínculo de emprego/estatutário).
+
+A parte concedente de estágio é obrigada a enviar os dados dos estagiários, independentemente da
+
+sua relação civil com o agente de integração e de eles receberem bolsa. Da mesma forma, deve
+
+informar os eventos S-1200 e S-1210. Por conseguinte, o agente de integração fica desobrigado de
+
+enviar os dados dos estagiários de seus clientes.
+
+294
 
 Os trabalhadores da categoria 305, 401, 723 e 761 só precisam ser informados se receberem remuneração decorrente de trabalho ou da representação diretamente do declarante. A categoria 903 engloba todos os bolsistas, incluindo os atletas não profissional que recebem bolsa. Os estagiários e médicos residentes são enquadrados em categoria própria, respectivamente 901 e 902. Prazo de envio: deve ser transmitido até o dia 15 (quinze) do mês subsequente ao do início da prestação de serviços/estágio, independentemente do regime previdenciário ao qual o trabalhador esteja vinculado, ou antes da transmissão de qualquer outro evento não periódico relativo a esse trabalhador/estagiário. Este prazo é postergado para o primeiro dia útil seguinte quando cair em dia não útil para fins fiscais. Observação: devem ser observadas as regras contidas nos itens 20.1 e 20.2 do capítulo I deste Manual para o cadastramento inicial e informação de vínculos iniciados entre o início da obrigatoriedade dos eventos não periódicos e o início da obrigatoriedade dos eventos periódico. Pré-requisitos: envio do evento S-1000. Informações Adicionais: 1.
 
@@ -8068,145 +8929,303 @@ a) com relação ao FGTS, devem ser informadas todas as bases de cálculo reconh
 
 b) com relação à contribuição previdenciária, as bases de cálculo devem ser informadas normalmente, ainda que o recolhimento correspondente seja feito mediante guia emitida diretamente pela Vara do Trabalho. Isso porque os valores informados neste evento serão utilizados pelos sistemas governamentais para recompor o salário de contribuição do trabalhador. Entretanto, as bases de 339
 
-cálculo referentes à guia emitida diretamente pela Vara do Trabalho não devem ser informadas no evento S-2501, uma vez que as informações desse evento, integrado com a DCTFWeb, resultam em geração de guia de recolhimento. Orientações específicas constam no item relativo ao evento S-2501 deste manual. Exemplo: processo contém os seguintes valores abaixo: 04/2022
+cálculo referentes à guia emitida diretamente pela Vara do Trabalho não devem ser informadas no
 
-05/2022
+evento S-2501, uma vez que as informações desse evento, integrado com a DCTFWeb, resultam em
 
-Total
+geração de guia de recolhimento. Orientações específicas constam no item relativo ao evento S-2501
 
-700,00
+deste manual.
 
-800,00
+Exemplo: processo contém os seguintes valores abaixo:
 
-1.500,00
+|  |  |  |  | 04/2022 | 05/2022 | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| A | Horas extras |  |  | 700,00 | 800,00 | 1.500,00 |
+| B | Contribuição Previdenciária descontada do reclamante |  |  | 62,06 | 70,06 | 132,12 |
+| C | Atualização dos valores |  |  | 15,34 | 17,53 | 32,87 |
+| D | Valor líquido devido ao reclamante (A-B+C) |  |  | 653,28 | 746,39 | 1.399,67 |
+| E | Contribuição Previdenciária patronal |  |  | 140,00 | 160,00 | 300,00 |
+| F | GILRAT |  |  | 21,00 | 24,00 | 45,00 |
+| G | Valor total devido de contribuição previdenciária (B+E+F) |  |  | 223,06 | 254,06 | 477,12 |
+| H | Atualização e Multa |  |  | 23,45 | 26,71 | 50,16 |
+| I |  | Total devido de contribuição previdenciária |  | 246,51 | 280,77 | 527,28 |
+|  |  | atualizado (G+H) |  |  |  |  |
+| J | FGTS |  |  | 56,00 | 64,00 | 120,00 |
+| K | Total (D+I+J) |  |  | 955,79 | 1.091,16 | 2.048,98 |
 
-62,06
+i) se há um depósito judicial no valor de R$ 2.100,00, portanto suficiente para a quitação do valor
 
-70,06
+integral da condenação, o evento S-2500 deve ser informado normalmente, com todas as bases de
 
-132,12
+cálculo de contribuição previdenciária e de FGTS, ainda que este seja quitado por depósito judicial,
 
-Horas extras Contribuição Previdenciária descontada do reclamante Atualização dos valores
+em razão de determinação da própria Vara do Trabalho.
 
-15,34
+ii) se há um depósito judicial no valor de R$ 1.439,67, e a Vara do Trabalho definiu que o valor do
 
-17,53
+depósito será utilizado para a quitação do crédito líquido do reclamante (R$ 1.399,67) e de parte do
 
-32,87
+FGTS (R$ 40,00) para quitação parcial da competência 04/2022. Nesse caso, este evento deve ser
 
-Valor líquido devido ao reclamante (A-B+C)
+enviado com o valor da base de cálculo total de FGTS e de contribuição previdenciária, com os valores
 
-653,28
+de R$ 700,00 relativo à competência 04/2022 e de R$ 800,00 referente à competência 05/2022.
 
-746,39
+Quanto ao FGTS, o empregador deve utilizar a opção de edição de valores na funcionalidade de Guia
 
-1.399,67
+Parametrizada do sistema FGTS Digital para recolher apenas os valores ainda devidos (R$ 16,00 de
 
-Contribuição Previdenciária patronal
+FGTS) da competência 04/2022, além de recolher todo o valor da competência 05/2022 (R$ 64,00 de
 
-140,00
-
-160,00
-
-300,00
-
-GILRAT
-
-21,00
-
-24,00
-
-45,00
-
-Valor total devido previdenciária (B+E+F)
-
-223,06
-
-254,06
-
-477,12
-
-Atualização e Multa
-
-23,45
-
-26,71
-
-50,16
-
-Total devido de contribuição previdenciária atualizado (G+H)
-
-246,51
-
-280,77
-
-527,28
-
-FGTS
-
-56,00
-
-64,00
-
-120,00
-
-Total (D+I+J)
-
-955,79
-
-1.091,16
-
-2.048,98
-
-A B
-
-de
-
-contribuição
-
-i) se há um depósito judicial no valor de R$ 2.100,00, portanto suficiente para a quitação do valor integral da condenação, o evento S-2500 deve ser informado normalmente, com todas as bases de cálculo de contribuição previdenciária e de FGTS, ainda que este seja quitado por depósito judicial, em razão de determinação da própria Vara do Trabalho. ii) se há um depósito judicial no valor de R$ 1.439,67, e a Vara do Trabalho definiu que o valor do depósito será utilizado para a quitação do crédito líquido do reclamante (R$ 1.399,67) e de parte do FGTS (R$ 40,00) para quitação parcial da competência 04/2022. Nesse caso, este evento deve ser enviado com o valor da base de cálculo total de FGTS e de contribuição previdenciária, com os valores de R$ 700,00 relativo à competência 04/2022 e de R$ 800,00 referente à competência 05/2022. Quanto ao FGTS, o empregador deve utilizar a opção de edição de valores na funcionalidade de Guia Parametrizada do sistema FGTS Digital para recolher apenas os valores ainda devidos (R$ 16,00 de FGTS) da competência 04/2022, além de recolher todo o valor da competência 05/2022 (R$ 64,00 de FGTS).
+FGTS).
 
 340
 
-7.1.10. Nos casos em que a decisão judicial/acordo determina o pagamento de indenização substitutiva da garantia de emprego, a competência a ser informada no campo {compFim} deve corresponder a, no máximo, o mês em que a decisão foi proferida ou o acordo foi celebrado. 7.1.11. Se a decisão reconhece um vínculo empregatício e além de determinar a formalização desse vínculo, condena a empresa ao pagamento de verbas salariais e rescisórias complementares e ao recolhimento de contribuição previdenciária e de FGTS incidentes sobre o salário mensal pago à época bem como sobre as verbas salariais e rescisórias complementares, o declarante deve informar neste evento as bases correspondentes a esse salário acrescidas das incidentes sobre as verbas salariais e rescisórias deferidas no processo. Por exemplo, se a decisão reconheceu o vínculo de emprego de 01/03/2024 a 31/08/2024, com salário mensal de R$ 1.700,00 (foi reconhecido que o pagamento mensal ocorreu na época própria) e condenou a empresa ao pagamento dos seguintes valores: ✓ Horas extras: período de 03/2024 a 07/2024 no valor de R$ 300,00 em cada mês. ✓ Verbas rescisórias no valor de: - Aviso prévio indenizado: R$ 2.000,00 - Saldo de salários mês da rescisão: R$ 1.700,00 - Horas extras 08/2024: R$ 300,00 - Férias proporcionais (7/12 avos): R$ 1.166,67 - 1/3 de férias proporcionais: R$ 388,89 - 13º salário proporcional (6/12 avos): R$ 1.000,00 - 13º salário sobre o aviso prévio indenizado: R$ 166,67 Neste caso, devem ser prestadas informações conforme descrito no quadro abaixo: infoVlr compIni 2024-03 idePeriodo perRef 2024-03 2024-04 2024-05 2024-06 2024-07 2024-08 idePeriodo perRef 2024-03 2024-04 2024-05
+7.1.10. Nos casos em que a decisão judicial/acordo determina o pagamento de indenização
 
-compFim 2024-08 vrBcCpMensal 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 vrBcFGTSProcTrab 2.000,00 2.000,00 2.000,00
+substitutiva da garantia de emprego, a competência a ser informada no campo {compFim} deve
 
-indReperc 1 baseCalculo vrBcCp13 0,00 0,00 0,00 0,00 0,00 1.166,67 infoFGTS vrBcFGTSSefip 341
+corresponder a, no máximo, o mês em que a decisão foi proferida ou o acordo foi celebrado.
 
-vrBcFGTSDecAnt -
+7.1.11. Se a decisão reconhece um vínculo empregatício e além de determinar a formalização desse
 
-2024-06 2.000,00 2024-07 2.000,00 2024-08 5.166,67 7.2. Para fins previdenciários
+vínculo, condena a empresa ao pagamento de verbas salariais e rescisórias complementares e ao
 
-7.2.1. As bases informadas neste evento são complementares às já prestadas ao eSocial ou GFIP. Caso seus valores sejam declarados também nos eventos remuneratórios do eSocial ou na GFIP irá gerar duplicidade. Para informação das bases mensais e cálculo das contribuições previdenciárias devem ser adotados os procedimentos previstos nos arts. 72 a 79 da IN RFB nº 2110 de 17 de outubro de 2022. Exemplificando: se o declarante enviou GFIP informando remuneração de R$ 1.300,00 para um trabalhador relativo às competências 07/2017 e 12/2017 e esse trabalhador obteve na justiça, em 15/10/2023, na ação referida no item 7.1.1, o direito de receber horas extras relativas à competência 09/2017, no valor de R$ 700,00 e à competência 11/2017, no valor de R$ 850,00. O declarante deve informar neste evento: compIni 2017-07 idePeriodo PerRef 2017-09 2017-11
+recolhimento de contribuição previdenciária e de FGTS incidentes sobre o salário mensal pago à época
 
-infoVlr compFim indrReperc 2017-12 1 baseCalculo vrBcCpMensal vrBcCp13 700,00 0,00 850,00 0,00
+bem como sobre as verbas salariais e rescisórias complementares, o declarante deve informar neste
 
-7.2.2. (Excluído) 7.2.3. O declarante deve informar neste evento, individualizado por competência, o valor da base de cálculo da contribuição previdenciária e de terceiros relativa às parcelas com natureza remuneratória devidas em decorrência da decisão ou acordo, bem como a base referente ao 13º salário. Ressalte-se que, conforme quadro demonstrativo do exemplo tratado no item 7.2.1, só precisam ser informadas as competências em relação às quais há base de cálculo a ser declarada. Será presumido o valor “0,00” para as bases de cálculos relativas às competências não incluídas neste grupo. 7.2.4. Quando houver mudança de categoria no período abrangido pela decisão/acordo, o declarante deve preencher também o grupo [baseMudCateg] informando as bases de cálculo previdenciárias já declaradas, caso se enquadre em uma das hipóteses do item 5.2, alínea “c” deste evento. Por exemplo, trabalhador de empresa pertencente ao Grupo 2 do eSocial nela prestou serviços no período 01/07/2019 a 10/05/2020, sendo que de 01/07/2019 a 31/12/2019 foi contratado como autônomo, recebendo R$ 2.000,00 mensais, sem ter sido realizado cadastro no evento S-2300; e de 01/01/2020 a 10/05/2020 foi contratado como empregado, com salário mensal de R$ 2.100,00, 342
+evento as bases correspondentes a esse salário acrescidas das incidentes sobre as verbas salariais e
 
-devidamente formalizado no eSocial. Ingressou com reclamatória trabalhista pleiteando o reconhecimento do vínculo empregatício do período em que trabalhou como autônomo (01/07/2019 a 31/12/2019), bem como o pagamento de horas extras na competência 01/2020 (R$ 550,00) e 03/2020 (R$ 600,00). A decisão julgou procedente o pedido, reconhecendo o vínculo empregatício e condenando o empregador ao pagamento das horas extras pleiteadas, ao pagamento do 13º salário do período em que o vínculo foi reconhecido e ao recolhimento da contribuição previdenciária incidente sobre toda a condenação. O declarante deve retificar a data de admissão do evento S-2200 para 01/07/2019 e preencher os campos {indAdmissao} com [3] e {nrProcTrab} com o número da reclamatória. No evento S-2500, devem ser preenchidos os campos {indCateg} com [N], {tpContr} com [2] e {indContr} com [S], para referenciar o evento S-2200 retificado. Além disso, este evento deve conter as seguintes informações: infoVlr compIni compFim indReperc 2019-07 2020-05 1 idePeriodo baseCalculo baseMudCateg perRef vrBcCpMensal vrBcCp13 codCateg vrBcCPrev 2019-07 701 2000,00 2019-08 701 2000,00 2019-09 701 2000,00 2019-10 701 2000,00 2019-11 701 2000,00 2019-12 0,00 1000,00 701 2000,00 2020-01 550,00 0,00 2020-03 600,00 0,00 Observação: o valor da base de cálculo relativa ao décimo terceiro salário deve ser informado na competência mm/aaaa em que a verba é devida. 7.2.5. (Excluído) 7.2.6. Nos casos em que um acordo não identifica as competências em que deve ser recolhida a contribuição previdenciária e as informações constantes no processo não são suficientes para identificá-las, o declarante deve distribuir a base de cálculo pelas competências integrantes do período reclamado. Por exemplo: empregado de empresa do Grupo 1 do eSocial ingressou com reclamatória trabalhista pleiteando pagamento de horas extras referentes ao período de 01/2018 a 10/2018. No processo, após a entrada em produção deste evento, foi feito um acordo no valor de R$ 1.600,00 a esse título e não houve identificação das competências às quais as horas extras se referiam. Nesse caso, os grupos [idePeriodo] devem ser preenchidos, com as bases de cálculo correspondentes, conforme informações descritas no quadro abaixo. 343
+rescisórias deferidas no processo. Por exemplo, se a decisão reconheceu o vínculo de emprego de
 
-compIni 2018-01 idePeriodo perRef 2018-01 2018-02 2018-03 2018-04 2018-05 2018-06 2018-07 2018-08 2018-09 2018-10
+01/03/2024 a 31/08/2024, com salário mensal de R$ 1.700,00 (foi reconhecido que o pagamento
 
-infoVlr compFim 2018-10 baseCalculo vrBcCpMensal vrBcCp13 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00
+mensal ocorreu na época própria) e condenou a empresa ao pagamento dos seguintes valores:
 
-indReperc 1 baseMudCateg codCateg vrBcCPrev -
+✓ Horas extras: período de 03/2024 a 07/2024 no valor de R$ 300,00 em cada mês.
 
-7.2.7. (Excluído) 7.2.8. O campo informação de agente nocivo {infoAgNocivo} deve ser preenchido para cada uma das competências informadas neste evento, indicando o código que representa o grau de exposição a agentes nocivos, conforme tabela: Código
+✓ Verbas rescisórias no valor de:
 
-Descrição
+- Aviso prévio indenizado: R$ 2.000,00
 
-Não exposto a agente nocivo na atividade atual
+- Saldo de salários mês da rescisão: R$ 1.700,00
 
-Exposição a agente nocivo – aposentadoria especial aos 15 anos de trabalho
+- Horas extras 08/2024: R$ 300,00
 
-Exposição a agente nocivo – aposentadoria especial aos 20 anos de trabalho
+- Férias proporcionais (7/12 avos): R$ 1.166,67
 
-Exposição a agente nocivo – aposentadoria especial aos 25 anos de trabalho
+- 1/3 de férias proporcionais: R$ 388,89
 
-7.2.9. O grupo [infoInterm] deve ser preenchido para cada uma das competências informadas neste evento somente para trabalhador intermitente (categoria 111), com as informações do(s) dia(s) e/ou a(s) hora(s) trabalhadas conforme o processo da Reclamatória Trabalhista. A informação deste grupo tem caráter complementar à já prestada em eventos S-1200. Se as bases informadas neste evento são referentes aos mesmos dias já informados no correspondente evento S-1200 (por exemplo, foram deferidas apenas diferenças salariais decorrentes de mudança de critério de cálculos ou acréscimo de novas verbas), deve ser informado neste evento o dia [0]. Por outro lado, caso as bases informadas neste evento sejam referentes a dias distintos dos já informados no correspondente evento S-1200, devem ser informados esses dias neste evento.
+- 13º salário proporcional (6/12 avos): R$ 1.000,00
 
-a) Devem ser informados no campo {dia}, individualmente, os dias trabalhados na competência de apuração, ainda não informados nos correspondentes eventos S-1200. Por exemplo, se no mês de 344
+- 13º salário sobre o aviso prévio indenizado: R$ 166,67
+
+Neste caso, devem ser prestadas informações conforme descrito no quadro abaixo:
+
+| infoVlr |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| compIni | compFim |  | indReperc |  |
+| 2024-03 | 2024-08 |  | 1 |  |
+| idePeriodo | baseCalculo |  |  |  |
+| perRef | vrBcCpMensal | vrBcCp13 |  |  |
+| 2024-03 | 2.000,00 | 0,00 |  |  |
+| 2024-04 | 2.000,00 | 0,00 |  |  |
+| 2024-05 | 2.000,00 | 0,00 |  |  |
+| 2024-06 | 2.000,00 | 0,00 |  |  |
+| 2024-07 | 2.000,00 | 0,00 |  |  |
+| 2024-08 | 2.000,00 | 1.166,67 |  |  |
+| idePeriodo | infoFGTS |  |  |  |
+| perRef | vrBcFGTSProcTrab | vrBcFGTSSefip |  | vrBcFGTSDecAnt |
+| 2024-03 | 2.000,00 | - |  | - |
+| 2024-04 | 2.000,00 | - |  | - |
+| 2024-05 | 2.000,00 | - |  | - |
+
+341
+
+| 2024-06 | 2.000,00 | - | - |
+| --- | --- | --- | --- |
+| 2024-07 | 2.000,00 | - | - |
+| 2024-08 | 5.166,67 | - | - |
+
+7.2. Para fins previdenciários
+
+7.2.1. As bases informadas neste evento são complementares às já prestadas ao eSocial ou GFIP. Caso
+
+seus valores sejam declarados também nos eventos remuneratórios do eSocial ou na GFIP irá gerar
+
+duplicidade. Para informação das bases mensais e cálculo das contribuições previdenciárias devem
+
+ser adotados os procedimentos previstos nos arts. 72 a 79 da IN RFB nº 2110 de 17 de outubro de
+
+2022.
+
+Exemplificando: se o declarante enviou GFIP informando remuneração de R$ 1.300,00 para um
+
+trabalhador relativo às competências 07/2017 e 12/2017 e esse trabalhador obteve na justiça, em
+
+15/10/2023, na ação referida no item 7.1.1, o direito de receber horas extras relativas à competência
+
+09/2017, no valor de R$ 700,00 e à competência 11/2017, no valor de R$ 850,00. O declarante deve
+
+informar neste evento:
+
+| infoVlr |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| compIni | compFim |  |  | indrReperc |  |  |
+| 2017-07 | 2017-12 |  |  | 1 |  |  |
+| idePeriodo | baseCalculo |  |  |  |  |  |
+| PerRef |  | vrBcCpMensal |  |  | vrBcCp13 |  |
+| 2017-09 | 700,00 |  |  | 0,00 |  |  |
+| 2017-11 | 850,00 |  |  | 0,00 |  |  |
+
+7.2.2. (Excluído)
+
+7.2.3. O declarante deve informar neste evento, individualizado por competência, o valor da base de
+
+cálculo da contribuição previdenciária e de terceiros relativa às parcelas com natureza remuneratória
+
+devidas em decorrência da decisão ou acordo, bem como a base referente ao 13º salário. Ressalte-se
+
+que, conforme quadro demonstrativo do exemplo tratado no item 7.2.1, só precisam ser informadas
+
+as competências em relação às quais há base de cálculo a ser declarada. Será presumido o valor “0,00”
+
+para as bases de cálculos relativas às competências não incluídas neste grupo.
+
+7.2.4. Quando houver mudança de categoria no período abrangido pela decisão/acordo, o declarante
+
+deve preencher também o grupo [baseMudCateg] informando as bases de cálculo previdenciárias já
+
+declaradas, caso se enquadre em uma das hipóteses do item 5.2, alínea “c” deste evento.
+
+Por exemplo, trabalhador de empresa pertencente ao Grupo 2 do eSocial nela prestou serviços no
+
+período 01/07/2019 a 10/05/2020, sendo que de 01/07/2019 a 31/12/2019 foi contratado como
+
+autônomo, recebendo R$ 2.000,00 mensais, sem ter sido realizado cadastro no evento S-2300; e de
+
+01/01/2020 a 10/05/2020 foi contratado como empregado, com salário mensal de R$ 2.100,00,
+
+342
+
+devidamente formalizado no eSocial. Ingressou com reclamatória trabalhista pleiteando o
+
+reconhecimento do vínculo empregatício do período em que trabalhou como autônomo (01/07/2019
+
+a 31/12/2019), bem como o pagamento de horas extras na competência 01/2020 (R$ 550,00) e
+
+03/2020 (R$ 600,00). A decisão julgou procedente o pedido, reconhecendo o vínculo empregatício e
+
+condenando o empregador ao pagamento das horas extras pleiteadas, ao pagamento do 13º salário
+
+do período em que o vínculo foi reconhecido e ao recolhimento da contribuição previdenciária
+
+incidente sobre toda a condenação. O declarante deve retificar a data de admissão do evento S-2200
+
+para 01/07/2019 e preencher os campos {indAdmissao} com [3] e {nrProcTrab} com o número da
+
+reclamatória. No evento S-2500, devem ser preenchidos os campos {indCateg} com [N], {tpContr} com
+
+[2] e {indContr} com [S], para referenciar o evento S-2200 retificado. Além disso, este evento deve
+
+conter as seguintes informações:
+
+| infoVlr |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| compIni | compFim |  | indReperc |  |
+| 2019-07 | 2020-05 |  | 1 |  |
+| idePeriodo | baseCalculo |  | baseMudCateg |  |
+| perRef | vrBcCpMensal | vrBcCp13 | codCateg | vrBcCPrev |
+| 2019-07 | - | - | 701 | 2000,00 |
+| 2019-08 | - | - | 701 | 2000,00 |
+| 2019-09 | - | - | 701 | 2000,00 |
+| 2019-10 | - | - | 701 | 2000,00 |
+| 2019-11 | - | - | 701 | 2000,00 |
+| 2019-12 | 0,00 | 1000,00 | 701 | 2000,00 |
+| 2020-01 | 550,00 | 0,00 | - | - |
+| 2020-03 | 600,00 | 0,00 | - | - |
+
+Observação: o valor da base de cálculo relativa ao décimo terceiro salário deve ser informado na competência mm/aaaa em que a verba é devida. 7.2.5. (Excluído)
+
+7.2.6. Nos casos em que um acordo não identifica as competências em que deve ser recolhida a
+
+contribuição previdenciária e as informações constantes no processo não são suficientes para
+
+identificá-las, o declarante deve distribuir a base de cálculo pelas competências integrantes do
+
+período reclamado.
+
+Por exemplo: empregado de empresa do Grupo 1 do eSocial ingressou com reclamatória trabalhista
+
+pleiteando pagamento de horas extras referentes ao período de 01/2018 a 10/2018. No processo,
+
+após a entrada em produção deste evento, foi feito um acordo no valor de R$ 1.600,00 a esse título
+
+e não houve identificação das competências às quais as horas extras se referiam. Nesse caso, os
+
+grupos [idePeriodo] devem ser preenchidos, com as bases de cálculo correspondentes, conforme
+
+informações descritas no quadro abaixo.
+
+343
+
+| infoVlr |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| compIni | compFim |  | indReperc |  |
+| 2018-01 | 2018-10 |  | 1 |  |
+| idePeriodo | baseCalculo |  | baseMudCateg |  |
+| perRef | vrBcCpMensal | vrBcCp13 | codCateg | vrBcCPrev |
+| 2018-01 | 160,00 | 0,00 | - | - |
+| 2018-02 | 160,00 | 0,00 | - | - |
+| 2018-03 | 160,00 | 0,00 | - | - |
+| 2018-04 | 160,00 | 0,00 | - | - |
+| 2018-05 | 160,00 | 0,00 | - | - |
+| 2018-06 | 160,00 | 0,00 | - | - |
+| 2018-07 | 160,00 | 0,00 | - | - |
+| 2018-08 | 160,00 | 0,00 | - | - |
+| 2018-09 | 160,00 | 0,00 | - | - |
+| 2018-10 | 160,00 | 0,00 | - | - |
+
+7.2.7. (Excluído)
+
+7.2.8. O campo informação de agente nocivo {infoAgNocivo} deve ser preenchido para cada uma das
+
+competências informadas neste evento, indicando o código que representa o grau de exposição a
+
+agentes nocivos, conforme tabela:
+
+| Código | Descrição |
+| --- | --- |
+| 1 | Não exposto a agente nocivo na atividade atual |
+| 2 | Exposição a agente nocivo – aposentadoria especial aos 15 anos de trabalho |
+| 3 | Exposição a agente nocivo – aposentadoria especial aos 20 anos de trabalho |
+| 4 | Exposição a agente nocivo – aposentadoria especial aos 25 anos de trabalho |
+
+7.2.9. O grupo [infoInterm] deve ser preenchido para cada uma das competências informadas neste
+
+evento somente para trabalhador intermitente (categoria 111), com as informações do(s) dia(s) e/ou
+
+a(s) hora(s) trabalhadas conforme o processo da Reclamatória Trabalhista. A informação deste grupo
+
+tem caráter complementar à já prestada em eventos S-1200. Se as bases informadas neste evento
+
+são referentes aos mesmos dias já informados no correspondente evento S-1200 (por exemplo, foram
+
+deferidas apenas diferenças salariais decorrentes de mudança de critério de cálculos ou acréscimo de
+
+novas verbas), deve ser informado neste evento o dia [0]. Por outro lado, caso as bases informadas
+
+neste evento sejam referentes a dias distintos dos já informados no correspondente evento S-1200,
+
+devem ser informados esses dias neste evento.
+
+a) Devem ser informados no campo {dia}, individualmente, os dias trabalhados na competência de
+
+apuração, ainda não informados nos correspondentes eventos S-1200. Por exemplo, se no mês de
+
+344
 
 apuração o empregado intermitente tiver trabalhado nos dias 6, 8 e 20, esse evento deve conter o campo {dia} informado três vezes, uma com o valor [6], outra com [8] e outra com [20].
 
@@ -8226,81 +9245,374 @@ b) não há identificação das rubricas que compõem a base de cálculo. O valo
 
 345
 
-c) os valores da primeira e segunda parcelas do 13º salário devem ser somados às bases de cálculo das competências em que deveriam ter sido pagas ao trabalhador; e
+c) os valores da primeira e segunda parcelas do 13º salário devem ser somados às bases de cálculo
 
-d) as verbas rescisórias, inclusive o aviso prévio indenizado (API) e seu reflexo sobre o 13º salário, devem ter informadas no mês do desligamento.
+das competências em que deveriam ter sido pagas ao trabalhador; e
 
-e) é possível informar base mensal de [perRef] desde 1966, mas o FGTS Digital só gera guia a partir da competência 07/1994. Caso haja necessidade de recolhimento de FGTS referente à competência anterior, deve ser emitida GFIP 660. 7.3.4. A partir da competência 03/2024, a geração das guias de recolhimento mensal e rescisório do FGTS passou a ser feita pelo FGTS Digital com base nas informações declaradas nos eventos S-1200, S-2299 e S-2399. Dessa forma, a partir dessa competência (03/2024), o empregador deve declarar no evento S-2500 apenas bases complementares, relativas às verbas deferidas no processo e ainda não declaradas no eSocial, para que não ocorra duplicidade nas bases de cálculo. 7.3.5 Exemplos de informações a serem prestadas:
+d) as verbas rescisórias, inclusive o aviso prévio indenizado (API) e seu reflexo sobre o 13º salário,
 
-a) empregado de empresa do Grupo 1 do eSocial ingressou com reclamatória trabalhista pleiteando FGTS referente ao período de 01/2019 a 10/2019 e a decisão judicial foi proferida em data posterior à implantação do FGTS Digital. O valor total do FGTS devido a esse empregado no período é de R$ 1.600,00, acrescido dos encargos legais (R$ 160,00 para cada uma das competências, correspondente à base de cálculo mensal de R$ 2.000,00 ainda não declaradas no eSocial e na GFIP). Nessa ação, foi proferida decisão determinando o recolhimento do FGTS na conta vinculada do trabalhador, mediante emissão de guia própria. Nesse caso, o grupo [infoFGTS] deve ser preenchido, com as bases de cálculo correspondentes, conforme informações descritas no quadro abaixo. infoVlr compIni 2019-01 idePeriodo perRef 2019-01 2019-02 2019-03 2019-04 2019-05 2019-06 2019-07 2019-08 2019-09 2019-10
+devem ter informadas no mês do desligamento.
 
-compFim 2019-10 vrBcFGTSProcTrab 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00
+e) é possível informar base mensal de [perRef] desde 1966, mas o FGTS Digital só gera guia a partir
 
-indReperc 1 infoFGTS vrBcFGTSSefip 346
+da competência 07/1994. Caso haja necessidade de recolhimento de FGTS referente à competência
 
-vrBcFGTSDecAnt -
+anterior, deve ser emitida GFIP 660.
 
-b) empregado de empresa do Grupo 3 do eSocial, com salário mensal de R$ 2.000,00, ingressou com reclamatória trabalhista pleiteando FGTS referente ao período de 01/2021 a 11/2021 e a decisão judicial foi proferida em data posterior à implantação do FGTS Digital. Foram reclamados os seguintes valores: ✓ Horas extras: período de 01/2021 a 03/2021 no valor de R$ 300,00 em cada mês. Total de R$ 900,00 (não declaradas em GFIP ou no eSocial) ✓ Verbas rescisórias no valor de R$ 5.200,00 (já declaradas no eSocial): - Saldo de salários mês da rescisão: R$ 1.200,00 - 13º salário proporcional: R$ 1.833,33 - Aviso prévio indenizado: R$ 2.000,00 - 13º salário sobre o aviso prévio indenizado: R$ 166,67 ✓ Demais verbas indenizatórias no valor total de R$ 2.666,67 (não serão informadas no grupo [infoFGTS] porque não são base): - Férias proporcionais: R$ 1.833,33 - Férias sobre aviso prévio indenizado: R$ 166,67 - 1/3 sobre férias: R$ 666,67 ✓ FGTS mensal em atraso para todas as competências (que foram declaradas apenas em GFIP, mas não recolhidas) com base no salário mensal de R$ 2.000,00 (R$ 160,00 para cada mês); A decisão determinou o pagamento de todas as verbas pleiteadas e o recolhimento de todo o FGTS devido, inclusive sobre as verbas reconhecidas no processo. O preenchimento do grupo [infoFGTS] ocorrerá da seguinte forma: infoVlr compIni 2021-01 idePeriodo perRef 2021-01 2021-02 2021-03 2021-04 2021-05 2021-06 2021-07 2021-08 2021-09 2021-10
+7.3.4. A partir da competência 03/2024, a geração das guias de recolhimento mensal e rescisório do
 
-compFim 2021-11 vrBcFGTSProcTrab (*) 300,00 300,00 300,00 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+FGTS passou a ser feita pelo FGTS Digital com base nas informações declaradas nos eventos S-1200,
 
-indReperc 1 infoFGTS vrBcFGTSSefip
+S-2299 e S-2399. Dessa forma, a partir dessa competência (03/2024), o empregador deve declarar no
 
-vrBcFGTSDecAnt
+evento S-2500 apenas bases complementares, relativas às verbas deferidas no processo e ainda não
 
-2000,00 2000,00 2000,00 2000,00 2000,00 2000,00 2000,00 2000,00 2000,00 2000,00
+declaradas no eSocial, para que não ocorra duplicidade nas bases de cálculo.
+
+7.3.5 Exemplos de informações a serem prestadas:
+
+a) empregado de empresa do Grupo 1 do eSocial ingressou com reclamatória trabalhista pleiteando
+
+FGTS referente ao período de 01/2019 a 10/2019 e a decisão judicial foi proferida em data posterior
+
+à implantação do FGTS Digital. O valor total do FGTS devido a esse empregado no período é de R$
+
+1.600,00, acrescido dos encargos legais (R$ 160,00 para cada uma das competências, correspondente
+
+à base de cálculo mensal de R$ 2.000,00 ainda não declaradas no eSocial e na GFIP). Nessa ação, foi
+
+proferida decisão determinando o recolhimento do FGTS na conta vinculada do trabalhador,
+
+mediante emissão de guia própria. Nesse caso, o grupo [infoFGTS] deve ser preenchido, com as bases
+
+de cálculo correspondentes, conforme informações descritas no quadro abaixo.
+
+| infoVlr |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| compIni | compFim |  | indReperc |  |
+| 2019-01 | 2019-10 |  | 1 |  |
+| idePeriodo | infoFGTS |  |  |  |
+| perRef | vrBcFGTSProcTrab | vrBcFGTSSefip |  | vrBcFGTSDecAnt |
+| 2019-01 | 2.000,00 | - |  | - |
+| 2019-02 | 2.000,00 | - |  | - |
+| 2019-03 | 2.000,00 | - |  | - |
+| 2019-04 | 2.000,00 | - |  | - |
+| 2019-05 | 2.000,00 | - |  | - |
+| 2019-06 | 2.000,00 | - |  | - |
+| 2019-07 | 2.000,00 | - |  | - |
+| 2019-08 | 2.000,00 | - |  | - |
+| 2019-09 | 2.000,00 | - |  | - |
+| 2019-10 | 2.000,00 | - |  | - |
+
+346
+
+b) empregado de empresa do Grupo 3 do eSocial, com salário mensal de R$ 2.000,00, ingressou com
+
+reclamatória trabalhista pleiteando FGTS referente ao período de 01/2021 a 11/2021 e a decisão
+
+judicial foi proferida em data posterior à implantação do FGTS Digital.
+
+Foram reclamados os seguintes valores:
+
+✓ Horas extras: período de 01/2021 a 03/2021 no valor de R$ 300,00 em cada mês. Total de R$
+
+900,00 (não declaradas em GFIP ou no eSocial)
+
+✓ Verbas rescisórias no valor de R$ 5.200,00 (já declaradas no eSocial):
+
+- Saldo de salários mês da rescisão: R$ 1.200,00
+
+- 13º salário proporcional: R$ 1.833,33
+
+- Aviso prévio indenizado: R$ 2.000,00
+
+- 13º salário sobre o aviso prévio indenizado: R$ 166,67
+
+✓ Demais verbas indenizatórias no valor total de R$ 2.666,67 (não serão informadas no grupo
+
+[infoFGTS] porque não são base):
+
+- Férias proporcionais: R$ 1.833,33
+
+- Férias sobre aviso prévio indenizado: R$ 166,67
+
+- 1/3 sobre férias: R$ 666,67
+
+✓ FGTS mensal em atraso para todas as competências (que foram declaradas apenas em GFIP,
+
+mas não recolhidas) com base no salário mensal de R$ 2.000,00 (R$ 160,00 para cada mês);
+
+A decisão determinou o pagamento de todas as verbas pleiteadas e o recolhimento de todo o FGTS
+
+devido, inclusive sobre as verbas reconhecidas no processo. O preenchimento do grupo [infoFGTS]
+
+ocorrerá da seguinte forma:
+
+| infoVlr |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| compIni | compFim |  | indReperc |  |
+| 2021-01 | 2021-11 |  | 1 |  |
+| idePeriodo | infoFGTS |  |  |  |
+| perRef | vrBcFGTSProcTrab (*) | vrBcFGTSSefip |  | vrBcFGTSDecAnt |
+| 2021-01 | 300,00 | 2000,00 |  | - |
+| 2021-02 | 300,00 | 2000,00 |  | - |
+| 2021-03 | 300,00 | 2000,00 |  | - |
+| 2021-04 | 0,00 | 2000,00 |  | - |
+| 2021-05 | 0,00 | 2000,00 |  | - |
+| 2021-06 | 0,00 | 2000,00 |  | - |
+| 2021-07 | 0,00 | 2000,00 |  | - |
+| 2021-08 | 0,00 | 2000,00 |  | - |
+| 2021-09 | 0,00 | 2000,00 |  | - |
+| 2021-10 | 0,00 | 2000,00 |  | - |
 
 347
 
-2021-11
+| 2021-11 | 0,00 | - | 5.200,00 |
+| --- | --- | --- | --- |
 
-0,00
+(*) esse campo deve ser preenchido com [0,00] quando embora não haja valor de base de cálculo a ser declarada neste campo, existam valores para os demais campos do grupo. c)empregado de empresa do Grupo 1 do eSocial, com salário mensal de R$ 2.400,00, ingressou com
 
-5.200,00
+reclamatória trabalhista pleiteando verbas do período de 01/2020 a 10/2020 e a decisão judicial foi
 
-(*) esse campo deve ser preenchido com [0,00] quando embora não haja valor de base de cálculo a ser declarada neste campo, existam valores para os demais campos do grupo.
+proferida em data posterior à implantação do FGTS Digital. Foram reclamados os seguintes valores:
 
-c)empregado de empresa do Grupo 1 do eSocial, com salário mensal de R$ 2.400,00, ingressou com reclamatória trabalhista pleiteando verbas do período de 01/2020 a 10/2020 e a decisão judicial foi proferida em data posterior à implantação do FGTS Digital. Foram reclamados os seguintes valores: ✓ Horas extras: período de 01/2020 a 10/2020 no valor de R$ 400,00 em cada mês. Total de R$ 4.000,00 (não declaradas em GFIP ou no eSocial) ✓ FGTS mensal em atraso para todas as competências (já declaradas no eSocial) com base na remuneração mensal de R$ 2.400,00 (R$ 192,00 para cada mês); A decisão determinou o pagamento das horas extras apenas do período de 05/2020 até 09/2020 no valor de R$ 400,00/mês e o recolhimento de todo o FGTS devido durante o contrato de trabalho, inclusive do incidente sobre as horas extras deferidas. Como se trata de empresa do grupo 1 que já declarou no eSocial (evento S-1200) o salário mensal de R$ 2.400,00 para as competências 01/2020 até 10/2020, esses valores serão informados no campo {vrBcFgtsDecAnt}: infoVlr compIni 2020-01 idePeriodo perRef 2020-01 2020-02 2020-03 2020-04 2020-05 2020-06 2020-07 2020-08 2020-09 2020-10
+✓ Horas extras: período de 01/2020 a 10/2020 no valor de R$ 400,00 em cada mês. Total de R$
 
-compFim 2020-10 vrBcFGTSProcTrab (*) 0,00 0,00 0,00 0,00 400,00 400,00 400,00 400,00 400,00 0,00
+4.000,00 (não declaradas em GFIP ou no eSocial)
 
-indReperc 1 infoFGTS vrBcFGTSSefip
+✓ FGTS mensal em atraso para todas as competências (já declaradas no eSocial) com base na
 
-vrBcFGTSDecAnt
+remuneração mensal de R$ 2.400,00 (R$ 192,00 para cada mês);
 
-2.400,00 2.400,00 2.400,00 2.400,00 2.400,00 2.400,00 2.400,00 2.400,00 2.400,00 2.400,00
+A decisão determinou o pagamento das horas extras apenas do período de 05/2020 até 09/2020
 
-(*) esse campo deve ser preenchido com [0,00] quando embora não haja valor de base de cálculo a ser declarada neste campo, existam valores para os demais campos do grupo.
+no valor de R$ 400,00/mês e o recolhimento de todo o FGTS devido durante o contrato de trabalho,
 
-d) empregado de empresa do Grupo 3 do eSocial, com salário mensal de R$ 2.000,00, ingressou com reclamatória trabalhista pleiteando verbas do período de 01/2024 a 10/2024 e a decisão judicial foi proferida em data posterior à implantação do FGTS Digital (considerando a implantação em 03/2024). Foram reclamados os seguintes valores:
+inclusive do incidente sobre as horas extras deferidas. Como se trata de empresa do grupo 1 que
+
+já declarou no eSocial (evento S-1200) o salário mensal de R$ 2.400,00 para as competências
+
+01/2020 até 10/2020, esses valores serão informados no campo {vrBcFgtsDecAnt}:
+
+| infoVlr |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| compIni | compFim |  | indReperc |  |
+| 2020-01 | 2020-10 |  | 1 |  |
+| idePeriodo | infoFGTS |  |  |  |
+| perRef | vrBcFGTSProcTrab (*) | vrBcFGTSSefip |  | vrBcFGTSDecAnt |
+| 2020-01 | 0,00 | - |  | 2.400,00 |
+| 2020-02 | 0,00 | - |  | 2.400,00 |
+| 2020-03 | 0,00 | - |  | 2.400,00 |
+| 2020-04 | 0,00 | - |  | 2.400,00 |
+| 2020-05 | 400,00 | - |  | 2.400,00 |
+| 2020-06 | 400,00 | - |  | 2.400,00 |
+| 2020-07 | 400,00 | - |  | 2.400,00 |
+| 2020-08 | 400,00 | - |  | 2.400,00 |
+| 2020-09 | 400,00 | - |  | 2.400,00 |
+| 2020-10 | 0,00 | - |  | 2.400,00 |
+
+(*) esse campo deve ser preenchido com [0,00] quando embora não haja valor de base de cálculo a ser
+
+declarada neste campo, existam valores para os demais campos do grupo.
+
+d) empregado de empresa do Grupo 3 do eSocial, com salário mensal de R$ 2.000,00, ingressou com
+
+reclamatória trabalhista pleiteando verbas do período de 01/2024 a 10/2024 e a decisão judicial foi
+
+proferida em data posterior à implantação do FGTS Digital (considerando a implantação em 03/2024).
+
+Foram reclamados os seguintes valores:
 
 348
 
-✓ FGTS mensal em atraso para todas as competências (já declaradas no eSocial) com base na remuneração mensal de R$ 2.000,00 (R$ 160,00 para cada mês); A decisão determinou o recolhimento de todo o FGTS devido durante o contrato de trabalho. Como todos os valores já foram declarados no eSocial, o empregador deve preencher apenas as bases de FGTS até o mês 02/2024. Os demais meses, a partir de 03/2024 não devem ser informados, pois o FGTS Digital já foi alimentado automaticamente com as informações dos eventos S-1200 enviados pelo empregador: infoVlr compIni compFim indReperc 2024-01 2024-10 1 idePeriodo infoFGTS perRef vrBcFGTSProcTrab vrBcFGTSSefip vrBcFGTSDecAnt 2024-01 0,00 2.000,00 2024-02 0,00 2.000,00 Quando o empregador for gerar a guia no FGTS Digital, os débitos do FGTS dos 3 meses acima aparecerão juntamente com os valores dos demais meses, que já foram declarados anteriormente via evento S-1200. O empregador poderá incluir todos numa única guia. Se neste evento fossem informadas as bases de cálculo das competências 03/2024 em diante no campo {vrBcFGTSDecAnt} as guias geradas iriam considerar as bases em duplicidade. 7.4. Exemplo consolidador de prestação de informação relativa à base de cálculo de contribuição previdenciária e de FGTS Empregado de empresa do Grupo 3 do eSocial, com salário mensal de R$ 2.000,00, ingressou com reclamatória trabalhista, cuja decisão judicial foi proferida em data posterior à implantação do FGTS Digital, pleiteando as seguintes verbas: ✓ FGTS mensal em atraso, referente ao período de 01/2022 a 10/2022, com base de cálculo mensal de R$ 2.000,00 (já declaradas no eSocial); ✓ Multa do FGTS (indenização compensatória) devida por ocasião de sua dispensa sem justa causa em 18/11/2022; ✓ Horas extras relativas ao período de 01/2022 a 03/2022, no valor de R$ 300,00 mensais, totalizando R$ 900,00 (não informadas no eSocial ou GFIP). ✓ Verbas rescisórias (não informadas no eSocial ou GFIP): - Saldo de salários: R$ 1.200,00 - 13º salário proporcional: R$ 1.833,33 - Aviso prévio indenizado: R$ 2.000,00 349
+✓ FGTS mensal em atraso para todas as competências (já declaradas no eSocial) com base na
 
-- 13º salário sobre aviso prévio indenizado: R$ 166,67 ✓ Demais verbas indenizatórias, no valor total de R$ 2.667,67, assim discriminadas: - Férias proporcionais: R$ 1.833,33 - Férias sobre aviso prévio indenizado: R$ 166,67 - 1/3 sobre férias: R$ 666,67 Nessa ação, foi celebrado acordo no qual foi determinado o pagamento das horas extras pleiteadas e o pagamento das verbas rescisórias. Foi determinado, também, o recolhimento do FGTS mediante guia própria, relativo ao período trabalhado, inclusive sobre as horas extras e sobre as verbas rescisórias decorrentes do acordo e, ainda a indenização compensatória de 40% incidente sobre o saldo da conta vinculada, após os correspondentes recolhimentos. Além disso, no acordo ficou estabelecido que o empregador deve recolher as contribuições previdenciárias incidentes sobre as horas extras e sobre as verbas rescisórias. Para fins de Contribuição Previdenciária, no campo {vrBcCp13} deve ser informado o valor de R$ 2.000,00, na competência do desligamento, resultante do somatório do valor de R$166,67 referente a “13º salário sobre aviso prévio indenizado” com o valor de R$ 1.833,33, referente ao 13º salário proporcional. Para fins de FGTS, as verbas rescisórias que são base de cálculo devem ser somadas e informadas no mês do desligamento. As “Demais verbas indenizatórias” não são base de cálculo para CP e FGTS. Nesse caso, devem ser prestadas informações conforme descritas no quadro abaixo: infoVlr compIni 2022-01 idePeriodo perRef 2022-01 2022-02 2022-03 2022-11 idePeriodo perRef 2022-01 2022-02 2022-03 2022-04 2022-05 2022-06 2022-07 2022-08 2022-09
+remuneração mensal de R$ 2.000,00 (R$ 160,00 para cada mês);
 
-compFim 2022-11 vrBcCpMensal 300,00 300,00 300,00 1.200,00 vrBcFGTSProcTrab 300,00 300,00 300,00 0,00 0,00 0,00 0,00 0,00 0,00
+A decisão determinou o recolhimento de todo o FGTS devido durante o contrato de trabalho.
 
-indReperc 1 baseCalculo vrBcCp13 0,00 0,00 0,00 2.000,00 infoFGTS vrBcFGTSSefip 350
+Como todos os valores já foram declarados no eSocial, o empregador deve preencher apenas as
 
-vrBcFGTSDecAnt 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00 2.000,00
+bases de FGTS até o mês 02/2024. Os demais meses, a partir de 03/2024 não devem ser
 
-2022-10 0,00 2.000,00 2022-11 5.200,00 A multa do FGTS será calculada diretamente pelo FGTS Digital, com base em todas as remunerações já informadas nos eventos remuneratórios do eSocial, somadas às bases de FGTS informadas no evento S-2500. 8.
+informados, pois o FGTS Digital já foi alimentado automaticamente com as informações dos
 
-Responsabilidade indireta
+eventos S-1200 enviados pelo empregador:
 
-8.1. Em caso de determinação judicial para pagamento do valor da condenação referente a vínculo de emprego pelo responsável indireto (subsidiário ou solidário), o evento S-2500 deve ser enviado por esse responsável. Neste caso, o declarante, deve observar as seguintes regras:
+| infoVlr |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| compIni | compFim |  | indReperc |  |
+| 2024-01 | 2024-10 |  | 1 |  |
+| idePeriodo | infoFGTS |  |  |  |
+| perRef | vrBcFGTSProcTrab | vrBcFGTSSefip |  | vrBcFGTSDecAnt |
+| 2024-01 | 0,00 | - |  | 2.000,00 |
+| 2024-02 | 0,00 | - |  | 2.000,00 |
 
-a) caso a responsabilidade seja compartilhada entre mais de um devedor, o valor das bases a ser informado deve corresponder à cota parte do declarante;
+Quando o empregador for gerar a guia no FGTS Digital, os débitos do FGTS dos 3 meses acima
 
-b) mesmo que o vínculo já tenha sido declarado no eSocial pelo responsável direto, o declarante deve criar uma matrícula para ser informada no campo {matricula} do grupo [ideTrab/infoContr], para identificar o vínculo, em exceção à regra prevista no item 1.6.1, alínea “a” deste evento;
+aparecerão juntamente com os valores dos demais meses, que já foram declarados anteriormente
+
+via evento S-1200. O empregador poderá incluir todos numa única guia. Se neste evento fossem
+
+informadas as bases de cálculo das competências 03/2024 em diante no campo {vrBcFGTSDecAnt}
+
+as guias geradas iriam considerar as bases em duplicidade.
+
+7.4. Exemplo consolidador de prestação de informação relativa à base de cálculo de contribuição
+
+previdenciária e de FGTS
+
+Empregado de empresa do Grupo 3 do eSocial, com salário mensal de R$ 2.000,00, ingressou com
+
+reclamatória trabalhista, cuja decisão judicial foi proferida em data posterior à implantação do FGTS
+
+Digital, pleiteando as seguintes verbas:
+
+✓ FGTS mensal em atraso, referente ao período de 01/2022 a 10/2022, com base de cálculo
+
+mensal de R$ 2.000,00 (já declaradas no eSocial);
+
+✓ Multa do FGTS (indenização compensatória) devida por ocasião de sua dispensa sem justa
+
+causa em 18/11/2022;
+
+✓ Horas extras relativas ao período de 01/2022 a 03/2022, no valor de R$ 300,00 mensais,
+
+totalizando R$ 900,00 (não informadas no eSocial ou GFIP).
+
+✓ Verbas rescisórias (não informadas no eSocial ou GFIP):
+
+- Saldo de salários: R$ 1.200,00
+
+- 13º salário proporcional: R$ 1.833,33
+
+- Aviso prévio indenizado: R$ 2.000,00
+
+349
+
+- 13º salário sobre aviso prévio indenizado: R$ 166,67
+
+✓ Demais verbas indenizatórias, no valor total de R$ 2.667,67, assim discriminadas:
+
+- Férias proporcionais: R$ 1.833,33
+
+- Férias sobre aviso prévio indenizado: R$ 166,67
+
+- 1/3 sobre férias: R$ 666,67
+
+Nessa ação, foi celebrado acordo no qual foi determinado o pagamento das horas extras pleiteadas e
+
+o pagamento das verbas rescisórias. Foi determinado, também, o recolhimento do FGTS mediante
+
+guia própria, relativo ao período trabalhado, inclusive sobre as horas extras e sobre as verbas
+
+rescisórias decorrentes do acordo e, ainda a indenização compensatória de 40% incidente sobre o
+
+saldo da conta vinculada, após os correspondentes recolhimentos. Além disso, no acordo ficou
+
+estabelecido que o empregador deve recolher as contribuições previdenciárias incidentes sobre as
+
+horas extras e sobre as verbas rescisórias. Para fins de Contribuição Previdenciária, no campo
+
+{vrBcCp13} deve ser informado o valor de R$ 2.000,00, na competência do desligamento, resultante
+
+do somatório do valor de R$166,67 referente a “13º salário sobre aviso prévio indenizado” com o
+
+valor de R$ 1.833,33, referente ao 13º salário proporcional. Para fins de FGTS, as verbas rescisórias
+
+que são base de cálculo devem ser somadas e informadas no mês do desligamento. As “Demais verbas
+
+indenizatórias” não são base de cálculo para CP e FGTS. Nesse caso, devem ser prestadas informações
+
+conforme descritas no quadro abaixo:
+
+| infoVlr |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| compIni | compFim |  | indReperc |  |
+| 2022-01 | 2022-11 |  | 1 |  |
+| idePeriodo | baseCalculo |  |  |  |
+| perRef | vrBcCpMensal | vrBcCp13 |  |  |
+| 2022-01 | 300,00 | 0,00 |  |  |
+| 2022-02 | 300,00 | 0,00 |  |  |
+| 2022-03 | 300,00 | 0,00 |  |  |
+| 2022-11 | 1.200,00 | 2.000,00 |  |  |
+| idePeriodo | infoFGTS |  |  |  |
+| perRef | vrBcFGTSProcTrab | vrBcFGTSSefip |  | vrBcFGTSDecAnt |
+| 2022-01 | 300,00 | - |  | 2.000,00 |
+| 2022-02 | 300,00 | - |  | 2.000,00 |
+| 2022-03 | 300,00 | - |  | 2.000,00 |
+| 2022-04 | 0,00 | - |  | 2.000,00 |
+| 2022-05 | 0,00 | - |  | 2.000,00 |
+| 2022-06 | 0,00 | - |  | 2.000,00 |
+| 2022-07 | 0,00 | - |  | 2.000,00 |
+| 2022-08 | 0,00 | - |  | 2.000,00 |
+| 2022-09 | 0,00 | - |  | 2.000,00 |
+
+350
+
+| 2022-10 | 0,00 | - | 2.000,00 |
+| --- | --- | --- | --- |
+| 2022-11 | 5.200,00 | - | - |
+
+A multa do FGTS será calculada diretamente pelo FGTS Digital, com base em todas as remunerações já informadas nos eventos remuneratórios do eSocial, somadas às bases de FGTS informadas no evento S-2500.
+
+8. Responsabilidade indireta
+
+8.1. Em caso de determinação judicial para pagamento do valor da condenação referente a vínculo
+
+de emprego pelo responsável indireto (subsidiário ou solidário), o evento S-2500 deve ser enviado
+
+por esse responsável. Neste caso, o declarante, deve observar as seguintes regras:
+
+a) caso a responsabilidade seja compartilhada entre mais de um devedor, o valor das bases a ser
+
+informado deve corresponder à cota parte do declarante;
+
+b) mesmo que o vínculo já tenha sido declarado no eSocial pelo responsável direto, o declarante deve
+
+criar uma matrícula para ser informada no campo {matricula} do grupo [ideTrab/infoContr], para
+
+identificar o vínculo, em exceção à regra prevista no item 1.6.1, alínea “a” deste evento;
 
 c) deve ser preenchido o campo {indContr} com [N] e o campo {tpContr} com [8];
 
-d) o grupo [ideResp] deve ser preenchido para identificar o responsável direto, com os campos {tpInsc} e {nrInsc} preenchidos. Além disso, os campos {dtAdmRespDir} e {matRespDir} do grupo [ideResp] devem ser informados conforme abaixo: d.1) quando o vínculo já tiver sido declarado no eSocial, o campo {matRespDir} deve ser preenchido com a mesma matrícula do empregado declarada pelo responsável direto, identificado nos campos {tpInsc} e {nrInsc} do grupo [idResp], a fim de possibilitar a apropriação, no vínculo de origem, das remunerações declaradas pelo responsável indireto no evento S-2500; ou d.2) quando o vínculo já tiver sido declarado em GFIP e encerrado antes do eSocial, o campo {dtAdmRespDir} deve ser preenchido com a mesma data de admissão do empregado declarada pelo responsável direto, identificado nos campos {tpInsc} e {nrInsc} do grupo [idResp], a fim de possibilitar a apropriação, no vínculo de origem, das remunerações declaradas pelo responsável indireto no evento S-2500; e
+d) o grupo [ideResp] deve ser preenchido para identificar o responsável direto, com os campos
 
-e) o prazo para envio deste evento é o dia 15 do mês seguinte à data em que houver a determinação judicial para o cumprimento da decisão pelo responsável indireto. 8.2. Nas hipóteses de sucessão trabalhista em que as informações são prestadas pela empresa sucessora, mas o empregado não chegou a prestar serviço à sucessora, este evento deve ser enviado com o campo {tpContr} preenchido com [8]. O grupo [ideEmpregador] deve ser preenchido com os dados da empresa sucessora e o grupo [ideResp] com os dados da empresa sucedida. Caso seja 351
+{tpInsc} e {nrInsc} preenchidos. Além disso, os campos {dtAdmRespDir} e {matRespDir} do grupo
+
+[ideResp] devem ser informados conforme abaixo:
+
+d.1) quando o vínculo já tiver sido declarado no eSocial, o campo {matRespDir} deve ser preenchido
+
+com a mesma matrícula do empregado declarada pelo responsável direto, identificado nos campos
+
+{tpInsc} e {nrInsc} do grupo [idResp], a fim de possibilitar a apropriação, no vínculo de origem, das
+
+remunerações declaradas pelo responsável indireto no evento S-2500; ou
+
+d.2) quando o vínculo já tiver sido declarado em GFIP e encerrado antes do eSocial, o campo
+
+{dtAdmRespDir} deve ser preenchido com a mesma data de admissão do empregado declarada pelo
+
+responsável direto, identificado nos campos {tpInsc} e {nrInsc} do grupo [idResp], a fim de possibilitar
+
+a apropriação, no vínculo de origem, das remunerações declaradas pelo responsável indireto no
+
+evento S-2500; e
+
+e) o prazo para envio deste evento é o dia 15 do mês seguinte à data em que houver a determinação
+
+judicial para o cumprimento da decisão pelo responsável indireto.
+
+8.2. Nas hipóteses de sucessão trabalhista em que as informações são prestadas pela empresa
+
+sucessora, mas o empregado não chegou a prestar serviço à sucessora, este evento deve ser enviado
+
+com o campo {tpContr} preenchido com [8]. O grupo [ideEmpregador] deve ser preenchido com os
+
+dados da empresa sucessora e o grupo [ideResp] com os dados da empresa sucedida. Caso seja
+
+351
 
 necessária a alteração ou retificação de dados do vínculo na empresa sucedida, e estando o respectivo CNPJ já baixado, a atualização deverá ser realizada pelo responsável por esse CNPJ, mediante acesso ao eSocial com o seu CPF. Deverão ser realizadas as retificações dos eventos S-2200, S-2206 e/ou S2299, conforme o caso, com a devida indicação do número do processo informado no evento S-2500. 8.3. No caso de empresa com CNPJ baixado, sem que tenha havido sucessão, este evento deve ser enviado pela pessoa física responsável. Nesse caso, este evento deve ser enviado com o campo {tpContr} preenchido com [8]. O grupo [ideEmpregador] deve ser preenchido com os dados da pessoa física e o grupo [ideResp] com os dados da empresa baixada. Para o preenchimento dos dados do grupo [ideEstab] deve ser criado um CAEPF do tipo 1 - Contribuinte individual, com CNAE compatível com a atividade da empresa baixada. Para garantir a correta internalização das informações do trabalhador no CNIS, é imprescindível que a data de início de atividade do CAEPF seja a mesma da empresa baixada. Se houver necessidade de alteração/retificação de dados do vínculo original, deve ser feita em nome do CNPJ baixado, devendo ser indicado o número do processo informado no evento S-2500. Se houver necessidade de alteração ou retificação de dados do vínculo na empresa baixada, a atualização deverá ser realizada pelo responsável desse CNPJ, mediante acesso ao eSocial com o seu CPF. 8.4. No caso de empresa tomadora de serviço (subsidiária ou solidária), responsável indireta, condenada a pagar verbas relacionadas a contrato de TSVE, que não obteve reconhecimento de vínculo na empresa de origem, este evento deve ser enviado com o campo {tpContr} preenchido com [6]. A categoria a ser informada deve ser 7XX. Neste caso, o grupo [ideResp] deve ser preenchido para identificar o responsável direto, informando os campos {tpInsc} e {nrInsc}. Além disso, os campos {dtAdmRespDir} e {matRespDir} do grupo [ideResp] devem ser informados conforme abaixo:
 
@@ -8442,31 +9754,122 @@ a) enviar este evento (S-2500), mas sem o grupo [baseCalculo]; e
 
 b) recolher as contribuições previdenciárias, quando for o caso, e as devidas aos terceiros pertinentes à decisão judicial utilizando-se do DARF gerado na DCTFWeb, com os devidos acréscimos legais, a partir das informações já enviadas nos eventos S-1200, S-2299 ou S-2399 do período de referência abrangido na decisão judicial. 3.5. Os valores das bases de cálculo de contribuição previdenciária devem ser informados com seus valores originais, na moeda da época, sem acréscimos. 3.6. O campo {indReperc} serve para indicar a ocorrência de repercussões em recolhimentos previdenciários e deve ser preenchido com o código [5 - Decisão com repercussão tributária e/ou FGTS com pagamento por meio de depósito judicial]. No caso, o pagamento ao autor é feito mediante 359
 
-precatório ou RPV. Todos os recolhimentos de contribuição previdenciária e de imposto de renda ocorrerão no processo do precatório. 3.7. Nos casos em que a decisão judicial/acordo determina o pagamento de indenização substitutiva da garantia de emprego, a competência a ser informada no campo {compFim} deve corresponder a, no máximo, o mês em que a decisão foi proferida ou o acordo judicial foi homologado. 3.8. As bases informadas neste evento são complementares às já prestadas ao eSocial ou GFIP. Caso seus valores sejam declarados também nos eventos remuneratórios do eSocial ou na GFIP irá gerar duplicidade. Para informação das bases mensais e cálculo das contribuições previdenciárias devem ser adotados os procedimentos previstos nos arts. 72 a 79 da IN RFB nº 2110 de 17 de outubro de 2022. Exemplificando: se o declarante enviou GFIP informando remuneração de R$ 1.300,00 para um trabalhador relativo às competências 07/2017 e 12/2017 e esse trabalhador obteve na justiça, em 15/10/2023, o direito de receber horas extras relativas à competência 09/2017, no valor de R$ 700,00 e à competência 11/2017, no valor de R$ 850,00. O declarante deve informar neste evento: infoVlr CompIni compFim indrReperc 2017-07 2017-12 5 IdePeriodo baseCalculo PerRef vrBcCpMensal vrBcCp13 2017-09 700,00 0,00 2017-11 850,00 0,00 3.9. O declarante deve informar neste evento, individualizado por competência, o valor da base de cálculo da contribuição previdenciária relativa às parcelas com natureza remuneratória devidas em decorrência da decisão ou acordo, bem como a base referente ao 13º salário. Ressalte-se que, conforme quadro demonstrativo do exemplo tratado no item 3.8, só precisam ser informadas as competências em relação às quais há base de cálculo a ser declarada. Será presumido o valor “0,00” para as bases de cálculos relativas às competências não incluídas neste grupo. 3.10. Nos casos em que uma decisão ou acordo judicial não identifica as competências em que deve ser recolhida a contribuição previdenciária e as informações constantes no processo não são suficientes para identificá-las, o declarante deve distribuir a base de cálculo pelas competências integrantes do período reclamado. Por exemplo: servidor ingressou com processo trabalhista pleiteando pagamento de horas extras referentes ao período de 01/2024 a 10/2024. No processo, após a entrada em produção deste evento, foi feito um acordo no valor de R$ 1.600,00 a esse título e não houve identificação das competências 360
+precatório ou RPV. Todos os recolhimentos de contribuição previdenciária e de imposto de renda
 
-às quais as horas extras se referiam. Nesse caso, os grupos [idePeriodo] devem ser preenchidos, com as bases de cálculo correspondentes, conforme informações descritas no quadro abaixo. compIni 2024-01 idePeriodo perRef 2024-01 2024-02 2024-03 2024-04 2024-05 2024-06 2024-07 2024-08 2024-09 2024-10
+ocorrerão no processo do precatório.
 
-infoVlr compFim 2024-10 baseCalculo vrBcCpMensal vrBcCp13 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00 160,00 0,00
+3.7. Nos casos em que a decisão judicial/acordo determina o pagamento de indenização substitutiva
 
-indReperc 5 baseMudCateg codCateg vrBcCPrev -
+da garantia de emprego, a competência a ser informada no campo {compFim} deve corresponder a,
 
-3.11. O campo informação de agente nocivo {infoAgNocivo} deve ser preenchido para cada uma das competências informadas neste evento, indicando o código que representa o grau de exposição a agentes nocivos, conforme tabela:
+no máximo, o mês em que a decisão foi proferida ou o acordo judicial foi homologado.
 
-4.
+3.8. As bases informadas neste evento são complementares às já prestadas ao eSocial ou GFIP. Caso
 
-Código
+seus valores sejam declarados também nos eventos remuneratórios do eSocial ou na GFIP irá gerar
 
-Descrição
+duplicidade. Para informação das bases mensais e cálculo das contribuições previdenciárias devem
 
-Não exposto a agente nocivo na atividade atual
+ser adotados os procedimentos previstos nos arts. 72 a 79 da IN RFB nº 2110 de 17 de outubro de
 
-Exposição a agente nocivo – aposentadoria especial aos 15 anos de trabalho
+2022.
 
-Exposição a agente nocivo – aposentadoria especial aos 20 anos de trabalho
+Exemplificando: se o declarante enviou GFIP informando remuneração de R$ 1.300,00 para um
 
-Exposição a agente nocivo – aposentadoria especial aos 25 anos de trabalho Situações que exigem prévio cadastro do vínculo no eSocial ou retificação dos eventos
+trabalhador relativo às competências 07/2017 e 12/2017 e esse trabalhador obteve na justiça, em
 
-declarados 4.1. Também é necessário retificar o evento S-2200 nas situações descritas no item 5, a seguir detalhadas. 4.2. Se a decisão judicial determinar expressamente que a exposição do trabalhador a agentes nocivos seja declarada no PPP eletrônico (implantado em 01/01/2023), o declarante deve, além de enviar este evento, transmitir o evento S-2240. O mesmo procedimento deve ser observado quando tiver de ser enviada CAT relativa a acidente ocorrido após a substituição da CATWeb pelo envio do evento S-2210 ao eSocial.
+15/10/2023, o direito de receber horas extras relativas à competência 09/2017, no valor de R$ 700,00
+
+e à competência 11/2017, no valor de R$ 850,00. O declarante deve informar neste evento:
+
+| infoVlr |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| CompIni | compFim |  |  | indrReperc |  |  |
+| 2017-07 | 2017-12 |  |  | 5 |  |  |
+| IdePeriodo | baseCalculo |  |  |  |  |  |
+| PerRef |  | vrBcCpMensal |  |  | vrBcCp13 |  |
+| 2017-09 | 700,00 |  |  | 0,00 |  |  |
+| 2017-11 | 850,00 |  |  | 0,00 |  |  |
+
+3.9. O declarante deve informar neste evento, individualizado por competência, o valor da base de
+
+cálculo da contribuição previdenciária relativa às parcelas com natureza remuneratória devidas em
+
+decorrência da decisão ou acordo, bem como a base referente ao 13º salário. Ressalte-se que,
+
+conforme quadro demonstrativo do exemplo tratado no item 3.8, só precisam ser informadas as
+
+competências em relação às quais há base de cálculo a ser declarada. Será presumido o valor “0,00”
+
+para as bases de cálculos relativas às competências não incluídas neste grupo.
+
+3.10. Nos casos em que uma decisão ou acordo judicial não identifica as competências em que deve
+
+ser recolhida a contribuição previdenciária e as informações constantes no processo não são
+
+suficientes para identificá-las, o declarante deve distribuir a base de cálculo pelas competências
+
+integrantes do período reclamado.
+
+Por exemplo: servidor ingressou com processo trabalhista pleiteando pagamento de horas extras
+
+referentes ao período de 01/2024 a 10/2024. No processo, após a entrada em produção deste evento,
+
+foi feito um acordo no valor de R$ 1.600,00 a esse título e não houve identificação das competências
+
+360
+
+às quais as horas extras se referiam. Nesse caso, os grupos [idePeriodo] devem ser preenchidos, com
+
+as bases de cálculo correspondentes, conforme informações descritas no quadro abaixo.
+
+| infoVlr |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| compIni | compFim |  | indReperc |  |
+| 2024-01 | 2024-10 |  | 5 |  |
+| idePeriodo | baseCalculo |  | baseMudCateg |  |
+| perRef | vrBcCpMensal | vrBcCp13 | codCateg | vrBcCPrev |
+| 2024-01 | 160,00 | 0,00 | - | - |
+| 2024-02 | 160,00 | 0,00 | - | - |
+| 2024-03 | 160,00 | 0,00 | - | - |
+| 2024-04 | 160,00 | 0,00 | - | - |
+| 2024-05 | 160,00 | 0,00 | - | - |
+| 2024-06 | 160,00 | 0,00 | - | - |
+| 2024-07 | 160,00 | 0,00 | - | - |
+| 2024-08 | 160,00 | 0,00 | - | - |
+| 2024-09 | 160,00 | 0,00 | - | - |
+| 2024-10 | 160,00 | 0,00 | - | - |
+
+3.11. O campo informação de agente nocivo {infoAgNocivo} deve ser preenchido para cada uma das
+
+competências informadas neste evento, indicando o código que representa o grau de exposição a
+
+agentes nocivos, conforme tabela:
+
+| Código | Descrição |
+| --- | --- |
+| 1 | Não exposto a agente nocivo na atividade atual |
+| 2 | Exposição a agente nocivo – aposentadoria especial aos 15 anos de trabalho |
+| 3 | Exposição a agente nocivo – aposentadoria especial aos 20 anos de trabalho |
+| 4 | Exposição a agente nocivo – aposentadoria especial aos 25 anos de trabalho |
+
+4. Situações que exigem prévio cadastro do vínculo no eSocial ou retificação dos eventos
+
+declarados
+
+4.1. Também é necessário retificar o evento S-2200 nas situações descritas no item 5, a seguir
+
+detalhadas.
+
+4.2. Se a decisão judicial determinar expressamente que a exposição do trabalhador a agentes
+
+nocivos seja declarada no PPP eletrônico (implantado em 01/01/2023), o declarante deve, além de
+
+enviar este evento, transmitir o evento S-2240. O mesmo procedimento deve ser observado quando
+
+tiver de ser enviada CAT relativa a acidente ocorrido após a substituição da CATWeb pelo envio do
+
+evento S-2210 ao eSocial.
 
 361
 
@@ -8536,453 +9939,367 @@ Conteúdo de cada evento
 
 2.1. Deve ser enviado um evento S-2501 para cada processo trabalhista, independentemente do número de trabalhadores incluídos nesse processo como parte. Todavia, se a decisão judicial ou acordada autorizar o pagamento dos valores devidos em parcelas, para cada parcela quitada é transmitido um evento S-2501, a fim de registrar a(s) competência(s) e as respectivas informações dos tributos (base de cálculo e valor dos tributos), que estão sendo quitadas em cada parcela. Observação: como nos demais eventos do eSocial, as bases de cálculos de contribuição previdenciária devem ser informadas com seus valores originais e as bases do imposto de renda devem ser informadas com os valores atualizados, excluindo os juros de mora. Os valores devidos para a previdência e relativos ao IRRF devem ser calculados pelo declarante e informados nos grupos [infoCRContrib] e [infoCRIRRF]. Deve ser lembrado que os valores devidos para a previdência 365
 
-respeitam o regime de competência e os valores para o IRRF respeitam o regime de caixa, observado o disposto na norma para as situações de Rendimentos Recebidos Acumuladamente – RRA. 2.1.1. Os cálculos dos tributos neste evento devem ser feitos considerando todos os parâmetros conhecidos no mês em que as verbas seriam devidas (mês da prestação do serviço), tais como: opção do Simples, desoneração da folha, atividade rural, estabelecimento, lotação, múltiplos vínculos, limite máximo do salário de contribuição para o trabalhador etc. No caso de responsabilidade indireta, os cálculos dos tributos devem ser feitos considerando os parâmetros do responsável indireto. 2.2. Diferentemente do evento S-2500, o CPF do reclamante não compõe a chave do evento. Assim, as informações detalhadas dos reclamantes (CPF, bases tributáveis e valores dos tributos) são prestadas como ocorrências do grupo Identificação do Trabalhador [ideTrab]. Exemplo 1: em função de uma ação trabalhista com 10 reclamantes, pleiteando diferenças de horas extras do período de 01/2019 a 12/2019 e reconhecidas como devidas por decisão judicial em 10/2023, com pagamento determinado, em uma única parcela, para 11/2023, o empregador deve:
+respeitam o regime de competência e os valores para o IRRF respeitam o regime de caixa, observado
+
+o disposto na norma para as situações de Rendimentos Recebidos Acumuladamente – RRA.
+
+2.1.1. Os cálculos dos tributos neste evento devem ser feitos considerando todos os parâmetros
+
+conhecidos no mês em que as verbas seriam devidas (mês da prestação do serviço), tais como: opção
+
+do Simples, desoneração da folha, atividade rural, estabelecimento, lotação, múltiplos vínculos, limite
+
+máximo do salário de contribuição para o trabalhador etc. No caso de responsabilidade indireta, os
+
+cálculos dos tributos devem ser feitos considerando os parâmetros do responsável indireto.
+
+2.2. Diferentemente do evento S-2500, o CPF do reclamante não compõe a chave do evento. Assim,
+
+as informações detalhadas dos reclamantes (CPF, bases tributáveis e valores dos tributos) são
+
+prestadas como ocorrências do grupo Identificação do Trabalhador [ideTrab].
+
+Exemplo 1: em função de uma ação trabalhista com 10 reclamantes, pleiteando diferenças de horas
+
+extras do período de 01/2019 a 12/2019 e reconhecidas como devidas por decisão judicial em 10/2023,
+
+com pagamento determinado, em uma única parcela, para 11/2023, o empregador deve:
 
 a) enviar dez eventos S-2500, um para cada CPF reclamante; e
 
-b) enviar um evento S-2501 com o detalhamento para cada um dos dez (10) trabalhadores (individualizados por CPF), dos valores das bases de cálculo e dos tributos devidos em cada competência, no grupo [calcTrib]. Exemplo 2: em uma ação trabalhista com 1 reclamante (CPF XXX.XXX.XXX-XX), pleiteando adicional de insalubridade referente aos meses 05/2021, 06/2021 e reflexos no décimo terceiro, com decisão judicial determinando o pagamento das rubricas pleiteadas em 11/2023, cujas informações foram declaradas no S-2500. O evento S-2501 deve ser estruturado conforme abaixo: nrProcTrab = 123 perApurPgto = 2023-11 [ideTrab] cpfTrab = XXX.XXX.XXX-XX infoCRContrib perRef
+b) enviar um evento S-2501 com o detalhamento para cada um dos dez (10) trabalhadores
 
-2021-05
+(individualizados por CPF), dos valores das bases de cálculo e dos tributos devidos em cada
 
-2021-06
+competência, no grupo [calcTrib].
 
-vrBcCpMensal
+Exemplo 2: em uma ação trabalhista com 1 reclamante (CPF XXX.XXX.XXX-XX), pleiteando adicional de
 
-10.000,00
+insalubridade referente aos meses 05/2021, 06/2021 e reflexos no décimo terceiro, com decisão
 
-20.000,00
+judicial determinando o pagamento das rubricas pleiteadas em 11/2023, cujas informações foram
 
-vrBcCp13
+declaradas no S-2500.
 
-4.000,00
+O evento S-2501 deve ser estruturado conforme abaixo:
 
-8.000,00
+|  | nrProcTrab = 123 |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | perApurPgto = 2023-11 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = XXX.XXX.XXX-XX |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  | perRef |  |  |  |  |  |  |  |  |  |  | = 3 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-05 |  | 10.000,00 | 4.000,00 | 113851 |  | 20% | 2.800,00 |  | 15.000,00 | - | Valor: 2.386,28 (***) |  |  |
+|  |  |  |  | 164651 |  | 2% | 280,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 350,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.183,28 |  |  |  |  |  |  |
+| 2021-06 |  | 20.000,00 | 8.000,00 | 113851 |  | 20% | 5.600,00 |  |  |  |  |  |  |
+|  |  |  |  | 164651 |  | 2% | 560,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 700,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.503,98 |  |  |  |  |  |  |
 
-CR
+Códigos de Receita (CR), conforme tabela 29:
 
-Valor
-
-113851 164651 117051 108251 113851 164651 117051 108251
-
-20% 2% 2,50% variável 20% 2% 2,50% variável
-
-2.800,00 280,00 350,00 1.183,28 5.600,00 560,00 700,00 1.503,98
-
-vrRend IRRF (****)
-
-15.000,00
-
-vrRend IRRF13 (****)
-
-CR: 188951 (Qtd. Meses = 3 para efeito de cálculo RRA) % variável (*)(**)
-
-Valor: 2.386,28 (***)
-
-Códigos de Receita (CR), conforme tabela 29: CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%). Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor
+CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%). Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor
 
 366
 
-devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib, que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade de meses de RRA.
+devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib, que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade de meses de RRA. Exemplo 3: se o pagamento determinado pelo poder judiciário no exemplo 2 fosse em duas parcelas,
 
-Exemplo 3: se o pagamento determinado pelo poder judiciário no exemplo 2 fosse em duas parcelas, nos meses 10/2023 e 11/2023, os dois eventos S-2501, que devem ser enviados, podem ser estruturados conforme abaixo:
+nos meses 10/2023 e 11/2023, os dois eventos S-2501, que devem ser enviados, podem ser
 
-a) um evento S-2501, referente à primeira parcela de 10/2023, que está quitando as diferenças da competência 05/2021: nrProcTrab = 123 perApurPgto = 2023-10 [ideTrab] cpfTrab = XXX.XXX.XXX-XX infoCRContrib perRef
+estruturados conforme abaixo:
 
-2021-05
+a) um evento S-2501, referente à primeira parcela de 10/2023, que está quitando as diferenças da
 
-vrBcCpMensal
+competência 05/2021:
 
-vrBcCp13
+|  | nrProcTrab = 123 |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | perApurPgto = 2023-10 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = XXX.XXX.XXX-XX |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  | perRef |  |  |  |  |  |  |  |  |  |  | = 2 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-05 |  | 10.000,00 | 4.000,00 | 113851 |  | 20% | 2.800,00 |  | 5.000,00 | - | Valor: 102,40 (***) |  |  |
+|  |  |  |  | 164651 |  | 2% | 280,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 350,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.183,28 |  |  |  |  |  |  |
 
-10.000,00
+Códigos de Receita (CR), conforme tabela 29:
 
-4.000,00
+CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento
 
-CR
+tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade
 
-Valor
+de meses de RRA.
 
-113851 164651 117051 108251
+b) segundo evento S-2501, referente à segunda parcela de 11/2023, que está quitando as diferenças
 
-20% 2% 2,50% variável
+da competência 06/2021:
 
-2.800,00 280,00 350,00 1.183,28
-
-vrRend IRRF (****)
-
-vrRend IRRF13 (****)
-
-CR: 188951 (Qtd. Meses = 2 para efeito de cálculo RRA) % variável (*)(**)
-
-5.000,00
-
-Valor: 102,40 (***)
-
-Códigos de Receita (CR), conforme tabela 29: CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade de meses de RRA.
-
-b) segundo evento S-2501, referente à segunda parcela de 11/2023, que está quitando as diferenças da competência 06/2021: nrProcTrab = 123 perApurPgto = 2023-11 [ideTrab] cpfTrab = XXX.XXX.XXX-XX infoCRContrib perRef
-
-2021-06
-
-vrBcCpMensal
-
-20.000,00
-
-vrBcCp13
-
-8.000,00
-
-CR
-
-Valor
-
-113851 164651 117051 108251 108251
-
-20% 2% 2,50% variável variável
-
-5.600,00 560,00 700,00 1.503,98 1.503,98
+|  | nrProcTrab = 123 |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | perApurPgto = 2023-11 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = XXX.XXX.XXX-XX |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  | perRef |  |  |  |  |  |  |  |  |  |  | = 2 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-06 |  | 20.000,00 | 8.000,00 | 113851 |  | 20% | 5.600,00 |  | 10.000,00 | - | Valor: 1.044,51 (***) |  |  |
+|  |  |  |  | 164651 |  | 2% | 560,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 700,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.503,98 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.503,98 |  |  |  |  |  |  |
 
 367
 
-vrRend IRRF (****)
+Códigos de Receita (CR), conforme tabela 29:
 
-vrRend IRRF13 (****)
+CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento
 
-CR: 188951 (Qtd. Meses = 2 para efeito de cálculo RRA) % variável (*)(**)
+tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade
 
-10.000,00
+de meses de RRA.
 
-Valor: 1.044,51 (***)
+Exemplo 4: em uma ação trabalhista com 2 reclamantes (CPF XXX.XXX.XXX-XX e YYY.YYY.YYY-YY),
 
-Códigos de Receita (CR), conforme tabela 29: CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade de meses de RRA.
+pleiteando adicional de insalubridade referente aos meses 05/2021, 06/2021 e reflexos no décimo
 
-Exemplo 4: em uma ação trabalhista com 2 reclamantes (CPF XXX.XXX.XXX-XX e YYY.YYY.YYY-YY), pleiteando adicional de insalubridade referente aos meses 05/2021, 06/2021 e reflexos no décimo terceiro, com pagamento determinado por decisão judicial em duas parcelas 11/2023 e 12/2023, o evento S-2501 pode, em conformidade com a decisão judicial, ser estruturado conforme abaixo:
+terceiro, com pagamento determinado por decisão judicial em duas parcelas 11/2023 e 12/2023, o
 
-a) um evento S-2501 referente à primeira parcela de 11/2023, que está quitando as diferenças da competência 05/2021 dos dois reclamantes: nrProcTrab = 123 perApurPgto = 2023-11 [ideTrab] cpfTrab = XXX.XXX.XXX-XX infoCRContrib perRef
+evento S-2501 pode, em conformidade com a decisão judicial, ser estruturado conforme abaixo:
 
-vrBcCpMensal
+a) um evento S-2501 referente à primeira parcela de 11/2023, que está quitando as diferenças da
 
-vrBcCp13 CR
+competência 05/2021 dos dois reclamantes:
 
-2021-05
+|  | nrProcTrab = 123 |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | perApurPgto = 2023-11 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = XXX.XXX.XXX-XX |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  | perRef |  |  |  |  |  |  |  |  |  |  | = 2 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-05 |  | 10.000,00 | 4.000,00 | 113851 |  | 20% | 2.800,00 |  | 5.000,00 | - | Valor: 102,40 (***) |  |  |
+|  |  |  |  | 164651 |  | 2% | 280,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 350,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.183,28 |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = YYY.YYY.YYY-YY |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  | perRef |  |  |  |  |  |  |  |  |  |  | = 2 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-05 |  | 15.000,00 | 6.000,00 | 113851 |  | 20% | 4.200,00 |  | 8.000,00 | - | Valor: 600,84 (***) |  |  |
+|  |  |  |  | 164651 |  | 2% | 420,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 525,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.463,28 |  |  |  |  |  |  |
 
-perRef
+Códigos de Receita (CR), conforme tabela 29:
 
-2021-05
+CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento
 
-10.000,00
+tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade
 
-vrBcCpMensal
-
-15.000,00
-
-4.000,00
-
-Valor
-
-113851 20% 2.800,00 164651 2% 280,00 117051 2,50% 350,00 108251 variável 1.183,28 [ideTrab] cpfTrab = YYY.YYY.YYY-YY infoCRContrib
-
-vrBcCp13
-
-6.000,00
-
-CR
-
-Valor
-
-113851 164651 117051 108251
-
-20% 2% 2,50% variável
-
-4.200,00 420,00 525,00 1.463,28
-
-vrRend IRRF (****)
-
-vrRend IRRF13 (****)
-
-CR: 188951 (Qtd. Meses = 2 para efeito de cálculo RRA) % variável (*)(**)
-
-5.000,00
-
-Valor: 102,40 (***)
-
-vrRend IRRF (****)
-
-vrRend IRRF13 (****)
-
-CR: 188951 (Qtd. Meses = 2 para efeito de cálculo RRA) % variável (*)(**)
-
-8.000,00
-
-Valor: 600,84 (***)
-
-Códigos de Receita (CR), conforme tabela 29: CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade de meses de RRA.
+de meses de RRA.
 
 368
 
-b) segundo evento S-2501, referente à segunda parcela de 12/2023, que está quitando as diferenças da competência 06/2021 dos dois reclamantes: nrProcTrab = 123 perApurPgto = 2023-12 [ideTrab] cpfTrab = XXX.XXX.XXX-XX infoCRContrib perRef
+b) segundo evento S-2501, referente à segunda parcela de 12/2023, que está quitando as diferenças da competência 06/2021 dos dois reclamantes:
 
-vrBcCpMensal
+|  | nrProcTrab = 123 |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | perApurPgto = 2023-12 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = XXX.XXX.XXX-XX |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  | perRef |  |  |  |  |  |  |  |  |  |  | = 2 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-06 |  | 20.000,00 | 8.000,00 | 113851 |  | 20% | 5.600,00 |  | 10.000,00 | - | Valor: 1.044,51 (***) |  |  |
+|  |  |  |  | 164651 |  | 2% | 560,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 700,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.503,98 |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = YYY.YYY.YYY-YY |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  | perRef |  |  |  |  |  |  |  |  |  |  | = 2 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-06 |  | 15.000,00 | 6.000,00 | 113851 |  | 20% | 4.200,00 |  | 8.000,00 | - | Valor: 600,84 (***) |  |  |
+|  |  |  |  | 164651 |  | 2% | 420,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 525,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.463,28 |  |  |  |  |  |  |
 
-vrBcCp13 CR
+Códigos de Receita (CR), conforme tabela 29:
 
-2021-06
+CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento
 
-perRef
+tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade
 
-2021-06
+de meses de RRA.
 
-20.000,00
+Exemplo 5: em uma ação trabalhista com 1 reclamante (CPF XXX.XXX.XXX-XX), pleiteando adicional de
 
-vrBcCpMensal
+insalubridade referente aos meses 05/2021 a 09/2021 e reflexos no décimo terceiro, com pagamento
 
-15.000,00
+determinado por decisão judicial em três parcelas 10/2023, 11/2023 e 12/2023, o evento S-2501 pode,
 
-8.000,00
+em conformidade com a decisão judicial, ser estruturado conforme abaixo:
 
-Valor
+a) um evento S-2501 referente à primeira parcela de 10/2023, que está quitando as diferenças das
 
-113851 20% 5.600,00 164651 2% 560,00 117051 2,50% 700,00 108251 variável 1.503,98 [ideTrab] cpfTrab = YYY.YYY.YYY-YY infoCRContrib
+competências 05/2021 e 06/2021:
 
-vrBcCp13
-
-6.000,00
-
-CR
-
-Valor
-
-113851 164651 117051 108251
-
-20% 2% 2,50% variável
-
-4.200,00 420,00 525,00 1.463,28
-
-vrRend IRRF (****)
-
-vrRend IRRF13 (****)
-
-CR: 188951 (Qtd. Meses = 2 para efeito de cálculo RRA) % variável (*)(**)
-
-10.000,00
-
-Valor: 1.044,51 (***)
-
-vrRend IRRF (****)
-
-vrRend IRRF13 (****)
-
-CR: 188951 (Qtd. Meses = 2 para efeito de cálculo RRA) % variável (*)(**)
-
-8.000,00
-
-Valor: 600,84 (***)
-
-Códigos de Receita (CR), conforme tabela 29: CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade de meses de RRA.
-
-Exemplo 5: em uma ação trabalhista com 1 reclamante (CPF XXX.XXX.XXX-XX), pleiteando adicional de insalubridade referente aos meses 05/2021 a 09/2021 e reflexos no décimo terceiro, com pagamento determinado por decisão judicial em três parcelas 10/2023, 11/2023 e 12/2023, o evento S-2501 pode, em conformidade com a decisão judicial, ser estruturado conforme abaixo:
-
-a) um evento S-2501 referente à primeira parcela de 10/2023, que está quitando as diferenças das competências 05/2021 e 06/2021: nrProcTrab = 123 perApurPgto = 2023-10 [ideTrab] cpfTrab = XXX.XXX.XXX-XX infoCRContrib perRef
-
-2021-05
-
-vrBcCpMensal
-
-10.000,00
-
-vrBcCp13
-
-4.000,00
-
-CR
-
-Valor
-
-113851 164651 117051
-
-20% 2% 2,50%
-
-2.800,00 280,00 350,00
+|  | nrProcTrab = 123 |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | perApurPgto = 2023-10 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = XXX.XXX.XXX-XX |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  | perRef |  |  |  |  |  |  |  |  |  |  | = 3 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-05 |  | 10.000,00 | 4.000,00 | 113851 |  | 20% | 2.800,00 |  |  |  |  |  |  |
+|  |  |  |  | 164651 |  | 2% | 280,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 350,00 |  |  |  |  |  |  |
 
 369
 
-vrRend IRRF (****)
+|  |  |  | 108251 | variável | 1.183,28 | 15.000,00 | - | Valor: 1.044,51 (***) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2021-06 | 20.000,00 | 8.000,00 | 113851 | 20% | 5.600,00 |  |  |  |
+|  |  |  | 164651 | 2% | 560,00 |  |  |  |
+|  |  |  | 117051 | 2,50% | 700,00 |  |  |  |
+|  |  |  | 108251 | variável | 1.503,98 |  |  |  |
 
-vrRend IRRF13 (****)
+Códigos de Receita (CR), conforme tabela 29:
 
-CR: 188951 (Qtd. Meses = 3 para efeito de cálculo RRA) % variável (*)(**)
+CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento
 
-2021-06
+tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade
 
-20.000,00
+de meses de RRA.
 
-8.000,00
+b) um evento S-2501 referente à primeira parcela de 11/2023, que está quitando as diferenças das
 
-108251 113851 164651 117051 108251
+competências 07/2021 e 08/2021:
 
-variável 20% 2% 2,50% variável
+|  | nrProcTrab = 123 |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | perApurPgto = 2023-11 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = XXX.XXX.XXX-XX |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  | perRef |  |  |  |  |  |  |  |  |  |  | = 3 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-07 |  | 10.000,00 | 4.000,00 | 113851 |  | 20% | 2.800,00 |  | 15.000,00 | - | Valor: 1.044,51 (***) |  |  |
+|  |  |  |  | 164651 |  | 2% | 280,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 350,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.183,28 |  |  |  |  |  |  |
+| 2021-08 |  | 20.000,00 | 8.000,00 | 113851 |  | 20% | 5.600,00 |  |  |  |  |  |  |
+|  |  |  |  | 164651 |  | 2% | 560,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 700,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.503,98 |  |  |  |  |  |  |
 
-1.183,28 5.600,00 560,00 700,00 1.503,98
+Códigos de Receita (CR), conforme tabela 29:
 
-15.000,00
+CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento
 
-Valor: 1.044,51 (***)
+tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade
 
-Códigos de Receita (CR), conforme tabela 29: CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade de meses de RRA.
+de meses de RRA.
 
-b) um evento S-2501 referente à primeira parcela de 11/2023, que está quitando as diferenças das competências 07/2021 e 08/2021: nrProcTrab = 123 perApurPgto = 2023-11 [ideTrab] cpfTrab = XXX.XXX.XXX-XX infoCRContrib perRef
+c) um evento S-2501 referente à primeira parcela de 12/2023, que está quitando as diferenças da
 
-2021-07
-
-2021-08
-
-vrBcCpMensal
-
-10.000,00
-
-20.000,00
-
-vrBcCp13
-
-4.000,00
-
-8.000,00
-
-CR
-
-Valor
-
-113851 164651 117051 108251 113851 164651 117051 108251
-
-20% 2% 2,50% variável 20% 2% 2,50% variável
-
-2.800,00 280,00 350,00 1.183,28 5.600,00 560,00 700,00 1.503,98
-
-vrRend IRRF (****)
-
-15.000,00
-
-vrRend IRRF13 (****)
-
-CR: 188951 (Qtd. Meses = 3 para efeito de cálculo RRA) % variável (*)(**)
-
-Valor: 1.044,51 (***)
-
-Códigos de Receita (CR), conforme tabela 29: CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade de meses de RRA.
-
-c) um evento S-2501 referente à primeira parcela de 12/2023, que está quitando as diferenças da competência 09/2021:
+competência 09/2021:
 
 370
 
-nrProcTrab = 123 perApurPgto = 2023-12 [ideTrab] cpfTrab = XXX.XXX.XXX-XX infoCRContrib perRef
+|  | nrProcTrab = 123 |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | perApurPgto = 2023-12 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | [ideTrab] cpfTrab = XXX.XXX.XXX-XX |  |  |  |  |  |  |  |  |  |  |  |  |
+| perRef |  | vrBcCpMensal | vrBcCp13 |  | infoCRContrib |  |  |  | vrRend IRRF (****) | vrRend IRRF13 (****) |  | CR: 188951 |  |
+|  |  |  |  | CR |  | % | Valor |  |  |  |  | (Qtd. Meses |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | = 2 para |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | efeito de |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | cálculo RRA) |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | % variável |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | (*)(**) |  |
+| 2021-09 |  | 10.000,00 | 4.000,00 | 113851 |  | 20% | 2.800,00 |  | 5.000,00 | - | Valor: 102,40 (***) |  |  |
+|  |  |  |  | 164651 |  | 2% | 280,00 |  |  |  |  |  |  |
+|  |  |  |  | 117051 |  | 2,50% | 350,00 |  |  |  |  |  |  |
+|  |  |  |  | 108251 |  | variável | 1.163,28 |  |  |  |  |  |  |
 
-vrBcCpMensal
+Códigos de Receita (CR), conforme tabela 29:
 
-2021-09
+CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento
 
-10.000,00
+tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade
 
-vrBcCp13
+de meses de RRA.
 
-4.000,00
+Exemplo 6: em uma ação trabalhista com 1 reclamante (CPF XXX.XXX.XXX-XX), pleiteando diferença
 
-CR
+salarial mensal de R$ 1.000,00 referente ao mês 05/2021, R$ 900,00 referente ao mês de 06/2021 e
 
-Valor
+R$ 1.200,00 referente ao mês de 07/2021, com pagamento determinado por acordo judicial em duas
 
-113851 164651 117051 108251
+parcelas 10/2023 e 11/2023, sendo os valores mensais divididos proporcionalmente nas 2 parcelas.
 
-20% 2% 2,50% variável
+Nesse caso, devem ser enviados dois eventos S-2501, relativo ao perApurPgto 10/2023 e outro ao
 
-2.800,00 280,00 350,00 1.163,28
+perApurPgto 11/2023. Em cada um deles, os valores devidos referentes a cada um dos meses devem
 
-vrRend IRRF (****)
+ser divididos por dois, conforme abaixo demonstrado:
 
-vrRend IRRF13 (****)
+| S-2500 |  |
+| --- | --- |
+| Mês | Valor da diferença salarial |
+| 05/2021 | 1.000,00 |
+| 06/2021 | 900,00 |
+| 07/2021 | 1.200,00 |
 
-CR: 188951 (Qtd. Meses = 2 para efeito de cálculo RRA) % variável (*)(**)
+| S-2501 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Mês | perApurPgto 10/2023 |  | PerApurPgto 11/2023 |  |
+|  | Valor da base de cálculo da CP | Valor da base de cálculo do IRRF | Valor da base de cálculo da CP | Valor da base de cálculo do IRRF |
+| 05/2021 | 500,00 | 1.550,00 | 500,00 | 1.550,00 |
+| 06/2021 | 450,00 |  | 450,00 |  |
+| 07/2021 | 600,00 |  | 600,00 |  |
 
-5.000,00
+2.3. (Excluído)
 
-Valor: 102,40 (***)
-
-Códigos de Receita (CR), conforme tabela 29: CR = 113851 (CPP 20%) CR = 164651 (CPP SAT 2%) CR = 117051 (Sal Educ. 2,5%) Observação: aqui foi demonstrado o valor devido a esse CR, exemplificativamente. O declarante deve informar o valor devido a todos os terceiros, com seus correspondentes CR. CR = 108251 (CP segurado empregado) CR = 188951 (IRRF - RRA) (*) Pode existir mais de um CR IRRF para o mesmo perApurPgto. Nesse caso teremos mais de uma coluna com CR IRRF, como no caso do CR na coluna infoCRContrib , que têm várias linhas. (**) Em caso de RRA, o declarante pode usar o CR pertinente previsto na tabela 29. (***) Valor apurado, considerando que não existem deduções ao rendimento tributável. (****) Por se tratar de RRA, não há tributação exclusiva para 13º salário. O valor reflexo de 13º salário deve ser incluído na coluna geral de rendimento tributável, e deve ser observado que ao ser calculado o valor da retenção, deve ser acrescentada uma unidade, referente ao 13º salário, na quantidade de meses de RRA.
-
-Exemplo 6: em uma ação trabalhista com 1 reclamante (CPF XXX.XXX.XXX-XX), pleiteando diferença salarial mensal de R$ 1.000,00 referente ao mês 05/2021, R$ 900,00 referente ao mês de 06/2021 e R$ 1.200,00 referente ao mês de 07/2021, com pagamento determinado por acordo judicial em duas parcelas 10/2023 e 11/2023, sendo os valores mensais divididos proporcionalmente nas 2 parcelas. Nesse caso, devem ser enviados dois eventos S-2501, relativo ao perApurPgto 10/2023 e outro ao perApurPgto 11/2023. Em cada um deles, os valores devidos referentes a cada um dos meses devem ser divididos por dois, conforme abaixo demonstrado: S-2500
-
-S-2501 Mês
-
-Mês
-
-perApurPgto 10/2023
-
-PerApurPgto 11/2023
-
-Valor da
-
-Valor
-
-da Valor
-
-da Valor
-
-da Valor
-
-da
-
-diferença
-
-base
-
-de base
-
-de base
-
-de base
-
-de
-
-salarial
-
-cálculo da cálculo do cálculo da cálculo do CP
-
-IRRF
-
-05/2021
-
-1.000,00
-
-05/2021
-
-500,00
-
-06/2021
-
-900,00
-
-06/2021
-
-450,00
-
-07/2021
-
-1.200,00
-
-07/2021
-
-600,00
-
-CP
-
-IRRF 500,00
-
-1.550,00
-
-450,00 600,00
-
-2.3. (Excluído) 371
-
-1.550,00
+371
 
 2.4. No cálculo da contribuição previdenciária a ser recolhida pelo empregador, deve ser aplicada a legislação vigente na época da prestação dos serviços. Assim, para cada mês em que houve a prestação de serviço deve ser observado pelo empregador: 2.4.1. Contribuição do segurado:
 
@@ -9204,225 +10521,159 @@ de restaurar um evento excluído, esse deve ser reenviado. S-5001 – Informaç�
 
 Conceito: Trata-se de um retorno do eSocial para cada um dos eventos de remuneração – S-1200, S-1202 (apenas quando gera recolhimento de PIS/PASEP sobre folha de pagamento), S-2299 ou S-2399 – validados e recepcionados pelo Ambiente Nacional ou excluídos dele pelo declarante por meio do envio do evento S-3000. Nele consta a totalização da base de cálculo (Salário de Contribuição) da contribuição previdenciária de cada trabalhador (CPF), e o cálculo do valor da contribuição devida pelo segurado ao RGPS. Retorna também o valor da contribuição efetivamente descontada pelo declarante, 382
 
-conforme informado em rubrica específica no evento de remuneração. Quem está obrigado: Não aplicável ao declarante. Prazo de envio: O retorno ocorre na medida em que os eventos de remuneração são transmitidos ou excluídos. Assim, esse retorno não depende de solicitação de fechamento de eventos periódicos. Pré-requisitos: Envio de um dos eventos de remuneração: S-1200, S-1202, S-2299 ou S-2399 ou do evento de exclusão S-3000 de um desses eventos. Informações Adicionais: 1.
+conforme informado em rubrica específica no evento de remuneração.
 
-Totalização da base
+Quem está obrigado: Não aplicável ao declarante.
 
-1.1.
+Prazo de envio: O retorno ocorre na medida em que os eventos de remuneração são transmitidos ou
 
-Para totalizar a base de cálculo de cada trabalhador são adotadas as seguintes ações:
+excluídos. Assim, esse retorno não depende de solicitação de fechamento de eventos periódicos.
 
-a) Classificação das rubricas por tipo e consolidação dos seus respectivos valores, campo {tpValor} do grupo [infoBaseCS]: Tipo (tpValor)
+Pré-requisitos: Envio de um dos eventos de remuneração: S-1200, S-1202, S-2299 ou S-2399 ou do
 
-Descrição
+evento de exclusão S-3000 de um desses eventos.
 
-11
+Informações Adicionais:
 
-Base de cálculo da Contribuição Previdenciária normal
+1. Totalização da base
 
-12
+1.1. Para totalizar a base de cálculo de cada trabalhador são adotadas as seguintes ações:
 
-Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 15 anos de contribuição
+a) Classificação das rubricas por tipo e consolidação dos seus respectivos valores, campo {tpValor} do
 
-13
+grupo [infoBaseCS]:
 
-Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 20 anos de contribuição
+| Tipo (tpValor) | Descrição |
+| --- | --- |
+| 11 | Base de cálculo da Contribuição Previdenciária normal |
+| 12 | Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 15 anos de contribuição |
+| 13 | Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 20 anos de contribuição |
+| 14 | Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 25 anos de contribuição |
+| 15 | Base de cálculo da contribuição previdenciária exclusiva do empregador |
+| 16 | Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 15 anos de contribuição – Exclusiva do empregador |
+| 17 | Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 20 anos de contribuição – Exclusiva do empregador |
+| 18 | Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 25 anos de contribuição – Exclusiva do empregador |
+| 19 | Base de cálculo da contribuição previdenciária exclusiva do empregado |
+| 21 | Valor total descontado do trabalhador para recolhimento à Previdência Social |
+| 22 | Valor descontado do trabalhador para recolhimento ao Sest |
+| 23 | Valor descontado do trabalhador para recolhimento ao Senat |
+| 31 | Valor pago ao trabalhador a título de salário-família |
+| 91 | Base de cálculo (BC) da Contribuição Previdenciária (CP) Normal – Incidência suspensa em decorrência de decisão judicial |
+| 92 | BC CP Aposentadoria Especial aos 15 anos de trabalho – Incidência suspensa em decorrência de decisão judicial |
+| 93 | BC CP Aposentadoria Especial aos 20 anos de trabalho – Incidência suspensa em decorrência de decisão judicial |
 
-14
+383
 
-Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 25 anos de contribuição
+| 94 | BC CP Aposentadoria Especial aos 25 anos de trabalho – Incidência suspensa em decorrência de decisão judicial |
+| --- | --- |
+| 95 | Base de cálculo (BC) da Contribuição Previdenciária (CP) Normal – Incidência suspensa em decorrência de decisão judicial – Exclusiva Empregador |
+| 96 | BC CP Aposentadoria Especial aos 15 anos de trabalho – Incidência suspensa em decorrência de decisão judicial – Exclusiva Empregador |
+| 97 | BC CP Aposentadoria Especial aos 20 anos de trabalho – Incidência suspensa em decorrência de decisão judicial – Exclusiva Empregador |
+| 98 | BC CP Aposentadoria Especial aos 25 anos de trabalho – Incidência suspensa em decorrência de decisão judicial – Exclusiva Empregador |
 
-15
+1.2. Para cada rubrica agrupada em {tpValor} efetua-se o somatório dos valores informados no
 
-Base de cálculo da contribuição previdenciária exclusiva do empregador
+campo {vrRubr} no evento de remuneração, nos grupos [remunPerApur] e [remunPerAnt],
 
-16
+obedecendo o que se segue:
 
-Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 15 anos de contribuição – Exclusiva do empregador
+a) Para apuração do {tpValor} de 11 a 19, 31, 32 e 91 a 98, são somados os valores das rubricas cujo
 
-17
+{tpRubr} no evento S-1010 seja igual a [1,3] – Vencimento, Informativa – e subtraídos os valores das
 
-Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 20 anos de contribuição – Exclusiva do empregador
+rubricas cujo {tpRubr} em S-1010 seja igual a [2,4] – Descontos, Informativa dedutora, observando a
 
-18
+tabela de relacionamento adiante:
 
-Base de cálculo da Contribuição Previdenciária adicional para o financiamento dos benefícios de aposentadoria especial após 25 anos de contribuição – Exclusiva do empregador
+| Tipo (tpValor) | Código de Incidência CP (CodIndCP) | Grau de Exposição a Agente Nocivo |
+| --- | --- | --- |
+| 11 | 11, 12, 21, 22 | 1 ou não informado |
+| 12 | 11, 12, 21, 22 | 2 |
+| 13 | 11, 12, 21, 22 | 3 |
+| 14 | 11, 12, 21, 22 | 4 |
+| 15 | 13, 14, 25, 26 | 1 ou não informado |
+| 16 | 13, 14 | 2 |
+| 17 | 13, 14 | 3 |
+| 18 | 13, 14 | 4 |
+| 19 | 15, 16 |  |
+| 31 | 51 (salário-família) |  |
+| 32 | 21, 22 (salário-maternidade) |  |
+| 91 | 91, 92, 93, 94 | 1 ou não informado |
+| 92 | 91, 92, 93, 94 | 2 |
+| 93 | 91, 92, 93, 94 | 3 |
+| 94 | 91, 92, 93, 94 | 4 |
+| 95 | 95, 96, 97,98 | 1 ou não informado |
+| 96 | 95, 96, 97,98 | 2 |
+| 97 | 95, 96, 97,98 | 3 |
+| 98 | 95, 96, 97,98 | 4 |
 
-19
+384
 
-Base de cálculo da contribuição previdenciária exclusiva do empregado
+a.1) O sistema retorna a base total de cada trabalhador ({tpValor} = [11,12,13,14,15,16,17,18])
 
-21
+incluindo, na sua composição, eventual parcela suspensa ({codIncCP} da rubrica em S-1010 igual a [91,
 
-Valor total descontado do trabalhador para recolhimento à Previdência Social
+92, 93, 94, 95, 96, 97, 98] e {indSusp} do respectivo processo em S-1070 diferente de [90] – decisão
 
-22
+definitiva). Retorna, também, separadamente, o valor da base suspensa.
 
-Valor descontado do trabalhador para recolhimento ao Sest
+Exemplo:
 
-23
+Remuneração do trabalhador:
 
-Valor descontado do trabalhador para recolhimento ao Senat
+Rubrica Salário = 800,00
 
-31
+Rubrica Hora Extra = 200,00
 
-Valor pago ao trabalhador a título de salário-família
+Empresa tem um processo que suspende a incidência previdenciária sobre a Hora Extra.
 
-91
+Retorno do S-5001:
 
-Base de cálculo (BC) da Contribuição Previdenciária (CP) Normal – Incidência suspensa em decorrência de decisão judicial
+tpValor11 (Base de cálculo da Contribuição Previdenciária normal) = 1.000,00
 
-92
+tpValor91 (Incidência Suspensa em decorrência de decisão judicial) = 200,00
 
-BC CP Aposentadoria Especial aos 15 anos de trabalho – Incidência suspensa em decorrência de decisão judicial
+a.2) Quando houver indicador de decisão definitiva ({indSusp} em S-1070 =[90] – decisão definitiva), o
 
-93
+valor da rubrica não é computado para compor a base.
 
-BC CP Aposentadoria Especial aos 20 anos de trabalho – Incidência suspensa em decorrência de decisão judicial 383
+Exemplo:
 
-94
+Remuneração do trabalhador:
 
-BC CP Aposentadoria Especial aos 25 anos de trabalho – Incidência suspensa em decorrência de decisão judicial
+Rubrica Salário = 800,00
 
-95
+Rubrica Hora Extra = 200,00
 
-Base de cálculo (BC) da Contribuição Previdenciária (CP) Normal – Incidência suspensa em decorrência de decisão judicial – Exclusiva Empregador
+Empresa tem um processo que suspende a incidência previdenciária sobre a Hora Extra.
 
-96
+Retorno do S-5001:
 
-BC CP Aposentadoria Especial aos 15 anos de trabalho – Incidência suspensa em decorrência de decisão judicial – Exclusiva Empregador
+tpValor11 (Base de cálculo da Contribuição Previdenciária normal) = 800,00
 
-97
+a.3) Quando o indicativo de suspensão {indSusp} for = [92], o valor da rubrica compõe a base de cálculo,
 
-BC CP Aposentadoria Especial aos 20 anos de trabalho – Incidência suspensa em decorrência de decisão judicial – Exclusiva Empregador
+não havendo valor de base suspensa.
 
-98
+b) Para apuração do {tpValor} = [21 a 23], são somados os valores das rubricas cujo {tpRubr} em S-1010
 
-BC CP Aposentadoria Especial aos 25 anos de trabalho – Incidência suspensa em decorrência de decisão judicial – Exclusiva Empregador
+seja igual a [2,4] – Descontos, Informativa dedutora – e subtraídos os valores das rubricas cujo {tpRubr}
 
-1.2.
+em S-1010 seja igual a [1,3] – Vencimento, Informativa, observando a tabela de relacionamento
 
-Para cada rubrica agrupada em {tpValor} efetua-se o somatório dos valores informados no
+adiante:
 
-campo {vrRubr} no evento de remuneração, nos grupos [remunPerApur] e [remunPerAnt], obedecendo o que se segue:
+| tpValor | Código de Incidência CP |
+| --- | --- |
+| 21 | 31, 32 (desconto de Contribuição previdenciária) |
+| 22 | 34 (desconto Sest) |
+| 23 | 35 (desconto Senat) |
 
-a) Para apuração do {tpValor} de 11 a 19, 31, 32 e 91 a 98, são somados os valores das rubricas cujo {tpRubr} no evento S-1010 seja igual a [1,3] – Vencimento, Informativa – e subtraídos os valores das rubricas cujo {tpRubr} em S-1010 seja igual a [2,4] – Descontos, Informativa dedutora, observando a tabela de relacionamento adiante: Tipo (tpValor)
+1.3. No caso de empresa enquadrada na classificação tributária = [03] – Optantes pelo Simples
 
-Código de Incidência CP (CodIndCP)
+Nacional, com tributação previdenciária substituída e não substituída – há também a separação das
 
-Grau de Exposição a Agente Nocivo
-
-11
-
-11, 12, 21, 22
-
-1 ou não informado
-
-12
-
-11, 12, 21, 22
-
-13
-
-11, 12, 21, 22
-
-14
-
-11, 12, 21, 22
-
-15
-
-13, 14, 25, 26
-
-1 ou não informado
-
-16
-
-13, 14
-
-17
-
-13, 14
-
-18
-
-13, 14
-
-19
-
-15, 16
-
-31
-
-51 (salário-família)
-
-32
-
-21, 22 (salário-maternidade)
-
-91
-
-91, 92, 93, 94
-
-1 ou não informado
-
-92
-
-91, 92, 93, 94
-
-93
-
-91, 92, 93, 94
-
-94
-
-91, 92, 93, 94
-
-95
-
-95, 96, 97,98
-
-1 ou não informado
-
-96
-
-95, 96, 97,98
-
-97
-
-95, 96, 97,98
-
-98
-
-95, 96, 97,98
-
-4 384
-
-a.1) O sistema retorna a base total de cada trabalhador ({tpValor} = [11,12,13,14,15,16,17,18]) incluindo, na sua composição, eventual parcela suspensa ({codIncCP} da rubrica em S-1010 igual a [91, 92, 93, 94, 95, 96, 97, 98] e {indSusp} do respectivo processo em S-1070 diferente de [90] – decisão definitiva). Retorna, também, separadamente, o valor da base suspensa. Exemplo: Remuneração do trabalhador: Rubrica Salário = 800,00 Rubrica Hora Extra = 200,00 Empresa tem um processo que suspende a incidência previdenciária sobre a Hora Extra. Retorno do S-5001: tpValor11 (Base de cálculo da Contribuição Previdenciária normal) = 1.000,00 tpValor91 (Incidência Suspensa em decorrência de decisão judicial) = 200,00 a.2) Quando houver indicador de decisão definitiva ({indSusp} em S-1070 =[90] – decisão definitiva), o valor da rubrica não é computado para compor a base. Exemplo: Remuneração do trabalhador: Rubrica Salário = 800,00 Rubrica Hora Extra = 200,00 Empresa tem um processo que suspende a incidência previdenciária sobre a Hora Extra. Retorno do S-5001: tpValor11 (Base de cálculo da Contribuição Previdenciária normal) = 800,00 a.3) Quando o indicativo de suspensão {indSusp} for = [92], o valor da rubrica compõe a base de cálculo, não havendo valor de base suspensa.
-
-b) Para apuração do {tpValor} = [21 a 23], são somados os valores das rubricas cujo {tpRubr} em S-1010 seja igual a [2,4] – Descontos, Informativa dedutora – e subtraídos os valores das rubricas cujo {tpRubr} em S-1010 seja igual a [1,3] – Vencimento, Informativa, observando a tabela de relacionamento adiante:
-
-1.3.
-
-tpValor
-
-Código de Incidência CP
-
-21
-
-31, 32 (desconto de Contribuição previdenciária)
-
-22
-
-34 (desconto Sest)
-
-23
-
-35 (desconto Senat)
-
-No caso de empresa enquadrada na classificação tributária = [03] – Optantes pelo Simples
-
-Nacional, com tributação previdenciária substituída e não substituída – há também a separação das 385
+385
 
 bases de cálculo de cada trabalhador por indicador de contribuição substituída, conforme se segue: 1 - Contribuição Substituída Integralmente; 2 - Contribuição não substituída; 3 - Contribuição não substituída concomitante com contribuição substituída. 2.
 
@@ -9480,81 +10731,120 @@ c) Quando houver processo do declarante informado em S-1010, com indicador de su
 
 trabalhador.
 
-d) Quando houver remuneração referente a 13º salário ({codIncCP} = [12, 14, 16, 22, 26, 32, 92, 94]) no período de apuração mensal. Nesse caso, o campo {vrCpSeg} é igual ao valor calculado pelo sistema sobre a remuneração mensal acrescido do desconto sobre a remuneração relativa a 13° salário informado pelo declarante. 2.9.
+d) Quando houver remuneração referente a 13º salário ({codIncCP} = [12, 14, 16, 22, 26, 32, 92, 94])
 
-No caso de trabalhador de categoria = [102] (trabalhador de curto prazo contratado por
+no período de apuração mensal. Nesse caso, o campo {vrCpSeg} é igual ao valor calculado pelo sistema
 
-produtor rural pessoa física ou segurado especial), o cálculo é feito considerando sempre a alíquota de 8%, observando o limite máximo do salário de contribuição. 2.10. Para o trabalhador de categoria=[741] (MEI das atividades de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos) não há cálculo de contribuição previdenciária a ser descontada. Nesse caso, a contribuição do segurado é recolhida no âmbito do SIMEI. 2.11. O eSocial não calcula valor de desconto de contribuição previdenciária relativo à contratação de contribuinte individual (grupo 700) por declarante com {classTrib} = [21, 60]. O campo {vrCpSeg} é preenchido com valor zerado. 2.12. No caso de trabalhador de categoria = [781] (Ministro de Confissão Religiosa) não há cálculo de contribuição a ser descontada. Nesse caso, o recolhimento da contribuição do trabalhador é de responsabilidade do próprio trabalhador. 2.13. Para efeito de apuração dos valores tributados são consideradas duas casas decimais sem arredondamentos. O truncamento é realizado em todos os cálculos dos eventos totalizadores, inclusive em cada uma das faixas de alíquota da tabela progressiva. 2.14. Os valores das contribuições dos segurados são informados por código de receita conforme se segue: Contribuição
+sobre a remuneração mensal acrescido do desconto sobre a remuneração relativa a 13° salário
 
-Código Receita
+informado pelo declarante.
 
-Cod. Rec. 13º
+2.9. No caso de trabalhador de categoria = [102] (trabalhador de curto prazo contratado por
 
-Contribuição previdenciária (CP) descontada do segurado 1082-01 empregado/avulso, alíquotas 8%, 9% ou 11%
+produtor rural pessoa física ou segurado especial), o cálculo é feito considerando sempre a alíquota
 
-1082-21
+de 8%, observando o limite máximo do salário de contribuição.
 
-CP descontada do segurado empregado rural curto prazo, alíquota 1082-02 de 8%, Lei 11718/2008
+2.10. Para o trabalhador de categoria=[741] (MEI das atividades de hidráulica, eletricidade, pintura,
 
-1082-22
+alvenaria, carpintaria e de manutenção ou reparo de veículos) não há cálculo de contribuição
 
-CP descontada do segurado empregado doméstico ou segurado 1082-03 especial, alíquota de 8%, 9% ou 11%
+previdenciária a ser descontada. Nesse caso, a contribuição do segurado é recolhida no âmbito do
 
-1082-23
+SIMEI.
 
-CP descontada do segurado empregado rural curto prazo, 1082-04 contratado por segurado especial – alíquota de 8%, Lei 11718/2008
+2.11. O eSocial não calcula valor de desconto de contribuição previdenciária relativo à contratação
 
-1082-24
+de contribuinte individual (grupo 700) por declarante com {classTrib} = [21, 60]. O campo {vrCpSeg} é
 
-CP descontada do contribuinte individual, alíquota de 11%
+preenchido com valor zerado.
 
-1099-01
+2.12. No caso de trabalhador de categoria = [781] (Ministro de Confissão Religiosa) não há cálculo
 
-Não se aplica
+de contribuição a ser descontada. Nesse caso, o recolhimento da contribuição do trabalhador é de
 
-CP descontada do contribuinte individual, alíquota de 20%
+responsabilidade do próprio trabalhador.
 
-1099-02
+2.13. Para efeito de apuração dos valores tributados são consideradas duas casas decimais sem
 
-Não se aplica
+arredondamentos. O truncamento é realizado em todos os cálculos dos eventos totalizadores,
+
+inclusive em cada uma das faixas de alíquota da tabela progressiva.
+
+2.14. Os valores das contribuições dos segurados são informados por código de receita conforme se
+
+segue:
+
+| Contribuição | Código Receita | Cod. Rec. 13º |
+| --- | --- | --- |
+| Contribuição previdenciária (CP) descontada do segurado empregado/avulso, alíquotas 8%, 9% ou 11% | 1082-01 | 1082-21 |
+| CP descontada do segurado empregado rural curto prazo, alíquota de 8%, Lei 11718/2008 | 1082-02 | 1082-22 |
+| CP descontada do segurado empregado doméstico ou segurado especial, alíquota de 8%, 9% ou 11% | 1082-03 | 1082-23 |
+| CP descontada do segurado empregado rural curto prazo, contratado por segurado especial – alíquota de 8%, Lei 11718/2008 | 1082-04 | 1082-24 |
+| CP descontada do contribuinte individual, alíquota de 11% | 1099-01 | Não se aplica |
+| CP descontada do contribuinte individual, alíquota de 20% | 1099-02 | Não se aplica |
 
 388
 
-Contribuição ao SEST, descontada do transportador autônomo, à 1218-02 alíquota de 1,5%
+| Contribuição ao SEST, descontada do transportador autônomo, à alíquota de 1,5% | 1218-02 | Não se aplica |
+| --- | --- | --- |
+| Contribuição ao SENAT, descontada do transportador autônomo, à alíquota de 1,0% | 1221-02 | Não se aplica |
 
-Não se aplica
+3. Cálculo da contribuição para o PIS/Pasep
 
-Contribuição ao SENAT, descontada do transportador autônomo, 1221-02 à alíquota de 1,0%
+3.1. A partir da versão 1.3 foi criado o grupo [infoPisPasep] e seus respectivos subgrupos e campos,
 
-Não se aplica
+onde será apresentada as informações de base de cálculo do PIS/Pasep conforme remunerações
 
-3.
+contidas nos eventos S-1200, S-2299, S-2399 ou S-1202. O valor da contribuição será calculado com
 
-Cálculo da contribuição para o PIS/Pasep
+base em tpValorPisPasep = [11], codIncPisPasep em S-1010 = [11].
 
-3.1.
+S-5002 – Imposto de Renda Retido na Fonte
 
-A partir da versão 1.3 foi criado o grupo [infoPisPasep] e seus respectivos subgrupos e campos,
+Conceito: Trata-se de um evento de retorno do Ambiente Nacional do eSocial para cada evento S-1210,
 
-onde será apresentada as informações de base de cálculo do PIS/Pasep conforme remunerações contidas nos eventos S-1200, S-2299, S-2399 ou S-1202. O valor da contribuição será calculado com base em tpValorPisPasep = [11], codIncPisPasep em S-1010 = [11]. S-5002 – Imposto de Renda Retido na Fonte
+que tenha sido validado e recepcionado por esse ambiente ou excluídos dele pelo declarante por meio
 
-Conceito: Trata-se de um evento de retorno do Ambiente Nacional do eSocial para cada evento S-1210, que tenha sido validado e recepcionado por esse ambiente ou excluídos dele pelo declarante por meio do envio do evento S-3000. Nele consta a totalização dos rendimentos, o IRRF, bem como as deduções e suspensões de incidência em função de decisões judiciais informadas no eSocial, também para fins de DIRF. Quem está obrigado: Não aplicável ao declarante. Prazo de envio: O evento é gerado e enviado ao contribuinte na medida em que os eventos de pagamentos são internalizados pelo Ambiente Nacional do eSocial ou dele excluídos. Assim, este evento de retorno não depende de solicitação de fechamento de eventos periódicos. Pré-requisitos: Envio de evento S-1210 ou sua exclusão. Informações adicionais: 1.
+do envio do evento S-3000. Nele consta a totalização dos rendimentos, o IRRF, bem como as deduções
 
-Assuntos gerais
+e suspensões de incidência em função de decisões judiciais informadas no eSocial, também para fins
 
-1.1.
+de DIRF.
 
-Para totalizar a base de cálculo de cada trabalhador são utilizadas informações do evento de
+Quem está obrigado: Não aplicável ao declarante.
 
-pagamentos (S-1210) e também informações dos eventos remuneratórios (S-1200, S-1202, S-1207, S-2299 e S-2399) que tenham sido referenciados no evento de pagamentos. 1.2.
+Prazo de envio: O evento é gerado e enviado ao contribuinte na medida em que os eventos de
 
-A totalização leva em conta a classificação e a consolidação dos valores informados através
+pagamentos são internalizados pelo Ambiente Nacional do eSocial ou dele excluídos. Assim, este
 
-das rubricas por tipo, conforme definido no campo {infoIR} do grupo [infoIR], correlacionado com a “Tabela 21 – Códigos de Incidência Tributária da Rubrica para o IRRF” do eSocial. 1.3.
+evento de retorno não depende de solicitação de fechamento de eventos periódicos.
 
-Para cada demonstrativo, período de referência, data de pagamento, tipo de evento origem e
+Pré-requisitos: Envio de evento S-1210 ou sua exclusão.
 
-categoria, é efetuado o somatório dos valores informados no campo {vrRubr} no evento de remuneração que deu origem ao pagamento, nos grupos [remunPerApur] e [remunPerAnt] para cada 389
+Informações adicionais:
+
+1. Assuntos gerais
+
+1.1. Para totalizar a base de cálculo de cada trabalhador são utilizadas informações do evento de
+
+pagamentos (S-1210) e também informações dos eventos remuneratórios (S-1200, S-1202, S-1207,
+
+S-2299 e S-2399) que tenham sido referenciados no evento de pagamentos.
+
+1.2. A totalização leva em conta a classificação e a consolidação dos valores informados através
+
+das rubricas por tipo, conforme definido no campo {infoIR} do grupo [infoIR], correlacionado com a
+
+“Tabela 21 – Códigos de Incidência Tributária da Rubrica para o IRRF” do eSocial.
+
+1.3. Para cada demonstrativo, período de referência, data de pagamento, tipo de evento origem e
+
+categoria, é efetuado o somatório dos valores informados no campo {vrRubr} no evento de
+
+remuneração que deu origem ao pagamento, nos grupos [remunPerApur] e [remunPerAnt] para cada
+
+389
 
 rubrica agrupada em {tpValor}, se o campo {indApurIr} relacionado ao valor informado no grupo [infoRemun] dos eventos S-1200, S-1202 ou S-1207 ou do grupo [detVerbas] dos eventos S-2299 ou S-2399 for igual a {0}. Se o referido campo {indApurIr} for preenchido com [1], o IR não é apurado com base no eSocial. 1.4.
 
@@ -9634,273 +10924,261 @@ a) FGTS 13º salário ({tpValor} = [12,14,16,18]): - Evento S-1200; - Evento S-2
 
 396
 
-Exemplo: Evento S-2299 de empregado desligado em 31/01/2019, por motivo de desligamento = [07]. Retorno do S-5003: FGTS 13º salário, pois o motivo de desligamento não gera guia de FGTS rescisório.
+Exemplo:
 
-b) FGTS 13º salário rescisório ({tpValor} = [22,25,28,31]): - Evento S-2299 de empregado desligado por motivo que gera guia de FGTS rescisório (motivo de desligamento igual a [02,03,05,06,14,17,23,26,27,33]), independentemente da data de vencimento do FGTS mensal; - Evento S-2399 de diretor não empregado com FGTS por motivo que gera guia de FGTS rescisório (motivo de término igual a [01,02,04,06]), independentemente da data de vencimento do FGTS mensal. Exemplos:
+Evento S-2299 de empregado desligado em 31/01/2019, por motivo de desligamento = [07].
 
-i) Evento S-2299 de empregado desligado em 29/01/2019, por motivo de desligamento = [02]. Retorno do S-5003: FGTS 13º salário rescisório, pois o motivo de desligamento gera guia de FGTS rescisório. ii) Evento S-2399 de diretor não empregado com FGTS desligado em 26/01/2019, por motivo de término = [02]. Retorno do S-5003: FGTS 13º salário rescisório, pois o motivo de término gera guia de FGTS rescisório. 1.5.
+Retorno do S-5003: FGTS 13º salário, pois o motivo de desligamento não gera guia de FGTS
 
-O tipo de valor FGTS aviso prévio indenizado, em regra, é rescisório ({tpValor} = [23,26,29,32]).
+rescisório.
 
-Todavia, caso seja informada rubrica com {codIncFGTS} = [21] (base de cálculo do FGTS aviso prévio indenizado) no evento S-1200 ou no evento S-2299 (ou S-2399) de empregado (ou diretor não empregado com FGTS) desligado por motivo que não gera guia de FGTS rescisório, o S-5003 irá retornar tipo de valor FGTS mensal ({tpValor} = [11,13,15,17]). 1.6.
+b) FGTS 13º salário rescisório ({tpValor} = [22,25,28,31]):
 
-Para cada rubrica agrupada em {tpValor}, é efetuado o cálculo dos valores informados no
+- Evento S-2299 de empregado desligado por motivo que gera guia de FGTS rescisório (motivo de
 
-campo {vrRubr} no evento de remuneração, nos grupos [infoPerApur] e [infoPerAnt], somando os valores das rubricas cujo {tpRubr} em S-1010 seja igual a [1, 3] – Vencimento, Informativa – e subtraídos os valores das rubricas cujo {tpRubr} em S-1010 seja igual a [2, 4] – Desconto, Informativa dedutora, observando a tabela de relacionamento adiante: 1.7. Tipo {tpValor}
+desligamento igual a [02,03,05,06,14,17,23,26,27,33]), independentemente da data de
 
-Código de incidência do Código de categoria Mensal ou FGTS {codIncFGTS} {codCateg} rescisório 397
+vencimento do FGTS mensal;
 
-Período de apuração ou períodos anteriores (dissídio)
+- Evento S-2399 de diretor não empregado com FGTS por motivo que gera guia de FGTS rescisório
 
-11, 21, 91, 93
+(motivo de término igual a [01,02,04,06]), independentemente da data de vencimento do FGTS
 
-Diferente de 103 (aprendiz) ou 107 Mensal ou 108 (trabalhador Verde e Amarelo)
+mensal.
 
-Período de apuração
+Exemplos:
 
-12, 92
+i) Evento S-2299 de empregado desligado em 29/01/2019, por motivo de desligamento = [02].
 
-Diferente de 103 (aprendiz) ou 107 Mensal ou 108 (trabalhador Verde e Amarelo)
+Retorno do S-5003: FGTS 13º salário rescisório, pois o motivo de desligamento gera guia de FGTS
 
-Período de apuração
+rescisório.
 
-11, 21, 91, 93
+ii) Evento S-2399 de diretor não empregado com FGTS desligado em 26/01/2019, por motivo de
 
-Diferente de 103 (aprendiz) ou 107 Mensal ou 108 (trabalhador Verde e Amarelo)
+término = [02].
 
-Períodos anteriores (dissídio)
+Retorno do S-5003: FGTS 13º salário rescisório, pois o motivo de término gera guia de FGTS
 
-12, 92
+rescisório.
 
-Diferente de 103 (aprendiz) ou 107 Mensal ou 108 (trabalhador Verde e Amarelo)
+1.5. O tipo de valor FGTS aviso prévio indenizado, em regra, é rescisório ({tpValor} = [23,26,29,32]).
 
-Períodos anteriores (dissídio)
+Todavia, caso seja informada rubrica com {codIncFGTS} = [21] (base de cálculo do FGTS aviso prévio
 
-11, 21, 91, 93
+indenizado) no evento S-1200 ou no evento S-2299 (ou S-2399) de empregado (ou diretor não
 
-Igual a 103 (aprendiz) ou 107 Mensal ou 108 (trabalhador Verde e Amarelo)
+empregado com FGTS) desligado por motivo que não gera guia de FGTS rescisório, o S-5003 irá
 
-Período de apuração
+retornar tipo de valor FGTS mensal ({tpValor} = [11,13,15,17]).
 
-12, 92
+1.6. Para cada rubrica agrupada em {tpValor}, é efetuado o cálculo dos valores informados no
 
-Igual a 103 (aprendiz) ou 107 Mensal ou 108 (trabalhador Verde e Amarelo)
+campo {vrRubr} no evento de remuneração, nos grupos [infoPerApur] e [infoPerAnt], somando os
 
-Período de apuração
+valores das rubricas cujo {tpRubr} em S-1010 seja igual a [1, 3] – Vencimento, Informativa – e
 
-11, 21, 91, 93
+subtraídos os valores das rubricas cujo {tpRubr} em S-1010 seja igual a [2, 4] – Desconto, Informativa
 
-Igual a 103 (aprendiz) ou 107 Mensal ou 108 (trabalhador Verde e Amarelo)
+dedutora, observando a tabela de relacionamento adiante:
 
-Períodos anteriores (dissídio)
+1.7.
 
-12, 92
+|  |  |  |  | Período de apuração ou |
+| --- | --- | --- | --- | --- |
+| Tipo | Código de incidência do | Código de categoria | Mensal ou |  |
+|  |  |  |  | períodos anteriores |
+| {tpValor} | FGTS {codIncFGTS} | {codCateg} | rescisório |  |
+|  |  |  |  | (dissídio) |
 
-Igual a 103 (aprendiz) ou 107 Mensal ou 108 (trabalhador Verde e Amarelo)
+397
 
-Períodos anteriores (dissídio)
-
-11, 91
-
-Diferente de 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Período de apuração
-
-12, 92
-
-Diferente de 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Período de apuração
-
-23
-
-21, 93
-
-Diferente de 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Período de apuração
-
-24
-
-11, 91
-
-Diferente de 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador
-
-Períodos anteriores (dissídio)
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-21
-
-22
+|  |  | Diferente de 103 |  |  |
+| --- | --- | --- | --- | --- |
+|  |  | (aprendiz) ou 107 |  |  |
+| 11 | 11, 21, 91, 93 |  | Mensal | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Diferente de 103 |  |  |
+|  |  | (aprendiz) ou 107 |  |  |
+| 12 | 12, 92 |  | Mensal | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Diferente de 103 |  |  |
+|  |  | (aprendiz) ou 107 |  | Períodos anteriores |
+| 13 | 11, 21, 91, 93 |  | Mensal |  |
+|  |  | ou 108 (trabalhador |  | (dissídio) |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Diferente de 103 |  |  |
+|  |  | (aprendiz) ou 107 |  | Períodos anteriores |
+| 14 | 12, 92 |  | Mensal |  |
+|  |  | ou 108 (trabalhador |  | (dissídio) |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  |  |
+| 15 | 11, 21, 91, 93 |  | Mensal | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  |  |
+| 16 | 12, 92 |  | Mensal | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  | Períodos anteriores |
+| 17 | 11, 21, 91, 93 |  | Mensal |  |
+|  |  | ou 108 (trabalhador |  | (dissídio) |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  | Períodos anteriores |
+| 18 | 12, 92 |  | Mensal |  |
+|  |  | ou 108 (trabalhador |  | (dissídio) |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Diferente de 103 |  |  |
+|  |  | (aprendiz) ou 107 |  |  |
+| 21 | 11, 91 |  | Rescisório | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Diferente de 103 |  |  |
+|  |  | (aprendiz) ou 107 |  |  |
+| 22 | 12, 92 |  | Rescisório | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Diferente de 103 |  |  |
+|  |  | (aprendiz) ou 107 |  |  |
+| 23 | 21, 93 |  | Rescisório | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Diferente de 103 |  |  |
+|  |  |  |  | Períodos anteriores |
+| 24 | 11, 91 | (aprendiz) ou 107 | Rescisório |  |
+|  |  |  |  | (dissídio) |
+|  |  | ou 108 (trabalhador |  |  |
 
 398
 
-Verde e Amarelo)
-
-25
-
-26
-
-27
-
-28
-
-29
-
-30
-
-31
-
-32
-
-41
-
-42
-
-43
-
-12, 92
-
-Diferente de 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Períodos anteriores (dissídio)
-
-21, 93
-
-Diferente de 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Períodos anteriores (dissídio)
-
-11, 91
-
-Igual a 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Período de apuração
-
-12, 92
-
-Igual a 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Período de apuração
-
-21, 93
-
-Igual a 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Período de apuração
-
-11, 91
-
-Igual a 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Períodos anteriores (dissídio)
-
-12, 92
-
-Igual a 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Períodos anteriores (dissídio)
-
-21, 93
-
-Igual a 103 (aprendiz) ou 107 Rescisório ou 108 (trabalhador Verde e Amarelo)
-
-Períodos anteriores (dissídio)
-
-11, 21, 91, 93
-
-Igual a 104 (Doméstico)
-
-Igual a 104 (Doméstico)
-
-Mensal – Indenização compensatória Período de apuração do empregado doméstico
-
-Igual a 104 (Doméstico)
-
-Mensal – Indenização Períodos anteriores compensatória (dissídio) do empregado
-
-12, 92
-
-11, 21, 91, 93
-
-Mensal – Indenização compensatória Período de apuração do empregado doméstico
+|  |  | Verde e Amarelo) |  |  |
+| --- | --- | --- | --- | --- |
+|  |  | Diferente de 103 |  |  |
+|  |  | (aprendiz) ou 107 |  | Períodos anteriores |
+| 25 | 12, 92 |  | Rescisório |  |
+|  |  | ou 108 (trabalhador |  | (dissídio) |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Diferente de 103 |  |  |
+|  |  | (aprendiz) ou 107 |  | Períodos anteriores |
+| 26 | 21, 93 |  | Rescisório |  |
+|  |  | ou 108 (trabalhador |  | (dissídio) |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  |  |
+| 27 | 11, 91 |  | Rescisório | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  |  |
+| 28 | 12, 92 |  | Rescisório | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  |  |
+| 29 | 21, 93 |  | Rescisório | Período de apuração |
+|  |  | ou 108 (trabalhador |  |  |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  | Períodos anteriores |
+| 30 | 11, 91 |  | Rescisório |  |
+|  |  | ou 108 (trabalhador |  | (dissídio) |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  | Períodos anteriores |
+| 31 | 12, 92 |  | Rescisório |  |
+|  |  | ou 108 (trabalhador |  | (dissídio) |
+|  |  | Verde e Amarelo) |  |  |
+|  |  | Igual a 103 |  |  |
+|  |  | (aprendiz) ou 107 |  | Períodos anteriores |
+| 32 | 21, 93 |  | Rescisório |  |
+|  |  | ou 108 (trabalhador |  | (dissídio) |
+|  |  | Verde e Amarelo) |  |  |
+|  |  |  | Mensal – |  |
+|  |  |  | Indenização |  |
+|  |  | Igual a 104 |  |  |
+| 41 | 11, 21, 91, 93 |  | compensatória | Período de apuração |
+|  |  | (Doméstico) |  |  |
+|  |  |  | do empregado |  |
+|  |  |  | doméstico |  |
+|  |  | Igual a 104 | Mensal – |  |
+|  |  | (Doméstico) | Indenização |  |
+| 42 | 12, 92 |  | compensatória | Período de apuração |
+|  |  |  | do empregado |  |
+|  |  |  | doméstico |  |
+|  |  | Igual a 104 | Mensal – |  |
+|  |  | (Doméstico) | Indenização | Períodos anteriores |
+| 43 | 11, 21, 91, 93 |  |  |  |
+|  |  |  | compensatória | (dissídio) |
+|  |  |  | do empregado |  |
 
 399
 
-doméstico
+|  |  |  | doméstico |  |
+| --- | --- | --- | --- | --- |
+|  |  | Igual a 104 | Mensal – |  |
+|  |  | (Doméstico) | Indenização |  |
+|  |  |  |  | Períodos anteriores |
+| 44 | 12, 92 |  | compensatória |  |
+|  |  |  |  | (dissídio) |
+|  |  |  | do empregado |  |
+|  |  |  | doméstico |  |
+|  |  | Igual a 104 | Rescisório – |  |
+|  |  | (Doméstico) | Indenização |  |
+| 45 | 11, 91 |  | compensatória | Período de apuração |
+|  |  |  | do empregado |  |
+|  |  |  | doméstico |  |
+|  |  | Igual a 104 | Rescisório – |  |
+|  |  | (Doméstico) | Indenização |  |
+| 46 | 12, 92 |  | compensatória | Período de apuração |
+|  |  |  | do empregado |  |
+|  |  |  | doméstico |  |
+|  |  | Igual a 104 | Rescisório – |  |
+|  |  | (Doméstico) | Indenização |  |
+|  | 21, 93 |  | compensatória | Período de apuração |
+| 47 |  |  |  |  |
+|  |  |  | do empregado |  |
+|  |  |  | doméstico |  |
+|  |  | Igual a 104 | Rescisório – |  |
+|  |  | (Doméstico) | Indenização |  |
+|  |  |  |  | Períodos anteriores |
+| 48 | 11, 91 |  | compensatória |  |
+|  |  |  |  | (dissídio) |
+|  |  |  | do empregado |  |
+|  |  |  | doméstico |  |
+|  |  | Igual a 104 | Rescisório – |  |
+|  |  | (Doméstico) | Indenização |  |
+|  |  |  |  | Períodos anteriores |
+| 49 | 12, 92 |  | compensatória |  |
+|  |  |  |  | (dissídio) |
+|  |  |  | do empregado |  |
+|  |  |  | doméstico |  |
+|  |  | Igual a 104 | Rescisório – |  |
+|  |  | (Doméstico) | Indenização |  |
+|  |  |  |  | Períodos anteriores |
+| 50 | 21, 93 |  | compensatória |  |
+|  |  |  |  | (dissídio) |
+|  |  |  | do empregado |  |
+|  |  |  | doméstico |  |
 
-44
+Os códigos de incidência de FGTS constam na tabela de rubricas, conforme se segue:
 
-45
+- 11 = Base de Cálculo do FGTS Mensal;
 
-46
+- 12 = Base de Cálculo do FGTS 13º Salário;
 
-47
+- 21 = Base de cálculo do FGTS aviso prévio indenizado;
 
-48
+- 91 = Incidência suspensa em decorrência de decisão judicial – FGTS Mensal;
 
-49
+- 92 = Incidência suspensa em decorrência de decisão judicial – FGTS 13º Salário;
 
-50
-
-Igual a 104 (Doméstico)
-
-Mensal – Indenização Períodos anteriores compensatória (dissídio) do empregado doméstico
-
-Igual a 104 (Doméstico)
-
-Rescisório – Indenização compensatória Período de apuração do empregado doméstico
-
-Igual a 104 (Doméstico)
-
-Rescisório – Indenização compensatória Período de apuração do empregado doméstico
-
-Igual a 104 (Doméstico)
-
-Rescisório – Indenização compensatória Período de apuração do empregado doméstico
-
-Igual a 104 (Doméstico)
-
-Rescisório – Indenização Períodos anteriores compensatória (dissídio) do empregado doméstico
-
-Igual a 104 (Doméstico)
-
-Rescisório – Indenização Períodos anteriores compensatória (dissídio) do empregado doméstico
-
-Igual a 104 (Doméstico)
-
-Rescisório – Indenização Períodos anteriores compensatória (dissídio) do empregado doméstico
-
-12, 92
-
-11, 91
-
-12, 92
-
-21, 93
-
-11, 91
-
-12, 92
-
-21, 93
-
-Os códigos de incidência de FGTS constam na tabela de rubricas, conforme se segue: - 11 = Base de Cálculo do FGTS Mensal; - 12 = Base de Cálculo do FGTS 13º Salário; - 21 = Base de cálculo do FGTS aviso prévio indenizado; - 91 = Incidência suspensa em decorrência de decisão judicial – FGTS Mensal; - 92 = Incidência suspensa em decorrência de decisão judicial – FGTS 13º Salário; - 93 = Incidência suspensa em decorrência de decisão judicial – FGTS aviso prévio indenizado.
+- 93 = Incidência suspensa em decorrência de decisão judicial – FGTS aviso prévio indenizado.
 
 400
 
@@ -9918,303 +11196,249 @@ Para o cálculo dos valores de FGTS a serem depositados, incidentes sobre o per�
 
 apuração e períodos anteriores, é aplicada a alíquota de 2% sobre a remuneração de trabalhador pertencente aos códigos de categoria [103, 107 e 108], a alíquota de 8% sobre a remuneração de trabalhador pertencente às demais categorias, e a alíquota adicional de 3,2% sobre a remuneração de trabalhador pertencente aos códigos de categoria [104], destinada à antecipação da indenização compensatória do empregado doméstico. 401
 
-1.10. Cabe destacar que o S-5003 é devolvido tanto para eventos S-1200 de período de apuração anual (AAAA) quanto em S-1200 referentes à competência mensal de dezembro (AAAA-12). Portanto, caso o declarante informe parcelas de 13º salário com incidência de FGTS em ambas, o evento S-5003 fará, para cada uma delas, a apuração do valor devido, podendo restar apuração duplicada. 1.11. No evento de remuneração que deu origem ao totalizador, há a consolidação por vínculo (matrícula) e apenas entre rubricas com o mesmo código de incidência, estabelecimento e lotação. Não há indicação de {tpValor} negativo e também não é possível a compensação entre {tpValor} diferentes. Ver Tabela 23 do Anexo I dos leiautes do eSocial para verificar o correto relacionamento entre Tipo de Valor do FGTS, Categoria, Origem, Código de Incidência do FGTS, Motivo e Data de Desligamento. Exemplo 01: Competência: 10/2020 Remuneração devida ao trabalhador “XYZ”– matrícula “trab001” – categoria 101 Nome Rubrica
+1.10. Cabe destacar que o S-5003 é devolvido tanto para eventos S-1200 de período de apuração
 
-codIncFGTS Origem
+anual (AAAA) quanto em S-1200 referentes à competência mensal de dezembro (AAAA-12). Portanto,
 
-Valor
+caso o declarante informe parcelas de 13º salário com incidência de FGTS em ambas, o evento S-5003
 
-V - Salário
+fará, para cada uma delas, a apuração do valor devido, podendo restar apuração duplicada.
 
-V - Hora extra
+1.11. No evento de remuneração que deu origem ao totalizador, há a consolidação por vínculo
 
-V - Adiantamento 13º salário
+(matrícula) e apenas entre rubricas com o mesmo código de incidência, estabelecimento e lotação.
 
-11 11 12
+Não há indicação de {tpValor} negativo e também não é possível a compensação entre {tpValor}
 
-1.100,00 11.111.111/0001-11 200,00 11.111.111/0001-11 550,00 11.111.111/0001-11
+diferentes. Ver Tabela 23 do Anexo I dos leiautes do eSocial para verificar o correto relacionamento
 
-S-1200 S-1200 S-1200
+entre Tipo de Valor do FGTS, Categoria, Origem, Código de Incidência do FGTS, Motivo e Data de
 
-Estabelecimento
+Desligamento.
 
-Lot. Trib. 0001 0001 0001
+Exemplo 01:
 
-perRef -
+Competência: 10/2020
 
-Totalizador (S-5003) do FGTS do trabalhador “XYZ” – matrícula “trab001” – categoria 101 Estabelecimento 11.111.111/0001-11 11.111.111/0001-11
+Remuneração devida ao trabalhador “XYZ”– matrícula “trab001” – categoria 101
 
-Lotação 0001 0001
+| Nome Rubrica | codIncFGTS | Origem | Valor | Estabelecimento | Lot. Trib. | perRef |
+| --- | --- | --- | --- | --- | --- | --- |
+| V - Salário | 11 | S-1200 | 1.100,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Hora extra | 11 | S-1200 | 200,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Adiantamento 13º salário | 12 | S-1200 | 550,00 | 11.111.111/0001-11 | 0001 | - |
 
-tpValor 11 12
+Totalizador (S-5003) do FGTS do trabalhador “XYZ” – matrícula “trab001” – categoria 101
 
-remFGTS dpsFGTS 1.300,00 104,00 550,00 44,00
+| Estabelecimento | Lotação | tpValor | remFGTS | dpsFGTS |
+| --- | --- | --- | --- | --- |
+| 11.111.111/0001-11 | 0001 | 11 | 1.300,00 | 104,00 |
+| 11.111.111/0001-11 | 0001 | 12 | 550,00 | 44,00 |
 
-Obs.: As duas primeiras rubricas foram consolidadas no {tpValor} = [11] e a terceira no {tpValor} = [12] Exemplo 02: Competência: 10/2020 Remuneração devida ao trabalhador “ABC”– matrícula “trab002” – categoria 101 Nome Rubrica
+Obs.: As duas primeiras rubricas foram consolidadas no {tpValor} = [11] e a terceira no {tpValor}
 
-codIncFGTS Origem
+= [12]
 
-V - Salário
+Exemplo 02:
 
-V - Adiantamento 13º salário
+Competência: 10/2020
 
-V - Diferença CCT
+Remuneração devida ao trabalhador “ABC”– matrícula “trab002” – categoria 101
 
-11 12 11
-
-perRef
-
-S-1200 S-1200
-
-Lot. Trib. 2.000,00 11.111.111/0001-11 0001 1.000,00 11.111.111/0001-11 0001
-
-S-1200
-
-230,00 11.111.111/0001-11 0001
-
-09/2020
+| Nome Rubrica | codIncFGTS | Origem | Valor | Estabelecimento | Lot. Trib. | perRef |
+| --- | --- | --- | --- | --- | --- | --- |
+| V - Salário | 11 | S-1200 | 2.000,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Adiantamento 13º salário | 12 | S-1200 | 1.000,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Diferença CCT | 11 | S-1200 | 230,00 | 11.111.111/0001-11 | 0001 | 09/2020 |
 
 402
 
-Valor
+Totalizador (S-5003) do FGTS do trabalhador “ABC” – matrícula “trab002” – categoria 101
 
-Estabelecimento
+| Estabelecimento | Lotação | tpValor | remFGTS | dpsFGTS |
+| --- | --- | --- | --- | --- |
+| 11.111.111/0001-11 | 0001 | 11 | 2.000,00 | 160,00 |
+| 11.111.111/0001-11 | 0001 | 12 | 1.000,00 | 80,00 |
+| 11.111.111/0001-11 | 0001 | 13 | 230,00 | 18,40 |
 
-Totalizador (S-5003) do FGTS do trabalhador “ABC” – matrícula “trab002” – categoria 101 Estabelecimento 11.111.111/0001-11 11.111.111/0001-11 11.111.111/0001-11
+Obs.: Mesmo que tenha {codIncFGTS} = [11], a “Diferença de CCT” entrará em outro {tpValor}
 
-Lotação 0001 0001 0001
+por apresentar {perRef}.
 
-tpValor 11 12 13
+Exemplo 03:
 
-remFGTS dpsFGTS 2.000,00 160,00 1.000,00 80,00 230,00 18,40
+Competência: 10/2020
 
-Obs.: Mesmo que tenha {codIncFGTS} = [11], a “Diferença de CCT” entrará em outro {tpValor} por apresentar {perRef}. Exemplo 03: Competência: 10/2020 Remuneração devida ao trabalhador “WRT”– matrícula “trab003” – categoria 101 Nome Rubrica
+Remuneração devida ao trabalhador “WRT”– matrícula “trab003” – categoria 101
 
-codIncFGTS Origem
+| Nome Rubrica | codIncFGTS | Origem | Valor | Estabelecimento | Lot. Trib. | perRef |
+| --- | --- | --- | --- | --- | --- | --- |
+| V - Salário | 11 | S-1200 | 500,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Horas extras | 11 | S-1200 | 100,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Salário | 11 | S-1200 | 500,00 | 22.222.222/0002-22 | 0001 | - |
+| D - Atrasos | 11 | S-1200 | 50,00 | 22.222.222/0002-22 | 0001 | - |
+| V - Salário | 11 | S-1200 | 400,00 | 33.333.333/0003-33 | 0001 | - |
+| V - Salário | 11 | S-1200 | 120,00 | 33.333.333/0003-33 | 0002 | - |
 
-Valor
+Totalizador (S-5003) do FGTS do trabalhador “WRT” – matrícula “trab003” – categoria 101
 
-Estabelecimento
+| Estabelecimento | Lotação | tpValor | remFGTS | dpsFGTS |
+| --- | --- | --- | --- | --- |
+| 11.111.111/0001-11 | 0001 | 11 | 600,00 | 48,00 |
+| 22.222.222/0002-22 | 0001 | 11 | 450,00 | 36,00 |
+| 33.333.333/0003-33 | 0001 | 11 | 400,00 | 32,00 |
+| 33.333.333/0003-33 | 0002 | 11 | 120,00 | 9,60 |
 
-V - Salário
+Obs.: Note que alterações no estabelecimento e nas lotações geraram {tpValor} separados.
 
-V - Horas extras
+Exemplo 04:
 
-V - Salário D - Atrasos
+Trabalhador demitido sem justa causa (motivo “02” da Tabela 19) em 20/10/2020
 
-V - Salário
+Remuneração devida ao trabalhador “DEV”– matrícula “trab004” – categoria 101
 
-V - Salário
+| Nome Rubrica | codIncFGTS | Origem | Valor | Estabelecimento | Lot. Trib. | perRef |
+| --- | --- | --- | --- | --- | --- | --- |
+| V - Saldo de salários | 11 | S-2299 | 2.400,00 | 11.111.111/0001-11 | 0001 | - |
+| V - 13º salário proporcional | 12 | S-2299 | 1.800,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Diferença CCT | 11 | S-2299 | 230,00 | 11.111.111/0001-11 | 0001 | 09/2020 |
+| V - Férias proporcionais | 00 | S-2299 | 1.200,00 | 11.111.111/0001-11 | 0001 | - |
+| D - Desconto de faltas | 11 | S-2299 | 400,00 | 11.111.111/0001-11 | 0001 | - |
+| D - Desconto adiantamento 13º | 12 | S-2299 | 1.200,00 | 11.111.111/0001-11 | 0001 | - |
 
-11 11 11 11 11 11
+Totalizador (S-5003) do FGTS do trabalhador “DEV” – matrícula “trab004” – categoria 101
 
-500,00 100,00 500,00 50,00 400,00 120,00
+| Estabelecimento | Lotação | tpValor | remFGTS | dpsFGTS |
+| --- | --- | --- | --- | --- |
+| 11.111.111/0001-11 | 0001 | 21 | 2.000,00 | 160,00 |
+| 11.111.111/0001-11 | 0001 | 22 | 600,00 | 48,00 |
+| 11.111.111/0001-11 | 0001 | 24 | 230,00 | 18,40 |
 
-11.111.111/0001-11 11.111.111/0001-11 22.222.222/0002-22 22.222.222/0002-22 33.333.333/0003-33 33.333.333/0003-33
+403
 
-S-1200 S-1200 S-1200 S-1200 S-1200 S-1200
+Obs.: Houve a compensação entre rubricas de vencimentos e descontos com os mesmos
 
-Lot. Trib. 0001 0001 0001 0001 0001 0002
+códigos de incidências.
 
-perRef -
+Exemplo 05:
 
-Totalizador (S-5003) do FGTS do trabalhador “WRT” – matrícula “trab003” – categoria 101 Estabelecimento 11.111.111/0001-11 22.222.222/0002-22 33.333.333/0003-33 33.333.333/0003-33
+Trabalhador com pedido de demissão (motivo “07” da tabela 19) em 20/10/2020
 
-Lotação 0001 0001 0001 0002
+Remuneração devida ao trabalhador “TLE”– matrícula “trab005” – categoria 101
 
-tpValor 11 11 11 11
+| Nome Rubrica | codIncFGTS | Origem | Valor | Estabelecimento | Lot. Trib. | perRef |
+| --- | --- | --- | --- | --- | --- | --- |
+| V - Saldo de salários | 11 | S-2299 | 1.200,00 | 11.111.111/0001-11 | 0001 | - |
+| V - 13º salário proporcional | 12 | S-2299 | 900,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Férias proporcionais | 00 | S-2299 | 1.100,00 | 11.111.111/0001-11 | 0001 | - |
+| V- Horas Extras | 11 | S-2299 | 300,00 | 11.111.111/0001-11 | 0001 | - |
+| D - Desconto de aviso prévio não cumprido | 00 | S-2299 | 1.200,00 | 11.111.111/0001-11 | 0001 | - |
+| D - Desconto de faltas | 11 | S-2299 | 200,00 | 11.111.111/0001-11 | 0001 | - |
+| D - Desconto adiantamento 13º | 12 | S-2299 | 600,00 | 11.111.111/0001-11 | 0001 | - |
 
-remFGTS
+Totalizador (S-5003) do FGTS do trabalhador “TLE” – matrícula “trab005” – categoria 101
 
-dpsFGTS 600,00 450,00 400,00 120,00
+| Estabelecimento | Lotação | tpValor | remFGTS | dpsFGTS |
+| --- | --- | --- | --- | --- |
+| 11.111.111/0001-11 | 0001 | 11 | 1.300,00 | 104,00 |
+| 11.111.111/0001-11 | 0001 | 12 | 300,00 | 24,00 |
 
-48,00 36,00 32,00 9,60
+Exemplo 06:
 
-Obs.: Note que alterações no estabelecimento e nas lotações geraram {tpValor} separados. Exemplo 04: Trabalhador demitido sem justa causa (motivo “02” da Tabela 19) em 20/10/2020 Remuneração devida ao trabalhador “DEV”– matrícula “trab004” – categoria 101 Nome Rubrica
+Trabalhador demitido sem justa causa (motivo “02” da tabela 19) em 31/10/2020
 
-codIncFGTS Origem
+Remuneração devida ao trabalhador “PLO”– matrícula “trab006” – categoria 101
 
-V - Saldo de salários
+| Nome Rubrica | codIncFGTS | Origem | Valor | Estabelecimento | Lot. Trib. | perRef |
+| --- | --- | --- | --- | --- | --- | --- |
+| V - Saldo de salários | 11 | S-2299 | 1.200,00 | 11.111.111/0001-11 | 0001 | - |
+| V - 13º salário proporcional | 12 | S-2299 | 1.000,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Férias proporcionais | 00 | S-2299 | 900,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Aviso Prévio Indenizado | 21 | S-2299 | 1.200,00 | 11.111.111/0001-11 | 0001 | - |
+| V - Projeção de 13º sobre API | 21 | S-2299 | 100,00 | 11.111.111/0001-11 | 0001 | - |
 
-V - 13º salário proporcional
+Totalizador (S-5003) do FGTS do trabalhador “PLO” – matrícula “trab006” – categoria 101
 
-V - Diferença CCT
+| Estabelecimento | Lotação | tpValor | remFGTS | dpsFGTS |
+| --- | --- | --- | --- | --- |
+| 11.111.111/0001-11 | 0001 | 11 | 1.200,00 | 96,00 |
+| 11.111.111/0001-11 | 0001 | 22 | 1.000,00 | 80,00 |
+| 11.111.111/0001-11 | 0001 | 23 | 1.300,00 | 104,00 |
 
-V - Férias proporcionais D - Desconto de faltas D - Desconto adiantamento 13º
+Obs.: Como a data de desligamento acrescida de 10 dias é posterior à data de vencimento do
 
-11 12 11 00 11 12
+FGTS mensal, os valores com {codIncFGTS} = [11] são classificados como “Mensais” e entram no
 
-Valor
+{tpValor} = [11]. Dessa forma, esse trabalhador tem vencimentos diferentes para recolhimento
 
-Estabelecimento
+de valores do FGTS gerados pelo desligamento.
 
-perRef
+404
 
-S-2299 S-2299
+Exemplo 07:
 
-Lot. Trib. 2.400,00 11.111.111/0001-11 0001 1.800,00 11.111.111/0001-11 0001
+Competência: 09/2020
 
-S-2299 S-2299 S-2299 S-2299
+Remuneração devida ao trabalhador “ZAN”– matrícula “trab007” – categoria 101
 
-230,00 1.200,00 400,00 1.200,00
+| Nome Rubrica | codIncFGTS | Origem | Valor | Estabelecimento | Lot. Trib. | perRef |
+| --- | --- | --- | --- | --- | --- | --- |
+| V – Remuneração mensal | 11 | S-1200 | 3.000,00 | 11.111.111/0001-11 | 0001 | - |
+| D – Desconto de atrasos | 11 | S-1200 | 150,00 | 22.222.222/0002-22 | 0001 | - |
+| D – Desconto de faltas | 11 | S-1200 | 200,00 | 11.111.111/0001-11 | 0002 | - |
+| D – Desconto DSR | 11 | S-1200 | 100,00 | 11.111.111/0001-11 | 0001 | - |
 
-09/2020 -
+Totalizador (S-5003) do FGTS do trabalhador “ZAN” – matrícula “trab007” – categoria 101
 
-11.111.111/0001-11 11.111.111/0001-11 11.111.111/0001-11 11.111.111/0001-11
+| Estabelecimento | Lotação | tpValor | remFGTS | dpsFGTS |
+| --- | --- | --- | --- | --- |
+| 11.111.111/0001-11 | 0001 | 11 | 2.900,00 | 232,00 |
 
-0001 0001 0001 0001
+Obs.: Os valores consolidados que aparecem no totalizador referem-se à “Remuneração
 
-Totalizador (S-5003) do FGTS do trabalhador “DEV” – matrícula “trab004” – categoria 101 Estabelecimento 11.111.111/0001-11 11.111.111/0001-11 11.111.111/0001-11
+mensal” e ao “Desconto de DSR”, pois têm o mesmo código de incidência, estabelecimento e
 
-Lotação 0001 0001 0001
+lotação. A verba “Desconto de atrasos” refere-se a outro estabelecimento e a verba “Desconto
 
-tpValor 21 22 24 403
+de faltas” indicou outra lotação, por isso não foram consolidadas no resultado final do
 
-remFGTS dpsFGTS 2.000,00 160,00 600,00 48,00 230,00 18,40
+totalizador (deixaram seu {tpValor} negativo e por isso não foram consideradas).
 
-Obs.: Houve a compensação entre rubricas de vencimentos e descontos com os mesmos códigos de incidências. Exemplo 05: Trabalhador com pedido de demissão (motivo “07” da tabela 19) em 20/10/2020 Remuneração devida ao trabalhador “TLE”– matrícula “trab005” – categoria 101 Nome Rubrica
+1.12. Retificações de remunerações também geram alterações no totalizador e consequentemente
 
-codIncFGTS Origem
+na sua utilização no recolhimento do FGTS. Dessa forma, o empregador deve verificar no ambiente
 
-Valor
+de recolhimento do FGTS quais as necessidades de realizar recolhimentos complementares ou
 
-V - Saldo de salários
+solicitar eventual restituição ou compensação.
 
-V - 13º salário proporcional
+1.13. Os cálculos dos valores de FGTS devido são feitos mediante o truncamento após a segunda
 
-V - Férias proporcionais
+casa decimal.
 
-VHoras Extras D - Desconto de aviso prévio não cumprido D - Desconto de faltas D - Desconto adiantamento 13º
+2. eConsignado
 
-11 12
+2.1. Este evento retorna com a informação relativa ao desconto de parcela do eConsignado quando
 
-S-2299 S-2299
+no evento S-1200, S-2299 ou S-2399 foi informado valor em rubrica com natureza [9253]. Esse valor
 
-00 11 00 11 12
+será incluído na guia de recolhimento do FGTS Digital.
 
-Estabelecimento
+2.2. Com relação à competência de apuração de fevereiro de 2026 em diante, o empregador
 
-perRef
+conseguirá quitar parcelas vencidas do consignado por meio do FGTS Digital. Todavia, havendo
 
-1.200,00 11.111.111/0001-11 900,00 11.111.111/0001-11
+retificação na folha para constar valor de parcela superior à já quitada, não será gerada guia para o
 
-Lot. Trib. 0001 0001
+pagamento dessa diferença.
 
-S-2299 S-2299 S-2299
+Registre-se que com relação à competência de apuração até janeiro de 2026, embora este evento
 
-1.100,00 11.111.111/0001-11 300,00 11.111.111/0001-11 1.200,00 11.111.111/0001-11
+retorne o valor descontado relativo ao eConsignado, não haverá o efeito de sua inclusão na guia do
 
-0001 0001 0001
+FGTS Digital quando o evento mencionado no item 2.1 for:
 
-S-2299 S-2299
-
-200,00 11.111.111/0001-11 600,00 11.111.111/0001-11
-
-0001 0001
-
-Totalizador (S-5003) do FGTS do trabalhador “TLE” – matrícula “trab005” – categoria 101 Estabelecimento 11.111.111/0001-11 11.111.111/0001-11
-
-Lotação 0001 0001
-
-tpValor 11 12
-
-remFGTS dpsFGTS 1.300,00 104,00 300,00 24,00
-
-Exemplo 06: Trabalhador demitido sem justa causa (motivo “02” da tabela 19) em 31/10/2020 Remuneração devida ao trabalhador “PLO”– matrícula “trab006” – categoria 101 Nome Rubrica
-
-codIncFGTS Origem
-
-Valor
-
-V - Saldo de salários
-
-V - 13º salário proporcional
-
-V - Férias proporcionais
-
-V - Aviso Prévio Indenizado
-
-V - Projeção de 13º sobre API
-
-11 12
-
-S-2299 S-2299
-
-00 21 21
-
-Estabelecimento
-
-perRef
-
-1.200,00 11.111.111/0001-11 1.000,00 11.111.111/0001-11
-
-Lot. Trib. 0001 0001
-
-S-2299 S-2299
-
-900,00 11.111.111/0001-11 1.200,00 11.111.111/0001-11
-
-0001 0001
-
-S-2299
-
-100,00 11.111.111/0001-11
-
-0001
-
-Totalizador (S-5003) do FGTS do trabalhador “PLO” – matrícula “trab006” – categoria 101 Estabelecimento 11.111.111/0001-11 11.111.111/0001-11 11.111.111/0001-11
-
-Lotação 0001 0001 0001
-
-tpValor 11 22 23
-
-remFGTS dpsFGTS 1.200,00 96,00 1.000,00 80,00 1.300,00 104,00
-
-Obs.: Como a data de desligamento acrescida de 10 dias é posterior à data de vencimento do FGTS mensal, os valores com {codIncFGTS} = [11] são classificados como “Mensais” e entram no {tpValor} = [11]. Dessa forma, esse trabalhador tem vencimentos diferentes para recolhimento de valores do FGTS gerados pelo desligamento. 404
-
-Exemplo 07: Competência: 09/2020 Remuneração devida ao trabalhador “ZAN”– matrícula “trab007” – categoria 101 Nome Rubrica
-
-codIncFGTS Origem
-
-Valor
-
-Estabelecimento
-
-V – Remuneração mensal D – Desconto de atrasos D – Desconto de faltas D – Desconto DSR
-
-11 11 11 11
-
-3.000,00 150,00 200,00 100,00
-
-11.111.111/0001-11 22.222.222/0002-22 11.111.111/0001-11 11.111.111/0001-11
-
-S-1200 S-1200 S-1200 S-1200
-
-Lot. Trib. 0001 0001 0002 0001
-
-perRef -
-
-Totalizador (S-5003) do FGTS do trabalhador “ZAN” – matrícula “trab007” – categoria 101 Estabelecimento 11.111.111/0001-11
-
-Lotação 0001
-
-tpValor 11
-
-remFGTS dpsFGTS 2.900,00 232,00
-
-Obs.: Os valores consolidados que aparecem no totalizador referem-se à “Remuneração mensal” e ao “Desconto de DSR”, pois têm o mesmo código de incidência, estabelecimento e lotação. A verba “Desconto de atrasos” refere-se a outro estabelecimento e a verba “Desconto de faltas” indicou outra lotação, por isso não foram consolidadas no resultado final do totalizador (deixaram seu {tpValor} negativo e por isso não foram consideradas). 1.12. Retificações de remunerações também geram alterações no totalizador e consequentemente na sua utilização no recolhimento do FGTS. Dessa forma, o empregador deve verificar no ambiente de recolhimento do FGTS quais as necessidades de realizar recolhimentos complementares ou solicitar eventual restituição ou compensação. 1.13. Os cálculos dos valores de FGTS devido são feitos mediante o truncamento após a segunda casa decimal. 2.
-
-eConsignado
-
-2.1.
-
-Este evento retorna com a informação relativa ao desconto de parcela do eConsignado quando
-
-no evento S-1200, S-2299 ou S-2399 foi informado valor em rubrica com natureza [9253]. Esse valor será incluído na guia de recolhimento do FGTS Digital. 2.2.
-
-Com relação à competência de apuração de fevereiro de 2026 em diante, o empregador
-
-conseguirá quitar parcelas vencidas do consignado por meio do FGTS Digital. Todavia, havendo retificação na folha para constar valor de parcela superior à já quitada, não será gerada guia para o pagamento dessa diferença. Registre-se que com relação à competência de apuração até janeiro de 2026, embora este evento retorne o valor descontado relativo ao eConsignado, não haverá o efeito de sua inclusão na guia do FGTS Digital quando o evento mencionado no item 2.1 for: 405
+405
 
 a) enviado após o vencimento mensal do consignado, que segue o vencimento mensal do FGTS, relativo à competência do referido evento;
 
@@ -10260,49 +11484,63 @@ h) RAT/FAP/RAT Ajustado: utilizados conforme abaixo: h1) RAT – a alíquota é 
 
 H3) RAT ajustado - a alíquota é obtida pela multiplicação das alíquotas RAT e FAP.
 
-i) Indicador de Substituição de Obra de Construção Civil – Origem S-1005: utilizada para diferenciar obras de construção civil com recolhimento de contribuição sobre a receita bruta daquelas com recolhimento sobre a folha de salários.
+i) Indicador de Substituição de Obra de Construção Civil – Origem S-1005: utilizada para diferenciar
 
-j) FPAS/Código de Terceiros – Origem S-1020: identifica, em cada lotação tributária, quais são os terceiros (entidades e fundos) a quem são devidas contribuições sociais.
+obras de construção civil com recolhimento de contribuição sobre a receita bruta daquelas com
 
-k) Código de Terceiros Suspenso – Origem S-1020: identifica, em cada lotação tributária, quais são os terceiros (entidades e fundos) que têm suas contribuições sociais suspensas por medida judicial.
+recolhimento sobre a folha de salários.
 
-l) Grupo de dados de operadores portuários – Origem S-1020: identifica a alíquota RAT ajustada, por operador portuário, para cálculo da contribuição destinada ao financiamento dos benefícios decorrentes de acidente de trabalho. 1.5.
+j) FPAS/Código de Terceiros – Origem S-1020: identifica, em cada lotação tributária, quais são os
 
-Para efeito de apuração dos valores tributados são consideradas duas casas decimais sem
+terceiros (entidades e fundos) a quem são devidas contribuições sociais.
 
-arredondamentos. O truncamento é realizado em todos os cálculos dos eventos totalizadores. 1.6.
+k) Código de Terceiros Suspenso – Origem S-1020: identifica, em cada lotação tributária, quais são os
 
-A partir da competência maio de 2026, o eSocial passa a apurar, automaticamente, a
+terceiros (entidades e fundos) que têm suas contribuições sociais suspensas por medida judicial.
 
-contribuição adicional devida ao SENAI pelas empresas com mais de 500 segurados empregados (categoria 1XX) com eventos de remuneração enviados no período de apuração, referenciados nas lotações tributárias com FPAS igual a [507] ou [833]. 2.
+l) Grupo de dados de operadores portuários – Origem S-1020: identifica a alíquota RAT ajustada, por
 
-Totalização das contribuições devidas pelos trabalhadores
+operador portuário, para cálculo da contribuição destinada ao financiamento dos benefícios
 
-2.1.
+decorrentes de acidente de trabalho.
 
-O valor total da contribuição descontada dos segurados, campo {vrDescCP} – Origem S-5001
+1.5. Para efeito de apuração dos valores tributados são consideradas duas casas decimais sem
 
-corresponde ao somatório dos valores descontados dos segurados pelo declarante, por código de receita. 2.2.
+arredondamentos. O truncamento é realizado em todos os cálculos dos eventos totalizadores.
 
-O valor total calculado da contribuição devida dos segurados, campo {vrCpSeg} – Origem
+1.6. A partir da competência maio de 2026, o eSocial passa a apurar, automaticamente, a
 
-S-5001 corresponde ao somatório dos valores das contribuições dos segurados calculados pelo sistema conforme as informações prestadas nos eventos periódicos, por código de receita. 3.
+contribuição adicional devida ao SENAI pelas empresas com mais de 500 segurados empregados
 
-Totalização das bases de cálculo das contribuições da empresa
+(categoria 1XX) com eventos de remuneração enviados no período de apuração, referenciados nas
 
-3.1.
+lotações tributárias com FPAS igual a [507] ou [833].
 
-Os valores de base de cálculo são agrupados por grupo de incidência de contribuição social
+2. Totalização das contribuições devidas pelos trabalhadores
 
-observando as seguintes regras de validação: Grupo de Incidência {indIncid}
+2.1. O valor total da contribuição descontada dos segurados, campo {vrDescCP} – Origem S-5001
 
-Tipo de Incidência
+corresponde ao somatório dos valores descontados dos segurados pelo declarante, por código de
 
-Normal
+receita.
 
-Atividade Concomitante
+2.2. O valor total calculado da contribuição devida dos segurados, campo {vrCpSeg} – Origem
 
-Substituída ou Isenta
+S-5001 corresponde ao somatório dos valores das contribuições dos segurados calculados pelo
+
+sistema conforme as informações prestadas nos eventos periódicos, por código de receita.
+
+3. Totalização das bases de cálculo das contribuições da empresa
+
+3.1. Os valores de base de cálculo são agrupados por grupo de incidência de contribuição social
+
+observando as seguintes regras de validação:
+
+| Grupo de Incidência {indIncid} | Tipo de Incidência |
+| --- | --- |
+| 1 | Normal |
+| 2 | Atividade Concomitante |
+| 9 | Substituída ou Isenta |
 
 408
 
@@ -10332,333 +11570,237 @@ bases sujeitas à isenção de contribuição para o contrato Verde e Amarelo. 3
 
 O sistema exibe ainda os valores referentes às contribuições destinadas ao SEST/SENAT 409
 
-descontadas da remuneração dos transportadores autônomos e os valores pagos a título de saláriofamília e salário-maternidade. 3.5.
-
-São exibidas também as bases de cálculo dos trabalhadores avulsos não portuários originadas
-
-no evento S-1270. Esses valores são somados aos valores de base de cálculo totalizados anteriormente para o cálculo das contribuições do declarante. 3.6.
-
-O sistema utiliza as informações anteriores e as bases de cálculo totalizadas e apura o valor
-
-das contribuições previdenciárias por estabelecimento, apresentando-as por código de receita, conforme adiante: Contribuição
-
-Código Receita
-
-Cod. Rec. 13º
-
-Empresa (s/Empreg/Avulsos)- 20%
-
-1138-01
-
-1138-21
-
-Empresa (s/Empreg/Avulsos) Alíquota Adicional – 2,5%
-
-1138-02
-
-1138-22
-
-Empresa – Simples Concomitante (s/Empreg/Avulsos) – 20%
-
-1138-03
-
-1138-23
-
-Empresa (s/Contrib. Indiv.) – 20%
-
-1138-04
-
-1138-24
-
-Empresa (s/Contrib. Indiv.) Alíquota Adicional – 2,5%
-
-1138-05
-
-N Aplica
-
-Empresa – Simples Concomitante (s/Contrib. Indiv.) – 20%
-
-1138-06
-
-N Aplica
-
-MEI (s/Empreg) – 3%
-
-1138-07
-
-1138-27
-
-Empregador Doméstico (s/Empregado) – 12%
-
-1138-08
-
-1138-28
-
-Adicional Ag Noc 15/20/25 anos – 12%/9%/6%
-
-1141-01
-
-1141-21
-
-Adicional Ag Noc 15/20/25 anos – Simples Concomitante – 1141-02 12%/9%/6%
-
-1141-22
-
-GILRAT Ajustado – x%
-
-1646-01
-
-1646-21
-
-GILRAT Ajustado Simples Concomitante – x%
-
-1646-02
-
-1646-22
-
-GILRAT Empregador Doméstico – 0,8%
-
-1646-09
-
-1646-29
-
-3.7.
-
-As contribuições devidas a outras entidades e fundos são calculadas por códigos de FPAS e
-
-Terceiros e são apresentadas nos respectivos códigos de receita, conforme adiante: Contribuição
-
-Código Receita
-
-Cod. Rec. 13º
-
-Salário-Educação – 2,5%
-
-1170-01
-
-1170-21
-
-INCRA – 0,2%
-
-1176-01
-
-1176-21
-
-INCRA (Adic. FPAS 531/795/825) – 2,7%
-
-1176-02
-
-1176-22
-
-SENAI – 1,0%
-
-1181-01
-
-1181-21
-
-SESI – 1,5%
-
-1184-01
-
-1184-21
-
-SENAC – 1,0%
-
-1191-01
-
-1191-21
-
-SESC – 1,5%
-
-1196-01
-
-1196-21
-
-SEBRAE – 0,6%
-
-1200-01
-
-1200-21
-
-SEBRAE (FPAS 566/574/647) – 0,3%
-
-1200-02
-
-1200-21
+descontadas da remuneração dos transportadores autônomos e os valores pagos a título de salário-
+
+família e salário-maternidade.
+
+3.5. São exibidas também as bases de cálculo dos trabalhadores avulsos não portuários originadas
+
+no evento S-1270. Esses valores são somados aos valores de base de cálculo totalizados
+
+anteriormente para o cálculo das contribuições do declarante.
+
+3.6. O sistema utiliza as informações anteriores e as bases de cálculo totalizadas e apura o valor
+
+das contribuições previdenciárias por estabelecimento, apresentando-as por código de receita,
+
+conforme adiante:
+
+| Contribuição | Código Receita | Cod. Rec. 13º |
+| --- | --- | --- |
+| Empresa (s/Empreg/Avulsos)- 20% | 1138-01 | 1138-21 |
+| Empresa (s/Empreg/Avulsos) Alíquota Adicional – 2,5% | 1138-02 | 1138-22 |
+| Empresa – Simples Concomitante (s/Empreg/Avulsos) – 20% | 1138-03 | 1138-23 |
+| Empresa (s/Contrib. Indiv.) – 20% | 1138-04 | 1138-24 |
+| Empresa (s/Contrib. Indiv.) Alíquota Adicional – 2,5% | 1138-05 | N Aplica |
+| Empresa – Simples Concomitante (s/Contrib. Indiv.) – 20% | 1138-06 | N Aplica |
+| MEI (s/Empreg) – 3% | 1138-07 | 1138-27 |
+| Empregador Doméstico (s/Empregado) – 12% | 1138-08 | 1138-28 |
+| Adicional Ag Noc 15/20/25 anos – 12%/9%/6% | 1141-01 | 1141-21 |
+| Adicional Ag Noc 15/20/25 anos – Simples Concomitante – 12%/9%/6% | 1141-02 | 1141-22 |
+| GILRAT Ajustado – x% | 1646-01 | 1646-21 |
+| GILRAT Ajustado Simples Concomitante – x% | 1646-02 | 1646-22 |
+| GILRAT Empregador Doméstico – 0,8% | 1646-09 | 1646-29 |
+
+3.7. As contribuições devidas a outras entidades e fundos são calculadas por códigos de FPAS e
+
+Terceiros e são apresentadas nos respectivos códigos de receita, conforme adiante:
+
+| Contribuição | Código Receita | Cod. Rec. 13º |
+| --- | --- | --- |
+| Salário-Educação – 2,5% | 1170-01 | 1170-21 |
+| INCRA – 0,2% | 1176-01 | 1176-21 |
+| INCRA (Adic. FPAS 531/795/825) – 2,7% | 1176-02 | 1176-22 |
+| SENAI – 1,0% | 1181-01 | 1181-21 |
+| SESI – 1,5% | 1184-01 | 1184-21 |
+| SENAC – 1,0% | 1191-01 | 1191-21 |
+| SESC – 1,5% | 1196-01 | 1196-21 |
+| SEBRAE – 0,6% | 1200-01 | 1200-21 |
+| SEBRAE (FPAS 566/574/647) – 0,3% | 1200-02 | 1200-21 |
 
 410
 
-FDEPM – 2,5%
+| FDEPM – 2,5% | 1205-01 | 1205-21 |
+| --- | --- | --- |
+| Fundo Aeroviário – 2,5% | 1209-01 | 1209-21 |
+| SENAR PJ/Agroind.(s/FPG FPAS 787/795) – 2,5% | 1213-03 | 1213-23 |
+| SEST (a cargo empresa – FPAS 612) – 1,5% | 1218-01 | 1218-21 |
+| SENAT (a cargo empresa – FPAS 612) – 1,0% | 1221-01 | 1221-21 |
+| SESCOOP – 2,5% | 1225-01 | 1225-21 |
+| Contribuição Adicional Devida ao SENAI | 1664-01 | 1664-21 |
 
-1205-01
+3.8. São apresentados aos declarantes, extraídas do evento S-1260, as bases decorrentes da
 
-1205-21
+comercialização da produção rural por segurados produtores rurais pessoa física e segurados
 
-Fundo Aeroviário – 2,5%
+especiais. As bases que serviram para o cálculo das contribuições são exibidas conforme indicador de
 
-1209-01
+comercialização, observando:
 
-1209-21
+| Indicativo da | Descrição |
+| --- | --- |
+| Comercialização |  |
+| 2 | Comercialização efetuada diretamente no varejo a consumidor final ou a outro produtor rural pessoa física |
+| 3 | Comercialização a pessoa jurídica (exceto Entidade inscrita no Programa de Aquisição de Alimentos - PAA) ou a Intermediário PF |
+| 7 | Comercialização da Produção Isenta de acordo com a Lei n° 13.606/2018 |
+| 8 | Comercialização da Produção da Pessoa Física/Segurado Especial para Entidade inscrita no Programa de Aquisição de Alimentos – PAA |
+| 9 | Comercialização da Produção no Mercado Externo |
 
-SENAR PJ/Agroind.(s/FPG FPAS 787/795) – 2,5%
+3.9. Os Códigos de Receita decorrentes da comercialização da produção rural de pessoa física e
 
-1213-03
+segurado especial são os seguintes:
 
-1213-23
+| Contribuição | Código Receita | Cod. Rec. 13º |
+| --- | --- | --- |
+| Comercialização Produção Rural Prod Rural PF – 1,2% | 1654-01 | Não se aplica |
+| GILRAT - Segurado Especial – 0,1% | 1647-01 | Não se aplica |
+| GILRAT - Produtor Rural PF – 0,1% | 1653-01 | Não se aplica |
+| SENAR – Comercialização da Produção Rural – Segurado Especial – 0,2% | 1213-01 | Não se aplica |
+| SENAR – Comercialização da Produção Rural – Produtor Rural Pessoa Física – 0,2% | 1213-05 | Não se aplica |
 
-SEST (a cargo empresa – FPAS 612) – 1,5%
+3.10. Após a apresentação dos códigos de receita por estabelecimento, o sistema exibe o total dos
 
-1218-01
+créditos tributários apurados no CNPJ do declarante. Esses são os créditos tributários que são
 
-1218-21
+transferidos para o Portal da DCTFWeb.
 
-SENAT (a cargo empresa – FPAS 612) – 1,0%
+4. Tratamento de débitos suspensos no eSocial
 
-1221-01
+4.1. O eSocial permite que o contribuinte informe a existência de processo judicial ou
 
-1221-21
+411
 
-SESCOOP – 2,5%
+administrativo que autoriza suspensão da exigibilidade de determinada contribuição social.
 
-1225-01
+4.2. O eSocial calcula os tributos sem considerar a existência de processo e também efetua o
 
-1225-21
+cálculo da parcela desse débito com exigibilidade suspensa em decorrência do processo informado.
 
-Contribuição Adicional Devida ao SENAI
+4.3. Esses valores estão disponíveis na DCTFWeb para que o contribuinte possa efetuar a
 
-1664-01
+suspensão da parcela do débito não exigível.
 
-1664-21
+Exemplo 1: Suspensão na Rubrica
 
-3.8.
+Empresa não optante pelo Simples Nacional com 01 trabalhador com a seguinte remuneração:
 
-São apresentados aos declarantes, extraídas do evento S-1260, as bases decorrentes da
+Rubrica 01 – 1.000,00 (incidência CP)
 
-comercialização da produção rural por segurados produtores rurais pessoa física e segurados especiais. As bases que serviram para o cálculo das contribuições são exibidas conforme indicador de comercialização, observando: Indicativo da Descrição Comercialização 2
+Rubrica 02 – 500,00 (Incidência CP)
 
-Comercialização efetuada diretamente no varejo a consumidor final ou a outro produtor rural pessoa física
+Rubrica 03 – 300,00 (Incidência CP suspensa por liminar em mandado de segurança)
 
-Comercialização a pessoa jurídica (exceto Entidade inscrita no Programa de Aquisição de Alimentos - PAA) ou a Intermediário PF
+Cálculo da contribuição patronal (art. 22, I da Lei nº 8.212, de 1991) - Código de Receita 1138-
 
-Comercialização da Produção Isenta de acordo com a Lei n° 13.606/2018
+01:
 
-Comercialização da Produção da Pessoa Física/Segurado Especial para Entidade inscrita no Programa de Aquisição de Alimentos – PAA
+a . Valor do débito total: Base (1000+500+300) x Alíquota (20%) = 1800 x 20% = 360
 
-Comercialização da Produção no Mercado Externo
+b . Valor do débito suspenso: Base (300) x Alíquota (20%) = 300 x 20% = 60
 
-3.9.
+Nesse caso, na DCTFWeb, é exibida informação do débito e o valor passível de suspensão para
 
-Os Códigos de Receita decorrentes da comercialização da produção rural de pessoa física e
+que o contribuinte possa decidir pela vinculação do crédito. Ao final da declaração temos:
 
-segurado especial são os seguintes: Contribuição
+| CÓDIGO RECEITA | DÉBITO | SUSPENSÃO | SALDO A PAGAR |
+| --- | --- | --- | --- |
+| 1138-01 | 360 | 60 | 300 |
 
-Código Receita
+Atenção:
 
-Cod. Rec. 13º
+Esse tratamento é o mesmo realizado para o cálculo das contribuições destinadas ao
 
-Comercialização Produção Rural Prod Rural PF – 1,2%
+financiamento dos benefícios decorrentes de acidente de trabalho (RAT) e daquelas
 
-1654-01
+destinada a outras entidades e fundos.
 
-Não se aplica
+Exemplo 2: Suspensão no RAT
 
-GILRAT - Segurado Especial – 0,1%
+Empresa não optante pelo Simples Nacional;
 
-1647-01
+RAT conforme CNAE = 3 – RatAjustado = 3;
 
-Não se aplica
+RAT conforme decisão judicial = 2 – Rat Ajustado = 2;
 
-GILRAT - Produtor Rural PF – 0,1%
+FAP = 1
 
-1653-01
+Remuneração:
 
-Não se aplica
+Rubrica 01 – 1000,00 (incidência CP)
 
-SENAR – Comercialização da Produção Rural – Segurado Especial – 1213-01 0,2%
+Rubrica 02 – 500,00 (Incidência CP)
 
-Não se aplica
+Rubrica 03 – 300,00 (Incidência CP)
 
-SENAR – Comercialização da Produção Rural – Produtor Rural Pessoa 1213-05 Física – 0,2%
+Cálculo do RAT - Código de Receita 1646-01:
 
-Não se aplica
+412
 
-3.10. Após a apresentação dos códigos de receita por estabelecimento, o sistema exibe o total dos créditos tributários apurados no CNPJ do declarante. Esses são os créditos tributários que são transferidos para o Portal da DCTFWeb. 4.
+a . Valor do débito total: Base X RAT Ajustado (3%) = 1800 x 3% = 54
 
-Tratamento de débitos suspensos no eSocial
+b . Valor do débito suspenso: Base X RAT Ajustado Suspenso (1%) = 18
 
-4.1.
+Nesse caso, na DCTFWeb, é exibida informação do débito e o valor passível de suspensão para
 
-O eSocial permite que o contribuinte informe a existência de processo judicial ou 411
+que o contribuinte possa decidir pela vinculação do crédito. Ao final da declaração temos:
 
-administrativo que autoriza suspensão da exigibilidade de determinada contribuição social. 4.2.
+| CÓDIGO RECEITA | DEBITO | SUSPENSÃO | SALDO A PAGAR |
+| --- | --- | --- | --- |
+| 1646-01 | 54 | 18 | 36 |
 
-O eSocial calcula os tributos sem considerar a existência de processo e também efetua o
+Exemplo 3: Suspensão no FAP:
 
-cálculo da parcela desse débito com exigibilidade suspensa em decorrência do processo informado. 4.3.
+Empresa não optante pelo Simples Nacional;
 
-Esses valores estão disponíveis na DCTFWeb para que o contribuinte possa efetuar a
+RAT conforme CNAE = 3;
 
-suspensão da parcela do débito não exigível. Exemplo 1: Suspensão na Rubrica Empresa não optante pelo Simples Nacional com 01 trabalhador com a seguinte remuneração: Rubrica 01 – 1.000,00 (incidência CP) Rubrica 02 – 500,00 (Incidência CP) Rubrica 03 – 300,00 (Incidência CP suspensa por liminar em mandado de segurança) Cálculo da contribuição patronal (art. 22, I da Lei nº 8.212, de 1991) - Código de Receita 113801: a . Valor do débito total: Base (1000+500+300) x Alíquota (20%) = 1800 x 20% = 360 b . Valor do débito suspenso: Base (300) x Alíquota (20%) = 300 x 20% = 60 Nesse caso, na DCTFWeb, é exibida informação do débito e o valor passível de suspensão para que o contribuinte possa decidir pela vinculação do crédito. Ao final da declaração temos: CÓDIGO RECEITA
+FAP publicado = 2 (Rat Ajustado=6)
 
-DÉBITO
+FAP informado no eSocial = 1 (Rat Ajustado=3)
 
-SUSPENSÃO
+Remuneração:
 
-SALDO A PAGAR
+Rubrica 01 – 1000,00 (incidência CP)
 
-1138-01
+Rubrica 02 – 500,00 (Incidência CP)
 
-360
+Rubrica 03 – 300,00 (Incidência CP)
 
-60
+Cálculo do RAT - Código de Receita 1646-01:
 
-300
+a . Valor do débito total: Base X RAT Ajustado (6%) = 1800 x 6% = 108
 
-Atenção: Esse tratamento é o mesmo realizado para o cálculo das contribuições destinadas ao financiamento dos benefícios decorrentes de acidente de trabalho (RAT) e daquelas destinada a outras entidades e fundos. Exemplo 2: Suspensão no RAT Empresa não optante pelo Simples Nacional; RAT conforme CNAE = 3 – RatAjustado = 3; RAT conforme decisão judicial = 2 – Rat Ajustado = 2; FAP = 1 Remuneração: Rubrica 01 – 1000,00 (incidência CP) Rubrica 02 – 500,00 (Incidência CP) Rubrica 03 – 300,00 (Incidência CP) Cálculo do RAT - Código de Receita 1646-01: 412
+b . Valor do débito suspenso: Base X RAT Ajustado Suspenso (3%) = 1800 x 3% = 54
 
-a . Valor do débito total: Base X RAT Ajustado (3%) = 1800 x 3% = 54 b . Valor do débito suspenso: Base X RAT Ajustado Suspenso (1%) = 18 Nesse caso, na DCTFWeb, é exibida informação do débito e o valor passível de suspensão para que o contribuinte possa decidir pela vinculação do crédito. Ao final da declaração temos: CÓDIGO RECEITA
+Nesse caso, na DCTFWeb, é exibida informação do débito e o valor passível de suspensão para
 
-DEBITO
+que o contribuinte possa decidir pela vinculação do crédito. Ao final da declaração teríamos:
 
-SUSPENSÃO
+| CÓDIGO RECEITA | DEBITO | SUSPENSÃO | SALDO A PAGAR |
+| --- | --- | --- | --- |
+| 1646-01 | 108 | 54 | 54 |
 
-SALDO A PAGAR
+4.4. O eSocial envia para a DCTFWeb os valores passíveis de suspensão e os dados de cada processo
 
-1646-01
+informado, não sendo necessário que o contribuinte faça digitação de informações e dados dos
 
-54
+processos.
 
-18
+4.5. Nas hipóteses em que o processo tenha o indicador de suspensão igual a [90] – “Decisão
 
-36
+Judicial Transitada em Julgado”, não há apuração de débito, não se falando, portanto, em suspensão
 
-Exemplo 3: Suspensão no FAP: Empresa não optante pelo Simples Nacional; RAT conforme CNAE = 3; FAP publicado = 2 (Rat Ajustado=6) FAP informado no eSocial = 1 (Rat Ajustado=3) Remuneração: Rubrica 01 – 1000,00 (incidência CP) Rubrica 02 – 500,00 (Incidência CP) Rubrica 03 – 300,00 (Incidência CP) Cálculo do RAT - Código de Receita 1646-01: a . Valor do débito total: Base X RAT Ajustado (6%) = 1800 x 6% = 108 b . Valor do débito suspenso: Base X RAT Ajustado Suspenso (3%) = 1800 x 3% = 54 Nesse caso, na DCTFWeb, é exibida informação do débito e o valor passível de suspensão para que o contribuinte possa decidir pela vinculação do crédito. Ao final da declaração teríamos:
+de exigibilidade.
 
-4.4.
+Exemplo:
 
-CÓDIGO RECEITA
+Empresa não optante pelo Simples Nacional com 01 trabalhador com a seguinte remuneração:
 
-DEBITO
+Rubrica 01 – 1.000,00 (incidência CP)
 
-SUSPENSÃO
+Rubrica 02 – 500,00 (Incidência CP)
 
-SALDO A PAGAR
-
-1646-01
-
-108
-
-54
-
-54
-
-O eSocial envia para a DCTFWeb os valores passíveis de suspensão e os dados de cada processo
-
-informado, não sendo necessário que o contribuinte faça digitação de informações e dados dos processos. 4.5.
-
-Nas hipóteses em que o processo tenha o indicador de suspensão igual a [90] – “Decisão
-
-Judicial Transitada em Julgado”, não há apuração de débito, não se falando, portanto, em suspensão de exigibilidade. Exemplo: Empresa não optante pelo Simples Nacional com 01 trabalhador com a seguinte remuneração: Rubrica 01 – 1.000,00 (incidência CP) Rubrica 02 – 500,00 (Incidência CP) 413
+413
 
 Rubrica 03 – 300,00 (Decisão judicial transitada em julgado – Indicador de suspensão = [90]. Cálculo da contribuição patronal (art. 22, I da Lei nº 8.212, de 1991) - Código de Receita 113801: a . Valor do débito: Base (1000+500) x Alíquota (20%) = 1.500 x 20% = 300 Não há cálculo de contribuição sobre a rubrica com decisão judicial transitada em julgado favorável ao contribuinte. Observação: importante notar que, caso fique constatado, em procedimento de auditoria interna, que a informação de suspensão [indicador 90 – Decisão Judicial Transitada em Julgado] prestada no eSocial não é verdadeira, há lançamento de ofício da parcela do débito omitida, com imposição de penalidades cabíveis, posterior encaminhamento para inscrição em Dívida Ativa da União e emissão de Representação Fiscal para Fins Penais. 4.6.
 
@@ -10680,43 +11822,66 @@ identifica essa limitação e calcula o valor passível de suspensão para as to
 
 416
 
-Nesse caso, na DCTFWeb, é exibida informação do débito e os valores passíveis de suspensão para que o contribuinte possa decidir pela vinculação do crédito que ao final da declaração deve estar exibido da seguinte forma: CÓDIGO RECEITA
+Nesse caso, na DCTFWeb, é exibida informação do débito e os valores passíveis de suspensão
 
-DEBITO
+para que o contribuinte possa decidir pela vinculação do crédito que ao final da declaração deve
 
-SUSPENSÃO
+estar exibido da seguinte forma:
 
-SALDO A PAGAR
+| CÓDIGO RECEITA | DEBITO | SUSPENSÃO | SALDO A PAGAR |
+| --- | --- | --- | --- |
+| 1138-01 | 360,00 | 60,00 | 300,00 |
+| 1646-01 | 54,00 | - | 54,00 |
 
-1138-01
+Observa-se que o contribuinte analisou a extensão de sua decisão e não aplicou o valor
 
-360,00
+calculado passível de suspensão no RAT, pois a decisão judicial não abrangia esta contribuição
 
-60,00
+(art. 22, Inciso II da Lei nº 8.212, de 1991).
 
-300,00
+O mesmo tratamento deve ser dado caso a decisão não seja extensiva às contribuições para
 
-1646-01
+outras entidades e fundos.
 
-54,00
+Observação: a auditoria interna da RFB avalia, periodicamente, os dados das ações judiciais
 
-54,00
-
-Observa-se que o contribuinte analisou a extensão de sua decisão e não aplicou o valor calculado passível de suspensão no RAT, pois a decisão judicial não abrangia esta contribuição (art. 22, Inciso II da Lei nº 8.212, de 1991). O mesmo tratamento deve ser dado caso a decisão não seja extensiva às contribuições para outras entidades e fundos. Observação: a auditoria interna da RFB avalia, periodicamente, os dados das ações judiciais informadas para confrontar os valores considerados inexigíveis.
+informadas para confrontar os valores considerados inexigíveis.
 
 S-5012 – Informações do IRRF consolidadas por contribuinte
 
-Conceito do evento: Trata-se de um evento de retorno do ambiente nacional do eSocial para o contribuinte, gerado após o evento de fechamento de eventos periódicos, S-1299. Objetiva mostrar uma consolidação dos valores de cada tipo de IRRF, informadas individualmente para cada trabalhador no evento S-5002, identificado pelo respectivo CR. Portanto, não são apresentados valores individualizados por trabalhador, mas apenas os totais que devem ser recolhidos pelo empregador para cada um dos CR. Quem está obrigado: Não aplicável ao contribuinte. Evento gerado no ambiente nacional do eSocial após o processamento com sucesso do evento S-1299. Prazo de envio: O evento é gerado e enviado ao contribuinte logo após o processamento com sucesso do evento S-1299. Pré-requisitos: Envio de evento de fechamento de eventos periódicos (S-1299). Informações Adicionais: 1.
+Conceito do evento: Trata-se de um evento de retorno do ambiente nacional do eSocial para o
 
-Assuntos gerais
+contribuinte, gerado após o evento de fechamento de eventos periódicos, S-1299. Objetiva mostrar
 
-1.1.
+uma consolidação dos valores de cada tipo de IRRF, informadas individualmente para cada trabalhador
 
-O eSocial permite que o contribuinte informe a existência de processo judicial ou
+no evento S-5002, identificado pelo respectivo CR. Portanto, não são apresentados valores
 
-administrativo que autoriza suspensão de exigibilidade. 1.2.
+individualizados por trabalhador, mas apenas os totais que devem ser recolhidos pelo empregador
 
-O evento S-5012, quanto ao seu conteúdo, pode ser gerado de três formas diferentes, de 417
+para cada um dos CR.
+
+Quem está obrigado: Não aplicável ao contribuinte. Evento gerado no ambiente nacional do eSocial
+
+após o processamento com sucesso do evento S-1299.
+
+Prazo de envio: O evento é gerado e enviado ao contribuinte logo após o processamento com sucesso
+
+do evento S-1299.
+
+Pré-requisitos: Envio de evento de fechamento de eventos periódicos (S-1299).
+
+Informações Adicionais:
+
+1. Assuntos gerais
+
+1.1. O eSocial permite que o contribuinte informe a existência de processo judicial ou
+
+administrativo que autoriza suspensão de exigibilidade.
+
+1.2. O evento S-5012, quanto ao seu conteúdo, pode ser gerado de três formas diferentes, de
+
+417
 
 acordo com o campo {indExistInfo}, a saber: 1 – Há informações de IRRF; 2 - Há movimento, porém não há informações de IRRF; 3 - Não há movimento no período de apuração. 1.3.
 
@@ -10890,58 +12055,69 @@ contraprestação do serviço prestado e que são informados nos eventos S-1200 
 
 inatividade, e é administrada pelas entidades abertas com fins lucrativos (Bancos e Seguradoras) ou por entidades fechadas, sem fins lucrativos (Fundos de Pensão tais como a PREVI e a PETROS, FUNPRESP, entre outros). Suas normas básicas estão previstas no artigo 202 da Constituição Federal e nas Leis Complementares nºs 108 e 109/2001. Rubrica: parcela usada no registro dos valores recebidos ou descontados na folha de pagamento Segregação de Massa: separação dos segurados vinculados à entidade em grupos distintos que integrarão o Plano Financeiro ou Plano Previdenciário, observados os princípios da eficiência e economicidade na realocação dos recursos financeiros e na composição das submassas. Segurado: pessoa vinculada a um regime de previdência social que figura como contribuinte do referido regime e, simultaneamente, como titular em potencial de um benefício ou serviço garantido por esse regime, concedidos após cumpridos os requisitos previstos na lei de regência. Servidor efetivo: servidor, regido por estatuto próprio, que ocupa cargo de provimento em caráter efetivo, após prévia habilitação em concurso público. Servidor estável: servidor admitido mediante concurso público, salvo no caso do art. 19 do ADCT, que só perde o cargo em virtude de sentença judicial transitada em julgado, processo administrativo disciplinar no qual lhe seja assegurada ampla defesa ou mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa Vínculo: relação jurídica de trabalho existente entre o prestador de serviços e o seu contratante. WEB Geral: é uma aplicação governamental que disponibiliza ao declarante uma interface web destinada à visualização de todos os eventos constantes no ambiente nacional e que permite gerar, enviar, retificar e excluir eventos direto pela tela da aplicação. Nesse módulo não é permitido o envio de eventos em lotes. Não há controles nem cálculos automáticos similares aos módulos simplificados. WEB Simplificado: é uma aplicação governamental destinada a auxiliar a gestão dos trabalhadores e o envio das informações ao eSocial para o empregador doméstico, MEI e segurado especial. Trata-se de uma interface WEB que possui orientações sobre a legislação trabalhista, previdenciária e tributária, direcionamento das ações do usuário e implementação de cálculos, rotinas automatizadas e para os empregadores domésticos, geração de guias e recibos. WS-WebService: é um serviço governamental de integração de sistemas que permite a comunicação 427
 
-entre os programas e aplicativos do declarante com o ambiente nacional. Esse serviço coleta, valida e, se o processamento for realizado com sucesso, recepciona e armazena os arquivos enviados pelos declarantes.
+entre os programas e aplicativos do declarante com o ambiente nacional. Esse serviço coleta, valida e,
+
+se o processamento for realizado com sucesso, recepciona e armazena os arquivos enviados pelos
+
+declarantes.
 
 Anexo II – Tabela de correspondência de códigos de categoria da GFIP para eSocial
 
-GFIP
-
-1 Empregado
-
-2 Trabalhador avulso
-
-eSocial Empregado – Geral, inclusive o empregado público da administração direta ou indireta 101 contratado pela CLT. Trabalhador cedido – informação prestada pelo 410 Cessionário 201 Trabalhador Avulso Portuário 202 Trabalhador Avulso Não Portuário Empregado – Trabalhador Rural por Pequeno 102 Prazo da Lei 11.718/2008
-
-Empregado por tempo determinado ou intermitente a partir de 11/11/2017
-
-4 Diretor não empregado beneficiário do 5 FGTS 6 Empregado doméstico
-
-Menor Aprendiz - lei 10097/2000 ou Contrato Carteira Verde Amarela à partir de 01/01/2020
-
-Empregado – contrato a termo firmado nos 105 termos da Lei 9601/98 Empregado – contrato por prazo determinado 106 nos termos da Lei 6019/74 Empregado – Contrato de trabalho intermitente. (Categoria GFIP 4 com "flag" de trabalho 111 intermitente "true" à partir de 11/11/2017) Contribuinte individual – Diretor não empregado, 721 com FGTS 104 Empregado – Doméstico 103 Empregado – Aprendiz Empregado - Contrato de trabalho Verde e Amarelo, sem acordo para antecipação mensal da multa rescisória do FGTS. (Categoria GFIP 7 com "flag" de trabalho verde-amarelo "true" à partir 107 de 01/01/2020) Empregado - Contrato de trabalho Verde e Amarelo, com acordo para antecipação mensal da multa rescisória do FGTS. (Categoria GFIP 7 com "flag" de trabalho verde-amarelo "true" à 108 partir de 01/01/2020) Contribuinte individual – Diretor não empregado, 722 sem FGTS
-
-Diretor não empregado não beneficiário do 11 FGTS
-
-Contribuinte individual – empresários, sócios e 723 membro de conselho de administração ou fiscal
-
-12 Demais agentes públicos
-
-Servidor Público exercente de mandato eletivo, 304 inclusive com exercício de cargo em comissão.
+| GFIP |  | eSocial |  |
+| --- | --- | --- | --- |
+| 1 | Empregado | 101 | Empregado – Geral, inclusive o empregado público da administração direta ou indireta contratado pela CLT. |
+|  |  | 410 | Trabalhador cedido – informação prestada pelo Cessionário |
+| 2 | Trabalhador avulso | 201 | Trabalhador Avulso Portuário |
+|  |  | 202 | Trabalhador Avulso Não Portuário |
+| 4 | Empregado por tempo determinado ou intermitente a partir de 11/11/2017 | 102 | Empregado – Trabalhador Rural por Pequeno Prazo da Lei 11.718/2008 |
+|  |  | 105 | Empregado – contrato a termo firmado nos termos da Lei 9601/98 |
+|  |  | 106 | Empregado – contrato por prazo determinado nos termos da Lei 6019/74 |
+|  |  | 111 | Empregado – Contrato de trabalho intermitente. (Categoria GFIP 4 com "flag" de trabalho intermitente "true" à partir de 11/11/2017) |
+| 5 | Diretor não empregado beneficiário do FGTS | 721 | Contribuinte individual – Diretor não empregado, com FGTS |
+| 6 | Empregado doméstico | 104 | Empregado – Doméstico |
+| 7 | Menor Aprendiz - lei 10097/2000 ou Contrato Carteira Verde Amarela à partir de 01/01/2020 | 103 | Empregado – Aprendiz |
+|  |  | 107 | Empregado - Contrato de trabalho Verde e Amarelo, sem acordo para antecipação mensal da multa rescisória do FGTS. (Categoria GFIP 7 com "flag" de trabalho verde-amarelo "true" à partir de 01/01/2020) |
+|  |  | 108 | Empregado - Contrato de trabalho Verde e Amarelo, com acordo para antecipação mensal da multa rescisória do FGTS. (Categoria GFIP 7 com "flag" de trabalho verde-amarelo "true" à partir de 01/01/2020) |
+| 11 | Diretor não empregado não beneficiário do FGTS | 722 | Contribuinte individual – Diretor não empregado, sem FGTS |
+|  |  | 723 | Contribuinte individual – empresários, sócios e membro de conselho de administração ou fiscal |
+| 12 | Demais agentes públicos | 304 | Servidor Público exercente de mandato eletivo, inclusive com exercício de cargo em comissão. |
 
 428
 
-Servidor Público indicado para conselho ou órgão representativo, na condição de representante do governo, órgão ou entidade da administração 305 pública. Servidor Público Temporário, sujeito a regime 306 administrativo especial definido em lei própria 307 Militar efetivo (Excluído) 309 Agente Público - Outros 310 Servidor Público eventual. Ministros juízes, procuradores ou oficiais de 311 justiça à disposição da Justiça Eleitoral. 312 Auxiliar Local. Servidor público exercente de atividade de instrutoria, curso ou concurso, convocado para pareceres técnicos, depoimentos, aditância no exterior ou demais atividades vinculadas ao 313 regime próprio. Contribuinte individual – Autônomo em geral, exceto se enquadrado em uma das demais 701 categorias de contribuinte individual Contribuinte individual – Cooperado filiado a 738 Cooperativa de Produção Contribuinte individual – Micro Empreendedor 741 Individual Contribuinte individual – aposentado de qualquer regime previdenciário, nomeado magistrado classista temporário da Justiça do Trabalho ou 751 nomeado da Justiça Eleitoral. 13
+|  |  | 305 | Servidor Público indicado para conselho ou órgão representativo, na condição de representante do governo, órgão ou entidade da administração pública. |
+| --- | --- | --- | --- |
+|  |  | 306 | Servidor Público Temporário, sujeito a regime administrativo especial definido em lei própria |
+|  |  | 307 | Militar efetivo |
+|  |  |  | (Excluído) |
+|  |  | 309 | Agente Público - Outros |
+|  |  | 310 | Servidor Público eventual. |
+|  |  | 311 | Ministros juízes, procuradores ou oficiais de justiça à disposição da Justiça Eleitoral. |
+|  |  | 312 | Auxiliar Local. |
+|  |  | 313 | Servidor público exercente de atividade de instrutoria, curso ou concurso, convocado para pareceres técnicos, depoimentos, aditância no exterior ou demais atividades vinculadas ao regime próprio. |
+| 13 | Autônomo com contribuição sobre remuneração paga | 701 | Contribuinte individual – Autônomo em geral, exceto se enquadrado em uma das demais categorias de contribuinte individual |
+|  |  | 738 | Contribuinte individual – Cooperado filiado a Cooperativa de Produção |
+|  |  | 741 | Contribuinte individual – Micro Empreendedor Individual |
+|  |  | 751 | Contribuinte individual – aposentado de qualquer regime previdenciário, nomeado magistrado classista temporário da Justiça do Trabalho ou nomeado da Justiça Eleitoral. |
+|  |  | 761 | Contribuinte individual – Associado eleito para direção de Cooperativa, associação ou entidade de classe de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde |
+|  |  | 771 | Contribuinte individual – Membro de conselho tutelar, nos termos da Lei nº 8.069, de 13 de julho de 1990. |
+|  |  | 781 | Ministro de confissão religiosa ou membro de vida consagrada, de congregação ou de ordem religiosa |
+|  |  | 902 | Médico residente, residente em área profissional de saúde ou médico em curso de formação |
+| 15 | Transportador autônomo - cooperativa | 711 | Contribuinte individual – Transportador autônomo de passageiros |
+|  |  | 712 | Contribuinte individual – Transportador autônomo de carga |
+| 17 | Cooperado prestador serviço cooperativa | 731 | Contribuinte individual – Cooperado que presta serviços por intermédio de Cooperativa de Trabalho |
 
-Autônomo com contribuição sobre remuneração paga
+429
 
-Contribuinte individual – Associado eleito para direção de Cooperativa, associação ou entidade de classe de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para 761 exercer atividade de direção condominial, desde Contribuinte individual – Membro de conselho tutelar, nos termos da Lei nº 8.069, de 13 de 771 julho de 1990. Ministro de confissão religiosa ou membro de vida consagrada, de congregação ou de ordem 781 religiosa Médico residente, residente em área profissional 902 de saúde ou médico em curso de formação
-
-15 Transportador autônomo - cooperativa
-
-Contribuinte individual – Transportador 711 autônomo de passageiros Contribuinte individual – Transportador 712 autônomo de carga
-
-17 Cooperado prestador serviço cooperativa
-
-Contribuinte individual – Cooperado que presta serviços por intermédio de Cooperativa de 731 Trabalho 429
-
-18
-
-Transportador cooperado prestador de serviço
-
-19 Agente político Servidor público cargo comissão 20 temporário 21 Servidor público cargo efetivo magistrado 26 Dirigente sindical
-
-0 Categorias inexistentes na GFIP
-
-Contribuinte individual – Transportador Cooperado que presta serviços por intermédio de 734 cooperativa de trabalho 303 Exercente de mandato eletivo Servidor Público Ocupante de Cargo exclusivo em 302 comissão 301 Servidor Público Titular de Cargo Efetivo 401 Dirigente Sindical – informação prestada pelo 501 Dirigente Sindical – Segurado especial 901 Estagiário 903 Bolsista, nos termos da lei 8958/1994 Participante de curso de formação, como etapa de concurso público, sem vínculo de 904 emprego/estatutário (Excluído) (Excluído)
+| 18 | Transportador cooperado prestador de serviço | 734 | Contribuinte individual – Transportador Cooperado que presta serviços por intermédio de cooperativa de trabalho |
+| --- | --- | --- | --- |
+| 19 | Agente político | 303 | Exercente de mandato eletivo |
+| 20 | Servidor público cargo comissão temporário | 302 | Servidor Público Ocupante de Cargo exclusivo em comissão |
+| 21 | Servidor público cargo efetivo magistrado | 301 | Servidor Público Titular de Cargo Efetivo |
+| 26 | Dirigente sindical | 401 | Dirigente Sindical – informação prestada pelo |
+|  |  | 501 | Dirigente Sindical – Segurado especial |
+| 0 | Categorias inexistentes na GFIP | 901 | Estagiário |
+|  |  | 903 | Bolsista, nos termos da lei 8958/1994 |
+|  |  | 904 | Participante de curso de formação, como etapa de concurso público, sem vínculo de emprego/estatutário |
+|  |  | (Excluído) | (Excluído) |
 
 430

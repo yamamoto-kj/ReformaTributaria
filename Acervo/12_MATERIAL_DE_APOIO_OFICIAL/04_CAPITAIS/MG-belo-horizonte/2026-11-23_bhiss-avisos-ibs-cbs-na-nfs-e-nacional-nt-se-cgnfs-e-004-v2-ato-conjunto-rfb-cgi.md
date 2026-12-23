@@ -61,6 +61,14 @@ Para emissão via API da nota de ato cooperado, essa informação deve ser inser
 
 Para emissão via Web, deve-se selecionar o referido regime no campo “Regime Especial de Tributação” na tela de Valores, conforme imagem abaixo:
 
+<!-- figura 8ac7163bf7df -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Tela: emissão de NFS-e, etapa "Valores" (Belo Horizonte)
+>
+> Passos no topo: Valores (atual), Emitir NFS-e. Campos: Desconto incondicionado (R$), Desconto condicionado (R$), Regime Especial de Tributação* com o valor selecionado "Ato Cooperado".
+
 Alíquota diferenciada de 3%:
 
 As cooperativas que prestarem serviços cujo ISSQN seja devido em Belo Horizonte deverão informar que gozam de um BENEFÍCIO MUNICIPAL para poderem usufruir da alíquota de 3% definida na legislação.
@@ -68,6 +76,14 @@ As cooperativas que prestarem serviços cujo ISSQN seja devido em Belo Horizonte
 Para emissão via API, o identificador (ID) do benefício deve ser informado no campo <nBM> da DPS. Este benefício possui ID 31062000200004 no ambiente de produção restrita e 31062000200002 no ambiente de produção.
 
 Para emissão via Web, deve-se responder "Sim" na pergunta "Este serviço prestado está amparado por algum benefício municipal?" na tela de Valores, conforme imagem abaixo:
+
+<!-- figura 3b8bf3aaa1fc -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Tela: pergunta sobre benefício municipal na NFS-e (Belo Horizonte)
+>
+> "Este serviço prestado está amparado por algum benefício municipal?*" Opções: Não, Sim (marcado). "Identificação do Benefício Municipal (BM)*": lista com "Selecione..." e "31062000200004 - Alíquota diferenciada - Cooperativa".
 
 PROFISSIONAIS AUTÔNOMOS E TITULARES DE CARTÓRIOS
 

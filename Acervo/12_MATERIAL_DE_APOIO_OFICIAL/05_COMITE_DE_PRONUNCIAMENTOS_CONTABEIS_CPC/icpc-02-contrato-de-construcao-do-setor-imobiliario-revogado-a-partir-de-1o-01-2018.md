@@ -160,6 +160,24 @@ ICPC_02
 
 Nota informativa Análise de contrato de construção de imóvel Essa nota acompanha a Interpretação Técnica CPC 02, mas não faz parte dela.
 
+<!-- figura e1d6351804e4 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Fluxo: Análise de contrato de construção de imóvel, parte 1 (ICPC 02; continua na página seguinte pelo conector A)
+>
+> 1. Podem outros componentes, que não sejam a construção do imóvel, ser identificados no contrato (por exemplo, venda de terreno ou prestação de serviços de administração de imóveis)?
+>    - Não → **conector A** (página seguinte).
+>    - Sim → passo 2.
+> 2. Uma caixa com três ações, na ordem:
+>    - Dividir o contrato em componentes identificáveis separadamente.
+>    - Apropriar a cada componente o valor justo da remuneração recebida ou a receber.
+>    - Separar componentes.
+>
+>    Dela saem duas setas, uma para cada tipo de componente (passos 3 e 4).
+> 3. Componente(s) de entrega de outros bens ou serviços → **Aplicar o CPC 30.** (fim)
+> 4. Componente para a construção de imóvel e serviços diretamente relacionados (de acordo com o item 4 do CPC 30). (Ver item 11 da Interpretação) → **conector A** (página seguinte).
+
 Podem outros componentes, que não sejam a construção do imóvel, ser identificados no contrato (por exemplo, venda de terreno ou prestação de serviços de administração de imóveis)?
 
 Não
@@ -201,6 +219,31 @@ O contrato ou componente é para a prestação de serviços no alcance do CPC 30
 Não
 
 O contrato ou o componente é para a venda de bens no alcance da CPC 30**. (Ver item 16 da Interpretação).
+
+<!-- figura c45d67970072 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Fluxo: Análise de contrato de construção de imóvel, parte 2 (ICPC 02; continuação pelo conector A)
+>
+> Entrada: **conector A** da página anterior → passo 1.
+>
+> 1. O contrato ou o componente atende à definição de contrato de construção? (Ver item 11 da Interpretação)
+>    - Sim → O contrato ou o componente é um contrato de construção no alcance do CPC 17\* → **Receitas e custos são reconhecidos pelo percentual de evolução da obra.** (Ver item 13 da Interpretação)
+>    - Não → passo 2.
+> 2. O contrato ou o componente é apenas para a prestação de serviços? (Ver itens 14 e 15 da Interpretação)
+>    - Sim → O contrato ou componente é para a prestação de serviços no alcance do CPC 30 → **Receitas e custos são reconhecidos pelo percentual de evolução da obra.** (Ver item 15 da Interpretação)
+>    - Não → passo 3.
+> 3. O contrato ou o componente é para a venda de bens no alcance da CPC 30\*\*. (Ver item 16 da Interpretação) → passo 4.
+> 4. Os critérios de reconhecimento de receita são atendidos continuamente? (Ver item 17 da Interpretação)
+>    - Sim → **Receitas e custos são reconhecidos pelo percentual de evolução da obra.** (Ver item 17 da Interpretação)
+>    - Não → **A receita é reconhecida quando todas as condições do item 14 do CPC 30 são satisfeitas.** (Ver item 18 da Interpretação)
+>
+> Na coluna dos resultados, setas tracejadas sobem de uma caixa "percentual de evolução da obra" para a outra: a do item 17 aponta para a do item 15, e a do item 15 aponta para a do item 13.
+>
+> \* O contrato de construção pode ser dividido de acordo com o item 8 do Pronunciamento Técnico CPC 17 – Contrato de Construção.
+>
+> \*\* Serviços diretamente relacionados podem ter a necessidade de serem separados, de acordo com o item 13 do Pronunciamento Técnico CPC 30 – Receitas.
 
 Os critérios de reconhecimento de receita são atendidos continuamente?
 

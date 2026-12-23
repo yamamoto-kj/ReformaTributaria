@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2024_002_CTeSimplificado_v1.05
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2024_002_CTeSimplificado_v1.05.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2024_002_CTeSimplificado_v1.05.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2024.002
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2024.002
 
 CTe Simplificado
 
@@ -39,9 +39,9 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -124,33 +124,36 @@ de CTe (mod57), CTe Simplificado (mod57) e seus eventos:
 | PAA00 |  | Se o grupo de informações do Provedor de Assinatura e |  |  | Obrig. |  |  | 916 |  |  | Rej. |  |  | Rejeição: Ambiente de autorização inválido |  |
 |  |  | Autorização estiver informado (grupo: infPAA), o ambiente |  |  |  |  |  |  |  |  |  |  |  | para emissão pelo PAA. |  |
 |  |  | de autorização do CTe deverá ser o da SEFAZ Virtual RS |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PAA01 Se o grupo de informações do Provedor de Assinatura e Obrig. 909 Rej. Rejeição: CNPJ do PAA inválido Autorização estiver informado (grupo: infPAA), o CNPJ do PAA dever ser válido (zeros, DV) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PAA02 Se o grupo de informações do Provedor de Assinatura e Obrig 911 Rej. Rejeição: Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Autorização não existe na base da SEFAZ Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PAA03 Se o grupo de informações do Provedor de Assinatura e Obrig. 912 Rej. Rejeição: Emitente não associado ao PAA Autorização estiver informado (grupo: infPAA): Verificar se o Emitente (tag: CNPJ/CPF grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PAA04 Se o grupo de informações do Provedor de Assinatura e Obrig. 910 Rej. Rejeição: Emissão por PAA deve ser do tipo e Autorização estiver informado (grupo: infPAA) e o CNPJ emissão Nota Fiscal Fácil quando gerado pela do certificado de assinatura for da SVRS: o tipo de Plataforma de Emissão emissão do CTe deve ser Regime Especial da Nota Fiscal Fácil (tpEmis-3) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA01 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA), o CNPJ do PAA dever ser válido (zeros, DV) Obrig. 909 Rej. Rejeição: CNPJ do PAA inválido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA02 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT Obrig 911 Rej. Rejeição: Provedor de Assinatura e Autorização não existe na base da SEFAZ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA03 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Verificar se o Emitente (tag: CNPJ/CPF grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) Obrig. 912 Rej. Rejeição: Emitente não associado ao PAA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA04 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA) e o CNPJ do certificado de assinatura for da SVRS: o tipo de emissão do CTe deve ser Regime Especial da Nota Fiscal Fácil (tpEmis-3) Obrig. 910 Rej. Rejeição: Emissão por PAA deve ser do tipo e emissão Nota Fiscal Fácil quando gerado pela Plataforma de Emissão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | PAA05 |  | Se o grupo de informações do Provedor de Assinatura e |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Autorização estiver informado (grupo: infPAA) e o CNPJ |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | do certificado de assinatura for diferente da SVRS, o |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | CNPJ do certificado de assinatura DEVE ser igual ao |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | CNPJ do PAA |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| PAA06 Se o grupo de informações do Provedor de Assinatura e Obrig. 914 Rej. Rejeição: Assinatura RSA inválida Autorização estiver informado (grupo: infPAA): Validar assinatura RSA (tag:SignatureValue) com a chave pública do emitente (grupo: RSAKeyValue) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PAA06 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Validar assinatura RSA (tag:SignatureValue) com a chave pública do emitente (grupo: RSAKeyValue) Obrig. 914 Rej. Rejeição: Assinatura RSA inválida |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+915 Rej. Rejeição: Emissão por PAA deve ser assinada pelo CNPJ do Provedor de Assinatura
 
 Revogam-se as regras G111a, G111b e G111c da Autorização do CTe.
 
 Alterada regra do evento de cancelamento:
 
-Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do CTe
+O02 Emitente deve estar habilitado na base de dados para emissão do CTe Exceção: Esta regra não será aplicada quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando CTe gerado por PAA Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
 
-O02 Emitente deve estar habilitado na base de dados para emissão do CTe  Exceção: Esta regra não será aplicada quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando CTe gerado por PAA Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do CTe
 
 Alterada regra do evento EPEC:
 
-Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do CTe
+O05 Emitente deve estar habilitado na base de dados para emissão do CTe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
 
-O05 Emitente deve estar habilitado na base de dados para emissão do CTe  Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do CTe
 
 Página 5 / 37
 
+> **Riscado no original (texto retirado nesta versão):** Observação: Se evento gerado por PAA (grupo: · infPAA) verificar se o CNPJ do emitente está em · situação ativa no cadastro do CNPJ MEI da RFB · Observação: Se evento gerado por PAA (grupo: · infPAA) verificar se o CNPJ do emitente está em · situação ativa no cadastro do CNPJ MEI da RFB
 
 <!-- página 6 -->
 
@@ -176,11 +179,11 @@ deve transmitir o CTe simplificado através do Web Service de recepção exclusi
 
 leiaute e receberá o resultado do processamento na mesma conexão.
 
-Função: serviço destinado à recepção de mensagens de envio de CTe Simplificado  Processo: síncrono.  Nome Serviço: CTeRecepcaoSimpV4  Método: cteRecepcaoSimp  Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
+Função: serviço destinado à recepção de mensagens de envio de CTe Simplificado Processo: síncrono. Nome Serviço: CTeRecepcaoSimpV4 Método: cteRecepcaoSimp Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
 
-2.1.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML do CTe Simplificado está definido ao final desta Nota técnica. Schema XML: cteSimp_v9.99.xsd
+2.1.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML do CTe Simplificado está definido ao final desta Nota técnica. Schema XML: cteSimp_v9.99.xsd
 
-2.1.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com a mensagem do resultado do envio de CTe Simplificado Schema XML: retCTeSimp _v9.99.xsd
+2.1.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com a mensagem do resultado do envio de CTe Simplificado Schema XML: retCTeSimp _v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -200,11 +203,11 @@ Página 6 / 37
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
-2.1.3 Leiaute do Protocolo de resposta # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+2.1.3 Leiaute do Protocolo de resposta
 
-| # | Campo | Ele | Pai | Tipo | Ocor. | Ocor. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai | Tipo |  | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PR01 | protCTe | Raiz | - | - | - | - | - | TAG raiz da resposta processamento |
+| PR01 | protCTe | Raiz | - | - |  | - | - | TAG raiz da resposta processamento |
 | PR02 versao A PR01 N 1-1 2v2 Versão do leiaute |  |  |  |  |  |  |  |  |
 | PR03 infProt G PR01 - 1-1 - Informações do protocolo de resposta |  |  |  |  |  |  |  |  |
 | PR04 Id A PR03 C 0-1 - Identificador da TAG a ser assinada, somente precisa ser informado se a UF assinar a resposta. Em caso de assinatura da resposta pela SEFAZ preencher o campo com o Nro do Protocolo, precedido com o literal “ID” |  |  |  |  |  |  |  |  |
@@ -221,7 +224,9 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | PR15 xMsg E PR13 C 1-1 1-255 Mensagem do Fisco para o contribuinte |  |  |  |  |  |  |  |  |
 | PR16 Signature G PR01 XML 0-1 - Assinatura XML do grupo identificado pelo atributo “ID” A decisão de assinar a mensagem fica a critério da UF interessada. |  |  |  |  |  |  |  |  |
 
-2.1.4 Leiaute do CTe Simplificado para compartilhamento (procCTeSimp)  O compartilhamento de documentos é feito utilizando o leiaute do proc (contém o DFe + o protocolo). No caso do CTe simplificado será utilizada a seguinte estrutura:
+Observação: O CTe simplificado é do mesmo modelo do CTe, diferenciado apenas pelo tipo, portanto eles irão utilizar o mesmo protCTe.
+
+2.1.4 Leiaute do CTe Simplificado para compartilhamento (procCTeSimp) O compartilhamento de documentos é feito utilizando o leiaute do proc (contém o DFe + o protocolo). No caso do CTe simplificado será utilizada a seguinte estrutura:
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -244,17 +249,17 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 Simplificado.
 
-2.2.1 Grupo A: Validação do Certificado de Transmissão (protocolo TLS) # Regra de Validação Aplic. cStat Efeito Mensagem
+2.2.1 Grupo A: Validação do Certificado de Transmissão (protocolo TLS)
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| A01 Certificado de Transmissor Inválido: Obrig. 280 Rej. Rejeição: Certificado Transmissor inválido - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" |  |  |  |  |  |
+| A01 Certificado de Transmissor Inválido: - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" Obrig. 280 Rej. Rejeição: Certificado Transmissor inválido |  |  |  |  |  |
 | A02 Validade do Certificado (data início e data fim) Obrig. 281 Rej. Rejeição: Certificado Transmissor Data Validade |  |  |  |  |  |
-| A03 Verificar a Cadeia de Certificação: Obrig. 283 Rej. Rejeição: Certificado Transmissor - erro Cadeia - Certificado da AC emissora não cadastrado na SEFAZ de Certificação - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado |  |  |  |  |  |
-| A04 LCR do Certificado de Transmissor Obrig. 286 Rej. Rejeição: Certificado Transmissor erro no - Falta o endereço da LCR (CRL DistributionPoint) acesso a LCR - LCR indisponível - LCR inválida |  |  |  |  |  |
+| A03 Verificar a Cadeia de Certificação: - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado Obrig. 283 Rej. Rejeição: Certificado Transmissor - erro Cadeia de Certificação |  |  |  |  |  |
+| A04 LCR do Certificado de Transmissor - Falta o endereço da LCR (CRL DistributionPoint) - LCR indisponível - LCR inválida Obrig. 286 Rej. Rejeição: Certificado Transmissor erro no acesso a LCR |  |  |  |  |  |
 | A05 Certificado do Transmissor revogado Obrig. 284 Rej. Rejeição: Certificado Transmissor revogado |  |  |  |  |  |
 | A06 Certificado Raiz difere da "ICP-Brasil" Obrig. 285 Rej. Rejeição: Certificado Transmissor difere ICP- Brasil |  |  |  |  |  |
-| A07 Falta a extensão de CNPJ no Certificado (OtherName - Obrig. 282 Rej. Rejeição: Certificado Transmissor sem CNPJ / OID=2.16.76.1.3.3) ou a extensão de CPF (OtherName - CPF OID=2.16.76.1.3.1). Observação: CPF apenas para o evento assinado pelo CPF do tomador do serviço |  |  |  |  |  |
+| A07 Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3) ou a extensão de CPF (OtherName - OID=2.16.76.1.3.1). Observação: CPF apenas para o evento assinado pelo CPF do tomador do serviço Obrig. 282 Rej. Rejeição: Certificado Transmissor sem CNPJ / CPF |  |  |  |  |  |
 
 As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo TLS e não precisam ser
 
@@ -264,12 +269,14 @@ existirem outros certificados digitais de Autoridade Certificadora Raiz que não
 
 repositório de certificados digitais do servidor de Web Service da SEFAZ.
 
+2.2.2 Grupo A-1: Validação do Certificado de Transmissão (NFF)
+
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| A08 Se a forma de emissão (tpEmis) do CTe for Regime Obrig. 900 Rej. Rejeição: CTe do Regime Especial da Nota Especial da Nota Fiscal Fácil (3): fiscal fácil deve ser transmitido No ambiente de autorização da SVRS: exclusivamente pelo e-CNPJ da SVRS Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS |  |  |  |  |  |
-| A09 Se ambiente de autorização diferente da SVRS, rejeitar Obrig. 906 Rej. Rejeição: NFF autorizada apenas pela SVRS quando a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil |  |  |  |  |  |
+| A08 Se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3): No ambiente de autorização da SVRS: Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS Obrig. 900 Rej. Rejeição: CTe do Regime Especial da Nota fiscal fácil deve ser transmitido exclusivamente pelo e-CNPJ da SVRS |  |  |  |  |  |
+| A09 Se ambiente de autorização diferente da SVRS, rejeitar quando a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil Obrig. 906 Rej. Rejeição: NFF autorizada apenas pela SVRS |  |  |  |  |  |
 
-2.2.3 Grupo B-0: Validação da Compactação da Mensagem  O sistema do autorizador deverá descompactar mensagem da área de Dados.
+2.2.3 Grupo B-0: Validação da Compactação da Mensagem O sistema do autorizador deverá descompactar mensagem da área de Dados.
 
 Todas as validações serão aplicadas sobre o XML já descompactado
 
@@ -284,12 +291,14 @@ Página 8 / 37
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
+2.2.4 Grupo B: Validação Inicial da Mensagem no Web Service
+
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
 | B01 Tamanho do XML de Dados superior ao limite previsto Obrig. 214 Rej. Rejeição: Tamanho da mensagem excedeu o limite estabelecido |  |  |  |  |  |
 | B02 XML de Dados Malformado Obrig. 243 Rej. Rejeição: XML Mal-formado |  |  |  |  |  |
-| B03 Verificar se o Serviço de processamento está Paralisado Obrig. 108 Rej. Serviço Paralisado Momentaneamente (curto Momentaneamente prazo) |  |  |  |  |  |
-| B04 Verificar se o Serviço de processamento está Paralisado Obrig. 109 Rej. Serviço Paralisado sem Previsão sem Previsão |  |  |  |  |  |
+| B03 Verificar se o Serviço de processamento está Paralisado Momentaneamente Obrig. 108 Rej. Serviço Paralisado Momentaneamente (curto prazo) |  |  |  |  |  |
+| B04 Verificar se o Serviço de processamento está Paralisado sem Previsão Obrig. 109 Rej. Serviço Paralisado sem Previsão |  |  |  |  |  |
 
 A mensagem será descartada se o tamanho exceder o limite previsto (512 KB) A aplicação do
 
@@ -317,14 +326,18 @@ Autorização é Normal ou SVC, e ainda, o status de ativação da SVC para cada
 
 encerramento desta modalidade.
 
+2.2.5 Grupo C: Validação da área de dados da mensagem
+
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
 | C01 Verificar Schema XML da Área de Dados Obrig. 215 Rej. Rejeição: Falha no schema XML |  |  |  |  |  |
-| C02 Verificar a existência de qualquer namespace diverso do Obrig. 598 Rej. Rejeição: Usar somente o namespace padrão namespace padrão do projeto do CTe (http://www.portalfiscal.inf.br/cte) |  |  |  |  |  |
-| C03 Verificar a existência de caracteres de edição no início ou Obrig. 599 Rej. Rejeição: Não é permitida a presença de fim da mensagem ou entre as tags caracteres de edição no início/fim da mensagem ou entre as tags da mensagem |  |  |  |  |  |
+| C02 Verificar a existência de qualquer namespace diverso do namespace padrão do projeto (http://www.portalfiscal.inf.br/cte) Obrig. 598 Rej. Rejeição: Usar somente o namespace padrão do CTe |  |  |  |  |  |
+| C03 Verificar a existência de caracteres de edição no início ou fim da mensagem ou entre as tags Obrig. 599 Rej. Rejeição: Não é permitida a presença de caracteres de edição no início/fim da mensagem ou entre as tags da mensagem |  |  |  |  |  |
 | C04 Verificar o uso de prefixo no namespace Obrig. 404 Rej. Rejeição: Uso de prefixo de namespace não permitido |  |  |  |  |  |
 | C05 Verificar se o XML utiliza codificação diferente de UTF-8 Obrig. 402 Rej. Rejeição: XML da área de dados com codificação diferente de UTF-8 |  |  |  |  |  |
 | C06 Verificar se a versão do XML é suportada Obrig. 239 Rej. Rejeição: Versão informada para o CTe não suportada |  |  |  |  |  |
+
+A existência de qualquer erro na validação de forma da área de dados implica a rejeição do CTe.
 
 A validação do schema XML do CTe pela SEFAZ Autorizadora deverá ser feita em duas etapas:
 
@@ -343,29 +356,33 @@ Página 9 / 37
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
-| # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
-| --- | --- | --- | --- | --- | --- |
-| C07 Se ambiente de autorização Normal, verificar se a UF é Obrig. 410 Rej. Rejeição: UF não atendida pelo WebService atendida pelo Ambiente de Autorização |  |  |  |  |  |
-| C08 Se Ambiente de Autorização SVC Obrig. 513 Rej. Rejeição: UF nao atendida pela SVC-[SP/RS] Verificar se UF é atendida na SVC-[SP/RS] |  |  |  |  |  |
-| C09 Se a UF for atendida pela SVC do ambiente autorizador Obrig. 114 Rej. SVC-[SP/RS] desabilitada pela SEFAZ de [SVC-RS / SVC-SP]: Origem Verificar se SVC está ativa para a UF informada |  |  |  |  |  |
+2.2.6 Grupo C-1: Validação do Ambiente de Autorização
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| D01 Certificado de Assinatura Inválido: Obrig. 290 Rej. Rejeição: Certificado Assinatura inválido - Certificado de Assinatura inexistente na mensagem - Versão difere “3” - Basic Constraint = true (não pode ser Certificado de AC) - KeyUsage não define “Autenticação Cliente” |  |  |  |  |  |
+| C07 Se ambiente de autorização Normal, verificar se a UF é atendida pelo Ambiente de Autorização Obrig. 410 Rej. Rejeição: UF não atendida pelo WebService |  |  |  |  |  |
+| C08 Se Ambiente de Autorização SVC Verificar se UF é atendida na SVC-[SP/RS] Obrig. 513 Rej. Rejeição: UF nao atendida pela SVC-[SP/RS] |  |  |  |  |  |
+| C09 Se a UF for atendida pela SVC do ambiente autorizador [SVC-RS / SVC-SP]: Verificar se SVC está ativa para a UF informada Obrig. 114 Rej. SVC-[SP/RS] desabilitada pela SEFAZ de Origem |  |  |  |  |  |
+
+2.2.7 Grupo D: Validações do Certificado de Assinatura Digital
+
+| # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
+| --- | --- | --- | --- | --- | --- |
+| D01 Certificado de Assinatura Inválido: - Certificado de Assinatura inexistente na mensagem - Versão difere “3” - Basic Constraint = true (não pode ser Certificado de AC) - KeyUsage não define “Autenticação Cliente” Obrig. 290 Rej. Rejeição: Certificado Assinatura inválido |  |  |  |  |  |
 | D02 Validade do Certificado (data início e data fim) Obrig. 291 Rej. Rejeição: Certificado Assinatura Data Validade |  |  |  |  |  |
-| D03 Falta a extensão de CNPJ no Certificado (OtherName - Obrig. 292 Rej. Rejeição: Certificado Assinatura sem CNPJ / OID=2.16.76.1.3.3) ou a extensão de CPF (OtherName - CPF OID=2.16.76.1.3.1) Observação: CPF apenas para o evento assinado pelo CPF do tomador do serviço |  |  |  |  |  |
-| D04 Verificar a Cadeia de Certificação: Obrig. 293 Rej. Rejeição: Certificado Assinatura - erro Cadeia - Certificado da AC emissora não cadastrado na SEFAZ de Certificação - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado |  |  |  |  |  |
-| D05 LCR do Certificado de Assinatura Obrig. 296 Rej. Rejeição: Certificado Assinatura erro no - Falta o endereço da LCR (CRL DistributionPoint) acesso a LCR - Erro no acesso à LCR |  |  |  |  |  |
+| D03 Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3) ou a extensão de CPF (OtherName - OID=2.16.76.1.3.1) Observação: CPF apenas para o evento assinado pelo CPF do tomador do serviço Obrig. 292 Rej. Rejeição: Certificado Assinatura sem CNPJ / CPF |  |  |  |  |  |
+| D04 Verificar a Cadeia de Certificação: - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado Obrig. 293 Rej. Rejeição: Certificado Assinatura - erro Cadeia de Certificação |  |  |  |  |  |
+| D05 LCR do Certificado de Assinatura - Falta o endereço da LCR (CRL DistributionPoint) - Erro no acesso à LCR Obrig. 296 Rej. Rejeição: Certificado Assinatura erro no acesso a LCR |  |  |  |  |  |
 | D06 Certificado de Assinatura revogado Obrig. 294 Rej. Rejeição: Certificado Assinatura revogado |  |  |  |  |  |
-| D07 Certificado Raiz difere da “ICP-Brasil” Obrig. 295 Rej Rejeição: Certificado Assinatura difere ICP- . Brasil |  |  |  |  |  |
+| D07 Certificado Raiz difere da “ICP-Brasil” Obrig. 295 Rej . Rejeição: Certificado Assinatura difere ICP- Brasil |  |  |  |  |  |
 
 2.2.8 Grupo E: Validações da Assinatura Digital
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| E01 Assinatura difere do padrão do Projeto: Obrig. 298 Rej. Rejeição: Assinatura difere do padrão do - Não assinado o atributo “ID” (falta “Reference URI” na Projeto assinatura) (*validado também pelo Schema) - Faltam os “Transform Algorithm” previstos na assinatura (“C14N” e “Enveloped”) Estas validações são implementadas pelo Schema XML da Signature |  |  |  |  |  |
-| E02 Valor da assinatura (SignatureValue) difere do valor Obrig. 297 Rej. Rejeição: Assinatura difere do calculado calculado |  |  |  |  |  |
-| E03 Se Certificado conter CNPJ do emitente: Obrig. 213 Rej. Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Emitente deverá ser o mesmo CNPJ-Base CNPJ-Base do Certificado Digital do Certificado Digital Exceção: Se a forma de emissão do CTe for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS para o serviço de recepção ou para os eventos de emitente (por exemplo: Cancelamento e comprovante de entrega) Exceção 2: O evento Prestação de Serviço em desacordo poderá ser assinado pelo certificado digital da SVRS/PROCERGS quando usuário estiver identificado pela plataforma gov.br, nesse caso essa regra não deverá ser aplicada. Exceção 3: Se o CTe (modelo 57) / Evento possuir indicação de uso do Provedor de Assinatura e Autorização (grupo: infPAA) esta regra não será aplicada. |  |  |  |  |  |
+| E01 Assinatura difere do padrão do Projeto: - Não assinado o atributo “ID” (falta “Reference URI” na assinatura) (*validado também pelo Schema) - Faltam os “Transform Algorithm” previstos na assinatura (“C14N” e “Enveloped”) Estas validações são implementadas pelo Schema XML da Signature Obrig. 298 Rej. Rejeição: Assinatura difere do padrão do Projeto |  |  |  |  |  |
+| E02 Valor da assinatura (SignatureValue) difere do valor calculado Obrig. 297 Rej. Rejeição: Assinatura difere do calculado |  |  |  |  |  |
+| E03 Se Certificado conter CNPJ do emitente: CNPJ-Base do Emitente deverá ser o mesmo CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do CTe for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS para o serviço de recepção ou para os eventos de emitente (por exemplo: Cancelamento e comprovante de entrega) Exceção 2: O evento Prestação de Serviço em desacordo poderá ser assinado pelo certificado digital da SVRS/PROCERGS quando usuário estiver identificado pela plataforma gov.br, nesse caso essa regra não deverá ser aplicada. Exceção 3: Se o CTe (modelo 57) / Evento possuir indicação de uso do Provedor de Assinatura e Autorização (grupo: infPAA) esta regra não será aplicada. Obrig. 213 Rej. Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital |  |  |  |  |  |
 
 Página 10 / 37
 
@@ -378,23 +395,25 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| E04 Se a forma de emissão (tpEmis) do CTe for Regime Obrig. 901 Rej. Rejeição: CTe do Regime Especial da Nota Especial da Nota Fiscal Fácil (3): fiscal fácil deve ser assinado exclusivamente Rejeitar se o certificado de assinatura for diferente do pelo e-CNPJ da SVRS certificado da SEFAZ Virtual RS |  |  |  |  |  |
+| E04 Se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de assinatura for diferente do certificado da SEFAZ Virtual RS Obrig. 901 Rej. Rejeição: CTe do Regime Especial da Nota fiscal fácil deve ser assinado exclusivamente pelo e-CNPJ da SVRS |  |  |  |  |  |
 
 2.2.10 Grupo PAA: Validações do Provedor de Assinatura e Autorização (PAA)
 
 | # | Regra de Validação |  | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- | --- |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig. 909 Rej. Rejeição: CNPJ do PAA inválido 01 Autorização estiver informado (grupo: infPAA), o CNPJ do PAA dever ser válido (zeros, DV) |  |  |  |  |  |  |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig 911 Rej. Rejeição: Provedor de Assinatura e 02 Autorização estiver informado (grupo: infPAA): Autorização não existe na base da SEFAZ Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT |  |  |  |  |  |  |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig. 912 Rej. Rejeição: Emitente não associado ao PAA 03 Autorização estiver informado (grupo: infPAA): Verificar se o Emitente (tag: CNPJ/CPF grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) |  |  |  |  |  |  |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig. 910 Rej. Rejeição: Emissão por PAA deve ser do tipo e 04 Autorização estiver informado (grupo: infPAA) e o CNPJ do emissão Nota Fiscal Fácil quando gerado pela certificado de assinatura for da SVRS: o tipo de emissão do Plataforma de Emissão CTe deve ser Regime Especial da Nota Fiscal Fácil (tpEmis-3) |  |  |  |  |  |  |
+| PAA 01 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA), o CNPJ do PAA dever ser válido (zeros, DV) Obrig. 909 Rej. Rejeição: CNPJ do PAA inválido |  |  |  |  |  |  |
+| PAA 02 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT Obrig 911 Rej. Rejeição: Provedor de Assinatura e Autorização não existe na base da SEFAZ |  |  |  |  |  |  |
+| PAA 03 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Verificar se o Emitente (tag: CNPJ/CPF grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) Obrig. 912 Rej. Rejeição: Emitente não associado ao PAA |  |  |  |  |  |  |
+| PAA 04 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA) e o CNPJ do certificado de assinatura for da SVRS: o tipo de emissão do CTe deve ser Regime Especial da Nota Fiscal Fácil (tpEmis-3) Obrig. 910 Rej. Rejeição: Emissão por PAA deve ser do tipo e emissão Nota Fiscal Fácil quando gerado pela Plataforma de Emissão |  |  |  |  |  |  |
 | PAA 05 |  | Se o grupo de informações do Provedor de Assinatura e |  |  |  |  |
 |  |  | Autorização estiver informado (grupo: infPAA) e o CNPJ do |  |  |  |  |
 |  |  | certificado de assinatura for diferente da SVRS, o CNPJ do |  |  |  |  |
 |  |  | certificado de assinatura DEVE ser igual ao CNPJ do PAA |  |  |  |  |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig. 914 Rej. Rejeição: Assinatura RSA inválida 06 Autorização estiver informado (grupo: infPAA): Validar assinatura RSA (tag:SignatureValue) com a chave pública do emitente (grupo: RSAKeyValue) |  |  |  |  |  |  |
+| PAA 06 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Validar assinatura RSA (tag:SignatureValue) com a chave pública do emitente (grupo: RSAKeyValue) Obrig. 914 Rej. Rejeição: Assinatura RSA inválida |  |  |  |  |  |  |
 
-2.3  Regras de negócio do CTe Simplificado  As validações descritas a seguir aplicam-se ao CTe enviado ao serviço de recepção de CT-e (MOC
+915 Rej. Rejeição: Emissão por PAA deve ser assinada pelo CNPJ do Provedor de Assinatura
+
+2.3 Regras de negócio do CTe Simplificado As validações descritas a seguir aplicam-se ao CTe enviado ao serviço de recepção de CT-e (MOC
 
 Visão Geral).
 
@@ -421,25 +440,25 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | # |  | Regra de Validação | Aplic | cStat | Efeito | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Validações Gerais |  |  |  |  |  |  |  |
-| G001 Verificar se o tipo do ambiente do CTe difere do ambiente do Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Web Service Ambiente de recebimento |  |  |  |  |  |  |  |
-| G002 Se Tipo do Ambiente for igual 2 (homologação): O campo Obrig. 938 Rej. Rejeição: CTe emitido em ambiente de razão social (xNome) do tomador deve ser informado com a homologação com Razão Social do tomador literal: diferente de CTE EMITIDO EM AMBIENTE DE “CTE EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM HOMOLOGACAO - SEM VALOR FISCAL VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |  |  |  |
-| G003 A série informada não deve estar na faixa entre 890-899 Obrig. 670 Rej. Rejeição: Série utilizada não permitida no (reservada) webservice Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |  |  |  |
-| G004 Sigla da UF do Emitente difere da UF da Chave de Acesso Obrig. 247 Rej. Rejeição: Sigla da UF do Emitente diverge da UF autorizadora Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |  |  |  |
-| G005 Se forma de emissão (tag:tpEmis) igual a 1 (Normal) Obrig, 939 Rej. Rejeição: Campos da justificativa de entrada em dhCont e xJust não devem ser informados contingência não podem ser informados para emissão normal |  |  |  |  |  |  |  |
-| G006 Se Data de entrada em contingência estiver informada, esta Obrig. 588 Rej. Rejeição: Data de entrada em contingência deve ser menor ou igual à data de emissão posterior a data de emissão. |  |  |  |  |  |  |  |
-| G007 Se Ambiente de Autorização SVC: Obrig. 516 Rej. Rejeição: O tpEmis informado é incompatível - Tipo de Emissão difere do tpEmis da SVC (7=SVC-RS e com SVC-[SP/RS] 8=SVC-SP) Observação: CTe da forma emissão NFF poderá ser autorizado na SVRS no modo SVC por opção da UF autorizadora |  |  |  |  |  |  |  |
-| G008 Se ambiente de Autorização SVC: Obrig. 940 Rej. Rejeição: Tipo de CTe inválido para SVC - Não aceitar tipo de CTe diferente de 5 (CTe Simplificado) |  |  |  |  |  |  |  |
+| G001 Verificar se o tipo do ambiente do CTe difere do ambiente do Web Service Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Ambiente de recebimento |  |  |  |  |  |  |  |
+| G002 Se Tipo do Ambiente for igual 2 (homologação): O campo razão social (xNome) do tomador deve ser informado com a literal: “CTE EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 938 Rej. Rejeição: CTe emitido em ambiente de homologação com Razão Social do tomador diferente de CTE EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL |  |  |  |  |  |  |  |
+| G003 A série informada não deve estar na faixa entre 890-899 (reservada) Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 670 Rej. Rejeição: Série utilizada não permitida no webservice |  |  |  |  |  |  |  |
+| G004 Sigla da UF do Emitente difere da UF da Chave de Acesso Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 247 Rej. Rejeição: Sigla da UF do Emitente diverge da UF autorizadora |  |  |  |  |  |  |  |
+| G005 Se forma de emissão (tag:tpEmis) igual a 1 (Normal) dhCont e xJust não devem ser informados Obrig, 939 Rej. Rejeição: Campos da justificativa de entrada em contingência não podem ser informados para emissão normal |  |  |  |  |  |  |  |
+| G006 Se Data de entrada em contingência estiver informada, esta deve ser menor ou igual à data de emissão Obrig. 588 Rej. Rejeição: Data de entrada em contingência posterior a data de emissão. |  |  |  |  |  |  |  |
+| G007 Se Ambiente de Autorização SVC: - Tipo de Emissão difere do tpEmis da SVC (7=SVC-RS e 8=SVC-SP) Observação: CTe da forma emissão NFF poderá ser autorizado na SVRS no modo SVC por opção da UF autorizadora Obrig. 516 Rej. Rejeição: O tpEmis informado é incompatível com SVC-[SP/RS] |  |  |  |  |  |  |  |
+| G008 Se ambiente de Autorização SVC: - Não aceitar tipo de CTe diferente de 5 (CTe Simplificado) Obrig. 940 Rej. Rejeição: Tipo de CTe inválido para SVC |  |  |  |  |  |  |  |
 | G009 Chave de acesso inválida (modelo diferente de 57) Obrig. 732 Rej. Rejeição: Chave de acesso inválida (modelo diferente de 57) |  |  |  |  |  |  |  |
-| G010 Verificar Campo ID: Obrig. 227 Rej. Rejeição: Erro na composição do Campo ID - Falta literal "CTe" - Chave de Acesso do campo ID difere da concatenação dos campos correspondentes |  |  |  |  |  |  |  |
-| G011 Dígito Verificador inválido da Chave de acesso resultante da Obrig. 253 Rej. Rejeição: Dígito Verificador da chave de acesso concatenação dos campos correspondentes composta inválido |  |  |  |  |  |  |  |
-| G012 Se indicador de tomador for igual a Contribuinte Obrig. 481 Rej. Rejeição: IE deve ser informada para tomador (indIEToma=1): Contribuinte - Rejeitar se o tomador indicado não possuir informação da IE ou se estiver informado “ISENTO” |  |  |  |  |  |  |  |
-| G013 Se indicador de tomador for igual a Isento de Inscrição Obrig. 482 Rej. Rejeição: IE do tomador isento deve ser (indIEToma=2): preenchida com “ISENTO” - Rejeitar se o tomador indicado não possuir informação de IE ou se estiver informada diferente do literal “ISENTO" |  |  |  |  |  |  |  |
-| G014 Rejeitar quando informado tomador como Contribuinte Obrig. 617 Rej. Rejeição: UF do tomador não aceita ISENTO Isento de Inscrição Estadual (indIEToma=2) em UF que não com Inscrição Estadual permite esta situação, conforme abaixo: - AM, BA, CE, GO, MG, MS, MT, PE, RN, SE, SP |  |  |  |  |  |  |  |
-| G015 Se Tipo de Serviço for Normal: Obrig. 941 Rej. Rejeição: O Grupo de informações da NFe - O grupo de informações da NFe (infNFe) deve ser devem ser informado para Tipo de Serviço informado Normal |  |  |  |  |  |  |  |
-| G016 Se Tipo de Serviço for Redespacho / Subcontratação: Obrig. 942 Rej. Rejeição: Os documentos de transporte anterior - O grupo de Documentos Anteriores (docAnt) deve ser devem ser informados para os tipos de serviço informado Subcontratação e Redespacho |  |  |  |  |  |  |  |
+| G010 Verificar Campo ID: - Falta literal "CTe" - Chave de Acesso do campo ID difere da concatenação dos campos correspondentes Obrig. 227 Rej. Rejeição: Erro na composição do Campo ID |  |  |  |  |  |  |  |
+| G011 Dígito Verificador inválido da Chave de acesso resultante da concatenação dos campos correspondentes Obrig. 253 Rej. Rejeição: Dígito Verificador da chave de acesso composta inválido |  |  |  |  |  |  |  |
+| G012 Se indicador de tomador for igual a Contribuinte (indIEToma=1): - Rejeitar se o tomador indicado não possuir informação da IE ou se estiver informado “ISENTO” Obrig. 481 Rej. Rejeição: IE deve ser informada para tomador Contribuinte |  |  |  |  |  |  |  |
+| G013 Se indicador de tomador for igual a Isento de Inscrição (indIEToma=2): - Rejeitar se o tomador indicado não possuir informação de IE ou se estiver informada diferente do literal “ISENTO" Obrig. 482 Rej. Rejeição: IE do tomador isento deve ser preenchida com “ISENTO” |  |  |  |  |  |  |  |
+| G014 Rejeitar quando informado tomador como Contribuinte Isento de Inscrição Estadual (indIEToma=2) em UF que não permite esta situação, conforme abaixo: - AM, BA, CE, GO, MG, MS, MT, PE, RN, SE, SP Obrig. 617 Rej. Rejeição: UF do tomador não aceita ISENTO com Inscrição Estadual |  |  |  |  |  |  |  |
+| G015 Se Tipo de Serviço for Normal: - O grupo de informações da NFe (infNFe) deve ser informado Obrig. 941 Rej. Rejeição: O Grupo de informações da NFe devem ser informado para Tipo de Serviço Normal |  |  |  |  |  |  |  |
+| G016 Se Tipo de Serviço for Redespacho / Subcontratação: - O grupo de Documentos Anteriores (docAnt) deve ser informado Obrig. 942 Rej. Rejeição: Os documentos de transporte anterior devem ser informados para os tipos de serviço Subcontratação e Redespacho |  |  |  |  |  |  |  |
 |  | Validações dos Modais |  |  |  |  |  |  |
 | G017 Verificar se a Versão do modal de transporte é suportada Obrig. 579 Rej. Rejeição: Versão informada para o modal não suportada |  |  |  |  |  |  |  |
-| G018 Verificar Schema XML conforme o modal de transporte Obrig. 580 Rej. Rejeição: Falha no Schema XML específico (parte específica do modal de transporte) para o modal Observação: os schemas específicos dos modais do CTe simplificado são os mesmos do CTe Normal. |  |  |  |  |  |  |  |
+| G018 Verificar Schema XML conforme o modal de transporte (parte específica do modal de transporte) Observação: os schemas específicos dos modais do CTe simplificado são os mesmos do CTe Normal. Obrig. 580 Rej. Rejeição: Falha no Schema XML específico para o modal |  |  |  |  |  |  |  |
 
 Página 12 / 37
 
@@ -451,20 +470,20 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 |  | Validações das Notas Fiscais Eletrônicas |  |
 | --- | --- | --- |
 |  | Observação: As validações abaixo devem ser aplicadas a cada item do CTe (grupo: det) |  |
-| G019 Se informado grupo de informações de NFe (det/infNFe) Obrig. 527 Rej. Rejeição: NFe duplicada no CTe - Verificar se existe alguma chave de acesso de NFe [chNFe: duplicada no CTe (independente do item em que aparece) 99999999999999999999999999999999999999 Retornar a chave duplicada e o número do item 999999][nItem:999] |  |  |
-| G020 Para cada uma das NFe´s relacionadas: Obrig. 843 Rej. Rejeição: Chave de acesso da NFe - Validar chave de acesso transportada inválida [chNFe:99999999999999999999999999999999 Retornar a primeira chave inválida e o motivo da rejeição da 999999999999] Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; [Motivo: XXXXXXXXXXXX] 2005 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo [nItem:999] diferente de 55, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) |  |  |
-| G0021 Para cada uma das NFe´s relacionadas: Obrig. 943 Rej. Rejeição: Chave de acesso da NFe transportada muito antiga Verificar se o Ano/Mês da chave de acesso são anteriores a [chNFe: 6 meses da Data de Autorização do CTe 99999999999999999999999999999999999999 999999] {nItem:999] |  |  |
-| G022 Para cada uma das NFe´s relacionadas: Facult. 661 Rej. Rejeição: NFe inexistente na base de dados da - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, SEFAZ Modelo, Série, Nro): [chNFe:99999999999999999999999999999999 - A NFe deve existir 999999999999] Retornar a primeira chave de acesso de NFe inexistente. [nItem:999] Exceção: NFe em contingência fica dispensada dessa validação (verificar tpEmis da chave de acesso da NFe) |  |  |
-| G023 Para cada uma das NFe´s relacionadas: Facult. 662 Rej. Rejeição: NFe com diferença de Chave de - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Acesso Modelo, Série, Nro): [chNFe:99999999999999999999999999999999 - A NFe não pode existir com diferença de chave de 999999999999] acesso [nItem:999] Retornar a primeira chave de acesso de NFe e o número do item com situação inválida. |  |  |
-| G024 Para cada uma das NFe´s relacionadas: Facult. 652 Rej. Rejeição: NFe não pode estar cancelada ou - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, denegada Modelo, Série, Nro): A NFe não pode estar cancelada ou [chNFe:99999999999999999999999999999999 denegada 999999999999] Retornar a primeira chave de acesso e o número do item de [nItem:999] NFe com situação inválida. |  |  |
+| G019 Se informado grupo de informações de NFe (det/infNFe) - Verificar se existe alguma chave de acesso de NFe duplicada no CTe (independente do item em que aparece) Retornar a chave duplicada e o número do item Obrig. 527 Rej. Rejeição: NFe duplicada no CTe [chNFe: 99999999999999999999999999999999999999 999999][nItem:999] |  |  |
+| G020 Para cada uma das NFe´s relacionadas: - Validar chave de acesso Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; 2005 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 55, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) Obrig. 843 Rej. Rejeição: Chave de acesso da NFe transportada inválida [chNFe:99999999999999999999999999999999 999999999999] [Motivo: XXXXXXXXXXXX] [nItem:999] |  |  |
+| G0021 Para cada uma das NFe´s relacionadas: Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe Obrig. 943 Rej. Rejeição: Chave de acesso da NFe transportada muito antiga [chNFe: 99999999999999999999999999999999999999 999999] {nItem:999] |  |  |
+| G022 Para cada uma das NFe´s relacionadas: - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe deve existir Retornar a primeira chave de acesso de NFe inexistente. Exceção: NFe em contingência fica dispensada dessa validação (verificar tpEmis da chave de acesso da NFe) Facult. 661 Rej. Rejeição: NFe inexistente na base de dados da SEFAZ [chNFe:99999999999999999999999999999999 999999999999] [nItem:999] |  |  |
+| G023 Para cada uma das NFe´s relacionadas: - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe não pode existir com diferença de chave de acesso Retornar a primeira chave de acesso de NFe e o número do item com situação inválida. Facult. 662 Rej. Rejeição: NFe com diferença de Chave de Acesso [chNFe:99999999999999999999999999999999 999999999999] [nItem:999] |  |  |
+| G024 Para cada uma das NFe´s relacionadas: - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): A NFe não pode estar cancelada ou denegada Retornar a primeira chave de acesso e o número do item de NFe com situação inválida. Facult. 652 Rej. Rejeição: NFe não pode estar cancelada ou denegada [chNFe:99999999999999999999999999999999 999999999999] [nItem:999] |  |  |
 | * As regras facultativas em relação a existência da NFe dependem de elas existirem no ambiente de autorização do CTe |  |  |
 |  | Validações do Redespacho e Subcontratação |  |
 |  | Observação: As validações abaixo devem ser aplicadas a cada item do CTe (grupo: det) |  |
-| G025 Se estiver informado o grupo de documentos anteriores Obrig. 543 Rej. Rejeição: Chave de CTe duplicada em (infDocAnt): documentos anteriores - Verificar se existe alguma chave de acesso de CTe [chCTe:99999999999999999999999999999999 duplicada nos documentos anteriores. 999999999999] Retornar a chave duplicada e o número do item [nItem:999] |  |  |
-| G026 Se estiver informado o grupo de documentos anteriores Obrig. 944 Rej. Rejeição: CPF/CNPJ base do tomador deve ser (infDocAnt): igual ao CPF/CNPJ base dos CTe relacionados - Rejeitar se o CNPJ base/CPF do tomador for diferente do [chCTe:99999999999999999999999999999999 CNPJ base/CPF do emissor das chaves de acesso dos CTe 999999999999] relacionados no infDocAnt [nItem:999] |  |  |
-| G027 Se estiver informado o grupo de documentos anteriores Obrig. 844 Rej. Rejeição: Chave de acesso do CTe anterior (infDocAnt) para cada um dos CTe´s relacionados: inválida - Validar chave de acesso [chCTe: Retornar a primeira chave inválida e o motivo da rejeição da 99999999999999999999999999999999999999 Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 999999] 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo [Motivo: XXXXXXXXXXXX] diferente de 57, Número zerado, Forma de emissão inválido, [nItem:999] UF inválida ou DV inválido) |  |  |
-| G028 Se informados grupos de informações de documentos Obrig. 945 Rej. Rejeição: Chave de acesso do CTe anterior eletrônicos (infDocAnt) para cada um dos CTe´s muito antiga relacionados: [chCTe: Verificar se o Ano/Mês da chave de acesso são anteriores a 99999999999999999999999999999999999999 6 meses da Data de Autorização do CTe 999999][nItem:999] |  |  |
-| G029 Se estiver informado o grupo de documentos anteriores Facult. 748 Rej. Rejeição: CTe referenciado em documentos (infDocAnt) para cada um dos CTe´s relacionados: anteriores inexistente na base de dados da - Acessar BD CHAVES CTE (Chave: UF, CNPJ/CPF Emit, SEFAZ Modelo, Série, Nro): [chCTe:99999999999999999999999999999999 |  |  |
+| G025 Se estiver informado o grupo de documentos anteriores (infDocAnt): - Verificar se existe alguma chave de acesso de CTe duplicada nos documentos anteriores. Retornar a chave duplicada e o número do item Obrig. 543 Rej. Rejeição: Chave de CTe duplicada em documentos anteriores [chCTe:99999999999999999999999999999999 999999999999] [nItem:999] |  |  |
+| G026 Se estiver informado o grupo de documentos anteriores (infDocAnt): - Rejeitar se o CNPJ base/CPF do tomador for diferente do CNPJ base/CPF do emissor das chaves de acesso dos CTe relacionados no infDocAnt Obrig. 944 Rej. Rejeição: CPF/CNPJ base do tomador deve ser igual ao CPF/CNPJ base dos CTe relacionados [chCTe:99999999999999999999999999999999 999999999999] [nItem:999] |  |  |
+| G027 Se estiver informado o grupo de documentos anteriores (infDocAnt) para cada um dos CTe´s relacionados: - Validar chave de acesso Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57, Número zerado, Forma de emissão inválido, UF inválida ou DV inválido) Obrig. 844 Rej. Rejeição: Chave de acesso do CTe anterior inválida [chCTe: 99999999999999999999999999999999999999 999999] [Motivo: XXXXXXXXXXXX] [nItem:999] |  |  |
+| G028 Se informados grupos de informações de documentos eletrônicos (infDocAnt) para cada um dos CTe´s relacionados: Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe Obrig. 945 Rej. Rejeição: Chave de acesso do CTe anterior muito antiga [chCTe: 99999999999999999999999999999999999999 999999][nItem:999] |  |  |
+| G029 Se estiver informado o grupo de documentos anteriores (infDocAnt) para cada um dos CTe´s relacionados: - Acessar BD CHAVES CTE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): Facult. 748 Rej. Rejeição: CTe referenciado em documentos anteriores inexistente na base de dados da SEFAZ [chCTe:99999999999999999999999999999999 |  |  |
 
 Página 13 / 37
 
@@ -473,47 +492,47 @@ Página 13 / 37
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
-999999999999] [nItem:999]
-
 - Os CTe informados em DocAnt (chCTe) devem existir Observação: Retornar a primeira chave e número do item do CTe anterior inexistente
 
-Facult. 749 Rej. Rejeição: CTe referenciado em documentos anteriores existe com diferença de chave de acesso [chCTe:99999999999999999999999999999999 999999999999] [nItem:999]
+999999999999] [nItem:999]
 
 G030 Se estiver informado o grupo de documentos anteriores (infDocAnt) para cada um dos CTe´s relacionados: -Acessar BD CHAVES CTE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - Os CTe informados em DocAnt (chCTe) não podem existir com diferença de chave de acesso Observação: Retornar a primeira chave e número do item do CTe com chave divergente
 
-Facult. 750 Rej. Rejeição: CTe referenciado em documentos anteriores não pode estar cancelado [chCTe:99999999999999999999999999999999 999999999999] [nItem:999]
+Facult. 749 Rej. Rejeição: CTe referenciado em documentos anteriores existe com diferença de chave de acesso [chCTe:99999999999999999999999999999999 999999999999] [nItem:999]
 
 G031 Se estiver informado o grupo de documentos anteriores (infDocAnt) para cada um dos CTe´s relacionados: -Acessar BD CHAVES CTE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - Os CTe informados em DocAnt (chCTe) não podem estar cancelados Observação: Retornar a primeira chave e número do item do CTe anterior cancelado
 
-Facult. 832 Rej. Rejeição: Município de início e fim de prestação do CTe de subcontratação devem ser iguais ao CTe subcontratado [chCTe:99999999999999999999999999999999 999999999999] [nItem:999]
+Facult. 750 Rej. Rejeição: CTe referenciado em documentos anteriores não pode estar cancelado [chCTe:99999999999999999999999999999999 999999999999] [nItem:999]
 
 G032 Se o tipo de serviço for igual a Subcontratação: - Os CTe informados em DocAnt (chCTe) devem possuir o mesmo código de município de início e fim de prestação do item em que foram relacionados no CTe Simplificado de subcontratação Observação: Retornar a primeira chave e número de item do CTe anterior com situação inválida
 
-Obrig. 946 Rej. Rejeição: Prestação parcial exige informação das notas que foram entregues
+Facult. 832 Rej. Rejeição: Município de início e fim de prestação do CTe de subcontratação devem ser iguais ao CTe subcontratado [chCTe:99999999999999999999999999999999 999999999999] [nItem:999]
 
 G033 Se estiver informado o grupo de documentos anteriores (infDocAnt) para cada um dos CTe´s relacionados: Se tipo da prestação for parcial (tag:tpPrest=2) deve ser informado o grupo de notas fiscais eletrônicas da prestação parcial (grupo infNFeTranspParcial)
 
-Obrig. 947 Rej. Rejeição: Prestação total não permite relacionar notas de prestação parcial
+Obrig. 946 Rej. Rejeição: Prestação parcial exige informação das notas que foram entregues
 
 G034 Se estiver informado o grupo de documentos anteriores (infDocAnt) para cada um dos CTe´s relacionados: Se tipo da prestação for total (tag:tpPrest=1) NÃO DEVE ser informado o grupo de notas fiscais eletrônicas da prestação parcial (grupo infNFeTranspParcial)
 
-Obrig. 948 Rej. Rejeição: NFe duplicada na indicação de prestação parcial [chNFe: 99999999999999999999999999999999999999 999999][nItem:999]
+Obrig. 947 Rej. Rejeição: Prestação total não permite relacionar notas de prestação parcial
 
 G035 Se estiver informado o grupo de documentos anteriores (infDocAnt) e prestação parcial: - Verificar se existe alguma chave de acesso de NFe duplicada na lista de chaves de entrega parcial (independente do item em que aparece) Retornar a chave duplicada e o número do item
 
+Obrig. 948 Rej. Rejeição: NFe duplicada na indicação de prestação parcial [chNFe: 99999999999999999999999999999999999999 999999][nItem:999]
+
+G036 Para cada uma das NFe´s relacionadas na prestação parcial: - Validar chave de acesso Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; 2005 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 55, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido)
+
 Obrig. 949 Rej. Rejeição: Chave de acesso da NFe indicada na prestação parcial inválida [chNFe:99999999999999999999999999999999 999999999999] [Motivo: XXXXXXXXXXXX] [nItem:999]
 
-G036 Para cada uma das NFe´s relacionadas na prestação parcial: - Validar chave de acesso  Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; 2005 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 55, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido)
+G037 Para cada uma das NFe´s relacionadas na prestação parcial Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe
 
-G037 Para cada uma das NFe´s relacionadas na prestação parcial  Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe
-
-Obrig. 950 Rej. Rejeição: Chave de acesso da NFe indicada na prestação parcial muito antiga [chNFe: 99999999999999999999999999999999999999 999999] {nItem:999] G038 Para cada uma das NFe´s relacionadas na prestação parcial: - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe deve existir Retornar a primeira chave de acesso de NFe inexistente.  Exceção: NFe em contingência fica dispensada dessa validação (verificar tpEmis da chave de acesso da NFe)
+Obrig. 950 Rej. Rejeição: Chave de acesso da NFe indicada na prestação parcial muito antiga [chNFe: 99999999999999999999999999999999999999 999999] {nItem:999] G038 Para cada uma das NFe´s relacionadas na prestação parcial: - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe deve existir Retornar a primeira chave de acesso de NFe inexistente. Exceção: NFe em contingência fica dispensada dessa validação (verificar tpEmis da chave de acesso da NFe)
 
 Facult. 951 Rej. Rejeição: NFe indicada na prestação parcial inexistente na base de dados da SEFAZ [chNFe:99999999999999999999999999999999 999999999999] [nItem:999]
 
-Facult. 952 Rej. Rejeição: NFe indicada na prestação parcial com diferença de Chave de Acesso [chNFe:99999999999999999999999999999999 999999999999] [nItem:999]
-
 G039 Para cada uma das NFe´s relacionadas na prestação parcial: - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe não pode existir com diferença de chave de acesso
+
+Facult. 952 Rej. Rejeição: NFe indicada na prestação parcial com diferença de Chave de Acesso [chNFe:99999999999999999999999999999999 999999999999] [nItem:999]
 
 Página 14 / 37
 
@@ -530,35 +549,35 @@ Facult. 953 Rej. Rejeição: NFe indicada na prestação parcial não pode estar
 
 Validações de Valores
 
+G041 Verificar se valor total do serviço não ultrapassa limite de R$ 9.999.999,99 Observação: A SEFAZ poderá aumentar o limite para contribuintes que operam com valores acima desse teto.
+
 Obrig. 650 Rej. Rejeição: Valor total do serviço superior ao limite permitido (R$ 9.999.999,99)
 
-G041 Verificar se valor total do serviço não ultrapassa limite de R$ 9.999.999,99  Observação: A SEFAZ poderá aumentar o limite para contribuintes que operam com valores acima desse teto.
+G042 - Verificar se Valor do ICMS corresponde ao Valor da base de cálculo X Aliquota. Observação: Aplicar a regra de acordo com o grupo de informações de imposto informado (infCte/imp/ICMS). Considerar uma tolerância de R$ 0,01 para mais ou para menos.
 
 Obrig. 675 Rej. Rejeição: Valor do imposto não corresponde à base de cálculo X alíquota
-
-G042 - Verificar se Valor do ICMS corresponde ao Valor da base de cálculo X Aliquota.  Observação: Aplicar a regra de acordo com o grupo de informações de imposto informado (infCte/imp/ICMS). Considerar uma tolerância de R$ 0,01 para mais ou para menos.
 
 G043 Valor total a receber (vTRec) deve ser menor ou igual ao Valor Total da Prestação do Serviço (vTPrest)
 
 Obrig. 531 Rej. Rejeição: Valor a receber deve ser menor ou igual Valor da Prestação Validações do CFOP
 
+G044 Verificar se o CFOP informado pertence a operação de transporte. Observação: Verificar a relação de CFOP válidos no item 12 do MOC Visão Geral
+
 Obrig. 676 Rej. Rejeição: CFOP informado inválido
-
-G044 Verificar se o CFOP informado pertence a operação de transporte.  Observação: Verificar a relação de CFOP válidos no item 12 do MOC Visão Geral
-
-Obrig. 519 Rej. Rejeição: CFOP inválido para operação
 
 G045 Verificar o CFOP informado considerando a seguinte matriz: Se UF de início da prestação = UF de fim de prestação (e UF fim &lt;&gt; EX) CFOP deve iniciar por 5 Se UF de início da prestação &lt;&gt; UF de fim da prestação (e UF fim &lt;&gt; EX) CFOP deve iniciar por 6 Se UF fim de prestação = EX
 
+Obrig. 519 Rej. Rejeição: CFOP inválido para operação
+
 CFOP deve iniciar por 7
+
+G046 Se UF do emitente for diferente da UF de início da prestação e UF de início e fim da prestação forem diferentes de EX: CFOP deve ser igual a 5932 ou 6932 Exceção: regra não será aplicada na hipótese de Regime Especial da NFF
 
 Obrig. 524 Rej. Rejeição: CFOP inválido, informar 5932 ou 6932
 
-G046 Se UF do emitente for diferente da UF de início da prestação e UF de início e fim da prestação forem diferentes de EX: CFOP deve ser igual a 5932 ou 6932  Exceção: regra não será aplicada na hipótese de Regime Especial da NFF
+G047 Se UF do emitente for igual a UF de início da prestação e UF de início e fim da prestação forem diferentes de EX: CFOP não pode ser 5932 ou 6932 Exceção: regra não será aplicada na hipótese de Regime Especial da NFF
 
 Obrig. 954 Rej. Rejeição: CFOP inválido, não informar 5932 ou 6932
-
-G047 Se UF do emitente for igual a UF de início da prestação e UF de início e fim da prestação forem diferentes de EX: CFOP não pode ser 5932 ou 6932  Exceção: regra não será aplicada na hipótese de Regime Especial da NFF
 
 Validações do CTe de Substituição
 
@@ -568,9 +587,9 @@ Obrig. 503 Rej. Rejeição: CTe substituto deve ter tipo de emissão = normal G0
 
 Obrig. 505 Rej. Rejeição: Grupo CTe de Substituição não informado para o CTe de Substituição
 
-Obrig. 847 Rej. Rejeição: Chave de acesso do CTe substituído inválida
+G050 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - Validar chave de acesso do CTe substituído Retornar o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chCTe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX]
 
-G050 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - Validar chave de acesso do CTe substituído  Retornar o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chCTe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX]
+Obrig. 847 Rej. Rejeição: Chave de acesso do CTe substituído inválida
 
 Página 15 / 37
 
@@ -579,13 +598,13 @@ Página 15 / 37
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
-Obrig. 568 Rej. Rejeição: CTe a ser substituído inexistente
-
 G051 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - O CTe substituído deve existir Acesso BD CTE (Chave: UF, CNPJ Emit, Modelo, Série, Nro)
 
-Obrig. 673 Rej. Rejeição: CTe substituído com diferença de Chave de Acesso [chCTe: 9999999999999999999999999999999999999999999 9] [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD]
+Obrig. 568 Rej. Rejeição: CTe a ser substituído inexistente
 
 G052 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - CTe substituído não pode existir com diferença na Chave de Acesso Retornar a chave de acesso já autorizada, o número do protocolo e data de autorização do CTe [chCTe: 99999999999999999999999999999999999999999999] [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD]
+
+Obrig. 673 Rej. Rejeição: CTe substituído com diferença de Chave de Acesso [chCTe: 9999999999999999999999999999999999999999999 9] [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD]
 
 G053 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - O CTe substituído não pode estar cancelado
 
@@ -595,7 +614,7 @@ Obrig. 570 Rej. Rejeição: CTe a ser substituído não pode ter sido substituí
 
 G055 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - O CTe substituído não pode ter sido complementado
 
-Obrig. 659 Rej. Rejeição: CTe substituído não pode ter sido complementado G056 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - O CTe substituído deve possuir evento de Prestação do Serviço em Desacordo em situação autorizado.  Observação: Eventos de Cancelamento do Evento de Prestação em desacordo anulam eventos de Prestação em Descordo
+Obrig. 659 Rej. Rejeição: CTe substituído não pode ter sido complementado G056 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - O CTe substituído deve possuir evento de Prestação do Serviço em Desacordo em situação autorizado. Observação: Eventos de Cancelamento do Evento de Prestação em desacordo anulam eventos de Prestação em Descordo
 
 Obrig. 739 Rej. Rejeição: O CTe substituído deve possuir evento de Prestação do Serviço em Desacordo
 
@@ -605,41 +624,41 @@ Obrig. 955 Rej. Rejeição: CTe a ser substituído deve ter Tipo = 5 (simplifica
 
 Obrig. 510 Rej. Rejeição: CNPJ do emitente do CTe substituto deve ser igual ao informado no CTe substituído
 
-Obrig. 553 Rej. Rejeição: A IE do emitente do CTe substituto deve ser igual ao informado no CTe substituído
-
 G059 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - IE do emitente do CTe substituto deve ser igual ao informado no CTe substituído
 
-Obrig. 559 Rej. Rejeição: A UF de início da prestação deve ser igual ao informado no CTe substituído
+Obrig. 553 Rej. Rejeição: A IE do emitente do CTe substituto deve ser igual ao informado no CTe substituído
 
 G060 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - UF de início da prestação do CTe substituto deve ser igual ao informado no CTe substituído
 
-Obrig. 560 Rej. Rejeição: A UF de fim da prestação deve ser igual ao informado no CTe substituído
+Obrig. 559 Rej. Rejeição: A UF de início da prestação deve ser igual ao informado no CTe substituído
 
 G061 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - UF de fim da prestação do CTe substituto deve ser igual ao informado no CTe substituído
 
+Obrig. 560 Rej. Rejeição: A UF de fim da prestação deve ser igual ao informado no CTe substituído
+
+G062 Se Tipo do CTe= 6 (Substituição do CTe Simplificado) e informado grupo de notas fiscais (infNFe): - Todas NFe transportadas no CTe substituto devem ser as mesmas informadas no CTe substituído Observação: verificar as NFe relacionadas em cada item
+
 Obrig. 734 Rej. Rejeição: As NFe transportadas do CTe substituto devem ser iguais às informadas no CTe substituído
 
-G062 Se Tipo do CTe= 6 (Substituição do CTe Simplificado) e informado grupo de notas fiscais (infNFe): - Todas NFe transportadas no CTe substituto devem ser as mesmas informadas no CTe substituído  Observação: verificar as NFe relacionadas em cada item
+G063 Se Tipo do CTe= 6 (Substituição do CTe Simplificado) e informado grupo de documentos anteriores (infDocAnt): - Todos CTe relacionados no CTe substituto devem ser os mesmos informados no CTe substituído Observação: verificar os CTe relacionados em cada item
 
 Obrig. 956 Rej. Rejeição: Os CTe anteriores relacionados no CTe substituto devem ser iguais aos informados no CTe substituído
 
-G063 Se Tipo do CTe= 6 (Substituição do CTe Simplificado) e informado grupo de documentos anteriores (infDocAnt): - Todos CTe relacionados no CTe substituto devem ser os mesmos informados no CTe substituído  Observação: verificar os CTe relacionados em cada item
+G064 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - O CTe substituído deve ser do mesmo tipo de serviço do CTe substituto
 
 Obrig. 834 Rej. Rejeição: O tipo de serviço do CTe de substituição deve ser igual ao CTe substituído
 
-G064 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - O CTe substituído deve ser do mesmo tipo de serviço do CTe substituto
+G065 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - A autorização do CTe de substituição deve ocorrer em até 60 dias, ou outro limite conforme critério definido pela SEFAZ (a SEFAZ Virtual deve considerar a hora local do emissor para a validação) da data de autorização do CTe objeto substituição
 
 Obrig. 563
 
 Rej. Rejeição: A substituição de um CTe deve ocorrer no prazo máximo de 60 dias contados da data de autorização do CTe objeto de Substituição
 
-G065 Se Tipo do CTe= 6 (Substituição do CTe Simplificado): - A autorização do CTe de substituição deve ocorrer em até 60 dias, ou outro limite conforme critério definido pela SEFAZ (a SEFAZ Virtual deve considerar a hora local do emissor para a validação) da data de autorização do CTe objeto substituição
-
 Validações da Alteração de Tomador
 
-Obrig. 738 Rej. Rejeição: A indicação do tomador do CTe de substituição deve ser igual à do CTe substituído
+G066 Se Tipo do CTe= 6 (Substituição do CTe Simplificado) sem informar indicador de alteração de tomador &lt;indAlteraToma&gt;: - A marcação do tomador do CTe substituto deve ser igual a informada no CTe substituído
 
-G066 Se Tipo do CTe= 6 (Substituição do CTe Simplificado) sem informar indicador de alteração de tomador &lt;indAlteraToma&gt;:  - A marcação do tomador do CTe substituto deve ser igual a informada no CTe substituído
+Obrig. 738 Rej. Rejeição: A indicação do tomador do CTe de substituição deve ser igual à do CTe substituído
 
 Página 16 / 37
 
@@ -648,53 +667,53 @@ Página 16 / 37
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
-Obrig. 742 Rej. Rejeição: Tomador do CTe substituto igual ao informado no CTe substituído para operação de alteração de tomador
-
 G067 Se Tipo do CTe= 6 (Substituição do CTe Simplificado), informado indicador de alteração de tomador &lt;indAlteraToma&gt;: - O tomador indicado no CTe substituto deve ser diferente do indicado no CTe substituído
+
+Obrig. 742 Rej. Rejeição: Tomador do CTe substituto igual ao informado no CTe substituído para operação de alteração de tomador
 
 Validações da Data de Emissão
 
-Obrig. 212 Rej. Rejeição Data de emissão CTe posterior a data de recebimento
-
 G068 Data/Hora de Emissão posterior à Data/Hora de Recebimento (A SEFAZ Virtual deve considerar a hora local do emissor para a validação). A SEFAZ deve tolerar uma diferença máxima de 5 minutos quando a data/hora de emissão for maior que a data de recebimento, em função da sincronização de horário de servidores.
 
-Obrig. 228 Rej. Rejeição: Data de Emissão muito atrasada
+Obrig. 212 Rej. Rejeição Data de emissão CTe posterior a data de recebimento
 
 G069 Se tipo de emissão for diferente de EPEC (tpEmis=4): Data-Hora de Emissão com atraso superior a 168 horas em relação ao horário de recepção na SEFAZ Autorizadora.
 
+Obrig. 228 Rej. Rejeição: Data de Emissão muito atrasada
+
 Validações do Emitente
+
+G070 Validar CNPJ Emitente (dígito controle, zeros ou nulo) Exceção: O CNPJ não será informado se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3), em seu lugar será informado o CPF do TAC
 
 Obrig. 207 Rej. Rejeição: CNPJ do emitente inválido
 
-G070 Validar CNPJ Emitente (dígito controle, zeros ou nulo)  Exceção: O CNPJ não será informado se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3), em seu lugar será informado o CPF do TAC
+G071 IE Emitente deve ser informada (zeros ou nulo) Exceção: A IE não será informada se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3) Exceção 2: Se CTe gerado por PAA (grupo: infPAA) a IE do Emitente é opcional (Contribuinte não inscrito na UF)
 
 Obrig. 229 Rej. Rejeição: IE do emitente não informada
 
-G071 IE Emitente deve ser informada (zeros ou nulo)  Exceção: A IE não será informada se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3)  Exceção 2: Se CTe gerado por PAA (grupo: infPAA) a IE do Emitente é opcional (Contribuinte não inscrito na UF)
+G072 Se informada IE do emitente (tpEmis diferente de 3): Validar IE Emitente (erro no dígito de controle) Obs.: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE, se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador.
 
 Obrig. 209 Rej. Rejeição: IE do emitente inválida
 
-G072 Se informada IE do emitente (tpEmis diferente de 3): Validar IE Emitente (erro no dígito de controle) Obs.: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE, se necessário.  Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador.
+G073 Validar IE do Substituto Tributário, quando esta for informada (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE, se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador Exemplo:A validação dessa IE deverá levar em consideração da UF do tomador do CTe
 
 Obrig. 614 Rej. Rejeição: IE do Substituto Tributário inválida
 
-G073 Validar IE do Substituto Tributário, quando esta for informada (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE, se necessário.  Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador Exemplo:A validação dessa IE deverá levar em consideração da UF do tomador do CTe
+G074 Se informada IE do emitente (tpEmis diferente de 3): Acessar Cadastro de Emitentes (Chave: UF, IE): - IE emitente não cadastrada
 
 Facult. 230 Rej. Rejeição: IE do emitente não cadastrada
 
-G074 Se informada IE do emitente (tpEmis diferente de 3): Acessar Cadastro de Emitentes (Chave: UF, IE): - IE emitente não cadastrada
+G075 Se informada IE do emitente (tpEmis diferente de 3): - IE Emitente deve estar vinculada ao CNPJ (tratar Regime Especial de IE única)
 
 Obrig. 231 Rej. Rejeição: IE do emitente não vinculada ao CNPJ
 
-G075 Se informada IE do emitente (tpEmis diferente de 3): - IE Emitente deve estar vinculada ao CNPJ (tratar Regime Especial de IE única)
+G076 Se informada IE do emitente (tpEmis diferente de 3): - Emitente deve estar habilitado na base de dados para emissão do CTe Observação: IE em situação irregular perante o fisco deve rejeitar por esta regra
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do CTe
 
-G076 Se informada IE do emitente (tpEmis diferente de 3): - Emitente deve estar habilitado na base de dados para emissão do CTe Observação: IE em situação irregular perante o fisco deve rejeitar por esta regra
+G077 Se informada IE do emitente (tpEmis diferente de 3): - IE emitente deve estar autorizada a emitir CTe para o modal de transporte informado
 
 Obrig. 585 Rej. Rejeição: IE Emitente não autorizada a emitir CTe para o modal informado
-
-G077 Se informada IE do emitente (tpEmis diferente de 3): - IE emitente deve estar autorizada a emitir CTe para o modal de transporte informado
 
 G081 Município do Emitente diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica
 
@@ -709,25 +728,25 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 | o código da UF é compatível com a sigla da UF informada) Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |
 | --- | --- | --- |
-| G082 Código do Município Emitente inexistente (Tabela Obrig. 713 Rej. Rejeição: Município do Emitente inexistente Municípios do IBGE) |  |  |
+| G082 Código do Município Emitente inexistente (Tabela Municípios do IBGE) Obrig. 713 Rej. Rejeição: Município do Emitente inexistente |  |  |
 |  | (*1) Validação possível na operação interestadual ou no ambiente da SEFAZ Virtual utilizando o CCC-Cadastro Centralizado de Contribuintes. |  |
 | Validações do Tomador |  |  |
-| G083 Se CNPJ Tomador informado: Obrig. 444 Rej. Rejeição: CNPJ do tomador inválido - Validar CNPJ do Tomador (dígito de controle, zeros) |  |  |
-| G084 Se CPF Tomador informado: Obrig. 445 Rej. Rejeição: CPF do tomador inválido - Validar CPF do Tomador (dígito de controle, zeros) |  |  |
-| G085 Se Tomador informado: Obrig. 447 Rej. Rejeição: Código de Município diverge da UF de - Município deve pertencer à UF (verificar se as 2 posições localização tomador da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) |  |  |
-| G086 Se Tomador informado: Obrig. 536 Rej. Rejeição: Município do Tomador inexistente - Código do Município deve existir (Tabela Municípios do IBGE) |  |  |
-| G087 Se IE Tomador informado: Obrig. 448 Rej. Rejeição: IE do tomador inválida - Validar IE do Tomador (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. |  |  |
-| G088 Se IE Tomador informada: Facult. 489 Rej. Rejeição: IE do tomador não cadastrada Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) - IE deve estar cadastrada |  |  |
-| G089 Se e IE e CNPJ Tomador informados: Facult. 490 Rej. Rejeição: IE do tomador não vinculada ao CNPJ Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) - IE deve estar vinculada ao CNPJ |  |  |
-| G090 Se e IE Tomador = “ISENTO” ou não informada Facult. 719 Rej. Rejeição: IE do Tomador não informada Acessar Cadastro de Contribuinte da UF (*1) - Tomador possui IE ativa na UF |  |  |
-| G091 Se Inscr. SUFRAMA do Tomador informada: Obrig. 235 Rej. Rejeição: Inscrição SUFRAMA inválida - Verificar dígito controle da Inscr. SUFRAMA |  |  |
-| G092 Se Inscr. SUFRAMA informada: Obrig. 251 Rej. Rejeição: UF/Município destinatário não - Verificar UF tomador = AC-Acre, ou AM-Amazonas, ou pertence a SUFRAMA RO-Rondônia, ou RR-Roraima, ou AP-Amapá (só para municípios 1600303-Macapá e 1600600-Santana) |  |  |
+| G083 Se CNPJ Tomador informado: - Validar CNPJ do Tomador (dígito de controle, zeros) Obrig. 444 Rej. Rejeição: CNPJ do tomador inválido |  |  |
+| G084 Se CPF Tomador informado: - Validar CPF do Tomador (dígito de controle, zeros) Obrig. 445 Rej. Rejeição: CPF do tomador inválido |  |  |
+| G085 Se Tomador informado: - Município deve pertencer à UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) Obrig. 447 Rej. Rejeição: Código de Município diverge da UF de localização tomador |  |  |
+| G086 Se Tomador informado: - Código do Município deve existir (Tabela Municípios do IBGE) Obrig. 536 Rej. Rejeição: Município do Tomador inexistente |  |  |
+| G087 Se IE Tomador informado: - Validar IE do Tomador (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. Obrig. 448 Rej. Rejeição: IE do tomador inválida |  |  |
+| G088 Se IE Tomador informada: Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) - IE deve estar cadastrada Facult. 489 Rej. Rejeição: IE do tomador não cadastrada |  |  |
+| G089 Se e IE e CNPJ Tomador informados: Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) - IE deve estar vinculada ao CNPJ Facult. 490 Rej. Rejeição: IE do tomador não vinculada ao CNPJ |  |  |
+| G090 Se e IE Tomador = “ISENTO” ou não informada Acessar Cadastro de Contribuinte da UF (*1) - Tomador possui IE ativa na UF Facult. 719 Rej. Rejeição: IE do Tomador não informada |  |  |
+| G091 Se Inscr. SUFRAMA do Tomador informada: - Verificar dígito controle da Inscr. SUFRAMA Obrig. 235 Rej. Rejeição: Inscrição SUFRAMA inválida |  |  |
+| G092 Se Inscr. SUFRAMA informada: - Verificar UF tomador = AC-Acre, ou AM-Amazonas, ou RO-Rondônia, ou RR-Roraima, ou AP-Amapá (só para municípios 1600303-Macapá e 1600600-Santana) Obrig. 251 Rej. Rejeição: UF/Município destinatário não pertence a SUFRAMA |  |  |
 |  | (*1) Validação possível na operação interestadual ou no ambiente da SEFAZ Virtual utilizando o CCC-Cadastro Centralizado de Contribuintes |  |
 |  | Não deve ser validado para CTe com tipo de emissão EPEC |  |
 | Validações Banco de Dados CTe |  |  |
-| G093 Acessar BD CTE (Chave: UF, CNPJ/CPF Emit, Modelo, Obrig. 539 Rej. Rejeição: Duplicidade de CTe, com diferença na Série, Nro): Chave de Acesso - Verificar Duplicidade de CTe com diferença na Chave de [chCTe: Acesso (Campo de Código Numérico difere) [99999999999999999999999999999999999999 Retornar a chave de acesso já autorizada, o número do 99999] protocolo e data de autorização [nProt:999999999999999][dhAut: AAAA-MM- [chCTe: DDTHH:MM:SS TZD] 99999999999999999999999999999999999999999999] [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD] |  |  |
-| G094 Acessar BD CTE (Chave: UF, CNPJ/CPF Emit, Modelo, Obrig. 204 Rej. Rejeição: Duplicidade de CTe Série, Nro): [nProt:999999999999999][dhAut: AAAA-MM- - Verificar Duplicidade de CTe DDTHH:MM:SS TZD] Retornar Protocolo e data de autorização. [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e |  |  |
-| G095 - Verificar se CTe está cancelado Obrig. 218 Rej. Rejeição: CTe já está cancelado na base de Retornar Protocolo e data de autorização do evento de dados da SEFAZ cancelamento. [nProt:999999999999999][dhCanc: AAAA-MM- [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. DDTHH:MM:SS TZD] |  |  |
+| G093 Acessar BD CTE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - Verificar Duplicidade de CTe com diferença na Chave de Acesso (Campo de Código Numérico difere) Retornar a chave de acesso já autorizada, o número do protocolo e data de autorização [chCTe: 99999999999999999999999999999999999999999999] [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD] Obrig. 539 Rej. Rejeição: Duplicidade de CTe, com diferença na Chave de Acesso [chCTe: [99999999999999999999999999999999999999 99999] [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD] |  |  |
+| G094 Acessar BD CTE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - Verificar Duplicidade de CTe Retornar Protocolo e data de autorização. [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD]. Observação: Esta validação leva em consideração o ambiente de autorização do DF-e Obrig. 204 Rej. Rejeição: Duplicidade de CTe [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD] |  |  |
+| G095 - Verificar se CTe está cancelado Retornar Protocolo e data de autorização do evento de cancelamento. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD] Obrig. 218 Rej. Rejeição: CTe já está cancelado na base de dados da SEFAZ [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |
 
 Página 18 / 37
 
@@ -738,22 +757,22 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 | Validações do Início e Fim da Prestação |  |  |
 | --- | --- | --- |
-| G096 Município de envio do CTe diverge da UF (verificar se as 2 Obrig. 493 Rej. Rejeição: Código de Município diverge da UF de posições da esquerda do código de município que identifica envio o código da UF estão de acordo com a sigla da UF informada) |  |  |
-| G097 Código do Município de envio do CTe inexistente (Tabela Obrig. 537 Rej. Rejeição: Município de Envio inexistente Municípios do IBGE) |  |  |
-| G098 Município de início da prestação diverge da UF (verificar se Obrig. 456 Rej. Rejeição: Código de Município diverge da UF de as 2 posições da esquerda do código de município que início da prestação identifica o código da UF estão de acordo com a sigla da UF [nItem: 999] informada) Observação: Essa validação deve ser aplicada a cada item informado no grupo det. Retornar o número do item que ocorreu a rejeição. |  |  |
-| G099 Código do Município de início da prestação inexistente Obrig. 541 Rej. Rejeição: Município de início da prestação (Tabela Municípios do IBGE) inexistente Observação: Essa validação deve ser aplicada a cada item [nItem: 999] informado no grupo det. Retornar o número do item que ocorreu a rejeição. |  |  |
-| G100 Município de término da prestação diverge da UF (verificar Obrig. 414 Rej. Rejeição: Código de Município diverge da UF de se as 2 posições da esquerda do código de município que término da prestação identifica o código da UF estão de acordo com a sigla da UF [nItem: 999] informada) Observação: Essa validação deve ser aplicada a cada item informado no grupo det. Retornar o número do item que ocorreu a rejeição. |  |  |
-| G101 Código do Município de término da prestação inexistente Obrig. 542 Rej. Rejeição: Município de término da prestação (Tabela Municípios do IBGE) inexistente Observação: Essa validação deve ser aplicada a cada item [nItem: 999] informado no grupo det. Retornar o número do item que ocorreu a rejeição. |  |  |
+| G096 Município de envio do CTe diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) Obrig. 493 Rej. Rejeição: Código de Município diverge da UF de envio |  |  |
+| G097 Código do Município de envio do CTe inexistente (Tabela Municípios do IBGE) Obrig. 537 Rej. Rejeição: Município de Envio inexistente |  |  |
+| G098 Município de início da prestação diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) Observação: Essa validação deve ser aplicada a cada item informado no grupo det. Retornar o número do item que ocorreu a rejeição. Obrig. 456 Rej. Rejeição: Código de Município diverge da UF de início da prestação [nItem: 999] |  |  |
+| G099 Código do Município de início da prestação inexistente (Tabela Municípios do IBGE) Observação: Essa validação deve ser aplicada a cada item informado no grupo det. Retornar o número do item que ocorreu a rejeição. Obrig. 541 Rej. Rejeição: Município de início da prestação inexistente [nItem: 999] |  |  |
+| G100 Município de término da prestação diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) Observação: Essa validação deve ser aplicada a cada item informado no grupo det. Retornar o número do item que ocorreu a rejeição. Obrig. 414 Rej. Rejeição: Código de Município diverge da UF de término da prestação [nItem: 999] |  |  |
+| G101 Código do Município de término da prestação inexistente (Tabela Municípios do IBGE) Observação: Essa validação deve ser aplicada a cada item informado no grupo det. Retornar o número do item que ocorreu a rejeição. Obrig. 542 Rej. Rejeição: Município de término da prestação inexistente [nItem: 999] |  |  |
 |  | Validações do EPEC |  |
-| G102 Rejeitar se forma de emissão do CTe for 4 (EPEC) e Tipo de Obrig. 957 Rej. Rejeição: CTe EPEC deve ser do tipo CTe DIFERENTE de Simplificado Simplificado |  |  |
-| G103 Se forma de emissão do CTe for diferente de 4 (EPEC): Obrig. 640 Rej. Rejeição: Tipo de emissão do CTe difere de Acessar BD CTe-EVENTOS (Chave: UF, CNPJ Emit, EPEC com EPEC autorizado na SVC-XX para Modelo, Série, Nro obtidos na chave de acesso dos eventos este documento. registrados). - Verificar se existe EPEC para a chave natural do CTe Observação: Concatenar a chave de acesso do CTe da EPEC na resposta |  |  |
-| G104 Se forma de emissão do CTe for 4 (EPEC): Obrig. 641 Rej. Rejeição: O evento prévio deste CTe não foi Acessar BD CTe-EVENTOS pela chave de acesso: autorizado na SVC ou ainda não foi - Verificar se existe Evento EPEC autorizado na SVC-[XX]. sincronizado. [OBS: Em caso de atraso na sincronização, Observação: O processo de sincronização entre as SEFAZ favor aguardar alguns instantes para nova poderá sofrer algum atraso. Em caso de receber essa tentativa de transmissão] rejeição, a empresa emitente deverá tentar a transmissão do CTe até que o EPEC esteja sincronizado com a SEFAZ Autorizadora. |  |  |
-| G105 Se forma de emissão do CTe for 4 (EPEC): Obrig. 642 Rej. Rejeição: Os valores de ICMS, ICMS ST, - Valor de ICMS, Valor de ICMS ST, Valor da Prestação e Prestação e Total da Carga do CTe devem ser Valor Total da Carga do CTe devem ser iguais aos iguais aos informados no EPEC. informados no evento prévio. |  |  |
-| G106 Se forma de emissão do CTe for 4 (EPEC): Obrig. 643 Rej. Rejeição: As informações do tomador de serviço - Tipo do Tomador do Serviço, CNPJ/CPF do Tomador e IE do CTe devem ser iguais as informadas no do tomador do CTe devem ser iguais aos informados no EPEC evento prévio. |  |  |
-| G107 Se forma de emissão do CTe for 4 (EPEC): Obrig. 644 Rej. Rejeição: A informação do modal do CTe deve - Modal do CTe deve ser igual ao informado no evento ser igual a informada no EPEC prévio. |  |  |
-| G108 Se forma de emissão do CTe for 4 (EPEC): Obrig. 645 Rej. Rejeição: A UF de início e fim de prestação do - UF de início e UF de fim de prestação do CTe devem ser CTe devem ser iguais as informadas no EPEC. iguais aos informados no evento prévio. |  |  |
-| G109 Se forma de emissão do CTe for 4 (EPEC): Obrig. 697 Rej. Rejeição: CTe com emissão anterior ao evento - Data de emissão do CTe deve ser menor ou igual a data prévio (EPEC) de autorização do evento prévio |  |  |
-| G110 Se forma de emissão do CTe for 4 (EPEC): Obrig. 756 Rej. Rejeição: Data de emissão do CTe deve ser - Data de emissão do CTe deve ser igual a data de emissão igual à data de emissão da EPEC do evento prévio |  |  |
+| G102 Rejeitar se forma de emissão do CTe for 4 (EPEC) e Tipo de CTe DIFERENTE de Simplificado Obrig. 957 Rej. Rejeição: CTe EPEC deve ser do tipo Simplificado |  |  |
+| G103 Se forma de emissão do CTe for diferente de 4 (EPEC): Acessar BD CTe-EVENTOS (Chave: UF, CNPJ Emit, Modelo, Série, Nro obtidos na chave de acesso dos eventos registrados). - Verificar se existe EPEC para a chave natural do CTe Observação: Concatenar a chave de acesso do CTe da EPEC na resposta Obrig. 640 Rej. Rejeição: Tipo de emissão do CTe difere de EPEC com EPEC autorizado na SVC-XX para este documento. |  |  |
+| G104 Se forma de emissão do CTe for 4 (EPEC): Acessar BD CTe-EVENTOS pela chave de acesso: - Verificar se existe Evento EPEC autorizado na SVC-[XX]. Observação: O processo de sincronização entre as SEFAZ poderá sofrer algum atraso. Em caso de receber essa rejeição, a empresa emitente deverá tentar a transmissão do CTe até que o EPEC esteja sincronizado com a SEFAZ Autorizadora. Obrig. 641 Rej. Rejeição: O evento prévio deste CTe não foi autorizado na SVC ou ainda não foi sincronizado. [OBS: Em caso de atraso na sincronização, favor aguardar alguns instantes para nova tentativa de transmissão] |  |  |
+| G105 Se forma de emissão do CTe for 4 (EPEC): - Valor de ICMS, Valor de ICMS ST, Valor da Prestação e Valor Total da Carga do CTe devem ser iguais aos informados no evento prévio. Obrig. 642 Rej. Rejeição: Os valores de ICMS, ICMS ST, Prestação e Total da Carga do CTe devem ser iguais aos informados no EPEC. |  |  |
+| G106 Se forma de emissão do CTe for 4 (EPEC): - Tipo do Tomador do Serviço, CNPJ/CPF do Tomador e IE do tomador do CTe devem ser iguais aos informados no evento prévio. Obrig. 643 Rej. Rejeição: As informações do tomador de serviço do CTe devem ser iguais as informadas no EPEC |  |  |
+| G107 Se forma de emissão do CTe for 4 (EPEC): - Modal do CTe deve ser igual ao informado no evento prévio. Obrig. 644 Rej. Rejeição: A informação do modal do CTe deve ser igual a informada no EPEC |  |  |
+| G108 Se forma de emissão do CTe for 4 (EPEC): - UF de início e UF de fim de prestação do CTe devem ser iguais aos informados no evento prévio. Obrig. 645 Rej. Rejeição: A UF de início e fim de prestação do CTe devem ser iguais as informadas no EPEC. |  |  |
+| G109 Se forma de emissão do CTe for 4 (EPEC): - Data de emissão do CTe deve ser menor ou igual a data de autorização do evento prévio Obrig. 697 Rej. Rejeição: CTe com emissão anterior ao evento prévio (EPEC) |  |  |
+| G110 Se forma de emissão do CTe for 4 (EPEC): - Data de emissão do CTe deve ser igual a data de emissão do evento prévio Obrig. 756 Rej. Rejeição: Data de emissão do CTe deve ser igual à data de emissão da EPEC |  |  |
 
 Página 19 / 37
 
@@ -770,17 +789,17 @@ Obrig. 699 Rej. Rejeição: CNPJ autorizado para download inválido G112 Se info
 
 Obrig. 700 Rej. Rejeição: CPF autorizado para download inválido
 
-Obrig. 715 Rej. Rejeição: Documento autorizado ao XML duplicado no CTe
-
 G113 Se informada autorização download XML: - Verificar se existe duplicidade de CPF/CNPJ informado no CTe
+
+Obrig. 715 Rej. Rejeição: Documento autorizado ao XML duplicado no CTe
 
 G114 Verificar se CNPJ/CPF informado já não existe declarado como um dos atores do CTe
 
 Obrig. 828 Rej. Rejeição: CNPJ/CPF autorizado já declarado no CTe (remet/dest/exped/receb/tom) Validações do Responsável Técnico
 
-Facul. 867 Rej. Rejeição: Obrigatória as informações do responsável técnico
-
 G115 Não informado o grupo de informações do responsável técnico Observação: Implementação à critério da UF
+
+Facul. 867 Rej. Rejeição: Obrigatória as informações do responsável técnico
 
 G116 Se informado grupo do responsável técnico (infRespTec): - Validar CNPJ (dígito controle, zeros ou nulo).
 
@@ -808,11 +827,11 @@ prazo distinto e superior da data de entrada em produção deste MOC.
 
 Validações da NFF
 
-Obrig. 902 Rej. Rejeição: Grupo de informações do pedido de emissão da NFF deve ser preenchido apenas para forma de emissão NFF527
-
 G123 Se a forma de emissão do CTe (tpEmis) for diferente de Regime Especial da Nota Fiscal Fácil (3): - O grupo de informações do pedido da NFF (infSolicNFF) não pode estar preenchido
 
-2.3.1 Final do Processamento do CTe  A validação do CTe poderá resultar em:
+Obrig. 902 Rej. Rejeição: Grupo de informações do pedido de emissão da NFF deve ser preenchido apenas para forma de emissão NFF527
+
+2.3.1 Final do Processamento do CTe A validação do CTe poderá resultar em:
 
  Rejeição – O CTe será descartado, não sendo armazenado no Banco de Dados podendo ser
 
@@ -837,40 +856,40 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 3 Layout CTe Simplificado
 
-| # | Campo |  |  | Nível | Descrição | Ele | Tipo | Ocorr. | Tamanho | Domínio | Exp.Reg. | Observações |
+| # | Campo |  |  |  | NívelDescrição |  |  |  |  | EleTipoOcorr.TamanhoDomínioExp.Reg.Observações |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | infCte |  |  | 0 | Informações do CT-e | G |  | 1 - 1 |  |  |  |  |
 | 2 | versao |  |  | 1 | Versão do leiaute | A | C | 1 - 1 |  |  | ER57 | Ex: "4.00" |
-| 3 | Id | Id |  | 1 | Identificador da tag a ser | A | C | 1 - 1 | 47 |  | ER45 | Informar a chave de acesso do CT-e e precedida do literal |
+| 3 |  | Id |  | 1 | Identificador da tag a ser | A | C | 1 - 1 | 47 |  | ER45 | Informar a chave de acesso do CT-e e precedida do literal |
 |  |  |  |  |  | assinada |  |  |  |  |  |  | "CTe" |
 | 4 | ide |  |  | 1 | Identificação do CT-e | G |  | 1 - 1 |  |  |  |  |
-| 5 | cUF |  | cUF | 2 | Código da UF do emitente do CT- | E | N | 1 - 1 | 2 | D2 |  | Utilizar a Tabela do IBGE. |
+| 5 |  |  | cUF | 2 | Código da UF do emitente do CT- | E | N | 1 - 1 | 2 | D2 |  | Utilizar a Tabela do IBGE. |
 |  |  |  |  |  | e. |  |  |  |  |  |  |  |
-| 6 | cCT |  | cCT | 2 | Código numérico que compõe a | E | C | 1 - 1 | 8 |  | ER41 | Número aleatório gerado pelo emitente para cada CT-e, |
+| 6 |  |  | cCT | 2 | Código numérico que compõe a | E | C | 1 - 1 | 8 |  | ER41 | Número aleatório gerado pelo emitente para cada CT-e, |
 |  |  |  |  |  | Chave de Acesso. |  |  |  |  |  |  | com o objetivo de evitar acessos indevidos ao documento. |
-| 7 | CFOP |  | CFOP | 2 | Código Fiscal de Operações e | E | C | 1 - 1 | 4 |  | ER52 |  |
+| 7 |  |  | CFOP | 2 | Código Fiscal de Operações e | E | C | 1 - 1 | 4 |  | ER52 |  |
 |  |  |  |  |  | Prestações |  |  |  |  |  |  |  |
 | 8 | natOp |  |  | 2 | Natureza da Operação | E | C | 1 - 1 | 1 - 60 |  | ER36 |  |
-| 9 | mod |  | mod | 2 | Modelo do documento fiscal | E | N | 1 - 1 | 2 | D7 |  | Utilizar o código 57 para identificação do CT-e, emitido em |
+| 9 |  |  | mod | 2 | Modelo do documento fiscal | E | N | 1 - 1 | 2 | D7 |  | Utilizar o código 57 para identificação do CT-e, emitido em |
 |  |  |  |  |  |  |  |  |  |  |  |  | substituição aos modelos de conhecimentos em papel. |
 | 10 | serie |  |  | 2 | Série do CT-e | E | C | 1 - 1 | 1 - 3 |  | ER34 | Preencher com "0" no caso de série única |
 | 11 | nCT |  |  | 2 | Número do CT-e | E | C | 1 - 1 | 1 - 9 |  | ER32 |  |
 | 12 | dhEmi |  |  | 2 | Data e hora de emissão do CT-e | E | C | 1 - 1 | 21 |  | ER1 | Formato AAAA-MM-DDTHH:MM:DD TZD |
 | 13 | tpImp |  |  | 2 | Formato de impressão do DACTE | E | N | 1 - 1 | 1 | D1 |  | Preencher com: 1 - Retrato; 2 - Paisagem. |
-| 14 | tpEmis |  | tpEmis | 2 | Forma de emissão do CT-e | E | N | 1 - 1 | 1 | D19 |  | Preencher com: |
+| 14 |  |  | tpEmis | 2 | Forma de emissão do CT-e | E | N | 1 - 1 | 1 | D19 |  | Preencher com: |
 |  |  |  |  |  |  |  |  |  |  |  |  | 1 - Normal; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 3 - Regime Especial NFF; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 4 - EPEC pela SVC; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 7 - Autorização pela SVC-RS; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 8 - Autorização pela SVC-SP |
-| 15 | cDV |  | cDV | 2 | Digito Verificador da chave de | E | C | 1 - 1 | 1 |  | ER42 | Informar o dígito de controle da chave de acesso do CT-e, |
+| 15 |  |  | cDV | 2 | Digito Verificador da chave de | E | C | 1 - 1 | 1 |  | ER42 | Informar o dígito de controle da chave de acesso do CT-e, |
 |  |  |  |  |  | acesso do CT-e |  |  |  |  |  |  | que deve ser calculado com a aplicação do algoritmo |
 |  |  |  |  |  |  |  |  |  |  |  |  | módulo 11 (base 2,9) da chave de acesso. |
 | 16 | tpAmb |  |  | 2 | Tipo do Ambiente | E | N | 1 - 1 | 1 | D1 |  | Preencher com:1 - Produção; 2 - Homologação. |
-| 17 | tpCTe |  | tpCTe | 2 | Tipo do CTe simplificado | E | N | 1 - 1 | 1 | D31 |  | Preencher com: |
+| 17 |  |  | tpCTe | 2 | Tipo do CTe simplificado | E | N | 1 - 1 | 1 | D31 |  | Preencher com: |
 |  |  |  |  |  |  |  |  |  |  |  |  | 5 - CTe Simplificado |
 |  |  |  |  |  |  |  |  |  |  |  |  | 6 - Substituição CTe Simplificado |
-| 18 | procEmi |  | procEmi | 2 | Identificador do processo de | E | N | 1 - 1 | 1 | D45 |  | Preencher com: |
+| 18 |  |  | procEmi | 2 | Identificador do processo de | E | N | 1 - 1 | 1 | D45 |  | Preencher com: |
 |  |  |  |  |  | emissão do CT-e |  |  |  |  |  |  | 0 - emissão de CT-e com aplicativo do contribuinte; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 3- emissão CT-e pelo contribuinte com aplicativo fornecido |
 |  |  |  |  |  |  |  |  |  |  |  |  | pelo SEBRAE. |
@@ -884,43 +903,43 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 | 19 | verProc |  |  |  | 2 | Versão do processo de emissão | E | C | 1 - 1 | 1 - 20 |  | ER36 | Informar a versão do aplicativo emissor de CT-e. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 20 | cMunEnv |  | cMunEnv |  | 2 | Código do Município de envio do | E | C | 1 - 1 | 7 |  | ER3 | Utilizar a tabela do IBGE. Informar 9999999 para as |
+| 20 |  |  | cMunEnv |  | 2 | Código do Município de envio do | E | C | 1 - 1 | 7 |  | ER3 | Utilizar a tabela do IBGE. Informar 9999999 para as |
 |  |  |  |  |  |  | CT-e (de onde o documento foi |  |  |  |  |  |  | operações com o exterior. |
 |  |  |  |  |  |  | transmitido) |  |  |  |  |  |  |  |
-| 21 | xMunEnv |  | xMunEnv |  | 2 | Nome do Município de envio do | E | C | 1 - 1 | 2 - 60 |  | ER36 | Informar País/Município para as operações com o exterior. |
+| 21 |  |  | xMunEnv |  | 2 | Nome do Município de envio do | E | C | 1 - 1 | 2 - 60 |  | ER36 | Informar País/Município para as operações com o exterior. |
 |  |  |  |  |  |  | CT-e (de onde o documento foi |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | transmitido) |  |  |  |  |  |  |  |
-| 22 | UFEnv |  | UFEnv |  | 2 | Sigla da UF de envio do CT-e (de | E | C | 1 - 1 | 2 | D11 |  | Informar 'EX' para operações com o exterior. |
+| 22 |  |  | UFEnv |  | 2 | Sigla da UF de envio do CT-e (de | E | C | 1 - 1 | 2 | D11 |  | Informar 'EX' para operações com o exterior. |
 |  |  |  |  |  |  | onde o documento foi transmitido) |  |  |  |  |  |  |  |
-| 23 | modal |  | modal |  | 2 | Modal | E | N | 1 - 1 | 2 | D44 |  | Preencher com: |
+| 23 |  |  | modal |  | 2 | Modal | E | N | 1 - 1 | 2 | D44 |  | Preencher com: |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 01-Rodoviário |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 02 -Aéreo |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 03-Aquaviário |
-| 24 | tpServ |  | tpServ |  | 2 | Tipo do Serviço | E | N | 1 - 1 | 1 | D20 |  | Preencher com: |
+| 24 |  |  | tpServ |  | 2 | Tipo do Serviço | E | N | 1 - 1 | 1 | D20 |  | Preencher com: |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 - Normal; |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 - Subcontratação; |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 - Redespacho; |
 | 25 | UFIni |  |  |  | 2 | UF do início da prestação | E | C | 1 - 1 | 2 | D11 |  | Informar 'EX' para operações com o exterior. |
 | 26 | UFFim |  |  |  | 2 | UF do término da prestação | E | C | 1 - 1 | 2 | D11 |  | Informar 'EX' para operações com o exterior. |
-| 27 | retira |  | retira |  | 2 | Indicador se o Recebedor retira | E | N | 1 - 1 | 1 | D18 |  | Preencher com: 0 - sim; 1 - não |
+| 27 |  |  | retira |  | 2 | Indicador se o Recebedor retira | E | N | 1 - 1 | 1 | D18 |  | Preencher com: 0 - sim; 1 - não |
 |  |  |  |  |  |  | no Aeroporto, Filial, Porto ou |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Estação de Destino? |  |  |  |  |  |  |  |
 | 28 | xDetRetira |  |  |  | 2 | Detalhes do retira | E | C | 0 - 1 | 1 - 160 |  | ER36 |  |
 | # | --- x --- |  |  |  | 2 | Sequência XML | - | - | 0 - 1 |  |  |  |  |
-| 30 | dhCont |  | dhCont |  | 2 | Data e Hora da entrada em | ES | C | 1 - 1 | 21 |  | ER1 | Informar a data e hora no formato AAAA-MM- |
+| 30 |  |  | dhCont |  | 2 | Data e Hora da entrada em | ES | C | 1 - 1 | 21 |  | ER1 | Informar a data e hora no formato AAAA-MM- |
 |  |  |  |  |  |  | contingência |  |  |  |  |  |  | DDTHH:MM:SS |
-| 31 | xJust |  | xJust |  | 2 | Justificativa da entrada em | ES | C | 1 - 1 | 15 - 256 |  | ER36 |  |
+| 31 |  |  | xJust |  | 2 | Justificativa da entrada em | ES | C | 1 - 1 | 15 - 256 |  | ER36 |  |
 |  |  |  |  |  |  | contingência |  |  |  |  |  |  |  |
-| 32 | compl | compl |  |  | 1 | Dados complementares do CT- | G |  | 0 - 1 |  |  |  |  |
+| 32 |  | compl |  |  | 1 | Dados complementares do CT- | G |  | 0 - 1 |  |  |  |  |
 |  |  |  |  |  |  | e para fins operacionais ou |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | comerciais |  |  |  |  |  |  |  |
-| 33 | xCaracAd |  | xCaracAd |  | 2 | Característica adicional do | E | C | 0 - 1 | 1 - 15 |  | ER36 | Texto livre: |
+| 33 |  |  | xCaracAd |  | 2 | Característica adicional do | E | C | 0 - 1 | 1 - 15 |  | ER36 | Texto livre: |
 |  |  |  |  |  |  | transporte |  |  |  |  |  |  | REENTREGA; DEVOLUÇÃO; REFATURAMENTO; etc |
-| 34 | xCaracSer |  | xCaracSer |  | 2 | Característica adicional do | E | C | 0 - 1 | 1 - 30 |  | ER36 | Texto livre: |
+| 34 |  |  | xCaracSer |  | 2 | Característica adicional do | E | C | 0 - 1 | 1 - 30 |  | ER36 | Texto livre: |
 |  |  |  |  |  |  | serviço |  |  |  |  |  |  | ENTREGA EXPRESSA; LOGÍSTICA REVERSA; |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | CONVENCIONAL; EMERGENCIAL; etc |
 | 35 | fluxo |  |  |  | 2 | Previsão do fluxo da carga | G |  | 0 - 1 |  |  |  | Preenchimento obrigatório para o modal aéreo. |
-| 36 | xOrig |  |  | xOrig | 3 | Sigla ou código interno da | E | C | 0 - 1 | 1 - 60 |  | ER36 | Observações para o modal aéreo: |
+| 36 |  |  |  | xOrig | 3 | Sigla ou código interno da | E | C | 0 - 1 | 1 - 60 |  | ER36 | Observações para o modal aéreo: |
 |  |  |  |  |  |  | Filial/Porto/Estação/ Aeroporto de |  |  |  |  |  |  | - Preenchimento obrigatório para o modal aéreo. |
 |  |  |  |  |  |  | Origem |  |  |  |  |  |  | - O código de três letras IATA do aeroporto de partida |
 
@@ -935,37 +954,37 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | for possível, utilizar a sigla OACI. |
 | 37 | pass |  |  |  |  | 3 |  | G |  | 0 - n |  |  |  |  |
-| 38 | xPass |  |  |  | xPass | 4 | Sigla ou código interno da | E | C | 0 - 1 | 1 - 15 |  | ER36 | Observação para o modal aéreo: |
+| 38 |  |  |  |  | xPass | 4 | Sigla ou código interno da | E | C | 0 - 1 | 1 - 15 |  | ER36 | Observação para o modal aéreo: |
 |  |  |  |  |  |  |  | Filial/Porto/Estação/Aeroporto de |  |  |  |  |  |  | - O código de três letras IATA, referente ao aeroporto de |
 |  |  |  |  |  |  |  | Passagem |  |  |  |  |  |  | transferência, deverá ser incluído, quando for o caso. |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Quando não for possível, utilizar a sigla OACI. Qualquer |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | solicitação de itinerário deverá ser incluída. |
-| 39 | xDest |  |  | xDest |  | 3 | Sigla ou código interno da | E | C | 0 - 1 | 1 - 60 |  | ER36 | Observações para o modal aéreo: |
+| 39 |  |  |  | xDest |  | 3 | Sigla ou código interno da | E | C | 0 - 1 | 1 - 60 |  | ER36 | Observações para o modal aéreo: |
 |  |  |  |  |  |  |  | Filial/Porto/Estação/Aeroporto de |  |  |  |  |  |  | - Preenchimento obrigatório para o modal aéreo. |
 |  |  |  |  |  |  |  | Destino |  |  |  |  |  |  | - Deverá ser incluído o código de três letras IATA do |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | aeroporto de destino. Quando não for possível, utilizar a |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | sigla OACI. |
 | 40 | xRota |  |  |  |  | 3 | Código da Rota de Entrega | E | C | 0 - 1 | 1 - 10 |  | ER36 |  |
 | 43 | xObs |  |  |  |  | 2 | Observações Gerais | E | C | 0 - 1 | 1 - 2000 |  | ER36 |  |
-| 44 | ObsCont |  | ObsCont |  |  | 2 | Campo de uso livre do | G |  | 0 - 10 |  |  |  | Informar o nome do campo no atributo xCampo e o |
+| 44 |  |  | ObsCont |  |  | 2 | Campo de uso livre do | G |  | 0 - 10 |  |  |  | Informar o nome do campo no atributo xCampo e o |
 |  |  |  |  |  |  |  | contribuinte |  |  |  |  |  |  | conteúdo do campo no xTexto |
 | 45 | xCampo |  |  |  |  | 3 | Identificação do campo | A | C | 1 - 1 | 1 - 20 |  | ER36 |  |
 | 46 | xTexto |  |  |  |  | 3 | Conteúdo do campo | E | C | 1 - 1 | 1 - 160 |  | ER36 |  |
-| 47 | ObsFisco |  | ObsFisco |  |  | 2 | Campo de uso livre do | G |  | 0 - 10 |  |  |  | Informar o nome do campo no atributo xCampo e o |
+| 47 |  |  | ObsFisco |  |  | 2 | Campo de uso livre do | G |  | 0 - 10 |  |  |  | Informar o nome do campo no atributo xCampo e o |
 |  |  |  |  |  |  |  | contribuinte |  |  |  |  |  |  | conteúdo do campo no xTexto |
 | 48 | xCampo |  |  |  |  | 3 | Identificação do campo | A | C | 1 - 1 | 1 - 20 |  | ER36 |  |
 | 49 | xTexto |  |  |  |  | 3 | Conteúdo do campo | E | C | 1 - 1 | 1 - 60 |  | ER36 |  |
-| 50 | emit | emit |  |  |  | 1 | Identificação do Emitente do | G |  | 1 - 1 |  |  |  |  |
+| 50 |  | emit |  |  |  | 1 | Identificação do Emitente do | G |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  |  |  | CT-e |  |  |  |  |  |  |  |
 | 51 | CNPJ |  |  |  |  | 2 | CNPJ do emitente | CE | C | 1 - 1 | 14 |  | ER5 | Informar zeros não significativos |
-| 52 | CPF |  | CPF |  |  | 2 | CPF do emitente | CE | C | 1 - 1 | 11 |  | ER9 | Informar zeros não significativos. |
+| 52 |  |  | CPF |  |  | 2 | CPF do emitente | CE | C | 1 - 1 | 11 |  | ER9 | Informar zeros não significativos. |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Usar com série específica 920-969 para emitente pessoa |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | física com inscrição estadual |
-| 53 | IE |  | IE |  |  | 2 | Inscrição Estadual do Emitente | E | C | 0 - 1 | 14 |  | ER29 | A IE do emitente somente ficará sem informação para o |
+| 53 |  |  | IE |  |  | 2 | Inscrição Estadual do Emitente | E | C | 0 - 1 | 14 |  | ER29 | A IE do emitente somente ficará sem informação para o |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | caso do Regime Especial da NFF (tpEmis=3) |
-| 54 | IEST |  | IEST |  |  | 2 | Inscrição Estadual do Substituto | E | C | 0 - 1 | 14 |  | ER29 |  |
+| 54 |  |  | IEST |  |  | 2 | Inscrição Estadual do Substituto | E | C | 0 - 1 | 14 |  | ER29 |  |
 |  |  |  |  |  |  |  | Tributário |  |  |  |  |  |  |  |
-| 55 | xNome |  | xNome |  |  | 2 | Razão social ou Nome do | E | C | 1 - 1 | 2 - 60 |  | ER36 |  |
+| 55 |  |  | xNome |  |  | 2 | Razão social ou Nome do | E | C | 1 - 1 | 2 - 60 |  | ER36 |  |
 |  |  |  |  |  |  |  | emitente |  |  |  |  |  |  |  |
 | 56 | xFant |  |  |  |  | 2 | Nome fantasia | E | C | 0 - 1 | 2 - 60 |  | ER36 |  |
 | 57 | enderEmit |  |  |  |  | 2 | Endereço do emitente | G |  | 1 - 1 |  |  |  |  |
@@ -982,37 +1001,37 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 60 | xCpl |  |  |  | 3 | Complemento | E | C | 0 - 1 | 1 - 60 |  | ER36 |  |
 | 61 | xBairro |  |  |  | 3 | Bairro | E | C | 1 - 1 | 2 - 60 |  | ER36 |  |
-| 62 | cMun |  |  | cMun | 3 | Código do município (utilizar a | E | C | 1 - 1 | 7 |  | ER3 |  |
+| 62 |  |  |  | cMun | 3 | Código do município (utilizar a | E | C | 1 - 1 | 7 |  | ER3 |  |
 |  |  |  |  |  |  | tabela do IBGE) |  |  |  |  |  |  |  |
 | 63 | xMun |  |  |  | 3 | Nome do município | E | C | 1 - 1 | 2 - 60 |  | ER36 |  |
 | 64 | CEP |  |  |  | 3 | CEP | E | C | 0 - 1 | 8 |  | ER41 | Informar zeros não significativos |
 | 65 | UF |  |  |  | 3 | Sigla da UF | E | C | 1 - 1 | 2 | D12 |  |  |
 | 66 | fone |  |  |  | 3 | Telefone | E | C | 0 - 1 | 6 - 14 |  | ER6 |  |
-| 67 | CRT |  | CRT |  | 2 | Código do Regime Tributário | E | N | 1 - 1 | 1 | D10 |  | Informar: |
+| 67 |  |  | CRT |  | 2 | Código do Regime Tributário | E | N | 1 - 1 | 1 | D10 |  | Informar: |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1=Simples Nacional; |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 2=Simples Nacional, excesso sublimite de receita bruta; |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 3=Regime Normal. |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 4=Simples Nacional - Microempreendedor Individual – |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | MEI. |
-| 68 | toma | toma |  |  | 1 | Identificação do tomador do | G |  | 1 - 1 |  |  |  |  |
+| 68 |  | toma |  |  | 1 | Identificação do tomador do | G |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  |  | serviço no CT-e |  |  |  |  |  |  |  |
-| 69 | toma |  | toma |  | 2 | Tomador do Serviço | E | N | 1 - 1 | 1 | D10 |  | Preencher com: |
+| 69 |  |  | toma |  | 2 | Tomador do Serviço | E | N | 1 - 1 | 1 | D10 |  | Preencher com: |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0-Remetente; |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1-Expedidor; |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 2-Recebedor; |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 3-Destinatário |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 4-Terceiro |
-| 70 | indIEToma |  | indIEToma |  | 2 | Indicador do papel do tomador na | E | N | 1 - 1 | 1 | D17 |  | Aplica-se ao tomador que for indicado no toma |
+| 70 |  |  | indIEToma |  | 2 | Indicador do papel do tomador na | E | N | 1 - 1 | 1 | D17 |  | Aplica-se ao tomador que for indicado no toma |
 |  |  |  |  |  |  | prestação do serviço: |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 1 – Contribuinte ICMS; |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 2 – Contribuinte isento de |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | inscrição; |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 9 – Não Contribuinte |  |  |  |  |  |  |  |
-| 71 | CNPJ |  | CNPJ |  | 2 | Número do CNPJ | CE | C | 1 - 1 | 14 |  | ER8 | Em caso de empresa não estabelecida no Brasil, será |
+| 71 |  |  | CNPJ |  | 2 | Número do CNPJ | CE | C | 1 - 1 | 14 |  | ER8 | Em caso de empresa não estabelecida no Brasil, será |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | informado o CNPJ com zeros. |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | Informar os zeros não significativos. |
 | 72 | CPF |  |  |  | 2 | Número do CPF | CE | C | 1 - 1 | 11 |  | ER9 | Informar os zeros não significativos. |
-| 73 | IE |  | IE |  | 2 | Inscrição Estadual | E | C | 0 - 1 | 14 |  | ER30 | Informar a IE do tomador ou ISENTO se tomador é |
+| 73 |  |  | IE |  | 2 | Inscrição Estadual | E | C | 0 - 1 | 14 |  | ER30 | Informar a IE do tomador ou ISENTO se tomador é |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | contribuinte do ICMS isento de inscrição no cadastro de |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | contribuintes do ICMS. Caso o tomador não seja |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | contribuinte do ICMS não informar o conteúdo. |
@@ -1025,7 +1044,7 @@ Página 24 / 37
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
-| 75 | ISUF | ISUF |  | 2 | Inscrição na SUFRAMA | E | C | 0 - 1 | 8 - 9 |  | ER43 | (Obrigatório nas operações com as áreas com benefícios |
+| 75 |  | ISUF |  | 2 | Inscrição na SUFRAMA | E | C | 0 - 1 | 8 - 9 |  | ER43 | (Obrigatório nas operações com as áreas com benefícios |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  |  | de incentivos fiscais sob controle da SUFRAMA) |
 | 76 | fone |  |  | 2 | Telefone | E | C | 0 - 1 | 6 - 14 |  | ER6 |  |
@@ -1034,7 +1053,7 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | 79 | nro |  |  | 3 | Número | E | C | 1 - 1 | 1 - 60 |  | ER36 |  |
 | 80 | xCpl |  |  | 3 | Complemento | E | C | 0 - 1 | 1 - 60 |  | ER36 |  |
 | 81 | xBairro |  |  | 3 | Bairro | E | C | 1 - 1 | 2 - 60 |  | ER36 |  |
-| 82 | cMun |  | cMun | 3 | Código do município (utilizar a | E | C | 1 - 1 | 7 |  | ER3 | Informar 9999999 para operações com o exterior. |
+| 82 |  |  | cMun | 3 | Código do município (utilizar a | E | C | 1 - 1 | 7 |  | ER3 | Informar 9999999 para operações com o exterior. |
 |  |  |  |  |  | tabela do IBGE) |  |  |  |  |  |  |  |
 | 83 | xMun |  |  | 3 | Nome do município | E | C | 1 - 1 | 2 - 60 |  | ER36 | Informar EXTERIOR para operações com o exterior. |
 | 84 | CEP |  |  | 3 | CEP | E | C | 0 - 1 | 8 |  | ER41 | Informar os zeros não significativos |
@@ -1045,9 +1064,9 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | 89 | infCarga |  |  | 1 | Informações da Carga do CT-e | G |  | 1 - 1 |  |  |  |  |
 | 90 | vCarga |  |  | 2 | Valor total da carga | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | 91 | proPred |  |  | 2 | Produto predominante | E | C | 1 - 1 | 1 - 60 |  | ER36 | Informar a descrição do produto predominante |
-| 92 | xOutCat | xOutCat |  | 2 | Outras características da carga | E | C | 0 - 1 | 1 - 30 |  | ER36 | "FRIA", "GRANEL", "REFRIGERADA", "Medidas: |
+| 92 |  | xOutCat |  | 2 | Outras características da carga | E | C | 0 - 1 | 1 - 30 |  | ER36 | "FRIA", "GRANEL", "REFRIGERADA", "Medidas: |
 |  |  |  |  |  |  |  |  |  |  |  |  | 12X12X12" |
-| 93 | infQ | infQ |  | 2 | Informações de quantidades da | G |  | 1 - n |  |  |  | Para o Aéreo é obrigatório o preenchimento desse campo |
+| 93 |  | infQ |  | 2 | Informações de quantidades da | G |  | 1 - n |  |  |  | Para o Aéreo é obrigatório o preenchimento desse campo |
 |  |  |  |  |  | Carga do CT-e |  |  |  |  |  |  | da seguinte forma. |
 |  |  |  |  |  |  |  |  |  |  |  |  | 1 - Peso Bruto, sempre em quilogramas (obrigatório); |
 |  |  |  |  |  |  |  |  |  |  |  |  | 2 - Peso Cubado; sempre em quilogramas; |
@@ -1056,14 +1075,14 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 |  |  |  |  |  |  |  |  |  |  |  |  | 4 - Cubagem, sempre em metros cúbicos (obrigatório |
 |  |  |  |  |  |  |  |  |  |  |  |  | apenas quando for impossível preencher as dimensões |
 |  |  |  |  |  |  |  |  |  |  |  |  | da(s) embalagem(ens) na tag xDime do leiaute do Aéreo). |
-| 94 | cUnid |  | cUnid | 3 | Código da Unidade de Medida | E | N | 1 - 1 | 2 | D21 |  | Preencher com: |
+| 94 |  |  | cUnid | 3 | Código da Unidade de Medida | E | N | 1 - 1 | 2 | D21 |  | Preencher com: |
 |  |  |  |  |  |  |  |  |  |  |  |  | 00-M3; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 01-KG; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 02-TON; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 03-UNIDADE; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 04-LITROS; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 05-MMBTU |
-| 95 | tpMed |  | tpMed | 3 | Tipo da Medida | E | N | 1 - 1 | 1 - 2 | D22 | ER36 | Informar com: |
+| 95 |  |  | tpMed | 3 | Tipo da Medida | E | N | 1 - 1 | 1 - 2 | D22 | ER36 | Informar com: |
 |  |  |  |  |  |  |  |  |  |  |  |  | 00-Cubagem da NF-e |
 |  |  |  |  |  |  |  |  |  |  |  |  | 01-Cubagem Aferida pelo Transportador |
 
@@ -1091,28 +1110,28 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 |  |  |  |  |  |  |  |  |  |  |  |  | 15-Milhão de BTU (British Thermal Units) |
 |  |  |  |  |  |  |  |  |  |  |  |  | 99-Outros |
 | 96 | qCarga |  |  | 3 | Quantidade | E | C | 1 - 1 | 11, 4 |  | ER21 | 15 posições, sendo 11 inteiras e 4 casas decimais. |
-| 97 | vCargaAverb |  | vCargaAverb | 2 | Valor da Carga para efeito de | E | C | 0 - 1 | 13, 2 |  | ER28 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 97 |  |  | vCargaAverb | 2 | Valor da Carga para efeito de | E | C | 0 - 1 | 13, 2 |  | ER28 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  | averbação |  |  |  |  |  |  | Normalmente igual ao valor declarado da mercadoria, |
 |  |  |  |  |  |  |  |  |  |  |  |  | diferente por exemplo, quando a mercadoria transportada |
 |  |  |  |  |  |  |  |  |  |  |  |  | é isenta de tributos nacionais para exportação, onde é |
 |  |  |  |  |  |  |  |  |  |  |  |  | preciso averbar um valor maior, pois no caso de |
 |  |  |  |  |  |  |  |  |  |  |  |  | indenização, o valor a ser pago será maior |
-| 98 | det | det |  | 1 | Detalhamento das entregas / | G |  | 1 - |  |  |  |  |
+| 98 |  | det |  | 1 | Detalhamento das entregas / | G |  | 1 - |  |  |  |  |
 |  |  |  |  |  | prestações do CTe |  |  | 999 |  |  |  |  |
 |  |  |  |  |  | Simplificado |  |  |  |  |  |  |  |
-| 99 | nItem |  | nItem | 2 | Número identificador do item | A | C | 1 - 1 | 3 |  | ER48 |  |
+| 99 |  |  | nItem | 2 | Número identificador do item | A | C | 1 - 1 | 3 |  | ER48 |  |
 |  |  |  |  |  | agrupador da prestação |  |  |  |  |  |  |  |
 | # | --- x --- |  |  | 2 | Sequência XML | - | - | 1 - 1 |  |  |  |  |
-| 101 | cMunIni |  | cMunIni | 2 | Código do Município de início da | ES | C | 1 - 1 | 7 |  | ER3 | Utilizar a tabela do IBGE. Informar 9999999 para |
+| 101 |  |  | cMunIni | 2 | Código do Município de início da | ES | C | 1 - 1 | 7 |  | ER3 | Utilizar a tabela do IBGE. Informar 9999999 para |
 |  |  |  |  |  | prestação |  |  |  |  |  |  | operações com o exterior. |
-| 102 | xMunIni |  | xMunIni | 2 | Nome do Município do início da | ES | C | 1 - 1 | 2 - 60 |  | ER36 | Informar 'EXTERIOR' para operações com o exterior. |
+| 102 |  |  | xMunIni | 2 | Nome do Município do início da | ES | C | 1 - 1 | 2 - 60 |  | ER36 | Informar 'EXTERIOR' para operações com o exterior. |
 |  |  |  |  |  | prestação |  |  |  |  |  |  |  |
 | # | --- x --- |  |  | 2 | Sequência XML | - | - | 1 - 1 |  |  |  |  |
-| 104 | cMunFim |  | cMunFim | 2 | Código do Município de término | ES | C | 1 - 1 | 7 |  | ER3 | Utilizar a tabela do IBGE. Informar 9999999 para |
+| 104 |  |  | cMunFim | 2 | Código do Município de término | ES | C | 1 - 1 | 7 |  | ER3 | Utilizar a tabela do IBGE. Informar 9999999 para |
 |  |  |  |  |  | da prestação |  |  |  |  |  |  | operações com o exterior. |
-| 105 | xMunFim |  | xMunFim | 2 | Nome do Município do término da | ES | C | 1 - 1 | 2 - 60 |  | ER36 | Informar 'EXTERIOR' para operações com o exterior. |
+| 105 |  |  | xMunFim | 2 | Nome do Município do término da | ES | C | 1 - 1 | 2 - 60 |  | ER36 | Informar 'EXTERIOR' para operações com o exterior. |
 |  |  |  |  |  | prestação |  |  |  |  |  |  |  |
-| 106 | vPrest |  | vPrest | 2 | Valor da Prestação do Serviço | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 106 |  |  | vPrest | 2 | Valor da Prestação do Serviço | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  |  |  |  |  |  |  | Pode conter zeros quando o CT-e for de complemento de |
 |  |  |  |  |  |  |  |  |  |  |  |  | ICMS |
 
@@ -1125,44 +1144,44 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 | 107 | vRec |  |  |  | 2 | Valor a Receber | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 108 | Comp | Comp |  |  | 2 | Componentes do Valor da | G |  | 0 - n |  |  |  |  |
+| 108 |  | Comp |  |  | 2 | Componentes do Valor da | G |  | 0 - n |  |  |  |  |
 |  |  |  |  |  |  | Prestação |  |  |  |  |  |  |  |
-| 109 | xNome |  | xNome |  | 3 | Nome do componente | E | C | 1 - 1 | 1 - 15 |  | ER36 | Exemplos: FRETE PESO, FRETE VALOR, SEC/CAT, |
+| 109 |  |  | xNome |  | 3 | Nome do componente | E | C | 1 - 1 | 1 - 15 |  | ER36 | Exemplos: FRETE PESO, FRETE VALOR, SEC/CAT, |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | ADEME, AGENDAMENTO, etc |
 | 110 | vComp |  |  |  | 3 | Valor do componente | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | 111 | infNFe |  |  |  | 2 | Informações das NF-e | CG |  | 1 - n |  |  |  |  |
 | 112 | chNFe |  |  |  | 3 | Chave de acesso da NF-e | E | C | 1 - 1 | 44 |  | ER4 |  |
 | 113 | PIN |  |  |  | 3 | PIN SUFRAMA | E | C | 0 - 1 | 2 - 9 |  | ER47 | PIN atribuído pela SUFRAMA para a operação. |
 | 114 | dPrev |  |  |  | 3 | Data prevista de entrega | E | D | 0 - 1 | 10 |  | ER11 | Formato AAAA-MM-DD |
-| 115 | infUnidCarga |  | infUnidCarga |  | 3 | Informações das Unidades de | G |  | 0 - n |  |  |  | Dispositivo de carga utilizada (Unit Load Device - ULD) |
+| 115 |  |  | infUnidCarga |  | 3 | Informações das Unidades de | G |  | 0 - n |  |  |  | Dispositivo de carga utilizada (Unit Load Device - ULD) |
 |  |  |  |  |  |  | Carga (Containeres/ULD/Outros) |  |  |  |  |  |  | significa todo tipo de contêiner de carga, vagão, contêiner |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | de avião, palete de aeronave com rede ou palete de |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | aeronave com rede sobre um iglu. |
-| 116 | tpUnidCarga |  |  | tpUnidCarga | 4 | Tipo da Unidade de Carga | E | N | 1 - 1 | 1 | D10 |  | 1 - Container |
+| 116 |  |  |  | tpUnidCarga | 4 | Tipo da Unidade de Carga | E | N | 1 - 1 | 1 | D10 |  | 1 - Container |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 - ULD |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 3 - Pallet |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 4 - Outros |
-| 117 | idUnidCarga |  |  | idUnidCarga | 4 | Identificação da Unidade de | E | C | 1 - 1 | 1 - 20 |  | ER50 | Informar a identificação da unidade de carga, por |
+| 117 |  |  |  | idUnidCarga | 4 | Identificação da Unidade de | E | C | 1 - 1 | 1 - 20 |  | ER50 | Informar a identificação da unidade de carga, por |
 |  |  |  |  |  |  | Carga |  |  |  |  |  |  | exemplo: número do container. |
 | 118 | lacUnidCarga |  |  |  | 4 | Lacres das Unidades de Carga | G |  | 0 - n |  |  |  |  |
 | 119 | nLacre |  |  |  | 5 | Número do lacre | E | C | 1 - 1 | 1 - 20 |  | ER36 |  |
-| 120 | qtdRat |  |  | qtdRat | 4 | Quantidade rateada | E | C | 0 - 1 | 3, 2 |  | ER14 | 5 posições, sendo 3 inteiras e 2 a 3 casas decimais. |
+| 120 |  |  |  | qtdRat | 4 | Quantidade rateada | E | C | 0 - 1 | 3, 2 |  | ER14 | 5 posições, sendo 3 inteiras e 2 a 3 casas decimais. |
 |  |  |  |  |  |  | (Peso,Volume) |  |  |  | 3, 3 |  |  |  |
-| 121 | infUnidTransp |  | infUnidTransp |  | 3 | Informações das Unidades de | G |  | 0 - n |  |  |  | Deve ser preenchido com as informações das unidades de |
+| 121 |  |  | infUnidTransp |  | 3 | Informações das Unidades de | G |  | 0 - n |  |  |  | Deve ser preenchido com as informações das unidades de |
 |  |  |  |  |  |  | Transporte |  |  |  |  |  |  | transporte utilizadas. |
 |  |  |  |  |  |  | (Carreta/Reboque/Vagão) |  |  |  |  |  |  |  |
-| 122 | tpUnidTransp |  |  | tpUnidTransp | 4 | Tipo da Unidade de Transporte | E | N | 1 - 1 | 1 | D9 |  | 1 - Rodoviário Tração |
+| 122 |  |  |  | tpUnidTransp | 4 | Tipo da Unidade de Transporte | E | N | 1 - 1 | 1 | D9 |  | 1 - Rodoviário Tração |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 - Rodoviário Reboque |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 3 - Navio |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 4 - Balsa |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 5 - Aeronave |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 6 - Vagão |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 7 - Outros |
-| 123 | idUnidTransp |  |  | idUnidTransp | 4 | Identificação da Unidade de | E | C | 1 - 1 | 1 - 20 |  | ER50 | Informar a identificação conforme o tipo de unidade de |
+| 123 |  |  |  | idUnidTransp | 4 | Identificação da Unidade de | E | C | 1 - 1 | 1 - 20 |  | ER50 | Informar a identificação conforme o tipo de unidade de |
 |  |  |  |  |  |  | Transporte |  |  |  |  |  |  | transporte. |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | Por exemplo: para rodoviário tração ou reboque deverá |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | preencher com a placa do veículo. |
-| 124 | lacUnidTransp |  |  | lacUnidTransp | 4 | Lacres das Unidades de | G |  | 0 - n |  |  |  |  |
+| 124 |  |  |  | lacUnidTransp | 4 | Lacres das Unidades de | G |  | 0 - n |  |  |  |  |
 |  |  |  |  |  |  | Transporte |  |  |  |  |  |  |  |
 
 Página 27 / 37
@@ -1174,44 +1193,44 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 | 125 | nLacre |  |  |  |  | 5 | Número do lacre | E | C | 1 - 1 | 1 - 20 |  | ER36 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 126 | infUnidCarga |  |  | infUnidCarga |  | 4 | Informações das Unidades de | G |  | 0 - n |  |  |  | Dispositivo de carga utilizada (Unit Load Device - ULD) |
+| 126 |  |  |  | infUnidCarga |  | 4 | Informações das Unidades de | G |  | 0 - n |  |  |  | Dispositivo de carga utilizada (Unit Load Device - ULD) |
 |  |  |  |  |  |  |  | Carga (Containeres/ULD/Outros) |  |  |  |  |  |  | significa todo tipo de contêiner de carga, vagão, contêiner |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | de avião, palete de aeronave com rede ou palete de |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | aeronave com rede sobre um iglu. |
-| 127 | tpUnidCarga |  |  |  | tpUnidCarga | 5 | Tipo da Unidade de Carga | E | N | 1 - 1 | 1 | D10 |  | 1 - Container |
+| 127 |  |  |  |  | tpUnidCarga | 5 | Tipo da Unidade de Carga | E | N | 1 - 1 | 1 | D10 |  | 1 - Container |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 - ULD |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 3 - Pallet |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 4 - Outros |
-| 128 | idUnidCarga |  |  |  | idUnidCarga | 5 | Identificação da Unidade de | E | C | 1 - 1 | 1 - 20 |  | ER50 | Informar a identificação da unidade de carga, por |
+| 128 |  |  |  |  | idUnidCarga | 5 | Identificação da Unidade de | E | C | 1 - 1 | 1 - 20 |  | ER50 | Informar a identificação da unidade de carga, por |
 |  |  |  |  |  |  |  | Carga |  |  |  |  |  |  | exemplo: número do container. |
 | 129 | lacUnidCarga |  |  |  |  | 5 | Lacres das Unidades de Carga | G |  | 0 - n |  |  |  |  |
 | 130 | nLacre |  |  |  |  | 6 | Número do lacre | E | C | 1 - 1 | 1 - 20 |  | ER36 |  |
-| 131 | qtdRat |  |  |  | qtdRat | 5 | Quantidade rateada | E | C | 0 - 1 | 3, 2 |  | ER14 | 5 posições, sendo 3 inteiras e 2 a 3 casas decimais. |
+| 131 |  |  |  |  | qtdRat | 5 | Quantidade rateada | E | C | 0 - 1 | 3, 2 |  | ER14 | 5 posições, sendo 3 inteiras e 2 a 3 casas decimais. |
 |  |  |  |  |  |  |  | (Peso,Volume) |  |  |  | 3, 3 |  |  |  |
-| 132 | qtdRat |  |  | qtdRat |  | 4 | Quantidade rateada | E | C | 0 - 1 | 3, 2 |  | ER14 | 5 posições, sendo 3 inteiras e 2 a 3 casas decimais. |
+| 132 |  |  |  | qtdRat |  | 4 | Quantidade rateada | E | C | 0 - 1 | 3, 2 |  | ER14 | 5 posições, sendo 3 inteiras e 2 a 3 casas decimais. |
 |  |  |  |  |  |  |  | (Peso,Volume) |  |  |  | 3, 3 |  |  |  |
 | 133 | infDocAnt |  |  |  |  | 2 | Documentos anteriores | CG |  | 1 - n |  |  |  |  |
 | 134 | chCTe |  |  |  |  | 3 | Chave de acesso do CT-e | E | C | 1 - 1 | 44 |  | ER4 |  |
-| 135 | tpPrest |  | tpPrest |  |  | 3 | indica se a prestação é total ou | E | N | 1 - 1 | 1 | D1 |  | Preencher com: |
+| 135 |  |  | tpPrest |  |  | 3 | indica se a prestação é total ou | E | N | 1 - 1 | 1 | D1 |  | Preencher com: |
 |  |  |  |  |  |  |  | parcial em relação as notas do |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | documento anterior |  |  |  |  |  |  | 1 - Total |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 - Parcial |
 | 136 | infNFeTranspParcial |  |  |  |  | 3 |  | G |  | 0 - n |  |  |  |  |
-| 137 | chNFe |  |  | chNFe |  | 4 | Chave de acesso da NF-e | E | C | 1 - 1 | 44 |  | ER4 | Informando o tpPrest com “2 – Parcial” deve-se informar |
+| 137 |  |  |  | chNFe |  | 4 | Chave de acesso da NF-e | E | C | 1 - 1 | 44 |  | ER4 | Informando o tpPrest com “2 – Parcial” deve-se informar |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | as chaves de acesso das NF-e que acobertam a carga |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | transportada. |
 | 138 | infModal |  |  |  |  | 1 | Informações do modal | G |  | 1 - 1 |  |  |  |  |
-| 139 | versaoModal | versaoModal |  |  |  | 2 | Versão do leiaute específico para | A | C | 1 - 1 | 4 |  | ER49 |  |
+| 139 |  | versaoModal |  |  |  | 2 | Versão do leiaute específico para | A | C | 1 - 1 | 4 |  | ER49 |  |
 |  |  |  |  |  |  |  | o Modal |  |  |  |  |  |  |  |
-| 140 | xs:any | xs:any |  |  |  | 2 | XML do modal | E | C | 1 - 1 |  |  |  | O elemento do tipo -any- permite estender o documento |
+| 140 |  | xs:any |  |  |  | 2 | XML do modal | E | C | 1 - 1 |  |  |  | O elemento do tipo -any- permite estender o documento |
 |  |  |  |  |  |  |  | Insira neste local o XML |  |  |  |  |  |  | XML com elementos não especificados pelo schema. |
 |  |  |  |  |  |  |  | específico do modal (rodoviário, |  |  |  |  |  |  | Insira neste local - any- o XML específico do modal |
 |  |  |  |  |  |  |  | aéreo, ferroviário, aquaviário ou |  |  |  |  |  |  | (rodoviário, aéreo, ferroviário, aquaviário ou dutoviário). A |
 |  |  |  |  |  |  |  | dutoviário). |  |  |  |  |  |  | especificação do schema XML para cada modal pode ser |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | encontrada nos arquivos que acompanham este pacote de |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | liberação: |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  | Rodoviário - ver arquivo CTeModalRodoviario v9.99 |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  | _ Onde v9.99 é a a designação genérica para a versão do |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | Rodoviário - ver arquivo CTeModalRodoviario_v9.99 |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | Onde v9.99 é a a designação genérica para a versão do |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | arquivo. Por exemplo, o arquivo para o schema do modal |
 
 Página 28 / 37
@@ -1223,8 +1242,8 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Rodoviário na versão 1.04 será denominado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  | "CTeModalRodoviario v1.04". |
-| 141 | cobr |  |  |  |  | 1 | Dados da cobrança do CT-e | G |  | 0 - 1 |  |  |  | _ |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | "CTeModalRodoviario_v1.04". |
+| 141 | cobr |  |  |  |  | 1 | Dados da cobrança do CT-e | G |  | 0 - 1 |  |  |  |  |
 | 142 | fat |  |  |  |  | 2 | Dados da fatura | G |  | 0 - 1 |  |  |  |  |
 | 143 | nFat |  |  |  |  | 3 | Número da fatura | E | C | 0 - 1 | 1 - 60 |  | ER36 |  |
 | 144 | vOrig |  |  |  |  | 3 | Valor original da fatura | E | C | 0 - 1 | 13, 2 |  | ER28 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
@@ -1232,28 +1251,28 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | 146 | vLiq |  |  |  |  | 3 | Valor líquido da fatura | E | C | 0 - 1 | 13, 2 |  | ER28 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | 147 | dup |  |  |  |  | 2 | Dados das duplicatas | G |  | 0 - n |  |  |  |  |
 | 148 | nDup |  |  |  |  | 3 | Número da duplicata | E | C | 0 - 1 | 1 - 60 |  | ER36 |  |
-| 149 | dVenc |  |  | dVenc |  | 3 | Data de vencimento da duplicata | E | D | 0 - 1 | 10 |  | ER11 |  |
+| 149 |  |  |  | dVenc |  | 3 | Data de vencimento da duplicata | E | D | 0 - 1 | 10 |  | ER11 |  |
 |  |  |  |  |  |  |  | (AAAA-MM-DD) |  |  |  |  |  |  |  |
 | 150 | vDup |  |  |  |  | 3 | Valor da duplicata | E | C | 0 - 1 | 13, 2 |  | ER28 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
-| 151 | infCteSub | infCteSub |  |  |  | 1 | Informações do CT-e de | G |  | 0 - 1 |  |  |  |  |
+| 151 |  | infCteSub |  |  |  | 1 | Informações do CT-e de | G |  | 0 - 1 |  |  |  |  |
 |  |  |  |  |  |  |  | substituição |  |  |  |  |  |  |  |
-| 152 | chCte |  | chCte |  |  | 2 | Chave de acesso do CT-e a ser | E | C | 1 - 1 | 44 |  | ER4 |  |
+| 152 |  |  | chCte |  |  | 2 | Chave de acesso do CT-e a ser | E | C | 1 - 1 | 44 |  | ER4 |  |
 |  |  |  |  |  |  |  | substituído (original) |  |  |  |  |  |  |  |
-| 153 | indAlteraToma |  | indAlteraToma |  |  | 2 | Indicador de CT-e Alteração de | E | N | 0 - 1 | 1 | D23 |  |  |
+| 153 |  |  | indAlteraToma |  |  | 2 | Indicador de CT-e Alteração de | E | N | 0 - 1 | 1 | D23 |  |  |
 |  |  |  |  |  |  |  | Tomador |  |  |  |  |  |  |  |
-| 154 | imp | imp |  |  |  | 1 | Informações relativas aos | G |  | 1 - 1 |  |  |  |  |
+| 154 |  | imp |  |  |  | 1 | Informações relativas aos | G |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  |  |  | Impostos |  |  |  |  |  |  |  |
 | 155 | ICMS |  |  |  |  | 2 | Informações relativas ao ICMS | G |  | 1 - 1 |  |  |  |  |
-| 156 | ICMS00 |  |  | ICMS00 |  | 3 | Prestação sujeito à tributação | CG |  | 1 - 1 |  |  |  |  |
+| 156 |  |  |  | ICMS00 |  | 3 | Prestação sujeito à tributação | CG |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  |  |  | normal do ICMS |  |  |  |  |  |  |  |
-| 157 | CST |  |  |  | CST | 4 | classificação Tributária do | E | N | 1 - 1 | 2 | D33 |  | 00 - Tributação normal ICMS |
+| 157 |  |  |  |  | CST | 4 | classificação Tributária do | E | N | 1 - 1 | 2 | D33 |  | 00 - Tributação normal ICMS |
 |  |  |  |  |  |  |  | Serviço |  |  |  |  |  |  |  |
 | 158 | vBC |  |  |  |  | 4 | Valor da BC do ICMS | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | 159 | pICMS |  |  |  |  | 4 | Alíquota do ICMS | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
 | 160 | vICMS |  |  |  |  | 4 | Valor do ICMS | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
-| 161 | ICMS20 |  |  | ICMS20 |  | 3 | Prestação sujeito à tributação | CG |  | 1 - 1 |  |  |  |  |
+| 161 |  |  |  | ICMS20 |  | 3 | Prestação sujeito à tributação | CG |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  |  |  | com redução de BC do ICMS |  |  |  |  |  |  |  |
-| 162 | CST |  |  |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D34 |  | 20 - Tributação com BC reduzida do ICMS |
+| 162 |  |  |  |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D34 |  | 20 - Tributação com BC reduzida do ICMS |
 |  |  |  |  |  |  |  | serviço |  |  |  |  |  |  |  |
 | 163 | pRedBC |  |  |  |  | 4 | Percentual de redução da BC | E | C | 1 - 1 | 3, 2 |  | ER15 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
 | 164 | vBC |  |  |  |  | 4 | Valor da BC do ICMS | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
@@ -1271,35 +1290,35 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
 | 169 | cBenef |  |  | 4 | Código de Benefício Fiscal na UF | ES | C | 1 - 1 | 10 |  | ER36 | Código de Benefício Fiscal utilizado pela UF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 170 | ICMS45 | ICMS45 |  | 3 | ICMS Isento, não Tributado ou | CG |  | 1 - 1 |  |  |  |  |
+| 170 |  | ICMS45 |  | 3 | ICMS Isento, não Tributado ou | CG |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  | diferido |  |  |  |  |  |  |  |
-| 171 | CST |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D35 |  | Preencher com: |
+| 171 |  |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D35 |  | Preencher com: |
 |  |  |  |  |  | Serviço |  |  |  |  |  |  | 40 - ICMS isenção; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 41 - ICMS não tributada; |
 |  |  |  |  |  |  |  |  |  |  |  |  | 51 - ICMS diferido |
 | # | --- x --- |  |  | 1 | Sequência XML | - | - | 0 - 1 |  |  |  |  |
 | 173 | vICMSDeson |  |  | 4 | Valor do ICMS de desoneração | ES | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | 174 | cBenef |  |  | 4 | Código de Benefício Fiscal na UF | ES | C | 1 - 1 | 10 |  | ER36 | Código de Benefício Fiscal utilizado pela UF |
-| 175 | ICMS60 | ICMS60 |  | 3 | Tributação pelo ICMS60 - ICMS | CG |  | 1 - 1 |  |  |  |  |
+| 175 |  | ICMS60 |  | 3 | Tributação pelo ICMS60 - ICMS | CG |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  | cobrado por substituição |  |  |  |  |  |  |  |
 |  |  |  |  |  | tributária. Responsabilidade do |  |  |  |  |  |  |  |
 |  |  |  |  |  | recolhimento do ICMS atribuído |  |  |  |  |  |  |  |
 |  |  |  |  |  | ao tomador ou 3º por ST |  |  |  |  |  |  |  |
-| 176 | CST |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D36 |  | 60 - ICMS cobrado por substituição tributária |
+| 176 |  |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D36 |  | 60 - ICMS cobrado por substituição tributária |
 |  |  |  |  |  | Serviço |  |  |  |  |  |  |  |
-| 177 | vBCSTRet |  | vBCSTRet | 4 | Valor da BC do ICMS ST retido | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 177 |  |  | vBCSTRet | 4 | Valor da BC do ICMS ST retido | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  |  |  |  |  |  |  | Valor do frete sobre o qual será calculado o ICMS a ser |
 |  |  |  |  |  |  |  |  |  |  |  |  | substituído na Prestação. |
-| 178 | vICMSSTRet |  | vICMSSTRet | 4 | Valor do ICMS ST retido | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 178 |  |  | vICMSSTRet | 4 | Valor do ICMS ST retido | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  |  |  |  |  |  |  | Resultado da multiplicação do “vBCSTRet” x |
 |  |  |  |  |  |  |  |  |  |  |  |  | “pICMSSTRet” – que será valor do ICMS a ser retido pelo |
 |  |  |  |  |  |  |  |  |  |  |  |  | Substituto. Podendo o valor do ICMS a ser retido |
 |  |  |  |  |  |  |  |  |  |  |  |  | efetivamente, sofrer ajustes conforme a opção tributária |
 |  |  |  |  |  |  |  |  |  |  |  |  | do transportador substituído. |
-| 179 | pICMSSTRet |  | pICMSSTRet | 4 | Alíquota do ICMS | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
+| 179 |  |  | pICMSSTRet | 4 | Alíquota do ICMS | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  |  |  |  |  |  |  | Percentual de Alíquota incidente na prestação de serviço |
 |  |  |  |  |  |  |  |  |  |  |  |  | de transporte. |
-| 180 | vCred |  | vCred | 4 | Valor do Crédito | E | C | 0 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 180 |  |  | vCred | 4 | Valor do Crédito | E | C | 0 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  | outorgado/Presumido |  |  |  |  |  |  | Preencher somente quando o transportador substituído, |
 |  |  |  |  |  |  |  |  |  |  |  |  | for optante pelo crédito outorgado previsto no Convênio |
 |  |  |  |  |  |  |  |  |  |  |  |  | 106/96 e corresponde ao percentual de 20% do valor do |
@@ -1308,7 +1327,7 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | 182 | vICMSDeson |  |  | 4 | Valor do ICMS de desoneração | ES | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | 183 | cBenef |  |  | 4 | Código de Benefício Fiscal na UF | ES | C | 1 - 1 | 10 |  | ER36 | Código de Benefício Fiscal utilizado pela UF |
 | 184 | ICMS90 |  |  | 3 | ICMS Outros | CG |  | 1 - 1 |  |  |  |  |
-| 185 | CST |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D37 |  | 90 - ICMS outros |
+| 185 |  |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D37 |  | 90 - ICMS outros |
 |  |  |  |  |  | Serviço |  |  |  |  |  |  |  |
 
 Página 30 / 37
@@ -1323,15 +1342,15 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | 187 | vBC |  |  |  | 4 | Valor da BC do ICMS | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | 188 | pICMS |  |  |  | 4 | Alíquota do ICMS | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
 | 189 | vICMS |  |  |  | 4 | Valor do ICMS | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
-| 190 | vCred |  |  | vCred | 4 | Valor do Crédito | E | C | 0 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 190 |  |  |  | vCred | 4 | Valor do Crédito | E | C | 0 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  | Outorgado/Presumido |  |  |  |  |  |  |  |
 | # | --- x --- |  |  |  | 1 | Sequência XML | - | - | 0 - 1 |  |  |  |  |
 | 192 | vICMSDeson |  |  |  | 4 | Valor do ICMS de desoneração | ES | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | 193 | cBenef |  |  |  | 4 | Código de Benefício Fiscal na UF | ES | C | 1 - 1 | 10 |  | ER36 | Código de Benefício Fiscal utilizado pela UF |
-| 194 | ICMSOutraUF |  | ICMSOutraUF |  | 3 | ICMS devido à UF de origem da | CG |  | 1 - 1 |  |  |  |  |
+| 194 |  |  | ICMSOutraUF |  | 3 | ICMS devido à UF de origem da | CG |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  |  | prestação, quando diferente da |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | UF do emitente |  |  |  |  |  |  |  |
-| 195 | CST |  |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D37 |  | 90 - ICMS Outra UF |
+| 195 |  |  |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D37 |  | 90 - ICMS Outra UF |
 |  |  |  |  |  |  | Serviço |  |  |  |  |  |  |  |
 | 196 | pRedBCOutraUF |  |  |  | 4 | Percentual de redução da BC | E | C | 0 - 1 | 3, 2 |  | ER15 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
 | 197 | vBCOutraUF |  |  |  | 4 | Valor da BC do ICMS | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
@@ -1341,21 +1360,21 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 | 201 | vICMSDeson |  |  |  | 4 | Valor do ICMS de desoneração | ES | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 | 202 | cBenef |  |  |  | 4 | Código de Benefício Fiscal na UF | ES | C | 1 - 1 | 10 |  | ER36 | Código de Benefício Fiscal utilizado pela UF |
 | 203 | ICMSSN |  |  |  | 3 | Simples Nacional | CG |  | 1 - 1 |  |  |  |  |
-| 204 | CST |  |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D37 |  | 90 - ICMS Simples Nacional |
+| 204 |  |  |  | CST | 4 | Classificação Tributária do | E | N | 1 - 1 | 2 | D37 |  | 90 - ICMS Simples Nacional |
 |  |  |  |  |  |  | Serviço |  |  |  |  |  |  |  |
-| 205 | indSN |  |  | indSN | 4 | Indica se o contribuinte é Simples | E | N | 1 - 1 | 1 | D23 |  |  |
+| 205 |  |  |  | indSN | 4 | Indica se o contribuinte é Simples | E | N | 1 - 1 | 1 | D23 |  |  |
 |  |  |  |  |  |  | Nacional 1=Sim |  |  |  |  |  |  |  |
 | 206 | vTotTrib |  |  |  | 2 | Valor Total dos Tributos | E | C | 0 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
-| 207 | infAdFisco | infAdFisco |  |  | 2 | Informações adicionais de | E | C | 0 - 1 | 1 - 2000 |  | ER36 | Norma referenciada, informações complementares, etc |
+| 207 |  | infAdFisco |  |  | 2 | Informações adicionais de | E | C | 0 - 1 | 1 - 2000 |  | ER36 | Norma referenciada, informações complementares, etc |
 |  |  |  |  |  |  | interesse do Fisco |  |  |  |  |  |  |  |
-| 208 | ICMSUFFim | ICMSUFFim |  |  | 2 | Informações do ICMS de partilha | G |  | 0 - 1 |  |  |  | Grupo a ser informado nas prestações interestaduais para |
+| 208 |  | ICMSUFFim |  |  | 2 | Informações do ICMS de partilha | G |  | 0 - 1 |  |  |  | Grupo a ser informado nas prestações interestaduais para |
 |  |  |  |  |  |  | com a UF de término do serviço |  |  |  |  |  |  | consumidor final, não contribuinte do ICMS |
 |  |  |  |  |  |  | de transporte na operação |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | interestadual |  |  |  |  |  |  |  |
-| 209 | vBCUFFim |  | vBCUFFim |  | 3 | Valor da BC do ICMS na UF de | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 209 |  |  | vBCUFFim |  | 3 | Valor da BC do ICMS na UF de | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  | término da prestação do serviço |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | de transporte |  |  |  |  |  |  |  |
-| 210 | pFCPUFFim |  | pFCPUFFim |  | 3 | Percentual do ICMS relativo ao | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
+| 210 |  |  | pFCPUFFim |  | 3 | Percentual do ICMS relativo ao | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  | Fundo de Combate à pobreza |  |  |  |  |  |  | Alíquota adotada nas operações internas na UF do |
 |  |  |  |  |  |  | (FCP) na UF de término da |  |  |  |  |  |  | destinatário |
 
@@ -1369,42 +1388,42 @@ Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 |  |  |  |  |  |  | prestação do serviço de |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | transporte |  |  |  |  |  |  |  |
-| 211 | pICMSUFFim |  |  | pICMSUFFim | 3 | Alíquota interna da UF de término | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
+| 211 |  |  |  | pICMSUFFim | 3 | Alíquota interna da UF de término | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  | da prestação do serviço de |  |  |  |  |  |  | Alíquota adotada nas operações internas na UF do |
 |  |  |  |  |  |  | transporte |  |  |  |  |  |  | destinatário |
-| 212 | pICMSInter |  |  | pICMSInter | 3 | Alíquota interestadual das UF | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
+| 212 |  |  |  | pICMSInter | 3 | Alíquota interestadual das UF | E | C | 1 - 1 | 3, 2 |  | ER12 | 5 posições, sendo 3 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  | envolvidas |  |  |  |  |  |  | Alíquota interestadual das UF envolvidas |
-| 213 | vFCPUFFim |  |  | vFCPUFFim | 3 | Valor do ICMS relativo ao Fundo | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 213 |  |  |  | vFCPUFFim | 3 | Valor do ICMS relativo ao Fundo | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  | de Combate á Pobreza (FCP) da |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | UF de término da prestação |  |  |  |  |  |  |  |
-| 214 | vICMSUFFim |  |  | vICMSUFFim | 3 | Valor do ICMS de partilha para a | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 214 |  |  |  | vICMSUFFim | 3 | Valor do ICMS de partilha para a | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  | UF de término da prestação do |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | serviço de transporte |  |  |  |  |  |  |  |
-| 215 | vICMSUFIni |  |  | vICMSUFIni | 3 | Valor do ICMS de partilha para a | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 215 |  |  |  | vICMSUFIni | 3 | Valor do ICMS de partilha para a | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  | UF de início da prestação do |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | serviço de transporte |  |  |  |  |  |  |  |
 | 216 | total |  |  |  | 1 | Valores Totais do CTe | G |  | 1 - 1 |  |  |  |  |
-| 217 | vTPrest |  | vTPrest |  | 2 | Valor Total da Prestação do | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
+| 217 |  |  | vTPrest |  | 2 | Valor Total da Prestação do | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
 |  |  |  |  |  |  | Serviço |  |  |  |  |  |  | Pode conter zeros quando o CT-e for de complemento de |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | ICMS |
 | 218 | vTRec |  |  |  | 2 | Valor total a Receber | E | C | 1 - 1 | 13, 2 |  | ER27 | 15 posições, sendo 13 inteiras e 2 casas decimais. |
-| 219 | autXML | autXML |  |  | 1 | Autorizados para download do | G |  | 0 - 10 |  |  |  | Informar CNPJ ou CPF. Preencher os zeros não |
+| 219 |  | autXML |  |  | 1 | Autorizados para download do | G |  | 0 - 10 |  |  |  | Informar CNPJ ou CPF. Preencher os zeros não |
 |  |  |  |  |  |  | XML do DF-e |  |  |  |  |  |  | significativos. |
 | 220 | CNPJ |  |  |  | 2 | CNPJ do autorizado | CE | C | 1 - 1 | 14 |  | ER5 | Informar zeros não significativos |
 | 221 | CPF |  |  |  | 2 | CPF do autorizado | CE | C | 1 - 1 | 11 |  | ER9 | Informar zeros não significativos |
-| 222 | infRespTec | infRespTec |  |  | 1 | Informações do Responsável | G |  | 0 - 1 |  |  |  |  |
+| 222 |  | infRespTec |  |  | 1 | Informações do Responsável | G |  | 0 - 1 |  |  |  |  |
 |  |  |  |  |  |  | Técnico pela emissão do DF-e |  |  |  |  |  |  |  |
-| 223 | CNPJ |  | CNPJ |  | 2 | CNPJ da pessoa jurídica | E | C | 1 - 1 | 14 |  | ER5 | Informar o CNPJ da pessoa jurídica desenvolvedora do |
+| 223 |  |  | CNPJ |  | 2 | CNPJ da pessoa jurídica | E | C | 1 - 1 | 14 |  | ER5 | Informar o CNPJ da pessoa jurídica desenvolvedora do |
 |  |  |  |  |  |  | responsável técnica pelo sistema |  |  |  |  |  |  | sistema utilizado na emissão do documento fiscal |
 |  |  |  |  |  |  | utilizado na emissão do |  |  |  |  |  |  | eletrônico. |
 |  |  |  |  |  |  | documento fiscal eletrônico |  |  |  |  |  |  |  |
-| 224 | xContato |  | xContato |  | 2 | Nome da pessoa a ser contatada | E | C | 1 - 1 | 2 - 60 |  | ER36 | Informar o nome da pessoa a ser contatada na empresa |
+| 224 |  |  | xContato |  | 2 | Nome da pessoa a ser contatada | E | C | 1 - 1 | 2 - 60 |  | ER36 | Informar o nome da pessoa a ser contatada na empresa |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | desenvolvedora do sistema utilizado na emissão do |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | documento fiscal eletrônico. No caso de pessoa física, |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | informar o respectivo nome. |
-| 225 | email |  | email |  | 2 | Email da pessoa jurídica a ser | E | C | 1 - 1 | 1 - 60 |  | ER53 |  |
+| 225 |  |  | email |  | 2 | Email da pessoa jurídica a ser | E | C | 1 - 1 | 1 - 60 |  | ER53 |  |
 |  |  |  |  |  |  | contatada |  |  |  |  |  |  |  |
-| 226 | fone |  | fone |  | 2 | Telefone da pessoa jurídica a ser | E | C | 1 - 1 | 7 - 12 |  | ER51 | Preencher com o Código DDD + número do telefone. |
+| 226 |  |  | fone |  | 2 | Telefone da pessoa jurídica a ser | E | C | 1 - 1 | 7 - 12 |  | ER51 | Preencher com o Código DDD + número do telefone. |
 |  |  |  |  |  |  | contatada |  |  |  |  |  |  |  |
 | # | --- x --- |  |  |  | 0 | Sequência XML | - | - | 0 - 1 |  |  |  |  |
 
@@ -1415,41 +1434,39 @@ Página 32 / 37
 
 Projeto Conhecimento de Transporte Eletrônico NT 2024.002 Simplificado
 
-| 228 | idCSRT |  | idCSRT |  | 2 | Identificador do código de | ES | C | 1 - 1 | 3 |  | ER35 | Identificador do CSRT utilizado para geração do hash |
+| 228 |  |  | idCSRT |  | 2 | Identificador do código de | ES | C | 1 - 1 | 3 |  | ER35 | Identificador do CSRT utilizado para geração do hash |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | segurança do responsável |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | técnico |  |  |  |  |  |  |  |
-| 229 | hashCSRT |  | hashCSRT |  | 2 | Hash do token do código de | ES | C | 1 - 1 | 20 |  |  | O hashCSRT é o resultado das funções SHA-1 e base64 |
+| 229 |  |  | hashCSRT |  | 2 | Hash do token do código de | ES | C | 1 - 1 | 20 |  |  | O hashCSRT é o resultado das funções SHA-1 e base64 |
 |  |  |  |  |  |  | segurança do responsável |  |  |  |  |  |  | do token CSRT fornecido pelo fisco + chave de acesso do |
 |  |  |  |  |  |  | técnico |  |  |  |  |  |  | DF-e. (Implementação em futura NT) |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | Observação: 28 caracteres são representados no schema |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | como 20 bytes do tipo base64Binary |
-| 230 | infSolicNFF | infSolicNFF |  |  | 1 | Grupo de informações do | G |  | 0 - 1 |  |  |  |  |
+| 230 |  | infSolicNFF |  |  | 1 | Grupo de informações do | G |  | 0 - 1 |  |  |  |  |
 |  |  |  |  |  |  | pedido de emissão da Nota |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Fiscal Fácil |  |  |  |  |  |  |  |
-| 231 | xSolic |  | xSolic |  | 2 | Solicitação do pedido de emissão | E | C | 1 - 1 | 2 - 8000 |  | ER36 | Será preenchido com a totalidade de campos informados |
+| 231 |  |  | xSolic |  | 2 | Solicitação do pedido de emissão | E | C | 1 - 1 | 2 - 8000 |  | ER36 | Será preenchido com a totalidade de campos informados |
 |  |  |  |  |  |  | da NFF. |  |  |  |  |  |  | no aplicativo emissor serializado. |
-| 232 | infPAA | infPAA |  |  | 1 | Grupo de Informação do | G |  | 0 - 1 |  |  |  |  |
+| 232 |  | infPAA |  |  | 1 | Grupo de Informação do | G |  | 0 - 1 |  |  |  |  |
 |  |  |  |  |  |  | Provedor de Assinatura e |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Autorização |  |  |  |  |  |  |  |
-| 233 | CNPJPAA |  | CNPJPAA |  | 2 | CNPJ do Provedor de Assinatura | E | C | 1 - 1 | 14 |  | ER5 |  |
+| 233 |  |  | CNPJPAA |  | 2 | CNPJ do Provedor de Assinatura | E | C | 1 - 1 | 14 |  | ER5 |  |
 |  |  |  |  |  |  | e Autorização |  |  |  |  |  |  |  |
-| 234 | PAASignature |  | PAASignature |  | 2 | Assinatura RSA do Emitente para | G |  | 1 - 1 |  |  |  |  |
+| 234 |  |  | PAASignature |  | 2 | Assinatura RSA do Emitente para | G |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  |  | DFe gerados por PAA |  |  |  |  |  |  |  |
-| 235 | SignatureValue |  |  | SignatureValue | 3 | Assinatura digital padrão RSA | E | C | 1 - 1 |  |  |  | Converter o atributo Id do DFe para array de bytes e |
+| 235 |  |  |  | SignatureValue | 3 | Assinatura digital padrão RSA | E | C | 1 - 1 |  |  |  | Converter o atributo Id do DFe para array de bytes e |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | assinar com a chave privada do RSA com algoritmo SHA1 |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | gerando um valor no formato base64. |
-| 236 | RSAKeyValue |  |  | RSAKeyValue | 3 | Chave Pública no padrão XML | G |  | 1 - 1 |  |  |  |  |
+| 236 |  |  |  | RSAKeyValue | 3 | Chave Pública no padrão XML | G |  | 1 - 1 |  |  |  |  |
 |  |  |  |  |  |  | RSA Key |  |  |  |  |  |  |  |
 | 237 | Modulus |  |  |  | 4 |  | E | C | 1 - 1 |  |  |  |  |
 | 238 | Exponent |  |  |  | 4 |  | E | C | 1 - 1 |  |  |  |  |
-| 239 | infCTeSupl |  |  |  | 0 | Informações suplementares do | G |  | 0 - 1 |  |  |  |  |
+|  | 239infCTeSupl |  |  |  | 0 | Informações suplementares do | G |  | 0 - 1 |  |  |  |  |
 |  |  |  |  |  |  | CT-e |  |  |  |  |  |  |  |
-| 240 | qrCodCTe | qrCodCTe |  |  | 1 | Texto com o QR-Code impresso | E | C | 1 - 1 | 50 - 1000 |  | ER46 |  |
+| 240 |  | qrCodCTe |  |  | 1 | Texto com o QR-Code impresso | E | C | 1 - 1 | 50 - 1000 |  | ER46 |  |
 |  |  |  |  |  |  | no DACTE |  |  |  |  |  |  |  |
 | 241 |  |  |  |  | 0 | ds:Signature | E | C | 1 - 1 |  |  |  |  |
-
-241 0 ds:Signature E C 1 - 1
 
 Página 33 / 37
 

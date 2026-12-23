@@ -1,11 +1,11 @@
 # MDFe_Nota_Tecnica_2020_002_NFF_1.05
 
-> Conversão automática do PDF original `MDFe_Nota_Tecnica_2020_002_NFF_1.05.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_Nota_Tecnica_2020_002_NFF_1.05.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2020.002
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2020.002
 
 Nota Fiscal Fácil (NFF)
 
@@ -74,8 +74,6 @@ Versão Publicação Descrição
 | 1.05 | 07/2021 | Exceção regra do município do emitente |
 | --- | --- | --- |
 
-1.05 07/2021 Exceção regra do município do emitente
-
 Página 3 / 11
 
 
@@ -85,9 +83,9 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2020.002 - NFF
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -114,6 +112,8 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2020.002 - NFF
 
 1 Resumo
 
+O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de emissão de documentos fiscais eletrônicos, de vendas de mercadorias e prestação de serviços de transportes, mais simples para os contribuintes, deixando a complexidade trazida pela legislação fiscal sob a responsabilidade de um sistema centralizado, disponível no Portal Nacional da NFF, que a partir de sua “inteligência fiscal” possibilita uma emissão fácil e completamente intuitiva do documento.
+
 | Para atingir este ambicioso objetivo, as Secretarias de Fazenda dos Estados estão disponibilizando um |  |
 | --- | --- |
 | aplicativo de geração da solicitação de emissão de documentos fiscais, denominado Aplicativo Emissor |  |
@@ -134,7 +134,7 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2020.002 - NFF
 
 2 Regra de formação da chave de acesso do MDF-e
 
-Chave de acesso  A chave de acesso do MDF-e deverá ser gerada pelo aplicativo da NFF, que controlará a série e a numeração de ambas.  A Chave de Acesso da NFF será composta da seguinte forma:
+Chave de acesso A chave de acesso do MDF-e deverá ser gerada pelo aplicativo da NFF, que controlará a série e a numeração de ambas. A Chave de Acesso da NFF será composta da seguinte forma:
 
 Código
 
@@ -144,15 +144,15 @@ CPF do
 
 Modelo
 
-Forma de
-
-DV
+Série (serie)
 
 Número (Dia Emi. +
 
-Série (serie)
+Forma de
 
 Código Numérico
+
+DV
 
 da UF
 
@@ -222,12 +222,12 @@ módulo 11
 
 3 Alterações de Schema
 
-Forma de emissão  A forma de emissão do MDF-e modelo 58 passa a aceitar o valor 3 – Regime Especial da NFF na tag tpEmis, consequentemente a chave de acesso passa a poder receber esse valor na posição 35.
+Forma de emissão A forma de emissão do MDF-e modelo 58 passa a aceitar o valor 3 – Regime Especial da NFF na tag tpEmis, consequentemente a chave de acesso passa a poder receber esse valor na posição 35.
 
 | tpEmis | Forma de emissão do MDF-e | Preencher com: 1 - Normal; 2 - Contingência 3 – Regime Especial da NFF |
 | --- | --- | --- |
 
-Inscrição Estadual do Emitente do MDF-e  O emitente do MDF-e já pode ser um CPF para as séries reservadas de 920-969 no caso de pessoa física com Inscrição Estadual, nesta versão da NFF passa a poder ser identificado pelo CPF do transportador autônomo de cargas (TAC) sem inscrição, desde que atendidas as regras da NFF. A IE do emitente passa a ser uma tag opcional, que não será informada somente no caso da NFF.
+Inscrição Estadual do Emitente do MDF-e O emitente do MDF-e já pode ser um CPF para as séries reservadas de 920-969 no caso de pessoa física com Inscrição Estadual, nesta versão da NFF passa a poder ser identificado pelo CPF do transportador autônomo de cargas (TAC) sem inscrição, desde que atendidas as regras da NFF. A IE do emitente passa a ser uma tag opcional, que não será informada somente no caso da NFF.
 
 |  | emit | Identificação do Emitente do MDF-e | G |  | 1 - 1 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -244,21 +244,45 @@ Página 6 / 11
 
 Projeto Manifesto Eletrônico de Documentos Fiscais NT 2020.002 - NFF
 
-Criação do grupo de informações do pedido de emissão da NFF  O pedido de emissão da NFF existirá somente na hipótese de forma de emissão = 3 e será gerado exclusivamente pelo aplicativo emissor. Essa tag deverá conter todos os campos e valores preenchidos pelo usuário do aplicativo no formato JSON.  A estrutura a seguir será adicionada ao schema do MDF-e e do pedido de Evento.
+<!-- figura bd3a42c22593 -->
 
-Autor do evento do MDF-e  O Schema geral dos eventos já aceita CPF para o autor dos eventos de emitente pessoa física com IE, nas séries 920-969. Nesta versão ele passa a aceitar também na hipótese de emissor TAC usuário do aplicativo NFF, conforme Regime Especial da Nota Fiscal Fácil (tpEmis=3).
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Diagrama: Parte do grupo `emit` do MDF-e, com `IE` opcional
+>
+> Recorte da árvore: a figura corta depois de `xNome`.
+>
+> - `emit`: Identificação do Emitente do Manifesto. Filhos em ordem:
+>   - escolha, um destes:
+>     - `CNPJ`: CNPJ do emitente
+>     - `CPF`: CPF do emitente
+>   - `IE` (opcional; destacado em azul): Inscrição Estadual do emitemte
+>   - `xNome`: Razão social ou Nome do emitente
+
+Criação do grupo de informações do pedido de emissão da NFF O pedido de emissão da NFF existirá somente na hipótese de forma de emissão = 3 e será gerado exclusivamente pelo aplicativo emissor. Essa tag deverá conter todos os campos e valores preenchidos pelo usuário do aplicativo no formato JSON. A estrutura a seguir será adicionada ao schema do MDF-e e do pedido de Evento.
+
+<!-- figura 120fbd5caad7 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infSolicNFF`
+>
+> - `infSolicNFF` (opcional; destacado em azul): Grupo de informações do pedido de emissão da Nota Fiscal Fácil. Filho:
+>   - `xSolic`: Solicitação do pedido de emissão da NFF.
+
+Autor do evento do MDF-e O Schema geral dos eventos já aceita CPF para o autor dos eventos de emitente pessoa física com IE, nas séries 920-969. Nesta versão ele passa a aceitar também na hipótese de emissor TAC usuário do aplicativo NFF, conforme Regime Especial da Nota Fiscal Fácil (tpEmis=3).
 
 4 Serviço Síncrono de Recepção MDF-e (Modelo 58)
 
 | Validação do Certificado Digital do Transmissor (protocolo TLS) |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| A08 Se a forma de emissão (tpEmis) do MDF-e for Regime Especial da Nota Fiscal Fácil Obrig. 900 Rej. (3): Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS |  |  |  |  |
+| A08 Se a forma de emissão (tpEmis) do MDF-e for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS Obrig. 900 Rej. |  |  |  |  |
 
 | Validações do Certificado utilizado na Assinatura Digital do MDF-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Se a forma de emissão (tpEmis) do MDF-e for Regime Especial da Nota Fiscal Fácil (3): E08 Obrig. 901 Rej. Rejeitar se o certificado de assinatura for diferente do certificado da SEFAZ Virtual RS |  |  |  |  |
+| E08 Se a forma de emissão (tpEmis) do MDF-e for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de assinatura for diferente do certificado da SEFAZ Virtual RS Obrig. 901 Rej. |  |  |  |  |
 
 Página 7 / 11
 
@@ -270,22 +294,22 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2020.002 - NFF
 | Validações da Assinatura Digital do MDF-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital F03 Obrig. 213 Rej. Exceção: Se a forma de emissão do MDF-e for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS |  |  |  |  |
+| F03 CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do MDF-e for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS Obrig. 213 Rej. |  |  |  |  |
 
 | Validações das Regras de Negócio MDF-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Código da UF do Emitente difere da UF do Web Service G002 Obrig. 226 Rej. Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |
-| Sigla da UF do Emitente difere da UF do Web Service G003 Obrig. 247 Rej. Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |
-| Se informado grupo CT-e, para cada um dos CT-e relacionados: Acesso BD CT-e da SEFAZ Autorizadora (Chave: CNPJ/CPF Emit, Modelo, Serie, Nro.) com as informações da chave chCTe indicado. G032 - Verificar se CT-e existe Obrig. 671 Rej. Observação: Retornar a chave do CT-e inexistente Exceção: CT-e em contingência fica dispensado dessa validação |  |  |  |  |
-| Se informado CPF do Emitente: Série informada deve estar na faixa 920-969 G056 Obrig. 233 Rej. Exceção: MDF-e que possuir forma de emissão do Regime Especial da Nota Fiscal Fácil deverá aceitar a série indicada no app para Emitente com CPF |  |  |  |  |
-| Se informado CPF do Emitente: O tipo de emitente deve ser Transporte Próprio (tpEmit=2) G057 Obrig. 234 Rej. Exceção: MDF-e que possuir forma de emissão do Regime Especial da Nota Fiscal Fácil deverá aceitar tipo de emitente Transportador de Carga (tpEmit=1) para Emitente com CPF |  |  |  |  |
-| IE Emitente deve ser informada (zeros ou nulo) G058 Obrig. 229 Rej. Exceção: A IE não será informada se a forma de emissão (tpEmis) do MDF-e for Regime Especial da Nota Fiscal Fácil (3) |  |  |  |  |
-| Se informada IE do emitente (tpEmis diferente de 3): Validar IE Emitente (erro no dígito de controle) Obs.: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com G059 o acréscimo de zeros não significativos previstos na definição do formato da IE, se Obrig. 209 Rej. necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. |  |  |  |  |
-| Se informada IE do emitente (tpEmis diferente de 3): G060 Obrig. 203 Rej. - Emitente deve estar habilitado na base de dados para emissão do MDF-e |  |  |  |  |
-| Se informada IE do emitente (tpEmis diferente de 3): G061 Facult. 230 Rej. Acessar Cadastro de Emitentes (Chave: UF, IE): - IE emitente não cadastrada |  |  |  |  |
-| Se informada IE do emitente (tpEmis diferente de 3): G062 Obrig. 231 Rej. - IE Emitente deve estar vinculada ao CNPJ (tratar Regime Especial de IE única) |  |  |  |  |
-| Município do Emitente diverge da UF (verificar se as 2 posições da esquerda do G063 código de município que identifica o código da UF é compatível com a sigla da UF Obrig. 407 Rej informada) Exceção: regra não será aplicada na hipótese de Regime Especial da NFF |  |  |  |  |
+| G002 Código da UF do Emitente difere da UF do Web Service Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 226 Rej. |  |  |  |  |
+| G003 Sigla da UF do Emitente difere da UF do Web Service Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 247 Rej. |  |  |  |  |
+| G032 Se informado grupo CT-e, para cada um dos CT-e relacionados: Acesso BD CT-e da SEFAZ Autorizadora (Chave: CNPJ/CPF Emit, Modelo, Serie, Nro.) com as informações da chave chCTe indicado. - Verificar se CT-e existe Observação: Retornar a chave do CT-e inexistente Exceção: CT-e em contingência fica dispensado dessa validação Obrig. 671 Rej. |  |  |  |  |
+| G056 Se informado CPF do Emitente: Série informada deve estar na faixa 920-969 Exceção: MDF-e que possuir forma de emissão do Regime Especial da Nota Fiscal Fácil deverá aceitar a série indicada no app para Emitente com CPF Obrig. 233 Rej. |  |  |  |  |
+| G057 Se informado CPF do Emitente: O tipo de emitente deve ser Transporte Próprio (tpEmit=2) Exceção: MDF-e que possuir forma de emissão do Regime Especial da Nota Fiscal Fácil deverá aceitar tipo de emitente Transportador de Carga (tpEmit=1) para Emitente com CPF Obrig. 234 Rej. |  |  |  |  |
+| G058 IE Emitente deve ser informada (zeros ou nulo) Exceção: A IE não será informada se a forma de emissão (tpEmis) do MDF-e for Regime Especial da Nota Fiscal Fácil (3) Obrig. 229 Rej. |  |  |  |  |
+| G059 Se informada IE do emitente (tpEmis diferente de 3): Validar IE Emitente (erro no dígito de controle) Obs.: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE, se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. Obrig. 209 Rej. |  |  |  |  |
+| G060 Se informada IE do emitente (tpEmis diferente de 3): - Emitente deve estar habilitado na base de dados para emissão do MDF-e Obrig. 203 Rej. |  |  |  |  |
+| G061 Se informada IE do emitente (tpEmis diferente de 3): Acessar Cadastro de Emitentes (Chave: UF, IE): - IE emitente não cadastrada Facult. 230 Rej. |  |  |  |  |
+| G062 Se informada IE do emitente (tpEmis diferente de 3): - IE Emitente deve estar vinculada ao CNPJ (tratar Regime Especial de IE única) Obrig. 231 Rej. |  |  |  |  |
+| G063 Município do Emitente diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF é compatível com a sigla da UF informada) Exceção: regra não será aplicada na hipótese de Regime Especial da NFF Obrig. 407 Rej |  |  |  |  |
 
 Página 8 / 11
 
@@ -294,49 +318,49 @@ Página 8 / 11
 
 Projeto Manifesto Eletrônico de Documentos Fiscais NT 2020.002 - NFF
 
-Se modal rodoviário: - Verificar se existe MDF-e não encerrado, para a placa principal (mesmo CNPJ base / CPF do emitente do MDF-e, mesma placa, mesmo tipo de emitente e mesma UF descarregamento). Observação: retornar chave de acesso e protocolo de autorização mais antigo que causa o bloqueio  Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
+Se modal rodoviário: - Verificar se existe MDF-e não encerrado, para a placa principal (mesmo CNPJ base / CPF do emitente do MDF-e, mesma placa, mesmo tipo de emitente e mesma UF descarregamento). Observação: retornar chave de acesso e protocolo de autorização mais antigo que causa o bloqueio Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
 
 G071
 
 Obrig. 611 Rej.
 
-Verificar se existe MDF-e não encerrado para o CNPJ / CPF do emitente com mais de 30 dias desde a autorização. Observação: retornar chave de acesso e protocolo de autorização mais antigo que causa o bloqueio.  Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
+Verificar se existe MDF-e não encerrado para o CNPJ / CPF do emitente com mais de 30 dias desde a autorização. Observação: retornar chave de acesso e protocolo de autorização mais antigo que causa o bloqueio. Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
 
 G072
 
 Obrig. 686 Rej.
 
-Se modal rodoviário: Verificar se existe MDF-e não encerrado para a placa do veículo com o mesmo CNPJ Base / CPF do emitente com mais de 5 dias desde a autorização indicando no máximo duas UF de percurso além do carregamento e descarregamento. Observação: retornar chave de acesso e protocolo de autorização mais antigo que causa o bloqueio.  Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
+Se modal rodoviário: Verificar se existe MDF-e não encerrado para a placa do veículo com o mesmo CNPJ Base / CPF do emitente com mais de 5 dias desde a autorização indicando no máximo duas UF de percurso além do carregamento e descarregamento. Observação: retornar chave de acesso e protocolo de autorização mais antigo que causa o bloqueio. Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
 
 G073
 
 Obrig. 462 Rej.
 
-Se modal rodoviário: - Verificar se existe MDF-e não encerrado, para a placa principal (mesmo CNPJ base / CPF do emitente do MDF-e, mesma placa, mesmo tipo de emitente e contendo o par UF de Carregamento/ UF de Descarregamento no sentido oposto ao MDF-e que está sendo autorizado). Observação: retornar chave de acesso e protocolo de autorização mais antigo que causa o bloqueio  Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
+Se modal rodoviário: - Verificar se existe MDF-e não encerrado, para a placa principal (mesmo CNPJ base / CPF do emitente do MDF-e, mesma placa, mesmo tipo de emitente e contendo o par UF de Carregamento/ UF de Descarregamento no sentido oposto ao MDF-e que está sendo autorizado). Observação: retornar chave de acesso e protocolo de autorização mais antigo que causa o bloqueio Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
 
 G074
 
 Obrig. 662 Rej.
 
-Se modal Rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3): -Rejeitar se o grupo de informações do seguro da carga não estiver informado  Exceção: o grupo do seguro poderá não ser informado para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
+Se modal Rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3): -Rejeitar se o grupo de informações do seguro da carga não estiver informado Exceção: o grupo do seguro poderá não ser informado para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
 
 G077
 
 Obrig. 698 Rej
 
-Se modal Rodoviário e Tipo Emitente for igual a Prestador de Serviço de transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e informado grupo de seguro da carga: -Rejeitar se alguma informação do grupo seguro não estiver informada Observação: Verificar preenchimento de CNPJ da seguradora, infSeg, nApol e nAver  Exceção: o nAver poderá não ser informado para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
+Se modal Rodoviário e Tipo Emitente for igual a Prestador de Serviço de transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3) e informado grupo de seguro da carga: -Rejeitar se alguma informação do grupo seguro não estiver informada Observação: Verificar preenchimento de CNPJ da seguradora, infSeg, nApol e nAver Exceção: o nAver poderá não ser informado para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
 
 G078
 
 Obrig. 699 Rej
 
-Se modal Rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3), informado grupo de seguro da carga e indicado responsável pelo seguro contratante (tpResp=2): - Rejeitar se não estiver informado CNPJ ou CPF do responsável pelo seguro  Exceção: o responsável pelo seguro poderá não ser informado para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
+Se modal Rodoviário e Tipo Emitente for igual a Prestador de Serviço de Transporte (tpEmit=1) ou transportador que emitirá CT-e globalizado (tpEmit=3), informado grupo de seguro da carga e indicado responsável pelo seguro contratante (tpResp=2): - Rejeitar se não estiver informado CNPJ ou CPF do responsável pelo seguro Exceção: o responsável pelo seguro poderá não ser informado para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
 
 G079
 
 Obrig. 542 Rej.
 
-Se modal rodoviário e informado RNTRC Verificar situação do RNTRC  Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
+Se modal rodoviário e informado RNTRC Verificar situação do RNTRC Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
 
 G092
 
@@ -355,7 +379,7 @@ Página 9 / 11
 
 Projeto Manifesto Eletrônico de Documentos Fiscais NT 2020.002 - NFF
 
-O grupo de informações da carga lotação (infLotacao) deve estar informado  Observação: regra de validação aplicável em produção a partir de 06/07/2020 [COVID-19]  Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
+O grupo de informações da carga lotação (infLotacao) deve estar informado Observação: regra de validação aplicável em produção a partir de 06/07/2020 [COVID-19] Exceção: essa regra não deverá ser aplicada para MDF-e com forma de emissão (tpEmis=3) Regime Especial da Nota Fiscal Fácil
 
 Se a forma de emissão do MDF-e (tpEmis) for diferente de Regime Especial da Nota Fiscal Fácil (3): - O grupo de informações do pedido da NFF (infSolicNFF) não pode estar preenchido
 
@@ -368,24 +392,24 @@ Obrig. 902 Rej.
 | Validações de Forma Aplicadas ao MDF-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| D06 Rejeitar se o MDF-e tiver a forma de emissão (tpEmis) do Regime Especial da Nota Obrig. 903 Rej. Fiscal Fácil (3) |  |  |  |  |
+| D06 Rejeitar se o MDF-e tiver a forma de emissão (tpEmis) do Regime Especial da Nota Fiscal Fácil (3) Obrig. 903 Rej. |  |  |  |  |
 
 6 Sistema de Registro de Eventos – Parte Geral
 
 | # | Regra de Validação | Crítica | Msg | Efeito |
 | --- | --- | --- | --- | --- |
-| A08 Se a forma de emissão (tpEmis) da chave de acesso do MDF-e for Regime Especial Obrig. 904 Rej. da Nota Fiscal Fácil (3): Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS para os eventos do emissor (por exemplo: Cancelamento, Encerramento) |  |  |  |  |
+| A08 Se a forma de emissão (tpEmis) da chave de acesso do MDF-e for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS para os eventos do emissor (por exemplo: Cancelamento, Encerramento) Obrig. 904 Rej. |  |  |  |  |
 
 | Validações da Assinatura Digital do Evento |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Se Certificado for do tipo e-CNPJ: CNPJ-Base do Autor difere do CNPJ-Base do Certificado Digital F03 Exceção: Se a forma de emissão do MDF-e for Regime Especial da Nota Fiscal Fácil, Obrig. 213 Rej. o CNPJ de assinatura DEVERÁ ser o e-CNPJ da SVRS para os eventos do emissor (por exemplo: Cancelamento e encerramento) |  |  |  |  |
+| F03 Se Certificado for do tipo e-CNPJ: CNPJ-Base do Autor difere do CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do MDF-e for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura DEVERÁ ser o e-CNPJ da SVRS para os eventos do emissor (por exemplo: Cancelamento e encerramento) Obrig. 213 Rej. |  |  |  |  |
 
 | Validações das Regras de Negócio dos Eventos – Parte Geral |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| L09 Se evento do emissor verificar se CNPJ / CPF do Autor diferente do CNPJ / CPF da Obrig. 632 Rej. chave de acesso do MDF-e Observação: Verificar CPF se a série estiver na faixa 920-969 ou para Regime Especial da Nota Fiscal Fácil (tpEmis=3) para todas as demais verificar como CNPJ |  |  |  |  |
-| L17 Se a forma de emissão do MDF-e (tpEmis) for diferente de Regime Especial da Nota Obrig. 902 Rej. Fiscal Fácil (3): - O grupo de informações do pedido de registro de evento da NFF (infSolicNFF) não pode estar preenchido |  |  |  |  |
+| L09 Se evento do emissor verificar se CNPJ / CPF do Autor diferente do CNPJ / CPF da chave de acesso do MDF-e Observação: Verificar CPF se a série estiver na faixa 920-969 ou para Regime Especial da Nota Fiscal Fácil (tpEmis=3) para todas as demais verificar como CNPJ Obrig. 632 Rej. |  |  |  |  |
+| L17 Se a forma de emissão do MDF-e (tpEmis) for diferente de Regime Especial da Nota Fiscal Fácil (3): - O grupo de informações do pedido de registro de evento da NFF (infSolicNFF) não pode estar preenchido Obrig. 902 Rej. |  |  |  |  |
 
 Página 10 / 11
 
@@ -399,14 +423,14 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2020.002 - NFF
 | Validações das Regras Específicas |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| M03 Emitente deve estar habilitado na base de dados para emissão do MDF-e Obrig. 203 Rej. Exceção: Esta regra não será aplicada quando a forma de emissão do MDF-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) |  |  |  |  |
+| M03 Emitente deve estar habilitado na base de dados para emissão do MDF-e Exceção: Esta regra não será aplicada quando a forma de emissão do MDF-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Obrig. 203 Rej. |  |  |  |  |
 
 8 Evento Encerramento do MDF-e
 
 | Validações das Regras Específicas |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| M03 Emitente deve estar habilitado na base de dados para emissão do MDF-e Obrig. 203 Rej. Exceção: Esta regra não será aplicada quando a forma de emissão do MDF-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) |  |  |  |  |
+| M03 Emitente deve estar habilitado na base de dados para emissão do MDF-e Exceção: Esta regra não será aplicada quando a forma de emissão do MDF-e (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Obrig. 203 Rej. |  |  |  |  |
 
 9 Mensagens de Rejeição
 

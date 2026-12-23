@@ -115,6 +115,16 @@ VII - caráter democrático e descentralizado da administração, mediante gest�
 
 I - cobertura de eventos de incapacidade temporária ou permanente para trabalho e idade avançada; (Redação dada pelo Decreto nº 10.410, de 2020).
 
+<!-- figura 22047ae108bb -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: fator previdenciário (redação do Decreto nº 3.265/1999)
+>
+> `f = ((Tc × a) / Es) × [1 + ((Id + Tc × a) / 100)]`
+>
+> `f`: fator previdenciário; `Es`: expectativa de sobrevida no momento da aposentadoria; `Tc`: tempo de contribuição até o momento da aposentadoria.
+
 II - proteção à maternidade, especialmente à gestante;
 
 III - proteção ao trabalhador em situação de desemprego involuntário;
@@ -153,6 +163,16 @@ a) aquele que presta serviço de natureza urbana ou rural a empresa, em caráter
 
 b) aquele que, contratado por empresa de trabalho temporário, na forma prevista em legislação específica, por prazo não superior a cento e oitenta dias, consecutivos ou não, prorrogável por até noventa dias, presta serviço para atender a necessidade transitória de substituição de pessoal regular e permanente ou a acréscimo extraordinário de serviço de outras empresas; (Redação dada pelo Decreto nº 10.410, de 2020).
 
+<!-- figura fa2c660416a5 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: fator previdenciário (redação do Decreto nº 10.410/2020)
+>
+> `f = ((Tc × a) / Es) × [1 + ((Id + Tc × a) / 100)]`
+>
+> `f`: fator previdenciário; `Es`: expectativa de sobrevida no momento da aposentadoria.
+
 c) o brasileiro ou o estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado no exterior, em sucursal ou agência de empresa constituída sob as leis brasileiras e que tenha sede e administração no País;
 
 d) o brasileiro ou o estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em empresa domiciliada no exterior com maioria do capital votante pertencente a empresa constituída sob as leis brasileiras, que tenha sede e administração no País e cujo controle efetivo esteja em caráter permanente sob a titularidade direta ou indireta de pessoas físicas domiciliadas e residentes no País ou de entidade de direito público interno;
@@ -179,11 +199,36 @@ o) o escrevente e o auxiliar contratados por titular de serviços notariais e de
 
 p) aquele em exercício de mandato eletivo federal, estadual, distrital ou municipal, desde que não seja vinculado a regime próprio de previdência social; (Redação dada pelo Decreto nº 10.410, de 2020).
 
+<!-- figura 5ee26019bdeb -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Tabela: multiplicadores para conversão de tempo de atividade especial
+>
+> | Tempo a converter | Multiplicador mulher (30 anos de contribuição) | Multiplicador homem (35 anos de contribuição) |
+> |---|---|---|
+> | De 15 anos | 2,00 | 2,33 |
+> | De 20 anos | 1,50 | 1,75 |
+> | De 25 anos | 1,20 | 1,40 |
+
 q) o empregado de organismo oficial internacional ou estrangeiro em funcionamento no Brasil, salvo quando coberto por regime próprio de previdência social; (Incluída pelo Decreto nº 3.265, de 1999)
 
 r) o trabalhador rural contratado por produtor rural pessoa física, na forma do art. 14-A da Lei no 5.889, de 8 de junho de 1973, para o exercício de atividades de natureza temporária por prazo não superior a dois meses dentro do período de um ano; (Incluído pelo Decreto nº 6.722, de 2008).
 
 s) aquele contratado como trabalhador intermitente para a prestação de serviços, com subordinação, de forma não contínua, com alternância de períodos de prestação de serviços e de inatividade, em conformidade com o disposto no § 3º do art. 443 da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; (Incluído pelo Decreto nº 10.410, de 2020).
+
+<!-- figura 0bb1e329fece -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Tabela: alíquotas de recolhimento ao INSS por salário de contribuição
+>
+> | Salário de contribuição (R$) | Alíquota para fins de recolhimento ao INSS |
+> |---|---|
+> | Até um salário-mínimo | 7,5% |
+> | Acima de um salário-mínimo até 2.089,60 | 9% |
+> | De 2.089,61 até 3.134,40 | 12% |
+> | De 3.134,41 até 6.101,06 | 14% |
 
 II - como empregado doméstico - aquele que presta serviço de forma contínua, subordinada, onerosa e pessoal a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, por mais de dois dias por semana; (Redação dada pelo Decreto nº 10.410, de 2020).
 

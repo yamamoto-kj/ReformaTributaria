@@ -1,6 +1,6 @@
 # NT_2014_001-v1_20---Evento-EPEC---final
 
-> Conversão automática do PDF original `NT_2014_001-v1_20---Evento-EPEC---final.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT_2014_001-v1_20---Evento-EPEC---final.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -36,7 +36,7 @@ Histórico de Alterações / Cronograma
 
 Versão Histórico de atualizações Implantação Teste Implantação
 
-Produção 1.10 A.1 Mudança na documentação
+Produção
 
 | 1.10 | A.1 Mudança na documentação  Alterada a data de desativação do DPEC para 31/03/2015;  Alterada a documentação do item "03.1 - Visão Geral" ressaltando a geração do EPEC a partir dos dados da NF-e que não conseguiu ser transmitida, mantendo, portanto, exatamente a mesma Chave de Acesso e os mesmos dados da NF-e e do EPEC;  Alterada documentação do item "04.2 - Controle do Ambiente de Contingência do EPEC", documentando os controles de desbloqueio do ambiente EPEC, caso não existam outros EPEC pendentes de conciliação. A.2 Mudança em Regras de Validação no Serviço de Autorização de EPEC  Incluída validação se Série do EPEC coincide com a Série da Nota Fiscal Avulsa (Validação: P12-32);  Incluída validação do ANO-MÊS de Emissão do EPEC comparando com o ANO-MÊS da Chave de Acesso (Validação: P23-40);  Incluída validação do destinatário, mesmo que não seja informada a Inscrição Estadual (Validação: 6P31-40). A.3 Mudanças em Regras de Validação no Serviço de Autorização de NF-e  Na validação da NF-e, se o Tipo de Emissão for diferente de 4- EPEC, verificar a existência do Evento EPEC para a mesma Chave Natural da NF-e (Validação: 2AB08-10);  Na validação da NF-e, independentemente do Tipo de Emissão informado, verificar a existência do Evento EPEC para a mesma Chave Natural da NF-e. Verificar divergência da Chave de Acesso de NF-e e Chave de Acesso do EPEC (Validação: 2AB08-20);  Na validação da NF-e, independentemente do Tipo de Emissão informado, verificar a existência do Evento EPEC para a mesma Chave Natural da NF-e. Verificar divergência entre os dados da NF- e e os dados do EPEC (Validação: 2AB08-30);  A versão anterior da NT previa a implementação da validação "468- NF-e com Tipo de Emissão=4, sem EPEC correspondente", após a desativação do ambiente DPEC. Não implementar esta validação, até comunicação da Coordenação Nacional sobre a desativação do DPEC (Validação: 2AB08-40);  Os dados da NF-e devem coincidir com os dados do EPEC. Incluída observação para desprezar a Hora de Emissão no caso de NF-e da versão 2.00 (Item 05.1, A. Regras de Validação da NF-e versão 2.00). |  |  |
 | --- | --- | --- | --- |
@@ -59,9 +59,9 @@ Esta Nota Técnica apresenta a especificação técnica necessária para a imple
 
 Prazos para entrada em vigência da Nota Técnica:
 
- Ambiente de Homologação (ambiente de testes das empresas): 17/02/2020;
+ Ambiente de Homologação (ambiente de testes das empresas):
 
-| 17/02/ | 2020 |
+|  | 17/02/2020; |
 | --- | --- |
 
  Ambiente de Produção: 16/03/2020
@@ -110,6 +110,19 @@ Nota Fiscal Eletrônica NT 2014.001
 
 3.1 Visão Geral
 
+<!-- figura 0e093c420247 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Fluxo: EPEC da NF-e, visão geral
+>
+> Participantes: Empresa Emitente de NF-e, SEFAZ Autorizadora para a UF e Web Service de Registro de Eventos do Ambiente Nacional.
+>
+> 1. Empresa Emitente de NF-e: gera a NF-e.
+> 2. NF-e → SEFAZ Autorizadora para a UF: seta interrompida, "Impossibilidade de transmissão SEFAZ".
+> 3. NF-e → EPEC: "Gerar EPEC".
+> 4. EPEC → Web Service de Registro de Eventos - Ambiente Nacional: "Transmissão do Evento EPEC" (a seta traz desenhos de celulares e telefone).
+
 A emissão do EPEC poderá ser adotada por qualquer emissor que esteja impossibilitado de transmissão e/ou recepção das autorizações de uso de suas NF-e, adotando os seguintes passos:
 
  Gerar a NF-e com "tpEmis = 4", mantendo também a informação do motivo de entrada em contingência com data e hora do início da contingência, com número diferente de qualquer NF-e que tenha sido transmitida com outro "tpEmis";  Gerar o arquivo XML do EPEC com as seguintes informações da NF-e: o UF, CNPJ e Inscrição Estadual do emitente; o Chave de Acesso; o UF e CNPJ ou CPF do destinatário; o Valor Total da NF-e, Valor Total do ICMS e Valor Total do ICMS-ST; o Outras informações constantes no leiaute.  Assinar o arquivo com o certificado digital do emitente;  Enviar o arquivo XML do EPEC para o Web Service de Registro de Eventos do AN;  Impressão do DANFE da NF-e que consta do EPEC, em papel comum, constando no corpo a expressão "DANFE impresso em contingência - DPEC regularmente recebida pela Receita Federal do Brasil".
@@ -133,9 +146,9 @@ Nota Fiscal Eletrônica NT 2014.001
 
 A. Endereço do Web Service
 
-O endereço do Web Service de Eventos do Ambiente Nacional está publicado no Portal da NF-e ( http://www.  nfe.fazenda.gov.  br/portal  ), no link "Serviços" / "Relação de Serviços Web".
+O endereço do Web Service de Eventos do Ambiente Nacional está publicado no Portal da NF-e ( http://www. nfe.fazenda.gov. br/portal ), no link "Serviços" / "Relação de Serviços Web".
 
-Idem para  o  ambiente  de  homologação,  no  Portal  de  Homologação ( http://hom.nfe.fazenda.gov.br/portal  )
+Idem para o ambiente de homologação, no Portal de Homologação ( http://hom.nfe.fazenda.gov.br/portal )
 
 B. Entrada em Contingência
 
@@ -328,7 +341,7 @@ Nota Fiscal Eletrônica NT 2014.001
 |  | *** Banco de Dados: Evento |  |  |  |  |
 | 3P15-10 | 55 | Acesso BD de Eventos (Chave: Chave de Acesso, tpEvento, nSeqEvento): - Duplicidade do evento (tpEvento + chNFe + nSeqEvento) (*1) | Obrig. | 573 | Rejeição: Duplicidade de Evento |
 
-Nota:  (*1) Validações genéricas do Registro de Evento.
+Nota: (*1) Validações genéricas do Registro de Evento.
 
 3.9 Validações específicas do WS NfeRecepcaoEvento - EPEC
 
@@ -607,6 +620,25 @@ A. Evento EPEC com a Respectiva NF-e
 
 Caso a NF-e referente ao EPEC já tenha sido autorizada, a Consulta Pública da NF-e deverá ser visualizada normalmente, mostrando também a existência do evento de EPEC.
 
+<!-- figura 76c1e5fd4315 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Tela: Consulta de NF-e no portal, aba "NFe", com a Carta de Correção registrada
+>
+> Abas: NFe (ativa), Emitente, Destinatário, Produtos e Serviços, Totais, Transporte, Cobrança, Informações Adicionais.
+>
+> - **Dados da NF-e:** Modelo 55; Série 2; Número 493; Data de Emissão 23/07/2013; Data Saída/Entrada (vazio); Valor Total da Nota Fiscal 1.000,00.
+> - **Emitente:** CNPJ (dado de exemplo); Nome / Razão Social (dado de exemplo); Inscrição Estadual (dado de exemplo); UF RS.
+> - **Destinatário:** CPF (dado de exemplo); Nome / Razão Social "NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL"; Inscrição Estadual (vazio); UF RS; Destino da operação, Consumidor final, Presença do Comprador (vazios).
+> - **Emissão:** Processo "0 - com aplicativo do Contribuinte"; Versão do Processo (nome do aplicativo, dado de exemplo) 4.00; Tipo de Emissão "1 - Normal"; Finalidade "1 - Normal"; Natureza da Operação "5.101-VENDA PRODUCAO ESTABELECIMENTO"; Tipo da Operação "1 - Saída"; Forma de Pagamento "0 - À vista"; Digest Value da NF-e (valor de exemplo).
+> - **Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)**
+>
+> | Eventos da NF-e | Protocolo | Data / Hora |
+> |---|---|---|
+> | Autorização de Uso (Cód.: 110100) | 143130003297037 | 23/07/2013 às 08:29:26 |
+> | Carta de Correção Eletrônica (Cód.: 110110) | 143130003297043 (link) | 23/07/2013 às 08:31:09-03:00 |
+
 B. Evento EPEC sem a Respetiva NF-e
 
 Caso exista unicamente o EPEC, a Consulta Pública da NF-e deverá mostrar os dados do EPEC, visualizando unicamente a Aba NF-e, com as informações existentes.
@@ -648,8 +680,8 @@ Nota Fiscal Eletrônica NT 2014.001
 | 212 | Rejeição: Data de emissão NF-e posterior a data de recebimento |
 | 228 | Rejeição: Data de Emissão muito atrasada |
 | 577 | Rejeição: A data do evento não pode ser menor que a data de emissão da NF-e |
-| 659 | Rejeição: Ano-Mês da Data de Emissão diverge do Ano Mês da Chave de Acesso |
-| 229 | _ Rejeição: IE do emitente não informada |
+| 659 | Rejeição: Ano-Mês da Data de Emissão diverge do Ano_Mês da Chave de Acesso |
+| 229 | Rejeição: IE do emitente não informada |
 | 209 | Rejeição: IE do emitente inválida |
 | 208 | Rejeição: CNPJ do destinatário inválido |
 | 237 | Rejeição: CPF do destinatário inválido |

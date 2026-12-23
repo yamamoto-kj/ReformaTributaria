@@ -49,6 +49,22 @@ Assista a 3ª Live de Atualização da Reforma Tributária, realizada em 17 de j
 
 Ver conteúdo da live →
 
+<!-- figura 7cfd3e4db732 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: cartaz do Ato Conjunto RFB/CGIBS nº 6 de 28/08/2026 (nanoempreendedor)
+>
+> **ATO CONJUNTO RFB/CGIBS Nº 6 DE 28/08/2026**
+>
+> Dispõe sobre a dispensa da obrigatoriedade de inscrição no CNPJ e da emissão dos documentos fiscais pelos "NANOEMPREENDEDOR".
+>
+> - O que dispensa: inscrição no CNPJ; emissão de documentos fiscais.
+> - Prazo de vigência: dispensa válida até 31/12/2028.
+> - ATENÇÃO: não se aplica a citada dispensa ao "NANOEMPREENDEDOR" que tenha optado pelo regime regular do IBS e da CBS.
+>
+> SEFIN-RO, Secretaria de Estado de Finanças. Publicado em 28/08/2026. www.gov.br/rfb | www.ibs.gov.br
+
 Notícia 10 set 2026
 
 #### Nanoempreendedor está dispensado de CNPJ e Emissão de Documentos Fiscais até 31/12/2028
@@ -120,6 +136,16 @@ Arquivo 10 set 2026
 . No dia 10/06/2026 o Comitê Gestor do IBS – CGIBS, a Secretaria da Receita Federal e o ENCAT – Encontro Nacional de Coordenadores e Administradores Tributários Estaduais public...
 
 Ver arquivo →
+
+<!-- figura fb414e1f43d6 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: capa "Arquitetura do IBS no Agronegócio"
+>
+> **Arquitetura do IBS no Agronegócio**
+>
+> Mapeamento definitivo das regras para Produtores Rurais, limites de conformidade e a mecânica dos Créditos Presumidos na nova Reforma Tributária.
 
 Arquivo 10 set 2026
 

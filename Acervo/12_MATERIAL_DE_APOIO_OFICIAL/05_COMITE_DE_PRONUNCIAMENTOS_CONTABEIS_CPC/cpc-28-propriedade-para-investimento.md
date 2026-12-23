@@ -22,87 +22,37 @@ palavras_chave:
 
 # CPC 28 - Propriedade para Investimento
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 28 PROPRIEDADE PARA INVESTIMENTO Correlação às Normas Internacionais de Contabilidade – IAS 40 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 28
+
+PROPRIEDADE PARA INVESTIMENTO
+
+Correlação às Normas Internacionais de Contabilidade – IAS 40 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-ALCANCE
-
-2–4
-
-DEFINIÇÕES
-
-5 – 15
-
-RECONHECIMENTO
-
-16 – 19
-
-MENSURAÇÃO NO RECONHECIMENTO
-
-20 – 29
-
-MENSURAÇÃO APÓS RECONHECIMENTO
-
-30 – 56
-
-Política contábil
-
-30 – 32C
-
-Método do valor justo
-
-33 – 55
-
-Incapacidade de determinar confiavelmente o justo valor
-
-53 – 55
-
-Método do custo
-
-56
-
-TRANSFERÊNCIA
-
-57 – 65
-
-ALIENAÇÃO
-
-66 – 73
-
-DIVULGAÇÃO
-
-74 – 79
-
-Método do valor justo e método do custo
-
-74 – 79
-
-Método do valor justo
-
-76 – 78
-
-Método do custo
-
-79
-
-DISPOSIÇÕES TRANSITÓRIAS
-
-80 – 84
-
-Método do valor justo
-
-80 – 82
-
-Método do custo
-
-83 – 84
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 4 |
+| DEFINIÇÕES | 5 – 15 |
+| RECONHECIMENTO | 16 – 19 |
+| MENSURAÇÃO NO RECONHECIMENTO | 20 – 29 |
+| MENSURAÇÃO APÓS RECONHECIMENTO | 30 – 56 |
+| Política contábil | 30 – 32C |
+| Método do valor justo | 33 – 55 |
+| Incapacidade de determinar confiavelmente o justo valor | 53 – 55 |
+| Método do custo | 56 |
+| TRANSFERÊNCIA | 57 – 65 |
+| ALIENAÇÃO | 66 – 73 |
+| DIVULGAÇÃO | 74 – 79 |
+| Método do valor justo e método do custo | 74 – 79 |
+| Método do valor justo | 76 – 78 |
+| Método do custo | 79 |
+| DISPOSIÇÕES TRANSITÓRIAS | 80 – 84 |
+| Método do valor justo | 80 – 82 |
+| Método do custo | 83 – 84 |
 
 Objetivo
 

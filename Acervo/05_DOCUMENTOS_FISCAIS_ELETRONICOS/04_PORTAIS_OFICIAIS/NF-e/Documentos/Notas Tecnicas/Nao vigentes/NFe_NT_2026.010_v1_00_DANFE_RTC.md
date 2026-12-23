@@ -1,11 +1,11 @@
 # NFe_NT_2026.010_v1_00_DANFE_RTC
 
-> Conversão automática do PDF original `NFe_NT_2026.010_v1_00_DANFE_RTC.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NFe_NT_2026.010_v1_00_DANFE_RTC.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Nota Fiscal Eletrônica  Nota Técnica 2026.010
+Projeto Nota Fiscal Eletrônica Nota Técnica 2026.010
 
 DANFE Reforma Tributária
 
@@ -16,7 +16,7 @@ Versão 1.00 – Outubro 2026
 
 Projeto Nota Fiscal Eletrônica NT 2026.010 – DANFE Reforma Tributária
 
-Sumário   Controle de Versões ........................................................................................................................ 3 Histórico de Alterações / Cronograma ............................................................................................. 3 1 Resumo ........................................................................................................................... 4 2 Visão Geral ..................................................................................................................... 4 3 Diretrizes da alteração ..................................................................................................... 4 4 Descrição das alterações do leiaute do DANFE .............................................................. 4 5 Modelos de referência ..................................................................................................... 6
+Sumário Controle de Versões ........................................................................................................................ 3 Histórico de Alterações / Cronograma ............................................................................................. 3 1 Resumo ........................................................................................................................... 4 2 Visão Geral ..................................................................................................................... 4 3 Diretrizes da alteração ..................................................................................................... 4 4 Descrição das alterações do leiaute do DANFE .............................................................. 4 5 Modelos de referência ..................................................................................................... 6
 
 Página 2 / 9
 
@@ -50,7 +50,7 @@ Esta Nota Técnica especifica as alterações no leiaute de impressão do Docume
 
 O objetivo é acomodar os novos campos preservando ao máximo a estrutura do DANFE atual, sem prejudicar a legibilidade do documento pelo destinatário. As alterações aqui descritas aplicam-se à representação em papel (e em PDF) da NF-e, cujos campos são definidos no Manual de Orientação do Contribuinte (MOC) e nos schemas da NF-e.
 
-Recomenda-se que empresas e desenvolvedores observem os prazos de implantação previstos na legislação e no cronograma do projeto NF-e, considerando a implantação faseada dos novos tributos (item 2).  2 Visão Geral
+Recomenda-se que empresas e desenvolvedores observem os prazos de implantação previstos na legislação e no cronograma do projeto NF-e, considerando a implantação faseada dos novos tributos (item 2). 2 Visão Geral
 
 A Reforma Tributária substitui, de forma gradual, tributos atuais por um modelo de IVA dual. Para fins de representação no DANFE, importam três tributos:
 
@@ -64,7 +64,7 @@ A proposta orienta-se por três diretrizes, na ordem de prioridade adotada pelo 
 
 • Mínima ruptura com o modelo atual. Reaproveitar as seções e colunas já existentes; • Legibilidade humana. Cada valor impresso deve ser inequívoco: o leitor precisa identificar de qual tributo se trata sem decorar posições. • Compatibilidade com o papel A4. O documento deve continuar comportando notas com muitos itens sem redução excessiva de fonte ou aumento do número de páginas.
 
-Esta NT define um leiaute de referência principal, na orientação retrato (vertical), e um leiaute alternativo, na orientação paisagem (horizontal), para os casos em que o emitente disponha de mais largura útil. Ambos representam os mesmos campos; mudam apenas a disposição.  4 Descrição das alterações do leiaute do DANFE 4.1. Novo bloco de totais “Total do IBS/CBS/IS”
+Esta NT define um leiaute de referência principal, na orientação retrato (vertical), e um leiaute alternativo, na orientação paisagem (horizontal), para os casos em que o emitente disponha de mais largura útil. Ambos representam os mesmos campos; mudam apenas a disposição. 4 Descrição das alterações do leiaute do DANFE 4.1. Novo bloco de totais “Total do IBS/CBS/IS”
 
 Na área de totais da nota, imediatamente após o bloco “Total do ICMS/IPI”, é inserido um novo bloco intitulado “Total do IBS/CBS/IS”. O bloco consolida os totais dos novos tributos.
 
@@ -86,7 +86,7 @@ Página 4 / 9
 | Valor do IBS Monofásico por Retenção | vIBSMonoReten – W59a |
 | Valor da CBS Monofásica por Retenção | vCBSMonoReten – W59b |
 
-Valor da CBS Monofásica por Retenção vCBSMonoReten – W59b  4.2. Campos incluídos no bloco de identificação do emitente
+4.2. Campos incluídos no bloco de identificação do emitente
 
 O novo modelo passa a apresentar, no quadro de identificação do emitente, o Código do Regime Tributário e reserva área para o Tipo de Regime de Apuração do IBS e da CBS. A correspondência com o leiaute XML é a seguinte:
 
@@ -147,7 +147,7 @@ Página 5 / 9
 | Transportador / Volumes Transportados |  |  | transp – X01; modFrete – X02 e campos do Grupo X |  |  | No modelo proposto, a exibição detalhada fica condicionada à existência de dados de transporte/volumes a apresentar. |  |  |
 | QR Code |  |  | qrCode – ZX02 |  |  | No modelo proposto, a exibição detalhada fica condicionada à existência de dados de QR Code. |  |  |
 
-detalhada fica condicionada à existência de dados de QR Code.  4.5. QR Code no DANFE modelo 55
+4.5. QR Code no DANFE modelo 55
 
 O Grupo ZX – Informações Suplementares da Nota Fiscal, incluindo os campos qrCode (ZX02) e urlChave (ZX03), já possui utilização prevista para a NF-e, modelo 55, nas hipóteses atualmente contempladas pela documentação técnica. Em breve, será publicada alteração específica na Nota Técnica correspondente, de forma a prever expressamente a utilização do QR Code também nos demais formatos de impressão do DANFE da NF-e, inclusive nas orientações retrato (tpImp=1) e paisagem (tpImp=2).
 
@@ -177,10 +177,10 @@ Página 7 / 9
 
 | RECEBEMOS DE EMPRESA EXEMPLO LTDA OS PRODUTOS/SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO |  |  |
 | --- | --- | --- |
-|  |  | NF-e Nº 000.000.001 |
-| DATA DE RECEBIMENTO | IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR | SÉRIE 001 |
+|  |  | NF-e |
+| DATA DE RECEBIMENTO | IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR | Nº 000.000.001 SÉRIE 001 |
 
-| EMPRESA EXEMPLO LTDA Rua Exemplo, 100 – Bairro XYZ Cidade/PR – CEP 00000-000 Fone: (00) 0000-0000 | DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0 - ENTRADA 1 - SA ÍDA Nº 000.000.001 SÉRIE 001 FOLHA 1/1 |  |  |  |
+| EMPRESA EXEMPLO LTDA Rua Exemplo, 100 – Bairro XYZ Cidade/PR – CEP 00000-000 Fone: (00) 0000-0000 | DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0 - ENTRADA 1 - SAÍDA Nº 000.000.001 SÉRIE 001 FOLHA 1/1 |  |  |  |
 | --- | --- | --- | --- | --- |
 |  |  |  | CHAVE DE ACESSO 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 |  |
 |  |  |  | Consulte a autenticidade no portal nacional da NF-e www.nfe.fazenda.gov.br/portal ou no site da SEFAZ autorizadora |  |
@@ -190,23 +190,23 @@ Página 7 / 9
 
 | DESTINATÁRIO / REMETENTE |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| NOME / RAZÃO SOCIAL C Cliente Exemplo S/A 1 |  |  |  | NPJ / CPF 1.111.111/0001-11 |  | DATA DE EMISSÃO 00/00/0000 |
+| NOME / RAZÃO SOCIAL Cliente Exemplo S/A |  |  |  | CNPJ / CPF 11.111.111/0001-11 |  | DATA DE EMISSÃO 00/00/0000 |
 | ENDEREÇO Av. Cliente, 200 |  | BAIRRO / DISTRITO Centro |  |  | CEP 11111-111 | DATA DE ENTRADA / SAÍDA 00/00/0000 |
-| MUNICÍPIO Cidade | FONE / FAX (00) 0000-0000 |  | UF IN PR 1 | SCRIÇÃO ESTADUAL 11.11111-11 |  | HORA DE SAÍDA 00:00 |
+| MUNICÍPIO Cidade | FONE / FAX (00) 0000-0000 |  | UF PR | INSCRIÇÃO ESTADUAL 111.11111-11 |  | HORA DE SAÍDA 00:00 |
 
 | FATURA / DUPLICATAS |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FATURA/DUPLICATA | VENCIMENTO V 00/00 0 | ALOR | FATURA/DUPLICATA 000 | VENCIMENTO 00/00 | VALOR 0,00 | FATURA/DUPLICATA | VENCIMENTO 00/00 | VALOR |
-| 000 |  | ,00 |  |  |  | 000 |  | 0,00 |
+| FATURA/DUPLICATA | VENCIMENTO 00/00 | VALOR | FATURA/DUPLICATA 000 | VENCIMENTO 00/00 | VALOR 0,00 | FATURA/DUPLICATA | VENCIMENTO 00/00 | VALOR |
+| 000 |  | 0,00 |  |  |  | 000 |  | 0,00 |
 
 | TOTAL DOS PRODUTOS E TOTAL DA NOTA |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| VALOR TOTAL DOS PRODUTOS 0,00 | VALOR DO FRETE V 0,00 0 | ALOR DO SEGURO ,00 | DESCONTO 0,00 | OUTRAS DESPESAS 0,00 |
+| VALOR TOTAL DOS PRODUTOS 0,00 | VALOR DO FRETE 0,00 | VALOR DO SEGURO 0,00 | DESCONTO 0,00 | OUTRAS DESPESAS 0,00 |
 | VALOR TOTAL DA NOTA 0,00 |  |  |  |  |
 
 | TOTAL DO ICMS / IPI |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| BASE DE CÁLCULO DO ICMS 0,00 | VALOR DO ICMS B 0,00 0 |  | ASE DE CÁLCULO DO ICMS ST ,00 |  | VALOR DO ICMS ST 0,00 |  | VALOR DO IPI 0,00 |
+| BASE DE CÁLCULO DO ICMS 0,00 | VALOR DO ICMS 0,00 |  | BASE DE CÁLCULO DO ICMS ST 0,00 |  | VALOR DO ICMS ST 0,00 |  | VALOR DO IPI 0,00 |
 | VALOR DO FCP |  | VALOR DO FCP RETIDO POR ST 0,00 |  | VALOR DO DIFAL NA UF DE DESTINO |  | VALOR DO FCP NA UF DE DESTINO 0,00 |  |
 | 0,00 |  |  |  | 0,00 |  |  |  |
 | BC DO ICMS MONOFÁSICO |  | VALOR DO ICMS MONOFÁSICO 0,00 |  | BC DO ICMS MONOFÁSICO POR RETENÇÃO |  | VALOR DO ICMS MONOFÁSICO POR RETENÇÃO 0,00 |  |
@@ -214,13 +214,13 @@ Página 7 / 9
 
 | TOTAL DO IBS / CBS / IS |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| VALOR DA CBS 0,00 |  | VALOR DO IBS UF V 0,00 0 |  | ALOR DO IBS MUNICÍPIO ,00 | VALOR DO IMPOSTO SELETIVO 0,00 |
-| VALOR DO IBS MONOFÁSICO | VALOR DA CBS MONOFÁSICA V 0,00 0 |  | ALOR DO IBS MONOFÁSICO POR RETENÇÃO ,00 |  | VALOR DA CBS MONOFÁSICA POR RETENÇÃO |
+| VALOR DA CBS 0,00 |  | VALOR DO IBS UF 0,00 |  | VALOR DO IBS MUNICÍPIO 0,00 | VALOR DO IMPOSTO SELETIVO 0,00 |
+| VALOR DO IBS MONOFÁSICO | VALOR DA CBS MONOFÁSICA 0,00 |  | VALOR DO IBS MONOFÁSICO POR RETENÇÃO 0,00 |  | VALOR DA CBS MONOFÁSICA POR RETENÇÃO |
 | 0,00 |  |  |  |  | 0,00 |
 
 | CÁLCULO DO ISSQN |  |  |  |
 | --- | --- | --- | --- |
-| INSCRIÇÃO MUNICIPAL | VALO R TOTAL DOS SERVIÇOS 0,00 | BASE DE CÁLCULO DO ISSQN | VALO R DO ISSQN 0,00 |
+| INSCRIÇÃO MUNICIPAL | VALOR TOTAL DOS SERVIÇOS 0,00 | BASE DE CÁLCULO DO ISSQN | VALOR DO ISSQN 0,00 |
 | — |  | 0,00 |  |
 
 | TRANSPORTADOR / VOLUMES TRANSPORTADOS |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -246,47 +246,47 @@ Página 8 / 9
 
 <!-- página 9 -->
 
-| EMPRESA EXEMPLO LTDA Rua Exemplo, 100 – Bairro XYZ Cidade/PR – CEP 00000- 000 Fone: (00) 0000-0000 |  |  |  |  |  |  |  |  | DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0 - ENTRADA 1 - SA ÍDA Nº 000.000.001 SÉRIE 001 FOLHA 1/1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| EMPRESA EXEMPLO LTDA Rua Exemplo, 100 – Bairro XYZ Cidade/PR – CEP 00000-000 Fone: (00) 0000-0000 |  |  |  |  |  |  |  |  | DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0 - ENTRADA 1 - SAÍDA Nº 000.000.001 SÉRIE 001 FOLHA 1/1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | CHAVE DE ACESSO 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Consulte a autenticidade no portal nacional da NF-e www.nfe.fazenda.gov.br/portal ou no site da SEFAZ autorizadora |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | NATUREZA DA OPERAÇÃO DESCRIÇÃO DA OPERAÇÃO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | PROTOCOLO DE AUTORIZAÇÃO DE USO 000000000000000 – 00/00/0000 00:00:00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| INSCRIÇÃO ES TADUAL 000.00000-00 |  |  |  |  |  |  |  |  | INSC. ESTADU AL DO SUBST. TRIBUTÁRIO 000.00000-00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | CNPJ/CPF 00.000.000/0000-00 |  |  |  |  |  |  |  |  |  |
+| INSCRIÇÃO ESTADUAL 000.00000-00 |  |  |  |  |  |  |  |  | INSC. ESTADUAL DO SUBST. TRIBUTÁRIO 000.00000-00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | CNPJ/CPF 00.000.000/0000-00 |  |  |  |  |  |  |  |  |  |
 | CÓDIGO DO REGIME TRIBUTÁRIO 3 - REGIME NORMAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  | TIPO DE REGIME DE APURAÇÃO DO IBS E DA CBS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | DESTINATÁRIO / REMETENTE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| NOME / RAZÃO SOCIA L Cliente Exemplo S/A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | CNPJ / CPF 11.111.111/0001-11 |  |  |  |  |  |  |  |  |  |  | DATA DE EM ISSÃO 00/00/0000 |  |  |  |  |
-| ENDEREÇO BA Av. Cliente, 200 Ce |  |  |  |  |  |  |  |  |  |  |  |  |  | IRRO / DISTRITO ntro |  |  |  |  |  |  |  |  |  |  |  | CEP 11111-111 |  |  |  | DATA DE EN TRADA / SAÍDA 00/00/0000 |  |  |  |  |
-| MUNICÍ PIO Cidade |  |  |  |  |  |  | FONE / FAX (00) 0000-0000 |  |  |  |  |  |  | UF PR |  |  |  |  | INSCRIÇÃO ES TADUAL 111.11111-11 |  |  |  |  |  |  |  |  |  |  | HORA DE SAÍDA 00:00 |  |  |  |  |
+| NOME / RAZÃO SOCIAL Cliente Exemplo S/A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | CNPJ / CPF 11.111.111/0001-11 |  |  |  |  |  |  |  |  |  |  | DATA DE EMISSÃO 00/00/0000 |  |  |  |  |
+| ENDEREÇO Av. Cliente, 200 |  |  |  |  |  |  |  |  |  |  |  |  |  | BAIRRO / DISTRITO Centro |  |  |  |  |  |  |  |  |  |  |  | CEP 11111-111 |  |  |  | DATA DE ENTRADA / SAÍDA 00/00/0000 |  |  |  |  |
+| MUNICÍPIO Cidade |  |  |  |  |  |  | FONE / FAX (00) 0000-0000 |  |  |  |  |  |  | UF PR |  |  |  |  | INSCRIÇÃO ESTADUAL 111.11111-11 |  |  |  |  |  |  |  |  |  |  | HORA DE SAÍDA 00:00 |  |  |  |  |
 | FATURA / DUPLICATAS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| FATURA/DUPLICATA | VENCIMENTO |  |  | VALO R 0,00 |  |  |  | FATURA/DUPLICATA |  |  |  |  |  | VENCIM ENTO 00/00 |  |  |  |  | VALO R 0,00 |  |  |  |  | FATURA/DUPLICATA |  |  |  |  | VENCIM ENTO 00/00 |  |  |  |  | VALOR |
+| FATURA/DUPLICATA | VENCIMENTO |  |  | VALOR 0,00 |  |  |  | FATURA/DUPLICATA |  |  |  |  |  | VENCIMENTO 00/00 |  |  |  |  | VALOR 0,00 |  |  |  |  | FATURA/DUPLICATA |  |  |  |  | VENCIMENTO 00/00 |  |  |  |  | VALOR |
 | 000 | 00/00 |  |  |  |  |  |  | 000 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 000 |  |  |  |  |  |  |  |  |  | 0,00 |
 | TOTAL DOS PRODUTOS E TOTAL DA NOTA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| VALO R TOTAL DOS PRODUTOS 0,00 |  |  | VALO R DO FRETE 0,00 |  |  |  |  |  |  |  |  | VALO R DO SEGURO 0,00 |  |  |  |  |  |  |  |  |  | DESC ONTO 0,00 |  |  |  |  |  |  | OUT RAS DESPESAS ACESSÓRIAS 0,00 |  |  |  |  |  |
+| VALOR TOTAL DOS PRODUTOS 0,00 |  |  | VALOR DO FRETE 0,00 |  |  |  |  |  |  |  |  | VALOR DO SEGURO 0,00 |  |  |  |  |  |  |  |  |  | DESCONTO 0,00 |  |  |  |  |  |  | OUTRAS DESPESAS ACESSÓRIAS 0,00 |  |  |  |  |  |
 | VALOR TOTAL DA NOTA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 0,00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | TOTAL DO ICMS / IPI |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| BASE DE CÁLCULO DO ICMS 0,00 |  |  | VALO R DO ICMS 0,00 |  |  |  |  |  |  |  |  | BASE DE CÁLCULO DO ICMS ST 0,00 |  |  |  |  |  |  |  |  |  | VALO R DO ICMS ST 0,00 |  |  |  |  |  |  | VALO R DO IPI 0,00 |  |  |  |  |  |
+| BASE DE CÁLCULO DO ICMS 0,00 |  |  | VALOR DO ICMS 0,00 |  |  |  |  |  |  |  |  | BASE DE CÁLCULO DO ICMS ST 0,00 |  |  |  |  |  |  |  |  |  | VALOR DO ICMS ST 0,00 |  |  |  |  |  |  | VALOR DO IPI 0,00 |  |  |  |  |  |
 | VALOR DO FCP 0,00 |  |  |  |  | VALOR DO FCP RETIDO POR ST |  |  |  |  |  |  |  |  | VALOR DO DIFAL NA UF DE DESTINO 0,00 |  |  |  |  |  |  |  |  |  |  |  |  | VALOR DO FCP NA UF DE DESTINO 0,00 |  |  |  |  |  |  |  |
 |  |  |  |  |  | 0,00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | BC DO ICMS MONOFÁSICO 0,00 |  |  |  |  | VALOR DO ICMS MONOFÁSICO |  |  |  |  |  |  |  |  | BC DO ICMS MONOFÁSICO POR RETENÇÃO 0,00 |  |  |  |  |  |  |  |  |  |  |  |  | VALOR DO ICMS MONOFÁSICO POR RETENÇÃO 0,00 |  |  |  |  |  |  |  |
 |  |  |  |  |  | 0,00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | TOTAL DO IBS / CBS / IS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| VALO R DA CBS 0,00 |  |  |  |  | VALO R DO IBS UF 0,00 |  |  |  |  |  |  |  |  |  |  |  |  | VALO R DO IBS MUNICÍPIO 0,00 |  |  |  |  |  |  |  |  |  | VALO R DO IMPOSTO SELETIVO 0,00 |  |  |  |  |  |  |
+| VALOR DA CBS 0,00 |  |  |  |  | VALOR DO IBS UF 0,00 |  |  |  |  |  |  |  |  |  |  |  |  | VALOR DO IBS MUNICÍPIO 0,00 |  |  |  |  |  |  |  |  |  | VALOR DO IMPOSTO SELETIVO 0,00 |  |  |  |  |  |  |
 | VALOR DO IBS MONOFÁSICO |  |  |  |  | VALOR DA CBS MONOFÁSICA |  |  |  |  |  |  |  |  |  |  | VALOR DO IBS MONOFÁSICO POR RETENÇÃO 0,00 |  |  |  |  |  |  |  |  |  |  |  | VALOR DA CBS MONOFÁSICA POR RETENÇÃO |  |  |  |  |  |  |
 | 0,00 |  |  |  |  | 0,00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,00 |  |  |  |  |  |  |
 | CÁLCULO DO ISSQN |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| INSCRIÇÃO MUNICIPAL |  |  |  |  |  | VALOR TOTAL DOS SERVIÇOS |  |  |  |  |  |  |  |  |  |  | BASE DE CÁLCULO DO ISSQN 0,00 |  |  |  |  |  |  |  |  |  |  | VALO R DO ISSQN 0,00 |  |  |  |  |  |  |
+| INSCRIÇÃO MUNICIPAL |  |  |  |  |  | VALOR TOTAL DOS SERVIÇOS |  |  |  |  |  |  |  |  |  |  | BASE DE CÁLCULO DO ISSQN 0,00 |  |  |  |  |  |  |  |  |  |  | VALOR DO ISSQN 0,00 |  |  |  |  |  |  |
 | — |  |  |  |  |  | 0,00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | TRANSPORTADOR / VOLUMES TRANSPORTADOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | RAZÃO SOCIAL |  |  |  |  |  |  | FRETE POR CONTA |  |  |  |  |  | CÓDIGO ANTT |  |  |  |  |  |  | PLACA DO VEÍCULO |  |  |  |  |  |  | UF PR |  | CNPJ / CPF |  |  |  |  |  |
 | Transportadora Exemplo |  |  |  |  |  |  | 0 - Remente |  |  |  |  |  | — |  |  |  |  |  |  | AAA0A00 |  |  |  |  |  |  |  |  | 22.222.222/0001-22 |  |  |  |  |  |
-| ENDEREÇO |  |  |  |  |  |  |  |  |  |  | MUNICÍ PIO Cidade |  |  |  |  |  |  |  |  |  |  |  | UF |  |  |  | INSCRIÇÃO ESTADUAL |  |  |  |  |  |  |  |
+| ENDEREÇO |  |  |  |  |  |  |  |  |  |  | MUNICÍPIO Cidade |  |  |  |  |  |  |  |  |  |  |  | UF |  |  |  | INSCRIÇÃO ESTADUAL |  |  |  |  |  |  |  |
 | Rod. Exemplo, km 10 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | PR |  |  |  | 333.33333-33 |  |  |  |  |  |  |  |
-| QUANTIDADE |  | ESPÉCIE |  |  |  |  |  |  |  | MARCA |  |  |  |  |  |  | NUMERAÇÃO |  |  |  |  |  |  |  |  | PESO B RUTO 0,00 kg |  |  |  |  |  | PESO LÍQUIDO |  |  |
+| QUANTIDADE |  | ESPÉCIE |  |  |  |  |  |  |  | MARCA |  |  |  |  |  |  | NUMERAÇÃO |  |  |  |  |  |  |  |  | PESO BRUTO 0,00 kg |  |  |  |  |  | PESO LÍQUIDO |  |  |
 | 1 |  | Volume |  |  |  |  |  |  |  | — |  |  |  |  |  |  | 001 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,00 kg |  |  |
 | DADOS DOS PRODUTOS / SERVIÇOS CST / |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| DESCRIÇÃO DO PRODUTO / SERVIÇO Descrição do Produto Exemplo 1 [informações adicionais do item] [NCM 012345678] [cClassTrib 012345678] |  |  |  |  |  |  |  | CFOP CST.....000 CFOP..0000 |  |  | QTD / UN 000.000.000,00 [UN] |  |  | VLR UNIT 0.000.000.000,00 |  |  |  | VLR TOTAL 0.000.000.000,00 |  |  | BASES DE CÁLCULO ICMS..........0.000.000.000,00 I IBS / CBS...0.000.000.000,00 I IS................0.000.000.000,00 I IPI...............0.000.000.000,00 |  |  |  |  |  | ALÍQUOTAS CMS…….0,00% / CBS...0,00% BS UF…..0,00% / IPI…...0,00% BS MUN..0,00% / IS…....0,00% |  |  |  | VALOR DOS TRIBUTOS ICMS…….0.000.000,00 / CBS..0.000.000,00 IBS UF......0.000.000,00 / IPI….0.000.000,00 IBS MUN...0.000.000,00 / IS…..0.000.000,00 |  |  |  |
-| Descrição do Produto Exemplo 2 [informações adicionais do item] [NCM 012345678] [cClassTrib 012345678] |  |  |  |  |  |  |  | CST.....000 CFOP..0000 |  |  | 000.000.000,00 [UN] |  |  | 0.000.000.000,00 |  |  |  | 0.000.000.000,00 |  |  | ICMS..........0.000.000.000,00 I IBS / CBS...0.000.000.000,00 I IS................0.000.000.000,00 I IPI...............0.000.000.000,00 |  |  |  |  |  | CMS…….0,00% / CBS...0,00% BS UF…..0,05% / IPI…...0,00% BS MUN..0,05% / IS…....0,00% |  |  |  | ICMS…….0.000.000,00 / CBS..0.000.000,00 IBS UF......0.000.000,00 / IPI….0.000.000,00 IBS MUN...0.000.000,00 / IS…..0.000.000,00 |  |  |  |
+| DESCRIÇÃO DO PRODUTO / SERVIÇO Descrição do Produto Exemplo 1 [informações adicionais do item] [NCM 012345678] [cClassTrib 012345678] |  |  |  |  |  |  |  | CFOP CST.....000 CFOP..0000 |  |  | QTD / UN 000.000.000,00 [UN] |  |  | VLR UNIT 0.000.000.000,00 |  |  |  | VLR TOTAL 0.000.000.000,00 |  |  | BASES DE CÁLCULO ICMS..........0.000.000.000,00 IBS / CBS...0.000.000.000,00 IS................0.000.000.000,00 IPI...............0.000.000.000,00 |  |  |  |  |  | ALÍQUOTAS ICMS…….0,00% / CBS...0,00% IBS UF…..0,00% / IPI…...0,00% IBS MUN..0,00% / IS…....0,00% |  |  |  | VALOR DOS TRIBUTOS ICMS…….0.000.000,00 / CBS..0.000.000,00 IBS UF......0.000.000,00 / IPI….0.000.000,00 IBS MUN...0.000.000,00 / IS…..0.000.000,00 |  |  |  |
+| Descrição do Produto Exemplo 2 [informações adicionais do item] [NCM 012345678] [cClassTrib 012345678] |  |  |  |  |  |  |  | CST.....000 CFOP..0000 |  |  | 000.000.000,00 [UN] |  |  | 0.000.000.000,00 |  |  |  | 0.000.000.000,00 |  |  | ICMS..........0.000.000.000,00 IBS / CBS...0.000.000.000,00 IS................0.000.000.000,00 IPI...............0.000.000.000,00 |  |  |  |  |  | ICMS…….0,00% / CBS...0,00% IBS UF…..0,05% / IPI…...0,00% IBS MUN..0,05% / IS…....0,00% |  |  |  | ICMS…….0.000.000,00 / CBS..0.000.000,00 IBS UF......0.000.000,00 / IPI….0.000.000,00 IBS MUN...0.000.000,00 / IS…..0.000.000,00 |  |  |  |
 | DADOS ADICIONAIS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | QR CODE |  |
 | INFORMAÇÕES COMPLEMENTARES Documento emitido a título de exemplo de leiaute (Reforma Tributária – IBS/CBS/IS). |  |  |  |  |  |  |  |  |  |  |  |  |  | RESERVADO AO FISCO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 

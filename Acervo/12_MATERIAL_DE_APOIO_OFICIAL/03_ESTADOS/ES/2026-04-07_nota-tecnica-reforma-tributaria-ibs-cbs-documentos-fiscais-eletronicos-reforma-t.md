@@ -25,51 +25,48 @@ palavras_chave:
 
 <!-- página 1 -->
 SECRETARIA DE ESTADO DA FAZENDA DO ESPÍRITO SANTO | SEFAZ-ES 
-SEFAZ-ES  |  Portal da Secretaria da Fazenda  |  sefaz.es.gov.br  |  Página 1 de 3 
-NOTA TÉCNICA  |  REFORMA TRIBUTÁRIA  |  IBS / CBS  |  DOCUMENTOS FISCAIS ELETRÔNICOS 
- 
-Reforma Tributária: Atenção ao Preenchimento 
-dos Campos IBS e CBS nas Notas Fiscais 
-Eletrônicas 
- 
-Vitória, 7 de abril de 2026 
-⚠ ATENÇÃO 
-A postergação da regra de rejeição automática (UB12-10) NÃO elimina a obrigação de informar 
-o grupo “IBSCBS” nas NF-e e NFC-e. A nota pode ser autorizada sem os campos em 2026, 
-mas a obrigação legal permanece. Contribuintes que não adaptarem seus sistemas agora 
-serão impactados de forma abrupta quando a regra de rejeição for ativada. 
- 
-Contexto: 2026 como Marco Zero da Transição 
-A Lei Complementar nº 214/2025, que regula a reforma tributária no Brasil, institui 2026 como 
-o primeiro ano de preenchimento IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição 
-sobre Bens e Serviços), ainda que com alíquotas-teste reduzidas: CBS a 0,9% e IBS a 0,1%. 
-Apesar dos percentuais inicialmente modestos, esse período não deve ser interpretado como 
-uma transição opcional. Ao contrário: 2026 é o marco zero tecnológico e operacional da 
-reforma, funcionando como um ano de teste e calibração de toda a infraestrutura digital e fiscal 
-que sustentará o novo modelo tributário nas décadas seguintes. 
-A Receita Estadual do Espírito Santo alerta todos os contribuintes capixabas sobre a 
-necessidade de preenchimento correto dos campos IBS e CBS nas Notas Fiscais Eletrônicas 
-(NF-e) e Notas Fiscais de Consumidor Eletrônicas (NFC-e), em cumprimento às obrigações 
-acessórias já exigíveis em 2026. 
-Por que 2026 é o Ano Decisivo? 
-O destaque de IBS e CBS nas notas fiscais em 2026 atende a quatro objetivos centrais do 
-cronograma da reforma tributária: 
-1 
-Homologar a não-cumulatividade plena — validar na prática a geração e apropriação de 
-créditos de IBS/CBS pelos contribuintes, testando os mecanismos que eliminarão a 
-cascata tributária. 
-2 
-Testar o split payment — garantir o funcionamento da retenção e do repasse automático 
-dos novos tributos no ato do pagamento, um mecanismo inédito no sistema fiscal 
-brasileiro. 
-3 
-Ajustar sistemas e ERPs — preparar as empresas para o modelo híbrido e os novos 
-campos fiscais, evitando ajustes emergenciais quando as alíquotas atingirem os 
-patamares definitivos a partir de 2027.
+SEFAZ-ES  |  Portal da Secretaria
 
-<!-- página 2 -->
-SECRETARIA DE ESTADO DA FAZENDA DO ESPÍRITO SANTO | SEFAZ-ES 
-SEFAZ-ES  |  Portal da Secretaria da Fazenda  |  sefaz.es.gov.br  |  Página 2 de 3 
+SECRETARIA DE ESTADO DA FAZENDA DO ESPÍRITO SANTO | SEFAZ-ES
+
+|  | NOTA TÉCNICA \| REFORMA TRIBUTÁRIA \| IBS / CBS \| DOCUMENTOS FISCAIS ELETRÔNICOS |  |
+| --- | --- | --- |
+
+Reforma Tributária: Atenção ao Preenchimento dos Campos IBS e CBS nas Notas Fiscais Eletrônicas
+
+Vitória, 7 de abril de 2026
+
+|  | ⚠ ATENÇÃO |  |
+| --- | --- | --- |
+|  | A postergação da regra de rejeição automática (UB12-10) NÃO elimina a obrigação de informar |  |
+|  | o grupo “IBSCBS” nas NF-e e NFC-e. A nota pode ser autorizada sem os campos em 2026, |  |
+|  | mas a obrigação legal permanece. Contribuintes que não adaptarem seus sistemas agora |  |
+|  | serão impactados de forma abrupta quando a regra de rejeição for ativada. |  |
+
+Contexto: 2026 como Marco Zero da Transição
+
+A Lei Complementar nº 214/2025, que regula a reforma tributária no Brasil, institui 2026 como o primeiro ano de preenchimento IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição sobre Bens e Serviços), ainda que com alíquotas-teste reduzidas: CBS a 0,9% e IBS a 0,1%. Apesar dos percentuais inicialmente modestos, esse período não deve ser interpretado como uma transição opcional. Ao contrário: 2026 é o marco zero tecnológico e operacional da reforma, funcionando como um ano de teste e calibração de toda a infraestrutura digital e fiscal que sustentará o novo modelo tributário nas décadas seguintes.
+
+A Receita Estadual do Espírito Santo alerta todos os contribuintes capixabas sobre a necessidade de preenchimento correto dos campos IBS e CBS nas Notas Fiscais Eletrônicas (NF-e) e Notas Fiscais de Consumidor Eletrônicas (NFC-e), em cumprimento às obrigações acessórias já exigíveis em 2026.
+
+Por que 2026 é o Ano Decisivo?
+
+O destaque de IBS e CBS nas notas fiscais em 2026 atende a quatro objetivos centrais do cronograma da reforma tributária:
+
+| 1 |  | Homologar a não-cumulatividade plena — validar na prática a geração e apropriação de |  |
+| --- | --- | --- | --- |
+|  |  | créditos de IBS/CBS pelos contribuintes, testando os mecanismos que eliminarão a |  |
+|  |  | cascata tributária. |  |
+| 2 |  | Testar o split payment — garantir o funcionamento da retenção e do repasse automático |  |
+|  |  | dos novos tributos no ato do pagamento, um mecanismo inédito no sistema fiscal |  |
+|  |  | brasileiro. |  |
+| 3 |  | Ajustar sistemas e ERPs — preparar as empresas para o modelo híbrido e os novos |  |
+|  |  | campos fiscais, evitando ajustes emergenciais quando as alíquotas atingirem os |  |
+|  |  | patamares definitivos a partir de 2027. |  |
+
+SEFAZ-ES | Portal da Secretaria da Fazenda | sefaz.es.gov.br | Página 1 de 3
+
+da Fazenda  |  sefaz.es.gov.br  |  Página 2 de 3 
 4 
 Subsidiar o cálculo das alíquotas definitivas — as administrações tributárias utilizarão os 
 dados reais de destaque dos tributos em 2026 para fixar com precisão as alíquotas de 

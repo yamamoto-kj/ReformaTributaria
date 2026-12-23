@@ -22,63 +22,30 @@ palavras_chave:
 
 # OCPC 07 - Evidenciação na Divulgação dos Relatórios Contábil-Financeiros de Propósito Geral
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS ORIENTAÇÃO TÉCNICA OCPC 07 (R1)
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Evidenciação na Divulgação dos Relatórios Contábil-Financeiros para Fins Gerais Sumário
+ORIENTAÇÃO TÉCNICA OCPC 07 (R1)
 
-Item
+Evidenciação na Divulgação dos Relatórios Contábil-Financeiros para Fins
 
-OBJETIVO
+Gerais
 
-1–2
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 2 |
+| ALCANCE | 3 – 5 |
+| EVIDENCIAÇÃO JÁ REGULAMENTADA | 6 – 30 |
+| Principais diretrizes gerais contidas na Estrutura Conceitual para Relatórios Financeiros | 6 – 19 |
+| Principais diretrizes gerais contidas no Pronunciamento Técnico CPC 26 | 20 – 28 |
+| Principais diretrizes gerais contidas na Lei das Sociedades por Ações | 29 – 30 |
+| DIRETRIZES ADICIONAIS | 31 – 39 |
+| IAS 1 – Presentation of Financial Statements e IFRS Practice Statement 2: Making Materiality Judgements | 40 – 46 |
+| DISPOSIÇÕES TRANSITÓRIAS | 47 |
+| RAZÕES DA EMISSÃO DESTA ORIENTAÇÃO SOBRE A ELABORAÇÃO DAS NOTAS EXPLICATIVAS | IN1 – IN10 |
 
-ALCANCE
+OBJETIVO 1. O objetivo desta Orientação é tratar dos requisitos básicos de elaboração e evidenciação a serem observados quando da divulgação dos relatórios contábil-financeiros de propósito geral. 2. Esta Orientação está tratando, especificamente, da evidenciação das informações próprias das demonstrações contábil-financeiras anuais e intermediárias, em especial das contidas nas notas explicativas. ALCANCE 3. Esta Orientação trata essencialmente de questões de divulgação, não alcançando questões de reconhecimento e de mensuração. 4. Ela consolida exigências já existentes em Pronunciamentos, Interpretações e outras Orientações deste Comitê, nas disposições do IASB não divulgadas por este Comitê, bem como na Lei, sem alterar tais exigências.
 
-3–5
-
-EVIDENCIAÇÃO JÁ REGULAMENTADA
-
-6 – 30
-
-Principais diretrizes gerais contidas na Estrutura Conceitual para Relatórios Financeiros
-
-6 – 19
-
-Principais diretrizes gerais contidas no Pronunciamento Técnico CPC 26
-
-20 – 28
-
-Principais diretrizes gerais contidas na Lei das Sociedades por Ações
-
-29 – 30
-
-DIRETRIZES ADICIONAIS IAS 1 – Presentation of Financial Statements e IFRS Practice Statement 2: Making Materiality Judgements DISPOSIÇÕES TRANSITÓRIAS
-
-31 – 39
-
-RAZÕES DA EMISSÃO DESTA ORIENTAÇÃO ELABORAÇÃO DAS NOTAS EXPLICATIVAS
-
-40 – 46 47 SOBRE
-
-IN1 – IN10
-
-OBJETIVO 1.
-
-O objetivo desta Orientação é tratar dos requisitos básicos de elaboração e evidenciação a serem observados quando da divulgação dos relatórios contábil-financeiros de propósito geral.
-
-2.
-
-Esta Orientação está tratando, especificamente, da evidenciação das informações próprias das demonstrações contábil-financeiras anuais e intermediárias, em especial das contidas nas notas explicativas.
-
-ALCANCE 3.
-
-Esta Orientação trata essencialmente de questões de divulgação, não alcançando questões de reconhecimento e de mensuração.
-
-4.
-
-Ela consolida exigências já existentes em Pronunciamentos, Interpretações e outras Orientações deste Comitê, nas disposições do IASB não divulgadas por este Comitê, bem como na Lei, sem alterar tais exigências. 1
-
-OCPC 07R1
+1 OCPC 07R1
 
 5.
 
@@ -269,6 +236,20 @@ Referência a publicação feita pelo Ibracon do conjunto das Normas Internacion
 OCPC 07R1
 
 Diagrama 2 do Practice StatementDeterminando se a informação de política contábil é material
+
+<!-- figura 2abfc6d4d2c1 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Fluxo: divulgação de informação de política contábil (CPC 26)
+>
+> 1. "A transação, outro evento ou condição aos quais as informações de política contábil se relacionam é material em tamanho ou natureza, ou uma combinação de ambos?"
+>    - Não → "Informação de política contábil que se relaciona a transações imateriais, outros eventos ou condições é imaterial e não precisa ser divulgada (itens 117A e 117D do CPC 26)."
+>    - Sim → 2.
+> 2. "A informação de política contábil que se relaciona a uma transação material, outro evento ou condição em si é material para as demonstrações contábeis (item 117B do CPC 26)?"
+>    - Não → "Informação de política contábil imaterial que se relaciona a transações relevantes, outros eventos ou condições não precisa ser divulgada (itens 117A e 117D do CPC 26)."
+>    - Sim → "Informação de política contábil material deve ser divulgada (itens 117 e 117C do CPC 26)."
+> 3. As duas saídas de 2 levam (seta tracejada) à Nota: "a conclusão de uma entidade de que a informação de política contábil é imaterial não afeta os requisitos de divulgação estabelecidos em outras normas do CPC (item 117E do CPC 26)."
 
 EXEMPLOS DE APLICAÇÃO 42.
 

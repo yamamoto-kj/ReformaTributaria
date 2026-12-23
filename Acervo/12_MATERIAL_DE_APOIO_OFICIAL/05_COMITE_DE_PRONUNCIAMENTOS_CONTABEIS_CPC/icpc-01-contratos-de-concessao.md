@@ -22,55 +22,46 @@ palavras_chave:
 
 # ICPC 01 - Contratos de Concessão
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS INTERPRETAÇÃO TÉCNICA ICPC 01 (R1) CONTRATOS DE CONCESSÃO Correlação às Normas Internacionais de Contabilidade – IFRIC 12 (BV2011 BB)* Índice
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Item
+INTERPRETAÇÃO TÉCNICA ICPC 01 (R1)
 
-REFERÊNCIAS HISTÓRICO
+CONTRATOS DE CONCESSÃO
 
-1–3
+Correlação às Normas Internacionais de Contabilidade – IFRIC 12 (BV2011 BB)*
 
-ALCANCE
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| HISTÓRICO | 1 – 3 |
+| ALCANCE | 4 – 9 |
+| ASSUNTOS TRATADOS | 10 |
+| CONSENSO | 11 – 27 |
+| Tratamento dos direitos do concessionário sobre a infraestrutura | 11 |
+| Reconhecimento e mensuração do contrato | 12 – 13 |
+| Serviços de construção ou de melhoria | 14 |
+| Valor pago pelo concedente ao concessionário | 15 – 19 |
+| Serviços de operação | 20 |
+| Obrigações contratuais de recuperação da infraestrutura a um nível específico de operacionalidade | 21 |
+| Custo de empréstimos incorridos pelo concessionário | 22 |
+| Ativo financeiro | 23 – 25 |
+| Ativo intangível | 26 |
+| Itens fornecidos ao concessionário pelo concedente | 27 – 28 |
+| DISPOSIÇÕES TRANSITÓRIAS | 29 - 30 |
+| APÊNDICE A: GUIA DE APLICAÇÃO |  |
+| NOTA INFORMATIVA 1 |  |
+| NOTA INFORMATIVA 2 |  |
+| EXEMPLOS ILUSTRATIVOS |  |
 
-4–9
+*BV 2011 BB refere-se à versão das IFRSs com vigência requerida para períodos anuais iniciados em 1º de janeiro de 2011 do livro emitido pelo IASB "IFRS Consolidated without early application" (Blue Book).
 
-ASSUNTOS TRATADOS
+Referências
 
-10
+• CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-
 
-CONSENSO Tratamento dos direitos do concessionário sobre a infraestrutura Reconhecimento e mensuração do contrato Serviços de construção ou de melhoria Valor pago pelo concedente ao concessionário
+Financeiro
 
-11 – 27 11 12 – 13 14 15 – 19
-
-Serviços de operação
-
-20
-
-Obrigações contratuais de recuperação da infraestrutura a um nível específico de operacionalidade
-
-21
-
-Custo de empréstimos incorridos pelo concessionário
-
-22
-
-Ativo financeiro
-
-23 – 25
-
-Ativo intangível
-
-26
-
-Itens fornecidos ao concessionário pelo concedente DISPOSIÇÕES TRANSITÓRIAS
-
-27 – 28 29 - 30
-
-APÊNDICE A: GUIA DE APLICAÇÃO NOTA INFORMATIVA 1 NOTA INFORMATIVA 2 EXEMPLOS ILUSTRATIVOS *BV 2011 BB refere-se à versão das IFRSs com vigência requerida para períodos anuais iniciados em 1º de janeiro de 2011 do livro emitido pelo IASB "IFRS Consolidated without early application" (Blue Book). Referências •
-
-CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório ContábilFinanceiro ICPC_01_R1_rev 13
-
-• • • • • • • • • • • • • • • •
+ICPC_01_R1_rev 13
 
 CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) CPC 37 – Adoção Inicial das Normas Internacionais de Contabilidade CPC 40 – Instrumentos Financeiros: Evidenciação CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro CPC 17 – Contratos de Construção (Eliminado pela Revisão CPC 12) CPC 27 – Ativo Imobilizado CPC 06 – Operações de Arrendamento Mercantil CPC 06 – Arrendamentos (Alterado pela Revisão CPC 14) CPC 30 – Receitas (Eliminado pela Revisão CPC 12) CPC 07 – Subvenção e Assistência Governamentais CPC 20 – Custos de Empréstimos CPC 39 – Instrumentos Financeiros: Apresentação CPC 01 – Redução ao Valor Recuperável de Ativos CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes CPC 04 – Ativo Intangível CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração (Eliminado pela Revisão CPC 12)
 
@@ -278,6 +269,32 @@ Sim
 
 A infraestrutura é construída ou adquirida pelo concessionário de terceiro para o objetivo do contrato de prestação de serviço?
 
+<!-- figura 2f0a6888ff54 -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Fluxo: Estrutura contábil básica para contratos de prestação de serviço público-privado (ITG 01, Nota informativa 1, redação da Resolução CFC nº 1.376/11)
+>
+> 1. O concedente controla ou regula quais serviços o concessionário deve prestar com a infraestrutura, para quem deve prestá-los e a que preço?
+>    - Não → **FORA DO ESCOPO DA INTERPRETAÇÃO. Ver Nota Informativa 2.** (fim)
+>    - Sim → passo 2.
+> 2. O concedente controla, por meio da titularidade, direito beneficiário ou de outro modo, qualquer participação residual significativa na infraestrutura ao final do contrato de serviço? Ou a infraestrutura é utilizada no contrato durante toda a sua vida útil?
+>    - Não → **FORA DO ESCOPO DA INTERPRETAÇÃO. Ver Nota Informativa 2.** (fim)
+>    - Sim → passo 3.
+> 3. A infraestrutura é construída ou adquirida pelo concessionário de terceiro para o objetivo do contrato de prestação de serviço?
+>    - Sim → passo 5.
+>    - Não → passo 4.
+> 4. A infraestrutura é infraestrutura existente do concedente à qual é dado acesso ao concessionário para o propósito do contrato de prestação de serviço?
+>    - Sim → passo 5.
+>    - Não → **FORA DO ESCOPO DA INTERPRETAÇÃO. Ver Nota Informativa 2.** (fim)
+> 5. **DENTRO DO ESCOPO DA INTERPRETAÇÃO.** O concessionário não reconhece a infraestrutura como ativo imobilizado ou como ativo arrendado. Um colchete azul, sem seta, liga esta caixa às duas perguntas seguintes ao mesmo tempo (passos 6 e 7).
+> 6. O concessionário tem um direito contratual de receber caixa ou outro ativo financeiro do concedente, ou conforme sua instrução, conforme descrito no item 16?
+>    - Sim → **O concessionário deve reconhecer um ativo financeiro na medida em que ele tiver direito contratual de receber caixa ou outro ativo financeiro, conforme descrito no item 16.** (fim)
+>    - Não → passo 7.
+> 7. O concessionário tem um direito contratual de cobrar os usuários dos serviços públicos, conforme descrito no item 17?
+>    - Sim → **O concessionário deve reconhecer um ativo intangível na medida em que ele tiver direito contratual de receber um ativo intangível conforme descrito no item 17.** (fim)
+>    - Não → **FORA DO ESCOPO DA INTERPRETAÇÃO. Ver item 27.** (fim)
+
 Não
 
 A infraestrutura é infraestrutura existente do concedente à qual é dado acesso ao concessionário para o propósito do contrato de prestação de serviço?
@@ -310,71 +327,17 @@ O concessionário deve reconhecer um ativo intangível na medida em que ele tive
 
 ICPC_01_R1_rev 13
 
-Nota Informativa 2 Referências aos Pronunciamentos Técnicos do CPC que se aplicam a contratos típicos público - privados Esta nota acompanha, porém não faz parte da Interpretação Técnica ICPC 01. A tabela abaixo define os tipos comuns de contratos de participação do setor privado no fornecimento de serviços do setor público e dá referências aos Pronunciamentos Técnicos do CPC que se aplicam a esses contratos. A lista de tipos de contratos não é exaustiva. A finalidade da tabela é destacar a sucessão de contratos. A intenção desta Interpretação não é passar a impressão de que existem demarcações claras entre os requisitos de contabilização de contratos públicoprivados.
+Nota Informativa 2 Referências aos Pronunciamentos Técnicos do CPC que se aplicam a contratos típicos público - privados Esta nota acompanha, porém não faz parte da Interpretação Técnica ICPC 01. A tabela abaixo define os tipos comuns de contratos de participação do setor privado no fornecimento de serviços do setor público e dá referências aos Pronunciamentos Técnicos do CPC que se aplicam a esses contratos. A lista de tipos de contratos não é exaustiva. A finalidade da tabela é destacar a sucessão de contratos. A intenção desta Interpretação não é passar a impressão de que existem demarcações claras entre os requisitos de contabilização de contratos público- privados.
 
-Categoria
-
-Arrendatário
-
-Contratos típicos
-
-Propriedade ativo
-
-do
-
-Investimento capital
-
-de
-
-Risco demanda
-
-de
-
-Duração típica
-
-Arrendamento (ex.: concessionário arrenda o ativo do concedente)
-
-Contrato de serviço e/ou manutenção (tarefas específicas, ex.: cobrança de dívida)
-
-Recuperaroperartransferir
-
-Proprietário
-
-Construiroperartransferir
-
-Construir e operar
-
-Concedente Concessionário
-
-Compartilhado
-
-Concedente
-
-8-20 anos
-
-1-5 anos
-
-Concessionário e/ou concedente 25-30 anos
-
-Concedente CPC 06
-
-100% Desinvestimento/ privatização/ constituição
-
-Concessionário
-
-Concedente
-
-Interesse residual CPCs Relevantes
-
-Provedor de serviços
-
-CPC 30
-
-Concessionário Indefinida (ou pode ser limitada à licença) Concessionário
-
-ICPC 01
-
-CPC 27
+| Categoria | Arrendatário | Provedor de serviços |  |  | Proprietário |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Contratos típicos | Arrendamento (ex.: concessionário arrenda o ativo do concedente) | Contrato de serviço e/ou manutenção (tarefas específicas, ex.: cobrança de dívida) | Recuperar- operar- transferir | Construir- operar- transferir | Construir e operar | 100% Desinvestimento/ privatização/ constituição |
+| Propriedade do ativo | Concedente |  |  |  | Concessionário |  |
+| Investimento de capital | Concedente |  | Concessionário |  |  |  |
+| Risco de demanda | Compartilhado | Concedente | Concessionário e/ou concedente |  | Concessionário |  |
+| Duração típica | 8-20 anos | 1-5 anos | 25-30 anos |  |  | Indefinida (ou pode ser limitada à licença) |
+| Interesse residual | Concedente |  |  |  | Concessionário |  |
+| CPCs Relevantes | CPC 06 | CPC 30 | ICPC 01 |  | CPC 27 |  |
 
 ICPC_01_R1_rev 13
 
@@ -1138,101 +1101,24 @@ $ 1
 
 EI24. O concessionário estima que a contraprestação em relação aos serviços de construção seja o custo mais 5%. EI25. Os termos do contrato permitem ao concessionário cobrar pedágio dos motoristas que utilizam a estrada. Além disso, o concedente garante ao concessionário o valor mínimo de $ 700 e juros à taxa especificada de 6,18% para refletir a ocasião dos recebimentos de caixa. O concessionário prevê que a quantidade de veículos permanecerá constante ao longo da duração do contrato e que receberá pedágios de $ 200 em cada um dos anos 3-10. EI26. Para a finalidade deste exemplo ilustrativo, presume-se que todos os fluxos de caixa ocorram no final do ano. Dividindo o contrato EI27. O direito contratual de receber caixa do concedente pelos serviços e o direito de cobrar os ICPC_01_R1_rev 13
 
-usuários pelos serviços públicos devem ser considerados como dois ativos separados de acordo com esta Interpretação. Portanto, nesse contrato, é necessário dividir a contraprestação do concessionário em dois componentes – um componente de ativo financeiro baseado no valor garantido e um ativo intangível para o restante. Tabela 3.2 – Divisão do valor pago pelo concessionário Total
+usuários pelos serviços públicos devem ser considerados como dois ativos separados de acordo com esta Interpretação. Portanto, nesse contrato, é necessário dividir a contraprestação do concessionário em dois componentes – um componente de ativo financeiro baseado no valor garantido e um ativo intangível para o restante. Tabela 3.2 – Divisão do valor pago pelo concessionário
 
-Ativo
+|  | Total |  | Ativo |  |  | Ativo |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | financeiro |  |  | intangível |  |
+| Serviços de construção no ano 1 ($ 500x(1+5%)) 525 350 175 Serviços de construção no ano 2 ($ 500x(1+5%)) 525 350 175 Total dos serviços de construção 1.050 700 350 100% 67%(*) 33% Receita financeira, à taxa específica de 6,18% sobre o recebível (ver Tabela 3.3) 22 22 - Custos de financiamento capitalizados (juros pagos nos anos 1 e 2 x 33%) (ver Tabela 3.7) 11 - 11 Valor justo do montante devido ao concessionário 1.083 722 361 |  |  |  |  |  |  |  |
 
-Ativo
+(*) O percentual do ativo financeiro representa o montante garantido pelo concedente como uma proporção dos serviços de construção Ativo financeiro EI28. O valor devido pelo concedente, ou conforme sua instrução, em troca dos serviços de
 
-financeiro
+construção, atende à definição de recebível no Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração. O valor a receber deve ser mensurado inicialmente pelo valor justo. Ele deve ser mensurado de forma subsequente pelo custo amortizado, ou seja, pelo valor inicialmente reconhecido mais os juros acumulados sobre esse valor, menos amortizações. EI29. Nessa base, o recebível ao final dos anos 2 e 3 será: Tabela 3.3 – Mensuração do recebível
 
-intangível
+|  |  |  |  | $ |  |
+| --- | --- | --- | --- | --- | --- |
+| Serviços de construção no ano 1 alocados ao ativo financeiro 350 Recebível ao final do ano 1 350 Serviços de construção no ano 2 alocados ao ativo financeiro 350 Juros no ano 2 sobre o recebível em aberto ao final do ano 1 (6,18% x $ 350) 22 Recebível ao final do ano 2 722 Juros no ano 3 sobre o recebível em aberto ao final do ano 2 (6,18% x $ 722) 45 Recebimentos de caixa no ano 3 (ver tabela 3.5) (117) Recebível ao final do ano 3 650 |  |  |  |  |  |
 
-525
+Ativo intangível
 
-350
-
-175
-
-Serviços de construção no ano 2 ($ 500x(1+5%))
-
-525
-
-350
-
-175
-
-Total dos serviços de construção
-
-1.050
-
-700
-
-350
-
-100%
-
-67%(*)
-
-33%
-
-22
-
-22
-
-Custos de financiamento capitalizados (juros pagos nos anos 1 e 2 x 33%) (ver Tabela 3.7)
-
-11
-
-11
-
-Valor justo do montante devido ao concessionário
-
-1.083
-
-722
-
-361
-
-Serviços de construção no ano 1 ($ 500x(1+5%))
-
-Receita financeira, à taxa específica de 6,18% sobre o recebível (ver Tabela 3.3)
-
-(*) O percentual do ativo financeiro representa o montante garantido pelo concedente como uma proporção dos serviços de construção
-
-Ativo financeiro EI28. O valor devido pelo concedente, ou conforme sua instrução, em troca dos serviços de construção, atende à definição de recebível no Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração. O valor a receber deve ser mensurado inicialmente pelo valor justo. Ele deve ser mensurado de forma subsequente pelo custo amortizado, ou seja, pelo valor inicialmente reconhecido mais os juros acumulados sobre esse valor, menos amortizações. EI29. Nessa base, o recebível ao final dos anos 2 e 3 será: Tabela 3.3 – Mensuração do recebível $ Serviços de construção no ano 1 alocados ao ativo financeiro
-
-350
-
-Recebível ao final do ano 1
-
-350
-
-Serviços de construção no ano 2 alocados ao ativo financeiro
-
-350
-
-Juros no ano 2 sobre o recebível em aberto ao final do ano 1 (6,18% x $ 350)
-
-22
-
-Recebível ao final do ano 2
-
-722
-
-Juros no ano 3 sobre o recebível em aberto ao final do ano 2 (6,18% x $ 722)
-
-45
-
-Recebimentos de caixa no ano 3 (ver tabela 3.5)
-
-(117)
-
-Recebível ao final do ano 3
-
-650
-
-Ativo intangível ICPC_01_R1_rev 13
+ICPC_01_R1_rev 13
 
 EI30. De acordo com o Pronunciamento Técnico CPC 04 – Ativo Intangível, o concessionário deve reconhecer o ativo intangível pelo custo, ou seja, o valor justo da contraprestação recebida ou a receber. EI31. Durante a fase de construção do contrato, o ativo do concessionário (que representa o seu direito acumulado a ser pago por fornecer serviços de construção) deve ser classificado como direito de receber uma licença para cobrar os usuários da infraestrutura. O concessionário estima que o valor justo de sua contraprestação recebida ou a receber seja equivalente aos custos de construção previstos mais 5%. Presume-se também que, de acordo com o Pronunciamento Técnico CPC 20 - Custos de Empréstimos, o concessionário capitalize os custos de empréstimo, estimados em 6,7%, durante a fase de construção: Tabela 3.4 – Mensuração inicial do ativo intangível
 

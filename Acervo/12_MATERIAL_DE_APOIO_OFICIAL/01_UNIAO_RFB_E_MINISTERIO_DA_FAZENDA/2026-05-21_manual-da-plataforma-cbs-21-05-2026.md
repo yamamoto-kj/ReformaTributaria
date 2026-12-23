@@ -243,6 +243,14 @@ Utilize o método de entrada preferido para se autenticar (CPF e senha, conta ba
 digital...). Todos os métodos são aceitos. Se tiver dúvidas sobre como utilizar a sua conta gov.br, 
 acesse https://www.gov.br/conta para saber mais.
 
+<!-- figura 9be8ed00e580 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Tela: Portal Nacional de Tributação sobre Consumo (Beta)
+>
+> Topo: Manual, ?, Entrar com gov.br, busca. "Acesse gov.br - Faça o login na conta gov.br para aproveitar todos os serviços que o Portal Nacional de Tributação sobre Bens e Serviços tem a oferecer!". Abas: **Contribuinte**, Gestor Público. Ícones: Calcular Tributos sobre Consumo, Minhas Apurações Assistidas de CBS, Simular Pagamento de DARF de CBS, Consultar Transferências de CBS, Consultar Ressarcimentos de CBS, Atendimento sobre CBS, Gerar Credencial de Acesso para API. Cartões "Serviços para Contribuintes": Apuração, Atendimento, Controle de Acesso (botão Acessar).
+
 <!-- página 7 -->
 7
 Manual Plataforma CBS
@@ -266,6 +274,14 @@ O representante no CNPJ (responsável indicado na inscrição do CNPJ) e procura
 previamente autorizados podem representar outras pessoas. 
 Utilize o serviço “Minhas Autorizações” de Acesso para gerenciar suas autorizações, podendo 
 consultar, aceitar, rejeitar ou conceder autorizações de acesso.
+
+<!-- figura f0ee5623fa6e -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Tela: menu da conta gov.br com "Representar"
+>
+> Nome e CPF (dado de exemplo). "Sua conta é nível Ouro". Seção "Representar": campo "Digite o CPF ou CNPJ", lista "Digite um perfil de representação", botão Representar.
 
 <!-- página 8 -->
 8
@@ -295,6 +311,14 @@ momento.
  
 Como conceder a Autorização de Acesso? 
 1. Entre no site da Receita Federal e clique na opção Serviços.
+
+<!-- figura d2ad7439c470 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Tela: página inicial da Receita Federal (gov.br)
+>
+> Banner "Reforma Tributária do Consumo - Receita Federal disponibiliza versão de testes da CBS para adaptação à Reforma Tributária do Consumo". Botão Mais Notícias. Atalhos: **Serviços** (NOVO, Portal de Serviços Digitais, apontado por seta vermelha), e-CAC, Siscomex, e-Editais.
 
 <!-- página 9 -->
 9
@@ -334,6 +358,22 @@ Os serviços que estão relacionados à Reforma Tributária são:
  Consultar Ressarcimento de CBS 
  Atendimento sobre CBS 
  Gerar Credencial de Acesso para API
+
+<!-- figura 0cc53d796bad -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Tela: portal de serviços da Receita Federal, aba "Negócios"
+>
+> Ícones: Minhas Empresas e Negócios, eSocial, DCTFWeb, Minhas Dívidas e Pendências, Gerar DARF, Minhas Negociações de Dívidas, Meus Processos, Certidões Federais (CND). "Serviços para Empresas e Equiparadas": CNPJ e CAEPF, Declarações, Regimes Especiais, Pagamentos e Dívidas, Processos, **Controle de Acesso** (apontado por seta vermelha).
+
+<!-- figura 1d27caabc4f3 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Tela: Controle de Acesso
+>
+> "Permita que outras pessoas ou entidades tenham acesso a seus dados fiscais por meio de procurações ou compartilhamento." Ícones: Compartilhar Dados Fiscais; **Minhas Autorizações de Acesso** (destacado em caixa vermelha); Solicitar Procuração Digital Sem Gov.br. Link "Voltar".
 
 <!-- página 10 -->
 10
@@ -376,6 +416,22 @@ eletrônicos:
  NFCom 
  BP-e 
  BP-e TM
+
+<!-- figura bfa7acd1904e -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Tela: ícones do portal de tributação sobre consumo
+>
+> Calcular Tributos sobre Consumo; e, com cadeado: Minhas Apurações Assistidas de CBS, Simular Pagamento de DARF de CBS, Consultar Transferências de CBS, Consultar Ressarcimentos de CBS, Atendimento sobre CBS, Gerar Credencial de Acesso para API.
+
+<!-- figura b6e9a3b30596 -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Tela: Minhas Autorizações de Acesso (Portal de Serviços da Receita)
+>
+> Cabeçalho "Receita Federal, Serviços do Contribuinte", usuário "Fulano" (CPF mascarado XXX.XXX.XXX-XX). Botão **+ Nova Autorização**. Texto: "Consulte nas abas abaixo as autorizações de acesso que você concedeu e recebeu de outras pessoas. Para conceder novas autorizações, pressione o botão + Nova Autorização."
 
 <!-- página 11 -->
 11
@@ -723,6 +779,32 @@ Após clicar em Calcular, o simulador processa os dados e apresenta o resultado 
 forma estruturada, indicando, para cada tributo, a alíquota aplicável, o percentual de redução 
 legal, o valor devido e o total da operação; no caso exemplificado, o sistema retornou a aplicação
 
+<!-- figura ad196d95db21 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Tela: calculadora "Regime Geral"
+>
+> "Calcule os tributos devidos nas operações de consumo de bens e serviços, obtenha e valide o XML correspondente."
+> - Operação de Consumo: Data do Fato Gerador (art. 10 da LC 214/25) 13/01/2026; Opções **Bem** / Serviço; Local da Operação (art. 11 da LC 214/25): UF RS, Município Porto Alegre; NCM 84253110, Descrição "Reatores nucleares, caldeiras, máquinas, aparelhos e instrumentos mecânicos, e suas partes; Talhas, cadernais e..."
+> - Tributação (Grupo Principal): Situação Tributária (CST) "200 - Alíquota reduzida"; Classificação Tributária (cClassTrib) "200031 - Fornecimento dos dispositivos de acessibilidade pró..."; Valor da Base de Cálculo R$ 10.000,00; Quantidade 1,00; Unidade de Medida: Unidade.
+> - Botões: Importar, Exportar, URL, QR Code, PDF, XML; Voltar, Limpar, **Calcular**.
+
+<!-- figura 054eb69136c6 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Tela: calculadora, quadro "Resultado"
+>
+> | Tributo | Alíquota | Redução | Valor |
+> |---|---|---|---|
+> | CBS | 0,9% | 60% | R$ 36,00 |
+> | IBS Estadual | 0,1% | 60% | R$ 4,00 |
+> | IBS Municipal | 0% | 60% | R$ 0,00 |
+> | Total | - | - | R$ 40,00 |
+>
+> Coluna "Info" com ícone de detalhes em cada linha.
+
 <!-- página 19 -->
 19
 Manual Plataforma CBS
@@ -757,6 +839,17 @@ Importar: carrega no simulador um arquivo previamente exportado, restaurando o c
 completo. Gera um endereço de acesso ao cenário, para compartilhamento do 
 preenchimento e do resultado e permitindo visualizar entradas e saídas exatamente como 
 registradas, o que facilita a reprodução de comportamento e a análise de falhas pelas
+
+<!-- figura 0729d2c9cd3d -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Tela: calculadora "Regime Geral" (ações destacadas)
+>
+> "Calcule os tributos devidos nas operações de consumo de bens e serviços, obtenha e valide o XML correspondente."
+> - Operação de Consumo: Data do Fato Gerador (art. 10 da LC 214/25) 13/01/2026; Opções **Bem** / Serviço; Local da Operação (art. 11 da LC 214/25): UF RS, Município Porto Alegre; NCM 84253110, Descrição "Reatores nucleares, caldeiras, máquinas, aparelhos e instrumentos mecânicos, e suas partes; Talhas, cadernais e..."
+> - Tributação (Grupo Principal): Situação Tributária (CST) "200 - Alíquota reduzida"; Classificação Tributária (cClassTrib) "200031 - Fornecimento dos dispositivos de acessibilidade pró..."; Valor da Base de Cálculo R$ 10.000,00; Quantidade 1,00; Unidade de Medida: Unidade.
+> - Destacados por caixa vermelha e seta: Importar, Exportar, URL, QR Code, PDF, XML.
 
 <!-- página 20 -->
 20
@@ -828,6 +921,23 @@ consumo/calculadora/documentacao
 Conteúdo disponível na documentação oficial: 
  
  Guia de integração com ERP: orientação passo a passo, com exemplos práticos para
+
+<!-- figura 64ba5ae85bef -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Tela: resultado do cálculo e memória de cálculo
+>
+> | Tributo | Alíquota | Redução | Valor |
+> |---|---|---|---|
+> | CBS | 0,9% | 60% | R$ 36,00 |
+> | IBS Estadual | 0,1% | 60% | R$ 4,00 |
+> | IBS Municipal | 0% | 60% | R$ 0,00 |
+> | Total | - | - | R$ 40,00 |
+>
+> O ícone de "Info" da CBS está destacado (caixa vermelha e seta). Janela "Informações sobre o Cálculo do Tributo":
+> "Memória de Cálculo: Operação de consumo com enquadramento legal em Art. 132, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 10000.00, com alíquota de 0.900000%, sendo que esse regime define uma redução de 60.000000% na alíquota."
+> Grupo Principal: Base de Cálculo R$ 10.000,00; Alíquota 0,9%; Redução 60%; Alíquota Efetiva 0,36%; Tributo Devido R$ 36,00. Botão Fechar.
 
 <!-- página 22 -->
 22
@@ -967,6 +1077,14 @@ Saldo atualizado:  após a conclusão de uma apuração, podem ocorrer, por exem
 débitos, utilização de créditos de períodos subsequentes, devoluções que afetem a apuração 
 concluída. Esses valores são carregados na aba “Saldo Atualizado”.
 
+<!-- figura a0f109ee80db -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Tela: Apuração Assistida (CBS)
+>
+> Etapas: **Em andamento** (atual) → Período de ajuste → Concluída. Período da apuração: JAN/2026 (situação "Em andamento"). Chave: "Tem a intenção de solicitar ressarcimento de eventual saldo credor dessa apuração?" (Não). Cartões: Resultado da apuração R$ 4.446,89 C; Saldo atualizado R$ 4.446,89 C.
+
 <!-- página 25 -->
 25
 Manual Plataforma CBS
@@ -1000,6 +1118,21 @@ débitos e, portanto, não haverá créditos apropriados.
 Redutores de créditos de CBS apropriados: valores estornados de crédito, previstos na na Lei 
 Complementar nº 214 de 2025. Exemplo: estorno de crédito apropriado caso o bem adquirido
 
+<!-- figura 9daf7b7a331d -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Tela: apuração assistida, aba "Resultado"
+>
+> | Conta | CBS |
+> |---|---|
+> | Débitos | R$ 4.200,00 D |
+> | Redutores de débitos | R$ 0,00 |
+> | Créditos de CBS apropriados | R$ 380,00 C |
+> | Redutores de créditos de CBS apropriados | R$ 0,00 |
+> | Pagamentos utilizados | R$ 3.820,00 C |
+> | Resultado da apuração | R$ 0,00 |
+
 <!-- página 26 -->
 26
 Manual Plataforma CBS
@@ -1027,6 +1160,29 @@ até a Conclusão”. A partir dessa linha, os registros são de fatos posterior
 O que é possível verificar: 
  
 Débitos: valores de CBS destacados nos DFe, processados após a conclusão da apuração.
+
+<!-- figura 4d7709288bf8 -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Tela: apuração assistida, aba "Saldo Atualizado"
+>
+> Abas: Resultado, **Saldo Atualizado**, Eventos, Outras Informações.
+>
+> | Conta | CBS |
+> |---|---|
+> | Resultado da apuração até a conclusão | R$ 4.446,89 C |
+> | Registros posteriores à conclusão | R$ 0,00 |
+> | Débitos | R$ 0,00 |
+> | Redutores de débitos | R$ 0,00 |
+> | Redutores de créditos de CBS apropriados | R$ 0,00 |
+> | Pagamentos utilizados | R$ 0,00 |
+> | Desfazimento da utilização do pagamento antes da conclusão | R$ 0,00 |
+> | Pedido de ressarcimento | R$ 0,00 |
+> | Saldo credor enviado à apuração subsequente | R$ 0,00 |
+> | **Saldo atualizado** | **R$ 4.446,89 C** |
+>
+> Coluna "Ações" com ícones de consulta/visualização.
 
 <!-- página 27 -->
 27
@@ -1062,6 +1218,21 @@ aguardando a ordenação por ordem cronológica da emissão. Nessa conta é poss
 documentos em que o contribuinte figurou como fornecedor e que estão aguardando o 
 processamento. Nesse momento, a ordenação ocorrerá a cada 10 minutos e considerará a data da 
 emissão do DFe.
+
+<!-- figura 1a4303eea079 -->
+
+> **[Figura, página 27, descrita em texto a partir da imagem]**
+>
+> Tela: apuração assistida, aba "Outras Informações"
+>
+> | Conta | CBS |
+> |---|---|
+> | Débitos aguardando processamento | R$ 0,00 |
+> | Créditos acumulados passíveis de apropriação | R$ 3.780,00 C |
+> | Créditos inapropriáveis | R$ 0,00 |
+> | Pagamentos não utilizados | R$ 0,00 |
+> | Recolhimentos não utilizados | R$ 0,00 |
+> | Splits não utilizados | R$ 0,00 |
 
 <!-- página 28 -->
 28
@@ -1107,6 +1278,22 @@ seguintes campos:
 Finalidade: Nota complementar 
 Documento Fiscais Associados: Notas de fornecimento.
 
+<!-- figura 3b4aef77af5f -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Tela: Débitos Processados
+>
+> Caminho: Minhas Apurações > Apuração Assistida > Débitos Processados. "Relação de Lançamentos de Débito": colunas Emissão, Inclusão, Documento fiscal, NI do adquirente, Valor original, Valor calculado RFB, Saldo a pagar, Ações. Linha: 01/05/2026 06:24:56 | 10/05/2026 11:10:31 | ...480100 | (oculto) | R$ 25,00 | R$ 25,00 | R$ 25,00. Seta verde aponta o ícone de Ações.
+
+<!-- figura 9a5a8d555136 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Tela: "Dados da Operação" de nota complementar
+>
+> Botão Detalhar. Tipo de documento fiscal: NF-e; Chave do documento: (dado de exemplo); **Finalidade: Nota complementar** (destacado); Número do documento: (dado de exemplo); Tem documento referenciado?: Sim; Data do fato gerador 01/05/2026; Data de emissão 01/05/2026 06:24:56; Valor da operação R$ 25,90; Seguro R$ 0,00; Frete R$ 0,00; Data de inclusão 10/05/2026 11:10:31; Base de cálculo da CBS R$ 25,90; Tipo de operação SAÍDA; Local da operação SAO PAULO SP; Fornecedor (oculto); Origem SAO PAULO SP; Adquirente (oculto); Destino SAO PAULO SP.
+
 <!-- página 29 -->
 29
 Manual Plataforma CBS
@@ -1131,6 +1318,15 @@ Uma vez emitido esse documento, será lançado um débito na apuração da contr
 importante observar que a Nota de Débito de Perda em Estoque gera efeitos apenas para o emissor 
 da nota.
 
+<!-- figura 9ce2f0d63002 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Tela: débito de CBS e documentos associados
+>
+> "Contribuição sobre Bens e Serviços (CBS)", situação **Não Extinto**. Registros: Valor original R$ 25,00; Formas de extinção do débito R$ 0,00; Saldo a pagar R$ 25,00.
+> "Documentos Fiscais Associados": **Notas de fornecimento** (destacado) R$ 200,00.
+
 <!-- página 30 -->
 30
 Manual Plataforma CBS
@@ -1152,6 +1348,15 @@ Notas de Débito de Anulação de Crédito por Saídas Imunes/Isentas
 Na Apuração Assistida, ao se detalhar os débitos processados, na finalidade da nota está descrito 
 “Nota de débito – Anulação de crédito por saídas imunes ou isentas”.
 
+<!-- figura 8f7a71ab0cb6 -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: débito por nota de débito de perda em estoque
+>
+> Resultado da apuração R$ 1.000,00 D; Saldo atualizado R$ 1.000,00 D. Abas: **Resultado**, Saldo Atualizado, Eventos, Em Processamento, Outras Informações, Não Aproveitados. Débitos R$ 1.000,00 D → **Processados** R$ 1.000,00 D (destacados; seta verde no ícone de ação).
+> Abaixo: Tipo de documento fiscal NF-e; Chave do documento (dado de exemplo); **Finalidade: Nota de débito - Perda em estoque**; Número do documento (dado de exemplo); Tem documento referenciado? Não; Data do fato gerador 21/04/2026.
+
 <!-- página 31 -->
 31
 Manual Plataforma CBS
@@ -1169,6 +1374,15 @@ referenciar a nota fiscal original, mas jamais deve ser incluído o valor de CBS
  
 O adquirente, nessa situação, poderá aproveitar o crédito de CBS, de acordo com as regras do 
 regime regular.
+
+<!-- figura 52c0413dd9d7 -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Tela: débito por anulação de crédito (saídas imunes ou isentas)
+>
+> Resultado da apuração R$ 1.000,00 D; Saldo atualizado R$ 1.000,00 D. Aba **Resultado**: Débitos R$ 1.000,00 D → **Processados** R$ 1.000,00 D (destacado, seta verde); Provenientes de cancelamento ou outros eventos R$ 0,00.
+> "Registro de Operação de Consumo - Dados da Operação": NF-e; Chave do documento (dado de exemplo); **Finalidade: Nota de débito - Anulação de crédito por saídas imunes ou isentas**; Número do documento (dado de exemplo); Tem documento referenciado? Não; **Data do fato gerador 01/05/2026**; Data de emissão 08/05/2026 14:44:09; Valor da operação R$ 0,00; Seguro R$ 0,00; Frete R$ 0,00; Data de inclusão 09/05/2026; Base de cálculo da CBS R$ 0,00; Tipo de operação SAÍDA; Local da operação RIO DE JANEIRO.
 
 <!-- página 32 -->
 32
@@ -1203,6 +1417,38 @@ pagamento antecipado. Além do destaque para a finalidade “Nota de Débito –
 Antecipado”, haverá também o registro da Nota de Fornecimento, como documento fiscal 
 associado.
 
+<!-- figura 03cb81abaf6a -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Tela: débito por nota de débito de multa e juros
+>
+> Período MAI/2026 (Em andamento); Resultado da apuração R$ 1.050,00 D; Saldo atualizado R$ 1.050,00 D; botão $ Gerar DARF. Aba Resultado: Débitos R$ 1.050,00 D → **Processados** R$ 1.050,00 D; Provenientes de cancelamento ou outros eventos R$ 0,00. Cartões: Processados R$ 1.050,00; Saldo a Pagar R$ 1.050,00.
+>
+> Relação de Lançamentos de Débito (NI do adquirente oculto):
+>
+> | Emissão | Inclusão | Documento fiscal | Valor original | Valor calculado RFB | Saldo a pagar |
+> |---|---|---|---|---|---|
+> | 15/05/2026 06:24:56 | 16/05/2026 07:14:17 | ...722580 | R$ 1.000,00 | R$ 1.000,00 | R$ 1.000,00 |
+> | 15/05/2026 06:24:56 | 16/05/2026 07:15:31 | ...689920 | R$ 50,00 | R$ 50,00 | **R$ 50,00** |
+>
+> Detalhe: NF-e; Chave (dado de exemplo); **Finalidade: Nota de débito - Multa e juros**; Tem documento referenciado? Sim; Data do fato gerador 15/05/2026; Data de emissão 15/05/2026 06:24:56; Valor da operação R$ 25,90; Seguro R$ 0,00; Frete R$ 0,00; Data de inclusão 16/05/2026 07:15:31; Base de cálculo da CBS R$ 25,90; Tipo de operação SAÍDA; Local SAO PAULO SP. Documentos Fiscais Associados: **Notas de fornecimento** R$ 1.000,00.
+
+<!-- figura 1fc090939387 -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Tela: relação de créditos com nota de débito de multa e juros
+>
+> "Relação de Créditos" (NI do fornecedor oculto):
+>
+> | Inclusão | Documento fiscal | Valor original | Apropriados | Não apropriados | Tipo (rótulo) |
+> |---|---|---|---|---|---|
+> | 16/05/2026 07:14:17 | ...722580 | R$ 1.000,00 | R$ 0,00 | R$ 1.000,00 | Nota de fornecimento |
+> | 16/05/2026 07:15:31 | ...689920 | R$ 50,00 | R$ 0,00 | R$ 50,00 | Nota de Débito Multa e Juros |
+>
+> Exibir 100; 1-2 de 2 itens. Detalhe: NF-e; Chave (dado de exemplo); **Finalidade: Nota de débito - Multa e juros**; Tem documento referenciado? Sim; Data do fato gerador 15/05/2026; Data de emissão 15/05/2026 06:24:56; Valor da operação R$ 25,90; Seguro R$ 0,00; Frete R$ 0,00.
+
 <!-- página 34 -->
 34
 Manual Plataforma CBS
@@ -1226,6 +1472,26 @@ tributários, que a operação foi concluída e, na ocorrência de perecimento, 
 responsabilidade recai sobre o adquirente. 
  
 Assim, o adquirente terá que registrar esse evento para estornar a CBS que, porventura, tenha sido
+
+<!-- figura 0f9810ee75b2 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: redutor de débito por nota de débito de pagamento antecipado
+>
+> **Redutores de débitos** R$ 250,00 C: Inexigíveis por cancelamento ou outros eventos R$ 0,00; **Notas de débito - antecipação de pagamento** R$ 250,00 C (seta verde); Suspensos R$ 0,00.
+> "Registro de Operação de Consumo": NF-e; Chave (dado de exemplo); **Finalidade: Nota de débito - Pagamento antecipado**; Tem documento referenciado? Não; Data do fato gerador 15/05/2026; Data de emissão 15/05/2026 06:24:56; Valor da operação R$ 25,90; Seguro R$ 0,00; Frete R$ 0,00. Documentos Fiscais Associados: **Notas de fornecimento** R$ 250,00.
+
+<!-- figura 11ce8865fb94 -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Tela: crédito apropriado por nota de débito de pagamento antecipado
+>
+> Resultado da apuração R$ 250,00 C; Saldo atualizado R$ 250,00 C. Aba Resultado: Débitos R$ 0,00; Redutores de débitos R$ 0,00; Créditos de CBS apropriados R$ 250,00 C → **Nessa apuração** R$ 250,00 C; Recebidos da apuração anterior R$ 0,00.
+> "Créditos Apropriados nessa Apuração" (período MAI/2026): Saldo Inicial Disponível R$ 250,00; (-) Utilizados R$ 0,00; (-) Pedidos de Ressarcimento R$ 0,00; Saldo Final Disponível R$ 250,00.
+> Relação de Créditos: 16/05/2026 06:38:30 | ...802130 | Tipo Básico | Valor original R$ 250,00 | Saldo inicial disponível R$ 250,00 | Saldo final disponível R$ 250,00.
+> Dados da Operação: NF-e; Chave (dado de exemplo); **Finalidade: Nota de débito - Pagamento antecipado**; Tem documento referenciado? Não; Data do fato gerador 15/05/2026; Data de emissão 15/05/2026 06:24:56; Valor da operação R$ 25,90; Seguro R$ 0,00; Frete R$ 0,00.
 
 <!-- página 36 -->
 36
@@ -1252,6 +1518,15 @@ simulada de DARF (para fornecedor e adquirente), a impressão de DARF (sem QR Co
 código de barras para pagamento real) e o envio dessas simulações para a Apuração 
 Assistida.
 
+<!-- figura ac5728f2e9ea -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Tela: evento de Perecimento, Perda, Roubo ou Furto - FOB
+>
+> Período MAI/2026; Resultado da apuração R$ 0,00; Saldo atualizado R$ 0,00. Aba **Eventos**: Crédito presumido; Cancelamento de documentos fiscais; **Perecimento, perda, roubo ou furto durante o transporte contratado pelo adquirente - FOB** (destacado, seta verde).
+> "Detalhamento do evento na condição de adquirente": Número do evento (dado de exemplo); Data do evento 15/05/2026 18:20:02; Situação Processado; Fornecedor e Adquirente (ocultos); Chave do documento referenciado (dado de exemplo) (link); Tipo do documento referenciado NF-e; Valor do documento referenciado R$ 1.000,00; Valor do evento R$ 500,00.
+
 <!-- página 37 -->
 37
 Manual Plataforma CBS
@@ -1269,6 +1544,22 @@ Para acessar a funcionalidade, no Menu, selecione a opção Contribuinte:
  
 Depois selecione a opção Apuração:
 
+<!-- figura f23694408d2c -->
+
+> **[Figura, página 37, descrita em texto a partir da imagem]**
+>
+> Tela: menu lateral do portal Tributos sobre Bens e Serviços
+>
+> Campo Filtrar; menu recolhido: Contribuinte, Gestor Público. Rodapé: gov.br, Receita Federal, CGIBS; Estatísticas, Manual, Termos de Uso. Ao fundo, a página inicial esmaecida.
+
+<!-- figura a260b1249742 -->
+
+> **[Figura, página 37, descrita em texto a partir da imagem]**
+>
+> Tela: menu lateral do portal Tributos sobre Bens e Serviços
+>
+> Campo Filtrar; menu com "Contribuinte" aberto: Apuração, Atendimento, Controle de Acesso; e "Gestor Público". Rodapé: gov.br, Receita Federal, CGIBS; Estatísticas, Manual, Termos de Uso. Ao fundo, a página inicial esmaecida.
+
 <!-- página 38 -->
 38
 Manual Plataforma CBS
@@ -1279,6 +1570,22 @@ Na tela seguinte será exibido o menu Simular Pagamento de DARF de CBS:
  
  
 Outra opção é, na tela inicial do Portal, selecionar Simular Pagamento de DARF de CBS:
+
+<!-- figura 228a13993f77 -->
+
+> **[Figura, página 38, descrita em texto a partir da imagem]**
+>
+> Tela: menu lateral do portal Tributos sobre Bens e Serviços
+>
+> Campo Filtrar; submenu "Apuração": Calcular Tributos sobre Consumo, Minhas Apurações Assistidas de CBS, **Simular Pagamento de DARF de CBS** (destacado em vermelho), Consultar Ressarcimentos de CBS e Consultar Transferências de CBS (desabilitados). Rodapé: gov.br, Receita Federal, CGIBS; Estatísticas, Manual, Termos de Uso. Ao fundo, a página inicial esmaecida.
+
+<!-- figura ed340f25075e -->
+
+> **[Figura, página 38, descrita em texto a partir da imagem]**
+>
+> Tela: página inicial do portal com "Simular Pagamento de DARF de CBS" destacado
+>
+> Ícones: Calcular Tributos sobre Consumo; Minhas Apurações Assistidas de CBS; **Simular Pagamento de DARF de CBS** (caixa vermelha); Consultar Transferências de CBS e Consultar Ressarcimentos de CBS (desabilitados); Atendimento sobre CBS; Gerar Credencial de Acesso para API. Cartões: Apuração, Atendimento, Controle de Acesso.
 
 <!-- página 39 -->
 39
@@ -1295,6 +1602,22 @@ Informar o Número do DARF obtido a partir da Apuração e clicar em Pagar:
  
 Importante: A simulação de pagamento poderá ser feita também por Procurador. 
 Em alguns minutos o pagamento simulado vai aparecer na sua Apuração.
+
+<!-- figura 144035fc5ac1 -->
+
+> **[Figura, página 39, descrita em texto a partir da imagem]**
+>
+> Tela: Simulador Pagamento
+>
+> Aviso: "Atenção. O conteúdo desta página é meramente demonstrativo e não possui validade jurídica nem efeitos legais." "Simule pagamentos para testar os serviços disponíveis no ambiente de Homologação." Cartão **Pagamento**: "Simule o pagamento de um Documento de Arrecadação de Receitas Federais."
+
+<!-- figura bd42d581526a -->
+
+> **[Figura, página 39, descrita em texto a partir da imagem]**
+>
+> Tela: Simular Pagamento de DARF
+>
+> Aviso de conteúdo demonstrativo, sem validade jurídica. Sucesso: "Informações do pagamento simulado encaminhadas para processamento pela RFB. Dentro de alguns minutos o pagamento refletirá na Apuração Assistida." Quadro Pagar: "Insira o número do DARF no campo abaixo e clique em "pagar" para simular o pagamento." Campo Número do DARF* (exemplo: 72126117000000082). Botões Voltar, Limpar, **Pagar**.
 
 <!-- página 40 -->
 40
@@ -1324,6 +1647,14 @@ Após acessar o atendimento digital:
 2. Selecione a opção Contribuinte; 
 3. Em seguida, clique em Atendimento CBS.
 
+<!-- figura 0f3230ad8462 -->
+
+> **[Figura, página 40, descrita em texto a partir da imagem]**
+>
+> Tela: menu "Contribuinte" do portal Tributação sobre Consumo (Beta)
+>
+> **Contribuinte** (destacado): Calcular Tributos sobre Consumo; Minhas Apurações Assistidas de CBS; Consultar Ressarcimentos de CBS; Consultar Transferências de CBS; Gerar Credencial de acesso para API; **Atendimento CBS** (destacado).
+
 <!-- página 41 -->
 41
 Manual Plataforma CBS
@@ -1350,6 +1681,22 @@ formulário.
 Importante: o Atendimento Digital realizado não substitui o Processo de Consulta, conforme 
 disposto na Instrução Normativa RFB nº 2.058 de 2021.
 
+<!-- figura 5a2b75afbd0d -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento digital da Receita Federal
+>
+> "Seja bem-vindo ao atendimento digital da Receita Federal do Brasil". Cartões: Criar uma solicitação (+); Consultar uma solicitação (lupa).
+
+<!-- figura ac4081c49a43 -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento, passo 1 "Selecionar o serviço"
+>
+> Passos: 1 Selecionar o serviço, 2 Informar dados, 3 Enviar documentos. "Selecione o serviço para o qual deseja atendimento:" cartão **Atendimento CBS**.
+
 <!-- página 42 -->
 42
 Manual Plataforma CBS
@@ -1373,6 +1720,14 @@ Anexação de Arquivos
 Será possível anexar até 5 arquivos nas solicitações de atendimento. Os arquivos devem auxiliar na 
 identificação da dúvida ou amparar a análise da solicitação.
 
+<!-- figura b79baef6cb0e -->
+
+> **[Figura, página 42, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento, passo 2 "Informar dados"
+>
+> Solicitação 202600027175; Serviço: Atendimento CBS; Status: Rascunho. Identificação do requerente: CPF/CNPJ*, Nome*, Papel* (autopreenchidos pelo gov.br). Dados de contato: Email, DDD, Telefone. Comentários* ("Coloque aqui suas observações, sugestões ou reclamações"; limite de até 5000 caracteres). Botões Cancelar, Voltar, Avançar.
+
 <!-- página 43 -->
 43
 Manual Plataforma CBS
@@ -1386,6 +1741,14 @@ informações ou substituir anexos.
  
 Após a conferência, basta finalizar o envio da solicitação.
 
+<!-- figura 3e89385e9da8 -->
+
+> **[Figura, página 43, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento, passo 3 "Enviar documentos"
+>
+> Solicitação 202600027175, Atendimento CBS, Rascunho. "Anexe os arquivos solicitados": "Telas e documentos que possam detalhar a observação, sugestão ou reclamação. Tamanho máximo por arquivo: 5 MB. Formatos permitidos: .png, .jpg, .jpeg e .pdf." Enviar até 5 arquivos. Botões Cancelar, Voltar, Avançar.
+
 <!-- página 44 -->
 44
 Manual Plataforma CBS
@@ -1398,6 +1761,20 @@ Como Consultar uma Solicitação?
  
 Para acompanhar solicitações já registradas, clique na opção Consultar uma Solicitação. Será 
 exibida uma lista com todas as solicitações de atendimento cadastradas pelo contribuinte.
+
+<!-- figura 169e2e0933d2 -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento, passo 4 "Revisar solicitação"
+>
+> Solicitação 202600027175, Atendimento CBS, Rascunho. "Revise as informações enviadas:" Conversa:
+> - "Aviso legal: Este atendimento será gravado e armazenado por tempo indeterminado pela Receita Federal e não tem efeitos de interpretação da norma (Lei nº 9.430/96 e Decreto nº 70.235/1972). Para fazer uma consulta sobre a interpretação de uma norma, acesse o e-CAC (https://www.gov.br/pt-br/servicos/formalizar-consulta-sobre-interpretacao-da-legislacao-tributaria)." 11/01/2026 00:56
+> - "Olá! Em que posso ajudar?" 11/01/2026 00:56
+> - Requerente (dado de exemplo): CPF/CNPJ, Nome, Papel, Email, DDD, Telefone (ocultos); Comentários: teste. 11/01/2026 01:08
+> - Arquivo enviado: "20250817 RTC Empresas Versão 2.pdf", 11/01/2026 01:11
+>
+> Botões Cancelar, Voltar, Enviar para análise.
 
 <!-- página 45 -->
 45
@@ -1421,6 +1798,22 @@ análise;
  Aguardando atendimento especializado: após análise inicial e identificada a necessidade 
 de encaminhamento para uma área especializada;
 
+<!-- figura c9a69cec67ae -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento digital, "Consultar uma solicitação" destacado
+>
+> "Seja bem-vindo ao atendimento digital da Receita Federal do Brasil". Cartões: Criar uma solicitação; **Consultar uma solicitação** (caixa vermelha).
+
+<!-- figura e1254556c427 -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Tela: Histórico de Atendimentos
+>
+> Colunas: Número do Atendimento, Data, Serviço, Situação, Ações. Linha: 202600027175 | 09/01/2026 | Atendimento CBS | Em atendimento. Exibir 5; 1-1 de 1 itens.
+
 <!-- página 46 -->
 46
 Manual Plataforma CBS
@@ -1441,6 +1834,14 @@ A ferramenta não acessa nem disponibiliza dados sigilosos. O bot não possui ne
 com os sistemas da Receita Federal. As respostas são dadas baseadas exclusivamente nos 
 documentos inseridos na sua base de conhecimento, sem a utilização de informações externas.
 
+<!-- figura 0e78c7e8657f -->
+
+> **[Figura, página 46, descrita em texto a partir da imagem]**
+>
+> Tela: página inicial da Receita Federal com o assistente "Pergunta pro Leo"
+>
+> https://www.gov.br/receitafederal/pt-br, banner da Reforma Tributária do Consumo, atalhos Serviços, e-CAC, Siscomex, e-Editais. Seta vermelha aponta o ícone "PERGUNTA PRO LEO!".
+
 <!-- página 47 -->
 47
 Manual Plataforma CBS
@@ -1456,6 +1857,37 @@ CONSULTAS RESSARCIMENTO E TRANSFERÊNCIA CBS
  
 Os contribuintes da CBS poderão consultar seus Ressarcimentos e suas Transferências de CBS no 
 portal da Reforma Tributária:
+
+<!-- figura 5aecf71df1e0 -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Tela: portal Tributação sobre Consumo com botão de conversa
+>
+> https://consumo.tributos.gov.br, "Acesse gov.br", ícones de serviços e "Serviços para Contribuintes". Seta vermelha aponta o botão verde de chat no canto inferior.
+
+<!-- figura ab9cb98ad470 -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Tela: Assistente Virtual da RTC
+>
+> "Olá! Que bom ter você aqui! Eu sou um robô, o Assistente Virtual da RTC.
+> Eu respondo perguntas sobre conceitos básicos da Reforma Tributária do Consumo (RTC).
+> Lembre-se de que a resposta:
+> 1. Será feita por Inteligência Artificial (IA) com base somente em nosso conhecimento próprio, que está em constante evolução.
+> 2. Pode conter erros, como toda resposta gerada por IA.
+> 3. Não possui efeito vinculante, nem substitui a legislação ou os entendimentos oficiais da Receita Federal.
+> A qualquer momento, escreva Início ou Recomeçar e a gente volta para esta mensagem, ok?"
+> "Escreva abaixo a sua pergunta."
+
+<!-- figura 1c7d484fad66 -->
+
+> **[Figura, página 48, descrita em texto a partir da imagem]**
+>
+> Tela: ícones do portal
+>
+> Simular Operações de Consumo; Calculadora de Tributos sobre o Consumo; Minhas Apurações Assistidas de CBS; **Consultar Ressarcimentos de CBS** e **Consultar Transferências de CBS** (destacados em caixa vermelha).
 
 <!-- página 48 -->
 48
@@ -1482,6 +1914,14 @@ ao clicar na consulta de Ressarcimento de CBS:
  
 É possível filtrar por data dos saldos dos créditos e pesquisar diretamente por número de 
 PER/DCOMP.
+
+<!-- figura bb1d9ab6e17d -->
+
+> **[Figura, página 48, descrita em texto a partir da imagem]**
+>
+> Tela: Pedidos de Ressarcimento CBS (filtros)
+>
+> Filtros: Data Saldo Crédito (Início), Data Saldo Crédito (Fim), PER/DCOMP; "Filtros Avançados"; botões Limpar, Filtrar. Colunas: Transmissão, Nº Solicitação, Data Saldo Crédito, Detentor Crédito, Descrição Crédito, Valor Pedido (R$), Nº PERDCOMP, Ação. "FAÇA UMA PESQUISA - Preencha os campos de filtro de acordo com o interesse de pesquisa e clique em Filtrar".
 
 <!-- página 49 -->
 49
@@ -1514,6 +1954,14 @@ inclusão dos filtros avançados para refinar a busca. A tabela de resultados co
 obtida exportando o arquivo CSV. Algumas colunas podem ser suprimidas em função do tamanho 
 do dispositivo utilizado:
 
+<!-- figura 9733d23e869e -->
+
+> **[Figura, página 49, descrita em texto a partir da imagem]**
+>
+> Tela: Pedidos de Ressarcimento CBS com filtros avançados
+>
+> Data Saldo Crédito (Início) 01/01/2025, Data Saldo Crédito (Fim), PER/DCOMP. **Filtros Avançados** (circulado): Data Transmissão (Início e Fim), Número da Solicitação, Detentor do Crédito, Descrição do crédito, Valor Pedido (Mínimo e Máximo). Botões Limpar, Filtrar. Colunas: Transmissão, Nº Solicitação, Data Saldo Crédito, Detentor Crédito, Descrição Crédito, Valor Pedido (R$), Nº PERDCOMP, Ações.
+
 <!-- página 50 -->
 50
 Manual Plataforma CBS
@@ -1544,6 +1992,14 @@ identificado excesso de pagamento que deu origem à transferência;
  Data de início da transferência (dd/mm/aaaa) – data da identificação do excesso de 
 pagamento que deu origem à transferência;
 
+<!-- figura 0a73cc904d35 -->
+
+> **[Figura, página 50, descrita em texto a partir da imagem]**
+>
+> Tela: Consultar Transferências de CBS
+>
+> Totais: Em processamento R$ 0,00; Creditadas R$ 0,00; Não transferidas R$ 0,00. Quadro "Transferências": filtros Período (lista), Situação (lista), Período Inicial, Período Final, Filtros Avançados; botões Limpar, Filtrar. Colunas: Data Início, Origem, Arrecadação, Fornecedor, Adquirente, Valor, Situação, Data Situação, Ação. "FAÇA UMA PESQUISA - Preencha os campos de filtro de acordo com o interesse de pesquisa e clique em Filtrar".
+
 <!-- página 51 -->
 51
 Manual Plataforma CBS
@@ -1553,3 +2009,14 @@ Manual Plataforma CBS
 transferência e 
  Data de creditamento (dd/mm/aaaa) – data em que foi creditada a transferência na conta 
 vinculada a chave PIX do CNPJ/ CPF.
+
+<!-- figura de96bd33cfeb -->
+
+> **[Figura, página 51, descrita em texto a partir da imagem]**
+>
+> Tela: opções do filtro "Período"
+>
+> - **Mês de Apuração da CBS** (destacado)
+> - Data de Início da Transferência
+> - Data de Arrecadação
+> - Data de Creditamento

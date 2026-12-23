@@ -22,153 +22,69 @@ palavras_chave:
 
 # CPC 04 - Ativo Intangível
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 04 (R1) ATIVO INTANGÍVEL Correlação às Normas Internacionais de Contabilidade − IAS 38 (IASB – BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 04 (R1)
+
+ATIVO INTANGÍVEL
+
+Correlação às Normas Internacionais de Contabilidade − IAS 38 (IASB – BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-ALCANCE
-
-2–7
-
-DEFINIÇÕES
-
-8 – 17
-
-Ativo intangível
-
-9 – 17
-
-Identificação
-
-11 – 12
-
-Controle
-
-13 – 16
-
-Benefício econômico futuro
-
-17
-
-RECONHECIMENTO E MENSURAÇÃO
-
-18 – 67
-
-Aquisição separada
-
-25 – 32
-
-Aquisição como parte de combinação de negócios
-
-33 – 43
-
-Mensuração do valor justo de ativo intangível adquirido em combinação de negócios
-
-35 – 41
-
-Gastos subsequentes em projeto de pesquisa e desenvolvimento em andamento adquirido
-
-42 – 43
-
-Aquisição por meio de subvenção ou assistência governamentais
-
-44
-
-Permuta de ativos
-
-45 – 47
-
-Ágio derivado da expectativa de rentabilidade futura (goodwill) gerado internamente
-
-48 – 50
-
-Ativo intangível gerado internamente
-
-51 – 67
-
-Fase de pesquisa
-
-54 - 56
-
-Fase de desenvolvimento
-
-57 – 64 CPC_04(R1)_rev_21
-
-Custo de ativo intangível gerado internamente RECONHECIMENTO DE DESPESA Despesa anterior não reconhecida como ativo MENSURAÇÃO APÓS RECONHECIMENTO Método de custo
-
-65 – 67 68 – 71 71 72 – 87 74
-
-Método de reavaliação
-
-75 – 87
-
-VIDA ÚTIL
-
-88 – 96
-
-ATIVO INTANGÍVEL COM VIDA ÚTIL DEFINIDA
-
-97 – 106
-
-Período e método de amortização
-
-97 – 99
-
-Valor residual
-
-100 – 103
-
-Revisão do período e do método de amortização
-
-104 – 106
-
-ATIVO INTANGÍVEL COM VIDA ÚTIL INDEFINIDA
-
-107 – 110
-
-Revisão da vida útil
-
-109 – 110
-
-RECUPERAÇÃO DO VALOR CONTÁBIL – PERDA POR REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS
-
-111
-
-BAIXA E ALIENAÇÃO
-
-112 – 117
-
-DIVULGAÇÃO
-
-118 – 128
-
-Geral
-
-118 – 123
-
-Ativo intangível mensurado após o reconhecimento utilizando o método de reavaliação
-
-124 – 125
-
-Gasto com pesquisa e desenvolvimento
-
-126 – 127
-
-Outras informações DISPOSIÇÕES TRANSITÓRIAS Permuta de ativos similares REVOGAÇÃO DE OUTRO PRONUNCIAMENTO
-
-128 129 – 132 131 133
-
-EXEMPLOS ILUSTRATIVOS INTERPRETAÇÃO TÉCNICA DO CPC 04 Ativo Intangível – Custo com Sítio para Internet (Website Costs)
-
-Objetivo 1.
-
-O objetivo do presente Pronunciamento Técnico é definir o tratamento contábil dos ativos intangíveis que não são abrangidos especificamente em outro Pronunciamento. Este Pronunciamento estabelece que uma entidade deve reconhecer um ativo intangível apenas se determinados critérios especificados neste Pronunciamento forem atendidos. O Pronunciamento também especifica como mensurar o valor contábil dos ativos intangíveis, CPC_04(R1)_rev_21
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 7 |
+| DEFINIÇÕES | 8 – 17 |
+| Ativo intangível | 9 – 17 |
+| Identificação | 11 – 12 |
+| Controle | 13 – 16 |
+| Benefício econômico futuro | 17 |
+| RECONHECIMENTO E MENSURAÇÃO | 18 – 67 |
+| Aquisição separada | 25 – 32 |
+| Aquisição como parte de combinação de negócios | 33 – 43 |
+| Mensuração do valor justo de ativo intangível adquirido em combinação de negócios | 35 – 41 |
+| Gastos subsequentes em projeto de pesquisa e desenvolvimento em andamento adquirido | 42 – 43 |
+| Aquisição por meio de subvenção ou assistência governamentais | 44 |
+| Permuta de ativos | 45 – 47 |
+| Ágio derivado da expectativa de rentabilidade futura (goodwill) gerado internamente | 48 – 50 |
+| Ativo intangível gerado internamente | 51 – 67 |
+| Fase de pesquisa | 54 - 56 |
+| Fase de desenvolvimento | 57 – 64 |
+
+CPC_04(R1)_rev_21
+
+| Custo de ativo intangível gerado internamente | 65 – 67 |
+| --- | --- |
+| RECONHECIMENTO DE DESPESA | 68 – 71 |
+| Despesa anterior não reconhecida como ativo | 71 |
+| MENSURAÇÃO APÓS RECONHECIMENTO | 72 – 87 |
+| Método de custo | 74 |
+| Método de reavaliação | 75 – 87 |
+| VIDA ÚTIL | 88 – 96 |
+| ATIVO INTANGÍVEL COM VIDA ÚTIL DEFINIDA | 97 – 106 |
+| Período e método de amortização | 97 – 99 |
+| Valor residual | 100 – 103 |
+| Revisão do período e do método de amortização | 104 – 106 |
+| ATIVO INTANGÍVEL COM VIDA ÚTIL INDEFINIDA | 107 – 110 |
+| Revisão da vida útil | 109 – 110 |
+| RECUPERAÇÃO DO VALOR CONTÁBIL – PERDA POR REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS | 111 |
+| BAIXA E ALIENAÇÃO | 112 – 117 |
+| DIVULGAÇÃO | 118 – 128 |
+| Geral | 118 – 123 |
+| Ativo intangível mensurado após o reconhecimento utilizando o método de reavaliação | 124 – 125 |
+| Gasto com pesquisa e desenvolvimento | 126 – 127 |
+| Outras informações | 128 |
+| DISPOSIÇÕES TRANSITÓRIAS | 129 – 132 |
+| Permuta de ativos similares REVOGAÇÃO DE OUTRO PRONUNCIAMENTO | 131 133 |
+| EXEMPLOS ILUSTRATIVOS |  |
+| INTERPRETAÇÃO TÉCNICA DO CPC 04 |  |
+| Ativo Intangível – Custo com Sítio para Internet (Website Costs) |  |
+
+Objetivo 1. O objetivo do presente Pronunciamento Técnico é definir o tratamento contábil dos ativos intangíveis que não são abrangidos especificamente em outro Pronunciamento. Este Pronunciamento estabelece que uma entidade deve reconhecer um ativo intangível apenas se determinados critérios especificados neste Pronunciamento forem atendidos. O Pronunciamento também especifica como mensurar o valor contábil dos ativos intangíveis,
+
+CPC_04(R1)_rev_21
 
 exigindo divulgações específicas sobre esses ativos. Alcance 2.
 
@@ -702,38 +618,30 @@ Qualquer gasto interno com o desenvolvimento e funcionamento do website de uma e
 
 Um website que seja reconhecido como ativo intangível nos termos do item 8 desta CPC_04(R1)_rev_21
 
-Interpretação deve ser mensurado após o reconhecimento inicial aplicando-se os requerimentos estipulados nos itens 72 a 87 do Pronunciamento Técnico CPC 04. A melhor estimativa da vida útil de um website deve ser curta. Apêndice da Interpretação Técnica Este Apêndice é apenas ilustrativo e não faz parte da Interpretação. A finalidade do Apêndice é ilustrar exemplos de gastos que ocorrem durante cada uma das fases descritas nos itens 2 e 3 da Interpretação e ilustrar a aplicação da Interpretação para ajudar no esclarecimento do seu sentido. Não se destina a ser uma lista de verificações exaustiva dos gastos que possam ser incorridos. EXEMPLOS DE APLICAÇÃO Fase/Natureza do gasto Planejamento • realização de estudos de viabilidade. • definição de especificações de hardware e de software. • avaliação de produtos e fornecedores alternativos. • seleção de preferências. Desenvolvimento infraestrutura
+Interpretação deve ser mensurado após o reconhecimento inicial aplicando-se os requerimentos estipulados nos itens 72 a 87 do Pronunciamento Técnico CPC 04. A melhor estimativa da vida útil de um website deve ser curta. Apêndice da Interpretação Técnica Este Apêndice é apenas ilustrativo e não faz parte da Interpretação. A finalidade do Apêndice é ilustrar exemplos de gastos que ocorrem durante cada uma das fases descritas nos itens 2 e 3 da Interpretação e ilustrar a aplicação da Interpretação para ajudar no esclarecimento do seu sentido. Não se destina a ser uma lista de verificações exaustiva dos gastos que possam ser incorridos. EXEMPLOS DE APLICAÇÃO
 
-de
+| Fase/Natureza do gasto | Tratamento contábil |
+| --- | --- |
+| Planejamento |  |
+| • realização de estudos de viabilidade. • definição de especificações de hardware e de software. • avaliação de produtos e fornecedores alternativos. • seleção de preferências. | Reconhecer como despesa quando incorrido de acordo com o item 54 do Pronunciamento Técnico CPC 04. |
+| Desenvolvimento de aplicações e da infraestrutura |  |
+| • compra ou desenvolvimento de hardware. | Aplicar os requerimentos do Pronunciamento Técnico CPC 27 - Ativo Imobilizado. |
+| • obtenção de um nome de domínio. • desenvolvimento de software operativo (por exemplo, sistema operativo e software de servidor). • desenvolvimento de código para a aplicação. • instalação das aplicações desenvolvidas no servidor. • stress teste. | Reconhecer como despesa quando incorrido, a menos que o dispêndio possa ser diretamente atribuído à preparação do website para funcionar da forma pretendida pela administração, e que o website satisfaça os critérios de reconhecimento dos itens 21 e 57 do Pronunciamento Técnico CPC 04*. |
+| Desenvolvimento do desenho gráfico |  |
+| • desenho da aparência (por exemplo, layout e cor) das páginas web. | Reconhecer como despesa quando incorrido, a menos que o gasto possa ser diretamente atribuído à preparação do website para funcionar da forma pretendida pela administração, e que o website satisfaça os critérios de reconhecimento dos itens 21 e 57 do Pronunciamento Técnico CPC 04*. |
+| Desenvolvimento do conteúdo |  |
+| • criação, aquisição, preparação (por exemplo, | Reconhecer como despesa quando incorrido de |
 
-aplicações
+CPC_04(R1)_rev_21
 
-Tratamento contábil Reconhecer como despesa quando incorrido de acordo com o item 54 do Pronunciamento Técnico CPC 04.
+| Fase/Natureza do gasto | Tratamento contábil |
+| --- | --- |
+| criação de ligações e identificação de códigos) e transferência de informação, seja de natureza textual ou gráfica, no website, antes da conclusão do desenvolvimento do website. Exemplos de conteúdo incluem informação sobre a entidade, produtos ou serviços disponibilizados para venda, e tópicos para acesso dos assinantes. | acordo com o item 69(c) do Pronunciamento Técnico CPC 04 até o ponto em que o conteúdo seja desenvolvido para divulgar e promover os próprios produtos e serviços da entidade (por exemplo, fotografias digitais dos produtos). De outro modo, reconhecer como despesa quando incorrido, a menos que o dispêndio possa ser diretamente atribuído à preparação do website para funcionar da forma pretendida pela administração, e que o website satisfaça os critérios de reconhecimento dos itens 21 e 57 do Pronunciamento Técnico CPC 04*. |
+| Funcionamento |  |
+| • atualização de gráficos e revisão do conteúdo. • adição de novas funções, características e conteúdo. • registro do website em sistemas de pesquisa. • cópia de segurança dos dados. • revisão da segurança do acesso. • análise da utilização do website. | Avaliar se satisfaz a definição de ativo intangível e os critérios de reconhecimento definidos no item 18 do Pronunciamento Técnico CPC 04, caso em que o gasto deve ser reconhecido como valor do ativo do website. |
+| Outros |  |
+| • Custos administrativos, com vendas, e outros gerais, a menos que possam ser diretamente atribuídos à preparação do website para funcionar da forma pretendida pela administração. • ineficiências claramente identificadas e perdas operacionais iniciais incorridas antes de o website atingir o desempenho planejado (por exemplo, testes de início de operação). • treinamento de empregados para operar o website. | Reconhecer como despesa quando incorrido, de acordo com os itens 65 a 70 do Pronunciamento Técnico CPC 04. |
 
-da
-
-• compra ou desenvolvimento de hardware.
-
-Aplicar os requerimentos do Pronunciamento Técnico CPC 27 - Ativo Imobilizado.
-
-• obtenção de um nome de domínio. • desenvolvimento de software operativo (por exemplo, sistema operativo e software de servidor). • desenvolvimento de código para a aplicação. • instalação das aplicações desenvolvidas no servidor. • stress teste.
-
-Reconhecer como despesa quando incorrido, a menos que o dispêndio possa ser diretamente atribuído à preparação do website para funcionar da forma pretendida pela administração, e que o website satisfaça os critérios de reconhecimento dos itens 21 e 57 do Pronunciamento Técnico CPC 04*.
-
-Desenvolvimento do desenho gráfico • desenho da aparência (por exemplo, layout e cor) das páginas web.
-
-Reconhecer como despesa quando incorrido, a menos que o gasto possa ser diretamente atribuído à preparação do website para funcionar da forma pretendida pela administração, e que o website satisfaça os critérios de reconhecimento dos itens 21 e 57 do Pronunciamento Técnico CPC 04*.
-
-Desenvolvimento do conteúdo • criação, aquisição, preparação (por exemplo, Reconhecer como despesa quando incorrido de CPC_04(R1)_rev_21
-
-Fase/Natureza do gasto criação de ligações e identificação de códigos) e transferência de informação, seja de natureza textual ou gráfica, no website, antes da conclusão do desenvolvimento do website. Exemplos de conteúdo incluem informação sobre a entidade, produtos ou serviços disponibilizados para venda, e tópicos para acesso dos assinantes.
-
-Tratamento contábil acordo com o item 69(c) do Pronunciamento Técnico CPC 04 até o ponto em que o conteúdo seja desenvolvido para divulgar e promover os próprios produtos e serviços da entidade (por exemplo, fotografias digitais dos produtos). De outro modo, reconhecer como despesa quando incorrido, a menos que o dispêndio possa ser diretamente atribuído à preparação do website para funcionar da forma pretendida pela administração, e que o website satisfaça os critérios de reconhecimento dos itens 21 e 57 do Pronunciamento Técnico CPC 04*.
-
-Funcionamento • atualização de gráficos e revisão do conteúdo. • adição de novas funções, características e conteúdo. • registro do website em sistemas de pesquisa. • cópia de segurança dos dados. • revisão da segurança do acesso. • análise da utilização do website.
-
-Avaliar se satisfaz a definição de ativo intangível e os critérios de reconhecimento definidos no item 18 do Pronunciamento Técnico CPC 04, caso em que o gasto deve ser reconhecido como valor do ativo do website.
-
-Outros • Custos administrativos, com vendas, e outros Reconhecer como despesa quando incorrido, de gerais, a menos que possam ser diretamente acordo com os itens 65 a 70 do Pronunciamento atribuídos à preparação do website para Técnico CPC 04. funcionar da forma pretendida pela administração. • ineficiências claramente identificadas e perdas operacionais iniciais incorridas antes de o website atingir o desempenho planejado (por exemplo, testes de início de operação). • treinamento de empregados para operar o website. * Todo o custo com o desenvolvimento de um website exclusivo ou principalmente para promover e anunciar os próprios produtos e serviços da entidade deve ser reconhecido como despesa quando incorrido, de acordo com o item 68 do Pronunciamento Técnico CPC 04.
+* Todo o custo com o desenvolvimento de um website exclusivo ou principalmente para promover e anunciar os próprios produtos e serviços da entidade deve ser reconhecido como despesa quando incorrido, de acordo com o item 68 do Pronunciamento Técnico CPC 04.
 
 CPC_04(R1)_rev_21

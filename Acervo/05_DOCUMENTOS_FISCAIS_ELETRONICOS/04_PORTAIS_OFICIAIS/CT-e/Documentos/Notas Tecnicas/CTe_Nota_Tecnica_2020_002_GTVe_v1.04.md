@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2020_002_GTVe_v1.04
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2020_002_GTVe_v1.04.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2020_002_GTVe_v1.04.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2020.002
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2020.002
 
 GTVe – Guia de Transporte de Valores Eletrônica
 
@@ -60,8 +60,6 @@ Versão Publicação Descrição
 | 1.03 |  | 09/2020 |  |  | Regras de restrição do tipo de evento x modelo |  |
 | 1.04 |  | 09/2020 |  |  | Ajuste na regra 894 |  |
 
-1.04 09/2020 Ajuste na regra 894
-
 Página 3 / 35
 
 
@@ -71,9 +69,9 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -116,11 +114,11 @@ contribuinte deve transmitir uma GTVe (modelo 64) através do Web Service de rec
 
 receberá o resultado do processamento na mesma conexão.
 
-Função: serviço destinado à recepção de mensagens de envio de GTVe (modelo 64).  Processo: síncrono.  Método: cteRecepcaoGTVe  Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
+Função: serviço destinado à recepção de mensagens de envio de GTVe (modelo 64). Processo: síncrono. Método: cteRecepcaoGTVe Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
 
-1.1.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML da GTVe está definido ao final desta Nota técnica. Schema XML: GTVe_v9.99.xsd
+1.1.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML da GTVe está definido ao final desta Nota técnica. Schema XML: GTVe_v9.99.xsd
 
-1.1.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com a mensagem do resultado do envio da GTVe Schema XML: retGTVe_v9.99.xsd
+1.1.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com a mensagem do resultado do envio da GTVe Schema XML: retGTVe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -156,13 +154,15 @@ preencher o campo com o Nro do Protocolo, precedido com o literal “ID” PR05 
 | Validação do Certificado Digital do Transmissor (protocolo TLS) |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| A01 Certificado de Transmissor Inválido: Obrig. 280 Rej. - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" |  |  |  |  |
+| A01 Certificado de Transmissor Inválido: - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" Obrig. 280 Rej. |  |  |  |  |
 | A02 Validade do Certificado (data início e data fim) Obrig. 281 Rej. |  |  |  |  |
-| A03 Verificar a Cadeia de Certificação: Obrig. 283 Rej. - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado |  |  |  |  |
-| A04 LCR do Certificado de Transmissor Obrig. 286 Rej. - Falta o endereço da LCR (CRL DistributionPoint) - LCR indisponível - LCR inválida |  |  |  |  |
+| A03 Verificar a Cadeia de Certificação: - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado Obrig. 283 Rej. |  |  |  |  |
+| A04 LCR do Certificado de Transmissor - Falta o endereço da LCR (CRL DistributionPoint) - LCR indisponível - LCR inválida Obrig. 286 Rej. |  |  |  |  |
 | A05 Certificado do Transmissor revogado Obrig. 284 Rej. |  |  |  |  |
 | A06 Certificado Raiz difere da "ICP-Brasil" Obrig. 285 Rej. |  |  |  |  |
 | A07 Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3 Obrig. 282 Rej. |  |  |  |  |
+
+As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo TLS e não precisam ser
 
 implementadas. A validação A06 também pode ser realizada pelo protocolo, mas pode falhar se
 
@@ -180,11 +180,13 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 | Validação Inicial da Mensagem no Web Service |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Verificar compactação da mensagem da área de dados B00 Observação: O sistema do autorizador deverá descompactar mensagem da área de Obrig. 244 Rej. Dados. Todas as validações seguintes serão aplicadas sobre o XML descompactado |  |  |  |  |
+| B00 Verificar compactação da mensagem da área de dados Observação: O sistema do autorizador deverá descompactar mensagem da área de Dados. Todas as validações seguintes serão aplicadas sobre o XML descompactado Obrig. 244 Rej. |  |  |  |  |
 | B01 Tamanho do XML de Dados superior a 512 Kbytes Obrig. 214 Rej. |  |  |  |  |
 | B02 XML de Dados Mal Formado Obrig. 243 Rej. |  |  |  |  |
 | B03 Verificar se o Serviço de processamento está Paralisado Momentaneamente Obrig. 108 Rej. |  |  |  |  |
 | B04 Verificar se o Serviço de processamento está Paralisado sem Previsão Obrig. 109 Rej. |  |  |  |  |
+
+A mensagem será descartada se o tamanho exceder o limite previsto (512 KB) A aplicação do
 
 contribuinte não poderá permitir a geração de mensagem com tamanho superior a 512 KB. Caso isto
 
@@ -208,7 +210,7 @@ se o Web Service não ficar disponível quando o serviço estiver paralisado.
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
 | D01 Verificar Schema XML da Área de Dados Obrig. 225 Rej. |  |  |  |  |
-| D02 Verificar a existência de qualquer namespace diverso do namespace padrão do projeto Obrig. 598 Rej. (http://www.portalfiscal.inf.br/cte) |  |  |  |  |
+| D02 Verificar a existência de qualquer namespace diverso do namespace padrão do projeto (http://www.portalfiscal.inf.br/cte) Obrig. 598 Rej. |  |  |  |  |
 | D03 Verificar a existência de caracteres de edição no início ou fim da msg. ou entre as tags Obrig. 599 Rej. |  |  |  |  |
 | D04 Verificar o uso de prefixo no namespace Obrig. 404 Rej. |  |  |  |  |
 | D05 Verificar se o XML utiliza codificação diferente de UTF-8 Obrig. 402 Rej. |  |  |  |  |
@@ -219,11 +221,11 @@ se o Web Service não ficar disponível quando o serviço estiver paralisado.
 | Validações do Certificado utilizado na Assinatura Digital da GTVe |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Certificado de Assinatura Inválido: - Certificado de Assinatura inexistente na mensagem E01 - Versão difere “3” Obrig. 290 Rej. - Basic Constraint = true (não pode ser Certificado de AC) - KeyUsage não define “Autenticação Cliente” |  |  |  |  |
+| E01 Certificado de Assinatura Inválido: - Certificado de Assinatura inexistente na mensagem - Versão difere “3” - Basic Constraint = true (não pode ser Certificado de AC) - KeyUsage não define “Autenticação Cliente” Obrig. 290 Rej. |  |  |  |  |
 | E02 Validade do Certificado (data início e data fim) Obrig. 291 Rej. |  |  |  |  |
 | E03 Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3 Obrig. 292 Rej. |  |  |  |  |
-| Verificar a Cadeia de Certificação: - Certificado da AC emissora não cadastrado na SEFAZ E04 Obrig. 293 Rej. - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado |  |  |  |  |
-| LCR do Certificado de Assinatura E05 - Falta o endereço da LCR (CRL DistributionPoint) Obrig. 296 Rej. - Erro no acesso à LCR |  |  |  |  |
+| E04 Verificar a Cadeia de Certificação: - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado Obrig. 293 Rej. |  |  |  |  |
+| E05 LCR do Certificado de Assinatura - Falta o endereço da LCR (CRL DistributionPoint) - Erro no acesso à LCR Obrig. 296 Rej. |  |  |  |  |
 | E06 Certificado de Assinatura revogado Obrig. 294 Rej. |  |  |  |  |
 | E07 Certificado Raiz difere da “ICP-Brasil” Obrig. 295 Rej. |  |  |  |  |
 
@@ -239,7 +241,7 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 | Validações da Assinatura Digital da GTVe |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| Assinatura difere do padrão do Projeto: - Não assinado o atributo “ID” (falta “Reference URI” na assinatura) F01 (*validado também pelo Schema) Obrig. 298 Rej. - Faltam os “Transform Algorithm” previstos na assinatura (“C14N” e “Enveloped”) Estas validações são implementadas pelo Schema XML da Signature |  |  |  |  |
+| F01 Assinatura difere do padrão do Projeto: - Não assinado o atributo “ID” (falta “Reference URI” na assinatura) (*validado também pelo Schema) - Faltam os “Transform Algorithm” previstos na assinatura (“C14N” e “Enveloped”) Estas validações são implementadas pelo Schema XML da Signature Obrig. 298 Rej. |  |  |  |  |
 | F02 Valor da assinatura (SignatureValue) difere do valor calculado Obrig. 297 Rej. |  |  |  |  |
 | F03 CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital Obrig. 213 Rej. |  |  |  |  |
 
@@ -250,23 +252,23 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 | # | Regra de Validação | Crítica | Msg | Efeito |
 | Validações Gerais |  |  |  |  |
 | Q01 Verificar se o tipo do ambiente da GTVe difere do ambiente do Web Service Obrig. 252 Rej. |  |  |  |  |
-| Se Tipo do Ambiente for igual 2 (homologação) o campo razão social (xNome) do Q02 remetente deve ser informado com a literal: Obrig. 646 Rej. “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” |  |  |  |  |
-| Q03 Se Tipo do Ambiente for igual 2 (homologação) o campo razão social (xNome) do destinatário deve ser informado com a literal: Obrig. 649 Rej. “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” |  |  |  |  |
+| Q02 Se Tipo do Ambiente for igual 2 (homologação) o campo razão social (xNome) do remetente deve ser informado com a literal: “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Obrig. 646 Rej. |  |  |  |  |
+| Q03 Se Tipo do Ambiente for igual 2 (homologação) o campo razão social (xNome) do destinatário deve ser informado com a literal: “CT-E EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” Obrig. 649 Rej. |  |  |  |  |
 | Q04 A série informada não deve estar na faixa entre 890-899 (reservada) Obrig. 670 Rej. |  |  |  |  |
 | Q05 Código da UF do Emitente difere da UF Autorizadora Obrig. 226 Rej. |  |  |  |  |
 | Q06 Sigla da UF do Emitente difere da UF Autorizadora Obrig. 247 Rej. |  |  |  |  |
-| Q07 Se forma de emissão da GTVe for diferente de 2 (Contingência Off-line): Obrig. 874 Rej. dhCont e xJust não devem ser informados |  |  |  |  |
-| Q08 Se forma de emissão da GTVe for igual a 2 (Contingência Off-line): Obrig. 587 Rej. dhCont e xJust devem ser informados |  |  |  |  |
-| Q09 Se Data de entrada em contingência estiver informada, esta deve ser menor ou igual Obrig. 588 Rej. à data de emissão |  |  |  |  |
-| Q10 Se Ambiente de Autorização SVC: Obrig. 516 Rej. - Tipo de Emissão difere do tpEmis da SVC (7=SVC-RS e 8=SVC-SP) |  |  |  |  |
+| Q07 Se forma de emissão da GTVe for diferente de 2 (Contingência Off-line): dhCont e xJust não devem ser informados Obrig. 874 Rej. |  |  |  |  |
+| Q08 Se forma de emissão da GTVe for igual a 2 (Contingência Off-line): dhCont e xJust devem ser informados Obrig. 587 Rej. |  |  |  |  |
+| Q09 Se Data de entrada em contingência estiver informada, esta deve ser menor ou igual à data de emissão Obrig. 588 Rej. |  |  |  |  |
+| Q10 Se Ambiente de Autorização SVC: - Tipo de Emissão difere do tpEmis da SVC (7=SVC-RS e 8=SVC-SP) Obrig. 516 Rej. |  |  |  |  |
 | Q11 Chave de acesso inválida (modelo diferente de 64) Obrig. 875 Rej. |  |  |  |  |
-| Q12 Verificar Campo ID: - Falta literal "CTe" Obrig. 227 Rej. - Chave de Acesso do campo ID difere da concatenação dos campos correspondentes |  |  |  |  |
-| Q13 Dígito Verificador inválido da Chave de acesso resultante da concatenação dos Obrig. 253 Rej. campos correspondentes |  |  |  |  |
-| Q14 Se indicador de tomador for igual a Contribuinte (indIEToma=1): - Rejeitar se o tomador indicado (toma ou tomaTerceiro) não possuir informação da Obrig. 481 Rej. IE ou se estiver informado “ISENTO” |  |  |  |  |
-| Q15 Se indicador de tomador for igual a Isento de Inscrição (indIEToma=2): - Rejeitar se o tomador indicado (toma ou tomaTerceiro) não possuir informação de Obrig. 482 Rej. IE ou se estiver informada diferente do literal “ISENTO" |  |  |  |  |
-| Q16 Rejeitar quando informado tomador como Contribuinte Isento de Inscrição Estadual (indIEToma=2) em UF que não permite esta situação, conforme abaixo: Obrig. 617 Rej. - AM, BA, CE, GO, MG, MS, MT, PE, RN, SE, SP |  |  |  |  |
+| Q12 Verificar Campo ID: - Falta literal "CTe" - Chave de Acesso do campo ID difere da concatenação dos campos correspondentes Obrig. 227 Rej. |  |  |  |  |
+| Q13 Dígito Verificador inválido da Chave de acesso resultante da concatenação dos campos correspondentes Obrig. 253 Rej. |  |  |  |  |
+| Q14 Se indicador de tomador for igual a Contribuinte (indIEToma=1): - Rejeitar se o tomador indicado (toma ou tomaTerceiro) não possuir informação da IE ou se estiver informado “ISENTO” Obrig. 481 Rej. |  |  |  |  |
+| Q15 Se indicador de tomador for igual a Isento de Inscrição (indIEToma=2): - Rejeitar se o tomador indicado (toma ou tomaTerceiro) não possuir informação de IE ou se estiver informada diferente do literal “ISENTO" Obrig. 482 Rej. |  |  |  |  |
+| Q16 Rejeitar quando informado tomador como Contribuinte Isento de Inscrição Estadual (indIEToma=2) em UF que não permite esta situação, conforme abaixo: - AM, BA, CE, GO, MG, MS, MT, PE, RN, SE, SP Obrig. 617 Rej. |  |  |  |  |
 | Validações da Data de Emissão |  |  |  |  |
-| Data/Hora de Emissão posterior à Data/Hora de Recebimento (A SEFAZ Virtual deve considerar a hora local do emissor para a validação). Q17 A SEFAZ deve tolerar uma diferença máxima de 5 minutos quando a data/hora de Obrig. 212 Rej. emissão for maior que a data de recebimento, em função da sincronização de horário de servidores. |  |  |  |  |
+| Q17 Data/Hora de Emissão posterior à Data/Hora de Recebimento (A SEFAZ Virtual deve considerar a hora local do emissor para a validação). A SEFAZ deve tolerar uma diferença máxima de 5 minutos quando a data/hora de emissão for maior que a data de recebimento, em função da sincronização de horário de servidores. Obrig. 212 Rej. |  |  |  |  |
 
 Página 8 / 35
 
@@ -275,28 +277,28 @@ Página 8 / 35
 
 Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 
-| Se tipo de emissão for diferente de Contingência Off-line (tpEmis=2): Q18 Data-Hora de Emissão com atraso superior a 30 dias em relação ao horário de Obrig. 228 Rej. recepção na SEFAZ Autorizadora. |  |  |
+| Q18 Se tipo de emissão for diferente de Contingência Off-line (tpEmis=2): Data-Hora de Emissão com atraso superior a 30 dias em relação ao horário de recepção na SEFAZ Autorizadora. Obrig. 228 Rej. |  |  |
 | --- | --- | --- |
 | Validações do Emitente |  |  |
 | Q19 Validar CNPJ Emitente (dígito controle, zeros ou nulo) Obrig. 207 Rej. |  |  |
 | Q20 IE Emitente deve ser informada (zeros ou nulo) Obrig. 229 Rej. |  |  |
-| Validar IE Emitente (erro no dígito de controle) Obs.: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE, Q21 se necessário. Obrig. 209 Rej. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. |  |  |
-| Validar IE do Substituto Tributário, quando esta for informada (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE, se necessário. Q22 Obrig. 614 Rej. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador Exemplo: A validação dessa IE deverá levar em consideração da UF do tomador da GTVe |  |  |
-| Q23 Acessar Cadastro de Emitentes (Chave: UF, IE): Facult. 230 Rej. - IE emitente não cadastrada |  |  |
+| Q21 Validar IE Emitente (erro no dígito de controle) Obs.: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE, se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. Obrig. 209 Rej. |  |  |
+| Q22 Validar IE do Substituto Tributário, quando esta for informada (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE, se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador Exemplo: A validação dessa IE deverá levar em consideração da UF do tomador da GTVe Obrig. 614 Rej. |  |  |
+| Q23 Acessar Cadastro de Emitentes (Chave: UF, IE): - IE emitente não cadastrada Facult. 230 Rej. |  |  |
 | Q24 - IE Emitente deve estar vinculada ao CNPJ (tratar Regime Especial de IE única) Obrig. 231 Rej. |  |  |
 | Q25 - Emitente deve estar habilitado na base de dados para emissão do CT-e OS Obrig. 203 Rej. |  |  |
 | Q26 - Emitente em situação irregular perante o Fisco Obrig. 301 Rej. |  |  |
-| Q27 Município do Emitente diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF é compatível com a sigla da UF Obrig. 712 Rej. informada) |  |  |
+| Q27 Município do Emitente diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF é compatível com a sigla da UF informada) Obrig. 712 Rej. |  |  |
 | Q28 Código do Município Emitente inexistente (Tabela Municípios do IBGE) Obrig. 713 Rej. |  |  |
 | Validações do Remetente |  |  |
-| Q29 Se CNPJ Remetente informado: Obrig. 415 Rej. - Validar CNPJ Remetente (dígito de controle, zeros) |  |  |
-| Q30 Se CPF Remetente informado: Obrig. 416 Rej. - Validar CPF Remetente (dígito de controle, zeros) |  |  |
-| Q31 Município do Remetente deve pertencer à UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF é compatível com a Obrig. 418 Rej. sigla da UF informada) |  |  |
+| Q29 Se CNPJ Remetente informado: - Validar CNPJ Remetente (dígito de controle, zeros) Obrig. 415 Rej. |  |  |
+| Q30 Se CPF Remetente informado: - Validar CPF Remetente (dígito de controle, zeros) Obrig. 416 Rej. |  |  |
+| Q31 Município do Remetente deve pertencer à UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF é compatível com a sigla da UF informada) Obrig. 418 Rej. |  |  |
 | Q32 Código do Município do Remetente deve existir (Tabela Municípios do IBGE) Obrig. 532 Rej. |  |  |
-| Q33 Se IE Remetente informada: - Validar IE do Remetente (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do Obrig. 419 Rej. formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. |  |  |
-| Q34 Se IE Remetente informada: Acessar Cadastro de Contribuinte da UF (Chave: IE Remet.) (*1) Facult. 421 Rej. - IE deve estar cadastrada |  |  |
-| Q35 Se IE e CNPJ Remetente informados: Acessar Cadastro de Contribuinte da UF (Chave: IE Remet.) (*1) Facult. 422 Rej. - IE deve estar vinculada ao CNPJ |  |  |
-| Q36 Se IE Remetente = “ISENTO” ou não informada Acessar Cadastro de Contribuinte da UF (*1) Facult. 716 Rej. - Remetente possui IE ativa na UF |  |  |
+| Q33 Se IE Remetente informada: - Validar IE do Remetente (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. Obrig. 419 Rej. |  |  |
+| Q34 Se IE Remetente informada: Acessar Cadastro de Contribuinte da UF (Chave: IE Remet.) (*1) - IE deve estar cadastrada Facult. 421 Rej. |  |  |
+| Q35 Se IE e CNPJ Remetente informados: Acessar Cadastro de Contribuinte da UF (Chave: IE Remet.) (*1) - IE deve estar vinculada ao CNPJ Facult. 422 Rej. |  |  |
+| Q36 Se IE Remetente = “ISENTO” ou não informada Acessar Cadastro de Contribuinte da UF (*1) - Remetente possui IE ativa na UF Facult. 716 Rej. |  |  |
 |  | (*1) Validação possível na operação interestadual ou no ambiente da SEFAZ Virtual utilizando o CCC-Cadastro |  |
 |  | Centralizado de Contribuintes. |  |
 
@@ -309,27 +311,27 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 
 | Validações do Destinatário |  |  |
 | --- | --- | --- |
-| Q37 Se CNPJ Destinatário informado: Obrig. 208 Rej. - Validar CNPJ do Destinatário (dígito de controle, zeros) |  |  |
-| Q38 Se CPF Destinatário informado: Obrig. 237 Rej. - Validar CPF do Destinatário (dígito de controle, zeros) |  |  |
-| Q39 Município do Destinatário deve pertencer à UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com Obrig. 424 Rej. a sigla da UF informada) |  |  |
+| Q37 Se CNPJ Destinatário informado: - Validar CNPJ do Destinatário (dígito de controle, zeros) Obrig. 208 Rej. |  |  |
+| Q38 Se CPF Destinatário informado: - Validar CPF do Destinatário (dígito de controle, zeros) Obrig. 237 Rej. |  |  |
+| Q39 Município do Destinatário deve pertencer à UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) Obrig. 424 Rej. |  |  |
 | Q40 Código do Município do Destinatário deve existir (Tabela Municípios do IBGE) Obrig. 533 Rej. |  |  |
-| Q41 Se IE Destinatário informado: - Validar IE do Destinatário (erro no dígito de controle ou conteúdo diferente de “ISENTO”) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do Obrig. 210 Rej. formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. |  |  |
-| Q42 Se IE Destinatário informada: Acessar Cadastro de Contribuinte da UF (Chave: IE Dest.) (*1) Facult. 426 Rej. - IE deve estar cadastrada |  |  |
-| Q43 Se IE e CNPJ Destinatário informados: Acessar Cadastro de Contribuinte da UF (Chave: IE Dest.) (*1) Facult. 427 Rej. - IE deve estar vinculada ao CNPJ (Tratar Regime Especial de IE única) |  |  |
-| Q44 Se IE Destinatário = “ISENTO” ou não informada Acessar Cadastro de Contribuinte da UF (*1) Facult. 232 Rej. - Destinatário possui IE ativa na UF |  |  |
-| Q45 Se Inscr. SUFRAMA do Destinatário informada: Obrig. 235 Rej. - Verificar dígito controle da Inscr. SUFRAMA |  |  |
-| Q46 Se Inscr. SUFRAMA informada: - Verificar UF destinatário = AC-Acre, ou AM-Amazonas, ou RO-Rondônia, ou RR- Obrig. 251 Rej. Roraima, ou AP-Amapá (só para municípios 1600303-Macapá e 1600600-Santana) |  |  |
+| Q41 Se IE Destinatário informado: - Validar IE do Destinatário (erro no dígito de controle ou conteúdo diferente de “ISENTO”) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. Obrig. 210 Rej. |  |  |
+| Q42 Se IE Destinatário informada: Acessar Cadastro de Contribuinte da UF (Chave: IE Dest.) (*1) - IE deve estar cadastrada Facult. 426 Rej. |  |  |
+| Q43 Se IE e CNPJ Destinatário informados: Acessar Cadastro de Contribuinte da UF (Chave: IE Dest.) (*1) - IE deve estar vinculada ao CNPJ (Tratar Regime Especial de IE única) Facult. 427 Rej. |  |  |
+| Q44 Se IE Destinatário = “ISENTO” ou não informada Acessar Cadastro de Contribuinte da UF (*1) - Destinatário possui IE ativa na UF Facult. 232 Rej. |  |  |
+| Q45 Se Inscr. SUFRAMA do Destinatário informada: - Verificar dígito controle da Inscr. SUFRAMA Obrig. 235 Rej. |  |  |
+| Q46 Se Inscr. SUFRAMA informada: - Verificar UF destinatário = AC-Acre, ou AM-Amazonas, ou RO-Rondônia, ou RR- Roraima, ou AP-Amapá (só para municípios 1600303-Macapá e 1600600-Santana) Obrig. 251 Rej. |  |  |
 |  | (*1) Validação possível na operação interestadual ou no ambiente da SEFAZ Virtual utilizando o CCC-Cadastro |  |
 |  | Centralizado de Contribuintes |  |
 | Validações do Tomador (Aplicável ao tomador terceiro indicado no grupo tomaTerceiro) |  |  |
-| Q47 Se CNPJ Tomador informado: Obrig. 444 Rej. - Validar CNPJ do Tomador (dígito de controle, zeros) |  |  |
-| Q48 Se CPF Tomador informado: Obrig. 445 Rej. - Validar CPF do Tomador (dígito de controle, zeros) |  |  |
-| Q49 Se Tomador informado: - Município deve pertencer à UF (verificar se as 2 posições da esquerda do código Obrig. 447 Rej. de município que identifica o código da UF estão de acordo com a sigla da UF informada) |  |  |
-| Q50 Se Tomador informado: Obrig. 536 Rej. - Código do Município deve existir (Tabela Municipios do IBGE) |  |  |
-| Q51 Se IE Tomador informado: - Validar IE do Tomador (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do Obrig. 448 Rej. formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. |  |  |
-| Q52 Se IE Tomador informada: Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) Facult. 489 Rej. - IE deve estar cadastrada |  |  |
-| Q53 Se IE e CNPJ Tomador informados: Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) Facult. 490 Rej. - IE deve estar vinculada ao CNPJ |  |  |
-| Q54 Se IE Tomador = “ISENTO” ou não informada Acessar Cadastro de Contribuinte da UF (*1) Facult. 719 Rej. - Tomador possui IE ativa na UF |  |  |
+| Q47 Se CNPJ Tomador informado: - Validar CNPJ do Tomador (dígito de controle, zeros) Obrig. 444 Rej. |  |  |
+| Q48 Se CPF Tomador informado: - Validar CPF do Tomador (dígito de controle, zeros) Obrig. 445 Rej. |  |  |
+| Q49 Se Tomador informado: - Município deve pertencer à UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) Obrig. 447 Rej. |  |  |
+| Q50 Se Tomador informado: - Código do Município deve existir (Tabela Municipios do IBGE) Obrig. 536 Rej. |  |  |
+| Q51 Se IE Tomador informado: - Validar IE do Tomador (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. Obrig. 448 Rej. |  |  |
+| Q52 Se IE Tomador informada: Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) - IE deve estar cadastrada Facult. 489 Rej. |  |  |
+| Q53 Se IE e CNPJ Tomador informados: Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) - IE deve estar vinculada ao CNPJ Facult. 490 Rej. |  |  |
+| Q54 Se IE Tomador = “ISENTO” ou não informada Acessar Cadastro de Contribuinte da UF (*1) - Tomador possui IE ativa na UF Facult. 719 Rej. |  |  |
 
 Página 10 / 35
 
@@ -338,30 +340,30 @@ Página 10 / 35
 
 Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 
-| Q55 Se informado tomador terceiro: - Verificar se o par CNPJ/IE ou CPF/IE do tomador terceiro existe declarado em um Obrig. 799 Rej. dos grupos: remetente ou destinatário |  |  |
+| Q55 Se informado tomador terceiro: - Verificar se o par CNPJ/IE ou CPF/IE do tomador terceiro existe declarado em um dos grupos: remetente ou destinatário Obrig. 799 Rej. |  |  |
 | --- | --- | --- |
 |  | (*1) Validação possível na operação interestadual ou no ambiente da SEFAZ Virtual utilizando o CCC-Cadastro |  |
 |  | Centralizado de Contribuintes |  |
 | Validações Banco de Dados GTVe |  |  |
-| Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de GTVe com diferença na Chave de Acesso (Campo de Código Numérico difere) Q56 Retornar a chave de acesso já autorizada, o número do protocolo e data de Obrig. 539 Rej. autorização [chCTe: 99999999999999999999999999999999999999999999] [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD] |  |  |
-| Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de GTVe Q57 Obrig. 204 Rej. Retornar Protocolo e data de autorização. [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. |  |  |
-| - Verificar se GTVe está cancelada Q58 Retornar Protocolo e data de autorização do evento de cancelamento. Obrig. 218 Rej. [nProt:999999999999999][dhCanc: AAAA-MM-DDTHH:MM:SS TZD] |  |  |
+| Q56 Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de GTVe com diferença na Chave de Acesso (Campo de Código Numérico difere) Retornar a chave de acesso já autorizada, o número do protocolo e data de autorização [chCTe: 99999999999999999999999999999999999999999999] [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD] Obrig. 539 Rej. |  |  |
+| Q57 Acessar BD CTE (Chave: CNPJ Emit, Modelo, Série, Nro): - Verificar Duplicidade de GTVe Retornar Protocolo e data de autorização. [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Obrig. 204 Rej. |  |  |
+| Q58 - Verificar se GTVe está cancelada Retornar Protocolo e data de autorização do evento de cancelamento. [nProt:999999999999999][dhCanc: AAAA-MM-DDTHH:MM:SS TZD] Obrig. 218 Rej. |  |  |
 | Validações de Município |  |  |
-| Município de envio da GTVe diverge da UF (verificar se as 2 posições da esquerda Q59 do código de município que identifica o código da UF estão de acordo com a sigla Obrig. 493 Rej. da UF informada) |  |  |
+| Q59 Município de envio da GTVe diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) Obrig. 493 Rej. |  |  |
 | Q60 Código do Município de envio da GTVe inexistente (Tabela Municípios do IBGE) Obrig. 537 Rej. |  |  |
-| Se informado grupo origem da GTVe: - Município de origem da GTVe diverge da UF (verificar se as 2 posições da Q61 Obrig. 877 Rej. esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) |  |  |
-| Se informado grupo origem da GTVe: Q62 Obrig. 878 Rej. Código do Município de origem inexistente (Tabela Municípios do IBGE) |  |  |
-| Se informado grupo destino da GTVe: Município de destino da GTVe diverge da UF (verificar se as 2 posições da Q63 Obrig. 879 Rej. esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) |  |  |
-| Se informado grupo destino da GTVe: Q64 Obrig. 880 Rej. Código do Município de destino da GTVe inexistente (Tabela Municípios do IBGE) |  |  |
+| Q61 Se informado grupo origem da GTVe: - Município de origem da GTVe diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) Obrig. 877 Rej. |  |  |
+| Q62 Se informado grupo origem da GTVe: Código do Município de origem inexistente (Tabela Municípios do IBGE) Obrig. 878 Rej. |  |  |
+| Q63 Se informado grupo destino da GTVe: Município de destino da GTVe diverge da UF (verificar se as 2 posições da esquerda do código de município que identifica o código da UF estão de acordo com a sigla da UF informada) Obrig. 879 Rej. |  |  |
+| Q64 Se informado grupo destino da GTVe: Código do Município de destino da GTVe inexistente (Tabela Municípios do IBGE) Obrig. 880 Rej. |  |  |
 | Validações dos Autorizados ao XML da GTVe |  |  |
-| Se informada autorização download XML com CNPJ: Q65 Obrig. 699 Rej. - Validar CNPJ (zeros ou dígito inválido) |  |  |
-| Se informada autorização download do XML com CPF: Q66 - Validar CPF (zeros, nulo, números repetidos (111, 222, etc.), ou dígito de controle Obrig. 700 Rej. inválido) |  |  |
-| Se informada autorização download XML: Q67 Obrig. 715 Rej. - Verificar se existe duplicidade de CPF/CNPJ informado na GTVe |  |  |
-| Verificar se CNPJ/CPF informado já não existe declarado como um dos atores da Q68 Obrig. 828 Rej. GTVe |  |  |
+| Q65 Se informada autorização download XML com CNPJ: - Validar CNPJ (zeros ou dígito inválido) Obrig. 699 Rej. |  |  |
+| Q66 Se informada autorização download do XML com CPF: - Validar CPF (zeros, nulo, números repetidos (111, 222, etc.), ou dígito de controle inválido) Obrig. 700 Rej. |  |  |
+| Q67 Se informada autorização download XML: - Verificar se existe duplicidade de CPF/CNPJ informado na GTVe Obrig. 715 Rej. |  |  |
+| Q68 Verificar se CNPJ/CPF informado já não existe declarado como um dos atores da GTVe Obrig. 828 Rej. |  |  |
 | Validações do Responsável Técnico |  |  |
-| Não informado o grupo de informações do responsável técnico Q69 Facul. 867 Rej. Observação: Implementação à critério da UF |  |  |
-| Se informado grupo do responsável técnico (infRespTec): Q70 Facul. 836 Rej. - Validar CNPJ (dígito controle, zeros ou nulo). |  |  |
-| Obrigatória a informação do identificador do CSRT (tag:idCSRT) e Hash do CSRT Q71 (tag: hashCSRT) Facul. 868 Rej. Observação: Implementação à critério da UF |  |  |
+| Q69 Não informado o grupo de informações do responsável técnico Observação: Implementação à critério da UF Facul. 867 Rej. |  |  |
+| Q70 Se informado grupo do responsável técnico (infRespTec): - Validar CNPJ (dígito controle, zeros ou nulo). Facul. 836 Rej. |  |  |
+| Q71 Obrigatória a informação do identificador do CSRT (tag:idCSRT) e Hash do CSRT (tag: hashCSRT) Observação: Implementação à critério da UF Facul. 868 Rej. |  |  |
 
 Página 11 / 35
 
@@ -388,7 +390,7 @@ Q76 Se tipo de emissão for igual a Normal ou SVC: O parâmetro sign não deve s
 
 Q77 Se tipo de emissão for igual a Contingência Off-line (tpEmis=2): Valor da assinatura (sign) do QR-Code difere do valor calculado Obrig. 855 Rej.
 
-1.1.9 Final do Processamento da GTVe  A validação da GTVe poderá resultar em:
+1.1.9 Final do Processamento da GTVe A validação da GTVe poderá resultar em:
 
  Rejeição – a GTVe será descartada, não sendo armazenada no Banco de Dados podendo ser
 
@@ -408,7 +410,7 @@ Para cada GTVe autorizada será atribuído um número de protocolo da SEFAZ.
 
 Suspensão da RV G234:
 
-Se Tipo do CT-e= 0 (Normal), 3 (Substituição) ou 1 (Complemento de Valores) na Operação interestadual com Tipo de Serviço Normal, Destinatário não contribuinte (tag IE do destinatário não informada) e Tomador diferente de remetente e não contribuinte (indIEToma=9) - Grupo de informações da partilha do ICMS com a UF de fim da prestação deve estar preenchido
+~~Se Tipo do CT-e= 0 (Normal), 3 (Substituição) ou 1 (Complemento de Valores) na~~ ~~Operação interestadual com Tipo de Serviço Normal, Destinatário não contribuinte~~ ~~(tag IE do destinatário não informada) e Tomador diferente de remetente e não~~ ~~contribuinte (indIEToma=9)~~ ~~- Grupo de informações da partilha do ICMS com a UF de fim da prestação deve~~ ~~estar preenchido~~
 
 G234
 
@@ -416,6 +418,7 @@ Obrig, 786 Rej.
 
 Página 12 / 35
 
+> **Riscado no original (texto retirado nesta versão):** G234 · Se Tipo do CT-e= 0 (Normal), 3 (Substituição) ou 1 (Complemento de Valores) na · Operação interestadual com Tipo de Serviço Normal, Destinatário não contribuinte · (tag IE do destinatário não informada) e Tomador diferente de remetente e não · contribuinte (indIEToma=9) · - Grupo de informações da partilha do ICMS com a UF de fim da prestação deve · estar preenchido · Obrig, · 786 · Rej.
 
 <!-- página 13 -->
 
@@ -424,6 +427,21 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 3 Alteração no layout do CT-e OS
 
 Possibilidade de indicar chaves de BP-e com evento excesso de bagagem no CT-e OS de excesso de bagagem.
+
+<!-- figura 3b11f86ea856 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infDocRef` do CT-e OS
+>
+> - `infDocRef` (opcional, `0..∞`): Informações dos documentos referenciados. Escolha, um destes:
+>   - sequência, em ordem:
+>     - `nDoc`: Número
+>     - `serie` (opcional): Série
+>     - `subserie` (opcional): Subsérie
+>     - `dEmi`: Data de Emissão
+>     - `vDoc` (opcional): Valor Transportado
+>   - `chBPe` (destacado em azul): Chave de acesso do BP-e que possui eventos de excesso de bagagem
 
 Criação do grupo de informações da GTVe.
 
@@ -435,6 +453,19 @@ Criação do grupo de informações da GTVe.
 | # tpComp E Comp N 1-1 1 1-Custodia 2-Embarque 3-Tempo de espera 4-Malote 5-Ad Valorem 6-Outros |  |  |  |  |  |  |  |
 | # vComp E Comp N 1-1 13,2 15 posições, sendo 13 inteiras e 2 decimais. |  |  |  |  |  |  |  |
 | # xComp E Comp C 0-1 1-15 Exemplos: FRETE PESO, FRETE VALOR, SEC/CAT, ADEME, AGENDAMENTO, etc |  |  |  |  |  |  |  |
+
+<!-- figura 0d030f482a86 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infGTVe` do CT-e OS
+>
+> - `infGTVe` (opcional, `0..∞`): Informações das GTV-e relacionadas ao CT-e OS. Filhos em ordem:
+>   - `chCTe`: Chave de acesso da GTV-e
+>   - `Comp` (`1..∞`): Componentes do Valor da GTV-e. Filhos em ordem:
+>     - `tpComp`: Tipo do componente
+>     - `vComp`: Valor do componente
+>     - `xComp` (opcional): Nome do componente (informar apenas para outros)
 
 Página 13 / 35
 
@@ -448,18 +479,18 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 | Validações das Regras Específicas |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| N29a Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada (infDocRef\chBPe): Validar chave de acesso do BP-e referenciado Retornar o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2017 Rej. 891 Obrig. ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 63, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chBPe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX] |  |  |  |  |
-| N29b Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): Rej. 892 Obrig, - O BP-e referenciado deve existir Acesso BD BPE (Chave: CNPJ Emit, Modelo, Série, Nro) |  |  |  |  |
-| N29c Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): - O BP-e referenciado não pode existir com diferença na chave de acesso Retornar a chave de acesso já autorizada, o número do protocolo e data de autorização do Rej. 893 Obrig, BP-e [chBPe: 99999999999999999999999999999999999999999999] [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. |  |  |  |  |
-| N29d Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): Rej. 894 Obrig. O BP-e referenciado não pode estar cancelado ou substituído |  |  |  |  |
-| N29e Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): Rej. 895 Obrig. O BP-e referenciado não pode ter evento de não embarque associado |  |  |  |  |
-| N29f Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): Rej. 896 Obrig. O BP-e referenciado deve possuir pelo menos um evento de excesso de bagagem associado |  |  |  |  |
-| N29g Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): Rej. 897 Obrig. O CNPJ da chave de acesso do BP-e referenciado deve ser do mesmo emitente do CT-e OS |  |  |  |  |
-| N030 Se tipo de serviço = Transporte de Valores - Verificar se existe CT-e OS autorizado há mais de 45 dias para o mesmo CNPJ do emitente sem que exista pelo menos um evento de Informações da GTV vinculado Observação: Retornar a chave de acesso do CT-e OS mais antigo que causou o bloqueio Obrig. 758 Rej. Observação 2: Essa validação não deve ser aplicada no ambiente de homologação. Observação 3: A validação não deve ser aplicada a CT-e OS de transporte de valores que relacionam GTVe |  |  |  |  |
-| N75a Se Tipo do CT-e= 3 (Substituição) e informado CT-e de anulação: - Validar chave de acesso do CT-e de anulação Retornar o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57, Número zerado, Tipo Obrig. 848 Rej. de emissão inválido, UF inválida ou DV inválido) [chCTe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX] |  |  |  |  |
+| N29a Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada (infDocRef\chBPe): Validar chave de acesso do BP-e referenciado Retornar o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2017 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 63, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chBPe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX] Rej. 891 Obrig. |  |  |  |  |
+| N29b Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): - O BP-e referenciado deve existir Acesso BD BPE (Chave: CNPJ Emit, Modelo, Série, Nro) Rej. 892 Obrig, |  |  |  |  |
+| N29c Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): - O BP-e referenciado não pode existir com diferença na chave de acesso Retornar a chave de acesso já autorizada, o número do protocolo e data de autorização do BP-e [chBPe: 99999999999999999999999999999999999999999999] [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD]. Rej. 893 Obrig, |  |  |  |  |
+| N29d Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): O BP-e referenciado não pode estar cancelado ou substituído Rej. 894 Obrig. |  |  |  |  |
+| N29e Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): O BP-e referenciado não pode ter evento de não embarque associado Rej. 895 Obrig. |  |  |  |  |
+| N29f Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): O BP-e referenciado deve possuir pelo menos um evento de excesso de bagagem associado Rej. 896 Obrig. |  |  |  |  |
+| N29g Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada: (infDocRef\chBPe): O CNPJ da chave de acesso do BP-e referenciado deve ser do mesmo emitente do CT-e OS Rej. 897 Obrig. |  |  |  |  |
+| N030 Se tipo de serviço = Transporte de Valores - Verificar se existe CT-e OS autorizado há mais de 45 dias para o mesmo CNPJ do emitente sem que exista pelo menos um evento de Informações da GTV vinculado Observação: Retornar a chave de acesso do CT-e OS mais antigo que causou o bloqueio Observação 2: Essa validação não deve ser aplicada no ambiente de homologação. Observação 3: A validação não deve ser aplicada a CT-e OS de transporte de valores que relacionam GTVe Obrig. 758 Rej. |  |  |  |  |
+| N75a Se Tipo do CT-e= 3 (Substituição) e informado CT-e de anulação: - Validar chave de acesso do CT-e de anulação Retornar o motivo da rejeição da Chave de Acesso: CNPJ zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chCTe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX] Obrig. 848 Rej. |  |  |  |  |
 | Validações da GTVe |  |  |  |  |
-| N038a Se tipo de serviço for diferente de Transporte de Valores Obrig. 881 Rej. - O grupo de informações infGTVe não pode estar informado |  |  |  |  |
-| N38b Se tipo de serviço for Transporte de Valores e informado grupo infGTVe, para cada uma das chaves informadas: Obrig. 882 Rej. - Validar chave de acesso da GTVe |  |  |  |  |
+| N038a Se tipo de serviço for diferente de Transporte de Valores - O grupo de informações infGTVe não pode estar informado Obrig. 881 Rej. |  |  |  |  |
+| N38b Se tipo de serviço for Transporte de Valores e informado grupo infGTVe, para cada uma das chaves informadas: - Validar chave de acesso da GTVe Obrig. 882 Rej. |  |  |  |  |
 
 Página 14 / 35
 
@@ -474,15 +505,15 @@ Rej.
 
 Obrig, 883
 
-Rej.
-
 N38d Se tipo de serviço for Transporte de Valores e informado grupo infGTVe, para cada uma das chaves informadas: - A GTVe não pode existir com diferença na chave de acesso Retornar a chave de acesso já autorizada, o número do protocolo e data de autorização da GTVe [chCTe: 99999999999999999999999999999999999999999999] [nProt:999999999999999][dhAut: AAAA-MM-DDTHH:MM:SS TZD].
+
+Rej.
 
 Obrig. 884
 
-Obrig. 885 Rej.
-
 N38f Se tipo de serviço for Transporte de Valores e informado grupo infGTVe, para cada uma das chaves informadas: - A GTVe não pode estar cancelada
+
+Obrig. 885 Rej.
 
 N38e Se tipo de serviço for Transporte de Valores e informado grupo infGTVe, para cada uma das chaves informadas: - A GTVe deve possuir o mesmo CNPJ de emitente do CT-e OS.
 
@@ -494,26 +525,26 @@ Obrig. 887 Rej.
 
 N38g Se tipo do componente da GTVe (infGTVe\Comp\tpComp) for igual a Outros (6), a tag xComp deve ser informada. Obrig. 898 Rej.
 
-N38h A soma dos valores componentes das GTVe (infGTVe\Comp\vComp) de todas as GTVe informadas deve ser igual ao valor total da Prestação do Serviço (vPrest\vTPrest)  Observação: deverá ser tolerada uma diferença de R$ 0,10 em virtude de arredondamento
+N38h A soma dos valores componentes das GTVe (infGTVe\Comp\vComp) de todas as GTVe informadas deve ser igual ao valor total da Prestação do Serviço (vPrest\vTPrest) Observação: deverá ser tolerada uma diferença de R$ 0,10 em virtude de arredondamento
 
 Obrig. 899 Rej.
 
-Cada GTVe relacionada no CT-e OS deverá receber o evento de marcação automático “Autorizado CT-e OS” (240180).  Em caso de cancelamento do CT-e OS, as mesmas GTVe deverão receber o evento “Cancelado CT-e OS” (240181).
+Cada GTVe relacionada no CT-e OS deverá receber o evento de marcação automático “Autorizado CT-e OS” (240180). Em caso de cancelamento do CT-e OS, as mesmas GTVe deverão receber o evento “Cancelado CT-e OS” (240181).
 
 5 Serviço de Consulta Situação (RV)
 
 | Validações das Regras Específicas |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| J04 - Validar chave de acesso Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67/64, Obrig. 236 Rej. Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] |  |  |  |  |
+| J04 - Validar chave de acesso Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67/64, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] Obrig. 236 Rej. |  |  |  |  |
 
 6 Serviço Recepção Eventos – parte Geral (RV)
 
 | Validações das Regras Específicas |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| L10 - Validar chave de acesso Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67/64, Obrig. 236 Rej. Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] |  |  |  |  |
-| L12a Se tipo do evento for EXCLUSIVO de GTVe (modelo 64): Obrig. 875 Rej Rejeitar se Chave de acesso for de modelo diferente de 64 |  |  |  |  |
+| L10 - Validar chave de acesso Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67/64, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] Obrig. 236 Rej. |  |  |  |  |
+| L12a Se tipo do evento for EXCLUSIVO de GTVe (modelo 64): Rejeitar se Chave de acesso for de modelo diferente de 64 Obrig. 875 Rej |  |  |  |  |
 
 Página 15 / 35
 
@@ -526,6 +557,8 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 | --- | --- |
 |  | Rejeitar se Chave de acesso for de modelo diferente de 57 ou 67 |
 
+Obrig. 595 Rej.
+
 Observação: GTVe aceita apenas eventos do tipo: Cancelamento (Emitente), CT-e OS Autorizado (Fisco), CT-e OS Cancelado (Fisco) e Liberação do Prazo de Cancelamento (Fisco)
 
 7 Evento de Cancelamento (RV)
@@ -533,9 +566,9 @@ Observação: GTVe aceita apenas eventos do tipo: Cancelamento (Emitente), CT-e 
 | Validações das Regras Específicas |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| M07 Se modelo do CT-e for igual a 57 (Carga) ou 67 (CT-e OS): Obrig. 220 Rej. Verificar CT-e autorizado há mais de 168 horas (7 dias) Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento” |  |  |  |  |
-| M07 Se modelo for igual a 64 (GTVe): Obrig. 876 Rej. Verificar se GTVe autorizada há mais de 45 dias Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento” |  |  |  |  |
-| M19 Se modelo do CT-e for igual a 64 (GTVe): Vedado o cancelamento se existir evento de CT-e OS Autorizado em situação Obrig. 888 Rej. autorizado para a GTVe |  |  |  |  |
+| M07 Se modelo do CT-e for igual a 57 (Carga) ou 67 (CT-e OS): Verificar CT-e autorizado há mais de 168 horas (7 dias) Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento” Obrig. 220 Rej. |  |  |  |  |
+| M07 Se modelo for igual a 64 (GTVe): Verificar se GTVe autorizada há mais de 45 dias Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento” Obrig. 876 Rej. |  |  |  |  |
+| M19 Se modelo do CT-e for igual a 64 (GTVe): Vedado o cancelamento se existir evento de CT-e OS Autorizado em situação autorizado para a GTVe Obrig. 888 Rej. |  |  |  |  |
 
 8 Evento de Informações da GTV (RV)
 
@@ -600,7 +633,7 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 | 716 Rejeição: IE do Remetente não informada |  |  |  |  |
 | 719 Rejeição: IE do Tomador não informada |  |  |  |  |
 | 758 Rejeição: Existe CT-e OS de Transporte de Valores autorizado há mais de 45 dias sem informar as GTV [chCTe: 99999999999999999999999999999999999999999999] |  |  |  |  |
-| 786 Rejeição: Grupo de informações da partilha com a UF de fim da prestação deve estar preenchido |  |  |  |  |
+| 786 ~~Rejeição: Grupo de informações da partilha com a UF de fim da prestação deve estar preenchido~~ |  |  |  |  |
 | 799 Rejeição: Identificação do tomador utilizada em outro papel no CT-e (CNPJ/CPF ou IE) |  |  |  |  |
 | 828 Rejeição: CNPJ/CPF autorizado já declarado no CT-e (remet/dest/exped/receb/tom) |  |  |  |  |
 | 836 Rejeição: CNPJ do desenvolvedor do sistema inválido (zerado ou dígito inválido) |  |  |  |  |
@@ -640,6 +673,7 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 
 Página 18 / 35
 
+> **Riscado no original (texto retirado nesta versão):** 786 · Rejeição: Grupo de informações da partilha com a UF de fim da prestação deve estar preenchido
 
 <!-- página 19 -->
 
@@ -1100,7 +1134,5 @@ Projeto Conhecimento de Transporte Eletrônico – GTVe NT 2020.002 GTVe
 | D40 | 01, 02, 03, 04 |
 | D41 | 01, 02, 03, 04, 05, 06 |
 | D42 | 0, 3 |
-
-D42 0, 3
 
 Página 35 / 35

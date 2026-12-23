@@ -22,49 +22,76 @@ palavras_chave:
 
 # CPC 51 - Apresentação e Divulgação nas Demonstrações Contábeis
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 51 APRESENTAÇÃO E DIVULGAÇÃO NAS DEMONSTRAÇÕES CONTÁBEIS Correlação às Normas Internacionais de Contabilidade – IFRS 18 * Termos de uso
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 51
+
+APRESENTAÇÃO E DIVULGAÇÃO NAS DEMONSTRAÇÕES CONTÁBEIS
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 18
+
+* Termos de uso
 
 * Notice
 
-Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPCPME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados.
+Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC- PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados.
 
 CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved.
 
-Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPCPME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPCPME, não devem ser distribuídos para fora da República Federativa do Brasil.
+Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation.
 
-Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
+Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS.
 
-Sumário OBJETIVO ALCANCE REQUISITOS GERAIS PARA DEMONSTRAÇÕES CONTÁBEIS Objetivo das demonstrações contábeis Um conjunto completo de demonstrações contábeis As funções das demonstrações contábeis primárias e das notas explicativas Identificação das demonstrações contábeis Frequência de relatórios Consistência de apresentação, divulgação e classificação Informações comparativas AGREGAÇÃO E DESAGREGAÇÃO Princípios de agregação e desagregação Compensação DEMONSTRAÇÃO DO RESULTADO Categorias na demonstração do resultado Totais e subtotais a serem apresentados na demonstração do resultado Itens a serem apresentados na demonstração do resultado ou divulgados nas notas explicativas DEMONSTRAÇÃO DO RESULTADO ABRANGENTE Outros resultados abrangentes BALANÇO PATRIMONIAL
+CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board.
 
-Item 1 2 9 9 10 15 25 28 30 31 41 41 44 46 47 69 75 86 88 96
+Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC- PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB).
 
-Classificação de ativo e passivo como circulante ou não circulante Itens a serem apresentados no balanço patrimonial ou divulgados nas notas explicativas DEMONSTRAÇÃO DAS MUTAÇÕES DO PATRIMÔNIO LÍQUIDO Informações a serem apresentadas na demonstração das mutações do patrimônio líquido Informações a serem apresentadas na demonstração das mutações do patrimônio líquido ou divulgadas nas notas explicativas NOTAS EXPLICATIVAS Estrutura Medidas de desempenho definidas pela administração Capital Outras divulgações APÊNDICES A Termos definidos B Orientação de aplicação C Data de vigência e transição
+CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-96 103 107 107 109 113 113 117 126 130
+Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC- PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
-Objetivo 1.
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 |
+| REQUISITOS GERAIS PARA DEMONSTRAÇÕES CONTÁBEIS | 9 |
+| Objetivo das demonstrações contábeis | 9 |
+| Um conjunto completo de demonstrações contábeis | 10 |
+| As funções das demonstrações contábeis primárias e das notas explicativas | 15 |
+| Identificação das demonstrações contábeis | 25 |
+| Frequência de relatórios | 28 |
+| Consistência de apresentação, divulgação e classificação | 30 |
+| Informações comparativas | 31 |
+| AGREGAÇÃO E DESAGREGAÇÃO | 41 |
+| Princípios de agregação e desagregação | 41 |
+| Compensação | 44 |
+| DEMONSTRAÇÃO DO RESULTADO | 46 |
+| Categorias na demonstração do resultado | 47 |
+| Totais e subtotais a serem apresentados na demonstração do resultado | 69 |
+| Itens a serem apresentados na demonstração do resultado ou divulgados nas notas explicativas | 75 |
+| DEMONSTRAÇÃO DO RESULTADO ABRANGENTE | 86 |
+| Outros resultados abrangentes | 88 |
+| BALANÇO PATRIMONIAL | 96 |
 
-Este Pronunciamento estabelece requisitos para a apresentação e divulgação de informação nas demonstrações contábeis para fins gerais (demonstrações contábeis) para ajudar a garantir que proporcionem informações relevantes que representem fidedignamente os ativos, passivos, patrimônio líquido, receitas e despesas da entidade.
+| Classificação de ativo e passivo como circulante ou não circulante | 96 |
+| --- | --- |
+| Itens a serem apresentados no balanço patrimonial ou divulgados nas notas explicativas | 103 |
+| DEMONSTRAÇÃO DAS MUTAÇÕES DO PATRIMÔNIO LÍQUIDO | 107 |
+| Informações a serem apresentadas na demonstração das mutações do patrimônio líquido | 107 |
+| Informações a serem apresentadas na demonstração das mutações do patrimônio líquido ou divulgadas nas notas explicativas | 109 |
+| NOTAS EXPLICATIVAS | 113 |
+| Estrutura | 113 |
+| Medidas de desempenho definidas pela administração | 117 |
+| Capital | 126 |
+| Outras divulgações | 130 |
+| APÊNDICES |  |
+| A Termos definidos |  |
+| B Orientação de aplicação |  |
+| C Data de vigência e transição |  |
 
-Alcance 2.
+Objetivo 1. Este Pronunciamento estabelece requisitos para a apresentação e divulgação de informação nas demonstrações contábeis para fins gerais (demonstrações contábeis) para ajudar a garantir que proporcionem informações relevantes que representem fidedignamente os ativos, passivos, patrimônio líquido, receitas e despesas da entidade. Alcance 2. A entidade deve aplicar este Pronunciamento na apresentação e divulgação de informações nas demonstrações contábeis elaboradas de acordo com os pronunciamentos, interpretações e orientações do CPC. 3. Este Pronunciamento estabelece requisitos gerais e específicos para a apresentação de informações na(s) demonstração(ões) de desempenho financeiro (demonstração do resultado e demonstração do resultado abrangente), no balanço patrimonial e na demonstração das mutações do patrimônio líquido. Este Pronunciamento também estabelece requisitos para a divulgação de informações nas notas explicativas. O Pronunciamento Técnico CPC 03 – Demonstração dos Fluxos de Caixa estabelece requisitos para a apresentação e divulgação de informações de fluxo de caixa. Contudo, os requisitos gerais para demonstrações contábeis constantes dos itens 9 –43 e 113 –114 aplicam-se à demonstração dos fluxos de caixa. 4. Outros pronunciamentos, interpretações e orientações do CPC estabelecem os requisitos de reconhecimento, mensuração, apresentação e divulgação para transações específicas e outros eventos.
 
-A entidade deve aplicar este Pronunciamento na apresentação e divulgação de informações nas demonstrações contábeis elaboradas de acordo com os pronunciamentos, interpretações e orientações do CPC.
-
-3.
-
-Este Pronunciamento estabelece requisitos gerais e específicos para a apresentação de informações na(s) demonstração(ões) de desempenho financeiro (demonstração do resultado e demonstração do resultado abrangente), no balanço patrimonial e na demonstração das mutações do patrimônio líquido. Este Pronunciamento também estabelece requisitos para a divulgação de informações nas notas explicativas. O Pronunciamento Técnico CPC 03 – Demonstração dos Fluxos de Caixa estabelece requisitos para a apresentação e divulgação de informações de fluxo de caixa. Contudo, os requisitos gerais para demonstrações contábeis constantes dos itens 9 –43 e 113 –114 aplicam-se à demonstração dos fluxos de caixa.
-
-4.
-
-Outros pronunciamentos, interpretações e orientações do CPC estabelecem os requisitos de reconhecimento, mensuração, apresentação e divulgação para transações específicas e outros eventos.
-
-5.
-
-Este Pronunciamento não se aplica à apresentação e divulgação de informação nas demonstrações contábeis intermediárias condensadas elaboradas aplicando o Pronunciamento Técnico CPC 21 – Demonstração Intermediária. Contudo, os itens 41–45 e 117–125 aplicamse a essas demonstrações contábeis.
-
-6.
-
-Este Pronunciamento utiliza terminologia que é adequada para entidades com fins lucrativos, incluindo as do setor público. Se as entidades sem fins lucrativos no setor privado ou no setor público aplicarem este Pronunciamento, poderão precisar alterar as descrições usadas para
+5. Este Pronunciamento não se aplica à apresentação e divulgação de informação nas demonstrações contábeis intermediárias condensadas elaboradas aplicando o Pronunciamento Técnico CPC 21 – Demonstração Intermediária. Contudo, os itens 41–45 e 117–125 aplicam- se a essas demonstrações contábeis. 6. Este Pronunciamento utiliza terminologia que é adequada para entidades com fins lucrativos, incluindo as do setor público. Se as entidades sem fins lucrativos no setor privado ou no setor público aplicarem este Pronunciamento, poderão precisar alterar as descrições usadas para
 
 determinadas rubricas, categorias, subtotais ou totais nas demonstrações contábeis e para as próprias demonstrações contábeis. 7.
 
@@ -2169,6 +2196,8 @@ C7
 Na data de aplicação inicial deste Pronunciamento técnico, a entidade elegível para aplicar o item 18 do CPC 18 está autorizada a alterar a sua opção de mensuração de um investimento em uma coligada ou empreendimento controlado em conjunto (joint venture) do método da equivalência patrimonial para o valor justo por meio do resultado de acordo com o CPC 48. Se a entidade fizer essa alteração, a entidade deve aplicar a alteração retrospectivamente aplicando o CPC 23. A entidade que aplique o item 11 do CPC 35 fará a mesma alteração nas suas demonstrações contábeis separadas.
 
 Revogação do CPC 26 (R1) C8
+
+i
 
 Este Pronunciamento substitui o Pronunciamento Técnico CPC 26 (R1) – Apresentação das Demonstrações Contábeis, aprovado pelo Comitê de Pronunciamentos Contábeis em 13 de novembro de 2025.
 

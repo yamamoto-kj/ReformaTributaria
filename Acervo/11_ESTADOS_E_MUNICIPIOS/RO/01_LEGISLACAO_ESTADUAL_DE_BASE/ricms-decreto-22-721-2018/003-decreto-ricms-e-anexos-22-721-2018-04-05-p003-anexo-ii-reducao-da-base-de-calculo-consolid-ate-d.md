@@ -50,51 +50,42 @@ II - integração ou consumo em processo de industrialização ou produção rur
 
 I - às operações e prestações realizadas por contribuinte sujeito às normas do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidas pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional, de que trata a Lei Complementar Federal n. 123, de 14 de dezembro de 2006;
 
-II - ao imposto cobrado na forma de diferencial de alíquotas referente às operações e prestações interestaduais de entrada, realizadas por contribuinte enquadrado no Simples Nacional. Redação Original: Art. 6º. As reduções de base de cálculo de que tratam este anexo, empregadas para fins de cálculo do imposto cobrado na forma de diferencial de alíquotas referente às operações e prestações interestaduais de entrada, também se aplicam aos contribuintes enquadrados no Simples Nacional.
+II - ao imposto cobrado na forma de diferencial de alíquotas referente às operações e prestações interestaduais de entrada, realizadas por contribuinte enquadrado no Simples Nacional.
+
+Redação Original: Art. 6º. As reduções de base de cálculo de que tratam este anexo, empregadas
+
+| para fins de cálculo do imposto cobrado na forma de diferencial de alíquotas referente |  | às |
+| --- | --- | --- |
+| operações e prestações interestaduais de entrada, também se aplicam aos contribuintes |  |  |
+| enquadrados no Simples Nacional. |  |  |
 
 III - ao imposto devido na forma de diferencial de alíquotas referente às operações e prestações interestaduais de entrada. (AC pelo Dec. 24694, de 27.01.20 – efeitos a partir de 29.01.2020)
 
-**Art. 7º.** A redução de base de cálculo para operação com determinada mercadoria não alcança a prestação de serviço de transporte com ela relacionada, salvo disposição em contrário na legislação tributária.
+Art. 7º. A redução de base de cálculo para operação com determinada mercadoria não alcança a prestação de serviço de transporte com ela relacionada, salvo disposição em contrário na legislação tributária.
 
-**Art. 8º.** Quando a legislação previr condição específica determinada, a fruição da redução de base de cálculo fica condicionada à estrita observância dessa.
+Art. 8º. Quando a legislação previr condição específica determinada, a fruição da redução de base de cálculo fica condicionada à estrita observância dessa.
 
-**Art. 9º.** Quando o reconhecimento da redução de base de cálculo do imposto depender de condição posterior, não sendo esta satisfeita, o valor do imposto que deixou de ser destacado no documento fiscal, por conta da aplicação da redução de base de cálculo, será considerado devido no momento em que tiver ocorrido a operação ou prestação.
+Art. 9º. Quando o reconhecimento da redução de base de cálculo do imposto depender de condição posterior, não sendo esta satisfeita, o valor do imposto que deixou de ser destacado no documento fiscal, por conta da aplicação da redução de base de cálculo, será considerado devido no momento em que tiver ocorrido a operação ou prestação.
 
-**Parágrafo único.** O recolhimento do valor do imposto mencionado no caput, far-se-á com os acréscimos legais, inclusive multas, que serão devidos a partir do vencimento do prazo em que este valor deveria ter sido recolhido caso a operação ou a prestação não fosse efetuada com redução de base de cálculo, observadas, quanto ao termo inicial de incidência, as respectivas normas reguladoras da matéria.(NR dada pelo Dec. 26005/21 – efeitos a partir de 1º.02.21) Redação original: Parágrafo único. O recolhimento do valor do imposto mencionado no caput, farse-á com correção monetária e demais acréscimos legais, inclusive multas, que serão devidos a partir do vencimento do prazo em que este valor deveria ter sido recolhido caso a operação ou a prestação não fosse efetuada com redução de base de cálculo, observadas, quanto ao termo inicial de incidência, as respectivas normas reguladoras da matéria.
+Parágrafo único. O recolhimento do valor do imposto mencionado no caput, far-se-á com os acréscimos legais, inclusive multas, que serão devidos a partir do vencimento do prazo em que este valor deveria ter sido recolhido caso a operação ou a prestação não fosse efetuada com redução de base de cálculo, observadas, quanto ao termo inicial de incidência, as respectivas normas reguladoras da matéria.(NR dada pelo Dec. 26005/21 – efeitos a partir de 1º.02.21)
 
-**Art. 10.** É vedado o aproveitamento do crédito para compensação com o montante do imposto devido nas operações ou prestações seguintes, referente ao valor do imposto que deixou de ser destacado no documento fiscal, por conta da aplicação da redução de base de cálculo.
+Redação original: Parágrafo único. O recolhimento do valor do imposto mencionado no caput, far- se-á com correção monetária e demais acréscimos legais, inclusive multas, que serão devidos a partir do vencimento do prazo em que este valor deveria ter sido recolhido caso a operação ou a prestação não fosse efetuada com redução de base de cálculo, observadas, quanto ao termo inicial de incidência, as respectivas normas reguladoras da matéria. Art. 10. É vedado o aproveitamento do crédito para compensação com o montante do imposto devido nas operações ou prestações seguintes, referente ao valor do imposto que deixou de ser destacado no documento fiscal, por conta da aplicação da redução de base de cálculo.
 
-**Art. 11.** A não exigência do pagamento de parte do imposto, por ocasião da liberação de bens ou mercadorias, importados do exterior, em virtude de redução de base de cálculo, será comprovada mediante apresentação da GLME, conforme modelo constante no Anexo XVII.
+Art. 11. A não exigência do pagamento de parte do imposto, por ocasião da liberação de bens ou mercadorias, importados do exterior, em virtude de redução de base de cálculo, será comprovada mediante apresentação da GLME, conforme modelo constante no Anexo XVII.
 
-**Art. 12.** As reduções de base de cálculo constantes neste anexo serão concedidas por prazo:
+Art. 12. As reduções de base de cálculo constantes neste anexo serão concedidas por prazo: I - indeterminado, para as situações relacionadas na parte 2 deste anexo; e II - determinado, conforme estabelecido em cada um dos itens da parte 3 deste anexo.
 
-I - indeterminado, para as situações relacionadas na parte 2 deste anexo; e
+PARTE 2 DAS REDUÇÕES DE BASE DE CÁLCULO POR PRAZO INDETERMINADO
 
-II - determinado, conforme estabelecido em cada um dos itens da parte 3 deste anexo. PARTE 2 DAS REDUÇÕES DE BASE DE CÁLCULO POR PRAZO INDETERMINADO ITEM DESCRIÇÃO OBSERVAÇÃO 01 Nas saídas internas de Gás Liquefeito de Petróleo - GLP, de forma que a carga tributária resulte no percentual de 12% (doze por
+|  | ITEM |  |  | DESCRIÇÃO |  |  | OBSERVAÇÃO |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 |  |  | Nas saídas internas de Gás Liquefeito de Petróleo - GLP, de forma que a carga tributária resulte no percentual de 12% (doze por |  |  |  |  |  |
 
-cento). (Convênio ICMS 112/89) 02
-
-Proporcionalmente à redução do imposto de importação, nas operações de entrada de mercadorias estrangeiras importadas, amparadas por Programa Especial de Exportação (PROGRAMA BEFIEX), aprovado até 31 de dezembro de 1989. (Convênio ICMS 130/94) Nota única. O benefício previsto neste item aplica-se exclusivamente às operações com máquina, equipamento, aparelho, instrumento ou material, ou seus respectivos acessórios, sobressalentes ou ferramentas, destinados a integrar o ativo imobilizado da empresa industrial adquirente, para uso exclusivo na atividade produtiva realizada pelo estabelecimento importador.
-
-03
-
-Para 48,89% (quarenta e oito inteiros e oitenta e nove centésimos por cento) nas operações internas com equinos puros-sangues, exceto equino puro-sangue inglês - PSI. (Convênio ICMS 50/92)
-
-04
-
-Para 20% (vinte por cento) nas saídas de: (Convênio ICM 15/81)
-
-I - máquinas e aparelhos usados;
-
-II - móveis, motores e vestuários usados;
-
-III - mercadoria desincorporada do ativo imobilizado do contribuinte;
-
-IV - veículos usados para test drive por concessionária, desde que tenham sido adquiridos para esse fim específico e que a operação ocorra após decorridos no mínimo 06 (seis) meses e inferior a 12 (doze) meses da respectiva entrada, vedado o aproveitamento de crédito do imposto. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022.
-
-Nota 1. O disposto neste item só se aplica às mercadorias adquiridas na condição de usadas e quando a operação de que houver decorrido a sua entrada não tiver sido onerada pelo imposto, ou quando sobre a referida operação o imposto tiver sido calculado também sobre base de cálculo reduzida sob o mesmo fundamento. Nota 2: O disposto neste item aplica-se, ainda, à saída das mercadorias nele especificadas, desincorporadas do ativo fixo ou imobilizado de estabelecimentos de contribuintes do imposto, desde que ocorra após o uso normal a que se destinarem e decorridos, ao menos, 12 (doze) meses da respectiva entrada, vedado o aproveitamento de crédito do imposto. Nota 3. O disposto neste item não se aplica:
-
-I - às mercadorias cujas entradas e saídas não se realizarem mediante a emissão dos documentos fiscais próprios, ou deixarem
+|  | cento). (Convênio ICMS 112/89) |  |
+| --- | --- | --- |
+| 02 | Proporcionalmente à redução do imposto de importação, nas operações de entrada de mercadorias estrangeiras importadas, amparadas por Programa Especial de Exportação (PROGRAMA BEFIEX), aprovado até 31 de dezembro de 1989. (Convênio ICMS 130/94) Nota única. O benefício previsto neste item aplica-se exclusivamente às operações com máquina, equipamento, aparelho, instrumento ou material, ou seus respectivos acessórios, sobressalentes ou ferramentas, destinados a integrar o ativo imobilizado da empresa industrial adquirente, para uso exclusivo na atividade produtiva realizada pelo estabelecimento importador. |  |
+| 03 | Para 48,89% (quarenta e oito inteiros e oitenta e nove centésimos por cento) nas operações internas com equinos puros-sangues, exceto equino puro-sangue inglês - PSI. (Convênio ICMS 50/92) |  |
+| 04 | Para 20% (vinte por cento) nas saídas de: (Convênio ICM 15/81) I - máquinas e aparelhos usados; II - móveis, motores e vestuários usados; III - mercadoria desincorporada do ativo imobilizado do contribuinte; IV - veículos usados para test drive por concessionária, desde que tenham sido adquiridos para esse fim específico e que a operação ocorra após decorridos no mínimo 06 (seis) meses e inferior a 12 (doze) meses da respectiva entrada, vedado o aproveitamento de crédito do imposto. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. Nota 1. O disposto neste item só se aplica às mercadorias adquiridas na condição de usadas e quando a operação de que houver decorrido a sua entrada não tiver sido onerada pelo imposto, ou quando sobre a referida operação o imposto tiver sido calculado também sobre base de cálculo reduzida sob o mesmo fundamento. Nota 2: O disposto neste item aplica-se, ainda, à saída das mercadorias nele especificadas, desincorporadas do ativo fixo ou imobilizado de estabelecimentos de contribuintes do imposto, desde que ocorra após o uso normal a que se destinarem e decorridos, ao menos, 12 (doze) meses da respectiva entrada, vedado o aproveitamento de crédito do imposto. Nota 3. O disposto neste item não se aplica: I - às mercadorias cujas entradas e saídas não se realizarem mediante a emissão dos documentos fiscais próprios, ou deixarem |  |
 
 de ser regularmente escrituradas nos livros fiscais pertinentes;
 
@@ -110,21 +101,12 @@ I - aos veículos cujas entradas e saídas não se realizarem mediante a emissã
 
 II - aos veículos de origem estrangeira que não tiverem sido onerados pelo imposto em etapas anteriores de sua circulação em território nacional ou por ocasião de sua entrada no estabelecimento importador. Nota 4. O imposto devido sobre quaisquer peças, partes,
 
-acessórios e equipamentos aplicados sobre os veículos de que trata este item será calculado tendo por base o respectivo preço de venda no varejo, ou o seu valor estimado, no equivalente ao preço de aquisição, inclusive o valor das despesas e do IPI, se incidente na operação, acrescido de 30% (trinta por cento). Nota 5. Para efeito de exigência do imposto devido em razão do diferencial de alíquotas nas aquisições interestaduais, a base de cálculo do imposto será reduzida de tal forma que a carga tributária total corresponda ao percentual estabelecido neste item. 06
-
-Nas operações com programas para computadores, em meio magnético ou ótico (disquete ou CD Rom), de forma que a carga tributária seja equivalente a 7% (sete por cento). (Convênio ICMS 84/96)
-
-07
-
-Para 90% (noventa por cento) nas operações com os produtos farmacêuticos constantes na Tabela XIV da Parte 2 do Anexo VI do Regulamento, quando sujeitos à substituição tributária. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022.
-
-Nota única. Nas operações com o benefício previsto neste item fica dispensada a anulação do crédito determinada no artigo 38, inciso II da Lei n. 688, de 1996. 08
-
-Nas operações com peixes frescos, resfriados ou congelados, bem como suas carnes e partes in natura, exceto as espécies de peixes já beneficiadas com a isenção prevista pelo Item 45 da Parte 3 do Anexo I, de forma que a carga tributária seja equivalente a 5% (cinco por cento). (NR dada pelo Dec. 22876, de 21.05.18 – efeitos a partir de 1º.05.18) Nota 3: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 2: Alterada a validade para 31/12/2022 – Dec. 26362/21 Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018. Redação Anterior: Nas operações com peixes frescos, resfriados ou congelados, bem como suas carnes e partes in natura, exceto os já beneficiados com a isenção prevista pelo Item 45 da Parte 3 do Anexo I, de forma que a carga tributária seja equivalente a 5% (cinco por cento).
-
-09
-
-Nas operações internas e de importação do exterior com os veículos automotores novos relacionados na Tabela 1 da Parte 4 (automóveis), de forma que a carga tributária seja de 12% (doze por cento). (Lei 1.064/02) Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018.
+|  | acessórios e equipamentos aplicados sobre os veículos de que trata este item será calculado tendo por base o respectivo preço de venda no varejo, ou o seu valor estimado, no equivalente ao preço de aquisição, inclusive o valor das despesas e do IPI, se incidente na operação, acrescido de 30% (trinta por cento). Nota 5. Para efeito de exigência do imposto devido em razão do diferencial de alíquotas nas aquisições interestaduais, a base de cálculo do imposto será reduzida de tal forma que a carga tributária total corresponda ao percentual estabelecido neste item. |  |
+| --- | --- | --- |
+| 06 | Nas operações com programas para computadores, em meio magnético ou ótico (disquete ou CD Rom), de forma que a carga tributária seja equivalente a 7% (sete por cento). (Convênio ICMS 84/96) |  |
+| 07 | Para 90% (noventa por cento) nas operações com os produtos farmacêuticos constantes na Tabela XIV da Parte 2 do Anexo VI do Regulamento, quando sujeitos à substituição tributária. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. Nota única. Nas operações com o benefício previsto neste item fica dispensada a anulação do crédito determinada no artigo 38, inciso II da Lei n. 688, de 1996. |  |
+| 08 | Nas operações com peixes frescos, resfriados ou congelados, bem como suas carnes e partes in natura, exceto as espécies de peixes já beneficiadas com a isenção prevista pelo Item 45 da Parte 3 do Anexo I, de forma que a carga tributária seja equivalente a 5% (cinco por cento). (NR dada pelo Dec. 22876, de 21.05.18 – efeitos a partir de 1º.05.18) Nota 3: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 2: Alterada a validade para 31/12/2022 – Dec. 26362/21 Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018. Redação Anterior: Nas operações com peixes frescos, resfriados ou congelados, bem como suas carnes e partes in natura, exceto os já beneficiados com a isenção prevista pelo Item 45 da Parte 3 do Anexo I, de forma que a carga tributária seja equivalente a 5% (cinco por cento). |  |
+| 09 | Nas operações internas e de importação do exterior com os veículos automotores novos relacionados na Tabela 1 da Parte 4 (automóveis), de forma que a carga tributária seja de 12% (doze por cento). (Lei 1.064/02) Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018. |  |
 
 Nota 1. Para efeito de exigência do imposto devido em razão do diferencial de alíquotas nas aquisições interestaduais, a base de cálculo do imposto será reduzida de tal forma que a carga tributária total corresponda ao percentual estabelecido neste item. Nota 2. A fruição deste benefício fica condicionada:
 
@@ -186,43 +168,23 @@ Nas operações internas e de importação do exterior com máquinas e tratores 
 
 Nota 1. Para efeito de exigência do imposto devido em razão do diferencial de alíquotas nas aquisições interestaduais, a base de cálculo do imposto será reduzida de tal forma que a carga tributária total corresponda ao percentual estabelecido neste item. Nota 2. Para fins da concessão deste benefício, equipara-se à operação interna disciplinada no caput a operação de arrendamento mercantil em que o arrendador estiver localizado em outra unidade da Federação e o arrendatário for contribuinte do Estado de Rondônia, assim qualificados nos documentos fiscais. Nota 3. Na hipótese da máquina ou do trator adquirido por pessoa jurídica que explore a atividade de produtor agropecuário, de locação de veículos ou de arrendamento mercantil vier a ser vendido antes de decorrido 12 (doze) meses da data da aquisição, deverá ser efetuado, nas condições do artigo 9º, o recolhimento em favor do Estado de Rondônia do valor do imposto que deixou de ser recolhido na ocasião da aquisição, por conta da aplicação da redução de base de cálculo, nos termos do artigo 134 e seguintes do Anexo X. (NR dada pelo Dec. 22883, de 28.05.18 – efeitos a partir de 01.05.18) Redação Anterior: Nota 3. Na hipótese da máquina ou do trator adquirido por pessoa jurídica que explore a atividade de produtor agropecuário, de locação de veículos ou de arrendamento mercantil vier a ser vendido antes de decorrido 12 (doze) meses da data da aquisição, deverá ser efetuado, nas condições do artigo 9º, o recolhimento em favor do Estado de Rondônia do valor do imposto que deixou de ser recolhido na ocasião da aquisição, por conta da aplicação da redução de base de cálculo, nos termos do artigo 706-I e seguintes do Anexo X.
 
-13
+| 13 | Nas operações internas com óleo diesel, de forma que a carga tributária seja equivalente a 17% (dezessete por cento). (Convênio ICMS 135/03) |  |
+| --- | --- | --- |
+| 14 | Nas saídas interestaduais dos produtos resultantes do beneficiamento do látex, de forma que a carga tributária efetiva não seja inferior a 2,4% (dois inteiros e quatro décimos por cento). Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018. Nota única. Para os fins do disposto neste item, entende-se por produtos resultantes do beneficiamento do látex o látex natural de seringueira, seus produtos secundários (cernambi e coalho), o látex concentrado e a borracha sólida de látex natural em bola, péla, lâmina, crepe ou granulado. |  |
+| 15 | Nas prestações de serviço de radiochamada, de forma que a carga tributária efetiva seja equivalente a 10% (dez por cento). (Convênio ICMS 86/99) Nota 1. O benefício será aplicado opcionalmente pelo contribuinte, em substituição ao sistema de tributação previsto na legislação estadual, e sua utilização implicará na vedação do aproveitamento de quaisquer outros créditos fiscais do imposto. Nota 2. A opção do contribuinte, nos termos da Nota 1, será feita anualmente na Agência de Rendas de sua circunscrição. |  |
+| 16 | Nas prestações de serviço de televisão por assinatura, de forma que a incidência do imposto resulte no percentual de 15% (quinze por cento). (Convênio ICMS 78/15) Nota 1. O benefício previsto neste item será aplicado opcionalmente pelo contribuinte, em substituição ao regime normal de tributação estabelecido no artigo 33 deste Regulamento, e implicará na vedação de aproveitamento de quaisquer outros créditos fiscais do imposto. Nota 2. O contribuinte não poderá ter pendências de cumprimento de quaisquer obrigações tributárias, principal ou acessórias, previstas na legislação tributária. Nota 3. O inadimplemento de quaisquer obrigações tributárias pelo contribuinte implicará a perda do benefício a partir do mês subsequente àquele da ocorrência. Nota 4. Nota 5. A utilização do benefício previsto neste item fica |  |
 
-Nas operações internas com óleo diesel, de forma que a carga tributária seja equivalente a 17% (dezessete por cento). (Convênio ICMS 135/03)
+|  | A reabilitação do contribuinte à fruição do benefício fica |  |  |
+| --- | --- | --- | --- |
+| condicionada |  | à regularização da pendência, com o | recolhimento |
+| integral do débito fiscal remanescente ou com o seu parcelamento, |  |  |  |
+| a partir do mês subsequente ao da regularização. |  |  |  |
 
-14
-
-Nas saídas interestaduais dos produtos resultantes do beneficiamento do látex, de forma que a carga tributária efetiva não seja inferior a 2,4% (dois inteiros e quatro décimos por cento). Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018.
-
-Nota única. Para os fins do disposto neste item, entende-se por produtos resultantes do beneficiamento do látex o látex natural de seringueira, seus produtos secundários (cernambi e coalho), o látex concentrado e a borracha sólida de látex natural em bola, péla, lâmina, crepe ou granulado. 15
-
-Nas prestações de serviço de radiochamada, de forma que a carga tributária efetiva seja equivalente a 10% (dez por cento). (Convênio ICMS 86/99) Nota 1. O benefício será aplicado opcionalmente pelo contribuinte, em substituição ao sistema de tributação previsto na legislação estadual, e sua utilização implicará na vedação do aproveitamento de quaisquer outros créditos fiscais do imposto. Nota 2. A opção do contribuinte, nos termos da Nota 1, será feita anualmente na Agência de Rendas de sua circunscrição.
-
-16
-
-Nas prestações de serviço de televisão por assinatura, de forma que a incidência do imposto resulte no percentual de 15% (quinze por cento). (Convênio ICMS 78/15) Nota 1. O benefício previsto neste item será aplicado opcionalmente pelo contribuinte, em substituição ao regime normal de tributação estabelecido no artigo 33 deste Regulamento, e implicará na vedação de aproveitamento de quaisquer outros créditos fiscais do imposto. Nota 2. O contribuinte não poderá ter pendências de cumprimento de quaisquer obrigações tributárias, principal ou acessórias, previstas na legislação tributária. Nota 3. O inadimplemento de quaisquer obrigações tributárias pelo contribuinte implicará a perda do benefício a partir do mês subsequente àquele da ocorrência. Nota 4. A reabilitação do contribuinte à fruição do benefício fica condicionada à regularização da pendência, com o recolhimento integral do débito fiscal remanescente ou com o seu parcelamento, a partir do mês subsequente ao da regularização. Nota 5. A utilização do benefício previsto neste item fica
-
-condicionada a que todos os meios e equipamentos necessários à prestação do serviço, quando fornecidos pela empresa prestadora, estejam incluídos no preço total do serviço de comunicação. Nota 6. O contribuinte deverá:
-
-I - divulgar no seu sítio eletrônico, de forma permanente e atualizada, a descrição de todos os tipos de pacotes de televisão por assinatura comercializados, isoladamente ou em conjunto com outros serviços, com os correspondentes preços e condições;
-
-II - manter à disposição da CRE, em meio magnético, as ofertas comercializadas, por período de apuração;
-
-III - quando da comercialização conjunta, em pacotes, de serviço de televisão por assinatura e outros serviços:
-
-a) discriminar, nas respectivas faturas e notas fiscais, os preços correspondentes a cada modalidade de serviço, de forma a demonstrar a sua independência e aderência às ofertas divulgadas nos sítios eletrônicos;
-
-b) observar que o valor da prestação de serviço de televisão por assinatura não será superior ao preço do mesmo serviço, prestado isoladamente em iguais condições a assinantes individuais ou coletivos. 17
-
-REVOGADO PELO DEC. 26821/22 - EFEITOS A PARTIR DE 09.07.19 - Conv. ICMS 73/19 - Para 50% (cinquenta por cento) do preço cobrado do tomador nas prestações de serviços não medidos de provimento de acesso à internet, cujo preço do serviço seja cobrado por períodos definidos, e o prestador esteja localizado fora do Estado de Rondônia. (Convênio ICMS 53/05)
-
-18
-
-Nas saídas de carne e demais produtos comestíveis frescos, resfriados, congelados, salgados, secos ou temperados, resultantes do abate de aves, leporídeos e gado bovino, bufalino, caprino, ovino e suíno, de forma que a carga tributária efetiva seja equivalente a 7% (sete por cento). (Convênio ICMS 89/05) Nota 1. O benefício previsto neste item, nas operações internas, com produtos resultantes do abate de aves e suínos, aplica-se somente às mercadorias produzidas por estabelecimentos inscritos no estado de Rondônia. (AC pelo Dec. 27442/22 – efeitos a partir de 1º.01.2023) Nota 2. Em relação aos produtos constantes da Nota 1, o crédito decorrente das entradas interestaduais fica limitado a 7% (sete por cento). (AC pelo Dec. 27442/22 – efeitos a partir de 1º.01.2023)
-
-19
-
-Na prestação onerosa de serviço de comunicação, na modalidade de monitoramento e rastreamento de veículo de carga, de forma que a carga tributária seja equivalente a 12% (doze por cento) sobre o valor da prestação. (Convênio ICMS 139/06)
+|  | condicionada a que todos os meios e equipamentos necessários à prestação do serviço, quando fornecidos pela empresa prestadora, estejam incluídos no preço total do serviço de comunicação. Nota 6. O contribuinte deverá: I - divulgar no seu sítio eletrônico, de forma permanente e atualizada, a descrição de todos os tipos de pacotes de televisão por assinatura comercializados, isoladamente ou em conjunto com outros serviços, com os correspondentes preços e condições; II - manter à disposição da CRE, em meio magnético, as ofertas comercializadas, por período de apuração; III - quando da comercialização conjunta, em pacotes, de serviço de televisão por assinatura e outros serviços: a) discriminar, nas respectivas faturas e notas fiscais, os preços correspondentes a cada modalidade de serviço, de forma a demonstrar a sua independência e aderência às ofertas divulgadas nos sítios eletrônicos; b) observar que o valor da prestação de serviço de televisão por assinatura não será superior ao preço do mesmo serviço, prestado isoladamente em iguais condições a assinantes individuais ou coletivos. |  |
+| --- | --- | --- |
+| 17 | REVOGADO PELO DEC. 26821/22 - EFEITOS A PARTIR DE 09.07.19 - Conv. ICMS 73/19 - Para 50% (cinquenta por cento) do preço cobrado do tomador nas prestações de serviços não medidos de provimento de acesso à internet, cujo preço do serviço seja cobrado por períodos definidos, e o prestador esteja localizado fora do Estado de Rondônia. (Convênio ICMS 53/05) |  |
+| 18 | Nas saídas de carne e demais produtos comestíveis frescos, resfriados, congelados, salgados, secos ou temperados, resultantes do abate de aves, leporídeos e gado bovino, bufalino, caprino, ovino e suíno, de forma que a carga tributária efetiva seja equivalente a 7% (sete por cento). (Convênio ICMS 89/05) Nota 1. O benefício previsto neste item, nas operações internas, com produtos resultantes do abate de aves e suínos, aplica-se somente às mercadorias produzidas por estabelecimentos inscritos no estado de Rondônia. (AC pelo Dec. 27442/22 – efeitos a partir de 1º.01.2023) Nota 2. Em relação aos produtos constantes da Nota 1, o crédito decorrente das entradas interestaduais fica limitado a 7% (sete por cento). (AC pelo Dec. 27442/22 – efeitos a partir de 1º.01.2023) |  |
+| 19 | Na prestação onerosa de serviço de comunicação, na modalidade de monitoramento e rastreamento de veículo de carga, de forma que a carga tributária seja equivalente a 12% (doze por cento) sobre o valor da prestação. (Convênio ICMS 139/06) |  |
 
 20
 
@@ -350,29 +312,11 @@ II - 35% (trinta e cinco por cento), com a manutenção dos créditos fiscais pr
 
 Nas operações de saídas realizadas por cooperativas singulares de produtores agropecuários e extrativistas vegetais de mercadorias recebidas de seus associados ou dos produtos resultantes de industrialização ou beneficiamento, de tal forma que a carga tributária resulte em 3% (três por cento), até o limite anual de R$ 36.000,00 (trinta e seis mil reais) de faturamento por cooperativa.
 
-(Convênio ICMS 102/11) Nota única. Não se exigirá o estorno do crédito fiscal previsto no inciso V do artigo 47 deste Regulamento, nas operações contempladas com a redução de base de cálculo de que trata este item. 30
-
-31
-
-Nas operações com sucatas de papel, vidro e plásticos, destinadas a estabelecimento industrial, que tenham como objetivo a reciclagem, de forma que a carga tributária seja equivalente a aplicação de percentual de 1% (um por cento) sobre o valor das operações. (Convênio ICMS 07/13) Nota única. O benefício previsto neste item aplica-se nas operações internas e interestaduais com sucatas de vidro. (AC pelo Dec. 25526/20 – efeitos a partir de 19.08.2020 – Conv. ICMS 67/20) De forma que a carga tributária seja equivalente a aplicação de percentual de 7% (sete por cento) sobre o valor das operações de saídas internas de algodão em pluma. (AC pelo Dec. 23429/18 – efeitos a partir de 06.12.2018 – Conv. ICMS 106/03) Nota 1. Para a fruição do benefício de que trata este item, fica condicionado a que o interessado:
-
-I - esteja regularmente inscrito no CAD/ICMS-RO;
-
-II - não possua débito vencido e não pago relativo a tributos administrados pela CRE;
-
-III - não possua pendências na entrega da EFD ICMS/IPI;
-
-IV - formalize junto à Coordenadoria Geral da Receita Estadual, Termo de Acordo de Regime Especial.
-
-32
-
-De forma que a carga tributária seja equivalente aos percentuais a seguir relacionados, nas prestações internas de serviços de telecomunicações a consumidor final localizado em Rondônia por empresas incluídas no Programa de Fomento SCM, destinado a promover o crescimento das empresas prestadoras do Serviço de Comunicação Multimídia que migrarem do Simples Nacional para o regime normal: (Convênio ICMS 03/17) (AC pelo Dec. 26360/21 – efeitos a partir de 28.04.21 – Conv. ICMS 36/21)
-
-I - 10% (dez por cento), para empresas cuja receita bruta acumulada nos 12 meses anteriores ao pedido de concessão do benefício seja de até R$ 6 milhões;
-
-II - 12% (doze por cento), para empresas cuja receita bruta acumulada nos 12 meses anteriores ao pedido de concessão do benefício seja superior a R$ 6 milhões e até R$ 9 milhões;
-
-III - 17% (dezessete por cento), para empresas cuja receita bruta acumulada nos 12 (doze) meses anteriores ao pedido de concessão do benefício seja superior a R$ 9 milhões e até R$ 12 milhões;
+|  | (Convênio ICMS 102/11) Nota única. Não se exigirá o estorno do crédito fiscal previsto no inciso V do artigo 47 deste Regulamento, nas operações contempladas com a redução de base de cálculo de que trata este item. |  |
+| --- | --- | --- |
+| 30 | Nas operações com sucatas de papel, vidro e plásticos, destinadas a estabelecimento industrial, que tenham como objetivo a reciclagem, de forma que a carga tributária seja equivalente a aplicação de percentual de 1% (um por cento) sobre o valor das operações. (Convênio ICMS 07/13) Nota única. O benefício previsto neste item aplica-se nas operações internas e interestaduais com sucatas de vidro. (AC pelo Dec. 25526/20 – efeitos a partir de 19.08.2020 – Conv. ICMS 67/20) |  |
+| 31 | De forma que a carga tributária seja equivalente a aplicação de percentual de 7% (sete por cento) sobre o valor das operações de saídas internas de algodão em pluma. (AC pelo Dec. 23429/18 – efeitos a partir de 06.12.2018 – Conv. ICMS 106/03) Nota 1. Para a fruição do benefício de que trata este item, fica condicionado a que o interessado: I - esteja regularmente inscrito no CAD/ICMS-RO; II - não possua débito vencido e não pago relativo a tributos administrados pela CRE; III - não possua pendências na entrega da EFD ICMS/IPI; IV - formalize junto à Coordenadoria Geral da Receita Estadual, Termo de Acordo de Regime Especial. |  |
+| 32 | De forma que a carga tributária seja equivalente aos percentuais a seguir relacionados, nas prestações internas de serviços de telecomunicações a consumidor final localizado em Rondônia por empresas incluídas no Programa de Fomento SCM, destinado a promover o crescimento das empresas prestadoras do Serviço de Comunicação Multimídia que migrarem do Simples Nacional para o regime normal: (Convênio ICMS 03/17) (AC pelo Dec. 26360/21 – efeitos a partir de 28.04.21 – Conv. ICMS 36/21) I - 10% (dez por cento), para empresas cuja receita bruta acumulada nos 12 meses anteriores ao pedido de concessão do benefício seja de até R$ 6 milhões; II - 12% (doze por cento), para empresas cuja receita bruta acumulada nos 12 meses anteriores ao pedido de concessão do benefício seja superior a R$ 6 milhões e até R$ 9 milhões; III - 17% (dezessete por cento), para empresas cuja receita bruta acumulada nos 12 (doze) meses anteriores ao pedido de concessão do benefício seja superior a R$ 9 milhões e até R$ 12 milhões; |  |
 
 IV - 21% (vinte e um por cento), para empresas cuja receita bruta acumulada nos 12 (doze) meses anteriores ao pedido de concessão do benefício seja superior a R$ 12 milhões e até R$ 15 milhões. (AC pelo Dec. 26924/22 – efeitos a partir de 1º.11.2021 – Conv. ICMS 148/21) Nota 1. O benefício previsto neste item será:
 
@@ -470,53 +414,19 @@ I - o valor do recolhimento de que trata esta Nota, será atualizado no mês de 
 
 II - eventual complementação do valor da arrecadação mínima deverá ser lançada no Registro E111 da EFD-ICMS.
 
-Nota 3. O contribuinte que, na data da celebração do Termo de Acordo de Regime Especial, não tiver iniciado suas atividades ou tiver menos de 12 (doze) meses de efetiva prestação de serviço de comunicação, para fins de atendimento ao disposto na Nota 2 deste item, deverá tomar como base a média dos meses de efetiva prestação de serviço de comunicação, multiplicada por 12 (doze), consideradas as frações de mês como um mês inteiro. Nota 4. Os valores com os serviços de comunicação multimídia, caso haja oferta conjunta com outros serviços, não poderão ser inferiores a 50% (cinquenta por cento) do valor total da fatura comercial. Nota 5. Ato do Coordenador-Geral da Receita Estadual poderá disciplinar procedimentos complementares aos previstos neste item. PARTE 3 DAS REDUÇÕES DE BASE DE CÁLCULO POR PRAZO DETERMINADO
+|  | Nota 3. O contribuinte que, na data da celebração do Termo de Acordo de Regime Especial, não tiver iniciado suas atividades ou tiver menos de 12 (doze) meses de efetiva prestação de serviço de comunicação, para fins de atendimento ao disposto na Nota 2 deste item, deverá tomar como base a média dos meses de efetiva prestação de serviço de comunicação, multiplicada por 12 (doze), consideradas as frações de mês como um mês inteiro. Nota 4. Os valores com os serviços de comunicação multimídia, caso haja oferta conjunta com outros serviços, não poderão ser inferiores a 50% (cinquenta por cento) do valor total da fatura comercial. Nota 5. Ato do Coordenador-Geral da Receita Estadual poderá disciplinar procedimentos complementares aos previstos neste item. |  |
+| --- | --- | --- |
 
-ITEM DESCRIÇÃO VIGÊNCIA OBSERVAÇÃO 01 Nas operações com máquinas, aparelhos e equipamentos industriais relacionados na Tabela 1 31/12/2026 da Parte 5, de forma que a carga tributária seja 30/04/2026 equivalente a 8,8% (oito inteiros e oito décimos por cento). (Convênio ICMS 52/91) 30/04/2024
+PARTE 3 DAS REDUÇÕES DE BASE DE CÁLCULO POR PRAZO DETERMINADO
 
-Prorrogado até 31.12.2026 pelo Dec. nº 31616/26 – Conv. ICMS 10/2026 - efeitos a partir de 01.05.2026. Redação anterior: Prorrogado até 30.04.2026 pelo Dec. nº 29231/24 – Conv. ICMS 226/23 - efeitos a partir de 12.01.2024. Redação anterior: Prorrogado até 30.04.2024, pelo Dec. nº 26925/22 –Conv. ICMS 178/21 - efeitos a partir de 26.10.2021.
+|  | ITEM |  |  | DESCRIÇÃO |  |  | VIGÊNCIA |  |  | OBSERVAÇÃO |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 |  |  | Nas operações com máquinas, aparelhos e equipamentos industriais relacionados na Tabela 1 da Parte 5, de forma que a carga tributária seja equivalente a 8,8% (oito inteiros e oito décimos por cento). (Convênio ICMS 52/91) Prorrogado até 31.12.2026 pelo Dec. nº 31616/26 – Conv. ICMS 10/2026 - efeitos a partir de 01.05.2026. Redação anterior: Prorrogado até 30.04.2026 pelo Dec. nº 29231/24 – Conv. ICMS 226/23 - efeitos a partir de 12.01.2024. Redação anterior: Prorrogado até 30.04.2024, pelo Dec. nº 26925/22 –Conv. ICMS 178/21 - efeitos a partir de 26.10.2021. Redação anterior: Prorrogado até 31.03.2022, pelo Dec. 26073/21 - Conv. ICMS 28/21 - efeitos a partir de 19.03.21 Redação anterior: Prorrogado até 31.03.2021, pelo Dec. 25607/20 - Conv. ICMS 133/20 - efeitos a partir de 19.11.20. Redação anterior: Prorrogado até 31.12.2020, pelo Dec. 25095/20 - Conv. ICMS 22/20 - efeitos a partir de 22.04.20. Redação anterior: Prorrogado até 30.04.2020, pelo Dec. nº 24348, de 04.10.19 – CONV. ICMS 133/19 - efeitos a partir de 26.07.19 Nota 1. Fica dispensado o estorno do crédito do imposto relativo à entrada de mercadoria cuja operação subsequente seja beneficiada pela redução de base de cálculo de que trata este item. |  |  | 31/12/2026 30/04/2026 30/04/2024 31/03/2022 31/03/2021 31/12/20 30/04/20 Redação original: |  |  |  |  |  |
 
-31/03/2022
-
-Redação anterior: Prorrogado até 31.03.2022, pelo Dec. 26073/21 - Conv. ICMS 28/21 - efeitos a partir de 19.03.21 Redação anterior: Prorrogado até 31.03.2021, pelo Dec. 25607/20 - Conv. ICMS 133/20 - efeitos a partir de 19.11.20.
-
-31/03/2021
-
-Redação anterior: Prorrogado até 31.12.2020, pelo Dec. 25095/20 - Conv. ICMS 22/20 - efeitos a partir de 22.04.20.
-
-31/12/20
-
-Redação anterior: Prorrogado até 30.04.2020, pelo Dec. nº 24348, de 04.10.19 – CONV. ICMS 133/19 - efeitos a partir de 26.07.19
-
-Nota 1. Fica dispensado o estorno do crédito do imposto relativo à entrada de mercadoria cuja operação subsequente seja beneficiada pela redução de base de cálculo de que trata este item.
-
-30/04/20
-
-Redação original:
-
-30/09/19
-
-Nota 2. Para efeito de exigência do imposto devido em razão do diferencial de alíquotas nas aquisições interestaduais, a base de cálculo do imposto será reduzida de tal forma que a carga tributária total corresponda ao percentual estabelecido neste item. 02
-
-Nas operações com máquinas e implementos 31/12/2026 agrícolas, relacionados na Tabela 2 da Parte 5, de 30/04/2026 forma que a carga tributária seja equivalente a: (Convênio ICMS 52/91) 30/04/2024
-
-Prorrogado até 31.12.2026 pelo Dec. nº 31616/26 – Conv. ICMS 10/2026 - efeitos a partir de 01.05.2026. Redação anterior: Prorrogado até 30.04.2026 pelo Dec. nº 29231/24 – Conv. ICMS 226/23 - efeitos a partir de 12.01.2024.
-
-31/03/2022
-
-Redação anterior: Prorrogado até 30.04.2024, pelo Dec. nº 26925/22 –Conv. ICMS 178/21 - efeitos a partir de 26.10.2021. Redação anterior: Prorrogado até 31.03.2022, pelo Dec. 26073/21 - Conv. ICMS 28/21 - efeitos a partir de 19.03.21 31/03/2021 Redação anterior: Prorrogado até 31.03.2021, pelo Dec. 25607/20 - Conv. ICMS 133/20 - efeitos a partir de 19.11.20. Redação anterior: Prorrogado até 31.12.2020, pelo Dec. 25095/20 - Conv. ICMS 22/20 - efeitos a partir de 22.04.20. Redação anterior: Prorrogado até 30.04.2020, pelo Dec. nº 24348, de 04.10.19 – CONV. ICMS 133/19 - efeitos a partir de 26.07.19
-
-31/12/20
-
-30/04/20
-
-I - 7% (sete por cento) nas operações interestaduais; e Redação
-
-II - 5,6% (cinco inteiros e seis décimos por cento) Original: 30/09/19 nas operações internas. Nota 1. Fica dispensado o estorno do crédito do imposto relativo à entrada de mercadoria cuja operação subsequente seja beneficiada pela redução de base de cálculo de que trata este item. Nota 2. Para efeito de exigência do imposto devido em razão do diferencial de alíquotas nas aquisições interestaduais, a base de cálculo do imposto será reduzida de tal forma que a carga tributária total corresponda ao percentual estabelecido no inciso II do caput. 03
-
-Para 40% (quarenta por cento), nas saídas interestaduais dos insumos agropecuários
-
-31/12/2027
+|  | Nota 2. Para efeito de exigência do imposto devido em razão do diferencial de alíquotas nas aquisições interestaduais, a base de cálculo do imposto será reduzida de tal forma que a carga tributária total corresponda ao percentual estabelecido neste item. | 30/09/19 |  |
+| --- | --- | --- | --- |
+| 02 | Nas operações com máquinas e implementos agrícolas, relacionados na Tabela 2 da Parte 5, de forma que a carga tributária seja equivalente a: (Convênio ICMS 52/91) Prorrogado até 31.12.2026 pelo Dec. nº 31616/26 – Conv. ICMS 10/2026 - efeitos a partir de 01.05.2026. Redação anterior: Prorrogado até 30.04.2026 pelo Dec. nº 29231/24 – Conv. ICMS 226/23 - efeitos a partir de 12.01.2024. Redação anterior: Prorrogado até 30.04.2024, pelo Dec. nº 26925/22 –Conv. ICMS 178/21 - efeitos a partir de 26.10.2021. Redação anterior: Prorrogado até 31.03.2022, pelo Dec. 26073/21 - Conv. ICMS 28/21 - efeitos a partir de 19.03.21 Redação anterior: Prorrogado até 31.03.2021, pelo Dec. 25607/20 - Conv. ICMS 133/20 - efeitos a partir de 19.11.20. Redação anterior: Prorrogado até 31.12.2020, pelo Dec. 25095/20 - Conv. ICMS 22/20 - efeitos a partir de 22.04.20. Redação anterior: Prorrogado até 30.04.2020, pelo Dec. nº 24348, de 04.10.19 – CONV. ICMS 133/19 - efeitos a partir de 26.07.19 I - 7% (sete por cento) nas operações interestaduais; e II - 5,6% (cinco inteiros e seis décimos por cento) nas operações internas. Nota 1. Fica dispensado o estorno do crédito do imposto relativo à entrada de mercadoria cuja operação subsequente seja beneficiada pela redução de base de cálculo de que trata este item. Nota 2. Para efeito de exigência do imposto devido em razão do diferencial de alíquotas nas aquisições interestaduais, a base de cálculo do imposto será reduzida de tal forma que a carga tributária total corresponda ao percentual estabelecido no inciso II do caput. | 31/12/2026 30/04/2026 30/04/2024 31/03/2022 31/03/2021 31/12/20 30/04/20 Redação Original: 30/09/19 |  |
+| 03 | Para 40% (quarenta por cento), nas saídas interestaduais dos insumos agropecuários | 31/12/2027 |  |
 
 relacionados na Tabela 3 da Parte 5. (Convênio ICMS 100/97) Prorrogado até 31.12.2027, pelo Dec. 31618/26 Conv. ICMS 79/25 - efeitos a partir de 25/07/25 31/12/2025 Prorrogado até 31.12.2025, pelo Dec. 26073/21 - Conv. ICMS 26/21 - efeitos a partir de 1º.04.21 Prorrogado até 31.03.2021, pelo Dec. 25607/20 - Conv. ICMS 133/20 - efeitos a partir de 19.11.20. Redação anterior: Prorrogado até 31.12.2020, pelo Dec. 25095/20 - Conv. ICMS 22/20 - efeitos a partir de 22.04.20. Redação anterior: Prorrogado até 30.04.2020, pelo Dec. nº 23928, de 29.05.19 – CONV. ICMS 28/19 - efeitos a partir de 24.04.19.
 
@@ -878,3582 +788,892 @@ considerando todos os estabelecimentos da mesma empresa, inclusive dos sócios e
 
 Em 66,67% (sessenta e seis inteiros sessenta e sete 30/06/2026 centésimos por cento), do imposto incidente sobre as operações de saída interestadual realizadas, por produtor rural pessoa física, com gado bovino, para abate, cujos destinos sejam os estados de Mato Grosso, Mato Grosso do Sul, Paraná, Santa Catarina e São Paulo de forma que a carga tributária resultante seja equivalente a aplicação do percentual de 4% (quatro por cento) sobre o valor da operação. (Convênio ICMS n° 177, de 5 de dezembro de 2025, vigência até 30 de junho de 2026) (AC pelo Dec. 31305/26 – efeitos a partir de 10.03.26) Nota 1. O benefício previsto no caput cessará no último dia do mês subsequente àquele em que o total de saídas beneficiadas ultrapassar a quantidade de 500.000 (quinhentas mil) cabeças de gado bovino, ou, em 30 de junho de 2026, o que primeiro ocorrer. Nota 2. O disposto neste item fica condicionado a que o contribuinte recolha, no início da operação de saída do produto beneficiado, 1% (um por cento) do valor do benefício fiscal para o Fundo Estadual de Defesa Sanitária Animal - FESA-RO, por meio de DARE, tipo 7, código de receita “8302 - IDARON FESA CONVÊNIO ICMS 177/25”, que deverá acompanhar a nota fiscal durante o trânsito da mercadoria.
 
-Nota 3. Sobre o recolhimento em atraso previsto na Nota 2, incidirão juros e multa de mora, conforme disciplinado na legislação do ICMS. PARTE 4 TABELAS DOS PRODUTOS COM REDUÇÃO DA BASE DE CÁLCULO POR PRAZO INDETERMINADO TABELA 1 VEÍCULOS AUTOMOTORES NOVOS (AUTOMÓVEIS) ITEM 09 DA PARTE 2 ITEM
-
-DESCRIÇÃO
-
-NCM/SH
-
-01
-
-Veículos automóveis para transporte de 10 pessoas ou mais, 8702.10.00 incluindo o motorista, com motor de pistão, de ignição por compressão (diesel ou semidiesel) com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6m3, mas inferior a 9m3.
-
-02
-
-Outros veículos automóveis para transporte de 10 pessoas ou mais, 8702.90.90 incluindo o motorista, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6m3, mas inferior a 9m3.
-
-03
-
-Automóveis com motor explosão, de cilindrada não superior a 8703.21.00 1000cm3
-
-04
-
-Automóveis com motor explosão, de cilindrada superior a 1000cm3, 8703.22.10 mas não superior a 1500cm3, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor. Exceção: Carro celular
-
-05
-
-Outros automóveis com motor explosão, de cilindrada superior a 8703.22.90 1000cm3, mas não superior a 1500cm3 Exceção: Carro celular
-
-06
-
-Automóveis com motor explosão, de cilindrada superior a 1500cm3, 8703.23.10 mas não superior a 3000cm3, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor. Exceções: Carro celular, carro funerário e automóveis de corrida
-
-07
-
-Outros automóveis com motor explosão, de cilindrada superior a 8703.23.90 1500cm3, mas não superior a 3000cm3 Exceções: Carro celular, carro funerário e automóveis de corrida
-
-08
-
-Automóveis com motor explosão, de cilindrada superior a 3000cm3, 8703.24.10 com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor. Exceções: Carro celular, carro funerário e automóveis de corrida
-
-09
-
-Outros automóveis com motor explosão, de cilindrada superior a 8703.24.90 3000cm3 Exceções: Carro celular, carro funerário e automóveis de corrida
-
-10
-
-Automóveis com motor diesel ou semidiesel, de cilindrada superior 8703.32.10 a 1500cm3, mas não superior a 2500cm3, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor. Exceções: Ambulância, carro celular e carro funerário
-
-11
-
-Outros automóveis c/motor diesel ou semidiesel, de cilindrada 8703.32.90 superior a 1500cm3, mas não superior a 2500cm3 Exceções: Ambulância, carro celular e carro funerário
-
-12
-
-Automóveis c/motor diesel ou semidiesel, de cilindrada superior a 8703.33.10 2500cm3, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor Exceções: Carro celular e carro funerário
-
-13
-
-Outros automóveis c/motor diesel ou semidiesel, de cilindrada 8703.33.90 superior a 2500cm3 Exceções: Carro celular e carro funerário
-
-14
-
-Veículos automóveis para transporte de mercadorias, de peso em 8704.21.10 carga máxima não superior a 5 toneladas, chassis c/motor diesel ou semidiesel e cabina Exceção: Caminhão de peso em carga máxima superior a 3,9 toneladas
-
-15
-
-Veículos automóveis para transporte de mercadorias, de peso em 8704.21.20 carga máxima não superior a 5 toneladas, c/motor diesel ou semidiesel com caixa basculante. Exceção: Caminhão de peso em carga máxima superior a 3,9 toneladas
-
-16
-
-Veículos automóveis para transporte de mercadorias, de peso em 8704.21.30 carga máxima não superior a 5 toneladas, frigoríficos ou isotérmicos c/motor diesel ou semidiesel Exceção: Caminhão de peso em carga máxima superior a 3,9 toneladas
-
-17
-
-Outros veículos automóveis para transporte de mercadorias, de peso 8704.21.90 em carga máxima não superior a 5 toneladas c/motor diesel ou semidiesel Exceções: Carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas
-
-18
-
-Veículos automóveis para transporte de mercadorias, de peso em 8704.31.10 carga máxima não superior a 5 toneladas, c/motor a explosão, chassis e cabina Exceção: caminhão de peso em carga máxima superior a 3,9 toneladas
-
-19
-
-Veículos automóveis para transporte de mercadorias, de peso em 8704.31.20 carga máxima não superior a 5 toneladas, c/motor explosão e caixa basculante Exceção: caminhão de peso em carga máxima superior a 3,9 toneladas
-
-20
-
-Veículos automóveis para transporte de mercadorias, de peso em 8704.31.30 carga máxima não superior a 5 toneladas, frigoríficos ou isotérmicos c/motor explosão Exceção: caminhão de peso em carga máxima superior a 3,9 toneladas
-
-21
-
-Outros veículos automóveis para transporte de mercadorias, de peso 8704.31.90 em carga máxima não superior a 5 toneladas, com motor a explosão Exceções: carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas
-
-TABELA 2 VEÍCULOS AUTOMOTORES NOVOS (CAMINHÕES E ÔNIBUS) ITEM 11 DA PARTE 2 ITEM 01
-
-DESCRIÇÃO
-
-NCM/SH
-
-Tratores rodoviários para semirreboques. (NR dada pelo Dec. 8701.2 29846/24 – efeitos a partir de 19.12.24) Redação anterior: Tratores rodoviários para semi reboques.
-
-8701.20.00
-
-02
-
-Veículos automóveis para transportes de 10 pessoas ou mais, incluindo o motorista, com motor de pistão, de ignição por compressão (Diesel ou Semidiesel), com volume interno de habitáculo, destinado a passageiros e motorista, igual ou superior a 9m3.
-
-8702.10.00
-
-03
-
-Veículos automóveis para transporte de mercadorias - Dumpers concebidos para serem utilizados fora de rodovias - outros.
-
-8704.1090
-
-04
-
-Caminhão para transporte de mercadorias, com motor de pistão, de ignição por compressão (diesel ou semidiesel) de peso em carga máxima não superior a 5 toneladas. Exceção: Caminhão de peso em carga máxima igual ou inferior a 3,9 toneladas
-
-8704.21
-
-05
-
-Caminhão para transporte de mercadorias, com motor de pistão, de ignição por compressão (diesel ou semidiesel) de peso em carga máxima superior a 5 toneladas, mas não superior a 20 toneladas
-
-8704.22
-
-06
-
-Caminhão para transporte de mercadorias, com motor de pistão, de ignição por compressão (diesel ou semidiesel), de peso em carga máxima superior a 20 toneladas.
-
-8704.23
-
-07
-
-Caminhão para transporte de mercadorias, com motor de pistão, de ignição por centelha (faísca), de peso em carga máxima não superior a 5 toneladas. Exceção: Caminhão de peso em carga máxima igual ou inferior a 3,9 ton.
-
-8704.31
-
-08
-
-Veículos para transporte de mercadorias, com motor de pistão, de ignição por centelha (faísca), de peso em carga máxima superior a 5 toneladas .
-
-8704.32
-
-09
-
-Chassis com motor para os veículos automóveis da posição 8702.
-
-8706.00.10
-
-10
-
-Chassis com motor para caminhões.
-
-8706.00.90
-
-TABELA 3 MÁQUINAS E TRATORES NOVOS ITEM 12 DA PARTE 2 ITEM
-
-DESCRIÇÃO
-
-NCM/SH
-
-01
-
-Tratores, e máquinas para uso agropecuário - motocultores.
-
-02
-
-Tratores especialmente concebidos para arrastar troncos (log 8701.90.10 skidders) - outros.
-
-03
-
-Empilhadeiras e outros veículos para movimentação de carga e semelhantes, equipados com dispositivos de elevação.
-
-8427
-
-04
-
-Bulldozers,
-
-8429
-
-Angledozers,
-
-Niveladores,
-
-Raspo-Transportadores
-
-8701.10.00
-
-(Scrapers), Pás Mecânicas, Escavadores, Carregadoras e Pás Carregadoras, Compactadores e Rolos ou Cilindros Compressores, autopropulsados. TABELA 4 PRODUTOS DESTINADOS AO TRATAMENTO E CONTROLE DE EFLUENTES INDUSTRIAIS E DOMÉSTICOS ITEM 28 DA PARTE 2 (Convênio ICMS 08/11) ITEM
-
-NCM/SH
-
-DESCRIÇÃO
-
-2703.00.00
-
-TURFA (Absorvente Orgânico) Absorvente natural biodegradável (100% orgânico), biorremediador para emergências ambientais decorrentes de derrames e/ou vazamentos de óleos, solventes e demais derivados de hidrocarbonetos e de produtos químicos, em plantas industriais e demais processos e ocorrências em estradas, companhias elétricas, corpos d´água, etc.
-
-2836.99.19
-
-Ativadores biológicos - macro e micro nutrientes para tratamento de efluentes domésticos e industriais, em caixas de gordura, fossas, sumidouros e estações de tratamento de efluentes biológicos (lagoas anaeróbicas e aeróbicas, lodos ativados, filtros biológicos, etc.).
-
-2836.99.19
-
-Composto de nutrientes balanceados para otimização de lodos e acelerador da decomposição biológica de tratamento de efluentes. Ativador biológico composto de macro e micro nutrientes para uso em sistemas de tratamento de efluentes.
-
-2836.99.19
-
-Composto de nutrientes para tratamento biológico de efluentes domésticos e industriais com problemas de odores e alta carga orgânica.
-
-2836.99.19
-
-Composto de nutrientes especialmente formulados para tratamento biológico de efluentes oriundos do processamento de leite e seus derivados.
-
-3507.90.19
-
-Ativadores biológicos - macro e micro nutrientes - para tratamento de efluentes industriais, estações de tratamento de efluentes biológicos (lagoas anaeróbicas e aeróbicas, lodos ativados, filtros biológicos, etc) e domésticos (caixas de gordura, fossas, filtros e sumidouros).
-
-3507.90.19
-
-Ativador biológico natural para tratamento de efluentes domésticos e industriais em sistemas de caixa de gordura, fossa, sumidouro, filtros, lodo ativado, lagoa anaeróbica e outros processos biológicos.
-
-3507.90.19
-
-Combinação de agentes biológicos existentes na natureza que metabolizam os componentes geradores de mau cheiro, transformando-as em produtos inertes.
-
-3507.90.19
-
-Composto enzimático para desobstrução de tubulações e sistemas comatados por material orgânico (óleos, graxas, gorduras, proteína e carboidratos). Utilizado em caixas de gordura, pasteurizadores, tubulações e sistemas em geral.
-
-10
-
-3507.90.19
-
-Composto para sistemas com mau cheiro (cigarro, odores, fritura e material orgânico em decomposição). Usado em tubulações, caixa de gordura, banheiros, mictórios, interior de veículos, carpetes, cozinhas, sem biocidas etc.
-
-11
-
-3507.90.19
-
-Detergente enzimático utilizado na quebra de cadeia de gorduras, óleos, graxas, proteínas e carboidratos.
-
-12
-
-3507.90.19
-
-Detergente enzimático em gel para limpeza das mãos.
-
-13
-
-3507.90.19
-
-Detergente enzimático utilizado para limpeza pesada de hidrocarbonetos e seus derivados.
-
-14
-
-3507.90.41
-
-Produto usado na desagregação e refinação das fibras de papel reciclado e celulose. As enzimas auxiliam na limpeza mecânica, de feltros, telas formadoras, lonas de onduladeiras. Reduz e pitches e stiches.
-
-15
-
-3507.90.41
-
-Produto usado na desagregação e refinação das fibras de papel reciclado e celulose. As enzimas auxiliam na limpeza mecânica, de feltros, telas formadoras, lonas de onduladeiras. Reduz e pitches e stiches, com adição de dispersante.
-
-16
-
-3507.90.41
-
-Produto enzimático usado na limpeza de feltros, telas formadoras e lonas de onduladeiras. Produto com tenso ativo para limpeza de sistemas, usado em processos de dosagens contínuas, por meio de bicos. Usado também em boil out e limpezas de tanques, caixas, circuitos de aproximação, mesa plana e caixa de entrada. Reduz pitches e stiches.
-
-17
-
-3507.90.41
-
-Biocida para uso em águas de processo, impedindo o crescimento de algas, fungos, bactérias.
-
-18
-
-3507.90.41
-
-Composto enzimático usado na desobstrução de tubulações, sistemas e circuitos de amido. Limpeza em processos de fabricação de papel.
-
-19
-
-3507.90.41
-
-Produto enzimático utilizado na limpeza de sistemas com grande deposição de tintas e materiais orgânicos e inorgânicos. Limpeza de incrustações inorgânicas aderidas a incrustações orgânicas. Usado também como dispersante de tintas em aparas com alto teor de corantes.
-
-20
-
-3507.90.41
-
-Composto enzimático com dispersantes inorgânicos usado no processo de papel e celulose que contenham contaminações de tintas e resinas; para desincrustrações de matérias orgânicas e inorgânicas. Utilizado também nos processos de destintamento e alvejamento de aparas.
-
-21
-
-3507.90.41
-
-Auxiliar de refinação melhorando a drenagem na mesa plana, melhorando o refino e o consumo de energia na planta produtiva.
-
-22
-
-3507.90.41
-
-Auxiliar de branqueamento nos processos de polpação de celulose e fibras.
-
-23
-
-3507.90.41
-
-Auxiliar de desagregação para limpeza de Parafina, Hotmelt e PVA.
-
-24
-
-3507.90.41
-
-Composto Biológico e Enzimático, auxiliar de processos de separação de fibras.
-
-25
-
-3507.90.41
-
-Utilizado para auxiliar o pré-cozimento e cozimento de
-
-fibras. 26
-
-3507.90.41
-
-Utilizado para auxiliar o refino, desagregação pesada e papel tissue.
-
-PARTE 5 TABELAS DOS PRODUTOS COM REDUÇÃO DA BASE DE CÁLCULO POR PRAZO DETERMINADO TABELA 1 MÁQUINAS, APARELHOS E EQUIPAMENTOS INDUSTRIAIS ITEM 01 DA PARTE 3 (Convênio ICMS 52/91, Anexo I) ITEM
-
-DESCRIÇÃO
-
-NCM/SH
-
-Cabeça de poço para perfuração de poços de petróleo
-
-7307.19.20
-
-Ferramentas de embutir, de estampar ou de puncionar
-
-8207.30.00
-
-Brocas
-
-8207.19.00
-
-CALDEIRAS DE VAPOR, SEUS AUXILIARES E GERADORES DE GÁS
-
-4.1
-
-Caldeiras aquatubulares com produção de vapor superior a 45 8402.11.00 toneladas por hora
-
-4.2
-
-Caldeiras aquatubulares com produção de vapor não superior a 8402.12.00 45 toneladas por hora
-
-4.3
-
-Outras caldeiras para produção de vapor, incluídas as caldeiras 8402.19.00 mistas
-
-4.4
-
-Caldeiras denominadas 'de água superaquecida'
-
-APARELHOS AUXILIARES PARA CALDEIRAS DAS POSIÇÕES 8402
-
-5.1
-
-Aparelhos auxiliares para caldeiras das posições 8402
-
-8404.10.10
-
-5.2
-
-Condensadores para máquinas a vapor
-
-8404.20.00
-
-Geradores de gás de ar (gás pobre) ou de gás de água, com ou sem depuradores; geradores de acetileno e geradores 8405.10.00 semelhantes de gás, operados a água, com ou sem depuradores
-
-TURBINAS A VAPOR
-
-7.1
-
-Turbinas para propulsão de embarcações
-
-8406.10.00
-
-7.2
-
-Outras de potência superior a 40MW
-
-8406.81.00
-
-7.3
-
-Outras de potência não superior a 40MW
-
-8406.82.00
-
-TURBINAS HIDRÁULICAS, RODAS HIDRÁULICAS E SEUS REGULADORES
-
-8.1
-
-Turbinas e rodas hidráulicas de potência não superior a 8410.11.00 1.000kW
-
-8.2
-
-Turbinas e rodas hidráulicas de potência superior a 1.000kW, 8410.12.00 mas não superior a 10.000kW
-
-8.3
-
-Turbinas e rodas hidráulicas de potência superior a 10.000kW
-
-8410.13.00
-
-8.4
-
-Reguladores
-
-8410.90.00
-
-Máquinas a vapor, de êmbolos, separadas das respectivas 8412.80.00
-
-APARELHOS
-
-8402.20.00
-
-caldeiras 10
-
-OUTRAS BOMBAS CENTRÍFUGAS
-
-10.1
-
-Eletrobombas submersíveis
-
-10.2
-
-Bombas centrífugas, de vazão inferior ou igual a 300 litros por 8413.70.80 minuto
-
-10.3
-
-Outras bombas centrífugas
-
-11
-
-COMPRESSORES DE AR OU DE OUTROS GASES
-
-11.1
-
-Compressores de ar de parafuso
-
-8414.80.12
-
-11.2
-
-Compressores de ar de lóbulos paralelos (tipo Roots)
-
-8414.80.13
-
-11.3
-
-Outros compressores inclusive de anel líquido
-
-8414.80.19
-
-11.4
-
-Compressores de gases, exceto ar, de pistão
-
-8414.80.31
-
-11.5
-
-Compressores de gases exceto ar, de parafuso
-
-8414.80.32
-
-11.6
-
-Compressores de gases exceto ar, centrífugos, de vazão máxima 8414.80.33 inferior a 22.000m3/h
-
-11.7
-
-Outros compressores centrífugos radiais
-
-8414.80.38
-
-11.8
-
-Outros compressores de gases, exceto ar, inclusive axiais
-
-8414.80.39
-
-12
-
-QUEIMADORES PARA ALIMENTAÇÃO DE FORNALHAS DE COMBUSTÍVEIS LÍQUIDOS, COMBUSTÍVEIS SÓLIDOS PULVERIZADOS OU DE GÁS; FORNALHAS AUTOMÁTICAS, INCLUÍDOS AS ANTEFORNALHAS, GRELHAS MECÂNICAS, DESCARREGADORES MECÂNICOS DE CINZAS E DISPOSITIVOS SEMELHANTES
-
-12.1
-
-Queimadores de combustíveis líquidos
-
-8416.10.00
-
-12.2
-
-Outros queimadores, incluídos os mistos, de gases
-
-8416.20.10
-
-12.3
-
-Outros queimadores, inclusive de carvão pulverizado
-
-8416.20.90
-
-12.4
-
-Fornalhas automáticas, incluídas as antefornalhas, grelhas mecânicas, descarregadores mecânicos de cinzas e dispositivos 8416.30.00 semelhantes
-
-12.5
-
-Ventaneiras
-
-13
-
-FORNOS INDUSTRIAIS, NÃO ELÉTRICOS
-
-13.1
-
-Fornos industriais para fusão de metais
-
-8417.10.10
-
-13.2
-
-Fornos industriais para tratamento térmico de metais
-
-8417.10.20
-
-13.3
-
-Outros fornos para tratamento térmico de minérios ou de metais
-
-8417.10.90
-
-13.4
-
-Fornos de padaria, pastelaria ou para a indústria de bolachas e 8417.20.00 biscoito
-
-13.5
-
-Fornos industriais para cerâmica
-
-8417.80.10
-
-13.6
-
-Fornos industriais para fusão de vidro
-
-8417.80.20
-
-13.7
-
-Outros fornos industriais.
-
-8417.80.90
-
-14
-
-MÁQUINAS PARA PRODUÇÃO DE FRIO
-
-14.1
-
-Sorveteiras industriais
-
-14.2
-
-Máquinas de fabricar gelo em cubos ou escamas; instalações frigoríficas industriais formadas por elementos não reunidos em 8418.69.99 corpo único, nem montadas sobre base comum
-
-14.3
-
-Resfriadores de leite
-
-8413.70.10
-
-8413.70.90
-
-8416.90.00
-
-8418.69.10
-
-8418.69.20
-
-15
-
-APARELHOS E DISPOSITIVOS, MESMO AQUECIDOS ELETRICAMENTE (EXCETO OS FORNOS E OUTROS APARELHOS DA POSIÇÃO 8514), PARA TRATAMENTO DE MATÉRIAS POR MEIO DE OPERAÇÕES QUE IMPLIQUEM MUDANÇA DE TEMPERATURA, TAIS COMO AQUECIMENTO, COZIMENTO, TORREFAÇÃO, DESTILAÇÃO, RETIFICAÇÃO, ESTERILIZAÇÃO, PASTEURIZAÇÃO, ESTUFAGEM, SECAGEM, EVAPORAÇÃO, VAPORIZAÇÃO, CONDENSAÇÃO OU ARREFECIMENTO, EXCETO OS DE USO DOMÉSTICO; AQUECEDORES DE ÁGUA NÃO ELÉTRICOS, DE AQUECIMENTO INSTANTÂNEO OU DE ACUMULAÇÃO
-
-15.1
-
-Secadores para madeiras, pastas de papel, papeis ou cartões
-
-8419.32.00
-
-15.2
-
-Outros secadores exceto para produtos agrícolas
-
-8419.39.00
-
-15.3
-
-Aparelhos de destilação de água
-
-8419.40.10
-
-15.4
-
-Aparelhos de destilação ou retificação de álcoois e outros 8419.40.20 fluídos voláteis ou de hidrocarbonetos
-
-15.5
-
-Outros aparelhos de destilação ou de retificação
-
-8419.40.90
-
-15.6
-
-Trocadores de calor de placas
-
-8419.50.10
-
-15.7
-
-Trocadores de calor tubulares metálicos
-
-8419.50.21
-
-15.8
-
-Trocadores de calor tubulares de grafite
-
-8419.50.22
-
-15.9
-
-Outros trocadores de calor tubulares
-
-8419.50.29
-
-15.10 Outros trocadores de calor 15.11
-
-Aparelhos e dispositivos para liquefação do ar ou de outros 8419.60.00 gases
-
-15.12 Autoclaves 15.13
-
-8419.50.90
-
-8419.81.10
-
-Outros aparelhos para preparação de bebidas quentes ou para 8419.81.90 cozimento ou aquecimento de alimentos
-
-Esterilizadores de alimentos, mediante Ultra Alta Temperatura 15.14 (UHT - Ultra High Temperature) por injeção direta de vapor, 8419.89.11 com capacidade superior ou igual a 6.500l/h 15.15 Outros esterilizadores
-
-8419.89.19
-
-15.16 Estufas
-
-8419.89.20
-
-15.17 Torrefadores
-
-8419.89.30
-
-15.18 Evaporadores
-
-8419.89.40
-
-15.19
-
-Outros aparelhos e dispositivos para tratamento de matérias por 8419.89.99 meio de mudança de temperatura
-
-16
-
-CALANDRAS E LAMINADORES, EXCETO OS DESTINADOS AO TRATAMENTO DE METAIS OU VIDROS, E SEUS CILINDROS
-
-16.1
-
-Calandras e laminadores para papel ou cartão
-
-8420.10.10
-
-16.2
-
-Outras calandras e laminadores
-
-8420.10.90
-
-16.3
-
-Cilindros
-
-8420.91.00
-
-17
-
-CENTRIFUGADORES, INCLUÍDOS OS SECADORES CENTRÍFUGOS; APARELHOS PARA FILTRAR OU DEPURAR LÍQUIDOS OU GASES
-
-17.1
-
-Desnatadeiras com capacidade de processamento de leite 8421.11.10
-
-superior ou igual a 30.000 litros por hora 17.2
-
-Outras desnatadeiras
-
-8421.11.90
-
-17.3
-
-Secadores de roupa para lavanderia, exceto as do código 8421.12.90 8421.12.10
-
-17.4
-
-Centrifugadores para laboratórios
-
-17.5
-
-Centrifugadores para centrífugos de mel
-
-17.6
-
-Aparelhos para filtrar ou depurar gases
-
-18
-
-MÁQUINAS E APARELHOS PARA LIMPAR OU SECAR GARRAFAS OU OUTROS RECIPIENTES; MÁQUINAS E APARELHOS PARA ENCHER, FECHAR, CAPSULAR OU ROTULAR GARRAFAS, CAIXAS, LATAS, SACOS OU OUTROS RECIPIENTES; MÁQUINAS E APARELHOS PARA EMPACOTAR OU EMBALAR MERCADORIAS
-
-18.1
-
-Máquinas e aparelhos para limpar ou secar garrafas e outros 8422.20.00 recipientes
-
-18.2
-
-Máquinas e aparelhos para encher, fechar, capsular ou rotular 8422.30.10 garrafas
-
-18.3
-
-Máquinas e aparelhos para encher caixas ou sacos com pó ou 8422.30.21 grãos
-
-18.4
-
-Máquinas e aparelhos para encher e fechar embalagens confeccionadas com papel ou cartão dos códigos 4811.51.22 ou 8422.30.22 4811.59.23, mesmo com dispositivo de rotulagem
-
-18.5
-
-Máquinas e aparelhos para encher e fechar recipientes tubulares flexíveis (bisnagas), com capacidade superior ou igual a 100 8422.30.23 unidades por minuto
-
-18.6
-
-Máquinas e aparelhos para encher e fechar ampolas de vidro; outras máquinas e aparelhos para encher, fechar, arrolhar ou 8422.30.29 rotular caixas, latas, sacos ou outros recipientes, capsular vasos, tubos e recipientes semelhantes
-
-18.7
-
-Máquinas e aparelhos para empacotar ou embalar mercadorias horizontais, próprias para empacotamento de massas alimentícias longas (comprimento superior a 200mm) em 8422.40.10 pacotes tipo almofadas (pillow pack), com capacidade de produção superior a 100 pacotes por minuto e controlador lógico programável (CLP)
-
-18.8
-
-Máquinas e aparelhos para empacotar ou embalar mercadorias automática, para embalar tubos ou barras de metal, em atados 8422.40.20 de peso inferior ou igual a 2.000kg e comprimento inferior ou igual a 12m
-
-18.9
-
-Máquinas e aparelhos para empacotar ou embalar mercadorias de empacotar embalagens confeccionadas com papel ou cartão dos subitens 4811.51.22 ou 4811.59.23 em caixas ou bandejas 8422.40.30 de papel ou cartão dobráveis, com capacidade superior ou igual a 5.000 embalagens por hora
-
-18.10
-
-Outras máquinas e aparelhos para empacotar ou embalar 8422.40.90 mercadorias
-
-19
-
-APARELHOS E INSTRUMENTOS DE PESAGEM, INCLUÍDAS AS BÁSCULAS E BALANÇAS PARA VERIFICAR PEÇAS USINADAS
-
-indústria
-
-8421.19.10 açucareira;
-
-extratores
-
-8421.19.90 8421.39.90
-
-19.1
-
-Básculas de pesagem contínua em transportadores
-
-8423.20.00
-
-19.2
-
-Balanças ou básculas dosadoras com aparelhos periféricos, que 8423.30.11 constituam unidade funcional
-
-19.3
-
-Outros dosadores
-
-19.4
-
-Básculas de pesagem constante de grão ou líquido; outros 8423.30.90 aparelhos de pesagem constante e ensacadores
-
-19.5
-
-Aparelhos e instrumentos de pesagem de capacidade não superior a 30kg de mesa, com dispositivo registrador ou 8423.81.10 impressor de etiquetas
-
-19.6
-
-Aparelhos verificadores de excesso ou deficiência de peso em relação a um padrão; outros aparelhos e instrumentos de 8423.81.90 pesagem de capacidade não superior a 30kg
-
-19.7
-
-8423.81.90 Aparelhos para controlar a gramatura de tecido, papel ou 8423.82.00 qualquer outro material, durante a fabricação 8423.89.00
-
-19.8
-
-Balança de capacidade superior a 30kg, mas não superior a 8423.82.00 5.000kg
-
-20
-
-APARELHOS MECÂNICOS (MESMO MANUAIS) PARA PROJETAR, DISPERSAR OU PULVERIZAR LÍQUIDOS OU PÓS; EXTINTORES, MESMO CARREGADOS; PISTOLAS AEROGRÁFICAS E APARELHOS SEMELHANTES; MÁQUINAS E APARELHOS DE JATO DE AREIA, DE JATO DE VAPOR E APARELHOS DE JATO SEMELHANTES
-
-20.1
-
-Pistolas aerográficas e aparelhos semelhantes
-
-20.2
-
-Máquinas e aparelhos de desobstrução de tubulação por jato de 8424.30.10 água (NR dada pelo Dec. 24379/19 – efeitos a partir de 1º.10.19 – Conv. ICMS 129/19)
-
-8423.30.19
-
-8424.20.00
-
-Redação Original: Máquinas e aparelhos de desobstrução de tubulação ou de limpeza, por jato de água
-
-8424.30.10
-
-20.3
-
-Máquinas e aparelhos de jato de areia
-
-8424.30.20
-
-20.4
-
-Perfuradoras por jato de água com pressão de trabalho máxima 8424.30.30 superior ou igual a 10MPa
-
-20.5
-
-Outras máquinas e aparelhos de jato de areia, de jato de vapor 8424.30.90 ou qualquer outro abrasivo e aparelhos de jato semelhantes
-
-20.6
-
-Pulverizadores (Sprinklers) para equipamentos automáticos de 8424.89.90 combate a incêndio; outros aparelhos de pulverização
-
-21
-
-TALHAS, CADERNAIS E MOITÕES; GUINCHOS E CABRESTANTES; MACACOS
-
-21.1
-
-Talhas, cadernais e moitões de motor elétrico
-
-8425.11.00
-
-21.2
-
-Talhas, cadernais e moitões, manuais
-
-8425.19.10
-
-21.3
-
-Outras talhas, cadernais e moitões
-
-8425.19.90
-
-21.4
-
-Guinchos e cabrestantes de motor elétrico com capacidade 8425.31.10 inferior ou igual a 100 toneladas
-
-21.5
-
-Outros guinchos e cabrestantes de motor elétrico
-
-21.6
-
-Outros guinchos e cabrestantes com capacidade inferior ou 8425.39.10 igual a 100 toneladas
-
-21.7
-
-Outros guinchos e cabrestantes
-
-8425.31.90
-
-8425.39.90
-
-22
-
-CÁBREAS; GUINDASTES, INCLUÍDOS OS DE CABO; PONTES ROLANTES, PÓRTICOS DE DESCARGA OU DE MOVIMENTAÇÃO, PONTES-GUINDASTES, CARROSPÓRTICOS E CARROS-GUINDASTES
-
-22.1
-
-Pontes e vigas, rolantes, de suportes fixos
-
-8426.11.00
-
-22.2
-
-Guindastes de torre
-
-8426.20.00
-
-22.3
-
-Guindastes de pórtico
-
-8426.30.00
-
-22.4
-
-Outros guindastes
-
-8426.99.00
-
-23
-
-Empilhadeiras mecânicas de volumes, de ação descontínua
-
-8427.90.00
-
-24
-
-OUTRAS MÁQUINAS E APARELHOS DE ELEVAÇÃO, DE CARGA, DE DESCARGA OU DE MOVIMENTAÇÃO (POR EXEMPLO, ELEVADORES, ESCADAS ROLANTES, TRANSPORTADORES, TELEFÉRICOS)
-
-24.1
-
-Elevadores de carga de uso industrial e monta-cargas
-
-24.2
-
-Transportadores tubulares (transvasadores) móveis, acionados 8428.20.10 com motor de potência superior a 90kW (120HP)
-
-24.3
-
-Outros aparelhos elevadores ou transportadores, pneumáticos
-
-24.4
-
-Outros aparelhos elevadores ou transportadores, de ação contínua, para mercadorias, especialmente concebidos para uso 8428.31.00 subterrâneo
-
-24.5
-
-Outros aparelhos elevadores ou transportadores, de ação 8428.32.00 contínua, para mercadorias de caçamba
-
-24.6
-
-Outros aparelhos elevadores ou transportadores, de ação 8428.33.00 contínua, para mercadorias de tira ou correia
-
-24.7
-
-Outros aparelhos elevadores ou transportadores, de ação 8428.39.10 contínua, para mercadorias de correntes
-
-24.8
-
-Outros aparelhos elevadores ou transportadores, de ação 8428.39.20 contínua, para mercadorias de rolos motores
-
-24.9
-
-Outros aparelhos elevadores ou transportadores, de ação contínua, para mercadorias de pinças laterais, do tipo dos 8428.39.30 utilizados para o transporte de jornais
-
-24.10
-
-Outros aparelhos elevadores ou transportadores, de ação 8428.39.90 contínua, para mercadorias
-
-25
-
-MÁQUINAS E APARELHOS PARA A INDÚSTRIA DE LATICÍNIOS
-
-25.1
-
-Aparelhos homogeneizadores de leite
-
-8434.20.10
-
-25.2
-
-Outras máquinas para tratamento de leite
-
-8434.20.90
-
-26
-
-Máquinas e aparelhos para prensar, esmagar e máquinas e aparelhos semelhantes, para fabricação de vinho, sidra, sucos 8435.10.00 de frutas ou bebidas semelhantes
-
-27
-
-MÁQUINAS PARA LIMPEZA, SELEÇÃO OU PENEIRAÇÃO DE GRÃOS OU DE PRODUTOS HORTÍCOLAS SECOS; MÁQUINAS E APARELHOS PARA A INDÚSTRIA DE MOAGEM OU TRATAMENTO DE CEREAIS OU DE PRODUTOS HORTÍCOLAS SECOS, EXCETO DOS TIPOS UTILIZADOS EM FAZENDAS
-
-27.1
-
-Máquinas para limpeza, seleção ou peneiração de grãos ou de 8437.10.00 produtos hortícolas secos
-
-8428.10.00
-
-8428.20.90
-
-27.2
-
-Máquinas para trituração, esmagamento ou moagem de grãos
-
-27.3
-
-Máquinas para seleção e separação das farinhas e de outros 8437.80.90 produtos da moagem dos grãos
-
-28
-
-MÁQUINAS E APARELHOS NÃO ESPECIFICADOS NEM COMPREENDIDOS EM OUTRAS POSIÇÕES DO
-
-CAPÍTULO 84, PARA PREPARAÇÃO OU FABRICAÇÃO INDUSTRIAL DE ALIMENTOS OU DE BEBIDAS, EXCETO AS MÁQUINAS E APARELHOS PARA EXTRAÇÃO OU PREPARAÇÃO DE ÓLEOS OU GORDURAS VEGETAIS FIXOS OU DE ÓLEOS OU GORDURAS ANIMAIS
-
-28.1
-
-Máquinas e aparelhos para as indústrias de panificação, 8438.10.00 pastelaria, bolachas e biscoitos e de massas alimentícias
-
-28.2
-
-Para fabricar bombons de chocolate por moldagem, de 8438.20.11 capacidade de produção superior ou igual a 150kg/h
-
-28.3
-
-Outras máquinas e aparelhos para as indústrias de confeitaria
-
-28.4
-
-Outras máquinas e aparelhos para as indústrias de cacau e de 8438.20.90 chocolate
-
-28.5
-
-Máquinas e aparelhos para a indústria de açúcar para extração de caldo de cana-de-açúcar; para o tratamento dos caldos ou 8438.30.00 sucos açucarados e para a refinação de açúcar
-
-28.6
-
-Máquinas e aparelhos para a indústria cervejeira
-
-8438.40.00
-
-28.7
-
-Máquinas e aparelhos para a preparação de carnes
-
-8438.50.00
-
-28.8
-
-Máquinas e aparelhos para preparação de frutas ou de produtos 8438.60.00 hortícolas
-
-28.9
-
-Máquinas e aparelhos para a preparação de peixes, moluscos e 8438.80.20 crustáceos 8438.80.90
-
-29
-
-MÁQUINAS E APARELHOS PARA FABRICAÇÃO DE PASTA DE MATÉRIAS FIBROSAS CELULÓSICAS OU PARA FABRICAÇÃO OU ACABAMENTO DE PAPEL OU CARTÃO
-
-29.1
-
-Máquinas para a fabricação de pasta de matérias fibrosas 8439.10.10 celulósicas para tratamento preliminar das matérias primas
-
-29.2
-
-Classificadoras e classificadoras-depuradoras de pasta
-
-8439.10.20
-
-29.3
-
-Refinadoras
-
-8439.10.30
-
-29.4
-
-Outras máquinas e aparelhos para fabricação de pasta de 8439.10.90 matérias fibrosas celulósicas
-
-29.5
-
-Máquinas e aparelhos para fabricação de papel ou cartão
-
-8439.20.00
-
-29.6
-
-Bobinadoras-esticadoras
-
-8439.30.10
-
-29.7
-
-Máquinas para impregnar
-
-8439.30.20
-
-29.8
-
-Máquinas para ondular papel ou cartão
-
-8439.30.30
-
-29.9
-
-Outras máquinas e aparelhos para acabamento de papel ou 8439.30.90 cartão
-
-29.10 Máquinas de costurar (coser) cadernos
-
-8437.80.10
-
-8438.20.19
-
-8440.10.11 8440.10.19
-
-29.11 Máquinas para fabricar capas de papelão, com dispositivo de 8440.10.20 colagem e capacidade de produção superior a 60 unidades por
-
-minuto 29.12 Outras máquinas e aparelhos para brochura ou encadernação
-
-8440.10.90
-
-30
-
-OUTRAS MÁQUINAS E APARELHOS PARA O TRABALHO DA PASTA DE PAPEL, DO PAPEL OU CARTÃO, INCLUÍDAS AS CORTADEIRAS DE TODOS OS TIPOS
-
-30.1
-
-Cortadeiras bobinadoras com velocidade de bobinado superior 8441.10.10 a 2.000m/min
-
-30.2
-
-Outras cortadeiras
-
-30.3
-
-Máquinas para fabricação de sacos de quaisquer dimensões ou 8441.20.00 de envelopes
-
-30.4
-
-Máquinas de dobrar e colar, para fabricação de caixas
-
-30.5
-
-Outras máquinas para fabricação de caixas, tubos, tambores ou recipientes semelhantes por qualquer processo, exceto 8441.30.90 moldagem
-
-30.6
-
-Máquinas de moldar artigos de pasta de papel, papel ou de 8441.40.00 cartão
-
-30.7
-
-Máquinas de perfurar, picotar e serrilhar linhas de corte; 8441.80.00 máquinas especiais de grampear caixas e artefatos semelhantes
-
-31
-
-MÁQUINAS, APARELHOS E EQUIPAMENTOS (EXCETO AS MÁQUINAS-FERRAMENTAS DAS POSIÇÕES 8456 A 8465), PARA PREPARAÇÃO OU FABRICAÇÃO DE CLICHÊS, BLOCOS, CILINDROS OU OUTROS ELEMENTOS DE IMPRESSÃO; CLICHÊS, BLOCOS, CILINDROS OU OUTROS ELEMENTOS DE IMPRESSÃO; PEDRAS LITOGRÁFICAS, BLOCOS, PLACAS E CILINDROS, PREPARADOS PARA IMPRESSÃO (POR EXEMPLO, APLAINADOS, GRANULADOS OU POLIDOS)
-
-31.1
-
-Máquinas de compor por processo fotográfico
-
-31.2
-
-Máquinas e aparelhos de compor caracteres tipográficos por 8442.30.20 outros processos, mesmo com dispositivo de fundir
-
-32
-
-MÁQUINAS E APARELHOS DE IMPRESSÃO POR MEIO DE BLOCOS, CILINDROS E OUTROS ELEMENTOS DE IMPRESSÃO DA POSIÇÃO 8442; OUTRAS IMPRESSORAS, MÁQUINAS COPIADORAS E TELECOPIADORES (FAX), MESMO COMBINADOS ENTRE SI; PARTES E ACESSÓRIOS
-
-32.1
-
-Máquinas e aparelhos de impressão, por ofsete, alimentados por bobinas, para impressão multicolor de jornais, de largura superior ou igual a 900mm, com unidades de impressão em 8443.11.10 configuração torre e dispositivos automáticos de emendar bobinas
-
-32.2
-
-Outras máquinas e aparelhos de impressão, por ofsete, 8443.11.90 alimentados por bobinas
-
-32.3
-
-Máquinas e aparelhos de impressão, por ofsete, dos tipos utilizados em escritórios, alimentados por folhas de formato 8443.12.00 não superior a 22cm x 36cm, quando não dobradas
-
-32.4
-
-Máquinas e aparelhos para impressão multicolor de recipientes 8443.13.10 de matérias plásticas, cilíndricos, cônicos ou de faces planas
-
-8441.10.90
-
-8441.30.10
-
-8442.30.10
-
-32.5
-
-Outras máquinas e aparelhos de impressão, por ofsete, alimentados por folhas de formato inferior ou igual a 37,5cm x 8443.13.21 51cm, com velocidade de impressão superior ou igual a 12.000 folhas por hora
-
-32.6
-
-Outros alimentados por folhas de formato inferior ou igual a 8443.13.29 37,5cm x 51cm
-
-32.7
-
-Outras máquinas e aparelhos de impressão, por ofsete
-
-32.8
-
-Máquinas e aparelhos de impressão, tipográficos, alimentados 8443.14.00 por bobinas, exceto máquinas e aparelhos flexográficos
-
-32.9
-
-Máquinas e aparelhos de impressão, tipográficos, não alimentados por bobinas, exceto máquinas e aparelhos 8443.15.00 flexográficos
-
-8443.13.90
-
-32.10 Máquinas e aparelhos de impressão, flexográficos
-
-8443.16.00
-
-32.11 Máquinas rotativas para heliogravura
-
-8443.17.10
-
-32.12 Outras máquinas e aparelhos de impressão, heliográficos
-
-8443.17.90
-
-Máquinas rotativas para rotogravura; outras máquinas e 32.13 aparelhos de impressão por meio de blocos, cilindros e outros 8443.19.90 elementos de impressão da posição 8442 32.14 Dobradoras
-
-8443.91.91
-
-32.15 Numeradores automáticos
-
-8443.91.92
-
-Outros acessórios de máquinas e aparelhos de impressão que 32.16 operem por meio de blocos, cilindros e outros elementos de 8443.91.99 impressão da posição 8442 32.17 Máquinas de impressão por jato de tinta, de uso industrial
-
-8443.39.10
-
-33
-
-MÁQUINAS PARA EXTRUDAR, ESTIRAR, TEXTURIZAR OU CORTAR MATÉRIAS TÊXTEIS SINTÉTICAS OU ARTIFICIAIS
-
-33.1
-
-Máquinas e aparelhos para extrudar
-
-8444.00.10
-
-33.2
-
-Máquinas e aparelhos para corte ou ruptura de fibras
-
-8444.00.20
-
-33.3
-
-Outras máquinas para extrudar, estirar, texturizar ou cortar 8444.00.90 matérias têxteis sintéticas ou artificiais
-
-34
-
-MÁQUINAS PARA PREPARAÇÃO DE MATÉRIAS TÊXTEIS; MÁQUINAS PARA FIAÇÃO, DOBRAGEM OU TORÇÃO, DE MATÉRIAS TÊXTEIS E OUTRAS MÁQUINAS E APARELHOS PARA FABRICAÇÃO DE FIOS TÊXTEIS; MÁQUINAS DE BOBINAR (INCLUÍDAS AS BOBINADEIRAS DE TRAMA) OU DE DOBAR MATÉRIAS TÊXTEIS E MÁQUINAS PARA PREPARAÇÃO DE FIOS TÊXTEIS PARA SUA UTILIZAÇÃO NAS MÁQUINAS DAS POSIÇÕES 8446 OU 8447
-
-34.1
-
-Cardas para lã
-
-8445.11.10
-
-34.2
-
-Cardas para fibras do Capítulo 53
-
-8445.11.20
-
-34.3
-
-Outras cardas
-
-8445.11.90
-
-34.4
-
-Penteadoras
-
-8445.12.00
-
-34.5
-
-Bancas de estiramento (bancas de fusos)
-
-8445.13.00
-
-34.6
-
-Máquinas para a preparação da seda
-
-8445.19.10
-
-34.7
-
-Máquinas para recuperação de cordas, fios, trapos ou qualquer outro desperdício, transformando-os em fibras adequadas para 8445.19.21 cardagem
-
-34.8
-
-Descaroçadeiras e deslintadeiras de algodão
-
-34.9
-
-Máquinas para desengordurar, lavar, alvejar ou tingir fibras 8445.19.23 têxteis em massa ou rama
-
-8445.19.22
-
-34.10 Abridoras de fibras de lã
-
-8445.19.24
-
-34.11 Abridoras de fibras do Capítulo 53
-
-8445.19.25
-
-34.12 Máquinas de carbonizar a lã
-
-8445.19.26
-
-34.13 Máquinas para estirar a lã
-
-8445.19.27
-
-Batedores e abridores-batedores; abridores de fardos e 34.14 carregadores automáticos; outras máquinas para a preparação 8445.19.29 de outras matérias têxteis 34.15 Máquinas para fiação de matérias têxteis
-
-8445.20.00
-
-34.16 Retorcedeiras
-
-8445.30.10
-
-34.17
-
-Máquinas para fabricação de barbantes, cordões e semelhantes; 8445.30.90 outras máquinas para dobragem ou torção, de matérias têxteis
-
-34.18 Bobinadeiras automáticas de trama
-
-8445.40.11
-
-34.19 Bobinadeiras automáticas para fios elastanos
-
-8445.40.12
-
-34.20 Outras bobinadeiras automáticas, com atador automático
-
-8445.40.18
-
-34.21 Outras bobinadeiras automáticas
-
-8445.40.19
-
-34.22
-
-Bobinadoras não automáticas com velocidade de bobinado 8445.40.21 superior ou igual a 4.000m/min
-
-34.23 Outras bobinadeiras não automáticas 34.24
-
-8445.40.29
-
-Meadeiras com controle de comprimento ou peso e atador 8445.40.31 automático
-
-34.25 Outras meadeiras
-
-8445.40.39
-
-34.26 Noveleiras automáticas
-
-8445.40.40
-
-34.27
-
-Outras máquinas de bobinar (incluídas as bobinadeiras de 8445.40.90 trama) ou de dobrar matérias têxteis
-
-34.28 Urdideiras
-
-8445.90.10
-
-34.29 Passadeiras para liço e pente
-
-8445.90.20
-
-34.30 Máquinas automáticas para atar urdiduras
-
-8445.90.30
-
-34.31 Máquinas automáticas para colocar lamela
-
-8445.90.40
-
-34.32
-
-Engomadeiras de fio; outras máquinas para preparação de 8445.90.90 matérias têxteis
-
-35
-
-TEARES PARA TECIDOS
-
-35.1
-
-Teares para tecidos de largura não superior a 30cm, com 8446.10.10 mecanismo ‘Jacquard’
-
-35.2
-
-Outros teares para tecidos de largura não superior a 30cm
-
-35.3
-
-Teares para tecidos de largura superior a 30cm, de lançadeiras, 8446.21.00 a motor
-
-35.4
-
-Outros teares para tecidos de largura superior a 30cm, de 8446.29.00 lançadeiras
-
-35.5
-
-Teares para tecidos de largura superior a 30cm, sem 8446.30.10
-
-8446.10.90
-
-lançadeiras, a jato de ar 35.6
-
-Teares para tecidos de largura superior a 30cm, sem 8446.30.20 lançadeiras, a jato de água
-
-35.7
-
-Teares para tecidos de largura superior a 30cm, sem 8446.30.30 lançadeiras, de projétil
-
-35.8
-
-Teares para tecidos de largura superior a 30cm, sem 8446.30.40 lançadeiras, de pinças
-
-35.9
-
-Outros teares para tecidos de largura superior a 30cm, sem 8446.30.90 lançadeiras
-
-36
-
-TEARES PARA FABRICAR MALHAS, MÁQUINAS DE COSTURA POR ENTRELAÇAMENTO (COUTURETRICOTAGE), MÁQUINAS PARA FABRICAR GUIPURAS, TULES, RENDAS, BORDADOS, PASSAMANARIAS, GALÕES OU REDES; MÁQUINAS PARA INSERIR TUFOS
-
-36.1
-
-Teares circulares para malhas com cilindro de diâmetro não 8447.11.00 superior a 165mm
-
-36.2
-
-Teares circulares para malhas com cilindro de diâmetro 8447.12.00 superior a 165mm
-
-36.3
-
-Teares retilíneos para malhas; máquinas de costura por entrelaçamento (couture-tricotage), motorizados, para 8447.20.21 fabricação de malhas de urdidura
-
-36.4
-
-Outros teares motorizados; máquinas tipo Cotton e semelhantes, para fabricação de meias, funcionando com agulha de flape; máquinas para fabricação de Jersey e 8447.20.29 semelhantes, funcionando com agulha de flape; máquinas dos tipos Raschell, milanês ou outro, para fabricação de tecido de malha indesmalhável
-
-36.5
-
-Máquinas de costura por entrelaçamento (couture-tricotage)
-
-36.6
-
-Máquinas retilíneas para fabricação de cortinados, filet, filó e 8447.90.10 rede
-
-36.7
-
-Máquinas automáticas para bordado
-
-8447.90.20
-
-36.8
-
-Outros teares para fabricar malhas
-
-8447.90.90
-
-37
-
-MÁQUINAS E APARELHOS AUXILIARES PARA AS MÁQUINAS DAS POSIÇÕES 8444, 8445, 8446 OU 8447 (POR EXEMPLO, RATIERAS (TEARES MAQUINETAS), MECANISMOS JACQUARD, QUEBRA-URDIDURAS E QUEBRA-TRAMAS, MECANISMOS TROCALANÇADEIRAS); PARTES E ACESSÓRIOS RECONHECÍVEIS COMO EXCLUSIVA OU PRINCIPALMENTE DESTINADOS ÀS MÁQUINAS DA PRESENTE POSIÇÃO OU DAS POSIÇÕES 8444, 8445, 8446 OU 8447 (POR EXEMPLO, FUSOS, ALETAS, GUARNIÇÕES DE CARDAS, PENTES, BARRAS, FIEIRAS, LANÇADEIRAS, LIÇOS E QUADROS DE LIÇOS, AGULHAS, PLATINAS, GANCHOS)
-
-37.1
-
-Ratieras (maquinetas) para liços
-
-8448.11.10
-
-37.2
-
-Mecanismos Jacquard
-
-8448.11.20
-
-37.3
-
-Outras ratieras e mecanismos Jacquard; redutores, perfuradores e copiadores de cartões; máquinas para enlaçar cartões após 8448.11.90 perfuração
-
-8447.20.30
-
-37.4
-
-Outras máquinas e aparelhos auxiliares para as máquinas das posições 8444, 8445, 8446 ou 8447; mecanismos troca8448.19.00 lançadeiras; mecanismos troca-espulas; máquinas automáticas de atar fios
-
-38
-
-MÁQUINAS E APARELHOS PARA FABRICAÇÃO OU ACABAMENTO DE FELTRO OU DE FALSOS TECIDOS, EM PEÇA OU EM FORMAS DETERMINADAS, INCLUÍDAS AS MÁQUINAS E APARELHOS PARA FABRICAÇÃO DE CHAPEUS DE FELTRO; FORMAS PARA CHAPELARIA
-
-38.1
-
-Máquinas e aparelhos para fabricação ou acabamento de feltro
-
-8449.00.10
-
-38.2
-
-Máquinas e aparelhos para fabricação de falsos tecidos
-
-8449.00.20
-
-38.3
-
-Outras máquinas e aparelhos para fabricação de chapeus de 8449.00.80 feltro
-
-39
-
-MÁQUINAS DE LAVAR ROUPA, DISPOSITIVOS DE SECAGEM
-
-39.1
-
-Máquinas de capacidade superior a 10kg, em peso de roupa 8450.20.10 seca, túneis contínuos
-
-39.2
-
-Outras máquinas de lavar de capacidade superior a 20 kg, em 8450.20.90 peso de roupa seca de uso não doméstico
-
-40
-
-MÁQUINAS E APARELHOS (EXCETO AS MÁQUINAS DA POSIÇÃO 8450) PARA LAVAR, LIMPAR, ESPREMER, SECAR, PASSAR, PRENSAR (INCLUÍDAS AS PRENSAS FIXADORAS), BRANQUEAR, TINGIR, PARA APRESTO E ACABAMENTO, PARA REVESTIR OU IMPREGNAR FIOS, TECIDOS OU OBRAS DE MATÉRIAS TÊXTEIS E MÁQUINAS PARA REVESTIR TECIDOS-BASE OU OUTROS SUPORTES UTILIZADOS NA FABRICAÇÃO DE REVESTIMENTOS PARA PAVIMENTOS (PISOS), TAIS COMO LINÓLEO; MÁQUINAS PARA ENROLAR, DESENROLAR, DOBRAR, CORTAR OU DENTEAR TECIDOS
-
-40.1
-
-Máquina para lavar a seco; máquinas industriais para lavar a 8451.10.00 seco
-
-40.2
-
-Outras máquinas de secar que funcionem por meio de ondas eletromagnéticas (microondas), cuja produção seja superior ou 8451.29.10 igual a 120kg/h de produto seco
-
-40.3
-
-Outras máquinas de secar, com capacidade superior a 15 Kg, de 8451.29.90 uso não doméstico
-
-40.4
-
-Máquinas e prensas para passar, incluídas as prensas fixadoras, 8451.30.10 automáticas
-
-40.5
-
-Prensas para passar de peso inferior ou igual a 14kg
-
-8451.30.91
-
-40.6
-
-Outras máquinas e prensas para passar
-
-8451.30.99
-
-40.7
-
-Máquinas para lavar, com capacidade superior a 15 kg, de uso 8451.40.10 não doméstico
-
-40.8
-
-Máquina para tingir tecidos em rolos; para tingir por pressão estática, com molinete (rotor de pás), jato de água (jet) ou 8451.40.21 combinada
-
-40.9
-
-Outras máquinas para tingir ou branquear fios ou tecidos
-
-MESMO
-
-COM
-
-8451.40.29
-
-40.10 Outras máquinas lavar, branquear ou tingir
-
-8451.40.90
-
-40.11 Máquinas para inspecionar tecidos
-
-8451.50.10
-
-40.12 Máquinas automáticas, para enfestar ou cortar
-
-8451.50.20
-
-40.13
-
-Outras máquinas para enrolar, desenrolar, dobrar, cortar ou 8451.50.90 dentear tecidos
-
-Máquinas de mercerizar fios; máquinas de mercerizar tecidos; 40.14 máquinas de carbonizar ou chamuscar fio ou tecido; 8451.80.00 alargadoras ou ramas; tosadouras; outras máquinas e aparelhos 41
-
-MÁQUINAS DE COSTURA, EXCETO AS DE COSTURAR CADERNOS DA POSIÇÃO 8440; MÓVEIS, BASES E TAMPAS, PRÓPRIOS PARA MÁQUINAS DE COSTURA; AGULHAS PARA MÁQUINAS DE COSTURA
-
-41.1
-
-Unidades automáticas para costurar couros ou peles
-
-8452.21.10
-
-41.2
-
-Unidades automáticas para costurar tecidos
-
-8452.21.20
-
-41.3
-
-Outras máquinas de costura
-
-8452.21.90
-
-41.4
-
-Outras máquinas para costurar couro ou pele e seus artigos
-
-8452.29.10
-
-41.5
-
-Remalhadeiras
-
-8452.29.21
-
-41.6
-
-Máquinas para casear
-
-8452.29.22
-
-41.7
-
-Máquinas tipo zigue-zague para inserir elástico
-
-8452.29.23
-
-41.8
-
-Outras máquinas de costurar tecidos
-
-8452.29.29
-
-41.9
-
-Máquinas de costura reta
-
-8452.29.24
-
-41.10 Galoneiras
-
-8452.29.25
-
-42.1
-
-Máquinas para dividir couros com largura útil inferior ou igual a 3.000mm, com lâmina sem fim, com controle eletrônico 8453.10.10 programável
-
-42.2
-
-Máquinas e aparelhos para preparar, curtir ou trabalhar couros ou peles; máquinas e aparelhos para amaciar, bufiar, escovar, granear, lixar, lustrar, ou rebaixar couro ou pele; máquinas e 8453.10.90 aparelhos para descarnar, dividir, estirar, pelar ou purgar couro ou pele; máquinas e aparelhos para cilindrar, enxugar ou prensar couro ou pele
-
-42.3
-
-Máquinas e aparelhos para fabricar ou consertar calçados
-
-42.4
-
-Outras máquinas e aparelhos para preparar, curtir ou trabalhar couros ou peles, ou para fabricar ou consertar calçado e outras 8453.80.00 obras de couro ou de pele, exceto máquinas de costura
-
-43
-
-CONVERSORES, CADINHOS OU COLHERES DE FUNDIÇÃO, LINGOTEIRAS E MÁQUINAS DE VAZAR (MOLDAR), PARA METALURGIA, ACIARIA OU FUNDIÇÃO
-
-43.1
-
-Conversores
-
-8454.10.00
-
-43.2
-
-Lingoteiras
-
-8454.20.10
-
-43.3
-
-Colheres de fundição
-
-8454.20.90
-
-43.4
-
-Máquinas de vazar sob pressão
-
-8454.30.10
-
-43.5
-
-Máquinas de moldar por centrifugação
-
-8454.30.20
-
-43.6
-
-Outras máquinas de vazar (moldar)
-
-8454.30.90
-
-43.7
-
-Agitador eletrônico de aço líquido (stirring)
-
-8454.90.10
-
-8453.20.00
-
-43.8
-
-Impulsionador de tarugos com rolos acionados
-
-8454.90.90
-
-44
-
-LAMINADORES DE METAIS E SEUS CILINDROS
-
-44.1
-
-Laminadores de tubos
-
-44.2
-
-Laminadores a quente e laminadores a quente e a frio de 8455.21.10 cilindros lisos
-
-44.3
-
-Outros laminadores a quente e laminadores a quente e a frio, 8455.21.90 para chapas, para fios
-
-44.4
-
-Laminadores a frio de cilindros lisos
-
-8455.22.10
-
-44.5
-
-Outros laminadores a frio, para chapa, para fios
-
-8455.22.90
-
-44.6
-
-Cilindros de laminadores fundidos, de aço ou ferro fundido 8455.30.10 nodular
-
-44.7
-
-Cilindros de laminadores forjados, de aço de corte rápido, com um teor, em peso, de carbono superior ou igual a 0,80% e inferior ou igual a 0,90%, de cromo superior ou igual a 3,50% e 8455.30.20 inferior ou igual a 4%, de vanádio superior ou igual a 1,60% e inferior ou igual a 2,30%, de molibdênio inferior ou igual a 8,50% e de tungstênio inferior ou igual a 7%
-
-44.8
-
-Outros cilindros laminadores
-
-44.9
-
-Outras partes de laminadores de metais e seus cilindros; guias roletadas para laminação de redondos, perfis e multi slit; tesoura corte frio com embreagem ou acionamento por corrente 8455.90.00 contínua para corte de laminados; bobinadeira laving head para bitolas de diâmetro 5,50 a 25 mm; enroladeira/bobinadeira recoiller para bitolas de diâmetro 20 a 50mm
-
-45
-
-MÁQUINAS-FERRAMENTAS QUE TRABALHEM POR ELIMINAÇÃO DE QUALQUER MATÉRIA, OPERANDO POR LASER OU POR OUTRO FEIXE DE LUZ OU DE FÓTONS, POR ULTRA-SOM, POR ELETROEROSÃO, POR PROCESSOS ELETROQUÍMICOS, POR FEIXES DE ELÉTRONS, POR FEIXES IÔNICOS OU POR JATO DE PLASMA
-
-45.1
-
-Máquinas-ferramentas de comando numérico para texturizar 8456.30.11 superfícies cilíndricas
-
-45.2
-
-Outras máquinas-ferramentas de comando numérico
-
-8456.30.19
-
-45.3
-
-Outras máquinas-ferramentas operando por eletroerosão
-
-8456.30.90
-
-46
-
-CENTROS DE USINAGEM, MÁQUINAS DE SISTEMA MONOSTÁTICO (SINGLE STATION) E MÁQUINAS DE ESTAÇÕES MÚLTIPLAS, PARA TRABALHAR METAIS
-
-46.1
-
-Centros de usinagem
-
-46.2
-
-Máquinas de sistema monostático (single station), de comando 8457.20.10 numérico
-
-46.3
-
-Outras máquinas de sistema monostático (single station)
-
-8457.20.90
-
-46.4
-
-Máquinas de estações múltiplas, de comando numérico
-
-8457.30.10
-
-46.5
-
-Outras máquinas de estações múltiplas
-
-8457.30.90
-
-47
-
-TORNOS (INCLUÍDOS OS TORNEAMENTO) PARA METAIS
-
-47.1
-
-Tornos horizontais, de comando numérico, revólver
-
-47.2
-
-Outros tornos horizontais, de comando numérico, de 6 ou mais 8458.11.91
-
-8455.10.00
-
-8455.30.90
-
-8457.10.00
-
-CENTROS
-
-DE 8458.11.10
-
-fusos porta-peças 47.3
-
-Outros tornos horizontais, de comando numérico
-
-8458.11.99
-
-47.4
-
-Outros tornos horizontais de revólver
-
-8458.19.10
-
-47.5
-
-Outros tornos horizontais
-
-8458.19.90
-
-47.6
-
-Outros tornos de comando numérico
-
-8458.91.00
-
-47.7
-
-Outros tornos
-
-8458.99.00
-
-48
-
-MÁQUINAS-FERRAMENTAS (INCLUÍDAS AS UNIDADES COM CABEÇA DESLIZANTE) PARA FURAR, MANDRILAR, FRESAR OU ROSCAR INTERIOR E EXTERIORMENTE METAIS, POR ELIMINAÇÃO DE MATÉRIA, EXCETO OS TORNOS (INCLUÍDOS OS CENTROS DE TORNEAMENTO) DA POSIÇÃO 8458
-
-48.1
-
-Unidades com cabeça deslizante
-
-8459.10.00
-
-48.2
-
-Outras máquinas para furar de comando numérico, radiais
-
-8459.21.10
-
-48.3
-
-Outras máquinas para furar de comando numérico de mais de 8459.21.91 um cabeçote mono ou multifuso
-
-48.4
-
-Outras máquinas para furar de comando numérico
-
-8459.21.99
-
-48.5
-
-Outras máquinas de furar
-
-8459.29.00
-
-48.6
-
-Outras mandriladoras-fresadoras, de comando numérico
-
-8459.31.00
-
-48.7
-
-Outras mandriladoras-fresadoras
-
-8459.39.00
-
-48.8
-
-Outras máquinas para mandrilar
-
-8459.40.00
-
-48.9
-
-Máquinas para fresar, de console, de comando numérico
-
-8459.51.00
-
-48.10 Outras máquinas para fresar, de console
-
-8459.59.00
-
-48.11 Outras máquinas para fresar, de comando numérico
-
-8459.61.00
-
-48.12 Outras máquinas para fresar
-
-8459.69.00
-
-48.13 Outras máquinas para roscar interior ou exteriormente
-
-8459.70.00
-
-49.
-
-MÁQUINAS-FERRAMENTAS PARA REBARBAR, AFIAR, AMOLAR, RETIFICAR, BRUNIR, POLIR OU REALIZAR OUTRAS OPERAÇÕES DE ACABAMENTO EM METAIS OU CERAMAIS (CERMETS) POR MEIO DE MÓS, DE ABRASIVOS OU DE PRODUTOS POLIDORES, EXCETO AS MÁQUINAS DE CORTAR OU ACABAR ENGRENAGENS DA POSIÇÃO 8461
-
-49.1
-
-Máquinas para retificar superfícies planas, cujo posicionamento sobre qualquer dos eixos pode ser estabelecido com precisão de 8460.11.00 pelo menos 0,01mm, de comando numérico
-
-49.2
-
-Outras máquinas para retificar superfícies planas, cujo posicionamento sobre qualquer dos eixos pode ser estabelecido 8460.19.00 com precisão de pelo menos 0,01mm
-
-49.3
-
-Outras máquinas para retificar, cujo posicionamento sobre qualquer dos eixos pode ser estabelecido com precisão de pelo 8460.21.00 menos 0,01mm, de comando numérico
-
-49.4
-
-Outras máquinas para retificar, cujo posicionamento sobre qualquer dos eixos pode ser estabelecido com precisão de pelo 8460.29.00 menos 0,01mm
-
-49.5
-
-Máquinas para afiar, de comando numérico
-
-8460.31.00
-
-49.6
-
-Outras máquinas para afiar
-
-8460.39.00
-
-49.7
-
-Brunidoras de comando numérico, para cilindros de diâmetro 8460.40.11 inferior ou igual a 312mm
-
-49.8
-
-Outras brunidoras de comando numérico
-
-49.9
-
-Brunidoras para cilindros de diâmetro inferior ou igual a 8460.40.91 312mm
-
-49.10 Outras brunidoras
-
-8460.40.19
-
-8460.40.99
-
-49.11
-
-Máquinas-ferramentas, de comando numérico, de polir, com 8460.90.11 cinco ou mais cabeças e porta-peças rotativo
-
-49.12
-
-Máquinas-ferramentas, de comando numérico, de esmerilhar, 8460.90.12 com duas ou mais cabeças e porta-peças rotativo
-
-Outras máquinas-ferramentas para rebarbar, afiar, amolar, 49.13 retificar, brunir, polir ou realizar outras operações de 8460.90.19 acabamento em metais ou ceramais, de comando numérico Outras máquinas-ferramentas para rebarbar, afiar, amolar, 49.14 retificar, brunir, polir ou realizar outras operações de 8460.90.90 acabamento em metais ou ceramais
-
-50
-
-MÁQUINAS-FERRAMENTAS PARA APLAINAR, PLAINAS-LIMADORAS, MÁQUINAS-FERRAMENTAS PARA ESCATELAR, BROCHAR, CORTAR OU ACABAR ENGRENAGENS, SERRAR, SECCIONAR E OUTRAS MÁQUINAS-FERRAMENTAS QUE TRABALHEM POR ELIMINAÇÃO DE METAL OU DE CERAMAIS (CERMETS), NÃO ESPECIFICADAS NEM COMPREENDIDAS EM OUTRAS POSIÇÕES
-
-50.1
-
-Plainas-limadoras e máquinas para escatelar
-
-8461.20.10
-
-50.2
-
-Outras plainas-limadoras e máquinas para escatelar
-
-8461.20.90
-
-50.3
-
-Máquinas para brochar, de comando numérico
-
-8461.30.10
-
-50.4
-
-Mandriladeiras
-
-8461.30.90
-
-50.5
-
-Máquinas para cortar ou acabar engrenagens, de comando 8461.40.10 numérico
-
-50.6
-
-Redondeadoras de dentes
-
-8461.40.91
-
-50.7
-
-Outras máquinas para cortar ou acabar engrenagens
-
-8461.40.99
-
-50.8
-
-Máquinas para serrar ou seccionar, de fitas sem fim
-
-8461.50.10
-
-50.9
-
-Máquinas para serrar ou seccionar, circulares
-
-8461.50.20
-
-50.10
-
-Outras máquinas para serrar ou seccionar; serra de fita, 8461.50.90 alternativa; cortadeiras
-
-50.11
-
-Outras máquinas-ferramentas para aplainar, de comando 8461.90.10 numérico
-
-50.12
-
-Outras máquinas-ferramentas para aplainar; desbastadeiras; 8461.90.90 filetadeiras
-
-51
-
-MÁQUINAS-FERRAMENTAS (INCLUÍDAS AS PRENSAS) PARA FORJAR OU ESTAMPAR, MARTELOS, MARTELOS-PILÕES E MARTINETES, PARA TRABALHAR METAIS; MÁQUINAS-FERRAMENTAS (INCLUÍDAS AS PRENSAS) PARA ENROLAR, ARQUEAR, DOBRAR, ENDIREITAR, APLANAR, CISALHAR, PUNCIONAR OU CHANFRAR METAIS; PRENSAS PARA TRABALHAR METAIS OU
-
-CARBONETOS ACIMA
-
-METÁLICOS,
-
-NÃO
-
-ESPECIFICADAS
-
-51.1
-
-Máquinas para estampar
-
-8462.10.11
-
-51.2
-
-Outras máquinas (incluídas as prensas) para forjar ou estampar, 8462.10.19 martelos, martelos-pilões e martinetes, de comando numérico
-
-51.3
-
-Outras máquinas (incluídas as prensas) para forjar ou estampar, 8462.10.90 martelos, martelos-pilões e martinetes
-
-51.4
-
-Máquinas (incluídas as prensas) para enrolar, arquear, dobrar, 8462.21.00 endireitar ou aplanar, de comando numérico
-
-51.5
-
-Outras máquinas (incluídas as prensas) para enrolar, arquear, 8462.29.00 dobrar, endireitar ou aplanar
-
-51.6
-
-Máquinas (incluídas as prensas) para cisalhar, exceto as máquinas combinadas de puncionar e cisalhar, de comando 8462.31.00 numérico
-
-51.7
-
-Máquinas (incluídas as prensas) para cisalhar, exceto as 8462.39.10 máquinas combinadas de puncionar e cisalhar, tipo guilhotina
-
-51.8
-
-Outras máquinas (incluídas as prensas) para cisalhar, exceto as 8462.39.90 máquinas combinadas de puncionar e cisalhar
-
-51.9
-
-Máquinas (incluídas as prensas) para puncionar ou para chanfrar, incluídas as máquinas combinadas de puncionar e 8462.41.00 cisalhar, de comando numérico
-
-Outras máquinas (incluídas as prensas) para puncionar ou para 51.10 chanfrar, incluídas as máquinas combinadas de puncionar e 8462.49.00 cisalhar 51.11
-
-Prensas hidráulicas de capacidade igual ou inferior a 35.000kN, 8462.91.11 para moldagem de pós metálicos por sinterização
-
-51.12
-
-Outras prensas hidráulicas, para moldagem de pós metálicos 8462.91.91 por sinterização
-
-51.13
-
-Outras prensas hidráulicas de capacidade igual ou inferior a 8462.91.19 35.000kN
-
-51.14 Outras prensas hidráulicas
-
-8462.91.99
-
-51.15 Prensas para moldagem de pós metálicos por sinterização
-
-8462.99.10
-
-51.16 Prensas para extrusão
-
-8462.99.20
-
-51.17 Outras prensas
-
-8462.99.90
-
-52
-
-OUTRAS MÁQUINAS-FERRAMENTAS PARA TRABALHAR METAIS OU CERAMAIS (CERMETS), QUE TRABALHEM SEM ELIMINAÇÃO DE MATÉRIA
-
-52.1
-
-Bancas para estirar tubos
-
-8463.10.10
-
-52.2
-
-Outras bancas para estirar barras, perfis, fios ou semelhantes
-
-8463.10.90
-
-52.3
-
-Máquinas para fazer roscas internas ou externas por 8463.20.10 laminagem, de comando hidráulico
-
-52.4
-
-Máquinas para fazer roscas internas ou externas por laminagem de pente plano, com capacidade de produção superior ou igual a 8463.20.91 160 unidades por minuto, de diâmetro de rosca compreendido entre 3mm e 10mm
-
-52.5
-
-Outras máquinas para fazer roscas internas ou externas por 8463.20.99 laminagem
-
-52.6
-
-Máquinas para trabalhar arames e fios de metal
-
-52.7
-
-Outras máquinas-ferramentas para ceramais, de comando numérico
-
-52.8
-
-Outras máquinas-ferramentas para trabalhar metais ou ceramais
-
-53
-
-MÁQUINAS-FERRAMENTAS PARA TRABALHAR PEDRA, PRODUTOS CERÂMICOS, CONCRETO, FIBROCIMENTO OU MATÉRIAS MINERAIS SEMELHANTES, OU PARA O TRABALHO A FRIO DO VIDRO
-
-53.1
-
-Máquinas para serrar
-
-8464.10.00
-
-53.2
-
-Máquinas para esmerilar ou polir, para vidro
-
-8464.20.10
-
-53.3
-
-Máquinas de polir placas, para pavimentação ou revestimento, 8464.20.21 com oito ou mais cabeças, para cerâmica
-
-53.4
-
-Outras máquinas para esmerilar ou polir, para cerâmica
-
-8464.20.29
-
-53.5
-
-Outras máquinas para esmerilar ou polir
-
-8464.20.90
-
-53.6
-
-Máquinas-ferramentas para o trabalho a frio do vidro, de 8464.90.11 comando numérico, para retificar, fresar e perfurar
-
-53.7
-
-Outras máquinas-ferramentas para o trabalho a frio do vidro
-
-53.8
-
-Outras máquinas-ferramentas para trabalhar pedra, produtos cerâmicos, concreto, fibrocimento ou matérias minerais 8464.90.90 semelhantes
-
-54
-
-MÁQUINAS-FERRAMENTAS (INCLUÍDAS AS MÁQUINAS PARA PREGAR, GRAMPEAR, COLAR OU REUNIR POR QUALQUER OUTRO MODO) PARA TRABALHAR MADEIRA, CORTIÇA, OSSO, BORRACHA ENDURECIDA, PLÁSTICOS DUROS OU MATÉRIAS DURAS SEMELHANTES
-
-54.1
-
-Máquinas-ferramentas capazes de efetuar diferentes tipos de operações sem troca de ferramentas; plaina combinada 8465.10.00 (desengrossadeira-desempenadeira)
-
-54.2
-
-Máquinas de serrar de fita sem fim
-
-8465.91.10
-
-54.3
-
-Máquinas de serrar circulares
-
-8465.91.20
-
-54.4
-
-Outras máquinas de serrar; serra de desdobro e serras de folhas 8465.91.90 múltiplas
-
-54.5
-
-Fresadoras
-
-54.6
-
-Outras máquinas para desbastar ou aplainar; máquinas para 8465.92.19 fresar ou moldurar, de comando numérico
-
-54.7
-
-Outras máquinas para desbastar ou aplainar; máquinas para fresar ou moldurar; respigadeiras, molduradeiras e talhadeiras; 8465.92.90 plaina de 3 ou 4 faces; tupias
-
-54.8
-
-Lixadeiras
-
-8465.93.10
-
-54.9
-
-Outras máquinas para esmerilar, lixar ou polir
-
-8465.93.90
-
-54.10
-
-Máquinas para arquear ou para reunir; prensas para produção 8465.94.00 de madeira compensada ou placada, com placas aquecidas
-
-trabalhar
-
-8463.30.00 metais
-
-ou
-
-8463.90.10 8463.90.90
-
-8464.90.19
-
-8465.92.11
-
-54.11 Máquinas para furar, de comando numérico
-
-8465.95.11
-
-54.12 Máquinas para escatelar, de comando numérico
-
-8465.95.12
-
-54.13 Outras máquinas para furar
-
-8465.95.91
-
-54.14 Outras máquinas para escatelar
-
-8465.95.92
-
-54.15 Máquinas para fender, seccionar ou desenrolar
-
-8465.96.00
-
-Outras máquinas para descascar madeira; máquinas para fabricação de lã ou palha de madeira; torno tipicamente 54.16 copiador; qualquer outro torno; máquinas para copiar ou 8465.99.00 reproduzir; moinhos para fabricação de farinha de madeira; máquinas para fabricação de botões de madeira
-
-55
-
-PARTES E ACESSÓRIOS RECONHECÍVEIS COMO EXCLUSIVA OU PRINCIPALMENTE DESTINADOS ÀS MÁQUINAS DAS POSIÇÕES 8456 A 8465, INCLUÍDOS OS PORTA-PEÇAS E PORTA-FERRAMENTAS, AS FIEIRAS DE ABERTURA AUTOMÁTICA, OS DISPOSITIVOS DIVISORES E OUTROS DISPOSITIVOS ESPECIAIS, PARA MÁQUINAS-FERRAMENTAS; PORTAFERRAMENTAS PARA FERRAMENTAS MANUAIS DE TODOS OS TIPOS
-
-55.1
-
-Porta-peças, para tornos
-
-55.2
-
-Dispositivos divisores e outros dispositivos especiais, para 8466.30.00 máquinas-ferramentas
-
-55.3
-
-Outros acessórios, partes para máquinas da posição 8464
-
-8466.91.00
-
-55.4
-
-Outros acessórios e partes para máquinas da posição 8465
-
-8466.92.00
-
-55.5
-
-Outros acessórios e partes para máquinas para usinagem de 8466.93.19 metais ou carbonetos metálicos da posição 8456
-
-55.6
-
-Outros acessórios e partes para máquinas da posição 8457
-
-8466.93.20
-
-55.7
-
-Outros acessórios e partes para máquinas da posição 8458
-
-8466.93.30
-
-55.8
-
-Outros acessórios e partes para máquinas da posição 8459
-
-8466.93.40
-
-55.9
-
-Outros acessórios e partes para máquinas da posição 8460
-
-8466.93.50
-
-55.10 Outros acessórios e partes para máquinas da posição 8461
-
-8466.93.60
-
-8466.20.10
-
-55.11
-
-Outros acessórios e partes para máquinas da subposição 8466.94.10 8462.10
-
-55.12
-
-Outros acessórios e partes para máquinas das subposições 8466.94.20 8462.21 ou 8462.29
-
-55.13 Outros acessórios e partes para prensas para extrusão
-
-8466.94.30
-
-Outros acessórios e partes para máquinas: de estirar fios ou tubos; de cisalhar (incluídas as prensas), exceto as máquinas combinadas de puncionar e cisalhar; de puncionar ou chanfrar, incluídas as máquinas combinadas de puncionar e cisalhar; de 55.14 8466.94.90 fazer roscas internas ou externas por rolagem ou laminagem; de trabalhar arames e fios de metal; de trefiladeiras manuais; estiradoras ou trefiladoras para fios; extrusoras e para outras máquinas da posição 8463, não especificadas 56
-
-FERRAMENTAS PNEUMÁTICAS, HIDRÁULICAS OU COM MOTOR (ELÉTRICO OU NÃO ELÉTRICO) INCORPORADO, DE USO MANUAL
-
-56.1
-
-Furadeiras
-
-8467.11.10
-
-56.2
-
-Outras ferramentas pneumáticas rotativas
-
-8467.11.90
-
-56.3
-
-Outras ferramentas pneumáticas; martelos ou marteletes; 8467.19.00 pistolas de ar comprimido para lubrificação
-
-56.4
-
-Serra de corrente
-
-8467.81.00
-
-56.5
-
-8467.29 Outras ferramentas com motor elétrico ou não elétrico incorporado, de uso manual 8467.89.00
-
-57
-
-MÁQUINAS E APARELHOS PARA SOLDAR, MESMO DE CORTE, EXCETO OS DA POSIÇÃO 8515; MÁQUINAS E APARELHOS A GÁS, PARA TÊMPERA SUPERFICIAL
-
-57.1
-
-Maçaricos de uso manual
-
-57.2
-
-Outras máquinas e aparelhos a gás para soldar matérias termoplásticas; qualquer outro aparelho para soldar ou cortar; 8468.20.00 aparelhos manuais ou pistolas para têmpera superficial; qualquer outro aparelho para têmpera superficial
-
-57.3
-
-Outras máquinas e aparelhos para soldar por fricção
-
-8468.80.10
-
-57.4
-
-Outras máquinas e aparelhos para soldar
-
-8468.80.90
-
-58
-
-MÁQUINAS E APARELHOS PARA SELECIONAR, PENEIRAR, SEPARAR, LAVAR, ESMAGAR, MOER, MISTURAR OU AMASSAR TERRAS, PEDRAS, MINÉRIOS OU OUTRAS SUBSTÂNCIAS MINERAIS SÓLIDAS (INCLUÍDOS OS PÓS E PASTAS); MÁQUINAS PARA AGLOMERAR OU MOLDAR COMBUSTÍVEIS MINERAIS SÓLIDOS, PASTAS CERÂMICAS, CIMENTO, GESSO OU OUTRAS MATÉRIAS MINERAIS EM PÓ OU EM PASTA; MÁQUINAS PARA FAZER MOLDES DE AREIA PARA FUNDIÇÃO
-
-58.1
-
-Máquinas e aparelhos para selecionar, peneirar, separar ou lavar
-
-58.2
-
-Máquinas e aparelhos para esmagar, moer ou pulverizar, de 8474.20.10 bolas
-
-58.3
-
-Outras máquinas e aparelhos para esmagar, moer ou pulverizar
-
-8474.20.90
-
-58.4
-
-Betoneiras e aparelhos para amassar cimento
-
-8474.31.00
-
-58.5
-
-Máquinas para misturar matérias minerais com betume
-
-8474.32.00
-
-58.6
-
-Outras máquinas e aparelhos para misturar ou amassar
-
-8474.39.00
-
-58.7
-
-Outras máquinas e aparelhos para fabricação de moldes de areia 8474.80.10 para fundição
-
-58.8
-
-Outras máquinas e aparelhos para selecionar, peneirar, separar, lavar, esmagar, moer, misturar ou amassar terras, pedras, 8474.80.90 minérios ou outras substâncias minerais sólidas; máquinas para fabricar tijolos
-
-59
-
-MÁQUINAS PARA MONTAGEM DE LÂMPADAS, TUBOS OU VÁLVULAS, ELÉTRICOS OU ELETRÔNICOS, OU DE LÂMPADAS DE LUZ RELÂMPAGO (FLASH), QUE TENHAM INVÓLUCRO DE VIDRO; MÁQUINAS PARA FABRICAÇÃO OU TRABALHO A QUENTE DO VIDRO OU DAS SUAS OBRAS
-
-59.1
-
-Máquinas para montagem de lâmpadas, tubos ou válvulas, elétricos ou eletrônicos, ou de lâmpadas de luz relâmpago 8475.10.00 (flash), que tenham invólucro de vidro
-
-59.2
-
-Máquinas para fabricação de fibras ópticas e de seus esboços
-
-59.3
-
-Outras máquinas para fabricação de recipientes da posição 8475.29.10 7010, exceto ampolas
-
-8468.10.00
-
-8474.10.00
-
-8475.21.00
-
-59.4
-
-Outras máquinas para fabricação ou trabalho a quente do vidro ou das suas obras; máquinas para moldagem de lâmpadas, 8475.29.90 válvulas e semelhantes
-
-60
-
-MÁQUINAS E APARELHOS PARA TRABALHAR BORRACHA OU PLÁSTICOS OU PARA FABRICAÇÃO DE PRODUTOS DESSAS MATÉRIAS, NÃO ESPECIFICADOS NEM COMPREENDIDOS EM OUTRAS POSIÇÕES DESTE CAPÍTULO
-
-60.1
-
-Monocolor, para materiais termoplásticos, com capacidade de injeção inferior ou igual a 5.000g e força de fechamento 8477.10.11 inferior ou igual a 12.000kN
-
-60.2
-
-Outras máquinas de moldar por injeção, horizontais, de 8477.10.19 comando numérico
-
-60.3
-
-Monocolor, para materiais termoplásticos, com capacidade de injeção inferior ou igual a 5.000g e força de fechamento 8477.10.21 inferior ou igual a 12.000kN
-
-60.4
-
-Outras máquinas de moldar por injeção, horizontais
-
-8477.10.29
-
-60.5
-
-Outras máquinas de moldar por injeção, de comando numérico
-
-8477.10.91
-
-60.6
-
-Outras máquinas de moldar por injeção
-
-8477.10.99
-
-60.7
-
-Extrusoras, para materiais termoplásticos, com diâmetro da 8477.20.10 rosca inferior ou igual a 300mm
-
-60.8
-
-Outras extrusoras
-
-60.9
-
-Máquinas de moldar por insuflação para fabricação de recipientes termoplásticos de capacidade inferior ou igual a 5 8477.30.10 litros, com uma produção inferior ou igual a 1.000 unidades por hora, referente a recipiente de 1 litro
-
-60.10 Outras máquinas de moldar por insuflação
-
-8477.20.90
-
-8477.30.90
-
-60.11
-
-Máquina de moldar a vácuo poliestireno expandido (EPS) ou 8477.40.10 polipropileno expandido (EPP)
-
-60.12
-
-Outras máquinas de moldar a vácuo e outras máquinas de 8477.40.90 termoformar
-
-60.13
-
-Máquina para moldar ou recauchutar pneumáticos ou para 8477.51.00 moldar ou dar forma a câmaras-de-ar
-
-60.14 Prensa com capacidade inferior ou igual a 30.000kN
-
-8477.59.11
-
-60.15 Outras prensas
-
-8477.59.19
-
-60.16 Outras máquinas e aparelhos para moldar ou dar forma
-
-8477.59.90
-
-60.17
-
-Máquina de unir lâminas de borracha entre si ou com tecidos 8477.80.10 com borracha, para fabricação de pneumáticos
-
-60.18
-
-Outras máquinas e aparelhos para trabalhar borracha ou 8477.80.90 plásticos ou para fabricação de produtos dessas matérias
-
-61
-
-Outras máquinas e aparelhos para preparar ou transformar tabaco; máquinas para fabricar cigarros, charutos, cigarrilhas e semelhantes; máquinas debulhadoras de tabaco em folha; máquinas separadoras lineares de tabaco em folha; máquinas 8478.10.90 classificadoras de lâmina de tabaco em folhas; distribuidora tipo Splitter para tabaco em folha; cilindros condicionados de tabaco em folha; cilindros rotativos com peneiras para tabaco em folha
-
-62
-
-MÁQUINAS E APARELHOS MECÂNICOS COM FUNÇÃO PRÓPRIA, NÃO ESPECIFICADOS E NEM COMPREENDIDOS EM OUTRAS POSIÇÕES DESTE
-
-CAPÍTULO
-
-62.1
-
-Máquinas e aparelhos para extração ou preparação de óleos ou 8479.20.00 gorduras vegetais fixos ou de óleos ou gorduras animais
-
-62.2
-
-Prensas para fabricação de paineis de partículas, de fibras de madeira ou de outras matérias lenhosas, e outras máquinas e 8479.30.00 aparelhos para tratamento de madeira ou de cortiça
-
-62.3
-
-Máquinas para fabricação de cordas ou cabos
-
-62.4
-
-Diferenciadores das tensões de tração de entrada e saída da 8479.81.10 chapa, em instalações de galvanoplastia
-
-62.5
-
-Outras máquinas e aparelhos para tratamento de metais, 8479.81.90 incluídas as bobinadoras para enrolamentos elétricos
-
-62.6
-
-Máquinas e aparelhos para fabricação de pinceis, brochas ou 8479.89.22 escovas
-
-62.7
-
-Outras máquinas e aparelhos; packer (obturador)
-
-63
-
-CAIXAS DE FUNDIÇÃO; PLACAS DE FUNDO PARA MOLDES; MODELOS PARA MOLDES; MOLDES PARA METAIS (EXCETO LINGOTEIRAS), CARBONETOS METÁLICOS, VIDRO, MATÉRIAS MINERAIS, BORRACHA OU PLÁSTICOS
-
-63.1
-
-Caixas de fundição
-
-63.2
-
-Modelos para moldes: de madeira, de alumínio, de ferro, ferro fundido ou aço, de cobre, bronze ou latão, de níquel, de 8480.30.00 chumbo, de zinco, outros
-
-63.3
-
-Moldes para metais ou carbonetos metálicos, para moldagem 8480.41.00 por injeção ou por compressão
-
-63.4
-
-Coquilhas
-
-63.5
-
-Outros moldes para metais ou carbonetos metálicos; moldes de 8480.49.90 tipografia
-
-63.6
-
-Moldes para vidro
-
-8480.50.00
-
-63.7
-
-Moldes para matérias minerais
-
-8480.60.00
-
-63.8
-
-Moldes para borracha ou plásticos, para moldagem por injeção 8480.71.00 ou por compressão
-
-63.9
-
-Outros moldes para borracha ou plásticos
-
-64
-
-ORNEIRAS, VÁLVULAS (INCLUÍDAS AS REDUTORAS DE PRESSÃO E AS TERMOSTÁTICAS) E DISPOSITIVOS SEMELHANTES, PARA CANALIZAÇÕES, CALDEIRAS, RESERVATÓRIOS, CUBAS E OUTROS RECIPIENTES
-
-64.1
-
-Válvulas tipo gaveta
-
-8481.80.93
-
-64.2
-
-Válvulas tipo esfera
-
-8481.80.95
-
-64.3
-
-Válvulas tipo borboleta
-
-8481.80.97
-
-64.4
-
-Outros dispositivos para canalizações, caldeiras, reservatórios, 8481.80.99 cubas e outros recipientes; árvore de natal
-
-65
-
-ÁRVORES DE TRANSMISSÃO (INCLUÍDAS AS ÁRVORES DE 'CAMES' E VIRABREQUINS) E MANIVELAS; MANCAIS E 'BRONZES'; ENGRENAGENS
-
-8479.40.00
-
-8479.89.99
-
-8480.10.00
-
-8480.49.10
-
-8480.79.00
-
-E RODAS DE FRICÇÃO; EIXOS DE ESFERAS OU DE ROLETES; REDUTORES, MULTIPLICADORES, CAIXAS DE TRANSMISSÃO E VARIADORES DE VELOCIDADE, INCLUÍDOS OS CONVERSORES DE TORQUE; VOLANTES E POLIAS, INCLUÍDAS AS POLIAS PARA CADERNAIS; EMBREAGENS E DISPOSITIVOS DE ACOPLAMENTO, INCLUÍDAS AS JUNTAS DE ARTICULAÇÃO 65.1
-
-Caixas de transmissão, redutores, multiplicadores e variadores 8483.40.10 de velocidade, incluídos os conversores de torques
-
-65.2
-
-Outros eixos de esferas ou de roletes; engrenagens e rodas de 8483.40.90 fricção
-
-66
-
-TRANSFORMADORES ELÉTRICOS, CONVERSORES ELÉTRICOS ESTÁTICOS (RETIFICADORES, POR EXEMPLO), BOBINAS DE REATÂNCIA E DE AUTOINDUÇÃO
-
-66.1
-
-Carregadores de acumuladores
-
-66.2
-
-Acionamento eletrônico de gaiolas; conversor e retificador para laminação e trefiladeiras; inversor digital para variação de 8504.40.90 rotação de motores elétricos em laminadores e trefiladeiras
-
-67
-
-FORNOS ELÉTRICOS INDUSTRIAIS OU DE LABORATÓRIO, INCLUÍDOS OS QUE FUNCIONAM POR INDUÇÃO OU POR PERDAS DIELÉTRICAS; OUTROS APARELHOS INDUSTRIAIS OU DE LABORATÓRIO PARA TRATAMENTO TÉRMICO DE MATÉRIAS POR INDUÇÃO OU POR PERDAS DIELÉTRICAS
-
-67.1
-
-Fornos de resistência, de aquecimento indireto, industriais
-
-8514.10.10
-
-67.2
-
-Fornos que funcionam por indução, industriais
-
-8514.20.11
-
-67.3
-
-Fornos que funcionam por perdas dielétricas
-
-8514.20.20
-
-67.4
-
-Fornos de resistência, de aquecimento direto, industriais
-
-8514.30.11
-
-67.5
-
-Fornos de arco voltaico, industriais
-
-8514.30.21
-
-67.6
-
-Outros fornos elétricos industriais; fornos industriais de banho; 8514.30.90 fornos industriais de raios infravermelhos
-
-67.7
-
-Partes e peças para fornos industriais; controlador eletrônico para forno à arco; estrutura metálica para forno à arco (superestrutura); braços de suporte de eletrodos para forno à 8514.90.00 arco com sistema de fixação e abertura por cilindros hidráulicos/molas pratos
-
-68
-
-MÁQUINAS E APARELHOS PARA SOLDAR (MESMO DE CORTE) ELÉTRICOS (INCLUÍDOS OS A GÁS AQUECIDO ELETRICAMENTE), A LASER OU OUTROS FEIXES DE LUZ OU DE FOTÕES, A ULTRA-SOM, A FEIXES DE ELÉTRONS, A IMPULSOS MAGNÉTICOS OU A JATO DE PLASMA; MÁQUINAS E APARELHOS ELÉTRICOS PARA PROJEÇÃO A QUENTE DE METAIS OU DE CERAMAIS (CERMETS)
-
-68.1
-
-Máquinas e aparelhos para soldar metais por resistência Inteira 8515.21.00 ou parcialmente automáticos
-
-68.2
-
-Robôs para soldar, por arco, em atmosfera inerte (MIG - Metal 8515.31.10 Inert Gas) ou atmosfera ativa (MAG - Metal Active Gas), de
-
-8504.40.10
-
-comando numérico 68.3
-
-Outras máquinas e aparelhos para soldar metais por arco ou jato 8515.31.90 de plasma, inteira ou parcialmente automáticos
-
-68.4
-
-Outras máquinas e aparelhos para soldar metais por arco ou jato 8515.39.00 de plasma
-
-68.5
-
-Outras máquinas e aparelhos para soldar a laser
-
-8515.80.10
-
-68.6
-
-Outros máquinas e aparelhos para soldar
-
-8515.80.90
-
-69
-
-Instalação contínua de galvanoplastia eletrolítica de fios de aço, por processo de alta densidade de corrente, com unidades de 8543.30.00 decapagem eletrolítica, de lavagem e de estanhagem, com controlador de processo
-
-70
-
-Mancal de bronze para locomotiva
-
-71
-
-Máquinas e aparelhos para ensaios de metais - câmara para 9024.10.90 teste de correção denominada Salt Spray
-
-72
-
-MÁQUINAS E APARELHOS ELÉTRICOS COM FUNÇÃO PRÓPRIA, NÃO ESPECIFICADOS NEM COMPREENDIDOS NOUTRAS POSIÇÕES DO PRESENTE
-
-CAPÍTULO
-
-72.1
-
-Codificadoras de aneis coloridos
-
-8543.70.99
-
-72.2
-
-Revisoras
-
-8543.70.99
-
-8607.19.19
-
-TABELA 2 MÁQUINAS E IMPLEMENTOS AGRÍCOLAS ITEM 02 DA PARTE 3 (Convênio ICMS 52/91, Anexo II) ITEM
-
-DESCRIÇÃO
-
-NCM/SH
-
-RESERVATÓRIOS, TAMBORES, LATAS E RECIPIENTES SEMELHANTES
-
-1.1
-
-Reservatórios, tambores, latas e recipientes semelhantes, de plástico, de capacidade não superior a 300 litros, para transporte de leite
-
-1.2
-
-Reservatórios, tambores, latas e recipientes semelhantes, de liga de alumínio, de capacidade não superior a 300 litros, para transporte de leite
-
-1.3
-
-Reservatórios, tambores, latas e recipientes semelhantes, de ferro fundido, ferro ou aço, de capacidade não superior a 300 litros, para transporte de leite
-
-7310.10.90, 7310.29.10 e 7310.29.90
-
-1.4
-
-Reservatórios, tambores, latas e recipientes semelhantes, de latão (liga de cobre e zinco), de capacidade não superior a 300 litros, para transporte de leite
-
-7419.99.90
-
-SILOS SEM DISPOSITIVOS DE VENTILAÇÃO OU AQUECIMENTO INCORPORADOS, MESMO QUE POSSUAM TUBULAÇÕES QUE PERMITAM A INJEÇÃO DE AR PARA VENTILAÇÃO OU AQUECIMENTO
-
-2.1
-
-Silos de matéria plástica artificial ou de lona plastificada, com 3917.32.90 capacidade superior a 300 litros (NR dada pelo Dec. 25095/20 3925.10.00
-
-3923.90.00 7612.90.90
-
-– efeitos a partir de 1º.06.2020 – Conv. ICMS 30/20) 3925.10.00 Redação original: Silos de matéria plástica artificial ou de lona plastificada, com capacidade superior a 300 litros
-
-2.2
-
-Silos de ferro ou aço para armazenamento de grãos e outras matérias sólidas
-
-7309.00.10
-
-2.3
-
-Silos com dispositivos de ventilação ou aquecimento (ventiladores ou aquecedores) incorporados, de qualquer matéria
-
-8419.89.99
-
-2.4
-
-Silos metálicos para cereais, fixos (não transportáveis), incluídas as baterias, com mecanismos elevadores ou extratores incorporados
-
-8479.89.40
-
-2.5
-
-Silos pré-fabricados com estrutura de madeira e paredes exteriores constituídas essencialmente dessa matéria
-
-9406.00.91
-
-2.6
-
-Silos pré-fabricados com estrutura de ferro ou aço e paredes exteriores constituídas essencialmente dessa matéria
-
-9406.00.92
-
-Troncos (bretes) de contenção bovina
-
-4421.90.00
-
-OBRAS MOLDADAS, DE FERRO FUNDIDO, FERRO OU AÇO
-
-4.1
-
-Comedouros para animais
-
-7326.90.90
-
-4.2
-
-Ninhos metálicos para aves
-
-7326.90.90
-
-4.3
-
-Esteiras ou lagartas especiais para proteção de pneus de tratores
-
-8708.70.90
-
-PÁS, ALVIÕES, PICARETAS, ENXADAS, SACHOS, FORCADOS, FORQUILHAS, ANCINHOS E RASPADEIRAS; MACHADOS, PODÕES E FERRAMENTAS SEMELHANTES COM GUME; TESOURAS DE PODAR DE TODOS OS TIPOS; FOICES E FOICINHAS, FACAS PARA FENO OU PARA PALHA, TESOURAS PARA SEBES, CUNHAS E OUTRAS FERRAMENTAS MANUAIS PARA AGRICULTURA, HORTICULTURA OU SILVICULTURA
-
-5.1
-
-Pás
-
-8201.10.00
-
-5.2
-
-Forcados e forquilhas
-
-8201.20.00
-
-5.3
-
-Alviões, picaretas, enxadas, sachos, ancinhos e raspadeiras
-
-8201.30.00
-
-5.4
-
-Machados, podões e ferramentas semelhantes com gume
-
-8201.40.00
-
-5.5
-
-Tesouras de podar (incluídas as manipuladas com uma das mãos
-
-8201.50.00
-
-5.6
-
-Tesouras para sebes, tesouras de podar e ferramentas semelhantes, manipuladas com as duas mãos
-
-8201.60.00
-
-5.7
-
-Outras ferramentas manuais, para agricultura, horticultura e silvicultura
-
-8201.90.00
-
-Moinhos de vento (cata-vento) destinados a bombear água
-
-8412.80.00
-
-DISPOSITIVOS DESTINADOS À SUSTENTAÇÃO DE SILOS (ARMAZÉNS) INFLÁVEIS, DESDE QUE AS SAÍDAS, DO MESMO ESTABELECIMENTO INDUSTRIAL, OCORRAM SIMULTANEAMENTE COM AS COBERTURAS DE LONA PLASTIFICADA OU DE MATÉRIA PLÁSTICA ARTIFICIAL, COM AS QUAIS FORMEM UM CONJUNTO COMPLETO
-
-tesouras
-
-para aves)
-
-7.1
-
-Ventiladores
-
-8414.59.90
-
-7.2
-
-Compressores de ar estacionários, de pistão
-
-8414.80.11
-
-7.3
-
-Outros compressores de ar
-
-8414.80.19
-
-7.4
-
-Coifas (exaustores)
-
-8414.80.90
-
-Secadores para produtos agrícolas
-
-8419.31.00
-
-Balanças bovinas mecânicas ou eletrônicas
-
-8423.82.00
-
-10
-
-APARELHOS MECÂNICOS (MESMO MANUAIS) PARA PROJETAR, DISPERSAR OU PULVERIZAR LÍQUIDOS OU PÓS
-
-10.1
-
-Aparelho para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola, manuais. (NR dada pelo Dec. 25955/21 – efeitos a partir de 29/12/2020 – Conv. ICMS 146/20) Redação original: Aparelho para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola, manuais
-
-10.2
-
-8424.81.11
-
-Outros aparelhos para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola (NR dada pelo Dec. 25955/21 – efeitos a partir 8424.49.00 de 29/12/2020 – Conv. ICMS 146/20) Redação original: Outros aparelhos para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola
-
-10.3
-
-8424.41.00
-
-Irrigadores e sistemas de irrigação para uso na lavoura, por aspersão, inclusive os elementos integrantes desses sistemas, como máquinas, aparelhos, equipamentos, dispositivos e instrumentos. (NR dada pelo Dec. 24379/19 – efeitos a partir de 26.07.19 – Conv. ICMS 129/19) Redação original: Irrigadores e sistemas de irrigação para uso na lavoura, por aspersão, inclusive os elementos integrantes desses sistemas, como máquinas, aparelhos, equipamentos, dispositivos e instrumentos.
-
-8424.81.19
-
-8424.82.21
-
-8424.81.21
-
-10.4
-
-Outros irrigadores e sistemas de irrigação, inclusive os elementos integrantes desses sistemas, como máquinas, aparelhos, equipamentos, dispositivos e instrumentos.
-
-11
-
-EMPILHADEIRAS; OUTROS VEÍCULOS PARA MOVIMENTAÇÃO DE CARGA E SEMELHANTES, EQUIPADOS COM DISPOSITIVOS DE ELEVAÇÃO
-
-11.1
-
-Máquina apanhadora e carregadora de cana, autopropulsada
-
-8427.20.90
-
-11.2
-
-Carregadores para serem acoplados a trator agrícola
-
-8427.90.00
-
-12
-
-Plainas niveladoras de levantamento hidráulico; valetadeira rebocável, do tipo utilizado exclusivamente na agricultura; raspo-transportador (Scraper), rebocável, de 2 (duas) rodas, com capacidade de carga de 1,00 m3 a 3,00 m3, do tipo utilizado exclusivamente em trabalhos agrícolas
-
-8430.69.90
-
-13
-
-MÁQUINAS E APARELHOS DE USO AGRÍCOLA, HORTÍCOLA OU FLORESTAL, PARA PREPARAÇÃO OU TRABALHO DO SOLO OU PARA CULTURA
-
-13.1
-
-Arado de disco
-
-8424.82.29
-
-8432.10.00
-
-13.2 13.3
-
-Enxadas rotativas Semeadores-adubadores (NR dada pelo Dec. 24379/19 – efeitos a partir de 26/07/19 – Conv. ICMS 129/19) Redação original: Semeadores-adubadores
-
-13.4
-
-Outros plantadores e transplantadores (NR dada pelo Dec. 25851/21 – efeitos a partir de 04/11/20 – Conv. ICMS 115/20) Redação original: Outros plantadores e transplantadores
-
-13.5
-
-Espalhadores de estrume e distribuidores de adubos (fertilizantes) (NR dada pelo Dec. 25955/21 – efeitos a partir de 29/12/2020 – Conv. ICMS 146/20) Redação original: Espalhadores de estrume e distribuidores de adubos (fertilizantes)
-
-8432.29.00 8432.31.10 8432.39.10 8432.30.10
-
-8432.31.90 8432.30.90
-
-8432.41.00 8432.42.00 8432.40.00
-
-13.6
-
-Outras máquinas e aparelhos de uso agrícola, hortícola ou florestal para preparação ou trabalho do solo
-
-8432.80.00
-
-13.7
-
-Partes de máquinas e aparelhos de uso agrícola, hortícola ou florestal, para preparação ou trabalho do solo ou para cultura
-
-8432.90.00
-
-13.8
-
-Grades de discos
-
-8432.21.00
-
-14
-
-MÁQUINAS E APARELHOS PARA COLHEITA OU DEBULHA DE PRODUTOS AGRÍCOLAS, INCLUÍDAS AS ENFARDADEIRAS DE PALHA OU FORRAGEM; E CEIFEIRAS; MÁQUINAS PARA LIMPAR OU SELECIONAR OVOS, FRUTAS OU OUTROS PRODUTOS AGRÍCOLAS
-
-14.1
-
-Cortadores de grama, motorizados, cujo dispositivo de corte gira num plano horizontal
-
-8433.11.00
-
-14.2
-
-Outros cortadores de grama
-
-8433.19.00
-
-14.3
-
-Ceifeiras, incluídas as barras de corte para montagem em tratores, com dispositivo de acondicionamento em fileiras constituído por rotor de dedos e pente
-
-8433.20.10
-
-14.4
-
-Outras ceifeiras, incluídas as barras de corte para montagem em tratores
-
-8433.20.90
-
-14.5
-
-Outras máquinas e aparelhos para colher e dispor o feno
-
-8433.30.00
-
-14.6
-
-Enfardadeiras de palha ou de forragem, incluídas as enfardadeiras-apanhadeiras
-
-8433.40.00
-
-14.7
-
-Ceifeiras-debulhadoras
-
-8433.51.00
-
-14.8
-
-Outras máquinas e aparelhos para debulha
-
-8433.52.00
-
-14.9
-
-Máquinas para colheita de raízes ou tubérculos
-
-8433.53.00
-
-14.10
-
-Colheitadeiras de algodão, com capacidade para trabalhar até dois sulcos de colheita e potência no volante inferior ou igual a 59,7kW (80HP)
-
-8433.59.11
-
-14.11
-
-Outras colheitadeiras de algodão
-
-8433.59.19
-
-14.12
-
-Aparelhos para colheita; máquinas e aparelhos para debulha
-
-8433.59.90
-
-14.13
-
-Selecionadores de frutas
-
-8433.60.10
-
-14.14
-
-Máquinas para limpar ou selecionar ovos com capacidade superior ou igual a 36.000 ovos por hora
-
-8433.60.21
-
-14.15
-
-Outras máquinas para limpar ou selecionar ovos
-
-8433.60.29
-
-14.16
-
-Outras máquinas para limpar ou selecionar produtos agrícolas
-
-8433.60.90
-
-14.17
-
-Partes de máquinas agrícolas para colheita e debulha
-
-8433.90.90
-
-14.18
-
-Derriçador manual de café - “mãozinha”
-
-8467.89.00
-
-14.19
-
-Roçadeiras e podadores com motor elétrico ou não elétrico incorporado, de uso manual.
-
-8467.89.00
-
-15
-
-Máquinas de ordenhar
-
-8434.10.00
-
-16
-
-OUTRAS MÁQUINAS E APARELHOS PARA AGRICULTURA, HORTICULTURA, SILVICULTURA, AVICULTURA OU APICULTURA, INCLUÍDOS OS GERMINADORES EQUIPADOS COM DISPOSITIVOS MECÂNICOS OU TÉRMICOS E AS CHOCADEIRAS E CRIADEIRAS PARA AVICULTURA
-
-16.1
-
-Máquinas e aparelhos para preparação de alimentos ou rações para animais
-
-8436.10.00
-
-16.2
-
-Chocadeiras e criadeiras
-
-8436.21.00
-
-16.3
-
-Outros aparelhos para avicultura
-
-8436.29.00
-
-16.4
-
-Outras máquinas e aparelhos para agricultura, horticultura, silvicultura ou apicultura
-
-8436.80.00
-
-16.5
-
-Partes de máquinas e aparelhos para avicultura
-
-8436.91.00
-
-16.6
-
-Partes de máquinas e aparelhos para agricultura, horticultura, silvicultura ou apicultura
-
-8436.99.00
-
-17
-
-Moto-serras portáteis de corrente, com motor incorporado, não elétrico, de uso agrícola
-
-8467.81.00
-
-18
-
-Aparelho de radionavegação para uso agrícola
-
-8526.91.00
-
-19
-
-TRATORES (EXCETO OS POSIÇÃO 8709)
-
-19.1
-
-CARROS-TRATORES
-
-DA
-
-Motocultores Tratores agrícolas de rodas, sem esteiras (NR dada pelo Dec. 24379/19 – efeitos a partir de 26/07/19 – Conv. ICMS 129/19)
-
-8701.10.00 8701.92.00 8701.93.00 8701.94.90 8701.95.90
-
-Redação original: Tratores agrícolas de rodas, sem esteiras
-
-8701.90.90
-
-20
-
-Outras bombas, cujo funcionamento não seja o mesmo das bombas volumétricas ou centrífugas
-
-8413.81.00
-
-21
-
-REBOQUES E SEMI-REBOQUES, PARA QUAISQUER VEÍCULOS; OUTROS VEÍCULOS NÃO AUTOPROPULSADOS
-
-21.1
-
-Reboques e semi-reboques, autocarregáveis autodescarregáveis, para usos agrícolas
-
-21.2
-
-Veículos de tração animal
-
-22
-
-AVIÕES AGRÍCOLAS A HÉLICE
-
-22.1
-
-Aviões, à hélice, de peso não superior a 2.000kg, vazios, quando houverem recebido previamente o Certificado de
-
-19.2
-
-ou
-
-8716.20.00 8716.80.00 8802.20.10
-
-Homologação de Tipo expedido pelo órgão competente do Ministério da Aeronáutica 22.2
-
-Aviões, à hélice, de peso superior a 2.000kg, mas não superior a 15.000kg, vazios, quando houverem recebido previamente o Certificado de Homologação de Tipo expedido pelo órgão competente do Ministério da Aeronáutica
-
-23
-
-PARTES DOS VEÍCULOS E APARELHOS DA POSIÇÃO 88.02
-
-23.1
-
-Hélices e rotores, e suas partes
-
-8803.10.00
-
-23.2
-
-Trens de aterrissagem e suas partes
-
-8803.20.00
-
-23.3
-
-Outras partes de aviões
-
-8803.30.00
-
-23.4
-
-Outras
-
-8803.90.00
-
-24
-
-Ovascan
-
-9027.80.14
-
-25
-
-Estufa agrícola pré-fabricada em estrutura de aço ou alumínio, com coberturas e fechamentos em filmes, telas ou placas de plástico, opcionalmente com janelas e cortinas de acionamento manual ou motorizado, exaustores, iluminação elétrica, bancadas de cultivo e sistemas de aquecimento
-
-9406.00.10
-
-8802.30.10
-
-TABELA 3 INSUMOS AGROPECUÁRIOS ITEM 03 DA PARTE 3 (Convênio ICMS 100/97)
-
-ITEM
-
-DESCRIÇÃO
-
-01
-
-Inseticidas, fungicidas, formicidas, herbicidas, parasiticidas, germicidas, acaricidas, nematicidas, raticidas, desfolhantes, dessecantes, espalhantes, adesivos, estimuladores e inibidores de crescimento (reguladores), vacinas, soros e medicamentos, produzidos para uso na agricultura e na pecuária, inclusive inoculantes, vedada a sua aplicação quando dada ao produto destinação diversa
-
-02
-
-REVOGADO PELO DEC. 26192/21 – EFEITOS A PARTIR DE 1º.01.22 – Conv. ICMS 26/21 - Ácido nítrico e ácido sulfúrico, ácido fosfórico, fosfato natural bruto e enxofre, saídos dos estabelecimentos extratores, fabricantes ou importadores para:
-
-a) estabelecimento onde sejam industrializados adubos simples ou compostos, fertilizantes e fosfato bi-cálcio destinados à alimentação animal;
-
-b) estabelecimento produtor agropecuário;
-
-c) quaisquer estabelecimentos com fins exclusivos de armazenagem;
-
-d) outro estabelecimento da mesma empresa daquela onde se tiver processado a industrialização;
-
-03
-
-Rações para animais, concentrados, suplementos, aditivos, premix ou núcleo, fabricados pelas respectivas indústrias, devidamente registradas no Ministério da Agricultura, Pecuária e Abastecimento - MAPA, desde que:
-
-a) os produtos estejam registrados no órgão competente do MAPA e o número do registro seja indicado no documento fiscal, quando exigido;
-
-b) haja o respectivo rótulo ou etiqueta identificando o produto;
-
-c) os produtos se destinem exclusivamente ao uso na pecuária;
-
-04
-
-Calcário e gesso, destinados ao uso exclusivo na agricultura, como corretivo ou recuperador do solo;
-
-05
-
-Semente genética, semente básica, semente certificada de primeira geração C1, semente certificada de segunda geração - C2, semente não certificada de primeira geração - S1 e semente não certificada de segunda geração - S2, destinadas à semeadura, desde que produzidas sob controle de entidades certificadoras ou fiscalizadoras, bem como as importadas, atendidas as disposições da Lei n. 10.711, de 5 de agosto de 2003, regulamentada pelo Decreto n. 5.153, de 23 de julho de 2004, e as exigências estabelecidas pelos órgãos do MAPA ou por outros órgãos e entidades da Administração Federal e do Estado de Rondônia que mantiverem convênio com aquele Ministério;
-
-06
-
-Alho em pó, sorgo, milheto, sal mineralizado, farinhas de peixe, de ostra, de carne, de osso, de pena, de sangue e de víscera, calcário calcítico, caroço de algodão, farelos e tortas de algodão, de babaçu, de cacau, de amendoim, de linhaça, de mamona, de milho e de trigo, farelos de arroz, de girassol, de glúten de milho, de gérmen de milho desengordurado, de quirera de milho, de casca e de semente de uva e de polpa cítrica, glúten de milho, silagens de forrageiras e de produtos vegetais, feno, óleos de aves, resíduos de óleo e gordura de origem animal ou vegetal, descartados por empresas do ramo alimentício, e outros resíduos industriais, destinados à alimentação animal ou ao emprego na fabricação de ração animal
-
-07
-
-Esterco animal;
-
-08
-
-Mudas de plantas
-
-09
-
-Embriões, sêmen congelado ou resfriado, exceto os de bovino, ovos férteis, aves de um dia, exceto as ornamentais, girinos e alevinos
-
-10
-
-Enzimas preparadas para decomposição de matéria orgânica animal, classificadas no código 3507.90.4 da NCM/SH
-
-11
-
-Gipsita britada destinada ao uso na agropecuária ou na fabricação de sal mineralizado
-
-12
-
-Casca de coco triturada para uso na agricultura
-
-13
-
-Vermiculita para uso como condicionador e ativador de solo
-
-14
-
-Extrato Pirolenhoso Decantado, Piro Alho, Silício Líquido Piro Alho e Bio Bire Plus, para uso na agropecuária
-
-15
-
-Óleo, extrato seco e torta de Nim (Azadirachta indica A. Juss)
-
-16
-
-Condicionadores de solo e substratos para plantas, desde que os produtos estejam registrados no órgão competente do MAPA e que o número do registro seja indicado no documento fiscal
-
-17
-
-Torta de filtro e bagaço de cana, cascas e serragem de pinus e eucalipto, turfa, torta de oleaginosas, resíduo da indústria de celulose (dregs e grits), ossos de bovino auto clavado, borra de carnaúba, cinzas, resíduos agroindustriais orgânicos, destinados para uso exclusivo como matéria prima na fabricação de insumos para a agricultura TABELA 4 INSUMOS AGROPECUÁRIOS ITEM 04 DA PARTE 3 (Convênio ICMS 100/97)
-
-ITEM
-
-DESCRIÇÃO
-
-01
-
-Farelos e tortas de soja e de canola, cascas e farelos de cascas de soja e de canola, sojas desativadas e seus farelos, quando destinados à alimentação animal ou ao emprego na fabricação de ração animal
-
-02
-
-Milho, quando destinados a produtor, a cooperativa de produtores, a indústria de ração animal ou a órgão oficial de fomento e desenvolvimento agropecuário vinculado ao Estado
-
-03
-
-REVOGADO PELO DEC. 26192/21 – EFEITOS A PARTIR DE 1º.01.22 – Conv. ICMS 26/21 - Amônia, uréia, sulfato de amônio, nitrato de amônio, nitrocálcio, MAP (mono-amônio fosfato), DAP (di-amônio fosfato), cloreto de potássio, adubos simples e compostos, fertilizantes e DL Metionina e seus análogos, produzidos para uso na agricultura e na pecuária, vedada a sua aplicação quando dada ao produto destinação diversa
-
-04
-
-Aveia e farelo de aveia, destinados à alimentação animal ou ao emprego na fabricação de ração animal TABELA 5 AERONAVES, PEÇAS, ACESSÓRIOS E OUTRAS MERCADORIAS ITEM 06 DA PARTE 3 (Convênio ICMS 75/91)
-
-ITEM
-
-DESCRIÇÃO
-
-01
-
-Aeronaves, inclusive veículo aéreo não-tripulado (VANT)
-
-02
-
-Veículos espaciais
-
-03
-
-Sistemas de aeronave não-tripulada (SANT)
-
-04
-
-Paraquedas
-
-05
-
-Aparelhos e dispositivos para lançamento e aterrissagem de veículos aéreos e espaciais
-
-06
-
-Simuladores de voo e similares
-
-07
-
-Equipamentos de apoio no solo
-
-08
-
-Equipamentos de auxílio à comunicação, navegação e controle de tráfego aéreo
-
-09
-
-Partes, peças, acessórios, sistemas ou componentes separados, incluindo aqueles destinados ao projeto e desenvolvimento, montagem, integração, testes e funcionamento dos produtos de que tratam os itens 01 a 08 desta tabela
-
-10
-
-Equipamento, gabarito e ferramental, empregados no apoio ao processo produtivo e na manutenção, modificação e reparo dos produtos de que tratam os itens 01 a 09 desta tabela
-
-11
-
-Matérias-primas e materiais de uso e consumo utilizados na fabricação, manutenção, modificação e reparo dos produtos descritos nos itens 01 a 06, 08 e 10, e no funcionamento dos produtos do item 02 desta tabela
+|  |  | Nota 3. Sobre o recolhimento em atraso previsto na |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Nota 2, incidirão juros e multa de mora, conforme |  |  |  |
+|  |  | disciplinado na legislação do ICMS. |  |  |  |
+
+PARTE 4 TABELAS DOS PRODUTOS COM REDUÇÃO DA BASE DE CÁLCULO
+
+POR PRAZO INDETERMINADO
+
+TABELA 1 VEÍCULOS AUTOMOTORES NOVOS (AUTOMÓVEIS)
+
+ITEM 09 DA PARTE 2
+
+|  | ITEM |  |  | DESCRIÇÃO |  |  | NCM/SH |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 |  |  | Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com motor de pistão, de ignição por compressão (diesel ou semidiesel) com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6m3, mas inferior a 9m3. |  |  | 8702.10.00 |  |  |
+| 02 |  |  | Outros veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6m3, mas inferior a 9m3. |  |  | 8702.90.90 |  |  |
+| 03 |  |  | Automóveis com motor explosão, de cilindrada não superior a 1000cm3 |  |  | 8703.21.00 |  |  |
+| 04 |  |  | Automóveis com motor explosão, de cilindrada superior a 1000cm3, mas não superior a 1500cm3, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor. Exceção: Carro celular |  |  | 8703.22.10 |  |  |
+| 05 |  |  | Outros automóveis com motor explosão, de cilindrada superior a 1000cm3, mas não superior a 1500cm3 Exceção: Carro celular |  |  | 8703.22.90 |  |  |
+| 06 |  |  | Automóveis com motor explosão, de cilindrada superior a 1500cm3, mas não superior a 3000cm3, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor. Exceções: Carro celular, carro funerário e automóveis de corrida |  |  | 8703.23.10 |  |  |
+| 07 |  |  | Outros automóveis com motor explosão, de cilindrada superior a 1500cm3, mas não superior a 3000cm3 Exceções: Carro celular, carro funerário e automóveis de corrida |  |  | 8703.23.90 |  |  |
+| 08 |  |  | Automóveis com motor explosão, de cilindrada superior a 3000cm3, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor. Exceções: Carro celular, carro funerário e automóveis de corrida |  |  | 8703.24.10 |  |  |
+| 09 |  |  | Outros automóveis com motor explosão, de cilindrada superior a 3000cm3 Exceções: Carro celular, carro funerário e automóveis de corrida |  |  | 8703.24.90 |  |  |
+| 10 |  |  | Automóveis com motor diesel ou semidiesel, de cilindrada superior a 1500cm3, mas não superior a 2500cm3, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor. Exceções: Ambulância, carro celular e carro funerário |  |  | 8703.32.10 |  |  |
+
+| 11 | Outros automóveis c/motor diesel ou semidiesel, de cilindrada superior a 1500cm3, mas não superior a 2500cm3 Exceções: Ambulância, carro celular e carro funerário | 8703.32.90 |
+| --- | --- | --- |
+| 12 | Automóveis c/motor diesel ou semidiesel, de cilindrada superior a 2500cm3, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor Exceções: Carro celular e carro funerário | 8703.33.10 |
+| 13 | Outros automóveis c/motor diesel ou semidiesel, de cilindrada superior a 2500cm3 Exceções: Carro celular e carro funerário | 8703.33.90 |
+| 14 | Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, chassis c/motor diesel ou semidiesel e cabina Exceção: Caminhão de peso em carga máxima superior a 3,9 toneladas | 8704.21.10 |
+| 15 | Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, c/motor diesel ou semidiesel com caixa basculante. Exceção: Caminhão de peso em carga máxima superior a 3,9 toneladas | 8704.21.20 |
+| 16 | Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, frigoríficos ou isotérmicos c/motor diesel ou semidiesel Exceção: Caminhão de peso em carga máxima superior a 3,9 toneladas | 8704.21.30 |
+| 17 | Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas c/motor diesel ou semidiesel Exceções: Carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas | 8704.21.90 |
+| 18 | Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, c/motor a explosão, chassis e cabina Exceção: caminhão de peso em carga máxima superior a 3,9 toneladas | 8704.31.10 |
+| 19 | Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, c/motor explosão e caixa basculante Exceção: caminhão de peso em carga máxima superior a 3,9 toneladas | 8704.31.20 |
+| 20 | Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, frigoríficos ou isotérmicos c/motor explosão Exceção: caminhão de peso em carga máxima superior a 3,9 toneladas | 8704.31.30 |
+| 21 | Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor a explosão Exceções: carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas | 8704.31.90 |
+
+TABELA 2 VEÍCULOS AUTOMOTORES NOVOS (CAMINHÕES E ÔNIBUS)
+
+ITEM 11 DA PARTE 2
+
+|  | ITEM |  |  | DESCRIÇÃO |  |  | NCM/SH |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 |  |  | Tratores rodoviários para semirreboques. (NR dada pelo Dec. 29846/24 – efeitos a partir de 19.12.24) Redação anterior: Tratores rodoviários para semi reboques. |  |  | 8701.2 8701.20.00 |  |  |
+| 02 |  |  | Veículos automóveis para transportes de 10 pessoas ou mais, incluindo o motorista, com motor de pistão, de ignição por compressão (Diesel ou Semidiesel), com volume interno de habitáculo, destinado a passageiros e motorista, igual ou superior a 9m3. |  |  | 8702.10.00 |  |  |
+| 03 |  |  | Veículos automóveis para transporte de mercadorias - Dumpers concebidos para serem utilizados fora de rodovias - outros. |  |  | 8704.1090 |  |  |
+| 04 |  |  | Caminhão para transporte de mercadorias, com motor de pistão, de ignição por compressão (diesel ou semidiesel) de peso em carga máxima não superior a 5 toneladas. Exceção: Caminhão de peso em carga máxima igual ou inferior a 3,9 toneladas |  |  | 8704.21 |  |  |
+| 05 |  |  | Caminhão para transporte de mercadorias, com motor de pistão, de ignição por compressão (diesel ou semidiesel) de peso em carga máxima superior a 5 toneladas, mas não superior a 20 toneladas |  |  | 8704.22 |  |  |
+| 06 |  |  | Caminhão para transporte de mercadorias, com motor de pistão, de ignição por compressão (diesel ou semidiesel), de peso em carga máxima superior a 20 toneladas. |  |  | 8704.23 |  |  |
+| 07 |  |  | Caminhão para transporte de mercadorias, com motor de pistão, de ignição por centelha (faísca), de peso em carga máxima não superior a 5 toneladas. Exceção: Caminhão de peso em carga máxima igual ou inferior a 3,9 ton. |  |  | 8704.31 |  |  |
+| 08 |  |  | Veículos para transporte de mercadorias, com motor de pistão, de ignição por centelha (faísca), de peso em carga máxima superior a 5 toneladas . |  |  | 8704.32 |  |  |
+| 09 |  |  | Chassis com motor para os veículos automóveis da posição 8702. |  |  | 8706.00.10 |  |  |
+| 10 |  |  | Chassis com motor para caminhões. |  |  | 8706.00.90 |  |  |
+
+TABELA 3 MÁQUINAS E TRATORES NOVOS
+
+ITEM 12 DA PARTE 2
+
+|  | ITEM |  |  | DESCRIÇÃO |  |  | NCM/SH |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 |  |  | Tratores, e máquinas para uso agropecuário - motocultores. |  |  | 8701.10.00 |  |  |
+| 02 |  |  | Tratores especialmente concebidos para arrastar troncos (log skidders) - outros. |  |  | 8701.90.10 |  |  |
+| 03 |  |  | Empilhadeiras e outros veículos para movimentação de carga e semelhantes, equipados com dispositivos de elevação. |  |  | 8427 |  |  |
+| 04 |  |  | Bulldozers, Angledozers, Niveladores, Raspo-Transportadores |  |  | 8429 |  |  |
+
+|  | (Scrapers), Pás Mecânicas, Escavadores, Carregadoras e Pás Carregadoras, Compactadores e Rolos ou Cilindros Compressores, autopropulsados. |  |
+| --- | --- | --- |
+
+TABELA 4 PRODUTOS DESTINADOS AO TRATAMENTO E CONTROLE DE
+
+EFLUENTES INDUSTRIAIS E DOMÉSTICOS
+
+ITEM 28 DA PARTE 2 (Convênio ICMS 08/11)
+
+|  | ITEM |  |  | NCM/SH |  |  | DESCRIÇÃO |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 |  |  | 2703.00.00 |  |  | TURFA (Absorvente Orgânico) Absorvente natural biodegradável (100% orgânico), biorremediador para emergências ambientais decorrentes de derrames e/ou vazamentos de óleos, solventes e demais derivados de hidrocarbonetos e de produtos químicos, em plantas industriais e demais processos e ocorrências em estradas, companhias elétricas, corpos d´água, etc. |  |  |
+| 2 |  |  | 2836.99.19 |  |  | Ativadores biológicos - macro e micro nutrientes para tratamento de efluentes domésticos e industriais, em caixas de gordura, fossas, sumidouros e estações de tratamento de efluentes biológicos (lagoas anaeróbicas e aeróbicas, lodos ativados, filtros biológicos, etc.). |  |  |
+| 3 |  |  | 2836.99.19 |  |  | Composto de nutrientes balanceados para otimização de lodos e acelerador da decomposição biológica de tratamento de efluentes. Ativador biológico composto de macro e micro nutrientes para uso em sistemas de tratamento de efluentes. |  |  |
+| 4 |  |  | 2836.99.19 |  |  | Composto de nutrientes para tratamento biológico de efluentes domésticos e industriais com problemas de odores e alta carga orgânica. |  |  |
+| 5 |  |  | 2836.99.19 |  |  | Composto de nutrientes especialmente formulados para tratamento biológico de efluentes oriundos do processamento de leite e seus derivados. |  |  |
+| 6 |  |  | 3507.90.19 |  |  | Ativadores biológicos - macro e micro nutrientes - para tratamento de efluentes industriais, estações de tratamento de efluentes biológicos (lagoas anaeróbicas e aeróbicas, lodos ativados, filtros biológicos, etc) e domésticos (caixas de gordura, fossas, filtros e sumidouros). |  |  |
+| 7 |  |  | 3507.90.19 |  |  | Ativador biológico natural para tratamento de efluentes domésticos e industriais em sistemas de caixa de gordura, fossa, sumidouro, filtros, lodo ativado, lagoa anaeróbica e outros processos biológicos. |  |  |
+| 8 |  |  | 3507.90.19 |  |  | Combinação de agentes biológicos existentes na natureza que metabolizam os componentes geradores de mau cheiro, transformando-as em produtos inertes. |  |  |
+| 9 |  |  | 3507.90.19 |  |  | Composto enzimático para desobstrução de tubulações e sistemas comatados por material orgânico (óleos, graxas, gorduras, proteína e carboidratos). Utilizado em caixas de gordura, pasteurizadores, tubulações e sistemas em geral. |  |  |
+
+| 10 | 3507.90.19 | Composto para sistemas com mau cheiro (cigarro, odores, fritura e material orgânico em decomposição). Usado em tubulações, caixa de gordura, banheiros, mictórios, interior de veículos, carpetes, cozinhas, sem biocidas etc. |
+| --- | --- | --- |
+| 11 | 3507.90.19 | Detergente enzimático utilizado na quebra de cadeia de gorduras, óleos, graxas, proteínas e carboidratos. |
+| 12 | 3507.90.19 | Detergente enzimático em gel para limpeza das mãos. |
+| 13 | 3507.90.19 | Detergente enzimático utilizado para limpeza pesada de hidrocarbonetos e seus derivados. |
+| 14 | 3507.90.41 | Produto usado na desagregação e refinação das fibras de papel reciclado e celulose. As enzimas auxiliam na limpeza mecânica, de feltros, telas formadoras, lonas de onduladeiras. Reduz e pitches e stiches. |
+| 15 | 3507.90.41 | Produto usado na desagregação e refinação das fibras de papel reciclado e celulose. As enzimas auxiliam na limpeza mecânica, de feltros, telas formadoras, lonas de onduladeiras. Reduz e pitches e stiches, com adição de dispersante. |
+| 16 | 3507.90.41 | Produto enzimático usado na limpeza de feltros, telas formadoras e lonas de onduladeiras. Produto com tenso ativo para limpeza de sistemas, usado em processos de dosagens contínuas, por meio de bicos. Usado também em boil out e limpezas de tanques, caixas, circuitos de aproximação, mesa plana e caixa de entrada. Reduz pitches e stiches. |
+| 17 | 3507.90.41 | Biocida para uso em águas de processo, impedindo o crescimento de algas, fungos, bactérias. |
+| 18 | 3507.90.41 | Composto enzimático usado na desobstrução de tubulações, sistemas e circuitos de amido. Limpeza em processos de fabricação de papel. |
+| 19 | 3507.90.41 | Produto enzimático utilizado na limpeza de sistemas com grande deposição de tintas e materiais orgânicos e inorgânicos. Limpeza de incrustações inorgânicas aderidas a incrustações orgânicas. Usado também como dispersante de tintas em aparas com alto teor de corantes. |
+| 20 | 3507.90.41 | Composto enzimático com dispersantes inorgânicos usado no processo de papel e celulose que contenham contaminações de tintas e resinas; para desincrustrações de matérias orgânicas e inorgânicas. Utilizado também nos processos de destintamento e alvejamento de aparas. |
+| 21 | 3507.90.41 | Auxiliar de refinação melhorando a drenagem na mesa plana, melhorando o refino e o consumo de energia na planta produtiva. |
+| 22 | 3507.90.41 | Auxiliar de branqueamento nos processos de polpação de celulose e fibras. |
+| 23 | 3507.90.41 | Auxiliar de desagregação para limpeza de Parafina, Hotmelt e PVA. |
+| 24 | 3507.90.41 | Composto Biológico e Enzimático, auxiliar de processos de separação de fibras. |
+| 25 | 3507.90.41 | Utilizado para auxiliar o pré-cozimento e cozimento de |
+
+|  |  | fibras. |
+| --- | --- | --- |
+| 26 | 3507.90.41 | Utilizado para auxiliar o refino, desagregação pesada e papel tissue. |
+
+PARTE 5 TABELAS DOS PRODUTOS COM REDUÇÃO DA BASE DE CÁLCULO
+
+POR PRAZO DETERMINADO
+
+TABELA 1 MÁQUINAS, APARELHOS E EQUIPAMENTOS INDUSTRIAIS
+
+ITEM 01 DA PARTE 3 (Convênio ICMS 52/91, Anexo I)
+
+|  | ITEM |  |  | DESCRIÇÃO |  |  | NCM/SH |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 1 |  | Cabeça de poço para perfuração de poços de petróleo |  |  | 7307.19.20 |  |  |
+|  | 2 |  | Ferramentas de embutir, de estampar ou de puncionar |  |  | 8207.30.00 |  |  |
+|  | 3 |  | Brocas |  |  | 8207.19.00 |  |  |
+| 4 |  |  | CALDEIRAS DE VAPOR, SEUS APARELHOS AUXILIARES E GERADORES DE GÁS |  |  |  |  |  |
+| 4.1 |  |  | Caldeiras aquatubulares com produção de vapor superior a 45 toneladas por hora |  |  | 8402.11.00 |  |  |
+| 4.2 |  |  | Caldeiras aquatubulares com produção de vapor não superior a 45 toneladas por hora |  |  | 8402.12.00 |  |  |
+| 4.3 |  |  | Outras caldeiras para produção de vapor, incluídas as caldeiras mistas |  |  | 8402.19.00 |  |  |
+|  | 4.4 |  | Caldeiras denominadas 'de água superaquecida' |  |  | 8402.20.00 |  |  |
+| 5 |  |  | APARELHOS AUXILIARES PARA CALDEIRAS DAS POSIÇÕES 8402 |  |  |  |  |  |
+|  | 5.1 |  | Aparelhos auxiliares para caldeiras das posições 8402 |  |  | 8404.10.10 |  |  |
+|  | 5.2 |  | Condensadores para máquinas a vapor |  |  | 8404.20.00 |  |  |
+| 6 |  |  | Geradores de gás de ar (gás pobre) ou de gás de água, com ou sem depuradores; geradores de acetileno e geradores semelhantes de gás, operados a água, com ou sem depuradores |  |  | 8405.10.00 |  |  |
+|  | 7 |  | TURBINAS A VAPOR |  |  |  |  |  |
+|  | 7.1 |  | Turbinas para propulsão de embarcações |  |  | 8406.10.00 |  |  |
+|  | 7.2 |  | Outras de potência superior a 40MW |  |  | 8406.81.00 |  |  |
+|  | 7.3 |  | Outras de potência não superior a 40MW |  |  | 8406.82.00 |  |  |
+| 8 |  |  | TURBINAS HIDRÁULICAS, RODAS HIDRÁULICAS E SEUS REGULADORES |  |  |  |  |  |
+| 8.1 |  |  | Turbinas e rodas hidráulicas de potência não superior a 1.000kW |  |  | 8410.11.00 |  |  |
+| 8.2 |  |  | Turbinas e rodas hidráulicas de potência superior a 1.000kW, mas não superior a 10.000kW |  |  | 8410.12.00 |  |  |
+|  | 8.3 |  | Turbinas e rodas hidráulicas de potência superior a 10.000kW |  |  | 8410.13.00 |  |  |
+|  | 8.4 |  | Reguladores |  |  | 8410.90.00 |  |  |
+|  | 9 |  | Máquinas a vapor, de êmbolos, separadas das respectivas |  |  | 8412.80.00 |  |  |
+
+|  |  |  | caldeiras |  |
+| --- | --- | --- | --- | --- |
+|  | 10 |  | OUTRAS BOMBAS CENTRÍFUGAS |  |
+|  | 10.1 |  | Eletrobombas submersíveis | 8413.70.10 |
+| 10.2 |  |  | Bombas centrífugas, de vazão inferior ou igual a 300 litros por minuto | 8413.70.80 |
+|  | 10.3 |  | Outras bombas centrífugas | 8413.70.90 |
+|  | 11 |  | COMPRESSORES DE AR OU DE OUTROS GASES |  |
+|  | 11.1 |  | Compressores de ar de parafuso | 8414.80.12 |
+|  | 11.2 |  | Compressores de ar de lóbulos paralelos (tipo Roots) | 8414.80.13 |
+|  | 11.3 |  | Outros compressores inclusive de anel líquido | 8414.80.19 |
+|  | 11.4 |  | Compressores de gases, exceto ar, de pistão | 8414.80.31 |
+|  | 11.5 |  | Compressores de gases exceto ar, de parafuso | 8414.80.32 |
+| 11.6 |  |  | Compressores de gases exceto ar, centrífugos, de vazão máxima inferior a 22.000m3/h | 8414.80.33 |
+|  | 11.7 |  | Outros compressores centrífugos radiais | 8414.80.38 |
+|  | 11.8 |  | Outros compressores de gases, exceto ar, inclusive axiais | 8414.80.39 |
+| 12 |  |  | QUEIMADORES PARA ALIMENTAÇÃO DE FORNALHAS DE COMBUSTÍVEIS LÍQUIDOS, COMBUSTÍVEIS SÓLIDOS PULVERIZADOS OU DE GÁS; FORNALHAS AUTOMÁTICAS, INCLUÍDOS AS ANTEFORNALHAS, GRELHAS MECÂNICAS, DESCARREGADORES MECÂNICOS DE CINZAS E DISPOSITIVOS SEMELHANTES |  |
+|  | 12.1 |  | Queimadores de combustíveis líquidos | 8416.10.00 |
+|  | 12.2 |  | Outros queimadores, incluídos os mistos, de gases | 8416.20.10 |
+|  | 12.3 |  | Outros queimadores, inclusive de carvão pulverizado | 8416.20.90 |
+| 12.4 |  |  | Fornalhas automáticas, incluídas as antefornalhas, grelhas mecânicas, descarregadores mecânicos de cinzas e dispositivos semelhantes | 8416.30.00 |
+|  | 12.5 |  | Ventaneiras | 8416.90.00 |
+|  | 13 |  | FORNOS INDUSTRIAIS, NÃO ELÉTRICOS |  |
+|  | 13.1 |  | Fornos industriais para fusão de metais | 8417.10.10 |
+|  | 13.2 |  | Fornos industriais para tratamento térmico de metais | 8417.10.20 |
+|  | 13.3 |  | Outros fornos para tratamento térmico de minérios ou de metais | 8417.10.90 |
+| 13.4 |  |  | Fornos de padaria, pastelaria ou para a indústria de bolachas e biscoito | 8417.20.00 |
+|  | 13.5 |  | Fornos industriais para cerâmica | 8417.80.10 |
+|  | 13.6 |  | Fornos industriais para fusão de vidro | 8417.80.20 |
+|  | 13.7 |  | Outros fornos industriais. | 8417.80.90 |
+|  | 14 |  | MÁQUINAS PARA PRODUÇÃO DE FRIO |  |
+|  | 14.1 |  | Sorveteiras industriais | 8418.69.10 |
+| 14.2 |  |  | Máquinas de fabricar gelo em cubos ou escamas; instalações frigoríficas industriais formadas por elementos não reunidos em corpo único, nem montadas sobre base comum | 8418.69.99 |
+|  | 14.3 |  | Resfriadores de leite | 8418.69.20 |
+
+| 15 |  |  | APARELHOS E DISPOSITIVOS, MESMO AQUECIDOS ELETRICAMENTE (EXCETO OS FORNOS E OUTROS APARELHOS DA POSIÇÃO 8514), PARA TRATAMENTO DE MATÉRIAS POR MEIO DE OPERAÇÕES QUE IMPLIQUEM MUDANÇA DE TEMPERATURA, TAIS COMO AQUECIMENTO, COZIMENTO, TORREFAÇÃO, DESTILAÇÃO, RETIFICAÇÃO, ESTERILIZAÇÃO, PASTEURIZAÇÃO, ESTUFAGEM, SECAGEM, EVAPORAÇÃO, VAPORIZAÇÃO, CONDENSAÇÃO OU ARREFECIMENTO, EXCETO OS DE USO DOMÉSTICO; AQUECEDORES DE ÁGUA NÃO ELÉTRICOS, DE AQUECIMENTO INSTANTÂNEO OU DE ACUMULAÇÃO |  |
+| --- | --- | --- | --- | --- |
+|  | 15.1 |  | Secadores para madeiras, pastas de papel, papeis ou cartões | 8419.32.00 |
+|  | 15.2 |  | Outros secadores exceto para produtos agrícolas | 8419.39.00 |
+|  | 15.3 |  | Aparelhos de destilação de água | 8419.40.10 |
+| 15.4 |  |  | Aparelhos de destilação ou retificação de álcoois e outros fluídos voláteis ou de hidrocarbonetos | 8419.40.20 |
+|  | 15.5 |  | Outros aparelhos de destilação ou de retificação | 8419.40.90 |
+|  | 15.6 |  | Trocadores de calor de placas | 8419.50.10 |
+|  | 15.7 |  | Trocadores de calor tubulares metálicos | 8419.50.21 |
+|  | 15.8 |  | Trocadores de calor tubulares de grafite | 8419.50.22 |
+|  | 15.9 |  | Outros trocadores de calor tubulares | 8419.50.29 |
+|  | 15.10 |  | Outros trocadores de calor | 8419.50.90 |
+| 15.11 |  |  | Aparelhos e dispositivos para liquefação do ar ou de outros gases | 8419.60.00 |
+|  | 15.12 |  | Autoclaves | 8419.81.10 |
+| 15.13 |  |  | Outros aparelhos para preparação de bebidas quentes ou para cozimento ou aquecimento de alimentos | 8419.81.90 |
+| 15.14 |  |  | Esterilizadores de alimentos, mediante Ultra Alta Temperatura (UHT - Ultra High Temperature) por injeção direta de vapor, com capacidade superior ou igual a 6.500l/h | 8419.89.11 |
+|  | 15.15 |  | Outros esterilizadores | 8419.89.19 |
+|  | 15.16 |  | Estufas | 8419.89.20 |
+|  | 15.17 |  | Torrefadores | 8419.89.30 |
+|  | 15.18 |  | Evaporadores | 8419.89.40 |
+| 15.19 |  |  | Outros aparelhos e dispositivos para tratamento de matérias por meio de mudança de temperatura | 8419.89.99 |
+| 16 |  |  | CALANDRAS E LAMINADORES, EXCETO OS DESTINADOS AO TRATAMENTO DE METAIS OU VIDROS, E SEUS CILINDROS |  |
+|  | 16.1 |  | Calandras e laminadores para papel ou cartão | 8420.10.10 |
+|  | 16.2 |  | Outras calandras e laminadores | 8420.10.90 |
+|  | 16.3 |  | Cilindros | 8420.91.00 |
+| 17 |  |  | CENTRIFUGADORES, INCLUÍDOS OS SECADORES CENTRÍFUGOS; APARELHOS PARA FILTRAR OU DEPURAR LÍQUIDOS OU GASES |  |
+|  | 17.1 |  | Desnatadeiras com capacidade de processamento de leite | 8421.11.10 |
+
+|  |  |  | superior ou igual a 30.000 litros por hora |  |
+| --- | --- | --- | --- | --- |
+|  | 17.2 |  | Outras desnatadeiras | 8421.11.90 |
+| 17.3 |  |  | Secadores de roupa para lavanderia, exceto as do código 8421.12.10 | 8421.12.90 |
+|  | 17.4 |  | Centrifugadores para laboratórios | 8421.19.10 |
+| 17.5 |  |  | Centrifugadores para indústria açucareira; extratores centrífugos de mel | 8421.19.90 |
+|  | 17.6 |  | Aparelhos para filtrar ou depurar gases | 8421.39.90 |
+| 18 |  |  | MÁQUINAS E APARELHOS PARA LIMPAR OU SECAR GARRAFAS OU OUTROS RECIPIENTES; MÁQUINAS E APARELHOS PARA ENCHER, FECHAR, CAPSULAR OU ROTULAR GARRAFAS, CAIXAS, LATAS, SACOS OU OUTROS RECIPIENTES; MÁQUINAS E APARELHOS PARA EMPACOTAR OU EMBALAR MERCADORIAS |  |
+| 18.1 |  |  | Máquinas e aparelhos para limpar ou secar garrafas e outros recipientes | 8422.20.00 |
+| 18.2 |  |  | Máquinas e aparelhos para encher, fechar, capsular ou rotular garrafas | 8422.30.10 |
+| 18.3 |  |  | Máquinas e aparelhos para encher caixas ou sacos com pó ou grãos | 8422.30.21 |
+| 18.4 |  |  | Máquinas e aparelhos para encher e fechar embalagens confeccionadas com papel ou cartão dos códigos 4811.51.22 ou 4811.59.23, mesmo com dispositivo de rotulagem | 8422.30.22 |
+| 18.5 |  |  | Máquinas e aparelhos para encher e fechar recipientes tubulares flexíveis (bisnagas), com capacidade superior ou igual a 100 unidades por minuto | 8422.30.23 |
+| 18.6 |  |  | Máquinas e aparelhos para encher e fechar ampolas de vidro; outras máquinas e aparelhos para encher, fechar, arrolhar ou rotular caixas, latas, sacos ou outros recipientes, capsular vasos, tubos e recipientes semelhantes | 8422.30.29 |
+| 18.7 |  |  | Máquinas e aparelhos para empacotar ou embalar mercadorias horizontais, próprias para empacotamento de massas alimentícias longas (comprimento superior a 200mm) em pacotes tipo almofadas (pillow pack), com capacidade de produção superior a 100 pacotes por minuto e controlador lógico programável (CLP) | 8422.40.10 |
+| 18.8 |  |  | Máquinas e aparelhos para empacotar ou embalar mercadorias automática, para embalar tubos ou barras de metal, em atados de peso inferior ou igual a 2.000kg e comprimento inferior ou igual a 12m | 8422.40.20 |
+| 18.9 |  |  | Máquinas e aparelhos para empacotar ou embalar mercadorias de empacotar embalagens confeccionadas com papel ou cartão dos subitens 4811.51.22 ou 4811.59.23 em caixas ou bandejas de papel ou cartão dobráveis, com capacidade superior ou igual a 5.000 embalagens por hora | 8422.40.30 |
+| 18.10 |  |  | Outras máquinas e aparelhos para empacotar ou embalar mercadorias | 8422.40.90 |
+| 19 |  |  | APARELHOS E INSTRUMENTOS DE PESAGEM, INCLUÍDAS AS BÁSCULAS E BALANÇAS PARA VERIFICAR PEÇAS USINADAS |  |
+
+|  | 19.1 |  | Básculas de pesagem contínua em transportadores | 8423.20.00 |
+| --- | --- | --- | --- | --- |
+| 19.2 |  |  | Balanças ou básculas dosadoras com aparelhos periféricos, que constituam unidade funcional | 8423.30.11 |
+|  | 19.3 |  | Outros dosadores | 8423.30.19 |
+| 19.4 |  |  | Básculas de pesagem constante de grão ou líquido; outros aparelhos de pesagem constante e ensacadores | 8423.30.90 |
+| 19.5 |  |  | Aparelhos e instrumentos de pesagem de capacidade não superior a 30kg de mesa, com dispositivo registrador ou impressor de etiquetas | 8423.81.10 |
+| 19.6 |  |  | Aparelhos verificadores de excesso ou deficiência de peso em relação a um padrão; outros aparelhos e instrumentos de pesagem de capacidade não superior a 30kg | 8423.81.90 |
+| 19.7 |  |  | Aparelhos para controlar a gramatura de tecido, papel ou qualquer outro material, durante a fabricação | 8423.81.90 8423.82.00 8423.89.00 |
+| 19.8 |  |  | Balança de capacidade superior a 30kg, mas não superior a 5.000kg | 8423.82.00 |
+| 20 |  |  | APARELHOS MECÂNICOS (MESMO MANUAIS) PARA PROJETAR, DISPERSAR OU PULVERIZAR LÍQUIDOS OU PÓS; EXTINTORES, MESMO CARREGADOS; PISTOLAS AEROGRÁFICAS E APARELHOS SEMELHANTES; MÁQUINAS E APARELHOS DE JATO DE AREIA, DE JATO DE VAPOR E APARELHOS DE JATO SEMELHANTES |  |
+|  | 20.1 |  | Pistolas aerográficas e aparelhos semelhantes | 8424.20.00 |
+| 20.2 |  |  | Máquinas e aparelhos de desobstrução de tubulação por jato de água (NR dada pelo Dec. 24379/19 – efeitos a partir de 1º.10.19 – Conv. ICMS 129/19) Redação Original: Máquinas e aparelhos de desobstrução de tubulação ou de limpeza, por jato de água | 8424.30.10 8424.30.10 |
+|  | 20.3 |  | Máquinas e aparelhos de jato de areia | 8424.30.20 |
+| 20.4 |  |  | Perfuradoras por jato de água com pressão de trabalho máxima superior ou igual a 10MPa | 8424.30.30 |
+| 20.5 |  |  | Outras máquinas e aparelhos de jato de areia, de jato de vapor ou qualquer outro abrasivo e aparelhos de jato semelhantes | 8424.30.90 |
+| 20.6 |  |  | Pulverizadores (Sprinklers) para equipamentos automáticos de combate a incêndio; outros aparelhos de pulverização | 8424.89.90 |
+| 21 |  |  | TALHAS, CADERNAIS E MOITÕES; GUINCHOS E CABRESTANTES; MACACOS |  |
+|  | 21.1 |  | Talhas, cadernais e moitões de motor elétrico | 8425.11.00 |
+|  | 21.2 |  | Talhas, cadernais e moitões, manuais | 8425.19.10 |
+|  | 21.3 |  | Outras talhas, cadernais e moitões | 8425.19.90 |
+| 21.4 |  |  | Guinchos e cabrestantes de motor elétrico com capacidade inferior ou igual a 100 toneladas | 8425.31.10 |
+|  | 21.5 |  | Outros guinchos e cabrestantes de motor elétrico | 8425.31.90 |
+| 21.6 |  |  | Outros guinchos e cabrestantes com capacidade inferior ou igual a 100 toneladas | 8425.39.10 |
+|  | 21.7 |  | Outros guinchos e cabrestantes | 8425.39.90 |
+
+| 22 |  |  | CÁBREAS; GUINDASTES, INCLUÍDOS OS DE CABO; PONTES ROLANTES, PÓRTICOS DE DESCARGA OU DE MOVIMENTAÇÃO, PONTES-GUINDASTES, CARROS- PÓRTICOS E CARROS-GUINDASTES |  |
+| --- | --- | --- | --- | --- |
+|  | 22.1 |  | Pontes e vigas, rolantes, de suportes fixos | 8426.11.00 |
+|  | 22.2 |  | Guindastes de torre | 8426.20.00 |
+|  | 22.3 |  | Guindastes de pórtico | 8426.30.00 |
+|  | 22.4 |  | Outros guindastes | 8426.99.00 |
+|  | 23 |  | Empilhadeiras mecânicas de volumes, de ação descontínua | 8427.90.00 |
+| 24 |  |  | OUTRAS MÁQUINAS E APARELHOS DE ELEVAÇÃO, DE CARGA, DE DESCARGA OU DE MOVIMENTAÇÃO (POR EXEMPLO, ELEVADORES, ESCADAS ROLANTES, TRANSPORTADORES, TELEFÉRICOS) |  |
+|  | 24.1 |  | Elevadores de carga de uso industrial e monta-cargas | 8428.10.00 |
+| 24.2 |  |  | Transportadores tubulares (transvasadores) móveis, acionados com motor de potência superior a 90kW (120HP) | 8428.20.10 |
+|  | 24.3 |  | Outros aparelhos elevadores ou transportadores, pneumáticos | 8428.20.90 |
+| 24.4 |  |  | Outros aparelhos elevadores ou transportadores, de ação contínua, para mercadorias, especialmente concebidos para uso subterrâneo | 8428.31.00 |
+| 24.5 |  |  | Outros aparelhos elevadores ou transportadores, de ação contínua, para mercadorias de caçamba | 8428.32.00 |
+| 24.6 |  |  | Outros aparelhos elevadores ou transportadores, de ação contínua, para mercadorias de tira ou correia | 8428.33.00 |
+| 24.7 |  |  | Outros aparelhos elevadores ou transportadores, de ação contínua, para mercadorias de correntes | 8428.39.10 |
+| 24.8 |  |  | Outros aparelhos elevadores ou transportadores, de ação contínua, para mercadorias de rolos motores | 8428.39.20 |
+| 24.9 |  |  | Outros aparelhos elevadores ou transportadores, de ação contínua, para mercadorias de pinças laterais, do tipo dos utilizados para o transporte de jornais | 8428.39.30 |
+| 24.10 |  |  | Outros aparelhos elevadores ou transportadores, de ação contínua, para mercadorias | 8428.39.90 |
+| 25 |  |  | MÁQUINAS E APARELHOS PARA A INDÚSTRIA DE LATICÍNIOS |  |
+|  | 25.1 |  | Aparelhos homogeneizadores de leite | 8434.20.10 |
+|  | 25.2 |  | Outras máquinas para tratamento de leite | 8434.20.90 |
+| 26 |  |  | Máquinas e aparelhos para prensar, esmagar e máquinas e aparelhos semelhantes, para fabricação de vinho, sidra, sucos de frutas ou bebidas semelhantes | 8435.10.00 |
+| 27 |  |  | MÁQUINAS PARA LIMPEZA, SELEÇÃO OU PENEIRAÇÃO DE GRÃOS OU DE PRODUTOS HORTÍCOLAS SECOS; MÁQUINAS E APARELHOS PARA A INDÚSTRIA DE MOAGEM OU TRATAMENTO DE CEREAIS OU DE PRODUTOS HORTÍCOLAS SECOS, EXCETO DOS TIPOS UTILIZADOS EM FAZENDAS |  |
+| 27.1 |  |  | Máquinas para limpeza, seleção ou peneiração de grãos ou de produtos hortícolas secos | 8437.10.00 |
+
+|  | 27.2 |  | Máquinas para trituração, esmagamento ou moagem de grãos | 8437.80.10 |
+| --- | --- | --- | --- | --- |
+| 27.3 |  |  | Máquinas para seleção e separação das farinhas e de outros produtos da moagem dos grãos | 8437.80.90 |
+| 28 |  |  | MÁQUINAS E APARELHOS NÃO ESPECIFICADOS NEM COMPREENDIDOS EM OUTRAS POSIÇÕES DO CAPÍTULO 84, PARA PREPARAÇÃO OU FABRICAÇÃO INDUSTRIAL DE ALIMENTOS OU DE BEBIDAS, EXCETO AS MÁQUINAS E APARELHOS PARA EXTRAÇÃO OU PREPARAÇÃO DE ÓLEOS OU GORDURAS VEGETAIS FIXOS OU DE ÓLEOS OU GORDURAS ANIMAIS |  |
+| 28.1 |  |  | Máquinas e aparelhos para as indústrias de panificação, pastelaria, bolachas e biscoitos e de massas alimentícias | 8438.10.00 |
+| 28.2 |  |  | Para fabricar bombons de chocolate por moldagem, de capacidade de produção superior ou igual a 150kg/h | 8438.20.11 |
+|  | 28.3 |  | Outras máquinas e aparelhos para as indústrias de confeitaria | 8438.20.19 |
+| 28.4 |  |  | Outras máquinas e aparelhos para as indústrias de cacau e de chocolate | 8438.20.90 |
+| 28.5 |  |  | Máquinas e aparelhos para a indústria de açúcar para extração de caldo de cana-de-açúcar; para o tratamento dos caldos ou sucos açucarados e para a refinação de açúcar | 8438.30.00 |
+|  | 28.6 |  | Máquinas e aparelhos para a indústria cervejeira | 8438.40.00 |
+|  | 28.7 |  | Máquinas e aparelhos para a preparação de carnes | 8438.50.00 |
+| 28.8 |  |  | Máquinas e aparelhos para preparação de frutas ou de produtos hortícolas | 8438.60.00 |
+| 28.9 |  |  | Máquinas e aparelhos para a preparação de peixes, moluscos e crustáceos | 8438.80.20 8438.80.90 |
+| 29 |  |  | MÁQUINAS E APARELHOS PARA FABRICAÇÃO DE PASTA DE MATÉRIAS FIBROSAS CELULÓSICAS OU PARA FABRICAÇÃO OU ACABAMENTO DE PAPEL OU CARTÃO |  |
+| 29.1 |  |  | Máquinas para a fabricação de pasta de matérias fibrosas celulósicas para tratamento preliminar das matérias primas | 8439.10.10 |
+|  | 29.2 |  | Classificadoras e classificadoras-depuradoras de pasta | 8439.10.20 |
+|  | 29.3 |  | Refinadoras | 8439.10.30 |
+| 29.4 |  |  | Outras máquinas e aparelhos para fabricação de pasta de matérias fibrosas celulósicas | 8439.10.90 |
+|  | 29.5 |  | Máquinas e aparelhos para fabricação de papel ou cartão | 8439.20.00 |
+|  | 29.6 |  | Bobinadoras-esticadoras | 8439.30.10 |
+|  | 29.7 |  | Máquinas para impregnar | 8439.30.20 |
+|  | 29.8 |  | Máquinas para ondular papel ou cartão | 8439.30.30 |
+| 29.9 |  |  | Outras máquinas e aparelhos para acabamento de papel ou cartão | 8439.30.90 |
+| 29.10 |  |  | Máquinas de costurar (coser) cadernos | 8440.10.11 8440.10.19 |
+| 29.11 |  |  | Máquinas para fabricar capas de papelão, com dispositivo de colagem e capacidade de produção superior a 60 unidades por | 8440.10.20 |
+
+|  |  |  | minuto |  |
+| --- | --- | --- | --- | --- |
+|  | 29.12 |  | Outras máquinas e aparelhos para brochura ou encadernação | 8440.10.90 |
+| 30 |  |  | OUTRAS MÁQUINAS E APARELHOS PARA O TRABALHO DA PASTA DE PAPEL, DO PAPEL OU CARTÃO, INCLUÍDAS AS CORTADEIRAS DE TODOS OS TIPOS |  |
+| 30.1 |  |  | Cortadeiras bobinadoras com velocidade de bobinado superior a 2.000m/min | 8441.10.10 |
+|  | 30.2 |  | Outras cortadeiras | 8441.10.90 |
+| 30.3 |  |  | Máquinas para fabricação de sacos de quaisquer dimensões ou de envelopes | 8441.20.00 |
+|  | 30.4 |  | Máquinas de dobrar e colar, para fabricação de caixas | 8441.30.10 |
+| 30.5 |  |  | Outras máquinas para fabricação de caixas, tubos, tambores ou recipientes semelhantes por qualquer processo, exceto moldagem | 8441.30.90 |
+| 30.6 |  |  | Máquinas de moldar artigos de pasta de papel, papel ou de cartão | 8441.40.00 |
+| 30.7 |  |  | Máquinas de perfurar, picotar e serrilhar linhas de corte; máquinas especiais de grampear caixas e artefatos semelhantes | 8441.80.00 |
+| 31 |  |  | MÁQUINAS, APARELHOS E EQUIPAMENTOS (EXCETO AS MÁQUINAS-FERRAMENTAS DAS POSIÇÕES 8456 A 8465), PARA PREPARAÇÃO OU FABRICAÇÃO DE CLICHÊS, BLOCOS, CILINDROS OU OUTROS ELEMENTOS DE IMPRESSÃO; CLICHÊS, BLOCOS, CILINDROS OU OUTROS ELEMENTOS DE IMPRESSÃO; PEDRAS LITOGRÁFICAS, BLOCOS, PLACAS E CILINDROS, PREPARADOS PARA IMPRESSÃO (POR EXEMPLO, APLAINADOS, GRANULADOS OU POLIDOS) |  |
+|  | 31.1 |  | Máquinas de compor por processo fotográfico | 8442.30.10 |
+| 31.2 |  |  | Máquinas e aparelhos de compor caracteres tipográficos por outros processos, mesmo com dispositivo de fundir | 8442.30.20 |
+| 32 |  |  | MÁQUINAS E APARELHOS DE IMPRESSÃO POR MEIO DE BLOCOS, CILINDROS E OUTROS ELEMENTOS DE IMPRESSÃO DA POSIÇÃO 8442; OUTRAS IMPRESSORAS, MÁQUINAS COPIADORAS E TELECOPIADORES (FAX), MESMO COMBINADOS ENTRE SI; PARTES E ACESSÓRIOS |  |
+| 32.1 |  |  | Máquinas e aparelhos de impressão, por ofsete, alimentados por bobinas, para impressão multicolor de jornais, de largura superior ou igual a 900mm, com unidades de impressão em configuração torre e dispositivos automáticos de emendar bobinas | 8443.11.10 |
+| 32.2 |  |  | Outras máquinas e aparelhos de impressão, por ofsete, alimentados por bobinas | 8443.11.90 |
+| 32.3 |  |  | Máquinas e aparelhos de impressão, por ofsete, dos tipos utilizados em escritórios, alimentados por folhas de formato não superior a 22cm x 36cm, quando não dobradas | 8443.12.00 |
+| 32.4 |  |  | Máquinas e aparelhos para impressão multicolor de recipientes de matérias plásticas, cilíndricos, cônicos ou de faces planas | 8443.13.10 |
+
+| 32.5 |  |  | Outras máquinas e aparelhos de impressão, por ofsete, alimentados por folhas de formato inferior ou igual a 37,5cm x 51cm, com velocidade de impressão superior ou igual a 12.000 folhas por hora | 8443.13.21 |
+| --- | --- | --- | --- | --- |
+| 32.6 |  |  | Outros alimentados por folhas de formato inferior ou igual a 37,5cm x 51cm | 8443.13.29 |
+|  | 32.7 |  | Outras máquinas e aparelhos de impressão, por ofsete | 8443.13.90 |
+| 32.8 |  |  | Máquinas e aparelhos de impressão, tipográficos, alimentados por bobinas, exceto máquinas e aparelhos flexográficos | 8443.14.00 |
+| 32.9 |  |  | Máquinas e aparelhos de impressão, tipográficos, não alimentados por bobinas, exceto máquinas e aparelhos flexográficos | 8443.15.00 |
+|  | 32.10 |  | Máquinas e aparelhos de impressão, flexográficos | 8443.16.00 |
+|  | 32.11 |  | Máquinas rotativas para heliogravura | 8443.17.10 |
+|  | 32.12 |  | Outras máquinas e aparelhos de impressão, heliográficos | 8443.17.90 |
+| 32.13 |  |  | Máquinas rotativas para rotogravura; outras máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 8442 | 8443.19.90 |
+|  | 32.14 |  | Dobradoras | 8443.91.91 |
+|  | 32.15 |  | Numeradores automáticos | 8443.91.92 |
+| 32.16 |  |  | Outros acessórios de máquinas e aparelhos de impressão que operem por meio de blocos, cilindros e outros elementos de impressão da posição 8442 | 8443.91.99 |
+|  | 32.17 |  | Máquinas de impressão por jato de tinta, de uso industrial | 8443.39.10 |
+| 33 |  |  | MÁQUINAS PARA EXTRUDAR, ESTIRAR, TEXTURIZAR OU CORTAR MATÉRIAS TÊXTEIS SINTÉTICAS OU ARTIFICIAIS |  |
+|  | 33.1 |  | Máquinas e aparelhos para extrudar | 8444.00.10 |
+|  | 33.2 |  | Máquinas e aparelhos para corte ou ruptura de fibras | 8444.00.20 |
+| 33.3 |  |  | Outras máquinas para extrudar, estirar, texturizar ou cortar matérias têxteis sintéticas ou artificiais | 8444.00.90 |
+| 34 |  |  | MÁQUINAS PARA PREPARAÇÃO DE MATÉRIAS TÊXTEIS; MÁQUINAS PARA FIAÇÃO, DOBRAGEM OU TORÇÃO, DE MATÉRIAS TÊXTEIS E OUTRAS MÁQUINAS E APARELHOS PARA FABRICAÇÃO DE FIOS TÊXTEIS; MÁQUINAS DE BOBINAR (INCLUÍDAS AS BOBINADEIRAS DE TRAMA) OU DE DOBAR MATÉRIAS TÊXTEIS E MÁQUINAS PARA PREPARAÇÃO DE FIOS TÊXTEIS PARA SUA UTILIZAÇÃO NAS MÁQUINAS DAS POSIÇÕES 8446 OU 8447 |  |
+|  | 34.1 |  | Cardas para lã | 8445.11.10 |
+|  | 34.2 |  | Cardas para fibras do Capítulo 53 | 8445.11.20 |
+|  | 34.3 |  | Outras cardas | 8445.11.90 |
+|  | 34.4 |  | Penteadoras | 8445.12.00 |
+|  | 34.5 |  | Bancas de estiramento (bancas de fusos) | 8445.13.00 |
+|  | 34.6 |  | Máquinas para a preparação da seda | 8445.19.10 |
+
+| 34.7 |  |  | Máquinas para recuperação de cordas, fios, trapos ou qualquer outro desperdício, transformando-os em fibras adequadas para cardagem | 8445.19.21 |
+| --- | --- | --- | --- | --- |
+|  | 34.8 |  | Descaroçadeiras e deslintadeiras de algodão | 8445.19.22 |
+| 34.9 |  |  | Máquinas para desengordurar, lavar, alvejar ou tingir fibras têxteis em massa ou rama | 8445.19.23 |
+|  | 34.10 |  | Abridoras de fibras de lã | 8445.19.24 |
+|  | 34.11 |  | Abridoras de fibras do Capítulo 53 | 8445.19.25 |
+|  | 34.12 |  | Máquinas de carbonizar a lã | 8445.19.26 |
+|  | 34.13 |  | Máquinas para estirar a lã | 8445.19.27 |
+| 34.14 |  |  | Batedores e abridores-batedores; abridores de fardos e carregadores automáticos; outras máquinas para a preparação de outras matérias têxteis | 8445.19.29 |
+|  | 34.15 |  | Máquinas para fiação de matérias têxteis | 8445.20.00 |
+|  | 34.16 |  | Retorcedeiras | 8445.30.10 |
+| 34.17 |  |  | Máquinas para fabricação de barbantes, cordões e semelhantes; outras máquinas para dobragem ou torção, de matérias têxteis | 8445.30.90 |
+|  | 34.18 |  | Bobinadeiras automáticas de trama | 8445.40.11 |
+|  | 34.19 |  | Bobinadeiras automáticas para fios elastanos | 8445.40.12 |
+|  | 34.20 |  | Outras bobinadeiras automáticas, com atador automático | 8445.40.18 |
+|  | 34.21 |  | Outras bobinadeiras automáticas | 8445.40.19 |
+| 34.22 |  |  | Bobinadoras não automáticas com velocidade de bobinado superior ou igual a 4.000m/min | 8445.40.21 |
+|  | 34.23 |  | Outras bobinadeiras não automáticas | 8445.40.29 |
+| 34.24 |  |  | Meadeiras com controle de comprimento ou peso e atador automático | 8445.40.31 |
+|  | 34.25 |  | Outras meadeiras | 8445.40.39 |
+|  | 34.26 |  | Noveleiras automáticas | 8445.40.40 |
+| 34.27 |  |  | Outras máquinas de bobinar (incluídas as bobinadeiras de trama) ou de dobrar matérias têxteis | 8445.40.90 |
+|  | 34.28 |  | Urdideiras | 8445.90.10 |
+|  | 34.29 |  | Passadeiras para liço e pente | 8445.90.20 |
+|  | 34.30 |  | Máquinas automáticas para atar urdiduras | 8445.90.30 |
+|  | 34.31 |  | Máquinas automáticas para colocar lamela | 8445.90.40 |
+| 34.32 |  |  | Engomadeiras de fio; outras máquinas para preparação de matérias têxteis | 8445.90.90 |
+|  | 35 |  | TEARES PARA TECIDOS |  |
+| 35.1 |  |  | Teares para tecidos de largura não superior a 30cm, com mecanismo ‘Jacquard’ | 8446.10.10 |
+|  | 35.2 |  | Outros teares para tecidos de largura não superior a 30cm | 8446.10.90 |
+| 35.3 |  |  | Teares para tecidos de largura superior a 30cm, de lançadeiras, a motor | 8446.21.00 |
+| 35.4 |  |  | Outros teares para tecidos de largura superior a 30cm, de lançadeiras | 8446.29.00 |
+|  | 35.5 |  | Teares para tecidos de largura superior a 30cm, sem | 8446.30.10 |
+
+|  |  |  | lançadeiras, a jato de ar |  |
+| --- | --- | --- | --- | --- |
+| 35.6 |  |  | Teares para tecidos de largura superior a 30cm, sem lançadeiras, a jato de água | 8446.30.20 |
+| 35.7 |  |  | Teares para tecidos de largura superior a 30cm, sem lançadeiras, de projétil | 8446.30.30 |
+| 35.8 |  |  | Teares para tecidos de largura superior a 30cm, sem lançadeiras, de pinças | 8446.30.40 |
+| 35.9 |  |  | Outros teares para tecidos de largura superior a 30cm, sem lançadeiras | 8446.30.90 |
+| 36 |  |  | TEARES PARA FABRICAR MALHAS, MÁQUINAS DE COSTURA POR ENTRELAÇAMENTO (COUTURE- TRICOTAGE), MÁQUINAS PARA FABRICAR GUIPURAS, TULES, RENDAS, BORDADOS, PASSAMANARIAS, GALÕES OU REDES; MÁQUINAS PARA INSERIR TUFOS |  |
+| 36.1 |  |  | Teares circulares para malhas com cilindro de diâmetro não superior a 165mm | 8447.11.00 |
+| 36.2 |  |  | Teares circulares para malhas com cilindro de diâmetro superior a 165mm | 8447.12.00 |
+| 36.3 |  |  | Teares retilíneos para malhas; máquinas de costura por entrelaçamento (couture-tricotage), motorizados, para fabricação de malhas de urdidura | 8447.20.21 |
+| 36.4 |  |  | Outros teares motorizados; máquinas tipo Cotton e semelhantes, para fabricação de meias, funcionando com agulha de flape; máquinas para fabricação de Jersey e semelhantes, funcionando com agulha de flape; máquinas dos tipos Raschell, milanês ou outro, para fabricação de tecido de malha indesmalhável | 8447.20.29 |
+|  | 36.5 |  | Máquinas de costura por entrelaçamento (couture-tricotage) | 8447.20.30 |
+| 36.6 |  |  | Máquinas retilíneas para fabricação de cortinados, filet, filó e rede | 8447.90.10 |
+|  | 36.7 |  | Máquinas automáticas para bordado | 8447.90.20 |
+|  | 36.8 |  | Outros teares para fabricar malhas | 8447.90.90 |
+| 37 |  |  | MÁQUINAS E APARELHOS AUXILIARES PARA AS MÁQUINAS DAS POSIÇÕES 8444, 8445, 8446 OU 8447 (POR EXEMPLO, RATIERAS (TEARES MAQUINETAS), MECANISMOS JACQUARD, QUEBRA-URDIDURAS E QUEBRA-TRAMAS, MECANISMOS TROCA- LANÇADEIRAS); PARTES E ACESSÓRIOS RECONHECÍVEIS COMO EXCLUSIVA OU PRINCIPALMENTE DESTINADOS ÀS MÁQUINAS DA PRESENTE POSIÇÃO OU DAS POSIÇÕES 8444, 8445, 8446 OU 8447 (POR EXEMPLO, FUSOS, ALETAS, GUARNIÇÕES DE CARDAS, PENTES, BARRAS, FIEIRAS, LANÇADEIRAS, LIÇOS E QUADROS DE LIÇOS, AGULHAS, PLATINAS, GANCHOS) |  |
+|  | 37.1 |  | Ratieras (maquinetas) para liços | 8448.11.10 |
+|  | 37.2 |  | Mecanismos Jacquard | 8448.11.20 |
+| 37.3 |  |  | Outras ratieras e mecanismos Jacquard; redutores, perfuradores e copiadores de cartões; máquinas para enlaçar cartões após perfuração | 8448.11.90 |
+
+| 37.4 |  |  | Outras máquinas e aparelhos auxiliares para as máquinas das posições 8444, 8445, 8446 ou 8447; mecanismos troca- lançadeiras; mecanismos troca-espulas; máquinas automáticas de atar fios | 8448.19.00 |
+| --- | --- | --- | --- | --- |
+| 38 |  |  | MÁQUINAS E APARELHOS PARA FABRICAÇÃO OU ACABAMENTO DE FELTRO OU DE FALSOS TECIDOS, EM PEÇA OU EM FORMAS DETERMINADAS, INCLUÍDAS AS MÁQUINAS E APARELHOS PARA FABRICAÇÃO DE CHAPEUS DE FELTRO; FORMAS PARA CHAPELARIA |  |
+|  | 38.1 |  | Máquinas e aparelhos para fabricação ou acabamento de feltro | 8449.00.10 |
+|  | 38.2 |  | Máquinas e aparelhos para fabricação de falsos tecidos | 8449.00.20 |
+| 38.3 |  |  | Outras máquinas e aparelhos para fabricação de chapeus de feltro | 8449.00.80 |
+| 39 |  |  | MÁQUINAS DE LAVAR ROUPA, MESMO COM DISPOSITIVOS DE SECAGEM |  |
+| 39.1 |  |  | Máquinas de capacidade superior a 10kg, em peso de roupa seca, túneis contínuos | 8450.20.10 |
+| 39.2 |  |  | Outras máquinas de lavar de capacidade superior a 20 kg, em peso de roupa seca de uso não doméstico | 8450.20.90 |
+| 40 |  |  | MÁQUINAS E APARELHOS (EXCETO AS MÁQUINAS DA POSIÇÃO 8450) PARA LAVAR, LIMPAR, ESPREMER, SECAR, PASSAR, PRENSAR (INCLUÍDAS AS PRENSAS FIXADORAS), BRANQUEAR, TINGIR, PARA APRESTO E ACABAMENTO, PARA REVESTIR OU IMPREGNAR FIOS, TECIDOS OU OBRAS DE MATÉRIAS TÊXTEIS E MÁQUINAS PARA REVESTIR TECIDOS-BASE OU OUTROS SUPORTES UTILIZADOS NA FABRICAÇÃO DE REVESTIMENTOS PARA PAVIMENTOS (PISOS), TAIS COMO LINÓLEO; MÁQUINAS PARA ENROLAR, DESENROLAR, DOBRAR, CORTAR OU DENTEAR TECIDOS |  |
+| 40.1 |  |  | Máquina para lavar a seco; máquinas industriais para lavar a seco | 8451.10.00 |
+| 40.2 |  |  | Outras máquinas de secar que funcionem por meio de ondas eletromagnéticas (microondas), cuja produção seja superior ou igual a 120kg/h de produto seco | 8451.29.10 |
+| 40.3 |  |  | Outras máquinas de secar, com capacidade superior a 15 Kg, de uso não doméstico | 8451.29.90 |
+| 40.4 |  |  | Máquinas e prensas para passar, incluídas as prensas fixadoras, automáticas | 8451.30.10 |
+|  | 40.5 |  | Prensas para passar de peso inferior ou igual a 14kg | 8451.30.91 |
+|  | 40.6 |  | Outras máquinas e prensas para passar | 8451.30.99 |
+| 40.7 |  |  | Máquinas para lavar, com capacidade superior a 15 kg, de uso não doméstico | 8451.40.10 |
+| 40.8 |  |  | Máquina para tingir tecidos em rolos; para tingir por pressão estática, com molinete (rotor de pás), jato de água (jet) ou combinada | 8451.40.21 |
+|  | 40.9 |  | Outras máquinas para tingir ou branquear fios ou tecidos | 8451.40.29 |
+
+|  | 40.10 |  | Outras máquinas lavar, branquear ou tingir | 8451.40.90 |
+| --- | --- | --- | --- | --- |
+|  | 40.11 |  | Máquinas para inspecionar tecidos | 8451.50.10 |
+|  | 40.12 |  | Máquinas automáticas, para enfestar ou cortar | 8451.50.20 |
+| 40.13 |  |  | Outras máquinas para enrolar, desenrolar, dobrar, cortar ou dentear tecidos | 8451.50.90 |
+| 40.14 |  |  | Máquinas de mercerizar fios; máquinas de mercerizar tecidos; máquinas de carbonizar ou chamuscar fio ou tecido; alargadoras ou ramas; tosadouras; outras máquinas e aparelhos | 8451.80.00 |
+| 41 |  |  | MÁQUINAS DE COSTURA, EXCETO AS DE COSTURAR CADERNOS DA POSIÇÃO 8440; MÓVEIS, BASES E TAMPAS, PRÓPRIOS PARA MÁQUINAS DE COSTURA; AGULHAS PARA MÁQUINAS DE COSTURA |  |
+|  | 41.1 |  | Unidades automáticas para costurar couros ou peles | 8452.21.10 |
+|  | 41.2 |  | Unidades automáticas para costurar tecidos | 8452.21.20 |
+|  | 41.3 |  | Outras máquinas de costura | 8452.21.90 |
+|  | 41.4 |  | Outras máquinas para costurar couro ou pele e seus artigos | 8452.29.10 |
+|  | 41.5 |  | Remalhadeiras | 8452.29.21 |
+|  | 41.6 |  | Máquinas para casear | 8452.29.22 |
+|  | 41.7 |  | Máquinas tipo zigue-zague para inserir elástico | 8452.29.23 |
+|  | 41.8 |  | Outras máquinas de costurar tecidos | 8452.29.29 |
+|  | 41.9 |  | Máquinas de costura reta | 8452.29.24 |
+|  | 41.10 |  | Galoneiras | 8452.29.25 |
+| 42.1 |  |  | Máquinas para dividir couros com largura útil inferior ou igual a 3.000mm, com lâmina sem fim, com controle eletrônico programável | 8453.10.10 |
+| 42.2 |  |  | Máquinas e aparelhos para preparar, curtir ou trabalhar couros ou peles; máquinas e aparelhos para amaciar, bufiar, escovar, granear, lixar, lustrar, ou rebaixar couro ou pele; máquinas e aparelhos para descarnar, dividir, estirar, pelar ou purgar couro ou pele; máquinas e aparelhos para cilindrar, enxugar ou prensar couro ou pele | 8453.10.90 |
+|  | 42.3 |  | Máquinas e aparelhos para fabricar ou consertar calçados | 8453.20.00 |
+| 42.4 |  |  | Outras máquinas e aparelhos para preparar, curtir ou trabalhar couros ou peles, ou para fabricar ou consertar calçado e outras obras de couro ou de pele, exceto máquinas de costura | 8453.80.00 |
+| 43 |  |  | CONVERSORES, CADINHOS OU COLHERES DE FUNDIÇÃO, LINGOTEIRAS E MÁQUINAS DE VAZAR (MOLDAR), PARA METALURGIA, ACIARIA OU FUNDIÇÃO |  |
+|  | 43.1 |  | Conversores | 8454.10.00 |
+|  | 43.2 |  | Lingoteiras | 8454.20.10 |
+|  | 43.3 |  | Colheres de fundição | 8454.20.90 |
+|  | 43.4 |  | Máquinas de vazar sob pressão | 8454.30.10 |
+|  | 43.5 |  | Máquinas de moldar por centrifugação | 8454.30.20 |
+|  | 43.6 |  | Outras máquinas de vazar (moldar) | 8454.30.90 |
+|  | 43.7 |  | Agitador eletrônico de aço líquido (stirring) | 8454.90.10 |
+
+|  | 43.8 |  | Impulsionador de tarugos com rolos acionados | 8454.90.90 |
+| --- | --- | --- | --- | --- |
+|  | 44 |  | LAMINADORES DE METAIS E SEUS CILINDROS |  |
+|  | 44.1 |  | Laminadores de tubos | 8455.10.00 |
+| 44.2 |  |  | Laminadores a quente e laminadores a quente e a frio de cilindros lisos | 8455.21.10 |
+| 44.3 |  |  | Outros laminadores a quente e laminadores a quente e a frio, para chapas, para fios | 8455.21.90 |
+|  | 44.4 |  | Laminadores a frio de cilindros lisos | 8455.22.10 |
+|  | 44.5 |  | Outros laminadores a frio, para chapa, para fios | 8455.22.90 |
+| 44.6 |  |  | Cilindros de laminadores fundidos, de aço ou ferro fundido nodular | 8455.30.10 |
+| 44.7 |  |  | Cilindros de laminadores forjados, de aço de corte rápido, com um teor, em peso, de carbono superior ou igual a 0,80% e inferior ou igual a 0,90%, de cromo superior ou igual a 3,50% e inferior ou igual a 4%, de vanádio superior ou igual a 1,60% e inferior ou igual a 2,30%, de molibdênio inferior ou igual a 8,50% e de tungstênio inferior ou igual a 7% | 8455.30.20 |
+|  | 44.8 |  | Outros cilindros laminadores | 8455.30.90 |
+| 44.9 |  |  | Outras partes de laminadores de metais e seus cilindros; guias roletadas para laminação de redondos, perfis e multi slit; tesoura corte frio com embreagem ou acionamento por corrente contínua para corte de laminados; bobinadeira laving head para bitolas de diâmetro 5,50 a 25 mm; enroladeira/bobinadeira recoiller para bitolas de diâmetro 20 a 50mm | 8455.90.00 |
+| 45 |  |  | MÁQUINAS-FERRAMENTAS QUE TRABALHEM POR ELIMINAÇÃO DE QUALQUER MATÉRIA, OPERANDO POR LASER OU POR OUTRO FEIXE DE LUZ OU DE FÓTONS, POR ULTRA-SOM, POR ELETROEROSÃO, POR PROCESSOS ELETROQUÍMICOS, POR FEIXES DE ELÉTRONS, POR FEIXES IÔNICOS OU POR JATO DE PLASMA |  |
+| 45.1 |  |  | Máquinas-ferramentas de comando numérico para texturizar superfícies cilíndricas | 8456.30.11 |
+|  | 45.2 |  | Outras máquinas-ferramentas de comando numérico | 8456.30.19 |
+|  | 45.3 |  | Outras máquinas-ferramentas operando por eletroerosão | 8456.30.90 |
+| 46 |  |  | CENTROS DE USINAGEM, MÁQUINAS DE SISTEMA MONOSTÁTICO (SINGLE STATION) E MÁQUINAS DE ESTAÇÕES MÚLTIPLAS, PARA TRABALHAR METAIS |  |
+|  | 46.1 |  | Centros de usinagem | 8457.10.00 |
+| 46.2 |  |  | Máquinas de sistema monostático (single station), de comando numérico | 8457.20.10 |
+|  | 46.3 |  | Outras máquinas de sistema monostático (single station) | 8457.20.90 |
+|  | 46.4 |  | Máquinas de estações múltiplas, de comando numérico | 8457.30.10 |
+|  | 46.5 |  | Outras máquinas de estações múltiplas | 8457.30.90 |
+| 47 |  |  | TORNOS (INCLUÍDOS OS CENTROS DE TORNEAMENTO) PARA METAIS |  |
+|  | 47.1 |  | Tornos horizontais, de comando numérico, revólver | 8458.11.10 |
+|  | 47.2 |  | Outros tornos horizontais, de comando numérico, de 6 ou mais | 8458.11.91 |
+
+|  |  |  | fusos porta-peças |  |
+| --- | --- | --- | --- | --- |
+|  | 47.3 |  | Outros tornos horizontais, de comando numérico | 8458.11.99 |
+|  | 47.4 |  | Outros tornos horizontais de revólver | 8458.19.10 |
+|  | 47.5 |  | Outros tornos horizontais | 8458.19.90 |
+|  | 47.6 |  | Outros tornos de comando numérico | 8458.91.00 |
+|  | 47.7 |  | Outros tornos | 8458.99.00 |
+| 48 |  |  | MÁQUINAS-FERRAMENTAS (INCLUÍDAS AS UNIDADES COM CABEÇA DESLIZANTE) PARA FURAR, MANDRILAR, FRESAR OU ROSCAR INTERIOR E EXTERIORMENTE METAIS, POR ELIMINAÇÃO DE MATÉRIA, EXCETO OS TORNOS (INCLUÍDOS OS CENTROS DE TORNEAMENTO) DA POSIÇÃO 8458 |  |
+|  | 48.1 |  | Unidades com cabeça deslizante | 8459.10.00 |
+|  | 48.2 |  | Outras máquinas para furar de comando numérico, radiais | 8459.21.10 |
+| 48.3 |  |  | Outras máquinas para furar de comando numérico de mais de um cabeçote mono ou multifuso | 8459.21.91 |
+|  | 48.4 |  | Outras máquinas para furar de comando numérico | 8459.21.99 |
+|  | 48.5 |  | Outras máquinas de furar | 8459.29.00 |
+|  | 48.6 |  | Outras mandriladoras-fresadoras, de comando numérico | 8459.31.00 |
+|  | 48.7 |  | Outras mandriladoras-fresadoras | 8459.39.00 |
+|  | 48.8 |  | Outras máquinas para mandrilar | 8459.40.00 |
+|  | 48.9 |  | Máquinas para fresar, de console, de comando numérico | 8459.51.00 |
+|  | 48.10 |  | Outras máquinas para fresar, de console | 8459.59.00 |
+|  | 48.11 |  | Outras máquinas para fresar, de comando numérico | 8459.61.00 |
+|  | 48.12 |  | Outras máquinas para fresar | 8459.69.00 |
+|  | 48.13 |  | Outras máquinas para roscar interior ou exteriormente | 8459.70.00 |
+| 49. |  |  | MÁQUINAS-FERRAMENTAS PARA REBARBAR, AFIAR, AMOLAR, RETIFICAR, BRUNIR, POLIR OU REALIZAR OUTRAS OPERAÇÕES DE ACABAMENTO EM METAIS OU CERAMAIS (CERMETS) POR MEIO DE MÓS, DE ABRASIVOS OU DE PRODUTOS POLIDORES, EXCETO AS MÁQUINAS DE CORTAR OU ACABAR ENGRENAGENS DA POSIÇÃO 8461 |  |
+| 49.1 |  |  | Máquinas para retificar superfícies planas, cujo posicionamento sobre qualquer dos eixos pode ser estabelecido com precisão de pelo menos 0,01mm, de comando numérico | 8460.11.00 |
+| 49.2 |  |  | Outras máquinas para retificar superfícies planas, cujo posicionamento sobre qualquer dos eixos pode ser estabelecido com precisão de pelo menos 0,01mm | 8460.19.00 |
+| 49.3 |  |  | Outras máquinas para retificar, cujo posicionamento sobre qualquer dos eixos pode ser estabelecido com precisão de pelo menos 0,01mm, de comando numérico | 8460.21.00 |
+| 49.4 |  |  | Outras máquinas para retificar, cujo posicionamento sobre qualquer dos eixos pode ser estabelecido com precisão de pelo menos 0,01mm | 8460.29.00 |
+|  | 49.5 |  | Máquinas para afiar, de comando numérico | 8460.31.00 |
+|  | 49.6 |  | Outras máquinas para afiar | 8460.39.00 |
+
+| 49.7 |  |  | Brunidoras de comando numérico, para cilindros de diâmetro inferior ou igual a 312mm | 8460.40.11 |
+| --- | --- | --- | --- | --- |
+|  | 49.8 |  | Outras brunidoras de comando numérico | 8460.40.19 |
+| 49.9 |  |  | Brunidoras para cilindros de diâmetro inferior ou igual a 312mm | 8460.40.91 |
+|  | 49.10 |  | Outras brunidoras | 8460.40.99 |
+| 49.11 |  |  | Máquinas-ferramentas, de comando numérico, de polir, com cinco ou mais cabeças e porta-peças rotativo | 8460.90.11 |
+| 49.12 |  |  | Máquinas-ferramentas, de comando numérico, de esmerilhar, com duas ou mais cabeças e porta-peças rotativo | 8460.90.12 |
+| 49.13 |  |  | Outras máquinas-ferramentas para rebarbar, afiar, amolar, retificar, brunir, polir ou realizar outras operações de acabamento em metais ou ceramais, de comando numérico | 8460.90.19 |
+| 49.14 |  |  | Outras máquinas-ferramentas para rebarbar, afiar, amolar, retificar, brunir, polir ou realizar outras operações de acabamento em metais ou ceramais | 8460.90.90 |
+| 50 |  |  | MÁQUINAS-FERRAMENTAS PARA APLAINAR, PLAINAS-LIMADORAS, MÁQUINAS-FERRAMENTAS PARA ESCATELAR, BROCHAR, CORTAR OU ACABAR ENGRENAGENS, SERRAR, SECCIONAR E OUTRAS MÁQUINAS-FERRAMENTAS QUE TRABALHEM POR ELIMINAÇÃO DE METAL OU DE CERAMAIS (CERMETS), NÃO ESPECIFICADAS NEM COMPREENDIDAS EM OUTRAS POSIÇÕES |  |
+|  | 50.1 |  | Plainas-limadoras e máquinas para escatelar | 8461.20.10 |
+|  | 50.2 |  | Outras plainas-limadoras e máquinas para escatelar | 8461.20.90 |
+|  | 50.3 |  | Máquinas para brochar, de comando numérico | 8461.30.10 |
+|  | 50.4 |  | Mandriladeiras | 8461.30.90 |
+| 50.5 |  |  | Máquinas para cortar ou acabar engrenagens, de comando numérico | 8461.40.10 |
+|  | 50.6 |  | Redondeadoras de dentes | 8461.40.91 |
+|  | 50.7 |  | Outras máquinas para cortar ou acabar engrenagens | 8461.40.99 |
+|  | 50.8 |  | Máquinas para serrar ou seccionar, de fitas sem fim | 8461.50.10 |
+|  | 50.9 |  | Máquinas para serrar ou seccionar, circulares | 8461.50.20 |
+| 50.10 |  |  | Outras máquinas para serrar ou seccionar; serra de fita, alternativa; cortadeiras | 8461.50.90 |
+| 50.11 |  |  | Outras máquinas-ferramentas para aplainar, de comando numérico | 8461.90.10 |
+| 50.12 |  |  | Outras máquinas-ferramentas para aplainar; desbastadeiras; filetadeiras | 8461.90.90 |
+| 51 |  |  | MÁQUINAS-FERRAMENTAS (INCLUÍDAS AS PRENSAS) PARA FORJAR OU ESTAMPAR, MARTELOS, MARTELOS-PILÕES E MARTINETES, PARA TRABALHAR METAIS; MÁQUINAS-FERRAMENTAS (INCLUÍDAS AS PRENSAS) PARA ENROLAR, ARQUEAR, DOBRAR, ENDIREITAR, APLANAR, CISALHAR, PUNCIONAR OU CHANFRAR METAIS; PRENSAS PARA TRABALHAR METAIS OU |  |
+
+|  |  |  | CARBONETOS METÁLICOS, NÃO ESPECIFICADAS ACIMA |  |
+| --- | --- | --- | --- | --- |
+|  | 51.1 |  | Máquinas para estampar | 8462.10.11 |
+| 51.2 |  |  | Outras máquinas (incluídas as prensas) para forjar ou estampar, martelos, martelos-pilões e martinetes, de comando numérico | 8462.10.19 |
+| 51.3 |  |  | Outras máquinas (incluídas as prensas) para forjar ou estampar, martelos, martelos-pilões e martinetes | 8462.10.90 |
+| 51.4 |  |  | Máquinas (incluídas as prensas) para enrolar, arquear, dobrar, endireitar ou aplanar, de comando numérico | 8462.21.00 |
+| 51.5 |  |  | Outras máquinas (incluídas as prensas) para enrolar, arquear, dobrar, endireitar ou aplanar | 8462.29.00 |
+| 51.6 |  |  | Máquinas (incluídas as prensas) para cisalhar, exceto as máquinas combinadas de puncionar e cisalhar, de comando numérico | 8462.31.00 |
+| 51.7 |  |  | Máquinas (incluídas as prensas) para cisalhar, exceto as máquinas combinadas de puncionar e cisalhar, tipo guilhotina | 8462.39.10 |
+| 51.8 |  |  | Outras máquinas (incluídas as prensas) para cisalhar, exceto as máquinas combinadas de puncionar e cisalhar | 8462.39.90 |
+| 51.9 |  |  | Máquinas (incluídas as prensas) para puncionar ou para chanfrar, incluídas as máquinas combinadas de puncionar e cisalhar, de comando numérico | 8462.41.00 |
+| 51.10 |  |  | Outras máquinas (incluídas as prensas) para puncionar ou para chanfrar, incluídas as máquinas combinadas de puncionar e cisalhar | 8462.49.00 |
+| 51.11 |  |  | Prensas hidráulicas de capacidade igual ou inferior a 35.000kN, para moldagem de pós metálicos por sinterização | 8462.91.11 |
+| 51.12 |  |  | Outras prensas hidráulicas, para moldagem de pós metálicos por sinterização | 8462.91.91 |
+| 51.13 |  |  | Outras prensas hidráulicas de capacidade igual ou inferior a 35.000kN | 8462.91.19 |
+|  | 51.14 |  | Outras prensas hidráulicas | 8462.91.99 |
+|  | 51.15 |  | Prensas para moldagem de pós metálicos por sinterização | 8462.99.10 |
+|  | 51.16 |  | Prensas para extrusão | 8462.99.20 |
+|  | 51.17 |  | Outras prensas | 8462.99.90 |
+| 52 |  |  | OUTRAS MÁQUINAS-FERRAMENTAS PARA TRABALHAR METAIS OU CERAMAIS (CERMETS), QUE TRABALHEM SEM ELIMINAÇÃO DE MATÉRIA |  |
+|  | 52.1 |  | Bancas para estirar tubos | 8463.10.10 |
+|  | 52.2 |  | Outras bancas para estirar barras, perfis, fios ou semelhantes | 8463.10.90 |
+| 52.3 |  |  | Máquinas para fazer roscas internas ou externas por laminagem, de comando hidráulico | 8463.20.10 |
+| 52.4 |  |  | Máquinas para fazer roscas internas ou externas por laminagem de pente plano, com capacidade de produção superior ou igual a 160 unidades por minuto, de diâmetro de rosca compreendido entre 3mm e 10mm | 8463.20.91 |
+| 52.5 |  |  | Outras máquinas para fazer roscas internas ou externas por laminagem | 8463.20.99 |
+
+|  | 52.6 |  | Máquinas para trabalhar arames e fios de metal | 8463.30.00 |
+| --- | --- | --- | --- | --- |
+| 52.7 |  |  | Outras máquinas-ferramentas para trabalhar metais ou ceramais, de comando numérico | 8463.90.10 |
+|  | 52.8 |  | Outras máquinas-ferramentas para trabalhar metais ou ceramais | 8463.90.90 |
+| 53 |  |  | MÁQUINAS-FERRAMENTAS PARA TRABALHAR PEDRA, PRODUTOS CERÂMICOS, CONCRETO, FIBROCIMENTO OU MATÉRIAS MINERAIS SEMELHANTES, OU PARA O TRABALHO A FRIO DO VIDRO |  |
+|  | 53.1 |  | Máquinas para serrar | 8464.10.00 |
+|  | 53.2 |  | Máquinas para esmerilar ou polir, para vidro | 8464.20.10 |
+| 53.3 |  |  | Máquinas de polir placas, para pavimentação ou revestimento, com oito ou mais cabeças, para cerâmica | 8464.20.21 |
+|  | 53.4 |  | Outras máquinas para esmerilar ou polir, para cerâmica | 8464.20.29 |
+|  | 53.5 |  | Outras máquinas para esmerilar ou polir | 8464.20.90 |
+| 53.6 |  |  | Máquinas-ferramentas para o trabalho a frio do vidro, de comando numérico, para retificar, fresar e perfurar | 8464.90.11 |
+|  | 53.7 |  | Outras máquinas-ferramentas para o trabalho a frio do vidro | 8464.90.19 |
+| 53.8 |  |  | Outras máquinas-ferramentas para trabalhar pedra, produtos cerâmicos, concreto, fibrocimento ou matérias minerais semelhantes | 8464.90.90 |
+| 54 |  |  | MÁQUINAS-FERRAMENTAS (INCLUÍDAS AS MÁQUINAS PARA PREGAR, GRAMPEAR, COLAR OU REUNIR POR QUALQUER OUTRO MODO) PARA TRABALHAR MADEIRA, CORTIÇA, OSSO, BORRACHA ENDURECIDA, PLÁSTICOS DUROS OU MATÉRIAS DURAS SEMELHANTES |  |
+| 54.1 |  |  | Máquinas-ferramentas capazes de efetuar diferentes tipos de operações sem troca de ferramentas; plaina combinada (desengrossadeira-desempenadeira) | 8465.10.00 |
+|  | 54.2 |  | Máquinas de serrar de fita sem fim | 8465.91.10 |
+|  | 54.3 |  | Máquinas de serrar circulares | 8465.91.20 |
+| 54.4 |  |  | Outras máquinas de serrar; serra de desdobro e serras de folhas múltiplas | 8465.91.90 |
+|  | 54.5 |  | Fresadoras | 8465.92.11 |
+| 54.6 |  |  | Outras máquinas para desbastar ou aplainar; máquinas para fresar ou moldurar, de comando numérico | 8465.92.19 |
+| 54.7 |  |  | Outras máquinas para desbastar ou aplainar; máquinas para fresar ou moldurar; respigadeiras, molduradeiras e talhadeiras; plaina de 3 ou 4 faces; tupias | 8465.92.90 |
+|  | 54.8 |  | Lixadeiras | 8465.93.10 |
+|  | 54.9 |  | Outras máquinas para esmerilar, lixar ou polir | 8465.93.90 |
+| 54.10 |  |  | Máquinas para arquear ou para reunir; prensas para produção de madeira compensada ou placada, com placas aquecidas | 8465.94.00 |
+|  | 54.11 |  | Máquinas para furar, de comando numérico | 8465.95.11 |
+|  | 54.12 |  | Máquinas para escatelar, de comando numérico | 8465.95.12 |
+|  | 54.13 |  | Outras máquinas para furar | 8465.95.91 |
+
+|  | 54.14 |  | Outras máquinas para escatelar | 8465.95.92 |
+| --- | --- | --- | --- | --- |
+|  | 54.15 |  | Máquinas para fender, seccionar ou desenrolar | 8465.96.00 |
+| 54.16 |  |  | Outras máquinas para descascar madeira; máquinas para fabricação de lã ou palha de madeira; torno tipicamente copiador; qualquer outro torno; máquinas para copiar ou reproduzir; moinhos para fabricação de farinha de madeira; máquinas para fabricação de botões de madeira | 8465.99.00 |
+| 55 |  |  | PARTES E ACESSÓRIOS RECONHECÍVEIS COMO EXCLUSIVA OU PRINCIPALMENTE DESTINADOS ÀS MÁQUINAS DAS POSIÇÕES 8456 A 8465, INCLUÍDOS OS PORTA-PEÇAS E PORTA-FERRAMENTAS, AS FIEIRAS DE ABERTURA AUTOMÁTICA, OS DISPOSITIVOS DIVISORES E OUTROS DISPOSITIVOS ESPECIAIS, PARA MÁQUINAS-FERRAMENTAS; PORTA- FERRAMENTAS PARA FERRAMENTAS MANUAIS DE TODOS OS TIPOS |  |
+|  | 55.1 |  | Porta-peças, para tornos | 8466.20.10 |
+| 55.2 |  |  | Dispositivos divisores e outros dispositivos especiais, para máquinas-ferramentas | 8466.30.00 |
+|  | 55.3 |  | Outros acessórios, partes para máquinas da posição 8464 | 8466.91.00 |
+|  | 55.4 |  | Outros acessórios e partes para máquinas da posição 8465 | 8466.92.00 |
+| 55.5 |  |  | Outros acessórios e partes para máquinas para usinagem de metais ou carbonetos metálicos da posição 8456 | 8466.93.19 |
+|  | 55.6 |  | Outros acessórios e partes para máquinas da posição 8457 | 8466.93.20 |
+|  | 55.7 |  | Outros acessórios e partes para máquinas da posição 8458 | 8466.93.30 |
+|  | 55.8 |  | Outros acessórios e partes para máquinas da posição 8459 | 8466.93.40 |
+|  | 55.9 |  | Outros acessórios e partes para máquinas da posição 8460 | 8466.93.50 |
+|  | 55.10 |  | Outros acessórios e partes para máquinas da posição 8461 | 8466.93.60 |
+| 55.11 |  |  | Outros acessórios e partes para máquinas da subposição 8462.10 | 8466.94.10 |
+| 55.12 |  |  | Outros acessórios e partes para máquinas das subposições 8462.21 ou 8462.29 | 8466.94.20 |
+|  | 55.13 |  | Outros acessórios e partes para prensas para extrusão | 8466.94.30 |
+| 55.14 |  |  | Outros acessórios e partes para máquinas: de estirar fios ou tubos; de cisalhar (incluídas as prensas), exceto as máquinas combinadas de puncionar e cisalhar; de puncionar ou chanfrar, incluídas as máquinas combinadas de puncionar e cisalhar; de fazer roscas internas ou externas por rolagem ou laminagem; de trabalhar arames e fios de metal; de trefiladeiras manuais; estiradoras ou trefiladoras para fios; extrusoras e para outras máquinas da posição 8463, não especificadas | 8466.94.90 |
+| 56 |  |  | FERRAMENTAS PNEUMÁTICAS, HIDRÁULICAS OU COM MOTOR (ELÉTRICO OU NÃO ELÉTRICO) INCORPORADO, DE USO MANUAL |  |
+|  | 56.1 |  | Furadeiras | 8467.11.10 |
+|  | 56.2 |  | Outras ferramentas pneumáticas rotativas | 8467.11.90 |
+| 56.3 |  |  | Outras ferramentas pneumáticas; martelos ou marteletes; pistolas de ar comprimido para lubrificação | 8467.19.00 |
+
+|  | 56.4 |  | Serra de corrente | 8467.81.00 |
+| --- | --- | --- | --- | --- |
+| 56.5 |  |  | Outras ferramentas com motor elétrico ou não elétrico incorporado, de uso manual | 8467.29 8467.89.00 |
+| 57 |  |  | MÁQUINAS E APARELHOS PARA SOLDAR, MESMO DE CORTE, EXCETO OS DA POSIÇÃO 8515; MÁQUINAS E APARELHOS A GÁS, PARA TÊMPERA SUPERFICIAL |  |
+|  | 57.1 |  | Maçaricos de uso manual | 8468.10.00 |
+| 57.2 |  |  | Outras máquinas e aparelhos a gás para soldar matérias termo- plásticas; qualquer outro aparelho para soldar ou cortar; aparelhos manuais ou pistolas para têmpera superficial; qualquer outro aparelho para têmpera superficial | 8468.20.00 |
+|  | 57.3 |  | Outras máquinas e aparelhos para soldar por fricção | 8468.80.10 |
+|  | 57.4 |  | Outras máquinas e aparelhos para soldar | 8468.80.90 |
+| 58 |  |  | MÁQUINAS E APARELHOS PARA SELECIONAR, PENEIRAR, SEPARAR, LAVAR, ESMAGAR, MOER, MISTURAR OU AMASSAR TERRAS, PEDRAS, MINÉRIOS OU OUTRAS SUBSTÂNCIAS MINERAIS SÓLIDAS (INCLUÍDOS OS PÓS E PASTAS); MÁQUINAS PARA AGLOMERAR OU MOLDAR COMBUSTÍVEIS MINERAIS SÓLIDOS, PASTAS CERÂMICAS, CIMENTO, GESSO OU OUTRAS MATÉRIAS MINERAIS EM PÓ OU EM PASTA; MÁQUINAS PARA FAZER MOLDES DE AREIA PARA FUNDIÇÃO |  |
+|  | 58.1 |  | Máquinas e aparelhos para selecionar, peneirar, separar ou lavar | 8474.10.00 |
+| 58.2 |  |  | Máquinas e aparelhos para esmagar, moer ou pulverizar, de bolas | 8474.20.10 |
+|  | 58.3 |  | Outras máquinas e aparelhos para esmagar, moer ou pulverizar | 8474.20.90 |
+|  | 58.4 |  | Betoneiras e aparelhos para amassar cimento | 8474.31.00 |
+|  | 58.5 |  | Máquinas para misturar matérias minerais com betume | 8474.32.00 |
+|  | 58.6 |  | Outras máquinas e aparelhos para misturar ou amassar | 8474.39.00 |
+| 58.7 |  |  | Outras máquinas e aparelhos para fabricação de moldes de areia para fundição | 8474.80.10 |
+| 58.8 |  |  | Outras máquinas e aparelhos para selecionar, peneirar, separar, lavar, esmagar, moer, misturar ou amassar terras, pedras, minérios ou outras substâncias minerais sólidas; máquinas para fabricar tijolos | 8474.80.90 |
+| 59 |  |  | MÁQUINAS PARA MONTAGEM DE LÂMPADAS, TUBOS OU VÁLVULAS, ELÉTRICOS OU ELETRÔNICOS, OU DE LÂMPADAS DE LUZ RELÂMPAGO (FLASH), QUE TENHAM INVÓLUCRO DE VIDRO; MÁQUINAS PARA FABRICAÇÃO OU TRABALHO A QUENTE DO VIDRO OU DAS SUAS OBRAS |  |
+| 59.1 |  |  | Máquinas para montagem de lâmpadas, tubos ou válvulas, elétricos ou eletrônicos, ou de lâmpadas de luz relâmpago (flash), que tenham invólucro de vidro | 8475.10.00 |
+|  | 59.2 |  | Máquinas para fabricação de fibras ópticas e de seus esboços | 8475.21.00 |
+| 59.3 |  |  | Outras máquinas para fabricação de recipientes da posição 7010, exceto ampolas | 8475.29.10 |
+
+| 59.4 |  |  | Outras máquinas para fabricação ou trabalho a quente do vidro ou das suas obras; máquinas para moldagem de lâmpadas, válvulas e semelhantes | 8475.29.90 |
+| --- | --- | --- | --- | --- |
+| 60 |  |  | MÁQUINAS E APARELHOS PARA TRABALHAR BORRACHA OU PLÁSTICOS OU PARA FABRICAÇÃO DE PRODUTOS DESSAS MATÉRIAS, NÃO ESPECIFICADOS NEM COMPREENDIDOS EM OUTRAS POSIÇÕES DESTE CAPÍTULO |  |
+| 60.1 |  |  | Monocolor, para materiais termoplásticos, com capacidade de injeção inferior ou igual a 5.000g e força de fechamento inferior ou igual a 12.000kN | 8477.10.11 |
+| 60.2 |  |  | Outras máquinas de moldar por injeção, horizontais, de comando numérico | 8477.10.19 |
+| 60.3 |  |  | Monocolor, para materiais termoplásticos, com capacidade de injeção inferior ou igual a 5.000g e força de fechamento inferior ou igual a 12.000kN | 8477.10.21 |
+|  | 60.4 |  | Outras máquinas de moldar por injeção, horizontais | 8477.10.29 |
+|  | 60.5 |  | Outras máquinas de moldar por injeção, de comando numérico | 8477.10.91 |
+|  | 60.6 |  | Outras máquinas de moldar por injeção | 8477.10.99 |
+| 60.7 |  |  | Extrusoras, para materiais termoplásticos, com diâmetro da rosca inferior ou igual a 300mm | 8477.20.10 |
+|  | 60.8 |  | Outras extrusoras | 8477.20.90 |
+| 60.9 |  |  | Máquinas de moldar por insuflação para fabricação de recipientes termoplásticos de capacidade inferior ou igual a 5 litros, com uma produção inferior ou igual a 1.000 unidades por hora, referente a recipiente de 1 litro | 8477.30.10 |
+|  | 60.10 |  | Outras máquinas de moldar por insuflação | 8477.30.90 |
+| 60.11 |  |  | Máquina de moldar a vácuo poliestireno expandido (EPS) ou polipropileno expandido (EPP) | 8477.40.10 |
+| 60.12 |  |  | Outras máquinas de moldar a vácuo e outras máquinas de termoformar | 8477.40.90 |
+| 60.13 |  |  | Máquina para moldar ou recauchutar pneumáticos ou para moldar ou dar forma a câmaras-de-ar | 8477.51.00 |
+|  | 60.14 |  | Prensa com capacidade inferior ou igual a 30.000kN | 8477.59.11 |
+|  | 60.15 |  | Outras prensas | 8477.59.19 |
+|  | 60.16 |  | Outras máquinas e aparelhos para moldar ou dar forma | 8477.59.90 |
+| 60.17 |  |  | Máquina de unir lâminas de borracha entre si ou com tecidos com borracha, para fabricação de pneumáticos | 8477.80.10 |
+| 60.18 |  |  | Outras máquinas e aparelhos para trabalhar borracha ou plásticos ou para fabricação de produtos dessas matérias | 8477.80.90 |
+| 61 |  |  | Outras máquinas e aparelhos para preparar ou transformar tabaco; máquinas para fabricar cigarros, charutos, cigarrilhas e semelhantes; máquinas debulhadoras de tabaco em folha; máquinas separadoras lineares de tabaco em folha; máquinas classificadoras de lâmina de tabaco em folhas; distribuidora tipo Splitter para tabaco em folha; cilindros condicionados de tabaco em folha; cilindros rotativos com peneiras para tabaco em folha | 8478.10.90 |
+
+| 62 |  |  | MÁQUINAS E APARELHOS MECÂNICOS COM FUNÇÃO PRÓPRIA, NÃO ESPECIFICADOS E NEM COMPREENDIDOS EM OUTRAS POSIÇÕES DESTE CAPÍTULO |  |
+| --- | --- | --- | --- | --- |
+| 62.1 |  |  | Máquinas e aparelhos para extração ou preparação de óleos ou gorduras vegetais fixos ou de óleos ou gorduras animais | 8479.20.00 |
+| 62.2 |  |  | Prensas para fabricação de paineis de partículas, de fibras de madeira ou de outras matérias lenhosas, e outras máquinas e aparelhos para tratamento de madeira ou de cortiça | 8479.30.00 |
+|  | 62.3 |  | Máquinas para fabricação de cordas ou cabos | 8479.40.00 |
+| 62.4 |  |  | Diferenciadores das tensões de tração de entrada e saída da chapa, em instalações de galvanoplastia | 8479.81.10 |
+| 62.5 |  |  | Outras máquinas e aparelhos para tratamento de metais, incluídas as bobinadoras para enrolamentos elétricos | 8479.81.90 |
+| 62.6 |  |  | Máquinas e aparelhos para fabricação de pinceis, brochas ou escovas | 8479.89.22 |
+|  | 62.7 |  | Outras máquinas e aparelhos; packer (obturador) | 8479.89.99 |
+| 63 |  |  | CAIXAS DE FUNDIÇÃO; PLACAS DE FUNDO PARA MOLDES; MODELOS PARA MOLDES; MOLDES PARA METAIS (EXCETO LINGOTEIRAS), CARBONETOS METÁLICOS, VIDRO, MATÉRIAS MINERAIS, BORRACHA OU PLÁSTICOS |  |
+|  | 63.1 |  | Caixas de fundição | 8480.10.00 |
+| 63.2 |  |  | Modelos para moldes: de madeira, de alumínio, de ferro, ferro fundido ou aço, de cobre, bronze ou latão, de níquel, de chumbo, de zinco, outros | 8480.30.00 |
+| 63.3 |  |  | Moldes para metais ou carbonetos metálicos, para moldagem por injeção ou por compressão | 8480.41.00 |
+|  | 63.4 |  | Coquilhas | 8480.49.10 |
+| 63.5 |  |  | Outros moldes para metais ou carbonetos metálicos; moldes de tipografia | 8480.49.90 |
+|  | 63.6 |  | Moldes para vidro | 8480.50.00 |
+|  | 63.7 |  | Moldes para matérias minerais | 8480.60.00 |
+| 63.8 |  |  | Moldes para borracha ou plásticos, para moldagem por injeção ou por compressão | 8480.71.00 |
+|  | 63.9 |  | Outros moldes para borracha ou plásticos | 8480.79.00 |
+| 64 |  |  | ORNEIRAS, VÁLVULAS (INCLUÍDAS AS REDUTORAS DE PRESSÃO E AS TERMOSTÁTICAS) E DISPOSITIVOS SEMELHANTES, PARA CANALIZAÇÕES, CALDEIRAS, RESERVATÓRIOS, CUBAS E OUTROS RECIPIENTES |  |
+|  | 64.1 |  | Válvulas tipo gaveta | 8481.80.93 |
+|  | 64.2 |  | Válvulas tipo esfera | 8481.80.95 |
+|  | 64.3 |  | Válvulas tipo borboleta | 8481.80.97 |
+| 64.4 |  |  | Outros dispositivos para canalizações, caldeiras, reservatórios, cubas e outros recipientes; árvore de natal | 8481.80.99 |
+| 65 |  |  | ÁRVORES DE TRANSMISSÃO (INCLUÍDAS AS ÁRVORES DE 'CAMES' E VIRABREQUINS) E MANIVELAS; MANCAIS E 'BRONZES'; ENGRENAGENS |  |
+
+|  |  |  | E RODAS DE FRICÇÃO; EIXOS DE ESFERAS OU DE ROLETES; REDUTORES, MULTIPLICADORES, CAIXAS DE TRANSMISSÃO E VARIADORES DE VELOCIDADE, INCLUÍDOS OS CONVERSORES DE TORQUE; VOLANTES E POLIAS, INCLUÍDAS AS POLIAS PARA CADERNAIS; EMBREAGENS E DISPOSITIVOS DE ACOPLAMENTO, INCLUÍDAS AS JUNTAS DE ARTICULAÇÃO |  |
+| --- | --- | --- | --- | --- |
+| 65.1 |  |  | Caixas de transmissão, redutores, multiplicadores e variadores de velocidade, incluídos os conversores de torques | 8483.40.10 |
+| 65.2 |  |  | Outros eixos de esferas ou de roletes; engrenagens e rodas de fricção | 8483.40.90 |
+| 66 |  |  | TRANSFORMADORES ELÉTRICOS, CONVERSORES ELÉTRICOS ESTÁTICOS (RETIFICADORES, POR EXEMPLO), BOBINAS DE REATÂNCIA E DE AUTO- INDUÇÃO |  |
+|  | 66.1 |  | Carregadores de acumuladores | 8504.40.10 |
+| 66.2 |  |  | Acionamento eletrônico de gaiolas; conversor e retificador para laminação e trefiladeiras; inversor digital para variação de rotação de motores elétricos em laminadores e trefiladeiras | 8504.40.90 |
+| 67 |  |  | FORNOS ELÉTRICOS INDUSTRIAIS OU DE LABORATÓRIO, INCLUÍDOS OS QUE FUNCIONAM POR INDUÇÃO OU POR PERDAS DIELÉTRICAS; OUTROS APARELHOS INDUSTRIAIS OU DE LABORATÓRIO PARA TRATAMENTO TÉRMICO DE MATÉRIAS POR INDUÇÃO OU POR PERDAS DIELÉTRICAS |  |
+|  | 67.1 |  | Fornos de resistência, de aquecimento indireto, industriais | 8514.10.10 |
+|  | 67.2 |  | Fornos que funcionam por indução, industriais | 8514.20.11 |
+|  | 67.3 |  | Fornos que funcionam por perdas dielétricas | 8514.20.20 |
+|  | 67.4 |  | Fornos de resistência, de aquecimento direto, industriais | 8514.30.11 |
+|  | 67.5 |  | Fornos de arco voltaico, industriais | 8514.30.21 |
+| 67.6 |  |  | Outros fornos elétricos industriais; fornos industriais de banho; fornos industriais de raios infravermelhos | 8514.30.90 |
+| 67.7 |  |  | Partes e peças para fornos industriais; controlador eletrônico para forno à arco; estrutura metálica para forno à arco (superestrutura); braços de suporte de eletrodos para forno à arco com sistema de fixação e abertura por cilindros hidráulicos/molas pratos | 8514.90.00 |
+| 68 |  |  | MÁQUINAS E APARELHOS PARA SOLDAR (MESMO DE CORTE) ELÉTRICOS (INCLUÍDOS OS A GÁS AQUECIDO ELETRICAMENTE), A LASER OU OUTROS FEIXES DE LUZ OU DE FOTÕES, A ULTRA-SOM, A FEIXES DE ELÉTRONS, A IMPULSOS MAGNÉTICOS OU A JATO DE PLASMA; MÁQUINAS E APARELHOS ELÉTRICOS PARA PROJEÇÃO A QUENTE DE METAIS OU DE CERAMAIS (CERMETS) |  |
+| 68.1 |  |  | Máquinas e aparelhos para soldar metais por resistência Inteira ou parcialmente automáticos | 8515.21.00 |
+| 68.2 |  |  | Robôs para soldar, por arco, em atmosfera inerte (MIG - Metal Inert Gas) ou atmosfera ativa (MAG - Metal Active Gas), de | 8515.31.10 |
+
+|  |  |  | comando numérico |  |
+| --- | --- | --- | --- | --- |
+| 68.3 |  |  | Outras máquinas e aparelhos para soldar metais por arco ou jato de plasma, inteira ou parcialmente automáticos | 8515.31.90 |
+| 68.4 |  |  | Outras máquinas e aparelhos para soldar metais por arco ou jato de plasma | 8515.39.00 |
+|  | 68.5 |  | Outras máquinas e aparelhos para soldar a laser | 8515.80.10 |
+|  | 68.6 |  | Outros máquinas e aparelhos para soldar | 8515.80.90 |
+| 69 |  |  | Instalação contínua de galvanoplastia eletrolítica de fios de aço, por processo de alta densidade de corrente, com unidades de decapagem eletrolítica, de lavagem e de estanhagem, com controlador de processo | 8543.30.00 |
+|  | 70 |  | Mancal de bronze para locomotiva | 8607.19.19 |
+| 71 |  |  | Máquinas e aparelhos para ensaios de metais - câmara para teste de correção denominada Salt Spray | 9024.10.90 |
+| 72 |  |  | MÁQUINAS E APARELHOS ELÉTRICOS COM FUNÇÃO PRÓPRIA, NÃO ESPECIFICADOS NEM COMPREENDIDOS NOUTRAS POSIÇÕES DO PRESENTE CAPÍTULO |  |
+|  | 72.1 |  | Codificadoras de aneis coloridos | 8543.70.99 |
+|  | 72.2 |  | Revisoras | 8543.70.99 |
+
+TABELA 2 MÁQUINAS E IMPLEMENTOS AGRÍCOLAS
+
+ITEM 02 DA PARTE 3 (Convênio ICMS 52/91, Anexo II)
+
+|  | ITEM |  |  | DESCRIÇÃO |  |  | NCM/SH |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 |  |  | RESERVATÓRIOS, TAMBORES, LATAS E RECIPIENTES SEMELHANTES |  |  |  |  |  |
+| 1.1 |  |  | Reservatórios, tambores, latas e recipientes semelhantes, de plástico, de capacidade não superior a 300 litros, para transporte de leite |  |  | 3923.90.00 |  |  |
+| 1.2 |  |  | Reservatórios, tambores, latas e recipientes semelhantes, de liga de alumínio, de capacidade não superior a 300 litros, para transporte de leite |  |  | 7612.90.90 |  |  |
+| 1.3 |  |  | Reservatórios, tambores, latas e recipientes semelhantes, de ferro fundido, ferro ou aço, de capacidade não superior a 300 litros, para transporte de leite |  |  | 7310.10.90, 7310.29.10 e 7310.29.90 |  |  |
+| 1.4 |  |  | Reservatórios, tambores, latas e recipientes semelhantes, de latão (liga de cobre e zinco), de capacidade não superior a 300 litros, para transporte de leite |  |  | 7419.99.90 |  |  |
+| 2 |  |  | SILOS SEM DISPOSITIVOS DE VENTILAÇÃO OU AQUECIMENTO INCORPORADOS, MESMO QUE POSSUAM TUBULAÇÕES QUE PERMITAM A INJEÇÃO DE AR PARA VENTILAÇÃO OU AQUECIMENTO |  |  |  |  |  |
+| 2.1 |  |  | Silos de matéria plástica artificial ou de lona plastificada, com capacidade superior a 300 litros (NR dada pelo Dec. 25095/20 |  |  | 3917.32.90 3925.10.00 |  |  |
+
+|  | – efeitos a partir de 1º.06.2020 – Conv. ICMS 30/20) Redação original: Silos de matéria plástica artificial ou de lona plastificada, com capacidade superior a 300 litros | 3925.10.00 |
+| --- | --- | --- |
+| 2.2 | Silos de ferro ou aço para armazenamento de grãos e outras matérias sólidas | 7309.00.10 |
+| 2.3 | Silos com dispositivos de ventilação ou aquecimento (ventiladores ou aquecedores) incorporados, de qualquer matéria | 8419.89.99 |
+| 2.4 | Silos metálicos para cereais, fixos (não transportáveis), incluídas as baterias, com mecanismos elevadores ou extratores incorporados | 8479.89.40 |
+| 2.5 | Silos pré-fabricados com estrutura de madeira e paredes exteriores constituídas essencialmente dessa matéria | 9406.00.91 |
+| 2.6 | Silos pré-fabricados com estrutura de ferro ou aço e paredes exteriores constituídas essencialmente dessa matéria | 9406.00.92 |
+| 3 | Troncos (bretes) de contenção bovina | 4421.90.00 |
+| 4 | OBRAS MOLDADAS, DE FERRO FUNDIDO, FERRO OU AÇO |  |
+| 4.1 | Comedouros para animais | 7326.90.90 |
+| 4.2 | Ninhos metálicos para aves | 7326.90.90 |
+| 4.3 | Esteiras ou lagartas especiais para proteção de pneus de tratores | 8708.70.90 |
+| 5 | PÁS, ALVIÕES, PICARETAS, ENXADAS, SACHOS, FORCADOS, FORQUILHAS, ANCINHOS E RASPADEIRAS; MACHADOS, PODÕES E FERRAMENTAS SEMELHANTES COM GUME; TESOURAS DE PODAR DE TODOS OS TIPOS; FOICES E FOICINHAS, FACAS PARA FENO OU PARA PALHA, TESOURAS PARA SEBES, CUNHAS E OUTRAS FERRAMENTAS MANUAIS PARA AGRICULTURA, HORTICULTURA OU SILVICULTURA |  |
+| 5.1 | Pás | 8201.10.00 |
+| 5.2 | Forcados e forquilhas | 8201.20.00 |
+| 5.3 | Alviões, picaretas, enxadas, sachos, ancinhos e raspadeiras | 8201.30.00 |
+| 5.4 | Machados, podões e ferramentas semelhantes com gume | 8201.40.00 |
+| 5.5 | Tesouras de podar (incluídas as tesouras para aves) manipuladas com uma das mãos | 8201.50.00 |
+| 5.6 | Tesouras para sebes, tesouras de podar e ferramentas semelhantes, manipuladas com as duas mãos | 8201.60.00 |
+| 5.7 | Outras ferramentas manuais, para agricultura, horticultura e silvicultura | 8201.90.00 |
+| 6 | Moinhos de vento (cata-vento) destinados a bombear água | 8412.80.00 |
+| 7 | DISPOSITIVOS DESTINADOS À SUSTENTAÇÃO DE SILOS (ARMAZÉNS) INFLÁVEIS, DESDE QUE AS SAÍDAS, DO MESMO ESTABELECIMENTO INDUSTRIAL, OCORRAM SIMULTANEAMENTE COM AS COBERTURAS DE LONA PLASTIFICADA OU DE MATÉRIA PLÁSTICA ARTIFICIAL, COM AS QUAIS FORMEM UM CONJUNTO COMPLETO |  |
+
+| 7.1 | Ventiladores | 8414.59.90 |
+| --- | --- | --- |
+| 7.2 | Compressores de ar estacionários, de pistão | 8414.80.11 |
+| 7.3 | Outros compressores de ar | 8414.80.19 |
+| 7.4 | Coifas (exaustores) | 8414.80.90 |
+| 8 | Secadores para produtos agrícolas | 8419.31.00 |
+| 9 | Balanças bovinas mecânicas ou eletrônicas | 8423.82.00 |
+| 10 | APARELHOS MECÂNICOS (MESMO MANUAIS) PARA PROJETAR, DISPERSAR OU PULVERIZAR LÍQUIDOS OU PÓS |  |
+| 10.1 | Aparelho para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola, manuais. (NR dada pelo Dec. 25955/21 – efeitos a partir de 29/12/2020 – Conv. ICMS 146/20) Redação original: Aparelho para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola, manuais | 8424.41.00 8424.81.11 |
+| 10.2 | Outros aparelhos para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola (NR dada pelo Dec. 25955/21 – efeitos a partir de 29/12/2020 – Conv. ICMS 146/20) Redação original: Outros aparelhos para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola | 8424.49.00 8424.81.19 |
+| 10.3 | Irrigadores e sistemas de irrigação para uso na lavoura, por aspersão, inclusive os elementos integrantes desses sistemas, como máquinas, aparelhos, equipamentos, dispositivos e instrumentos. (NR dada pelo Dec. 24379/19 – efeitos a partir de 26.07.19 – Conv. ICMS 129/19) Redação original: Irrigadores e sistemas de irrigação para uso na lavoura, por aspersão, inclusive os elementos integrantes desses sistemas, como máquinas, aparelhos, equipamentos, dispositivos e instrumentos. | 8424.82.21 8424.81.21 |
+| 10.4 | Outros irrigadores e sistemas de irrigação, inclusive os elementos integrantes desses sistemas, como máquinas, aparelhos, equipamentos, dispositivos e instrumentos. | 8424.82.29 |
+| 11 | EMPILHADEIRAS; OUTROS VEÍCULOS PARA MOVIMENTAÇÃO DE CARGA E SEMELHANTES, EQUIPADOS COM DISPOSITIVOS DE ELEVAÇÃO |  |
+| 11.1 | Máquina apanhadora e carregadora de cana, autopropulsada | 8427.20.90 |
+| 11.2 | Carregadores para serem acoplados a trator agrícola | 8427.90.00 |
+| 12 | Plainas niveladoras de levantamento hidráulico; valetadeira rebocável, do tipo utilizado exclusivamente na agricultura; raspo-transportador (Scraper), rebocável, de 2 (duas) rodas, com capacidade de carga de 1,00 m3 a 3,00 m3, do tipo utilizado exclusivamente em trabalhos agrícolas | 8430.69.90 |
+| 13 | MÁQUINAS E APARELHOS DE USO AGRÍCOLA, HORTÍCOLA OU FLORESTAL, PARA PREPARAÇÃO OU TRABALHO DO SOLO OU PARA CULTURA |  |
+| 13.1 | Arado de disco | 8432.10.00 |
+
+| 13.2 | Enxadas rotativas | 8432.29.00 |
+| --- | --- | --- |
+| 13.3 | Semeadores-adubadores (NR dada pelo Dec. 24379/19 – efeitos a partir de 26/07/19 – Conv. ICMS 129/19) Redação original: Semeadores-adubadores | 8432.31.10 8432.39.10 8432.30.10 |
+| 13.4 | Outros plantadores e transplantadores (NR dada pelo Dec. 25851/21 – efeitos a partir de 04/11/20 – Conv. ICMS 115/20) Redação original: Outros plantadores e transplantadores | 8432.31.90 8432.30.90 |
+| 13.5 | Espalhadores de estrume e distribuidores de adubos (fertilizantes) (NR dada pelo Dec. 25955/21 – efeitos a partir de 29/12/2020 – Conv. ICMS 146/20) Redação original: Espalhadores de estrume e distribuidores de adubos (fertilizantes) | 8432.41.00 8432.42.00 8432.40.00 |
+| 13.6 | Outras máquinas e aparelhos de uso agrícola, hortícola ou florestal para preparação ou trabalho do solo | 8432.80.00 |
+| 13.7 | Partes de máquinas e aparelhos de uso agrícola, hortícola ou florestal, para preparação ou trabalho do solo ou para cultura | 8432.90.00 |
+| 13.8 | Grades de discos | 8432.21.00 |
+| 14 | MÁQUINAS E APARELHOS PARA COLHEITA OU DEBULHA DE PRODUTOS AGRÍCOLAS, INCLUÍDAS AS ENFARDADEIRAS DE PALHA OU FORRAGEM; E CEIFEIRAS; MÁQUINAS PARA LIMPAR OU SELECIONAR OVOS, FRUTAS OU OUTROS PRODUTOS AGRÍCOLAS |  |
+| 14.1 | Cortadores de grama, motorizados, cujo dispositivo de corte gira num plano horizontal | 8433.11.00 |
+| 14.2 | Outros cortadores de grama | 8433.19.00 |
+| 14.3 | Ceifeiras, incluídas as barras de corte para montagem em tratores, com dispositivo de acondicionamento em fileiras constituído por rotor de dedos e pente | 8433.20.10 |
+| 14.4 | Outras ceifeiras, incluídas as barras de corte para montagem em tratores | 8433.20.90 |
+| 14.5 | Outras máquinas e aparelhos para colher e dispor o feno | 8433.30.00 |
+| 14.6 | Enfardadeiras de palha ou de forragem, incluídas as enfardadeiras-apanhadeiras | 8433.40.00 |
+| 14.7 | Ceifeiras-debulhadoras | 8433.51.00 |
+| 14.8 | Outras máquinas e aparelhos para debulha | 8433.52.00 |
+| 14.9 | Máquinas para colheita de raízes ou tubérculos | 8433.53.00 |
+| 14.10 | Colheitadeiras de algodão, com capacidade para trabalhar até dois sulcos de colheita e potência no volante inferior ou igual a 59,7kW (80HP) | 8433.59.11 |
+| 14.11 | Outras colheitadeiras de algodão | 8433.59.19 |
+| 14.12 | Aparelhos para colheita; máquinas e aparelhos para debulha | 8433.59.90 |
+| 14.13 | Selecionadores de frutas | 8433.60.10 |
+| 14.14 | Máquinas para limpar ou selecionar ovos com capacidade superior ou igual a 36.000 ovos por hora | 8433.60.21 |
+
+| 14.15 | Outras máquinas para limpar ou selecionar ovos | 8433.60.29 |
+| --- | --- | --- |
+| 14.16 | Outras máquinas para limpar ou selecionar produtos agrícolas | 8433.60.90 |
+| 14.17 | Partes de máquinas agrícolas para colheita e debulha | 8433.90.90 |
+| 14.18 | Derriçador manual de café - “mãozinha” | 8467.89.00 |
+| 14.19 | Roçadeiras e podadores com motor elétrico ou não elétrico incorporado, de uso manual. | 8467.89.00 |
+| 15 | Máquinas de ordenhar | 8434.10.00 |
+| 16 | OUTRAS MÁQUINAS E APARELHOS PARA AGRICULTURA, HORTICULTURA, SILVICULTURA, AVICULTURA OU APICULTURA, INCLUÍDOS OS GERMINADORES EQUIPADOS COM DISPOSITIVOS MECÂNICOS OU TÉRMICOS E AS CHOCADEIRAS E CRIADEIRAS PARA AVICULTURA |  |
+| 16.1 | Máquinas e aparelhos para preparação de alimentos ou rações para animais | 8436.10.00 |
+| 16.2 | Chocadeiras e criadeiras | 8436.21.00 |
+| 16.3 | Outros aparelhos para avicultura | 8436.29.00 |
+| 16.4 | Outras máquinas e aparelhos para agricultura, horticultura, silvicultura ou apicultura | 8436.80.00 |
+| 16.5 | Partes de máquinas e aparelhos para avicultura | 8436.91.00 |
+| 16.6 | Partes de máquinas e aparelhos para agricultura, horticultura, silvicultura ou apicultura | 8436.99.00 |
+| 17 | Moto-serras portáteis de corrente, com motor incorporado, não elétrico, de uso agrícola | 8467.81.00 |
+| 18 | Aparelho de radionavegação para uso agrícola | 8526.91.00 |
+| 19 | TRATORES (EXCETO OS CARROS-TRATORES DA POSIÇÃO 8709) |  |
+| 19.1 | Motocultores | 8701.10.00 |
+| 19.2 | Tratores agrícolas de rodas, sem esteiras (NR dada pelo Dec. 24379/19 – efeitos a partir de 26/07/19 – Conv. ICMS 129/19) Redação original: Tratores agrícolas de rodas, sem esteiras | 8701.92.00 8701.93.00 8701.94.90 8701.95.90 8701.90.90 |
+| 20 | Outras bombas, cujo funcionamento não seja o mesmo das bombas volumétricas ou centrífugas | 8413.81.00 |
+| 21 | REBOQUES E SEMI-REBOQUES, PARA QUAISQUER VEÍCULOS; OUTROS VEÍCULOS NÃO AUTOPROPULSADOS |  |
+| 21.1 | Reboques e semi-reboques, autocarregáveis ou autodescarregáveis, para usos agrícolas | 8716.20.00 |
+| 21.2 | Veículos de tração animal | 8716.80.00 |
+| 22 | AVIÕES AGRÍCOLAS A HÉLICE |  |
+| 22.1 | Aviões, à hélice, de peso não superior a 2.000kg, vazios, quando houverem recebido previamente o Certificado de | 8802.20.10 |
+
+|  | Homologação de Tipo expedido pelo órgão competente do Ministério da Aeronáutica |  |
+| --- | --- | --- |
+| 22.2 | Aviões, à hélice, de peso superior a 2.000kg, mas não superior a 15.000kg, vazios, quando houverem recebido previamente o Certificado de Homologação de Tipo expedido pelo órgão competente do Ministério da Aeronáutica | 8802.30.10 |
+| 23 | PARTES DOS VEÍCULOS E APARELHOS DA POSIÇÃO 88.02 |  |
+| 23.1 | Hélices e rotores, e suas partes | 8803.10.00 |
+| 23.2 | Trens de aterrissagem e suas partes | 8803.20.00 |
+| 23.3 | Outras partes de aviões | 8803.30.00 |
+| 23.4 | Outras | 8803.90.00 |
+| 24 | Ovascan | 9027.80.14 |
+| 25 | Estufa agrícola pré-fabricada em estrutura de aço ou alumínio, com coberturas e fechamentos em filmes, telas ou placas de plástico, opcionalmente com janelas e cortinas de acionamento manual ou motorizado, exaustores, iluminação elétrica, bancadas de cultivo e sistemas de aquecimento | 9406.00.10 |
+
+TABELA 3 INSUMOS AGROPECUÁRIOS
+
+ITEM 03 DA PARTE 3 (Convênio ICMS 100/97)
+
+|  | ITEM |  |  | DESCRIÇÃO |  |
+| --- | --- | --- | --- | --- | --- |
+| 01 |  |  | Inseticidas, fungicidas, formicidas, herbicidas, parasiticidas, germicidas, acaricidas, nematicidas, raticidas, desfolhantes, dessecantes, espalhantes, adesivos, estimuladores e inibidores de crescimento (reguladores), vacinas, soros e medicamentos, produzidos para uso na agricultura e na pecuária, inclusive inoculantes, vedada a sua aplicação quando dada ao produto destinação diversa |  |  |
+| 02 |  |  | REVOGADO PELO DEC. 26192/21 – EFEITOS A PARTIR DE 1º.01.22 – Conv. ICMS 26/21 - Ácido nítrico e ácido sulfúrico, ácido fosfórico, fosfato natural bruto e enxofre, saídos dos estabelecimentos extratores, fabricantes ou importadores para: a) estabelecimento onde sejam industrializados adubos simples ou compostos, fertilizantes e fosfato bi-cálcio destinados à alimentação animal; b) estabelecimento produtor agropecuário; c) quaisquer estabelecimentos com fins exclusivos de armazenagem; d) outro estabelecimento da mesma empresa daquela onde se tiver processado a industrialização; |  |  |
+| 03 |  |  | Rações para animais, concentrados, suplementos, aditivos, premix ou núcleo, fabricados pelas respectivas indústrias, devidamente registradas no Ministério da Agricultura, Pecuária e Abastecimento - MAPA, desde que: a) os produtos estejam registrados no órgão competente do MAPA e o número do registro seja indicado no documento fiscal, quando exigido; b) haja o respectivo rótulo ou etiqueta identificando o produto; c) os produtos se destinem exclusivamente ao uso na pecuária; |  |  |
+
+| 04 | Calcário e gesso, destinados ao uso exclusivo na agricultura, como corretivo ou recuperador do solo; |
+| --- | --- |
+| 05 | Semente genética, semente básica, semente certificada de primeira geração - C1, semente certificada de segunda geração - C2, semente não certificada de primeira geração - S1 e semente não certificada de segunda geração - S2, destinadas à semeadura, desde que produzidas sob controle de entidades certificadoras ou fiscalizadoras, bem como as importadas, atendidas as disposições da Lei n. 10.711, de 5 de agosto de 2003, regulamentada pelo Decreto n. 5.153, de 23 de julho de 2004, e as exigências estabelecidas pelos órgãos do MAPA ou por outros órgãos e entidades da Administração Federal e do Estado de Rondônia que mantiverem convênio com aquele Ministério; |
+| 06 | Alho em pó, sorgo, milheto, sal mineralizado, farinhas de peixe, de ostra, de carne, de osso, de pena, de sangue e de víscera, calcário calcítico, caroço de algodão, farelos e tortas de algodão, de babaçu, de cacau, de amendoim, de linhaça, de mamona, de milho e de trigo, farelos de arroz, de girassol, de glúten de milho, de gérmen de milho desengordurado, de quirera de milho, de casca e de semente de uva e de polpa cítrica, glúten de milho, silagens de forrageiras e de produtos vegetais, feno, óleos de aves, resíduos de óleo e gordura de origem animal ou vegetal, descartados por empresas do ramo alimentício, e outros resíduos industriais, destinados à alimentação animal ou ao emprego na fabricação de ração animal |
+| 07 | Esterco animal; |
+| 08 | Mudas de plantas |
+| 09 | Embriões, sêmen congelado ou resfriado, exceto os de bovino, ovos férteis, aves de um dia, exceto as ornamentais, girinos e alevinos |
+| 10 | Enzimas preparadas para decomposição de matéria orgânica animal, classificadas no código 3507.90.4 da NCM/SH |
+| 11 | Gipsita britada destinada ao uso na agropecuária ou na fabricação de sal mineralizado |
+| 12 | Casca de coco triturada para uso na agricultura |
+| 13 | Vermiculita para uso como condicionador e ativador de solo |
+| 14 | Extrato Pirolenhoso Decantado, Piro Alho, Silício Líquido Piro Alho e Bio Bire Plus, para uso na agropecuária |
+| 15 | Óleo, extrato seco e torta de Nim (Azadirachta indica A. Juss) |
+| 16 | Condicionadores de solo e substratos para plantas, desde que os produtos estejam registrados no órgão competente do MAPA e que o número do registro seja indicado no documento fiscal |
+| 17 | Torta de filtro e bagaço de cana, cascas e serragem de pinus e eucalipto, turfa, torta de oleaginosas, resíduo da indústria de celulose (dregs e grits), ossos de bovino auto clavado, borra de carnaúba, cinzas, resíduos agroindustriais orgânicos, destinados para uso exclusivo como matéria prima na fabricação de insumos para a agricultura |
+
+TABELA 4 INSUMOS AGROPECUÁRIOS
+
+ITEM 04 DA PARTE 3 (Convênio ICMS 100/97)
+
+|  | ITEM |  |  | DESCRIÇÃO |  |
+| --- | --- | --- | --- | --- | --- |
+| 01 |  |  | Farelos e tortas de soja e de canola, cascas e farelos de cascas de soja e de canola, sojas desativadas e seus farelos, quando destinados à alimentação animal ou ao emprego na fabricação de ração animal |  |  |
+| 02 |  |  | Milho, quando destinados a produtor, a cooperativa de produtores, a indústria de ração animal ou a órgão oficial de fomento e desenvolvimento agropecuário vinculado ao Estado |  |  |
+| 03 |  |  | REVOGADO PELO DEC. 26192/21 – EFEITOS A PARTIR DE 1º.01.22 – Conv. ICMS 26/21 - Amônia, uréia, sulfato de amônio, nitrato de amônio, nitrocálcio, MAP (mono-amônio fosfato), DAP (di-amônio fosfato), cloreto de potássio, adubos simples e compostos, fertilizantes e DL Metionina e seus análogos, produzidos para uso na agricultura e na pecuária, vedada a sua aplicação quando dada ao produto destinação diversa |  |  |
+| 04 |  |  | Aveia e farelo de aveia, destinados à alimentação animal ou ao emprego na fabricação de ração animal |  |  |
+
+TABELA 5 AERONAVES, PEÇAS, ACESSÓRIOS E OUTRAS MERCADORIAS
+
+ITEM 06 DA PARTE 3 (Convênio ICMS 75/91)
+
+|  | ITEM |  |  | DESCRIÇÃO |  |
+| --- | --- | --- | --- | --- | --- |
+| 01 |  |  | Aeronaves, inclusive veículo aéreo não-tripulado (VANT) |  |  |
+| 02 |  |  | Veículos espaciais |  |  |
+| 03 |  |  |  | Sistemas de aeronave não-tripulada (SANT) |  |
+| 04 |  |  |  | Paraquedas |  |
+| 05 |  |  |  | Aparelhos e dispositivos para lançamento e aterrissagem de veículos aéreos e |  |
+|  |  |  |  | espaciais |  |
+| 06 |  |  |  | Simuladores de voo e similares |  |
+| 07 |  |  |  | Equipamentos de apoio no solo |  |
+| 08 |  |  |  | Equipamentos de auxílio à comunicação, navegação e controle de tráfego aéreo |  |
+| 09 |  |  |  | Partes, peças, acessórios, sistemas ou componentes separados, incluindo |  |
+|  |  |  |  | aqueles destinados ao projeto e desenvolvimento, montagem, integração, testes |  |
+|  |  |  |  | e funcionamento dos produtos de que tratam os itens 01 a 08 desta tabela |  |
+| 10 |  |  |  | Equipamento, gabarito e ferramental, empregados no apoio ao processo |  |
+|  |  |  |  | produtivo e na manutenção, modificação e reparo dos produtos de que tratam |  |
+|  |  |  |  | os itens 01 a 09 desta tabela |  |
+| 11 |  |  |  | Matérias-primas e materiais de uso e consumo utilizados na fabricação, |  |
+|  |  |  |  | manutenção, modificação e reparo dos produtos descritos nos itens 01 a 06, 08 |  |
+|  |  |  |  | e 10, e no funcionamento dos produtos do item 02 desta tabela |  |

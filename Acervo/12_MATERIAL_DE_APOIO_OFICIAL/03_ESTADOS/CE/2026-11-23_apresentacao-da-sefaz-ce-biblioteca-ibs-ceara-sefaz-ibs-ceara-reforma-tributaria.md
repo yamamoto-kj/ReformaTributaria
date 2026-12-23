@@ -42,6 +42,34 @@ ESPECÍFICOS
 REGIME 
 GERAL
 
+<!-- figura 32ea244ec669 -->
+
+> **[Figura, página 2, descrita em texto a partir da imagem]**
+>
+> Diagrama: Visão geral dos regimes
+>
+> Quatro cartões lado a lado, só com os títulos (o slide seguinte traz a explicação de cada um):
+>
+> 1. REGIME GERAL
+> 2. REGIMES DIFERENCIADOS
+> 3. REGIMES ESPECÍFICOS
+> 4. REGIMES FAVORECIDOS
+
+<!-- figura 1f61148d2d75 -->
+
+> **[Figura, página 3, descrita em texto a partir da imagem]**
+>
+> Tabela: Visão geral dos regimes
+>
+> Quatro cartões lado a lado, cada um com o título e a explicação:
+>
+> | Regime | O que é |
+> |---|---|
+> | Regime Geral | Regime padrão de tributação sobre o qual incidirá a cobrança de tributos da maioria dos bens e serviços |
+> | Regimes Diferenciados | Alíquotas reduzidas ou concessão de crédito presumido, justificadas por particularidades setoriais, sociais ou econômicas |
+> | Regimes Específicos | Para setores que não se encaixam muito bem como uma atividade produtiva "Normal" para o qual o IVA foi pensado |
+> | Regimes Favorecidos | Tratamento tributário mais benéfico a determinados setores, visando promover inclusão produtiva, justiça social ou desenvolvimento regional |
+
 <!-- página 3 -->
 VISÃO GERAL DOS REGIMES
 REGIMES 
@@ -117,6 +145,21 @@ regime;
 ▪Alíquota cheia deﬁnida conforme o somatório da CBS (federal) + 
 IBS (estadual e municipal);
 ▪Essa alíquota será única e transparente na nota ﬁscal.
+
+<!-- figura d407f5e96a87 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Tabela: 1. Regime Geral (Regular)
+>
+> Quatro faixas, cada uma com o título à esquerda e os pontos à direita:
+>
+> | Característica | Pontos |
+> |---|---|
+> | Aplicação geral | Aplica-se à maioria dos bens e serviços não incluídos em regimes específicos, diferenciados ou favorecidos;<br>Incide nas operações com bens e serviços, importações, etc. |
+> | Tributação plena | Alíquota cheia definida conforme o somatório da CBS (federal) + IBS (estadual e municipal);<br>Essa alíquota será única e transparente na nota fiscal. |
+> | Não cumulatividade plena | O contribuinte pode creditar-se de todo o imposto recolhido (crédito financeiro) nas etapas anteriores;<br>Garante que o tributo incida somente sobre o valor agregado. |
+> | Incidência ampla e homogênea | Não há distinção entre bens e serviços — tudo entra no mesmo regime;<br>Reduz distorções setoriais e simplifica o sistema. |
 
 <!-- página 7 -->
 EXEMPLOS
@@ -235,6 +278,26 @@ informação e à segurança cibernética.
 2.2. REDUÇÃO DE 60%
 Redução em 60% das alíquotas do IBS e da CBS incidentes sobre operações com:
 
+<!-- figura 4c32c9f2119b -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Texto: redução em 60% das alíquotas do IBS e da CBS (recorte)
+>
+> "**Redução em 60% das alíquotas** do IBS e da CBS incidentes so..." (cortado).
+>
+> Coluna da esquerda:
+>
+> - Serviços de educação;
+> - Serviços de saúde;
+>   - Dispositivos médicos (ex.: seringas);
+>   - Dispositivos de acessibilidade próprios para pessoas com deficiência;
+>   - Medicamentos;
+> - Alimentos destinados ao consumo humano;
+> - Produtos de higiene pessoal e limpeza majoritariamente consumidos por famílias de baixa renda;
+>
+> Coluna da direita (cortada): "Produto... pesque... vegetai...", "Insumo...", "Produç... de even...", "Comuni...", "Atividad...", "Bens e... à segu... informa...".
+
 <!-- página 13 -->
 ▪dispositivos 
 médicos 
@@ -290,6 +353,27 @@ para produzir;
 ▪Entrega produção ﬁnal à empresa 
 contratante.
 ▪Produtor rural integrado.
+
+<!-- figura eaec7f6af79c -->
+
+> **[Figura, página 14, descrita em texto a partir da imagem]**
+>
+> Diagrama: 2.3.1. Produtor rural
+>
+> Dois quadros lado a lado. O da direita explica o termo "produtor rural integrado", citado no da esquerda.
+>
+> **Produtores NÃO CONTRIBUINTES ¹**
+>
+> - Produtor rural pessoa física ou jurídica que auferir **receita inferior a R$ 3.600.000,00 no ano**;
+> - **Produtor rural integrado**.
+>
+> **O que é produtor rural INTEGRADO?**
+>
+> - Tem contrato com **empresa integradora**;
+> - **Recebe insumos, serviços e tecnologia** para produzir;
+> - **Entrega produção final** à empresa contratante.
+>
+> ¹ O **adquirente** do produtor rural não contribuinte **pode ter crédito presumido** (destacado em amarelo).
 
 <!-- página 15 -->
 CRITÉRIOS PARA INCLUSÃO
@@ -352,6 +436,14 @@ Transporte coletivo de passageiros intermunicipal/interestadual.
 E alíquota zero para o transporte público coletivo de passageiros ferroviário e 
 hidroviário de caráter urbano, semiurbano e metropolitano.
 Redução de 40% das alíquotas do IBS e da CBS para operações de:
+
+<!-- figura 73eb54e5e37d -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Texto: redução de alíquotas (recorte)
+>
+> Só o começo das linhas aparece: "Redução de...", "Bares, ... alcoóli...", "Serviço...", "Transp...", "E alíqu... hidrovi...".
 
 <!-- página 20 -->
 MECANISMOS DE SUAVIZAÇÃO

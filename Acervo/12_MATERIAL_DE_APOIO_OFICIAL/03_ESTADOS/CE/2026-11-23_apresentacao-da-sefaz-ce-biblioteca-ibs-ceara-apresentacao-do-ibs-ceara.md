@@ -42,6 +42,25 @@ Cria o Imposto Seletivo, de caráter regulatório,
 para desestimular o consumo de produtos 
 prejudiciais à saúde ou ao meio ambiente.
 
+<!-- figura 5fa19306cc5f -->
+
+> **[Figura, página 2, descrita em texto a partir da imagem]**
+>
+> Diagrama: modelo atual e IVA dual
+>
+> **Modelo atual:**
+>
+> - Tributos federais: PIS (Programa de Interação Social); COFINS (Contribuição para o financiamento da Seguridade Social); IPI (Imposto sobre produtos industrializados); IOF - Seguros (Imposto sobre operações financeiras de seguro).
+> - Tributo estadual: ICMS (Imposto sobre a circulação de mercadorias e serviços).
+> - Tributo municipal: ISS (Imposto sobre serviços).
+>
+> → **IVA DUAL**, após a reforma tributária:
+>
+> - **CBS**, Contribuição sobre Bens e Serviços (regido pela União).
+> - **IBS**, Imposto sobre Bens e Serviços (regido pelo Comitê Gestor).
+>
+> À parte: **Imposto Seletivo**.
+
 <!-- página 3 -->
 ●
 BASE AMPLA - Não faz distinção entre bens materiais e imateriais,
@@ -93,6 +112,20 @@ Considerando o PIB atual
 (R$ 11 trilhões), estamos falando de
 R$ 660 Bi/ano, no mínimo!
 
+<!-- figura 059aef5a52f4 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Slide: "Benefícios da reforma"
+>
+> Três recortes de notícias:
+>
+> - Estadão: "Reforma tributária: mudança nos impostos pode elevar PIB em até 8% em 10 anos, diz estudo". "Efeitos benéficos da eficiência na arrecadação e da redução da burocracia não são imunes, porém, a crises de governabilidade interna e turbulências internacionais, lembra consultoria".
+> - Indústria: "Reforma Tributária vai aumentar o PIB em 20%, projeta consultora". "Painelista de evento realizado pela Fiesp, a consultora (dado de exemplo) crava aumento no PIB do Brasil nos próximos 15 anos".
+> - Valor Investe: "Reforma tributária pode elevar nível do PIB do Brasil em até dois dígitos, estima FMI". "Fundo Monetário Internacional também elevou sua estimativa para o PIB potencial do Brasil de 2% para 2,5%".
+>
+> Destaque: **AUMENTO DE 6 a 20% DO PIB**. "Considerando o PIB atual (R$ 11 trilhões), estamos falando de R$ 660 Bi/ano, no mínimo!"
+
 <!-- página 7 -->
 REFERÊNCIA 
 Maior parte dos produtos e 
@@ -131,6 +164,24 @@ Integral
 Transição 
 Federativa
 * 2040 é um prazo estimado para julgamento dos processos que envolvem o ICMS.
+
+<!-- figura a95fa0f8deb3 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Diagrama: Fases da reforma tributária (linha do tempo)
+>
+> Cinco marcos numa linha, da esquerda para a direita. Cada período aponta para a caixa logo abaixo:
+>
+> | Período | Fase | Ícone |
+> |---|---|---|
+> | 2023 | Votação da PEC | lâmpada |
+> | 2024 a 2025 | Legislativa e Preparatória | balões de conversa |
+> | 2026 a 2032 | Transição Tributária | gráfico de barras |
+> | 2033 a 2040\* | Fiscalização e Cobrança Integral | documento com lupa |
+> | 2029 a 2077 | Transição Federativa | foguete |
+>
+> \* 2040 é um prazo estimado para julgamento dos processos que envolvem o ICMS.
 
 <!-- página 9 -->
 
@@ -234,6 +285,19 @@ municípios;
 ●Participação no Pré-Comitê Gestor do IBS;
 ●Contratação do PROFISCO III;
 ●Campanha de divulgação.
+
+<!-- figura d2ea8750aac1 -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Gráfico: linha do tempo 2024.1 a 2025.2 (recorte)
+>
+> Faixa com quatro semestres. Textos visíveis (os demais estão cortados):
+>
+> - **2024.1:** (acima, cortado) "...FNP e demais Estados."
+> - **2024.2:** "Portaria do Projeto;" e outro item cortado: "Sala IBS[?]".
+> - **2025.1:** "Campanha de divulgação."
+> - **2025.2:** "Participação no Comitê Gestor do IBS;"
 
 <!-- página 17 -->
 O selo é uma homenagem prestada pela  

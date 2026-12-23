@@ -100,69 +100,22 @@ A tabela a seguir fornece exemplos de ativos biológicos, produto agrícola e pr
 
 CPC_29
 
-Ativos biológicos
+| Ativos biológicos | Produto agrícola | Produtos resultantes do processamento após a colheita |
+| --- | --- | --- |
+| Carneiros | Lã | Fio, tapete |
+| Árvores de uma plantação | Madeira | Madeira serrada, celulose |
+| Plantas | Algodão Cana colhida Café | Fio de algodão, roupa Açúcar, álcool Café limpo em grão, moído, torrado |
+| Gado de leite | Leite | Queijo |
+| Porcos | Carcaça | Salsicha, presunto |
+| Arbustos | Folhas | Chá, tabaco |
+| Videiras | Uva | Vinho |
+| Árvores frutíferas | Fruta colhida | Fruta processada |
 
-Produto agrícola
-
-Produtos resultantes do processamento após a colheita
-
-Carneiros
-
-Lã
-
-Fio, tapete
-
-Árvores de uma plantação
-
-Madeira
-
-Madeira serrada, celulose Fio de algodão, roupa
-
-Algodão Plantas
-
-Cana colhida
-
-Açúcar, álcool
-
-Café
-
-Café limpo em grão, moído, torrado
-
-Gado de leite
-
-Leite
-
-Queijo
-
-Porcos
-
-Carcaça
-
-Salsicha, presunto
-
-Arbustos
-
-Folhas
-
-Chá, tabaco
-
-Videiras
-
-Uva
-
-Vinho
-
-Árvores frutíferas
-
-Fruta colhida
-
-Fruta processada
-
-Definições Definições relacionadas com a área agrícola 5.
-
-Os seguintes termos são usados neste Pronunciamento com significados específicos: Atividade agrícola é o gerenciamento da transformação biológica e da colheita de ativos biológicos para venda ou para conversão em produtos agrícolas ou em ativos biológicos adicionais, pela entidade. Produção agrícola é o produto colhido de ativo biológico da entidade. Ativo biológico é um animal e/ou uma planta, vivos. Transformação biológica compreende o processo de crescimento, degeneração, produção e procriação que causam mudanças qualitativa e quantitativa no ativo biológico. Despesa de venda são despesas incrementais diretamente atribuíveis à venda de ativo, exceto despesas financeiras e tributos sobre o lucro.
+Definições Definições relacionadas com a área agrícola 5. Os seguintes termos são usados neste Pronunciamento com significados específicos: Atividade agrícola é o gerenciamento da transformação biológica e da colheita de ativos biológicos para venda ou para conversão em produtos agrícolas ou em ativos biológicos adicionais, pela entidade. Produção agrícola é o produto colhido de ativo biológico da entidade. Ativo biológico é um animal e/ou uma planta, vivos. Transformação biológica compreende o processo de crescimento, degeneração, produção e procriação que causam mudanças qualitativa e quantitativa no ativo biológico. Despesa de venda são despesas incrementais diretamente atribuíveis à venda de ativo, exceto despesas financeiras e tributos sobre o lucro.
 
 CPC_29
+
+3
 
 Grupo de ativos biológicos é um conjunto de animais ou plantas vivos semelhantes. Colheita é a extração do produto de ativo biológico ou a cessação da vida desse ativo biológico. 6.
 
@@ -394,157 +347,34 @@ CPC_29
 
 Apêndice Exemplos ilustrativos Este Apêndice acompanha, mas não faz parte do Pronunciamento. O Exemplo 1 ilustra como as evidenciações solicitadas no Pronunciamento podem ser utilizadas por uma fazenda de gado leiteiro. Este Pronunciamento encoraja a separação da mudança no valor justo menos despesa de venda dos ativos biológicos entre mudanças físicas e mudanças de preço. A separação é refletida no Exemplo 1. O Exemplo 2 ilustra como separar mudanças físicas e de preços. A demonstração contábil no Exemplo 1 não está de acordo com todos os requisitos exigidos de evidenciação e de apresentação de todos os Pronunciamentos do CPC. Portanto, alterações podem ser apropriadas. Exemplo 1
 
-ATIVO
+| XYZ Ltda. Balanço Patrimonial |  |  |  |
+| --- | --- | --- | --- |
+|  | Notas | 31 dezembro/X1 | 31 dezembro/X0 |
+| ATIVO Ativo circulante Caixa Contas a receber e outros recebíveis Estoques Total do ativo circulante Ativo não circulante Ativo imobilizado Rebanho para leite – imaturosa Rebanho para leite – madurosa Subtotal – ativos biológicos Equipamentos (líquido) Total do ativo não circulante Total do ativo PATRIMÔNIO LÍQUIDO E PASSIVO | (3) | 10.000 88.000 82.950 180.950 52.060 372.990 425.050 1.462.650 1.887.700 2.068.650 | 10.000 65.000 70.650 145.650 47.730 411.840 459.570 1.409.800 1.869.370 2.015.020 |
 
-XYZ Ltda. Balanço Patrimonial Notas 31 dezembro/X1
-
-31 dezembro/X0
-
-Ativo circulante Caixa
-
-10.000
-
-10.000
-
-Contas a receber e outros recebíveis
-
-88.000
-
-65.000
-
-Estoques
-
-82.950
-
-70.650
-
-180.950
-
-145.650
-
-Rebanho para leite – imaturosa
-
-52.060
-
-47.730
-
-Rebanho para leite – madurosa
-
-372.990
-
-411.840
-
-Subtotal – ativos biológicos
-
-425.050
-
-459.570
-
-1.462.650
-
-1.409.800
-
-Total do ativo não circulante
-
-1.887.700
-
-1.869.370
-
-Total do ativo
-
-2.068.650
-
-2.015.020
-
-Total do ativo circulante Ativo não circulante Ativo imobilizado
-
-Equipamentos (líquido)
-
-(3)
-
-PATRIMÔNIO LÍQUIDO E PASSIVO
+CPC_29
 
 14
 
-CPC_29
+| Passivo circulante Fornecedores e outras contas a pagar Total do passivo circulante Patrimônio Líquido Capital realizado Reservas Total do patrimônio líquido Total do patrimônio líquido e passivo |  | 165.822 165.822 1.000.000 902.828 1.902.828 2.068.650 | 150.020 150.020 1.000.000 865.000 1.865.000 2.015.020 |
+| --- | --- | --- | --- |
 
-Passivo circulante Fornecedores e outras contas a pagar
+(a) A entidade é encorajada, mas não obrigada, a fornecer uma descrição quantitativa de
 
-165.822
+cada grupo de ativos biológicos, distinguindo entre ativos para consumo e para produção ou entre ativos maduros e imaturos, conforme apropriado. A entidade deve divulgar a base para a definição de tais distinções.
 
-150.020
+| XYZ Ltda. Demonstração do Resultado do Período * |  |  |
+| --- | --- | --- |
+|  | Notas | Exercício encerrado em 31/12/20X1 |
+| Valor da venda do leite produzido Ganho decorrente da mudança de valor justo menos a despesa estimada de venda do rebanho para produção de leite Materiais consumidos Mão-de-obra Depreciação Outros custos Lucro da operação Imposto sobre o resultado Lucro do período | (3) | 518.240 39.930 558.170 (137.523) (127.283) (15.250) (197.092) (477.148) 81.022 (43.194) 37.828 |
 
-Total do passivo circulante
+(*) Esta Demonstração do Resultado classifica os gastos conforme sua natureza, de
 
-165.822
-
-150.020
-
-Capital realizado
-
-1.000.000
-
-1.000.000
-
-Reservas
-
-902.828
-
-865.000
-
-1.902.828
-
-1.865.000
-
-2.068.650
-
-2.015.020
-
-Patrimônio Líquido
-
-Total do patrimônio líquido Total do patrimônio líquido e passivo
-
-(a) A entidade é encorajada, mas não obrigada, a fornecer uma descrição quantitativa de cada grupo de ativos biológicos, distinguindo entre ativos para consumo e para produção ou entre ativos maduros e imaturos, conforme apropriado. A entidade deve divulgar a base para a definição de tais distinções. XYZ Ltda. Demonstração do Resultado do Período * Notas Exercício encerrado em 31/12/20X1 Valor da venda do leite produzido
-
-518.240
-
-Ganho decorrente da mudança de valor justo menos a despesa estimada de venda do rebanho para produção de leite
-
-(3)
-
-39.930 558.170
-
-Materiais consumidos
-
-(137.523)
-
-Mão-de-obra
-
-(127.283)
-
-Depreciação
-
-(15.250)
-
-Outros custos
-
-(197.092) (477.148)
-
-Lucro da operação
-
-81.022
-
-Imposto sobre o resultado
-
-(43.194)
-
-Lucro do período
-
-37.828
-
-(*) Esta Demonstração do Resultado classifica os gastos conforme sua natureza, de acordo com o permitido pelo Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, o qual determina que, se a demonstração não tiver esse formato, deve ter seus gastos assim dispostos em notas explicativas. O Pronunciamento Técnico CPC 26 encoraja a apresentação de análise das despesas da Demonstração do Resultado. 15
+acordo com o permitido pelo Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, o qual determina que, se a demonstração não tiver esse formato, deve ter seus gastos assim dispostos em notas explicativas. O Pronunciamento Técnico CPC 26 encoraja a apresentação de análise das despesas da Demonstração do Resultado.
 
 CPC_29
+
+15
 
 Demonstração da Mutação do Patrimônio Líquido XYZ Ltda. Encerrada em 31 de dezembro de 20X1
 

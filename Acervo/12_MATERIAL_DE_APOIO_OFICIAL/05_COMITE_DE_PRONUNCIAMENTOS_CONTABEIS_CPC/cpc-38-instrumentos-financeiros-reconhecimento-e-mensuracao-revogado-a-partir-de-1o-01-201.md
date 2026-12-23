@@ -22,331 +22,141 @@ palavras_chave:
 
 # CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração (revogado a partir de 1º/01/2018)
 
-O Pronunciamento CPC 48 – Instrumentos Financeiros revoga, a partir de 1º de janeiro de 2018, ou quando requerido ou determinado por órgão regulador, o CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração, exceto para as entidades que utilizem o CPC PME – Contabilidade para Pequenas e Médias Empresas, de acordo com o item 11.2, alínea (b); para as entidades que optarem por utilizar a opção de registro de hedge accounting de acordo com o disposto nos itens 81A, 89 a 94 e AG114 a AG132, conforme facultam os itens 5.2.3, 5.3.2, 5.7.1, 5.7.2, 5.73 e 6.1.3 do Pronunciamento; e para as entidades seguradoras que optarem por continuar a utilizar o CPC 38 até 1º de janeiro de 2021, exceto se outra data for requerida ou definida por órgão regulador, conforme item 20A incluído no CPC 11 – Contratos de Seguro. COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 38 Instrumentos Financeiros: Reconhecimento e Mensuração Correlação às Normas Internacionais de Contabilidade – IAS 39 Sumário
+| O Pronunciamento CPC 48 – Instrumentos Financeiros revoga, a partir de 1º de janeiro de |  |
+| --- | --- |
+| 2018, ou quando requerido ou determinado por órgão regulador, o CPC 38 – Instrumentos |  |
+| Financeiros: Reconhecimento e Mensuração, exceto para as entidades que utilizem o CPC |  |
+| PME – Contabilidade para Pequenas e Médias Empresas, de acordo com o item 11.2, alínea |  |
+| (b); para as entidades que optarem por utilizar a opção de registro de hedge accounting de |  |
+| acordo com o disposto nos itens 81A, 89 a 94 e AG114 a AG132, conforme facultam os itens |  |
+| 5.2.3, 5.3.2, 5.7.1, 5.7.2, 5.73 e 6.1.3 do Pronunciamento; e para as entidades seguradoras que |  |
+| optarem por continuar a utilizar o CPC 38 até 1º de janeiro de 2021, exceto se outra data for |  |
+| requerida ou definida por órgão regulador, conforme item 20A incluído no CPC 11 – |  |
+| Contratos de Seguro. |  |
 
-Item
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-OBJETIVO
+PRONUNCIAMENTO TÉCNICO CPC 38
 
-ALCANCE
+Instrumentos Financeiros: Reconhecimento e Mensuração
 
-2–7
+Correlação às Normas Internacionais de Contabilidade – IAS 39
 
-DEFINIÇÕES
-
-8–9
-
-DERIVATIVOS EMBUTIDOS
-
-10 – 13
-
-RECONHECIMENTO E DESRECONHECIMENTO
-
-14 – 42
-
-Reconhecimento inicial Desreconhecimento de ativo financeiro Transferências que se qualificam para desreconhecimento Transferências que não se qualificam para desreconhecimento
-
-14 15 – 37 24 – 28 29
-
-Envolvimento continuado em ativos transferidos
-
-30 – 35
-
-Todas as transferências
-
-36 - 37
-
-Compra ou venda regular de ativo financeiro
-
-38
-
-Desreconhecimento de passivo financeiro
-
-39 – 42
-
-MENSURAÇÃO
-
-43 – 70
-
-Mensuração inicial de ativos e de passivos financeiros
-
-43 – 44
-
-Mensuração posterior de ativos financeiros
-
-45 – 46
-
-Mensuração posterior de passivos financeiros
-
-47
-
-Considerações sobre a mensuração pelo valor justo
-
-48 – 49
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 7 |
+| DEFINIÇÕES | 8 – 9 |
+| DERIVATIVOS EMBUTIDOS | 10 – 13 |
+| RECONHECIMENTO E DESRECONHECIMENTO | 14 – 42 |
+| Reconhecimento inicial | 14 |
+| Desreconhecimento de ativo financeiro | 15 – 37 |
+| Transferências que se qualificam para desreconhecimento | 24 – 28 |
+| Transferências que não se qualificam para desreconhecimento | 29 |
+| Envolvimento continuado em ativos transferidos | 30 – 35 |
+| Todas as transferências | 36 - 37 |
+| Compra ou venda regular de ativo financeiro | 38 |
+| Desreconhecimento de passivo financeiro | 39 – 42 |
+| MENSURAÇÃO | 43 – 70 |
+| Mensuração inicial de ativos e de passivos financeiros | 43 – 44 |
+| Mensuração posterior de ativos financeiros | 45 – 46 |
+| Mensuração posterior de passivos financeiros | 47 |
+| Considerações sobre a mensuração pelo valor justo | 48 – 49 |
 
 CPC_38
 
-Reclassificação
+| Reclassificação | 50 – 54 |
+| --- | --- |
+| Ganhos e perdas | 55 – 57 |
+| Perda do valor recuperável e perda por não recebimento de ativos financeiros | 58 – 70 |
+| Ativos financeiros contabilizados pelo custo amortizado | 63 – 65 |
+| Ativos financeiros contabilizados pelo custo | 66 |
+| Ativos financeiros disponíveis para venda | 67 – 70 |
+| HEDGE | 71 – 102 |
+| Instrumento de hedge | 72 – 77 |
+| Instrumentos que se qualificam | 72 – 73 |
+| Designação de instrumento de hedge | 74 – 77 |
+| Objeto de hedge | 78 – 84 |
+| Itens que se qualificam | 78 – 80 |
+| Designação de itens financeiros como objeto de hedge | 81 – 81A |
+| Designação de itens não financeiros como objeto de hedge | 82 |
+| Designação de grupos de itens como objeto de hedge | 83 – 84 |
+| Contabilidade de hedge | 85 – 102 |
+| Hedge de valor justo | 89 – 94 |
+| Hedge de fluxo de caixa | 95 – 101 |
+| Hedge de investimento líquido | 102 |
+| APÊNDICE A – GUIA DE APLICAÇÃO |  |
+| Alcance | AG1 – AG4A |
+| Definições | AG4B – AG26 |
+| Mensuração pelo valor justo por meio do resultado | AG4B – AG4K |
+| Taxa efetiva de juros | AG5 – AG8 |
+| Derivativos | AG9 – AG12A |
+| Custo de transação | AG13 |
+| Ativos e passivos financeiros mantidos para negociação | AG14 – AG15 |
+| Investimentos mantidos até o vencimento | AG16 – AG25 |
+| Empréstimos e recebíveis | AG26 |
+| Derivativos embutidos | AG27 – AG33B |
+| Instrumentos que contém derivativos embutidos | AG33A – AG33B |
 
-50 – 54
-
-Ganhos e perdas
-
-55 – 57
-
-Perda do valor recuperável e perda por não recebimento de ativos financeiros
-
-58 – 70
-
-Ativos financeiros contabilizados pelo custo amortizado
-
-63 – 65
-
-Ativos financeiros contabilizados pelo custo
-
-66
-
-Ativos financeiros disponíveis para venda
-
-67 – 70
-
-HEDGE
-
-71 – 102
-
-Instrumento de hedge
-
-72 – 77
-
-Instrumentos que se qualificam
-
-72 – 73
-
-Designação de instrumento de hedge
-
-74 – 77
-
-Objeto de hedge
-
-78 – 84
-
-Itens que se qualificam
-
-78 – 80
-
-Designação de itens financeiros como objeto de hedge Designação de itens não financeiros como objeto de hedge Designação de grupos de itens como objeto de hedge
-
-81 – 81A 82 83 – 84
-
-Contabilidade de hedge
-
-85 – 102
-
-Hedge de valor justo
-
-89 – 94
-
-Hedge de fluxo de caixa
-
-95 – 101
-
-Hedge de investimento líquido
-
-102
-
-APÊNDICE A – GUIA DE APLICAÇÃO Alcance
-
-AG1 – AG4A
-
-Definições
-
-AG4B – AG26
-
-Mensuração pelo valor justo por meio do resultado
-
-AG4B – AG4K
-
-Taxa efetiva de juros
-
-AG5 – AG8
-
-Derivativos
-
-AG9 – AG12A
-
-Custo de transação
-
-AG13
-
-Ativos e passivos financeiros mantidos para negociação
-
-AG14 – AG15
-
-Investimentos mantidos até o vencimento
-
-AG16 – AG25
-
-Empréstimos e recebíveis
-
-AG26 AG27 – AG33B
-
-Derivativos embutidos Instrumentos que contém derivativos embutidos
-
-AG33A – AG33B
+2
 
 CPC_38_Rev17
 
-Reconhecimento e desreconhecimento
+| Reconhecimento e desreconhecimento | AG34 – AG63 |
+| --- | --- |
+| Reconhecimento inicial | AG34 – AG35 |
+| Desreconhecimento de ativo financeiro | AG36 – AG52 |
+| Avaliação da transferência dos riscos e benefícios de propriedade | AG39 – AG41 |
+| Avaliação da transferência do controle | AG42 – AG44 |
+| Transferências que se qualificam para desreconhecimento | AG45 – AG46 |
+| Transferências que não se qualificam para desreconhecimento | AG47 |
+| Envolvimento continuado em ativo transferido | AG48 |
+| Todas as transferências | AG49 – AG50 |
+| Exemplos | AG51 – AG52 |
+| Compra ou venda regular de ativo financeiro | AG53 – AG56 |
+| Desreconhecimento de passivo financeiro | AG57 – AG63 |
+| Mensuração | AG64 – AG93 |
+| Mensuração inicial de ativos e de passivos financeiros | AG64 – AG65 |
+| Mensuração posterior de ativos financeiros | AG66 – AG68 |
+| Considerações sobre a mensuração pelo valor justo | AG69 – AG82 |
+| Mercado ativo: preço cotado | AG71 – AG73 |
+| Sem mercado ativo: técnica de avaliação | AG74 – AG79 |
+| Sem mercado ativo: instrumento patrimonial | AG80 – AG81 |
+| Inputs para técnicas de avaliação | AG82 |
+| Ganhos e perdas | AG83 |
+| Perda por redução ao valor recuperável de ativos e perda por não recebimento de ativos financeiro | AG84 – AG93 |
+| Ativos financeiros contabilizados pelo custo amortizado | AG84 – AG92 |
+| Rendimento de juros após reconhecimento de perda por redução ao valor recuperável de ativos | AG93 |
+| Hedge | AG94 – AG132 |
+| Instrumentos de hedge | AG94 – AG97 |
+| Instrumentos que se qualificam | AG94 – AG97 |
+| Objetos de hedge Itens que se qualificam | AG98 – AG101 AG98 – AG99B |
+| Designação de itens financeiros como objeto de hedge | AG99C – AG99D |
 
-AG34 – AG63
-
-Reconhecimento inicial
-
-AG34 – AG35
-
-Desreconhecimento de ativo financeiro
-
-AG36 – AG52
-
-Avaliação da transferência dos riscos e benefícios de propriedade
-
-AG39 – AG41
-
-Avaliação da transferência do controle
-
-AG42 – AG44
-
-Transferências que se qualificam para desreconhecimento
-
-AG45 – AG46
-
-Transferências que não se qualificam para desreconhecimento
-
-AG47
-
-Envolvimento continuado em ativo transferido
-
-AG48
-
-Todas as transferências
-
-AG49 – AG50
-
-Exemplos
-
-AG51 – AG52
-
-Compra ou venda regular de ativo financeiro
-
-AG53 – AG56
-
-Desreconhecimento de passivo financeiro
-
-AG57 – AG63 AG64 – AG93
-
-Mensuração Mensuração inicial de ativos e de passivos financeiros
-
-AG64 – AG65
-
-Mensuração posterior de ativos financeiros
-
-AG66 – AG68
-
-Considerações sobre a mensuração pelo valor justo
-
-AG69 – AG82
-
-Mercado ativo: preço cotado
-
-AG71 – AG73
-
-Sem mercado ativo: técnica de avaliação
-
-AG74 – AG79
-
-Sem mercado ativo: instrumento patrimonial
-
-AG80 – AG81
-
-Inputs para técnicas de avaliação
-
-AG82
-
-Ganhos e perdas
-
-AG83
-
-Perda por redução ao valor recuperável de ativos e perda por não recebimento de ativos financeiro
-
-AG84 – AG93
-
-Ativos financeiros contabilizados pelo custo amortizado
-
-AG84 – AG92
-
-Rendimento de juros após reconhecimento de perda por redução ao valor recuperável de ativos
-
-AG93 AG94 – AG132
-
-Hedge Instrumentos de hedge
-
-AG94 – AG97
-
-Instrumentos que se qualificam
-
-AG94 – AG97
-
-Objetos de hedge Itens que se qualificam
-
-AG98 – AG101 AG98 – AG99B
-
-Designação de itens financeiros como objeto de hedge
-
-AG99C – AG99D
+3
 
 CPC_38_Rev17
 
-Designação de itens não financeiros como objeto de hedge
+| Designação de itens não financeiros como objeto de hedge | AG100 |
+| --- | --- |
+| Designação de grupos de itens como objeto de hedge | AG101 |
+| Contabilidade de hedge | AG102 – AG132 |
+| Avaliação da eficácia do hedge | AG105 – AG113 |
+| Contabilidade de hedge de valor justo para hedge de carteira de risco de taxa de juros | AG114 – AG132 |
+| APÊNDICE B – REMENSURAÇÃO DE DERIVATIVOS EMBUTIDOS (IFRIC 9) |  |
+| Referências |  |
+| Antecedentes | B1 – B2 |
+| Alcance | B3 – B5 |
+| Assuntos do apêndice | B6 |
+| Consenso | B7 – B8 |
 
-AG100
+Objetivo 1. O objetivo deste CPC é estabelecer princípios para reconhecer e mensurar ativos financeiros, passivos financeiros e alguns contratos de compra e venda de itens não financeiros. Os requisitos para apresentar os instrumentos financeiros estão no Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação, e os requisitos para divulgar informações a respeito de instrumentos financeiros estão no Pronunciamento Técnico CPC 40 – Instrumentos Financeiros: Evidenciação. Alcance 2. Este Pronunciamento Técnico deve ser aplicado por todas as entidades a todos os tipos de instrumentos financeiros exceto:
 
-Designação de grupos de itens como objeto de hedge
+(a) aqueles representados por participações em controladas, coligadas e empreendimentos
 
-AG101
+conjuntos que sejam contabilizados segundo os Pronunciamentos Técnicos CPC 35 – Demonstrações Separadas, CPC 36 – Demonstrações Consolidadas, CPC 18 – Investimento em Coligada e CPC 19 – Participação em Empreendimento Controlado em Conjunto (Joint Venture). Contudo, as entidades devem aplicar este Pronunciamento a uma participação em controlada, coligada ou empreendimento conjunto que, de acordo com os Pronunciamentos supramencionados, seja contabilizada segundo este Pronunciamento. As entidades também devem aplicar este Pronunciamento a derivativos de participação em controlada, coligada ou empreendimento conjunto, a não ser que o derivativo satisfaça a definição de instrumento patrimonial contida no Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação;
 
-Contabilidade de hedge
-
-AG102 – AG132
-
-Avaliação da eficácia do hedge
-
-AG105 – AG113
-
-Contabilidade de hedge de valor justo para hedge de carteira de risco de taxa de juros
-
-AG114 – AG132
-
-APÊNDICE B – REMENSURAÇÃO DE DERIVATIVOS EMBUTIDOS (IFRIC 9) Referências Antecedentes
-
-B1 – B2
-
-Alcance
-
-B3 – B5 B6
-
-Assuntos do apêndice
-
-B7 – B8
-
-Consenso
-
-Objetivo 1.
-
-O objetivo deste CPC é estabelecer princípios para reconhecer e mensurar ativos financeiros, passivos financeiros e alguns contratos de compra e venda de itens não financeiros. Os requisitos para apresentar os instrumentos financeiros estão no Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação, e os requisitos para divulgar informações a respeito de instrumentos financeiros estão no Pronunciamento Técnico CPC 40 – Instrumentos Financeiros: Evidenciação.
-
-Alcance 2.
-
-Este Pronunciamento Técnico deve ser aplicado por todas as entidades a todos os tipos de instrumentos financeiros exceto: (a) aqueles representados por participações em controladas, coligadas e empreendimentos conjuntos que sejam contabilizados segundo os Pronunciamentos Técnicos CPC 35 – Demonstrações Separadas, CPC 36 – Demonstrações Consolidadas, CPC 18 – Investimento em Coligada e CPC 19 – Participação em Empreendimento Controlado em Conjunto (Joint Venture). Contudo, as entidades devem aplicar este Pronunciamento a uma participação em controlada, coligada ou empreendimento conjunto que, de acordo com os Pronunciamentos supramencionados, seja contabilizada segundo este Pronunciamento. As entidades também devem aplicar este Pronunciamento a derivativos de participação em controlada, coligada ou empreendimento conjunto, a não ser que o derivativo satisfaça a definição de instrumento patrimonial contida no Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação;
+4
 
 CPC_38_Rev17
 
@@ -1083,6 +893,54 @@ não
 Desreconheça ativo.
 
 sim Continue reconhecendo o ativo na medida da participação da empresa no seu controle.
+
+<!-- figura cd417a8bb69c -->
+
+> **[Figura, página 63, descrita em texto a partir da imagem]**
+>
+> Fluxo: Desreconhecimento de ativo financeiro, em seis etapas (CPC 38)
+>
+> O fluxo desce de cima para baixo. Linhas horizontais separam as etapas; a coluna da esquerda traz o nome de cada uma.
+>
+> **Primeira etapa**
+>
+> 1. Consolidar todas as subsidiárias ~~(incluindo qualquer Sociedade de Propósito Específico)~~. (Item 15) (\*) O trecho entre parênteses aparece riscado na figura. Segue para o passo 2.
+>
+> **Segunda etapa**
+>
+> 2. Determinar se os critérios de desreconhecimento serão aplicados para uma parte do ativo ou todo o ativo. (Item 16) Segue para o passo 3.
+>
+> **Terceira etapa**
+>
+> 3. Os direitos de recebimento dos fluxos de caixa [do] ativo venceram? (Item 17(a))
+>    - Sim → **Desreconheça o ativo.** (fim)
+>    - Não → passo 4.
+>
+> **Quarta etapa**
+>
+> 4. A entidade transferiu os direitos de recebimento dos fluxos de caixa do ativo? (Item 18(a))
+>    - Não → passo 5.
+>    - Sim: a figura não desenha nenhuma seta para esta resposta.
+> 5. A entidade assumiu uma obrigação de pagar os fluxos de caixa do ativo? (Item 18(b))
+>    - Não → **Continue reconhecendo o ativo.** (fim)
+>    - Sim → passo 6.
+>
+> **Quinta etapa**
+>
+> 6. A entidade transferiu essencialmente todos os riscos e benefícios d[o] ativo? (Item 20(a)) (o fim da linha está cortado na figura)
+>    - Sim → **Desreconheça o ativo.** (fim)
+>    - Não → passo 7.
+> 7. A entidade manteve essencialmente todos os riscos e benefícios do ativo? (Item 20(b))
+>    - Sim → **Continue reconhecendo o ativo.** (fim)
+>    - Não → passo 8.
+>
+> **Sexta etapa**
+>
+> 8. A entidade manteve o controle do ativo? (Item 20(c))
+>    - Não → **Desreconheça o ativo.** (fim)
+>    - Sim → **Continue reconhecendo o ativo na medida da participação da empresa no seu controle.** (fim)
+>
+> (\*) (Alterado pela Revisão CPC 03)
 
 (*) (Alterado pela Revisão CPC 03)
 

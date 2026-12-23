@@ -29,6 +29,16 @@ Envie esta notícia ou guarde uma versão para consulta.
 
 Copiar link Imprimir
 
+<!-- figura fb414e1f43d6 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: capa "Arquitetura do IBS no Agronegócio"
+>
+> **Arquitetura do IBS no Agronegócio**
+>
+> Mapeamento definitivo das regras para Produtores Rurais, limites de conformidade e a mecânica dos Créditos Presumidos na nova Reforma Tributária.
+
 ## Live da SEFIN-RO reúne mais de 300 participantes e esclarece impactos da Reforma Tributária para o Agronegócio e Produtores Rurais
 
 A Secretaria de Estado de Finanças de Rondônia (SEFIN-RO) realizou, no dia 03 de junho de 2026, uma importante transmissão ao vivo voltada ao setor do agronegócio e aos produtores rurais do Estado. O evento, transmitido pelo canal oficial da SEFIN-RO no YouTube, contou com a participação dos Auditores Fiscais de Tributos Estaduais Alisson Jorge Magalhães Meneses , Anderson Aparecido Arnaut e Emerson Boritza como expositores.

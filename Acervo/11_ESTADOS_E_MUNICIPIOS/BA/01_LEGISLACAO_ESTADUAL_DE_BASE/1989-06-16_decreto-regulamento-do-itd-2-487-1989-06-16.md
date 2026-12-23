@@ -452,64 +452,75 @@ IV - quando o tributo houver sido pago a maior.
 
 acompanhada do valor das penalidades e acréscimos tributários recolhidos indevidamente.
 
-**Art. 43.** As restituições do imposto pago voluntariamente serão feitas pelo líquido, com dedução das despesas administrativas.
+Art. 43. As restituições do imposto pago voluntariamente serão feitas pelo líquido, com dedução das despesas administrativas.
 
-**Parágrafo único.** A restituição será integral quando tiver havido erro do servidor incumbido da cobrança.
+Parágrafo único. A restituição será integral quando tiver havido erro do servidor incumbido da cobrança.
 
 CAPÍTULO X Disposições Finais
 
-**Art. 44.** As reclamações e recursos contra a incidência, avaliação, fiscalização e cobrança do imposto, e os pedidos de restituição obedecerão as normas do RPAF.
+Art. 44. As reclamações e recursos contra a incidência, avaliação, fiscalização e cobrança do imposto, e os pedidos de restituição obedecerão as normas do RPAF.
 
-**Art. 45.** Na aquisição de terrenos ou fração ideal de terreno sujeita ao ITD, cumulada com contrato de construção, deverá ser comprovada a preexistência do referido contrato, sob pena de ser exigido o imposto sobre o imóvel, incluídos a construção e benfeitorias no estado em que se encontrar por ocasião do ato translativo da propriedade ou direito real.
+Art. 45. Na aquisição de terrenos ou fração ideal de terreno sujeita ao ITD, cumulada com contrato de construção, deverá ser comprovada a preexistência do referido contrato, sob pena de ser exigido o imposto sobre o imóvel, incluídos a construção e benfeitorias no estado em que se encontrar por ocasião do ato translativo da propriedade ou direito real.
 
-**Parágrafo único.** Poderão ser exigidos outros documentos comprobatórios da anterioridade da aquisição, a critério da Fazenda Pública Estadual e a cargo do interessado na não incidência.
+Parágrafo único. Poderão ser exigidos outros documentos comprobatórios da anterioridade da aquisição, a critério da Fazenda Pública Estadual e a cargo do interessado na não incidência.
 
-**Art. 46.** Este Regulamento entrará em vigor na data de sua publicação, retroagindo seus efeitos a 1º de março de 1989. GABINETE DO GOVERNADOR, em 16 de junho de 1989. NILO COELHO Sérgio Gaudenzi Nota: O anexo foi revogado pelo Decreto nº 14.372, de 28/03/13, DOE de 29/03/13, efeitos a partir de 29/03/13. A redação anterior do Anexo foi dada pelo Decreto nº 1.342, de 13/07/92, DOE de 14/07/92, efeitos a partir de 14/07/92 até 28/03/13.
+Art. 46. Este Regulamento entrará em vigor na data de sua publicação, retroagindo seus efeitos a 1º de março de 1989.
 
-ANEXO - REVOGADO TABELA A QUE SE REFERE O ARTIGO 17, INCISO II, DO DECRETO Nº 2.487, DE 16.06.89, ATUALIZADA NOS TERMOS DO ARTIGO 1º DESTE DECRETO GRAU DE PARENTESCO
+GABINETE DO GOVERNADOR, em 16 de junho de 1989.
 
-A PARTIR DE 3.085 UFIR A 61.700 UFIR
+NILO COELHO
 
-ENTRE 61.700 E 617.000 UFIR ACIMA DE 617.000 UFIR
+Sérgio Gaudenzi
 
-Linha reta, cônjuges, entre irmãos Entre tios e sobrinhos; entre avós e netos, e, entre primos irmãos Além do 5º grau e não parentes
+Nota: O anexo foi revogado pelo Decreto nº 14.372, de 28/03/13, DOE de 29/03/13, efeitos a partir de 29/03/13. A redação anterior do Anexo foi dada pelo Decreto nº 1.342, de 13/07/92, DOE de 14/07/92, efeitos a partir de 14/07/92 até 28/03/13.
 
-4%
-
-6%
-
-10%
-
-8%
-
-10%
-
-15%
-
-15%
-
-20%
-
-25%
+|  | ANEXO - REVOGADO |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | TABELA A QUE SE REFERE O ARTIGO 17, INCISO II, DO DECRETO Nº 2.487, DE 16.06.89, |  |  |  |  |
+|  | ATUALIZADA NOS TERMOS DO ARTIGO 1º DESTE DECRETO |  |  |  |  |
+| GRAU DE PARENTESCO |  | A PARTIR DE 3.085 UFIR A | ENTRE 61.700 E 617.000 UFIR | ACIMA DE 617.000 UFIR |  |
+|  |  | 61.700 UFIR |  |  |  |
+| Linha reta, cônjuges, entre |  | 4% | 6% | 10% |  |
+| irmãos |  |  |  |  |  |
+| Entre tios e sobrinhos; |  | 8% | 10% | 15% |  |
+| entre avós e netos, e, |  |  |  |  |  |
+| entre primos irmãos |  |  |  |  |  |
+| Além do 5º grau e não |  | 15% | 20% | 25% |  |
+| parentes |  |  |  |  |  |
 
 Nota: Redação anterior dada ao Anexo pelo Decreto nº 2.943, de 24/10/89, DOE de 25/10/89, efeitos de 25/10/89 a 13/07/92.
 
-ANEXO TABELA A QUE SE REFERE O ARTIGO 17, INCISO II, DO DECRETO Nº 2.487, DE 16.06.89 E ATUALIZADA NOS TERMOS DO ARTIGO 1º DESTE DECRETO GRAU DE PARENTESCO A PARTIR DE 3.085 ENTRE 61700 E 617.000 ACIMA DE 617.000 BTN'S A 61.700 BTN'S BTN'S BTN'S Linha reta, cônjuges, entre 4 6 10 irmãos decreto_1989_2487_itd_regulamento
+|  | ANEXO |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | TABELA A QUE SE REFERE O ARTIGO 17, INCISO II, DO DECRETO Nº 2.487, DE 16.06.89 E |  |  |  |  |
+|  | ATUALIZADA NOS TERMOS DO ARTIGO 1º DESTE DECRETO |  |  |  |  |
+| GRAU DE PARENTESCO |  | A PARTIR DE 3.085 | ENTRE 61700 E 617.000 | ACIMA DE 617.000 |  |
+|  |  | BTN'S A 61.700 BTN'S | BTN'S | BTN'S |  |
+| Linha reta, cônjuges, entre |  | 4 | 6 | 10 |  |
+| irmãos |  |  |  |  |  |
 
-Entre tios e sobrinhos; entre avós e netos, e, entre primos irmãos Além do 5º grau e não parentes
+decreto_1989_2487_itd_regulamento
 
-10
-
-15
-
-15
-
-20
-
-25
+| Entre tios e sobrinhos; | 8 | 10 | 15 |
+| --- | --- | --- | --- |
+| entre avós e netos, e, |  |  |  |
+| entre primos irmãos |  |  |  |
+| Além do 5º grau e não | 15 | 20 | 25 |
+| parentes |  |  |  |
 
 Nota: Redação original, efeitos até 24/10/89.
 
-ANEXO TABELA A QUE SE REFERE O ARTIGO 17, INCISO II DESTE REGULAMENTO BASE DE CÁLCULO A PARTIR DE 500 ATE ENTRE 10.000 OTN'S E ACIMA DE 100.000 GRAU DE PARENTESCO 10.000 OTN'S 100.000 OTN'S OTN'S Linha reta, cônjuges, entre 4 6 10 irmãos Entre tios e sobrinhos; 8 10 15 entre avós e netos, e, entre primos irmãos Além do 5º grau e não 15 20 25 parentes
+ANEXO TABELA A QUE SE REFERE O ARTIGO 17, INCISO II DESTE REGULAMENTO
+
+| BASE DE CÁLCULO | A PARTIR DE 500 ATE | ENTRE 10.000 OTN'S E | ACIMA DE 100.000 |
+| --- | --- | --- | --- |
+| GRAU DE PARENTESCO | 10.000 OTN'S | 100.000 OTN'S | OTN'S |
+| Linha reta, cônjuges, entre | 4 | 6 | 10 |
+| irmãos |  |  |  |
+| Entre tios e sobrinhos; | 8 | 10 | 15 |
+| entre avós e netos, e, |  |  |  |
+| entre primos irmãos |  |  |  |
+| Além do 5º grau e não | 15 | 20 | 25 |
+| parentes |  |  |  |
 
 decreto_1989_2487_itd_regulamento

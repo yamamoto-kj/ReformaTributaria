@@ -620,35 +620,31 @@ b) das contribuições para os Programas de Integração Social e de Formação 
 
 LXXX - as saídas de gêneros alimentícios para alimentação escolar promovida por agricultor familiar ou empreendedor familiar rural ou por suas organizações, para serem utilizados por estabelecimentos das redes de ensino das Secretarias Estadual ou Municipal de ensino ou por escolas de educação básica pertencentes às suas respectivas redes de ensino, decorrente do Programa de Aquisição de Alimentos, instituído pela Lei nº 14.628, de 20 de julho de 2023, no âmbito do Programa Nacional de 25
 
-Alimentação Escolar - PNAE, nos termos da Lei nº 11.947, de 16 de junho de 2009, observado o disposto no
-
-**§ 35** deste artigo (Convênios ICMS 143/10, 11/14, 139/23 e 61/26);
+Alimentação Escolar - PNAE, nos termos da Lei nº 11.947, de 16 de junho de 2009, observado o disposto no § 35 deste artigo (Convênios ICMS 143/10, 11/14, 139/23 e 61/26);
 
 LXXXI - as operações internas de fornecimento de energia elétrica, destinadas ao consumo da Companhia de Água e Esgoto da Paraíba - CAGEPA, observado o disposto no § 37 (Convênios ICMS 37/10 e 95/11);
 
-LXXXII - as operações realizadas com os seguintes fármacos e medicamentos derivados do plasma humano coletado nos hemocentros de todo o Brasil, efetuadas pela Empresa Brasileira de Hemoderivados e Biotecnlogia - Hemobrás, observado o disposto no § 38 (Convênios ICMS 103/11 e 134/12): Item I II III IV V VI VII VIII IX
+LXXXII - as operações realizadas com os seguintes fármacos e medicamentos derivados do plasma humano coletado nos hemocentros de todo o Brasil, efetuadas pela Empresa Brasileira de Hemoderivados e Biotecnlogia - Hemobrás, observado o disposto no § 38 (Convênios ICMS 103/11 e 134/12):
 
-Fármacos
+| Item | Fármacos | NCM Fármacos | Medicamentos | NCM Medicamentos |
+| --- | --- | --- | --- | --- |
+| I | Albumina Humana | 3504.00.90 | Soroalbumina humana a 20% - Frasco Ampola 200mg/ml | 3002.10.37 |
+| II | Concentrado de Fator IX | 3504.00.90 | Concentrado de Fator IX da Coagulação Frasco de 500 UI | 3002.10.39 |
+| III | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Frasco de 250 UI | 3002.10.39 |
+| IV | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Frasco de 500 UI | 3002.10.39 |
+| V | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Frasco de 1.000 UI | 3002.10.39 |
+| VI | Concentrado de Fator de Von Willebrand | 3504.00.90 | Concentrado de Fator de Von Willebrand Frasco de 1.000 UI | 3002.10.39 |
+| VII | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Recombinante Frasco de 250 UI | 3002.10.39 |
+| VIII | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Recombinante Frasco de 500 UI | 3002.10.39 |
+| IX | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Recombinante Frasco de 1.000 UI | 3002.10.39 |
 
-NCM Fármacos
-
-Medicamentos
-
-Soroalbumina humana a 20% - Frasco Ampola 200mg/ml Concentrado de Fator IX da Coagulação Concentrado de Fator IX 3504.00.90 Frasco de 500 UI Concentrado de Fator VIII da Coagulação Concentrado de Fator VIII 3504.00.90 Frasco de 250 UI Concentrado de Fator VIII da Coagulação Concentrado de Fator VIII 3504.00.90 Frasco de 500 UI Concentrado de Fator VIII da Coagulação Concentrado de Fator VIII 3504.00.90 Frasco de 1.000 UI Concentrado de Fator de Concentrado de Fator de Von Willebrand 3504.00.90 Von Willebrand Frasco de 1.000 UI Concentrado de Fator VIII 3504.00.90 Concentrado de Fator VIII da Coagulação Recombinante Frasco de 250 UI Concentrado de Fator VIII 3504.00.90 Concentrado de Fator VIII da Coagulação Recombinante Frasco de 500 UI Concentrado de Fator VIII 3504.00.90 Concentrado de Fator VIII da Coagulação Recombinante Frasco de 1.000 UI Albumina Humana
-
-3504.00.90
-
-NCM Medicamentos 3002.10.37 3002.10.39 3002.10.39 3002.10.39 3002.10.39 3002.10.39 3002.10.39 3002.10.39 3002.10.39
-
-LXXXIII - as prestações de serviço de comunicação referentes ao acesso à internet por conectividade em banda larga prestadas no âmbito do Programa Internet Popular, observado o disposto no § 40 deste artigo e no inciso XXXVI do art. 87 (Convênios ICMS 38/09 e 25/12);
-
-LXXXIV - as operações de importação amparadas pelo Regime Especial Aduaneiro de Admissão Temporária, previsto na legislação federal específica, quando sobre o respectivo desembaraço aduaneiro ocorrer a suspensão total do pagamento dos tributos federais incidentes na importação, observado o disposto nos §§ 41, 41-A, 41-B, 41-C, 41-D e 41-E (Convênios ICMS 58/99, 89/25 e 104/25);
+LXXXIII - as prestações de serviço de comunicação referentes ao acesso à internet por conectividade em banda larga prestadas no âmbito do Programa Internet Popular, observado o disposto no § 40 deste artigo e no inciso XXXVI do art. 87 (Convênios ICMS 38/09 e 25/12); LXXXIV - as operações de importação amparadas pelo Regime Especial Aduaneiro de Admissão Temporária, previsto na legislação federal específica, quando sobre o respectivo desembaraço aduaneiro ocorrer a suspensão total do pagamento dos tributos federais incidentes na importação, observado o disposto nos §§ 41, 41-A, 41-B, 41-C, 41-D e 41-E (Convênios ICMS 58/99, 89/25 e 104/25);
 
 LXXXV - as operações com aceleradores lineares, classificados nos códigos 9022.14.90 e 9022.21.90 da Nomenclatura Comum do Mercosul baseada no Sistema Harmonizado - NCM/SH (Convênios ICMS 140/13, 66/19 e 51/21):
 
-a) realizadas no âmbito do Programa Nacional de Oncologia do Ministério da Saúde;
+a) realizadas no âmbito do Programa Nacional de Oncologia do Ministério da Saúde; b) com destino a entidades filantrópicas, desde que classificadas como entidade beneficente de assistência social, nos termos da Lei Federal n° 12.101, de 27 de novembro de 2009;
 
-b) com destino a entidades filantrópicas, desde que classificadas como entidade beneficente de assistência social, nos termos da Lei Federal n° 12.101, de 27 de novembro de 2009; 26
+26
 
 LXXXVI - as saídas internas de:
 
@@ -682,57 +678,28 @@ XCV - as operações com unidades de entrada de dados tipo mouse controláveis p
 
 XCVI - as operações com o medicamento Zolgensma (princípio ativo Onasemnogene Abeparvovec-xioi), classificado no código 3002.90.92 da Nomenclatura Comum do Mercosul - NCM, destinado a tratamento da Atrofia Muscular Espinal - AME, observado o § 55 deste artigo (Convênios ICMS 52/20 e 80/20);
 
-XCVII - as saídas de óleo lubrificante usado ou contaminado para estabelecimento rerrefinador ou coletor-revendedor autorizado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP, observados os §§ 56, 56-A, 56-B deste artigo (Convênios ICMS 03/90, 38/00 e 135/20);
+XCVII - as saídas de óleo lubrificante usado ou contaminado para estabelecimento rerrefinador ou coletor-revendedor autorizado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP, observados os §§ 56, 56-A, 56-B deste artigo (Convênios ICMS 03/90, 38/00 e 135/20); XCVIII - as operações com medicamentos que contenham o princípio ativo relacionado abaixo, destinados a tratamento da Atrofia Muscular Espinal - AME, observado o § 57 deste artigo (Convênio ICMS 145/23):
 
-XCVIII - as operações com medicamentos que contenham o princípio ativo relacionado abaixo, destinados a tratamento da Atrofia Muscular Espinal - AME, observado o § 57 deste artigo (Convênio ICMS 145/23):
+| Item |  | Princípio Ativo |  |  | Apresentação |  |  | NCM Medicamento |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Risdiplam |  |  |  |  |  |  | 3004.90.69 |  |
+|  |  |  |  |  | 0,75 mg/mL x 80 mL - pó para solução oral |  |  |  |  |
 
-Item 1
+XCIX - as operações realizadas com os seguintes radiofármacos, radioisótopos e fármacos utilizados exclusivamente para radiomarcação empregados em procedimentos de medicina nuclear, realizadas no âmbito do Sistema Único de Saúde - SUS, observados os §§ 58 e 59 deste artigo (Convênio ICMS 131/21):
 
-Princípio Ativo
-
-Apresentação
-
-NCM Medicamento
-
-Risdiplam
-
-0,75 mg/mL x 80 mL - pó para solução oral
-
-3004.90.69
-
-XCIX - as operações realizadas com os seguintes radiofármacos, radioisótopos e fármacos utilizados exclusivamente para radiomarcação empregados em procedimentos de medicina nuclear, realizadas no âmbito do Sistema Único de Saúde - SUS, observados os §§ 58 e 59 deste artigo (Convênio ICMS 131/21): ITEM
-
-RADIOFÁRMACOS, RADIOISÓTOPOS E FÁRMACOS
-
-NCM/SH
-
-Agentes Radioativos Marcados com Fluor-18 (18F): FDG, FPSMA, F18, NaF
-
-2844.43.90
-
-Agentes Radioativos Marcados com Gálio-68 (68Ga): GaPSMA, Ga-DOTA
-
-2844.40.90
-
-Agentes Radioativos Marcados com Lutécio177 (177Lu): LuPSMA, Lu-DOTA
-
-2844.40.90
-
-Agentes Radioativos Marcados com Iodo-131 (131l)
-
-2844.40.30
-
-Gerador de Tecnécio99m (99m-Tc)
-
-2844.40.10
-
-Radio-223 (223Ra)
-
-2844.40.90
-
-Actínio-225 (225Ac): Ac-PSMA
-
-2844.40.90
+| ITEM |  |  |  | RADIOFÁRMACOS, |  | NCM/SH |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | RADIOISÓTOPOS E FÁRMACOS |  |  |  |  |
+|  | 1 |  |  | Agentes Radioativos Marcados com Fluor-18 (18F): FDG, F- |  | 2844.43.90 |  |  |
+|  |  |  |  | PSMA, F18, NaF |  |  |  |  |
+| 2 |  |  |  | Agentes Radioativos Marcados com Gálio-68 (68Ga): Ga- |  | 2844.40.90 |  |  |
+|  |  |  |  | PSMA, Ga-DOTA |  |  |  |  |
+| 3 |  |  |  | Agentes Radioativos Marcados com Lutécio- 177 (177Lu): Lu- |  | 2844.40.90 |  |  |
+|  |  |  |  | PSMA, Lu-DOTA |  |  |  |  |
+|  | 4 |  |  | Agentes Radioativos Marcados com Iodo-131 (131l) |  |  | 2844.40.30 |  |
+|  | 5 |  |  | Gerador de Tecnécio- 99m (99m-Tc) |  |  | 2844.40.10 |  |
+|  | 6 |  |  | Radio-223 (223Ra) |  |  | 2844.40.90 |  |
+|  | 7 |  |  | Actínio-225 (225Ac): Ac-PSMA |  |  | 2844.40.90 |  |
 
 28
 
@@ -1852,33 +1819,30 @@ que acorrerem as saídas nas operações subseqüentes, observado o disposto no 
 
 XIV - nas operações com material de embalagem para fins de acondicionamento de produtos destinados, exclusivamente, a operações de exportação para o exterior, observado o disposto nos arts. 625 a 631 e no § 13 deste artigo;
 
-XV - nas importações do exterior do País dos produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, destinados a estabelecimentos industriais localizados neste Estado, observado o disposto no § 14: DISCRIMINAÇÃO Uréia Nitrato de amônio Nitrato de cálcio Sulfato de amônio Fosfato natural bruto Superfosfato simples Superfosfato triplo MAP (Diidrogeno-ortofosfato de amônio) Cloreto de potássio Enxofre
+XV - nas importações do exterior do País dos produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, destinados a estabelecimentos industriais localizados neste Estado, observado o disposto no § 14:
 
-CÓDIGO NBM/SH 3102.10.0200 3102.30.0000 2834.29.0300 3102.21.0000 2510.20.0000 3103.10.0100 3103.10.0200 3105.40.0000 3104.20.0200 2503.10.0100.
+| DISCRIMINAÇÃO | CÓDIGO NBM/SH |
+| --- | --- |
+| Uréia | 3102.10.0200 |
+| Nitrato de amônio | 3102.30.0000 |
+| Nitrato de cálcio | 2834.29.0300 |
+| Sulfato de amônio | 3102.21.0000 |
+| Fosfato natural bruto | 2510.20.0000 |
+| Superfosfato simples | 3103.10.0100 |
+| Superfosfato triplo | 3103.10.0200 |
+| MAP (Diidrogeno-ortofosfato de amônio) | 3105.40.0000 |
+| Cloreto de potássio | 3104.20.0200 |
+| Enxofre | 2503.10.0100. |
 
-XVI - REVOGADO (Decreto nº 30.229/09 - DOE de 13.03.09);
+XVI - REVOGADO (Decreto nº 30.229/09 - DOE de 13.03.09); XVII - REVOGADO (Decreto nº 38.695/18 - DOE de 03.10.18); XVIII - nas aquisições em outra unidade da federação e na importação de bens, produtos, ou seus similares, não industrializados e/ou não produzidos neste Estado, destinados ao ativo imobilizado, uso ou consumo, na fase de implantação dos estabelecimentos comerciais para o momento em que ocorrer, quando aplicável, as seguintes hipóteses, sem prejuízo do disposto nos §§ 24 a 28 deste artigo:
 
-XVII - REVOGADO (Decreto nº 38.695/18 - DOE de 03.10.18);
+a) transferência interestadual dos referidos bens; b) desincorporação do ativo fixo; c) cassação do regime especial previsto no § 24 deste artigo. § 1º Nas saídas isentas de leite de que trata o inciso XX do art. 5º, fica dispensado o pagamento do imposto diferido.
 
-XVIII - nas aquisições em outra unidade da federação e na importação de bens, produtos, ou seus similares, não industrializados e/ou não produzidos neste Estado, destinados ao ativo imobilizado, uso ou consumo, na fase de implantação dos estabelecimentos comerciais para o momento em que ocorrer, quando aplicável, as seguintes hipóteses, sem prejuízo do disposto nos §§ 24 a 28 deste artigo:
+§ 2º Considera-se encerrada a fase de diferimento prevista no inciso I, quando ocorrerem as seguintes operações:
 
-a) transferência interestadual dos referidos bens;
+I - saídas isentas; II - saídas de produtos resultantes da industrialização do leite, ressalvado o disposto no § 18 deste artigo; III - saídas para outras unidades da Federação. § 3º Na hipótese do inciso VIII, serão observadas as seguintes condições:
 
-b) desincorporação do ativo fixo;
-
-c) cassação do regime especial previsto no § 24 deste artigo.
-
-**§ 1º** Nas saídas isentas de leite de que trata o inciso XX do art. 5º, fica dispensado o pagamento do imposto diferido.
-
-**§ 2º** Considera-se encerrada a fase de diferimento prevista no inciso I, quando ocorrerem as seguintes operações:
-
-I - saídas isentas; 18 deste artigo;
-
-II - saídas de produtos resultantes da industrialização do leite, ressalvado o disposto no §
-
-III - saídas para outras unidades da Federação.
-
-**§ 3º** Na hipótese do inciso VIII, serão observadas as seguintes condições: 63
+63
 
 I - o imposto devido será recolhido pelo adquirente quando da operação subseqüente, esteja esta sujeita ou não ao pagamento do tributo, observado o § 4º;
 

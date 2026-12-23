@@ -78,33 +78,23 @@ III - da saída ou evento que impossibilite a ocorrência do fato determinante d
 
 **Art. 14.** Nas operações que destinem mercadorias ao exterior, inclusive aquelas com fim específico de exportação, nos termos do § 1º do artigo 3º deste Regulamento, fica dispensado o pagamento do imposto diferido nas etapas anteriores. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
 
-**Art. 15.** É vedado o aproveitamento do crédito para compensação com o montante do imposto devido nas operações ou prestações seguintes, referente ao valor do imposto que deixou de ser destacado no documento fiscal, por conta da aplicação do diferimento.
+Art. 15. É vedado o aproveitamento do crédito para compensação com o montante do imposto devido nas operações ou prestações seguintes, referente ao valor do imposto que deixou de ser destacado no documento fiscal, por conta da aplicação do diferimento.
 
-**Art. 16.** O crédito do imposto, relativo à entrada de mercadoria cuja saída esteja alcançada por diferimento, será transferido ao responsável pelo recolhimento do imposto diferido, através da mesma nota fiscal que acobertar a saída da mercadoria. (Lei 688/96, art. 5º, § 3º)
+Art. 16. O crédito do imposto, relativo à entrada de mercadoria cuja saída esteja alcançada por diferimento, será transferido ao responsável pelo recolhimento do imposto diferido, através da mesma nota fiscal que acobertar a saída da mercadoria. (Lei 688/96, art. 5º, § 3º)
 
-**§ 1º.** O crédito a ser transferido é limitado ao valor do imposto relativo à aquisição da mesma mercadoria. (Lei 688/96, art. 5º, § 4º)
+§ 1º. O crédito a ser transferido é limitado ao valor do imposto relativo à aquisição da mesma mercadoria. (Lei 688/96, art. 5º, § 4º)
 
-**§ 2º.** Para efeito do § 1º, considera-se também parte da mercadoria:
-
-I - a embalagem empregada no seu acondicionamento;
-
-II - o frete referente à operação anterior ou que tenha sido pago pelo remetente;
-
-III - a matéria-prima e o material secundário que a integrem ou que tenham sido consumidos no processo de sua industrialização e que constituam elemento indispensável a sua composição;
+§ 2º. Para efeito do § 1º, considera-se também parte da mercadoria: I - a embalagem empregada no seu acondicionamento; II - o frete referente à operação anterior ou que tenha sido pago pelo remetente; III - a matéria-prima e o material secundário que a integrem ou que tenham sido consumidos no processo de sua industrialização e que constituam elemento indispensável a sua composição;
 
 IV - outras mercadorias ou serviços em relação aos quais seja cabível o aproveitamento do crédito fiscal, na forma da lei.
 
-**Art. 17.** Não se aplica o diferimento à distribuição de energia. (Lei 688/96, art. 5º, § 5º)
+Art. 17. Não se aplica o diferimento à distribuição de energia. (Lei 688/96, art. 5º, § 5º) Art. 18. A não exigência do pagamento do imposto, por ocasião da liberação de bens ou mercadorias, importados do exterior, em virtude de diferimento do imposto, será comprovada mediante apresentação da GLME, conforme modelo constante no Anexo XVII.
 
-**Art. 18.** A não exigência do pagamento do imposto, por ocasião da liberação de bens ou mercadorias, importados do exterior, em virtude de diferimento do imposto, será comprovada mediante apresentação da GLME, conforme modelo constante no Anexo XVII. PARTE 2 DOS DIFERIMENTOS ITEM DESCRIÇÃO OBSERVAÇÃO 01 As sucessivas operações com ouro, pedras preciosas, pedras semipreciosas lapidáveis e carbonados. Nota 3: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 2: Alterada a validade para 31/12/2022 – Dec. 26362/21 – Conv. ICMS 190/17 Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018.
+PARTE 2 DOS DIFERIMENTOS
 
-Nota 1. Encerra-se o diferimento no momento em que ocorrer a:
-
-I - saída para estabelecimento industrial;
-
-II - saída intermunicipal;
-
-III - saída interestadual. Nota 2. O aproveitamento de crédito fiscal relativo aos produtos a que alude este item, fica condicionado à respectiva homologação pelo Fisco.
+|  | ITEM |  |  | DESCRIÇÃO |  |  | OBSERVAÇÃO |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 |  |  | As sucessivas operações com ouro, pedras preciosas, pedras semipreciosas lapidáveis e carbonados. Nota 3: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 2: Alterada a validade para 31/12/2022 – Dec. 26362/21 – Conv. ICMS 190/17 Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018. Nota 1. Encerra-se o diferimento no momento em que ocorrer a: I - saída para estabelecimento industrial; II - saída intermunicipal; III - saída interestadual. Nota 2. O aproveitamento de crédito fiscal relativo aos produtos a que alude este item, fica condicionado à respectiva homologação pelo Fisco. |  |  |  |  |  |
 
 Nota 3. O lançamento do imposto previsto neste item deverá observar o disposto na Seção III do Capítulo III da Parte 4 do Anexo X. 02
 
@@ -166,27 +156,11 @@ VII - a entrada de gado bovino ou suíno em estabelecimento abatedouro optante p
 
 Nota 8. As saídas internas de reprodutores e matrizes de gado bovino, bufalino e suíno entre produtores agropecuários estão amparadas por isenção, prevista no item 92 da Parte 2 do Anexo I. Nota 9. O aproveitamento de crédito fiscal relativo às operações
 
-de que tratam este item, fica condicionado à respectiva homologação pelo Fisco. 06
-
-A importação do exterior de gado em pé, bovino, bufalino, suíno, caprino ou ovino, promovida por produtor agropecuário. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-Nota única. O aproveitamento de crédito fiscal relativo à operação de que trata este item, fica condicionado à respectiva homologação pelo Fisco. 07
-
-As sucessivas saídas dos seguintes subprodutos do abate do gado bovino, bufalino, suíno, caprino ou ovino: couro ou pele, em estado fresco, salmourado ou salgado, sebo, osso, chifre ou casco. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-Nota 1. Encerra-se o diferimento no momento em que ocorrer:
-
-I - a saída com destino a outra unidade da Federação;
-
-II - a entrada em estabelecimento industrial, exceto quando se tratar de couro ou pele para industrialização ou simples curtimento;
-
-III - a saída com destino a consumidor final, observado o disposto na Nota 2;
-
-IV - operações entre comerciantes. Nota 2. Para efeito do disposto no inciso III da Nota 1, equipara-se a consumidor final, o produtor rural não inscrito no CAD/ICMS-RO. Nota 3. Na hipótese do inciso I da Nota 1, o sujeito passivo recolherá o imposto por ocasião da saída por meio de DARE, que deverá acompanhar a mercadoria até o seu destino, juntamente com a NF-e. Nota 4. No documento de arrecadação a que se refere a Nota 3, além dos demais requisitos, deverá constar o número, a série e a data da emissão da NF-e. 08
-
-Saída interna promovida por produtor, Cooperativa de Produtores, destinados a estabelecimento comercial ou industrial de: Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-I - algodão em caroço ou em rama;
+|  | de que tratam este item, fica condicionado à respectiva homologação pelo Fisco. |  |
+| --- | --- | --- |
+| 06 | A importação do exterior de gado em pé, bovino, bufalino, suíno, caprino ou ovino, promovida por produtor agropecuário. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. Nota única. O aproveitamento de crédito fiscal relativo à operação de que trata este item, fica condicionado à respectiva homologação pelo Fisco. |  |
+| 07 | As sucessivas saídas dos seguintes subprodutos do abate do gado bovino, bufalino, suíno, caprino ou ovino: couro ou pele, em estado fresco, salmourado ou salgado, sebo, osso, chifre ou casco. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. Nota 1. Encerra-se o diferimento no momento em que ocorrer: I - a saída com destino a outra unidade da Federação; II - a entrada em estabelecimento industrial, exceto quando se tratar de couro ou pele para industrialização ou simples curtimento; III - a saída com destino a consumidor final, observado o disposto na Nota 2; IV - operações entre comerciantes. Nota 2. Para efeito do disposto no inciso III da Nota 1, equipara-se a consumidor final, o produtor rural não inscrito no CAD/ICMS-RO. Nota 3. Na hipótese do inciso I da Nota 1, o sujeito passivo recolherá o imposto por ocasião da saída por meio de DARE, que deverá acompanhar a mercadoria até o seu destino, juntamente com a NF-e. Nota 4. No documento de arrecadação a que se refere a Nota 3, além dos demais requisitos, deverá constar o número, a série e a data da emissão da NF-e. |  |
+| 08 | Saída interna promovida por produtor, Cooperativa de Produtores, destinados a estabelecimento comercial ou industrial de: Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. I - algodão em caroço ou em rama; |  |
 
 II - alho e pimenta do reino;
 
@@ -228,111 +202,34 @@ XX - peixe; e
 
 XXI - girassol. Nota 1: O aproveitamento de crédito fiscal relativo aos produtos a que alude este item, fica condicionado à respectiva homologação pelo Fisco. Nota 2. Considera-se encerrada a fase de diferimento, prevista neste item, ficando dispensado o pagamento do imposto diferido, nas saídas isentas de milho, quando destinadas a produtor, a cooperativa de produtores, a indústria de ração ou a órgão oficial de fomento e desenvolvimento agropecuário vinculado ao Estado de Rondônia. Nota 3. Permanece diferido o imposto nas operações internas de milho entre comerciantes, caso o destinatário seja beneficiário de Regime Especial que mantenha o diferimento, nos termos do
 
-Anexo X. 09
+|  | Anexo X. |  |
+| --- | --- | --- |
+| 09 | Saída interna de mercadoria remetida por estabelecimento de produtor ou produtor equiparado a comerciante, para estabelecimento de cooperativa de que faça parte. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. |  |
+| 10 | Saída interna de mercadoria, promovida por estabelecimento de cooperativa de produtores para estabelecimento da própria cooperativa, de cooperativa central ou de federação de cooperativas de que a cooperativa remetente faça parte. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. |  |
+| 11 | Saída de energia elétrica com destino a estabelecimento do mesmo titular do gerador, neste Estado, para consumo em processo de industrialização. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. |  |
+| 12 | Saída interna de leite fresco ou pasteurizado, exceto o UHT; (Convênio ICM 07/77) Nota 1. Considera-se encerrada a fase de diferimento, prevista neste item, nas seguintes operações: I - saída isenta de leite; II - saída de produtos resultantes da sua industrialização; III - saída com destino a outra unidade da Federação. Nota 2. A responsabilidade pelo recolhimento do imposto diferido fica atribuída ao contribuinte em cujo estabelecimento ocorrer a operação que encerre a fase de diferimento. Nota 3. Nas saídas posteriores isentas desses produtos para consumidor final, conforme previsto no item 07 da Parte 2 do Anexo I, fica dispensado o pagamento do imposto diferido. |  |
+| 13 | A saída interna de leite fresco cru do produtor rural destinada a entreposto. Nota única. Para fins deste item: I - considera-se entreposto o primeiro estabelecimento destinatário de leite cru; II - equipara-se ao produtor o tanque de refrigeração e armazenagem instalado em decorrência da legislação sanitária federal para receber o leite de um ou mais produtores para posterior transporte a granel. |  |
 
-Saída interna de mercadoria remetida por estabelecimento de produtor ou produtor equiparado a comerciante, para estabelecimento de cooperativa de que faça parte. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
+| 14 | Transferência de mercadorias e de bens realizadas entre estabelecimentos localizados neste Estado, em decorrência de transformação, cisão, fusão, incorporação ou venda do estabelecimento ou de fundo de comércio. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018. |  |
+| --- | --- | --- |
+| 15 | Saída interna de resíduos provenientes de atividade industrial madeireira (aparos, costaneira, cavacos, aproveitamento e similares, exceto sarrafo esquadriado), promovida por estabelecimento industrial localizado neste Estado. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. |  |
+| 16 | Saída de energia elétrica de estabelecimento gerador para estabelecimento distribuidor. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. |  |
+| 17 | As operações com EAC (etanol anidro combustível) ou com biodiesel B100, quando destinados a distribuidora de combustíveis, até o momento em que ocorrer a saída promovida pela própria distribuidora: (NR dada pelo Dec. 26363/21 – efeitos a partir de 02.09.21) Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. Redação original: As operações com AEAC (álcool etílico anidro combustível) ou com biodiesel B100, quando destinados a distribuidora de combustíveis, até o momento em que ocorrer a saída promovida pela própria distribuidora: I - de gasolina resultante da mistura com EAC; (NR dada pelo Dec. 26363/21 – efeitos a partir de 02.09.21) Redação original: I - de gasolina resultante da mistura com AEAC; II - do óleo diesel resultante da mistura com B100; III - de operação isenta ou não tributada, inclusive para a Zona Franca de Manaus ou para as áreas de livre comércio, tratando- se dos produtos mencionados no caput. Nota única. A fruição do diferimento de que trata este item está condicionada à observância das normas e procedimentos descritos na Seção VII, do Capítulo I, da Parte 5 do Anexo X deste Regulamento. |  |
+| 18 | Saída interna de arroz em casca promovida por produtor, pessoa jurídica, destinada a estabelecimento comercial ou industrial, ou à CONAB. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – |  |
 
-10
+|  | válido até 31/12/2032. |  |
+| --- | --- | --- |
+| 19 | Até a saída da colheita, a importação do exterior de adubos e fertilizantes classificados no capítulo 31 da NCM/SH e as operações internas e interestaduais desses produtos, quando não abrangidas pelos benefícios da isenção e da redução de base de cálculo indicados, respectivamente, no item 18 da Parte 3 do Anexo I e no item 03 da Parte 3 do Anexo II. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. Nota única. O benefício previsto neste item estende-se ao serviço interno de transporte destes produtos. |  |
+| 20 | A importação do exterior de insumo para industrialização, sem similar produzido no Estado de Rondônia, destinado à empresa enquadrada na categoria “implantação” do incentivo tributário instituído pela Lei n. 1.558, de 26 de dezembro de 2005. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. Nota 1. Antes da entrada da mercadoria no território nacional, o contribuinte deverá entregar, na Agência de Rendas de sua circunscrição, declaração exarada pela FIERO que comprove a inexistência de similar produzido no Estado de Rondônia. Nota 2. A declaração de que trata a Nota 1 deverá ser renovada anualmente. Nota 3. O benefício previsto neste item não se aplica às operações com petróleo, lubrificantes, combustíveis, derivados ou não de petróleo, e energia elétrica. |  |
+| 21 | A saída interna de sebo, conforme descrito na NCM/SH, destinada a estabelecimento industrial localizado neste Estado, a ser utilizado como insumo no processo de industrialização. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. Nota 1. O benefício aplica-se aos produtos relacionados nas seguintes posições da NCM/SH: 1501 - Gorduras de porco (incluída a banha) e gorduras de aves, exceto as das posições 0209 ou 1503. 1502 - Gorduras de animais das espécies bovina, ovina ou caprina, exceto as da posição 1503. Nota 2. Quando a remessa for efetuada por pessoa não obrigada à emissão de nota fiscal, o destinatário deverá emitir, no ato do recebimento, a nota fiscal de entrada disposta no artigo 88 do Anexo XIII deste Regulamento, identificando o remetente, de quem colherá assinatura no recibo de entrega da DANFE. |  |
+| 22 | As saídas internas praticadas por agricultores familiares ou produtores a ele equiparados, inscritos no Subprograma de Apoio à Verticalização da Produção da Agricultura Familiar, |  |
 
-Saída interna de mercadoria, promovida por estabelecimento de cooperativa de produtores para estabelecimento da própria cooperativa, de cooperativa central ou de federação de cooperativas de que a cooperativa remetente faça parte. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-11
-
-Saída de energia elétrica com destino a estabelecimento do mesmo titular do gerador, neste Estado, para consumo em processo de industrialização. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-12
-
-Saída interna de leite fresco ou pasteurizado, exceto o UHT; (Convênio ICM 07/77) Nota 1. Considera-se encerrada a fase de diferimento, prevista neste item, nas seguintes operações:
-
-I - saída isenta de leite;
-
-II - saída de produtos resultantes da sua industrialização;
-
-III - saída com destino a outra unidade da Federação. Nota 2. A responsabilidade pelo recolhimento do imposto diferido fica atribuída ao contribuinte em cujo estabelecimento ocorrer a operação que encerre a fase de diferimento. Nota 3. Nas saídas posteriores isentas desses produtos para consumidor final, conforme previsto no item 07 da Parte 2 do Anexo I, fica dispensado o pagamento do imposto diferido.
-
-13
-
-A saída interna de leite fresco cru do produtor rural destinada a entreposto. Nota única. Para fins deste item:
-
-I - considera-se entreposto o primeiro estabelecimento destinatário de leite cru;
-
-II - equipara-se ao produtor o tanque de refrigeração e armazenagem instalado em decorrência da legislação sanitária federal para receber o leite de um ou mais produtores para posterior transporte a granel.
-
-14
-
-Transferência de mercadorias e de bens realizadas entre estabelecimentos localizados neste Estado, em decorrência de transformação, cisão, fusão, incorporação ou venda do estabelecimento ou de fundo de comércio. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018.
-
-15
-
-Saída interna de resíduos provenientes de atividade industrial madeireira (aparos, costaneira, cavacos, aproveitamento e similares, exceto sarrafo esquadriado), promovida por estabelecimento industrial localizado neste Estado. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-16
-
-Saída de energia elétrica de estabelecimento gerador para estabelecimento distribuidor. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022.
-
-17
-
-As operações com EAC (etanol anidro combustível) ou com biodiesel B100, quando destinados a distribuidora de combustíveis, até o momento em que ocorrer a saída promovida pela própria distribuidora: (NR dada pelo Dec. 26363/21 – efeitos a partir de 02.09.21) Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. Redação original: As operações com AEAC (álcool etílico anidro combustível) ou com biodiesel B100, quando destinados a distribuidora de combustíveis, até o momento em que ocorrer a saída promovida pela própria distribuidora:
-
-I - de gasolina resultante da mistura com EAC; (NR dada pelo Dec. 26363/21 – efeitos a partir de 02.09.21) Redação original: I - de gasolina resultante da mistura com AEAC;
-
-II - do óleo diesel resultante da mistura com B100;
-
-III - de operação isenta ou não tributada, inclusive para a Zona Franca de Manaus ou para as áreas de livre comércio, tratandose dos produtos mencionados no caput.
-
-18
-
-Nota única. A fruição do diferimento de que trata este item está condicionada à observância das normas e procedimentos descritos na Seção VII, do Capítulo I, da Parte 5 do Anexo X deste Regulamento. Saída interna de arroz em casca promovida por produtor, pessoa jurídica, destinada a estabelecimento comercial ou industrial, ou à CONAB. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 –
-
-válido até 31/12/2032.
-
-19
-
-Até a saída da colheita, a importação do exterior de adubos e fertilizantes classificados no capítulo 31 da NCM/SH e as operações internas e interestaduais desses produtos, quando não abrangidas pelos benefícios da isenção e da redução de base de cálculo indicados, respectivamente, no item 18 da Parte 3 do Anexo I e no item 03 da Parte 3 do Anexo II. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-20
-
-Nota única. O benefício previsto neste item estende-se ao serviço interno de transporte destes produtos. A importação do exterior de insumo para industrialização, sem similar produzido no Estado de Rondônia, destinado à empresa enquadrada na categoria “implantação” do incentivo tributário instituído pela Lei n. 1.558, de 26 de dezembro de 2005. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-Nota 1. Antes da entrada da mercadoria no território nacional, o contribuinte deverá entregar, na Agência de Rendas de sua circunscrição, declaração exarada pela FIERO que comprove a inexistência de similar produzido no Estado de Rondônia. Nota 2. A declaração de que trata a Nota 1 deverá ser renovada anualmente.
-
-21
-
-Nota 3. O benefício previsto neste item não se aplica às operações com petróleo, lubrificantes, combustíveis, derivados ou não de petróleo, e energia elétrica. A saída interna de sebo, conforme descrito na NCM/SH, destinada a estabelecimento industrial localizado neste Estado, a ser utilizado como insumo no processo de industrialização. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-Nota 1. O benefício aplica-se aos produtos relacionados nas seguintes posições da NCM/SH: 1501 - Gorduras de porco (incluída a banha) e gorduras de aves, exceto as das posições 0209 ou 1503. 1502 - Gorduras de animais das espécies bovina, ovina ou caprina, exceto as da posição 1503.
-
-22
-
-Nota 2. Quando a remessa for efetuada por pessoa não obrigada à emissão de nota fiscal, o destinatário deverá emitir, no ato do recebimento, a nota fiscal de entrada disposta no artigo 88 do Anexo XIII deste Regulamento, identificando o remetente, de quem colherá assinatura no recibo de entrega da DANFE. As saídas internas praticadas por agricultores familiares ou produtores a ele equiparados, inscritos no Subprograma de Apoio à Verticalização da Produção da Agricultura Familiar,
-
-conforme decreto regulamentador do benefício, destinadas às cooperativas de produtores rurais familiares ou aos estabelecimentos de contribuintes sujeitos ao regime normal de apuração do ICMS. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-23
-
-Saída interna de soja em grãos promovida por produtor ou Cooperativa de Produtores, destinadas a estabelecimento comercial ou industrial. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-Nota única. Permanece diferido o imposto nas operações internas entre comerciantes, caso o destinatário seja beneficiário de Regime Especial que mantenha o diferimento, nos termos do Anexo X. 24
-
-A operação de saída de cana-de-açúcar realizada por produtor rural inscrito no CAD/ICMS-RO, com destino à indústria açucareira ou produtora de álcool situada neste Estado. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-Nota única. O benefício previsto neste item estende-se às operações de transferência de cana-de-açúcar e seus derivados necessários à fabricação de açúcar e de álcool, de um para outro estabelecimento da mesma empresa, situados neste Estado, para fins de industrialização. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-25
-
-As sucessivas saídas internas de café cru, em coco ou em grão. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-Nota única. Encerra-se o diferimento no momento em que ocorrer:
-
-I - a saída com destino a outra unidade da Federação;
-
-II - a saída destinada a órgão ou entidade do Governo Federal, exceto à CONAB;
-
-III - a saída dos produtos resultantes de sua industrialização, inclusive torrefação e moagem;
-
-IV - operações internas entre comerciantes, caso o destinatário não seja beneficiário de Regime Especial que mantenha o diferimento, nos termos do Anexo X. 26
-
-As operações internas com madeira em tora, em bloco, em lasca
+|  | conforme decreto regulamentador do benefício, destinadas às cooperativas de produtores rurais familiares ou aos estabelecimentos de contribuintes sujeitos ao regime normal de apuração do ICMS. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. |  |
+| --- | --- | --- |
+| 23 | Saída interna de soja em grãos promovida por produtor ou Cooperativa de Produtores, destinadas a estabelecimento comercial ou industrial. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. Nota única. Permanece diferido o imposto nas operações internas entre comerciantes, caso o destinatário seja beneficiário de Regime Especial que mantenha o diferimento, nos termos do Anexo X. |  |
+| 24 | A operação de saída de cana-de-açúcar realizada por produtor rural inscrito no CAD/ICMS-RO, com destino à indústria açucareira ou produtora de álcool situada neste Estado. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. Nota única. O benefício previsto neste item estende-se às operações de transferência de cana-de-açúcar e seus derivados necessários à fabricação de açúcar e de álcool, de um para outro estabelecimento da mesma empresa, situados neste Estado, para fins de industrialização. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. |  |
+| 25 | As sucessivas saídas internas de café cru, em coco ou em grão. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. Nota única. Encerra-se o diferimento no momento em que ocorrer: I - a saída com destino a outra unidade da Federação; II - a saída destinada a órgão ou entidade do Governo Federal, exceto à CONAB; III - a saída dos produtos resultantes de sua industrialização, inclusive torrefação e moagem; IV - operações internas entre comerciantes, caso o destinatário não seja beneficiário de Regime Especial que mantenha o diferimento, nos termos do Anexo X. |  |
+| 26 | As operações internas com madeira em tora, em bloco, em lasca |  |
 
 e em torete e lenha resultantes do abate de árvores: Nota 3: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 2: Alterada a validade para 31/12/2022 – Dec. 26362/21 – Conv. ICMS 190/17 Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2018.
 

@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2026_001_RTC_VinculacaoPgto_v1.01
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2026_001_RTC_VinculacaoPgto_v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2026_001_RTC_VinculacaoPgto_v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2026.001 – Vinculação com a transação de
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2026.001 – Vinculação com a transação de
 
 pagamento do DFe
 
@@ -47,9 +47,11 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 Histórico de Alterações / Cronograma
 
+Versão Histórico de atualizações Implantação Homologação
+
 Implantação
 
-Versão Histórico de atualizações Implantação Homologação
+Produção
 
 | 1.00 |  |  Criação do grupo de informações da vinculação da transação de |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -144,6 +146,26 @@ boleto foi emitido sem chave de DFe, a vinculação fica inicialmente pendente. 
 
 fornecedor emite o DFe preenchendo os campos relativos à transação financeira, viabilizando assim a vinculação.
 
+<!-- figura d3e291dd7f43 -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Fluxo: vinculação do pagamento por boleto ao DF-e (split payment)
+>
+> Participantes: Adquirente, Fornecedor, Arranjo de Pagamento - Boleto, Ambiente DF-e e Plataforma do Governo & Contas CG/RFB.
+>
+> 1. Adquirente → Fornecedor: adquirente realiza compra.
+> 2. Fornecedor → Arranjo de Pagamento - Boleto: fornecedor emite boleto com IBS e CBS, sem chave DF-e.
+> 3. (3*, duas ações com o mesmo número)
+>    - Arranjo de Pagamento - Boleto → Fornecedor: retorna ID do boleto.
+>    - Arranjo de Pagamento - Boleto → Plataforma do Governo & Contas CG/RFB: reporta os boletos emitidos.
+> 4. Fornecedor → Ambiente DF-e: **fornecedor emite DF-e com ID boleto + PSP + CNPJ recebedor** (destacado em amarelo).
+> 5. Adquirente → Arranjo de Pagamento - Boleto: adquirente efetua o pagamento.
+> 6. Arranjo de Pagamento - Boleto → Plataforma do Governo & Contas CG/RFB: reporta os recolhimentos efetuados (boletos liquidados).
+> 7. Arranjo de Pagamento - Boleto → Plataforma do Governo & Contas CG/RFB: repassa IBS e CBS.
+>
+> Entre 4 e 6: Plataforma do Governo & Contas CG/RFB → Arranjo de Pagamento - Boleto: governo envia valores para split superinteligente.
+
 Página 4 / 9
 
 
@@ -161,6 +183,27 @@ razão da ausência da chave DFe na transação de pagamento. Para finalmente ef
 
 emite evento atrelado ao DFe, com os dados do Pix dinâmico.
 
+<!-- figura 1cebc18eb8df -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Fluxo: vinculação do pagamento por Pix ao DF-e por evento (split payment)
+>
+> Participantes: Adquirente, Fornecedor, Arranjo de Pagamento - Pix, Ambiente DF-e e Plataforma do Governo & Contas CG/RFB.
+>
+> 1. Adquirente → Fornecedor: adquirente realiza compra.
+> 2. Fornecedor → Ambiente DF-e: fornecedor emite DF-e.
+> 3. Fornecedor → Arranjo de Pagamento - Pix: fornecedor emite QR code dinâmico com IBS e CBS, sem chave DF-e.
+> 4. (4*, duas ações com o mesmo número)
+>    - Arranjo de Pagamento - Pix → Fornecedor: retorna txID.
+>    - Arranjo de Pagamento - Pix → Plataforma do Governo & Contas CG/RFB: reporta os QR codes emitidos.
+> 5. Fornecedor → Ambiente DF-e: **fornecedor emite evento com txID + PSP + CNPJ recebedor** (destacado em amarelo).
+> 6. Adquirente → Arranjo de Pagamento - Pix: adquirente efetua o pagamento.
+> 7. Arranjo de Pagamento - Pix → Plataforma do Governo & Contas CG/RFB: reporta os recolhimentos efetuados (QR codes liquidados).
+> 8. Arranjo de Pagamento - Pix → Plataforma do Governo & Contas CG/RFB: repassa IBS e CBS.
+>
+> Entre 5 e 7: Plataforma do Governo & Contas CG/RFB → Arranjo de Pagamento - Pix: governo envia valores para split superinteligente.
+
 Ex. 3. O fornecedor emite um DFe antes do início da transação financeira. A empresa adquirente efetua o
 
 pagamento via TED informando a chave do DFe, porém comete um erro neste preenchimento, o que impede a
@@ -168,6 +211,23 @@ pagamento via TED informando a chave do DFe, porém comete um erro neste preench
 correta vinculação entre transação financeira e DFe. A fim de resolver o problema, o fornecedor emite um evento
 
 atrelado ao DFe com os dados da transação financeira.
+
+<!-- figura 9da487e86df0 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Fluxo: vinculação do pagamento por TED ao DF-e por evento, com chave errada (split payment)
+>
+> Participantes: Adquirente, Fornecedor, Arranjo de Pagamento - TED, Ambiente DF-e e Plataforma do Governo & Contas CG/RFB.
+>
+> 1. Adquirente → Fornecedor: adquirente realiza compra.
+> 2. Fornecedor → Ambiente DF-e: fornecedor emite DF-e.
+> 3. Adquirente → Ambiente DF-e: adquirente obtém dados de DF-e.
+> 4. Adquirente → Arranjo de Pagamento - TED: adquirente efetua o pagamento via TED, informando IBS, CBS e DF-e (porém erra no preenchimento da chave DF-e).
+> 5. Arranjo de Pagamento - TED → Fornecedor: retorna ID da transação (NuOP).
+> 6. Arranjo de Pagamento - TED → Plataforma do Governo & Contas CG/RFB: reporta os recolhimentos efetuados.
+> 7. Arranjo de Pagamento - TED → Plataforma do Governo & Contas CG/RFB: repassa IBS e CBS.
+> 8. Fornecedor → Ambiente DF-e: **fornecedor, para viabilizar o vínculo, emite evento com NuOP, PSP e CNPJ recebedor** (destacado em amarelo).
 
 Página 5 / 9
 
@@ -188,14 +248,14 @@ ainda que estejam pendentes de efetivo pagamento e liquidação.
 
 Aplica-se a CTe, CTeOS e CTeSimp.
 
-| # | Campo | Ele | Pai | Tipo | Ocor. | Ocor. | Tam. | Tam. | Descrição/Observação |  |  |
+| # | Campo | Ele | Pai | Tipo |  | Ocor. |  | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| # | pgtoVinc | G | infCte | - | 0-1 | 0-1 | - | - |  | Grupo de informações da vínculação com a |  |
+| # | pgtoVinc | G | infCte | - |  | 0-1 |  | - |  | Grupo de informações da vínculação com a |  |
 |  |  |  |  |  |  |  |  |  |  | transação de pagamento |  |
-| 1 | pgto | E | pgtoVinc | G | 1-99 | 1-99 | - | - | Dados de cada pagamento previsto para o DFe | Dados de cada pagamento previsto para o DFe |  |
-| 2 | nPag | A | pgto | N | 1-1 | 1-1 | 3 | 3 |  | Atributo numerador único de cada ocorrência de |  |
+| 1 | pgto | E | pgtoVinc | G |  | 1-99 |  | - |  | Dados de cada pagamento previsto para o DFe |  |
+| 2 | nPag | A | pgto | N |  | 1-1 |  | 3 |  | Atributo numerador único de cada ocorrência de |  |
 |  |  |  |  |  |  |  |  |  |  | pagamento |  |
-| 3 | idTransacao | A | pgto | C | 1-1 | 1-1 | 2-35 | 2-35 |  | Atributo Identificador específico da transação |  |
+| 3 | idTransacao | A | pgto | C |  | 1-1 |  | 2-35 |  | Atributo Identificador específico da transação |  |
 |  |  |  |  |  |  |  |  |  |  | financeira, de acordo com a transação de |  |
 |  |  |  |  |  |  |  |  |  |  | pagamento. O próprio schema impede que se repita |  |
 |  |  |  |  |  |  |  |  |  |  | dentro do grupo |  |
@@ -203,12 +263,28 @@ Aplica-se a CTe, CTeOS e CTeSimp.
 | 5 CNPJReceb E pgto C 1-1 14 CNPJ completo do recebedor do pagamento (fornecedor, plataforma, ou outra entidade que receba o pagamento do adquirente). Observação: indicar o CNPJ responsável por receber dinheiro do adquirente na transação de pagamento. É possível que o CNPJ do recebedor seja diferente do CNPJ do fornecedor constante no documento fiscal. |  |  |  |  |  |  |  |  |  |  |  |
 | 6 CNPJBasePSP E pgto C 1-1 8 CNPJ base da instituição financeira ou de pagamento utilizada pelo recebedor do pagamento (fornecedor, plataforma, ou outra entidade que receba o pagamento do adquirente). |  |  |  |  |  |  |  |  |  |  |  |
 
+<!-- figura 9bc1c94b22a3 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Diagrama: Árvore do XML do grupo `pgtoVinc` (vinculação com a transação de pagamento)
+>
+> - `pgtoVinc` (opcional) – Grupo de informações da vinculação com a transação de pagamento. Filhos em sequência (em ordem):
+>   - `pgto` (`1..99`) – Dados de cada pagamento previsto. Tipo `TPagamentoRTC`:
+>     - atributos (recolhidos na figura; a tabela acima dela traz `nPag` e `idTransacao`)
+>     - filhos em sequência (em ordem), todos obrigatórios:
+>       - `tpMeioPgto` – Meio de pagamento utilizado (ver IT DFe 2026.001)
+>       - `CNPJReceb` – CNPJ do recebedor do pagamento
+>       - `CNPJBasePSP` – CNPJ base da instituição financeira
+>
+> Uma linha verde tracejada, que sai de `pgtoVinc`, liga `pgto` aos atributos: é a marca de chave única no esquema (o identificador não se repete dentro do grupo, como diz a linha 3 da tabela). O desenho está cortado embaixo, e o nome dessa chave não aparece.
+
 Regras de Validação
 
-|  | # |  |  | Regra de Validação |  |  | Apl | ic. |  | cStat |  | Efeito |  | Mensagem |  |
+|  | # |  |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  | Efeito |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Se informado grupo de informações de vinculação com Obrig. 1001 Rej. Rejeição: CNPJ do recebedor do pagamento a transação de pagamento (grupo: gPgtoVinc), para inválido [nPag: XXX] cada ocorrência de pagamento vinculado: Validar o CNPJ do Recebedor do Pagamento (dígito de controle, zeros, validação CNPJ Alfanumérico) Observação: Informar na mensagem de rejeição qual o numerador do pagamento que ocorreu a rejeição |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 02 Verificar se o código informado em tpMeioPgto é válido Obrig. 1003 Rej. Rejeição: Meio de pagamento inválido [nPag: XXX] Observação: Os códigos válidos estarão publicados em Informe Técnico dos DFe de número 2006.001 e correspondem a codificação padronizada com a tabela de Meios de Pagamento da NFe publicada no Ambiente Nacional |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 01 Se informado grupo de informações de vinculação com a transação de pagamento (grupo: gPgtoVinc), para cada ocorrência de pagamento vinculado: Validar o CNPJ do Recebedor do Pagamento (dígito de controle, zeros, validação CNPJ Alfanumérico) Observação: Informar na mensagem de rejeição qual o numerador do pagamento que ocorreu a rejeição Obrig. 1001 Rej. Rejeição: CNPJ do recebedor do pagamento inválido [nPag: XXX] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 02 Verificar se o código informado em tpMeioPgto é válido Observação: Os códigos válidos estarão publicados em Informe Técnico dos DFe de número 2006.001 e correspondem a codificação padronizada com a tabela de Meios de Pagamento da NFe publicada no Ambiente Nacional Obrig. 1003 Rej. Rejeição: Meio de pagamento inválido [nPag: XXX] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 6 / 9
 
@@ -219,7 +295,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 3 Evento de vinculação da transação de pagamento no DFe
 
-Este evento deverá ser gerado pelo emitente do DFe sempre que se for vincular uma ou mais transações financeiras a um documento fiscal previamente autorizado. Obs.: É possível que a transação financeira vinculada esteja em situação iniciada, ainda pendente de pagamento e/ou liquidação (ex. boleto emitido ou QR code Pix gerado)  Função: evento destinado ao atendimento de solicitações vinculação do pagamento do DFe.  Autor do Evento: O autor do evento é o emissor do DFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor  Código do Tipo de Evento: 110300  Schema XML: evVincPgto_v9.99.xsd # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+Este evento deverá ser gerado pelo emitente do DFe sempre que se for vincular uma ou mais transações financeiras a um documento fiscal previamente autorizado. Obs.: É possível que a transação financeira vinculada esteja em situação iniciada, ainda pendente de pagamento e/ou liquidação (ex. boleto emitido ou QR code Pix gerado) Função: evento destinado ao atendimento de solicitações vinculação do pagamento do DFe. Autor do Evento: O autor do evento é o emissor do DFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor Código do Tipo de Evento: 110300 Schema XML: evVincPgto_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -243,12 +319,12 @@ Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| L01 Verificar se a UF da Chave de Acesso difere da Obrig 249 Rej. Rejeição: UF da Chave de Acesso diverge da UF UF do Web Service . autorizadora |  |  |  |  |  |
-| L02 Verificar se o nSeqEvento é maior que o valor Obrig 636 Rej. Rejeição: O número sequencial do evento é permitido (1 a 999) . maior que o permitido |  |  |  |  |  |
-| L03 Emitente deve estar habilitado na base de dados Obrig 203 Rej. Rejeição: Emissor não habilitado para emissão para emissão do DFe . de CTe |  |  |  |  |  |
-| L04 Verificar se DFe já está cancelado. Obrig 218 Rej. Rejeição: CTe já está cancelado na base de . dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| L06 Verificar se DFe foi substituído Obrig 224 Rej. Rejeição: CTe já está substituído na base de . dados da SEFAZ. [nProt:999999999999999][dhSubst: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| L10 Verificar se número do Protocolo informado Obrig 222 Rej. Rejeição: Protocolo de Autorização de Uso difere difere do número do Protocolo do DFe . do cadastrado |  |  |  |  |  |
+| L01 Verificar se a UF da Chave de Acesso difere da UF do Web Service Obrig . 249 Rej. Rejeição: UF da Chave de Acesso diverge da UF autorizadora |  |  |  |  |  |
+| L02 Verificar se o nSeqEvento é maior que o valor permitido (1 a 999) Obrig . 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| L03 Emitente deve estar habilitado na base de dados para emissão do DFe Obrig . 203 Rej. Rejeição: Emissor não habilitado para emissão de CTe |  |  |  |  |  |
+| L04 Verificar se DFe já está cancelado. Obrig . 218 Rej. Rejeição: CTe já está cancelado na base de dados da SEFAZ. [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
+| L06 Verificar se DFe foi substituído Obrig . 224 Rej. Rejeição: CTe já está substituído na base de dados da SEFAZ. [nProt:999999999999999][dhSubst: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
+| L10 Verificar se número do Protocolo informado difere do número do Protocolo do DFe Obrig . 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
 
 Página 7 / 9
 
@@ -257,19 +333,36 @@ Página 7 / 9
 
 Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo NT 2026.001 v1.01
 
+L11 Se informado grupo de informações de vinculação com a transação de pagamento (grupo: gPgtoVinc), para cada ocorrência de pagamento vinculado: Validar o CNPJ do Recebedor do Pagamento (dígito de controle, zeros, validação CNPJ Alfanumérico) Observação: Informar na mensagem de rejeição qual o numerador do pagamento que ocorreu a rejeição
+
 Obrig .
 
 1001 Rej. Rejeição: CNPJ do recebedor do pagamento inválido [nPag: XXX]
 
-L11 Se informado grupo de informações de vinculação com a transação de pagamento (grupo: gPgtoVinc), para cada ocorrência de pagamento vinculado:  Validar o CNPJ do Recebedor do Pagamento (dígito de controle, zeros, validação CNPJ Alfanumérico)  Observação: Informar na mensagem de rejeição qual o numerador do pagamento que ocorreu a rejeição
+L12 Verificar se o código informado em tpMeioPgto é válido Observação: Os códigos válidos estarão publicados em Informe Técnico dos DFe de número 2006.001 e correspondem a codificação padronizada com a tabela de Meios de Pagamento da NFe publicada no Ambiente Nacional
 
 Obrig 1003 Rej. Rejeição: Meio de pagamento inválido [nPag: XXX]
-
-L12 Verificar se o código informado em tpMeioPgto é válido  Observação: Os códigos válidos estarão publicados em Informe Técnico dos DFe de número 2006.001 e correspondem a codificação padronizada com a tabela de Meios de Pagamento da NFe publicada no Ambiente Nacional
 
 Final do Processamento
 
 Se o evento de vinculação de pagamento do DFe for homologado o status de retorno deverá ser cStat=135.
+
+<!-- figura c7843eccc59a -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Diagrama: Evento `evVincPgto` (vinculação da transação de pagamento, 110300)
+>
+> - `evVincPgto`: Schema XML de validação do evento de vinculação da transação de pagamento com o DFe - 110300. Filhos em ordem:
+>   - `descEvento`: Descrição do Evento - "Vinculação Pagamento"
+>   - `nProt`: Número do Protocolo de autorização do DFe
+>   - `pgto` (destacado em azul): "Vinuclação com o pagamento" (grafia da figura). Tipo `TPagamentoRTC`:
+>     - atributos (recolhidos na figura, não mostrados)
+>     - filhos em ordem:
+>       - `tpMeioPgto`: Meio de pagamento utilizado (ver IT DFe 2026.001)
+>       - `CNPJReceb`: CNPJ do recebedor do pagamento
+>       - `CNPJBasePSP`: CNPJ base da instituição financeira
+> - `evVincPgto` tem também restrições (`constraints`), recolhidas na figura
 
 Página 8 / 9
 
@@ -282,7 +375,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 Função: Evento para indicar o cancelamento de um evento de vinculação de pagamento do DFe nas ocasiões em que ocorrer erro na geração do evento.
 
-Autor do Evento: O autor do evento é o emissor do DFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor.  Código do Tipo de Evento: 110301 (Este evento exige existência do DFe em situação autorizado)  Schema XML: evCancVincPGto_v9.99.xsd
+Autor do Evento: O autor do evento é o emissor do DFe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor. Código do Tipo de Evento: 110301 (Este evento exige existência do DFe em situação autorizado) Schema XML: evCancVincPGto_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -290,20 +383,33 @@ Autor do Evento: O autor do evento é o emissor do DFe. A mensagem XML do evento
 | IP02 descEvento E IP01 C 1-1 44 Descrição do Evento: “Cancelamento da Vinculação do Pagamento” |  |  |  |  |  |  |  |
 | IP03 nProt E IP01 N 1-1 15 Informar o número do protocolo de autorização do DFe |  |  |  |  |  |  |  |
 
+IP04 nProtVincPgto E IP01 N 1-1 15 Informar o número do protocolo de autorização do evento de vinculação de pagamento que será cancelado
+
 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| Q01 Verificar se a UF da Chave de Acesso difere da Obrig 249 Rej. Rejeição: UF da Chave de Acesso diverge da UF UF do Web Service . autorizadora |  |  |  |  |  |
-| Q02 Verificar se o nSeqEvento é maior que o valor Obrig 636 Rej. Rejeição: O número sequencial do evento é permitido (1 a 999) . maior que o permitido |  |  |  |  |  |
-| Q03 Emitente deve estar habilitado na base de Obrig 203 Rej. Rejeição: Emissor não habilitado para emissão dados para emissão do DFe . de CTe |  |  |  |  |  |
-| Q04 Verificar se número do Protocolo informado Obrig 222 Rej. Rejeição: Protocolo de Autorização de Uso difere difere do número do Protocolo do DFe . do cadastrado |  |  |  |  |  |
-| Q05 Verificar se número do Protocolo do evento de Obrig 1002 Rej. Rejeição: Protocolo do evento a ser cancelado vinculação de pgto a ser cancelado existe para . não existe, não está associado ao DFe ou já está o DFe e encontra-se na situação autorizado cancelado |  |  |  |  |  |
+| Q01 Verificar se a UF da Chave de Acesso difere da UF do Web Service Obrig . 249 Rej. Rejeição: UF da Chave de Acesso diverge da UF autorizadora |  |  |  |  |  |
+| Q02 Verificar se o nSeqEvento é maior que o valor permitido (1 a 999) Obrig . 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| Q03 Emitente deve estar habilitado na base de dados para emissão do DFe Obrig . 203 Rej. Rejeição: Emissor não habilitado para emissão de CTe |  |  |  |  |  |
+| Q04 Verificar se número do Protocolo informado difere do número do Protocolo do DFe Obrig . 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
+| Q05 Verificar se número do Protocolo do evento de vinculação de pgto a ser cancelado existe para o DFe e encontra-se na situação autorizado Obrig . 1002 Rej. Rejeição: Protocolo do evento a ser cancelado não existe, não está associado ao DFe ou já está cancelado |  |  |  |  |  |
 
 Final do Processamento
 
 Se o evento de Cancelamento da vinculação do pagamento do DFe for homologado o status de retorno deverá ser cStat=135 e
 
 o evento cancelado passará a condição de anulado.
+
+<!-- figura 36a192eb64bf -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Diagrama: Árvore do XML do evento `evCancVincPgto` (cancelamento da vinculação de pagamento)
+>
+> - `evCancVincPgto` – Schema XML de validação do evento cancelamento da vinculação do pgto 110301. Filhos em sequência (em ordem), todos obrigatórios:
+>   - `descEvento` – Descrição do Evento - "Cancelamento da vinculação do pagamento"
+>   - `nProt` – Número do Protocolo de autorização do DFe
+>   - `nProtVincPgto` – Número do Protocolo de autorização do evento a ser cancelado
 
 Página 9 / 9

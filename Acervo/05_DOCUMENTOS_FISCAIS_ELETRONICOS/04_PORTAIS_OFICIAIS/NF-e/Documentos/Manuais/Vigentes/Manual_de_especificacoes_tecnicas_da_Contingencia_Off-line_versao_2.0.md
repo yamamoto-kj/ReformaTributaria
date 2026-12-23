@@ -1,6 +1,6 @@
 # Manual_de_especificacoes_tecnicas_da_Contingencia_Off-line_versao_2.0
 
-> Conversão automática do PDF original `Manual_de_especificacoes_tecnicas_da_Contingencia_Off-line_versao_2.0.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Manual_de_especificacoes_tecnicas_da_Contingencia_Off-line_versao_2.0.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -27,6 +27,21 @@ superado o problema técnico, transmitir o arquivo XML da NFC-e para autorizaç�
 estabelecido pelo Fisco, atualmente, é o final do primeiro dia útil subsequente contado a
 
 partir de sua emissão.
+
+<!-- figura 2e624bd829e6 -->
+
+> **[Figura, página 2, descrita em texto a partir da imagem]**
+>
+> Fluxo: emissão da NFC-e em contingência off-line
+>
+> Participantes: Contribuinte, Administração Fazendária, consumidor e estabelecimento.
+>
+> 1. Contribuinte → Administração Fazendária: caminho interrompido (X vermelho). "Problemas técnicos de comunicação ou processamento de informações impedem a **autorização da NFC-e** em tempo real."
+> 2. O contribuinte passa à **Emissão Off-line**, que tem dois ramos:
+>    - **XML da Nota**: "Guardar XML da Nota para envio em até 24h após a emissão off-line". Depois, XML da Nota → Administração Fazendária: "Transmitir o arquivo XML da NFC-e para autorização".
+>    - **Impressão**: "Imprime DANFE NFC-e em duas vias":
+>      - DANFE NFC-e, **Via consumidor**: entregue ao consumidor.
+>      - DANFE NFC-e, **Via estabelecimento**: "Mantido no estabelecimento até transmissão e autorização".
 
 A possibilidade de uso da contingência off-line para NFC-e é um decisão exclusiva da
 
@@ -111,7 +126,7 @@ pelos consumidores no site da SEFAZ ou via consulta QR Code apenas em momento
 
 posterior, quando forem autorizadas, havendo risco de reclamações ou denúncias de
 
-consumidores por não localizarem a sua NFC-e na consulta realizada  imediatamente
+consumidores por não localizarem a sua NFC-e na consulta realizada imediatamente
 
 após a venda;
 
@@ -152,6 +167,19 @@ contingência pelo preenchimento do campo tpEmis (B22) com um dos seguintes cont
 
  9 - Contingência off-line da NFC-e.
 
+<!-- figura a9c7b78065f8 -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Fluxo: EPEC da NFC-e, visão geral
+>
+> Participantes: Empresa Emitente de NFC-e, SEFAZ Autorizadora para a UF e Web Service específico de Registro de EPEC da SEFAZ Autorizadora.
+>
+> 1. Empresa Emitente de NFC-e: gera a NFC-e.
+> 2. NFC-e → SEFAZ Autorizadora para a UF: seta interrompida, "Impossibilidade de transmissão SEFAZ".
+> 3. NFC-e → EPEC: "Gerar EPEC".
+> 4. EPEC → *Web Service* específico de Registro de EPEC da SEFAZ Autorizadora: "Transmissão do Evento EPEC" (a seta traz desenhos de celulares e telefone).
+
 Na escolha de contingência off-line da NFC-e (tpEmis = 9) não é necessária a adoção de
 
 série específica ou a utilização de papel especial.Todavia, deve ser observado o prazo de
@@ -171,7 +199,79 @@ Manual de Padrões
 
 5
 
+<!-- figura 46e65947ab3c -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e em contingência, dois leiautes (QR Code ao lado e QR Code abaixo)
+>
+>
+>
+> Os dois cupons têm o mesmo conteúdo; muda a posição do QR Code e das informações do consumidor. Blocos de cima para baixo:
+>
+> 1. Cabeçalho: logotipo NFC-e; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; "Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ"; "Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica".
+> 2. Faixa hachurada, centralizada: **EMITIDA EM CONTINGÊNCIA** / **Pendente de autorização**. Uma seta aponta para ela com a anotação "Área de mensagem fiscal -contingência-".
+> 3. Itens:
+>
+> | Código | Descrição | Qtde UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|
+> | 003277 | PRODUTO | 1 CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 LT | 30,00 | 30,00 |
+>
+> 4. Totais: Qtde. total de itens 6; Valor total R$ 138,74; Desconto R$ 8,00; Frete R$ 10,00; **Valor a Pagar R$ 140,74**.
+> 5. FORMA PAGAMENTO / VALOR PAGO R$: Dinheiro 150,74; Troco R$ 10,00.
+> 6. **Consulte pela Chave de Acesso em**, http://nfce.fazenda.rj.gov.br/consulta, chave em 11 grupos de 0000.
+> 7. Consumidor, identificação e QR Code:
+>    - Cupom da esquerda: QR Code à esquerda; à direita "**CONSUMIDOR** - CPF 000.000.000-00 - José da Silva - Rua Esperança, 100, Bairro Maré, Guarujá - SP", "**NFC-e nº 000000001 Série 001 10/03/2015 15:03:53** / **Via consumidor**" e, em letra grande, **EMITIDA EM CONTINGÊNCIA** / Pendente de autorização.
+>    - Cupom da direita: tudo centralizado e empilhado: CONSUMIDOR (mesmo texto), "NFC-e nº 000000001 Série 001 10/03/2015 15:03:53 - Via consumidor", **EMITIDA EM CONTINGÊNCIA** / Pendente de autorização, e o QR Code abaixo.
+>    - As mensagens de contingência desta parte dos dois cupons também têm setas com a anotação "Área de mensagem fiscal -contingência-".
+> 8. Rodapé: "Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62".
+
 Figura 1 - DANFE NFC-e emitida em contingência off-line
+
+<!-- figura 906d01269d1d -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e impresso em contingência com EPEC (via consumidor)
+>
+> Blocos, de cima para baixo:
+>
+> 1. Cabeçalho: logotipo da NFC-e à esquerda; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Faixa com fundo cinza: **EMITIDA EM CONTINGÊNCIA** e, abaixo, **Pendente de autorização**.
+> 3. Itens:
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | PRODUTO | 1 | CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 | LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 | CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 | LT | 30,00 | 30,00 |
+>
+> 4. Totais e pagamento:
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 6 |
+> | Valor total R$ | 138,74 |
+> | Desconto R$ | 8,00 |
+> | Frete R$ | 10,00 |
+> | **Valor a Pagar R$** | **140,74** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Dinheiro | 150,74 |
+> | Troco R$ | 10,00 |
+>
+> 5. Centralizado: **Consulte pela Chave de Acesso em**; `http://nfce.fazenda.rj.gov.br/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 6. **CONSUMIDOR** - CPF 000.000.000-00 - (nome de exemplo) - Rua Esperança, 100, Bairro Maré, Guarujá - SP
+> 7. **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53 - Via consumidor**
+> 8. Mensagem da contingência por EPEC, centralizada, em três linhas:
+>    - **DANFE-NFC-e impresso em contingência - EPEC**
+>    - **Regularmente recebido pela administração tributária autorizadora**
+>    - Data entrada contingência: 10/03/2015 15:03:53
+> 9. QR Code, centralizado.
+> 10. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62`.
 
 Figura 2 - DANFE NFC-e emitida em contingência EPEC
 
@@ -263,7 +363,7 @@ emissão em contingência off-line:
 
  dhCont = data e hora de entrada em contingência;
 
- xJust  = preencher com a justificativa da entrada em contingência;
+ xJust = preencher com a justificativa da entrada em contingência;
 
  idDest = 1 (operação interna);
 
@@ -314,6 +414,46 @@ possibilitar a impressão do respectivo DANFE NFC-e para apresentação ao fisco
 
 solicitado.
 
+<!-- figura f719bb102c79 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e em contingência off-line, via estabelecimento
+>
+> Blocos, de cima para baixo:
+>
+> 1. Cabeçalho: logotipo da NFC-e à esquerda; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Faixa com fundo cinza: **EMITIDA EM CONTINGÊNCIA** e, abaixo, **Pendente de autorização**.
+> 3. Itens:
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | PRODUTO | 1 | CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 | LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 | CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 | LT | 30,00 | 30,00 |
+>
+> 4. Totais e pagamento:
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 6 |
+> | Valor total R$ | 138,74 |
+> | Desconto R$ | 8,00 |
+> | Frete R$ | 10,00 |
+> | **Valor a Pagar R$** | **140,74** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Dinheiro | 150,74 |
+> | Troco R$ | 10,00 |
+>
+> 5. Centralizado: **Consulte pela Chave de Acesso em**; `http://nfce.fazenda.rj.gov.br/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 6. QR Code à esquerda e, à direita dele:
+>    - **CONSUMIDOR** - CPF 000.000.000-00 - (nome de exemplo) - Rua Esperança, 100, Bairro Maré, Guarujá - SP
+>    - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+>    - **Via estabelecimento** (destacado com um círculo laranja)
+>    - **EMITIDA EM CONTINGÊNCIA** e, abaixo, Pendente de autorização
+> 7. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62`.
+
 Para poder fazer uso desta opção de guarda eletrônica do arquivo XML emitido em
 
 contingência, o contribuinte deverá, previamente, lavrar termo no livro Registro de Utilização
@@ -337,11 +477,25 @@ Manual de Padrões
 
 4. Exemplo prático
 
+<!-- figura 415ec8b1d8c7 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Fluxo: NFC-e sem retorno da SEFAZ e emissão off-line com outro número
+>
+> Participantes: Contribuinte, Administração Fazendária, consumidor e estabelecimento.
+>
+> 1. **Tentativa de transmissão da NFC-e nº 20**: Contribuinte → Administração Fazendária. O caminho é interrompido (X vermelho) por "Problemas técnicos de comunicação ou processamento de informações". "Não há retorno da SEFAZ."
+> 2. **Emissão off-line da NFC-e nº 21** (número novo) pelo Contribuinte, com dois ramos:
+>    - gera o XML da Nota;
+>    - "Imprime DANFE NFC-e em duas vias": DANFE NFC-e **Via consumidor** e DANFE NFC-e **Via estabelecimento**.
+> 3. **Transmissão NFC-e**: XML da Nota (nº 21) → Administração Fazendária.
+
 Tentativa de transmissão Há a tentativa de transmissão de uma NFC-e com numeração 20. Há um problema técnico na comunicação ou processamento das informações. Não há retorno da SEFAZ. Observação:
 
 É vedada a reutilização, em contingência, de número de NFC-e transmitida com tipo de emissão 'Normal'.
 
-Emissão off-line A NFC-e é emitida offline com numeração diferente, n° 21, para evitar a duplicidade da nota.  Deve-se imprimir o DANFE-NFCe, em duas vias ou manter em local seguro o arquivo digital, sendo impresso para apresentar ao fisco quando solicitado  Observação:  Caso na tentativa de transmissão (opção 1) o serviço de comunicação seja
+Emissão off-line A NFC-e é emitida offline com numeração diferente, n° 21, para evitar a duplicidade da nota. Deve-se imprimir o DANFE-NFCe, em duas vias ou manter em local seguro o arquivo digital, sendo impresso para apresentar ao fisco quando solicitado Observação:  Caso na tentativa de transmissão (opção 1) o serviço de comunicação seja
 
 retomado, e a NFC-e autorizada,o procedimento correto é cancelar a NFC-e n°20.  Caso não haja tentativa de transmissão, a numeração utilizada na emissão off-line
 
@@ -356,7 +510,7 @@ Manual de Padrões
 
 Transmissão
 
-Superado o problema técnico, a NFC-e n°21 é transmitida para obtenção da autorização de uso. Se vier a ser rejeitada, gerar novamente o arquivo com a mesma numeração e série, sanando a irregularidade e transmitir novamente.  Para aquela que ficou pendente de retorno (a nota n° 20 desse exemplo):  inutilizar a numeração, se não autorizada; ou
+Superado o problema técnico, a NFC-e n°21 é transmitida para obtenção da autorização de uso. Se vier a ser rejeitada, gerar novamente o arquivo com a mesma numeração e série, sanando a irregularidade e transmitir novamente. Para aquela que ficou pendente de retorno (a nota n° 20 desse exemplo):  inutilizar a numeração, se não autorizada; ou
 
  cancelar, se autorizada.
 

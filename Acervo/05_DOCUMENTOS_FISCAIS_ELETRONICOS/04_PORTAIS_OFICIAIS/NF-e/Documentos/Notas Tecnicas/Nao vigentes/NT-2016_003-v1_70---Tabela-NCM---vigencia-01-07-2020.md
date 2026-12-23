@@ -1,6 +1,6 @@
 # NT-2016_003-v1_70---Tabela-NCM---vigencia-01-07-2020
 
-> Conversão automática do PDF original `NT-2016_003-v1_70---Tabela-NCM---vigencia-01-07-2020.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-2016_003-v1_70---Tabela-NCM---vigencia-01-07-2020.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -62,7 +62,9 @@ A “Tabela de NCM e Respectiva Utrib (Comércio Exterior)” será atualizada n
 
 2 Objetivo
 
-Divulgar a publicação da Nova “Tabela de NCM e respectiva Utrib  – Vigência a partir de 01-07-2020, no portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;, aba “Documentos”, opção “Diversos”.
+Divulgar a publicação da Nova “Tabela de NCM e respectiva Utrib – Vigência a partir de 01-07-2020, no portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;, aba “Documentos”, opção “Diversos”.
+
+Os códigos incluídos na tabela de NCM
 
 |  | publicada no Portal da NF-e estão realçados em verde com a |
 | --- | --- |
@@ -73,7 +75,7 @@ Divulgar a publicação da Nova “Tabela de NCM e respectiva Utrib  – Vigênc
 
 De forma adicional, a partir de 22/06/2020 serão publicados alertas acerca dessas alterações no Portal www.nfe.fazenda.gov,br e/ou das Administrações Tributárias Estaduais e Federal.
 
-4     Prazo de implantação
+4 Prazo de implantação
 
 • Ambiente de Homologação (ambiente de testes das empresas): 22/06/2020
 
@@ -90,10 +92,10 @@ Nota Fiscal Eletrônica NT 2016.003
 
 | Resolução | NCM incluído | DESCRIÇÃO | NCM excluído | DESCRIÇÃO |
 | --- | --- | --- | --- | --- |
-| Resolução GMC Nº 55/2019 | 9021.90.12 | Implantes expansíveis (stents), mesmo montados sobre cateter do po balão |  |  |
-|  | 9021.90.13 | Oclusores interauriculares constuídos por uma malha de fios de níquel e tânio preenchida com tecido de poliéster, mesmo apresentados com seu respecvo cateter |  |  |
+| Resolução GMC Nº 55/2019 | 9021.90.12 | Implantes expansíveis (stents), mesmo montados sobre cateter do po balão |  |  |
+|  | 9021.90.13 | Oclusores interauriculares cons tuídos por uma malha de ﬁos de níquel e tânio preenchida com tecido de poliéster, mesmo apresentados com seu respec vo cateter |  |  |
 |  | 9021.90.80 | Outros | 9021.90.81 | Implantes expansíveis (stents), mesmo montados sobre cateter do tipo balão |
-|  |  |  | 9021.90.82 | Oclusores interauriculares constuídos por uma malha de fios de níquel e tânio preenchida com tecido de poliéster, mesmo apresentados com seu respecvo cateter |
+|  |  |  | 9021.90.82 | Oclusores interauriculares cons tuídos por uma malha de ﬁos de níquel e tânio preenchida com tecido de poliéster, mesmo apresentados com seu respec vo cateter |
 |  |  |  | 9021.90.89 | Outros |
 
 Página 5 / 5

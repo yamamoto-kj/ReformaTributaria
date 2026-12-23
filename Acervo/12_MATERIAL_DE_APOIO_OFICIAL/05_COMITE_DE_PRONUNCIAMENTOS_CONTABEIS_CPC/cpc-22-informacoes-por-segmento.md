@@ -22,75 +22,35 @@ palavras_chave:
 
 # CPC 22 - Informações por Segmento
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 22 Informações por Segmento Correlação às Normas Internacionais de Contabilidade – IFRS 8 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 22
+
+Informações por Segmento
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 8 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário PRINCÍPIO BÁSICO
-
-Item 1
-
-ALCANCE
-
-2–4
-
-SEGMENTO OPERACIONAL
-
-5 – 10
-
-SEGMENTO DIVULGÁVEL
-
-11 – 19
-
-Critério de agregação
-
-12
-
-Parâmetros mínimos quantitativos
-
-13 – 19
-
-DIVULGAÇÃO
-
-20 – 24
-
-Informações gerais
-
-22
-
-Informações sobre lucro ou prejuízo, ativo e passivo
-
-23 – 24
-
-MENSURAÇÃO
-
-25 – 30
-
-Conciliação
-
-28
-
-Reapresentação de informação previamente divulgada
-
-29 – 30
-
-EVIDENCIAÇÃO RELATIVA AO CONJUNTO DA ENTIDADE
-
-31 – 34
-
-Informação sobre produto e serviço
-
-32
-
-Informação sobre área geográfica
-
-33
-
-Informação sobre os principais clientes
-
-34
-
-APÊNDICE A – GUIA DE IMPLEMENTAÇÃO
+| Sumário | Item |
+| --- | --- |
+| PRINCÍPIO BÁSICO | 1 |
+| ALCANCE | 2 – 4 |
+| SEGMENTO OPERACIONAL | 5 – 10 |
+| SEGMENTO DIVULGÁVEL | 11 – 19 |
+| Critério de agregação | 12 |
+| Parâmetros mínimos quantitativos | 13 – 19 |
+| DIVULGAÇÃO | 20 – 24 |
+| Informações gerais | 22 |
+| Informações sobre lucro ou prejuízo, ativo e passivo | 23 – 24 |
+| MENSURAÇÃO | 25 – 30 |
+| Conciliação | 28 |
+| Reapresentação de informação previamente divulgada | 29 – 30 |
+| EVIDENCIAÇÃO RELATIVA AO CONJUNTO DA ENTIDADE | 31 – 34 |
+| Informação sobre produto e serviço | 32 |
+| Informação sobre área geográfica | 33 |
+| Informação sobre os principais clientes | 34 |
+| APÊNDICE A – GUIA DE IMPLEMENTAÇÃO |  |
 
 CPC_22
 
@@ -500,99 +460,42 @@ Ativos da entidade
 
 CPC_22
 
-Passivo
+Passivo $
 
-Total de passivos nos segmentos reportáveis
+Total de passivos nos segmentos reportáveis 43.850
 
-43.850
+Passivos não alocados de plano de benefício definido 25.000
 
-Passivos não alocados de plano de benefício definido
+Passivos da entidade 68.850
 
-25.000
+| Outros itens significativos | Totais do segmento reportável $ | Ajustes $ | Totais da entidade $ |
+| --- | --- | --- | --- |
+| Receita de juros | 3.750 | 75 | 3.825 |
+| Despesa de juros | 2.750 | (50) | 2.700 |
+| Receita líquida de juros (somente segmento de finanças) | 1.000 | – | 1.000 |
+| Gastos com ativos | 2.900 | 1.000 | 3.900 |
+| Depreciação e amortização | 2.950 | – | 2.950 |
+| Redução ao valor recuperável de ativos | 200 | – | 200 |
 
-Passivos da entidade
+O item de conciliação para ajustar os gastos com ativos é o valor incorrido para o prédio da sede corporativa, que não está incluído nas informações por segmento. Nenhum dos outros ajustes é significativo. Informações geográficas A5. Os itens a seguir ilustram as informações geográficas exigidas pelo item 33. (Visto que os
 
-68.850 Totais do segmento reportável $
+segmentos reportáveis da Companhia Diversificada estão baseados em diferenças em produtos e serviços, não é exigida nenhuma divulgação adicional de informações de receita sobre produtos e serviços – item 32.)
 
-Outros itens significativos
+Informações geográficas Receitasa Ativos não circulantes
 
-Ajustes $
+$ $
 
-Totais da entidade $
+Estados Unidos 19.000 11.000
 
-Receita de juros
+Canadá 4.200 –
 
-3.750
+China 3.400 6.500
 
-75
-
-3.825
-
-Despesa de juros
-
-2.750
-
-(50)
-
-2.700
-
-Receita líquida de juros (somente segmento de finanças)
-
-1.000
-
-1.000
-
-Gastos com ativos
-
-2.900
-
-1.000
-
-3.900
-
-Depreciação e amortização
-
-2.950
-
-2.950
-
-200
-
-200
-
-Redução ao valor recuperável de ativos
-
-O item de conciliação para ajustar os gastos com ativos é o valor incorrido para o prédio da sede corporativa, que não está incluído nas informações por segmento. Nenhum dos outros ajustes é significativo. Informações geográficas A5. Os itens a seguir ilustram as informações geográficas exigidas pelo item 33. (Visto que os segmentos reportáveis da Companhia Diversificada estão baseados em diferenças em produtos e serviços, não é exigida nenhuma divulgação adicional de informações de receita sobre produtos e serviços – item 32.) Receitasa
-
-Ativos não circulantes
-
-Estados Unidos
-
-19.000
-
-11.000
-
-Canadá
-
-4.200
-
-China
-
-3.400
-
-6.500
-
-Japão
-
-2.900
-
-3.500
-
-Informações geográficas
-
-15
+Japão 2.900 3.500
 
 CPC_22
+
+15
 
 Outros países
 
@@ -617,6 +520,29 @@ Diagrama para auxiliar na identificação de segmentos reportáveis A7. O seguin
 CPC_22
 
 Diagrama para identificação de segmentos reportáveis Identificar segmentos operacionais com base no sistema de informações gerenciais (itens 5 a 10)
+
+<!-- figura 0772104e5ea8 -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Fluxo: Diagrama para identificação de segmentos reportáveis (CPC 22)
+>
+> 1. Identificar segmentos operacionais com base no sistema de informações gerenciais (itens 5 a 10) → passo 2.
+> 2. Alguns segmentos operacionais cumprem todos os critérios de agregação? (item 12)
+>    - Sim → Agregar segmento, se desejado → passo 3. (Na figura, a linha até a caixa "Agregar segmento" não tem seta e o rótulo "Sim" está encoberto; ele consta do texto do PDF.)
+>    - Não → passo 3.
+> 3. Alguns segmentos operacionais atingem os parâmetros quantitativos? (item 13)
+>    - Sim → passo 7 (**Esses são os segmentos informáveis a serem divulgados**).
+>    - Não → passo 4.
+> 4. Alguns segmentos operacionais remanescentes cumprem a maioria dos critérios de agregação?
+>    - Sim → Agregar segmentos, se desejado → passo 7.
+>    - Não → passo 5.
+> 5. Os segmentos informáveis identificados contabilizam 75% da receita da entidade? (item 15)
+>    - Sim → passo 8 (**Agregar segmentos remanescentes na categoria "todos os outros segmentos"**).
+>    - Não → passo 6.
+> 6. Informar segmento adicional se a receita externa de todos os segmentos for menor que 75% da receita da entidade (item 15). Desta caixa saem duas setas: uma → passo 7 e outra → passo 8.
+> 7. **Esses são os segmentos informáveis a serem divulgados.** (fim)
+> 8. **Agregar segmentos remanescentes na categoria "todos os outros segmentos" (item 16).** (fim)
 
 Alguns segmentos operacionais cumprem todos os critérios de agregação? (item 12)
 

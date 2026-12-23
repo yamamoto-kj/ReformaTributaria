@@ -22,115 +22,72 @@ palavras_chave:
 
 # CPC 40 - Instrumentos Financeiros: Evidenciação
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 40 (R1)
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Instrumentos Financeiros: Evidenciação Correlação às Normas Internacionais de Contabilidade – IFRS 7 (IASB – BV 2012) Sumário INTRODUÇÃO
+PRONUNCIAMENTO TÉCNICO CPC 40 (R1)
 
-Item IN1 – IN5B
+Instrumentos Financeiros: Evidenciação
 
-OBJETIVO
+Correlação às Normas Internacionais de Contabilidade – IFRS 7 (IASB – BV 2012)
 
-1–2
+| Sumário | Item |
+| --- | --- |
+| INTRODUÇÃO | IN1 – IN5B |
+| OBJETIVO | 1 – 2 |
+| ALCANCE | 3 – 5 |
+| CLASSES DE INSTRUMENTOS FINANCEIROS E NÍVEIS DE DIVULGAÇÃO | 6 |
+| SIGNIFICÂNCIA DE INSTRUMENTOS FINANCEIROS PARA A POSIÇÃO PATRIMONIAL E FINANCEIRA E PARA A ANÁLISE DO DESEMPENHO | 7 – 30 |
+| Balanço patrimonial | 8 – 19 |
+| Categorias de ativos financeiros e passivos financeiros | 8 |
+| Ativos financeiros ou passivos financeiros pelo valor justo por meio do resultado | 9 – 11 |
+| Reclassificação | 12 – 13 |
+| Garantia | 14 – 15 |
+| Provisão para perda com crédito | 16 |
+| Instrumentos financeiros compostos com múltiplos derivativos embutidos | 17 |
+| Descumprimento de compromisso contratual | 18 – 19 |
+| Demonstrações do resultado e do resultado abrangente | 20 |
+| Itens de receita, despesa, ganho ou perda | 20 |
+| Outras divulgações | 21 – 30 |
+| Políticas contábeis | 21 |
+| Contabilidade de hedge | 22 – 24 |
+| Valor justo | 25 – 30 |
+| NATUREZA E EXTENSÃO DOS RISCOS DECORRENTES DE INSTRUMENTOS FINANCEIROS | 31 – 42 |
+| Divulgação qualitativa | 33 |
+| Divulgação quantitativa | 34 – 42 |
+| Risco de crédito | 36 – 38 |
+| Ativos financeiros vencidos ou sem perspectivas de recuperação (impaired) | 37 |
+| Garantias e outros instrumentos de melhoria de crédito obtidos | 38 |
 
-ALCANCE
+CPC_40_R1_rev 24
 
-3–5
+| Risco de liquidez | 39 |
+| --- | --- |
+| Risco de mercado | 40 – 42 |
+| Análise de sensibilidade | 40 – 41 |
+| Outras divulgações de risco de mercado | 42 |
+| TRANSFERÊNCIA DE ATIVOS FINANCEIROS | 42A – 42C |
+| Ativos financeiros transferidos que não são desreconhecidos em sua totalidade | 42D |
+| Ativos financeiros transferidos que são desreconhecidos em sua totalidade | 42E – 42G |
+| Informações suplementares | 42H |
+| Revogação de outro pronunciamento | 43 |
+| APÊNDICE A – DEFINIÇÃO DE TERMOS |  |
+| APÊNDICE B – GUIA DE APLICAÇÃO |  |
 
-CLASSES DE INSTRUMENTOS FINANCEIROS E NÍVEIS DE DIVULGAÇÃO
+Introdução
 
-SIGNIFICÂNCIA DE INSTRUMENTOS FINANCEIROS PARA A POSIÇÃO PATRIMONIAL E FINANCEIRA E PARA A ANÁLISE DO DESEMPENHO
+Motivos para emitir o Pronunciamento Técnico CPC 40 (R1) IN1. Em anos recentes, as técnicas utilizadas por entidades para mensurar e gerenciar a exposição a
 
-7 – 30
+riscos decorrentes de instrumentos financeiros evoluíram e novos conceitos e abordagens de gerenciamento de risco ganharam aceitação. Além disso, muitas iniciativas dos setores público e privado propuseram melhorias à estrutura conceitual de divulgação para riscos decorrentes de instrumentos financeiros. IN2. O Comitê de Pronunciamentos Contábeis (CPC) acredita que os usuários de demonstrações
 
-Balanço patrimonial
+contábeis precisam de informações sobre a exposição de uma entidade a riscos e como esses riscos são gerenciados. Essas informações podem influenciar a avaliação, por usuário, da posição financeira e do desempenho financeiro da entidade ou do valor, da época e da incerteza de seus fluxos de caixa futuros. Uma maior transparência em relação a esses riscos permite que os usuários façam julgamentos mais balizados sobre o risco e o retorno. IN3. Consequentemente, o CPC concluiu que havia necessidade de aprimorar as divulgações
 
-8 – 19
+anteriormente requeridas.
 
-Categorias de ativos financeiros e passivos financeiros
+Principais características do CPC 40 (R1) IN4. O CPC 40 se aplica a todos os riscos decorrentes de todos os instrumentos financeiros, exceto
 
-Ativos financeiros ou passivos financeiros pelo valor justo por meio do resultado
+aqueles instrumentos listados no item 3 (alcance). O CPC 40 se aplica a todas as entidades, incluindo entidades que possuem poucos instrumentos financeiros (por exemplo, fabricante cujos únicos instrumentos financeiros são contas a receber e contas a pagar) e aquelas que possuem muitos instrumentos financeiros (por exemplo, instituição financeira cuja maioria desses ativos e passivos é constituída de instrumentos financeiros). Entretanto, a extensão da divulgação exigida depende da extensão do uso pela entidade de instrumentos financeiros e de sua exposição a riscos.
 
-9 – 11
-
-Reclassificação
-
-12 – 13
-
-Garantia
-
-14 – 15
-
-Provisão para perda com crédito
-
-16
-
-Instrumentos financeiros compostos com múltiplos derivativos embutid os
-
-17
-
-Descumprimento de compromisso contratual Demonstrações do resultado e do resultado abrangente Itens de receita, despesa, ganho ou perda Outras divulgações Políticas contábeis
-
-18 – 19 20 20 21 – 30 21
-
-Contabilidade de hedge
-
-22 – 24
-
-Valor justo
-
-25 – 30
-
-NATUREZA E EXTENSÃO DOS RISCOS DECORRENTES DE INSTRUMENTOS FINANCEIROS
-
-31 – 42
-
-Divulgação qualitativa
-
-33
-
-Divulgação quantitativa
-
-34 – 42
-
-Risco de crédito
-
-36 – 38
-
-Ativos financeiros vencidos ou sem perspectivas de recuperação (impaired)
-
-37
-
-Garantias e outros instrumentos de melhoria de crédito obtidos
-
-38 CPC_40_R1_rev 24
-
-Risco de liquidez
-
-39
-
-Risco de mercado
-
-40 – 42
-
-Análise de sensibilidade
-
-40 – 41
-
-Outras divulgações de risco de mercado TRANSFERÊNCIA DE ATIVOS FINANCEIROS Ativos financeiros transferidos que não são desreconhecidos em sua totalidade Ativos financeiros transferidos que são desreconhecidos em sua totalidade
-
-42 42A – 42C 42D 42E – 42G
-
-Informações suplementares
-
-42H
-
-Revogação de outro pronunciamento
-
-43
-
-APÊNDICE A – DEFINIÇÃO DE TERMOS APÊNDICE B – GUIA DE APLICAÇÃO
-
-Introdução Motivos para emitir o Pronunciamento Técnico CPC 40 (R1) IN1. Em anos recentes, as técnicas utilizadas por entidades para mensurar e gerenciar a exposição a riscos decorrentes de instrumentos financeiros evoluíram e novos conceitos e abordagens de gerenciamento de risco ganharam aceitação. Além disso, muitas iniciativas dos setores público e privado propuseram melhorias à estrutura conceitual de divulgação para riscos decorrentes de instrumentos financeiros. IN2. O Comitê de Pronunciamentos Contábeis (CPC) acredita que os usuários de demonstrações contábeis precisam de informações sobre a exposição de uma entidade a riscos e como esses riscos são gerenciados. Essas informações podem influenciar a avaliação, por usuário, da posição financeira e do desempenho financeiro da entidade ou do valor, da época e da incerteza de seus fluxos de caixa futuros. Uma maior transparência em relação a esses riscos permite que os usuários façam julgamentos mais balizados sobre o risco e o retorno. IN3. Consequentemente, o CPC concluiu que havia necessidade de aprimorar as divulgações anteriormente requeridas. Principais características do CPC 40 (R1) IN4. O CPC 40 se aplica a todos os riscos decorrentes de todos os instrumentos financeiros, exceto aqueles instrumentos listados no item 3 (alcance). O CPC 40 se aplica a todas as entidades, incluindo entidades que possuem poucos instrumentos financeiros (por exemplo, fabricante cujos únicos instrumentos financeiros são contas a receber e contas a pagar) e aquelas que possuem muitos instrumentos financeiros (por exemplo, instituição financeira cuja maioria desses ativos e passivos é constituída de instrumentos financeiros). Entretanto, a extensão da divulgação exigida depende da extensão do uso pela entidade de instrumentos financeiros e de sua exposição a riscos. CPC_40_R1_rev 24
+CPC_40_R1_rev 24
 
 IN5. O CPC 40 requer a divulgação sobre: (a) relevância de instrumentos financeiros para a posição patrimonial e desempenho financeiro da entidade. (b) informações qualitativas e quantitativas sobre exposição a riscos decorrentes de instrumentos financeiros, incluindo divulgações mínimas específicas sobre risco de crédito, risco de liquidez e risco de mercado. As divulgações qualitativas descrevem os objetivos, políticas e processos da administração para gerenciar esses riscos. As divulgações quantitativas fornecem informações sobre a extensão em que a entidade está exposta a riscos, com base nas informações fornecidas internamente ao pessoalchave da administração da entidade. Em conjunto, essas divulgações fornecem uma visão geral do uso, pela entidade, de instrumentos financeiros e das exposições a riscos que eles criam. IN5B. Divulgação – Transferência de Ativos Financeiros, itens 42A a 42H e B29 a B39 (Alterações ao Pronunciamento Técnico CPC 40), aprovadas em 2012, alterou as divulgações requeridas para ajudar os usuários de demonstrações contábeis a avaliarem as exposições a riscos relativas a transferências de ativos financeiros e o efeito desses riscos sobre a posição financeira da entidade. Objetivo 1.
 

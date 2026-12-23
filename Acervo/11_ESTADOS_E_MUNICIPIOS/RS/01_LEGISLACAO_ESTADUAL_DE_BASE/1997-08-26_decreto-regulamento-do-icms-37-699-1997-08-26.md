@@ -19964,6 +19964,14 @@ NOTA 02 -
 
 Este crédito fiscal presumido terá seu valor limitado ao montante resultante da multiplicação do valor apurado conforme o "caput" deste inciso pelo percentual resultante da aplicação da seguinte fórmula:
 
+<!-- figura 2c7ece13ef3d -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: limitador em % (mercadorias da posição 3901)
+>
+> `Limitador_em_% = (soma de (3901 RS) / (soma de (3901 TOTAL) + soma de (3920.10 TOTAL))) × 100`
+
 onde:
 
 = somatório do valor das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM para industrialização, no mês de apropriação do crédito fiscal presumido e nos 2 (dois) meses antecedentes, que tenham sido: (Redação dada pelo art. 1º (Alteração 6503) do Decreto 57.943, de 24/12/24. (DOE 27/12/24) - Efeitos a partir de 01/01/25 - Cl. décima terceira do Conv. ICMS 190/17.)
@@ -20022,6 +20030,16 @@ Este crédito fiscal presumido terá seu valor limitado ao montante resultante d
 
 onde:
 
+<!-- figura eb9daa21651f -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3901 (termo "RS")
+>
+> `soma de (3901 RS)`
+>
+> Somatório do valor das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM para industrialização (as condições completas estão no texto que segue a figura).
+
 = somatório do valor das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM para industrialização, no mês de apropriação do crédito fiscal presumido e nos 2 (dois) meses antecedentes, que tenham sido: (Redação dada pelo art. 2º (Alteração 6504) do Decreto 57.943, de 24/12/24. (DOE 27/12/24) - Efeitos a partir de 01/01/25 - Cl. décima terceira do Conv. ICMS 190/17.)
 
 a)
@@ -20040,7 +20058,27 @@ b)
 
 importadas pelo próprio contribuinte por intermédio de portos, aeroportos ou pontos de fronteira alfandegados, situados neste Estado;
 
+<!-- figura 699e1e0426c3 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3901 (termo "TOTAL")
+>
+> `soma de (3901 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM (o complemento está no texto que segue a figura).
+
 = somatório do valor total das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM para industrialização, no mês de apropriação do crédito fiscal presumido e nos 2 (dois) meses antecedentes;
+
+<!-- figura 989783093e9b -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3920.10 (termo "TOTAL")
+>
+> `soma de (3920.10 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na subposição 3920.10 da NBM/SH-NCM (o complemento está no texto que segue a figura).
 
 = somatório do valor total das entradas de mercadorias classificadas na subposição 3920.10 da NBM/SH-NCM, no mês de apropriação do crédito fiscal presumido e nos 2 (dois) meses antecedentes. (Redação dada pelo art. 2º (Alteração 6504) do Decreto 57.943, de 24/12/24. (DOE 27/12/24) - Efeitos a partir de 01/01/25 - Cl. décima terceira do Conv. ICMS 190/17.)
 
@@ -21080,6 +21118,14 @@ NOTA 01 -
 
 Este crédito fiscal presumido terá seu valor limitado ao montante resultante da multiplicação do valor apurado conforme o "caput" deste inciso pelo percentual resultante da aplicação da seguinte fórmula:
 
+<!-- figura 2c7ece13ef3d -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: limitador em % (mercadorias da posição 3901)
+>
+> `Limitador_em_% = (soma de (3901 RS) / (soma de (3901 TOTAL) + soma de (3920.10 TOTAL))) × 100`
+
 onde:
 
 = somatório do valor das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM para industrialização, no mês de apropriação do crédito fiscal presumido e nos 2 (dois) meses antecedentes, que tenham sido: (Acrescentado pelo art. 3º (Alteração 6505) do Decreto 57.943, de 24/12/24. (DOE 27/12/24) - Efeitos a partir de 01/03/25 - Cl. décima terceira do Conv. ICMS 190/17.)
@@ -21118,6 +21164,16 @@ Este crédito fiscal presumido terá seu valor limitado ao montante resultante d
 
 onde:
 
+<!-- figura eb9daa21651f -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3901 (termo "RS")
+>
+> `soma de (3901 RS)`
+>
+> Somatório do valor das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM para industrialização (as condições completas estão no texto que segue a figura).
+
 = somatório do valor das entradas de mercadorias classificadas na posição 3902 da NBM/SH-NCM para industrialização, no mês de apropriação do crédito fiscal presumido e nos 2 (dois) meses antecedentes, que tenham sido: (Acrescentado pelo art. 3º (Alteração 6505) do Decreto 57.943, de 24/12/24. (DOE 27/12/24) - Efeitos a partir de 01/03/25 - Cl. décima terceira do Conv. ICMS 190/17.)
 
 a)
@@ -21136,7 +21192,27 @@ b)
 
 importadas pelo próprio contribuinte por intermédio de portos, aeroportos ou pontos de fronteira alfandegados, situados neste Estado;
 
+<!-- figura 699e1e0426c3 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3901 (termo "TOTAL")
+>
+> `soma de (3901 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM (o complemento está no texto que segue a figura).
+
 = somatório do valor total das entradas de mercadorias classificadas na posição 3902 da NBM/SH-NCM para industrialização, no mês de apropriação do crédito fiscal presumido e nos 2 (dois) meses antecedentes;
+
+<!-- figura 989783093e9b -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3920.10 (termo "TOTAL")
+>
+> `soma de (3920.10 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na subposição 3920.10 da NBM/SH-NCM (o complemento está no texto que segue a figura).
 
 = somatório do valor total das entradas de mercadorias classificadas na subposição 3923.30 da NBM/SH-NCM, no mês de apropriação do crédito fiscal presumido e nos 2 (dois) meses antecedentes. (Acrescentado pelo art. 3º (Alteração 6505) do Decreto 57.943, de 24/12/24. (DOE 27/12/24) - Efeitos a partir de 01/03/25 - Cl. décima terceira do Conv. ICMS 190/17.)
 
@@ -21151,6 +21227,14 @@ poli(tereftalatos de etileno), classificados na subposição 3907.6 da NBM/SH-NC
 NOTA 01 -
 
 Este crédito fiscal presumido terá seu valor limitado ao montante resultante da multiplicação do valor apurado conforme o "caput" deste inciso pelo percentual resultante da aplicação da seguinte fórmula:
+
+<!-- figura 2f11a13bb191 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: limitador em % (mercadorias da posição 3901)
+>
+> `Limitador_em_% = (soma de (3901 RS) / (soma de (3901 TOTAL) + soma de (3923.30 TOTAL))) × 100`
 
 onde:
 
@@ -24396,6 +24480,16 @@ a)
 
 resultante da aplicação da alíquota respectiva sobre a base de cálculo, relativamente às operações e prestações realizadas;
 
+<!-- figura eb9daa21651f -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3901 (termo "RS")
+>
+> `soma de (3901 RS)`
+>
+> Somatório do valor das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM para industrialização (as condições completas estão no texto que segue a figura).
+
 b)
 
 do imposto devido decorrente de responsabilidade, exceto a originária de recebimento de mercadoria ou utilização de serviço de transporte ou de comunicação, cuja operação ou prestação não esteja acobertada por documento fiscal idôneo, conforme previsto no art. 13, IV e V; (Redação dada pelo art. 1º (Alteração 505) do Decreto 39.295, de 22/02/99. (DOE 23/02/99))
@@ -26849,6 +26943,26 @@ nas operações de saída de energia elétrica de microgerador ou de minigerador
 VI -
 
 a partir de 1º de janeiro de 2026, nas operações de entrada decorrentes de importação do exterior, realizadas através de portos, aeroportos e pontos de fronteira alfandegados situados neste Estado, de mercadorias destinadas à comercialização pelo estabelecimento importador inscrito no CGC/TE, que tenha firmado Termo de Opção para a apropriação do crédito fiscal presumido previsto no art. 32, CXCIII; (Redação dada pelo art. 1º (Alteração 6634) do Decreto 58.409, de 14/10/25. (DOE 15/10/25) - Efeitos a partir de 01/01/26 - Art. 25, III, da Lei 8.820/89.)
+
+<!-- figura 699e1e0426c3 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3901 (termo "TOTAL")
+>
+> `soma de (3901 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na posição 3901 da NBM/SH-NCM (o complemento está no texto que segue a figura).
+
+<!-- figura 4f54a90646a7 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3923.30 (termo "TOTAL")
+>
+> `soma de (3923.30 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na subposição 3923.30 da NBM/SH-NCM (o complemento está no texto que segue a figura).
 
 NOTA 01 -
 
@@ -48888,6 +49002,14 @@ NOTA 03 -
 
 Nas saídas interestaduais com a redução de base de cálculo prevista no Livro I, art. 23, XXXII, nas hipóteses em que a base de cálculo da substituição tributária não corresponder ao preço de venda ao consumidor constante de tabela estabelecida ou sugerida ao público por órgão competente ou sugerida pelo fabricante, a margem de valor agregado deverá incidir sobre o valor resultante da aplicação da redução prevista naquele inciso. (Acrescentado pelo art. 1º (Alteração 1512) do Decreto 42.159, de 28/02/03. (DOE 05/03/03) - Efeitos a partir de 08/01/03 - Conv. ICMS 166/02.)
 
+<!-- figura 6b502bc797e7 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: limitador em % (mercadorias da posição 3902)
+>
+> `Limitador_em_% = (soma de (3902 RS) / (soma de (3902 TOTAL) + soma de (3923.30 TOTAL))) × 100`
+
 NOTA 04 -
 
 A redução de base de cálculo prevista no art. 23, XXXII, não deverá resultar em diminuição da base de cálculo da operação subseqüente, quando esta corresponder ao preço de venda a consumidor constante de tabela estabelecida ou sugerida ao público por órgão competente ou sugerida pelo fabricante. (Acrescentado pelo art. 1º (Alteração 2336) do Decreto 44.967, de 21/03/07. (DOE 22/03/07) - Conv. ICMS 166/02.)
@@ -49567,6 +49689,16 @@ O disposto neste artigo não se aplica às operações: (Redação dada pelo art
 a)
 
 interestaduais que destinem a consumidor final deste Estado, contribuinte do imposto, mercadoria a que se refere esta Seção, exceto lubrificantes e combustíveis derivados de petróleo, hipótese em que o débito de responsabilidade por substituição tributária será calculado pela aplicação do percentual resultante da diferença entre a alíquota interna deste Estado e a interestadual sobre o valor da operação, como tal entendido o preço de aquisição do destinatário; (Redação dada pelo art. 2º (Alteração 5195) do Decreto 54.970, de 30/12/19. (DOE 30/12/19 2ª ed.) - Efeitos a partir de 01/04/20.)
+
+<!-- figura 00e5141b46b1 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3902 (termo "RS")
+>
+> `soma de (3902 RS)`
+>
+> Somatório do valor das entradas de mercadorias classificadas na posição 3902 da NBM/SH-NCM para industrialização (as condições completas estão no texto que segue a figura).
 
 NOTA -
 
@@ -65310,6 +65442,16 @@ NOTA 02 -
 
 Ficam suspensas, até 31 de julho de 2024, as condições de o despacho aduaneiro ocorrer em território deste Estado e/ou a importação ser realizada por intermédio de portos, aeroportos, fronteiras, portos secos ou pontos de fronteira alfandegados, situados neste Estado, previstas nos itens XV, XXII, XXIII, XXVI, XXVIII, XXIX, XXXIV, XXXV, XXXVII, XXXVIII, XXXIX, XL, XLI, XLIII, XLV, XLVII, XLVIII, XLIX, L, LI, LII, LIII, LV, LVI, LVIII, LIX, LXI, LXIV, LXVII, LXVIII, LXIX, LXXI, LXXII, LXXIII, LXXIV, LXXV, LXXVI, LXXVIII, LXXIX, LXXX, LXXXI, LXXXII, LXXXIII, LXXXV, LXXXVII, LXXXIX, XC, XCI, XCII, XCIII, XCIV, XCV, XCVI e XCVII. (Acrescentado pelo art. 2º (Alteração 6354) do Decreto 57.630, de 24/05/24. (DOE 27/05/24) - Efeitos retroativos a 06/05/24 - Art. 25, inc. III da Lei nº 8.820/89.)
 
+<!-- figura df6f71a82af4 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3902 (termo "TOTAL")
+>
+> `soma de (3902 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na posição 3902 da NBM/SH-NCM (o complemento está no texto que segue a figura).
+
 ITEM | MERCADORIAS | 
 
 I | Matérias-primas e componentes que sejam empregados pelo importador na industrialização, em estabelecimento seu, situado neste Estado, de produtos compreendidos nas posições 8443, 8471, 8473, 8523, 8532, 8541 e 8542, da NBM/SH-NCM | 
@@ -65812,6 +65954,16 @@ NOTA - Este diferimento fica condicionado a que o desembaraço aduaneiro ocorra 
 
 LXXIX | Partes, peças e componentes destinados à fabricação, pelo estabelecimento importador, de eixos classificados nas posições 8708, 8431 e 8483, da NBM/SH-NCM, para utilização na montagem de tratores agrícolas de 4 rodas, retroescavadeiras ou empilhadeiras, classificados, respectivamente, no código 8701.90.90 e nas subposições 8429.5 e 8427.20, da NBM/SH-NCM, desde que:
 
+<!-- figura 4f54a90646a7 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3923.30 (termo "TOTAL")
+>
+> `soma de (3923.30 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na subposição 3923.30 da NBM/SH-NCM (o complemento está no texto que segue a figura).
+
 a) o desembaraço aduaneiro ocorra neste Estado;
 
 b) as mercadorias não possuam similar fabricado neste Estado, o que será comprovado mediante declaração emitida pela Federação das Indústrias do Rio Grande do Sul - FIERGS.
@@ -65906,6 +66058,24 @@ LXXXVII | Ácido sulfúrico, classificado no código 2807.00.10 da NBM/SH-NCM, d
 
 LXXXVIII | Revogado pelo art. 1º (Alteração 6836) do Decreto 58.830, de 11/06/26. (DOE 12/06/26) - Efeitos a partir de 12/06/26 - Inc. III do art. 25 da Lei nº 8.820/89. | 
 
+<!-- figura ac9abb2d27a6 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: limitador em % (mercadorias da posição 3907.6)
+>
+> `Limitador_em_% = (soma de (3907.6 RS) / (soma de (3907.6 TOTAL) + soma de (3923.30 TOTAL))) × 100`
+
+<!-- figura 7476d4cf3be8 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3907.6 (termo "RS")
+>
+> `soma de (3907.6 RS)`
+>
+> Somatório do valor das entradas de mercadorias classificadas na posição 3907.6 da NBM/SH-NCM para industrialização (as condições completas estão no texto que segue a figura).
+
 LXXXIX | A partir de 1º de janeiro de 2021, matérias-primas, materiais intermediário ou secundário, inclusive materiais de embalagem, importados por estabelecimentos industriais fabricantes das mercadorias classificadas no código 2912.11.00 da NBM/SH-NCM e de resinas classificadas nos códigos 3909.10.00, 3909.20.19, 3909.20.29, 3909.40.11, 3909.40.91 e 3909.40.99, da NBM/SH-NCM, para serem utilizados no seu processo produtivo, que tenham firmado Protocolo de Intenções com o Estado do Rio Grande do Sul.
 
 NOTA 01 - Este diferimento fica condicionado à celebração de Termo de Acordo com o Estado do Rio Grande do Sul, prevendo:
@@ -65941,6 +66111,16 @@ a) o desembaraço aduaneiro ocorra neste Estado;
 b) as mercadorias não possuam similar fabricado neste Estado, o que será comprovado mediante declaração emitida pela Federação das Indústrias do Rio Grande do Sul – FIERGS;
 
 c) a importação seja realizada por intermédio de portos, aeroportos ou pontos de fronteira alfandegados, situados neste Estado;
+
+<!-- figura 4c8d8a20835d -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3907.6 (termo "TOTAL")
+>
+> `soma de (3907.6 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na posição 3907.6 da NBM/SH-NCM (o complemento está no texto que segue a figura).
 
 d) sejam utilizados os serviços das Comissárias de Despacho Aduaneiro ou de Despachante Aduaneiro estabelecidos neste Estado, caso não realize por conta própria a importação e o desembaraço aduaneiro. | 
 
@@ -71571,6 +71751,16 @@ NOTA - Este item aplica-se somente às massas frescas. | 1902.11.00 | 17.049.07 
 APÊNDICE L
 
 RELAÇÃO DE MERCADORIAS NÃO ALCANÇADAS PELO CRÉDITO FISCAL PRESUMIDO E PELO DIFERIMENTO PREVISTOS, RESPECTIVAMENTE, NO LIVRO I, ART. 32, CXCIII E ART. 53, VI
+
+<!-- figura 4f54a90646a7 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: somatório das entradas 3923.30 (termo "TOTAL")
+>
+> `soma de (3923.30 TOTAL)`
+>
+> Somatório do valor total das entradas de mercadorias classificadas na subposição 3923.30 da NBM/SH-NCM (o complemento está no texto que segue a figura).
 
 (Acrescentado pelo art. 2º (Alteração 6636) do Decreto 58.409, de 14/10/25. (DOE 15/10/25) - Efeitos a partir de 01/01/26 - Cl. décima terceira do Conv. ICMS 190/17.)
 

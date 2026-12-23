@@ -846,11 +846,45 @@ ANEXO II DO DECRETO Nº 3.469-R, DE 19 DE DEZEMBRO DE 2013
 
 (a que se refere o art. 28 do RITCMD/ES)
 
+<!-- figura a216f7a10105 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Auto de Infração do ITCMD (ES), modelo 4
+>
+> - Cabeçalho: GOVERNO DO ESTADO DO ESPÍRITO SANTO, SECRETARIA DE ESTADO DA FAZENDA, SUBSECRETARIA DE ESTADO DA RECEITA; Receita Estadual ES; AUTO DE INFRAÇÃO, Nº, Modelo 4.
+> - LANÇAMENTO DE CRÉDITO TRIBUTÁRIO REFERENTE AO ITCMD. Local da Autuação, Data, Hora.
+> - 01 - Identificação do Autuado: Nome/Razão Social, CNPJ/CPF, Endereço, I.E.
+> - 02 - Descrição do Fato. Quadro: Anexo IX Nº, Auto A. Depósito.
+> - 03 - Distribuição dos valores lançados: colunas Valor (R$), Valor p/ pgto. em 30 dias (R$), Valor total em VMAC; linhas Imposto, Multa, Totais.
+> - Texto: "Valores sujeitos a juros e atualização monetária na data do pagamento, devendo o Documento Único de Arrecadação ser emitido no endereço eletrônico www.sefaz.es.gov.br. Base de Cálculo e Alíquotas: vide demonstrativo(s) anexo(s)."
+> - 04 - Capitulação: Infração, Sanção.
+> - 05 - Auditor Fiscal da Receita Estadual: Nome, Nº Funcional, Assinatura, Coautuantes.
+> - 06 - Intimação: "Fica o autuado intimado do conteúdo deste auto de infração para efetuar o pagamento na rede bancária credenciada ou apresentar impugnação, nos termos do art. 141 da Lei nº 7.000, 27/12/2001, em qualquer agência da Receita Estadual, no prazo de trinta dias, sob pena de revelia e inscrição em dívida ativa." Nome, CPF, Assinatura, Data Intimação, Testemunhas.
+> - Quadro final: "No prazo previsto para a impugnação da exigência, o auto de infração, os anexos, os demonstrativos e os documentos que o instruem ficarão à disposição do autuado na agência da Receita Estadual a que estiver circunscrito." Auto de Infração Nº, Processo Nº.
+
 Redação original, efeitos até 31.12.23:
 
 ANEXO II DO DECRETO N.º 3.469-R, DE 19 DE DEZEMBRO DE 2013
 
 (a que se refere o art. 28 do RITCMD/ES)
+
+<!-- figura ae72a89cff6d -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Auto de Infração do ITCMD (ES), modelo 4, redação com VRTE
+>
+> - Cabeçalho: GOVERNO DO ESTADO DO ESPÍRITO SANTO, SECRETARIA DE ESTADO DA FAZENDA, SUBSECRETARIA DE ESTADO DA RECEITA; Receita Estadual ES; AUTO DE INFRAÇÃO, Nº, Modelo 4.
+> - LANÇAMENTO DE CRÉDITO TRIBUTÁRIO REFERENTE AO ITCMD. Local da Autuação, Data, Hora.
+> - 01 - Identificação do Autuado: Nome/Razão Social, CNPJ/CPF, Endereço, I.E.
+> - 02 - Descrição do Fato. Quadro: Anexo IV Nº, Auto A. Depósito Nº.
+> - 03 - Distribuição dos valores lançados: colunas Valor (R$), Valor p/ pgto. em 30 dias (R$), Valor total em VRTE; linhas: uma sem rótulo, Multa, Totais.
+> - Texto: "Valores sujeitos a juros e atualização monetária na data do pagamento, devendo o Documento Único de Arrecadação ser emitido no endereço eletrônico www.sefaz.es.gov.br. Base de Cálculo e Alíquotas: vide demonstrativo(s) anexo(s)."
+> - 04 - Capitulação: Infração, Sanção.
+> - 05 - Auditor Fiscal da Receita Estadual: Nome, Nº Funcional, Assinatura, Coautuantes.
+> - 06 - Intimação: "Fica o autuado intimado do conteúdo deste auto de infração para efetuar o pagamento na rede bancária credenciada ou apresentar impugnação, nos termos do art. 141 da Lei nº 7.000, de 27/12/2001, em qualquer agência da Receita Estadual, no prazo de trinta dias, sob pena de revelia e inscrição em dívida ativa." Nome, CPF, Assinatura, Data Intimação, Testemunhas.
+> - Quadro final: "No prazo previsto para a impugnação da exigência, o auto de infração, os anexos, os demonstrativos e os documentos que o instruem ficarão à disposição do autuado na agência da Receita Estadual a que estiver circunscrito." Auto de Infração Nº, Processo Nº.
 
 Nova redação dada ao anexo III pelo Decreto n.º 5.609-R, de 25.01.24, efeitos a partir de 01.01.24:
 
@@ -916,9 +950,48 @@ ANEXO III DO DECRETO N.º 3.469-R, DE 19 DE DEZEMBRO DE 2013
 
 (a que se refere o art. 28, § 1.º, do RITCMD/ES)
 
+<!-- figura 49cde93c0949 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Anexo IV, Conversão de crédito tributário em VRTE (ES)
+>
+> - Cabeçalho: GOVERNO DO ESTADO DO ESPÍRITO SANTO, SECRETARIA DE ESTADO DA FAZENDA, SUBSECRETARIA DE ESTADO DA RECEITA; Receita Estadual ES; "Anexo IV - CONVERSÃO DE CRÉDITO TRIBUTÁRIO EM VRTE", Nº.
+> - Tabela: Data/Referência; "Valores da época do fato gerador": Tributo, Vencimento, Multa, Vencimento; "Valores em VRTE": Tributo, Multa. Linha Totais. Linha "Nº da ordem de fiscalização".
+> - Informações Complementares; Levantamentos; Documentos.
+> - Auditor Fiscal da Receita Estadual: Nome, Nº Funcional, Assinatura.
+> - Sujeito passivo ou representante legal: Nome, Data, Assinatura, CPF.
+> - Rodapé: Auto de Infração Nº: 0.000-0, Processo Nº.
+
 ANEXO IV DO DECRETO N.º 3.469-R, DE 19 DE DEZEMBRO DE 2013
 
 (a que se refere o art. 28, § 3.º, do RITCMD/ES)
+
+<!-- figura 5ec32e7ac790 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Auto de Apreensão e Depósito (ES)
+>
+> - Cabeçalho: GOVERNO DO ESTADO DO ESPÍRITO SANTO, SECRETARIA DE ESTADO DA FAZENDA, SUBSECRETARIA DE ESTADO DA RECEITA; Receita Estadual ES; AUTO DE APREENSÃO E DEPÓSITO, Nº. Local da Autuação, Data, Hora.
+> - 01 - Identificação do detentor do objeto da apreensão: Nome/Razão Social, CNPJ/CPF, Endereço, Inscrição Estadual, Responsável, Qualificação, Placa veículo (opcional), Assinatura.
+> - 02 - Descrição do Fato motivador da apreensão: campo livre; Mercadoria; Prazo para regularização perante a Sefaz.
+> - 03 - Identificação do depositário: Nome/Razão Social, CNPJ/CPF, Endereço, Inscrição Estadual, Responsável, Qualificação, Placa veículo (opcional), Assinatura.
+> - 04 - Auditor Fiscal e Testemunhas: Nome, Nº Funcional, Assinatura; Testemunhas (duas): Nome, CPF, Assinatura.
+> - Rodapé: Processo Nº.
+
+<!-- figura 8b9f7eb76a13 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Anexo do AAD (Auto de Apreensão e Depósito, ES)
+>
+> - Cabeçalho: GOVERNO DO ESTADO DO ESPÍRITO SANTO, SECRETARIA DE ESTADO DA FAZENDA, SUBSECRETARIA DE ESTADO DA RECEITA; Receita Estadual ES; ANEXO DO AAD, Nº. Local da Apreensão, Data, Hora.
+> - Tabela: SQ, Unidade, Quantidade, Descrição.
+> - Auditor Fiscal da Receita Estadual: Nome, Nº Funcional, Assinatura.
+> - Detentor: Nome, CPF, Assinatura.
+> - Depositário: Nome, CPF, Assinatura.
+> - Rodapé: PROCESSO nº.
 
 EMI N.º /SEFAZ
 

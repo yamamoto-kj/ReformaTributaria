@@ -1,11 +1,11 @@
 # NT-2018-005_v1_20---Alteracao-de-leiaute-NF-e-e-NFC-e-Final
 
-> Conversão automática do PDF original `NT-2018-005_v1_20---Alteracao-de-leiaute-NF-e-e-NFC-e-Final.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-2018-005_v1_20---Alteracao-de-leiaute-NF-e-e-NFC-e-Final.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Nota Fiscal Eletrônica  Nota Técnica 2018.005
+Projeto Nota Fiscal Eletrônica Nota Técnica 2018.005
 
 Alteração de leiaute da NF-e/NFC-e
 
@@ -53,7 +53,7 @@ Histórico de Alterações / Cronograma ........................................
 
 3.2 Grupo G. Identificação do Local de Entrega ....................................................................... 9
 
-3.3 Grupo K. Detalhamento Específico de Medicamento e de matérias-primas farmacêuticas  10
+3.3 Grupo K. Detalhamento Específico de Medicamento e de matérias-primas farmacêuticas 10
 
 3.4 Grupo N. Grupo Tributação do ICMS= 60 ......................................................................... 11
 
@@ -117,15 +117,15 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação
+
+Implantação
 
 Teste
 
 Produção
 
-| 1.20 |  |  |  Implementação futura para o grupo de campos de identificação do |  |  |  |  |  |  |  |  |  |  | Até 25/02/2019 | Até 07/05/2019 |
+|  |  |  |  Implementação futura para o grupo de campos de identificação do |  |  |  |  |  |  |  |  |  |  | Até 25/02/2019 | Até 07/05/2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | responsável técnico e geração do hashCSRT. |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  Exceto para o grupo de identificação do responsável técnico, as UF: |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -145,7 +145,7 @@ Produção
 
 Até 25/02/2019 07/05//2019
 
-| 1.00 |  | Alteração do leiaute da NF-e e NFC-e: |  | Até 25/02/2019 | 07/05/2019 |
+| 1.00 |  | Alteração do leiaute da NF-e e NFC-e: |  | Até 25/02/2019 |  |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  Criação do conceito de Responsável Técnico e do Código de |  |  |  |
 |  |  | Segurança do Responsável Técnico - CSRT. Criação do grupo ZD. |  |  |  |
@@ -215,7 +215,7 @@ hashCSRT. Alterações relativas ao campo N26a (tag: pST) e N26b
 
 (tag: vICMSSubstituto).
 
-As regras de validação ZD07-10, 7ZD02-10, 7ZD08-10, 7ZD08-20 e 7ZD09-10, referentes as informações do CSRT e Hash CSRT ficam definidas como de implementação futura, para todas as UFs, conforme data a ser oportunamente divulgada.  As regras de validação ZD01-10 e ZD02-10 (identificação do responsável técnico), ficarão para implementação futura, exceto para as UF: AL, AM, MS, PE, PR, SC e TO, que manterão a data de 07/05/2019, adiada em alguns dias em relação a data original para deslocar a implantação da versão desta NT, em produção, do último dia útil do mês de abril.   Ajuste para não aplicação das regras de validação N12-81 e N12a-50 ao Modelo 65. Correção do exemplo de geração do hashCSRT.  O campo N26a foi alterado para ter ocorrência “0-1” no “Grupo de Repasse do ICMS ST”.  O campo N26b foi alterado para ter ocorrência “0-1” nos Grupos: “Grupo Tributação do ICMS= 60”, “Grupo de Repasse do ICMS ST” e “Grupo CRT=1 (CSON 500)”.
+As regras de validação ZD07-10, 7ZD02-10, 7ZD08-10, 7ZD08-20 e 7ZD09-10, referentes as informações do CSRT e Hash CSRT ficam definidas como de implementação futura, para todas as UFs, conforme data a ser oportunamente divulgada. As regras de validação ZD01-10 e ZD02-10 (identificação do responsável técnico), ficarão para implementação futura, exceto para as UF: AL, AM, MS, PE, PR, SC e TO, que manterão a data de 07/05/2019, adiada em alguns dias em relação a data original para deslocar a implantação da versão desta NT, em produção, do último dia útil do mês de abril. Ajuste para não aplicação das regras de validação N12-81 e N12a-50 ao Modelo 65. Correção do exemplo de geração do hashCSRT. O campo N26a foi alterado para ter ocorrência “0-1” no “Grupo de Repasse do ICMS ST”. O campo N26b foi alterado para ter ocorrência “0-1” nos Grupos: “Grupo Tributação do ICMS= 60”, “Grupo de Repasse do ICMS ST” e “Grupo CRT=1 (CSON 500)”.
 
 Página 6 / 25
 
@@ -230,11 +230,11 @@ Responsável técnico é a empresa desenvolvedora ou a empresa responsável tecn
 
 2.1 Código de Segurança do Responsável Técnico - CSRT
 
-A critério da UF, para os estados que exigem o credenciamento de software emissor de DF-e, poderá ser exigido um código de segurança para a empresa desenvolvedora do software, denominado Código de Segurança do Responsável Técnico - CSRT.  O CSRT corresponde a um código de segurança alfanumérico (16 a 36 bytes) de conhecimento apenas da Secretaria da Fazenda da Unidade Federada do emitente e da empresa responsável pelo sistema emissor de DF-e.  A fim de garantir maior segurança no processo de emissão da NF-e e NFC-e, foi incluído o campo “hashCSRT” no grupo de identificação do responsável técnico. Este hash é gerado a partir da concatenação do CSRT da empresa com a chave de acesso da NF-e/NFC-e. Desta forma será possível garantir a autoria do software emissor da NF-e/NFC-e, pois, somente a empresa desenvolvedora do software e o Fisco conhecem o valor válido do CSRT utilizado para a geração do “hashCSRT”.  Deverá ser utilizado o algoritmo SHA-1 para a geração do hash.
+A critério da UF, para os estados que exigem o credenciamento de software emissor de DF-e, poderá ser exigido um código de segurança para a empresa desenvolvedora do software, denominado Código de Segurança do Responsável Técnico - CSRT. O CSRT corresponde a um código de segurança alfanumérico (16 a 36 bytes) de conhecimento apenas da Secretaria da Fazenda da Unidade Federada do emitente e da empresa responsável pelo sistema emissor de DF-e. A fim de garantir maior segurança no processo de emissão da NF-e e NFC-e, foi incluído o campo “hashCSRT” no grupo de identificação do responsável técnico. Este hash é gerado a partir da concatenação do CSRT da empresa com a chave de acesso da NF-e/NFC-e. Desta forma será possível garantir a autoria do software emissor da NF-e/NFC-e, pois, somente a empresa desenvolvedora do software e o Fisco conhecem o valor válido do CSRT utilizado para a geração do “hashCSRT”. Deverá ser utilizado o algoritmo SHA-1 para a geração do hash.
 
 2.2 Fornecimento do CSRT
 
-O processo de fornecimento do CSRT para o Responsável Técnico será feito por meio de página web específica da Secretaria da Fazenda da UF de cada emissor. Por meio desta página, o Responsável Técnico deverá solicitar, consultar ou revogar o CSRT. A critério da UF, poderá o CSRT ser fornecido também por Web Service.  Será possível solicitar somente cinco CSRT por UF. Todavia, se a empresa necessitar de um sexto CSRT deverá indicar, previamente, qual dos outros CSRT válidos deseja revogar, uma vez que a empresa desenvolvedora do software poderá ter simultaneamente, no máximo, 5 CSRT válidos.
+O processo de fornecimento do CSRT para o Responsável Técnico será feito por meio de página web específica da Secretaria da Fazenda da UF de cada emissor. Por meio desta página, o Responsável Técnico deverá solicitar, consultar ou revogar o CSRT. A critério da UF, poderá o CSRT ser fornecido também por Web Service. Será possível solicitar somente cinco CSRT por UF. Todavia, se a empresa necessitar de um sexto CSRT deverá indicar, previamente, qual dos outros CSRT válidos deseja revogar, uma vez que a empresa desenvolvedora do software poderá ter simultaneamente, no máximo, 5 CSRT válidos.
 
 2.3 Geração do hashCSRT
 
@@ -253,16 +253,17 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 
 Considere a situação hipotética de emissão de uma NF-e, e os parâmetros a serem utilizado no cálculo do “hashCSRT” são:
 
- Chave de Acesso: 41180678393592000146558900000006041028190697  CSRT: G8063VRTNDMO886SFNK5LDUDEI24XJ22YIPO  idCSRT: 01  - Passo 1: Concatenar o CSRT com a chave de acesso da NF-e/NFC-e que está sendo emitida.  Resultado: G8063VRTNDMO886SFNK5LDUDEI24XJ22YIPO411806783935920001465589000000060410281 90697   - Passo 2: Aplicar o algoritmo SHA-1 sobre o resultado da concatenação do passo 1, gerando uma string de 40 caracteres em hexadecimal.  Resultado: &lt;string de 20 bytes hexadecimais&gt;  Resultado: 696bfa2de10ce17eaee3ea8123639867c82b8a0c  - Passo 3: Converter o resultado do passo anterior para Base64, resultando em uma string de 28 caracteres (20 bytes).
+ Chave de Acesso: 41180678393592000146558900000006041028190697  CSRT: G8063VRTNDMO886SFNK5LDUDEI24XJ22YIPO  idCSRT: 01 - Passo 1: Concatenar o CSRT com a chave de acesso da NF-e/NFC-e que está sendo emitida. Resultado: G8063VRTNDMO886SFNK5LDUDEI24XJ22YIPO411806783935920001465589000000060410281 90697 - Passo 2: Aplicar o algoritmo SHA-1 sobre o resultado da concatenação do passo 1, gerando uma string de 40 caracteres em hexadecimal. ~~Resultado: &lt;string de 20 bytes hexadecimais&gt;~~ Resultado: 696bfa2de10ce17eaee3ea8123639867c82b8a0c - Passo 3: Converter o resultado do passo anterior para Base64, resultando em uma string de 28 caracteres (20 bytes).
 
-Resultado: 696bfa2de10ce17eaee3ea8123639867c82b8a0c Resultado: aWv6LeEM4X6u4+qBI2OYZ8grigw=  - Passo 4: Montar o grupo de identificação do responsável técnico (tag: infRespTec).  Resultado: &lt;infRespTec&gt;
+Resultado: 696bfa2de10ce17eaee3ea8123639867c82b8a0c Resultado: aWv6LeEM4X6u4+qBI2OYZ8grigw= - Passo 4: Montar o grupo de identificação do responsável técnico (tag: infRespTec). Resultado: &lt;infRespTec&gt;
 
-&lt;CNPJ&gt;99999999999999&lt;/CNPJ&gt;  &lt;xContato&gt;Nome do Contato&lt;/xContato&gt;  &lt;email&gt;email@empresaficticia.com.br&lt;/email&gt;  &lt;fone&gt;41999999999&lt;/fone&gt;  &lt;idCSRT&gt;01&lt;/idCSRT&gt;    &lt;hashCSRT&gt;696bfa2de10ce17eaee3ea8123639867c82b8a0c&lt;/hashCSRT&gt;
+&lt;CNPJ&gt;99999999999999&lt;/CNPJ&gt; &lt;xContato&gt;Nome do Contato&lt;/xContato&gt; &lt;email&gt;email@empresaficticia.com.br&lt;/email&gt; &lt;fone&gt;41999999999&lt;/fone&gt; &lt;idCSRT&gt;01&lt;/idCSRT&gt; ~~&lt;hashCSRT&gt;696bfa2de10ce17eaee3ea8123639867c82b8a0c&lt;/hashCSRT&gt;~~
 
 &lt;hashCSRT&gt;aWv6LeEM4X6u4+qBI2OYZ8grigw=&lt;/hashCSRT&gt; &lt;/infRespTec&gt;
 
 Página 8 / 25
 
+> **Riscado no original (texto retirado nesta versão):** Resultado: &lt;string de 20 bytes hexadecimais&gt; · Resultado: 696bfa2de10ce17eaee3ea8123639867c82b8a0c · &lt;hashCSRT&gt;696bfa2de10ce17eaee3ea8123639867c82b8a0c&lt;/hashCSRT&gt;
 
 <!-- página 9 -->
 
@@ -294,7 +295,7 @@ Criados novos campos para complementação das informações de identificação 
 | 88d | F13 | fone |  |  |  | Telefone |  |  |  |  |  |  |  |  | E |  | F01 |  | N |  |  | 0-1 |  |  | 6 - 14 |  |  |  | Preencher com o Código DDD + número do telefone. Nas operações |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | com exterior é permitido informar o código do país + código da |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | localidade + número do telefone (v2.0) |  |  |  |  |  |  |
-| 88e | F14 | emai |  | l |  | Endereço de e-mail do Expedidor |  |  |  |  |  |  |  |  | E |  | F01 |  | C |  |  | 0-1 |  |  | 1 - 60 |  |  |  |  |  |  |  |  |  |  |
+| 88e | F14 | email |  |  |  | Endereço de e-mail do Expedidor |  |  |  |  |  |  |  |  | E |  | F01 |  | C |  |  | 0-1 |  |  | 1 - 60 |  |  |  |  |  |  |  |  |  |  |
 | 88f | F15 | IE |  |  |  | Inscrição Estadual do Estabelecimento |  |  |  |  |  |  |  |  | E |  | F01 |  | N |  |  | 0-1 |  |  | 2 - 14 |  |  |  | Informar somente os algarismos, sem os caracteres de formatação |  |  |  |  |  |  |
 |  |  |  |  |  |  | Expedidor |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | (ponto, barra, hífen, etc.). |  |  |  |  |  |  |
 
@@ -314,7 +315,7 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | 89 | G01 | entrega |  |  |  | Identificação do Local de entrega |  |  |  |  |  |  |  | G |  |  | A01 |  |  |  | 0-1 |  |  |  |  |  |  |  | Informar somente se diferente do endereço destinatário. |  |  |  |  |  |
 | 90 | G02 | CNPJ |  |  |  | CNPJ |  |  |  |  |  |  |  | CE |  |  | G01 | N |  |  | 1-1 |  |  | 0 ou 14 |  |  |  |  | Informar CNPJ ou CPF. Preencher os zeros não significativos. (v2.0) |  |  |  |  |  |
 | 90a | G02a | CPF |  |  |  | CPF |  |  |  |  |  |  |  | CE |  |  | G01 | N |  |  | 1-1 |  |  | 11 |  |  |  |  |  |  |  |  |  |  |
-| 90b | G02b | xNome |  |  |  | Razão Social ou Nome do Recebedor |  |  |  |  |  |  |  |  | E |  | G01 |  | C |  | 0 | -1 |  |  | 2-60 |  |  |  |  |  |  |  |  |  |
+| 90b | G02b | xNome |  |  |  | Razão Social ou Nome do Recebedor |  |  |  |  |  |  |  |  | E |  | G01 |  | C |  |  | 0-1 |  |  | 2-60 |  |  |  |  |  |  |  |  |  |
 | 91 | G03 | xLgr |  |  |  | Logradouro |  |  |  |  |  |  |  | E |  |  | G01 | C |  |  | 1-1 |  |  | 2 - 60 |  |  |  |  |  |  |  |  |  |  |
 | 92 | G04 | nro |  |  |  | Número |  |  |  |  |  |  |  | E |  |  | G01 | C |  |  | 1-1 |  |  | 1 - 60 |  |  |  |  |  |  |  |  |  |  |
 | 93 | G05 | xCpl |  |  |  | Complemento |  |  |  |  |  |  |  | E |  |  | G01 | C |  |  | 0-1 |  |  | 1 - 60 |  |  |  |  |  |  |  |  |  |  |
@@ -322,14 +323,14 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | 95 | G07 | cMun |  |  |  | Código do município |  |  |  |  |  |  |  | E |  |  | G01 | N |  |  | 1-1 |  |  | 7 |  |  |  |  | Utilizar a Tabela do IBGE (Anexo IX - Tabela de UF, Município e País). Informar ‘9999999 ‘para operações com o exterior. |  |  |  |  |  |
 | 96 | G08 | xMun |  |  |  | Nome do município |  |  |  |  |  |  |  | E |  |  | G01 | C |  |  | 1-1 |  |  | 2 - 60 |  |  |  |  | Informar ‘EXTERIOR ‘para operações com o exterior. |  |  |  |  |  |
 | 97 | G09 | UF |  |  |  | Sigla da UF |  |  |  |  |  |  |  | E |  |  | G01 | C |  |  | 1-1 |  |  | 2 |  |  |  |  | Informar ‘EX’ para operações com o exterior. |  |  |  |  |  |
-| 97a | G10 | CEP |  |  |  | Código do CEP |  |  |  |  |  |  |  |  | E |  | G01 |  | N |  | 0 | -1 |  |  |  | 8 |  |  | Informar os zeros não significativos. |  |  |  |  |  |
-| 97b | G11 | cPais |  |  |  | Código do País |  |  |  |  |  |  |  |  | E |  | G01 |  | N |  | 0 | -1 |  |  |  | 4 |  |  | Utilizar a Tabela do BACEN (Anexo IX - Tabela de UF, Município e País). |  |  |  |  |  |
-| 97c | G12 | xPais |  |  |  | Nome do País |  |  |  |  |  |  |  |  | E |  | G01 |  | C |  | 0 | -1 |  |  | 2 - 60 |  |  |  |  |  |  |  |  |  |
-| 97d | G13 | fone |  |  |  | Telefone |  |  |  |  |  |  |  |  | E |  | G01 |  | N |  | 0 | -1 |  |  | 6 - 14 |  |  |  | Preencher com o Código DDD + número do telefone. Nas operações com |  |  |  |  |  |
+| 97a | G10 | CEP |  |  |  | Código do CEP |  |  |  |  |  |  |  |  | E |  | G01 |  | N |  |  | 0-1 |  |  |  | 8 |  |  | Informar os zeros não significativos. |  |  |  |  |  |
+| 97b | G11 | cPais |  |  |  | Código do País |  |  |  |  |  |  |  |  | E |  | G01 |  | N |  |  | 0-1 |  |  |  | 4 |  |  | Utilizar a Tabela do BACEN (Anexo IX - Tabela de UF, Município e País). |  |  |  |  |  |
+| 97c | G12 | xPais |  |  |  | Nome do País |  |  |  |  |  |  |  |  | E |  | G01 |  | C |  |  | 0-1 |  |  | 2 - 60 |  |  |  |  |  |  |  |  |  |
+| 97d | G13 | fone |  |  |  | Telefone |  |  |  |  |  |  |  |  | E |  | G01 |  | N |  |  | 0-1 |  |  | 6 - 14 |  |  |  | Preencher com o Código DDD + número do telefone. Nas operações com |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | exterior é permitido informar o código do país + código da localidade + |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | número do telefone (v2.0) |  |  |  |  |  |
-| 97e | G14 | emai |  | l |  | Endereço de e-mail do Recebedor |  |  |  |  |  |  |  |  | E |  | G01 |  | C |  | 0 | -1 |  |  | 1 - 60 |  |  |  |  |  |  |  |  |  |
-| 97f | G15 | IE |  |  |  | Inscrição Estadual do Estabelecimento |  |  |  |  |  |  |  |  | E |  | G01 |  | N |  | 0 | -1 |  |  | 2 - 14 |  |  |  | Informar somente os algarismos, sem os caracteres de formatação |  |  |  |  |  |
+| 97e | G14 | email |  |  |  | Endereço de e-mail do Recebedor |  |  |  |  |  |  |  |  | E |  | G01 |  | C |  |  | 0-1 |  |  | 1 - 60 |  |  |  |  |  |  |  |  |  |
+| 97f | G15 | IE |  |  |  | Inscrição Estadual do Estabelecimento |  |  |  |  |  |  |  |  | E |  | G01 |  | N |  |  | 0-1 |  |  | 2 - 14 |  |  |  | Informar somente os algarismos, sem os caracteres de formatação |  |  |  |  |  |
 |  |  |  |  |  |  | Recebedor |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | (ponto, barra, hífen, etc.). |  |  |  |  |  |
 
 3.3 Grupo K. Detalhamento Específico de Medicamento e de matérias-primas farmacêuticas
@@ -383,7 +384,7 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 |  | 215.1 |  |  | N25.1 |  |  | -x- |  |  | Sequência XML |  |  | G |  |  | N08 |  |  |  |  |  | 0-1 |  |  |  |  |  | Grupo opcional. |  |  |
 | 216 |  |  | N26 |  |  | vBCSTRet |  |  | Valor da BC do ICMS ST retido |  |  | E |  |  | N25.1 |  |  | N |  |  | 1-1 |  |  | 13v2 |  |  | Valor da BC do ICMS ST cobrado anteriormente por ST (v2.0). O valor pode ser omitido quando a legislação não exigir a sua informação. (NT 2011/004) |  |  |  |
 | 216.1 |  |  | N26a |  |  | pST |  |  | Alíquota suportada pelo Consumidor Final |  |  | E |  |  | N25.1 |  |  | N |  |  | 1-1 |  |  | 3v2-4 |  |  | Deve ser informada a alíquota do cálculo do ICMS-ST, já incluso o FCP caso incida sobre a mercadoria. Exemplo: alíquota da mercadoria na venda ao consumidor final = 18% e 2% de FCP. A alíquota a ser informada no campo pST deve ser 20%. (Atualizado NT 2016/002) |  |  |  |
-| 216.2 |  |  | N26b |  |  | vICMSSubstituto |  |  | Valor do ICMS próprio do Substituto |  |  | E |  |  | N25.1 |  |  | N |  |  | 0-1 |  |  | 13v2 |  |  | Valor do ICMS Próprio do Substituto cobrado em operação anterior |  |  |  |
+| 216.2 |  |  | N26b |  |  | vICMSSubstituto |  |  | Valor do ICMS próprio do Substituto |  |  | E |  |  | N25.1 |  |  | N |  |  |  |  |  | 13v2 |  |  | Valor do ICMS Próprio do Substituto cobrado em operação anterior |  |  |  |
 | 217 |  |  | N27 |  |  | vICMSSTRet |  |  | Valor do ICMS ST retido |  |  | E |  |  | N25.1 |  |  | N |  |  | 1-1 |  |  | 13v2 |  |  | Valor do ICMS ST cobrado anteriormente por ST (v2.0). O valor pode ser omitido quando a legislação não exigir a sua informação. (NT 2011/004) |  |  |  |
 |  | 217.0 |  |  | N27.1 - |  |  | -x- |  |  | Sequência XML |  |  | G |  |  | N08 |  |  |  |  |  | 0-1 |  |  |  |  |  | Grupo opcional. (Incluído na NT 2016/002) |  |  |
 | 217.w |  |  | N27a |  |  | vBCFCPSTRet |  |  | Valor da Base de Cálculo do FCP retido anteriormente |  |  | E |  |  | N27.1 |  |  | N |  |  | 1-1 |  |  | 13v2 |  |  | Informar o valor da Base de Cálculo do FCP retido anteriormente por ST |  |  |  |
@@ -394,7 +395,7 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | 217.2 |  |  | N34 |  |  | pRedBCEfet |  |  | Percentual de redução da base de cálculo efetiva |  |  | E |  |  | N33 |  |  | N |  |  | 1-1 |  |  | 3v2-4 |  |  | Percentual de redução, caso estivesse submetida ao regime comum de tributação, para obtenção da base de cálculo efetiva (vBCEfet). Obs.: opcional a critério da UF. |  |  |  |
 | 217.3 |  |  | N35 |  |  | vBCEfet |  |  | Valor da base de cálculo efetiva |  |  | E |  |  | N33 |  |  | N |  |  | 1-1 |  |  | 13v2 |  |  | Valor da base de cálculo que seria atribuída à operação própria do contribuinte substituído, caso |  |  |  |
 
-| 0 | -1 |
+|  | 0-1 |
 | --- | --- |
 
 Página 12 / 25
@@ -437,11 +438,11 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Ajustes; 5 - Nacional, mercadoria ou bem com Conteúdo de Importação inferior ou igual a 40%; 6 - Estrangeira - Importação direta, sem similar nacional, constante em lista da CAMEX e gás natural; 7 - Estrangeira - Adquirida no mercado interno, sem similar nacional, constante lista CAMEX e gás natural. 8 - Nacional, mercadoria ou bem com Conteúdo de Importação superior a 70%; |  |  |  |  |  |
 | 245.19 | N12 |  |  | CST |  |  |  | Tributação do ICMS |  |  |  |  |  |  | E |  |  | N10b | N |  |  | 1-1 |  |  | 2 | 41=Não Tributado (v2.0). 60= cobrado anteriormente por substituição tributária (Incluído NT 2016/002) |  |  |  |  |  |
 | 245.20 | N26 |  |  | vBCSTRet |  |  |  | Valor do BC do ICMS ST retido na UF remetente |  |  |  |  |  |  | E |  |  | N10b | N |  |  | 1-1 |  |  | 13v2 | Informar o valor da BC do ICMS ST retido na UF remetente (v2.0) |  |  |  |  |  |
-| 245.20a | N26a |  |  | pST |  |  |  | Alíquota suportada pelo |  |  |  |  |  |  | E |  |  | N10b | N |  |  | 0-1 |  |  | 3v2-4 | Deve ser informada a alíquota do cálculo do ICMS-ST, já incluso o FCP |  |  |  |  |  |
+| 245.20a | N26a |  |  | pST |  |  |  | Alíquota suportada pelo |  |  |  |  |  |  | E |  |  | N10b | N |  |  |  |  |  | 3v2-4 | Deve ser informada a alíquota do cálculo do ICMS-ST, já incluso o FCP |  |  |  |  |  |
 |  |  |  |  |  |  |  |  | Consumidor Final |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | caso incida sobre a mercadoria. Exemplo: alíquota da mercadoria na |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | venda ao consumidor final = 18% e 2% de FCP. A alíquota a ser |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | informada no campo pST deve ser 20%. |  |  |  |  |  |
-| 245.20b | N26b |  |  | vICMSSubstituto |  |  |  | Valor do ICMS próprio do |  |  |  |  |  |  | E |  |  | N25.1 | N |  |  | 0-1 |  |  | 13v2 | Valor do ICMS Próprio do Substituto cobrado em operação anterior |  |  |  |  |  |
+| 245.20b | N26b |  |  | vICMSSubstituto |  |  |  | Valor do ICMS próprio do |  |  |  |  |  |  | E |  |  | N25.1 | N |  |  |  |  |  | 13v2 | Valor do ICMS Próprio do Substituto cobrado em operação anterior |  |  |  |  |  |
 |  |  |  |  |  |  |  |  | Substituto |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 245.21 | N27 |  |  | vICMSSTRet |  |  |  | Valor do ICMS ST retido na UF remetente |  |  |  |  |  |  | E |  |  | N10b | N |  |  | 1-1 |  |  | 13v2 | Informar o valor do ICMS ST retido na UF remetente (v2.0) |  |  |  |  |  |
 | 245.21a | N27.1 - |  |  | -x- |  |  |  | Sequência XML |  |  |  |  |  |  |  | G |  | N10b |  |  |  |  | 0-1 |  |  | Grupo opcional para informações do FCP retido anteriormente por |  |  |  |  |  |
@@ -458,10 +459,10 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | 245.23 | N32 |  |  | vICMSSTDest |  |  |  | Valor do ICMS ST da UF destino |  |  |  |  |  |  | E |  |  | N10b | N |  |  | 1-1 |  |  | 13v2 | Informar o valor do ICMS ST da UF destino (v2.0) |  |  |  |  |  |
 | 245.23a |  | N33 |  | -x- |  |  |  | Sequência XML |  |  |  |  |  |  |  | G |  | N10b |  |  |  |  | 0-1 |  |  | Grupo opcional para informações do ICMS Efetivo |  |  |  |  |  |
 
-| 0 | -1 |
+|  | 0-1 |
 | --- | --- |
 
-| 0 | -1 |
+|  | 0-1 |
 | --- | --- |
 
 Página 14 / 25
@@ -486,6 +487,10 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | 245.23e | N37 | vICMSEfet |  | E | N33 | N | 1-1 | 13v2 | Obtido pelo produto do valor do campo pICMSEfet pelo valor do campo |
 |  |  |  |  |  |  |  |  |  | vBCEfet, caso estivesse submetida ao regime comum de tributação. |
 |  |  |  |  |  |  |  |  |  | Obs.: opcional a critério da UF. |
+
+Alíquota do ICMS efetiva
+
+Valor do ICMS efetivo
 
 3.6 Grupo N. Grupo CRT=1 (CSON 500)
 
@@ -513,12 +518,12 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | 245.50 |  |  | N25.1 |  |  | -x- |  |  | Sequência XML |  |  | G |  |  | N10g |  |  |  |  |  | 0-1 |  |  |  |  |  | Grupo opcional. |  |  |  |
 | 245.50 |  |  | N26 |  |  | vBCSTRet |  |  | Valor da BC do ICMS ST retido |  |  | E |  |  | N25.1 |  |  | N |  |  | 1-1 |  |  | 13v2 |  |  | Valor da BC do ICMS ST cobrado anteriormente por ST (v2.0). O valor pode ser omitido quando a legislação não exigir a sua informação. (NT 2011/004) |  |  |  |
 | 245.50.0 |  |  | N26a |  |  | pST |  |  | Alíquota suportada pelo Consumidor Final |  |  | E |  |  | N25.1 |  |  | N |  |  | 1-1 |  |  | 3v2-4 |  |  | Deve ser informada a alíquota do cálculo do ICMS-ST, já incluso o FCP. Exemplo: alíquota da mercadoria na venda ao consumidor final = 18% e 2% de FCP. A alíquota a ser informada no campo pST deve ser 20%. (Atualizada NT 2016/002) |  |  |  |
-| 245.50.1 |  |  | N26b |  |  | vICMSSubstituto |  |  | Valor do ICMS próprio do Substituto |  |  | E |  |  | N25.1 |  |  | N |  |  | 0-1 |  |  | 13v2 |  |  | Valor do ICMS próprio do Substituto cobrado em operação anterior |  |  |  |
+| 245.50.1 |  |  | N26b |  |  | vICMSSubstituto |  |  | Valor do ICMS próprio do Substituto |  |  | E |  |  | N25.1 |  |  | N |  |  |  |  |  | 13v2 |  |  | Valor do ICMS próprio do Substituto cobrado em operação anterior |  |  |  |
 | 245.51 |  |  | N27 |  |  | vICMSSTRet |  |  | Valor do ICMS ST retido |  |  | E |  |  | N25.1 |  |  | N |  |  | 1-1 |  |  | 13v2 |  |  | Valor do ICMS ST cobrado anteriormente por ST (v2.0). O valor pode ser omitido quando a legislação não exigir a sua informação. (NT 2011/004) |  |  |  |
 |  | 245.51.0 |  |  | N27.1 |  |  | -x- |  |  | Sequência xml |  |  | G |  |  | N10g |  |  |  |  |  | 0-1 |  |  |  |  |  | Grupo opcional. (Incluído na NT 2016/002) |  |  |
 | 245.51w |  |  | N27a |  |  | vBCFCPSTRet |  |  | Valor da Base de Cálculo do FCP retido anteriormente |  |  | E |  |  | N27.1 |  |  | N |  |  | 1-1 |  |  | 13v2 |  |  | Informar o valor da Base de Cálculo do FCP retido anteriormente por ST |  |  |  |
 
-| 0 | -1 |
+|  | 0-1 |
 | --- | --- |
 
 Página 16 / 25
@@ -561,7 +566,7 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 |  |  |  |  |  |  |  |  |  |  | responsável pelo sistema |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | na emissão do documento fiscal eletrônico. |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  | utilizado na emissão do |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  | documento fiscal eletrônico |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 423c | ZD04 |  | xContat |  |  |  | o |  |  | Nome da pessoa a ser |  |  |  |  |  |  |  |  |  | E |  | ZD01 |  | C |  |  | 1-1 |  |  | 2-60 |  |  |  | Informar o nome da pessoa a ser contatada na empresa desenvolvedora |  |  |  |  |  |  |  |  |
+| 423c | ZD04 |  | xContato |  |  |  |  |  |  | Nome da pessoa a ser |  |  |  |  |  |  |  |  |  | E |  | ZD01 |  | C |  |  | 1-1 |  |  | 2-60 |  |  |  | Informar o nome da pessoa a ser contatada na empresa desenvolvedora |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  | contatada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | do sistema utilizado na emissão do documento fiscal eletrônico. |  |  |  |  |  |  |  |  |
 | 423d | ZD05 |  | email |  |  |  |  |  |  | E-mail da pessoa jurídica a ser |  |  |  |  |  |  |  |  |  | E |  | ZD01 |  | C |  |  | 1-1 |  |  | 6-60 |  |  |  | Informar o e-mail da pessoa a ser contatada na empresa desenvolvedora |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  | contatada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | do sistema. |  |  |  |  |  |  |  |  |
@@ -617,11 +622,11 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | F11-10 |  |  | 55 |  | Se informado Código País do local de retirada (tag: retirada/cPais): |  |  |  |  |  |  |  | Obrig. |  | 970 |  |  | Rej. |  | Rejeição: Código de País inexistente |  |  |  |  |
 |  |  |  |  |  |  | - Código do País inexistente (Tabela do BACEN, vide tabela de apoio publicada no |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [local de retirada/entrega] |  |  |  |  |
-|  |  |  |  |  |  |  | Portal da NF-e) | . |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | Observação: O Código do País pode conter zeros não significativos |  |  |  |  |  | . |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | F15-10 |  |  | 55 |  | Se informada a IE do Expedido |  |  |  | r: |  |  |  | Obrig. |  | 971 |  |  | Rej. |  | Rejeição: IE inválida [local de |  |  |  |  |
+|  |  |  |  |  |  |  | Portal da NF-e). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | Observação: O Código do País pode conter zeros não significativos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | F15-10 |  |  | 55 |  | Se informada a IE do Expedidor: |  |  |  |  |  |  |  | Obrig. |  | 971 |  |  | Rej. |  | Rejeição: IE inválida [local de |  |  |  |  |
 |  |  |  |  |  |  | – IE inválida para a UF do Expedidor (id: F09): erro no tamanho, na composição da |  |  |  |  |  |  |  |  |  |  |  |  |  |  | retirada/entrega] |  |  |  |  |
-|  |  |  |  |  |  | I | E, ou no dígito verificador |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | IE, ou no dígito verificador |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 19 / 25
 
@@ -634,40 +639,41 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 
 | Campo-Seq |  |  | Modelo |  |  | Regra de Validação |  |  |  |  |  |  | Aplic. | Msg |  |  | Efeito |  |  | Descrição Erro |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | G11-10 |  |  | 55 |  | Se informado Código País do local de retirada (tag: entrega/cPais): |  |  |  |  |  |  | Obrig. |  | 970 |  |  | Rej | . | Rejeição: Código de País inexistente |  |  |  |  |
+|  | G11-10 |  |  | 55 |  | Se informado Código País do local de retirada (tag: entrega/cPais): |  |  |  |  |  |  | Obrig. |  | 970 |  |  | Rej. |  | Rejeição: Código de País inexistente |  |  |  |  |
 |  |  |  |  |  |  | - Código do País inexistente (Tabela do BACEN, vide tabela de apoio publicada no |  |  |  |  |  |  |  |  |  |  |  |  |  | [local de retirada/entrega] |  |  |  |  |
 |  |  |  |  |  |  |  | Portal da NF-e). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Observação: O Código do País pode conter zeros não significativos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | G15-10 |  |  | 55 |  | Se informada a IE do Recebedor: |  |  |  |  |  |  | Obrig. |  | 971 |  |  | Rej | . | Rejeição: IE inválida [local de |  |  |  |  |
-|  |  |  |  |  |  | – IE inválida para a UF do Recebedor (id: G09): erro no tamanho, na composiçã |  |  |  |  |  | o |  |  |  |  |  |  |  | retirada/entrega] |  |  |  |  |
+|  | G15-10 |  |  | 55 |  | Se informada a IE do Recebedor: |  |  |  |  |  |  | Obrig. |  | 971 |  |  | Rej. |  | Rejeição: IE inválida [local de |  |  |  |  |
+|  |  |  |  |  |  | – IE inválida para a UF do Recebedor (id: G09): erro no tamanho, na composição |  |  |  |  |  |  |  |  |  |  |  |  |  | retirada/entrega] |  |  |  |  |
 |  |  |  |  |  |  |  | da IE, ou no dígito verificador |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 4.3 Grupo N. Item / Tributo: ICMS
 
 | Campo-Seq |  |  | Modelo |  | Regra de Validação |  |  |  |  |  | Aplic. | Msg |  |  | Efeito |  |  | Descrição Erro |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| N12-81 |  |  | 55/65 |  | Se informado CST = 60 em operações que não sejam para consumidor final (tag: indFinal=0, “Normal”): - Não informada Base de Cálculo ICMS Retido na operação anterior (tag: vBCSTRet), Alíquota suportada pelo Consumidor Final (tag: pST) , Valor do ICMS próprio do Substituto (tag: vICMSSubstituto) e Valor do ICMS ST Retido na operação anterior (tag: vICMSSTRet). Observação: Implementação opcional a critério da UF. | em operações que não sejam para consumidor final (tag: |  |  |  |  | Facult. | 938 |  |  | Rej. |  |  | Rejeição: Não informada vBCSTRet, pST, vICMSSubstituto e vICMSSTRet [nItem: 999] |  |  |  |  |
+| N12-81 |  |  | 55/65 |  | Se informado CST = 60 indFinal=0, “Normal”): - Não informada Base de Cálculo ICMS Retido na operação anterior (tag: vBCSTRet), Alíquota suportada pelo Consumidor Final (tag: pST) , Valor do ICMS próprio do Substituto (tag: vICMSSubstituto) e Valor do ICMS ST Retido na operação anterior (tag: vICMSSTRet). | em operações que não sejam para consumidor final (tag: |  |  |  |  | Facult. | 938 |  |  | Rej. |  |  | Rejeição: Não informada vBCSTRet, pST, vICMSSubstituto e vICMSSTRet [nItem: 999] |  |  |  |  |
 |  |  |  |  |  | Observação: Implementação opcional a critério da UF. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | N12-82 |  |  | 55/65 | Se Informado CST = 60 em operações a consumidor final (tag: indFinal=1, |  |  |  |  |  | Facul. | 9 | 06 |  |  | Rej. |  | Rejeição: Não informados os campos para |  |  |  |  |
+|  | N12-82 |  |  | 55/65 | Se Informado CST = 60 em operações a consumidor final (tag: indFinal=1, |  |  |  |  |  | Facul. |  | 906 |  |  | Rej. |  | Rejeição: Não informados os campos para |  |  |  |  |
 |  |  |  |  |  | “Consumidor final”), preenchimento obrigatório dos campos do grupo opcional para |  |  |  |  |  |  |  |  |  |  |  |  | informações do ICMS Efetivo. [nItem: nnn] |  |  |  |  |
 |  |  |  |  |  | informações do ICMS Efetivo (N33) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | Observação: Implementação opcional a critério da UF. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | N12a-50 |  |  | 55/65 | Se informado CSOSN = 500 em operações que não sejam para consumidor final |  |  |  |  |  | Facult. | 9 | 38 |  |  | Rej. |  | Rejeição: Não informada |  | vBCSTRet | , pST, |  |
+|  | N12a-50 |  |  | 55/65 | Se informado CSOSN = 500 em operações que não sejam para consumidor final |  |  |  |  |  | Facult. |  | 938 |  |  | Rej. |  | Rejeição: Não informada |  | vBCSTRet, | pST, |  |
 |  |  |  |  |  | (tag: indFinal=0, “Normal”): |  |  |  |  |  |  |  |  |  |  |  |  | vICMSSubstituto e vICMSSTRet [nItem: |  |  |  |  |
 |  |  |  |  |  | - Não informada Base de Cálculo ICMS Retido na operação anterior (tag: |  |  |  |  |  |  |  |  |  |  |  |  | 999] |  |  |  |  |
 |  |  |  |  |  | vBCSTRet), Alíquota suportada pelo Consumidor Final (tag: pST), Valor do ICMS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | próprio do Substituto (tag: vICMSSubstituto) e Valor do ICMS ST Retido na |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | operação anterior (tag: vICMSSTRet). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | Observação: Implementação opcional a critério da UF. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | N12a-60 |  |  | 55/65 | Se Informado CSOSN = 500 em operações a consumidor final (tag: indFinal=1, |  |  |  |  |  | Facul. | 9 | 06 |  |  | Rej. |  | Rejeição: Não informados os campos para |  |  |  |  |
+|  | N12a-60 |  |  | 55/65 | Se Informado CSOSN = 500 em operações a consumidor final (tag: indFinal=1, |  |  |  |  |  | Facul. |  | 906 |  |  | Rej. |  | Rejeição: Não informados os campos para |  |  |  |  |
 |  |  |  |  |  | “Consumidor final”), preenchimento obrigatório dos campos do grupo opcional para |  |  |  |  |  |  |  |  |  |  |  |  | informações do ICMS Efetivo. [nItem: nnn] |  |  |  |  |
 |  |  |  |  |  | informações do ICMS Efetivo (N33) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | Observação: Implementação opcional a critério da UF. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | N33-10 |  |  | 55/65 | Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento |  |  |  |  |  | Facul. | 9 | 06 |  |  | Rej. |  | Rejeição: Não informados os campos do |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | grupo opcional para informações do ICMS |  |  |  |  |
+|  | N33-10 |  |  | 55/65 | Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento |  |  |  |  |  | Facul. |  | 906 |  |  | Rej. |  | ~~Rejeição: Não informados os campos do~~ |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ~~grupo opcional para informações do ICMS~~ |  |  |  |  |
 
 Página 20 / 25
 
+> **Riscado no original (texto retirado nesta versão):** /65 · /65 · N33-10 · 55/65 · Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento Facul. · 906 · Rej. · Rejeição: Não informados os campos do · grupo opcional para informações do ICMS
 
 <!-- página 21 -->
 
@@ -675,9 +681,10 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 
 | Campo-Seq | Modelo | Regra de Validação |  | Aplic. | Msg | Efeito | Descrição Erro |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | obrigatório dos campos do grupo opcional para informações do ICMS Efetivo (N33) |  |  |  |  | Efetivo, obrigatório quando CST = 60 ou |  |
-|  |  | Observação: Implementação opcional a critério da UF. |  |  |  |  | CSOSN=500 e operação com consumidor |  |
-|  |  |  |  |  |  |  | final [nItem: nnn] |  |
+|  |  | ~~obrigatório dos campos do grupo opcional para informações do ICMS Efetivo (N33)~~ |  |  |  |  | ~~Efetivo, obrigatório quando CST = 60 ou~~ |  |
+|  |  |  |  |  |  |  | ~~CSOSN=500 e operação com consumidor~~ |  |
+|  |  | ~~Observação: Implementação opcional a critério da UF.~~ |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ~~final [nItem: nnn]~~ |  |
 
 4.4 Grupo ZD. Informações do Responsável Técnico
 
@@ -694,8 +701,8 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 |  |  |  |  |  |  | TO que manterão a data originariamente prevista (07/05/2019) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | ZD07-10 |  |  | 55/65 |  | Obrigatória a informação do identificador do CSRT (tag: idCSRT) e Hash do CSTR |  |  |  |  |  |  |  |  | Facult. |  | 975 |  |  | Rej. |  | Rejeição: Obrigatória a informação do |  |  |
 |  |  |  |  |  |  | (tag: hashCSRT), todas as UFs |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | identificador do CSRT e do Hash do CSRT |  |  |
-|  |  |  |  |  |  | Observação: Implementação a critério da UF para os estados que possuem |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | cadastro de fornecedor de software |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | ~~Observação: Implementação a critério da UF para os estados que possuem~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ~~cadastro de fornecedor de software~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Observação: Implementação futura, todas as UFs |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 4.5 Protocolo de Autorização na Rejeição por Duplicidade
@@ -708,6 +715,7 @@ A critério da UF, o sistema autorizador da NF-e e NFC-e poderá retornar o prot
 
 Página 21 / 25
 
+> **Riscado no original (texto retirado nesta versão):** obrigatório dos campos do grupo opcional para informações do ICMS Efetivo (N33) · Observação: Implementação opcional a critério da UF. · Efetivo, obrigatório quando CST = 60 ou · CSOSN=500 e operação com consumidor · final [nItem: nnn] · Observação: Implementação a critério da UF · Observação: Implementação a critério da UF · Observação: Implementação a critério da UF para os estados que possuem · cadastro de fornecedor de software
 
 <!-- página 22 -->
 
@@ -715,11 +723,9 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 
 | Campo-Seq | Modelo | Regra de Validação |  | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | Observação 1: Na resposta assíncrona, a SEFAZ pode devolver o nREC – Número do Recibo do Lote caso tenha condições. Observação 2: A critério da UF, no caso do DigestValue ser igual a NF-e autorizada, poderá retornar o protocolo de Autorização. |  |  |  |  |  |
+|  |  | Observação 1: Na resposta assíncrona, a SEFAZ pode devolver o nREC – Número do Recibo do Lote caso tenha condições. |  |  |  |  |  |
 |  |  | Observação 2: A critério da UF, no caso do DigestValue ser igual a NF-e |  |  |  |  |  |
 |  |  |  | autorizada, poderá retornar o protocolo de Autorização. |  |  |  |  |
-
-autorizada, poderá retornar o protocolo de Autorização.
 
 4.6 Banco de Dados: Cadastro da SEFAZ
 
@@ -751,6 +757,7 @@ autorizada, poderá retornar o protocolo de Autorização.
 
 Página 22 / 25
 
+> **Riscado no original (texto retirado nesta versão):** Observação: Implementação a critério da UF para os estados que possuem · cadastro de responsável técnico, e em data futura nos ambientes de · Sefaz-Virtual de Contingência (SVC) · Observação: Implementação a critério da UF para os estados que possuem · cadastro de responsável técnico, e em data futura nos ambientes de · Sefaz-Virtual de Contingência (SVC) · Observação: Implementação a critério da UF para os estados que possuem · cadastro de responsável técnico, e em data futura nos ambientes de · Sefaz-Virtual de Contingência (SVC) · Observação: Implementação a critério da UF para os estados que possuem · cadastro de responsável técnico, e em data futura nos ambientes de · Sefaz-Virtual de Contingência (SVC)
 
 <!-- página 23 -->
 
@@ -766,6 +773,26 @@ O campo identificação da Modalidade do Frete (id: X02, tag:modFrete) deverá s
 
 Caso haja preenchimento do grupo F - Local de retirada, fica possibilitada a exibição de informações no DANFE em área especifica, conforme sugestão de modelo abaixo:
 
+<!-- figura cf685dc67960 -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Modelo: quadro do DANFE com as informações do local de retirada ou do local de entrega
+>
+> O quadro novo fica logo abaixo do quadro DESTINATÁRIO REMETENTE e está destacado por uma moldura vermelha. O documento traz duas figuras com os mesmos campos: na primeira o título do quadro novo é **INFORMAÇÕES DO LOCAL DE RETIRADA**; na segunda, **INFORMAÇÕES DO LOCAL DE ENTREGA**.
+>
+> DESTINATÁRIO REMETENTE:
+>
+> - Linha 1: NOME / RAZÃO SOCIAL | CNPJ / CPF | DATA DA EMISSÃO
+> - Linha 2: ENDEREÇO | BAIRRO / DISTRITO | CEP | DATA DA SAÍDA / ENTRADA
+> - Linha 3: MUNICÍPIO | UF | FONE / FAX | INSCRIÇÃO ESTADUAL | HORA DA SAÍDA / ENTRADA
+>
+> INFORMAÇÕES DO LOCAL DE RETIRADA (ou INFORMAÇÕES DO LOCAL DE ENTREGA), destacado:
+>
+> - Linha 1: NOME / RAZÃO SOCIAL | CNPJ / CPF | INSCRIÇÃO ESTADUAL
+> - Linha 2: ENDEREÇO | BAIRRO / DISTRITO | CEP
+> - Linha 3: MUNICÍPIO | UF | FONE / FAX
+
 Página 23 / 25
 
 
@@ -776,6 +803,26 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 5.3 Informações do local de entrega
 
 Caso haja preenchimento do grupo G - Local de entrega, fica possibilitada a exibição de informações no DANFE em área especifica, conforme sugestão de modelo abaixo:
+
+<!-- figura ffe3af15e33e -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Modelo: quadro do DANFE com as informações do local de retirada ou do local de entrega
+>
+> O quadro novo fica logo abaixo do quadro DESTINATÁRIO REMETENTE e está destacado por uma moldura vermelha. O documento traz duas figuras com os mesmos campos: na primeira o título do quadro novo é **INFORMAÇÕES DO LOCAL DE RETIRADA**; na segunda, **INFORMAÇÕES DO LOCAL DE ENTREGA**.
+>
+> DESTINATÁRIO REMETENTE:
+>
+> - Linha 1: NOME / RAZÃO SOCIAL | CNPJ / CPF | DATA DA EMISSÃO
+> - Linha 2: ENDEREÇO | BAIRRO / DISTRITO | CEP | DATA DA SAÍDA / ENTRADA
+> - Linha 3: MUNICÍPIO | UF | FONE / FAX | INSCRIÇÃO ESTADUAL | HORA DA SAÍDA / ENTRADA
+>
+> INFORMAÇÕES DO LOCAL DE RETIRADA (ou INFORMAÇÕES DO LOCAL DE ENTREGA), destacado:
+>
+> - Linha 1: NOME / RAZÃO SOCIAL | CNPJ / CPF | INSCRIÇÃO ESTADUAL
+> - Linha 2: ENDEREÇO | BAIRRO / DISTRITO | CEP
+> - Linha 3: MUNICÍPIO | UF | FONE / FAX
 
 Página 24 / 25
 

@@ -1,11 +1,11 @@
 # MDFe_Nota_Tecnica_2024_002_CTeSimplificado_v1.01
 
-> Conversão automática do PDF original `MDFe_Nota_Tecnica_2024_002_CTeSimplificado_v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_Nota_Tecnica_2024_002_CTeSimplificado_v1.01.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2024.002
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2024.002
 
 Altera Schema e regras de validação do MDFe para CTe Simplificado
 
@@ -18,9 +18,9 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2024.002 v1.00
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -50,6 +50,32 @@ No grupo de documentos originários do tipo Conhecimento de Transporte Eletrôni
 
 campos opcionais conforme figura abaixo:
 
+<!-- figura 4fcc2d705bf3 -->
+
+> **[Figura, página 3, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infDoc` do MDF-e com a prestação parcial do CT-e Simplificado
+>
+> Uma seta vermelha aponta para a nova sequência opcional dentro de `infCTe` (`indPrestacaoParcial` e `infNFePrestParcial`), destacada em azul.
+>
+> - `infDoc`: Informações dos Documentos fiscais vinculados ao manifesto. Filho:
+>   - `infMunDescarga` (`1..1000`): Informações dos Municípios de descarregamento. Filhos em ordem:
+>     - `cMunDescarga`: Código do Município de Descarregamento
+>     - `xMunDescarga`: Nome do Município de Descarregamento
+>     - `infCTe` (opcional, `0..20000`): Conhecimentos de Tranporte - usar este grupo quando for prestador de serviço de transporte. Filhos em ordem:
+>       - `chCTe`: Conhecimento Eletrônico - Chave de Acesso
+>       - `SegCodBarra` (opcional): Segundo código de barras
+>       - `indReentrega` (opcional): Indicador de Reentrega
+>       - `infUnidTransp` (opcional, `0..∞`): Informações das Unidades de Transporte (Carreta/Reboque/Vagão) (tem filhos não mostrados)
+>       - `peri` (opcional, `0..∞`): Preenchido quando for transporte de produtos classificados pela ONU como perigosos. (tem filhos não mostrados)
+>       - `infEntregaParcial` (opcional): Grupo de informações da Entrega Parcial (Corte de Voo) (tem filhos não mostrados)
+>       - sequência opcional (**nova**), em ordem:
+>         - `indPrestacaoParcial`: Indicador de Prestação parcial
+>         - `infNFePrestParcial` (`1..∞`): Grupo de informações das NFe que foram entregues do CTe relacionado. Filho:
+>           - `chNFe`: Nota Fiscal Eletrônica
+>     - `infNFe` (opcional, `0..20000`): Nota Fiscal Eletronica (tem filhos não mostrados)
+>     - `infMDFeTransp` (opcional, `0..20000`): Manifesto Eletrônico de Documentos Fiscais. (descrição cortada na figura; tem filhos não mostrados)
+
 | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | #01 |  |  | Sequência XML |  |  | - |  |  | infCTe |  |  | - |  |  | 0-1 |  |  | - |  |  |  |  |
@@ -66,52 +92,64 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2024.002 v1.00
 
 Alteração nas regras de validação de veículos do modal rodoviário
 
-| F36a | Se informado grupo CTe, para cada um dos CTe Obrig. 524. Rej. Rejeição: Prestação parcial só pode informados se indicador de Prestação Parcial ser informado para CTe Simplificado estiver informado (tag: indPrestacaoParcial=1): - Verificar se o CTe informado é do tipo CTe Simplificado |
+| F36a | Se informado grupo CTe, para cada um dos CTe Obrig. 524. Rej. Rejeição: Prestação parcial só pode ser informado para CTe Simplificado |
 | --- | --- |
 |  | informados se indicador de Prestação Parcial |
 |  | estiver informado (tag: indPrestacaoParcial=1): |
 |  | - Verificar se o CTe informado é do tipo CTe |
 |  | Simplificado |
-| F36b | Se informadas NFe de prestação parcial, para cad |
+| F36b | Se informadas NFe de prestação parcial, para cada |
 |  | uma das NFe relacionadas |
-|  | (infNFePrestParcial/chNFe) |
-|  | Verificar se o Ano/Mês da chave de acesso da NF |
+|  | (infNFePrestParcial/chNFe): |
+|  | Verificar se o Ano/Mês da chave de acesso da NFe |
 |  | do MDFe |
-| F36c | Se informadas NFe de prestação parcial, para cad |
+| F36c | Se informadas NFe de prestação parcial, para cada |
 |  | uma das NFe relacionadas |
-|  | (infNFePrestParcial/chNFe) |
-|  | Verificar se existe alguma chave de acesso de NF |
+|  | (infNFePrestParcial/chNFe): |
+|  | Verificar se existe alguma chave de acesso de NFe |
 |  | duplicada na prestação parcial |
 |  | Retornar a chave duplicada |
-| F36d | Se informadas NFe de prestação parcial, para cad |
+| F36d | Se informadas NFe de prestação parcial, para cada |
 |  | uma das NFe relacionadas |
-|  | (infNFePrestParcial/chNFe) |
+|  | (infNFePrestParcial/chNFe): |
 |  | - Validar chave de acesso |
 |  | Chave de Acesso: CNPJ / CPF zerado ou inválido, |
 |  | Ano &lt; 2006 ou maior que atual, Mês inválido (0 ou |
 |  | &gt; 12), Modelo diferente de 55, Número zerado, |
 |  | Tipo de emissão inválido, UF inválida ou DV |
-|  | inválido |
+|  | inválido) |
 |  | [chNFe: |
-|  | 9999999999999999999999999999999999999999 |
+|  | 99999999999999999999999999999999999999999 |
 |  | 999] |
 |  | [Motivo: XXXXXXXXXXXX] |
-| F36e Se informadas NFe de prestação parcial, para cada Facult 528 Rej. Rejeição: NFe informada em uma das NFe relacionadas . prestação parcial não existe na base (infNFePrestParcial/chNFe): de dados da SEFAZ Acesso BD NFe da SEFAZ Autorizadora (Chave: [chNFe: CNPJ / CPF Emit, Modelo, Serie, Nro.) com as XXXXXXXXXXXXXXXXXXXXXXXXX informações da chave chNFe indicada. XXXXXXXXXXXX] - Verificar se NFe existe Observação: Retornar a chave da NFe inexistente Exceção: NFe em contingência fica dispensada dessa validação | Se informadas NFe de prestação parcial, para cad |
+| F36e Acesso BD NFe da SEFAZ Autorizadora (Chave: CNPJ / CPF Emit, Modelo, Serie, Nro.) com as informações da chave chNFe indicada. - Verificar se NFe existe Observação: Retornar a chave da NFe inexistente Exceção: NFe em contingência fica dispensada dessa validação Facult . 528 Rej. Rejeição: NFe informada em prestação parcial não existe na base de dados da SEFAZ [chNFe: XXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXX] | Se informadas NFe de prestação parcial, para cada |
 |  | uma das NFe relacionadas |
-|  | (infNFePrestParcial/chNFe) |
-| F36f Se informadas NFe de prestação parcial, para cada Facult 529 Rej. Rejeição: NFe de prestação parcial uma das NFe relacionadas . informada com diferença de chave de (infNFePrestParcial/chNFe): acesso - NFe não pode existir com diferença de chave de [chNFe: acesso XXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXX] Observação: Retornar a chave de acesso de NFe com diferença na chave. Exceção: NFe em contingência fica dispensada dessa validação |  |
+|  | (infNFePrestParcial/chNFe): |
+| F36f Se informadas NFe de prestação parcial, para cada uma das NFe relacionadas (infNFePrestParcial/chNFe): - NFe não pode existir com diferença de chave de acesso Observação: Retornar a chave de acesso de NFe Facult . 529 Rej. Rejeição: NFe de prestação parcial informada com diferença de chave de acesso [chNFe: XXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXX] |  |
 |  | com diferença na chave. |
 |  | Exceção: NFe em contingência fica dispensada |
 |  | dessa validação |
-| F36g | Se informadas NFe de prestação parcial, para cad |
+| F36g | Se informadas NFe de prestação parcial, para cada |
 |  | uma das NFe relacionadas |
-|  | (infNFePrestParcial/chNFe) |
+|  | (infNFePrestParcial/chNFe): |
 |  | - Verificar se NFe indicada está cancelada ou |
 |  | denegada |
 |  | Observação: Retornar a chave da NFe com |
 |  | situação irregular |
 |  | Exceção: NFe em contingência fica dispensada |
 |  | dessa validação |
+
+Obrig. 525 Rej. Rejeição: Chave de acesso da NFe de prestação parcial muito antiga
+
+são anteriores a 6 meses da Data de Autorização
+
+Obrig. 526 Rej; Rejeição: Chave de acesso da NFe em prestação parcial duplicada. [chNFe: 999999999999999999999999999999 99999999999999] [Motivo: XXXXXXXXXXXX] Retornar chave inválida e o motivo da rejeição da
+
+Obrig. 527 Rej. Rejeição: Chave de acesso da NFe em prestação parcial informada inválida [chNFe: 999999999999999999999999999999 99999999999999] [Motivo: XXXXXXXXXXXX]
+
+Facult .
+
+530 Rej. Rejeição: NFe informada em prestação parcial não pode estar cancelada/denegada na base da SEFAZ [chNFe: XXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXX]
 
 Página 4 / 6
 
@@ -156,15 +194,17 @@ inserido pela plataforma de emissão no campo xSolic do grupo de informações d
 
 | # | Regra de Validação |  | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- | --- |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig. 909 Rej. Rejeição: CNPJ do PAA inválido 01 Autorização estiver informado (grupo: infPAA), o CNPJ do PAA dever ser válido (zeros, DV) |  |  |  |  |  |  |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig 911 Rej. Rejeição: Provedor de Assinatura e 02 Autorização estiver informado (grupo: infPAA): Autorização não existe na base da SEFAZ Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT |  |  |  |  |  |  |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig. 912 Rej. Rejeição: Emitente não associado ao PAA 03 Autorização estiver informado (grupo: infPAA): Verificar se o Emitente (tag: CNPJ/CPF grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) |  |  |  |  |  |  |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig. 910 Rej. Rejeição: Emissão por PAA deve ser do tipo e 04 Autorização estiver informado (grupo: infPAA) e o CNPJ do emissão Nota Fiscal Fácil quando gerado pela certificado de assinatura for da SVRS: o tipo de emissão do Plataforma de Emissão MDFe deve ser Regime Especial da Nota Fiscal Fácil (tpEmis-3) |  |  |  |  |  |  |
+| PAA 01 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA), o CNPJ do PAA dever ser válido (zeros, DV) Obrig. 909 Rej. Rejeição: CNPJ do PAA inválido |  |  |  |  |  |  |
+| PAA 02 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT Obrig 911 Rej. Rejeição: Provedor de Assinatura e Autorização não existe na base da SEFAZ |  |  |  |  |  |  |
+| PAA 03 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Verificar se o Emitente (tag: CNPJ/CPF grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) Obrig. 912 Rej. Rejeição: Emitente não associado ao PAA |  |  |  |  |  |  |
+| PAA 04 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA) e o CNPJ do certificado de assinatura for da SVRS: o tipo de emissão do MDFe deve ser Regime Especial da Nota Fiscal Fácil (tpEmis-3) Obrig. 910 Rej. Rejeição: Emissão por PAA deve ser do tipo e emissão Nota Fiscal Fácil quando gerado pela Plataforma de Emissão |  |  |  |  |  |  |
 | PAA 05 |  | Se o grupo de informações do Provedor de Assinatura e |  |  |  |  |
 |  |  | Autorização estiver informado (grupo: infPAA) e o CNPJ do |  |  |  |  |
 |  |  | certificado de assinatura for diferente da SVRS, o CNPJ do |  |  |  |  |
 |  |  | certificado de assinatura DEVE ser igual ao CNPJ do PAA |  |  |  |  |
-| PAA Se o grupo de informações do Provedor de Assinatura e Obrig. 914 Rej. Rejeição: Assinatura RSA inválida 06 Autorização estiver informado (grupo: infPAA): Validar assinatura RSA (tag:SignatureValue) com a chave pública do emitente (grupo: RSAKeyValue) |  |  |  |  |  |  |
+| PAA 06 Se o grupo de informações do Provedor de Assinatura e Autorização estiver informado (grupo: infPAA): Validar assinatura RSA (tag:SignatureValue) com a chave pública do emitente (grupo: RSAKeyValue) Obrig. 914 Rej. Rejeição: Assinatura RSA inválida |  |  |  |  |  |  |
+
+915 Rej. Rejeição: Emissão por PAA deve ser assinada pelo CNPJ do Provedor de Assinatura
 
 Página 5 / 6
 
@@ -177,32 +217,35 @@ Revogam-se as regras F76a e F76b da Autorização do MDFe.
 
 Alterada regra do evento de cancelamento:
 
-Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
+K02 Emitente deve estar habilitado na base de dados para emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando MDFe gerado por PAA Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
 
-K02 Emitente deve estar habilitado na base de dados para emissão do MDFe  Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando MDFe gerado por PAA  Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 Alterada regra do evento de encerramento:
 
-Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
+K05 Emitente deve estar habilitado na base de dados para emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando MDFe gerado por PAA Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
 
-K05 Emitente deve estar habilitado na base de dados para emissão do MDFe  Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando MDFe gerado por PAA  Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 Alterada Regra do evento de inclusão de condutor:
 
-Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
+K02 Emitente deve estar habilitado na base de dados para emissão de MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
 
-K02 Emitente deve estar habilitado na base de dados para emissão de MDFe  Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 Alterada regra do evento de inclusão de DFe:
 
-Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
+K02 Emitente deve estar habilitado na base de dados para emissão de MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
 
-K02 Emitente deve estar habilitado na base de dados para emissão de MDFe  Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 Alterada regra do evento de pagamento da operação de transporte:
 
+K02 Emitente deve estar habilitado na base de dados para emissão de MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
-K02 Emitente deve estar habilitado na base de dados para emissão de MDFe  Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
-
 Página 6 / 6
+
+> **Riscado no original (texto retirado nesta versão):** Observação: Se evento gerado por PAA (grupo: · infPAA) verificar se o CNPJ do emitente está em · situação ativa no cadastro do CNPJ MEI da RFB · Observação: Se evento gerado por PAA (grupo: · infPAA) verificar se o CNPJ do emitente está em · situação ativa no cadastro do CNPJ MEI da RFB · Observação: Se evento gerado por PAA (grupo: · infPAA) verificar se o CNPJ do emitente está em · situação ativa no cadastro do CNPJ MEI da RFB · Observação: Se evento gerado por PAA (grupo: · infPAA) verificar se o CNPJ do emitente está em · situação ativa no cadastro do CNPJ MEI da RFB · Observação: Se evento gerado por PAA (grupo: · infPAA) verificar se o CNPJ do emitente está em · situação ativa no cadastro do CNPJ MEI da RFB
+

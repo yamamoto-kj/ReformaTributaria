@@ -30,8 +30,28 @@ Art. 104, V, do RICMS
 
 INSTITUÍDO O ANEXO 120 PELO ART. 4º DO DECRETO Nº 34.841/14 - DOE DE 19.03.14. OBS: Ficam convalidados os recolhimentos referentes ao ICMS efetuados com base na FICHA DE COMPENSAÇÃO BANCÁRIA – FCB, instituída pelo art. 4º do Decreto nº 34.841/14, no período de 31.01.14 até 19.03.14. SECRETARIA DE ESTADO DA RECEITA - SER
 
+<!-- figura c718fe89abb2 -->
+
+> **[Figura, página 1, descrita em texto a partir da imagem]**
+>
+> Modelo: DAR da Paraíba - Ficha de Compensação Bancária (FCB)
+>
+> - **Cabeçalho**: brasão; "GOVERNO DO ESTADO DA PARAÍBA", "SECRETARIA EXECUTIVA DA RECEITA - SER", "www.receita.pb.gov.br"; "Documento de Arrecadação de Receitas Estaduais", "FICHA DE COMPENSAÇÃO BANCÁRIA - FCB".
+> - **Demonstrativo** (linhas): Nosso Número ATF; Receita; Referência; Valor Principal (R$); Correção do Principal (R$); Infração (R$); Correção da Infração (R$); Multa de Mora (R$); Juros - Selic (R$); Juros - IPCA (R$); Total (R$).
+> - **Ficha de compensação em duas vias** (1ª via e 2ª via, separadas por linha tracejada): Local de Pagamento; Vencimento; Cedente; Agência / Código do cedente; Data do documento; Nº do documento; Espécie DOC; Aceite; Data process.; Nosso Número; Uso do Banco; Carteira; Espécie (R$); Quantidade; (x) Valor; (=) Valor do documento; Instruções; (-) Desconto / Abatimento; (+) Juros / Multa; (=) Valor cobrado; Sacado; Sacador / Avalista; código de barras (exemplo); "Autenticação mecânica - Ficha de compensação".
+
 NOVA REDAÇÃO DADA AO ANEXO 120 PELO ART. 1º DO DECRETO Nº 34.943-14, DOE DE 30.04.14.
 
 A N E X O 120
 
 Art. 104, V, do RICMS GOVERNO DOP ESTADO DA PARAÍBA SECRETARIA DE ESTADO DA RECEITA www.receita.pb.gov.br
+
+<!-- figura 8fa0d6af4776 -->
+
+> **[Figura, página 2, descrita em texto a partir da imagem]**
+>
+> Modelo: DAR da Paraíba - Ficha de Compensação Bancária (FCB) com honorários
+>
+> - **Cabeçalho**: brasão; "GOVERNO DO ESTADO DA PARAÍBA", "SECRETARIA EXECUTIVA DA RECEITA - SER", "www.receita.pb.gov.br"; "Documento de Arrecadação de Receitas Estaduais", "FICHA DE COMPENSAÇÃO BANCÁRIA - FCB".
+> - **Demonstrativo** (linhas): Nosso Número ATF; Receita; Referência; Valor Principal (R$); Correção do Principal (R$); Infração (R$); Correção da Infração (R$); Honorários (R$); Multa de Mora (R$); Juros - Selic (R$); Juros - IPCA (R$); Total (R$).
+> - **Ficha de compensação em duas vias** (1ª via e 2ª via, separadas por linha tracejada); linha digitável "00000.00000 00000.000000 00000.000000 0 00000000000000": Local de Pagamento ("Pagável em qualquer banco até o vencimento"); Vencimento; Cedente; Agência / Código do cedente; Data do documento; Nº do documento; Espécie DOC; Aceite; Data process.; Nosso Número; Uso do Banco; Carteira; Espécie (R$); Quantidade; (x) Valor; (=) Valor do documento; Instruções; (-) Desconto / Abatimento; (+) Juros / Multa; (=) Valor cobrado; Sacado; Sacador / Avalista; código de barras (exemplo); "Autenticação mecânica - Ficha de compensação".

@@ -330,6 +330,15 @@ Manual de Orientação do Leiaute 12 da ECF Atualização: maio/2026
 
 Ressalte-se também que, a pessoa jurídica que entregar ECF retificadora que altere valores de apuração do IRPJ ou da CSLL que haviam sido informados na Declaração de Débitos e Créditos de Tributos Federais (DCTF) deverá apresentar DCTF retificadora elaborada com observância das normas específicas relativas a esta declaração (art 10 da IN RFB 2.004/2021). 1.27. Abertura do arquivo da ECF no Excel O procedimento para abrir arquivos em formato .txt (texto) da ECF no Excel é: 1 – No PGE da ECF, com o arquivo da ECF já importado no programa, clique, no menu interno, em “Ferramentas/Exportar Escrituração” e escolha um diretório para salvar o arquivo exportado. Caso já possua o arquivo da ECF em formato .txt, não é necessário executar este procedimento. 2 – Abra o programa Excel. 3 – Selecione, no menu, “Arquivos/Abrir” e “Procurar”. Na janela “Abrir”, mude a opção do list box de “Todos os arquivos Excel” para “Todos os arquivos”. 4 – Procure o diretório do arquivo .txt da ECF, selecione o arquivo e clique em “Abrir”. 5 – O Excel abrirá uma janela, chamada “Assistente de Importação de Texto – etapa 1 de 3”. Nessa primeira etapa, selecione a opção “Delimitado”, conforme abaixo, e clique em “Avançar”:
 
+<!-- figura 29ab79f2bbba -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Tela: Assistente de Importação de Texto - etapa 1 de 3 (planilha)
+>
+> "O assistente de texto especificou os dados como Largura fixa. Se estiver correto, escolha 'Avançar' ou escolha o tipo que melhor descreva seus dados."
+> Tipo de dados originais - "Escolha o tipo de campo que melhor descreva seus dados:" **Delimitado** (selecionado) - Caracteres como vírgulas ou tabulações separam cada campo; Largura fixa - Campos são alinhados em colunas com espaços entre cada campo.
+
 6 – Aparecerá a segunda janela, chamada “Assistente de Importação de Texto – etapa 2 de 3”. Nessa segunda etapa, deve ser marcada somente a opção “Outros” e deve ser colocado o “|” (pipe) no campo ao lado do nome “Outros”, conforme abaixo:
 
 RFB/Subsecretaria de Fiscalização/Coordenação Geral de Fiscalização/Div. de Captação de Dados
@@ -340,7 +349,34 @@ Anexo ao Ato Declaratório Executivo Cofis no 02/2026
 
 Manual de Orientação do Leiaute 12 da ECF Atualização: maio/2026
 
+<!-- figura eba4fc20c628 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Tela: Assistente de Importação de Texto - etapa 2 de 3
+>
+> "Esta tela permite que você defina os delimitadores contidos em seus dados. Você pode ver como seu texto é afetado na visualização abaixo."
+> Delimitadores (caixas): Tabulação, Ponto e vírgula, Vírgula, Espaço (desmarcados); **Outros** (marcado) com o caractere `|`. Caixa "Considerar delimitadores consecutivos como um só" (desmarcada). Qualificador de texto: `"`.
+
+<!-- figura 968b6b3d3aee -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Tela: faixa do Excel, aba Dados, grupo "Classificar e Filtrar"
+>
+> Abas: **Dados** (ativa), Revisão, Exibir, Ajuda. Botões: ordenar A-Z, ordenar Z-A, Classificar, Filtro, Limpar e Reaplicar (desabilitados), Avançado.
+
 7 – Ao clicar em “Avançar”, aparecerá a última janela, chamada “Assistente de Importação de Texto – etapa 3 de 3”. Basta clicar no botão “Concluir”.
+
+<!-- figura 777709e319db -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Tela: Assistente de Importação de Texto - etapa 3 de 3
+>
+> "Esta tela permite que você selecione cada coluna e defina o formato dos dados."
+> Formato dos dados da coluna: **Geral** (selecionado), Texto, Data: DMA, Não importar coluna (ignorar). "'Geral' converte valores numéricos em números, valores de data em datas e todos os valores restantes em texto." Botões: Avançado..., Cancelar, < Voltar, Avançar > (desabilitado), Concluir.
+> Visualização dos dados: colunas "Geral", com linhas de registros 0000 (LECD, 01012018, 31122018), 0001 (0), 0007 (00), 0150, 0180 (05); o restante está apagado/coberto.
 
 8 – A partir daí, o arquivo da ECF em formato .txt será aberto no Excel por colunas. É possível utilizar a opção do filtro, no menu “Dados” (figura abaixo) e trabalhar os registros separadamente, fazendo somas, cálculos diversos, utilizando funções do Excel etc. Ao salvar o arquivo, também é possível a migração para diversos formatos, entre eles, o próprio formato do Excel (.xlsm).
 
@@ -469,6 +505,14 @@ III – Clicar em “Não – Eu escolho quais registros terão os campos atuali
 IV – Selecione os registros que deseja editar; e
 
 V – Edite os campos necessários. 2.3.7. Pesquisa nos registros Ao utilizar a opção de “Pesquisar” na interface do programa da ECF, no caso de pesquisa em relação a campos no formato texto, é possível utilizar %XXXX% para pesquisar palavras específicas. Exemplo: Registro P100 – É possível fazer uma pesquisa, no campo “Descrição”, que mostre todas as linhas que contém a palavra “circulante”. Para isso, deve ser informado no campo pesquisa (descrição): %Circulante%.
+
+<!-- figura a42d44a46c65 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: painel "Pesquisar"
+>
+> Lista de campo de busca com "Descrição" selecionado, caixa de texto com `%Circulante%`, botão de pesquisar (lupa) e botão de desfazer/limpar (seta).
 
 2.4. Códigos de Identificação Os códigos de identificação são campos numéricos ou alfanuméricos onde é necessário registrar CNPJ, CPF, CEP, Inscrição Estadual, Inscrição Municipal, dentre outros. Estes campos deverão ser informados com todos os dígitos, inclusive os zeros (0) à esquerda. As máscaras (caracteres especiais de formatação, tais como: "."; "/"; "-"; etc.) não devem ser informadas. Os campos numéricos cujo tamanho é expresso na coluna própria deverão conter exatamente a quantidade de caracteres indicada. Exemplo (códigos de identificação numéricos com indicação de tamanho): CNPJ C 014 CPF N 011 NIRE N 011 CEP N 008 RFB/Subsecretaria de Fiscalização/Coordenação Geral de Fiscalização/Div. de Captação de Dados
 

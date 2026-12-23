@@ -24,95 +24,122 @@ palavras_chave:
 
 # Anexo do Regulamento do ICMS (Decreto 18.930/1997) nº 18.930 / Anexo 101, de 1997-06-19 (PB)
 
-ATUALIZADO EM 10.08.16 ATÉ O DECRETO Nº 36.850, DE 09.08.16 PUBLICADO NO DOE DE 10.08.16 ALTERADO PELOS DECRETOS NºS: - 25.136/04, DE 28.06.04 – DOE DE 29.06.04 - 25.137/04, DE 28.06.04 – DOE DE 29.06.04 - 36.357/15, DE 16.11.15 _ DOE DE 17.11.15 (Ajustes SINIEF 22/12, 6/15, 10/15) - 36.850/16, DE 09.08.16 _ DOE DE 10.08.16 (Ajuste SINIEF 09/16)
+ATUALIZADO EM 10.08.16 ATÉ O DECRETO Nº 36.850, DE 09.08.16
 
-A N E X O 101
+PUBLICADO NO DOE DE 10.08.16
 
-Art. 262, VI, do RICMS GUIA NACIONAL DE INFORMAÇÃO E APURAÇÃO DO ICMS – SUBSTITUIÇÃO TRIBUTÁRIA (GIA – ST)
+ALTERADO PELOS DECRETOS NºS: - 25.136/04, DE 28.06.04 – DOE DE 29.06.04 - 25.137/04, DE 28.06.04 – DOE DE 29.06.04 - 36.357/15, DE 16.11.15 _ DOE DE 17.11.15 (Ajustes SINIEF 22/12, 6/15, 10/15) - 36.850/16, DE 09.08.16 _ DOE DE 10.08.16 (Ajuste SINIEF 09/16)
 
-LEIAUTE DO ARQUIVO DA GIA ST - Versão 2 REGISTRO PRINCIPAL CAMPO ID Registro Fixo Versão Ref. 5 Ref. 6 Ref. 1 Ref. 2 Ref. 3
+A N E X O 101 Art. 262, VI, do RICMS
 
-Ref. 4 Ref. 7 Ref. 8 Ref. 9
+GUIA NACIONAL DE INFORMAÇÃO E APURAÇÃO DO ICMS – SUBSTITUIÇÃO TRIBUTÁRIA
 
-CONTEÚDO A0 GST 02 Período de Referência - formato:MMAAAA Inscrição Estadual - alinhada à esquerda “X” em caso de GIA Sem Movimento “X” em caso de substituição de GIA Data do 1º Vencimento do ICMS-ST Valor do 1º Vencimento Data do 2º Vencimento do ICMS-ST Valor do 2º Vencimento Data do 3º Vencimento do ICMS-ST Valor do 3º Vencimento Data do 4º Vencimento do ICMS-ST Valor do 4º Vencimento Data do 5º Vencimento do ICMS-ST Valor do 5º Vencimento Data do 6º Vencimento do ICMS-ST Valor do 6º Vencimento Sigla da UF Favorecida Valor dos produtos Valor do IPI Despesas Acessórias 1
+(GIA – ST)
 
-TAMANHO
+LEIAUTE DO ARQUIVO DA GIA ST - Versão 2
 
-TIPO
+REGISTRO PRINCIPAL
 
-SOMA
+| CAMPO | CONTEÚDO | TAMA- NHO | TIPO | SOMA |
+| --- | --- | --- | --- | --- |
+| ID Registro | A0 | 2 | X | 2 |
+| Fixo | GST | 3 | X | 5 |
+| Versão | 02 | 2 | X | 7 |
+| Ref. 5 | Período de Referência - formato:MMAAAA | 6 | N | 13 |
+| Ref. 6 | Inscrição Estadual - alinhada à esquerda | 14 | X | 27 |
+| Ref. 1 | “X” em caso de GIA Sem Movimento | 1 | X | 28 |
+| Ref. 2 | “X” em caso de substituição de GIA | 1 | X | 29 |
+| Ref. 3 | Data do 1º Vencimento do ICMS-ST | 8 | N | 37 |
+|  | Valor do 1º Vencimento | 15 | N | 52 |
+|  | Data do 2º Vencimento do ICMS-ST | 8 | N | 60 |
+|  | Valor do 2º Vencimento | 15 | N | 75 |
+|  | Data do 3º Vencimento do ICMS-ST | 8 | N | 83 |
+|  | Valor do 3º Vencimento | 15 | N | 98 |
+|  | Data do 4º Vencimento do ICMS-ST | 8 | N | 106 |
+|  | Valor do 4º Vencimento | 15 | N | 121 |
+|  | Data do 5º Vencimento do ICMS-ST | 8 | N | 129 |
+|  | Valor do 5º Vencimento | 15 | N | 144 |
+|  | Data do 6º Vencimento do ICMS-ST | 8 | N | 152 |
+|  | Valor do 6º Vencimento | 15 | N | 167 |
+| Ref. 4 | Sigla da UF Favorecida | 2 | X | 169 |
+| Ref. 7 | Valor dos produtos | 15 | N | 184 |
+| Ref. 8 | Valor do IPI | 15 | N | 199 |
+| Ref. 9 | Despesas Acessórias | 15 | N | 214 |
 
-2 3 2 6 14 1 1 8 15 8 15 8 15 8 15 8 15 8 15 2 15 15 15
+1
 
-X X X N X X X N N N N N N N N N N N N X N N N
+| Ref. 10 | Base de Cálculo do ICMS próprio | 15 | N | 229 |
+| --- | --- | --- | --- | --- |
+| Ref. 11 | ICMS próprio | 15 | N | 244 |
+| Ref. 12 | Base de Cálculo do ICMS-ST | 15 | N | 259 |
+| Ref. 13 | ICMS retido por ST | 15 | N | 274 |
+| Ref. 14 | ICMS de devoluções de Mercadorias | 15 | N | 289 |
+| Ref. 15 | ICMS de ressarcimentos | 15 | N | 304 |
+| Ref. 16 | Crédito do período anterior | 15 | N | 319 |
+| Ref. 17 | Pagamentos antecipados | 15 | N | 334 |
+| Ref. 18 | ICMS-ST devido | 15 | N | 349 |
+| Ref. 19 | Repasse de ICMS-ST ref. Combustíveis | 15 | N | 364 |
+| Ref. 20 | Crédito para o período seguinte | 15 | N | 379 |
+| Ref. 21 | Total do ICMS-ST a recolher | 15 | N | 394 |
+| Ref. 28 | CNPJ - Inscrição no Cadastro Nacional de P. Jurídicas | 14 | N | 408 |
+| Ref. 29 | Nome do declarante | 46 | X | 454 |
+| Ref. 30 | CPF/MF do declarante | 11 | N | 465 |
+| Ref. 31 | Cargo do declarante na empresa | 30 | X | 495 |
+| Ref. 32 | Telefone DDD | 4 | N | 499 |
+|  | Telefone Número | 8 | N | 507 |
+| Ref. 33 | Fax DDD | 4 | N | 511 |
+|  | Fax Número | 8 | N | 519 |
+| Ref. 34 | e-mail do declarante | 40 | X | 559 |
+| Ref. 35 | Local | 30 | X | 589 |
+|  | Data - AAAAMMDD | 8 | N | 597 |
+| Ref. 36 | Informações Complementares - 1ª linha | 60 | X | 657 |
+|  | Informações Complementares - 2ª linha | 60 | X | 717 |
+|  | Informações Complementares - 3ª linha | 60 | X | 777 |
+| Ref. 37 | Distribuidor de Comb. ou TRR c/ operações p/ UF (S/N) | 1 | X | 778 |
+| Ref. 38 | Efetuou transferência p/UF favorecida (S/N) | 1 | X | 779 |
+| Código Entrega GIA | Reservado para uso futuro | 6 | X | 785 |
+|  | Quantidade Total de Linhas do Anexo I | 4 | N | 789 |
+|  | Quantidade Total de Linhas do Anexo II | 4 | N | 793 |
+|  | Quantidade Total de Linhas do Anexo III | 4 | N | 797 |
 
-2 5 7 13 27 28 29 37 52 60 75 83 98 106 121 129 144 152 167 169 184 199 214
+REGISTRO ANEXO I
 
-Ref. 10 Ref. 11 Ref. 12 Ref. 13 Ref. 14 Ref. 15 Ref. 16 Ref. 17 Ref. 18 Ref. 19 Ref. 20 Ref. 21 Ref. 28 Ref. 29 Ref. 30 Ref. 31 Ref. 32 Ref. 33 Ref. 34 Ref. 35 Ref. 36
+| CAMPO | CONTEÚDO | TAMANHO | TIPO | SOMA |
+| --- | --- | --- | --- | --- |
+| ID Registro | A1 | 2 | X | 2 |
+|  | Número da nota fiscal | 8 | N | 10 |
+|  | Série da nota fiscal | 3 | X | 13 |
+|  | Inscrição Estadual | 14 | X | 27 |
+|  | Data de emissão da nota fiscal- formato:AAAAMMDD | 8 | N | 35 |
+|  | Valor do ICMS-ST de devolução | 15 | N | 50 |
 
-Ref. 37 Ref. 38 Código Entrega GIA
+2
 
-Base de Cálculo do ICMS próprio ICMS próprio Base de Cálculo do ICMS-ST ICMS retido por ST ICMS de devoluções de Mercadorias ICMS de ressarcimentos Crédito do período anterior Pagamentos antecipados ICMS-ST devido Repasse de ICMS-ST ref. Combustíveis Crédito para o período seguinte Total do ICMS-ST a recolher CNPJ - Inscrição no Cadastro Nacional de P. Jurídicas Nome do declarante CPF/MF do declarante Cargo do declarante na empresa Telefone DDD Telefone Número Fax DDD Fax Número e-mail do declarante Local Data - AAAAMMDD Informações Complementares - 1ª linha Informações Complementares - 2ª linha Informações Complementares - 3ª linha Distribuidor de Comb. ou TRR c/ operações p/ UF (S/N) Efetuou transferência p/UF favorecida (S/N) Reservado para uso futuro
+REGISTRO ANEXO II
 
-15 15 15 15 15 15 15 15 15 15 15 15 14 46 11 30 4 8 4 8 40 30 8 60 60 60 1
+| CAMPO | CONTEÚDO | TAMANHO | TIPO | SOMA |
+| --- | --- | --- | --- | --- |
+| ID Registro | A2 | 2 | X | 2 |
+|  | Número da nota fiscal | 8 | N | 10 |
+|  | Série da nota fiscal | 3 | X | 13 |
+|  | Inscrição Estadual | 14 | X | 27 |
+|  | Data de emissão da nota fiscal- formato:AAAAMMDD | 8 | N | 35 |
+|  | Valor do ICMS-ST de ressarcimento | 15 | N | 50 |
 
-N N N N N N N N N N N N N X N X N N N N X X N X X X X
+REGISTRO ANEXO III
 
-229 244 259 274 289 304 319 334 349 364 379 394 408 454 465 495 499 507 511 519 559 589 597 657 717 777 778
+| CAMPO | CONTEÚDO | TAMANHO | TIPO | SOMA |
+| --- | --- | --- | --- | --- |
+| ID Registro | A3 | 2 | X | 2 |
+|  | Inscrição Estadual | 14 | X | 16 |
+|  | Base de Cálculo | 15 | N | 31 |
+|  | Valor do ICMS destacado | 15 | N | 46 |
 
-1 6
+Obs.: Campos Numéricos devem ser alinhados a direita
 
-X X
+Campos Alfanuméricos devem ser alinhados a esquerda
 
-779 785
-
-Quantidade Total de Linhas do Anexo I Quantidade Total de Linhas do Anexo II Quantidade Total de Linhas do Anexo III
-
-4 4 4
-
-N N N
-
-789 793 797
-
-TAMANHO 2 8 3 14 8
-
-TIPO X N X X N
-
-SOMA 2 10 13 27 35
-
-15
-
-50
-
-REGISTRO ANEXO I CAMPO ID Registro
-
-CONTEÚDO A1 Número da nota fiscal Série da nota fiscal Inscrição Estadual Data de emissão da nota fiscalformato:AAAAMMDD Valor do ICMS-ST de devolução
-
-REGISTRO ANEXO II CAMPO ID Registro
-
-CONTEÚDO A2 Número da nota fiscal Série da nota fiscal Inscrição Estadual Data de emissão da nota fiscalformato:AAAAMMDD Valor do ICMS-ST de ressarcimento
-
-TAMANHO 2 8 3 14 8
-
-TIPO X N X X N
-
-SOMA 2 10 13 27 35
-
-15
-
-50
-
-TAMANHO 2 14 15 15
-
-TIPO X X N N
-
-SOMA 2 16 31 46
-
-REGISTRO ANEXO III CAMPO ID Registro
-
-CONTEÚDO A3 Inscrição Estadual Base de Cálculo Valor do ICMS destacado
-
-Obs.: Campos Numéricos devem ser alinhados a direita Campos Alfanuméricos devem ser alinhados a esquerda
+3
 
 INSTRUÇÕES DE PREENCHIMENTO Campo 1 - GIA-ST Sem movimento: assinalar com “x” na hipótese de que não tenha ocorrido operações sujeitas à substituição tributária; Campo 2 - GIA-ST Retificação: assinalar com “x” quando a GIA-ST estiver retificando outra entregue anteriormente, referente ao mesmo período; Campo 3 - Data de Vencimento do ICMS-ST: preencher com a data de vencimento do ICMS-ST no formato DD/MM/AAAA, podendo ser informado até 6 (seis) vencimentos diferentes e respectivos valores, conforme prazos constantes de Convênios e Protocolos ICMS;
 

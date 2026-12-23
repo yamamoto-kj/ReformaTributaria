@@ -22,169 +22,74 @@ palavras_chave:
 
 # CPC 15 - Combinação de Negócios
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 15 (R1) COMBINAÇÃO DE NEGÓCIOS Correlação às Normas Internacionais de Contabilidade – IFRS 3 (IASB – BV 2011) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 15 (R1)
+
+COMBINAÇÃO DE NEGÓCIOS
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 3 (IASB – BV 2011) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-ALCANCE
-
-IDENTIFICAÇÃO DE COMBINAÇÃO DE NEGÓCIOS
-
-MÉTODO DE AQUISIÇÃO
-
-4 – 53
-
-Identificação do adquirente
-
-6–7
-
-Determinação da data de aquisição
-
-8–9
-
-Reconhecimento e mensuração de ativo identificável adquirido, de passivo assumido e de participação de não controlador na adquirida
-
-10 – 31
-
-Reconhecimento
-
-10 – 17
-
-Condições de reconhecimento
-
-11 – 14
-
-Classificação ou designação de ativo identificável adquirido e passivo assumido em combinação de negócios
-
-15 – 17
-
-Mensuração
-
-18 – 20
-
-Exceções no reconhecimento ou na mensuração
-
-21 – 31
-
-Exceções no reconhecimento
-
-22 – 23
-
-Passivo contingente Exceções no reconhecimento e na mensuração Tributos sobre o lucro Benefícios a empregados
-
-22 – 23 24 – 28 24 – 25 26
-
-Ativos de indenização
-
-27 – 28
-
-Exceções na mensuração
-
-29 – 31 CPC_15(R1)_Rev_22
-
-Direito readquirido
-
-29
-
-Transações com pagamento baseado em ações
-
-30
-
-Ativo mantido para venda
-
-31
-
-Reconhecimento e mensuração do ágio por expectativa de rentabilidade futura (goodwill) ou do ganho proveniente de compra vantajosa
-
-32 – 40
-
-Compra vantajosa
-
-34 – 36
-
-Contraprestação transferida em troca do controle da adquirida
-
-37 – 40 39 – 40
-
-Contraprestação contingente Orientações adicionais para aplicação do método de aquisição a tipos específicos de combinação de negócios
-
-41 – 44
-
-Combinação de negócios realizada em estágios
-
-41 – 42
-
-Combinação de negócios realizada sem a transferência de contraprestação
-
-43 – 44
-
-Período de mensuração
-
-45 – 50
-
-Determinação do que é parte da operação da combinação de negócios
-
-51 – 53
-
-Custos relacionados à aquisição
-
-53
-
-MENSURAÇÃO E CONTABILIZAÇÃO SUBSEQUENTES
-
-54 – 58
-
-Direito readquirido
-
-55
-
-Passivo contingente
-
-56
-
-Ativo de indenização
-
-57
-
-Contraprestação contingente
-
-58
-
-DIVULGAÇÃO
-
-59 – 63
-
-VIGÊNCIA E TRANSIÇÃO
-
-64 – 67
-
-Vigência
-
-64 – 64C
-
-Transição
-
-65 – 67
-
-Tributos sobre o lucro
-
-67
-
-DISPOSIÇÃO TRANSITÓRIA
-
-68
-
-APÊNDICE A – Glossário de termos utilizados no Pronunciamento APÊNDICE B – Guia de aplicação do Pronunciamento APÊNDICE C – Exemplos ilustrativos
-
-Objetivo 1.
-
-O objetivo deste Pronunciamento é aprimorar a relevância, a confiabilidade e a comparabilidade das informações que a entidade fornece em suas demonstrações contábeis CPC_15(R1)_Rev_22
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 |
+| IDENTIFICAÇÃO DE COMBINAÇÃO DE NEGÓCIOS | 3 |
+| MÉTODO DE AQUISIÇÃO | 4 – 53 |
+| Identificação do adquirente | 6 – 7 |
+| Determinação da data de aquisição | 8 – 9 |
+| Reconhecimento e mensuração de ativo identificável adquirido, de passivo assumido e de participação de não controlador na adquirida | 10 – 31 |
+| Reconhecimento | 10 – 17 |
+| Condições de reconhecimento | 11 – 14 |
+| Classificação ou designação de ativo identificável adquirido e passivo assumido em combinação de negócios | 15 – 17 |
+| Mensuração | 18 – 20 |
+| Exceções no reconhecimento ou na mensuração | 21 – 31 |
+| Exceções no reconhecimento | 22 – 23 |
+| Passivo contingente | 22 – 23 |
+| Exceções no reconhecimento e na mensuração | 24 – 28 |
+| Tributos sobre o lucro | 24 – 25 |
+| Benefícios a empregados | 26 |
+| Ativos de indenização | 27 – 28 |
+| Exceções na mensuração | 29 – 31 |
+
+CPC_15(R1)_Rev_22
+
+| Direito readquirido | 29 |
+| --- | --- |
+| Transações com pagamento baseado em ações | 30 |
+| Ativo mantido para venda | 31 |
+| Reconhecimento e mensuração do ágio por expectativa de rentabilidade futura (goodwill) ou do ganho proveniente de compra vantajosa | 32 – 40 |
+| Compra vantajosa | 34 – 36 |
+| Contraprestação transferida em troca do controle da adquirida | 37 – 40 |
+| Contraprestação contingente | 39 – 40 |
+| Orientações adicionais para aplicação do método de aquisição a tipos específicos de combinação de negócios | 41 – 44 |
+| Combinação de negócios realizada em estágios | 41 – 42 |
+| Combinação de negócios realizada sem a transferência de contraprestação | 43 – 44 |
+| Período de mensuração | 45 – 50 |
+| Determinação do que é parte da operação da combinação de negócios | 51 – 53 |
+| Custos relacionados à aquisição | 53 |
+| MENSURAÇÃO E CONTABILIZAÇÃO SUBSEQUENTES | 54 – 58 |
+| Direito readquirido | 55 |
+| Passivo contingente | 56 |
+| Ativo de indenização | 57 |
+| Contraprestação contingente | 58 |
+| DIVULGAÇÃO | 59 – 63 |
+| VIGÊNCIA E TRANSIÇÃO | 64 – 67 |
+| Vigência | 64 – 64C |
+| Transição | 65 – 67 |
+| Tributos sobre o lucro | 67 |
+| DISPOSIÇÃO TRANSITÓRIA | 68 |
+| APÊNDICE A – Glossário de termos utilizados no Pronunciamento |  |
+| APÊNDICE B – Guia de aplicação do Pronunciamento |  |
+| APÊNDICE C – Exemplos ilustrativos |  |
+
+Objetivo 1. O objetivo deste Pronunciamento é aprimorar a relevância, a confiabilidade e a comparabilidade das informações que a entidade fornece em suas demonstrações contábeis
+
+CPC_15(R1)_Rev_22
+
+2
 
 acerca de combinação de negócios e sobre seus efeitos. Para esse fim, este Pronunciamento estabelece princípios e exigências da forma como o adquirente: (a) reconhece e mensura, em suas demonstrações contábeis, os ativos identificáveis adquiridos, os passivos assumidos e as participações societárias de não controladores na adquirida; (b) reconhece e mensura o ágio por expectativa de rentabilidade futura (goodwill adquirido) advindo da combinação de negócios ou o ganho proveniente de compra vantajosa; e (c) determina quais as informações que devem ser divulgadas para possibilitar que os usuários das demonstrações contábeis avaliem a natureza e os efeitos financeiros da combinação de negócios. Alcance 2.
 
@@ -820,115 +725,187 @@ CPC_15(R1)_Rev_22
 
 53
 
-Apêndice C - Exemplos Ilustrativos Estes exemplos acompanham, porém não fazem parte do Pronunciamento Técnico CPC 15 – Combinação de Negócios Aquisições reversas 6 Exemplos dos efeitos do reconhecimento de uma aquisição reversa, pela aplicação dos itens B19 a B27 do Pronunciamento Técnico CPC 15 - Combinação de Negócios. C1.
+Apêndice C - Exemplos Ilustrativos Estes exemplos acompanham, porém não fazem parte do Pronunciamento Técnico CPC 15 – Combinação de Negócios Aquisições reversas 6 Exemplos dos efeitos do reconhecimento de uma aquisição reversa, pela aplicação dos itens B19 a B27 do Pronunciamento Técnico CPC 15 - Combinação de Negócios. C1. Este exemplo ilustra a contabilidade de aquisição reversa pela qual a Entidade B (controlada
 
-Este exemplo ilustra a contabilidade de aquisição reversa pela qual a Entidade B (controlada legal), adquire, em 30 de setembro de 20X6, a Entidade A, a qual emitiu instrumentos patrimoniais e, portanto, é a controladora legal. Os efeitos fiscais foram desconsiderados nesse exemplo.
+legal), adquire, em 30 de setembro de 20X6, a Entidade A, a qual emitiu instrumentos patrimoniais e, portanto, é a controladora legal. Os efeitos fiscais foram desconsiderados nesse exemplo. C2. A seguir apresenta-se o balanço patrimonial da Entidade A e da Entidade B imediatamente
 
-C2.
+antes da combinação de negócios.
 
-A seguir apresenta-se o balanço patrimonial da Entidade A e da Entidade B imediatamente antes da combinação de negócios.
+| (valores em $) | Entidade A (controlador a legal, adquirida contábil) | Entidade B (controlada legal, adquirente contábil) |
+| --- | --- | --- |
+| Ativos circulantes | 500 | 700 |
+| Ativos não circulantes | 1.300 | 3.000 |
+| Total de ativos | 1.800 | 3.700 |
+| Passivos circulantes | 300 | 600 |
+| Passivos não circulantes | 400 | 1.100 |
+| Total de passivos | 700 | 1.700 |
+| Patrimônio líquido |  |  |
+| Reservas | 800 | 1.400 |
+| Capital emitido |  |  |
+| 100 ações ordinárias | 300 |  |
+| 60 ações ordinárias |  | 600 |
+| Total do patrimônio líquido | 1.100 | 2.000 |
+| Total do passivo e patrimônio líquido | 1.800 | 3.700 |
 
-(valores em $)
+C3. No exemplo também foram utilizadas as seguintes informações:
 
-Ativos circulantes Ativos não circulantes Total de ativos Passivos circulantes Passivos não circulantes Total de passivos Patrimônio líquido Reservas Capital emitido 100 ações ordinárias 60 ações ordinárias Total do patrimônio líquido Total do passivo e patrimônio líquido C3.
+(a) em 30/09/20X6, a entidade A emite 2,5 ações em troca de cada ação ordinária da
 
-Entidade A (controlador a legal, adquirida contábil) 500 1.300 1.800 300 400 700
+entidade B. Todos os acionistas da entidade B trocaram suas ações. Portanto, a entidade A emitiu 150 ações ordinárias em troca de todas as 60 ações ordinárias da entidade B; (b) o valor justo de cada ação ordinária da entidade B em 30/09/20X6 é $ 40. O preço de
 
-Entidade B (controlada legal, adquirente contábil) 700 3.000 3.700 600 1.100 1.700
+cotação no mercado das ações ordinárias da entidade A, na mesma data, é $ 16; (c) o valor justo, em 30/09/20X6, dos ativos identificáveis e passivos da entidade A são
 
-800
+idênticos aos seus respectivos valores contábeis, exceto pelos ativos não circulantes,
 
-1.400
+6 Essa modalidade de operação não se confunde com as incorporações reversas, amplamente praticadas no mercado brasileiro.
 
-300 1.100 1.800
-
-600 2.000 3.700
-
-No exemplo também foram utilizadas as seguintes informações: (a) em 30/09/20X6, a entidade A emite 2,5 ações em troca de cada ação ordinária da entidade B. Todos os acionistas da entidade B trocaram suas ações. Portanto, a entidade A emitiu 150 ações ordinárias em troca de todas as 60 ações ordinárias da entidade B; (b) o valor justo de cada ação ordinária da entidade B em 30/09/20X6 é $ 40. O preço de cotação no mercado das ações ordinárias da entidade A, na mesma data, é $ 16; (c) o valor justo, em 30/09/20X6, dos ativos identificáveis e passivos da entidade A são idênticos aos seus respectivos valores contábeis, exceto pelos ativos não circulantes,
-
-6 Essa modalidade de operação não se confunde com as incorporações reversas, amplamente praticadas no mercado
-
-brasileiro. CPC_15(R1)_Rev_22
+CPC_15(R1)_Rev_22
 
 54
 
-cujo valor justo em 30/09/20X6 é $ 1.500. Cálculo do valor justo da contraprestação transferida C4.
+cujo valor justo em 30/09/20X6 é $ 1.500. Cálculo do valor justo da contraprestação transferida C4. Em decorrência da emissão de 150 ações ordinárias pela entidade A (controladora legal e
 
-Em decorrência da emissão de 150 ações ordinárias pela entidade A (controladora legal e adquirida contábil), os acionistas da entidade B possuem agora 60% das ações emitidas da entidade combinada (ou seja, 150 do total de 250 ações). Os 40% restantes estão em poder dos acionistas da entidade A. Se a combinação de negócios fosse efetivada pela emissão de ações adicionais da entidade B (para trocar pelas ações entidade A), teria sido emitido um total de 40 ações para manter o mesmo percentual de participação na entidade combinada. Assim, os acionistas da entidade B ficariam com 60 de um total de 100 ações da entidade B (60% de participação na entidade combinada). Portanto, o valor justo da contraprestação efetivamente transferida pela entidade B para o grupo obter as 100 ações da entidade A é $ 1.600 (40 ações a $ 40 de valor justo por ação)7.
+adquirida contábil), os acionistas da entidade B possuem agora 60% das ações emitidas da entidade combinada (ou seja, 150 do total de 250 ações). Os 40% restantes estão em poder dos acionistas da entidade A. Se a combinação de negócios fosse efetivada pela emissão de ações adicionais da entidade B (para trocar pelas ações entidade A), teria sido emitido um total de 40 ações para manter o mesmo percentual de participação na entidade combinada. Assim, os acionistas da entidade B ficariam com 60 de um total de 100 ações da entidade B (60% de participação na entidade combinada). Portanto, o valor justo da contraprestação efetivamente transferida pela entidade B para o grupo obter as 100 ações da entidade A é $ 1.600 (40 ações a $ 40 de valor justo por ação)7. C5. O valor justo da contraprestação efetivamente transferida deve ser baseado na medida mais
 
-C5.
+confiável. Nesse exemplo, o preço de cotação no mercado das ações da entidade A constitui uma base mais confiável para mensurar a contraprestação efetivamente transferida em relação ao valor justo estimado das ações da entidade B. Assim, a contraprestação transferida é mensurada usando o preço de mercado das ações da entidade A: 100 ações ao valor justo de $ 16 por ação (totalizando $ 1.600). Mensuração do ágio por expectativa de rentabilidade futura (goodwill) C6. O ágio por expectativa de rentabilidade futura (goodwill) é mensurado como o excesso de
 
-O valor justo da contraprestação efetivamente transferida deve ser baseado na medida mais confiável. Nesse exemplo, o preço de cotação no mercado das ações da entidade A constitui uma base mais confiável para mensurar a contraprestação efetivamente transferida em relação ao valor justo estimado das ações da entidade B. Assim, a contraprestação transferida é mensurada usando o preço de mercado das ações da entidade A: 100 ações ao valor justo de $ 16 por ação (totalizando $ 1.600).
+valor justo da contraprestação efetivamente transferida (a participação do grupo na entidade A) sobre o valor justo líquido dos ativos identificáveis e dos passivos da entidade A, como disposto abaixo:
 
-Mensuração do ágio por expectativa de rentabilidade futura (goodwill) C6.
+|  | $ | $ |
+| --- | --- | --- |
+| Contraprestação efetivamente transferida |  | 1.600 |
+| Valor justo líquido reconhecido de ativos identificáveis e passivos da entidade A |  |  |
+| Ativos circulantes | 500 |  |
+| Ativos não circulantes | 1.500 |  |
+| Passivos circulantes | (300) |  |
+| Passivos não circulantes | (400) | (1.300) |
+| Ágio por expectativa de rentabilidade futura (goodwill) |  | 300 |
 
-O ágio por expectativa de rentabilidade futura (goodwill) é mensurado como o excesso de valor justo da contraprestação efetivamente transferida (a participação do grupo na entidade A) sobre o valor justo líquido dos ativos identificáveis e dos passivos da entidade A, como disposto abaixo: $ Contraprestação efetivamente transferida Valor justo líquido reconhecido de ativos identificáveis e passivos da entidade A Ativos circulantes Ativos não circulantes Passivos circulantes Passivos não circulantes Ágio por expectativa de rentabilidade futura (goodwill)
+Demonstrações contábeis consolidadas em 30/09/20X6 C7. A seguir apresenta-se o balanço patrimonial consolidado imediatamente após a combinação
 
-$ 1.600
+de negócios: (obs.: Para melhor visualizar a evidenciação contábil da essência dessa transação, pode-se utilizar um expediente: se formalmente a transação se processasse
 
-500 1.500 (300) (400)
+7 Uma forma intuitiva e lógica de visualizar o valor justo da contraprestação transferida seria raciocinar em termos de riqueza. O quanto de riqueza os antigos sócios de “A” retiveram. Desse modo, considerando o desfecho da distribuição de capital da entidade combinada, os antigos sócios de “A” fazem jus a 40% da riqueza envolvida, que compreende 40% das 60 ações de “B” ao valor justo por ação ou quota de $ 40 (0,4*60*$ 40=$ 960) mais 40% das 100 ações ou quotas de “A” ao valor justo por ação ou quota de $ 16 (0,4*100*$ 16 = $ 640), que resulta em $ 1.600 ($ 960 + $ 640).
 
-(1.300) 300
-
-Demonstrações contábeis consolidadas em 30/09/20X6 C7.
-
-A seguir apresenta-se o balanço patrimonial consolidado imediatamente após a combinação de negócios: (obs.: Para melhor visualizar a evidenciação contábil da essência dessa transação, pode-se utilizar um expediente: se formalmente a transação se processasse
-
-7 Uma forma intuitiva e lógica de visualizar o valor justo da contraprestação transferida seria raciocinar em termos de
-
-riqueza. O quanto de riqueza os antigos sócios de “A” retiveram. Desse modo, considerando o desfecho da distribuição de capital da entidade combinada, os antigos sócios de “A” fazem jus a 40% da riqueza envolvida, que compreende 40% das 60 ações de “B” ao valor justo por ação ou quota de $ 40 (0,4*60*$ 40=$ 960) mais 40% das 100 ações ou quotas de “A” ao valor justo por ação ou quota de $ 16 (0,4*100*$ 16 = $ 640), que resulta em $ 1.600 ($ 960 + $ 640). CPC_15(R1)_Rev_22
+CPC_15(R1)_Rev_22
 
 55
 
 mediante a incorporação das ações “A” por “B”, não haveria participação minoritária no balanço consolidado, pois os acionistas de “A” migrariam para “B” e “A” tornar-se-ia subsidiária integral de “B”. No caso da aquisição reversa, os acionistas de “B” migram para “A” e “B” torna-se uma subsidiária integral de “A”. Os acionistas de “B” passam a controlar “A” e os antigos acionistas de “A” tornam-se minoritários de “A”. Tal aspecto poderia desencadear uma discussão controvertida acerca da evidenciação dessa participação de não controladores no consolidado. Mas em verdade, na essência, os antigos acionistas de “A” tornam-se acionistas da nova entidade combinada junto com os acionistas de “B”, a qual é refletida no consolidado. Em síntese, pode-se visualizar a operação como a constituição de uma nova entidade para a qual os acionistas de “A” e de “B” verteram seus respectivos patrimônios).
 
-Ativos circulantes [$ 700 + $ 500] Ativos não circulantes [$ 3.000 + $ 1.500] Ágio por expectativa de rentabilidade futura (goodwill) Total dos ativos Passivos circulantes [$ 600 + $ 300] Passivos não circulantes [$ 1.100 + $ 400] Total dos passivos Patrimônio líquido: Reservas Capital emitido: 250 ações ordinárias [$ 600 + $ 1.600] Total do patrimônio líquido Total do passivo e patrimônio líquido C8.
+|  | $ |
+| --- | --- |
+| Ativos circulantes [$ 700 + $ 500] | 1.200 |
+| Ativos não circulantes [$ 3.000 + $ 1.500] | 4.500 |
+| Ágio por expectativa de rentabilidade futura (goodwill) | 300 |
+| Total dos ativos | 6.000 |
+| Passivos circulantes [$ 600 + $ 300] | 900 |
+| Passivos não circulantes [$ 1.100 + $ 400] | 1.500 |
+| Total dos passivos | 2.400 |
+| Patrimônio líquido: |  |
+| Reservas | 1.400 |
+| Capital emitido: 250 ações ordinárias [$ 600 + $ 1.600] | 2.200 |
+| Total do patrimônio líquido | 3.600 |
+| Total do passivo e patrimônio líquido | 6.000 |
 
-$ 1.200 4.500 300 6.000 900 1.500 2.400 1.400 2.200 3.600 6.000
+C8. O valor reconhecido como capital realizado (ações emitidas) nas demonstrações contábeis
 
-O valor reconhecido como capital realizado (ações emitidas) nas demonstrações contábeis consolidadas ($ 2.200) é determinado pela soma do capital realizado (ações emitidas) da controlada legal imediatamente antes da combinação de negócios ($ 600) e o valor justo da contraprestação efetivamente transferida ($ 1.600). Contudo, a estrutura de capital apresentada nas demonstrações contábeis consolidadas (isto é, o número e o tipo de ações emitidas) deve refletir a estrutura de capital da controladora legal, incluindo as ações por ela emitidas para efetivar a combinação.
+consolidadas ($ 2.200) é determinado pela soma do capital realizado (ações emitidas) da controlada legal imediatamente antes da combinação de negócios ($ 600) e o valor justo da contraprestação efetivamente transferida ($ 1.600). Contudo, a estrutura de capital apresentada nas demonstrações contábeis consolidadas (isto é, o número e o tipo de ações emitidas) deve refletir a estrutura de capital da controladora legal, incluindo as ações por ela emitidas para efetivar a combinação. Lucro por ação C9. Assuma-se que os lucros da entidade B para o período anual encerrado em 31/12/20X5
 
-Lucro por ação C9.
+foram de $ 600 e que os lucros consolidados para o período anual encerrado em 31/12/20X6 foram de $ 800. Assuma-se também que não houve mudança no número de ações ordinárias emitidas pela entidade B durante o período anual encerrado em 31/12/20X5 e desta data até a data da aquisição reversa em 30/09/20X6. O lucro por ação para o período anual encerrado em 31/12/20X6 é calculado então como segue:
 
-Assuma-se que os lucros da entidade B para o período anual encerrado em 31/12/20X5 foram de $ 600 e que os lucros consolidados para o período anual encerrado em 31/12/20X6 foram de $ 800. Assuma-se também que não houve mudança no número de ações ordinárias emitidas pela entidade B durante o período anual encerrado em 31/12/20X5 e desta data até a data da aquisição reversa em 30/09/20X6. O lucro por ação para o período anual encerrado em 31/12/20X6 é calculado então como segue:
-
-Número de ações considerado como em circulação para o período entre 01/01/20X6 até a data da aquisição (isto é, o número de ações ordinárias emitidas pela entidade A – controladora legal e adquirida contábil – na aquisição reversa) Número de ações em circulação da data de aquisição até 31/12/20X6 Número médio ponderado de ações ordinárias em circulação [(150 × 9/12) + (250 × 3/12)]
-
-150 250 175
+| Número de ações considerado como em circulação para o período entre 01/01/20X6 até a data da aquisição (isto é, o número de ações ordinárias emitidas pela entidade A – controladora legal e adquirida contábil – na aquisição reversa) | 150 |
+| --- | --- |
+| Número de ações em circulação da data de aquisição até 31/12/20X6 | 250 |
+| Número médio ponderado de ações ordinárias em circulação [(150 × 9/12) + (250 × 3/12)] | 175 |
 
 CPC_15(R1)_Rev_22
 
 56
 
-Lucro por ação [800/175]
+| Lucro por ação [800/175] | $ 4,57 |
+| --- | --- |
 
-$ 4,57
+C10. O lucro por ação restabelecido para o período anual encerrado em 31/12/20X5 é de $ 4,00
 
-C10. O lucro por ação restabelecido para o período anual encerrado em 31/12/20X5 é de $ 4,00 (calculado pela divisão entre o lucro da entidade B, de $ 600, pelo número de ações ordinárias emitidas pela entidade A na aquisição reversa, 150 ações). Participação dos não controladores C11. Assuma-se que os mesmos fatos acima, exceto que somente 56 das 60 ações ordinárias da entidade B é que foram trocadas. Em razão de a entidade A ter emitido 2,5 ações em troca de cada ação ordinária da entidade B, a entidade A emite somente 140 (e não 150) ações. Como resultado, os acionistas da entidade B possuem 58,3% das ações emitidas da entidade combinada (140 de 240 ações). O valor justo da contraprestação transferida em troca do controle da entidade A, a adquirida contábil, é calculado assumindo-se que a combinação fosse efetivada pela entidade B, a qual teria emitindo ações ordinárias adicionais para trocar por ações ordinárias da entidade A com seus respectivos acionistas. Isso porque a entidade B é a adquirente contábil e o item B20 do Pronunciamento Técnico CPC 15 - Combinação de Negócios exige que o adquirente mensure a contraprestação dada em troca do controle da adquirida contábil. C12. No cálculo do número de ações que a entidade B deveria ter emitido, exclui-se a participação dos não controladores. Os acionistas majoritários possuem 56 ações da entidade B. Para que isso represente 58,3% de participação no capital, a entidade B teria de ter emitido adicionalmente 40 ações. Os acionistas majoritários teriam então 56 de um total de 96 ações da entidade B e, portanto, 58,3% da entidade combinada. Como resultado, o valor justo da contraprestação transferida em troca do controle da entidade A, a adquirida contábil, é de $ 1.600 (isto é, 40 ações, cada uma ao valor justo unitário de $ 40). Note-se que esse montante é idêntico ao calculado quando todas as 60 ações ordinárias da entidade B são trocadas. O valor reconhecido para a participação do grupo na entidade A, a adquirida contábil, não muda quando alguns acionistas da entidade B não participarem da troca de ações. C13. A participação dos não controladores é representada pelas 4 (quatro) das 60 ações da entidade B que não foram trocadas por ações da entidade A. Portanto, a participação dos não controladores é de 6,7% (4/60) e ela reflete a participação proporcional dos acionistas não controladores no valor contábil pré-combinação dos ativos líquidos da entidade B, a controlada legal. Portanto, o balanço patrimonial consolidado deve ser ajustado para mostrar a participação dos não controladores de 6,7% do valor contábil pré-combinação dos ativos líquidos da entidade B (ou seja, $ 134 ou 6,7% de $ 2.000). C14. O balanço patrimonial consolidado em 30/09/20X6, refletindo a participação dos não controladores, é apresentado a seguir:
+(calculado pela divisão entre o lucro da entidade B, de $ 600, pelo número de ações ordinárias emitidas pela entidade A na aquisição reversa, 150 ações). Participação dos não controladores C11. Assuma-se que os mesmos fatos acima, exceto que somente 56 das 60 ações ordinárias da
 
-Ativos circulantes [$ 700 + $ 500] Ativos não circulantes [$ 3.000 + $ 1.500] Ágio por rentabilidade futura (Goodwill) Total do ativo Passivos circulantes [$ 600 + $ 300]
+entidade B é que foram trocadas. Em razão de a entidade A ter emitido 2,5 ações em troca de cada ação ordinária da entidade B, a entidade A emite somente 140 (e não 150) ações. Como resultado, os acionistas da entidade B possuem 58,3% das ações emitidas da entidade combinada (140 de 240 ações). O valor justo da contraprestação transferida em troca do controle da entidade A, a adquirida contábil, é calculado assumindo-se que a combinação fosse efetivada pela entidade B, a qual teria emitindo ações ordinárias adicionais para trocar por ações ordinárias da entidade A com seus respectivos acionistas. Isso porque a entidade B é a adquirente contábil e o item B20 do Pronunciamento Técnico CPC 15 - Combinação de Negócios exige que o adquirente mensure a contraprestação dada em troca do controle da adquirida contábil. C12. No cálculo do número de ações que a entidade B deveria ter emitido, exclui-se a
 
-$ 1.200 4.500 300 6.000 900 CPC_15(R1)_Rev_22
+participação dos não controladores. Os acionistas majoritários possuem 56 ações da entidade B. Para que isso represente 58,3% de participação no capital, a entidade B teria de ter emitido adicionalmente 40 ações. Os acionistas majoritários teriam então 56 de um total de 96 ações da entidade B e, portanto, 58,3% da entidade combinada. Como resultado, o valor justo da contraprestação transferida em troca do controle da entidade A, a adquirida contábil, é de $ 1.600 (isto é, 40 ações, cada uma ao valor justo unitário de $ 40). Note-se que esse montante é idêntico ao calculado quando todas as 60 ações ordinárias da entidade B são trocadas. O valor reconhecido para a participação do grupo na entidade A, a adquirida contábil, não muda quando alguns acionistas da entidade B não participarem da troca de ações. C13. A participação dos não controladores é representada pelas 4 (quatro) das 60 ações da
+
+entidade B que não foram trocadas por ações da entidade A. Portanto, a participação dos não controladores é de 6,7% (4/60) e ela reflete a participação proporcional dos acionistas não controladores no valor contábil pré-combinação dos ativos líquidos da entidade B, a controlada legal. Portanto, o balanço patrimonial consolidado deve ser ajustado para mostrar a participação dos não controladores de 6,7% do valor contábil pré-combinação dos ativos líquidos da entidade B (ou seja, $ 134 ou 6,7% de $ 2.000). C14. O balanço patrimonial consolidado em 30/09/20X6, refletindo a participação dos não
+
+controladores, é apresentado a seguir:
+
+|  | $ |
+| --- | --- |
+| Ativos circulantes [$ 700 + $ 500] | 1.200 |
+| Ativos não circulantes [$ 3.000 + $ 1.500] | 4.500 |
+| Ágio por rentabilidade futura (Goodwill) | 300 |
+| Total do ativo | 6.000 |
+| Passivos circulantes [$ 600 + $ 300] | 900 |
+
+CPC_15(R1)_Rev_22
 
 57
 
-Passivos não circulantes [$ 1.100 + $ 400] Total do passivo Patrimônio líquido Lucros retidos [$ 1.400 x 93.3%] Capital emitido: 240 ações ordinárias [$ 600 x 93,3% + $ 1.600] Participação dos não controladores [$ 1.400 x 6,7% + $ 600 x 6,7%] Total do patrimônio líquido Total do passivo e do patrimônio líquido
+| Passivos não circulantes [$ 1.100 + $ 400] | 1.500 |
+| --- | --- |
+| Total do passivo | 2.400 |
+| Patrimônio líquido |  |
+| Lucros retidos [$ 1.400 x 93.3%] | 1.306 |
+| Capital emitido: 240 ações ordinárias [$ 600 x 93,3% + $ 1.600] | 2.160 |
+| Participação dos não controladores [$ 1.400 x 6,7% + $ 600 x 6,7%] | 134 |
+| Total do patrimônio líquido | 3.600 |
+| Total do passivo e do patrimônio líquido | 6.000 |
 
-1.500 2.400 1.306 2.160 134 3.600 6.000
+C15. A participação dos não controladores no valor de $ 134 tem dois componentes. O primeiro
 
-C15. A participação dos não controladores no valor de $ 134 tem dois componentes. O primeiro componente é a reclassificação da parte dos não controladores nos lucros retidos da adquirente contábil imediatamente antes da aquisição ($ 1.400 x 6,7% ou $ 93,80). O segundo componente representa a reclassificação da parte dos não controladores no capital da adquirente contábil antes da combinação ($ 600 x 6,7% ou $ 40,20). Ativos intangíveis identificáveis Exemplos dos efeitos da aplicação dos itens 10 a 14 e B31 a B40 do Pronunciamento Técnico CPC 15 - Combinação de Negócios C16. O que se segue são exemplos de ativos intangíveis identificáveis adquiridos em uma combinação de negócios. Alguns dos exemplos podem ter características de outros ativos que não ativos intangíveis, os quais o adquirente deve contabilizar de acordo com suas respectivas essências. Não se pretendeu incluir todos os possíveis exemplos. C17. Ativos intangíveis identificados em bases contratuais são aqueles que surgem de direitos contratuais ou outros direitos legais. Aqueles designados como tendo uma base não contratual, não surgem de direitos contratuais ou outros direitos legais, contudo, são separáveis. Os ativos intangíveis identificáveis como tendo uma base contratual também podem ser separados, porém a separabilidade não é uma condição necessária para que um ativo atenda ao critério contratual-legal. Ativos intangíveis relativos ao marketing C18. Ativos intangíveis relacionados ao marketing são usados principalmente no marketing ou promoção dos produtos e serviços. São exemplos de ativos intangíveis relativos ao marketing: Classe Marcas e nomes comerciais (incluindo de serviço e coletivas) e certificação de marcas Traje comercial (cor, forma ou projeto de embalagem exclusiva) Títulos de jornal Nomes de domínio na internet Acordos de não competição
+componente é a reclassificação da parte dos não controladores nos lucros retidos da adquirente contábil imediatamente antes da aquisição ($ 1.400 x 6,7% ou $ 93,80). O segundo componente representa a reclassificação da parte dos não controladores no capital da adquirente contábil antes da combinação ($ 600 x 6,7% ou $ 40,20). Ativos intangíveis identificáveis Exemplos dos efeitos da aplicação dos itens 10 a 14 e B31 a B40 do Pronunciamento Técnico CPC 15 - Combinação de Negócios C16. O que se segue são exemplos de ativos intangíveis identificáveis adquiridos em uma
 
-Base Contratual Contratual Contratual Contratual Contratual
+combinação de negócios. Alguns dos exemplos podem ter características de outros ativos que não ativos intangíveis, os quais o adquirente deve contabilizar de acordo com suas respectivas essências. Não se pretendeu incluir todos os possíveis exemplos. C17. Ativos intangíveis identificados em bases contratuais são aqueles que surgem de direitos
 
-Marcas e nomes comerciais (incluindo de serviço e coletivas) e certificação de marcas CPC_15(R1)_Rev_22
+contratuais ou outros direitos legais. Aqueles designados como tendo uma base não contratual, não surgem de direitos contratuais ou outros direitos legais, contudo, são separáveis. Os ativos intangíveis identificáveis como tendo uma base contratual também podem ser separados, porém a separabilidade não é uma condição necessária para que um ativo atenda ao critério contratual-legal. Ativos intangíveis relativos ao marketing C18. Ativos intangíveis relacionados ao marketing são usados principalmente no marketing ou
+
+promoção dos produtos e serviços. São exemplos de ativos intangíveis relativos ao marketing:
+
+| Classe | Base |
+| --- | --- |
+| Marcas e nomes comerciais (incluindo de serviço e coletivas) e certificação de marcas | Contratual |
+| Traje comercial (cor, forma ou projeto de embalagem exclusiva) | Contratual |
+| Títulos de jornal | Contratual |
+| Nomes de domínio na internet | Contratual |
+| Acordos de não competição | Contratual |
+
+Marcas e nomes comerciais (incluindo de serviço e coletivas) e certificação de marcas
+
+CPC_15(R1)_Rev_22
 
 58
 
-C19. Marcas comerciais são palavras, nomes, símbolos ou outros dispositivos usados no comércio para indicar a origem de um produto e distingui-lo dos produtos de outras empresas. Uma marca de serviço identifica e distingue a origem de um serviço em vez de um produto. Marcas coletivas identificam os produtos e serviços membros de um grupo. Certificação de marcas são marcas que possuem certificação sobre sua origem geográfica ou outras características de um produto ou serviço. C20. Marcas e nomes comerciais, marcas de serviço, marcas coletivas e certificação de marcas podem estar legalmente protegidas por meio de registro em agências governamentais, uso contínuo no comércio ou por outros meios. Se há proteção legal por meio de registro ou outro meio, uma marca comercial ou outra marca adquirida em uma combinação de negócios é um ativo intangível que atende ao critério contratual-legal. De outra forma, uma marca comercial ou outra marca adquirida em uma combinação de negócios pode ser reconhecida separadamente do ágio por expectativa de rentabilidade futura se o critério de separabilidade for atendido, o que normalmente pode ocorrer. C21. Marca (brand) ou nome (brand name) são termos frequentemente usados como sinônimo de marcas comerciais e outras marcas e constituem denominações gerais de marketing que tipicamente se referem a um grupo de ativos complementares tal como uma marca comercial (ou uma marca de serviço) e que dizem respeito a nomes comerciais, fórmulas, receitas e especialidades tecnológicas. O Pronunciamento Técnico CPC 15 - Combinação de Negócios não impede a entidade de reconhecer como um único ativo, separadamente do ágio por expectativa de rentabilidade futura (goodwill), um grupo de ativos intangíveis complementares, normalmente referenciado como uma marca (brand), se os ativos que constituem tal grupo têm vidas úteis similares. Nomes de domínio na internet C22. Nome de domínio na internet é um nome alfanumérico exclusivo que é usado para identificar um endereço de internet específico. O registro de um nome de domínio cria uma associação entre o nome e um determinado computador na internet para o período previsto no registro. Esses registros são renováveis. Um nome de domínio registrado adquirido em uma combinação de negócios atende ao critério contratual-legal. Ativos intangíveis relativos a clientes C23. São exemplos de ativos intangíveis relativos a clientes: Classe Listas de clientes Ordens ou produção aguardando execução (backlog) Contratos com clientes e respectivos relacionamentos Relacionamento não contratual com clientes
+C19. Marcas comerciais são palavras, nomes, símbolos ou outros dispositivos usados no
 
-Base Não contratual Contratual Contratual Não contratual
+comércio para indicar a origem de um produto e distingui-lo dos produtos de outras empresas. Uma marca de serviço identifica e distingue a origem de um serviço em vez de um produto. Marcas coletivas identificam os produtos e serviços membros de um grupo. Certificação de marcas são marcas que possuem certificação sobre sua origem geográfica ou outras características de um produto ou serviço. C20. Marcas e nomes comerciais, marcas de serviço, marcas coletivas e certificação de marcas
 
-Listas de clientes C24. Lista de clientes consiste de informações acerca dos clientes, tais como seus nomes e demais informações contratuais. Uma lista de clientes pode ter a forma de uma base de dados que inclui outras informações sobre os clientes, tal como o histórico de pedidos e CPC_15(R1)_Rev_22
+podem estar legalmente protegidas por meio de registro em agências governamentais, uso contínuo no comércio ou por outros meios. Se há proteção legal por meio de registro ou outro meio, uma marca comercial ou outra marca adquirida em uma combinação de negócios é um ativo intangível que atende ao critério contratual-legal. De outra forma, uma marca comercial ou outra marca adquirida em uma combinação de negócios pode ser reconhecida separadamente do ágio por expectativa de rentabilidade futura se o critério de separabilidade for atendido, o que normalmente pode ocorrer. C21. Marca (brand) ou nome (brand name) são termos frequentemente usados como sinônimo de
+
+marcas comerciais e outras marcas e constituem denominações gerais de marketing que tipicamente se referem a um grupo de ativos complementares tal como uma marca comercial (ou uma marca de serviço) e que dizem respeito a nomes comerciais, fórmulas, receitas e especialidades tecnológicas. O Pronunciamento Técnico CPC 15 - Combinação de Negócios não impede a entidade de reconhecer como um único ativo, separadamente do ágio por expectativa de rentabilidade futura (goodwill), um grupo de ativos intangíveis complementares, normalmente referenciado como uma marca (brand), se os ativos que constituem tal grupo têm vidas úteis similares. Nomes de domínio na internet C22. Nome de domínio na internet é um nome alfanumérico exclusivo que é usado para identificar
+
+um endereço de internet específico. O registro de um nome de domínio cria uma associação entre o nome e um determinado computador na internet para o período previsto no registro. Esses registros são renováveis. Um nome de domínio registrado adquirido em uma combinação de negócios atende ao critério contratual-legal. Ativos intangíveis relativos a clientes C23. São exemplos de ativos intangíveis relativos a clientes:
+
+| Classe | Base |
+| --- | --- |
+| Listas de clientes | Não contratual |
+| Ordens ou produção aguardando execução (backlog) | Contratual |
+| Contratos com clientes e respectivos relacionamentos | Contratual |
+| Relacionamento não contratual com clientes | Não contratual |
+
+Listas de clientes C24. Lista de clientes consiste de informações acerca dos clientes, tais como seus nomes e
+
+demais informações contratuais. Uma lista de clientes pode ter a forma de uma base de dados que inclui outras informações sobre os clientes, tal como o histórico de pedidos e
+
+CPC_15(R1)_Rev_22
 
 59
 
@@ -942,23 +919,65 @@ CPC_15(R1)_Rev_22
 
 61
 
-Ativos intangíveis artísticos C32. São exemplos de ativos intangíveis artísticos: Classe Peças teatrais, óperas e balés Livros, revistas, jornais e outras obras literárias Obras musicais, como composições, canções líricas e canções publicitárias Quadros, telas e fotografias Material audiovisual e em vídeo, incluindo gravações cinematográficas ou filmes, vídeos musicais e programas de televisão
+Ativos intangíveis artísticos C32. São exemplos de ativos intangíveis artísticos:
 
-Base Contratual Contratual Contratual Contratual Contratual
+| Classe | Base |
+| --- | --- |
+| Peças teatrais, óperas e balés | Contratual |
+| Livros, revistas, jornais e outras obras literárias | Contratual |
+| Obras musicais, como composições, canções líricas e canções publicitárias | Contratual |
+| Quadros, telas e fotografias | Contratual |
+| Material audiovisual e em vídeo, incluindo gravações cinematográficas ou filmes, vídeos musicais e programas de televisão | Contratual |
 
-C33. Ativos artísticos adquiridos em uma combinação de negócios são identificáveis se eles surgem de direitos contratuais ou legais, tais como aqueles estabelecidos por direitos autorais. O detentor de direitos autorais pode transferi-los por inteiro (por meio de cessão de uso) ou em parte (por meio de uma licença de uso). Um adquirente não tem impedimentos para reconhecer como um único ativo intangível, os direitos autorais e quaisquer direitos relacionados, que forem obtidos por cessão ou licenças de uso, desde eles tenham vidas úteis similares. Ativos intangíveis baseados em contrato C34. Ativos intangíveis baseados em contrato representam o valor dos direitos que surgem de acordos contratuais. Contratos com clientes constituem-se em um tipo de ativo intangível baseado em contrato. Se os termos e condições de um contrato dão origem a um passivo (por exemplo, se os termos de um contrato de arrendamento operacional ou um contrato com cliente são desfavoráveis em relação às condições do mercado), o adquirente deve reconhecer esse contrato como um passivo assumido na combinação de negócio. São exemplos de ativos intangíveis baseados em contrato: Classe Acordos de royalties, licenciamentos e acordos de paralisação Contratos de publicidade, construção, gestão, serviço ou fornecimento Contratos de arrendamento (quer a adquirida seja arrendador ou arrendatário) Permissões para construção Acordos de franquias Direitos de operação ou transmissão (como radiodifusão ou teledifusão) Contratos de prestação de serviços específicos (servicing contracts), tais como contratos de prestação de serviços em hipotecas Contratos com empregados Direitos de exploração de recursos naturais, tais como perfuração de solo e exploração de água, ar, rotas, recursos florestais e recursos minerais
+C33. Ativos artísticos adquiridos em uma combinação de negócios são identificáveis se eles
 
-Base Contratual Contratual Contratual Contratual Contratual Contratual Contratual Contratual Contratual
+surgem de direitos contratuais ou legais, tais como aqueles estabelecidos por direitos autorais. O detentor de direitos autorais pode transferi-los por inteiro (por meio de cessão de uso) ou em parte (por meio de uma licença de uso). Um adquirente não tem impedimentos para reconhecer como um único ativo intangível, os direitos autorais e quaisquer direitos relacionados, que forem obtidos por cessão ou licenças de uso, desde eles tenham vidas úteis similares. Ativos intangíveis baseados em contrato C34. Ativos intangíveis baseados em contrato representam o valor dos direitos que surgem de
 
-Contratos de prestação de serviços específicos, tais como contratos de prestação de serviços em hipotecas C35. Contratos de prestação de serviços envolvendo ativos financeiros (recolher pagamentos, CPC_15(R1)_Rev_22
+acordos contratuais. Contratos com clientes constituem-se em um tipo de ativo intangível baseado em contrato. Se os termos e condições de um contrato dão origem a um passivo (por exemplo, se os termos de um contrato de arrendamento operacional ou um contrato com cliente são desfavoráveis em relação às condições do mercado), o adquirente deve reconhecer esse contrato como um passivo assumido na combinação de negócio. São exemplos de ativos intangíveis baseados em contrato:
+
+| Classe | Base |
+| --- | --- |
+| Acordos de royalties, licenciamentos e acordos de paralisação | Contratual |
+| Contratos de publicidade, construção, gestão, serviço ou fornecimento | Contratual |
+| Contratos de arrendamento (quer a adquirida seja arrendador ou arrendatário) | Contratual |
+| Permissões para construção | Contratual |
+| Acordos de franquias | Contratual |
+| Direitos de operação ou transmissão (como radiodifusão ou teledifusão) | Contratual |
+| Contratos de prestação de serviços específicos (servicing contracts), tais como contratos de prestação de serviços em hipotecas | Contratual |
+| Contratos com empregados | Contratual |
+| Direitos de exploração de recursos naturais, tais como perfuração de solo e exploração de água, ar, rotas, recursos florestais e recursos minerais | Contratual |
+
+Contratos de prestação de serviços específicos, tais como contratos de prestação de serviços em hipotecas C35. Contratos de prestação de serviços envolvendo ativos financeiros (recolher pagamentos,
+
+CPC_15(R1)_Rev_22
 
 62
 
-transferir recursos, cobrar, etc.) constituem um tipo de ativo intangível baseado em contrato. Embora a prestação de serviço (servicing) seja inerente a todos os ativos financeiros, ela se torna um ativo (ou passivo) distinto por meio de uma das seguintes condições: (a) quando puder ser contratualmente separada do ativo financeiro subjacente por venda ou securitização dos ativos com a prestação dos serviços retida; (b) por meio da compra separada e assunção da prestação do serviço. C36. Quando créditos hipotecários, recebíveis de cartão de crédito ou outros ativos financeiros são adquiridos em uma combinação de negócios com a prestação de serviços retida, os direitos inerentes à prestação dos serviços (servicing rights) não constituem um ativo intangível separável porque o valor justo dos respectivos direitos de serviço está incluso na mensuração do valor justo dos ativos financeiros adquiridos. Contratos com empregados C37. Contratos com empregados constituem um tipo de ativo intangível baseado em contrato quando eles são benéficos pela perspectiva do empregador, em função de seus preços serem favoráveis em relação às condições de mercado. Direitos de uso C38. Direitos de uso incluem direitos ou autorização para exploração de recursos tais como água, ar, solo, floresta e rota. Alguns direitos de uso são ativos intangíveis baseados em contrato e devem ser contabilizados separadamente do ágio por expectativa de rentabilidade futura (goodwill). Outros direitos de uso podem ter características de ativos tangíveis em vez de intangíveis. O adquirente deve contabilizar os direitos de uso com base em sua natureza. Ativos intangíveis baseados em tecnologia C39. São exemplos de ativos intangíveis baseados em tecnologia: Classe Tecnologia patenteada Softwares para computadores e chips de memória somente para leitura (mask works) Tecnologia não patenteada Bases de dados, incluindo seus registros históricos (title plants) Segredos comerciais, tais como fórmulas, processos e receitas secretas
+transferir recursos, cobrar, etc.) constituem um tipo de ativo intangível baseado em contrato. Embora a prestação de serviço (servicing) seja inerente a todos os ativos financeiros, ela se torna um ativo (ou passivo) distinto por meio de uma das seguintes condições: (a) quando puder ser contratualmente separada do ativo financeiro subjacente por venda
 
-Base Contratual Contratual Não contratual Não contratual Contratual
+ou securitização dos ativos com a prestação dos serviços retida; (b) por meio da compra separada e assunção da prestação do serviço. C36. Quando créditos hipotecários, recebíveis de cartão de crédito ou outros ativos financeiros
 
-Softwares para computadores e chips de memória somente para leitura (mask works) C40. Softwares de computadores e programas adquiridos em uma combinação de negócios que sejam legalmente protegidos, como por meio de patente ou de direitos autorais, atendem ao critério contratual-legal para sua identificação como um ativo intangível. C41. Alguns softwares são permanentemente armazenados em um chip de memória somente para leitura, como uma série de instruções ou um circuito integrado (mask works). Esse tipo de software pode ter uma proteção legal e, nesse caso, quando adquiridos em uma combinação de negócios eles atendem ao critério contratual-legal para sua identificação CPC_15(R1)_Rev_22
+são adquiridos em uma combinação de negócios com a prestação de serviços retida, os direitos inerentes à prestação dos serviços (servicing rights) não constituem um ativo intangível separável porque o valor justo dos respectivos direitos de serviço está incluso na mensuração do valor justo dos ativos financeiros adquiridos. Contratos com empregados C37. Contratos com empregados constituem um tipo de ativo intangível baseado em contrato
+
+quando eles são benéficos pela perspectiva do empregador, em função de seus preços serem favoráveis em relação às condições de mercado. Direitos de uso C38. Direitos de uso incluem direitos ou autorização para exploração de recursos tais como água,
+
+ar, solo, floresta e rota. Alguns direitos de uso são ativos intangíveis baseados em contrato e devem ser contabilizados separadamente do ágio por expectativa de rentabilidade futura (goodwill). Outros direitos de uso podem ter características de ativos tangíveis em vez de intangíveis. O adquirente deve contabilizar os direitos de uso com base em sua natureza. Ativos intangíveis baseados em tecnologia C39. São exemplos de ativos intangíveis baseados em tecnologia:
+
+| Classe | Base |
+| --- | --- |
+| Tecnologia patenteada | Contratual |
+| Softwares para computadores e chips de memória somente para leitura (mask works) | Contratual |
+| Tecnologia não patenteada | Não contratual |
+| Bases de dados, incluindo seus registros históricos (title plants) | Não contratual |
+| Segredos comerciais, tais como fórmulas, processos e receitas secretas | Contratual |
+
+Softwares para computadores e chips de memória somente para leitura (mask works) C40. Softwares de computadores e programas adquiridos em uma combinação de negócios que
+
+sejam legalmente protegidos, como por meio de patente ou de direitos autorais, atendem ao critério contratual-legal para sua identificação como um ativo intangível. C41. Alguns softwares são permanentemente armazenados em um chip de memória somente
+
+para leitura, como uma série de instruções ou um circuito integrado (mask works). Esse tipo de software pode ter uma proteção legal e, nesse caso, quando adquiridos em uma combinação de negócios eles atendem ao critério contratual-legal para sua identificação
+
+CPC_15(R1)_Rev_22
 
 63
 
@@ -970,27 +989,54 @@ ordinárias, não alcançando os ativos disponíveis para distribuição (não f
 
 65
 
-substituí-las. C44I. O item 19 do Pronunciamento Técnico CPC 15 exige que essas opções de ações sejam mensuradas ao seu valor justo na data da aquisição, a menos que outra base de mensuração seja requerida por outro Pronunciamento, Interpretação ou Orientação do CPC. O item 30 do Pronunciamento Técnico CPC 15 determina que o adquirente deve mensurar um instrumento patrimonial relacionado com transações de pagamento baseado em ações da adquirida em consonância com o método do Pronunciamento Técnico CPC 10 – Pagamento Baseado em Ações. C44J. O adquirente deve mensurar a participação de não controladores que está relacionada com as opções de ações pelo seu valor de mensuração baseado no mercado de $ 200. Ganho por compra vantajosa Exemplos dos efeitos do reconhecimento e mensuração de um ganho por compra vantajosa pela aplicação dos itens 32 a 36 do Pronunciamento Técnico CPC 15 - Combinação de Negócios. C45. O exemplo a seguir ilustra a contabilização de uma combinação de negócios em que oganho por compra vantajosa é reconhecido. C46. Em 01/01/20X5, a CA adquire 80% de participação de capital na CM, entidade privada, cujo pagamento foi feito em espécie – $ 150. Em razão de os ex-proprietários da CM precisarem vender seus investimentos na CM até uma data específica, eles não têm tempo suficiente para ofertar a CM para outros potenciais compradores. A direção da CA inicialmente mensura, separadamente, os ativos identificáveis adquiridos e os passivos assumidos, na data da aquisição, em conformidade com as exigências do Pronunciamento Técnico CPC 15 - Combinação de Negócios. Os ativos identificáveis são mensurados por $ 250 e os passivos assumidos são mensurados por $ 50. A CA encarrega um consultor independente, o qual determina que o valor justo dos 20% de participação dos não controladores na CM é de $ 42. C47. O valor dos ativos líquidos identificáveis da CM ($ 200, calculado como $ 250 – $ 50), excede o valor justo da contraprestação transferida mais o valor justo da participação dos não controladores na CM. Portanto, a CA deve revisar os procedimentos usados para identificar e mensurar os ativos adquiridos e os passivos assumidos, bem como para mensurar o valor justo da participação dos não controladores na CM e da contraprestação transferida em troca do controle da CM. Após essa revisão, a CA conclui que os procedimentos e mensurações estavam adequados. A CA deve mensurar o ganho obtido na aquisição da participação de 80% da seguinte forma: $ Valor dos ativos líquidos identificáveis adquiridos ($ 250 – $ 50) (-) Valor justo da contraprestação transferida pela CA em troca de 80% de participação na CM, somado ao Valor justo da participação dos não controladores na CM Ganho na aquisição dos 80% de participação na CM
+substituí-las. C44I. O item 19 do Pronunciamento Técnico CPC 15 exige que essas opções de ações sejam
 
-$ 200
+mensuradas ao seu valor justo na data da aquisição, a menos que outra base de mensuração seja requerida por outro Pronunciamento, Interpretação ou Orientação do CPC. O item 30 do Pronunciamento Técnico CPC 15 determina que o adquirente deve mensurar um instrumento patrimonial relacionado com transações de pagamento baseado em ações da adquirida em consonância com o método do Pronunciamento Técnico CPC 10 – Pagamento Baseado em Ações. C44J. O adquirente deve mensurar a participação de não controladores que está relacionada com
 
-150 42
+as opções de ações pelo seu valor de mensuração baseado no mercado de $ 200. Ganho por compra vantajosa Exemplos dos efeitos do reconhecimento e mensuração de um ganho por compra vantajosa pela aplicação dos itens 32 a 36 do Pronunciamento Técnico CPC 15 - Combinação de Negócios. C45. O exemplo a seguir ilustra a contabilização de uma combinação de negócios em que
 
-(192) 8
+oganho por compra vantajosa é reconhecido. C46. Em 01/01/20X5, a CA adquire 80% de participação de capital na CM, entidade privada, cujo
+
+pagamento foi feito em espécie – $ 150. Em razão de os ex-proprietários da CM precisarem vender seus investimentos na CM até uma data específica, eles não têm tempo suficiente para ofertar a CM para outros potenciais compradores. A direção da CA inicialmente mensura, separadamente, os ativos identificáveis adquiridos e os passivos assumidos, na data da aquisição, em conformidade com as exigências do Pronunciamento Técnico CPC 15 - Combinação de Negócios. Os ativos identificáveis são mensurados por $ 250 e os passivos assumidos são mensurados por $ 50. A CA encarrega um consultor independente, o qual determina que o valor justo dos 20% de participação dos não controladores na CM é de $ 42. C47. O valor dos ativos líquidos identificáveis da CM ($ 200, calculado como $ 250 – $ 50),
+
+excede o valor justo da contraprestação transferida mais o valor justo da participação dos não controladores na CM. Portanto, a CA deve revisar os procedimentos usados para identificar e mensurar os ativos adquiridos e os passivos assumidos, bem como para mensurar o valor justo da participação dos não controladores na CM e da contraprestação transferida em troca do controle da CM. Após essa revisão, a CA conclui que os procedimentos e mensurações estavam adequados. A CA deve mensurar o ganho obtido na aquisição da participação de 80% da seguinte forma:
+
+|  | $ | $ |
+| --- | --- | --- |
+| Valor dos ativos líquidos identificáveis adquiridos ($ 250 – $ 50) |  | 200 |
+| (-) Valor justo da contraprestação transferida pela CA em troca de 80% de participação na CM, somado ao | 150 |  |
+| Valor justo da participação dos não controladores na CM | 42 | (192) |
+| Ganho na aquisição dos 80% de participação na CM |  | 8 |
 
 CPC_15(R1)_Rev_22
 
 66
 
-C48. A CA deve registrar a aquisição da CM em suas demonstrações contábeis consolidadas como segue:
+C48. A CA deve registrar a aquisição da CM em suas demonstrações contábeis consolidadas
 
-Débito: Ativos identificáveis adquiridos Crédito: Caixa Crédito: Passivos assumidos Crédito: Ganho por compra vantajosa Crédito: Participação dos não controladores em CM
+como segue:
 
-$ 250
+|  | $ | $ |
+| --- | --- | --- |
+| Débito: Ativos identificáveis adquiridos | 250 |  |
+| Crédito: Caixa |  | 150 |
+| Crédito: Passivos assumidos |  | 50 |
+| Crédito: Ganho por compra vantajosa |  | 8 |
+| Crédito: Participação dos não controladores em CM |  | 42 |
 
-$ 150 50 8 42
+C49. Se o adquirente optar por mensurar a participação dos não controladores na CM com base
 
-C49. Se o adquirente optar por mensurar a participação dos não controladores na CM com base na parte que lhes cabe no valor justo dos ativos líquidos da adquirida, o valor reconhecido para a participação dos não controladores seria $ 40 ($ 200 x 0,20). Nesse caso, o ganho por compra vantajosa teria sido de $ 10 [$ 200 – ($ 150 + $ 40)]. Período de mensuração Exemplos dos efeitos da aplicação dos itens 45 a 50 do Pronunciamento Técnico CPC 15 Combinação de Negócios C50. Se a contabilização inicial de uma combinação de negócios não estiver completa quando do encerramento do exercício social em que a combinação ocorreu, o item 45 do Pronunciamento Técnico CPC 15 - Combinação de Negócios exige que o adquirente reconheça em suas demonstrações contábeis os valores provisórios para os itens cuja contabilização não estiver completa. Durante o período de mensuração, o adquirente deve reconhecer os ajustes nos valores provisórios como necessários para refletirem novas informações obtidas acerca de fatos e circunstâncias que existiam na data da aquisição e, se conhecidas nessa data, teriam afetado a mensuração dos valores que foram reconhecidos. O item 49 do Pronunciamento Técnico CPC 15 - Combinação de Negócios exige que o adquirente reconheça tais ajustes como se a contabilização da combinação de negócios tivesse sido completada na data da aquisição. Os ajustes ocorridos no período de mensuração não são, portanto, incluídos no resultado do período. C51. Assuma que a CA adquire a CM em 30/09/20X7. A CA contratou uma avaliação independente para um item do imobilizado adquirido na combinação, a qual não estava concluída a tempo de a CA aprovar a emissão de suas demonstrações contábeis para o período encerrado em 31/12/20X7. Nas suas demonstrações contábeis anuais de 20X7, a CA reconheceu um valor justo provisório de $ 30.000 para o ativo em questão. Na data da aquisição, o item do imobilizado tinha uma vida útil remanescente de cinco anos. Após cinco meses da data de aquisição, a CA recebeu a avaliação independente, a qual revelou que o valor justo estimado para o ativo na data da aquisição foi de $ 40.000. C52. Em suas demonstrações contábeis para o período encerrado em 31/12/20X8, a CA deve ajustar retrospectivamente as informações comparativas de 20X7 como segue: (a) o valor contábil do imobilizado em 31/12/20X7 é aumentado em $ 9.500. O valor desse ajuste foi apurado com base no adicional de valor justo de $ 10.000 ($ 30.000 – $ 40.000), deduzido da depreciação adicional que teria sido reconhecida se o valor justo do ativo na data da aquisição tivesse sido reconhecido desde o início pelo valor definitivo ($ 10.000 ÷ 60 meses x 3 meses = $ 500 para três meses de depreciação); (b) o valor contábil do ágio por expectativa de rentabilidade futura (goodwill) na data de CPC_15(R1)_Rev_22
+na parte que lhes cabe no valor justo dos ativos líquidos da adquirida, o valor reconhecido para a participação dos não controladores seria $ 40 ($ 200 x 0,20). Nesse caso, o ganho por compra vantajosa teria sido de $ 10 [$ 200 – ($ 150 + $ 40)]. Período de mensuração Exemplos dos efeitos da aplicação dos itens 45 a 50 do Pronunciamento Técnico CPC 15 - Combinação de Negócios C50. Se a contabilização inicial de uma combinação de negócios não estiver completa quando do
+
+encerramento do exercício social em que a combinação ocorreu, o item 45 do Pronunciamento Técnico CPC 15 - Combinação de Negócios exige que o adquirente reconheça em suas demonstrações contábeis os valores provisórios para os itens cuja contabilização não estiver completa. Durante o período de mensuração, o adquirente deve reconhecer os ajustes nos valores provisórios como necessários para refletirem novas informações obtidas acerca de fatos e circunstâncias que existiam na data da aquisição e, se conhecidas nessa data, teriam afetado a mensuração dos valores que foram reconhecidos. O item 49 do Pronunciamento Técnico CPC 15 - Combinação de Negócios exige que o adquirente reconheça tais ajustes como se a contabilização da combinação de negócios tivesse sido completada na data da aquisição. Os ajustes ocorridos no período de mensuração não são, portanto, incluídos no resultado do período. C51. Assuma que a CA adquire a CM em 30/09/20X7. A CA contratou uma avaliação
+
+independente para um item do imobilizado adquirido na combinação, a qual não estava concluída a tempo de a CA aprovar a emissão de suas demonstrações contábeis para o período encerrado em 31/12/20X7. Nas suas demonstrações contábeis anuais de 20X7, a CA reconheceu um valor justo provisório de $ 30.000 para o ativo em questão. Na data da aquisição, o item do imobilizado tinha uma vida útil remanescente de cinco anos. Após cinco meses da data de aquisição, a CA recebeu a avaliação independente, a qual revelou que o valor justo estimado para o ativo na data da aquisição foi de $ 40.000. C52. Em suas demonstrações contábeis para o período encerrado em 31/12/20X8, a CA deve
+
+ajustar retrospectivamente as informações comparativas de 20X7 como segue: (a) o valor contábil do imobilizado em 31/12/20X7 é aumentado em $ 9.500. O valor desse
+
+ajuste foi apurado com base no adicional de valor justo de $ 10.000 ($ 30.000 – $ 40.000), deduzido da depreciação adicional que teria sido reconhecida se o valor justo do ativo na data da aquisição tivesse sido reconhecido desde o início pelo valor definitivo ($ 10.000 ÷ 60 meses x 3 meses = $ 500 para três meses de depreciação); (b) o valor contábil do ágio por expectativa de rentabilidade futura (goodwill) na data de
+
+CPC_15(R1)_Rev_22
 
 67
 
@@ -998,13 +1044,20 @@ C49. Se o adquirente optar por mensurar a participação dos não controladores 
 
 68
 
-Pronunciamentos Técnicos, Interpretações ou Orientações do CPC tenham exigido que a CA, antes da combinação, reconhecesse o passivo de $ 6 milhões para o contrato de fornecimento. Em tal situação, a CA reconheceria no resultado do período o ganho de $ 1 milhão proveniente da liquidação do contrato, na data da aquisição (a perda do contrato, mensurada em $ 5 milhões, menos a perda previamente reconhecida de $ 6 milhões). Em outras palavras, a CA efetivamente teria liquidado por $ 5 milhões o passivo reconhecido de $ 6 milhões, o que resultaria no ganho de $ 1 milhão. Pagamentos contingentes a empregados Exemplos dos efeitos da aplicação dos itens 51, 52 e B50, B54 e B55 do Pronunciamento Técnico CPC 15 - Combinação de Negócios. C58. A CM indicou um candidato como seu novo presidente por meio de um contrato de dez anos. O contrato exige que a CM pague ao candidato $ 5 milhões em caso de a CM ser adquirida antes do término do prazo do contrato. A CA adquire a CM oito anos depois. O presidente permanece empregado na data da aquisição e deve receber o pagamento adicional em função do contrato em vigor. C59. Nesse exemplo, antes que as negociações da combinação fossem iniciadas, a CM firmou um acordo com o empregado com o objetivo de manter a prestação de serviços do presidente. Nesse caso, não existem evidências de que o acordo foi firmado fundamentalmente para prover benefícios para a CA ou para a entidade combinada. Portanto, o passivo correspondente ao pagamento de $ 5 milhões deve ser incluído na aplicação do método de aquisição. C60. Em outras circunstâncias, a CM poderia ter firmado um acordo semelhante com seu presidente por sugestão da CA durante as negociações para a combinação de negócios. Nesse caso, o principal objetivo do acordo pode ser o desligamento do presidente, e o acordo pode fundamentalmente beneficiar a CA ou a entidade combinada em vez da CM ou seus ex-proprietários. Em tal situação, a CA deve contabilizar o passivo correspondente ao pagamento ao presidente em suas demonstrações contábeis pós-combinação, separadamente da aplicação do método de aquisição. Planos de substituição (replacement awards) Exemplos dos efeitos da aplicação dos itens 51, 52 e B56 a B62 do Pronunciamento Técnico CPC 15 - Combinação de Negócios. C61. Os exemplos a seguir ilustram os planos de substituição (replacement awards) que o adquirente foi obrigado a emitir, nas seguintes circunstâncias: Planos da adquirida O período de aquisição de direito (vesting period) estava concluído antes da combinação de negócios? Concluído Não concluído Planos de substituição São exigidos serviços adicionais dos
+Pronunciamentos Técnicos, Interpretações ou Orientações do CPC tenham exigido que a CA, antes da combinação, reconhecesse o passivo de $ 6 milhões para o contrato de fornecimento. Em tal situação, a CA reconheceria no resultado do período o ganho de $ 1 milhão proveniente da liquidação do contrato, na data da aquisição (a perda do contrato, mensurada em $ 5 milhões, menos a perda previamente reconhecida de $ 6 milhões). Em outras palavras, a CA efetivamente teria liquidado por $ 5 milhões o passivo reconhecido de $ 6 milhões, o que resultaria no ganho de $ 1 milhão. Pagamentos contingentes a empregados Exemplos dos efeitos da aplicação dos itens 51, 52 e B50, B54 e B55 do Pronunciamento Técnico CPC 15 - Combinação de Negócios. C58. A CM indicou um candidato como seu novo presidente por meio de um contrato de dez
 
-Não exigido
+anos. O contrato exige que a CM pague ao candidato $ 5 milhões em caso de a CM ser adquirida antes do término do prazo do contrato. A CA adquire a CM oito anos depois. O presidente permanece empregado na data da aquisição e deve receber o pagamento adicional em função do contrato em vigor. C59. Nesse exemplo, antes que as negociações da combinação fossem iniciadas, a CM firmou
 
-Exemplo 1
+um acordo com o empregado com o objetivo de manter a prestação de serviços do presidente. Nesse caso, não existem evidências de que o acordo foi firmado fundamentalmente para prover benefícios para a CA ou para a entidade combinada. Portanto, o passivo correspondente ao pagamento de $ 5 milhões deve ser incluído na aplicação do método de aquisição. C60. Em outras circunstâncias, a CM poderia ter firmado um acordo semelhante com seu
 
-Exemplo 3
+presidente por sugestão da CA durante as negociações para a combinação de negócios. Nesse caso, o principal objetivo do acordo pode ser o desligamento do presidente, e o acordo pode fundamentalmente beneficiar a CA ou a entidade combinada em vez da CM ou seus ex-proprietários. Em tal situação, a CA deve contabilizar o passivo correspondente ao pagamento ao presidente em suas demonstrações contábeis pós-combinação, separadamente da aplicação do método de aquisição. Planos de substituição (replacement awards) Exemplos dos efeitos da aplicação dos itens 51, 52 e B56 a B62 do Pronunciamento Técnico CPC 15 - Combinação de Negócios. C61. Os exemplos a seguir ilustram os planos de substituição (replacement awards) que o
+
+adquirente foi obrigado a emitir, nas seguintes circunstâncias:
+
+|  |  | Planos da adquirida O período de aquisição de direito (vesting period) estava concluído antes da combinação de negócios? |  |
+| --- | --- | --- | --- |
+|  |  | Concluído | Não concluído |
+| Planos de substituição São exigidos serviços adicionais dos | Não exigido | Exemplo 1 | Exemplo 3 |
 
 CPC_15(R1)_Rev_22
 

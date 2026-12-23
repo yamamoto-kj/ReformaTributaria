@@ -1,6 +1,6 @@
 # NT2014_002_v1_02d_WsNFeDistribuicaoDFe
 
-> Conversão automática do PDF original `NT2014_002_v1_02d_WsNFeDistribuicaoDFe.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT2014_002_v1_02d_WsNFeDistribuicaoDFe.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -83,14 +83,14 @@ Nota Fiscal Eletrônica NT 2014.002
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1.00 |  |  | Versão inicial desenvolvida pelo Serpro |  |  |  |  |  | 01/2014 |  |
 | 1.01 |  |  | Acertos sugeridos pelo grupo XML |  |  |  |  |  | 08/2014 |  |  |
-| 1.02 |  |  |  |  Inclusão para distribuição dos Eventos: Registro de |  |  |  |  | 10/2016 |  |  |
+| 1.02 |  |  |    | Inclusão para distribuição dos Eventos: Registro de |  |  |  |  | 10/2016 |  |  |
 |  |  |  |  | Passagem, Pedido de Prorrogação/Cancelamento do |  |  |  |  |  |  |  |
 |  |  |  |  | prazo de suspensão do ICMS nas remessas enviadas |  |  |  |  |  |  |  |
 |  |  |  |  | para industrialização e os demais Eventos de Resposta do |  |  |  |  |  |  |  |
 |  |  |  |  | Fisco; |  |  |  |  |  |  |  |
-|  |  |  |  |  Possibilidade de consulta ao Web Service para uma chave |  |  |  |  |  |  |  |
+|  |  |  |  | Possibilidade de consulta ao Web Service para uma chave |  |  |  |  |  |  |  |
 |  |  |  |  | de acesso de NF-e informada; |  |  |  |  |  |  |  |
-|  |  |  |  |  Distribuição do Evento de Cancelamento para o |  |  |  |  |  |  |  |
+|  |  |  |  | Distribuição do Evento de Cancelamento para o |  |  |  |  |  |  |  |
 |  |  |  |  | destinatário independente de sua manifestação |  |  |  |  |  |  |  |
 | 1.02b |  |  | Inclusão da distribuição dos Eventos de Averbação |  |  |  |  |  | 05/2017 |  |  |
 | 1.02c |  |  |  | Inclusão da distribuição do Evento de Comprovante de Entrega |  | 16/09/2020 |  |  | 30/09/2020 |  |  |
@@ -115,6 +115,19 @@ Esta nota técnica tem como objetivo regulamentar e informar sobre o uso do Web 
 Distribui documentos e informações de interesse do ator da NF-e
 
 Ator da NF-e WS do Ambiente Nacional da NF-e
+
+<!-- figura 83586c455e8d -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta DF-e de interesse (NFeDistribuicaoDFe)
+>
+> Participantes: **Ator da NF-e** (Cliente) e **WS do Ambiente Nacional da NF-e**.
+>
+> 1. Cliente → Web Service **NFeDistribuicaoDFe**, método `nfeDistDFeInteresse`: Consulta DF-e de interesse
+> 2. Web Service → Aplicação NF-e, bloco "Distribui documentos": `Req.`
+> 3. Aplicação NF-e → Web Service: `Ret.`
+> 4. Web Service → Cliente: Retorno
 
 Web Service NFeDistribuicaoDFe
 
@@ -155,7 +168,7 @@ Nota Fiscal Eletrônica NT 2014.002
 
 contrário, será retornado apenas o resumo da NF-e. Com o resumo, o destinatário terá as informações necessárias para realizar a manifestação.
 
-Para transportador e terceiros, a NF-e estará disponível integralmente na consulta.  A distribuição ocorrerá para os atores que desempenham papéis de emitente, destinatário, transportador e terceiros (informado na tag autXML), e englobará os documentos que estiverem com “SIM” na linha correspondente, conforme tabela abaixo:
+Para transportador e terceiros, a NF-e estará disponível integralmente na consulta. A distribuição ocorrerá para os atores que desempenham papéis de emitente, destinatário, transportador e terceiros (informado na tag autXML), e englobará os documentos que estiverem com “SIM” na linha correspondente, conforme tabela abaixo:
 
 | Documentos | Emitente | Destinatário1 | Transportador2 | Terceiros3 |
 | --- | --- | --- | --- | --- |
@@ -175,7 +188,7 @@ Para transportador e terceiros, a NF-e estará disponível integralmente na cons
 | Evento de Comprovante de Entrega Autorizado/Cancelado | Sim | Sim | Sim | Sim |
 | propagado do CT-e 7 |  |  |  |  |
 
-1 Os documentos fiscais e resumos de eventos estarão disponíveis somente se o destinatário se manifestar dando "Ciência da Operação", “Operação não Realizada” ou "Confirmação de Operação" para a NF-e, exceto para o Evento de Cancelamento, que será disponibilizado mesmo sem a manifestação do destinatário. Antes da manifestação ficará disponível para o destinatário somente a estrutura XML de “Resumo de NF-e” e o cancelamento de NF-e.  2 A NF-e estará disponível somente para o transportador identificado no grupo X03.
+1 Os documentos fiscais e resumos de eventos estarão disponíveis somente se o destinatário se manifestar dando "Ciência da Operação", “Operação não Realizada” ou "Confirmação de Operação" para a NF-e, exceto para o Evento de Cancelamento, que será disponibilizado mesmo sem a manifestação do destinatário. Antes da manifestação ficará disponível para o destinatário somente a estrutura XML de “Resumo de NF-e” e o cancelamento de NF-e. 2 A NF-e estará disponível somente para o transportador identificado no grupo X03.
 
 3 A NF-e estará disponível para terceiros somente cujo CNPJ ou CPF estiver informado na tag autXML. 4 Eventos de Pedido de Prorrogação de Prazo da NT 2015.001: EPP1 e EPP2 (Evento Pedido de Prorrogação 1º e 2º Prazo), ECPP1 e ECPP2 (Evento Cancelamento Pedido de Prorrogação 1º e 2º Prazo).
 
@@ -183,7 +196,7 @@ Para transportador e terceiros, a NF-e estará disponível integralmente na cons
 
 6 Os Eventos de Averbação serão distribuídos a partir da implantação do BT 2017/001 v1.0.
 
-7 Os eventos de comprovante de entrega propagados do CT-e serão distribuídos a partir da implantação do BT 2019.001 v.1.10.  3.1. Leiaute Mensagem de Entrada
+7 Os eventos de comprovante de entrega propagados do CT-e serão distribuídos a partir da implantação do BT 2019.001 v.1.10. 3.1. Leiaute Mensagem de Entrada
 
 Entrada: Estrutura XML com o pedido de distribuição de DF-e de interesse do ator Schema XML: distDFeInt_v9.99.xsd
 
@@ -232,7 +245,7 @@ Retorno: Estrutura XML com os documentos de interesse do ator (qtde máxima=50).
 |  |  |  |  |  |  |  | interesse da ou empresa. O conteúdo desta tag estará |
 |  |  |  |  |  |  |  | compactado no padrão gZip. O tipo do campo é base64Binary. |
 | B12 | NSU | A | B11 | N | 1-1 | 1-15 | NSU do documento fiscal |
-| B13 | schema | A | B11 | C | 1-1 | - | Identificação do Schema XML que será utilizado para validar o XML existente no campo seguinte. Vai identificar o tipo do documento e sua versão. Exemplos: resNFe v1.00.xsd; procNFe v3.10.xsd, resEvento 1.00.xsd _ _ _ - procEventoNFe v1.00.xsd _ |
+| B13 | schema | A | B11 | C | 1-1 | - | Identificação do Schema XML que será utilizado para validar o XML existente no campo seguinte. Vai identificar o tipo do documento e sua versão. Exemplos: resNFe_v1.00.xsd; procNFe_v3.10.xsd, resEvento_1.00.xsd - procEventoNFe_v1.00.xsd |
 
 3.3. Mensagem de Retorno Compactada
 
@@ -357,7 +370,7 @@ Assim como nas demais consultas disponibilizadas pelo Web Service NFeDistribuica
 
 A resposta do WS poderá ser:
 
- Rejeição - com a devolução da mensagem com o motivo da falha informado no cStat;  Nenhum documento localizado – indicando que o Ambiente Nacional não possui a NF-e consultada   –   cStat = ”137-Nenhum          documento         localizado”;  Documento localizado – com a devolução do documento fiscal encontrado – cStat= ”138- Documento localizado”.
+ Rejeição - com a devolução da mensagem com o motivo da falha informado no cStat;  Nenhum documento localizado – indicando que o Ambiente Nacional não possui a NF-e consultada – cStat = ”137-Nenhum documento localizado”;  Documento localizado – com a devolução do documento fiscal encontrado – cStat= ”138- Documento localizado”.
 
 3.8. Validação do Certificado de Transmissão
 
@@ -443,7 +456,7 @@ Nota Fiscal Eletrônica NT 2014.002
 | H182 | NF-e Cancelada, arquivo NF-e indisponível para download | Obrig. | 653 | Rej. |
 | H192 | NF-e Denegada, arquivo NF-e indisponível para download | Obrig. | 654 | Rej. |
 
-1     Validação aplicada para os tipos de consulta distNSU e consNSU. 2 Validações aplicadas somente para o tipo de consulta consChNFe.
+1 Validação aplicada para os tipos de consulta distNSU e consNSU. 2 Validações aplicadas somente para o tipo de consulta consChNFe.
 
 3.11 Leiautes Resumidos
 
@@ -483,29 +496,51 @@ Nota Fiscal Eletrônica NT 2014.002
 
 Descrição: Estrutura XML gerada pelo Ambiente Nacional com o conjunto de informações resumidas de um evento de NF-e. Schema XML: resEvento_v9.99.xsd
 
-| # | Camp | Ele Pa | i Tipo | Ocor. | Tam. | Descrição/Observaç |
+| # | Camp | Ele Pai | Tipo | Ocor. | Tam. | Descrição/Observaç |
 | --- | --- | --- | --- | --- | --- | --- |
 | D01 | resEvento | Raiz - | - | - | - | TAG raiz |
-| D02 | versao | A D0 | 1 N | 1-1 | 2v2 | Versão do leiaute |
-| D03 | cOrgao | E D0 | 1 N | 1-1 | 2 | Código do órgão de recepção do Evento. O código 91 para identificar o Ambiente Nacional. |
-| D04 | CNPJ | CE C0 | 1 N | 1-1 | 14 | CNPJ do Emitente |
-| D05 | CPF | CE C0 | 1 N | 1-1 | 11 | CPF do Emitente |
-| D06 | chNFe | E D0 | 1 N | 1-1 | 44 | Chave de acesso da NF-e |
-| D07 | dhEvento | E D0 | 1 D | 1-1 |  | Data e hora do evento no formato AAAA-MM- DDThh:mm:ssTZD (UTC - Universal Coordinated Time) |
-| D08 | tpEvento | E D0 | 1 N | 1-1 | 6 | Código do evento |
-| D09 | nSeqEvento | E D0 | 1 N | 1-1 | 1-2 | Número sequencial do evento |
-| D10 | xEvento | E D0 | 1 C | 1-1 | 5-60 | Descrição do evento |
-| D11 | dhRecbto | E D0 | 1 D | 1-1 |  | Data de autorização do evento. Formato: “AAAA-MM- DDThh:mm:ssTZD” (UTC - Universal Coordinated Time). |
-| D12 | nProt | E D0 | 1 N | 1-1 | 15 | Número de protocolo do evento |
+| D02 | versao | A D01 | N | 1-1 | 2v2 | Versão do leiaute |
+| D03 | cOrgao | E D01 | N | 1-1 | 2 | Código do órgão de recepção do Evento. O código 91 para identificar o Ambiente Nacional. |
+| D04 | CNPJ | CE C01 | N | 1-1 | 14 | CNPJ do Emitente |
+| D05 | CPF | CE C01 | N | 1-1 | 11 | CPF do Emitente |
+| D06 | chNFe | E D01 | N | 1-1 | 44 | Chave de acesso da NF-e |
+| D07 | dhEvento | E D01 | D | 1-1 |  | Data e hora do evento no formato AAAA-MM- DDThh:mm:ssTZD (UTC - Universal Coordinated Time) |
+| D08 | tpEvento | E D01 | N | 1-1 | 6 | Código do evento |
+| D09 | nSeqEvento | E D01 | N | 1-1 | 1-2 | Número sequencial do evento |
+| D10 | xEvento | E D01 | C | 1-1 | 5-60 | Descrição do evento |
+| D11 | dhRecbto | E D01 | D | 1-1 |  | Data de autorização do evento. Formato: “AAAA-MM- DDThh:mm:ssTZD” (UTC - Universal Coordinated Time). |
+| D12 | nProt | E D01 | N | 1-1 | 15 | Número de protocolo do evento |
 
-3.11.3.  Visão Geral do Modelo de Distribuição
+3.11.3. Visão Geral do Modelo de Distribuição
 
 O modelo de distribuição de documentos é baseado na geração de um número sequencial único (NSU) para cada CNPJ ou CPF. O fluxo abaixo exemplifica a geração do NSU para o emitente e destinatário da NF-e:
 
-| Emite NF-e Consulta NFeDistribuicaoDFe Gerar evento de emitente Consulta NFeDistribuicaoDFe | AmbienteNacional Gera NSU para o destinatário com o resumo da NF-e Gera NSU para o emitente com o evento do destinatário Gera NSU para o destinatário com a NF-e Gera NSU para o destinatário com o evento do emitente Evento do fisco gera NSU para emitente e destinatário | Consulta NFeDistribuicaoDFe Gera evento de destinatário (Manifestação) Consulta NFeDistribuicaoDFe Consulta NFeDistribuicaoDFe Consulta NFeDistribuicaoDFe |
+| Emite NF-e Consulta NFeDistribuicaoDFe Gerar evento de emitente Consulta NFeDistribuicaoDFe | AmbienteNacional Gera NSU para o destinatário com o resumo da NF-e Gera NSU para o emitente com o evento do destinatário Gera NSU para o destinatário com a NF-e Gera NSU para o destinatário com o evento do emitente Evento do fisco gera NSU para emitente e destinatário | Consulta NFeDistribuicaoDFe Consulta NFeDistribuicaoDFe Consulta NFeDistribuicaoDFe Consulta NFeDistribuicaoDFe |
 | --- | --- | --- |
 
-| Gera evento de destinatário Manifestação) |  |
+<!-- figura 3538a634a64a -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Fluxo: Geração de NSU e consulta NFeDistribuicaoDFe
+>
+> Três raias: **Emitente**, **Ambiente Nacional**, **Destinatário**.
+>
+> 1. Emitente: Emite NF-e → Ambiente Nacional: "NF-e"
+> 2. Ambiente Nacional: gera NSU para o destinatário com o **resumo da NF-e** → 3: "Resumo NF-e – NSU 1"
+> 3. Destinatário: Consulta NFeDistribuicaoDFe
+> 4. Destinatário: gera evento de destinatário (Manifestação) → 5: "Evento Destinatário"
+> 5. Ambiente Nacional: gera NSU para o **emitente** com o **evento do destinatário** → 7: "Evento Destinatário – NSU 1"
+> 6. Ambiente Nacional: gera NSU para o **destinatário** com a **NF-e** → 8: "NF-e – NSU 2"
+> 7. Emitente: Consulta NFeDistribuicaoDFe
+> 8. Destinatário: Consulta NFeDistribuicaoDFe
+> 9. Emitente: Gerar evento de emitente → 10: "Evento Emitente"
+> 10. Ambiente Nacional: gera NSU para o **destinatário** com o **evento do emitente** → 11: "Evento Emitente – NSU 3"
+> 11. Destinatário: Consulta NFeDistribuicaoDFe
+> 12. Ambiente Nacional: **Evento do fisco** gera NSU para **emitente** e **destinatário** → 13 da esquerda: "Evento Fisco – NSU 2"; → 13 da direita: "Evento Fisco – NSU 4"
+> 13. Emitente e destinatário: Consulta NFeDistribuicaoDFe
+
+| Gera evento de destinatário (Manifestação) |  |
 | --- | --- |
 
 A consulta no Web Service NFeDistribuicaoDFe poderá ser realizada a qualquer instante pela empresa ou pessoa física. O Ambiente Nacional disponibilizará para consulta os documentos de interesse de cada ator. Seguem os passos do fluxo exemplificado.
@@ -530,16 +565,12 @@ O fluxo exemplificado resulta nos seguintes NSU para emitente e destinatário:
 | 1 | Evento do Destinatário |
 | 2 | Evento do Fisco |
 
-2 Evento do Fisco
-
 | NSU Destinatário | Documento |
 | --- | --- |
 | 1 | Resumo da NF-e |
 | 2 | NF-e |
 | 3 | Evento do Emitente |
 | 4 | Evento do Fisco |
-
-4 Evento do Fisco
 
 Este modelo permitirá ao emitente a consulta dos eventos manifestados pelos destinatários de suas NF-e. Também será disponibilizado para o destinatário da NF-e qualquer evento gerado pelo emitente. Além disso, os eventos gerados pelo fisco serão disponibilizados tanto para o emitente quanto para o destinatário da NF-e.
 
@@ -574,7 +605,7 @@ O campo xMotivo traz a seguinte descrição para ajudar o usuário a entender o 
 
 2) Usuário não está consultando os NSU de forma sequencial:
 
-O usuário deve sempre realizar a consulta baseada no ultNsu retornado na consulta anterior, ou seja,  deve usar os valores do ultNSU retornados pelo serviço nas chamadas subsequentes. O valor do ultNSU corresponde ao ponto de onde a leitura dos blocos de documentos deve continuar. Quando ultNSU for igual ao valor do maxNSU retornado pelo serviço, quer dizer que não existem mais documentos para serem recuperados. Neste caso, para não haver bloqueio por uso indevido, deve-se aguardar 1 hora para realização de novas consultas. Se consultar fora da sequência, poderá ser bloqueado. Decorrido o intervalo de tempo, o desbloqueio será automático.
+O usuário deve sempre realizar a consulta baseada no ultNsu retornado na consulta anterior, ou seja, deve usar os valores do ultNSU retornados pelo serviço nas chamadas subsequentes. O valor do ultNSU corresponde ao ponto de onde a leitura dos blocos de documentos deve continuar. Quando ultNSU for igual ao valor do maxNSU retornado pelo serviço, quer dizer que não existem mais documentos para serem recuperados. Neste caso, para não haver bloqueio por uso indevido, deve-se aguardar 1 hora para realização de novas consultas. Se consultar fora da sequência, poderá ser bloqueado. Decorrido o intervalo de tempo, o desbloqueio será automático.
 
 O campo xMotivo traz a seguinte mensagem: “Rejeicao: Consumo Indevido. Deve ser utilizado o ultNSU nas solicitacoes subsequentes. Tente apos 1 hora”
 

@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2025_001_RTC_v1.14b
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2025_001_RTC_v1.14b.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2025_001_RTC_v1.14b.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2025.001 – Reforma Tributária do Consumo
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2025.001 – Reforma Tributária do Consumo
 
 Versão 1.14b de 01 de maio de 2026
 
@@ -63,9 +63,11 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 Histórico de Alterações / Cronograma
 
+Versão Histórico de atualizações Implantação Homologação
+
 Implantação
 
-Versão Histórico de atualizações Implantação Homologação
+Produção
 
 | 1.00 |  |  Previsão das informações do IBS/CBS no CTe |  |  |
 | --- | --- | --- | --- | --- |
@@ -142,7 +144,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 |  |  | aos cClassTrib associados ao DFe |  |  |  |
 |  |  |  Criação do indicador de doação e do grupo de Estorno de crédito vinculado |  |  |  |
 |  |  | a um novo indicador na tabela cClassTrib para esta finalidade |  |  |  |
-| 1.11a |  Correção na regra de validação do CBS, permitindo alíquota zero para a CBS em operações específicas dentro de áreas incentivadas.  Ajuste na explicação da regra de valor do tributo negativo |  Correção na regra de validação do CBS, permitindo alíquota zero para a CBS |  |  |  |
+| 1.11a |  |  Correção na regra de validação do CBS, permitindo alíquota zero para a CBS |  |  |  |
 |  |  | em operações específicas dentro de áreas incentivadas. |  |  |  |
 |  |  |  Ajuste na explicação da regra de valor do tributo negativo |  |  |  |
 
@@ -241,7 +243,7 @@ CTe OS.
 
 | # | Campo | Ele | Pai |  | Tipo |  | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| # | IBSCBS | G | imp | imp |  | - | 0-1 | - | Grupo de informações da Tributação IBS/CBS |  |  |
+| # | IBSCBS | G |  | imp |  | - | 0-1 | - | Grupo de informações da Tributação IBS/CBS |  |  |
 | 1 CST E IBSCBS N 1-1 3 Código da Situação Tributária do IBS/CBS |  |  |  |  |  |  |  |  |  |  |  |
 | 2 cClassTrib E IBSCBS N 1-1 6 Código da Classificação Tributária do IBS/CBS |  |  |  |  |  |  |  |  |  |  |  |
 | 3 indDoacao E IBSCBS N 0-1 1 Informar quando doação |  |  |  |  |  |  |  |  |  |  |  |
@@ -366,7 +368,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 |  | # |  |  | Regra de Validação |  |  | Aplic. |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 001 | 001 |  |  | Não informado grupo de imposto IBS e CBS (grupo: |  | Futura | Futura |  | 310 | 310 |  | Rej. | Rej. |  | Rejeição: IBS / CBS não informado | Rejeição: IBS / CBS não informado |  |
+|  | 001 |  |  | Não informado grupo de imposto IBS e CBS (grupo: |  |  | Futura |  |  | 310 |  |  | Rej. |  |  | Rejeição: IBS / CBS não informado |  |
 |  |  |  |  | imp/IBSCBS) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | Exceção: Se o CRT informado pelo emitente for 1- |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | Simples Nacional, 2- Simples Nacional, excesso |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -375,16 +377,16 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 |  |  |  |  | IMPORTANTE: Esta regra passou para implementação |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | futura, no entanto se o grupo for informado, todas as |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | regras de validação serão aplicadas |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 002 Se CST do IBS/CBS for informado, este deve existir na Obrig. 311 Rej. Rejeição: CST informado inexistente tabela de Código de Situação Tributária (tag: IBSCBS/CST) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 003 Se cClassTrib for informado, este deve existir na tabela Obrig. 312 Rej. Rejeição: Classificação Tributária informada de Classificação Tributária do IBS/CBS (tag: inexistente IBSCBS/cClassTrib) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 004 Verificar se o CST informado é compatível com o Obrig. 313 Rej. Rejeição: Classificação Tributária incompatível com cClassTrib o CST informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 004 Verificar se o cClassTrib informado (tag: Obrig. 388 Rej. Rejeição: Classificação Tributária do IBS/CBS não a IBSCBS/cClassTrib) possui indicador que não permite permitida neste modelo de DFe. ser informado nesse modelo de DFe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 005 Se o CST informado possuir indicador que VEDA Obrig 314 Rej. Rejeição: Grupo IBS/CBS não deve ser preenchido preenchimento do grupo de informações específicas do para o CST informado IBS/CBS, este grupo NÂO DEVE estar informado (grupo: gIBSCBS) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 006 Se o CST informado possuir indicador que EXIGE Obrig 315 Rej. Rejeição: Grupo IBS/CBS deve ser preenchido para o preenchimento do grupo de informações específicas do CST informado IBS/CBS, este grupo DEVE estar informado (grupo: gIBSCBS) Exceção: Se o CRT informado pelo emitente for 1- Simples Nacional, 2- Simples Nacional, excesso sublimite de receita bruta ou 4 -MEI, o grupo gIBSCBS NÃO será exigido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 007 Se informado grupo IBS de competência das Unidades Obrig. 316 Rej. Rejeição: Alíquota do IBS da UF inválida Federadas (gIBSUF): A alíquota de IBS da UF (pIBSUF) deverá ser:  0,1% para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  0.05% para documento com data de emissão no ano de 2027 e 2028. (Art. 344 da LC 214/25)  Alíquota de referência ou específica da UF a ser publicada para anos posteriores a 2028. Exceção: Se o cClassTrib possuir indicador de tributação regular o pIBSUF deve ser igual a zero |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 009 Se CST informado possuir indicador que EXIGE Obrig. 366 Rej. Rejeição: CST informado ou compras governamentais informação de redução de alíquota para o IBS Estadual obriga informação de redução de alíquota estadual ou informado grupo de compra governamental, o grupo gRed DEVE estar informado Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui indicador que não permite a informação do IBS/CBS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 009 Se informado grupo de Redução de Alíquota para IBS Obrig. 389 Rej. Rejeição: Percentual de redução de alíquota da UF a Estadual (gIBSUF/gRed): não é válido para este cClassTrib Verificar se percentual de Redução de Alíquota (pRedAliq) é válido para o cClassTrib informado (gIBSCBS/cClassTrib) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 009 Se informado grupo de Redução de Alíquota para IBS Obrig. 390 Rej. Rejeição: Valor da Alíquota Efetiva do IBS da UF b Estadual (gIBSUF/gRed), a Alíquota Efetiva (tag: calculado incorretamente pAliqEfet) deve ser o resultado de: Se NÃO houver compra governamental (grupo gCompraGov não informado): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 002 Se CST do IBS/CBS for informado, este deve existir na tabela de Código de Situação Tributária (tag: IBSCBS/CST) Obrig. 311 Rej. Rejeição: CST informado inexistente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 003 Se cClassTrib for informado, este deve existir na tabela de Classificação Tributária do IBS/CBS (tag: IBSCBS/cClassTrib) Obrig. 312 Rej. Rejeição: Classificação Tributária informada inexistente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 004 Verificar se o CST informado é compatível com o cClassTrib Obrig. 313 Rej. Rejeição: Classificação Tributária incompatível com o CST informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 004 a Verificar se o cClassTrib informado (tag: IBSCBS/cClassTrib) possui indicador que não permite ser informado nesse modelo de DFe Obrig. 388 Rej. Rejeição: Classificação Tributária do IBS/CBS não permitida neste modelo de DFe. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 005 Se o CST informado possuir indicador que VEDA preenchimento do grupo de informações específicas do IBS/CBS, este grupo NÂO DEVE estar informado (grupo: gIBSCBS) Obrig 314 Rej. Rejeição: Grupo IBS/CBS não deve ser preenchido para o CST informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 006 Se o CST informado possuir indicador que EXIGE preenchimento do grupo de informações específicas do IBS/CBS, este grupo DEVE estar informado (grupo: gIBSCBS) Exceção: Se o CRT informado pelo emitente for 1- Simples Nacional, 2- Simples Nacional, excesso sublimite de receita bruta ou 4 -MEI, o grupo gIBSCBS NÃO será exigido Obrig 315 Rej. Rejeição: Grupo IBS/CBS deve ser preenchido para o CST informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 007 Se informado grupo IBS de competência das Unidades Federadas (gIBSUF): A alíquota de IBS da UF (pIBSUF) deverá ser:  0,1% para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  0.05% para documento com data de emissão no ano de 2027 e 2028. (Art. 344 da LC 214/25)  Alíquota de referência ou específica da UF a ser publicada para anos posteriores a 2028. Exceção: Se o cClassTrib possuir indicador de tributação regular o pIBSUF deve ser igual a zero Obrig. 316 Rej. Rejeição: Alíquota do IBS da UF inválida |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 009 Se CST informado possuir indicador que EXIGE informação de redução de alíquota para o IBS Estadual ou informado grupo de compra governamental, o grupo gRed DEVE estar informado Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui indicador que não permite a informação do IBS/CBS Obrig. 366 Rej. Rejeição: CST informado ou compras governamentais obriga informação de redução de alíquota estadual |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 009 a Se informado grupo de Redução de Alíquota para IBS Estadual (gIBSUF/gRed): Verificar se percentual de Redução de Alíquota (pRedAliq) é válido para o cClassTrib informado (gIBSCBS/cClassTrib) Obrig. 389 Rej. Rejeição: Percentual de redução de alíquota da UF não é válido para este cClassTrib |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 009 b Se informado grupo de Redução de Alíquota para IBS Estadual (gIBSUF/gRed), a Alíquota Efetiva (tag: pAliqEfet) deve ser o resultado de: Se NÃO houver compra governamental (grupo gCompraGov não informado): Obrig. 390 Rej. Rejeição: Valor da Alíquota Efetiva do IBS da UF calculado incorretamente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 9 / 21
 
@@ -393,37 +395,37 @@ Página 9 / 21
 
 Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo NT 2025.001 v1.14 b
 
-pAliqEfet = pIBSUF × (1 - pRedAliq /100).  Se houver compra governamental (grupo gCompraGov informado): pAliqEfet = pIBSUF × (1 - pRedAliq /100) × (1 - pRedutor/100). Observação: pRedutor é obtido no grupo gCompraGov  Exemplo: Redução de 40% na alíquota: Alíquota vigente (A): 10% Redução na alíquota (R): 40% Redutor de compras governamentais (RG): 5% Alíquota Efetiva (E): E = A × (1 – R/100) × (1 – RG/100) = 5,7. 010 Se CST informado possuir indicador que VEDA a informação de redução de alíquota para o IBS Estadual, o grupo gRed NÃO DEVE estar informado  Exceção: Se Percentual de redução de alíquota em compra governamental (tag:gCompraGov/pRedutor) informado, este grupo é exigido e pRed deve ser igual a 0.
+pAliqEfet = pIBSUF × (1 - pRedAliq /100). Se houver compra governamental (grupo gCompraGov informado): pAliqEfet = pIBSUF × (1 - pRedAliq /100) × (1 - pRedutor/100). Observação: pRedutor é obtido no grupo gCompraGov Exemplo: Redução de 40% na alíquota: Alíquota vigente (A): 10% Redução na alíquota (R): 40% Redutor de compras governamentais (RG): 5% Alíquota Efetiva (E): E = A × (1 – R/100) × (1 – RG/100) = 5,7. 010 Se CST informado possuir indicador que VEDA a informação de redução de alíquota para o IBS Estadual, o grupo gRed NÃO DEVE estar informado Exceção: Se Percentual de redução de alíquota em compra governamental (tag:gCompraGov/pRedutor) informado, este grupo é exigido e pRed deve ser igual a 0.
 
 Obrig. 367 Rej. Rejeição: CST informado não permite informação de redução de alíquota estadual
 
-Obrig. 319 Rej. Rejeição: CST informado obriga informação de diferimento Estadual
-
 011 Se CST informado possuir indicador que EXIGE informação de Diferimento para o IBS Estadual, o grupo gDif DEVE estar informado
 
-Obrig. 368 Rej. Rejeição: CST informado não permite informação de diferimento Estadual
+Obrig. 319 Rej. Rejeição: CST informado obriga informação de diferimento Estadual
 
 012 Se CST informado possuir indicador que VEDA informação de Diferimento para o IBS Estadual, o grupo gDif NÃO DEVE estar informado
 
-Obrig. 320 Rej. Rejeição: Valor do Diferimento da UF difere do calculado
+Obrig. 368 Rej. Rejeição: CST informado não permite informação de diferimento Estadual
 
-013 Se informado grupo do Diferimento (gIBSUF/gDif): O valor do Diferimento (vDif) deverá ser resultante de: vDif = vBC x (pIBSUF/100) x (pDif/100)  Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
+013 Se informado grupo do Diferimento (gIBSUF/gDif): O valor do Diferimento (vDif) deverá ser resultante de: vDif = vBC x (pIBSUF/100) x (pDif/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
+
+Obrig. 320 Rej. Rejeição: Valor do Diferimento da UF difere do calculado
 
 013 a
 
+Se informado grupo IBS de competência das Unidades Federadas (gIBSUF): O valor resultante da soma do diferimento (vDif) e Devolução (DevTrib) QUANDO INFORMADOS, NÃO pode ser superior a vBC x (pIBSUF/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
+
 Obrig. 395 Rej. Rejeição: Valor do IBS UF não pode resultar negativo
 
-Se informado grupo IBS de competência das Unidades Federadas (gIBSUF): O valor resultante da soma do diferimento (vDif) e Devolução (DevTrib) QUANDO INFORMADOS, NÃO pode ser superior a vBC x (pIBSUF/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
+014 Se informado grupo IBS de competência das Unidades Federadas (gIBSUF): O valor do IBS (vIBSUF) deverá ser resultante de: vIBSUF = vBC x (pIBSUF/100) – vDif - vDevTrib Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
 
 Obrig. 318 Rej. Rejeição: Valor do IBS UF difere do calculado
 
-014 Se informado grupo IBS de competência das Unidades Federadas (gIBSUF): O valor do IBS (vIBSUF) deverá ser resultante de: vIBSUF = vBC x (pIBSUF/100) – vDif - vDevTrib  Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
+015 Se informado grupo IBS de competência dos Municípios (gIBSMun): A alíquota de IBS Municipal deverá ser:
 
 Obrig. 321 Rej. Rejeição: Alíquota do IBS do Município inválida
 
-015 Se informado grupo IBS de competência dos Municípios (gIBSMun): A alíquota de IBS Municipal deverá ser:
-
- 0% para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  0.05% para documento com data de emissão no ano de 2027 e 2028. (Art. 344 da LC 214/25)  Alíquota de referência ou específica do Município a ser publicada para anos posteriores a 2028  Exceção: Se o cClassTrib possuir indicador de tributação regular o pIBSMun deve ser igual a zero
+ 0% para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  0.05% para documento com data de emissão no ano de 2027 e 2028. (Art. 344 da LC 214/25)  Alíquota de referência ou específica do Município a ser publicada para anos posteriores a 2028 Exceção: Se o cClassTrib possuir indicador de tributação regular o pIBSMun deve ser igual a zero
 
 Página 10 / 21
 
@@ -432,41 +434,41 @@ Página 10 / 21
 
 Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo NT 2025.001 v1.14 b
 
-Obrig. 369 Rej. Rejeição: CST informado ou compras governamentais obriga informação de redução de alíquota municipal
+017 Se CST informado possuir indicador que EXIGE informação de redução de alíquota para o IBS Municipal ou informado grupo de compra governamental, o grupo gRed DEVE estar informado Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui indicador que não permite a informação do IBS/CBS
 
-017 Se CST informado possuir indicador que EXIGE informação de redução de alíquota para o IBS Municipal ou informado grupo de compra governamental, o grupo gRed DEVE estar informado  Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui indicador que não permite a informação do IBS/CBS
+Obrig. 369 Rej. Rejeição: CST informado ou compras governamentais obriga informação de redução de alíquota municipal
 
 017 a
 
-Obrig. 391 Rej. Rejeição: Percentual de redução de alíquota do Município não é válido para este cClassTrib
-
 Se informado grupo de Redução de Alíquota para IBS Municipal (gIBSMun/gRed): Verificar se percentual de Redução de Alíquota (pRedAliq) é válido para o cClassTrib informado (gIBSCBS/cClassTrib)
+
+Obrig. 391 Rej. Rejeição: Percentual de redução de alíquota do Município não é válido para este cClassTrib
 
 017 b
 
+Se informado grupo de Redução de Alíquota para IBS Municipal (gIBSMun/gRed), a Alíquota Efetiva (tag: pAliqEfet) deve ser o resultado de: Se NÃO houver compra governamental (grupo gCompraGov não informado): pAliqEfet = pIBSMun × (1 - pRedAliq /100). Se houver compra governamental (grupo gCompraGov informado): pAliqEfet = pIBSMun × (1 - pRedAliq /100) × (1 - pRedutor/100). Observação: pRedutor é obtido no grupo gCompraGov Exemplo: Redução de 40% na alíquota: Alíquota vigente (A): 10% Redução na alíquota (R): 40% Redutor de compras governamentais (RG): 5% Alíquota Efetiva (E): E = A × (1 – R/100) × (1 – RG/100) = 5,7.
+
 Obrig. 392 Rej. Rejeição: Valor da Alíquota Efetiva do IBS do Município calculado incorretamente
 
-Se informado grupo de Redução de Alíquota para IBS Municipal (gIBSMun/gRed), a Alíquota Efetiva (tag: pAliqEfet) deve ser o resultado de:  Se NÃO houver compra governamental (grupo gCompraGov não informado): pAliqEfet = pIBSMun × (1 - pRedAliq /100).  Se houver compra governamental (grupo gCompraGov informado): pAliqEfet = pIBSMun × (1 - pRedAliq /100) × (1 - pRedutor/100).  Observação: pRedutor é obtido no grupo gCompraGov  Exemplo: Redução de 40% na alíquota: Alíquota vigente (A): 10% Redução na alíquota (R): 40% Redutor de compras governamentais (RG): 5% Alíquota Efetiva (E): E = A × (1 – R/100) × (1 – RG/100) = 5,7.
+018 Se CST informado possuir indicador que VEDA a informação de redução de alíquota para o IBS Municipal, o grupo gRed NÃO DEVE estar informado Exceção: Se Percentual de redução de alíquota em compra governamental (tag:gCompraGov/pRedutor) informado, este grupo é exigido e pRed deve ser igual a 0.
 
 Obrig. 381 Rej. Rejeição: CST informado não permite informação de redução de alíquota municipal
 
-018 Se CST informado possuir indicador que VEDA a informação de redução de alíquota para o IBS Municipal, o grupo gRed NÃO DEVE estar informado  Exceção: Se Percentual de redução de alíquota em compra governamental (tag:gCompraGov/pRedutor) informado, este grupo é exigido e pRed deve ser igual a 0.
+019 Se CST informado possuir indicador que EXIGE informação de Diferimento para o IBS Municipal, o grupo gDif DEVE estar informado
 
 Obrig. 324 Rej. Rejeição: CST informado obriga informação de diferimento Municipal
 
-019 Se CST informado possuir indicador que EXIGE informação de Diferimento para o IBS Municipal, o grupo gDif DEVE estar informado
+020 Se CST informado possuir indicador que VEDA informação de Diferimento para o IBS Municipal, o grupo gDif NÃO DEVE estar informado
 
 Obrig. 382 Rej. Rejeição: CST informado não permite informação de diferimento Municipal
 
-020 Se CST informado possuir indicador que VEDA informação de Diferimento para o IBS Municipal, o grupo gDif NÃO DEVE estar informado
+021 Se informado grupo do Diferimento (gIBSMun/gDif): O valor do Diferimento (vDif) deverá ser resultante de vDif = vBC x (pIBSMun/100) x (pDif/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
 
 Obrig. 325 Rej. Rejeição: Valor do Diferimento do Município difere do calculado
 
-021 Se informado grupo do Diferimento (gIBSMun/gDif): O valor do Diferimento (vDif) deverá ser resultante de vDif = vBC x (pIBSMun/100) x (pDif/100)  Observação: Aceitar uma tolerância de 0,01 a mais ou a menos  Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
+022 Se informado grupo IBS de competência dos Municípios (gIBSMun): O valor do IBS (vIBSMun) deverá ser resultante de: vIBSMun = vBC x (pIBSMun/100) – vDif - vDevTrib Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
 
 Obrig. 323 Rej. Rejeição: Valor do IBS Municipal difere do calculado
-
-022 Se informado grupo IBS de competência dos Municípios (gIBSMun): O valor do IBS (vIBSMun) deverá ser resultante de: vIBSMun = vBC x (pIBSMun/100) – vDif - vDevTrib  Observação: Aceitar uma tolerância de 0,01 a mais ou a menos  Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
 
 Página 11 / 21
 
@@ -477,21 +479,21 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 022 a
 
+Se informado grupo IBS de competência dos Municípios (gIBSMun): O valor resultante da soma do diferimento (vDif) e Devolução (DevTrib) QUANDO INFORMADOS, NÃO pode ser superior a vBC x (pIBSMun/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
+
 Obrig. 396 Rej. Rejeição: Valor do IBS Municipal não pode resultar negativo
-
-Se informado grupo IBS de competência dos Municípios (gIBSMun):  O valor resultante da soma do diferimento (vDif) e Devolução (DevTrib) QUANDO INFORMADOS, NÃO pode ser superior a vBC x (pIBSMun/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
-
-Obrig. 317 Rej. Rejeição: Total de IBS difere do calculado
 
 022 b
 
 Se informados grupos IBS de competência dos Estados (gIBSUF) e Municípios (gIBSMun): O valor do total de IBS (vIBS) deverá ser a soma do vIBSUF e do vIBSMUn vIBS = vIBSUF + vIBSMun
 
-Obrig. 326 Rej. Rejeição: Alíquota da CBS inválida
+Obrig. 317 Rej. Rejeição: Total de IBS difere do calculado
 
 023 Se informado grupo CBS (gCBS): A alíquota de CBS deverá ser:
 
- 0,90 % para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  Alíquota de referência a ser publicada para anos posteriores a 2026  Exceção: Se o cClassTrib possuir indicador de tributação regular o pCBS deve ser igual a zero Exceção 2: A Alíquota da CBS (tag: pCBS) pode ser igual a zero quando a condição abaixo for atendida:  CTe ou CTeOS (Não se aplica a CTe Simplificado)  Município do Emitente, Início e Fim da Prestação do Serviço de transporte devem estar na mesma área incentivada (ou seja, dentro da ZFM, na mesma ALC), conforme relação abaixo: - ZFM: AC-Acre, AM-Amazonas, RO-Rondônia, RR-Roraima, AP-Amapá (só para municípios 1600303-Macapá e 1600600-Santana);  - ALC: conforme tabela abaixo:
+Obrig. 326 Rej. Rejeição: Alíquota da CBS inválida
+
+ 0,90 % para documento com data de emissão no ano de 2026. (Art. 343 da LC 214/25)  Alíquota de referência a ser publicada para anos posteriores a 2026 Exceção: Se o cClassTrib possuir indicador de tributação regular o pCBS deve ser igual a zero Exceção 2: A Alíquota da CBS (tag: pCBS) pode ser igual a zero quando a condição abaixo for atendida: CTe ou CTeOS (Não se aplica a CTe Simplificado) Município do Emitente, Início e Fim da Prestação do Serviço de transporte devem estar na mesma área incentivada (ou seja, dentro da ZFM, na mesma ALC), conforme relação abaixo: - ZFM: AC-Acre, AM-Amazonas, RO-Rondônia, RR-Roraima, AP-Amapá (só para municípios 1600303-Macapá e 1600600-Santana); - ALC: conforme tabela abaixo:
 
 | Município Início | Município Fim |
 | --- | --- |
@@ -512,7 +514,7 @@ Obrig. 326 Rej. Rejeição: Alíquota da CBS inválida
 | 1200252-Epitaciolândia | 1200252-Epitaciolândia |
 | 1200203-Cruzeiro do Sul | 1200203-Cruzeiro do Sul |
 
-1200203-Cruzeiro do Sul 1200203-Cruzeiro do Sul  O Município do Emitente tem que estar também em uma área incentivada. Observação: As cores definem quais municípios são da mesma área incentivada, e isto será observado na regra de validação
+O Município do Emitente tem que estar também em uma área incentivada. Observação: As cores definem quais municípios são da mesma área incentivada, e isto será observado na regra de validação
 
 Página 12 / 21
 
@@ -521,43 +523,43 @@ Página 12 / 21
 
 Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo NT 2025.001 v1.14 b
 
-Obrig. 383 Rej. Rejeição: CST informado ou compras governamentais obriga informação de redução de alíquota do CBS
+024 Se CST informado possuir indicador que EXIGE informação de redução de alíquota para o CBS ou informado grupo de compra governamental, o grupo gRed DEVE estar informado Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui indicador que não permite a informação do IBS/CBS
 
-024 Se CST informado possuir indicador que EXIGE informação de redução de alíquota para o CBS ou informado grupo de compra governamental, o grupo gRed DEVE estar informado  Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui indicador que não permite a informação do IBS/CBS
+Obrig. 383 Rej. Rejeição: CST informado ou compras governamentais obriga informação de redução de alíquota do CBS
 
 024 a
 
-Obrig. 393 Rej. Rejeição: Percentual de redução de alíquota da CBS não é válido para este cClassTrib
+Se informado grupo de Redução de Alíquota para CBS (gCBS/gRed): Verificar se percentual de Redução de Alíquota (pRedAliq) é válido para o cClassTrib informado (gIBSCBS/cClassTrib)
 
-Se informado grupo de Redução de Alíquota para CBS (gCBS/gRed):  Verificar se percentual de Redução de Alíquota (pRedAliq) é válido para o cClassTrib informado (gIBSCBS/cClassTrib)
+Obrig. 393 Rej. Rejeição: Percentual de redução de alíquota da CBS não é válido para este cClassTrib
 
 024 b
 
+Se informado grupo de Redução de Alíquota para CBS (gCBS/gRed), a Alíquota Efetiva (tag: pAliqEfet) deve ser o resultado de: Se NÃO houver compra governamental (grupo gCompraGov não informado): pAliqEfet = pCBS × (1 - pRedAliq /100). Se houver compra governamental (grupo gCompraGov informado): pAliqEfet = pCBS × (1 - pRedAliq /100) × (1 - pRedutor/100). Observação: pRedutor é obtido no grupo gCompraGov Exemplo: Redução de 40% na alíquota: Alíquota vigente (A): 10% Redução na alíquota (R): 40% Redutor de compras governamentais (RG): 5% Alíquota Efetiva (E): E = A * (1 - R) * (1- RG) E = 10 * (1 - 0,4) *(1-0,05) = 5,7
+
 Obrig. 394 Rej. Rejeição: Valor da Alíquota Efetiva da CBS calculado incorretamente
 
-Se informado grupo de Redução de Alíquota para CBS (gCBS/gRed), a Alíquota Efetiva (tag: pAliqEfet) deve ser o resultado de: Se NÃO houver compra governamental (grupo gCompraGov não informado): pAliqEfet = pCBS × (1 - pRedAliq /100).  Se houver compra governamental (grupo gCompraGov informado): pAliqEfet = pCBS × (1 - pRedAliq /100) × (1 - pRedutor/100).  Observação: pRedutor é obtido no grupo gCompraGov  Exemplo: Redução de 40% na alíquota: Alíquota vigente (A): 10% Redução na alíquota (R): 40% Redutor de compras governamentais (RG): 5% Alíquota Efetiva (E): E = A * (1 - R) * (1- RG) E = 10 * (1 - 0,4) *(1-0,05) = 5,7
+025 Se CST informado possuir indicador que VEDA a informação de redução de alíquota para o CBS, o grupo gRed NÃO DEVE estar informado Exceção: Se Percentual de redução de alíquota em compra governamental (tag:gCompraGov/pRedutor) informado, este grupo é exigido e pRed deve ser igual a 0.
 
 Obrig. 384 Rej. Rejeição: CST informado não permite informação de redução de alíquota do CBS
 
-025 Se CST informado possuir indicador que VEDA a informação de redução de alíquota para o CBS, o grupo gRed NÃO DEVE estar informado  Exceção: Se Percentual de redução de alíquota em compra governamental (tag:gCompraGov/pRedutor) informado, este grupo é exigido e pRed deve ser igual a 0.
+026 Se CST informado possuir indicador que EXIGE informação de Diferimento para o CBS, o grupo gDif DEVE estar informado
 
 Obrig. 328 Rej. Rejeição: CST informado obriga informação de diferimento do CBS
 
-026 Se CST informado possuir indicador que EXIGE informação de Diferimento para o CBS, o grupo gDif DEVE estar informado
+027 Se CST informado possuir indicador que VEDA informação de Diferimento para o CBS, o grupo gDif NÃO DEVE estar informado
 
 Obrig. 385 Rej. Rejeição: CST informado não permite informação de diferimento do CBS
 
-027 Se CST informado possuir indicador que VEDA informação de Diferimento para o CBS, o grupo gDif NÃO DEVE estar informado
+028 Se informado grupo do Diferimento (gCBS/gDif): O valor do Diferimento (vDif) deverá ser resultante de: vDif = vBC x (pCBS/100) x (pDif/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
 
 Obrig. 329 Rej. Rejeição: Valor do Diferimento do CBS difere do calculado
 
-028 Se informado grupo do Diferimento (gCBS/gDif): O valor do Diferimento (vDif) deverá ser resultante de: vDif = vBC x (pCBS/100) x (pDif/100)  Observação: Aceitar uma tolerância de 0,01 a mais ou a menos  Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
-
-Obrig. 397 Rej. Rejeição: Valor do CBS não pode resultar negativo
-
 028 a
 
-Se informado grupo CBS (gCBS): O valor resultante da soma do diferimento (vDif) e Devolução (DevTrib) QUANDO INFORMADOS, NÃO pode ser superior a vBC x (pCBS/100)  Observação: Aceitar uma tolerância de 0,01 a mais ou a menos  Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
+Se informado grupo CBS (gCBS): O valor resultante da soma do diferimento (vDif) e Devolução (DevTrib) QUANDO INFORMADOS, NÃO pode ser superior a vBC x (pCBS/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet)
+
+Obrig. 397 Rej. Rejeição: Valor do CBS não pode resultar negativo
 
 Página 13 / 21
 
@@ -566,59 +568,59 @@ Página 13 / 21
 
 Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo NT 2025.001 v1.14 b
 
+029 Se informado grupo CBS (gCBS): O valor da CBS (vCBS) deverá ser resultante de: vCBS = vBC x (pCBS/100) – vDif – vDevTrib Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet).
+
 Obrig. 327 Rej. Rejeição: Valor do CBS difere do calculado
-
-029 Se informado grupo CBS (gCBS): O valor da CBS (vCBS) deverá ser resultante de: vCBS = vBC x (pCBS/100) – vDif – vDevTrib  Observação: Aceitar uma tolerância de 0,01 a mais ou a menos Observação 2: Em caso de preenchimento do grupo de redução (gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva (pAliqEfet).
-
-Obrig. 330 Rej. Rejeição: Classificação Tributária informada obriga informação da tributação regular
 
 030 Se cClassTrib informado possuir indicador que EXIGE informação de tributação regular, o grupo gTribRegular DEVE estar informado
 
-030 a
+Obrig. 330 Rej. Rejeição: Classificação Tributária informada obriga informação da tributação regular
 
-Obrig. 322 Rej. Rejeição: Classificação Tributária não permite informação da tributação regular
+030 a
 
 Se cClassTrib informado NÃO POSSUIR indicador de informação de tributação regular, o grupo gTribRegular NÃO DEVE estar informado
 
-Obrig. 331 Rej. Rejeição: CST informado no grupo de tributação regular inexistente
+Obrig. 322 Rej. Rejeição: Classificação Tributária não permite informação da tributação regular
 
 031 Se informado grupo da tributação regular (gTribRegular): O CST Regular informado no grupo gTribRegular deve existir na tabela de Código de Situação Tributária (gTribRegular/CSTReg)
 
-Obrig. 332 Rej. Rejeição: Classificação Tributária informada no grupo de tributação regular inexistente
+Obrig. 331 Rej. Rejeição: CST informado no grupo de tributação regular inexistente
 
 032 Se informado grupo da tributação regular (gTribRegular): O cClassTrib regular for informado, este deve existir na tabela de Classificação Tributária do IBS/CBS (tag: gTribRegular/cClassTribReg)
 
+Obrig. 332 Rej. Rejeição: Classificação Tributária informada no grupo de tributação regular inexistente
+
+033 Se informado grupo da tributação regular (gTribRegular): O valor do tributo regular de IBS dos Estados (vTribRegIBSUF) deverá ser resultante de: vTribRegIBSUF = vBC x (pAliqEfetRegIBSUF/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos
+
 Obrig. 333 Rej. Rejeição: Valor da tributação regular da UF difere do calculado
 
-033 Se informado grupo da tributação regular (gTribRegular): O valor do tributo regular de IBS dos Estados (vTribRegIBSUF) deverá ser resultante de: vTribRegIBSUF = vBC x (pAliqEfetRegIBSUF/100)  Observação: Aceitar uma tolerância de 0,01 a mais ou a menos
+034 Se informado grupo da tributação regular (gTribRegular): O valor do tributo regular de IBS dos Municípios (vTribRegIBSMun) deverá ser resultante de: vTribRegIBSMun = vBC x (pAliqEfetRegIBSMun/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos
 
 Obrig. 334 Rej. Rejeição: Valor da tributação regular do Município difere do calculado
 
-034 Se informado grupo da tributação regular (gTribRegular): O valor do tributo regular de IBS dos Municípios (vTribRegIBSMun) deverá ser resultante de: vTribRegIBSMun = vBC x (pAliqEfetRegIBSMun/100)  Observação: Aceitar uma tolerância de 0,01 a mais ou a menos
+035 Se informado grupo da tributação regular (gTribRegular): O valor do tributo regular de CBS (vTribRegCBS) deverá ser resultante de: vTribRegularCBS = vBC x (pAliqEfetRegCBS/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos
 
 Obrig. 335 Rej. Rejeição: Valor da tributação regular da CBS difere do calculado
 
-035 Se informado grupo da tributação regular (gTribRegular): O valor do tributo regular de CBS (vTribRegCBS) deverá ser resultante de: vTribRegularCBS = vBC x (pAliqEfetRegCBS/100) Observação: Aceitar uma tolerância de 0,01 a mais ou a menos
+049 Se grupo compra governamental (grupo: gCompraGov) estiver informado, o Grupo de informações da composição do valor do IBS e da CBS em compras governamentais (grupo: gTribCompraGov) DEVE ser informado. Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui indicador que não permite a informação do IBS/CBS
 
 Obrig. 398 Rej. Rejeição: Grupo de informações da composição do valor do IBS e da CBS em compras governamentais deve ser informado
 
-049 Se grupo compra governamental (grupo: gCompraGov) estiver informado, o Grupo de informações da composição do valor do IBS e da CBS em compras governamentais (grupo: gTribCompraGov) DEVE ser informado. Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui indicador que não permite a informação do IBS/CBS
+050 Se grupo compra governamental (grupo: gCompraGov) NÃO estiver informado, o Grupo de informações da composição do valor do IBS e da CBS em compras governamentais (grupo: gTribCompraGov) NÃO DEVE ser informado.
 
 Obrig. 399 Rej, Rejeição: Grupo de informações da composição do valor do IBS e da CBS em compras governamentais não deve ser informado
 
-050 Se grupo compra governamental (grupo: gCompraGov) NÃO estiver informado, o Grupo de informações da composição do valor do IBS e da CBS em compras governamentais (grupo: gTribCompraGov) NÃO DEVE ser informado.
+051 Verificar se a soma dos valores de IBS e CBS do grupo gTribCompraGov (vTribIBSUF + vTribIBSMun + vTribCBS) é diferente do resultado de gIBSUF/vIBSUF + gIBSMun/vIBSMun + gCBS/vCBS.
 
 Obrig. 400 Rej. Rejeição: Somas dos valores de IBS e CBS em compras governamentais divergente
 
-051 Verificar se a soma dos valores de IBS e CBS do grupo gTribCompraGov (vTribIBSUF + vTribIBSMun + vTribCBS) é diferente do resultado de gIBSUF/vIBSUF + gIBSMun/vIBSMun + gCBS/vCBS.
+052 Se o cClassTrib informado possuir indicador que VEDA preenchimento do grupo de informações do estorno de crédito (grupo:gEstornoCred)
 
 Obrig 303 Rej. Rejeição: Grupo Estorno de Crédito não deve ser preenchido para o cClassTrib informado
 
-052 Se o cClassTrib informado possuir indicador que VEDA preenchimento do grupo de informações do estorno de crédito (grupo:gEstornoCred)
+053 Se o cClassTrib informado possuir indicador que EXIGE preenchimento do grupo de informações do estorno de crédito (grupo:gEstornoCred)
 
 Obrig 304 Rej. Rejeição: Grupo Estorno de Crédito deve ser preenchido para o cClassTrib informado
-
-053 Se o cClassTrib informado possuir indicador que EXIGE preenchimento do grupo de informações do estorno de crédito (grupo:gEstornoCred)
 
 Página 14 / 21
 
@@ -629,9 +631,9 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 6 Criação do grupo de compras governamentais no grupo ide
 
-| # | Campo | Ele | Pai |  | Tipo | Tipo |  | Ocor. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai |  |  | Tipo |  | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| # | gCompraGov | G | ide | ide |  | - | - | 0-1 | - |  |
+| # | gCompraGov | G |  | ide |  |  | - | 0-1 | - |  |
 | tpEnteGov E gCompraGov N 1-1 1 Para administração pública direta e suas autarquias e fundações: 1=União 2=Estados 3=Distrito Federal 4=Municípios 5=Consórcio Público 6=Comitê Gestor do IBS |  |  |  |  |  |  |  |  |  |  |
 | pRedutor E gCompraGov N 1-1 3v2-4 Percentual de redução de alíquota em compra governamental Conforme LC 214/25: TÍTULO II DAS COMPRAS GOVERNAMENTAIS, Art. 472 |  |  |  |  |  |  |  |  |  |  |
 | tpOperGov E gCompraGov N 1-1 1 Tipo da operação com ente governamental: 1 – Fornecimento com pagamento posterior; 2 - Recebimento do pagamento com fornecimento já realizado; 3 – Fornecimento com pagamento já realizado; 4 – Recebimento do pagamento com fornecimento posterior; |  |  |  |  |  |  |  |  |  |  |
@@ -639,7 +641,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 |  | # |  |  | Regra de Validação |  |  | Aplic. |  | cStat |  |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 001 Se informado o grupo de informações de compra Obrig. 347 Rej. Rejeição: DFe de compra governamental e alíquota governamental (grupo:ide\gCompraGov) e tipo do Ente dos outros entes diferentes de zero. (gCompraGov\tpEntGov) diferente de 5 e 6, o DFe de compra governamental deve ter alíquota de outros entes igual a zero. De 2027 até 2032 Para compra da união (tag: tpEnteGov = 1):  Alíquota do IBS da UF (tag: pIBSUF) deve ser igual a zero.  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero. Para compra estadual (tag: tpEnteGov = 2):  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero. Para compra do DF (tag: tpEnteGov = 3)  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero. Para compra municipal (tag: tpEnte = 4)  Alíquota do IBS da UF (tag: pIBSUF) deve ser igual a zero. A partir de 2033: Para compra da união (tag: tpEnteGov = 1):  Alíquota do IBS da UF (tag: pIBSUF) deve ser igual a zero.  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero. Para compra estadual (tag: tpEnteGov = 2):  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero.  Alíquota do CBS (tag: pCBS) deve ser igual a zero. Para compra do DF (tag: tpEnteGov = 3)  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero.  Alíquota do CBS (tag: pCBS) deve ser igual a zero. Para compra municipal (tag: tpEnte = 4)  Alíquota do IBS da UF (tag: pIBSUF) deve ser igual a zero. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 001 Se informado o grupo de informações de compra governamental (grupo:ide\gCompraGov) e tipo do Ente (gCompraGov\tpEntGov) diferente de 5 e 6, o DFe de compra governamental deve ter alíquota de outros entes igual a zero. De 2027 até 2032 Para compra da união (tag: tpEnteGov = 1):  Alíquota do IBS da UF (tag: pIBSUF) deve ser igual a zero.  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero. Para compra estadual (tag: tpEnteGov = 2):  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero. Para compra do DF (tag: tpEnteGov = 3)  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero. Para compra municipal (tag: tpEnte = 4)  Alíquota do IBS da UF (tag: pIBSUF) deve ser igual a zero. A partir de 2033: Para compra da união (tag: tpEnteGov = 1):  Alíquota do IBS da UF (tag: pIBSUF) deve ser igual a zero.  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero. Para compra estadual (tag: tpEnteGov = 2):  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero.  Alíquota do CBS (tag: pCBS) deve ser igual a zero. Para compra do DF (tag: tpEnteGov = 3)  Alíquota do IBS do Município (tag: pIBSMun) deve ser igual a zero.  Alíquota do CBS (tag: pCBS) deve ser igual a zero. Para compra municipal (tag: tpEnte = 4)  Alíquota do IBS da UF (tag: pIBSUF) deve ser igual a zero. Obrig. 347 Rej. Rejeição: DFe de compra governamental e alíquota dos outros entes diferentes de zero. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 15 / 21
 
@@ -660,7 +662,7 @@ A chave de acesso do DFe anterior (refDFeAnt) NÃO DEVE ser informada
 
 Obrig 1005 Rej Rejeição: Deverá ser informada uma chave de acesso de DFe referenciado para tipo de operação de Recebimento do pagamento com fornecimento realizado em compras governamentais
 
-Deve ser informada UMA chave de acesso de DFe referenciado  Observação: Se forem informadas múltiplas chaves de acesso ou nenhuma chave causará essa rejeição
+Deve ser informada UMA chave de acesso de DFe referenciado Observação: Se forem informadas múltiplas chaves de acesso ou nenhuma chave causará essa rejeição
 
 004 Se o tipo da operação com ente governamental for igual a Fornecimento com pagamento já realizado (tpOperGov=3)
 
@@ -674,9 +676,9 @@ Obrig 1007 Rej Rejeição: Chave de acesso referenciada não deve ser informada 
 
 A chave de acesso do DFe anterior (refDFeAnt) NÃO DEVE ser informada
 
-Obrig. 1008 Rej. Rejeição: Chave de acesso referenciada em compras governamentais inválida
-
 006 Se informado documento anterior no grupo de compras governamentais (gCompraGov/refDFeAnt), para cada chave informada:
+
+Obrig. 1008 Rej. Rejeição: Chave de acesso referenciada em compras governamentais inválida
 
 - Validar chave de acesso do DFe referenciado.
 
@@ -690,9 +692,9 @@ Obrig 1009 Rej Rejeição: DFe referenciado em compras governamentais inexistent
 
 - O DFe referenciado deve existir, acesso BD (Chave: CNPJ Emit, Modelo, Série, Nro)
 
-Obrig. 1010 Rej. Rejeição: DFe referenciado em compras governamentais com diferença de Chave de Acesso
-
 008 Se informado documento anterior no grupo de compras governamentais (gCompraGov/refDFeAnt), para cada chave informada:
+
+Obrig. 1010 Rej. Rejeição: DFe referenciado em compras governamentais com diferença de Chave de Acesso
 
 - DFe referenciado não pode existir com diferença na Chave de Acesso
 
@@ -702,11 +704,11 @@ Retornar a chave de acesso já autorizada, o número do protocolo e data de auto
 
 [nProt:999999999999999][dhAut: AAAA-MM- DDTHH:MM:SS TZD]
 
-Obrig. 1011 Rej Rejeição: DFe referenciado em compras governamentais em situação inválida
-
 009 Se informado documento anterior no grupo de compras governamentais (gCompraGov/refDFeAnt), para cada chave informada:
 
-- O DFe referenciado deve estar em situação Autorizado o Uso  Observação:  Rejeitar se documento estiver cancelado ou substituído na base de dados do ambiente de autorização
+Obrig. 1011 Rej Rejeição: DFe referenciado em compras governamentais em situação inválida
+
+- O DFe referenciado deve estar em situação Autorizado o Uso Observação: Rejeitar se documento estiver cancelado ou substituído na base de dados do ambiente de autorização
 
 Página 16 / 21
 
@@ -723,9 +725,9 @@ Obrig. 1012 Rej Rejeição: DFe referenciado em compras governamentais deve poss
 
 Exceção: os casos de alteração do CNPJ da empresa por motivo de aquisição, fusão, incorporação deve ser tratados no ambiente de autorização
 
-Obrig. 1013 Rej. Rejeição: DFe referenciado em compras governamentais deve ser de Fornecimento com pagamento posterior
-
 011 Se informado documento anterior no grupo de compras governamentais (gCompraGov/refDFeAnt) e tipo de operação for Recebimento do pagamento com fornecimento já realizado; (tpOperGov = 2), para cada chave informada:
+
+Obrig. 1013 Rej. Rejeição: DFe referenciado em compras governamentais deve ser de Fornecimento com pagamento posterior
 
 - O DFe referenciado deve ser de compras governamentais e possuir o tipo de operação Fornecimento com pagamento posterior (tpOperGov = 1)
 
@@ -739,16 +741,16 @@ Obrig. 1014 Rej. Rejeição: DFe referenciado em compras governamentais deve ser
 
 Deverá ser criada a tag Valor Total do DFe (vTotDFe).
 
+No CTe, CTe Simplificado, CTe OS essa tag aparecerá dentro do grupo imp, após o grupo IBSCBS.
+
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 vTotDFe E imp E 0-1 13,2 Valor total do documento fiscal vTPrest + total do IBS + total da CBS |  |  |  |  |  |  |  |
 
-vTPrest + total do IBS + total da CBS  # Regra de Validação Aplic. cStat Efeito Mensagem
-
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| 01 A tag de Total do Documento Fiscal Eletrônico Obrig. 360 Rej. Rejeição: Total do DFe de preenchimento obrigatório deverá ser informada (tag: imp\vTotDFe) sempre que existir informação no grupo IBSCBS (grupo: imp\IBSCBS) |  |  |  |  |  |
-| 02 O total geral do DFe deverá ser INFORMADO Obrig. 365 Rej. Rejeição: Total do DFe inválido com a soma do total da prestação + IBS + CBS vTotDFe = vPrest/vTPrest + gIBSCBS/vIBS + gCBS/vCBS Exceção: Em 2026 não somar IBS e CBS, usando a fórmula: vTotDFe = vPrest/vTPrest |  |  |  |  |  |
+| 01 A tag de Total do Documento Fiscal Eletrônico deverá ser informada (tag: imp\vTotDFe) sempre que existir informação no grupo IBSCBS (grupo: imp\IBSCBS) Obrig. 360 Rej. Rejeição: Total do DFe de preenchimento obrigatório |  |  |  |  |  |
+| 02 O total geral do DFe deverá ser INFORMADO com a soma do total da prestação + IBS + CBS vTotDFe = vPrest/vTPrest + gIBSCBS/vIBS + gCBS/vCBS Exceção: Em 2026 não somar IBS e CBS, usando a fórmula: vTotDFe = vPrest/vTPrest Obrig. 365 Rej. Rejeição: Total do DFe inválido |  |  |  |  |  |
 
 8 Alteração em Regra do CTe Simplificado
 
@@ -765,18 +767,20 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 9 Alterações no Layout do Modal Dutoviário
 
-| # | Campo |  | Nível | Descrição | Ele | Tipo | Ocorr. | Tam | Observações |
+Foram criados campos no schema específico do Modal Dutoviário.
+
+| # | Campo |  | Nível | Descrição | Ele | Tipo | Ocorr.Tam |  | Observações |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | duto |  | 0 | Informações do modal Dutoviário | G |  | 1 - 1 |  |  |
-| 2 | vTar | vTar | 1 | Valor da tarifa | E | C | 0 - 1 | 9, 6 | 15 posições, sendo 9 inteiras e 6 |
+| 2 |  | vTar | 1 | Valor da tarifa | E | C | 0 - 1 | 9, 6 | 15 posições, sendo 9 inteiras e 6 |
 |  |  |  |  |  |  |  |  |  | casas decimais. |
 | 3 | dIni |  | 1 | Data de Início da prestação do serviço | E | D | 1 - 1 | 10 |  |
 | 4 | dFim |  | 1 | Data de Fim da prestação do serviço | E | D | 1 - 1 | 10 |  |
-| 5 | classDuto | classDuto | 1 | Classificação Dutoviário | E | N | 0-1 | 1 | Informar: |
+| 5 |  | classDuto | 1 | Classificação Dutoviário | E | N | 0-1 | 1 | Informar: |
 |  |  |  |  |  |  |  |  |  | 1 – Gasoduto; |
 |  |  |  |  |  |  |  |  |  | 2 – Mineroduto ou |
 |  |  |  |  |  |  |  |  |  | 3 - Oleoduto |
-| 6 | tpContratacao | tpContratacao | 1 | Tipo de contratação do serviço de | E | N | 0-1 | 1 | Informar: |
+| 6 |  | tpContratacao | 1 | Tipo de contratação do serviço de | E | N | 0-1 | 1 | Informar: |
 |  |  |  |  | transporte (apenas para gasoduto) |  |  |  |  | 0 – Ponto a ponto |
 |  |  |  |  |  |  |  |  |  | 1 – Capacidade de Entrada ou |
 |  |  |  |  |  |  |  |  |  | 2 – Capacidade de Saída |
@@ -786,10 +790,26 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| 001 Se informado classificação do dutoviário = Gasoduto Obrig. 371 Rej. Rejeição: Tipo de contratação deve ser informado (tag: classDuto = 1), o tipo de contratação deve ser para tipo de dutoviário gasoduto informado (tag: tpContratacao) |  |  |  |  |  |
-| 002 Se Tipo de contratação for ponto a ponto (tag: Obrig. 372 Rej. Rejeição: Dutoviário com tipo de contratação ponto tpContratacao=0), os campos do código dos pontos de a ponto deve informar Código dos pontos de entrada entrada e saída devem ser informados e saída |  |  |  |  |  |
-| 003 Se Tipo de contratação for capacidade de entrada Obrig. 373 Rej. Rejeição: Dutoviário com tipo de contratação (tag: tpContratacao=1), o campo do código do ponto capacidade de entrada deve informar Código do ponto de entrada deve ser informado de entrada |  |  |  |  |  |
-| 004 Se Tipo de contratação for capacidade de saída (tag: Obrig. 374 Rej. Rejeição: Dutoviário com tipo de contratação tpContratacao=2), o campo do código do ponto de capacidade de saída deve informar Código do ponto saída deve ser informado de saída |  |  |  |  |  |
+| 001 Se informado classificação do dutoviário = Gasoduto (tag: classDuto = 1), o tipo de contratação deve ser informado (tag: tpContratacao) Obrig. 371 Rej. Rejeição: Tipo de contratação deve ser informado para tipo de dutoviário gasoduto |  |  |  |  |  |
+| 002 Se Tipo de contratação for ponto a ponto (tag: tpContratacao=0), os campos do código dos pontos de entrada e saída devem ser informados Obrig. 372 Rej. Rejeição: Dutoviário com tipo de contratação ponto a ponto deve informar Código dos pontos de entrada e saída |  |  |  |  |  |
+| 003 Se Tipo de contratação for capacidade de entrada (tag: tpContratacao=1), o campo do código do ponto de entrada deve ser informado Obrig. 373 Rej. Rejeição: Dutoviário com tipo de contratação capacidade de entrada deve informar Código do ponto de entrada |  |  |  |  |  |
+| 004 Se Tipo de contratação for capacidade de saída (tag: tpContratacao=2), o campo do código do ponto de saída deve ser informado Obrig. 374 Rej. Rejeição: Dutoviário com tipo de contratação capacidade de saída deve informar Código do ponto de saída |  |  |  |  |  |
+
+<!-- figura a44352e46c09 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `duto` (modal dutoviário)
+>
+> - `duto`: Informações do modal Dutoviário. Filhos em ordem:
+>   - `vTar` (opcional): Valor da tarifa
+>   - `dIni`: Data de Início da prestação do serviço
+>   - `dFim`: Data de Fim da prestação do serviço
+>   - `classDuto` (opcional): Classificação do Dutoviário
+>   - `tpContratacao` (opcional): Tipo de contratação do serviço de transporte (apenas para gasoduto)
+>   - `codPontoEntrada` (opcional): Código do Ponto de Entrada
+>   - `codPontoSaida` (opcional; destacado em cinza): Código do Ponto de Saída
+>   - `nContrato` (opcional): Número do Contrato de Capacidade
 
 Página 18 / 21
 
@@ -804,27 +824,40 @@ Validações dos Documentos Transportados G045a Se Tipo do CTe= 0 (Normal) ou 3 
 
 Obrig. 601 Rej. Rejeição: Quantidade de documentos informados no remetente excede limite de 2000
 
-Obrig. 375 Rej. Rejeição: DCe duplicada no CTe [chDCe: 9999999999999999999999999999999999 9999999999]
-
 G045b Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informados grupos de informações de documentos (infDoc) e DCe (infDCe) - Verificar se existe alguma chave de acesso de DCe duplicada no CTe Retornar a chave duplicada
 
-Obrig. 376 Rej. Rejeição: Chave de acesso da DCe transportada inválida
+Obrig. 375 Rej. Rejeição: DCe duplicada no CTe [chDCe: 9999999999999999999999999999999999 9999999999]
 
 G045c Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informados grupos de informações de documentos (infDoc) e DCe (infDCe), para cada uma das DCe´s relacionadas: - Validar chave de acesso Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; 2025 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 99, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chDCe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX]
 
-Facult. 377 Rej. Rejeição: DCe inexistente na base de dados da SEFAZ
+Obrig. 376 Rej. Rejeição: Chave de acesso da DCe transportada inválida
 
 G045d Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informados grupos de informações de documentos (infDoc) e DCe (infDCe), para cada uma das DCe´s relacionadas: - Acessar BD CHAVES DCE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A DCe deve existir Retornar a primeira chave de acesso de DCe inexistente. Exceção: DCe em contingência fica dispensada dessa validação (verificar tpEmis da chave de acesso da DCe)
 
-Facult. 378 Rej. Rejeição: DCe com diferença de Chave de Acesso
+Facult. 377 Rej. Rejeição: DCe inexistente na base de dados da SEFAZ
 
 G045e Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informados grupos de informações de documentos (infDoc) e DCe (infDCe), para cada uma das DCe´s relacionadas: - Acessar BD CHAVES DCE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A DCe não pode existir com diferença de chave de acesso Retornar a primeira chave de acesso de DCe com situação inválida.
 
-Facult. 379 Rej. Rejeição: DCe não pode estar cancelada ou denegada
+Facult. 378 Rej. Rejeição: DCe com diferença de Chave de Acesso
 
 G045f Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informados grupos de informações de documentos (infDoc) e DCe (infDCe), para cada uma das DCe´s relacionadas: - Acessar BD CHAVES DCE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A DCe não pode estar cancelada Retornar a primeira chave de acesso de DCe com situação inválida.
 
+Facult. 379 Rej. Rejeição: DCe não pode estar cancelada ou denegada
+
 As regras G45d, G45e e G45f dependem do ambiente de autorização possuir acesso a base de dados de DCe.
+
+<!-- figura dd4103c60d86 -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo `infDoc` do CT-e, com o novo grupo `infDCe`
+>
+> - `infDoc` (opcional): Informações dos documentos transportados pelo CT-e. Opcional para Redespacho Intermediario e Serviço vinculado a multimodal. Escolha, um destes:
+>   - `infNF` (`1..∞`): Informações das NF (tem filhos não mostrados)
+>   - `infNFe` (`1..∞`): Informações das NF-e (tem filhos não mostrados)
+>   - `infOutros` (`1..∞`): Informações dos demais documentos (tem filhos não mostrados)
+>   - `infDCe` (`1..∞`; destacado em azul): Informações das DCe. Filho:
+>     - `chave`: Chave de acesso da DCe
 
 Página 19 / 21
 
@@ -845,19 +878,19 @@ evento.
 
 G084/ H067
 
+Se Tipo do CTe=3 (Substituição): - O CTe substituído deve possuir evento de Prestação do Serviço em Desacordo em situação autorizado. Observação: Eventos de Cancelamento do Evento de Prestação em desacordo anulam eventos de Prestação em Desacordo Exceção: O evento não será exigido para CTe com tomador do exterior
+
 Obrig .
 
 739 Rej. Rejeição: O CTe substituído deve possuir evento de Prestação do Serviço em Desacordo
-
-Se Tipo do CTe=3 (Substituição): - O CTe substituído deve possuir evento de Prestação do Serviço em Desacordo em situação autorizado.  Observação: Eventos de Cancelamento do Evento de Prestação em desacordo anulam eventos de Prestação em Desacordo Exceção: O evento não será exigido para CTe com tomador do exterior
 
 12 Ajuste na regra que define prazo para CTe Complementar
 
 G161a H102a
 
-Obrig. 933 Rej. Rejeição: Chave de acesso do CTe complementado muito antiga [chCTe: 99999999999999999999999999999999999 999999999]
+Se Tipo do CTe= 1 (Complementar), para cada chave de CTe informado: Verificar se o Ano/Mês da chave de acesso são anteriores a 12 meses da Data de Autorização do CTe Exceção: Em caso de modal ferroviário ou multimodal permitir até 24 meses da Data de Autorização do CTe
 
-Se Tipo do CTe= 1 (Complementar), para cada chave de CTe informado: Verificar se o Ano/Mês da chave de acesso são anteriores a 12 meses da Data de Autorização do CTe  Exceção: Em caso de modal ferroviário ou multimodal permitir até 24 meses da Data de Autorização do CTe
+Obrig. 933 Rej. Rejeição: Chave de acesso do CTe complementado muito antiga [chCTe: 99999999999999999999999999999999999 999999999]
 
 13 Eliminar as opções de contingência SVC da GTVe no Leiaute (Schema)
 
@@ -873,13 +906,11 @@ Devido a apuração do imposto na reforma tributária ser em razão da UF e muni
 
 Transporte de Valores deverá passar a exigir essas informações.
 
-Obrig. 380 Rej. Rejeição: UF e Município de Fim da prestação devem estar preenchidas para Transporte de Valores
-
 H020a Se tipo de serviço = Transporte de Valores - UF de fim e Município de Fim da prestação devem estar preenchidos Observação: Esta regra será aplicada em produção somente a partir de 05/01/2026
 
-15 Ajuste em regras de validação do tomador Contribuinte Isento de IE
+Obrig. 380 Rej. Rejeição: UF e Município de Fim da prestação devem estar preenchidas para Transporte de Valores
 
-Obrig. 617 Rej. Rejeição: UF do tomador não aceita ISENTO com Inscrição Estadual
+15 Ajuste em regras de validação do tomador Contribuinte Isento de IE
 
 G024 Rejeitar quando informado tomador como Contribuinte Isento de Inscrição Estadual (indIEToma=2) em UF que não permite esta situação, conforme abaixo: AM, BA, CE, GO, MG, MS, MT, PE, RN, SE, SP, PI, PA, RJ
 
@@ -891,6 +922,8 @@ Obrig. 617 Rej. Rejeição: UF do tomador não aceita ISENTO com Inscrição Est
 
 I15 Rejeitar quando informado tomador como Contribuinte Isento Estadual (indIEToma=2) em UF que não permite esta situação, confor AM, BA, CE, GO, MG, MS, MT, PE, RN, SE, SP, PI, PA, RJ
 
+Obrig. 617 Rej. Rejeição: UF do tomador não aceita ISENTO com Inscrição Estadual
+
 Página 20 / 21
 
 
@@ -900,7 +933,7 @@ Projeto Conhecimento de Transporte Eletrônico - Reforma Tributária do Consumo 
 
 16 Nova regra de validação para o Aquaviário no CTe modelo 57
 
-| Se CTe (modal) = 03-Aquaviário, Tipo de Navegação (tpNav)= 1 Obrig. 759 Rej. Cabotagem, e CNPJ do Emitente ou Remetente ou Tomador for igual ao CNPJ do Destinatário e CFOP=5352 ou 6352: - CST deve ser = 00 | Rejeição: O CST deve ser 00 para CTe |
+| Se CTe (modal) = 03-Aquaviário, Tipo de Navegação (tpNav)= 1 Cabotagem, e CNPJ do Emitente ou Remetente ou Tomador for igual ao CNPJ do Destinatário e CFOP=5352 ou 6352: - CST deve ser = 00 Obrig. 759 Rej. | Rejeição: O CST deve ser 00 para CTe |
 | --- | --- |
 |  | Aquaviário de cabotagem com CFOP 5352 ou |
 |  | 6352, quando CNPJ do Emitente ou |

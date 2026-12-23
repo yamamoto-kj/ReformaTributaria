@@ -96,6 +96,25 @@ prejudiciais à saúde ou ao meio ambiente.
 * O IPI será mantido para 5% dos produtos hoje
 alcançados e será extinto no mesmo prazo da ZFM.
 
+<!-- figura 5fa19306cc5f -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Diagrama: modelo atual e IVA dual
+>
+> **Modelo atual:**
+>
+> - Tributos federais: PIS (Programa de Interação Social); COFINS (Contribuição para o financiamento da Seguridade Social); IPI (Imposto sobre produtos industrializados); IOF - Seguros (Imposto sobre operações financeiras de seguro).
+> - Tributo estadual: ICMS (Imposto sobre a circulação de mercadorias e serviços).
+> - Tributo municipal: ISS (Imposto sobre serviços).
+>
+> → **IVA DUAL**, após a reforma tributária:
+>
+> - **CBS**, Contribuição sobre Bens e Serviços (regido pela União).
+> - **IBS**, Imposto sobre Bens e Serviços (regido pelo Comitê Gestor).
+>
+> À parte: **Imposto Seletivo**.
+
 <!-- página 7 -->
 IBS - IMPOSTO SOBRE
 BENS E SERVIÇOS
@@ -126,25 +145,38 @@ O Imposto Seletivo visa
 desestimular o consumo de 
 produtos prejudiciais à 
 saúde e ao meio ambiente.
-Tem função extraﬁscal.
- INCIDÊNCIA 
-●
-Veículos, embarcações e aeronaves emissores de poluentes 
-●
-Alíquota zero para automóveis sustentáveis
-●
-Produtos fumígenos (alíquota ad valorem + alíquota ad rem)
-●
-Bebidas alcóolicas (alíquota ad valorem + alíquota ad rem)
-●
-Bebidas açucaradas
-●
-Bens minerais extraídos (teto de alíquota de 1%)
- ALÍQUOTAS 
-●
-Deﬁnição das alíquotas ﬁcará para a legislação ordinária
 
-<!-- página 9 -->
+|  |  |  | IS - IMPOSTO SELETIVO |
+| --- | --- | --- | --- |
+
+| INCIDÊNCIA |  |
+| --- | --- |
+
+● Veículos, embarcações e aeronaves emissores de poluentes
+
+● Alíquota zero para automóveis sustentáveis
+
+● Produtos fumígenos (alíquota ad valorem + alíquota ad rem)
+
+● Bebidas alcóolicas (alíquota ad valorem + alíquota ad rem)
+
+● Bebidas açucaradas
+
+|  | O Imposto | Seletivo visa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | desestimular | o consumo de |  |  |  |
+|  | produtos | prejudiciais à |  |  |  |
+|  | saúde e ao | meio ambiente. |  |  |  |
+|  | Tem função |  |  |  |  |
+
+● Bens minerais extraídos (teto de alíquota de 1%)
+
+ALÍQUOTAS
+
+● Deﬁnição das alíquotas ﬁcará para a legislação ordinária
+
+extraﬁscal.
+
 COMPETÊNCIA DOS ESTADOS
 E MUNICÍPIOS
 ●
@@ -237,6 +269,14 @@ Split Payment
 Incentivo à cidadania ﬁscal
  Lei Complementar nº 214/25
 
+<!-- figura 12f7c991ed72 -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Diagrama: MEI, ME e EPP
+>
+> Desenho de árvore com três copas: **MEI** (a maior), **ME** e **EPP**. Ao lado, texto cortado: "Fatura... R$ 8...".
+
 <!-- página 16 -->
 Lei Complementar nº 214/25     
 Faturamento 
@@ -276,6 +316,31 @@ O estabelecimento não precisará recolher manualmente o imposto.
 SPLIT PAYMENT     
 Fonte: Regulamentação da Reforma Tributária sobre o consumo. Tax Intelligence, Ed. 43, jan. de 2025.
 
+<!-- figura b7f5a45fe11a -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Fluxo: cadeia com split payment inteligente e simplificado
+>
+> "Cadeia de produção e comercialização básica, para fins ilustrativos, com *split payment* inteligente e simplificado". Participantes: Indústria A, Distribuição e Comércio B, Consumidor final C, meios de pagamento, Comitê Gestor do IBS e RFB.
+>
+> **Operação A → B (split inteligente):**
+> 1. Indústria A → B: Preço R$ 100,00; valor total da NF R$ 128,00. IBS/CBS incidentes na venda para B: R$ 28,00.
+> 2. B → Meios de pagamento: pagamento R$ 128,00.
+> 3. Meios de pagamento → A: repasse R$ 100,00 (marcado "* **").
+> 4. Meios de pagamento → Comitê Gestor do IBS e RFB: recolhimento R$ 28,00.
+>
+> **Operação B → C (split simplificado):**
+> 1. B → Consumidor final C: Preço R$ 200,00; valor total da NF R$ 256,00. IBS/CBS incidentes na venda para C: R$ 56,00; crédito do pagamento para A: R$ 28,00.
+> 2. C → Meios de pagamento: pagamento R$ 256,00.
+> 3. Meios de pagamento → B: repasse R$ 236,00 (marcado "***").
+> 4. Meios de pagamento → Comitê Gestor e RFB: recolhimento R$ 20,00.
+> 5. B → Comitê Gestor e RFB: pagamento complementar ao final do período de apuração: R$ 8,00.
+>
+> Consumidor final: encargo de IBS/CBS R$ 56,00.
+>
+> Os asteriscos não são explicados na figura. Fonte: Regulamentação da Reforma Tributária sobre o consumo. Tax Intelligence, Ed. 43, jan. de 2025.
+
 <!-- página 19 -->
 FORMAS DE PAGAMENTO
 ●
@@ -286,6 +351,17 @@ Pagamento pelo sujeito passivo (contribuinte - fornecedor);
 Recolhimento na liquidação ﬁnanceira (split payment);
 ●
 Recolhimento pelo adquirente.
+
+<!-- figura 0182ba54500e -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Fluxo: recolhimento pelo comércio aos três entes
+>
+> Texto cortado no topo: "...elo adquirente."
+>
+> 1. Cliente → Comércio: paga (maquininha).
+> 2. Comércio → União, Estado e Município: três setas com moedas.
 
 <!-- página 20 -->
 Lei Complementar nº 214/25     
@@ -377,6 +453,34 @@ Federativa
 * 2040 é um prazo estimado para julgamento dos processos que envolvem o ICMS.
 Até 2037
 
+<!-- figura 0fb3e02a1440 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Tabela: alíquotas de CBS e IBS
+>
+> | CBS | IBS | TOTAL |
+> |---|---|---|
+> | 8,8% | 19,2% | 28% |
+
+<!-- figura 22ae025133d0 -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Diagrama: Fases da reforma tributária (linha do tempo)
+>
+> Cinco marcos numa linha, da esquerda para a direita. Cada período aponta para a caixa logo abaixo:
+>
+> | Período | Fase | Ícone |
+> |---|---|---|
+> | 2024 a 2025 | PLPs, LC 214/25, LO | lâmpada |
+> | 2026 a 2032 | Transição Tributária | balões de conversa |
+> | Até 2037 | Créditos, Débitos, Decadência | moeda com seta para baixo |
+> | 2033 a 2040\* | Fiscalização e Cobrança Integral (marco maior que os outros) | documento com lupa |
+> | 2029 a 2077 | Transição Federativa | foguete |
+>
+> \* 2040 é um prazo estimado para julgamento dos processos que envolvem o ICMS.
+
 <!-- página 24 -->
 - Emenda Constitucional nº 
 132 da Reforma Tributária
@@ -440,6 +544,26 @@ Fim da Transição
 Tributária;
 LC 214/2025
 
+<!-- figura 29e5855885a2 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Diagrama: Transição tributária (linha do tempo de 2023 a 2077)
+>
+> Duas pontas em azul-escuro, ligadas por linhas à sequência do meio: **2023** (início, à esquerda) e **2077** (fim, à direita). No meio, cinco setas verdes em sequência: 2024 e 2025 → 2026 → 2027 → 2029 a 2032 → 2033. O ano de 2028 não aparece no slide.
+>
+> | Ano | O que acontece |
+> |---|---|
+> | 2023 | Emenda Constitucional nº 132 da Reforma Tributária |
+> | 2024 e 2025 | **Lei Complementar:** IBS, CBS, IS (com ✓ verde = já feito pela LC 214/2025); Comitê Gestor (sem ✓). **Leis Ordinárias** (sem ✓): alíquota do IS; fundos de compensação de benefício e desenvolvimento regional; Sistema de Cobrança |
+> | 2026 | **Teste do CBS e IBS:** alíquotas de 0,9% e 0,1%, respectivamente (recolhimento pode ser dispensado se contribuinte cumprir com obrigações acessórias) |
+> | 2027 | Cobrança do CBS e IS; Extinção do PIS, COFINS e IOF-Seguros; Redução do IPI a zero, exceto na Zona Franca de Manaus |
+> | 2029 a 2032 | Transição do ICMS e ISS via aumento gradual do IBS e redução do ICMS e ISS: 10% em 2029; 20% em 2030; 30% em 2031; 40% em 2032 |
+> | 2033 | Vigência integral do novo modelo; Extinção do ICMS e ISS; Fim da Transição Tributária |
+> | 2077 | Fim da Transição Federativa |
+>
+> Legenda no rodapé: ✓ verde = LC 214/2025.
+
 <!-- página 25 -->
 EXEMPLIFICANDO A TRANSIÇÃO A PARTIR DE 2026       
 Lei Complementar nº 214/25
@@ -458,6 +582,28 @@ ocorridos no período indicado no caput em relação aos sujeitos passivos que
 cumprirem as obrigações acessórias previstas na legislação.
   Lei Complementar nº 214/25
 
+<!-- figura b321992a412b -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Exemplo: compensação de CBS e IBS com PIS/Cofins
+>
+> | Descrição | Entrada/Faturamento | Alíquota | Valor Tributo | A compensar |
+> |---|---|---|---|---|
+> | Entradas | 10.000,00 | | | |
+> | Faturamento | 18.000,00 | | | |
+> | CBS | | 0,90% | 162,00 | |
+> | IBS | | 0,10% | 18,00 | |
+> | CBS e IBS sobre o Faturamento | | | | 180,00 |
+> | Pis sobre Faturamento | | 1,65% | 297,00 | |
+> | Cofins sobre Faturamento | | 7,60% | 1.368,00 | |
+> | Total de Pis/Cofins sobre o faturamento: 1.665,00 | | | | |
+> | Pis sobre Entradas | | 1,65% | 165,00 | |
+> | Cofins sobre Entradas | | 7,60% | 760,00 | |
+> | Total Pis e Cofins Entradas | | | | 925,00 |
+>
+> **PIS e COFINS A RECOLHER: 560,00** [1.665,00 - 925,00 - 180,00]
+
 <!-- página 28 -->
 FUNDO DE COMPENSAÇÃO DE BENEFÍCIOS
 FISCAIS OU FINANCEIRO-FISCAIS
@@ -473,17 +619,66 @@ aos seguintes valores, atualizados,
 de 2023 até o ano anterior ao da 
 entrega, pelo IPCA:
 
+<!-- figura 5aa4c7aae4dc -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Gráfico: valores por ano, 2025 a 2032 (linha, em R$ bi)
+>
+> A figura não tem título nem legenda (um texto ao lado, cortado, termina em "...os"). A linha parte de zero.
+>
+> | Ano | Valor |
+> |---|---|
+> | 2025 | R$ 8 bi |
+> | 2026 | R$ 16 bi |
+> | 2027 | R$ 24 bi |
+> | 2028 | R$ 32 bi |
+> | 2029 | R$ 32 bi |
+> | 2030 | R$ 24 bi |
+> | 2031 | R$ 16 bi |
+> | 2032 | R$ 8 bi |
+
 <!-- página 29 -->
-FUNDO NACIONAL DE
-DESENVOLVIMENTO REGIONAL
-Criado com objetivo de reduzir as 
-desigualdades regionais e sociais, 
-mediante a entrega de recursos da União 
-aos Estados e ao Distrito Federal.
-A União entregará ao Fundo recursos 
-que corresponderão aos seguintes 
-valores, atualizados, de 2023 até o ano 
-anterior ao da entrega, pelo IPCA.
+
+|  |  |  | FUNDO NACIONAL DE DESENVOLVIMENTO REGIONAL |
+| --- | --- | --- | --- |
+
+|  |  |  | Criado com objetivo de reduzir as |  |
+| --- | --- | --- | --- | --- |
+|  |  |  | desigualdades regionais e sociais, |  |
+| mediante |  |  | a entrega de recursos da União |  |
+|  |  |  | aos Estados e ao Distrito Federal. |  |
+
+|  | A |  |  | União entregará ao Fundo recursos |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | que |  | corresponderão aos seguintes |  |
+| valores, |  |  |  | atualizados, de 2023 até o ano |  |
+|  |  |  |  | anterior ao da entrega, pelo IPCA. |  |
+
+**[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Gráfico: valores por ano, 2028 a 2043 (linha, em R$ bi)
+>
+> Sem título nem legenda no recorte. Ao lado há texto cortado: "...mediant...", "A Un... qu... valore...".
+>
+> | Ano | Valor |
+> |---|---|
+> | 2028 | R$ 0 bi |
+> | 2029 | R$ 8 bi |
+> | 2030 | R$ 16 bi |
+> | 2031 | R$ 24 bi |
+> | 2032 | R$ 32 bi |
+> | 2033 | R$ 40 bi |
+> | 2034 | R$ 42 bi |
+> | 2035 | R$ 44 bi |
+> | 2036 | R$ 46 bi |
+> | 2037 | R$ 48 bi |
+> | 2038 | R$ 50 bi |
+> | 2039 | R$ 52 bi |
+> | 2040 | R$ 54 bi |
+> | 2041 | R$ 56 bi |
+> | 2042 | R$ 58 bi |
+> | 2043 | R$ 60 bi |
 
 <!-- página 30 -->
 Muito obrigado!

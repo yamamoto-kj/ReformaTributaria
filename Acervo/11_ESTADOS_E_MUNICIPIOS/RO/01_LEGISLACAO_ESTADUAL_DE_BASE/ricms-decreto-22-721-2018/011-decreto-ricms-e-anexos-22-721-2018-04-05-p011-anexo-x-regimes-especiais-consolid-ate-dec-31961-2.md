@@ -6542,57 +6542,21 @@ Redação Anterior: 4.1.3. Tamanho do registro: 425 bytes para o arquivo MESTRE 
 
 Extensão 229
 
-UU
+| UU | CCCCCCCCCCCCCC | MM | SSS | AA | MM | Snn | T | . | VVV |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UF | CNPJ | Modelo | Série | Ano | Mês | Status | Tipo |  | Volume |
 
-CCCCCCCCCCCCCC
+4.5.2. Observações: 4.5.2.1. O nome do arquivo é formado da seguinte maneira: 4.5.2.1.1. UF (UF) - sigla da unidade federada do emitente dos documentos fiscais; 4.5.2.1.2. CNPJ (CCCCCCCCCCCCCC) - CNPJ do emitente dos documentos fiscais. 4.5.2.1.3. Modelo (MM) - modelo dos documentos fiscais; 4.5.2.1.4. Série (SSS) - série dos documentos fiscais; 4.5.2.1.5. Ano (AA) - ano do período de apuração dos documentos fiscais; 4.5.2.1.6. Mês (MM) - mês do período de apuração dos documentos fiscais; 4.5.2.1.7. Status (Snn) - indica se o arquivo é normal (N) ou substituto (S). Em caso de arquivo substituto, deverá ser indicado o número sequencial com dois dígitos (“nn”) do arquivo substituto, iniciando em “01”. Caso se trate de arquivo normal, preencher com “01”;
 
-UF
+4.5.2.1.8. Tipo (T) - inicial do tipo do arquivo, podendo assumir um dos seguintes valores: a) ‘M’ - MESTRE DE DOCUMENTO FISCAL; b) ‘I’ - ITEM DE DOCUMENTO FISCAL; c) ‘D’ - DADOS CADASTRAIS DO DESTINATÁRIO DO DOCUMENTO FISCAL; d) ‘C’ - CONTROLE E IDENTIFICAÇÃO. 4.5.2.1.9. Volume (VVV) - número sequencial do volume, a quantidade de registros do arquivo MESTRE DE DOCUMENTO FISCAL é limitado a 100 (cem) mil ou 1 (um) milhão de documentos fiscais, conforme determinado no item 4.4.1, sempre que alcançado o limite, deverão ser criados arquivos de continuação, cuja numeração será sequencial e consecutiva, iniciada em 001;
 
-CNPJ
+4.6. Quantidade de registros dos volumes 4.6.1.1. MESTRE DE DOCUMENTO FISCAL - a quantidade de registros será limitado em 100 (cem) mil documentos fiscais para arquivos apresentados em CD-R ou 1 (um) milhão de documentos fiscais para arquivos apresentados em DVD-R, observado o disposto no item 4.4.2.
 
-MM
+4.6.1.2. ITEM DE DOCUMENTO FISCAL - conterá todos os itens que compõem o valor total de cada um dos documentos fiscais informados no arquivo MESTRE DE DOCUMENTO FISCAL. Deverá ser informado pelo menos um item para cada registro do arquivo MESTRE DE DOCUMENTO FISCAL;
 
-SSS
+4.6.1.3. DADOS CADASTRAIS DO DESTINATÁRIO DO DOCUMENTO FISCAL - a mesma quantidade de registros informados no arquivo MESTRE DE DOCUMENTO FISCAL;
 
-AA
-
-MM
-
-Snn
-
-Modelo
-
-Série
-
-Ano
-
-Mês
-
-Status
-
-Tipo
-
-VVV Volume
-
-4.5.2. Observações: 4.5.2.1. O nome do arquivo é formado da seguinte maneira: 4.5.2.1.1. UF (UF) - sigla da unidade federada do emitente dos documentos fiscais; 4.5.2.1.2. CNPJ (CCCCCCCCCCCCCC) - CNPJ do emitente dos documentos fiscais. 4.5.2.1.3. Modelo (MM) - modelo dos documentos fiscais; 4.5.2.1.4. Série (SSS) - série dos documentos fiscais; 4.5.2.1.5. Ano (AA) - ano do período de apuração dos documentos fiscais; 4.5.2.1.6. Mês (MM) - mês do período de apuração dos documentos fiscais; 4.5.2.1.7. Status (Snn) - indica se o arquivo é normal (N) ou substituto (S). Em caso de arquivo substituto, deverá ser indicado o número sequencial com dois dígitos (“nn”) do arquivo substituto, iniciando em “01”. Caso se trate de arquivo normal, preencher com “01”; 4.5.2.1.8. Tipo (T) - inicial do tipo do arquivo, podendo assumir um dos seguintes valores:
-
-a)
-
-‘M’ - MESTRE DE DOCUMENTO FISCAL;
-
-b)
-
-‘I’ - ITEM DE DOCUMENTO FISCAL;
-
-c)
-
-‘D’ - DADOS CADASTRAIS DO DESTINATÁRIO DO DOCUMENTO FISCAL;
-
-d)
-
-‘C’ - CONTROLE E IDENTIFICAÇÃO.
-
-4.5.2.1.9. Volume (VVV) - número sequencial do volume, a quantidade de registros do arquivo MESTRE DE DOCUMENTO FISCAL é limitado a 100 (cem) mil ou 1 (um) milhão de documentos fiscais, conforme determinado no item 4.4.1, sempre que alcançado o limite, deverão ser criados arquivos de continuação, cuja numeração será sequencial e consecutiva, iniciada em 001; 4.6. Quantidade de registros dos volumes 4.6.1.1. MESTRE DE DOCUMENTO FISCAL - a quantidade de registros será limitado em 100 (cem) mil documentos fiscais para arquivos apresentados em CD-R ou 1 (um) milhão de documentos fiscais para arquivos apresentados em DVD-R, observado o disposto no item 4.4.2. 4.6.1.2. ITEM DE DOCUMENTO FISCAL - conterá todos os itens que compõem o valor total de cada um dos documentos fiscais informados no arquivo MESTRE DE DOCUMENTO FISCAL. Deverá ser informado pelo menos um item para cada registro do arquivo MESTRE DE DOCUMENTO FISCAL; 4.6.1.3. DADOS CADASTRAIS DO DESTINATÁRIO DO DOCUMENTO FISCAL - a mesma quantidade de registros informados no arquivo MESTRE DE DOCUMENTO FISCAL; 230
+230
 
 4.6.1.4. CONTROLE E IDENTIFICAÇÃO - 1 (um) registro por volume. 4.7. Identificação da mídia 4.7.1. Cada mídia deverá ser identificada, através de etiqueta, com as seguintes informações: 4.7.1.1. A expressão “Registro Fiscal” e indicação do Convênio ICMS que estabeleceu o ‘Lay-out’ dos registros fiscais informados; 4.7.1.2. Razão Social e Inscrição Estadual do estabelecimento informante; 4.7.1.3. As seguintes informações dos documentos fiscais contidos na mídia: 4.7.1.3.1. Tipo, Modelo e série; 4.7.1.3.2. Números do primeiro e último documento fiscal; 4.7.1.4. Os tipos de arquivos apresentados (Mestre, Item, Destinatário e Controle); 4.7.1.5. Período de apuração que se referem as informações prestadas no formato MM/AAAA; 4.7.1.6. Status da apresentação: Normal ou Substituição; 4.7.1.7. Mídia de apresentação MMM: SSS de TTT - identificação do número da mídia, onde: MMM significa o tipo de mídia (CD ou DVD), TTT significa a quantidade total de mídias entregues e SSS a sequência da numeração da mídia identificada. 4.7.2. Exemplos de Identificações válidas: 4.7.2.1. O segundo CD, do total de 3 (três), contendo Arquivos Mestre de Documento Fiscal e Controle e Identificação das Notas Fiscais de Serviço de Telecomunicações, modelo 22, série 2, números 000.100.001 a 000.200.000, período de apuração: setembro de 1999, Status da apresentação: Normal, pelo contribuinte Nonononono S/A, inscrição estadual 111.111.111.111: Registro Fiscal - Convênio ICMS XX/03 Contribuinte:Nonononono S/A Insc.Estadual: 111.111.111.111 Arquivos: Mestre e Controle Documento Fiscal: NFST, modelo 22, série 2 Numeração: 000.100.001 a 000.200.000 Período de apuração: 09/1999 Status da apresentação: Normal CD: 002 de 003 231
 
@@ -6606,75 +6570,78 @@ b) os motivos da substituição do arquivo magnético;
 
 c) o nome do arquivo substituto e a sua chave de codificação digital vinculada; 232
 
-d) o nome do arquivo substituído e a sua chave de codificação digital vinculada; 4.9.2. Os arquivos substituídos ou retificados deverão ser conservados pelo prazo previsto em legislação. 5. Arquivo tipo MESTRE DE DOCUMENTO FISCAL 5.1. O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal, em ordem crescente:
+d) o nome do arquivo substituído e a sua chave de codificação digital vinculada;
 
-N. 01 02 03 04 05 06 07
+4.9.2. Os arquivos substituídos ou retificados deverão ser conservados pelo prazo previsto em legislação.
 
-CONTEÚDO
+5. Arquivo tipo MESTRE DE DOCUMENTO FISCAL 5.1. O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal, em ordem crescente:
 
-CNPJ ou CPF IE Razão Social UF Classe de Consumo Fase ou Tipo de Utilização Grupo de Tensão Código de Identificação do consumidor ou 08 assinante 09 Data de emissão 10 Modelo 11 Série 12 Número Código de Autenticação Digital do 13 documento fiscal 14 Valor Total (com 2 decimais) 15 BC ICMS (com 2 decimais) 16 ICMS destacado (com 2 decimais) Operações isentas ou não tributadas (com 17 2 decimais) 18 Outros valores (com 2 decimais) 19 Situação do documento 20 Ano e Mês de referência de apuração 21 Referência ao item da NF Número do terminal telefônico ou 22 da unidade consumidora Indicação do tipo de informação contida 23 no campo 1 24 Tipo de cliente 25 Subclasse de consumo 26 Número do terminal telefônico principal 27 CNPJ do emitente 28 Número ou código da fatura comercial
+| N. | CONTEÚDO | TAM. | POSIÇÃO |  | FORMATO |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | INICIAL | FINAL |  |
+| 01 | CNPJ ou CPF | 14 | 1 | 14 | N |
+| 02 | IE | 14 | 15 | 28 | X |
+| 03 | Razão Social | 35 | 29 | 63 | X |
+| 04 | UF | 2 | 64 | 65 | X |
+| 05 | Classe de Consumo | 1 | 66 | 66 | N |
+| 06 | Fase ou Tipo de Utilização | 1 | 67 | 67 | N |
+| 07 | Grupo de Tensão | 2 | 68 | 69 | N |
+| 08 | Código de Identificação do consumidor ou assinante | 12 | 70 | 81 | X |
+| 09 | Data de emissão | 8 | 82 | 89 | N |
+| 10 | Modelo | 2 | 90 | 91 | N |
+| 11 | Série | 3 | 92 | 94 | X |
+| 12 | Número | 9 | 95 | 103 | N |
+| 13 | Código de Autenticação Digital do documento fiscal | 32 | 104 | 135 | X |
+| 14 | Valor Total (com 2 decimais) | 12 | 136 | 147 | N |
+| 15 | BC ICMS (com 2 decimais) | 12 | 148 | 159 | N |
+| 16 | ICMS destacado (com 2 decimais) | 12 | 160 | 171 | N |
+| 17 | Operações isentas ou não tributadas (com 2 decimais) | 12 | 172 | 183 | N |
+| 18 | Outros valores (com 2 decimais) | 12 | 184 | 195 | N |
+| 19 | Situação do documento | 1 | 196 | 196 | X |
+| 20 | Ano e Mês de referência de apuração | 4 | 197 | 200 | N |
+| 21 | Referência ao item da NF | 9 | 201 | 209 | N |
+| 22 | Número do terminal telefônico ou da unidade consumidora | 12 | 210 | 221 | X |
+| 23 | Indicação do tipo de informação contida no campo 1 | 1 | 222 | 222 | N |
+| 24 | Tipo de cliente | 2 | 223 | 224 | N |
+| 25 | Subclasse de consumo | 2 | 225 | 226 | N |
+| 26 | Número do terminal telefônico principal | 12 | 227 | 238 | X |
+| 27 | CNPJ do emitente | 14 | 239 | 252 | N |
+| 28 | Número ou código da fatura comercial | 20 | 253 | 272 | X |
 
-TAM.
+233
 
-POSIÇÃO FORMATO INICIAL FINAL 14 1 14 N 14 15 28 X 35 29 63 X 2 64 65 X 1 66 66 N 1 67 67 N 2 68 69 N 12 8 2 3 9
+| 29 | Valor total da fatura comercial | 12 | 273 | 284 | N |
+| --- | --- | --- | --- | --- | --- |
+| 30 | Data de leitura anterior | 8 | 285 | 292 | N |
+| 31 | Data de leitura atual | 8 | 293 | 300 | N |
+| 32 | Brancos - reservado para uso futuro | 50 | 301 | 350 | X |
+| 33 | Brancos - reservado para uso futuro | 8 | 351 | 358 | N |
+| 34 | Informações adicionais | 30 | 359 | 388 | X |
+| 35 | Brancos - reservado para uso futuro | 5 | 389 | 393 | X |
+| 36 | Código de Autenticação Digital do registro | 32 | 394 | 425 | X |
+|  | Total | 425 |  |  |  |
 
-70 82 90 92 95
+5.2. Observações 5.2.1. Informações referentes aos dados cadastrais do consumidor da energia elétrica ou tomador dos serviços de comunicação/telecomunicação
 
-81 89 91 94 103
+5.2.1.1. Campo 01 - Informar o CNPJ ou CPF. Em se tratando de pessoa não obrigada à inscrição no CNPJ ou CPF, preencher o campo com zeros;
 
-X N N X N
+5.2.1.2. Campo 02 - Informar a Inscrição Estadual. Em se tratando de pessoa não obrigada à inscrição estadual, preencher o campo com a expressão “ISENTO”;
 
-32 12 12 12
+5.2.1.3. Campo 03 - Informar a razão social, denominação ou nome; 5.2.1.4. Campo 04 - Informar a sigla da UF da localização do consumidor da energia elétrica ou tomador dos serviços de comunicação/telecomunicação. Em se tratando de operações com exterior, preencher o campo com a expressão “EX”;
 
-104 136 148 160
+5.2.1.5. Campo 05 - Em se tratando de nota fiscal modelo 6, informar o código da classe de consumo da energia elétrica, utilizando tabela de item 11.1.1. Nos demais casos, preencher com zeros;
 
-135 147 159 171
+5.2.1.6. Campo 06 - Informar o código do tipo de ligação (Mono/Bi/Trifásico) ou tipo de utilização, conforme tabela de item 11.2;
 
-X N N N
+5.2.1.7. Campo 07 - Informar o código do Grupo de Tensão, conforme tabela de item 11.3; 5.2.1.8. Campo 08 - Informar o código de identificação do consumidor ou assinante utilizado pelo contribuinte;
 
-12 12 1 4 9
+5.2.2. Informações referentes ao documento fiscal 5.2.2.1. Campo 09 - Informar a data de emissão do documento fiscal no formato AAAAMMDD; 5.2.2.2. Campo 10 - Informar o modelo do documento fiscal, conforme código da tabela de documentos fiscais, do item 11.4;
 
-172 184 196 197 201
+5.2.2.3. Campo 11 - Informar a série do documento fiscal, que deverá conter, no mínimo, uma letra não acentuada, ou um algarismo de 1 a 9 e ter seu preenchimento iniciado a partir da esquerda (exemplo: “A “, e não “ A”), observando o seguinte:
 
-183 195 196 200 209
+5.2.2.3.1. Os caracteres válidos para identificação da série dos documentos fiscais são:
 
-N N X N N
-
-12
-
-210
-
-221
-
-1 2 2 12 14 20
-
-222 223 225 227 239 253
-
-222 224 226 238 252 272
-
-N N N X N X 233
-
-29 30 31 32 33 34 35
-
-Valor total da fatura comercial Data de leitura anterior Data de leitura atual Brancos - reservado para uso futuro Brancos - reservado para uso futuro Informações adicionais Brancos - reservado para uso futuro Código de Autenticação Digital 36 registro Total
-
-12 8 8 50 8 30 5
-
-273 285 293 301 351 359 389
-
-284 292 300 350 358 388 393
-
-N N N X N X X
-
-32 425
-
-394
-
-425
-
-do
-
-5.2. Observações 5.2.1. Informações referentes aos dados cadastrais do consumidor da energia elétrica ou tomador dos serviços de comunicação/telecomunicação 5.2.1.1. Campo 01 - Informar o CNPJ ou CPF. Em se tratando de pessoa não obrigada à inscrição no CNPJ ou CPF, preencher o campo com zeros; 5.2.1.2. Campo 02 - Informar a Inscrição Estadual. Em se tratando de pessoa não obrigada à inscrição estadual, preencher o campo com a expressão “ISENTO”; 5.2.1.3. Campo 03 - Informar a razão social, denominação ou nome; 5.2.1.4. Campo 04 - Informar a sigla da UF da localização do consumidor da energia elétrica ou tomador dos serviços de comunicação/telecomunicação. Em se tratando de operações com exterior, preencher o campo com a expressão “EX”; 5.2.1.5. Campo 05 - Em se tratando de nota fiscal modelo 6, informar o código da classe de consumo da energia elétrica, utilizando tabela de item 11.1.1. Nos demais casos, preencher com zeros; 5.2.1.6. Campo 06 - Informar o código do tipo de ligação (Mono/Bi/Trifásico) ou tipo de utilização, conforme tabela de item 11.2; 5.2.1.7. Campo 07 - Informar o código do Grupo de Tensão, conforme tabela de item 11.3; 5.2.1.8. Campo 08 - Informar o código de identificação do consumidor ou assinante utilizado pelo contribuinte; 5.2.2. Informações referentes ao documento fiscal 5.2.2.1. Campo 09 - Informar a data de emissão do documento fiscal no formato AAAAMMDD; 5.2.2.2. Campo 10 - Informar o modelo do documento fiscal, conforme código da tabela de documentos fiscais, do item 11.4; 5.2.2.3. Campo 11 - Informar a série do documento fiscal, que deverá conter, no mínimo, uma letra não acentuada, ou um algarismo de 1 a 9 e ter seu preenchimento iniciado a partir da esquerda (exemplo: “A “, e não “ A”), observando o seguinte: 5.2.2.3.1. Os caracteres válidos para identificação da série dos documentos fiscais são: 234
+234
 
 5.2.2.3.1.1. Algarismos (“1234567890”); 5.2.2.3.1.2. Letras não acentuadas (“abcdefghijklmnopqrstuvwxyz”, “ABCDEFGHIJKLMNOPQRSTUVWXYZ”);
 
@@ -6682,105 +6649,137 @@ ou
 
 5.2.2.3.1.3. Hífen, espaço em branco (“-“, “ “); 5.2.2.3.2. O primeiro caractere não pode ser hífen ou espaço em branco (“-“, “ “); 5.2.2.3.3. Utilizar a letra “U” para indicar a série única. 5.2.2.4. Campo 12 - Informar o número sequencial atribuído pelo sistema eletrônico de processamento de dados ao documento fiscal (vide item 2.1.2). O campo deverá ser alinhado à direita com as posições não significativas preenchidas com zeros; 5.2.2.5. Campo 13 - Informar o código de autenticação digital obtido por meio da aplicação do algoritmo MD5 (Message Digest 5, vide item 11.7) de 128 bits na cadeia de caracteres formada pelos campos 01, 12, 14, 15, 16, 09 e 27, nessa ordem, respeitando o tamanho previsto do campo, assim como os brancos e zeros de preenchimento. 5.2.3. Informações referentes aos valores do documento fiscal 5.2.3.1. Campo 14 - Informar o Valor Total do documento fiscal, com 2 decimais; 5.2.3.2. Campo 15 - Informar a Base de Cálculo do ICMS destacado no documento fiscal, com 2 decimais; 5.2.3.3. Campo 16 - Informar o valor do ICMS destacado no documento fiscal, com 2 decimais; 5.2.3.4. Campo 17 - Informar o valor das operações ou serviços isentos ou não tributados pelo ICMS, com 2 decimais; 5.2.3.5. Campo 18 - Informar os outros valores constantes do documento fiscal, com 2 decimais. Neste campo devem ser informados multa e juros, tributos que não compõem a BC do ICMS, cobrança de terceiros, mercadorias ou serviços com ICMS diferido e quaisquer outros valores, ainda que estranhos à tributação do ICMS. 5.2.4. Informações de controle 5.2.4.1. Campo 19 - Informar a situação do documento. Este campo deve ser preenchido com: 5.2.4.1.1. “S”, em se tratando de documento fiscal cancelado dentro do mesmo período de apuração; 5.2.4.1.2. “R”, em se tratando de documento fiscal emitido em substituição a um documento fiscal cancelado dentro do mesmo período de apuração; 5.2.4.1.3. “C”, em se tratando de documento fiscal complementar; 5.2.4.1.4. “N”, nos demais casos. 5.2.4.1.5. Nas hipóteses de situação “R” ou “C”, deve ser preenchido o campo 34 - “Informações Adicionais” (item 5.2.5.10). (NR dada pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01/06/18 – Conv. ICMS 29/18) 235
 
-Redação Anterior: 5.2.4.1.5. Nas hipóteses de situação “R” ou “C”, deve ser preenchido o campo 34 - “Informações Adicionais” (item 5.2.5.13).
+Redação Anterior: 5.2.4.1.5. Nas hipóteses de situação “R” ou “C”, deve ser preenchido o campo 34 - “Informações Adicionais” (item 5.2.5.13). 5.2.4.2. Campo 20 - Informar o ano e mês de referência de apuração do ICMS do documento fiscal, utilizando o formato “AAMM”;
 
-5.2.4.2. Campo 20 - Informar o ano e mês de referência de apuração do ICMS do documento fiscal, utilizando o formato “AAMM”; 5.2.4.3. Campo 21 - Informar o número do registro do arquivo ITEM DO DOCUMENTO FISCAL, onde se encontra o primeiro item do documento fiscal; 5.2.4.4. Campo 22 - Em se tratando de Nota Fiscal de Serviço de Comunicação, modelo 21, ou Nota Fiscal de Serviço de Telecomunicação, modelo 22, informar a localidade de registro e o número do terminal no formato “LLNNNNNNNN”, onde “LL” é o código da localidade e “NNNNNNNN”, o número de identificação do terminal. No caso de número de identificação do terminal com 9 (nove) dígitos, utilizar o formato “LLNNNNNNNNN”. Quando se tratar de Nota Fiscal/Conta de Energia Elétrica, modelo 6, informar o número da unidade consumidora. Nos demais casos, deixar em branco; 5.2.4.5. Campo 23 - Identificar o tipo de informação contida no campo 1, preenchendo com o dígito “1” se o conteúdo for um CNPJ ou com o dígito “2” se o conteúdo for um CPF. Em se tratando de pessoa jurídica não obrigada à inscrição no CNPJ, preencher com o dígito “3”, se for pessoa física não obrigada ao CPF, preencher com o dígito “4”; 5.2.4.6. Campo 24 - Em se tratando de nota fiscal modelo 6, informar o tipo de cliente, conforme a tabela 11.8.1. Em se tratando de Nota Fiscal de Serviço de Comunicação, modelo 21, ou Nota Fiscal de Serviço de Telecomunicação, modelo 22, informar o tipo de cliente, conforme a tabela 11.8.2. 5.2.5. Outras informações complementares aos itens 5.2.1, 5.2.2, 5.2.3 e 5.2.4: 5.2.5.1. Campo 25 - Em se tratando de nota fiscal modelo 6, informar a subclasse de consumo, conforme a tabela 11.9. Em se tratando de Nota Fiscal de Serviço de Comunicação, modelo 21, ou Nota Fiscal de Serviço de Telecomunicação, modelo 22, preencher com zeros. 5.2.5.2. Campo 26 - Em se tratando de plano de prestação de serviço telefônico corporativo, familiar ou similares, informar o número do terminal telefônico principal do plano. Informar a localidade de registro e o número no formato “LLNNNNNNNN”, onde “LL” é o código da localidade e “NNNNNNNN”, o número de identificação do terminal telefônico principal. No caso de número de identificação do terminal com 9 (nove) dígitos, utilizar o formato “LLNNNNNNNNN”. Para planos individuais e nota fiscal modelo 6, o campo deve ser preenchido com brancos. A seguir, exemplo hipotético de preenchimento dos campos dos registros mestre referentes a um plano corporativo composto por 4 terminais telefônicos, sendo que o primeiro é o terminal principal e os demais terminais vinculados. O quinto registro refere-se a um terminal telefônico de plano individual, não relacionado com os anteriores: (NR dada pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01/06/18 – Conv. ICMS 29/18) TERMINAL (11)95555-0001 (11)95555-0002 (11)95555-0003 (11)95555-0004 (11)99999-1234
+5.2.4.3. Campo 21 - Informar o número do registro do arquivo ITEM DO DOCUMENTO FISCAL, onde se encontra o primeiro item do documento fiscal;
 
-CAMPO 22 REGISTRO MESTRE 11955550001 11955550002 19555550003 11955550004 11999991234
+5.2.4.4. Campo 22 - Em se tratando de Nota Fiscal de Serviço de Comunicação, modelo 21, ou Nota Fiscal de Serviço de Telecomunicação, modelo 22, informar a localidade de registro e o número do terminal no formato “LLNNNNNNNN”, onde “LL” é o código da localidade e “NNNNNNNN”, o número de identificação do terminal. No caso de número de identificação do terminal com 9 (nove) dígitos, utilizar o formato “LLNNNNNNNNN”. Quando se tratar de Nota Fiscal/Conta de Energia Elétrica, modelo 6, informar o número da unidade consumidora. Nos demais casos, deixar em branco;
 
-DO CAMPO 26 DO REGISTRO MESTRE 11955550001 11955550001 11955550001 11955550001
+5.2.4.5. Campo 23 - Identificar o tipo de informação contida no campo 1, preenchendo com o dígito “1” se o conteúdo for um CNPJ ou com o dígito “2” se o conteúdo for um CPF. Em se tratando de pessoa jurídica não obrigada à inscrição no CNPJ, preencher com o dígito “3”, se for pessoa física não obrigada ao CPF, preencher com o dígito “4”;
 
-Redação Anterior: 5.2.5.2. Campo 26 - Em se tratando de plano de prestação de serviço telefônico corporativo, familiar ou similares, informar o número do terminal telefônico principal do plano. 236
+5.2.4.6. Campo 24 - Em se tratando de nota fiscal modelo 6, informar o tipo de cliente, conforme a tabela 11.8.1. Em se tratando de Nota Fiscal de Serviço de Comunicação, modelo 21, ou Nota Fiscal de Serviço de Telecomunicação, modelo 22, informar o tipo de cliente, conforme a tabela 11.8.2.
 
-Informar a localidade de registro e o número no formato “LLNNNNNNNN”, onde “LL” é o código da localidade e “NNNNNNNN”, o número de identificação do terminal telefônico principal. No caso de número de identificação do terminal com 9 (nove) dígitos, utilizar o formato “LLNNNNNNNNN”. Para planos individuais e nota fiscal modelo 6, o campo deve ser preenchido com brancos. A seguir, exemplo hipotético de preenchimento dos campos dos registros mestre referentes a um plano corporativo composto por 4 terminais telefônicos, sendo que o primeiro é o terminal principal. O quinto registro refere-se a um terminal telefônico de plano individual, não relacionado com os anteriores: TERMINAL
+5.2.5. Outras informações complementares aos itens 5.2.1, 5.2.2, 5.2.3 e 5.2.4: 5.2.5.1. Campo 25 - Em se tratando de nota fiscal modelo 6, informar a subclasse de consumo, conforme a tabela 11.9. Em se tratando de Nota Fiscal de Serviço de Comunicação, modelo 21, ou Nota Fiscal de Serviço de Telecomunicação, modelo 22, preencher com zeros.
 
-CAMPO 22 DO REGISTRO MESTRE CAMPO 26 DO REGISTRO MESTRE
+| 5.2.5.2. Campo 26 - Em se tratando de plano de prestação de serviço telefônico corporativo, familiar |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ou similares, informar o número do terminal telefônico principal do plano. Informar a localidade de |  |  |  |  |  |  |  |  |  |  |
+| registro e o número no formato “LLNNNNNNNN”, onde “LL” é o código da localidade e |  |  |  |  |  |  |  |  |  |  |
+| “NNNNNNNN”, o número de identificação do terminal telefônico principal. No caso de número de |  |  |  |  |  |  |  |  |  |  |
+| identificação do terminal com 9 (nove) dígitos, utilizar o formato “LLNNNNNNNNN”. Para planos |  |  |  |  |  |  |  |  |  |  |
+| individuais e nota fiscal modelo 6, o campo deve ser preenchido com brancos. A seguir, exemplo |  |  |  |  |  |  |  |  |  |  |
+| hipotético de preenchimento dos campos dos registros mestre referentes a um plano corporativo composto |  |  |  |  |  |  |  |  |  |  |
+| por 4 terminais telefônicos, sendo que o primeiro é o terminal principal e os demais terminais vinculados. |  |  |  |  |  |  |  |  |  |  |
+| O quinto registro refere-se a um terminal telefônico de plano individual, não relacionado com os |  |  |  |  |  |  |  |  |  |  |
+| anteriores: (NR dada pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01/06/18 – Conv. ICMS 29/18) |  |  |  |  |  |  |  |  |  |  |
+|  | TERMINAL |  |  |  | CAMPO 22 DO |  | CAMPO 26 DO REGISTRO MESTRE |  |  |  |
+|  |  |  |  |  | REGISTRO MESTRE |  |  |  |  |  |
+|  |  | (11)95555-0001 |  |  | 11955550001 |  |  | 11955550001 |  |  |
+|  |  | (11)95555-0002 |  |  | 11955550002 |  |  | 11955550001 |  |  |
+|  |  | (11)95555-0003 |  |  | 19555550003 |  |  | 11955550001 |  |  |
+|  |  | (11)95555-0004 |  |  | 11955550004 |  |  | 11955550001 |  |  |
+|  |  | (11)99999-1234 |  |  | 11999991234 |  |  |  |  |  |
 
-(11)95555-0001
+Redação Anterior: 5.2.5.2. Campo 26 - Em se tratando de plano de prestação de serviço telefônico corporativo, familiar ou similares, informar o número do terminal telefônico principal do plano.
 
-11955550001
+236
 
-11955550001
+Informar a localidade de registro e o número no formato “LLNNNNNNNN”, onde “LL” é o código da localidade e “NNNNNNNN”, o número de identificação do terminal telefônico principal. No caso de número de identificação do terminal com 9 (nove) dígitos, utilizar o formato “LLNNNNNNNNN”. Para planos individuais e nota fiscal modelo 6, o campo deve ser preenchido com brancos. A seguir, exemplo hipotético de preenchimento dos campos dos registros mestre referentes a um plano corporativo composto por 4 terminais telefônicos, sendo que o primeiro é o terminal principal. O quinto registro refere-se a um terminal telefônico de plano individual, não relacionado com os anteriores:
 
-(11)95555-0002
+| TERMINAL | CAMPO 22 DO REGISTRO MESTRE | CAMPO 26 DO REGISTRO MESTRE |
+| --- | --- | --- |
+| (11)95555-0001 | 11955550001 | 11955550001 |
+| (11)95555-0002 | 11955550002 | 11955550001 |
+| (11)95555-0003 | 11955550003 | 11955550001 |
+| (11)95555-0004 | 11955550004 | 11955550001 |
+| (11)99999-1234 | 11999991234 |  |
 
-11955550002
+5.2.5.2.1 Nos casos de planos de prestação de serviço telefônico corporativo, familiar ou similares, em substituição ao procedimento estabelecido no item 5.2.5.2 para emissão de um documento fiscal para cada terminal desse plano, a prestadora de serviço poderá emitir um único documento fiscal para o terminal principal englobando o valor total do plano (corporativo, familiar ou similar), desde que as demais informações inerentes aos terminais vinculados ao terminal principal sejam apresentadas em arquivo distinto, conforme leiaute estabelecido no Ato COTEPE 74/2017. (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01.06.18 – Conv. ICMS 29/18) 5.2.5.3. Campo 27 - Informar o CNPJ do emitente do documento fiscal. 5.2.5.4. Campo 28 - Informar o número ou o código da fatura comercial, atribuído pelo sistema de faturamento do emitente.
 
-11955550001
+5.2.5.5. Campo 29 - Informar o valor total da fatura comercial, com 2 decimais. 5.2.5.6. Campo 30 - Em se tratando de nota fiscal modelo 6, informar a data da leitura anterior, no formato AAAAMMDD. Nos demais casos, preencher com zeros;
 
-(11)95555-0003
+5.2.5.7. Campo 31 - Em se tratando de nota fiscal modelo 6, informar a data de leitura atual, no formato AAAAMMDD. Nos demais casos, preencher com zeros;
 
-11955550003
+5.2.5.8 Campo 32 - Informar a chave de acesso do documento fiscal eletrônico (CV115-e). Nas unidades federadas em que tal documento não tiver sido implementado, preencher com brancos;
 
-11955550001
+5.2.5.9 Campo 33 - Informar a data da autorização de emissão do documento fiscal eletrônico (CV115-e), no formato AAAAMMDD. Nas unidades federadas em que tal documento não tiver sido implementado, preencher com zeros;
 
-(11)95555-0004
+5.2.5.10. Campo 34 - Informar os dados dos documentos fiscais substituídos ou complementados nos casos de: a) documento fiscal emitido em substituição a outro que tenha sido objeto de estorno de débito (apenas para as unidades federadas que admitem esta hipótese) b) o campo 19 ter sido preenchido com “R” (documento fiscal emitido em substituição a um documento fiscal cancelado) ou com “C” (documento fiscal complementar). Devem ser informados: referência de apuração (4 algarismos), modelo
 
-11955550004
+237
 
-11955550001
+(2 caracteres), série (3 caracteres), número (9 algarismos) e data de emissão (8 algarismos), totalizando 30 caracteres, no seguinte formato: “AAMM_MO_SSS_NNNNNNNNN_AAAAMMDD”. Exemplo:
 
-(11)99999-1234
+“0901_22_A _000001234_20090131“, para o documento fiscal da referência “0901”, modelo “22”, série “A “, número “000001234”, emitido em 31/01/2009. Nos demais casos, preencher com brancos;
 
-11999991234
+5.2.5.11. Campo 35 - Campo reservado para uso futuro. Preencher com espaços em branco; 5.2.5.12. Campo 36 - Informar o código de autenticação digital obtido por meio da aplicação do algoritmo MD5 (Message Digest 5, vide item 11.7) de 128 bits na cadeia de caracteres formada pelos campos 01 a 35;
 
-5.2.5.2.1 Nos casos de planos de prestação de serviço telefônico corporativo, familiar ou similares, em substituição ao procedimento estabelecido no item 5.2.5.2 para emissão de um documento fiscal para cada terminal desse plano, a prestadora de serviço poderá emitir um único documento fiscal para o terminal principal englobando o valor total do plano (corporativo, familiar ou similar), desde que as demais informações inerentes aos terminais vinculados ao terminal principal sejam apresentadas em arquivo distinto, conforme leiaute estabelecido no Ato COTEPE 74/2017. (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01.06.18 – Conv. ICMS 29/18) 5.2.5.3. Campo 27 - Informar o CNPJ do emitente do documento fiscal. 5.2.5.4. Campo 28 - Informar o número ou o código da fatura comercial, atribuído pelo sistema de faturamento do emitente. 5.2.5.5. Campo 29 - Informar o valor total da fatura comercial, com 2 decimais. 5.2.5.6. Campo 30 - Em se tratando de nota fiscal modelo 6, informar a data da leitura anterior, no formato AAAAMMDD. Nos demais casos, preencher com zeros; 5.2.5.7. Campo 31 - Em se tratando de nota fiscal modelo 6, informar a data de leitura atual, no formato AAAAMMDD. Nos demais casos, preencher com zeros; 5.2.5.8 Campo 32 - Informar a chave de acesso do documento fiscal eletrônico (CV115-e). Nas unidades federadas em que tal documento não tiver sido implementado, preencher com brancos; 5.2.5.9 Campo 33 - Informar a data da autorização de emissão do documento fiscal eletrônico (CV115-e), no formato AAAAMMDD. Nas unidades federadas em que tal documento não tiver sido implementado, preencher com zeros; 5.2.5.10. Campo 34 - Informar os dados dos documentos fiscais substituídos ou complementados nos casos de: a) documento fiscal emitido em substituição a outro que tenha sido objeto de estorno de débito (apenas para as unidades federadas que admitem esta hipótese) b) o campo 19 ter sido preenchido com “R” (documento fiscal emitido em substituição a um documento fiscal cancelado) ou com “C” (documento fiscal complementar). Devem ser informados: referência de apuração (4 algarismos), modelo 237
+5.2.6. Deverá ser criado um único registro fiscal mestre para cada documento fiscal emitido. 6. Arquivo tipo ITEM DE DOCUMENTO FISCAL 6.1. O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal e número de item, em ordem crescente:
 
-(2 caracteres), série (3 caracteres), número (9 algarismos) e data de emissão (8 algarismos), totalizando 30 caracteres, no seguinte formato: “AAMM_MO_SSS_NNNNNNNNN_AAAAMMDD”. Exemplo: “0901_22_A _000001234_20090131“, para o documento fiscal da referência “0901”, modelo “22”, série “A “, número “000001234”, emitido em 31/01/2009. Nos demais casos, preencher com brancos; 5.2.5.11. Campo 35 - Campo reservado para uso futuro. Preencher com espaços em branco; 5.2.5.12. Campo 36 - Informar o código de autenticação digital obtido por meio da aplicação do algoritmo MD5 (Message Digest 5, vide item 11.7) de 128 bits na cadeia de caracteres formada pelos campos 01 a 35; 5.2.6. Deverá ser criado um único registro fiscal mestre para cada documento fiscal emitido. 6. Arquivo tipo ITEM DE DOCUMENTO FISCAL 6.1. O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal e número de item, em ordem crescente: N.
+| N. | Conteúdo | Tam | Posição |  | Formato |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Inicial | Final |  |
+| 01 | CNPJ ou CPF | 14 | 1 | 14 | N |
+| 02 | UF |  | 15 | 16 | X |
+| 03 | Classe do Consumo | 1 | 17 | 17 | N |
+| 04 | Fase ou Tipo de Utilização | 1 | 18 | 18 | N |
+| 05 | Grupo de Tensão | 2 | 19 | 20 | N |
+| 06 | Data de Emissão | 8 | 21 | 28 | N |
+| 07 | Modelo | 2 | 29 | 30 | N |
+| 08 | Série | 3 | 31 | 33 | X |
+| 09 | Número | 9 | 34 | 42 | N |
+| 10 | CFOP | 4 | 43 | 46 | N |
+| 11 | N. de ordem do Item | 3 | 47 | 49 | N |
+| 12 | Código do item | 10 | 50 | 59 | X |
+| 13 | Descrição do item | 40 | 60 | 99 | X |
+| 14 | Código de classificação do item | 4 | 100 | 103 | N |
+| 15 | Unidade | 6 | 104 | 109 | X |
+| 16 | Quantidade contratada (com 3 decimais) | 12 | 110 | 121 | N |
+| 17 | Quantidade medida (com 3 decimais) | 12 | 122 | 133 | N |
+| 18 | Total (com 2 decimais) | 11 | 134 | 144 | N |
+| 19 | Desconto / Redutores (com 2 decimais) | 11 | 145 | 155 | N |
+| 20 | Acréscimos e Despesas Acessórias (com 2 decimais) | 11 | 156 | 166 | N |
+| 21 | BC ICMS (com 2 decimais) | 11 | 167 | 177 | N |
+| 22 | ICMS (com 2 decimais) | 11 | 178 | 188 | N |
+| 23 | Operações Isentas ou não tributadas (com 2 decimais) | 11 | 189 | 199 | N |
+| 24 | Outros valores (com 2 decimais) | 11 | 200 | 210 | N |
+| 25 | Alíquota do ICMS (com 2 decimais) | 4 | 211 | 214 | N |
+| 26 | Situação | 1 | 215 | 215 | X |
+| 27 | Ano e Mês de referência de apuração | 4 | 216 | 219 | X |
 
-Conteúdo
+238
 
-Tam
+| 28 | Número do Contrato | 15 | 220 | 234 | X |
+| --- | --- | --- | --- | --- | --- |
+| 29 | Quantidade faturada (com 3 decimais) | 12 | 235 | 246 | N |
+| 30 | Tarifa Aplicada / Preço Médio Efetivo (com 6 decimais) | 11 | 247 | 257 | N |
+| 31 | Alíquota PIS/PASEP (com 4 decimais) | 6 | 258 | 263 | N |
+| 32 | PIS/PASEP (com 2 decimais) | 11 | 264 | 274 | N |
+| 33 | Alíquota COFINS (com 4 decimais) | 6 | 275 | 280 | N |
+| 34 | COFINS (com 2 decimais) | 11 | 281 | 291 | N |
+| 35 | Indicador de Desconto Judicial | 1 | 292 | 292 | X |
+| 36 | Tipo de Isenção/Redução de Base de Cálculo | 2 | 293 | 294 | N |
+| 37 | Brancos - reservado para uso futuro | 5 | 295 | 299 | X |
+| 38 | Código de Autenticação Digital do registro | 32 | 300 | 331 | X |
+|  | Total | 331 |  |  |  |
 
-01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19
+6.2. Observações 6.2.1. Informações referentes aos dados cadastrais do consumidor da energia elétrica ou tomador dos serviços de comunicação/telecomunicação.
 
-CNPJ ou CPF UF Classe do Consumo Fase ou Tipo de Utilização Grupo de Tensão Data de Emissão Modelo Série Número CFOP N. de ordem do Item Código do item Descrição do item Código de classificação do item Unidade Quantidade contratada (com 3 decimais) Quantidade medida (com 3 decimais) Total (com 2 decimais) Desconto / Redutores (com 2 decimais) Acréscimos e Despesas Acessórias (com 2 decimais) BC ICMS (com 2 decimais) ICMS (com 2 decimais) Operações Isentas ou não tributadas (com 2 decimais) Outros valores (com 2 decimais) Alíquota do ICMS (com 2 decimais) Situação Ano e Mês de referência de apuração
+6.2.1.1. Campo 01 - Informar o CNPJ ou CPF. Em se tratando de pessoa não obrigada à inscrição no PJ ou CPF, preencher o campo com zeros;
 
-14
+6.2.1.2. Campo 02 - Informar a sigla da UF da localização do consumidor da energia elétrica ou tomador dos serviços de comunicação/telecomunicação. Em se tratando de operações com exterior, preencher o campo com a expressão “EX”;
 
-20 21 22 23 24 25 26 27
+6.2.1.3. Campo 03 - Em se tratando de nota fiscal modelo 6, informar o código da classe de consumo da energia elétrica, utilizando tabela de item 11.1.1. Nos demais casos, preencher com zeros;
 
-Posição
+6.2.1.4. Campo 04 - Informar o código do tipo de ligação (Mono/Bi/Trifásico) ou tipo de utilização, conforme tabela de item 11.2;
 
-Formato
+6.2.1.5. Campo 05 - Informar o código do Grupo de Tensão, conforme tabela de item 11.3; 6.2.2. Informações referentes ao documento fiscal 6.2.2.1. Campo 06 - Informar a data de emissão do documento fiscal no formato AAAAMMDD; 6.2.2.2. Campo 07 - Informar o modelo do documento fiscal, conforme código da tabela de documentos fiscais, do item 11.4;
 
-Inicial Final 1 14 15 16 1 17 17 1 18 18 2 19 20 8 21 28 2 29 30 3 31 33 9 34 42 4 43 46 3 47 49 10 50 59 40 60 99 4 100 103 6 104 109 12 110 121 12 122 133 11 134 144 11 145 155
+6.2.2.3. Campo 08 - Informar a série do documento fiscal conforme informado no item 5.2.2.3, campo 11, do registro Mestre;
 
-N X N N N N N X N N N X X N X N N N N
+6.2.2.4. Campo 09 - Informar o número sequencial atribuído pelo sistema eletrônico de processamento de dados ao documento fiscal (vide item 2.1.2). O campo deverá ser alinhado à direita com as posições não significativas preenchidas com zeros;
 
-11 11 11
-
-156 167 178
-
-166 177 188
-
-N N N
-
-11 11 4 1 4
-
-189 200 211 215 216
-
-199 210 214 215 219
-
-N N N X X 238
-
-28 29 30 31 32 33 34 35 36 37 38
-
-Número do Contrato 15 Quantidade faturada (com 3 decimais) 12 Tarifa Aplicada / Preço Médio Efetivo (com 6 decimais) 11 Alíquota PIS/PASEP (com 4 decimais) 6 PIS/PASEP (com 2 decimais) 11 Alíquota COFINS (com 4 decimais) 6 COFINS (com 2 decimais) 11 Indicador de Desconto Judicial 1 Tipo de Isenção/Redução de Base de Cálculo 2 Brancos - reservado para uso futuro 5 Código de Autenticação Digital do registro 32 Total 331
-
-220 235
-
-234 246
-
-X N
-
-247 258 264 275 281 292 293 295 300
-
-257 263 274 280 291 292 294 299 331
-
-N N N N N X N X X
-
-6.2. Observações 6.2.1. Informações referentes aos dados cadastrais do consumidor da energia elétrica ou tomador dos serviços de comunicação/telecomunicação. 6.2.1.1. Campo 01 - Informar o CNPJ ou CPF. Em se tratando de pessoa não obrigada à inscrição no PJ ou CPF, preencher o campo com zeros; 6.2.1.2. Campo 02 - Informar a sigla da UF da localização do consumidor da energia elétrica ou tomador dos serviços de comunicação/telecomunicação. Em se tratando de operações com exterior, preencher o campo com a expressão “EX”; 6.2.1.3. Campo 03 - Em se tratando de nota fiscal modelo 6, informar o código da classe de consumo da energia elétrica, utilizando tabela de item 11.1.1. Nos demais casos, preencher com zeros; 6.2.1.4. Campo 04 - Informar o código do tipo de ligação (Mono/Bi/Trifásico) ou tipo de utilização, conforme tabela de item 11.2; 6.2.1.5. Campo 05 - Informar o código do Grupo de Tensão, conforme tabela de item 11.3; 6.2.2. Informações referentes ao documento fiscal 6.2.2.1. Campo 06 - Informar a data de emissão do documento fiscal no formato AAAAMMDD; 6.2.2.2. Campo 07 - Informar o modelo do documento fiscal, conforme código da tabela de documentos fiscais, do item 11.4; 6.2.2.3. Campo 08 - Informar a série do documento fiscal conforme informado no item 5.2.2.3, campo 11, do registro Mestre; 6.2.2.4. Campo 09 - Informar o número sequencial atribuído pelo sistema eletrônico de processamento de dados ao documento fiscal (vide item 2.1.2). O campo deverá ser alinhado à direita com as posições não significativas preenchidas com zeros; 6.2.3. Informações referentes aos itens de fornecimento de energia elétrica ou de prestação de serviços de comunicação/telecomunicação
+6.2.3. Informações referentes aos itens de fornecimento de energia elétrica ou de prestação de serviços de comunicação/telecomunicação
 
 239
 
@@ -6790,233 +6789,243 @@ N N N N N X N X X
 
 241
 
-6.2.6.9. Campo 38 - Informar o código de autenticação digital obtido por meio da aplicação do algoritmo MD5 (Message Digest 5, vide item 11.7) de 128 bits na cadeia de caracteres formada pelos campos 01 a 37. 6.2.7. Deverão ser criados tantos registros quantos forem os itens de cada documento fiscal emitido, sendo criado, no mínimo, um registro fiscal de item de documento fiscal para cada documento fiscal emitido. 7. Arquivo tipo DADOS CADASTRAIS DO DESTINATÁRIO DO DOCUMENTO FISCAL 7.1. O arquivo deverá ser composto por registros que contenham as seguintes informações, devendo ser apresentado um registro para cada documento fiscal contido no Arquivo MESTRE DE DOCUMENTO FISCAL, classificados pelo número do documento fiscal, em ordem crescente: N.
+6.2.6.9. Campo 38 - Informar o código de autenticação digital obtido por meio da aplicação do algoritmo MD5 (Message Digest 5, vide item 11.7) de 128 bits na cadeia de caracteres formada pelos campos 01 a 37.
 
-CONTEÚDO
+6.2.7. Deverão ser criados tantos registros quantos forem os itens de cada documento fiscal emitido, sendo criado, no mínimo, um registro fiscal de item de documento fiscal para cada documento fiscal emitido.
 
-1 2 3 4 5 6 7 8 9 10 11
+7. Arquivo tipo DADOS CADASTRAIS DO DESTINATÁRIO DO DOCUMENTO FISCAL 7.1. O arquivo deverá ser composto por registros que contenham as seguintes informações, devendo ser apresentado um registro para cada documento fiscal contido no Arquivo MESTRE DE DOCUMENTO FISCAL, classificados pelo número do documento fiscal, em ordem crescente:
 
-CNPJ ou CPF IE Razão Social Logradouro Número Complemento CEP Bairro Município UF Telefone de contato Código de identificação do consumidor ou 12 assinante Número do terminal telefônico ou da 13 unidade consumidora 14 UF de habilitação do terminal telefônico 15 Data de emissão 16 Modelo 17 Série 18 Número 19 Código do Município 20 Brancos - reservado para uso futuro 21 Código de Autenticação Digital do registro Total
+| N. | CONTEÚDO | TAM. | POSIÇÃO |  |  | FORMATO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | INICIAL |  | FINAL |  |
+| 1 | CNPJ ou CPF | 14 | 1 | 14 |  | N |
+| 2 | IE | 14 | 15 | 28 |  | X |
+| 3 | Razão Social | 35 | 29 | 63 |  | X |
+| 4 | Logradouro | 45 | 64 | 108 |  | X |
+| 5 | Número | 5 | 109 | 113 |  | N |
+| 6 | Complemento | 15 | 114 | 128 |  | X |
+| 7 | CEP | 8 | 129 | 136 |  | N |
+| 8 | Bairro | 15 | 137 | 151 |  | X |
+| 9 | Município | 30 | 152 | 181 |  | X |
+| 10 | UF | 2 | 182 | 183 |  | X |
+| 11 | Telefone de contato | 12 | 184 | 195 |  | X |
+| 12 | Código de identificação do consumidor ou assinante | 12 | 196 | 207 |  | X |
+| 13 | Número do terminal telefônico ou da unidade consumidora | 12 | 208 | 219 |  | X |
+| 14 | UF de habilitação do terminal telefônico | 2 | 220 | 221 |  | X |
+| 15 | Data de emissão | 8 | 222 | 229 |  | N |
+| 16 | Modelo | 2 | 230 | 231 |  | N |
+| 17 | Série | 3 | 232 | 234 |  | X |
+| 18 | Número | 9 | 235 | 243 |  | N |
+| 19 | Código do Município | 7 | 244 | 250 |  | N |
+| 20 | Brancos - reservado para uso futuro | 5 | 251 | 255 |  | X |
+| 21 | Código de Autenticação Digital do registro | 32 | 256 | 287 |  | X |
+|  | Total | 287 |  |  |  |  |
 
-TAM. 14 14 35 45 5 15 8 15 30 2 12
+7.2. Observações: 7.2.1. Informações referentes ao consumidor da energia elétrica ou do tomador dos serviços de comunicação/telecomunicação
 
-POSIÇÃO INICIAL FINAL 1 14 15 28 29 63 64 108 109 113 114 128 129 136 137 151 152 181 182 183 184 195
+7.2.1.1. Campo 01 -Informar o CNPJ ou CPF. Em se tratando de pessoa não obrigada à inscrição no CNPJ ou CPF, preencher o campo com zeros;
 
-FORMATO N X X X N X N X X X X
+7.2.1.2. Campo 02 - Informar a Inscrição Estadual. Em se tratando de pessoa não obrigada à inscrição estadual, preencher o campo com a expressão “ISENTO”;
 
-12
-
-196
-
-207
-
-12 2 8 2 3 9 7 5 32 287
-
-208 220 222 230 232 235 244 251 256
-
-219 221 229 231 234 243 250 255 287
-
-X X N N X N N X X
-
-7.2. Observações: 7.2.1. Informações referentes ao consumidor da energia elétrica ou do tomador dos serviços de comunicação/telecomunicação 7.2.1.1. Campo 01 -Informar o CNPJ ou CPF. Em se tratando de pessoa não obrigada à inscrição no CNPJ ou CPF, preencher o campo com zeros; 7.2.1.2. Campo 02 - Informar a Inscrição Estadual. Em se tratando de pessoa não obrigada à inscrição estadual, preencher o campo com a expressão “ISENTO”; 242
+242
 
 7.2.1.3. Campo 03 - Informar a razão social, denominação ou nome; 7.2.1.4. Campo 04 - Informar o Logradouro do endereço; 7.2.1.5. Campo 05 - Informar o Número do endereço; 7.2.1.6. Campo 06 - Informar o Complemento do endereço; 7.2.1.7. Campo 07 - Informar o CEP do endereço; 7.2.1.8. Campo 08 - Informar o Bairro do endereço; 7.2.1.9. Campo 09 - Informar o nome do Município do endereço, de acordo com a tabela de municípios elaborada pelo Instituto Brasileiro de Geografia e Estatística - IBGE. 7.2.1.10. Campo 10 - Informar a sigla da UF do endereço. Em se tratando de operações com o exterior, preencher o campo com a expressão “EX”; 7.2.1.11. Campo 11 - Informar a localidade de registro e o número do telefone de contato no formato “LLNNNNNNNN”, onde “LL” é o código da localidade e “NNNNNNNN” o número de identificação do terminal/aparelho telefônico. No caso de número de identificação do terminal com 9 (nove) dígitos, utilizar o formato “LLNNNNNNNNN” 7.2.1.12. Campo 12Informar o código de identificação do consumidor ou assinante utilizado pelo contribuinte 7.2.1.13. Campo 13 - Preencher com o número do terminal telefônico ou da unidade consumidora informado no campo 22 do registro Mestre (item 5.2.4.4). Nos demais casos, deixar em branco; 7.2.1.14. Campo 14 - Informar a sigla da UF de habilitação do terminal/aparelho telefônico, deixando em branco nos demais casos; 7.2.2. Informações de Controle 7.2.2.1. Campo 15 - Informar a data de emissão do documento fiscal no formato AAAAMMDD; 7.2.2.2. Campo 16 - Informar o modelo do documento fiscal, conforme código da tabela de documentos fiscais, do item 11.4; 7.2.2.3. Campo 17 - Informar a série do documento fiscal conforme informado no item 5.2.2.3, campo 11 do registro Mestre; 7.2.2.4. Campo 18 - Informar o número sequencial atribuído pelo sistema eletrônico de processamento de dados ao documento fiscal (vide item 2.1.2); 7.2.2.5. Campo 19 - Informar o código do município de acordo com a tabela de municípios elaborada pelo Instituto Brasileiro de Geografia e Estatística - IBGE; 7.2.2.6. Campo 20 - Brancos, reservado para uso futuro; 7.2.2.7. Campo 21 - Informar o código de autenticação digital obtido por meio da aplicação do algoritmo MD5 (Message Digest 5, vide item 11.7) de 128 bits na cadeia de caracteres formada pelos campos 01 a 20. 243
 
-8. Arquivo de CONTROLE E IDENTIFICAÇÃO 8.1. Para cada volume, o Programa Validador de Arquivos criará um arquivo de controle e identificação, que será composto por um único registro, com as seguintes informações: (NR dada pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01/06/18 – Conv. ICMS 29/18) Campo n. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37
-
-Conteúdo CNPJ IE Razão Social Endereço CEP Bairro Município UF Responsável pela apresentação Cargo Telefone E-mail Quantidade de registros do arquivo Mestre do Documento Fiscal Quantidade de notas fiscais canceladas Data de emissão do primeiro documento fiscal Data de emissão do último documento fiscal Número do primeiro documento fiscal Número do último documento fiscal Valor Total (com 2 decimais) BC ICMS (com 2 decimais) ICMS (com 2 decimais) Operações Isentas ou não tributadas (com 2 decimais) Outros valores que não compõe a BC do ICMS (com 2 decimais) Nome do Arquivo Mestre do Documento Fiscal Status de retificação ou substituição do arquivo Código de Autenticação Digital do arquivo Mestre do Documento Fiscal Quantidade de registros do arquivo Item de Documento Fiscal Quantidade de itens cancelados Data de emissão do primeiro documento fiscal Data de emissão do último documento fiscal Número do primeiro documento fiscal Número do último documento fiscal Total (com 2 decimais) Descontos (com 2 decimais) Acréscimos e Despesas Acessórias (com 2 decimais) BC ICMS (com 2 decimais) ICMS (com 2 decimais)
-
-Posição Formato Tamanho Inicial Final 18 1 18 X 15 19 33 X 50 34 83 X 50 84 133 X 9 134 142 X 30 143 172 X 30 173 202 X 2 203 204 X 30 205 234 X 20 235 254 X 12 255 266 X 40 267 306 X 7
-
-307
-
-313
-
-7 8 8 9 9 14 14 14 14
-
-314 321 329 337 346 355 369 383 397
-
-320 328 336 345 354 368 382 396 410
-
-N N N N N N N N N
-
-14
-
-411
-
-424
-
-40 1
-
-425 465
-
-464 465
-
-X X
-
-32
-
-466
-
-497
-
-498
-
-506
-
-7 8 8 9 9 14 14 14 14 14
-
-507 514 522 530 539 548 562 576 590 604
-
-513 521 529 538 547 561 575 589 603 617
-
-N N N N N N N N N N 244
-
-38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82
-
-Operações Isentas ou não tributadas (com 2 decimais) Outros valores que não compõem a BC do ICMS (com 2 decimais) Nome do Arquivo Item do Documento Fiscal Status de retificação ou substituição do arquivo Código de Autenticação Digital do arquivo Item de Documento Fiscal Quantidade de registros do arquivo Dados Cadastrais do Destinatário do Documento Fiscal Nome do Arquivo Dados Cadastrais do Destinatário do Documento Fiscal Status de retificação ou substituição do arquivo Código de Autenticação Digital do arquivo Dados Cadastrais do Destinatário do Documento Fiscal Versão do programa Validador utilizado na validação Chave de Controle do Recibo de Entrega Quantidade de Advertências encontradas Referência Modelo Série Volume Situação_Versão Nome do arquivo compactado Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Brancos - reservado para uso futuro Código de Autenticação Digital do registro Total
-
-14
-
-618
-
-631
-
-14
-
-632
-
-645
-
-40 1
-
-646 686
-
-685 686
-
-X X
-
-32
-
-687
-
-718
-
-719
-
-725
-
-40
-
-726
-
-765
-
-766
-
-766
-
-32
-
-767
-
-798
-
-3 6 9 4 2 3 3 3 60 9 14 14 14 14 14 9 14 14 14 14 14 9 14 14 14 14 14 9 14 14 14 14 14 32 64 32 1335
-
-799 802 808 817 821 823 826 829 832 892 901 915 929 943 957 971 980 994 1008 1022 1036 1050 1059 1073 1087 1101 1115 1129 1138 1152 1166 1180 1194 1208 1240 1304
-
-801 807 816 820 822 825 828 831 891 900 914 928 942 956 970 979 993 1007 1021 1035 1049 1058 1072 1086 1100 1114 1128 1137 1151 1165 1179 1193 1207 1239 1303 1335
-
-N X N N N X X X X N N N N N N N N N N N N N N N N N N N N N N N N X X X 245
-
-Redação Anterior: 8.1. Para cada volume, deverá ser criado um arquivo de controle e identificação, o qual será composto por um único registro, com as seguintes informações: Campo n. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
-
-Conteúdo CNPJ IE Razão Social Endereço CEP Bairro Município UF Responsável pela apresentação Cargo Telefone e-mail Quantidade de registros do arquivo Mestre do Documento Fiscal Quantidade de notas fiscais canceladas Data de emissão do primeiro documento fiscal Data de emissão do último documento fiscal Número do primeiro documento fiscal Número do último documento fiscal Valor Total (com 2 decimais) BC ICMS (com 2 decimais) ICMS (com 2 decimais) Operações Isentas ou não tributadas (com 2 decimais) Outros valores que não compõe a BC do ICMS (com 2 decimais) Nome do Arquivo Mestre do Documento Fiscal Status de retificação ou substituição do arquivo Código de Autenticação Digital do arquivo Mestre do Documento Fiscal Quantidade de registros do arquivo Item de Documento Fiscal Quantidade de itens cancelados Data de emissão do primeiro documento fiscal Data de emissão do último documento fiscal Número do primeiro documento fiscal Número do último documento fiscal Total (com 2 decimais) Descontos (com 2 decimais) Acréscimos e Despesas Acessórias (com 2 decimais) BC ICMS (com 2 decimais) ICMS (com 2 decimais) Operações Isentas ou não tributadas (com 2 decimais) Outros valores que não compõe a BC do ICMS (com 2 decimais) Nome do Arquivo Item do Documento Fiscal Status de retificação ou substituição do arquivo Código de Autenticação Digital do arquivo Item de Documento Fiscal Quantidade de registros do arquivo Dados Cadastrais do Destinatário do Documento Fiscal Nome do Arquivo Dados Cadastrais do Destinatário do Documento Fiscal Status de retificação ou substituição do arquivo Código de Autenticação Digital do arquivo Dados Cadastrais do Destinatário do Documento Fiscal
-
-Tam. 18 15 50 50 9 30 30 2 30 20 12 40
-
-Posição Inicial Final 1 18 19 33 34 83 84 133 134 142 143 172 173 202 203 204 205 234 235 254 255 266 267 306
-
-Formato X X X X X X X X X X N X
-
-7 7 8 8 9 9 14 14 14 14
-
-307 314 321 329 337 346 355 369 383 397
-
-313 320 328 336 345 354 368 382 396 410
-
-N N N N N N N N N N
-
-14 15 1
-
-411 425 440
-
-424 439 440
-
-N X X
-
-32
-
-441
-
-472
-
-9 7 8 8 9 9 14 14 14 14 14 14
-
-473 482 489 497 505 514 523 537 551 565 579 593
-
-481 488 496 504 513 522 536 550 564 578 592 606
-
-N N N N N N N N N N N N
-
-14 15 1
-
-607 621 636
-
-620 635 636
-
-N X X
-
-32
-
-637
-
-668
-
-669
-
-675
-
-15 1
-
-676 691
-
-690 691
-
-X X
-
-32
-
-692
-
-723
-
-X 246
-
-47 48 49 50 51
-
-Versão do programa Validador utilizado na validação Chave de Controle do Recibo de Entrega Quantidade de Advertências encontradas Brancos - reservado para uso futuro Código de Autenticação Digital do registro Total
-
-3 9 9 24 32 797
-
-724 727 733 742 766
-
-726 732 741 765 797
-
-N X N X X
-
-8.2. Observações (NR dada pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01/06/18 – Conv. ICMS 29/18) 8.2.1. Identificação do Estabelecimento Informante: 8.2.1.1. Campo 01 - CPNJ, no formato 99.999.999/9999-99; 8.2.1.2. Campo 02 - Inscrição Estadual, no formato utilizado pela unidade federada; 8.2.1.3. Campo 03 - Razão Social ou Denominação; 8.2.1.4. Campo 04 - Endereço completo; 8.2.1.5. Campo 05 - CEP, no formato 99999-999; 8.2.1.6. Campo 06 - Bairro; 8.2.1.7. Campo 07 - Município; 8.2.1.8. Campo 08 - Sigla da unidade da federação; 8.2.2. Identificação da pessoa responsável pelas informações; 8.2.2.1. Campo 09 - Nome; 8.2.2.2. Campo 10 - Cargo; 8.2.2.3. Campo 11 - Telefone de contato, no formato LL-NNNNNNNNN, totalizando 12 posições, podendo conter 1 (um) espaço em branco à direita quando o telefone for de 8 dígitos; 8.2.2.4. Campo 12 - E-mail de contato; 8.2.3. Informações relativas ao Arquivo MESTRE DE DOCUMENTO FISCAL; 8.2.3.1. Campo 13 - Quantidade de registros do arquivo MESTRE DE DOCUMENTO FISCAL; 8.2.3.2. Campo 14 - Quantidade de documentos fiscais cancelados; 8.2.3.3. Campo 15 - Data de emissão do primeiro documento fiscal; 8.2.3.4. Campo 16 - Data de emissão do último documento fiscal; 8.2.3.5. Campo 17 - Número do primeiro documento fiscal; 8.2.3.6. Campo 18 - Número do último documento fiscal; 8.2.3.7. Campo 19 - Somatório do Valor Total (campo 14 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados; 8.2.3.8. Campo 20 - Somatório da BC ICMS (campo 15 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados; 8.2.3.9. Campo 21 - Somatório do ICMS (campo 16 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados; 8.2.3.10. Campo 22 - Somatório das Operações isentas ou não tributadas (campo 17 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados; 8.2.3.11. Campo 23 - Somatório dos Outros valores que não compõem a BC do ICMS (campo 18 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados; 8.2.3.12. Campo 24 - Nome do arquivo MESTRE DE DOCUMENTO FISCAL; 8.2.3.13. Campo 25 - Indicador do Status do arquivo: normal (N) ou substituto (S); 8.2.3.14. Campo 26 - Código de autenticação digital obtido através da aplicação do algoritmo MD5 (Message Digest 5) no arquivo MESTRE DE DOCUMENTO FISCAL; 8.2.4. Informações relativas ao arquivo ITEM DE DOCUMENTO FISCAL: 8.2.4.1. Campo 27 - Quantidade de registros do arquivo ITEM DE DOCUMENTO FISCAL; 8.2.4.2. Campo 28 - Quantidade de registro de Item de Documento Fiscal cancelados; 8.2.4.3. Campo 29 - Data de emissão do primeiro documento fiscal; 8.2.4.4. Campo 30 - Data de emissão do último documento fiscal; 8.2.4.5. Campo 31 - Número do primeiro documento fiscal; 8.2.4.6. Campo 32 - Número do último documento fiscal; 247
+8. Arquivo de CONTROLE E IDENTIFICAÇÃO 8.1. Para cada volume, o Programa Validador de Arquivos criará um arquivo de controle e identificação, que será composto por um único registro, com as seguintes informações: (NR dada pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01/06/18 – Conv. ICMS 29/18)
+
+| Campo |  |  | Posição |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Conteúdo |  |  |  | Formato |
+| n. |  | Tamanho | Inicial | Final |  |
+| 1 | CNPJ | 18 | 1 | 18 | X |
+| 2 | IE | 15 | 19 | 33 | X |
+| 3 | Razão Social | 50 | 34 | 83 | X |
+| 4 | Endereço | 50 | 84 | 133 | X |
+| 5 | CEP | 9 | 134 | 142 | X |
+| 6 | Bairro | 30 | 143 | 172 | X |
+| 7 | Município | 30 | 173 | 202 | X |
+| 8 | UF | 2 | 203 | 204 | X |
+| 9 | Responsável pela apresentação | 30 | 205 | 234 | X |
+| 10 | Cargo | 20 | 235 | 254 | X |
+| 11 | Telefone | 12 | 255 | 266 | X |
+| 12 | E-mail | 40 | 267 | 306 | X |
+|  | Quantidade de registros do arquivo Mestre do | 7 | 307 | 313 |  |
+| 13 |  |  |  |  | N |
+|  | Documento Fiscal |  |  |  |  |
+| 14 | Quantidade de notas fiscais canceladas | 7 | 314 | 320 | N |
+| 15 | Data de emissão do primeiro documento fiscal | 8 | 321 | 328 | N |
+| 16 | Data de emissão do último documento fiscal | 8 | 329 | 336 | N |
+| 17 | Número do primeiro documento fiscal | 9 | 337 | 345 | N |
+| 18 | Número do último documento fiscal | 9 | 346 | 354 | N |
+| 19 | Valor Total (com 2 decimais) | 14 | 355 | 368 | N |
+| 20 | BC ICMS (com 2 decimais) | 14 | 369 | 382 | N |
+| 21 | ICMS (com 2 decimais) | 14 | 383 | 396 | N |
+| 22 | Operações Isentas ou não tributadas (com 2 decimais) | 14 | 397 | 410 | N |
+|  | Outros valores que não compõe a BC do ICMS (com 2 | 14 | 411 | 424 |  |
+| 23 |  |  |  |  | N |
+|  | decimais) |  |  |  |  |
+| 24 | Nome do Arquivo Mestre do Documento Fiscal | 40 | 425 | 464 | X |
+| 25 | Status de retificação ou substituição do arquivo | 1 | 465 | 465 | X |
+|  | Código de Autenticação Digital do arquivo Mestre do | 32 | 466 | 497 |  |
+| 26 |  |  |  |  | X |
+|  | Documento Fiscal |  |  |  |  |
+|  | Quantidade de registros do arquivo Item de | 9 | 498 | 506 |  |
+| 27 |  |  |  |  | N |
+|  | Documento Fiscal |  |  |  |  |
+| 28 | Quantidade de itens cancelados | 7 | 507 | 513 | N |
+| 29 | Data de emissão do primeiro documento fiscal | 8 | 514 | 521 | N |
+| 30 | Data de emissão do último documento fiscal | 8 | 522 | 529 | N |
+| 31 | Número do primeiro documento fiscal | 9 | 530 | 538 | N |
+| 32 | Número do último documento fiscal | 9 | 539 | 547 | N |
+| 33 | Total (com 2 decimais) | 14 | 548 | 561 | N |
+| 34 | Descontos (com 2 decimais) | 14 | 562 | 575 | N |
+| 35 | Acréscimos e Despesas Acessórias (com 2 decimais) | 14 | 576 | 589 | N |
+| 36 | BC ICMS (com 2 decimais) | 14 | 590 | 603 | N |
+| 37 | ICMS (com 2 decimais) | 14 | 604 | 617 | N |
+
+244
+
+| 38 | Operações Isentas ou não tributadas (com 2 decimais) | 14 |  | 618 |  | 631 |  | N |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Outros valores que não compõem a BC do ICMS | 14 |  | 632 |  | 645 |  |  |
+| 39 |  |  |  |  |  |  |  | N |
+|  | (com 2 decimais) |  |  |  |  |  |  |  |
+| 40 | Nome do Arquivo Item do Documento Fiscal | 40 |  | 646 |  | 685 |  | X |
+| 41 | Status de retificação ou substituição do arquivo | 1 |  | 686 |  | 686 |  | X |
+|  | Código de Autenticação Digital do arquivo Item de | 32 |  | 687 |  | 718 |  |  |
+| 42 |  |  |  |  |  |  |  | X |
+|  | Documento Fiscal |  |  |  |  |  |  |  |
+|  | Quantidade de registros do arquivo Dados Cadastrais | 7 |  | 719 |  | 725 |  |  |
+| 43 |  |  |  |  |  |  |  | N |
+|  | do Destinatário do Documento Fiscal |  |  |  |  |  |  |  |
+|  | Nome do Arquivo Dados Cadastrais do Destinatário | 40 |  | 726 |  | 765 |  |  |
+| 44 |  |  |  |  |  |  |  | X |
+|  | do Documento Fiscal |  |  |  |  |  |  |  |
+| 45 | Status de retificação ou substituição do arquivo | 1 |  | 766 |  | 766 |  | X |
+|  | Código de Autenticação Digital do arquivo Dados | 32 |  | 767 |  | 798 |  |  |
+| 46 |  |  |  |  |  |  |  | X |
+|  | Cadastrais do Destinatário do Documento Fiscal |  |  |  |  |  |  |  |
+| 47 | Versão do programa Validador utilizado na validação | 3 |  | 799 |  | 801 |  | N |
+| 48 | Chave de Controle do Recibo de Entrega | 6 |  | 802 |  | 807 |  | X |
+| 49 | Quantidade de Advertências encontradas | 9 |  | 808 |  | 816 |  | N |
+| 50 | Referência | 4 |  | 817 |  | 820 |  | N |
+| 51 | Modelo | 2 |  | 821 |  | 822 |  | N |
+| 52 | Série | 3 |  | 823 |  | 825 |  | X |
+| 53 | Volume | 3 |  | 826 |  | 828 |  | X |
+| 54 | Situação_Versão | 3 |  | 829 |  | 831 |  | X |
+| 55 | Nome do arquivo compactado | 60 |  | 832 |  | 891 |  | X |
+| 56 | Brancos - reservado para uso futuro | 9 |  | 892 |  | 900 |  | N |
+| 57 | Brancos - reservado para uso futuro | 14 |  | 901 |  | 914 |  | N |
+| 58 | Brancos - reservado para uso futuro | 14 |  | 915 |  | 928 |  | N |
+| 59 | Brancos - reservado para uso futuro | 14 |  | 929 |  | 942 |  | N |
+| 60 | Brancos - reservado para uso futuro | 14 |  | 943 |  | 956 |  | N |
+| 61 | Brancos - reservado para uso futuro | 14 |  | 957 |  | 970 |  | N |
+| 62 | Brancos - reservado para uso futuro | 9 |  | 971 |  | 979 |  | N |
+| 63 | Brancos - reservado para uso futuro | 14 |  | 980 |  | 993 |  | N |
+| 64 | Brancos - reservado para uso futuro | 14 |  | 994 |  | 1007 |  | N |
+| 65 | Brancos - reservado para uso futuro | 14 |  | 1008 |  | 1021 |  | N |
+| 66 | Brancos - reservado para uso futuro | 14 |  | 1022 |  | 1035 |  | N |
+| 67 | Brancos - reservado para uso futuro | 14 |  | 1036 |  | 1049 |  | N |
+| 68 | Brancos - reservado para uso futuro | 9 |  | 1050 |  | 1058 |  | N |
+| 69 | Brancos - reservado para uso futuro | 14 |  | 1059 |  | 1072 |  | N |
+| 70 | Brancos - reservado para uso futuro | 14 |  | 1073 |  | 1086 |  | N |
+| 71 | Brancos - reservado para uso futuro | 14 |  | 1087 |  | 1100 |  | N |
+| 72 | Brancos - reservado para uso futuro | 14 |  | 1101 |  | 1114 |  | N |
+| 73 | Brancos - reservado para uso futuro | 14 |  | 1115 |  | 1128 |  | N |
+| 74 | Brancos - reservado para uso futuro | 9 |  | 1129 |  | 1137 |  | N |
+| 75 | Brancos - reservado para uso futuro | 14 |  | 1138 |  | 1151 |  | N |
+| 76 | Brancos - reservado para uso futuro | 14 |  | 1152 |  | 1165 |  | N |
+| 77 | Brancos - reservado para uso futuro | 14 |  | 1166 |  | 1179 |  | N |
+| 78 | Brancos - reservado para uso futuro | 14 |  | 1180 |  | 1193 |  | N |
+| 79 | Brancos - reservado para uso futuro | 14 |  | 1194 |  | 1207 |  | N |
+| 80 | Brancos - reservado para uso futuro | 32 |  | 1208 |  | 1239 |  | X |
+| 81 | Brancos - reservado para uso futuro | 64 |  | 1240 |  | 1303 |  | X |
+| 82 | Código de Autenticação Digital do registro | 32 |  | 1304 |  | 1335 |  | X |
+|  | Total | 1335 |  |  |  |  |  |  |
+
+245
+
+Redação Anterior: 8.1. Para cada volume, deverá ser criado um arquivo de controle e identificação, o qual será composto por um único registro, com as seguintes informações:
+
+| Campo n. | Conteúdo | Tam. | Posição |  | Formato |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Inicial | Final |  |
+| 1 | CNPJ | 18 | 1 | 18 | X |
+| 2 | IE | 15 | 19 | 33 | X |
+| 3 | Razão Social | 50 | 34 | 83 | X |
+| 4 | Endereço | 50 | 84 | 133 | X |
+| 5 | CEP | 9 | 134 | 142 | X |
+| 6 | Bairro | 30 | 143 | 172 | X |
+| 7 | Município | 30 | 173 | 202 | X |
+| 8 | UF | 2 | 203 | 204 | X |
+| 9 | Responsável pela apresentação | 30 | 205 | 234 | X |
+| 10 | Cargo | 20 | 235 | 254 | X |
+| 11 | Telefone | 12 | 255 | 266 | N |
+| 12 | e-mail | 40 | 267 | 306 | X |
+| 13 | Quantidade de registros do arquivo Mestre do Documento Fiscal | 7 | 307 | 313 | N |
+| 14 | Quantidade de notas fiscais canceladas | 7 | 314 | 320 | N |
+| 15 | Data de emissão do primeiro documento fiscal | 8 | 321 | 328 | N |
+| 16 | Data de emissão do último documento fiscal | 8 | 329 | 336 | N |
+| 17 | Número do primeiro documento fiscal | 9 | 337 | 345 | N |
+| 18 | Número do último documento fiscal | 9 | 346 | 354 | N |
+| 19 | Valor Total (com 2 decimais) | 14 | 355 | 368 | N |
+| 20 | BC ICMS (com 2 decimais) | 14 | 369 | 382 | N |
+| 21 | ICMS (com 2 decimais) | 14 | 383 | 396 | N |
+| 22 | Operações Isentas ou não tributadas (com 2 decimais) | 14 | 397 | 410 | N |
+| 23 | Outros valores que não compõe a BC do ICMS (com 2 decimais) | 14 | 411 | 424 | N |
+| 24 | Nome do Arquivo Mestre do Documento Fiscal | 15 | 425 | 439 | X |
+| 25 | Status de retificação ou substituição do arquivo | 1 | 440 | 440 | X |
+| 26 | Código de Autenticação Digital do arquivo Mestre do Documento Fiscal | 32 | 441 | 472 | X |
+| 27 | Quantidade de registros do arquivo Item de Documento Fiscal | 9 | 473 | 481 | N |
+| 28 | Quantidade de itens cancelados | 7 | 482 | 488 | N |
+| 29 | Data de emissão do primeiro documento fiscal | 8 | 489 | 496 | N |
+| 30 | Data de emissão do último documento fiscal | 8 | 497 | 504 | N |
+| 31 | Número do primeiro documento fiscal | 9 | 505 | 513 | N |
+| 32 | Número do último documento fiscal | 9 | 514 | 522 | N |
+| 33 | Total (com 2 decimais) | 14 | 523 | 536 | N |
+| 34 | Descontos (com 2 decimais) | 14 | 537 | 550 | N |
+| 35 | Acréscimos e Despesas Acessórias (com 2 decimais) | 14 | 551 | 564 | N |
+| 36 | BC ICMS (com 2 decimais) | 14 | 565 | 578 | N |
+| 37 | ICMS (com 2 decimais) | 14 | 579 | 592 | N |
+| 38 | Operações Isentas ou não tributadas (com 2 decimais) | 14 | 593 | 606 | N |
+| 39 | Outros valores que não compõe a BC do ICMS (com 2 decimais) | 14 | 607 | 620 | N |
+| 40 | Nome do Arquivo Item do Documento Fiscal | 15 | 621 | 635 | X |
+| 41 | Status de retificação ou substituição do arquivo | 1 | 636 | 636 | X |
+| 42 | Código de Autenticação Digital do arquivo Item de Documento Fiscal | 32 | 637 | 668 | X |
+| 43 | Quantidade de registros do arquivo Dados Cadastrais do Destinatário do Documento Fiscal | 7 | 669 | 675 | N |
+| 44 | Nome do Arquivo Dados Cadastrais do Destinatário do Documento Fiscal | 15 | 676 | 690 | X |
+| 45 | Status de retificação ou substituição do arquivo | 1 | 691 | 691 | X |
+| 46 | Código de Autenticação Digital do arquivo Dados Cadastrais do Destinatário do Documento Fiscal | 32 | 692 | 723 | X |
+
+246
+
+| 47 | Versão do programa Validador utilizado na validação | 3 | 724 | 726 | N |
+| --- | --- | --- | --- | --- | --- |
+| 48 | Chave de Controle do Recibo de Entrega | 9 | 727 | 732 | X |
+| 49 | Quantidade de Advertências encontradas | 9 | 733 | 741 | N |
+| 50 | Brancos - reservado para uso futuro | 24 | 742 | 765 | X |
+| 51 | Código de Autenticação Digital do registro | 32 | 766 | 797 | X |
+|  | Total | 797 |  |  |  |
+
+8.2. Observações (NR dada pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01/06/18 – Conv. ICMS 29/18)
+
+8.2.1. Identificação do Estabelecimento Informante: 8.2.1.1. Campo 01 - CPNJ, no formato 99.999.999/9999-99; 8.2.1.2. Campo 02 - Inscrição Estadual, no formato utilizado pela unidade federada; 8.2.1.3. Campo 03 - Razão Social ou Denominação; 8.2.1.4. Campo 04 - Endereço completo; 8.2.1.5. Campo 05 - CEP, no formato 99999-999; 8.2.1.6. Campo 06 - Bairro; 8.2.1.7. Campo 07 - Município; 8.2.1.8. Campo 08 - Sigla da unidade da federação; 8.2.2. Identificação da pessoa responsável pelas informações; 8.2.2.1. Campo 09 - Nome; 8.2.2.2. Campo 10 - Cargo; 8.2.2.3. Campo 11 - Telefone de contato, no formato LL-NNNNNNNNN, totalizando 12 posições, podendo conter 1 (um) espaço em branco à direita quando o telefone for de 8 dígitos;
+
+8.2.2.4. Campo 12 - E-mail de contato; 8.2.3. Informações relativas ao Arquivo MESTRE DE DOCUMENTO FISCAL; 8.2.3.1. Campo 13 - Quantidade de registros do arquivo MESTRE DE DOCUMENTO FISCAL; 8.2.3.2. Campo 14 - Quantidade de documentos fiscais cancelados; 8.2.3.3. Campo 15 - Data de emissão do primeiro documento fiscal; 8.2.3.4. Campo 16 - Data de emissão do último documento fiscal; 8.2.3.5. Campo 17 - Número do primeiro documento fiscal; 8.2.3.6. Campo 18 - Número do último documento fiscal; 8.2.3.7. Campo 19 - Somatório do Valor Total (campo 14 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados;
+
+8.2.3.8. Campo 20 - Somatório da BC ICMS (campo 15 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados;
+
+8.2.3.9. Campo 21 - Somatório do ICMS (campo 16 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados;
+
+8.2.3.10. Campo 22 - Somatório das Operações isentas ou não tributadas (campo 17 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados;
+
+8.2.3.11. Campo 23 - Somatório dos Outros valores que não compõem a BC do ICMS (campo 18 do arquivo MESTRE DE DOCUMENTO FISCAL), não incluir os valores dos documentos fiscais cancelados;
+
+8.2.3.12. Campo 24 - Nome do arquivo MESTRE DE DOCUMENTO FISCAL; 8.2.3.13. Campo 25 - Indicador do Status do arquivo: normal (N) ou substituto (S); 8.2.3.14. Campo 26 - Código de autenticação digital obtido através da aplicação do algoritmo MD5 (Message Digest 5) no arquivo MESTRE DE DOCUMENTO FISCAL;
+
+8.2.4. Informações relativas ao arquivo ITEM DE DOCUMENTO FISCAL: 8.2.4.1. Campo 27 - Quantidade de registros do arquivo ITEM DE DOCUMENTO FISCAL; 8.2.4.2. Campo 28 - Quantidade de registro de Item de Documento Fiscal cancelados; 8.2.4.3. Campo 29 - Data de emissão do primeiro documento fiscal; 8.2.4.4. Campo 30 - Data de emissão do último documento fiscal; 8.2.4.5. Campo 31 - Número do primeiro documento fiscal; 8.2.4.6. Campo 32 - Número do último documento fiscal;
+
+247
 
 8.2.4.7. Campo 33 - Somatório do Total (campo 18 do arquivo ITEM DE DOCUMENTO FISCAL), não incluir os valores dos itens cancelados; 8.2.4.8. Campo 34 - Somatório dos Descontos (campo 19 do arquivo ITEM DE DOCUMENTO FISCAL), não incluir os valores dos itens cancelados; 8.2.4.9. Campo 35 - Somatório dos Acréscimos e Despesas Acessórias (campo 20 do arquivo ITEM DE DOCUMENTO FISCAL), não incluir os valores dos itens cancelados; 8.2.4.10. Campo 36 - Somatório da BC ICMS (campo 21 do arquivo ITEM DE DOCUMENTO FISCAL), não incluir os valores dos itens cancelados; 8.2.4.11. Campo 37 - Somatório do ICMS (campo 22 do arquivo ITEM DE DOCUMENTO FISCAL), não incluir os valores dos itens cancelados; 8.2.4.12. Campo 38 - Somatório das Operações isentas ou não tributadas (campo 23 do arquivo ITEM DE DOCUMENTO FISCAL), não incluir os valores dos itens cancelados; 8.2.4.13. Campo 39 - Somatório dos Outros valores que não compõem a BC do ICMS (campo 24 do arquivo ITEM DE DOCUMENTO FISCAL), não incluir os valores dos itens cancelados; 8.2.4.14. Campo 40 - Nome do arquivo ITEM DE DOCUMENTO FISCAL; 8.2.4.15. Campo 41 - Indicador do Status do arquivo: normal (N) ou substituto (S); 8.2.4.16. Campo 42 - Código de autenticação digital obtido através da aplicação do algoritmo MD5 (Message Digest 5) no arquivo ITEM DE DOCUMENTO FISCAL; 8.2.5. Informações relativas ao arquivo DADOS CADASTRAIS DO DESTINATÁRIO DO DOCUMENTO FISCAL; 8.2.5.1. Campo 43 - Quantidade de registros do arquivo DADOS CADASTRAIS DO DESTINATÁRIO DO DOCUMENTO FISCAL; 8.2.5.2. Campo 44 - Nome do arquivo Dados Cadastrais do Destinatário do Documento Fiscal; 8.2.5.3. Campo 45 - Indicador do Status do arquivo: normal (N) ou substituto (S); 8.2.5.4. Campo 46 - Código de autenticação digital obtido através da aplicação do algoritmo MD5 (Message Digest 5) no arquivo DADOS CADASTRAIS DO DESTINATÁRIO DO DOCUMENTO FISCAL; 8.2.6. Informações de Controle: 8.2.6.1. Campo 47 - Versão do programa Validador utilizado para gerar o arquivo de CONTROLE E IDENTIFICAÇÃO; 8.2.6.2. Campo 48 - Chave de Controle do Recibo de Entrega; 8.2.6.3. Campo 49 - Quantidade de Advertências encontradas na validação; 8.2.6.4. Campo 50 - Ano e mês da referência de apuração do ICMS, no formato AAMM; 8.2.6.5. Campo 51 - Modelo do documento fiscal; 8.2.6.6. Campo 52 - Série do documento fiscal; 8.2.6.7. Campo 53 - Número sequencial do volume do arquivo Mestre; 8.2.6.8. Campo 54 - Situação e versão do arquivo (N01 = Normal, S01 = 1º substituto, S02 = 2º substituto, ...); 8.2.6.9. Campo 55 - Nome do arquivo compactado, para transmissão via TED; 8.2.6.10. Campo 56 - Brancos - reservado para uso futuro; 8.2.6.11. Campo 57 - Brancos - reservado para uso futuro; 8.2.6.12. Campo 58 - Brancos - reservado para uso futuro; 8.2.6.13. Campo 59 - Brancos - reservado para uso futuro; 8.2.6.14. Campo 60 - Brancos - reservado para uso futuro; 8.2.6.15. Campo 61 - Brancos - reservado para uso futuro; 8.2.6.16. Campo 62 - Brancos - reservado para uso futuro; 8.2.6.17. Campo 63 - Brancos - reservado para uso futuro; 8.2.6.18. Campo 64 - Brancos - reservado para uso futuro; 8.2.6.19. Campo 65 - Brancos - reservado para uso futuro; 8.2.6.20. Campo 66 - Brancos - reservado para uso futuro; 8.2.6.21. Campo 67 - Brancos - reservado para uso futuro; 8.2.6.22. Campo 68 - Brancos - reservado para uso futuro; 8.2.6.23. Campo 69 - Brancos - reservado para uso futuro; 248
 
@@ -7032,107 +7041,275 @@ utilizado para gerar o arquivo
 
 8.2.6.3. Campo 49 - Quantidade de Advertências encontradas na validação 8.2.6.4. Campo 50 - brancos - reservado para uso futuro 8.2.6.5. Campo 51 - Informar o Código de autenticação digital obtido através da aplicação do algoritmo MD5 (Message Digest 5, vide item 11.7) de 128 bits na cadeia de caracteres formado pelos campos 01 a 51. 9. Da escrituração dos livros fiscais 9.1. Os documentos fiscais tratados no item 1.1 devem ser escriturados a cada 100 (cem) mil ou 1 (um) milhão de documentos fiscais, utilizando a mesma sistemática adotada na montagem dos volumes de arquivos acima referidos (item 4.4), observado o disposto no item 4.4.2. Desta forma serão escrituradas no Livro Registro de Saídas as seguintes informações obtidas de cada volume do arquivo MESTRE DE DOCUMENTO FISCAL: 9.1.1. Número e data de emissão do 1º documento fiscal; 9.1.2. Número e data de emissão do último documento fiscal; 251
 
-9.1.2.1. Somatório do Valor Total, não incluir os valores dos documentos fiscais cancelados; 9.1.3. Somatório da BC de ICMS, não incluir os valores dos documentos fiscais cancelados; 9.1.4. Somatório do ICMS, não incluir os valores dos documentos fiscais cancelados; 9.1.5. Somatório das Operações Isentas ou Não Tributadas, não incluir os valores dos documentos fiscais cancelados; 9.1.6. Somatório dos Outros Valores, não incluir os valores dos documentos fiscais cancelados; 9.1.7. Nome do volume do arquivo MESTRE DE DOCUMENTO FISCAL e a respectiva chave de codificação digital deste arquivo (estas informações devem constar do campo observação). 10. Disposições Gerais 10.1. Aplicam-se ao sistema de emissão de documentos fiscais e escrituração de livros fiscais, previsto neste Manual de Orientação, as disposições contidas no Convênio ICMS n. 57/95, no que não estiver excepcionado ou disposto de forma diversa. 11. Tabelas 11.1. Tabelas de Classe de Consumo da Energia Elétrica e Tipo de Assinantes 11.1.1. Classe de Consumo de Energia Elétrica Classe de Consumo Comercial Consumo Próprio Iluminação Pública Industrial Poder Público Residencial Rural Serviço Público
+9.1.2.1. Somatório do Valor Total, não incluir os valores dos documentos fiscais cancelados; 9.1.3. Somatório da BC de ICMS, não incluir os valores dos documentos fiscais cancelados; 9.1.4. Somatório do ICMS, não incluir os valores dos documentos fiscais cancelados; 9.1.5. Somatório das Operações Isentas ou Não Tributadas, não incluir os valores dos documentos fiscais cancelados;
 
-Código 1 2 3 4 5 6 7 8
+9.1.6. Somatório dos Outros Valores, não incluir os valores dos documentos fiscais cancelados; 9.1.7. Nome do volume do arquivo MESTRE DE DOCUMENTO FISCAL e a respectiva chave de codificação digital deste arquivo (estas informações devem constar do campo observação).
 
-11.2. Tabela de Tipo de Ligação e Tipo de Utilização 11.2.1. Tipo de Ligação - informar somente na Nota Fiscal/Conta de Energia Elétrica, modelo 6 Ligação Monofásico Bifásico Trifásico
+10. Disposições Gerais 10.1. Aplicam-se ao sistema de emissão de documentos fiscais e escrituração de livros fiscais, previsto neste Manual de Orientação, as disposições contidas no Convênio ICMS n. 57/95, no que não estiver excepcionado ou disposto de forma diversa.
 
-Código 1 2 3
+11. Tabelas 11.1. Tabelas de Classe de Consumo da Energia Elétrica e Tipo de Assinantes 11.1.1. Classe de Consumo de Energia Elétrica
 
-11.2.2. Tipo de utilização - informar apenas quando não se tratar de na Nota Fiscal/Conta de Energia Elétrica, modelo 6 Tipo de Utilização Telefonia Comunicação de dados
+| Classe de Consumo | Código |
+| --- | --- |
+| Comercial | 1 |
+| Consumo Próprio | 2 |
+| Iluminação Pública | 3 |
+| Industrial | 4 |
+| Poder Público | 5 |
+| Residencial | 6 |
+| Rural | 7 |
+| Serviço Público | 8 |
 
-Código 1 2 252
+11.2. Tabela de Tipo de Ligação e Tipo de Utilização 11.2.1. Tipo de Ligação - informar somente na Nota Fiscal/Conta de Energia Elétrica, modelo 6
 
-TV por Assinatura Provimento de acesso à Internet Multimídia Outros
+| Ligação | Código |
+| --- | --- |
+| Monofásico | 1 |
+| Bifásico | 2 |
+| Trifásico | 3 |
 
-3 4 5 6
+11.2.2. Tipo de utilização - informar apenas quando não se tratar de na Nota Fiscal/Conta de Energia Elétrica, modelo 6
 
-11.3. Tabela de Grupo de Tensão - informar apenas quando se tratar de Nota Fiscal/Conta de Energia Elétrica, modelo 6. Nos demais caso deverá ser preenchido com 00; Subgrupo A1Alta Tensão (230kV ou mais) A2Alta Tensão (88 a 138kV) A3Alta Tensão (69kV) A3a - Alta Tensão (30kV a 44kV) A4Alta Tensão (2,3kV a 25kV) AS - Alta Tensão Subterrâneo B1Residencial B1Residencial Baixa Renda B2Rural B2Cooperativa de Eletrificação Rural B2Serviço Público de Irrigação B3Demais Classes B4a - Iluminação Pública - rede de distribuição B4b - Iluminação Pública - bulbo de lâmpada
+| Tipo de Utilização | Código |
+| --- | --- |
+| Telefonia | 1 |
+| Comunicação de dados | 2 |
 
-Código 01 02 03 04 05 06 07 08 09 10 11 12 13 14
+252
 
-11.4. Tabela de documentos fiscais Documento Fiscal Nota Fiscal de Serviço de Comunicação, modelo 21 Nota Fiscal de Serviço de Telecomunicações, modelo 22 Nota Fiscal/Conta de Energia Elétrica, modelo 6
+| TV por Assinatura | 3 |
+| --- | --- |
+| Provimento de acesso à Internet | 4 |
+| Multimídia | 5 |
+| Outros | 6 |
 
-Código 21 22 06
+11.3. Tabela de Grupo de Tensão - informar apenas quando se tratar de Nota Fiscal/Conta de Energia Elétrica, modelo 6. Nos demais caso deverá ser preenchido com 00;
 
-11.5. Tabela de Classificação do Item de Documento Fiscal: Grupo 01. Assinatura
+| Subgrupo | Código |
+| --- | --- |
+| A1- Alta Tensão (230kV ou mais) | 01 |
+| A2- Alta Tensão (88 a 138kV) | 02 |
+| A3- Alta Tensão (69kV) | 03 |
+| A3a - Alta Tensão (30kV a 44kV) | 04 |
+| A4- Alta Tensão (2,3kV a 25kV) | 05 |
+| AS - Alta Tensão Subterrâneo | 06 |
+| B1- Residencial | 07 |
+| B1- Residencial Baixa Renda | 08 |
+| B2- Rural | 09 |
+| B2- Cooperativa de Eletrificação Rural | 10 |
+| B2- Serviço Público de Irrigação | 11 |
+| B3- Demais Classes | 12 |
+| B4a - Iluminação Pública - rede de distribuição | 13 |
+| B4b - Iluminação Pública - bulbo de lâmpada | 14 |
 
-02. Habilitação
+11.4. Tabela de documentos fiscais
 
-03. Serviço Medido
+| Documento Fiscal | Código |
+| --- | --- |
+| Nota Fiscal de Serviço de Comunicação, modelo 21 | 21 |
+| Nota Fiscal de Serviço de Telecomunicações, modelo 22 | 22 |
+| Nota Fiscal/Conta de Energia Elétrica, modelo 6 | 06 |
 
-Código 0101 0102 0103 0104 0105 0199 0201 0202 0203 0204 0205 0299 0301 0302
+11.5. Tabela de Classificação do Item de Documento Fiscal:
 
-Descrição Assinatura de serviços de telefonia Assinatura de serviços de comunicação de dados Assinatura de serviços de TV por Assinatura Assinatura de serviços de provimento à internet Assinatura de outros serviços de multimídia Assinatura de outros serviços Habilitação de serviços de telefonia Habilitação de serviços de comunicação de dados Habilitação de TV por Assinatura Habilitação de serviços de provimento à internet Habilitação de outros serviços multimídia Habilitação de outros serviços Serviço Medido - chamadas locais Serviço Medido - chamadas interurbanas no Estado 253
+| Grupo | Código | Descrição |
+| --- | --- | --- |
+| 01. Assinatura | 0101 | Assinatura de serviços de telefonia |
+|  | 0102 | Assinatura de serviços de comunicação de dados |
+|  | 0103 | Assinatura de serviços de TV por Assinatura |
+|  | 0104 | Assinatura de serviços de provimento à internet |
+|  | 0105 | Assinatura de outros serviços de multimídia |
+|  | 0199 | Assinatura de outros serviços |
+| 02. Habilitação | 0201 | Habilitação de serviços de telefonia |
+|  | 0202 | Habilitação de serviços de comunicação de dados |
+|  | 0203 | Habilitação de TV por Assinatura |
+|  | 0204 | Habilitação de serviços de provimento à internet |
+|  | 0205 | Habilitação de outros serviços multimídia |
+|  | 0299 | Habilitação de outros serviços |
+| 03. Serviço Medido | 0301 | Serviço Medido - chamadas locais |
+|  | 0302 | Serviço Medido - chamadas interurbanas no Estado |
 
-0303 0304
+253
 
-04. Serviço pré-pago
+0303 | Serviço Medido - chamadas interurbanas para fora do Estado |
+| --- | --- | --- |
+|  | 0304 | Serviço Medido - chamadas internacionais |
+|  | 0305 | Serviço Medido - Números Especiais (0300/0500/0600/0800/etc.) |
+|  | 0306 | Serviço Medido - comunicação de dados |
+|  | 0307 | Serviço Medido - chamadas originadas em Roaming |
+|  | 0308 | Serviço Medido - chamadas recebidas em Roaming |
+|  | 0309 | Serviço Medido - adicional de chamada |
+|  | 0310 | Serviço Medido - provimento de acesso à Internet |
+|  | 0311 | Serviço Medido - pay-per-view (programação TV) |
+|  | 0312 | Serviço Medido - Mensagem SMS |
+|  | 0313 | Serviço Medido - Mensagem MMS |
+|  | 0314 | Serviço Medido - outros mensagens |
+|  | 0315 | Serviço Medido - serviço multimídia |
+|  | 0399 | Serviço Medido - outros serviços |
+| 04. Serviço pré-pago | 0401 | Cartão Telefônico - Telefonia Fixa |
+|  | 0402 | Cartão Telefônico - Telefonia Móvel |
+|  | 0403 | Cartão de Provimento de acesso à internet |
+|  | 0404 | Ficha Telefônica |
+|  | 0405 | Recarga de Créditos - Telefonia Fixa |
+|  | 0406 | Recarga de Créditos - Telefonia Móvel |
+|  | 0407 | Recarga de Créditos - Provimento de acesso à Internet |
+|  | 0499 | Outras cobranças realizadas de assinantes de plano serviço pré-pago |
+| 05. Outros Serviços | 0501 | Serviço Adicional (substituição de número, troca de aparelho, emissão de 2ª via de conta, conta detalhada, etc.) |
+|  | 0502 | Serviço Facilidades (identificador de chamadas, caixa postal, transferência temporária, “não perturbe”, etc.) |
+|  | 0599 | Outros Serviços |
+| 06. Energia Elétrica | 0601 | Energia Elétrica – Consumo |
+|  | 0602 | Energia Elétrica – Demanda |
+|  | 0603 | Energia Elétrica - Serviços (Vistoria de unidade consumidora, Aferição de Medidor, Ligação, Religação, Troca de medidor, etc.) |
+|  | 0604 | Energia Elétrica - Encargos Emergenciais |
+|  | 0605 | Tarifa de Uso dos Sistemas de Distribuição de Energia Elétrica - TUSD - Consumidor Cativo |
+|  | 0606 | Tarifa de Uso dos Sistemas de Distribuição de Energia Elétrica - TUSD - Consumidor Livre |
+|  | 0607 | Encargos de Conexão |
+|  | 0608 | Tarifa de Uso dos Sistemas de Transmissão de Energia Elétrica - TUST - Consumidor Cativo |
+|  | 0609 | Tarifa de Uso dos Sistemas de Transmissão de Energia Elétrica - TUST - Consumidor Livre |
+|  | 0610 | Subvenção econômica para consumidores da subclasse “baixa renda” |
+|  | 0699 | Energia Elétrica – Outros |
+| 07. Disponibilização de meios ou equipamentos | 0701 | de Aparelho Telefônico |
+|  | 0702 | de Aparelho Identificador de chamadas |
+|  | 0703 | de Modem |
 
-0305 0306 0307 0308 0309 0310 0311 0312 0313 0314 0315 0399 0401 0402 0403 0404 0405 0406 0407 0499
+254
 
-05. Outros Serviços 0501
+|  | 0704 | de Rack |
+| --- | --- | --- |
+|  | 0705 | de Sala/Recinto |
+|  | 0706 | de Roteador |
+|  | 0707 | de Servidor |
+|  | 0708 | de Multiplexador |
+|  | 0709 | de Decodificador/Conversor |
+|  | 0799 | Outras disponibilizações |
+| 08. Cobranças | 0801 | Cobrança de Serviços de Terceiros |
+|  | 0802 | Cobrança de Seguros |
+|  | 0803 | Cobrança de Financiamento de Aparelho/Serviços |
+|  | 0804 | Cobrança de Juros de Mora |
+|  | 0805 | Cobrança de Multa de Mora |
+|  | 0806 | Cobrança de Conta de meses anteriores |
+|  | 0807 | Cobrança de Taxa Iluminação Pública |
+|  | 0808 | Retenção de ICMS-ST |
+|  | 0899 | Outras Cobranças |
+| 09. Deduções | 0901 | Dedução relativa a impugnação de serviços |
+|  | 0902 | Dedução referente ajuste de conta |
+|  | 0903 | Redutor - Energia Elétrica - In N. 306/2003 (PIS/COFINS/IRPJ/CSLL) |
+|  | 0904 | Dedução relativa à multa pela interrupção de fornecimento |
+|  | 0905 | Dedução relativa à distribuição de dividendos Eletrobrás |
+|  | 0906 | Dedução relativa à subvenção econômica para consumidores da subclasse “baixa renda” |
+|  | 0907 | Dedução relativa à parcela do valor da operação correspondente ao valor da energia elétrica adquirida de terceiros, quando aplicáveis os termos do Convênio ICMS n. 77/11. |
+|  | 0999 | Outras deduções |
+| 10. Serviço não medido | 1001 | Serviço não medido de serviços de telefonia |
+|  | 1002 | Serviço não medido de serviços de comunicação de dados |
+|  | 1003 | Serviço não medido de serviços de TV por Assinatura |
+|  | 1004 | Serviço não medido de serviços de provimento à internet |
+|  | 1005 | Serviço não medido de outros serviços de multimídia |
+|  | 1099 | Serviço não medido de outros serviços” |
+| 11. Cessão de Meios de Rede | 1101 | Interconexão: Detraf, SMS, MMS |
+|  | 1102 | Detrat, Transmissão |
+|  | 1103 | Roaming |
+|  | 1104 | Exploração Industrial de Linha Dedicada - EILD |
+|  | 1105 | Lançamento de ICMS proporcional às saídas isentas, não tributadas ou com redução de base de cálculo (§ 1º, Cláusula terceira, Convênio ICMS n. 17/13) |
+|  | 1106 | Lançamento de ICMS proporcional às cessões de meio destinadas a consumo próprio (§ 1º Cláusula terceira, Convênio ICMS n. 17/13) |
+|  | 1107 | Lançamento de ICMS complementar, na condição de responsável tributário (§ 2º, Cláusula terceira, Convênio |
 
-06. Energia Elétrica
+255
 
-0502 0599 0601 0602 0603 0604 0605 0606 0607 0608 0609
+|  |  | ICMS n. 17/13) |
+| --- | --- | --- |
+|  | 1199 | Outras Cessões de Meios de Rede |
 
-07. Disponibilização de meios ou equipamentos
+11.6. Recibo de Entrega, conforme modelo previsto no Anexo constante no Convênio ICMS 115/03. 11.7. MD5 - MessageDigest 5 11.7.1. O MD5 é um algoritmo projetado por Ron Rivest da RSA Data Security e é de domínio público. A função do algoritmo é produzir uma chave de codificação digital (hash code) de 128 bits, para uma mensagem (cadeia de caracteres) de entrada de qualquer tamanho. A chave de codificação digital é utilizada basicamente para a validação da integridade dos dados e assinaturas digitais.
 
-0610 0699 0701 0702 0703
+11.8. Tabela de Tipos de Clientes 11.8.1. Tabela de Tipos de Clientes no Fornecimento de Energia Elétrica:
 
-Serviço Medido - chamadas interurbanas para fora do Estado Serviço Medido - chamadas internacionais Serviço Medido Números Especiais (0300/0500/0600/0800/etc.) Serviço Medido - comunicação de dados Serviço Medido - chamadas originadas em Roaming Serviço Medido - chamadas recebidas em Roaming Serviço Medido - adicional de chamada Serviço Medido - provimento de acesso à Internet Serviço Medido - pay-per-view (programação TV) Serviço Medido - Mensagem SMS Serviço Medido - Mensagem MMS Serviço Medido - outros mensagens Serviço Medido - serviço multimídia Serviço Medido - outros serviços Cartão Telefônico - Telefonia Fixa Cartão Telefônico - Telefonia Móvel Cartão de Provimento de acesso à internet Ficha Telefônica Recarga de Créditos - Telefonia Fixa Recarga de Créditos - Telefonia Móvel Recarga de Créditos - Provimento de acesso à Internet Outras cobranças realizadas de assinantes de plano serviço pré-pago Serviço Adicional (substituição de número, troca de aparelho, emissão de 2ª via de conta, conta detalhada, etc.) Serviço Facilidades (identificador de chamadas, caixa postal, transferência temporária, “não perturbe”, etc.) Outros Serviços Energia Elétrica – Consumo Energia Elétrica – Demanda Energia Elétrica - Serviços (Vistoria de unidade consumidora, Aferição de Medidor, Ligação, Religação, Troca de medidor, etc.) Energia Elétrica - Encargos Emergenciais Tarifa de Uso dos Sistemas de Distribuição de Energia Elétrica - TUSD - Consumidor Cativo Tarifa de Uso dos Sistemas de Distribuição de Energia Elétrica - TUSD - Consumidor Livre Encargos de Conexão Tarifa de Uso dos Sistemas de Transmissão de Energia Elétrica - TUST - Consumidor Cativo Tarifa de Uso dos Sistemas de Transmissão de Energia Elétrica - TUST - Consumidor Livre Subvenção econômica para consumidores da subclasse “baixa renda” Energia Elétrica – Outros de Aparelho Telefônico de Aparelho Identificador de chamadas de Modem 254
+| Tipo de Cliente | Código |
+| --- | --- |
+| Consumidor Cativo | 13 |
+| Consumidor Livre | 21 |
+| Consumidor Especial | 22 |
+| Consumidor Parcialmente Livre | 23 |
 
-08. Cobranças
+11.8.2. Tipo de Cliente de Serviços de Comunicação
 
-09. Deduções
+| Tipo de Cliente | Código |
+| --- | --- |
+| Comercial | 01 |
+| Industrial | 02 |
+| Residencial/Pessoa Física | 03 |
+| Produtor Rural | 04 |
+| Órgão da administração pública estadual direta e suas fundações e autarquias, quando mantidas pelo poder público estadual e regidas por normas de direito público, nos termos do Convênio ICMS n. 107/95 | 05 |
+| Prestador de serviço de telecomunicação responsável pelo recolhimento do imposto incidente sobre a cessão dos meios de rede do prestador do serviço ao usuário final, nos termos do Convênio ICMS n. 17/13 | 06 |
+| Missões Diplomáticas, Repartições Consulares e Organismos Internacionais, nos termos do Convênio ICMS n. 158/94 | 07 |
+| Igrejas e Templos de qualquer natureza | 08 |
+| Outros não especificados anteriormente | 99 |
 
-0704 0705 0706 0707 0708 0709 0799 0801 0802 0803 0804 0805 0806 0807 0808 0899 0901 0902 0903 0904 0905 0906
+11.9. Tabela de Subclasses no Fornecimento de Energia Elétrica:
 
-10. Serviço não medido
+| Descrição Subclasses | Código |
+| --- | --- |
+| Residencial | 01 |
+| Residencial baixa renda | 02 |
+| Residencial baixa renda indígena | 03 |
+| Residencial baixa renda quilombola | 04 |
+| Residencial baixa renda benefício de prestação continuada da assistência social | 05 |
 
-0907 0999 1001 1002 1003
+256
 
-11. Cessão de Meios de Rede
+| Residencial baixa renda multifamiliar | 06 |
+| --- | --- |
+| Comercial | 07 |
+| Serviços de transporte, exceto tração elétrica | 08 |
+| Serviços de comunicação e telecomunicação | 09 |
+| Associação e entidades filantrópicas | 10 |
+| Templos religiosos | 11 |
+| Administração condominial: iluminação e instalações de uso comum de prédio ou conjunto de edificações | 12 |
+| Iluminação em rodovias: solicitada por quem detenha concessão ou autorização para administração em rodovias | 13 |
+| Semáforos, radares e câmeras de monitoramento de trânsito, solicitados por quem detenha concessão ou autorização para controle de trânsito | 14 |
+| Outros serviços e outras atividades da classe comercial | 15 |
+| Agropecuária rural | 16 |
+| Agropecuária urbana | 17 |
+| Residencial rural | 18 |
+| Cooperativa de eletrificação rural | 19 |
+| Agroindustrial | 20 |
+| Serviço público de irrigação rural | 21 |
+| Escola agrotécnica | 22 |
+| Aquicultura | 23 |
+| Poder público Federal | 24 |
+| Poder Público Estadual ou Distrital | 25 |
+| Poder público Municipal | 26 |
+| Tração Elétrica | 27 |
+| Água esgoto ou saneamento | 28 |
+| Outros | 99 |
 
-1004 1005 1099 1101 1102 1103 1104 1105 1106 1107
+11.10. Tabela de Isenções/Reduções de Base de Cálculo na Prestação de Serviço de Comunicação
 
-de Rack de Sala/Recinto de Roteador de Servidor de Multiplexador de Decodificador/Conversor Outras disponibilizações Cobrança de Serviços de Terceiros Cobrança de Seguros Cobrança de Financiamento de Aparelho/Serviços Cobrança de Juros de Mora Cobrança de Multa de Mora Cobrança de Conta de meses anteriores Cobrança de Taxa Iluminação Pública Retenção de ICMS-ST Outras Cobranças Dedução relativa a impugnação de serviços Dedução referente ajuste de conta Redutor - Energia Elétrica - In N. 306/2003 (PIS/COFINS/IRPJ/CSLL) Dedução relativa à multa pela interrupção de fornecimento Dedução relativa à distribuição de dividendos Eletrobrás Dedução relativa à subvenção econômica para consumidores da subclasse “baixa renda” Dedução relativa à parcela do valor da operação correspondente ao valor da energia elétrica adquirida de terceiros, quando aplicáveis os termos do Convênio ICMS n. 77/11. Outras deduções Serviço não medido de serviços de telefonia Serviço não medido de serviços de comunicação de dados Serviço não medido de serviços de TV por Assinatura Serviço não medido de serviços de provimento à internet Serviço não medido de outros serviços de multimídia Serviço não medido de outros serviços” Interconexão: Detraf, SMS, MMS Detrat, Transmissão Roaming Exploração Industrial de Linha Dedicada - EILD Lançamento de ICMS proporcional às saídas isentas, não tributadas ou com redução de base de cálculo (§ 1º, Cláusula terceira, Convênio ICMS n. 17/13) Lançamento de ICMS proporcional às cessões de meio destinadas a consumo próprio (§ 1º Cláusula terceira, Convênio ICMS n. 17/13) Lançamento de ICMS complementar, na condição de responsável tributário (§ 2º, Cláusula terceira, Convênio 255
+| Tipo de Isenção/Redução de Base de Cálculo | Código |
+| --- | --- |
+| Programa Governo Eletrônico - Serviço de Atendimento ao Cidadão - GESAC (Convênio ICMS n. 141/07) | 01 |
+| Programa Internet Popular (Convênio ICMS n. 38/09) | 02 |
+| Programa Internet destinado à escolas públicas federais, estaduais, distritais e municipais (Convênio ICMS n. 47/08) | 03 |
+| Programa Acesso Individual Classe Especial - AICE (Convênio ICMS n. 16/12) | 04 |
+| Prestação de Serviço de Televisão por Assinatura (Convênio ICMS n. 57/99) | 05 |
+| Prestação de serviço de monitoramento e rastreamento de veículo e carga (Convênio ICMS n. 139/06) | 06 |
+| Prestação de serviço de provimento de acesso à internet (Convênio ICMS n. 78/01) | 07 |
+| Outras | 99 |
 
-1199
+TABELA II DA PARTE 7
 
-ICMS n. 17/13) Outras Cessões de Meios de Rede
+Anexo ao ATO COTEPE/ICMS n. 52/15
 
-11.6. Recibo de Entrega, conforme modelo previsto no Anexo constante no Convênio ICMS 115/03.
-
-11.7. MD5 - MessageDigest 5 11.7.1. O MD5 é um algoritmo projetado por Ron Rivest da RSA Data Security e é de domínio público. A função do algoritmo é produzir uma chave de codificação digital (hash code) de 128 bits, para uma mensagem (cadeia de caracteres) de entrada de qualquer tamanho. A chave de codificação digital é utilizada basicamente para a validação da integridade dos dados e assinaturas digitais. 11.8. Tabela de Tipos de Clientes 11.8.1. Tabela de Tipos de Clientes no Fornecimento de Energia Elétrica: Tipo de Cliente Consumidor Cativo Consumidor Livre Consumidor Especial Consumidor Parcialmente Livre
-
-Código 13 21 22 23
-
-11.8.2. Tipo de Cliente de Serviços de Comunicação Tipo de Cliente Comercial Industrial Residencial/Pessoa Física Produtor Rural Órgão da administração pública estadual direta e suas fundações e autarquias, quando mantidas pelo poder público estadual e regidas por normas de direito público, nos termos do Convênio ICMS n. 107/95 Prestador de serviço de telecomunicação responsável pelo recolhimento do imposto incidente sobre a cessão dos meios de rede do prestador do serviço ao usuário final, nos termos do Convênio ICMS n. 17/13 Missões Diplomáticas, Repartições Consulares e Organismos Internacionais, nos termos do Convênio ICMS n. 158/94 Igrejas e Templos de qualquer natureza Outros não especificados anteriormente
-
-Código 01 02 03 04 05 06 07 08 99
-
-11.9. Tabela de Subclasses no Fornecimento de Energia Elétrica: Descrição Subclasses Residencial Residencial baixa renda Residencial baixa renda indígena Residencial baixa renda quilombola Residencial baixa renda benefício de prestação continuada da assistência social
-
-Código 01 02 03 04 05 256
-
-Residencial baixa renda multifamiliar Comercial Serviços de transporte, exceto tração elétrica Serviços de comunicação e telecomunicação Associação e entidades filantrópicas Templos religiosos Administração condominial: iluminação e instalações de uso comum de prédio ou conjunto de edificações Iluminação em rodovias: solicitada por quem detenha concessão ou autorização para administração em rodovias Semáforos, radares e câmeras de monitoramento de trânsito, solicitados por quem detenha concessão ou autorização para controle de trânsito Outros serviços e outras atividades da classe comercial Agropecuária rural Agropecuária urbana Residencial rural Cooperativa de eletrificação rural Agroindustrial Serviço público de irrigação rural Escola agrotécnica Aquicultura Poder público Federal Poder Público Estadual ou Distrital Poder público Municipal Tração Elétrica Água esgoto ou saneamento Outros
-
-06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 99
-
-11.10. Tabela de Isenções/Reduções de Base de Cálculo na Prestação de Serviço de Comunicação Tipo de Isenção/Redução de Base de Cálculo Programa Governo Eletrônico - Serviço de Atendimento ao Cidadão GESAC (Convênio ICMS n. 141/07) Programa Internet Popular (Convênio ICMS n. 38/09) Programa Internet destinado à escolas públicas federais, estaduais, distritais e municipais (Convênio ICMS n. 47/08) Programa Acesso Individual Classe Especial - AICE (Convênio ICMS n. 16/12) Prestação de Serviço de Televisão por Assinatura (Convênio ICMS n. 57/99) Prestação de serviço de monitoramento e rastreamento de veículo e carga (Convênio ICMS n. 139/06) Prestação de serviço de provimento de acesso à internet (Convênio ICMS n. 78/01) Outras
-
-Código 01 02 03 04 05 06 07 99
-
-TABELA II DA PARTE 7 Anexo ao ATO COTEPE/ICMS n. 52/15 257
+257
 
 ANEXO ÚNICO Manual de Orientação 1. Apresentação 1.1. Este manual visa orientar a manutenção e prestação de informações, em meio eletrônico, da energia elétrica injetada pelos consumidores sob o Sistema de Compensação de Energia Elétrica, bem como das parcelas de energia que foram utilizadas para efeito de compensação, nos termos da cláusula quarta. 2. Das Informações 2.1. As informações de que trata o item 1.1 devem ser mantidas à disposição do Fisco em meio eletrônico, de acordo com as especificações indicadas neste manual e, quando exigido, os documentos e arquivos de que trata este Manual devem ser apresentados no prazo de 5 (cinco) dias contados da data da notificação fiscal, sem prejuízo do acesso imediato às instalações, equipamentos e demais informações mantidas em meio eletrônico. 3. Dados Técnicos da geração dos Arquivos 3.1. Formato dos Arquivos 3.1.1. Formatação: compatível com MS-DOS; 3.1.2. Organização: sequencial; 3.1.3. Codificação: ASCII - ISO 8859-1 (Latin-1); 3.1.4. Tamanho dos registros: é o número de bytes indicado nas tabelas de definição de cada tipo de registro, acrescido dos caracteres CR e LF (Carriage Return e Line Feed) ao final de cada registro; 3.2. Formato dos Campos 3.2.1. Numérico (N): sem sinal, inteiro, podendo conter apenas algarismos, alinhado à direita, com as posições não significativas preenchidas com zeros; 3.2.2. Valor (V): sem sinal, com a quantidade de casas decimais especificada nas tabelas de definição de cada tipo de registro, podendo conter apenas algarismos, com as posições não significativas preenchidas com zeros, sem ponto decimal e sem separador de milhar; 3.2.3. Data (D): somente algarismos, no formato ano-mês-dia ( AAAAMMDD); 3.2.4. Alfanumérico (X): letras, números e caracteres especiais válidos, alinhado à esquerda, com as posições não significativas preenchidas com espaços em branco; não pode conter os caracteres não imprimíveis (caracteres 00 a 31 da Tabela ASCII), inclusive CR (Carriage Return) e LF (Line Feed); 3.3. Geração dos Arquivos 3.3.1. Os arquivos deverão ser gerados mensalmente, contendo as informações da energia injetada no período de referência ou em períodos anteriores, bem como das parcelas de energia que foram utilizadas para efeito de compensação no período de referência; 3.4. Identificação dos Arquivos 3.4.1. Os arquivos serão identificados no formato: 258
 
 SCEE_CCCCCCCCCCCCCC_AAAAMM_TStVV.TXT 3.4.2. Observações: 3.4.2.1. O nome do arquivo é formado da seguinte maneira: 3.4.2.1.1. “SCEE” – valor constante, referente ao Sistema de Compensação de Energia Elétrica; 3.4.2.1.2. CNPJ (CCCCCCCCCCCCCC) – 14 algarismos do CNPJ da distribuidora de energia elétrica; 3.4.2.1.3. Ano (AAAA) - ano da referência de apuração; 3.4.2.1.4. Mês (MM) - mês da referência de apuração; 3.4.2.1.5. Tipo (T) - tipo do arquivo: 3.4.2.1.5.1. Tipo “I” – Arquivo de identificação do Contribuinte, de totalizações e de controle; 3.4.2.1.5.2. Tipo “U” – Arquivo de Unidades Injetoras e Consumidoras, e subtotalizações; 3.4.2.1.5.3. Tipo “E” – Arquivo de Créditos (inicial, entradas, saídas, final); 3.4.2.1.5.4. Tipo “C” – Arquivo de Compensações; 3.4.2.1.6. Status (St) - status do arquivo: 'N' - normal ou 'S' – substituto; 3.4.2.1.7. Versão (VV) - versão do arquivo: 3.4.2.1.7.1. “01” para o arquivo Normal; 3.4.2.1.7.2. “01” para o 1º arquivo substituto, “02” para o 2º arquivo substituto, etc.; 3.4.2.1.8. Extensão (TXT) - extensão do arquivo deve ser 'TXT'. 3.5. Identificação da mídia 3.5.1. Cada mídia deverá ser identificada, por meio de etiqueta, com as seguintes informações: 3.5.1.1. A expressão "Registro Fiscal – Sistema de Compensação de Energia Elétrica" e a indicação do Ajuste SINIEF que estabeleceu o leiaute dos registros fiscais informados; 3.5.1.2. Razão Social e Inscrição Estadual do estabelecimento informante; 3.5.1.3. Período de apuração ao qual se referem as informações prestadas, no formato MM/AAAA; 3.5.1.4. Status da apresentação: Normal ou Substituição, com o respectivo número de versão de substituição; 3.6. Controle da autenticidade dos arquivos 3.6.1. O controle da autenticidade e integridade será realizado por meio da utilização do algoritmo MD5 (Message Digest 5, vide item 8), de domínio público, na recepção dos arquivos; 3.6.2. O arquivo que apresentar divergência na chave de codificação digital será imediatamente devolvido ao contribuinte para saneamento das irregularidades, emitindo-se notificação para que seja reapresentado à Secretaria da Fazenda, no prazo de 5 dias; 3.6.3. A falta de atendimento à notificação para reapresentação do arquivo devolvido por divergência na chave de codificação digital, no prazo definido no item acima, ou a apresentação de arquivos com nova divergência na chave de codificação digital, sujeitará o contribuinte às sanções administrativas cabíveis, inclusive lavratura de Auto de Infração e Imposição de Multas. 3.7. Substituição ou retificação de arquivos 3.7.1. A criação de arquivos para substituição ou retificação de qualquer arquivo magnético obedecerá aos procedimentos descritos em disciplina específica da respectiva UF. 259
 
-4. Arquivo 4.1. Tipos de Arquivos 4.1.1. As informações serão armazenadas nos seguintes tipos de arquivos:
+4. Arquivo
+
+4.1. Tipos de Arquivos
+
+4.1.1. As informações serão armazenadas nos seguintes tipos de arquivos:
 
 a) Arquivo de Identificação, destinado à identificação do estabelecimento informante e às totalizações;
 
@@ -7140,759 +7317,256 @@ b) Arquivo de Unidades Injetoras e Consumidoras, destinado às informações das
 
 c) Arquivo de Créditos, contendo as quantidades de energia (inicial, injetada, debitada para compensação, e final) para cada posto tarifário, na respectiva referência em que a energia foi inicialmente injetada no sistema;
 
-d) Arquivo de Compensações, contendo as quantidades de energia que foram utilizadas para compensação no mês de apuração, identificando a origem da energia (unidade injetora, referência em que a energia foi injetada no sistema, posto tarifário, tarifa, quantidade debitada do crédito), o destino da energia (unidade consumidora, posto tarifário, tarifa, quantidade compensada), bem como o “fator de ajuste”. 4.1.2. O Arquivo de Identificação deverá conter um único registro, com os seguintes campos: n.º
+d) Arquivo de Compensações, contendo as quantidades de energia que foram utilizadas para compensação no mês de apuração, identificando a origem da energia (unidade injetora, referência em que a energia foi injetada no sistema, posto tarifário, tarifa, quantidade debitada do crédito), o destino da energia (unidade consumidora, posto tarifário, tarifa, quantidade compensada), bem como o “fator de ajuste”.
 
-Conteúdo
+4.1.2. O Arquivo de Identificação deverá conter um único registro, com os seguintes campos:
 
-Tamanho
+| n.º | Conteúdo | Tamanho | Posição Inicial | Posição Final | Formato |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Referência de Apuração (AAMM) | 4 | 1 | 4 | N |
+| 02 | CNPJ | 14 | 05 | 18 | N |
+| 03 | IE | 14 | 19 | 32 | X |
+| 04 | Razão Social | 50 | 33 | 82 | X |
+| 05 | Endereço | 50 | 83 | 132 | X |
+| 06 | CEP | 9 | 133 | 141 | X |
+| 07 | Bairro | 30 | 142 | 171 | X |
+| 08 | Município | 30 | 172 | 201 | X |
+| 09 | UF | 2 | 202 | 203 | X |
+| 10 | Responsável pela apresentação | 30 | 204 | 233 | X |
+| 11 | Cargo | 20 | 234 | 253 | X |
+| 12 | Telefone | 12 | 254 | 265 | X |
 
-Posição Inicial
+260
 
-Posição Final
+| 13 | e-Mail | 40 | 266 | 305 | X |
+| --- | --- | --- | --- | --- | --- |
+| 14 | Qtde. Total de Unidades (Consumidoras + Injetoras) | 9 | 306 | 314 | N |
+| 15 | Qtde. de Unidades Injetoras | 9 | 315 | 323 | N |
+| 16 | Qtde. de energia injetada (kWh) (c/ 3 decimais) | 15 | 324 | 338 | V |
+| 17 | Valor Total (com 2 decimais) | 15 | 339 | 353 | V |
+| 18 | BC ICMS (com 2 decimais) | 15 | 354 | 368 | V |
+| 19 | ICMS (com 2 decimais) | 15 | 369 | 383 | V |
+| 20 | Qtde. de energia compensada (kWh) (c/ 3 dec.) | 15 | 384 | 398 | V |
 
-Formato
+4.1.2.1. Informações contidas no “Registro de Identificação do Contribuinte”:
 
-01
+4.1.2.1.1. Campo 01 – Referência de apuração, no formato “AAMM” (ano-mês);
 
-Referência de Apuração (AAMM)
+4.1.2.1.2. Identificação do estabelecimento do contribuinte:
 
-02
+4.1.2.1.2.1. Campo 02 – CNPJ, sem formatação, informando os zeros à esquerda;
 
-CNPJ
+4.1.2.1.2.2. Campo 03 - Inscrição Estadual, sem formatação;
 
-14
+4.1.2.1.2.3. Campo 04 - Razão social ou denominação;
 
-05
+4.1.2.1.2.4. Campo 05 - Endereço completo (tipo e nome do logradouro, número, complemento);
 
-18
+4.1.2.1.2.5. Campo 06 – CEP, no formato 99999-999;
 
-03
+4.1.2.1.2.6. Campo 07 - Bairro;
 
-IE
+4.1.2.1.2.7. Campo 08 – Município;
 
-14
+4.1.2.1.2.8. Campo 09 – Sigla da unidade da federação;
 
-19
+4.1.2.1.3. Identificação da pessoa responsável pela informação;
 
-32
+4.1.2.1.3.1. Campo 10 - Nome do responsável;
 
-04
+4.1.2.1.3.2. Campo 11 - Cargo do responsável;
 
-Razão Social
+4.1.2.1.3.3. Campo 12 - Telefone de contato;
 
-50
+4.1.2.1.3.4. Campo 13 - E-mail de contato;
 
-33
+4.1.2.1.4. Informações relativas às Unidades Consumidoras e/ou Injetoras:
 
-82
+4.1.2.1.4.1. Campo 14 – Quantidade Total de Unidades, incluindo as que apenas injetam energia, as que injetam e também consomem energia, e aquelas que apenas compensam seu consumo com os créditos oriundos de outras unidades;
 
-05
+261
 
-Endereço
+4.1.2.1.4.2. Campo 15 – Quantidade de Unidades Injetoras, incluindo as que apenas injetam energia, e aquelas que injetam e também consomem energia;
 
-50
+4.1.2.1.5. Informações relativas às totalizações da energia injetada por todas as Unidades:
 
-83
+4.1.2.1.5.1. Campo 16 - Somatório da quantidade de energia injetada, em kWh, com 3 decimais;
 
-132
+4.1.2.1.5.2. Campo 17 - Somatório do Valor Total, com 2 decimais;
 
-06
+4.1.2.1.5.3. Campo 18 - Somatório da Base de Cálculo do ICMS, com 2 decimais;
 
-CEP
+4.1.2.1.5.4. Campo 19 - Somatório do ICMS, com 2 decimais após a vírgula;
 
-133
+4.1.2.1.6. Informações relativas às totalizações das compensações de energia de todas as Unidades:
 
-141
+4.1.2.1.6.1. Campo 20 - Somatório da quantidade de energia compensada, em kWh, com 3 decimais;
 
-07
+4.1.3. O Arquivo de Unidades (Injetoras ou apenas Consumidoras) de Energia deverá conter um registro para cada unidade, classificados pelo Número de Instalação da Unidade, em ordem alfabética crescente, com os seguintes campos:
 
-Bairro
-
-30
-
-142
-
-171
-
-08
-
-Município
-
-30
-
-172
-
-201
-
-09
-
-UF
-
-202
-
-203
-
-10
-
-Responsável pela apresentação
-
-30
-
-204
-
-233
-
-11
-
-Cargo
-
-20
-
-234
-
-253
-
-12
-
-Telefone
-
-12
-
-254
-
-265
-
-X 260
-
-13
-
-e-Mail
-
-40
-
-266
-
-305
-
-14
-
-Qtde. Total de Unidades (Consumidoras + Injetoras)
-
-306
-
-314
-
-15
-
-Qtde. de Unidades Injetoras
-
-315
-
-323
-
-16
-
-Qtde. de energia injetada (kWh) (c/ 3 decimais)
-
-15
-
-324
-
-338
-
-17
-
-Valor Total (com 2 decimais)
-
-15
-
-339
-
-353
-
-18
-
-BC ICMS (com 2 decimais)
-
-15
-
-354
-
-368
-
-19
-
-ICMS (com 2 decimais)
-
-15
-
-369
-
-383
-
-20
-
-Qtde. de energia compensada (kWh) (c/ 3 dec.)
-
-15
-
-384
-
-398
-
-4.1.2.1. Informações contidas no “Registro de Identificação do Contribuinte”: 4.1.2.1.1. Campo 01 – Referência de apuração, no formato “AAMM” (ano-mês); 4.1.2.1.2. Identificação do estabelecimento do contribuinte: 4.1.2.1.2.1. Campo 02 – CNPJ, sem formatação, informando os zeros à esquerda; 4.1.2.1.2.2. Campo 03 - Inscrição Estadual, sem formatação; 4.1.2.1.2.3. Campo 04 - Razão social ou denominação; 4.1.2.1.2.4. Campo 05 - Endereço completo (tipo e nome do logradouro, número, complemento); 4.1.2.1.2.5. Campo 06 – CEP, no formato 99999-999; 4.1.2.1.2.6. Campo 07 - Bairro; 4.1.2.1.2.7. Campo 08 – Município; 4.1.2.1.2.8. Campo 09 – Sigla da unidade da federação; 4.1.2.1.3. Identificação da pessoa responsável pela informação; 4.1.2.1.3.1. Campo 10 - Nome do responsável; 4.1.2.1.3.2. Campo 11 - Cargo do responsável; 4.1.2.1.3.3. Campo 12 - Telefone de contato; 4.1.2.1.3.4. Campo 13 - E-mail de contato; 4.1.2.1.4. Informações relativas às Unidades Consumidoras e/ou Injetoras: 4.1.2.1.4.1. Campo 14 – Quantidade Total de Unidades, incluindo as que apenas injetam energia, as que injetam e também consomem energia, e aquelas que apenas compensam seu consumo com os créditos oriundos de outras unidades; 261
-
-4.1.2.1.4.2. Campo 15 – Quantidade de Unidades Injetoras, incluindo as que apenas injetam energia, e aquelas que injetam e também consomem energia; 4.1.2.1.5. Informações relativas às totalizações da energia injetada por todas as Unidades: 4.1.2.1.5.1. Campo 16 - Somatório da quantidade de energia injetada, em kWh, com 3 decimais; 4.1.2.1.5.2. Campo 17 - Somatório do Valor Total, com 2 decimais; 4.1.2.1.5.3. Campo 18 - Somatório da Base de Cálculo do ICMS, com 2 decimais; 4.1.2.1.5.4. Campo 19 - Somatório do ICMS, com 2 decimais após a vírgula; 4.1.2.1.6. Informações relativas às totalizações das compensações de energia de todas as Unidades: 4.1.2.1.6.1. Campo 20 - Somatório da quantidade de energia compensada, em kWh, com 3 decimais; 4.1.3. O Arquivo de Unidades (Injetoras ou apenas Consumidoras) de Energia deverá conter um registro para cada unidade, classificados pelo Número de Instalação da Unidade, em ordem alfabética crescente, com os seguintes campos:
-
-n.º
-
-Conteúdo
-
-Tamanho
-
-Posição Inicial
-
-Posição Final
-
-Formato
-
-01
-
-Referência de Apuração (AAMM)
-
-02
-
-Número da Instalação da Unidade Cons.
-
-12
-
-16
-
-03
-
-Titular Pessoa Física ou Jurídica
-
-17
-
-17
-
-04
-
-CPF ou CNPJ Consumidora)
-
-14
-
-18
-
-31
-
-05
-
-IE ( da Unidade Consumidora)
-
-14
-
-32
-
-45
-
-06
-
-Nome ou Razão Social (da Unidade Consumidora)
-
-35
-
-46
-
-80
-
-07
-
-Logradouro (da Unidade Consumidora)
-
-45
-
-81
-
-125
-
-08
-
-Número
-
-126
-
-130
-
-09
-
-Complemento
-
-15
-
-131
-
-145
-
-10
-
-CEP (da Unidade Consumidora)
-
-146
-
-153
-
-11
-
-Bairro (da Unidade Consumidora)
-
-15
-
-154
-
-168
-
-(da
-
-Unidade
+| n.º | Conteúdo | Tamanho | Posição Inicial | Posição Final | Formato |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Referência de Apuração (AAMM) | 4 | 1 | 4 | N |
+| 02 | Número da Instalação da Unidade Cons. | 12 | 5 | 16 | X |
+| 03 | Titular Pessoa Física ou Jurídica | 1 | 17 | 17 | X |
+| 04 | CPF ou CNPJ (da Unidade Consumidora) | 14 | 18 | 31 | N |
+| 05 | IE ( da Unidade Consumidora) | 14 | 32 | 45 | X |
+| 06 | Nome ou Razão Social (da Unidade Consumidora) | 35 | 46 | 80 | X |
+| 07 | Logradouro (da Unidade Consumidora) | 45 | 81 | 125 | X |
+| 08 | Número | 5 | 126 | 130 | N |
+| 09 | Complemento | 15 | 131 | 145 | X |
+| 10 | CEP (da Unidade Consumidora) | 8 | 146 | 153 | N |
+| 11 | Bairro (da Unidade Consumidora) | 15 | 154 | 168 | X |
 
 262
 
-12
-
-Município (da Unidade Consumidora)
-
-30
-
-169
-
-198
-
-13
-
-UF (da Unidade Consumidora)
-
-199
-
-200
-
-14
-
-Tipo de Unidade (Injetora ou apenas Consumidora)
-
-201
-
-201
-
-15
-
-Código do Grupo do Titular
-
-14
-
-202
-
-215
-
-16
-
-Ordem de Prioridade de Compensação
-
-216
-
-222
-
-17
-
-Referência de Entrada no Sistema de Compensação
-
-223
-
-226
-
-18
-
-Referência de Saída do Sistema de Compensação
-
-227
-
-230
-
-19
-
-Crédito Inicial do Período (kWh) (c/ 3 decimais)
-
-15
-
-231
-
-245
-
-20
-
-Total de Injeção de Energia (kWh) (c/ 3 decimais)
-
-13
-
-246
-
-258
-
-21
-
-Valor Total (R$) (com 2 decimais)
-
-13
-
-259
-
-271
-
-22
-
-BC ICMS (R$) (com 2 decimais)
-
-13
-
-272
-
-284
-
-23
-
-ICMS (R$) (com 2 decimais)
-
-13
-
-285
-
-297
-
-24
-
-Alíquota ICMS da Energia Injetada (%) (c/ 2 dec.)
-
-298
-
-301
-
-25
-
-Total de Saídas de Energia (kWh) (c/ 3 dec.)
-
-13
-
-302
-
-314
-
-26
-
-Crédito Final do Período (kWh) (c/ 3 decimais)
-
-15
-
-315
-
-329
-
-27
-
-Referência de emissão da Nota Fiscal (AAMM)
-
-330
-
-333
-
-28
-
-Modelo da Nota Fiscal
-
-334
-
-335
+| 12 | Município (da Unidade Consumidora) | 30 | 169 | 198 | X |
+| --- | --- | --- | --- | --- | --- |
+| 13 | UF (da Unidade Consumidora) | 2 | 199 | 200 | X |
+| 14 | Tipo de Unidade (Injetora ou apenas Consumidora) | 1 | 201 | 201 | X |
+| 15 | Código do Grupo do Titular | 14 | 202 | 215 | X |
+| 16 | Ordem de Prioridade de Compensação | 7 | 216 | 222 | N |
+| 17 | Referência de Entrada no Sistema de Compensação | 4 | 223 | 226 | N |
+| 18 | Referência de Saída do Sistema de Compensação | 4 | 227 | 230 | N |
+| 19 | Crédito Inicial do Período (kWh) (c/ 3 decimais) | 15 | 231 | 245 | V |
+| 20 | Total de Injeção de Energia (kWh) (c/ 3 decimais) | 13 | 246 | 258 | V |
+| 21 | Valor Total (R$) (com 2 decimais) | 13 | 259 | 271 | V |
+| 22 | BC ICMS (R$) (com 2 decimais) | 13 | 272 | 284 | V |
+| 23 | ICMS (R$) (com 2 decimais) | 13 | 285 | 297 | V |
+| 24 | Alíquota ICMS da Energia Injetada (%) (c/ 2 dec.) | 4 | 298 | 301 | V |
+| 25 | Total de Saídas de Energia (kWh) (c/ 3 dec.) | 13 | 302 | 314 | V |
+| 26 | Crédito Final do Período (kWh) (c/ 3 decimais) | 15 | 315 | 329 | V |
+| 27 | Referência de emissão da Nota Fiscal (AAMM) | 4 | 330 | 333 | N |
+| 28 | Modelo da Nota Fiscal | 2 | 334 | 335 | N |
 
 263
 
-29
+| 29 | Série da Nota Fiscal | 3 | 336 | 338 | X |
+| --- | --- | --- | --- | --- | --- |
+| 30 | Número da Nota Fiscal | 9 | 339 | 347 | N |
+| 31 | Data de emissão da Nota Fiscal (AAAAMMDD) | 8 | 348 | 355 | D |
+| 32 | Total de Energia Consumida (kWh) (c/ 3 decimais) | 13 | 356 | 368 | V |
+| 33 | Alíquota ICMS da Energia Consumida (%) (c/ 2 decimais) | 4 | 369 | 372 | V |
+| 34 | Total de Energia Compensada (kWh)(c/ 3 dec.) | 13 | 373 | 385 | V |
+| 35 | Valor Total da Energia Compensada (R$) (c/ 2 decimais) | 13 | 386 | 398 | V |
 
-Série da Nota Fiscal
+4.1.3.1. Informações contidas no “Registro de Unidade Consumidora e/ou Injetora”:
 
-336
+4.1.3.1.1. Campo 01 – Referência de apuração, no formato “AAMM” (ano-mês);
 
-338
+4.1.3.1.2. Identificação da Unidade (Consumidora e/ou Injetora):
 
-30
+4.1.3.1.2.1. Campo 02 – Número da instalação;
 
-Número da Nota Fiscal
+4.1.3.1.2.2. Campo 03 – Titular pessoa física ou jurídica: preencher com “F” ou “J”, respectivamente;
 
-339
+4.1.3.1.2.3. Campo 04 – CNPJ ou CPF da unidade consumidora, sem formatação, alinhado à direita. Em se tratando de CPF, o número deve ser alinhado à direita, e as 3 primeiras posições devem ser preenchidas com zeros. Em se tratando de pessoa não obrigada à inscrição no CNPJ ou CPF, preencher o campo com zeros;
 
-347
+4.1.3.1.2.4. Campo 05 - Inscrição Estadual da unidade consumidora, sem formatação;
 
-31
+4.1.3.1.2.5. Campo 06 - Razão social, denominação ou nome, completos, da unidade consumidora;
 
-Data de emissão da Nota Fiscal (AAAAMMDD)
+4.1.3.1.2.6. Campo 07 - Tipo e nome do logradouro;
 
-348
+4.1.3.1.2.7. Campo 08 – Número do endereço;
 
-355
+4.1.3.1.2.8. Campo 09 – Complemento do número do endereço;
 
-32
+4.1.3.1.2.9. Campo 10 – CEP: somente algarismos, sem formatação;
 
-Total de Energia Consumida (kWh) (c/ 3 decimais)
+4.1.3.1.2.10. Campo 11 - Bairro;
 
-13
+4.1.3.1.2.11. Campo 12 – Município, de acordo com a tabela de municípios elaborada pelo Instituto Brasileiro de Geografia e Estatística - IBGE;
 
-356
+4.1.3.1.2.12. Campo 13 – Sigla da unidade da federação;
 
-368
+4.1.3.1.2.13. Campo 14 – Tipo de Unidade: preencher com “C” para as que apenas compensam seu consumo com os créditos oriundos de outras unidades, e com “I” para aquelas que injetam energia;
 
-33
-
-Alíquota ICMS da Energia Consumida (%) (c/ 2 decimais)
-
-369
-
-372
-
-34
-
-Total de Energia Compensada (kWh)(c/ 3 dec.)
-
-13
-
-373
-
-385
-
-35
-
-Valor Total da Energia Compensada (R$) (c/ 2 decimais)
-
-13
-
-386
-
-398
-
-4.1.3.1. Informações contidas no “Registro de Unidade Consumidora e/ou Injetora”: 4.1.3.1.1. Campo 01 – Referência de apuração, no formato “AAMM” (ano-mês); 4.1.3.1.2. Identificação da Unidade (Consumidora e/ou Injetora): 4.1.3.1.2.1. Campo 02 – Número da instalação; 4.1.3.1.2.2. Campo 03 – Titular pessoa física ou jurídica: preencher com “F” ou “J”, respectivamente; 4.1.3.1.2.3. Campo 04 – CNPJ ou CPF da unidade consumidora, sem formatação, alinhado à direita. Em se tratando de CPF, o número deve ser alinhado à direita, e as 3 primeiras posições devem ser preenchidas com zeros. Em se tratando de pessoa não obrigada à inscrição no CNPJ ou CPF, preencher o campo com zeros; 4.1.3.1.2.4. Campo 05 - Inscrição Estadual da unidade consumidora, sem formatação; 4.1.3.1.2.5. Campo 06 - Razão social, denominação ou nome, completos, da unidade consumidora; 4.1.3.1.2.6. Campo 07 - Tipo e nome do logradouro; 4.1.3.1.2.7. Campo 08 – Número do endereço; 4.1.3.1.2.8. Campo 09 – Complemento do número do endereço; 4.1.3.1.2.9. Campo 10 – CEP: somente algarismos, sem formatação; 4.1.3.1.2.10. Campo 11 - Bairro; 4.1.3.1.2.11. Campo 12 – Município, de acordo com a tabela de municípios elaborada pelo Instituto Brasileiro de Geografia e Estatística - IBGE; 4.1.3.1.2.12. Campo 13 – Sigla da unidade da federação; 4.1.3.1.2.13. Campo 14 – Tipo de Unidade: preencher com “C” para as que apenas compensam seu consumo com os créditos oriundos de outras unidades, e com “I” para aquelas que injetam energia; 264
+264
 
 4.1.3.1.2.14. Campo 15 – Código do Grupo do Titular: identificador do grupo de unidades que podem realizar compensações com energia injetada por outras unidades de mesma titularidade; 4.1.3.1.2.15. Campo 16 – Ordem de prioridade de compensação, conforme resolução da agência reguladora; 4.1.3.1.2.16. Campo 17 – Referência inicial, no formato “AAMM” (ano-mês), em que a unidade realizou a primeira participação no sistema de compensação, tanto como injetora quanto como consumidora; 4.1.3.1.2.17. Campo 18 – Referência final, no formato “AAMM” (ano-mês), em que a unidade realizou a última participação no sistema de compensação, tanto como injetora quanto como consumidora; no caso das unidades que ainda estejam participando do sistema de compensação, preencher com o valor da referência de apuração; 4.1.3.1.3. Informações relativas às totalizações da energia injetada pela unidade, na referência de apuração e nas anteriores: 4.1.3.1.3.1. Campo 19 – Crédito inicial do período, em kWh, com 3 decimais, correspondendo ao somatório das quantidades de energia injetada em referências anteriores, que ainda não tenham sido utilizadas em compensações desta ou de outras unidades; 4.1.3.1.3.2. Campo 20 – Total de injeção de energia, em kWh, com 3 decimais, correspondendo ao somatório das quantidades de energia injetada por esta unidade, na referência de apuração, antes de quaisquer compensações; 4.1.3.1.3.3. Campo 21 - Valor Total, em reais e com 2 decimais, correspondendo ao somatório dos valores da energia injetada por esta unidade, na referência de apuração, antes de quaisquer compensações; 4.1.3.1.3.4. Campo 22 - Base de Cálculo do ICMS, em reais e com 2 decimais, correspondendo ao somatório dos valores das bases de cálculo do ICMS incidente na energia injetada por esta unidade, na referência de apuração, antes de quaisquer compensações; 4.1.3.1.3.5. Campo 23 - ICMS, em reais e com 2 decimais, correspondendo ao somatório dos valores do ICMS incidente na energia injetada por esta unidade, na referência de apuração, antes de quaisquer compensações; 4.1.3.1.3.6. Campo 24 – Alíquota do ICMS, em percentual e com 2 decimais, incidente na energia injetada por esta unidade, na referência de apuração, antes de quaisquer compensações; 4.1.3.1.3.7. Campo 25 - Total de saídas de energia, em kWh e com 3 decimais, correspondendo ao somatório das quantidades de energia debitadas do crédito e utilizadas para compensação, por esta ou por outras unidades, na referência de apuração; 4.1.3.1.3.8. Campo 26 – Crédito final do período, em kWh e com 3 decimais, correspondendo ao somatório dos saldos de energia injetada, na referência de apuração ou nas anteriores, depois de terem sido utilizadas em compensações desta ou de outras unidades, na referência de apuração; 4.1.3.1.4. Informações da nota fiscal, relativa ao fornecimento ocorrido no período de apuração: 4.1.3.1.4.1. Campo 27 – Referência de emissão, no formato “AAMM” (ano e mês); 4.1.3.1.4.2. Campo 28 – Modelo da nota fiscal: informar o valor “06”; 4.1.3.1.4.3. Campo 29 – Série da nota fiscal; 4.1.3.1.4.4. Campo 30 – Número da Nota Fiscal; 4.1.3.1.4.5. Campo 31 – Data de emissão, no formato “AAAAMMDD” (ano, mês e dia); 4.1.3.1.4.6. Campo 32 – Total de energia fornecida, em kWh e com 3 decimais, correspondendo ao somatório das quantidades de energia ativa que foram fornecidas pela distribuidora para esta unidade, na referência de apuração; 265
 
-4.1.3.1.4.7. Campo 33 – Alíquota do ICMS, em percentual e com 2 decimais, incidente na energia ativa que foi fornecida pela distribuidora para esta unidade, na referência de apuração; 4.1.3.1.4.8. Campo 34 – Total de energia compensada, em kWh e com 3 decimais, correspondendo ao somatório das quantidades de energia que foram utilizadas para compensação, por esta unidade, na referência de apuração, independentemente de a energia ter sido injetada por esta ou por outra unidade, na referência de apuração ou nas anteriores; 4.1.3.1.4.9. Campo 35 – Valor total da energia compensada, em reais e com 2 decimais, correspondendo ao somatório dos valores das energias ativas que foram utilizadas para compensação, por esta unidade, na referência de apuração; 4.1.4. O Arquivo de Créditos de Energia deverá conter um registro para cada combinação diferente das seguintes informações: número de instalação da unidade injetora, referência de injeção e posto tarifário. Os registros devem ser classificados por: (I) Número de Instalação da Unidade Injetora, (II) Referência de Injeção e (III) Posto Tarifário, todos em ordem alfabética crescente, com os seguintes campos:
+4.1.3.1.4.7. Campo 33 – Alíquota do ICMS, em percentual e com 2 decimais, incidente na energia ativa que foi fornecida pela distribuidora para esta unidade, na referência de apuração;
 
-n.º
+4.1.3.1.4.8. Campo 34 – Total de energia compensada, em kWh e com 3 decimais, correspondendo ao somatório das quantidades de energia que foram utilizadas para compensação, por esta unidade, na referência de apuração, independentemente de a energia ter sido injetada por esta ou por outra unidade, na referência de apuração ou nas anteriores;
 
-Conteúdo
+4.1.3.1.4.9. Campo 35 – Valor total da energia compensada, em reais e com 2 decimais, correspondendo ao somatório dos valores das energias ativas que foram utilizadas para compensação, por esta unidade, na referência de apuração;
 
-Tamanho
+4.1.4. O Arquivo de Créditos de Energia deverá conter um registro para cada combinação diferente das seguintes informações: número de instalação da unidade injetora, referência de injeção e posto tarifário. Os registros devem ser classificados por: (I) Número de Instalação da Unidade Injetora, (II) Referência de Injeção e (III) Posto Tarifário, todos em ordem alfabética crescente, com os seguintes campos:
 
-Posição Inicial
+| n.º | Conteúdo | Tamanho | Posição Inicial | Posição Final | Formato |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Referência de Apuração (AAMM) | 4 | 1 | 4 | N |
+| 02 | Número de Instalação da Unidade Injetora | 12 | 5 | 16 | X |
+| 03 | Referência de Injeção | 4 | 17 | 20 | N |
+| 04 | Posto Tarifário | 2 | 21 | 22 | X |
+| 05 | Tarifa da Energia Injetada (c/ 6 decimais) | 11 | 23 | 33 | V |
+| 06 | Qtde. Inicial de Energia (kWh) (c/ 3 decimais) | 13 | 34 | 46 | V |
+| 07 | Injeção de Energia (kWh) (c/ 3 decimais) | 12 | 47 | 58 | V |
+| 08 | Saídas de Energia (kWh) (c/ 3 decimais) | 12 | 59 | 70 | V |
+| 09 | Qtde. Final de Energia (kWh) (c/ 3 decimais) | 13 | 71 | 83 | V |
 
-Posição Final
+4.1.4.1. Informações contidas no “Registro de Créditos de Energia”:
 
-Formato
+266
 
-01
+4.1.4.1.1. Campo 01 – Referência de apuração, no formato “AAMM” (ano-mês);
 
-Referência de Apuração (AAMM)
+4.1.4.1.2. Campo 02 – Número da instalação da unidade injetora;
 
-02
+4.1.4.1.3. Campo 03 – Referência de injeção, no formato “AAMM” (ano-mês): referência em que a energia foi injetada no sistema por esta unidade, podendo ser a referência de apuração ou uma referência anterior, até o limite de prazo para aproveitamento de créditos estabelecido em resolução da agência reguladora;
 
-Número de Instalação da Unidade Injetora
+4.1.4.1.4. Campo 04 – Posto Tarifário, da energia injetada: preencher com “FP” para “Fora de Ponta”, “IN” para “Intermediário”, ou “PO” para “Ponta”;
 
-12
+4.1.4.1.5. Campo 05 – Tarifa da energia injetada, em reais/ kWh e com 6 decimais: valor da tarifa, por kWh, sem ICMS, para o posto tarifário em que a energia foi injetada;
 
-16
+4.1.4.1.6. Campo 06 – Quantidade inicial do período, em kWh, com 3 decimais, por referência de injeção e por posto tarifário, correspondendo ao saldo remanescente da energia injetada em referências anteriores, que ainda não tenha sido utilizada em compensações desta ou de outras unidades; quando a energia tiver sido injetada na própria referência de apuração, preencher com zeros;
 
-03
+4.1.4.1.7. Campo 07 – Injeção de energia, em kWh, com 3 decimais: quantidade de energia injetada por esta unidade, na referência de apuração, por posto tarifário, antes de quaisquer compensações; quando a energia tiver sido injetada em referências anteriores à de apuração, preencher com zeros;
 
-Referência de Injeção
+4.1.4.1.8. Campo 08 – Saídas de energia, em kWh, com 3 decimais: corresponde ao somatório das quantidades de energia que foram utilizadas para compensação, por esta ou por outras unidades, na referência de apuração; quantidades essas informadas em 1 ou mais “registros de compensação de energia”, no campo “quantidade de energia debitada”;
 
-17
+4.1.4.1.9. Campo 09 – Quantidade final do período, em kWh e com 3 decimais, por referência de injeção e por posto tarifário: corresponde ao resultado da soma dos valores dos campos “quantidade inicial” e “injeção de energia”, subtraídos do valor do campo “saídas de energia”; se o valor for superior a zero, deverá ser informado como “Quantidade Inicial” da referência subsequente à referência de apuração;
 
-20
+4.1.5. O Arquivo de Compensação de Energia deverá conter um registro para cada combinação diferente das seguintes informações: número de instalação da unidade injetora, referência de injeção, posto tarifário de injeção, Número de Instalação da Unidade Consumidora, posto tarifário da energia compensada. Os registros devem ser classificados por: (I) número de instalação da unidade injetora, (II) referência de injeção, (III) posto tarifário de injeção, (IV) Número de Instalação da Unidade Consumidora, e (V) posto tarifário da energia compensada, todos em ordem alfabética crescente, com os seguintes campos:
 
-04
-
-Posto Tarifário
-
-21
-
-22
-
-05
-
-Tarifa da Energia Injetada (c/ 6 decimais)
-
-11
-
-23
-
-33
-
-06
-
-Qtde. Inicial de Energia (kWh) (c/ 3 decimais)
-
-13
-
-34
-
-46
-
-07
-
-Injeção de Energia (kWh) (c/ 3 decimais)
-
-12
-
-47
-
-58
-
-08
-
-Saídas de Energia (kWh) (c/ 3 decimais)
-
-12
-
-59
-
-70
-
-09
-
-Qtde. Final de Energia (kWh) (c/ 3 decimais)
-
-13
-
-71
-
-83
-
-4.1.4.1. Informações contidas no “Registro de Créditos de Energia”: 266
-
-4.1.4.1.1. Campo 01 – Referência de apuração, no formato “AAMM” (ano-mês); 4.1.4.1.2. Campo 02 – Número da instalação da unidade injetora; 4.1.4.1.3. Campo 03 – Referência de injeção, no formato “AAMM” (ano-mês): referência em que a energia foi injetada no sistema por esta unidade, podendo ser a referência de apuração ou uma referência anterior, até o limite de prazo para aproveitamento de créditos estabelecido em resolução da agência reguladora; 4.1.4.1.4. Campo 04 – Posto Tarifário, da energia injetada: preencher com “FP” para “Fora de Ponta”, “IN” para “Intermediário”, ou “PO” para “Ponta”; 4.1.4.1.5. Campo 05 – Tarifa da energia injetada, em reais/ kWh e com 6 decimais: valor da tarifa, por kWh, sem ICMS, para o posto tarifário em que a energia foi injetada; 4.1.4.1.6. Campo 06 – Quantidade inicial do período, em kWh, com 3 decimais, por referência de injeção e por posto tarifário, correspondendo ao saldo remanescente da energia injetada em referências anteriores, que ainda não tenha sido utilizada em compensações desta ou de outras unidades; quando a energia tiver sido injetada na própria referência de apuração, preencher com zeros; 4.1.4.1.7. Campo 07 – Injeção de energia, em kWh, com 3 decimais: quantidade de energia injetada por esta unidade, na referência de apuração, por posto tarifário, antes de quaisquer compensações; quando a energia tiver sido injetada em referências anteriores à de apuração, preencher com zeros; 4.1.4.1.8. Campo 08 – Saídas de energia, em kWh, com 3 decimais: corresponde ao somatório das quantidades de energia que foram utilizadas para compensação, por esta ou por outras unidades, na referência de apuração; quantidades essas informadas em 1 ou mais “registros de compensação de energia”, no campo “quantidade de energia debitada”; 4.1.4.1.9. Campo 09 – Quantidade final do período, em kWh e com 3 decimais, por referência de injeção e por posto tarifário: corresponde ao resultado da soma dos valores dos campos “quantidade inicial” e “injeção de energia”, subtraídos do valor do campo “saídas de energia”; se o valor for superior a zero, deverá ser informado como “Quantidade Inicial” da referência subsequente à referência de apuração; 4.1.5. O Arquivo de Compensação de Energia deverá conter um registro para cada combinação diferente das seguintes informações: número de instalação da unidade injetora, referência de injeção, posto tarifário de injeção, Número de Instalação da Unidade Consumidora, posto tarifário da energia compensada. Os registros devem ser classificados por: (I) número de instalação da unidade injetora, (II) referência de injeção, (III) posto tarifário de injeção, (IV) Número de Instalação da Unidade Consumidora, e (V) posto tarifário da energia compensada, todos em ordem alfabética crescente, com os seguintes campos:
-
-Conteúdo
-
-Tamanho
-
-Posição Inicial
-
-Posição Final
-
-Formato
-
-n.º 01
-
-Referência (AAMM)
-
-de
-
-Apuração
-
-02
-
-Número de Instalação da Unidade Injetora
-
-12
-
-16
-
-03
-
-Referência de Injeção
-
-17
-
-20
+| n.º | Conteúdo | Tamanho | Posição Inicial | Posição Final | Formato |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Referência de Apuração (AAMM) | 4 | 1 | 4 | N |
+| 02 | Número de Instalação da Unidade Injetora | 12 | 5 | 16 | X |
+| 03 | Referência de Injeção | 4 | 17 | 20 | N |
 
 267
 
-04
+| 04 | Posto Tarifário da Energia Injetada | 2 | 21 | 22 | X |
+| --- | --- | --- | --- | --- | --- |
+| 05 | Tarifa da Energia Injetada (c/ 6 decimais) | 11 | 23 | 33 | V |
+| 06 | Qtde. de Energia Debitada (kWh) (c/ 3 decimais) | 12 | 34 | 45 | V |
+| 07 | Número de Instalação da Unidade Consumidora | 12 | 46 | 57 | X |
+| 08 | Posto Tarifário da Energia Compensada | 2 | 58 | 59 | X |
+| 09 | Tarifa da Energia Compensada (c/ 6 decimais) | 11 | 60 | 70 | V |
+| 10 | Qtde. de Energia Compensada (kWh) (c/ 3 decimais) | 12 | 71 | 82 | V |
+| 11 | Fator de Ajuste (c/ 6 decimais) | 10 | 83 | 92 | V |
 
-Posto Tarifário da Energia Injetada
+4.1.5.1. Informações contidas no “Registro de Compensação de Energia”:
 
-21
+4.1.5.1.1. Campo 01 – Referência de apuração, no formato “AAMM” ( ano-mês);
 
-22
+4.1.5.1.2. Informações que identificam a origem da energia (unidade, referência de injeção e posto tarifário):
 
-05
+4.1.5.1.2.1. Campo 02 – Número da instalação da unidade injetora;
 
-Tarifa da Energia Injetada (c/ 6 decimais)
+4.1.5.1.2.2. Campo 03 – Referência de injeção, no formato “AAMM” (ano-mês): referência em que a energia foi injetada no sistema pela unidade injetora, podendo ser a referência de apuração ou uma referência anterior, até o limite de prazo para aproveitamento de créditos estabelecido em resolução da agência reguladora;
 
-11
+4.1.5.1.2.3. Campo 04 – Posto Tarifário, da energia injetada: preencher com “FP” para “Fora de Ponta”, “IN” para “Intermediário”, ou “PO” para “Ponta”;
 
-23
+4.1.5.1.2.4. Campo 05 – Tarifa da energia injetada, em reais/ kWh e com 6 decimais: valor da tarifa, sem ICMS, para o posto tarifário em que a energia foi injetada; o valor informado pode corresponder ao valor da tarifa, para o posto tarifário do campo 04, vigente na referência de injeção ou na referência de apuração, conforme dispuser a resolução da agência reguladora;
 
-33
+4.1.5.1.2.5. Campo 06 – Quantidade de energia debitada do crédito no período de apuração, em kWh e com 3 decimais, por referência de injeção e por posto tarifário;
 
-06
+4.1.5.1.3. Informações que identificam o destino da energia (unidade e posto tarifário):
 
-Qtde. de Energia Debitada (kWh) (c/ 3 decimais)
-
-12
-
-34
-
-45
-
-07
-
-Número de Instalação da Unidade Consumidora
-
-12
-
-46
-
-57
-
-08
-
-Posto Tarifário da Energia Compensada
-
-58
-
-59
-
-09
-
-Tarifa da Energia Compensada (c/ 6 decimais)
-
-11
-
-60
-
-70
-
-10
-
-Qtde. de Energia Compensada (kWh) (c/ 3 decimais)
-
-12
-
-71
-
-82
-
-11
-
-Fator de decimais)
-
-10
-
-83
-
-92
-
-Ajuste
-
-(c/
-
-4.1.5.1. Informações contidas no “Registro de Compensação de Energia”: 4.1.5.1.1. Campo 01 – Referência de apuração, no formato “AAMM” ( ano-mês); 4.1.5.1.2. Informações que identificam a origem da energia (unidade, referência de injeção e posto tarifário): 4.1.5.1.2.1. Campo 02 – Número da instalação da unidade injetora; 4.1.5.1.2.2. Campo 03 – Referência de injeção, no formato “AAMM” (ano-mês): referência em que a energia foi injetada no sistema pela unidade injetora, podendo ser a referência de apuração ou uma referência anterior, até o limite de prazo para aproveitamento de créditos estabelecido em resolução da agência reguladora; 4.1.5.1.2.3. Campo 04 – Posto Tarifário, da energia injetada: preencher com “FP” para “Fora de Ponta”, “IN” para “Intermediário”, ou “PO” para “Ponta”; 4.1.5.1.2.4. Campo 05 – Tarifa da energia injetada, em reais/ kWh e com 6 decimais: valor da tarifa, sem ICMS, para o posto tarifário em que a energia foi injetada; o valor informado pode corresponder ao valor da tarifa, para o posto tarifário do campo 04, vigente na referência de injeção ou na referência de apuração, conforme dispuser a resolução da agência reguladora; 4.1.5.1.2.5. Campo 06 – Quantidade de energia debitada do crédito no período de apuração, em kWh e com 3 decimais, por referência de injeção e por posto tarifário; 4.1.5.1.3. Informações que identificam o destino da energia (unidade e posto tarifário): 268
+268
 
 4.1.5.1.3.1. Campo 07 – Número da instalação da unidade consumidora; 4.1.5.1.3.2. Campo 08 – Posto Tarifário da energia que está sendo compensada: preencher com “FP” para “Fora de Ponta”, “IN” para “Intermediário”, ou “PO” para “Ponta”; 4.1.5.1.3.3. Campo 09 – Tarifa da energia compensada, em reais/ kWh e com 6 decimais: valor da tarifa, sem ICMS, para o posto tarifário em que a energia foi compensada, vigente na referência de apuração; 4.1.5.1.3.4. Campo 10 – Quantidade de energia compensada no período de apuração, em kWh e com 3 decimais, neste posto tarifário; 4.1.5.1.3.5. Campo 11 – Fator de ajuste, com 6 decimais: corresponde ao resultado da divisão do valor do campo “quantidade de energia compensada” pelo valor do campo “quantidade de energia debitada”; o resultado deve ser truncado na sexta casa decimal, sem arredondamentos; 5. Da validação do arquivo de injeção de energia 5.1. A critério da Secretaria da Fazenda da respectiva UF, o arquivo de Injeção de Energia, gerado nos termos dos itens 3 e 4 deste anexo, deverá ser validado por meio de programa específico, disponibilizado pela respectiva Secretaria da Fazenda. 6. Da transmissão dos arquivos 6.1. A critério da Secretaria da Fazenda da respectiva UF, o arquivo deverá ser transmitido, por meio de programa específico, disponibilizado pela respectiva Secretaria da Fazenda, nos termos de disciplina própria. 7. Da gravação dos arquivos 7.1. Deverão ser gravados em meio eletrônico óptico não regravável, do tipo CD-R ou DVD-R: 7.1.2. O arquivo de Injeção de Energia, gerado nos termos dos itens 3 e 4 deste anexo, e validado nos termos do item 5 deste anexo; 7.1.3. O recibo da transmissão do arquivo, nos termos do item 6 deste anexo; 7.2. Os arquivos citados deverão ser conservados pelo prazo estabelecido na legislação da respectiva UF. 8. MD5 - Message Digest 5 8.1. O MD5 é um algoritmo projetado por Ron Rivest da RSA Data Security e é de domínio público. A função do algoritmo é produzir uma chave de codificação digital (hash code) de 128 bits, para uma mensagem (cadeia de caracteres) de entrada de qualquer tamanho.
 
@@ -7902,381 +7576,128 @@ ANEXO ÚNICO ao Convênio ICMS 201/17 (Seção IV do Capítulo III) Manual de Or
 
 1.1 Este manual visa orientar o procedimento para a geração e entrega dos seguintes arquivos eletrônicos de controle auxiliar: 269
 
-a) Arquivo de Carregamento de Créditos em Terminais Telefônicos Pré-pagos;
-
-b) Arquivo de Fatura. (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20) Redação original: b) Arquivo de Fatura de Serviços de Comunicação e de Telecomunicações.
-
-2. Dados Técnicos da Geração dos Arquivos 2.1 Meio óptico não regravável 2.1.1 Mídia: CD-R ou DVD-R; 2.1.2 Formatação: compatível com MS-DOS; 2.1.3 Tamanho dos arquivos: 238 bytes para o Arquivo de Carregamento de Créditos em Terminais Telefônicos Pré-pagos e 238 bytes para o Arquivo de Fatura de Serviços de Comunicação e de Telecomunicações, acrescidos de CR/LF (Carriage Return/Line Feed) ao final de cada registro; 2.1.4 Organização: sequencial; 2.1.5 Codificação: ASCII - ISO 8859-1 (Latin-1). 2.2 Formato e preenchimento dos Campos 2.2.1 Numérico (N): sem sinal, não compactado, alinhado à direita, suprimidos quaisquer caracteres não numéricos, com as posições não significativas preenchidas com zeros. Os valores negativos serão representados com o sinal negativo na primeira posição do campo. Na ausência de informação, o campo deverá ser preenchido com zeros. Datas devem ser preenchidas no formato dia, mês e ano (DDMMAAAA); 2.2.2 Alfanumérico (X): letras, números e caracteres especiais válidos. Alinhado à esquerda, com posições não significativas em branco. Na ausência de informação, o campo deverá ser preenchido com brancos. 2.3 Deverá ser realizado controle da autenticidade e integridade do arquivo por meio da utilização do algoritmo MD5 (Message Digest 5, vide item 5.1.), de domínio público, e o código gerado deverá constar no recibo de entrega. 3. Do Arquivo de Carregamento de Créditos em Terminais Telefônicos Pré-pagos 3.1 Periodicidade de geração do Arquivo 3.1.1 O arquivo será gerado mensalmente, exceto se dispensado pela Unidade Federada, e conterá informações obtidas diretamente da plataforma de controle de créditos vinculados a terminais telefônicos pré-pagos, devendo espelhar os valores totais das recargas realizadas pelos usuários. 3.2 Identificação do arquivo 3.2.1 O arquivo será identificado no formato:
-
-Nome do Arquivo UU
-
-CCCCCCCCCCCCCC
-
-AA
-
-MM
-
-PP
-
-UF
-
-CNPJ
-
-ANO
-
-MÊS
-
-TIPO
-
-SITUAÇÃO
-
-VOLUME
-
-TXT EXTENSÃO
-
-3.2.2 Observações 3.2.2.1 O nome do arquivo é formado da seguinte maneira: 270
-
-3.2.2.1.1 UF (UF) - sigla da unidade federada do estabelecimento que está apresentando o arquivo; 3.2.2.1.2 CNPJ (CCCCCCCCCCCCCC) - CNPJ do estabelecimento que está apresentando o arquivo; 3.2.2.1.3 Ano (AA) - ano da requisição da recarga dos créditos; 3.2.2.1.4 Mês (MM) - mês da requisição da recarga dos créditos; 3.2.2.1.5 Tipo (PP) - informação fixa “PP”, significando pré-pago; 3.2.2.1.6 Situação (S) - indica se o arquivo é normal (N) ou substituto (S); 3.2.2.1.7 Volume (V) - cada volume será composto por até um milhão de registros, devendo o volume ser indicado em ordem crescente a partir de 1; 3.2.2.1.8 Extensão - a extensão do arquivo deverá ser TXT. 3.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas em ordem crescente de data e CPF/CNPJ: N.
-
-CONTEÚDO
-
-TAM.
-
-DE
-
-ATÉ
-
-TIPO
-
-DATA DO CARREGAMENTO DO CRÉDITO
-
-CPF/CNPJ DO DESTINATÁRIO
-
-14
-
-22
-
-NOME/RAZÃO SOCIAL DO DESTINATÁRIO
-
-35
-
-23
-
-57
-
-N. DO TERMINAL TELEFÔNICO
-
-11
-
-58
-
-68
-
-VALOR TOTAL DO CARREGAMENTO DO CRÉDITO
-
-69
-
-76
-
-CNPJ DO PONTO DE VENDA
-
-14
-
-77
-
-90
-
-NOME/RAZÃO SOCIAL DO PONTO DE VENDA
-
-35
-
-91
-
-125
-
-CNPJ DO DISTRIBUIDOR/RESPONSÁVEL
-
-14
-
-126
-
-139
-
-NOME /RAZÃO SOCIAL DO DISTRIBUIDOR/RESPONSÁVEL
-
-35
-
-140
-
-174
-
-1 2
-
-10
-
-CÓDIGO DO ITEM DE ATIVAÇÃO
-
-10
-
-175
-
-184
-
-11
-
-DESCRIÇÃO DO ITEM DE ATIVAÇÃO
-
-30
-
-185
-
-214
-
-12
-
-DEDUÇÃO POR ANTECIPAÇÃO DE CRÉDITO
-
-215
-
-222
-
-13
-
-DEDUÇÃO POR TAXA DE ANTECIPAÇÃO
-
-223
-
-230
-
-14
-
-DEDUÇÃO MULTA POR ATRASO
-
-231
-
-238
-
-TOTAL
-
-238
-
-3.4 Observações 3.4.1 Campo 01 - Informar a data do carregamento do crédito, no formato DDMMAAAA; 271
+a) Arquivo de Carregamento de Créditos em Terminais Telefônicos Pré-pagos; b) Arquivo de Fatura. (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20)
+
+Redação original: b) Arquivo de Fatura de Serviços de Comunicação e de Telecomunicações. 2. Dados Técnicos da Geração dos Arquivos 2.1 Meio óptico não regravável 2.1.1 Mídia: CD-R ou DVD-R; 2.1.2 Formatação: compatível com MS-DOS; 2.1.3 Tamanho dos arquivos: 238 bytes para o Arquivo de Carregamento de Créditos em Terminais Telefônicos Pré-pagos e 238 bytes para o Arquivo de Fatura de Serviços de Comunicação e de Telecomunicações, acrescidos de CR/LF (Carriage Return/Line Feed) ao final de cada registro;
+
+2.1.4 Organização: sequencial;
+
+2.1.5 Codificação: ASCII - ISO 8859-1 (Latin-1). 2.2 Formato e preenchimento dos Campos 2.2.1 Numérico (N): sem sinal, não compactado, alinhado à direita, suprimidos quaisquer caracteres não numéricos, com as posições não significativas preenchidas com zeros. Os valores negativos serão representados com o sinal negativo na primeira posição do campo. Na ausência de informação, o campo deverá ser preenchido com zeros. Datas devem ser preenchidas no formato dia, mês e ano (DDMMAAAA);
+
+2.2.2 Alfanumérico (X): letras, números e caracteres especiais válidos. Alinhado à esquerda, com posições não significativas em branco. Na ausência de informação, o campo deverá ser preenchido com brancos.
+
+2.3 Deverá ser realizado controle da autenticidade e integridade do arquivo por meio da utilização do algoritmo MD5 (Message Digest 5, vide item 5.1.), de domínio público, e o código gerado deverá constar no recibo de entrega.
+
+3. Do Arquivo de Carregamento de Créditos em Terminais Telefônicos Pré-pagos 3.1 Periodicidade de geração do Arquivo 3.1.1 O arquivo será gerado mensalmente, exceto se dispensado pela Unidade Federada, e conterá informações obtidas diretamente da plataforma de controle de créditos vinculados a terminais telefônicos pré-pagos, devendo espelhar os valores totais das recargas realizadas pelos usuários.
+
+3.2 Identificação do arquivo 3.2.1 O arquivo será identificado no formato:
+
+|  | Nome do Arquivo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | UU |  |  | CCCCCCCCCCCCCC |  |  | AA |  |  | MM |  |  | PP |  |  | S |  |  | V |  |  | . |  | TXT |  |
+|  | UF |  |  | CNPJ |  |  | ANO |  |  | MÊS |  |  | TIPO |  |  | SITUAÇÃO |  |  | VOLUME |  |  |  |  | EXTENSÃO |  |
+
+3.2.2 Observações 3.2.2.1 O nome do arquivo é formado da seguinte maneira:
+
+270
+
+|  | 3.2.2.1.1 UF (UF) - sigla da unidade federada do estabelecimento que está apresentando o arquivo; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 3.2.2.1.2 CNPJ (CCCCCCCCCCCCCC) - CNPJ do estabelecimento que está apresentando o |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | arquivo; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.2.2.1.3 Ano (AA) - ano da requisição da recarga dos créditos; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.2.2.1.4 Mês (MM) - mês da requisição da recarga dos créditos; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.2.2.1.5 Tipo (PP) - informação fixa “PP”, significando pré-pago; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.2.2.1.6 Situação (S) - indica se o arquivo é normal (N) ou substituto (S); |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.2.2.1.7 Volume (V) - cada volume será composto por até um milhão de registros, devendo o |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | volume ser indicado em ordem crescente a partir de 1; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.2.2.1.8 Extensão - a extensão do arquivo deverá ser TXT. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | classificadas em ordem crescente de data e CPF/CNPJ: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | N. |  |  | CONTEÚDO |  |  | TAM. |  |  | DE |  |  | ATÉ |  |  | TIPO |  |
+|  | 1 |  |  | DATA DO CARREGAMENTO DO CRÉDITO |  |  | 8 |  |  | 1 |  |  | 8 |  |  | N |  |
+|  | 2 |  |  | CPF/CNPJ DO DESTINATÁRIO |  |  | 14 |  |  | 9 |  |  | 22 |  |  | N |  |
+| 3 |  |  |  | NOME/RAZÃO SOCIAL DO DESTINATÁRIO |  |  | 35 |  |  | 23 |  |  | 57 |  |  | X |  |
+| 4 |  |  |  | N. DO TERMINAL TELEFÔNICO |  |  | 11 |  |  | 58 |  |  | 68 |  |  | N |  |
+| 5 |  |  |  | VALOR TOTAL DO CARREGAMENTO DO CRÉDITO |  |  | 8 |  |  | 69 |  |  | 76 |  |  | N |  |
+| 6 |  |  |  | CNPJ DO PONTO DE VENDA |  |  | 14 |  |  | 77 |  |  | 90 |  |  | N |  |
+| 7 |  |  |  | NOME/RAZÃO SOCIAL DO PONTO DE VENDA |  |  | 35 |  |  | 91 |  |  | 125 |  |  | X |  |
+| 8 |  |  |  | CNPJ DO DISTRIBUIDOR/RESPONSÁVEL |  |  | 14 |  |  | 126 |  |  | 139 |  |  | N |  |
+| 9 |  |  |  | NOME /RAZÃO SOCIAL DO |  | 35 |  |  | 140 |  |  | 174 |  |  | X |  |  |
+|  |  |  |  | DISTRIBUIDOR/RESPONSÁVEL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 10 |  |  |  | CÓDIGO DO ITEM DE ATIVAÇÃO |  |  | 10 |  |  | 175 |  |  | 184 |  |  | X |  |
+| 11 |  |  |  | DESCRIÇÃO DO ITEM DE ATIVAÇÃO |  |  | 30 |  |  | 185 |  |  | 214 |  |  | X |  |
+| 12 |  |  |  | DEDUÇÃO POR ANTECIPAÇÃO DE CRÉDITO |  |  | 8 |  |  | 215 |  |  | 222 |  |  | N |  |
+| 13 |  |  |  | DEDUÇÃO POR TAXA DE ANTECIPAÇÃO |  |  | 8 |  |  | 223 |  |  | 230 |  |  | N |  |
+| 14 |  |  |  | DEDUÇÃO MULTA POR ATRASO |  |  | 8 |  |  | 231 |  |  | 238 |  |  | N |  |
+|  | TOTAL |  |  |  |  |  | 238 |  |  |  |  |  |  |  |  |  |  |
+|  | 3.4 Observações |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.4.1 Campo 01 - Informar a data do carregamento do crédito, no formato DDMMAAAA; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+271
 
 3.4.2 Campo 02 - Informar o CPF ou CNPJ do usuário; 3.4.3 Campo 03 - Informar o nome ou a razão social do usuário; 3.4.4 Campo 04 - Informar o número do terminal telefônico que recebeu a recarga no formato “LLNNNNNNNN”, onde “LL” é o código da localidade e “NNNNNNNN”, o número de identificação do terminal. No caso de número de identificação do terminal com 9 (nove) dígitos, utilizar o formato “LLNNNNNNNNN”; 3.4.5 Campo 05 - Informar o valor total da recarga com 2 decimais; 3.4.6 Campo 06 - Informar o CNPJ do estabelecimento (supermercado, banco, farmácia, loja própria, etc., ou a própria operadora) que vendeu o crédito para o usuário utilizar em seu terminal telefônico. Se não houver, preencher com zeros; 3.4.7 Campo 07 - Informar o nome/razão do estabelecimento (supermercado, banco, farmácia, loja própria, etc., ou a própria operadora) que vendeu o crédito para o usuário utilizar em seu terminal telefônico. Se não houver, preencher com brancos; 3.4.8 Campo 08 - Informar o CNPJ do responsável pelo repasse dos valores à operadora, se essa responsabilidade for do terceiro intermediário que abasteça o ponto de venda, ou seja, de um distribuidor de créditos. Se os créditos forem adquiridos da própria prestadora, preencher com zeros; 3.4.9 Campo 09 - Informar o nome/razão social do responsável pelo repasse dos valores à operadora, se essa responsabilidade for do terceiro intermediário que abasteça o ponto de venda, ou seja, de um distribuidor de créditos, informado no campo 08. Se os créditos forem adquiridos da própria prestadora, preencher com brancos; 3.4.10 Campo 10 - Informar o código do item de ativação, sendo que para cada código só poderá haver uma descrição; 3.4.11 Campo 11 - Informar a descrição do item de ativação de modo que permita sua perfeita identificação; 3.4.12 Campo 12 - Informar o valor total da dedução automática por antecipação de crédito, com 2 decimais, caso tenha ocorrido. Este campo deve ser preenchido nos casos em que a prestadora tenha antecipado crédito a ser descontado da próxima recarga do usuário. Nos demais casos, preencher com zeros; 3.4.13 Campo 13 - Informar o valor total da taxa por antecipação de crédito, com 2 decimais, caso haja. Este campo deve ser preenchido caso a prestadora do serviço de telecomunicação cobre uma taxa de serviço pela antecipação de crédito a ser descontado da próxima recarga do usuário. Nos demais casos, preencher com zeros; 3.4.14 Campo 14 - Informar o valor total da multa por atraso na recomposição da antecipação de crédito, com 2 decimais, caso tenha ocorrido. Este valor refere-se à multa cobrada pela prestadora de serviço de telecomunicação nos casos em que o usuário do serviço solicitou uma antecipação de crédito e não realizou nova recarga até a data estabelecida pela prestadora. Nos demais casos, preencher com zeros. 4. Do Arquivo de Fatura (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20) Redação original: 4. Do Arquivo de Fatura de Serviços de Comunicação e de Telecomunicações
 
 4.1 Periodicidade de geração do Arquivo 4.1.1 O arquivo será gerado mensalmente, exceto se dispensado pela Unidade Federada, por modelo e série de documento fiscal, ou por fatura, quando não houver lastro em documento fiscal de prestação de serviços de comunicação ou de telecomunicações, e conterá as informações das faturas emitidas no período. (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20) Redação original: 4.1.1 O arquivo será gerado mensalmente, exceto se dispensado pela Unidade Federada, por modelo e série de documento fiscal, e conterá as informações das faturas emitidas no período. 272
 
-4.2 Identificação do arquivo 4.2.1 O arquivo será identificado no formato: Nome do Arquivo UU
-
-CCCCCCCCCCCCCC
-
-AA
-
-MM
-
-MM
-
-SSS
-
-FC
-
-UF
-
-CNPJ
-
-ANO
-
-MÊS
-
-MODELO
-
-SÉRIE
-
-TIPO
-
-SITUAÇÃO
-
-VOLUME
-
-TXT
-
-EXTENSÃO
-
-4.2.2 Observações 4.2.2.1 O nome do arquivo é formado da seguinte maneira: 4.2.2.1.1 UF (UF) - sigla da unidade federada do estabelecimento que está apresentando o arquivo; 4.2.2.1.2 CNPJ (CCCCCCCCCCCCCC) - CNPJ do estabelecimento que está apresentando o arquivo; 4.2.2.1.3 Ano (AA) - ano da emissão da fatura comercial; 4.2.2.1.4 Mês (MM) - mês da emissão da fatura comercial; 4.2.2.1.5 Modelo (MM) - modelo do documento fiscal a que se refere a fatura comercial. Preencher com zeros quando o arquivo se referir a faturas geradas sem lastro em documentos fiscais de prestação de serviços de comunicação ou de telecomunicações; (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20) Redação original: 4.2.2.1.5 Modelo (MM) - modelo do documento fiscal a que se refere a fatura comercial;
-
-4.2.2.1.6 Série (SSS) - série do documento fiscal a que se refere a fatura comercial. Preencher com zeros quando o arquivo se referir a faturas geradas sem lastro em documentos fiscais de prestação de serviços de comunicação ou de telecomunicações; (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20) Redação original: 4.2.2.1.6 Série (SSS) - série do documento fiscal a que se refere a fatura comercial;
-
-4.2.2.1.7 Tipo (FC) - informação fixa “FC”, significando fatura comercial; 4.2.2.1.8 Situação (S) - indica se o arquivo é normal (N) ou substituto (S); 4.2.2.1.9 Volume (V) - cada volume será composto por até um milhão de faturas comerciais, devendo o volume ser indicado em ordem crescente a partir de 1; 4.2.2.1.10 Extensão - a extensão do arquivo deverá ser TXT. 4.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal ou, quando se referir a faturas geradas sem lastro em documentos fiscais de prestação de serviços de comunicação ou de telecomunicações, pelo número da fatura, e pelo número de item, em ordem crescente: (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20) Redação original: 4.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal e número de item, em ordem crescente: N. 1
-
-CONTEÚDO
-
-TAM.
-
-DE
-
-ATÉ
-
-TIPO
-
-CPF/CNPJ DO USUÁRIO
-
-14
-
-14
-
-N 273
-
-UF
-
-15
-
-16
-
-NOME/RAZÃO SOCIAL DO USUÁRIO
-
-35
-
-17
-
-51
-
-52
-
-59
-
-DATA DE COMERCIAL
-
-N. OU CÓDIGO DA FATURA COMERCIAL
-
-20
-
-60
-
-79
-
-N. DE ORDEM DO ITEM
-
-80
-
-82
-
-CÓDIGO DO ITEM
-
-10
-
-83
-
-92
-
-DESCRIÇÃO DO ITEM
-
-40
-
-93
-
-132
-
-VALOR DO ITEM
-
-11
-
-133
-
-143
-
-10
-
-ORIGEM DO ITEM
-
-144
-
-144
-
-11
-
-CNPJ DO PARTICIPANTE
-
-14
-
-145
-
-158
-
-12
-
-RAZÃO DOCIAL DO PARTICIPANTE
-
-35
-
-159
-
-193
-
-13
-
-VALOR TOTAL DA FATURA COMERCIAL
-
-11
-
-194
-
-204
-
-14
-
-DATA DE EMISSÃO DA NOTA FISCAL
-
-205
-
-212
-
-15
-
-MODELO DA NOTA FISCAL
-
-213
-
-214
-
-16
-
-SÉRIE DA NOTA FISCAL
-
-215
-
-217
-
-17
-
-N. DA NOTA FISCAL
-
-10
-
-218
-
-227
-
-18
-
-VALOR TOTAL DA NOTA FISCAL
-
-11
-
-228
-
-238
-
-TOTAL
-
-EMISSÃO
-
-DA
-
-FATURA
-
-238
-
-4.4 Observações 4.4.1 Campo 01 - Informar o CPF ou CNPJ do destinatário da nota fiscal informada nos campos 14 a 18; 4.4.2 Campo 02 - Informar a sigla da UF de localização do usuário; 4.4.3 Campo 03 - Informar o nome ou a razão social do usuário; 4.4.4 Campo 04 - Informar a data de emissão da fatura comercial no formato DDMMAAAA; 4.4.5 Campo 05 - Informar o número ou código da fatura comercial, atribuído pelo sistema de faturamento do emitente; 4.4.6 Campo 06 - Informar o número de ordem do item da fatura comercial, devendo ser iniciado em 001; 4.4.7 Campo 07 - Informar o código do item da fatura comercial atribuído pela empresa, sendo que cada código só poderá ter uma descrição; 274
+|  | 4.2 Identificação do arquivo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 4.2.1 O arquivo será identificado no formato: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Nome do Arquivo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| UU |  |  | CCCCCCCCCCCCCC |  |  | AA |  |  | MM |  |  | MM |  |  | SSS |  |  | FC |  |  | S |  |  | V |  | . |  |  | TXT |  |  |
+| UF |  |  | CNPJ |  |  | ANO |  |  | MÊS |  |  | MODELO |  |  | SÉRIE |  |  | TIPO |  |  | SITUAÇÃO |  |  | VOLUME |  |  |  |  | EXTENSÃO |  |  |
+|  | 4.2.2 Observações |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 4.2.2.1 O nome do arquivo é formado da seguinte maneira: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 4.2.2.1.1 UF (UF) - sigla da unidade federada do estabelecimento que está apresentando o arquivo; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 4.2.2.1.2 CNPJ (CCCCCCCCCCCCCC) - CNPJ do estabelecimento que está apresentando o |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | arquivo; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 4.2.2.1.3 Ano (AA) - ano da emissão da fatura comercial; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 4.2.2.1.4 Mês (MM) - mês da emissão da fatura comercial; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+4.2.2.1.5 Modelo (MM) - modelo do documento fiscal a que se refere a fatura comercial. Preencher com zeros quando o arquivo se referir a faturas geradas sem lastro em documentos fiscais de prestação de serviços de comunicação ou de telecomunicações; (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20)
+
+Redação original: 4.2.2.1.5 Modelo (MM) - modelo do documento fiscal a que se refere a fatura comercial; 4.2.2.1.6 Série (SSS) - série do documento fiscal a que se refere a fatura comercial. Preencher com zeros quando o arquivo se referir a faturas geradas sem lastro em documentos fiscais de prestação de serviços de comunicação ou de telecomunicações; (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20) Redação original: 4.2.2.1.6 Série (SSS) - série do documento fiscal a que se refere a fatura comercial; 4.2.2.1.7 Tipo (FC) - informação fixa “FC”, significando fatura comercial; 4.2.2.1.8 Situação (S) - indica se o arquivo é normal (N) ou substituto (S); 4.2.2.1.9 Volume (V) - cada volume será composto por até um milhão de faturas comerciais, devendo o volume ser indicado em ordem crescente a partir de 1;
+
+4.2.2.1.10 Extensão - a extensão do arquivo deverá ser TXT. 4.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal ou, quando se referir a faturas geradas sem lastro em documentos fiscais de prestação de serviços de comunicação ou de telecomunicações, pelo número da fatura, e pelo número de item, em ordem crescente: (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20)
+
+Redação original: 4.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal e número de item, em ordem crescente:
+
+|  |  | N. |  |  | CONTEÚDO |  |  | TAM. |  |  | DE |  |  | ATÉ |  |  | TIPO |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 1 |  |  | CPF/CNPJ DO USUÁRIO |  |  | 14 |  |  | 1 |  |  | 14 |  |  | N |  |  |
+
+273
+
+|  | 2 |  |  | UF |  |  | 2 |  |  | 15 |  |  | 16 |  |  | X |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 3 |  |  | NOME/RAZÃO SOCIAL DO USUÁRIO |  |  | 35 |  |  | 17 |  |  | 51 |  |  | X |  |
+| 4 |  |  |  | DATA DE EMISSÃO DA FATURA |  | 8 |  |  | 52 |  |  | 59 |  |  | N |  |  |
+|  |  |  |  | COMERCIAL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 5 |  |  | N. OU CÓDIGO DA FATURA COMERCIAL |  |  | 20 |  |  | 60 |  |  | 79 |  |  | X |  |
+|  | 6 |  |  | N. DE ORDEM DO ITEM |  |  | 3 |  |  | 80 |  |  | 82 |  |  | N |  |
+|  | 7 |  |  | CÓDIGO DO ITEM |  |  | 10 |  |  | 83 |  |  | 92 |  |  | X |  |
+|  | 8 |  |  | DESCRIÇÃO DO ITEM |  |  | 40 |  |  | 93 |  |  | 132 |  |  | X |  |
+|  | 9 |  |  | VALOR DO ITEM |  |  | 11 |  |  | 133 |  |  | 143 |  |  | N |  |
+|  | 10 |  |  | ORIGEM DO ITEM |  |  | 1 |  |  | 144 |  |  | 144 |  |  | N |  |
+|  | 11 |  |  | CNPJ DO PARTICIPANTE |  |  | 14 |  |  | 145 |  |  | 158 |  |  | N |  |
+|  | 12 |  |  | RAZÃO DOCIAL DO PARTICIPANTE |  |  | 35 |  |  | 159 |  |  | 193 |  |  | X |  |
+|  | 13 |  |  | VALOR TOTAL DA FATURA COMERCIAL |  |  | 11 |  |  | 194 |  |  | 204 |  |  | N |  |
+|  | 14 |  |  | DATA DE EMISSÃO DA NOTA FISCAL |  |  | 8 |  |  | 205 |  |  | 212 |  |  | N |  |
+|  | 15 |  |  | MODELO DA NOTA FISCAL |  |  | 2 |  |  | 213 |  |  | 214 |  |  | N |  |
+|  | 16 |  |  | SÉRIE DA NOTA FISCAL |  |  | 3 |  |  | 215 |  |  | 217 |  |  | X |  |
+|  | 17 |  |  | N. DA NOTA FISCAL |  |  | 10 |  |  | 218 |  |  | 227 |  |  | N |  |
+|  | 18 |  |  | VALOR TOTAL DA NOTA FISCAL |  |  | 11 |  |  | 228 |  |  | 238 |  |  | N |  |
+|  | TOTAL |  |  |  |  |  | 238 |  |  |  |  |  |  |  |  |  |  |
+
+4.4 Observações 4.4.1 Campo 01 - Informar o CPF ou CNPJ do destinatário da nota fiscal informada nos campos 14 a 18;
+
+4.4.2 Campo 02 - Informar a sigla da UF de localização do usuário; 4.4.3 Campo 03 - Informar o nome ou a razão social do usuário; 4.4.4 Campo 04 - Informar a data de emissão da fatura comercial no formato DDMMAAAA; 4.4.5 Campo 05 - Informar o número ou código da fatura comercial, atribuído pelo sistema de faturamento do emitente;
+
+4.4.6 Campo 06 - Informar o número de ordem do item da fatura comercial, devendo ser iniciado em 001;
+
+4.4.7 Campo 07 - Informar o código do item da fatura comercial atribuído pela empresa, sendo que cada código só poderá ter uma descrição;
+
+274
 
 4.4.8 Campo 08 - Informar a descrição do item da fatura comercial de modo que permita sua perfeita identificação. Tratando-se de item de desconto, a descrição deverá informar a que item de faturamento se refere; 4.4.9 Campo 09 - Informar o valor do item com 2 decimais. Item de desconto deverá ter sinal negativo na primeira posição do campo; 4.4.10 Campo 10 - No caso de emissão de documento fiscal e fatura dentro da mesma unidade federada, informar “1” para receita/desconto próprio, e “2” para receita/desconto de terceiros. No caso de faturamento centralizado em outra Unidade Federada, informar “1” em relação aos itens cujo documento fiscal e fatura foram emitidos pelo mesmo CNPJ, e informar “2” quando o CNPJ emitente da fatura for diferente do emitente do documento fiscal;” Exemplo de como preencher os campos 6, 8, 10 e 11 das duas situações descritas no campo 10. Note-se que os demais campos também deverão ser preenchidos normalmente. Exemplo 1: Um serviço de telefonia e uma doação. Fatura e documento fiscal emitidos dentro da mesma unidade federada pelo CNPJ 11.111.111/1111-11 Itens:
 
@@ -8308,26 +7729,18 @@ CNPJ
 
 B. DADOS DO ARQUIVO Tipo de Arquivo ( ) Arquivo de carregamento de créditos em terminais pré-pagos ( ) Arquivo de fatura de serviços de comunicação e de telecomunicações Nome do Arquivo Código de Autenticação Digital do Arquivo C. RESPONSÁVEL PELAS INFORMAÇÕES 277
 
-Nome do informações
+|  | Nome do Responsável pelas |  | Cargo |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | informações |  |  |  |  |
+|  | Telefone |  |  | E-mail |  |
+|  | Assinatura |  |  | Data |  |
+|  | D.RECEBIMENTO |  |  |  |  |
+|  | Local e Data |  |  | Assinatura e Carimbo |  |
 
-Responsável
+6.2 Da entrega por transmissão eletrônica de dados 6.2.1 A critério da Coordenadoria da Receita Estadual e conforme orientações previstas em legislação interna, a entrega dos arquivos auxiliares de controle, mantidos em meio óptico, poderá ser realizada mediante transmissão eletrônica de dados.”
 
-pelas
+6.3 Da disponibilização dos arquivos através do programa aplicativo (AC pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20)
 
-Cargo
-
-Telefone
-
-E-mail
-
-Assinatura
-
-Data D.RECEBIMENTO
-
-Local e Data
-
-Assinatura e Carimbo
-
-6.2 Da entrega por transmissão eletrônica de dados 6.2.1 A critério da Coordenadoria da Receita Estadual e conforme orientações previstas em legislação interna, a entrega dos arquivos auxiliares de controle, mantidos em meio óptico, poderá ser realizada mediante transmissão eletrônica de dados.” 6.3 Da disponibilização dos arquivos através do programa aplicativo (AC pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20) 6.3.1 Os arquivos deverão estar disponíveis ao fisco, em qualquer estabelecimento da empresa, para geração e extração a partir do programa aplicativo utilizado, com acesso no menu principal e sem a utilização de senhas ou dispositivos impeditivos, sem prejuízo das demais formas de apresentação. (AC pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20)
+6.3.1 Os arquivos deverão estar disponíveis ao fisco, em qualquer estabelecimento da empresa, para geração e extração a partir do programa aplicativo utilizado, com acesso no menu principal e sem a utilização de senhas ou dispositivos impeditivos, sem prejuízo das demais formas de apresentação. (AC pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 118/20)
 
 278

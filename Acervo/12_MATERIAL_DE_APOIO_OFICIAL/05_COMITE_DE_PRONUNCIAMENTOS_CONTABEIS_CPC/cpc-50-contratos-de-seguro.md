@@ -22,169 +22,66 @@ palavras_chave:
 
 # CPC 50 - Contratos de Seguro
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 50 CONTRATOS DE SEGURO Correlação às Normas Internacionais de Contabilidade – IFRS 17 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 50
+
+CONTRATOS DE SEGURO
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 17
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-1–2
-
-ALCANCE
-
-3 – 13
-
-Combinação de contratos de seguro
-
-Separação dos componentes de contrato de seguro
-
-10 – 13
-
-NÍVEL DE AGREGAÇÃO DE CONTRATOS DE SEGURO
-
-14 – 24
-
-RECONHECIMENTO
-
-25 – 28
-
-MENSURAÇÃO
-
-29 – 71
-
-Mensuração no reconhecimento inicial
-
-32 – 40
-
-Estimativa de fluxos de caixa futuros
-
-33 – 35
-
-Taxa de desconto
-
-36
-
-Ajuste de risco pelo risco não financeiro
-
-37
-
-Margem contratual de seguro
-
-38 – 40
-
-Mensuração subsequente
-
-40 – 46
-
-Margem contratual de seguro
-
-43 – 46
-
-Contrato oneroso
-
-47 – 52
-
-Abordagem de alocação de prêmio
-
-53 – 59
-
-Contrato de resseguro mantido
-
-60 – 70
-
-Reconhecimento
-
-62
-
-Mensuração
-
-63 – 68
-
-Abordagem de alocação de prêmio para contrato de resseguro mantido
-
-69 – 70
-
-Contrato de investimento com características de participação discricionária MODIFICAÇÃO E DESRECONHECIMENTO
-
-71 72 – 77
-
-Modificação de contrato de seguro
-
-72 – 73
-
-Desreconhecimento
-
-74 – 77
-
-APRESENTAÇÃO NO BALANÇO PATRIMONIAL
-
-78 – 79
-
-RECONHECIMENTO E APRESENTAÇÃO DA DEMONSTRAÇÃO DO RESULTADO
-
-80 – 92
-
-Resultado de seguro
-
-83 – 86
-
-Receita ou despesa financeira com seguro
-
-87 – 92
-
-DIVULGAÇÃO
-
-93 – 132
-
-Explicação de valores reconhecidos
-
-97 – 116
-
-Receita ou despesa financeira com seguro
-
-110 – 113
-
-Valor de transição
-
-114 – 116
-
-Julgamentos significativos na aplicação deste pronunciamento
-
-117 – 120
-
-Natureza e extensão de riscos decorrentes de contratos dentro do alcance deste pronunciamento
-
-121 – 132
-
-Todos os tipos de risco – concentração de risco Seguro e risco de mercado – análise de sensibilidade
-
-127 128 – 129
-
-Risco de seguro – desenvolvimento de sinistros
-
-130
-
-Risco de crédito – outras informações
-
-131
-
-Risco de liquidez – outras informações
-
-132
-
-Apêndice A – Definição de termos Apêndice B – Orientação de aplicação Apêndice C – Data de vigência e transição
-
-Objetivo 1.
-
-Este pronunciamento estabelece princípios para o reconhecimento, mensuração, apresentação e divulgação de contratos de seguro dentro do alcance deste pronunciamento. O objetivo deste pronunciamento é assegurar que a entidade forneça informações relevantes que representem fielmente esses contratos. Essas informações fornecem a base para que usuários das demonstrações contábeis avaliem o efeito que os contratos de seguro têm sobre a posição financeira, o desempenho financeiro e os fluxos de caixa da entidade.
-
-2.
-
-A entidade deve considerar seus direitos e obrigações substantivos, sejam eles decorrentes de um contrato, lei ou regulamento, ao aplicar este pronunciamento. O contrato é um acordo entre duas ou mais partes que cria direitos e obrigações exequíveis. A exequibilidade dos direitos e obrigações em contrato é matéria legal. Contratos podem ser escritos, verbais ou implícitos pelas práticas de negócios usuais da entidade. Os termos contratuais incluem todos os termos no contrato, explícitos ou implícitos, mas a entidade deve desconsiderar os termos que não têm substância comercial (ou seja, nenhum efeito discernível sobre a economia do contrato). Os termos implícitos no contrato incluem aqueles impostos por lei ou regulamento. As práticas e
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 2 |
+| ALCANCE | 3 – 13 |
+| Combinação de contratos de seguro | 9 |
+| Separação dos componentes de contrato de seguro | 10 – 13 |
+| NÍVEL DE AGREGAÇÃO DE CONTRATOS DE SEGURO | 14 – 24 |
+| RECONHECIMENTO | 25 – 28 |
+| MENSURAÇÃO | 29 – 71 |
+| Mensuração no reconhecimento inicial | 32 – 40 |
+| Estimativa de fluxos de caixa futuros | 33 – 35 |
+| Taxa de desconto | 36 |
+| Ajuste de risco pelo risco não financeiro | 37 |
+| Margem contratual de seguro | 38 – 40 |
+| Mensuração subsequente | 40 – 46 |
+| Margem contratual de seguro | 43 – 46 |
+| Contrato oneroso | 47 – 52 |
+| Abordagem de alocação de prêmio | 53 – 59 |
+| Contrato de resseguro mantido | 60 – 70 |
+| Reconhecimento | 62 |
+| Mensuração | 63 – 68 |
+| Abordagem de alocação de prêmio para contrato de resseguro mantido | 69 – 70 |
+| Contrato de investimento com características de participação discricionária | 71 |
+| MODIFICAÇÃO E DESRECONHECIMENTO | 72 – 77 |
+
+| Modificação de contrato de seguro | 72 – 73 |
+| --- | --- |
+| Desreconhecimento | 74 – 77 |
+| APRESENTAÇÃO NO BALANÇO PATRIMONIAL | 78 – 79 |
+| RECONHECIMENTO E APRESENTAÇÃO DA DEMONSTRAÇÃO DO RESULTADO | 80 – 92 |
+| Resultado de seguro | 83 – 86 |
+| Receita ou despesa financeira com seguro | 87 – 92 |
+| DIVULGAÇÃO | 93 – 132 |
+| Explicação de valores reconhecidos | 97 – 116 |
+| Receita ou despesa financeira com seguro | 110 – 113 |
+| Valor de transição | 114 – 116 |
+| Julgamentos significativos na aplicação deste pronunciamento | 117 – 120 |
+| Natureza e extensão de riscos decorrentes de contratos dentro do alcance deste pronunciamento | 121 – 132 |
+| Todos os tipos de risco – concentração de risco | 127 |
+| Seguro e risco de mercado – análise de sensibilidade | 128 – 129 |
+| Risco de seguro – desenvolvimento de sinistros | 130 |
+| Risco de crédito – outras informações | 131 |
+| Risco de liquidez – outras informações | 132 |
+| Apêndice A – Definição de termos |  |
+| Apêndice B – Orientação de aplicação |  |
+| Apêndice C – Data de vigência e transição |  |
+
+Objetivo 1. Este pronunciamento estabelece princípios para o reconhecimento, mensuração, apresentação e divulgação de contratos de seguro dentro do alcance deste pronunciamento. O objetivo deste pronunciamento é assegurar que a entidade forneça informações relevantes que representem fielmente esses contratos. Essas informações fornecem a base para que usuários das demonstrações contábeis avaliem o efeito que os contratos de seguro têm sobre a posição financeira, o desempenho financeiro e os fluxos de caixa da entidade. 2. A entidade deve considerar seus direitos e obrigações substantivos, sejam eles decorrentes de um contrato, lei ou regulamento, ao aplicar este pronunciamento. O contrato é um acordo entre duas ou mais partes que cria direitos e obrigações exequíveis. A exequibilidade dos direitos e obrigações em contrato é matéria legal. Contratos podem ser escritos, verbais ou implícitos pelas práticas de negócios usuais da entidade. Os termos contratuais incluem todos os termos no contrato, explícitos ou implícitos, mas a entidade deve desconsiderar os termos que não têm substância comercial (ou seja, nenhum efeito discernível sobre a economia do contrato). Os termos implícitos no contrato incluem aqueles impostos por lei ou regulamento. As práticas e
 
 os processos para estabelecer contratos com clientes variam entre jurisdições, setores e entidade. Além disso, eles podem variar dentro da entidade (por exemplo, eles podem depender da classe do cliente ou da natureza dos bens ou serviços prometidos). Alcance 3.
 

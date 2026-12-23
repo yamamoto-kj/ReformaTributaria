@@ -52,53 +52,41 @@ Redação original: § 3º. O recolhimento do valor do imposto mencionado no § 
 
 **Art. 6º.** A suspensão para operação com determinada mercadoria não alcança a prestação de serviço de transporte com ela relacionada, salvo disposição em contrário na Legislação Tributária.
 
-Governo do Estado de Rondônia GOVERNADORIA
+Governo do Estado de Rondônia
 
-**Art. 7º.** Quando a legislação previr condição específica determinada, a fruição da suspensão fica condicionada à estrita observância dessa.
+GOVERNADORIA Art. 7º. Quando a legislação previr condição específica determinada, a fruição da suspensão fica condicionada à estrita observância dessa.
 
-**Art. 8º.** É vedado o aproveitamento do crédito para compensação com o montante do imposto devido nas operações ou prestações seguintes, referente ao valor do imposto que deixou de ser destacado no documento fiscal, por conta da aplicação da suspensão.
+Art. 8º. É vedado o aproveitamento do crédito para compensação com o montante do imposto devido nas operações ou prestações seguintes, referente ao valor do imposto que deixou de ser destacado no documento fiscal, por conta da aplicação da suspensão.
 
-**Art. 9º.** A não exigência do pagamento do imposto, integral ou parcial, por ocasião da liberação de bens ou mercadorias, importados do exterior, em virtude de suspensão do imposto, será comprovada mediante apresentação da GLME, conforme modelo constante no Anexo XVII. PARTE 2 DAS SUSPENSÕES ITEM DESCRIÇÃO OBSERVAÇÃO 01 Saída e respectivo retorno de mercadoria remetida para depósito fechado ou armazém geral situado neste Estado. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022.
+Art. 9º. A não exigência do pagamento do imposto, integral ou parcial, por ocasião da liberação de bens ou mercadorias, importados do exterior, em virtude de suspensão do imposto, será comprovada mediante apresentação da GLME, conforme modelo constante no Anexo XVII.
 
-02
+PARTE 2 DAS SUSPENSÕES
 
-Saída e respectivo retorno de mercadoria ou bem de ativo imobilizado, em decorrência de contrato de arrendamento mercantil ou locação, desde que retorne ao estabelecimento de origem no prazo previsto no contrato. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022.
+|  | ITEM |  |  | DESCRIÇÃO |  |  | OBSERVAÇÃO |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 |  |  | Saída e respectivo retorno de mercadoria remetida para depósito fechado ou armazém geral situado neste Estado. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. |  |  |  |  |  |
+| 02 |  |  | Saída e respectivo retorno de mercadoria ou bem de ativo imobilizado, em decorrência de contrato de arrendamento mercantil ou locação, desde que retorne ao estabelecimento de origem no prazo previsto no contrato. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. |  |  |  |  |  |
+| 03 |  |  | Saída e respectivo retorno de mercadoria destinada a conserto, reparo ou industrialização, total ou parcial, não se aplicando à saída interestadual de sucata e de produto primário de origem animal, vegetal ou mineral, salvo se a remessa e o retorno se fizerem nos termos de protocolo celebrado entre os Estados interessados. (Convênio AE-15/74) Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. Nota única. A mercadoria referida neste item, deverá retornar ao estabelecimento de origem no prazo de 180 (cento e oitenta) dias contados da data da saída, prorrogável por igual período, admitindo-se ainda, excepcionalmente, uma segunda prorrogação de igual prazo, nos termos do § 4º do artigo 2º da Parte 1. |  |  |  |  |  |
 
-03
+Governo do Estado de Rondônia
 
-Saída e respectivo retorno de mercadoria destinada a conserto, reparo ou industrialização, total ou parcial, não se aplicando à saída interestadual de sucata e de produto primário de origem animal, vegetal ou mineral, salvo se a remessa e o retorno se fizerem nos termos de protocolo celebrado entre os Estados interessados. (Convênio AE-15/74) Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022.
+GOVERNADORIA
 
-Nota única. A mercadoria referida neste item, deverá retornar ao estabelecimento de origem no prazo de 180 (cento e oitenta) dias contados da data da saída, prorrogável por igual período, admitindo-se ainda, excepcionalmente, uma segunda prorrogação de igual prazo, nos termos do § 4º do artigo 2º da Parte 1.
+| 04 | Saída e respectivo retorno de máquinas, equipamentos, ferramentas e objetos, de uso do contribuinte, bem como de suas partes e peças, destinados a lubrificação, limpeza, revisão, conserto, restauração ou recondicionamento. Nota única. As máquinas, equipamentos, ferramentas e objetos referidos neste item, deverão retornar ao estabelecimento de origem no prazo de 180 (cento e oitenta) dias contados da data da saída, prorrogável por igual período, admitindo-se ainda, excepcionalmente, uma segunda prorrogação de igual prazo, nos termos do § 4º do artigo 2º da Parte 1. |  |
+| --- | --- | --- |
+| 05 | Saída e respectivo retorno de mercadoria remetida à feira ou exposição ao público em geral, desde que retorne ao estabelecimento de origem no prazo de 60 (sessenta) dias contados da data da saída, prorrogável por igual período, nos termos do § 4º do artigo 2º da Parte 1. (NR dada pelo Dec. 23626, de 05.02.19 – efeitos a partir de 06.02.19) Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. Redação Anterior: Saída e respectivo retorno de mercadoria remetida à feira ou exposição ao público em geral, ou para demonstração, desde que retorne ao estabelecimento de origem no prazo de 60 (sessenta) dias contados da data da saída, prorrogável por igual período, nos termos do § 4º do artigo 2º da Parte 1. |  |
+| 06 | Saída e respectivo retorno de bem integrado ao ativo imobilizado, bem como de moldes, matrizes, gabaritos, padrões, chapelonas, moldes e estampas, para fornecimento de serviços fora do estabelecimento, ou, com destino a outro estabelecimento inscrito como contribuinte, para serem utilizados na elaboração de produtos encomendados pelo remetente e desde que retornem ao estabelecimento de origem |  |
 
-Governo do Estado de Rondônia GOVERNADORIA
+Governo do Estado de Rondônia
 
-04
+GOVERNADORIA
 
-Saída e respectivo retorno de máquinas, equipamentos, ferramentas e objetos, de uso do contribuinte, bem como de suas partes e peças, destinados a lubrificação, limpeza, revisão, conserto, restauração ou recondicionamento. Nota única. As máquinas, equipamentos, ferramentas e objetos referidos neste item, deverão retornar ao estabelecimento de origem no prazo de 180 (cento e oitenta) dias contados da data da saída, prorrogável por igual período, admitindo-se ainda, excepcionalmente, uma segunda prorrogação de igual prazo, nos termos do § 4º do artigo 2º da Parte 1.
-
-05
-
-Saída e respectivo retorno de mercadoria remetida à feira ou exposição ao público em geral, desde que retorne ao estabelecimento de origem no prazo de 60 (sessenta) dias contados da data da saída, prorrogável por igual período, nos termos do § 4º do artigo 2º da Parte 1. (NR dada pelo Dec. 23626, de 05.02.19 – efeitos a partir de 06.02.19) Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. Redação Anterior: Saída e respectivo retorno de mercadoria remetida à feira ou exposição ao público em geral, ou para demonstração, desde que retorne ao estabelecimento de origem no prazo de 60 (sessenta) dias contados da data da saída, prorrogável por igual período, nos termos do § 4º do artigo 2º da Parte 1.
-
-06
-
-Saída e respectivo retorno de bem integrado ao ativo imobilizado, bem como de moldes, matrizes, gabaritos, padrões, chapelonas, moldes e estampas, para fornecimento de serviços fora do estabelecimento, ou, com destino a outro estabelecimento inscrito como contribuinte, para serem utilizados na elaboração de produtos encomendados pelo remetente e desde que retornem ao estabelecimento de origem
-
-Governo do Estado de Rondônia GOVERNADORIA no prazo de 180 (cento e oitenta) dias contados da data da saída. (Convênio ICMS 19/91, Cláusula terceira) Nota única. O prazo de retorno de bens de que trata este item poderá ser prorrogado por igual período, nos termos do § 4º do artigo 2º da Parte 1. 07
-
-Saída de mercadoria de estabelecimento industrial que não disponha de balança, para pesagem em outro estabelecimento neste Estado, e seu respectivo retorno, desde que este ocorra na mesma data da saída. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-Nota única. A nota fiscal que acobertar a remessa também servirá para o retorno da mercadoria. 08
-
-Saída interna e respectivo retorno de combustível remetido para armazenagem em estabelecimento situado neste Estado, quando não ocorrer o trânsito da mercadoria. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022.
-
-09
-
-Saída e respectivo retorno em operação interna, promovida por agricultor familiar ou por produtor a ele equiparado, destinada a associação de produtores rurais familiares para realização de etapa da verticalização da produção em suas dependências, por conta e ordem do remetente, desde que retorne ao estabelecimento de origem no prazo de 60 (sessenta) dias contados da data da saída, prorrogável por igual período, nos termos do § 4º do artigo 2º da Parte 1. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032.
-
-10
-
-Saída e respectivo retorno de mercadoria destinada a leiloeiro para fins de leilão, desde que retorne ao estabelecimento de origem no prazo de 45 (quarenta e cinco) dias contados da data da saída. Nota única. A saída da mercadoria arrematada também encerra a suspensão de que trata este item.
+|  | no prazo de 180 (cento e oitenta) dias contados da data da saída. (Convênio ICMS 19/91, Cláusula terceira) Nota única. O prazo de retorno de bens de que trata este item poderá ser prorrogado por igual período, nos termos do § 4º do artigo 2º da Parte 1. |  |
+| --- | --- | --- |
+| 07 | Saída de mercadoria de estabelecimento industrial que não disponha de balança, para pesagem em outro estabelecimento neste Estado, e seu respectivo retorno, desde que este ocorra na mesma data da saída. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. Nota única. A nota fiscal que acobertar a remessa também servirá para o retorno da mercadoria. |  |
+| 08 | Saída interna e respectivo retorno de combustível remetido para armazenagem em estabelecimento situado neste Estado, quando não ocorrer o trânsito da mercadoria. Nota: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2022. |  |
+| 09 | Saída e respectivo retorno em operação interna, promovida por agricultor familiar ou por produtor a ele equiparado, destinada a associação de produtores rurais familiares para realização de etapa da verticalização da produção em suas dependências, por conta e ordem do remetente, desde que retorne ao estabelecimento de origem no prazo de 60 (sessenta) dias contados da data da saída, prorrogável por igual período, nos termos do § 4º do artigo 2º da Parte 1. Nota 2: Alterada a validade para 31/12/2032 – Conv. ICMS 68/2022, que alterou o Conv. ICMS 190/2017. Nota 1: Reinstituído na forma do Decreto 23438/2018 e Conv. ICMS 190/17 – válido até 31/12/2032. |  |
+| 10 | Saída e respectivo retorno de mercadoria destinada a leiloeiro para fins de leilão, desde que retorne ao estabelecimento de origem no prazo de 45 (quarenta e cinco) dias contados da data da saída. Nota única. A saída da mercadoria arrematada também encerra a suspensão de que trata este item. |  |
 
 Governo do Estado de Rondônia GOVERNADORIA 11
 

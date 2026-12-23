@@ -22,119 +22,60 @@ palavras_chave:
 
 # CPC 10 - Pagamento Baseado em Ações
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 10 (R1) PAGAMENTO BASEADO EM AÇÕES Correlação às Normas Internacionais de Contabilidade – IFRS 2 (IASB – BV 2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 10 (R1)
+
+PAGAMENTO BASEADO EM AÇÕES
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 2 (IASB – BV 2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-ALCANCE
-
-2–6
-
-RECONHECIMENTO
-
-7–9
-
-TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES LIQUIDADA COM INSTRUMENTOS PATRIMONIAIS
-
-10 – 29
-
-Visão geral
-
-10 – 13A
-
-Transação por meio da qual serviços são recebidos
-
-14 – 15
-
-Transação mensurada com base no valor justo do instrumento patrimonial outorgado
-
-16 – 25
-
-Determinação do valor justo do instrumento patrimonial outorgado
-
-16 – 18
-
-Tratamento da condição de aquisição de direito
-
-19 – 21
-
-Tratamento da condição de não aquisição de direito
-
-21A
-
-Tratamento da característica de concessão automática
-
-22
-
-Após a data de aquisição de direito
-
-23
-
-Valor justo do instrumento patrimonial não pode ser mensurado com confiabilidade
-
-24 – 25
-
-Modificação nos termos e condições sob os quais o instrumento patrimonial foi outorgado, incluindo cancelamento e liquidação
-
-26 – 29
-
-TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES LIQUIDADA EM CAIXA
-
-30 – 33
-
-TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES COM ALTERNATIVA DE LIQUIDAÇÃO EM CAIXA
-
-34 – 43
-
-Transação com pagamento baseado em ações cujos termos do acordo permitem à contraparte a escolha da forma de liquidação
-
-35 – 40
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 6 |
+| RECONHECIMENTO | 7 – 9 |
+| TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES LIQUIDADA COM INSTRUMENTOS PATRIMONIAIS | 10 – 29 |
+| Visão geral | 10 – 13A |
+| Transação por meio da qual serviços são recebidos | 14 – 15 |
+| Transação mensurada com base no valor justo do instrumento patrimonial outorgado | 16 – 25 |
+| Determinação do valor justo do instrumento patrimonial outorgado | 16 – 18 |
+| Tratamento da condição de aquisição de direito | 19 – 21 |
+| Tratamento da condição de não aquisição de direito | 21A |
+| Tratamento da característica de concessão automática | 22 |
+| Após a data de aquisição de direito | 23 |
+| Valor justo do instrumento patrimonial não pode ser mensurado com confiabilidade | 24 – 25 |
+| Modificação nos termos e condições sob os quais o instrumento patrimonial foi outorgado, incluindo cancelamento e liquidação | 26 – 29 |
+| TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES LIQUIDADA EM CAIXA | 30 – 33 |
+| TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES COM ALTERNATIVA DE LIQUIDAÇÃO EM CAIXA | 34 – 43 |
+| Transação com pagamento baseado em ações cujos termos do acordo permitem à contraparte a escolha da forma de liquidação | 35 – 40 |
 
 CPC_10(R1)_rev 14
 
-Transação com pagamento baseado em ações cujos termos do acordo permitem à entidade a escolha da forma de liquidação TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES ENTRE ENTIDADES DO MESMO GRUPO
+| Transação com pagamento baseado em ações cujos termos do acordo permitem à entidade a escolha da forma de liquidação | 41 – 43 |
+| --- | --- |
+| TRANSAÇÃO COM PAGAMENTO BASEADO EM AÇÕES ENTRE ENTIDADES DO MESMO GRUPO | 43A – 43D |
+| DIVULGAÇÃO | 44 – 52 |
+| DISPOSIÇÕES TRANSITÓRIAS | 53 – 59 |
+| VIGÊNCIA | 60 – 63 |
+| REVOGAÇÃO DE INTERPRETAÇÕES | 64 |
+| APÊNDICES |  |
+| A Termos utilizados neste Pronunciamento Técnico |  |
+| B Guia de aplicação |  |
 
-41 – 43 43A – 43D
+Objetivo 1. O objetivo do presente Pronunciamento é estabelecer procedimentos para reconhecimento e divulgação, nas demonstrações contábeis, das transações com pagamento baseado em ações realizadas pela entidade. Especificamente, exige-se que os efeitos das transações com pagamento baseado em ações estejam refletidos no resultado e no balanço patrimonial da entidade, incluindo despesas associadas com transações por meio das quais opções de ações são outorgadas a empregados. Alcance
 
-DIVULGAÇÃO
+2. A entidade deve aplicar este Pronunciamento para contabilizar todas as transações com pagamento baseado em ações, incluindo: (a) transações com pagamento baseado em ações liquidadas pela entrega de instrumentos
 
-44 – 52
+patrimoniais; (b) transações com pagamento baseado em ações liquidadas em caixa; e (c) transações por meio das quais a entidade recebe ou adquire produtos e serviços e
 
-DISPOSIÇÕES TRANSITÓRIAS
+cujos termos do acordo conferem à entidade ou ao fornecedor desses produtos ou serviços a liberdade de escolha da forma de liquidação da transação, a qual pode ser em caixa (ou outros ativos) ou mediante a emissão de instrumentos patrimoniais, exceto conforme indicado nos itens 3A a 6. Na ausência de produtos ou serviços especificadamente identificáveis, outras circunstâncias podem indicar que os produtos ou serviços tenham sido (ou serão) recebidos, caso em que este Pronunciamento Técnico deve ser aplicado. 3. (Eliminado). 3A. Uma transação com pagamento baseado em ações pode ser liquidada por outra entidade do grupo (ou por acionista de qualquer entidade do grupo) no interesse da entidade que recebe ou adquire produtos ou serviços. O item 2 deve ser aplicado à entidade que: (a) recebe produtos ou serviços quando outra entidade do mesmo grupo (ou acionista de
 
-53 – 59
+qualquer outra entidade do grupo) tem a obrigação de liquidar a transação com
 
-VIGÊNCIA
-
-60 – 63
-
-REVOGAÇÃO DE INTERPRETAÇÕES
-
-64
-
-APÊNDICES A Termos utilizados neste Pronunciamento Técnico B Guia de aplicação
-
-Objetivo 1.
-
-O objetivo do presente Pronunciamento é estabelecer procedimentos para reconhecimento e divulgação, nas demonstrações contábeis, das transações com pagamento baseado em ações realizadas pela entidade. Especificamente, exige-se que os efeitos das transações com pagamento baseado em ações estejam refletidos no resultado e no balanço patrimonial da entidade, incluindo despesas associadas com transações por meio das quais opções de ações são outorgadas a empregados.
-
-Alcance 2.
-
-A entidade deve aplicar este Pronunciamento para contabilizar todas as transações com pagamento baseado em ações, incluindo: (a) transações com pagamento baseado em ações liquidadas pela entrega de instrumentos patrimoniais; (b) transações com pagamento baseado em ações liquidadas em caixa; e (c) transações por meio das quais a entidade recebe ou adquire produtos e serviços e cujos termos do acordo conferem à entidade ou ao fornecedor desses produtos ou serviços a liberdade de escolha da forma de liquidação da transação, a qual pode ser em caixa (ou outros ativos) ou mediante a emissão de instrumentos patrimoniais, exceto conforme indicado nos itens 3A a 6. Na ausência de produtos ou serviços especificadamente identificáveis, outras circunstâncias podem indicar que os produtos ou serviços tenham sido (ou serão) recebidos, caso em que este Pronunciamento Técnico deve ser aplicado.
-
-3.
-
-(Eliminado).
-
-3A.
-
-Uma transação com pagamento baseado em ações pode ser liquidada por outra entidade do grupo (ou por acionista de qualquer entidade do grupo) no interesse da entidade que recebe ou adquire produtos ou serviços. O item 2 deve ser aplicado à entidade que: (a) recebe produtos ou serviços quando outra entidade do mesmo grupo (ou acionista de qualquer outra entidade do grupo) tem a obrigação de liquidar a transação com 2
+2
 
 CPC_10(R1)_rev 14
 

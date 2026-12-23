@@ -1,6 +1,6 @@
 # Nota-Tecnica-002---SE-CGNFSe---Novo-Layout---RTC
 
-> Conversão automática do PDF original `Nota-Tecnica-002---SE-CGNFSe---Novo-Layout---RTC.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Nota-Tecnica-002---SE-CGNFSe---Novo-Layout---RTC.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -117,6 +117,20 @@ calculados pela plataforma.
 
 
 <!-- página 4 -->
+
+<!-- figura a5786323155c -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Fluxo: Emissão da NFS-e a partir da DPS
+>
+> Participantes: Emissor e "Sefin Nacional".
+>
+> 1. Emissor: preenche e envia a DPS.
+> 2. "Sefin Nacional": validação; emite a NFS-e.
+> 3. Emissor: recebe a NFS-e.
+>
+> Composição (embaixo): Declaração de Prestação de Serviço (DPS) **+** Tributos devidos (ISS, IBS, CBS...), chave da nota etc **=** NFS-e, que contém os tributos devidos (ISS, IBS, CBS...), chave da nota etc e a DPS.
 
 2. Layout NFS-e: Novos Grupos no Contexto da EC nº 132/2023
 
@@ -243,6 +257,10 @@ anterior, publicada na Nota Técnica SE/CGNFS-e nº 001, de 01 de agosto de 2024
 | IBSCBS | G | - | 1-1 | - |  | Grupo de informações declaradas pelo emitente referentes ao |
 |  |  |  |  |  |  | IBS e à CBS |
 
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/DPS/infDPS/
+
 2.1.1 Grupo de Informações Relativas ao Destinatário
 
 | CAMINHO NO XML | CAMPO | ELE | TIPO | OCOR. | TAM. |  |  | DESCRIÇÃO |  |  |
@@ -291,7 +309,7 @@ anterior, publicada na Nota Técnica SE/CGNFS-e nº 001, de 01 de agosto de 2024
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/dest/ | email | E | C | 0-1 | 1-80 | E-mail do destinatário. |  |
 
-NFSe/infNFSe/DPS/infDPS/IBSCBS/dest/ email E C 0-1 1-80 E-mail do destinatário.
+NFSe/infNFSe/DPS/infDPS/IBSCBS/dest/ fone E N 0-1 6-20
 
 2.1.2 Grupo de Informações Relativas ao Adquirente
 
@@ -340,8 +358,6 @@ NFSe/infNFSe/DPS/infDPS/IBSCBS/dest/ email E C 0-1 1-80 E-mail do destinatário.
 |  |  |  |  |  |  |  | número do telefone) |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | email | E | C | 0-1 | 1-80 |  | E-mail do adquirente. |  |
 
-NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ email E C 0-1 1-80 E-mail do adquirente.
-
 7
 
 
@@ -384,8 +400,6 @@ NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ email E C 0-1 1-80 E-mail do adquirente.
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gIBSCredPres/ | pCredPresIBS | E | N | 1-1 |  | 1- |  |  | Percentual do Crédito Presumido do |  |
 |  |  |  |  |  |  | 2V2 |  |  | IBS. |  |
 
-NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gIBSCredPres/ pCredPresIBS E N 1-1 1- 2V2 Percentual do Crédito Presumido do IBS.
-
 8
 
 
@@ -421,7 +435,7 @@ NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gIBSCredPres/ pCredPresIBS E
 
 2.1.4.2 Grupo de Informações Específicas Relativas ao IBS Municipal
 
-| CAMINHO NO XML |  | CAMPO | ELE | TIPO | OCOR. | TAM. |  |  | DESCRIÇÃO |  |  |
+|  |  | CAMPO | ELE | TIPO | OCOR. | TAM. |  |  | DESCRIÇÃO |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | CAMINHO NO XML |  |  |  |  |  |  |  |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/ |  | gIBSMun | G | - | 1-1 | - |  |  |  | Grupo de informações |  |
@@ -475,21 +489,39 @@ NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gIBSCredPres/ pCredPresIBS E
 | pAliqCBSDeson |  |  | E |  |  | N |  |  | 1-1 |  |  |  | 1- |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 2V2 |  |  |
 
-FSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/ gCBS G - 1-1 - Grupo de informações relacionadas à CBS
+CAMINHO NO XML DESCRIÇÃO
+
+FSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/ Grupo de informações relacionadas à CBS
 
 Grupo de informações relacionadas ao crédito presumido para a CBS
 
-FSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/ gCBSCredPres G - 0-1 -
+FSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/
+
+Se/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/gCBSCredPres/ Código de Classificação do Crédito Presumido da CBS.
+
+Se/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/gCBSCredPres/ Percentual do Crédito Presumido CBS.
 
 Grupo de informações relacionadas ao diferimento para a CBS
 
-FSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/ gDif G - 0-1 -
+FSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/
+
+Se/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/gDif/ Percentual de diferimento da CBS.
 
 Grupo de informações relacionadas à devolução tributária para a CBS
 
-FSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/ gDevTrib G - 0-1 -
+FSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/
 
-2.2 Novos Grupos na NFS-e    Nos novos grupos que constam na NFS-e, fora dos limites da DPS, os campos aqui
+Se/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/gDevol/ Devolução personalizada da CBS.
+
+FSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/ Grupo de informações da desoneração para a CBS
+
+Se/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/gDeson/ Código de Situação tributária de Desoneração da CBS.
+
+Se/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/gDeson/ Código de Classificação Tributária de Desoneração da CBS.
+
+Se/infNFSe/DPS/infDPS/IBSCBS/valores/trib/gIBSCBS/gCBS/gDeson/ Valor da alíquota Desoneração da CBS.
+
+2.2 Novos Grupos na NFS-e Nos novos grupos que constam na NFS-e, fora dos limites da DPS, os campos aqui
 
 apresentados são os que deverão ser parametrizados pelos Estados, pelos Municípios e pela
 
@@ -513,6 +545,10 @@ e nº 001, de 01 de agosto de 2024.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | IBSCBS |  |  | G |  |  | - |  |  | 1-1 |  |  | - |  |  |  |
 
+CAMINHO NO XML DESCRIÇÃO
+
+FSe/infNFSe/ Grupo de informações geradas pelo sistema referentes ao IBS e à CBS
+
 10
 
 
@@ -530,9 +566,23 @@ e nº 001, de 01 de agosto de 2024.
 |  | tpCompraGov |  |  | E |  |  | C |  |  | 1-1 |  |  | 1 |  |  |  |
 |  |  | pRedutor |  | E |  |  | C |  |  | 1-1 |  |  |  | 1-2V2 |  |  |
 
-Tipo do ente da compra governamental:  1 - União; 2 - Estados; 3 - Distrito Federal; 4 - Municípios;
+CAMINHO NO XML DESCRIÇÃO
 
-Se/infNFSe/IBSCBS/compGov/ pRedutor E C 1-1 1-2V2 Percentual de redução de alíquota em compra governamental.    2.2.2 Grupo de Informações de Valores Brutos Relativos ao IBS e à CBS
+FSe/infNFSe/ Grupo de informações geradas pelo sistema referentes ao IBS e à CBS
+
+Se/infNFSe/IBSCBS/ Nome da localidade de incidência do IBS/CBS.
+
+Se/infNFSe/IBSCBS/ Descrição do Código de Situação Tributária do IBS/CBS.
+
+Se/infNFSe/IBSCBS/ Descrição do Código de Classificação Tributária do IBS/CBS
+
+FSe/infNFSe/IBSCBS/ Grupo referente a compras governamentais.
+
+Tipo do ente da compra governamental: 1 - União; 2 - Estados; 3 - Distrito Federal; 4 - Municípios;
+
+Se/infNFSe/IBSCBS/compGov/
+
+Se/infNFSe/IBSCBS/compGov/ Percentual de redução de alíquota em compra governamental. 2.2.2 Grupo de Informações de Valores Brutos Relativos ao IBS e à CBS
 
 |  | CAMPO |  |  | ELE |  |  | TIPO |  |  | OCOR. |  |  | TAM. |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,15 +605,53 @@ Se/infNFSe/IBSCBS/compGov/ pRedutor E C 1-1 1-2V2 Percentual de redução de al�
 |  | pAliqEfetCBS |  |  | E |  |  | N |  |  | 1-1 |  |  | 1-2V2 |  |  |  |
 |  | vTribOpCBS |  |  | E |  |  | N |  |  | 1-1 |  |  | 1- 15V2 |  |  |  |
 
-pAliqEfetUF = pIBSUF x pRedAliqUF  Se pRedAliqUF não for informado na DPS, então pAliqEfetUF é a própria pIBSUF.
+CAMINHO NO XML DESCRIÇÃO
 
-Valor do tributo bruto da Operação para IBS Estadual.  vTribOpUF = vBC x pIBSUF.
+FSe/infNFSe/IBSCBS/ Grupo de valores brutos referentes ao IBS e à CBS
 
-pAliqEfetMun = pIBSMun x pRedAliqMun  Se pRedAliqMun não for informado na DPS, então pAliqEfetMun é a própria pIBSMun.
+Se/infNFSe/IBSCBS/valores/ Valor da base de cálculo (BC) do IBS/CBS antes das reduções para cálculo do tributo bruto.
 
-Valor do tributo bruto da Operação para o IBS Municipal.  vTribOpMun = vBC x pIBSMun.
+FSe/infNFSe/IBSCBS/valores/ Grupo de Informações relativas aos valores do IBS Estadual
 
-pAliqEfetCBS = pCBS x pRedAliqCBS  Se pRedAliqCBS não for informado na DPS, então pAliqEfetCBS é a própria pCBS.
+Se/infNFSe/IBSCBS/valores/uf/ Alíquota da UF para IBS da localidade de incidência parametrizada no sistema.
+
+Se/infNFSe/IBSCBS/valores/uf/ Percentual de redução de alíquota estadual.
+
+pAliqEfetUF = pIBSUF x pRedAliqUF Se pRedAliqUF não for informado na DPS, então pAliqEfetUF é a própria pIBSUF.
+
+Se/infNFSe/IBSCBS/valores/uf/
+
+Valor do tributo bruto da Operação para IBS Estadual. vTribOpUF = vBC x pIBSUF.
+
+Se/infNFSe/IBSCBS/valores/uf/
+
+FSe/infNFSe/IBSCBS/valores/ Grupo de Informações relativas aos valores do IBS Municipal
+
+Se/infNFSe/IBSCBS/valores/mun/ Alíquota da UF para IBS da localidade de incidência parametrizada no sistema.
+
+Se/infNFSe/IBSCBS/valores/mun/ Percentual de redução de alíquota estadual.
+
+pAliqEfetMun = pIBSMun x pRedAliqMun Se pRedAliqMun não for informado na DPS, então pAliqEfetMun é a própria pIBSMun.
+
+Se/infNFSe/IBSCBS/valores/mun/
+
+Valor do tributo bruto da Operação para o IBS Municipal. vTribOpMun = vBC x pIBSMun.
+
+Se/infNFSe/IBSCBS/valores/mun/
+
+FSe/infNFSe/IBSCBS/valores/ Grupo de Informações relativas aos valores da CBS
+
+Se/infNFSe/IBSCBS/valores/fed/ Alíquota da UF para IBS da localidade de incidência parametrizada no sistema.
+
+Se/infNFSe/IBSCBS/valores/fed/ Percentual da redução de alíquota.
+
+pAliqEfetCBS = pCBS x pRedAliqCBS Se pRedAliqCBS não for informado na DPS, então pAliqEfetCBS é a própria pCBS.
+
+Se/infNFSe/IBSCBS/valores/fed/
+
+Valor do tributo bruto da Operação para a CBS. vTribOpCBS = vBC x pCBS.
+
+Se/infNFSe/IBSCBS/valores/fed/
 
 11
 
@@ -572,10 +660,18 @@ pAliqEfetCBS = pCBS x pRedAliqCBS  Se pRedAliqCBS não for informado na DPS, ent
 
 2.2.3 Grupos Totalizadores
 
-| CAMPO | ELE T | IPO | OCOR. | TAM. |
+| CAMPO | ELE | TIPO | OCOR. | TAM. |
 | --- | --- | --- | --- | --- |
 | totCIBS | G | - | 1-1 | - |
 | vTotNF | E | N | 1-1 | 1- 15V2 |
+
+CAMINHO NO XML DESCRIÇÃO
+
+FSe/infNFSe/IBSCBS/ Grupo de Totalizadores
+
+Valor Total da NF considerando os impostos por fora IBS e CBS. O IBS e a CBS são por fora, por isso seus valores devem ser adicionados ao valor total da NF. vTotNF = VLiq + vCBS + vIBSTot
+
+Se/infNFSe/IBSCBS/totCIBS/
 
 2.2.3.1 Grupo de Informações Relativas às Totalizações do IBS
 
@@ -593,21 +689,45 @@ pAliqEfetCBS = pCBS x pRedAliqCBS  Se pRedAliqCBS não for informado na DPS, ent
 | vIBSMun | E | N | 1-1 | 1- 15V2 |
 | vIBSTot | E | N | 1-1 | 1- 15V2 |
 
-Valor do Crédito Presumido.  vCredPresIBS = vBC x pCredPresIBS
+CAMINHO NO XML DESCRIÇÃO
 
-Total do Diferimento estadual.  vDifUF = (vBC x pDifUF)
+FSe/infNFSe/IBSCBS/totCIBS/ Grupo de totalizadores referentes ao IBS
 
-Total valor desonerado estadual.  vDesonUF = (vBC x pAliqUF) - (vBC x pAliqEfetUF)
+Valor do Crédito Presumido. vCredPresIBS = vBC x pCredPresIBS
 
-Total valor do IBS estadual.  vIBSUF = vBC x (pIBSUF ou pAliqEfetUF) - (vCredPresIBS + vDifUF + vDevTribUF)
+Se/infNFSe/IBSCBS/totCIBS/gIBS/
 
-Total do Diferimento municipal.  vDifMun = (vBC x pDifMun)
+FSe/infNFSe/IBSCBS/totCIBS/gIBS/ Grupo de valores referentes ao IBS Estadual
 
-Total valor desonerado municipal.  vDesonMun = (vBC x pAliqMun) - (vBC x pAliqEfetMun)
+Total do Diferimento estadual. vDifUF = (vBC x pDifUF)
 
-Total valor do IBS municipal.  vIBSMun = vBC x (pIBSMun ou pAliqEfetMun) - (vCredPresIBS + vDifMun + vDevTribMun)
+Se/infNFSe/IBSCBS/totCIBS/gIBS/gIBSUFTot/
 
-Total Valor do IBS Total.  vIBSTot = vIBSUF + vIBSMun
+Total valor desonerado estadual. vDesonUF = (vBC x pAliqUF) - (vBC x pAliqEfetUF)
+
+Se/infNFSe/IBSCBS/totCIBS/gIBS/gIBSUFTot/
+
+Total valor do IBS estadual. vIBSUF = vBC x (pIBSUF ou pAliqEfetUF) - (vCredPresIBS + vDifUF + vDevTribUF)
+
+Se/infNFSe/IBSCBS/totCIBS/gIBS/gIBSUFTot/
+
+FSe/infNFSe/IBSCBS/totCIBS/gIBS/ Grupo de valores referentes ao IBS Municipal
+
+Total do Diferimento municipal. vDifMun = (vBC x pDifMun)
+
+Se/infNFSe/IBSCBS/totCIBS/gIBS/gIBSMunTot/
+
+Total valor desonerado municipal. vDesonMun = (vBC x pAliqMun) - (vBC x pAliqEfetMun)
+
+Se/infNFSe/IBSCBS/totCIBS/gIBS/gIBSMunTot/
+
+Total valor do IBS municipal. vIBSMun = vBC x (pIBSMun ou pAliqEfetMun) - (vCredPresIBS + vDifMun + vDevTribMun)
+
+Se/infNFSe/IBSCBS/totCIBS/gIBS/gIBSMunTot/
+
+Total Valor do IBS Total. vIBSTot = vIBSUF + vIBSMun
+
+Se/infNFSe/IBSCBS/totCIBSSel/gIBS/
 
 2.2.3.2 Grupo de Informações Relativas às Totalizações da CBS
 
@@ -624,11 +744,25 @@ Total Valor do IBS Total.  vIBSTot = vIBSUF + vIBSMun
 | vCBS |  | E |  | N |  | 1- 15V2 |  |
 |  |  |  |  |  | 1-1 |  |  |
 
-Valor do Crédito Presumido da CBS.  vCredPresCBS = vBC x pCredPresCBS
+CAMINHO NO XML DESCRIÇÃO
 
-Total do Diferimento CBS.  vDifCBS = (vBC x pDifCBS)
+FSe/infNFSe/IBSCBS/totCIBSSel/ Grupo de totalizadores referentes à CBS
 
-Total do valor desonerado CBS.  vDesonCBS = (vBC x pAliqCBS) - (vBC x pAliqEfetCBS)
+Valor do Crédito Presumido da CBS. vCredPresCBS = vBC x pCredPresCBS
+
+Se/infNFSe/IBSCBS/totCIBS/gCBS/
+
+Total do Diferimento CBS. vDifCBS = (vBC x pDifCBS)
+
+Se/infNFSe/IBSCBS/totCIBS/gCBS/
+
+Total do valor desonerado CBS. vDesonCBS = (vBC x pAliqCBS) - (vBC x pAliqEfetCBS)
+
+Se/infNFSe/IBSCBS/totCIBS/gCBS/
+
+Total valor da CBS da União. vCBS = vBC x (pCBS ou pAliqEfetCBS) - (vCredPresCBS + vDifCBS vDevTribCBS)
+
+Se/infNFSe/IBSCBS/totCIBS/gCBS/
 
 12
 

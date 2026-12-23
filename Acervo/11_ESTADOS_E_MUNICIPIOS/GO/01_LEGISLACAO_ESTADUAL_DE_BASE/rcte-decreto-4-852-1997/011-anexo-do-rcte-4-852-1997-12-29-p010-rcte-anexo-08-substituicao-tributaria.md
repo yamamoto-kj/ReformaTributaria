@@ -2192,6 +2192,14 @@ II - a revendedor que opere exclusivamente com as mercadorias remetidas pelo est
 
 § 1º-B O diferencial de alíquotas a que se refere o caput corresponde à diferença entre a alíquota interna e a alíquota interestadual aplicável na Unidade da Federação de origem, nas operações com bens e mercadorias destinadas ao uso, consumo ou ativo imobilizado do destinatário contribuinte do ICMS, observados eventuais benefícios fiscais previstos na legislação tributária para a operação interna (Convênio ICMS 52/17, cláusula primeira, § 1º). (Redação acrescida pelo Decreto nº 9.123 - vigência: 01.01.18)
 
+<!-- figura 79549a1e57ff -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS ST DIFAL (redação sem o fator da diferença de alíquotas)
+>
+> `ICMS_ST_DIFAL = Voper / (1 − ALQ_INTERNA)`
+
 Nota: Redação com vigência de 01.01.18 A 31.12.18
 
 CONFERIDA NOVA REDAÇÃO AO § 1º-b DO ART. 32 PELO ART. 1º DO DECRETO Nº 9.667 - VIGÊNCIA: 01.01.19
@@ -5218,6 +5226,16 @@ Nota: Redação sem vigência em função da alteração retroagir seus efeitos 
 
 CONFERIDA NOVA REDAÇÃO à FÓRMULA DO INCISO II DO ART. 51 PELO ART. 1º DO DECRETO Nº 9.267 - VIGÊNCIA: 01.01.18.
 
+<!-- figura 906d4c1644be -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS ST DIFAL
+>
+> `ICMS_ST_DIFAL = (V_oper / (1 − ALIQ_INTERNA)) × (ALIQ_INTERNA − ALIQ_INTER)`
+>
+> `ICMS_ST_DIFAL`: valor do imposto correspondente à diferença entre a alíquota interna a consumidor final e a alíquota interestadual.
+
 Onde:
 
 a) ICMS ST DIFAL = valor do imposto correspondente à diferença entre a alíquota interna a consumidor final estabelecida no Estado de Goiás para o bem ou a mercadoria e a alíquota interestadual;
@@ -7470,6 +7488,14 @@ NOTAS:
 
 1 Ver Ato COTEPE/ICMS nº 21/08 que divulga as margens de valor agregado mencionadas neste parágrafo;
 
+<!-- figura 215e20e2a242 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: margem de valor agregado (MVA) com PMPF
+>
+> `MVA = [ (PMPF × (1 − ALIQ)) / ((VFI + FSE) × (1 − IM)) − 1 ] × 100`
+
 2 Ver Ato COTEPE/ICMS nº 47/03 que aprova e dispõe sobre o programa de computador.
 
 **§ 5°** Tratando-se de gasolina, da quantidade desse produto, deve ser deduzida a parcela correspondente ao volume de AEAC a ela adicionado, se for o caso.
@@ -8848,6 +8874,14 @@ CONFERIDA NOVA REDAÇÃO AO CAPUT E AOS INCISOS DO ART. 66-B pelo ART. 1º DO DE
 
 **Art. 66-B.** Em substituição aos percentuais de Margem de Valor Agregado previstos em Ato COTEPE, deve ser adotada nas operações promovidas pelo substituto tributário, relativamente às saídas subseqüentes com gasolina, diesel, querosene de aviação, gás liqüefeito de petróleo e álcool etílico hidratado combustível, a margem de valor agregado obtida mediante a aplicação da seguinte fórmula (Convênio ICMS 110/07, cláusula nona). (Redação conferida pelo Decreto nº 6.754 - vigência: 01.07.08 a 31.12.08)
 
+<!-- figura 69d3ae2fecbd -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: margem de valor agregado (MVA) com PMPF e FCV
+>
+> `MVA = (PMPF × (1 − ALÍQ)) / ((VFI + FSE) × (1 − IM) × FCV) − 1`
+
 NOTA
 
 : Ver Ato COTEPE/ICMS nº 21/08 que divulga as margens de valor agregado mencionadas neste artigo.
@@ -9077,6 +9111,16 @@ CONFERIDA NOVA REDAÇÃO AO CAPUT DO ART. 66-L pelo ART. 2º DO DECRETO Nº 10.0
 **Art. 66-L.** A distribuidora de combustível localizada em Goiás que promover operações com gasolina C ou com óleo diesel B em que tenha havido adição de biocombustível em percentual superior ao obrigatório e cujo imposto tenha sido retido anteriormente deve (Convênio ICMS 110/07, cláusula décima sexta-A):
 
 I - apurar a quantidade de combustível sobre a qual não ocorreu retenção de ICMS por meio da seguinte fórmula:
+
+<!-- figura 3ee20aa8a550 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: quantidade não tributada de combustível
+>
+> `QTE_nao_trib = 1 − (PDM / PDO) × QTDE_COMB`
+>
+> A figura não traz parênteses em volta de `1 − PDM / PDO`.
 
 QTE NÃO TRIB = 1 - PDM x QTDE COMB
 
@@ -9756,6 +9800,16 @@ Nota: Redação com vigência de 01.11.18 à 28.02.22
 
 **Parágrafo único.** Inexistindo o valor de que trata o caput deste artigo, a base de cálculo será obtida pelo somatório das seguintes parcelas correspondentes (Convênio ICMS 45/99, cláusula terceira, parágrafo único): (Redação conferida pelo Decreto nº 8.480 - vigência de 01.01.16 a 28.02.22)
 
+<!-- figura 4a1436267fca -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: IVA ajustado
+>
+> `IVA_ajustado = [ ((1 + IVA_original) × (1 − ALIQ_inter)) / (1 − ALIQ_intra) ] − 100`
+>
+> A figura mostra "-100" depois do colchete, sem "× 100".
+
 I - ao valor da operação própria realizada pelo substituto tributário ou pelo substituto intermediário; (Redação acrescida pelo Decreto nº 8.480 - vigência de 01.01.16 a 28.02.22)
 
 II - ao montante dos valores de seguro, frete, embalagem ou acondicionamento, tributos, custo de financiamento e outros encargos cobrados ou transferíveis ao adquirente da mercadoria; (Redação acrescida pelo Decreto nº 8.480 - vigência de 01.01.16 a 28.02.22 )
@@ -9915,6 +9969,14 @@ CONFERIDA NOVA REDAÇÃO AO § 1º DO ART. 74 PELO ART. 2º DO DECRETO Nº 5.416
 NOTA: Redação com vigência de 27.04.01 a 30.06.07.
 
 I - ICMS normal =
+
+<!-- figura 86169cc6ec3c -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Fórmula: ICMS normal
+>
+> `ICMS_normal = aliquota_aplicavel × (valor_total_da_nota_fiscal / (1 + aliquota_aplicavel × IVA))`
 
 II - ICMS retido = ICMS normal x IVA.
 
@@ -37648,11 +37710,73 @@ GUIA NACIONAL DE INFORMAÇÃO E APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA (G
 
 IMPRESSÃO EM MODO GRÁFICO
 
+<!-- figura a22aff43b652 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: GIA-ST, Guia Nacional de Informação e Apuração do ICMS Substituição Tributária, versão 2.0
+>
+> Título: GUIA NACIONAL DE INFORMAÇÃO E APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA - GIA-ST, Versão 2.0.
+>
+> Campos:
+> - 1 - GIA-ST SEM MOVIMENTO (caixa de marcar)
+> - 2 - GIA-ST RETIFICAÇÃO (caixa de marcar)
+> - 3 - Datas de Vencimento do ICMS-ST: 1º a 6º, cada uma com valor
+> - 4 - UF Favorecida
+> - 5 - Período de Referência
+> - 6 - Inscrição Estadual na UF Favorecida
+> - 7 - Valor dos Produtos
+> - 8 - Valor do IPI
+> - 9 - Despesas Acessórias
+> - 10 - Base de Cálculo do ICMS Próprio
+> - 11 - ICMS Próprio
+> - 12 - Base de Cálculo do ICMS-ST
+> - 13 - ICMS Retido por S.T.
+> - 14 - ICMS de Devoluções de Mercadorias
+> - 15 - ICMS de Ressarcimentos
+> - 16 - Crédito de Período Anterior
+> - 17 - Pagamentos Antecipados
+> - 18 - ICMS-ST Devido
+> - 19 - Repasse de ICMS-ST ref. Combust.
+> - 20 - Crédito para Período Seguinte
+> - 21 - Total do ICMS-ST a Recolher
+> - 22 - Nome da UF Favorecida
+> - 23 - Nome, Firma ou Razão Social
+> - 24 - DDD/Telefone
+> - 25 - Endereço Completo
+> - 26 - Município / UF
+> - 27 - CEP
+> - 28 - Inscrição no CNPJ
+> - Declaração: "DECLARO, SOB AS PENAS DA LEI, QUE OS DADOS LANÇADOS NESTA GUIA SÃO A EXPRESSÃO DA VERDADE E CIENTE ESTOU QUE, VENCIDOS OS PRAZOS ESTABELECIDOS, O DÉBITO DECLARADO E NÃO PAGO SERÁ INSCRITO EM DÍVIDA ATIVA, DE ACORDO COM A LEGISLAÇÃO TRIBUTÁRIA EM VIGOR NA UNIDADE DA FEDERAÇÃO FAVORECIDA."
+> - 29 - Nome do Declarante
+> - 30 - CPF/MF
+> - 31 - Cargo do Declarante na Empresa
+> - 32 - DDD/Telefone
+> - 33 - DDD/Fax
+> - 34 - E-mail
+> - 35 - Local e Data
+> - 36 - Informações Complementares
+> - 37 - É distribuidora de combustíveis derivados de petróleo ou T.R.R., e realizou operações destinadas à UF favorecida? Sim / Não
+> - 38 - Efetuou transferências para a UF favorecida? Sim / Não
+
 IMPRESSÃO EM MODO TEXTO
 
 ESTADO DO | PERÍODO DE REFERÊNCIA
 
 GIA - ST GUIA NACIONAL DE INFORMACAO E APURACAO DO ICMS SUBSTITUICAO TRIBUTARIA Versao 2.0 | 99/9999
+
+<!-- figura fb747781f18d -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: GIA-ST, Anexo I, detalhamento das devoluções de vendas
+>
+> GUIA NACIONAL DE INFORMAÇÃO E APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA - GIA-ST, Versão 2.0.
+> ANEXO I - DETALHAMENTO DAS DEVOLUÇÕES DE VENDAS DE MERCADORIAS.
+>
+> - Cabeçalho: Contribuinte, UF favorecida, Período de Referência.
+> - Colunas: Nº Nota Fiscal, Série, Inscrição Estadual, Data de Emissão, Valor do ICMS-ST de Devolução.
+> - Linha final: Total.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
@@ -37739,6 +37863,19 @@ Local/Data:
 ESTADO DO | PERÍODO DE REFERÊNCIA
 
 GIA - ST GUIA NACIONAL DE INFORMAÇÃO E APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA Versão 2.0 | 99/9999
+
+<!-- figura dbf3ebd2285f -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: GIA-ST, Anexo II, detalhamento do ICMS de ressarcimentos
+>
+> GUIA NACIONAL DE INFORMAÇÃO E APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA - GIA-ST, Versão 2.0.
+> ANEXO II - DETALHAMENTO DO ICMS DE RESSARCIMENTOS.
+>
+> - Cabeçalho: Contribuinte, UF favorecida, Período de Referência.
+> - Colunas: Nº Nota Fiscal, Série, Inscrição Estadual, Data de Emissão, Valor do ICMS-ST de Ressarcimento.
+> - Linha final: Total.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
@@ -38995,6 +39132,19 @@ ENDEREÇO:
 ESTADO DE DESTINO:
 
 APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA
+
+<!-- figura 96192ce43466 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: GIA-ST, Anexo III, transferências para a UF favorecida
+>
+> GUIA NACIONAL DE INFORMAÇÃO E APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA - GIA-ST, Versão 2.0.
+> ANEXO III - INFORMAÇÕES SOBRE AS TRANSFERÊNCIAS EFETUADAS PARA A UF FAVORECIDA.
+>
+> - Cabeçalho: Contribuinte, UF favorecida, Período de Referência.
+> - Colunas: Inscrição Estadual do Destinatário, Base de Cálculo, Valor do ICMS Destacado.
+> - Linha final: Totais.
 
 R$
 

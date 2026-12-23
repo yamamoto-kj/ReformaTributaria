@@ -1,11 +1,11 @@
 # MOC_CTe_Anexo-II_DACTE_v4.00
 
-> Conversão automática do PDF original `MOC_CTe_Anexo-II_DACTE_v4.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MOC_CTe_Anexo-II_DACTE_v4.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Manual de Orientação do Contribuinte
+Projeto Conhecimento de Transporte Eletrônico Manual de Orientação do Contribuinte
 
 Anexo II – Manual de Especificações Técnicas do DACTE
 
@@ -135,9 +135,9 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -174,7 +174,7 @@ O Manual de Orientação do Contribuinte 4.00 é composto pelos seguintes docume
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-2.  Documento Auxiliar de CT-e – DACTE
+2. Documento Auxiliar de CT-e – DACTE
 
 O DACTE é uma representação gráfica resumida do CT-e, podendo ser impresso em papel comum
 
@@ -190,7 +190,7 @@ prestação de serviços;
 
 fiscais eletrônicos.
 
-2.1. Leiaute de geração/impressão DACTE  Este capítulo descreve o leiaute de geração/impressão do Documento Auxiliar do CT-e pelo
+2.1. Leiaute de geração/impressão DACTE Este capítulo descreve o leiaute de geração/impressão do Documento Auxiliar do CT-e pelo
 
 contribuinte, chamado de DACTE, assim como os requisitos mínimos do que poderá constar do
 
@@ -237,7 +237,7 @@ deverá constar no anverso, ao final do quadro “Observação”;
 
 no DACTE.
 
-2.2. Possibilidade da apresentação do DACTE e DACTE OS em meio eletrônico  Conforme determina a legislação tributária, exceto no caso de contingência com uso de Formulário
+2.2. Possibilidade da apresentação do DACTE e DACTE OS em meio eletrônico Conforme determina a legislação tributária, exceto no caso de contingência com uso de Formulário
 
 de Segurança, ou quando solicitado pelo tomador, o DACTE poderá ser apresentado em meio
 
@@ -251,7 +251,7 @@ O DACTE/DACTE OS em meio eletrônico deverá ser gerado pelo aplicativo do contr
 
 apresentação deverá seguir as especificações técnicas previstas neste MOC.
 
-2.3. Campos do DACTE  O conteúdo dos campos do DACTE deverá ter a sua origem nas respectivas TAG XML do CT-e,
+2.3. Campos do DACTE O conteúdo dos campos do DACTE deverá ter a sua origem nas respectivas TAG XML do CT-e,
 
 quando conhecidos no momento da solicitação de autorização de uso. Não poderão ser impressas
 
@@ -271,7 +271,7 @@ As regras estabelecidas para a impressão dos campos aplicam-se também para a i
 
 folhas adicionais do DACTE.
 
-2.4. Chave de Acesso  A chave de acesso será impressa em onze blocos de quatro dígitos cada, com a seguinte máscara:
+2.4. Chave de Acesso A chave de acesso será impressa em onze blocos de quatro dígitos cada, com a seguinte máscara:
 
 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999
 
@@ -282,13 +282,13 @@ Página 8 / 53
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-2.5. Dados do CT-e  Em caso de contingência com a impressão do DACTE em FS-DA, os dados adicionais do CT-e serão
+2.5. Dados do CT-e Em caso de contingência com a impressão do DACTE em FS-DA, os dados adicionais do CT-e serão
 
 impressos em nove blocos de quatro dígitos cada, com a seguinte máscara:
 
 9999 9999 9999 9999 9999 9999 9999 9999 9999
 
-2.6. Dados do Emitente  Deverá conter a identificação do emitente, composta no mínimo por:
+2.6. Dados do Emitente Deverá conter a identificação do emitente, composta no mínimo por:
 
  Nome ou razão social;
 
@@ -300,7 +300,7 @@ Opcionalmente poderá conter logotipo, desde que sua inclusão não prejudique a
 
 informações obrigatórias.
 
-2.7. Quadros do Expedidor e Recebedor  Caso não haja informações no arquivo do CT-e de Expedidor ou de Recebedor, os respectivos
+2.7. Quadros do Expedidor e Recebedor Caso não haja informações no arquivo do CT-e de Expedidor ou de Recebedor, os respectivos
 
 quadros poderão ser dispensados de impressão no DACTE e, caso inexista informação para apenas
 
@@ -308,7 +308,7 @@ um deles, o quadro do Tomador do Serviço pode, nesse caso, ser posicionado no l
 
 ser suprimido.
 
-2.8. Quadro Componentes do Valor da Prestação de Serviço, Informações Relativas ao Imposto, Documentos Originários e Observações.  Sempre que o conteúdo de um mesmo item for gerado/impresso utilizando-se mais de uma linha,
+2.8. Quadro Componentes do Valor da Prestação de Serviço, Informações Relativas ao Imposto, Documentos Originários e Observações. Sempre que o conteúdo de um mesmo item for gerado/impresso utilizando-se mais de uma linha,
 
 deverá ser aplicado um destaque divisório que identifique quais linhas foram utilizadas para cada
 
@@ -339,7 +339,7 @@ alterações nas demais dimensões e disposições de campos e quadros. Essas al
 
 admitidas somente no formato retrato.
 
-2.11. Verso do DACTE  O verso de qualquer folha do DACTE poderá ser utilizado para continuação dos dados dos quadros
+2.11. Verso do DACTE O verso de qualquer folha do DACTE poderá ser utilizado para continuação dos dados dos quadros
 
 do DACTE ou exclusivamente para outras informações de interesse da empresa.
 
@@ -347,7 +347,7 @@ Sempre que o verso do DACTE for utilizado, a informação “CONTINUA NO VERSO�
 
 no anverso, ao final dos quadros que foram continuados, conforme a utilização.
 
-2.12. Folhas Adicionais  O DACTE poderá ser emitido em mais de uma folha. Cada uma das folhas adicionais deverá conter,
+2.12. Folhas Adicionais O DACTE poderá ser emitido em mais de uma folha. Cada uma das folhas adicionais deverá conter,
 
 na parte superior, no mínimo as seguintes informações, impressas na mesma disposição e tamanhos
 
@@ -386,11 +386,11 @@ mesmas colunas com a mesma disposição e largura utilizadas na primeira folha; 
 
 primeira folha do DACTE.
 
-2.13. Formulário  Para a impressão do DACTE poderá ser utilizado qualquer tipo de papel, com exceção de papel
+2.13. Formulário Para a impressão do DACTE poderá ser utilizado qualquer tipo de papel, com exceção de papel
 
 jornal, desde que seja garantido o contraste necessário para assegurar leitura dos códigos de barras.
 
-2.14. Tamanho do Papel  A impressão do DACTE poderá ser efetuada tanto em modo retrato quanto em paisagem, utilizando-
+2.14. Tamanho do Papel A impressão do DACTE poderá ser efetuada tanto em modo retrato quanto em paisagem, utilizando-
 
 se formulários de tamanho mínimo A-5 (210mmX148mm) e máximo Ofício II (230x330 mm).
 
@@ -404,7 +404,7 @@ alocado da seguinte maneira:
 
 de serviço, informações relativas ao imposto, documentos originários e observações”.
 
-2.15. Modelos de DACTE Permitidos  É opção do contribuinte a utilização em folhas soltas ou formulário contínuo, pré-impresso ou em
+2.15. Modelos de DACTE Permitidos É opção do contribuinte a utilização em folhas soltas ou formulário contínuo, pré-impresso ou em
 
 branco. Poderão ser utilizados os formatos a seguir, devendo a disposição de campos
 
@@ -416,7 +416,7 @@ obrigatoriamente obedecer ao disposto neste anexo:
 
  Tamanho oficio em modo retrato ou paisagem.
 
-2.16. DACTE em Modo Paisagem  A disposição dos quadros do DACTE na orientação paisagem, quando de preferência do contribuinte,
+2.16. DACTE em Modo Paisagem A disposição dos quadros do DACTE na orientação paisagem, quando de preferência do contribuinte,
 
 deverá obedecer a mesma disposição do formato retrato, com os consequentes e proporcionais
 
@@ -433,7 +433,7 @@ Página 11 / 53
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-2.17. Código de Barras  O padrão de código de barras a ser impresso no DACTE é o CODE-128C. O código de barras deverá
+2.17. Código de Barras O padrão de código de barras a ser impresso no DACTE é o CODE-128C. O código de barras deverá
 
 representar a chave de acesso do CT-e em emissão normal ou contingência.
 
@@ -452,6 +452,21 @@ manual.
 O código de barras deverá representar apenas a chave de acesso do CT-e de 44 posições. Para a
 
 impressão do mesmo será considerada a seguinte estrutura de simbolização:
+
+<!-- figura 82082f4b5188 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura do código de barras CODE-128C da chave de acesso
+>
+> Partes na ordem, da esquerda para a direita:
+>
+> 1. Margem clara
+> 2. Start C
+> 3. Chave de acesso
+> 4. DV
+> 5. Stop
+> 6. Margem clara
 
 Margem Clara: Espaço claro, que não contém nenhuma marca legível por máquina, existente à
 
@@ -518,7 +533,7 @@ seguinte número: 09758364
 
 | START |  |  |  |  |  | 09 |  |  |  |  |  |  |  | 75 |  |  |  |  |  |  | 83 |  |  |  |  |  |  | 64 |  |  |  |  |  | DV = 48 |  |  |  |  |  | STOP |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| B | S | B | S | B | S | B | B | S | B | S | B | S | S | B | S | B | S | B | S | S | B | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | B |
+| B | S | B | S | B | S |  | B | S | B | S | B |  | S | B | S | B | S | B |  | S |  | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S |  | B |
 | 2 | 1 | 1 | 2 | 3 | 2 | 2 |  | 2 | 1 | 2 | 1 | 3 |  | 2 | 4 | 1 | 2 | 1 | 1 |  | 1 |  | 1 | 4 | 2 | 1 | 2 | 1 | 1 | 1 | 4 | 2 | 2 | 3 | 1 | 3 | 1 | 2 | 1 | 2 | 3 | 3 | 1 | 1 | 1 | 2 |  |
 
 B = barra preta S = espaço ou barra branca A numeração acima indica quantas vezes a barra deverá ser impressa no símbolo.
@@ -530,7 +545,7 @@ Página 13 / 53
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-2.18. Informações da consulta via QR Code  A imagem do QR Code gerada/impressa no DACTE deve ter tamanho mínimo 25 mm x 25 mm,
+2.18. Informações da consulta via QR Code A imagem do QR Code gerada/impressa no DACTE deve ter tamanho mínimo 25 mm x 25 mm,
 
 sendo 22mm de conteúdo para 3mm de margem segura (quiet zone), para dimensões superiores a
 
@@ -543,6 +558,14 @@ conforme descrito no MOC (tag: qrCodCTe), levando em consideração as especific
 geração do QR Code para CT-e com emissão normal e as modificações necessárias para a emissão
 
 em contingência.
+
+<!-- figura 9fd92fc567a7 -->
+
+> **[Figura, página 14, descrita em texto a partir da imagem]**
+>
+> Modelo: Exemplo de QR Code
+>
+> QR Code de exemplo, sem texto junto.
 
 2.18.1. Dimensões mínimas do QR Code
 
@@ -558,7 +581,7 @@ A margem de segurança é necessária para a melhor leitura do QR Code, caso ela
 
 podem ocorrer erros de leitura.
 
-2.19. Campos de Conteúdo Variável  O leiaute de geração/impressão do DACTE prevê três campos de conteúdo variável logo abaixo do
+2.19. Campos de Conteúdo Variável O leiaute de geração/impressão do DACTE prevê três campos de conteúdo variável logo abaixo do
 
 local onde é impressa a chave de acesso, de acordo com a seguinte disposição:
 
@@ -569,6 +592,22 @@ Página 14 / 53
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
+<!-- figura 5d7d7be71784 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Modelo: Posição dos campos de conteúdo variável no DACTE
+>
+> Recorte do cabeçalho do DACTE, sem medidas. Da esquerda para a direita e de cima para baixo:
+>
+> - Título "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; quadro MODAL; FL
+> - MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO
+> - Código de barras da chave de acesso
+> - Chave de acesso
+> - **Campo 1 de conteúdo variável:** entre a chave de acesso e o rótulo "Protocolo de Autorização de Uso"
+> - **Campo 2 de conteúdo variável:** dentro da faixa do "Protocolo de Autorização de Uso", abaixo do Campo 1
+> - **Campo 3:** à direita da coluna, na altura do Campo 1
+
 2.19.1. CT-e emissão Normal
 
 A emissão de CT-e normal é forma conclusiva de emissão do CT-e, contendo a autorização de uso
@@ -578,6 +617,22 @@ para o CT-e. Nesse caso, após a obtenção da autorização de uso do CT-e o em
 o DACTE em papel comum ou gerar o DACTE em meio eletrônico, informando:
 
  No campo 1: informará a URL onde pode ser consultada a autenticidade do CT-e a partir do valor da chave de acesso;  No campo 2: informará o número do protocolo de autorização de uso, a data e a hora de autorização;  No campo 3: informará o QR Code, conforme definido no MOC para a emissão Normal.
+
+<!-- figura 00c085df3990 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Modelo: Campos variáveis do DACTE na emissão normal
+>
+> Recorte do cabeçalho do DACTE, sem medidas. Da esquerda para a direita e de cima para baixo:
+>
+> - Título "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; quadro MODAL; FL
+> - MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO
+> - Código de barras da chave de acesso
+> - Chave de acesso
+> - Campo 1: texto "Consulta em http://www.cte.fazenda.gov.br/portal"
+> - Campo 2: "Protocolo de Autorização de Uso"
+> - Campo 3, à direita: QR Code
 
 2.19.2. CT-e emissão em contingência – FS-DA
 
@@ -602,13 +657,39 @@ No campo 3 deverá gerar o QR Code conforme as regras do MOC para geração de Q
 
 contingência.
 
+<!-- figura 8b742721e472 -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Modelo: Campos variáveis do DACTE na contingência FS-DA
+>
+> Recorte do cabeçalho do DACTE, sem medidas. Da esquerda para a direita e de cima para baixo:
+>
+> - Título "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; quadro MODAL; FL
+> - MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO
+> - Código de barras da chave de acesso
+> - "Chave de acesso para consulta de autenticidade no site www.cte.fazenda.gov.br ou da Sefaz Autorizadora"
+> - Campo 1: segundo código de barras (adicional)
+> - Campo 2: "Dados do CT-e"
+> - Campo 3, à direita: QR Code
+
 Observação: O DACTE emitido em contingência na modalidade de impressão em FS-DA deverá
 
 conter impresso o Código de Barras Adicional dos Dados do CT-e e será formado pelo seguinte
 
 conteúdo, em um total de 36 caracteres:
 
-cUF = Código da UF do destinatário ou remetente do Documento Fiscal, informar 99 quando a operação for de comércio exterior;  tpEmis = Forma de Emissão do CT-e, informar 5-Contingência FS-DA;  CNPJ = CNPJ do destinatário ou do remetente, informar zeros no caso de operação com o exterior ou o CPF caso o destinatário ou remetente seja pessoa física;  vCT = Valor Total da CT-e (sem ponto decimal, informar sempre os centavos), correspondendo à tag vTPrest, de vPrest;  ICMSp = Destaque de ICMS próprio no CT-e no seguinte formato:
+<!-- figura 79fde4f425dc -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Tabela: Composição do código de barras adicional dos Dados do CT-e (contingência FS-DA)
+>
+> |  | cUF | tpEmis | CNPJ | vCT | ICMSp | ICMSs | DD | DV |
+> |---|---|---|---|---|---|---|---|---|
+> | Quantidade de caracteres | 02 | 01 | 14 | 14 | 01 | 01 | 02 | 01 |
+
+cUF = Código da UF do destinatário ou remetente do Documento Fiscal, informar 99 quando a operação for de comércio exterior; tpEmis = Forma de Emissão do CT-e, informar 5-Contingência FS-DA; CNPJ = CNPJ do destinatário ou do remetente, informar zeros no caso de operação com o exterior ou o CPF caso o destinatário ou remetente seja pessoa física; vCT = Valor Total da CT-e (sem ponto decimal, informar sempre os centavos), correspondendo à tag vTPrest, de vPrest; ICMSp = Destaque de ICMS próprio no CT-e no seguinte formato:
 
 1 = há destaque de ICMS próprio. Este caso ocorre quando se tiver a tag vICMS, a qual aparece quando esta é tag de:
 
@@ -627,7 +708,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 ICMSs = Destaque de ICMS por substituição tributária no CT-e, no seguinte formato:
 
-1 = há destaque de ICMS por substituição tributária. Neste caso se terá a tag vICMSSTRet, de ICMS60 (Tributação pelo ICMS60 – ICMS cobrado por substituição tributária. Responsabilidade do recolhimento do ICMS atribuído ao tomador ou 3º por ST);  2 = não há destaque de ICMS por substituição tributária. Nos demais casos, que não se tenha ICMS60;  DD = Dia da emissão do CT-e;  DV = Dígito Verificador, calculado de forma igual ao DV da Chave de Acesso.
+1 = há destaque de ICMS por substituição tributária. Neste caso se terá a tag vICMSSTRet, de ICMS60 (Tributação pelo ICMS60 – ICMS cobrado por substituição tributária. Responsabilidade do recolhimento do ICMS atribuído ao tomador ou 3º por ST); 2 = não há destaque de ICMS por substituição tributária. Nos demais casos, que não se tenha ICMS60; DD = Dia da emissão do CT-e; DV = Dígito Verificador, calculado de forma igual ao DV da Chave de Acesso.
 
 Observação: Todos os campos que formam o código de barras devem ser preenchidos com
 
@@ -684,7 +765,23 @@ quais foram inseridos a título de exemplo.
 
 No caso de veículos novos transportados, informar com os campos, conforme exemplo abaixo.
 
+<!-- figura 21dcf0e58567 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Modelo: Quadro "INFORMAÇÕES SOBRE OS VEÍCULOS NOVOS TRANSPORTADOS" do DACTE
+>
+> Colunas, da esquerda para a direita: CHASSI; COR; MARCA/MODELO; VR. UNIT. DO VEÍCULO; FRETE UNITÁRIO.
+
 No caso de produto perigoso, informar com os campos, conforme exemplo abaixo.
+
+<!-- figura 7b19dfffdaec -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Modelo: Quadro "INFORMAÇÕES SOBRE OS ARTIGOS PERIGOSOS" do DACTE
+>
+> Colunas, da esquerda para a direita: NÚMERO ONU/UN; QUANTIDADE TOTAL DE VOLUMES CONTENDO ARTIGOS PERIGOSOS; QUANTIDADE TOTAL DE ARTIGOS PERIGOSOS; UNIDADE DE MEDIDA.
 
 No caso de modal aquaviário, fica dispensada a geração/impressão do quadro DOCUMENTOS
 
@@ -697,6 +794,16 @@ sua substituição, seja impresso na parte do DACTE que trata especificamente do
 o conteúdo das informações requeridas no grupo detCont – Grupo de informações de detalhamento
 
 dos contêiner, conforme quadro exemplificativo abaixo.
+
+<!-- figura 8c4774b41f0a -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Modelo: Quadro "INFORMAÇÕES ESPECÍFICAS DO MODAL AQUAVIÁRIO" do DACTE
+>
+> Subtítulo: DOCUMENTOS ORIGINÁRIOS.
+>
+> Colunas, da esquerda para a direita: TP DOC.; CNPJ / CPF EMITENTE; SÉRIE / NRO. DOCUMENTO; NRO.LACRE; NRO. CONTEINER.
 
 Página 18 / 53
 
@@ -975,7 +1082,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 |  | Fone |  | Fone, de toma |  |
 | Informações da Prestação do | Descrição do Serviço prestado |  | xDescServ, de infServico |  |
 | Serviço |  |  |  |  |
-| Informações da quantidade do | Quantidade |  | qCarga, de qCarga | qCarga, de qCarga |
+| Informações da quantidade do | Quantidade |  |  | qCarga, de qCarga |
 | Serviço |  |  |  |  |
 | Componentes do valor da | Nome |  | xNome, de Comp |  |
 | prestação de serviço |  |  |  |  |
@@ -1017,7 +1124,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | Uso Exclusivo do Emissor de CT-e |  | Uso Exclusivo do Emissor de CT-e |  |  | xTexto, em ObsCont |  |  |
 | Reservado ao Fisco |  | Reservado ao Fisco |  |  | xTexto, em ObsFisco |  |  |
 
-Reservado ao Fisco Reservado ao Fisco xTexto, em ObsFisco
+INFORMAÇÕES ESPECÍFICAS DO MODAL RODOVIÁRIO
 
 Página 26 / 53
 
@@ -1030,12 +1137,122 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.1. Modal Rodoviário (emissão normal)
 
+<!-- figura f3fb04c555ed -->
+
+> **[Figura, página 27, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE do modal rodoviário, emissão normal, primeira folha
+>
+> Leiaute em folha A4 retrato, de cima para baixo. A figura não traz medidas.
+>
+> **1. Canhoto de recebimento** (no alto, separado do resto por linha tracejada)
+>
+> - Faixa de título: "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"
+> - À esquerda, um sobre o outro: NOME; RG
+> - Ao centro: quadro para ASSINATURA/CARIMBO (o rótulo fica embaixo do quadro)
+> - À direita do centro, um sobre o outro: TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA (cada um com duas linhas para preencher)
+> - Na ponta direita, sob o título CT-E: Nº DOCUMENTO; SÉRIE
+>
+> **2. Cabeçalho**
+>
+> - Coluna esquerda:
+>   - Quadro IDENTIFICAÇÃO DO EMITENTE, com espaço quadrado para o logotipo e, ao lado: NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP
+>   - TIPO DO CT-e
+>   - TIPO DO SERVIÇO
+>   - INDICADOR DO CT-E GLOBALIZADO (caixas SIM e NÃO) e, ao lado, INF. DO CT-E GLOBALIZADO
+>   - CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO
+> - Coluna central:
+>   - Título "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; ao lado, quadro MODAL preenchido com "RODOVIÁRIO"; ao lado, FL
+>   - MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO
+>   - Código de barras da chave de acesso
+>   - Chave de acesso
+>   - Texto "Consulta em http://www.cte.fazenda.gov.br/portal"
+>   - Protocolo de Autorização de Uso
+> - Coluna direita: QR Code
+>
+> **3. Início e término**
+>
+> - INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO (lado a lado)
+>
+> **4. Quadros das partes** (quatro quadros iguais, dois por linha; na figura os quatro trazem o mesmo rótulo REMETENTE)
+>
+> - Em cada quadro: REMETENTE; ENDEREÇO; MUNICÍPIO e CEP; CNPJ/CPF e IE; UF, PAÍS e FONE
+>
+> **5. Tomador do serviço**
+>
+> - TOMADOR DO SERVIÇO; MUNICÍPIO; CEP
+> - ENDEREÇO; UF; PAÍS
+> - CNPJ/CPF; IE; FONE
+>
+> **6. Carga**
+>
+> - PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA
+> - QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND)
+>
+> **7. COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**
+>
+> - Quatro colunas iguais de NOME e VALOR
+> - À direita, um sobre o outro: VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER
+>
+> **8. INFORMAÇÕES RELATIVAS AO IMPOSTO**
+>
+> - CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+>
+> **9. DOCUMENTOS ORIGINÁRIOS** (dois conjuntos iguais, lado a lado)
+>
+> - TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO
+>
+> **10. PREVISÃO DO FLUXO DA CARGA**
+>
+> - SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM
+> - SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE PASSAGEM
+> - SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE DESTINO
+>
+> **11. OBSERVAÇÕES GERAIS** (espaço livre)
+>
+> **12. INFORMAÇÕES ESPECÍFICAS DO MODAL RODOVIÁRIO**
+>
+> - RNTRC DA EMPRESA
+>
+> **13. Rodapé**
+>
+> - USO EXCLUSIVO DO EMISSOR DO CT-E (à esquerda, maior); RESERVADO AO FISCO (à direita)
+
 Página 27 / 53
 
 
 <!-- página 28 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura 6819cba8425f -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE do modal rodoviário, emissão normal, folha de continuação
+>
+> Leiaute em folha A4 retrato, de cima para baixo. A figura não traz medidas. Não há canhoto nesta folha.
+>
+> **1. Cabeçalho**
+>
+> - Coluna esquerda:
+>   - Quadro IDENTIFICAÇÃO DO EMITENTE, com espaço quadrado para o logotipo e, ao lado: NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP
+>   - TIPO DO CT-e
+>   - TIPO DO SERVIÇO
+>   - INDICADOR DO CT-E GLOBALIZADO (caixas SIM e NÃO) e, ao lado, INF. DO CT-E GLOBALIZADO
+>   - CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO
+> - Coluna central:
+>   - Título "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; ao lado, quadro MODAL preenchido com "RODOVIÁRIO"; ao lado, FL
+>   - MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO
+>   - Código de barras da chave de acesso
+>   - Chave de acesso
+>   - Texto "Consulta em http://www.cte.fazenda.gov.br/portal"
+>   - Protocolo de Autorização de Uso
+> - Coluna direita: QR Code
+>
+> **2. DOCUMENTOS ORIGINÁRIOS** (ocupa o resto da folha; dois conjuntos iguais de colunas, lado a lado, separados por linha vertical)
+>
+> - TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO
 
 Página 28 / 53
 
@@ -1046,12 +1263,108 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.2. Modal Rodoviário (emissão em contingência)
 
+<!-- figura 0c1be9e7b0c8 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE do modal rodoviário, emissão em contingência, primeira folha
+>
+> Leiaute em folha A4 retrato, de cima para baixo. A figura não traz medidas.
+>
+> **1. Canhoto de recebimento** (no alto, separado do resto por linha tracejada)
+>
+> - Faixa de título: "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"
+> - À esquerda, um sobre o outro: NOME; RG
+> - Ao centro: quadro para ASSINATURA/CARIMBO (o rótulo fica embaixo do quadro)
+> - À direita do centro, um sobre o outro: TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA (cada um com duas linhas para preencher)
+> - Na ponta direita, sob o título CT-E: Nº DOCUMENTO; SÉRIE
+>
+> **2. Cabeçalho**
+>
+> - Coluna esquerda:
+>   - Quadro IDENTIFICAÇÃO DO EMITENTE, com espaço quadrado para o logotipo e, ao lado: NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP
+>   - TIPO DO CT-e
+>   - TIPO DO SERVIÇO
+>   - INDICADOR DO CT-E GLOBALIZADO (caixas SIM e NÃO) e, ao lado, INF. DO CT-E GLOBALIZADO
+>   - CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO
+> - Coluna central:
+>   - Título "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; ao lado, quadro MODAL preenchido com "RODOVIÁRIO"; ao lado, FL
+>   - MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO
+>   - Código de barras da chave de acesso
+>   - "Chave de acesso para consulta de autenticidade no site www.cte.fazenda.gov.br ou da Sefaz Autorizadora"
+>   - Segundo código de barras (no lugar da frase de consulta)
+>   - Dados do CT-e (no lugar do Protocolo de Autorização de Uso)
+> - Coluna direita: QR Code
+>
+> **3. Início e término**
+>
+> - INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO (lado a lado)
+>
+> **4. Quadros das partes** (quatro quadros iguais, dois por linha; na figura os quatro trazem o mesmo rótulo REMETENTE)
+>
+> - Em cada quadro: REMETENTE; ENDEREÇO; MUNICÍPIO e CEP; CNPJ/CPF e IE; UF, PAÍS e FONE
+>
+> **5. Tomador do serviço**
+>
+> - TOMADOR DO SERVIÇO; MUNICÍPIO; CEP
+> - ENDEREÇO; UF; PAÍS
+> - CNPJ/CPF; IE; FONE
+>
+> **6. Carga**
+>
+> - PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA
+> - QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND)
+>
+> **7. COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**
+>
+> - Quatro colunas iguais de NOME e VALOR
+> - À direita, um sobre o outro: VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER
+>
+> **8. INFORMAÇÕES RELATIVAS AO IMPOSTO**
+>
+> - CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+>
+> **9. DOCUMENTOS ORIGINÁRIOS** (dois conjuntos iguais, lado a lado)
+>
+> - TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO
+>
+> **10. PREVISÃO DO FLUXO DA CARGA**
+>
+> - SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM
+> - SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE PASSAGEM
+> - SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE DESTINO
+>
+> **11. OBSERVAÇÕES GERAIS** (espaço livre)
+>
+> **12. INFORMAÇÕES ESPECÍFICAS DO MODAL RODOVIÁRIO**
+>
+> - RNTRC DA EMPRESA
+>
+> **13. Rodapé**
+>
+> - USO EXCLUSIVO DO EMISSOR DO CT-E (à esquerda, maior); RESERVADO AO FISCO (à direita)
+
 Página 29 / 53
 
 
 <!-- página 30 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura bd22734a5523 -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal RODOVIÁRIO, folha adicional
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **RODOVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso para consulta de autenticidade no site www.cte.fazenda.gov.br ou da Sefaz Autorizadora"; segundo código de barras; "Dados do CT-e".
+> - **DOCUMENTOS ORIGINÁRIOS**, em duas metades lado a lado, cada uma com: TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 30 / 53
 
@@ -1062,12 +1375,57 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.3. Modal Aéreo (emissão normal)
 
+<!-- figura 8aeb299f1199 -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal AÉREO, folha principal (retrato)
+>
+> Leiaute com um código de barras, endereço de consulta e protocolo de autorização.
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; texto em letra miúda: "O transporte coberto por este conhecimento de transporte rege-se pelo Código Brasileiro de Aeronáutica - Lei nº 7.565[?], de 19/12/1986[?] - e pelas regulamentações da ANAC, de cujo teor o expedidor/remetente declara ter plena ciência. O expedidor/remetente aceita como corretas todas as especificações contidas neste documento, certificando que a carga, incluindo o artigo perigoso, foi devidamente declarado e acondicionado para o transporte aéreo."[?]; EXPEDIDOR / REMETENTE (quadrado); DESTINATÁRIO / RECEBEDOR (quadrado); NOME; ASSINATURA; DATA/HORA; RG; NÚMERO OPERACIONAL; Chave de Acesso; DATA E HORA DA EMISSÃO.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **AÉREO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso"; "Consulta em http://www.cte.fazenda.gov.br/portal"; "Protocolo de Autorização de Uso".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 12. **OBSERVAÇÕES GERAIS**.
+> 13. **INFORMAÇÕES ESPECÍFICAS DO MODAL AÉREO**: NÚMERO OPERACIONAL DO CONHECIMENTO AÉREO; CLASSE; CÓDIGO DA TARIFA; VALOR DA TARIFA; NÚMERO DA MINUTA; RETIRA (SIM / NÃO); DADOS RELATIVOS A RETIRADA DA CARGA; CARACTERÍSTICA ADICIONAL DO SERVIÇO; DATA PREVISTA DA ENTREGA; NATUREZA DA CARGA (DIMENSÃO, INFORMAÇÕES DE MANUSEIO).
+> 14. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 31 / 53
 
 
 <!-- página 32 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura 5381acc2a141 -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal AÉREO, folha adicional
+>
+> Leiaute com um código de barras, endereço de consulta e protocolo de autorização.
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **AÉREO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso"; "Consulta em http://www.cte.fazenda.gov.br/portal"; "Protocolo de Autorização de Uso".
+> - **DOCUMENTOS ORIGINÁRIOS**, em duas metades lado a lado, cada uma com: TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 32 / 53
 
@@ -1078,12 +1436,57 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.4. Modal Aéreo (emissão em contingência)
 
+<!-- figura 2787852ee7c6 -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal AÉREO, folha principal (retrato)
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; texto em letra miúda: "O transporte coberto por este conhecimento de transporte rege-se pelo Código Brasileiro de Aeronáutica - Lei nº 7.565[?], de 19/12/1986[?] - e pelas regulamentações da ANAC, de cujo teor o expedidor/remetente declara ter plena ciência. O expedidor/remetente aceita como corretas todas as especificações contidas neste documento, certificando que a carga, incluindo o artigo perigoso, foi devidamente declarado e acondicionado para o transporte aéreo."[?]; EXPEDIDOR / REMETENTE (quadrado); DESTINATÁRIO / RECEBEDOR (quadrado); NOME; ASSINATURA; DATA/HORA; RG; NÚMERO OPERACIONAL; Chave de Acesso; DATA E HORA DA EMISSÃO.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **AÉREO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso para consulta de autenticidade no site www.cte.fazenda.gov.br ou da Sefaz Autorizadora"; segundo código de barras; "Dados do CT-e".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 12. **OBSERVAÇÕES GERAIS**.
+> 13. **INFORMAÇÕES ESPECÍFICAS DO MODAL AÉREO**: NÚMERO OPERACIONAL DO CONHECIMENTO AÉREO; CLASSE; CÓDIGO DA TARIFA; VALOR DA TARIFA; NÚMERO DA MINUTA; RETIRA (SIM / NÃO); DADOS RELATIVOS A RETIRADA DA CARGA; CARACTERÍSTICA ADICIONAL DO SERVIÇO; DATA PREVISTA DA ENTREGA; NATUREZA DA CARGA (DIMENSÃO, INFORMAÇÕES DE MANUSEIO).
+> 14. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 33 / 53
 
 
 <!-- página 34 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura 79b0092ba0d0 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal AÉREO, folha adicional
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **AÉREO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso"; segundo código de barras; "Dados do CT-e".
+> - **DOCUMENTOS ORIGINÁRIOS**, em duas metades lado a lado, cada uma com: TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 34 / 53
 
@@ -1094,12 +1497,59 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.5. Modal Aquaviário (emissão normal)
 
+<!-- figura b21c571813ab -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal AQUAVIÁRIO, folha principal (retrato)
+>
+> Leiaute com um código de barras, endereço de consulta e protocolo de autorização.
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; NOME; RG; ASSINATURA/CARIMBO; TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA; CT-E: Nº DOCUMENTO, SÉRIE.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **AQUAVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso"; "Consulta em http://www.cte.fazenda.gov.br/portal"; "Protocolo de Autorização de Uso".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **DETALHAMENTO DO CONTAINER - INFORMAÇÕES ESPECÍFICAS DO MODAL AQUAVIÁRIO (I)**: LACRE; IDENTIFICAÇÃO DO CONTAINER.
+> 12. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 13. **OBSERVAÇÕES GERAIS**.
+> 14. **INFORMAÇÕES ESPECÍFICAS DO MODAL AQUAVIÁRIO (II)**: IDENTIFICAÇÃO DO NAVIO / REBOCADOR; IDENTIFICAÇÃO DA BALSA; VLR. DO AFRMM.
+> 15. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 35 / 53
 
 
 <!-- página 36 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura ac1d57d223b7 -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal AQUAVIÁRIO, folha adicional
+>
+> Leiaute com um código de barras, endereço de consulta e protocolo de autorização.
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **AQUAVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso"; "Consulta em http://www.cte.fazenda.gov.br/portal"; "Protocolo de Autorização de Uso".
+> - **DOCUMENTOS ORIGINÁRIOS**: TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> - Ao lado, **INFORMAÇÕES ESPECÍFICAS DO MODAL AQUAVIÁRIO**: Nº LACRE; Nº CONTAINER.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 36 / 53
 
@@ -1110,12 +1560,59 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.6. Modal Aquaviário (emissão em contingência)
 
+<!-- figura cb4f3c3384dd -->
+
+> **[Figura, página 37, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal AQUAVIÁRIO, folha principal (retrato)
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; NOME; RG; ASSINATURA/CARIMBO; TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA; CT-E: Nº DOCUMENTO, SÉRIE.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **AQUAVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso para consulta de autenticidade no site www.cte.fazenda.gov.br ou da Sefaz Autorizadora"; segundo código de barras; "Dados do CT-e".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **DETALHAMENTO DO CONTAINER - INFORMAÇÕES ESPECÍFICAS DO MODAL AQUAVIÁRIO (I)**: LACRE; IDENTIFICAÇÃO DO CONTAINER.
+> 12. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 13. **OBSERVAÇÕES GERAIS**.
+> 14. **INFORMAÇÕES ESPECÍFICAS DO MODAL AQUAVIÁRIO (II)**: IDENTIFICAÇÃO DO NAVIO / REBOCADOR; IDENTIFICAÇÃO DA BALSA; VLR. DO AFRMM.
+> 15. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 37 / 53
 
 
 <!-- página 38 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura b7b97bdccd09 -->
+
+> **[Figura, página 38, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal AQUAVIÁRIO, folha adicional
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **AQUAVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso"; segundo código de barras; "Dados do CT-e".
+> - **DOCUMENTOS ORIGINÁRIOS**: TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> - Ao lado, **INFORMAÇÕES ESPECÍFICAS DO MODAL AQUAVIÁRIO**: Nº LACRE; Nº CONTAINER.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 38 / 53
 
@@ -1126,12 +1623,59 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.7. Modal Ferroviário (emissão normal)
 
+<!-- figura 65e5cf1d2408 -->
+
+> **[Figura, página 39, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal FERROVIÁRIO, folha principal (retrato)
+>
+> Leiaute com um código de barras, endereço de consulta e protocolo de autorização.
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; NOME; RG; ASSINATURA/CARIMBO; TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA; CT-E: Nº DOCUMENTO, SÉRIE.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **FERROVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso"; "Consulta em http://www.cte.fazenda.gov.br/portal"; "Protocolo de Autorização de Uso".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 12. **OBSERVAÇÕES GERAIS**.
+> 13. **INFORMAÇÕES ESPECÍFICAS DO MODAL FERROVIÁRIO**: TIPO DE TRÁFEGO; FLUXO FERROVIÁRIO; FERROVIA RESPONSÁVEL PELO FATURAMENTO; FERROVIA EMITENTE DO CT-E; VALOR DO FRETE.
+> 14. **INFORMAÇÕES DAS FERROVIAS ENVOLVIDAS** (dois quadros): CNPJ; COD. INTERNO; IE; RAZÃO SOCIAL.
+> 15. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 39 / 53
 
 
 <!-- página 40 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura 47c56614f225 -->
+
+> **[Figura, página 40, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal FERROVIÁRIO, folha adicional
+>
+> Leiaute com um código de barras, endereço de consulta e protocolo de autorização.
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **FERROVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso"; "Consulta em http://www.cte.fazenda.gov.br/portal"; "Protocolo de Autorização de Uso".
+> - **DOCUMENTOS ORIGINÁRIOS**: TP DOC.; CNPJ/CPF EMITENTE; SÉRIE; Nº DOCUMENTO.
+> - **INFORMAÇÕES ESPECÍFICAS DO MODA FERROVIÁRIO (II)** (assim impresso): Nº VAGÃO; TIPO; CAPACIDADE; PESO REAL/TON; PESO B. CALC./TON; NUM. LACRE; IDENTIFICAÇÃO DOS CONTAINERS.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 40 / 53
 
@@ -1142,12 +1686,59 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.8. Modal Ferroviário (emissão em contingência)
 
+<!-- figura b439a4360ee0 -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal FERROVIÁRIO, folha principal (retrato)
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; NOME; RG; ASSINATURA/CARIMBO; TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA; CT-E: Nº DOCUMENTO, SÉRIE.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **FERROVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso para consulta de autenticidade no site www.cte.fazenda.gov.br ou da Sefaz Autorizadora"; segundo código de barras; "Dados do CT-e".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 12. **OBSERVAÇÕES GERAIS**.
+> 13. **INFORMAÇÕES ESPECÍFICAS DO MODAL FERROVIÁRIO**: TIPO DE TRÁFEGO; FLUXO FERROVIÁRIO; FERROVIA RESPONSÁVEL PELO FATURAMENTO; FERROVIA EMITENTE DO CT-E; VALOR DO FRETE.
+> 14. **INFORMAÇÕES DAS FERROVIAS ENVOLVIDAS** (dois quadros): CNPJ; COD. INTERNO; IE; RAZÃO SOCIAL.
+> 15. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 41 / 53
 
 
 <!-- página 42 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura fe36419bc114 -->
+
+> **[Figura, página 42, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal FERROVIÁRIO, folha adicional
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **FERROVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso"; segundo código de barras; "Dados do CT-e".
+> - **DOCUMENTOS ORIGINÁRIOS**: TP DOC.; CNPJ/CPF EMITENTE; SÉRIE; Nº DOCUMENTO.
+> - **INFORMAÇÕES ESPECÍFICAS DO MODA FERROVIÁRIO (II)** (assim impresso): Nº VAGÃO; TIPO; CAPACIDADE; PESO REAL/TON; PESO B. CALC./TON; NUM. LACRE; IDENTIFICAÇÃO DOS CONTAINERS.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 42 / 53
 
@@ -1158,12 +1749,58 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.9. Modal Dutoviário (emissão normal)
 
+<!-- figura ce29ddacb79d -->
+
+> **[Figura, página 43, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal DUTOVIÁRIO, folha principal (retrato)
+>
+> Leiaute com um código de barras, endereço de consulta e protocolo de autorização.
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; NOME; RG; ASSINATURA/CARIMBO; TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA; CT-E: Nº DOCUMENTO, SÉRIE.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **DUTOVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso"; "Consulta em http://www.cte.fazenda.gov.br/portal"; "Protocolo de Autorização de Uso".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 12. **OBSERVAÇÕES GERAIS**.
+> 13. **INFORMAÇÕES ESPECÍFICAS DO MODAL DUTOVIÁRIO**: VALOR UNITÁRIO; VALOR DO FRETE; OUTROS; BASE DE CÁLCULO; ALÍQUOTA; VALOR DO IMPOSTO; VALOR TOTAL DO FRETE; OBSERVAÇÕES; EMITENTE; SÉRIE; NÚMERO.
+> 14. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 43 / 53
 
 
 <!-- página 44 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura 3ef25f396c73 -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal DUTOVIÁRIO, folha adicional
+>
+> Leiaute com um código de barras, endereço de consulta e protocolo de autorização.
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **DUTOVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso"; "Consulta em http://www.cte.fazenda.gov.br/portal"; "Protocolo de Autorização de Uso".
+> - **OBSERVAÇÕES** (coluna larga); ao lado, colunas EMITENTE; SÉRIE; NÚMERO.
+> - Rodapé: USO EXCLUSIVO DO EMISSOR DO CT-E; RESERVADO AO FISCO.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 44 / 53
 
@@ -1174,12 +1811,58 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.10. Modal Dutoviário (emissão em contingência)
 
+<!-- figura 363cda468dcb -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal DUTOVIÁRIO, folha principal (retrato)
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; NOME; RG; ASSINATURA/CARIMBO; TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA; CT-E: Nº DOCUMENTO, SÉRIE.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **DUTOVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso para consulta de autenticidade no site www.cte.fazenda.gov.br ou da Sefaz Autorizadora"; segundo código de barras; "Dados do CT-e".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 12. **OBSERVAÇÕES GERAIS**.
+> 13. **INFORMAÇÕES ESPECÍFICAS DO MODAL DUTOVIÁRIO**: VALOR UNITÁRIO; VALOR DO FRETE; OUTROS; BASE DE CÁLCULO; ALÍQUOTA; VALOR DO IMPOSTO; VALOR TOTAL DO FRETE; OBSERVAÇÕES; EMITENTE; SÉRIE; NÚMERO.
+> 14. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 45 / 53
 
 
 <!-- página 46 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura 3e74c5eea1bf -->
+
+> **[Figura, página 46, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal DUTOVIÁRIO, folha adicional
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **DUTOVIÁRIO**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso"; segundo código de barras; "Dados do CT-e".
+> - **OBSERVAÇÕES** (coluna larga); ao lado, colunas EMITENTE; SÉRIE; NÚMERO.
+> - Rodapé: USO EXCLUSIVO DO EMISSOR DO CT-E; RESERVADO AO FISCO.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 46 / 53
 
@@ -1190,12 +1873,72 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.11. Multimodal (emissão normal)
 
+<!-- figura c899c929bc47 -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal MULTIMODAL, folha principal (retrato)
+>
+> Leiaute com um código de barras, endereço de consulta e protocolo de autorização.
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; NOME; RG; ASSINATURA/CARIMBO; TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA; CT-E: Nº DOCUMENTO, SÉRIE.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **MULTIMODAL**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso"; "Consulta em http://www.cte.fazenda.gov.br/portal"; "Protocolo de Autorização de Uso".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 12. **OBSERVAÇÕES GERAIS**.
+> 13. **INFORMAÇÕES E ESPECIFICAÇÕES DO TRANSPORTE MULTIMODAL DE CARGAS**: Nº DO CERTIFICADO DO OPERADOR DE TRANSPORTE MULTIMODAL; INDICADOR NEGOCIÁVEL (NEGOCIÁVEL / NÃO NEGOCIÁVEL).
+> 14. **INFORMAÇÕES DO SEGURO DO MULTIMODAL**: CNPJ DA SEGURADORA; NOME DA SEGURADORA; NÚMERO DA APÓLICE; NÚMERO DA AVERBAÇÃO.
+> 15. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 47 / 53
 
 
 <!-- página 48 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura 8a55ca131f21 -->
+
+> **[Figura, página 48, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE multimodal, emissão normal, folha de continuação
+>
+> Leiaute em folha A4 retrato, de cima para baixo. A figura não traz medidas. Não há canhoto nesta folha.
+>
+> **1. Cabeçalho**
+>
+> - Coluna esquerda:
+>   - Quadro IDENTIFICAÇÃO DO EMITENTE, com espaço quadrado para o logotipo e, ao lado: NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP
+>   - TIPO DO CT-e
+>   - TIPO DO SERVIÇO
+>   - INDICADOR DO CT-E GLOBALIZADO (caixas SIM e NÃO) e, ao lado, INF. DO CT-E GLOBALIZADO
+>   - CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO
+> - Coluna central:
+>   - Título "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; ao lado, quadro MODAL preenchido com "MULTIMODAL"; ao lado, FL
+>   - MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO
+>   - Código de barras da chave de acesso
+>   - Chave de acesso
+>   - Texto "Consulta em http://www.cte.fazenda.gov.br/portal"
+>   - Protocolo de Autorização de Uso
+> - Coluna direita: QR Code
+>
+> **2. DOCUMENTOS ORIGINÁRIOS** (ocupa o resto da folha; dois conjuntos iguais de colunas, lado a lado, separados por linha vertical)
+>
+> - TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO
 
 Página 48 / 53
 
@@ -1206,12 +1949,58 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5.12. Multimodal (emissão em contingência)
 
+<!-- figura 0e541d40d41b -->
+
+> **[Figura, página 49, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal MULTIMODAL, folha principal (retrato)
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto** (acima da linha de corte): "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"; NOME; RG; ASSINATURA/CARIMBO; TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA; CT-E: Nº DOCUMENTO, SÉRIE.
+> 2. Cabeçalho:
+>    - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **MULTIMODAL**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+>    - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+>    - Ao centro: código de barras; "Chave de acesso para consulta de autenticidade no site www.cte.fazenda.gov.br ou da Sefaz Autorizadora"; segundo código de barras; "Dados do CT-e".
+> 3. INÍCIO DA PRESTAÇÃO; TÉRMINO DA PRESTAÇÃO.
+> 4. Quatro quadros de participantes (dois por linha), todos impressos com o título "REMETENTE:", cada um com: ENDEREÇO; MUNICÍPIO; CEP; CNPJ/CPF; IE; UF; PAÍS; FONE.
+> 5. TOMADOR DO SERVIÇO; MUNICÍPIO; CEP; ENDEREÇO; UF; PAÍS; CNPJ/CPF; IE; FONE.
+> 6. PRODUTO PREDOMINANTE; OUTRAS CARACTERÍSTICAS DA CARGA; VALOR TOTAL DA CARGA.
+> 7. QTD CARGA: PESO BRUTO (KG); PESO BASE CÁLCULO (KG); PESO AFERIDO (KG); CUBAGEM (M³); QUANTIDADE DE VOLUMES (UND).
+> 8. **COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**: quatro colunas NOME / VALOR; VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER.
+> 9. **INFORMAÇÕES RELATIVAS AO IMPOSTO**: CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+> 10. **DOCUMENTOS ORIGINÁRIOS** (duas metades): TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+> 11. **PREVISÃO DO FLUXO DA CARGA**: SIGLA OU CÓDIGO INT. DA FILIAL/PORTO/ESTAÇÃO/AEROPORTO DE ORIGEM; ... DE PASSAGEM; ... DE DESTINO.
+> 12. **OBSERVAÇÕES GERAIS**.
+> 13. **INFORMAÇÕES E ESPECIFICAÇÕES DO TRANSPORTE MULTIMODAL DE CARGAS**: Nº DO CERTIFICADO DO OPERADOR DE TRANSPORTE MULTIMODAL; INDICADOR NEGOCIÁVEL (NEGOCIÁVEL / NÃO NEGOCIÁVEL).
+> 14. **INFORMAÇÕES DO SEGURO DO MULTIMODAL**: CNPJ DA SEGURADORA; NOME DA SEGURADORA; NÚMERO DA APÓLICE; NÚMERO DA AVERBAÇÃO.
+> 15. **USO EXCLUSIVO DO EMISSOR DO CT-E**; **RESERVADO AO FISCO**.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Página 49 / 53
 
 
 <!-- página 50 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura a88c64562d62 -->
+
+> **[Figura, página 50, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE modal MULTIMODAL, folha adicional
+>
+> Leiaute com dois códigos de barras e o campo "Dados do CT-e" (sem protocolo de autorização).
+>
+> - **Cabeçalho**: quadro do logotipo; IDENTIFICAÇÃO DO EMITENTE (NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP); "DACTE - Documento Auxiliar do Conhecimento de Transporte Eletrônico"; MODAL: **MULTIMODAL**; FL; MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO; QR Code à direita.
+> - À esquerda: TIPO DO CT-e; TIPO DO SERVIÇO; INDICADOR DO CT-E GLOBALIZADO (SIM / NÃO); INF. DO CT-E GLOBALIZADO; CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO.
+> - Ao centro: código de barras; "Chave de acesso"; segundo código de barras; "Dados do CT-e".
+> - **DOCUMENTOS ORIGINÁRIOS**, em duas metades lado a lado, cada uma com: TP DOC.; CNPJ/CPF EMITENTE; SÉRIE/Nº DOCUMENTO.
+>
+> A figura não traz medidas nem tamanhos de letra.
 
 Página 50 / 53
 
@@ -1224,6 +2013,75 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 6.1. CT-e OS (emissão normal)
 
+<!-- figura 545d954aa376 -->
+
+> **[Figura, página 51, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE OS (Outros Serviços) do modal rodoviário, emissão normal
+>
+> Leiaute em folha A4 retrato, de cima para baixo. A figura não traz medidas.
+>
+> **1. Canhoto de recebimento** (no alto, separado do resto por linha tracejada)
+>
+> - Faixa de título: "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"
+> - À esquerda, um sobre o outro: NOME; RG
+> - Ao centro: quadro para ASSINATURA/CARIMBO (o rótulo fica embaixo do quadro)
+> - À direita do centro, um sobre o outro: TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA (cada um com duas linhas para preencher)
+> - Na ponta direita, sob o título CT-E: Nº DOCUMENTO; SÉRIE
+>
+> **2. Cabeçalho**
+>
+> - Coluna esquerda:
+>   - Quadro IDENTIFICAÇÃO DO EMITENTE, com espaço quadrado para o logotipo e, ao lado: NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP
+>   - TIPO DO CT-e
+>   - TIPO DO SERVIÇO
+>   - CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO
+> - Coluna central:
+>   - Título "DACTE OS - Documento Auxiliar do Conhecimento de Transporte Eletrônico para Outros Serviços"; ao lado, quadro MODAL preenchido com "RODOVIÁRIO"
+>   - MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO
+>   - Código de barras da chave de acesso
+>   - Chave de acesso
+>   - Texto "Consulta em http://www.cte.fazenda.gov.br/portal"
+>   - Protocolo de Autorização de Uso
+> - Coluna direita: QR Code
+>
+> **3. Percurso**
+>
+> - INÍCIO DA PRESTAÇÃO; PERCURSO DO VEÍCULO; TÉRMINO DA PRESTAÇÃO
+>
+> **4. Tomador do serviço**
+>
+> - TOMADOR DO SERVIÇO; MUNICÍPIO; CEP
+> - ENDEREÇO; UF; PAÍS
+> - CNPJ/CPF; IE; FONE
+>
+> **5. INFORMAÇÕES DA PRESTAÇÃO DO SERVIÇO** (bloco grande)
+>
+> - QUANTIDADE; DESCRIÇÃO DO SERVIÇO PRESTADO
+>
+> **6. COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**
+>
+> - Quatro colunas iguais de NOME e VALOR
+> - À direita, um sobre o outro: VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER
+>
+> **7. INFORMAÇÕES RELATIVAS AO IMPOSTO**
+>
+> - CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+>
+> **8. OBSERVAÇÕES GERAIS** (espaço livre)
+>
+> **9. SEGURO DA VIAGEM**
+>
+> - RESPONSÁVEL; NOME DA SEGURADORA; NÚMERO DA APÓLICE
+>
+> **10. INFORMAÇÕES ESPECÍFICAS DO MODAL RODOVIÁRIO**
+>
+> - TERMO DE AUTORIZAÇÃO DE FRETAMENTO; Nº DE REGISTRO ESTADUAL; PLACA DO VEÍCULO; RENAVAM DO VEÍCULO; CNPJ/CPF
+>
+> **11. Rodapé**
+>
+> - USO EXCLUSIVO DO EMISSOR DO CT-E (à esquerda, maior); RESERVADO AO FISCO (à direita)
+
 Página 51 / 53
 
 
@@ -1232,6 +2090,75 @@ Página 51 / 53
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 6.2. CT-e OS (emissão em contingência)
+
+<!-- figura b29b72cc9b59 -->
+
+> **[Figura, página 52, descrita em texto a partir da imagem]**
+>
+> Modelo: DACTE OS (Outros Serviços) do modal rodoviário, emissão em contingência
+>
+> Leiaute em folha A4 retrato, de cima para baixo. A figura não traz medidas.
+>
+> **1. Canhoto de recebimento** (no alto, separado do resto por linha tracejada)
+>
+> - Faixa de título: "DECLARO QUE RECEBI OS VOLUMES DESTE CONHECIMENTO EM PERFEITO ESTADO PELO QUE DOU POR CUMPRIDO O PRESENTE CONTRATO DE TRANSPORTE"
+> - À esquerda, um sobre o outro: NOME; RG
+> - Ao centro: quadro para ASSINATURA/CARIMBO (o rótulo fica embaixo do quadro)
+> - À direita do centro, um sobre o outro: TÉRMINO DA PRESTAÇÃO - DATA / HORA; INÍCIO DA PRESTAÇÃO - DATA / HORA (cada um com duas linhas para preencher)
+> - Na ponta direita, sob o título CT-E: Nº DOCUMENTO; SÉRIE
+>
+> **2. Cabeçalho**
+>
+> - Coluna esquerda:
+>   - Quadro IDENTIFICAÇÃO DO EMITENTE, com espaço quadrado para o logotipo e, ao lado: NOME OU RAZÃO SOCIAL; CNPJ, IE; ENDEREÇO, BAIRRO, MUNICÍPIO, UF; TELEFONE/FAX E CEP
+>   - TIPO DO CT-e
+>   - TIPO DO SERVIÇO
+>   - CÓD. FISCAL DE OPERAÇÕES E PRESTAÇÕES - NAT. DA OPERAÇÃO
+> - Coluna central:
+>   - Título "DACTE OS - Documento Auxiliar do Conhecimento de Transporte Eletrônico para Outros Serviços"; ao lado, quadro MODAL preenchido com "RODOVIÁRIO"
+>   - MODELO; SÉRIE; NÚMERO; DATA E HORA DE EMISSÃO; INSC. SUFRAMA DESTINATÁRIO
+>   - Código de barras da chave de acesso
+>   - Chave de acesso
+>   - Segundo código de barras (no lugar da frase de consulta)
+>   - Dados do CT-e (no lugar do Protocolo de Autorização de Uso)
+> - Coluna direita: QR Code
+>
+> **3. Percurso**
+>
+> - INÍCIO DA PRESTAÇÃO; PERCURSO DO VEÍCULO; TÉRMINO DA PRESTAÇÃO
+>
+> **4. Tomador do serviço**
+>
+> - TOMADOR DO SERVIÇO; MUNICÍPIO; CEP
+> - ENDEREÇO; UF; PAÍS
+> - CNPJ/CPF; IE; FONE
+>
+> **5. INFORMAÇÕES DA PRESTAÇÃO DO SERVIÇO** (bloco grande)
+>
+> - QUANTIDADE; DESCRIÇÃO DO SERVIÇO PRESTADO
+>
+> **6. COMPONENTES DO VALOR DA PRESTAÇÃO DE SERVIÇO**
+>
+> - Quatro colunas iguais de NOME e VALOR
+> - À direita, um sobre o outro: VALOR TOTAL DA PRESTAÇÃO DO SERVIÇO; VALOR A RECEBER
+>
+> **7. INFORMAÇÕES RELATIVAS AO IMPOSTO**
+>
+> - CLASSIFICAÇÃO TRIBUTÁRIA DO SERVIÇO; BASE DE CÁLCULO; ALÍQUOTA DO ICMS; VALOR DO ICMS; % RED. BC. CALC.
+>
+> **8. OBSERVAÇÕES GERAIS** (espaço livre)
+>
+> **9. SEGURO DA VIAGEM**
+>
+> - RESPONSÁVEL; NOME DA SEGURADORA; NÚMERO DA APÓLICE
+>
+> **10. INFORMAÇÕES ESPECÍFICAS DO MODAL RODOVIÁRIO**
+>
+> - TERMO DE AUTORIZAÇÃO DE FRETAMENTO; Nº DE REGISTRO ESTADUAL; PLACA DO VEÍCULO; RENAVAM DO VEÍCULO; CNPJ/CPF
+>
+> **11. Rodapé**
+>
+> - USO EXCLUSIVO DO EMISSOR DO CT-E (à esquerda, maior); RESERVADO AO FISCO (à direita)
 
 Página 52 / 53
 
@@ -1365,8 +2292,8 @@ Combinação de barras: B = barra preta e S = espaço (barra branca)
 
 | Valor | Caractere de Início (START) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| 105 | B | S | B | S | B | S |
-|  | 2 1 1 2 3 2 |  |  |  |  |  |
+|  | B | S | B | S | B | S |
+| 105 | 2 1 1 2 3 2 |  |  |  |  |  |
 
 | Caractere de Fim (STOP) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |

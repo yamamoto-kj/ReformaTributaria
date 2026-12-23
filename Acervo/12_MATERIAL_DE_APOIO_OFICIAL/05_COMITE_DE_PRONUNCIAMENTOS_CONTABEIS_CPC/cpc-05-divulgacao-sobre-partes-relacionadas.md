@@ -22,55 +22,35 @@ palavras_chave:
 
 # CPC 05 - Divulgação sobre Partes Relacionadas
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 05 (R1) Divulgação sobre Partes Relacionadas Correlação às Normas Internacionais de Contabilidade – IAS 24 (IASB – BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 05 (R1)
+
+Divulgação sobre Partes Relacionadas
+
+Correlação às Normas Internacionais de Contabilidade – IAS 24 (IASB – BV2010)
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 4 |
+| PROPÓSITO DA DIVULGAÇÃO SOBRE PARTES RELACIONADAS | 5 – 8 |
+| DEFINIÇÕES | 9 – 12 |
+| DIVULGAÇÃO | 13 – 27 |
+| Todas as entidades | 13 – 24 |
+| Entidades relacionadas com o Estado | 25 – 27 |
+| DISPOSIÇÕES TRANSITÓRIAS | 28 – 29 |
+| REVOGAÇÃO DE OUTRO PRONUNCIAMENTO | 30 |
+| EXEMPLOS ILUSTRATIVOS |  |
+| NOTA EXPLICATIVA AO PRONUNCIAMENTO |  |
 
-Item
+Objetivo 1. O objetivo deste Pronunciamento Técnico é assegurar que as demonstrações contábeis da entidade contenham as divulgações necessárias para chamar a atenção dos usuários para a possibilidade de o balanço patrimonial e a demonstração do resultado da entidade estarem afetados pela existência de partes relacionadas e por transações e saldos, incluindo compromissos, com referidas partes relacionadas. Alcance
 
-OBJETIVO
-
-ALCANCE
-
-2–4
-
-PROPÓSITO DA DIVULGAÇÃO SOBRE PARTES RELACIONADAS
-
-5–8
-
-DEFINIÇÕES
-
-9 – 12
-
-DIVULGAÇÃO
-
-13 – 27
-
-Todas as entidades
-
-13 – 24
-
-Entidades relacionadas com o Estado
-
-25 – 27
-
-DISPOSIÇÕES TRANSITÓRIAS
-
-28 – 29
-
-REVOGAÇÃO DE OUTRO PRONUNCIAMENTO
-
-30
-
-EXEMPLOS ILUSTRATIVOS NOTA EXPLICATIVA AO PRONUNCIAMENTO
-
-Objetivo 1.
-
-O objetivo deste Pronunciamento Técnico é assegurar que as demonstrações contábeis da entidade contenham as divulgações necessárias para chamar a atenção dos usuários para a possibilidade de o balanço patrimonial e a demonstração do resultado da entidade estarem afetados pela existência de partes relacionadas e por transações e saldos, incluindo compromissos, com referidas partes relacionadas.
-
-Alcance CPC_05(R1)
+CPC_05(R1)
 
 2.
 
@@ -228,6 +208,24 @@ Nos exemplos, as referências a demonstrações contábeis devem ser entendidas 
 
 Isenção parcial das entidades relacionadas com o estado Exemplo 1 – Isenção de divulgação (item 25) EI1. O ente estatal G controla direta ou indiretamente as entidades 1 e 2 e as entidades A, B, C e D. A pessoa X é membro do pessoal chave da administração da entidade 1. Ente Estatal G
 
+<!-- figura 04efd4ce8491 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Diagrama: Exemplo 1 – Isenção de divulgação (item 25), entidades relacionadas com o Estado
+>
+> Organograma de controle, de cima para baixo (cada seta parte de quem controla):
+>
+> - Ente Estatal G
+>   - → Entidade 1
+>     - → Entidade A
+>     - → Entidade B
+>   - → Entidade 2
+>     - → Entidade C
+>     - → Entidade D
+>
+> Ao lado, a Pessoa X está ligada à Entidade 1 por uma linha sem seta: não é controle, é membro do pessoal chave da administração da Entidade 1 (item EI1).
+
 Pessoa X
 
 Entidade 1
@@ -251,6 +249,23 @@ CPC_05(R1)
 ocorreu nenhuma valorização ou desvalorização da área nesse interstício temporal. Ver nota X (às demonstrações contábeis) para divulgação de assistências governamentais, conforme requerido pelo Pronunciamento Técnico CPC 07 - Subvenção e Assistência Governamentais e notas Y e Z (às demonstrações contábeis) para atendimento de outros pronunciamentos técnicos do CPC relevantes. Exemplo de divulgação para transações individualmente significativas realizadas em decorrência do tamanho da transação No exercício encerrado em dezembro de 20X1, o ente estatal G concedeu à entidade A, companhia prestadora de serviços públicos de caráter essencial, da qual o ente estatal G detém indiretamente 75% das ações, um empréstimo equivalente a 50% das suas necessidades de capitalização (funding), a ser pago em prestações trimestrais ao longo dos próximos 5 anos. Os juros cobrados pelo empréstimo foram de 3% a.a., o que é comparável com o custo que a entidade A iria incorrer normalmente em empréstimos bancários2. Ver as notas Y e Z (às demonstrações contábeis) para atendimento de outros pronunciamentos técnicos do CPC relevantes. Exemplo de divulgação de transações coletivamente significativas Nas demonstrações contábeis da entidade A, um exemplo de divulgação para pleno atendimento ao item 26(b)(ii), para transações coletivamente significativas, pode ser: O ente estatal G detém, indiretamente, 75% das ações da entidade A. As transações significativas da entidade A com o ente estatal G e com outras entidades controladas, de modo pleno ou em conjunto, ou que sofram influência significativa do ente estatal G são [grande parte de suas receitas com vendas de produtos ou compras de matérias-primas] ou [cerca de 50% de suas receitas com vendas de produtos e cerca de 35% de suas compras de matérias-primas]. A companhia ainda se beneficia das garantias do ente estatal G em empréstimos bancários obtidos. Ver nota X (às demonstrações contábeis) para divulgação de assistências governamentais, conforme requerido pelo Pronunciamento Técnico CPC 07 - Subvenção e Assistência Governamentais e notas Y e Z (às demonstrações contábeis) para atendimento de outros Pronunciamentos Técnicos do CPC relevantes.
 
 Definição de parte relacionada Exemplo 2 – Coligadas e controladas EI4. A entidade controladora detém o controle das entidades A, B e C e exerce influência significativa sobre as entidades 1 e 2. A controlada C exerce influência significativa sobre a coligada 3.
+
+<!-- figura cd0294531ed5 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Diagrama: Exemplo 2 – Coligadas e controladas (CPC 05)
+>
+> Controladas em retângulos, dentro de um quadro com a Controladora; coligadas em elipses, fora do quadro.
+>
+> - **Controladora**
+>   - → Coligada 1
+>   - → Controlada A
+>   - → Controlada B
+>     - → seta para baixo, que sai da página
+>   - → Coligada 2
+>
+> A figura está cortada no próprio original: passa do fim da página 12. Não aparecem o destino da seta que sai da Controlada B nem o texto da terceira elipse, abaixo da Coligada 2. O item EI4, logo antes da figura, cita também a controlada C e a coligada 3.
 
 Controladora 2
 
@@ -287,6 +302,28 @@ EI17. Para fins das demonstrações contábeis da entidade A, se a pessoa X cont
 CPC_05(R1)
 
 entidade B quando X controlar, de modo pleno ou em conjunto, ou exercer influência significativa sobre a entidade B [item 9(b)(vi)-(a)(i) e item 9(b)(vi)-(a)(ii)]. EI19. Se a pessoa X exercer influência significativa sobre ambas as entidades A e B, as entidades A e B não são consideradas partes relacionadas uma da outra. Exemplo 5 – Membros próximos à família detentora de holding de investimentos EI20. A pessoa X é sócia de Y. A pessoa X tem investimento na entidade A e a pessoa Y tem investimento na entidade B. Pessoa X
+
+<!-- figura be71fcc104b9 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Diagrama: Exemplo 5 – Membros próximos à família detentora de holding de investimentos
+>
+> Quatro caixas em duas colunas:
+>
+> - Pessoa X → Entidade A (seta cheia de X para A: investimento)
+> - Pessoa Y → Entidade B (seta cheia de Y para B: investimento)
+> - Pessoa X ↔ Pessoa Y (seta tracejada nos dois sentidos: a relação entre as duas pessoas, que o item EI20 descreve como "sócia")
+>
+> Não há ligação direta entre a Entidade A e a Entidade B.
+>
+> Diagrama: Exemplo 6 – Entidade que exerça controle compartilhado (venturer)
+>
+> - Entidade A (no alto)
+>   - → Entidade B (controle conjunto, item EI24)
+>   - → Entidade C (influência significativa e controle conjunto, item EI24)
+>
+> As duas setas são cheias e iguais; não há ligação entre B e C.
 
 Pessoa Y
 

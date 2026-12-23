@@ -300,6 +300,38 @@ IV – 4ª via - agente do Fisco autor do procedimento.
 
 ANEXO AO SUBANEXO IV AO ANEXO XV AO REGULAMENTO DO ICMS
 
+<!-- figura 1f0b6cb0d269 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Termo de Transcrição de Débito (MS)
+>
+> Cabeçalho: ESTADO DE MATO GROSSO DO SUL, SECRETARIA DE ESTADO DE FAZENDA; TERMO DE TRANSCRIÇÃO DE DÉBITO, Nº 000000 "D"; 1 Circunscrição Fiscal, Data, Hora.
+>
+> 2 - IDENTIFICAÇÃO DO CONTRIBUINTE: Nome ou Razão Social; Endereço (rua, av., praça, etc.), Número, Complemento; Bairro/Distrito, Município, UF, CEP, Fone; CNPJ/CPF, Cadastro ICMS.
+>
+> 3 - DEMONSTRATIVO DO CRÉDITO TRIBUTÁRIO
+> - I - Cálculo do tributo e atualização monetária: A Refer. mês/ano; B Vencimento dia/mês/ano; C Valor da unidade fiscal; D Tributo original R$; E Valor em unidades fiscais (D : C). Somas - R$ / Unidades Fiscais.
+> - Acréscimos moratórios: "Os acréscimos moratórios de multa e de juros serão calculados pelo órgão preparador no ato da liquidação do crédito tributário."
+> - II - Cálculo da multa de mora e atualização monetária: A Refer. mês/ano; B Vencimento; C Valor da unidade fiscal; D Base para cálculo multa R$; E %; F Multa original R$; G Valor em unidades fiscais (F : C). Somas - R$ / Unidades Fiscais.
+> - III - Informações complementares: "Integram este termo de transcrição de débito, os documentos citados no art. 14, § 3º, inciso(s) ____, Subanexo IV do Anexo XV ao RICMS, relativo(s) ao(s) período(s) de referência elencados no demonstrativo de crédito tributário."
+>
+> 4 - DESCRIÇÃO DA INFRAÇÃO E PENALIDADES: Enquadramento da infração; Enquadramento da penalidade.
+>
+> 5 - CIENTIFICAÇÃO:
+> "I - Fica o contribuinte cientificado de que, nos termos dos arts. 86 e 87, II e § 1º, da Lei nº 1.810/1997;
+> I - Procedi a transcrição dos dados do livro RAICMS e/ou GIA, em face da constatação de falta de recolhimento do ICMS;
+> II - No prazo de vinte dias de ciência.
+> a) Deve ser pago o ICMS e seus acréscimos sob pena de inscrição na dívida ativa;
+> b) Pode ser requerida a revisão do ICMS transcrito, no caso de erro de cálculo ou de apuração comprovada."
+> II - Discriminação do crédito tributário em unidades fiscais: A - Tributo; B - Multas; C - Juros; B - Total.
+>
+> 6 - SUBSCRIÇÃO: "Nos termos da legislação vigente, foi lavrado o presente TTD, que vai assinado pelo agente do Fisco e pelo contribuinte ou preposto ou seu representante legal, ficando em seu poder a 2ª via."
+>
+> 7 - Agente do Fisco, Cargo, Matrícula, Assinatura.
+> 8 - Contribuinte ou preposto ou representante legal, Cargo, Data, Assinatura.
+> 9 - Para uso do órgão preparador: Processo nº, Data, Funcionário encarregado, Matrícula.
+
 Secretaria de Estado de Fazenda
 
 http://www.sefaz.ms.gov.br

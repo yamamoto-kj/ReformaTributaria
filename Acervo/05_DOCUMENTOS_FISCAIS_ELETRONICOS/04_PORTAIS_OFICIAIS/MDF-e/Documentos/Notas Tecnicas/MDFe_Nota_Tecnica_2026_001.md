@@ -1,11 +1,11 @@
 # MDFe_Nota_Tecnica_2026_001
 
-> Conversão automática do PDF original `MDFe_Nota_Tecnica_2026_001.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_Nota_Tecnica_2026_001.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2026.001
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2026.001
 
 Altera Regras de validação do MDFe
 
@@ -31,9 +31,9 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2026.001 v1.00
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 

@@ -1,6 +1,6 @@
 # nt-006-se-cgnfse-leiaute-nfse-via
 
-> Conversão automática do PDF original `nt-006-se-cgnfse-leiaute-nfse-via.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `nt-006-se-cgnfse-leiaute-nfse-via.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -112,7 +112,7 @@ portal da NFS-e (https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica):
 
 LeiautesRN_ADN-SNNFSeVia_V1.00.02- o documento é composto por 4 planilhas: “LeiauteRN_ADN-SNNFSeVia_V1.00.02-”, “Leiaute_NFSeVia-ADN_NFSeVia”, “RN_NFSeVia- ADN_NFSeVia”, “LEIAUTE_EVENTO-ADN_NFS-e_Via” e “RN_EVENTO-ADN_NFS-e_Via”
 
-2. Layouts da NFS-e Via  Para melhor compreensão das informações disponibilizadas nos layouts dispostos
+2. Layouts da NFS-e Via Para melhor compreensão das informações disponibilizadas nos layouts dispostos
 
 neste tópico, segue um breve glossário.
 
@@ -312,7 +312,7 @@ Descrição sucinta do que representa cada campo e como deve ser preenchido.
 | NFSeVia/infNFSeVia/va lores/trib/ | ibscbs | G | - | 0-1 | - | Grupo de informações declaradas pelo emitente referentes ao IBS e à CBS |
 | NFSeVia/infNFSeVia/valor es/trib/ibscbs/ | CST | E | N | 1-1 | 3 | Tabela da Código de Situação Tributária do IBS. Valor Fixo [000] |
 | NFSeVia/infNFSeVia/valor es/trib/ibscbs/ | cClassTrib | E | N | 1-1 | 6 | Tabela de Código de classificação Tributária do IBS. Valor fixo [[000002] |
-| NFSeVia/infNFSeVia/valor es/trib/ibscbs/ | cindOp | E | C | 1-1 | 6 | Tabela de Classificação do indicador da operação (AnexoVII-IndOp IBSCBS). Valor fixo [080101] _ |
+| NFSeVia/infNFSeVia/valor es/trib/ibscbs/ | cindOp | E | C | 1-1 | 6 | Tabela de Classificação do indicador da operação (AnexoVII-IndOp_IBSCBS). Valor fixo [080101] |
 | NFSeVia/infNFSeVia/valor es/trib/ibscbs/ | vBC | E | N | 1-1 | 1-15V2 | Valor da base de cálculo (BC) do IBS/CBS antes das reduções para cálculo do tributo bruto. vBC = vServ - descIncond – vISSQN – vPIS - vCOFINS (2026) ou vBC = vServ - descIncond – vISSQN (2027 até 2032) Utilizada a data de competência. |
 | NFSeVia/infNFSeVia/valor es/trib/ibscbs/ | vLiq | E | N | 1-1 | 1-15V2 | Valor líquido (R$) = Valor do serviço - Desconto condicionado - Desconto incondicionado - Valores, se retidos (ISSQN, PIS, COFINS)** VLiq = vServ – vDescIncond – vDescCond – (vISSQN + vPIS + vCOFINS)** |
 | NFSeVia/infNFSeVia/valor es/trib/ibscbs/ | vTotNF | E | N | 1-1 | 1-15V2 | Valor Total da NF considerando os impostos por fora IBS e CBS. O IBS e a CBS são por fora, por isso seus valores devem ser adicionados ao valor total da NF. vTotNF = VLiq + vCBS + vIBSTot |
@@ -342,8 +342,6 @@ Descrição sucinta do que representa cada campo e como deve ser preenchido.
 |  |  |  | dhReg |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Data/Hora da recepção da NFS-e Via. Data e hora no formato UTC (Universal Coordinated Time): AAAA-MM-DDThh:mm:ssTZD |  |  |
 |  |  |  |  | nReg |  |  |  |  |  |  |  |  |  |  |  |  |  |  | "Número do Registro" da NFS-e Via |  |
 
-nReg     "Número do Registro" da NFS-e Via
-
 11
 
 
@@ -351,7 +349,7 @@ nReg     "Número do Registro" da NFS-e Via
 
 |  | Layout do Evento de cancelamento da NFS-e Via – Versão 1.00 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CAMINHO NO XML | CAMINHO NO XML | CAMPO | ELE | TIPO | OCOR. | TAM. | DESCRIÇÃO | DESCRIÇÃO |  |
+|  | CAMINHO NO XML | CAMPO | ELE | TIPO | OCOR. | TAM. |  | DESCRIÇÃO |  |
 |  |  | evento | Raiz | - | - | - | TAG raiz |  |  |
 | evento/ |  | versao | A | C | 1-1 | 1-4V2 | Versão do leiaute do evento |  |  |
 | evento/ |  | infEvento | G | - | 1-1 | - | c |  |  |
@@ -368,7 +366,7 @@ nReg     "Número do Registro" da NFS-e Via
 | evento/infEvento/ |  | tpAmb | E | N | 1-1 | 1 |  | Tipo de ambiente: |  |
 |  |  |  |  |  |  |  |  | 1 - Produção; |  |
 |  |  |  |  |  |  |  |  | 2 - Homologação; |  |
-| evento/infEvento/ |  | e101101 | CG | - | 1-1 | - | Parte Específica do Registro de Evento Evento Cancelamento de NFS-e | Parte Específica do Registro de Evento |  |
+| evento/infEvento/ |  | e101101 | CG | - | 1-1 | - |  | Parte Específica do Registro de Evento |  |
 |  |  |  |  |  |  |  |  | Evento Cancelamento de NFS-e |  |
 | evento/infEvento/e101 101/ |  | xDesc | E | C | 1-1 | 5-60 | Descrição do evento: "Cancelamento de NFS-e" |  |  |
 | evento/infEvento/e101 101/ |  | cMotivo | E | N | 1-1 | 1 | Código de justificativa de cancelamento: 2 - Serviço não Prestado; |  |  |
@@ -385,14 +383,14 @@ nReg     "Número do Registro" da NFS-e Via
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | evento/infEvento/e105 102/ | xMotivo | E | C | 0-1 | 15-255 |  | Descrição para explicitar o motivo indicado neste |  |
 |  |  |  |  |  |  |  | evento. |  |
-| evento/infEvento/e105 102/ | chSubstituta | E | C | 1-1 | 50 | Chave de Acesso da NFS-e substituta. | Chave de Acesso da NFS-e substituta. |  |
+| evento/infEvento/e105 102/ | chSubstituta | E | C | 1-1 | 50 |  | Chave de Acesso da NFS-e substituta. |  |
 | evento/ | Signature | G | - | 1-1 | - |  | Assinatura do registro segundo o Padrão XML |  |
 |  |  |  |  |  |  |  | Digital Signature. |  |
 |  | dhReg |  |  |  |  |  | Data/Hora da recepção do Evento de NFS-e Via. |  |
 |  |  |  |  |  |  |  | Data e hora no formato UTC (Universal Coordinated |  |
 |  |  |  |  |  |  |  | Time): |  |
 |  |  |  |  |  |  |  | AAAA-MM-DDThh:mm:ssTZD |  |
-|  | nReg |  |  |  |  | "Número do Registro" do Evento da NFS-e Via | "Número do Registro" do Evento da NFS-e Via |  |
+|  | nReg |  |  |  |  |  | "Número do Registro" do Evento da NFS-e Via |  |
 
 3. Contingência para o início da emissão
 

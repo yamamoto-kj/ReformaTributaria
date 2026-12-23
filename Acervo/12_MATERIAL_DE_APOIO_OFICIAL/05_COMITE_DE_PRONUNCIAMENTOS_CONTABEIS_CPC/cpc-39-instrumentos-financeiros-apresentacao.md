@@ -22,151 +22,66 @@ palavras_chave:
 
 # CPC 39 - Instrumentos Financeiros: Apresentação
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 39 Instrumentos Financeiros: Apresentação Correlação às Normas Internacionais de Contabilidade – IAS 32 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 39
+
+Instrumentos Financeiros: Apresentação
+
+Correlação às Normas Internacionais de Contabilidade – IAS 32
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-1–3
-
-ALCANCE
-
-4 – 10
-
-DEFINIÇÕES
-
-11 – 14
-
-APRESENTAÇÃO
-
-15 – 50
-
-Passivo e patrimônio líquido
-
-15 – 27
-
-Instrumentos com opção de venda
-
-16A – 16B
-
-Instrumentos, ou componentes de instrumentos, que impõem à entidade a obrigação de entregar a terceiros uma parte (pro rata) dos ativos líquidos da entidade apenas na liquidação
-
-16C – 16D
-
-Reclassificação de instrumentos com opção de venda e instrumentos que impõem à entidade a obrigação de entregar a terceiros uma parte da divisão pro rata referente aos ativos líquidos da entidade somente na liquidação
-
-16E – 16F
-
-Ausência de obrigação contratual de entregar caixa ou outro ativo financeiro
-
-17 – 20
-
-Liquidação nos instrumentos patrimoniais da entidade
-
-21 – 24
-
-Provisão de liquidação contingente Opção de liquidação Instrumentos financeiros compostos
-
-25 26 – 27 28 – 32
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 3 |
+| ALCANCE | 4 – 10 |
+| DEFINIÇÕES | 11 – 14 |
+| APRESENTAÇÃO | 15 – 50 |
+| Passivo e patrimônio líquido | 15 – 27 |
+| Instrumentos com opção de venda | 16A – 16B |
+| Instrumentos, ou componentes de instrumentos, que impõem à entidade a obrigação de entregar a terceiros uma parte (pro rata) dos ativos líquidos da entidade apenas na liquidação | 16C – 16D |
+| Reclassificação de instrumentos com opção de venda e instrumentos que impõem à entidade a obrigação de entregar a terceiros uma parte da divisão pro rata referente aos ativos líquidos da entidade somente na liquidação | 16E – 16F |
+| Ausência de obrigação contratual de entregar caixa ou outro ativo financeiro | 17 – 20 |
+| Liquidação nos instrumentos patrimoniais da entidade | 21 – 24 |
+| Provisão de liquidação contingente | 25 |
+| Opção de liquidação | 26 – 27 |
+| Instrumentos financeiros compostos | 28 – 32 |
 
 CPC_39_rev 21
 
-Ações em tesouraria
+| Ações em tesouraria | 33 – 34 |
+| --- | --- |
+| Juros, dividendos, perdas e ganhos | 35 – 41 |
+| Compensação de ativo financeiro e passivo financeiro | 42 – 50 |
+| APÊNDICE – GUIA DE APLICAÇÃO | AG1 – AG39 |
+| DEFINIÇÕES | AG3 – AG24 |
+| Ativos financeiros e passivos financeiros | AG3 – AG12 |
+| Instrumentos patrimoniais | AG13 – AG14J |
+| Classe de instrumentos que é subordinada a todas as outras classes | AG14A – AG14D |
+| Fluxo de caixa total esperado atribuível ao instrumento ao longo de seu prazo de duração | AG14E |
+| Transações nas quais o detentor do instrumento não participa como detentor do instrumento patrimonial | AG14F – AG14I |
+| Inexistência de outros instrumentos financeiros ou contratos com fluxos de caixa totais que fixam ou restringem substancialmente o retorno residual para o detentor do instrumento (itens 16B e 16D) | AG14J |
+| Instrumentos financeiros derivativos | AG15 – AG19 |
+| Contratos para comprar ou vender itens não financeiros | AG20 – AG24 |
+| APRESENTAÇÃO | AG25 – AG39 |
+| Passivo e patrimônio líquido | AG25 – AG29A |
+| Ausência de obrigação contratual de entregar caixa ou outro ativo financeiro | AG25 – AG26 |
+| Liquidação em ações da própria entidade | AG27 |
+| Provisão de liquidação contingente | AG28 |
+| Tratamento nas demonstrações contábeis consolidadas | AG29 – AG29A |
+| Instrumentos financeiros compostos | AG30 – AG35 |
+| Ações em tesouraria | AG36 |
+| Juros, dividendos, perdas e ganhos | AG37 |
+| Compensando um ativo e um passivo financeiro | AG38 – AG39 |
 
-33 – 34
+Objetivo 1. (Eliminado).
 
-Juros, dividendos, perdas e ganhos
+2
 
-35 – 41
-
-Compensação de ativo financeiro e passivo financeiro
-
-42 – 50
-
-APÊNDICE – GUIA DE APLICAÇÃO
-
-AG1 – AG39
-
-DEFINIÇÕES
-
-AG3 – AG24
-
-Ativos financeiros e passivos financeiros
-
-AG3 – AG12
-
-Instrumentos patrimoniais
-
-AG13 – AG14J
-
-Classe de instrumentos que é subordinada a todas as outras classes
-
-AG14A – AG14D
-
-Fluxo de caixa total esperado atribuível ao instrumento ao longo de seu prazo de duração
-
-AG14E
-
-Transações nas quais o detentor do instrumento não participa como detentor do instrumento patrimonial
-
-AG14F – AG14I
-
-Inexistência de outros instrumentos financeiros ou contratos com fluxos de caixa totais que fixam ou restringem substancialmente o retorno residual para o detentor do instrumento (itens 16B e 16D)
-
-AG14J
-
-Instrumentos financeiros derivativos
-
-AG15 – AG19
-
-Contratos para comprar ou vender itens não financeiros
-
-AG20 – AG24
-
-APRESENTAÇÃO
-
-AG25 – AG39
-
-Passivo e patrimônio líquido
-
-AG25 – AG29A
-
-Ausência de obrigação contratual de entregar caixa ou outro ativo financeiro
-
-AG25 – AG26
-
-Liquidação em ações da própria entidade
-
-AG27
-
-Provisão de liquidação contingente
-
-AG28
-
-Tratamento nas demonstrações contábeis consolidadas Instrumentos financeiros compostos
-
-AG29 – AG29A AG30 – AG35
-
-Ações em tesouraria
-
-AG36
-
-Juros, dividendos, perdas e ganhos
-
-AG37
-
-Compensando um ativo e um passivo financeiro
-
-AG38 – AG39
-
-Objetivo 1.
-
-(Eliminado). 2 CPC_39_rev 21
+CPC_39_rev 21
 
 2.
 

@@ -39,3 +39,22 @@ Rondônia, 1° de abril de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS
 Governador
 Protocolo 70666850
+
+<!-- figura 9767c54b1baa -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Fluxo: tramitação judicial (estrutura básica e fluxos de tramitação da PGE, núcleo NLMS)
+>
+> 1. Início "Fluxo de tramitação judicial" → CDIST → PGE-NLMS → decisão "Processo novo?".
+> 2. Sim → "Bot: Realização do filtro por palavras-chave" → segue para a distribuição; "Na hipótese de impossibilidade, remeter ao #NLMS para triagem e redistribuição" → distribuição.
+> 3. Não → direto para a "Distribuição ao bot. específico".
+> 4. Da distribuição saem três caminhos:
+>    - #ND#NLMS → Bot. Gabinetes de Massa → Procuradores → ARQ#NLMS.
+>    - #NLMS#RESSARCIMENTO → Bot: Ressarcimento → Procuradores → ARQ#RESSARCIMENTO.
+>    - #NLMS#DMC → Bot: Demandas de Maior Complexidade → Procuradores → ARQ#DMC.
+>
+> Obs> Os gabinetes devem realizar, diariamente, a triagem dos processos e proceder à recusa daqueles que não se enquadrem em sua competência.
+> Os gabinetes poderão utilizar apenas os seguintes fluxos:
+> I – tramitação para o arquivo respectivo, quando concluído o ato correspondente;
+> II – tramitação para o #NLMS, nos casos de erro de competência na triagem inicial, desde que o expediente esteja ativo.

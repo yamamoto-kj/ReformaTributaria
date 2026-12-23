@@ -38,6 +38,14 @@ Ceará” e da LC 214/2025, bem como suas
 principais mudanças para as empresas e 
 administrações tributárias.
 
+<!-- figura e999ac328c0f -->
+
+> **[Figura, página 2, descrita em texto a partir da imagem]**
+>
+> Slide: "Apresentação"
+>
+> "O objetivo desta apresentação é prover uma visão geral do projeto “IBS Ceará” e da LC 214/2025, bem como suas principais mudanças para as empresas e administrações tributárias."
+
 <!-- página 3 -->
 Por que a
 Reforma Tributária 
@@ -67,6 +75,26 @@ relacionadas ao ISS
 BUROCRACIA NORMATIVA DOS 
 IMPOSTOS DE CONSUMO
 
+<!-- figura ba398123c9b2 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Slide: "Peso normativo"
+>
+> | Volume | Comparado com |
+> |---|---|
+> | 535 artigos → | 76 leis federais |
+> | 810 artigos → | IN RFB nº 2121 (PIS / Cofins) |
+> | 27 regulamentos de ICMS X | centenas de artigos |
+
+<!-- figura 186230afb726 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Texto: valor do contencioso tributário
+>
+> **R$ 5,4 Tri** – valor dos processos nos contenciosos tributários (ícone de balança).
+
 <!-- página 6 -->
 BENEFÍCIOS DA REFORMA
  AUMENTO DE 
@@ -75,6 +103,20 @@ BENEFÍCIOS DA REFORMA
 Considerando o PIB atual
 (R$ 11 trilhões), estamos falando de
 R$ 660 Bi/ano, no mínimo!
+
+<!-- figura 059aef5a52f4 -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Slide: "Benefícios da reforma"
+>
+> Três recortes de notícias:
+>
+> - Estadão: "Reforma tributária: mudança nos impostos pode elevar PIB em até 8% em 10 anos, diz estudo". "Efeitos benéficos da eficiência na arrecadação e da redução da burocracia não são imunes, porém, a crises de governabilidade interna e turbulências internacionais, lembra consultoria".
+> - Indústria: "Reforma Tributária vai aumentar o PIB em 20%, projeta consultora". "Painelista de evento realizado pela Fiesp, a consultora (dado de exemplo) crava aumento no PIB do Brasil nos próximos 15 anos".
+> - Valor Investe: "Reforma tributária pode elevar nível do PIB do Brasil em até dois dígitos, estima FMI". "Fundo Monetário Internacional também elevou sua estimativa para o PIB potencial do Brasil de 2% para 2,5%".
+>
+> Destaque: **AUMENTO DE 6 a 20% DO PIB**. "Considerando o PIB atual (R$ 11 trilhões), estamos falando de R$ 660 Bi/ano, no mínimo!"
 
 <!-- página 7 -->
 67% da 
@@ -96,6 +138,31 @@ REDUÇÃO DA DESIGUALDADE
 Receita
 (R$ 50 bi)
 
+<!-- figura ae7bcb5a8d26 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Gráfico: Benefícios da reforma
+>
+> Slide com dois blocos lado a lado e um destaque embaixo.
+>
+> **Crescimento da receita em 78% das UF's\*** (o trecho "78% das UF's\*" está destacado em amarelo). Gráfico de duas barras horizontais, com a parcela de entes que ganham receita:
+>
+> | Ente | Percentual |
+> |---|---|
+> | Municípios | 82% |
+> | Estados | 60% |
+>
+> \* Somadas das receitas do estado e dos municípios.
+>
+> **Redução da desigualdade.** Dois quadros ligados por uma seta, da esquerda para a direita:
+>
+> - "21% da Receita (R$ 50 bi)" (ícone de cifrão com ramificações, como distribuição de dinheiro) → "67% da População dos municípios" (ícone de grupo de pessoas).
+>
+> **Destaque no rodapé (fundo amarelo):** 98% dos favorecidos são estados menos desenvolvidos e municípios mais pobres.
+>
+> Fonte: IPEA, 2023.
+
 <!-- página 8 -->
 BENEFÍCIOS DA REFORMA
 Fonte: Poder 360
@@ -105,6 +172,16 @@ ESTADO e
 de 95% dos 
 MUNICÍPIOS
 Fonte: IPEA, 2023.
+
+<!-- figura 67c641fd5913 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Gráfico: mapa "saldo da receita pós-reforma" por UF
+>
+> Título do slide (cortado): "Benefícios da refo...". Legenda: azul = beneficiados; laranja = prejudicados. Fonte: Poder 360.
+>
+> Leitura do mapa (sem siglas escritas): em laranja (prejudicados) Amazonas, Rondônia, Mato Grosso, Mato Grosso do Sul, São Paulo e Espírito Santo; os demais em azul (beneficiados).
 
 <!-- página 9 -->
 
@@ -227,6 +304,19 @@ municípios;
 ●Participação no Pré-Comitê Gestor do IBS;
 ●Contratação do PROFISCO III;
 ●Campanha de divulgação.
+
+<!-- figura 75e06299366d -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Gráfico: linha do tempo 2024.1 a 2025.2 (recorte)
+>
+> Faixa com quatro semestres. Textos visíveis (os demais estão cortados):
+>
+> - **2024.1:** (acima, cortado) "...FNP e demais Estados."
+> - **2024.2:** "Portaria do Projeto;" e outro item cortado: "Sala IBS[?]".
+> - **2025.1:** "Campanha de divulgação."
+> - **2025.2:** "Participação no Comitê Gestor do IBS;"
 
 <!-- página 19 -->
 O selo é uma homenagem prestada pela  

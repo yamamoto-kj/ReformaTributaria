@@ -23,9 +23,39 @@ data_referencia: "2026-11-23 (data da coleta; o documento não traz data própri
 
 # Publicações: legislações, atas, comunicados, cartilhas, artigos (Portal da Reforma Tributária)
 
+<!-- figura 30a1bec71baf -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: slide "A Proposta Inicial" (PLP 108)
+>
+> **A Proposta Inicial**
+>
+> O Projeto de Lei Complementar 108 propõe criar a Câmara Nacional de Integração do Contencioso do IBS e CBS para resolver divergências interpretativas entre esses tributos gêmeos.
+>
+> - **À Primeira Vista:** Parece uma solução inteligente para harmonizar interpretações
+> - **Na Prática:** Pode se tornar um pesadelo burocrático que compromete a eficiência
+
 Publicações
 
 Portal da Reforma Tributária
+
+<!-- figura 140de1bef632 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: slide "O Problema Fundamental"
+>
+> **O Problema Fundamental**
+>
+> **Ampliação Excessiva de Competências**
+>
+> A proposta permite que qualquer divergência sobre "legislação comum" seja levada diretamente à Câmara Nacional, mesmo entre órgãos de um único contencioso.
+>
+> 1. **Antes:** Câmara Superior do IBS resolvia divergências internas
+> 2. **Agora:** Câmara Nacional resolve até brigas internas
+>
+> > É como criar um tribunal superior para resolver brigas de vizinhos que poderiam ser solucionadas no condomínio.
 
 ### Publicações
 
@@ -132,5 +162,87 @@ Clique aqui
 Baixe a Cartilha
 
 Rolar para cima
+
+<!-- figura 21fde592cea5 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: slide "A Dicotomia Problemática"
+>
+> **A Dicotomia Problemática**
+>
+> O PLP 108 cria distinção artificial entre legislação comum e específica que gerará mais problemas do que soluções.
+>
+> Comparação em duas caixas:
+> - **Para a CBS:** Local da operação é sempre "território nacional" - questão simples
+> - **Para o IBS:** Local da operação define alíquotas e distribuição entre estados e municípios
+>
+> Faz sentido levar divergências sobre esse tema para julgadores federais que não têm interesse prático na discussão?
+
+<!-- figura df389ef405fb -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: slide "Fracionamento Processual"
+>
+> **Fracionamento Processual**
+>
+> **O Caos Anunciado**
+>
+> 1. **Processo Único:** Contribuinte tem divergências sobre legislação comum E específica
+> 2. **Fracionamento:** Parte vai para Câmara Nacional, parte para Câmara Superior específica
+> 3. **Resultado:** Três órgãos decidindo aspectos diferentes do mesmo caso
+>
+> É a receita perfeita para transformar um processo simples em uma maratona burocrática interminável.
+
+<!-- figura fc6dbd7c3096 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: slide "Sobrecarga e Morosidade"
+>
+> **Sobrecarga e Morosidade**
+>
+> Ao drenar competências das Câmaras Superiores específicas, o PLP 108 criará um gargalo na Câmara Nacional.
+>
+> Um ciclo em anel liga três etapas:
+> - **Drenagem:** Competências saem das Câmaras Superiores
+> - **Gargalo:** Câmara Nacional fica sobrecarregada
+> - **Morosidade:** Processos empilhados em órgão misto
+>
+> O resultado será exatamente o oposto do pretendido: mais morosidade, não menos.
+
+<!-- figura 9aa1ddbaba21 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: slide "A Solução Ignorada"
+>
+> **A Solução Ignorada**
+>
+> **Uso Residual da Câmara Nacional**
+>
+> 1. **1º Passo:** Esgotar recursos de uniformização em cada contencioso
+> 2. **2º Passo:** Se ainda houver divergência entre decisões definitivas
+> 3. **3º Passo:** Então acionar a Câmara Nacional
+>
+> Essa abordagem preservaria especialização técnica, evitaria sobrecarga e manteria simplicidade processual.
+
+<!-- figura 56063cf591b7 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: slide "Uma Oportunidade Desperdiçada"
+>
+> **Uma Oportunidade Desperdiçada**
+>
+> A integração dos contenciosos é necessária e bem-vinda. Mas não a qualquer preço.
+>
+> - **O Que Temos:** Engenharia burocrática desnecessariamente complexa
+> - **O Que Precisamos:** Sistema mais simples que facilite a vida das pessoas
+>
+> É hora de repensar a proposta antes que ela se torne lei. O contribuinte brasileiro merece melhor.
+>
+> **Compartilhe este post** para alertar sobre os riscos do PLP 108!
 
 Acessar o conteúdo

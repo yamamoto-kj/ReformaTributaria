@@ -1,11 +1,11 @@
 # NFe_NT_2026.006_v1.01_RTC_VinculacaoPagamento
 
-> Conversão automática do PDF original `NFe_NT_2026.006_v1.01_RTC_VinculacaoPagamento.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NFe_NT_2026.006_v1.01_RTC_VinculacaoPagamento.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Reforma Tributária do Consumo – Vinculação com a Transação de Pagamento do DF-e  Nota Técnica 2026.006 - Versão 1.01
+Reforma Tributária do Consumo – Vinculação com a Transação de Pagamento do DF-e Nota Técnica 2026.006 - Versão 1.01
 
 Outubro de 2026
 
@@ -14,7 +14,7 @@ Outubro de 2026
 
 Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Vinculação com a Transação de Pagamento do DF-e NT 2026.006
 
-Sumário   Histórico de Alterações / Cronograma .................................................................................... 3
+Sumário Histórico de Alterações / Cronograma .................................................................................... 3
 
 1. Introdução ....................................................................................................................... 4
 
@@ -37,13 +37,13 @@ Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Vinculação com a Transação d
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
-| 1.00 |  |  |  |  |  | Criação do grupo YC. Informações da vinculação da transação de |  |  | 05/10/2026 |  |  |  | 03/11/2026 |  |  |  |  |
+| 1.00 |  |  |  |  |  | Criação do grupo YC. Informações da vinculação da transação de |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | pagamento do DF-e (Split Payment) e regras de validação |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | relacionadas. |  |  |  |  |  |  |  |  |  |  |  |
@@ -51,10 +51,10 @@ Produção
 |  |  |  |  |  |  | Pagamento do DF-e (110300). |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | 1.01 |  |  |  | Alteração das datas de implantação em Homologação e Produção |  |  |  | Até 26/10/2026 |  |  |  |  | 16/11/2026 |  |  |
 
-|  | 05/10/2026 |  |
+|  | ~~05/10/2026~~ |  |
 | --- | --- | --- |
 
-|  | 03/11/2026 |  |
+|  | ~~03/11/2026~~ |  |
 | --- | --- | --- |
 
 A implantação do split payment está prevista para ocorrer a partir de 2027. Dessa forma, os
@@ -97,6 +97,7 @@ Técnica 2024.002, conforme legislação tributária estadual.
 
 Página 3 / 10
 
+> **Riscado no original (texto retirado nesta versão):** 05/10/2026 · 03/11/2026
 
 <!-- página 4 -->
 
@@ -163,6 +164,26 @@ Página 4 / 10
 
 Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Vinculação com a Transação de Pagamento do DF-e NT 2026.006
 
+<!-- figura f3e8647930c2 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Fluxo: vinculação do pagamento por boleto ao DF-e (split payment)
+>
+> Participantes: Adquirente, Fornecedor, Arranjo de Pagamento - Boleto, Ambiente DF-e e Plataforma do Governo & Contas CG/RFB.
+>
+> 1. Adquirente → Fornecedor: adquirente realiza compra.
+> 2. Fornecedor → Arranjo de Pagamento - Boleto: fornecedor emite boleto com IBS e CBS, sem chave DF-e.
+> 3. (3*, duas ações com o mesmo número)
+>    - Arranjo de Pagamento - Boleto → Fornecedor: retorna ID do boleto.
+>    - Arranjo de Pagamento - Boleto → Plataforma do Governo & Contas CG/RFB: reporta os boletos emitidos.
+> 4. Fornecedor → Ambiente DF-e: **fornecedor emite DF-e com ID boleto + PSP + CNPJ recebedor** (destacado em amarelo).
+> 5. Adquirente → Arranjo de Pagamento - Boleto: adquirente efetua o pagamento.
+> 6. Arranjo de Pagamento - Boleto → Plataforma do Governo & Contas CG/RFB: reporta os recolhimentos efetuados (boletos liquidados).
+> 7. Arranjo de Pagamento - Boleto → Plataforma do Governo & Contas CG/RFB: repassa IBS e CBS.
+>
+> Entre 4 e 6: Plataforma do Governo & Contas CG/RFB → Arranjo de Pagamento - Boleto: governo envia valores para split superinteligente.
+
 Ex. 2. O fornecedor emite um DF-e. Em seguida, o fornecedor emite QR code Pix dinâmico
 
 para a empresa adquirente, informando valores de IBS e CBS, mas sem a chave do DF-e
@@ -174,6 +195,27 @@ pela LC 227/2026). O vínculo fica inicialmente pendente, em razão da ausência
 e na transação de pagamento. Para finalmente efetivar a vinculação, o fornecedor emite
 
 Evento atrelado ao DF-e, com os dados do Pix dinâmico.
+
+<!-- figura b2863caa5ad2 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Fluxo: vinculação do pagamento por Pix ao DF-e por evento (split payment)
+>
+> Participantes: Adquirente, Fornecedor, Arranjo de Pagamento - Pix, Ambiente DF-e e Plataforma do Governo & Contas CG/RFB.
+>
+> 1. Adquirente → Fornecedor: adquirente realiza compra.
+> 2. Fornecedor → Ambiente DF-e: fornecedor emite DF-e.
+> 3. Fornecedor → Arranjo de Pagamento - Pix: fornecedor emite QR code dinâmico com IBS e CBS, sem chave DF-e.
+> 4. (4*, duas ações com o mesmo número)
+>    - Arranjo de Pagamento - Pix → Fornecedor: retorna txID.
+>    - Arranjo de Pagamento - Pix → Plataforma do Governo & Contas CG/RFB: reporta os QR codes emitidos.
+> 5. Fornecedor → Ambiente DF-e: **fornecedor emite evento com txID + PSP + CNPJ recebedor** (destacado em amarelo).
+> 6. Adquirente → Arranjo de Pagamento - Pix: adquirente efetua o pagamento.
+> 7. Arranjo de Pagamento - Pix → Plataforma do Governo & Contas CG/RFB: reporta os recolhimentos efetuados (QR codes liquidados).
+> 8. Arranjo de Pagamento - Pix → Plataforma do Governo & Contas CG/RFB: repassa IBS e CBS.
+>
+> Entre 5 e 7: Plataforma do Governo & Contas CG/RFB → Arranjo de Pagamento - Pix: governo envia valores para split superinteligente.
 
 Ex. 3. O fornecedor emite um DF-e antes do início da transação financeira. A empresa
 
@@ -192,6 +234,23 @@ A fim de resolver o problema, o fornecedor emite um Evento atrelado ao DF-e com 
 
 da transação financeira.
 
+<!-- figura 2197f19d178b -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Fluxo: vinculação do pagamento por TED ao DF-e por evento, com chave errada (split payment)
+>
+> Participantes: Adquirente, Fornecedor, Arranjo de Pagamento - TED, Ambiente DF-e e Plataforma do Governo & Contas CG/RFB.
+>
+> 1. Adquirente → Fornecedor: adquirente realiza compra.
+> 2. Fornecedor → Ambiente DF-e: fornecedor emite DF-e.
+> 3. Adquirente → Ambiente DF-e: adquirente obtém dados de DF-e.
+> 4. Adquirente → Arranjo de Pagamento - TED: adquirente efetua o pagamento via TED, informando IBS, CBS e DF-e (porém erra no preenchimento da chave DF-e).
+> 5. Arranjo de Pagamento - TED → Fornecedor: retorna ID da transação (NuOP).
+> 6. Arranjo de Pagamento - TED → Plataforma do Governo & Contas CG/RFB: reporta os recolhimentos efetuados.
+> 7. Arranjo de Pagamento - TED → Plataforma do Governo & Contas CG/RFB: repassa IBS e CBS.
+> 8. Fornecedor → Ambiente DF-e: **fornecedor, para viabilizar o vínculo, emite evento com NuOP, PSP e CNPJ recebedor** (destacado em amarelo).
+
 Página 6 / 10
 
 
@@ -203,7 +262,7 @@ NT 2026.006
 
 2. Leiaute da NF-e (Modelo 55 e 65)
 
-YC. Informações da Vinculação com a Transação de Pagamento do DF-e (Split Payment)  Este grupo de informações deverá ser informado sempre que a transação de pagamento for iniciada antes da emissão do DF-e. Exemplos: boleto gerado
+YC. Informações da Vinculação com a Transação de Pagamento do DF-e (Split Payment) Este grupo de informações deverá ser informado sempre que a transação de pagamento for iniciada antes da emissão do DF-e. Exemplos: boleto gerado
 
 antes da emissão do DF-e; QR Code dinâmico Pix gerado antes da emissão do DF-e. Neste caso, o DF-e deverá reportar os dados das transações
 
@@ -239,8 +298,6 @@ Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Vinculação com a Transação d
 | YC05-10 | 55/65 | Se informado grupo de Vinculação com a Transação de Pagamento (grupo: gPgtoVinc): - Para cada ocorrência de pagamento vinculado (grupo: gPgto): - Código do meio de pagamento inválido (tag: tpMeioPgto) Observação: consultar Tabela Nacional de Códigos de Meios de Pagamento (Informe Técnico 2026.001 dos DF-e). | Obrig | 1273 | Rejeição: Meio de pagamento inválido [nPag: 999] |
 | YC06-10 | 55/65 | - CNPJ do recebedor do pagamento inválido (tag: CNPJReceb) | Obrig | 1274 | Rejeição: CNPJ do recebedor do pagamento inválido [nPag: 999] |
 
-999]
-
 Página 8 / 10
 
 
@@ -252,9 +309,9 @@ Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Vinculação com a Transação d
 
 • Função: Este Evento deverá ser gerado pelo emitente do DF-e sempre que se desejar vincular uma ou mais transações financeiras a um documento fiscal previamente autorizado. Obs.: É possível que a transação financeira vinculada esteja em situação iniciada, ainda pendente de pagamento e/ou liquidação (ex. boleto emitido ou QR code Pix gerado). • Autor: Emitente da NFe/NFCe • Modelo: NF-e modelo 55/65 • Código do Tipo de Evento: 110300
 
-4.1.1. Leiaute Mensagem de Entrada Estrutura XML da parte específica do Evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8 do MOC.  Schema XML: envEventoNFe_v9.99.xsd Schema XML - parte específica: e110300_v1.00.xsd
+4.1.1. Leiaute Mensagem de Entrada Estrutura XML da parte específica do Evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8 do MOC. Schema XML: envEventoNFe_v9.99.xsd Schema XML - parte específica: e110300_v1.00.xsd
 
-| # | Campo | Ele | Pai | _ Tipo | Ocor. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P17 | detEvento | G | P06 | - | 1-1 | - | Detalhes do Evento |
 | P18 | versao | A | P17 | N | 1-1 | 2v2 | Versão do leiaute do Evento (P16) |
@@ -286,7 +343,7 @@ Nota Fiscal Eletrônica - NF-e NF-e / NFC-e – Vinculação com a Transação d
 | P26-10 | Código do meio de pagamento inválido (tag: tpMeioPgto) Observação: consultar Tabela Nacional de Códigos de Meios de Pagamento (Informe Técnico 2026.001 dos DF-e). | Obrig | 1273 | Rejeição: Meio de pagamento inválido |
 | P27-10 | CNPJ do recebedor do pagamento inválido (tag: CNPJReceb) | Obrig. | 1274 | Rejeição: CNPJ do recebedor do pagamento inválido |
 
-P27-10 CNPJ do recebedor do pagamento inválido (tag: CNPJReceb) Obrig. 1274 Rejeição: CNPJ do recebedor do pagamento inválido  5. Cancelamento do Evento
+5. Cancelamento do Evento
 
 O cancelamento do Evento de Vinculação da Transação de Pagamento no DF-e será feito por meio do Evento de cancelamento genérico 110001 - Cancelamento de Evento, especificado na NT 2025.002 - RTC.
 

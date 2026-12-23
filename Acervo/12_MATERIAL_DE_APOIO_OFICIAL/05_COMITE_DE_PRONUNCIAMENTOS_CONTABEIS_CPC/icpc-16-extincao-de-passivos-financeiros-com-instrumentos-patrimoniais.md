@@ -22,41 +22,32 @@ palavras_chave:
 
 # ICPC 16 - Extinção de Passivos Financeiros com Instrumentos Patrimoniais
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS INTERPRETAÇÃO TÉCNICA ICPC 16 EXTINÇÃO DE PASSIVOS FINANCEIROS COM INSTRUMENTOS PATRIMONIAIS Correlação às Normas Internacionais de Contabilidade – IFRIC 19 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+INTERPRETAÇÃO TÉCNICA ICPC 16
+
+EXTINÇÃO DE PASSIVOS FINANCEIROS COM INSTRUMENTOS PATRIMONIAIS
+
+Correlação às Normas Internacionais de Contabilidade – IFRIC 19 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Índice
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| ANTECEDENTES | 1 |
+| ALCANCE | 2 – 3 |
+| QUESTÕES | 4 |
+| CONSENSO | 5 – 11 |
+| DATA DE TRANSIÇÃO | 12 – 13 |
 
-Item
+Referências
 
-REFERÊNCIAS ANTECEDENTES
+• CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-
 
-ALCANCE
+Financeiro • CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) • CPC 10 – Pagamento Baseado em Ações • CPC 15 – Combinação de Negócios • CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro • CPC 26 – Apresentação das Demonstrações Contábeis • CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração (Eliminado pela Revisão CPC 12) • CPC 48 – Instrumentos Financeiros (Incluído pela Revisão CPC 12) • CPC 39 – Instrumentos Financeiros: Apresentação • CPC 46 – Mensuração do Valor Justo (Incluído pela Revisão ICPC 01) Antecedentes 1. Um devedor e um credor podem renegociar os termos de um passivo financeiro mediante a emissão de instrumentos patrimoniais próprios do devedor para o credor, tendo como
 
-2–3
-
-QUESTÕES
-
-CONSENSO
-
-5 – 11
-
-DATA DE TRANSIÇÃO
-
-12 – 13
-
-Referências • • • • • • •
-
-CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório ContábilFinanceiro CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) CPC 10 – Pagamento Baseado em Ações CPC 15 – Combinação de Negócios CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro CPC 26 – Apresentação das Demonstrações Contábeis CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração (Eliminado pela Revisão CPC 12)
-
-• • •
-
-CPC 48 – Instrumentos Financeiros (Incluído pela Revisão CPC 12) CPC 39 – Instrumentos Financeiros: Apresentação CPC 46 – Mensuração do Valor Justo (Incluído pela Revisão ICPC 01)
-
-Antecedentes 1.
-
-Um devedor e um credor podem renegociar os termos de um passivo financeiro mediante a emissão de instrumentos patrimoniais próprios do devedor para o credor, tendo como ICPC_16_rev 14
+ICPC_16_rev 14
 
 resultado a extinção parcial ou total desse passivo. Essas operações são muitas vezes denominadas “debt for equity swaps”. Alcance 2.
 

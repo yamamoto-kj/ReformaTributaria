@@ -1,6 +1,6 @@
 # nt-008-se-cgnfse-danfse-20260714-v1-02
 
-> Conversão automática do PDF original `nt-008-se-cgnfse-danfse-20260714-v1-02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `nt-008-se-cgnfse-danfse-20260714-v1-02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -18,7 +18,7 @@ Eletrônica de Padrão Nacional (SE/CGNFS-e)
 
 <!-- página 2 -->
 
-Lista de Abreviaturas e Siglas  API – Application Programming Interface (Interface de Programação de Aplicações)
+Lista de Abreviaturas e Siglas API – Application Programming Interface (Interface de Programação de Aplicações)
 
 ATM – Administração Tributária Municipal
 
@@ -79,7 +79,7 @@ HISTÓRICO DE VERSÕES .........................................................
 
 Resumo do Documento ............................................................................................................................... 5
 
-1. Introdução ............................................................................................................................................ 6 2. DANFSe  ................................................................................................................................................ 6 2.1. Campos do DANFSe ...................................................................................................................... 7
+1. Introdução ............................................................................................................................................ 6 2. DANFSe ................................................................................................................................................ 6 2.1. Campos do DANFSe ...................................................................................................................... 7
 
 2.1.1 Chave de Acesso ......................................................................................................... 7
 
@@ -629,7 +629,7 @@ OPERAÇÃO NÃO IDENTIFICADO NA NFS-e", "DESTINATÁRIO DA
 
 OPERAÇÃO NÃO IDENTIFICADO NA NFS-e", "INTERMEDIÁRIO DA
 
-OPERAÇÃO NÃO IDENTIFICADO NA NFS-e" e/ou  “TRIBUTAÇÃO
+OPERAÇÃO NÃO IDENTIFICADO NA NFS-e" e/ou “TRIBUTAÇÃO
 
 MUNICIPAL (ISSQN) - OPERAÇÃO NÃO SUJEITA AO ISSQN”, respectivamente,
 
@@ -765,6 +765,22 @@ nove (9) pontos, fonte Arial e em vermelho sólido (M100/Y100), abaixo do títul
 
 Auxiliar da NFS-e”, conforme modelo abaixo:
 
+<!-- figura 14dabbeab86d -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.0, cabeçalho (sem validade jurídica)
+>
+> Topo, três colunas: logotipo NFSe; "DANFSe v2.0" / "Documento Auxiliar da NFS-e" / **"NFS-e SEM VALIDADE JURÍDICA"** (vermelho); "Município: Cccc Cccc cc Cccccccccc Ccccccccc - CC", "Ambiente Gerador:", "Tipo de Ambiente:".
+>
+> Campos:
+> 1. `CHAVE DE ACESSO DA NFS-E`
+> 2. `NÚMERO DA NFS-E` \| `COMPETÊNCIA DA NFS-E` \| `DATA E HORA DA EMISSÃO DA NFS-E`
+> 3. `NÚMERO DA DPS` \| `SÉRIE DA DPS` \| `DATA E HORA DA EMISSÃO DA DPS`
+> 4. `EMITENTE DA NFS-e` \| `SITUAÇÃO DA NFS-e` \| `FINALIDADE`
+>
+> À direita, QR Code (exemplo) e "A autenticidade desta NFS-e pode ser verificada pela leitura deste código QR ou pela consulta da chave de acesso no portal nacional da NFS-e".
+
 2.4.4 Conteúdo dos Campos dos Demais Blocos
 
 O conteúdo dos campos dos demais blocos do DANFSe deverá observar:
@@ -786,9 +802,9 @@ Esta seção apresenta a sugestão de tamanho e posição de cada campo. Todas a
 
 centímetros:
 
-| NOME |  |  |  |  | Caminho no XML |  |  | Campo |  |  | Tamanhos Mínimos |  |  |  |  |  |  | Posição c/ relação à |  |  |  |  | Outros Campos / Observações |  |  | Tam. do Campo |  |
+| NOME |  |  |  |  | Caminho no XML |  |  | Campo |  |  | Tamanhos Mínimos |  |  |  |  |  |  | Posição c/ |  |  |  |  | Outros Campos / Observações |  |  | Tam. do Campo |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BLOCO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | margem |  |  |  |  |  |  |  |  |  |
+| BLOCO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | relação à margem |  |  |  |  |  |  |  |  |  |
 |  |  |  | CAMPO |  |  |  |  |  |  |  |  | Alt. |  |  | Larg. |  |  | Esq. |  |  | Sup. |  |  |  |  |  |  |
 |  | CABEÇALHO |  |  |  |  |  |  |  |  |  |  | 1,16 |  |  | 20,40 |  |  | 0,30 |  |  | 0,30 |  |  |  |  |  |  |
 | LOGOMARCA DA NFSe |  |  |  |  |  |  |  |  |  |  | 0,85 |  |  | 4,00 |  |  | 0,49 |  |  | 0,44 |  |  |  |  |  |  |  |
@@ -1010,13 +1026,11 @@ centímetros:
 
 <!-- página 21 -->
 
-IDENTIFICAÇÃO E ASSINATURA   0,67 5,09 5,41 28,10
+IDENTIFICAÇÃO E ASSINATURA 0,67 5,09 5,41 28,10
 
 | Nº NFS-E / CHAVE NFS-E | NFSe/infNFSe/ |  | nNFSe + |  | 0,67 | 10,19 | 10,51 | 28,10 | Informar o id da NFS-e sem o prefixo "NFS". Ex.: nnn / nnn | 66 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | id |  |  |  |  |  |  |  |
-
-prefixo "NFS". Ex.: nnn / nnn 66
 
 Notas:
 
@@ -1107,9 +1121,48 @@ R$ ou %";
 
 Nota 2:
 
+<!-- figura 23d467e24be7 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Tela: trecho do DANFSe com os quadros de tomador, destinatário e intermediário reduzidos a uma linha
+>
+> Mostra como fica o documento quando essas três partes não são identificadas na NFS-e: cada quadro some e vira uma linha só, centralizada.
+>
+> | Quadro | Linha | Campos, da esquerda para a direita |
+> |---|---|---|
+> | **PRESTADOR / FORNECEDOR** (título em fundo cinza) | 1 | CNPJ / CPF / NIF; Indicador Municipal; Telefone |
+> | | 2 | Nome / Nome Empresarial; Município / Sigla UF; Código IBGE / CEP |
+> | | 3 | *Endereço; E-mail |
+> | | 4 | Simples Nacional na Data de Competência; Regime de Apuração Tributária pelo SN; (vazio) |
+> | Tomador | única | "TOMADOR/ADQUIRENTE DA OPERAÇÃO NÃO IDENTIFICADO NA NFS-e" |
+> | Destinatário | única | "DESTINATÁRIO DA OPERAÇÃO NÃO IDENTIFICADO NA NFS-e" |
+> | Intermediário | única | "INTERMEDIÁRO DA OPERAÇÃO NÃO IDENTIFICADO NA NFS-e" (assim no original) |
+> | **SERVIÇO PRESTADO** (título em fundo cinza) | 1 | Código de Tributação Nacional / Municipal; Código da NBS; Local da Prestação / Sigla UF / País |
+
 Nota 3:
 
+<!-- figura 78cdd98a7c67 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.0, destinatário igual ao tomador
+>
+> `TOMADOR / ADQUIRENTE`: `CNPJ / CPF / NIF` \| `Indicador Municipal` \| `Telefone`; `Nome / Nome Empresarial` \| `Município / Sigla UF` \| `Código IBGE / CEP`; `*Endereço` \| `E-mail`.
+>
+> Faixa de uma linha centralizada: "O DESTINATÁRIO É O PRÓPRIO TOMADOR/ADQUIRENTE DA OPERAÇÃO".
+
 Nota 4:
+
+<!-- figura 24bd21f58fe7 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.0, operação não sujeita ao ISSQN
+>
+> - `Descrição do Serviço` (área grande em branco).
+> - Faixa centralizada: "TRIBUTAÇÃO MUNICIPAL (ISSQN) - OPERAÇÃO NÃO SUJEITA AO ISSQN".
+> - `TRIBUTAÇÃO FEDERAL (EXCETO CBS)`: `IRRF` R$ \| `Contribuição Previdenciária - Retida` R$ \| `Contribuições Sociais – Retidas` R$.
 
 22
 
@@ -1126,6 +1179,20 @@ A marca d’água será disposta na diagonal, impressa em formato normal, com ta
 
 mínimo de cinquenta (50) pontos, fonte Arial e em cinza (K35), conforme modelo abaixo:
 
+<!-- figura 858bc42740d5 -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.0 com marca-d'água CANCELADA
+>
+> Trecho com "CANCELADA" em marca-d'água diagonal.
+>
+> - `DESTINATÁRIO DA OPERAÇÃO`: `CNPJ / CPF / NIF`, `Telefone`; `Nome / Nome Empresarial`, `Município / Sigla UF`, `Código IBGE / CEP`; `*Endereço`, `E-mail`.
+> - `INTERMEDIÁRIO DA OPERAÇÃO`: `CNPJ / CPF / NIF`, `Indicador Municipal`, `Telefone`; `Nome / Nome Empresarial`, `Município / Sigla UF`, `Código IBGE / CEP`; `*Endereço`, `E-mail`.
+> - `SERVIÇO PRESTADO`: `Código de Tributação Nacional / Municipal`, `Código da NBS`, `Local da Prestação / Sigla UF / País`; em cinza: "Descrição do Código de Tributação Nacional / Municipal: SE xTribMun <> '' ENTAO Descrição Municipal SENAO Descrição Nacional"; `Descrição do Serviço`.
+> - `TRIBUTAÇÃO MUNICIPAL (ISSQN)`: `Tipo de Tributação do ISSQN`, `Município / Sigla UF / País de Incidência do ISSQN`; `** Regime Especial de Tributação do ISSQN`, `Tipo de Imunidade do ISSQN`, `Suspenção da Exigibilidade do ISSQN`, `Número Processo Suspensão`; `** Benefício Municipal`, `Cálculo do BM`, `Total Deduções/Reduções`, `Desconto Incondicionado`; `BC ISSQN` R$, `Alíquota Aplicada` %, `Retenção do ISSQN`, `ISSQN Apurado` R$.
+> - `TRIBUTAÇÃO FEDERAL (EXCETO CBS)`: `IRRF` R$, `Contribuição Previdenciária - Retida` R$, `Contribuições Sociais – Retidas` R$; `*** PIS - Débito Apuração Própria` R$, `COFINS - Débito Apuração Própria` R$, `Descrição Contrib. Sociais – Retidas`.
+
 2.5.2 Substituição da NFS-e
 
 Quando da substituição da NFS-e, deverá constar no DANFSe marca d’água com a
@@ -1135,6 +1202,20 @@ descrição “SUBSTITUÍDA”.
 A marca d’água será disposta na diagonal, impressa em formato normal, com tamanho
 
 mínimo de cinquenta (50) pontos, fonte Arial e em cinza (K35), conforme modelo abaixo:
+
+<!-- figura 95bbff71771c -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.0 com marca-d'água SUBSTITUÍDA
+>
+> Mesmo trecho com "SUBSTITUÍDA" em marca-d'água diagonal.
+>
+> - `DESTINATÁRIO DA OPERAÇÃO`: `CNPJ / CPF / NIF`, `Telefone`; `Nome / Nome Empresarial`, `Município / Sigla UF`, `Código IBGE / CEP`; `*Endereço`, `E-mail`.
+> - `INTERMEDIÁRIO DA OPERAÇÃO`: `CNPJ / CPF / NIF`, `Indicador Municipal`, `Telefone`; `Nome / Nome Empresarial`, `Município / Sigla UF`, `Código IBGE / CEP`; `*Endereço`, `E-mail`.
+> - `SERVIÇO PRESTADO`: `Código de Tributação Nacional / Municipal`, `Código da NBS`, `Local da Prestação / Sigla UF / País`; em cinza: "Descrição do Código de Tributação Nacional / Municipal: SE xTribMun <> '' ENTAO Descrição Municipal SENAO Descrição Nacional"; `Descrição do Serviço`.
+> - `TRIBUTAÇÃO MUNICIPAL (ISSQN)`: `Tipo de Tributação do ISSQN`, `Município / Sigla UF / País de Incidência do ISSQN`; `** Regime Especial de Tributação do ISSQN`, `Tipo de Imunidade do ISSQN`, `Suspenção da Exigibilidade do ISSQN`, `Número Processo Suspensão`; `** Benefício Municipal`, `Cálculo do BM`, `Total Deduções/Reduções`, `Desconto Incondicionado`; `BC ISSQN` R$, `Alíquota Aplicada` %, `Retenção do ISSQN`, `ISSQN Apurado` R$.
+> - `TRIBUTAÇÃO FEDERAL (EXCETO CBS)`: `IRRF` R$, `Contribuição Previdenciária - Retida` R$, `Contribuições Sociais – Retidas` R$; `*** PIS - Débito Apuração Própria` R$, `COFINS - Débito Apuração Própria` R$, `Descrição Contrib. Sociais – Retidas`.
 
 23
 
@@ -1161,6 +1242,58 @@ Eletrônica de Padrão Nacional (SE/CGNFS-e)
 <!-- página 25 -->
 
 Anexo I – Modelo de DANFSe
+
+<!-- figura 0528b527c4ef -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.0 completo (leiaute em branco)
+>
+> Página em retrato com moldura, grade de quatro colunas.
+>
+> **Cabeçalho:** logotipo NFSe \| "DANFSe v2.0 / Documento Auxiliar da NFS-e" \| "Município: Cccc Cccc cc Cccccccccc Ccccccccc - CC", "Ambiente Gerador:", "Tipo de Ambiente:".
+>
+> **Identificação** (QR Code à direita com "A autenticidade desta NFS-e pode ser verificada pela leitura deste código QR ou pela consulta da chave de acesso no portal nacional da NFS-e"):
+> - CHAVE DE ACESSO DA NFS-E
+> - NÚMERO DA NFS-E \| COMPETÊNCIA DA NFS-E \| DATA E HORA DA EMISSÃO DA NFS-E
+> - NÚMERO DA DPS \| SÉRIE DA DPS \| DATA E HORA DA EMISSÃO DA DPS
+> - EMITENTE DA NFS-e \| SITUAÇÃO DA NFS-e \| FINALIDADE
+>
+> **PRESTADOR / FORNECEDOR:** CNPJ / CPF / NIF \| Indicador Municipal (Inscrição) \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail; Simples Nacional na Data de Competência \| Regime de Apuração Tributária pelo SN.
+>
+> **TOMADOR / ADQUIRENTE:** CNPJ / CPF / NIF \| Indicador Municipal (Inscrição) \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail.
+>
+> **DESTINATÁRIO DA OPERAÇÃO:** CNPJ / CPF / NIF \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail.
+>
+> **INTERMEDIÁRIO DA OPERAÇÃO:** CNPJ / CPF / NIF \| Indicador Municipal (Inscrição) \| Telefone; Nome / Nome Empresarial \| Município / Sigla UF \| Código IBGE / CEP; *Endereço \| E-mail.
+>
+> **SERVIÇO PRESTADO:** Código de Tributação Nacional / Municipal \| Código da NBS \| Local da Prestação / Sigla UF / País; em cinza: "Descrição do Código de Tributação Nacional / Municipal: SE xTribMun <> "" ENTAO Descrição Municipal SENAO Descrição Nacional"; Descrição do Serviço (área grande).
+>
+> **TRIBUTAÇÃO MUNICIPAL (ISSQN):**
+> - Tipo de Tributação do ISSQN \| Município / Sigla UF / País de Incidência do ISSQN
+> - ** Regime Especial de Tributação do ISSQN \| Tipo de Imunidade do ISSQN \| Suspenção da Exigibilidade do ISSQN \| Número Processo Suspensão
+> - ** Benefício Municipal \| Cálculo do BM \| Total Deduções/Reduções \| Desconto Incondicionado
+> - BC ISSQN R$ \| Alíquota Aplicada % \| Retenção do ISSQN \| ISSQN Apurado R$
+>
+> **TRIBUTAÇÃO FEDERAL (EXCETO CBS):** IRRF R$ \| Contribuição Previdenciária - Retida R$ \| Contribuições Sociais – Retidas R$; *** PIS - Débito Apuração Própria R$ \| COFINS - Débito Apuração Própria R$ \| Descrição Contrib. Sociais – Retidas.
+>
+> **TRIBUTAÇÃO IBS / CBS:**
+> - CST / cClassTrib \| Indicador de Operação / Código IBGE Incidência / Município Incidência / Sigla UF
+> - Exclusões e Reduções da Base de Cálculo R$ \| Base de Cálculo Após Exclusões e Reduções R$ \| Red. Alíquota IBS / Red. Alíquota CBS (% / % / %) \| Alíquota – IBS UF / IBS Mun (% / %)
+> - Alíq. Efetiva Municipal – IBS % \| Valor Apurado Municipal – IBS R$ \| Alíq. Efetiva Estadual – IBS % \| Valor Apurado Estadual – IBS R$
+> - Valor Total Apurado – IBS R$ \| Alíquota - CBS % \| Alíquota Efetiva – CBS % \| Valor Total Apurado – CBS R$
+>
+> **VALOR TOTAL DA NFS-E:** VALOR DA OPERAÇÃO / SERVIÇO R$ \| Desconto Incondicionado R$ \| Desconto Condicionado R$; Total das Retenções (ISSQN / Federais) R$ \| VALOR LÍQUIDO DA NFS-e R$ \| Total do IBS/CBS R$ \| VALOR LÍQUIDO DA NFS-e + IBS/CBS R$.
+>
+> **INFORMAÇÕES COMPLEMENTARES:**
+> - Imóvel (Dados do bloco do Imóvel);
+> - Obra (Dados do bloco Obra);
+> - Evento (Dados do bloco do Evento);
+> - infoCompl (Dados do bloco InfoCompl);
+> - Informações específicas para dados adicionais do município quando emitido pelo município com base em leiaute próprio;
+> - Totais Aproximados dos Tributos cfe. Lei nº12.741/2012: Federais: R$ ou %; Estaduais: R$ ou %; Municipais: R$ ou %;
+>
+> **Rodapé** (três células): **** DATA CIENTIFICAÇÃO: \| IDENTIFICAÇÃO E ASSINATURA \| Nº NFS-e / CHAVE NFS-e (só "n").
 
 OBS: Não imprimir os asteriscos. Eles são somente indicadores das notas abaixo.
 

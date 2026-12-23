@@ -24,47 +24,96 @@ palavras_chave:
 
 # Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 04, de 2022-08-18 (RN)
 
-ANEXO 004 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022 REDUÇÃO DE BASE DE CÁLCULO Atualizado até o Decreto nº 35.865, de 02/09/2026
+ANEXO 004 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022
 
-ÍNDICE Artigo
+REDUÇÃO DE BASE DE CÁLCULO
 
-CAPÍTULO I 1º
+Atualizado até o Decreto nº 35.865, de 02/09/2026
 
-CAPÍTULO II 2º
+Í N D I C E
 
-CAPÍTULO III 3º
+| Artigo | Assunto |  |  |
+| --- | --- | --- | --- |
+| CAPÍTULO I |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS |  |
+|  |  | DA CESTA BÁSICA |  |
+| 1º |  | Revogado pelo Dec. 32.542/2023 |  |
+| CAPÍTULO II |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS |  |
+|  |  | DE ORIGEM ANIMAL |  |
+| 2º |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS |  |
+|  |  | DE ORIGEM ANIMAL |  |
+| CAPÍTULO III |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM |  |
+|  |  | PRODUTOS DESTINADOS A PRESERVAÇÃO AMBIENTAL |  |
+| 3º |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM |  |
+|  |  | PRODUTOS DESTINADOS A PRESERVAÇÃO AMBIENTAL |  |
+| CAPÍTULO IV |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM BENS E |  |
+|  |  | MERCADORIAS VINCULADAS A TRATAMENTOS TRIBUTÁRIOS |  |
+|  |  | INSTITUÍDOS EM LEGISLAÇÃO FEDERAL |  |
+| 4º |  | Da Redução de Base de Cálculo em Operações Vinculadas ao Regime Aduaneiro |  |
+|  |  | Especial de Exportação e de Importação de Bens Destinados às Atividades de |  |
+|  |  | Pesquisa e de Lavra das Jazidas de Petróleo e de Gás – REPETRO |  |
+| 4º-A |  | Da Redução de Base de Cálculo nas Operações de Importação Realizadas por |  |
+|  |  | Remessas Postais ou Expressas (Conv. ICMS 81/23) |  |
+| 5º |  | Das Operações com Bens ou Mercadorias Destinadas às Atividades de Pesquisa, |  |
+|  |  | Exploração e Produção de Petróleo e Gás Natural Conforme Conv. ICMS 03/18 |  |
+| 9º |  | Da Redução de Base de Cálculo em Operações Vinculadas ao Programa BEFIEX |  |
+| 10 |  | Da Redução de Base de Cálculo em Operações Importação Amparadas pelo Regime |  |
+|  |  | Especial Aduaneiro de Admissão Temporária |  |
+| CAPÍTULO V |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM VEÍCULOS |  |
+|  |  | AUTOMOTORES RODOVIÁRIOS E COM MÁQUINAS, APARELHOS, |  |
+|  |  | EQUIPAMENTOS E IMPLEMENTOS AGRÍCOLAS OU INDUSTRIAIS |  |
+| 11 |  | Da Redução de Base de Cálculo nas Operações com Veículos Automotores |  |
+|  |  | Rodoviários |  |
+| 12 |  | Da Redução de Base de Cálculo em Operações com Máquinas, Aparelhos, |  |
+|  |  | Equipamentos Agrícolas ou Industriais |  |
+| 13 |  | Da Redução de Base de Cálculo em Operações com Veículos Automotores |  |
+|  |  | Rodoviários, Máquinas, Aparelhos, Equipamentos Agrícolas ou Industriais |  |
+| 14 |  | Da Redução de Base de Cálculo em Operações com Veículos Automotores, |  |
+|  |  | Inclusive Tratores e com Outros Equipamentos, quando Destinados ao Exército |  |
+|  |  | Brasileiro |  |
+| CAPÍTULO VI |  | DA REDUÇÃO DE BASE DE CÁLCULO EM OPERAÇÕES COM |  |
+|  |  | AERONAVES, PEÇAS, ACESSÓRIOS E OUTRAS MERCADORIAS QUE |  |
+|  |  | ESPECIFICA |  |
+| 15 |  | DA REDUÇÃO DE BASE DE CÁLCULO EM OPERAÇÕES COM |  |
+|  |  | AERONAVES, PEÇAS, ACESSÓRIOS E OUTRAS MERCADORIAS QUE |  |
 
-CAPÍTULO IV
-
-4º 4º-A 5º 9º 10
-
-CAPÍTULO V 11 12 13 14
-
-CAPÍTULO VI 15
-
-Assunto DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS DA CESTA BÁSICA Revogado pelo Dec. 32.542/2023 DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS DE ORIGEM ANIMAL DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS DE ORIGEM ANIMAL DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS DESTINADOS A PRESERVAÇÃO AMBIENTAL DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS DESTINADOS A PRESERVAÇÃO AMBIENTAL DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM BENS E MERCADORIAS VINCULADAS A TRATAMENTOS TRIBUTÁRIOS INSTITUÍDOS EM LEGISLAÇÃO FEDERAL Da Redução de Base de Cálculo em Operações Vinculadas ao Regime Aduaneiro Especial de Exportação e de Importação de Bens Destinados às Atividades de Pesquisa e de Lavra das Jazidas de Petróleo e de Gás – REPETRO Da Redução de Base de Cálculo nas Operações de Importação Realizadas por Remessas Postais ou Expressas (Conv. ICMS 81/23) Das Operações com Bens ou Mercadorias Destinadas às Atividades de Pesquisa, Exploração e Produção de Petróleo e Gás Natural Conforme Conv. ICMS 03/18 Da Redução de Base de Cálculo em Operações Vinculadas ao Programa BEFIEX Da Redução de Base de Cálculo em Operações Importação Amparadas pelo Regime Especial Aduaneiro de Admissão Temporária DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM VEÍCULOS AUTOMOTORES RODOVIÁRIOS E COM MÁQUINAS, APARELHOS, EQUIPAMENTOS E IMPLEMENTOS AGRÍCOLAS OU INDUSTRIAIS Da Redução de Base de Cálculo nas Operações com Veículos Automotores Rodoviários Da Redução de Base de Cálculo em Operações com Máquinas, Aparelhos, Equipamentos Agrícolas ou Industriais Da Redução de Base de Cálculo em Operações com Veículos Automotores Rodoviários, Máquinas, Aparelhos, Equipamentos Agrícolas ou Industriais Da Redução de Base de Cálculo em Operações com Veículos Automotores, Inclusive Tratores e com Outros Equipamentos, quando Destinados ao Exército Brasileiro DA REDUÇÃO DE BASE DE CÁLCULO EM OPERAÇÕES COM AERONAVES, PEÇAS, ACESSÓRIOS E OUTRAS MERCADORIAS QUE ESPECIFICA DA REDUÇÃO DE BASE DE CÁLCULO EM OPERAÇÕES COM AERONAVES, PEÇAS, ACESSÓRIOS E OUTRAS MERCADORIAS QUE
-
-CAPÍTULO VII 16
-
-CAPÍTULO VIII 19 22 23 25 28 29 30
-
-34-A
-
-CAPÍTULO IX
-
-CAPÍTULO X
-
-CAPÍTULO XI
-
-CAPÍTULO XII
-
-ESPECIFICA DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM INSUMOS AGROPECUÁRIOS EM GERAL DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM INSUMOS AGROPECUÁRIOS EM GERAL DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM OUTRAS MERCADORIAS Da Redução de Base de Cálculo nas Operações com Combustíveis Da Redução de Base de Cálculo nas Operações com Materiais de Construção Da Redução de Base de Cálculo em Operações com Pneumáticos Da Redução de Base de Cálculo na Desincorporação de Bens do Ativo e na Comercialização de Mercadorias Usadas Da Redução de Base de Cálculo na Importação de Embalagens Da Redução de Base de Cálculo com Produtos Regionais Da Redução de Base de Cálculo com Sal Marinho (Revogada pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025) Da Redução de Base de Cálculo nas Prestações de Serviço de Transporte de Sal Marinho (Conv. 103/19) (Incluída pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025) DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES DE IMPORTAÇÕES DO PARAGUAI EFETUADAS POR CONTRIBUINTE OPTANTE PELO SIMPLES NACIONAL DA REDUÇÃO DE BASE DE CÁLCULO NAS PRESTAÇÕES DE SERVIÇO DE TRANSPORTE DA REDUÇÃO DE BASE DE CÁLCULO NAS PRESTAÇÕES DE SERVIÇO DE COMUNICAÇÃO DA REDUÇÃO DE BASE DE CÁLCULO NAS DEMAIS HIPÓTESES
+|  | ESPECIFICA |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CAPÍTULO VII |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM INSUMOS |  |  |  |  |  |  |  |  |  |  |
+|  |  | AGROPECUÁRIOS EM GERAL |  |  |  |  |  |  |  |  |  |  |
+| 16 |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM INSUMOS |  |  |  |  |  |  |  |  |  |  |
+|  |  | AGROPECUÁRIOS EM GERAL |  |  |  |  |  |  |  |  |  |  |
+| CAPÍTULO VIII |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM OUTRAS |  |  |  |  |  |  |  |  |  |  |
+|  |  | MERCADORIAS |  |  |  |  |  |  |  |  |  |  |
+| 19 |  | Da Redução de Base de Cálculo nas Operações com Combustíveis |  |  |  |  |  |  |  |  |  |  |
+| 22 |  | Da Redução de Base de Cálculo nas Operações com Materiais de Construção |  |  |  |  |  |  |  |  |  |  |
+| 23 |  | Da Redução de Base de Cálculo em Operações com Pneumáticos |  |  |  |  |  |  |  |  |  |  |
+| 25 |  | Da Redução de Base de Cálculo na Desincorporação de Bens do Ativo e na |  |  |  |  |  |  |  |  |  |  |
+|  |  | Comercialização de Mercadorias Usadas |  |  |  |  |  |  |  |  |  |  |
+| 28 |  | Da Redução de Base de Cálculo na Importação de Embalagens |  |  |  |  |  |  |  |  |  |  |
+| 29 |  | Da Redução de Base de Cálculo com Produtos Regionais |  |  |  |  |  |  |  |  |  |  |
+| 30 |  | Da Redução de Base de Cálculo com Sal Marinho |  |  |  | (Revogada pelo Decreto nº |  |  |  |  |  |  |
+|  |  | 34.857, de 2025, | com vigência |  | a partir de 1º de outubro de 2025) |  |  |  |  |  |  |  |
+| 34-A |  | Da Redução de Base de Cálculo nas Prestações de Serviço de Transporte de Sal |  |  |  |  |  |  |  |  |  |  |
+|  |  | Marinho (Conv. 103/19) |  | (Incluída pelo Decreto nº 34.857, de 2025, |  |  |  | com vigência |  | a |  |  |
+|  |  | partir de 1º de outubro de 2025) |  |  |  |  |  |  |  |  |  |  |
+| CAPÍTULO IX |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES DE |  |  |  |  |  |  |  |  |  |  |
+|  |  | IMPORTAÇÕES DO PARAGUAI EFETUADAS POR CONTRIBUINTE |  |  |  |  |  |  |  |  |  |  |
+|  |  | OPTANTE PELO SIMPLES NACIONAL |  |  |  |  |  |  |  |  |  |  |
+| CAPÍTULO X |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS PRESTAÇÕES DE SERVIÇO |  |  |  |  |  |  |  |  |  |  |
+|  |  | DE TRANSPORTE |  |  |  |  |  |  |  |  |  |  |
+| CAPÍTULO XI |  | DA REDUÇÃO DE BASE DE CÁLCULO NAS PRESTAÇÕES DE SERVIÇO |  |  |  |  |  |  |  |  |  |  |
+|  |  | DE COMUNICAÇÃO |  |  |  |  |  |  |  |  |  |  |
+| CAPÍTULO XII | DA REDUÇÃO DE BASE DE CÁLCULO NAS DEMAIS HIPÓTESES |  |  |  |  |  |  |  |  |  |  |  |
 
 RIO GRANDE DO NORTE
 
-ANEXO 004 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022. DAS OPERAÇÕES E PRESTAÇÕES ALCANÇADAS COM REDUÇÃO DE BASE DE CÁLCULO DO ICMS (Art. 28 do Decreto nº 31.825/2022)
+ANEXO 004 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022. DAS OPERAÇÕES E PRESTAÇÕES ALCANÇADAS COM REDUÇÃO DE BASE DE CÁLCULO
 
-CAPÍTULO I DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS DA CESTA BÁSICA
+DO ICMS (Art. 28 do Decreto nº 31.825/2022)
+
+CAPÍTULO I DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS DA CESTA
+
+BÁSICA
 
 **Art. 1º** Nas operações internas e de importação com os produtos que compõem a cesta básica, a base de cálculo do ICMS será reduzida de forma que a carga tributária corresponda a um percentual de 12% (doze por cento). (Conv. ICMS 128/94) (Revogado pelo Decreto nº 32.542, de 2023, com efeitos a partir de 01/04/2023)
 
@@ -884,39 +933,105 @@ III - até 30 de abril de 2024, nas prestações interestaduais de serviço de t
 
 III - até 31 de dezembro de 2024, nas prestações interestaduais de serviço de transporte, em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 226/23) (Redação dada pelo Decreto nº 33.535, de 2024)
 
-III - até 30 de junho de 2025, nas prestações interestaduais de serviço de transporte, em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 226/23) (Redação dada pelo Decreto nº 34.281, de 2024)
+| III - até 30 de junho de 2025, nas prestações interestaduais de serviço de transporte, em |  |
+| --- | --- |
+| 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive |  |
+| o crédito presumido. (Convs. ICMS 103/19 e 226/23) | (Redação dada pelo Decreto nº 34.281, de 2024) |
 
-III - até 31 de dezembro de 2025, nas prestações interestaduais de serviço de transporte, em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 226/23) (Redação dada pelo Decreto nº 34.675, de 2025) (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| III - até 31 de dezembro de 2025, nas prestações interestaduais de serviço de transporte, em |  |
+| --- | --- |
+| 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive |  |
+| o crédito presumido. (Convs. ICMS 103/19 e 226/23) | (Redação dada pelo Decreto nº 34.675, de 2025) |
+| (Revogado pelo Decreto nº 34.857, de 2025, |  |
 
-**§ 1º** Para efeito de cálculo do ICMS devido, deverá ser utilizado o valor da operação previsto no art. 10 deste Decreto, que não poderá ser inferior ao valor mínimo de referência fixado em ato do Secretário de Estado da Tributação. (Incluído pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025) (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+com vigência a partir de 1º de outubro de 2025)
 
-**§ 2º** Para as saídas na condição CIF, o somatório dos valores do produto e do frete deverá corresponder, no mínimo, à soma dos valores individuais de referência de cada um desses itens, hipótese em que o conhecimento de transporte deverá ser emitido sem destaque do ICMS. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| § 1º Para efeito de cálculo do ICMS devido, deverá ser utilizado o valor da operação |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| previsto no art. 10 deste Decreto, que não poderá ser inferior ao valor mínimo de referência fixado em ato |  |  |  |  |  |  |  |
+| do Secretário de Estado da Tributação. |  |  | (Incluído pelo Decreto nº 34.857, de 2025, |  | com vigência |  | a partir |
+| de 1º de outubro de 2025) |  | (Revogado pelo Decreto nº 34.857, de 2025, |  | com vigência a |  | partir de 1º de |  |
+| outubro de 2025) |  |  |  |  |  |  |  |
 
-**§ 3º** O benefício previsto no caput deste artigo é opcional, devendo ser requerido pelos interessados na Unidade Regional de Tributação através da lavratura de termo, declarando a opção, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| § 2º Para as saídas na condição CIF, o somatório dos valores do produto e do frete deverá |  |
+| --- | --- |
+| corresponder, no mínimo, à soma dos valores individuais de referência de cada um desses itens, hipótese |  |
+| em que o conhecimento de transporte deverá ser emitido sem destaque do ICMS. | (Revogado pelo Decreto |
+| nº 34.857, de 2025, |  |
 
-**§ 4º** O deferimento do pedido de que trata o § 3º fica condicionado a regularidade das obrigações tributárias principal e acessórias, bem como dos sócios ou titulares, inclusive quanto à Dívida Ativa do Estado. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+com vigência a partir de 1º de outubro de 2025)
 
-**§ 5º** Deferido o pedido, o contribuinte deverá proceder ao estorno do saldo credor porventura existente em sua escrita fiscal, no mês de competência em que ingressar nesta sistemática. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| § 3º O benefício previsto no caput deste artigo é opcional, devendo ser requerido pelos |  |
+| --- | --- |
+| interessados na Unidade Regional de Tributação através da lavratura de termo, declarando a opção, |  |
+| conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação. | (Revogado pelo |
+| Decreto nº 34.857, de 2025, |  |
 
-**§ 6º** As transportadoras optantes pelo crédito presumido previsto no art. 17 do Anexo 003 deste Decreto, poderão, exclusivamente no transporte de sal marinho, utilizar a redução de base de cálculo prevista no inciso III do caput deste artigo, vedada a aplicação simultânea dos dois benefícios para a mesma prestação. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+com vigência a partir de 1º de outubro de 2025)
 
-**§ 7º** Ficam dispensadas da formalização da opção de que trata o § 3º deste artigo, as transportadoras enquadradas na situação prevista no § 6º deste artigo. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| § 4º O deferimento do pedido de que trata o § 3º fica condicionado a regularidade das |  |  |  |
+| --- | --- | --- | --- |
+| obrigações tributárias principal e acessórias, bem como dos sócios ou titulares, inclusive quanto à Dívida |  |  |  |
+| Ativa do Estado. | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º de outubro de |
+| 2025) |  |  |  |
 
-**§ 8º** As empresas enquadradas no Simples Nacional poderão optar pela sistemática de que trata o inciso III do caput deste artigo, exclusivamente para recolhimento do ICMS devido por substituição tributária, nas prestações de serviço de transporte rodoviário de sal marinho. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+§ 5º Deferido o pedido, o contribuinte deverá proceder ao estorno do saldo credor porventura existente em sua escrita fiscal, no mês de competência em que ingressar nesta sistemática. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-**Art. 31.** O benefício previsto nesta Seção será aplicado em substituição ao regime de tributação normal, ficando vedada a utilização de quaisquer créditos fiscais. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| § 6º As transportadoras optantes pelo crédito presumido previsto no art. 17 do Anexo 003 |  |  |  |
+| --- | --- | --- | --- |
+| deste Decreto, poderão, exclusivamente no transporte de sal marinho, utilizar a redução de base de |  |  |  |
+| cálculo prevista no inciso III do caput deste artigo, vedada a aplicação simultânea dos dois benefícios |  |  |  |
+| para a mesma prestação. | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência a | partir de 1º de |
+| outubro de 2025) |  |  |  |
 
-**Parágrafo único.** Não se aplica a vedação prevista no caput deste artigo, nas seguintes hipóteses: (Parágrafo Único transformado em § 1º pelo Decreto nº 34.264, de 2024)
+| § 7º Ficam dispensadas da formalização da opção de que trata o § 3º deste artigo, as |  |
+| --- | --- |
+| transportadoras enquadradas na situação prevista no § 6º deste artigo. | (Revogado pelo Decreto nº 34.857, |
+| de 2025, |  |
 
-**§ 1º** Não se aplica a vedação prevista no caput deste artigo, nas seguintes hipóteses: (§ 1º incluído pelo Decreto nº 34.264, de 2024) (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+com vigência a partir de 1º de outubro de 2025)
 
-I - devolução ou retorno de mercadoria, quanto ao valor do imposto debitado por ocasião da saída da mercadoria, no período em que tiver ocorrido a sua entrada no estabelecimento, bem quanto ao ICMS recolhido na forma do inciso III do caput do art. 32, deste Anexo;
+| § 8º As empresas enquadradas no Simples Nacional poderão optar pela sistemática de que |  |
+| --- | --- |
+| trata o inciso III do caput deste artigo, exclusivamente para recolhimento do ICMS devido por |  |
+| substituição tributária, nas prestações de serviço de transporte rodoviário de sal marinho. | (Revogado pelo |
+| Decreto nº 34.857, de 2025, |  |
 
-II - às operações realizadas pelas transportadoras que utilizarem o benefício constante no § 6º do art. 30, deste Anexo; *III - às operações referidas no inciso IV do caput do art. 311, deste Decreto, conforme previsto no § 4º do referido artigo. (Retificado no DOE nº 15.290, de 22/10/2022)
+com vigência a partir de 1º de outubro de 2025)
 
-**§ 2º** Para fins do disposto no caput deste artigo, fica vedada ainda a utilização do crédito presumido estabelecido no Decreto nº 29.420, de 27 de dezembro de 2019. (Incluído pelo Decreto nº 34.264, de 2024) (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| Art. 31. O benefício previsto nesta Seção será aplicado em substituição ao regime de |  |
+| --- | --- |
+| tributação normal, ficando vedada a utilização de quaisquer créditos fiscais. | (Revogado pelo Decreto nº |
+| 34.857, de 2025, |  |
 
-**Art. 32.** O contribuinte beneficiário da sistemática disposta no art. 30 deste Anexo, nas operações interestaduais, deverá: (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+com vigência a partir de 1º de outubro de 2025)
+
+| Parágrafo único. Não se aplica a vedação prevista no caput deste artigo, nas seguintes |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| hipóteses: (Parágrafo Único transformado em § 1º pelo Decreto nº 34.264, de 2024) |  |  |  |  |
+| § 1º Não se aplica a vedação prevista no caput deste artigo, nas seguintes hipóteses: (§ 1º |  |  |  |  |
+| incluído pelo Decreto nº 34.264, de 2024) |  | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a |
+| partir de 1º de outubro de 2025) |  |  |  |  |
+
+| I - devolução ou retorno de mercadoria, quanto ao valor do imposto debitado por ocasião |  |  |
+| --- | --- | --- |
+| da saída da mercadoria, no período em que tiver ocorrido a sua entrada no estabelecimento, bem quanto |  |  |
+| ao ICMS recolhido na forma do inciso III do caput do art. 32, deste Anexo; |  |  |
+| II - às operações realizadas pelas transportadoras que utilizarem o benefício constante no § |  |  |
+| 6º do art. 30, deste Anexo; |  |  |
+| *III - às operações referidas no inciso IV do caput do art. 311, deste Decreto, conforme |  |  |
+| previsto no § 4º do referido artigo. (Retificado no DOE nº 15.290, de 22/10/2022) |  |  |
+| § 2º Para fins do disposto no caput deste artigo, fica vedada ainda a utilização do crédito |  |  |
+| presumido estabelecido no Decreto nº 29.420, de 27 de dezembro de 2019. |  |  |
+|  |  | (Incluído pelo Decreto nº 34.264, |
+| de 2024) | (Revogado pelo Decreto nº 34.857, de 2025, |  |
+
+com vigência a partir de 1º de outubro de 2025)
+
+| Art. 32. O contribuinte beneficiário da sistemática disposta no art. 30 deste Anexo, nas |  |  |  |
+| --- | --- | --- | --- |
+| operações interestaduais, deverá: | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º |
+| de outubro de 2025) |  |  |  |
 
 I - emitir nota fiscal eletrônica identificando o código estabelecido na Nomenclatura Comum do Mercosul – NCM para os produtos;
 
@@ -932,41 +1047,88 @@ VI - emitir o Conhecimento de Transporte Eletrônico (CT-e), conforme o disposto
 
 VI - emitir o Conhecimento de Transporte Eletrônico (CT-e), conforme o disposto no art. 111, § 11, do Anexo 011 deste Decreto. (Redação dada pelo Decreto nº 33.151, de 2023)
 
-**§ 1º** Ficará dispensado do recolhimento antecipado de que trata o inciso III do caput deste artigo, os contribuintes credenciados para operações com sal e que estejam adimplentes com suas obrigações tributárias. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| § 1º Ficará dispensado do recolhimento antecipado de que trata o inciso III do caput deste |  |  |  |
+| --- | --- | --- | --- |
+| artigo, os contribuintes credenciados para operações com sal e que estejam adimplentes com suas |  |  |  |
+| obrigações tributárias. | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º de outubro |
+| de 2025) |  |  |  |
 
-**§ 2º** O documento previsto no inciso IV do caput deste artigo deverá acompanhar o trânsito da mercadoria e ser apresentado as autoridades fiscais, quando solicitado. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| § 2º O documento previsto no inciso IV do caput deste artigo deverá acompanhar o |  |
+| --- | --- |
+| trânsito da mercadoria e ser apresentado as autoridades fiscais, quando solicitado. | (Revogado pelo |
+| Decreto nº 34.857, de 2025, |  |
 
-**§ 3º** O CT-e, previsto no inciso VI, do caput deste artigo, deverá conter no campo informações complementares a seguinte expressão “CONTRIBUINTE SUBSTITUTO TRIBUTÁRIO OPTANTE PELO BENEFÍCIO PREVISTO NO ART. 30 DO ANEXO 004 DO DECRETO-RN QUE DISCIPLINA O ICMS”. (Retificado no DOE nº 15.315, de 01/12/2022) (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+com vigência a partir de 1º de outubro de 2025)
 
-**Art. 33.** O contribuinte será excluído do benefício previsto no art. 30 deste Anexo, quando: (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| § 3º O CT-e, previsto no inciso VI, do caput deste artigo, deverá conter no campo |  |
+| --- | --- |
+| informações complementares a seguinte expressão “CONTRIBUINTE SUBSTITUTO TRIBUTÁRIO |  |
+| OPTANTE PELO BENEFÍCIO PREVISTO NO ART. 30 DO ANEXO 004 DO DECRETO-RN QUE |  |
+| DISCIPLINA O ICMS”. (Retificado no DOE nº 15.315, de 01/12/2022) | (Revogado pelo Decreto nº |
+| 34.857, de 2025, |  |
+
+com vigência a partir de 1º de outubro de 2025)
+
+| Art. 33. O contribuinte será excluído do benefício previsto no art. 30 deste Anexo, |  |
+| --- | --- |
+| quando: | (Revogado pelo Decreto nº 34.857, de 2025, |
+
+com vigência a partir de 1º de outubro de 2025)
 
 I - requerer o seu cancelamento;
 
 II - deixar de recolher o ICMS devido no prazo previsto, por 2 (dois) meses consecutivos após o vencimento do imposto;
 
-III - descumprir, reiteradamente, as obrigações estabelecidas na legislação estadual, especialmente as previstas no art. 32 deste Anexo;
+| III - descumprir, reiteradamente, as obrigações estabelecidas na legislação estadual, |  |  |  |
+| --- | --- | --- | --- |
+| especialmente as previstas no art. 32 deste Anexo; |  |  |  |
+| IV - tiver débito formalizado em Auto de Infração com trânsito em julgado na esfera |  |  |  |
+| administrativa, não quitado; |  |  |  |
+| V - tiver débito inscrito na Dívida Ativa do Estado. |  |  |  |
+| Parágrafo único. O contribuinte excluído do benefício poderá solicitar seu reingresso, |  |  |  |
+| desde que satisfaça as condições exigidas para enquadramento e tenha sanado as causas que deram |  |  |  |
+| origem à sua exclusão. | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º de |
+| outubro de 2025) |  |  |  |
 
-IV - tiver débito formalizado em Auto de Infração com trânsito em julgado na esfera administrativa, não quitado;
+| Art. 34. Nas operações de remessa de sal marinho realizadas pelos estabelecimentos |  |
+| --- | --- |
+| localizados neste Estado, destinadas ao Terminal Portuário da Cia Docas do Rio Grande do Norte |  |
+| (CODERN) e demais instalações flutuantes fundeadas, para fins de armazenamento, poderá ser emitida |  |
+| Nota Fiscal eletrônica – NFe englobando o total do volume diário remetido, com base em Relatório de |  |
+| Cargas contendo as informações relativas à cada remessa, com identificação do remetente, visando o |  |
+| controle de estoque de sal armazenado pertencente à cada empresa. | (Revogado pelo Decreto nº 34.857, de |
+| 2025, |  |
 
-V - tiver débito inscrito na Dívida Ativa do Estado.
+com vigência a partir de 1º de outubro de 2025)
 
-**Parágrafo único.** O contribuinte excluído do benefício poderá solicitar seu reingresso, desde que satisfaça as condições exigidas para enquadramento e tenha sanado as causas que deram origem à sua exclusão. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| Parágrafo único. Na hipótese prevista no caput deste artigo, deverá ser obedecido o regime |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| de competência para efeito de emissão das Notas Fiscais Eletrônicas, o que deverá ocorrer até o final do |  |  |  |  |  |  |
+| dia seguinte à remessa dos referidos produtos, devendo os Relatórios de Cargas serem disponibilizados, |  |  |  |  |  |  |
+| em arquivo eletrônico, quando solicitados pelo fisco. |  |  | (Revogado pelo Decreto nº 34.857, de 2025, |  |  | com |
+| vigência a partir de 1º de outubro de 2025) |  |  |  |  |  |  |
+| Seção VIII |  |  |  |  |  |  |
+| Da Redução de Base de Cálculo nas Prestações de Serviço de Transporte de Sal Marinho (Conv. |  |  |  |  |  |  |
+| ICMS nº 103/19) |  |  |  |  |  |  |
+|  | (Incluída pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025) |  |  |  |  |  |
+| Art. 34-A. Até 31 de dezembro de 2025, nas prestações interestaduais de serviço de |  |  |  |  |  |  |
+| transporte, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de |  |  |  |  |  |  |
+| quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e |  |  |  |  |  |  |
+| 226/23) | (Incluído pelo Decreto nº 34.857, de 2025, | com vigência |  | a partir de 1º de outubro de 2025) |  |  |
 
-**Art. 34.** Nas operações de remessa de sal marinho realizadas pelos estabelecimentos localizados neste Estado, destinadas ao Terminal Portuário da Cia Docas do Rio Grande do Norte (CODERN) e demais instalações flutuantes fundeadas, para fins de armazenamento, poderá ser emitida Nota Fiscal eletrônica – NFe englobando o total do volume diário remetido, com base em Relatório de Cargas contendo as informações relativas à cada remessa, com identificação do remetente, visando o controle de estoque de sal armazenado pertencente à cada empresa. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+| Art. 34-A. Até 30 de abril de 2026, nas prestações interestaduais de serviço de transporte |  |
+| --- | --- |
+| de sal marinho, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de |  |
+| quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e |  |
+| 226/23) | (Redação dada pelo Decreto nº 35.208, de 2025) |
 
-**Parágrafo único.** Na hipótese prevista no caput deste artigo, deverá ser obedecido o regime de competência para efeito de emissão das Notas Fiscais Eletrônicas, o que deverá ocorrer até o final do dia seguinte à remessa dos referidos produtos, devendo os Relatórios de Cargas serem disponibilizados, em arquivo eletrônico, quando solicitados pelo fisco. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025) Seção VIII Da Redução de Base de Cálculo nas Prestações de Serviço de Transporte de Sal Marinho (Conv. ICMS nº 103/19) (Incluída pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+Art. 34-A. Até 31 de dezembro de 2026, nas prestações interestaduais de serviço de transporte de sal marinho, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
 
-**Art. 34-A.** Até 31 de dezembro de 2025, nas prestações interestaduais de serviço de transporte, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 226/23) (Incluído pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+§ 1º Para efeito de cálculo do ICMS devido, deverá ser utilizado o valor da operação previsto no art. 10 deste Decreto, que não poderá ser inferior ao valor mínimo de referência fixado em ato do Secretário de Estado da Fazenda.
 
-**Art. 34-A.** Até 30 de abril de 2026, nas prestações interestaduais de serviço de transporte de sal marinho, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 226/23) (Redação dada pelo Decreto nº 35.208, de 2025)
+§ 2º Para as saídas na condição CIF, o somatório dos valores do produto e do frete deverá corresponder, no mínimo, à soma dos valores individuais de referência de cada um desses itens.
 
-**Art. 34-A.** Até 31 de dezembro de 2026, nas prestações interestaduais de serviço de transporte de sal marinho, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
-
-**§ 1º** Para efeito de cálculo do ICMS devido, deverá ser utilizado o valor da operação previsto no art. 10 deste Decreto, que não poderá ser inferior ao valor mínimo de referência fixado em ato do Secretário de Estado da Fazenda.
-
-**§ 2º** Para as saídas na condição CIF, o somatório dos valores do produto e do frete deverá corresponder, no mínimo, à soma dos valores individuais de referência de cada um desses itens.
-
-**§ 3º** O benefício previsto no caput deste artigo é opcional, devendo ser requerido, pelas empresas obrigadas a recolher o ICMS do frete por substituição tributária, na Unidade Regional de
+§ 3º O benefício previsto no caput deste artigo é opcional, devendo ser requerido, pelas empresas obrigadas a recolher o ICMS do frete por substituição tributária, na Unidade Regional de
 
 Tributação através da lavratura de termo, declarando a opção, conforme procedimentos disciplinados em ato do Secretário de Estado da Fazenda.
 

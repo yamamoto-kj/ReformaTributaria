@@ -22,794 +22,250 @@ palavras_chave:
 
 # Decreto (Regulamento do ICMS, Anexos I a IX) nº 48.589, de 2023-03-22 (MG), parte 8: Anexo VIII
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-Anexo VIII
-
-ANEXO VIII
-(ÚLTIMA ATUALIZAÇÃO DESTE ANEXO - DECRETO Nº 49.307, de 29/10/2026)
+ANEXO VIII (ÚLTIMA ATUALIZAÇÃO DESTE ANEXO - DECRETO Nº 49.307, de 29/10/2026)
 
 DAS DISPOSIÇÕES ESPECIAIS DE TRIBUTAÇÃO
+
 SUMÁRIO
-PARTE 1
-CAPÍTULO I
-Seção I
-Seção II
-Seção III
-Seção IV
-Seção V
-Seção VI
-Seção VII
-Subseção I
-Subseção II
-CAPÍTULO II
-Seção I
-Seção II
-Seção III
-Seção IV
-Seção V
-CAPÍTULO III
-CAPÍTULO IV
-Seção I
-Seção II
-CAPÍTULO V
-Seção I
-Seção II
-CAPÍTULO VI
-CAPÍTULO VII
-CAPÍTULO VIII
-Seção I
-Seção II
-Seção III
-Seção IV
-CAPÍTULO IX
-CAPÍTULO X
-CAPÍTULO XI
-CAPÍTULO XII
-CAPÍTULO XIII
 
-DAS DISPOSIÇÕES ESPECIAIS DE TRIBUTAÇÃO
-DAS DISPOSIÇÕES ESPECÍFICAS A PRESTADORES DE SERVIÇOS DE
-TRANSPORTE
-Das Disposições Gerais
-Das Disposições Específicas a Prestadores de Serviços de Transporte de
-Cargas
-Das Disposições Específicas a Prestadores de Serviços de Transporte
-Ferroviário de Cargas
-Das Disposições Específicas a Prestadores de Serviços de Transporte de
-Valores
-Das Disposições Específicas a Prestadores de Serviços de Transporte de
-Passageiros
-Das Disposições Específicas a Prestadores de Serviços de Transporte Aéreo
-de Cargas
-Das Disposições Específicas à Remessa Internacional Processada por
-Intermédio do Sistema Integrado de Comércio Exterior Remessa – Siscomex
-Remessa Realizada por Empresa de Courier ou pela Empresa de Correios e
-Telégrafos – ECT
-Da Inscrição
-Do Tratamento Tributário
-DAS DISPOSIÇÕES ESPECÍFICAS A PRESTADORES DE SERVIÇOS DE
-COMUNICAÇÃO
-Das Disposições Gerais
-Das Disposições Específicas a Prestadores de Serviços de Telecomunicações
-em Geral
-Das Disposições Específicas a Prestadores de Serviços de Comunicação Com
-Sede Fora do Estado
-Da Apuração do Imposto pelo Prestador de Serviço de Televisão por
-Assinatura Via Satélite
-Do Estorno de Débito do Imposto
-DAS OPERAÇÕES RELATIVAS A ENERGIA ELÉTRICA
-DO ARMAZÉM-GERAL E DO DEPÓSITO FECHADO
-Do Armazém-Geral
-Do Depósito Fechado
-DO COMÉRCIO AMBULANTE
-Das Operações Realizadas por Contribuinte de Fora do Estado
-Das Operações Realizadas por Contribuinte do Estado
-DAS OPERAÇÕES REALIZADAS PELA COMPANHIA NACIONAL DE
-ABASTECIMENTO – CONAB
-DAS OPERAÇÕES RELATIVAS A AVES
-DAS OPERAÇÕES RELATIVAS A CAFÉ CRU
-Do Diferimento
-Da Base de Cálculo
-Do Pagamento do Imposto
-Das Obrigações do Contribuinte
-DAS OPERAÇÕES RELATIVAS A CARVÃO VEGETAL
-DAS OPERAÇÕES RELATIVAS A CONSTRUÇÃO CIVIL
-DAS OPERAÇÕES RELATIVAS A DISTRIBUIÇÃO E A ENTREGA DE
-BRINDE OU PRESENTE
-OPERAÇÕES RELATIVAS A EQUINOS E BOVINOS DE RAÇA
-DAS OPERAÇÕES RELATIVAS A GADO E CARNES BOVINA, BUFALINA
-E SUÍNA
-
-ARTIGOS
-PARTE 1
-1º a 4º
-5º a 13
-14 a 19
-20 e 21
-22 e 23
-24 a 27
-28
-29 e 30
-31 a 33
-34
-35 a 42
-43 e 44
-45 a 48
-49 e 50
-51 a 70
-71 a 84
-85 a 88
-89 a 95
-95 a 97
-98 a 104
-105
-106 e 107
-108 e 109
-110 e 111
-112 a 115
-116 a 121
-122 a 136
-137 a 140
-141 a 145
-146 a 149
+|  |  | ARTIGOS |
+| --- | --- | --- |
+| PARTE 1 | DAS DISPOSIÇÕES ESPECIAIS DE TRIBUTAÇÃO | PARTE 1 |
+| CAPÍTULO I | DAS DISPOSIÇÕES ESPECÍFICAS A PRESTADORES DE SERVIÇOS DE TRANSPORTE |  |
+| Seção I | Das Disposições Gerais | 1º a 4º |
+| Seção II | Das Disposições Específicas a Prestadores de Serviços de Transporte de Cargas | 5º a 13 |
+| Seção III | Das Disposições Específicas a Prestadores de Serviços de Transporte Ferroviário de Cargas | 14 a 19 |
+| Seção IV | Das Disposições Específicas a Prestadores de Serviços de Transporte de Valores | 20 e 21 |
+| Seção V | Das Disposições Específicas a Prestadores de Serviços de Transporte de Passageiros | 22 e 23 |
+| Seção VI | Das Disposições Específicas a Prestadores de Serviços de Transporte Aéreo de Cargas | 24 a 27 |
+| Seção VII | Das Disposições Específicas à Remessa Internacional Processada por Intermédio do Sistema Integrado de Comércio Exterior Remessa – Siscomex Remessa Realizada por Empresa de Courier ou pela Empresa de Correios e Telégrafos – ECT | 28 |
+| Subseção I | Da Inscrição | 29 e 30 |
+| Subseção II | Do Tratamento Tributário | 31 a 33 |
+| CAPÍTULO II | DAS DISPOSIÇÕES ESPECÍFICAS A PRESTADORES DE SERVIÇOS DE COMUNICAÇÃO |  |
+| Seção I | Das Disposições Gerais | 34 |
+| Seção II | Das Disposições Específicas a Prestadores de Serviços de Telecomunicações em Geral | 35 a 42 |
+| Seção III | Das Disposições Específicas a Prestadores de Serviços de Comunicação Com Sede Fora do Estado | 43 e 44 |
+| Seção IV | Da Apuração do Imposto pelo Prestador de Serviço de Televisão por Assinatura Via Satélite | 45 a 48 |
+| Seção V | Do Estorno de Débito do Imposto | 49 e 50 |
+| CAPÍTULO III | DAS OPERAÇÕES RELATIVAS A ENERGIA ELÉTRICA | 51 a 70 |
+| CAPÍTULO IV | DO ARMAZÉM-GERAL E DO DEPÓSITO FECHADO |  |
+| Seção I | Do Armazém-Geral | 71 a 84 |
+| Seção II | Do Depósito Fechado | 85 a 88 |
+| CAPÍTULO V | DO COMÉRCIO AMBULANTE |  |
+| Seção I | Das Operações Realizadas por Contribuinte de Fora do Estado | 89 a 95 |
+| Seção II | Das Operações Realizadas por Contribuinte do Estado | 95 a 97 |
+| CAPÍTULO VI | DAS OPERAÇÕES REALIZADAS PELA COMPANHIA NACIONAL DE ABASTECIMENTO – CONAB | 98 a 104 |
+| CAPÍTULO VII | DAS OPERAÇÕES RELATIVAS A AVES | 105 |
+| CAPÍTULO VIII | DAS OPERAÇÕES RELATIVAS A CAFÉ CRU |  |
+| Seção I | Do Diferimento | 106 e 107 |
+| Seção II | Da Base de Cálculo | 108 e 109 |
+| Seção III | Do Pagamento do Imposto | 110 e 111 |
+| Seção IV | Das Obrigações do Contribuinte | 112 a 115 |
+| CAPÍTULO IX | DAS OPERAÇÕES RELATIVAS A CARVÃO VEGETAL | 116 a 121 |
+| CAPÍTULO X | DAS OPERAÇÕES RELATIVAS A CONSTRUÇÃO CIVIL | 122 a 136 |
+| CAPÍTULO XI | DAS OPERAÇÕES RELATIVAS A DISTRIBUIÇÃO E A ENTREGA DE BRINDE OU PRESENTE | 137 a 140 |
+| CAPÍTULO XII | OPERAÇÕES RELATIVAS A EQUINOS E BOVINOS DE RAÇA | 141 a 145 |
+| CAPÍTULO XIII | DAS OPERAÇÕES RELATIVAS A GADO E CARNES BOVINA, BUFALINA E SUÍNA | 146 a 149 |
 
 ______________________________________________________________________________________________________
+
 Página 1 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-Anexo VIII
-ARTIGOS
-
-DAS OPERAÇÕES RELATIVAS A LINGOTE E TARUGO DE METAL NÃO
-CAPÍTULO XIV FERROSO, SUCATA, APARA, RESÍDUO OU FRAGMENTO DE
-MERCADORIA
-DAS OPERAÇÕES RELATIVAS A MINÉRIO DE FERRO E A PELLTS E
-CAPÍTULO XV
-OUTRAS SUBSTÂNCIAS MINERAIS
-DAS
-OPERAÇÕES
-COM
-PRODUTOS
-NÃO
-COMESTÍVEIS
-CAPÍTULO XVI
-RESULTANTES DO ABATE DE GADO
-DAS OPERAÇÕES RELATIVAS À EXPORTAÇÃO DE MERCADORIA
-CAPÍTULO XVII
-PARA O EXTERIOR
-Seção I
-Das Disposições Comuns
-Seção II
-Da Exportação
-Seção III
-Do Fim Específico de Exportação
-Formação de Lote para Exportação ou para Remessa com o Fim Específico
-Seção IV
-de Exportação
-Seção V
-Das Remessas de Mercadorias destinadas a Redex
-Da Remessa de Mercadoria para Exportação por Conta e Ordem de
-Seção VI
-Terceiros Situados no Exterior
-Da Remessa de Mercadoria para Formação de Estoque em Local de
-Seção VII
-Transbordo, quando destinada ao Exterior
-Seção VIII
-Da Remessa de Produto para Uso ou Consumo de Bordo
-DAS OPERAÇÕES RELATIVAS ÀS SAÍDAS DE MERCADORIAS EM
-CAPÍTULO XVIII
-CONSIGNAÇÃO MERCANTIL
-DAS OPERAÇÕES RELATIVAS À SAÍDA DE PRODUTOS
-CAPÍTULO XIX INDUSTRIALIZADOS COM DESTINO ÀS ÁREAS DE LIVRE COMÉRCIO
-E À ZONA FRANCA DE MANAUS (Convênios ICM 65/88 e ICMS 134/19)
-DAS PRESTAÇÕES DE SERVIÇOS E DAS OPERAÇÕES DE CIRCULAÇÃO
-CAPÍTULO XX DE MERCADORIAS PROMOVIDAS PELA EMPRESA BRASILEIRA DE
-CORREIOS E TELÉGRAFOS
-DA REMESSA PARA INDUSTRIALIZAÇÃO QUANDO A MERCADORIA
-CAPÍTULO XXI NÃO
-DEVA
-TRANSITAR
-PELO
-ESTABELECIMENTO
-DO
-ENCOMENDANTE
-CAPÍTULO XXII DA VENDA À ORDEM
-DAS OPERAÇÕES COM ENTREGA DA MERCADORIA EM LOCAL
-CAPÍTULO XXIII
-DIVERSO DO ENDEREÇO DO DESTINATÁRIO
-DAS OPERAÇÕES RELATIVAS À ENTREGA DE BENS E MERCADORIAS
-A TERCEIROS, ADQUIRIDOS POR ÓRGÃO OU ENTIDADE DA
-CAPÍTULO XXIV ADMINISTRAÇÃO PÚBLICA DIRETA DA UNIÃO, DOS ESTADOS, DO
-DISTRITO FEDERAL E DOS MUNICÍPIOS, SUAS AUTARQUIAS E
-FUNDAÇÕES
-CAPÍTULO XXV DA VENDA PARA ENTREGA FUTURA
-DAS OPERAÇÕES RELACIONADAS COM A DESTROCA DE BOTIJÕES
-VAZIOS (VASILHAMES), DESTINADOS AO ACONDICIONAMENTO DE
-CAPÍTULO XXVI
-GLP, REALIZADAS COM OS CENTROS DE DESTROCA (CONVÊNIO
-ICMS 99/96)
-CAPÍTULO
-DAS OPERAÇÕES RELATIVAS A VENDAS DE MERCADORIA POR MEIO
-XXVII
-DE MÁQUINA AUTOMÁTICA DIRETAMENTE A CONSUMIDOR FINAL
-CAPÍTULO
-DAS DISPOSIÇÕES RELATIVAS À IMPORTAÇÃO DE MERCADORIAS
-XXVIII
-(CONVÊNIO ICMS 85/09)
-AS OPERAÇÕES PROMOVIDAS POR EMPRESAS DE ARRENDAMENTO
-CAPÍTULO XXIX
-MERCANTIL LEASING
-Seção I
-Das Disposições Gerais
-Seção II
-Das Disposições Específicas a Empresas Localizadas em Território Nacional
-Seção III
-Das Disposições Específicas a Empresas Localizadas no Exterior
-DOS PROCEDIMENTOS RELACIONADOS COM AS REMESSAS DE
-CAPÍTULO XXX MERCADORIAS REMETIDAS EM CONSIGNAÇÃO INDUSTRIAL PARA
-ESTABELECIMENTOS INDUSTRIAIS
-DOS PROCEDIMENTOS RELATIVOS A ÓLEO LUBRIFICANTE USADO
-CAPÍTULO XXXI
-OU CONTAMINADO
-DAS OPERAÇÕES COM VEÍCULOS AUTOMOTORES NOVOS
-CAPÍTULO
-REALIZADAS POR MEIO DE FATURAMENTO DIRETO AO
-XXXII
-CONSUMIDOR (CONVÊNIO ICMS 51/00)
-CAPÍTULO
-DAS OPERAÇÕES RELATIVAS A FARINHA DE TRIGO E A MISTURA
-XXXIII
-PRÉ-PREPARADA DE FARINHA DE TRIGO
-
-150 a 152
-153 a 155
-156
-
-157 a 163
-164 a 167
-168 a 174
-175
-176
-177
-178 a 182
-183
-184 a 185-C
-186 a 201
-202 e 203
-204 a 208
-209
-210 a 212
-
-213 e 214
-215 a 217
-218 a 228
-229 a 234
-235 a 239
-
-240
-241 a 244
-245
-246 a 255
-256 e 257
-258 a 264
-265 e 266
+|  |  | ARTIGOS |
+| --- | --- | --- |
+| CAPÍTULO XIV | DAS OPERAÇÕES RELATIVAS A LINGOTE E TARUGO DE METAL NÃO FERROSO, SUCATA, APARA, RESÍDUO OU FRAGMENTO DE MERCADORIA | 150 a 152 |
+| CAPÍTULO XV | DAS OPERAÇÕES RELATIVAS A MINÉRIO DE FERRO E A PELLTS E OUTRAS SUBSTÂNCIAS MINERAIS | 153 a 155 |
+| CAPÍTULO XVI | DAS OPERAÇÕES COM PRODUTOS NÃO COMESTÍVEIS RESULTANTES DO ABATE DE GADO | 156 |
+| CAPÍTULO XVII | DAS OPERAÇÕES RELATIVAS À EXPORTAÇÃO DE MERCADORIA PARA O EXTERIOR |  |
+| Seção I | Das Disposições Comuns | 157 a 163 |
+| Seção II | Da Exportação | 164 a 167 |
+| Seção III | Do Fim Específico de Exportação | 168 a 174 |
+| Seção IV | Formação de Lote para Exportação ou para Remessa com o Fim Específico de Exportação | 175 |
+| Seção V | Das Remessas de Mercadorias destinadas a Redex | 176 |
+| Seção VI | Da Remessa de Mercadoria para Exportação por Conta e Ordem de Terceiros Situados no Exterior | 177 |
+| Seção VII | Da Remessa de Mercadoria para Formação de Estoque em Local de Transbordo, quando destinada ao Exterior | 178 a 182 |
+| Seção VIII | Da Remessa de Produto para Uso ou Consumo de Bordo | 183 |
+| CAPÍTULO XVIII | DAS OPERAÇÕES RELATIVAS ÀS SAÍDAS DE MERCADORIAS EM CONSIGNAÇÃO MERCANTIL | 184 a 185-C |
+| CAPÍTULO XIX | DAS OPERAÇÕES RELATIVAS À SAÍDA DE PRODUTOS INDUSTRIALIZADOS COM DESTINO ÀS ÁREAS DE LIVRE COMÉRCIO E À ZONA FRANCA DE MANAUS (Convênios ICM 65/88 e ICMS 134/19) | 186 a 201 |
+| CAPÍTULO XX | DAS PRESTAÇÕES DE SERVIÇOS E DAS OPERAÇÕES DE CIRCULAÇÃO DE MERCADORIAS PROMOVIDAS PELA EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS | 202 e 203 |
+| CAPÍTULO XXI | DA REMESSA PARA INDUSTRIALIZAÇÃO QUANDO A MERCADORIA NÃO DEVA TRANSITAR PELO ESTABELECIMENTO DO ENCOMENDANTE | 204 a 208 |
+| CAPÍTULO XXII | DA VENDA À ORDEM | 209 |
+| CAPÍTULO XXIII | DAS OPERAÇÕES COM ENTREGA DA MERCADORIA EM LOCAL DIVERSO DO ENDEREÇO DO DESTINATÁRIO | 210 a 212 |
+| CAPÍTULO XXIV | DAS OPERAÇÕES RELATIVAS À ENTREGA DE BENS E MERCADORIAS A TERCEIROS, ADQUIRIDOS POR ÓRGÃO OU ENTIDADE DA ADMINISTRAÇÃO PÚBLICA DIRETA DA UNIÃO, DOS ESTADOS, DO DISTRITO FEDERAL E DOS MUNICÍPIOS, SUAS AUTARQUIAS E FUNDAÇÕES | 213 e 214 |
+| CAPÍTULO XXV | DA VENDA PARA ENTREGA FUTURA | 215 a 217 |
+| CAPÍTULO XXVI | DAS OPERAÇÕES RELACIONADAS COM A DESTROCA DE BOTIJÕES VAZIOS (VASILHAMES), DESTINADOS AO ACONDICIONAMENTO DE GLP, REALIZADAS COM OS CENTROS DE DESTROCA (CONVÊNIO ICMS 99/96) | 218 a 228 |
+| CAPÍTULO XXVII | DAS OPERAÇÕES RELATIVAS A VENDAS DE MERCADORIA POR MEIO DE MÁQUINA AUTOMÁTICA DIRETAMENTE A CONSUMIDOR FINAL | 229 a 234 |
+| CAPÍTULO XXVIII | DAS DISPOSIÇÕES RELATIVAS À IMPORTAÇÃO DE MERCADORIAS (CONVÊNIO ICMS 85/09) | 235 a 239 |
+| CAPÍTULO XXIX | AS OPERAÇÕES PROMOVIDAS POR EMPRESAS DE ARRENDAMENTO MERCANTIL LEASING |  |
+| Seção I | Das Disposições Gerais | 240 |
+| Seção II | Das Disposições Específicas a Empresas Localizadas em Território Nacional | 241 a 244 |
+| Seção III | Das Disposições Específicas a Empresas Localizadas no Exterior | 245 |
+| CAPÍTULO XXX | DOS PROCEDIMENTOS RELACIONADOS COM AS REMESSAS DE MERCADORIAS REMETIDAS EM CONSIGNAÇÃO INDUSTRIAL PARA ESTABELECIMENTOS INDUSTRIAIS | 246 a 255 |
+| CAPÍTULO XXXI | DOS PROCEDIMENTOS RELATIVOS A ÓLEO LUBRIFICANTE USADO OU CONTAMINADO | 256 e 257 |
+| CAPÍTULO XXXII | DAS OPERAÇÕES COM VEÍCULOS AUTOMOTORES NOVOS REALIZADAS POR MEIO DE FATURAMENTO DIRETO AO CONSUMIDOR (CONVÊNIO ICMS 51/00) | 258 a 264 |
+| CAPÍTULO XXXIII | DAS OPERAÇÕES RELATIVAS A FARINHA DE TRIGO E A MISTURA PRÉ-PREPARADA DE FARINHA DE TRIGO | 265 e 266 |
 
 ______________________________________________________________________________________________________
+
 Página 2 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-Anexo VIII
-ARTIGOS
-
-CAPÍTULO
-XXXIV
-CAPÍTULO
-XXXV
-CAPÍTULO
-XXXVI
-CAPÍTULO
-XXXVII
-CAPÍTULO
-XXXVIII
-CAPÍTULO
-XXXIX
-
-DAS OPERAÇÕES DE VENDA DE VEÍCULO AUTOPROPULSADO,
-ADQUIRIDO POR FATURAMENTO DIRETO AO CONSUMIDOR, ANTES
-DE DOZE MESES DA AQUISIÇÃO
-DAS OPERAÇÕES COM PARTES E PEÇAS SUBSTITUÍDAS EM VIRTUDE
-DE GARANTIA CONCEDIDA POR FABRICANTE
-
-267 a 272
-273 a 277
-
-DAS COOPERATIVAS E ASSOCIAÇÕES COM INSCRIÇÃO COLETIVA
-
-278 a 280
-
-DAS OPERAÇÕES COM CANA-DE-AÇÚCAR
-
-281 e 282
-
-DAS
-OPERAÇÕES
-COM
-MERCADORIAS
-DESTINADAS
-A
-DEMONSTRAÇÃO E MOSTRUÁRIO
-DAS OPERAÇÕES PROMOVIDAS PELO PRODUTOR INSCRITO NO
-CADASTRO DE PRODUTOR RURAL PESSOA FÍSICA
-DAS DISPOSIÇÕES ESPECÍFICAS AOS PRESTADORES DE SERVIÇOS
-CAPÍTULO XL
-GRÁFICOS
-DAS OPERAÇÕES COM PARTES, PEÇAS E COMPONENTES DE USO
-CAPÍTULO XLI
-AERONÁUTICO (CONVÊNIO ICMS 26/09)
-Das Remessas de Partes, Peças e Componentes para Assistência Técnica,
-Seção I
-Manutenção ou Reparo de Aeronaves
-Das Operações com Partes e Peças Substituídas em Virtude de Garantia
-Seção II
-Concedida por Fabricante
-DAS OPERAÇÕES RELATIVAS A LEITE, CREME DE LEITE E QUEIJO
-CAPÍTULO XLII
-MINAS ARTESANAL
-Seção I
-Do Tratamento Tributário
-Seção II
-Do Acobertamento das Operações
-DA APROPRIAÇÃO DE CRÉDITO DE ICMS NA CESSÃO EM COMODATO
-CAPÍTULO XLIII
-POR FABRICANTE DE VEÍCULOS AUTOMOTORES
-DA SISTEMÁTICA ESPECIAL DE APURAÇÃO E PAGAMENTO DO
-CAPÍTULO XLIV
-IMPOSTO POR ESTABELECIMENTO MINERADOR
-CAPÍTULO XLV DAS OPERAÇÕES COM FERRO GUSA
-CAPÍTULO XLVI DAS OPERAÇÕES RELATIVAS AOS PRODUTOS DE FERRO E AÇO
-DO TRATAMENTO TRIBUTÁRIO NA IMPORTAÇÃO DE MERCADORIA
-CAPÍTULO XLVII
-DE PAÍS SIGNATÁRIO DE ACORDO INTERNACIONAL
-CAPÍTULO
-DAS OPERAÇÕES E PRESTAÇÕES COM REVISTAS E PERIÓDICOS
-XLVIII
-(CONVÊNIO ICMS 24/11)
-CAPÍTULO XLIX DAS OPERAÇÕES E PRESTAÇÕES COM JORNAIS
-DO SISTEMA DE REGISTRO E CONTROLE DAS OPERAÇÕES COM O
-CAPÍTULO L
-PAPEL IMUNE NACIONAL – RECOPI NACIONAL
-Seção I
-Disposições Preliminares
-Seção II
-Do Pedido De Credenciamento
-Seção III
-Da Análise E Decisão Sobre O Pedido De Credenciamento
-Seção IV
-Da Inclusão E Exclusão De Estabelecimentos Do Recopi Nacional
-Da Informação No Sistema Recopi Nacional Do Registro De Controle Da
-Seção V
-Operação E Da Confirmação Do Recebimento Da Mercadoria
-Seção VI
-Do Controle De Estoques
-Seção VII
-Da Transmissão Eletrônica Em Lotes
-Seção VIII
-Do Retorno, Da Devolução, Do Cancelamento E Das Operações Específicas
-CAPÍTULO LI DO FORNECIMENTO DE PRODUTO INDUSTRIALIZADO COM
-REMESSA FRACIONADA
-
-283 a 292
-293 a 299
-300 a 307
-
-308 a 311
-312 a 317
-
-318 a 323
-324 a 329
-330 e 331
-332 a 336
-337 a 339
-340 a 342
-343
-344 a 349
-350 a 354
-355 a 366
-367 a 369
-370 a 374
-375 e 376
-377 a 379
-380
-381
-382 a 384
-385
+|  |  | ARTIGOS |
+| --- | --- | --- |
+| CAPÍTULO XXXIV | DAS OPERAÇÕES DE VENDA DE VEÍCULO AUTOPROPULSADO, ADQUIRIDO POR FATURAMENTO DIRETO AO CONSUMIDOR, ANTES DE DOZE MESES DA AQUISIÇÃO | 267 a 272 |
+| CAPÍTULO XXXV | DAS OPERAÇÕES COM PARTES E PEÇAS SUBSTITUÍDAS EM VIRTUDE DE GARANTIA CONCEDIDA POR FABRICANTE | 273 a 277 |
+| CAPÍTULO XXXVI | DAS COOPERATIVAS E ASSOCIAÇÕES COM INSCRIÇÃO COLETIVA | 278 a 280 |
+| CAPÍTULO XXXVII | DAS OPERAÇÕES COM CANA-DE-AÇÚCAR | 281 e 282 |
+| CAPÍTULO XXXVIII | DAS OPERAÇÕES COM MERCADORIAS DESTINADAS A DEMONSTRAÇÃO E MOSTRUÁRIO | 283 a 292 |
+| CAPÍTULO XXXIX | DAS OPERAÇÕES PROMOVIDAS PELO PRODUTOR INSCRITO NO CADASTRO DE PRODUTOR RURAL PESSOA FÍSICA | 293 a 299 |
+| CAPÍTULO XL | DAS DISPOSIÇÕES ESPECÍFICAS AOS PRESTADORES DE SERVIÇOS GRÁFICOS | 300 a 307 |
+| CAPÍTULO XLI | DAS OPERAÇÕES COM PARTES, PEÇAS E COMPONENTES DE USO AERONÁUTICO (CONVÊNIO ICMS 26/09) |  |
+| Seção I | Das Remessas de Partes, Peças e Componentes para Assistência Técnica, Manutenção ou Reparo de Aeronaves | 308 a 311 |
+| Seção II | Das Operações com Partes e Peças Substituídas em Virtude de Garantia Concedida por Fabricante | 312 a 317 |
+| CAPÍTULO XLII | DAS OPERAÇÕES RELATIVAS A LEITE, CREME DE LEITE E QUEIJO MINAS ARTESANAL |  |
+| Seção I | Do Tratamento Tributário | 318 a 323 |
+| Seção II | Do Acobertamento das Operações | 324 a 329 |
+| CAPÍTULO XLIII | DA APROPRIAÇÃO DE CRÉDITO DE ICMS NA CESSÃO EM COMODATO POR FABRICANTE DE VEÍCULOS AUTOMOTORES | 330 e 331 |
+| CAPÍTULO XLIV | DA SISTEMÁTICA ESPECIAL DE APURAÇÃO E PAGAMENTO DO IMPOSTO POR ESTABELECIMENTO MINERADOR | 332 a 336 |
+| CAPÍTULO XLV | DAS OPERAÇÕES COM FERRO GUSA | 337 a 339 |
+| CAPÍTULO XLVI | DAS OPERAÇÕES RELATIVAS AOS PRODUTOS DE FERRO E AÇO | 340 a 342 |
+| CAPÍTULO XLVII | DO TRATAMENTO TRIBUTÁRIO NA IMPORTAÇÃO DE MERCADORIA DE PAÍS SIGNATÁRIO DE ACORDO INTERNACIONAL | 343 |
+| CAPÍTULO XLVIII | DAS OPERAÇÕES E PRESTAÇÕES COM REVISTAS E PERIÓDICOS (CONVÊNIO ICMS 24/11) | 344 a 349 |
+| CAPÍTULO XLIX | DAS OPERAÇÕES E PRESTAÇÕES COM JORNAIS | 350 a 354 |
+| CAPÍTULO L | DO SISTEMA DE REGISTRO E CONTROLE DAS OPERAÇÕES COM O PAPEL IMUNE NACIONAL – RECOPI NACIONAL |  |
+| Seção I | Disposições Preliminares | 355 a 366 |
+| Seção II | Do Pedido De Credenciamento | 367 a 369 |
+| Seção III | Da Análise E Decisão Sobre O Pedido De Credenciamento | 370 a 374 |
+| Seção IV | Da Inclusão E Exclusão De Estabelecimentos Do Recopi Nacional | 375 e 376 |
+| Seção V | Da Informação No Sistema Recopi Nacional Do Registro De Controle Da Operação E Da Confirmação Do Recebimento Da Mercadoria | 377 a 379 |
+| Seção VI | Do Controle De Estoques | 380 |
+| Seção VII | Da Transmissão Eletrônica Em Lotes | 381 |
+| Seção VIII | Do Retorno, Da Devolução, Do Cancelamento E Das Operações Específicas | 382 a 384 |
+| CAPÍTULO LI | DO FORNECIMENTO DE PRODUTO INDUSTRIALIZADO COM REMESSA FRACIONADA | 385 |
 
 ______________________________________________________________________________________________________
+
 Página 3 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-Anexo VIII
-ARTIGOS
-
-DO TRATAMENTO DIFERENCIADO NA PRESTAÇÃO DE SERVIÇO DE
-TRANSPORTE E NO ARMAZENAMENTO DE ÁLCOOL ETÍLICO ANIDRO
-CAPÍTULO LII
-COMBUSTÍVEL – AEAC E ÁLCOOL ETÍLICO HIDRATADO
-COMBUSTÍVEL – AEHC NO SISTEMA DUTOVIÁRIO
-Seção I
-Da Concessão
-Da Contratação do Serviço de Transporte Dutoviário pelo Remetente do
-Seção II
-AEAC ou AEHC
-Seção III
-Da Contratação pelo Adquirente de AEAC ou AEHC
-Seção IV
-Do Armazenamento de AEAC ou AEHC no Sistema Dutoviário
-Subseção I
-Da Suspensão do Recolhimento do Imposto
-Subseção II
-Da Remessa para Armazenamento pelo Depositante
-Subseção III
-Da Remessa para Armazenagem por Conta e Ordem do Adquirente
-Da Transmissão de Propriedade de AEAC ou AEHC Armazenado no
-Seção V
-Sistema Dutoviário
-Das Perdas de Álcool Etílico Anidro Combustível – AEAC ou de Álcool
-Seção VI
-Etílico Hidratado Combustível – AEHC no Sistema Dutoviário
-Subseção I
-Da Perda Decorrente da Degradação por Interface
-Subseção II
-Das Perdas Gerais Ocorridas no Sistema Dutoviário
-Seção VII
-Das Demais Obrigações
-Do Cadastro no Sistema Nacional de Controle do Diferimento do Imposto
-Subseção I
-nas Operações com AEAC – NCODIF
-Subseção II
-Da Responsabilidade Solidária
-Seção VIII
-Disposições Finais e Transitórias
-DAS OPERAÇÕES COM ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS
-CAPÍTULO LIII PARA UTILIZAÇÃO EM HOSPITAIS OU CLÍNICAS MÉDICAS (AJUSTE
-SINIEF 02/24)
-DOS PROCEDIMENTOS FISCAIS PARA REGULARIZAÇÃO DE
-CAPÍTULO LIV DIFERENÇA NO PREÇO OU NA QUANTIDADE DE GÁS NATURAL
-TRANSPORTADO VIA MODAL DUTOVIÁRIO (AJUSTE SINIEF 22/21)
-DO TRATAMENTO TRIBUTÁRIO NAS REMESSAS INTERESTADUAIS
-CAPÍTULO LV
-DE ÁLCOOL PARA OUTROS FINS
-DAS OPERAÇÕES REALIZADAS POR ESTABELECIMENTO VAREJISTA
-CAPÍTULO LVI
-COM GÊNEROS ALIMENTÍCIOS DE PRODUÇÃO PRÓPRIA
-DA INDUSTRIALIZAÇÃO REALIZADA EM ESTABELECIMENTO
-CAPÍTULO LVII
-PRISIONAL
-DO FORNECIMENTO DE ALIMENTAÇÃO MEDIANTE CONTRATO
-CAPÍTULO LVIII
-FORMAL
-CAPÍTULO LIX DO CICLO ECONÔMICO DO SETOR AUTOMOTIVO
-Seção I
-Das Disposições Gerais
-Seção II
-Do Tratamento Tributário
-Do Estabelecimento do Contribuinte do Ciclo Econômico do Setor
-Seção III
-Automotivo
-Seção IV
-Do Requerimento
-CAPÍTULO LX DO OPERADOR LOGÍSTICO
-CAPÍTULO LXI DAS OPERAÇÕES COM PALETES E CONTENTORES
-DAS OPERAÇÕES COM AVES, INSUMOS E RAÇÃO PARA ENGORDA DE
-FRANGO,
-PROMOVIDAS
-ENTRE
-PRODUTORES
-RURAIS
-CAPÍTULO LXII
-ESTABELECIDOS NESTE ESTADO E ABATEDORES LOCALIZADOS NO
-ESTADO DE SÃO PAULO
-DO FORNECIMENTO DO PRODUTO RESULTANTE DA MISTURA DE
-CAPÍTULO LXIII ÓLEO DIESEL COM BIODIESEL PARA O PRESTADOR DE SERVIÇO DE
-TRANSPORTE PÚBLICO DE PASSAGEIROS
-DAS OPERAÇÕES RELATIVAS À FLORESTA PLANTADA, LENHA E
-CAPÍTULO LXIV
-MADEIRA IN NATURA
-DAS OPERAÇÕES DE DISTRIBUIÇÃO DE BILHETES DE LOTERIA
-CAPÍTULO LXV
-INSTANTÂNEA EXCLUSIVA – LOTEX
-DAS OPERAÇÕES COM ETANOL HIDRATADO COMBUSTÍVEL – EHC,
-CAPÍTULO LXVI ETANOL ANIDRO COMBUSTÍVEL – EAC E ETANOL OUTROS FINS –
-EOF
-DA COLETA E DA ARMAZENAGEM DE RESÍDUOS DE PRODUTOS
-CAPÍTULO LXVII ELETRÔNICOS, SEUS COMPONENTES E DE PILHAS E BATERIAS
-USADAS
-
-386
-387 e 388
-389 e 390
-391
-392 e 393
-394 e 395
-396
-
-397 e 398
-399 e 400
-401
-402
-403
-404 a 407-E
-408 a 409-F
-410
-411
-412 a 416
-417 e 418
-419 a 423
-424
-425
-426 e 427
-433 a 439
-440 a 442
-443 a 446
-
-447 a 450
-451 a 459
-460 e 461
-462 a 465
-466 e 467
+|  |  | ARTIGOS |
+| --- | --- | --- |
+| CAPÍTULO LII | DO TRATAMENTO DIFERENCIADO NA PRESTAÇÃO DE SERVIÇO DE TRANSPORTE E NO ARMAZENAMENTO DE ÁLCOOL ETÍLICO ANIDRO COMBUSTÍVEL – AEAC E ÁLCOOL ETÍLICO HIDRATADO COMBUSTÍVEL – AEHC NO SISTEMA DUTOVIÁRIO |  |
+| Seção I | Da Concessão | 386 |
+| Seção II | Da Contratação do Serviço de Transporte Dutoviário pelo Remetente do AEAC ou AEHC | 387 e 388 |
+| Seção III | Da Contratação pelo Adquirente de AEAC ou AEHC | 389 e 390 |
+| Seção IV | Do Armazenamento de AEAC ou AEHC no Sistema Dutoviário |  |
+| Subseção I | Da Suspensão do Recolhimento do Imposto | 391 |
+| Subseção II | Da Remessa para Armazenamento pelo Depositante | 392 e 393 |
+| Subseção III | Da Remessa para Armazenagem por Conta e Ordem do Adquirente | 394 e 395 |
+| Seção V | Da Transmissão de Propriedade de AEAC ou AEHC Armazenado no Sistema Dutoviário | 396 |
+| Seção VI | Das Perdas de Álcool Etílico Anidro Combustível – AEAC ou de Álcool Etílico Hidratado Combustível – AEHC no Sistema Dutoviário |  |
+| Subseção I | Da Perda Decorrente da Degradação por Interface | 397 e 398 |
+| Subseção II | Das Perdas Gerais Ocorridas no Sistema Dutoviário | 399 e 400 |
+| Seção VII | Das Demais Obrigações |  |
+| Subseção I | Do Cadastro no Sistema Nacional de Controle do Diferimento do Imposto nas Operações com AEAC – NCODIF | 401 |
+| Subseção II | Da Responsabilidade Solidária | 402 |
+| Seção VIII | Disposições Finais e Transitórias | 403 |
+| CAPÍTULO LIII | DAS OPERAÇÕES COM ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS PARA UTILIZAÇÃO EM HOSPITAIS OU CLÍNICAS MÉDICAS (AJUSTE SINIEF 02/24) | 404 a 407-E |
+| CAPÍTULO LIV | DOS PROCEDIMENTOS FISCAIS PARA REGULARIZAÇÃO DE DIFERENÇA NO PREÇO OU NA QUANTIDADE DE GÁS NATURAL TRANSPORTADO VIA MODAL DUTOVIÁRIO (AJUSTE SINIEF 22/21) | 408 a 409-F |
+| CAPÍTULO LV | DO TRATAMENTO TRIBUTÁRIO NAS REMESSAS INTERESTADUAIS DE ÁLCOOL PARA OUTROS FINS | 410 |
+| CAPÍTULO LVI | DAS OPERAÇÕES REALIZADAS POR ESTABELECIMENTO VAREJISTA COM GÊNEROS ALIMENTÍCIOS DE PRODUÇÃO PRÓPRIA | 411 |
+| CAPÍTULO LVII | DA INDUSTRIALIZAÇÃO REALIZADA EM ESTABELECIMENTO PRISIONAL | 412 a 416 |
+| CAPÍTULO LVIII | DO FORNECIMENTO DE ALIMENTAÇÃO MEDIANTE CONTRATO FORMAL | 417 e 418 |
+| CAPÍTULO LIX | DO CICLO ECONÔMICO DO SETOR AUTOMOTIVO |  |
+| Seção I | Das Disposições Gerais | 419 a 423 |
+| Seção II | Do Tratamento Tributário | 424 |
+| Seção III | Do Estabelecimento do Contribuinte do Ciclo Econômico do Setor Automotivo | 425 |
+| Seção IV | Do Requerimento | 426 e 427 |
+| CAPÍTULO LX | DO OPERADOR LOGÍSTICO | 433 a 439 |
+| CAPÍTULO LXI | DAS OPERAÇÕES COM PALETES E CONTENTORES | 440 a 442 |
+| CAPÍTULO LXII | DAS OPERAÇÕES COM AVES, INSUMOS E RAÇÃO PARA ENGORDA DE FRANGO, PROMOVIDAS ENTRE PRODUTORES RURAIS ESTABELECIDOS NESTE ESTADO E ABATEDORES LOCALIZADOS NO ESTADO DE SÃO PAULO | 443 a 446 |
+| CAPÍTULO LXIII | DO FORNECIMENTO DO PRODUTO RESULTANTE DA MISTURA DE ÓLEO DIESEL COM BIODIESEL PARA O PRESTADOR DE SERVIÇO DE TRANSPORTE PÚBLICO DE PASSAGEIROS | 447 a 450 |
+| CAPÍTULO LXIV | DAS OPERAÇÕES RELATIVAS À FLORESTA PLANTADA, LENHA E MADEIRA IN NATURA | 451 a 459 |
+| CAPÍTULO LXV | DAS OPERAÇÕES DE DISTRIBUIÇÃO DE BILHETES DE LOTERIA INSTANTÂNEA EXCLUSIVA – LOTEX | 460 e 461 |
+| CAPÍTULO LXVI | DAS OPERAÇÕES COM ETANOL HIDRATADO COMBUSTÍVEL – EHC, ETANOL ANIDRO COMBUSTÍVEL – EAC E ETANOL OUTROS FINS – EOF | 462 a 465 |
+| CAPÍTULO LXVII | DA COLETA E DA ARMAZENAGEM DE RESÍDUOS DE PRODUTOS ELETRÔNICOS, SEUS COMPONENTES E DE PILHAS E BATERIAS USADAS | 466 e 467 |
 
 ______________________________________________________________________________________________________
+
 Página 4 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-Anexo VIII
-
-ARTIGOS
-DAS REMESSAS DE BENS DO ATIVO IMOBILIZADO E DE PEÇAS E
-CAPÍTULO
-MATERIAIS PARA PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA
-468 a 470
-LXVIII
-TÉCNICA, MANUTENÇÃO, REPARO OU CONSERTO
-DO
-TRATAMENTO
-DIFERENCIADO
-NA
-REMESSA
-PARA
-ARMAZENAGEM E NA MOVIMENTAÇÃO DE PETRÓLEO E SEUS
-DERIVADOS E DE DERIVADOS LÍQUIDOS DE GÁS NATURAL POR
-CAPÍTULO LXIX
-471 a 480
-MEIO DO SISTEMA DUTOVIÁRIO REALIZADAS PELA PETRÓLEO
-BRASILEIRO S.A – PETROBRAS E PELA PETROBRAS TRANSPORTES
-S.A – TRANSPETRO
-CAPÍTULO LXX DO DISTRIBUIDOR HOSPITALAR
-481 a 483
-DAS OPERAÇÕES COM CAMINHÃO, ÔNIBUS, MICRO-ÔNIBUS E SEUS
-CAPÍTULO LXXI
-CHASSIS
-Seção I
-Disposições Gerais
-484 e 485
-Das Operações de Exportação de Chassi de Caminhão que Antecedem a
-Seção II
-486 a 490
-Exportação (Protocolo ICMS 19/96)
-Das Operações com Chassi de Ônibus e de Micro-Ônibus que Antecedem a
-Seção III
-491 a 491-E
-Exportação (Protocolo ICMS 02/06)
-Das Operações que Antecedem a Exportação de Ônibus e Micro-Ônibus
-Seção IV
-491-F a 491-L
-(Protocolo ICMS 28/08)
-Das Operações de Remessa para Industrialização Antecipada de Chassis de
-Seção V
-Ônibus, de Micro-Ônibus e de Caminhões, para Posterior Comercialização
-491-M
-(Protocolo ICMS 27/24)
-Subseção I
-Da Remessa para Industrialização
-491-N
-Subseção II
-Da Remessa para Comercialização
-491-O e 491-P
-DAS OPERAÇÕES DE EXPORTAÇÃO DE CHASSI DE CAMINHÃO QUE
-CAPÍTULO LXXII
-492 a 497
-ANTECEDEM À EXPORTAÇÃO (Revogado)
-CAPÍTULO
-DAS OPERAÇÕES DE CIRCULAÇÃO E PRESTAÇÕES DE SERVIÇO DE
-LXXIII
-TRANSPORTE DE GÁS NATURAL POR MEIO DE GASODUTO
-Seção I
-Do Tratamento Diferenciado
-498 a 500
-Da Operação e da Prestação de Serviço de Transporte Dutoviário de Gás
-Seção II
-Natural
-Subseção I
-Da Contratação pelo Remetente do Gás Natural
-501 e 502
-Subseção II
-Da Contratação pelo Destinatário do Gás Natural
-503 a 505
-Subseção III
-Da Contratação pelo Remetente e pelo Destinatário do Gás Natural
-506 e 507
-Da Transferência de Titularidade do Gás Natural sob Custódia do
-Subseção IV
-508 e 509
-Transportador
-Da Contratação de um ou mais Prestadores de Serviço de Transporte de Gás
-Subseção V
-510 e 513
-Natural e da Interconexão de Instalações do Gasoduto
-Subseção VI
-Da Solidariedade
-514
-Seção III
-Do Estoque De Gás no Interior dos Gasodutos
-515 a 518
-Das Perdas Extraordinárias e Perdas por Força Maior ou Caso Fortuito no
-Seção IV
-Gasoduto
-Subseção I
-Das Perdas Extraordinárias Ocorridas no Gasoduto
-519 e 520
-Subseção II
-Das Perdas por Caso Fortuito ou Força Maior
-521 e 522
-CAPÍTULO
-DA APURAÇÃO DO IMPOSTO INCIDENTE NAS OPERAÇÕES COM
-523 e 526
-LXXIV
-BIODIESEL B100 REALIZADAS COM DIFERIMENTO (Revogado)
-AS OPERAÇÕES DE RETORNO SIMBÓLICO E NOVO FATURAMENTO
-CAPÍTULO
-DE VEÍCULOS AUTOPROPULSADOS, MÁQUINAS, PLANTADEIRAS,
-527 a 529
-LXXV
-COLHEITADEIRAS,
-IMPLEMENTOS,
-PLATAFORMAS
-E
-PULVERIZADORES
-DO FORNECIMENTO DE COMBUSTÍVEL SUJEITO À INCIDÊNCIA
-CAPÍTULO
-MONOFÁSICA DO ICMS PARA ORGÃOS DA ADMINISTRAÇÃO
-530 e 531
-LXXVI
-PÚBLICA
-ESTADUAL
-DIRETA,
-SUAS FUNDAÇÕES E AUTARQUIAS
-CAPÍTULO
-DAS OPERAÇÕES DE VENDA DE MERCADORIAS REALIZADAS
-532 a 534
-LXXVII
-DENTRO DE AERONAVES EM VOOS DOMÉSTICOS
-DA PRODUÇÃO DE OVOS FÉRTEIS MEDIANTE CONTRATO DE
-CAPÍTULO
-INTEGRAÇÃO ENVOLVENDO O TRATO E A ENGORDA DAS AVES
-535 a 541
-LXXVIII
-POEDEIRAS
+|  |  | ARTIGOS |
+| --- | --- | --- |
+| CAPÍTULO LXVIII | DAS REMESSAS DE BENS DO ATIVO IMOBILIZADO E DE PEÇAS E MATERIAIS PARA PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA TÉCNICA, MANUTENÇÃO, REPARO OU CONSERTO | 468 a 470 |
+| CAPÍTULO LXIX | DO TRATAMENTO DIFERENCIADO NA REMESSA PARA ARMAZENAGEM E NA MOVIMENTAÇÃO DE PETRÓLEO E SEUS DERIVADOS E DE DERIVADOS LÍQUIDOS DE GÁS NATURAL POR MEIO DO SISTEMA DUTOVIÁRIO REALIZADAS PELA PETRÓLEO BRASILEIRO S.A – PETROBRAS E PELA PETROBRAS TRANSPORTES S.A – TRANSPETRO | 471 a 480 |
+| CAPÍTULO LXX | DO DISTRIBUIDOR HOSPITALAR | 481 a 483 |
+| CAPÍTULO LXXI | DAS OPERAÇÕES COM CAMINHÃO, ÔNIBUS, MICRO-ÔNIBUS E SEUS CHASSIS |  |
+| Seção I | Disposições Gerais | 484 e 485 |
+| Seção II | Das Operações de Exportação de Chassi de Caminhão que Antecedem a Exportação (Protocolo ICMS 19/96) | 486 a 490 |
+| Seção III | Das Operações com Chassi de Ônibus e de Micro-Ônibus que Antecedem a Exportação (Protocolo ICMS 02/06) | 491 a 491-E |
+| Seção IV | Das Operações que Antecedem a Exportação de Ônibus e Micro-Ônibus (Protocolo ICMS 28/08) | 491-F a 491-L |
+| Seção V | Das Operações de Remessa para Industrialização Antecipada de Chassis de Ônibus, de Micro-Ônibus e de Caminhões, para Posterior Comercialização (Protocolo ICMS 27/24) | 491-M |
+| Subseção I | Da Remessa para Industrialização | 491-N |
+| Subseção II | Da Remessa para Comercialização | 491-O e 491-P |
+| CAPÍTULO LXXII | DAS OPERAÇÕES DE EXPORTAÇÃO DE CHASSI DE CAMINHÃO QUE ANTECEDEM À EXPORTAÇÃO (Revogado) | 492 a 497 |
+| CAPÍTULO LXXIII | DAS OPERAÇÕES DE CIRCULAÇÃO E PRESTAÇÕES DE SERVIÇO DE TRANSPORTE DE GÁS NATURAL POR MEIO DE GASODUTO |  |
+| Seção I | Do Tratamento Diferenciado | 498 a 500 |
+| Seção II | Da Operação e da Prestação de Serviço de Transporte Dutoviário de Gás Natural |  |
+| Subseção I | Da Contratação pelo Remetente do Gás Natural | 501 e 502 |
+| Subseção II | Da Contratação pelo Destinatário do Gás Natural | 503 a 505 |
+| Subseção III | Da Contratação pelo Remetente e pelo Destinatário do Gás Natural | 506 e 507 |
+| Subseção IV | Da Transferência de Titularidade do Gás Natural sob Custódia do Transportador | 508 e 509 |
+| Subseção V | Da Contratação de um ou mais Prestadores de Serviço de Transporte de Gás Natural e da Interconexão de Instalações do Gasoduto | 510 e 513 |
+| Subseção VI | Da Solidariedade | 514 |
+| Seção III | Do Estoque De Gás no Interior dos Gasodutos | 515 a 518 |
+| Seção IV | Das Perdas Extraordinárias e Perdas por Força Maior ou Caso Fortuito no Gasoduto |  |
+| Subseção I | Das Perdas Extraordinárias Ocorridas no Gasoduto | 519 e 520 |
+| Subseção II | Das Perdas por Caso Fortuito ou Força Maior | 521 e 522 |
+| CAPÍTULO LXXIV | DA APURAÇÃO DO IMPOSTO INCIDENTE NAS OPERAÇÕES COM BIODIESEL B100 REALIZADAS COM DIFERIMENTO (Revogado) | 523 e 526 |
+| CAPÍTULO LXXV | AS OPERAÇÕES DE RETORNO SIMBÓLICO E NOVO FATURAMENTO DE VEÍCULOS AUTOPROPULSADOS, MÁQUINAS, PLANTADEIRAS, COLHEITADEIRAS, IMPLEMENTOS, PLATAFORMAS E PULVERIZADORES | 527 a 529 |
+| CAPÍTULO LXXVI | DO FORNECIMENTO DE COMBUSTÍVEL SUJEITO À INCIDÊNCIA MONOFÁSICA DO ICMS PARA ORGÃOS DA ADMINISTRAÇÃO PÚBLICA ESTADUAL DIRETA, SUAS FUNDAÇÕES E AUTARQUIAS | 530 e 531 |
+| CAPÍTULO LXXVII | DAS OPERAÇÕES DE VENDA DE MERCADORIAS REALIZADAS DENTRO DE AERONAVES EM VOOS DOMÉSTICOS | 532 a 534 |
+| CAPÍTULO LXXVIII | DA PRODUÇÃO DE OVOS FÉRTEIS MEDIANTE CONTRATO DE INTEGRAÇÃO ENVOLVENDO O TRATO E A ENGORDA DAS AVES POEDEIRAS | 535 a 541 |
 
 ______________________________________________________________________________________________________
+
 Página 5 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-Anexo VIII
-ARTIGOS
-
-PARTE 2
-CAPÍTULO I
-CAPÍTULO II
-CAPÍTULO III
-CAPÍTULO IV
-Seção I
-Seção II
-Seção III
-Seção IV
-Seção V
-CAPÍTULO V
-CAPÍTULO VI
-CAPÍTULO VII
-CAPÍTULO VIII
-CAPÍTULO IX
-CAPÍTULO X
-CAPÍTULO XI
-PARTE 3
-PARTE 4
-PARTE 5
-PARTE 6
-
-DAS DISPOSIÇÕES ESPECIAIS DE TRIBUTAÇÃO (A QUE SE REFERE O
-ART. 225 DA LEI Nº 6.763, DE 26 DE DEZEMBRO DE 1975)
-DO TRATAMENTO TRIBUTÁRIO NA OPERAÇÃO INTERNA COM
-QUEROSENE DE AVIAÇÃO (CONVÊNIO ICMS 188/17)
-DO TRATAMENTO TRIBUTÁRIO NAS OPERAÇÕES COM ARROZ
-DA APROPRIAÇÃO DE CRÉDITO DO ATIVO IMOBILIZADO POR
-INDÚSTRIA
-DO
-TRATAMENTO
-TRIBUTÁRIO
-NAS
-OPERAÇÕES
-COM
-MERCADORIAS DESTINADAS A ESTABELECIMENTOS DA INDÚSTRIA
-NAVAL E DA INDÚSTRIA DE PRODUÇÃO E DE EXPLORAÇÃO DE
-PETRÓLEO E DE GÁS NATURAL
-Disposições Preliminares
-Do Credenciamento do Estabelecimento Industrial Fabricante deste Estado
-para Habilitar-se a Receber Mercadoria com Diferimento e Promover a
-Saída com Isenção ou com Redução de Base de Cálculo do ICMS
-Do diferimento
-Da isenção
-Disposições Gerais
-O TRATAMENTO TRIBUTÁRIO NA OPERAÇÃO COM POLPA,
-EXTRATO, SUCO OU MOLHO DE TOMATE
-DO
-TRATAMENTO
-TRIBUTÁRIO
-NAS
-OPERAÇÕES
-COM
-CARROCERIA, REBOQUE E SEMIRREBOQUE
-DA APROPRIAÇÃO DE CRÉDITO DO ATIVO IMOBILIZADO PELO
-ESTABELECIMENTO PRESTADOR DE SERVIÇO DE TRANSPORTE
-INTERESTADUAL OU INTERMUNICIPAL DE CARGAS
-DAS OPERAÇÕES REALIZADAS POR ESTABELECIMENTOS DO
-SEGMENTO DE ROCHAS ORNAMENTAIS
-DO TRATAMENTO TRIBUTÁRIO NA OPERAÇÃO INTERNA COM
-QUEROSENE DE AVIAÇÃO DESTINADO A VOO DOMÉSTICO
-(CONVÊNIO ICMS 188/17)
-DO TRATAMENTO TRIBUTÁRIO NA REMESSA DE MERCADORIAS DE
-OUTRA UNIDADE DA FEDERAÇÃO PARA OPERADOR LOGÍSTICO
-DESTE ESTADO
-DO TRATAMENTO TRIBUTÁRIO DAS PADARIAS
-DOS MODELOS DE DOCUMENTOS FISCAISDISCIPLINADOS PELO
-ANEXO VIII
-MÁQUINAS, PLANTADEIRAS, COLHEITADEIRAS, IMPLEMENTOS,
-PLATAFORMAS E PULVERIZADORES (a que se refere o § 1º do art. 527 e o
-inciso II do art. 529 da Parte 1 deste anexo)
-ATIVIDADES INDUSTRIAIS
-ATIVIDADES INDUSTRIAIS
-
-PARTE 2
-1º
-2º a 4º
-5º a 7º
-
-8º a 10
-11 a 15
-16
-17 e 18
-19 a 24
-25
-26
-27
-28
-29
-30 e 31
-32
-PARTE 3
-PARTE 4
-PARTE 5
-PARTE 6
+|  |  | ARTIGOS |
+| --- | --- | --- |
+| PARTE 2 | DAS DISPOSIÇÕES ESPECIAIS DE TRIBUTAÇÃO (A QUE SE REFERE O ART. 225 DA LEI Nº 6.763, DE 26 DE DEZEMBRO DE 1975) | PARTE 2 |
+| CAPÍTULO I | DO TRATAMENTO TRIBUTÁRIO NA OPERAÇÃO INTERNA COM QUEROSENE DE AVIAÇÃO (CONVÊNIO ICMS 188/17) | 1º |
+| CAPÍTULO II | DO TRATAMENTO TRIBUTÁRIO NAS OPERAÇÕES COM ARROZ | 2º a 4º |
+| CAPÍTULO III | DA APROPRIAÇÃO DE CRÉDITO DO ATIVO IMOBILIZADO POR INDÚSTRIA | 5º a 7º |
+| CAPÍTULO IV | DO TRATAMENTO TRIBUTÁRIO NAS OPERAÇÕES COM MERCADORIAS DESTINADAS A ESTABELECIMENTOS DA INDÚSTRIA NAVAL E DA INDÚSTRIA DE PRODUÇÃO E DE EXPLORAÇÃO DE PETRÓLEO E DE GÁS NATURAL |  |
+| Seção I | Disposições Preliminares | 8º a 10 |
+| Seção II | Do Credenciamento do Estabelecimento Industrial Fabricante deste Estado para Habilitar-se a Receber Mercadoria com Diferimento e Promover a Saída com Isenção ou com Redução de Base de Cálculo do ICMS | 11 a 15 |
+| Seção III | Do diferimento | 16 |
+| Seção IV | Da isenção | 17 e 18 |
+| Seção V | Disposições Gerais | 19 a 24 |
+| CAPÍTULO V | O TRATAMENTO TRIBUTÁRIO NA OPERAÇÃO COM POLPA, EXTRATO, SUCO OU MOLHO DE TOMATE | 25 |
+| CAPÍTULO VI | DO TRATAMENTO TRIBUTÁRIO NAS OPERAÇÕES COM CARROCERIA, REBOQUE E SEMIRREBOQUE | 26 |
+| CAPÍTULO VII | DA APROPRIAÇÃO DE CRÉDITO DO ATIVO IMOBILIZADO PELO ESTABELECIMENTO PRESTADOR DE SERVIÇO DE TRANSPORTE INTERESTADUAL OU INTERMUNICIPAL DE CARGAS | 27 |
+| CAPÍTULO VIII | DAS OPERAÇÕES REALIZADAS POR ESTABELECIMENTOS DO SEGMENTO DE ROCHAS ORNAMENTAIS | 28 |
+| CAPÍTULO IX | DO TRATAMENTO TRIBUTÁRIO NA OPERAÇÃO INTERNA COM QUEROSENE DE AVIAÇÃO DESTINADO A VOO DOMÉSTICO (CONVÊNIO ICMS 188/17) | 29 |
+| CAPÍTULO X | DO TRATAMENTO TRIBUTÁRIO NA REMESSA DE MERCADORIAS DE OUTRA UNIDADE DA FEDERAÇÃO PARA OPERADOR LOGÍSTICO DESTE ESTADO | 30 e 31 |
+| CAPÍTULO XI | DO TRATAMENTO TRIBUTÁRIO DAS PADARIAS | 32 |
+| PARTE 3 | DOS MODELOS DE DOCUMENTOS FISCAISDISCIPLINADOS PELO ANEXO VIII | PARTE 3 |
+| PARTE 4 | MÁQUINAS, PLANTADEIRAS, COLHEITADEIRAS, IMPLEMENTOS, PLATAFORMAS E PULVERIZADORES (a que se refere o § 1º do art. 527 e o inciso II do art. 529 da Parte 1 deste anexo) | PARTE 4 |
+| PARTE 5 | ATIVIDADES INDUSTRIAIS | PARTE 5 |
+| PARTE 6 | ATIVIDADES INDUSTRIAIS | PARTE 6 |
 
 ______________________________________________________________________________________________________
+
 Página 6 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
 
 Anexo VIII
 
@@ -9809,978 +9265,334 @@ V – não alcança produtos sujeitos à tributação com alíquota interna supe
 ______________________________________________________________________________________________________
 Página 148 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-Anexo VIII
+PARTE 3 DOS MODELOS DE DOCUMENTOS FISCAIS
 
-PARTE 3
-DOS MODELOS DE DOCUMENTOS FISCAIS
 DISCIPLINADOS PELO ANEXO VIII
-1 – Autorização para Movimentação de Vasilhames – AMV
-2 – Controle Diário do Saldo de Vasilhames por Marca – SVM
-3 – Consolidação Semanal da Movimentação de Vasilhames – CSM
-4 – Consolidação Mensal da Movimentação de Vasilhames – CMM
-5 – Controle Mensal de Movimentação de Vasilhames por Marca – MVM
-6 – Certificado de Coleta de Óleo Usado
 
-PARTE 4
-MÁQUINAS, PLANTADEIRAS, COLHEITADEIRAS, IMPLEMENTOS,
-PLATAFORMAS E PULVERIZADORES
-(a que se refere o § 1º do art. 527 e o inciso II do art. 529 da Parte 1 deste anexo)
-ITEM
-1
+1 – Autorização para Movimentação de Vasilhames – AMV 2 – Controle Diário do Saldo de Vasilhames por Marca – SVM 3 – Consolidação Semanal da Movimentação de Vasilhames – CSM 4 – Consolidação Mensal da Movimentação de Vasilhames – CMM 5 – Controle Mensal de Movimentação de Vasilhames por Marca – MVM 6 – Certificado de Coleta de Óleo Usado
 
-DESCRIÇÃO TIPI
-NBM/SH
-Tratores (exceto os carros-tratores da posição 87.09), – Outros, com uma potência de
-8701.91.00
-motor, – Não superior a 18 Kw, com tomada de força mecânica ou hidráulica.
-2
-Tratores (exceto os carros-tratores da posição 87.09). – Outros, com uma potência de
-8701.92.00
-motor: – Superior a 18 kW, mas não superior a 37 kW, – Com tomada de força
-mecânica ou hidráulica.
-3
-Tratores (exceto os carros-tratores da posição 87.09) – Outros, com uma potência de
-8701.93.00
-motor: – Superior a 37 kW, mas não superior a 75 kW, – Com tomada de força
-mecânica ou hidráulica.
-4
-Tratores (exceto os carros-tratores da posição 87.09) – Outros, com uma potência de
-8701.94
-motor: superior a 75 kW, mas não superior a 130 kW, outros, Ex 01 – Com tomada
-de força mecânica ou hidráulica.
-5
-Tratores (exceto os carros-tratores da posição 87.09) Outros, com uma potência de
-8701.95
-motor: – Superior a 130 kW, Outros. Ex 01 – Com tomada de força mecânica ou
-hidráulica.
-6
-Tratores (exceto os carros-tratores da posição 87.09). Tratores de lagartas (esteiras).
-8701.30.00
-7
-Reboques e semirreboques, para quaisquer veículos; outros veículos não
-8716.20.00
-autopropulsados; suas partes. – Reboques e semirreboques, autocarregáveis ou
-autodescarregáveis, para usos agrícolas.
-8
-Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as
-8433.51.00
-enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas
-para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da
-posição 84.37. – Colheitadeiras combinadas com debulhadoras (Ceifeiras
-debulhadoras).
-9
-Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as
-8433.59.90
-enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas
-para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da
-posição 84.37. – Outros – Outros.
-10
-Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as
-8433.59.19
-enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas
-para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da
-posição 84.37. – Outros – outras.
-11
-Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as
-8433.20.90
-enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas
-para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da
-posição 84.37.- Ceifeiras, incluindo as barras de corte para montagem em tratores –
-outras.
-12
-Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as
-8433.30.00
-enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas
-para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da
-posição 84.37 – Outras máquinas e aparelhos para colher e dispor o feno.
-13
-Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as
-8433.40.00
-enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas
-para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da
-posição 84.37. – Enfardadeiras de palha ou de forragem, incluindo as enfardadeirasapanhadeiras.
-14
-Aparelhos mecânicos (mesmo manuais) para projetar, dispersar ou pulverizar líquidos
-8424.49.00
-ou pós; extintores, mesmo carregados; pistolas aerográficas e aparelhos semelhantes;
+PARTE 4 MÁQUINAS, PLANTADEIRAS, COLHEITADEIRAS, IMPLEMENTOS,
+
+PLATAFORMAS E PULVERIZADORES (a que se refere o § 1º do art. 527 e o inciso II do art. 529 da Parte 1 deste anexo)
+
+| ITEM | DESCRIÇÃO TIPI | NBM/SH |
+| --- | --- | --- |
+| 1 | Tratores (exceto os carros-tratores da posição 87.09), – Outros, com uma potência de motor, – Não superior a 18 Kw, com tomada de força mecânica ou hidráulica. | 8701.91.00 |
+| 2 | Tratores (exceto os carros-tratores da posição 87.09). – Outros, com uma potência de motor: – Superior a 18 kW, mas não superior a 37 kW, – Com tomada de força mecânica ou hidráulica. | 8701.92.00 |
+| 3 | Tratores (exceto os carros-tratores da posição 87.09) – Outros, com uma potência de motor: – Superior a 37 kW, mas não superior a 75 kW, – Com tomada de força mecânica ou hidráulica. | 8701.93.00 |
+| 4 | Tratores (exceto os carros-tratores da posição 87.09) – Outros, com uma potência de motor: superior a 75 kW, mas não superior a 130 kW, outros, Ex 01 – Com tomada de força mecânica ou hidráulica. | 8701.94 |
+| 5 | Tratores (exceto os carros-tratores da posição 87.09) Outros, com uma potência de motor: – Superior a 130 kW, Outros. Ex 01 – Com tomada de força mecânica ou hidráulica. | 8701.95 |
+| 6 | Tratores (exceto os carros-tratores da posição 87.09). Tratores de lagartas (esteiras). | 8701.30.00 |
+| 7 | Reboques e semirreboques, para quaisquer veículos; outros veículos não autopropulsados; suas partes. – Reboques e semirreboques, autocarregáveis ou autodescarregáveis, para usos agrícolas. | 8716.20.00 |
+| 8 | Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da posição 84.37. – Colheitadeiras combinadas com debulhadoras (Ceifeiras debulhadoras). | 8433.51.00 |
+| 9 | Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da posição 84.37. – Outros – Outros. | 8433.59.90 |
+| 10 | Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da posição 84.37. – Outros – outras. | 8433.59.19 |
+| 11 | Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da posição 84.37.- Ceifeiras, incluindo as barras de corte para montagem em tratores – outras. | 8433.20.90 |
+| 12 | Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da posição 84.37 – Outras máquinas e aparelhos para colher e dispor o feno. | 8433.30.00 |
+| 13 | Máquinas e aparelhos para colheita ou debulha de produtos agrícolas, incluindo as enfardadeiras de palha ou forragem; cortadores de grama (relva) e ceifeiras; máquinas para limpar ou selecionar ovos, fruta ou outros produtos agrícolas, exceto as da posição 84.37. – Enfardadeiras de palha ou de forragem, incluindo as enfardadeiras- apanhadeiras. | 8433.40.00 |
+| 14 | Aparelhos mecânicos (mesmo manuais) para projetar, dispersar ou pulverizar líquidos ou pós; extintores, mesmo carregados; pistolas aerográficas e aparelhos semelhantes; | 8424.49.00 |
+
 ______________________________________________________________________________________________________
+
 Página 149 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
-ITEM
-15
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-16
-
-17
-
-18
-
-19
-20
-
-21
+| ITEM | DESCRIÇÃO TIPI | NBM/SH |
+| --- | --- | --- |
+|  | máquinas e aparelhos de jato de areia, de jato de vapor e aparelhos de jato semelhantes-outros. |  |
+| 15 | Máquinas e aparelhos de uso agrícola, hortícola ou florestal, para preparação ou trabalho do solo ou para cultura; rolos para gramados (relvados) ou para campos de esporte – Semeadores, plantadores e transplantadores:- Semeadores, plantadores e transplantadores, de plantio direto – Semeadores-adubadores. | 8432.31.10 |
+| 16 | Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pásmecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolosou cilindros compressores, autopropulsados. Pás mecânicas, escavadores, carregadoras e pás carregadoras:- Carregadoras e pás carregadoras, de carregamento frontal – outras. | 8429.51.99 |
+| 17 | Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou cilindros compressores, autopropulsados. – Bulldozers e angledozers: – De lagartas (esteiras) – outras. | 8429.11.90 |
+| 18 | Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou cilindros compressores, autopropulsados. – Máquinas cuja superestrutura é capaz de efetuar uma rotação de 360° – Escavadores – outras | 8429.52.19 |
+| 19 | Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou cilindros compressores, autopropulsados – Niveladores – outros. | 8429.20.90 |
+| 20 | Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou cilindros compressores, autopropulsados. – Pás mecânicas, escavadores, carregadoras e pás carregadoras: – outras. | 8429.59.00 |
+| 21 | Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou cilindros compressores, autopropulsados. Pás mecânicas, escavadores, carregadoras e pás carregadoras:- Carregadoras e pás carregadoras, de carregamento frontal – De potência no volante inferior ou igual a 43,99 kW (59 HP). | 8429.51.92 |
+| 22 | Revogado |  |
+| 23 | Cabeçotes florestais para corte e desgalhe de árvores plantadas ou de reflorestamento. | 8436.99.00 |
+| 24 | Simulador virtual de operação de máquina autopropulsora sobre rodas para abate de árvores, desgalhe e recorte de toras, tipo harvester, completo, modelo T300. | 9023.00.00 |
+| 25 | Equipamentos florestais picadores de disco, motores com potência de até 1.200HP, rebocáveis, utilizados para a produção de cavacos destinados à fabricação de celulose, paletes, chapas e biomassa. | 8436.80.00 |
+| 26 | Cabeçotes de corte e acumulação de árvores. | 8436.99.00 |
+| 27 | Par de esteiras p/ FW e HV/Pneu. | 8436.99.00 |
+| 28 | Guincho de tração para acoplamento com capacidade inferior ou igual a 100T. | 8425.39.10 |
+| 29 | Cabeçotes tipo “feller” de disco com rotação constante para derrubada de múltiplas árvores plantadas ou de reflorestamento, para aplicação em escavadeiras hidráulicas de grande porte preparadas para cabeçote “feller” de disco, bem como em máquinas dedicadas à função “feller” denominadas “fellers buncher”, contendo acionamento da serra por motor de pistões axiais com deslocamento variável, com capacidade de corte entre 500 e 560 mm, capacidade de acúmulo entre 0,48 e 0,64 m² e abertura do cabeçote entre 770 e 1.300 mm. | 8436.99.00 |
+| 30 | Cabeçotes florestais para corte e desgalhe de árvores plantadas ou de reflorestamento. | 8436.99.00 |
+| 31 | Scrapers – Não Autopropulsado. | 8430.69.90 |
+| 32 | Plantadeira D-BAUER. | 8432.31.90 |
+| 33 | Aerador de Solo. | 8432.80.00 |
+| 34 | Plantadeira de Cana (Distribuidor de cana DC1102 Green Systen – Plataforma de Cana PP1102). | 8432.31.90 |
+| 35 | Máquina, aparelho distribuidor de adubo e fertilizantes. | 8432.42.00 |
 
 (216)
 
-22
-23
-24
-25
-26
-27
-28
-29
-
-30
-31
-32
-33
-34
-35
-
-DESCRIÇÃO TIPI
-máquinas e aparelhos de jato de areia, de jato de vapor e aparelhos de jato
-semelhantes-outros.
-Máquinas e aparelhos de uso agrícola, hortícola ou florestal, para preparação ou
-trabalho do solo ou para cultura; rolos para gramados (relvados) ou para campos de
-esporte – Semeadores, plantadores e transplantadores:- Semeadores, plantadores e
-transplantadores, de plantio direto – Semeadores-adubadores.
-Bulldozers,
-angledozers,
-niveladores,
-raspo-transportadores
-(scrapers),
-pásmecânicas, escavadores, carregadoras e pás carregadoras, compactadores e
-rolosou cilindros compressores, autopropulsados. Pás mecânicas, escavadores,
-carregadoras e pás carregadoras:- Carregadoras e pás carregadoras, de carregamento
-frontal – outras.
-Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás
-mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou
-cilindros compressores, autopropulsados. – Bulldozers e angledozers: – De lagartas
-(esteiras) – outras.
-Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás
-mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou
-cilindros compressores, autopropulsados. – Máquinas cuja superestrutura é capaz de
-efetuar uma rotação de 360° – Escavadores – outras
-Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás
-mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou
-cilindros compressores, autopropulsados – Niveladores – outros.
-Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás
-mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou
-cilindros compressores, autopropulsados. – Pás mecânicas, escavadores, carregadoras
-e pás carregadoras: – outras.
-Bulldozers, angledozers, niveladores, raspo-transportadores (scrapers), pás
-mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou
-cilindros compressores, autopropulsados. Pás mecânicas, escavadores, carregadoras e
-pás carregadoras:- Carregadoras e pás carregadoras, de carregamento frontal – De
-potência no volante inferior ou igual a 43,99 kW (59 HP).
-Revogado
-Cabeçotes florestais para corte e desgalhe de árvores plantadas ou de reflorestamento.
-Simulador virtual de operação de máquina autopropulsora sobre rodas para abate de
-árvores, desgalhe e recorte de toras, tipo harvester, completo, modelo T300.
-Equipamentos florestais picadores de disco, motores com potência de até 1.200HP,
-rebocáveis, utilizados para a produção de cavacos destinados à fabricação de celulose,
-paletes, chapas e biomassa.
-Cabeçotes de corte e acumulação de árvores.
-Par de esteiras p/ FW e HV/Pneu.
-Guincho de tração para acoplamento com capacidade inferior ou igual a 100T.
-Cabeçotes tipo “feller” de disco com rotação constante para derrubada de múltiplas
-árvores plantadas ou de reflorestamento, para aplicação em escavadeiras hidráulicas
-de grande porte preparadas para cabeçote “feller” de disco, bem como em máquinas
-dedicadas à função “feller” denominadas “fellers buncher”, contendo acionamento da
-serra por motor de pistões axiais com deslocamento variável, com capacidade de corte
-entre 500 e 560 mm, capacidade de acúmulo entre 0,48 e 0,64 m² e abertura do
-cabeçote entre 770 e 1.300 mm.
-Cabeçotes florestais para corte e desgalhe de árvores plantadas ou de reflorestamento.
-Scrapers – Não Autopropulsado.
-Plantadeira D-BAUER.
-Aerador de Solo.
-Plantadeira de Cana (Distribuidor de cana DC1102 Green Systen – Plataforma de
-Cana PP1102).
-Máquina, aparelho distribuidor de adubo e fertilizantes.
-
-Anexo VIII
-NBM/SH
-8432.31.10
-
-8429.51.99
-
-8429.11.90
-
-8429.52.19
-
-8429.20.90
-8429.59.00
-
-8429.51.92
-
-8436.99.00
-9023.00.00
-8436.80.00
-8436.99.00
-8436.99.00
-8425.39.10
-8436.99.00
-
-8436.99.00
-8430.69.90
-8432.31.90
-8432.80.00
-8432.31.90
-8432.42.00
-
 ______________________________________________________________________________________________________
+
 Página 150 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-Anexo VIII
+PARTE 5 ATIVIDADES INDUSTRIAIS (a que se refere o art. 5º da Parte 2 deste anexo)
 
-PARTE 5
-ATIVIDADES INDUSTRIAIS
-(a que se refere o art. 5º da Parte 2 deste anexo)
-ITEM
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
+| ITEM | ATIVIDADE | CNAE |
+| --- | --- | --- |
+| 1 | Fabricação de aguardente de cana-de-açúcar. | 1111-9/01 |
+| 2 | Fabricação de outras aguardentes e bebidas destiladas. | 1111-9/02 |
+| 3 | Fabricação de vinho. | 1112-7/00 |
+| 4 | Fabricação de malte, inclusive malte uísque. | 1113 -5/01 |
+| 5 | Fabricação de cervejas e chopes. | 1113-5/02 |
+| 6 | Fabricação de águas envasadas. | 1121-6/00 |
+| 7 | Fabricação de refrigerantes. | 1122-4/01 |
+| 8 | Fabricação de chá mate e outros chás prontos para consumo. | 1122-4/02 |
+| 9 | Fabricação de refrescos, xaropes e pós para refrescos, exceto refrescos de frutas. | 1122-4/03 |
+| 10 | Fabricação de outras bebidas não-alcoólicas não especificadas anteriormente. | 1122-4/99 |
+| 11 | Preparação e fiação de fibras de algodão. | 1311-1/00 |
+| 12 | Preparação e fiação de fibras têxteis naturais, exceto algodão. | 1312-0/00 |
+| 13 | Fiação de fibras artificiais e sintéticas. | 1313-8/00 |
+| 14 | Fabricação de linhas para costurar e bordar. | 1314-6/00 |
+| 15 | Tecelagem de fios de algodão. | 1321-9/00 |
+| 16 | Tecelagem de fios de fibras têxteis naturais, exceto algodão. | 1322-7/00 |
+| 17 | Tecelagem de fios de fibras artificiais e sintéticas. | 1323-5/00 |
+| 18 | Fabricação de artefatos têxteis para uso doméstico. | 1351-1/00 |
+| 19 | Fabricação de artefatos de tapeçaria. | 1352-9/00 |
+| 20 | Fabricação de artefatos de cordoaria. | 1353-7/00 |
+| 21 | Fabricação de tecidos especiais, inclusive artefatos. | 1354-5/00 |
+| 22 | Fabricação de outros produtos têxteis não especificados anteriormente. | 1359-6/00 |
+| 23 | Confecção de roupas íntimas. | 1411-8/01 |
+| 24 | Facção de roupas íntimas. | 1411-8/02 |
+| 25 | Confecção de peças do vestuário, exceto roupas íntimas e as confeccionadas sob medida. | 1412-6/01 |
+| 26 | Confecção, sob medida, de peças do vestuário, exceto roupas íntimas. | 1412-6/02 |
+| 27 | Facção de peças do vestuário, exceto roupas íntimas. | 1412-6/03 |
+| 28 | Confecção de roupas profissionais, exceto sob medida. | 1413-4/01 |
+| 29 | Confecção, sob medida, de roupas profissionais. | 1413-4/02 |
+| 30 | Fabricação de acessórios do vestuário, exceto para segurança e proteção. | 1414-2/00 |
+| 31 | Fabricação de meias. | 1421-5/00 |
+| 32 | Fabricação de artigos do vestuário, produzidos em malharias e tricotagens, exceto meias. | 1422-3/00 |
+| 33 | Fabricação de artigos para viagem, bolsas e semelhantes de qualquer material. | 1521-1/00 |
+| 34 | Fabricação de artefatos de couro não especificados anteriormente. | 1529-7/00 |
+| 35 | Fabricação de calçados de couro. | 1531-9/01 |
+| 36 | Acabamento de calçados de couro sob contrato. | 1531-9/02 |
+| 37 | Fabricação de tênis de qualquer material. | 1532-7/00 |
+| 38 | Fabricação de calçados de material sintético. | 1533-5/00 |
+| 39 | Fabricação de calçados de materiais não especificados anteriormente. | 1539-4/00 |
+| 40 | Fabricação de papel. | 1721-4/00 |
+| 41 | Fabricação de cartolina e papel-cartão. | 1722-2/00 |
+| 42 | Fabricação de embalagens de papel. | 1731-1/00 |
+| 43 | Fabricação de embalagens de cartolina e papel-cartão. | 1732-0/00 |
+| 44 | Fabricação de chapas e de embalagens de papelão ondulado. | 1733-8/00 |
+| 45 | Fabricação de formulários contínuos. | 1741-9/01 |
+| 46 | Fabricação de produtos de papel, cartolina, papel-cartão e papelão ondulado para uso comercial e de escritório. | 1741-9/02 |
+| 47 | Fabricação de fraldas descartáveis. | 1742-7/01 |
+| 48 | Fabricação de absorventes higiênicos. | 1742-7/02 |
+| 49 | Fabricação de produtos de papel para uso doméstico e higiênico-sanitário não especificados anteriormente. | 1742-7/99 |
+| 50 | Fabricação de produtos de pastas celulósicas, papel, cartolina, papel-cartão e papelão ondulado não especificados anteriormente. | 1749-4/00 |
+| 51 | Fabricação de produtos petroquímicos básicos. | 2021-5/00 |
+| 52 | Fabricação de intermediários para plastificantes, resinas e fibras. | 2022-3/00 |
+| 53 | Fabricação de produtos químicos orgânicos não especificados anteriormente. | 2029-1/00 |
+| 54 | Fabricação de sabões e detergentes sintéticos. | 2061-4/00 |
+| 55 | Fabricação de produtos de limpeza e polimento. | 2062-2/00 |
 
-ATIVIDADE
-CNAE
-Fabricação de aguardente de cana-de-açúcar.
-1111-9/01
-Fabricação de outras aguardentes e bebidas destiladas.
-1111-9/02
-Fabricação de vinho.
-1112-7/00
-Fabricação de malte, inclusive malte uísque.
-1113 -5/01
-Fabricação de cervejas e chopes.
-1113-5/02
-Fabricação de águas envasadas.
-1121-6/00
-Fabricação de refrigerantes.
-1122-4/01
-Fabricação de chá mate e outros chás prontos para consumo.
-1122-4/02
-Fabricação de refrescos, xaropes e pós para refrescos, exceto refrescos de frutas.
-1122-4/03
-Fabricação de outras bebidas não-alcoólicas não especificadas anteriormente.
-1122-4/99
-Preparação e fiação de fibras de algodão.
-1311-1/00
-Preparação e fiação de fibras têxteis naturais, exceto algodão.
-1312-0/00
-Fiação de fibras artificiais e sintéticas.
-1313-8/00
-Fabricação de linhas para costurar e bordar.
-1314-6/00
-Tecelagem de fios de algodão.
-1321-9/00
-Tecelagem de fios de fibras têxteis naturais, exceto algodão.
-1322-7/00
-Tecelagem de fios de fibras artificiais e sintéticas.
-1323-5/00
-Fabricação de artefatos têxteis para uso doméstico.
-1351-1/00
-Fabricação de artefatos de tapeçaria.
-1352-9/00
-Fabricação de artefatos de cordoaria.
-1353-7/00
-Fabricação de tecidos especiais, inclusive artefatos.
-1354-5/00
-Fabricação de outros produtos têxteis não especificados anteriormente.
-1359-6/00
-Confecção de roupas íntimas.
-1411-8/01
-Facção de roupas íntimas.
-1411-8/02
-Confecção de peças do vestuário, exceto roupas íntimas e as confeccionadas sob medida.
-1412-6/01
-Confecção, sob medida, de peças do vestuário, exceto roupas íntimas.
-1412-6/02
-Facção de peças do vestuário, exceto roupas íntimas.
-1412-6/03
-Confecção de roupas profissionais, exceto sob medida.
-1413-4/01
-Confecção, sob medida, de roupas profissionais.
-1413-4/02
-Fabricação de acessórios do vestuário, exceto para segurança e proteção.
-1414-2/00
-Fabricação de meias.
-1421-5/00
-Fabricação de artigos do vestuário, produzidos em malharias e tricotagens, exceto meias.
-1422-3/00
-Fabricação de artigos para viagem, bolsas e semelhantes de qualquer material.
-1521-1/00
-Fabricação de artefatos de couro não especificados anteriormente.
-1529-7/00
-Fabricação de calçados de couro.
-1531-9/01
-Acabamento de calçados de couro sob contrato.
-1531-9/02
-Fabricação de tênis de qualquer material.
-1532-7/00
-Fabricação de calçados de material sintético.
-1533-5/00
-Fabricação de calçados de materiais não especificados anteriormente.
-1539-4/00
-Fabricação de papel.
-1721-4/00
-Fabricação de cartolina e papel-cartão.
-1722-2/00
-Fabricação de embalagens de papel.
-1731-1/00
-Fabricação de embalagens de cartolina e papel-cartão.
-1732-0/00
-Fabricação de chapas e de embalagens de papelão ondulado.
-1733-8/00
-Fabricação de formulários contínuos.
-1741-9/01
-Fabricação de produtos de papel, cartolina, papel-cartão e papelão ondulado para uso comercial
-46
-1741-9/02
-e de escritório.
-47
-Fabricação de fraldas descartáveis.
-1742-7/01
-48
-Fabricação de absorventes higiênicos.
-1742-7/02
-Fabricação de produtos de papel para uso doméstico e higiênico-sanitário não especificados
-49
-1742-7/99
-anteriormente.
-Fabricação de produtos de pastas celulósicas, papel, cartolina, papel-cartão e papelão ondulado
-50
-1749-4/00
-não especificados anteriormente.
-51
-Fabricação de produtos petroquímicos básicos.
-2021-5/00
-52
-Fabricação de intermediários para plastificantes, resinas e fibras.
-2022-3/00
-53
-Fabricação de produtos químicos orgânicos não especificados anteriormente.
-2029-1/00
-54
-Fabricação de sabões e detergentes sintéticos.
-2061-4/00
-55
-Fabricação de produtos de limpeza e polimento.
-2062-2/00
 ______________________________________________________________________________________________________
+
 Página 151 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
-ITEM
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-73
-74
-75
-76
-77
-78
-79
-80
-81
-82
-83
-84
-85
-86
-87
-88
-89
-90
-91
-92
-93
-94
-95
-96
-97
-98
-99
-100
-101
-102
-103
-104
-105
-106
-107
-108
-109
-110
-111
-112
-113
-114
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-ATIVIDADE
-Fabricação de cosméticos, produtos de perfumaria e de higiene pessoal.
-Fabricação de tintas, vernizes, esmaltes e lacas.
-Fabricação de tintas de impressão.
-Fabricação de impermeabilizantes, solventes e produtos afins.
-Fabricação de adesivos e selantes.
-Fabricação de pólvoras, explosivos e detonantes.
-Fabricação de artigos pirotécnicos.
-Fabricação de fósforos de segurança.
-Fabricação de aditivos de uso industrial.
-Fabricação de catalisadores.
-Fabricação de chapas, filmes, papéis e outros materiais e produtos químicos para fotografia.
-Fabricação de outros produtos químicos não especificados anteriormente.
-Fabricação de medicamentos alopáticos para uso humano.
-Fabricação de medicamentos homeopáticos para uso humano.
-Fabricação de medicamentos fitoterápicos para uso humano.
-Fabricação de medicamentos para uso veterinário.
-Fabricação de preparações farmacêuticas.
-Fabricação de pneumáticos e de câmaras de ar.
-Reforma de pneumáticos usados.
-Fabricação de artefatos de borracha não especificados anteriormente.
-Fabricação de laminados planos e tubulares de material plástico.
-Fabricação de embalagens de material plástico.
-Fabricação de tubos e acessórios de material plástico para uso na construção.
-Fabricação de artefatos de material plástico para uso pessoal e doméstico.
-Fabricação de artefatos de material plástico para usos industriais.
-Fabricação de artefatos de material plástico para uso na construção, exceto tubos e acessórios.
-Fabricação de artefatos de material plástico para outros usos não especificados anteriormente.
-Fabricação de vidro plano e de segurança.
-Fabricação de embalagens de vidro.
-Fabricação de artigos de vidro.
-Fabricação de estruturas pré-moldadas de concreto armado, em série e sob encomenda.
-Fabricação de artefatos de cimento para uso na construção.
-Fabricação de artefatos de fibrocimento para uso na construção.
-Fabricação de casas pré-moldadas de concreto.
-Preparação de massa de concreto e argamassa para construção.
-Fabricação de outros artefatos e produtos de concreto, cimento, fibrocimento, gesso e materiais
-semelhantes.
-Fabricação de produtos cerâmicos refratários.
-Fabricação de azulejos e pisos.
-Fabricação de artefatos de cerâmica e barro cozido para uso na construção, exceto azulejos e
-pisos.
-Fabricação de material sanitário de cerâmica.
-Fabricação de produtos cerâmicos não refratários não especificados anteriormente.
-Britamento de pedras, exceto associado à extração.
-Aparelhamento de pedras para construção, exceto associado à extração.
-Aparelhamento de placas e execução de trabalhos em mármore, granito, ardósia e outras pedras.
-Fabricação de cal e gesso.
-Decoração, lapidação, gravação, vitrificação e outros trabalhos em cerâmica, louça, vidro e
-cristal.
-Fabricação de outros produtos de minerais não metálicos não especificados anteriormente.
-Produção de semi-acabados de aço.
-Produção de laminados planos de aço ao carbono, revestidos ou não.
-Produção de laminados planos de aços especiais.
-Produção de tubos de aço sem costura.
-Produção de laminados longos de aço, exceto tubos.
-Produção de arames de aço.
-Produção de relaminados, trefilados e perfilados de aço, exceto arames.
-Produção de alumínio e suas ligas em formas primárias.
-Produção de laminados de alumínio.
-Metalurgia dos metais preciosos.
-Metalurgia do cobre.
-Produção de zinco em formas primárias.
-
-Anexo VIII
-CNAE
-2063-1/00
-2071-1/00
-2072-0/00
-2073-8/00
-2091-6/00
-2092-4/01
-2092-4/02
-2092-4/03
-2093-2/00
-2094-1/00
-2099-1/01
-2099-1/99
-2121-1/01
-2121-1/02
-2121-1/03
-2122-0/00
-2123-8/00
-2211-1/00
-2212-9/00
-2219-6/00
-2221-8/00
-2222-6/00
-2223-4/00
-2229-3/01
-2229-3/02
-2229-3/03
-2229-3/99
-2311-7/00
-2312-5/00
-2319-2/00
-2330-3/01
-2330-3/02
-2330-3/03
-2330-3/04
-2330-3/05
-2330-3/99
-2341-9/00
-2342-7/01
-2342-7/02
-2349-4/01
-2349-4/99
-2391-5/01
-2391-5/02
-2391-5/03
-2392-3/00
-2399-1/01
-2399-1/99
-2421-1/00
-2422-9/01
-2422-9/02
-2423-7/01
-2423-7/02
-2424-5/01
-2424-5/02
-2441-5/01
-2441-5/02
-2442-3/00
-2443-1/00
-2449-1/01
+| ITEM | ATIVIDADE | CNAE |
+| --- | --- | --- |
+| 56 | Fabricação de cosméticos, produtos de perfumaria e de higiene pessoal. | 2063-1/00 |
+| 57 | Fabricação de tintas, vernizes, esmaltes e lacas. | 2071-1/00 |
+| 58 | Fabricação de tintas de impressão. | 2072-0/00 |
+| 59 | Fabricação de impermeabilizantes, solventes e produtos afins. | 2073-8/00 |
+| 60 | Fabricação de adesivos e selantes. | 2091-6/00 |
+| 61 | Fabricação de pólvoras, explosivos e detonantes. | 2092-4/01 |
+| 62 | Fabricação de artigos pirotécnicos. | 2092-4/02 |
+| 63 | Fabricação de fósforos de segurança. | 2092-4/03 |
+| 64 | Fabricação de aditivos de uso industrial. | 2093-2/00 |
+| 65 | Fabricação de catalisadores. | 2094-1/00 |
+| 66 | Fabricação de chapas, filmes, papéis e outros materiais e produtos químicos para fotografia. | 2099-1/01 |
+| 67 | Fabricação de outros produtos químicos não especificados anteriormente. | 2099-1/99 |
+| 68 | Fabricação de medicamentos alopáticos para uso humano. | 2121-1/01 |
+| 69 | Fabricação de medicamentos homeopáticos para uso humano. | 2121-1/02 |
+| 70 | Fabricação de medicamentos fitoterápicos para uso humano. | 2121-1/03 |
+| 71 | Fabricação de medicamentos para uso veterinário. | 2122-0/00 |
+| 72 | Fabricação de preparações farmacêuticas. | 2123-8/00 |
+| 73 | Fabricação de pneumáticos e de câmaras de ar. | 2211-1/00 |
+| 74 | Reforma de pneumáticos usados. | 2212-9/00 |
+| 75 | Fabricação de artefatos de borracha não especificados anteriormente. | 2219-6/00 |
+| 76 | Fabricação de laminados planos e tubulares de material plástico. | 2221-8/00 |
+| 77 | Fabricação de embalagens de material plástico. | 2222-6/00 |
+| 78 | Fabricação de tubos e acessórios de material plástico para uso na construção. | 2223-4/00 |
+| 79 | Fabricação de artefatos de material plástico para uso pessoal e doméstico. | 2229-3/01 |
+| 80 | Fabricação de artefatos de material plástico para usos industriais. | 2229-3/02 |
+| 81 | Fabricação de artefatos de material plástico para uso na construção, exceto tubos e acessórios. | 2229-3/03 |
+| 82 | Fabricação de artefatos de material plástico para outros usos não especificados anteriormente. | 2229-3/99 |
+| 83 | Fabricação de vidro plano e de segurança. | 2311-7/00 |
+| 84 | Fabricação de embalagens de vidro. | 2312-5/00 |
+| 85 | Fabricação de artigos de vidro. | 2319-2/00 |
+| 86 | Fabricação de estruturas pré-moldadas de concreto armado, em série e sob encomenda. | 2330-3/01 |
+| 87 | Fabricação de artefatos de cimento para uso na construção. | 2330-3/02 |
+| 88 | Fabricação de artefatos de fibrocimento para uso na construção. | 2330-3/03 |
+| 89 | Fabricação de casas pré-moldadas de concreto. | 2330-3/04 |
+| 90 | Preparação de massa de concreto e argamassa para construção. | 2330-3/05 |
+| 91 | Fabricação de outros artefatos e produtos de concreto, cimento, fibrocimento, gesso e materiais semelhantes. | 2330-3/99 |
+| 92 | Fabricação de produtos cerâmicos refratários. | 2341-9/00 |
+| 93 | Fabricação de azulejos e pisos. | 2342-7/01 |
+| 94 | Fabricação de artefatos de cerâmica e barro cozido para uso na construção, exceto azulejos e pisos. | 2342-7/02 |
+| 95 | Fabricação de material sanitário de cerâmica. | 2349-4/01 |
+| 96 | Fabricação de produtos cerâmicos não refratários não especificados anteriormente. | 2349-4/99 |
+| 97 | Britamento de pedras, exceto associado à extração. | 2391-5/01 |
+| 98 | Aparelhamento de pedras para construção, exceto associado à extração. | 2391-5/02 |
+| 99 | Aparelhamento de placas e execução de trabalhos em mármore, granito, ardósia e outras pedras. | 2391-5/03 |
+| 100 | Fabricação de cal e gesso. | 2392-3/00 |
+| 101 | Decoração, lapidação, gravação, vitrificação e outros trabalhos em cerâmica, louça, vidro e cristal. | 2399-1/01 |
+| 102 | Fabricação de outros produtos de minerais não metálicos não especificados anteriormente. | 2399-1/99 |
+| 103 | Produção de semi-acabados de aço. | 2421-1/00 |
+| 104 | Produção de laminados planos de aço ao carbono, revestidos ou não. | 2422-9/01 |
+| 105 | Produção de laminados planos de aços especiais. | 2422-9/02 |
+| 106 | Produção de tubos de aço sem costura. | 2423-7/01 |
+| 107 | Produção de laminados longos de aço, exceto tubos. | 2423-7/02 |
+| 108 | Produção de arames de aço. | 2424-5/01 |
+| 109 | Produção de relaminados, trefilados e perfilados de aço, exceto arames. | 2424-5/02 |
+| 110 | Produção de alumínio e suas ligas em formas primárias. | 2441-5/01 |
+| 111 | Produção de laminados de alumínio. | 2441-5/02 |
+| 112 | Metalurgia dos metais preciosos. | 2442-3/00 |
+| 113 | Metalurgia do cobre. | 2443-1/00 |
+| 114 | Produção de zinco em formas primárias. | 2449-1/01 |
 
 ______________________________________________________________________________________________________
+
 Página 152 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
-ITEM
-115
-116
-117
-118
-119
-120
-121
-122
-123
-124
-125
-126
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-ATIVIDADE
-Produção de laminados de zinco.
-Produção de soldas e anodos para galvanoplastia.
-Metalurgia de outros metais não ferrosos e suas ligas não especificados anteriormente.
-Fundição de ferro e aço.
-Fundição de metais não-ferrosos e suas ligas.
-Fabricação de estruturas metálicas.
-Fabricação de esquadrias de metal.
-Fabricação de obras de caldeiraria pesada.
-Produção de forjados de aço.
-Produção de forjados de metais não ferrosos e suas ligas.
-Produção de artefatos estampados de metal.
-Fabricação de Produtos da metalurgia do pó.
-
-127
-
-Serviços de usinagem, solda, tratamento e revestimento em metais.
-
-128
-129
-130
-131
-132
-133
-134
-135
-136
-137
-138
-139
-
-Fabricação de artigos de cutelaria.
-Fabricação de artigos de serralheria, exceto esquadrias.
-Fabricação de ferramentas.
-Fabricação de embalagens metálicas.
-Fabricação de produtos de trefilados de metal padronizados.
-Fabricação de produtos de trefilados de metal, exceto padronizados.
-Fabricação de artigos de metal para uso doméstico e pessoal.
-Serviços de confecção de armações metálicas para a construção.
-Fabricação de outros produtos de metal não especificados anteriormente.
-Fabricação de aparelhos e equipamentos de medida, teste e controle.
-Fabricação de cronômetros e relógios.
-Fabricação de geradores de corrente continua e alternada, peças e acessórios.
-Fabricação de transformadores, indutores, conversores, sincronizadores e semelhantes, peças e
-acessórios.
-Fabricação de motores elétricos, peças e acessórios.
-Fabricação de aparelhos e equipamentos para distribuição e controle de energia elétrica.
-Fabricação de material elétrico para instalações em circuito de consumo.
-Fabricação de fios, cabos e condutores elétricos isolados.
-Fabricação de fogões, refrigeradores e máquinas de lavar e secar para uso doméstico, peças e
-acessórios.
-Fabricação de aparelhos elétricos de uso pessoal, peças e acessórios.
-Fabricação de outros aparelhos eletrodomésticos não especificados anteriormente, peças e
-acessórios.
-Fabricação de eletrodos, contatos e outros artigos de carvão e grafita para uso elétrico,
-eletroímãs e isoladores.
-Fabricação de equipamentos para sinalização e alarme.
-Fabricação de outros equipamentos e aparelhos elétricos não especificados anteriormente.
-Fabricação de motores e turbinas, peças e acessórios, exceto para aviões e veículos rodoviários.
-Fabricação de equipamentos hidráulicos e pneumáticos, peças e acessórios, exceto válvulas.
-Fabricação de válvulas, registros e dispositivos semelhantes, peças e acessórios.
-Fabricação de compressores para uso industrial, peças e acessórios.
-Fabricação de compressores para uso não industrial, peças e acessórios.
-Fabricação de rolamentos para fins industriais.
-Fabricação de equipamentos de transmissão para fins industriais exceto rolamentos.
-Fabricação de fornos industriais, aparelhos e equipamentos não elétricos para instalações
-térmicas, peças e acessórios.
-Fabricação de estufas e fornos elétricos para fins industriais, peças e acessórios.
-Fabricação de máquinas, equipamentos e aparelhos para transporte e elevação de pessoas, peças
-e acessórios.
-Fabricação de máquinas, equipamentos e aparelhos para transporte e elevação de cargas, peças
-e acessórios.
-Fabricação de máquinas e aparelhos de refrigeração e ventilação para uso industrial e comercial,
-peças e acessórios.
-Fabricação de aparelhos e equipamentos de ar condicionado para uso industrial.
-Fabricação de aparelhos e equipamentos de ar condicionado para uso não industrial.
-Fabricação de máquinas e equipamentos para saneamento básico e ambiental, peças e
-acessórios.
-
-140
-141
-142
-143
-144
-145
-146
-147
-148
-149
-150
-151
-152
-153
-154
-155
-156
-157
-158
-159
-160
-161
-162
-163
-164
-165
-
-Anexo VIII
-CNAE
-2449-1/02
-2449-1/03
-2449-1/99
-2451-2/00
-2452-1/00
-2511-0/00
-2512-8/00
-2513-6/00
-2531-4/01
-2531-4/02
-2532-2/01
-2532-2/02
-2539-0/01
-2539-0/02
-2541-1/00
-2542-0/00
-2543-8/00
-2591-8/00
-2592-6/01
-2592-6/02
-2593-4/00
-2599-3/01
-2599-3/99
-2651-5/00
-2652-3/00
-2710-4/01
-2710-4/02
-2710-4/03
-2731-7/00
-2732-5/00
-2733-3/00
-2751-1/00
-2759-7/01
-2759-7/99
-2790-2/01
-2790-2/02
-2790-2/99
-2811-9/00
-2812-7/00
-2813-5/00
-2814-3/01
-2814-3/02
-2815-1/01
-2815-1/02
-2821-6/01
-2821-6/02
-2822-4/01
-2822-4/02
-2823-2/00
-2824-1/01
-2824-1/02
-2825-9/00
+| ITEM | ATIVIDADE | CNAE |
+| --- | --- | --- |
+| 115 | Produção de laminados de zinco. | 2449-1/02 |
+| 116 | Produção de soldas e anodos para galvanoplastia. | 2449-1/03 |
+| 117 | Metalurgia de outros metais não ferrosos e suas ligas não especificados anteriormente. | 2449-1/99 |
+| 118 | Fundição de ferro e aço. | 2451-2/00 |
+| 119 | Fundição de metais não-ferrosos e suas ligas. | 2452-1/00 |
+| 120 | Fabricação de estruturas metálicas. | 2511-0/00 |
+| 121 | Fabricação de esquadrias de metal. | 2512-8/00 |
+| 122 | Fabricação de obras de caldeiraria pesada. | 2513-6/00 |
+| 123 | Produção de forjados de aço. | 2531-4/01 |
+| 124 | Produção de forjados de metais não ferrosos e suas ligas. | 2531-4/02 |
+| 125 | Produção de artefatos estampados de metal. | 2532-2/01 |
+| 126 | Fabricação de Produtos da metalurgia do pó. | 2532-2/02 |
+| 127 | Serviços de usinagem, solda, tratamento e revestimento em metais. | 2539-0/01 2539-0/02 |
+| 128 | Fabricação de artigos de cutelaria. | 2541-1/00 |
+| 129 | Fabricação de artigos de serralheria, exceto esquadrias. | 2542-0/00 |
+| 130 | Fabricação de ferramentas. | 2543-8/00 |
+| 131 | Fabricação de embalagens metálicas. | 2591-8/00 |
+| 132 | Fabricação de produtos de trefilados de metal padronizados. | 2592-6/01 |
+| 133 | Fabricação de produtos de trefilados de metal, exceto padronizados. | 2592-6/02 |
+| 134 | Fabricação de artigos de metal para uso doméstico e pessoal. | 2593-4/00 |
+| 135 | Serviços de confecção de armações metálicas para a construção. | 2599-3/01 |
+| 136 | Fabricação de outros produtos de metal não especificados anteriormente. | 2599-3/99 |
+| 137 | Fabricação de aparelhos e equipamentos de medida, teste e controle. | 2651-5/00 |
+| 138 | Fabricação de cronômetros e relógios. | 2652-3/00 |
+| 139 | Fabricação de geradores de corrente continua e alternada, peças e acessórios. | 2710-4/01 |
+| 140 | Fabricação de transformadores, indutores, conversores, sincronizadores e semelhantes, peças e acessórios. | 2710-4/02 |
+| 141 | Fabricação de motores elétricos, peças e acessórios. | 2710-4/03 |
+| 142 | Fabricação de aparelhos e equipamentos para distribuição e controle de energia elétrica. | 2731-7/00 |
+| 143 | Fabricação de material elétrico para instalações em circuito de consumo. | 2732-5/00 |
+| 144 | Fabricação de fios, cabos e condutores elétricos isolados. | 2733-3/00 |
+| 145 | Fabricação de fogões, refrigeradores e máquinas de lavar e secar para uso doméstico, peças e acessórios. | 2751-1/00 |
+| 146 | Fabricação de aparelhos elétricos de uso pessoal, peças e acessórios. | 2759-7/01 |
+| 147 | Fabricação de outros aparelhos eletrodomésticos não especificados anteriormente, peças e acessórios. | 2759-7/99 |
+| 148 | Fabricação de eletrodos, contatos e outros artigos de carvão e grafita para uso elétrico, eletroímãs e isoladores. | 2790-2/01 |
+| 149 | Fabricação de equipamentos para sinalização e alarme. | 2790-2/02 |
+| 150 | Fabricação de outros equipamentos e aparelhos elétricos não especificados anteriormente. | 2790-2/99 |
+| 151 | Fabricação de motores e turbinas, peças e acessórios, exceto para aviões e veículos rodoviários. | 2811-9/00 |
+| 152 | Fabricação de equipamentos hidráulicos e pneumáticos, peças e acessórios, exceto válvulas. | 2812-7/00 |
+| 153 | Fabricação de válvulas, registros e dispositivos semelhantes, peças e acessórios. | 2813-5/00 |
+| 154 | Fabricação de compressores para uso industrial, peças e acessórios. | 2814-3/01 |
+| 155 | Fabricação de compressores para uso não industrial, peças e acessórios. | 2814-3/02 |
+| 156 | Fabricação de rolamentos para fins industriais. | 2815-1/01 |
+| 157 | Fabricação de equipamentos de transmissão para fins industriais exceto rolamentos. | 2815-1/02 |
+| 158 | Fabricação de fornos industriais, aparelhos e equipamentos não elétricos para instalações térmicas, peças e acessórios. | 2821-6/01 |
+| 159 | Fabricação de estufas e fornos elétricos para fins industriais, peças e acessórios. | 2821-6/02 |
+| 160 | Fabricação de máquinas, equipamentos e aparelhos para transporte e elevação de pessoas, peças e acessórios. | 2822-4/01 |
+| 161 | Fabricação de máquinas, equipamentos e aparelhos para transporte e elevação de cargas, peças e acessórios. | 2822-4/02 |
+| 162 | Fabricação de máquinas e aparelhos de refrigeração e ventilação para uso industrial e comercial, peças e acessórios. | 2823-2/00 |
+| 163 | Fabricação de aparelhos e equipamentos de ar condicionado para uso industrial. | 2824-1/01 |
+| 164 | Fabricação de aparelhos e equipamentos de ar condicionado para uso não industrial. | 2824-1/02 |
+| 165 | Fabricação de máquinas e equipamentos para saneamento básico e ambiental, peças e acessórios. | 2825-9/00 |
 
 ______________________________________________________________________________________________________
+
 Página 153 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
-ITEM
-166
-167
-168
-169
-170
-171
-172
-173
-174
-175
-176
-177
-178
-179
-180
-181
-182
-183
-184
-185
-186
-187
-188
-189
-190
-191
-192
-193
-194
-195
-196
-197
-198
-199
-200
-201
-202
-203
-204
-205
-206
-207
-208
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-ATIVIDADE
-Fabricação de máquinas de escrever, calcular e outros equipamentos não eletrônicos para
-escritório, peças e acessórios.
-Fabricação de outras máquinas e equipamentos de uso geral não especificados anteriormente,
-peças e acessórios.
-Fabricação de máquinas e equipamentos para a prospecção e extração de petróleo, peças e
-acessórios.
-Fabricação de outras máquinas e equipamentos para uso na extração mineral, peças e acessórios,
-exceto na extração de petróleo.
-Fabricação de tratores, peças e acessórios, exceto agrícolas.
-Fabricação de máquinas e equipamentos para terraplenagem, pavimentação e construção, peças
-e acessórios, exceto tratores.
-Fabricação de cabines, carrocerias e reboques para caminhões.
-Fabricação de carrocerias para ônibus.
-Fabricação de cabines, carrocerias e reboques para outros veículos automotores, exceto
-caminhões e ônibus.
-Fabricação de peças e acessórios para o sistema motor de veículos automotores.
-Fabricação de peças e acessórios para os sistemas de marcha e transmissão de veículos
-automotores.
-Fabricação de peças e acessórios para o sistema de freios de veículos automotores.
-Fabricação de peças e acessórios para o sistema de direção e suspensão de veículos automotores.
-Fabricação de material elétrico e eletrônico para veículos automotores, exceto baterias.
-Fabricação de bancos e estofados para veículos automotores.
-Fabricação de outras peças e acessórios para veículos automotores não especificadas
-anteriormente.
-Fabricação de móveis com predominância de madeira.
-Fabricação de móveis com predominância de metal.
-Fabricação de móveis de outros materiais, exceto madeira e metal.
-Fabricação de colchões.
-Fabricação de instrumentos não eletrônicos e utensílios para uso médico, cirúrgico,
-odontológico e de laboratório.
-Fabricação de mobiliário para uso médico, cirúrgico, odontológico e de laboratório.
-Fabricação de aparelhos e utensílios para correção de defeitos físicos e aparelhos ortopédicos
-em geral sob encomenda.
-Fabricação de aparelhos e utensílios para correção de defeitos físicos e aparelhos ortopédicos
-em geral, exceto sob encomenda.
-Fabricação de materiais para medicina e odontologia.
-Serviços de prótese dentária.
-Fabricação de artigos ópticos.
-Fabricação de artefatos de tecido não tecido para uso odonto-médico-hospitalar.
-Fabricação de escovas, pincéis e vassouras.
-Fabricação de roupas de proteção e segurança e resistentes a fogo.
-Fabricação de equipamentos e acessórios para segurança pessoal e profissional.
-Fabricação de canetas, lápis e outros artigos para escritório.
-Fabricação de letras, letreiros e placas de qualquer material, exceto luminosos.
-Fabricação de painéis e letreiros luminosos.
-Fabricação de aviamentos para costura.
-Fabricação de produtos diversos não especificados anteriormente.
-Abate de aves.
-Fabricação de amidos e féculas de vegetais.
-Fabricação de turbinas, motores e outros componentes e peças para aeronaves.
-Tratamento e disposição de resíduos não perigosos.
-Fabricação de óleos vegetais em bruto, exceto óleo de milho.
-Construção de embarcações para esporte e lazer.
-Fabricação de defensivos agrícolas.
-
-Anexo VIII
-CNAE
-2829-1/01
-2829-1/99
-2851-8/00
-2852-6/00
-2853-4/00
-2854-2/00
-2930-1/01
-2930-1/02
-2930-1/03
-2941-7/00
-2942-5/00
-2943-3/00
-2944-1/00
-2945-0/00
-2949-2/01
-2949-2/99
-3101-2/00
-3102-1/00
-3103-9/00
-3104-7/00
-3250-7/01
-3250-7/02
-3250-7/03
-3250-7/04
-3250-7/05
-3250-7/06
-3250-7/07
-3250-7/08
-3291-4/00
-3292-2/01
-3292-2/02
-3299-0/02
-3299-0/03
-3299-0/04
-3299-0/05
-3299-0/99
-1012-1/01
-1065-1/01
-3042-3/00
-3821-1/00
-1041-4/00
-3012-1/00
-2051-7/00
+| ITEM | ATIVIDADE | CNAE |
+| --- | --- | --- |
+| 166 | Fabricação de máquinas de escrever, calcular e outros equipamentos não eletrônicos para escritório, peças e acessórios. | 2829-1/01 |
+| 167 | Fabricação de outras máquinas e equipamentos de uso geral não especificados anteriormente, peças e acessórios. | 2829-1/99 |
+| 168 | Fabricação de máquinas e equipamentos para a prospecção e extração de petróleo, peças e acessórios. | 2851-8/00 |
+| 169 | Fabricação de outras máquinas e equipamentos para uso na extração mineral, peças e acessórios, exceto na extração de petróleo. | 2852-6/00 |
+| 170 | Fabricação de tratores, peças e acessórios, exceto agrícolas. | 2853-4/00 |
+| 171 | Fabricação de máquinas e equipamentos para terraplenagem, pavimentação e construção, peças e acessórios, exceto tratores. | 2854-2/00 |
+| 172 | Fabricação de cabines, carrocerias e reboques para caminhões. | 2930-1/01 |
+| 173 | Fabricação de carrocerias para ônibus. | 2930-1/02 |
+| 174 | Fabricação de cabines, carrocerias e reboques para outros veículos automotores, exceto caminhões e ônibus. | 2930-1/03 |
+| 175 | Fabricação de peças e acessórios para o sistema motor de veículos automotores. | 2941-7/00 |
+| 176 | Fabricação de peças e acessórios para os sistemas de marcha e transmissão de veículos automotores. | 2942-5/00 |
+| 177 | Fabricação de peças e acessórios para o sistema de freios de veículos automotores. | 2943-3/00 |
+| 178 | Fabricação de peças e acessórios para o sistema de direção e suspensão de veículos automotores. | 2944-1/00 |
+| 179 | Fabricação de material elétrico e eletrônico para veículos automotores, exceto baterias. | 2945-0/00 |
+| 180 | Fabricação de bancos e estofados para veículos automotores. | 2949-2/01 |
+| 181 | Fabricação de outras peças e acessórios para veículos automotores não especificadas anteriormente. | 2949-2/99 |
+| 182 | Fabricação de móveis com predominância de madeira. | 3101-2/00 |
+| 183 | Fabricação de móveis com predominância de metal. | 3102-1/00 |
+| 184 | Fabricação de móveis de outros materiais, exceto madeira e metal. | 3103-9/00 |
+| 185 | Fabricação de colchões. | 3104-7/00 |
+| 186 | Fabricação de instrumentos não eletrônicos e utensílios para uso médico, cirúrgico, odontológico e de laboratório. | 3250-7/01 |
+| 187 | Fabricação de mobiliário para uso médico, cirúrgico, odontológico e de laboratório. | 3250-7/02 |
+| 188 | Fabricação de aparelhos e utensílios para correção de defeitos físicos e aparelhos ortopédicos em geral sob encomenda. | 3250-7/03 |
+| 189 | Fabricação de aparelhos e utensílios para correção de defeitos físicos e aparelhos ortopédicos em geral, exceto sob encomenda. | 3250-7/04 |
+| 190 | Fabricação de materiais para medicina e odontologia. | 3250-7/05 |
+| 191 | Serviços de prótese dentária. | 3250-7/06 |
+| 192 | Fabricação de artigos ópticos. | 3250-7/07 |
+| 193 | Fabricação de artefatos de tecido não tecido para uso odonto-médico-hospitalar. | 3250-7/08 |
+| 194 | Fabricação de escovas, pincéis e vassouras. | 3291-4/00 |
+| 195 | Fabricação de roupas de proteção e segurança e resistentes a fogo. | 3292-2/01 |
+| 196 | Fabricação de equipamentos e acessórios para segurança pessoal e profissional. | 3292-2/02 |
+| 197 | Fabricação de canetas, lápis e outros artigos para escritório. | 3299-0/02 |
+| 198 | Fabricação de letras, letreiros e placas de qualquer material, exceto luminosos. | 3299-0/03 |
+| 199 | Fabricação de painéis e letreiros luminosos. | 3299-0/04 |
+| 200 | Fabricação de aviamentos para costura. | 3299-0/05 |
+| 201 | Fabricação de produtos diversos não especificados anteriormente. | 3299-0/99 |
+| 202 | Abate de aves. | 1012-1/01 |
+| 203 | Fabricação de amidos e féculas de vegetais. | 1065-1/01 |
+| 204 | Fabricação de turbinas, motores e outros componentes e peças para aeronaves. | 3042-3/00 |
+| 205 | Tratamento e disposição de resíduos não perigosos. | 3821-1/00 |
+| 206 | Fabricação de óleos vegetais em bruto, exceto óleo de milho. | 1041-4/00 |
+| 207 | Construção de embarcações para esporte e lazer. | 3012-1/00 |
+| 208 | Fabricação de defensivos agrícolas. | 2051-7/00 |
 
 ______________________________________________________________________________________________________
+
 Página 154 de 155
 
-RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026
+RICMS - 2023 - Atualizado até o Decreto nº 49.307, de 29 de outubro de 2026 Anexo VIII
 
-Anexo VIII
+PARTE 6 ATIVIDADES INDUSTRIAIS (a que se refere o art. 17 da Parte 2 deste anexo)
 
-PARTE 6
-ATIVIDADES INDUSTRIAIS
-(a que se refere o art. 17 da Parte 2 deste anexo)
-ITEM
-1
-2
-3
-
-4
-5
-6
-7
-
-ATIVIDADE
-Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600 mm,
-laminados a quente, não folheados ou chapeados, nem revestidos.
-Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600 mm,
-laminados a frio, não folheados ou chapeados, nem revestidos.
-Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600 mm,
-folheados ou chapeados, ou revestidos:
-Galvanizados eletroliticamente;
-Galvanizados por outro processo: ondulados.
-Produtos laminados planos, de ferro ou aço não ligado, de largura inferior a 600 mm, não
-folheados ou chapeados, nem revestidos.
-Produtos laminados planos, de ferro ou aço não ligado, de largura inferior a 600 mm, folheados
-ou chapeados, ou revestidos.
-Fio-máquina, de ferro ou aço não ligado.
-Fios de ferro ou aço não ligado.
-
-NCM/SH
-72.08
-72.09
-
-7210.30
-7210.41
-72.11
-72.12
-72.13
-72.17
+| ITEM | ATIVIDADE | NCM/SH |
+| --- | --- | --- |
+| 1 | Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600 mm, laminados a quente, não folheados ou chapeados, nem revestidos. | 72.08 |
+| 2 | Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600 mm, laminados a frio, não folheados ou chapeados, nem revestidos. | 72.09 |
+| 3 | Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600 mm, folheados ou chapeados, ou revestidos: |  |
+|  | Galvanizados eletroliticamente; | 7210.30 |
+|  | Galvanizados por outro processo: ondulados. | 7210.41 |
+| 4 | Produtos laminados planos, de ferro ou aço não ligado, de largura inferior a 600 mm, não folheados ou chapeados, nem revestidos. | 72.11 |
+| 5 | Produtos laminados planos, de ferro ou aço não ligado, de largura inferior a 600 mm, folheados ou chapeados, ou revestidos. | 72.12 |
+| 6 | Fio-máquina, de ferro ou aço não ligado. | 72.13 |
+| 7 | Fios de ferro ou aço não ligado. | 72.17 |
 
 ______________________________________________________________________________________________________
+
 Página 155 de 155

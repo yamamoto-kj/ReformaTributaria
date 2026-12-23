@@ -22,35 +22,29 @@ palavras_chave:
 
 # ICPC 19 - Tributos
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS INTERPRETAÇÃO TÉCNICA ICPC 19 Tributos Correlação às Normas Internacionais de Contabilidade – IFRIC 21 (BV2013) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Sumário
+INTERPRETAÇÃO TÉCNICA ICPC 19
+
+Tributos
+
+Correlação às Normas Internacionais de Contabilidade – IFRIC 21 (BV2013)
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Item
+| Sumário | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| CONTEXTO | 1 |
+| ALCANCE | 2 – 6 |
+| QUESTÕES | 7 |
+| CONSENSO | 8 – 14 |
+| APÊNDICE A – TRANSIÇÃO |  |
+| EXEMPLOS ILUSTRATIVOS |  |
 
-REFERÊNCIAS CONTEXTO
-
-ALCANCE
-
-2–6
-
-QUESTÕES
-
-CONSENSO
-
-8 – 14
-
-APÊNDICE A – TRANSIÇÃO EXEMPLOS ILUSTRATIVOS
-
-Referências • • • • • • • •
-
-CPC 26 – Apresentação das Demonstrações Contábeis CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro CPC 32 – Tributos sobre o Lucro CPC 07 – Subvenção e Assistência Governamentais CPC 05 – Divulgação sobre Partes Relacionadas CPC 21 – Demonstração Intermediária CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes ICPC 15 – Passivo Decorrente da Participação em Mercado Específico – Resíduos de Equipamentos Eletroeletrônicos
-
-Contexto 1.
-
-Governos podem impor tributos sobre entidades. A questão apresentada nesta Interpretação se refere a quando reconhecer uma obrigação de pagar tributo que é contabilizada de acordo com o Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes.
+Referências • CPC 26 – Apresentação das Demonstrações Contábeis • CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro • CPC 32 – Tributos sobre o Lucro • CPC 07 – Subvenção e Assistência Governamentais • CPC 05 – Divulgação sobre Partes Relacionadas • CPC 21 – Demonstração Intermediária • CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes • ICPC 15 – Passivo Decorrente da Participação em Mercado Específico – Resíduos de Equipamentos Eletroeletrônicos Contexto 1. Governos podem impor tributos sobre entidades. A questão apresentada nesta Interpretação se refere a quando reconhecer uma obrigação de pagar tributo que é contabilizada de acordo com o Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes.
 
 Alcance 2.
 

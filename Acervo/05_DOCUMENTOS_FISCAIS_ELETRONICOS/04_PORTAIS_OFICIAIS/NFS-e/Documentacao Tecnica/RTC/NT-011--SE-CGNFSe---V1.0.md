@@ -1,6 +1,6 @@
 # NT-011--SE-CGNFSe---V1.0
 
-> Conversão automática do PDF original `NT-011--SE-CGNFSe---V1.0.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-011--SE-CGNFSe---V1.0.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -135,6 +135,7 @@ particularidades que demandam tratamento específico no novo modelo fiscal.
 
 3
 
+> **Riscado no original (texto retirado nesta versão):** e
 
 <!-- página 4 -->
 
@@ -747,7 +748,42 @@ deve ser incluído em todas as chamadas às APIs, no cabeçalho HTTP “Authoriz
 
 conforme a RFC 6750 (Figura 02). Requisições sem token válido são automaticamente rejeitadas.
 
-Figura 01: Fluxo de Gerar Token na API (Método POST)  Figura 02: Fluxo de Chamada de API com Bearer Token (Método POST)
+<!-- figura dd045c774b32 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Fluxo: Obtenção do token OAuth (método POST)
+>
+> Participantes: Cliente e Receita Federal API.
+>
+> 1. Cliente ("Configuração cliente": `client_id`, `client_secret`, `grant_type`) → Receita Federal API: Requisição POST (selo "Método POST") para `https://api.receitafederal.gov.br/token`, com `client_id`, `client_secret` e `grant_type` = `client_credentials`.
+> 2. Receita Federal API → Cliente: Token OAuth, na resposta:
+>
+> ```
+> { "access_token" : "eyJhbGciOuJIUzI1NiIsInR5VCi6IkpXVCJ9.eyJh ..." }
+> ```
+
+<!-- figura f230126e6ce5 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Fluxo: Envio de requisição com Bearer Token
+>
+> Participantes: Cliente Autorizado (com Bearer Token) e a API.
+>
+> 1. Cliente Autorizado → API: Requisição POST para `https://api.receitafederal.gov.br/urgos/evento/v1`[?], com o cabeçalho:
+>
+> ```
+> Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXCVC9.eyJh...
+> ```
+>
+> 2. API → Resposta:
+>
+> ```
+> { "protocolo": 2409573086, data_protocolo": 2024-04-[ilegível]5377Z}
+> ```
+
+Figura 01: Fluxo de Gerar Token na API (Método POST) Figura 02: Fluxo de Chamada de API com Bearer Token (Método POST)
 
 Toda a comunicação ocorre por canal criptografado (TLS/HTTPS). Após a validação, os
 
@@ -1083,7 +1119,7 @@ o ID: Campo identificador do documento;
 
 o E: Element (Elemento), atributo deve ser informado no campo;
 
-o G: Group (Grupo) –  grupo de informações que será formado por elements (E), choice
+o G: Group (Grupo) – grupo de informações que será formado por elements (E), choice
 
 elements (CE) ou outros grupos;
 

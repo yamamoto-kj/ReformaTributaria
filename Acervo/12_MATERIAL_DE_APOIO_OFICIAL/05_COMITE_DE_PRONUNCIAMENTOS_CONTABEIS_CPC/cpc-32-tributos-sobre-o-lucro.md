@@ -22,119 +22,64 @@ palavras_chave:
 
 # CPC 32 - Tributos sobre o Lucro
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 32 TRIBUTOS SOBRE O LUCRO Correlação às Normas Internacionais de Contabilidade – IAS 12 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 32
+
+TRIBUTOS SOBRE O LUCRO
+
+Correlação às Normas Internacionais de Contabilidade – IAS 12 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO ALCANCE
-
-1–4
-
-DEFINIÇÕES
-
-5 – 11
-
-Base fiscal
-
-7 – 11
-
-RECONHECIMENTO DE PASSIVOS E ATIVOS FISCAIS CORRENTES
-
-12 – 14
-
-RECONHECIMENTO DE PASSIVOS E ATIVOS FISCAIS DIFERIDOS
-
-15 – 45
-
-Diferença temporária tributável
-
-15 – 23
-
-Combinação de negócios
-
-19
-
-Ativo registrado contabilmente ao valor justo
-
-20
-
-Ágio derivado da expectativa de rentabilidade futura (goodwill)
-
-21 – 21B
-
-Reconhecimento inicial de ativo ou passivo
-
-22 – 23 24 – 33
-
-Diferença temporária dedutível Ágio derivado da expectativa de rentabilidade futura (goodwill)
-
-32A
-
-Reconhecimento inicial de ativo ou passivo
-
-33 34 – 36
-
-Prejuízos e créditos fiscais não utilizados Remensuração de ativo fiscal diferido não reconhecido
-
-37
-
-Investimento em controlada, filial e coligada e interesses em empreendimento sob controle conjunto (joint ventures)
-
-38 – 45
-
-MENSURAÇÃO
-
-46 – 56
-
-RECONHECIMENTO DE TRIBUTO DIFERIDO E CORRENTE
-
-57 – 68C
-
-Itens reconhecidos no resultado
-
-58 – 60
-
-Itens reconhecidos fora da demonstração do resultado
-
-61 – 65A
-
-Tributo diferido advindo de combinação de negócios
-
-66 – 68
-
-Tributo corrente e diferido advindo de transação com pagamento baseado em ações
-
-68A – 68C
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO |  |
+| ALCANCE | 1 – 4 |
+| DEFINIÇÕES | 5 – 11 |
+| Base fiscal | 7 – 11 |
+| RECONHECIMENTO DE PASSIVOS E ATIVOS FISCAIS CORRENTES | 12 – 14 |
+| RECONHECIMENTO DE PASSIVOS E ATIVOS FISCAIS DIFERIDOS | 15 – 45 |
+| Diferença temporária tributável | 15 – 23 |
+| Combinação de negócios | 19 |
+| Ativo registrado contabilmente ao valor justo | 20 |
+| Ágio derivado da expectativa de rentabilidade futura (goodwill) | 21 – 21B |
+| Reconhecimento inicial de ativo ou passivo | 22 – 23 |
+| Diferença temporária dedutível | 24 – 33 |
+| Ágio derivado da expectativa de rentabilidade futura (goodwill) | 32A |
+| Reconhecimento inicial de ativo ou passivo | 33 |
+| Prejuízos e créditos fiscais não utilizados | 34 – 36 |
+| Remensuração de ativo fiscal diferido não reconhecido | 37 |
+| Investimento em controlada, filial e coligada e interesses em empreendimento sob controle conjunto (joint ventures) | 38 – 45 |
+| MENSURAÇÃO | 46 – 56 |
+| RECONHECIMENTO DE TRIBUTO DIFERIDO E CORRENTE | 57 – 68C |
+| Itens reconhecidos no resultado | 58 – 60 |
+| Itens reconhecidos fora da demonstração do resultado | 61 – 65A |
+| Tributo diferido advindo de combinação de negócios | 66 – 68 |
+| Tributo corrente e diferido advindo de transação com pagamento baseado em ações | 68A – 68C |
 
 CPC_32_rev_24
 
-APRESENTAÇÃO
+| APRESENTAÇÃO | 69 – 78 |
+| --- | --- |
+| Ativos e passivos fiscais | 69 – 76 |
+| Compensação de saldos | 71 – 76 |
+| Despesa tributária | 77 - 78 |
+| Despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais) | 77 – 77A |
+| Diferença de câmbio sobre ativo ou passivo diferido no exterior | 78 |
+| DIVULGAÇÃO | 79 – 94 |
+| Apêndice A – Exemplos de diferença temporária |  |
+| Apêndice B – Exemplos ilustrativos |  |
+| Apêndice C – Recuperação de ativos reavaliados não depreciáveis |  |
+| Apêndice D – Mudanças na situação fiscal de uma entidade ou de seus proprietários |  |
 
-69 – 78
+Objetivo O objetivo deste Pronunciamento é estabelecer o tratamento contábil para os tributos sobre o lucro. A questão principal na contabilização dos tributos sobre o lucro é como contabilizar os efeitos fiscais atuais e futuros de: (a) futura recuperação (liquidação) do valor contábil dos ativos (passivos) que são
 
-Ativos e passivos fiscais
+reconhecidos no balanço patrimonial da entidade; e (b) operações e outros eventos do período atual que são reconhecidos nas demonstrações
 
-69 – 76
+contábeis da entidade. É inerente ao reconhecimento de ativo ou passivo que a entidade espera recuperar ou liquidar o valor contábil daquele ativo ou passivo. Se for provável que a recuperação ou a liquidação desse valor contábil tornará futuros pagamentos de tributos maiores (menores) do que eles seriam se tal recuperação ou liquidação não tivessem efeitos fiscais, este Pronunciamento exige que a entidade reconheça um passivo fiscal diferido (ativo fiscal diferido), com certas limitadas exceções. Este Pronunciamento exige que a entidade contabilize os efeitos fiscais das transações e de outros eventos da mesma maneira que ela contabiliza as próprias transações e os outros eventos. Assim, para transações e outros eventos reconhecidos no resultado, quaisquer efeitos fiscais relacionados também são reconhecidos no resultado. Para transações e outros eventos reconhecidos fora do resultado (tratados como outros resultados abrangentes dentro do patrimônio líquido – ver Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis sobre a demonstração do resultado abrangente), quaisquer efeitos fiscais relacionados também devem ser reconhecidos fora do resultado (em outros resultados abrangentes ou diretamente no patrimônio líquido, respectivamente). Similarmente, o reconhecimento de ativos e passivos fiscais diferidos em combinação de negócios afeta o valor do ágio derivado da expectativa de rentabilidade futura (goodwill) advindo daquela combinação de negócios ou o valor do ganho de compra vantajosa (barganha) reconhecida. Este Pronunciamento também trata do reconhecimento de ativos fiscais diferidos advindos de prejuízos fiscais não utilizados ou créditos fiscais não utilizados, da apresentação dos tributos sobre o lucro nas demonstrações contábeis e da divulgação das informações relacionadas aos tributos sobre o lucro. Alcance
 
-Compensação de saldos
-
-71 – 76
-
-Despesa tributária
-
-77 - 78
-
-Despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais) Diferença de câmbio sobre ativo ou passivo diferido no exterior
-
-77 – 77A 78 79 – 94
-
-DIVULGAÇÃO Apêndice A – Exemplos de diferença temporária Apêndice B – Exemplos ilustrativos Apêndice C – Recuperação de ativos reavaliados não depreciáveis Apêndice D – Mudanças na situação fiscal de uma entidade ou de seus proprietários
-
-Objetivo O objetivo deste Pronunciamento é estabelecer o tratamento contábil para os tributos sobre o lucro. A questão principal na contabilização dos tributos sobre o lucro é como contabilizar os efeitos fiscais atuais e futuros de: (a) futura recuperação (liquidação) do valor contábil dos ativos (passivos) que são reconhecidos no balanço patrimonial da entidade; e (b) operações e outros eventos do período atual que são reconhecidos nas demonstrações contábeis da entidade. É inerente ao reconhecimento de ativo ou passivo que a entidade espera recuperar ou liquidar o valor contábil daquele ativo ou passivo. Se for provável que a recuperação ou a liquidação desse valor contábil tornará futuros pagamentos de tributos maiores (menores) do que eles seriam se tal recuperação ou liquidação não tivessem efeitos fiscais, este Pronunciamento exige que a entidade reconheça um passivo fiscal diferido (ativo fiscal diferido), com certas limitadas exceções. Este Pronunciamento exige que a entidade contabilize os efeitos fiscais das transações e de outros eventos da mesma maneira que ela contabiliza as próprias transações e os outros eventos. Assim, para transações e outros eventos reconhecidos no resultado, quaisquer efeitos fiscais relacionados também são reconhecidos no resultado. Para transações e outros eventos reconhecidos fora do resultado (tratados como outros resultados abrangentes dentro do patrimônio líquido – ver Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis sobre a demonstração do resultado abrangente), quaisquer efeitos fiscais relacionados também devem ser reconhecidos fora do resultado (em outros resultados abrangentes ou diretamente no patrimônio líquido, respectivamente). Similarmente, o reconhecimento de ativos e passivos fiscais diferidos em combinação de negócios afeta o valor do ágio derivado da expectativa de rentabilidade futura (goodwill) advindo daquela combinação de negócios ou o valor do ganho de compra vantajosa (barganha) reconhecida. Este Pronunciamento também trata do reconhecimento de ativos fiscais diferidos advindos de prejuízos fiscais não utilizados ou créditos fiscais não utilizados, da apresentação dos tributos sobre o lucro nas demonstrações contábeis e da divulgação das informações relacionadas aos tributos sobre o lucro. Alcance CPC_32_rev_24
+CPC_32_rev_24
 
 1.
 
@@ -382,29 +327,69 @@ A mensuração dos passivos fiscais diferidos e dos ativos fiscais diferidos dev
 
 51A. Em alguns países, a forma pela qual a entidade recupera (liquida) o valor contábil de um ativo (passivo) pode afetar uma ou ambas as condições seguintes: (a) alíquota de tributo aplicável quando a entidade recupera (liquida) o valor contábil de ativo (passivo); e (b) a base fiscal do ativo (passivo). Nesses casos, a entidade deve mensurar os passivos fiscais diferidos e os ativos fiscais diferidos utilizando a alíquota de tributo e a base fiscal que são consistentes com a maneira esperada de recuperação ou liquidação. Exemplo A CPC_32_rev_24
 
-Um item do imobilizado possui o valor contábil de $ 100 e a base fiscal de $ 60. A alíquota de tributo de 20% seria aplicada ao lucro caso o item fosse vendido e a alíquota de tributo de 30% seria aplicada aos demais lucros. A entidade deve reconhecer o passivo fiscal diferido de $ 8 ($ 40 a 20%) se ela espera vender o item sem qualquer outro uso e o passivo fiscal diferido de $ 12 ($ 40 a 30%) se ela espera manter o item e recuperar seu valor contábil por meio do uso. Exemplo B Um item do imobilizado com custo de $ 100 e valor contábil de $ 80 é reavaliado para $ 150. Nenhum ajuste equivalente é feito para fins fiscais. A depreciação acumulada para fins fiscais é $ 30 e a alíquota do tributo é 30%. Se o item é vendido por mais do que o custo, a depreciação acumulada para fins fiscais de $ 30 será incluída no lucro tributável, mas a receita da venda superior ao custo não será tributável. A base fiscal do item é $ 70 e existe a diferença temporária tributável de $ 80. Se a entidade espera recuperar o valor contábil usando o item, ela deve gerar lucro tributável de $ 150, mas somente pode deduzir a depreciação de $ 70. Nessa base, existe o passivo fiscal diferido de $ 24 ($ 80 a 30%). Se a entidade espera recuperar o valor contábil vendendo o item imediatamente com receita de $ 150, o passivo fiscal diferido deve ser computado como segue: Diferença Alíquota do Passivo Temporária Tributo Fiscal Tributável Diferido Depreciação acumulada para fins fiscais 30 30% 9 Rendimentos excedentes ao custo 50 Zero Total 80 9 (Observação: de acordo com o item 61A, o tributo diferido adicional que surge da reavaliação deve ser reconhecido em outros resultados abrangentes). Exemplo C Os fatos ocorrem como no exemplo B, exceto que se o item for vendido por valor maior do que o custo, a depreciação acumulada para fins fiscais será incluída no rendimento tributável (tributado a 30%) e a receita da venda será tributada a 40%, depois da dedução do custo ajustado pela inflação de $ 110. Se a entidade espera recuperar o valor contábil usando o item, ela deve gerar lucro tributável de $ 150, mas somente pode deduzir a depreciação de $ 70. Assim, a base fiscal é $ 70, existe uma diferença temporária tributável de $ 80 e existe o passivo fiscal diferido de $ 24 ($ 80 a 30%), como no exemplo B. Se a entidade espera recuperar o valor contábil vendendo o item imediatamente para obter receita de $ 150, a entidade pode deduzir o custo indexado de $ 110. Os rendimentos líquidos de $ 40 serão tributados a 40%. Além disso, a depreciação acumulada para fins fiscais de $ 30 será incluída no lucro tributável à base de 30%. Nesse caso, a base fiscal é $ 80 ($ 110 menos $ 30), existe a diferença temporária tributável de $ 70 e existe o passivo fiscal diferido de $ 25 ($ 40 a 40%, mais $ 30 a 30%). Se a base fiscal não é imediatamente identificada neste exemplo, pode ser necessário considerar o princípio fundamental exposto no item 10. (Observação: de acordo com o item 61A, o tributo diferido adicional que surge da reavaliação deve ser reconhecido em outros resultados abrangentes). (Renumerado de 52 para 51A pela Revisão CPC 03)
+Um item do imobilizado possui o valor contábil de $ 100 e a base fiscal de $ 60. A alíquota de tributo de 20% seria aplicada ao lucro caso o item fosse vendido e a alíquota de tributo de 30% seria aplicada aos demais lucros.
+
+A entidade deve reconhecer o passivo fiscal diferido de $ 8 ($ 40 a 20%) se ela espera vender o item sem qualquer outro uso e o passivo fiscal diferido de $ 12 ($ 40 a 30%) se ela espera manter o item e recuperar seu valor contábil por meio do uso.
+
+Exemplo B
+
+Um item do imobilizado com custo de $ 100 e valor contábil de $ 80 é reavaliado para $ 150. Nenhum ajuste equivalente é feito para fins fiscais. A depreciação acumulada para fins fiscais é $ 30 e a alíquota do tributo é 30%. Se o item é vendido por mais do que o custo, a depreciação acumulada para fins fiscais de $ 30 será incluída no lucro tributável, mas a receita da venda superior ao custo não será tributável.
+
+A base fiscal do item é $ 70 e existe a diferença temporária tributável de $ 80. Se a entidade espera recuperar o valor contábil usando o item, ela deve gerar lucro tributável de $ 150, mas somente pode deduzir a depreciação de $ 70. Nessa base, existe o passivo fiscal diferido de $ 24 ($ 80 a 30%). Se a entidade espera recuperar o valor contábil vendendo o item imediatamente com receita de $ 150, o passivo fiscal diferido deve ser computado como segue:
+
+|  | Diferença Temporária Tributável | Alíquota do Tributo | Passivo Fiscal Diferido |
+| --- | --- | --- | --- |
+| Depreciação acumulada para fins fiscais | 30 | 30% | 9 |
+| Rendimentos excedentes ao custo | 50 | Zero | - |
+| Total | 80 |  | 9 |
+
+(Observação: de acordo com o item 61A, o tributo diferido adicional que surge da reavaliação deve ser reconhecido em outros resultados abrangentes).
+
+Exemplo C
+
+Os fatos ocorrem como no exemplo B, exceto que se o item for vendido por valor maior do que o custo, a depreciação acumulada para fins fiscais será incluída no rendimento tributável (tributado a 30%) e a receita da venda será tributada a 40%, depois da dedução do custo ajustado pela inflação de $ 110.
+
+Se a entidade espera recuperar o valor contábil usando o item, ela deve gerar lucro tributável de $ 150, mas somente pode deduzir a depreciação de $ 70. Assim, a base fiscal é $ 70, existe uma diferença temporária tributável de $ 80 e existe o passivo fiscal diferido de $ 24 ($ 80 a 30%), como no exemplo B. Se a entidade espera recuperar o valor contábil vendendo o item imediatamente para obter receita de $ 150, a entidade pode deduzir o custo indexado de $ 110. Os rendimentos líquidos de $ 40 serão tributados a 40%. Além disso, a depreciação acumulada para fins fiscais de $ 30 será incluída no lucro tributável à base de 30%. Nesse caso, a base fiscal é $ 80 ($ 110 menos $ 30), existe a diferença temporária tributável de $ 70 e existe o passivo fiscal diferido de $ 25 ($ 40 a 40%, mais $ 30 a 30%). Se a base fiscal não é imediatamente identificada neste exemplo, pode ser necessário considerar o princípio fundamental exposto no item 10.
+
+(Observação: de acordo com o item 61A, o tributo diferido adicional que surge da reavaliação deve ser reconhecido em outros resultados abrangentes). (Renumerado de 52 para 51A pela Revisão CPC 03)
 
 CPC_32_rev_24
 
-51B. Se o passivo fiscal diferido ou o ativo fiscal diferido decorre de ativo não depreciável mensurado utilizando o modelo de reavaliação do Pronunciamento Técnico CPC 27, a mensuração do passivo fiscal diferido ou do ativo fiscal diferido deve refletir os efeitos fiscais da recuperação do valor contábil do ativo não depreciável por meio da venda, independentemente da base de mensuração do valor contábil desse ativo. Consequentemente, se a lei fiscal especificar uma alíquota fiscal aplicável ao valor tributável derivado da venda do ativo que seja diferente da alíquota fiscal aplicável ao valor tributável derivado do uso do ativo, a primeira alíquota deve ser aplicada na mensuração do passivo fiscal diferido ou ativo relacionado ao ativo não depreciável. (Incluído pela Revisão CPC 03)
+51B. Se o passivo fiscal diferido ou o ativo fiscal diferido decorre de ativo não depreciável mensurado utilizando o modelo de reavaliação do Pronunciamento Técnico CPC 27, a mensuração do passivo fiscal diferido ou do ativo fiscal diferido deve refletir os efeitos fiscais da recuperação do valor contábil do ativo não depreciável por meio da venda, independentemente da base de mensuração do valor contábil desse ativo. Consequentemente, se a lei fiscal especificar uma alíquota fiscal aplicável ao valor tributável derivado da venda do ativo que seja diferente da alíquota fiscal aplicável ao valor tributável derivado do uso do ativo, a primeira alíquota deve ser aplicada na mensuração do passivo fiscal diferido ou ativo relacionado ao ativo não depreciável. (Incluído pela Revisão CPC 03) 51C. Se o passivo fiscal diferido ou o ativo decorrer de propriedade para investimento que é mensurada utilizando o método do valor justo do Pronunciamento Técnico CPC 28, existe a presunção refutável de que o valor contábil da propriedade para investimento será recuperado por meio da venda. Consequentemente, salvo se a presunção for refutada, a mensuração do passivo fiscal diferido ou ativo fiscal diferido deve refletir os efeitos fiscais de recuperar inteiramente o valor contábil da propriedade para investimento por meio da venda. Essa presunção é refutada se a propriedade para investimento for depreciável e mantida dentro de modelo de negócios cujo objetivo seja consumir substancialmente todos os benefícios econômicos incorporados à propriedade para investimento ao longo do tempo, e não por meio da venda. Se a presunção for refutada, os requisitos dos itens 51 e 51A devem ser seguidos.
 
-51C. Se o passivo fiscal diferido ou o ativo decorrer de propriedade para investimento que é mensurada utilizando o método do valor justo do Pronunciamento Técnico CPC 28, existe a presunção refutável de que o valor contábil da propriedade para investimento será recuperado por meio da venda. Consequentemente, salvo se a presunção for refutada, a mensuração do passivo fiscal diferido ou ativo fiscal diferido deve refletir os efeitos fiscais de recuperar inteiramente o valor contábil da propriedade para investimento por meio da venda. Essa presunção é refutada se a propriedade para investimento for depreciável e mantida dentro de modelo de negócios cujo objetivo seja consumir substancialmente todos os benefícios econômicos incorporados à propriedade para investimento ao longo do tempo, e não por meio da venda. Se a presunção for refutada, os requisitos dos itens 51 e 51A devem ser seguidos. Exemplo ilustrativo Uma propriedade para investimento tem o custo de $ 100 e o valor justo de $ 150. Ela é mensurada utilizando o método de valor justo do Pronunciamento Técnico CPC 28. Ela inclui terreno com o custo de $ 40 e o valor justo de $ 60 e o prédio com o custo de $ 60 e o valor justo de $ 90. O terreno possui vida útil ilimitada. A depreciação acumulada do prédio para propósitos fiscais é $ 30. Mudanças não realizadas no valor justo da propriedade para investimento não afetam o lucro tributável. Se a propriedade para investimento for vendida por mais do que o custo, a reversão da depreciação fiscal acumulada de $ 30 deve ser incluída no lucro tributável e tributada à alíquota fiscal normal de 30%. Para os rendimentos da venda superiores ao custo, a lei fiscal especifica alíquotas fiscais de 25% para ativos mantidos por menos de dois anos e 20% para ativos mantidos por dois anos ou mais. Como a propriedade para investimento é mensurada utilizando o método de valor justo do Pronunciamento Técnico CPC 28, existe a presunção refutável de que a entidade deve recuperar inteiramente o valor contábil da propriedade para investimento por meio da venda. Se essa presunção não for refutada, o imposto diferido deve refletir inteiramente os efeitos fiscais da recuperação do valor contábil por meio da venda, mesmo que a entidade espere obter receita de aluguel da propriedade antes da venda. A base fiscal do terreno, se for vendido, é $ 40 e existe a diferença temporária tributável de $ 20 (60 – 40). A base fiscal do prédio, se for vendido, é $ 30 (60 – 30) e existe a diferença temporária tributável de $ 60 (90 – 30). Como resultado, a diferença temporária tributável total relativa à propriedade para investimento é $ 80 (20 + 60). De acordo com o item 47, a alíquota fiscal é a alíquota que se espera aplicar ao período quando a propriedade para investimento for realizada. Dessa forma, o passivo fiscal diferido deve ser calculado conforme abaixo, se a entidade espera vender a propriedade após mantê-la por mais de dois anos:
+Exemplo ilustrativo
 
-Depreciação acumulada para fins fiscais
+Uma propriedade para investimento tem o custo de $ 100 e o valor justo de $ 150. Ela é mensurada utilizando o método de valor justo do Pronunciamento Técnico CPC 28. Ela inclui terreno com o custo de $ 40 e o valor justo de $ 60 e o prédio com o custo de $ 60 e o valor justo de $ 90. O terreno possui vida útil ilimitada.
 
-Diferença Temporária Tributável 30
+A depreciação acumulada do prédio para propósitos fiscais é $ 30. Mudanças não realizadas no valor justo da propriedade para investimento não afetam o lucro tributável. Se a propriedade para investimento for vendida por mais do que o custo, a reversão da depreciação fiscal acumulada de $ 30 deve ser incluída no lucro tributável e tributada à alíquota fiscal normal de 30%. Para os rendimentos da venda superiores ao custo, a lei fiscal especifica alíquotas fiscais de 25% para ativos mantidos por menos de dois anos e 20% para ativos mantidos por dois anos ou mais.
 
-Alíquota do Tributo 30%
+Como a propriedade para investimento é mensurada utilizando o método de valor justo do Pronunciamento Técnico CPC 28, existe a presunção refutável de que a entidade deve recuperar inteiramente o valor contábil da propriedade para investimento por meio da venda. Se essa presunção não for refutada, o imposto diferido deve refletir inteiramente os efeitos fiscais da recuperação do valor contábil por meio da venda, mesmo que a entidade espere obter receita de aluguel da propriedade antes da venda. A base fiscal do terreno, se for vendido, é $ 40 e existe a diferença temporária tributável de $ 20 (60 – 40). A base fiscal do prédio, se for vendido, é $ 30 (60 – 30) e existe a diferença temporária tributável de $ 60 (90 – 30). Como resultado, a diferença temporária tributável total relativa à propriedade para investimento é $ 80 (20 + 60). De acordo com o item 47, a alíquota fiscal é a alíquota que se espera aplicar ao período quando a propriedade para investimento for realizada. Dessa forma, o passivo fiscal diferido deve ser calculado conforme abaixo, se a entidade espera vender a propriedade após mantê-la por mais de dois anos:
 
-Passivo Fiscal Diferido 9
+|  | Diferença Temporária Tributável | Alíquota do Tributo | Passivo Fiscal Diferido |
+| --- | --- | --- | --- |
+| Depreciação acumulada para fins fiscais | 30 | 30% | 9 |
 
 CPC_32_rev_24
 
-Rendimentos excedentes ao custo 50 20% 10 Total 80 19 Se a entidade espera vender a propriedade após mantê-la por menos de dois anos, o cálculo acima deve ser alterado para aplicar a alíquota fiscal de 25%, em vez de 20%, para os rendimentos superiores ao custo. Se, em vez disso, a entidade mantém o prédio dentro de modelo de negócios cujo objetivo é consumir substancialmente a totalidade dos benefícios econômicos incorporados ao prédio ao longo do tempo, e não por meio da venda, essa presunção deve ser refutada para o prédio. Entretanto, o terreno não é depreciável. Portanto, a presunção de recuperação por meio da venda não deve ser refutada para o terreno. Ocorre que o passivo fiscal diferido deve refletir os efeitos fiscais da recuperação do valor contábil do prédio por meio do uso e o valor contábil do terreno por meio da venda. A base fiscal do prédio, se for utilizado, é $ 30 (60 – 30) e existe a diferença temporária tributável de $ 60 (90 – 30), resultando no passivo fiscal diferido de $ 18 (60 a 30%). A base fiscal do terreno, se for vendido, é $ 40 e existe a diferença temporária tributável de $ 20 (60 – 40), resultando no passivo fiscal diferido de $ 4 (20 a 20%). Como resultado, se a presunção de recuperação por meio da venda for refutável para o prédio, o passivo fiscal diferido relativo à propriedade para investimento é $ 22 (18 + 4). (Incluído pela Revisão CPC 03)
+| Rendimentos excedentes ao custo | 50 | 20% | 10 |
+| --- | --- | --- | --- |
+| Total | 80 |  | 19 |
 
-51D. A presunção refutável do item 51C também é aplicável quando o passivo fiscal diferido ou o ativo fiscal diferido resultar da mensuração da propriedade para investimento em combinação de negócios caso a entidade utilize o método do valor justo ao mensurar subsequentemente essa propriedade para investimento. (Incluído pela Revisão CPC 03) 51E. Os itens 51B a 51D não mudam os requisitos de aplicação dos princípios dos itens 24 a 33 (diferenças temporárias dedutíveis) e dos itens 34 a 36 (prejuízos fiscais não utilizados e créditos fiscais não utilizados) deste Pronunciamento Técnico ao reconhecer e mensurar ativos fiscais diferidos. (Incluído pela Revisão CPC 03) 52.
+Se a entidade espera vender a propriedade após mantê-la por menos de dois anos, o cálculo acima deve ser alterado para aplicar a alíquota fiscal de 25%, em vez de 20%, para os rendimentos superiores ao custo. Se, em vez disso, a entidade mantém o prédio dentro de modelo de negócios cujo objetivo é consumir substancialmente a totalidade dos benefícios econômicos incorporados ao prédio ao longo do tempo, e não por meio da venda, essa presunção deve ser refutada para o prédio. Entretanto, o terreno não é depreciável. Portanto, a presunção de recuperação por meio da venda não deve ser refutada para o terreno. Ocorre que o passivo fiscal diferido deve refletir os efeitos fiscais da recuperação do valor contábil do prédio por meio do uso e o valor contábil do terreno por meio da venda. A base fiscal do prédio, se for utilizado, é $ 30 (60 – 30) e existe a diferença temporária tributável de $ 60 (90 – 30), resultando no passivo fiscal diferido de $ 18 (60 a 30%). A base fiscal do terreno, se for vendido, é $ 40 e existe a diferença temporária tributável de $ 20 (60 – 40), resultando no passivo fiscal diferido de $ 4 (20 a 20%).
 
-Em alguns países, a forma pela qual a entidade recupera (liquida) o valor contábil de um ativo (passivo) pode afetar uma ou ambas as condições seguintes: (a) alíquota de tributo aplicável quando a entidade recupera (liquida) o valor contábil de ativo (passivo); e (b) a base fiscal do ativo (passivo). Nesses casos, a entidade deve mensurar os passivos fiscais diferidos e os ativos fiscais diferidos utilizando a alíquota de tributo e a base fiscal que são consistentes com a maneira esperada de recuperação ou liquidação. Exemplo A Um ativo possui o valor contábil de $ 100 e a base fiscal de $ 60. A alíquota de tributo de 20% seria aplicada ao lucro caso o ativo fosse vendido e a alíquota de tributo de 30% seria aplicada aos demais lucros. A entidade reconhece o passivo fiscal diferido de $ 8 ($ 40 a 20%) se ela espera vender o ativo sem qualquer outro uso e o passivo fiscal diferido de $ 12 ($ 40 a 30%) se ela espera manter o ativo e recuperar seu valor contábil por meio do uso. Exemplo B Um ativo com custo de $ 100 e valor contábil de $ 80 é reavaliado para $ 150. Nenhum CPC_32_rev_24
+Como resultado, se a presunção de recuperação por meio da venda for refutável para o prédio, o passivo fiscal diferido relativo à propriedade para investimento é $ 22 (18 + 4). (Incluído pela Revisão CPC 03) 51D. A presunção refutável do item 51C também é aplicável quando o passivo fiscal diferido ou o ativo fiscal diferido resultar da mensuração da propriedade para investimento em combinação de negócios caso a entidade utilize o método do valor justo ao mensurar subsequentemente essa propriedade para investimento. (Incluído pela Revisão CPC 03) 51E. Os itens 51B a 51D não mudam os requisitos de aplicação dos princípios dos itens 24 a 33 (diferenças temporárias dedutíveis) e dos itens 34 a 36 (prejuízos fiscais não utilizados e créditos fiscais não utilizados) deste Pronunciamento Técnico ao reconhecer e mensurar ativos fiscais diferidos. (Incluído pela Revisão CPC 03) 52. Em alguns países, a forma pela qual a entidade recupera (liquida) o valor contábil de um ativo (passivo) pode afetar uma ou ambas as condições seguintes: (a) alíquota de tributo aplicável quando a entidade recupera (liquida) o valor contábil de ativo
+
+(passivo); e (b) a base fiscal do ativo (passivo). Nesses casos, a entidade deve mensurar os passivos fiscais diferidos e os ativos fiscais diferidos utilizando a alíquota de tributo e a base fiscal que são consistentes com a maneira esperada de recuperação ou liquidação.
+
+Exemplo A
+
+Um ativo possui o valor contábil de $ 100 e a base fiscal de $ 60. A alíquota de tributo de 20% seria aplicada ao lucro caso o ativo fosse vendido e a alíquota de tributo de 30% seria aplicada aos demais lucros. A entidade reconhece o passivo fiscal diferido de $ 8 ($ 40 a 20%) se ela espera vender o ativo sem qualquer outro uso e o passivo fiscal diferido de $ 12 ($ 40 a 30%) se ela espera manter o ativo e recuperar seu valor contábil por meio do uso.
+
+Exemplo B
+
+Um ativo com custo de $ 100 e valor contábil de $ 80 é reavaliado para $ 150. Nenhum
+
+CPC_32_rev_24
 
 ajuste equivalente é feito para fins fiscais. A depreciação acumulada para fins fiscais é $ 30 e a alíquota do tributo é 30%. Se o ativo é vendido por mais do que o custo, a depreciação acumulada para fins fiscais de $ 30 será incluída no lucro tributável, mas a receita da venda superior ao custo não será tributável. A base fiscal do ativo é $ 70 e existe a diferença temporária tributável de $ 80. Se a entidade espera recuperar o valor contábil usando o ativo, ela deve gerar lucro tributável de $ 150, mas somente pode deduzir a depreciação de $ 70. Nessa base, existe o passivo fiscal diferido de $ 24 ($ 80 a 30%). Se a entidade espera recuperar o valor contábil vendendo o ativo imediatamente com receita de $ 150, o passivo fiscal diferido deve ser computado como segue: Diferença Passivo Temporária Alíquota Fiscal Tributável do Diferido Tributo Depreciação 30 30% 9 acumulada para fins fiscais Rendimentos 50 Zero excedentes ao custo Total 80 9 (Observação: de acordo com o item 61A, o tributo diferido adicional que surge da reavaliação é reconhecido em outros resultados abrangentes). Exemplo C Os fatos ocorrem como no exemplo B, exceto que se o ativo for vendido por um valor maior do que o custo, a depreciação acumulada para fins fiscais será incluída no rendimento tributável (tributado a 30%) e a receita da venda será tributada a 40%, depois da dedução do custo ajustado pela inflação de $ 110. Se a entidade espera recuperar o valor contábil usando o ativo, ela deve gerar lucro tributável de $ 150, mas somente pode deduzir a depreciação de $ 70. Assim, a base fiscal é $ 70, existe uma diferença temporária tributável de $ 80 e existe o passivo fiscal diferido de $ 24 ($ 80 a 30%), como no exemplo B. Se a entidade espera recuperar o valor contábil vendendo o ativo imediatamente para obter receita de $ 150, a entidade pode deduzir o custo indexado de $ 110. Os rendimentos líquidos de $ 40 serão tributados a 40%. Além disso, a depreciação acumulada para fins fiscais de $ 30 será incluída no lucro tributável à base de 30%. Nesse caso, a base fiscal é $ 80 ($ 110 menos $ 30), existe a diferença temporária tributável de $ 70 e existe o passivo fiscal diferido de $ 25 ($ 40 a 40%, mais $ 30 a 30%). Se a base fiscal não é imediatamente identificada neste exemplo, pode ser necessário considerar o princípio fundamental exposto no item 10. (Observação: de acordo com o item 61A, o tributo diferido adicional que surge da reavaliação deve ser reconhecido em outros resultados abrangentes). (Item 52 renumerado para 51A) 52A. Em alguns países, o tributo sobre o lucro pode ser devido a uma taxa mais alta ou mais baixa se parte ou todo o lucro líquido ou lucros retidos forem pagos como dividendo aos sócios da entidade. Em outros países, o tributo sobre o lucro pode ser restituível ou devido se parte ou todo o lucro líquido ou lucros retidos forem pagos como dividendo aos sócios da entidade. Nesses países, ativos e passivos fiscais correntes ou diferidos são mensurados à alíquota do tributo aplicável a lucros não distribuídos.
 
@@ -1096,123 +1081,126 @@ A receita tributária diferida é reconhecida totalmente no resultado, porque a 
 
 A receita tributária diferida é reconhecida totalmente no resultado porque a dedução do tributo futuro estimado de $ 240.000 ($ 45.000 x 8 x 2/3) é menor do que a despesa de remuneração acumulada de $ 373.000 ($ 188.000 + $ 185.000). Ano 3 Ativo fiscal diferido no final do ano: (40.000 x 13 x 0,40) = 208.000 Menos o ativo fiscal diferido no início do (96.000) ano CPC_32_rev_24
 
-Receita tributária diferida para o ano
+Receita tributária diferida para o ano 112.000 A receita tributária diferida é reconhecida totalmente no resultado porque a dedução do tributo futuro estimado de $ 520.000 ($ 40.000 x 13) é menor do que a despesa de remuneração acumulada de $ 563.000 ($ 188.000 + $ 185.000 + $ 190.000).
 
-112.000
+Ano 4 Ativo fiscal diferido no final do ano: ($ 40.000 x 17 x 0,40) = 272.000 Menos o ativo fiscal diferido no início do ano
 
-A receita tributária diferida é reconhecida totalmente no resultado porque a dedução do tributo futuro estimado de $ 520.000 ($ 40.000 x 13) é menor do que a despesa de remuneração acumulada de $ 563.000 ($ 188.000 + $ 185.000 + $ 190.000). Ano 4 Ativo fiscal diferido no final do ano: ($ 40.000 x 17 x 0,40) = 272.000 Menos o ativo fiscal diferido no início do (208.000) ano Receita tributária diferida para o ano 64.000 A receita tributária diferida é reconhecida parcialmente no resultado e parcialmente diretamente no patrimônio líquido, como segue:
+(208.000)
 
-Dedução do tributo futuro estimado ($ 40.000 x 17) = Despesa de remuneração acumulada Excesso de dedução de tributo Receita tributária diferida para o ano Excesso reconhecido diretamente no patrimônio ($ 117.000 x 0,40) = Reconhecido no resultado
+Receita tributária diferida para o ano 64.000 A receita tributária diferida é reconhecida parcialmente no resultado e parcialmente diretamente no patrimônio líquido, como segue:
 
-680.000 563.000 117.000 64.000 46.800 17.200
+Dedução do tributo futuro estimado ($ 40.000 x 17) = 680.000
+
+Despesa de remuneração acumulada 563.000 Excesso de dedução de tributo 117.000 Receita tributária diferida para o ano 64.000 Excesso reconhecido diretamente no patrimônio ($ 117.000 x 0,40) = 46.800
+
+Reconhecido no resultado 17.200
 
 Ano 5 Despesa tributária diferida (reversão do ativo fiscal diferido) 272.000 Valor reconhecido diretamente no patrimônio (reversão da receita tributária diferida acumulada, reconhecida diretamente no patrimônio) 46.800 Valor reconhecido no resultado 225.200 Receita tributária corrente baseada no valor intrínseco das opções na data do exercício ($40.000 x 20 x 0,40) = 320.000 Valor reconhecido no resultado ($563.000 x 0,40) = 225.200 Valor reconhecido diretamente no patrimônio 94.800
 
 Resumo
 
-Despesas com serviços de empregados Ano 1 Ano 2 Ano 3 Ano 4
-
-188.000 185.000 190.000 0
-
-Demonstração do resultado Despesa Despesa (receita) (receita) tributária tributária corrente diferida 0 (33.333) 0 (62.667) 0 (112.000) 0 (17.200)
-
-Balanço Patrimonial Despesa (receita) tributária total
-
-Patrimônio líquido
-
-Ativo fiscal diferido
-
-(33.333) (62.667) (112.000) (17.200)
-
-0 0 0 (46.800)
-
-33.333 96.000 208.000 272.000
+|  | Demonstração do resultado |  |  |  | Balanço Patrimonial |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Despesas com serviços de empregados | Despesa (receita) tributária corrente | Despesa (receita) tributária diferida | Despesa (receita) tributária total | Patrimônio líquido | Ativo fiscal diferido |
+| Ano 1 | 188.000 | 0 | (33.333) | (33.333) | 0 | 33.333 |
+| Ano 2 | 185.000 | 0 | (62.667) | (62.667) | 0 | 96.000 |
+| Ano 3 | 190.000 | 0 | (112.000) | (112.000) | 0 | 208.000 |
+| Ano 4 | 0 | 0 | (17.200) | (17.200) | (46.800) | 272.000 |
 
 CPC_32_rev_24
 
-Ano 5
+| Ano 5 | 0 | (225.200) | 225.200 | 0 | 46.800 | 0 |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | (94.800) |  |
+| Totais | 563.000 | (225.200) | 0 | (225.200) | (94.800) | 0 |
 
-(225.200)
+Exemplo 6 – Planos de substituição em combinação de negócios Em janeiro de 20X1, a Entidade A adquiriu 100 por cento da Entidade B. A Entidade A paga a quantia em dinheiro de $ 400 aos proprietários anteriores da Entidade B. Na data da aquisição, a Entidade B possuía opções de ações pendentes de empregados com mensuração baseada no mercado de $ 100. As opções de ações foram totalmente conferidas. Como parte da combinação de negócios, as opções de ações pendentes da Entidade B foram substituídas por opções de ações da Entidade A (planos de substituição) com mensuração baseada no mercado de $ 100 e valor intrínseco de $ 80. Os planos de substituição foram totalmente conferidos. De acordo com os itens B56 a B62 do Pronunciamento Técnico CPC 15 – Combinação de Negócios, os planos de substituição fazem parte da quantia transferida para a Entidade B. Os planos de substituição não são dedutíveis para fins fiscais até que a opção seja exercida. A dedução é baseada no valor intrínseco das opções de ações na data de aquisição. A alíquota do tributo da entidade A é de 40 por cento. A Entidade A reconhece o ativo de imposto diferido de $ 32 (valor intrínseco de $ 80 x 40%) relativo aos planos de substituição na data da aquisição. A Entidade A mensura os ativos líquidos identificáveis obtidos da combinação de negócios (excluindo os ativos e passivos de imposto diferido) a $ 450. A base fiscal dos ativos líquidos identificáveis é $ 300. A Entidade A reconhece o passivo fiscal diferido de $ 60 (($ 450 - $ 300) x 40%) sobre os ativos líquidos identificáveis na data da aquisição. O ágio derivado da expectativa de rentabilidade futura (goodwill) é calculado como segue:
 
-225.200
+$ Pagamento em dinheiro 400 Planos de substituição mensurados ao valor de mercado 100 Total do pagamento transferido 500 Ativos líquidos identificáveis, excluindo ativos e passivos fiscais diferidos
 
-Totais
+(450)
 
-563.000
+Ativo fiscal diferido 32 Passivo fiscal diferido 60 Ágio derivado da expectativa de rentabilidade futura (goodwill)
 
-(225.200)
+78
 
-(225.200)
+As reduções no valor contábil do ágio derivado da expectativa de rentabilidade futura (goodwill) não são dedutíveis para fins fiscais. De acordo com o item 15(a) do Pronunciamento, a Entidade A não reconhece nenhum passivo fiscal diferido para diferença temporária tributável associada com o ágio derivado da expectativa de rentabilidade futura (goodwill) reconhecido na combinação de negócios. O lançamento contábil para a combinação de negócios é o seguinte:
 
-46.800 (94.800) (94.800)
+$ $ D Goodwill 78 D Ativos líquidos identificáveis 450 D Ativo fiscal diferido 32 C Caixa 400 C Patrimônio (plano de substituição) 100 C Passivo fiscal diferido 60 Em 31 de dezembro de 20X1, o valor intrínseco dos planos de substituição é $ 120. A Entidade A reconhece o ativo fiscal diferido de $ 48 ($ 120 x 40%). A Entidade A reconhece a receita tributária diferida de $ 16 ($ 48 - 32) do aumento do valor intrínseco dos planos de substituição. O lançamento
 
-0 0
+CPC_32_rev_24
 
-Exemplo 6 – Planos de substituição em combinação de negócios Em janeiro de 20X1, a Entidade A adquiriu 100 por cento da Entidade B. A Entidade A paga a quantia em dinheiro de $ 400 aos proprietários anteriores da Entidade B. Na data da aquisição, a Entidade B possuía opções de ações pendentes de empregados com mensuração baseada no mercado de $ 100. As opções de ações foram totalmente conferidas. Como parte da combinação de negócios, as opções de ações pendentes da Entidade B foram substituídas por opções de ações da Entidade A (planos de substituição) com mensuração baseada no mercado de $ 100 e valor intrínseco de $ 80. Os planos de substituição foram totalmente conferidos. De acordo com os itens B56 a B62 do Pronunciamento Técnico CPC 15 – Combinação de Negócios, os planos de substituição fazem parte da quantia transferida para a Entidade B. Os planos de substituição não são dedutíveis para fins fiscais até que a opção seja exercida. A dedução é baseada no valor intrínseco das opções de ações na data de aquisição. A alíquota do tributo da entidade A é de 40 por cento. A Entidade A reconhece o ativo de imposto diferido de $ 32 (valor intrínseco de $ 80 x 40%) relativo aos planos de substituição na data da aquisição. A Entidade A mensura os ativos líquidos identificáveis obtidos da combinação de negócios (excluindo os ativos e passivos de imposto diferido) a $ 450. A base fiscal dos ativos líquidos identificáveis é $ 300. A Entidade A reconhece o passivo fiscal diferido de $ 60 (($ 450 - $ 300) x 40%) sobre os ativos líquidos identificáveis na data da aquisição. O ágio derivado da expectativa de rentabilidade futura (goodwill) é calculado como segue: $ Pagamento em dinheiro 400 Planos de substituição mensurados ao valor de mercado 100 Total do pagamento transferido 500 Ativos líquidos identificáveis, excluindo ativos e passivos (450) fiscais diferidos Ativo fiscal diferido 32 Passivo fiscal diferido 60 Ágio derivado da expectativa de rentabilidade futura 78 (goodwill) As reduções no valor contábil do ágio derivado da expectativa de rentabilidade futura (goodwill) não são dedutíveis para fins fiscais. De acordo com o item 15(a) do Pronunciamento, a Entidade A não reconhece nenhum passivo fiscal diferido para diferença temporária tributável associada com o ágio derivado da expectativa de rentabilidade futura (goodwill) reconhecido na combinação de negócios. O lançamento contábil para a combinação de negócios é o seguinte:
+contábil é como segue:
 
-D D D C C C
+D Ativo fiscal diferido 16 C Receita tributária diferida
 
-Goodwill Ativos líquidos identificáveis Ativo fiscal diferido Caixa Patrimônio (plano de substituição) Passivo fiscal diferido
+16 Se os planos de substituição não tivessem sido dedutíveis para fins fiscais sob a lei fiscal atual, a Entidade A não teria reconhecido o ativo de imposto diferido na data da aquisição. A Entidade A teria contabilizado quaisquer eventos subsequentes que resultassem na dedução do tributo relacionada com o plano de substituição na receita ou despesa de imposto diferido do período no qual o evento subsequente ocorreu. Os itens B56 a B62 do Pronunciamento Técnico CPC 15 – Combinação de Negócios fornecem orientação sobre como determinar quais parcelas de plano de substituição fazem parte da quantia transferida em combinação de negócios e quais parcelas são atribuíveis a serviço futuro e assim a despesa de remuneração pós-combinação. Os ativos e passivos fiscais diferidos sobre planos de substituição que são despesas de pós-combinação são contabilizados de acordo com os princípios gerais, conforme ilustrado no Exemplo 5. Exemplo 7 – Instrumentos de dívida mensurados ao valor justo (Incluído pela Revisão CPC 10) Instrumentos de dívida Em 31 de dezembro de 20X1, a entidade Z detém uma carteira de três instrumentos de dívida:
 
-$ $ 78 450 32 400 100 60
+| Instrumento de dívida | Custo | Valor justo | Taxa de juros contratual |
+| --- | --- | --- | --- |
+|  | $ | $ |  |
+| A | 2.000.000 | 1.942.857 | 2,00% |
+| B | 750.000 | 778.571 | 9,00% |
+| C | 2.000.000 | 1.961.905 | 3,00% |
 
-Em 31 de dezembro de 20X1, o valor intrínseco dos planos de substituição é $ 120. A Entidade A reconhece o ativo fiscal diferido de $ 48 ($ 120 x 40%). A Entidade A reconhece a receita tributária diferida de $ 16 ($ 48 - 32) do aumento do valor intrínseco dos planos de substituição. O lançamento CPC_32_rev_24
+A entidade Z adquiriu todos os instrumentos de dívida em emissão pelo seu valor nominal. Os termos dos instrumentos de dívida exigem que o emitente pague o valor nominal dos títulos de dívida no seu vencimento, em 31 de dezembro de 20X2. Os juros são pagos no final de cada ano, à taxa contratual fixa, que igualou a taxa de juros de mercado, quando os instrumentos de dívida foram adquiridos. No fim de 20X1, a taxa de juros de mercado é de 5%, o que fez com que o valor justo da dívida dos instrumentos A e C caíssem abaixo do seu custo e o valor justo da dívida do instrumento B valorizasse acima do seu custo. É provável que a entidade Z irá receber todos os fluxos de caixa contratuais se ela continuar a manter os instrumentos de dívida. No final de 20X1, a entidade Z espera recuperar os valores contábeis dos instrumentos de dívida A e B por meio de sua utilização, isto é, continuando a mantê-los e recolher os fluxos de caixa contratuais, e o instrumento de dívida C pela venda no início de 20x2 pelo valor justo em 31 de dezembro de 20X1. Supõe-se que nenhuma outra oportunidade de planejamento tributário esteja disponível para a entidade Z que lhe permita vender o instrumento de dívida B para gerar um ganho de capital contra a qual poderia compensar a perda de capital decorrente da venda do instrumento de dívida C. Os instrumentos de dívida devem ser mensurados ao valor justo por meio de outros resultados abrangentes de acordo com o CPC 38 (antes da vigência do CPC 48) ou de acordo com o CPC 48 (após a vigência deste). O CPC 48 deve ser aplicado (quando entrar em vigência pelos órgãos reguladores) a todos os itens que estavam anteriormente classificados no âmbito do CPC 38.
 
-contábil é como segue: D Ativo fiscal diferido 16 C Receita tributária diferida
-
-16
-
-Se os planos de substituição não tivessem sido dedutíveis para fins fiscais sob a lei fiscal atual, a Entidade A não teria reconhecido o ativo de imposto diferido na data da aquisição. A Entidade A teria contabilizado quaisquer eventos subsequentes que resultassem na dedução do tributo relacionada com o plano de substituição na receita ou despesa de imposto diferido do período no qual o evento subsequente ocorreu. Os itens B56 a B62 do Pronunciamento Técnico CPC 15 – Combinação de Negócios fornecem orientação sobre como determinar quais parcelas de plano de substituição fazem parte da quantia transferida em combinação de negócios e quais parcelas são atribuíveis a serviço futuro e assim a despesa de remuneração pós-combinação. Os ativos e passivos fiscais diferidos sobre planos de substituição que são despesas de pós-combinação são contabilizados de acordo com os princípios gerais, conforme ilustrado no Exemplo 5. Exemplo 7 – Instrumentos de dívida mensurados ao valor justo (Incluído pela Revisão CPC 10) Instrumentos de dívida Em 31 de dezembro de 20X1, a entidade Z detém uma carteira de três instrumentos de dívida:
-
-Instrumento de dívida A B C
-
-Custo $ 2.000.000 750.000 2.000.000
-
-Valor justo $ 1.942.857 778.571 1.961.905
-
-Taxa de contratual
-
-juros
-
-2,00% 9,00% 3,00%
-
-A entidade Z adquiriu todos os instrumentos de dívida em emissão pelo seu valor nominal. Os termos dos instrumentos de dívida exigem que o emitente pague o valor nominal dos títulos de dívida no seu vencimento, em 31 de dezembro de 20X2. Os juros são pagos no final de cada ano, à taxa contratual fixa, que igualou a taxa de juros de mercado, quando os instrumentos de dívida foram adquiridos. No fim de 20X1, a taxa de juros de mercado é de 5%, o que fez com que o valor justo da dívida dos instrumentos A e C caíssem abaixo do seu custo e o valor justo da dívida do instrumento B valorizasse acima do seu custo. É provável que a entidade Z irá receber todos os fluxos de caixa contratuais se ela continuar a manter os instrumentos de dívida. No final de 20X1, a entidade Z espera recuperar os valores contábeis dos instrumentos de dívida A e B por meio de sua utilização, isto é, continuando a mantê-los e recolher os fluxos de caixa contratuais, e o instrumento de dívida C pela venda no início de 20x2 pelo valor justo em 31 de dezembro de 20X1. Supõe-se que nenhuma outra oportunidade de planejamento tributário esteja disponível para a entidade Z que lhe permita vender o instrumento de dívida B para gerar um ganho de capital contra a qual poderia compensar a perda de capital decorrente da venda do instrumento de dívida C. Os instrumentos de dívida devem ser mensurados ao valor justo por meio de outros resultados abrangentes de acordo com o CPC 38 (antes da vigência do CPC 48) ou de acordo com o CPC 48 (após a vigência deste). O CPC 48 deve ser aplicado (quando entrar em vigência pelos órgãos reguladores) a todos os itens que estavam anteriormente classificados no âmbito do CPC 38. CPC_32_rev_24
+CPC_32_rev_24
 
 Legislação fiscal A base fiscal dos instrumentos de dívida é o custo, que a legislação fiscal permite ser compensado, quer no vencimento, quando o principal é reembolsado, ou contra o produto da venda, quando os instrumentos de dívida são vendidos. O direito tributário especifica que os ganhos (perdas) com os instrumentos de dívida são tributáveis (dedutíveis) somente quando realizados. O direito tributário distingue os ganhos e as perdas ordinários de ganhos e perdas de capital. Perdas ordinárias podem ser compensadas com ganhos ordinários e ganhos de capital. As perdas de capital só podem ser compensadas com ganhos de capital. As perdas de capital podem ser compensadas por 5 anos e perdas comuns podem ser compensadas por 20 anos. Ganhos comuns são tributados a 30% e ganhos de capital são tributados a 10%. O direito tributário classifica a receita de juros dos instrumentos de dívida como 'comum' e ganhos e perdas resultantes da venda dos instrumentos de dívida como 'de capital'. Perdas, que surgem se o emitente do título de dívida não pagar o principal no vencimento, devem ser classificadas como normal pela lei fiscal. Geral Em 31 de dezembro de 20X1, a entidade Z tem, a partir de outras fontes, as diferenças temporárias tributáveis de $ 50.000 e diferenças temporárias dedutíveis de $ 430,000, o que irá afetar o lucro ordinário tributável (prejuízo fiscal ou ordinário) em 20X2. No fim de 20X1, é provável que a entidade Z apresentará um relatório às autoridades fiscais com a perda fiscal de direito comum de $ 200.000 para o ano de 20X2. Essa perda fiscal inclui todos os benefícios econômicos tributáveis e as deduções fiscais para os quais existem diferenças temporárias em 31 de dezembro de 20X1 e que são classificados como normal pela lei fiscal. Esses valores contribuem igualmente para a perda para o período de acordo com a legislação fiscal. A entidade Z não tem ganhos de capital relativamente aos quais poderia utilizar as menos-valias resultantes nos anos 20X1 e 20X2. Exceto pelas informações prestadas nos parágrafos anteriores, não existe mais nenhuma informação que seja relevante para a contabilidade da entidade Z, no tocante a impostos diferidos no período 20X1 e 20X2. Diferença temporária No final de 20X1, a entidade Z identifica as seguintes diferenças temporárias:
 
-Valor contábil
+|  | Valor contábil | Base tributária | Diferenças temporárias tributáveis | Diferenças temporárias dedutíveis |
+| --- | --- | --- | --- | --- |
+|  | $ | $ | $ | $ |
+| Instrumento de dívida A | 1.942.857 | 2.000.000 | -.- | 57.143 |
+| Instrumento de dívida B | 778.571 | 750.000 | 28.571 | -.- |
+| Instrumento de dívida C | 1.961.905 | 2.000.000 | -.- | 38.095 |
+| Outros recursos | -.- | -.- | 50.000 | 430.000 |
 
-Instrumento de dívida A Instrumento de dívida B Instrumento de dívida C Outros recursos
+A diferença entre o valor contábil de ativo ou passivo e sua base fiscal dá origem à diferença temporária dedutível (tributável) (ver itens 20 e 26 (d)). Isso ocorre porque diferenças temporárias dedutíveis (tributáveis) são diferenças entre o valor contábil de ativo ou passivo no balanço patrimonial e a sua base fiscal, o que irá resultar em valores que são dedutíveis (passivo) na
 
-$ 1.942.857 778.571 1.961.905 -.-
-
-Base tributária
-
-$ 2.000.000 750.000 2.000.000 -.-
-
-Diferenças Diferenças temporárias temporárias tributáveis dedutíveis $ $ -.57.143 28.571 -.-.38.095 50.000 430.000
-
-A diferença entre o valor contábil de ativo ou passivo e sua base fiscal dá origem à diferença temporária dedutível (tributável) (ver itens 20 e 26 (d)). Isso ocorre porque diferenças temporárias dedutíveis (tributáveis) são diferenças entre o valor contábil de ativo ou passivo no balanço patrimonial e a sua base fiscal, o que irá resultar em valores que são dedutíveis (passivo) na CPC_32_rev_24
+CPC_32_rev_24
 
 determinação do lucro tributável (prejuízo fiscal) de períodos futuros, quando o valor do ativo ou passivo for recuperado ou liquidado (ver item 5). Utilização de diferença temporária dedutível Com algumas exceções, os ativos fiscais diferidos decorrentes de diferenças temporárias dedutíveis devem ser reconhecidos na medida em que o lucro futuro tributável esteja disponível e as diferenças temporárias dedutíveis possam ser utilizadas reduzindo esse lucro futuro tributável (ver item 24). Os itens 28 e 29 identificam as fontes de lucros tributáveis relativamente às quais a entidade pode utilizar as diferenças temporárias dedutíveis. Esses itens incluem: (a) reversão futura de diferenças temporárias tributáveis existentes; (b) lucro tributável em períodos futuros; e (c) oportunidades de planejamento tributário. A diferença temporária dedutível que resulta do instrumento de dívida C deve ser avaliada separadamente para sua utilização. Isso ocorre porque a legislação fiscal classifica a perda, resultante da recuperação do valor contábil do instrumento de dívida C por venda, como perdas de capital, e permite que as perdas de capital sejam compensadas apenas contra ganhos de capital (ver item 27A). A avaliação separada resulta no não reconhecimento do imposto diferido ativo para a diferença temporária dedutível que resulta do instrumento de dívida C porque a entidade Z não tem nenhuma fonte de lucro tributável disponível que a legislação fiscal classifique como de capital. No entanto, a diferença temporária dedutível, que surge a partir do instrumento de dívida A e de outras fontes, deve ser avaliada para utilização em combinação uns com os outros. Isso ocorre porque as suas deduções fiscais relacionadas são classificadas como normais pela legislação fiscal. As deduções fiscais representadas pelas diferenças temporárias dedutíveis relacionadas com o instrumento de dívida A devem ser classificados como normais, porque a legislação fiscal classifica o efeito sobre o lucro tributável (perda fiscal) de deduzir da base tributária, no vencimento, como normal. Ao avaliar a utilização de diferenças temporárias dedutíveis em 31 de dezembro de 20X1, as duas etapas seguintes devem ser executadas pela entidade Z. Passo 1: Utilização de diferenças temporárias dedutíveis devido à reversão de diferenças temporárias tributáveis (ver item 28) A entidade Z deve avaliar primeiramente a existência de diferenças temporárias tributáveis, conforme é especificado a seguir:
 
-$ Reversão esperada de diferenças temporárias dedutíveis em 20X2 De instrumento de dívida A De outras fontes Reversão total de diferenças temporárias dedutíveis Reversão esperada de diferenças temporárias tributáveis em 20X2 De instrumento de dívida B De outras fontes Reversão total de diferenças temporárias tributáveis Utilização com base na reversão de diferenças temporárias tributáveis (Passo 1) Diferenças temporárias dedutíveis restantes passíveis de serem avaliadas para utilização no Passo 2 (487.143 - 78.571)
-
-57.143 430.000 487.143 (28.571) (50.000) (78.571) 78.571 408.572
+| $ |  |  |
+| --- | --- | --- |
+| Reversão esperada de diferenças temporárias dedutíveis em 20X2 |  |  |
+|  | De instrumento de dívida A | 57.143 |
+|  | De outras fontes | 430.000 |
+| Reversão total de diferenças temporárias dedutíveis |  | 487.143 |
+| Reversão esperada de diferenças temporárias tributáveis em 20X2 |  |  |
+|  | De instrumento de dívida B | (28.571) |
+|  | De outras fontes | (50.000) |
+| Reversão total de diferenças temporárias tributáveis |  | (78.571) |
+| Utilização com base na reversão de diferenças temporárias tributáveis (Passo 1) |  | 78.571 |
+| Diferenças temporárias dedutíveis restantes passíveis de serem avaliadas para utilização no Passo 2 (487.143 - 78.571) |  | 408.572 |
 
 CPC_32_rev_24
 
 Na Etapa 1, a entidade Z pode reconhecer o ativo fiscal diferido em relação à diferença temporária dedutível de $ 78.571. Passo 2: Utilização das diferenças temporárias dedutíveis com base no lucro tributável futuro (ver item 29(a)). Nessa etapa, a entidade Z deve avaliar a disponibilidade de lucro tributável futuro, conforme é especificado a seguir:
 
-Lucro fiscal futuro provável (prejuízo) em 20X2 (relativamente ao qual o tributo sobre o lucro é pago (ou recuperável)) Adicionar de volta: reversão de diferenças temporárias dedutíveis que se espera sejam revertidas em 20X2 Menos: reversão de diferenças temporárias tributáveis (utilizada no Passo 1) Lucro tributável provável, excluindo as deduções fiscais, para avaliar a utilização de diferenças temporárias dedutíveis em 20X2 Diferenças temporárias dedutíveis restantes que possam ser avaliadas para utilização a partir do Passo 1 Utilização com base no lucro tributável futuro (Passo 2) Utilização com base na reversão de diferenças temporárias tributáveis (Passo 1) Utilização total de diferenças temporárias dedutíveis
-
-$ (200.000) 487.143 (78.571) 208.572 408.572 208.572 78.571 287.143
+| $ |  |
+| --- | --- |
+| Lucro fiscal futuro provável (prejuízo) em 20X2 (relativamente ao qual o tributo sobre o lucro é pago (ou recuperável)) | (200.000) |
+| Adicionar de volta: reversão de diferenças temporárias dedutíveis que se espera sejam revertidas em 20X2 | 487.143 |
+| Menos: reversão de diferenças temporárias tributáveis (utilizada no Passo 1) | (78.571) |
+| Lucro tributável provável, excluindo as deduções fiscais, para avaliar a utilização de diferenças temporárias dedutíveis em 20X2 | 208.572 |
+| Diferenças temporárias dedutíveis restantes que possam ser avaliadas para utilização a partir do Passo 1 | 408.572 |
+| Utilização com base no lucro tributável futuro (Passo 2) | 208.572 |
+| Utilização com base na reversão de diferenças temporárias tributáveis (Passo 1) | 78.571 |
+| Utilização total de diferenças temporárias dedutíveis | 287.143 |
 
 O prejuízo fiscal de $ 200.000 inclui o benefício econômico tributável de $ 2 milhões, a partir da cobrança do principal do instrumento de dívida A e da dedução fiscal equivalente, porque é provável que a entidade Z irá recuperar o instrumento de dívida por valor superior ao seu valor contábil (ver item 29A). A utilização de diferenças temporárias dedutíveis não deve ser, no entanto, confrontada com o lucro tributável futuro provável para o período em que os tributos sobre o lucro devem ser pagos (ver item 5). Em vez disso, a utilização de diferenças temporárias dedutíveis deve ser confrontada com o lucro tributável futuro provável, o que exclui as deduções fiscais resultantes da reversão de diferenças temporárias dedutíveis (ver item 29(a)). É importante esclarecer que permitir a utilização de diferenças temporárias dedutíveis contra lucros tributáveis futuros prováveis, sem excluir essas deduções, levaria a duplicar as diferenças temporárias dedutíveis nessa avaliação. No Passo 2, a entidade Z conclui que ela pode reconhecer o ativo fiscal diferido em relação ao lucro tributável futuro, excluindo as deduções fiscais resultantes da reversão de diferenças temporárias dedutíveis, de $ 208.572. Consequentemente, a utilização total de diferenças temporárias dedutíveis equivale a $ 287.143 ($ 78.571 (Passo 1) + $ 208.572 (Passo 2)). Mensuração de ativo fiscal diferido e passivo fiscal diferido A entidade Z apresenta os seguintes impostos diferidos ativos e impostos diferidos passivos nas suas demonstrações contábeis em 31 de dezembro de 20X1:
 
-Total das diferenças temporárias tributáveis Utilização total das diferenças temporárias dedutíveis Impostos diferidos passivos (30% de 78.571) Ativos tributários diferidos (30% de 287.143)
+|  | $ |
+| --- | --- |
+| Total das diferenças temporárias tributáveis | 78.571 |
+| Utilização total das diferenças temporárias dedutíveis | 287.143 |
+| Impostos diferidos passivos (30% de 78.571) | 23.571 |
+| Ativos tributários diferidos (30% de 287.143) | 86.143 |
 
-$ 78.571 287.143 23.571 86.143 CPC_32_rev_24
+CPC_32_rev_24
 
 Os ativos fiscais diferidos e os passivos fiscais diferidos devem ser mensurados usando a taxa de imposto para ganhos ordinários de 30%, de acordo com a forma esperada de recuperação (liquidação) dos ativos subjacentes (passivos) (ver item 51). Alocação de alterações em ativos fiscais diferidos entre o resultado e outros resultados abrangentes Alterações no imposto diferido, que surgem a partir de itens que são reconhecidos no resultado, devem ser reconhecidas no resultado (ver item 58). Alterações no imposto diferido, que surgem a partir de itens que são reconhecidos em outros resultados abrangentes, devem ser reconhecidas em outros resultados abrangentes (ver item 61A). A entidade Z não reconheceu ativos fiscais diferidos para todas as suas diferenças temporárias dedutíveis em 31 de dezembro de 20X1, e, de acordo com a legislação tributária, todas as deduções fiscais representadas pelas diferenças temporárias dedutíveis contribuem igualmente para o prejuízo fiscal para o período. Por conseguinte, a avaliação da utilização de diferenças temporárias dedutíveis não especifica se os lucros tributáveis devem ser utilizados para itens de impostos diferidos, que são reconhecidos no resultado (ou seja, diferenças temporárias dedutíveis provenientes de outras fontes) ou se, em vez do lucro tributável, devem ser utilizados para itens de impostos diferidos, que são reconhecidos em outros resultados abrangentes (ou seja, diferenças temporárias dedutíveis relativas a instrumentos de dívida classificados como valor justo por meio do resultado abrangente). Para essas situações, o item 63 exige que os valores dos impostos diferidos, a serem alocados para o resultado e para outros resultados abrangentes, devem ser calculados em base pro rata razoável ou por outro método, que atinja uma alocação mais apropriada nas circunstâncias.
 
@@ -1231,6 +1219,19 @@ Resumo do imposto diferido reconhecido
 A tabela abaixo resume o imposto diferido que a Arrendatária reconhece no reconhecimento inicial do arrendamento (incluindo o pagamento antecipado do arrendamento e custos diretos iniciais):
 
 CPC_32_rev_24
+
+<!-- figura ad149a54e881 -->
+
+> **[Figura, página 54, descrita em texto a partir da imagem]**
+>
+> Tabela: imposto diferido em arrendamento (Comitê de Pronunciamentos Contábeis, página 11)
+>
+> | | Valor Contábil | Base Tributária | Franquia / (tributável) diferença temporária | Imposto diferido ativo / (passivo) |
+> |---|---|---|---|---|
+> | – arrendamento de ativo | 15 | — | (15) | (3) |
+> | – pagamento antecipado do arrendamento | 5 | — | (3) | (1) |
+> | – o valor da mensuração inicial do passivo de arrendamento | 435 | — | (435) | (87) |
+> | Responsabilidade de arrendamento | 435 | — | 435 | 87 |
 
 Aplicando o item 22 (b) do CPC 32, a Arrendatária reconhece ativos e passivos fiscais diferidos conforme ilustrado neste exemplo e reconhece a receita ou despesa de imposto diferido resultante no resultado.
 

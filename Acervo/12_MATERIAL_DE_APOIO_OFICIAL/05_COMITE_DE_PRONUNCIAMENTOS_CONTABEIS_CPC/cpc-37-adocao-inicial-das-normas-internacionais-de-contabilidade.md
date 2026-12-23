@@ -22,77 +22,38 @@ palavras_chave:
 
 # CPC 37 - Adoção Inicial das Normas Internacionais de Contabilidade
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 37 (R1) ADOÇÃO INICIAL DAS NORMAS INTERNACIONAIS DE CONTABILIDADE Correlação às Normas Internacionais de Contabilidade – IFRS 1 (BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 37 (R1)
+
+ADOÇÃO INICIAL DAS NORMAS INTERNACIONAIS DE CONTABILIDADE Correlação às Normas Internacionais de Contabilidade – IFRS 1 (BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário INTRODUÇÃO
+| Sumário | Item |
+| --- | --- |
+| INTRODUÇÃO | IN1 – IN9 |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 5 |
+| RECONHECIMENTO E MENSURAÇÃO | 6 – 19 |
+| Balanço patrimonial de abertura em IFRSs | 6 |
+| Políticas contábeis | 7 – 12 |
+| Exceções à aplicação retrospectiva de outras IFRSs | 13 – 17 |
+| Estimativas | 14 – 17 |
+| Isenções de outras IFRSs | 18 – 19 |
+| APRESENTAÇÃO E EVIDENCIAÇÃO | 20 – 33 |
+| Informação comparativa | 21 – 22 |
+| Informação comparativa e resumo histórico divergente das IFRSs | 22 |
+| Explicação da transição para as IFRSs | 23 – 33 |
+| Conciliações | 24 – 28 |
+| Designação de ativos financeiros ou passivos financeiros | 29 – 29A |
+| Uso do custo atribuído (deemed cost) para ativo imobilizado e propriedade para investimento | 30 |
+| Uso do custo atribuído (deemed cost) para ativos intangíveis, investimentos em controladas, controladas em conjunto e coligadas e outros ativos | 31 |
+| Uso do custo atribuído para ativos de petróleo e gás | 31A |
+| Demostrações contábeis intermediárias | 32 – 33 |
+| INÍCIO DE VIGÊNCIA | 34 – 39AI |
 
-Item IN1 – IN9
-
-OBJETIVO
-
-ALCANCE
-
-2–5
-
-RECONHECIMENTO E MENSURAÇÃO
-
-6 – 19
-
-Balanço patrimonial de abertura em IFRSs
-
-Políticas contábeis
-
-7 – 12
-
-Exceções à aplicação retrospectiva de outras IFRSs
-
-13 – 17
-
-Estimativas
-
-14 – 17
-
-Isenções de outras IFRSs
-
-18 – 19
-
-APRESENTAÇÃO E EVIDENCIAÇÃO
-
-20 – 33
-
-Informação comparativa
-
-21 – 22
-
-Informação comparativa e resumo histórico divergente das IFRSs Explicação da transição para as IFRSs
-
-22 23 – 33
-
-Conciliações
-
-24 – 28
-
-Designação de ativos financeiros ou passivos financeiros
-
-29 – 29A
-
-Uso do custo atribuído (deemed cost) para ativo imobilizado e propriedade para investimento
-
-30
-
-Uso do custo atribuído (deemed cost) para ativos intangíveis, investimentos em controladas, controladas em conjunto e coligadas e outros ativos
-
-31
-
-Uso do custo atribuído para ativos de petróleo e gás
-
-31A
-
-Demostrações contábeis intermediárias INÍCIO DE VIGÊNCIA
-
-32 – 33 34 – 39AI CPC_37(R1)_Rev_27
+CPC_37(R1)_Rev_27
 
 DISPOSIÇÃO ESPECIAL
 
@@ -678,77 +639,81 @@ data em que a vinculação de proteção estiver totalmente designada e document
 
 CPC_37(R1)_rev 27
 
-de caixa. Os itens 24(a) e 24(b) exigem conciliações específicas do patrimônio líquido, do resultado e do resultado abrangente total. O IG Exemplo 11 mostra o modo de atender a essas exigências. IG Exemplo 11 – Conciliação do patrimônio líquido, do resultado e do resultado abrangente total Contexto Uma entidade adotou pela primeira vez as IFRSs em 2010, sendo a data de transição para as IFRSs em 1º de janeiro de 2009. Suas últimas demonstrações contábeis pelas práticas contábeis anteriores correspondem ao ano findo em 31 de dezembro de 2009. Aplicação das exigências As primeiras demonstrações contábeis em IFRSs da entidade incluem as conciliações e as respectivas notas explicativas, conforme abaixo demonstrado. Entre outras coisas, este exemplo inclui a conciliação do patrimônio líquido na data de transição para as IFRSs (1º de janeiro de 2009). As IFRSs também exigem uma conciliação no fim do último período apresentado pelas práticas contábeis anteriores (não incluído neste exemplo). Na prática, este exemplo pode ser útil para incluir referências cruzadas para políticas contábeis e suportar análises que fornecem explicações adicionais dos ajustes mostrados na conciliação abaixo. Se a adotante pela primeira vez tomar ciência de erros ocorridos pelas práticas contábeis anteriores, as conciliações devem distinguir a correção dos erros em relação às mudanças de políticas contábeis (item 26 do Pronunciamento Técnico CPC 37). Este exemplo não ilustra a divulgação de correção de erro. Este exemplo não representa a realidade brasileira imediatamente antes da adoção inicial das IFRSs. Conciliação do patrimônio líquido em 1º de janeiro de 2009 (data de transição)
+de caixa. Os itens 24(a) e 24(b) exigem conciliações específicas do patrimônio líquido, do resultado e do resultado abrangente total. O IG Exemplo 11 mostra o modo de atender a essas exigências.
 
-Contas (1) Ativo imobilizado (2) Ágio (goodwill) (2) Ativos intangíveis (3) Ativos financeiros Total dos ativos não circulantes Clientes e outros recebíveis (4) Estoques (5) Outros valores a receber Caixa e equivalentes de caixa Total dos ativos circulantes Total dos ativos Empréstimos e financiamentos Fornecedores e outros exigíveis (6) Benefícios a empregados (7) Provisão de reestruturação Impostos correntes a pagar
+IG Exemplo 11 – Conciliação do patrimônio líquido, do resultado e do resultado abrangente total Contexto Uma entidade adotou pela primeira vez as IFRSs em 2010, sendo a data de transição para as IFRSs em 1º de janeiro de 2009. Suas últimas demonstrações contábeis pelas práticas contábeis anteriores correspondem ao ano findo em 31 de dezembro de 2009. Aplicação das exigências As primeiras demonstrações contábeis em IFRSs da entidade incluem as conciliações e as respectivas notas explicativas, conforme abaixo demonstrado. Entre outras coisas, este exemplo inclui a conciliação do patrimônio líquido na data de transição para as IFRSs (1º de janeiro de 2009). As IFRSs também exigem uma conciliação no fim do último período apresentado pelas práticas contábeis anteriores (não incluído neste exemplo). Na prática, este exemplo pode ser útil para incluir referências cruzadas para políticas contábeis e suportar análises que fornecem explicações adicionais dos ajustes mostrados na conciliação abaixo. Se a adotante pela primeira vez tomar ciência de erros ocorridos pelas práticas contábeis anteriores, as conciliações devem distinguir a correção dos erros em relação às mudanças de políticas contábeis (item 26 do Pronunciamento Técnico CPC 37). Este exemplo não ilustra a divulgação de correção de erro. Este exemplo não representa a realidade brasileira imediatamente antes da adoção inicial das IFRSs.
 
-Práticas contábeis anteriores $ 8.299 1.220 208 3.471 13.198 3.710 2.962 333 748 7.753 20.951 9.396 4.124 0 250 42 55
+Conciliação do patrimônio líquido em 1º de janeiro de 2009 (data de transição)
 
-Efeito da transição para as IFRSs $ 100 150 (150) 420 520 0 400 431 0 831 1.351 0 0 66 (250) 0
+| Contas | Práticas contábeis anteriores $ | Efeito da transição para as IFRSs $ | IFRSs $ |
+| --- | --- | --- | --- |
+| (1) Ativo imobilizado | 8.299 | 100 | 8.399 |
+| (2) Ágio (goodwill) | 1.220 | 150 | 1.370 |
+| (2) Ativos intangíveis | 208 | (150) | 58 |
+| (3) Ativos financeiros | 3.471 | 420 | 3.891 |
+| Total dos ativos não circulantes | 13.198 | 520 | 13.718 |
+| Clientes e outros recebíveis | 3.710 | 0 | 3.710 |
+| (4) Estoques | 2.962 | 400 | 3.362 |
+| (5) Outros valores a receber | 333 | 431 | 764 |
+| Caixa e equivalentes de caixa | 748 | 0 | 748 |
+| Total dos ativos circulantes | 7.753 | 831 | 8.584 |
+| Total dos ativos | 20.951 | 1.351 | 22.302 |
+| Empréstimos e financiamentos | 9.396 | 0 | 9.396 |
+| Fornecedores e outros exigíveis | 4.124 | 0 | 4.124 |
+| (6) Benefícios a empregados | 0 | 66 | 66 |
+| (7) Provisão de reestruturação | 250 | (250) | 0 |
+| Impostos correntes a pagar | 42 | 0 | 42 |
 
-IFRSs $ 8.399 1.370 58 3.891 13.718 3.710 3.362 764 748 8.584 22.302 9.396 4.124 66 0 42 CPC_37(R1)_rev 27
-
-(8) Impostos diferidos Total dos passivos Total dos ativos menos passivos Capital social (5) Ajustes de hedge (9) Reservas de lucros Total do patrimônio líquido
-
-579 14.391 6.560 1.500 0 5.060 6.560
-
-460 276 1.075 0 302 773 1.075
-
-1.039 14.667 7.635 1.500 302 5.833 7.635
-
-Notas explicativas da conciliação do patrimônio líquido em 1º de janeiro 2009: (1) A depreciação pelas práticas contábeis anteriores foi influenciada por exigências fiscais, porém, de acordo com as IFRSs elas devem refletir a vida útil dos ativos. O ajuste acumulado aumentou o saldo contábil do ativo imobilizado em $ 100. (2) Os ativos intangíveis pelas práticas contábeis anteriores incluíram $ 150 referentes a itens transferidos para o ágio por rentabilidade futura (goodwill) porque não se qualificaram para o reconhecimento como ativos intangíveis de acordo com as IFRSs. (3) Os ativos financeiros passaram a ser classificados pelo valor justo por meio do resultado de acordo com as IFRSs e estão contabilizados ao valor justo de $ 3.891. Pelas práticas contábeis anteriores eles foram contabilizados ao custo de $ 3.471. O ganho resultante de $ 294 ($ 420 menos o imposto diferido de $ 126) foi incluído em reservas de lucros (via lucros acumulados). (4) Os estoques incluem $ 400 de custos de produção indiretos, fixos e variáveis, de acordo com as IFRSs. Pelas práticas contábeis anteriores os custos indiretos foram excluídos. (5) Os ganhos não realizados de $ 431 sobre contratos a termo vincendos em moeda estrangeira foram reconhecidos de acordo com as IFRSs, mas não pelas práticas contábeis anteriores. O ganho resultante de $ 302 ($ 431 menos o imposto diferido de $ 129) foi incluído em ajustes de hedge porque os contratos destinamse a proteger vendas projetadas. (6) O passivo de aposentadoria de $ 66 foi reconhecido de acordo com as IFRSs, mas não pelas práticas contábeis anteriores, visto que se utilizou como base o uso do regime de caixa. (7) A provisão de reestruturação de $ 250 referente às atividades da matriz foi reconhecida pelas práticas contábeis anteriores, mas não se qualificou para reconhecimento como passivo de acordo com as IFRSs. (8) As variações abaixo aumentaram o imposto diferido passivo como segue: Ajustes de hedge (nota 5) Reservas de lucros Aumento do imposto diferido
-
-$ 129 $ 331 $ 460
-
-Em razão de a base fiscal dos itens reclassificados dos ativos intangíveis para o ágio por rentabilidade futura (goodwill) (nota 2), em 1º de janeiro de 2009, ser igual aos seus valores contábeis naquela data, a reclassificação deles não afetou o imposto diferido passivo. (9) Os ajustes em lucros acumulados (reservas de lucros, depois) foram os seguintes: Depreciação (nota 1)
-
-$ 100 56
+55
 
 CPC_37(R1)_rev 27
 
-Ativos financeiros (nota 3) Custos indiretos de produção (nota 4) Passivo de aposentadoria (nota 6) Provisão de reestruturação (nota 7) Efeito dos impostos Total do ajuste em lucros acumulados (reservas de lucros)
+| (8) Impostos diferidos | 579 | 460 | 1.039 |
+| --- | --- | --- | --- |
+| Total dos passivos | 14.391 | 276 | 14.667 |
+| Total dos ativos menos passivos | 6.560 | 1.075 | 7.635 |
+| Capital social | 1.500 | 0 | 1.500 |
+| (5) Ajustes de hedge | 0 | 302 | 302 |
+| (9) Reservas de lucros | 5.060 | 773 | 5.833 |
+| Total do patrimônio líquido | 6.560 | 1.075 | 7.635 |
 
-$ 420 $ 400 $ (66) $ 250 $ (331) $ 773
+Notas explicativas da conciliação do patrimônio líquido em 1º de janeiro 2009: (1) A depreciação pelas práticas contábeis anteriores foi influenciada por exigências fiscais, porém, de acordo com as IFRSs elas devem refletir a vida útil dos ativos. O ajuste acumulado aumentou o saldo contábil do ativo imobilizado em $ 100. (2) Os ativos intangíveis pelas práticas contábeis anteriores incluíram $ 150 referentes a itens transferidos para o ágio por rentabilidade futura (goodwill) porque não se qualificaram para o reconhecimento como ativos intangíveis de acordo com as IFRSs. (3) Os ativos financeiros passaram a ser classificados pelo valor justo por meio do resultado de acordo com as IFRSs e estão contabilizados ao valor justo de $ 3.891. Pelas práticas contábeis anteriores eles foram contabilizados ao custo de $ 3.471. O ganho resultante de $ 294 ($ 420 menos o imposto diferido de $ 126) foi incluído em reservas de lucros (via lucros acumulados). (4) Os estoques incluem $ 400 de custos de produção indiretos, fixos e variáveis, de acordo com as IFRSs. Pelas práticas contábeis anteriores os custos indiretos foram excluídos. (5) Os ganhos não realizados de $ 431 sobre contratos a termo vincendos em moeda estrangeira foram reconhecidos de acordo com as IFRSs, mas não pelas práticas contábeis anteriores. O ganho resultante de $ 302 ($ 431 menos o imposto diferido de $ 129) foi incluído em ajustes de hedge porque os contratos destinam- se a proteger vendas projetadas. (6) O passivo de aposentadoria de $ 66 foi reconhecido de acordo com as IFRSs, mas não pelas práticas contábeis anteriores, visto que se utilizou como base o uso do regime de caixa. (7) A provisão de reestruturação de $ 250 referente às atividades da matriz foi reconhecida pelas práticas contábeis anteriores, mas não se qualificou para reconhecimento como passivo de acordo com as IFRSs. (8) As variações abaixo aumentaram o imposto diferido passivo como segue: Ajustes de hedge (nota 5) $ 129 Reservas de lucros $ 331 Aumento do imposto diferido $ 460 Em razão de a base fiscal dos itens reclassificados dos ativos intangíveis para o ágio por rentabilidade futura (goodwill) (nota 2), em 1º de janeiro de 2009, ser igual aos seus valores contábeis naquela data, a reclassificação deles não afetou o imposto diferido passivo. (9) Os ajustes em lucros acumulados (reservas de lucros, depois) foram os seguintes: Depreciação (nota 1) $ 100
+
+56
+
+CPC_37(R1)_rev 27
+
+Ativos financeiros (nota 3) $ 420 Custos indiretos de produção (nota 4) $ 400 Passivo de aposentadoria (nota 6) $ (66) Provisão de reestruturação (nota 7) $ 250 Efeito dos impostos $ (331) Total do ajuste em lucros acumulados (reservas de lucros) $ 773
 
 Conciliação do resultado de 2009
 
-Contas Receitas (1,2,3) Custo das vendas Lucro bruto (6) Outras receitas (1) Despesas de distribuição (1,4)Despesas administrativas Receitas financeiras Despesas financeiras Lucro antes dos impostos (5)Impostos sobre o resultado Resultado do período
-
-Práticas contábeis Efeito da transição para anteriores as IFRSs $ $ 20.910 0 (15.283) (97) 5.627 (97) 0 180 (1.907) (30) (2.842) (300) 1.446 0 (1.902) 0 422 (247) (158) 74 264 (173)
-
-IFRSs $ 20.910 (15.380) 5.530 180 (1.937) (3.142) 1.446 (1.902) (175) (84) 91
+| Contas | Práticas contábeis anteriores $ | Efeito da transição para as IFRSs $ | IFRSs $ |
+| --- | --- | --- | --- |
+| Receitas | 20.910 | 0 | 20.910 |
+| (1,2,3) Custo das vendas | (15.283) | (97) | (15.380) |
+| Lucro bruto | 5.627 | (97) | 5.530 |
+| (6) Outras receitas | 0 | 180 | 180 |
+| (1) Despesas de distribuição | (1.907) | (30) | (1.937) |
+| (1,4)Despesas administrativas | (2.842) | (300) | (3.142) |
+| Receitas financeiras | 1.446 | 0 | 1.446 |
+| Despesas financeiras | (1.902) | 0 | (1.902) |
+| Lucro antes dos impostos | 422 | (247) | (175) |
+| (5)Impostos sobre o resultado | (158) | 74 | (84) |
+| Resultado do período | 264 | (173) | 91 |
 
 Conciliação do resultado abrangente de 2009
 
-Contas Resultado do período (7) Proteção de fluxo de caixa (8) Imposto sobre os demais resultados abrangentes Outros resultados abrangentes Total do resultado abrangente
+| Contas | Práticas contábeis anteriores $ | Efeito da transição para as IFRSs $ | IFRSs $ |
+| --- | --- | --- | --- |
+| Resultado do período | 264 | (173) | 91 |
+| (7) Proteção de fluxo de caixa | 0 | (40) | (40) |
+| (8) Imposto sobre os demais resultados abrangentes | 0 | (29) | (29) |
+| Outros resultados abrangentes | 0 | (69) | (69) |
+| Total do resultado abrangente | 264 | (242) | 22 |
 
-Práticas contábeis anteriores $
+Notas explicativas da conciliação do resultado e do resultado abrangente de 2009: (1) O passivo de aposentadoria foi reconhecido de acordo com as IFRSs, porém ele não foi reconhecido pelas práticas contábeis anteriores. Durante 2009, ele teve o aumento de $ 130, causando o aumento de $ 50 no custo das vendas, de $ 30 nas despesas de distribuição e de $ 50 nas despesas administrativas. (2) O custo das vendas está maior em $ 47 porque, pelas IFRSs, os estoques incluem custos de produção indiretos (fixos e variáveis) e não pelas práticas contábeis anteriores. (3) A depreciação, pelas práticas contábeis anteriores, foi influenciada por exigências fiscais, mas pelas IFRSs, ela deve refletir a vida útil dos ativos. O efeito no resultado de 2009 não foi material.
 
-Efeito da transição para as IFRSs $
-
-IFRSs $
-
-264
-
-(173)
-
-91
-
-(40)
-
-(40)
-
-(29)
-
-(29)
-
-0 264
-
-(69) (242)
-
-(69) 22
-
-Notas explicativas da conciliação do resultado e do resultado abrangente de 2009: (1) O passivo de aposentadoria foi reconhecido de acordo com as IFRSs, porém ele não foi reconhecido pelas práticas contábeis anteriores. Durante 2009, ele teve o aumento de $ 130, causando o aumento de $ 50 no custo das vendas, de $ 30 nas despesas de distribuição e de $ 50 nas despesas administrativas. (2) O custo das vendas está maior em $ 47 porque, pelas IFRSs, os estoques incluem custos de produção indiretos (fixos e variáveis) e não pelas práticas contábeis anteriores. (3) A depreciação, pelas práticas contábeis anteriores, foi influenciada por exigências fiscais, mas pelas IFRSs, ela deve refletir a vida útil dos ativos. O efeito no resultado de 2009 não foi material. 57
+57
 
 CPC_37(R1)_rev 27
 

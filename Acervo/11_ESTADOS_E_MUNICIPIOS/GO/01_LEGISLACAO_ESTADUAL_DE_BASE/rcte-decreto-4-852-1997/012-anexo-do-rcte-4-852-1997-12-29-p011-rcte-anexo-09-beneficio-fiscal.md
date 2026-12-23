@@ -6618,6 +6618,17 @@ CONFERIDA NOVA REDAÇÃO à ALÍNEA "D" do inciso XL do art. 7º PELO ART. 2º D
 
 d) a entidade assistencial ou o município, partícipe do Programa, deve confirmar o recebimento da mercadoria ou do serviço prestado mediante a emissão e a entrega ao doador ou prestador da "Declaração de Confirmação de Recebimento da Mercadoria Destinada ao Programa Fome Zero", conforme Apêndice XXIV, no mínimo em duas vias com a seguinte destinação (Ajuste SINIEF 2/03, cláusula segunda):
 
+<!-- figura ea34eae99534 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Modelo de documento: Declaração de confirmação de recebimento da mercadoria destinada ao Fome Zero (1ª via)
+>
+> - Título: "DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO DA MERCADORIA DESTINADA AO FOME ZERO", 1ª VIA, DATA __/__/__.
+> - DOADOR: Certificado nº, Nota Fiscal nº; Nome/Razão Social; Endereço; Bairro; Município - UF; CEP; CNPJ/CPF; Insc. Est.; Responsável; Fone; Assinatura.
+> - RECEBEDOR: Nome/Razão Social; Endereço; Bairro; CNPJ/CPF; Responsável; Assinatura.
+> - Transportadora; Placa (e uma linha em branco sem rótulo).
+
 Nota: Redação com vigência de 30.12.03a 30.11.21
 
 1. primeira via: para o doador ou prestador;

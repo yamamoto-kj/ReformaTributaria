@@ -22,241 +22,114 @@ palavras_chave:
 
 # CPC 33 - Benefícios a Empregados
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 33 (R1) Benefícios a Empregados b Correlação às Normas Internacionais de Contabilidade – IAS 19 (IASB - BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 33 (R1)
+
+Benefícios a Empregados b
+
+Correlação às Normas Internacionais de Contabilidade – IAS 19 (IASB - BV 2012)
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-ALCANCE
-
-2–7
-
-DEFINIÇÕES
-
-BENEFÍCIOS DE CURTO PRAZO AOS EMPREGADOS
-
-9 – 25
-
-Reconhecimento e mensuração
-
-11 – 24
-
-Todos os benefícios de curto prazo aos empregados
-
-11 – 12
-
-Licenças remuneradas de curto prazo
-
-13 – 18
-
-Planos de participação nos lucros e bônus
-
-19 – 24
-
-Divulgação
-
-25
-
-BENEFÍCIOS PÓS-EMPREGO: DISTINÇÃO ENTRE PLANOS DE CONTRIBUIÇÃO DEFINIDA E PLANOS DE BENEFÍCIO DEFINIDO
-
-26 – 49
-
-Planos multiempregadores
-
-32 – 39
-
-Planos de benefício definido que compartilham riscos entre as várias entidades sob controle comum
-
-40 – 42
-
-Planos de previdência social (planos públicos)
-
-43 – 45
-
-Seguro de Benefícios
-
-46 – 49
-
-BENEFÍCIOS PÓS-EMPREGO: PLANOS DE CONTRIBUIÇÃO DEFINIDA
-
-50 – 54
-
-Reconhecimento e mensuração
-
-51 – 52
-
-Divulgação
-
-53 – 54
-
-BENEFÍCIOS PÓS-EMPREGO: PLANOS DE BENEFÍCIO DEFINIDO
-
-55 – 152
-
-Reconhecimento e mensuração
-
-56 – 60 CPC_33(R1)_Rev_21
-
-Contabilização da obrigação construtiva
-
-61 – 62
-
-Balanço patrimonial
-
-63 – 65
-
-Reconhecimento e mensuração: valor presente de obrigação por benefício definido e custo do serviço corrente
-
-66 – 98
-
-Método de avaliação atuarial
-
-67 – 69
-
-Atribuição de benefício a períodos de serviço
-
-70 – 74
-
-Premissas atuariais
-
-75 – 80
-
-Premissas atuariais: mortalidade
-
-81 – 82
-
-Premissas atuariais: taxa de desconto
-
-83 – 86
-
-Premissas atuariais: salários, benefícios e custos médicos
-
-87 – 98
-
-Custo do serviço passado e ganhos e perdas na liquidação (settlement)
-
-99 – 112
-
-Custo do serviço passado
-
-102 – 108
-
-Ganhos e perdas na liquidação
-
-109 – 112
-
-Reconhecimento e mensuração: ativos do plano
-
-113 – 119
-
-Valor justo dos ativos do plano
-
-113 – 115
-
-Reembolsos
-
-116 – 119
-
-Componentes de custo de benefício definido
-
-120 – 130
-
-Juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido
-
-123 – 126
-
-Remensurações do valor líquido de passivo (ativo) de benefício definido líquido
-
-127 – 130
-
-Apresentação Compensação
-
-131 – 134 131 – 132
-
-Distinção entre circulante e não circulante
-
-133
-
-Componente financeiro de custo de benefício definido
-
-134
-
-Divulgação Características dos planos de benefício definido e riscos a eles associados
-
-135 – 152 139
-
-Explicação de valores das demonstrações contábeis
-
-140 – 144
-
-Montante, prazo e incerteza de fluxos de caixa futuros
-
-145 – 147
-
-Planos multiempregadores
-
-148
-
-Planos de benefício definido que compartilham riscos entre várias entidades sob controle comum
-
-149 – 150
-
-Requisitos de divulgação em outros Pronunciamentos
-
-151 – 152
-
-OUTROS BENEFÍCIOS DE LONGO PRAZO A EMPREGADOS
-
-153 – 158
-
-Reconhecimento e mensuração
-
-155 – 157
-
-Divulgação BENEFÍCIOS RESCISÓRIOS
-
-158 159 – 171 CPC_33(R1)_Rev_21
-
-Reconhecimento
-
-165 – 168
-
-Mensuração
-
-169 – 170
-
-Divulgação
-
-171
-
-DISPOSIÇÕES TRANSITÓRIAS
-
-172 – 174
-
-Objetivo 1.
-
-O objetivo deste Pronunciamento é estabelecer a contabilização e a divulgação dos benefícios concedidos aos empregados. Para tanto, este Pronunciamento requer que a entidade reconheça: (a) um passivo quando o empregado prestou o serviço em troca de benefícios a serem pagos no futuro; e (b) uma despesa quando a entidade se utiliza do benefício econômico proveniente do serviço recebido do empregado em troca de benefícios a esse empregado.
-
-Alcance 2.
-
-Este Pronunciamento deve ser aplicado pela entidade empregadora/patrocinadora na contabilização de todos os benefícios concedidos a empregados, exceto aqueles para os quais se aplica o Pronunciamento Técnico CPC 10 – Pagamento Baseado em Ações.
-
-3.
-
-Este Pronunciamento não trata das demonstrações contábeis elaboradas pelos planos de benefícios a empregados ou pelos fundos de pensão e assemelhados.
-
-4.
-
-Os benefícios a empregados aos quais este Pronunciamento se aplica incluem aqueles proporcionados: (a) por planos ou acordos formais entre a entidade e os empregados individuais, grupos de empregados ou seus representantes; (b) por disposições legais, ou por meio de acordos setoriais, pelos quais se exige que as entidades contribuam para planos nacionais, estatais, setoriais ou outros; ou (c) por práticas informais que deem origem a uma obrigação construtiva (ou obrigação não formalizada, conforme Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes). Práticas informais dão origem a uma obrigação construtiva quando a entidade não tiver alternativa senão pagar os benefícios. Pode-se citar, como exemplo de obrigação construtiva, a situação em que uma alteração nas práticas informais da entidade cause dano inaceitável no seu relacionamento com os empregados.
-
-5.
-
-Os benefícios a empregados incluem: (a) benefícios de curto prazo a empregados, como, por exemplo, os seguintes, desde que se espere que sejam integralmente liquidados em até doze meses após o período a que se referem as demonstrações contábeis em que os empregados prestarem os respectivos serviços: CPC_33(R1)_Rev_21
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 7 |
+| DEFINIÇÕES | 8 |
+| BENEFÍCIOS DE CURTO PRAZO AOS EMPREGADOS | 9 – 25 |
+| Reconhecimento e mensuração | 11 – 24 |
+| Todos os benefícios de curto prazo aos empregados | 11 – 12 |
+| Licenças remuneradas de curto prazo | 13 – 18 |
+| Planos de participação nos lucros e bônus | 19 – 24 |
+| Divulgação | 25 |
+| BENEFÍCIOS PÓS-EMPREGO: DISTINÇÃO ENTRE PLANOS DE CONTRIBUIÇÃO DEFINIDA E PLANOS DE BENEFÍCIO DEFINIDO | 26 – 49 |
+| Planos multiempregadores | 32 – 39 |
+| Planos de benefício definido que compartilham riscos entre as várias entidades sob controle comum | 40 – 42 |
+| Planos de previdência social (planos públicos) | 43 – 45 |
+| Seguro de Benefícios | 46 – 49 |
+| BENEFÍCIOS PÓS-EMPREGO: PLANOS DE CONTRIBUIÇÃO DEFINIDA | 50 – 54 |
+| Reconhecimento e mensuração | 51 – 52 |
+| Divulgação | 53 – 54 |
+| BENEFÍCIOS PÓS-EMPREGO: PLANOS DE BENEFÍCIO DEFINIDO | 55 – 152 |
+| Reconhecimento e mensuração | 56 – 60 |
+
+CPC_33(R1)_Rev_21
+
+| Contabilização da obrigação construtiva | 61 – 62 |
+| --- | --- |
+| Balanço patrimonial | 63 – 65 |
+| Reconhecimento e mensuração: valor presente de obrigação por benefício definido e custo do serviço corrente | 66 – 98 |
+| Método de avaliação atuarial | 67 – 69 |
+| Atribuição de benefício a períodos de serviço | 70 – 74 |
+| Premissas atuariais | 75 – 80 |
+| Premissas atuariais: mortalidade | 81 – 82 |
+| Premissas atuariais: taxa de desconto | 83 – 86 |
+| Premissas atuariais: salários, benefícios e custos médicos | 87 – 98 |
+| Custo do serviço passado e ganhos e perdas na liquidação (settlement) | 99 – 112 |
+| Custo do serviço passado | 102 – 108 |
+| Ganhos e perdas na liquidação | 109 – 112 |
+| Reconhecimento e mensuração: ativos do plano | 113 – 119 |
+| Valor justo dos ativos do plano | 113 – 115 |
+| Reembolsos | 116 – 119 |
+| Componentes de custo de benefício definido | 120 – 130 |
+| Juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido | 123 – 126 |
+| Remensurações do valor líquido de passivo (ativo) de benefício definido líquido | 127 – 130 |
+| Apresentação | 131 – 134 |
+| Compensação | 131 – 132 |
+| Distinção entre circulante e não circulante | 133 |
+| Componente financeiro de custo de benefício definido | 134 |
+| Divulgação | 135 – 152 |
+| Características dos planos de benefício definido e riscos a eles associados | 139 |
+| Explicação de valores das demonstrações contábeis | 140 – 144 |
+| Montante, prazo e incerteza de fluxos de caixa futuros | 145 – 147 |
+| Planos multiempregadores | 148 |
+| Planos de benefício definido que compartilham riscos entre várias entidades sob controle comum | 149 – 150 |
+| Requisitos de divulgação em outros Pronunciamentos | 151 – 152 |
+| OUTROS BENEFÍCIOS DE LONGO PRAZO A EMPREGADOS | 153 – 158 |
+| Reconhecimento e mensuração | 155 – 157 |
+| Divulgação | 158 |
+| BENEFÍCIOS RESCISÓRIOS | 159 – 171 |
+
+CPC_33(R1)_Rev_21
+
+| Reconhecimento | 165 – 168 |
+| --- | --- |
+| Mensuração | 169 – 170 |
+| Divulgação | 171 |
+| DISPOSIÇÕES TRANSITÓRIAS | 172 – 174 |
+
+Objetivo 1. O objetivo deste Pronunciamento é estabelecer a contabilização e a divulgação dos benefícios concedidos aos empregados. Para tanto, este Pronunciamento requer que a entidade reconheça:
+
+(a) um passivo quando o empregado prestou o serviço em troca de benefícios a serem pagos
+
+no futuro; e
+
+(b) uma despesa quando a entidade se utiliza do benefício econômico proveniente do serviço
+
+recebido do empregado em troca de benefícios a esse empregado. Alcance 2. Este Pronunciamento deve ser aplicado pela entidade empregadora/patrocinadora na contabilização de todos os benefícios concedidos a empregados, exceto aqueles para os quais se aplica o Pronunciamento Técnico CPC 10 – Pagamento Baseado em Ações. 3. Este Pronunciamento não trata das demonstrações contábeis elaboradas pelos planos de benefícios a empregados ou pelos fundos de pensão e assemelhados.
+
+4. Os benefícios a empregados aos quais este Pronunciamento se aplica incluem aqueles proporcionados:
+
+(a) por planos ou acordos formais entre a entidade e os empregados individuais, grupos de
+
+empregados ou seus representantes;
+
+(b) por disposições legais, ou por meio de acordos setoriais, pelos quais se exige que as
+
+entidades contribuam para planos nacionais, estatais, setoriais ou outros; ou
+
+(c) por práticas informais que deem origem a uma obrigação construtiva (ou obrigação não
+
+formalizada, conforme Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes). Práticas informais dão origem a uma obrigação construtiva quando a entidade não tiver alternativa senão pagar os benefícios. Pode-se citar, como exemplo de obrigação construtiva, a situação em que uma alteração nas práticas informais da entidade cause dano inaceitável no seu relacionamento com os empregados. 5. Os benefícios a empregados incluem:
+
+(a) benefícios de curto prazo a empregados, como, por exemplo, os seguintes, desde que se
+
+espere que sejam integralmente liquidados em até doze meses após o período a que se referem as demonstrações contábeis em que os empregados prestarem os respectivos serviços:
+
+CPC_33(R1)_Rev_21
 
 (i) ordenados, salários e contribuições para a seguridade social; (ii) licença anual remunerada e licença médica remunerada; (iii) participação nos lucros e bônus; e (iv) benefícios não monetários (tais como assistência médica, moradia, carros e bens ou serviços gratuitos ou subsidiados) para empregados atuais; (b) benefícios pós-emprego, como, por exemplo, os seguintes: (i) benefícios de aposentadoria (por exemplo, pensões e pagamentos integrais por ocasião da aposentadoria); e (ii) outros benefícios pós-emprego, tais como seguro de vida e assistência médica pósemprego; (c) outros benefícios de longo prazo aos empregados, tais como: (i) ausências remuneradas de longo prazo, tais como licenças por tempo de serviço ou sabáticas; (ii) jubileu ou outros benefícios por tempo de serviço; e (iii) benefícios por invalidez de longo prazo; (d) benefícios rescisórios. 6.
 
@@ -823,6 +696,29 @@ essas alterações. Qualquer ajuste decorrente da aplicação das alterações d
 CPC_33(R1)_Rev_21
 
 Apêndice A – Guia de Aplicação (Incluído pela Revisão CPC 06) Este Apêndice é parte integrante do Pronunciamento. Ele descreve a aplicação dos itens 92 e 93 e tem a mesma autoridade de outras partes do Pronunciamento. A1. Os requerimentos contábeis para as contribuições advindas dos empregados e de terceiros são ilustradas no diagrama abaixo. Contribuições de empregados ou de terceiros
+
+<!-- figura 02b07daa7b25 -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contribuições de empregados ou de terceiros (CPC 33, Apêndice A, item A1)
+>
+> Árvore de cima para baixo. As setas levam de cada situação ao tratamento contábil (em negrito):
+>
+> - Contribuições de empregados ou de terceiros
+>   - → Estabelecidos nos termos formais do plano (ou surgem de obrigação construtiva que vá além desses termos)
+>     - → Atreladas ao serviço
+>       - → Depende do número de anos de serviço
+>         - → **Redução do custo do serviço atribuído a períodos de serviço (item 93 (a))**
+>       - → Independe do número de anos de serviço. Saem duas setas pontilhadas (1): a entidade pode optar por uma destas:
+>         - → **Redução do custo do serviço atribuído a períodos de serviço (item 93 (a))**
+>         - → **Redução do custo do serviço no período em que o serviço seja prestado (item 93 (b))**
+>     - → Não atreladas ao serviço (por exemplo, redução de *déficit*)
+>       - → **Afetam novas mensurações (item 93)**
+>   - → Discricionário
+>     - → **Redução do custo do serviço, mediante o pagamento do plano (item 92)**
+>
+> (1) A seta pontilhada significa que a entidade pode optar.
 
 Estabelecidos nos termos formais do plano (ou surgem de obrigação construtiva que vá além desses termos)
 

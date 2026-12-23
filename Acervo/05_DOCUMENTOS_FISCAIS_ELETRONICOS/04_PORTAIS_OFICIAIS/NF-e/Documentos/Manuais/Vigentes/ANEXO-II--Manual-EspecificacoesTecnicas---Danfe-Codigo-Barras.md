@@ -1,13 +1,13 @@
 # ANEXO-II--Manual-EspecificacoesTecnicas---Danfe-Codigo-Barras
 
-> Conversão automática do PDF original `ANEXO-II--Manual-EspecificacoesTecnicas---Danfe-Codigo-Barras.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `ANEXO-II--Manual-EspecificacoesTecnicas---Danfe-Codigo-Barras.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
 Sistema Nota Fiscal Eletrônica
 
-Manual de Orientação do Contribuinte Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras  Versão 7.00 – Outubro de 2020
+Manual de Orientação do Contribuinte Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras Versão 7.00 – Outubro de 2020
 
 
 <!-- página 2 -->
@@ -89,8 +89,6 @@ Versão Publicação Descrição
 |  |  |  | capítulos 6 e 7 do MOC 6.0 e seus Anexos III, IV, V, VI e VIII, que tratam da |  |
 |  |  |  | especificação técnica do DANFE. |  |
 
-7.00 Novembro/2020 Criação deste manual como documento anexo do MOC. Corresponde aos capítulos 6 e 7 do MOC 6.0 e seus Anexos III, IV, V, VI e VIII, que tratam da especificação técnica do DANFE.
-
 Página 4 / 28
 
 
@@ -100,9 +98,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo II, Manual de Especificações Técnic
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -125,22 +123,26 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo II, Manual de Especificações Técnic
 
 1 Introdução
 
-Este documento é parte integrante do Manual de Orientação do Contribuinte (MOC) e por objetivo a definição do leiaute da NF-e, modelos 55 e 65.  O Manual de Orientação do Contribuinte 7.0 é composto pelos seguintes documentos:
+Este documento é parte integrante do Manual de Orientação do Contribuinte (MOC) e por objetivo a definição do leiaute da NF-e, modelos 55 e 65. O Manual de Orientação do Contribuinte 7.0 é composto pelos seguintes documentos:
 
-• MOC – Visão Geral • MOC – Anexo I – Leiaute NF-e/NFC-e • MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras • MOC – Anexo III – Manual de Contingência NF-e • MOC – Anexo IV – Manual de Contingência NFC-e  As informações do DANFE NFC-e estão publicadas no Manual de Especificações Técnicas do DANFE NFC-e e QR Code, disponível no Portal Nacional da NFC-e  Ao longo deste documento o acrônimo NF-e é utilizado para todas as situações que se aplicam indistintamente a ambos os modelos de NF-e (55 e 65). Sempre que é necessário identificar um dos dois modelos em particular, a diferenciação é feita pela expressão respectiva: NF-e modelo 55 ou NFC-e modelo 65.
+• MOC – Visão Geral • MOC – Anexo I – Leiaute NF-e/NFC-e • MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras • MOC – Anexo III – Manual de Contingência NF-e • MOC – Anexo IV – Manual de Contingência NFC-e As informações do DANFE NFC-e estão publicadas no Manual de Especificações Técnicas do DANFE NFC-e e QR Code, disponível no Portal Nacional da NFC-e Ao longo deste documento o acrônimo NF-e é utilizado para todas as situações que se aplicam indistintamente a ambos os modelos de NF-e (55 e 65). Sempre que é necessário identificar um dos dois modelos em particular, a diferenciação é feita pela expressão respectiva: NF-e modelo 55 ou NFC-e modelo 65.
 
 2 Código de Barras
 
 O padrão de código de barras a ser impresso no DANFE é o CODE-128C. Utilize o código de barras: a) No caso de DANFE impresso para representar uma NF-e emitida em operação normal ou em
 
-contingência utilizando o Sistema de Contingência do Ambiente Nacional: apenas um código de barras com a chave de acesso do arquivo da nota fiscal eletrônica, descrita no item  3.9.1 e; b) No caso de DANFE impresso para representar uma NF-e emitida nas demais hipóteses de
+contingência utilizando o Sistema de Contingência do Ambiente Nacional: apenas um código de barras com a chave de acesso do arquivo da nota fiscal eletrônica, descrita no item 3.9.1 e; b) No caso de DANFE impresso para representar uma NF-e emitida nas demais hipóteses de
 
 contingência: dois códigos de barras; um para representar a chave de acesso do arquivo da nota fiscal eletrônica, e outro para representar dados da NF-e emitida em contingência, conforme o item 3.9.2.
 
-A impressão dos códigos de barras no DANFE tem a finalidade de facilitar e agilizar a captura de dados para consulta nos portais estaduais e da Receita Federal do Brasil.  Com a chave de acesso é possível realizar a consulta de uma Nota Fiscal Eletrônica e de sua situação, bem como visualizar a autorização de uso da mesma. Dentre outras finalidades do código, destacam- se o registro do trânsito de mercadorias nos Postos Fiscais e, a critério de cada unidade federada, a disponibilização do arquivo da NF-e consultada.  Os dados adicionais contidos no segundo código de barras serão utilizados para auxiliar o registro do trânsito de mercadorias acobertadas por notas fiscais eletrônicas emitidas em contingência.  O conjunto de caracteres representativos do Código de Barras CODE-128C encontra-se no Anexo III.01 deste manual. Para a sua impressão será considerada a seguinte estrutura de simbolização:
+A impressão dos códigos de barras no DANFE tem a finalidade de facilitar e agilizar a captura de dados para consulta nos portais estaduais e da Receita Federal do Brasil. Com a chave de acesso é possível realizar a consulta de uma Nota Fiscal Eletrônica e de sua situação, bem como visualizar a autorização de uso da mesma. Dentre outras finalidades do código, destacam- se o registro do trânsito de mercadorias nos Postos Fiscais e, a critério de cada unidade federada, a disponibilização do arquivo da NF-e consultada. Os dados adicionais contidos no segundo código de barras serão utilizados para auxiliar o registro do trânsito de mercadorias acobertadas por notas fiscais eletrônicas emitidas em contingência. O conjunto de caracteres representativos do Código de Barras CODE-128C encontra-se no Anexo III.01 deste manual. Para a sua impressão será considerada a seguinte estrutura de simbolização:
 
 | Start C | Dados representados | DV | Stop |
 | --- | --- | --- | --- |
+
+Margem
+
+clara Margem
 
 clara
 
@@ -159,7 +161,7 @@ O código de barras deverá ser impresso com os padrões próprios residentes da
 
 • A área reservada no DANFE; • Largura mínima total do código de barras (considerando o código de barras da chave de acesso, com 44 posições):
 
-o  6 cm para impressoras de Não Impacto (Laser de Jato de Tinta); o 11,5 cm para impressora de impacto (Matricial e de linha)
+o 6 cm para impressoras de Não Impacto (Laser de Jato de Tinta); o 11,5 cm para impressora de impacto (Matricial e de linha)
 
 • Altura mínima da barra: 0,8 cm; • Largura mínima da barra: 0,02 cm, conforme explicado a seguir:
 
@@ -167,7 +169,7 @@ Considerando que para cada símbolo da barra são codificados dois caracteres, e
 
 2.1. Cálculo do Dígito Verificador do CODE-128C
 
-O dígito verificador é baseado em um cálculo do módulo 103 considerando a soma ponderada dos valores de cada um dos dígitos na mensagem que está sendo codificada, incluindo o valor do caractere de início (start).  Exemplo: consideremos que a chave de acesso fosse apenas de oito caracteres e contivesse o seguinte número: 09758364
+O dígito verificador é baseado em um cálculo do módulo 103 considerando a soma ponderada dos valores de cada um dos dígitos na mensagem que está sendo codificada, incluindo o valor do caractere de início (start). Exemplo: consideremos que a chave de acesso fosse apenas de oito caracteres e contivesse o seguinte número: 09758364
 
 | Chave de acesso |  | START | 09 | 75 | 83 | 64 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -186,9 +188,9 @@ Assim o dígito verificador será:
 | START |  |  |  |  |  | 09 |  |  |  |  |  | 75 |  |  |  |  |  | 83 |  |  |  |  |  | 64 |  |  |  |  | DV = 48 |  |  |  |  | STOP |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B | S | B S | B | S | B | S | B | S | B | S | B S | B | S | B | S | B | S | B |
-| 2 | 1 | 1 | 2 | 3 | 2 | 2 | 2 | 1 | 2 | 1 | 3 | 2 | 4 | 1 | 2 | 1 | 1 | 1 | 1 | 4 | 2 | 1 | 2 | 1 | 1 1 | 4 | 2 | 2 | 3 | 1 | 3 | 1 | 2 1 | 2 | 3 | 3 | 1 | 1 | 1 | 2 |
+| 2 | 1 | 1 | 2 | 3 | 2 | 2 | 2 | 1 | 2 | 1 | 3 | 2 | 4 | 1 | 2 | 1 | 1 | 1 | 1 | 4 | 2 | 1 | 2 | 1 1 | 1 | 4 | 2 | 2 | 3 | 1 | 3 | 1 | 2 | 1 2 | 3 | 3 | 1 | 1 | 1 | 2 |
 
-2 1 1 2 3 2 2 2 1 2 1 3 2 4 1 2 1 1 1 1 4 2 1 2 1 1 1 4 2 2 3 1 3 1 2 1 2 3 3 1 1 1 2 A sequência de barras está descrita na tabela do Anexo III.01 deste manual.
+A sequência de barras está descrita na tabela do Anexo III.01 deste manual.
 
 B = barra preta S = espaço ou barra branca
 
@@ -211,13 +213,13 @@ legislação; e d) Auxiliar a escrituração da NF-e pelo destinatário não cre
 
 O DANFE será impresso: a) Em condições normais, em qualquer tipo de papel, exceto papel jornal; e b) Em uma única via, salvo quando houver disposição expressa em outro sentido.
 
-O DANFE emitido para representar NF-e cujo uso foi autorizado em ambiente de homologação sempre deverá conter a frase “SEM VALOR FISCAL” no quadro “Informações Complementares” ou em marca d’água destacada.  O DANFE emitido para representar NF-e emitida em contingência deverá conter esta informação em destaque, conforme disposto no Anexo IV do MOC 7.   O “Valor Aproximado dos Tributos” calculado pela empresa, correspondente a totalidade dos tributos federais, estaduais e municipais, cuja incidência influa na formação do respectivo preço de venda, opcionalmente poderá aparecer no DANFE no campo de Informações Adicionais do Produto (tag: infAdProd, id:V01) e/ou no campo de Informações Complementares da NF-e (tag: infCpl, id:Z03).  O “Valor Aproximado dos Tributos”, poderá opcionalmente constar no DANFE em campo próprio, conforme segue:
+O DANFE emitido para representar NF-e cujo uso foi autorizado em ambiente de homologação sempre deverá conter a frase “SEM VALOR FISCAL” no quadro “Informações Complementares” ou em marca d’água destacada. O DANFE emitido para representar NF-e emitida em contingência deverá conter esta informação em destaque, conforme disposto no Anexo IV do MOC 7. O “Valor Aproximado dos Tributos” calculado pela empresa, correspondente a totalidade dos tributos federais, estaduais e municipais, cuja incidência influa na formação do respectivo preço de venda, opcionalmente poderá aparecer no DANFE no campo de Informações Adicionais do Produto (tag: infAdProd, id:V01) e/ou no campo de Informações Complementares da NF-e (tag: infCpl, id:Z03). O “Valor Aproximado dos Tributos”, poderá opcionalmente constar no DANFE em campo próprio, conforme segue:
 
 • Quadro de Cálculo do Imposto: incluir nova coluna com o “Valor Aproximado dos Tributos” (itens 3.8.1 e 3.8.2); • Quadro Dados dos Produtos / Serviços: incluir nova coluna com o “Valor Aproximado dos Tributos” (itens 3.1.7, 3.8.1 e 3.8.2).
 
 3.1. Campos do DANFE
 
-Os campos do DANFE deverão representar o conteúdo das respectivas TAG XML da NF-e, quando conhecidos no momento da solicitação de autorização de uso. Não poderão ser impressas informações que não constem do arquivo da NF-e.  O conteúdo dos campos poderá ser impresso em mais de uma linha desde que a leitura possa ser feita de forma clara.  O item 3.8 deste manual traz a sugestão de tamanhos a serem seguidos para cada campo, que garantem a legibilidade prevista na legislação. Embora os tamanhos descritos no item 3.8 não sejam obrigatórios, o DANFE deverá ser impresso conforme um dos modelos permitidos (conforme o item 3.6.3) e utilizando-se os tamanhos mínimos de fonte descritos no item 3.7.  O DANFE deverá conter todos os campos previstos no modelo adotado, com exceção dos campos não obrigatórios do quadro “Dados dos Produtos/Serviços”, conforme disposto no item 3.1.7.  As regras estabelecidas para a impressão dos campos aplicam-se também para a impressão das folhas adicionais do DANFE.
+Os campos do DANFE deverão representar o conteúdo das respectivas TAG XML da NF-e, quando conhecidos no momento da solicitação de autorização de uso. Não poderão ser impressas informações que não constem do arquivo da NF-e. O conteúdo dos campos poderá ser impresso em mais de uma linha desde que a leitura possa ser feita de forma clara. O item 3.8 deste manual traz a sugestão de tamanhos a serem seguidos para cada campo, que garantem a legibilidade prevista na legislação. Embora os tamanhos descritos no item 3.8 não sejam obrigatórios, o DANFE deverá ser impresso conforme um dos modelos permitidos (conforme o item 3.6.3) e utilizando-se os tamanhos mínimos de fonte descritos no item 3.7. O DANFE deverá conter todos os campos previstos no modelo adotado, com exceção dos campos não obrigatórios do quadro “Dados dos Produtos/Serviços”, conforme disposto no item 3.1.7. As regras estabelecidas para a impressão dos campos aplicam-se também para a impressão das folhas adicionais do DANFE.
 
 3.1.1. Chave de Acesso
 
@@ -248,9 +250,49 @@ Opcionalmente poderá conter logotipo, desde que sua inclusão não prejudique a
 
 Caso haja preenchimento do grupo F - Local de retirada, fica possibilitada a exibição de informações no DANFE em área especifica, conforme sugestão de modelo abaixo:
 
+<!-- figura cf685dc67960 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Modelo: quadro do DANFE com as informações do local de retirada ou do local de entrega
+>
+> O quadro novo fica logo abaixo do quadro DESTINATÁRIO REMETENTE e está destacado por uma moldura vermelha. O documento traz duas figuras com os mesmos campos: na primeira o título do quadro novo é **INFORMAÇÕES DO LOCAL DE RETIRADA**; na segunda, **INFORMAÇÕES DO LOCAL DE ENTREGA**.
+>
+> DESTINATÁRIO REMETENTE:
+>
+> - Linha 1: NOME / RAZÃO SOCIAL | CNPJ / CPF | DATA DA EMISSÃO
+> - Linha 2: ENDEREÇO | BAIRRO / DISTRITO | CEP | DATA DA SAÍDA / ENTRADA
+> - Linha 3: MUNICÍPIO | UF | FONE / FAX | INSCRIÇÃO ESTADUAL | HORA DA SAÍDA / ENTRADA
+>
+> INFORMAÇÕES DO LOCAL DE RETIRADA (ou INFORMAÇÕES DO LOCAL DE ENTREGA), destacado:
+>
+> - Linha 1: NOME / RAZÃO SOCIAL | CNPJ / CPF | INSCRIÇÃO ESTADUAL
+> - Linha 2: ENDEREÇO | BAIRRO / DISTRITO | CEP
+> - Linha 3: MUNICÍPIO | UF | FONE / FAX
+
 3.1.5. Informações do local de entrega (NT 2018.005)
 
 Caso haja preenchimento do grupo G - Local de entrega, fica possibilitada a exibição de informações no DANFE em área especifica, conforme sugestão de modelo abaixo:
+
+<!-- figura ffe3af15e33e -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Modelo: quadro do DANFE com as informações do local de retirada ou do local de entrega
+>
+> O quadro novo fica logo abaixo do quadro DESTINATÁRIO REMETENTE e está destacado por uma moldura vermelha. O documento traz duas figuras com os mesmos campos: na primeira o título do quadro novo é **INFORMAÇÕES DO LOCAL DE RETIRADA**; na segunda, **INFORMAÇÕES DO LOCAL DE ENTREGA**.
+>
+> DESTINATÁRIO REMETENTE:
+>
+> - Linha 1: NOME / RAZÃO SOCIAL | CNPJ / CPF | DATA DA EMISSÃO
+> - Linha 2: ENDEREÇO | BAIRRO / DISTRITO | CEP | DATA DA SAÍDA / ENTRADA
+> - Linha 3: MUNICÍPIO | UF | FONE / FAX | INSCRIÇÃO ESTADUAL | HORA DA SAÍDA / ENTRADA
+>
+> INFORMAÇÕES DO LOCAL DE RETIRADA (ou INFORMAÇÕES DO LOCAL DE ENTREGA), destacado:
+>
+> - Linha 1: NOME / RAZÃO SOCIAL | CNPJ / CPF | INSCRIÇÃO ESTADUAL
+> - Linha 2: ENDEREÇO | BAIRRO / DISTRITO | CEP
+> - Linha 3: MUNICÍPIO | UF | FONE / FAX
 
 3.1.6. Quadro Fatura/Duplicatas
 
@@ -267,7 +309,7 @@ Cobrança da NF-e, desde que estas informações adicionais também estejam cont
 
 3.1.7. Quadro Dados dos Produtos / Serviços
 
-As informações adicionais de produto (TAG &lt;infAdProd&gt;) deverão constar impressas no DANFE logo abaixo do item ao qual se referirem.  As informações relativas ao Fundo de Combate à Pobreza (FCP) devem ser informadas: • No campo de "Informações Adicionais do Produto, tag: infAdProd", os valores informados por item nos campos (vBCFCP, pFCP, vFCP,  vBCFCPST, pFCPST, vFCPST), quando existirem.  Sempre que o conteúdo de um mesmo item for impresso utilizando-se mais de uma linha do quadro de “Dados dos Produtos/Serviços”, deverá ser aplicado um destaque divisório que identifique quais linhas foram utilizadas para cada item, a fim de distinguir com clareza um item do outro. O destaque divisório pode ser aplicado com o uso de linha (pontilhadas, continuas, ou tracejada), espaçamento duplo entre linhas, sombreamento ou qualquer outro recurso ou efeito semelhante que resulte no destaque divisório.  Exemplo de destaque divisório com linha tracejada:
+As informações adicionais de produto (TAG &lt;infAdProd&gt;) deverão constar impressas no DANFE logo abaixo do item ao qual se referirem. As informações relativas ao Fundo de Combate à Pobreza (FCP) devem ser informadas: • No campo de "Informações Adicionais do Produto, tag: infAdProd", os valores informados por item nos campos (vBCFCP, pFCP, vFCP, vBCFCPST, pFCPST, vFCPST), quando existirem. Sempre que o conteúdo de um mesmo item for impresso utilizando-se mais de uma linha do quadro de “Dados dos Produtos/Serviços”, deverá ser aplicado um destaque divisório que identifique quais linhas foram utilizadas para cada item, a fim de distinguir com clareza um item do outro. O destaque divisório pode ser aplicado com o uso de linha (pontilhadas, continuas, ou tracejada), espaçamento duplo entre linhas, sombreamento ou qualquer outro recurso ou efeito semelhante que resulte no destaque divisório. Exemplo de destaque divisório com linha tracejada:
 
 | Cód. Produto | Descrição do Produto/Serviço | NCM |
 | --- | --- | --- |
@@ -297,7 +339,7 @@ Exemplo de destaque divisório com sombreamento:
 |  |  | EAN 7890123456790 |  |  |
 | 125 | Camiseta Polo EAN 7890123456790 |  |  | 61099000 |
 
-Essa exigência também se aplica no caso da utilização de uma mesma coluna para aposição de outro campo, conforme o item 3.2.  Deve-se utilizar o quadro “Dados dos Produtos/Serviços” para detalhar as operações que não caracterizem circulação de mercadorias ou prestações de serviços, e que exijam emissão de documentos fiscais (como transferência de créditos ou apropriação de incentivos fiscais, por exemplo).  Nas situações em que o valor unitário comercial for diferente do valor unitário tributável, ambas as informações deverão estar expressas e identificadas no DANFE, podendo ser utilizada uma das linhas adicionais previstas, ou o campo de informações adicionais.  Independentemente do descrito no item 3.3, o contribuinte poderá suprimir colunas do quadro “Dados dos Produtos/Serviços” que não se apliquem a suas atividades e acrescentar outras do seu interesse. A inserção destas colunas será realizada à direita da coluna “Descrição dos Produtos/Serviços”. A ordem das colunas remanescentes deverá ser respeitada.  As seguintes colunas não poderão ser suprimidas:
+Essa exigência também se aplica no caso da utilização de uma mesma coluna para aposição de outro campo, conforme o item 3.2. Deve-se utilizar o quadro “Dados dos Produtos/Serviços” para detalhar as operações que não caracterizem circulação de mercadorias ou prestações de serviços, e que exijam emissão de documentos fiscais (como transferência de créditos ou apropriação de incentivos fiscais, por exemplo). Nas situações em que o valor unitário comercial for diferente do valor unitário tributável, ambas as informações deverão estar expressas e identificadas no DANFE, podendo ser utilizada uma das linhas adicionais previstas, ou o campo de informações adicionais. Independentemente do descrito no item 3.3, o contribuinte poderá suprimir colunas do quadro “Dados dos Produtos/Serviços” que não se apliquem a suas atividades e acrescentar outras do seu interesse. A inserção destas colunas será realizada à direita da coluna “Descrição dos Produtos/Serviços”. A ordem das colunas remanescentes deverá ser respeitada. As seguintes colunas não poderão ser suprimidas:
 
 • Código dos Produtos/Serviços; • Descrição dos Produtos/Serviços; • NCM; • CST; • CFOP; • Unidade; • Quantidade; • Valor Unitário; • Valor Total; • Base de Cálculo do ICMS próprio; • Valor do ICMS próprio; e • Alíquota do ICMS.
 
@@ -312,7 +354,7 @@ Página 11 / 28
 
 Nota Fiscal Eletrônica MOC 7.0 – Anexo II, Manual de Especificações Técnicas do DANFE e Código de Barras
 
-de insuficiência de espaço no quadro de “informações complementares”, a impressão destas deverá ser continuada no verso ou na folha seguinte, neste mesmo quadro ou no quadro “Dados dos Produtos/Serviços”.  As empresas remetentes devem informar, no campo de “Informações Complementares”, os valores descritos no grupo de tributação do ICMS para a UF de destino. (NT 2015.003)  Exemplo 1 de preenchimento do DANFE (1ª situação da sistemática de cálculo descrita a seguir):
+de insuficiência de espaço no quadro de “informações complementares”, a impressão destas deverá ser continuada no verso ou na folha seguinte, neste mesmo quadro ou no quadro “Dados dos Produtos/Serviços”. As empresas remetentes devem informar, no campo de “Informações Complementares”, os valores descritos no grupo de tributação do ICMS para a UF de destino. (NT 2015.003) Exemplo 1 de preenchimento do DANFE (1ª situação da sistemática de cálculo descrita a seguir):
 
 INFORMAÇÕES COMPLEMENTARES: Valores totais do ICMS Interestadual: DIFAL da UF destino R$216,00 + FCP R$40,00; DIFAL da UF Origem R$324,00.
 
@@ -330,7 +372,7 @@ O contribuinte não deverá preencher este quadro, sendo seu preenchimento de us
 
 O campo identificação da Modalidade do Frete (id: X02, tag:modFrete) deverá ser preenchido com um dos seguintes códigos (NT 2016/002) (Atualizado NT 2108.005):
 
-0=Contratação do Frete por conta do Remetente (CIF); 1=Contratação do Frete por conta do Destinatário (FOB); 2=Contratação do Frete por conta de Terceiros; 3=Transporte Próprio por conta do Remetente; 4=Transporte Próprio por conta do Destinatário; 9=Sem Ocorrência de Transporte.    Exemplo de preenchimento:
+0=Contratação do Frete por conta do Remetente (CIF); 1=Contratação do Frete por conta do Destinatário (FOB); 2=Contratação do Frete por conta de Terceiros; 3=Transporte Próprio por conta do Remetente; 4=Transporte Próprio por conta do Destinatário; 9=Sem Ocorrência de Transporte. Exemplo de preenchimento:
 
 | Nome / Razão Social | Frete por Conta 0 – Remetente | Código ANTT |
 | --- | --- | --- |
@@ -344,7 +386,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo II, Manual de Especificações Técnic
 
 3.2. Possibilidade de Uso de Uma Mesma Coluna Com Mais de Um Campo no Quadro “Dados dos Produtos/Serviços”
 
-É permitida a utilização de uma mesma coluna para aposição de outro campo no quadro “Dados dos Produtos/Serviços” do DANFE.  A utilização de uma mesma coluna para mais de um campo implicará na ocupação de duas linhas do “Dados dos Produtos/Serviços” para cada item da NF-e, além das linhas adicionais previstas para descrever as informações adicionais de produto/serviço (TAG &lt;infAdProd&gt;).  Deverá ser observada a necessidade de aposição de destaque divisório dos diferentes itens do quadro “Dados dos Produtos/Serviços”, conforme descrito no item  3.1.7. Os campos que podem ser colocados na mesma coluna são:
+É permitida a utilização de uma mesma coluna para aposição de outro campo no quadro “Dados dos Produtos/Serviços” do DANFE. A utilização de uma mesma coluna para mais de um campo implicará na ocupação de duas linhas do “Dados dos Produtos/Serviços” para cada item da NF-e, além das linhas adicionais previstas para descrever as informações adicionais de produto/serviço (TAG &lt;infAdProd&gt;). Deverá ser observada a necessidade de aposição de destaque divisório dos diferentes itens do quadro “Dados dos Produtos/Serviços”, conforme descrito no item 3.1.7. Os campos que podem ser colocados na mesma coluna são:
 
 • “Código do Produto/Serviço” com “NCM/SH”; • “CST” com “CFOP”; • “CSOSN” com “CFOP”; • “Quantidade” com “Unidade”; • “Valor Unitário” com “Desconto”; • “Valor Total” com “Base de Cálculo do ICMS”; • “Base de Cálculo do ICMS por Substituição Tributária” com “Valor do ICMS por Substituição Tributária”; • “Valor do ICMS Próprio” com “Valor do IPI”; • “Alíquota do ICMS” com “Alíquota do IPI”.
 
@@ -356,11 +398,11 @@ Além das supressões e inclusões de colunas tratadas no item 3.1.7 poderão se
 
 3.3.1. Bloco de Canhoto
 
-Caso o emitente não utilize o bloco de Canhoto, poderá aumentar o quadro “Dados dos Produtos/Serviços” suprimindo os campos do referido bloco e deslocando para cima os campos seguintes. Estes ajustes deverão ser feitos no mesmo valor da redução obtida com a eliminação do quadro Fatura e de sua descrição.  Para a impressão de DANFE que não utilizar formulário de segurança, o bloco de canhoto poderá ser deslocado para a extremidade inferior do formulário, sem alterações nas demais dimensões e disposições de campos e quadros. Essas alterações serão admitidas somente no formato retrato.
+Caso o emitente não utilize o bloco de Canhoto, poderá aumentar o quadro “Dados dos Produtos/Serviços” suprimindo os campos do referido bloco e deslocando para cima os campos seguintes. Estes ajustes deverão ser feitos no mesmo valor da redução obtida com a eliminação do quadro Fatura e de sua descrição. Para a impressão de DANFE que não utilizar formulário de segurança, o bloco de canhoto poderá ser deslocado para a extremidade inferior do formulário, sem alterações nas demais dimensões e disposições de campos e quadros. Essas alterações serão admitidas somente no formato retrato.
 
 3.3.2. Quadro “Fatura/Duplicatas”
 
-O quadro “fatura/duplicatas” poderá ser suprimido, caso o contribuinte não utilize esses documentos; ou reduzido, desde que contenha todos os dados das respectivas TAGs.  O valor obtido com a eliminação ou redução do quadro “fatura/duplicatas” deverá ser acrescido na altura do quadro “Dados dos Produtos/Serviços”, deslocando para cima os campos seguintes ao quadro Fatura e anteriores ao quadro a ser aumentado.  Essas alterações poderão ser feitas tanto nos formatos retrato quanto paisagem.
+O quadro “fatura/duplicatas” poderá ser suprimido, caso o contribuinte não utilize esses documentos; ou reduzido, desde que contenha todos os dados das respectivas TAGs. O valor obtido com a eliminação ou redução do quadro “fatura/duplicatas” deverá ser acrescido na altura do quadro “Dados dos Produtos/Serviços”, deslocando para cima os campos seguintes ao quadro Fatura e anteriores ao quadro a ser aumentado. Essas alterações poderão ser feitas tanto nos formatos retrato quanto paisagem.
 
 Página 13 / 28
 
@@ -379,7 +421,7 @@ Até 50% do verso de qualquer folha do DANFE poderá ser utilizado para continua
 
 3.5. Folhas Adicionais
 
-O DANFE poderá ser emitido em mais de uma folha.  Cada uma das folhas adicionais deverá conter, na parte superior, no mínimo as seguintes informações, impressas na mesma disposição e tamanho definidos para a primeira folha: • Dados de Identificação do Emitente; • As descrições “DANFE” em destaque, e “Documento Auxiliar da Nota Fiscal Eletrônica”; • O número e a série da NF-e, o tipo de operação, se Entrada ou Saída, além do número total de folhas e o número de ordem de cada folha; • Código(s) de Barras; • Campos Natureza da Operação e Chave de Acesso; e • Demais campos de identificação do Emitente: Inscrição Estadual, Inscrição Estadual do Substituto Tributário e CNPJ.
+O DANFE poderá ser emitido em mais de uma folha. Cada uma das folhas adicionais deverá conter, na parte superior, no mínimo as seguintes informações, impressas na mesma disposição e tamanho definidos para a primeira folha: • Dados de Identificação do Emitente; • As descrições “DANFE” em destaque, e “Documento Auxiliar da Nota Fiscal Eletrônica”; • O número e a série da NF-e, o tipo de operação, se Entrada ou Saída, além do número total de folhas e o número de ordem de cada folha; • Código(s) de Barras; • Campos Natureza da Operação e Chave de Acesso; e • Demais campos de identificação do Emitente: Inscrição Estadual, Inscrição Estadual do Substituto Tributário e CNPJ.
 
 A área restante das folhas adicionais poderá ser utilizada exclusivamente para apor: • Os demais itens da NF-e que não couberem na primeira folha do DANFE, mantendo-se as mesmas colunas com a mesma disposição e largura utilizadas na primeira folha; e/ou • As demais informações complementares da NF-e que não couberem no campo próprio da primeira folha do DANFE.
 
@@ -581,6 +623,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo II, Manual de Especificações Técnic
 | RESERVADO AO FISCO |  |  |  |  |  |  | Invisível |  |  |  |
 |  | RESERVADO AO FISCO |  | 3,07 | 7,62 | 13,17 | 26,33 |  |  |  |  |
 
+Obs 1: Permite-se a inclusão dos dados de duplicatas das TAG do grupo Y07 Obs 2: Detalhamento específicos de produtos/serviços (outras TAG do grupo H) Obs 3: Total Bruto (TAG) ou Líquido (Mod.1/1-A)? Obs 4: Colunas apresentadas na ordem descrita Obs 5: TAG: C03, C04, C06, C07, C08, C09, C11, C12, C13, C16 Obs 6: TAG: B11 Obs 7: TAG: B07, B08 Obs 8: TAG: X02 Obs 9: Campo utilizado exclusivamente no Modelo de Contingência
+
 3.8.2. Formulário A-4 em Modo Paisagem
 
 O eixo 0 (zero) é no início da folha no canto superior esquerdo.
@@ -695,6 +739,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo II, Manual de Especificações Técnic
 | RESERVADO AO FISCO |  |  |  |  |  |  |  |  |  |  |
 |  | RESERVADO AO FISCO |  | 2,94 | 7,49 | 21,97 | 17,95 |  |  |  |  |
 
+Obs 1: Permite-se a inclusão dos dados de duplicatas das TAG do grupo Y07
+
 Página 18 / 28
 
 
@@ -715,11 +761,19 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo II, Manual de Especificações Técnic
 
 O leiaute de impressão DANFE prevê dois campos de conteúdo variável logo abaixo do local onde é impressa a chave de acesso, de acordo com a seguinte disposição:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1 1- SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1- SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  | Campo 1 de conteúdo variável |
 |  | Campo 2 de conteúdo variável |
+
+<!-- figura f86f919e1f1e -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
 
 O conteúdo destes campos é função da forma de emissão da NF-e.
 
@@ -727,13 +781,21 @@ O conteúdo destes campos é função da forma de emissão da NF-e.
 
 A emissão de NF-e normal e a emissão com a utilização da Sefaz Virtual de Contingência do Ambiente Nacional (SVC-AN) ou da Sefaz Virtual de Contingência do RS (SVC-RS) são formas conclusivas de emissão da NF-e, pois é dada a autorização de uso para a NF-e, sem necessidade de posterior transmissão para a SEFAZ. Nestes casos, após a obtenção da autorização de uso da NF-e o emissor poderá imprimir o DANFE em papel comum, informando o número do protocolo de autorização de uso e a data e a hora de autorização no Campo 2, de acordo com a seguinte disposição:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA • ENTRADA 1 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA • ENTRADA 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  | Consulta de autenticidade no portal nacional da NF-e www.nfe.fazenda.gov.br/portal ou no site da Sefaz Autorizadora |
-|  | PROTOCOLO DE AUTORIZAÇÃO DE USO 11090123456789 12/03/2009 10:00:00 |
+|  | 11090123456789 12/03/2009 10:00:00 PROTOCOLO DE AUTORIZAÇÃO DE USO |
 
-11090123456789 12/03/2009 10:00:00  O Campo 1 conterá a mensagem informando onde pode ser consultada a autenticidade da NF-e a partir do valor da chave de acesso.
+<!-- figura f86f919e1f1e -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
+
+O Campo 1 conterá a mensagem informando onde pode ser consultada a autenticidade da NF-e a partir do valor da chave de acesso.
 
 3.9.2. Emissão da NF-e em Contingência com Impressão do DANFE em Formulário de Segurança
 
@@ -748,18 +810,27 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo II, Manual de Especificações Técnic
 
 Neste caso, o emissor deverá gerar o Código de Barras Adicional “Dados da NF-e” no Campo 1 e a representação numérica deste Código de Barras Adicional no Campo 2:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
-| --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
-|  | DADOS DA NF-E 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+<!-- figura 4ff6aaf3f6c2 -->
 
-9999 9999 9999 9999 9999 9999 9999 9999 9999  O Código de Barras Adicional dos Dados da NF-e será formado pelo seguinte conteúdo, em um total de 36 caracteres:
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Modelo: cabeçalho do DANFE com dois códigos de barras, sobre fundo de formulário de segurança
+>
+> - Coluna da esquerda: **DANFE**; "DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA"; "0-ENTRADA / 1-SAÍDA" com caixa preenchida com "1"; "Nº 999.999.999".
+> - Coluna da direita, de cima para baixo: código de barras (exemplo); "9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999" com o rótulo "CHAVE DE ACESSO"; segundo código de barras; campo "DADOS DA NF-E" com "9999 9999 9999 9999 9999 9999 9999 9999 9999".
+
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
+| --- | --- |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 DADOS DA NF-E |
+
+O Código de Barras Adicional dos Dados da NF-e será formado pelo seguinte conteúdo, em um total de 36 caracteres:
 
 |  | cUF | tpEmis | CNPJ | vNF | ICMSp | ICMSs | DD | DV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Quantidade de caracteres | 02 | 01 | 14 | 14 | 01 | 01 | 02 | 01 |
 
-cUF tpEmis CNPJ vNF ICMSp ICMSs DD DV Quantidade de caracteres 02 01 14 14 01 01 02 01  • cUF = Código da UF do destinatário ou remetente do Documento Fiscal, informar 99 quando a operação for de comércio exterior; • tpEmis = Forma de Emissão da NF-e, informar 2-Contingência FS ou 5-Contingência FS-DA, conforme o Capítulo 2 do Anexo I do MOC 7. • CNPJ = CNPJ do destinatário ou do remetente, informar zeros no caso de operação com o exterior ou o CPF caso o destinatário ou remetente seja pessoa física; • vNF = Valor Total da NF-e (sem ponto decimal, informar sempre os centavos); • ICMSp = Destaque de ICMS próprio na NF-e no seguinte formato:
+• cUF = Código da UF do destinatário ou remetente do Documento Fiscal, informar 99 quando a operação for de comércio exterior; • tpEmis = Forma de Emissão da NF-e, informar 2-Contingência FS ou 5-Contingência FS-DA, conforme o Capítulo 2 do Anexo I do MOC 7. • CNPJ = CNPJ do destinatário ou do remetente, informar zeros no caso de operação com o exterior ou o CPF caso o destinatário ou remetente seja pessoa física; • vNF = Valor Total da NF-e (sem ponto decimal, informar sempre os centavos); • ICMSp = Destaque de ICMS próprio na NF-e no seguinte formato:
 
 o 1 = há destaque de ICMS próprio; o 2 = não há destaque de ICMS próprio.
 
@@ -775,11 +846,19 @@ Obs. Todos os campos que formam o código de barras devem ser preenchidos com al
 
 Nesta modalidade de contingência eletrônica o emissor deve gerar o Evento Prévio de Emissão em Contingência (EPEC), que consiste em um arquivo de resumo das operações que está realizando. Este arquivo será transmitido ao Ambiente Nacional para autorização do EPEC. Após o registro do EPEC o emissor poderá imprimir o DANFE em papel comum devendo consignar o número e data e hora do protocolo de autorização do EPEC no campo 2:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  | Consulta de autenticidade no portal da NF-e www.nfe.fazenda.gov.br/portal |
-|  | PROTOCOLO DE AUTORIZAÇÃO DO EPEC 11090123456789 12/03/2009 10:00:00 |
+|  | 11090123456789 12/03/2009 10:00:00 PROTOCOLO DE AUTORIZAÇÃO DO EPEC |
+
+<!-- figura f86f919e1f1e -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
 
 Página 21 / 28
 
@@ -1010,6 +1089,63 @@ Anexo III.02 – DANFE Tamanho A-4 em Modo Retrato, Folhas
 
 Soltas
 
+<!-- figura 4a53048627cc -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE tamanho A4 em modo retrato, folhas soltas
+>
+> Leiaute de cima para baixo. A figura não traz medidas.
+>
+> **1. Canhoto** (no alto, separado do resto por marcas de corte nas duas margens)
+>
+> - "RECEBEMOS DE (RAZÃO SOCIAL DO EMITENTE), OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO."
+> - DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR
+> - À direita, quadro NF-e: Nº; SÉRIE
+>
+> **2. Cabeçalho**
+>
+> - LOGO (quadro à esquerda)
+> - identificação do Emitente (Nome ou Razão Social, Endereço, bairro, município, UF, Telefone/Fax e CEP)
+> - Quadro DANFE: "DANFE - DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA"; 0 - ENTRADA / 1 - SAÍDA, com caixa; Nº; SÉRIE; FOLHA
+> - À direita, de cima para baixo: espaço do código de barras; CHAVE DE ACESSO; espaço do campo de conteúdo variável 1; DADOS DA NF-e (campo 2)
+>
+> **3. Emitente**
+>
+> - NATUREZA DA OPERAÇÃO (na mesma linha de DADOS DA NF-e)
+> - INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ
+>
+> **4. DESTINATÁRIO / REMETENTE**
+>
+> - NOME / RAZÃO SOCIAL; C.N.P.J./ C.P.F.; DATA DA EMISSÃO
+> - ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA DA ENTRADA / SAÍDA
+> - MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA SAÍDA
+>
+> **5. FATURA / DUPLICATA** (espaço livre)
+>
+> **6. CÁLCULO DO IMPOSTO**
+>
+> - BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS
+> - VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA
+>
+> **7. TRANSPORTADOR / VOLUMES TRANSPORTADOS**
+>
+> - NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.
+> - ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL
+> - QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO
+>
+> **8. DADOS DOS PRODUTOS / SERVIÇOS** (tabela, bloco maior)
+>
+> - Colunas: CÓD. PROD; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CALC.ICMS; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS, dividida em I.C.M.S. e I.P.I.
+>
+> **9. CÁLCULO DO ISSQN**
+>
+> - INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN
+>
+> **10. DADOS ADICIONAIS**
+>
+> - INFORMAÇÕES COMPLEMENTARES (à esquerda, maior); RESERVADO AO FISCO (à direita)
+
 Página 25 / 28
 
 
@@ -1021,6 +1157,63 @@ Anexo III.03 – DANFE Tamanho A-4 em Modo Retrato, Formulário
 
 Contínuo
 
+<!-- figura dd6f21fc5031 -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE tamanho A4 em modo retrato, formulário contínuo
+>
+> Mesmos blocos e campos do modelo em folhas soltas. A diferença é o papel: remalina com furos nas duas laterais, e a área impressa fica entre elas. Leiaute de cima para baixo. A figura não traz medidas.
+>
+> **1. Canhoto** (no alto, separado do resto por marcas de corte nas duas margens)
+>
+> - "RECEBEMOS DE (RAZÃO SOCIAL DO EMITENTE), OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO."
+> - DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR
+> - À direita, quadro NF-e: Nº; SÉRIE
+>
+> **2. Cabeçalho**
+>
+> - LOGO (quadro à esquerda, menor que no modelo em folhas soltas)
+> - identificação do Emitente (Nome ou Razão Social, Endereço, bairro, município, UF, Telefone/Fax e CEP)
+> - Quadro DANFE: "DANFE - DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA"; 0 - ENTRADA / 1 - SAÍDA, com caixa; Nº; SÉRIE; FOLHA
+> - À direita, de cima para baixo: espaço do código de barras; CHAVE DE ACESSO; espaço do campo de conteúdo variável 1; DADOS DA NF-e (campo 2)
+>
+> **3. Emitente**
+>
+> - NATUREZA DA OPERAÇÃO (na mesma linha de DADOS DA NF-e)
+> - INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ
+>
+> **4. DESTINATÁRIO / REMETENTE**
+>
+> - NOME / RAZÃO SOCIAL; C.N.P.J./ C.P.F.; DATA DA EMISSÃO
+> - ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA DA ENTRADA / SAÍDA
+> - MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA SAÍDA
+>
+> **5. FATURA / DUPLICATA** (espaço livre)
+>
+> **6. CÁLCULO DO IMPOSTO**
+>
+> - BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS
+> - VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA
+>
+> **7. TRANSPORTADOR / VOLUMES TRANSPORTADOS**
+>
+> - NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.
+> - ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL
+> - QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO
+>
+> **8. DADOS DOS PRODUTOS / SERVIÇOS** (tabela, bloco maior)
+>
+> - Colunas: CÓD. PROD; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CALC.ICMS; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS, dividida em I.C.M.S. e I.P.I.
+>
+> **9. CÁLCULO DO ISSQN**
+>
+> - INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN
+>
+> **10. DADOS ADICIONAIS**
+>
+> - INFORMAÇÕES COMPLEMENTARES (à esquerda, maior); RESERVADO AO FISCO (à direita)
+
 Página 26 / 28
 
 
@@ -1030,6 +1223,64 @@ Projeto Nota Fiscal Eletrônica MOC – Manual do DANFE
 
 Anexo III.04 – DANFE Tamanho A-4 em Modo Paisagem, Folhas Soltas
 
+<!-- figura 3bf676059106 -->
+
+> **[Figura, página 27, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE tamanho A4 em modo paisagem, folhas soltas
+>
+> A figura não traz medidas. Os títulos dos blocos ficam em faixas pretas verticais na lateral esquerda de cada bloco.
+>
+> **1. Canhoto** (coluna vertical na borda esquerda da folha; os textos abaixo de "NOTA FISCAL Nº" são impressos girados, de baixo para cima)
+>
+> - No alto: NOTA FISCAL Nº
+> - "RECEBI(EMOS) [?] DE RAZÃO SOCIAL DO EMITENTE, OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"
+> - IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; DATA DE RECEBIMENTO
+>
+> **2. Cabeçalho**
+>
+> - LOGOTIPO (quadro à esquerda)
+> - Identificação do emitente (nome ou razão social, endereço, bairro, município, UF, telefone/fax e CEP)
+> - Quadro DANFE: "DANFE - DOCUMENTO AUXILIAR DE NOTA FISCAL ELETRÔNICA"; 0 - ENTRADA / 1 - SAÍDA, com caixa; Nº; SÉRIE; FOLHA
+> - À direita, de cima para baixo: espaço do código de barras; CHAVE DE ACESSO; espaço do campo de conteúdo variável 1; DADOS DA NF-e (campo 2)
+>
+> **3. Emitente**
+>
+> - NATUREZA DA OPERAÇÃO (na mesma linha de DADOS DA NF-e)
+> - INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ
+>
+> **4. DESTINATÁRIO / REMETENTE**
+>
+> - NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO
+> - ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA ENTRADA / SAÍDA
+> - MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA ENTRADA / SAÍDA
+>
+> **5. FATURA** (faixa de uma linha, sem campos; o título está borrado na figura) [?]
+>
+> **6. CÁLCULO DO IMPOSTO**
+>
+> - BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS
+> - VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA
+>
+> **7. TRANSP./VOLUMES TRANSPORTADOS**
+>
+> - NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.
+> - ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL
+> - QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO
+>
+> **8. DADOS DOS PRODUTOS / SERVIÇOS** (tabela, bloco maior)
+>
+> - Colunas: CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CALC.ICMS; BASE CALC. ICMS SUBST. TRIB.; VALOR ICMS SUBST. TRIB.; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS, dividida em I.C.M.S. e I.P.I.
+> - Em relação ao modo retrato, há duas colunas a mais: base de cálculo e valor do ICMS por substituição tributária
+>
+> **9. CÁLCULO DO ISSQN**
+>
+> - INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN
+>
+> **10. DADOS ADICIONAIS**
+>
+> - INFORMAÇÕES COMPLEMENTARES (à esquerda, maior); RESERVADO AO FISCO (à direita)
+
 Página 27 / 28
 
 
@@ -1038,5 +1289,27 @@ Página 27 / 28
 Projeto Nota Fiscal Eletrônica MOC – Manual do DANFE
 
 Anexo III.05 - DANFE Tamanho A-4 em Modo Paisagem, Formulário Contínuo
+
+<!-- figura 36277b61f04b -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE paisagem em formulário contínuo
+>
+> Folha com remalina (furos) em duas bordas (no alto e embaixo da imagem). A folha é mostrada girada 90 graus. Blocos, na ordem de leitura:
+>
+> 1. **Canhoto** (faixa vertical na margem esquerda): "RECEBEMOS DE RAZÃO SOCIAL DO EMITENTE, OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; "NOTA FISCAL Nº".
+> 2. **Identificação:** LOGOTIPO; "Identificação do emitente (nome ou razão social, endereço, bairro, município, UF, telefone/fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DE NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco, CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA ENTRADA / SAÍDA.
+> 6. **FATURA** (faixa em branco).
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; BASE CÁLC. ICMS SUBST. TRIB.; VALOR ICMS SUBST. TRIB.; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
 
 Página 28 / 28

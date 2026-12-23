@@ -26,74 +26,43 @@ palavras_chave:
 
 ESTADO DA PARAÍBA GABINETE DO GOVERNADOR
 
-NOTA: conforme disposto no art. 2º do Decreto nº 43.390/23 – DOE de 31.01.2023, o Anexo 119 - Guia Nacional de Recolhimento de Tributos Estaduais On-Line - GNRE On-Line - Modelo 28, previsto no art. 261-A do Regulamento do ICMS - RICMS, aprovado pelo Decreto nº 18.930, de 19 de junho de 1997, passa a vigorar conforme modelo publicado no site do Conselho Nacional de Política Fazendária - CONFAZ (www.confaz.fazenda.gov.br) no link: https://www.confaz.fazenda.gov.br/legislacao/outros/modelos/modeloseformul arios (Ajuste SINIEF ICMS 59/22). OBS: conforme disposto no art. 4º do Decreto nº 43.390/23, ficam convalidados os procedimentos adotados com base nas disposições contidas no referido Decreto no período de 15.12.2022 até 31.01.2023.
+NOTA: conforme disposto no art. 2º do Decreto nº 43.390/23 – DOE de 31.01.2023, o Anexo 119 - Guia Nacional de Recolhimento de Tributos Estaduais On-Line - GNRE On-Line - Modelo 28, previsto no art. 261-A do Regulamento do ICMS - RICMS, aprovado pelo Decreto nº 18.930, de 19 de junho de 1997, passa a vigorar conforme modelo publicado no site do Conselho Nacional de Política Fazendária - CONFAZ (www.confaz.fazenda.gov.br) no link: https://www.confaz.fazenda.gov.br/legislacao/outros/modelos/modeloseformul arios (Ajuste SINIEF ICMS 59/22).
 
-A N E X O 119 (Instituído pelo art. 3º do Decreto 34.481/14) Arts. 104, IV, 142 XXIII e 261-A do RICMS (Ajuste SINIEF 01/10) GUIA NACIONAL DE RECOLHIMENTO D E IT R I B U T O S E S T A D U A I S – M O D E L O 28
+OBS: conforme disposto no art. 4º do Decreto nº 43.390/23, ficam convalidados os procedimentos adotados com base nas disposições contidas no referido Decreto no período de 15.12.2022 até 31.01.2023.
 
-ANEXO
+A N E X O 119 (Instituído pelo art. 3º do Decreto 34.481/14)
 
-Guia Nacional de Recolhimento de Tributos Estaduais - GNRE
+Arts. 104, IV, 142 XXIII e 261-A do RICMS
 
-Código da Receita
+(Ajuste SINIEF 01/10)
 
-Nº de Controle
+| G U I A N A C I O N A L D E R E C O L H I M E N T O D E T R I B U T O S E S T A D U A I S – M O D E L O 28 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Guia Nacional de Recolhimento de Tributos Estaduais - GNRE | UF Favorecida | Código da Receita |  |  |
+| Endereço: Município: UF: CEP: DDD/Telefone: Razão Social CNPJ/CPF/Insc. Est. Dados do Emitente | Nº de Controle |  |  |  |
+|  | Data de Vencimento |  |  |  |
+|  | Nº do Documento de Origem |  |  |  |
+|  | Período de Referência |  | Nº Parcela |  |
+| CNPJ/CPF/Insc. Est.: Dados do Destinatário Município: |  |  |  |  |
+|  | Valor Principal |  |  |  |
+| Convênio / Protocolo: Produto: Informações à Fiscalização | Atualização Monetária |  |  |  |
+|  | Juros |  |  |  |
+| Informações Complementares Documento válido para pagamento até |  |  |  |  |
+|  | Multa |  |  |  |
+|  |  |  |  | Autenticação |
+|  | Total a Recolher |  |  |  |
+| 1ª via Banco 00000000000 0 00000000000 0 00000000000 0 00000000000 0 |  |  |  |  |
+| Guia Nacional de Recolhimento de Tributos Estaduais - GNRE | UF Favorecida | Código da Receita |  |  |
+| Endereço: Município: UF: CEP: DDD/Telefone: Dados do Emitente Razão Social CNPJ/CPF/Insc. Est. | Nº de Controle |  |  |  |
+|  | Data de Vencimento |  |  |  |
+|  | Nº do Documento de Origem |  |  |  |
+|  | Período de Referência |  | Nº Parcela |  |
+| CNPJ/CPF/Insc. Est.: Dados do Destinatário Município: |  |  |  |  |
+|  | Valor Principal |  |  |  |
+| Convênio / Protocolo: Produto: Informações à Fiscalização | Atualização Monetária |  |  |  |
+|  | Juros |  |  |  |
+|  |  |  |  | cação |
 
-Dados do Emitente Razão Social
+Informações Complementares
 
-CNPJ/CPF/Insc. Est.
-
-Endereço: Município: CEP:
-
-UF Favorecida
-
-Data de Vencimento Nº do Documento de Origem
-
-UF: DDD/Telefone:
-
-Período de Referência
-
-Nº Parcela
-
-Dados do Destinatário CNPJ/CPF/Insc. Est.: Município:
-
-Valor Principal Informações à Fiscalização
-
-Atualização Monetária
-
-Convênio / Protocolo: Produto: Informações Complementares
-
-Autenticação
-
-Juros Multa Total a Recolher
-
-Documento válido para pagamento até 00000000000 0 00000000000 0 00000000000 0 00000000000 0
-
-1ª via Banco
-
-Guia Nacional de Recolhimento de Tributos Estaduais - GNRE CNPJ/CPF/Insc. Est.
-
-Endereço: Município: CEP:
-
-Código da Receita
-
-Nº de Controle
-
-Dados do Emitente Razão Social
-
-UF Favorecida
-
-Data de Vencimento Nº do Documento de Origem
-
-UF: DDD/Telefone:
-
-Período de Referência
-
-Nº Parcela
-
-Dados do Destinatário CNPJ/CPF/Insc. Est.: Município:
-
-Valor Principal Atualização Monetária Juros Multa
-
-ação
-
-Informações à Fiscalização Convênio / Protocolo: Produto: Informações Complementares
+Multa

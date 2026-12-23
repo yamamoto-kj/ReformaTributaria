@@ -203,6 +203,14 @@ orientações propostas.
 6.
 Atualizações – descreve o histórico de mudanças deste documento.
 
+<!-- figura dbfd8d5bdd8a -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Slide: capa de navegação "Reforma Tributária – Orientações aos Entes Federados" (CGIBS)
+>
+> Título: "REFORMA TRIBUTÁRIA – ORIENTAÇÕES AOS ENTES FEDERADOS". Três botões: "Visão Geral", "Status" e "Consulta Detalhada". Marca do CGIBS (Comitê Gestor do Imposto sobre Bens e Serviços).
+
 <!-- página 7 -->
 Escaneie o QR Code ou acesse o link https://abre.ai/nyAY
 para uma visão atualizada e detalhada das orientações no painel interativo.
@@ -294,53 +302,12 @@ implementação de ações estruturadas em suas
 organizações.
 
 <!-- página 12 -->
-Identiﬁcar dentre os diversos 
-documentos aqueles que precisam 
-ser lidos pelas administrações 
-tributárias e ﬁnanceiras é o passo 
-inicial do trabalho. Este passo
-foi realizado em parceria com as 
-demais equipes técnicas para garantir 
-que todos os tópicos relevantes 
-chegassem aos nossos clientes.
-Como a reforma tributária é muito 
-ampla, rapidamente percebeu-se 
-que seria fundamental priorizar
-o trabalho a ser realizado pelos 
-entes administrativos. A reforma 
-demorará muitos anos a ser 
-concluída, mas algumas ações 
-precisam ser executadas em 2026 
-para se evitar problemas. Por
-isso, as orientações indicam sua 
-prioridade e uma eventual data 
-limite para a execução de ação.
-Uma vez identiﬁcadas as questões 
-que precisam de atenção dos entes, 
-foi necessário organizar todo o 
-material para facilitar o 
-entendimento pelos diferentes 
-perﬁs de administrações tributárias 
-e ﬁnanceiras. É necessário atender 
-instituições maiores - com corpo 
-funcional maduro -, bem como 
-instituições mais enxutas que 
-precisam de material mais objetivo 
-e simples.
-IDENTIFICAR
-PRIORIZAR
-CONSOLIDAR
-As diversas equipes técnicas vêm produzindo um 
-material valioso que deve ser utilizado, como 
-regra geral, pelos contribuintes ou pelas 
-administrações tributárias e ﬁnanceiras.
-Entretanto, diante das múltiplas frentes de trabalho, 
-identiﬁcou-se a necessidade de facilitar a atuação 
-dos entes, especialmente dos municípios de menor 
-porte, com a realização dos seguintes passos:
-OBJETIVO
 
-<!-- página 13 -->
+| As diversas equipes técnicas vêm produzindo um material valioso que deve ser utilizado, como regra geral, pelos contribuintes ou pelas administrações tributárias e ﬁnanceiras. Entretanto, diante das múltiplas frentes de trabalho, identiﬁcou-se a necessidade de facilitar a atuação dos entes, especialmente dos municípios de menor porte, com a realização dos seguintes passos: OBJETIVO |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | IDENTIFICAR |  |  | PRIORIZAR |  |  | CONSOLIDAR |  |
+| Identiﬁcar dentre os diversos documentos aqueles que precisam ser lidos pelas administrações tributárias e ﬁnanceiras é o passo inicial do trabalho. Este passo foi realizado em parceria com as demais equipes técnicas para garantir que todos os tópicos relevantes chegassem aos nossos clientes. |  |  | Como a reforma tributária é muito ampla, rapidamente percebeu-se que seria fundamental priorizar o trabalho a ser realizado pelos entes administrativos. A reforma demorará muitos anos a ser concluída, mas algumas ações precisam ser executadas em 2026 para se evitar problemas. Por isso, as orientações indicam sua prioridade e uma eventual data limite para a execução de ação. |  |  | Uma vez identiﬁcadas as questões que precisam de atenção dos entes, foi necessário organizar todo o material para facilitar o entendimento pelos diferentes perﬁs de administrações tributárias e ﬁnanceiras. É necessário atender instituições maiores - com corpo funcional maduro -, bem como instituições mais enxutas que precisam de material mais objetivo e simples. |  |  |
+
 1.2. A quem se destina
 Este guia foi elaborado com o propósito de 
 disseminar boas práticas e orientar a atuação 
@@ -399,26 +366,27 @@ ser a principal referência prática para os entes federativos.
 A seguir, é demonstrado como interpretar os números das orientações.
 
 <!-- página 17 -->
-Lei de Formação do Identiﬁcador Único da Orientação
-Número 
-sequencial da 
-Orientação, que 
-pode variar de 
-001 a 999.
-ORIENTAÇÃ
-O N° L - 
-NNN
-Natureza da Orientação
-Letra
-I
-Adequação Pessoal
-Exemplo: Orientação n° O-021 para adequação operacional dos entes.
-Adequação Operacional
-Adequação Institucional
-O 
-P
 
-<!-- página 18 -->
+Lei de Formação do Identiﬁcador Único da Orientação
+
+ORIENTAÇÃ
+
+O N° L -
+
+Número sequencial da Orientação, que
+
+pode variar de 001 a 999.
+
+NNN
+
+| Natureza da Orientação | Letra |
+| --- | --- |
+| Adequação Institucional | I |
+| Adequação Operacional | O |
+| Adequação Pessoal | P |
+
+Exemplo: Orientação n° O-021 para adequação operacional dos entes.
+
 2 - ORIENTAÇÕES
 As Orientações constituem o núcleo central deste 
 guia e sintetizam o trabalho desenvolvido.

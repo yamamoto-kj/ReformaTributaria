@@ -22,6 +22,14 @@ palavras_chave:
 
 # Apresentação da Sefaz-CE (Biblioteca IBS Ceará): 2026-06-08-SEFAZCE-Reforma-Tributaria-na-Pratica-Novo-Regulamento-do-IBS-e-seus-Impactos
 
+<!-- figura 9acadb670ad2 -->
+
+> **[Figura, página 1, descrita em texto a partir da imagem]**
+>
+> Slide: capa "Hora da Reforma" (IBS Ceará / SEFAZ-CE)
+>
+> "HORA DA REFORMA". Tema: "Reforma Tributária na Prática: Novo Regulamento do IBS e seus Impactos". Palestrante: (dado de exemplo). Data: 08/06/2026.
+
 <!-- página 1 -->
 
 
@@ -164,6 +172,119 @@ para a calibragem da alíquota de referência.
 para recompor a arrecadação dos entes federativos em decorrência 
 dos tributos que serão extintos.
 Regulamento do IBS
+
+<!-- figura 92c78c754bfe -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Slide: "Espelhamento" entre IBS e CBS
+>
+> **EMENDA CONSTITUCIONAL Nº 132/2023**
+>
+> Art. 149-B. Os tributos previstos nos arts. 156-A e 195, V, observarão **as mesmas regras** (destaque amarelo) em relação a:
+>
+> I - fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos;
+>
+> II - imunidades;
+>
+> III - regimes específicos, diferenciados ou favorecidos de tributação;
+>
+> IV - regras de não cumulatividade e de creditamento.
+>
+> Parágrafo único. Os tributos de que trata o **caput** observarão as imunidades previstas no art. 150, VI, não se aplicando a ambos os tributos o disposto no art. 195, § 7º.
+
+<!-- figura a61ba4bcb02c -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Slide: O que está fora do "espelhamento" entre IBS e CBS
+>
+> "O que não está alcançado pelo art. 149-B da Constituição Federal?"
+>
+> - Alíquotas
+> - Lançamento
+> - Penalidades (destaque amarelo)
+> - Dívida ativa
+> - Sigilo fiscal
+> - Representação administrativa e judicial
+> - Cobrança administrativa
+>   - Parcelamento
+>   - Autorregularização
+>   - Protesto
+>   - Arrolamento administrativo de bens
+>   - Inscrição em cadastro de inadimplentes e de proteção ao crédito
+>   - Averbação em órgãos de registro de bens e direitos
+>   - Tratamento de devedores contumazes
+
+<!-- figura 107e296bf317 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Texto: LC 214/2025, art. 317
+>
+> # Lei Complementar nº 214/2025
+>
+> TÍTULO VII
+> DA ADMINISTRAÇÃO DO IBS E DA CBS
+>
+> CAPÍTULO I
+> DO REGULAMENTO DO IBS E DA CBS
+>
+> Art. 317. Compete: (link "Produção de efeitos")
+>
+> I - ao Comitê Gestor do IBS editar o **regulamento do IBS**; e
+>
+> II - ao Poder Executivo da União editar o regulamento da CBS.
+>
+> § 1º As **disposições comuns** ao IBS e à CBS, inclusive suas alterações posteriores, **serão aprovadas por ato conjunto** do Comitê Gestor do IBS e do Poder Executivo da União e constarão, igualmente, do regulamento do IBS e do regulamento da CBS. (trechos em destaque amarelo: "disposições comuns" e "serão aprovadas por ato conjunto")
+>
+> § 2º Todas as referências feitas ao regulamento neste Livro consideram-se uma remissão:
+>
+> I - ao **regulamento do IBS**, no caso do IBS; e
+>
+> II - ao regulamento da CBS, no caso da CBS.
+
+<!-- figura e8defaaee571 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Texto: Portaria Conjunta MF/CGIBS nº 7, de 30 de abril de 2026
+>
+> MINISTÉRIO DA FAZENDA
+>
+> PORTARIA CONJUNTA MF/CGIBS Nº 7, DE 30 DE ABRIL DE 2026
+>
+> Formaliza o reconhecimento das disposições comuns à CBS e ao IBS nos respectivos regulamentos.
+>
+> O MINISTRO DE ESTADO DA FAZENDA E O PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem o § 1º do art. 317 da Lei Complementar nº 214, de 16 de janeiro de 2025, e do art. 617 do Decreto nº 12.955, de 29 de abril 2026,
+>
+> RESOLVEM:
+>
+> Art. 1º Ficam reconhecidas como disposições comuns ao IBS e à CBS aquelas constantes do Livro I do Decreto nº 12.955, de 29 de abril de 2026, publicado no Diário Oficial da União de 30 de abril de 2026, e da Resolução nº 6, de 30 de abril de 2026, divulgada no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços (https://www.cgibs.gov.br) em 30 de abril de 2026.
+>
+> Parágrafo único. O reconhecimento de que trata este artigo não se aplica a alterações dos atos normativos de que trata o caput.
+>
+> Art. 2º Esta Portaria Conjunta entra em vigor na data de sua publicação no Diário Oficial da União.
+
+<!-- figura 50a6b3d3988e -->
+
+> **[Figura, página 14, descrita em texto a partir da imagem]**
+>
+> Texto: Resolução CGIBS nº 6/2026, abertura
+>
+> Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS
+>
+> RESOLUÇÃO CGIBS Nº 6, DE 30 DE ABRIL DE 2026
+>
+> Regulamenta o Imposto sobre Bens e Serviços (IBS) e dá outras providências.
+>
+> O COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das suas atribuições legais, considerando o disposto no inciso I do art. 156-B da Constituição Federal, bem como a competência conferida pelas Leis Complementares nº 214, de 16 de janeiro de 2025, e nº 227, de 13 de janeiro de 2026;
+>
+> RESOLVE:
+>
+> Art. 1º O Imposto sobre Bens e Serviços (IBS), de competência compartilhada entre Estados, Distrito Federal e Municípios, de que trata o art. 156-A da Constituição Federal, e instituído pela Lei Complementar nº 214, de 16 de janeiro de 2025, será regido pelas disposições contidas neste Regulamento.
+>
+> LIVRO I - DAS NORMAS COMUNS AO IBS E À CBS
 
 <!-- página 16 -->
 Impactos para o CGIBS

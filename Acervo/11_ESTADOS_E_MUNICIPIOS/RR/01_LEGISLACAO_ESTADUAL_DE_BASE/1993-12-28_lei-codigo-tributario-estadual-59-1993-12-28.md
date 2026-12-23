@@ -3198,1374 +3198,353 @@ Anexos acrescentados pela Lei nº 277, de 28/12/00
 
 ANEXOS DA 59/93
 
-ANEXO I TAXA DE EXPEDIENTE ITEM 1.
+ANEXO I
 
-DISCRIMINAÇÃO DA INCIDÊNCIA
+TAXA DE EXPEDIENTE
 
-Valor em UFIR
-
-Alterações:
-
-a) da inscrição cadastral – na FAC;
-
-8,00
-
-b) em outros documentos fiscais expedidos pela SEFAZ com solicitação da 2º via e subsequentes (FIC, GIM, DARE, etc ). 2.
-
-3.
-
-5,00
-
-Autenticações:
-
-a) de talonários de Notas Fiscais (por talão);
-
-1,00
-
-b) Formulários contínuos por jogos de 50 Notas Fiscais;
-
-1,00
-
-c) Livros fiscais, por livro.
-
-5,00
-
-Avaliação de imóvel para cobrança do ITCD na transmissão por “Causa Mortis” 8,00
-
-4.
-
-Emissão de Documentos Fiscais avulsos sem destaque do ICMS
-
-8,00
-
-Apresentação de Guia de Informação e Apuração do ICMS – GIM em
-
-8,00
-
-substituição a outra para corrigir valores ou dados. 6
-
-Pedidos:
-
-a) Inscrição no Cadastro Geral da FazendaCGF/SEFAZ;
-
-5,00
-
-b) de Baixa de Inscrição no CGF/SEFAZ;
-
-5,00
-
-c) para uso de sistema eletrônico de processamento de dados;
-
-8,00
-
-d) para autorização de uso de máquinas registradoras, por cada solicitação para
-
-8,00
-
-impressão de documentos fiscais máquina;
-
-5,00
-
-e) solicitação para impressão de documentos fiscais. 7
-
-Requerimentos
-
-5,00
-
-Reativação ou suspensão de inscrição.
-
-5,00
-
-Outros serviços não especificados, aplicar percentual equivalente ao serviço semelhante
+| ITEM | DISCRIMINAÇÃO DA INCIDÊNCIA | Valor em UFIR |
+| --- | --- | --- |
+| 1. | Alterações: a) da inscrição cadastral – na FAC; b) em outros documentos fiscais expedidos pela SEFAZ com solicitação da 2º via e subsequentes (FIC, GIM, DARE, etc ). | 8,00 5,00 |
+| 2. | Autenticações: a) de talonários de Notas Fiscais (por talão); b) Formulários contínuos por jogos de 50 Notas Fiscais; c) Livros fiscais, por livro. | 1,00 1,00 5,00 |
+| 3. | Avaliação de imóvel para cobrança do ITCD na transmissão por “Causa Mortis” | 8,00 |
+| 4. | Emissão de Documentos Fiscais avulsos sem destaque do ICMS | 8,00 |
+| 5 | Apresentação de Guia de Informação e Apuração do ICMS – GIM em substituição a outra para corrigir valores ou dados. | 8,00 |
+| 6 | Pedidos: a) Inscrição no Cadastro Geral da Fazenda- CGF/SEFAZ; b) de Baixa de Inscrição no CGF/SEFAZ; c) para uso de sistema eletrônico de processamento de dados; d) para autorização de uso de máquinas registradoras, por cada solicitação para impressão de documentos fiscais máquina; e) solicitação para impressão de documentos fiscais. | 5,00 5,00 8,00 8,00 5,00 |
+| 7 | Requerimentos | 5,00 |
+| 8 | Reativação ou suspensão de inscrição. | 5,00 |
+| 9 | Outros serviços não especificados, aplicar percentual equivalente ao serviço semelhante |  |
 
 70
 
-ANEXO II TAXA DE SEGURANÇA PÚBLICA ITEM
+ANEXO II
 
-DISCRIMINAÇÃO DA INCIDÊNCIA
+TAXA DE SEGURANÇA PÚBLICA
 
-1.
-
-ALVARÁ ou REGISTRO ( inicial permanente).
-
-1.1.
-
-1.2.
-
-Armas de fogo:
-
-a) de defesa pessoal, de tiro ao alvo;
-
-52,00
-
-b) de caça;
-
-10,00
-
-c) para coleção;
-
-115,00
-
-d) de museu.
-
-20,00
-
-Estabelecimentos que vendem armas e munições e explosivos e artigos pirotécnicos e oficinas de conserto de armas ( anual )
-
-1.3.
-
-Valor em UFIR
-
-93,00
-
-Boates, Music-hall, Grill-Room, Drive-in, Uiscaria, Dancing ou cabaré, TáxiGirl, Discotecas, Bar musical noturno, Restaurantes dançantes ou similares:
-
-a) de 1ª categoria;
-
-b) de 2º categoria;
-
-104,00 52,00
-
-1.4.
-
-CASAS DE JOGOS:
-
-a) Boliches (por pista);
-
-50,00
-
-b) Jogos de habilidade através de máquinas elétricas ou eletrônicas( por unidade);
-
-100,00
-
-c) Jogos de bocha, bolão ou congêneres não instalados em sociedades recreativas (anual)
-
-50,00
-
-1.5.
-
-Cinemas.
-
-50,00
-
-1.6.
-
-Auto-falante, fixo ou móvel para diversões ou propagandas em geral
-
-50,00
-
-(anual) 1.7.
-
-Entidades, organizações, empresas e estabelecimentos de diversões e
-
-93,00
-
-recreativos. 1.8.
-
-Salões de baile denominados “públicos” ou “populares”, organizações, empresas ou entidades que promovam ou explorem tais bailes
-
-1.9.
-
-1.10.
-
-93,00
-
-Hotéis: (anual)
-
-a) cinco estrelas;
-
-187,00
-
-b) quatro estrelas;
-
-93,00
-
-c) três estrelas;
-
-72,00
-
-d) duas estrelas;
-
-46,00
-
-e) uma estrela;
-
-31,00
-
-f) sem estrela.
-
-25,00
-
-Motéis: (anual)
+| ITEM | DISCRIMINAÇÃO DA INCIDÊNCIA | Valor em UFIR |
+| --- | --- | --- |
+| 1. | ALVARÁ ou REGISTRO ( inicial permanente). |  |
+| 1.1. | Armas de fogo: a) de defesa pessoal, de tiro ao alvo; b) de caça; c) para coleção; d) de museu. | 52,00 10,00 115,00 20,00 |
+| 1.2. | Estabelecimentos que vendem armas e munições e explosivos e artigos pirotécnicos e oficinas de conserto de armas ( anual ) | 93,00 |
+| 1.3. | Boates, Music-hall, Grill-Room, Drive-in, Uiscaria, Dancing ou cabaré, Táxi- Girl, Discotecas, Bar musical noturno, Restaurantes dançantes ou similares: a) de 1ª categoria; b) de 2º categoria; | 104,00 52,00 |
+| 1.4. | CASAS DE JOGOS: a) Boliches (por pista); b) Jogos de habilidade através de máquinas elétricas ou eletrônicas( por unidade); c) Jogos de bocha, bolão ou congêneres não instalados em sociedades recreativas (anual) | 50,00 100,00 50,00 |
+| 1.5. | Cinemas. | 50,00 |
+| 1.6. | Auto-falante, fixo ou móvel para diversões ou propagandas em geral (anual) | 50,00 |
+| 1.7. | Entidades, organizações, empresas e estabelecimentos de diversões e recreativos. | 93,00 |
+| 1.8. | Salões de baile denominados “públicos” ou “populares”, organizações, empresas ou entidades que promovam ou explorem tais bailes | 93,00 |
+| 1.9. | Hotéis: (anual) a) cinco estrelas; b) quatro estrelas; c) três estrelas; d) duas estrelas; e) uma estrela; f) sem estrela. | 187,00 93,00 72,00 46,00 31,00 25,00 |
+| 1.10. | Motéis: (anual) |  |
 
 71
 
-1.11.
-
-a) até 10 apartamentos;
-
-250,00
-
-b) de 11 a 50 apartamentos;
-
-350,00
-
-a) acima de 51 apartamentos.
-
-460,00
-
-Pensões, pousadas e similares: (anual)
-
-a) até 10 quartos;
-
-20,00
-
-b) acima de 10 quartos
-
-50,00
-
-2.
-
-OUTRAS LICENÇAS E REGISTROS
-
-2.1.
-
-Para funcionamento de Clubes Recreativos com jogos cartelados
-
-2.2
-
-Para funcionamento de “Dancing”, cabarés, “drive-in”, discotecas e similares
-
-93,00
-
-(anual).
-
-93,00
-
-2.3.
-
-Para porte de armas
-
-52,00
-
-2.4
-
-Autorização para uso de explosivos (por mês).
-
-52,00
-
-2.5.
-
-Cédula de Identidade: segunda via
-
-10,00
-
-2.6.
-
-Exumação de cadáveres, a requerimento de pessoa interessada, em juízo ou fora dele.
-
-2.7
-
-281,00
-
-Parque de diversões (mensal):
-
-a) de 1 a 10 aparelhos;
-
-16,00
-
-b) de 11 a 20 aparelhos;
-
-22,00
-
-c) de mais de 20 aparelhos.
-
-27,00
-
-2.8
-
-Circos (mensal)
-
-111,00
-
-2.9
-
-Jogos tolerados em todo País (mensal)
-
-55,00
-
-Item 3.0 com redação dada pela Lei n.º 515, de 30 de dezembro de 2005, Publicado no D.O.E, n.º 244, de 30/12/05. Efeitos a partir do dia 30/03/2006 3.0 3.1 3.1.1 3.1.2 3.1.3 3.1.4 3.1.5 3.1.6 3.1.7 3.1.8 3.1.9 3.1.10 3.2 3.2.1 3.2.2 3.2.3 3.2.4 3.2.5 3.2.6 3.2.7 3.3 3.3.1 3.3.2
-
-TAXA DE SEGURANÇA REFERENTE AOS SERVIÇOS DO DEPARTAMENTO ESTADUAL DE TRÂNSITO Serviços normais Primeiro emplacamento sem alienação 61,85 Primeiro emplacamento com alienação 69,21 Licenciamento anual 39,76 Licenciamento anual em atraso 51,55 Segunda via de CRV-DUT 119,06 Segunda via de CRLV-DUAL 47,13 Transferência de propriedade normal 47,13 Transferência de propriedade com inclusão de restrição 54,49 Transferência de propriedade com baixa de restrição 54,49 Transferência de jurisdição 54,49 Serviços eventuais Implantação de restrição administrativa 7,98 Baixa de restrição administrativa 7,98 Autorização para fabricação de placas 14,74 Mudança de categoria de veículo 32,40 Mudança de característica de veículo 32,40 Transferência de propriedade após 30 (trinta) dias 119,06 Mudança de característica sem autorização 190,98 Serviços diversos Extrato de cadastro de veículo 14,74 Licença Interestadual 22,09
+|  |  |  | a) até 10 apartamentos; b) de 11 a 50 apartamentos; a) acima de 51 apartamentos. |  |  | 250,00 350,00 460,00 |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.11. |  |  | Pensões, pousadas e similares: (anual) a) até 10 quartos; b) acima de 10 quartos |  |  | 20,00 50,00 |  |  |
+| 2. |  |  | OUTRAS LICENÇAS E REGISTROS |  |  |  |  |  |
+| 2.1. |  |  | Para funcionamento de Clubes Recreativos com jogos cartelados |  |  | 93,00 |  |  |
+| 2.2 |  |  | Para funcionamento de “Dancing”, cabarés, “drive-in”, discotecas e similares (anual). |  |  | 93,00 |  |  |
+| 2.3. |  |  | Para porte de armas |  |  | 52,00 |  |  |
+| 2.4 |  |  | Autorização para uso de explosivos (por mês). |  |  | 52,00 |  |  |
+| 2.5. |  |  | Cédula de Identidade: segunda via |  |  | 10,00 |  |  |
+| 2.6. |  |  | Exumação de cadáveres, a requerimento de pessoa interessada, em juízo ou fora dele. |  |  | 281,00 |  |  |
+| 2.7 |  |  | Parque de diversões (mensal): a) de 1 a 10 aparelhos; b) de 11 a 20 aparelhos; c) de mais de 20 aparelhos. |  |  | 16,00 22,00 27,00 |  |  |
+| 2.8 |  |  | Circos (mensal) |  |  | 111,00 |  |  |
+| 2.9 |  |  | Jogos tolerados em todo País (mensal) |  |  | 55,00 |  |  |
+|  |  |  | Item 3.0 com redação dada pela Lei n.º 515, de 30 de dezembro de 2005, Publicado no D.O.E, n.º 244, de 30/12/05. Efeitos a partir do dia 30/03/2006 |  |  |  |  |  |
+| 3.0 |  |  | TAXA DE SEGURANÇA REFERENTE AOS SERVIÇOS DO DEPARTAMENTO ESTADUAL DE TRÂNSITO |  |  |  |  |  |
+|  | 3.1 |  |  | Serviços normais |  |  |  |  |
+| 3.1.1 |  |  | Primeiro emplacamento sem alienação |  |  | 61,85 |  |  |
+| 3.1.2 |  |  | Primeiro emplacamento com alienação |  |  | 69,21 |  |  |
+| 3.1.3 |  |  | Licenciamento anual |  |  | 39,76 |  |  |
+| 3.1.4 |  |  | Licenciamento anual em atraso |  |  | 51,55 |  |  |
+| 3.1.5 |  |  | Segunda via de CRV-DUT |  |  | 119,06 |  |  |
+| 3.1.6 |  |  | Segunda via de CRLV-DUAL |  |  | 47,13 |  |  |
+| 3.1.7 |  |  | Transferência de propriedade normal |  |  | 47,13 |  |  |
+| 3.1.8 |  |  | Transferência de propriedade com inclusão de restrição |  |  | 54,49 |  |  |
+| 3.1.9 |  |  | Transferência de propriedade com baixa de restrição |  |  | 54,49 |  |  |
+| 3.1.10 |  |  | Transferência de jurisdição |  |  | 54,49 |  |  |
+|  | 3.2 |  |  | Serviços eventuais |  |  |  |  |
+| 3.2.1 |  |  | Implantação de restrição administrativa |  |  | 7,98 |  |  |
+| 3.2.2 |  |  | Baixa de restrição administrativa |  |  | 7,98 |  |  |
+| 3.2.3 |  |  | Autorização para fabricação de placas |  |  | 14,74 |  |  |
+| 3.2.4 |  |  | Mudança de categoria de veículo |  |  | 32,40 |  |  |
+| 3.2.5 |  |  | Mudança de característica de veículo |  |  | 32,40 |  |  |
+| 3.2.6 |  |  | Transferência de propriedade após 30 (trinta) dias |  |  | 119,06 |  |  |
+| 3.2.7 |  |  | Mudança de característica sem autorização |  |  | 190,98 |  |  |
+|  | 3.3 |  |  | Serviços diversos |  |  |  |  |
+| 3.3.1 |  |  | Extrato de cadastro de veículo |  |  | 14,74 |  |  |
+| 3.3.2 |  |  | Licença Interestadual |  |  | 22,09 |  |  |
 
 72
 
-3.3.3 3.3.4 3.3.5 3.3.6 3.3.7 3.3.8 3.3.9 3.3.10 3.3.11 3.3.12 3.3.13 3.3.14 3.3.15 3.3.16 3.3.17
-
-3.4.12 3.4.13 3.4.14 3.4.15 3.4.16 Item
-
-Autorização para regravação de chassi Autorização para tráfego no exterior Baixa de registro de veículo Certidão negativa de multa Reposição de lacre de placa Pesquisa em arquivo morto Laudo de vistoria em veículo local Laudo de vistoria em veículo de outra UF Laudo de vistoria em domicílio Serviço de guincho de veículo pesado Serviço de guincho de veículo leve de quatro rodas Serviço de guincho de veículo leve de duas rodas Escolha de placa Autenticação de documento (CRV ou CRLV) Serviços realizados por entidades credenciadas via Sistema de Habilitação e Condutores (por serviço) Serviços realizados por entidades credenciadas via Sistema de Cadastro e Registro de Veículos (por serviço) Ressarcimento por pagamentos indevidos Segunda via de borderô Administração de leilão (por lote) Habilitação Primeira habilitação - categoria "A" Primeira habilitação - categoria "B" Primeira habilitação - categoria "AB" Reabilitação - categoria "A" Reabilitação - categoria "B" Reabilitação - categoria "AB" Registro de militar art. 152 - categoria "A" Registro de militar art. 152 - categoria "B" Registro de militar art. 152 - categoria "AB" Remarcação de exame prático Exame de atualização para renovação de CHH (anexo II, resolução 168/CONTRAN) Remarcação de exame de legislação Renovação de LADV Mudança de categoria "C", "D" e "E" Mudança de categoria + adição Mudança de categoria de outra UF "C", "D" e "E" Serviço
-
-3.4.17 3.4.18 3.4.19 3.4.20 3.4.21 3.4.22 3.4.23 3.4.24 3.4.25 3.4.26 3.4.27 3.4.28 3.4.29 3.4.30 3.4.31 3.4.32 3.5
-
-Mudança de categoria + adição outra UF Mudança de categoria art. 152 "C", "D" e "E" Mudança de categoria + adição art. 152 Mudança de categoria de outra UF art. 152: "C", "D" e "E" Mudança de categoria + adição de outra UF art. 152 Renovação de CNH Renovação de CNH de outra UF Segunda via de CNH Segunda via de CNH de outra UF CNH definitiva CNH definitiva de outra UF CNH internacional Registro de estrangeiro Transferência de candidato de outra UF Emissão de nada consta de CNH Captação de imagem para CNH Credenciamentos
-
-3.3.18 3.3.19 3.3.20 3.3.21 3.4 3.4.1 3.4.2 3.4.3 3.4.4 3.4.5 3.4.6 3.4.7 3.4.8 3.4.9 3.4.10 3.4.11
-
-32,40 22,09 7,36 14,74 13,93 20,19 7,36 22,08 14,73 101,02 67,34 33,67 7,36 2,50 2,00 4,00 5,50 1,20 25,00 61,00 82,90 94,79 61,00 82,90 94,79 61,00 82,90 94,79 50,00 16,65 16,65 16,65 49,76 68,55 66,42 Valor Proposto 98,66 49,76 68,55 66,42 98,66 49,76 67,30 58,01 74,66 24,88 41,53 82,90 82,90 16,65 16,65 9,00
+| 3.3.3 |  |  | Autorização para regravação de chassi |  |  | 32,40 |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 3.3.4 |  |  | Autorização para tráfego no exterior |  |  | 22,09 |  |  |
+| 3.3.5 |  |  | Baixa de registro de veículo |  |  | 7,36 |  |  |
+| 3.3.6 |  |  | Certidão negativa de multa |  |  | 14,74 |  |  |
+| 3.3.7 |  |  | Reposição de lacre de placa |  |  | 13,93 |  |  |
+| 3.3.8 |  |  | Pesquisa em arquivo morto |  |  | 20,19 |  |  |
+| 3.3.9 |  |  | Laudo de vistoria em veículo local |  |  | 7,36 |  |  |
+| 3.3.10 |  |  | Laudo de vistoria em veículo de outra UF |  |  | 22,08 |  |  |
+| 3.3.11 |  |  | Laudo de vistoria em domicílio |  |  | 14,73 |  |  |
+| 3.3.12 |  |  | Serviço de guincho de veículo pesado |  |  | 101,02 |  |  |
+| 3.3.13 |  |  | Serviço de guincho de veículo leve de quatro rodas |  |  | 67,34 |  |  |
+| 3.3.14 |  |  | Serviço de guincho de veículo leve de duas rodas |  |  | 33,67 |  |  |
+| 3.3.15 |  |  | Escolha de placa |  |  | 7,36 |  |  |
+| 3.3.16 |  |  | Autenticação de documento (CRV ou CRLV) |  |  | 2,50 |  |  |
+| 3.3.17 |  |  | Serviços realizados por entidades credenciadas via Sistema de Habilitação e Condutores (por serviço) |  |  | 2,00 |  |  |
+| 3.3.18 |  |  | Serviços realizados por entidades credenciadas via Sistema de Cadastro e Registro de Veículos (por serviço) |  |  | 4,00 |  |  |
+| 3.3.19 |  |  | Ressarcimento por pagamentos indevidos |  |  | 5,50 |  |  |
+| 3.3.20 |  |  | Segunda via de borderô |  |  | 1,20 |  |  |
+| 3.3.21 |  |  | Administração de leilão (por lote) |  |  | 25,00 |  |  |
+|  | 3.4 |  |  | Habilitação |  |  |  |  |
+| 3.4.1 |  |  | Primeira habilitação - categoria "A" |  |  | 61,00 |  |  |
+| 3.4.2 |  |  | Primeira habilitação - categoria "B" |  |  | 82,90 |  |  |
+| 3.4.3 |  |  | Primeira habilitação - categoria "AB" |  |  | 94,79 |  |  |
+| 3.4.4 |  |  | Reabilitação - categoria "A" |  |  | 61,00 |  |  |
+| 3.4.5 |  |  | Reabilitação - categoria "B" |  |  | 82,90 |  |  |
+| 3.4.6 |  |  | Reabilitação - categoria "AB" |  |  | 94,79 |  |  |
+| 3.4.7 |  |  | Registro de militar art. 152 - categoria "A" |  |  | 61,00 |  |  |
+| 3.4.8 |  |  | Registro de militar art. 152 - categoria "B" |  |  | 82,90 |  |  |
+| 3.4.9 |  |  | Registro de militar art. 152 - categoria "AB" |  |  | 94,79 |  |  |
+| 3.4.10 |  |  | Remarcação de exame prático |  |  | 50,00 |  |  |
+| 3.4.11 |  |  | Exame de atualização para renovação de CHH (anexo II, resolução 168/CONTRAN) |  |  | 16,65 |  |  |
+| 3.4.12 |  |  | Remarcação de exame de legislação |  |  | 16,65 |  |  |
+| 3.4.13 |  |  | Renovação de LADV |  |  | 16,65 |  |  |
+| 3.4.14 |  |  | Mudança de categoria "C", "D" e "E" |  |  | 49,76 |  |  |
+| 3.4.15 |  |  | Mudança de categoria + adição |  |  | 68,55 |  |  |
+| 3.4.16 |  |  | Mudança de categoria de outra UF "C", "D" e "E" |  |  | 66,42 |  |  |
+| Item |  |  | Serviço |  |  | Valor Proposto |  |  |
+| 3.4.17 |  |  | Mudança de categoria + adição outra UF |  |  | 98,66 |  |  |
+| 3.4.18 |  |  | Mudança de categoria art. 152 "C", "D" e "E" |  |  | 49,76 |  |  |
+| 3.4.19 |  |  | Mudança de categoria + adição art. 152 |  |  | 68,55 |  |  |
+| 3.4.20 |  |  | Mudança de categoria de outra UF art. 152: "C", "D" e "E" |  |  | 66,42 |  |  |
+| 3.4.21 |  |  | Mudança de categoria + adição de outra UF art. 152 |  |  | 98,66 |  |  |
+| 3.4.22 |  |  | Renovação de CNH |  |  | 49,76 |  |  |
+| 3.4.23 |  |  | Renovação de CNH de outra UF |  |  | 67,30 |  |  |
+| 3.4.24 |  |  | Segunda via de CNH |  |  | 58,01 |  |  |
+| 3.4.25 |  |  | Segunda via de CNH de outra UF |  |  | 74,66 |  |  |
+| 3.4.26 |  |  | CNH definitiva |  |  | 24,88 |  |  |
+| 3.4.27 |  |  | CNH definitiva de outra UF |  |  | 41,53 |  |  |
+| 3.4.28 |  |  | CNH internacional |  |  | 82,90 |  |  |
+| 3.4.29 |  |  | Registro de estrangeiro |  |  | 82,90 |  |  |
+| 3.4.30 |  |  | Transferência de candidato de outra UF |  |  | 16,65 |  |  |
+| 3.4.31 |  |  | Emissão de nada consta de CNH |  |  | 16,65 |  |  |
+| 3.4.32 |  |  | Captação de imagem para CNH |  |  | 9,00 |  |  |
+|  | 3.5 |  |  | Credenciamentos |  |  |  |  |
 
 73
 
-3.5.1 3.5.2 3.5.3 3.5.4 3.5.5 3.5.6 3.5.7 3.5.8 3.5.9 3.5.10 3.5.11
-
-Vistoria para credenciamento de estabelecimento Credencial anual de Instrutor/diretor de C.F.C. Credenciamento anual de C.F.C. Alteração no registro de Centro de Formação de Condutores, clínicas, profissionais, fábricas e oficinas (Razão social, endereço e outros) Credenciamento anual de clínica Credenciamento anual de Médico/Psicólogo Credenciamento anual de despachante Credenciamento anual para fabricantes de placas Credenciamento anual de oficina para regravação de chassi Credenciamento anual de oficina para desmonte Credenciamento anual para transporte escolar
-
-67,00 67,33 179,78 67,33 161,00 146,06 179,78 161,00 179,78 179,78 114,00
-
-Redação Anterior Item 3 com redação dada pela Lei n.º 356, de 23 de dezembro de 2002 VALORES EXPRESSOS EM REAL 3. 3.1.
-
-TAXA DE SEGURANÇA DESTINADA INTEGRALMENTE AO DEPARTAMENTO ESTADUAL DE TRÂNSITO (DETRAN). Serviços Normais
-
-3.1.1.
-
-Primeiro Emplacamento sem Alienação
-
-45,92
-
-3.1.2.
-
-Primeiro Emplacamento com Alienação
-
-51,38
-
-3.1.3.
-
-Licenciamento Anual
-
-29,52
-
-3.1.4.
-
-Licenciamento Anual em atraso
-
-38,27
-
-3.1.5.
-
-Segunda Via de CRV – DUT
-
-88,39
-
-3.1.6.
-
-Segunda Via de CRV – DUAL
-
-34,99
-
-3.1.7.
-
-Transferência de Propriedade Normal
-
-34,99
-
-3.1.8.
-
-Transferência de Propriedade c/ Inclusão de Restrição
-
-40,45
-
-3.1.9.
-
-Transferência de Propriedade c/ Baixa de Restrição
-
-40,45
-
-3.1.10.
-
-Transferência de Jurisdição
-
-40,45
-
-3.2.
-
-Serviços Eventuais
-
-3.2.1.
-
-Implantação de Restrição Administrativa
-
-5,92
-
-3.2.2.
-
-Baixa de Restrição Administrativa
-
-5,92
-
-3.2.3.
-
-Autorização de fabricação de Placa
-
-10,94
-
-3.2.4.
-
-Mudança da Categoria de Veículo
-
-24,06
-
-3.2.5.
-
-Mudança de Característica de Veículo
-
-24,06
-
-3.2.6.
-
-Transferência de Propriedade após 30 dias
-
-88,39
-
-3.2.7.
-
-Mudança de Característica s/ Autorização
-
-141,79
-
-3.3.
-
-Serviços Diversos
-
-3.3.1.
-
-Extrato de Cadastro de Veículo
-
-10,94
-
-3.3.2.
-
-Licença Interestadual
-
-16,40
-
-3.3.3.
-
-Autorização para Regravação de Chassi
-
-24,06
-
-3.3.4.
-
-Autorização para Tráfego no Exterior
-
-16,40
-
-3.3.5.
-
-Baixa de Registro de Veículo
-
-5,46
-
-3.3.6.
-
-Certidão Negativa de Multa
-
-10,94
-
-3.3.7.
-
-Reposição de Lacre de Placa
-
-10,34
-
-3.3.8.
-
-Pesquisa em Arquivo Morto
-
-14,99
-
-3.3.9.
-
-Laudo de vistoria em Veículo Local
-
-5,46
+| 3.5.1 | Vistoria para credenciamento de estabelecimento | 67,00 |
+| --- | --- | --- |
+| 3.5.2 | Credencial anual de Instrutor/diretor de C.F.C. | 67,33 |
+| 3.5.3 | Credenciamento anual de C.F.C. | 179,78 |
+| 3.5.4 | Alteração no registro de Centro de Formação de Condutores, clínicas, profissionais, fábricas e oficinas (Razão social, endereço e outros) | 67,33 |
+| 3.5.5 | Credenciamento anual de clínica | 161,00 |
+| 3.5.6 | Credenciamento anual de Médico/Psicólogo | 146,06 |
+| 3.5.7 | Credenciamento anual de despachante | 179,78 |
+| 3.5.8 | Credenciamento anual para fabricantes de placas | 161,00 |
+| 3.5.9 | Credenciamento anual de oficina para regravação de chassi | 179,78 |
+| 3.5.10 | Credenciamento anual de oficina para desmonte | 179,78 |
+| 3.5.11 | Credenciamento anual para transporte escolar | 114,00 |
+
+| Redação Anterior Item 3 com redação dada pela Lei n.º 356, de 23 de dezembro de 2002 VALORES EXPRESSOS EM REAL |  |  |
+| --- | --- | --- |
+| 3. | TAXA DE SEGURANÇA DESTINADA INTEGRALMENTE AO DEPARTAMENTO ESTADUAL DE TRÂNSITO (DETRAN). |  |
+| 3.1. | Serviços Normais |  |
+| 3.1.1. | Primeiro Emplacamento sem Alienação | 45,92 |
+| 3.1.2. | Primeiro Emplacamento com Alienação | 51,38 |
+| 3.1.3. | Licenciamento Anual | 29,52 |
+| 3.1.4. | Licenciamento Anual em atraso | 38,27 |
+| 3.1.5. | Segunda Via de CRV – DUT | 88,39 |
+| 3.1.6. | Segunda Via de CRV – DUAL | 34,99 |
+| 3.1.7. | Transferência de Propriedade Normal | 34,99 |
+| 3.1.8. | Transferência de Propriedade c/ Inclusão de Restrição | 40,45 |
+| 3.1.9. | Transferência de Propriedade c/ Baixa de Restrição | 40,45 |
+| 3.1.10. | Transferência de Jurisdição | 40,45 |
+| 3.2. | Serviços Eventuais |  |
+| 3.2.1. | Implantação de Restrição Administrativa | 5,92 |
+| 3.2.2. | Baixa de Restrição Administrativa | 5,92 |
+| 3.2.3. | Autorização de fabricação de Placa | 10,94 |
+| 3.2.4. | Mudança da Categoria de Veículo | 24,06 |
+| 3.2.5. | Mudança de Característica de Veículo | 24,06 |
+| 3.2.6. | Transferência de Propriedade após 30 dias | 88,39 |
+| 3.2.7. | Mudança de Característica s/ Autorização | 141,79 |
+| 3.3. | Serviços Diversos |  |
+| 3.3.1. | Extrato de Cadastro de Veículo | 10,94 |
+| 3.3.2. | Licença Interestadual | 16,40 |
+| 3.3.3. | Autorização para Regravação de Chassi | 24,06 |
+| 3.3.4. | Autorização para Tráfego no Exterior | 16,40 |
+| 3.3.5. | Baixa de Registro de Veículo | 5,46 |
+| 3.3.6. | Certidão Negativa de Multa | 10,94 |
+| 3.3.7. | Reposição de Lacre de Placa | 10,34 |
+| 3.3.8. | Pesquisa em Arquivo Morto | 14,99 |
+| 3.3.9. | Laudo de vistoria em Veículo Local | 5,46 |
 
 74
 
-3.3.10.
-
-Laudo de Vistoria de Veículo de Outra UF
-
-16,39
-
-3.3.11.
-
-Laudo de vistoria em Domicílio
-
-10,93
-
-3.3.12.
-
-Serviço de Guincho de Veículo Pesado
-
-75,00
-
-3.3.13.
-
-Serviço de Guincho de Veículo Leve de quatro Rodas
-
-50,00
-
-3.3.14.
-
-Serviço de Guincho de Veículo de Duas Rodas
-
-25,00
-
-3.3.15.
-
-Escolha de Placa
-
-5,46
-
-3.4.
-
-Habilitação
-
-3.4.1.
-
-Primeira Habilitação – Categoria “A”
-
-45,29
-
-3.4.2.
-
-Primeira Habilitação – Categoria “B”
-
-61,55
-
-3.4.3.
-
-Primeira Habilitação – Categoria “AB”
-
-70,38
-
-3.4.4.
-
-Reabilitação – Categoria “A”
-
-45,29
-
-3.4.5.
-
-Reabilitação – Categoria “B”
-
-61,55
-
-3.4.6.
-
-Reabilitação – Categoria “AB”
-
-70,38
-
-3.4.7.
-
-Registro de Militar Art. 152 – Categoria “A”
-
-45,29
-
-3.4.8.
-
-Registro de Militar Art. 152 – Categoria “B”
-
-61,55
-
-3.4.9.
-
-Registro de Militar Art. 152 – Categoria “AB”
-
-70,38
-
-3.4.10.
-
-Remarcação de Exame Pratico
-
-12,36
-
-3.4.11.
-
-Remarcação de Exame de Legislação
-
-12,36
-
-3.4.12.
-
-Renovação de LADV
-
-12,36
-
-3.4.13.
-
-Mudança de Categoria “C”, “D”, “E”
-
-36,95
-
-3.4.14.
-
-Mudança de Categoria + Adição
-
-50,89
-
-3.4.15.
-
-Mudança de Categoria de outra UF “C”, “D”, “E”
-
-49,31
-
-3.4.16.
-
-Mudança de Categoria + Adição de Outra UF
-
-73,25
-
-3.4.17.
-
-Mudança de Categoria Art. 152: “C”, “D”, “E”
-
-36,95
-
-3.4.18.
-
-Mudança de Categoria + Adição Art. 152
-
-50,89
-
-3.4.19.
-
-Mudança de Categoria de Outra UF Art. 152: “C”, “D”, “E”
-
-49,31
-
-3.4.20.
-
-Mudança de Categoria + Adição Outra UF Art. 152
-
-73,25
-
-3.4.21.
-
-Renovação de CNH
-
-36,95
-
-3.4.22.
-
-Renovação de CNH de Outra UF
-
-49,96
-
-3.4.23.
-
-Segunda via da CNH
-
-43,07
-
-3.4.24.
-
-Segunda via da CNH de Outra UF
-
-55,43
-
-3.4.25.
-
-CNH Definitiva
-
-18,47
-
-3.4.26.
-
-CNH Definitiva de Outra UF
-
-30,83
-
-3.4.27.
-
-CNH Internacional
-
-61,55
-
-3.4.28
-
-Registro de Etrangeiro
-
-61,55
-
-3.4.29.
-
-Transferência de Candidato de Outra UF
-
-12,36
-
-3.4.30.
-
-Emissão de Nada Consta de CNH
-
-12,36
-
-3.5.
-
-Credenciamento
-
-3.5.1.
-
-Credencial Anual de Instrutor/Diretor de C.F.C.
-
-49,99
-
-3.5.2.
-
-Credenciamento Anual de Despachante
-
-133,47
-
-3.5.3.
-
-Credenciamento Anual de C.F.C.
-
-133,47
-
-3.5.4.
-
-Credenciamento Anual de Médico/Psicólogo
-
-108,44
-
-3.5.5.
-
-Credenciamento Anual de Oficina p/ Reg. de Chassi
-
-133,47
+| 3.3.10. | Laudo de Vistoria de Veículo de Outra UF | 16,39 |
+| --- | --- | --- |
+| 3.3.11. | Laudo de vistoria em Domicílio | 10,93 |
+| 3.3.12. | Serviço de Guincho de Veículo Pesado | 75,00 |
+| 3.3.13. | Serviço de Guincho de Veículo Leve de quatro Rodas | 50,00 |
+| 3.3.14. | Serviço de Guincho de Veículo de Duas Rodas | 25,00 |
+| 3.3.15. | Escolha de Placa | 5,46 |
+| 3.4. | Habilitação |  |
+| 3.4.1. | Primeira Habilitação – Categoria “A” | 45,29 |
+| 3.4.2. | Primeira Habilitação – Categoria “B” | 61,55 |
+| 3.4.3. | Primeira Habilitação – Categoria “AB” | 70,38 |
+| 3.4.4. | Reabilitação – Categoria “A” | 45,29 |
+| 3.4.5. | Reabilitação – Categoria “B” | 61,55 |
+| 3.4.6. | Reabilitação – Categoria “AB” | 70,38 |
+| 3.4.7. | Registro de Militar Art. 152 – Categoria “A” | 45,29 |
+| 3.4.8. | Registro de Militar Art. 152 – Categoria “B” | 61,55 |
+| 3.4.9. | Registro de Militar Art. 152 – Categoria “AB” | 70,38 |
+| 3.4.10. | Remarcação de Exame Pratico | 12,36 |
+| 3.4.11. | Remarcação de Exame de Legislação | 12,36 |
+| 3.4.12. | Renovação de LADV | 12,36 |
+| 3.4.13. | Mudança de Categoria “C”, “D”, “E” | 36,95 |
+| 3.4.14. | Mudança de Categoria + Adição | 50,89 |
+| 3.4.15. | Mudança de Categoria de outra UF “C”, “D”, “E” | 49,31 |
+| 3.4.16. | Mudança de Categoria + Adição de Outra UF | 73,25 |
+| 3.4.17. | Mudança de Categoria Art. 152: “C”, “D”, “E” | 36,95 |
+| 3.4.18. | Mudança de Categoria + Adição Art. 152 | 50,89 |
+| 3.4.19. | Mudança de Categoria de Outra UF Art. 152: “C”, “D”, “E” | 49,31 |
+| 3.4.20. | Mudança de Categoria + Adição Outra UF Art. 152 | 73,25 |
+| 3.4.21. | Renovação de CNH | 36,95 |
+| 3.4.22. | Renovação de CNH de Outra UF | 49,96 |
+| 3.4.23. | Segunda via da CNH | 43,07 |
+| 3.4.24. | Segunda via da CNH de Outra UF | 55,43 |
+| 3.4.25. | CNH Definitiva | 18,47 |
+| 3.4.26. | CNH Definitiva de Outra UF | 30,83 |
+| 3.4.27. | CNH Internacional | 61,55 |
+| 3.4.28 | Registro de Etrangeiro | 61,55 |
+| 3.4.29. | Transferência de Candidato de Outra UF | 12,36 |
+| 3.4.30. | Emissão de Nada Consta de CNH | 12,36 |
+| 3.5. | Credenciamento |  |
+| 3.5.1. | Credencial Anual de Instrutor/Diretor de C.F.C. | 49,99 |
+| 3.5.2. | Credenciamento Anual de Despachante | 133,47 |
+| 3.5.3. | Credenciamento Anual de C.F.C. | 133,47 |
+| 3.5.4. | Credenciamento Anual de Médico/Psicólogo | 108,44 |
+| 3.5.5. | Credenciamento Anual de Oficina p/ Reg. de Chassi | 133,47 |
 
 75
 
-3.5.6.
-
-Credenciamento Anual de Oficina p/ Desmonte
-
-133,47
-
-Redação Original 3. 3.1.
-
-TAXA DE SEGURANÇA DESTINADA INTEGRALMENTE AO DEPARTAMENTO ESTADUAL DE TRÂNSITO (DETRAN). Primeira Habilitação
-
-52,11
-
-3.2.
-
-Renovação da CNH
-
-31,28
-
-3.3.
-
-Segunda via da CNH
-
-36,47
-
-3.4.
-
-Mudança da Categoria
-
-31,28
-
-3.5.
-
-Solicitação ou Emissão de Prontuário de CNH
-
-10,46
-
-3.6.
-
-Taxa Reteste
-
-10,46
-
-3.7.
-
-Carteira Internacional
-
-52,11
-
-3.8.
-
-Carteira Estrangeira
-
-52,11
-
-3.9.
-
-Alteração de Dados da CNH
-
-31,28
-
-3.10
-
-Reboque ou guincho de veículos automotores:
-
-a) carros de passeios na zona urbana;
-
-31,28 52,11
-
-b) caminhões, ônibus, assemelhados na zona urbana;
-
-104,10
-
-c)
-
-104,10
-
-carros de passeios fora da zona urbana;
-
-d) caminhões, ônibus e outros utilitários, fora da zona urbana. 3.11
-
-Primeiro emplacamento sem alienação
-
-38,86
-
-3.12
-
-Primeiro emplacamento com alienação
-
-43,48
-
-3.13
-
-Aquisição sem licenciamento
-
-29,60
-
-3.14
-
-Aquisição com licenciamento
-
-38,96
-
-3.15
-
-Aquisição com licenciamento em atraso
-
-46,26
-
-3.16
-
-Licenciamento anual
-
-24,98
-
-3.17
-
-Licenciamento anual em atraso
-
-32,38
-
-3.18
-
-Segunda via de CRV-DUT
-
-29,60
-
-3.19
-
-Segunda via CRV-DUT em atraso
-
-37,01
-
-3.20
-
-Segunda via de CRLV –DUAL
-
-29,60
-
-3.21
-
-Segunda via de CRLV –DUAL em atraso
-
-37,01
-
-3.22
-
-Implantação de alguma restrição
-
-20,35
-
-3.23
-
-Transferência de jurisdição
-
-38,86
-
-3.24
-
-Baixa de alguma restrição
-
-46,26
-
-3.25
-
-Placa de carro (nova)
-
-51,81
-
-3.26
-
-Placa de motocicleta (nova)
-
-9,25
-
-3.27
-
-Mudança de categoria
-
-46,26
-
-3.28
-
-Mudança de característica
-
-46,26
-
-3.29
-
-Mudança de placa
-
-9,25
-
-3.30
-
-Alteração de dados
-
-46,26
-
-3.31
-
-Estatística
-
-46,26
-
-3.32
-
-Informação de dados
-
-46,26
-
-3.33
-
-Autenticação de documentos
-
-18,50
-
-3.34
-
-Licença para Tráfego Estadual
-
-18,50
-
-3.35
-
-Licença Interestadual
-
-13,87
+| 3.5.6. | Credenciamento Anual de Oficina p/ Desmonte | 133,47 |
+| --- | --- | --- |
+| Redação Original |  |  |
+| 3. | TAXA DE SEGURANÇA DESTINADA INTEGRALMENTE AO DEPARTAMENTO ESTADUAL DE TRÂNSITO (DETRAN). |  |
+| 3.1. | Primeira Habilitação | 52,11 |
+| 3.2. | Renovação da CNH | 31,28 |
+| 3.3. | Segunda via da CNH | 36,47 |
+| 3.4. | Mudança da Categoria | 31,28 |
+| 3.5. | Solicitação ou Emissão de Prontuário de CNH | 10,46 |
+| 3.6. | Taxa Reteste | 10,46 |
+| 3.7. | Carteira Internacional | 52,11 |
+| 3.8. | Carteira Estrangeira | 52,11 |
+| 3.9. | Alteração de Dados da CNH | 31,28 |
+| 3.10 | Reboque ou guincho de veículos automotores: a) carros de passeios na zona urbana; b) caminhões, ônibus, assemelhados na zona urbana; c) carros de passeios fora da zona urbana; d) caminhões, ônibus e outros utilitários, fora da zona urbana. | 31,28 52,11 104,10 104,10 |
+| 3.11 | Primeiro emplacamento sem alienação | 38,86 |
+| 3.12 | Primeiro emplacamento com alienação | 43,48 |
+| 3.13 | Aquisição sem licenciamento | 29,60 |
+| 3.14 | Aquisição com licenciamento | 38,96 |
+| 3.15 | Aquisição com licenciamento em atraso | 46,26 |
+| 3.16 | Licenciamento anual | 24,98 |
+| 3.17 | Licenciamento anual em atraso | 32,38 |
+| 3.18 | Segunda via de CRV-DUT | 29,60 |
+| 3.19 | Segunda via CRV-DUT em atraso | 37,01 |
+| 3.20 | Segunda via de CRLV –DUAL | 29,60 |
+| 3.21 | Segunda via de CRLV –DUAL em atraso | 37,01 |
+| 3.22 | Implantação de alguma restrição | 20,35 |
+| 3.23 | Transferência de jurisdição | 38,86 |
+| 3.24 | Baixa de alguma restrição | 46,26 |
+| 3.25 | Placa de carro (nova) | 51,81 |
+| 3.26 | Placa de motocicleta (nova) | 9,25 |
+| 3.27 | Mudança de categoria | 46,26 |
+| 3.28 | Mudança de característica | 46,26 |
+| 3.29 | Mudança de placa | 9,25 |
+| 3.30 | Alteração de dados | 46,26 |
+| 3.31 | Estatística | 46,26 |
+| 3.32 | Informação de dados | 46,26 |
+| 3.33 | Autenticação de documentos | 18,50 |
+| 3.34 | Licença para Tráfego Estadual | 18,50 |
+| 3.35 | Licença Interestadual | 13,87 |
 
 76
 
-3.36
-
-Autorização para regravar chassi
-
-9,25
-
-3.37
-
-Autorização para tráfego no exterior
-
-13,87
-
-3.38
-
-Autorização para confecção de placas
-
-9,25
-
-3.39
-
-Fotocópias de documentos
-
-1,85
-
-3.40
-
-Cópia de prontuário para seguradora
-
-1,85
-
-3.41
-
-Baixas de veículos
-
-46,26
-
-3.42
-
-Restrição administrativa
-
-46,26
-
-3.43
-
-Restrição venda
-
-46,26
-
-3.44
-
-Certidão negativa de multa
-
-46,26
-
-3.45
-
-Reposição de lacre de placa
-
-46,26
-
-3.46
-
-Pesquisa em arquivo morto
-
-51,81
-
-3.47
-
-Certidões diversas
-
-46,26
-
-3.48
-
-Laudo de vistoria
-
-9,25
-
-3.49
-
-Estadia (diária)
-
-1,85
-
-3.50
-
-Averbação
-
-23,13
-
-3.51
-
-Consulta Tele-RENAVAN
-
-9,25
-
-4.
-
-TAXA DE SEGURANÇA REFERENTES AOS SERVIÇOS DO CORPO DE BOMBEIRO
-
-4.1.
-
-Vistoria de Prevenção contra incêndio
-
-36,47
-
-4.2.
-
-Perícia Técnica de Incêndio
-
-36,47
-
-4.3.
-
-Análise de Projeto de Proteção contra Incêndio (área de até 1.500m2).
-
-36,47
-
-4.4.
-
-Análise de Projeto de Proteção contra Incêndio (área acima de 1.500 m2).
-
-72,92
-
-4.5.
-
-Parecer Técnico.
-
-36,47
-
-4.6.
-
-Corte de árvore
-
-30,00
-
-4.7.
-
-Colocação de Faixas em Via Pública(Por faixa colocada).
-
-20,83
-
-4.8.
-
-Ordem para interdição de Obras ou Estabelecimentos Comerciais (Provisório ou Definitivo).
-
-93,74
-
-4.9.
-
-Visitas Técnicas por Descumprimento de Notificação.
-
-52,11
-
-4.10.
-
-Abastecimento de água
-
-52,11
-
-4.11.
-
-Arrombamento.
-
-20,83
-
-4.12.
-
-Drenagem em Tubulações
-
-46,92
-
-4.13.
-
-Extermínio de insetos, lavagem de pista, reposição de antenas, prevenções em
-
-36,47
-
-eventos esportivos.
+| 3.36 | Autorização para regravar chassi | 9,25 |
+| --- | --- | --- |
+| 3.37 | Autorização para tráfego no exterior | 13,87 |
+| 3.38 | Autorização para confecção de placas | 9,25 |
+| 3.39 | Fotocópias de documentos | 1,85 |
+| 3.40 | Cópia de prontuário para seguradora | 1,85 |
+| 3.41 | Baixas de veículos | 46,26 |
+| 3.42 | Restrição administrativa | 46,26 |
+| 3.43 | Restrição venda | 46,26 |
+| 3.44 | Certidão negativa de multa | 46,26 |
+| 3.45 | Reposição de lacre de placa | 46,26 |
+| 3.46 | Pesquisa em arquivo morto | 51,81 |
+| 3.47 | Certidões diversas | 46,26 |
+| 3.48 | Laudo de vistoria | 9,25 |
+| 3.49 | Estadia (diária) | 1,85 |
+| 3.50 | Averbação | 23,13 |
+| 3.51 | Consulta Tele-RENAVAN | 9,25 |
+
+| 4. | TAXA DE SEGURANÇA REFERENTES AOS SERVIÇOS DO CORPO DE BOMBEIRO |  |
+| --- | --- | --- |
+| 4.1. | Vistoria de Prevenção contra incêndio | 36,47 |
+| 4.2. | Perícia Técnica de Incêndio | 36,47 |
+| 4.3. | Análise de Projeto de Proteção contra Incêndio (área de até 1.500m2). | 36,47 |
+| 4.4. | Análise de Projeto de Proteção contra Incêndio (área acima de 1.500 m2). | 72,92 |
+| 4.5. | Parecer Técnico. | 36,47 |
+| 4.6. | Corte de árvore | 30,00 |
+| 4.7. | Colocação de Faixas em Via Pública(Por faixa colocada). | 20,83 |
+| 4.8. | Ordem para interdição de Obras ou Estabelecimentos Comerciais (Provisório ou Definitivo). | 93,74 |
+| 4.9. | Visitas Técnicas por Descumprimento de Notificação. | 52,11 |
+| 4.10. | Abastecimento de água | 52,11 |
+| 4.11. | Arrombamento. | 20,83 |
+| 4.12. | Drenagem em Tubulações | 46,92 |
+| 4.13. | Extermínio de insetos, lavagem de pista, reposição de antenas, prevenções em eventos esportivos. | 36,47 |
 
 77
 
-ANEXO III TAXA DE SAÚDE PÚBLICA ITEM
-
-DISCRIMINAÇÃO DA INCIDÊNCIA
-
-Valor em UFIR
-
-LICENÇA OU RENOVAÇÃO
-
-1.1.
-
-Farmácia ou Drogaria (manipulação, comércio varejista)
-
-93,00
-
-1.2.
-
-Distribuidora (Alimentos, medicamentos, correlatos, bebidas e outros)
-
-208,00
-
-1. 3.
-
-Indústrias de Produtos Alimentícios, bebidas, etc.
-
-208,00
-
-1. 4.
-
-Laboratório Farmacêutico (medicamentos, produtos dietéticos, etc.)
-
-208,00
-
-1. 5.
-
-Indústria de Perfumaria, Toucador e de Higiene.
-
-208,00
-
-1. 6.
-
-Laboratório Industrial de Produtos Químicos, Saneantes Domissanitários, Inseticidas, etc.
-
-208.00
-
-1. 7.
-
-Laboratório de Análises Clínicas, Anatomia Patológica, etc.
-
-208,00
-
-1. 8.
-
-Indústria de Material Ortopédico, Odontológico, Prótese e Ótica.
-
-208,00
-
-1. 9.
-
-Centros de Diagnóstico por Imagem, Radioterapia e Rádio-isótopos
-
-208,00
-
-1.10.
-
-Hospitais
-
-260,00
-
-1.11.
-
-Consultórios médicos
-
-100,00
-
-1.12.
-
-Consultórios Odontológicos
-
-100,00
-
-1.13.
-
-Clínicas Médicas
-
-200,00
-
-1.14.
-
-Clínicas de Fisioterapia
-
-200,00
-
-1.15.
-
-Estéticas e Academias de Ginástica
-
-50,00
-
-1.16.
-
-Hospitais e Clínicas Veterinárias
-
-100,00
-
-1.17.
-
-Estabelecimento Comercial de Alimentos e Bebidas.
-
-93,00
-
-1.18.
-
-Estabelecimentos que Manipulam com Saneantes Domissanitários
-
-93,00
-
-1.19.
-
-Hotéis: (anual)
-
-1.20.
-
-a) cinco estrelas;
-
-50,00
-
-b) quatro estrelas;
-
-40,00
-
-c) três estrelas;
-
-30,00
-
-d) duas estrelas;
-
-20,00
-
-e) uma estrela;
-
-15,00
-
-f) sem estrela
-
-10,00
-
-Motéis:
-
-a) até 10 apartamentos ( anual);
-
-50,00
-
-b) de 11 a 50 apartamentos (anual);
-
-90,00
-
-c) acima de 50 apartamentos ( anual)
-
-160,00
-
-1.21.
-
-Escolas, Creches, Asilos e Congêneres.
-
-20,00
-
-1.22.
-
-Cinemas, Teatros e Casas de Espetáculos.
-
-93,00
-
-1.23.
-
-Estabelecimentos Esportivos e de Recreação
-
-46,00
-
-1.24.
-
-Mudança de endereços
-
-20,00
-
-1.25.
-
-Outros Estabelecimentos de Interesse da Saúde
-
-46,00
+ANEXO III
+
+TAXA DE SAÚDE PÚBLICA
+
+| ITEM | DISCRIMINAÇÃO DA INCIDÊNCIA | Valor em UFIR |
+| --- | --- | --- |
+| 1 | LICENÇA OU RENOVAÇÃO |  |
+| 1.1. | Farmácia ou Drogaria (manipulação, comércio varejista) | 93,00 |
+| 1.2. | Distribuidora (Alimentos, medicamentos, correlatos, bebidas e outros) | 208,00 |
+| 1. 3. | Indústrias de Produtos Alimentícios, bebidas, etc. | 208,00 |
+| 1. 4. | Laboratório Farmacêutico (medicamentos, produtos dietéticos, etc.) | 208,00 |
+| 1. 5. | Indústria de Perfumaria, Toucador e de Higiene. | 208,00 |
+| 1. 6. | Laboratório Industrial de Produtos Químicos, Saneantes Domissanitários, Inseticidas, etc. | 208.00 |
+| 1. 7. | Laboratório de Análises Clínicas, Anatomia Patológica, etc. | 208,00 |
+| 1. 8. | Indústria de Material Ortopédico, Odontológico, Prótese e Ótica. | 208,00 |
+| 1. 9. | Centros de Diagnóstico por Imagem, Radioterapia e Rádio-isótopos | 208,00 |
+| 1.10. | Hospitais | 260,00 |
+| 1.11. | Consultórios médicos | 100,00 |
+| 1.12. | Consultórios Odontológicos | 100,00 |
+| 1.13. | Clínicas Médicas | 200,00 |
+| 1.14. | Clínicas de Fisioterapia | 200,00 |
+| 1.15. | Estéticas e Academias de Ginástica | 50,00 |
+| 1.16. | Hospitais e Clínicas Veterinárias | 100,00 |
+| 1.17. | Estabelecimento Comercial de Alimentos e Bebidas. | 93,00 |
+| 1.18. | Estabelecimentos que Manipulam com Saneantes Domissanitários | 93,00 |
+| 1.19. | Hotéis: (anual) a) cinco estrelas; b) quatro estrelas; c) três estrelas; d) duas estrelas; e) uma estrela; f) sem estrela | 50,00 40,00 30,00 20,00 15,00 10,00 |
+| 1.20. | Motéis: a) até 10 apartamentos ( anual); b) de 11 a 50 apartamentos (anual); c) acima de 50 apartamentos ( anual) | 50,00 90,00 160,00 |
+| 1.21. | Escolas, Creches, Asilos e Congêneres. | 20,00 |
+| 1.22. | Cinemas, Teatros e Casas de Espetáculos. | 93,00 |
+| 1.23. | Estabelecimentos Esportivos e de Recreação | 46,00 |
+| 1.24. | Mudança de endereços | 20,00 |
+| 1.25. | Outros Estabelecimentos de Interesse da Saúde | 46,00 |
 
 78
 
-2.
-
-LICENÇA ESPECIAL. (anual)
-
-2.1.
-
-Laboratório Industrial que Manipulam Substâncias Entorpecentes ou
-
-208,00
-
-Psicoptrópicos. 2. 2.
-
-Termo de Abertura, Encerramento e Transferência nos Livros exigidos pelo Regulamento Sanitário. (por termo)
-
-20,00
+| 2. | LICENÇA ESPECIAL. (anual) |  |
+| --- | --- | --- |
+| 2.1. | Laboratório Industrial que Manipulam Substâncias Entorpecentes ou Psicoptrópicos. | 208,00 |
+| 2. 2. | Termo de Abertura, Encerramento e Transferência nos Livros exigidos pelo Regulamento Sanitário. (por termo) | 20,00 |
 
 79

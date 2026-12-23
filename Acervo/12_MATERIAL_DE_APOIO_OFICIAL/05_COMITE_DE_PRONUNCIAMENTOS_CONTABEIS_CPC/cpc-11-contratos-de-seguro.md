@@ -22,85 +22,43 @@ palavras_chave:
 
 # CPC 11 - Contratos de Seguro
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 11 CONTRATOS DE SEGURO Correlação às Normas Internacionais de Contabilidade − IFRS 4 Sumário
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Item
+PRONUNCIAMENTO TÉCNICO CPC 11
 
-OBJETIVO
+CONTRATOS DE SEGURO
 
-ALCANCE
+Correlação às Normas Internacionais de Contabilidade − IFRS 4
 
-2 – 12
-
-Derivativo embutido
-
-7–9
-
-Separação dos componentes de depósito
-
-10 - 12
-
-RECONHECIMENTO E MENSURAÇÃO
-
-13 – 35
-
-Exceções temporárias a outros pronunciamentos
-
-13 – 20
-
-Teste de adequação do passivo Redução ao valor recuperável dos ativos por contrato de resseguro Mudança nas políticas contábeis
-
-15 – 19 20 21 – 25
-
-Taxa de juros de mercado correntes
-
-24
-
-Continuação de práticas existentes
-
-25
-
-Prudência
-
-26
-
-Margem futura de investimento Shadow accounting Contratos de seguro adquiridos em combinação de negócios ou transferência de carteira
-
-27 – 29 30 31 – 33
-
-Característica de participação discricionária em contratos de seguro
-
-34
-
-Característica de participação discricionária em instrumentos financeiros
-
-35
-
-DIVULGAÇÃO
-
-36 – 39
-
-Explicação dos valores reconhecidos
-
-36 – 37
-
-Natureza e extensão dos riscos originados por contratos de seguro
-
-38 – 39A
-
-DATA DE INÍCIO DE APLICAÇÃO E TRANSIÇÃO
-
-40 – 45
-
-Divulgação
-
-42 – 44
-
-Nova designação para ativos financeiros Apêndice A – Definições Apêndice B – Definição de contratos de seguro
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 12 |
+| Derivativo embutido | 7 – 9 |
+| Separação dos componentes de depósito | 10 - 12 |
+| RECONHECIMENTO E MENSURAÇÃO | 13 – 35 |
+| Exceções temporárias a outros pronunciamentos | 13 – 20 |
+| Teste de adequação do passivo | 15 – 19 |
+| Redução ao valor recuperável dos ativos por contrato de resseguro | 20 |
+| Mudança nas políticas contábeis | 21 – 25 |
+| Taxa de juros de mercado correntes | 24 |
+| Continuação de práticas existentes | 25 |
+| Prudência | 26 |
+| Margem futura de investimento | 27 – 29 |
+| Shadow accounting | 30 |
+| Contratos de seguro adquiridos em combinação de negócios ou transferência de carteira | 31 – 33 |
+| Característica de participação discricionária em contratos de seguro | 34 |
+| Característica de participação discricionária em instrumentos financeiros | 35 |
+| DIVULGAÇÃO | 36 – 39 |
+| Explicação dos valores reconhecidos | 36 – 37 |
+| Natureza e extensão dos riscos originados por contratos de seguro | 38 – 39A |
+| DATA DE INÍCIO DE APLICAÇÃO E TRANSIÇÃO | 40 – 45 |
+| Divulgação | 42 – 44 |
+| Nova designação para ativos financeiros | 45 |
+| Apêndice A – Definições |  |
+| Apêndice B – Definição de contratos de seguro |  |
 
 Objetivo
-
-45
 
 1.
 

@@ -22,73 +22,38 @@ palavras_chave:
 
 # CPC 18 - Investimento em Coligada e em Empreendimento Controlado em Conjunto
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 18 (R3) Investimento em Coligada e em Empreendimento Controlado em Conjunto Correlação às Normas Internacionais de Contabilidade – IAS 28
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Sumário
+PRONUNCIAMENTO TÉCNICO CPC 18 (R3)
 
-Item
+Investimento em Coligada e em Empreendimento Controlado em Conjunto Correlação às
 
-OBJETIVO
+Normas Internacionais de Contabilidade – IAS 28
 
-ALCANCE
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2-2A |
+| DEFINIÇÕES | 3 – 4 |
+| INFLUÊNCIA SIGNIFICATIVA | 5 – 9 |
+| MÉTODO DA EQUIVALÊNCIA PATRIMONIAL | 10 – 15 |
+| APLICAÇÃO DO MÉTODO DA EQUIVALÊNCIA PATRIMONIAL | 16 – 43 |
+| Exceções à aplicação do método da equivalência patrimonial | 17 – 19 |
+| Classificação como mantido para venda | 20 – 21 |
+| Descontinuidade do uso do método da equivalência patrimonial | 22 – 24 |
+| Mudanças na participação societária | 25 |
+| Procedimentos para o método da equivalência patrimonial | 26 – 39 |
+| Perdas por redução ao valor recuperável | 40 – 43 |
+| DEMONSTRAÇÕES SEPARADAS | 44 |
+| DISPOSIÇÕES TRANSITÓRIAS | 45G – 47 |
 
-2-2A
+Objetivo
 
-DEFINIÇÕES
+1. O objetivo deste Pronunciamento é estabelecer a contabilização de investimentos em coligadas e definir os requisitos para a aplicação do método da equivalência patrimonial quando da contabilização de investimentos em coligadas e em empreendimentos controlados em conjunto (joint ventures).
 
-3–4
+Alcance
 
-INFLUÊNCIA SIGNIFICATIVA
-
-5–9
-
-MÉTODO DA EQUIVALÊNCIA PATRIMONIAL
-
-10 – 15
-
-APLICAÇÃO DO MÉTODO DA EQUIVALÊNCIA PATRIMONIAL
-
-16 – 43
-
-Exceções à aplicação do método da equivalência patrimonial
-
-17 – 19
-
-Classificação como mantido para venda
-
-20 – 21
-
-Descontinuidade do uso do método da equivalência patrimonial
-
-22 – 24
-
-Mudanças na participação societária
-
-25
-
-Procedimentos para o método da equivalência patrimonial
-
-26 – 39
-
-Perdas por redução ao valor recuperável
-
-40 – 43
-
-DEMONSTRAÇÕES SEPARADAS
-
-44
-
-DISPOSIÇÕES TRANSITÓRIAS
-
-45G – 47
-
-Objetivo 1.
-
-O objetivo deste Pronunciamento é estabelecer a contabilização de investimentos em coligadas e definir os requisitos para a aplicação do método da equivalência patrimonial quando da contabilização de investimentos em coligadas e em empreendimentos controlados em conjunto (joint ventures).
-
-Alcance 2.
-
-Este Pronunciamento deve ser aplicado por todas as entidades que sejam investidoras com o controle conjunto de investida ou com influência significativa sobre ela.
+2. Este Pronunciamento deve ser aplicado por todas as entidades que sejam investidoras com o controle conjunto de investida ou com influência significativa sobre ela.
 
 CPC 18(R3)
 

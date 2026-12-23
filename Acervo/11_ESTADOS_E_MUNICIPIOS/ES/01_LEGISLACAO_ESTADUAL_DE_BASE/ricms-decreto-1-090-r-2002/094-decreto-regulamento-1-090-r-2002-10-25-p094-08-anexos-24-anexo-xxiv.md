@@ -79,3 +79,5 @@ Nome, endereço e inscrições, estadual e no CNPJ, do impressor; o número da A
  | | | | | | | 
 
 Tamanho 120 mm x 150 mm
+
+> **[Imagem que a fonte não entrega: https://www3.sefaz.es.gov.br/legislacao/doc_asset/RICMS%20-%20Dec%201090-R/08%20-%20Anexos/24%2520-%2520ANEXO%2520XXIV_arquivos/image001.png (erro 404 em 22/12/2026)]** O modelo está só na imagem; consulte a publicação original.

@@ -22,171 +22,67 @@ palavras_chave:
 
 # CPC 26 - Apresentação das Demonstrações Contábeis
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 26 (R1) APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS Correlação às Normas Internacionais de Contabilidade – IAS 1 (IASB – BV 2011) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 26 (R1)
+
+APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS
+
+Correlação às Normas Internacionais de Contabilidade – IAS 1 (IASB – BV 2011) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-ALCANCE
-
-2–6
-
-DEFINIÇÕES
-
-7 – 8A
-
-DEMONSTRAÇÕES CONTÁBEIS
-
-9 – 46
-
-Finalidade das demonstrações contábeis
-
-Conjunto completo de demonstrações contábeis
-
-10 – 14
-
-Considerações gerais
-
-15 – 46
-
-Apresentação apropriada e conformidade com as práticas contábeis brasileiras
-
-15 – 24
-
-Continuidade
-
-25 – 26
-
-Regime de competência
-
-27 – 28
-
-Materialidade e agregação
-
-29 – 31
-
-Compensação de valores
-
-32 – 35
-
-Frequência de apresentação das demonstrações contábeis
-
-36 – 37
-
-Informação comparativa
-
-38 – 44
-
-Consistência de apresentação
-
-45 – 46
-
-ESTRUTURA E CONTEÚDO
-
-47 – 138
-
-Introdução
-
-47 – 48
-
-Identificação das demonstrações contábeis
-
-49 – 53
-
-Balanço patrimonial
-
-54 – 80A
-
-Informação a ser apresentada no balanço patrimonial
-
-54 – 59
-
-Distinção entre circulante e não circulante
-
-60 – 65 CPC_26(R1)_rev 23
-
-Ativo circulante
-
-66 – 68
-
-Passivo circulante
-
-69 – 76
-
-Informação a ser apresentada no balanço patrimonial ou em notas explicativas
-
-77 – 80A
-
-Demonstração do resultado e demonstração do resultado abrangente
-
-81 – 105
-
-Informação a ser apresentada na demonstração do resultado e na demonstração do resultado abrangente
-
-82 – 87
-
-Resultado líquido do período
-
-88 – 89
-
-Outros resultados abrangentes do período
-
-90 – 96
-
-Informação a ser apresentada na demonstração do resultado do período ou nas notas explicativas
-
-97 – 105
-
-Demonstração das mutações do patrimônio líquido
-
-106 – 110
-
-Informação a ser apresentada na demonstração das mutações do patrimônio líquido
-
-106
-
-Informação a ser apresentada na demonstração das mutações do patrimônio líquido ou nas notas explicativas
-
-106A – 110
-
-Demonstração dos fluxos de caixa Notas explicativas
-
-111 112 – 138
-
-Estrutura
-
-112 – 116
-
-Divulgação de políticas contábeis
-
-117 – 124
-
-Fontes de incerteza nas estimativas
-
-125 – 133
-
-Capital
-
-134 – 136
-
-Instrumentos financeiros com opção de venda classificados no patrimônio líquido Outras divulgações
-
-136A 137 – 138
-
-Apêndice A – Exemplo
-
-Objetivo 1.
-
-O objetivo deste Pronunciamento Técnico é definir a base para a apresentação das demonstrações contábeis, para assegurar a comparabilidade tanto com as demonstrações contábeis de períodos anteriores da mesma entidade quanto com as demonstrações contábeis de outras entidades. Nesse cenário, este Pronunciamento estabelece requisitos gerais para a apresentação das demonstrações contábeis, diretrizes para a sua estrutura e os requisitos mínimos para seu conteúdo.
-
-Alcance 2.
-
-Este Pronunciamento deve ser aplicado em todas as demonstrações contábeis elaboradas e apresentadas de acordo com os Pronunciamentos, Orientações e Interpretações do Comitê CPC_26(R1)_rev 23
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 6 |
+| DEFINIÇÕES | 7 – 8A |
+| DEMONSTRAÇÕES CONTÁBEIS | 9 – 46 |
+| Finalidade das demonstrações contábeis | 9 |
+| Conjunto completo de demonstrações contábeis | 10 – 14 |
+| Considerações gerais | 15 – 46 |
+| Apresentação apropriada e conformidade com as práticas contábeis brasileiras | 15 – 24 |
+| Continuidade | 25 – 26 |
+| Regime de competência | 27 – 28 |
+| Materialidade e agregação | 29 – 31 |
+| Compensação de valores | 32 – 35 |
+| Frequência de apresentação das demonstrações contábeis | 36 – 37 |
+| Informação comparativa | 38 – 44 |
+| Consistência de apresentação | 45 – 46 |
+| ESTRUTURA E CONTEÚDO | 47 – 138 |
+| Introdução | 47 – 48 |
+| Identificação das demonstrações contábeis | 49 – 53 |
+| Balanço patrimonial | 54 – 80A |
+| Informação a ser apresentada no balanço patrimonial | 54 – 59 |
+| Distinção entre circulante e não circulante | 60 – 65 |
+
+CPC_26(R1)_rev 23
+
+| Ativo circulante | 66 – 68 |
+| --- | --- |
+| Passivo circulante | 69 – 76 |
+| Informação a ser apresentada no balanço patrimonial ou em notas explicativas | 77 – 80A |
+| Demonstração do resultado e demonstração do resultado abrangente | 81 – 105 |
+| Informação a ser apresentada na demonstração do resultado e na demonstração do resultado abrangente | 82 – 87 |
+| Resultado líquido do período | 88 – 89 |
+| Outros resultados abrangentes do período | 90 – 96 |
+| Informação a ser apresentada na demonstração do resultado do período ou nas notas explicativas | 97 – 105 |
+| Demonstração das mutações do patrimônio líquido | 106 – 110 |
+| Informação a ser apresentada na demonstração das mutações do patrimônio líquido | 106 |
+| Informação a ser apresentada na demonstração das mutações do patrimônio líquido ou nas notas explicativas | 106A – 110 |
+| Demonstração dos fluxos de caixa | 111 |
+| Notas explicativas | 112 – 138 |
+| Estrutura | 112 – 116 |
+| Divulgação de políticas contábeis | 117 – 124 |
+| Fontes de incerteza nas estimativas | 125 – 133 |
+| Capital | 134 – 136 |
+| Instrumentos financeiros com opção de venda classificados no patrimônio líquido | 136A |
+| Outras divulgações | 137 – 138 |
+| Apêndice A – Exemplo |  |
+
+Objetivo 1. O objetivo deste Pronunciamento Técnico é definir a base para a apresentação das demonstrações contábeis, para assegurar a comparabilidade tanto com as demonstrações contábeis de períodos anteriores da mesma entidade quanto com as demonstrações contábeis de outras entidades. Nesse cenário, este Pronunciamento estabelece requisitos gerais para a apresentação das demonstrações contábeis, diretrizes para a sua estrutura e os requisitos mínimos para seu conteúdo. Alcance 2. Este Pronunciamento deve ser aplicado em todas as demonstrações contábeis elaboradas e apresentadas de acordo com os Pronunciamentos, Orientações e Interpretações do Comitê
+
+CPC_26(R1)_rev 23
 
 de Pronunciamentos Contábeis (CPC). 3.
 
@@ -812,211 +708,23 @@ a vigência desta Revisão será estabelecida pelos órgãos reguladores que a a
 
 por sua vez, de três componentes: o resultado líquido do período, os outros resultados abrangentes e o efeito de reclassificações dos outros resultados abrangentes para o resultado do período. Veja-se como isso está evidenciado no exemplo. Finalmente, o Pronunciamento exige que tanto o resultado líquido do período quanto os outros resultados abrangentes sejam evidenciados com relação a quanto pertence aos sócios da entidade controladora e quanto aos sócios não controladores nas controladas. No exemplo a seguir, esses valores ficam automaticamente divulgados. Obs: Lembrar que agora é vedada a apresentação da Demonstração do Resultado Abrangente apenas na Demonstração das Mutações do Patrimônio Líquido. Exemplo:
 
-Capital Reservas de Social Capital, Integralizado Opções Outorgadas e Ações em Tesouraria (1)
-
-Reservas de Lucros (2)
-
-Lucros ou Prejuízos Acumulados
-
-Outros Resultados Abrangentes (3)
-
-Patrimônio Líquido dos Sócios da Controladora
-
-Participação dos Não Controlador es no Pat. Liq. das Controladas
-
-Patrimônio Líquido Consolidado
-
-270.000
-
-1.650.000
-
-158.000
-
-1.808.000
-
-350.000
-
-32.000
-
-382.000
-
-Saldos Iniciais
-
-1.000.000
-
-80.000
-
-300.000
-
-Aumento de Capital
-
-500.000
-
--50.000
-
--100.000
-
-Gastos com Emissão de Ações
-
--7.000
-
--7.000
-
--7.000
-
-Opções Outorgadas Reconhecidas
-
-30.000
-
-30.000
-
-30.000
-
-Ações em Tesouraria Adquiridas
-
--20.000
-
--20.000
-
--20.000
-
-Ações em Tesouraria Vendidas
-
-60.000
-
-60.000
-
-60.000
-
-Dividendos
-
--162.000
-
-Transações de Capital com os Sócios Lucro Líquido do Período
-
-250.000
-
--162.000
-
--13.200
-
--175.200
-
-251.000
-
-18.800
-
-269.800
-
-250.000
-
-22.000
-
-272.000
-
-Ajustes Instrumentos Financeiros
-
--60.000
-
--60.000
-
--60.000
-
-Tributos s/ Ajustes Instrumentos Financeiros
-
-20.000
-
-20.000
-
-20.000
-
-Equiv. Patrim. s/ Ganhos Abrang. de Coligadas
-
-24.000
-
-24.000
-
-Ajustes de Conversão do Período
-
-260.000
-
-260.000
-
-260.000
-
-Tributos s/ Ajustes de Conversão do Período
-
--90.000
-
--90.000
-
--90.000
-
-Outros Resultados Abrangentes
-
-154.000
-
-Reclassific. p/ Resultado – Aj. Instrum. Financ.
-
-10.600
-
-Resultado Abrangente Total Constituição de Reservas
-
-6.000
-
-10.600 414.600
-
-140.000
-
-6.000
-
-30.000
-
-160.000 10.600
-
-28.000
-
-442.600
-
--140.000
+|  | Capital Social Integralizado | Reservas de Capital, Opções Outorgadas e Ações em Tesouraria (1) | Reservas de Lucros (2) | Lucros ou Prejuízos Acumulados | Outros Resultados Abrangentes (3) | Patrimônio Líquido dos Sócios da Controladora | Participação dos Não Controlador es no Pat. Liq. das Controladas | Patrimônio Líquido Consolidado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Saldos Iniciais | 1.000.000 | 80.000 | 300.000 | 0 | 270.000 | 1.650.000 | 158.000 | 1.808.000 |
+| Aumento de Capital 500.000 Gastos com Emissão de Ações Opções Outorgadas Reconhecidas Ações em Tesouraria Adquiridas Ações em Tesouraria Vendidas Dividendos Transações de Capital com os Sócios Lucro Líquido do Período Ajustes Instrumentos Financeiros Tributos s/ Ajustes Instrumentos Financeiros Equiv. Patrim. s/ Ganhos Abrang. de Coligadas Ajustes de Conversão do Período Tributos s/ Ajustes de Conversão do Período Outros Resultados Abrangentes Reclassific. p/ Resultado – Aj. Instrum. Financ. Resultado Abrangente Total Constituição de Reservas |  | -50.000 -7.000 30.000 -20.000 60.000 | -100.000 140.000 | -162.000 250.000 -140.000 | -60.000 20.000 24.000 260.000 -90.000 10.600 | 350.000 -7.000 30.000 -20.000 60.000 -162.000 | 32.000 -13.200 | 382.000 -7.000 30.000 -20.000 60.000 -175.200 |
+|  |  |  |  |  |  | 251.000 | 18.800 | 269.800 |
+|  |  |  |  |  |  | 250.000 -60.000 20.000 24.000 260.000 -90.000 154.000 10.600 | 22.000 6.000 6.000 | 272.000 -60.000 20.000 30.000 260.000 -90.000 160.000 10.600 |
+|  |  |  |  |  |  | 414.600 | 28.000 | 442.600 |
 
 CPC_26(R1)_rev 23
 
-Realização da Reserva Reavaliação Tributos sobre a Realização da Reserva de Reavaliação Saldos Finais
+| Realização da Reserva Reavaliação Tributos sobre a Realização da Reserva de Reavaliação |  |  |  | 78.800 -26.800 | -78.800 26.800 |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Saldos Finais | 1.500.000 | 93.000 | 340.000 | 0 | 382.600 | 2.315.600 | 204.800 | 2.520.400 |
 
-1.500.000
+Observações: a) O patrimônio líquido consolidado (última coluna) evoluiu de $ 1.808.000 para $ 2.520.400 em função de apenas dois conjuntos de fatores: as transações de capital com os sócios ($ 269.800) e o resultado abrangente ($ 442.600). E o resultado abrangente é formado de três componentes: resultado líquido do período ($ 272.000), outros resultados abrangentes ($ 160.000) e mais o efeito de reclassificação ($ 10.600). É interessante notar que as reclassificações para o resultado do período não alteram, na verdade, o patrimônio líquido total da entidade, mas, por aumentarem ou diminuírem o resultado líquido, precisam ter a contrapartida evidenciada. No exemplo dado, há a transferência de $ 10.600 de prejuízo que constava como outros resultados abrangentes para o resultado do período. Imediatamente antes da transferência, o resultado líquido era de $ 260.600 que, diminuído do prejuízo de $ 10.600 agora reconhecido no resultado, passou a $ 250.000; e o saldo dos outros resultados abrangentes, que estava em $ 404.000, passou para $ 414.600. Assim, a transferência do prejuízo de $ 10.600 dos outros resultados abrangentes para o resultado do período não muda, efetivamente, o total do patrimônio líquido, mas como o resultado líquido é mostrado pelo valor diminuído dessa importância, é necessário recolocá-la na mutação do patrimônio líquido. b) Na demonstração do resultado do período, a última linha será mostrada por $ 272.000, porque, a partir desse Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, o lucro líquido consolidado do período é o global, incluindo a parte pertencente aos não controladores no resultado das controladas, mas é obrigatória a evidenciação de ambos os valores: o pertencente aos sócios da controladora e o pertencente aos que são sócios apenas nas controladas, como se vê na mutação acima ($ 250.000 e $ 22.000, respectivamente nas antepenúltima e penúltima colunas). c) O Pronunciamento exige a mesma evidenciação quanto ao resultado abrangente total, o que está evidenciado também no exemplo acima: $ 414.600 é a parte dos sócios da controladora e $ 28.000 a parte dos sócios não controladores nas controladas, totalizando $ 442.600 para o período. d) As mutações que aparecem após o resultado abrangente total correspondem a mutações internas do patrimônio líquido, que não alteram, efetivamente, seu total. Poderia inclusive esse conjunto ser intitulado “mutações internas do patrimônio líquido” ou semelhante, ou ficar sem título como está no próprio exemplo. e) Os saldos das contas que compõem a segunda, a terceira e a quinta colunas devem ser evidenciados em quadro à parte ou em nota adicional; no caso de nota, pode ser assim divulgada: “(1) Saldos finais (iniciais): Reserva Excedente de Capital, $ 80.000; Gastos com Emissão de Ações, ($ 7.000); Reserva de Subvenção de Investimentos, $ 10.000; Ações em Tesouraria, ($ 50.000) e Opções Outorgadas Reconhecidas, $ 60.000. Total, $ 93.000. (2) Saldos finais: Reserva Legal, $ 88.000; Reserva de Incentivos Fiscais, $ 52.000 e Reserva de
 
-93.000
-
-340.000
-
-78.800
-
--78.800
-
--26.800
-
-26.800
-
-382.600
-
-2.315.600
-
-204.800
-
-2.520.400
-
-Observações:
-
-a) O patrimônio líquido consolidado (última coluna) evoluiu de $ 1.808.000 para $ 2.520.400 em função de apenas dois conjuntos de fatores: as transações de capital com os sócios ($ 269.800) e o resultado abrangente ($ 442.600). E o resultado abrangente é formado de três componentes: resultado líquido do período ($ 272.000), outros resultados abrangentes ($ 160.000) e mais o efeito de reclassificação ($ 10.600). É interessante notar que as reclassificações para o resultado do período não alteram, na verdade, o patrimônio líquido total da entidade, mas, por aumentarem ou diminuírem o resultado líquido, precisam ter a contrapartida evidenciada. No exemplo dado, há a transferência de $ 10.600 de prejuízo que constava como outros resultados abrangentes para o resultado do período. Imediatamente antes da transferência, o resultado líquido era de $ 260.600 que, diminuído do prejuízo de $ 10.600 agora reconhecido no resultado, passou a $ 250.000; e o saldo dos outros resultados abrangentes, que estava em $ 404.000, passou para $ 414.600. Assim, a transferência do prejuízo de $ 10.600 dos outros resultados abrangentes para o resultado do período não muda, efetivamente, o total do patrimônio líquido, mas como o resultado líquido é mostrado pelo valor diminuído dessa importância, é necessário recolocá-la na mutação do patrimônio líquido.
-
-b) Na demonstração do resultado do período, a última linha será mostrada por $ 272.000, porque, a partir desse Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, o lucro líquido consolidado do período é o global, incluindo a parte pertencente aos não controladores no resultado das controladas, mas é obrigatória a evidenciação de ambos os valores: o pertencente aos sócios da controladora e o pertencente aos que são sócios apenas nas controladas, como se vê na mutação acima ($ 250.000 e $ 22.000, respectivamente nas antepenúltima e penúltima colunas).
-
-c) O Pronunciamento exige a mesma evidenciação quanto ao resultado abrangente total, o que está evidenciado também no exemplo acima: $ 414.600 é a parte dos sócios da controladora e $ 28.000 a parte dos sócios não controladores nas controladas, totalizando $ 442.600 para o período.
-
-d) As mutações que aparecem após o resultado abrangente total correspondem a mutações internas do patrimônio líquido, que não alteram, efetivamente, seu total. Poderia inclusive esse conjunto ser intitulado “mutações internas do patrimônio líquido” ou semelhante, ou ficar sem título como está no próprio exemplo.
-
-e) Os saldos das contas que compõem a segunda, a terceira e a quinta colunas devem ser evidenciados em quadro à parte ou em nota adicional; no caso de nota, pode ser assim divulgada: “(1) Saldos finais (iniciais): Reserva Excedente de Capital, $ 80.000; Gastos com Emissão de Ações, ($ 7.000); Reserva de Subvenção de Investimentos, $ 10.000; Ações em Tesouraria, ($ 50.000) e Opções Outorgadas Reconhecidas, $ 60.000. Total, $ 93.000. (2) Saldos finais: Reserva Legal, $ 88.000; Reserva de Incentivos Fiscais, $ 52.000 e Reserva de CPC_26(R1)_rev 23
+CPC_26(R1)_rev 23
 
 Retenção de Lucros (art. 196 da Lei 6.404/76), $ 200.000. Total, $ 340.000. (3) Saldos finais: Reservas de Reavaliação, $ 234.600; Ajustes de Avaliação Patrimonial, $ 68.000 e Ajustes de Conversão Acumulados, ($ 80.000). Total, $ 382.600.”
 

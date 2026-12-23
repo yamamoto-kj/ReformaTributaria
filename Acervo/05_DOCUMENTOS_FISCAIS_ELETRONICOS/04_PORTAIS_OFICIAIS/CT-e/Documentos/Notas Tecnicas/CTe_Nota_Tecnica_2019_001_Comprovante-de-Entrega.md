@@ -1,11 +1,11 @@
 # CTe_Nota_Tecnica_2019_001_Comprovante-de-Entrega
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2019_001_Comprovante-de-Entrega.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2019_001_Comprovante-de-Entrega.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2019.001
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2019.001
 
 Comprovante de Entrega Eletrônico
 
@@ -55,9 +55,9 @@ Projeto Conhecimento de Transporte Eletrônico NT 2019.001
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -100,7 +100,7 @@ Para o CT-e criam-se os seguintes eventos:
 
 Função: Evento para indicar a efetivação da entrega da carga pelo transportador.
 
-Autor do Evento: O autor do evento é o emissor do CT-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CT-e.  Modelo: CT-e de Transporte de Cargas (modelo 57)  Código do Tipo de Evento: 110180 (Este evento exige CT-e autorizado)  Schema XML: evCECTe_v9.99.xsd
+Autor do Evento: O autor do evento é o emissor do CT-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CT-e. Modelo: CT-e de Transporte de Cargas (modelo 57) Código do Tipo de Evento: 110180 (Este evento exige CT-e autorizado) Schema XML: evCECTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ Projeto Conhecimento de Transporte Eletrônico NT 2019.001
 
 tablet, celular) IP09 hashEntrega E IP01 C 1-1 28 Hash (SHA1) no formato Base64 resultante da concatenação: Chave de acesso do CT-e + Base64 da imagem capturada da entrega (Exemplo: imagem capturada da assinatura eletrônica, digital do recebedor, foto, etc) Nota 1: A critério do autor deste evento, este
 
-campo pode ser utilizado como índice para acesso as informações do Comprovante de entrega. Nota 2: A SEFAZ não tem nenhum controle sobre a informação deste campo.  Observação: 28 caracteres são representados no schema como 20 bytes do tipo base64Binary IP10 dhHashEntrega E IP01 D 1-1 - Data e hora da geração do hash da entrega Formato = AAAA-MM-DDTHH:MM:SS TZD IP11 infEntrega G IP01 - 0- 2000 - Grupo de informações das entregas. Informar apenas para CT-e com tipo de serviço Normal IP12 chNFe E IP11 C 1-1 44 Chave de acesso da NF-e que está sendo entregue
+campo pode ser utilizado como índice para acesso as informações do Comprovante de entrega. Nota 2: A SEFAZ não tem nenhum controle sobre a informação deste campo. Observação: 28 caracteres são representados no schema como 20 bytes do tipo base64Binary IP10 dhHashEntrega E IP01 D 1-1 - Data e hora da geração do hash da entrega Formato = AAAA-MM-DDTHH:MM:SS TZD IP11 infEntrega G IP01 - 0- 2000 - Grupo de informações das entregas. Informar apenas para CT-e com tipo de serviço Normal IP12 chNFe E IP11 C 1-1 44 Chave de acesso da NF-e que está sendo entregue
 
 Validação das Regras Específicas do Evento
 
@@ -135,13 +135,13 @@ Validação das Regras Específicas do Evento
 | M04 Verificar se CT-e já está cancelado Obrig. 218 Rej. |  |  |  |  |
 | M05 Verificar se número do Protocolo informado difere do número do Protocolo do CT-e Obrig. 222 Rej. |  |  |  |  |
 | M06 Rejeitar se CT-e for do tipo Complemento de Valores ou Anulação de Débito Obrig. 869 Rej. |  |  |  |  |
-| M07 Rejeitar se a data/hora da entrega for inferior a data de emissão do CT-e ou superior a Obrig. 872 Rej. data/hora atual |  |  |  |  |
-| M08 Rejeitar se a data/hora do hash do comprovante da entrega for inferior a data de Obrig. 873 Rej. emissão do CT-e ou superior a data/hora atual |  |  |  |  |
-| M09 Se o CT-e não possuir indicador de CT-e globalizado informado: Obrig. 870 Rej. Rejeitar se existir outro evento de Comprovante de Entrega na situação autorizado (não possui cancelamento do comprovante de entrega) para este CT-e |  |  |  |  |
-| M10 Se CT-e for do tipo de serviço Normal e possuir preenchido o grupo infNFe: Obrig. 865 Rej. O grupo infEntrega deve ser informado |  |  |  |  |
-| M11 Se o CT-e for do tipo de serviço diferente de Normal Obrig. 871 Rej. O grupo infEntrega não deve ser informado |  |  |  |  |
-| M12 Se informada NF-e, para cada uma das NF-e relacionadas: Obrig. 860 Rej. - Validar chave de acesso da NF-e Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; 2005 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 55, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chNFe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX] |  |  |  |  |
-| M13 Se informada NF-e, para cada uma das NF-e relacionadas: Facult. 661 Rej. - Acessar BD CHAVES NFE (Chave: CNPJ/CPF Emit, Modelo, Série, Nro): - A NF-e deve existir Exceção: NF-e em contingência fica dispensada dessa validação (verificar tpEmis da chave de acesso da NF-e) Retornar a primeira chave de NF-e inexistente |  |  |  |  |
+| M07 Rejeitar se a data/hora da entrega for inferior a data de emissão do CT-e ou superior a data/hora atual Obrig. 872 Rej. |  |  |  |  |
+| M08 Rejeitar se a data/hora do hash do comprovante da entrega for inferior a data de emissão do CT-e ou superior a data/hora atual Obrig. 873 Rej. |  |  |  |  |
+| M09 Se o CT-e não possuir indicador de CT-e globalizado informado: Rejeitar se existir outro evento de Comprovante de Entrega na situação autorizado (não possui cancelamento do comprovante de entrega) para este CT-e Obrig. 870 Rej. |  |  |  |  |
+| M10 Se CT-e for do tipo de serviço Normal e possuir preenchido o grupo infNFe: O grupo infEntrega deve ser informado Obrig. 865 Rej. |  |  |  |  |
+| M11 Se o CT-e for do tipo de serviço diferente de Normal O grupo infEntrega não deve ser informado Obrig. 871 Rej. |  |  |  |  |
+| M12 Se informada NF-e, para cada uma das NF-e relacionadas: - Validar chave de acesso da NF-e Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; 2005 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 55, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chNFe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX] Obrig. 860 Rej. |  |  |  |  |
+| M13 Se informada NF-e, para cada uma das NF-e relacionadas: - Acessar BD CHAVES NFE (Chave: CNPJ/CPF Emit, Modelo, Série, Nro): - A NF-e deve existir Exceção: NF-e em contingência fica dispensada dessa validação (verificar tpEmis da chave de acesso da NF-e) Retornar a primeira chave de NF-e inexistente Facult. 661 Rej. |  |  |  |  |
 
 Página 6 / 9
 
@@ -170,7 +170,7 @@ M18 Se informada NF-e, para cada uma das NF-e relacionadas: A NF-e deve estar re
 
 Facult. 864 Rej.
 
-Final do Processamento  Se o evento de Comprovante de entrega do CT-e for homologado o status de retorno deverá ser
+Final do Processamento Se o evento de Comprovante de entrega do CT-e for homologado o status de retorno deverá ser
 
 cStat=135.
 
@@ -182,7 +182,7 @@ automática.
 
 Função: Evento para indicar o cancelamento de um evento da entrega da carga pelo transportador nas ocasiões onde ocorrer erro na geração do evento de entrega.
 
-Autor do Evento: O autor do evento é o emissor do CT-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CT-e.  Modelo: CT-e de Transporte de Cargas (modelo 57)  Código do Tipo de Evento: 110181 (Este evento exige CT-e autorizado)  Schema XML: evCancCECTe_v9.99.xsd
+Autor do Evento: O autor do evento é o emissor do CT-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CT-e. Modelo: CT-e de Transporte de Cargas (modelo 57) Código do Tipo de Evento: 110181 (Este evento exige CT-e autorizado) Schema XML: evCancCECTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -206,9 +206,9 @@ Validação das Regras Específicas do Evento
 | M01 Verificar se a UF da Chave de Acesso difere da UF do Web Service Obrig. 249 Rej. |  |  |  |  |
 | M02 Verificar se o nSeqEvento é maior que o valor permitido (1-99) Obrig. 636 Rej. |  |  |  |  |
 | M03 Verificar se número do Protocolo informado difere do número do Protocolo do CT-e Obrig. 222 Rej. |  |  |  |  |
-| M04 Verificar se número do Protocolo do evento de comprovante de entrega a ser cancelado Obrig. 866 Rej. existe para o CT-e e encontra-se na situação autorizado |  |  |  |  |
+| M04 Verificar se número do Protocolo do evento de comprovante de entrega a ser cancelado existe para o CT-e e encontra-se na situação autorizado Obrig. 866 Rej. |  |  |  |  |
 
-Final do Processamento  Se o evento de Cancelamento do Comprovante de entrega do CT-e for homologado o status de retorno
+Final do Processamento Se o evento de Cancelamento do Comprovante de entrega do CT-e for homologado o status de retorno
 
 deverá ser cStat=135.
 
@@ -228,7 +228,7 @@ Projeto Conhecimento de Transporte Eletrônico NT 2019.001
 | Validações das Regras Específicas |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| M18 Vedado o cancelamento se existir evento de Comprovante de entrega em situação autorizado para o CT-e Obrig. 862 Rej. Observação: Eventos de comprovante de entrega podem ser cancelados pelo emitente, portanto deve-se considerar apenas os autorizados |  |  |  |  |
+| M18 Vedado o cancelamento se existir evento de Comprovante de entrega em situação autorizado para o CT-e Observação: Eventos de comprovante de entrega podem ser cancelados pelo emitente, portanto deve-se considerar apenas os autorizados Obrig. 862 Rej. |  |  |  |  |
 
 5 Mensagens de Rejeição
 

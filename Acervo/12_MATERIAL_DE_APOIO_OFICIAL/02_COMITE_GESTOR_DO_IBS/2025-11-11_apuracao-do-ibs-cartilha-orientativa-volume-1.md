@@ -706,6 +706,16 @@ apuração assistida, sendo desconsiderado pelo sistema do Comitê Gestor do IBS
 O art. 51 da Lei Complementar nº 214/2025 estabelece que devem ser anulados, 
 proporcionalmente, os créditos vinculados a aquisições utilizadas em operações
 
+<!-- figura c6766ed46ef2 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Fluxo: Nota de débito "Transferência de Créditos para Cooperativas" – quem debita e quem credita
+>
+> - **Cooperado / Cooperativa Singular** (emitente; acima do desenho: "Débito na apuração") → **Cooperativa** (destinatária; acima do desenho: "Crédito na apuração").
+>
+> A seta é a nota fiscal de débito. Sob o desenho do emitente há duas linhas de legenda, "Cooperado" e "Cooperativa Singular"; o texto da página só fala do associado (cooperado).
+
 <!-- página 16 -->
 Página 16 
  
@@ -741,6 +751,17 @@ Não Processadas na Apuração”, de forma a garantir que o saldo final do per�
 corretamente o total de débitos devidos. 
  
 A emissão dessa nota fiscal deverá observar as seguintes orientações técnicas:
+
+<!-- figura 18b8ad54681a -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Fluxo: estorno sugerido pela apuração assistida
+>
+> 1. Contribuinte do regime regular (emitente e destinatário da nota) → Apuração assistida: a apuração assistida sugere o valor para estornar.
+> 2. Apuração assistida → XML: débito na apuração.
+>
+> Observação: "Valor conhecido apenas após a conclusão do período de apuração".
 
 <!-- página 17 -->
 Página 17 
@@ -778,6 +799,15 @@ pelo adquirente, correspondentes a fornecimentos realizados, com o objetivo de
 complementar a base de cálculo do IBS. A nota fiscal de débito desse tipo deverá ser 
 emitida no momento do recebimento desses valores, e os respectivos débitos de IBS 
 serão incluídos no período de apuração do recebimento.
+
+<!-- figura fd6cedd55af6 -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Fluxo: nota de débito quando faltam notas de fornecimento
+>
+> - Contribuinte do regime regular (emitente e destinatário da nota) → XML: emite nota de débito (débito na apuração).
+> - Apuração assistida (faltando notas de fornecimento) → XML (a mesma nota de débito).
 
 <!-- página 18 -->
 Página 18 
@@ -817,6 +847,17 @@ deverá emitir nota fiscal de débito do tipo “06 – Pagamento Antecipado”,
 dos tributos devidos sobre o valor recebido, nos termos do art. 10, § 4º, inciso I, da Lei 
 Complementar nº 214/2025.
 
+<!-- figura bd3469a25354 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Fluxo: Transferência de crédito na sucessão – uma nota de débito para cada sucessora
+>
+> A empresa **A** (sucedida) emite duas notas, uma para cada empresa sucessora:
+>
+> - A → B: Nota de débito para B
+> - A → C: Nota de débito para C
+
 <!-- página 19 -->
 Página 19 
  
@@ -850,6 +891,28 @@ Complementar nº214/2025, os créditos de IBS apropriados relativos a esses bens
 como os créditos vinculados a serviços a eles relacionados, deverão ser estornados da 
 apuração mediante a emissão de nota fiscal de débito do tipo “07 – Perda em Estoque”, 
 observadas as regras operacionais aplicáveis.
+
+<!-- figura 17ba30a4da28 -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Exemplo: antecipações em nota de débito por mês
+>
+> | Janeiro (nota de débito) | Fevereiro (nota de débito) |
+> |---|---|
+> | Antecipação Nota 1: R$ 20,00 pagos | Antecipação Nota 2: R$ 30,00 em aberto |
+> | (boleto de cobrança) | (boleto de cobrança) |
+
+<!-- figura 2968a0a5f637 -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Slide: perda de estoque, ICMS x IBS
+>
+> Desenho de estoque com caixa quebrada. Ao lado:
+>
+> - **ICMS:** Nota com CFOP 5927 ou não emite nota.
+> - **IBS nota de retorno:** Nota de débito.
 
 <!-- página 20 -->
 Página 20 
@@ -914,6 +977,17 @@ Entretanto, considerando que a legislação do ICMS adota o conceito de circula�
 mercadoria como fato gerador, a nota fiscal original não poderá ser cancelada, uma vez 
 que houve o efetivo transporte do bem.
 
+<!-- figura 9e168dcd5329 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Slide: momento do fato gerador (FG) no ICMS e no IBS
+>
+> "Momento do FG para o ICMS e para o IBS não estão sincronizados".
+>
+> - **FG para o ICMS:** circulação da mercadoria (desenho de loja e caminhão).
+> - **FG para o IBS:** fornecimento (entrega) (desenho de entregador e cliente).
+
 <!-- página 22 -->
 Página 22 
  
@@ -949,6 +1023,14 @@ na legislação do ICMS, os ajustes dessa natureza deverão observar as regras p
 legislação específica de cada unidade federada. 
  
 3.4 - Transferência de crédito na sucessão
+
+<!-- figura 7b0fbb858a2b -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Exemplo: nota normal com valor errado
+>
+> Fábrica → loja: "Nota normal" (XML) com valor 10. Destaque: "O correto é 8!!!".
 
 <!-- página 23 -->
 Página 23 
@@ -1032,6 +1114,22 @@ O evento é exclusivo para bens materiais em trânsito na modalidade FOB e não 
 utilizado para estorno de crédito relativo à perda, perecimento, roubo ou furto de bens 
 móveis materiais constantes em estoque, hipótese em que se aplica o disposto no item 
 2.7 desta Cartilha.
+
+<!-- figura 10962012c8fd -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Diagrama: transferência de crédito na sucessão (várias sucessoras)
+>
+> Três notas de crédito, uma por empresa sucessora, cada uma com três eventos ligados. As três notas convergem para "Débito na apuração da empresa sucedida".
+>
+> | Nota | Evento 1 (Manifestação sobre Pedido de Transferência de Crédito) | Evento 2 (Manifestação sobre Pedido de Transferência de Crédito) | Evento 3 (Manifestação do fisco sobre Pedido de Transferência de Crédito) |
+> |---|---|---|---|
+> | Nota de Crédito emitida por empresa sucessora A | Emitido pela sucessora B | Emitido pela sucessora (sem letra na figura) | Emitido pelo fisco |
+> | Nota de Crédito emitida por empresa sucessora B | Emitido pela sucessora A | Emitido pela sucessora C | Emitido pelo fisco |
+> | Nota de Crédito emitida por empresa sucessora C | Emitido pela sucessora A | Emitido pela sucessora B | Emitido pelo fisco |
+>
+> Texto de rodapé: "Crédito somente é apropriado na apuração das sucessoras, com o respectivo débito na apuração da sucedida, quando, cumulativamente, todos os eventos necessários estiverem autorizados, e até o limite do saldo credor existente".
 
 <!-- página 26 -->
 Página 26 
@@ -1155,6 +1253,28 @@ apropriação do crédito relativo aos itens que se enquadrarem nas hipóteses d
 de que tratam os incisos I a III do § 3º do art. 57 da Lei Complementar nº214/2025, através 
 da emissão desse evento.
 
+<!-- figura 5c31c29db4ad -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Diagrama: crédito sobre combustíveis
+>
+> Combustíveis:
+>
+> - Sem crédito (monofasia) → Refinarias, distribuidoras e postos de gasolina.
+> - Crédito automático → Outros setores.
+
+<!-- figura 15c994d29c80 -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Diagrama: crédito sobre bens do art. 57
+>
+> Bens do art. 57:
+>
+> - Sem crédito → Outros.
+> - Crédito automático → Contribuintes que fazem saída subsequente.
+
 <!-- página 29 -->
 Página 29 
  
@@ -1174,6 +1294,15 @@ anuência das demais sucessoras quanto ao valor do crédito solicitado na nota f
 crédito do tipo 05=Transferência de crédito na sucessão. A anuência será formalizada 
 através do evento “Manifestação sobre Pedido de Transferência de Crédito de IBS em 
 Operações de Sucessão”, apontando para a respectiva nota fiscal de crédito.
+
+<!-- figura 335a17ff3a45 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Fluxo: evento de apropriação de crédito que depende da atividade do adquirente
+>
+> 1. NF emitida por contribuinte → Adquirente.
+> 2. NF emitida por contribuinte → Evento "Apropriação de crédito de bens e serviços que dependem de atividade do adquirente" (emitido pelo adquirente).
 
 <!-- página 30 -->
 Página 30 
@@ -1195,6 +1324,22 @@ anuência será formalizada através do evento “Manifestação do Fisco sobre 
 Transferência de Crédito de IBS em Operações de Sucessão”, apontando para a respectiva 
 nota fiscal de crédito.
 
+<!-- figura f644463a667d -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Diagrama: transferência de crédito na sucessão (várias sucessoras)
+>
+> Três notas de crédito, uma por empresa sucessora, cada uma com três eventos ligados. As três notas convergem para "Débito na apuração da empresa sucedida".
+>
+> | Nota | Evento 1 (Manifestação sobre Pedido de Transferência de Crédito) | Evento 2 (Manifestação sobre Pedido de Transferência de Crédito) | Evento 3 (Manifestação do fisco sobre Pedido de Transferência de Crédito) |
+> |---|---|---|---|
+> | Nota de Crédito emitida por empresa sucessora A | Emitido pela sucessora B | Emitido pela sucessora (sem letra na figura) | Emitido pelo fisco |
+> | Nota de Crédito emitida por empresa sucessora B | Emitido pela sucessora A | Emitido pela sucessora C | Emitido pelo fisco |
+> | Nota de Crédito emitida por empresa sucessora C | Emitido pela sucessora A | Emitido pela sucessora B | Emitido pelo fisco |
+>
+> Texto de rodapé: "Crédito somente é apropriado na apuração das sucessoras, com o respectivo débito na apuração da sucedida, quando, cumulativamente, todos os eventos necessários estiverem autorizados, e até o limite do saldo credor existente".
+
 <!-- página 31 -->
 Página 31 
  
@@ -1215,6 +1360,22 @@ importado, e indicando o valor do IBS suspenso e não convertido em isenção.
   
 Esse valor gerará um débito na apuração assistida do emitente do evento que, quando 
 extinto, gerará direito a crédito, quando for o caso.
+
+<!-- figura 832cedd08096 -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Diagrama: transferência de crédito na sucessão (várias sucessoras)
+>
+> Três notas de crédito, uma por empresa sucessora, cada uma com três eventos ligados. As três notas convergem para "Débito na apuração da empresa sucedida".
+>
+> | Nota | Evento 1 (Manifestação sobre Pedido de Transferência de Crédito) | Evento 2 (Manifestação sobre Pedido de Transferência de Crédito) | Evento 3 (Manifestação do fisco sobre Pedido de Transferência de Crédito) |
+> |---|---|---|---|
+> | Nota de Crédito emitida por empresa sucessora A | Emitido pela sucessora B | Emitido pela sucessora (sem letra na figura) | Emitido pelo fisco |
+> | Nota de Crédito emitida por empresa sucessora B | Emitido pela sucessora A | Emitido pela sucessora C | Emitido pelo fisco |
+> | Nota de Crédito emitida por empresa sucessora C | Emitido pela sucessora A | Emitido pela sucessora B | Emitido pelo fisco |
+>
+> Texto de rodapé: "Crédito somente é apropriado na apuração das sucessoras, com o respectivo débito na apuração da sucedida, quando, cumulativamente, todos os eventos necessários estiverem autorizados, e até o limite do saldo credor existente".
 
 <!-- página 32 -->
 Página 32 
@@ -2190,6 +2351,19 @@ Preenchimento do XML:
 <CST>000</CST> 
 <cClassTrib>000001</cClassTrib> 
 <gIBSCBS>
+
+<!-- figura 500c9a15aff9 -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Fórmula: cálculo por dentro e aplicação de alíquotas
+>
+> ```
+> 1500 / (1 + 14%) = 1315,79
+> 1315,79 * 14% = 184,21
+> 1315,79 * 10% = 131,58
+> 1315,79 * 4%  = 52,63
+> ```
 
 <!-- página 45 -->
 Página 45 

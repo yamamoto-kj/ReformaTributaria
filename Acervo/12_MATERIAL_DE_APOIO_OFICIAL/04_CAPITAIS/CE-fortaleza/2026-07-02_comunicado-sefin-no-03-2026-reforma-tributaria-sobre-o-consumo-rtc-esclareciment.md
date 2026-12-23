@@ -73,3 +73,15 @@ Secretaria Municipal das Finanças – SEFIN
 Coordenadoria da Administração Tributária – CATRI 
 Célula de Gestão do ISSQN – CGISS 
 Fortaleza, 02 de julho de 2026
+
+<!-- figura e52c7359c762 -->
+
+> **[Figura, página 1, descrita em texto a partir da imagem]**
+>
+> Texto: DANFSe, item 2.2.3 Espessura das Linhas e Sombreamento
+>
+> 2.2.3 Espessura das Linhas e Sombreamento
+>
+> As linhas divisórias dos blocos de conteúdo do DANFSe deverão ter 0,5 (meio) ponto de espessura. Além disso, página deverá ter borda de 1 (um) ponto de espessura.
+>
+> O cabeçalho, os títulos de cada bloco de campos e os campos “Emitente da NFS-e” e “Valor Líquido da NFS-e + IBS/CBS” devem ter sombreamento (fundo) na cor cinza claro (5% de densidade), para contraste, mantendo-se o fundo branco (0% de densidade) para os demais campos/dados. (parágrafo realçado em amarelo)

@@ -254,14 +254,14 @@ Em 01_LEIS_COMPLEMENTARES, a LC 123/2006 compilada e a LC 238/2026; em 02_RESOLU
 | normas.leg.br | 2 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-10-21;238) |
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=21&data=14/06/2019&captchafield=firstAccess) |
 
-### 08_TRIBUTOS_FEDERAIS (338 arquivos)
+### 08_TRIBUTOS_FEDERAIS (355 arquivos)
 
 IR e CSLL, PIS/Cofins, IPI, IOF, contribuições previdenciárias e a terceiros, ITR, CIDEs e taxas, aduaneiro (com atos da Receita, da Secex e da Gecex), contabilidade e obrigações acessórias (Normas Brasileiras de Contabilidade do CFC, atos do SPED e manuais e leiautes da ECD, ECF, EFD, EFD-Reinf, eSocial e DCTFWeb), regimes especiais
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
 | www1.cfc.org.br | 115 | [link](https://www1.cfc.org.br/sisweb/SRE/docs/CTG2002.pdf) |
-| normasinternet2.receita.fazenda.gov.br | 93 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133782/visao/original) |
+| normasinternet2.receita.fazenda.gov.br | 110 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133782/visao/original) |
 | normas.leg.br | 77 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:1995-06-20;9065) |
 | www.in.gov.br | 26 | [link](https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.350-de-16-de-novembro-de-2026-744958349) |
 | sped.rfb.gov.br | 9 | [link](http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%c3%a3o%202.1.2.1.pdf) |
@@ -290,7 +290,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1435 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1438 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -306,7 +306,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | sapl.joaopessoa.pb.leg.br | 24 | [link](https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2026/22731/lc_179_-_23.04.26_-_altera__lc_53_codigo_tributario_-_disponto_sobre_transacoes.pdf) |
 | legislacao.sefin.ro.gov.br | 23 | [link](https://legislacao.sefin.ro.gov.br/documentos/2893) |
 | sistemas.vitoria.es.gov.br | 21 | [link](https://sistemas.vitoria.es.gov.br/atosnormativos/arquivos/agrupadas/1/D13314.PDF) |
-| legislacao.fazenda.sp.gov.br | 14 | [link](https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx) |
+| legislacao.fazenda.sp.gov.br | 15 | [link](https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx) |
 | legisladocexterno.curitiba.pr.gov.br | 14 | [link](https://legisladocexterno.curitiba.pr.gov.br/DownloadAnexo.ashx?id=67766&tipo=pdf) |
 | mbusca.sefaz.ba.gov.br | 11 | [link](http://mbusca.sefaz.ba.gov.br/DITRI/leis/leis_estaduais/legest_1996_7014_icmscomnotas.pdf) |
 | www.sefaz.pe.gov.br | 12 | [link](https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/44650/Para%20Download/Lei10849_92.pdf) |
@@ -363,7 +363,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | sefaz.es.gov.br | 1 | [link](https://sefaz.es.gov.br/Media/GETRI/Informativo%20GETRI%20-%20014.pdf) |
 | www3.al.es.gov.br | 2 | [link](https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEC11552026.html) |
 | diariooficial.vitoria.es.gov.br | 1 | [link](https://diariooficial.vitoria.es.gov.br/ExibirArquivo.aspx?qs=nnmrXIDe5L4hR81FZwDXlD95Q%2FWHOCtXgeCw%2FnRIrFMxQA7S5mwuf0RM3mOCPGtiwqKwtsQd8WTWmli6Dukj2VKFMBBYZObELOM959GHZtPcJTCPzaSmA2cOKZZJNSMI) |
-| sefazlegis.sefaz.ce.gov.br | 1 | [link](https://sefazlegis.sefaz.ce.gov.br/api/openFile?id=aeff1beb-4ed8-4838-a490-d42366231da6) |
+| sefazlegis.sefaz.ce.gov.br | 3 | [link](https://sefazlegis.sefaz.ce.gov.br/api/openFile?id=aeff1beb-4ed8-4838-a490-d42366231da6) |
 | ibs.sefin.fortaleza.ce.gov.br | 1 | [link](https://ibs.sefin.fortaleza.ce.gov.br/upload/conteudo/3695/flffzfhyt.jqp1381.pdf) |
 | legislacao.fazenda.rj.gov.br | 1 | [link](https://legislacao.fazenda.rj.gov.br/portaria-supcief-no-27-de-13-de-novembro-de-2026/) |
 | diariooficial.palmas.to.gov.br | 1 | [link](https://diariooficial.palmas.to.gov.br/media/diario/3948-11-5-2026-22-52-15.pdf) |
@@ -474,10 +474,18 @@ CARF: https://carf.economia.gov.br/ · Receita Federal: https://normasinternet2.
 
 O repositório guarda o `.md`. Os originais não são versionados, salvo os das pastas que os trazem ao lado do texto, como `05_DOCUMENTOS_FISCAIS_ELETRONICOS/04_PORTAIS_OFICIAIS`. O índice `Acervo/_ORIGINAIS.csv` mostra, para cada `.md`, o original, o endereço usado e o resultado.
 
+## Figuras, fórmulas e tabelas
+
+O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.130 figuras descritas; as 910 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
+
+As tabelas que a conversão antiga tinha desmanchado em linhas soltas foram refeitas a partir do PDF.
+
 ## Pendências conhecidas
 
-- 2190 de 2708 `.md` com URL têm original; faltam 518 (ver `status` no índice).
+- 2193 de 2711 `.md` com URL têm original; faltam 518 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF da IN RFB 2.356 (inclusive o Anexo X, a tabela de alíquotas de retenção) e da Portaria MF 3.709; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`). O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
+- Imagens e anexos ainda sem texto: 12 modelos do Espírito Santo e o anexo da IN RFB 2.345, que os sites não entregam mais; os 323 documentos do site de Mato Grosso, que não abre por programa; os pacotes de 2006 a 2008 e o manual da SVAN, que só têm o original. As ementas do CARF vêm de planilha, sem as figuras do acórdão.
+- Em seis documentos de Diário Oficial em duas colunas, o texto ficou o da conversão antiga, porque refeito ele saía fora de ordem. Nos dois códigos de Teresina, as tabelas refeitas estão no fim do documento. Em cerca de 40 páginas, de 21 documentos (normas do CFC, apresentações da SEFAZ do Ceará e o manual da DCTFWeb, entre outros), a tabela continua em linhas soltas.
 - Atos publicados só no DOU (Gecex, Secex, STN) não foram varridos em 22/12/2026.

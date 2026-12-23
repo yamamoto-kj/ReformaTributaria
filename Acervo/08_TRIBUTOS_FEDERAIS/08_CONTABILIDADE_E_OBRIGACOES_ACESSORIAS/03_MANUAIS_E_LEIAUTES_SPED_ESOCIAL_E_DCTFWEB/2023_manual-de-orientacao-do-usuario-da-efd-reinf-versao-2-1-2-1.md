@@ -82,83 +82,98 @@ b) Fomentar o compliance fiscal realizado pelos próprios sujeitos passivos; e
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-c) Aumentar a qualidade das informações referentes ao custeio da Seguridade Social e as relativas ao imposto de renda.
+c) Aumentar a qualidade das informações referentes ao custeio da Seguridade Social e as
 
-2.1. Sujeitos passivos despersonalizados Em regra, os sujeitos passivos que se enquadram entre os obrigados a enviar informações relativas à EFD-Reinf possuem personalidade jurídica, nos termos dos artigos 41 e 44 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil). Todavia, excepcionalmente, a legislação tributária pode admitir que um ente despersonalizado assuma a condição de sujeito passivo e nesse caso seja obrigado ao envio de informações relativas à EFD-Reinf. É o que ocorre, por exemplo, com os condomínios2 e os consórcios3, constituídos nos termos do disposto nos artigos 278 e 279 da Lei nº 6.404, de 15 de dezembro de 1976, quando contratam, em nome próprio, pessoas jurídicas e físicas, com ou sem vínculo empregatício.
+relativas ao imposto de renda.
 
-2.2. Enquadramento dos sujeitos passivos nos grupos dos obrigados à EFD-Reinf e respectivas datas de início da obrigatoriedade
+2.1. Sujeitos passivos despersonalizados
 
-a) sujeitos passivos, pessoas físicas ou jurídicas, que se encontravam ativos em janeiro de 2018 devem se enquadrar nos grupos de obrigados à EFD-Reinf, observando a data de início da obrigatoriedade, conforme quadro a seguir:
+Em regra, os sujeitos passivos que se enquadram entre os obrigados a enviar informações
 
-Grupo de obrigados
+relativas à EFD-Reinf possuem personalidade jurídica, nos termos dos artigos 41 e 44 da Lei nº
 
-Detalhamento
+10.406, de 10 de janeiro de 2002 (Código Civil). Todavia, excepcionalmente, a legislação
 
-Data de início da obrigatoriedade à EFD-Reinf
+tributária pode admitir que um ente despersonalizado assuma a condição de sujeito passivo e
 
-1º grupo
+nesse caso seja obrigado ao envio de informações relativas à EFD-Reinf. É o que ocorre, por
 
-Entidades integrantes do “Grupo 2 - Entidades Empresariais”, do anexo V da Instrução Normativa RFB nº 1.634, de 6 de maio de 2016, vigente à época, com faturamento no ano de 2016 acima de R$ 78.000.000,00 (setenta e oito milhões de reais).
+exemplo, com os condomínios2 e os consórcios3, constituídos nos termos do disposto nos
 
-A partir das 8 (oito) horas de 1º de maio de 2018, em relação aos fatos geradores ocorridos a partir dessa data
+artigos 278 e 279 da Lei nº 6.404, de 15 de dezembro de 1976, quando contratam, em nome
 
-O condomínio se equipara a empresa para fins de cumprimento de obrigações previdenciárias, conforme o inciso III, §4º do art. 3º da Instrução Normativa RFB nº 971, de 2009. 3 Os consórcios se equiparam a empresa para fins tributários nas situações previstas no §1º, do art. 1º, da Lei nº 12.402, de 02 de maio de 2011 e no inciso IX, do art. 9º, da Lei nº 12.546, de 14 de dezembro de 2011. 2
+próprio, pessoas jurídicas e físicas, com ou sem vínculo empregatício.
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Demais entidades integrantes do “Grupo 2 Entidades Empresariais” do Anexo V da Instrução Normativa RFB nº 1.634, de 2016, vigente à época, exceto as optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), instituído pelo art. 12 da Lei Complementar nº 123, de 14 de dezembro de 2006, desde que a condição de optante conste do Cadastro Nacional da Pessoa Jurídica (CNPJ) em 1º de julho de 2018, e as entidades empresariais pertencentes ao 1º grupo, referidos no inciso I.
+2.2. Enquadramento dos sujeitos passivos nos grupos dos obrigados à EFD-Reinf e
 
-A partir das 8 (oito) horas de 10 de janeiro de 2019, referentes aos fatos ocorridos a partir de 1º de janeiro de 2019
+respectivas datas de início da obrigatoriedade
 
-3º grupo
+a) sujeitos passivos, pessoas físicas ou jurídicas, que se encontravam ativos em janeiro
 
-Obrigados não pertencentes aos 1º, 2º e 4º grupos (desta tabela).
+de 2018 devem se enquadrar nos grupos de obrigados à EFD-Reinf, observando a data de
 
-Para as pessoas jurídicas, partir das 8 (oito) horas de 21 de maio de 2021, em relação aos fatos geradores ocorridos a partir de 1º de maio de 2021. Para as pessoas físicas, nas situações permitidas, a partir de 21 de julho de 2021, em relação aos fatos ocorridos a partir de 1º de julho de 2021.
+início da obrigatoriedade, conforme quadro a seguir:
 
-4º grupo
+| Grupo de obrigados | Detalhamento | Data de início da obrigatoriedade à EFD-Reinf |
+| --- | --- | --- |
+| 1º grupo | Entidades integrantes do “Grupo 2 - Entidades Empresariais”, do anexo V da Instrução Normativa RFB nº 1.634, de 6 de maio de 2016, vigente à época, com faturamento no ano de 2016 acima de R$ 78.000.000,00 (setenta e oito milhões de reais). | A partir das 8 (oito) horas de 1º de maio de 2018, em relação aos fatos geradores ocorridos a partir dessa data |
 
-Entes públicos, integrantes do “Grupo 1 Administração Pública” e as organizações internacionais e instituições, integrantes do “Grupo 5 - Organizações Internacionais e Outras Instituições Extraterritoriais”, ambos do Anexo V da Instrução Normativa RFB nº 1.634, de 2016, vigentes à época.
+2 O condomínio se equipara a empresa para fins de cumprimento de obrigações previdenciárias, conforme o inciso III, §4º do art. 3º da Instrução Normativa RFB nº 971, de 2009.
 
-A partir das 8 (oito) horas de 22 de agosto de 2022, em relação aos fatos geradores ocorridos a partir de 1º de agosto de 2022.
+| 3 Os consórcios se equiparam a empresa para fins tributários nas situações previstas no | §1º, do art. 1º, da Lei nº |  |
+| --- | --- | --- |
+| 12.402, de 02 de maio de 2011 e no inciso IX, do art. 9º, da Lei nº 12.546, de 14 de dezembro de 2011. |  |  |
 
-2º grupo
+7
 
-b) sujeitos passivos constituídos a partir de 02 de julho de 2018, o enquadramento nos grupos de obrigados à EFD-Reinf deve se dar conforme a seguir:
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Novos sujeitos passivos
+| 2º grupo | Demais entidades integrantes do “Grupo 2 - Entidades Empresariais” do Anexo V da Instrução Normativa RFB nº 1.634, de 2016, vigente à época, exceto as optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), instituído pelo art. 12 da Lei Complementar nº 123, de 14 de dezembro de 2006, desde que a condição de optante conste do Cadastro Nacional da Pessoa Jurídica (CNPJ) em 1º de julho de 2018, e as entidades empresariais pertencentes ao 1º grupo, referidos no inciso I. | A partir das 8 (oito) horas de 10 de janeiro de 2019, referentes aos fatos ocorridos a partir de 1º de janeiro de 2019 |
+| --- | --- | --- |
+| 3º grupo | Obrigados não pertencentes aos 1º, 2º e 4º grupos (desta tabela). | Para as pessoas jurídicas, partir das 8 (oito) horas de 21 de maio de 2021, em relação aos fatos geradores ocorridos a partir de 1º de maio de 2021. Para as pessoas físicas, nas situações permitidas, a partir de 21 de julho de 2021, em relação aos fatos ocorridos a partir de 1º de julho de 2021. |
+| 4º grupo | Entes públicos, integrantes do “Grupo 1 - Administração Pública” e as organizações internacionais e instituições, integrantes do “Grupo 5 - Organizações Internacionais e Outras Instituições Extraterritoriais”, ambos do Anexo V da Instrução Normativa RFB nº 1.634, de 2016, vigentes à época. | A partir das 8 (oito) horas de 22 de agosto de 2022, em relação aos fatos geradores ocorridos a partir de 1º de agosto de 2022. |
 
-Data de início da obrigatoriedade à EFD-Reinf
+b) sujeitos passivos constituídos a partir de 02 de julho de 2018, o enquadramento nos grupos
 
-Tributados pelo Lucro Real ou presumido, exceto ME e EPP
+de obrigados à EFD-Reinf deve se dar conforme a seguir:
 
-A partir das 8 (oito) horas de 10 de janeiro de 2019, referentes aos fatos ocorridos a partir de 1º de janeiro de 2019 ou a data da constituição da empresa, prevalecendo a que for maior.
+| Novos sujeitos passivos | Data de início da obrigatoriedade à EFD-Reinf |
+| --- | --- |
+| Tributados pelo Lucro Real ou presumido, exceto ME e EPP | A partir das 8 (oito) horas de 10 de janeiro de 2019, referentes aos fatos ocorridos a partir de 1º de janeiro de 2019 ou a data da constituição da empresa, prevalecendo a que for maior. |
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 ME e EPP não optantes pelo Simples Nacional
+8
 
-Mesma data do 2º grupo de obrigados (10 de janeiro de 2019) ou a data da constituição da empresa, prevalecendo a que for maior.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-ME e EPP optantes pelo Simples Nacional, MEI, entidades sem fins Mesma data do 3º grupo de obrigados (10 de maio de lucrativos, segurado especial, 2021) ou a data de constituição da empresa ou Produtor rural pessoa física entidade, prevalecendo a que for maior. PRPF, pessoa física equiparada a empresa Entes públicos, organizações internacionais e instituições extraterritoriais
+| ME e EPP não optantes pelo Simples Nacional | Mesma data do 2º grupo de obrigados (10 de janeiro de 2019) ou a data da constituição da empresa, prevalecendo a que for maior. |
+| --- | --- |
+| ME e EPP optantes pelo Simples Nacional, MEI, entidades sem fins lucrativos, segurado especial, Produtor rural pessoa física - PRPF, pessoa física equiparada a empresa | Mesma data do 3º grupo de obrigados (10 de maio de 2021) ou a data de constituição da empresa ou entidade, prevalecendo a que for maior. |
+| Entes públicos, organizações internacionais e instituições extraterritoriais | Mesma data do 4º grupo de obrigados (a partir das 8 (oito) horas de 22 de agosto de 2022, em relação aos fatos geradores ocorridos a partir de 1º de agosto de 2022) ou a data de criação do ente/entidade, prevalecendo a que for maior. |
 
-Mesma data do 4º grupo de obrigados (a partir das 8 (oito) horas de 22 de agosto de 2022, em relação aos fatos geradores ocorridos a partir de 1º de agosto de 2022) ou a data de criação do ente/entidade, prevalecendo a que for maior.
+c) sujeitos passivos que alteraram o seu regime de tributação a partir de 2 de julho de 2018,
 
-c) sujeitos passivos que alteraram o seu regime de tributação a partir de 2 de julho de 2018, devem permanecer nos grupos do regime de tributação que adotava em 1º de julho de 2018, conforme quadro abaixo: Regime de tributação até 01/07/2018
+devem permanecer nos grupos do regime de tributação que adotava em 1º de julho de 2018,
 
-Regime de tributação a partir de 02/07/2018
+conforme quadro abaixo:
 
-Grupo de obrigados à EFD-Reinf após a alteração do regime
+| Regime de tributação até 01/07/2018 | Regime de tributação a partir de 02/07/2018 |  | Grupo de obrigados à |  |
+| --- | --- | --- | --- | --- |
+|  |  |  | EFD-Reinf após a |  |
+|  |  |  | alteração do regime |  |
+| Lucro Real ou presumido (integrante do 1º ou 2º grupo) | Simples Nacional | 1º ou 2º grupo |  |  |
+| Simples Nacional (integrante 3º grupo) | Lucro real ou presumido | 3º grupo |  |  |
 
-Lucro Real ou presumido (integrante do 1º ou 2º grupo)
+3. Documentação técnica referente à EFD-Reinf
 
-Simples Nacional
+Integram a documentação técnica da EFD-Reinf, o Manual de Orientação do Usuário, o
 
-1º ou 2º grupo
+Manual de Orientação ao Desenvolvedor, seus leiautes e respectivos anexos (tabelas de domínio
 
-Simples Nacional (integrante 3º grupo)
+e tabelas de regras de validação), os quais se encontram disponíveis no portal do Sistema
 
-Lucro real ou presumido
+Público de Escrituração Digital – SPED, na rede mundial de computadores.
 
-3º grupo
-
-3. Documentação técnica referente à EFD-Reinf Integram a documentação técnica da EFD-Reinf, o Manual de Orientação do Usuário, o Manual de Orientação ao Desenvolvedor, seus leiautes e respectivos anexos (tabelas de domínio e tabelas de regras de validação), os quais se encontram disponíveis no portal do Sistema Público de Escrituração Digital – SPED, na rede mundial de computadores.
+9
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
@@ -182,49 +197,45 @@ e) à ocorrência de espetáculos desportivos dos quais participem ao menos, uma
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-f) às retenções na fonte relativas ao imposto de renda, Cofins, Pis/Pasep e CSLL (eventos da série R-4000).
+f) às retenções na fonte relativas ao imposto de renda, Cofins, Pis/Pasep e CSLL (eventos
 
-4.3. Tabelas de domínio No anexo I dos leiautes da EFD-Reinf, são apresentadas Tabelas da EFD-Reinf, que se constituem de tabelas de domínio com um conjunto de valores possíveis para determinados campos dos eventos periódicos que devem ser utilizados pelos contribuintes, quando expressamente determinado. Relação das tabelas da EFD-Reinf N°
+da série R-4000).
 
-Descrição
+4.3. Tabelas de domínio
 
-01
+No anexo I dos leiautes da EFD-Reinf, são apresentadas Tabelas da EFD-Reinf, que se constituem de tabelas de domínio com um conjunto de valores possíveis para determinados campos dos eventos periódicos que devem ser utilizados pelos contribuintes, quando expressamente determinado.
 
-Natureza de rendimentos
+|  | Relação das tabelas da EFD-Reinf |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | N° |  |  | Descrição |  |
+| 01 |  |  | Natureza de rendimentos |  |  |
+| 02 |  |  | Forma de tributação para rendimentos de beneficiários no exterior |  |  |
+| 03 |  |  | Informações sobre os beneficiários de rendimentos no exterior |  |  |
+| 06 |  |  | Classificação de serviços prestados mediante cessão de mão de obra/empreitada |  |  |
+| 07 |  |  | Países |  |  |
+| 08 |  |  | Classificação tributária |  |  |
+| 09 |  |  | Código de atividades, produtos e serviços sujeitos à CPRB |  |  |
+| 10 |  |  | Eventos da EFD-Reinf |  |  |
 
-02
+4.4. Prazo de envio dos eventos periódicos
 
-Forma de tributação para rendimentos de beneficiários no exterior
+O prazo de envio dos eventos da EFD-Reinf, salvo do evento R-3010, é o dia 15 do mês
 
-03
+seguinte4, antecipando-se o vencimento para o dia útil imediatamente anterior, em caso de não
 
-Informações sobre os beneficiários de rendimentos no exterior
+haver expediente bancário. Já para o evento R-3010, o prazo para o envio é de até 2 dias úteis
 
-06
+após a realização do evento.
 
-Classificação de serviços prestados mediante cessão de mão de obra/empreitada
+4.5. Conceito de movimento do período de apuração
 
-07
+Todas as informações prestadas através dos eventos periódicos em um determinado
 
-Países
+período de apuração são consideradas como um “movimento”, que pode conter um ou mais
 
-08
+eventos.
 
-Classificação tributária
-
-09
-
-Código de atividades, produtos e serviços sujeitos à CPRB
-
-10
-
-Eventos da EFD-Reinf
-
-4.4. Prazo de envio dos eventos periódicos O prazo de envio dos eventos da EFD-Reinf, salvo do evento R-3010, é o dia 15 do mês seguinte4, antecipando-se o vencimento para o dia útil imediatamente anterior, em caso de não haver expediente bancário. Já para o evento R-3010, o prazo para o envio é de até 2 dias úteis após a realização do evento.
-
-4.5. Conceito de movimento do período de apuração Todas as informações prestadas através dos eventos periódicos em um determinado período de apuração são consideradas como um “movimento”, que pode conter um ou mais eventos.
-
-Conforme prevê o art. 6º da Instrução Normativa RFB nº 2043, de 12 de agosto de 2021.
+4 Conforme prevê o art. 6º da Instrução Normativa RFB nº 2043, de 12 de agosto de 2021.
 
 11
 
@@ -246,165 +257,103 @@ Conforme art. 4º da Instrução Normativa RFB nº 2043, de 12 de agosto de 2021
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-5. Relação dos eventos e pré-requisitos Os eventos de tabelas e os eventos periódicos devem ser transmitidos por meio de arquivos elaborados conforme os leiautes estabelecidos para cada um. O quadro abaixo relaciona os eventos, sua obrigatoriedade e os pré-requisitos necessários ao seu envio.
+5. Relação dos eventos e pré-requisitos
 
-Quadro de pré-requisitos Evento
+Os eventos de tabelas e os eventos periódicos devem ser transmitidos por meio de
 
-Pré-requisito Obrigatoriedade do evento
+arquivos elaborados conforme os leiautes estabelecidos para cada um. O quadro abaixo
 
-Evento
+relaciona os eventos, sua obrigatoriedade e os pré-requisitos necessários ao seu envio.
 
-Obrigatoriedade do pré-requisito
+Quadro de pré-requisitos
 
-R-1000 Informações do contribuinte
-
-Não possui
-
-N/A
-
-R-1050 Tabela de entidades ligadas
-
-OC
-
-R-1000
-
-R-1070 Tabela de processos administrativos/judiciais
-
-OC
-
-R-1000
-
-Código Descrição
-
-R-2010
-
-Retenção de contribuição previdenciária – serviços tomados
-
-OC
-
-R-1000
-
-R-2020
-
-Retenção de contribuição previdenciária – serviços prestados
-
-OC
-
-R-1000
-
-R-2030 Recursos recebidos por associação desportiva
-
-OC
-
-R-1000
-
-R-2040 Recursos repassados para associação desportiva
-
-OC
-
-R-1000
-
-R-2050 Comercialização da produção
-
-OC
-
-R-1000
-
-R-2055 Aquisição de produção rural
-
-OC
-
-R-1000
-
-OC
-
-R-1000
-
-OC
-
-R-2099
-
-R-1000
-
-R-2060
-
-Contribuição previdenciária sobre a receita bruta CPRB
-
-R-2098 Reabertura dos eventos da série R-2000
-
-R-2010 R-2020 R-2099 Fechamento dos eventos da série R-2000
-
-R-2030 R-2040
-
-OC
-
-R-2050 R-2055 R-2060 R-3010 Receita de espetáculos desportivos
-
-OC
-
-R-1000
-
-R-4010 Pagamentos/créditos a beneficiário pessoa física
-
-OC
-
-R-1000
-
-R-4020 Pagamentos/créditos a beneficiário pessoa jurídica
-
-OC
-
-R-1000
-
-R-4040 Pagamentos/créditos a beneficiários não identificados
-
-OC
-
-R-1000
-
-R-4080 Retenção no recebimento
-
-OC
-
-R-1000
-
-R-4010 R-4099 Fechamento/reabertura dos eventos da série R-4000
-
-R-4020
-
-R-4040
+| Evento |  |  | Pré-requisito |  |
+| --- | --- | --- | --- | --- |
+|  |  | Obrigatoriedade |  | Obrigatoriedade |
+| Código | Descrição |  | Evento |  |
+|  |  | do evento |  | do pré-requisito |
+| R-1000 | Informações do contribuinte | O | Não possui | N/A |
+| R-1050 | Tabela de entidades ligadas | OC | R-1000 | O |
+| R-1070 | Tabela de processos administrativos/judiciais | OC | R-1000 | O |
+| R-2010 | Retenção de contribuição previdenciária – serviços tomados | OC | R-1000 | O |
+| R-2020 | Retenção de contribuição previdenciária – serviços prestados | OC | R-1000 | O |
+| R-2030 | Recursos recebidos por associação desportiva | OC | R-1000 | O |
+| R-2040 | Recursos repassados para associação desportiva | OC | R-1000 | O |
+| R-2050 | Comercialização da produção | OC | R-1000 | O |
+| R-2055 | Aquisição de produção rural | OC | R-1000 | O |
+| R-2060 | Contribuição previdenciária sobre a receita bruta - CPRB | OC | R-1000 | O |
+| R-2098 | Reabertura dos eventos da série R-2000 | OC | R-2099 | O |
+| R-2099 | Fechamento dos eventos da série R-2000 | O | R-1000 | O |
+|  |  |  | R-2010 | OC |
+|  |  |  | R-2020 |  |
+|  |  |  | R-2030 |  |
+|  |  |  | R-2040 |  |
+|  |  |  | R-2050 |  |
+|  |  |  | R-2055 |  |
+|  |  |  | R-2060 |  |
+| R-3010 | Receita de espetáculos desportivos | OC | R-1000 | O |
+| R-4010 | Pagamentos/créditos a beneficiário pessoa física | OC | R-1000 | O |
+| R-4020 | Pagamentos/créditos a beneficiário pessoa jurídica | OC | R-1000 | O |
+| R-4040 | Pagamentos/créditos a beneficiários não identificados | OC | R-1000 | O |
+| R-4080 | Retenção no recebimento | OC | R-1000 | O |
+| R-4099 | Fechamento/reabertura dos eventos da série R-4000 | O | R-4010 | O |
+|  |  |  | R-4020 |  |
+|  |  |  | R-4040 |  |
 
 14
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 R-4080 R-9000 Exclusão de eventos
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-OC
+|  |  |  | R-4080 |  |
+| --- | --- | --- | --- | --- |
+| R-9000 | Exclusão de eventos | OC | Periódicos | O |
+| R-9001 | Bases e tributos – contribuição previdenciária | O | R-2010 | OC |
+|  |  |  | R-2040 |  |
+|  |  |  | R-2050 |  |
+|  |  |  | R-2055 |  |
+|  |  |  | R-2060 |  |
+| R-9005 | Bases e tributos – retenções na fonte | O | R-4010 | OC |
+|  |  |  | R-4020 |  |
+|  |  |  | R-4040 |  |
+|  |  |  | R-4080 |  |
+| R-9011 | Consolidação de bases e tributos – contribuição previdenciária | O | R-2099 | O |
+| R-9015 | Consolidação das retenções na fonte | O | R-4099 | O |
 
-Periódicos
+Legenda: a ser aplicada nas colunas “Obrigatoriedade do evento” e “Obrigatoriedade do requisito”
 
-R-2010 R-2040 R-9001 Bases e tributos – contribuição previdenciária
+"O" = obrigatório; "N" = não deve ser informado; "OC" = obrigatório se existir informação para o evento; e “N/A” = não se aplica.
 
-R-2050
+6. Empresa “Baixada”
 
-OC
+As empresas baixadas, inclusive por incorporação ou fusão, poderão prestar informações
 
-R-2055 R-2060 R-4010 R-9005 Bases e tributos – retenções na fonte
+na EFD-Reinf até o mês/ano da baixa, inclusive.
 
-R-4020 R-4040
+Por exemplo: se a baixa da empresa ocorreu em 10/outubro/XX, ela poderá informar os
 
-OC
+eventos periódicos cujo período de apuração seja igual ou anterior ao mês de outubro/XX. A
 
-R-4080 Consolidação de bases e tributos – contribuição R-9011 previdenciária
+partir do período de apuração novembro/XX, como já se encontra baixada, nada poderá
 
-R-2099
+informar.
 
-R-9015 Consolidação das retenções na fonte
+Empresas baixadas ou inativas não precisam colocar data fim de validade em suas tabelas
 
-R-4099
+(R-1000, R-1050 e R-1070) enviadas ao ambiente nacional da EFD-Reinf, buscando um
 
-Legenda: a ser aplicada nas colunas “Obrigatoriedade do evento” e “Obrigatoriedade do requisito” "O" = obrigatório; "N" = não deve ser informado; "OC" = obrigatório se existir informação para o evento; e “N/A” = não se aplica.
+objetivo de “encerrar” a EFD-Reinf. Tabelas na EFD-Reinf com período de validade em aberto,
 
-6. Empresa “Baixada” As empresas baixadas, inclusive por incorporação ou fusão, poderão prestar informações na EFD-Reinf até o mês/ano da baixa, inclusive. Por exemplo: se a baixa da empresa ocorreu em 10/outubro/XX, ela poderá informar os eventos periódicos cujo período de apuração seja igual ou anterior ao mês de outubro/XX. A partir do período de apuração novembro/XX, como já se encontra baixada, nada poderá informar. Empresas baixadas ou inativas não precisam colocar data fim de validade em suas tabelas (R-1000, R-1050 e R-1070) enviadas ao ambiente nacional da EFD-Reinf, buscando um objetivo de “encerrar” a EFD-Reinf. Tabelas na EFD-Reinf com período de validade em aberto, não significam de forma alguma, que o contribuinte esteja obrigado a enviar algum tipo de evento periódico e também não significam que o contribuinte esteja omisso de enviar qualquer outra informação e também não significam que o contribuinte está com sua EFD-Reinf “aberta”. Portanto, colocar data fim de validade em suas tabelas só pelo motivo de baixa no CNPJ ou por inatividade é um procedimento desnecessário. 15
+não significam de forma alguma, que o contribuinte esteja obrigado a enviar algum tipo de
+
+evento periódico e também não significam que o contribuinte esteja omisso de enviar qualquer
+
+outra informação e também não significam que o contribuinte está com sua EFD-Reinf “aberta”.
+
+Portanto, colocar data fim de validade em suas tabelas só pelo motivo de baixa no CNPJ ou por
+
+inatividade é um procedimento desnecessário.
+
+15
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Caso haja necessidade de retificar eventos anteriores ao mês da baixa, o contribuinte poderá fazê-lo por meio de procuração digital da Receita Federal outorgada para procurador com certificado válido.
 
@@ -468,6 +417,26 @@ processos
 
 administrativos/judiciais”.
 
+<!-- figura 20f8edc0e144 -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Fluxo: sequência dos eventos da EFD-Reinf até a DCTFWeb
+>
+> 1. R-1000 → R-1050 e R-1000 → R-1070; os três (R-1050, R-1000, R-1070) levam ao conjunto de eventos abaixo.
+> 2. Eventos da série R-2000 e seus totalizadores:
+>    - R-2010 → R-9001
+>    - R-2020 → R-9001
+>    - R-2040 → R-9001
+>    - R-2050 → R-9001
+>    - R-2055 → R-9001
+>    - R-2060 → R-9001
+> 3. Esse grupo (série R-2000) → R-2099 → R-9011 → DCTFWeb. R-2099 ↔ R-2098 (seta dupla).
+> 4. R-2030 (sem totalizador ligado).
+> 5. R-3010 → R-9001 → DCTFWeb.
+> 6. R-4010 → R-9005; R-4020 → R-9005; R-4040 → R-9005; R-4080 → R-9005.
+> 7. Esse grupo (série R-4000) → R-4099 → R-9015 → DCTFWeb.
+
 OBS: Os eventos R-9001, R-9005, R-9011 e R-9015 são gerados pelo sistema EFD-Reinf a partir do envio dos eventos periódicos correspondentes, e retornados ao contribuinte. Foram 20
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 criados com o intuito de informar ao declarante o valor dos tributos apurados pelo sistema e alimentar a DCTFWeb.
@@ -520,47 +489,85 @@ c) centralizada e descentralizada. Na forma centralizada, a prestação das info
 
 25
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 corresponde a seu CNPJ base. Nesse caso, o município sendo o próprio Ente Federativo Responsável (EFR), não deve ser preenchido nenhum campo do grupo “Informações da Administração Pública relativas a Ente Federativo Responsável (EFR)”. Na forma descentralizada, cada unidade gestora envia o seu R-1000 e eventos pertinentes, portanto, cada UG deve ter sua própria raiz de CNPJ. Por exemplo, um Estado da Federação EE, possui diversas secretarias, como secretaria de segurança pública, secretaria da educação, entre outras. Cada uma dessas secretarias, na qualidade de unidade gestora, pode enviar o seu próprio R-1000 e eventos pertinentes, utilizando um CNPJ raiz (de 8 posições) próprio, preenchendo os campos referentes à identificação do contribuinte e do EFR do R-1000 conforme tabela a seguir:
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Campo
+| corresponde a seu CNPJ base. Nesse caso, o município sendo o próprio Ente Federativo |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Responsável (EFR), não deve ser preenchido nenhum campo do grupo “Informações da |  |  |  |  |  |
+| Administração Pública relativas a Ente Federativo Responsável (EFR)”. |  |  |  |  |  |
+| Na forma descentralizada, cada unidade gestora envia o seu R-1000 e eventos pertinentes, |  |  |  |  |  |
+| portanto, cada UG deve ter sua própria raiz de CNPJ. Por exemplo, um Estado da Federação |  |  |  |  |  |
+| EE, possui diversas secretarias, como secretaria de segurança pública, secretaria da educação, |  |  |  |  |  |
+| entre outras. Cada uma dessas secretarias, na qualidade de unidade gestora, pode enviar o seu |  |  |  |  |  |
+| próprio R-1000 e eventos pertinentes, utilizando um CNPJ raiz (de 8 posições) próprio, |  |  |  |  |  |
+| preenchendo os campos referentes à identificação do contribuinte e do EFR do R-1000 |  |  |  |  |  |
+| conforme tabela a seguir: |  |  |  |  |  |
+|  | Campo |  |  | O que fazer? |  |
+| {nrInsc} do grupo {ideContri} |  |  | Preencher com CNPJ raiz/base de oito posições |  |  |
+| {ideEFR} do grupo {infoEFR} |  |  | Preencher com “N” |  |  |
+| {cnpjEFR} do grupo {infoEFR} |  |  | Preencher com CNPJ completo do EFR |  |  |
 
-O que fazer?
+Note-se que, se a UG não for o próprio Ente Federativo Responsável, é necessário o
 
-{nrInsc} do grupo {ideContri}
+preenchimento das informações do grupo “Informações da Administração Pública relativas a
 
-Preencher com CNPJ raiz/base de oito posições
+Ente Federativo Responsável (EFR)”.
 
-{ideEFR} do grupo {infoEFR}
+Assim, cada UG envia suas informações como se fosse uma empresa distinta, porém todas
 
-Preencher com “N”
+as informações enviadas ficam vinculadas ao CNPJ do Ente Federativo Responsável (EFR),
 
-{cnpjEFR} do grupo {infoEFR}
+que no exemplo em tela, é o Estado da Federação EE.
 
-Preencher com CNPJ completo do EFR
+Na forma centralizada e descentralizada, parte das UGs envia suas informações pelo EFR
 
-Note-se que, se a UG não for o próprio Ente Federativo Responsável, é necessário o preenchimento das informações do grupo “Informações da Administração Pública relativas a Ente Federativo Responsável (EFR)”. Assim, cada UG envia suas informações como se fosse uma empresa distinta, porém todas as informações enviadas ficam vinculadas ao CNPJ do Ente Federativo Responsável (EFR), que no exemplo em tela, é o Estado da Federação EE. Na forma centralizada e descentralizada, parte das UGs envia suas informações pelo EFR e outra parte envia por conta própria em seus próprios CNPJs, considerando o já descrito acima em cada uma dessas formas. Quando o obrigado a prestar informações for enviar dados cadastrais e se deparar com o desmembramento “recente” de municípios, ele deve, até que a Tabela de Códigos de Município do IBGE seja atualizada, utilizar o código do município desmembrado. Todavia, nos casos em que o nome do município não conste na tabela de código do município do IBGE, o empregador
+e outra parte envia por conta própria em seus próprios CNPJs, considerando o já descrito acima
+
+em cada uma dessas formas.
+
+Quando o obrigado a prestar informações for enviar dados cadastrais e se deparar com o
+
+desmembramento “recente” de municípios, ele deve, até que a Tabela de Códigos de Município
+
+do IBGE seja atualizada, utilizar o código do município desmembrado. Todavia, nos casos em
+
+que o nome do município não conste na tabela de código do município do IBGE, o empregador
 
 26
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 deverá verificar se não houve alteração na denominação do município, pois, nesse caso, deverá usar o código da denominação atual.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-14.1.2. Os órgãos públicos da administração pública direta federal poderão enviar suas informações de forma centralizada, descentralizada ou ambas, preenchendo os campos referentes à identificação do contribuinte e, se for o caso, do EFR do R-1000 conforme abaixo:
+deverá verificar se não houve alteração na denominação do município, pois, nesse caso, deverá
 
-a) No caso de envio das informações de forma descentralizada por UG: Campo
+usar o código da denominação atual.
 
-O que fazer?
+14.1.2. Os órgãos públicos da administração pública direta federal poderão enviar suas
 
-{nrInsc} do grupo {ideContri}
+informações de forma centralizada, descentralizada ou ambas, preenchendo os campos
 
-Preencher com CNPJ completo de 14 posições, quando se tratar dos seguintes órgãos e respectivas naturezas jurídicas: Órgão Público do Poder Executivo Federal – 101-5; Órgão Público do Poder Legislativo Federal – 104-0; Órgão Público do Poder Judiciário Federal – 107-4; e Órgão Público Autônomo Federal – 116-3.
+referentes à identificação do contribuinte e, se for o caso, do EFR do R-1000 conforme abaixo:
 
-{ideEFR} do grupo Preencher com “N” {infoEFR} {cnpjEFR} do grupo Preencher com CNPJ completo do EFR (União) {infoEFR} Deve-se ressaltar que o órgão público federal deve manter suas informações de procuração eletrônica na Receita Federal atualizadas, atribuindo-se a cada unidade gestora responsável pelo envio de informações, um procurador que a represente considerando o CNPJ de 14 dígitos.
+a) No caso de envio das informações de forma descentralizada por UG:
 
-b) No caso de envio das informações da União e/ou de outras UGs de forma centralizada pela própria União: Campo {nrInsc} do grupo {ideContri}
+|  | Campo |  |  | O que fazer? |  |
+| --- | --- | --- | --- | --- | --- |
+| {nrInsc} do grupo {ideContri} |  |  | Preencher com CNPJ completo de 14 posições, quando se tratar dos seguintes órgãos e respectivas naturezas jurídicas: Órgão Público do Poder Executivo Federal – 101-5; Órgão Público do Poder Legislativo Federal – 104-0; Órgão Público do Poder Judiciário Federal – 107-4; e Órgão Público Autônomo Federal – 116-3. |  |  |
+| {ideEFR} do grupo {infoEFR} |  |  | Preencher com “N” |  |  |
+| {cnpjEFR} do grupo {infoEFR} |  |  | Preencher com CNPJ completo do EFR (União) |  |  |
 
-O que fazer? Preencher com CNPJ completo de 14 posições, quando se tratar da União – natureza jurídica 134-1.
+| Deve-se ressaltar que o órgão público federal deve manter suas informações de |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| procuração eletrônica na Receita Federal atualizadas, atribuindo-se a cada unidade gestora |  |  |  |  |  |
+| responsável pelo envio de informações, um procurador que a represente considerando o CNPJ |  |  |  |  |  |
+| de 14 dígitos. |  |  |  |  |  |
+| b) No caso de envio das informações da União e/ou de outras UGs de forma centralizada pela |  |  |  |  |  |
+| própria União: |  |  |  |  |  |
+|  | Campo |  |  | O que fazer? |  |
+| {nrInsc} do grupo {ideContri} |  |  | Preencher com CNPJ completo de 14 posições, quando se tratar da União – natureza jurídica 134-1. |  |  |
 
-Note-se neste caso que o órgão que presta as informações é a própria União e, nesse caso, o grupo “Informações do Ente Federativo Responsável” não deve ser preenchido.
+Note-se neste caso que o órgão que presta as informações é a própria União e, nesse caso, o
+
+grupo “Informações do Ente Federativo Responsável” não deve ser preenchido.
 
 27
 
@@ -572,35 +579,26 @@ EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 14.1.3. As Auta
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Evento
+|  | Evento |  |  | Enviado quando o órgão público |  |
+| --- | --- | --- | --- | --- | --- |
+| R-2010 - Retenção de contribuição previdenciária - serviços tomados |  |  | Contratar a prestação de um serviço, realizado mediante cessão de mão de obra, nos termos do art. 31 da Lei nº 8.212, de 1991. |  |  |
+| R-2040 - Recursos repassados para associação desportiva |  |  | Patrocinar uma associação desportiva que mantém equipe de futebol profissional. |  |  |
+| R-2055 - Aquisição de produção rural |  |  | Adquirir a produção rural de um produtor rural pessoa física ou de um segurado especial. |  |  |
+| R-2098 - Reabertura dos eventos da série R-2000 |  |  | Precisar reabrir um movimento fechado pelo envio do evento R-2099 |  |  |
+| R-2099 - Fechamento dos eventos da série R-2000 |  |  | Concluir o envio de seus eventos periódicos |  |  |
+| R-4010 – Pagamentos/créditos a beneficiário pessoa física |  |  | Efetuar pagamento ou crédito a beneficiário pessoa física. |  |  |
+| R-4020 – Pagamentos/créditos a beneficiário pessoa jurídica |  |  | Efetuar pagamento ou crédito a beneficiário pessoa jurídica. |  |  |
+| R-4099 – Fechamento/reabertura dos eventos da série R-4000 |  |  | Concluir o envio de seus eventos periódicos ou precisar reabrir um movimento fechado da série R-4000 |  |  |
 
-Enviado quando o órgão público
+14.4. Contratação por órgão público de serviços prestados por empresas reunidas em
 
-R-2010 - Retenção de contribuição previdenciária - serviços tomados
+consórcio
 
-Contratar a prestação de um serviço, realizado mediante cessão de mão de obra, nos termos do art. 31 da Lei nº 8.212, de 1991.
+Quando o órgão público contratar serviços prestados por empresas reunidas em consórcio, a
 
-R-2040 - Recursos repassados para associação desportiva
+forma de envio do evento R-2010 deve se dar conforme expresso no item 11, do tópico
 
-Patrocinar uma associação desportiva que mantém equipe de futebol profissional.
-
-R-2055 - Aquisição de produção rural
-
-Adquirir a produção rural de um produtor rural pessoa física ou de um segurado especial.
-
-R-2098 - Reabertura dos eventos da série R-2000
-
-Precisar reabrir um movimento fechado pelo envio do evento R-2099
-
-R-2099 - Fechamento dos eventos da série R-2000
-
-Concluir o envio de seus eventos periódicos
-
-R-4010 – Pagamentos/créditos a beneficiário pessoa física R-4020 – Pagamentos/créditos a beneficiário pessoa jurídica R-4099 – Fechamento/reabertura dos eventos da série R-4000
-
-Efetuar pagamento ou crédito a beneficiário pessoa física. Efetuar pagamento ou crédito a beneficiário pessoa jurídica. Concluir o envio de seus eventos periódicos ou precisar reabrir um movimento fechado da série R-4000
-
-14.4. Contratação por órgão público de serviços prestados por empresas reunidas em consórcio Quando o órgão público contratar serviços prestados por empresas reunidas em consórcio, a forma de envio do evento R-2010 deve se dar conforme expresso no item 11, do tópico “Informações Adicionais” do referido evento, elaborado para as empresas em geral.
+“Informações Adicionais” do referido evento, elaborado para as empresas em geral.
 
 29
 
@@ -664,177 +662,45 @@ A obrigatoriedade de envio de informações para cada registro (grupo de campos)
 
 33
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Exemplo: na tabela “Resumo dos registros”, pode-se verificar na parte do leiaute do evento “R-1070 - Tabela de processos administrativos/judiciais” dois casos de combinação das colunas “Condição” e “Ocorr”, os quais seguem destacados abaixo:
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-R-1070 - Resumo dos registros Registro
+Exemplo: na tabela “Resumo dos registros”, pode-se verificar na parte do leiaute do
 
-Registro Pai
+evento “R-1070 - Tabela de processos administrativos/judiciais” dois casos de combinação das
 
-Reinf
+colunas “Condição” e “Ocorr”, os quais seguem destacados abaixo:
 
-Nível
+| R-1070 - Resumo dos registros |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Registro | Registro Pai | Nível | Descrição | Ocorr. | Chave | Condição |
+| Reinf |  | 1 | EFD-Reinf | 1-1 | - | O |
+| evtTabProcesso | Reinf | 2 | Evento tabela de processos | 1-1 | Id | O |
+| ideEvento | evtTabProcesso | 3 | Informações de identificação do evento | 1-1 | - | O |
+| ideContri | evtTabProcesso | 3 | Informações de identificação do contribuinte | 1-1 | tpInsc, nrInsc | O |
+| infoProcesso | evtTabProcesso | 3 | Informações do processo | 1-1 | - | O |
+| inclusao | infoProcesso | 4 | Inclusão de novas informações | 0-1 | - | OC |
+| ideProcesso | inclusao | 5 | Informações de identificação do processo | 1-1 | tpProc, nrProc, iniValid, fimValid | O |
+| infoSusp | ideProcesso | 6 | Informações de suspensão de exigibilidade de tributos | 1-50 | codSusp | O |
+| dadosProcJud | ideProcesso | 6 | Informações complementares do processo judicial | 0-1 | - | O (se {tpProc} = [2]); N (nos demais casos). |
+| alteracao | infoProcesso | 4 | Alteração de informações | 0-1 | - | OC |
+| ideProcesso | alteracao | 5 | Informações de identificação do processo | 1-1 | tpProc, nrProc, iniValid, fimValid | O |
+| infoSusp | ideProcesso | 6 | Informações de suspensão de exigibilidade de tributos | 1-50 | codSusp | O |
+| dadosProcJud | ideProcesso | 6 | Informações complementares do processo judicial | 0-1 | - | O (se {tpProc} = [2]); N (nos demais casos). |
+| novaValidade | alteracao | 5 | Novo período de validade das informações que estão sendo alteradas | 0-1 | iniValid, fimValid | OC |
+| exclusao | infoProcesso | 4 | Exclusão de informações | 0-1 | - | OC |
+| ideProcesso | exclusao | 5 | Informações de identificação do processo | 1-1 | tpProc, nrProc, iniValid, fimValid | O |
 
-Descrição
+O registro {dadosProcJud} tem ocorrência 0-1, significando que o mesmo pode ser
 
-Ocorr.
+preenchido ou não. Todavia, na coluna "condição", do mesmo registro, consta "O" de
 
-Chave
+obrigatório se o campo {tpProc} for igual a [2] e "N" de não informar (vedado) para os demais
 
-Condição
+casos, ou seja, se {tpProc} for igual a [2], o preenchimento das informações complementares
 
-EFD-Reinf
+do processo judicial é obrigatório, caso contrário, o preenchimento é vedado. Assim, como a
 
-1-1
-
-evtTabProcesso
-
-Reinf
-
-Evento tabela de processos
-
-1-1
-
-Id
-
-ideEvento
-
-evtTabProcesso
-
-Informações de identificação do evento
-
-1-1
-
-ideContri
-
-evtTabProcesso
-
-Informações de identificação do contribuinte
-
-1-1
-
-tpInsc, nrInsc
-
-infoProcesso
-
-evtTabProcesso
-
-Informações do processo
-
-1-1
-
-inclusao
-
-infoProcesso
-
-Inclusão de novas informações
-
-0-1
-
-OC
-
-ideProcesso
-
-inclusao
-
-Informações de identificação do processo
-
-1-1
-
-tpProc, nrProc, iniValid, fimValid
-
-infoSusp
-
-ideProcesso
-
-Informações de suspensão de exigibilidade de tributos
-
-1-50
-
-codSusp
-
-dadosProcJud
-
-ideProcesso
-
-Informações complementares do processo judicial
-
-0-1
-
-O (se {tpProc} = [2]); N (nos demais casos).
-
-alteracao
-
-infoProcesso
-
-Alteração de informações
-
-0-1
-
-OC
-
-ideProcesso
-
-alteracao
-
-Informações de identificação do processo
-
-1-1
-
-tpProc, nrProc, iniValid, fimValid
-
-infoSusp
-
-ideProcesso
-
-Informações de suspensão de exigibilidade de tributos
-
-1-50
-
-codSusp
-
-dadosProcJud
-
-ideProcesso
-
-Informações complementares do processo judicial
-
-0-1
-
-O (se {tpProc} = [2]); N (nos demais casos).
-
-novaValidade
-
-alteracao
-
-Novo período de validade das informações que estão sendo alteradas
-
-0-1
-
-iniValid, fimValid
-
-OC
-
-exclusao
-
-infoProcesso
-
-Exclusão de informações
-
-0-1
-
-OC
-
-ideProcesso
-
-exclusao
-
-Informações de identificação do processo
-
-1-1
-
-tpProc, nrProc, iniValid, fimValid
-
-O registro {dadosProcJud} tem ocorrência 0-1, significando que o mesmo pode ser preenchido ou não. Todavia, na coluna "condição", do mesmo registro, consta "O" de obrigatório se o campo {tpProc} for igual a [2] e "N" de não informar (vedado) para os demais casos, ou seja, se {tpProc} for igual a [2], o preenchimento das informações complementares do processo judicial é obrigatório, caso contrário, o preenchimento é vedado. Assim, como a “Condição” sinaliza que o campo pode ser preenchido ou não, a “Ocorr” não poderia impor o
+“Condição” sinaliza que o campo pode ser preenchido ou não, a “Ocorr” não poderia impor o
 
 34
 
@@ -843,6 +709,20 @@ EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 preenchimento o
 2.2. Formato dos registros nos arquivos XML
 
 Alguns caracteres especiais devem ser evitados para não gerar erros na codificação do arquivo a ser transmitido. Para isso, o sujeito passivo pode substituir os caracteres pelas sequências de caracteres X escape adequadas, conforme quadro abaixo:
+
+<!-- figura 02d03e6a1889 -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Tabela: caracteres especiais e escape em XML
+>
+> | Caractere | Escape |
+> |---|---|
+> | > (sinal de maior) | `&gt;` |
+> | < (sinal de menor) | `&lt;` |
+> | & (e comercial) | `&amp;` |
+> | " (aspas duplas) | `&quot;` |
+> | ' (sinal de apóstrofe ou aspas simples) | `&#39` |
 
 Alguns desses caracteres, no entanto, podem constar especialmente no campo de Razão Social ou endereço, entre outros. Por exemplo, a denominação DIAS & DIAS LTDA deve ser informada como: DIAS &amp; DIAS LTDA no arquivo XML gerado. O sistema desenvolvido ou contratado pelo empregador poderá executar a citada substituição de forma automática, a fim de evitar a necessidade de alterações nas informações constantes das bases dos empregadores e sujeitos passivos.
 
@@ -902,63 +782,54 @@ b) fundos ou clubes de investimentos por ele administrados. Prazo de envio: ante
 
 40
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 administrativo/judicial, que tenha influência na apuração das contribuições sociais previdenciárias ou da retenção prevista no art. 31 da Lei nº 8.212, de 1991 pela EFD-Reinf, ou ainda, quando houver alteração da decisão durante o andamento do processo. Prazo de envio: antes do envio de qualquer evento periódico no qual os dados do processo sejam necessários. Pré-requisito: o envio do evento “R-1000 – Informações do contribuinte”. Informações adicionais: 1. Assunto gerais 1.1. O sujeito passivo deve atribuir, caso haja em um mesmo processo administrativo ou judicial duas ou mais matérias contestadas e com decisões distintas para cada uma, um código indicativo de suspensão {codSusp} para cada matéria. 2. Indicativo de suspensão da exigibilidade do crédito previdenciário 2.1. Os indicativos de suspensão da exigibilidade que detalham as espécies de decisão, associadas ao tipo de processo ({tpProc} = [1] para processo administrativo e {tpProc} = [2] para processo judicial) e que devem ser informados por meio da EFD-Reinf são os seguintes:
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-tpProc
+administrativo/judicial, que tenha influência na apuração das contribuições sociais
 
-Indicativo
+previdenciárias ou da retenção prevista no art. 31 da Lei nº 8.212, de 1991 pela EFD-Reinf, ou
 
-Descrição
+ainda, quando houver alteração da decisão durante o andamento do processo.
 
-01
+Prazo de envio: antes do envio de qualquer evento periódico no qual os dados do processo
 
-Liminar em mandado de segurança
+sejam necessários.
 
-02
+Pré-requisito: o envio do evento “R-1000 – Informações do contribuinte”.
 
-Depósito judicial do montante integral
+Informações adicionais:
 
-03
+1. Assunto gerais
 
-Depósito administrativo do montante integral
+1.1. O sujeito passivo deve atribuir, caso haja em um mesmo processo administrativo ou judicial
 
-04
+duas ou mais matérias contestadas e com decisões distintas para cada uma, um código indicativo
 
-Antecipação de tutela
+de suspensão {codSusp} para cada matéria.
 
-05
+2. Indicativo de suspensão da exigibilidade do crédito previdenciário
 
-Liminar em medida cautelar
+2.1. Os indicativos de suspensão da exigibilidade que detalham as espécies de decisão,
 
-08
+associadas ao tipo de processo ({tpProc} = [1] para processo administrativo e {tpProc} = [2]
 
-Sentença em mandado de segurança favorável ao contribuinte
+para processo judicial) e que devem ser informados por meio da EFD-Reinf são os seguintes:
 
-09
+|  | tpProc |  |  | Indicativo |  |  | Descrição |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 |  |  | 01 |  |  | Liminar em mandado de segurança |  |  |
+| 2 |  |  | 02 |  |  | Depósito judicial do montante integral |  |  |
+| 1 |  |  | 03 |  |  | Depósito administrativo do montante integral |  |  |
+| 2 |  |  | 04 |  |  | Antecipação de tutela |  |  |
+| 2 |  |  | 05 |  |  | Liminar em medida cautelar |  |  |
+| 2 |  |  | 08 |  |  | Sentença em mandado de segurança favorável ao contribuinte |  |  |
+| 2 |  |  | 09 |  |  | Sentença em ação ordinária favorável ao contribuinte e confirmada pelo TRF; |  |  |
+| 2 |  |  | 10 |  |  | Acórdão do TRF favorável ao contribuinte |  |  |
+| 2 |  |  | 11 |  |  | Acórdão do STJ em recurso especial favorável ao contribuinte |  |  |
+| 2 |  |  | 12 |  |  | Acórdão do STF em recurso extraordinário favorável ao contribuinte |  |  |
+| 2 |  |  | 13 |  |  | Sentença 1ª instância não transitada em julgado com efeito suspensivo |  |  |
+| 1 ou 2 |  |  | 90 |  |  | Decisão definitiva (transitada em julgado) a favor do contribuinte |  |  |
 
-Sentença em ação ordinária favorável ao contribuinte e confirmada pelo TRF;
-
-10
-
-Acórdão do TRF favorável ao contribuinte
-
-11
-
-Acórdão do STJ em recurso especial favorável ao contribuinte
-
-12
-
-Acórdão do STF em recurso extraordinário favorável ao contribuinte
-
-13
-
-Sentença 1ª instância não transitada em julgado com efeito suspensivo
-
-1 ou 2
-
-90
-
-Decisão definitiva (transitada em julgado) a favor do contribuinte 41
+41
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 1 ou 2
 
@@ -1008,23 +879,46 @@ EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Identificação do sujeito passivo
+|  | Identificação do |  | Evento |  | Identificação do |  |  | Identificação do |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | sujeito passivo |  |  |  | estabelecimento/obra do tomador |  |  | prestador |  |
+| CNPJ Tomador |  |  | 1 | CNPJ/CNO/obra 1 |  |  | CNPJ Prestador 1 NF 1 NF 2 |  |  |
+|  |  |  | 2 | CNPJ/CNO/obra 1 |  |  | CNPJ Prestador 2 NF 1 |  |  |
+|  |  |  | 3 | CNPJ/CNO/obra 2 |  |  | CNPJ Prestador 1 NF 1 |  |  |
 
-Evento
+4. Identificação do estabelecimento do sujeito passivo
 
-CNPJ Tomador
+4.1. No grupo “identificação do estabelecimento/obra” deste evento, deve ser informado o
 
-Identificação do estabelecimento/obra do tomador CNPJ/CNO/obra 1
+tomador dos serviços prestados. No caso de arquivo de pessoa jurídica, deve ser indicado o
 
-CNPJ/CNO/obra 1
+CNPJ da matriz ou filial ou, ainda, o CNO da obra, cuja matrícula é de responsabilidade do
 
-CNPJ/CNO/obra 2
+tomador (no caso de empreitada parcial). Caso os serviços tenham sido tomados por pessoa
 
-Identificação do prestador CNPJ Prestador 1 NF 1 NF 2 CNPJ Prestador 2 NF 1 CNPJ Prestador 1 NF 1
+física, informar o CNO da obra.
 
-4. Identificação do estabelecimento do sujeito passivo 4.1. No grupo “identificação do estabelecimento/obra” deste evento, deve ser informado o tomador dos serviços prestados. No caso de arquivo de pessoa jurídica, deve ser indicado o CNPJ da matriz ou filial ou, ainda, o CNO da obra, cuja matrícula é de responsabilidade do tomador (no caso de empreitada parcial). Caso os serviços tenham sido tomados por pessoa física, informar o CNO da obra. 5. Descentralização do envio das informações 5.1. A empresa que possuir várias filiais tomadoras de serviços deverá encaminhar descentralizadamente os eventos, facilitando o envio das informações, no entanto, o fechamento dos eventos da série R-2000 (R-2099) é realizado de forma única, englobando todos os eventos R-2010 enviados pela empresa.
+5. Descentralização do envio das informações
 
-6. Percentuais de retenção 6.1 Conforme legislação vigente, se o serviço tomado for sujeito à contribuição previdenciária sobre a receita bruta - (CPRB), a retenção deve corresponder a 3,5% sobre a base de cálculo e, caso contrário, a retenção deve ser de 11%. No entanto, o sistema aceita qualquer valor de retenção, desde que não exceda 11% sobre o valor da base cálculo informado no campo {vlrRetencao}.
+5.1. A empresa que possuir várias filiais tomadoras de serviços deverá encaminhar
+
+descentralizadamente os eventos, facilitando o envio das informações, no entanto, o fechamento
+
+dos eventos da série R-2000 (R-2099) é realizado de forma única, englobando todos os eventos
+
+R-2010 enviados pela empresa.
+
+6. Percentuais de retenção
+
+6.1 Conforme legislação vigente, se o serviço tomado for sujeito à contribuição previdenciária
+
+sobre a receita bruta - (CPRB), a retenção deve corresponder a 3,5% sobre a base de cálculo e,
+
+caso contrário, a retenção deve ser de 11%. No entanto, o sistema aceita qualquer valor de
+
+retenção, desde que não exceda 11% sobre o valor da base cálculo informado no campo
+
+{vlrRetencao}.
 
 46
 
@@ -1040,155 +934,140 @@ Conforme prevê o art. 6º da Lei nº 10.666, de 2003.
 
 47
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 11. Contratação de serviços prestados por empresas reunidas em consórcio 11.1 No caso de contratação de serviços prestados por empresas reunidas em consórcio, cuja nota fiscal do serviço tenha sido emitida em nome do consórcio e este tenha optado por registrar, na nota fiscal, a participação de cada consorciada (prestadora de serviços), este evento deverá ser enviado, preenchendo os dados da nota fiscal, conforme abaixo:
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-a) Caso o contratante/tomador opte por efetuar a retenção previdenciária em nome do consórcio, deverá preencher o grupo {idePrestServ}, com os dados do consórcio e os campos do grupo {nfs} conforme abaixo:
+11. Contratação de serviços prestados por empresas reunidas em consórcio
 
-Campos
+11.1 No caso de contratação de serviços prestados por empresas reunidas em consórcio, cuja
 
-Preencher com
+nota fiscal do serviço tenha sido emitida em nome do consórcio e este tenha optado por registrar,
 
-{serie}, {numDocto}, {dtEmissaoNF}
+na nota fiscal, a participação de cada consorciada (prestadora de serviços), este evento deverá
 
-Dados da NF emitida pelo consórcio
+ser enviado, preenchendo os dados da nota fiscal, conforme abaixo:
 
-{vlrBruto}
+a) Caso o contratante/tomador opte por efetuar a retenção previdenciária em nome do consórcio,
 
-Valor bruto da NF emitida pelo consórcio
+deverá preencher o grupo {idePrestServ}, com os dados do consórcio e os campos do grupo
 
-{obs}
+{nfs} conforme abaixo:
 
-Nome e CNPJ do consórcio
+|  | Campos |  |  | Preencher com |  |
+| --- | --- | --- | --- | --- | --- |
+| {serie}, {numDocto}, {dtEmissaoNF} |  |  | Dados da NF emitida pelo consórcio |  |  |
+| {vlrBruto} |  |  | Valor bruto da NF emitida pelo consórcio |  |  |
+| {obs} |  |  | Nome e CNPJ do consórcio |  |  |
 
-b) Caso o tomador opte por efetuar a retenção previdenciária em nome de cada consorciada, deverá ser preenchido um evento para cada prestador consorciado. O tomador deverá preencher o grupo {idePrestServ} para cada consorciada e o grupo {nfs}, conforme abaixo:
+b) Caso o tomador opte por efetuar a retenção previdenciária em nome de cada consorciada,
 
-Campos
+deverá ser preenchido um evento para cada prestador consorciado. O tomador deverá
 
-Preencher com
+preencher o grupo {idePrestServ} para cada consorciada e o grupo {nfs}, conforme abaixo:
 
-{serie}, {numDocto}, {dtEmissaoNF}
+|  | Campos |  |  | Preencher com |  |
+| --- | --- | --- | --- | --- | --- |
+| {serie}, {numDocto}, {dtEmissaoNF} |  |  | Dados da NF emitida pelo consórcio. |  |  |
+| {vlrBruto} |  |  | Valor proporcional da NF de cada consorciada. |  |  |
+| {obs} |  |  | O nome, o CNPJ e o percentual de participação de cada empresa consorciada. |  |  |
 
-Dados da NF emitida pelo consórcio.
+Atenção: caso não haja discriminação na nota fiscal da participação individualizada de cada
 
-{vlrBruto}
+consorciada, o tomador deverá seguir o descrito na letra “a” acima.
 
-Valor proporcional da NF de cada consorciada.
+12. Exemplo prático
 
-{obs}
+12.1. Uma empresa tomadora de serviços executados mediante cessão de mão de obra ou
 
-O nome, o CNPJ e o percentual de participação de cada empresa consorciada.
+empreitada deverá informar, conforme o caso, os seguintes valores, com base em uma nota
 
-Atenção: caso não haja discriminação na nota fiscal da participação individualizada de cada consorciada, o tomador deverá seguir o descrito na letra “a” acima.
-
-12. Exemplo prático 12.1. Uma empresa tomadora de serviços executados mediante cessão de mão de obra ou empreitada deverá informar, conforme o caso, os seguintes valores, com base em uma nota fiscal de serviço hipotética:
+fiscal de serviço hipotética:
 
 48
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-a) Informações da nota fiscal (quadro 1) e do serviço tomado (quadro 2) referente à construção civil, cuja prestadora optou por se sujeitar à contribuição previdenciária sobre a receita bruta CPRB (desoneração da folha de pagamento): Quadro 1 campo
+a) Informações da nota fiscal (quadro 1) e do serviço tomado (quadro 2) referente à construção
 
-nome
+civil, cuja prestadora optou por se sujeitar à contribuição previdenciária sobre a receita bruta -
 
-Dados da nota fiscal/fatura ou do recibo provisório de serviço - RPS
+CPRB (desoneração da folha de pagamento):
 
-serie
+Quadro 1
 
-Número de série
+| campo | nome |  | Dados da nota fiscal/fatura ou do recibo |  |
+| --- | --- | --- | --- | --- |
+|  |  |  | provisório de serviço - RPS |  |
+| serie | Número de série | 12345 |  |  |
+| numDocto | Número | 1234567891 |  |  |
+| dtEmissaoNF | Data de emissão | 2018-01-01 |  |  |
+| vlrBruto | Valor bruto | R$1.000,00 |  |  |
 
-12345
+Quadro 2
 
-numDocto
-
-Número
-
-1234567891
-
-dtEmissaoNF
-
-Data de emissão
-
-2018-01-01
-
-vlrBruto
-
-Valor bruto
-
-R$1.000,00
-
-Quadro 2 Campo
-
-Nome do campo
-
-Dados do serviço prestado
-
-tpservico
-
-Tipo do serviço conforme Tabela 06 do anexo I dos leiautes da EFD-REINF
-
-100000003 (Construção Civil)
-
-vlrBaseRet
-
-Valor da base de cálculo da retenção
-
-vlrRetencao
-
-Valor da retenção
-
-R$30,80 (R$ 880,00 x 3,5%)
-
-vlrRetSub
-
-Valor da retenção destacada na nota fiscal relativo aos serviços subcontratados
-
-R$10,00
-
-vlrNRetPrinc
-
-Valor da retenção principal que deixou de ser efetuada pelo contratante, decorrente de uma decisão judicial
-
-R$20,00
-
-vlrServicos15 vlrServicos20 vlrServicos25
-
-Valor dos serviços prestados por segurados em condições especiais, cuja atividade permita concessão de aposentadoria especial após 15, 20 e 25 anos de exposição
-
-R$ 880,00 (1.000,00 – 120,00*)
-
-R$150,00 R$160,00 R$170,00
-
-vlrAdicional
-
-Valor do adicional de retenção sobre serviços prestados que ensejam concessão de aposentadoria especial
-
-R$14,20 (R$6,00 + R$4,80 + R$3,40) (**)
-
-vlrNRetAdic
-
-Valor da retenção adicional que deixou de ser efetuada pelo contratante em decorrência de decisão judicial
-
-R$10,00
+|  | Campo |  |  | Nome do campo |  |  | Dados do serviço prestado |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| tpservico |  |  | Tipo do serviço conforme Tabela 06 do anexo I dos leiautes da EFD-REINF |  |  | 100000003 (Construção Civil) |  |  |
+| vlrBaseRet |  |  | Valor da base de cálculo da retenção |  |  | R$ 880,00 (1.000,00 – 120,00*) |  |  |
+| vlrRetencao |  |  | Valor da retenção |  |  | R$30,80 (R$ 880,00 x 3,5%) |  |  |
+| vlrRetSub |  |  | Valor da retenção destacada na nota fiscal relativo aos serviços subcontratados |  |  | R$10,00 |  |  |
+| vlrNRetPrinc |  |  | Valor da retenção principal que deixou de ser efetuada pelo contratante, decorrente de uma decisão judicial |  |  | R$20,00 |  |  |
+| vlrServicos15 |  |  | Valor dos serviços prestados por segurados em condições especiais, cuja atividade permita concessão de aposentadoria especial após 15, 20 e 25 anos de exposição |  |  | R$150,00 |  |  |
+| vlrServicos20 |  |  |  |  |  | R$160,00 |  |  |
+| vlrServicos25 |  |  |  |  |  | R$170,00 |  |  |
+| vlrAdicional |  |  | Valor do adicional de retenção sobre serviços prestados que ensejam concessão de aposentadoria especial |  |  | R$14,20 (R$6,00 + R$4,80 + R$3,40) (**) |  |  |
+| vlrNRetAdic |  |  | Valor da retenção adicional que deixou de ser efetuada pelo contratante em decorrência de decisão judicial |  |  | R$10,00 |  |  |
 
 49
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-valorPrinc (***)
+| valorPrinc (***) | Valor da retenção de contribuição previdenciária principal que deixou de ser efetuada em função de processo administrativo ou judicial. | R$20,00 |
+| --- | --- | --- |
+| valorAdic (****) | Valor da retenção de contribuição previdenciária adicional que deixou de ser efetuada em função de processo administrativo ou judicial. | R$10,00 |
 
-Valor da retenção de contribuição previdenciária principal que deixou de ser efetuada em função de processo administrativo ou judicial.
+(*)Valor (R$ 120,00) relativo a deduções permitidas na legislação previdenciária, todavia sem
 
-R$20,00
+campo próprio para ser informado.
 
-valorAdic (****)
+(**) O total dos valores dos serviços prestados por segurados cuja atividade permita concessão
 
-Valor da retenção de contribuição previdenciária adicional que deixou de ser efetuada em função de processo administrativo ou judicial.
+de aposentadoria especial será:
 
-R$10,00
+R$150,00 x 4% = R$6,00
 
-(*)Valor (R$ 120,00) relativo a deduções permitidas na legislação previdenciária, todavia sem campo próprio para ser informado. (**) O total dos valores dos serviços prestados por segurados cuja atividade permita concessão de aposentadoria especial será: R$150,00 x 4% = R$6,00 R$160,00 x 3% = R$4,80 R$170,00 x 2% = R$3,40 (***) O número do processo da decisão judicial deve ser informado neste evento, no grupo {infoProcRetPr} e no evento "Tabela de processos administrativos/judiciais" (R-1070). (****) o número do processo da decisão judicial deve ser informado neste evento, no grupo {infoProcRetAd} e no evento "tabela de processos administrativos/judiciais" (R-1070).
+R$160,00 x 3% = R$4,80
 
-13. Prestadora de serviços optante pela CPRB em parte 13.1. Caso a mesma prestadora execute serviços sujeitos e não sujeitos à desoneração da folha de pagamento, ou seja, serviços passíveis de retenção de 3,5% e 11%, a tomadora deverá indicar que o prestador é sujeito passivo da contribuição previdenciária sobre a receita bruta, preenchendo o campo {indCPRB} com o valor 1 – “contribuinte da contribuição previdenciária sobre a receita bruta (CPRB) - Retenção 3,5%”. Procedendo assim, a regra de cálculo aplicará a alíquota de 3,5% a todos os serviços, no entanto, aceitará o valor declarado à alíquota de 11% referente ao serviço onerado, uma vez que, nesse caso, a regra de apuração da retenção assume o valor declarado pelo sujeito passivo se este for maior do que o calculado pelos servidores da EFD-Reinf. Com isso, fica possível escriturar atividades desoneradas e oneradas em uma mesma nota fiscal.
+R$170,00 x 2% = R$3,40
+
+(***) O número do processo da decisão judicial deve ser informado neste evento, no grupo
+
+{infoProcRetPr} e no evento "Tabela de processos administrativos/judiciais" (R-1070).
+
+(****) o número do processo da decisão judicial deve ser informado neste evento, no grupo
+
+{infoProcRetAd} e no evento "tabela de processos administrativos/judiciais" (R-1070).
+
+13. Prestadora de serviços optante pela CPRB em parte
+
+13.1. Caso a mesma prestadora execute serviços sujeitos e não sujeitos à desoneração da folha
+
+de pagamento, ou seja, serviços passíveis de retenção de 3,5% e 11%, a tomadora deverá indicar
+
+que o prestador é sujeito passivo da contribuição previdenciária sobre a receita bruta,
+
+preenchendo o campo {indCPRB} com o valor 1 – “contribuinte da contribuição previdenciária
+
+sobre a receita bruta (CPRB) - Retenção 3,5%”. Procedendo assim, a regra de cálculo aplicará
+
+a alíquota de 3,5% a todos os serviços, no entanto, aceitará o valor declarado à alíquota de 11%
+
+referente ao serviço onerado, uma vez que, nesse caso, a regra de apuração da retenção assume
+
+o valor declarado pelo sujeito passivo se este for maior do que o calculado pelos servidores da
+
+EFD-Reinf. Com isso, fica possível escriturar atividades desoneradas e oneradas em uma
+
+mesma nota fiscal.
 
 50
 
@@ -1216,167 +1095,181 @@ Conforme reza o art. 393 da IN RFB nº 971, de 2009. Conforme prevê o §3º, do
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-CNPJ da Prestadora
+| CNPJ da Prestadora | 1 | CNPJ filial 1 | CNPJ/CNO Tomador 1 NF 1 NF 2 |
+| --- | --- | --- | --- |
+|  | 2 | CNPJ filial 1 | CNPJ/CNO Tomador 2 NF 1 |
+|  | 3 | CNPJ filial 2 | CNPJ Tomador 1 NF 1 |
 
-CNPJ filial 1
+2. Informações prestadas por cada estabelecimento prestador
 
-CNPJ/CNO Tomador 1 NF 1 NF 2
+2.1. No grupo “identificação do estabelecimento prestador” ({ideEstabPrest}) deste evento
 
-CNPJ filial 1
+deve ser informado o CNPJ do estabelecimento do contribuinte declarante que prestou os
 
-CNPJ/CNO Tomador 2 NF 1
+serviços, podendo ser o estabelecimento matriz ou uma filial. No grupo “identificação do
 
-CNPJ filial 2
+tomador” ({ideTomador}), informar deve(m) ser informado(s) o(s) estabelecimento(s) do
 
-CNPJ Tomador 1 NF 1
+tomador dos serviços pelo CNPJ ou, no caso de serviços prestados por empreitada parcial ou
 
-2. Informações prestadas por cada estabelecimento prestador 2.1. No grupo “identificação do estabelecimento prestador” ({ideEstabPrest}) deste evento deve ser informado o CNPJ do estabelecimento do contribuinte declarante que prestou os serviços, podendo ser o estabelecimento matriz ou uma filial. No grupo “identificação do tomador” ({ideTomador}), informar deve(m) ser informado(s) o(s) estabelecimento(s) do tomador dos serviços pelo CNPJ ou, no caso de serviços prestados por empreitada parcial ou subempreitada, o CNO, bem como as respectivas notas fiscais emitidas.
+subempreitada, o CNO, bem como as respectivas notas fiscais emitidas.
 
-3. Serviços prestados com exposição a agentes nocivos 3.1. No caso de serviços prestados em ambiente com agentes nocivos à saúde do trabalhador, cuja atividade enseje concessão de aposentadoria especial, deve ser informada a base de cálculo da retenção relativa aos serviços prestados em condições especiais nos campos {vlrServicos15}, {vlrServicos20} ou {vlrServicos25}, a depender do agente nocivo a que ele esteja exposto.
+3. Serviços prestados com exposição a agentes nocivos
 
-4. Prestadora de serviços amparada por decisão judicial contrária a retenção 4.1. Caso a prestadora possua decisão/sentença judicial determinando a suspensão da retenção da contribuição previdenciária (11% ou 3,5% e adicionais decorrentes de serviços prestados com exposição a agentes nocivos) ou depósito judicial das contribuições previdenciárias incidentes sobre o valor dos serviços contidos na nota fiscal/fatura emitidas pelo prestador de serviços, o respectivo processo judicial deve ser previamente cadastrado no evento “R-1070 Tabela de processos administrativos/judiciais” e indicado neste evento. 53
+3.1. No caso de serviços prestados em ambiente com agentes nocivos à saúde do trabalhador,
+
+cuja atividade enseje concessão de aposentadoria especial, deve ser informada a base de cálculo
+
+da retenção relativa aos serviços prestados em condições especiais nos campos
+
+{vlrServicos15}, {vlrServicos20} ou {vlrServicos25}, a depender do agente nocivo a que ele
+
+esteja exposto.
+
+4. Prestadora de serviços amparada por decisão judicial contrária a retenção
+
+4.1. Caso a prestadora possua decisão/sentença judicial determinando a suspensão da retenção
+
+da contribuição previdenciária (11% ou 3,5% e adicionais decorrentes de serviços prestados
+
+com exposição a agentes nocivos) ou depósito judicial das contribuições previdenciárias
+
+incidentes sobre o valor dos serviços contidos na nota fiscal/fatura emitidas pelo prestador de
+
+serviços, o respectivo processo judicial deve ser previamente cadastrado no evento “R-1070 -
+
+Tabela de processos administrativos/judiciais” e indicado neste evento.
+
+53
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-5. Possibilidade de adotar percentuais de retenção distintos da legislação 5.1. Conforme legislação vigente, se o serviço prestado for sujeito à contribuição previdenciária sobre a receita bruta - (CPRB), a retenção deve ser de 3,5% e, caso contrário, a retenção deve ser de 11%. No entanto, para atender situações em que o contratante faz retenção em valor correspondente a um percentual diverso, o sistema aceita qualquer valor de retenção, desde que não exceda 11% sobre o valor da base cálculo informado no campo {vlrBaseRet}.
+5. Possibilidade de adotar percentuais de retenção distintos da legislação
 
-6. Serviços prestados por empresas reunidas em consórcio 6.1. No caso de serviços prestados por empresas reunidas em consórcio, cuja nota fiscal do serviço seja emitida em nome do consórcio constituído na forma dos arts. 278 e 279 da Lei nº 6.404, de 1976, e este tenha optado por registrar, na nota fiscal, a participação de cada consorciada (prestadora de serviços), o consórcio ou as empresas consorciadas, conforme o caso, deverão enviar este evento, preenchendo os dados da nota fiscal, conforme abaixo:
+5.1. Conforme legislação vigente, se o serviço prestado for sujeito à contribuição previdenciária
 
-a) Evento enviado pelo consórcio, que sofreu a retenção em seu próprio CNPJ (vide item 10.1, do evento R-2010). Campos {nrInscEstabPrest}
+sobre a receita bruta - (CPRB), a retenção deve ser de 3,5% e, caso contrário, a retenção deve
 
-Preencher com CNPJ do consórcio
+ser de 11%. No entanto, para atender situações em que o contratante faz retenção em valor
 
-{serie}, {numDocto}, Dados da NF emitida pelo consórcio {dtEmissaoNF} {vlrBruto}
+correspondente a um percentual diverso, o sistema aceita qualquer valor de retenção, desde que
 
-Valor bruto da NF emitida pelo consórcio
+não exceda 11% sobre o valor da base cálculo informado no campo {vlrBaseRet}.
 
-Nesse caso, como foi o consórcio que sofreu a retenção, mesmo que a NF registre a participação de cada uma das empresas consorciadas, estas não devem enviar este evento.
+6. Serviços prestados por empresas reunidas em consórcio
 
-b) Evento enviado por cada consorciada prestadora dos serviços, caso as retenções e os respectivos recolhimentos tenham sido realizados em nome de cada consorciada, nos termos dos incisos V e VI, do § 2º, do artigo 112 da IN RFB 971, de 2009 (vide item 10.2 do evento R-2010) e da Solução de Consulta Cosit nº 308, de 26 de dezembro de 2018, publicada no DOU em 2 de janeiro de 2019.
+6.1. No caso de serviços prestados por empresas reunidas em consórcio, cuja nota fiscal do
+
+serviço seja emitida em nome do consórcio constituído na forma dos arts. 278 e 279 da Lei nº
+
+6.404, de 1976, e este tenha optado por registrar, na nota fiscal, a participação de cada
+
+consorciada (prestadora de serviços), o consórcio ou as empresas consorciadas, conforme o
+
+caso, deverão enviar este evento, preenchendo os dados da nota fiscal, conforme abaixo:
+
+a) Evento enviado pelo consórcio, que sofreu a retenção em seu próprio CNPJ (vide item 10.1,
+
+do evento R-2010).
+
+|  | Campos |  |  | Preencher com |  |
+| --- | --- | --- | --- | --- | --- |
+| {nrInscEstabPrest} |  |  | CNPJ do consórcio |  |  |
+| {serie}, {numDocto}, {dtEmissaoNF} |  |  | Dados da NF emitida pelo consórcio |  |  |
+| {vlrBruto} |  |  | Valor bruto da NF emitida pelo consórcio |  |  |
+
+Nesse caso, como foi o consórcio que sofreu a retenção, mesmo que a NF registre a participação
+
+de cada uma das empresas consorciadas, estas não devem enviar este evento.
+
+b) Evento enviado por cada consorciada prestadora dos serviços, caso as retenções e os
+
+respectivos recolhimentos tenham sido realizados em nome de cada consorciada, nos termos
+
+dos incisos V e VI, do § 2º, do artigo 112 da IN RFB 971, de 2009 (vide item 10.2 do evento
+
+R-2010) e da Solução de Consulta Cosit nº 308, de 26 de dezembro de 2018, publicada no DOU
+
+em 2 de janeiro de 2019.
 
 54
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Campos
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Preencher com
+|  | Campos |  |  | Preencher com |  |
+| --- | --- | --- | --- | --- | --- |
+| {nrInscEstabPrest} |  |  | CNPJ da empresa consorciada |  |  |
+| {serie}, {numDocto}, {dtEmissaoNF} |  |  | Dados da NF emitida pelo consórcio |  |  |
+| {vlrBruto} |  |  | Valor proporcional da consorciada |  |  |
+| {vlrBaseRet} |  |  | Valor da base de cálculo da retenção da contribuição previdenciária individualizada por consorciada. |  |  |
+| {obs} |  |  | O nome e o CNPJ do consórcio que integra. |  |  |
 
-{nrInscEstabPrest}
+Nessa situação, em que cada consorciada sofre sua retenção individualmente, o consórcio não
 
-CNPJ da empresa consorciada
+deverá informar este evento R-2020.
 
-{serie}, {numDocto}, Dados da NF emitida pelo consórcio {dtEmissaoNF} {vlrBruto}
+7. Exemplo
 
-Valor proporcional da consorciada
+7.1. Uma empresa prestadora de serviço de cessão de mão de obra ou empreitada deverá
 
-{vlrBaseRet}
+informar, conforme o caso, os seguintes valores, de uma hipotética nota fiscal de serviço
 
-Valor da base de cálculo da retenção da contribuição previdenciária individualizada por consorciada.
+prestado (igual ao do evento R-2010), conforme exemplo a seguir:
 
-{obs}
+Quadro 1
 
-O nome e o CNPJ do consórcio que integra.
+| Campo | Nome |  | Dados da nota fiscal/fatura ou do recibo |  |
+| --- | --- | --- | --- | --- |
+|  |  |  | provisório de serviço - RPS |  |
+| serie | Número de série | 12345 |  |  |
+| numDocto | Número | 1234567891 |  |  |
+| dtEmissaoNF | Data de emissão | 2018-01-01 |  |  |
+| vlrBruto | Valor bruto | R$1.000,00 |  |  |
 
-Nessa situação, em que cada consorciada sofre sua retenção individualmente, o consórcio não deverá informar este evento R-2020.
+Quadro 2
 
-7. Exemplo 7.1. Uma empresa prestadora de serviço de cessão de mão de obra ou empreitada deverá informar, conforme o caso, os seguintes valores, de uma hipotética nota fiscal de serviço prestado (igual ao do evento R-2010), conforme exemplo a seguir: Quadro 1 Campo
-
-Nome
-
-Dados da nota fiscal/fatura ou do recibo provisório de serviço - RPS
-
-serie
-
-Número de série
-
-12345
-
-numDocto
-
-Número
-
-1234567891
-
-dtEmissaoNF
-
-Data de emissão
-
-2018-01-01
-
-vlrBruto
-
-Valor bruto
-
-R$1.000,00
-
-Quadro 2 Campo
-
-Nome do campo
-
-Dados do serviço prestado
-
-tpServico
-
-Tipo do serviço conforme Tabela 06 do anexo I dos leiautes da EFD-REINF
-
-100000003 (Construção Civil)
-
-vlrBaseRet
-
-Valor da base de cálculo da retenção
-
-R$880,00 (1.000,00 – 120,00*)
-
-vlrRetencao
-
-Valor da retenção
-
-R$30,80 (R$880,00 x 3,5%)
+|  | Campo |  |  | Nome do campo |  |  | Dados do serviço prestado |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| tpServico |  |  | Tipo do serviço conforme Tabela 06 do anexo I dos leiautes da EFD-REINF |  |  | 100000003 (Construção Civil) |  |  |
+| vlrBaseRet |  |  | Valor da base de cálculo da retenção |  |  | R$880,00 (1.000,00 – 120,00*) |  |  |
+| vlrRetencao |  |  | Valor da retenção |  |  | R$30,80 (R$880,00 x 3,5%) |  |  |
 
 55
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 vlrRetSub
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Valor da retenção destacada na nota fiscal relativo aos serviços subcontratados
+| vlrRetSub | Valor da retenção destacada na nota fiscal relativo aos serviços subcontratados | R$10,00 |
+| --- | --- | --- |
+| vlrNRetPrinc | Valor da retenção principal que deixou de ser efetuada pelo contratante, decorrente de uma decisão judicial | R$20,00 |
+| vlrServicos15 | Valor dos serviços prestados por segurados em condições especiais, cuja atividade permita concessão de aposentadoria especial após 15, 20 e 25 anos de exposição | R$150,00 |
+| vlrServicos20 |  | R$160,00 |
+| vlrServicos25 |  | R$170,00 |
+| vlrAdicional | Valor do adicional de retenção sobre serviços prestados que ensejam concessão de aposentadoria especial | R$14,20 (R$6,00 + R$4,80 + R$3,40) (**) |
+| vlrNRetAdic | Valor da retenção adicional que deixou de ser efetuada pelo contratante em decorrência de decisão judicial | R$10,00 |
+| valorPrinc (***) | Valor da retenção de contribuição previdenciária principal que deixou de ser efetuada em função de processo administrativo ou judicial. | R$20,00 |
+| valorAdic (****) | Valor da retenção de contribuição previdenciária adicional que deixou de ser efetuada em função de processo administrativo ou judicial. | R$10,00 |
 
-R$10,00
+(*) Valor (R$ 120,00) relativo a deduções permitidas na legislação previdenciária, todavia sem
 
-vlrNRetPrinc
+campo próprio para serem informadas.
 
-Valor da retenção principal que deixou de ser efetuada pelo contratante, decorrente de uma decisão judicial
+(**) O total dos valores dos serviços prestados por segurados cuja atividade permita concessão
 
-R$20,00
+de aposentadoria especial será:
 
-vlrServicos15 vlrServicos20 vlrServicos25
+R$150,00 x 4% = R$6,00
 
-Valor dos serviços prestados por segurados em condições especiais, cuja atividade permita concessão de aposentadoria especial após 15, 20 e 25 anos de exposição
+R$160,00 x 3% = R$4,80
 
-R$150,00 R$160,00 R$170,00
+R$170,00 x 2% = R$3,40
 
-vlrAdicional
+(***) O número do processo da decisão judicial deve ser informado neste evento, no grupo
 
-Valor do adicional de retenção sobre serviços prestados que ensejam concessão de aposentadoria especial
+{infoProcRetPr} e no evento "Tabela de Processos Administrativos/Judiciais" (R-1070).
 
-vlrNRetAdic
+(****) o número do processo da decisão judicial deve ser informado neste evento, no grupo
 
-Valor da retenção adicional que deixou de ser efetuada pelo contratante em decorrência de decisão judicial
-
-R$10,00
-
-valorPrinc (***)
-
-Valor da retenção de contribuição previdenciária principal que deixou de ser efetuada em função de processo administrativo ou judicial.
-
-R$20,00
-
-valorAdic (****)
-
-Valor da retenção de contribuição previdenciária adicional que deixou de ser efetuada em função de processo administrativo ou judicial.
-
-R$10,00
-
-R$14,20 (R$6,00 + R$4,80 + R$3,40) (**)
-
-(*) Valor (R$ 120,00) relativo a deduções permitidas na legislação previdenciária, todavia sem campo próprio para serem informadas. (**) O total dos valores dos serviços prestados por segurados cuja atividade permita concessão de aposentadoria especial será: R$150,00 x 4% = R$6,00 R$160,00 x 3% = R$4,80 R$170,00 x 2% = R$3,40 (***) O número do processo da decisão judicial deve ser informado neste evento, no grupo {infoProcRetPr} e no evento "Tabela de Processos Administrativos/Judiciais" (R-1070). (****) o número do processo da decisão judicial deve ser informado neste evento, no grupo {infoProcRetAd} e no evento "Tabela de Processos Administrativos/Judiciais" (R-1070).
+{infoProcRetAd} e no evento "Tabela de Processos Administrativos/Judiciais" (R-1070).
 
 56
 
@@ -1396,41 +1289,95 @@ A Instrução Normativa vigente que disciplina essa matéria é a IN RFB nº 971
 
 58
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 segurados empregados e trabalhadores avulsos da associação, destinadas à previdência social e ao financiamento do benefício previsto nos arts. 57 e 58 da Lei nº 8.213, de 24 de julho de 1991, e daqueles concedidos em razão do grau de incidência de incapacidade laborativa decorrente dos riscos ambientais do trabalho (GILRAT)14.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-2. Conceito de associação desportiva que mantém equipe de futebol profissional 2.1. Considera-se associação desportiva, para efeito de informação neste evento, aquela que mantém equipe de futebol profissional filiada à federação de futebol do respectivo Estado e que seja organizada na forma da Lei nº 9.615, de 1998, ainda que mantenha outras modalidades desportivas15. Caso a associação desportiva não atenda esses requisitos, os recursos recebidos não devem ser informados neste evento, uma vez que não haverá substituição das contribuições previdenciárias, sendo a tributação dessa associação desportiva feita com base na folha de pagamento.
+segurados empregados e trabalhadores avulsos da associação, destinadas à previdência social e
 
-3. Conteúdo do evento 3.1. Neste evento deverá ser informado 1 (um) evento para cada estabelecimento da associação desportiva que mantém equipe de futebol profissional. Em cada um desses eventos será informado o estabelecimento beneficiário, o valor bruto total dos recursos recebidos e retidos por empresa que tenha repassado os recursos e o valor bruto recebido e retido por tipo de repasse. O valor da retenção deve corresponder a 5% do valor bruto recebido, conforme exemplo a seguir: Estabelecimentos da associação desportiva beneficiária XX
+ao financiamento do benefício previsto nos arts. 57 e 58 da Lei nº 8.213, de 24 de julho de 1991,
 
-Detalhamento dos recursos recebidos pelos estabelecimentos da associação de cada empresa que repassou recursos (A, B e C)
+e daqueles concedidos em razão do grau de incidência de incapacidade laborativa decorrente
 
-Valor total recebido {vlrTotlRec} = 30.000,00
+dos riscos ambientais do trabalho (GILRAT)14.
 
-Tipo de repasse: 1 - Patrocínio. Valor bruto = 20.000,00 Valor da retenção = 1.000,00 (5%)
+2. Conceito de associação desportiva que mantém equipe de futebol profissional
 
-Valor total retido {vlrTotalRet} = 1.500,00
+2.1. Considera-se associação desportiva, para efeito de informação neste evento, aquela que
 
-Tipo de repasse: 3 - Publicidade. Valor bruto = 10.000,00
+mantém equipe de futebol profissional filiada à federação de futebol do respectivo Estado e que
 
-CNPJ A{cnpjOrigRecurso} CNPJ XX01 {nrInscEstab}
+seja organizada na forma da Lei nº 9.615, de 1998, ainda que mantenha outras modalidades
 
-Detalhamento dos recursos recebidos por “tipo de repasse” de cada empresa A, B e C
+desportivas15. Caso a associação desportiva não atenda esses requisitos, os recursos recebidos
 
-Essas contribuições previdenciárias a cargo da empresa que são substituídas encontram-se previstas no art. 22, incisos I e II da Lei nº 8.212, de 1991. 15 Conforme prevê o art. 248, I da IN RFB nº 971, de 2009. 14
+não devem ser informados neste evento, uma vez que não haverá substituição das contribuições
+
+previdenciárias, sendo a tributação dessa associação desportiva feita com base na folha de
+
+pagamento.
+
+3. Conteúdo do evento
+
+3.1. Neste evento deverá ser informado 1 (um) evento para cada estabelecimento da associação
+
+desportiva que mantém equipe de futebol profissional. Em cada um desses eventos será
+
+informado o estabelecimento beneficiário, o valor bruto total dos recursos recebidos e retidos
+
+por empresa que tenha repassado os recursos e o valor bruto recebido e retido por tipo de
+
+repasse. O valor da retenção deve corresponder a 5% do valor bruto recebido, conforme
+
+exemplo a seguir:
+
+|  | Estabelecimentos |  |  | Detalhamento dos recursos recebidos |  | Detalhamento dos recursos recebidos por “tipo de repasse” de cada empresa A, B e C |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | da associação |  |  | pelos estabelecimentos da associação |  |  |
+|  | desportiva |  |  | de cada empresa que repassou |  |  |
+|  | beneficiária XX |  |  | recursos (A, B e C) |  |  |
+| CNPJ XX01 {nrInscEstab} |  |  | CNPJ A{cnpjOrigRecurso} Valor total recebido {vlrTotlRec} = 30.000,00 Valor total retido {vlrTotalRet} = 1.500,00 |  |  | Tipo de repasse: 1 - Patrocínio. Valor bruto = 20.000,00 Valor da retenção = 1.000,00 (5%) |
+|  |  |  |  |  |  | Tipo de repasse: 3 - Publicidade. Valor bruto = 10.000,00 |
+
+14 Essas contribuições previdenciárias a cargo da empresa que são substituídas encontram-se previstas no art. 22, incisos I e II da Lei nº 8.212, de 1991.
+
+15 Conforme prevê o art. 248, I da IN RFB nº 971, de 2009.
 
 59
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Valor da retenção = 500,00 (5%) CNPJ B {cnpjOrigRecurso} Valor total recebido {vlrTotlRec} = 40.000,00 Valor total retido {vlrTotalRet} = 2.000,00
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-CNPJ XX02 {nrInscEstab}
+|  |  | Valor da retenção = 500,00 (5%) |
+| --- | --- | --- |
+|  | CNPJ B {cnpjOrigRecurso} Valor total recebido {vlrTotlRec} = 40.000,00 Valor total retido {vlrTotalRet} = 2.000,00 | Tipo de repasse: 4 - Propaganda. Valor bruto = 40.000,00 Valor da retenção = 2.000,00 (5%) |
+| CNPJ XX02 {nrInscEstab} | CNPJ C {cnpjOrigRecurso} Valor total recebido {vlrTotalRec} = 150.000,00 Valor total retido {vlrTotalRet} = 7.500,00 | Tipo de repasse: 2 - Licenciamento de marcas e símbolo. Valor bruto = 50.000,00 Valor da retenção = 2.500,00 (5%) |
+|  |  | Tipo de repasse: 5 – Transmissão de espetáculos. Valor bruto = 100.000,00 Valor da retenção = 5.000,00 (5%) |
 
-CNPJ C {cnpjOrigRecurso} Valor total recebido {vlrTotalRec} = 150.000,00 Valor total retido {vlrTotalRet} = 7.500,00
+4. Contribuições sociais não substituídas
 
-Tipo de repasse: 4 - Propaganda. Valor bruto = 40.000,00 Valor da retenção = 2.000,00 (5%) Tipo de repasse: 2 - Licenciamento de marcas e símbolo. Valor bruto = 50.000,00 Valor da retenção = 2.500,00 (5%) Tipo de repasse: 5 – Transmissão de espetáculos. Valor bruto = 100.000,00 Valor da retenção = 5.000,00 (5%)
+4.1. As informações necessárias à apuração das contribuições previdenciárias de
 
-4. Contribuições sociais não substituídas 4.1. As informações necessárias à apuração das contribuições previdenciárias de responsabilidade da associação desportiva, não abrangidas pela contribuição substitutiva declarada nesta escrituração, quais sejam, as contribuições previdenciárias retidas dos segurados empregados, trabalhadores avulsos e contribuintes individuais, a contribuição previdenciária patronal incidente sobre a remuneração dos contribuintes individuais e as contribuições sociais destinadas a outras entidades e fundos, devem ser informadas em eventos próprios do eSocial.
+responsabilidade da associação desportiva, não abrangidas pela contribuição substitutiva
 
-5. Sociedade empresária que mantém equipe de futebol profissional 5.1. Em se tratando de associação desportiva organizada segundo um dos tipos regulados nos arts. 1.039 a 1.092 da Lei nº 10.406, de 2002 (Código Civil), que exerça outras atividades, a substituição das contribuições sobre a folha de pagamentos só abrange as remunerações dos segurados empregados vinculados às atividades diretamente ligadas à manutenção e à administração da equipe de futebol. Em relação às demais atividades, a entidade desportiva
+declarada nesta escrituração, quais sejam, as contribuições previdenciárias retidas dos
+
+segurados empregados, trabalhadores avulsos e contribuintes individuais, a contribuição
+
+previdenciária patronal incidente sobre a remuneração dos contribuintes individuais e as
+
+contribuições sociais destinadas a outras entidades e fundos, devem ser informadas em eventos
+
+próprios do eSocial.
+
+5. Sociedade empresária que mantém equipe de futebol profissional
+
+5.1. Em se tratando de associação desportiva organizada segundo um dos tipos regulados nos
+
+arts. 1.039 a 1.092 da Lei nº 10.406, de 2002 (Código Civil), que exerça outras atividades, a
+
+substituição das contribuições sobre a folha de pagamentos só abrange as remunerações dos
+
+segurados empregados vinculados às atividades diretamente ligadas à manutenção e à
+
+administração da equipe de futebol. Em relação às demais atividades, a entidade desportiva
 
 60
 
@@ -1452,37 +1399,38 @@ Exemplo: Empresa que repassou recursos (CNPJ - XX)
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Eventos
+| Eventos | Estabelecimento da empresa que repassou recursos |  | Detalhamento dos repasses efetuados |  | Detalhamento dos recursos repassados por “tipo de repasse” a associações desportivas A, B e C |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | pelos estabelecimentos |  |  |
+|  |  |  | patrocinadores para cada associação |  |  |
+|  |  |  | desportiva beneficiária |  |  |
+|  |  |  | (A, B e C) |  |  |
+| 1 | CNPJ XX01 | CNPJ A Valor total repassado = 30.000,00 Valor total retido = 1.500,00 |  |  | Tipo de repasse: Patrocínio. Valor bruto = 20.000,00 Valor da retenção = 1.000,00 (5%) |
+|  |  |  |  |  | Tipo de repasse: Publicidade. Valor bruto = 10.000,00 Valor da retenção = 500,00 (5%) |
+|  |  | CNPJ B Valor total repassado = 40.000,00 Valor total retido = 2.000,00 |  |  | Tipo de repasse: Propaganda. Valor bruto = 40.000,00 Valor da retenção = 2.000,00 (5%) |
+| 2 | CNPJ XX02 | CNPJ C Valor total repassado = 50.000,00 Valor total retido = 2.500,00 |  |  | Tipo de repasse: Licenciamento de marcas e símbolo. Valor bruto = 50.000,00 Valor da retenção = 2.500,00 (5%) |
 
-Estabelecimento da empresa que repassou recursos
+2.5. R-2050 – Comercialização da produção p/ produtor rural PJ/agroindústria
 
-Detalhamento dos repasses efetuados pelos estabelecimentos patrocinadores para cada associação desportiva beneficiária (A, B e C)
+Conceito do evento: é aquele pelo qual são enviadas as informações relativas à comercialização
 
-Detalhamento dos recursos repassados por “tipo de repasse” a associações desportivas A, B e C
+da produção rural ou agroindustrial, quando o produtor rural pessoa jurídica e a agroindústria
 
-CNPJ A
+estão sujeitos à contribuição previdenciária substitutiva sobre a receita bruta, proveniente da
 
-Tipo de repasse: Patrocínio. Valor bruto = 20.000,00 Valor da retenção = 1.000,00 (5%)
+comercialização da produção rural nos termos do art. 25, §7º da Lei nº 8.870, de 15 de abril de
 
-Valor total repassado = 30.000,00 1
+1994, na redação dada pelas Leis nº 10.256, de 9 de julho de 2001 e nº 13.606, de 09 de janeiro
 
-CNPJ XX01
+de 2018; e do art. 22-A da Lei nº 8.212, de 24 de julho de 1991, inserido pela Lei nº 10.256, de
 
-CNPJ XX02
+9 de julho de 2001, respectivamente.
 
-Valor total retido = 1.500,00
+Quem está obrigado: O produtor rural pessoa jurídica e a agroindústria quando sujeitos à
 
-Tipo de repasse: Publicidade. Valor bruto = 10.000,00 Valor da retenção = 500,00 (5%)
+contribuição previdenciária substitutiva sobre a receita bruta proveniente da comercialização
 
-CNPJ B Valor total repassado = 40.000,00 Valor total retido = 2.000,00
-
-Tipo de repasse: Propaganda. Valor bruto = 40.000,00 Valor da retenção = 2.000,00 (5%)
-
-CNPJ C Valor total repassado = 50.000,00 Valor total retido = 2.500,00
-
-Tipo de repasse: Licenciamento de marcas e símbolo. Valor bruto = 50.000,00 Valor da retenção = 2.500,00 (5%)
-
-2.5. R-2050 – Comercialização da produção p/ produtor rural PJ/agroindústria Conceito do evento: é aquele pelo qual são enviadas as informações relativas à comercialização da produção rural ou agroindustrial, quando o produtor rural pessoa jurídica e a agroindústria estão sujeitos à contribuição previdenciária substitutiva sobre a receita bruta, proveniente da comercialização da produção rural nos termos do art. 25, §7º da Lei nº 8.870, de 15 de abril de 1994, na redação dada pelas Leis nº 10.256, de 9 de julho de 2001 e nº 13.606, de 09 de janeiro de 2018; e do art. 22-A da Lei nº 8.212, de 24 de julho de 1991, inserido pela Lei nº 10.256, de 9 de julho de 2001, respectivamente. Quem está obrigado: O produtor rural pessoa jurídica e a agroindústria quando sujeitos à contribuição previdenciária substitutiva sobre a receita bruta proveniente da comercialização da produção rural, inclusive:
+da produção rural, inclusive:
 
 63
 
@@ -1542,29 +1490,53 @@ Serviço Nacional de Aprendizagem Rural - SENAR
 
 68
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Valor total da receita bruta por “tipo” de comercialização
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Estabelecimentos da agroindústria, que comercializam a produção
-
-CNPJ XX01 – Estabelecimento 1 Indicativo de comercialização: 1 Comercialização da produção por prod. rural PJ/agroindústria, exceto para entidades executoras do PAA. Valor total da comercialização = 80.000,00
-
-Valor da receita bruta total do estabelecimento no período = 100.000,00
-
-Indicativo de comercialização: 8 Comercialização da produção para entidade do Programa de Aquisição de Alimentos – PAA Valor total da comercialização = 20.000,00
-
-Valor da contribuição GILRAT = 80,00 (BC(*) = 80.000,00 e alíquota = 0,1%)
-
-Valor da contribuição previdenciária = 2.000,00 (BC(*) = 80.000,00 e alíquota = 2,5%)
-
-Valor da contribuição para o SENAR = 250,00 (BC(*) = 100.000,00 e alíquota = 0,25%) CNPJ XX02 Valor da receita bruta total do estabelecimento no período = 70.000,00
-
-Indicativo de comercialização: 9 Comercialização direta da produção no mercado externo Valor total da comercialização = 70.000,00
-
-Valor da contribuição previdenciária = 0,00 (BC(*) = 0,00 - imune) Valor da contribuição GILRAT = 0,00 (BC(*) = 0,00 - imune) Valor da contribuição para o SENAR = 175,00 (BC(*) = 70.000,00 e Alíquota = 0,25%)
+|  | Valor total da receita bruta por “tipo” |  |  | Estabelecimentos da agroindústria, que |  |
+| --- | --- | --- | --- | --- | --- |
+|  | de comercialização |  |  | comercializam a produção |  |
+|  | CNPJ XX01 – Estabelecimento 1 |  |  |  |  |
+|  | Indicativo de comercialização: 1 - |  |  | Valor da receita bruta total do estabelecimento no |  |
+|  | Comercialização da produção por |  |  | período = 100.000,00 |  |
+|  | prod. rural PJ/agroindústria, exceto |  |  |  |  |
+|  | para entidades executoras do PAA. |  |  |  |  |
+|  |  |  |  | Valor da contribuição previdenciária = 2.000,00 |  |
+|  | Valor total da comercialização |  |  |  |  |
+|  |  |  |  | (BC(*) = 80.000,00 e alíquota = 2,5%) |  |
+|  | = 80.000,00 |  |  |  |  |
+|  | Indicativo de comercialização: 8 - |  |  |  |  |
+|  |  |  |  | Valor da contribuição GILRAT = 80,00 |  |
+|  | Comercialização da produção para |  |  |  |  |
+|  |  |  |  | (BC(*) = 80.000,00 e alíquota = 0,1%) |  |
+|  | entidade do Programa de Aquisição |  |  |  |  |
+|  | de Alimentos – PAA |  |  |  |  |
+|  | Valor total da comercialização |  |  | Valor da contribuição para o SENAR = 250,00 |  |
+|  | = 20.000,00 |  |  | (BC(*) = 100.000,00 e alíquota = 0,25%) |  |
+|  | CNPJ XX02 |  |  |  |  |
+| Indicativo de comercialização: 9 - Comercialização direta da produção no mercado externo Valor total da comercialização = 70.000,00 |  |  |  | Valor da receita bruta total do estabelecimento no |  |
+|  |  |  |  | período = 70.000,00 |  |
+|  |  |  |  | Valor da contribuição previdenciária = 0,00 |  |
+|  |  |  |  | (BC(*) = 0,00 - imune) |  |
+|  |  |  |  | Valor da contribuição GILRAT = 0,00 |  |
+|  |  |  |  | (BC(*) = 0,00 - imune) |  |
+|  |  |  |  | Valor da contribuição para o SENAR = 175,00 |  |
+|  |  |  |  | (BC(*) = 70.000,00 e Alíquota = 0,25%) |  |
 
 (*) BC = Base de cálculo da contribuição social em destaque
 
-10. Informações sobre a suspensão da exigibilidade do crédito 10.1 Devem ser informados nos campos {vlrCPSusp}, {vlrRatSuspSusp} e {vlrSenarSusp}, do grupo {infoProc}, os valores de contribuição com exigibilidade suspensa autorizada no processo ({tpProc} e {nrProc}) referentes à base de cálculo informada em {vlrRecBruta} grupo {tipoCom} vinculados ao respectivo {indCom} grupo {tipoCom}. 10.2. A informação de processos administrativos/judiciais no grupo {infoProc} terá as seguintes validações:
+10. Informações sobre a suspensão da exigibilidade do crédito
+
+10.1 Devem ser informados nos campos {vlrCPSusp}, {vlrRatSuspSusp} e {vlrSenarSusp}, do
+
+grupo {infoProc}, os valores de contribuição com exigibilidade suspensa autorizada no
+
+processo ({tpProc} e {nrProc}) referentes à base de cálculo informada em {vlrRecBruta} grupo
+
+{tipoCom} vinculados ao respectivo {indCom} grupo {tipoCom}.
+
+10.2. A informação de processos administrativos/judiciais no grupo {infoProc} terá as seguintes
+
+validações:
 
 69
 
@@ -1602,39 +1574,58 @@ EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 - o campo {vlrR
 
 72
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 4. Regra do estabelecimento adquirente - CNPJ e CAEPF 4.1. A identificação do adquirente de produto rural ocorre no campo “{tpInscAdq} – tipo de inscrição do estabelecimento adquirente da produção”, pode ser informada com um CNPJ ou CAEPF. 4.2. Se o adquirente for pessoa física, a identificação do seu estabelecimento deve ser realizada exclusivamente pelo CAEPF. Assim, mesmo que possua CNPJ, o estabelecimento adquirente da pessoa física será sempre identificado, neste evento, por meio do seu CAEPF. Já o estabelecimento adquirente do produtor rural pessoa jurídica deve ser identificado por seu CNPJ.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-5. Conteúdo do evento 5.1. O adquirente da produção encaminhará um evento para cada estabelecimento e cada produtor rural, em um determinado período de apuração (mês). Assim, um evento pode conter as informações de diversas aquisições ocorridas num mesmo período de apuração, de um mesmo produtor rural, com seus valores apurados e somados. 5.2. Exemplo: Uma empresa (supermercado) fez diversas aquisições de produção rural, em 2 dos seus estabelecimentos, no mesmo mês de julho/XX, de 2 produtores rurais pessoas físicas, conforme quadro ilustrativo abaixo: Detalhamento da aquisição de Identificação Identificação produção rural do do {detAquis} Identificação Eventos estabelecimen da empresa produtor rural to da empresa Valor de Valor bruto (Haverá 3 Indicativo {ideContri} {ideEstabAdq pessoa física eventos) cada {vlrBruto} da Aquisição {ideProdutor} aquisição* uir} R$
+4. Regra do estabelecimento adquirente - CNPJ e CAEPF
 
-{indAquis}
+4.1. A identificação do adquirente de produto rural ocorre no campo “{tpInscAdq} – tipo de
 
-CNPJ 1 (14 posições) CNPJ da Fonte Pagadora (8 posições)
+inscrição do estabelecimento adquirente da produção”, pode ser informada com um CNPJ ou
 
-(R$)
+CAEPF.
 
-1.000,00 CPF 1
+4.2. Se o adquirente for pessoa física, a identificação do seu estabelecimento deve ser realizada
 
-Indicativo 1 Indicativo 1
+exclusivamente pelo CAEPF. Assim, mesmo que possua CNPJ, o estabelecimento adquirente
 
-CNPJ 2 (14 posições)
+da pessoa física será sempre identificado, neste evento, por meio do seu CAEPF.
 
-CPF 1
+Já o estabelecimento adquirente do produtor rural pessoa jurídica deve ser identificado por seu
 
-CNPJ 2
+CNPJ.
 
-CPF 2
+5. Conteúdo do evento
 
-Indicativo 4 Indicativo 1
+5.1. O adquirente da produção encaminhará um evento para cada estabelecimento e cada
 
-2.500,00 Evento 1
+produtor rural, em um determinado período de apuração (mês). Assim, um evento pode conter
 
-1.500,00 2.000,00 750,00 250,00 2.500,00 500,00
+as informações de diversas aquisições ocorridas num mesmo período de apuração, de um
 
-2.000,00 1.000,00 4.000,00
+mesmo produtor rural, com seus valores apurados e somados.
 
-Evento 2
+5.2. Exemplo: Uma empresa (supermercado) fez diversas aquisições de produção rural, em 2
 
-Evento 3
+dos seus estabelecimentos, no mesmo mês de julho/XX, de 2 produtores rurais pessoas físicas,
+
+conforme quadro ilustrativo abaixo:
+
+| Identificação da empresa {ideContri} | Identificação do estabelecimen to da empresa {ideEstabAdq uir} | Identificação do produtor rural pessoa física {ideProdutor} |  | Detalhamento da aquisição de |  |  |  |  |  |  | Eventos (Haverá 3 eventos) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | produção rural |  |  |  |  |  |  |  |
+|  |  |  |  | {detAquis} |  |  |  |  |  |  |  |
+|  |  |  | Indicativo da Aquisição {indAquis} |  |  | Valor de |  |  | Valor bruto |  |  |
+|  |  |  |  |  |  | cada |  |  | {vlrBruto} |  |  |
+|  |  |  |  |  |  | aquisição* |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | R$ |  |  |
+|  |  |  |  |  |  | (R$) |  |  |  |  |  |
+| CNPJ da Fonte Pagadora (8 posições) | CNPJ 1 (14 posições) | CPF 1 | Indicativo 1 |  | 1.000,00 |  |  | 2.500,00 |  |  | Evento 1 |
+|  |  |  |  |  | 1.500,00 |  |  |  |  |  |  |
+|  | CNPJ 2 (14 posições) | CPF 1 | Indicativo 1 |  | 2.000,00 |  |  | 2.000,00 |  |  | Evento 2 |
+|  |  |  | Indicativo 4 |  | 750,00 |  |  | 1.000,00 |  |  |  |
+|  |  |  |  |  | 250,00 |  |  |  |  |  |  |
+|  | CNPJ 2 | CPF 2 | Indicativo 1 |  | 2.500,00 |  |  | 4.000,00 |  |  | Evento 3 |
+|  |  |  |  |  | 500,00 |  |  |  |  |  |  |
 
 73
 
@@ -1686,217 +1677,192 @@ EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
 77
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 fabricados, não sujeitos à desoneração, só deverá ser informada nas situações previstas no item a seguir. 1.3. Para cada estabelecimento, a empresa deverá informar, de acordo com a Tabela 09, o código de cada atividade exercida, produto fabricado ou serviço prestado, sujeito à CPRB. Se uma empresa tem 05 estabelecimentos e somente 03 têm receitas sujeitas à incidência da CPRB, apenas as informações desses 03 estabelecimentos devem ser enviadas.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-ideContri/nrInsc nrInscEstab
+fabricados, não sujeitos à desoneração, só deverá ser informada nas situações previstas no item
 
-Empresa - CNPJ ESTAB 01 (CNPJ)
+a seguir.
 
-ESTAB 02 (CNPJ)
+1.3. Para cada estabelecimento, a empresa deverá informar, de acordo com a Tabela 09, o
 
-ESTAB 03 (CNPJ)
+código de cada atividade exercida, produto fabricado ou serviço prestado, sujeito à CPRB. Se
 
-1.4. O campo “Valor total da receita da atividade – {vlrRecBrutaAtiv}” deverá ser preenchido com o valor da receita bruta obtida em cada atividade, serviço ou produto sujeito à CPRB e deve corresponder ao somatório dos valores constantes das notas fiscais emitidas, e não poderá ser superior à receita bruta total do estabelecimento.
+uma empresa tem 05 estabelecimentos e somente 03 têm receitas sujeitas à incidência da CPRB,
 
-2. Quando parte das receitas da empresa não está desonerada 2.1. Caso a empresa exerça outras atividades, preste serviço ou fabrique outros produtos não sujeitos à desoneração e, o somatório das receitas obtidas com estas atividades, serviços ou fabricação desses itens for igual ou inferior a 5% da receita bruta total, a CPRB incidirá também sobre esta receita e, no campo “Código correspondente à atividade comercial, produto ou serviço” – {codAtivEcon}”, será informado o código genérico, do grupo IV da Tabela 09, Anexo I dos leiautes da EFD-Reinf, disponibilizado no sítio do SPED, correspondente à alíquota aplicada sobre a receita bruta da atividade, serviço ou produto desonerado, conforme exemplo abaixo: Receita bruta
+apenas as informações desses 03 estabelecimentos devem ser enviadas.
 
-Valor
+| ideContri/nrInsc | Empresa - CNPJ |  |  |
+| --- | --- | --- | --- |
+| nrInscEstab | ESTAB 01 (CNPJ) | ESTAB 02 (CNPJ) | ESTAB 03 (CNPJ) |
 
-% (***)
+1.4. O campo “Valor total da receita da atividade – {vlrRecBrutaAtiv}” deverá ser preenchido
 
-codAtivEcon
+com o valor da receita bruta obtida em cada atividade, serviço ou produto sujeito à CPRB e
 
-Alíquota
+deve corresponder ao somatório dos valores constantes das notas fiscais emitidas, e não poderá
 
-Receita bruta desonerada
+ser superior à receita bruta total do estabelecimento.
 
-300.000
+2. Quando parte das receitas da empresa não está desonerada
 
-96,77%
+2.1. Caso a empresa exerça outras atividades, preste serviço ou fabrique outros produtos não
 
-50040000(*)
+sujeitos à desoneração e, o somatório das receitas obtidas com estas atividades, serviços ou
 
-2,5%
+fabricação desses itens for igual ou inferior a 5% da receita bruta total, a CPRB incidirá também
 
-Receita Bruta Não Desonerada
+sobre esta receita e, no campo “Código correspondente à atividade comercial, produto ou
 
-10.000
+serviço” – {codAtivEcon}”, será informado o código genérico, do grupo IV da Tabela 09,
 
-3,23%
+Anexo I dos leiautes da EFD-Reinf, disponibilizado no sítio do SPED, correspondente à
 
-99990025 (**)
+alíquota aplicada sobre a receita bruta da atividade, serviço ou produto desonerado, conforme
 
-2,5%
+exemplo abaixo:
 
-Receita Bruta Total
+|  | Receita bruta |  |  | Valor |  |  | % (***) |  |  | codAtivEcon |  |  | Alíquota |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Receita bruta desonerada |  |  | 300.000 |  |  | 96,77% |  |  | 50040000(*) |  |  | 2,5% |  |  |
+| Receita Bruta Não Desonerada |  |  | 10.000 |  |  | 3,23% |  |  | 99990025 (**) |  |  | 2,5% |  |  |
+| Receita Bruta Total |  |  | 310.000 |  |  |  |  |  |  |  |  |  |  |  |
 
-310.000
+(*) Código da atividade econômica desonerada conforme Tabela 09;
 
-(*) Código da atividade econômica desonerada conforme Tabela 09; 78
+78
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 (**) Código da atividade econômica não desonerada conforme Tabela 09 Grupo IV; (***) Esse percentual (%) é obtido levando-se em consideração a receita bruta de todos os estabelecimentos da empresa, exceto no caso de obras de construção civil cuja matrícula seja de responsabilidade de empresas construtoras, enquadradas nos CNAE abrangidos pela desoneração, em que a apuração é realizada por obra, considerando o período em que foram matriculadas e poderão estar sujeitas ou não à desoneração.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-2.2. Na ocorrência de a receita bruta das atividades, prestação de serviços ou fabricação de produtos não desonerados, ultrapassar a 5% da receita bruta total, a empresa, em relação a esta receita, estará sujeita a tributação proporcional pela folha de pagamento e esta não será declarada na EFD-Reinf, mas no eSocial, cujo percentual de proporcionalidade será informado no campo {percRedContrib}, por meio do evento S-1280 do eSocial. Receita bruta (RB)
+(**) Código da atividade econômica não desonerada conforme Tabela 09 Grupo IV;
 
-Valor
+(***) Esse percentual (%) é obtido levando-se em consideração a receita bruta de todos os estabelecimentos da empresa, exceto no caso de obras de construção civil cuja matrícula seja de responsabilidade de empresas construtoras, enquadradas nos CNAE abrangidos pela desoneração, em que a apuração é realizada por obra, considerando o período em que foram matriculadas e poderão estar sujeitas ou não à desoneração.
 
-Percentual
+2.2. Na ocorrência de a receita bruta das atividades, prestação de serviços ou fabricação de
 
-Receita Bruta Desonerada
+produtos não desonerados, ultrapassar a 5% da receita bruta total, a empresa, em relação a esta
 
-300.000
+receita, estará sujeita a tributação proporcional pela folha de pagamento e esta não será
 
-85,71%
+declarada na EFD-Reinf, mas no eSocial, cujo percentual de proporcionalidade será informado
 
-Receita Bruta Não Desonerada
+no campo {percRedContrib}, por meio do evento S-1280 do eSocial.
 
-50.000
-
-14,29%
-
-Receita Bruta Total
-
-350.000
+|  | Receita bruta (RB) |  |  | Valor |  |  | Percentual |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Receita Bruta Desonerada |  |  | 300.000 |  |  | 85,71% |  |  |
+| Receita Bruta Não Desonerada |  |  | 50.000 |  |  | 14,29% |  |  |
+| Receita Bruta Total |  |  | 350.000 |  |  |  |  |  |
 
 % de proporcionalidade {percRedContrib}= RB não desonerada = 50.000 = 0,1429 RB Total 350.000
 
-3. Na falta de receita sujeita à CPRB 3.1. No período de apuração em que não houver receitas relativas às atividades, prestação de serviços ou fabricação de produtos desonerados, não há o que declarar neste evento.
+3. Na falta de receita sujeita à CPRB
 
-4. Os ajustes da base de cálculo da CPRB 4.1. As exclusões legais da receita bruta devem ser informadas no campo “Valor total das exclusões da receita bruta - “{vlrExcRecBruta}” e não podem ultrapassar a receita bruta total do estabelecimento declarante. Caso não haja exclusões, nesse campo deve ser informado o valor 0 (zero). Do mesmo modo, as adições legais devem ser informadas no campo “{vlrAdicRecBruta}” e, caso não existam, informe no referido campo o valor 0 (zero).
+3.1. No período de apuração em que não houver receitas relativas às atividades, prestação de
+
+serviços ou fabricação de produtos desonerados, não há o que declarar neste evento.
+
+4. Os ajustes da base de cálculo da CPRB
+
+4.1. As exclusões legais da receita bruta devem ser informadas no campo “Valor total das
+
+exclusões da receita bruta - “{vlrExcRecBruta}” e não podem ultrapassar a receita bruta total
+
+do estabelecimento declarante. Caso não haja exclusões, nesse campo deve ser informado o
+
+valor 0 (zero). Do mesmo modo, as adições legais devem ser informadas no campo
+
+“{vlrAdicRecBruta}” e, caso não existam, informe no referido campo o valor 0 (zero).
 
 79
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 4.2. As exclusões e adições da receita bruta informadas devem corresponder aos códigos descritos nos campos “tipo de ajuste - {tpAjuste}” e “código de ajuste – {codAjuste}”. 4.3. Os ajustes de acréscimos informados no campo “código de ajuste – {codAjuste}”= “3 Adição de valores diferidos em período (s) anterior (es) ”, referem-se a valores excluídos em competências anteriores, conforme a legislação de regência. 4.4. O sujeito passivo deve informar no campo “Valor da Base de Cálculo da contribuição previdenciária sobre a receita bruta – {vlrBcCPRB}”, o valor da receita bruta total do estabelecimento declarante, ajustada pelas exclusões e adições legais. Exemplo: ideContri nrInsc
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Empresa CNPJ
+4.2. As exclusões e adições da receita bruta informadas devem corresponder aos códigos
 
-nrInscEstab
+descritos nos campos “tipo de ajuste - {tpAjuste}” e “código de ajuste – {codAjuste}”.
 
-ESTAB 01 (CNPJ)
+4.3. Os ajustes de acréscimos informados no campo “código de ajuste – {codAjuste}”= “3 -
 
-ESTAB 02 (CNPJ)
+Adição de valores diferidos em período (s) anterior (es) ”, referem-se a valores excluídos em
 
-ESTAB 03 (CNPJ)
+competências anteriores, conforme a legislação de regência.
 
-vlrRecBrutaTotal vlrCPApurTotal vlrCPRBSuspTotal
+4.4. O sujeito passivo deve informar no campo “Valor da Base de Cálculo da contribuição
 
-60.000,00 1.025,00
+previdenciária sobre a receita bruta – {vlrBcCPRB}”, o valor da receita bruta total do
 
-100.000,00 1.500,00
+estabelecimento declarante, ajustada pelas exclusões e adições legais.
 
-200.000,00 4.250,00
+Exemplo:
 
-CodAtivEcon
-
-85171810
-
-85078000
-
-85049090
-
-85049040
-
-vlrRecBrutaAtiv
-
-20.000,00
-
-40.000,00
-
-100.000,00
-
-200.000,00
-
-vlrExcRecBruta (-)
-
-5.000,00 (*)
-
-20.000,00
-
-50.000,00
-
-50.000,00
-
-vlrAdicRecBruta (+)
-
-2.000,00 (**)
-
-4.000,00
-
-10.000,00
-
-20.00000
-
-vlrBcCPRB ()
-
-17.000,00
-
-24.000,00
-
-60.000,00
-
-170.000,00
-
-vlrCPRBapur
-
-425,00
-
-600,00
-
-1.500,00
-
-4.250,00
+| ideContri nrInsc | Empresa CNPJ |  |  |  |
+| --- | --- | --- | --- | --- |
+| nrInscEstab | ESTAB 01 (CNPJ) |  | ESTAB 02 (CNPJ) | ESTAB 03 (CNPJ) |
+| vlrRecBrutaTotal vlrCPApurTotal vlrCPRBSuspTotal | 60.000,00 1.025,00 |  | 100.000,00 1.500,00 | 200.000,00 4.250,00 |
+| CodAtivEcon | 85171810 | 85078000 | 85049090 | 85049040 |
+| vlrRecBrutaAtiv | 20.000,00 | 40.000,00 | 100.000,00 | 200.000,00 |
+| vlrExcRecBruta (-) | 5.000,00 (*) | 20.000,00 | 50.000,00 | 50.000,00 |
+| vlrAdicRecBruta (+) | 2.000,00 (**) | 4.000,00 | 10.000,00 | 20.00000 |
+| vlrBcCPRB () | 17.000,00 | 24.000,00 | 60.000,00 | 170.000,00 |
+| vlrCPRBapur | 425,00 | 600,00 | 1.500,00 | 4.250,00 |
 
 Detalhamento dos ajustes - exclusões e adições – referente ao {CodAtivEcon}=85171810
 
-Descrição
-
-Exclusões (*)
-
-tpAjuste (redução =0 / acréscimo = 1)
-
-4 Exportações diretas
-
-6 Vendas canceladas e os descontos incondicionais concedidos
-
-3 Adição de valores diferidos em período(s) anteriores(es)
-
-codAjuste (1 a 11)
-
-Adições (**)
+|  | Descrição |  |  | Exclusões (*) |  |  |  | Adições (**) |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| tpAjuste (redução =0 / acréscimo = 1) |  |  | 0 |  | 0 |  | 1 |  |  |
+| codAjuste (1 a 11) |  |  | 4 Exportações diretas |  | 6 Vendas canceladas e os descontos incondicionais concedidos |  | 3 Adição de valores diferidos em período(s) anteriores(es) |  |  |
 
 80
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 vlrAjuste (valor do ajuste)
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-4.000,00
+| vlrAjuste (valor do ajuste) | 4.000,00 | 1.000,00 | 2.000,00 |
+| --- | --- | --- | --- |
+| descAjuste (descrição resumida do ajuste) | Exportação | Venda cancelada | Valores diferidos |
+| dtAjuste (mês/ano) | AAAA-MM | AAAA-MM | AAAA-MM |
 
-1.000,00
+5. Registro do processo administrativo ou judicial
 
-2.000,00
+5.1. Existindo processo administrativo ou judicial que implique a suspensão da exigibilidade
 
-descAjuste (descrição resumida do ajuste)
+da contribuição previdenciária sobre a receita bruta, deverá ser informado no campo “Valor da
 
-Exportação
+contribuição previdenciária com exigibilidade suspensa – {vlrCPRBSusp}” o valor da
 
-Venda cancelada
+contribuição previdenciária não exigível, bem como, no campo “número do processo
 
-Valores diferidos
+administrativo/judicial – {nrProc}”, o número do processo, previamente cadastrado na Tabela
 
-dtAjuste (mês/ano)
+de processos administrativos/judiciais (R-1070).
 
-AAAA-MM
+6. A CPRB e as microempresas e empresas de pequeno porte optantes pelo Simples
 
-AAAA-MM
+Nacional
 
-AAAA-MM
+6.1. As ME e as EPP optantes pelo Simples Nacional, tributadas pelo anexo IV da Lei
 
-5. Registro do processo administrativo ou judicial 5.1. Existindo processo administrativo ou judicial que implique a suspensão da exigibilidade da contribuição previdenciária sobre a receita bruta, deverá ser informado no campo “Valor da contribuição previdenciária com exigibilidade suspensa – {vlrCPRBSusp}” o valor da contribuição previdenciária não exigível, bem como, no campo “número do processo administrativo/judicial – {nrProc}”, o número do processo, previamente cadastrado na Tabela de processos administrativos/judiciais (R-1070).
+Complementar nº 123, de 2006, que optarem pela contribuição previdenciária sobre a receita
 
-6. A CPRB e as microempresas e empresas de pequeno porte optantes pelo Simples Nacional 6.1. As ME e as EPP optantes pelo Simples Nacional, tributadas pelo anexo IV da Lei Complementar nº 123, de 2006, que optarem pela contribuição previdenciária sobre a receita bruta (CPRB), nos termos dos arts. 7º a 9º da Lei nº 12.546, de 14 de dezembro de 2011, estarão obrigadas ao envio deste evento.
+bruta (CPRB), nos termos dos arts. 7º a 9º da Lei nº 12.546, de 14 de dezembro de 2011, estarão
 
-7. Alíquota da CPRB 7.1. O código da atividade econômica informado no campo {codAtivEcon}, conforme Tabela 09, indicará a alíquota da CPRB e deve respeitar o período no qual ocorreu o fato gerador da contribuição. Portanto, as receitas vinculadas a cada código de atividade econômica da empresa devem ser informadas separadamente.
+obrigadas ao envio deste evento.
 
-2.8. R-2098 – Reabertura dos eventos da série R-2000 Conceito do evento: é aquele pelo qual se reabre o movimento de um período já encerrado, possibilitando o envio de retificações, de exclusões ou de novos eventos periódicos.
+7. Alíquota da CPRB
+
+7.1. O código da atividade econômica informado no campo {codAtivEcon}, conforme Tabela
+
+09, indicará a alíquota da CPRB e deve respeitar o período no qual ocorreu o fato gerador da
+
+contribuição. Portanto, as receitas vinculadas a cada código de atividade econômica da empresa
+
+devem ser informadas separadamente.
+
+2.8. R-2098 – Reabertura dos eventos da série R-2000
+
+Conceito do evento: é aquele pelo qual se reabre o movimento de um período já encerrado,
+
+possibilitando o envio de retificações, de exclusões ou de novos eventos periódicos.
 
 81
 
@@ -1962,69 +1928,116 @@ Informações adicionais: 1. Organização das informações por estabelecimento
 
 88
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Para a pessoa física, aplica-se o mesmo procedimento descrito no parágrafo anterior em relação a seus números de inscrição no Cadastro de Atividade Econômica da Pessoa Física (CAEPF), que, na estrutura organizacional deste evento equivalem a estabelecimentos. Dessa forma, o contribuinte declarante pessoa física poderá prestar as informações deste evento de forma centralizada em seu CPF ou distribuídas por cada um de seus CAEPF.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-2. Quebra das informações por arquivo Como regra geral, os rendimentos pagos ou creditados a um determinado beneficiário devem ser informados em um único arquivo xml, detalhando-se cada um dos pagamentos ou créditos efetuados. Há, no entanto, duas exceções a essa regra:
+Para a pessoa física, aplica-se o mesmo procedimento descrito no parágrafo anterior em relação
+
+a seus números de inscrição no Cadastro de Atividade Econômica da Pessoa Física (CAEPF),
+
+que, na estrutura organizacional deste evento equivalem a estabelecimentos. Dessa forma, o
+
+contribuinte declarante pessoa física poderá prestar as informações deste evento de forma
+
+centralizada em seu CPF ou distribuídas por cada um de seus CAEPF.
+
+2. Quebra das informações por arquivo
+
+Como regra geral, os rendimentos pagos ou creditados a um determinado beneficiário devem
+
+ser informados em um único arquivo xml, detalhando-se cada um dos pagamentos ou créditos
+
+efetuados. Há, no entanto, duas exceções a essa regra:
 
 a) Prestação das informações de forma descentralizada por estabelecimento; e
 
-b) Utilização do campo {ideEvtAdic} No primeiro caso, se o contribuinte presta suas informações de forma centralizada na matriz, todos os pagamentos e/ou créditos a uma determinada pessoa física, devem ser consolidados num único arquivo xml a ser transmitido para a EFD-Reinf. Por outro lado, se o contribuinte presta suas informações distribuindo-as por estabelecimentos, todos os pagamentos e/ou créditos a uma determinada pessoa física por um determinado estabelecimento, devem ser consolidados num arquivo xml do estabelecimento gerador da informação. Como exemplos, considere que uma empresa precisa informar pagamentos a duas pessoas físicas (João da Silva e Maria de Souza), que prestaram serviços na matriz e em duas de suas filiais, conforme demonstrado no quadro a seguir.
+b) Utilização do campo {ideEvtAdic}
 
-PF beneficiária
+No primeiro caso, se o contribuinte presta suas informações de forma centralizada na matriz,
 
-Estabelecimento que contratou
+todos os pagamentos e/ou créditos a uma determinada pessoa física, devem ser consolidados
 
-Valor dos serviços
+num único arquivo xml a ser transmitido para a EFD-Reinf. Por outro lado, se o contribuinte
 
-João da Silva
+presta suas informações distribuindo-as por estabelecimentos, todos os pagamentos e/ou
 
-Matriz
+créditos a uma determinada pessoa física por um determinado estabelecimento, devem ser
 
-2.000,00
+consolidados num arquivo xml do estabelecimento gerador da informação.
 
-João da Silva
+Como exemplos, considere que uma empresa precisa informar pagamentos a duas pessoas
 
-Filial São Paulo
+físicas (João da Silva e Maria de Souza), que prestaram serviços na matriz e em duas de suas
 
-4.000,00
+filiais, conforme demonstrado no quadro a seguir.
 
-Maria de Souza
-
-Matriz
-
-1.500,00
-
-Maria de Souza
-
-Filial São Paulo
-
-2.000,00
-
-Maria de Souza
-
-Filial Brasília
-
-3.000,00
+|  | PF beneficiária |  |  | Estabelecimento que contratou |  |  | Valor dos serviços |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| João da Silva |  |  | Matriz |  |  | 2.000,00 |  |  |
+| João da Silva |  |  | Filial São Paulo |  |  | 4.000,00 |  |  |
+| Maria de Souza |  |  | Matriz |  |  | 1.500,00 |  |  |
+| Maria de Souza |  |  | Filial São Paulo |  |  | 2.000,00 |  |  |
+| Maria de Souza |  |  | Filial Brasília |  |  | 3.000,00 |  |  |
 
 89
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Se o contribuinte opta por prestar suas informações de forma centralizada na matriz, deverá gerar dois arquivos, sendo um para João da Silva e outro para Maria de Souza. No arquivo a ser gerado para João da Silva, devem constar os dois pagamentos que totalizam R$ 6.000,00 e no arquivo destinado às informações da Maria de Souza, devem constar os três pagamentos que totalizam R$ 6.500,00. Por outro lado, se o contribuinte opta por prestar suas informações por estabelecimento, deve organizar seus arquivos da seguinte forma: Matriz: Dois arquivos, sendo um com informações do pagamento efetuado a João da Silva no valor de R$ 2.000,00 e outro arquivo com informações do pagamento efetuado a Maria de Souza no valor de R$ 1.500,00. Filial São Paulo: Dois arquivos, sendo um com informações do pagamento efetuado a João da Silva no valor de R$ 4.000,00 e outro arquivo com informações do pagamento efetuado a Maria de Souza no valor de R$ 2.000,00. Filial Brasília: Um arquivo com informações do pagamento efetuado a Maria de Souza no valor de R$ 3.000,00. No segundo caso, ou seja, com a utilização do campo {ideEvtAdic}, o contribuinte pode enviar mais de um arquivo para um mesmo beneficiário num mesmo estabelecimento. Para tanto, o contribuinte deve atribuir valores a este campo livremente, com números e caracteres que o identifiquem em conjunto com o campo cpfBenef, de forma única. Por exemplo, o contribuinte precisa enviar dois arquivos para um mesmo beneficiário, cujo CPF é 000.000.000-00. No quadro abaixo, são apresentadas sugestões de preenchimento para os dois arquivos:
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Descrição
+Se o contribuinte opta por prestar suas informações de forma centralizada na matriz, deverá
 
-CPF do beneficiário
+gerar dois arquivos, sendo um para João da Silva e outro para Maria de Souza. No arquivo a ser
 
-Arquivo 1
+gerado para João da Silva, devem constar os dois pagamentos que totalizam R$ 6.000,00 e no
 
-000.000.000-00
+arquivo destinado às informações da Maria de Souza, devem constar os três pagamentos que
 
-Arquivo 2
+totalizam R$ 6.500,00.
 
-000.000.000-00
+Por outro lado, se o contribuinte opta por prestar suas informações por estabelecimento, deve
 
-ideEvtAdic * ABC
+organizar seus arquivos da seguinte forma:
 
-* Note-se que, caso o campo {ideEvtAdic} do arquivo 2 não fosse preenchido, o evento seria recusado. Numa eventual retificação do arquivo 1 o campo {ideEvtAdic} deve ficar em branco e, numa retificação do arquivo 2, deve ser preenchido com “ABC”. Observações importantes:
+Matriz: Dois arquivos, sendo um com informações do pagamento efetuado a João da Silva no
+
+valor de R$ 2.000,00 e outro arquivo com informações do pagamento efetuado a Maria de
+
+Souza no valor de R$ 1.500,00.
+
+Filial São Paulo: Dois arquivos, sendo um com informações do pagamento efetuado a João da
+
+Silva no valor de R$ 4.000,00 e outro arquivo com informações do pagamento efetuado a Maria
+
+de Souza no valor de R$ 2.000,00.
+
+Filial Brasília: Um arquivo com informações do pagamento efetuado a Maria de Souza no valor
+
+de R$ 3.000,00.
+
+No segundo caso, ou seja, com a utilização do campo {ideEvtAdic}, o contribuinte pode enviar
+
+mais de um arquivo para um mesmo beneficiário num mesmo estabelecimento. Para tanto, o
+
+contribuinte deve atribuir valores a este campo livremente, com números e caracteres que o
+
+identifiquem em conjunto com o campo cpfBenef, de forma única.
+
+Por exemplo, o contribuinte precisa enviar dois arquivos para um mesmo beneficiário, cujo
+
+CPF é 000.000.000-00. No quadro abaixo, são apresentadas sugestões de preenchimento para
+
+os dois arquivos:
+
+|  | Descrição |  |  | CPF do beneficiário |  |  | ideEvtAdic * |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Arquivo 1 |  |  | 000.000.000-00 |  |  |  |  |  |
+| Arquivo 2 |  |  | 000.000.000-00 |  |  | ABC |  |  |
+
+* Note-se que, caso o campo {ideEvtAdic} do arquivo 2 não fosse preenchido, o evento seria
+
+recusado. Numa eventual retificação do arquivo 1 o campo {ideEvtAdic} deve ficar em branco
+
+e, numa retificação do arquivo 2, deve ser preenchido com “ABC”.
+
+Observações importantes:
 
 90
 
@@ -2134,163 +2147,137 @@ e) R$ 7.000,00 em 25/02/20XX – Juros sobre Capital Próprio.
 
 95
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Além das variáveis acima, sabe-se que o beneficiário tem direito à parcela isenta 65 anos, no valor de R$ 1.903,98 e também possui 2 dependentes e paga R$ 2.000,00 a título de pensão alimentícia. Para o exemplo, será utilizada a seguinte tabela progressiva: Base de Cálculo (R$)
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Alíquota (%)
+Além das variáveis acima, sabe-se que o beneficiário tem direito à parcela isenta 65 anos, no
 
-Dedução do IR (R$)
+valor de R$ 1.903,98 e também possui 2 dependentes e paga R$ 2.000,00 a título de pensão
 
-Até R$ 1.903,98
+alimentícia.
 
-0,0
+Para o exemplo, será utilizada a seguinte tabela progressiva:
 
-R$ 0,00
+| Base de Cálculo (R$) | Alíquota (%) | Dedução do IR (R$) |
+| --- | --- | --- |
+| Até R$ 1.903,98 | 0,0 | R$ 0,00 |
+| De R$ 1.903,99 a R$ 2.826,65 | 7,5 | R$ 142,80 |
+| De R$ 2.826,66 a R$ 3.751,05 | 15 | R$ 354,80 |
+| De R$ 3.751,06 a R$ 4.664,68 | 22,5 | R$ 636,13 |
+| Acima de R$ 4.664,68 | 27,5 | R$ 869,36 |
 
-De R$ 1.903,99 a R$ 2.826,65
+Considerar também para o exemplo dado, que o valor da parcela isenta 65 anos é de R$ 1.903,98
 
-7,5
-
-R$ 142,80
-
-De R$ 2.826,66 a R$ 3.751,05
-
-15
-
-R$ 354,80
-
-De R$ 3.751,06 a R$ 4.664,68
-
-22,5
-
-R$ 636,13
-
-Acima de R$ 4.664,68
-
-27,5
-
-R$ 869,36
-
-Considerar também para o exemplo dado, que o valor da parcela isenta 65 anos é de R$ 1.903,98 e que a dedução por dependente é de R$ 189,59.
+e que a dedução por dependente é de R$ 189,59.
 
 96
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-natRend
-
-12009 1
-
-12010 2
-
-12011 3
-
-12001 4
-
-12016 5
-
-dtFG:
-
-10/02/20XX
-
-15/02/20XX
-
-18/02/20XX
-
-20/02/20XX
-
-25/02/20XX
-
-vlrRendBruto
-
-1.000,00
-
-7.000,00
-
-2.000,00
-
-10.000,00
-
-7.000,00
-
-vlrRendTrib
-
-0,00
-
-6.096,02
-
-2.000,00
-
-7.000,00
-
-vlrIR
-
-0,00
-
-202,72
-
-500,05
-
-1500,00
-
-indTpDeducao
-
-5e7
-
-vlrDepen
-
-2.379,18
-
-tpIsencao vlrIsento
-
-2 1.000,00
-
-2 903,98
+| natRend | 12009 1 | 12010 2 | 12011 3 | 12001 4 | 12016 5 |
+| --- | --- | --- | --- | --- | --- |
+| dtFG: | 10/02/20XX | 15/02/20XX | 18/02/20XX | 20/02/20XX | 25/02/20XX |
+| vlrRendBruto | 1.000,00 | 7.000,00 | 2.000,00 | 10.000,00 | 7.000,00 |
+| vlrRendTrib | 0,00 | 6.096,02 | 2.000,00 |  | 7.000,00 |
+| vlrIR | 0,00 | 202,72 | 500,05 |  | 1500,00 |
+| indTpDeducao |  | 5 e 7 |  |  |  |
+| vlrDepen |  | 2.379,18 |  |  |  |
+| tpIsencao | 2 | 2 |  |  |  |
+| vlrIsento | 1.000,00 | 903,98 |  |  |  |
 
 OBS.:
 
-a)
+a) As deduções relativas a dependente para este exemplo, totalizam R$ 2.379,18 que corresponde a 189,59
 
-As deduções relativas a dependente para este exemplo, totalizam R$ 2.379,18 que corresponde a 189,59 (valor fixado pela legislação para cada dependente) multiplicado por 2 dependentes + R$ 2.000,00 relativo a pensão alimentícia.
+(valor fixado pela legislação para cada dependente) multiplicado por 2 dependentes + R$ 2.000,00 relativo a pensão alimentícia. b) O valor das deduções faz parte do rendimento tributável. c) O valor do rendimento isento não deve ser somado ao rendimento tributável. Ambos devem ser
 
-b) O valor das deduções faz parte do rendimento tributável.
+informados separadamente. d) O cálculo do imposto é realizado a cada novo pagamento/crédito, considerando os valores dos
 
-c) O valor do rendimento isento não deve ser somado ao rendimento tributável. Ambos devem ser informados separadamente.
+pagamentos/créditos anteriores, bem como as respectivas deduções e isenções, conforme o exemplo dado.
 
-d) O cálculo do imposto é realizado a cada novo pagamento/crédito, considerando os valores dos pagamentos/créditos anteriores, bem como as respectivas deduções e isenções, conforme o exemplo dado. 1 Não há rendimento tributável, pois o valor da parcela isenta 65 anos é maior que o rendimento bruto. 2 O rendimento isento, no valor de R$ 903,98, corresponde à diferença entre R$ 1.903,98 e o valor isento considerado no pagamento anterior. A base de cálculo do IRRF = R$ 3.716,84, corresponde a vlrRendTrib de 10/02/20XX + vlrRendTrib de 15/02/20XX - vlrDeducao - vlrDepen (R$ 0,00 + R$ 6.096,02 - R$ 379,18 R$ 2.000,00). Se enquadra na 3ª faixa da tabela progressiva, por tanto a alíquota é 15% com dedução de R$ 354,80. Imposto é de R$ 202,72 (R$ 3.716,84 * 15% = R$ 557,52 - 354,80 = R$ 202,72) 3 Base de cálculo do IRRF = R$ 5.716,84, corresponde a vlrRendTrib de 10/02/20XX + vlrRendTrib de 15/02/20XX + vlrRendTrib de 18/02/20XX - vlrDeducao - vlrDepen (R$ 0,00 + R$ 6.096,02 + R$ 2.000,00 R$ 379,18 - R$ 2.000,00). Se enquadra na 5ª faixa da tabela progressiva, por tanto a alíquota é 27,5% com dedução de R$ 869,36. Imposto é de R$ 188,32 (R$ 5.716,84 * 27,5% = R$ 1.572,13 - 869,36 = R$ 702,77). Do valor apurado, devemos subtrair também o que já foi descontado nos pagamentos anteriores, ou seja, R$ 702,77 202,72, que corresponde a R$ 500,05. 4 Considerando que Distribuição de Lucros não é tributado nos termos da legislação vigente, os campos {vlrRendTrib} e {vlrIR} não são informados. 5
+1 Não há rendimento tributável, pois o valor da parcela isenta 65 anos é maior que o rendimento bruto.
 
-Pagamento ou crédito de Juros Sobre Capital Próprio (JCP) tem tributação exclusiva na fonte, ou seja, não deve
+2 O rendimento isento, no valor de R$ 903,98, corresponde à diferença entre R$ 1.903,98 e o valor isento considerado no pagamento anterior. A base de cálculo do IRRF = R$ 3.716,84, corresponde a vlrRendTrib de 10/02/20XX + vlrRendTrib de 15/02/20XX - vlrDeducao - vlrDepen (R$ 0,00 + R$ 6.096,02 - R$ 379,18 - R$ 2.000,00). Se enquadra na 3ª faixa da tabela progressiva, por tanto a alíquota é 15% com dedução de R$ 354,80. Imposto é de R$ 202,72 (R$ 3.716,84 * 15% = R$ 557,52 - 354,80 = R$ 202,72)
 
-ser somado aos demais rendimentos do mês. Sua tributação é realizada aplicando-se diretamente a alíquota definida na legislação, que neste caso é de 15%.
+3 Base de cálculo do IRRF = R$ 5.716,84, corresponde a vlrRendTrib de 10/02/20XX + vlrRendTrib de 15/02/20XX + vlrRendTrib de 18/02/20XX - vlrDeducao - vlrDepen (R$ 0,00 + R$ 6.096,02 + R$ 2.000,00 - R$ 379,18 - R$ 2.000,00). Se enquadra na 5ª faixa da tabela progressiva, por tanto a alíquota é 27,5% com dedução de R$ 869,36. Imposto é de R$ 188,32 (R$ 5.716,84 * 27,5% = R$ 1.572,13 - 869,36 = R$ 702,77). Do valor apurado, devemos subtrair também o que já foi descontado nos pagamentos anteriores, ou seja, R$ 702,77 - 202,72, que corresponde a R$ 500,05.
 
-Na situação em que o rendimento de natureza tributável possui valor que se enquadra na primeira faixa da tabela progressiva (até R$ 1.903,98), esse valor deve ser considerado nos campos de rendimento bruto {vlrRendBruto} e rendimento tributável {vlrRendTrib} mesmo que não tenha valor a ser retido {vlrIR} já que a alíquota para essa faixa é 0%. No exemplo abaixo foi considerado um pagamento de natureza tributável no valor de R$1.900,00 sem nenhuma dedução ou isenção.
+4 Considerando que Distribuição de Lucros não é tributado nos termos da legislação vigente, os campos {vlrRendTrib} e {vlrIR} não são informados.
+
+5 Pagamento ou crédito de Juros Sobre Capital Próprio (JCP) tem tributação exclusiva na fonte, ou seja, não deve
+
+ser somado aos demais rendimentos do mês. Sua tributação é realizada aplicando-se diretamente a alíquota definida
+
+na legislação, que neste caso é de 15%.
+
+Na situação em que o rendimento de natureza tributável possui valor que se enquadra na
+
+primeira faixa da tabela progressiva (até R$ 1.903,98), esse valor deve ser considerado nos
+
+campos de rendimento bruto {vlrRendBruto} e rendimento tributável {vlrRendTrib} mesmo
+
+que não tenha valor a ser retido {vlrIR} já que a alíquota para essa faixa é 0%. No exemplo
+
+abaixo foi considerado um pagamento de natureza tributável no valor de R$1.900,00 sem
+
+nenhuma dedução ou isenção.
 
 97
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 natRend
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-12009
+| natRend | 12009 |
+| --- | --- |
+| dtFG: | 10/02/20XX |
+| vlrRendBruto | 1.900,00 |
+| vlrRendTrib | 1.900,00 |
+| vlrIR | 0,00 |
+| indTpDeducao |  |
+| vlrDepen |  |
+| tpIsencao |  |
+| vlrIsento |  |
 
-dtFG:
+9. Rendimentos recebidos acumuladamente - RRA
 
-10/02/20XX
+Rendimentos recebidos acumuladamente devem ser informados de acordo com a legislação
 
-vlrRendBruto
+vigente do imposto de renda com vistas a propiciar forma de tributação específica, mais
 
-1.900,00
+benéfica ao beneficiário dos rendimentos. Devem ser informados como RRA, apenas os
 
-vlrRendTrib
+rendimentos relativos a anos-calendário anteriores ao do recebimento, inclusive aqueles
 
-1.900,00
+oriundos de decisões das Justiças do Trabalho, Federal, Estaduais e do Distrito Federal.
 
-vlrIR
+No campo “indicativo da origem dos recursos”, deve ser informada a opção “recursos do
 
-0,00
+próprio declarante” nos casos em que o próprio declarante é o devedor dos rendimentos pagos
 
-indTpDeducao vlrDepen tpIsencao vlrIsento
+ao beneficiário, ou seja, o declarante utiliza seus próprios recursos para efetuar o pagamento.
 
-9. Rendimentos recebidos acumuladamente - RRA Rendimentos recebidos acumuladamente devem ser informados de acordo com a legislação vigente do imposto de renda com vistas a propiciar forma de tributação específica, mais benéfica ao beneficiário dos rendimentos. Devem ser informados como RRA, apenas os rendimentos relativos a anos-calendário anteriores ao do recebimento, inclusive aqueles oriundos de decisões das Justiças do Trabalho, Federal, Estaduais e do Distrito Federal. No campo “indicativo da origem dos recursos”, deve ser informada a opção “recursos do próprio declarante” nos casos em que o próprio declarante é o devedor dos rendimentos pagos ao beneficiário, ou seja, o declarante utiliza seus próprios recursos para efetuar o pagamento. Já a opção “recursos de terceiros” é utilizada em pagamentos de processos judiciais em que uma instituição financeira é designada pela justiça para fazer o pagamento ao beneficiário. Nesse segundo caso, o juiz determina que o devedor faça um depósito judicial na instituição financeira que fará o pagamento. O contribuinte poderá fazer uma breve descrição dos RRA no campo {descRRA} para facilitar o entendimento ou a razão do pagamento efetuado. Por fim, deverá informar o número de meses relativos aos RRA e, se for uma instituição financeira responsável apenas pelo repasse dos valores, ou seja, não é a devedora de fato, o CNPJ da empresa que repassou os recursos para o pagamento.
+Já a opção “recursos de terceiros” é utilizada em pagamentos de processos judiciais em que
 
-10. Informações de rendimentos decorrentes de processos judiciais Caso o rendimento pago seja proveniente de processo(s) judicial(is), o contribuinte declarante deve identificar o processo que deu causa ao pagamento e as respectivas despesas com o processo, inclusive com advogados que atuaram no mesmo.
+uma instituição financeira é designada pela justiça para fazer o pagamento ao beneficiário.
+
+Nesse segundo caso, o juiz determina que o devedor faça um depósito judicial na instituição
+
+financeira que fará o pagamento.
+
+O contribuinte poderá fazer uma breve descrição dos RRA no campo {descRRA} para facilitar
+
+o entendimento ou a razão do pagamento efetuado.
+
+Por fim, deverá informar o número de meses relativos aos RRA e, se for uma instituição
+
+financeira responsável apenas pelo repasse dos valores, ou seja, não é a devedora de fato, o
+
+CNPJ da empresa que repassou os recursos para o pagamento.
+
+10. Informações de rendimentos decorrentes de processos judiciais
+
+Caso o rendimento pago seja proveniente de processo(s) judicial(is), o contribuinte declarante
+
+deve identificar o processo que deu causa ao pagamento e as respectivas despesas com o
+
+processo, inclusive com advogados que atuaram no mesmo.
 
 98
 
@@ -2334,63 +2321,53 @@ EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
 f) valor do rendimento tributável correspondente à retenção que deixou de ser efetuada;
 
-g) valor das deduções do rendimento tributável correspondentes à retenção que deixou de ser efetuada. Importante: Observar no preenchimento dos campos, as regras estabelecidas na Tabela 01;
+g) valor das deduções do rendimento tributável correspondentes à retenção que deixou de ser
 
-14. Plano privado coletivo empresarial de assistência à saúde As informações relacionadas a plano privado coletivo empresarial de assistência à saúde (plano de saúde) são classificadas em:
+efetuada.
+
+Importante: Observar no preenchimento dos campos, as regras estabelecidas na Tabela 01;
+
+14. Plano privado coletivo empresarial de assistência à saúde
+
+As informações relacionadas a plano privado coletivo empresarial de assistência à saúde (plano
+
+de saúde) são classificadas em:
 
 a) coparticipação do beneficiário do plano no seu custeio;
 
-b) reembolso de despesas pagas pelo beneficiário diretamente ao prestador de serviços de saúde (médico, dentista, clínica, hospital etc.). No primeiro caso, trata-se de uma dedução do rendimento tributável do beneficiário que deverá ser informada tanto em relação ao próprio beneficiário como em relação a seus dependentes, para os quais haja coparticipação do beneficiário, que é descontada de seu rendimento tributável. No segundo caso, tem-se os valores pagos pelo próprio beneficiário ou seu dependente diretamente ao prestador de serviços de saúde que é reembolsado no âmbito do plano de saúde. Exemplo: Beneficiário/dependentes
+b) reembolso de despesas pagas pelo beneficiário diretamente ao prestador de serviços de saúde
 
-Descrição
+(médico, dentista, clínica, hospital etc.).
 
-Operadora do plano
+No primeiro caso, trata-se de uma dedução do rendimento tributável do beneficiário que deverá
 
-Valor
+ser informada tanto em relação ao próprio beneficiário como em relação a seus dependentes,
 
-Beneficiário (titular do plano)
+para os quais haja coparticipação do beneficiário, que é descontada de seu rendimento
 
-Coparticipação
+tributável.
 
-Operadora ABC
+No segundo caso, tem-se os valores pagos pelo próprio beneficiário ou seu dependente
 
-250,00
+diretamente ao prestador de serviços de saúde que é reembolsado no âmbito do plano de saúde.
 
-Dependente A
+Exemplo:
 
-Coparticipação
-
-Operadora ABC
-
-150,00
-
-Dependente B
-
-Coparticipação
-
-Operadora ABC
-
-100,00
-
-Beneficiário (titular do plano)
-
-Reembolso
-
-Operadora ABC
-
-750,00
-
-Dependente C
-
-Reembolso
-
-Operadora DEF
-
-900,00
+|  | Beneficiário/dependentes |  |  | Descrição |  |  | Operadora do plano |  |  | Valor |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Beneficiário (titular do plano) |  |  | Coparticipação |  |  | Operadora ABC |  |  | 250,00 |  |  |
+| Dependente A |  |  | Coparticipação |  |  | Operadora ABC |  |  | 150,00 |  |  |
+| Dependente B |  |  | Coparticipação |  |  | Operadora ABC |  |  | 100,00 |  |  |
+| Beneficiário (titular do plano) |  |  | Reembolso |  |  | Operadora ABC |  |  | 750,00 |  |  |
+| Dependente C |  |  | Reembolso |  |  | Operadora DEF |  |  | 900,00 |  |  |
 
 Observações relativas ao exemplo acima:
 
-a) Note-se que os valores de coparticipação são descontados do rendimento tributável do beneficiário. Portanto, se o beneficiário teria direito a receber R$ 10.000,00, com os descontos da coparticipação do exemplo acima, teria a receber R$ 9.500,00.
+a) Note-se que os valores de coparticipação são descontados do rendimento tributável do
+
+beneficiário. Portanto, se o beneficiário teria direito a receber R$ 10.000,00, com os descontos
+
+da coparticipação do exemplo acima, teria a receber R$ 9.500,00.
 
 102
 
@@ -2412,59 +2389,53 @@ b) endereço do beneficiário no exterior e telefone;
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-c) forma de tributação, conforme opções disponíveis na Tabela 02, anexa aos leiautes da EFDReinf, cujas opções são descritas a seguir: Código
+c) forma de tributação, conforme opções disponíveis na Tabela 02, anexa aos leiautes da EFD-
 
-Descrição
+Reinf, cujas opções são descritas a seguir:
 
-10
+| Código | Descrição |
+| --- | --- |
+| 10 | Retenção do IRRF - alíquota padrão. |
+| 11 | Retenção do IRRF - alíquota da tabela progressiva. |
+| 12 | Retenção do IRRF - alíquota diferenciada (países com tributação favorecida). |
+| 13 | Retenção do IRRF - alíquota limitada conforme cláusula em convênio. |
+| 30 | Retenção do IRRF - outras hipóteses. |
+| 40 | Não retenção do IRRF - isenção estabelecida em convênio. |
+| 41 | Não retenção do IRRF - isenção prevista em lei interna |
+| 42 | Não retenção do IRRF - alíquota zero prevista em lei interna |
+| 43 | Não retenção do IRRF - pagamento antecipado do imposto |
+| 44 | Não retenção do IRRF - medida Judicial |
+| 50 | Não retenção do IRRF - outras hipóteses |
 
-Retenção do IRRF - alíquota padrão.
+Havendo retenção de imposto de renda, deve ser informado um dos códigos entre 10 (inclusive)
 
-11
+e 30 (inclusive), observando a definição da alíquota aplicada no cálculo do valor do imposto.
 
-Retenção do IRRF - alíquota da tabela progressiva.
+Não havendo retenção, deve-se informar uma das opções a partir do código 40.
 
-12
+16. Benefícios previdenciários – eSocial x EFD-Reinf
 
-Retenção do IRRF - alíquota diferenciada (países com tributação favorecida).
+Benefícios previdenciários pagos pelo INSS, relativos ao Regime Geral de Previdência Social
 
-13
+e os benefícios de previdência complementar, devem ser informados pela EFD-Reinf. Já os
 
-Retenção do IRRF - alíquota limitada conforme cláusula em convênio.
+benefícios previdenciários pagos por Regimes Próprios de Previdência Social da União, de
 
-30
+estados ou de municípios, devem ser informados através do eSocial, utilizando-se dos leiautes
 
-Retenção do IRRF - outras hipóteses.
+específicos e seguindo as instruções contidas no manual daquela escrituração digital.
 
-40
+17. Retenção de imposto de renda por órgão público distrital, estadual e municipal
 
-Não retenção do IRRF - isenção estabelecida em convênio.
+Os órgãos da administração pública das esferas distrital, estadual e municipal não recolhem os
 
-41
+valores retidos de imposto de renda a qualquer título, no entanto, devem prestar as respectivas
 
-Não retenção do IRRF - isenção prevista em lei interna
+informações na EFD-Reinf na forma estabelecida nos leiautes e nesse manual de orientação. As
 
-42
+informações prestadas relativas aos tributos retidos não serão incluídas na DCTFWeb, porém
 
-Não retenção do IRRF - alíquota zero prevista em lei interna
-
-43
-
-Não retenção do IRRF - pagamento antecipado do imposto
-
-44
-
-Não retenção do IRRF - medida Judicial
-
-50
-
-Não retenção do IRRF - outras hipóteses
-
-Havendo retenção de imposto de renda, deve ser informado um dos códigos entre 10 (inclusive) e 30 (inclusive), observando a definição da alíquota aplicada no cálculo do valor do imposto. Não havendo retenção, deve-se informar uma das opções a partir do código 40.
-
-16. Benefícios previdenciários – eSocial x EFD-Reinf Benefícios previdenciários pagos pelo INSS, relativos ao Regime Geral de Previdência Social e os benefícios de previdência complementar, devem ser informados pela EFD-Reinf. Já os benefícios previdenciários pagos por Regimes Próprios de Previdência Social da União, de estados ou de municípios, devem ser informados através do eSocial, utilizando-se dos leiautes específicos e seguindo as instruções contidas no manual daquela escrituração digital.
-
-17. Retenção de imposto de renda por órgão público distrital, estadual e municipal Os órgãos da administração pública das esferas distrital, estadual e municipal não recolhem os valores retidos de imposto de renda a qualquer título, no entanto, devem prestar as respectivas informações na EFD-Reinf na forma estabelecida nos leiautes e nesse manual de orientação. As informações prestadas relativas aos tributos retidos não serão incluídas na DCTFWeb, porém alimentarão os sistemas de malha fiscal da Receita Federal, em substituição à DIRF. Portanto,
+alimentarão os sistemas de malha fiscal da Receita Federal, em substituição à DIRF. Portanto,
 
 104
 
@@ -2540,85 +2511,111 @@ a) tipo de processo (administrativo ou judicial) e respectivo número. O process
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-b) código do indicativo de suspensão, caso tenha sido informado pelo contribuinte no momento de cadastramento do processo no evento R-1070 (vide regras específicas no capítulo destinado ao R-1070 neste manual);
+b) código do indicativo de suspensão, caso tenha sido informado pelo contribuinte no momento
 
-c) Valor das bases de cálculo, depósito judicial se houver e/ou respectivos tributos que não foram recolhidos, elencados a seguir, se aplicável: •
+de cadastramento do processo no evento R-1070 (vide regras específicas no capítulo destinado
 
-Imposto de renda;
+ao R-1070 neste manual);
 
-Contribuição social sobre lucro líquido (CSLL);
+c) Valor das bases de cálculo, depósito judicial se houver e/ou respectivos tributos que não
 
-Cofins;
+foram recolhidos, elencados a seguir, se aplicável:
 
-Pis/Pasep.
+• Imposto de renda;
 
-11. Pessoas jurídicas domiciliadas no exterior Pagamentos efetuados a residentes no exterior para fins fiscais obedece a uma dinâmica própria de tributação e precisam ser detalhados com informações que seguem:
+• Contribuição social sobre lucro líquido (CSLL);
 
-a) número de identificação fiscal (NIF) é o número fornecido pelo órgão de administração tributária no exterior indicador de pessoa física ou jurídica. Corresponde ao CPF ou CNPJ no Brasil. O NIF poderá não ser informado se o país do beneficiário residente ou domiciliado no exterior não exige NIF, ou seja, o país não possui Número de Identificação Fiscal ou nos demais casos em que, de acordo com as regras do órgão de administração tributária no exterior, o beneficiário do rendimento está dispensado deste número; ou seja, embora o País possua o número de identificação fiscal, o beneficiário não é obrigado a se cadastrar.
+• Cofins;
+
+• Pis/Pasep.
+
+11. Pessoas jurídicas domiciliadas no exterior
+
+Pagamentos efetuados a residentes no exterior para fins fiscais obedece a uma dinâmica própria
+
+de tributação e precisam ser detalhados com informações que seguem:
+
+a) número de identificação fiscal (NIF) é o número fornecido pelo órgão de administração
+
+tributária no exterior indicador de pessoa física ou jurídica. Corresponde ao CPF ou CNPJ no
+
+Brasil. O NIF poderá não ser informado se o país do beneficiário residente ou domiciliado no
+
+exterior não exige NIF, ou seja, o país não possui Número de Identificação Fiscal ou nos demais
+
+casos em que, de acordo com as regras do órgão de administração tributária no exterior, o
+
+beneficiário do rendimento está dispensado deste número; ou seja, embora o País possua o
+
+número de identificação fiscal, o beneficiário não é obrigado a se cadastrar.
 
 b) endereço do beneficiário no exterior e telefone;
 
-c) forma de tributação, conforme opções disponíveis na Tabela 02, anexa aos leiautes da EFDReinf, cujas opções são descritas a seguir: Código
+c) forma de tributação, conforme opções disponíveis na Tabela 02, anexa aos leiautes da EFD-
 
-Descrição
+Reinf, cujas opções são descritas a seguir:
 
-10
-
-Retenção do IRRF - alíquota padrão.
-
-11
-
-Retenção do IRRF - alíquota da tabela progressiva.
-
-12
-
-Retenção do IRRF - alíquota diferenciada (países com tributação favorecida).
-
-13
-
-Retenção do IRRF - alíquota limitada conforme cláusula em convênio.
-
-30
-
-Retenção do IRRF - outras hipóteses.
-
-40
-
-Não retenção do IRRF - isenção estabelecida em convênio.
+| Código | Descrição |
+| --- | --- |
+| 10 | Retenção do IRRF - alíquota padrão. |
+| 11 | Retenção do IRRF - alíquota da tabela progressiva. |
+| 12 | Retenção do IRRF - alíquota diferenciada (países com tributação favorecida). |
+| 13 | Retenção do IRRF - alíquota limitada conforme cláusula em convênio. |
+| 30 | Retenção do IRRF - outras hipóteses. |
+| 40 | Não retenção do IRRF - isenção estabelecida em convênio. |
 
 110
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 41
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Não retenção do IRRF - isenção prevista em lei interna
+| 41 | Não retenção do IRRF - isenção prevista em lei interna |
+| --- | --- |
+| 42 | Não retenção do IRRF - alíquota zero prevista em lei interna |
+| 43 | Não retenção do IRRF - pagamento antecipado do imposto |
+| 44 | Não retenção do IRRF - medida Judicial |
+| 50 | Não retenção do IRRF - outras hipóteses |
 
-42
+Havendo retenção de imposto de renda, deve ser informado um dos códigos entre 10 (inclusive)
 
-Não retenção do IRRF - alíquota zero prevista em lei interna
+e 30 (inclusive), observando a definição da alíquota aplicada no cálculo do valor do imposto.
 
-43
+Não havendo retenção, deve-se informar uma das opções a partir do código 40.
 
-Não retenção do IRRF - pagamento antecipado do imposto
+12. Retenção de imposto de renda por órgão público distrital, estadual e municipal
 
-44
+Os órgãos da administração pública das esferas distrital, estadual e municipal não recolhem os
 
-Não retenção do IRRF - medida Judicial
+valores retidos de imposto de renda a qualquer título, no entanto, devem prestar as respectivas
 
-50
+informações na EFD-Reinf na forma estabelecida nos leiautes e nesse manual de orientação. As
 
-Não retenção do IRRF - outras hipóteses
+informações prestadas relativas aos tributos retidos não serão incluídas na DCTFWeb, porém
 
-Havendo retenção de imposto de renda, deve ser informado um dos códigos entre 10 (inclusive) e 30 (inclusive), observando a definição da alíquota aplicada no cálculo do valor do imposto. Não havendo retenção, deve-se informar uma das opções a partir do código 40.
+alimentarão os sistemas de malha fiscal da Receita Federal, em substituição à DIRF. Portanto,
 
-12. Retenção de imposto de renda por órgão público distrital, estadual e municipal Os órgãos da administração pública das esferas distrital, estadual e municipal não recolhem os valores retidos de imposto de renda a qualquer título, no entanto, devem prestar as respectivas informações na EFD-Reinf na forma estabelecida nos leiautes e nesse manual de orientação. As informações prestadas relativas aos tributos retidos não serão incluídas na DCTFWeb, porém alimentarão os sistemas de malha fiscal da Receita Federal, em substituição à DIRF. Portanto, a prestação da informação pelos órgãos públicos é essencial e obrigatória e a falta de informação ou informação inadequada pode colocar os beneficiários dos pagamentos e/ou créditos em malha fiscal, ocasionando graves transtornos à sociedade em geral.
+a prestação da informação pelos órgãos públicos é essencial e obrigatória e a falta de informação
 
-3.5. R-4040 – Pagamentos/créditos a beneficiários não identificados Conceito do evento: aquele pelo qual são enviadas informações de rendimentos pagos a beneficiário não identificado. Inclui neste conceito: •
+ou informação inadequada pode colocar os beneficiários dos pagamentos e/ou créditos em
 
-recursos entregues a terceiros ou a sócios, acionistas ou titular, contabilizados ou não, quando não for comprovada a operação ou sua causa.
+malha fiscal, ocasionando graves transtornos à sociedade em geral.
 
-pagamentos efetuados pela pessoa jurídica no caso de não identificação dos beneficiários das despesas a título de remuneração indireta.
+3.5. R-4040 – Pagamentos/créditos a beneficiários não identificados
 
-créditos registrados na escrituração contábil da pessoa jurídica relativos a juros sobre o capital próprio, quando sua contrapartida à conta de passivo exigível for representativa
+Conceito do evento: aquele pelo qual são enviadas informações de rendimentos pagos a
+
+beneficiário não identificado. Inclui neste conceito:
+
+• recursos entregues a terceiros ou a sócios, acionistas ou titular, contabilizados ou não,
+
+quando não for comprovada a operação ou sua causa.
+
+• pagamentos efetuados pela pessoa jurídica no caso de não identificação dos
+
+beneficiários das despesas a título de remuneração indireta.
+
+• créditos registrados na escrituração contábil da pessoa jurídica relativos a juros sobre o
+
+capital próprio, quando sua contrapartida à conta de passivo exigível for representativa
 
 111
 
@@ -2798,12542 +2795,1483 @@ EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 1. EFD-Reinf e 
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Anexo I – Tabela de natureza de rendimentos x código de receita Observação 1: algumas naturezas de rendimento, como por exemplo 12001 - Lucro e Dividendo, constam na tabela 01 do anexo I dos leiautes mas não aparecem nessa tabela porque seus pagamentos e créditos não estão sujeitos à retenção e portanto, não geram código de receita para a DCTFWeb. Nesses casos, os respectivos campos de valores de retenção (vlrIR, vlrAgreg, vlrCSLL, vlrCofins ou vlrPP) não devem ser preenchidos. Observação 2: algumas naturezas de rendimento, como por exemplo 20001 - Rendimento de Serviços de propaganda e publicidade no evento R-4020, constam nessa tabela com código de receita em branco porque embora tenham campos de retenção informados (vlrIR), seus valores não devem gerar código de receita para a DCTFWeb. Nesse exemplo, o recolhimento dessa natureza de rendimento ocorre apenas no evento R-4080, quando informado pelo próprio beneficiário. Evento R-4010 Cód. da natureza do rendimento
-
-Descrição da natureza de rendimento
-
-Tributação Código de Tributo no exterior receita
-
-Período de apuração
-
-10001
-
-Rendimento decorrente do trabalho com vínculo empregatício
-
-IRPF
-
-056114
-
-Mensal
-
-10001
-
-Rendimento decorrente do trabalho com vínculo empregatício
-
-RRA
-
-188902
-
-Mensal
-
-10001
-
-Rendimento decorrente do trabalho com vínculo empregatício
-
-IRPF
-
-047304
-
-Diário
-
-10002
-
-Rendimento decorrente do trabalho sem vínculo empregatício
-
-IRPF
-
-058807
-
-Mensal
-
-10002
-
-Rendimento decorrente do trabalho sem vínculo empregatício
-
-RRA
-
-188902
-
-Mensal
-
-10002
-
-Rendimento decorrente do trabalho sem vínculo empregatício
-
-IRPF
-
-047304
-
-Diário
-
-10003
-
-Rendimento decorrente do trabalho pago a trabalhador avulso
-
-IRPF
-
-058807
-
-Mensal
-
-10003
-
-Rendimento decorrente do trabalho pago a trabalhador avulso
-
-RRA
-
-188902
-
-Mensal
-
-10003
-
-Rendimento decorrente do trabalho pago a trabalhador avulso
-
-IRPF
-
-047304
-
-Diário
-
-10004
-
-Participação nos lucros ou resultados (PLR)
-
-IRPF
-
-356202
-
-Mensal
-
-10004
-
-Participação nos lucros ou resultados (PLR)
-
-RRA
-
-188902
-
-Mensal
-
-10004
-
-Participação nos lucros ou resultados (PLR)
-
-IRPF
-
-047304
-
-Diário
-
-10005
-
-Benefício de Regime Próprio de Previdência Social
-
-IRPF
-
-353302
-
-Mensal
-
-10005
-
-Benefício de Regime Próprio de Previdência Social
-
-RRA
-
-188902
-
-Mensal
-
-10005
-
-Benefício de Regime Próprio de Previdência Social
-
-IRPF
-
-047304
-
-Diário
-
-10006
-
-Benefício do Regime Geral de Previdência Social
-
-IRPF
-
-353302
-
-Mensal
-
-10006
-
-Benefício do Regime Geral de Previdência Social
-
-RRA
-
-188902
-
-Mensal
-
-10006
-
-Benefício do Regime Geral de Previdência Social
-
-IRPF
-
-047304
-
-Diário
-
-10007
-
-Rendimentos relativos a prestação de serviços de Transporte Rodoviário Internacional de Carga, Auferidos por Transportador
-
-IRPF
-
-061001
-
-Mensal
+Anexo I – Tabela de natureza de rendimentos x código de receita
+
+Observação 1: algumas naturezas de rendimento, como por exemplo 12001 - Lucro e Dividendo, constam na tabela 01 do anexo I dos leiautes mas não aparecem nessa tabela porque seus pagamentos e créditos não estão sujeitos à retenção e portanto, não geram código de receita para a DCTFWeb. Nesses casos, os respectivos campos de valores de retenção (vlrIR, vlrAgreg, vlrCSLL, vlrCofins ou vlrPP) não devem ser preenchidos. Observação 2: algumas naturezas de rendimento, como por exemplo 20001 - Rendimento de Serviços de propaganda e publicidade no evento R-4020, constam nessa tabela com código de receita em branco porque embora tenham campos de retenção informados (vlrIR), seus valores não devem gerar código de receita para a DCTFWeb. Nesse exemplo, o recolhimento dessa natureza de rendimento ocorre apenas no evento R-4080, quando informado pelo próprio beneficiário.
+
+| Evento R-4010 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Cód. da |  |  |  |  | Período |
+|  |  | Tributação |  | Código de |  |
+| natureza do | Descrição da natureza de rendimento |  | Tributo |  | de |
+|  |  | no exterior |  | receita |  |
+| rendimento |  |  |  |  | apuração |
+| 10001 | Rendimento decorrente do trabalho com vínculo empregatício | N | IRPF | 056114 | Mensal |
+| 10001 | Rendimento decorrente do trabalho com vínculo empregatício | N | RRA | 188902 | Mensal |
+| 10001 | Rendimento decorrente do trabalho com vínculo empregatício | S | IRPF | 047304 | Diário |
+| 10002 | Rendimento decorrente do trabalho sem vínculo empregatício | N | IRPF | 058807 | Mensal |
+| 10002 | Rendimento decorrente do trabalho sem vínculo empregatício | N | RRA | 188902 | Mensal |
+| 10002 | Rendimento decorrente do trabalho sem vínculo empregatício | S | IRPF | 047304 | Diário |
+| 10003 | Rendimento decorrente do trabalho pago a trabalhador avulso | N | IRPF | 058807 | Mensal |
+| 10003 | Rendimento decorrente do trabalho pago a trabalhador avulso | N | RRA | 188902 | Mensal |
+| 10003 | Rendimento decorrente do trabalho pago a trabalhador avulso | S | IRPF | 047304 | Diário |
+| 10004 | Participação nos lucros ou resultados (PLR) | N | IRPF | 356202 | Mensal |
+| 10004 | Participação nos lucros ou resultados (PLR) | N | RRA | 188902 | Mensal |
+| 10004 | Participação nos lucros ou resultados (PLR) | S | IRPF | 047304 | Diário |
+| 10005 | Benefício de Regime Próprio de Previdência Social | N | IRPF | 353302 | Mensal |
+| 10005 | Benefício de Regime Próprio de Previdência Social | N | RRA | 188902 | Mensal |
+| 10005 | Benefício de Regime Próprio de Previdência Social | S | IRPF | 047304 | Diário |
+| 10006 | Benefício do Regime Geral de Previdência Social | N | IRPF | 353302 | Mensal |
+| 10006 | Benefício do Regime Geral de Previdência Social | N | RRA | 188902 | Mensal |
+| 10006 | Benefício do Regime Geral de Previdência Social | S | IRPF | 047304 | Diário |
+| 10007 | Rendimentos relativos a prestação de serviços de Transporte Rodoviário Internacional de Carga, Auferidos por Transportador | S | IRPF | 061001 | Mensal |
 
 129
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Autônomo Pessoa Física, Residente na República do Paraguai, considerado como Sociedade Unipessoal nesse País 10008
-
-Honorários advocatícios de sucumbência recebidos pelos advogados e procuradores públicos de que trata o art. 27 da Lei nº 13.327
-
-IRPF
-
-520001
-
-Mensal
-
-10008
-
-Honorários advocatícios de sucumbência recebidos pelos advogados e procuradores públicos de que trata o art. 27 da Lei nº 13.327
-
-RRA
-
-188902
-
-Mensal
-
-10008
-
-Honorários advocatícios de sucumbência recebidos pelos advogados e procuradores públicos de que trata o art. 27 da Lei nº 13.327
-
-IRPF
-
-047304
-
-Diário
-
-11001
-
-Decorrente de Decisão da Justiça do Trabalho
-
-IRPF
-
-593606
-
-Mensal
-
-11001
-
-Decorrente de Decisão da Justiça do Trabalho
-
-RRA
-
-188902
-
-Mensal
-
-11001
-
-Decorrente de Decisão da Justiça do Trabalho
-
-IRPF
-
-047304
-
-Diário
-
-11002
-
-Decorrente de Decisão da Justiça Federal
-
-IRPF
-
-592806
-
-Mensal
-
-11002
-
-Decorrente de Decisão da Justiça Federal
-
-RRA
-
-188902
-
-Mensal
-
-11002
-
-Decorrente de Decisão da Justiça Federal
-
-IRPF
-
-047304
-
-Diário
-
-11003
-
-Decorrente de Decisão da Justiça dos Estados/Distrito Federal
-
-IRPF
-
-189501
-
-Mensal
-
-11003
-
-Decorrente de Decisão da Justiça dos Estados/Distrito Federal
-
-RRA
-
-188902
-
-Mensal
-
-11003
-
-Decorrente de Decisão da Justiça dos Estados/Distrito Federal
-
-IRPF
-
-047304
-
-Diário
-
-11004
-
-Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte
-
-IRPF
-
-520406
-
-Mensal
-
-11004
-
-Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte
-
-RRA
-
-188902
-
-Mensal
-
-11004
-
-Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte
-
-IRPF
-
-047304
-
-Diário
-
-11005
-
-Decisão Judicial – Importâncias pagas a título de indenizações por danos morais, decorrentes de sentença judicial.
-
-IRPF
-
-690406
-
-Mensal
-
-11005
-
-Decisão Judicial – Importâncias pagas a título de indenizações por danos morais, decorrentes de sentença judicial.
-
-RRA
-
-188902
-
-Mensal
-
-11005
-
-Decisão Judicial – Importâncias pagas a título de indenizações por danos morais, decorrentes de sentença judicial.
-
-IRPF
-
-047304
-
-Diário
-
-12002
-
-Resgate de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-322306
-
-Mensal
-
-12002
-
-Resgate de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12003
-
-Resgate de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva
-
-IRPF
-
-322306
-
-Mensal
-
-12003
-
-Resgate de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12004
-
-Resgate de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-355601
-
-Mensal
-
-12004
-
-Resgate de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+|  | Autônomo Pessoa Física, Residente na República do Paraguai, considerado como Sociedade Unipessoal nesse País |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 10008 | Honorários advocatícios de sucumbência recebidos pelos advogados e procuradores públicos de que trata o art. 27 da Lei nº 13.327 | N | IRPF | 520001 | Mensal |
+| 10008 | Honorários advocatícios de sucumbência recebidos pelos advogados e procuradores públicos de que trata o art. 27 da Lei nº 13.327 | N | RRA | 188902 | Mensal |
+| 10008 | Honorários advocatícios de sucumbência recebidos pelos advogados e procuradores públicos de que trata o art. 27 da Lei nº 13.327 | S | IRPF | 047304 | Diário |
+| 11001 | Decorrente de Decisão da Justiça do Trabalho | N | IRPF | 593606 | Mensal |
+| 11001 | Decorrente de Decisão da Justiça do Trabalho | N | RRA | 188902 | Mensal |
+| 11001 | Decorrente de Decisão da Justiça do Trabalho | S | IRPF | 047304 | Diário |
+| 11002 | Decorrente de Decisão da Justiça Federal | N | IRPF | 592806 | Mensal |
+| 11002 | Decorrente de Decisão da Justiça Federal | N | RRA | 188902 | Mensal |
+| 11002 | Decorrente de Decisão da Justiça Federal | S | IRPF | 047304 | Diário |
+| 11003 | Decorrente de Decisão da Justiça dos Estados/Distrito Federal | N | IRPF | 189501 | Mensal |
+| 11003 | Decorrente de Decisão da Justiça dos Estados/Distrito Federal | N | RRA | 188902 | Mensal |
+| 11003 | Decorrente de Decisão da Justiça dos Estados/Distrito Federal | S | IRPF | 047304 | Diário |
+| 11004 | Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte | N | IRPF | 520406 | Mensal |
+| 11004 | Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte | N | RRA | 188902 | Mensal |
+| 11004 | Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte | S | IRPF | 047304 | Diário |
+| 11005 | Decisão Judicial – Importâncias pagas a título de indenizações por danos morais, decorrentes de sentença judicial. | N | IRPF | 690406 | Mensal |
+| 11005 | Decisão Judicial – Importâncias pagas a título de indenizações por danos morais, decorrentes de sentença judicial. | N | RRA | 188902 | Mensal |
+| 11005 | Decisão Judicial – Importâncias pagas a título de indenizações por danos morais, decorrentes de sentença judicial. | S | IRPF | 047304 | Diário |
+| 12002 | Resgate de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva | N | IRPF | 322306 | Mensal |
+| 12002 | Resgate de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12003 | Resgate de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva | N | IRPF | 322306 | Mensal |
+| 12003 | Resgate de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12004 | Resgate de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva | N | IRPF | 355601 | Mensal |
+| 12004 | Resgate de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
 
 130
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 12005
-
-Resgate de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva
-
-IRPF
-
-357901
-
-Mensal
-
-12005
-
-Resgate de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12006
-
-Resgate de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva
-
-IRPF
-
-357901
-
-Mensal
-
-12006
-
-Resgate de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12007
-
-Resgate de Planos de Seguro de Vida com Cláusula de Cobertura por SobrevivênciaOptante pela Tributação Exclusiva
-
-IRPF
-
-357901
-
-Mensal
-
-12007
-
-Resgate de Planos de Seguro de Vida com Cláusula de Cobertura por SobrevivênciaOptante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12008
-
-Resgate de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-689106
-
-Mensal
-
-12008
-
-Resgate de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12009
-
-Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-354001
-
-Mensal
-
-12009
-
-Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva
-
-RRA
-
-188902
-
-Mensal
-
-12009
-
-Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12010
-
-Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva
-
-IRPF
-
-354001
-
-Mensal
-
-12010
-
-Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva
-
-RRA
-
-188902
-
-Mensal
-
-12010
-
-Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12011
-
-Benefício de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-354001
-
-Mensal
-
-12011
-
-Benefício de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva
-
-RRA
-
-188902
-
-Mensal
-
-12011
-
-Benefício de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12012
-
-Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva
-
-IRPF
-
-556506
-
-Mensal
-
-12012
-
-Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva
-
-RRA
-
-188902
-
-Mensal
-
-12012
-
-Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12013
-
-Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva
-
-IRPF
-
-556506
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 12005 | Resgate de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva | N | IRPF | 357901 | Mensal |
+| --- | --- | --- | --- | --- | --- |
+| 12005 | Resgate de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12006 | Resgate de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva | N | IRPF | 357901 | Mensal |
+| 12006 | Resgate de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12007 | Resgate de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência- Optante pela Tributação Exclusiva | N | IRPF | 357901 | Mensal |
+| 12007 | Resgate de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência- Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12008 | Resgate de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva | N | IRPF | 689106 | Mensal |
+| 12008 | Resgate de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12009 | Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva | N | IRPF | 354001 | Mensal |
+| 12009 | Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva | N | RRA | 188902 | Mensal |
+| 12009 | Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Não Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12010 | Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva | N | IRPF | 354001 | Mensal |
+| 12010 | Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva | N | RRA | 188902 | Mensal |
+| 12010 | Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Não Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12011 | Benefício de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva | N | IRPF | 354001 | Mensal |
+| 12011 | Benefício de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva | N | RRA | 188902 | Mensal |
+| 12011 | Benefício de Previdência Complementar - Modalidade Benefício Definido - Não Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12012 | Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva | N | IRPF | 556506 | Mensal |
+| 12012 | Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva | N | RRA | 188902 | Mensal |
+| 12012 | Benefício de Previdência Complementar - Modalidade Contribuição Definida/Variável - Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12013 | Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva | N | IRPF | 556506 | Mensal |
 
 131
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 12013
-
-Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva
-
-RRA
-
-188902
-
-Mensal
-
-12013
-
-Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12014
-
-Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por SobrevivênciaOptante pela Tributação Exclusiva
-
-IRPF
-
-556506
-
-Mensal
-
-12014
-
-Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por SobrevivênciaOptante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12015
-
-Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-689106
-
-Mensal
-
-12015
-
-Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva
-
-RRA
-
-188902
-
-Mensal
-
-12015
-
-Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva
-
-IRPF
-
-946601
-
-Diário
-
-12016
-
-Juros sobre o Capital Próprio
-
-IRPF
-
-570602
-
-Decendial
-
-12016
-
-Juros sobre o Capital Próprio
-
-IRPF
-
-945302
-
-Decendial
-
-12017
-
-Rendimento de Aplicações Financeiras de Renda Fixa, decorrentes de alienação, liquidação (total ou parcial), resgate, cessão ou repactuação do título ou aplicação
-
-IRPF
-
-805302
-
-Decendial
-
-12017
-
-Rendimento de Aplicações Financeiras de Renda Fixa, decorrentes de alienação, liquidação (total ou parcial), resgate, cessão ou repactuação do título ou aplicação
-
-IRPF
-
-528604
-
-Decendial
-
-12018
-
-Rendimentos auferidos pela entrega de recursos à pessoa jurídica, sob qualquer forma e a qualquer título, independentemente de ser ou não a fonte pagadora instituição autorizada a funcionar pelo Banco Central
-
-IRPF
-
-805302
-
-Decendial
-
-12018
-
-Rendimentos auferidos pela entrega de recursos à pessoa jurídica, sob qualquer forma e a qualquer título, independentemente de ser ou não a fonte pagadora instituição autorizada a funcionar pelo Banco Central
-
-IRPF
-
-528604
-
-Decendial
-
-12019
-
-Rendimentos predeterminados obtidos em operações conjugadas realizadas: nos mercados de opções de compra e venda em bolsas de valores, de mercadorias e de futuros (box); no mercado a termo nas bolsas de valores, de mercadorias e de futuros, em operações de venda coberta e sem ajustes diários, e no mercado de balcão.
-
-IRPF
-
-805302
-
-Decendial
-
-12019
-
-Rendimentos predeterminados obtidos em operações conjugadas realizadas: nos mercados de opções de compra e venda em bolsas de valores, de mercadorias e de futuros (box); no mercado a termo nas bolsas de valores, de mercadorias e de futuros, em operações de venda coberta e sem ajustes diários, e no mercado de balcão.
-
-IRPF
-
-528604
-
-Decendial
-
-12020
-
-Rendimentos obtidos nas operações de transferência de dívidas realizadas com instituição financeira e outras instituições autorizadas a funcionar pelo Banco Central do Brasil
-
-IRPF
-
-805302
-
-Decendial
-
-12020
-
-Rendimentos obtidos nas operações de transferência de dívidas realizadas com instituição financeira e outras instituições autorizadas a funcionar pelo Banco Central do Brasil
-
-IRPF
-
-528604
-
-Decendial
-
-12021
-
-Rendimentos periódicos produzidos por título ou aplicação, bem como qualquer remuneração adicional aos rendimentos prefixados
-
-IRPF
-
-805302
-
-Decendial
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 12013 | Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva | N | RRA | 188902 | Mensal |
+| --- | --- | --- | --- | --- | --- |
+| 12013 | Benefício de Fundo de Aposentadoria Programada Individual (Fapi)- Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12014 | Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência- Optante pela Tributação Exclusiva | N | IRPF | 556506 | Mensal |
+| 12014 | Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência- Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12015 | Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva | N | IRPF | 689106 | Mensal |
+| 12015 | Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva | N | RRA | 188902 | Mensal |
+| 12015 | Benefício de Planos de Seguro de Vida com Cláusula de Cobertura por Sobrevivência - Não Optante pela Tributação Exclusiva | S | IRPF | 946601 | Diário |
+| 12016 | Juros sobre o Capital Próprio | N | IRPF | 570602 | Decendial |
+| 12016 | Juros sobre o Capital Próprio | S | IRPF | 945302 | Decendial |
+| 12017 | Rendimento de Aplicações Financeiras de Renda Fixa, decorrentes de alienação, liquidação (total ou parcial), resgate, cessão ou repactuação do título ou aplicação | N | IRPF | 805302 | Decendial |
+| 12017 | Rendimento de Aplicações Financeiras de Renda Fixa, decorrentes de alienação, liquidação (total ou parcial), resgate, cessão ou repactuação do título ou aplicação | S | IRPF | 528604 | Decendial |
+| 12018 | Rendimentos auferidos pela entrega de recursos à pessoa jurídica, sob qualquer forma e a qualquer título, independentemente de ser ou não a fonte pagadora instituição autorizada a funcionar pelo Banco Central | N | IRPF | 805302 | Decendial |
+| 12018 | Rendimentos auferidos pela entrega de recursos à pessoa jurídica, sob qualquer forma e a qualquer título, independentemente de ser ou não a fonte pagadora instituição autorizada a funcionar pelo Banco Central | S | IRPF | 528604 | Decendial |
+| 12019 | Rendimentos predeterminados obtidos em operações conjugadas realizadas: nos mercados de opções de compra e venda em bolsas de valores, de mercadorias e de futuros (box); no mercado a termo nas bolsas de valores, de mercadorias e de futuros, em operações de venda coberta e sem ajustes diários, e no mercado de balcão. | N | IRPF | 805302 | Decendial |
+| 12019 | Rendimentos predeterminados obtidos em operações conjugadas realizadas: nos mercados de opções de compra e venda em bolsas de valores, de mercadorias e de futuros (box); no mercado a termo nas bolsas de valores, de mercadorias e de futuros, em operações de venda coberta e sem ajustes diários, e no mercado de balcão. | S | IRPF | 528604 | Decendial |
+| 12020 | Rendimentos obtidos nas operações de transferência de dívidas realizadas com instituição financeira e outras instituições autorizadas a funcionar pelo Banco Central do Brasil | N | IRPF | 805302 | Decendial |
+| 12020 | Rendimentos obtidos nas operações de transferência de dívidas realizadas com instituição financeira e outras instituições autorizadas a funcionar pelo Banco Central do Brasil | S | IRPF | 528604 | Decendial |
+| 12021 | Rendimentos periódicos produzidos por título ou aplicação, bem como qualquer remuneração adicional aos rendimentos prefixados | N | IRPF | 805302 | Decendial |
 
 132
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 12021
-
-Rendimentos periódicos produzidos por título ou aplicação, bem como qualquer remuneração adicional aos rendimentos prefixados
-
-IRPF
-
-528604
-
-Decendial
-
-12022
-
-Rendimentos auferidos nas operações de mútuo de recursos financeiros entre pessoa física e pessoa jurídica e entre pessoas jurídicas, inclusive controladoras, controladas, coligadas e interligadas
-
-IRPF
-
-805302
-
-Decendial
-
-12022
-
-Rendimentos auferidos nas operações de mútuo de recursos financeiros entre pessoa física e pessoa jurídica e entre pessoas jurídicas, inclusive controladoras, controladas, coligadas e interligadas
-
-IRPF
-
-528604
-
-Decendial
-
-12023
-
-Rendimentos auferidos em operações de adiantamento sobre contratos de câmbio de exportação, não sacado (trava de câmbio), bem como operações com export notes, com debêntures, com depósitos voluntários para garantia de instância e com depósitos judiciais ou administrativos, quando seu levantamento se der em favor do depositante
-
-IRPF
-
-805302
-
-Decendial
-
-12023
-
-Rendimentos auferidos em operações de adiantamento sobre contratos de câmbio de exportação, não sacado (trava de câmbio), bem como operações com export notes, com debêntures, com depósitos voluntários para garantia de instância e com depósitos judiciais ou administrativos, quando seu levantamento se der em favor do depositante
-
-IRPF
-
-528604
-
-Decendial
-
-12024
-
-Rendimentos obtidos nas operações de mútuo e de compra vinculada à revenda tendo por objeto ouro, ativo financeiro
-
-IRPF
-
-805302
-
-Decendial
-
-12024
-
-Rendimentos obtidos nas operações de mútuo e de compra vinculada à revenda tendo por objeto ouro, ativo financeiro
-
-IRPF
-
-528604
-
-Decendial
-
-12026
-
-Rendimentos auferidos sobre juros produzidos por letras hipotecárias
-
-IRPF
-
-805302
-
-Decendial
-
-12026
-
-Rendimentos auferidos sobre juros produzidos por letras hipotecárias
-
-IRPF
-
-528604
-
-Decendial
-
-12027
-
-Rendimentos ou ganhos decorrentes da negociação de títulos ou valores mobiliários de renda fixa em bolsas de valores, de mercadorias, de futuros e assemelhadas
-
-IRPF
-
-805302
-
-Decendial
-
-12027
-
-Rendimentos ou ganhos decorrentes da negociação de títulos ou valores mobiliários de renda fixa em bolsas de valores, de mercadorias, de futuros e assemelhadas
-
-IRPF
-
-528604
-
-Decendial
-
-12029
-
-Rendimentos auferidos em Fundo de Investimento
-
-IRPF
-
-680002
-
-Decendial
-
-12029
-
-Rendimentos auferidos em Fundo de Investimento
-
-IRPF
-
-528604
-
-Decendial
-
-12030
-
-Rendimentos auferidos em Fundos de investimento em quotas de fundos de investimento
-
-IRPF
-
-680002
-
-Decendial
-
-12030
-
-Rendimentos auferidos em Fundos de investimento em quotas de fundos de investimento
-
-IRPF
-
-528604
-
-Decendial
-
-12031
-
-Rendimentos produzidos por aplicações em fundos de investimento em ações
-
-IRPF
-
-681302
-
-Decendial
-
-12031
-
-Rendimentos produzidos por aplicações em fundos de investimento em ações
-
-IRPF
-
-528604
-
-Decendial
-
-12032
-
-Rendimentos produzidos por aplicações em fundos de investimento em quotas de fundos de investimento em ações
-
-IRPF
-
-681302
-
-Decendial
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 12021 | Rendimentos periódicos produzidos por título ou aplicação, bem como qualquer remuneração adicional aos rendimentos prefixados | S | IRPF | 528604 | Decendial |
+| --- | --- | --- | --- | --- | --- |
+| 12022 | Rendimentos auferidos nas operações de mútuo de recursos financeiros entre pessoa física e pessoa jurídica e entre pessoas jurídicas, inclusive controladoras, controladas, coligadas e interligadas | N | IRPF | 805302 | Decendial |
+| 12022 | Rendimentos auferidos nas operações de mútuo de recursos financeiros entre pessoa física e pessoa jurídica e entre pessoas jurídicas, inclusive controladoras, controladas, coligadas e interligadas | S | IRPF | 528604 | Decendial |
+| 12023 | Rendimentos auferidos em operações de adiantamento sobre contratos de câmbio de exportação, não sacado (trava de câmbio), bem como operações com export notes, com debêntures, com depósitos voluntários para garantia de instância e com depósitos judiciais ou administrativos, quando seu levantamento se der em favor do depositante | N | IRPF | 805302 | Decendial |
+| 12023 | Rendimentos auferidos em operações de adiantamento sobre contratos de câmbio de exportação, não sacado (trava de câmbio), bem como operações com export notes, com debêntures, com depósitos voluntários para garantia de instância e com depósitos judiciais ou administrativos, quando seu levantamento se der em favor do depositante | S | IRPF | 528604 | Decendial |
+| 12024 | Rendimentos obtidos nas operações de mútuo e de compra vinculada à revenda tendo por objeto ouro, ativo financeiro | N | IRPF | 805302 | Decendial |
+| 12024 | Rendimentos obtidos nas operações de mútuo e de compra vinculada à revenda tendo por objeto ouro, ativo financeiro | S | IRPF | 528604 | Decendial |
+| 12026 | Rendimentos auferidos sobre juros produzidos por letras hipotecárias | N | IRPF | 805302 | Decendial |
+| 12026 | Rendimentos auferidos sobre juros produzidos por letras hipotecárias | S | IRPF | 528604 | Decendial |
+| 12027 | Rendimentos ou ganhos decorrentes da negociação de títulos ou valores mobiliários de renda fixa em bolsas de valores, de mercadorias, de futuros e assemelhadas | N | IRPF | 805302 | Decendial |
+| 12027 | Rendimentos ou ganhos decorrentes da negociação de títulos ou valores mobiliários de renda fixa em bolsas de valores, de mercadorias, de futuros e assemelhadas | S | IRPF | 528604 | Decendial |
+| 12029 | Rendimentos auferidos em Fundo de Investimento | N | IRPF | 680002 | Decendial |
+| 12029 | Rendimentos auferidos em Fundo de Investimento | S | IRPF | 528604 | Decendial |
+| 12030 | Rendimentos auferidos em Fundos de investimento em quotas de fundos de investimento | N | IRPF | 680002 | Decendial |
+| 12030 | Rendimentos auferidos em Fundos de investimento em quotas de fundos de investimento | S | IRPF | 528604 | Decendial |
+| 12031 | Rendimentos produzidos por aplicações em fundos de investimento em ações | N | IRPF | 681302 | Decendial |
+| 12031 | Rendimentos produzidos por aplicações em fundos de investimento em ações | S | IRPF | 528604 | Decendial |
+| 12032 | Rendimentos produzidos por aplicações em fundos de investimento em quotas de fundos de investimento em ações | N | IRPF | 681302 | Decendial |
 
 133
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 12032
-
-Rendimentos produzidos por aplicações em fundos de investimento em quotas de fundos de investimento em ações
-
-IRPF
-
-528604
-
-Decendial
-
-12033
-
-Rendimentos produzidos por aplicações em Fundos Mútuos de Privatização com recursos do Fundo de Garantia por Tempo de Serviço (FGTS)
-
-IRPF
-
-681302
-
-Decendial
-
-12033
-
-Rendimentos produzidos por aplicações em Fundos Mútuos de Privatização com recursos do Fundo de Garantia por Tempo de Serviço (FGTS)
-
-IRPF
-
-528604
-
-Decendial
-
-12034
-
-Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário
-
-IRPF
-
-523204
-
-Decendial
-
-12034
-
-Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário
-
-IRPF
-
-528604
-
-Decendial
-
-12035
-
-Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas
-
-IRPF
-
-523204
-
-Decendial
-
-12035
-
-Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas
-
-IRPF
-
-528604
-
-Decendial
-
-12036
-
-Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário
-
-IRPF
-
-523204
-
-Decendial
-
-12036
-
-Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário
-
-IRPF
-
-528604
-
-Decendial
-
-12037
-
-Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário – Distribuição semestral
-
-IRPF
-
-523202
-
-Mensal
-
-12037
-
-Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário – Distribuição semestral
-
-IRPF
-
-528604
-
-Decendial
-
-12038
-
-Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas - – Distribuição semestral
-
-IRPF
-
-523202
-
-Mensal
-
-12038
-
-Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas - – Distribuição semestral
-
-IRPF
-
-528604
-
-Decendial
-
-12039
-
-Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário - – Distribuição semestral
-
-IRPF
-
-523202
-
-Mensal
-
-12039
-
-Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário - – Distribuição semestral
-
-IRPF
-
-528604
-
-Decendial
-
-12040
-
-Rendimentos e ganhos de capital distribuídos pelo Fundo de Investimento Cultural e Artístico (Ficart)
-
-IRPF
-
-092403
-
-Decendial
-
-12040
-
-Rendimentos e ganhos de capital distribuídos pelo Fundo de Investimento Cultural e Artístico (Ficart)
-
-IRPF
-
-528604
-
-Decendial
-
-12041
-
-Rendimentos e ganhos de capital distribuídos pelo Fundo de Financiamento da Indústria Cinematográfica Nacional (Funcines)
-
-IRPF
-
-092403
-
-Decendial
-
-12041
-
-Rendimentos e ganhos de capital distribuídos pelo Fundo de Financiamento da Indústria Cinematográfica Nacional (Funcines)
-
-IRPF
-
-528604
-
-Decendial
-
-12042
-
-Rendimentos auferidos no resgate de quotas de fundos de investimento mantidos com recursos provenientes de conversão de débitos externos brasileiros, e de que participem, exclusivamente, residentes ou domiciliados no exterior
-
-IRPF
-
-049005
-
-Decendial
-
-12043
-
-Ganho de capital decorrente da integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros
-
-IRPF
-
-502901
-
-Decendial
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 12032 | Rendimentos produzidos por aplicações em fundos de investimento em quotas de fundos de investimento em ações | S | IRPF | 528604 | Decendial |
+| --- | --- | --- | --- | --- | --- |
+| 12033 | Rendimentos produzidos por aplicações em Fundos Mútuos de Privatização com recursos do Fundo de Garantia por Tempo de Serviço (FGTS) | N | IRPF | 681302 | Decendial |
+| 12033 | Rendimentos produzidos por aplicações em Fundos Mútuos de Privatização com recursos do Fundo de Garantia por Tempo de Serviço (FGTS) | S | IRPF | 528604 | Decendial |
+| 12034 | Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário | N | IRPF | 523204 | Decendial |
+| 12034 | Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário | S | IRPF | 528604 | Decendial |
+| 12035 | Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas | N | IRPF | 523204 | Decendial |
+| 12035 | Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas | S | IRPF | 528604 | Decendial |
+| 12036 | Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário | N | IRPF | 523204 | Decendial |
+| 12036 | Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário | S | IRPF | 528604 | Decendial |
+| 12037 | Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário – Distribuição semestral | N | IRPF | 523202 | Mensal |
+| 12037 | Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário – Distribuição semestral | S | IRPF | 528604 | Decendial |
+| 12038 | Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas - – Distribuição semestral | N | IRPF | 523202 | Mensal |
+| 12038 | Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas - – Distribuição semestral | S | IRPF | 528604 | Decendial |
+| 12039 | Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário - – Distribuição semestral | N | IRPF | 523202 | Mensal |
+| 12039 | Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário - – Distribuição semestral | S | IRPF | 528604 | Decendial |
+| 12040 | Rendimentos e ganhos de capital distribuídos pelo Fundo de Investimento Cultural e Artístico (Ficart) | N | IRPF | 092403 | Decendial |
+| 12040 | Rendimentos e ganhos de capital distribuídos pelo Fundo de Investimento Cultural e Artístico (Ficart) | S | IRPF | 528604 | Decendial |
+| 12041 | Rendimentos e ganhos de capital distribuídos pelo Fundo de Financiamento da Indústria Cinematográfica Nacional (Funcines) | N | IRPF | 092403 | Decendial |
+| 12041 | Rendimentos e ganhos de capital distribuídos pelo Fundo de Financiamento da Indústria Cinematográfica Nacional (Funcines) | S | IRPF | 528604 | Decendial |
+| 12042 | Rendimentos auferidos no resgate de quotas de fundos de investimento mantidos com recursos provenientes de conversão de débitos externos brasileiros, e de que participem, exclusivamente, residentes ou domiciliados no exterior | S | IRPF | 049005 | Decendial |
+| 12043 | Ganho de capital decorrente da integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros | N | IRPF | 502901 | Decendial |
 
 134
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-12043
-
-Ganho de capital decorrente da integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros
-
-IRPF
-
-528604
-
-Decendial
-
-12044
-
-Distribuição de Juros sobre o Capital Próprio pela companhia emissora de ações objeto de empréstimo
-
-IRPF
-
-503501
-
-Decendial
-
-12044
-
-Distribuição de Juros sobre o Capital Próprio pela companhia emissora de ações objeto de empréstimo
-
-IRPF
-
-945302
-
-Decendial
-
-12045
-
-Rendimentos de Partes Beneficiárias ou de Fundador
-
-IRPF
-
-327706
-
-Mensal
-
-12045
-
-Rendimentos de Partes Beneficiárias ou de Fundador
-
-IRPF
-
-528604
-
-Decendial
-
-12046
-
-Rendimentos auferidos em operações de swap
-
-IRPF
-
-527302
-
-Decendial
-
-12046
-
-Rendimentos auferidos em operações de swap
-
-IRPF
-
-528604
-
-Decendial
-
-12047
-
-Rendimentos auferidos em operações day trade realizadas em bolsa de valores, de mercadorias, de futuros e assemelhadas
-
-IRPF
-
-846802
-
-Decendial
-
-12047
-
-Rendimentos auferidos em operações day trade realizadas em bolsa de valores, de mercadorias, de futuros e assemelhadas
-
-IRPF
-
-846802
-
-Decendial
-
-12048
-
-Rendimento decorrente de Operação realizada em bolsas de valores, de mercadorias, de futuros, e assemelhadas, exceto day trade
-
-IRPF
-
-555702
-
-Decendial
-
-12048
-
-Rendimento decorrente de Operação realizada em bolsas de valores, de mercadorias, de futuros, e assemelhadas, exceto day trade
-
-IRPF
-
-555702
-
-Decendial
-
-12049
-
-Rendimento decorrente de Operação realizada no mercado de balcão, com intermediação, tendo por objeto ações, ouro ativo financeiro e outros valores mobiliários negociados no mercado à vista
-
-IRPF
-
-555702
-
-Decendial
-
-12049
-
-Rendimento decorrente de Operação realizada no mercado de balcão, com intermediação, tendo por objeto ações, ouro ativo financeiro e outros valores mobiliários negociados no mercado à vista
-
-IRPF
-
-555702
-
-Decendial
-
-12050
-
-Rendimento decorrente de Operação realizada em mercados de liquidação futura fora de bolsa
-
-IRPF
-
-555702
-
-Decendial
-
-12050
-
-Rendimento decorrente de Operação realizada em mercados de liquidação futura fora de bolsa
-
-IRPF
-
-555702
-
-Decendial
-
-12052
-
-Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil
-
-IRPF
-
-12052
-
-Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil
-
-IRPF
-
-12099
-
-Demais rendimentos de Capital
-
-IRPF
-
-092403
-
-Decendial
-
-12099
-
-Demais rendimentos de Capital
-
-IRPF
-
-528604
-
-Decendial
-
-13001
-
-Rendimentos de Aforamento
-
-IRPF
-
-320806
-
-Mensal
-
-13001
-
-Rendimentos de Aforamento
-
-RRA
-
-188902
-
-Mensal
-
-13001
-
-Rendimentos de Aforamento
-
-IRPF
-
-947801
-
-Diário
-
-13002
-
-Rendimentos de Locação ou Sublocação
-
-IRPF
-
-320806
-
-Mensal
-
-13002
-
-Rendimentos de Locação ou Sublocação
-
-RRA
-
-188902
-
-Mensal
-
-13002
-
-Rendimentos de Locação ou Sublocação
-
-IRPF
-
-947801
-
-Diário
+| 12043 | Ganho de capital decorrente da integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros | S | IRPF | 528604 | Decendial |
+| --- | --- | --- | --- | --- | --- |
+| 12044 | Distribuição de Juros sobre o Capital Próprio pela companhia emissora de ações objeto de empréstimo | N | IRPF | 503501 | Decendial |
+| 12044 | Distribuição de Juros sobre o Capital Próprio pela companhia emissora de ações objeto de empréstimo | S | IRPF | 945302 | Decendial |
+| 12045 | Rendimentos de Partes Beneficiárias ou de Fundador | N | IRPF | 327706 | Mensal |
+| 12045 | Rendimentos de Partes Beneficiárias ou de Fundador | S | IRPF | 528604 | Decendial |
+| 12046 | Rendimentos auferidos em operações de swap | N | IRPF | 527302 | Decendial |
+| 12046 | Rendimentos auferidos em operações de swap | S | IRPF | 528604 | Decendial |
+| 12047 | Rendimentos auferidos em operações day trade realizadas em bolsa de valores, de mercadorias, de futuros e assemelhadas | N | IRPF | 846802 | Decendial |
+| 12047 | Rendimentos auferidos em operações day trade realizadas em bolsa de valores, de mercadorias, de futuros e assemelhadas | S | IRPF | 846802 | Decendial |
+| 12048 | Rendimento decorrente de Operação realizada em bolsas de valores, de mercadorias, de futuros, e assemelhadas, exceto day trade | N | IRPF | 555702 | Decendial |
+| 12048 | Rendimento decorrente de Operação realizada em bolsas de valores, de mercadorias, de futuros, e assemelhadas, exceto day trade | S | IRPF | 555702 | Decendial |
+| 12049 | Rendimento decorrente de Operação realizada no mercado de balcão, com intermediação, tendo por objeto ações, ouro ativo financeiro e outros valores mobiliários negociados no mercado à vista | N | IRPF | 555702 | Decendial |
+| 12049 | Rendimento decorrente de Operação realizada no mercado de balcão, com intermediação, tendo por objeto ações, ouro ativo financeiro e outros valores mobiliários negociados no mercado à vista | S | IRPF | 555702 | Decendial |
+| 12050 | Rendimento decorrente de Operação realizada em mercados de liquidação futura fora de bolsa | N | IRPF | 555702 | Decendial |
+| 12050 | Rendimento decorrente de Operação realizada em mercados de liquidação futura fora de bolsa | S | IRPF | 555702 | Decendial |
+| 12052 | Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil | N | IRPF |  |  |
+| 12052 | Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil | S | IRPF |  |  |
+| 12099 | Demais rendimentos de Capital | N | IRPF | 092403 | Decendial |
+| 12099 | Demais rendimentos de Capital | S | IRPF | 528604 | Decendial |
+| 13001 | Rendimentos de Aforamento | N | IRPF | 320806 | Mensal |
+| 13001 | Rendimentos de Aforamento | N | RRA | 188902 | Mensal |
+| 13001 | Rendimentos de Aforamento | S | IRPF | 947801 | Diário |
+| 13002 | Rendimentos de Locação ou Sublocação | N | IRPF | 320806 | Mensal |
+| 13002 | Rendimentos de Locação ou Sublocação | N | RRA | 188902 | Mensal |
+| 13002 | Rendimentos de Locação ou Sublocação | S | IRPF | 947801 | Diário |
 
 135
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 13003
-
-Rendimentos de Arrendamento ou Subarrendamento
-
-IRPF
-
-320806
-
-Mensal
-
-13003
-
-Rendimentos de Arrendamento ou Subarrendamento
-
-RRA
-
-188902
-
-Mensal
-
-13003
-
-Rendimentos de Arrendamento ou Subarrendamento
-
-IRPF
-
-947801
-
-Diário
-
-13004
-
-Importâncias pagas por terceiros por conta do locador do bem (juros, comissões etc.)
-
-IRPF
-
-320806
-
-Mensal
-
-13004
-
-Importâncias pagas por terceiros por conta do locador do bem (juros, comissões etc.)
-
-RRA
-
-188902
-
-Mensal
-
-13004
-
-Importâncias pagas por terceiros por conta do locador do bem (juros, comissões etc.)
-
-IRPF
-
-048101
-
-Diário
-
-13005
-
-Importâncias pagas ao locador pelo contrato celebrado (luvas, prêmios etc.)
-
-IRPF
-
-320806
-
-Mensal
-
-13005
-
-Importâncias pagas ao locador pelo contrato celebrado (luvas, prêmios etc.)
-
-RRA
-
-188902
-
-Mensal
-
-13005
-
-Importâncias pagas ao locador pelo contrato celebrado (luvas, prêmios etc.)
-
-IRPF
-
-947801
-
-Diário
-
-13006
-
-Benfeitorias e quaisquer melhoramentos realizados no bem locado
-
-IRPF
-
-320806
-
-Mensal
-
-13006
-
-Benfeitorias e quaisquer melhoramentos realizados no bem locado
-
-RRA
-
-188902
-
-Mensal
-
-13006
-
-Benfeitorias e quaisquer melhoramentos realizados no bem locado
-
-IRPF
-
-947801
-
-Diário
-
-13007
-
-Juros decorrente da alienação a prazo de bens
-
-IRPF
-
-320806
-
-Mensal
-
-13007
-
-Juros decorrente da alienação a prazo de bens
-
-RRA
-
-188902
-
-Mensal
-
-13007
-
-Juros decorrente da alienação a prazo de bens
-
-IRPF
-
-048101
-
-Diário
-
-13008
-
-Rendimentos de Direito de Uso ou Passagem de Terrenos e de aproveitamento de águas
-
-IRPF
-
-320806
-
-Mensal
-
-13008
-
-Rendimentos de Direito de Uso ou Passagem de Terrenos e de aproveitamento de águas
-
-RRA
-
-188902
-
-Mensal
-
-13008
-
-Rendimentos de Direito de Uso ou Passagem de Terrenos e de aproveitamento de águas
-
-IRPF
-
-942701
-
-Diário
-
-13009
-
-Rendimentos de Direito de colher ou extrair recursos vegetais, pesquisar e extrair recursos minerais
-
-IRPF
-
-320806
-
-Mensal
-
-13009
-
-Rendimentos de Direito de colher ou extrair recursos vegetais, pesquisar e extrair recursos minerais
-
-RRA
-
-188902
-
-Mensal
-
-13009
-
-Rendimentos de Direito de colher ou extrair recursos vegetais, pesquisar e extrair recursos minerais
-
-IRPF
-
-042201
-
-Diário
-
-13010
-
-Rendimentos de Direito Autoral
-
-IRPF
-
-058807
-
-Mensal
-
-13010
-
-Rendimentos de Direito Autoral
-
-RRA
-
-188902
-
-Mensal
-
-13010
-
-Rendimentos de Direito Autoral
-
-IRPF
-
-042201
-
-Diário
-
-13011
-
-Rendimentos de Direito Autoral (quando não percebidos pelo autor ou criador da obra)
-
-IRPF
-
-320806
-
-Mensal
-
-13011
-
-Rendimentos de Direito Autoral (quando não percebidos pelo autor ou criador da obra)
-
-RRA
-
-188902
-
-Mensal
-
-13011
-
-Rendimentos de Direito Autoral (quando não percebidos pelo autor ou criador da obra)
-
-IRPF
-
-042201
-
-Diário
-
-13012
-
-Rendimentos de Direito de Imagem
-
-IRPF
-
-320806
-
-Mensal
-
-13012
-
-Rendimentos de Direito de Imagem
-
-RRA
-
-188902
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 13003 | Rendimentos de Arrendamento ou Subarrendamento | N | IRPF | 320806 | Mensal |
+| --- | --- | --- | --- | --- | --- |
+| 13003 | Rendimentos de Arrendamento ou Subarrendamento | N | RRA | 188902 | Mensal |
+| 13003 | Rendimentos de Arrendamento ou Subarrendamento | S | IRPF | 947801 | Diário |
+| 13004 | Importâncias pagas por terceiros por conta do locador do bem (juros, comissões etc.) | N | IRPF | 320806 | Mensal |
+| 13004 | Importâncias pagas por terceiros por conta do locador do bem (juros, comissões etc.) | N | RRA | 188902 | Mensal |
+| 13004 | Importâncias pagas por terceiros por conta do locador do bem (juros, comissões etc.) | S | IRPF | 048101 | Diário |
+| 13005 | Importâncias pagas ao locador pelo contrato celebrado (luvas, prêmios etc.) | N | IRPF | 320806 | Mensal |
+| 13005 | Importâncias pagas ao locador pelo contrato celebrado (luvas, prêmios etc.) | N | RRA | 188902 | Mensal |
+| 13005 | Importâncias pagas ao locador pelo contrato celebrado (luvas, prêmios etc.) | S | IRPF | 947801 | Diário |
+| 13006 | Benfeitorias e quaisquer melhoramentos realizados no bem locado | N | IRPF | 320806 | Mensal |
+| 13006 | Benfeitorias e quaisquer melhoramentos realizados no bem locado | N | RRA | 188902 | Mensal |
+| 13006 | Benfeitorias e quaisquer melhoramentos realizados no bem locado | S | IRPF | 947801 | Diário |
+| 13007 | Juros decorrente da alienação a prazo de bens | N | IRPF | 320806 | Mensal |
+| 13007 | Juros decorrente da alienação a prazo de bens | N | RRA | 188902 | Mensal |
+| 13007 | Juros decorrente da alienação a prazo de bens | S | IRPF | 048101 | Diário |
+| 13008 | Rendimentos de Direito de Uso ou Passagem de Terrenos e de aproveitamento de águas | N | IRPF | 320806 | Mensal |
+| 13008 | Rendimentos de Direito de Uso ou Passagem de Terrenos e de aproveitamento de águas | N | RRA | 188902 | Mensal |
+| 13008 | Rendimentos de Direito de Uso ou Passagem de Terrenos e de aproveitamento de águas | S | IRPF | 942701 | Diário |
+| 13009 | Rendimentos de Direito de colher ou extrair recursos vegetais, pesquisar e extrair recursos minerais | N | IRPF | 320806 | Mensal |
+| 13009 | Rendimentos de Direito de colher ou extrair recursos vegetais, pesquisar e extrair recursos minerais | N | RRA | 188902 | Mensal |
+| 13009 | Rendimentos de Direito de colher ou extrair recursos vegetais, pesquisar e extrair recursos minerais | S | IRPF | 042201 | Diário |
+| 13010 | Rendimentos de Direito Autoral | N | IRPF | 058807 | Mensal |
+| 13010 | Rendimentos de Direito Autoral | N | RRA | 188902 | Mensal |
+| 13010 | Rendimentos de Direito Autoral | S | IRPF | 042201 | Diário |
+| 13011 | Rendimentos de Direito Autoral (quando não percebidos pelo autor ou criador da obra) | N | IRPF | 320806 | Mensal |
+| 13011 | Rendimentos de Direito Autoral (quando não percebidos pelo autor ou criador da obra) | N | RRA | 188902 | Mensal |
+| 13011 | Rendimentos de Direito Autoral (quando não percebidos pelo autor ou criador da obra) | S | IRPF | 042201 | Diário |
+| 13012 | Rendimentos de Direito de Imagem | N | IRPF | 320806 | Mensal |
+| 13012 | Rendimentos de Direito de Imagem | N | RRA | 188902 | Mensal |
 
 136
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 13012
-
-Rendimentos de Direito de Imagem
-
-IRPF
-
-942701
-
-Diário
-
-13013
-
-Rendimentos de Direito de exploração de películas cinematográficas, Obras Audiovisuais, e Videofônicas
-
-IRPF
-
-320806
-
-Mensal
-
-13013
-
-Rendimentos de Direito de exploração de películas cinematográficas, Obras Audiovisuais, e Videofônicas
-
-RRA
-
-188902
-
-Mensal
-
-13013
-
-Rendimentos de Direito de exploração de películas cinematográficas, Obras Audiovisuais, e Videofônicas
-
-IRPF
-
-519201
-
-Diário
-
-13014
-
-Rendimento de Direito relativo a radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura
-
-IRPF
-
-320806
-
-Mensal
-
-13014
-
-Rendimento de Direito relativo a radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura
-
-RRA
-
-188902
-
-Mensal
-
-13014
-
-Rendimento de Direito relativo a radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura
-
-IRPF
-
-942701
-
-Diário
-
-13015
-
-Rendimentos de Direito de Conjuntos Industriais e Invenções
-
-IRPF
-
-320806
-
-Mensal
-
-13015
-
-Rendimentos de Direito de Conjuntos Industriais e Invenções
-
-RRA
-
-188902
-
-Mensal
-
-13015
-
-Rendimentos de Direito de Conjuntos Industriais e Invenções
-
-IRPF
-
-042201
-
-Diário
-
-13016
-
-Rendimento de Direito de marcas de indústria e comércio, patentes de invenção e processo ou fórmulas de fabricação
-
-IRPF
-
-320806
-
-Mensal
-
-13016
-
-Rendimento de Direito de marcas de indústria e comércio, patentes de invenção e processo ou fórmulas de fabricação
-
-RRA
-
-188902
-
-Mensal
-
-13016
-
-Rendimento de Direito de marcas de indústria e comércio, patentes de invenção e processo ou fórmulas de fabricação
-
-IRPF
-
-042201
-
-Diário
-
-13017
-
-Importâncias pagas por terceiros por conta do cedente dos direitos (juros, comissões etc.)
-
-IRPF
-
-320806
-
-Mensal
-
-13017
-
-Importâncias pagas por terceiros por conta do cedente dos direitos (juros, comissões etc.)
-
-RRA
-
-188902
-
-Mensal
-
-13017
-
-Importâncias pagas por terceiros por conta do cedente dos direitos (juros, comissões etc.)
-
-IRPF
-
-048101
-
-Diário
-
-13018
-
-Importâncias pagas ao cedente do direito, pelo contrato celebrado (luvas, prêmios etc.)
-
-IRPF
-
-320806
-
-Mensal
-
-13018
-
-Importâncias pagas ao cedente do direito, pelo contrato celebrado (luvas, prêmios etc.)
-
-RRA
-
-188902
-
-Mensal
-
-13018
-
-Importâncias pagas ao cedente do direito, pelo contrato celebrado (luvas, prêmios etc.)
-
-IRPF
-
-942701
-
-Diário
-
-13019
-
-Despesas para conservação dos direitos cedidos (quando compensadas pelo uso do bem ou direito)
-
-IRPF
-
-320806
-
-Mensal
-
-13019
-
-Despesas para conservação dos direitos cedidos (quando compensadas pelo uso do bem ou direito)
-
-RRA
-
-188902
-
-Mensal
-
-13019
-
-Despesas para conservação dos direitos cedidos (quando compensadas pelo uso do bem ou direito)
-
-IRPF
-
-942701
-
-Diário
-
-13020
-
-Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties – decorrente de prestação de serviço
-
-IRPF
-
-320806
-
-Mensal
-
-13020
-
-Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties – decorrente de prestação de serviço
-
-RRA
-
-188902
-
-Mensal
-
-13020
-
-Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties – decorrente de prestação de serviço
-
-IRPF
-
-048101
-
-Diário
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 13012 | Rendimentos de Direito de Imagem | S | IRPF | 942701 | Diário |
+| --- | --- | --- | --- | --- | --- |
+| 13013 | Rendimentos de Direito de exploração de películas cinematográficas, Obras Audiovisuais, e Videofônicas | N | IRPF | 320806 | Mensal |
+| 13013 | Rendimentos de Direito de exploração de películas cinematográficas, Obras Audiovisuais, e Videofônicas | N | RRA | 188902 | Mensal |
+| 13013 | Rendimentos de Direito de exploração de películas cinematográficas, Obras Audiovisuais, e Videofônicas | S | IRPF | 519201 | Diário |
+| 13014 | Rendimento de Direito relativo a radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura | N | IRPF | 320806 | Mensal |
+| 13014 | Rendimento de Direito relativo a radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura | N | RRA | 188902 | Mensal |
+| 13014 | Rendimento de Direito relativo a radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura | S | IRPF | 942701 | Diário |
+| 13015 | Rendimentos de Direito de Conjuntos Industriais e Invenções | N | IRPF | 320806 | Mensal |
+| 13015 | Rendimentos de Direito de Conjuntos Industriais e Invenções | N | RRA | 188902 | Mensal |
+| 13015 | Rendimentos de Direito de Conjuntos Industriais e Invenções | S | IRPF | 042201 | Diário |
+| 13016 | Rendimento de Direito de marcas de indústria e comércio, patentes de invenção e processo ou fórmulas de fabricação | N | IRPF | 320806 | Mensal |
+| 13016 | Rendimento de Direito de marcas de indústria e comércio, patentes de invenção e processo ou fórmulas de fabricação | N | RRA | 188902 | Mensal |
+| 13016 | Rendimento de Direito de marcas de indústria e comércio, patentes de invenção e processo ou fórmulas de fabricação | S | IRPF | 042201 | Diário |
+| 13017 | Importâncias pagas por terceiros por conta do cedente dos direitos (juros, comissões etc.) | N | IRPF | 320806 | Mensal |
+| 13017 | Importâncias pagas por terceiros por conta do cedente dos direitos (juros, comissões etc.) | N | RRA | 188902 | Mensal |
+| 13017 | Importâncias pagas por terceiros por conta do cedente dos direitos (juros, comissões etc.) | S | IRPF | 048101 | Diário |
+| 13018 | Importâncias pagas ao cedente do direito, pelo contrato celebrado (luvas, prêmios etc.) | N | IRPF | 320806 | Mensal |
+| 13018 | Importâncias pagas ao cedente do direito, pelo contrato celebrado (luvas, prêmios etc.) | N | RRA | 188902 | Mensal |
+| 13018 | Importâncias pagas ao cedente do direito, pelo contrato celebrado (luvas, prêmios etc.) | S | IRPF | 942701 | Diário |
+| 13019 | Despesas para conservação dos direitos cedidos (quando compensadas pelo uso do bem ou direito) | N | IRPF | 320806 | Mensal |
+| 13019 | Despesas para conservação dos direitos cedidos (quando compensadas pelo uso do bem ou direito) | N | RRA | 188902 | Mensal |
+| 13019 | Despesas para conservação dos direitos cedidos (quando compensadas pelo uso do bem ou direito) | S | IRPF | 942701 | Diário |
+| 13020 | Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties – decorrente de prestação de serviço | N | IRPF | 320806 | Mensal |
+| 13020 | Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties – decorrente de prestação de serviço | N | RRA | 188902 | Mensal |
+| 13020 | Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties – decorrente de prestação de serviço | S | IRPF | 048101 | Diário |
 
 137
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 13021
-
-Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties - decorrente de aquisição de bens
-
-IRPF
-
-320806
-
-Mensal
-
-13021
-
-Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties - decorrente de aquisição de bens
-
-RRA
-
-188902
-
-Mensal
-
-13021
-
-Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties - decorrente de aquisição de bens
-
-IRPF
-
-048101
-
-Diário
-
-13022
-
-Juros decorrente da alienação a prazo de direitos – decorrente de prestação de serviço
-
-IRPF
-
-320806
-
-Mensal
-
-13022
-
-Juros decorrente da alienação a prazo de direitos – decorrente de prestação de serviço
-
-RRA
-
-188902
-
-Mensal
-
-13022
-
-Juros decorrente da alienação a prazo de direitos – decorrente de prestação de serviço
-
-IRPF
-
-048101
-
-Diário
-
-13023
-
-Juros decorrente da alienação a prazo de direitos – decorrente de aquisição de bens
-
-IRPF
-
-320806
-
-Mensal
-
-13023
-
-Juros decorrente da alienação a prazo de direitos – decorrente de aquisição de bens
-
-RRA
-
-188902
-
-Mensal
-
-13023
-
-Juros decorrente da alienação a prazo de direitos – decorrente de aquisição de bens
-
-IRPF
-
-048101
-
-Diário
-
-13025
-
-Rendimento de Direito decorrente da transferência atleta profissional
-
-IRPF
-
-320806
-
-Mensal
-
-13025
-
-Rendimento de Direito decorrente da transferência atleta profissional
-
-RRA
-
-188902
-
-Mensal
-
-13025
-
-Rendimento de Direito decorrente da transferência atleta profissional
-
-IRPF
-
-942701
-
-Diário
-
-13026
-
-Juros e comissões correspondentes à parcela dos créditos de que trata o inciso XI do art. 1º da Lei nº 9.481, de 1997, não aplicada no financiamento de exportações
-
-IRPF
-
-529904
-
-Mensal
-
-13026
-
-Juros e comissões correspondentes à parcela dos créditos de que trata o inciso XI do art. 1º da Lei nº 9.481, de 1997, não aplicada no financiamento de exportações
-
-RRA
-
-188902
-
-Mensal
-
-13026
-
-Juros e comissões correspondentes à parcela dos créditos de que trata o inciso XI do art. 1º da Lei nº 9.481, de 1997, não aplicada no financiamento de exportações
-
-IRPF
-
-529904
-
-Mensal
-
-13098
-
-Demais rendimentos de Royalties
-
-IRPF
-
-320806
-
-Mensal
-
-13098
-
-Demais rendimentos de Royalties
-
-RRA
-
-188902
-
-Mensal
-
-13098
-
-Demais rendimentos de Royalties
-
-IRPF
-
-042201
-
-Diário
-
-13099
-
-Demais rendimentos de Direito
-
-IRPF
-
-320806
-
-Mensal
-
-13099
-
-Demais rendimentos de Direito
-
-RRA
-
-188902
-
-Mensal
-
-13099
-
-Demais rendimentos de Direito
-
-IRPF
-
-942701
-
-Diário
-
-14001
-
-Prêmios distribuídos, sob a forma de bens e serviços, mediante loterias, concursos e sorteios, exceto a distribuição realizada por meio de vale-brinde
-
-IRPF
-
-091602
-
-Decendial
-
-14001
-
-Prêmios distribuídos, sob a forma de bens e serviços, mediante loterias, concursos e sorteios, exceto a distribuição realizada por meio de vale-brinde
-
-IRPF
-
-047304
-
-Diário
-
-14002
-
-Prêmios distribuídos, sob a forma de dinheiro, mediante loterias, concursos e sorteios, exceto os de antecipação nos títulos de
-
-IRPF
-
-091602
-
-Decendial
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 13021 | Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties - decorrente de aquisição de bens | N | IRPF | 320806 | Mensal |
+| --- | --- | --- | --- | --- | --- |
+| 13021 | Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties - decorrente de aquisição de bens | N | RRA | 188902 | Mensal |
+| 13021 | Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties - decorrente de aquisição de bens | S | IRPF | 048101 | Diário |
+| 13022 | Juros decorrente da alienação a prazo de direitos – decorrente de prestação de serviço | N | IRPF | 320806 | Mensal |
+| 13022 | Juros decorrente da alienação a prazo de direitos – decorrente de prestação de serviço | N | RRA | 188902 | Mensal |
+| 13022 | Juros decorrente da alienação a prazo de direitos – decorrente de prestação de serviço | S | IRPF | 048101 | Diário |
+| 13023 | Juros decorrente da alienação a prazo de direitos – decorrente de aquisição de bens | N | IRPF | 320806 | Mensal |
+| 13023 | Juros decorrente da alienação a prazo de direitos – decorrente de aquisição de bens | N | RRA | 188902 | Mensal |
+| 13023 | Juros decorrente da alienação a prazo de direitos – decorrente de aquisição de bens | S | IRPF | 048101 | Diário |
+| 13025 | Rendimento de Direito decorrente da transferência atleta profissional | N | IRPF | 320806 | Mensal |
+| 13025 | Rendimento de Direito decorrente da transferência atleta profissional | N | RRA | 188902 | Mensal |
+| 13025 | Rendimento de Direito decorrente da transferência atleta profissional | S | IRPF | 942701 | Diário |
+| 13026 | Juros e comissões correspondentes à parcela dos créditos de que trata o inciso XI do art. 1º da Lei nº 9.481, de 1997, não aplicada no financiamento de exportações | N | IRPF | 529904 | Mensal |
+| 13026 | Juros e comissões correspondentes à parcela dos créditos de que trata o inciso XI do art. 1º da Lei nº 9.481, de 1997, não aplicada no financiamento de exportações | N | RRA | 188902 | Mensal |
+| 13026 | Juros e comissões correspondentes à parcela dos créditos de que trata o inciso XI do art. 1º da Lei nº 9.481, de 1997, não aplicada no financiamento de exportações | S | IRPF | 529904 | Mensal |
+| 13098 | Demais rendimentos de Royalties | N | IRPF | 320806 | Mensal |
+| 13098 | Demais rendimentos de Royalties | N | RRA | 188902 | Mensal |
+| 13098 | Demais rendimentos de Royalties | S | IRPF | 042201 | Diário |
+| 13099 | Demais rendimentos de Direito | N | IRPF | 320806 | Mensal |
+| 13099 | Demais rendimentos de Direito | N | RRA | 188902 | Mensal |
+| 13099 | Demais rendimentos de Direito | S | IRPF | 942701 | Diário |
+| 14001 | Prêmios distribuídos, sob a forma de bens e serviços, mediante loterias, concursos e sorteios, exceto a distribuição realizada por meio de vale-brinde | N | IRPF | 091602 | Decendial |
+| 14001 | Prêmios distribuídos, sob a forma de bens e serviços, mediante loterias, concursos e sorteios, exceto a distribuição realizada por meio de vale-brinde | S | IRPF | 047304 | Diário |
+| 14002 | Prêmios distribuídos, sob a forma de dinheiro, mediante loterias, concursos e sorteios, exceto os de antecipação nos títulos de | N | IRPF | 091602 | Decendial |
 
 138
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 capitalização e os de amortização e resgate das ações das sociedades anônimas 14002
-
-Prêmios distribuídos, sob a forma de dinheiro, mediante loterias, concursos e sorteios, exceto os de antecipação nos títulos de capitalização e os de amortização e resgate das ações das sociedades anônimas
-
-IRPF
-
-047304
-
-Diário
-
-14003
-
-Prêmios de Proprietários e Criadores de Cavalos de Corrida
-
-IRPF
-
-091602
-
-Decendial
-
-14003
-
-Prêmios de Proprietários e Criadores de Cavalos de Corrida
-
-IRPF
-
-047304
-
-Diário
-
-14004
-
-Benefícios líquidos mediante sorteio de títulos de capitalização, sem amortização antecipada
-
-IRPF
-
-091602
-
-Decendial
-
-14004
-
-Benefícios líquidos mediante sorteio de títulos de capitalização, sem amortização antecipada
-
-IRPF
-
-047304
-
-Diário
-
-14005
-
-Benefícios líquidos resultantes da amortização antecipada, mediante sorteio, dos títulos de capitalização e benefícios atribuídos aos portadores de títulos de capitalização nos lucros da empresa emitente
-
-IRPF
-
-091602
-
-Decendial
-
-14005
-
-Benefícios líquidos resultantes da amortização antecipada, mediante sorteio, dos títulos de capitalização e benefícios atribuídos aos portadores de títulos de capitalização nos lucros da empresa emitente
-
-IRPF
-
-047304
-
-Diário
-
-14006
-
-Prêmios distribuídos, sob a forma de bens e serviços, mediante sorteios de jogos de bingo permanente ou eventual
-
-IRPF
-
-867302
-
-Decendial
-
-14006
-
-Prêmios distribuídos, sob a forma de bens e serviços, mediante sorteios de jogos de bingo permanente ou eventual
-
-IRPF
-
-047304
-
-Diário
-
-14007
-
-Prêmios distribuídos, em dinheiro, obtido mediante sorteios de jogos de bingo permanente ou eventual
-
-IRPF
-
-867302
-
-Decendial
-
-14007
-
-Prêmios distribuídos, em dinheiro, obtido mediante sorteios de jogos de bingo permanente ou eventual
-
-IRPF
-
-047304
-
-Diário
-
-14008
-
-Importâncias correspondentes a multas e qualquer outra vantagem, ainda que a título de indenização, em virtude de rescisão de contrato
-
-IRPF
-
-938502
-
-Decendial
-
-14008
-
-Importâncias correspondentes a multas e qualquer outra vantagem, ainda que a título de indenização, em virtude de rescisão de contrato
-
-IRPF
-
-047304
-
-Diário
-
-14099
-
-Demais Benefícios Líquidos decorrentes de título de capitalização
-
-IRPF
-
-091602
-
-Decendial
-
-14099
-
-Demais Benefícios Líquidos decorrentes de título de capitalização
-
-IRPF
-
-047304
-
-Diário
-
-16001
-
-Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes
-
-IRPF
-
-042201
-
-Diário
-
-16002
-
-Demais Rendimentos de juros e comissões
-
-IRPF
-
-048101
-
-Diário
-
-16004
-
-Rendimento de Direito relativo a exploração de obras audiovisuais estrangeiras, radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura
-
-IRPF
-
-942701
-
-Diário
-
-16005
-
-Demais Rendimentos de qualquer natureza
-
-IRPF
-
-047304
-
-Diário
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+|  | capitalização e os de amortização e resgate das ações das sociedades anônimas |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 14002 | Prêmios distribuídos, sob a forma de dinheiro, mediante loterias, concursos e sorteios, exceto os de antecipação nos títulos de capitalização e os de amortização e resgate das ações das sociedades anônimas | S | IRPF | 047304 | Diário |
+| 14003 | Prêmios de Proprietários e Criadores de Cavalos de Corrida | N | IRPF | 091602 | Decendial |
+| 14003 | Prêmios de Proprietários e Criadores de Cavalos de Corrida | S | IRPF | 047304 | Diário |
+| 14004 | Benefícios líquidos mediante sorteio de títulos de capitalização, sem amortização antecipada | N | IRPF | 091602 | Decendial |
+| 14004 | Benefícios líquidos mediante sorteio de títulos de capitalização, sem amortização antecipada | S | IRPF | 047304 | Diário |
+| 14005 | Benefícios líquidos resultantes da amortização antecipada, mediante sorteio, dos títulos de capitalização e benefícios atribuídos aos portadores de títulos de capitalização nos lucros da empresa emitente | N | IRPF | 091602 | Decendial |
+| 14005 | Benefícios líquidos resultantes da amortização antecipada, mediante sorteio, dos títulos de capitalização e benefícios atribuídos aos portadores de títulos de capitalização nos lucros da empresa emitente | S | IRPF | 047304 | Diário |
+| 14006 | Prêmios distribuídos, sob a forma de bens e serviços, mediante sorteios de jogos de bingo permanente ou eventual | N | IRPF | 867302 | Decendial |
+| 14006 | Prêmios distribuídos, sob a forma de bens e serviços, mediante sorteios de jogos de bingo permanente ou eventual | S | IRPF | 047304 | Diário |
+| 14007 | Prêmios distribuídos, em dinheiro, obtido mediante sorteios de jogos de bingo permanente ou eventual | N | IRPF | 867302 | Decendial |
+| 14007 | Prêmios distribuídos, em dinheiro, obtido mediante sorteios de jogos de bingo permanente ou eventual | S | IRPF | 047304 | Diário |
+| 14008 | Importâncias correspondentes a multas e qualquer outra vantagem, ainda que a título de indenização, em virtude de rescisão de contrato | N | IRPF | 938502 | Decendial |
+| 14008 | Importâncias correspondentes a multas e qualquer outra vantagem, ainda que a título de indenização, em virtude de rescisão de contrato | S | IRPF | 047304 | Diário |
+| 14099 | Demais Benefícios Líquidos decorrentes de título de capitalização | N | IRPF | 091602 | Decendial |
+| 14099 | Demais Benefícios Líquidos decorrentes de título de capitalização | S | IRPF | 047304 | Diário |
+| 16001 | Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes | S | IRPF | 042201 | Diário |
+| 16002 | Demais Rendimentos de juros e comissões | S | IRPF | 048101 | Diário |
+| 16004 | Rendimento de Direito relativo a exploração de obras audiovisuais estrangeiras, radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura | S | IRPF | 942701 | Diário |
+| 16005 | Demais Rendimentos de qualquer natureza | S | IRPF | 047304 | Diário |
 
 139
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Evento R-4020 Cód. da Natureza do Descrição da Natureza de Rendimento Rendimento
-
-Tributação no exterior
-
-Tributo
-
-Indicador Período de classif. Código de de tributária receita apuração 85
-
-11001
-
-Decorrente de Decisão da Justiça do Trabalho
-
-IRPJ
-
-N/A
-
-593606
-
-Mensal
-
-11001
-
-Decorrente de Decisão da Justiça do Trabalho
-
-IRPJ
-
-N/A
-
-047304
-
-Diário
-
-11002
-
-Decorrente de Decisão da Justiça Federal
-
-IRPJ
-
-N/A
-
-592806
-
-Mensal
-
-11002
-
-Decorrente de Decisão da Justiça Federal
-
-IRPJ
-
-N/A
-
-047304
-
-Diário
-
-11003
-
-Decorrente de Decisão da Justiça dos Estados/Distrito Federal
-
-IRPJ
-
-N/A
-
-189501
-
-Mensal
-
-11003
-
-Decorrente de Decisão da Justiça dos Estados/Distrito Federal
-
-IRPJ
-
-N/A
-
-047304
-
-Diário
-
-11004
-
-Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte
-
-IRPJ
-
-N/A
-
-520406
-
-Mensal
-
-11004
-
-Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte
-
-IRPJ
-
-N/A
-
-047304
-
-Diário
-
-12016
-
-Juros sobre o Capital Próprio
-
-IRPJ
-
-N/A
-
-570602 Decendial
-
-12016
-
-Juros sobre o Capital Próprio
-
-IRPJ
-
-N/A
-
-945302 Decendial
-
-12017
-
-Rendimento de Aplicações Financeiras de Renda Fixa, decorrentes de alienação, liquidação (total ou parcial), resgate, cessão ou repactuação do título ou aplicação
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12017
-
-Rendimento de Aplicações Financeiras de Renda Fixa, decorrentes de alienação, liquidação (total ou parcial), resgate, cessão ou repactuação do título ou aplicação
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12018
-
-Rendimentos auferidos pela entrega de recursos à pessoa jurídica, sob qualquer forma e a qualquer título, independentemente de ser ou não a fonte pagadora instituição autorizada a funcionar pelo Banco Central
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12018
-
-Rendimentos auferidos pela entrega de recursos à pessoa jurídica, sob qualquer forma e a qualquer título, independentemente de ser ou não a fonte pagadora instituição autorizada a funcionar pelo Banco Central
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12019
-
-Rendimentos predeterminados obtidos em operações conjugadas realizadas: nos mercados de opções de compra e venda em bolsas de valores, de mercadorias e de futuros (box); no mercado a termo nas bolsas de valores, de mercadorias e de futuros, em operações de venda coberta e sem ajustes diários, e no mercado de balcão.
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12019
-
-Rendimentos predeterminados obtidos em operações conjugadas realizadas: nos mercados de opções de compra e venda em bolsas de valores, de mercadorias e de futuros (box); no mercado a termo
-
-IRPJ
-
-N/A
-
-528604 Decendial
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| Evento R-4020 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Indicador |  |  |
+| Cód. da |  |  |  |  |  | Período |
+| Natureza do | Descrição da Natureza de Rendimento | Tributação | Tributo | de classif. | Código de | de |
+|  |  | no exterior |  | tributária | receita |  |
+| Rendimento |  |  |  | 85 |  | apuração |
+| 11001 | Decorrente de Decisão da Justiça do Trabalho | N | IRPJ | N/A | 593606 | Mensal |
+| 11001 | Decorrente de Decisão da Justiça do Trabalho | S | IRPJ | N/A | 047304 | Diário |
+| 11002 | Decorrente de Decisão da Justiça Federal | N | IRPJ | N/A | 592806 | Mensal |
+| 11002 | Decorrente de Decisão da Justiça Federal | S | IRPJ | N/A | 047304 | Diário |
+| 11003 | Decorrente de Decisão da Justiça dos Estados/Distrito Federal | N | IRPJ | N/A | 189501 | Mensal |
+| 11003 | Decorrente de Decisão da Justiça dos Estados/Distrito Federal | S | IRPJ | N/A | 047304 | Diário |
+| 11004 | Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte | N | IRPJ | N/A | 520406 | Mensal |
+| 11004 | Decisão Judicial – Responsabilidade Civil - juros e indenizações por lucros cessantes, inclusive astreinte | S | IRPJ | N/A | 047304 | Diário |
+| 12016 | Juros sobre o Capital Próprio | N | IRPJ | N/A | 570602 | Decendial |
+| 12016 | Juros sobre o Capital Próprio | S | IRPJ | N/A | 945302 | Decendial |
+| 12017 | Rendimento de Aplicações Financeiras de Renda Fixa, decorrentes de alienação, liquidação (total ou parcial), resgate, cessão ou repactuação do título ou aplicação | N | IRPJ | N/A | 342602 | Decendial |
+| 12017 | Rendimento de Aplicações Financeiras de Renda Fixa, decorrentes de alienação, liquidação (total ou parcial), resgate, cessão ou repactuação do título ou aplicação | S | IRPJ | N/A | 528604 | Decendial |
+| 12018 | Rendimentos auferidos pela entrega de recursos à pessoa jurídica, sob qualquer forma e a qualquer título, independentemente de ser ou não a fonte pagadora instituição autorizada a funcionar pelo Banco Central | N | IRPJ | N/A | 342602 | Decendial |
+| 12018 | Rendimentos auferidos pela entrega de recursos à pessoa jurídica, sob qualquer forma e a qualquer título, independentemente de ser ou não a fonte pagadora instituição autorizada a funcionar pelo Banco Central | S | IRPJ | N/A | 528604 | Decendial |
+| 12019 | Rendimentos predeterminados obtidos em operações conjugadas realizadas: nos mercados de opções de compra e venda em bolsas de valores, de mercadorias e de futuros (box); no mercado a termo nas bolsas de valores, de mercadorias e de futuros, em operações de venda coberta e sem ajustes diários, e no mercado de balcão. | N | IRPJ | N/A | 342602 | Decendial |
+| 12019 | Rendimentos predeterminados obtidos em operações conjugadas realizadas: nos mercados de opções de compra e venda em bolsas de valores, de mercadorias e de futuros (box); no mercado a termo | S | IRPJ | N/A | 528604 | Decendial |
 
 140
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 nas bolsas de valores, de mercadorias e de futuros, em operações de venda coberta e sem ajustes diários, e no mercado de balcão. 12020
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-Rendimentos obtidos nas operações de transferência de dívidas realizadas com instituição financeira e outras instituições autorizadas a funcionar pelo Banco Central do Brasil
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12020
-
-Rendimentos obtidos nas operações de transferência de dívidas realizadas com instituição financeira e outras instituições autorizadas a funcionar pelo Banco Central do Brasil
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12021
-
-Rendimentos periódicos produzidos por título ou aplicação, bem como qualquer remuneração adicional aos rendimentos prefixados
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12021
-
-Rendimentos periódicos produzidos por título ou aplicação, bem como qualquer remuneração adicional aos rendimentos prefixados
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12022
-
-Rendimentos auferidos nas operações de mútuo de recursos financeiros entre pessoa física e pessoa jurídica e entre pessoas jurídicas, inclusive controladoras, controladas, coligadas e interligadas
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12022
-
-Rendimentos auferidos nas operações de mútuo de recursos financeiros entre pessoa física e pessoa jurídica e entre pessoas jurídicas, inclusive controladoras, controladas, coligadas e interligadas
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12023
-
-Rendimentos auferidos em operações de adiantamento sobre contratos de câmbio de exportação, não sacado (trava de câmbio), bem como operações com export notes, com debêntures, com depósitos voluntários para garantia de instância e com depósitos judiciais ou administrativos, quando seu levantamento se der em favor do depositante
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12023
-
-Rendimentos auferidos em operações de adiantamento sobre contratos de câmbio de exportação, não sacado (trava de câmbio), bem como operações com export notes, com debêntures, com depósitos voluntários para garantia de instância e com depósitos judiciais ou administrativos, quando seu levantamento se der em favor do depositante
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12024
-
-Rendimentos obtidos nas operações de mútuo e de compra vinculada à revenda tendo por objeto ouro, ativo financeiro
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12024
-
-Rendimentos obtidos nas operações de mútuo e de compra vinculada à revenda tendo por objeto ouro, ativo financeiro
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12025
-
-Rendimentos auferidos em contas de depósitos de poupança
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12025
-
-Rendimentos auferidos em contas de depósitos de poupança
-
-IRPJ
-
-N/A
-
-528604 Decendial
+|  | nas bolsas de valores, de mercadorias e de futuros, em operações de venda coberta e sem ajustes diários, e no mercado de balcão. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12020 | Rendimentos obtidos nas operações de transferência de dívidas realizadas com instituição financeira e outras instituições autorizadas a funcionar pelo Banco Central do Brasil | N | IRPJ | N/A | 342602 | Decendial |
+| 12020 | Rendimentos obtidos nas operações de transferência de dívidas realizadas com instituição financeira e outras instituições autorizadas a funcionar pelo Banco Central do Brasil | S | IRPJ | N/A | 528604 | Decendial |
+| 12021 | Rendimentos periódicos produzidos por título ou aplicação, bem como qualquer remuneração adicional aos rendimentos prefixados | N | IRPJ | N/A | 342602 | Decendial |
+| 12021 | Rendimentos periódicos produzidos por título ou aplicação, bem como qualquer remuneração adicional aos rendimentos prefixados | S | IRPJ | N/A | 528604 | Decendial |
+| 12022 | Rendimentos auferidos nas operações de mútuo de recursos financeiros entre pessoa física e pessoa jurídica e entre pessoas jurídicas, inclusive controladoras, controladas, coligadas e interligadas | N | IRPJ | N/A | 342602 | Decendial |
+| 12022 | Rendimentos auferidos nas operações de mútuo de recursos financeiros entre pessoa física e pessoa jurídica e entre pessoas jurídicas, inclusive controladoras, controladas, coligadas e interligadas | S | IRPJ | N/A | 528604 | Decendial |
+| 12023 | Rendimentos auferidos em operações de adiantamento sobre contratos de câmbio de exportação, não sacado (trava de câmbio), bem como operações com export notes, com debêntures, com depósitos voluntários para garantia de instância e com depósitos judiciais ou administrativos, quando seu levantamento se der em favor do depositante | N | IRPJ | N/A | 342602 | Decendial |
+| 12023 | Rendimentos auferidos em operações de adiantamento sobre contratos de câmbio de exportação, não sacado (trava de câmbio), bem como operações com export notes, com debêntures, com depósitos voluntários para garantia de instância e com depósitos judiciais ou administrativos, quando seu levantamento se der em favor do depositante | S | IRPJ | N/A | 528604 | Decendial |
+| 12024 | Rendimentos obtidos nas operações de mútuo e de compra vinculada à revenda tendo por objeto ouro, ativo financeiro | N | IRPJ | N/A | 342602 | Decendial |
+| 12024 | Rendimentos obtidos nas operações de mútuo e de compra vinculada à revenda tendo por objeto ouro, ativo financeiro | S | IRPJ | N/A | 528604 | Decendial |
+| 12025 | Rendimentos auferidos em contas de depósitos de poupança | N | IRPJ | N/A | 342602 | Decendial |
+| 12025 | Rendimentos auferidos em contas de depósitos de poupança | S | IRPJ | N/A | 528604 | Decendial |
 
 141
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 12026
-
-Rendimentos auferidos sobre juros produzidos por letras hipotecárias
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12026
-
-Rendimentos auferidos sobre juros produzidos por letras hipotecárias
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12027
-
-Rendimentos ou ganhos decorrentes da negociação de títulos ou valores mobiliários de renda fixa em bolsas de valores, de mercadorias, de futuros e assemelhadas
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12027
-
-Rendimentos ou ganhos decorrentes da negociação de títulos ou valores mobiliários de renda fixa em bolsas de valores, de mercadorias, de futuros e assemelhadas
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12028
-
-Rendimentos auferidos em outras aplicações financeiras de renda fixa ou de renda variável
-
-IRPJ
-
-N/A
-
-342602 Decendial
-
-12028
-
-Rendimentos auferidos em outras aplicações financeiras de renda fixa ou de renda variável
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12029
-
-Rendimentos auferidos em Fundo de Investimento
-
-IRPJ
-
-N/A
-
-680002 Decendial
-
-12029
-
-Rendimentos auferidos em Fundo de Investimento
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12030
-
-Rendimentos auferidos em Fundos de investimento em quotas de fundos de investimento
-
-IRPJ
-
-N/A
-
-680002 Decendial
-
-12030
-
-Rendimentos auferidos em Fundos de investimento em quotas de fundos de investimento
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12031
-
-Rendimentos produzidos por aplicações em fundos de investimento em ações
-
-IRPJ
-
-N/A
-
-681302 Decendial
-
-12031
-
-Rendimentos produzidos por aplicações em fundos de investimento em ações
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12032
-
-Rendimentos produzidos por aplicações em fundos de investimento em quotas de fundos de investimento em ações
-
-IRPJ
-
-N/A
-
-681302 Decendial
-
-12032
-
-Rendimentos produzidos por aplicações em fundos de investimento em quotas de fundos de investimento em ações
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12033
-
-Rendimentos produzidos por aplicações em Fundos Mútuos de Privatização com recursos do Fundo de Garantia por Tempo de Serviço (FGTS)
-
-IRPJ
-
-N/A
-
-681302 Decendial
-
-12033
-
-Rendimentos produzidos por aplicações em Fundos Mútuos de Privatização com recursos do Fundo de Garantia por Tempo de Serviço (FGTS)
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12034
-
-Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário
-
-IRPJ
-
-N/A
-
-523204 Decendial
-
-12034
-
-Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12035
-
-Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas
-
-IRPJ
-
-N/A
-
-523204 Decendial
-
-12035
-
-Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas
-
-IRPJ
-
-N/A
-
-528604 Decendial
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 12026 | Rendimentos auferidos sobre juros produzidos por letras hipotecárias | N | IRPJ | N/A | 342602 | Decendial |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12026 | Rendimentos auferidos sobre juros produzidos por letras hipotecárias | S | IRPJ | N/A | 528604 | Decendial |
+| 12027 | Rendimentos ou ganhos decorrentes da negociação de títulos ou valores mobiliários de renda fixa em bolsas de valores, de mercadorias, de futuros e assemelhadas | N | IRPJ | N/A | 342602 | Decendial |
+| 12027 | Rendimentos ou ganhos decorrentes da negociação de títulos ou valores mobiliários de renda fixa em bolsas de valores, de mercadorias, de futuros e assemelhadas | S | IRPJ | N/A | 528604 | Decendial |
+| 12028 | Rendimentos auferidos em outras aplicações financeiras de renda fixa ou de renda variável | N | IRPJ | N/A | 342602 | Decendial |
+| 12028 | Rendimentos auferidos em outras aplicações financeiras de renda fixa ou de renda variável | S | IRPJ | N/A | 528604 | Decendial |
+| 12029 | Rendimentos auferidos em Fundo de Investimento | N | IRPJ | N/A | 680002 | Decendial |
+| 12029 | Rendimentos auferidos em Fundo de Investimento | S | IRPJ | N/A | 528604 | Decendial |
+| 12030 | Rendimentos auferidos em Fundos de investimento em quotas de fundos de investimento | N | IRPJ | N/A | 680002 | Decendial |
+| 12030 | Rendimentos auferidos em Fundos de investimento em quotas de fundos de investimento | S | IRPJ | N/A | 528604 | Decendial |
+| 12031 | Rendimentos produzidos por aplicações em fundos de investimento em ações | N | IRPJ | N/A | 681302 | Decendial |
+| 12031 | Rendimentos produzidos por aplicações em fundos de investimento em ações | S | IRPJ | N/A | 528604 | Decendial |
+| 12032 | Rendimentos produzidos por aplicações em fundos de investimento em quotas de fundos de investimento em ações | N | IRPJ | N/A | 681302 | Decendial |
+| 12032 | Rendimentos produzidos por aplicações em fundos de investimento em quotas de fundos de investimento em ações | S | IRPJ | N/A | 528604 | Decendial |
+| 12033 | Rendimentos produzidos por aplicações em Fundos Mútuos de Privatização com recursos do Fundo de Garantia por Tempo de Serviço (FGTS) | N | IRPJ | N/A | 681302 | Decendial |
+| 12033 | Rendimentos produzidos por aplicações em Fundos Mútuos de Privatização com recursos do Fundo de Garantia por Tempo de Serviço (FGTS) | S | IRPJ | N/A | 528604 | Decendial |
+| 12034 | Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário | N | IRPJ | N/A | 523204 | Decendial |
+| 12034 | Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário | S | IRPJ | N/A | 528604 | Decendial |
+| 12035 | Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas | N | IRPJ | N/A | 523204 | Decendial |
+| 12035 | Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas | S | IRPJ | N/A | 528604 | Decendial |
 
 142
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-12036
-
-Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário
-
-IRPJ
-
-N/A
-
-523204 Decendial
-
-12036
-
-Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12037
-
-Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário – Distribuição semestral
-
-IRPJ
-
-N/A
-
-523202
-
-12037
-
-Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário – Distribuição semestral
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12038
-
-Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas - – Distribuição semestral
-
-IRPJ
-
-N/A
-
-523202
-
-12038
-
-Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas - – Distribuição semestral
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12039
-
-Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário - – Distribuição semestral
-
-IRPJ
-
-N/A
-
-523202
-
-12039
-
-Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário - – Distribuição semestral
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12040
-
-Rendimentos e ganhos de capital distribuídos pelo Fundo de Investimento Cultural e Artístico (Ficart)
-
-IRPJ
-
-N/A
-
-092403 Decendial
-
-12040
-
-Rendimentos e ganhos de capital distribuídos pelo Fundo de Investimento Cultural e Artístico (Ficart)
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12041
-
-Rendimentos e ganhos de capital distribuídos pelo Fundo de Financiamento da Indústria Cinematográfica Nacional (Funcines)
-
-IRPJ
-
-N/A
-
-092403 Decendial
-
-12041
-
-Rendimentos e ganhos de capital distribuídos pelo Fundo de Financiamento da Indústria Cinematográfica Nacional (Funcines)
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12042
-
-Rendimentos auferidos no resgate de quotas de fundos de investimento mantidos com recursos provenientes de conversão de débitos externos brasileiros, e de que participem, exclusivamente, residentes ou domiciliados no exterior
-
-IRPJ
-
-N/A
-
-049005 Decendial
-
-12043
-
-Ganho de capital decorrente da integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros
-
-IRPJ
-
-N/A
-
-502901 Decendial
-
-12043
-
-Ganho de capital decorrente da integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12044
-
-Distribuição de Juros sobre o Capital Próprio pela companhia emissora de ações objeto de empréstimo
-
-IRPJ
-
-N/A
-
-503501 Decendial
-
-12044
-
-Distribuição de Juros sobre o Capital Próprio pela companhia emissora de ações objeto de empréstimo
-
-IRPJ
-
-N/A
-
-945302 Decendial
-
-12045
-
-Rendimentos de Partes Beneficiárias ou de Fundador
-
-IRPJ
-
-N/A
-
-327706
-
-Mensal
-
-Mensal
-
-Mensal
-
-Mensal
+| 12036 | Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário | N | IRPJ | N/A | 523204 | Decendial |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12036 | Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário | S | IRPJ | N/A | 528604 | Decendial |
+| 12037 | Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário – Distribuição semestral | N | IRPJ | N/A | 523202 | Mensal |
+| 12037 | Rendimentos auferidos pela carteira dos Fundos de Investimento Imobiliário – Distribuição semestral | S | IRPJ | N/A | 528604 | Decendial |
+| 12038 | Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas - – Distribuição semestral | N | IRPJ | N/A | 523202 | Mensal |
+| 12038 | Rendimentos distribuídos pelo Fundo de Investimento Imobiliário aos seus cotistas - – Distribuição semestral | S | IRPJ | N/A | 528604 | Decendial |
+| 12039 | Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário - – Distribuição semestral | N | IRPJ | N/A | 523202 | Mensal |
+| 12039 | Rendimento auferido pelo cotista no resgate de cotas na liquidação do Fundo de Investimento Imobiliário - – Distribuição semestral | S | IRPJ | N/A | 528604 | Decendial |
+| 12040 | Rendimentos e ganhos de capital distribuídos pelo Fundo de Investimento Cultural e Artístico (Ficart) | N | IRPJ | N/A | 092403 | Decendial |
+| 12040 | Rendimentos e ganhos de capital distribuídos pelo Fundo de Investimento Cultural e Artístico (Ficart) | S | IRPJ | N/A | 528604 | Decendial |
+| 12041 | Rendimentos e ganhos de capital distribuídos pelo Fundo de Financiamento da Indústria Cinematográfica Nacional (Funcines) | N | IRPJ | N/A | 092403 | Decendial |
+| 12041 | Rendimentos e ganhos de capital distribuídos pelo Fundo de Financiamento da Indústria Cinematográfica Nacional (Funcines) | S | IRPJ | N/A | 528604 | Decendial |
+| 12042 | Rendimentos auferidos no resgate de quotas de fundos de investimento mantidos com recursos provenientes de conversão de débitos externos brasileiros, e de que participem, exclusivamente, residentes ou domiciliados no exterior | S | IRPJ | N/A | 049005 | Decendial |
+| 12043 | Ganho de capital decorrente da integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros | N | IRPJ | N/A | 502901 | Decendial |
+| 12043 | Ganho de capital decorrente da integralização de cotas de fundos ou clubes de investimento por meio da entrega de ativos financeiros | S | IRPJ | N/A | 528604 | Decendial |
+| 12044 | Distribuição de Juros sobre o Capital Próprio pela companhia emissora de ações objeto de empréstimo | N | IRPJ | N/A | 503501 | Decendial |
+| 12044 | Distribuição de Juros sobre o Capital Próprio pela companhia emissora de ações objeto de empréstimo | S | IRPJ | N/A | 945302 | Decendial |
+| 12045 | Rendimentos de Partes Beneficiárias ou de Fundador | N | IRPJ | N/A | 327706 | Mensal |
 
 143
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 12045
-
-Rendimentos de Partes Beneficiárias ou de Fundador
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12046
-
-Rendimentos auferidos em operações de swap
-
-IRPJ
-
-N/A
-
-527302 Decendial
-
-12046
-
-Rendimentos auferidos em operações de swap
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-12047
-
-Rendimentos auferidos em operações day trade realizadas em bolsa de valores, de mercadorias, de futuros e assemelhadas
-
-IRPJ
-
-N/A
-
-846802 Decendial
-
-12047
-
-Rendimentos auferidos em operações day trade realizadas em bolsa de valores, de mercadorias, de futuros e assemelhadas
-
-IRPJ
-
-N/A
-
-846802 Decendial
-
-12048
-
-Rendimento decorrente de Operação realizada em bolsas de valores, de mercadorias, de futuros, e assemelhadas, exceto day trade
-
-IRPJ
-
-N/A
-
-555702 Decendial
-
-12048
-
-Rendimento decorrente de Operação realizada em bolsas de valores, de mercadorias, de futuros, e assemelhadas, exceto day trade
-
-IRPJ
-
-N/A
-
-555702 Decendial
-
-12049
-
-Rendimento decorrente de Operação realizada no mercado de balcão, com intermediação, tendo por objeto ações, ouro ativo financeiro e outros valores mobiliários negociados no mercado à vista
-
-IRPJ
-
-N/A
-
-555702 Decendial
-
-12049
-
-Rendimento decorrente de Operação realizada no mercado de balcão, com intermediação, tendo por objeto ações, ouro ativo financeiro e outros valores mobiliários negociados no mercado à vista
-
-IRPJ
-
-N/A
-
-555702 Decendial
-
-12050
-
-Rendimento decorrente de Operação realizada em mercados de liquidação futura fora de bolsa
-
-IRPJ
-
-N/A
-
-555702 Decendial
-
-12050
-
-Rendimento decorrente de Operação realizada em mercados de liquidação futura fora de bolsa
-
-IRPJ
-
-N/A
-
-555702 Decendial
-
-12051
-
-Rendimentos de debêntures emitidas por sociedade de propósito específico conforme previsto no art. 2º da Lei nº 12.431 de 2011
-
-IRPJ
-
-N/A
-
-369901 Decendial
-
-12052
-
-Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil
-
-IRPJ
-
-N/A
-
-12052
-
-Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil
-
-IRPJ
-
-N/A
-
-12099
-
-Demais rendimentos de Capital
-
-IRPJ
-
-N/A
-
-092403 Decendial
-
-12099
-
-Demais rendimentos de Capital
-
-IRPJ
-
-N/A
-
-528604 Decendial
-
-13001
-
-Rendimentos de Aforamento
-
-IRPJ
-
-N/A
-
-947801
-
-Diário
-
-13002
-
-Rendimentos de Locação ou Sublocação
-
-IRPJ
-
-N/A
-
-947801
-
-Diário
-
-13003
-
-Rendimentos de Arrendamento ou Subarrendamento
-
-IRPJ
-
-N/A
-
-947801
-
-Diário
-
-13004
-
-Importâncias pagas por terceiros por conta do locador do bem (juros, comissões etc.)
-
-IRPJ
-
-N/A
-
-048101
-
-Diário
-
-13005
-
-Importâncias pagas ao locador pelo contrato celebrado (luvas, prêmios etc.)
-
-IRPJ
-
-N/A
-
-947801
-
-Diário
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 12045 | Rendimentos de Partes Beneficiárias ou de Fundador | S | IRPJ | N/A | 528604 | Decendial |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12046 | Rendimentos auferidos em operações de swap | N | IRPJ | N/A | 527302 | Decendial |
+| 12046 | Rendimentos auferidos em operações de swap | S | IRPJ | N/A | 528604 | Decendial |
+| 12047 | Rendimentos auferidos em operações day trade realizadas em bolsa de valores, de mercadorias, de futuros e assemelhadas | N | IRPJ | N/A | 846802 | Decendial |
+| 12047 | Rendimentos auferidos em operações day trade realizadas em bolsa de valores, de mercadorias, de futuros e assemelhadas | S | IRPJ | N/A | 846802 | Decendial |
+| 12048 | Rendimento decorrente de Operação realizada em bolsas de valores, de mercadorias, de futuros, e assemelhadas, exceto day trade | N | IRPJ | N/A | 555702 | Decendial |
+| 12048 | Rendimento decorrente de Operação realizada em bolsas de valores, de mercadorias, de futuros, e assemelhadas, exceto day trade | S | IRPJ | N/A | 555702 | Decendial |
+| 12049 | Rendimento decorrente de Operação realizada no mercado de balcão, com intermediação, tendo por objeto ações, ouro ativo financeiro e outros valores mobiliários negociados no mercado à vista | N | IRPJ | N/A | 555702 | Decendial |
+| 12049 | Rendimento decorrente de Operação realizada no mercado de balcão, com intermediação, tendo por objeto ações, ouro ativo financeiro e outros valores mobiliários negociados no mercado à vista | S | IRPJ | N/A | 555702 | Decendial |
+| 12050 | Rendimento decorrente de Operação realizada em mercados de liquidação futura fora de bolsa | N | IRPJ | N/A | 555702 | Decendial |
+| 12050 | Rendimento decorrente de Operação realizada em mercados de liquidação futura fora de bolsa | S | IRPJ | N/A | 555702 | Decendial |
+| 12051 | Rendimentos de debêntures emitidas por sociedade de propósito específico conforme previsto no art. 2º da Lei nº 12.431 de 2011 | N | IRPJ | N/A | 369901 | Decendial |
+| 12052 | Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil | N | IRPJ | N/A |  |  |
+| 12052 | Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil | S | IRPJ | N/A |  |  |
+| 12099 | Demais rendimentos de Capital | N | IRPJ | N/A | 092403 | Decendial |
+| 12099 | Demais rendimentos de Capital | S | IRPJ | N/A | 528604 | Decendial |
+| 13001 | Rendimentos de Aforamento | S | IRPJ | N/A | 947801 | Diário |
+| 13002 | Rendimentos de Locação ou Sublocação | S | IRPJ | N/A | 947801 | Diário |
+| 13003 | Rendimentos de Arrendamento ou Subarrendamento | S | IRPJ | N/A | 947801 | Diário |
+| 13004 | Importâncias pagas por terceiros por conta do locador do bem (juros, comissões etc.) | S | IRPJ | N/A | 048101 | Diário |
+| 13005 | Importâncias pagas ao locador pelo contrato celebrado (luvas, prêmios etc.) | S | IRPJ | N/A | 947801 | Diário |
 
 144
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 13006
-
-Benfeitorias e quaisquer melhoramentos realizados no bem locado
-
-IRPJ
-
-N/A
-
-947801
-
-Diário
-
-13007
-
-Juros decorrente da alienação a prazo de bens
-
-IRPJ
-
-N/A
-
-048101
-
-Diário
-
-13008
-
-Rendimentos de Direito de Uso ou Passagem de Terrenos e de aproveitamento de águas
-
-IRPJ
-
-N/A
-
-942701
-
-Diário
-
-13009
-
-Rendimentos de Direito de colher ou extrair recursos vegetais, pesquisar e extrair recursos minerais
-
-IRPJ
-
-N/A
-
-042201
-
-Diário
-
-13010
-
-Rendimentos de Direito Autoral
-
-IRPJ
-
-N/A
-
-042201
-
-Diário
-
-13011
-
-Rendimentos de Direito Autoral (quando não percebidos pelo autor ou criador da obra)
-
-IRPJ
-
-N/A
-
-042201
-
-Diário
-
-13012
-
-Rendimentos de Direito de Imagem
-
-IRPJ
-
-N/A
-
-942701
-
-Diário
-
-13013
-
-Rendimentos de Direito de exploração de películas cinematográficas, Obras Audiovisuais, e Videofônicas
-
-IRPJ
-
-N/A
-
-519201
-
-Diário
-
-13014
-
-Rendimento de Direito relativo a radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura
-
-IRPJ
-
-N/A
-
-942701
-
-Diário
-
-13015
-
-Rendimentos de Direito de Conjuntos Industriais e Invenções
-
-IRPJ
-
-N/A
-
-042201
-
-Diário
-
-13016
-
-Rendimento de Direito de marcas de indústria e comércio, patentes de invenção e processo ou fórmulas de fabricação
-
-IRPJ
-
-N/A
-
-042201
-
-Diário
-
-13017
-
-Importâncias pagas por terceiros por conta do cedente dos direitos (juros, comissões etc.)
-
-IRPJ
-
-N/A
-
-048101
-
-Diário
-
-13018
-
-Importâncias pagas ao cedente do direito, pelo contrato celebrado (luvas, prêmios etc.)
-
-IRPJ
-
-N/A
-
-942701
-
-Diário
-
-13019
-
-Despesas para conservação dos direitos cedidos (quando compensadas pelo uso do bem ou direito)
-
-IRPJ
-
-N/A
-
-942701
-
-Diário
-
-13020
-
-Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties – decorrente de prestação de serviço
-
-IRPJ
-
-N/A
-
-048101
-
-Diário
-
-13021
-
-Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties - decorrente de aquisição de bens
-
-IRPJ
-
-N/A
-
-048101
-
-Diário
-
-13022
-
-Juros decorrente da alienação a prazo de direitos – decorrente de prestação de serviço
-
-IRPJ
-
-N/A
-
-048101
-
-Diário
-
-13023
-
-Juros decorrente da alienação a prazo de direitos – decorrente de aquisição de bens
-
-IRPJ
-
-N/A
-
-048101
-
-Diário
-
-13024
-
-Alienação de bens e direitos do ativo não circulante localizados no Brasil
-
-IRPJ
-
-N/A
-
-047303
-
-Mensal
-
-13025
-
-Rendimento de Direito decorrente da transferência atleta profissional
-
-IRPJ
-
-N/A
-
-942701
-
-Diário
-
-13026
-
-Juros e comissões correspondentes à parcela dos créditos de que trata o inciso XI do art. 1º da Lei nº 9.481, de 1997, não aplicada no financiamento de exportações
-
-IRPJ
-
-N/A
-
-529904
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 13006 | Benfeitorias e quaisquer melhoramentos realizados no bem locado | S | IRPJ | N/A | 947801 | Diário |
+| --- | --- | --- | --- | --- | --- | --- |
+| 13007 | Juros decorrente da alienação a prazo de bens | S | IRPJ | N/A | 048101 | Diário |
+| 13008 | Rendimentos de Direito de Uso ou Passagem de Terrenos e de aproveitamento de águas | S | IRPJ | N/A | 942701 | Diário |
+| 13009 | Rendimentos de Direito de colher ou extrair recursos vegetais, pesquisar e extrair recursos minerais | S | IRPJ | N/A | 042201 | Diário |
+| 13010 | Rendimentos de Direito Autoral | S | IRPJ | N/A | 042201 | Diário |
+| 13011 | Rendimentos de Direito Autoral (quando não percebidos pelo autor ou criador da obra) | S | IRPJ | N/A | 042201 | Diário |
+| 13012 | Rendimentos de Direito de Imagem | S | IRPJ | N/A | 942701 | Diário |
+| 13013 | Rendimentos de Direito de exploração de películas cinematográficas, Obras Audiovisuais, e Videofônicas | S | IRPJ | N/A | 519201 | Diário |
+| 13014 | Rendimento de Direito relativo a radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura | S | IRPJ | N/A | 942701 | Diário |
+| 13015 | Rendimentos de Direito de Conjuntos Industriais e Invenções | S | IRPJ | N/A | 042201 | Diário |
+| 13016 | Rendimento de Direito de marcas de indústria e comércio, patentes de invenção e processo ou fórmulas de fabricação | S | IRPJ | N/A | 042201 | Diário |
+| 13017 | Importâncias pagas por terceiros por conta do cedente dos direitos (juros, comissões etc.) | S | IRPJ | N/A | 048101 | Diário |
+| 13018 | Importâncias pagas ao cedente do direito, pelo contrato celebrado (luvas, prêmios etc.) | S | IRPJ | N/A | 942701 | Diário |
+| 13019 | Despesas para conservação dos direitos cedidos (quando compensadas pelo uso do bem ou direito) | S | IRPJ | N/A | 942701 | Diário |
+| 13020 | Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties – decorrente de prestação de serviço | S | IRPJ | N/A | 048101 | Diário |
+| 13021 | Juros de mora e quaisquer outras compensações pelo atraso no pagamento de royalties - decorrente de aquisição de bens | S | IRPJ | N/A | 048101 | Diário |
+| 13022 | Juros decorrente da alienação a prazo de direitos – decorrente de prestação de serviço | S | IRPJ | N/A | 048101 | Diário |
+| 13023 | Juros decorrente da alienação a prazo de direitos – decorrente de aquisição de bens | S | IRPJ | N/A | 048101 | Diário |
+| 13024 | Alienação de bens e direitos do ativo não circulante localizados no Brasil | S | IRPJ | N/A | 047303 | Mensal |
+| 13025 | Rendimento de Direito decorrente da transferência atleta profissional | S | IRPJ | N/A | 942701 | Diário |
+| 13026 | Juros e comissões correspondentes à parcela dos créditos de que trata o inciso XI do art. 1º da Lei nº 9.481, de 1997, não aplicada no financiamento de exportações | S | IRPJ | N/A | 529904 | Mensal |
 
 145
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 13098
-
-Demais rendimentos de Royalties
-
-IRPJ
-
-N/A
-
-042201
-
-Diário
-
-13099
-
-Demais rendimentos de Direito
-
-IRPJ
-
-N/A
-
-942701
-
-Diário
-
-14001
-
-Prêmios distribuídos, sob a forma de bens e serviços, mediante loterias, concursos e sorteios, exceto a distribuição realizada por meio de valebrinde
-
-IRPJ
-
-N/A
-
-091602 Decendial
-
-14001
-
-Prêmios distribuídos, sob a forma de bens e serviços, mediante loterias, concursos e sorteios, exceto a distribuição realizada por meio de valebrinde
-
-IRPJ
-
-N/A
-
-047304
-
-14002
-
-Prêmios distribuídos, sob a forma de dinheiro, mediante loterias, concursos e sorteios, exceto os de antecipação nos títulos de capitalização e os de amortização e resgate das ações das sociedades anônimas
-
-IRPJ
-
-N/A
-
-091602 Decendial
-
-14002
-
-Prêmios distribuídos, sob a forma de dinheiro, mediante loterias, concursos e sorteios, exceto os de antecipação nos títulos de capitalização e os de amortização e resgate das ações das sociedades anônimas
-
-IRPJ
-
-N/A
-
-047304
-
-14003
-
-Prêmios de Proprietários e Criadores de Cavalos de Corrida
-
-IRPJ
-
-N/A
-
-091602 Decendial
-
-14003
-
-Prêmios de Proprietários e Criadores de Cavalos de Corrida
-
-IRPJ
-
-N/A
-
-047304
-
-14004
-
-Benefícios líquidos mediante sorteio de títulos de capitalização, sem amortização antecipada
-
-IRPJ
-
-N/A
-
-091602 Decendial
-
-14004
-
-Benefícios líquidos mediante sorteio de títulos de capitalização, sem amortização antecipada
-
-IRPJ
-
-N/A
-
-047304
-
-14005
-
-Benefícios líquidos resultantes da amortização antecipada, mediante sorteio, dos títulos de capitalização e benefícios atribuídos aos portadores de títulos de capitalização nos lucros da empresa emitente
-
-IRPJ
-
-N/A
-
-091602 Decendial
-
-14005
-
-Benefícios líquidos resultantes da amortização antecipada, mediante sorteio, dos títulos de capitalização e benefícios atribuídos aos portadores de títulos de capitalização nos lucros da empresa emitente
-
-IRPJ
-
-N/A
-
-047304
-
-14006
-
-Prêmios distribuídos, sob a forma de bens e serviços, mediante sorteios de jogos de bingo permanente ou eventual
-
-IRPJ
-
-N/A
-
-867302 Decendial
-
-14006
-
-Prêmios distribuídos, sob a forma de bens e serviços, mediante sorteios de jogos de bingo permanente ou eventual
-
-IRPJ
-
-N/A
-
-047304
-
-14007
-
-Prêmios distribuídos, em dinheiro, obtido mediante sorteios de jogos de bingo permanente ou eventual
-
-IRPJ
-
-N/A
-
-867302 Decendial
-
-14007
-
-Prêmios distribuídos, em dinheiro, obtido mediante sorteios de jogos de bingo permanente ou eventual
-
-IRPJ
-
-N/A
-
-047304
-
-Diário
-
-Diário
-
-Diário
-
-Diário
-
-Diário
-
-Diário
-
-Diário
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 13098 | Demais rendimentos de Royalties | S | IRPJ | N/A | 042201 | Diário |
+| --- | --- | --- | --- | --- | --- | --- |
+| 13099 | Demais rendimentos de Direito | S | IRPJ | N/A | 942701 | Diário |
+| 14001 | Prêmios distribuídos, sob a forma de bens e serviços, mediante loterias, concursos e sorteios, exceto a distribuição realizada por meio de vale- brinde | N | IRPJ | N/A | 091602 | Decendial |
+| 14001 | Prêmios distribuídos, sob a forma de bens e serviços, mediante loterias, concursos e sorteios, exceto a distribuição realizada por meio de vale- brinde | S | IRPJ | N/A | 047304 | Diário |
+| 14002 | Prêmios distribuídos, sob a forma de dinheiro, mediante loterias, concursos e sorteios, exceto os de antecipação nos títulos de capitalização e os de amortização e resgate das ações das sociedades anônimas | N | IRPJ | N/A | 091602 | Decendial |
+| 14002 | Prêmios distribuídos, sob a forma de dinheiro, mediante loterias, concursos e sorteios, exceto os de antecipação nos títulos de capitalização e os de amortização e resgate das ações das sociedades anônimas | S | IRPJ | N/A | 047304 | Diário |
+| 14003 | Prêmios de Proprietários e Criadores de Cavalos de Corrida | N | IRPJ | N/A | 091602 | Decendial |
+| 14003 | Prêmios de Proprietários e Criadores de Cavalos de Corrida | S | IRPJ | N/A | 047304 | Diário |
+| 14004 | Benefícios líquidos mediante sorteio de títulos de capitalização, sem amortização antecipada | N | IRPJ | N/A | 091602 | Decendial |
+| 14004 | Benefícios líquidos mediante sorteio de títulos de capitalização, sem amortização antecipada | S | IRPJ | N/A | 047304 | Diário |
+| 14005 | Benefícios líquidos resultantes da amortização antecipada, mediante sorteio, dos títulos de capitalização e benefícios atribuídos aos portadores de títulos de capitalização nos lucros da empresa emitente | N | IRPJ | N/A | 091602 | Decendial |
+| 14005 | Benefícios líquidos resultantes da amortização antecipada, mediante sorteio, dos títulos de capitalização e benefícios atribuídos aos portadores de títulos de capitalização nos lucros da empresa emitente | S | IRPJ | N/A | 047304 | Diário |
+| 14006 | Prêmios distribuídos, sob a forma de bens e serviços, mediante sorteios de jogos de bingo permanente ou eventual | N | IRPJ | N/A | 867302 | Decendial |
+| 14006 | Prêmios distribuídos, sob a forma de bens e serviços, mediante sorteios de jogos de bingo permanente ou eventual | S | IRPJ | N/A | 047304 | Diário |
+| 14007 | Prêmios distribuídos, em dinheiro, obtido mediante sorteios de jogos de bingo permanente ou eventual | N | IRPJ | N/A | 867302 | Decendial |
+| 14007 | Prêmios distribuídos, em dinheiro, obtido mediante sorteios de jogos de bingo permanente ou eventual | S | IRPJ | N/A | 047304 | Diário |
 
 146
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-14008
-
-Importâncias correspondentes a multas e qualquer outra vantagem, ainda que a título de indenização, em virtude de rescisão de contrato
-
-IRPJ
-
-N/A
-
-938502 Decendial
-
-14008
-
-Importâncias correspondentes a multas e qualquer outra vantagem, ainda que a título de indenização, em virtude de rescisão de contrato
-
-IRPJ
-
-N/A
-
-047304
-
-14099
-
-Demais Benefícios Líquidos decorrentes de título de capitalização
-
-IRPJ
-
-N/A
-
-091602 Decendial
-
-14099
-
-Demais Benefícios Líquidos decorrentes de título de capitalização
-
-IRPJ
-
-N/A
-
-047304
-
-Diário
-
-15001
-
-Importâncias pagas ou creditadas a cooperativas de trabalho relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição
-
-IRPJ
-
-N/A
-
-328006
-
-Mensal
-
-15002
-
-Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15002
-
-Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15002
-
-Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15002
-
-Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15002
-
-Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15003
-
-Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15003
-
-Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15003
-
-Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15003
-
-Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15003
-
-Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15004
-
-Remuneração de Serviços de advocacia
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-Diário
+| 14008 | Importâncias correspondentes a multas e qualquer outra vantagem, ainda que a título de indenização, em virtude de rescisão de contrato | N | IRPJ | N/A | 938502 | Decendial |
+| --- | --- | --- | --- | --- | --- | --- |
+| 14008 | Importâncias correspondentes a multas e qualquer outra vantagem, ainda que a título de indenização, em virtude de rescisão de contrato | S | IRPJ | N/A | 047304 | Diário |
+| 14099 | Demais Benefícios Líquidos decorrentes de título de capitalização | N | IRPJ | N/A | 091602 | Decendial |
+| 14099 | Demais Benefícios Líquidos decorrentes de título de capitalização | S | IRPJ | N/A | 047304 | Diário |
+| 15001 | Importâncias pagas ou creditadas a cooperativas de trabalho relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição | N | IRPJ | N/A | 328006 | Mensal |
+| 15002 | Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição | N | IRPJ | N/A | 170806 | Mensal |
+| 15002 | Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição | N | CSLL | N/A | 598707 | Mensal |
+| 15002 | Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição | N | COFINS | N/A | 596007 | Mensal |
+| 15002 | Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15002 | Importâncias pagas ou creditadas a associações de profissionais ou assemelhadas, relativas a serviços pessoais que lhes forem prestados por associados destas ou colocados à disposição | N | Agregado | N/A | 595207 | Mensal |
+| 15003 | Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens | N | IRPJ | N/A | 170806 | Mensal |
+| 15003 | Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens | N | CSLL | N/A | 598707 | Mensal |
+| 15003 | Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens | N | COFINS | N/A | 596007 | Mensal |
+| 15003 | Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15003 | Remuneração de Serviços de administração de bens ou negócios em geral, exceto consórcios ou fundos mútuos para aquisição de bens | N | Agregado | N/A | 595207 | Mensal |
+| 15004 | Remuneração de Serviços de advocacia | N | IRPJ | N/A | 170806 | Mensal |
 
 147
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 15004
-
-Remuneração de Serviços de advocacia
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15004
-
-Remuneração de Serviços de advocacia
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15004
-
-Remuneração de Serviços de advocacia
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15004
-
-Remuneração de Serviços de advocacia
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15005
-
-Remuneração de Serviços de análise clínica laboratorial
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15005
-
-Remuneração de Serviços de análise clínica laboratorial
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15005
-
-Remuneração de Serviços de análise clínica laboratorial
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15005-
-
-Remuneração de Serviços de análise clínica laboratorial
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15005
-
-Remuneração de Serviços de análise clínica laboratorial
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15006
-
-Remuneração de Serviços de análises técnicas
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15006
-
-Remuneração de Serviços de análises técnicas
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15006
-
-Remuneração de Serviços de análises técnicas
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15006
-
-Remuneração de Serviços de análises técnicas
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15006
-
-Remuneração de Serviços de análises técnicas
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15007
-
-Remuneração de Serviços de arquitetura
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15007
-
-Remuneração de Serviços de arquitetura
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15007
-
-Remuneração de Serviços de arquitetura
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15007
-
-Remuneração de Serviços de arquitetura
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15007
-
-Remuneração de Serviços de arquitetura
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15008
-
-Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de indústria ou comércio explorado pelo prestador do serviço;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15008
-
-Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de indústria ou comércio explorado pelo prestador do serviço;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15008
-
-Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de indústria ou comércio explorado pelo prestador do serviço;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15008
-
-Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de indústria ou comércio explorado pelo prestador do serviço;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15008
-
-Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 15004 | Remuneração de Serviços de advocacia | N | CSLL | N/A | 598707 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15004 | Remuneração de Serviços de advocacia | N | COFINS | N/A | 596007 | Mensal |
+| 15004 | Remuneração de Serviços de advocacia | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15004 | Remuneração de Serviços de advocacia | N | Agregado | N/A | 595207 | Mensal |
+| 15005 | Remuneração de Serviços de análise clínica laboratorial | N | IRPJ | N/A | 170806 | Mensal |
+| 15005 | Remuneração de Serviços de análise clínica laboratorial | N | CSLL | N/A | 598707 | Mensal |
+| 15005 | Remuneração de Serviços de análise clínica laboratorial | N | COFINS | N/A | 596007 | Mensal |
+| 15005- | Remuneração de Serviços de análise clínica laboratorial | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15005 | Remuneração de Serviços de análise clínica laboratorial | N | Agregado | N/A | 595207 | Mensal |
+| 15006 | Remuneração de Serviços de análises técnicas | N | IRPJ | N/A | 170806 | Mensal |
+| 15006 | Remuneração de Serviços de análises técnicas | N | CSLL | N/A | 598707 | Mensal |
+| 15006 | Remuneração de Serviços de análises técnicas | N | COFINS | N/A | 596007 | Mensal |
+| 15006 | Remuneração de Serviços de análises técnicas | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15006 | Remuneração de Serviços de análises técnicas | N | Agregado | N/A | 595207 | Mensal |
+| 15007 | Remuneração de Serviços de arquitetura | N | IRPJ | N/A | 170806 | Mensal |
+| 15007 | Remuneração de Serviços de arquitetura | N | CSLL | N/A | 598707 | Mensal |
+| 15007 | Remuneração de Serviços de arquitetura | N | COFINS | N/A | 596007 | Mensal |
+| 15007 | Remuneração de Serviços de arquitetura | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15007 | Remuneração de Serviços de arquitetura | N | Agregado | N/A | 595207 | Mensal |
+| 15008 | Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de indústria ou comércio explorado pelo prestador do serviço; | N | IRPJ | N/A | 170806 | Mensal |
+| 15008 | Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de indústria ou comércio explorado pelo prestador do serviço; | N | CSLL | N/A | 598707 | Mensal |
+| 15008 | Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de indústria ou comércio explorado pelo prestador do serviço; | N | COFINS | N/A | 596007 | Mensal |
+| 15008 | Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de indústria ou comércio explorado pelo prestador do serviço; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15008 | Remuneração de Serviços de assessoria e consultoria técnica, exceto serviço de assistência técnica prestado a terceiros e concernente a ramo de | N | Agregado | N/A | 595207 | Mensal |
 
 148
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 indústria ou comércio explorado pelo prestador do serviço; 15009
-
-Remuneração de Serviços de assistência social;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15009
-
-Remuneração de Serviços de assistência social;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15009
-
-Remuneração de Serviços de assistência social;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15009
-
-Remuneração de Serviços de assistência social;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15009
-
-Remuneração de Serviços de assistência social;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15010
-
-Remuneração de Serviços de auditoria;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15010
-
-Remuneração de Serviços de auditoria;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15010
-
-Remuneração de Serviços de auditoria;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15010
-
-Remuneração de Serviços de auditoria;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15010
-
-Remuneração de Serviços de auditoria;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15011
-
-Remuneração de Serviços de avaliação e perícia;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15011
-
-Remuneração de Serviços de avaliação e perícia;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15011
-
-Remuneração de Serviços de avaliação e perícia;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15011
-
-Remuneração de Serviços de avaliação e perícia;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15011
-
-Remuneração de Serviços de avaliação e perícia;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15012
-
-Remuneração de Serviços de biologia e biomedicina;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15012
-
-Remuneração de Serviços de biologia e biomedicina;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15012
-
-Remuneração de Serviços de biologia e biomedicina;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15012
-
-Remuneração de Serviços de biologia e biomedicina;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15012
-
-Remuneração de Serviços de biologia e biomedicina;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15013
-
-Remuneração de Serviços de cálculo em geral;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15013
-
-Remuneração de Serviços de cálculo em geral;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15013
-
-Remuneração de Serviços de cálculo em geral;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15013
-
-Remuneração de Serviços de cálculo em geral;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15013
-
-Remuneração de Serviços de cálculo em geral;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15014
-
-Remuneração de Serviços de consultoria;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15014
-
-Remuneração de Serviços de consultoria;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15014
-
-Remuneração de Serviços de consultoria;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15014
-
-Remuneração de Serviços de consultoria;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15014
-
-Remuneração de Serviços de consultoria;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15015
-
-Remuneração de Serviços de contabilidade;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15015
-
-Remuneração de Serviços de contabilidade;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15015
-
-Remuneração de Serviços de contabilidade;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15015
-
-Remuneração de Serviços de contabilidade;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+|  | indústria ou comércio explorado pelo prestador do serviço; |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15009 | Remuneração de Serviços de assistência social; | N | IRPJ | N/A | 170806 | Mensal |
+| 15009 | Remuneração de Serviços de assistência social; | N | CSLL | N/A | 598707 | Mensal |
+| 15009 | Remuneração de Serviços de assistência social; | N | COFINS | N/A | 596007 | Mensal |
+| 15009 | Remuneração de Serviços de assistência social; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15009 | Remuneração de Serviços de assistência social; | N | Agregado | N/A | 595207 | Mensal |
+| 15010 | Remuneração de Serviços de auditoria; | N | IRPJ | N/A | 170806 | Mensal |
+| 15010 | Remuneração de Serviços de auditoria; | N | CSLL | N/A | 598707 | Mensal |
+| 15010 | Remuneração de Serviços de auditoria; | N | COFINS | N/A | 596007 | Mensal |
+| 15010 | Remuneração de Serviços de auditoria; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15010 | Remuneração de Serviços de auditoria; | N | Agregado | N/A | 595207 | Mensal |
+| 15011 | Remuneração de Serviços de avaliação e perícia; | N | IRPJ | N/A | 170806 | Mensal |
+| 15011 | Remuneração de Serviços de avaliação e perícia; | N | CSLL | N/A | 598707 | Mensal |
+| 15011 | Remuneração de Serviços de avaliação e perícia; | N | COFINS | N/A | 596007 | Mensal |
+| 15011 | Remuneração de Serviços de avaliação e perícia; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15011 | Remuneração de Serviços de avaliação e perícia; | N | Agregado | N/A | 595207 | Mensal |
+| 15012 | Remuneração de Serviços de biologia e biomedicina; | N | IRPJ | N/A | 170806 | Mensal |
+| 15012 | Remuneração de Serviços de biologia e biomedicina; | N | CSLL | N/A | 598707 | Mensal |
+| 15012 | Remuneração de Serviços de biologia e biomedicina; | N | COFINS | N/A | 596007 | Mensal |
+| 15012 | Remuneração de Serviços de biologia e biomedicina; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15012 | Remuneração de Serviços de biologia e biomedicina; | N | Agregado | N/A | 595207 | Mensal |
+| 15013 | Remuneração de Serviços de cálculo em geral; | N | IRPJ | N/A | 170806 | Mensal |
+| 15013 | Remuneração de Serviços de cálculo em geral; | N | CSLL | N/A | 598707 | Mensal |
+| 15013 | Remuneração de Serviços de cálculo em geral; | N | COFINS | N/A | 596007 | Mensal |
+| 15013 | Remuneração de Serviços de cálculo em geral; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15013 | Remuneração de Serviços de cálculo em geral; | N | Agregado | N/A | 595207 | Mensal |
+| 15014 | Remuneração de Serviços de consultoria; | N | IRPJ | N/A | 170806 | Mensal |
+| 15014 | Remuneração de Serviços de consultoria; | N | CSLL | N/A | 598707 | Mensal |
+| 15014 | Remuneração de Serviços de consultoria; | N | COFINS | N/A | 596007 | Mensal |
+| 15014 | Remuneração de Serviços de consultoria; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15014 | Remuneração de Serviços de consultoria; | N | Agregado | N/A | 595207 | Mensal |
+| 15015 | Remuneração de Serviços de contabilidade; | N | IRPJ | N/A | 170806 | Mensal |
+| 15015 | Remuneração de Serviços de contabilidade; | N | CSLL | N/A | 598707 | Mensal |
+| 15015 | Remuneração de Serviços de contabilidade; | N | COFINS | N/A | 596007 | Mensal |
+| 15015 | Remuneração de Serviços de contabilidade; | N | PIS/PASEP | N/A | 597907 | Mensal |
 
 149
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 15015
-
-Remuneração de Serviços de contabilidade;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15016
-
-Remuneração de Serviços de desenho técnico;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15016
-
-Remuneração de Serviços de desenho técnico;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15016
-
-Remuneração de Serviços de desenho técnico;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15016
-
-Remuneração de Serviços de desenho técnico;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15016
-
-Remuneração de Serviços de desenho técnico;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15017
-
-Remuneração de Serviços de economia;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15017
-
-Remuneração de Serviços de economia;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15017
-
-Remuneração de Serviços de economia;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15017
-
-Remuneração de Serviços de economia;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15017
-
-Remuneração de Serviços de economia;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15018
-
-Remuneração de Serviços de elaboração de projetos;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15018
-
-Remuneração de Serviços de elaboração de projetos;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15018
-
-Remuneração de Serviços de elaboração de projetos;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15018
-
-Remuneração de Serviços de elaboração de projetos;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15018
-
-Remuneração de Serviços de elaboração de projetos;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15019
-
-Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15019
-
-Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15019
-
-Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15019
-
-Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15019
-
-Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15020
-
-Remuneração de Serviços de ensino e treinamento;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15020
-
-Remuneração de Serviços de ensino e treinamento;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15020
-
-Remuneração de Serviços de ensino e treinamento;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15020
-
-Remuneração de Serviços de ensino e treinamento;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15020
-
-Remuneração de Serviços de ensino e treinamento;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15021
-
-Remuneração de Serviços de estatística;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15021
-
-Remuneração de Serviços de estatística;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15021
-
-Remuneração de Serviços de estatística;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15021
-
-Remuneração de Serviços de estatística;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15021
-
-Remuneração de Serviços de estatística;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15022
-
-Remuneração de Serviços de fisioterapia;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 15015 | Remuneração de Serviços de contabilidade; | N | Agregado | N/A | 595207 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15016 | Remuneração de Serviços de desenho técnico; | N | IRPJ | N/A | 170806 | Mensal |
+| 15016 | Remuneração de Serviços de desenho técnico; | N | CSLL | N/A | 598707 | Mensal |
+| 15016 | Remuneração de Serviços de desenho técnico; | N | COFINS | N/A | 596007 | Mensal |
+| 15016 | Remuneração de Serviços de desenho técnico; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15016 | Remuneração de Serviços de desenho técnico; | N | Agregado | N/A | 595207 | Mensal |
+| 15017 | Remuneração de Serviços de economia; | N | IRPJ | N/A | 170806 | Mensal |
+| 15017 | Remuneração de Serviços de economia; | N | CSLL | N/A | 598707 | Mensal |
+| 15017 | Remuneração de Serviços de economia; | N | COFINS | N/A | 596007 | Mensal |
+| 15017 | Remuneração de Serviços de economia; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15017 | Remuneração de Serviços de economia; | N | Agregado | N/A | 595207 | Mensal |
+| 15018 | Remuneração de Serviços de elaboração de projetos; | N | IRPJ | N/A | 170806 | Mensal |
+| 15018 | Remuneração de Serviços de elaboração de projetos; | N | CSLL | N/A | 598707 | Mensal |
+| 15018 | Remuneração de Serviços de elaboração de projetos; | N | COFINS | N/A | 596007 | Mensal |
+| 15018 | Remuneração de Serviços de elaboração de projetos; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15018 | Remuneração de Serviços de elaboração de projetos; | N | Agregado | N/A | 595207 | Mensal |
+| 15019 | Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas; | N | IRPJ | N/A | 170806 | Mensal |
+| 15019 | Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas; | N | CSLL | N/A | 598707 | Mensal |
+| 15019 | Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas; | N | COFINS | N/A | 596007 | Mensal |
+| 15019 | Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15019 | Remuneração de Serviços de engenharia, exceto construção de estradas, pontes, prédios e obras assemelhadas; | N | Agregado | N/A | 595207 | Mensal |
+| 15020 | Remuneração de Serviços de ensino e treinamento; | N | IRPJ | N/A | 170806 | Mensal |
+| 15020 | Remuneração de Serviços de ensino e treinamento; | N | CSLL | N/A | 598707 | Mensal |
+| 15020 | Remuneração de Serviços de ensino e treinamento; | N | COFINS | N/A | 596007 | Mensal |
+| 15020 | Remuneração de Serviços de ensino e treinamento; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15020 | Remuneração de Serviços de ensino e treinamento; | N | Agregado | N/A | 595207 | Mensal |
+| 15021 | Remuneração de Serviços de estatística; | N | IRPJ | N/A | 170806 | Mensal |
+| 15021 | Remuneração de Serviços de estatística; | N | CSLL | N/A | 598707 | Mensal |
+| 15021 | Remuneração de Serviços de estatística; | N | COFINS | N/A | 596007 | Mensal |
+| 15021 | Remuneração de Serviços de estatística; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15021 | Remuneração de Serviços de estatística; | N | Agregado | N/A | 595207 | Mensal |
+| 15022 | Remuneração de Serviços de fisioterapia; | N | IRPJ | N/A | 170806 | Mensal |
 
 150
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 15022
-
-Remuneração de Serviços de fisioterapia;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15022
-
-Remuneração de Serviços de fisioterapia;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15022
-
-Remuneração de Serviços de fisioterapia;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15022
-
-Remuneração de Serviços de fisioterapia;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15023
-
-Remuneração de Serviços de fonoaudiologia;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15023
-
-Remuneração de Serviços de fonoaudiologia;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15023
-
-Remuneração de Serviços de fonoaudiologia;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15023
-
-Remuneração de Serviços de fonoaudiologia;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15023
-
-Remuneração de Serviços de fonoaudiologia;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15024
-
-Remuneração de Serviços de geologia;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15024
-
-Remuneração de Serviços de geologia;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15024
-
-Remuneração de Serviços de geologia;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15024
-
-Remuneração de Serviços de geologia;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15024
-
-Remuneração de Serviços de geologia;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15025
-
-Remuneração de Serviços de leilão;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15025
-
-Remuneração de Serviços de leilão;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15025
-
-Remuneração de Serviços de leilão;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15025
-
-Remuneração de Serviços de leilão;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15025
-
-Remuneração de Serviços de leilão;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15026
-
-Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15026
-
-Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15026
-
-Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15026
-
-Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15026
-
-Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15027
-
-Remuneração de Serviços de nutricionismo e dietética;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15027
-
-Remuneração de Serviços de nutricionismo e dietética;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15027
-
-Remuneração de Serviços de nutricionismo e dietética;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 15022 | Remuneração de Serviços de fisioterapia; | N | CSLL | N/A | 598707 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15022 | Remuneração de Serviços de fisioterapia; | N | COFINS | N/A | 596007 | Mensal |
+| 15022 | Remuneração de Serviços de fisioterapia; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15022 | Remuneração de Serviços de fisioterapia; | N | Agregado | N/A | 595207 | Mensal |
+| 15023 | Remuneração de Serviços de fonoaudiologia; | N | IRPJ | N/A | 170806 | Mensal |
+| 15023 | Remuneração de Serviços de fonoaudiologia; | N | CSLL | N/A | 598707 | Mensal |
+| 15023 | Remuneração de Serviços de fonoaudiologia; | N | COFINS | N/A | 596007 | Mensal |
+| 15023 | Remuneração de Serviços de fonoaudiologia; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15023 | Remuneração de Serviços de fonoaudiologia; | N | Agregado | N/A | 595207 | Mensal |
+| 15024 | Remuneração de Serviços de geologia; | N | IRPJ | N/A | 170806 | Mensal |
+| 15024 | Remuneração de Serviços de geologia; | N | CSLL | N/A | 598707 | Mensal |
+| 15024 | Remuneração de Serviços de geologia; | N | COFINS | N/A | 596007 | Mensal |
+| 15024 | Remuneração de Serviços de geologia; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15024 | Remuneração de Serviços de geologia; | N | Agregado | N/A | 595207 | Mensal |
+| 15025 | Remuneração de Serviços de leilão; | N | IRPJ | N/A | 170806 | Mensal |
+| 15025 | Remuneração de Serviços de leilão; | N | CSLL | N/A | 598707 | Mensal |
+| 15025 | Remuneração de Serviços de leilão; | N | COFINS | N/A | 596007 | Mensal |
+| 15025 | Remuneração de Serviços de leilão; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15025 | Remuneração de Serviços de leilão; | N | Agregado | N/A | 595207 | Mensal |
+| 15026 | Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro; | N | IRPJ | N/A | 170806 | Mensal |
+| 15026 | Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro; | N | CSLL | N/A | 598707 | Mensal |
+| 15026 | Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro; | N | COFINS | N/A | 596007 | Mensal |
+| 15026 | Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15026 | Remuneração de Serviços de medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro; | N | Agregado | N/A | 595207 | Mensal |
+| 15027 | Remuneração de Serviços de nutricionismo e dietética; | N | IRPJ | N/A | 170806 | Mensal |
+| 15027 | Remuneração de Serviços de nutricionismo e dietética; | N | CSLL | N/A | 598707 | Mensal |
+| 15027 | Remuneração de Serviços de nutricionismo e dietética; | N | COFINS | N/A | 596007 | Mensal |
 
 151
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 15027
-
-Remuneração de Serviços de nutricionismo e dietética;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15027
-
-Remuneração de Serviços de nutricionismo e dietética;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15028
-
-Remuneração de Serviços de odontologia;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15028
-
-Remuneração de Serviços de odontologia;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15028
-
-Remuneração de Serviços de odontologia;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15028
-
-Remuneração de Serviços de odontologia;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15028
-
-Remuneração de Serviços de odontologia;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15029
-
-Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15029
-
-Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15029
-
-Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15029
-
-Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15029
-
-Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15030
-
-Remuneração de Serviços de pesquisa em geral;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15030
-
-Remuneração de Serviços de pesquisa em geral;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15030
-
-Remuneração de Serviços de pesquisa em geral;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15030
-
-Remuneração de Serviços de pesquisa em geral;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15030
-
-Remuneração de Serviços de pesquisa em geral;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15031
-
-Remuneração de Serviços de planejamento;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15031
-
-Remuneração de Serviços de planejamento;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15031
-
-Remuneração de Serviços de planejamento;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15031
-
-Remuneração de Serviços de planejamento;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15031
-
-Remuneração de Serviços de planejamento;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15032
-
-Remuneração de Serviços de programação;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15032
-
-Remuneração de Serviços de programação;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15032
-
-Remuneração de Serviços de programação;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15032
-
-Remuneração de Serviços de programação;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15032
-
-Remuneração de Serviços de programação;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15033
-
-Remuneração de Serviços de prótese;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15033
-
-Remuneração de Serviços de prótese;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15033
-
-Remuneração de Serviços de prótese;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15033
-
-Remuneração de Serviços de prótese;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 15027 | Remuneração de Serviços de nutricionismo e dietética; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15027 | Remuneração de Serviços de nutricionismo e dietética; | N | Agregado | N/A | 595207 | Mensal |
+| 15028 | Remuneração de Serviços de odontologia; | N | IRPJ | N/A | 170806 | Mensal |
+| 15028 | Remuneração de Serviços de odontologia; | N | CSLL | N/A | 598707 | Mensal |
+| 15028 | Remuneração de Serviços de odontologia; | N | COFINS | N/A | 596007 | Mensal |
+| 15028 | Remuneração de Serviços de odontologia; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15028 | Remuneração de Serviços de odontologia; | N | Agregado | N/A | 595207 | Mensal |
+| 15029 | Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres; | N | IRPJ | N/A | 170806 | Mensal |
+| 15029 | Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres; | N | CSLL | N/A | 598707 | Mensal |
+| 15029 | Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres; | N | COFINS | N/A | 596007 | Mensal |
+| 15029 | Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15029 | Remuneração de Serviços de organização de feiras de amostras, congressos, seminários, simpósios e congêneres; | N | Agregado | N/A | 595207 | Mensal |
+| 15030 | Remuneração de Serviços de pesquisa em geral; | N | IRPJ | N/A | 170806 | Mensal |
+| 15030 | Remuneração de Serviços de pesquisa em geral; | N | CSLL | N/A | 598707 | Mensal |
+| 15030 | Remuneração de Serviços de pesquisa em geral; | N | COFINS | N/A | 596007 | Mensal |
+| 15030 | Remuneração de Serviços de pesquisa em geral; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15030 | Remuneração de Serviços de pesquisa em geral; | N | Agregado | N/A | 595207 | Mensal |
+| 15031 | Remuneração de Serviços de planejamento; | N | IRPJ | N/A | 170806 | Mensal |
+| 15031 | Remuneração de Serviços de planejamento; | N | CSLL | N/A | 598707 | Mensal |
+| 15031 | Remuneração de Serviços de planejamento; | N | COFINS | N/A | 596007 | Mensal |
+| 15031 | Remuneração de Serviços de planejamento; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15031 | Remuneração de Serviços de planejamento; | N | Agregado | N/A | 595207 | Mensal |
+| 15032 | Remuneração de Serviços de programação; | N | IRPJ | N/A | 170806 | Mensal |
+| 15032 | Remuneração de Serviços de programação; | N | CSLL | N/A | 598707 | Mensal |
+| 15032 | Remuneração de Serviços de programação; | N | COFINS | N/A | 596007 | Mensal |
+| 15032 | Remuneração de Serviços de programação; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15032 | Remuneração de Serviços de programação; | N | Agregado | N/A | 595207 | Mensal |
+| 15033 | Remuneração de Serviços de prótese; | N | IRPJ | N/A | 170806 | Mensal |
+| 15033 | Remuneração de Serviços de prótese; | N | CSLL | N/A | 598707 | Mensal |
+| 15033 | Remuneração de Serviços de prótese; | N | COFINS | N/A | 596007 | Mensal |
+| 15033 | Remuneração de Serviços de prótese; | N | PIS/PASEP | N/A | 597907 | Mensal |
 
 152
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 15033
-
-Remuneração de Serviços de prótese;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15034
-
-Remuneração de Serviços de psicologia e psicanálise;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15034
-
-Remuneração de Serviços de psicologia e psicanálise;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15034
-
-Remuneração de Serviços de psicologia e psicanálise;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15034
-
-Remuneração de Serviços de psicologia e psicanálise;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15034
-
-Remuneração de Serviços de psicologia e psicanálise;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15035
-
-Remuneração de Serviços de química;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15035
-
-Remuneração de Serviços de química;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15035
-
-Remuneração de Serviços de química;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15035
-
-Remuneração de Serviços de química;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15035
-
-Remuneração de Serviços de química;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15036
-
-Remuneração de Serviços de radiologia e radioterapia;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15036
-
-Remuneração de Serviços de radiologia e radioterapia;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15036
-
-Remuneração de Serviços de radiologia e radioterapia;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15036
-
-Remuneração de Serviços de radiologia e radioterapia;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15036
-
-Remuneração de Serviços de radiologia e radioterapia;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15037
-
-Remuneração de Serviços de relações públicas;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15037
-
-Remuneração de Serviços de relações públicas;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15037
-
-Remuneração de Serviços de relações públicas;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15037
-
-Remuneração de Serviços de relações públicas;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15037
-
-Remuneração de Serviços de relações públicas;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15038
-
-Remuneração de Serviços de serviço de despachante;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15038
-
-Remuneração de Serviços de serviço de despachante;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15038
-
-Remuneração de Serviços de serviço de despachante;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15038
-
-Remuneração de Serviços de serviço de despachante;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15038
-
-Remuneração de Serviços de serviço de despachante;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15039
-
-Remuneração de Serviços de terapêutica ocupacional;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 15033 | Remuneração de Serviços de prótese; | N | Agregado | N/A | 595207 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15034 | Remuneração de Serviços de psicologia e psicanálise; | N | IRPJ | N/A | 170806 | Mensal |
+| 15034 | Remuneração de Serviços de psicologia e psicanálise; | N | CSLL | N/A | 598707 | Mensal |
+| 15034 | Remuneração de Serviços de psicologia e psicanálise; | N | COFINS | N/A | 596007 | Mensal |
+| 15034 | Remuneração de Serviços de psicologia e psicanálise; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15034 | Remuneração de Serviços de psicologia e psicanálise; | N | Agregado | N/A | 595207 | Mensal |
+| 15035 | Remuneração de Serviços de química; | N | IRPJ | N/A | 170806 | Mensal |
+| 15035 | Remuneração de Serviços de química; | N | CSLL | N/A | 598707 | Mensal |
+| 15035 | Remuneração de Serviços de química; | N | COFINS | N/A | 596007 | Mensal |
+| 15035 | Remuneração de Serviços de química; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15035 | Remuneração de Serviços de química; | N | Agregado | N/A | 595207 | Mensal |
+| 15036 | Remuneração de Serviços de radiologia e radioterapia; | N | IRPJ | N/A | 170806 | Mensal |
+| 15036 | Remuneração de Serviços de radiologia e radioterapia; | N | CSLL | N/A | 598707 | Mensal |
+| 15036 | Remuneração de Serviços de radiologia e radioterapia; | N | COFINS | N/A | 596007 | Mensal |
+| 15036 | Remuneração de Serviços de radiologia e radioterapia; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15036 | Remuneração de Serviços de radiologia e radioterapia; | N | Agregado | N/A | 595207 | Mensal |
+| 15037 | Remuneração de Serviços de relações públicas; | N | IRPJ | N/A | 170806 | Mensal |
+| 15037 | Remuneração de Serviços de relações públicas; | N | CSLL | N/A | 598707 | Mensal |
+| 15037 | Remuneração de Serviços de relações públicas; | N | COFINS | N/A | 596007 | Mensal |
+| 15037 | Remuneração de Serviços de relações públicas; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15037 | Remuneração de Serviços de relações públicas; | N | Agregado | N/A | 595207 | Mensal |
+| 15038 | Remuneração de Serviços de serviço de despachante; | N | IRPJ | N/A | 170806 | Mensal |
+| 15038 | Remuneração de Serviços de serviço de despachante; | N | CSLL | N/A | 598707 | Mensal |
+| 15038 | Remuneração de Serviços de serviço de despachante; | N | COFINS | N/A | 596007 | Mensal |
+| 15038 | Remuneração de Serviços de serviço de despachante; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15038 | Remuneração de Serviços de serviço de despachante; | N | Agregado | N/A | 595207 | Mensal |
+| 15039 | Remuneração de Serviços de terapêutica ocupacional; | N | IRPJ | N/A | 170806 | Mensal |
 
 153
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 15039
-
-Remuneração de Serviços de terapêutica ocupacional;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15039
-
-Remuneração de Serviços de terapêutica ocupacional;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15039
-
-Remuneração de Serviços de terapêutica ocupacional;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15039
-
-Remuneração de Serviços de terapêutica ocupacional;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15040
-
-Remuneração de Serviços de tradução ou interpretação comercial;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15040
-
-Remuneração de Serviços de tradução ou interpretação comercial;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15040
-
-Remuneração de Serviços de tradução ou interpretação comercial;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15040
-
-Remuneração de Serviços de tradução ou interpretação comercial;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15040
-
-Remuneração de Serviços de tradução ou interpretação comercial;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15041
-
-Remuneração de Serviços de urbanismo;
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15041
-
-Remuneração de Serviços de urbanismo;
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15041
-
-Remuneração de Serviços de urbanismo;
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15041
-
-Remuneração de Serviços de urbanismo;
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15041
-
-Remuneração de Serviços de urbanismo;
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15042
-
-Remuneração de Serviços de veterinária.
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15042
-
-Remuneração de Serviços de veterinária.
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15042
-
-Remuneração de Serviços de veterinária.
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15042
-
-Remuneração de Serviços de veterinária.
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15042
-
-Remuneração de Serviços de veterinária.
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15043
-
-Remuneração de Serviços de Limpeza
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15043
-
-Remuneração de Serviços de Limpeza
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15043
-
-Remuneração de Serviços de Limpeza
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15043
-
-Remuneração de Serviços de Limpeza
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15043
-
-Remuneração de Serviços de Limpeza
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15044
-
-Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15044
-
-Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15044
-
-Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15044
-
-Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15044
-
-Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 15039 | Remuneração de Serviços de terapêutica ocupacional; | N | CSLL | N/A | 598707 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15039 | Remuneração de Serviços de terapêutica ocupacional; | N | COFINS | N/A | 596007 | Mensal |
+| 15039 | Remuneração de Serviços de terapêutica ocupacional; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15039 | Remuneração de Serviços de terapêutica ocupacional; | N | Agregado | N/A | 595207 | Mensal |
+| 15040 | Remuneração de Serviços de tradução ou interpretação comercial; | N | IRPJ | N/A | 170806 | Mensal |
+| 15040 | Remuneração de Serviços de tradução ou interpretação comercial; | N | CSLL | N/A | 598707 | Mensal |
+| 15040 | Remuneração de Serviços de tradução ou interpretação comercial; | N | COFINS | N/A | 596007 | Mensal |
+| 15040 | Remuneração de Serviços de tradução ou interpretação comercial; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15040 | Remuneração de Serviços de tradução ou interpretação comercial; | N | Agregado | N/A | 595207 | Mensal |
+| 15041 | Remuneração de Serviços de urbanismo; | N | IRPJ | N/A | 170806 | Mensal |
+| 15041 | Remuneração de Serviços de urbanismo; | N | CSLL | N/A | 598707 | Mensal |
+| 15041 | Remuneração de Serviços de urbanismo; | N | COFINS | N/A | 596007 | Mensal |
+| 15041 | Remuneração de Serviços de urbanismo; | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15041 | Remuneração de Serviços de urbanismo; | N | Agregado | N/A | 595207 | Mensal |
+| 15042 | Remuneração de Serviços de veterinária. | N | IRPJ | N/A | 170806 | Mensal |
+| 15042 | Remuneração de Serviços de veterinária. | N | CSLL | N/A | 598707 | Mensal |
+| 15042 | Remuneração de Serviços de veterinária. | N | COFINS | N/A | 596007 | Mensal |
+| 15042 | Remuneração de Serviços de veterinária. | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15042 | Remuneração de Serviços de veterinária. | N | Agregado | N/A | 595207 | Mensal |
+| 15043 | Remuneração de Serviços de Limpeza | N | IRPJ | N/A | 170806 | Mensal |
+| 15043 | Remuneração de Serviços de Limpeza | N | CSLL | N/A | 598707 | Mensal |
+| 15043 | Remuneração de Serviços de Limpeza | N | COFINS | N/A | 596007 | Mensal |
+| 15043 | Remuneração de Serviços de Limpeza | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15043 | Remuneração de Serviços de Limpeza | N | Agregado | N/A | 595207 | Mensal |
+| 15044 | Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas | N | IRPJ | N/A | 170806 | Mensal |
+| 15044 | Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas | N | CSLL | N/A | 598707 | Mensal |
+| 15044 | Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas | N | COFINS | N/A | 596007 | Mensal |
+| 15044 | Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15044 | Remuneração de Serviços de Conservação/ Manutenção, exceto reformas e obras assemelhadas | N | Agregado | N/A | 595207 | Mensal |
 
 154
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 15045
-
-Remuneração de Serviços de Segurança/Vigilância/Transporte de valores
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15045
-
-Remuneração de Serviços de Segurança/Vigilância/Transporte de valores
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15045
-
-Remuneração de Serviços de Segurança/Vigilância/Transporte de valores
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15045
-
-Remuneração de Serviços de Segurança/Vigilância/Transporte de valores
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15045
-
-Remuneração de Serviços de Segurança/Vigilância/Transporte de valores
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15046
-
-Remuneração de Serviços Locação de Mão de obra
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15046
-
-Remuneração de Serviços Locação de Mão de obra
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15046
-
-Remuneração de Serviços Locação de Mão de obra
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15046
-
-Remuneração de Serviços Locação de Mão de obra
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15046
-
-Remuneração de Serviços Locação de Mão de obra
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15047
-
-Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber
-
-IRPJ
-
-N/A
-
-594406
-
-Mensal
-
-15047
-
-Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15047
-
-Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15047
-
-Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15047
-
-Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-15048
-
-Pagamentos Referentes à Aquisição de Autopeças
-
-COFINS
-
-N/A
-
-374601 Quinzenal
-
-15048
-
-Pagamentos Referentes à Aquisição de Autopeças
-
-PIS/PASEP
-
-N/A
-
-377001 Quinzenal
-
-15050
-
-Pagamento a título de transporte internacional de valores efetuado por empresas nacionais estaleiros navais brasileiros nas atividades de conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no Registro Especial Brasileiro (REB)
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15050
-
-Pagamento a título de transporte internacional de valores efetuado por empresas nacionais estaleiros navais brasileiros nas atividades de conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no Registro Especial Brasileiro (REB)
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15051
-
-Pagamento efetuado a empresas estrangeiras de transporte de valores
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15052
-
-Demais comissões, corretagens, ou qualquer outra importância paga/creditada pela representação
-
-IRPJ
-
-N/A
-
-804506
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 15045 | Remuneração de Serviços de Segurança/Vigilância/Transporte de valores | N | IRPJ | N/A | 170806 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15045 | Remuneração de Serviços de Segurança/Vigilância/Transporte de valores | N | CSLL | N/A | 598707 | Mensal |
+| 15045 | Remuneração de Serviços de Segurança/Vigilância/Transporte de valores | N | COFINS | N/A | 596007 | Mensal |
+| 15045 | Remuneração de Serviços de Segurança/Vigilância/Transporte de valores | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15045 | Remuneração de Serviços de Segurança/Vigilância/Transporte de valores | N | Agregado | N/A | 595207 | Mensal |
+| 15046 | Remuneração de Serviços Locação de Mão de obra | N | IRPJ | N/A | 170806 | Mensal |
+| 15046 | Remuneração de Serviços Locação de Mão de obra | N | CSLL | N/A | 598707 | Mensal |
+| 15046 | Remuneração de Serviços Locação de Mão de obra | N | COFINS | N/A | 596007 | Mensal |
+| 15046 | Remuneração de Serviços Locação de Mão de obra | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15046 | Remuneração de Serviços Locação de Mão de obra | N | Agregado | N/A | 595207 | Mensal |
+| 15047 | Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber | N | IRPJ | N/A | 594406 | Mensal |
+| 15047 | Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber | N | CSLL | N/A | 598707 | Mensal |
+| 15047 | Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber | N | COFINS | N/A | 596007 | Mensal |
+| 15047 | Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15047 | Remuneração de Serviços de Assessoria Creditícia, Mercadológica, Gestão de Crédito, Seleção e Riscos e Administração de Contas a Pagar e a Receber | N | Agregado | N/A | 595207 | Mensal |
+| 15048 | Pagamentos Referentes à Aquisição de Autopeças | N | COFINS | N/A | 374601 | Quinzenal |
+| 15048 | Pagamentos Referentes à Aquisição de Autopeças | N | PIS/PASEP | N/A | 377001 | Quinzenal |
+| 15050 | Pagamento a título de transporte internacional de valores efetuado por empresas nacionais estaleiros navais brasileiros nas atividades de conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no Registro Especial Brasileiro (REB) | N | IRPJ | N/A | 170806 | Mensal |
+| 15050 | Pagamento a título de transporte internacional de valores efetuado por empresas nacionais estaleiros navais brasileiros nas atividades de conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no Registro Especial Brasileiro (REB) | N | CSLL | N/A | 598707 | Mensal |
+| 15051 | Pagamento efetuado a empresas estrangeiras de transporte de valores | S | IRPJ | N/A | 170806 | Mensal |
+| 15052 | Demais comissões, corretagens, ou qualquer outra importância paga/creditada pela representação | N | IRPJ | N/A | 804506 | Mensal |
 
 155
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 comercial ou pela mediação na realização de negócios civis e comerciais, que não se enquadrem nas situações listadas nos códigos do grupo 20 15099
-
-Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes
-
-IRPJ
-
-N/A
-
-170806
-
-Mensal
-
-15099
-
-Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes
-
-CSLL
-
-N/A
-
-598707
-
-Mensal
-
-15099
-
-Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes
-
-COFINS
-
-N/A
-
-596007
-
-Mensal
-
-15099
-
-Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes
-
-PIS/PASEP
-
-N/A
-
-597907
-
-Mensal
-
-15099
-
-Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes
-
-Agregado
-
-N/A
-
-595207
-
-Mensal
-
-16001
-
-Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes
-
-IRPJ
-
-N/A
-
-042201
-
-Diário
-
-16002
-
-Demais Rendimentos de juros e comissões
-
-IRPJ
-
-N/A
-
-048101
-
-Diário
-
-16003
-
-Rendimento pago a companhia de navegação aérea e marítima
-
-IRPJ
-
-N/A
-
-941201
-
-Diário
-
-16004
-
-Rendimento de Direito relativo a exploração de obras audiovisuais estrangeiras, radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura
-
-IRPJ
-
-N/A
-
-942701
-
-Diário
-
-16005
-
-Demais Rendimentos de qualquer natureza
-
-IRPJ
-
-N/A
-
-047304
-
-Diário
-
-17001
-
-Alimentação
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17001
-
-Alimentação
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17001
-
-Alimentação
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17001
-
-Alimentação
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17001
-
-Alimentação
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17001
-
-Alimentação
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17001
-
-Alimentação
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17001
-
-Alimentação
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17001
-
-Alimentação
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17001
-
-Alimentação
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17002
-
-Energia elétrica
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17002
-
-Energia elétrica
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17002
-
-Energia elétrica
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17002
-
-Energia elétrica
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17002
-
-Energia elétrica
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17002
-
-Energia elétrica
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+|  | comercial ou pela mediação na realização de negócios civis e comerciais, que não se enquadrem nas situações listadas nos códigos do grupo 20 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15099 | Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes | N | IRPJ | N/A | 170806 | Mensal |
+| 15099 | Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes | N | CSLL | N/A | 598707 | Mensal |
+| 15099 | Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes | N | COFINS | N/A | 596007 | Mensal |
+| 15099 | Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes | N | PIS/PASEP | N/A | 597907 | Mensal |
+| 15099 | Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes | N | Agregado | N/A | 595207 | Mensal |
+| 16001 | Demais Rendimentos de serviços técnicos, de assistência técnica, de assistência administrativa e semelhantes | S | IRPJ | N/A | 042201 | Diário |
+| 16002 | Demais Rendimentos de juros e comissões | S | IRPJ | N/A | 048101 | Diário |
+| 16003 | Rendimento pago a companhia de navegação aérea e marítima | S | IRPJ | N/A | 941201 | Diário |
+| 16004 | Rendimento de Direito relativo a exploração de obras audiovisuais estrangeiras, radiodifusão de sons e imagens e serviço de comunicação eletrônica de massa por assinatura | S | IRPJ | N/A | 942701 | Diário |
+| 16005 | Demais Rendimentos de qualquer natureza | S | IRPJ | N/A | 047304 | Diário |
+| 17001 | Alimentação | N | IRPJ | Sim | 625605 | Mensal |
+| 17001 | Alimentação | N | CSLL | Sim | 622805 | Mensal |
+| 17001 | Alimentação | N | COFINS | Sim | 624305 | Mensal |
+| 17001 | Alimentação | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17001 | Alimentação | N | Agregado | Sim | 614705 | Mensal |
+| 17001 | Alimentação | N | IRPJ | Não | 625606 | Mensal |
+| 17001 | Alimentação | N | CSLL | Não | 622806 | Mensal |
+| 17001 | Alimentação | N | COFINS | Não | 624306 | Mensal |
+| 17001 | Alimentação | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17001 | Alimentação | N | Agregado | Não | 614706 | Mensal |
+| 17002 | Energia elétrica | N | IRPJ | Sim | 625605 | Mensal |
+| 17002 | Energia elétrica | N | CSLL | Sim | 622805 | Mensal |
+| 17002 | Energia elétrica | N | COFINS | Sim | 624305 | Mensal |
+| 17002 | Energia elétrica | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17002 | Energia elétrica | N | Agregado | Sim | 614705 | Mensal |
+| 17002 | Energia elétrica | N | IRPJ | Não | 625606 | Mensal |
 
 156
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 17002
-
-Energia elétrica
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17002
-
-Energia elétrica
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17002
-
-Energia elétrica
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17002
-
-Energia elétrica
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17003
-
-Serviços prestados com emprego de materiais
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17004
-
-Construção Civil por empreitada com emprego de materiais
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 17002 | Energia elétrica | N | CSLL | Não | 622806 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17002 | Energia elétrica | N | COFINS | Não | 624306 | Mensal |
+| 17002 | Energia elétrica | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17002 | Energia elétrica | N | Agregado | Não | 614706 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | IRPJ | Sim | 625605 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | CSLL | Sim | 622805 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | COFINS | Sim | 624305 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | Agregado | Sim | 614705 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | IRPJ | Não | 625606 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | CSLL | Não | 622806 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | COFINS | Não | 624306 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17003 | Serviços prestados com emprego de materiais | N | Agregado | Não | 614706 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | IRPJ | Sim | 625605 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | CSLL | Sim | 622805 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | COFINS | Sim | 624305 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | Agregado | Sim | 614705 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | IRPJ | Não | 625606 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | CSLL | Não | 622806 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | COFINS | Não | 624306 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17004 | Construção Civil por empreitada com emprego de materiais | N | Agregado | Não | 614706 | Mensal |
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | IRPJ | Sim | 625605 | Mensal |
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | CSLL | Sim | 622805 | Mensal |
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | COFINS | Sim | 624305 | Mensal |
 
 157
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17005
-
-Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17006
-
-Transporte de cargas, exceto os relacionados na natureza de rendimento "17017"
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | PIS/PASEP | Sim | 623005 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | Agregado | Sim | 614705 | Mensal |
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | IRPJ | Não | 625606 | Mensal |
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | CSLL | Não | 622806 | Mensal |
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | COFINS | Não | 624306 | Mensal |
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17005 | Serviços hospitalares de que trata o art. 30 da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012 | N | Agregado | Não | 614706 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | IRPJ | Sim | 625605 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | CSLL | Sim | 622805 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | COFINS | Sim | 624305 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | Agregado | Sim | 614705 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | IRPJ | Não | 625606 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | CSLL | Não | 622806 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | COFINS | Não | 624306 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17006 | Transporte de cargas, exceto os relacionados na natureza de rendimento "17017" | N | Agregado | Não | 614706 | Mensal |
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 | N | IRPJ | Sim | 625605 | Mensal |
 
 158
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica
-
-COFINS
-
-Não
-
-624306
-
-Mensal
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 | N | CSLL | Sim | 622805 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 | N | COFINS | Sim | 624305 | Mensal |
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 | N | Agregado | Sim | 614705 | Mensal |
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 | N | IRPJ | Não | 625606 | Mensal |
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 | N | CSLL | Não | 622806 | Mensal |
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica | N | COFINS | Não | 624306 | Mensal |
 
 159
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17007
-
-Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-CSLL
-
-Não
-
-622806
-
-Mensal
+|  | de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17007 | Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatológica, medicina nuclear e análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise e oxigenoterapia hiperbárica de que trata o art. 31 e parágrafo único da Instrução Normativa RFB nº 1.234, de 2012 | N | Agregado | Não | 614706 | Mensal |
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | IRPJ | Sim | 625605 | Mensal |
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | CSLL | Sim | 622805 | Mensal |
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | COFINS | Sim | 624305 | Mensal |
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | Agregado | Sim | 614705 | Mensal |
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | IRPJ | Não | 625606 | Mensal |
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | CSLL | Não | 622806 | Mensal |
 
 160
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17008
-
-Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022"
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17009
-
-Mercadorias e bens em geral
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | COFINS | Não | 624306 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17008 | Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal adquiridos de produtor, importador, distribuidor ou varejista, exceto os relacionados nas naturezas de rendimentos de “17019" a "17022" | N | Agregado | Não | 614706 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | IRPJ | Sim | 625605 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | CSLL | Sim | 622805 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | COFINS | Sim | 624305 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | Agregado | Sim | 614705 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | IRPJ | Não | 625606 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | CSLL | Não | 622806 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | COFINS | Não | 624306 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17009 | Mercadorias e bens em geral | N | Agregado | Não | 614706 | Mensal |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista | N | IRPJ | Sim | 625605 | Mensal |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista | N | CSLL | Sim | 622805 | Mensal |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista | N | COFINS | Sim | 624305 | Mensal |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de | N | PIS/PASEP | Sim | 623005 | Mensal |
 
 161
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
-
-Agregado
-
-Sim
-
-906005
-
-Mensal
-
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17010
-
-Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista
-
-Agregado
-
-Não
-
-906006
-
-Mensal
-
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
+|  | petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista | N | Agregado | Sim | 906005 | Mensal |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista | N | IRPJ | Não | 625606 | Mensal |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista | N | CSLL | Não | 622806 | Mensal |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista | N | COFINS | Não | 624306 | Mensal |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17010 | Gasolina, inclusive de aviação, óleo diesel, gás liquefeito de petróleo (GLP), combustíveis derivados de petróleo ou de gás natural, querosene de aviação (QAV), e demais produtos derivados de petróleo, adquiridos de refinarias de petróleo, de demais produtores, de importadores, de distribuidor ou varejista | N | Agregado | Não | 906006 | Mensal |
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | IRPJ | Sim | 625605 | Mensal |
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | CSLL | Sim | 622805 | Mensal |
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | COFINS | Sim | 624305 | Mensal |
 
 162
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-Agregado
-
-Sim
-
-906005
-
-Mensal
-
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17011
-
-Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor
-
-Agregado
-
-Não
-
-906006
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-Agregado
-
-Sim
-
-906005
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17012
-
-Biodiesel adquirido de produtor ou importador
-
-Agregado
-
-Não
-
-906006
-
-Mensal
-
-17013
-
-Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17013
-
-Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17013
-
-Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas
-
-Agregado
-
-Sim
-
-873905
-
-Mensal
-
-17013
-
-Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | PIS/PASEP | Sim | 623005 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | Agregado | Sim | 906005 | Mensal |
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | IRPJ | Não | 625606 | Mensal |
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | CSLL | Não | 622806 | Mensal |
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | COFINS | Não | 624306 | Mensal |
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17011 | Álcool etílico hidratado, inclusive para fins carburantes, adquirido diretamente de produtor, importador ou do distribuidor | N | Agregado | Não | 906006 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | IRPJ | Sim | 625605 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | CSLL | Sim | 622805 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | COFINS | Sim | 624305 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | Agregado | Sim | 906005 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | IRPJ | Não | 625606 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | CSLL | Não | 622806 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | COFINS | Não | 624306 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17012 | Biodiesel adquirido de produtor ou importador | N | Agregado | Não | 906006 | Mensal |
+| 17013 | Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas | N | IRPJ | Sim | 625605 | Mensal |
+| 17013 | Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas | N | CSLL | Sim | 622805 | Mensal |
+| 17013 | Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas | N | Agregado | Sim | 873905 | Mensal |
+| 17013 | Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de | N | IRPJ | Não | 625606 | Mensal |
 
 163
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas
-
-17013
-
-Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17013
-
-Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas
-
-Agregado
-
-Não
-
-873906
-
-Mensal
-
-17014
-
-Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17014
-
-Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17014
-
-Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista
-
-Agregado
-
-Sim
-
-873905
-
-Mensal
-
-17014
-
-Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17014
-
-Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17014
-
-Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista
-
-Agregado
-
-Não
-
-873906
-
-Mensal
-
-17015
-
-Biodiesel adquirido de distribuidores e comerciantes varejistas
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17015
-
-Biodiesel adquirido de distribuidores e comerciantes varejistas
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17015
-
-Biodiesel adquirido de distribuidores e comerciantes varejistas
-
-Agregado
-
-Sim
-
-873905
-
-Mensal
-
-17015
-
-Biodiesel adquirido de distribuidores e comerciantes varejistas
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17015
-
-Biodiesel adquirido de distribuidores e comerciantes varejistas
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17015
-
-Biodiesel adquirido de distribuidores e comerciantes varejistas
-
-Agregado
-
-Não
-
-873906
-
-Mensal
-
-17016
-
-Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17016
-
-Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+|  | petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17013 | Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas | N | CSLL | Não | 622806 | Mensal |
+| 17013 | Gasolina, exceto gasolina de aviação, óleo diesel e gás liquefeito de petróleo (GLP), derivados de petróleo ou de gás natural e querosene de aviação adquiridos de distribuidores e comerciantes varejistas | N | Agregado | Não | 873906 | Mensal |
+| 17014 | Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista | N | IRPJ | Sim | 625605 | Mensal |
+| 17014 | Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista | N | CSLL | Sim | 622805 | Mensal |
+| 17014 | Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista | N | Agregado | Sim | 873905 | Mensal |
+| 17014 | Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista | N | IRPJ | Não | 625606 | Mensal |
+| 17014 | Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista | N | CSLL | Não | 622806 | Mensal |
+| 17014 | Álcool etílico hidratado nacional, inclusive para fins carburantes adquirido de comerciante varejista | N | Agregado | Não | 873906 | Mensal |
+| 17015 | Biodiesel adquirido de distribuidores e comerciantes varejistas | N | IRPJ | Sim | 625605 | Mensal |
+| 17015 | Biodiesel adquirido de distribuidores e comerciantes varejistas | N | CSLL | Sim | 622805 | Mensal |
+| 17015 | Biodiesel adquirido de distribuidores e comerciantes varejistas | N | Agregado | Sim | 873905 | Mensal |
+| 17015 | Biodiesel adquirido de distribuidores e comerciantes varejistas | N | IRPJ | Não | 625606 | Mensal |
+| 17015 | Biodiesel adquirido de distribuidores e comerciantes varejistas | N | CSLL | Não | 622806 | Mensal |
+| 17015 | Biodiesel adquirido de distribuidores e comerciantes varejistas | N | Agregado | Não | 873906 | Mensal |
+| 17016 | Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) | N | IRPJ | Sim | 625605 | Mensal |
+| 17016 | Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no | N | CSLL | Sim | 622805 | Mensal |
 
 164
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)
-
-17016
-
-Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)
-
-Agregado
-
-Sim
-
-873905
-
-Mensal
-
-17016
-
-Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17016
-
-Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17016
-
-Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)
-
-Agregado
-
-Não
-
-873906
-
-Mensal
-
-17017
-
-Transporte internacional de cargas efetuado por empresas nacionais
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17017
-
-Transporte internacional de cargas efetuado por empresas nacionais
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17017
-
-Transporte internacional de cargas efetuado por empresas nacionais
-
-Agregado
-
-Sim
-
-876705
-
-Mensal
-
-17017
-
-Transporte internacional de cargas efetuado por empresas nacionais
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17017
-
-Transporte internacional de cargas efetuado por empresas nacionais
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17017
-
-Transporte internacional de cargas efetuado por empresas nacionais
-
-Agregado
-
-Não
-
-876706
-
-Mensal
-
-17018
-
-Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17018
-
-Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17018
-
-Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão
-
-Agregado
-
-Sim
-
-876705
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+|  | Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17016 | Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) | N | Agregado | Sim | 873905 | Mensal |
+| 17016 | Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) | N | IRPJ | Não | 625606 | Mensal |
+| 17016 | Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) | N | CSLL | Não | 622806 | Mensal |
+| 17016 | Biodiesel adquirido de produtor detentor regular do selo “Combustível Social”, fabricado a partir de mamona ou fruto, caroço ou amêndoa de palma produzidos nas regiões norte e nordeste e no semiárido, por agricultor familiar enquadrado no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) | N | Agregado | Não | 873906 | Mensal |
+| 17017 | Transporte internacional de cargas efetuado por empresas nacionais | N | IRPJ | Sim | 625605 | Mensal |
+| 17017 | Transporte internacional de cargas efetuado por empresas nacionais | N | CSLL | Sim | 622805 | Mensal |
+| 17017 | Transporte internacional de cargas efetuado por empresas nacionais | N | Agregado | Sim | 876705 | Mensal |
+| 17017 | Transporte internacional de cargas efetuado por empresas nacionais | N | IRPJ | Não | 625606 | Mensal |
+| 17017 | Transporte internacional de cargas efetuado por empresas nacionais | N | CSLL | Não | 622806 | Mensal |
+| 17017 | Transporte internacional de cargas efetuado por empresas nacionais | N | Agregado | Não | 876706 | Mensal |
+| 17018 | Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB | N | IRPJ | Sim | 625605 | Mensal |
+| 17018 | Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB | N | CSLL | Sim | 622805 | Mensal |
+| 17018 | Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão | N | Agregado | Sim | 876705 | Mensal |
 
 165
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 e reparo de embarcações pré-registradas ou registradas no REB 17018
-
-Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17018
-
-Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17018
-
-Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB
-
-Agregado
-
-Não
-
-876706
-
-Mensal
-
-17019
-
-Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17019
-
-Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17019
-
-Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas
-
-Agregado
-
-Sim
-
-876705
-
-Mensal
-
-17019
-
-Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17019
-
-Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17019
-
-Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas
-
-Agregado
-
-Não
-
-876706
-
-Mensal
-
-17020
-
-Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17020
-
-Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17020
-
-Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012
-
-Agregado
-
-Sim
-
-876705
-
-Mensal
-
-17020
-
-Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17020
-
-Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17020
-
-Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012
-
-Agregado
-
-Não
-
-876706
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+|  | e reparo de embarcações pré-registradas ou registradas no REB |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17018 | Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB | N | IRPJ | Não | 625606 | Mensal |
+| 17018 | Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB | N | CSLL | Não | 622806 | Mensal |
+| 17018 | Estaleiros navais brasileiros nas atividades de Construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no REB | N | Agregado | Não | 876706 | Mensal |
+| 17019 | Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas | N | IRPJ | Sim | 625605 | Mensal |
+| 17019 | Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas | N | CSLL | Sim | 622805 | Mensal |
+| 17019 | Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas | N | Agregado | Sim | 876705 | Mensal |
+| 17019 | Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas | N | IRPJ | Não | 625606 | Mensal |
+| 17019 | Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas | N | CSLL | Não | 622806 | Mensal |
+| 17019 | Produtos de perfumaria, de toucador e de higiene pessoal a que se refere o § 1º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012, adquiridos de distribuidores e de comerciantes varejistas | N | Agregado | Não | 876706 | Mensal |
+| 17020 | Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012 | N | IRPJ | Sim | 625605 | Mensal |
+| 17020 | Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012 | N | CSLL | Sim | 622805 | Mensal |
+| 17020 | Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012 | N | Agregado | Sim | 876705 | Mensal |
+| 17020 | Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012 | N | IRPJ | Não | 625606 | Mensal |
+| 17020 | Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012 | N | CSLL | Não | 622806 | Mensal |
+| 17020 | Produtos a que se refere o § 2º do art. 22 da Instrução Normativa RFB nº 1.234, de 2012 | N | Agregado | Não | 876706 | Mensal |
 
 166
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17021
-
-Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17021
-
-Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17021
-
-Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012
-
-Agregado
-
-Sim
-
-876705
-
-Mensal
-
-17021
-
-Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17021
-
-Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17021
-
-Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012
-
-Agregado
-
-Não
-
-876706
-
-Mensal
-
-17022
-
-Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17022
-
-Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17022
-
-Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012
-
-Agregado
-
-Sim
-
-876705
-
-Mensal
-
-17022
-
-Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17022
-
-Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17022
-
-Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012
-
-Agregado
-
-Não
-
-876706
-
-Mensal
-
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
+| 17021 | Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012 | N | IRPJ | Sim | 625605 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17021 | Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012 | N | CSLL | Sim | 622805 | Mensal |
+| 17021 | Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012 | N | Agregado | Sim | 876705 | Mensal |
+| 17021 | Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012 | N | IRPJ | Não | 625606 | Mensal |
+| 17021 | Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012 | N | CSLL | Não | 622806 | Mensal |
+| 17021 | Produtos de que tratam as alíneas “c” a “k” do inciso I do art. 5º da Instrução Normativa RFB nº 1.234, de 2012 | N | Agregado | Não | 876706 | Mensal |
+| 17022 | Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012 | N | IRPJ | Sim | 625605 | Mensal |
+| 17022 | Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012 | N | CSLL | Sim | 622805 | Mensal |
+| 17022 | Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012 | N | Agregado | Sim | 876705 | Mensal |
+| 17022 | Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012 | N | IRPJ | Não | 625606 | Mensal |
+| 17022 | Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012 | N | CSLL | Não | 622806 | Mensal |
+| 17022 | Outros produtos ou serviços beneficiados com isenção, não incidência ou Alíquotas zero da Cofins e da Contribuição para o PIS/Pasep, observado o disposto no § 5º do art. 2º da Instrução Normativa RFB nº 1.234, de 2012 | N | Agregado | Não | 876706 | Mensal |
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | IRPJ | Sim | 625605 | Mensal |
 
 167
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-Agregado
-
-Sim
-
-617505
-
-Mensal
-
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17023
-
-Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais
-
-Agregado
-
-Não
-
-617506
-
-Mensal
-
-17024
-
-Transporte internacional de passageiros efetuado por empresas nacionais
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17024
-
-Transporte internacional de passageiros efetuado por empresas nacionais
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17024
-
-Transporte internacional de passageiros efetuado por empresas nacionais
-
-Agregado
-
-Sim
-
-885005
-
-Mensal
-
-17024
-
-Transporte internacional de passageiros efetuado por empresas nacionais
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17024
-
-Transporte internacional de passageiros efetuado por empresas nacionais
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17024
-
-Transporte internacional de passageiros efetuado por empresas nacionais
-
-Agregado
-
-Não
-
-885006
-
-Mensal
-
-17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-IRPJ
-
-Sim
-
-328006
-
-Mensal
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | CSLL | Sim | 622805 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | COFINS | Sim | 624305 | Mensal |
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | Agregado | Sim | 617505 | Mensal |
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | IRPJ | Não | 625606 | Mensal |
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | CSLL | Não | 622806 | Mensal |
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | COFINS | Não | 624306 | Mensal |
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17023 | Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive, tarifa de embarque, exceto transporte internacional de passageiros, efetuado por empresas nacionais | N | Agregado | Não | 617506 | Mensal |
+| 17024 | Transporte internacional de passageiros efetuado por empresas nacionais | N | IRPJ | Sim | 625605 | Mensal |
+| 17024 | Transporte internacional de passageiros efetuado por empresas nacionais | N | CSLL | Sim | 622805 | Mensal |
+| 17024 | Transporte internacional de passageiros efetuado por empresas nacionais | N | Agregado | Sim | 885005 | Mensal |
+| 17024 | Transporte internacional de passageiros efetuado por empresas nacionais | N | IRPJ | Não | 625606 | Mensal |
+| 17024 | Transporte internacional de passageiros efetuado por empresas nacionais | N | CSLL | Não | 622806 | Mensal |
+| 17024 | Transporte internacional de passageiros efetuado por empresas nacionais | N | Agregado | Não | 885006 | Mensal |
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | IRPJ | Sim | 328006 | Mensal |
 
 168
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-Agregado
-
-Sim
-
-886305
-
-Mensal
-
-17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-IRPJ
-
-Não
-
-328006
-
-Mensal
-
-17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17025
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas
-
-Agregado
-
-Não
-
-886306
-
-Mensal
-
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar.
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar.
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | CSLL | Sim | 622805 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | COFINS | Sim | 624305 | Mensal |
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | Agregado | Sim | 886305 | Mensal |
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | IRPJ | Não | 328006 | Mensal |
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | CSLL | Não | 622806 | Mensal |
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | COFINS | Não | 624306 | Mensal |
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17025 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas | N | Agregado | Não | 886306 | Mensal |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar. | N | IRPJ | Sim | 625605 | Mensal |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar. | N | CSLL | Sim | 622805 | Mensal |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar. | N | COFINS | Sim | 624305 | Mensal |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros | N | PIS/PASEP | Sim | 623005 | Mensal |
 
 169
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 privados e de capitalização e entidades abertas de previdência complementar.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar.
-
-Agregado
-
-Sim
-
-618805
-
-Mensal
-
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar.
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar.
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar.
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17026
-
-Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar.
-
-Agregado
-
-Não
-
-618806
-
-Mensal
+|  | privados e de capitalização e entidades abertas de previdência complementar. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar. | N | Agregado | Sim | 618805 | Mensal |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar. | N | IRPJ | Não | 625606 | Mensal |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar. | N | CSLL | Não | 622806 | Mensal |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar. | N | COFINS | Não | 624306 | Mensal |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar. | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17026 | Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar. | N | Agregado | Não | 618806 | Mensal |
 
 170
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 17027
-
-Seguro Saúde
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17027
-
-Seguro Saúde
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17027
-
-Seguro Saúde
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17027
-
-Seguro Saúde
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17027
-
-Seguro Saúde
-
-Agregado
-
-Sim
-
-618805
-
-Mensal
-
-17027
-
-Seguro Saúde
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17027
-
-Seguro Saúde
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17027
-
-Seguro Saúde
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17027
-
-Seguro Saúde
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17027
-
-Seguro Saúde
-
-Agregado
-
-Não
-
-618806
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17028
-
-Serviços de abastecimento de água
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17029
-
-Telefone
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17029
-
-Telefone
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17029
-
-Telefone
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17029
-
-Telefone
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17029
-
-Telefone
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17029
-
-Telefone
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17029
-
-Telefone
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17029
-
-Telefone
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17029
-
-Telefone
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17029
-
-Telefone
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17030
-
-Correio e telégrafos
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17030
-
-Correio e telégrafos
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17030
-
-Correio e telégrafos
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17030
-
-Correio e telégrafos
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17030
-
-Correio e telégrafos
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17030
-
-Correio e telégrafos
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17030
-
-Correio e telégrafos
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17030
-
-Correio e telégrafos
-
-COFINS
-
-Não
-
-624306
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 17027 | Seguro Saúde | N | IRPJ | Sim | 625605 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17027 | Seguro Saúde | N | CSLL | Sim | 622805 | Mensal |
+| 17027 | Seguro Saúde | N | COFINS | Sim | 624305 | Mensal |
+| 17027 | Seguro Saúde | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17027 | Seguro Saúde | N | Agregado | Sim | 618805 | Mensal |
+| 17027 | Seguro Saúde | N | IRPJ | Não | 625606 | Mensal |
+| 17027 | Seguro Saúde | N | CSLL | Não | 622806 | Mensal |
+| 17027 | Seguro Saúde | N | COFINS | Não | 624306 | Mensal |
+| 17027 | Seguro Saúde | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17027 | Seguro Saúde | N | Agregado | Não | 618806 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | IRPJ | Sim | 625605 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | CSLL | Sim | 622805 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | COFINS | Sim | 624305 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | Agregado | Sim | 619005 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | IRPJ | Não | 625606 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | CSLL | Não | 622806 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | COFINS | Não | 624306 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17028 | Serviços de abastecimento de água | N | Agregado | Não | 619006 | Mensal |
+| 17029 | Telefone | N | IRPJ | Sim | 625605 | Mensal |
+| 17029 | Telefone | N | CSLL | Sim | 622805 | Mensal |
+| 17029 | Telefone | N | COFINS | Sim | 624305 | Mensal |
+| 17029 | Telefone | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17029 | Telefone | N | Agregado | Sim | 619005 | Mensal |
+| 17029 | Telefone | N | IRPJ | Não | 625606 | Mensal |
+| 17029 | Telefone | N | CSLL | Não | 622806 | Mensal |
+| 17029 | Telefone | N | COFINS | Não | 624306 | Mensal |
+| 17029 | Telefone | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17029 | Telefone | N | Agregado | Não | 619006 | Mensal |
+| 17030 | Correio e telégrafos | N | IRPJ | Sim | 625605 | Mensal |
+| 17030 | Correio e telégrafos | N | CSLL | Sim | 622805 | Mensal |
+| 17030 | Correio e telégrafos | N | COFINS | Sim | 624305 | Mensal |
+| 17030 | Correio e telégrafos | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17030 | Correio e telégrafos | N | Agregado | Sim | 619005 | Mensal |
+| 17030 | Correio e telégrafos | N | IRPJ | Não | 625606 | Mensal |
+| 17030 | Correio e telégrafos | N | CSLL | Não | 622806 | Mensal |
+| 17030 | Correio e telégrafos | N | COFINS | Não | 624306 | Mensal |
 
 171
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 17030
-
-Correio e telégrafos
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17030
-
-Correio e telégrafos
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17031
-
-Vigilância
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17031
-
-Vigilância
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17031
-
-Vigilância
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17031
-
-Vigilância
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17031
-
-Vigilância
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17031
-
-Vigilância
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17031
-
-Vigilância
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17031
-
-Vigilância
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17031
-
-Vigilância
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17031
-
-Vigilância
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17032
-
-Limpeza
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17032
-
-Limpeza
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17032
-
-Limpeza
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17032
-
-Limpeza
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17032
-
-Limpeza
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17032
-
-Limpeza
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17032
-
-Limpeza
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17032
-
-Limpeza
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17032
-
-Limpeza
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17032
-
-Limpeza
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17033
-
-Locação de mão de obra
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17034
-
-Intermediação de negócios;
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17034
-
-Intermediação de negócios;
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17034
-
-Intermediação de negócios;
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17034
-
-Intermediação de negócios;
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17034
-
-Intermediação de negócios;
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17034
-
-Intermediação de negócios;
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 17030 | Correio e telégrafos | N | PIS/PASEP | Não | 623006 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17030 | Correio e telégrafos | N | Agregado | Não | 619006 | Mensal |
+| 17031 | Vigilância | N | IRPJ | Sim | 625605 | Mensal |
+| 17031 | Vigilância | N | CSLL | Sim | 622805 | Mensal |
+| 17031 | Vigilância | N | COFINS | Sim | 624305 | Mensal |
+| 17031 | Vigilância | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17031 | Vigilância | N | Agregado | Sim | 619005 | Mensal |
+| 17031 | Vigilância | N | IRPJ | Não | 625606 | Mensal |
+| 17031 | Vigilância | N | CSLL | Não | 622806 | Mensal |
+| 17031 | Vigilância | N | COFINS | Não | 624306 | Mensal |
+| 17031 | Vigilância | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17031 | Vigilância | N | Agregado | Não | 619006 | Mensal |
+| 17032 | Limpeza | N | IRPJ | Sim | 625605 | Mensal |
+| 17032 | Limpeza | N | CSLL | Sim | 622805 | Mensal |
+| 17032 | Limpeza | N | COFINS | Sim | 624305 | Mensal |
+| 17032 | Limpeza | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17032 | Limpeza | N | Agregado | Sim | 619005 | Mensal |
+| 17032 | Limpeza | N | IRPJ | Não | 625606 | Mensal |
+| 17032 | Limpeza | N | CSLL | Não | 622806 | Mensal |
+| 17032 | Limpeza | N | COFINS | Não | 624306 | Mensal |
+| 17032 | Limpeza | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17032 | Limpeza | N | Agregado | Não | 619006 | Mensal |
+| 17033 | Locação de mão de obra | N | IRPJ | Sim | 625605 | Mensal |
+| 17033 | Locação de mão de obra | N | CSLL | Sim | 622805 | Mensal |
+| 17033 | Locação de mão de obra | N | COFINS | Sim | 624305 | Mensal |
+| 17033 | Locação de mão de obra | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17033 | Locação de mão de obra | N | Agregado | Sim | 619005 | Mensal |
+| 17033 | Locação de mão de obra | N | IRPJ | Não | 625606 | Mensal |
+| 17033 | Locação de mão de obra | N | CSLL | Não | 622806 | Mensal |
+| 17033 | Locação de mão de obra | N | COFINS | Não | 624306 | Mensal |
+| 17033 | Locação de mão de obra | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17033 | Locação de mão de obra | N | Agregado | Não | 619006 | Mensal |
+| 17034 | Intermediação de negócios; | N | IRPJ | Sim | 625605 | Mensal |
+| 17034 | Intermediação de negócios; | N | CSLL | Sim | 622805 | Mensal |
+| 17034 | Intermediação de negócios; | N | COFINS | Sim | 624305 | Mensal |
+| 17034 | Intermediação de negócios; | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17034 | Intermediação de negócios; | N | Agregado | Sim | 619005 | Mensal |
+| 17034 | Intermediação de negócios; | N | IRPJ | Não | 625606 | Mensal |
 
 172
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 17034
-
-Intermediação de negócios;
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17034
-
-Intermediação de negócios;
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17034
-
-Intermediação de negócios;
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17034
-
-Intermediação de negócios;
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17035
-
-Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17036
-
-Factoring
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17036
-
-Factoring
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17036
-
-Factoring
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17036
-
-Factoring
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17036
-
-Factoring
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17036
-
-Factoring
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17036
-
-Factoring
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17036
-
-Factoring
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17036
-
-Factoring
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17036
-
-Factoring
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 17034 | Intermediação de negócios; | N | CSLL | Não | 622806 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17034 | Intermediação de negócios; | N | COFINS | Não | 624306 | Mensal |
+| 17034 | Intermediação de negócios; | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17034 | Intermediação de negócios; | N | Agregado | Não | 619006 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | IRPJ | Sim | 625605 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | CSLL | Sim | 622805 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | COFINS | Sim | 624305 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | Agregado | Sim | 619005 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | IRPJ | Não | 625606 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | CSLL | Não | 622806 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | COFINS | Não | 624306 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17035 | Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza | N | Agregado | Não | 619006 | Mensal |
+| 17036 | Factoring | N | IRPJ | Sim | 625605 | Mensal |
+| 17036 | Factoring | N | CSLL | Sim | 622805 | Mensal |
+| 17036 | Factoring | N | COFINS | Sim | 624305 | Mensal |
+| 17036 | Factoring | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17036 | Factoring | N | Agregado | Sim | 619005 | Mensal |
+| 17036 | Factoring | N | IRPJ | Não | 625606 | Mensal |
+| 17036 | Factoring | N | CSLL | Não | 622806 | Mensal |
+| 17036 | Factoring | N | COFINS | Não | 624306 | Mensal |
+| 17036 | Factoring | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17036 | Factoring | N | Agregado | Não | 619006 | Mensal |
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | IRPJ | Sim | 625605 | Mensal |
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | CSLL | Sim | 622805 | Mensal |
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | COFINS | Sim | 624305 | Mensal |
 
 173
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17037
-
-Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17038
-
-Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17038
-
-Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12.
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17038
-
-Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12.
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17038
-
-Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12.
-
-Agregado
-
-Sim
-
-886305
-
-Mensal
-
-17038
-
-Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17038
-
-Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12.
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17038
-
-Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12.
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17038
-
-Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12.
-
-Agregado
-
-Não
-
-886306
-
-Mensal
-
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | PIS/PASEP | Sim | 623005 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | Agregado | Sim | 619005 | Mensal |
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | IRPJ | Não | 625606 | Mensal |
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | CSLL | Não | 622806 | Mensal |
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | COFINS | Não | 624306 | Mensal |
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17037 | Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal | N | Agregado | Não | 619006 | Mensal |
+| 17038 | Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12. | N | CSLL | Sim | 622805 | Mensal |
+| 17038 | Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12. | N | COFINS | Sim | 624305 | Mensal |
+| 17038 | Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12. | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17038 | Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12. | N | Agregado | Sim | 886305 | Mensal |
+| 17038 | Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12. | N | CSLL | Não | 622806 | Mensal |
+| 17038 | Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12. | N | COFINS | Não | 624306 | Mensal |
+| 17038 | Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12. | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17038 | Pagamento efetuado a sociedade cooperativa pelo fornecimento de bens, conforme art. 24, da IN 1234/12. | N | Agregado | Não | 886306 | Mensal |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com | N | IRPJ | Sim | 625605 | Mensal |
 
 174
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
+|  | emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. | N | CSLL | Sim | 622805 | Mensal |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. | N | COFINS | Sim | 624305 | Mensal |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. | N | Agregado | Sim | 614705 | Mensal |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. | N | IRPJ | Não | 625606 | Mensal |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. | N | CSLL | Não | 622806 | Mensal |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. | N | COFINS | Não | 624306 | Mensal |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para | N | PIS/PASEP | Não | 623006 | Mensal |
 
 175
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17040
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234.
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
+|  | cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17040 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos – Serviços prestados com emprego de materiais, inclusive o de que trata a alínea “C” do Inciso II do art. 27 da IN 1.1234. | N | Agregado | Não | 614706 | Mensal |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços | N | IRPJ | Sim | 625605 | Mensal |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços | N | CSLL | Sim | 622805 | Mensal |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços | N | COFINS | Sim | 624305 | Mensal |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços | N | Agregado | Sim | 619005 | Mensal |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços | N | IRPJ | Não | 625606 | Mensal |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços | N | CSLL | Não | 622806 | Mensal |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços | N | COFINS | Não | 624306 | Mensal |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados | N | PIS/PASEP | Não | 623006 | Mensal |
 
 176
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17041
-
-Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
+|  | ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17041 | Serviços prestados por associações profissionais ou assemelhadas e cooperativas que envolver parcela de serviços fornecidos por terceiros não cooperados ou não associados, contratados ou conveniados, para cumprimento de contratos - Demais serviços | N | Agregado | Não | 619006 | Mensal |
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | IRPJ | Sim | 625605 | Mensal |
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | CSLL | Sim | 622805 | Mensal |
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | COFINS | Sim | 624305 | Mensal |
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | Agregado | Sim | 619005 | Mensal |
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | IRPJ | Não | 625606 | Mensal |
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | CSLL | Não | 622806 | Mensal |
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | COFINS | Não | 624306 | Mensal |
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | PIS/PASEP | Não | 623006 | Mensal |
 
 177
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17042
-
-Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
+| 17042 | Pagamentos efetuados às associações e às cooperativas de médicos e de odontólogos, relativamente às importâncias recebidas a título de comissão, taxa de administração ou de adesão ao plano | N | Agregado | Não | 619006 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. | N | IRPJ | Sim | 625605 | Mensal |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. | N | CSLL | Sim | 622805 | Mensal |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. | N | COFINS | Sim | 624305 | Mensal |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. | N | Agregado | Sim | 614705 | Mensal |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes | N | IRPJ | Não | 625606 | Mensal |
 
 178
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17043
-
-Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12.
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17044
-
-Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17044
-
-Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012.
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17044
-
-Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012.
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17044
-
-Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
+|  | destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. | N | CSLL | Não | 622806 | Mensal |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. | N | COFINS | Não | 624306 | Mensal |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17043 | Pagamento efetuado a sociedade cooperativa de produção, em relação aos atos decorrentes da comercialização ou de industrialização, pelas cooperativas agropecuárias e de pesca, de produtos adquiridos de não associados, agricultores, pecuaristas ou pescadores, para completar lotes destinados ao cumprimento de contratos ou para suprir capacidade ociosa de suas instalações industriais, conforme § 1º do art. 25, da IN 1234/12. | N | Agregado | Não | 614706 | Mensal |
+| 17044 | Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012. | N | CSLL | Sim | 622805 | Mensal |
+| 17044 | Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012. | N | COFINS | Sim | 624305 | Mensal |
+| 17044 | Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012. | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17044 | Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012. | N | CSLL | Não | 622806 | Mensal |
 
 179
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17044
-
-Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012.
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17044
-
-Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012.
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17045
-
-Serviços prestados por cooperativas de radiotáxi, bem como àquelas cujos cooperados se dediquem a serviços relacionados a atividades culturais e demais cooperativas de serviços, conforme art. 5º–A, da IN RFB 1.234/2012.
-
-IRPJ
-
-Sim
-
-328006
-
-Mensal
-
-17045
-
-Serviços prestados por cooperativas de radiotáxi, bem como àquelas cujos cooperados se dediquem a serviços relacionados a atividades culturais e demais cooperativas de serviços, conforme art. 5º–A, da IN RFB 1.234/2012.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17045
-
-Serviços prestados por cooperativas de radiotáxi, bem como àquelas cujos cooperados se dediquem a serviços relacionados a atividades culturais e demais cooperativas de serviços, conforme art. 5º–A, da IN RFB 1.234/2012.
-
-IRPJ
-
-Não
-
-328006
-
-Mensal
-
-17045
-
-Serviços prestados por cooperativas de radiotáxi, bem como àquelas cujos cooperados se dediquem a serviços relacionados a atividades culturais e demais cooperativas de serviços, conforme art. 5º–A, da IN RFB 1.234/2012.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
+| 17044 | Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012. | N | COFINS | Não | 624306 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17044 | Pagamento referente a aluguel de imóvel quando efetuado à entidade aberta de previdência complementar sem fins lucrativos, de que trata o art. 34, § 2º da IN 1.234/2012. | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17045 | Serviços prestados por cooperativas de radiotáxi, bem como àquelas cujos cooperados se dediquem a serviços relacionados a atividades culturais e demais cooperativas de serviços, conforme art. 5º–A, da IN RFB 1.234/2012. | N | IRPJ | Sim | 328006 | Mensal |
+| 17045 | Serviços prestados por cooperativas de radiotáxi, bem como àquelas cujos cooperados se dediquem a serviços relacionados a atividades culturais e demais cooperativas de serviços, conforme art. 5º–A, da IN RFB 1.234/2012. | N | CSLL | Sim | 622805 | Mensal |
+| 17045 | Serviços prestados por cooperativas de radiotáxi, bem como àquelas cujos cooperados se dediquem a serviços relacionados a atividades culturais e demais cooperativas de serviços, conforme art. 5º–A, da IN RFB 1.234/2012. | N | IRPJ | Não | 328006 | Mensal |
+| 17045 | Serviços prestados por cooperativas de radiotáxi, bem como àquelas cujos cooperados se dediquem a serviços relacionados a atividades culturais e demais cooperativas de serviços, conforme art. 5º–A, da IN RFB 1.234/2012. | N | CSLL | Não | 622806 | Mensal |
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | IRPJ | Sim | 625605 | Mensal |
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | CSLL | Sim | 622805 | Mensal |
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | COFINS | Sim | 624305 | Mensal |
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | PIS/PASEP | Sim | 623005 | Mensal |
 
 180
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-Agregado
-
-Sim
-
-614705
-
-Mensal
-
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17046
-
-Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012.
-
-Agregado
-
-Não
-
-614706
-
-Mensal
-
-17047
-
-Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012.
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17047
-
-Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17047
-
-Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012.
-
-Agregado
-
-Sim
-
-876705
-
-Mensal
-
-17047
-
-Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012.
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | Agregado | Sim | 614705 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | IRPJ | Não | 625606 | Mensal |
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | CSLL | Não | 622806 | Mensal |
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | COFINS | Não | 624306 | Mensal |
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17046 | Pagamento efetuado na aquisição de bem imóvel, quando o vendedor for pessoa jurídica que exerce a atividade de compra e venda de imóveis, ou quando se tratar de imóveis adquiridos de entidades abertas de previdência complementar com fins lucrativos, conforme art. 23, inc I, da IN RFB 1234/2012. | N | Agregado | Não | 614706 | Mensal |
+| 17047 | Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012. | N | IRPJ | Sim | 625605 | Mensal |
+| 17047 | Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012. | N | CSLL | Sim | 622805 | Mensal |
+| 17047 | Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012. | N | Agregado | Sim | 876705 | Mensal |
+| 17047 | Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012. | N | IRPJ | Não | 625606 | Mensal |
 
 181
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17047
-
-Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17047
-
-Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012.
-
-Agregado
-
-Não
-
-876706
-
-Mensal
-
-17048
-
-Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17048
-
-Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012.
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17048
-
-Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012.
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17048
-
-Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17048
-
-Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012.
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17048
-
-Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012.
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
+| 17047 | Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012. | N | CSLL | Não | 622806 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17047 | Pagamento efetuado na aquisição de bem imóvel adquirido pertencente ao ativo não circulante da empresa vendedora, conforme art. 23, inc II da IN RFB 1234/2012. | N | Agregado | Não | 876706 | Mensal |
+| 17048 | Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012. | N | CSLL | Sim | 622805 | Mensal |
+| 17048 | Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012. | N | COFINS | Sim | 624305 | Mensal |
+| 17048 | Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012. | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17048 | Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012. | N | CSLL | Não | 622806 | Mensal |
+| 17048 | Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012. | N | COFINS | Não | 624306 | Mensal |
+| 17048 | Pagamento efetuado na aquisição de bem imóvel adquirido de entidade aberta de previdência complementar sem fins lucrativos, conforme art. 23, inc III, da IN RFB 1234/2012. | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | IRPJ | Sim | 625605 | Mensal |
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | CSLL | Sim | 622805 | Mensal |
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | COFINS | Sim | 624305 | Mensal |
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | Agregado | Sim | 619005 | Mensal |
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | IRPJ | Não | 625606 | Mensal |
 
 182
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17049
-
-Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-Agregado
-
-Não
-
-619006
-
-Mensal
-
-17050
-
-Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17050
-
-Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17050
-
-Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17050
-
-Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-Agregado
-
-Sim
-
-886305
-
-Mensal
-
-17050
-
-Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17050
-
-Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17050
-
-Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17050
-
-Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo.
-
-Agregado
-
-Não
-
-886306
-
-Mensal
-
-17099
-
-Demais serviços
-
-IRPJ
-
-Sim
-
-625605
-
-Mensal
-
-17099
-
-Demais serviços
-
-CSLL
-
-Sim
-
-622805
-
-Mensal
-
-17099
-
-Demais serviços
-
-COFINS
-
-Sim
-
-624305
-
-Mensal
-
-17099
-
-Demais serviços
-
-PIS/PASEP
-
-Sim
-
-623005
-
-Mensal
-
-17099
-
-Demais serviços
-
-Agregado
-
-Sim
-
-619005
-
-Mensal
-
-17099
-
-Demais serviços
-
-IRPJ
-
-Não
-
-625606
-
-Mensal
-
-17099
-
-Demais serviços
-
-CSLL
-
-Não
-
-622806
-
-Mensal
-
-17099
-
-Demais serviços
-
-COFINS
-
-Não
-
-624306
-
-Mensal
-
-17099
-
-Demais serviços
-
-PIS/PASEP
-
-Não
-
-623006
-
-Mensal
-
-17099
-
-Demais serviços
-
-Agregado
-
-Não
-
-619006
-
-Mensal
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | CSLL | Não | 622806 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | COFINS | Não | 624306 | Mensal |
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17049 | Propaganda e Publicidade, em desconformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | Agregado | Não | 619006 | Mensal |
+| 17050 | Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | CSLL | Sim | 622805 | Mensal |
+| 17050 | Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | COFINS | Sim | 624305 | Mensal |
+| 17050 | Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17050 | Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | Agregado | Sim | 886305 | Mensal |
+| 17050 | Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | CSLL | Não | 622806 | Mensal |
+| 17050 | Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | COFINS | Não | 624306 | Mensal |
+| 17050 | Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17050 | Propaganda e Publicidade, em conformidade ao art 16 da IN RFB 1234/2012, referente ao § 4º do citado artigo. | N | Agregado | Não | 886306 | Mensal |
+| 17099 | Demais serviços | N | IRPJ | Sim | 625605 | Mensal |
+| 17099 | Demais serviços | N | CSLL | Sim | 622805 | Mensal |
+| 17099 | Demais serviços | N | COFINS | Sim | 624305 | Mensal |
+| 17099 | Demais serviços | N | PIS/PASEP | Sim | 623005 | Mensal |
+| 17099 | Demais serviços | N | Agregado | Sim | 619005 | Mensal |
+| 17099 | Demais serviços | N | IRPJ | Não | 625606 | Mensal |
+| 17099 | Demais serviços | N | CSLL | Não | 622806 | Mensal |
+| 17099 | Demais serviços | N | COFINS | Não | 624306 | Mensal |
+| 17099 | Demais serviços | N | PIS/PASEP | Não | 623006 | Mensal |
+| 17099 | Demais serviços | N | Agregado | Não | 619006 | Mensal |
 
 183
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 18001
-
-Fornecimento de bens, nos termos do art. 33 da Lei nº 10.833, de 2003
-
-CSLL
-
-N/A
-
-439702
-
-Mensal
-
-18001
-
-Fornecimento de bens, nos termos do art. 33 da Lei nº 10.833, de 2003
-
-COFINS
-
-N/A
-
-440702
-
-Mensal
-
-18001
-
-Fornecimento de bens, nos termos do art. 33 da Lei nº 10.833, de 2003
-
-PIS/PASEP
-
-N/A
-
-440902
-
-Mensal
-
-18001
-
-Fornecimento de bens, nos termos do art. 33 da Lei nº 10.833, de 2003
-
-Agregado
-
-N/A
-
-408502
-
-Mensal
-
-18002
-
-Prestação de serviços em geral, nos termos do art. 33 da Lei nº 10.833, de 2003
-
-CSLL
-
-N/A
-
-439702
-
-Mensal
-
-18002
-
-Prestação de serviços em geral, nos termos do art. 33 da Lei nº 10.833, de 2003
-
-COFINS
-
-N/A
-
-440702
-
-Mensal
-
-18002
-
-Prestação de serviços em geral, nos termos do art. 33 da Lei nº 10.833, de 2003
-
-PIS/PASEP
-
-N/A
-
-440902
-
-Mensal
-
-18002
-
-Prestação de serviços em geral, nos termos do art. 33 da Lei nº 10.833, de 2003
-
-Agregado
-
-N/A
-
-408502
-
-Mensal
-
-18003
-
-Transporte internacional de cargas ou de passageiros efetuados por empresas nacionais, aos estaleiros navais brasileiros e na aquisição de produtos isentos ou com Alíquota zero da Cofins e Ips/Pasep, conforme art. 4º, da IN SRF nº 475 de 2004.
-
-CSLL
-
-N/A
-
-439702
-
-Mensal
-
-18004
-
-Pagamentos efetuados às cooperativas, em relação aos atos cooperativos, conforme art. 5º, da IN SRF nº 475 de 2004.
-
-COFINS
-
-N/A
-
-440702
-
-Mensal
-
-18004
-
-Pagamentos efetuados às cooperativas, em relação aos atos cooperativos, conforme art. 5º, da IN SRF nº 475 de 2004.
-
-PIS/PASEP
-
-N/A
-
-440902
-
-Mensal
-
-18005
-
-Aquisição de imóvel pertencente a ativo permanente da empresa vendedora, conforme art. 19, II, da IN SRF nº 475 de 2004.
-
-CSLL
-
-N/A
-
-439702
-
-Mensal
-
-18006
-
-Pagamentos efetuados às sociedades cooperativas, pelo fornecimento de bens ou serviços, conforme art. 24, II, da IN SRF nº 475 de 2004.
-
-COFINS
-
-N/A
-
-440702
-
-Mensal
-
-18006
-
-Pagamentos efetuados às sociedades cooperativas, pelo fornecimento de bens ou serviços, conforme art. 24, II, da IN SRF nº 475 de 2004.
-
-PIS/PASEP
-
-N/A
-
-440902
-
-Mensal
-
-18008
-
-Pagamentos efetuados às cooperativas de trabalho, pela prestação de serviços pessoais prestados pelos cooperados, nos termos do art. 26, da IN SRF nº 475 de 2004.
-
-CSLL
-
-N/A
-
-439702
-
-Mensal
-
-18008
-
-Pagamentos efetuados às cooperativas de trabalho, pela prestação de serviços pessoais prestados pelos cooperados, nos termos do art. 26, da IN SRF nº 475 de 2004.
-
-COFINS
-
-N/A
-
-440702
-
-Mensal
-
-18008
-
-Pagamentos efetuados às cooperativas de trabalho, pela prestação de serviços pessoais prestados pelos cooperados, nos termos do art. 26, da IN SRF nº 475 de 2004.
-
-PIS/PASEP
-
-N/A
-
-440902
-
-Mensal
-
-18008
-
-Pagamentos efetuados às cooperativas de trabalho, pela prestação de serviços pessoais prestados pelos
-
-Agregado
-
-N/A
-
-408502
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+| 18001 | Fornecimento de bens, nos termos do art. 33 da Lei nº 10.833, de 2003 | N | CSLL | N/A | 439702 | Mensal |
+| --- | --- | --- | --- | --- | --- | --- |
+| 18001 | Fornecimento de bens, nos termos do art. 33 da Lei nº 10.833, de 2003 | N | COFINS | N/A | 440702 | Mensal |
+| 18001 | Fornecimento de bens, nos termos do art. 33 da Lei nº 10.833, de 2003 | N | PIS/PASEP | N/A | 440902 | Mensal |
+| 18001 | Fornecimento de bens, nos termos do art. 33 da Lei nº 10.833, de 2003 | N | Agregado | N/A | 408502 | Mensal |
+| 18002 | Prestação de serviços em geral, nos termos do art. 33 da Lei nº 10.833, de 2003 | N | CSLL | N/A | 439702 | Mensal |
+| 18002 | Prestação de serviços em geral, nos termos do art. 33 da Lei nº 10.833, de 2003 | N | COFINS | N/A | 440702 | Mensal |
+| 18002 | Prestação de serviços em geral, nos termos do art. 33 da Lei nº 10.833, de 2003 | N | PIS/PASEP | N/A | 440902 | Mensal |
+| 18002 | Prestação de serviços em geral, nos termos do art. 33 da Lei nº 10.833, de 2003 | N | Agregado | N/A | 408502 | Mensal |
+| 18003 | Transporte internacional de cargas ou de passageiros efetuados por empresas nacionais, aos estaleiros navais brasileiros e na aquisição de produtos isentos ou com Alíquota zero da Cofins e Ips/Pasep, conforme art. 4º, da IN SRF nº 475 de 2004. | N | CSLL | N/A | 439702 | Mensal |
+| 18004 | Pagamentos efetuados às cooperativas, em relação aos atos cooperativos, conforme art. 5º, da IN SRF nº 475 de 2004. | N | COFINS | N/A | 440702 | Mensal |
+| 18004 | Pagamentos efetuados às cooperativas, em relação aos atos cooperativos, conforme art. 5º, da IN SRF nº 475 de 2004. | N | PIS/PASEP | N/A | 440902 | Mensal |
+| 18005 | Aquisição de imóvel pertencente a ativo permanente da empresa vendedora, conforme art. 19, II, da IN SRF nº 475 de 2004. | N | CSLL | N/A | 439702 | Mensal |
+| 18006 | Pagamentos efetuados às sociedades cooperativas, pelo fornecimento de bens ou serviços, conforme art. 24, II, da IN SRF nº 475 de 2004. | N | COFINS | N/A | 440702 | Mensal |
+| 18006 | Pagamentos efetuados às sociedades cooperativas, pelo fornecimento de bens ou serviços, conforme art. 24, II, da IN SRF nº 475 de 2004. | N | PIS/PASEP | N/A | 440902 | Mensal |
+| 18008 | Pagamentos efetuados às cooperativas de trabalho, pela prestação de serviços pessoais prestados pelos cooperados, nos termos do art. 26, da IN SRF nº 475 de 2004. | N | CSLL | N/A | 439702 | Mensal |
+| 18008 | Pagamentos efetuados às cooperativas de trabalho, pela prestação de serviços pessoais prestados pelos cooperados, nos termos do art. 26, da IN SRF nº 475 de 2004. | N | COFINS | N/A | 440702 | Mensal |
+| 18008 | Pagamentos efetuados às cooperativas de trabalho, pela prestação de serviços pessoais prestados pelos cooperados, nos termos do art. 26, da IN SRF nº 475 de 2004. | N | PIS/PASEP | N/A | 440902 | Mensal |
+| 18008 | Pagamentos efetuados às cooperativas de trabalho, pela prestação de serviços pessoais prestados pelos | N | Agregado | N/A | 408502 | Mensal |
 
 184
 
-EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1 cooperados, nos termos do art. 26, da IN SRF nº 475 de 2004. 20001
-
-Rendimento de Serviços de propaganda e publicidade
-
-IRPJ
-
-N/A
-
-20002
-
-Importâncias a título de comissões e corretagens relativas a colocação ou negociação de títulos de renda fixa
-
-IRPJ
-
-N/A
-
-20003
-
-Importâncias a título de comissões e corretagens relativas a operações realizadas em Bolsas de Valores e em Bolsas de Mercadorias
-
-IRPJ
-
-N/A
-
-20004
-
-Importâncias a título de comissões e corretagens relativas a distribuição de emissão de valores mobiliários, quando a pessoa jurídica atuar como agente da companhia emissora
-
-IRPJ
-
-N/A
-
-20005
-
-Importâncias a título de comissões e corretagens relativas a operações de câmbio
-
-IRPJ
-
-N/A
-
-20006
-
-Importâncias a título de comissões e corretagens relativas a vendas de passagens, excursões ou viagens
-
-IRPJ
-
-N/A
-
-20007
-
-Importâncias a título de comissões e corretagens relativas a administração de cartões de crédito
-
-IRPJ
-
-N/A
-
-20008
-
-Importâncias a título de comissões e corretagens relativas a prestação de serviços de distribuição de refeições pelo sistema de refeições-convênio
-
-IRPJ
-
-N/A
-
-20009
-
-Importâncias a título de comissões e corretagens relativas a prestação de serviço de administração de convênios
-
-IRPJ
-
-N/A
-
-Evento R-4040 Cód. da natureza Descrição da natureza de rendimento do rendimento
-
-Código de receita
-
-Período de apuração
-
-12052
-
-Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil
-
-570602
-
-Decendial
-
-19001
-
-Pagamento de remuneração indireta a beneficiário não identificado
-
-206301
-
-Diário
-
-19009
-
-Pagamento a beneficiário não identificado
-
-521701
-
-Diário
-
-Código de receita
-
-Período de apuração
-
-Evento R-4080 Cód. da natureza Descrição da natureza de rendimento do rendimento 20001
-
-Rendimento de Serviços de propaganda e publicidade
-
-804506
-
-Mensal
-
-20002
-
-Importâncias a título de comissões e corretagens relativas a colocação ou negociação de títulos de renda fixa
-
-804506
-
-Mensal
-
-20003
-
-Importâncias a título de comissões e corretagens relativas a operações realizadas em Bolsas de Valores e em Bolsas de Mercadorias
-
-804506
-
-Mensal
+EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
+
+|  | cooperados, nos termos do art. 26, da IN SRF nº 475 de 2004. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 20001 | Rendimento de Serviços de propaganda e publicidade | N | IRPJ | N/A |  |  |
+| 20002 | Importâncias a título de comissões e corretagens relativas a colocação ou negociação de títulos de renda fixa | N | IRPJ | N/A |  |  |
+| 20003 | Importâncias a título de comissões e corretagens relativas a operações realizadas em Bolsas de Valores e em Bolsas de Mercadorias | N | IRPJ | N/A |  |  |
+| 20004 | Importâncias a título de comissões e corretagens relativas a distribuição de emissão de valores mobiliários, quando a pessoa jurídica atuar como agente da companhia emissora | N | IRPJ | N/A |  |  |
+| 20005 | Importâncias a título de comissões e corretagens relativas a operações de câmbio | N | IRPJ | N/A |  |  |
+| 20006 | Importâncias a título de comissões e corretagens relativas a vendas de passagens, excursões ou viagens | N | IRPJ | N/A |  |  |
+| 20007 | Importâncias a título de comissões e corretagens relativas a administração de cartões de crédito | N | IRPJ | N/A |  |  |
+| 20008 | Importâncias a título de comissões e corretagens relativas a prestação de serviços de distribuição de refeições pelo sistema de refeições-convênio | N | IRPJ | N/A |  |  |
+| 20009 | Importâncias a título de comissões e corretagens relativas a prestação de serviço de administração de convênios | N | IRPJ | N/A |  |  |
+
+| Evento R-4040 |  |  |  |
+| --- | --- | --- | --- |
+| Cód. da natureza |  | Código de | Período de |
+|  | Descrição da natureza de rendimento |  |  |
+| do rendimento |  | receita | apuração |
+| 12052 | Juros sobre o Capital Próprio cujos beneficiários não estejam identificados no momento do registro contábil | 570602 | Decendial |
+| 19001 | Pagamento de remuneração indireta a beneficiário não identificado | 206301 | Diário |
+| 19009 | Pagamento a beneficiário não identificado | 521701 | Diário |
+
+| Evento R-4080 |  |  |  |
+| --- | --- | --- | --- |
+| Cód. da natureza |  | Código de | Período de |
+|  | Descrição da natureza de rendimento |  |  |
+| do rendimento |  | receita | apuração |
+| 20001 | Rendimento de Serviços de propaganda e publicidade | 804506 | Mensal |
+| 20002 | Importâncias a título de comissões e corretagens relativas a colocação ou negociação de títulos de renda fixa | 804506 | Mensal |
+| 20003 | Importâncias a título de comissões e corretagens relativas a operações realizadas em Bolsas de Valores e em Bolsas de Mercadorias | 804506 | Mensal |
 
 185
 
 EFD-Reinf - Manual de orientação do usuário - versão 2.1.2.1
 
-20004
-
-Importâncias a título de comissões e corretagens relativas a distribuição de emissão de valores mobiliários, quando a pessoa jurídica atuar como agente da companhia emissora
-
-804506
-
-Mensal
-
-20005
-
-Importâncias a título de comissões e corretagens relativas a operações de câmbio
-
-804506
-
-Mensal
-
-20006
-
-Importâncias a título de comissões e corretagens relativas a vendas de passagens, excursões ou viagens
-
-804506
-
-Mensal
-
-20007
-
-Importâncias a título de comissões e corretagens relativas a administração de cartões de crédito
-
-804506
-
-Mensal
-
-20008
-
-Importâncias a título de comissões e corretagens relativas a prestação de serviços de distribuição de refeições pelo sistema de refeições-convênio
-
-804506
-
-Mensal
-
-20009
-
-Importâncias a título de comissões e corretagens relativas a prestação de serviço de administração de convênios
-
-804506
-
-Mensal
+| 20004 | Importâncias a título de comissões e corretagens relativas a distribuição de emissão de valores mobiliários, quando a pessoa jurídica atuar como agente da companhia emissora | 804506 | Mensal |
+| --- | --- | --- | --- |
+| 20005 | Importâncias a título de comissões e corretagens relativas a operações de câmbio | 804506 | Mensal |
+| 20006 | Importâncias a título de comissões e corretagens relativas a vendas de passagens, excursões ou viagens | 804506 | Mensal |
+| 20007 | Importâncias a título de comissões e corretagens relativas a administração de cartões de crédito | 804506 | Mensal |
+| 20008 | Importâncias a título de comissões e corretagens relativas a prestação de serviços de distribuição de refeições pelo sistema de refeições-convênio | 804506 | Mensal |
+| 20009 | Importâncias a título de comissões e corretagens relativas a prestação de serviço de administração de convênios | 804506 | Mensal |
 
 186

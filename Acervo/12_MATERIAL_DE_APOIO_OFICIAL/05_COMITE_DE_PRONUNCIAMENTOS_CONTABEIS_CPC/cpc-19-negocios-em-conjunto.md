@@ -22,61 +22,33 @@ palavras_chave:
 
 # CPC 19 - Negócios em Conjunto
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 19 (R2) Negócios em Conjunto Correlação às Normas Internacionais de Contabilidade – IFRS 11 (IASB - BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 19 (R2)
+
+Negócios em Conjunto
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 11 (IASB - BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-OBJETIVO
-
-1–2
-
-ALCANCE
-
-NEGÓCIOS EM CONJUNTO
-
-4 – 19
-
-Controle Conjunto
-
-7 – 13
-
-Tipos de negócios em conjunto
-
-14 – 19
-
-DEMONSTRAÇÕES CONTÁBEIS NEGÓCIO EM CONJUNTO
-
-DE
-
-PARTES
-
-INTEGRANTES
-
-DE
-
-20 – 25
-
-Operações em conjunto
-
-20 – 23
-
-Empreendimentos controlados em conjunto
-
-24 – 25
-
-DEMONSTRAÇÕES SEPARADAS
-
-26 – 27
-
-DEMONSTRAÇÕES CONTÁBEIS INDIVIDUAIS
-
-27A
-
-APÊNDICES A Definição de termos B Guia de aplicação C Disposições transitórias EXEMPLOS ILUSTRATIVOS
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 2 |
+| ALCANCE | 3 |
+| NEGÓCIOS EM CONJUNTO | 4 – 19 |
+| Controle Conjunto | 7 – 13 |
+| Tipos de negócios em conjunto | 14 – 19 |
+| DEMONSTRAÇÕES CONTÁBEIS DE PARTES INTEGRANTES DE NEGÓCIO EM CONJUNTO | 20 – 25 |
+| Operações em conjunto | 20 – 23 |
+| Empreendimentos controlados em conjunto | 24 – 25 |
+| DEMONSTRAÇÕES SEPARADAS | 26 – 27 |
+| DEMONSTRAÇÕES CONTÁBEIS INDIVIDUAIS | 27A |
+| APÊNDICES |  |
+| A Definição de termos |  |
+| B Guia de aplicação |  |
+| C Disposições transitórias |  |
+| EXEMPLOS ILUSTRATIVOS |  |
 
 Objetivo
 
@@ -250,6 +222,19 @@ CPC_19(R2)_Rev_13
 
 B9. O requisito de consentimento unânime significa que qualquer parte com controle conjunto do acordo pode impedir qualquer das outras partes ou grupo de partes de tomar decisões unilaterais (sobre as atividades relevantes) sem o seu consentimento. Se o requisito de consentimento unânime se referir somente a decisões que dão, a uma parte, direitos de proteção1 e não a decisões sobre as atividades relevantes do negócio, essa parte não é uma parte com controle conjunto do negócio. B10. Um acordo contratual pode incluir cláusulas sobre solução de litígios, como, por exemplo, arbitragem. Essas disposições podem permitir que decisões sejam tomadas na ausência de consentimento unânime entre as partes que têm controle comum. A existência dessas disposições não impede que o negócio seja controlado em conjunto e, consequentemente, seja um negócio em conjunto. Avaliação conjunto
 
+<!-- figura 0c4e4090534d -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Fluxo: Avaliação de controle conjunto (CPC 19)
+>
+> 1. O acordo contratual dá a todas as partes, ou a um grupo de partes, controle do negócio coletivamente?
+>    - Não → **Fora do alcance do Pronunciamento Técnico CPC 19**. (fim)
+>    - Sim → passo 2.
+> 2. As decisões sobre as atividades relevantes exigem o consentimento unânime de todas as partes, ou de um grupo de partes, que coletivamente controlam o negócio?
+>    - Não → **Fora do alcance do Pronunciamento Técnico CPC 19**. (fim)
+>    - Sim → **O negócio é controlado em conjunto: o negócio é um negócio em conjunto**. (fim)
+
 de
 
 controle
@@ -280,6 +265,22 @@ CPC_19(R2)_Rev_13
 
 B18. Em outros casos, as partes do negócio em conjunto podem concordar, por exemplo, em compartilhar e operar um ativo em conjunto. Nesse caso, o acordo contratual estabelece os direitos das partes sobre o ativo operado em conjunto e como a produção ou a receita do ativo e os custos operacionais são compartilhados entre as partes. Cada operador em conjunto deve contabilizar sua parcela do ativo em conjunto e sua parcela acordada de quaisquer passivos e deve reconhecer sua parcela da produção, receitas e despesas em conformidade com o acordo contratual. Negócios em conjunto estruturados por meio de veículo separado B19. O negócio em conjunto segundo o qual os ativos e os passivos relativos ao negócio são mantidos em veículo separado pode ser empreendimento controlado em conjunto (joint venture) ou operação em conjunto (joint operation). B20. A condição de operador em conjunto ou de empreendedor em conjunto de parte integrante do negócio depende de seus direitos sobre os ativos e as obrigações pelos passivos relacionados ao negócio que são mantidos no veículo separado. B21. Conforme indicado no item B15, quando as partes integrantes do negócio tiverem estruturado o negócio em conjunto em veículo separado, as partes precisam avaliar se a forma legal do veículo separado, os termos do acordo contratual e, quando relevante, quaisquer outros fatos e circunstâncias lhes dão: (a) direitos sobre os ativos e as obrigações pelos passivos relacionados ao negócio (ou seja, o negócio é operação em conjunto (joint operation); ou (b) direitos sobre os ativos líquidos do negócio (ou seja, o negócio é empreendimento controlado em conjunto (joint venture). Classificação de negócio em conjunto: avaliação dos direitos e obrigações das partes decorrentes do negócio Estrutura do negócio em conjunto
 
+<!-- figura fcb5c654720f -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Fluxo: Classificação de negócio em conjunto: avaliação dos direitos e obrigações das partes decorrentes do negócio (NBC TG 19)
+>
+> - Estrutura do negócio em conjunto
+>   - → Não estruturado por meio de veículo separado
+>     - → **Operação em conjunto (*joint operation*)** (direto, sem outra avaliação)
+>   - → Estruturado por meio de veículo separado
+>     - → A entidade deve considerar: (i) a forma legal do veículo separado; (ii) os termos do acordo contratual; e (iii) quando relevante, outros fatos e circunstâncias. Conforme essa avaliação, segue para um destes:
+>       - → **Operação em conjunto (*joint operation*)**
+>       - → **Empreendimento controlado em conjunto (*joint venture*)**
+>
+> Sem veículo separado, o único resultado é operação em conjunto; o empreendimento controlado em conjunto só aparece no ramo com veículo separado.
+
 Não estruturado por meio de veículo separado
 
 Estruturado por meio de veículo separado
@@ -302,31 +303,30 @@ CPC_19(R2)_Rev_13
 
 Nesse caso, a avaliação dos direitos e obrigações conferidos às partes pela forma legal do veículo separado indica que as partes têm direitos sobre os ativos líquidos do negócio. Contudo, as partes modificam as características da sociedade, por meio de seu negócio contratual, de modo que cada uma tenha participação sobre os ativos da entidade com personalidade jurídica e cada uma seja responsável pelos passivos da entidade com personalidade jurídica na proporção determinada. Essas modificações contratuais às características da sociedade podem fazer com que um negócio seja uma operação em conjunto (joint operation). B27. A tabela a seguir compara termos comuns em negócios contratuais de partes de operação em conjunto (joint operation) e termos comuns em negócios contratuais de partes de empreendimento controlado em conjunto (joint venture). Os exemplos de termos contratuais fornecidos na tabela abaixo não são exaustivos.
 
-Termos do negócio contratual
+| Avaliação dos termos do negócio contratual |  |  |
+| --- | --- | --- |
+|  | Operação em conjunto (joint operation) | Empreendimento controlado em conjunto (joint venture) |
+| Termos do negócio contratual | O negócio contratual dá às partes do negócio em conjunto direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio. | O negócio contratual dá às partes do negócio em conjunto direitos sobre os ativos líquidos do negócio (ou seja, é o veículo separado, e não as partes, que tem direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio). |
+| Direitos sobre os ativos | O negócio contratual estabelece que as partes do negócio em conjunto compartilham todos os interesses (por exemplo, direitos, titularidade ou propriedade) sobre os ativos relacionados ao negócio na proporção especificada (por exemplo, proporcionalmente à participação das partes no negócio ou proporcionalmente à atividade realizada por meio do negócio, que seja diretamente atribuída às partes). | O negócio contratual estabelece que os ativos incorporados ao negócio ou posteriormente adquiridos pelo negócio em conjunto são os ativos do negócio. As partes não têm qualquer interesse (ou seja, não têm qualquer direito, titularidade ou propriedade) sobre os ativos do negócio. |
+| Obrigações por passivos | O negócio contratual estabelece que as partes do negócio em conjunto compartilham todos os passivos, obrigações, custos e despesas na proporção especificada (por exemplo, proporcionalmente à participação das partes no negócio ou proporcionalmente à atividade realizada por meio do negócio, que seja diretamente atribuída às partes). | O negócio contratual estabelece que o negócio em conjunto é responsável pelas dívidas e obrigações do negócio. |
+|  |  | O negócio estabelece que as partes do negócio em conjunto são responsáveis pelo negócio somente na medida de seus respectivos investimentos no negócio ou de suas respectivas obrigações de aportar qualquer capital não integralizado ou adicional ao negócio, ou ambos. |
 
-Direitos sobre os ativos
+CPC_19(R2)_Rev_13
 
-Avaliação dos termos do negócio contratual Operação em conjunto Empreendimento controlado em (joint operation) conjunto (joint venture) O negócio contratual dá às partes do O negócio contratual dá às partes do negócio em conjunto direitos sobre negócio em conjunto direitos sobre os os ativos e obrigações pelos ativos líquidos do negócio (ou seja, é o passivos relacionados ao negócio. veículo separado, e não as partes, que tem direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio). O negócio contratual estabelece que as partes do negócio em conjunto compartilham todos os interesses (por exemplo, direitos, titularidade ou propriedade) sobre os ativos relacionados ao negócio na proporção especificada (por exemplo, proporcionalmente à participação das partes no negócio ou proporcionalmente à atividade realizada por meio do negócio, que seja diretamente atribuída às partes).
+|  | O negócio contratual estabelece que as partes do negócio em conjunto são responsáveis por quaisquer pretensões de terceiros. | O negócio contratual declara que os credores do negócio em conjunto não têm direitos de regresso contra qualquer parte em relação a dívidas ou obrigações do negócio. |
+| --- | --- | --- |
+| Receitas, despesas, lucros e prejuízos | O negócio contratual estabelece a alocação de receitas e despesas com base no desempenho relativo de cada parte do negócio em conjunto. Por exemplo, o negócio contratual pode estabelecer que receitas e despesas sejam alocadas com base na capacidade que cada parte utiliza na fábrica operada em conjunto, que pode diferir de seu interesse no negócio em conjunto. Em outros casos, as partes podem ter concordado compartilhar os lucros e prejuízos relacionados ao negócio com base na proporção especificada, como por exemplo, o interesse das partes no negócio. Isso não impediria que o negócio fosse uma operação conjunta se as partes tivessem direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio. | O negócio contratual estabelece a parcela de cada parte sobre os lucros e prejuízos relacionados às atividades do negócio. |
+| Garantias | Exige-se com frequência que as partes de negócios em conjunto prestem garantias a terceiros que, por exemplo, recebem um serviço do negócio em conjunto ou fornecem financiamento a ele. A prestação dessas garantias ou o compromisso das partes de fornecê-las não determina por si só que o negócio em conjunto é uma operação em conjunto (joint operation). A característica que determina se o negócio em conjunto é uma operação em conjunto (joint operation) ou um empreendimento controlado em conjunto (joint venture) é se as partes têm obrigações pelos passivos relacionados ao negócio (para alguns dos quais as partes podem ou não ter prestado garantia). |  |
 
-O negócio contratual estabelece que os ativos incorporados ao negócio ou posteriormente adquiridos pelo negócio em conjunto são os ativos do negócio. As partes não têm qualquer interesse (ou seja, não têm qualquer direito, titularidade ou propriedade) sobre os ativos do negócio.
+B28. Quando o negócio contratual especifica que as partes têm direitos sobre os ativos e obrigações
 
-Obrigações por O negócio contratual estabelece que passivos as partes do negócio em conjunto compartilham todos os passivos, obrigações, custos e despesas na proporção especificada (por exemplo, proporcionalmente à participação das partes no negócio ou proporcionalmente à atividade realizada por meio do negócio, que seja diretamente atribuída às partes).
+pelos passivos relacionados ao negócio, elas são partes da operação em conjunto (joint operation) e não precisam considerar outros fatos e circunstâncias (itens B29 a B33) para fins de classificação do negócio em conjunto.
 
-O negócio contratual estabelece que o negócio em conjunto é responsável pelas dívidas e obrigações do negócio. O negócio estabelece que as partes do negócio em conjunto são responsáveis pelo negócio somente na medida de seus respectivos investimentos no negócio ou de suas respectivas obrigações de aportar qualquer capital não integralizado ou adicional ao negócio, ou ambos. CPC_19(R2)_Rev_13
+Avaliação de outros fatos e circunstâncias B29. Quando os termos do negócio contratual não especificam que as partes têm direitos sobre os
 
-O negócio contratual estabelece que as partes do negócio em conjunto são responsáveis por quaisquer pretensões de terceiros.
+ativos e obrigações pelos passivos relacionados ao negócio, as partes devem considerar outros fatos e circunstâncias para avaliar se o negócio é uma operação em conjunto (joint operation) ou um empreendimento controlado em conjunto (joint venture).
 
-O negócio contratual declara que os credores do negócio em conjunto não têm direitos de regresso contra qualquer parte em relação a dívidas ou obrigações do negócio.
-
-Receitas, O negócio contratual estabelece a despesas, lucros alocação de receitas e despesas com e prejuízos base no desempenho relativo de cada parte do negócio em conjunto. Por exemplo, o negócio contratual pode estabelecer que receitas e despesas sejam alocadas com base na capacidade que cada parte utiliza na fábrica operada em conjunto, que pode diferir de seu interesse no negócio em conjunto. Em outros casos, as partes podem ter concordado compartilhar os lucros e prejuízos relacionados ao negócio com base na proporção especificada, como por exemplo, o interesse das partes no negócio. Isso não impediria que o negócio fosse uma operação conjunta se as partes tivessem direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio.
-
-O negócio contratual estabelece a parcela de cada parte sobre os lucros e prejuízos relacionados às atividades do negócio.
-
-Garantias
-
-Exige-se com frequência que as partes de negócios em conjunto prestem garantias a terceiros que, por exemplo, recebem um serviço do negócio em conjunto ou fornecem financiamento a ele. A prestação dessas garantias ou o compromisso das partes de fornecê-las não determina por si só que o negócio em conjunto é uma operação em conjunto (joint operation). A característica que determina se o negócio em conjunto é uma operação em conjunto (joint operation) ou um empreendimento controlado em conjunto (joint venture) é se as partes têm obrigações pelos passivos relacionados ao negócio (para alguns dos quais as partes podem ou não ter prestado garantia).
-
-B28. Quando o negócio contratual especifica que as partes têm direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio, elas são partes da operação em conjunto (joint operation) e não precisam considerar outros fatos e circunstâncias (itens B29 a B33) para fins de classificação do negócio em conjunto. Avaliação de outros fatos e circunstâncias B29. Quando os termos do negócio contratual não especificam que as partes têm direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio, as partes devem considerar outros fatos e circunstâncias para avaliar se o negócio é uma operação em conjunto (joint operation) ou um empreendimento controlado em conjunto (joint venture). CPC_19(R2)_Rev_13
+CPC_19(R2)_Rev_13
 
 B30. Um negócio em conjunto pode ser estruturado em veículo separado cuja forma legal confira separação entre as partes e o veículo separado. Os termos contratuais convencionados entre as partes podem não especificar os direitos das partes sobre os ativos e suas obrigações pelos passivos; não obstante, a consideração de outros fatos e circunstâncias pode levar que esse negócio seja classificado como operação em conjunto (joint operation). Esse é o caso quando outros fatos e circunstâncias derem às partes direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio em conjunto. B31. Quando as atividades do negócio forem destinadas basicamente ao fornecimento de produção para as partes, isso indica que as partes têm direitos sobre substancialmente a totalidade dos benefícios econômicos dos ativos do negócio. As partes desses negócios frequentemente asseguram seu acesso à produção decorrente do negócio ao impedir que o negócio venda a produção a terceiros. B32. O efeito prático do negócio com essa estrutura e propósito é que os passivos incorridos pelo negócio são, em essência, satisfeitos pelos fluxos de caixa recebidos das partes por meio da compra da produção do negócio por elas. Quando as partes são substancialmente a única fonte de fluxos de caixa que contribui para a continuidade das operações do negócio, isso indica que as partes têm obrigação pelos passivos relacionados ao negócio. Exemplo de aplicação Exemplo 5 Suponha-se que duas partes estruturam um negócio em conjunto em entidade com personalidade jurídica (entidade C), na qual cada parte tem participação societária de 50%. O objetivo do negócio é a fabricação de materiais de que as partes necessitam para seus próprios processos de fabricação individuais. O negócio assegura que as partes operem a instalação que produz os materiais de negócio com as especificações de quantidade e qualidade das partes. A forma legal da entidade C (entidade com personalidade jurídica), por meio da qual as atividades são conduzidas inicialmente, indica que os ativos e passivos mantidos na entidade C são os ativos e passivos da entidade C. O negócio contratual entre as partes não especifica que as partes têm direitos sobre os ativos ou obrigações pelos passivos da entidade C. Consequentemente, a forma legal da entidade C e os termos do negócio contratual indicam que o negócio é um empreendimento controlado em conjunto (joint venture). Contudo, as partes consideram também os seguintes aspectos do negócio: •
 
@@ -341,6 +341,26 @@ A obrigação das partes de adquirir toda a produção da entidade C reflete a d
 O fato de que as partes têm direitos sobre substancialmente a totalidade da produção da entidade C significa que as partes estão consumindo – e, portanto, têm direitos sobre – todos os benefícios econômicos dos ativos da entidade C.
 
 Esses fatos e circunstâncias indicam que o negócio é uma operação em conjunto (joint operation). A conclusão sobre a classificação do negócio em conjunto nessas circunstâncias não se alteraria se, em vez de utilizarem elas próprias sua parcela da produção no processo de fabricação subsequente, as partes vendessem sua parcela da produção a terceiros. Se as partes modificassem os termos do negócio contratual de modo que o negócio pudesse vender a produção a terceiros, isso resultaria em que a entidade C assumiria os riscos de demanda, de estocagem e de crédito. Nesse cenário, essa mudança nos fatos e circunstâncias exigiria a reavaliação da classificação do negócio em conjunto. Esses fatos e circunstâncias indicariam que o negócio é um empreendimento controlado em conjunto (joint venture). B33. O fluxograma a seguir reflete a avaliação que deve ser seguida pela entidade para classificar um negócio quando o negócio em conjunto é estruturado por meio de veículo separado: Classificação de negócio em conjunto estruturado por meio de veículo separado
+
+<!-- figura 918595f27b38 -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Fluxo: Classificação de negócio em conjunto estruturado por meio de veículo separado (CPC 19)
+>
+> Três perguntas em sequência. Cada uma está ligada, à esquerda, a uma caixa com o critério avaliado.
+>
+> 1. **Forma legal do veículo separado:** "A forma legal do veículo separado dá às partes direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio?"
+>    - Sim → **Operação em conjunto (*joint operation*)**.
+>    - Não → passo 2.
+> 2. **Termos do acordo contratual:** "Os termos do acordo contratual especificam que as partes têm direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio?"
+>    - Sim → **Operação em conjunto (*joint operation*)**.
+>    - Não → passo 3.
+> 3. **Outros fatos e circunstâncias:** "As partes estruturaram o negócio de modo que: (a) suas atividades destinem-se basicamente a fornecer às partes a produção (ou seja, as partes têm direitos sobre substancialmente a totalidade dos benefícios econômicos dos ativos mantidos no veículo separado); e (b) ele depende das partes de forma contínua para a liquidação dos passivos relacionados à atividade conduzida por meio do negócio?"
+>    - Sim → **Operação em conjunto (*joint operation*)**.
+>    - Não → **Empreendimento controlado em conjunto (*joint venture*)**.
+>
+> O fluxograma começa no fim de uma página do original e termina no alto da seguinte, onde está a última caixa (Empreendimento controlado em conjunto).
 
 Forma legal do veículo separado
 
@@ -402,31 +422,33 @@ CPC_19(R2)_Rev_13
 
 conjunto como investimento pelo custo ou em conformidade com o Pronunciamento Técnico CPC 38 deve: (a) desreconhecer o investimento e reconhecer os ativos e passivos relacionados à sua participação na operação em conjunto pelos valores determinados conforme os itens C7 a C9; (b) fornecer uma conciliação entre o investimento desreconhecido contabilmente e os ativos e passivos reconhecidos (consolidados proporcionalmente), juntamente com qualquer diferença remanescente ajustada nos lucros ou prejuízos acumulados, no início do período mais antigo apresentado. (b) fornecer uma conciliação entre o investimento desreconhecido contabilmente e os ativos e passivos reconhecidos, juntamente com qualquer diferença restante ajustada nos lucros acumulados, no início do período imediatamente precedente. (Alterada pela Revisão CPC 03) Referências ao “período imediatamente precedente” C12A. Não obstante as referências ao “período imediatamente precedente” nos itens C2 a C12,a entidade também pode apresentar informações comparativas ajustadas para quaisquer períodos anteriores apresentados, mas não é obrigada a fazê-lo. Se a entidade efetivamente apresentar informações comparativas ajustadas para quaisquer períodos anteriores, todas as referências ao “período imediatamente precedente” nos itens C2 a C12 devem ser lidas como o “período comparativo ajustado mais antigo apresentado”. (Incluído pela Revisão CPC 03) C12B. Se a entidade apresentar informações comparativas não ajustadas para quaisquer períodos anteriores, ela deve identificar claramente as informações que não foram ajustadas e declarar que elas foram elaboradas em base diferente e explicar essa base. (Incluído pela Revisão CPC 03) C13. A exceção de reconhecimento inicial dos itens 15 e 24 do Pronunciamento Técnico CPC 32 não se aplica quando a entidade reconhece ativos e passivos relacionados à sua participação em operação em conjunto em suas demonstrações contábeis separadas como resultado da aplicação dos requisitos de transição para operações em conjunto referidos no item C12. C14. (Eliminado). Contabilização de aquisição de participação em operação conjunta C14A. Na aplicação das alterações introduzidas pelos itens 21A e B33A a B33D, a entidade deve aplicar essas alterações prospectivamente para aquisições de participação em operação conjunta em que as atividades das operações conjuntas constituem negócio, conforme definido no Pronunciamento Técnico CPC 15, para as aquisições ocorridas a partir do início do primeiro período em que se apliquem essas alterações. Consequentemente, os valores reconhecidos para aquisições de participação em operação conjunta que ocorreram em períodos anteriores não devem ser ajustados. (Incluído pela Revisão CPC 08) C15 Este Pronunciamento substitui o Pronunciamento Técnico CPC 19 (R1) – Investimento em Empreendimento Controlado em Conjunto (Joint Venture), aprovado pelo Comitê de Pronunciamentos Contábeis em 03 de junho de 2011 e revoga a Interpretação em anexo àquele Pronunciamento, baseada na SIC 13 do IASB, “Empreendimento controlado em conjunto – Contribuições não monetárias de investidor”. CPC_19(R2)_Rev_13
 
-EXEMPLOS ILUSTRATIVOS 1. SERVIÇOS DE CONSTRUÇÃO
+EXEMPLOS ILUSTRATIVOS
 
-IE2
+| 1. SERVIÇOS DE CONSTRUÇÃO | IE2 |
+| --- | --- |
+| 2. SHOPPING CENTER OPERADO EM CONJUNTO | IE9 |
+| 3. PRODUÇÃO E DISTRIBUIÇÃO EM CONJUNTO DE PRODUTO | IE14 |
+| 4. BANCO OPERADO EM CONJUNTO | IE29 |
+| 5. ATIVIDADES DE EXPLORAÇÃO, DESENVOLVIMENTO E PRODUÇÃO DE ÓLEO E GÁS | IE34 |
+| 6. ACORDOS CONTRATUAIS COM GÁS NATURAL LIQUEFEITO | IE44 |
 
-2. SHOPPING CENTER OPERADO EM CONJUNTO
+Estes exemplos acompanham, mas não são parte integrante do Pronunciamento Técnico. Eles ilustram aspectos do Pronunciamento Técnico CPC 19, porém não têm a intenção de fornecer orientação interpretativa. IE1. Estes exemplos retratam situações hipotéticas ilustrando julgamentos que podem ser
 
-IE9
+exercidos quando da aplicação do Pronunciamento Técnico CPC 19 em situações diversas. Muito embora alguns aspectos dos exemplos possam estar presentes em situações atuais observadas, todos os fatos e circunstâncias relevantes da situação em particular precisam ser avaliados quando da aplicação do Pronunciamento Técnico CPC 19.
 
-3. PRODUÇÃO E DISTRIBUIÇÃO EM CONJUNTO DE PRODUTO
+Exemplo 1 – Serviços de construção IE2. Sejam A e B partes integrantes de negócio em conjunto – duas companhias separadas – cujos
 
-IE14
+negócios estão voltados ao fornecimento de variados tipos de serviços de construção para a iniciativa privada e para a área pública. Ambas as companhias definem um acordo contratual por meio do qual trabalharão em conjunto para a execução de contrato firmado com um ente estatal, cujo propósito é projetar e construir uma rodovia entre duas cidades. O acordo contratual determina a participação compartilhada de A e B e estabelece o controle conjunto do negócio, cujo objeto é a entrega da rodovia. IE3. As partes constituem um veículo separado (entidade Z) por meio do qual o negócio em
 
-4. BANCO OPERADO EM CONJUNTO
+conjunto será executado. A entidade Z, atendendo os interesses de A e B, ingressa no contrato com o ente estatal. Adicionalmente, os ativos e passivos relacionados ao negócio em conjunto são mantidos pela entidade Z. A principal característica da forma legal da entidade Z é que as partes integrantes do negócio em conjunto, e não a entidade Z, possuem direitos sobre os ativos e obrigações pelos passivos da entidade Z. IE4. O acordo contratual entre A e B adicionalmente estabelece que:
 
-IE29
+(a) os direitos sobre todos os ativos necessários à execução das atividades previstas no
 
-5. ATIVIDADES DE EXPLORAÇÃO, DESENVOLVIMENTO E PRODUÇÃO DE ÓLEO E GÁS
+negócio em conjunto são compartilhados entre as partes integrantes com base na participação que cada qual possui, conforme acordo contratual;
 
-IE34
+(b) as partes integrantes possuem responsabilidades diversas e compartilhadas, por todas as
 
-6. ACORDOS CONTRATUAIS COM GÁS NATURAL LIQUEFEITO
-
-IE44
-
-Estes exemplos acompanham, mas não são parte integrante do Pronunciamento Técnico. Eles ilustram aspectos do Pronunciamento Técnico CPC 19, porém não têm a intenção de fornecer orientação interpretativa. IE1. Estes exemplos retratam situações hipotéticas ilustrando julgamentos que podem ser exercidos quando da aplicação do Pronunciamento Técnico CPC 19 em situações diversas. Muito embora alguns aspectos dos exemplos possam estar presentes em situações atuais observadas, todos os fatos e circunstâncias relevantes da situação em particular precisam ser avaliados quando da aplicação do Pronunciamento Técnico CPC 19. Exemplo 1 – Serviços de construção IE2. Sejam A e B partes integrantes de negócio em conjunto – duas companhias separadas – cujos negócios estão voltados ao fornecimento de variados tipos de serviços de construção para a iniciativa privada e para a área pública. Ambas as companhias definem um acordo contratual por meio do qual trabalharão em conjunto para a execução de contrato firmado com um ente estatal, cujo propósito é projetar e construir uma rodovia entre duas cidades. O acordo contratual determina a participação compartilhada de A e B e estabelece o controle conjunto do negócio, cujo objeto é a entrega da rodovia. IE3. As partes constituem um veículo separado (entidade Z) por meio do qual o negócio em conjunto será executado. A entidade Z, atendendo os interesses de A e B, ingressa no contrato com o ente estatal. Adicionalmente, os ativos e passivos relacionados ao negócio em conjunto são mantidos pela entidade Z. A principal característica da forma legal da entidade Z é que as partes integrantes do negócio em conjunto, e não a entidade Z, possuem direitos sobre os ativos e obrigações pelos passivos da entidade Z. IE4. O acordo contratual entre A e B adicionalmente estabelece que: (a) os direitos sobre todos os ativos necessários à execução das atividades previstas no negócio em conjunto são compartilhados entre as partes integrantes com base na participação que cada qual possui, conforme acordo contratual; (b) as partes integrantes possuem responsabilidades diversas e compartilhadas, por todas as CPC_19(R2)_Rev_13
+CPC_19(R2)_Rev_13
 
 obrigações operacionais e financeiras relacionadas às atividades previstas no negócio em conjunto, com base na participação que cada qual possui, conforme acordo contratual; (c) o resultado resultante das atividades previstas no negócio em conjunto são compartilhados entre A e B com base na participação que cada qual possui, conforme acordo contratual. IE5. Para os propósitos de coordenação e supervisão das atividades, A e B indicam o operador (operator), que será empregado de uma das partes. Após um período especificado, o papel desempenhado pelo operador indicado será transferido para um empregado da outra parte. A e B concordam que as atividades devem ser executadas pelos empregados do operador na base “sem ganho ou perda” (no gain or loss basis). IE6. De acordo com os termos especificados no contrato firmado com o governo, a entidade Z emite as faturas pelos serviços de construção prestados ao ente estatal, em nome das partes integrantes do negócio em conjunto. Análise IE7. O acordo contratual é executado por meio de veículo separado cuja forma legal não confere a sua dissociação das partes integrantes do negócio em conjunto (ou seja, os ativos e passivos mantidos na entidade Z são ativos e passivos das partes integrantes do negócio em conjunto). Tal fato é reforçado pelos termos acordados entre as partes integrantes no acordo contratual firmado, os quais estabelecem que A e B têm direitos sobre os ativos e obrigações pelos passivos, relacionados ao negócio em conjunto que é executado por intermédio da entidade Z. O negócio em conjunto é uma operação em conjunto (joint operation). IE8. A e B, cada qual, devem reconhecer em suas demonstrações contábeis suas respectivas participações sobre os ativos (exemplo, imobilizado, contas a receber) e sobre os passivos resultantes do negócio em conjunto (exemplo, contas a pagar a terceiros) com base na participação de cada parte acordada em contrato. Cada qual deve reconhecer ainda suas respectivas participações sobre as receitas e despesas resultantes dos serviços de construção fornecidos ao ente estatal por intermédio da entidade Z. Exemplo 2 – Shopping center operado em conjunto IE9. Duas companhias do setor imobiliário (partes integrantes) constituem um veículo separado (entidade X) para fins de aquisição e operação de um Shopping Center. O acordo contratual entre as partes estabelece o controle conjunto das atividades que serão conduzidas pela entidade X. A principal característica da forma legal da entidade X consiste no fato de que a própria entidade X, ao invés das partes integrantes do negócio em conjunto, tem direitos sobre os ativos e obrigações pelos passivos relacionados ao negócio em conjunto. Essas atividades incluem a locação de lojas, a administração de seu estacionamento, a manutenção do shopping e de seus equipamentos, como, por exemplo, seus elevadores, e a construção de reputação e desenvolvimento da base de clientes para o shopping como um todo. IE10. Os termos do acordo contratual são de tal forma que: (a) a entidade X tem a propriedade do Shopping Center. O acordo contratual não especifica que as partes integrantes do negócio em conjunto têm direitos sobre o Shopping Center; (b) as partes integrantes do negócio em conjunto não são responsáveis pelos débitos, por CPC_19(R2)_Rev_13
 
@@ -450,27 +472,91 @@ cada parte recebe 50% de participação na entidade C. A principal característi
 
 CPC_19(R2)_Rev_13
 
-IE50. O negócio em conjunto é executado por meio de veículo separado cuja forma legal confere separação entre as partes e o veículo separado. Os termos do acordo contratual celebrado não especificam que as partes têm direitos sobre os ativos ou obrigações pelos passivos da entidade C, muito embora estabeleçam que as partes têm direitos sobre os ativos líquidos da entidade C. A natureza do direito de regresso previsto no acordo de financiamento, durante o desenvolvimento da área de exploração de gás não desenvolvida e a construção do processador de gás liquefeito (LNG ), que em síntese prevê o oferecimento de garantias em separado pelas companhias A e B nessa fase, não impõe por si só que as partes assumam as obrigações pelos passivos da entidade C (ou seja, o empréstimo sindicalizado é uma obrigação de C). As companhias A e B possuem passivos em separado, os quais representam as garantias oferecidas para o caso de a entidade C descumprir suas obrigações com o empréstimo sindicalizado (default de C), durante a fase de desenvolvimento e construção. IE51. Não há fatos ou circunstâncias que indiquem que as partes integrantes tenham direitos a substancialmente todos os benefícios econômicos advindos dos ativos da entidade C ou que as partes integrantes tenham obrigação pelos passivos da entidade C. O negócio em conjunto é um empreendimento controlado em conjunto (joint venture). IE52. As partes devem reconhecer seus direitos sobre os ativos líquidos da entidade C como investimento e devem contabilizá-los adotando o método da equivalência patrimonial. Exemplo 7 – Contabilização de aquisição de participação em operação conjunta em que a atividade é um negócio (Exemplo 7 incluído pela Revisão CPC 08) IE53. As companhias A, B e C têm o controle conjunto da operação conjunta D cuja atividade é um negócio tal como definido no CPC 15. IE54. A companhia E adquire 40% da participação acionária da companhia A na operação conjunta D ao custo de $ 300 e incorre em custos relacionados à aquisição de $ 50. IE55. O acordo contratual entre as partes, como parte da aquisição pela companhia E, estabelece que a participação da companhia E, em diversos ativos e passivos, seja diferente de sua participação na operação conjunta D. A tabela a seguir apresenta a participação da companhia E nos ativos e passivos relacionados com a operação conjunta D, conforme estabelecido no acordo contratual entre as partes:
+IE50. O negócio em conjunto é executado por meio de veículo separado cuja forma legal confere
 
-Ativo imobilizado Ativo intangível (exceto ágio por expectativa de rentabilidade futura (goodwill)) Contas a receber Estoque Obrigações por benefícios de aposentadoria Contas a pagar Passivos contingentes
+separação entre as partes e o veículo separado. Os termos do acordo contratual celebrado não especificam que as partes têm direitos sobre os ativos ou obrigações pelos passivos da entidade C, muito embora estabeleçam que as partes têm direitos sobre os ativos líquidos da entidade C. A natureza do direito de regresso previsto no acordo de financiamento, durante o desenvolvimento da área de exploração de gás não desenvolvida e a construção do processador de gás liquefeito (LNG ), que em síntese prevê o oferecimento de garantias em separado pelas companhias A e B nessa fase, não impõe por si só que as partes assumam as obrigações pelos passivos da entidade C (ou seja, o empréstimo sindicalizado é uma obrigação de C). As companhias A e B possuem passivos em separado, os quais representam as garantias oferecidas para o caso de a entidade C descumprir suas obrigações com o empréstimo sindicalizado (default de C), durante a fase de desenvolvimento e construção. IE51. Não há fatos ou circunstâncias que indiquem que as partes integrantes tenham direitos a
 
-Participação da companhia E nos ativos e passivos relacionados à operação conjunta D 48% 90% 40% 40% 15% 40% 56%
+substancialmente todos os benefícios econômicos advindos dos ativos da entidade C ou que as partes integrantes tenham obrigação pelos passivos da entidade C. O negócio em conjunto é um empreendimento controlado em conjunto (joint venture). IE52. As partes devem reconhecer seus direitos sobre os ativos líquidos da entidade C como
 
-Análise CPC_19(R2)_Rev_13
+investimento e devem contabilizá-los adotando o método da equivalência patrimonial. Exemplo 7 – Contabilização de aquisição de participação em operação conjunta em que a atividade é um negócio (Exemplo 7 incluído pela Revisão CPC 08) IE53. As companhias A, B e C têm o controle conjunto da operação conjunta D cuja atividade é um
 
-IE56. A companhia E reconhece nas suas demonstrações contábeis a sua parte dos ativos e passivos resultantes do acordo contratual (ver item 20). IE57. Aplicam-se os princípios de contabilização de combinação de negócios do Pronunciamento Técnico CPC 15 e de outros pronunciamentos para identificar, reconhecer, mensurar e classificar os ativos adquiridos e os passivos assumidos na aquisição da participação na operação conjunta D. Isto porque a companhia E adquiriu uma participação em operação conjunta em que a atividade é um negócio (ver item 21A). IE58. No entanto, a companhia E não aplica os princípios de contabilização de combinação de negócios do Pronunciamento Técnico CPC 15 e de outros pronunciamentos que conflitem com a orientação deste pronunciamento. Consequentemente, de acordo com o item 20, a companhia E reconhece e mensura, em relação à sua participação na operação conjunta D, apenas a sua parte em cada um dos ativos mantidos e em cada um dos passivos assumidos, como estabelecido no acordo contratual. A companhia E não inclui em seus ativos e passivos as participações das outras partes na operação conjunta D. IE59. O CPC 15 requer que o adquirente mensure os ativos adquiridos e os passivos assumidos identificáveis pelo valor justo na data de aquisição com algumas exceções, por exemplo, ativos fiscais diferidos e passivos fiscais diferidos não são mensurados pelo valor justo, mas são mensurados de acordo com o CPC 32 – Tributos sobre o Lucro. Tal mensuração não conflita com este pronunciamento e, portanto, esses requisitos são aplicáveis. IE60. Consequentemente, a companhia E determina o valor justo ou outra mensuração prevista no CPC 15 de sua participação nos ativos e passivos identificáveis relacionados com a operação conjunta D. A tabela a seguir apresenta o valor justo, ou outra mensuração prevista pelo Pronunciamento Técnico CPC 15, da parte da companhia E nos ativos e passivos identificáveis relacionados com a operação conjunta D:
+negócio tal como definido no CPC 15. IE54. A companhia E adquire 40% da participação acionária da companhia A na operação conjunta
 
-Ativo imobilizado Ativo intangível (exceto ágio por expectativa de rentabilidade futura (goodwill)) Contas a receber Estoque Obrigações por benefícios de aposentadoria Contas a pagar Passivos contingentes Passivo fiscal diferido Ativos líquidos
+D ao custo de $ 300 e incorre em custos relacionados à aquisição de $ 50. IE55. O acordo contratual entre as partes, como parte da aquisição pela companhia E, estabelece
 
-Valor justo, ou outra mensuração prevista pelo CPC 15, da parte da companhia E nos ativos e passivos identificáveis da operação conjunta D $ 138 72 84 70 (12) (48) (52) (24) 228
+que a participação da companhia E, em diversos ativos e passivos, seja diferente de sua participação na operação conjunta D. A tabela a seguir apresenta a participação da companhia E nos ativos e passivos relacionados com a operação conjunta D, conforme estabelecido no acordo contratual entre as partes:
 
-IE61. De acordo com o Pronunciamento Técnico CPC 15, o excesso da contraprestação transferida em relação ao montante atribuído à participação da companhia E nos ativos líquidos CPC_19(R2)_Rev_13
+|  | Participação da companhia E nos ativos e passivos relacionados à operação conjunta D |
+| --- | --- |
+| Ativo imobilizado | 48% |
+| Ativo intangível (exceto ágio por expectativa de rentabilidade futura (goodwill)) | 90% |
+| Contas a receber | 40% |
+| Estoque | 40% |
+| Obrigações por benefícios de aposentadoria | 15% |
+| Contas a pagar | 40% |
+| Passivos contingentes | 56% |
 
-identificáveis deve ser registrado como ágio por expectativa de rentabilidade futura (goodwill): Contraprestação transferida Participação da companhia E nos ativos e passivos identificáveis relativos à sua participação na operação conjunta Ágio por expectativa de rentabilidade futura (goodwill)
+Análise
 
-$ 300 $ 228 $ 72
+CPC_19(R2)_Rev_13
 
-IE62. Os custos relacionados com a aquisição no valor de $ 50 não devem ser considerados como parte da contraprestação transferida na operação conjunta. Esses custos devem ser reconhecidos como despesa no resultado do período em que os custos forem incorridos e os serviços forem recebidos (ver item 53 do CPC 15). Exemplo 8 – Direito de utilização de conhecimento para operação conjunta em que a atividade é um negócio (Exemplo 8 incluído pela Revisão CPC 08) IE63. As companhias A e B são duas companhias cuja atividade é a construção de baterias de alto desempenho para diversas aplicações. IE64. Para desenvolver baterias para veículos elétricos, as companhias montaram um acordo contratual (operação conjunta Z) para trabalhar em conjunto. As companhias A e B têm o controle conjunto da operação conjunta Z. Esse acordo é uma operação conjunta em que a atividade é um negócio conforme definido no CPC 15. IE65. Após vários anos, os operadores em conjunto (companhias A e B) concluíram que é viável o desenvolvimento de bateria para veículos elétricos utilizando material M. No entanto, o processamento de materiais M requer conhecimento especializado e, até agora, o material M só tem sido usado na produção de cosméticos. IE66. A fim de obter acesso ao conhecimento existente no processamento do material M, as companhias A e B acordam com a companhia C para que ela adquira participação na operação conjunta Z das empresas A e B, tornando-se parte do acordo contratual. IE67. As atividades da companhia C até agora eram apenas o desenvolvimento e a produção de cosméticos. Ela tem longo e amplo conhecimento em processamento do material M. IE68. Em troca de sua participação na operação conjunta Z, a companhia C paga em dinheiro para as companhias A e B e concede o direito de usar o seu conhecimento no processamento do material M para fins de operação conjunta Z. Além disso, a companhia C cede alguns de seus empregados com experiência em processamento do material M à operação conjunta Z. No entanto, a companhia C não transfere o controle do conhecimento para as companhias A e B ou a operação conjunta Z porque retém todos os seus direitos. Em particular, a companhia C tem direito a retirar o direito de usar o seu conhecimento no processamento do material M e retirar seus empregados destacados, sem quaisquer restrições ou remuneração para as companhias A e B ou a operação conjunta Z, se cessar a sua participação na operação conjunta Z. IE69. O valor justo do conhecimento da companhia C, na data da aquisição da participação na operação conjunta, é $ 1.000. Imediatamente antes da aquisição, o valor contábil do conhecimento nas demonstrações contábeis da companhia C é $ 300. CPC_19(R2)_Rev_13
+IE56. A companhia E reconhece nas suas demonstrações contábeis a sua parte dos ativos e passivos
+
+resultantes do acordo contratual (ver item 20). IE57. Aplicam-se os princípios de contabilização de combinação de negócios do Pronunciamento
+
+Técnico CPC 15 e de outros pronunciamentos para identificar, reconhecer, mensurar e classificar os ativos adquiridos e os passivos assumidos na aquisição da participação na operação conjunta D. Isto porque a companhia E adquiriu uma participação em operação conjunta em que a atividade é um negócio (ver item 21A). IE58. No entanto, a companhia E não aplica os princípios de contabilização de combinação de
+
+negócios do Pronunciamento Técnico CPC 15 e de outros pronunciamentos que conflitem com a orientação deste pronunciamento. Consequentemente, de acordo com o item 20, a companhia E reconhece e mensura, em relação à sua participação na operação conjunta D, apenas a sua parte em cada um dos ativos mantidos e em cada um dos passivos assumidos, como estabelecido no acordo contratual. A companhia E não inclui em seus ativos e passivos as participações das outras partes na operação conjunta D. IE59. O CPC 15 requer que o adquirente mensure os ativos adquiridos e os passivos assumidos
+
+identificáveis pelo valor justo na data de aquisição com algumas exceções, por exemplo, ativos fiscais diferidos e passivos fiscais diferidos não são mensurados pelo valor justo, mas são mensurados de acordo com o CPC 32 – Tributos sobre o Lucro. Tal mensuração não conflita com este pronunciamento e, portanto, esses requisitos são aplicáveis. IE60. Consequentemente, a companhia E determina o valor justo ou outra mensuração prevista no
+
+CPC 15 de sua participação nos ativos e passivos identificáveis relacionados com a operação conjunta D. A tabela a seguir apresenta o valor justo, ou outra mensuração prevista pelo Pronunciamento Técnico CPC 15, da parte da companhia E nos ativos e passivos identificáveis relacionados com a operação conjunta D:
+
+|  | Valor justo, ou outra mensuração prevista pelo CPC 15, da parte da companhia E nos ativos e passivos identificáveis da operação conjunta D |
+| --- | --- |
+|  | $ |
+| Ativo imobilizado | 138 |
+| Ativo intangível (exceto ágio por expectativa de rentabilidade futura (goodwill)) | 72 |
+| Contas a receber | 84 |
+| Estoque | 70 |
+| Obrigações por benefícios de aposentadoria | (12) |
+| Contas a pagar | (48) |
+| Passivos contingentes | (52) |
+| Passivo fiscal diferido | (24) |
+| Ativos líquidos | 228 |
+
+IE61. De acordo com o Pronunciamento Técnico CPC 15, o excesso da contraprestação transferida
+
+em relação ao montante atribuído à participação da companhia E nos ativos líquidos
+
+CPC_19(R2)_Rev_13
+
+identificáveis deve ser registrado como ágio por expectativa de rentabilidade futura (goodwill):
+
+| Contraprestação transferida | $ 300 |
+| --- | --- |
+| Participação da companhia E nos ativos e passivos identificáveis relativos à sua participação na operação conjunta | $ 228 |
+| Ágio por expectativa de rentabilidade futura (goodwill) | $ 72 |
+
+IE62. Os custos relacionados com a aquisição no valor de $ 50 não devem ser considerados como
+
+parte da contraprestação transferida na operação conjunta. Esses custos devem ser reconhecidos como despesa no resultado do período em que os custos forem incorridos e os serviços forem recebidos (ver item 53 do CPC 15). Exemplo 8 – Direito de utilização de conhecimento para operação conjunta em que a atividade é um negócio (Exemplo 8 incluído pela Revisão CPC 08) IE63. As companhias A e B são duas companhias cuja atividade é a construção de baterias de alto
+
+desempenho para diversas aplicações. IE64. Para desenvolver baterias para veículos elétricos, as companhias montaram um acordo
+
+contratual (operação conjunta Z) para trabalhar em conjunto. As companhias A e B têm o controle conjunto da operação conjunta Z. Esse acordo é uma operação conjunta em que a atividade é um negócio conforme definido no CPC 15. IE65. Após vários anos, os operadores em conjunto (companhias A e B) concluíram que é viável o
+
+desenvolvimento de bateria para veículos elétricos utilizando material M. No entanto, o processamento de materiais M requer conhecimento especializado e, até agora, o material M só tem sido usado na produção de cosméticos. IE66. A fim de obter acesso ao conhecimento existente no processamento do material M, as
+
+companhias A e B acordam com a companhia C para que ela adquira participação na operação conjunta Z das empresas A e B, tornando-se parte do acordo contratual. IE67. As atividades da companhia C até agora eram apenas o desenvolvimento e a produção de
+
+cosméticos. Ela tem longo e amplo conhecimento em processamento do material M. IE68. Em troca de sua participação na operação conjunta Z, a companhia C paga em dinheiro para
+
+as companhias A e B e concede o direito de usar o seu conhecimento no processamento do material M para fins de operação conjunta Z. Além disso, a companhia C cede alguns de seus empregados com experiência em processamento do material M à operação conjunta Z. No entanto, a companhia C não transfere o controle do conhecimento para as companhias A e B ou a operação conjunta Z porque retém todos os seus direitos. Em particular, a companhia C tem direito a retirar o direito de usar o seu conhecimento no processamento do material M e retirar seus empregados destacados, sem quaisquer restrições ou remuneração para as companhias A e B ou a operação conjunta Z, se cessar a sua participação na operação conjunta Z. IE69. O valor justo do conhecimento da companhia C, na data da aquisição da participação na
+
+operação conjunta, é $ 1.000. Imediatamente antes da aquisição, o valor contábil do conhecimento nas demonstrações contábeis da companhia C é $ 300.
+
+CPC_19(R2)_Rev_13
 
 Análise IE70. A companhia C adquiriu uma participação na operação conjunta Z em que a atividade da operação conjunta é um negócio, tal como definido no CPC 15. IE71. Na contabilização da aquisição de sua participação na operação conjunta, a companhia C aplica todos os princípios de contabilização de combinação de negócios do Pronunciamento Técnico CPC 15 e de outros pronunciamentos que não conflitem com as orientações deste pronunciamento (ver item 21A). Portanto, a companhia C reconhece nas suas demonstrações contábeis a sua parte dos ativos e passivos decorrentes do acordo contratual (ver item 20). IE72. A companhia C concede o direito de utilizar o seu conhecimento no processamento do material M à operação conjunta Z como parte da adesão à operação conjunta Z como operador em conjunto. No entanto, a companhia C mantém o controle desse direito porque tem o direito de retirar o direito de usar o seu conhecimento no processamento do material M e retirar seus empregados destacados, sem quaisquer restrições ou qualquer remuneração para as companhias A e B ou a operação conjunta Z, se cessar a sua participação na operação conjunta Z. IE73. Consequentemente, a companhia C continua a reconhecer o conhecimento no processamento do material M após a aquisição da participação na operação conjunta Z porque retém todos os seus direitos. Isso significa que a companhia C continua a reconhecer o conhecimento com base em seu valor contábil de $ 300. Como consequência de reter o controle do direito de usar o conhecimento que ela concedeu para a operação conjunta, a companhia C tem garantido o direito de utilizar o conhecimento para si mesma. Consequentemente, a companhia C não deve remensurar o conhecimento e não deve reconhecer ganho ou perda sobre a concessão do direito de usá-lo.
 

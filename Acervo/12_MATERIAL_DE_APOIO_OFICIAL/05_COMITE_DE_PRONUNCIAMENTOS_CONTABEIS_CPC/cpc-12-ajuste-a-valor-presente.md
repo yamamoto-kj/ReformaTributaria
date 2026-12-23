@@ -22,69 +22,44 @@ palavras_chave:
 
 # CPC 12 - Ajuste a Valor Presente
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 12 (R1) Ajuste a Valor Presente
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Sumário
+PRONUNCIAMENTO TÉCNICO CPC 12 (R1)
 
-Item
+Ajuste a Valor Presente
+
+| Sumário | Item |
+| --- | --- |
+| Objetivo | 1 – 3 |
+| Alcance | 4 – 7 |
+| Mensuração | 8 – 29 |
+| Diretrizes gerais | 8 – 15 |
+| Risco e incerteza | 16 – 21 |
+| Relevância e representação fidedigna | 22 – 23 |
+| Restrições do custo sobre relatórios financeiros úteis | 24 – 25 |
+| Diretrizes mais específicas | 26 – 29 |
+| Passivos não contratuais | 30 – 33 |
+| Efeitos fiscais | 34 – 35 |
+| Classificação | 36 |
+| Divulgação | 37 |
+| Disposições Transitórias | 38 |
+| Anexo |  |
 
 Objetivo
 
-1–3
+1. O objetivo deste Pronunciamento é esclarecer os requisitos básicos a serem observados quando da apuração do ajuste a valor presente de elementos do ativo e do passivo quando da elaboração de demonstrações contábeis, dirimindo algumas questões controversas advindas de tal procedimento, do tipo:
 
-Alcance
+(a) se a adoção do ajuste a valor presente é aplicável tão-somente a fluxos de caixa contratados
 
-4–7
+ou se porventura seria aplicada também a fluxos de caixa estimados ou esperados;
 
-Mensuração
+(b) em que situações é requerida a ado’ção do ajuste a valor presente de ativos e passivos, se
 
-8 – 29
+no momento de registro inicial de ativos e passivos, se na mudança da base de avaliação de ativos e passivos , ou se em ambos os momentos;
 
-Diretrizes gerais
+(c) se passivos não contratuais, como aqueles decorrentes de obrigações não formalizadas ou
 
-8 – 15
-
-Risco e incerteza
-
-16 – 21
-
-Relevância e representação fidedigna
-
-22 – 23
-
-Restrições do custo sobre relatórios financeiros úteis
-
-24 – 25
-
-Diretrizes mais específicas
-
-26 – 29
-
-Passivos não contratuais
-
-30 – 33
-
-Efeitos fiscais
-
-34 – 35
-
-Classificação
-
-36
-
-Divulgação
-
-37
-
-Disposições Transitórias
-
-38
-
-Anexo
-
-Objetivo 1.
-
-O objetivo deste Pronunciamento é esclarecer os requisitos básicos a serem observados quando da apuração do ajuste a valor presente de elementos do ativo e do passivo quando da elaboração de demonstrações contábeis, dirimindo algumas questões controversas advindas de tal procedimento, do tipo: (a) se a adoção do ajuste a valor presente é aplicável tão-somente a fluxos de caixa contratados ou se porventura seria aplicada também a fluxos de caixa estimados ou esperados; (b) em que situações é requerida a ado’ção do ajuste a valor presente de ativos e passivos, se no momento de registro inicial de ativos e passivos, se na mudança da base de avaliação de ativos e passivos , ou se em ambos os momentos; (c) se passivos não contratuais, como aqueles decorrentes de obrigações não formalizadas ou legais, são alcançados pelo ajuste a valor presente;
+legais, são alcançados pelo ajuste a valor presente;
 
 (d) qual a taxa apropriada de desconto para um ativo ou um passivo e quais os cuidados necessários para se evitarem distorções de cômputo e viés; (e) qual o método de alocação de descontos (juros) recomendado; (f) se o ajuste a valor presente deve ser efetivado líquido de efeitos fiscais. 2.
 

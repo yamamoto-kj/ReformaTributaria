@@ -124,6 +124,29 @@ Sempre Ltda.”, que adquire, junto à indústria “ABC”, utilidades domésti
 mencionado contribuinte realize as seguintes aquisições e operações no mês de maio do mesmo 
 ano calendário (considere uma alíquota hipotética de IBS de 15%):
 
+<!-- figura 321d62d30cbf -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Exemplo: aquisições do atacadista na indústria e fornecimentos à loja (duas saídas)
+>
+> Indústria 'ABC' → Atacadista 'Compre Sempre' → Loja 'Cliente Feliz'. Total = valor dos bens + IBS.
+>
+> **Aquisições realizadas junto à indústria 'ABC'** (notas 1, 2 e 3, emitidas pela indústria 'ABC'):
+>
+> | Nota fiscal | Data | Item | Valor dos bens | IBS | Total |
+> |---|---|---|---|---|---|
+> | 1 | 03/05 | 50 baldes plásticos | R$ 500,00 | R$ 75,00 | R$ 575,00 |
+> | 2 | 07/05 | 15 jogos de talheres | R$ 1.500,00 | R$ 225,00 | R$ 1.725,00 |
+> | 3 | 09/05 | 12 conjuntos de xícaras | R$ 2.500,00 | R$ 375,00 | R$ 2.875,00 |
+>
+> **Fornecimentos realizados para a loja 'Cliente Feliz'** (notas 100 e 101, emitidas pelo atacadista 'Compre Sempre'):
+>
+> | Nota fiscal | Data | Item | Valor dos bens | IBS | Total |
+> |---|---|---|---|---|---|
+> | 100 | 15/05 | 5 jogos de talheres | R$ 750,00 | R$ 112,50 | R$ 862,50 |
+> | 101 | 18/05 | 10 conjuntos de xícaras | R$ 3.500,00 | R$ 525,00 | R$ 4.025,00 |
+
 <!-- página 4 -->
 Considere, para os efeitos deste exemplo, que:
 I) os débitos da indústria “ABC”, tenham sido extintos antes do dia 15/05 e que, portanto, o atacadista 
@@ -166,6 +189,30 @@ R$ 375,00 da NF-e 3, totalizando R$ 675,00); e
 II) o atacadista “Compre Sempre Ltda.” não possui saldo a recolher de IBS vencido relativo a períodos de 
 apuração anteriores.
 
+<!-- figura fa9484829420 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Exemplo: aquisições do atacadista na indústria e fornecimentos à loja (três saídas)
+>
+> Indústria 'ABC' → Atacadista 'Compre Sempre' → Loja 'Cliente Feliz'. Total = valor dos bens + IBS.
+>
+> **Aquisições realizadas junto à indústria 'ABC'** (notas 1, 2 e 3, emitidas pela indústria 'ABC'):
+>
+> | Nota fiscal | Data | Item | Valor dos bens | IBS | Total |
+> |---|---|---|---|---|---|
+> | 1 | 03/05 | 50 baldes plásticos | R$ 500,00 | R$ 75,00 | R$ 575,00 |
+> | 2 | 07/05 | 15 jogos de talheres | R$ 1.500,00 | R$ 225,00 | R$ 1.725,00 |
+> | 3 | 09/05 | 12 conjuntos de xícaras | R$ 2.500,00 | R$ 375,00 | R$ 2.875,00 |
+>
+> **Fornecimentos realizados para a loja 'Cliente Feliz'** (notas 100, 101 e 102, emitidas pelo atacadista 'Compre Sempre'):
+>
+> | Nota fiscal | Data | Item | Valor dos bens | IBS | Total |
+> |---|---|---|---|---|---|
+> | 100 | 15/05 | 5 jogos de talheres | R$ 750,00 | R$ 112,50 | R$ 862,50 |
+> | 101 | 18/05 | 10 conjuntos de xícaras | R$ 3.500,00 | R$ 525,00 | R$ 4.025,00 |
+> | 102 | 20/05 | 50 baldes plásticos | R$ 900,00 | R$ 135,00 | R$ 1.035,00 |
+
 <!-- página 6 -->
 Diante desse cenário, ocorrerá o seguinte na apuração assistida do atacadista “Compre 
 Sempre Ltda.”:
@@ -197,6 +244,19 @@ apuração, na ordem cronológica do documento fiscal (art. 27, parágrafo únic
 Para melhor ilustrar os conceitos acima, apresentaremos o exemplo dos fornecimentos de um 
 atacadista de móveis para uma loja, realizados em agosto de determinado ano calendário em que o 
 IBS esteja em plena vigência (considere uma alíquota hipotética de IBS de 15%):
+
+<!-- figura be4fa01e94c4 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Exemplo: fornecimentos do atacadista à loja de móveis
+>
+> "Móveis Atacadão" → "Galeria do Móvel". "Fornecimentos efetuados para a loja de móveis. Notas Fiscais emitidas pelo atacadista. Total: valor dos bens + IBS."
+>
+> | Nota | Data | Descrição | Valor dos Bens | IBS (Imposto) | Total |
+> |---|---|---|---|---|---|
+> | NF-e 1 | 15/08 | 10 Conjuntos de Mesas com cadeiras | R$ 12.000,00 | R$ 1.800,00 | R$ 13.800,00 |
+> | NF-e 2 | 18/08 | 5 Sofás | R$ 5.000,00 | R$ 750,00 | R$ 5.750,00 |
 
 <!-- página 7 -->
 Considere, para efeitos deste exemplo, que:
@@ -243,6 +303,19 @@ Atenção: a extinção do débito mediante recolhimento pelo adquirente, assim 
 payment, vincula-se à respectiva operação (art. 27, parágrafo único, II, da LC nº 214/25). 
 Para exemplificar os conceitos acima, vamos resgatar, o exemplo dos fornecimentos do atacadista 
 de móveis apontado no tópico anterior:
+
+<!-- figura be4fa01e94c4 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Exemplo: fornecimentos do atacadista à loja de móveis
+>
+> "Móveis Atacadão" → "Galeria do Móvel". "Fornecimentos efetuados para a loja de móveis. Notas Fiscais emitidas pelo atacadista. Total: valor dos bens + IBS."
+>
+> | Nota | Data | Descrição | Valor dos Bens | IBS (Imposto) | Total |
+> |---|---|---|---|---|---|
+> | NF-e 1 | 15/08 | 10 Conjuntos de Mesas com cadeiras | R$ 12.000,00 | R$ 1.800,00 | R$ 13.800,00 |
+> | NF-e 2 | 18/08 | 5 Sofás | R$ 5.000,00 | R$ 750,00 | R$ 5.750,00 |
 
 <!-- página 9 -->
 Considere que:

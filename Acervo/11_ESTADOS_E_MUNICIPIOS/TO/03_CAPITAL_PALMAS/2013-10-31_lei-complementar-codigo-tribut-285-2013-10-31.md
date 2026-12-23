@@ -1658,61 +1658,69 @@ PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
 Palmas, aos 31 dias do mês de outubro de 2013.
 
-RAIMUNDO RÊGO DE NEGREIROS Prefeito de Palmas em exercício
+RAIMUNDO RÊGO DE NEGREIROS
 
-ANEXO I À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013. ALÍQUOTAS DO IPTU OCUPAÇÃO/TIPO DO IMÓVEL
+Prefeito de Palmas em exercício
 
-Edificados Residenciais
+ANEXO I À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
 
-Edificados Comerciais
+ALÍQUOTAS DO IPTU
 
-Vagos
+| OCUPAÇÃO/TIPO DO IMÓVEL | VALOR VENAL – EM UFIP | ALÍQUOTA % |
+| --- | --- | --- |
+| Edificados Residenciais | Até 8.600,01 | 0,25 |
+|  | De 8.600,01 a 17.200 | 0,30 |
+|  | De 17.200,01 a 34.400 | 0,35 |
+|  | De 34.400,01 a 68.800 | 0,40 |
+|  | Acima de 68.800 | 0,50 |
+| Edificados Comerciais | Até 12.900 | 0,40 |
+|  | De 12.900,01 a 25.800 | 0,50 |
+|  | De 25,80,01 a 51.600 | 0,60 |
+|  | De 51.600,01 a 103.200 | 0,70 |
+|  | Acima de 103.200 | 0,80 |
+| Vagos | Até 6.450 | 1,50 |
+|  | De 6.450,01 a 12.900 | 1,75 |
+|  | De 12.900,01 a 25.800 | 2,00 |
+|  | De 25.800,01 a 51.600 | 2,25 |
+|  | Acima de 51.600 | 2,50 |
+| Chácaras |  | 3,00 |
+| Glebas não parceladas (sem loteamento aprovado) |  | 5,00 |
 
-VALOR VENAL – EM UFIP Até 8.600,01 De 8.600,01 a 17.200 De 17.200,01 a 34.400 De 34.400,01 a 68.800 Acima de 68.800 Até 12.900 De 12.900,01 a 25.800 De 25,80,01 a 51.600 De 51.600,01 a 103.200 Acima de 103.200 Até 6.450 De 6.450,01 a 12.900 De 12.900,01 a 25.800 De 25.800,01 a 51.600 Acima de 51.600
+ANEXO I À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
 
-ALÍQUOTA % 0,25 0,30 0,35 0,40 0,50 0,40 0,50 0,60 0,70 0,80 1,50 1,75 2,00 2,25 2,50 3,00 5,00
-
-Chácaras Glebas não parceladas (sem loteamento aprovado)
-
-ANEXO I À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013. OCUPAÇÃO/TIPO DO IMÓVEL
-
-Edificados Residenciais
-
-Edificados Comerciais
-
-VALOR VENAL – EM UFIP Até 8.600,01 De 8.600,01 17.200 De 17.200,01 34.400 De 34.400,01 68.800 Acima de 68.800 Até 12.900 De 12.900,01 25.800 De 25.800,01 51.600
-
-ALÍQUOTA % 0,25
-
-0,30
-
-0,35
-
-0,40
-
-0,50 0,40 0,50
-
-0,60
+| OCUPAÇÃO/TIPO DO IMÓVEL | VALOR VENAL – EM UFIP | ALÍQUOTA % |
+| --- | --- | --- |
+| Edificados Residenciais | Até 8.600,01 De 8.600,01 a 17.200 De 17.200,01 a 34.400 De 34.400,01 a 68.800 Acima de 68.800 | 0,25 |
+|  |  | 0,30 |
+|  |  | 0,35 |
+|  |  | 0,40 |
+|  |  | 0,50 |
+| Edificados Comerciais | Até 12.900 De 12.900,01 a 25.800 De 25.800,01 a 51.600 | 0,40 |
+|  |  | 0,50 |
+|  |  | 0,60 |
 
 58
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS De 51.600,01 a 103.200 Acima de 103,200 Até 6.450 DE 6.450,01 a 12.900 De 12.900,01 a 25.800 De 25.800,01 a 51.600 Acima de 51.600
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-Vagos
-
-Chácaras Glebas não parceladas (sem loteamento aprovado)
-
-0,70 0,80 1,50 1,75 2,00 2,25 2,50 0,50 5,00
+|  | De 51.600,01 a 103.200 Acima de 103,200 | 0,70 |
+| --- | --- | --- |
+|  |  | 0,80 |
+| Vagos | Até 6.450 DE 6.450,01 a 12.900 De 12.900,01 a 25.800 De 25.800,01 a 51.600 Acima de 51.600 | 1,50 |
+|  |  | 1,75 |
+|  |  | 2,00 |
+|  |  | 2,25 |
+|  |  | 2,50 |
+| Chácaras 0,50 |  |  |
+| Glebas não parceladas (sem loteamento aprovado) 5,00 |  |  |
 
 (Redação dada pela Lei Complementar nº 380, de 7 de julho de 2017.)
 
-ANEXO II À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013. LISTA DE SERVIÇOS TRIBUTÁVEIS DO ISS
+ANEXO II À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
 
-1. 1.01. 1.02. 1.03. 1.04. 1.05. 1.06. 1.07. 1.08. 2. 2.01. 3. 3.01. 3.02. 3.03.
+LISTA DE SERVIÇOS TRIBUTÁVEIS DO ISS
 
-3.04. 3.05. 4. 4.01. 4.02. 4.03. 4.04. 4.05. 4.06. 4.07. 4.08. 4.09.
-
-SERVIÇOS TRIBUTÁVEIS Serviços de informática e congêneres. Análise e desenvolvimento de sistemas. Programação. Processamento de dados e congêneres. Elaboração de programas de computadores, inclusive de jogos eletrônicos. Licenciamento ou cessão de direito de uso de programas de computação. Assessoria e consultoria em informática. Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados. Planejamento, confecção, manutenção e atualização de páginas eletrônicas. Serviços de pesquisas e desenvolvimento de qualquer natureza. Serviços de pesquisas e desenvolvimento de qualquer natureza. Serviços prestados mediante locação, cessão de direito de uso e congêneres. (vetado na Lei Complementar Federal nº 116/2003) Cessão de direito de uso de marcas e de sinais de propaganda. Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza. Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário. Serviços de saúde, assistência médica e congêneres. Medicina e biomedicina. Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultrassonografia, ressonância magnética, radiologia, tomografia e congêneres. Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres. Instrumentação cirúrgica. Acupuntura. Enfermagem, inclusive serviços auxiliares. Serviços farmacêuticos. Terapia ocupacional, fisioterapia e fonoaudiologia. Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental.
+SERVIÇOS TRIBUTÁVEIS 1. Serviços de informática e congêneres. 1.01. Análise e desenvolvimento de sistemas. 1.02. Programação. 1.03. Processamento de dados e congêneres. 1.04. Elaboração de programas de computadores, inclusive de jogos eletrônicos. 1.05. Licenciamento ou cessão de direito de uso de programas de computação. 1.06. Assessoria e consultoria em informática. 1.07. Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados. 1.08. Planejamento, confecção, manutenção e atualização de páginas eletrônicas. 2. Serviços de pesquisas e desenvolvimento de qualquer natureza. 2.01. Serviços de pesquisas e desenvolvimento de qualquer natureza. 3. Serviços prestados mediante locação, cessão de direito de uso e congêneres. 3.01. (vetado na Lei Complementar Federal nº 116/2003) 3.02. Cessão de direito de uso de marcas e de sinais de propaganda. 3.03. Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza. 3.04. Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. 3.05. Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário. 4. Serviços de saúde, assistência médica e congêneres. 4.01. Medicina e biomedicina. 4.02. Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultrassonografia, ressonância magnética, radiologia, tomografia e congêneres. 4.03. Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres. 4.04. Instrumentação cirúrgica. 4.05. Acupuntura. 4.06. Enfermagem, inclusive serviços auxiliares. 4.07. Serviços farmacêuticos. 4.08. Terapia ocupacional, fisioterapia e fonoaudiologia. 4.09. Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental.
 
 59
 
@@ -1854,2465 +1862,1085 @@ SERVIÇOS TRIBUTÁVEIS Serviços portuários, aeroportuários, ferroportuários,
 
 70
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 38.01. 39. 39.01. 40. 40.01.
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-SERVIÇOS TRIBUTÁVEIS Serviços de museologia. Serviços de ourivesaria e lapidação. Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador do serviço). Serviços relativos a obras de arte sob encomenda. Obras de arte sob encomenda. (Redação dada pela Lei Complementar nº 385, de 19 de julho de 2017.)
+SERVIÇOS TRIBUTÁVEIS 38.01. Serviços de museologia. 39. Serviços de ourivesaria e lapidação. 39.01. Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador do serviço). 40. Serviços relativos a obras de arte sob encomenda. 40.01. Obras de arte sob encomenda.
 
-ANEXO III À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013. ALÍQUOTAS FIXAS DO ISS - Valores Expressos em UFIP NÍVEL
+(Redação dada pela Lei Complementar nº 385, de 19 de julho de 2017.)
 
-ATIVIDADE
+ANEXO III À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
 
-VLR ANUAL
+ALÍQUOTAS FIXAS DO ISS - Valores Expressos em UFIP -
 
-Médicos, Odontólogos, Advogados, Engenheiros, Arquitetos e Contadores
-
-1.200
-
-Demais profissionais
-
-780
-
-Profissionais de nível médio técnico
-
-540
-
-Demais profissionais
-
-300
-
-Todos os profissionais
-
-180
-
-Superior
-
-Médio
-
-Fundamental
+| NÍVEL | ATIVIDADE | VLR ANUAL |
+| --- | --- | --- |
+| Superior | Médicos, Odontólogos, Advogados, Engenheiros, Arquitetos e Contadores | 1.200 |
+|  | Demais profissionais | 780 |
+| Médio | Profissionais de nível médio técnico | 540 |
+|  | Demais profissionais | 300 |
+| Fundamental | Todos os profissionais | 180 |
 
 71
 
 PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-ANEXO IV À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013. TAXAS DEVIDAS EM RAZAO DO PODER DE POLÍCIA - Valores Expressos em UFIP Tabela 1 - LOCALIZAÇÃO E FUNCIONAMENTO DE ESTABELECIMENTOS Tabela 1-A - Atividades CNAE TIPO
-
-COD
-
-Seção
-
-Divisão
-
-CLASSIFICAÇÃO / VLR ANUAL
-
-DENOMINAÇÃO - TABELA CNAE AGRICULTURA, PECUÁRIA, PRODUÇÃO FLORESTAL, PESCA E AQÜICULTURA
-
-PEQUENO
-
-01
-
-AGRICULTURA, PECUÁRIA E SERVIÇOS RELACIONADOS
-
-01.1 01.2 01.3 01.4 01.5
-
-01.7
-
-Produção de lavouras temporárias Horticultura e floricultura Produção de lavouras permanentes Produção de sementes e mudas certificadas Pecuária Atividades de apoio à agricultura e à pecuária; atividades de póscolheita Caça e serviços relacionados
-
-Divisão
-
-02
-
-PRODUÇÃO FLORESTAL
-
-Grupo
-
-02.1 02.2 02.3
-
-Produção florestal - florestas plantadas Produção florestal - florestas nativas Atividades de apoio à produção florestal
-
-Divisão
-
-03
-
-PESCA E AQÜICULTURA
-
-até 150 m²
-
-Seção
-
-03.1 03.2 B
-
-Pesca Aqüicultura INDÚSTRIAS EXTRATIVAS
-
-80 80 PEQUENO
-
-Divisão
-
-05
-
-EXTRAÇÃO DE CARVÃO MINERAL
-
-até 200 m²
-
-Grupo
-
-05.0
-
-Extração de carvão mineral
-
-Divisão
-
-06
-
-EXTRAÇÃO DE PETRÓLEO E GÁS NATURAL
-
-Grupo
-
-06.0
-
-Extração de petróleo e gás natural
-
-Divisão
-
-07
-
-EXTRAÇÃO DE MINERAIS METÁLICOS
-
-Grupo
-
-07.1 07.2
-
-Extração de minério de ferro Extração de minerais metálicos não-ferrosos
-
-100 100
-
-Divisão
-
-08
-
-EXTRAÇÃO DE MINERAIS NÃO-METÁLICOS
-
-até 150 m²
-
-Grupo
-
-08.1 08.9
-
-Extração de pedra, areia e argila Extração de outros minerais não-metálicos
-
-09
-
-ATIVIDADES DE APOIO À EXTRAÇÃO DE MINERAIS
-
-09.1
-
-até 200 m²
-
-Grupo
-
-01.6
-
-Grupo
-
-Divisão
-
-Seção
-
-Atividades de apoio à extração de petróleo e gás natural Atividades de apoio à extração de minerais, exceto petróleo e gás natural INDÚSTRIAS DE TRANSFORMAÇÃO
-
-Divisão
-
-10
-
-FABRICAÇÃO DE PRODUTOS ALIMENTÍCIOS
-
-Grupo
-
-10.1 10.2
-
-Abate e fabricação de produtos de carne Preservação do pescado e fabricação de produtos do pescado
-
-Grupo
-
-09.9
-
-até 200 m² 80 40 80 80 80
-
-MEDIO
-
-GRANDE
-
-de 200,01 até de 800,01 até 800 m² 1.600 m² 100 130 50 65 100 130 100 130 100 130
-
-100
-
-125
-
-162,5
-
-120
-
-80
-
-150 de 100,01 até 400 m² 100 100 100 de 150,01 até 600 m² 100 100 MEDIO de 200,01 até 800 m² 125 de 500,01 até 2.000 m² 125 de 200,01 até 800 m² 125 125 de 150,01 até 600 m² 175 150 de 50,01 até 200 m² 100
-
-195,5 de 400,01 até 800 m² 130 130 130 de 600,01 até 1.200 m² 130 130 GRANDE De 800,01 até 1.600 m² 162,5 De 2.000,01 até 4.000 m² 162,5 De 800,01 até 1.600 m² 162,5 162,5 de 600,01 até 1.200 m² 227,5 195 de 200,01 até 400 m² 130
-
-80
-
-100
-
-130
-
-PEQUENO
-
-MEDIO de 200,01 até 800 m² 162,5 100
-
-GRANDE De 800,01 até 1.600 m² 211,25 130
-
-até 100 m² 80 80 80
-
-100 até 500 m² 100 até 200 m²
-
-140 120 até 50 m²
-
-130 80
+ANEXO IV À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
+
+TAXAS DEVIDAS EM RAZAO DO PODER DE POLÍCIA
+
+- Valores Expressos em UFIP -
+
+Tabela 1 - LOCALIZAÇÃO E FUNCIONAMENTO DE ESTABELECIMENTOS
+
+Tabela 1-A - Atividades CNAE
+
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Seção | A | AGRICULTURA, PECUÁRIA, PRODUÇÃO FLORESTAL, PESCA E AQÜICULTURA | PEQUENO | MEDIO | GRANDE |
+| Divisão | 01 | AGRICULTURA, PECUÁRIA E SERVIÇOS RELACIONADOS | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 01.1 | Produção de lavouras temporárias | 80 | 100 | 130 |
+|  | 01.2 | Horticultura e floricultura | 40 | 50 | 65 |
+|  | 01.3 | Produção de lavouras permanentes | 80 | 100 | 130 |
+|  | 01.4 | Produção de sementes e mudas certificadas | 80 | 100 | 130 |
+|  | 01.5 | Pecuária | 80 | 100 | 130 |
+|  | 01.6 | Atividades de apoio à agricultura e à pecuária; atividades de pós- colheita | 100 | 125 | 162,5 |
+|  | 01.7 | Caça e serviços relacionados | 120 | 150 | 195,5 |
+| Divisão | 02 | PRODUÇÃO FLORESTAL | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 02.1 | Produção florestal - florestas plantadas | 80 | 100 | 130 |
+|  | 02.2 | Produção florestal - florestas nativas | 80 | 100 | 130 |
+|  | 02.3 | Atividades de apoio à produção florestal | 80 | 100 | 130 |
+| Divisão | 03 | PESCA E AQÜICULTURA | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 03.1 | Pesca | 80 | 100 | 130 |
+|  | 03.2 | Aqüicultura | 80 | 100 | 130 |
+| Seção | B | INDÚSTRIAS EXTRATIVAS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 05 | EXTRAÇÃO DE CARVÃO MINERAL | até 200 m² | de 200,01 até 800 m² | De 800,01 até 1.600 m² |
+| Grupo | 05.0 | Extração de carvão mineral | 100 | 125 | 162,5 |
+| Divisão | 06 | EXTRAÇÃO DE PETRÓLEO E GÁS NATURAL | até 500 m² | de 500,01 até 2.000 m² | De 2.000,01 até 4.000 m² |
+| Grupo | 06.0 | Extração de petróleo e gás natural | 100 | 125 | 162,5 |
+| Divisão | 07 | EXTRAÇÃO DE MINERAIS METÁLICOS | até 200 m² | de 200,01 até 800 m² | De 800,01 até 1.600 m² |
+| Grupo | 07.1 | Extração de minério de ferro | 100 | 125 | 162,5 |
+|  | 07.2 | Extração de minerais metálicos não-ferrosos | 100 | 125 | 162,5 |
+| Divisão | 08 | EXTRAÇÃO DE MINERAIS NÃO-METÁLICOS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 08.1 | Extração de pedra, areia e argila | 140 | 175 | 227,5 |
+|  | 08.9 | Extração de outros minerais não-metálicos | 120 | 150 | 195 |
+| Divisão | 09 | ATIVIDADES DE APOIO À EXTRAÇÃO DE MINERAIS | até 50 m² | de 50,01 até 200 m² | de 200,01 até 400 m² |
+| Grupo | 09.1 | Atividades de apoio à extração de petróleo e gás natural | 80 | 100 | 130 |
+|  | 09.9 | Atividades de apoio à extração de minerais, exceto petróleo e gás natural | 80 | 100 | 130 |
+| Seção | C | INDÚSTRIAS DE TRANSFORMAÇÃO | PEQUENO | MEDIO | GRANDE |
+| Divisão | 10 | FABRICAÇÃO DE PRODUTOS ALIMENTÍCIOS | até 200 m² | de 200,01 até 800 m² | De 800,01 até 1.600 m² |
+| Grupo | 10.1 | Abate e fabricação de produtos de carne | 130 | 162,5 | 211,25 |
+|  | 10.2 | Preservação do pescado e fabricação de produtos do pescado | 80 | 100 | 130 |
 
 72
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
-
-COD
-
-DENOMINAÇÃO - TABELA CNAE
-
-10.3 10.4 10.5
-
-10.7 10.8 10.9
-
-Fabricação de conservas de frutas, legumes e outros vegetais Fabricação de óleos e gorduras vegetais e animais Laticínios Moagem, fabricação de produtos amiláceos e de alimentos para animais Fabricação e refino de açúcar Torrefação e moagem de café Fabricação de outros produtos alimentícios
-
-Divisão
-
-11
-
-FABRICAÇÃO DE BEBIDAS
-
-Grupo
-
-11.1 11.2
-
-Fabricação de bebidas alcoólicas Fabricação de bebidas não-alcoólicas
-
-Divisão
-
-12
-
-FABRICAÇÃO DE PRODUTOS DO FUMO
-
-Grupo
-
-12.1 12.2
-
-Processamento industrial do fumo Fabricação de produtos do fumo
-
-Divisão
-
-13
-
-FABRICAÇÃO DE PRODUTOS TÊXTEIS
-
-Grupo
-
-13.1 13.2 13.3 13.4 13.5
-
-Preparação e fiação de fibras têxteis Tecelagem, exceto malha Fabricação de tecidos de malha Acabamentos em fios, tecidos e artefatos têxteis Fabricação de artefatos têxteis, exceto vestuário
-
-Divisão
-
-14
-
-CONFECÇÃO DE ARTIGOS DO VESTUÁRIO E ACESSÓRIOS
-
-Grupo
-
-14.1 14.2
-
-10.6
-
-Divisão
-
-15
-
-Grupo
-
-15.1 15.2 15.3 15.4
-
-Confecção de artigos do vestuário e acessórios Fabricação de artigos de malharia e tricotagem PREPARAÇÃO DE COUROS E FABRICAÇÃO DE ARTEFATOS DE COURO, ARTIGOS PARA VIAGEM E CALÇADOS Curtimento e outras preparações de couro Fabricação de artigos para viagem e de artefatos diversos de couro Fabricação de calçados Fabricação de partes para calçados, de qualquer material
-
-Divisão
-
-16
-
-FABRICAÇÃO DE PRODUTOS DE MADEIRA
-
-16.1
-
-Desdobramento de madeira Fabricação de produtos de madeira, cortiça e material trançado, exceto móveis
-
-Grupo Divisão
-
-Grupo
-
-16.2
-
-100 120 120
-
-CLASSIFICAÇÃO / VLR ANUAL 125 150 150
-
-162,5 195 195
-
-100
-
-125
-
-162,5
-
-120 100 90
-
-150 125 112,5 de 300,01 até 1.200 m² 312,5 250 de 300,01 até 1.200 m² 375 375 de 150,01 até 600 m² 75 75 75 75 75 de 100,01 até 400 m² 75 75 de 150,01 até 600 m² 250 187,5 187,5 125 de 200,01 até 800 m² 100
-
-195 162,5 146,25 De 1.200,01 até 2.400 m² 406,25 325 De 1.200,01 até 2.400 m² 487,5 487,5 de 600,01 até 1.200 m² 97,5 97,5 97,5 97,5 97,5 de 400,01 até 800 m² 97,5 97,5 de 600,01 até 1.200 m² 325 243,75 243,75 162,5 de 800,01 até 1.600 m² 130
-
-até 300 m² 250 200 até 300 m² 300 300 até 150 m² 60 60 60 60 60 até 100 m² 60 60 até 150 m² 200 150 150 100 até 200 m² 80 80
-
-100
-
-130 de 2.000 até 4.000 m² 325 325
-
-17
-
-FABRICAÇÃO DE CELULOSE, PAPEL E PRODUTOS DE PAPEL
-
-até 500 m²
-
-17.1 17.2
-
-Fabricação de celulose e outras pastas para a fabricação de papel Fabricação de papel, cartolina e papel-cartão Fabricação de embalagens de papel, cartolina, papel-cartão e papelão ondulado Fabricação de produtos diversos de papel, cartolina, papel-cartão e papelão ondulado
-
-200 200
-
-de 500,01 até 2.000 m² 250 250
-
-200
-
-250
-
-325
-
-200
-
-250
-
-325
-
-17.3 17.4
-
-Divisão
-
-18
-
-IMPRESSÃO E REPRODUÇÃO DE GRAVAÇÕES
-
-Grupo
-
-18.1 18.2 18.3
-
-Divisão
-
-19
-
-Grupo
-
-19.1 19.2 19.3
-
-Atividade de impressão Serviços de pré-impressão e acabamentos gráficos Reprodução de materiais gravados em qualquer suporte FABRICAÇÃO DE COQUE, DE PRODUTOS DERIVADOS DO PETRÓLEO E DE BIOCOMBUSTÍVEIS Coquerias Fabricação de produtos derivados do petróleo Fabricação de biocombustíveis
-
-até 100 m² 80 80 60 até 500 m² 250 300 200
-
-de 100,01 até de 400,01 até 400 m² 800 m² 100 130 100 130 75 97,5 de 500,01 de 2.000 até até 2.000 m² 4.000 m² 312,5 406,25 375 487,5 250 325
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 10.3 | Fabricação de conservas de frutas, legumes e outros vegetais | 100 | 125 | 162,5 |
+|  | 10.4 | Fabricação de óleos e gorduras vegetais e animais | 120 | 150 | 195 |
+|  | 10.5 | Laticínios | 120 | 150 | 195 |
+|  | 10.6 | Moagem, fabricação de produtos amiláceos e de alimentos para animais | 100 | 125 | 162,5 |
+|  | 10.7 | Fabricação e refino de açúcar | 120 | 150 | 195 |
+|  | 10.8 | Torrefação e moagem de café | 100 | 125 | 162,5 |
+|  | 10.9 | Fabricação de outros produtos alimentícios | 90 | 112,5 | 146,25 |
+| Divisão | 11 | FABRICAÇÃO DE BEBIDAS | até 300 m² | de 300,01 até 1.200 m² | De 1.200,01 até 2.400 m² |
+| Grupo | 11.1 | Fabricação de bebidas alcoólicas | 250 | 312,5 | 406,25 |
+|  | 11.2 | Fabricação de bebidas não-alcoólicas | 200 | 250 | 325 |
+| Divisão | 12 | FABRICAÇÃO DE PRODUTOS DO FUMO | até 300 m² | de 300,01 até 1.200 m² | De 1.200,01 até 2.400 m² |
+| Grupo | 12.1 | Processamento industrial do fumo | 300 | 375 | 487,5 |
+|  | 12.2 | Fabricação de produtos do fumo | 300 | 375 | 487,5 |
+| Divisão | 13 | FABRICAÇÃO DE PRODUTOS TÊXTEIS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 13.1 | Preparação e fiação de fibras têxteis | 60 | 75 | 97,5 |
+|  | 13.2 | Tecelagem, exceto malha | 60 | 75 | 97,5 |
+|  | 13.3 | Fabricação de tecidos de malha | 60 | 75 | 97,5 |
+|  | 13.4 | Acabamentos em fios, tecidos e artefatos têxteis | 60 | 75 | 97,5 |
+|  | 13.5 | Fabricação de artefatos têxteis, exceto vestuário | 60 | 75 | 97,5 |
+| Divisão | 14 | CONFECÇÃO DE ARTIGOS DO VESTUÁRIO E ACESSÓRIOS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 14.1 | Confecção de artigos do vestuário e acessórios | 60 | 75 | 97,5 |
+|  | 14.2 | Fabricação de artigos de malharia e tricotagem | 60 | 75 | 97,5 |
+| Divisão | 15 | PREPARAÇÃO DE COUROS E FABRICAÇÃO DE ARTEFATOS DE COURO, ARTIGOS PARA VIAGEM E CALÇADOS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 15.1 | Curtimento e outras preparações de couro | 200 | 250 | 325 |
+|  | 15.2 | Fabricação de artigos para viagem e de artefatos diversos de couro | 150 | 187,5 | 243,75 |
+|  | 15.3 | Fabricação de calçados | 150 | 187,5 | 243,75 |
+|  | 15.4 | Fabricação de partes para calçados, de qualquer material | 100 | 125 | 162,5 |
+| Divisão | 16 | FABRICAÇÃO DE PRODUTOS DE MADEIRA | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 16.1 | Desdobramento de madeira | 80 | 100 | 130 |
+|  | 16.2 | Fabricação de produtos de madeira, cortiça e material trançado, exceto móveis | 80 | 100 | 130 |
+| Divisão | 17 | FABRICAÇÃO DE CELULOSE, PAPEL E PRODUTOS DE PAPEL | até 500 m² | de 500,01 até 2.000 m² | de 2.000 até 4.000 m² |
+| Grupo | 17.1 | Fabricação de celulose e outras pastas para a fabricação de papel | 200 | 250 | 325 |
+|  | 17.2 | Fabricação de papel, cartolina e papel-cartão | 200 | 250 | 325 |
+|  | 17.3 | Fabricação de embalagens de papel, cartolina, papel-cartão e papelão ondulado | 200 | 250 | 325 |
+|  | 17.4 | Fabricação de produtos diversos de papel, cartolina, papel-cartão e papelão ondulado | 200 | 250 | 325 |
+| Divisão | 18 | IMPRESSÃO E REPRODUÇÃO DE GRAVAÇÕES | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 18.1 | Atividade de impressão | 80 | 100 | 130 |
+|  | 18.2 | Serviços de pré-impressão e acabamentos gráficos | 80 | 100 | 130 |
+|  | 18.3 | Reprodução de materiais gravados em qualquer suporte | 60 | 75 | 97,5 |
+| Divisão | 19 | FABRICAÇÃO DE COQUE, DE PRODUTOS DERIVADOS DO PETRÓLEO E DE BIOCOMBUSTÍVEIS | até 500 m² | de 500,01 até 2.000 m² | de 2.000 até 4.000 m² |
+| Grupo | 19.1 | Coquerias | 250 | 312,5 | 406,25 |
+|  | 19.2 | Fabricação de produtos derivados do petróleo | 300 | 375 | 487,5 |
+|  | 19.3 | Fabricação de biocombustíveis | 200 | 250 | 325 |
 
 73
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
-
-COD
-
-DENOMINAÇÃO - TABELA CNAE
-
-Divisão
-
-20
-
-FABRICAÇÃO DE PRODUTOS QUÍMICOS
-
-Grupo
-
-20.1 20.2 20.3 20.4 20.5
-
-CLASSIFICAÇÃO / VLR ANUAL de 300,01 de 1.200,01 até 300 m² até 1.200 m² até 2.400 m² 150 187,5 243,75 150 187,5 243,75 150 187,5 243,75 150 187,5 243,75 150 187,5 243,75
-
-Divisão
-
-21
-
-Grupo
-
-21.1 21.2
-
-Divisão
-
-22
-
-Grupo
-
-22.1 22.2
-
-Fabricação de produtos químicos inorgânicos Fabricação de produtos químicos orgânicos Fabricação de resinas e elastômeros Fabricação de fibras artificiais e sintéticas Fabricação de defensivos agrícolas e desinfetantes domissanitários Fabricação de sabões, detergentes, produtos de limpeza, cosméticos, produtos de perfumaria e de higiene pessoal Fabricação de tintas, vernizes, esmaltes, lacas e produtos afins Fabricação de produtos e preparados químicos diversos FABRICAÇÃO DE PRODUTOS FARMOQUÍMICOS E FARMACÊUTICOS Fabricação de produtos farmoquímicos Fabricação de produtos farmacêuticos FABRICAÇÃO DE PRODUTOS DE BORRACHA E DE MATERIAL PLÁSTICO Fabricação de produtos de borracha Fabricação de produtos de material plástico
-
-Divisão
-
-23
-
-FABRICAÇÃO DE PRODUTOS DE MINERAIS NÃO-METÁLICOS
-
-até 500 m²
-
-23.1 23.2
-
-Fabricação de vidro e de produtos do vidro Fabricação de cimento Fabricação de artefatos de concreto, cimento, fibrocimento, gesso e materiais semelhantes Fabricação de produtos cerâmicos Aparelhamento de pedras e fabricação de outros produtos de minerais não-metálicos
-
-120 250
-
-20.6 20.7 20.9
-
-Grupo
-
-23.3 23.4 23.9
-
-Divisão
-
-24
-
-METALURGIA
-
-Grupo
-
-24.1 24.2 24.3 24.4 24.5
-
-Divisão
-
-25
-
-Produção de ferro-gusa e de ferroligas Siderurgia Produção de tubos de aço, exceto tubos sem costura Metalurgia dos metais não-ferrosos Fundição FABRICAÇÃO DE PRODUTOS DE METAL, EXCETO MÁQUINAS E EQUIPAMENTOS Fabricação de estruturas metálicas e obras de caldeiraria pesada Fabricação de tanques, reservatórios metálicos e caldeiras Forjaria, estamparia, metalurgia do pó e serviços de tratamento de metais Fabricação de artigos de cutelaria, de serralheria e ferramentas Fabricação de equipamento bélico pesado, armas de fogo e munições Fabricação de produtos de metal não especificados anteriormente FABRICAÇÃO DE EQUIPAMENTOS DE INFORMÁTICA, PRODUTOS ELETRÔNICOS E ÓPTICOS Fabricação de componentes eletrônicos Fabricação de equipamentos de informática e periféricos Fabricação de equipamentos de comunicação Fabricação de aparelhos de recepção, reprodução, gravação e amplificação de áudio e vídeo Fabricação de aparelhos e instrumentos de medida, teste e controle; cronômetros e relógios Fabricação de aparelhos eletromédicos e eletroterapêuticos e equipamentos de irradiação
-
-25.1 25.2 25.3 Grupo
-
-25.4 25.5 25.9
-
-Divisão
-
-26 26.1 26.2 26.3
-
-Grupo
-
-26.4 26.5 26.6
-
-150 200 150 até 150 m² 120 120 até 200 m² 100 100
-
-187,5
-
-243,75
-
-250 325 187,5 243,75 de 150,01 até de 600,01 até 600 m² 1.200 m² 150 195 150 195 de 200,01 de 800,01 até até 800 m² 1.600 m² 125 162,5 125 162,5 de 500,01 de 2.000 até até 2.000 m² 4.000 m² 150 195 312,5 406,25
-
-100
-
-125
-
-162,5
-
-120
-
-150
-
-195
-
-120
-
-150
-
-195
-
-120 120
-
-de 500,01 até 2.000 m² 187,5 187,5 187,5 187,5 187,5 de 200,01 até 800 m² 150 150
-
-de 2.000 até 4.000 m² 243,75 243,75 243,75 243,75 243,75 de 800,01 até 1.600 m² 195 195
-
-120
-
-150
-
-195
-
-120
-
-150
-
-195
-
-250
-
-312,5
-
-406,25
-
-até 500 m² 150 150 150 150 150 até 200 m²
-
-120 até 100 m² 120 120 120
-
-150 195 de 100,01 até de 400,01 até 400 m² 800 m² 150 195 150 195 150 195
-
-120
-
-150
-
-195
-
-120
-
-150
-
-195
-
-120
-
-150
-
-195
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Divisão | 20 | FABRICAÇÃO DE PRODUTOS QUÍMICOS | até 300 m² | de 300,01 até 1.200 m² | de 1.200,01 até 2.400 m² |
+| Grupo | 20.1 | Fabricação de produtos químicos inorgânicos | 150 | 187,5 | 243,75 |
+|  | 20.2 | Fabricação de produtos químicos orgânicos | 150 | 187,5 | 243,75 |
+|  | 20.3 | Fabricação de resinas e elastômeros | 150 | 187,5 | 243,75 |
+|  | 20.4 | Fabricação de fibras artificiais e sintéticas | 150 | 187,5 | 243,75 |
+|  | 20.5 | Fabricação de defensivos agrícolas e desinfetantes domissanitários | 150 | 187,5 | 243,75 |
+|  | 20.6 | Fabricação de sabões, detergentes, produtos de limpeza, cosméticos, produtos de perfumaria e de higiene pessoal | 150 | 187,5 | 243,75 |
+|  | 20.7 | Fabricação de tintas, vernizes, esmaltes, lacas e produtos afins | 200 | 250 | 325 |
+|  | 20.9 | Fabricação de produtos e preparados químicos diversos | 150 | 187,5 | 243,75 |
+| Divisão | 21 | FABRICAÇÃO DE PRODUTOS FARMOQUÍMICOS E FARMACÊUTICOS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 21.1 | Fabricação de produtos farmoquímicos | 120 | 150 | 195 |
+|  | 21.2 | Fabricação de produtos farmacêuticos | 120 | 150 | 195 |
+| Divisão | 22 | FABRICAÇÃO DE PRODUTOS DE BORRACHA E DE MATERIAL PLÁSTICO | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 22.1 | Fabricação de produtos de borracha | 100 | 125 | 162,5 |
+|  | 22.2 | Fabricação de produtos de material plástico | 100 | 125 | 162,5 |
+| Divisão | 23 | FABRICAÇÃO DE PRODUTOS DE MINERAIS NÃO-METÁLICOS | até 500 m² | de 500,01 até 2.000 m² | de 2.000 até 4.000 m² |
+| Grupo | 23.1 | Fabricação de vidro e de produtos do vidro | 120 | 150 | 195 |
+|  | 23.2 | Fabricação de cimento | 250 | 312,5 | 406,25 |
+|  | 23.3 | Fabricação de artefatos de concreto, cimento, fibrocimento, gesso e materiais semelhantes | 100 | 125 | 162,5 |
+|  | 23.4 | Fabricação de produtos cerâmicos | 120 | 150 | 195 |
+|  | 23.9 | Aparelhamento de pedras e fabricação de outros produtos de minerais não-metálicos | 120 | 150 | 195 |
+| Divisão | 24 | METALURGIA | até 500 m² | de 500,01 até 2.000 m² | de 2.000 até 4.000 m² |
+| Grupo | 24.1 | Produção de ferro-gusa e de ferroligas | 150 | 187,5 | 243,75 |
+|  | 24.2 | Siderurgia | 150 | 187,5 | 243,75 |
+|  | 24.3 | Produção de tubos de aço, exceto tubos sem costura | 150 | 187,5 | 243,75 |
+|  | 24.4 | Metalurgia dos metais não-ferrosos | 150 | 187,5 | 243,75 |
+|  | 24.5 | Fundição | 150 | 187,5 | 243,75 |
+| Divisão | 25 | FABRICAÇÃO DE PRODUTOS DE METAL, EXCETO MÁQUINAS E EQUIPAMENTOS | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 25.1 | Fabricação de estruturas metálicas e obras de caldeiraria pesada | 120 | 150 | 195 |
+|  | 25.2 | Fabricação de tanques, reservatórios metálicos e caldeiras | 120 | 150 | 195 |
+|  | 25.3 | Forjaria, estamparia, metalurgia do pó e serviços de tratamento de metais | 120 | 150 | 195 |
+|  | 25.4 | Fabricação de artigos de cutelaria, de serralheria e ferramentas | 120 | 150 | 195 |
+|  | 25.5 | Fabricação de equipamento bélico pesado, armas de fogo e munições | 250 | 312,5 | 406,25 |
+|  | 25.9 | Fabricação de produtos de metal não especificados anteriormente | 120 | 150 | 195 |
+| Divisão | 26 | FABRICAÇÃO DE EQUIPAMENTOS DE INFORMÁTICA, PRODUTOS ELETRÔNICOS E ÓPTICOS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 26.1 | Fabricação de componentes eletrônicos | 120 | 150 | 195 |
+|  | 26.2 | Fabricação de equipamentos de informática e periféricos | 120 | 150 | 195 |
+|  | 26.3 | Fabricação de equipamentos de comunicação | 120 | 150 | 195 |
+|  | 26.4 | Fabricação de aparelhos de recepção, reprodução, gravação e amplificação de áudio e vídeo | 120 | 150 | 195 |
+|  | 26.5 | Fabricação de aparelhos e instrumentos de medida, teste e controle; cronômetros e relógios | 120 | 150 | 195 |
+|  | 26.6 | Fabricação de aparelhos eletromédicos e eletroterapêuticos e equipamentos de irradiação | 120 | 150 | 195 |
 
 74
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
-
-COD 26.7 26.8
-
-Divisão
-
-27 27.1 27.2 27.3
-
-Grupo
-
-27.4 27.5 27.9
-
-Divisão
-
-28 28.1 28.2 28.3
-
-Grupo
-
-28.4 28.5 28.6
-
-Divisão
-
-29 29.1 29.2
-
-Grupo
-
-29.3 29.4 29.5
-
-Divisão
-
-Grupo
-
-30 30.1 30.3 30.4 30.5 30.9
-
-Fabricação de equipamentos e instrumentos ópticos, fotográficos e cinematográficos Fabricação de mídias virgens, magnéticas e ópticas FABRICAÇÃO DE MÁQUINAS, APARELHOS E MATERIAIS ELÉTRICOS Fabricação de geradores, transformadores e motores elétricos Fabricação de pilhas, baterias e acumuladores elétricos Fabricação de equipamentos para distribuição e controle de energia elétrica Fabricação de lâmpadas e outros equipamentos de iluminação Fabricação de eletrodomésticos Fabricação de equipamentos e aparelhos elétricos não especificados anteriormente FABRICAÇÃO DE MÁQUINAS E EQUIPAMENTOS Fabricação de motores, bombas, compressores e equipamentos de transmissão Fabricação de máquinas e equipamentos de uso geral Fabricação de tratores e de máquinas e equipamentos para a agricultura e pecuária Fabricação de máquinas-ferramenta Fabricação de máquinas e equipamentos de uso na extração mineral e na construção Fabricação de máquinas e equipamentos de uso industrial específico FABRICAÇÃO DE VEÍCULOS AUTOMOTORES, REBOQUES E CARROCERIAS Fabricação de automóveis, camionetas e utilitários Fabricação de caminhões e ônibus Fabricação de cabines, carrocerias e reboques para veículos automotores Fabricação de peças e acessórios para veículos automotores Recondicionamento e recuperação de motores para veículos automotores FABRICAÇÃO DE OUTROS EQUIPAMENTOS DE TRANSPORTE, EXCETO VEÍCULOS AUTOMOTORES Construção de embarcações Fabricação de veículos ferroviários Fabricação de aeronaves Fabricação de veículos militares de combate Fabricação de equipamentos de transporte não especificados anteriormente
-
-Divisão
-
-31
-
-FABRICAÇÃO DE MÓVEIS
-
-Grupo
-
-31.0
-
-Fabricação de móveis
-
-Divisão
-
-32
-
-FABRICAÇÃO DE PRODUTOS DIVERSOS
-
-Grupo
-
-32.1 32.2 32.3 32.4
-
-Fabricação de artigos de joalheria, bijuteria e semelhantes Fabricação de instrumentos musicais Fabricação de artefatos para pesca e esporte Fabricação de brinquedos e jogos recreativos Fabricação de instrumentos e materiais para uso médico e odontológico e de artigos ópticos Fabricação de produtos diversos MANUTENÇÃO, REPARAÇÃO E INSTALAÇÃO DE MÁQUINAS E EQUIPAMENTOS Manutenção e reparação de máquinas e equipamentos Instalação de máquinas e equipamentos
-
-32.5 32.9 Divisão
-
-33
-
-Grupo
-
-33.1 33.2
-
-CLASSIFICAÇÃO / VLR ANUAL
-
-DENOMINAÇÃO - TABELA CNAE 120 120 até 150 m² 120 120
-
-150
-
-195
-
-150 195 de 150,01 até de 600,01 até 600 m² 1.200 m² 150 195 150 195
-
-120
-
-150
-
-195
-
-120 180
-
-150 225
-
-195 292,5
-
-150
-
-195
-
-120 até 150 m²
-
-de 150,01 até de 600,01 até 600 m² 1.200 m²
-
-120
-
-150
-
-195
-
-120
-
-150
-
-195
-
-250
-
-312,5
-
-406,25
-
-120
-
-150
-
-195
-
-180
-
-225
-
-292,5
-
-180
-
-225
-
-292,5
-
-300 300
-
-de 500,01 até 2.000 m² 375 375
-
-de 2.000 até 4.000 m² 487,5 487,5
-
-250
-
-312,5
-
-406,25
-
-200
-
-250
-
-325
-
-100
-
-125
-
-162,5
-
-200 250 300 300
-
-de 400,01 até 1.600 m² 250 312,5 375 375
-
-de 1.600,01 a 3.200 m² 325 406,25 487,5 487,5
-
-200
-
-250
-
-325
-
-até 500 m²
-
-até 400 m²
-
-até 150 m² 90 até 150 m² 80 80 80 80
-
-de 150,01 até de 600,01 até 600 m² 1.200 m² 112,5 146,25 de 150,01 até de 600,01 até 600 m² 1.200 m² 100 130 100 130 100 130 100 130
-
-100
-
-125
-
-162,5
-
-80
-
-100 de 75,01 até 300 m² 100 100
-
-130 de 300,01 até 600 m² 130 130
-
-até 75 m² 80 80
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 26.7 | Fabricação de equipamentos e instrumentos ópticos, fotográficos e cinematográficos | 120 | 150 | 195 |
+|  | 26.8 | Fabricação de mídias virgens, magnéticas e ópticas | 120 | 150 | 195 |
+| Divisão | 27 | FABRICAÇÃO DE MÁQUINAS, APARELHOS E MATERIAIS ELÉTRICOS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 27.1 | Fabricação de geradores, transformadores e motores elétricos | 120 | 150 | 195 |
+|  | 27.2 | Fabricação de pilhas, baterias e acumuladores elétricos | 120 | 150 | 195 |
+|  | 27.3 | Fabricação de equipamentos para distribuição e controle de energia elétrica | 120 | 150 | 195 |
+|  | 27.4 | Fabricação de lâmpadas e outros equipamentos de iluminação | 120 | 150 | 195 |
+|  | 27.5 | Fabricação de eletrodomésticos | 180 | 225 | 292,5 |
+|  | 27.9 | Fabricação de equipamentos e aparelhos elétricos não especificados anteriormente | 120 | 150 | 195 |
+| Divisão | 28 | FABRICAÇÃO DE MÁQUINAS E EQUIPAMENTOS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 28.1 | Fabricação de motores, bombas, compressores e equipamentos de transmissão | 120 | 150 | 195 |
+|  | 28.2 | Fabricação de máquinas e equipamentos de uso geral | 120 | 150 | 195 |
+|  | 28.3 | Fabricação de tratores e de máquinas e equipamentos para a agricultura e pecuária | 250 | 312,5 | 406,25 |
+|  | 28.4 | Fabricação de máquinas-ferramenta | 120 | 150 | 195 |
+|  | 28.5 | Fabricação de máquinas e equipamentos de uso na extração mineral e na construção | 180 | 225 | 292,5 |
+|  | 28.6 | Fabricação de máquinas e equipamentos de uso industrial específico | 180 | 225 | 292,5 |
+| Divisão | 29 | FABRICAÇÃO DE VEÍCULOS AUTOMOTORES, REBOQUES E CARROCERIAS | até 500 m² | de 500,01 até 2.000 m² | de 2.000 até 4.000 m² |
+| Grupo | 29.1 | Fabricação de automóveis, camionetas e utilitários | 300 | 375 | 487,5 |
+|  | 29.2 | Fabricação de caminhões e ônibus | 300 | 375 | 487,5 |
+|  | 29.3 | Fabricação de cabines, carrocerias e reboques para veículos automotores | 250 | 312,5 | 406,25 |
+|  | 29.4 | Fabricação de peças e acessórios para veículos automotores | 200 | 250 | 325 |
+|  | 29.5 | Recondicionamento e recuperação de motores para veículos automotores | 100 | 125 | 162,5 |
+| Divisão | 30 | FABRICAÇÃO DE OUTROS EQUIPAMENTOS DE TRANSPORTE, EXCETO VEÍCULOS AUTOMOTORES | até 400 m² | de 400,01 até 1.600 m² | de 1.600,01 a 3.200 m² |
+| Grupo | 30.1 | Construção de embarcações | 200 | 250 | 325 |
+|  | 30.3 | Fabricação de veículos ferroviários | 250 | 312,5 | 406,25 |
+|  | 30.4 | Fabricação de aeronaves | 300 | 375 | 487,5 |
+|  | 30.5 | Fabricação de veículos militares de combate | 300 | 375 | 487,5 |
+|  | 30.9 | Fabricação de equipamentos de transporte não especificados anteriormente | 200 | 250 | 325 |
+| Divisão | 31 | FABRICAÇÃO DE MÓVEIS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 31.0 | Fabricação de móveis | 90 | 112,5 | 146,25 |
+| Divisão | 32 | FABRICAÇÃO DE PRODUTOS DIVERSOS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 32.1 | Fabricação de artigos de joalheria, bijuteria e semelhantes | 80 | 100 | 130 |
+|  | 32.2 | Fabricação de instrumentos musicais | 80 | 100 | 130 |
+|  | 32.3 | Fabricação de artefatos para pesca e esporte | 80 | 100 | 130 |
+|  | 32.4 | Fabricação de brinquedos e jogos recreativos | 80 | 100 | 130 |
+|  | 32.5 | Fabricação de instrumentos e materiais para uso médico e odontológico e de artigos ópticos | 100 | 125 | 162,5 |
+|  | 32.9 | Fabricação de produtos diversos | 80 | 100 | 130 |
+| Divisão | 33 | MANUTENÇÃO, REPARAÇÃO E INSTALAÇÃO DE MÁQUINAS E EQUIPAMENTOS | até 75 m² | de 75,01 até 300 m² | de 300,01 até 600 m² |
+| Grupo | 33.1 | Manutenção e reparação de máquinas e equipamentos | 80 | 100 | 130 |
+|  | 33.2 | Instalação de máquinas e equipamentos | 80 | 100 | 130 |
 
 75
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
-
-COD
-
-Seção
-
-ELETRICIDADE E GÁS
-
-35
-
-ELETRICIDADE, GÁS E OUTRAS UTILIDADES
-
-35.1
-
-Geração, transmissão e distribuição de energia elétrica Produção e distribuição de combustíveis gasosos por redes urbanas Produção e distribuição de vapor, água quente e ar condicionado ÁGUA, ESGOTO, ATIVIDADES DE GESTÃO DE RESÍDUOS E DESCONTAMINAÇÃO
-
-Divisão
-
-Grupo
-
-35.2 35.3
-
-DENOMINAÇÃO - TABELA CNAE
-
-CLASSIFICAÇÃO / VLR ANUAL PEQUENO MEDIO GRANDE de 200,01 de 800,01 até até 200 m² até 800 m² 1.600 m² 700 875 1.137,5 500
-
-625
-
-812,5
-
-500
-
-625
-
-812,5
-
-PEQUENO
-
-MEDIO
-
-GRANDE
-
-de 200,01 até 800 m² 375 de 200,01 até 800 m² 250 de 200,01 até 800 m² 250 250 150 de 200,01 até 800 m² 250 MEDIO de 100,01 até 400 m² 225 350 de 100,01 até 400 m²
-
-de 800,01 até 1.600 m² 487,5 de 800,01 até 1.600 m² 325 de 800,01 até 1.600 m² 325 325 195 de 800,01 até 1.600 m² 325 GRANDE de 400,01 até 800 m² 292,5 455 de 400,01 até 800 m²
-
-180
-
-225
-
-292,5
-
-250
-
-312,5
-
-406,25
-
-Seção
-
-Divisão
-
-36
-
-CAPTAÇÃO, TRATAMENTO E DISTRIBUIÇÃO DE ÁGUA
-
-Grupo
-
-36.0
-
-Captação, tratamento e distribuição de água
-
-300
-
-Divisão
-
-37
-
-ESGOTO E ATIVIDADES RELACIONADAS
-
-até 200 m²
-
-Grupo
-
-37.0
-
-Divisão
-
-38
-
-Grupo
-
-38.1 38.2 38.3
-
-200 PEQUENO até 100 m²
-
-Divisão
-
-39
-
-Grupo Seção
-
-39.0 F
-
-Esgoto e atividades relacionadas COLETA, TRATAMENTO E DISPOSIÇÃO DE RESÍDUOS; RECUPERAÇÃO DE MATERIAIS Coleta de resíduos Tratamento e disposição de resíduos Recuperação de materiais DESCONTAMINAÇÃO E OUTROS SERVIÇOS DE GESTÃO DE RESÍDUOS Descontaminação e outros serviços de gestão de resíduos CONSTRUÇÃO
-
-Divisão
-
-41
-
-CONSTRUÇÃO DE EDIFÍCIOS
-
-Grupo
-
-41.1 41.2
-
-Incorporação de empreendimentos imobiliários Construção de edifícios
-
-Divisão
-
-42
-
-OBRAS DE INFRA-ESTRUTURA
-
-42.9
-
-Construção de rodovias, ferrovias, obras urbanas e obras-de-arte especiais Obras de infraestrutura para energia elétrica, telecomunicações, água, esgoto e transporte por dutos Construção de outras obras de infraestrutura
-
-43
-
-SERVIÇOS ESPECIALIZADOS PARA CONSTRUÇÃO
-
-43.1
-
-Demolição e preparação do terreno Instalações elétricas, hidráulicas e outras instalações em construções Obras de acabamento Outros serviços especializados para construção COMÉRCIO; REPARAÇÃO DE VEÍCULOS AUTOMOTORES E MOTOCICLETAS COMÉRCIO E REPARAÇÃO DE VEÍCULOS AUTOMOTORES E MOTOCICLETAS Comércio de veículos automotores Manutenção e reparação de veículos automotores Comércio de peças e acessórios para veículos automotores Comércio, manutenção e reparação de motocicletas, peças e acessórios COMÉRCIO POR ATACADO, EXCETO VEÍCULOS AUTOMOTORES E MOTOCICLETAS Representantes comerciais e agentes do comércio, exceto de veículos automotores e motocicletas Comércio atacadista de matérias-primas agrícolas e animais vivos Comércio atacadista especializado em produtos alimentícios, bebidas e fumo Comércio atacadista de produtos de consumo não-alimentar
-
-42.1 Grupo
-
-Divisão
-
-Grupo
-
-42.2
-
-43.2 43.3 43.9
-
-Seção
-
-Divisão
-
-45
-
-Grupo
-
-45.1 45.2 45.3 45.4
-
-Divisão
-
-46 46.1
-
-Grupo
-
-46.2 46.3 46.4
-
-até 200 m²
-
-200 até 200 m² 200 200 120 até 200 m²
-
-180 280 até 100 m²
-
-250 até 100 m² 120
-
-312,5 406,25 de 100,01 até de 400,01 até 400 m² 800 m² 150 195
-
-120
-
-150
-
-195
-
-120 120
-
-150 150
-
-195 195
-
-PEQUENO
-
-MEDIO
-
-GRANDE
-
-até 150 m² 320 80 100
-
-de 150,01 até de 600,01 até 600 m² 1.200 m² 400 520 100 130 125 162,5
-
-70
-
-87,5
-
-113,75
-
-até 200 m²
-
-de 200,01 até 800 m²
-
-de 800,01 até 1.600 m²
-
-80
-
-100
-
-130
-
-100
-
-125
-
-162,5
-
-100
-
-125
-
-162,5
-
-100
-
-125
-
-162,5
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Seção | D | ELETRICIDADE E GÁS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 35 | ELETRICIDADE, GÁS E OUTRAS UTILIDADES | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 35.1 | Geração, transmissão e distribuição de energia elétrica | 700 | 875 | 1.137,5 |
+|  | 35.2 | Produção e distribuição de combustíveis gasosos por redes urbanas | 500 | 625 | 812,5 |
+|  | 35.3 | Produção e distribuição de vapor, água quente e ar condicionado | 500 | 625 | 812,5 |
+| Seção | E | ÁGUA, ESGOTO, ATIVIDADES DE GESTÃO DE RESÍDUOS E DESCONTAMINAÇÃO | PEQUENO | MEDIO | GRANDE |
+| Divisão | 36 | CAPTAÇÃO, TRATAMENTO E DISTRIBUIÇÃO DE ÁGUA | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 36.0 | Captação, tratamento e distribuição de água | 300 | 375 | 487,5 |
+| Divisão | 37 | ESGOTO E ATIVIDADES RELACIONADAS | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 37.0 | Esgoto e atividades relacionadas | 200 | 250 | 325 |
+| Divisão | 38 | COLETA, TRATAMENTO E DISPOSIÇÃO DE RESÍDUOS; RECUPERAÇÃO DE MATERIAIS | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 38.1 | Coleta de resíduos | 200 | 250 | 325 |
+|  | 38.2 | Tratamento e disposição de resíduos | 200 | 250 | 325 |
+|  | 38.3 | Recuperação de materiais | 120 | 150 | 195 |
+| Divisão | 39 | DESCONTAMINAÇÃO E OUTROS SERVIÇOS DE GESTÃO DE RESÍDUOS | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 39.0 | Descontaminação e outros serviços de gestão de resíduos | 200 | 250 | 325 |
+| Seção | F | CONSTRUÇÃO | PEQUENO | MEDIO | GRANDE |
+| Divisão | 41 | CONSTRUÇÃO DE EDIFÍCIOS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 41.1 | Incorporação de empreendimentos imobiliários | 180 | 225 | 292,5 |
+|  | 41.2 | Construção de edifícios | 280 | 350 | 455 |
+| Divisão | 42 | OBRAS DE INFRA-ESTRUTURA | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 42.1 | Construção de rodovias, ferrovias, obras urbanas e obras-de-arte especiais | 180 | 225 | 292,5 |
+|  | 42.2 | Obras de infraestrutura para energia elétrica, telecomunicações, água, esgoto e transporte por dutos | 250 | 312,5 | 406,25 |
+|  | 42.9 | Construção de outras obras de infraestrutura | 250 | 312,5 | 406,25 |
+| Divisão | 43 | SERVIÇOS ESPECIALIZADOS PARA CONSTRUÇÃO | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 43.1 | Demolição e preparação do terreno | 120 | 150 | 195 |
+|  | 43.2 | Instalações elétricas, hidráulicas e outras instalações em construções | 120 | 150 | 195 |
+|  | 43.3 | Obras de acabamento | 120 | 150 | 195 |
+|  | 43.9 | Outros serviços especializados para construção | 120 | 150 | 195 |
+| Seção | G | COMÉRCIO; REPARAÇÃO DE VEÍCULOS AUTOMOTORES E MOTOCICLETAS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 45 | COMÉRCIO E REPARAÇÃO DE VEÍCULOS AUTOMOTORES E MOTOCICLETAS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 45.1 | Comércio de veículos automotores | 320 | 400 | 520 |
+|  | 45.2 | Manutenção e reparação de veículos automotores | 80 | 100 | 130 |
+|  | 45.3 | Comércio de peças e acessórios para veículos automotores | 100 | 125 | 162,5 |
+|  | 45.4 | Comércio, manutenção e reparação de motocicletas, peças e acessórios | 70 | 87,5 | 113,75 |
+| Divisão | 46 | COMÉRCIO POR ATACADO, EXCETO VEÍCULOS AUTOMOTORES E MOTOCICLETAS | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 46.1 | Representantes comerciais e agentes do comércio, exceto de veículos automotores e motocicletas | 80 | 100 | 130 |
+|  | 46.2 | Comércio atacadista de matérias-primas agrícolas e animais vivos | 100 | 125 | 162,5 |
+|  | 46.3 | Comércio atacadista especializado em produtos alimentícios, bebidas e fumo | 100 | 125 | 162,5 |
+|  | 46.4 | Comércio atacadista de produtos de consumo não-alimentar | 100 | 125 | 162,5 |
 
 76
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
-
-COD 46.5 46.6 46.7
-
-Divisão
-
-46.8 46.9 47
-
-47.1
-
-Comércio atacadista de equipamentos e produtos de tecnologias de informação e comunicação Comércio atacadista de máquinas, aparelhos e equipamentos, exceto de tecnologias de informação e comunicação Comércio atacadista de madeira, ferragens, ferramentas, material elétrico e material de construção Comércio atacadista especializado em outros produtos Comércio atacadista não-especializado COMÉRCIO VAREJISTA Comércio varejista não-especializado Comércio varejista de mercadorias em geral, com 47.11-3 predominância de produtos alimentícios hipermercados e supermercados 47.12-1
-
-47.13-0
-
-47.2
-
-CLASSIFICAÇÃO / VLR ANUAL
-
-DENOMINAÇÃO - TABELA CNAE 100
-
-125
-
-162,5
-
-100
-
-125
-
-162,5
-
-100
-
-125
-
-162,5
-
-100 100 DIVERSOS DIVERSOS
-
-125 125 DIVERSOS DIVERSOS de 200,01 até 800 m² 400 de 75,01 até 300 m² 100 de 100,01 até 400 m² 100 de 75,01 até 300 m² 75 de 200,01 até 800 m² 375 de 100,01 até 400 m² 125 de 100,01 até 400 m²
-
-162,5 162,5 DIVERSOS DIVERSOS de 800,01 até 1.600 m² 520 de 300,01 até 600 m² 130 de 400,01 até 800 m² 130 de 300,01 até 600 m² 97,5 de 800,01 até 1.600 m² 487,5 de 400,01 até 800 m² 162,5 de 400,01 até 800 m²
-
-80
-
-100
-
-130
-
-80
-
-100
-
-130
-
-250
-
-312,5
-
-406,25
-
-100
-
-125
-
-162,5
-
-80
-
-100
-
-130
-
-100
-
-125
-
-162,5
-
-60
-
-75
-
-97,5
-
-100
-
-130
-
-até 200 m² 320
-
-Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios minimercados, mercearias e armazéns
-
-até 75 m²
-
-Comércio varejista de mercadorias em geral, sem predominância de produtos alimentícios
-
-até 100 m²
-
-Comércio varejista de produtos alimentícios, bebidas e fumo
-
-80
-
-80 até 75 m² 60
-
-47.3
-
-Comércio varejista de combustíveis para veículos automotores
-
-até 200 m² 300
-
-47.4
-
-Comércio varejista de material de construção
-
-47.5
-
-Comércio varejista de equipamentos de informática e comunicação; equipamentos e artigos de uso doméstico Comércio varejista especializado de equipamentos e 47.51-2 suprimentos de informática Comércio varejista especializado de equipamentos de 47.52-1 telefonia e comunicação Comércio varejista especializado de eletrodomésticos e 47.53-9 equipamentos de áudio e vídeo Comércio varejista especializado de móveis, colchoaria 47.54-7 e artigos de iluminação Comércio varejista especializado de tecidos e artigos 47.55-5 de cama, mesa e banho Comércio varejista especializado de instrumentos 47.56-3 musicais e acessórios Comércio varejista especializado de peças e 47.57-1 acessórios para aparelhos eletroeletrônicos para uso doméstico, exceto informática e comunicação Comércio varejista de artigos de uso doméstico não 47.59-8 especificados anteriormente
-
-até 100 m² 100
-
-Grupo
-
-47.6
-
-Comércio varejista de artigos culturais, recreativos e esportivos
-
-até 100 m²
-
-80 até 100 m² 80
-
-47.7
-
-Comércio varejista de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ópticos e ortopédicos
-
-47.8
-
-Comércio varejista de produtos novos não especificados anteriormente e de produtos usados 47.81-4 Comércio varejista de artigos do vestuário e acessórios 47.82-2 Comércio varejista de calçados e artigos de viagem 47.83-1 Comércio varejista de joias e relógios 47.84-9 Comércio varejista de gás liquefeito de petróleo (GLP) 47.85-7 Comércio varejista de artigos usados
-
-até 100 m² 80 até 75 m² 80 80 100 120 60
-
-de 100,01 até de 400,01 até 400 m² 800 m² 100 130 de 100,01 até de 400,01 até 400 m² 800 m² 100 130 de 75,01 de 300,01 até até 300 m² 600 m² 100 130 100 130 120 162,5 150 195 75 97,5
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE |  | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | 46.5 | Comércio atacadista de equipamentos e produtos de tecnologias de informação e comunicação |  | 100 | 125 | 162,5 |
+|  | 46.6 | Comércio atacadista de máquinas, aparelhos e equipamentos, exceto de tecnologias de informação e comunicação |  | 100 | 125 | 162,5 |
+|  | 46.7 | Comércio atacadista de madeira, ferragens, ferramentas, material elétrico e material de construção |  | 100 | 125 | 162,5 |
+|  | 46.8 | Comércio atacadista especializado em outros produtos |  | 100 | 125 | 162,5 |
+|  | 46.9 | Comércio atacadista não-especializado |  | 100 | 125 | 162,5 |
+| Divisão | 47 | COMÉRCIO VAREJISTA |  | DIVERSOS | DIVERSOS | DIVERSOS |
+| Grupo | 47.1 | Comércio varejista não-especializado |  | DIVERSOS | DIVERSOS | DIVERSOS |
+|  |  | 47.11-3 | Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - hipermercados e supermercados | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+|  |  |  |  | 320 | 400 | 520 |
+|  |  | 47.12-1 | Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - minimercados, mercearias e armazéns | até 75 m² | de 75,01 até 300 m² | de 300,01 até 600 m² |
+|  |  |  |  | 80 | 100 | 130 |
+|  |  | 47.13-0 | Comércio varejista de mercadorias em geral, sem predominância de produtos alimentícios | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+|  |  |  |  | 80 | 100 | 130 |
+|  | 47.2 | Comércio varejista de produtos alimentícios, bebidas e fumo |  | até 75 m² | de 75,01 até 300 m² | de 300,01 até 600 m² |
+|  |  |  |  | 60 | 75 | 97,5 |
+|  | 47.3 | Comércio varejista de combustíveis para veículos automotores |  | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+|  |  |  |  | 300 | 375 | 487,5 |
+|  | 47.4 | Comércio varejista de material de construção |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+|  |  |  |  | 100 | 125 | 162,5 |
+|  | 47.5 | Comércio varejista de equipamentos de informática e comunicação; equipamentos e artigos de uso doméstico |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+|  |  | 47.51-2 | Comércio varejista especializado de equipamentos e suprimentos de informática | 80 | 100 | 130 |
+|  |  | 47.52-1 | Comércio varejista especializado de equipamentos de telefonia e comunicação | 80 | 100 | 130 |
+|  |  | 47.53-9 | Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo | 250 | 312,5 | 406,25 |
+|  |  | 47.54-7 | Comércio varejista especializado de móveis, colchoaria e artigos de iluminação | 100 | 125 | 162,5 |
+|  |  | 47.55-5 | Comércio varejista especializado de tecidos e artigos de cama, mesa e banho | 80 | 100 | 130 |
+|  |  | 47.56-3 | Comércio varejista especializado de instrumentos musicais e acessórios | 100 | 125 | 162,5 |
+|  |  | 47.57-1 | Comércio varejista especializado de peças e acessórios para aparelhos eletroeletrônicos para uso doméstico, exceto informática e comunicação | 60 | 75 | 97,5 |
+|  |  | 47.59-8 | Comércio varejista de artigos de uso doméstico não especificados anteriormente | 80 | 100 | 130 |
+|  | 47.6 | Comércio varejista de artigos culturais, recreativos e esportivos |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+|  |  |  |  | 80 | 100 | 130 |
+|  | 47.7 | Comércio varejista de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ópticos e ortopédicos |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+|  |  |  |  | 80 | 100 | 130 |
+|  | 47.8 | Comércio varejista de produtos novos não especificados anteriormente e de produtos usados |  | até 75 m² | de 75,01 até 300 m² | de 300,01 até 600 m² |
+|  |  | 47.81-4 | Comércio varejista de artigos do vestuário e acessórios | 80 | 100 | 130 |
+|  |  | 47.82-2 | Comércio varejista de calçados e artigos de viagem | 80 | 100 | 130 |
+|  |  | 47.83-1 | Comércio varejista de joias e relógios | 100 | 120 | 162,5 |
+|  |  | 47.84-9 | Comércio varejista de gás liquefeito de petróleo (GLP) | 120 | 150 | 195 |
+|  |  | 47.85-7 | Comércio varejista de artigos usados | 60 | 75 | 97,5 |
 
 77
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
-
-COD
-
-CLASSIFICAÇÃO / VLR ANUAL
-
-DENOMINAÇÃO - TABELA CNAE 47.89-0
-
-Comércio varejista de outros produtos novos não especificados anteriormente
-
-70 até 50 m²
-
-47.9
-
-Comércio ambulante e outros tipos de comércio varejista
-
-Seção
-
-TRANSPORTE, ARMAZENAGEM E CORREIO
-
-50 PEQUENO
-
-Divisão
-
-49
-
-TRANSPORTE TERRESTRE
-
-até 100 m²
-
-Grupo
-
-49.1 49.2 49.3 49.4 49.5
-
-Transporte ferroviário e metroferroviário Transporte rodoviário de passageiros Transporte rodoviário de carga Transporte dutoviário Trens turísticos, teleféricos e similares
-
-Divisão
-
-50
-
-TRANSPORTE AQUAVIÁRIO
-
-50.1 50.2 50.3 50.9
-
-Transporte marítimo de cabotagem e longo curso Transporte por navegação interior Navegação de apoio Outros transportes aquaviários
-
-Divisão
-
-51
-
-TRANSPORTE AÉREO
-
-Grupo
-
-51.1 51.2 51.3
-
-Divisão
-
-52
-
-Transporte aéreo de passageiros Transporte aéreo de carga Transporte espacial ARMAZENAMENTO E ATIVIDADES AUXILIARES DOS TRANSPORTES Armazenamento, carga e descarga 52.11-7 Armazenamento 52.12-5 Carga e descarga
-
-Grupo
-
-52.1
-
-52.2
-
-Atividades auxiliares dos transportes terrestres
-
-250 80 200 150 100 até 150 m² 200 150 80 150 até 100 m² 350 350 500 até 100 m² 100 250 até 100 m²
-
-52.3 52.4 52.5
-
-Concessionárias de rodovias, pontes, túneis e serviços relacionados 52.22-2 Terminais rodoviários e ferroviários 52.23-1 Estacionamento de veículos Atividades auxiliares dos transportes terrestres não 52.29-0 especificadas anteriormente Atividades auxiliares dos transportes aquaviários Atividades auxiliares dos transportes aéreos Atividades relacionadas à organização do transporte de carga
-
-53
-
-CORREIO E OUTRAS ATIVIDADES DE ENTREGA
-
-até 200 m²
-
-Seção
-
-53.1 53.2 I
-
-Atividades de Correio Atividades de malote e de entrega ALOJAMENTO E ALIMENTAÇÃO
-
-400 80 PEQUENO
-
-Divisão
-
-55
-
-ALOJAMENTO
-
-até 150 m²
-
-Grupo
-
-55.1 55.9
-
-Hotéis e similares Outros tipos de alojamento não especificados anteriormente
-
-52.21-4 Grupo
-
-Divisão Grupo
-
-Divisão
-
-113,75 de 200,01 até 400 m² 81,25 GRANDE de 400,01 até 800 m² 406,25 130 325 243,75 162,5 de 600,01 até 1.200 m² 325 243,75 130 243,75 de 400,01 até 800 m² 568,75 568,75 812,5
-
-de 100,01 até de 400,01 até 400 m² 800 m² 125 162,5 312,5 406,25 de 100,01 até de 400,01 até 400 m² 800 m²
-
-100
-
-125
-
-162,5
-
-80 400
-
-100 500
-
-130 650
-
-60
-
-75
-
-97,5
-
-100 100 250
-
-125 125 312,5 de 200,01 até 800 m² 500 100 MEDIO de 150,01 até 600 m² 250 125 de 100,01 até 400 m² 100 62,5 MEDIO de 100,01 até 400 m²
-
-162,5 162,5 406,25 de 800,01 até 1.600 m² 650 130 GRANDE de 600,01 até 1.200 m² 325 162,5 de 400,01 até 800 m² 130 81,25 GRANDE de 400,01 até 800 m²
-
-200 100
-
-56
-
-ALIMENTAÇÃO
-
-até 100 m²
-
-Seção
-
-56.1 56.2 J
-
-Restaurantes e outros serviços de alimentação e bebidas Serviços de catering, bufê e outros serviços de comida preparada INFORMAÇÃO E COMUNICAÇÃO
-
-80 50 PEQUENO
-
-Divisão
-
-58
-
-EDIÇÃO E EDIÇÃO INTEGRADA À IMPRESSÃO
-
-até 100 m²
-
-Grupo
-
-87,5 de 50,01 até 200 m² 62,5 MEDIO de 100,01 até 400 m² 312,5 100 250 187,5 125 de 150,01 até 600 m² 250 187,5 100 187,5 de 100,01 até 400 m² 437,5 437,5 825
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE |  | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | 47.89-0 | Comércio varejista de outros produtos novos não especificados anteriormente | 70 | 87,5 | 113,75 |
+|  | 47.9 | Comércio ambulante e outros tipos de comércio varejista |  | até 50 m² | de 50,01 até 200 m² | de 200,01 até 400 m² |
+|  |  |  |  | 50 | 62,5 | 81,25 |
+| Seção | H | TRANSPORTE, ARMAZENAGEM E CORREIO |  | PEQUENO | MEDIO | GRANDE |
+| Divisão | 49 | TRANSPORTE TERRESTRE |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 49.1 | Transporte ferroviário e metroferroviário |  | 250 | 312,5 | 406,25 |
+|  | 49.2 | Transporte rodoviário de passageiros |  | 80 | 100 | 130 |
+|  | 49.3 | Transporte rodoviário de carga |  | 200 | 250 | 325 |
+|  | 49.4 | Transporte dutoviário |  | 150 | 187,5 | 243,75 |
+|  | 49.5 | Trens turísticos, teleféricos e similares |  | 100 | 125 | 162,5 |
+| Divisão | 50 | TRANSPORTE AQUAVIÁRIO |  | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 50.1 | Transporte marítimo de cabotagem e longo curso |  | 200 | 250 | 325 |
+|  | 50.2 | Transporte por navegação interior |  | 150 | 187,5 | 243,75 |
+|  | 50.3 | Navegação de apoio |  | 80 | 100 | 130 |
+|  | 50.9 | Outros transportes aquaviários |  | 150 | 187,5 | 243,75 |
+| Divisão | 51 | TRANSPORTE AÉREO |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 51.1 | Transporte aéreo de passageiros |  | 350 | 437,5 | 568,75 |
+|  | 51.2 | Transporte aéreo de carga |  | 350 | 437,5 | 568,75 |
+|  | 51.3 | Transporte espacial |  | 500 | 825 | 812,5 |
+| Divisão | 52 | ARMAZENAMENTO E ATIVIDADES AUXILIARES DOS TRANSPORTES |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 52.1 | Armazenamento, carga e descarga |  |  |  |  |
+|  |  | 52.11-7 | Armazenamento | 100 | 125 | 162,5 |
+|  |  | 52.12-5 | Carga e descarga | 250 | 312,5 | 406,25 |
+|  | 52.2 | Atividades auxiliares dos transportes terrestres |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+|  |  | 52.21-4 | Concessionárias de rodovias, pontes, túneis e serviços relacionados | 100 | 125 | 162,5 |
+|  |  | 52.22-2 | Terminais rodoviários e ferroviários | 80 | 100 | 130 |
+|  |  | 52.23-1 | Estacionamento de veículos | 400 | 500 | 650 |
+|  |  | 52.29-0 | Atividades auxiliares dos transportes terrestres não especificadas anteriormente | 60 | 75 | 97,5 |
+|  | 52.3 | Atividades auxiliares dos transportes aquaviários |  | 100 | 125 | 162,5 |
+|  | 52.4 | Atividades auxiliares dos transportes aéreos |  | 100 | 125 | 162,5 |
+|  | 52.5 | Atividades relacionadas à organização do transporte de carga |  | 250 | 312,5 | 406,25 |
+| Divisão | 53 | CORREIO E OUTRAS ATIVIDADES DE ENTREGA |  | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 53.1 | Atividades de Correio |  | 400 | 500 | 650 |
+|  | 53.2 | Atividades de malote e de entrega |  | 80 | 100 | 130 |
+| Seção | I | ALOJAMENTO E ALIMENTAÇÃO |  | PEQUENO | MEDIO | GRANDE |
+| Divisão | 55 | ALOJAMENTO |  | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 55.1 | Hotéis e similares |  | 200 | 250 | 325 |
+|  | 55.9 | Outros tipos de alojamento não especificados anteriormente |  | 100 | 125 | 162,5 |
+| Divisão | 56 | ALIMENTAÇÃO |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 56.1 | Restaurantes e outros serviços de alimentação e bebidas |  | 80 | 100 | 130 |
+|  | 56.2 | Serviços de catering, bufê e outros serviços de comida preparada |  | 50 | 62,5 | 81,25 |
+| Seção | J | INFORMAÇÃO E COMUNICAÇÃO |  | PEQUENO | MEDIO | GRANDE |
+| Divisão | 58 | EDIÇÃO E EDIÇÃO INTEGRADA À IMPRESSÃO |  | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
 
 78
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
-
-80
-
-CLASSIFICAÇÃO / VLR ANUAL 100
-
-130
-
-80
-
-100
-
-130
-
-COD
-
-DENOMINAÇÃO - TABELA CNAE
-
-58.1
-
-até 100 m²
-
-59.2
-
-Edição de livros, jornais, revistas e outras atividades de edição Edição integrada à impressão de livros, jornais, revistas e outras publicações ATIVIDADES CINEMATOGRÁFICAS, PRODUÇÃO DE VÍDEOS E DE PROGRAMAS DE TELEVISÃO; GRAVAÇÃO DE SOM E EDIÇÃO DE MÚSICA Atividades cinematográficas, produção de vídeos e de programas de televisão Atividades de gravação de som e de edição de música
-
-Divisão
-
-60
-
-ATIVIDADES DE RÁDIO E DE TELEVISÃO
-
-até 200 m²
-
-Grupo
-
-60.1 60.2
-
-Atividades de rádio Atividades de televisão
-
-250 500
-
-Divisão
-
-61
-
-TELECOMUNICAÇÕES
-
-até 100 m²
-
-Grupo
-
-61.1 61.2 61.3 61.4 61.9
-
-Divisão
-
-62
-
-Grupo
-
-62.0
-
-Telecomunicações por fio Telecomunicações sem fio Telecomunicações por satélite Operadoras de televisão por assinatura Outras atividades de telecomunicações ATIVIDADES DOS SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO Atividades dos serviços de tecnologia da informação
-
-Divisão
-
-63
-
-ATIVIDADES DE PRESTAÇÃO DE SERVIÇOS DE INFORMAÇÃO
-
-Grupo
-
-Divisão
-
-Grupo
-
-Grupo
-
-58.2 59 59.1
-
-63.1 63.9
-
-Tratamento de dados, hospedagem na internet e outras atividades relacionadas Outras atividades de prestação de serviços de informação ATIVIDADES FINANCEIRAS, DE SEGUROS E SERVIÇOS RELACIONADOS
-
-80
-
-100
-
-130
-
-80
-
-100 de 200,01 até 800 m² 312,5 625 de 100,01 até 400 m² 375 375 375 250 187,5 de 100,01 até 400 m² 100 de 100,01 até 400 m²
-
-130 de 800,01 até 1.600 m² 406,25 812,5 de 400,01 até 800 m² 487,5 487,5 487,5 325 243,75 de 400,01 até 800 m² 130 de 400,01 até 800 m²
-
-80
-
-100
-
-130
-
-80
-
-100
-
-130
-
-PEQUENO
-
-MEDIO
-
-GRANDE
-
-300 300 300 200 150 até 100 m² 80 até 100 m²
-
-Seção
-
-Divisão
-
-64
-
-ATIVIDADES DE SERVIÇOS FINANCEIROS
-
-Grupo
-
-64.1 64.2 64.3 64.4 64.5 64.6 64.7 64.9
-
-Divisão
-
-65
-
-Grupo
-
-65.1 65.2 65.3 65.4 65.5
-
-Divisão
-
-66
-
-250 PEQUENO até 100 m²
-
-Grupo
-
-66.2
-
-Seção
-
-66.3 L
-
-Banco Central Intermediação monetária - depósitos à vista Intermediação não-monetária - outros instrumentos de captação Arrendamento mercantil Sociedades de capitalização Atividades de sociedades de participação Fundos de investimento Atividades de serviços financeiros não especificadas anteriormente SEGUROS, RESSEGUROS, PREVIDÊNCIA COMPLEMENTAR E PLANOS DE SAÚDE Seguros de vida e não-vida Seguros-saúde Resseguros Previdência complementar Planos de saúde ATIVIDADES AUXILIARES DOS SERVIÇOS FINANCEIROS, SEGUROS, PREVIDÊNCIA COMPLEMENTAR E PLANOS DE SAÚDE Atividades auxiliares dos serviços financeiros Atividades auxiliares dos seguros, da previdência complementar e dos planos de saúde Atividades de administração de fundos por contrato ou comissão ATIVIDADES IMOBILIÁRIAS
-
-Divisão
-
-68
-
-ATIVIDADES IMOBILIÁRIAS
-
-66.1
-
-de 100,01 até de 400,01 até 400 m² 800 m²
-
-até 150 m² 750 750 750 500 500 500 500 400 até 100 m² 120 120 120 150 200 até 100 m²
-
-de 150,01 até de 600,01 até 600 m² 1.200 m² 937,5 1.218,75 937,5 1.218,75 937,5 1.218,75 625 812,5 625 812,5 625 812,5 625 812,5 500 650 de 100,01 até de 400,01 até 400 m² 800 m² 150 195 150 195 150 195 187,5 243,75 250 325 de 100,01 até de 400,01 até 400 m² 800 m²
-
-400
-
-500
-
-650
-
-250
-
-312,5
-
-406,25
-
-312,5 406,25 MEDIO GRANDE de 100,01 até de 400,01 até 400 m² 800 m²
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Grupo | 58.1 | Edição de livros, jornais, revistas e outras atividades de edição | 80 | 100 | 130 |
+|  | 58.2 | Edição integrada à impressão de livros, jornais, revistas e outras publicações | 80 | 100 | 130 |
+| Divisão | 59 | ATIVIDADES CINEMATOGRÁFICAS, PRODUÇÃO DE VÍDEOS E DE PROGRAMAS DE TELEVISÃO; GRAVAÇÃO DE SOM E EDIÇÃO DE MÚSICA | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 59.1 | Atividades cinematográficas, produção de vídeos e de programas de televisão | 80 | 100 | 130 |
+|  | 59.2 | Atividades de gravação de som e de edição de música | 80 | 100 | 130 |
+| Divisão | 60 | ATIVIDADES DE RÁDIO E DE TELEVISÃO | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 60.1 | Atividades de rádio | 250 | 312,5 | 406,25 |
+|  | 60.2 | Atividades de televisão | 500 | 625 | 812,5 |
+| Divisão | 61 | TELECOMUNICAÇÕES | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 61.1 | Telecomunicações por fio | 300 | 375 | 487,5 |
+|  | 61.2 | Telecomunicações sem fio | 300 | 375 | 487,5 |
+|  | 61.3 | Telecomunicações por satélite | 300 | 375 | 487,5 |
+|  | 61.4 | Operadoras de televisão por assinatura | 200 | 250 | 325 |
+|  | 61.9 | Outras atividades de telecomunicações | 150 | 187,5 | 243,75 |
+| Divisão | 62 | ATIVIDADES DOS SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 62.0 | Atividades dos serviços de tecnologia da informação | 80 | 100 | 130 |
+| Divisão | 63 | ATIVIDADES DE PRESTAÇÃO DE SERVIÇOS DE INFORMAÇÃO | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 63.1 | Tratamento de dados, hospedagem na internet e outras atividades relacionadas | 80 | 100 | 130 |
+|  | 63.9 | Outras atividades de prestação de serviços de informação | 80 | 100 | 130 |
+| Seção | K | ATIVIDADES FINANCEIRAS, DE SEGUROS E SERVIÇOS RELACIONADOS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 64 | ATIVIDADES DE SERVIÇOS FINANCEIROS | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 64.1 | Banco Central | 750 | 937,5 | 1.218,75 |
+|  | 64.2 | Intermediação monetária - depósitos à vista | 750 | 937,5 | 1.218,75 |
+|  | 64.3 | Intermediação não-monetária - outros instrumentos de captação | 750 | 937,5 | 1.218,75 |
+|  | 64.4 | Arrendamento mercantil | 500 | 625 | 812,5 |
+|  | 64.5 | Sociedades de capitalização | 500 | 625 | 812,5 |
+|  | 64.6 | Atividades de sociedades de participação | 500 | 625 | 812,5 |
+|  | 64.7 | Fundos de investimento | 500 | 625 | 812,5 |
+|  | 64.9 | Atividades de serviços financeiros não especificadas anteriormente | 400 | 500 | 650 |
+| Divisão | 65 | SEGUROS, RESSEGUROS, PREVIDÊNCIA COMPLEMENTAR E PLANOS DE SAÚDE | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 65.1 | Seguros de vida e não-vida | 120 | 150 | 195 |
+|  | 65.2 | Seguros-saúde | 120 | 150 | 195 |
+|  | 65.3 | Resseguros | 120 | 150 | 195 |
+|  | 65.4 | Previdência complementar | 150 | 187,5 | 243,75 |
+|  | 65.5 | Planos de saúde | 200 | 250 | 325 |
+| Divisão | 66 | ATIVIDADES AUXILIARES DOS SERVIÇOS FINANCEIROS, SEGUROS, PREVIDÊNCIA COMPLEMENTAR E PLANOS DE SAÚDE | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 66.1 | Atividades auxiliares dos serviços financeiros | 400 | 500 | 650 |
+|  | 66.2 | Atividades auxiliares dos seguros, da previdência complementar e dos planos de saúde | 250 | 312,5 | 406,25 |
+|  | 66.3 | Atividades de administração de fundos por contrato ou comissão | 250 | 312,5 | 406,25 |
+| Seção | L | ATIVIDADES IMOBILIÁRIAS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 68 | ATIVIDADES IMOBILIÁRIAS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
 
 79
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-COD
-
-DENOMINAÇÃO - TABELA CNAE
-
-Seção
-
-68.1 68.2 M
-
-Divisão
-
-69
-
-71.2
-
-Atividades imobiliárias de imóveis próprios Atividades imobiliárias por contrato ou comissão ATIVIDADES PROFISSIONAIS, CIENTÍFICAS E TÉCNICAS ATIVIDADES JURÍDICAS, DE CONTABILIDADE E DE AUDITORIA Atividades jurídicas Atividades de contabilidade, consultoria e auditoria contábil e tributária ATIVIDADES DE SEDES DE EMPRESAS E DE CONSULTORIA EM GESTÃO EMPRESARIAL Sedes de empresas e unidades administrativas locais Atividades de consultoria em gestão empresarial SERVIÇOS DE ARQUITETURA E ENGENHARIA; TESTES E ANÁLISES TÉCNICAS Serviços de arquitetura e engenharia e atividades técnicas relacionadas Testes e análises técnicas
-
-72
-
-PESQUISA E DESENVOLVIMENTO CIENTÍFICO
-
-Grupo
-
-69.1 Grupo
-
-69.2
-
-Divisão
-
-70
-
-Grupo
-
-70.1 70.2
-
-Divisão
-
-71
-
-Grupo Divisão
-
-71.1
-
-72.1 Grupo 72.2
-
-Pesquisa e desenvolvimento experimental em ciências físicas e naturais Pesquisa e desenvolvimento experimental em ciências sociais e humanas
-
-Divisão
-
-73
-
-PUBLICIDADE E PESQUISA DE MERCADO
-
-Grupo
-
-73.1 73.2
-
-Divisão
-
-74
-
-Grupo
-
-74.1 74.2
-
-Publicidade Pesquisas de mercado e de opinião pública OUTRAS ATIVIDADES PROFISSIONAIS, CIENTÍFICAS E TÉCNICAS Design e decoração de interiores Atividades fotográficas e similares Atividades profissionais, científicas e técnicas não especificadas anteriormente
-
-74.9 Divisão
-
-75
-
-ATIVIDADES VETERINÁRIAS
-
-Grupo
-
-75.0
-
-Seção
-
-CLASSIFICAÇÃO / VLR ANUAL 80 100 130 80 100 130 PEQUENO MEDIO GRANDE de 75,01 de 300,01 até até 75 m² até 300 m² 600 m² 80 100 130 80 até 100 m² 80 80 até 100 m² 100 80 até 100 m²
-
-125
-
-162,5
-
-100 130 de 100,01 até de 400,01 até 400 m² 800 m² 162,5
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Grupo | 68.1 | Atividades imobiliárias de imóveis próprios | 80 | 100 | 130 |
+|  | 68.2 | Atividades imobiliárias por contrato ou comissão | 80 | 100 | 130 |
+| Seção | M | ATIVIDADES PROFISSIONAIS, CIENTÍFICAS E TÉCNICAS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 69 | ATIVIDADES JURÍDICAS, DE CONTABILIDADE E DE AUDITORIA | até 75 m² | de 75,01 até 300 m² | de 300,01 até 600 m² |
+| Grupo | 69.1 | Atividades jurídicas | 80 | 100 | 130 |
+|  | 69.2 | Atividades de contabilidade, consultoria e auditoria contábil e tributária | 80 | 100 | 130 |
+| Divisão | 70 | ATIVIDADES DE SEDES DE EMPRESAS E DE CONSULTORIA EM GESTÃO EMPRESARIAL | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 70.1 | Sedes de empresas e unidades administrativas locais | 80 | 100 | 130 |
+|  | 70.2 | Atividades de consultoria em gestão empresarial | 80 | 100 | 130 |
+| Divisão | 71 | SERVIÇOS DE ARQUITETURA E ENGENHARIA; TESTES E ANÁLISES TÉCNICAS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 71.1 | Serviços de arquitetura e engenharia e atividades técnicas relacionadas | 100 | 125 | 162,5 |
+|  | 71.2 | Testes e análises técnicas | 80 | 100 | 130 |
+| Divisão | 72 | PESQUISA E DESENVOLVIMENTO CIENTÍFICO | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 72.1 | Pesquisa e desenvolvimento experimental em ciências físicas e naturais | 100 | 125 | 162,5 |
+|  | 72.2 | Pesquisa e desenvolvimento experimental em ciências sociais e humanas | 80 | 100 | 130 |
+| Divisão | 73 | PUBLICIDADE E PESQUISA DE MERCADO | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 73.1 | Publicidade | 80 | 100 | 130 |
+|  | 73.2 | Pesquisas de mercado e de opinião pública | 80 | 100 | 130 |
+| Divisão | 74 | OUTRAS ATIVIDADES PROFISSIONAIS, CIENTÍFICAS E TÉCNICAS | até 75 m² | de 75,01 até 300 m² | de 300,01 até 600 m² |
+| Grupo | 74.1 | Design e decoração de interiores | 80 | 100 | 130 |
+|  | 74.2 | Atividades fotográficas e similares | 80 | 100 | 130 |
+|  | 74.9 | Atividades profissionais, científicas e técnicas não especificadas anteriormente | 80 | 100 | 130 |
+| Divisão | 75 | ATIVIDADES VETERINÁRIAS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 75.0 | Atividades veterinárias | 120 | 150 | 195 |
+| Seção | N | ATIVIDADES ADMINISTRATIVAS E SERVIÇOS COMPLEMENTARES | PEQUENO | MEDIO | GRANDE |
+| Divisão | 77 | ALUGUÉIS NÃO-IMOBILIÁRIOS E GESTÃO DE ATIVOS INTANGÍVEIS NÃO-FINANCEIROS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 77.1 | Locação de meios de transporte sem condutor | 100 | 125 | 162,5 |
+|  | 77.2 | Aluguel de objetos pessoais e domésticos | 80 | 100 | 130 |
+|  | 77.3 | Aluguel de máquinas e equipamentos sem operador | 100 | 125 | 162,5 |
+|  | 77.4 | Gestão de ativos intangíveis não-financeiros | 200 | 225 | 325 |
+| Divisão | 78 | SELEÇÃO, AGENCIAMENTO E LOCAÇÃO DE MÃO-DE-OBRA | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 78.1 | Seleção e agenciamento de mão de obra | 80 | 100 | 130 |
+|  | 78.2 | Locação de mão de obra temporária | 80 | 100 | 130 |
+|  | 78.3 | Fornecimento e gestão de recursos humanos para terceiros | 100 | 125 | 162,5 |
+| Divisão | 79 | AGÊNCIAS DE VIAGENS, OPERADORES TURÍSTICOS E SERVIÇOS DE RESERVAS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 79.1 | Agências de viagens e operadores turísticos | 80 | 100 | 130 |
+|  | 79.9 | Serviços de reservas e outros serviços de turismo não especificados anteriormente | 80 | 100 | 130 |
+| Divisão | 80 | ATIVIDADES DE VIGILÂNCIA, SEGURANÇA E INVESTIGAÇÃO | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 80.1 | Atividades de vigilância, segurança privada e transporte de valores | 80 | 100 | 130 |
+|  | 80.2 | Atividades de monitoramento de sistemas de segurança | 100 | 125 | 162,5 |
 
 80
 
-100
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-130
-
-até 100 m² 80 80 até 75 m² 80 80 80 até 100 m²
-
-77
-
-Grupo
-
-77.1 77.2 77.3 77.4
-
-Divisão
-
-78
-
-SELEÇÃO, AGENCIAMENTO E LOCAÇÃO DE MÃO-DE-OBRA
-
-Grupo
-
-78.1 78.2 78.3
-
-Divisão
-
-79
-
-Seleção e agenciamento de mão de obra Locação de mão de obra temporária Fornecimento e gestão de recursos humanos para terceiros AGÊNCIAS DE VIAGENS, OPERADORES TURÍSTICOS E SERVIÇOS DE RESERVAS Agências de viagens e operadores turísticos Serviços de reservas e outros serviços de turismo não especificados anteriormente
-
-até 100 m²
-
-79.9
-
-de 100,01 até de 400,01 até 400 m² 800 m² 100 130 100 130 de 100,01 até de 400,01 até 400 m² 800 m²
-
-125
-
-Divisão
-
-79.1
-
-130
-
-100
-
-Atividades veterinárias ATIVIDADES ADMINISTRATIVAS E SERVIÇOS COMPLEMENTARES ALUGUÉIS NÃO-IMOBILIÁRIOS E GESTÃO DE ATIVOS INTANGÍVEIS NÃO-FINANCEIROS Locação de meios de transporte sem condutor Aluguel de objetos pessoais e domésticos Aluguel de máquinas e equipamentos sem operador Gestão de ativos intangíveis não-financeiros
-
-Grupo
-
-100
-
-120 PEQUENO até 100 m² 100 80 100 200 até 100 m² 80 80 100
-
-80 80
-
-Divisão
-
-80
-
-ATIVIDADES DE VIGILÂNCIA, SEGURANÇA E INVESTIGAÇÃO
-
-até 100 m²
-
-Grupo
-
-80.1 80.2
-
-Atividades de vigilância, segurança privada e transporte de valores Atividades de monitoramento de sistemas de segurança
-
-80 100
-
-de 100,01 até de 400,01 até 400 m² 800 m² 100 130 100 130 de 75,01 de 300,01 até até 300 m² 600 m² 100 130 100 130 100
-
-130
-
-de 100,01 até de 400,01 até 400 m² 800 m² 150 195 MEDIO
-
-GRANDE
-
-de 100,01 até de 400,01 até 400 m² 800 m² 125 162,5 100 130 125 162,5 225 325 de 100,01 até de 400,01 até 400 m² 800 m² 100 130 100 130 125 162,5 de 100,01 até de 400,01 até 400 m² 800 m² 100 130 100
-
-130
-
-de 100,01 até de 400,01 até 400 m² 800 m² 100 130 125 162,5
-
-80
-
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
-
-CLASSIFICAÇÃO / VLR ANUAL 100 125 162,5 de 100,01 até de 400,01 até até 100 m² 400 m² 800 m² 80 100 130 80 100 130 80 100 130 de 100,01 até de 400,01 até até 100 m² 400 m² 800 m² 80 100 130 100 125 162,5
-
-COD
-
-DENOMINAÇÃO - TABELA CNAE
-
-80.3
-
-Atividades de investigação particular
-
-Divisão
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 80.3 | Atividades de investigação particular | 100 | 125 | 162,5 |
+| Divisão | 81 | SERVIÇOS PARA EDIFÍCIOS E ATIVIDADES PAISAGÍSTICAS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 81.1 | Serviços combinados para apoio a edifícios | 80 | 100 | 130 |
+|  | 81.2 | Atividades de limpeza | 80 | 100 | 130 |
+|  | 81.3 | Atividades paisagísticas | 80 | 100 | 130 |
+| Divisão | 82 | SERVIÇOS DE ESCRITÓRIO, DE APOIO ADMINISTRATIVO E OUTROS SERVIÇOS PRESTADOS ÀS EMPRESAS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 82.1 | Serviços de escritório e apoio administrativo | 80 | 100 | 130 |
+|  | 82.2 | Atividades de teleatendimento | 100 | 125 | 162,5 |
+|  | 82.3 | Atividades de organização de eventos, exceto culturais e esportivos | 100 | 125 | 162,5 |
+|  | 82.9 | Outras atividades de serviços prestados principalmente às empresas | 80 | 100 | 130 |
+| Seção | O | ADMINISTRAÇÃO PÚBLICA, DEFESA E SEGURIDADE SOCIAL | PEQUENO | MEDIO | GRANDE |
+| Divisão | 84 | ADMINISTRAÇÃO PÚBLICA, DEFESA E SEGURIDADE SOCIAL | até 200 m² | de 200,01 até 800 m² | de 800,01 até 1.600 m² |
+| Grupo | 84.1 | Administração do estado e da política econômica e social | ISENTO | ISENTO | ISENTO |
+|  | 84.2 | Serviços coletivos prestados pela administração pública | ISENTO | ISENTO | ISENTO |
+|  | 84.3 | Seguridade social obrigatória | ISENTO | ISENTO | ISENTO |
+| Seção | P | EDUCAÇÃO | PEQUENO | MEDIO | GRANDE |
+| Divisão | 85 | EDUCAÇÃO | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 85.1 | Educação infantil e ensino fundamental | 100 | 125 | 162,5 |
+|  | 85.2 | Ensino médio | 100 | 125 | 162,5 |
+|  | 85.3 | Educação superior | 100 | 125 | 162,5 |
+|  | 85.4 | Educação profissional de nível técnico e tecnológico | 100 | 125 | 162,5 |
+|  | 85.5 | Atividades de apoio à educação | 80 | 100 | 130 |
+|  | 85.9 | Outras atividades de ensino | 80 | 100 | 130 |
+| Seção | Q | SAÚDE HUMANA E SERVIÇOS SOCIAIS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 86 | ATIVIDADES DE ATENÇÃO À SAÚDE HUMANA | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 86.1 | Atividades de atendimento hospitalar | 150 | 187,5 | 243,75 |
+|  | 86.2 | Serviços móveis de atendimento a urgências e de remoção de pacientes | 150 | 187,5 | 243,75 |
+|  | 86.3 | Atividades de atenção ambulatorial executadas por médicos e odontólogos | 100 | 125 | 162,5 |
+|  | 86.4 | Atividades de serviços de complementação diagnóstica e terapêutica | 120 | 150 | 195 |
+|  | 86.5 | Atividades de profissionais da área de saúde, exceto médicos e odontólogos | 120 | 150 | 195 |
+|  | 86.6 | Atividades de apoio à gestão de saúde | 80 | 100 | 130 |
+|  | 86.9 | Atividades de atenção à saúde humana não especificadas anteriormente | 80 | 100 | 130 |
+| Divisão | 87 | ATIVIDADES DE ATENÇÃO À SAÚDE HUMANA INTEGRADAS COM ASSISTÊNCIA SOCIAL, PRESTADAS EM RESIDÊNCIAS COLETIVAS E PARTICULARES | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 87.1 | Atividades de assistência a idosos, deficientes físicos, imunodeprimidos e convalescentes, e de infraestrutura e apoio a pacientes prestadas em residências coletivas e particulares | 80 | 100 | 130 |
+|  | 87.2 | Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química | 80 | 100 | 130 |
+|  | 87.3 | Atividades de assistência social prestadas em residências coletivas e particulares | 80 | 100 | 130 |
+| Divisão | 88 | SERVIÇOS DE ASSISTÊNCIA SOCIAL SEM ALOJAMENTO | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 88.0 | Serviços de assistência social sem alojamento | 60 | 75 | 97,5 |
+| Seção | R | ARTES, CULTURA, ESPORTE E RECREAÇÃO | PEQUENO | MEDIO | GRANDE |
 
 81
 
-SERVIÇOS PARA EDIFÍCIOS E ATIVIDADES PAISAGÍSTICAS
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-Grupo
+| TIPO | COD | DENOMINAÇÃO - TABELA CNAE | CLASSIFICAÇÃO / VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Divisão | 90 | ATIVIDADES ARTÍSTICAS, CRIATIVAS E DE ESPETÁCULOS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 90.0 | Atividades artísticas, criativas e de espetáculos | 100 | 125 | 162,5 |
+| Divisão | 91 | ATIVIDADES LIGADAS AO PATRIMÔNIO CULTURAL E AMBIENTAL | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 91.0 | Atividades ligadas ao patrimônio cultural e ambiental | 80 | 100 | 130 |
+| Divisão | 92 | ATIVIDADES DE EXPLORAÇÃO DE JOGOS DE AZAR E APOSTAS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 92.0 | Atividades de exploração de jogos de azar e apostas | 200 | 250 | 325 |
+| Divisão | 93 | ATIVIDADES ESPORTIVAS E DE RECREAÇÃO E LAZER | até 150 m² | de 150,01 até 600 m² | de 600,01 até 1.200 m² |
+| Grupo | 93.1 | Atividades esportivas | 80 | 100 | 130 |
+|  | 93.2 | Atividades de recreação e lazer | 150 | 187,5 | 243,75 |
+| Seção | S | OUTRAS ATIVIDADES DE SERVIÇOS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 94 | ATIVIDADES DE ORGANIZAÇÕES ASSOCIATIVAS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 94.1 | Atividades de organizações associativas patronais, empresariais e profissionais | 50 | 62,5 | 81,25 |
+|  | 94.2 | Atividades de organizações sindicais | 50 | 62,5 | 81,25 |
+|  | 94.3 | Atividades de associações de defesa de direitos sociais | 50 | 62,5 | 81,25 |
+|  | 94.9 | Atividades de organizações associativas não especificadas anteriormente | 50 | 62,5 | 81,25 |
+| Divisão | 95 | REPARAÇÃO E MANUTENÇÃO DE EQUIPAMENTOS DE INFORMÁTICA E COMUNICAÇÃO E DE OBJETOS PESSOAIS E DOMÉSTICOS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 95.1 | Reparação e manutenção de equipamentos de informática e comunicação | 80 | 100 | 130 |
+|  | 95.2 | Reparação e manutenção de objetos e equipamentos pessoais e domésticos | 40 | 50 | 65 |
+| Divisão | 96 | OUTRAS ATIVIDADES DE SERVIÇOS PESSOAIS | até 50 m² | de 50,01 até 200 m² | de 200,01 até 400 m² |
+| Grupo | 96.0 | Outras atividades de serviços pessoais | 40 | 50 | 65 |
+| Seção | T | SERVIÇOS DOMÉSTICOS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 97 | SERVIÇOS DOMÉSTICOS | até 50 m² | de 50,01 até 200 m² | de 200,01 até 400 m² |
+| Grupo | 97.0 | Serviços domésticos | 100 | 125 | 162,5 |
+| Seção | U | ORGANISMOS INTERNACIONAIS E OUTRAS INSTITUIÇÕES EXTRATERRITORIAIS | PEQUENO | MEDIO | GRANDE |
+| Divisão | 99 | ORGANISMOS INTERNACIONAIS E OUTRAS INSTITUIÇÕES EXTRATERRITORIAIS | até 100 m² | de 100,01 até 400 m² | de 400,01 até 800 m² |
+| Grupo | 99.0 | Organismos internacionais e outras instituições extraterritoriais | 100 | 125 | 162,5 |
+| INSTRUÇÕES PARA APLICAÇÃO DA TABELA 1. A taxa de Localização e Funcionamento será devida pelo maior valor dentre as atividades para licenciamento, solicitadas pelo contribuinte ou apuradas pelo Fisco 2. Acima da metragem máxima para a classificação GRANDE, será acrescida 0,5 UFIP por m² ou fração, com valor máximo total de 2.500 UFIP |  |  |  |  |  |
 
-81.1 81.2 81.3
+Tabela 1-B – Atividades Profissionais Autônomos, com Estabelecimento
 
-Divisão
+| DESCRIÇÃO |  | Classificação / Vlr Anual |  |  |
+| --- | --- | --- | --- | --- |
+| PROFISSIONAIS AUTÔNOMOS |  | PEQUENO | MEDIO | GRANDE |
+| NÍVEL | DESCRIÇÃO | até 50 m² | de 50,01 até 200 m² | de 200,01 até 400 m² |
+| Superior | Médicos, Odontólogos, Advogados, Engenheiros, Arquitetos e Contadores | 45 | 56,25 | 73,25 |
+|  | Demais profissionais | 40 | 50 | 65 |
+| Médio | Profissionais de nível médio técnico | 30 | 37,5 | 48,75 |
+|  | Demais profissionais | 25 | 31,25 | 40,5 |
 
 82
 
-PEQUENO
-
-Seção
-
-Serviços combinados para apoio a edifícios Atividades de limpeza Atividades paisagísticas SERVIÇOS DE ESCRITÓRIO, DE APOIO ADMINISTRATIVO E OUTROS SERVIÇOS PRESTADOS ÀS EMPRESAS Serviços de escritório e apoio administrativo Atividades de teleatendimento Atividades de organização de eventos, exceto culturais e esportivos Outras atividades de serviços prestados principalmente às empresas ADMINISTRAÇÃO PÚBLICA, DEFESA E SEGURIDADE SOCIAL
-
-Divisão
-
-84
-
-ADMINISTRAÇÃO PÚBLICA, DEFESA E SEGURIDADE SOCIAL
-
-até 200 m²
-
-Seção
-
-84.1 84.2 84.3 P
-
-Administração do estado e da política econômica e social Serviços coletivos prestados pela administração pública Seguridade social obrigatória EDUCAÇÃO
-
-ISENTO ISENTO ISENTO PEQUENO
-
-Divisão
-
-85
-
-EDUCAÇÃO
-
-até 150 m²
-
-Seção
-
-85.1 85.2 85.3 85.4 85.5 85.9 Q
-
-Educação infantil e ensino fundamental Ensino médio Educação superior Educação profissional de nível técnico e tecnológico Atividades de apoio à educação Outras atividades de ensino SAÚDE HUMANA E SERVIÇOS SOCIAIS
-
-100 100 100 100 80 80 PEQUENO
-
-Divisão
-
-86
-
-ATIVIDADES DE ATENÇÃO À SAÚDE HUMANA
-
-até 150 m²
-
-86.1
-
-Atividades de atendimento hospitalar Serviços móveis de atendimento a urgências e de remoção de pacientes Atividades de atenção ambulatorial executadas por médicos e odontólogos Atividades de serviços de complementação diagnóstica e terapêutica Atividades de profissionais da área de saúde, exceto médicos e odontólogos Atividades de apoio à gestão de saúde Atividades de atenção à saúde humana não especificadas anteriormente ATIVIDADES DE ATENÇÃO À SAÚDE HUMANA INTEGRADAS COM ASSISTÊNCIA SOCIAL, PRESTADAS EM RESIDÊNCIAS COLETIVAS E PARTICULARES Atividades de assistência a idosos, deficientes físicos, imunodeprimidos e convalescentes, e de infraestrutura e apoio a pacientes prestadas em residências coletivas e particulares Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química Atividades de assistência social prestadas em residências coletivas e particulares
-
-82.1 82.2 Grupo
-
-82.3 82.9
-
-Grupo
-
-Grupo
-
-86.2 86.3 Grupo
-
-86.4 86.5 86.6 86.9
-
-Divisão
-
-87
-
-87.1 Grupo
-
-87.2 87.3
-
-100 80
-
-150
-
-125
-
-162,5
-
-100
-
-130
-
-MEDIO GRANDE de 200,01 de 800,01 até até 800 m² 1.600 m² ISENTO ISENTO ISENTO ISENTO ISENTO ISENTO MEDIO GRANDE de 150,01 até de 600,01 até 600 m² 1.200 m² 125 162,5 125 162,5 125 162,5 125 162,5 100 130 100 130 MEDIO GRANDE de 150,01 até de 600,01 até 600 m² 1.200 m² 187,5 243,75
-
-150
-
-187,5
-
-243,75
-
-100
-
-125
-
-162,5
-
-120
-
-150
-
-195
-
-120
-
-150
-
-195
-
-80
-
-100
-
-130
-
-80
-
-100
-
-130
-
-até 150 m²
-
-de 150,01 até de 600,01 até 600 m² 1.200 m²
-
-80
-
-100
-
-130
-
-80
-
-100
-
-130
-
-80
-
-100
-
-130
-
-Divisão
-
-88
-
-SERVIÇOS DE ASSISTÊNCIA SOCIAL SEM ALOJAMENTO
-
-até 150 m²
-
-Grupo Seção
-
-88.0 R
-
-Serviços de assistência social sem alojamento ARTES, CULTURA, ESPORTE E RECREAÇÃO
-
-60 PEQUENO
-
-de 150,01 até de 600,01 até 600 m² 1.200 m² 75 97,5 MEDIO GRANDE
-
-81
-
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS TIPO
-
-COD
-
-DENOMINAÇÃO - TABELA CNAE
-
-Divisão
-
-90
-
-ATIVIDADES ARTÍSTICAS, CRIATIVAS E DE ESPETÁCULOS
-
-Grupo
-
-90.0
-
-Divisão
-
-91
-
-Grupo
-
-91.0
-
-Divisão
-
-92
-
-Grupo
-
-92.0
-
-Atividades artísticas, criativas e de espetáculos ATIVIDADES LIGADAS AO PATRIMÔNIO CULTURAL E AMBIENTAL Atividades ligadas ao patrimônio cultural e ambiental ATIVIDADES DE EXPLORAÇÃO DE JOGOS DE AZAR E APOSTAS Atividades de exploração de jogos de azar e apostas
-
-Divisão
-
-93
-
-ATIVIDADES ESPORTIVAS E DE RECREAÇÃO E LAZER
-
-Seção
-
-93.1 93.2 S
-
-Atividades esportivas Atividades de recreação e lazer OUTRAS ATIVIDADES DE SERVIÇOS
-
-Divisão
-
-94
-
-ATIVIDADES DE ORGANIZAÇÕES ASSOCIATIVAS
-
-Grupo
-
-94.1 Grupo
-
-94.2 94.3 94.9
-
-Divisão
-
-95 95.1
-
-Grupo 95.2
-
-Atividades de organizações associativas patronais, empresariais e profissionais Atividades de organizações sindicais Atividades de associações de defesa de direitos sociais Atividades de organizações associativas não especificadas anteriormente REPARAÇÃO E MANUTENÇÃO DE EQUIPAMENTOS DE INFORMÁTICA E COMUNICAÇÃO E DE OBJETOS PESSOAIS E DOMÉSTICOS Reparação e manutenção de equipamentos de informática e comunicação Reparação e manutenção de objetos e equipamentos pessoais e domésticos
-
-CLASSIFICAÇÃO / VLR ANUAL de 100,01 até de 400,01 até até 100 m² 400 m² 800 m² 100 125 162,5 de 100,01 até de 400,01 até até 100 m² 400 m² 800 m² 80 100 130 de 100,01 até de 400,01 até até 100 m² 400 m² 800 m² 200 250 325 de 150,01 até de 600,01 até até 150 m² 600 m² 1.200 m² 80 100 130 150 187,5 243,75 PEQUENO MEDIO GRANDE de 100,01 até de 400,01 até até 100 m² 400 m² 800 m² 50
-
-62,5
-
-81,25
-
-50 50
-
-62,5 62,5
-
-81,25 81,25
-
-50
-
-62,5
-
-81,25
-
-até 100 m²
-
-de 100,01 até de 400,01 até 400 m² 800 m²
-
-80
-
-100
-
-130
-
-40
-
-50
-
-65
-
-de 50,01 até 200 m² 50 MEDIO de 50,01 até 200 m² 125
-
-de 200,01 até 400 m² 65 GRANDE de 200,01 até 400 m² 162,5
-
-Divisão
-
-96
-
-OUTRAS ATIVIDADES DE SERVIÇOS PESSOAIS
-
-até 50 m²
-
-Grupo Seção
-
-96.0 T
-
-Outras atividades de serviços pessoais SERVIÇOS DOMÉSTICOS
-
-40 PEQUENO
-
-Divisão
-
-97
-
-SERVIÇOS DOMÉSTICOS
-
-até 50 m²
-
-Grupo
-
-97.0
-
-Serviços domésticos 100 ORGANISMOS INTERNACIONAIS E OUTRAS INSTITUIÇÕES Seção U PEQUENO MEDIO GRANDE EXTRATERRITORIAIS ORGANISMOS INTERNACIONAIS E OUTRAS INSTITUIÇÕES de 100,01 até de 400,01 até Divisão 99 até 100 m² EXTRATERRITORIAIS 400 m² 800 m² Grupo 99.0 Organismos internacionais e outras instituições extraterritoriais 100 125 162,5 INSTRUÇÕES PARA APLICAÇÃO DA TABELA 1. A taxa de Localização e Funcionamento será devida pelo maior valor dentre as atividades para licenciamento, solicitadas pelo contribuinte ou apuradas pelo Fisco 2. Acima da metragem máxima para a classificação GRANDE, será acrescida 0,5 UFIP por m² ou fração, com valor máximo total de 2.500 UFIP
-
-Tabela 1-B – Atividades Profissionais Autônomos, com Estabelecimento DESCRIÇÃO PROFISSIONAIS AUTÔNOMOS
-
-PEQUENO
-
-NÍVEL
-
-até 50 m²
-
-Superior Médio
-
-DESCRIÇÃO Médicos, Odontólogos, Advogados, Engenheiros, Arquitetos e Contadores Demais profissionais Profissionais de nível médio técnico Demais profissionais
-
-Classificação / Vlr Anual MEDIO GRANDE de 50,01 de 200,01 até até 200 m² 400 m²
-
-45
-
-56,25
-
-73,25
-
-40 30 25
-
-50 37,5 31,25
-
-65 48,75 40,5
-
-82
-
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS DESCRIÇÃO
-
-Classificação / Vlr Anual 25
-
-Fundamental Todos os profissionais 20 32,25 INSTRUÇÕES PARA APLICAÇÃO DA TABELA: 1. A taxa de Localização e Funcionamento será devida pelo maior valor dentre as atividades para licenciamento, solicitadas pelo contribuinte ou apuradas pelo Fisco 2. Acima da metragem máxima para a classificação GRANDE, será acrescida 0,5 UFIP por m² ou fração, com valor máximo total de 200 UFIP
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+
+| DESCRIÇÃO |  | Classificação / Vlr Anual |  |  |
+| --- | --- | --- | --- | --- |
+| Fundamental | Todos os profissionais | 20 | 25 | 32,25 |
+| INSTRUÇÕES PARA APLICAÇÃO DA TABELA: 1. A taxa de Localização e Funcionamento será devida pelo maior valor dentre as atividades para licenciamento, solicitadas pelo contribuinte ou apuradas pelo Fisco 2. Acima da metragem máxima para a classificação GRANDE, será acrescida 0,5 UFIP por m² ou fração, com valor máximo total de 200 UFIP |  |  |  |  |
 
 83
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Tabela 2 – HORÁRIO ESPECIAL DE FUNCIONAMENTO VLR EM % DA TABELA 1 – ANUAL
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-DENOMINAÇÃO TODAS AS ATIVIDADES
+Tabela 2 – HORÁRIO ESPECIAL DE FUNCIONAMENTO
 
-30%
+| DENOMINAÇÃO | VLR EM % DA TABELA 1 – ANUAL |
+| --- | --- |
+| TODAS AS ATIVIDADES | 30% |
 
-Tabela 3 – DIVERTIMENTOS PÚBLICOS VLR
+Tabela 3 – DIVERTIMENTOS PÚBLICOS
 
-DESCRIÇÃO
+| DESCRIÇÃO | VLR |  |
+| --- | --- | --- |
+|  | POR DIA | POR MÊS |
+| Shows e similares | 150 | 1.500 |
+| Festejos e similares | 40 | 400 |
+| Parques de Diversões e similares | 50 | 500 |
+| Circos e similares | 30 | 300 |
+| Outros divertimentos e/ou festividades | 60 | 600 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |
 
-POR DIA 150 40 50 30 60
+Tabela 4 – OCUPAÇÃO DE SOLO NAS VIAS E LOGRADOUROS PÚBLICOS
 
-Shows e similares Festejos e similares Parques de Diversões e similares Circos e similares Outros divertimentos e/ou festividades Observação: Qualquer fração deve ser arredondada para um inteiro
-
-POR MÊS 1.500 400 500 300 600
-
-Tabela 4 – OCUPAÇÃO DE SOLO NAS VIAS E LOGRADOUROS PÚBLICOS ESPÉCIE Shows e similares Festejos e similares Parques de Diversões e similares Circos e similares Outros divertimentos e/ou festividades Feirão de veículos e similares Stand de vendas e similares Mesas, cadeiras, barracas e similares Estacionamento de veículos como mercadorias Veículo, trailer, "pit-dog", contêiner, caçamba e assemelhados Box ou similar em feiras livres ou mercados municipais, para hortifrutigranjeiros Box ou similar em feiras livres ou mercados municipais, para alimentação preparada Box ou similar em feiras livres ou mercados municipais, para produtos manufaturados e industrializados ou serviços
-
-Por unidade e por mês Por unidade e por ano Por m² e por ano
-
-1,4
-
-Por m² e por ano
-
-1,5
-
-Por m² e por ano
-
-1,6
-
-Por unidade, quando eventual Por unidade e por ano Outras atividades não especificadas anteriormente, por m² e por dia (valor mínimo de 20 UFIP/ dia) Observação: Qualquer fração deve ser arredondada para um inteiro Veículos em feiras livres ou mercados municipais, para comercialização de produtos ou serviços
-
-Vlr 90 + 0,18 por m² / dia 30 + 0,06 por m² / dia 60 + 0,12 por m² / dia 25 + 0,05 por m² / dia 50 + 0,1 por m² / dia 75 + 0,15 por m² / dia 60 + 0,15 por m² / dia 10 + 0,01 por m² / mês 40 + 0,8 por m² / ano 20 + 0,02 por m² / mês 1,6 por m² / ano 20 160
-
-20 80 0,12
+| ESPÉCIE |  |  | Vlr |
+| --- | --- | --- | --- |
+| Shows e similares |  |  | 90 + 0,18 por m² / dia |
+| Festejos e similares |  |  | 30 + 0,06 por m² / dia |
+| Parques de Diversões e similares |  |  | 60 + 0,12 por m² / dia |
+| Circos e similares |  |  | 25 + 0,05 por m² / dia |
+| Outros divertimentos e/ou festividades |  |  | 50 + 0,1 por m² / dia |
+| Feirão de veículos e similares |  |  | 75 + 0,15 por m² / dia |
+| Stand de vendas e similares |  |  | 60 + 0,15 por m² / dia |
+| Mesas, cadeiras, barracas e similares |  |  | 10 + 0,01 por m² / mês |
+|  |  |  | 40 + 0,8 por m² / ano |
+| Estacionamento de veículos como mercadorias |  |  | 20 + 0,02 por m² / mês |
+|  |  |  | 1,6 por m² / ano |
+| Veículo, trailer, "pit-dog", contêiner, caçamba e assemelhados | Por unidade e por mês Por unidade e por ano |  | 20 |
+|  |  |  | 160 |
+| Box ou similar em feiras livres ou mercados municipais, para hortifrutigranjeiros | Por m² e por ano |  | 1,4 |
+| Box ou similar em feiras livres ou mercados municipais, para alimentação preparada | Por m² e por ano |  | 1,5 |
+| Box ou similar em feiras livres ou mercados municipais, para produtos manufaturados e industrializados ou serviços | Por m² e por ano |  | 1,6 |
+| Veículos em feiras livres ou mercados municipais, para comercialização de produtos ou serviços | Por unidade, quando eventual Por unidade e por ano |  | 20 |
+|  |  |  | 80 |
+| Outras atividades não especificadas anteriormente, por m² e por dia (valor mínimo de 20 UFIP/ dia) |  |  | 0,12 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |  |
 
 84
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Tabela 5 - PUBLICIDADE E PROPAGANDA ESPÉCIE / DESCRIÇÃO
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-VLR
+Tabela 5 - PUBLICIDADE E PROPAGANDA
 
-Na parte interna ou externa de veículos, qualquer espécie ou quantidade, por veículo e por mês
+| ESPÉCIE / DESCRIÇÃO | VLR |
+| --- | --- |
+| Na parte interna ou externa de veículos, qualquer espécie ou quantidade, por veículo e por mês | 37,5 |
+| Em veículos destinados a qualquer modalidade de publicidade, sonora ou escrita, quando instalada em veículos para fins de publicidade e divulgação, por veículo e por mês | 18,75 |
+| Em balões, bolas, boia flutuante e similares, com exposição terrestre, por m² e por dia | 5 |
+| Em balões, bolas, boia flutuante e similares, conduzidos por aviões ou equivalentes, por unidade e por dia | 75 |
+| Em faixas rebocadas por aeronave, por m², por dia | 75 |
+| Em relógio digital, por unidade e por ano | 237,5 |
+| Em tabuletas e similares, colocadas em terrenos, tapumes, platibandas, andaimes, muros, paredes, terraços e jardins, em locais permitidos pelo Município ou com autorização do proprietário, por m² e por ano | 4 |
+| Em mobiliário urbano como bancos, campos de esporte, clubes, associações, qualquer que seja o sistema de colocação, desde que visíveis de qualquer via ou logradouro público, inclusive rodovia, estrada e caminho federal, estadual e municipal, por unidade e por ano | 5 |
+| Por meio de galhardete, estandarte, toldo e similares, por unidade e por mês | 5 |
+| Do tipo letreiro, em torre de caixa d'água, muro e correlatos, por m² e por ano | 4 |
+| Do tipo letreiro, em tapume, por m² e por ano | 3,75 |
+| Por meio de projeção de filmes, dispositivos ou similares em vias ou logradouros públicos, por mês | 8,75 |
+| Através de placas, painel, tabuleta ou similares, colocados em área particular, por m² e por ano | 5 |
+| Através de outdoor e similares, colocados em áreas particulares, por unidade e por ano | 93,75 |
+| Através de outdoor e similares, colocados em áreas públicas, por unidade e por ano | 300 |
+| Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas particulares, por unidade e por ano | 237,5 |
+| Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas públicas, por unidade e por ano | 760 |
+| Através de anúncios, letreiros, programas, painéis, tabuletas, emblemas, placas, dísticos e avisos, colocados ou afixados em estabelecimentos ou não, destinados à divulgação de qualquer ramo de negócio ou atividade, não especificados nos itens anteriores, por m² e por ano | 4 |
+| Através de bandas, shows, conjuntos musicais e similares, por dia | 30 |
+| Por serviços de alto-falantes e congêneres, quando permitido, no interior de estabelecimentos de atividades econômicas, por aparelho e por mês | 12,5 |
+| Em anúncio sob a forma de cartaz ou folhetos distribuídos pelo correios, em mãos ou em domicílio, por mês | 45 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |
 
-37,5
+Tabela 5 – PUBLICIDADE E PROPAGANDA
 
-Em veículos destinados a qualquer modalidade de publicidade, sonora ou escrita, quando instalada em veículos para fins de publicidade e divulgação, por veículo e por mês
-
-18,75
-
-Em balões, bolas, boia flutuante e similares, com exposição terrestre, por m² e por dia
-
-Em balões, bolas, boia flutuante e similares, conduzidos por aviões ou equivalentes, por unidade e por dia
-
-75
-
-Em faixas rebocadas por aeronave, por m², por dia Em relógio digital, por unidade e por ano Em tabuletas e similares, colocadas em terrenos, tapumes, platibandas, andaimes, muros, paredes, terraços e jardins, em locais permitidos pelo Município ou com autorização do proprietário, por m² e por ano Em mobiliário urbano como bancos, campos de esporte, clubes, associações, qualquer que seja o sistema de colocação, desde que visíveis de qualquer via ou logradouro público, inclusive rodovia, estrada e caminho federal, estadual e municipal, por unidade e por ano
-
-75 237,5 4 5
-
-Por meio de galhardete, estandarte, toldo e similares, por unidade e por mês
-
-Do tipo letreiro, em torre de caixa d'água, muro e correlatos, por m² e por ano
-
-Do tipo letreiro, em tapume, por m² e por ano
-
-3,75
-
-Por meio de projeção de filmes, dispositivos ou similares em vias ou logradouros públicos, por mês
-
-8,75
-
-Através de placas, painel, tabuleta ou similares, colocados em área particular, por m² e por ano
-
-Através de outdoor e similares, colocados em áreas particulares, por unidade e por ano
-
-93,75
-
-Através de outdoor e similares, colocados em áreas públicas, por unidade e por ano
-
-300
-
-Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas particulares, por unidade e por ano Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas públicas, por unidade e por ano Através de anúncios, letreiros, programas, painéis, tabuletas, emblemas, placas, dísticos e avisos, colocados ou afixados em estabelecimentos ou não, destinados à divulgação de qualquer ramo de negócio ou atividade, não especificados nos itens anteriores, por m² e por ano
-
-237,5 760 4
-
-Através de bandas, shows, conjuntos musicais e similares, por dia
-
-30
-
-Por serviços de alto-falantes e congêneres, quando permitido, no interior de estabelecimentos de atividades econômicas, por aparelho e por mês
-
-12,5
-
-Em anúncio sob a forma de cartaz ou folhetos distribuídos pelo correios, em mãos ou em domicílio, por mês
-
-45
-
-Observação: Qualquer fração deve ser arredondada para um inteiro
-
-Tabela 5 – PUBLICIDADE E PROPAGANDA ESPÉCIE / DESCRIÇÃO
-
-VLR
-
-Na parte interna ou externa de veículos, qualquer espécie ou quantidade, por veículo e por mês
-
-37,5
-
-Em veículos destinados a qualquer modalidade de publicidade, sonora ou escrita, quando instalada em veículos para fins de publicidade e divulgação, por veículo e por mês
-
-30
-
-Em balões, bolas, boia flutuante e similares, com exposição terrestre, por m² e por dia
-
-Em balões, bolas, boia flutuante e similares, conduzidos por aviões ou equivalentes, por unidade e por dia
-
-75
-
-Em faixas rebocadas por aeronave, por m², por dia
-
-75
-
-Em relógio digital, por unidade e por ano Em tabuletas e similares, colocadas em terrenos, tapumes, platibandas, andaimes, muros, paredes, terraços e jardins, em locais permitidos pelo Município ou com autorização do proprietário, por m² e por ano Em mobiliário urbano como bancos, campos de esporte, clubes, associações, qualquer que seja o sistema de colocação, desde que visíveis de qualquer via ou logradouro público, inclusive rodovia, estrada e caminho federal, estadual e municipal, por unidade e por ano
-
-237,5 4 5
+| ESPÉCIE / DESCRIÇÃO | VLR |
+| --- | --- |
+| Na parte interna ou externa de veículos, qualquer espécie ou quantidade, por veículo e por mês | 37,5 |
+| Em veículos destinados a qualquer modalidade de publicidade, sonora ou escrita, quando instalada em veículos para fins de publicidade e divulgação, por veículo e por mês | 30 |
+| Em balões, bolas, boia flutuante e similares, com exposição terrestre, por m² e por dia | 5 |
+| Em balões, bolas, boia flutuante e similares, conduzidos por aviões ou equivalentes, por unidade e por dia | 75 |
+| Em faixas rebocadas por aeronave, por m², por dia | 75 |
+| Em relógio digital, por unidade e por ano | 237,5 |
+| Em tabuletas e similares, colocadas em terrenos, tapumes, platibandas, andaimes, muros, paredes, terraços e jardins, em locais permitidos pelo Município ou com autorização do proprietário, por m² e por ano | 4 |
+| Em mobiliário urbano como bancos, campos de esporte, clubes, associações, qualquer que seja o sistema de colocação, desde que visíveis de qualquer via ou logradouro público, inclusive rodovia, estrada e caminho federal, estadual e municipal, por unidade e por ano | 5 |
 
 85
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Por meio de galhardete, estandarte, toldo e similares, por unidade e por mês
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-Do tipo letreiro, em torre de caixa d'água, muro e correlatos, por m² e por ano
+| Por meio de galhardete, estandarte, toldo e similares, por unidade e por mês | 5 |
+| --- | --- |
+| Do tipo letreiro, em torre de caixa d'água, muro e correlatos, por m² e por ano | 4 |
+| Do tipo letreiro, em tapume, por m² e por ano | 3,75 |
+| Por meio de projeção de filmes, dispositivos ou similares em vias ou logradouros públicos, por mês | 8,75 |
+| Através de placas, painel, tabuleta ou similares, colocados em área particular, por m² e por ano | 5 |
+| Através de outdoor e similares, colocados em áreas particulares, por unidade e por ano | 500 |
+| Através de outdoor e similares, colocados em áreas públicas, por unidade e por ano | 600 |
+| Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas particulares, por unidade e por ano | 550 |
+| Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas públicas, por unidade e por ano | 760 |
+| Através de anúncios, letreiros, programas, painéis, tabuletas, emblemas, placas, dísticos e avisos, colocados ou afixados em estabelecimentos ou não, destinados à divulgação de qualquer ramo de negócio ou atividade, não especificados nos itens anteriores, por m² e por ano | 4 |
+| Através de bandas, shows, conjuntos musicais e similares, por dia | 30 |
+| Por serviços de alto-falantes e congêneres, quando permitido, no interior de estabelecimentos de atividades econômicas, por aparelho e por mês | 12,5 |
+| Em anúncio sob a forma de cartaz ou folhetos distribuídos pelo correios, em mãos ou em domicílio, por mês | 45 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |
 
-Do tipo letreiro, em tapume, por m² e por ano
-
-3,75
-
-Por meio de projeção de filmes, dispositivos ou similares em vias ou logradouros públicos, por mês
-
-8,75
-
-Através de placas, painel, tabuleta ou similares, colocados em área particular, por m² e por ano
-
-Através de outdoor e similares, colocados em áreas particulares, por unidade e por ano
-
-500
-
-Através de outdoor e similares, colocados em áreas públicas, por unidade e por ano
-
-600
-
-Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas particulares, por unidade e por ano Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas públicas, por unidade e por ano Através de anúncios, letreiros, programas, painéis, tabuletas, emblemas, placas, dísticos e avisos, colocados ou afixados em estabelecimentos ou não, destinados à divulgação de qualquer ramo de negócio ou atividade, não especificados nos itens anteriores, por m² e por ano
-
-550 760 4
-
-Através de bandas, shows, conjuntos musicais e similares, por dia
-
-30
-
-Por serviços de alto-falantes e congêneres, quando permitido, no interior de estabelecimentos de atividades econômicas, por aparelho e por mês
-
-12,5
-
-Em anúncio sob a forma de cartaz ou folhetos distribuídos pelo correios, em mãos ou em domicílio, por mês
-
-45
-
-Observação: Qualquer fração deve ser arredondada para um inteiro (Redação dada pela Lei Complementar nº 297, de 3 de julho de 2014.)
+(Redação dada pela Lei Complementar nº 297, de 3 de julho de 2014.)
 
 86
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Tabela 6 – COMÉRCIO EM LOGRADOURO PÚBLICO Tabela 6-A – Comércio Eventual NATUREZA DOS PRODUTOS Hortifrutigranjeiros Alimentação preparada ou industrializada Artesanatos Outros produtos ou serviços em geral
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-VLR / POR DIA 12 20 10 15
+Tabela 6 – COMÉRCIO EM LOGRADOURO PÚBLICO
 
-Tabela 6-B – Comércio Ambulante NATUREZA DOS PRODUTOS Hortifrutigranjeiros Alimentação preparada ou industrializada Artesanatos Outros produtos ou serviços em geral Observação: Qualquer fração deve ser arredondada para um inteiro
+Tabela 6-A – Comércio Eventual
 
-POR DIA 5,25 7,5 4,5 6
+| NATUREZA DOS PRODUTOS | VLR / POR DIA |
+| --- | --- |
+| Hortifrutigranjeiros | 12 |
+| Alimentação preparada ou industrializada | 20 |
+| Artesanatos | 10 |
+| Outros produtos ou serviços em geral | 15 |
 
-VLR POR MÊS 21 30 18 24
+Tabela 6-B – Comércio Ambulante
 
-POR ANO 84 120 72 96
+| NATUREZA DOS PRODUTOS | VLR |  |  |
+| --- | --- | --- | --- |
+|  | POR DIA | POR MÊS | POR ANO |
+| Hortifrutigranjeiros | 5,25 | 21 | 84 |
+| Alimentação preparada ou industrializada | 7,5 | 30 | 120 |
+| Artesanatos | 4,5 | 18 | 72 |
+| Outros produtos ou serviços em geral | 6 | 24 | 96 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |  |
 
-Tabela 6-C – Comércio Avulso VLR
+Tabela 6-C – Comércio Avulso
 
-NATUREZA DOS PRODUTOS Hortifrutigranjeiros Alimentação preparada ou industrializada Artesanatos Outros produtos ou serviços em geral Observação: Qualquer fração deve ser arredondada para um inteiro
+| NATUREZA DOS PRODUTOS | VLR |  |
+| --- | --- | --- |
+|  | POR MÊS | POR ANO |
+| Hortifrutigranjeiros | 28 | 112 |
+| Alimentação preparada ou industrializada | 40 | 160 |
+| Artesanatos | 24 | 96 |
+| Outros produtos ou serviços em geral | 32 | 128 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |
 
-POR MÊS 28 40 24 32
+Tabela 6-D – Feirantes
 
-POR ANO 112 160 96 128
-
-Tabela 6-D – Feirantes NATUREZA DOS PRODUTOS Hortifrutigranjeiros Alimentação preparada ou industrializada Artesanatos Outros produtos ou serviços em geral Observação: Qualquer fração deve ser arredondada para um inteiro
-
-POR DIA 3,5 5 3 4
-
-VLR POR MÊS 14 20 12 16
-
-POR ANO 56 80 48 64
+| NATUREZA DOS PRODUTOS | VLR |  |  |
+| --- | --- | --- | --- |
+|  | POR DIA | POR MÊS | POR ANO |
+| Hortifrutigranjeiros | 3,5 | 14 | 56 |
+| Alimentação preparada ou industrializada | 5 | 20 | 80 |
+| Artesanatos | 3 | 12 | 48 |
+| Outros produtos ou serviços em geral | 4 | 16 | 64 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |  |
 
 87
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Tabela 7 – VIGILÂNCIA SANITÁRIA Tabela 7-A – Alvará Sanitário - Atividades Regulares PARTE
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-TIPOS DE ESTABELECIMENTOS Comércio Indústria Instituição Financeira Prestação de Serviços, exceto Instituição Financeira
+Tabela 7 – VIGILÂNCIA SANITÁRIA
 
-VLR ANUAL 60 80 100 40 COMPLEXIDADE / VLR ANUAL ALTA MÉDIA BAIXA RISCO I RISCO II RISCO III 65 55 40 80 65 50 90 80 65 110 90 80 120 100 90 130 120 100 135 130 120 160 135 130 170 160 140 180 170 160 190 180 170 50 40 25
+Tabela 7-A – Alvará Sanitário - Atividades Regulares
 
-PORTE DOS ESTABELCIMENTOS PELA ÁREA CONSTRUÍDA
+| PARTE | TIPOS DE ESTABELECIMENTOS | VLR ANUAL |  |  |
+| --- | --- | --- | --- | --- |
+| A | Comércio | 60 |  |  |
+|  | Indústria | 80 |  |  |
+|  | Instituição Financeira | 100 |  |  |
+|  | Prestação de Serviços, exceto Instituição Financeira | 40 |  |  |
+| PARTE | PORTE DOS ESTABELCIMENTOS PELA ÁREA CONSTRUÍDA | COMPLEXIDADE / VLR ANUAL ALTA RISCO I |  |  |
+|  |  |  | MÉDIA RISCO II | BAIXA RISCO III |
+| B | Até 50 m² | 65 | 55 | 40 |
+|  | De 50,01 m² à 100 m² | 80 | 65 | 50 |
+|  | De 100,01 m² à 200 m² | 90 | 80 | 65 |
+|  | De 200,01 m² à 300 m² | 110 | 90 | 80 |
+|  | De 300,01 m² à 500 m² | 120 | 100 | 90 |
+|  | De 500,01 m² à 1.000 m² | 130 | 120 | 100 |
+|  | De 1.000,01 m² à 2.000 m² | 135 | 130 | 120 |
+|  | De 2.000,01 m² à 3.000 m² | 160 | 135 | 130 |
+|  | De 3.000,01 m² à 4.000 m² | 170 | 160 | 140 |
+|  | De 4.000,01 m² à 5.000 m² | 180 | 170 | 160 |
+|  | Acima de 5000 m² * | 190 | 180 | 170 |
+|  | * Acrescer para cada 1000 m2 adicionais | 50 | 40 | 25 |
+| Forma de cálculo: O valor anual da Taxa de emissão do Alvará Sanitário corresponde à soma dos valores obtidos na Parte A com a Parte B, observados os respectivos enquadramentos. |  |  |  |  |
 
-PARTE
+Tabela 7-B – Autorização Sanitária - Atividades Precárias
 
-Até 50 m² De 50,01 m² à 100 m² De 100,01 m² à 200 m² De 200,01 m² à 300 m² De 300,01 m² à 500 m² De 500,01 m² à 1.000 m² B De 1.000,01 m² à 2.000 m² De 2.000,01 m² à 3.000 m² De 3.000,01 m² à 4.000 m² De 4.000,01 m² à 5.000 m² Acima de 5000 m² * * Acrescer para cada 1000 m2 adicionais Forma de cálculo: O valor anual da Taxa de emissão do Alvará Sanitário corresponde à soma dos valores obtidos na Parte A com a Parte B, observados os respectivos enquadramentos.
-
-Tabela 7-B – Autorização Sanitária - Atividades Precárias DESCRIÇÃO Atividade de venda ambulante, por ano Atividade de venda ambulante em eventos, por evento Atividade de venda fixa em eventos, por evento Outras atividade precárias, não especificadas anteriormente, por ano Liberação de eventos de qualquer natureza, por evento Observação: Qualquer fração deve ser arredondada para um inteiro
-
-VLR 15 50 30 50 200
+| DESCRIÇÃO | VLR |
+| --- | --- |
+| Atividade de venda ambulante, por ano | 15 |
+| Atividade de venda ambulante em eventos, por evento | 50 |
+| Atividade de venda fixa em eventos, por evento | 30 |
+| Outras atividade precárias, não especificadas anteriormente, por ano | 50 |
+| Liberação de eventos de qualquer natureza, por evento | 200 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |
 
 Tabela 7-C – Apreensão e Resgate de Bens e Animais
 
-TIPO
-
-CÁLCULO
-
-Utensílios Produtos e Mercadorias
-
-Por unidade A cada 10 kg Pequeno porte Médio porte Grande porte Pequenos (canino, felino, ave) e os não especificados Médios (suíno, caprino, ovino) Grandes (bovino, bubalino, cavalar)
-
-Equipamentos
-
-Animais
-
-VLR DEPÓSITO / PERMANÊNCIA, POR DIA 1 5 1 3 5
-
-INUTILIZAÇÃO (ATERRO SANITÁRIO) Não aplicável 5 Não aplicável Não aplicável Não aplicável
-
-30
-
-Não aplicável
-
-20
-
-10
-
-Não aplicável
-
-70
-
-15
-
-Não aplicável
-
-APREENSÃO, RECOLHIMENTO E TRANSPORTE 1 5 1 3 5
-
-Observação: Qualquer fração deve ser arredondada para um inteiro
+| TIPO | CÁLCULO | VLR |  |  |
+| --- | --- | --- | --- | --- |
+|  |  | APREENSÃO, RECOLHIMENTO E TRANSPORTE | DEPÓSITO / PERMANÊNCIA, POR DIA | INUTILIZAÇÃO (ATERRO SANITÁRIO) |
+| Utensílios | Por unidade | 1 | 1 | Não aplicável |
+| Produtos e Mercadorias | A cada 10 kg | 5 | 5 | 5 |
+| Equipamentos | Pequeno porte | 1 | 1 | Não aplicável |
+|  | Médio porte | 3 | 3 | Não aplicável |
+|  | Grande porte | 5 | 5 | Não aplicável |
+| Animais | Pequenos (canino, felino, ave) e os não especificados | 30 | 5 | Não aplicável |
+|  | Médios (suíno, caprino, ovino) | 20 | 10 | Não aplicável |
+|  | Grandes (bovino, bubalino, cavalar) | 70 | 15 | Não aplicável |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |  |  |
 
 88
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Tabela 7-D – Análise da Água para Consumo Humano DESCRIÇÃO Cloro Residual Livre Coleta de amostra de água para análise
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-Análise físico-química Análise biológica
+Tabela 7-D – Análise da Água para Consumo Humano
 
-Coliformes Termotolerantes Coliformes Totais Fluór PH (Escala) Turbidez Observação: Realizada pelo Laboratório de Análise de Água para Consumo Humano
+| DESCRIÇÃO |  | VLR |
+| --- | --- | --- |
+| Cloro Residual Livre |  | 05 |
+| Coleta de amostra de água para análise Análise Análise | físico-química | 10 |
+|  | biológica | 10 |
+| Coliformes Termotolerantes |  | 15 |
+| Coliformes Totais |  | 15 |
+| Fluór |  | 05 |
+| PH (Escala) |  | 03 |
+| Turbidez |  | 03 |
+| Observação: Realizada pelo Laboratório de Análise de Água para Consumo Humano |  |  |
 
-VLR 05 10 10 15 15 05 03 03
+Tabela 7-E – Atos da Fiscalização Sanitária
 
-Tabela 7-E – Atos da Fiscalização Sanitária DESCRIÇÃO Abertura de livros, por livro (inclui o encerramento de livro anterior) Autorização provisória Até 100 m2 Análise sanitária de projetos arquitetônicos de estabelecimentos de De 100,01 m2 a 300 m2 interesse à saúde Acima de 300 m2 Baixa de responsabilidade técnica Desarquivamento Pequeno porte Desinterdição de equipamento, por Médio porte unidade Grande porte Parcial, por setor liberado para funcionamento Desinterdição de estabelecimento Total Prévio, para abertura de estabelecimento de interesse da saúde Parecer técnico sanitário Para análise de rótulos de produtos, por rótulo Reemissão de alvará sanitário por mudança do ramo de atividade Visita adicional, a partir da 3ª visita Visita Técnica para avaliação da estrutura Até 100 m2 física De 100,01 m2 a 300 m2 Acima de 300 m2 Visita extra: por diligência realizada e não cumprida devido a fato alheio à fiscalização
-
-VLR 15 20 30 50 70 10 10 10 15 20 50 70 30 05 20 25 50 80 110 10
+| DESCRIÇÃO |  | VLR |
+| --- | --- | --- |
+| Abertura de livros, por livro (inclui o encerramento de livro anterior) |  | 15 |
+| Autorização provisória |  | 20 |
+| Análise sanitária de projetos arquitetônicos de estabelecimentos de interesse à saúde | Até 100 m2 | 30 |
+|  | De 100,01 m2 a 300 m2 | 50 |
+|  | Acima de 300 m2 | 70 |
+| Baixa de responsabilidade técnica |  | 10 |
+| Desarquivamento |  | 10 |
+| Desinterdição de equipamento, por unidade | Pequeno porte | 10 |
+|  | Médio porte | 15 |
+|  | Grande porte | 20 |
+| Desinterdição de estabelecimento | Parcial, por setor liberado para funcionamento | 50 |
+|  | Total | 70 |
+| Parecer técnico sanitário | Prévio, para abertura de estabelecimento de interesse da saúde | 30 |
+|  | Para análise de rótulos de produtos, por rótulo | 05 |
+| Reemissão de alvará sanitário por mudança do ramo de atividade |  | 20 |
+| Visita adicional, a partir da 3ª visita |  | 25 |
+| Visita Técnica para avaliação da estrutura física | Até 100 m2 | 50 |
+|  | De 100,01 m2 a 300 m2 | 80 |
+|  | Acima de 300 m2 | 110 |
+| Visita extra: por diligência realizada e não cumprida devido a fato alheio à fiscalização |  | 10 |
 
 89
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Tabela 8 - EXECUÇÃO DE OBRAS E HABITE-SE TIPO
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-DESCRIÇÃO Construção ou ampliação de edificação, de área construída, por m² de área construída Reconstrução ou reforma de edificação, por m² de área construída Outras obras de construção, de acordo com a medida aplicável
+Tabela 8 - EXECUÇÃO DE OBRAS E HABITE-SE
 
-EXECU ÇÃO DE OBRAS
+| TIPO | DESCRIÇÃO | ESPECIFICAÇÃO | VLR |
+| --- | --- | --- | --- |
+| EXECU ÇÃO DE OBRAS | Construção ou ampliação de edificação, de área construída, por m² de área construída | Até 03 pavimentos | 0,75 |
+|  |  | Mais de 03 pavimentos | 0,5 |
+|  | Reconstrução ou reforma de edificação, por m² de área construída | Até 03 pavimentos | 0,37 |
+|  |  | Mais de 03 pavimentos | 0,25 |
+|  | Outras obras de construção, de acordo com a medida aplicável | Metro quadrado | 0,25 |
+|  |  | Metro linear | 2,5 |
+|  | Demolição, por m² de área a ser demolida |  | 0,31 |
+|  | Exame de projeto arquitetônico de edificação, por m² | Área de até 60m² | 0,43 |
+|  |  | Área acima de 60m² | 0,62 |
+|  | Aprovação de projeto arquitetônico de edificação, por m² | Área de até 60m² | 0,12 |
+|  |  | Área acima de 60m² | 0,25 |
+|  | Revalidação de Alvará, por revalidação |  | 56,25 |
+|  | Prorrogação de prazos de Alvará, por m² |  | 0,2 |
+| HABITE- SE | Concessão do Termo de Habite-se, incluída a vistoria final, por m² |  | 0,62 |
+|  | Expedição do Certificado de Conclusão de Obra |  | 31,25 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |  |
 
-ESPECIFICAÇÃO Até 03 pavimentos Mais de 03 pavimentos Até 03 pavimentos Mais de 03 pavimentos Metro quadrado Metro linear
+Tabela 9 - LOTEAMENTOS, REMANEJAMENTOS OU DESMEMBRAMENTOS DE ÁREA
 
-VLR
-
-Área de até 60m² Área acima de 60m² Área de até 60m² Área acima de 60m²
-
-0,43 0,62 0,12 0,25 56,25 0,2 0,62 31,25
-
-Demolição, por m² de área a ser demolida Exame de projeto arquitetônico de edificação, por m² Aprovação de projeto arquitetônico de edificação, por m²
-
-Revalidação de Alvará, por revalidação Prorrogação de prazos de Alvará, por m² HABITEConcessão do Termo de Habite-se, incluída a vistoria final, por m² SE Expedição do Certificado de Conclusão de Obra Observação: Qualquer fração deve ser arredondada para um inteiro
-
-0,75 0,5 0,37 0,25 0,25 2,5 0,31
-
-Tabela 9 - LOTEAMENTOS, REMANEJAMENTOS OU DESMEMBRAMENTOS DE ÁREA DESCRIÇÃO
-
-Execução de loteamento
-
-Remanejamentos ou desmembramento de áreas (arruamento, desdobro, reloteamento ou remembramento)
-
-ESPECIFICAÇÃO por m² de área total Expedição de diretrizes Ao final do processo, pela quantidade de lotes Autorização para canteiro de obras, por m² Autorização para stand de vendas, por m² Com área até 100.000m² Exame de projeto de Com área de 100.000,01m² a 500.000m² loteamento, por m² Com área acima de 500.000m² Unificação, divisão de lotes, subdivisão, cadastramento, regularização, diretrizes de arruamento, alteração/cancelamento de passagem de rua, por m² Licença para projeto de rua, alteração, cancelamento de previsão, retificação, por m² Unificação, divisão de glebas, subdivisão, cadastramento, regularização, diretrizes de arruamento, alteração/cancelamento de passagem de rua, por m²
-
-VLR UFIP 0,005 3 1 10 0,08 0,075 0,07 0,2 0,2 0,05
-
-Observação: Qualquer fração deve ser arredondada para um inteiro
+| DESCRIÇÃO | ESPECIFICAÇÃO |  | VLR UFIP |
+| --- | --- | --- | --- |
+| Execução de loteamento | Expedição de diretrizes | por m² de área total Ao final do processo, pela quantidade de lotes | 0,005 |
+|  |  |  | 3 |
+|  | Autorização para canteiro de obras, por m² |  | 1 |
+|  | Autorização para stand de vendas, por m² |  | 10 |
+|  | Exame de projeto de loteamento, por m² | Com área até 100.000m² Com área de 100.000,01m² a 500.000m² Com área acima de 500.000m² | 0,08 |
+|  |  |  | 0,075 |
+|  |  |  | 0,07 |
+| Remanejamentos ou desmembramento de áreas (arruamento, desdobro, reloteamento ou remembramento) | Unificação, divisão de lotes, subdivisão, cadastramento, regularização, diretrizes de arruamento, alteração/cancelamento de passagem de rua, por m² |  | 0,2 |
+|  | Licença para projeto de rua, alteração, cancelamento de previsão, retificação, por m² |  | 0,2 |
+|  | Unificação, divisão de glebas, subdivisão, cadastramento, regularização, diretrizes de arruamento, alteração/cancelamento de passagem de rua, por m² |  | 0,05 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |  |
 
 90
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Tabela 10 - LICENCIAMENTO AMBIENTAL TIPO DO EMPREENDIMENTO
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-FÓRMULA DE CÁLCULO
+Tabela 10 - LICENCIAMENTO AMBIENTAL
 
-Atividades contidas nos GRUPOS I e II, conforme Anexo I, do Decreto n° 244, de 05/03/2002, exceto as demais atividades descritas nos itens desta tabela
-
-P = F1 + F2 x W x √A x UFIP x 10
-
-Todo e qualquer loteamento de imóveis
-
-P = F x √A x UFIP x 10 x W
-
-Atividades não industriais lineares, como dutos e linhas de transmissão.
-
-P=FxGxW
-
-LEGENDA Onde: - P: preço da Licença - F1: constante = 9,0 - F2: constante = 0,3 - W: potencial poluidor - √A: Raiz quadrada da área do empreendimento em m² - UFIP: Unidade Fiscal de Palmas. Onde: - P: preço da Licença - F: constante = 0,3 - √A: Raiz quadrada da soma das áreas dos lotes em m² - UFIP: Unidade Fiscal de Palmas - W: Potencial poluidor Onde: - P: preço da Licença - F: constante = 0,5/100 - G: Custo do empreendimento - W: Potencial poluidor VLR 37,5
-
-TIPO DO EMPREENDIMENTO / LICENCIAMENTO Licença Ambiental Simplificada Torres em geral - sistemas transmissores de telecomunicações, Estações Rádio-Base (ERB) - antena para celulares, relacionados à radiação 2.500 eletromagnética não ionizante, cada Licença (LMP, LMI e LMO) Observação: 1. Quando houver realização de vistoria para licenciamento ambiental, acrescentar 40 UFIP para vistoria em área urbana ou 80 UFIP para vistoria em área rural. 2. W: potencial poluidor - W(Pequeno) = 1,5 - W(Médio) = 2 - W(Alto) = 2,5
+| TIPO DO EMPREENDIMENTO | FÓRMULA DE CÁLCULO | LEGENDA |
+| --- | --- | --- |
+| Atividades contidas nos GRUPOS I e II, conforme Anexo I, do Decreto n° 244, de 05/03/2002, exceto as demais atividades descritas nos itens desta tabela | P = F1 + F2 x W x √A x UFIP x 10 | Onde: - P: preço da Licença - F1: constante = 9,0 - F2: constante = 0,3 - W: potencial poluidor - √A: Raiz quadrada da área do empreendimento em m² - UFIP: Unidade Fiscal de Palmas. |
+| Todo e qualquer loteamento de imóveis | P = F x √A x UFIP x 10 x W | Onde: - P: preço da Licença - F: constante = 0,3 - √A: Raiz quadrada da soma das áreas dos lotes em m² - UFIP: Unidade Fiscal de Palmas - W: Potencial poluidor |
+| Atividades não industriais lineares, como dutos e linhas de transmissão. | P = F x G x W | Onde: - P: preço da Licença - F: constante = 0,5/100 - G: Custo do empreendimento - W: Potencial poluidor |
+| TIPO DO EMPREENDIMENTO / LICENCIAMENTO |  | VLR |
+| Licença Ambiental Simplificada |  | 37,5 |
+| Torres em geral - sistemas transmissores de telecomunicações, Estações Rádio-Base (ERB) - antena para celulares, relacionados à radiação eletromagnética não ionizante, cada Licença (LMP, LMI e LMO) |  | 2.500 |
+| Observação: 1. Quando houver realização de vistoria para licenciamento ambiental, acrescentar 40 UFIP para vistoria em área urbana ou 80 UFIP para vistoria em área rural. 2. W: potencial poluidor - W(Pequeno) = 1,5 - W(Médio) = 2 - W(Alto) = 2,5 |  |  |
 
 91
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Tabela 11 – Trânsito e Transportes Tabela 11-A – Trânsito ÁREA
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-Transporte Coletivo Urbano / Fretamento
+Tabela 11 – Trânsito e Transportes
 
-Transporte Escolar Táxi
+Tabela 11-A – Trânsito
 
-Moto Táxi
-
-ESPECIFICAÇÃO Apreensão e remoção de bens e veículos apreendidos Criação de pontos de transportes, por vaga Desmembramento de pontos de transporte para ônibus / caminhão Desmembramento de pontos de transporte para van / micro-ônibus Exclusão de permissão de ponto de transporte para ônibus Exclusão de permissão de ponto de transporte para van / micro-ônibus Liberação de ônibus / caminhão apreendidos, por dia de permanência Liberação de van / micro-ônibus apreendidos, por dia de permanência Substituição de Veículo de Aluguel Vistoria para autorização de ônibus / caminhão Vistoria para autorização de van / micro-ônibus Apreensão e remoção de veículos apreendidos para ônibus Apreensão e remoção de veículos apreendidos para van / micro-ônibus Cadastro de acompanhante Criação de pontos de transportes, por vaga, para ônibus Criação de pontos de transportes, por vaga, para van / micro-ônibus Desmembramento de pontos de transporte para ônibus Desmembramento de pontos de transporte para van / micro-ônibus Exclusão de permissão de ponto de transporte para ônibus Exclusão de permissão de ponto de transporte para van / micro-ônibus Extensão de ponto de transporte escolar (individual) Liberação de ônibus / caminhão apreendidos, por dia de permanência Liberação de van / micro-ônibus apreendidos, por dia de permanência Renovação anual de cadastro de acompanhante Transferência de permissão Transferência de vaga de estabelecimento Vistoria para autorização de ônibus Vistoria para autorização de van / micro-ônibus Alteração de ponto, por vaga Apreensão e remoção de veículos apreendidos Cadastro de condutor auxiliar Criação de pontos de transportes, por vaga Desmembramento de pontos de transporte Exclusão de permissão de ponto de transporte Exploração de publicidade impressa, por 6 meses Exploração de publicidade luminosa, por 6 meses Extensão de ponto, individual Inclusão de permissionário Liberação de veículos apreendidos, por dia de permanência Mudança de Taxímetro Renovação anual do cadastro de condutor auxiliar Renovação anual do termo de permissão Transferência de permissão Transferência de vaga de estabelecimento Vistoria para autorização Vistoria para autorização - Revalidação (vencida a validade da vistoria anterior) Apreensão e remoção de veículos apreendidos Criação de pontos de transportes, por vaga
-
-VLR UFIP 50 60 40 35 40 20 25 15 20 80 70 60 50 30 60 50 60 50 40 20 35 25 20 25 95 40 60 50 100 40 30 40 40 20 50 20 40 80 20 20 20 40 95 40 60 20 30 40
+| ÁREA | ESPECIFICAÇÃO | VLR UFIP |
+| --- | --- | --- |
+| Transporte Coletivo Urbano / Fretamento | Apreensão e remoção de bens e veículos apreendidos | 50 |
+|  | Criação de pontos de transportes, por vaga | 60 |
+|  | Desmembramento de pontos de transporte para ônibus / caminhão | 40 |
+|  | Desmembramento de pontos de transporte para van / micro-ônibus | 35 |
+|  | Exclusão de permissão de ponto de transporte para ônibus | 40 |
+|  | Exclusão de permissão de ponto de transporte para van / micro-ônibus | 20 |
+|  | Liberação de ônibus / caminhão apreendidos, por dia de permanência | 25 |
+|  | Liberação de van / micro-ônibus apreendidos, por dia de permanência | 15 |
+|  | Substituição de Veículo de Aluguel | 20 |
+|  | Vistoria para autorização de ônibus / caminhão | 80 |
+|  | Vistoria para autorização de van / micro-ônibus | 70 |
+| Transporte Escolar Táxi | Apreensão e remoção de veículos apreendidos para ônibus | 60 |
+|  | Apreensão e remoção de veículos apreendidos para van / micro-ônibus | 50 |
+|  | Cadastro de acompanhante | 30 |
+|  | Criação de pontos de transportes, por vaga, para ônibus | 60 |
+|  | Criação de pontos de transportes, por vaga, para van / micro-ônibus | 50 |
+|  | Desmembramento de pontos de transporte para ônibus | 60 |
+|  | Desmembramento de pontos de transporte para van / micro-ônibus | 50 |
+|  | Exclusão de permissão de ponto de transporte para ônibus | 40 |
+|  | Exclusão de permissão de ponto de transporte para van / micro-ônibus | 20 |
+|  | Extensão de ponto de transporte escolar (individual) | 35 |
+|  | Liberação de ônibus / caminhão apreendidos, por dia de permanência | 25 |
+|  | Liberação de van / micro-ônibus apreendidos, por dia de permanência | 20 |
+|  | Renovação anual de cadastro de acompanhante | 25 |
+|  | Transferência de permissão | 95 |
+|  | Transferência de vaga de estabelecimento | 40 |
+|  | Vistoria para autorização de ônibus | 60 |
+|  | Vistoria para autorização de van / micro-ônibus | 50 |
+|  | Alteração de ponto, por vaga | 100 |
+|  | Apreensão e remoção de veículos apreendidos | 40 |
+|  | Cadastro de condutor auxiliar | 30 |
+|  | Criação de pontos de transportes, por vaga | 40 |
+|  | Desmembramento de pontos de transporte | 40 |
+|  | Exclusão de permissão de ponto de transporte | 20 |
+|  | Exploração de publicidade impressa, por 6 meses | 50 |
+|  | Exploração de publicidade luminosa, por 6 meses | 20 |
+|  | Extensão de ponto, individual | 40 |
+|  | Inclusão de permissionário | 80 |
+|  | Liberação de veículos apreendidos, por dia de permanência | 20 |
+|  | Mudança de Taxímetro | 20 |
+|  | Renovação anual do cadastro de condutor auxiliar | 20 |
+|  | Renovação anual do termo de permissão | 40 |
+|  | Transferência de permissão | 95 |
+|  | Transferência de vaga de estabelecimento | 40 |
+|  | Vistoria para autorização | 60 |
+|  | Vistoria para autorização - Revalidação (vencida a validade da vistoria anterior) | 20 |
+| Moto Táxi | Apreensão e remoção de veículos apreendidos | 30 |
+|  | Criação de pontos de transportes, por vaga | 40 |
 
 92
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS ÁREA
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-Todas
+| ÁREA | ESPECIFICAÇÃO | VLR UFIP |
+| --- | --- | --- |
+|  | Desmembramento de pontos de transporte | 40 |
+|  | Exclusão de permissão de ponto de transporte | 15 |
+|  | Liberação de bens e veículos apreendidos, por dia de permanência | 10 |
+|  | Renovação anual do termo de permissão | 30 |
+|  | Transferência de permissão | 95 |
+|  | Transferência de vaga de estabelecimento | 40 |
+|  | Vistoria para autorização | 25 |
+|  | Vistoria para autorização - Revalidação (vencida a validade da vistoria anterior) | 20 |
+| Todas | Apreensão e remoção de bens apreendidos | 20 |
+|  | Liberação de bens apreendidos, por dia de permanência | 10 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |
 
-ESPECIFICAÇÃO Desmembramento de pontos de transporte Exclusão de permissão de ponto de transporte Liberação de bens e veículos apreendidos, por dia de permanência Renovação anual do termo de permissão Transferência de permissão Transferência de vaga de estabelecimento Vistoria para autorização Vistoria para autorização - Revalidação (vencida a validade da vistoria anterior) Apreensão e remoção de bens apreendidos Liberação de bens apreendidos, por dia de permanência
+Tabela 11-B – Transportes
 
-VLR UFIP 40 15 10 30 95 40 25 20 20 10
-
-Observação: Qualquer fração deve ser arredondada para um inteiro
-
-Tabela 11-B – Transportes ESPÉCIE Até 1.000 m² Análise técnica de processo De 1.000,01 a 100.000 m² Acima de 100.000 m² Aprovação de Edificação de “Obras de Impacto no Trânsito” - art. 95 do CTB, por m² da edificação Para fins filantrópicos, por dia Carreata Outras finalidades, por km e por dia Interdição de vias e logradouros para realização de eventos e festas, por dia Veículos leves Liberação de veículos apreendidos, por dia de permanência Veículos pesados no pátio Motocicletas, carretinhas e similares Asfaltadas Realização de obras em vias públicas, por dia Não asfaltadas Praças e outros logradouros Pequeno porte Remoção e reboque de veículos Grande porte Motocicletas, carretinhas e similares Tráfego de terra entulhos, por veiculo e por dia Transporte de cargas especiais, por veiculo e por dia Utilização de equipamentos (cones, barreiras, etc.), por dia Utilização de estacionamento púbico, por dia Observação: Qualquer fração deve ser arredondada para um inteiro
-
-VLR 50 100 150 1,5 20 15 20 10 20 6 20 10 30 55 70 35 10 15 15 50
+| ESPÉCIE |  | VLR |
+| --- | --- | --- |
+| Análise técnica de processo | Até 1.000 m² | 50 |
+|  | De 1.000,01 a 100.000 m² | 100 |
+|  | Acima de 100.000 m² | 150 |
+| Aprovação de Edificação de “Obras de Impacto no Trânsito” - art. 95 do CTB, por m² da edificação |  | 1,5 |
+| Carreata | Para fins filantrópicos, por dia | 20 |
+|  | Outras finalidades, por km e por dia | 15 |
+| Interdição de vias e logradouros para realização de eventos e festas, por dia |  | 20 |
+| Liberação de veículos apreendidos, por dia de permanência no pátio | Veículos leves | 10 |
+|  | Veículos pesados | 20 |
+|  | Motocicletas, carretinhas e similares | 6 |
+| Realização de obras em vias públicas, por dia | Asfaltadas | 20 |
+|  | Não asfaltadas | 10 |
+|  | Praças e outros logradouros | 30 |
+| Remoção e reboque de veículos | Pequeno porte | 55 |
+|  | Grande porte | 70 |
+|  | Motocicletas, carretinhas e similares | 35 |
+| Tráfego de terra entulhos, por veiculo e por dia |  | 10 |
+| Transporte de cargas especiais, por veiculo e por dia |  | 15 |
+| Utilização de equipamentos (cones, barreiras, etc.), por dia |  | 15 |
+| Utilização de estacionamento púbico, por dia |  | 50 |
+| Observação: Qualquer fração deve ser arredondada para um inteiro |  |  |
 
 93
 
 PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-ANEXO V À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013. TAXAS DE EXPEDIENTE E SERVICOS DIVERSOS - Valores Expressos em UFIP ÁREA
+ANEXO V À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
 
-ATIVIDADE
+TAXAS DE EXPEDIENTE E SERVICOS DIVERSOS
 
-Cadastro de Atividades
+- Valores Expressos em UFIP -
 
-Cadastro Imobiliário
-
-Fazenda Municipal
-
-Certidões Administrativas
-
-Documentário Fiscal
-
-Arrecadação Tributação Certificação de Uso do Solo
-
-Loteamentos
-
-Urbanismo e Meio Ambiente
-
-Reprodução de plantas e imagens Demarcação de Lote Ambiental
-
-Diversos
-
-Imprensa Oficial
-
-Publicação Vistoria
-
-Todas
-
-Diversos, não especificadas em outras tabelas
-
-DESCRIÇÃO Inscrição ou alteração Baixa ou suspensão Reativação Expedição do Cartão de Inscrição Cadastral Expedição de Alvará ou Autorização de Funcionamento Inscrição ou alteração Baixa Certidão de lançamento Certidão de cadastramento Certidão de isenção, imunidade ou não incidência Certidões, atos declaratórios e atestados não especificados Expedição de Nota Fiscal Avulsa Emissão de AIDF (exceto nota eletrônica) Autenticação de formulário contínuo, por cinquenta notas Autenticação de Livros fiscais, por livro. Expedição de documento de arrecadação, por qualquer meio Requerimento ou solicitação de naturezas diversas, não especificados nesta tabela Em área urbana Em Área de Preservação Ambiental - APA ou em área de contorno de APA Informação de uso do solo urbano Reedição de Decreto Informação da legalidade do loteamento Remanejamentos ou desmembramento de áreas (início de processo) Tipo traço em papel tamanho A4, por unidade Tipo área chapada, em papel tamanho A4, por unidade Por meio digital, com o fornecimento da mídia, por arquivo Por m² de área total demarcada Vistoria em área urbana para licenciamento ambiental Vistoria em área rural para licenciamento ambiental 2ª via de Alvará, de Termo de Habite-se ou de Certificado de Conclusão de Obra Recarimbamento de projetos aprovados, por prancha Transferência de Responsabilidade Técnica, por m² da área do projeto Consulta prévia de atividades Publicação de matérias em coluna do Diário Oficial do Município, por cm de altura Em área urbana Em área rural Certidões, Declarações, Atestados, Autorizações ou Alvarás diversos 2ª via de Certidões, Declarações, Atestados, Autorizações ou Alvarás Consulta técnica
-
-VLR 8 10 12 5 15 5 7 15 10 10 10 10 15 0,5 3 1 10 12 40 18 20 15 15 7 12 30 0,4 40 50 90 10 0,9 12 3 25 50 10 12 20
+| ÁREA | ATIVIDADE | DESCRIÇÃO | VLR |
+| --- | --- | --- | --- |
+| Fazenda Municipal | Cadastro de Atividades | Inscrição ou alteração | 8 |
+|  |  | Baixa ou suspensão | 10 |
+|  |  | Reativação | 12 |
+|  |  | Expedição do Cartão de Inscrição Cadastral | 5 |
+|  |  | Expedição de Alvará ou Autorização de Funcionamento | 15 |
+|  | Cadastro Imobiliário | Inscrição ou alteração | 5 |
+|  |  | Baixa | 7 |
+|  | Certidões Administrativas | Certidão de lançamento | 15 |
+|  |  | Certidão de cadastramento | 10 |
+|  |  | Certidão de isenção, imunidade ou não incidência | 10 |
+|  |  | Certidões, atos declaratórios e atestados não especificados | 10 |
+|  | Documentário Fiscal | Expedição de Nota Fiscal Avulsa | 10 |
+|  |  | Emissão de AIDF (exceto nota eletrônica) | 15 |
+|  |  | Autenticação de formulário contínuo, por cinquenta notas | 0,5 |
+|  |  | Autenticação de Livros fiscais, por livro. | 3 |
+|  | Arrecadação | Expedição de documento de arrecadação, por qualquer meio | 1 |
+|  | Tributação | Requerimento ou solicitação de naturezas diversas, não especificados nesta tabela | 10 |
+| Urbanismo e Meio Ambiente | Certificação de Uso do Solo | Em área urbana | 12 |
+|  |  | Em Área de Preservação Ambiental - APA ou em área de contorno de APA | 40 |
+|  | Loteamentos | Informação de uso do solo urbano | 18 |
+|  |  | Reedição de Decreto | 20 |
+|  |  | Informação da legalidade do loteamento | 15 |
+|  |  | Remanejamentos ou desmembramento de áreas (início de processo) | 15 |
+|  | Reprodução de plantas e imagens | Tipo traço em papel tamanho A4, por unidade | 7 |
+|  |  | Tipo área chapada, em papel tamanho A4, por unidade | 12 |
+|  |  | Por meio digital, com o fornecimento da mídia, por arquivo | 30 |
+|  | Demarcação de Lote | Por m² de área total demarcada | 0,4 |
+|  | Ambiental | Vistoria em área urbana para licenciamento ambiental | 40 |
+|  |  | Vistoria em área rural para licenciamento ambiental | 50 |
+|  | Diversos | 2ª via de Alvará, de Termo de Habite-se ou de Certificado de Conclusão de Obra | 90 |
+|  |  | Recarimbamento de projetos aprovados, por prancha | 10 |
+|  |  | Transferência de Responsabilidade Técnica, por m² da área do projeto | 0,9 |
+|  |  | Consulta prévia de atividades | 12 |
+| Imprensa Oficial | Publicação | Publicação de matérias em coluna do Diário Oficial do Município, por cm de altura | 3 |
+| Todas | Vistoria | Em área urbana | 25 |
+|  |  | Em área rural | 50 |
+|  | Diversos, não especificadas em outras tabelas | Certidões, Declarações, Atestados, Autorizações ou Alvarás diversos | 10 |
+|  |  | 2ª via de Certidões, Declarações, Atestados, Autorizações ou Alvarás | 12 |
+|  |  | Consulta técnica | 20 |
 
 94
 
 PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-ANEXO V À LEI COMPLEMENTAR Nº 285, DE 31 DE OUTUBRO DE 2013. TAXAS DE EXPEDIENTE E SERVICOS DIVERSOS - Valores Expressos em UFIP ÁREA URBANISMO E MEIO AMBIENTE (Redação dada pela Lei Complementar n° 430, de 16 de novembro de 2023.)
+ANEXO V À LEI COMPLEMENTAR Nº 285, DE 31 DE OUTUBRO DE 2013.
 
-ATIVIDADE DIVERSOS (Redação dada pela Lei Complementar n° 430, de 16 de novembro de 2023.)
+TAXAS DE EXPEDIENTE E SERVICOS DIVERSOS
 
-Cadastro de Atividades
+- Valores Expressos em UFIP -
 
-Cadastro Imobiliário Fazenda Municipal
+| ÁREA URBANISMO E MEIO AMBIENTE (Redação dada pela Lei Complementar n° 430, de 16 de novembro de 2023.) | ATIVIDADE DIVERSOS (Redação dada pela Lei Complementar n° 430, de 16 de novembro de 2023.) | DESCRIÇÃO CADASTRO E ANÁLISE PROCESSUAL DE ETR’S (Redação dada pela Lei Complementar n° 430, de 16 de novembro de 2023.) | VLR 50 (Redação dada pela Lei Complementar n° 430, de 16 de novembro de 2023.) |
+| --- | --- | --- | --- |
+| Fazenda Municipal | Cadastro de Atividades | Inscrição ou alteração | 8 |
+|  |  | Baixa ou suspensão | 10 |
+|  |  | Reativação | 12 |
+|  |  | Expedição do Cartão de Inscrição Cadastral | 5 |
+|  |  | Expedição de Alvará ou Autorização de Funcionamento | 15 |
+|  | Cadastro Imobiliário | Inscrição ou alteração | 5 |
+|  |  | Baixa | 7 |
+|  | Certidões Administrativas | Certidão de lançamento | 15 |
+|  |  | Certidão de cadastramento | 10 |
+|  |  | Certidão de isenção, imunidade ou não incidência | 10 |
+|  |  | Certidões, atos declaratórios e atestados não especificados | 10 |
+|  | Documentário Fiscal | Expedição de Nota Fiscal Avulsa | 10 |
+|  |  | Emissão de AIDF (exceto nota eletrônica) | 15 |
+|  |  | Autenticação de formulário contínuo, por cinquenta notas | 0,5 |
+|  |  | Autenticação de Livros fiscais, por livro. | 3 |
+|  | Tributação | Requerimento ou solicitação de naturezas diversas, não especificados nesta tabela | 10 |
+| Urbanismo e Meio Ambiente | Certificação de Uso do Solo | Em área urbana | 12 |
+|  |  | Em Área de Preservação Ambiental - APA ou em área de contorno de APA | 40 |
+|  | Loteamentos | Informação de uso do solo urbano | 18 |
+|  |  | Reedição de Decreto | 20 |
+|  |  | Informação da legalidade do loteamento | 15 |
+|  |  | Remanejamentos ou desmembramento de áreas (início de processo) | 15 |
+|  | Reprodução de plantas e imagens | Tipo traço em papel tamanho A4, por unidade | 7 |
+|  |  | Tipo área chapada, em papel tamanho A4, por unidade | 12 |
+|  |  | Por meio digital, com o fornecimento da mídia, por arquivo | 30 |
+|  | Demarcação de Lote | Por m² de área total demarcada | 0,4 |
+|  | Ambiental | Vistoria em área urbana para licenciamento ambiental | 40 |
+|  |  | Vistoria em área rural para licenciamento ambiental | 50 |
 
-Certidões Administrativas
-
-Documentário Fiscal
-
-Tributação Certificação de Uso do Solo
-
-Loteamentos
-
-Urbanismo e Meio Ambiente
-
-Reprodução de plantas e imagens Demarcação de Lote Ambiental
-
-DESCRIÇÃO CADASTRO E ANÁLISE PROCESSUAL DE ETR’S (Redação dada pela Lei Complementar n° 430, de 16 de novembro de 2023.)
-
-VLR 50 (Redação dada pela Lei Complementar n° 430, de 16 de novembro de 2023.)
-
-Inscrição ou alteração Baixa ou suspensão Reativação Expedição do Cartão de Inscrição Cadastral Expedição de Alvará ou Autorização de Funcionamento Inscrição ou alteração Baixa Certidão de lançamento Certidão de cadastramento Certidão de isenção, imunidade ou não incidência Certidões, atos declaratórios e atestados não especificados Expedição de Nota Fiscal Avulsa Emissão de AIDF (exceto nota eletrônica) Autenticação de formulário contínuo, por cinquenta notas Autenticação de Livros fiscais, por livro. Requerimento ou solicitação de naturezas diversas, não especificados nesta tabela Em área urbana Em Área de Preservação Ambiental - APA ou em área de contorno de APA Informação de uso do solo urbano Reedição de Decreto Informação da legalidade do loteamento Remanejamentos ou desmembramento de áreas (início de processo) Tipo traço em papel tamanho A4, por unidade Tipo área chapada, em papel tamanho A4, por unidade Por meio digital, com o fornecimento da mídia, por arquivo
-
-0,5
-
-Por m² de área total demarcada
-
-0,4
-
-Vistoria em área urbana para licenciamento ambiental Vistoria em área rural para licenciamento ambiental
-
-8 10 12 5 15 5 7 15 10 10 10 10 15
-
-3 10 12 40 18 20 15 15 7 12 30
-
-40 50 95
+95
 
 PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-Diversos
-
-Imprensa Oficial
-
-Publicação Vistoria
-
-Todas
-
-Diversos, não especificadas em outras tabelas
-
-2ª via de Alvará, de Termo de Habite-se ou de Certificado de Conclusão de Obra Recarimbamento de projetos aprovados, por prancha Transferência de Responsabilidade Técnica, por m² da área do projeto Consulta prévia de atividades Publicação de matérias em coluna do Diário Oficial do Município, por cm de altura Em área urbana Em área rural Certidões, Declarações, Atestados, Autorizações ou Alvarás diversos 2ª via de Certidões, Declarações, Atestados, Autorizações ou Alvarás Consulta técnica
-
-90 10 0,9 12 3 25 50 10 12 20
+|  | Diversos | 2ª via de Alvará, de Termo de Habite-se ou de Certificado de Conclusão de Obra | 90 |
+| --- | --- | --- | --- |
+|  |  | Recarimbamento de projetos aprovados, por prancha | 10 |
+|  |  | Transferência de Responsabilidade Técnica, por m² da área do projeto | 0,9 |
+|  |  | Consulta prévia de atividades | 12 |
+| Imprensa Oficial | Publicação | Publicação de matérias em coluna do Diário Oficial do Município, por cm de altura | 3 |
+| Todas | Vistoria | Em área urbana | 25 |
+|  |  | Em área rural | 50 |
+|  | Diversos, não especificadas em outras tabelas | Certidões, Declarações, Atestados, Autorizações ou Alvarás diversos | 10 |
+|  |  | 2ª via de Certidões, Declarações, Atestados, Autorizações ou Alvarás | 12 |
+|  |  | Consulta técnica | 20 |
 
 (Redação dada pela Lei Complementar n° 416, de 17 de fevereiro de 2020.)
 
@@ -4320,26 +2948,72 @@ Diversos, não especificadas em outras tabelas
 
 PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-ANEXO VI À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013. CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA - Valores Expressos em UFIP Tabela 1 – Imóveis Edificados FAIXA DE CONSUMO DE ENERGIA Até 50 kWh De 51 a 100 kWh De 101 a 150 kWh De 151 a 200 kWh De 201 a 300 kWh De 301 a 400 kWh De 401 a 500 kWh De 501 a 1000 kWh De 1001 a 1500 kWh De 1501 a 2000 kWh Acima de 2000 kWh
+ANEXO VI À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
 
-TIPO DO IMÓVEL / VLR MENSAL RESIDENCIAL NÃO RESIDENCIAL ISENTO ISENTO 1,35 2,71 2,65 3,56 4,04 4,43 4,74 5,43 5,79 6,3 7,23 8,03 8,94 9,92 10,38 12,96 13,55 18,2 17,61 27,28
+CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA
 
-Tabela 2 – Imóveis Não Edificados TIPO DO IMÓVEL
+- Valores Expressos em UFIP -
 
-VLR MENSAL
+Tabela 1 – Imóveis Edificados
 
-RESIDENCIAL NÃO RESIDENCIAL Observação: Para o lançamento anual, o valor mensal será multiplicado por 12 meses
+| FAIXA DE CONSUMO DE ENERGIA | TIPO DO IMÓVEL / VLR MENSAL |  |
+| --- | --- | --- |
+|  | RESIDENCIAL | NÃO RESIDENCIAL |
+| Até 50 kWh | ISENTO | ISENTO |
+| De 51 a 100 kWh | 1,35 | 2,71 |
+| De 101 a 150 kWh | 2,65 | 3,56 |
+| De 151 a 200 kWh | 4,04 | 4,43 |
+| De 201 a 300 kWh | 4,74 | 5,43 |
+| De 301 a 400 kWh | 5,79 | 6,3 |
+| De 401 a 500 kWh | 7,23 | 8,03 |
+| De 501 a 1000 kWh | 8,94 | 9,92 |
+| De 1001 a 1500 kWh | 10,38 | 12,96 |
+| De 1501 a 2000 kWh | 13,55 | 18,2 |
+| Acima de 2000 kWh | 17,61 | 27,28 |
 
-2,4 4
+Tabela 2 – Imóveis Não Edificados
 
-ANEXO VI À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013. CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA - Valores Expressos em UFIP Tabela 1 – Imóveis Edificados FAIXA DE CONSUMO DE ENERGIA Até 50 kWh De 51 a 100 kWh De 101 a 150 kWh De 151 a 200 kWh De 201 a 300 kWh De 301 a 400 kWh De 401 a 500 kWh De 501 a 1000 kWh De 1001 a 1500 kWh De 1501 a 2000 kWh Acima de 2000 kWh
+| TIPO DO IMÓVEL | VLR MENSAL |
+| --- | --- |
+| RESIDENCIAL | 2,4 |
+| NÃO RESIDENCIAL | 4 |
+| Observação: Para o lançamento anual, o valor mensal será multiplicado por 12 meses |  |
 
-TIPO DO IMÓVEL / VLR MENSAL RESIDENCIAL NÃO RESIDENCIAL ISENTO ISENTO 1,92 3,85 3,76 5,06 5,74 6,29 6,73 7,71 8,22 8,95 10,27 11,4 12,69 14,09 14,74 18,4 19,24 25,84 25,01 38,74 97
+ANEXO VI À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS Tabela 2 – Imóveis Não Edificados TIPO DO IMÓVEL
+CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA
 
-VLR MENSAL
+- Valores Expressos em UFIP -
 
-RESIDENCIAL 3,41 NÃO RESIDENCIAL 5,68 Observação: Para o lançamento anual, o valor mensal será multiplicado por 12 meses (Redação dada pela Lei Complementar nº 370, de 2 de maio de 2017.)
+Tabela 1 – Imóveis Edificados
+
+| FAIXA DE CONSUMO DE ENERGIA | TIPO DO IMÓVEL / VLR MENSAL |  |
+| --- | --- | --- |
+|  | RESIDENCIAL | NÃO RESIDENCIAL |
+| Até 50 kWh | ISENTO | ISENTO |
+| De 51 a 100 kWh | 1,92 | 3,85 |
+| De 101 a 150 kWh | 3,76 | 5,06 |
+| De 151 a 200 kWh | 5,74 | 6,29 |
+| De 201 a 300 kWh | 6,73 | 7,71 |
+| De 301 a 400 kWh | 8,22 | 8,95 |
+| De 401 a 500 kWh | 10,27 | 11,4 |
+| De 501 a 1000 kWh | 12,69 | 14,09 |
+| De 1001 a 1500 kWh | 14,74 | 18,4 |
+| De 1501 a 2000 kWh | 19,24 | 25,84 |
+| Acima de 2000 kWh | 25,01 | 38,74 |
+
+97
+
+PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+
+Tabela 2 – Imóveis Não Edificados
+
+| TIPO DO IMÓVEL | VLR MENSAL |
+| --- | --- |
+| RESIDENCIAL | 3,41 |
+| NÃO RESIDENCIAL | 5,68 |
+| Observação: Para o lançamento anual, o valor mensal será multiplicado por 12 meses |  |
+
+(Redação dada pela Lei Complementar nº 370, de 2 de maio de 2017.)
 
 98

@@ -164,31 +164,10 @@ Este texto não substitui o publicado no Suplemento do D.O de 15/12/2026
 
 5
 
-Autor
-
-Governador do Estado de Goiás
-
-Legislações Relacionadas
-
-Constituição Estadual / 1989
-Lei Complementar Nº 177 / 2022
-
-Órgãos Relacionados
-
-Assembleia Legislativa do Estado de Goiás
-Conselho Deliberativo dos Índices de Participação dos Municípios
-Instituto Mauro Borges de Pesquisa e Política Econômica
-Poder Executivo
-Poder Legislativo
-Secretaria de Estado da Economia
-Secretaria de Estado da Educação
-Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável
-
-Categorias
-
-Índice de Participação dos Munícipios no ICMS
-Normas Tributárias
-Meio ambiente
-Educação
+|  | Autor | Governador do Estado de Goiás |  |
+| --- | --- | --- | --- |
+|  | Legislações Relacionadas | Constituição Estadual / 1989 Lei Complementar Nº 177 / 2022 |  |
+|  | Órgãos Relacionados | Assembleia Legislativa do Estado de Goiás Conselho Deliberativo dos Índices de Participação dos Municípios Instituto Mauro Borges de Pesquisa e Política Econômica Poder Executivo Poder Legislativo Secretaria de Estado da Economia Secretaria de Estado da Educação Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável |  |
+|  | Categorias | Índice de Participação dos Munícipios no ICMS Normas Tributárias Meio ambiente Educação |  |
 
 6

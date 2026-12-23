@@ -22,87 +22,41 @@ palavras_chave:
 
 # CPC 41 - Resultado por Ação
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 41 Resultado por Ação Correlação às Normas Internacionais de Contabilidade – IAS 33 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 41
+
+Resultado por Ação
+
+Correlação às Normas Internacionais de Contabilidade – IAS 33
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 4A |
+| DEFINIÇÕES | 5 – 8 |
+| MENSURAÇÃO | 9 – 63 |
+| Resultado básico por ação | 9 – 29 |
+| Resultado | 12 – 18 |
+| Ações | 19 – 29 |
+| Resultado diluído por ação | 30 – 63 |
+| Resultado | 33 – 35 |
+| Ações | 36 – 40 |
+| Ações ordinárias potenciais diluidoras | 41 - 44 |
+| Opções, bônus de subscrição e seus equivalentes | 45 – 48 |
+| Instrumentos conversíveis | 49 – 51 |
+| Ações emissíveis sob condição | 52 – 57 |
+| Contratos que possam ser liquidados em ações ordinárias ou dinheiro | 58 – 61 |
+| Opções compradas | 62 |
+| Opções put subscritas | 63 |
+| AJUSTE RETROSPECTIVO | 64 – 65 |
+| APRESENTAÇÃO | 66 – 69 |
 
-Item
-
-OBJETIVO
-
-ALCANCE
-
-2 – 4A
-
-DEFINIÇÕES
-
-5–8
-
-MENSURAÇÃO
-
-9 – 63
-
-Resultado básico por ação
-
-9 – 29
-
-Resultado
-
-12 – 18
-
-Ações
-
-19 – 29
-
-Resultado diluído por ação
-
-30 – 63
-
-Resultado
-
-33 – 35
-
-Ações
-
-36 – 40
-
-Ações ordinárias potenciais diluidoras
-
-41 - 44
-
-Opções, bônus de subscrição e seus equivalentes
-
-45 – 48
-
-Instrumentos conversíveis
-
-49 – 51
-
-Ações emissíveis sob condição
-
-52 – 57
-
-Contratos que possam ser liquidados em ações ordinárias ou dinheiro
-
-58 – 61
-
-Opções compradas
-
-62
-
-Opções put subscritas
-
-63
-
-AJUSTE RETROSPECTIVO
-
-64 – 65
-
-APRESENTAÇÃO
-
-66 – 69 CPC_41_rev 22
+CPC_41_rev 22
 
 DIVULGAÇÃO
 
@@ -556,113 +510,41 @@ Ação preferencial com taxa crescente Número médio ponderado de ações ordin
 
 28 CPC_41_rev 22
 
-Exemplo 1 - Ação preferencial com taxa crescente Referência: Pronunciamento Técnico CPC 41, itens 12 e 15 A Entidade D emitiu ações preferenciais cumulativas classe A, não conversíveis, não resgatáveis, com valor nominal de $ 100 em 1º de janeiro de 20X1. As ações preferenciais cumulativas classe A têm direito a dividendo anual cumulativo de $ 7 por ação a partir de 20X4. Na época da emissão, o rendimento do dividendo pela taxa de mercado das ações preferenciais classe A era de 7% ao ano. Portanto, a Entidade D poderia ter esperado receber recursos de aproximadamente $ 100 para cada ação preferencial classe A, caso a taxa de dividendo de $ 7 por ação estivesse em vigor na data da emissão. Entretanto, em contrapartida dos termos de pagamento do dividendo, as ações preferenciais classe A foram emitidas por $ 81,63 por ação, isto é, com um desconto de $ 18,37 por ação. O preço de emissão pode ser calculado pelo valor presente de $ 100, descontado a 7% ao longo do período de três anos. Em razão de as ações serem classificadas como patrimônio líquido, o desconto original da emissão deve ser amortizado contra lucros acumulados, utilizando-se o método da taxa efetiva de juros, sendo tratado como dividendo preferencial para os propósitos de lucro por ação. Para se calcular o lucro por ação básico, o dividendo imputado por ação preferencial classe A é deduzido de modo a se determinar o lucro líquido atribuível aos detentores de ações ordinárias da entidade controladora: Ano
+Exemplo 1 - Ação preferencial com taxa crescente Referência: Pronunciamento Técnico CPC 41, itens 12 e 15 A Entidade D emitiu ações preferenciais cumulativas classe A, não conversíveis, não resgatáveis, com valor nominal de $ 100 em 1º de janeiro de 20X1. As ações preferenciais cumulativas classe A têm direito a dividendo anual cumulativo de $ 7 por ação a partir de 20X4. Na época da emissão, o rendimento do dividendo pela taxa de mercado das ações preferenciais classe A era de 7% ao ano. Portanto, a Entidade D poderia ter esperado receber recursos de aproximadamente $ 100 para cada ação preferencial classe A, caso a taxa de dividendo de $ 7 por ação estivesse em vigor na data da emissão. Entretanto, em contrapartida dos termos de pagamento do dividendo, as ações preferenciais classe A foram emitidas por $ 81,63 por ação, isto é, com um desconto de $ 18,37 por ação. O preço de emissão pode ser calculado pelo valor presente de $ 100, descontado a 7% ao longo do período de três anos. Em razão de as ações serem classificadas como patrimônio líquido, o desconto original da emissão deve ser amortizado contra lucros acumulados, utilizando-se o método da taxa efetiva de juros, sendo tratado como dividendo preferencial para os propósitos de lucro por ação. Para se calcular o lucro por ação básico, o dividendo imputado por ação preferencial classe A é deduzido de modo a se determinar o lucro líquido atribuível aos detentores de ações ordinárias da entidade controladora:
 
-Valor contábil das ações preferenciais classe A em 1º de janeiro
-
-Dividendo imputado1
-
-Valor contábil das ações preferenciais classe A em 31 de dezembro2
-
-Dividendo pago
-
-20X1
-
-81,63
-
-5,71
-
-87,34
-
-20X2
-
-87,34
-
-6,12
-
-93,46
-
-20X3
-
-93,46
-
-6,54
-
-100,00
-
-Depois
-
-100,00
-
-7,00
-
-107,00
-
-(7,00)
+| Ano | Valor contábil das ações preferenciais classe A em 1º de janeiro | Dividendo imputado1 | Valor contábil das ações preferenciais classe A em 31 de dezembro2 | Dividendo pago |
+| --- | --- | --- | --- | --- |
+|  | $ | $ | $ | $ |
+| 20X1 | 81,63 | 5,71 | 87,34 | – |
+| 20X2 | 87,34 | 6,12 | 93,46 | – |
+| 20X3 | 93,46 | 6,54 | 100,00 | – |
+| Depois | 100,00 | 7,00 | 107,00 | (7,00) |
 
 Exemplo 2 - Número médio ponderado de ações ordinárias Referência: Pronunciamento Técnico CPC 41, itens 19 a 21
 
-1 2
+1 a 7%. 2 Isso ocorreu antes do pagamento de dividendos.
 
-a 7%. Isso ocorreu antes do pagamento de dividendos. 29 CPC_41_rev 22
+29
 
-Ações emitidas
+CPC_41_rev 22
 
-Ações em tesouraria3
+|  |  | Ações emitidas | Ações em tesouraria3 | Ações em poder dos acionistas |
+| --- | --- | --- | --- | --- |
+| 1º de janeiro 20X1 | Saldo no início do ano | 2.000 | 300 | 1.700 |
+| 31 de maio 20X1 | Emissão de novas ações em dinheiro | 800 | – | 2.500 |
+| 1º de dezembro 20X1 | Compra de ações em tesouraria por caixa | – | 250 | 2.250 |
+| 31 de dezembro 20X1 | Saldo no final do ano | 2.800 | 550 | 2.250 |
 
-Ações em poder dos acionistas
+Cálculo da média ponderada (1.700 x 5/12) + (2.500 x 6/12) + (2.250 x 1/12) = 2.146 ações ou (1.700 x 12/12) + (800 x 7/12) – (250 x 1/12) = 2.146 ações Exemplo 3 - Emissão de bônus Referência: PRONUNCIAMENTO TÉCNICO CPC 41, itens 26, 27(a) e 28 Resultado atribuível aos detentores de ações ordinárias da entidade controladora - 20X0: $ 180 Resultado atribuível aos detentores de ações ordinárias da controladora - 20X1: $ 600 Ações ordinárias em poder dos acionistas até 30 de setembro de 20X1: 200 Emissão de bônus – 1º outubro de 20X1 – 2 ações ordinárias para cada ação ordinária em poder dos acionistas em 30 de setembro de 20X1: 200 × 2 = 400 Lucro por ação básico - 20X1 600/(200 + 400) = $ 1,00 Lucro por ação básico - 20X0 180/(200 + 400) = $ 0,30 Em razão de a emissão de bônus não envolver a entrada de recursos adicionais, ela é tratada como se tivesse ocorrido antes do início de 20X0, o período mais antigo apresentado. Exemplo 4 - Emissão de direitos Referência: PRONUNCIAMENTO TÉCNICO CPC 41, itens 26, 27(b) e A2
 
-1º de janeiro 20X1
+|  | 20X0 | 20X1 | 20X2 |
+| --- | --- | --- | --- |
 
-Saldo no início do ano
+3 Ações em tesouraria são instrumentos patrimoniais readquiridos e mantidos pela própria entidade ou pelas suas controladas.
 
-2.000
+30
 
-300
-
-1.700
-
-31 de 20X1
-
-Emissão de novas ações em dinheiro
-
-800
-
-2.500
-
-1º de dezembro 20X1
-
-Compra de ações tesouraria por caixa
-
-250
-
-2.250
-
-31 de dezembro 20X1
-
-Saldo no final do ano
-
-2.800
-
-550
-
-2.250
-
-maio
-
-em
-
-Cálculo da média ponderada (1.700 x 5/12) + (2.500 x 6/12) + (2.250 x 1/12) = 2.146 ações ou (1.700 x 12/12) + (800 x 7/12) – (250 x 1/12) = 2.146 ações
-
-Exemplo 3 - Emissão de bônus Referência: PRONUNCIAMENTO TÉCNICO CPC 41, itens 26, 27(a) e 28 Resultado atribuível aos detentores de ações ordinárias da entidade controladora 20X0: $ 180 Resultado atribuível aos detentores de ações ordinárias da controladora 20X1: $ 600 Ações ordinárias em poder dos acionistas até 30 de setembro de 20X1: 200 Emissão de bônus – 1º outubro de 20X1 – 2 ações ordinárias para cada ação ordinária em poder dos acionistas em 30 de setembro de 20X1: 200 × 2 = 400 Lucro por ação básico - 20X1 600/(200 + 400) = $ 1,00 Lucro por ação básico - 20X0 180/(200 + 400) = $ 0,30 Em razão de a emissão de bônus não envolver a entrada de recursos adicionais, ela é tratada como se tivesse ocorrido antes do início de 20X0, o período mais antigo apresentado.
-
-Exemplo 4 - Emissão de direitos Referência: PRONUNCIAMENTO TÉCNICO CPC 41, itens 26, 27(b) e A2 20X0
-
-20X1
-
-20X2
-
-Ações em tesouraria são instrumentos patrimoniais readquiridos e mantidos pela própria entidade ou pelas suas controladas. 30 CPC_41_rev 22
+CPC_41_rev 22
 
 Resultado atribuível aos detentores de ações ordinárias da controladora
 
@@ -698,143 +580,29 @@ Anual
 
 33 CPC_41_rev 22
 
-Numerador ($)
-
-1.100.000
-
-1.200.000
-
-(400.000)
-
-1.000.000
-
-2.900.000
-
-Denominador:
-
-1.000.000
-
-1.000.000
-
-1.000.000
-
-1.000.000
-
-1.000.000
-
-Contingência lojas de varejo
-
-3.3336
-
-6.6677
-
-10.000
-
-5.0008
-
-Contingência – lucros9
-
-Total de ações
-
-1.000.000
-
-1.003.333
-
-1.006.667
-
-1.010.000
-
-1.005.000
-
-Lucro por ação básico ($)
-
-1,10
-
-1,20
-
-(0,40)
-
-0,99
-
-2,89
-
-Primeiro trimestre
-
-Segundo trimestre
-
-Terceiro trimestre
-
-Quarto trimestre
-
-Anual
-
-Numerador ($)
-
-1.100.000
-
-1.200.000
-
-(400.000)
-
-1.000.000
-
-2.900.000
-
-Denominador:
-
-1.000.000
-
-1.000.000
-
-1.000.000
-
-1.000.000
-
-1.000.000
-
-Contingência – lojas de varejo
-
-5.000
-
-10.000
-
-10.000
-
-10.000
-
-Contingência – lucros9
-
-- 10
-
-300.00011
-
-- 12
-
-900.00013
-
-900.000 14
-
-Total de ações
-
-1.000.000
-
-1.305.000
-
-1.010.000
-
-1.910.000
-
-1.910.000
-
-Ações ordinárias em poder dos acionistas
+| Numerador ($) | 1.100.000 | 1.200.000 | (400.000) | 1.000.000 | 2.900.000 |
+| --- | --- | --- | --- | --- | --- |
+| Denominador: Ações ordinárias em poder dos acionistas | 1.000.000 | 1.000.000 | 1.000.000 | 1.000.000 | 1.000.000 |
+| Contingência lojas de varejo | – | 3.3336 | 6.6677 | 10.000 | 5.0008 |
+| Contingência – lucros9 | – | – | – | – | – |
+| Total de ações | 1.000.000 | 1.003.333 | 1.006.667 | 1.010.000 | 1.005.000 |
+| Lucro por ação básico ($) | 1,10 | 1,20 | (0,40) | 0,99 | 2,89 |
 
 Lucro por ação diluído
 
-Ações ordinárias em poder dos acionistas
+|  | Primeiro trimestre | Segundo trimestre | Terceiro trimestre | Quarto trimestre | Anual |
+| --- | --- | --- | --- | --- | --- |
+| Numerador ($) | 1.100.000 | 1.200.000 | (400.000) | 1.000.000 | 2.900.000 |
+| Denominador: Ações ordinárias em poder dos acionistas | 1.000.000 | 1.000.000 | 1.000.000 | 1.000.000 | 1.000.000 |
+| Contingência – lojas de varejo | – | 5.000 | 10.000 | 10.000 | 10.000 |
+| Contingência – lucros9 | - 10 | 300.00011 | - 12 | 900.00013 | 900.000 14 |
+| Total de ações | 1.000.000 | 1.305.000 | 1.010.000 | 1.910.000 | 1.910.000 |
 
-5.000 ações × 2/3. 5.000 ações + (5.000 ações × 1/3) 8 (5.000 ações × 8/12) + (5.000 ações × 4/12) 9 Os lucros contingentes não têm efeito no lucro por ação básico porque não é certo que as condições sejam satisfeitas até o encerramento do período da contingência. O efeito é desconsiderado nos cálculos do quarto trimestre e anuais porque não é certo que as condições sejam atendidas até o último dia desse período. 10 A Companhia A não possui resultado acumulado que exceda $ 2.000.000 na data de 31 de março de 20X1. O Pronunciamento não permite projetar níveis de lucros e incluir as ações contingentes relacionadas. 11 [($ 2.300.000 - $ 2.000.000) ÷ 1.000] × 1.000 ações = 300.000 ações. 12 O resultado acumulado é inferior a $ 2.000.000. 13 [($ 2.900.000 - $ 2.000.000) ÷ 1.000] × 1.000 ações = 900.000 ações. 14 [($ 2.900.000 - $ 2.000.000) ÷ 1.000] × 1.000 ações = 900.000 ações. 7
+6 5.000 ações × 2/3. 7 5.000 ações + (5.000 ações × 1/3) 8 (5.000 ações × 8/12) + (5.000 ações × 4/12) 9 Os lucros contingentes não têm efeito no lucro por ação básico porque não é certo que as condições sejam satisfeitas até o encerramento do período da contingência. O efeito é desconsiderado nos cálculos do quarto trimestre e anuais porque não é certo que as condições sejam atendidas até o último dia desse período. 10 A Companhia A não possui resultado acumulado que exceda $ 2.000.000 na data de 31 de março de 20X1. O Pronunciamento não permite projetar níveis de lucros e incluir as ações contingentes relacionadas. 11 [($ 2.300.000 - $ 2.000.000) ÷ 1.000] × 1.000 ações = 300.000 ações. 12 O resultado acumulado é inferior a $ 2.000.000. 13 [($ 2.900.000 - $ 2.000.000) ÷ 1.000] × 1.000 ações = 900.000 ações. 14 [($ 2.900.000 - $ 2.000.000) ÷ 1.000] × 1.000 ações = 900.000 ações.
 
-34 CPC_41_rev 22
+34
+
+CPC_41_rev 22
 
 Lucro por ação diluído ($)
 
@@ -856,157 +624,66 @@ Em razão de o prejuízo ao longo do terceiro trimestre ser atribuível a um pre
 
 Exemplo 9 - Cálculo do número médio ponderado de ações ordinárias: determinação da ordem em que os instrumentos diluidores devem ser incluídos19 Referência principal: Pronunciamento Técnico CPC 41, item 44 Referência secundária: Pronunciamento Técnico CPC 41, itens 10, 12, 19, 31 a 33, 36, 41 a 47, 49 e 50
 
-Lucros
+| Lucros | $ |
+| --- | --- |
+| Resultado das operações em continuidade atribuível à controladora | 16.400.000 |
+| Menos dividendos de ações preferenciais | (6.400.000) |
+| Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora | 10.000.000 |
+| Prejuízo das operações descontinuadas atribuível à controladora | (4.000.000) |
+| Resultado atribuível aos detentores de ações ordinárias da controladora | 6.000.000 |
+| Ações ordinárias em poder dos acionistas | 2.000.000 |
+| Preço médio de mercado da ação ordinária durante o ano | 75,00 |
 
-Resultado das operações em continuidade atribuível à controladora
+Ações ordinárias potenciais Opções: 100.000 com preço de exercício de $ 60 Ações preferenciais conversíveis: 800.000 ações com valor nominal de $ 100 com direito a dividendo cumulativo de $ 8 por ação. Cada ação preferencial é conversível em duas ações ordinárias. Bônus conversíveis de 5%: Valor nominal de $ 100.000.000. Cada bônus de $ 1.000 é conversível em 20 ações ordinárias. Não há amortização do prêmio ou desconto que afete a determinação da despesa de juros. Alíquota de imposto: 40% Aumento no lucro atribuível aos detentores de ações ordinárias provenientes da conversão de ações ordinárias potenciais
 
-16.400.000
+|  | Aumento nos | Aumento no | Lucro por ação |
+| --- | --- | --- | --- |
 
-Menos dividendos de ações preferenciais
+17 O resultado é ajustado pela adição de $ 166.331 ($ 1.848.122 × 9%) do passivo em razão da passagem do tempo. 18 500.000 ações ordinárias = 250 ações ordinárias × 2.000 bônus conversíveis. 19 Este exemplo não ilustra a classificação dos componentes de instrumentos financeiros conversíveis como passivo ou patrimônio líquido ou a classificação dos juros e dividendos relacionados como despesa e patrimônio líquido, conforme exigido pelo Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação.
 
-(6.400.000)
+36
 
-Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora
+CPC_41_rev 22
 
-10.000.000
+|  | lucros $ | número de ações ordinárias | incremental $ |
+| --- | --- | --- | --- |
+| Opções Aumento nos lucros Ações adicionais emitidas sem recebimento 100.000 × ($ 75 – $ 60) ÷ $ 75 | Zero | 20.000 | Zero |
+| Ações preferenciais conversíveis Aumento no resultado: $ 800.000 × 100 × 0,08 Ações adicionais: 2 × 800.000 | 6.400.000 | 1.600.000 | 4,00 |
+| Bônus conversíveis de 5% Aumento no resultado: $ 100.000.000 × 0,05 × (1 – 0,40) Ações adicionais: 100.000 × 20 | 3.000.000 | 2.000.000 | 1,50 |
 
-Prejuízo das operações descontinuadas atribuível à controladora
+Portanto, a ordem para inclusão dos instrumentos diluidores é: (1) Opções (2) Bônus conversíveis de 5% (3) Ações preferenciais conversíveis Cálculo do lucro por ação diluído
 
-(4.000.000)
+|  | Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora (número de controle) - $ | Ações ordinárias | Por ação $ |
+| --- | --- | --- | --- |
+| Conforme divulgado | 10.000.000 | 2.000.000 | 5,00 |
+| Opções | – | 20.000 |  |
+|  | 10.000.000 | 2.020.000 | 4,95 diluído |
+| Bônus conversíveis de 5% | 3.000.000 | 2.000.000 |  |
 
-Resultado atribuível aos detentores de ações ordinárias da controladora
+37
 
-6.000.000
+CPC_41_rev 22
 
-Ações ordinárias em poder dos acionistas
+|  | 13.000.000 | 4.020.000 | 3,23 diluído |
+| --- | --- | --- | --- |
+| Ações preferenciais conversíveis | 6.400.000 | 1.600.000 |  |
+|  | 19.400.000 | 5.620.000 | 3,45 Antidiluidor |
 
-2.000.000
+Em razão de o lucro por ação diluído aumentar ao se levar em consideração as ações preferenciais conversíveis (de $ 3,23 para $ 3,45), as ações preferenciais conversíveis são antidiluidores e são desconsideradas no cálculo do lucro por ação diluído. Portanto, o lucro por ação diluído das operações em continuidade é de $ 3,23:
 
-Preço médio de mercado da ação ordinária durante o ano
+|  | LPA básico ($) | LPA diluído ($) |
+| --- | --- | --- |
+| Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora | 5,00 | 3,23 |
+| Prejuízo das operações descontinuadas atribuível aos detentores de ações ordinárias da controladora | (2,00)20 | (0,99)21 |
+| Resultado atribuível aos detentores de ações ordinárias da controladora | 3,0022 | 2,2423 |
 
-75,00
+Exemplo 10 - Instrumentos de controlada: cálculo do lucro por ação básico e diluído24 Referência: PRONUNCIAMENTO TÉCNICO CPC 41, itens 40, A11 e A12 Controladora: Resultado atribuível aos detentores de ações ordinárias da controladora: $ 12.000 (excluindo quaisquer lucros da controlada, ou dividendos pagos por ela) Ações ordinárias em poder dos acionistas: 10.000 Instrumentos da controlada possuídos pela controladora: 800 ações ordinárias
 
-Ações ordinárias potenciais Opções: 100.000 com preço de exercício de $ 60 Ações preferenciais conversíveis: 800.000 ações com valor nominal de $ 100 com direito a dividendo cumulativo de $ 8 por ação. Cada ação preferencial é conversível em duas ações ordinárias. Bônus conversíveis de 5%: Valor nominal de $ 100.000.000. Cada bônus de $ 1.000 é conversível em 20 ações ordinárias. Não há amortização do prêmio ou desconto que afete a determinação da despesa de juros. Alíquota de imposto: 40% Aumento no lucro atribuível aos detentores de ações ordinárias provenientes da conversão de ações ordinárias potenciais Aumento nos
+20 ($ 4.000.000) ÷ 2.000.000 = ($ 2,00) 21 ($ 4.000.000) ÷ 4.020.000 = ($ 0,99) 22 $ 6.000.000 ÷ 2.000.000 = $ 3,00 23 ($ 6.000.000 ÷ 3.000.000) ÷ 4.020.000 = $ 2.24 24 Este exemplo não ilustra a classificação dos componentes de instrumentos financeiros conversíveis como passivo ou patrimônio líquido ou a classificação dos juros e dividendos relacionados como despesa e patrimônio líquido, conforme exigido pelo Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação.
 
-Aumento no
+38
 
-Lucro por ação
-
-17
-
-O resultado é ajustado pela adição de $ 166.331 ($ 1.848.122 × 9%) do passivo em razão da passagem do tempo. 500.000 ações ordinárias = 250 ações ordinárias × 2.000 bônus conversíveis. 19 Este exemplo não ilustra a classificação dos componentes de instrumentos financeiros conversíveis como passivo ou patrimônio líquido ou a classificação dos juros e dividendos relacionados como despesa e patrimônio líquido, conforme exigido pelo Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação. 18
-
-36 CPC_41_rev 22
-
-lucros $
-
-número de ações ordinárias
-
-incremental
-
-20.000
-
-Zero
-
-1.600.000
-
-4,00
-
-2.000.000
-
-1,50
-
-Opções Aumento nos lucros
-
-Zero
-
-Ações adicionais emitidas sem recebimento 100.000 × ($ 75 – $ 60) ÷ $ 75 Ações preferenciais conversíveis Aumento no resultado: $ 800.000 × 100 × 0,08
-
-6.400.000
-
-Ações adicionais: 2 × 800.000 Bônus conversíveis de 5% Aumento no resultado: $ 100.000.000 × 0,05 × (1 – 0,40)
-
-3.000.000
-
-Ações adicionais: 100.000 × 20
-
-Portanto, a ordem para inclusão dos instrumentos diluidores é: (1) Opções (2) Bônus conversíveis de 5% (3) Ações preferenciais conversíveis Cálculo do lucro por ação diluído Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora (número de controle) -$
-
-Ações ordinárias
-
-Por ação
-
-Conforme divulgado
-
-10.000.000
-
-2.000.000
-
-5,00
-
-Opções
-
-20.000
-
-10.000.000
-
-2.020.000
-
-3.000.000
-
-2.000.000
-
-Bônus conversíveis de 5%
-
-4,95 diluído
-
-37 CPC_41_rev 22
-
-13.000.000
-
-4.020.000
-
-3,23 diluído
-
-Ações preferenciais conversíveis
-
-6.400.000
-
-1.600.000
-
-19.400.000
-
-5.620.000
-
-3,45 Antidiluidor
-
-Em razão de o lucro por ação diluído aumentar ao se levar em consideração as ações preferenciais conversíveis (de $ 3,23 para $ 3,45), as ações preferenciais conversíveis são antidiluidores e são desconsideradas no cálculo do lucro por ação diluído. Portanto, o lucro por ação diluído das operações em continuidade é de $ 3,23: LPA básico ($)
-
-LPA diluído ($)
-
-Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora
-
-5,00
-
-3,23
-
-Prejuízo das operações descontinuadas atribuível aos detentores de ações ordinárias da controladora
-
-(2,00)20
-
-(0,99)21
-
-Resultado atribuível aos detentores de ações ordinárias da controladora
-
-3,0022
-
-2,2423
-
-Exemplo 10 - Instrumentos de controlada: cálculo do lucro por ação básico e diluído24 Referência: PRONUNCIAMENTO TÉCNICO CPC 41, itens 40, A11 e A12 Controladora: Resultado atribuível aos detentores de ações ordinárias da controladora: $ 12.000 (excluindo quaisquer lucros da controlada, ou dividendos pagos por ela) Ações ordinárias em poder dos acionistas: 10.000 Instrumentos da controlada possuídos pela controladora: 800 ações ordinárias 20
-
-($ 4.000.000) ÷ 2.000.000 = ($ 2,00) ($ 4.000.000) ÷ 4.020.000 = ($ 0,99) 22 $ 6.000.000 ÷ 2.000.000 = $ 3,00 23 ($ 6.000.000 ÷ 3.000.000) ÷ 4.020.000 = $ 2.24 24 Este exemplo não ilustra a classificação dos componentes de instrumentos financeiros conversíveis como passivo ou patrimônio líquido ou a classificação dos juros e dividendos relacionados como despesa e patrimônio líquido, conforme exigido pelo Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação. 21
-
-38 CPC_41_rev 22
+CPC_41_rev 22
 
 30 warrants exercíveis para comprar ações ordinárias da controlada 300 ações preferenciais conversíveis Controlada: Resultado: $ 5.400 Ações ordinárias em poder dos acionistas: 1.000 Warrants: 150, exercíveis para comprar ações ordinárias da controlada Preço de exercício: $ 10 Preço médio de mercado da ação ordinária: $ 20 Ações preferenciais conversíveis: 400, cada uma conversível em uma ação ordinária Dividendos de ações preferenciais: $ 1 por ação Não foi necessária nenhuma eliminação ou ajuste decorrente de transações entre companhias, exceto pelos dividendos. Para os propósitos deste exemplo, os tributos sobre o lucro foram desconsiderados. Lucro por ação da controlada LPA básico - $ 5,00 calculado: ($ 5.40025 – $ 40026)/ 1.00027 LPA diluído - $ 3,66 calculado: ($ 5.40028/(1.000 + 7529 + 40030) Lucro por ação consolidado LPA básico - $ 1,63 calculado: ($ 12.00031 + $ 4.30032)/ 10.00033 LPA diluído - $ 1,61 calculado: ($ 12.000 + $ 2.92834 + $ 5535 + $ 1.09836) / 10.000
 
@@ -1018,45 +695,27 @@ Resultado da controlada atribuível aos detentores de ações ordinárias. Divid
 
 39 CPC_41_rev 22
 
-Resultado atribuível aos detentores de ações da controladora: $ 100.000 Ações ordinárias em poder dos acionistas: 10.000 Ações preferenciais não conversíveis: 6.000 Dividendo anual não cumulativo de ações preferenciais (antes de qualquer dividendo ser pago sobre as ações ordinárias): $ 5,50 por ação Após o pagamento de dividendos para as ações ordinárias no valor de $ 2,10 por ação, as ações preferenciais participam em dividendos adicionais na razão de 20:80 para com as ações ordinárias (isto é, após o pagamento de dividendos no valor de $ 5,50 e $ 2,10 para as ações preferenciais e ordinárias, respectivamente, as ações preferenciais participam em quaisquer dividendos adicionais a uma razão de 1/4 do valor pago às ações ordinárias em uma base por ação). Dividendos pagos para as ações preferenciais: $ 33.000 ($ 5,50 por ação) Dividendos pagos para as ações ordinárias: $ 21.000 ($ 2,10 por ação) Lucro por ação básico é calculado da seguinte forma: $ Resultado atribuível aos detentores de ações da controladora
+Resultado atribuível aos detentores de ações da controladora: $ 100.000 Ações ordinárias em poder dos acionistas: 10.000 Ações preferenciais não conversíveis: 6.000 Dividendo anual não cumulativo de ações preferenciais (antes de qualquer dividendo ser pago sobre as ações ordinárias): $ 5,50 por ação Após o pagamento de dividendos para as ações ordinárias no valor de $ 2,10 por ação, as ações preferenciais participam em dividendos adicionais na razão de 20:80 para com as ações ordinárias (isto é, após o pagamento de dividendos no valor de $ 5,50 e $ 2,10 para as ações preferenciais e ordinárias, respectivamente, as ações preferenciais participam em quaisquer dividendos adicionais a uma razão de 1/4 do valor pago às ações ordinárias em uma base por ação). Dividendos pagos para as ações preferenciais: $ 33.000 ($ 5,50 por ação) Dividendos pagos para as ações ordinárias: $ 21.000 ($ 2,10 por ação) Lucro por ação básico é calculado da seguinte forma:
 
-100.000
+|  | $ |
+| --- | --- |
+| Resultado atribuível aos detentores de ações da controladora | 100.000 |
+| Menos dividendos pagos: |  |
+| Preferenciais | (33.000) |
+| Ordinárias | (21.000) |
+| Lucros não distribuídos | 46.000 |
 
-Menos dividendos pagos: Preferenciais
+Alocação dos lucros não distribuídos: Alocação por ação ordinária = A Alocação por ação preferencial = B; B = 1/4 A (A × 10.000) + (1/4 × A × 6.000) = $ 46.000 A = $ 46.000 ÷ (10.000 + 1.500) A = $ 4,00 B = 1/4 A B = $ 1,00 Valores por ação básicos
 
-(33.000)
+|  | Ações preferenciais | Ações ordinárias |
+| --- | --- | --- |
+| Lucros distribuídos | $ 5,50 | $ 2,10 |
+| Lucros não distribuídos | $ 1,00 | $ 4,00 |
+| Totais | $ 6,50 | $ 6,10 |
 
-Ordinárias
+40
 
-(21.000)
-
-Lucros não distribuídos
-
-46.000
-
-Alocação dos lucros não distribuídos: Alocação por ação ordinária = A Alocação por ação preferencial = B; B = 1/4 A (A × 10.000) + (1/4 × A × 6.000) = $ 46.000 A = $ 46.000 ÷ (10.000 + 1.500) A = $ 4,00 B = 1/4 A B = $ 1,00 Valores por ação básicos Ações preferenciais
-
-Ações ordinárias
-
-Lucros distribuídos
-
-$ 5,50
-
-$ 2,10
-
-Lucros não distribuídos
-
-$ 1,00
-
-$ 4,00
-
-Totais
-
-$ 6,50
-
-$ 6,10
-
-40 CPC_41_rev 22
+CPC_41_rev 22
 
 Exemplo 12 - Cálculo e apresentação do lucro por ação básico e diluído (exemplo abrangente)38 Este exemplo ilustra o cálculo, trimestral e anual, do lucro por ação básico e diluído no ano de 20X1 da Companhia A, que possui estrutura de capital complexa. O número de controle é o resultado do período das operações em continuidade atribuível à entidade controladora. Assume-se que os outros fatos relevantes são os seguintes: Preço médio de mercado das ações ordinárias: Os preços médios de mercado das ações ordinárias para o ano calendário de 20X1 são os seguintes: Primeiro trimestre $ 49 Segundo trimestre $ 60 Terceiro trimestre $ 67 Quarto trimestre $ 67 O preço médio de mercado das ações ordinárias entre 1º de julho e 1º de setembro era de $ 65. Ações ordinárias: O número de ações ordinárias em poder dos acionistas no início de 20X1 era de 5.000.000. Em 1º de março de 20X1, 200.000 ações ordinárias foram emitidas em troca de dinheiro. Bônus conversíveis: No último trimestre de 20X0, bônus conversíveis de 5% com o valor de principal de $ 12.000.000, vencíveis em 20 anos, foram vendidos em dinheiro por $ 1.000 (par). Os juros são pagos duas vezes ao ano, em 1º de novembro e 1º de maio. Cada bônus de $ 1.000 é conversível em 40 ações ordinárias. Nenhum bônus foi convertido em 20X0. A totalidade da emissão foi convertida em 1º de abril de 20X1 visto que a emissão foi resgatada pela Companhia A. Ações preferenciais conversíveis: No segundo trimestre de 20X0, ações preferenciais conversíveis no valor de 800.000 foram emitidas em troca de ativos em transação de compra. O dividendo trimestral de cada ação preferencial conversível é de $ 0,05, pagável ao final do trimestre para as ações em poder dos acionistas na data. Cada ação preferencial é conversível em uma ação ordinária. Os detentores de ações preferenciais conversíveis no valor de 600.000 converteram suas ações preferenciais em ações ordinárias em 1º de junho de 20X1. Warrants: Warrants para comprar 600.000 ações ordinárias no valor de $ 55 por ação, com prazo de cinco anos, foram emitidas em 1º de janeiro de 20X1. Todos os warrants em poder dos acionistas foram exercidos em 1º de setembro de 20X1. Opções: Opções para comprar 1.500.000 ações ordinárias no valor de $ 75 por ação, com prazo de 10 anos, foram emitidas em 1º de julho de 20X1. Nenhuma opção foi exercida durante o ano de 20X1 porque o preço das opções excedeu o preço de mercado das ações ordinárias.
 
@@ -1064,269 +723,114 @@ Exemplo 12 - Cálculo e apresentação do lucro por ação básico e diluído (e
 
 Este exemplo não ilustra a classificação dos componentes de instrumentos financeiros conversíveis como passivo ou patrimônio líquido ou a classificação dos juros de dividendos relacionados como despesa e patrimônio líquido, conforme exigido pelo Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação. 41 CPC_41_rev 22
 
-Alíquota de impostos: A alíquota de impostos era de 40% no ano de 20X1. 20X1
+Alíquota de impostos: A alíquota de impostos era de 40% no ano de 20X1.
 
-Lucro (prejuízo) das operações em continuidade atribuível à controladora39
-
-Lucro (prejuízo) atribuível à controladora
-
-Primeiro trimestre
-
-5.000.000
-
-5.000.000
-
-Segundo trimestre
-
-6.500.000
-
-6.500.000
-
-Terceiro trimestre
-
-1.000.000
-
-(1.000.000)40
-
-Quarto trimestre
-
-(700.000)
-
-(700.000)
-
-Anual
-
-11.800.000
-
-9.800.000
+| 20X1 | Lucro (prejuízo) das operações em continuidade atribuível à controladora39 | Lucro (prejuízo) atribuível à controladora |
+| --- | --- | --- |
+| Primeiro trimestre | 5.000.000 | 5.000.000 |
+| Segundo trimestre | 6.500.000 | 6.500.000 |
+| Terceiro trimestre | 1.000.000 | (1.000.000)40 |
+| Quarto trimestre | (700.000) | (700.000) |
+| Anual | 11.800.000 | 9.800.000 |
 
 Primeiro trimestre de 20X1 Cálculo do LPA básico Resultado das operações em continuidade atribuível à controladora: $ 5.000.000 Menos: dividendos das ações preferenciais: ($ 40.000 )41 Resultado atribuível aos detentores de ações ordinárias da controladora: $ 4.960.000
 
-Datas
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1º de janeiro – 28 de fevereiro | 5.000.000 | 2/3 | 3.333.333 |
+| Emissão de ações em 1º de março | 200.000 |  |  |
+| 1º de março – 31 de março | 5.200.000 | 1/3 | 1.733.333 |
+| Média ponderada de ações |  |  | 5.066.666 |
+| LPA básico |  |  | $ 0,98 |
 
-Ações em poder dos acionistas
+Cálculo do LPA diluído Resultado atribuível aos detentores de ações ordinárias da entidade controladora: $ 4.960.000 Mais: impacto no lucro das conversões admitidas Dividendos de ações preferenciais: $ 40.00042 Juros dos bônus conversíveis de 5%: $ 90.00043
 
-Fração do período
+39 Este é o número de controle (antes do ajuste para os dividendos preferenciais). 40 A Companhia A teve o prejuízo de $ 2.000.000 (líquido dos impostos) proveniente das operações descontinuadas no terceiro trimestre. 41 800.000 ações × $ 0,05 42 800.000 ações × $ 0,05
 
-Média ponderada de ações
+42
 
-1º de janeiro – 28 de fevereiro
+CPC_41_rev 22
 
-5.000.000
+Efeitos das conversões admitidas: $ 130.000 Resultado atribuível aos detentores de ações ordinárias da controladora, incluindo as conversões admitidas: $ 5.090.000 Média ponderada de ações: 5.066.666 Mais: ações adicionais de conversões admitidas Warrants: 044 Ações preferenciais conversíveis 800.000 Bônus conversíveis de 5%: 480.000 Ações ordinárias potenciais diluídas: 1.280.000 Média ponderada de ações ajustada: 6.346.666 LPA diluído: $ 0,80 Segundo trimestre de 20X1 Cálculo do LPA básico Resultado das operações em continuidade atribuível à controladora: $ 6.500.000 Menos: dividendos das ações preferenciais: ($ 10.000) 45 Resultado atribuível aos detentores de ações ordinárias da controladora: $ 6.490.000
 
-2/3
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1º de abril | 5.200.000 |  |  |
+| Conversão de bônus de 5% em 1º de abril | 480.000 |  |  |
+| 1º de abril – 31 de maio | 5.680.000 | 2/3 | 3.786.666 |
+| Conversão de ações preferenciais em 1º de junho | 600.000 |  |  |
+| 1º de junho – 30 de junho | 6.280.000 | 1/3 | 2.093.333 |
+| Média ponderada de ações |  |  | 5.880.000 |
+| LPA básico |  |  | $ 1,10 |
 
-3.333.333
+Cálculo do LPA diluído Resultado atribuível aos detentores de ações ordinárias da controladora: $ 6.490.000 Mais: impacto no lucro das conversões admitidas Dividendos de ações preferenciais: $ 10.00046
 
-Emissão de ações em 1º de março
+43 ($ 12.000.000 × 5%) ÷ 4; menos impostos a uma alíquota de 40%. 44 Assumiu-se que os warrants não foram exercidos porque eles eram antidiluidores no período ($ 55 [preço de exercício] &gt; $ 49 [preço médio]). 45 200.000 ações × $ 0,05 46 200.000 ações × $ 0,05
 
-200.000
+43
 
-1º de março – 31 de março
+CPC_41_rev 22
 
-5.200.000
+Efeitos das conversões admitidas: $ 10.000 Resultado atribuível aos detentores de ações ordinárias da controladora, incluindo as conversões admitidas: $ 6.500.000 Média ponderada de ações: 5.880.000 Mais: ações adicionais de conversões admitidas Warrants: 50.00047 Ações preferenciais conversíveis 600.00048 Ações ordinárias potenciais diluídas: 650.000 Média ponderada de ações ajustada: 6.530.000 LPA diluído: $ 1,00
 
-1/3
+Terceiro trimestre de 20X1 Cálculo do LPA básico Resultado das operações em continuidade atribuível à controladora: $ 1.000.000 Menos: dividendos das ações preferenciais: ($ 10.000 ) Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da entidade controladora: $ 990.000 Prejuízo proveniente de operações descontinuadas atribuível à controladora: ($ 2.000.000) Prejuízo atribuível aos detentores de ações ordinárias da controladora: ($ 1.010.000)
 
-1.733.333
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1º de julho – 31 de agosto | 6.280.000 | 2/3 | 4.186.666 |
+| Exercício de warrants em 1º de setembro | 600.000 |  |  |
+| 1º de setembro – 31 de setembro | 6.880.000 | 1/3 | 2.293.333 |
+| Média ponderada de ações |  |  | 6.480.000 |
 
-Média ponderada de ações
+LPA básico Resultado das operações em continuidade: $ 0,15 Prejuízo das operações descontinuadas: $ 0,31 Prejuízo: $ 0,16
 
-5.066.666
+Cálculo do LPA diluído
 
-LPA básico
+47 $ 55 × 600.000 = $ 33.000.000; $ 33.000.000 ÷ $ 60 = 550.000; 600.000 – 550.000 = 50.000 ações ou [($ 60 - $ 55) ÷ $ 60] × 600.000 ações = 50.000 ações. 48 (800.000 ações × 2/3) + (200.000 ações × 1/3).
 
-$ 0,98
+44
 
-Cálculo do LPA diluído Resultado atribuível aos detentores de ações ordinárias da entidade controladora: $ 4.960.000 Mais: impacto no lucro das conversões admitidas Dividendos de ações preferenciais: $ 40.00042 Juros dos bônus conversíveis de 5%: $ 90.00043 39
+CPC_41_rev 22
 
-Este é o número de controle (antes do ajuste para os dividendos preferenciais). A Companhia A teve o prejuízo de $ 2.000.000 (líquido dos impostos) proveniente das operações descontinuadas no terceiro trimestre. 41 800.000 ações × $ 0,05 42 800.000 ações × $ 0,05 40
+Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da entidade controladora: $ 990.000 Mais: impacto no lucro das conversões admitidas Dividendos de ações preferenciais: $ 10.000 Efeitos das conversões admitidas: $ 10.000 Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora, incluindo as conversões admitidas: $ 1.000.000 Prejuízo proveniente de operações descontinuadas atribuível à controladora: ($ 2.000.000) Prejuízo atribuível aos detentores de ações ordinárias da controladora, incluindo as conversões admitidas: ($ 1.000.000) Média ponderada de ações: 6.480.000 Mais: ações adicionais de conversões admitidas Warrants: 61.53849 Ações preferenciais conversíveis: 200.000 Ações ordinárias potenciais diluídas: 261.538 Média ponderada de ações ajustada: 6.741.538
 
-42 CPC_41_rev 22
+LPA diluído: Resultado das operações em continuidade: $ 0,15 Prejuízo das operações descontinuadas: $ 0,30 Prejuízo: $ 0,15
 
-Efeitos das conversões admitidas: $ 130.000 Resultado atribuível aos detentores de ações ordinárias da controladora, incluindo as conversões admitidas: $ 5.090.000 Média ponderada de ações: 5.066.666 Mais: ações adicionais de conversões admitidas Warrants: 044 Ações preferenciais conversíveis 800.000 Bônus conversíveis de 5%: 480.000 Ações ordinárias potenciais diluídas: 1.280.000 Média ponderada de ações ajustada: 6.346.666 LPA diluído: $ 0,80 Segundo trimestre de 20X1 Cálculo do LPA básico Resultado das operações em continuidade atribuível à controladora: $ 6.500.000 Menos: dividendos das ações preferenciais: ($ 10.000) 45 Resultado atribuível aos detentores de ações ordinárias da controladora: $ 6.490.000 Datas
+Observação: As ações adicionais provenientes de conversões assumidas estão incluídas no cálculo dos valores por ação diluídos para os prejuízos de operações descontinuadas e prejuízos, embora elas sejam antidiluidoras. Isso ocorre, pois o número de controle (resultado das operações em continuidade atribuível aos detentores de ações ordinárias da entidade controladora, ajustado para os dividendos de ações preferenciais) era positivo (isto é, lucro, em vez de prejuízo). Quarto trimestre de 20X1 Cálculo do LPA básico Prejuízo das operações em continuidade atribuível à controladora: ($ 700.000) Mais: dividendos das ações preferenciais: ($ 10.000) Prejuízo atribuível aos detentores de ações ordinárias da controladora: ($ 710.000)
 
-Ações em poder dos acionistas
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| Outubro – 31 de dezembro | 6.880.000 | 3/3 | 6.880.000 |
+| Média ponderada de ações |  |  | 6.880.000 |
 
-1º de abril
+49 [($ 65 - $ 55) ÷ 65] × 600.000 = 92.308 ações; 92.308 × 2/3 = 61.538 ações.
 
-5.200.000
+45
 
-Conversão de bônus de 5% em 1º de abril
+CPC_41_rev 22
 
-480.000
+LPA básico e diluído Prejuízo atribuível aos detentores de ações ordinárias da controladora: ($ 0,10 ) Observação: As ações adicionais provenientes de conversões assumidas não estão incluídas no cálculo dos valores por ação diluídos, pois o número de controle (prejuízo das operações em continuidade atribuível aos detentores de ações ordinárias da controladora, ajustado para os dividendos de ações preferenciais) era negativo (isto é, prejuízo, em vez de lucro).
 
-1º de abril – 31 de maio
+Anual 2001 Cálculo do LPA básico Resultado das operações em continuidade atribuível à controladora: $ 11.800.000 Menos: dividendos das ações preferenciais: ($ 70.000) Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da entidade controladora: $ 11.730.000 Prejuízo proveniente de operações descontinuadas atribuível a controladora: ($ 2.000.000) Resultado atribuível aos detentores de ações ordinárias da controladora: $ 9.730.000
 
-5.680.000
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1º de janeiro – 28 de fevereiro | 5.000.000 | 2/12 | 833.333 |
+| Emissão de ações em 1º de março | 200.000 |  |  |
+| 1º de março – 31 de março | 5.200.000 | 1/12 | 433.333 |
+| Conversão de bônus de 5% em 1º de abril | 480.000 |  |  |
+| 1º de abril – 31 de maio | 5.680.000 | 2/12 | 946.667 |
+| Conversão de ações preferenciais em 1º de junho | 600.000 |  |  |
+| 1 º de junho - 31 de agosto | 6.280.000 | 3/12 | 1.570.000 |
+| Exercício de warrants em 1º de setembro | 600.000 |  |  |
+| 1º de setembro – 31 de dezembro | 6.880.000 | 4/12 | 2.293.333 |
+| Média ponderada de ações |  |  | 6.076.667 |
 
-Conversão de ações preferenciais em 1º de junho
+LPA básico Resultado das operações em continuidade: $ 1,93 Prejuízo das operações descontinuadas: ($ 0,33) Resultado: $ 1,60
 
-600.000
+46
 
-1º de junho – 30 de junho
-
-6.280.000
-
-Fração do período
-
-Média ponderada de ações
-
-2/3
-
-3.786.666
-
-1/3
-
-2.093.333
-
-Média ponderada de ações
-
-5.880.000
-
-LPA básico
-
-$ 1,10
-
-Cálculo do LPA diluído Resultado atribuível aos detentores de ações ordinárias da controladora: $ 6.490.000 Mais: impacto no lucro das conversões admitidas Dividendos de ações preferenciais: $ 10.00046 43
-
-($ 12.000.000 × 5%) ÷ 4; menos impostos a uma alíquota de 40%. Assumiu-se que os warrants não foram exercidos porque eles eram antidiluidores no período ($ 55 [preço de exercício] > $ 49 [preço médio]). 45 200.000 ações × $ 0,05 46 200.000 ações × $ 0,05 44
-
-43 CPC_41_rev 22
-
-Efeitos das conversões admitidas: $ 10.000 Resultado atribuível aos detentores de ações ordinárias da controladora, incluindo as conversões admitidas: $ 6.500.000 Média ponderada de ações: 5.880.000 Mais: ações adicionais de conversões admitidas Warrants: 50.00047 Ações preferenciais conversíveis 600.00048 Ações ordinárias potenciais diluídas: 650.000 Média ponderada de ações ajustada: 6.530.000 LPA diluído: $ 1,00 Terceiro trimestre de 20X1 Cálculo do LPA básico Resultado das operações em continuidade atribuível à controladora: $ 1.000.000 Menos: dividendos das ações preferenciais: ($ 10.000 ) Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da entidade controladora: $ 990.000 Prejuízo proveniente de operações descontinuadas atribuível à controladora: ($ 2.000.000) Prejuízo atribuível aos detentores de ações ordinárias da controladora: ($ 1.010.000) Datas
-
-Ações em poder dos acionistas
-
-Fração do período
-
-Média ponderada de ações
-
-1º de julho – 31 de agosto
-
-6.280.000
-
-2/3
-
-4.186.666
-
-Exercício de warrants em 1º de setembro
-
-600.000
-
-1º de setembro – 31 de setembro
-
-6.880.000
-
-1/3
-
-2.293.333
-
-Média ponderada de ações
-
-6.480.000
-
-LPA básico Resultado das operações em continuidade: $ 0,15 Prejuízo das operações descontinuadas: $ 0,31 Prejuízo: $ 0,16 Cálculo do LPA diluído
-
-47
-
-$ 55 × 600.000 = $ 33.000.000; $ 33.000.000 ÷ $ 60 = 550.000; 600.000 – 550.000 = 50.000 ações ou [($ 60 - $ 55) ÷ $ 60] × 600.000 ações = 50.000 ações. 48 (800.000 ações × 2/3) + (200.000 ações × 1/3). 44 CPC_41_rev 22
-
-Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da entidade controladora: $ 990.000 Mais: impacto no lucro das conversões admitidas Dividendos de ações preferenciais: $ 10.000 Efeitos das conversões admitidas: $ 10.000 Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora, incluindo as conversões admitidas: $ 1.000.000 Prejuízo proveniente de operações descontinuadas atribuível à controladora: ($ 2.000.000) Prejuízo atribuível aos detentores de ações ordinárias da controladora, incluindo as conversões admitidas: ($ 1.000.000) Média ponderada de ações: 6.480.000 Mais: ações adicionais de conversões admitidas Warrants: 61.53849 Ações preferenciais conversíveis: 200.000 Ações ordinárias potenciais diluídas: 261.538 Média ponderada de ações ajustada: 6.741.538 LPA diluído: Resultado das operações em continuidade: $ 0,15 Prejuízo das operações descontinuadas: $ 0,30 Prejuízo: $ 0,15 Observação: As ações adicionais provenientes de conversões assumidas estão incluídas no cálculo dos valores por ação diluídos para os prejuízos de operações descontinuadas e prejuízos, embora elas sejam antidiluidoras. Isso ocorre, pois o número de controle (resultado das operações em continuidade atribuível aos detentores de ações ordinárias da entidade controladora, ajustado para os dividendos de ações preferenciais) era positivo (isto é, lucro, em vez de prejuízo). Quarto trimestre de 20X1 Cálculo do LPA básico Prejuízo das operações em continuidade atribuível à controladora: ($ 700.000) Mais: dividendos das ações preferenciais: ($ 10.000) Prejuízo atribuível aos detentores de ações ordinárias da controladora: ($ 710.000)
-
-Datas
-
-Outubro – 31 de dezembro
-
-Ações em poder dos acionistas
-
-Fração do período
-
-Média ponderada de ações
-
-6.880.000
-
-3/3
-
-6.880.000
-
-Média ponderada de ações
-
-49
-
-6.880.000
-
-[($ 65 - $ 55) ÷ 65] × 600.000 = 92.308 ações; 92.308 × 2/3 = 61.538 ações. 45 CPC_41_rev 22
-
-LPA básico e diluído Prejuízo atribuível aos detentores de ações ordinárias da controladora: ($ 0,10 ) Observação: As ações adicionais provenientes de conversões assumidas não estão incluídas no cálculo dos valores por ação diluídos, pois o número de controle (prejuízo das operações em continuidade atribuível aos detentores de ações ordinárias da controladora, ajustado para os dividendos de ações preferenciais) era negativo (isto é, prejuízo, em vez de lucro). Anual 2001 Cálculo do LPA básico Resultado das operações em continuidade atribuível à controladora: $ 11.800.000 Menos: dividendos das ações preferenciais: ($ 70.000) Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da entidade controladora: $ 11.730.000 Prejuízo proveniente de operações descontinuadas atribuível a controladora: ($ 2.000.000) Resultado atribuível aos detentores de ações ordinárias da controladora: $ 9.730.000 Datas
-
-Ações em poder dos acionistas
-
-Fração do período
-
-Média ponderada de ações
-
-1º de janeiro – 28 de fevereiro
-
-5.000.000
-
-2/12
-
-833.333
-
-Emissão de ações em 1º de março
-
-200.000
-
-1º de março – 31 de março
-
-5.200.000
-
-1/12
-
-433.333
-
-Conversão de bônus de 5% em 1º de abril
-
-480.000
-
-1º de abril – 31 de maio
-
-5.680.000
-
-2/12
-
-946.667
-
-Conversão de ações preferenciais em 1º de junho
-
-600.000
-
-1 º de junho - 31 de agosto
-
-6.280.000
-
-3/12
-
-1.570.000
-
-Exercício de warrants em 1º de setembro
-
-600.000
-
-1º de setembro – 31 de dezembro
-
-6.880.000
-
-4/12
-
-2.293.333
-
-Média ponderada de ações
-
-6.076.667
-
-LPA básico Resultado das operações em continuidade: $ 1,93 Prejuízo das operações descontinuadas: ($ 0,33) Resultado: $ 1,60 46 CPC_41_rev 22
+CPC_41_rev 22
 
 Cálculo do LPA diluído Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora: $ 11.730.000 Mais: impacto no lucro das conversões admitidas Dividendos de ações preferenciais: $ 70.000 Juros de bônus conversíveis de 5%: $ 90.00050 Efeitos das conversões admitidas: $ 160.000 Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora incluindo as conversões admitidas: $ 11.890.000 Prejuízo proveniente de operações descontinuadas atribuível à controladora: ($ 2.000.000) Resultado atribuível aos detentores de ações ordinárias da controladora, incluindo as conversões admitidas: ($ 9.890.000) Média ponderada de ações: 6.076.667 Mais: ações adicionais de conversões admitidas Warrants: 14.88051 Ações preferenciais conversíveis 450.00052 Bônus conversíveis de 5%: 120.00053 Ações ordinárias potenciais diluídas: 584.880 Média ponderada de ações ajustada: 6.661.547 LPA diluído: Resultado das operações em continuidade: $ 1,78 Prejuízo das operações descontinuadas: ($ 0,30) Prejuízo: ($ 1,48) A seguir, ilustra-se como a Companhia A pode apresentar seus dados de lucro por ação na sua demonstração do resultado abrangente. Note-se que os valores por ação decorrentes do prejuízo das operações descontinuadas não necessitam ser apresentados na demonstração do resultado abrangente. Para o exercício findo em 20X1 Lucro por ação ordinária Resultado das operações em continuidade: $ 1,93 Prejuízo das operações descontinuadas: ($ 0,33) Resultado: $ 1,60 Lucro por ação ordinária diluído Resultado das operações em continuidade: $ 1,78
 
@@ -1338,151 +842,47 @@ Cálculo do LPA diluído Resultado das operações em continuidade atribuível a
 
 Prejuízo das operações descontinuadas: ($ 0,30) Resultado: $ 1,48 A tabela a seguir inclui os dados de lucro por ação, por trimestre e anual, para a Companhia A. O objetivo desta tabela é ilustrar que a soma dos quatro lucros por ação trimestrais não é necessariamente igual ao lucro por ação anual. O Pronunciamento não exige a divulgação dessa informação.
 
-Primeiro trimestre
+|  | Primeiro trimestre | Segundo trimestre | Terceiro trimestre | Quarto trimestre | Anual |
+| --- | --- | --- | --- | --- | --- |
+| LPA básico | $ | $ | $ | $ | $ |
+| Lucro (prejuízo) das operações em continuidade | 0,98 | 1,10 | 0,15 | (0,10) | 1,93 |
+| Prejuízo das operações descontinuadas | – | – | (0,31) | – | (0,33) |
+| Lucro (prejuízo) | 0,98 | 1,10 | (0,16) | (0,10) | 1,60 |
+| LPA diluído |  |  |  |  |  |
+| Lucro (prejuízo) das operações em continuidade | 0,80 | 1,00 | 0,15 | (0,10) | 1,78 |
+| Prejuízo das operações descontinuadas | – | – | (0,30) | – | (0,30) |
+| Lucro (prejuízo) | 0,80 | 1,00 | (0,15) | (0,10) | 1,48 |
 
-Segundo trimestre
+Apêndice C – Outros exemplos Este apêndice acompanha, mas não faz parte do Pronunciamento. Exemplo 1A - Cálculo do resultado por ação usando apenas ações ordinárias (exemplo básico) Referência: Pronunciamento Técnico CPC 41, itens 9 e 10. Fatos:
 
-Terceiro trimestre
+48
 
-Quarto trimestre
+CPC_41_rev 22
 
-Anual
+O capital social da Companhia Alfa, em 20X1, é representado por 3.194.196 ações ordinárias nominativas, escriturais sem valor nominal. Não houve emissão de ações nos exercícios de 20X1 e 20X0. Os lucros líquidos dos exercícios de 20X1 e 20X0 foram, respectivamente, de $ 7.379 e $ 6.785 (valores em milhares). Memória de cálculo do resultado por ação:
 
-LPA básico
+| Ano | Lucro líquido do exercício | Quantidade de ações ordinárias | Resultado por ação |
+| --- | --- | --- | --- |
+| 20X1 | 7.379 | 3.194 | 2,3101 |
+| 20X0 | 6.785 | 3.194 | 2,1242 |
 
-Lucro (prejuízo) das operações em continuidade
+Divulgação na Demonstração do Resultado:
 
-0,98
+Demonstração do Resultado Consolidado Para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (Valores expressos em milhares, exceto lucro por ação)
 
-1,10
+20X1 20X0 Lucro líquido do exercício $ 7.379 $ 6.785 Quantidade de ações ordinárias 3.194.196 3.194.196
 
-0,15
+Lucro líquido básico e diluído por ação $ 2,310 $ 2,124
 
-(0,10)
+Comentários: 1. É facultada a não elaboração de nota explicativa específica em decorrência da simplicidade de cálculo do resultado por ação. Destaca-se que a companhia possui apenas uma classe de ações e não ocorreu alteração na quantidade de ações nos períodos analisados. 2. A quantidade de ações é divulgada na face da Demonstração do Resultado, bem como em nota explicativa relativa ao capital social da companhia. Exemplo 1B - Desdobramento de ações sem envolvimento de operação financeira Utilizando as informações apresentadas no exemplo 1A, considere ainda, para cálculo do resultado por ação, que a companhia tenha efetuado um desdobramento de ações, em 31 de dezembro de 20X1, no qual foram emitidas duas ações para cada ação já existente. Memória de cálculo do resultado por ação:
 
-1,93
+| Ano | Lucro líquido do exercício em $ mil | Quant. de ações ordinárias (*) | Resultado por ação |
+| --- | --- | --- | --- |
+| 20X1 | $ 7.379 | 9.582.588 | $ 0,770 |
 
-Prejuízo das operações descontinuadas
+49
 
-(0,31)
-
-(0,33)
-
-Lucro (prejuízo)
-
-0,98
-
-1,10
-
-(0,16)
-
-(0,10)
-
-1,60
-
-Lucro (prejuízo) das operações em continuidade
-
-0,80
-
-1,00
-
-0,15
-
-(0,10)
-
-1,78
-
-Prejuízo das operações descontinuadas
-
-(0,30)
-
-(0,30)
-
-Lucro (prejuízo)
-
-0,80
-
-1,00
-
-(0,15)
-
-(0,10)
-
-1,48
-
-LPA diluído
-
-Apêndice C – Outros exemplos Este apêndice acompanha, mas não faz parte do Pronunciamento.
-
-Exemplo 1A - Cálculo do resultado por ação usando apenas ações ordinárias (exemplo básico) Referência: Pronunciamento Técnico CPC 41, itens 9 e 10. Fatos:
-
-48 CPC_41_rev 22
-
-O capital social da Companhia Alfa, em 20X1, é representado por 3.194.196 ações ordinárias nominativas, escriturais sem valor nominal. Não houve emissão de ações nos exercícios de 20X1 e 20X0. Os lucros líquidos dos exercícios de 20X1 e 20X0 foram, respectivamente, de $ 7.379 e $ 6.785 (valores em milhares). Memória de cálculo do resultado por ação: Ano
-
-Lucro líquido do exercício
-
-Quantidade de ações ordinárias
-
-Resultado por ação
-
-20X1
-
-7.379
-
-3.194
-
-2,3101
-
-20X0
-
-6.785
-
-3.194
-
-2,1242
-
-Divulgação na Demonstração do Resultado: Demonstração do Resultado Consolidado Para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (Valores expressos em milhares, exceto lucro por ação)
-
-Lucro líquido do exercício
-
-20X1 $ 7.379
-
-20X0 $ 6.785
-
-Quantidade de ações ordinárias
-
-3.194.196
-
-3.194.196
-
-$ 2,310
-
-$ 2,124
-
-Lucro líquido básico e diluído por ação
-
-Comentários: 1. É facultada a não elaboração de nota explicativa específica em decorrência da simplicidade de cálculo do resultado por ação. Destaca-se que a companhia possui apenas uma classe de ações e não ocorreu alteração na quantidade de ações nos períodos analisados. 2. A quantidade de ações é divulgada na face da Demonstração do Resultado, bem como em nota explicativa relativa ao capital social da companhia.
-
-Exemplo 1B - Desdobramento de ações sem envolvimento de operação financeira Utilizando as informações apresentadas no exemplo 1A, considere ainda, para cálculo do resultado por ação, que a companhia tenha efetuado um desdobramento de ações, em 31 de dezembro de 20X1, no qual foram emitidas duas ações para cada ação já existente. Memória de cálculo do resultado por ação: Quant. de
-
-Ano
-
-Lucro líquido do exercício em $ mil
-
-ações ordinárias (*)
-
-Resultado por ação
-
-20X1
-
-$ 7.379
-
-9.582.588
-
-$ 0,770
-
-49 CPC_41_rev 22
+CPC_41_rev 22
 
 20X0
 
@@ -1498,343 +898,138 @@ Exemplo 2 - Cálculo do resultado por ação usando apenas ações ordinárias c
 
 50 CPC_41_rev 22
 
-A companhia evidenciou a seguinte movimentação na quantidade de ações para os exercícios findos em 31 de dezembro de 20X1 e 20X0: Nota – Capital Social - Movimentação na quantidade de ações Data
+A companhia evidenciou a seguinte movimentação na quantidade de ações para os exercícios findos em 31 de dezembro de 20X1 e 20X0:
 
-Ações emitidas
+Nota – Capital Social - Movimentação na quantidade de ações
 
 Ações em tesouraria
 
-Ações totais com os acionistas
+Ações totais com
 
-Saldo no início do ano
+Data Ações emitidas
 
-1/1/20X0
+os acionistas
 
-78.921.345
+Saldo no início do ano 1/1/20X0 78.921.345 - 78.921.345
 
-78.921.345
+Emissão de novas ações 19/3/20X0 6.374.000 - 6.374.000
 
-Emissão de novas ações
+Compra de ações próprias 31/7/20X0 - (2.300.000) (2.300.000)
 
-19/3/20X0
+Saldo no final do ano 31/12/20X0 85.295.345 (2.300.000) 82.995.345
 
-6.374.000
+Emissão de novas ações 25/3/20X1 - (3.000.000) (3.000.000)
 
-6.374.000
+Saldo no final do ano 31/12/20X1 85.295.345 (5.300.000) 79.995.345
 
-Compra de ações próprias
+Memória de cálculo da média ponderada do número de ações:
 
-31/7/20X0
+Exercício de 20X0:
 
-Saldo no final do ano
+| Data | Quantidade de ações | Número de dias - % | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1/1/20X0 | 78.921.345 | 365 – 100% | 78.921.345 |
+| 19/3/20X0 | 6.374.000 | 287 - 78,630% | 5.011.885 |
+| 31/7/20X0 | (2.300.000) | 153 – 41,918% | (964.110) |
+|  | 82.995.345 |  | 82.969.120 |
 
-31/12/20X0
+Exercício de 20X1:
 
-Emissão de novas ações
-
-25/3/20X1
-
-Saldo no final do ano
-
-31/12/20X1
-
-85.295.345 85.295.345
-
-(2.300.000)
-
-(2.300.000)
-
-(2.300.000)
-
-82.995.345
-
-(3.000.000)
-
-(3.000.000)
-
-(5.300.000)
-
-79.995.345
-
-Memória de cálculo da média ponderada do número de ações: Exercício de 20X0: Data
-
-Quantidade de ações
-
-Número de dias %
-
-Média ponderada de ações
-
-1/1/20X0
-
-78.921.345
-
-365 – 100%
-
-78.921.345
-
-19/3/20X0
-
-6.374.000
-
-287 - 78,630%
-
-5.011.885
-
-31/7/20X0
-
-(2.300.000)
-
-153 – 41,918%
-
-(964.110)
-
-82.995.345
-
-82.969.120
-
-Exercício de 20X1: Quantidade de Data
-
-ações
-
-Média ponderada Numero de dias
-
-de ações
-
-1/1/20X1
-
-82.995.345
-
-365 – 100%
-
-82.995.345
-
-25/3/20X1
-
-(3.000.000)
-
-281 – 76,986%
-
-(2.309.589)
-
-79.995.345
-
-80.685.756
+| Data | Quantidade de ações | Numero de dias | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1/1/20X1 | 82.995.345 | 365 – 100% | 82.995.345 |
+| 25/3/20X1 | (3.000.000) | 281 – 76,986% | (2.309.589) |
+|  | 79.995.345 |  | 80.685.756 |
 
 Memória de cálculo do resultado por ação:
 
-51 CPC_41_rev 22
+51
 
-Ano
+CPC_41_rev 22
 
-Lucro (prejuízo) líquido do exercício em $ mil
+| Ano | Lucro (prejuízo) líquido do exercício em $ mil | Quantidade de ações | Resultado por ação |
+| --- | --- | --- | --- |
+| 20X1 | $ 125.935 | 80.685.756 | $ 1,561 |
+| 20X0 | $ (12.701) | 82.969.120 | $ (0,153) |
 
-Quantidade de ações
+Divulgação na Demonstração do Resultado:
 
-Resultado por ação
+Demonstração do Resultado Para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (Valores expressos em milhares, exceto lucro por ação)
 
-20X1
+20X1 20X0
 
-$ 125.935
+Lucro (prejuízo) líquido do exercício $ 125.935 $ (12.701)
 
-80.685.756
+Lucro (prejuízo) básico e diluído por ação $ 1,561 $ (0,153)
 
-$ 1,561
+Divulgação em notas explicativas:
 
-20X0
+Nota - Resultado por ação A tabela a seguir estabelece o cálculo do lucro (prejuízo) líquido por ação para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (em milhares, exceto valor por ação): Numerador 20X1 20X0 Lucro (prejuízo) líquido do exercício $ 125.935 $ (12.701) Denominador Média ponderada do número de ações ordinárias 80.685.756 82.969.120 Lucro (prejuízo) básico e diluído por ação ordinária $ 1,561 $ (0,153) Comentários: 1. É fundamental divulgar, em nota explicativa, as informações necessárias para apuração da quantidade média de ações no período. 2. Deve-se considerar, para efeito do cálculo da quantidade média ponderada de ações, o número de dias corridos entre a data efetiva do evento e a data de encerramento do exercício social. 3. O resultado básico e diluído por ação podem ser divulgados em uma só linha quando forem iguais.
 
-$ (12.701)
+52
 
-82.969.120
+CPC_41_rev 22
 
-$ (0,153)
+4. O resultado por ação deve ser apurado tanto nas situações de lucro quanto nos casos de prejuízo apurado no exercício. Exemplo 3 - Cálculo do resultado por ação usando ações ordinárias e preferenciais com direitos diferentes Referência: Pronunciamento Técnico CPC 41, itens 11, 13 e 14. Fatos: A Companhia Delta apurou lucro líquido, nos exercícios de 20X1 e 20X0, nos montantes de $ 763.258 e $ 238.839, respectivamente (valores em milhares). O capital subscrito e integralizado da companhia é composto de ações ordinárias e preferenciais nominativas e escriturais sem valor nominal. Para as ações preferenciais é assegurado o recebimento de dividendos, em dinheiro, 10% maior que o pago às ações ordinárias e a prioridade no reembolso, em caso de liquidação da companhia, sem prêmio, pelo valor patrimonial. A companhia evidenciou as seguintes informações em notas explicativas:
 
-Divulgação na Demonstração do Resultado: Demonstração do Resultado Para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (Valores expressos em milhares, exceto lucro por ação) 20X1
+Nota 5 - Patrimônio líquido - Capital social
 
-20X0
+Exercícios findos em 31 de dezembro de
 
-Lucro (prejuízo) líquido do exercício
+Capital total em ações 20X1 20X0
 
-$ 125.935
+- Ordinárias 137.232.198 137.232.198
 
-$ (12.701)
+- Preferenciais 269.619.276 213.245.276
 
-Lucro (prejuízo) básico e diluído por ação
+406.851.474 350.477.474
 
-$ 1,561
+Em Assembleia Geral Extraordinária aprovou o aumento de capital de $ 3.340.000 com a emissão (em dinheiro) de 56.374.000 ações preferenciais escriturais, todas nominativas e sem valor nominal. A oferta pública de ações ocorreu em 30 de junho de 20X1. Não ocorreu alteração na quantidade de ações no exercício de 20X0. Memória de cálculo da média ponderada do número de ações: Exercício de 20X1:
 
-$ (0,153)
+| Data | Quantidade de ações preferenciais | Número de dias | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1/1/20X1 | 213.245.276 | 365 | 213.245.276 |
+| 30/6/20X1 | 56.374.000 | 184 | 28.418.674 |
 
-Divulgação em notas explicativas: Nota - Resultado por ação A tabela a seguir estabelece o cálculo do lucro (prejuízo) líquido por ação para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (em milhares, exceto valor por ação): Numerador Lucro (prejuízo) líquido do exercício Denominador Média ponderada do número de ações ordinárias Lucro (prejuízo) básico e diluído por ação ordinária
+53
 
-20X1 $ 125.935
+CPC_41_rev 22
 
-20X0 $ (12.701)
-
-80.685.756
-
-82.969.120
-
-$ 1,561
-
-$ (0,153)
-
-Comentários: 1. É fundamental divulgar, em nota explicativa, as informações necessárias para apuração da quantidade média de ações no período. 2. Deve-se considerar, para efeito do cálculo da quantidade média ponderada de ações, o número de dias corridos entre a data efetiva do evento e a data de encerramento do exercício social. 3. O resultado básico e diluído por ação podem ser divulgados em uma só linha quando forem iguais.
-
-52 CPC_41_rev 22
-
-4. O resultado por ação deve ser apurado tanto nas situações de lucro quanto nos casos de prejuízo apurado no exercício.
-
-Exemplo 3 - Cálculo do resultado por ação usando ações ordinárias e preferenciais com direitos diferentes Referência: Pronunciamento Técnico CPC 41, itens 11, 13 e 14. Fatos: A Companhia Delta apurou lucro líquido, nos exercícios de 20X1 e 20X0, nos montantes de $ 763.258 e $ 238.839, respectivamente (valores em milhares). O capital subscrito e integralizado da companhia é composto de ações ordinárias e preferenciais nominativas e escriturais sem valor nominal. Para as ações preferenciais é assegurado o recebimento de dividendos, em dinheiro, 10% maior que o pago às ações ordinárias e a prioridade no reembolso, em caso de liquidação da companhia, sem prêmio, pelo valor patrimonial. A companhia evidenciou as seguintes informações em notas explicativas: Nota 5 - Patrimônio líquido - Capital social Exercícios findos em 31 de dezembro de Capital total em ações
-
-20X1
-
-20X0
-
-- Ordinárias
-
-137.232.198
-
-137.232.198
-
-- Preferenciais
-
-269.619.276
-
-213.245.276
-
-406.851.474
-
-350.477.474
-
-Em Assembleia Geral Extraordinária aprovou o aumento de capital de $ 3.340.000 com a emissão (em dinheiro) de 56.374.000 ações preferenciais escriturais, todas nominativas e sem valor nominal. A oferta pública de ações ocorreu em 30 de junho de 20X1. Não ocorreu alteração na quantidade de ações no exercício de 20X0. Memória de cálculo da média ponderada do número de ações: Exercício de 20X1: Quantidade de ações Data
-
-preferenciais
-
-Média ponderada de ações
-
-Número de dias
-
-1/1/20X1
-
-213.245.276
-
-365
-
-213.245.276
-
-30/6/20X1
-
-56.374.000
-
-184
-
-28.418.674
-
-53 CPC_41_rev 22
-
-269.619.276
-
-241.663.950
+269.619.276 241.663.950
 
 Memória de cálculo do número teórico de ações, conforme rentabilidade específica das ações preferenciais:
 
-Quant. média de ações preferenciais ajustadas
+| Ano | Quantidade média de ações preferenciais | Fator de ajuste * | Quant. média de ações preferenciais ajustadas |
+| --- | --- | --- | --- |
+| 20X1 | 241.663.950 | 1,10 | 265.830.345 |
+| 20X0 | 213.245.276 | 1,10 | 234.569.804 |
 
-Ano
+* Remuneração 10% acima das ações ordinárias. Memória de cálculo do resultado por ação:
 
-Quantidade média de ações preferenciais
-
-20X1
-
-241.663.950
-
-1,10
-
-265.830.345
-
-20X0
-
-213.245.276
-
-1,10
-
-234.569.804
-
-Fator de ajuste *
-
-* Remuneração 10% acima das ações ordinárias.
-
-Memória de cálculo do resultado por ação: Quant. média de ações
-
-Resultado por
-
-após ajuste
-
-ação ordinária1
-
-Resultado por ação preferencial
-
-(b)
-
-(a/b=c)
-
-(c x 1,1)
-
-Lucro líquido do exercício (a) em $ mil
-
-Ano 20X1
-
-$ 763.258
-
-403.062.543
-
-$ 1,894
-
-$ 2,083
-
-20X0
-
-$ 238.839
-
-371.802.002
-
-$ 0,642
-
-$ 0,707
+| Ano | Lucro líquido do exercício (a) em $ mil | Quant. média de ações após ajuste (b) | Resultado por ação ordinária1 (a/b=c) | Resultado por ação preferencial (c x 1,1) |
+| --- | --- | --- | --- | --- |
+| 20X1 | $ 763.258 | 403.062.543 | $ 1,894 | $ 2,083 |
+| 20X0 | $ 238.839 | 371.802.002 | $ 0,642 | $ 0,707 |
 
 (1) Em 20X1: 137.232.198 ações ordinárias e 265.830.345 ações preferenciais. Em 20X0: 137.232.198 ações ordinárias e 234.569.804 ações preferenciais.
 
-Lucro atribuível aos acionistas em $ mil Ano
+| Ano | Lucro atribuível aos acionistas em $ mil |  |  |
+| --- | --- | --- | --- |
+|  | Ordinárias | Preferenciais | Total |
+| 20X1 | $ 259.869 | $ 503.389 | $ 763.258 |
+| 20X0 | $ 88.156 | $ 150.683 | $ 238.839 |
 
-Ordinárias
+Divulgação na Demonstração do Resultado:
 
-Preferenciais
+Demonstração do Resultado Para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (Valores expressos em milhares, exceto lucro por ação)
 
-Total
+20X1 20X0 Lucro (prejuízo) líquido do exercício $ 763.258 $ 238.839
 
-20X1
+Resultado básico e diluído por ação atribuído aos acionistas da companhia
 
-$ 259.869
+54
 
-$ 503.389
-
-$ 763.258
-
-20X0
-
-$ 88.156
-
-$ 150.683
-
-$ 238.839
-
-Divulgação na Demonstração do Resultado: Demonstração do Resultado Para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (Valores expressos em milhares, exceto lucro por ação) 20X1 $ 763.258
-
-Lucro (prejuízo) líquido do exercício
-
-20X0 $ 238.839
-
-Resultado básico e diluído por ação atribuído aos acionistas da companhia 54 CPC_41_rev 22
+CPC_41_rev 22
 
 por ação preferencial por ação ordinária
 
@@ -1902,187 +1097,112 @@ Comentários: 1. O cálculo do resultado por ação deve ser apurado para cada g
 
 Exemplo 4 - Cálculo do resultado por ação usando instrumentos de divida conversíveis e não conversíveis em ações Referência: Pronunciamento Técnico CPC 41, itens 12, 15, 33, 34, 35 e 49 (ajustes no resultado e instrumentos conversíveis). Observação: Para fins didáticos, os exemplos a seguir apresentam apenas os cálculos do resultado por ação para um exercício. Fatos: (valores em milhares) A Companhia Gamma apurou lucro líquido no exercício de 20X1 no montante de $ 1.484.763. O lucro do exercício inclui o resultado negativo de operações descontinuadas no montante de $ 150.000. O capital subscrito e integralizado da companhia, em 31 de dezembro de 20X1, é dividido em 256.262.172 ações ordinárias e 108.649.976 ações preferenciais. Não foi realizada nenhuma emissão ou recompra de ações no exercício. Para as ações preferenciais, é assegurado o recebimento de dividendos, em dinheiro, 6% maior que o pago às ações ordinárias e a prioridade no reembolso, em caso de liquidação da companhia, sem prêmio, pelo valor patrimonial. A companhia também emitiu debêntures conversíveis em ações (sem ágio ou deságio), em 1º de janeiro de 20X1, no montante de $ 200 milhões, com rendimento de 9% ao ano. Foram emitidas 80 milhões de debêntures, sendo cada bloco de 3 (três) debêntures conversíveis em 1 (uma) ação 56 CPC_41_rev 22
 
-preferencial após dois anos ou em 2 (duas) ações preferenciais após 4 anos (conversão, obrigatória em uma das duas datas, em ações preferenciais com os mesmos benefícios das ações já existentes). Memória de cálculo do resultado básico por ação: 1o Passo: Determinar o resultado líquido atribuível aos acionistas: 20X1 em $ mil Lucro líquido do exercício
+preferencial após dois anos ou em 2 (duas) ações preferenciais após 4 anos (conversão, obrigatória em uma das duas datas, em ações preferenciais com os mesmos benefícios das ações já existentes). Memória de cálculo do resultado básico por ação: 1o Passo: Determinar o resultado líquido atribuível aos acionistas:
 
-$ 1.484.763
-
-(+) Perdas em operações descontinuadas
-
-$ 150.000
-
-Lucro líquido atribuível aos acionistas da companhia
-
-$ 1.634.763
+|  | 20X1 em $ mil |
+| --- | --- |
+| Lucro líquido do exercício | $ 1.484.763 |
+| (+) Perdas em operações descontinuadas | $ 150.000 |
+| Lucro líquido atribuível aos acionistas da companhia | $ 1.634.763 |
 
 2o Passo: Calcular o número teórico de ações, conforme rentabilidade específica das ações preferenciais:
 
-Ano
-
-Quantidade média de ações preferenciais
-
-20X1
-
-108.649.976
-
-Quant. média de ações preferenciais ajustadas
-
-Fator de ajuste * 1,06
-
-115.168.975
+| Ano | Quantidade média de ações preferenciais | Fator de ajuste * | Quant. média de ações preferenciais ajustadas |
+| --- | --- | --- | --- |
+| 20X1 | 108.649.976 | 1,06 | 115.168.975 |
 
 * Remuneração acima das ações ordinárias.
 
-3º Passo: Calcular o resultado básico por ação: Lucro líquido do exercício Ano
+3º Passo: Calcular o resultado básico por ação:
 
-(a)
-
-20X1
-
-$ 1.634.763
-
-Quant. média de Resultado por ação ações após ajuste1 (b) ordinária (a / b = c) 371.431.147
-
-$ 4,401
-
-Resultado por ação preferencial (c x 1,06) $ 4,665
+| Ano | Lucro líquido do exercício (a) | Quant. média de ações após ajuste1 (b) | Resultado por ação ordinária (a / b = c) | Resultado por ação preferencial (c x 1,06) |
+| --- | --- | --- | --- | --- |
+| 20X1 | $ 1.634.763 | 371.431.147 | $ 4,401 | $ 4,665 |
 
 (1) Em 20X1: 256.262.172 ações ordinárias e 115.168.975 ações preferenciais = 371.431.147
 
-Lucro atribuível aos acionistas em $ mil Ano
+|  | Lucro atribuível aos acionistas em $ mil |  |  |
+| --- | --- | --- | --- |
+| Ano | Ordinárias | Preferenciais | Total |
+| 20X1 | $ 1.127.875 | $ 506.888 | $ 1.634.763 |
 
-Ordinárias
+Memória de cálculo do resultado diluído por ação: 1o Passo: Determinar o resultado líquido atribuível aos acionistas:
 
-20X1
+57
 
-$ 1.127.875
+CPC_41_rev 22
 
-Preferenciais $ 506.888
-
-Total $ 1.634.763
-
-Memória de cálculo do resultado diluído por ação: 1o Passo: Determinar o resultado líquido atribuível aos acionistas: 57 CPC_41_rev 22
-
-20X1 em $ mil Lucro líquido do exercício
-
-$ 1.484.763
-
-(+) Perdas em operações descontinuadas
-
-$ 150.000
-
-(+) Juros aos detentores de instrumentos conversíveis (*)
-
-$ 12.600
-
-Lucro líquido atribuível aos acionistas da companhia
-
-$ 1.647.363
+|  | 20X1 em $ mil |
+| --- | --- |
+| Lucro líquido do exercício | $ 1.484.763 |
+| (+) Perdas em operações descontinuadas | $ 150.000 |
+| (+) Juros aos detentores de instrumentos conversíveis (*) | $ 12.600 |
+| Lucro líquido atribuível aos acionistas da companhia | $ 1.647.363 |
 
 (*) Rendimento líquido de imposto de renda (alíquota de 30%, por exemplo) [$ 200 milhões x 9% x 0,7].
 
-2o Passo: Calcular o número teórico de ações, conforme rentabilidade específica das ações preferenciais: Quant. média de ações preferenciais ajustadas
+2o Passo: Calcular o número teórico de ações, conforme rentabilidade específica das ações preferenciais:
 
-Ano
+| Ano | Quantidade média de ações preferenciais (**) | Fator de ajuste (*) | Quant. média de ações preferenciais ajustadas |
+| --- | --- | --- | --- |
+| 20X1 | 148.649.976 | 1,06 | 157.568.975 |
 
-Quantidade média de ações preferenciais (**)
+(*) Remuneração 6% acima das ações ordinárias. (**) Inclui 40 milhões de ações decorrentes da diluição pela conversão de debêntures em ações (80 milhões de ações / 2 (proporção de conversão)). 3o Passo: Calcular o resultado diluído por ação:
 
-Fator de ajuste (*)
-
-20X1
-
-148.649.976
-
-1,06
-
-157.568.975
-
-(*) Remuneração 6% acima das ações ordinárias. (**) Inclui 40 milhões de ações decorrentes da diluição pela conversão de debêntures em ações (80 milhões de ações / 2 (proporção de conversão)).
-
-3o Passo: Calcular o resultado diluído por ação:
-
-Ano 20X1
-
-Lucro líquido do exercício ajustado I (a) em $ mil $ 1.634.763
-
-Quant. média de ações após ajuste (b)
-
-Resultado por ação ordinária1 (a/b=c)
-
-413.831
-
-Resultado por ação preferencial antes da alocação específica (c x 1,06)
-
-$ 3,950
-
-$ 4,187
+| Ano | Lucro líquido do exercício ajustado I (a) em $ mil | Quant. média de ações após ajuste (b) | Resultado por ação ordinária1 (a/b=c) | Resultado por ação preferencial antes da alocação específica (c x 1,06) |
+| --- | --- | --- | --- | --- |
+| 20X1 | $ 1.634.763 | 413.831 | $ 3,950 | $ 4,187 |
 
 (1) Em 20X1: 256.262.172 ações ordinárias e 157.568.975 ações preferenciais.
 
-Lucro Atribuível aos acionistas em $ mil (exceto resultado por ação) Ordinárias Lucro líquido do exercício ajustado I
+|  | Lucro Atribuível aos acionistas em $ mil (exceto resultado por ação) |  |  |
+| --- | --- | --- | --- |
+|  | Ordinárias | Preferenciais | Total |
+| Lucro líquido do exercício ajustado I | $ 1.012.316 | $ 622.447 | $ 1.634.763 |
+| Juros aos detentores de instrumentos conversíveis |  | $ 12.600 | $ 12.600 |
+| Lucro líquido do exercício ajustado II | $ 1.012.316 | $ 635.047 | $ 1.647.363 |
 
-Preferenciais
+58
 
-$ 1.012.316
+CPC_41_rev 22
 
-Juros aos detentores de instrumentos conversíveis Lucro líquido do exercício ajustado II
+| Quantidade de ações | 256.262.172 | 148.649.976 |  |
+| --- | --- | --- | --- |
+| Resultado diluído por ação | $ 3,950 | $ 4,272 |  |
 
-$ 1.012.316
+Divulgação na Demonstração do Resultado:
 
-Total
+Demonstração do Resultado Para o exercício findo em 31 de dezembro de 20X1 (Valores expressos em milhares, exceto lucro por ação)
 
-$ 622.447
+20X1 Lucro líquido do exercício $ 1.484.763
 
-$ 1.634.763
+Resultado básico por ação atribuído aos acionistas da companhia por ação preferencial $ 4,665 por ação ordinária $ 4,401
 
-$ 12.600
+Resultado diluído por ação atribuído aos acionistas da companhia por ação preferencial $ 4,272 por ação ordinária $ 3,950 Divulgação em notas explicativas:
 
-$ 12.600
+Nota – Resultado por ação A tabela a seguir estabelece o cálculo de lucros por ação para o exercício findo em 31 de dezembro de 20X1 (em milhares, exceto valor por ação):
 
-$ 635.047
+Resultado básico por ação
 
-$ 1.647.363
+Exercício findo em
 
-58 CPC_41_rev 22
+31 de dezembro
 
-Quantidade de ações
+Lucro líquido atribuível aos acionistas da companhia 20X1 Lucro líquido do exercício $ 1.484.763 (+) Perdas em operações descontinuadas $ 150.000
 
-256.262.172
+Lucro líquido do período ajustado $ 1.634.763
 
-148.649.976
+Numerador
 
-$ 3,950
-
-$ 4,272
-
-Resultado diluído por ação
-
-Divulgação na Demonstração do Resultado: Demonstração do Resultado Para o exercício findo em 31 de dezembro de 20X1 (Valores expressos em milhares, exceto lucro por ação) 20X1 $ 1.484.763
-
-Lucro líquido do exercício Resultado básico por ação atribuído aos acionistas da companhia por ação preferencial por ação ordinária
-
-$ 4,665 $ 4,401
-
-Resultado diluído por ação atribuído aos acionistas da companhia por ação preferencial por ação ordinária
-
-$ 4,272 $ 3,950
-
-Divulgação em notas explicativas: Nota – Resultado por ação A tabela a seguir estabelece o cálculo de lucros por ação para o exercício findo em 31 de dezembro de 20X1 (em milhares, exceto valor por ação): Resultado básico por ação Exercício findo em 31 de dezembro Lucro líquido atribuível aos acionistas da companhia Lucro líquido do exercício (+) Perdas em operações descontinuadas
-
-20X1 $ 1.484.763 $ 150.000
-
-Lucro líquido do período ajustado
+Lucro líquido do exercício atribuído aos acionistas da companhia Lucro disponível aos acionistas preferenciais $ 506.888 Lucro disponível aos acionistas ordinários $ 1.127.875
 
 $ 1.634.763
 
-Numerador Lucro líquido do exercício atribuído aos acionistas da companhia Lucro disponível aos acionistas preferenciais Lucro disponível aos acionistas ordinários
+Denominador (em milhares de ações) Média ponderada de número de ações preferenciais 108.649.976 Média ponderada de número de ações ordinárias 256.262.172
 
-$ 506.888 $ 1.127.875 $ 1.634.763
+59
 
-Denominador (em milhares de ações) Média ponderada de número de ações preferenciais Média ponderada de número de ações ordinárias
-
-108.649.976 256.262.172
-
-59 CPC_41_rev 22
+CPC_41_rev 22
 
 Total
 
@@ -2120,127 +1240,57 @@ Comentários: 1. Se os resultados básico e diluído por ação forem diferentes
 
 60 CPC_41_rev 22
 
-4. No resultado por ação, os juros inerentes aos instrumentos utilizados na base de cálculo do resultado por ação são ajustados no resultado líquido do exercício e alocados especificamente ao resultado atribuível aos acionistas que têm direito aos referidos juros, neste caso para as ações preferenciais. 5. No cálculo do resultado diluído por ação, deve-se utilizar a condição de conversão mais favorável para os novos acionistas.
+4. No resultado por ação, os juros inerentes aos instrumentos utilizados na base de cálculo do resultado por ação são ajustados no resultado líquido do exercício e alocados especificamente ao resultado atribuível aos acionistas que têm direito aos referidos juros, neste caso para as ações preferenciais. 5. No cálculo do resultado diluído por ação, deve-se utilizar a condição de conversão mais favorável para os novos acionistas. Exemplo 5 - Cálculo do resultado por ação usando opções de ações lançadas pela companhia Referência: Pronunciamento Técnico CPC 41, itens 45 a 47. Observação: Para fins didáticos, os exemplos a seguir apresentam apenas os cálculos do resultado por ação para um exercício. Fatos: A Companhia Mega apurou lucro líquido no exercício de 20X1 no montante de $ 384.583 (valores em milhares). O capital subscrito e integralizado da companhia, em 31 de dezembro de 20X1, é dividido em 57.542.982 ações ordinárias e 9.800.000 ações preferenciais. Para as ações preferenciais, é assegurado o recebimento de dividendos, em dinheiro, 5% maior que o pago às ações ordinárias, e a prioridade no reembolso, em caso de liquidação da companhia, sem prêmio, pelo valor patrimonial. A companhia lançou opções de compra de 5.000.000 ações ordinárias (emissão de novas ações) ao preço de exercício de $ 6 por ação. O preço médio de mercado (valor justo) de uma ação ordinária durante o ano de 20X1 é de $ 8. Memória de cálculo do resultado básico por ação: 1o Passo: Calcular o número teórico de ações, conforme rentabilidade específica das ações preferenciais:
 
-Exemplo 5 - Cálculo do resultado por ação usando opções de ações lançadas pela companhia Referência: Pronunciamento Técnico CPC 41, itens 45 a 47. Observação: Para fins didáticos, os exemplos a seguir apresentam apenas os cálculos do resultado por ação para um exercício. Fatos: A Companhia Mega apurou lucro líquido no exercício de 20X1 no montante de $ 384.583 (valores em milhares). O capital subscrito e integralizado da companhia, em 31 de dezembro de 20X1, é dividido em 57.542.982 ações ordinárias e 9.800.000 ações preferenciais. Para as ações preferenciais, é assegurado o recebimento de dividendos, em dinheiro, 5% maior que o pago às ações ordinárias, e a prioridade no reembolso, em caso de liquidação da companhia, sem prêmio, pelo valor patrimonial. A companhia lançou opções de compra de 5.000.000 ações ordinárias (emissão de novas ações) ao preço de exercício de $ 6 por ação. O preço médio de mercado (valor justo) de uma ação ordinária durante o ano de 20X1 é de $ 8. Memória de cálculo do resultado básico por ação: 1o Passo: Calcular o número teórico de ações, conforme rentabilidade específica das ações preferenciais:
-
-Ano
-
-Quantidade média de ações preferenciais
-
-20X1
-
-9.800.000
-
-Quant. média de ações preferenciais ajustadas
-
-Fator de ajuste * 1,05
-
-10.290.000
+| Ano | Quantidade média de ações preferenciais | Fator de ajuste * | Quant. média de ações preferenciais ajustadas |
+| --- | --- | --- | --- |
+| 20X1 | 9.800.000 | 1,05 | 10.290.000 |
 
 * Remuneração 5% acima das ações ordinárias.
 
 2o Passo: Calcular o resultado básico por ação:
 
-61 CPC_41_rev 22
+61
 
-Quant. média de ações após ajuste1 (b) Resultado por ação em $ mil ordinária (a/b=c)
+CPC_41_rev 22
 
-Ano
-
-Lucro líquido do exercício (a) em $ mil
-
-20X1
-
-$ 384.583
-
-67.833
-
-Resultado por ação preferencial (c x 1,05)
-
-$ 5,670
-
-$ 5,953
+| Ano | Lucro líquido do exercício (a) em $ mil | Quant. média de ações após ajuste1 (b) em $ mil | Resultado por ação ordinária (a/b=c) | Resultado por ação preferencial (c x 1,05) |
+| --- | --- | --- | --- | --- |
+| 20X1 | $ 384.583 | 67.833 | $ 5,670 | $ 5,953 |
 
 (1) Em 20X1: 57.542.982 ações ordinárias e 10.290.000 ações preferenciais.
 
-Lucro atribuível aos acionistas em $ mil Ano 20X1
-
-Ordinárias $ 326.243
-
-Preferenciais
-
-Total
-
-$ 58.340
-
-$ 384.583
+| Ano | Lucro atribuível aos acionistas em $ mil |  |  |
+| --- | --- | --- | --- |
+|  | Ordinárias | Preferenciais | Total |
+| 20X1 | $ 326.243 | $ 58.340 | $ 384.583 |
 
 Memória de cálculo do resultado diluído por ação: 1o Passo: Calcular o número médio ponderado de ações que teriam sido emitidas ao preço médio de mercado:
 
-Ano 20X1
-
-Número médio ponderado de ações sob opções
-
-Preço de exercício para as ações sujeitas a opções - $
-
-Preço médio de mercado de uma ação ordinária durante o ano $
-
-Número médio ponderado de ações
-
-(a)
-
-(b)
-
-(c)
-
-(a - a x b / c)
-
-5.000.000
-
-$ 6,00
-
-$ 8,00
-
-1.250.000
+| Ano | Número médio ponderado de ações sob opções ( a ) | Preço de exercício para as ações sujeitas a opções - $ (b) | Preço médio de mercado de uma ação ordinária durante o ano $ (c) | Número médio ponderado de ações (a - a x b / c) |
+| --- | --- | --- | --- | --- |
+| 20X1 | 5.000.000 | $ 6,00 | $ 8,00 | 1.250.000 |
 
 2º Passo: Calcular o resultado diluído por ação:
 
-Ano
+| Ano | Lucro líquido do exercício (a) em $ mil | Quant. média de ações após ajuste (b) em $ mil | Resultado por ação ordinária1 (a/b=c) | Resultado por ação preferencial (c x 1,05) |
+| --- | --- | --- | --- | --- |
+| 20X1 | $ 384.583 | 69.083 | $ 5,567 | $ 5,845 |
 
-Lucro líquido do exercício (a) em $ mil
+(1) Em 20X1: 58.792.982 (57.542.982 + 1.250.000) ações ordinárias e 10.290.000 ações preferenciais.
 
-Quant. média de ações após ajuste (b) em $ mil
+| Ano | Lucro atribuível aos acionistas em $ mil |  |  |
+| --- | --- | --- | --- |
+|  | Ordinárias | Preferenciais | Total |
+| 20X1 | $ 327.299 | $ 57.284 | $ 384.583 |
 
-20X1
+Divulgação na Demonstração do Resultado:
 
-$ 384.583
+Demonstração do Resultado Para o exercício findo em 31 de dezembro de 20X1 (Valores expressos em milhares, exceto lucro por ação)
 
-69.083
+62
 
-Resultado por ação ordinária1 (a/b=c)
-
-Resultado por ação preferencial (c x 1,05)
-
-$ 5,567
-
-$ 5,845
-
-(1) Em 20X1: 58.792.982 (57.542.982 + 1.250.000) ações ordinárias e 10.290.000 ações preferenciais. Lucro atribuível aos acionistas em $ mil Ano 20X1
-
-Ordinárias $ 327.299
-
-Preferenciais
-
-Total
-
-$ 57.284
-
-$ 384.583
-
-Divulgação na Demonstração do Resultado: Demonstração do Resultado Para o exercício findo em 31 de dezembro de 20X1 (Valores expressos em milhares, exceto lucro por ação)
-
-62 CPC_41_rev 22
+CPC_41_rev 22
 
 20X1 $ 384.583
 

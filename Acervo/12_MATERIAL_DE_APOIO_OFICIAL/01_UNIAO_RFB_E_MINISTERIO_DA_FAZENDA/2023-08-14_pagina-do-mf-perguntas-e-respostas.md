@@ -163,6 +163,21 @@ IMPORTANTE: o valor R$ 50,00 do IVA pago pelo consumidor equivale à soma: R$ 10
 
 Impacto da Reforma sobre a Economia
 
+<!-- figura f6b8d956e5d1 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Tabela: impacto da Reforma sobre a economia
+>
+> | Variáveis | | Conservador | Otimista |
+> |---|---|---|---|
+> | PIB | var. % real | 12,0 | 20,0 |
+> | Consumo famílias | var. % real | 12,6 | 24,2 |
+> | Investimento | var. % real | 20,3 | 25,0 |
+> | Exportações | var. % real | 11,7 | 17,4 |
+> | Importações | var. % real | 9,5 | 15,6 |
+> | Horas trabalhadas | var. % real | 7,5 | 12,6 |
+
 Fonte: Domingues e Cardoso (2021), com base em Borges (2019).
 
 Dados correspondem ao impacto direto em 15 anos.
@@ -170,6 +185,21 @@ Dados correspondem ao impacto direto em 15 anos.
 • Setorial: mesmo no cenário conservador e considerando a adoção de uma alíquota padrão, sem exceções, todos os setores seriam beneficiados pela Reforma Tributária: agro (+10,6%), indústria (+16,6%) e serviços (+10,1%).
 
 Impacto da Reforma sobre o PIB Setorial
+
+<!-- figura 7f070bfa3b10 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Tabela: impacto da Reforma sobre o PIB setorial
+>
+> | Setor | Conservador | Otimista |
+> |---|---|---|
+> | Agropecuária | 10,6 | 18,2 |
+> | Indústria | 16,6 | 25,7 |
+> | Serviços | 10,1 | 18,0 |
+> | Serviços: Construção | 19,5 | 24,3 |
+> | Serviços: Educação Privada | 5,2 | 17,9 |
+> | Serviços: Saúde Privada | 6,2 | 17,6 |
 
 Fonte: Domingues e Cardoso (2021), com base em Borges (2019).
 
@@ -179,6 +209,26 @@ Dados correspondem ao impacto direto em 15 anos.
 
 Evolução do Poder de Compra por Faixa de Renda
 
+<!-- figura 0daea2674d4d -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Tabela: evolução do poder de compra por faixa de renda
+>
+> | Faixa de Renda | Conservador | Otimista |
+> |---|---|---|
+> | 0-1 s.m. | 10,2% | 17,5% |
+> | 1-2 s.m. | 10,1% | 17,4% |
+> | 2-3 s.m. | 10,0% | 17,4% |
+> | 3-5 s.m. | 9,8% | 17,3% |
+> | 5-6 s.m. | 9,6% | 17,1% |
+> | 6-8 s.m. | 9,4% | 17,0% |
+> | 8-10 s.m. | 9,3% | 16,9% |
+> | 10-15 s.m. | 9,0% | 16,7% |
+> | 15-20 s.m. | 8,5% | 16,2% |
+> | 20-30 s.m. | 8,4% | 16,3% |
+> | maior 30 s.m. | 8,1% | 16,1% |
+
 Fonte: Domingues e Cardoso (2021), com base em Borges (2019).
 
 Dados correspondem ao impacto direto em 15 anos.
@@ -186,6 +236,18 @@ Dados correspondem ao impacto direto em 15 anos.
 • Federativa: a passagem da arrecadação da origem para o destino beneficiará os estados e municípios mais pobres da Federação, que passarão a ter mais recursos para atender a seus cidadãos. Considerando os tributos abarcados pela Reforma, a diferença de receitas entre os municípios mais ricos e os mais pobres, que hoje é de 200 vezes, será reduzida para 15 vezes.
 
 Receita per capita dos municípios
+
+<!-- figura 357edca32511 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Tabela: receita per capita dos municípios
+>
+> | | Atual | Pós-reforma |
+> |---|---|---|
+> | Máximo | R$ 14.815 | R$ 6.493 |
+> | Mínimo | R$ 74 | R$ 429 |
+> | Máx/Mín | 200 | 15 |
 
 Fonte: Gobetti, Sérgio (2023).
 

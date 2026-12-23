@@ -22,65 +22,35 @@ palavras_chave:
 
 # CPC 20 - Custos de Empréstimos
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 20 (R1) Custos de Empréstimos Correlação às Normas Internacionais de Contabilidade – IAS 23 (IASB – BV 2011) Sumário
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Item
+PRONUNCIAMENTO TÉCNICO CPC 20 (R1)
 
-OBJETIVO
+Custos de Empréstimos
 
-ALCANCE
+Correlação às Normas Internacionais de Contabilidade – IAS 23 (IASB – BV 2011)
 
-2–4
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 4 |
+| DEFINIÇÕES | 5 – 7 |
+| RECONHECIMENTO | 8 – 25 |
+| Custos de empréstimos elegíveis à capitalização | 10 – 15 |
+| Excesso do valor contábil do ativo qualificável sobre o montante recuperável | 16 |
+| Início da capitalização | 17 – 19 |
+| Suspensão da capitalização | 20 – 21 |
+| Cessação da capitalização | 22 – 25 |
+| DIVULGAÇÃO | 26 |
+| DISPOSIÇÕES TRANSITÓRIAS | 27 – 30 |
 
-DEFINIÇÕES
+Objetivo 1. Custos de empréstimos que são diretamente atribuíveis à aquisição, construção ou produção de um ativo qualificável formam parte do custo de tal ativo. Outros custos de empréstimos devem ser reconhecidos como despesa. Alcance 2. A entidade deve aplicar este Pronunciamento na contabilização dos custos de empréstimos. 3. O Pronunciamento não trata do custo real ou imputado a títulos patrimoniais (custo do capital próprio), incluindo ações preferenciais classificadas no patrimônio líquido. 4. A entidade não é requerida a aplicar este Pronunciamento aos custos de empréstimos diretamente atribuíveis à aquisição, construção ou produção de: (a) ativo qualificável mensurado por valor justo, como por exemplo ativos biológicos; ou (a) ativo qualificável mensurado por valor justo, como, por exemplo, ativos biológicos dentro
 
-5–7
+do alcance do Pronunciamento Técnico CPC 29; ou (Alterada pela Revisão CPC 08) (b) estoques que são manufaturados ou de outro modo produzidos, em larga escala e em
 
-RECONHECIMENTO
+bases repetitivas. Definições
 
-8 – 25
-
-Custos de empréstimos elegíveis à capitalização
-
-10 – 15
-
-Excesso do valor contábil do ativo qualificável sobre o montante recuperável
-
-16
-
-Início da capitalização
-
-17 – 19
-
-Suspensão da capitalização
-
-20 – 21
-
-Cessação da capitalização
-
-22 – 25
-
-DIVULGAÇÃO DISPOSIÇÕES TRANSITÓRIAS
-
-26 27 – 30
-
-Objetivo 1.
-
-Custos de empréstimos que são diretamente atribuíveis à aquisição, construção ou produção de um ativo qualificável formam parte do custo de tal ativo. Outros custos de empréstimos devem ser reconhecidos como despesa.
-
-Alcance 2.
-
-A entidade deve aplicar este Pronunciamento na contabilização dos custos de empréstimos.
-
-3.
-
-O Pronunciamento não trata do custo real ou imputado a títulos patrimoniais (custo do capital próprio), incluindo ações preferenciais classificadas no patrimônio líquido.
-
-4.
-
-A entidade não é requerida a aplicar este Pronunciamento aos custos de empréstimos diretamente atribuíveis à aquisição, construção ou produção de: (a) ativo qualificável mensurado por valor justo, como por exemplo ativos biológicos; ou (a) ativo qualificável mensurado por valor justo, como, por exemplo, ativos biológicos dentro do alcance do Pronunciamento Técnico CPC 29; ou (Alterada pela Revisão CPC 08) (b) estoques que são manufaturados ou de outro modo produzidos, em larga escala e em bases repetitivas.
-
-Definições CPC_20(R1)_Rev_22
+CPC_20(R1)_Rev_22
 
 5.
 

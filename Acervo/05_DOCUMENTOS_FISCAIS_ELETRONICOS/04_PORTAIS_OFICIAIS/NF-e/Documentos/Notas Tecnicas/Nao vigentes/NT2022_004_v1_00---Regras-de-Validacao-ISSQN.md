@@ -1,11 +1,11 @@
 # NT2022_004_v1_00---Regras-de-Validacao-ISSQN
 
-> Conversão automática do PDF original `NT2022_004_v1_00---Regras-de-Validacao-ISSQN.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT2022_004_v1_00---Regras-de-Validacao-ISSQN.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Sistema Nota Fiscal Eletrônica  Nota Técnica 2022.004
+Sistema Nota Fiscal Eletrônica Nota Técnica 2022.004
 
 Aperfeiçoamento de Regra de Validação de ISSQN
 
@@ -28,7 +28,7 @@ Histórico de Alterações / Cronograma ........................................
 
 3 Regra de Validação ......................................................................................................................... 7
 
-3.1  Verificar se a NF-e/NFC-e tem pelo menos um item sujeito ao ICMS ........................................ 7
+3.1 Verificar se a NF-e/NFC-e tem pelo menos um item sujeito ao ICMS ........................................ 7
 
 Página 2 / 7
 
@@ -68,7 +68,7 @@ Página 4 / 7
 
 Nota Fiscal Eletrônica Nota Técnica 2022.004 v1.00 – Aperfeiçoamento de Regra de Validação de ISSQN
 
-1  Resumo
+1 Resumo
 
 Esta Nota Técnica – NT divulga o aperfeiçoamento da regra de validação do campo de ISSQN.
 
@@ -81,7 +81,7 @@ Nota Fiscal Eletrônica Nota Técnica 2022.004 v1.00 – Aperfeiçoamento de Reg
 
 2 Objetivo
 
-Essa NT tem o objetivo de aperfeiçoar a regra de validação do campo de ISSQN, permitindo que as UF possam parametrizar com precisão a aceitação, ou não, da autorização de NF-e/NFC-e com a Tag de item de Serviço.  Visando dar transparência na identificação da parametrização adotada pela UF, poderá ser realizada consulta na Tabela publicada no link &lt;http://nfce.encat.org/&gt;, aba “Desenvolvedor”, opção “Regras de Validação”.  Essa NT não gera grandes impactos de desenvolvimento para os contribuintes, permitindo que o prazo de implantação em homologação e produção sejam reduzidos e vem da necessidade de o Distrito Federal adequar a emissão das notas fiscais eletrônicas, modelo 55 e 65, dos seus contribuintes em virtude da publicação de legislação interna para implementação, no âmbito do DF, da Nota Fiscal Eletrônica de Serviço – NFS-e para itens sujeitos ao Imposto Sobre Serviços de Qualquer Natureza – ISS.
+Essa NT tem o objetivo de aperfeiçoar a regra de validação do campo de ISSQN, permitindo que as UF possam parametrizar com precisão a aceitação, ou não, da autorização de NF-e/NFC-e com a Tag de item de Serviço. Visando dar transparência na identificação da parametrização adotada pela UF, poderá ser realizada consulta na Tabela publicada no link &lt;http://nfce.encat.org/&gt;, aba “Desenvolvedor”, opção “Regras de Validação”. Essa NT não gera grandes impactos de desenvolvimento para os contribuintes, permitindo que o prazo de implantação em homologação e produção sejam reduzidos e vem da necessidade de o Distrito Federal adequar a emissão das notas fiscais eletrônicas, modelo 55 e 65, dos seus contribuintes em virtude da publicação de legislação interna para implementação, no âmbito do DF, da Nota Fiscal Eletrônica de Serviço – NFS-e para itens sujeitos ao Imposto Sobre Serviços de Qualquer Natureza – ISS.
 
 Página 6 / 7
 
@@ -92,7 +92,7 @@ Nota Fiscal Eletrônica Nota Técnica 2022.004 v1.00 – Aperfeiçoamento de Reg
 
 3 Regra de Validação
 
-3.1  Verificar se a NF-e/NFC-e tem pelo menos um item sujeito ao ICMS
+3.1 Verificar se a NF-e/NFC-e tem pelo menos um item sujeito ao ICMS
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |

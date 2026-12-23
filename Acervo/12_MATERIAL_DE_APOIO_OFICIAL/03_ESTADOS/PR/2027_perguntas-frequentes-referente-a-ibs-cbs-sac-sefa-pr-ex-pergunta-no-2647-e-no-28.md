@@ -24,7 +24,8 @@ palavras_chave:
 
 ### Portal de Atendimento
 
-Caso a sua dúvida não esteja contemplada nas Perguntas Frequentes, entre em contato conosco através do SAC:
+Caso a sua dúvida não esteja contemplada nas Perguntas Frequentes,
+ entre em contato conosco através do SAC:
 
 (41) 3200-5009 (celular ou fixo)
 
@@ -32,7 +33,8 @@ Caso a sua dúvida não esteja contemplada nas Perguntas Frequentes, entre em c
 
 Atendimento de segunda a sexta-feira das 7 às 19 horas.
 
-Ou, se preferir, envie sua dúvida por escrito pelo Fale Conosco.
+Ou, se preferir, envie sua dúvida por escrito pelo
+ Fale Conosco.
 
 ##### O que você está procurando ?
 
@@ -58,6 +60,14 @@ Serviço de Atendimento ao Cidadão
 
 De segunda a sexta-feira das 7h às 19h
 
+<!-- figura 8e825579e405 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Gráfico: horários de pico de atendimento
+>
+> Título "Horários de Pico". Barras por hora, de "< 7" a "19 >", sem eixo de valores. Barras azuis (mais altas): 9, 10, 11, 14, 15 e 16 h, com o maior pico às 15 h. Barras verdes (mais baixas): antes das 7, 8, 12, 13, 17, 18 e 19 h em diante.
+
 ### Perguntas Frequentes
 
 #### Referente a: IBS/CBS
@@ -70,7 +80,8 @@ Expandir Perguntas Frequentes
 
 ##### 
 
-#####  Os valores do IBS e da CBS integrarão a base de cálculo do ICMS em 2026?
+##### 
+ Os valores do IBS e da CBS integrarão a base de cálculo do ICMS em 2026?
 
 Pergunta Nº 2647 
 
@@ -82,7 +93,8 @@ Não. No exercício de 2026, não haverá aumento de carga tributária para o co
 
 ##### 
 
-#####  Os valores do IBS e da CBS integrarão a base de cálculo do ICMS a partir de 2027?
+##### 
+ Os valores do IBS e da CBS integrarão a base de cálculo do ICMS a partir de 2027?
 
 Pergunta Nº 2854 
 

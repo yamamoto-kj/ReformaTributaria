@@ -1,6 +1,6 @@
 # NFeABI_Informe-Tecnico-NFe-ABI-2026.003---v1
 
-> Conversão automática do PDF original `NFeABI_Informe-Tecnico-NFe-ABI-2026.003---v1.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NFeABI_Informe-Tecnico-NFe-ABI-2026.003---v1.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->

@@ -1,11 +1,23 @@
 # CTe_Nota_Tecnica_2024_001_v1.04
 
-> Conversão automática do PDF original `CTe_Nota_Tecnica_2024_001_v1.04.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `CTe_Nota_Tecnica_2024_001_v1.04.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Nota Técnica 2024.001
+<!-- figura d9db628b9606 -->
+
+> **[Figura, página 1, descrita em texto a partir da imagem]**
+>
+> Texto: Capa da Nota Técnica 2024.001 do CT-e
+>
+> Logotipos: CTe (Conhecimento de Transporte Eletrônico), GTVe (Guia de Transporte de Valores Eletrônico), CTeOS (Conhecimento de Transporte Eletrônico - Outros serviços) e ENCAT.
+>
+> Projeto Conhecimento de Transporte Eletrônico
+> Nota Técnica 2024.001
+> Versão 1.04 – outubro de 2024
+
+Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2024.001
 
 Versão 1.04 – outubro de 2024
 
@@ -33,9 +45,9 @@ Limitação de tempo nas chaves de acesso relacionadas no CTe ..................
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -80,6 +92,16 @@ Criadas as tags Valor de ICMS de Desoneração (vICMSDeson) e Código do Benefí
 
 de forma opcional nos grupos de tributação de CTe e CTeOS conforme abaixo:
 
+<!-- figura 1841ab735c59 -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Diagrama: Sequência opcional de benefício fiscal nos grupos de ICMS
+>
+> - sequência opcional ("Sequencia XML"). Se for informada, traz os dois campos, em ordem:
+>   - `vICMSDeson`: Valor do ICMS de desoneração
+>   - `cBenef`: Código de Benefício Fiscal na UF
+
 | DFe | Grupos ICMS com as tags Benefício Fiscal |
 | --- | --- |
 | CTe | ICMS20 ICMS45 ICMS60 ICMS90 ICMSOutraUF |
@@ -94,32 +116,34 @@ de Documentos para a SEFAZ Minas Gerais.
 |  | CTe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | # |  |  | Regra de Validação |  |  | Aplic |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
-| G008a Rejeitar tipo de emissão (tag:tpEmis) igual a 5 (FS-DA) Obrig 928 Rej. Rejeição: Tipo de emissão FS-DA não é permitido Exceção: A exceção permite-se uso do FS-DA para CTe emitidos da SEFAZ Minas Gerais |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| G008b Se tipo de emissão (tag:tpEmis) igual a 1 (Normal) Obrig, 937 Rej. Rejeição: Campos da justificativa de entrada em contingência não podem dhCont e xJust não devem ser informados ser informados para emissão normal |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| G008 Se forma de emissão do CTe for diferente de 5 (FS-DA): Obrig. 586 Rej. Rejeição: Data e Justificativa de entrada em contingência não devem dhCont e xJust não devem ser informados ser informadas para tipo de emissão Exceção: Esta regra fica mantida apenas para SEFAZ MG diferente de FS-DA. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| G009 Se forma de emissão do CTe for igual a 5 (FS-DA): Obrig. 587 Rej. Rejeição: Data e Justificativa de entrada em contingência devem ser dhCont e xJust devem ser informados informadas Exceção: Esta regra fica mantida apenas para SEFAZ MG |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G008a Rejeitar tipo de emissão (tag:tpEmis) igual a 5 (FS-DA) Exceção: A exceção permite-se uso do FS-DA para CTe emitidos da SEFAZ Minas Gerais Obrig 928 Rej. Rejeição: Tipo de emissão FS-DA não é permitido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G008b Se tipo de emissão (tag:tpEmis) igual a 1 (Normal) dhCont e xJust não devem ser informados Obrig, 937 Rej. Rejeição: Campos da justificativa de entrada em contingência não podem ser informados para emissão normal |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G008 ~~Se forma de emissão do CTe for diferente de 5 (FS-DA):~~ dhCont e xJust não devem ser informados Exceção: Esta regra fica mantida apenas para SEFAZ MG Obrig. 586 Rej. Rejeição: Data e Justificativa de ~~entrada em contingência não devem~~ ~~ser informadas para tipo de emissão~~ ~~diferente de FS-DA.~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G009 ~~Se forma de emissão do CTe for igual a 5 (FS-DA):~~ ~~dhCont e xJust devem ser informados~~ Exceção: Esta regra fica mantida apenas para SEFAZ MG Obrig. 587 Rej. Rejeição: Data e Justificativa de ~~entrada em contingência devem ser~~ informadas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 4
 
+> **Riscado no original (texto retirado nesta versão):** G008 · Se forma de emissão do CTe for diferente de 5 (FS-DA): · dhCont e xJust não devem ser informados · Obrig. · 586 · Rej. · Rejeição: Data e Justificativa de · entrada em contingência não devem · ser informadas para tipo de emissão · diferente de FS-DA. · G009 · Se forma de emissão do CTe for igual a 5 (FS-DA): · dhCont e xJust devem ser informados · Obrig. · 587 · Rej. · Rejeição: Data e Justificativa de · entrada em contingência devem ser · informadas
 
 <!-- página 5 -->
 
-| G103 Se tipo de emissão for diferente de FS-DA (tpEmis=5) e Obrig. 228 Rej. Rejeição: Data de Emissão muito EPEC (tpEmis=4): atrasada Data-Hora de Emissão com atraso superior a 168 horas em relação ao horário de recepção na SEFAZ Autorizadora. Exceção: Esta regra mantem a redação somente para SEFAZ MG |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G103 Se tipo de emissão for diferente de ~~FS-DA (tpEmis=5) e~~ EPEC (tpEmis=4): Data-Hora de Emissão com atraso superior a 168 horas em relação ao horário de recepção na SEFAZ Autorizadora. Exceção: Esta regra mantem a redação somente para SEFAZ MG Obrig. 228 Rej. Rejeição: Data de Emissão muito atrasada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| G215 Se tipo de emissão for igual a FS-DA (tpEmis=5), EPEC Obrig. 853 Rej. Rejeição: Parâmetro sign não (tpEmis=4): informado no QR Code para emissão em contingência O parâmetro sign deve informado no QR-Code Exceção: Esta regra mantem a redação somente para SEFAZ MG |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| G217 Se tipo de emissão for igual FS-DA (tpEmis=5), EPEC Obrig. 855 Rej. Rejeição: Assinatura do QR-Code (tpEmis=4): difere do calculado Valor da assinatura (sign) do QR-Code difere do valor calculado Exceção: Esta regra mantem a redação somente para SEFAZ MG |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G215 Se tipo de emissão for igual a FS-DA (tpEmis=5), EPEC (tpEmis=4): O parâmetro sign deve informado no QR-Code Exceção: Esta regra mantem a redação somente para SEFAZ MG Obrig. 853 Rej. Rejeição: Parâmetro sign não informado no QR Code para emissão em contingência |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G217 Se tipo de emissão for igual FS-DA (tpEmis=5), EPEC (tpEmis=4): Valor da assinatura (sign) do QR-Code difere do valor calculado Exceção: Esta regra mantem a redação somente para SEFAZ MG Obrig. 855 Rej. Rejeição: Assinatura do QR-Code difere do calculado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | CTeOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | # |  |  | Regra de Validação |  |  | Aplic |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
-| H004a Rejeitar tipo de emissão (tag:tpEmis) igual a 5 (FS-DA) Obrig 929 Rej. Rejeição: Tipo de emissão FS-DA não é permitido Exceção: A exceção permite-se uso do FS-DA para CTe emitidos da SEFAZ Minas Gerais |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| H004b Se tipo de emissão (tag:tpEmis) igual a 1 (Normal) Obrig, 937 Rej. Rejeição: Campos da justificativa de dhCont e xJust não devem ser informados entrada em contingência não podem ser informados para emissão normal |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| H004 Se forma de emissão do CTe for diferente de 5 (FS-DA: Obrig. 586 Rej. Rejeição: Data e Justificativa de entrada em contingência não devem dhCont e xJust não devem ser informados ser informadas para tipo de emissão Exceção: Esta regra fica mantida apenas para SEFAZ MG diferente de FS-DA. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| H005 Se forma de emissão do CTe for igual a 5 (FS-DA): Obrig. 587 Rej. Rejeição: Data e Justificativa de entrada em contingência devem ser dhCont e xJust devem ser informados informadas Exceção: Esta regra fica mantida apenas para SEFAZ MG |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| H077 Se tipo de emissão for diferente de FS-DA (tpEmis=5) Obrig. 228 Rej. Rejeição: Data de Emissão muito atrasada Data-Hora de Emissão com atraso superior a 168 horas em relação ao horário de recepção na SEFAZ Autorizadora. Exceção: Esta regra mantem a redação somente para SEFAZ MG |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| H131 Se tipo de emissão for igual a FS-DA (tpEmis=5): Obrig. 853 Rej. Rejeição: Parâmetro sign não informado no QR Code para emissão O parâmetro sign deve informado no QR-Code em contingência Exceção: Esta regra fica mantida apenas para SEFAZ MG |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| H133 Se tipo de emissão for igual FS-DA (tpEmis=5): Obrig. 855 Rej. Rejeição: Assinatura do QR-Code difere do calculado Valor da assinatura (sign) do QR-Code difere do valor calculado Exceção: Esta regra fica mantida apenas para SEFAZ MG |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H004a Rejeitar tipo de emissão (tag:tpEmis) igual a 5 (FS-DA) Exceção: A exceção permite-se uso do FS-DA para CTe emitidos da SEFAZ Minas Gerais Obrig 929 Rej. Rejeição: Tipo de emissão FS-DA não é permitido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H004b Se tipo de emissão (tag:tpEmis) igual a 1 (Normal) dhCont e xJust não devem ser informados Obrig, 937 Rej. Rejeição: Campos da justificativa de entrada em contingência não podem ser informados para emissão normal |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H004 ~~Se forma de emissão do CTe for diferente de 5 (FS-DA:~~ dhCont e xJust não devem ser informados Exceção: Esta regra fica mantida apenas para SEFAZ MG Obrig. 586 Rej. Rejeição: Data e Justificativa de ~~entrada em contingência não devem~~ ~~ser informadas para tipo de emissão~~ ~~diferente de FS-DA.~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H005 ~~Se forma de emissão do CTe for igual a 5 (FS-DA):~~ ~~dhCont e xJust devem ser informados~~ Exceção: Esta regra fica mantida apenas para SEFAZ MG Obrig. 587 Rej. Rejeição: Data e Justificativa de ~~entrada em contingência devem ser~~ informadas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H077 ~~Se tipo de emissão for diferente de FS-DA (tpEmis=5)~~ Data-Hora de Emissão com atraso superior a 168 horas em relação ao horário de recepção na SEFAZ Autorizadora. Exceção: Esta regra mantem a redação somente para SEFAZ MG Obrig. 228 Rej. Rejeição: Data de Emissão muito atrasada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H131 ~~Se tipo de emissão for igual a FS-DA (tpEmis=5):~~ O parâmetro sign deve informado no QR-Code Exceção: Esta regra fica mantida apenas para SEFAZ MG Obrig. 853 Rej. Rejeição: Parâmetro sign não informado no QR Code para emissão em contingência |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H133 ~~Se tipo de emissão for igual FS-DA (tpEmis=5):~~ Valor da assinatura (sign) do QR-Code difere do valor calculado Exceção: Esta regra fica mantida apenas para SEFAZ MG Obrig. 855 Rej. Rejeição: Assinatura do QR-Code difere do calculado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 5
 
+> **Riscado no original (texto retirado nesta versão):** FS-DA (tpEmis=5) e · FS-DA (tpEmis=5), · FS-DA (tpEmis=5), · H004 · Se forma de emissão do CTe for diferente de 5 (FS-DA: · dhCont e xJust não devem ser informados · Obrig. · 586 · Rej. · Rejeição: Data e Justificativa de · entrada em contingência não devem · ser informadas para tipo de emissão · diferente de FS-DA. · H005 · Se forma de emissão do CTe for igual a 5 (FS-DA): · dhCont e xJust devem ser informados · Obrig. · 587 · Rej. · Rejeição: Data e Justificativa de · entrada em contingência devem ser · informadas · Se tipo de emissão for diferente de FS-DA (tpEmis=5) · H131 · Se tipo de emissão for igual a FS-DA (tpEmis=5): · O parâmetro sign deve informado no QR-Code · Obrig. · 853 · Rej. · Rejeição: · Parâmetro · sign · não · informado no QR Code para emissão · em contingência · H133 · Se tipo de emissão for igual FS-DA (tpEmis=5): · Valor da assinatura (sign) do QR-Code difere do valor · calculado · Obrig. · 855 · Rej. · Rejeição: Assinatura do QR-Code · difere do calculado
 
 <!-- página 6 -->
 
@@ -134,16 +158,16 @@ corte na indicação de chaves de acesso de documentos associados ao CTe.
 | CTe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | # |  | Regra de Validação |  |  | Aplic |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |  |  |
-| G040a Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e Obrig. 930 Rej. Rejeição: Chave de acesso da informados grupos de informações de documentos (infDoc) NFe transportada muito antiga e NFe (infNfe), para cada uma das NFe´s relacionadas: [chNFe: 999999999999999999999999999 Verificar se o Ano/Mês da chave de acesso são anteriores 99999999999999999] a 6 meses da Data de Autorização do CTe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| G065a Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e Obrig. 931 Rej. Rejeição: Chave de acesso do informados grupos de informações de documentos CTe anterior muito antiga eletrônicos (idDocAntEle) em documentos anteriores [chCTe: (docAnt), para cada um dos CTe´s relacionados: 999999999999999999999999999 99999999999999999] Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| G071a Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e Obrig. 932 Rej. Rejeição: Chave de acesso do informado grupo de informações dos CTe multimodais CTe multimodal muito antiga vinculados (infCTeMultimodal), para cada um dos CTe´s [chCTe: relacionados (chCTeMultimodal): 999999999999999999999999999 99999999999999999] Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| G161a Se Tipo do CTe= 1 (Complementar), para cada chave de Obrig. 933 Rej. Rejeição: Chave de acesso do CTe informado: CTe complementado muito antiga [chCTe: Verificar se o Ano/Mês da chave de acesso são anteriores 999999999999999999999999999 a 12 meses da Data de Autorização do CTe 99999999999999999] Exceção: Em caso de modal ferroviário ou aquaviário permitir até 24 meses da Data de Autorização do CTe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G040a Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informados grupos de informações de documentos (infDoc) e NFe (infNfe), para cada uma das NFe´s relacionadas: Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe Obrig. 930 Rej. Rejeição: Chave de acesso da NFe transportada muito antiga [chNFe: 999999999999999999999999999 99999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G065a Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informados grupos de informações de documentos eletrônicos (idDocAntEle) em documentos anteriores (docAnt), para cada um dos CTe´s relacionados: Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe Obrig. 931 Rej. Rejeição: Chave de acesso do CTe anterior muito antiga [chCTe: 999999999999999999999999999 99999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G071a Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e informado grupo de informações dos CTe multimodais vinculados (infCTeMultimodal), para cada um dos CTe´s relacionados (chCTeMultimodal): Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe Obrig. 932 Rej. Rejeição: Chave de acesso do CTe multimodal muito antiga [chCTe: 999999999999999999999999999 99999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| G161a Se Tipo do CTe= 1 (Complementar), para cada chave de CTe informado: Verificar se o Ano/Mês da chave de acesso são anteriores a 12 meses da Data de Autorização do CTe Exceção: Em caso de modal ferroviário ou aquaviário permitir até 24 meses da Data de Autorização do CTe Obrig. 933 Rej. Rejeição: Chave de acesso do CTe complementado muito antiga [chCTe: 999999999999999999999999999 99999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | CTe OS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | # |  |  | Regra de Validação |  |  | Aplic |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
-| H029a Se tipo de serviço = Excesso de Bagagem e informada Obrig. 934 Rej Rejeição: Chave de acesso do chave de BP-e referenciada (infDocRef\chBPe): BPe referenciado muito antiga [chBPe: Verificar se o Ano/Mês da chave de acesso são anteriores 99999999999999999999999999 a 6 meses da Data de Autorização do CTe OS 999999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| H038a Se Tipo do CTe = 0 (Normal) ou 3 (Substituição) e Obrig. 935 Rej. Rejeição: Chave de acesso do referenciado CTe cancelado (refCTeCanc): CTe referenciado muito antiga [chCTe: Verificar se o Ano/Mês da chave de acesso são anteriores 99999999999999999999999999 a 6 meses da Data de Autorização do CTe OS 999999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| H046a Se tipo de serviço for Transporte de Valores e informado Obrig. 936 Rej. Rejeição: Chave de acesso da grupo infGTVe, para cada uma das chaves informadas: GTVe muito antiga [chCTe: Verificar se o Ano/Mês da chave de acesso da GTVe são 99999999999999999999999999 anteriores a 6 meses da Data de Autorização do CTe OS 999999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| H102a Se Tipo do CTe= 1 (Complementar), para cada chave de Obrig. 933 Rej. Rejeição: Chave de acesso do CTe informado: CTe complementado muito antiga [chCTe: Verificar se o Ano/Mês da chave de acesso são anteriores 999999999999999999999999999 a 12 meses da Data de Autorização do CTe 99999999999999999] Exceção: Em caso de modal ferroviário ou aquaviário permitir até 24 meses da Data de Autorização do CTe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H029a Se tipo de serviço = Excesso de Bagagem e informada chave de BP-e referenciada (infDocRef\chBPe): Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe OS Obrig. 934 Rej Rejeição: Chave de acesso do BPe referenciado muito antiga [chBPe: 99999999999999999999999999 999999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H038a Se Tipo do CTe = 0 (Normal) ou 3 (Substituição) e referenciado CTe cancelado (refCTeCanc): Verificar se o Ano/Mês da chave de acesso são anteriores a 6 meses da Data de Autorização do CTe OS Obrig. 935 Rej. Rejeição: Chave de acesso do CTe referenciado muito antiga [chCTe: 99999999999999999999999999 999999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H046a Se tipo de serviço for Transporte de Valores e informado grupo infGTVe, para cada uma das chaves informadas: Verificar se o Ano/Mês da chave de acesso da GTVe são anteriores a 6 meses da Data de Autorização do CTe OS Obrig. 936 Rej. Rejeição: Chave de acesso da GTVe muito antiga [chCTe: 99999999999999999999999999 999999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| H102a Se Tipo do CTe= 1 (Complementar), para cada chave de CTe informado: Verificar se o Ano/Mês da chave de acesso são anteriores a 12 meses da Data de Autorização do CTe Exceção: Em caso de modal ferroviário ou aquaviário permitir até 24 meses da Data de Autorização do CTe Obrig. 933 Rej. Rejeição: Chave de acesso do CTe complementado muito antiga [chCTe: 999999999999999999999999999 99999999999999999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 6
 

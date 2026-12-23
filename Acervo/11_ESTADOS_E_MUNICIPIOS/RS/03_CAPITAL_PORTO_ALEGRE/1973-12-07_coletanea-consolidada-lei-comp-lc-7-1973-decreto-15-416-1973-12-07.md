@@ -5815,905 +5815,407 @@ Lei Complementar nº 7/73
 
 Subitem 25.05 da Lista de Serviços – Incluído pela LC 809/2016, em vigor a partir de 30/03/2017. 121
 
-UNIDADE I
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
 
-ASPECTOS GERAIS DO ISSQN
+TABELA I 670
 
-Lei Complementar nº 7/73
+Tabela para lançamento do Imposto Sobre Serviços de Qualquer Natureza, nos termos dos
 
-TABELA I 670 Tabela para lançamento do Imposto Sobre Serviços de Qualquer Natureza, nos termos dos parágrafos 2º e 5º do art. 20 da Lei Complementar 07/73. CÓDIGO
+parágrafos 2º e 5º do art. 20 da Lei Complementar 07/73.
 
-ATIVIDADE
+| CÓDIGO | ATIVIDADE | UFIR/UFM 671 |
+| --- | --- | --- |
+| A | Trabalho Pessoal. |  |
+| A.1 | Profissionais: profissionais liberais com curso superior e os legalmente equiparados, por exercício. | 160 |
+| A 2 | Diversos: corretores de imóveis, corretores de seguros, corretores de veículos, corretor oficial, corretores de títulos quaisquer, despachantes comissionados, representantes comerciais autônomos, por exercício. | 110 |
+| B | Sociedades Civis: por profissional habilitado, sócio, empregados ou não, por mês. | 35 |
+| C | Serviços de Transportes. |  |
+| C.1 | 1 - Táxi, por veículo e por mês. | 15 |
+| C.2 | 2 - Transporte Escolar, por veículo e por mês. | 15 |
 
-UFIR/UFM
+670 Tabela III - LC 437/99 – “Art. 15 – A Tabela I, anexada à LC 209/89 (...) passa a ter a redação da Tabela III, anexa a esta Lei Complementar." (Vigência a partir de 01.01.2000) 671 UFM (01/94 a 12/95), LC 303/93; UFIR (01/96 a 12/00), D. 11.394/95; UFM (a partir de 01/2001), D. 13.022/00.
 
-Trabalho Pessoal.
+122
 
-A.1
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
 
-Profissionais: profissionais liberais com curso superior e os legalmente equiparados, por exercício.
+Tabela II (REVOGADO) 672
 
-A2
+Redação anterior (LC 755/2014):
 
-Diversos: corretores de imóveis, corretores de seguros, corretores de veículos, corretor oficial, corretores de títulos quaisquer, despachantes comissionados, representantes comerciais autônomos, por exercício. Sociedades Civis: por profissional habilitado, sócio, empregados ou não, por mês. Serviços de Transportes.
+Tabela II 673
 
-C.1
+Atividades para Lançamento da Taxa de Fiscalização de Localização e Funcionamento, conforme Codificação da
 
-1 - Táxi, por veículo e por mês.
+Classificação Nacional de Atividades Econômicas (CNAE)
 
-15
+| Seção, Divisão, Grupo, Classe ou Subclasse | UFM 2015 | UFM 2016 | UFM a partir de 2017 |
+| --- | --- | --- | --- |
+| Divisões 91, 97 e 99 | 4,00 | 4,00 | 4,00 |
+| Grupo 479 (comércio ambulante) Classe 5612-1 | 7,00 | 7,00 | 7,00 |
+| Divisões 1, 3, 10, 11, 13, 14, 15, 16, 18, 21, 22, 23, 24, 25, 26, 27, 28, 31, 32, 33, 39, 45, 78, 79, 80, 81, 85 e 88 Grupos 172, 173, 174, 206, 207, 294, 295, 303, 309, 383, 432, 433, 461, 462, 463, 464, 465, 466, 469, 472, 473, 475, 476, 592, 601, 772, 773, 774, 821, 822, 829, 865, 866 e 869 Classes 2091-6, 2093-2, 2094-1, 2099-1, 3811-4, 3821-1, 4212-0, 4213-8, 4399-1, 4671-1, 4672-9, 4673-7, 4674-5, 4681-8, 4683-4, 4684-2, 4685-1, 4686-9, 4687-7, 4689-3, 4712-1, 4713-0, 4741-5, 4742-3, 4743-1, 4771-7, 4772-5, 4773-3, 4781-4, 4782-2, 4783-1, 4785-7, 4789-0, 5811-5, 5819-1, 5821-2, 5829-8, 5912-0, 5913-8, 5914-6, 8621-6 e 8712-3 Subclasses 3600-6/02, 4211-1/02, 4679-6/01, 4679-6/02, 4679-6/03, 4679- 6/04, 4744-0/01, 4744-0/02, 4744-0/03, 4744-0/04, 4744-0/05, 4744-0/06, 4789-0/01, 4789-0/02, 4789-0/03, 4789-0/04, 4789-0/05, 4789-0/07, 4789- 0/08, 4789-0/09, 4789-0/99, 8230-0/01, 8630-5/03, 8630-5/04, 8630-5/06, 8630-5/07 e 8630-5/99 | 5,6 | 6,8 | 8,00 |
+| Divisões 53, 61, 62, 63, 68, 69, 70, 71, 72, 73, 74, 75, 84, 90, 94, 95 e 96 Grupos 171, 291, 292, 293, 301, 305, 370, 411, 431, 559, 562, 602, 662, 663, 771, 861, 864, 872, 873 e 931 Classes 3042-3, 3812-2, 3822-0, 4222-7, 4223-5, 4292-8, 4299-5, 4391-6, 4774-1, 4784-9, 4912-4, 4923-0, 4924-8, 4929-9, 5229-0, 5239-7, 5812-3, 5813-1, 5822-1, 5823-9, 5911-1, 8622-4, 8711-5 e 9321-2 Subclasses 3600-6/01, 8230-0/02, 8630-5/01 e 8630-5/02 | 7,00 | 8,5 | 10,00 |
+| Seção D Grupo 551 Classes 4682-6 e 5611-2 Subclasses 4211-1/01, 4221-9/01, 4221-9/02, 4221-9/03, 4221-9/04, 4221- 9/05, 4679-6/99, 4711-3/01 e 4744-0/99 e 4789-0/06 | 8,4 | 10,2 | 12,00 |
+| Grupo 412 | 9,8 | 11,9 | 14,00 |
+| Classes 4291-0 | 10,5 | 12,75 | 15,00 |
+| Seção B Divisões 2, 12, 19, 50, 51, 65 e 92 Grupos 201, 202, 203, 204, 205, 503, 509, 521, 524, 525, 643, 644, 645, 647, 649 e 661 Classes 2092-4, 3041-5, 4911-6,4921-3, 4922-1, 4930-2, 4940-0, 4950-7, 5022-0, 5221-4, 5222-2, 5223-1, 5231-1, 5232-0, 6422-1, 6423-9, 6424-7 e 9329-8 Subclasse 4711-3/02 | 15,4 | 18,7 | 22,00 |
+| Grupos 641 e 646 Classe 6421-2 | 22,4 | 27,2 | 32,00 |
 
-C.2
+Redação anterior: TABELA II 674
 
-2 - Transporte Escolar, por veículo e por mês.
+672 Tabela II – Revogada pelas Leis Complementares nº 920/2021 (efeitos: 01/01/2022) e 922/2021 (efeitos: 01/01/2022). 673 Tabela II – Redação dada pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016.
 
-15
+123
 
-670
-
-671
-
-160
-
-110 35
-
-Tabela III - LC 437/99 – “Art. 15 – A Tabela I, anexada à LC 209/89 (...) passa a ter a redação da Tabela III, anexa a esta Lei Complementar." (Vigência a partir de 01.01.2000) 671 UFM (01/94 a 12/95), LC 303/93; UFIR (01/96 a 12/00), D. 11.394/95; UFM (a partir de 01/2001), D. 13.022/00. 122
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Tabela II (REVOGADO) 672 Redação anterior (LC 755/2014): Tabela II 673 Atividades para Lançamento da Taxa de Fiscalização de Localização e Funcionamento, conforme Codificação da Classificação Nacional de Atividades Econômicas (CNAE) Seção, Divisão, Grupo, Classe ou Subclasse
-
-UFM 2015
-
-UFM 2016
-
-Divisões 91, 97 e 99 Grupo 479 (comércio ambulante) Classe 5612-1 Divisões 1, 3, 10, 11, 13, 14, 15, 16, 18, 21, 22, 23, 24, 25, 26, 27, 28, 31, 32, 33, 39, 45, 78, 79, 80, 81, 85 e 88 Grupos 172, 173, 174, 206, 207, 294, 295, 303, 309, 383, 432, 433, 461, 462, 463, 464, 465, 466, 469, 472, 473, 475, 476, 592, 601, 772, 773, 774, 821, 822, 829, 865, 866 e 869 Classes 2091-6, 2093-2, 2094-1, 2099-1, 3811-4, 3821-1, 4212-0, 4213-8, 4399-1, 4671-1, 4672-9, 4673-7, 4674-5, 4681-8, 4683-4, 4684-2, 4685-1, 4686-9, 4687-7, 4689-3, 4712-1, 4713-0, 4741-5, 4742-3, 4743-1, 4771-7, 4772-5, 4773-3, 4781-4, 4782-2, 4783-1, 4785-7, 4789-0, 5811-5, 5819-1, 5821-2, 5829-8, 5912-0, 5913-8, 5914-6, 8621-6 e 8712-3 Subclasses 3600-6/02, 4211-1/02, 4679-6/01, 4679-6/02, 4679-6/03, 46796/04, 4744-0/01, 4744-0/02, 4744-0/03, 4744-0/04, 4744-0/05, 4744-0/06, 4789-0/01, 4789-0/02, 4789-0/03, 4789-0/04, 4789-0/05, 4789-0/07, 47890/08, 4789-0/09, 4789-0/99, 8230-0/01, 8630-5/03, 8630-5/04, 8630-5/06, 8630-5/07 e 8630-5/99 Divisões 53, 61, 62, 63, 68, 69, 70, 71, 72, 73, 74, 75, 84, 90, 94, 95 e 96 Grupos 171, 291, 292, 293, 301, 305, 370, 411, 431, 559, 562, 602, 662, 663, 771, 861, 864, 872, 873 e 931 Classes 3042-3, 3812-2, 3822-0, 4222-7, 4223-5, 4292-8, 4299-5, 4391-6, 4774-1, 4784-9, 4912-4, 4923-0, 4924-8, 4929-9, 5229-0, 5239-7, 5812-3, 5813-1, 5822-1, 5823-9, 5911-1, 8622-4, 8711-5 e 9321-2 Subclasses 3600-6/01, 8230-0/02, 8630-5/01 e 8630-5/02 Seção D Grupo 551 Classes 4682-6 e 5611-2 Subclasses 4211-1/01, 4221-9/01, 4221-9/02, 4221-9/03, 4221-9/04, 42219/05, 4679-6/99, 4711-3/01 e 4744-0/99 e 4789-0/06 Grupo 412
-
-4,00 7,00
-
-4,00 7,00
-
-UFM a partir de 2017 4,00 7,00
-
-5,6
-
-6,8
-
-8,00
-
-7,00
-
-8,5
-
-10,00
-
-8,4
-
-10,2
-
-12,00
-
-9,8
-
-11,9
-
-14,00
-
-Classes 4291-0 Seção B Divisões 2, 12, 19, 50, 51, 65 e 92 Grupos 201, 202, 203, 204, 205, 503, 509, 521, 524, 525, 643, 644, 645, 647, 649 e 661 Classes 2092-4, 3041-5, 4911-6,4921-3, 4922-1, 4930-2, 4940-0, 4950-7, 5022-0, 5221-4, 5222-2, 5223-1, 5231-1, 5232-0, 6422-1, 6423-9, 6424-7 e 9329-8 Subclasse 4711-3/02 Grupos 641 e 646 Classe 6421-2
-
-10,5 15,4
-
-12,75 18,7
-
-15,00 22,00
-
-22,4
-
-27,2
-
-32,00
-
-Redação anterior: 674 TABELA II
-
-672 673
-
-Tabela II – Revogada pelas Leis Complementares nº 920/2021 (efeitos: 01/01/2022) e 922/2021 (efeitos: 01/01/2022). Tabela II – Redação dada pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016. 123
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
 
 Tabela para lançamento da Taxa de Fiscalização de Localização e Funcionamento (TFLF)
 
-I.
+|  | URM | UFM | UFIR/UFM |
+| --- | --- | --- | --- |
+| I. De estabelecimento com localização fixa − Estabelecimentos bancários; empresas de crédito, de financiamento ou investimento; empresas de seguros; sociedades distribuidoras de títulos e valores; sociedades corretoras regularmente autorizadas a funcionar; empresas de transporte, a de natureza não estritamente municipal, supermercados e empresas de florestamento ou de reflorestamento. − Profissionais liberais com curso superior e os legalmente equiparados. − Autônomos e profissionais de nível não universitário. − Demais atividades não incluídas nos itens anteriores. | 5,00 0,20 0,15 1,00 | 118,7810 4,7513 3,5635 23,7562 | 118 4 3 23 |
+| II. De ambulante em caráter permanente, por ano: − com veículo de tração manual; − com veículo de tração animal; − com veículo motorizado; − em tendas, estandes e similares, inclusive nas feiras, anexo ou não a veículo; − sem veículo. | 0,08 0,15 0,35 0,60 0,60 | 1,9000 3,5634 8,3146 14,2537 14,2537 | 1 3 8 14 14 |
+| III. De ambulante em caráter eventual ou transitório, por dia: − sem veículo; − com veículo de tração manual; − com veículo de tração animal; − com veículo de tração motor; − em tendas, estandes e similares. | 0,04 0,08 0,12 0,16 0,16 | 0,9202 0,9202 2,8507 3,8009 3,8009 | 2 3 3 |
+| IV. De diversões públicas exercidas em caráter permanente ou não, por vez ou local. | 0,20 | 4,7512 | 4 |
 
-URM
+Nota: URM (01/90 a 12/93), LC 202/89; UFM (01/94 a 12/95), LC 303/93; UFIR (01/96 a 12/00), D. 11.394/95; UFM (a partir de 01/2001), D. 13.022/00.
 
-UFM
+Redação anterior (LC 209/89): TABELA II TABELA PARA LANÇAMENTO DA TAXA DE FISCALIZAÇÃO DE LOCALIZAÇÃO E FUNCIONAMENTO
 
-UFIR/UFM
+| Ramo de atividade/Natureza do estabelecimento | Até 150 m² | Acima de 150m² a 250m² | Acima de 250m² a 500m² | Acima de 500 m²a 1500m² | Acima de 1500m² a 3000m² | Acima de 3000m² |
+| --- | --- | --- | --- | --- | --- | --- |
+| Bancos, Financeiras, de Seguros e Corretoras | 5,0 URM | 6,2 URM | 7,5 URM | 10,0 URM | 15,0 URM | 22,5 URM |
+| Indústria e Comércio | 3,0 URM | 3,7 URM | 4,5 URM | 6,0 URM | 9,0 URM | 12,5 URM |
+| Prestação de Serviços | 3,0 URM | 3,7 URM | 4,5 URM | 6,0 URM | 9,0 URM | 13,5 URM |
+| Pontos de Referência | 1,5 URM | 1,5 URM | 1,5 URM | 1,5 URM | 1,5 URM | 1,5 URM |
+| Autônomos com Curso Superior | 1,0 URM | 1,0 URM | 1,0 URM | 1,0 URM | 1,0 URM | 1,0 URM |
 
-− Estabelecimentos bancários; empresas de crédito, de financiamento ou investimento; empresas de seguros; sociedades distribuidoras de títulos e valores; sociedades corretoras regularmente autorizadas a funcionar; empresas de transporte, a de natureza não estritamente municipal, supermercados e empresas de florestamento ou de reflorestamento.
+674 Com a declaração de inconstitucionalidade do Art. 48, da LC 07/73, redação dada pelo Art. 1º, XX, da LC 209/89, o Município, através do Decreto nº 10.594, de 10.05.93, passou a cobrar a TFLF com a base de cálculo definida pelo Art. 47, da LC 07/73, redação dada pelo Art. 1º, XVII, da LC 27/76.
 
-5,00
+124
 
-118,7810
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
 
-118
+| Autônomos sem Curso Superior | 0,5 URM | 0,5 URM | 0,5 URM | 0,5 URM | 0,5 URM | 0,5 URM |
+| --- | --- | --- | --- | --- | --- | --- |
 
-− Profissionais liberais com curso superior e os legalmente equiparados.
+Tabela III (REVOGADO) 675
 
-0,20
+Redação anterior (LC 755/2014):
 
-4,7513
+Tabela III 676
 
-− Autônomos e profissionais de nível não universitário.
+Área Construída ou Terreno Ocupado por Estabelecimento com Localização Fixa ou de Eventos ou
 
-0,15
+Atividade Ambulante Temporários, para Lançamento da Taxa de Fiscalização de Localização e
 
-3,5635
+Funcionamento
 
-1,00
+| Área construída ou terreno ocupado pelo estabelecimento com localização fixa ou por diversões públicas ou de eventos temporários de que trata a autorização especial | Coeficiente |
+| --- | --- |
+| Até 100 m2 | 1,00 |
+| Acima de 100 até 200m2 | 1,40 |
+| Acima de 200 até 300m2 | 2,10 |
+| Acima de 300 até 400m2 | 2,80 |
+| Acima de 400 até 500m2 | 3,50 |
+| Acima de 500 até 10.000m2: |  |
+| pelos primeiros 500m2 | 4,20 |
+| a cada 100m2 ou fração diária, excedentes sobre os primeiros 500m2 | 0,30 |
+| Acima de 10.000m2 | 40,00 |
+| Autorização Especial para atividade ambulante eventual |  |
+| Sem veículo | 1,00 |
+| Com veículo de tração humana | 1,00 |
+| Com veículo de tração motorizada, tenda ou equipamento similar | 2,00 |
 
-23,7562
+Tabela IV 677
 
-23
+Lançamento da Taxa de Aprovação e Licença de Parcelamento do Solo, Edificações e Obras.
 
-0,08 0,15 0,35
+Redação anterior (LC 693/12):
 
-1,9000 3,5634 8,3146
+TABELA PARA LANÇAMENTO DA TAXA DE APROVAÇÃO E LICENÇA DE PARCELAMENTO DO SOLO, EDIFICAÇÕES E OBRAS (nos termos do art. 51). 678
 
-1 3 8
+| ATO ADMINISTRATIVO | VALOR EM UFMs |
+| --- | --- |
+| I - Declaração municipal informativa das condições do solo (DM): |  |
+| a) Terrenos com área de até 300m² | 50 |
+| b) Terrenos com mais de 300m² de área, até 1.000m² | 70 |
+| c) Terrenos com mais de 1.000m² de área, até 3.000m² | 90 |
+| d) Terrenos com mais de 3.000m² de área, até 22.500m² | 150 |
+| e) Terrenos com mais de 22.500 m² de área | 200 |
+| II – Aprovação e licenciamento para parcelamento do solo urbano: |  |
 
-0,60 0,60
-
-14,2537 14,2537
-
-14 14
-
-0,04 0,08 0,12 0,16 0,16
-
-0,9202 0,9202 2,8507 3,8009 3,8009
-
-2 3 3
-
-0,20
-
-4,7512
-
-De estabelecimento com localização fixa
-
-− Demais atividades não incluídas nos itens anteriores. II. De ambulante em caráter permanente, por ano: − com veículo de tração manual; − com veículo de tração animal; − com veículo motorizado; − em tendas, estandes e similares, inclusive nas feiras, anexo ou não a veículo; − sem veículo. III.
-
-De ambulante em caráter eventual ou transitório, por dia: − sem veículo; − com veículo de tração manual; − com veículo de tração animal; − com veículo de tração motor; − em tendas, estandes e similares.
-
-IV. De diversões públicas exercidas em caráter permanente ou não, por vez ou local.
-
-Nota: URM (01/90 a 12/93), LC 202/89; UFM (01/94 a 12/95), LC 303/93; UFIR (01/96 a 12/00), D. 11.394/95; UFM (a partir de 01/2001), D. 13.022/00. Redação anterior (LC 209/89): TABELA II TABELA PARA LANÇAMENTO DA TAXA DE FISCALIZAÇÃO DE LOCALIZAÇÃO E FUNCIONAMENTO
-
-674
-
-Ramo de atividade/Natureza do estabelecimento
-
-Acima de Acima de Acima de Acima de Acima de Até 150 m² 150m² a 250m² a 500 m²a 1500m² a 3000m² 250m² 500m² 1500m² 3000m²
-
-Bancos, Financeiras, de Seguros e Corretoras
-
-5,0 URM
-
-6,2 URM
-
-7,5 URM
-
-10,0 URM 15,0 URM 22,5 URM
-
-Indústria e Comércio
-
-3,0 URM
-
-3,7 URM
-
-4,5 URM
-
-6,0 URM
-
-9,0 URM 12,5 URM
-
-Prestação de Serviços
-
-3,0 URM
-
-3,7 URM
-
-4,5 URM
-
-6,0 URM
-
-9,0 URM 13,5 URM
-
-Pontos de Referência
-
-1,5 URM
-
-1,5 URM
-
-1,5 URM
-
-1,5 URM
-
-1,5 URM
-
-1,5 URM
-
-Autônomos com Curso Superior
-
-1,0 URM
-
-1,0 URM
-
-1,0 URM
-
-1,0 URM
-
-1,0 URM
-
-1,0 URM
-
-Com a declaração de inconstitucionalidade do Art. 48, da LC 07/73, redação dada pelo Art. 1º, XX, da LC 209/89, o Município, através do Decreto nº 10.594, de 10.05.93, passou a cobrar a TFLF com a base de cálculo definida pelo Art. 47, da LC 07/73, redação dada pelo Art. 1º, XVII, da LC 27/76. 124
-
-UNIDADE I
-
-Autônomos sem Curso Superior
-
-ASPECTOS GERAIS DO ISSQN
-
-0,5 URM
-
-0,5 URM
-
-0,5 URM
-
-Lei Complementar nº 7/73
-
-0,5 URM
-
-0,5 URM
-
-0,5 URM
-
-Tabela III (REVOGADO) 675 Redação anterior (LC 755/2014): Tabela III 676 Área Construída ou Terreno Ocupado por Estabelecimento com Localização Fixa ou de Eventos ou Atividade Ambulante Temporários, para Lançamento da Taxa de Fiscalização de Localização e Funcionamento Área construída ou terreno ocupado pelo estabelecimento com localização fixa ou por diversões públicas ou de eventos temporários de que trata a autorização especial 2 Até 100 m 2 Acima de 100 até 200m 2 Acima de 200 até 300m 2 Acima de 300 até 400m 2 Acima de 400 até 500m 2 Acima de 500 até 10.000m : 2 pelos primeiros 500m 2 a cada 100m ou fração diária, excedentes sobre os 2 primeiros 500m 2 Acima de 10.000m Autorização Especial para atividade ambulante eventual Sem veículo Com veículo de tração humana Com veículo de tração motorizada, tenda ou equipamento similar
-
-Coeficiente 1,00 1,40 2,10 2,80 3,50 4,20 0,30 40,00 1,00 1,00 2,00
-
-Tabela IV 677 Lançamento da Taxa de Aprovação e Licença de Parcelamento do Solo, Edificações e Obras. Redação anterior (LC 693/12): TABELA PARA LANÇAMENTO DA TAXA DE APROVAÇÃO E LICENÇA DE 678 PARCELAMENTO DO SOLO, EDIFICAÇÕES E OBRAS (nos termos do art. 51).
-
-ATO ADMINISTRATIVO
-
-VALOR EM UFMs
-
-I - Declaração municipal informativa das condições do solo (DM):
-
-a) Terrenos com área de até 300m²
-
-b) Terrenos com mais de 300m² de área, até 1.000m²
-
-c) Terrenos com mais de 1.000m² de área, até 3.000m²
-
-d) Terrenos com mais de 3.000m² de área, até 22.500m²
-
-e) Terrenos com mais de 22.500 m² de área
-
-50 70 90 150 200
-
-II – Aprovação e licenciamento para parcelamento do solo urbano: 675
-
-Tabela III – Revogada pelas Leis Complementares nº 920/2021 (efeitos: 01/01/2022) e nº 922/2021 (efeitos: 01/01/2022). Tabela III – Incluída pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016. 677 Tabela IV – Numeração da tabela e alteração de sua denominação realizada pela LC 755/14, divulgada no DOPA de 31-1214 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016. 678 Tabela alterada pela LC 693, de 08-05-12, publicada no DOPA em 11-05-12, p.1. 676
+675 Tabela III – Revogada pelas Leis Complementares nº 920/2021 (efeitos: 01/01/2022) e nº 922/2021 (efeitos: 01/01/2022). 676 Tabela III – Incluída pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016. 677 Tabela IV – Numeração da tabela e alteração de sua denominação realizada pela LC 755/14, divulgada no DOPA de 31-12- 14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016. 678 Tabela alterada pela LC 693, de 08-05-12, publicada no DOPA em 11-05-12, p.1.
 
 125
 
-UNIDADE I
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
 
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-a) Terrenos com área de até 300m²
-
-b) Terrenos com mais de 300m² de área, até 1.000m²
-
-c) Terrenos com mais de 1.000m² de área, até 3.000m²
-
-d) Terrenos com mais de 3.000m² de área, até 4.000m²
-
-e) Terrenos com mais de 4.000m² de área, até 5.000m²
-
-f) Terrenos com mais de 5.000m² de área, até 22.500m²
-
-g) Nos casos previstos do art. 152 da Lei Complementar nº 434, de 1999, e alterações posteriores.
-
-h) Revalidação de projeto de parcelamento (Em todos os casos, a área a ser considerada deverá ser a área da matrícula.) (*) NL = número de lotes resultantes do parcelamento.
-
-25 x NL* 35 x NL* 50 x NL* 50 x NL* 50 x NL* 50 x NL* 200 50
-
-III – Aprovação de condomínio por unidades autônomas de habitações unifamiliares:
-
-a) Terrenos com área de até 600m²
-
-b) Terrenos com mais de 600m² de área, até 1.500m²
-
-c) Terrenos com mais de 1.500m² de área, até 3.000m²
-
-d) Terrenos com mais de 3.000m², até 5.000m²
-
-e) Terrenos com mais de 5.000m², até 22.500m² 2
-
-f) Terrenos com mais de 22.500m de área (AOI – Área de Ocupação Intensiva) 2
-
-g) Terrenos com mais de 22.500m de área (AOR – Área de Ocupação Rarefeita)
-
-50 125 150 175 250 350 150
-
-IV – Aprovação de condomínio por unidades autônomas de habitações multifamiliares:
-
-a) Terrenos com área de até 600m²
-
-b) Terrenos com mais de 600m² de área, até 1.500m²
-
-c) Terrenos com mais de 1.500m² de área, até 3.000m²
-
-d) Terrenos com mais de 3.000m² de área, até 5.000m²
-
-e) Terrenos com mais de 5.000m² de área, até 22.500m² 2
-
-f) Terrenos com mais de 22.500m de área (AOI) 2
-
-g) Terrenos mais de 22.500m de área (AOR)
-
-50 125 150 175 250 350 150
-
-V - Aprovação e licenciamento de projeto de edificação:
-
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-i)
-
-j)
-
-Com área de até 100m² Com mais de 100m² de área, até 200m² 2 Com mais de 200 m² de área, até 300m 2 Com mais de 300 m² de área, até 400m 2 2 Com mais de 400 m de área, até 500m 2 2 Com mais de 500 m de área, até 600m 2 2 Com mais de 600 m de área, até 700m 2 2 Com mais de 700 m de área, até 800m 2 Com mais de 800 m de área Reconsideração de aprovação de projeto por arquivamento ou indeferimento
-
-k) Modificação de projeto 2
-
-(*) VF = 100 UFMs para cada 500m de área ou fração; MQM = metro quadrado modificado, a maior ou menor, conforme valor (em UFM) do metro quadrado deste item.
+| a) Terrenos com área de até 300m² | 25 x NL* |
+| --- | --- |
+| b) Terrenos com mais de 300m² de área, até 1.000m² | 35 x NL* |
+| c) Terrenos com mais de 1.000m² de área, até 3.000m² | 50 x NL* |
+| d) Terrenos com mais de 3.000m² de área, até 4.000m² | 50 x NL* |
+| e) Terrenos com mais de 4.000m² de área, até 5.000m² | 50 x NL* |
+| f) Terrenos com mais de 5.000m² de área, até 22.500m² | 50 x NL* |
+| g) Nos casos previstos do art. 152 da Lei Complementar nº 434, de 1999, e alterações posteriores. | 200 |
+| h) Revalidação de projeto de parcelamento | 50 |
+| (Em todos os casos, a área a ser considerada deverá ser a área da matrícula.) |  |
+| (*) NL = número de lotes resultantes do parcelamento. |  |
+| III – Aprovação de condomínio por unidades autônomas de habitações unifamiliares: |  |
+| a) Terrenos com área de até 600m² | 50 |
+| b) Terrenos com mais de 600m² de área, até 1.500m² | 125 |
+| c) Terrenos com mais de 1.500m² de área, até 3.000m² | 150 |
+| d) Terrenos com mais de 3.000m², até 5.000m² | 175 |
+| e) Terrenos com mais de 5.000m², até 22.500m² | 250 |
+| f) Terrenos com mais de 22.500m2 de área (AOI – Área de Ocupação Intensiva) | 350 |
+| g) Terrenos com mais de 22.500m2 de área (AOR – Área de Ocupação Rarefeita) | 150 |
+| IV – Aprovação de condomínio por unidades autônomas de habitações multifamiliares: |  |
+| a) Terrenos com área de até 600m² | 50 |
+| b) Terrenos com mais de 600m² de área, até 1.500m² | 125 |
+| c) Terrenos com mais de 1.500m² de área, até 3.000m² | 150 |
+| d) Terrenos com mais de 3.000m² de área, até 5.000m² | 175 |
+| e) Terrenos com mais de 5.000m² de área, até 22.500m² | 250 |
+| f) Terrenos com mais de 22.500m2 de área (AOI) | 350 |
+| g) Terrenos mais de 22.500m2 de área (AOR) | 150 |
+| V - Aprovação e licenciamento de projeto de edificação: |  |
+| a) Com área de até 100m² | 100 |
+| b) Com mais de 100m² de área, até 200m² | 250 |
+| c) Com mais de 200 m² de área, até 300m2 | 400 |
+| d) Com mais de 300 m² de área, até 400m2 | 550 |
+| e) Com mais de 400 m2 de área, até 500m2 | 600 |
+| f) Com mais de 500 m2 de área, até 600m2 | 650 |
+| g) Com mais de 600 m2 de área, até 700m2 | 700 |
+| h) Com mais de 700 m2 de área, até 800m2 | 750 |
+| i) Com mais de 800 m2 de área | 1.300+VF* |
+| j) Reconsideração de aprovação de projeto por arquivamento ou indeferimento | 30 |
+| k) Modificação de projeto | MQM* |
+| (*) VF = 100 UFMs para cada 500m2 de área ou fração; MQM = metro quadrado modificado, a maior ou menor, conforme valor (em UFM) do metro quadrado deste item. |  |
 
 126
 
-100 250 400 550 600 650 700 750 1.300+VF* 30 MQM*
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
 
-UNIDADE I
+| V-A 679 - Licenças e obras de simples natureza | 30 |
+| --- | --- |
+| VI 680 – Emissão de habite-se de edificação | 50 |
+| Redação anterior: |  |
+| VI - Vistoria de projeto de edificação: |  |
+| a) 681 Com área de até 100m² | 50 |
+| b) 682 Com mais de 100m2 de área, até 200m2 | 125 |
+| c) 683 Com mais de 200m2 de área, até 300m2 | 200 |
+| d) 684 Com mais de 300m2 de área, até 400m2 | 275 |
+| e) 685 Com mais de 400m2 de área, até 500m2 | 300 |
+| f) 686 Com mais de 500m2 de área, até 600m2 | 325 |
+| g) 687 Com mais de 600m2 de área, até 700m2 | 350 |
+| h) 688 Com mais de 700m2 de área, até 800m2 | 375 |
+| i) 689 Com mais de 800 m2 de área | 1.300+VF* |
+| (*) VF = 100 UFMs para cada 1.000m2 ou fração. |  |
+| VII 690 – Reconsideração de emissão de habite-se de edificação | 30 |
+| Redação anterior: |  |
+| VII – Revistoria de projeto de edificação: |  |
+| a) 691 Primeira revistoria de vistoria | isento |
+| b) 692 Segunda revistoria de vistoria | isento |
+| c) 693 Terceira revistoria de vistoria | 5% da TV* |
+| d) 694 Quarta revistoria de vistoria | 10% da TV* |
+| e) 695 Quinta revistoria de vistoria | 15% da TV* |
+| f) 696 Demais revistorias de vistoria | 25% da TV* |
+| (*) TV = valor da Taxa de Vistoria. |  |
+| VIII - Aprovação de projetos complementares: |  |
+| a) Projeto geométrico, por pista, medindo até 300m | 50 |
+| b) Projeto geométrico, por pista, medindo mais de 300m, até 3.000m | 75 |
+| c) Projeto geométrico, por pista, medindo mais de 3.000m | 100 |
+| d) Projeto de pavimentação, por pista, medindo até 300m | 50 |
+| e) Projeto de pavimentação, por pista, medindo mais de 300m, até 3.000m | 75 |
+| f) Projeto de pavimentação, por pista, medindo mais de 3.000m | 100 |
+| g) Projeto de iluminação pública, por pista, medindo até 300m | 50 |
+| h) Projeto de iluminação pública, por pista, medindo mais de 300m, até 3.000m | 75 |
 
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-V-A 679 - Licenças e obras de simples natureza
-
-30
-
-VI 680 – Emissão de habite-se de edificação
-
-50
-
-Redação anterior:
-
-VI - Vistoria de projeto de edificação:
-
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-i)
-
-681
-
-50 125 200 275 300 325 350 375 1.300+VF*
-
-Com área de até 100m² Com mais de 100m2 de área, até 200m2 683 Com mais de 200m2 de área, até 300m2 684 Com mais de 300m2 de área, até 400m2 685 Com mais de 400m2 de área, até 500m2 686 Com mais de 500m2 de área, até 600m2 687 Com mais de 600m2 de área, até 700m2 688 Com mais de 700m2 de área, até 800m2 689 Com mais de 800 m2 de área 682
-
-(*) VF = 100 UFMs para cada 1.000m ou fração. VII 690 – Reconsideração de emissão de habite-se de edificação
-
-30
-
-Redação anterior:
-
-VII – Revistoria de projeto de edificação:
-
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-691
-
-Primeira revistoria de vistoria Segunda revistoria de vistoria 693 Terceira revistoria de vistoria 694 Quarta revistoria de vistoria 695 Quinta revistoria de vistoria 696 Demais revistorias de vistoria
-
-isento isento 5% da TV* 10% da TV* 15% da TV* 25% da TV*
-
-692
-
-(*) TV = valor da Taxa de Vistoria.
-
-VIII - Aprovação de projetos complementares:
-
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-Projeto geométrico, por pista, medindo até 300m Projeto geométrico, por pista, medindo mais de 300m, até 3.000m Projeto geométrico, por pista, medindo mais de 3.000m Projeto de pavimentação, por pista, medindo até 300m Projeto de pavimentação, por pista, medindo mais de 300m, até 3.000m Projeto de pavimentação, por pista, medindo mais de 3.000m Projeto de iluminação pública, por pista, medindo até 300m Projeto de iluminação pública, por pista, medindo mais de 300m, até 3.000m
-
-679
-
-V-A – Incluído pela LC 975/23.
-
-VI – Redação dada pela LC 975/23. 681 VI, a – Revogado pela LC 975/23. 682 VI, b – Revogado pela LC 975/23. 683 VI, c – Revogado pela LC 975/23. 684 VI, d – Revogado pela LC 975/23. 685 VI, e – Revogado pela LC 975/23. 686 VI, f – Revogado pela LC 975/23. 687 VI, g – Revogado pela LC 975/23. 688 VI, h – Revogado pela LC 975/23. 689 VI, i – Revogado pela LC 975/23. 690
-
-VII – Redação dada pela LC 975/23. 691 VII, a – Revogado pela LC 975/23. 692 VII, b – Revogado pela LC 975/23. 693 VII, c – Revogado pela LC 975/23. 694 VII, d – Revogado pela LC 975/23. 695 VII, e – Revogado pela LC 975/23. 696 VII, f – Revogado pela LC 975/23. 680
+679 V-A – Incluído pela LC 975/23. 680 VI – Redação dada pela LC 975/23. 681 VI, a – Revogado pela LC 975/23. 682 VI, b – Revogado pela LC 975/23. 683 VI, c – Revogado pela LC 975/23. 684 VI, d – Revogado pela LC 975/23. 685 VI, e – Revogado pela LC 975/23. 686 VI, f – Revogado pela LC 975/23. 687 VI, g – Revogado pela LC 975/23. 688 VI, h – Revogado pela LC 975/23. 689 VI, i – Revogado pela LC 975/23. 690 VII – Redação dada pela LC 975/23. 691 VII, a – Revogado pela LC 975/23. 692 VII, b – Revogado pela LC 975/23. 693 VII, c – Revogado pela LC 975/23. 694 VII, d – Revogado pela LC 975/23. 695 VII, e – Revogado pela LC 975/23. 696 VII, f – Revogado pela LC 975/23.
 
 127
 
-50 75 100 50 75 100 50 75
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-i) Projeto de iluminação pública, por pista, medindo mais de 3.000m
-
-j) Projeto de arborização
-
-k) Projeto de praça
-
-l) Projeto de obra de arte, vão medindo até 10m
-
-m) Projeto de obra de arte, vão medindo mais de 10m, até 30m
-
-n) Projeto de obra de arte, vão medindo mais de 30m
-
-o) Comparecimento para reanálise
-
-100 150 150 250 500 750 isento
-
-IX - Fiscalização de execução de obras complementares:
-
-a) Fiscalização de pavimentação, por pista, medindo até 300m
-
-b) Fiscalização de pavimentação, por pista, medindo mais de 300m, até 3.000m
-
-c) Fiscalização de pavimentação, por pista, medindo mais de 3.000m, até 7.000m
-
-d) Fiscalização de pavimentação, por pista, medindo mais de 7.000m, até 10.000m
-
-e) Fiscalização de pavimentação, por pista, medindo mais de 10.000m
-
-f) Fiscalização de iluminação pública, por pista, medindo até 300m
-
-g) Fiscalização de iluminação pública, por pista, medindo mais de 300m, até 3.000m
-
-h) Fiscalização de iluminação pública, por pista, medindo mais de 3.000m, até 7.000m
-
-i) Fiscalização de iluminação pública, por pista, medindo mais de 7.000m, até 10.000m
-
-j) Fiscalização de iluminação pública, por pista, medindo mais de 10.000m
-
-k) Fiscalização de arborização
-
-l) Fiscalização de praça
-
-m) Fiscalização de obra de arte e outros
-
-150 250 500 750 1.000 150 250 500 750 1.000 250 250 1.000
-
-X – Aprovação de Estudo de Viabilidade Urbanística (EVU):
-
-a)
-
-b)
-
-Aprovação de estudo de viabilidade urbanística (sem tramitação em comissões) Aprovação de projeto urbanístico da Gerência de Regularização de Loteamentos (GRL)
-
-250 500
-
-XI – Análise, aprovação e licenciamento de parcelamento do solo e edificação pela Comissão de Análise e Aprovação de Demanda Habitacional Prioritária (Caadhap):
-
-a) Elaboração e emissão de diretrizes para áreas com até 5.000m² 2
-
-b) Elaboração e emissão de diretrizes para áreas com mais de 5.000m , até 10.000m² 2
-
-c) Elaboração e emissão de diretrizes para áreas com mais de 10.000m , até 22.500m² 2
-
-d) Elaboração e emissão de diretrizes para áreas com mais de 22.500m , até 40.000 m² 2
-
-e) Elaboração e emissão de diretrizes para áreas com mais de 40.000m , até 100.000m² 2
-
-f) Elaboração e emissão de diretrizes para áreas com mais de 100.000m , até 200.000m² 2
-
-g) Elaboração e emissão de diretrizes para áreas com mais de 200.000m , até 300.000m² 2
-
-h) Elaboração e emissão de diretrizes para áreas com mais de 300.000m
-
-i) Reconsideração de diretrizes
-
-j) Aprovação de EVU para áreas com até 5.000m² 2
-
-k) Aprovação de EVU para áreas com mais de 5.000m , até 10.000m² 128
-
-150 160 170 180 200 220 250 280 isento 300 320
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-l) Aprovação de EVU para áreas com mais de 10.000m , até 22.500m² 2
-
-m) Aprovação de EVU para áreas com mais de 22.500m , até 40.000m² 2
-
-n) Aprovação de EVU para áreas com mais de 40.000m , até 100.000m² 2
-
-o) Aprovação de EVU para áreas com mais de 100.000m , até 200.000m² 2
-
-p) Aprovação de EVU para áreas com mais de 200.000m , até 300.000m²
-
-q) Aprovação de EVU para áreas com mais de 300.000m²
-
-r) Reconsideração de EVU 2
-
-s) Aprovação de projeto urbanístico, 1ª fase, para áreas de 22.500m até 40.000m²
-
-t) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 2 40.000m , até 100.000m²
-
-u) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 2 100.000m , até 200.000m²
-
-v) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 2 200.000m , até 300.000m²
-
-w) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 300.000m²
-
-x) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 2 22.500m , até 40.000m²
-
-y) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 2 40.000m , até 100.000m²
-
-z) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 2 100.000m , até 200.000m² aa) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 2 200.000m , até 300.000m² bb) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 300.000m² cc) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 2 22.500m , até 40.000m² dd) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 2 40.000m , até 100.000m² ee) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 2 100.000m , até 200.000m² ff) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 2 200.000m , até 300.000m² gg) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 300.000m² hh) Licenciamento urbanístico para áreas de até 40.000m² 2 ii) Licenciamento urbanístico para áreas com mais de 40.000m , até 100.000m² 2 jj) Licenciamento urbanístico para áreas com mais de 100.000m , até 200.000m² 2 kk) Licenciamento urbanístico para áreas com mais de 200.000m , até 300.000m² ll) Licenciamento urbanístico para áreas com mais de 300.000m²
-
-340 360 400 440 500 560 isento 120 160 200 240 280 60 80 100 120 140 40 60 80 100 120 40 60 80 100 120
-
-Obs.: São isentos das taxas deste item os empreendimentos destinados a famílias com renda familiar de até 3 (três) salários mínimos; bem como é reduzida, em 50% (cinquenta por cento), a taxa em casos de empreendimentos destinados a famílias com renda familiar acima de 3 (três) salários mínimos, até 6 (seis) salários mínimos.
-
-XII – Análise e aprovação de EVU de parcelamento do solo e edificação pela Comissão de Análise Urbanística e Gerenciamento (Cauge):
-
-a) Elaboração e emissão de diretrizes para áreas com até 5.000m² 2
-
-b) Elaboração e emissão de diretrizes para áreas com mais de 5.000m , até 10.000m² 2
-
-c) Elaboração e emissão de diretrizes para áreas com mais de 10.000m , 129
-
-350 400 420
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-até 22.500m² 2
-
-d) Elaboração e emissão de diretrizes para áreas com mais de 22.500m , até 40.000m² 2
-
-e) Elaboração e emissão de diretrizes para áreas com mais de 40.000m , até 100.000m² 2
-
-f) Elaboração e emissão de diretrizes para áreas com mais de 100.000m , até 200.000m² 2
-
-g) Elaboração e emissão de diretrizes para áreas com mais de 200.000m , até 300.000m²
-
-h) Elaboração e emissão de diretrizes para áreas com mais de 300.000m²
-
-i) Reconsideração de diretrizes
-
-j) Aprovação de EVU para áreas com até 5.000m² 2
-
-k) Aprovação de EVU para áreas com mais de 5.000m , até 10.000m² 2
-
-l) Aprovação de EVU para áreas com mais de 10.000m , até 22.500m² 2
-
-m) Aprovação de EVU para áreas com mais de 22.500m , até 40.000m² 2
-
-n) Aprovação de EVU para áreas com mais de 40.000m , até 100.000m² 2
-
-o) Aprovação de EVU para áreas com mais de 100.000m , até 200.000m² 2
-
-p) Aprovação de EVU para áreas com mais de 200.000m , até 300.000m²
-
-q) Aprovação de EVU para áreas com mais de 300.000m²
-
-r) Reconsideração de EVU
-
-s) Emissão do protocolo de Termo de Referência (TR) para áreas com até 1.000.000m²
-
-t) Emissão do protocolo de TR para áreas com até 1.000.000m²
-
-u) Reconsideração do TR
-
-450 500 550 600 700 isento 750 800 850 900 1.000 1.100 1.250 1.350 isento 1.500 3.000 isento
-
-XIII – Análise e aprovação de EVU de parcelamento do solo pela Comissão de Análise e Aprovação de Parcelamento de Solo (CAAPS): 2
-
-a) Elaboração e emissão de diretrizes para áreas com até 5.000m 2
-
-b) Elaboração e emissão de diretrizes para áreas com mais de 5.000m , 2 até 10.000m 2
-
-c) Elaboração e emissão de diretrizes para áreas com mais de 10.000m , 2 até 22.500m 2
-
-d) Elaboração e emissão de diretrizes para áreas com mais de 22.500m , 2 até 40.000m 2
-
-e) Elaboração e emissão de diretrizes para áreas com mais de 40.000m , 2 até 100.000m 2
-
-f) Elaboração e emissão de diretrizes para áreas com mais de 100.000m , 2 até 200.000m 2
-
-g) Elaboração e emissão de diretrizes para áreas com mais de 200.000m , 2 até 300.000m 2
-
-h) Elaboração e emissão de diretrizes para áreas com mais de 300.000m
-
-i) Reconsideração de diretrizes 2
-
-j) Aprovação de EVU para áreas com até 5.000m 2 2
-
-k) Aprovação de EVU para áreas com mais de 5.000m , até 10.000m 2 2
-
-l) Aprovação de EVU para áreas com mais de 10.000m , até 22.500m 2 2
-
-m) Aprovação de EVU para áreas com mais de 22.500m , até 40.000m 2 2
-
-n) Aprovação de EVU para áreas com mais de 40.000m , até 100.000m 2 2
-
-o) Aprovação de EVU para áreas com mais de 100.000m , até 200.000m 2 2
-
-p) Aprovação de EVU para áreas com mais de 200.000m , até 300.000m 2
-
-q) Aprovação de EVU para áreas com mais de 300.000m
-
-r) Reconsideração de EVU
-
-s) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 2 2 22.500m , até 40.000m
-
-t) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 2 2 40.000m , até 100.000m
-
-u) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 2 2 100.000m , até 200.000m 130
-
-150 160 170 180 200 220 250 280 isento 300 320 340 360 400 440 500 540 isento 120 160 200
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-v) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 2 2 200.000m , até 300.000m
-
-w) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 2 300.000m
-
-x) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 2 2 22.500m , até 40.000m
-
-y) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 2 2 40.000m , até 100.000m
-
-z) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 2 2 100.000m , até 200.000m aa) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 2 2 200.000m , até 300.000m bb) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 2 300.000m cc) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 2 2 22.500m , até 40.000m dd) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 2 2 40.000m , até 100.000m ee) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 2 2 100.000m , até 200.000m ff) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 2 2 200.000m , até 300.000m gg) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 2 300.000m 2 hh) Licenciamento urbanístico para áreas com até 40.000m 2 ii) Licenciamento urbanístico para áreas com mais de 40.000m , até 2 100.000m 2 jj) Licenciamento urbanístico para áreas com mais de 100.000m , até 2 200.000m 2 kk) Licenciamento urbanístico para áreas com mais de 200.000m , até 2 300.000m 2 ll) Licenciamento urbanístico para áreas com mais de 300.000m
-
-240 280 60 80 100 120 140 40 60 80 100 120 40 60 80 100 120
-
-XIV – Estudo e autorização pela Comissão de Viabilidade de Edificações e Atividades (Cevea):
-
-a) Estudo e autorização por meio de emissão de parecer
-
-b) Reconsideração de parecer XV 697 – Estudo de Viabilidade e Licenciamento Transmissoras de Radiocomunicação (ETR):
-
-250 125 das
-
-Estações
-
-Redação anterior (LC 755/14):
-
-XV – Estudo e autorização pela Comissão de Análise Urbanística e Ambiental das Estações de Rádio Base (CAUAE):
-
-a)
-
-698
-
-Estudo de Viabilidade Urbanística (EVU) de edificações para Estações Rádio Base Redação anterior
-
-a)Estudo e autorização por meio de emissão de parecer
-
-b)
-
-699
-
-c)
-
-700
-
-Reconsideração de EVU de edificação
-
-Redação anterior:
-
-b)Reconsideração de parecer
-
-Licenciamento das Estações Transmissoras de Radiocomunicação
-
-697
-
-Tabela IV, inc. XV, caput – Alterado pelo art. 26 da LC 838/2018. Tabela IV, inc. XV, a – Alterado pelo art. 26 da LC 838/2018. 699 Tabela IV, inc. XV, b – Alterado pelo art. 26 da LC 838/2018. 700 Tabela IV, inc. XV, c – Incluído pelo art. 26 da LC 838/2018. 698
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| i) Projeto de iluminação pública, por pista, medindo mais de 3.000m | 100 |
+| --- | --- |
+| j) Projeto de arborização | 150 |
+| k) Projeto de praça | 150 |
+| l) Projeto de obra de arte, vão medindo até 10m | 250 |
+| m) Projeto de obra de arte, vão medindo mais de 10m, até 30m | 500 |
+| n) Projeto de obra de arte, vão medindo mais de 30m | 750 |
+| o) Comparecimento para reanálise | isento |
+| IX - Fiscalização de execução de obras complementares: |  |
+| a) Fiscalização de pavimentação, por pista, medindo até 300m | 150 |
+| b) Fiscalização de pavimentação, por pista, medindo mais de 300m, até 3.000m | 250 |
+| c) Fiscalização de pavimentação, por pista, medindo mais de 3.000m, até 7.000m | 500 |
+| d) Fiscalização de pavimentação, por pista, medindo mais de 7.000m, até 10.000m | 750 |
+| e) Fiscalização de pavimentação, por pista, medindo mais de 10.000m | 1.000 |
+| f) Fiscalização de iluminação pública, por pista, medindo até 300m | 150 |
+| g) Fiscalização de iluminação pública, por pista, medindo mais de 300m, até 3.000m | 250 |
+| h) Fiscalização de iluminação pública, por pista, medindo mais de 3.000m, até 7.000m | 500 |
+| i) Fiscalização de iluminação pública, por pista, medindo mais de 7.000m, até 10.000m | 750 |
+| j) Fiscalização de iluminação pública, por pista, medindo mais de 10.000m | 1.000 |
+| k) Fiscalização de arborização | 250 |
+| l) Fiscalização de praça | 250 |
+| m) Fiscalização de obra de arte e outros | 1.000 |
+| X – Aprovação de Estudo de Viabilidade Urbanística (EVU): |  |
+| a) Aprovação de estudo de viabilidade urbanística (sem tramitação em comissões) | 250 |
+| b) Aprovação de projeto urbanístico da Gerência de Regularização de Loteamentos (GRL) | 500 |
+| XI – Análise, aprovação e licenciamento de parcelamento do solo e edificação pela Comissão de Análise e Aprovação de Demanda Habitacional Prioritária (Caadhap): |  |
+| a) Elaboração e emissão de diretrizes para áreas com até 5.000m² | 150 |
+| b) Elaboração e emissão de diretrizes para áreas com mais de 5.000m2, até 10.000m² | 160 |
+| c) Elaboração e emissão de diretrizes para áreas com mais de 10.000m2, até 22.500m² | 170 |
+| d) Elaboração e emissão de diretrizes para áreas com mais de 22.500m2, até 40.000 m² | 180 |
+| e) Elaboração e emissão de diretrizes para áreas com mais de 40.000m2, até 100.000m² | 200 |
+| f) Elaboração e emissão de diretrizes para áreas com mais de 100.000m2, até 200.000m² | 220 |
+| g) Elaboração e emissão de diretrizes para áreas com mais de 200.000m2, até 300.000m² | 250 |
+| h) Elaboração e emissão de diretrizes para áreas com mais de 300.000m2 | 280 |
+| i) Reconsideração de diretrizes | isento |
+| j) Aprovação de EVU para áreas com até 5.000m² | 300 |
+| k) Aprovação de EVU para áreas com mais de 5.000m2, até 10.000m² | 320 |
+
+128
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| l) Aprovação de EVU para áreas com mais de 10.000m2, até 22.500m² | 340 |
+| --- | --- |
+| m) Aprovação de EVU para áreas com mais de 22.500m2, até 40.000m² | 360 |
+| n) Aprovação de EVU para áreas com mais de 40.000m2, até 100.000m² | 400 |
+| o) Aprovação de EVU para áreas com mais de 100.000m2, até 200.000m² | 440 |
+| p) Aprovação de EVU para áreas com mais de 200.000m2, até 300.000m² | 500 |
+| q) Aprovação de EVU para áreas com mais de 300.000m² | 560 |
+| r) Reconsideração de EVU | isento |
+| s) Aprovação de projeto urbanístico, 1ª fase, para áreas de 22.500m2 até 40.000m² | 120 |
+| t) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 40.000m2, até 100.000m² | 160 |
+| u) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 100.000m2, até 200.000m² | 200 |
+| v) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 200.000m2, até 300.000m² | 240 |
+| w) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 300.000m² | 280 |
+| x) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 22.500m2, até 40.000m² | 60 |
+| y) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 40.000m2, até 100.000m² | 80 |
+| z) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 100.000m2, até 200.000m² | 100 |
+| aa) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 200.000m2, até 300.000m² | 120 |
+| bb) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 300.000m² | 140 |
+| cc) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 22.500m2, até 40.000m² | 40 |
+| dd) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 40.000m2, até 100.000m² | 60 |
+| ee) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 100.000m2, até 200.000m² | 80 |
+| ff) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 200.000m2, até 300.000m² | 100 |
+| gg) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 300.000m² | 120 |
+| hh) Licenciamento urbanístico para áreas de até 40.000m² | 40 |
+| ii) Licenciamento urbanístico para áreas com mais de 40.000m2, até 100.000m² | 60 |
+| jj) Licenciamento urbanístico para áreas com mais de 100.000m2, até 200.000m² | 80 |
+| kk) Licenciamento urbanístico para áreas com mais de 200.000m2, até 300.000m² | 100 |
+| ll) Licenciamento urbanístico para áreas com mais de 300.000m² | 120 |
+| Obs.: São isentos das taxas deste item os empreendimentos destinados a famílias com renda familiar de até 3 (três) salários mínimos; bem como é reduzida, em 50% (cinquenta por cento), a taxa em casos de empreendimentos destinados a famílias com renda familiar acima de 3 (três) salários mínimos, até 6 (seis) salários mínimos. |  |
+| XII – Análise e aprovação de EVU de parcelamento do solo e edificação pela Comissão de Análise Urbanística e Gerenciamento (Cauge): |  |
+| a) Elaboração e emissão de diretrizes para áreas com até 5.000m² | 350 |
+| b) Elaboração e emissão de diretrizes para áreas com mais de 5.000m2, até 10.000m² | 400 |
+| c) Elaboração e emissão de diretrizes para áreas com mais de 10.000m2, | 420 |
+
+129
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| até 22.500m² |  |
+| --- | --- |
+| d) Elaboração e emissão de diretrizes para áreas com mais de 22.500m2, até 40.000m² | 450 |
+| e) Elaboração e emissão de diretrizes para áreas com mais de 40.000m2, até 100.000m² | 500 |
+| f) Elaboração e emissão de diretrizes para áreas com mais de 100.000m2, até 200.000m² | 550 |
+| g) Elaboração e emissão de diretrizes para áreas com mais de 200.000m2, até 300.000m² | 600 |
+| h) Elaboração e emissão de diretrizes para áreas com mais de 300.000m² | 700 |
+| i) Reconsideração de diretrizes | isento |
+| j) Aprovação de EVU para áreas com até 5.000m² | 750 |
+| k) Aprovação de EVU para áreas com mais de 5.000m2, até 10.000m² | 800 |
+| l) Aprovação de EVU para áreas com mais de 10.000m2, até 22.500m² | 850 |
+| m) Aprovação de EVU para áreas com mais de 22.500m2, até 40.000m² | 900 |
+| n) Aprovação de EVU para áreas com mais de 40.000m2, até 100.000m² | 1.000 |
+| o) Aprovação de EVU para áreas com mais de 100.000m2, até 200.000m² | 1.100 |
+| p) Aprovação de EVU para áreas com mais de 200.000m2, até 300.000m² | 1.250 |
+| q) Aprovação de EVU para áreas com mais de 300.000m² | 1.350 |
+| r) Reconsideração de EVU | isento |
+| s) Emissão do protocolo de Termo de Referência (TR) para áreas com até 1.000.000m² | 1.500 |
+| t) Emissão do protocolo de TR para áreas com até 1.000.000m² | 3.000 |
+| u) Reconsideração do TR | isento |
+| XIII – Análise e aprovação de EVU de parcelamento do solo pela Comissão de Análise e Aprovação de Parcelamento de Solo (CAAPS): |  |
+| a) Elaboração e emissão de diretrizes para áreas com até 5.000m2 | 150 |
+| b) Elaboração e emissão de diretrizes para áreas com mais de 5.000m2, até 10.000m2 | 160 |
+| c) Elaboração e emissão de diretrizes para áreas com mais de 10.000m2, até 22.500m2 | 170 |
+| d) Elaboração e emissão de diretrizes para áreas com mais de 22.500m2, até 40.000m2 | 180 |
+| e) Elaboração e emissão de diretrizes para áreas com mais de 40.000m2, até 100.000m2 | 200 |
+| f) Elaboração e emissão de diretrizes para áreas com mais de 100.000m2, até 200.000m2 | 220 |
+| g) Elaboração e emissão de diretrizes para áreas com mais de 200.000m2, até 300.000m2 | 250 |
+| h) Elaboração e emissão de diretrizes para áreas com mais de 300.000m2 | 280 |
+| i) Reconsideração de diretrizes | isento |
+| j) Aprovação de EVU para áreas com até 5.000m2 | 300 |
+| k) Aprovação de EVU para áreas com mais de 5.000m2, até 10.000m2 | 320 |
+| l) Aprovação de EVU para áreas com mais de 10.000m2, até 22.500m2 | 340 |
+| m) Aprovação de EVU para áreas com mais de 22.500m2, até 40.000m2 | 360 |
+| n) Aprovação de EVU para áreas com mais de 40.000m2, até 100.000m2 | 400 |
+| o) Aprovação de EVU para áreas com mais de 100.000m2, até 200.000m2 | 440 |
+| p) Aprovação de EVU para áreas com mais de 200.000m2, até 300.000m2 | 500 |
+| q) Aprovação de EVU para áreas com mais de 300.000m2 | 540 |
+| r) Reconsideração de EVU | isento |
+| s) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 22.500m2, até 40.000m2 | 120 |
+| t) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 40.000m2, até 100.000m2 | 160 |
+| u) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 100.000m2, até 200.000m2 | 200 |
+
+130
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| v) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 200.000m2, até 300.000m2 | 240 |
+| --- | --- |
+| w) Aprovação de projeto urbanístico, 1ª fase, para áreas com mais de 300.000m2 | 280 |
+| x) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 22.500m2, até 40.000m2 | 60 |
+| y) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 40.000m2, até 100.000m2 | 80 |
+| z) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 100.000m2, até 200.000m2 | 100 |
+| aa) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 200.000m2, até 300.000m2 | 120 |
+| bb) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 300.000m2 | 140 |
+| cc) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 22.500m2, até 40.000m2 | 40 |
+| dd) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 40.000m2, até 100.000m2 | 60 |
+| ee) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 100.000m2, até 200.000m2 | 80 |
+| ff) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 200.000m2, até 300.000m2 | 100 |
+| gg) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 300.000m2 | 120 |
+| hh) Licenciamento urbanístico para áreas com até 40.000m2 | 40 |
+| ii) Licenciamento urbanístico para áreas com mais de 40.000m2, até 100.000m2 | 60 |
+| jj) Licenciamento urbanístico para áreas com mais de 100.000m2, até 200.000m2 | 80 |
+| kk) Licenciamento urbanístico para áreas com mais de 200.000m2, até 300.000m2 | 100 |
+| ll) Licenciamento urbanístico para áreas com mais de 300.000m2 | 120 |
+| XIV – Estudo e autorização pela Comissão de Viabilidade de Edificações e Atividades (Cevea): |  |
+| a) Estudo e autorização por meio de emissão de parecer | 250 |
+| b) Reconsideração de parecer | 125 |
+| XV 697 – Estudo de Viabilidade e Licenciamento das Estações Transmissoras de Radiocomunicação (ETR): Redação anterior (LC 755/14): XV – Estudo e autorização pela Comissão de Análise Urbanística e Ambiental das Estações de Rádio Base (CAUAE): |  |
+| a) 698 Estudo de Viabilidade Urbanística (EVU) de edificações para Estações Rádio Base Redação anterior a)Estudo e autorização por meio de emissão de parecer | 2.500 |
+| b) 699 Reconsideração de EVU de edificação Redação anterior: b)Reconsideração de parecer | 500 |
+| c) 700 Licenciamento das Estações Transmissoras de Radiocomunicação | 800 |
+
+697 Tabela IV, inc. XV, caput – Alterado pelo art. 26 da LC 838/2018. 698 Tabela IV, inc. XV, a – Alterado pelo art. 26 da LC 838/2018. 699 Tabela IV, inc. XV, b – Alterado pelo art. 26 da LC 838/2018. 700 Tabela IV, inc. XV, c – Incluído pelo art. 26 da LC 838/2018.
 
 131
 
-2.500
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
 
-500 800
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-XVI – Estudo e autorização pela Comissão Consultiva do Código de Edificações (CCCE):
-
-a) Estudo e autorização por meio de emissão de parecer
-
-b) Reconsideração de parecer
-
-isento isento
-
-XVII – Estudo e autorização pela Comissão Consultiva para Proteção contra Incêndio (CCPI):
-
-a) Estudo e autorização por meio de emissão de parecer
-
-b) Reconsideração de parecer
-
-isento isento
-
-(Todas as taxas desta Tabela III serão cobradas no requerimento e pelo exercício do Poder de Polícia, independentemente de deferimento ou aprovação.)
+| XVI – Estudo e autorização pela Comissão Consultiva do Código de Edificações (CCCE): |  |
+| --- | --- |
+| a) Estudo e autorização por meio de emissão de parecer | isento |
+| b) Reconsideração de parecer | isento |
+| XVII – Estudo e autorização pela Comissão Consultiva para Proteção contra Incêndio (CCPI): |  |
+| a) Estudo e autorização por meio de emissão de parecer | isento |
+| b) Reconsideração de parecer | isento |
+| (Todas as taxas desta Tabela III serão cobradas no requerimento e pelo exercício do Poder de Polícia, independentemente de deferimento ou aprovação.) |  |
 
 Redação anterior (LC 685/11):
 
 TABELA PARA LANÇAMENTO DA TAXA DE APROVAÇÃO E LICENÇA DE PARCELAMENTO DO SOLO, EDIFICAÇÕES E OBRAS
 
-ATO ADMINISTRATIVO
+| ATO ADMINISTRATIVO | VALOR EM UFMs |
+| --- | --- |
+| I – Declaração municipal informativa das condições do solo (DM) a) Terrenos com área de até 300m² 50 b) Terrenos com área acima de 300m², até 1.000m² 70 c) Terrenos com área acima de 1000m², até 3.000m² 90 d) Terrenos com área acima 3.000m², até 22.500m² 150 e) Terrenos com área acima de 22.500 m² 200 |  |
+| II – Aprovação e licenciamento para parcelamento do solo urbano a) Terrenos com área de até 300m² 50 x NL* b) Terrenos com área acima de 300m², até 1.000m² 75 x NL* c) Terrenos com área acima de 1.000m², até 22.500m² 100 x NL* d) Nos casos previstos no art. 152 da Lei Complementar nº 434, de 1999, e alterações posteriores 450 e) Revalidação de projeto de parcelamento 50 (Em todos os casos, a área a ser considerada deverá ser a área da matrícula.) (*) Obs.: NL = número de lotes resultantes do parcelamento. |  |
+| III – Aprovação de condomínio por unidades autônomas de habitações unifamiliares a) Terrenos com área de até 600m² 100 b) Terrenos com área acima de 600m², até 1.500m² 250 c) Terrenos com área acima de 1.500m², até 3.000m² 300 d) Terrenos com área acima de 3.000m², até 5.000m² 350 e) Terrenos com área acima de 5.000m², até 22.500m² 500 f) Terrenos com área acima de 22.500m² (AOI – Área de Ocupação Intensiva) 700 |  |
 
-VALOR EM UFMs
-
-I – Declaração municipal informativa das condições do solo (DM)
-
-a) Terrenos com área de até 300m²
-
-50
-
-b) Terrenos com área acima de 300m², até 1.000m²
-
-70
-
-c) Terrenos com área acima de 1000m², até 3.000m²
-
-90
-
-d) Terrenos com área acima 3.000m², até 22.500m²
-
-150
-
-e) Terrenos com área acima de 22.500 m²
-
-200
-
-II – Aprovação e licenciamento para parcelamento do solo urbano
-
-a) Terrenos com área de até 300m²
-
-50 x NL*
-
-b) Terrenos com área acima de 300m², até 1.000m²
-
-75 x NL*
-
-c) Terrenos com área acima de 1.000m², até 22.500m²
-
-100 x NL*
-
-d) Nos casos previstos no art. 152 da Lei Complementar nº 434, de 1999, e alterações posteriores
-
-450
-
-e) Revalidação de projeto de parcelamento
-
-50
-
-(Em todos os casos, a área a ser considerada deverá ser a área da matrícula.) (*) Obs.: NL = número de lotes resultantes do parcelamento.
-
-III – Aprovação de condomínio por unidades autônomas de habitações unifamiliares
-
-a) Terrenos com área de até 600m²
-
-100
-
-b) Terrenos com área acima de 600m², até 1.500m²
-
-250
-
-c) Terrenos com área acima de 1.500m², até 3.000m²
-
-300
-
-d) Terrenos com área acima de 3.000m², até 5.000m²
-
-350
-
-e) Terrenos com área acima de 5.000m², até 22.500m²
-
-500
-
-f)
-
-700
-
-Terrenos com área acima de 22.500m² (AOI – Área de Ocupação Intensiva) 132
+132
 
 UNIDADE I
 
@@ -7481,2721 +6983,562 @@ b) Reconsideração de parecer
 
 138
 
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Tabela V 701 (REVOGADA) Tabela V 702 Atividades que Determinam o Sujeito Passivo, o Porte e o Grau de Poluição da Taxa de Licenciamento Ambiental ATIVIDADES
-
-PORTE
-
-MINERAÇÃO E CORRELATOS (ha) Pesquisa mineral de qualquer natureza
-
-mínimo
-
-pequeno
-
-médio
-
-grande
-
-excepcional
-
-<=250
-
->500 e <=2000 >5 e <=10
-
->2000 e <=5000 >10 e <=30
-
->5000
-
-médio
-
->30
-
-médio
-
->100 e <=500 >500 e <= 800 >100 e <=500 >100 e <=500 >100 e <=500
-
->500
-
-alto
-
->800
-
-médio
-
->500
-
-médio
-
->500
-
-baixo
-
->500
-
-médio
-
->500 e <= 800
-
->800
-
-baixo
-
->100 e <=500 >500 e <= 800 >100 e <=500 >100 e <=500 >100 e <=500
-
->500
-
-alto
-
->800
-
-alto
-
->500
-
-alto
-
->500
-
-baixo
-
->500
-
-médio
-
-Recuperação de área minerada (sem extração) A - Extração a céu aberto sem beneficiamento Areia ou cascalho em recurso hídrico
-
-<=1
-
->250 e <=500 >1 e <=5
-
-<=10
-
->10 e <=30 >30 e <=100
-
-Rocha ornamental
-
-<=100
-
-Rocha para brita
-
-<=10
-
->100 e >300 e <=300 <=500 >10 e <=30 >30 e <=100
-
-Pedra de talhe para uso imediato na construção civil
-
-<=10
-
->10 e <=30 >30 e <=100
-
-Areia/saibro/argila fora de recurso hídrico
-
-<=10
-
->10 e <=30 >30 e <=100
-
-B - Lavras subterrâneas sem beneficiamento Água mineral
-
-<=100
-
-C - Extração a céu aberto com beneficiamento Areia ou cascalho dentro de recurso hídrico
-
-<=10
-
->10 e <=30 >30 e <=100
-
-Rocha ornamental
-
-<=100
-
-Rocha para brita
-
-<=10
-
->100 e >300 e <=300 <=500 >10 e <=30 >30 e <=100
-
-Pedra de talhe para uso imediato na construção civil
-
-<=10
-
->10 e <=30 >30 e <=100
-
-Areia/saibro/argila fora de recurso hídrico
-
-<=10
-
->10 e <=30 >30 e <=100
-
-701 702
-
-Grau de poluição
-
->100 e <=300
-
->300 e <=500
-
-Tabela V – Revogada pela LC 975/23. Tabela V – Incluída pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016. 139
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Minério metálico
-
-<=100
-
->100 e <=300
-
->300 e <=500
-
->500 e <= 800
-
->800
-
-alto
-
-D - Lavras subterrâneas com beneficiamento Água mineral
-
-<=100
-
->100 e <=300
-
->300 e <=500
-
->500 e <= 800
-
->800
-
-médio
-
-INDÚSTRIAS (m ) INDÚSTRIA DE MINERAIS NÃO METÁLICOS E CORRELATOS Beneficiamento de pedras com tingimento
-
-<=250
-
->50000
-
-médio
-
-Fabricação de cal virgem/hidratada ou extinta
-
-<=250
-
->50000
-
-médio
-
-Fabricação de telhas/tijolos/outros artigos de barro cozido
-
-<=250
-
->50000
-
-médio
-
-Fabricação de material cerâmico
-
-<=250
-
->50000
-
-médio
-
-Fabricação de cimento/argamassa
-
-<=250
-
->50000
-
-alto
-
-Fabricação de peças/ornatos/estrutura de cimento/gesso/amianto
-
-<=250
-
->50000
-
-médio
-
-Fabricação e elaboração de vidro e cristal
-
-<=250
-
->50000
-
-alto
-
-Fabricação e elaboração de produtos diversos
-
-<=250
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
-alto
-
-<=250
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->50000
-
-Beneficiamento de pedras sem tingimento
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->50000
-
-médio
-
-INDÚSTRIA METALÚRGICA Siderurgia/elaboração de produtos siderúrgicos com redução de minérios
-
-<=250
-
->50000
-
-alto
-
-Produtos fundidos ferro/aço com ou sem galvanoplastia
-
-<=250
-
->50000
-
-alto
-
-Metalurgia de metais preciosos
-
-<=250
-
->50000
-
-alto
-
-Relaminação, inclusive ligas
-
-<=250
-
->50000
-
-médio
-
-Produção de soldas e ânodos
-
-<=250
-
->50000
-
-médio
-
-Metalurgia do pó, inclusive peças moldadas
-
-<=250
-
->50000
-
-médio
-
-Recuperação de embalagens metálicas
-
-<=250
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
-alto
-
-<=250
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->50000
-
-Produção de ferro/aço e ligas sem redução, com fusão
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->50000
-
-médio
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+Tabela V 701 (REVOGADA)
+
+Tabela V 702
+
+Atividades que Determinam o Sujeito Passivo, o Porte e o Grau de Poluição da Taxa de Licenciamento Ambiental
+
+| ATIVIDADES | PORTE |  |  |  |  | Grau de poluição |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | mínimo | pequeno | médio | grande | excepcional |  |
+| MINERAÇÃO E CORRELATOS (ha) |  |  |  |  |  |  |
+| Pesquisa mineral de qualquer natureza | &lt;=250 | &gt;250 e &lt;=500 | &gt;500 e &lt;=2000 | &gt;2000 e &lt;=5000 | &gt;5000 | médio |
+| Recuperação de área minerada (sem extração) | &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=30 | &gt;30 | médio |
+| A - Extração a céu aberto sem beneficiamento |  |  |  |  |  |  |
+| Areia ou cascalho em recurso hídrico | &lt;=10 | &gt;10 e &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 | alto |
+| Rocha ornamental | &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=500 | &gt;500 e &lt;= 800 | &gt;800 | médio |
+| Rocha para brita | &lt;=10 | &gt;10 e &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 | médio |
+| Pedra de talhe para uso imediato na construção civil | &lt;=10 | &gt;10 e &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 | baixo |
+| Areia/saibro/argila fora de recurso hídrico | &lt;=10 | &gt;10 e &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 | médio |
+| B - Lavras subterrâneas sem beneficiamento |  |  |  |  |  |  |
+| Água mineral | &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=500 | &gt;500 e &lt;= 800 | &gt;800 | baixo |
+| C - Extração a céu aberto com beneficiamento |  |  |  |  |  |  |
+| Areia ou cascalho dentro de recurso hídrico | &lt;=10 | &gt;10 e &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 | alto |
+| Rocha ornamental | &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=500 | &gt;500 e &lt;= 800 | &gt;800 | alto |
+| Rocha para brita | &lt;=10 | &gt;10 e &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 | alto |
+| Pedra de talhe para uso imediato na construção civil | &lt;=10 | &gt;10 e &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 | baixo |
+| Areia/saibro/argila fora de recurso hídrico | &lt;=10 | &gt;10 e &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 | médio |
+
+701 Tabela V – Revogada pela LC 975/23. 702 Tabela V – Incluída pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016.
+
+139
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| Minério metálico | &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=500 | &gt;500 e &lt;= 800 | &gt;800 | alto |
+| --- | --- | --- | --- | --- | --- | --- |
+| D - Lavras subterrâneas com beneficiamento |  |  |  |  |  |  |
+| Água mineral | &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=500 | &gt;500 e &lt;= 800 | &gt;800 | médio |
+| INDÚSTRIAS (m2) |  |  |  |  |  |  |
+| INDÚSTRIA DE MINERAIS NÃO METÁLICOS E CORRELATOS |  |  |  |  |  |  |
+| Beneficiamento de pedras com tingimento | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Beneficiamento de pedras sem tingimento | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de cal virgem/hidratada ou extinta | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de telhas/tijolos/outros artigos de barro cozido | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de material cerâmico | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de cimento/argamassa | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de peças/ornatos/estrutura de cimento/gesso/amianto | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação e elaboração de vidro e cristal | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação e elaboração de produtos diversos | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA METALÚRGICA |  |  |  |  |  |  |
+| Siderurgia/elaboração de produtos siderúrgicos com redução de minérios | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Produção de ferro/aço e ligas sem redução, com fusão | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Produtos fundidos ferro/aço com ou sem galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Metalurgia de metais preciosos | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Relaminação, inclusive ligas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Produção de soldas e ânodos | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Metalurgia do pó, inclusive peças moldadas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Recuperação de embalagens metálicas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
 
 140
 
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Fabricação de artigos diversos de metal com galvanoplastia, fundição ou pintura
-
-<=250
-
-Fabricação de artigos diversos de metal sem galvanoplastia, sem fundição e sem pintura
-
-<=250
-
-Têmpera e cementação de aço, recozimento de arames
-
-<=250
-
-INDÚSTRIA MECÂNICA E CORRELATOS Fabricação de máquina/aparelho/peça/acessório com galvanoplastia ou fundição
-
-<=250
-
-Fabricação de máquina/aparelho/peça/acessório sem galvanoplastia e sem fundição
-
-<=250
-
-INDÚSTRIA DE MATERIAL ELÉTRICO, ELETRÔNICO, COMUNICAÇÕES E CORRELATOS Montagem de material elétrico/eletrônico e equipamento para comunicação/informática
-
-<=250
-
-Fabricação de material elétrico/eletrônico e equipamento para comunicação/informática com galvanoplastia Fabricação de material elétrico/eletrônico e equipamento para comunicação/informática sem galvanoplastia Fabricação de pilhas/baterias/acumuladores
-
-<=250
-
-Fabricação de aparelhos elétricos e eletrodomésticos com galvanoplastia
-
-<=250
-
-Fabricação de aparelhos elétricos e eletrodomésticos sem galvanoplastia
-
-<=250
-
-INDÚSTRIA AUTOMOTIVA E CORRELATOS Fabricação de máquinas, aparelhos e equipamentos diversos, inclusive peças e acessórios
-
-<=250
-
-Construção e reparação de embarcações, inclusive peças e acessórios
-
-<=250
-
-Fabricação de cronômetros e relógios, elétricos ou não, inclusive fabricação de peças
-
-<=250
-
-Fabricação de veículos automotores, peças e acessórios
-
-<=250
-
-Fabricação de carrocerias para veículos automotores, exceto chassis
-
-<=250
-
-Fabricação e montagem de veículos ferroviários
-
-<=250
-
-Fabricação e montagem de veículos rodoviários
-
-<=250
-
-Fabricação, montagem e reparação de aeronaves
-
-<=250
-
-Fabricação, montagem e reparação de outros veículos não especificados
-
-<=250 141
-
-<=250 <=250
-
->250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000
-
->50000
-
-alto
-
->50000
-
-médio
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-médio
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-alto
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-INDÚSTRIA DE MADEIRA E CORRELATOS Preservação de madeira
-
-<=250
-
-Fabricação de artigos de cortiça
-
-<=250
-
-Fabricação de artigos diversos de madeira
-
-<=250
-
-Fabricação de artefatos de bambu/junco/palha trançada (exceto móveis)
-
-<=250
-
-Serraria e desdobramento da madeira
-
-<=250
-
-Fabricação de estruturas de madeira
-
-<=250
-
-Fabricação de placas/chapas de madeira aglomerada/prensada/compensada
-
-<=250
-
-INDÚSTRIA DE MÓVEIS E CORRELATOS Fabricação de móveis de madeira/vime/junco
-
-<=250
-
-Montagem de móveis sem galvanoplastia e sem pintura
-
-<=250
-
-Fabricação de móveis moldados de material plástico
-
-<=250
-
-Fabricação de móveis/artigos mobiliários com galvanoplastia ou com pintura
-
-<=250
-
-Fabricação de móveis/artigos mobiliários sem galvanoplastia e sem pintura
-
-<=250
-
-INDÚSTRIA DE PAPEL, CELULOSE E CORRELATOS Fabricação de celulose
-
-<=250
-
-Fabricação de pasta mecânica
-
-<=250
-
-Fabricação de papel
-
-<=250
-
-Fabricação de papelão/cartolina/cartão
-
-<=250
-
-Fabricação de papelão/cartolina/cartão revestido, não associado à produção
-
-<=250
-
-Artigos diversos, fibra prensada ou isolante
-
-<=250
-
-INDÚSTRIA DE BORRACHA E CORRELATOS Beneficiamento de borracha natural
-
-<=250 142
-
-<=1000
-
-<=5000
-
-<=50000
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-médio
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-médio
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-médio
-
->50000
-
-baixo
-
->50000
-
-baixo
-
->50000
-
-alto
-
->50000
-
-médio
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-médio
-
->250 e
-
->1000 e
-
->5000 e
-
->50000
-
-médio
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Fabricação de pneumático/câmara de ar
-
-<=250
-
-Recondicionamento de pneumáticos
-
-<=250
-
-Fabricação de laminados e fios de borracha
-
-<=250
-
-Fabricação de espuma borracha/artefatos, inclusive látex
-
-<=250
-
-Fabricação de artefatos de borracha, peças e acessórios para veículos, máquinas e aparelhos, correias, canos, tubos, artigos para uso doméstico, galochas e botas, exceto vestuário INDÚSTRIA DE COUROS, PELES E CORRELATOS Secagem e salga de couros e peles (somente zona rural)
-
-<=250
-
-Curtimento e outras preparações de couros e peles
-
-<=250
-
-Fabricação de cola animal
-
-<=250
-
-Acabamentos de couros
-
-<=250
-
-Fabricação de artigos selaria e correaria
-
-<=250
-
-Fabricação de malas/valises/outros artigos para viagem
-
-<=250
-
-Fabricação de outros artigos de couro/pele (exceto calçado/vestuário)
-
-<=250
-
-INDÚSTRIA QUÍMICA E CORRELATOS Produção de substâncias químicas
-
-<=250
-
-Fabricação de produtos químicos (inclusive fracionamento)
-
-<=250
-
-Fabricação de produto derivado petróleo/rocha/madeira
-
-<=250
-
-Fabricação de combustíveis não derivados do petróleo
-
-<=250
-
-Destilação da madeira (produção de óleo/gordura/cera vegetal/animal/essencial)
-
-<=250
-
-Fabricação de resina/fibra/fio artificial/sintético e látex sintético
-
-<=250
-
-Fabricação de pólvora/explosivo/detonante/fósforo/munição/artigo pirotécnico
-
-<=250
-
-Recuperação/refino de óleos minerais/vegetais/animais
-
-<=250 143
-
-<=250
-
-<=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
-<=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
-<=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-baixo
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-médio
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-<=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
-<=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
-<=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
-<=250
-
->250 e <=1000
-
->1000 e <=5000
-
-INDÚSTRIA DE PERFUMARIA, SABÕES, VELAS E CORRELATOS Fabricação de produtos de perfumaria
-
-<=250
-
-Fabricação de detergentes/sabões
-
-<=250
-
-Fabricação de sebo industrial
-
-<=250
-
-Fabricação de velas
-
-<=250
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
-INDÚSTRIA DE PRODUTOS DE MATERIAL PLÁSTICO E CORRELATOS Fabricação de artigos de material plástico sem galvanoplastia e sem lavagem de matéria-prima
-
-<=250
-
-Fabricação de artigos de material plástico com galvanoplastia
-
-<=250
-
-Recuperação e fabricação de artigos de material plástico com lavagem de matéria-prima
-
-<=250
-
->250 e <=1000 >250 e <=1000 >250 e <=1000
-
-Destilaria/recuperação de solventes
-
-<=250
-
-Fabricação de concentrado aromático natural/artificial/sintético/mescla
-
-<=250
-
-Fabricação de produtos de limpeza/polimento/desinfetante
-
-<=250
-
-Fabricação de inseticida/germicida/fungicida e outros produtos agroquímicos
-
-<=250
-
-Fabricação de tinta com processamento a seco
-
-<=250
-
-Fabricação de tinta sem processamento a seco
-
-<=250
-
-Fabricação de esmalte/laca/verniz/impermeabilizante/solvente/secante
-
-<=250
-
-Fabricação de fertilizante
-
-<=250
-
-Fabricação de álcool etílico, metanol e similares
-
-<=250
-
-Fabricação de espumas e assemelhados
-
-<=250
-
-Destilação de álcool etílico
-
-<=250
-
-INDÚSTRIA DE PRODUTOS FARMACÊUTICOS, VETERINÁRIOS E CORRELATOS Fabricação de produtos farmacêuticos e veterinários
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| Fabricação de artigos diversos de metal com galvanoplastia, fundição ou pintura | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| --- | --- | --- | --- | --- | --- | --- |
+| Fabricação de artigos diversos de metal sem galvanoplastia, sem fundição e sem pintura | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Têmpera e cementação de aço, recozimento de arames | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| INDÚSTRIA MECÂNICA E CORRELATOS |  |  |  |  |  |  |
+| Fabricação de máquina/aparelho/peça/acessório com galvanoplastia ou fundição | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de máquina/aparelho/peça/acessório sem galvanoplastia e sem fundição | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA DE MATERIAL ELÉTRICO, ELETRÔNICO, COMUNICAÇÕES E CORRELATOS |  |  |  |  |  |  |
+| Montagem de material elétrico/eletrônico e equipamento para comunicação/informática | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de material elétrico/eletrônico e equipamento para comunicação/informática com galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de material elétrico/eletrônico e equipamento para comunicação/informática sem galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de pilhas/baterias/acumuladores | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de aparelhos elétricos e eletrodomésticos com galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de aparelhos elétricos e eletrodomésticos sem galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA AUTOMOTIVA E CORRELATOS |  |  |  |  |  |  |
+| Fabricação de máquinas, aparelhos e equipamentos diversos, inclusive peças e acessórios | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Construção e reparação de embarcações, inclusive peças e acessórios | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de cronômetros e relógios, elétricos ou não, inclusive fabricação de peças | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de veículos automotores, peças e acessórios | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de carrocerias para veículos automotores, exceto chassis | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação e montagem de veículos ferroviários | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação e montagem de veículos rodoviários | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação, montagem e reparação de aeronaves | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação, montagem e reparação de outros veículos não especificados | &lt;=250 | &gt;250 e | &gt;1000 e | &gt;5000 e | &gt;50000 | alto |
+
+141
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+|  |  | &lt;=1000 | &lt;=5000 | &lt;=50000 |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| INDÚSTRIA DE MADEIRA E CORRELATOS |  |  |  |  |  |  |
+| Preservação de madeira | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de artigos de cortiça | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de artigos diversos de madeira | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de artefatos de bambu/junco/palha trançada (exceto móveis) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Serraria e desdobramento da madeira | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de estruturas de madeira | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de placas/chapas de madeira aglomerada/prensada/compensada | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA DE MÓVEIS E CORRELATOS |  |  |  |  |  |  |
+| Fabricação de móveis de madeira/vime/junco | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Montagem de móveis sem galvanoplastia e sem pintura | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de móveis moldados de material plástico | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de móveis/artigos mobiliários com galvanoplastia ou com pintura | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de móveis/artigos mobiliários sem galvanoplastia e sem pintura | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA DE PAPEL, CELULOSE E CORRELATOS |  |  |  |  |  |  |
+| Fabricação de celulose | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de pasta mecânica | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de papel | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de papelão/cartolina/cartão | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de papelão/cartolina/cartão revestido, não associado à produção | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Artigos diversos, fibra prensada ou isolante | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA DE BORRACHA E CORRELATOS |  |  |  |  |  |  |
+| Beneficiamento de borracha natural | &lt;=250 | &gt;250 e | &gt;1000 e | &gt;5000 e | &gt;50000 | médio |
+
+142
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+|  |  | &lt;=1000 | &lt;=5000 | &lt;=50000 |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Fabricação de pneumático/câmara de ar | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Recondicionamento de pneumáticos | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de laminados e fios de borracha | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de espuma borracha/artefatos, inclusive látex | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de artefatos de borracha, peças e acessórios para veículos, máquinas e aparelhos, correias, canos, tubos, artigos para uso doméstico, galochas e botas, exceto vestuário | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| INDÚSTRIA DE COUROS, PELES E CORRELATOS |  |  |  |  |  |  |
+| Secagem e salga de couros e peles (somente zona rural) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Curtimento e outras preparações de couros e peles | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de cola animal | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Acabamentos de couros | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de artigos selaria e correaria | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de malas/valises/outros artigos para viagem | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de outros artigos de couro/pele (exceto calçado/vestuário) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA QUÍMICA E CORRELATOS |  |  |  |  |  |  |
+| Produção de substâncias químicas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de produtos químicos (inclusive fracionamento) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de produto derivado petróleo/rocha/madeira | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de combustíveis não derivados do petróleo | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Destilação da madeira (produção de óleo/gordura/cera vegetal/animal/essencial) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de resina/fibra/fio artificial/sintético e látex sintético | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de pólvora/explosivo/detonante/fósforo/munição/artigo pirotécnico | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Recuperação/refino de óleos minerais/vegetais/animais | &lt;=250 | &gt;250 e | &gt;1000 e | &gt;5000 e | &gt;50000 | alto |
+
+143
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+|  |  | &lt;=1000 | &lt;=5000 | &lt;=50000 |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Destilaria/recuperação de solventes | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de concentrado aromático natural/artificial/sintético/mescla | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de produtos de limpeza/polimento/desinfetante | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de inseticida/germicida/fungicida e outros produtos agroquímicos | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de tinta com processamento a seco | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de tinta sem processamento a seco | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de esmalte/laca/verniz/impermeabilizante/solvente/secante | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de fertilizante | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de álcool etílico, metanol e similares | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de espumas e assemelhados | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Destilação de álcool etílico | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| INDÚSTRIA DE PRODUTOS FARMACÊUTICOS, VETERINÁRIOS E CORRELATOS |  |  |  |  |  |  |
+| Fabricação de produtos farmacêuticos e veterinários | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA DE PERFUMARIA, SABÕES, VELAS E CORRELATOS |  |  |  |  |  |  |
+| Fabricação de produtos de perfumaria | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de detergentes/sabões | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de sebo industrial | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de velas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| INDÚSTRIA DE PRODUTOS DE MATERIAL PLÁSTICO E CORRELATOS |  |  |  |  |  |  |
+| Fabricação de artigos de material plástico sem galvanoplastia e sem lavagem de matéria-prima | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de artigos de material plástico com galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Recuperação e fabricação de artigos de material plástico com lavagem de matéria-prima | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
 
 144
 
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->5000 e <=50000
-
->50000
-
-médio
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-baixo
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-baixo
-
->50000
-
-alto
-
->50000
-
-médio
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Fabricação de laminados plásticos sem galvanoplastia com/sem lavagem de matéria-prima
-
-<=250
-
-Fabricação de laminados plásticos com galvanoplastia com/sem lavagem de matéria-prima
-
-<=250
-
-Fabricação de artigos de material plástico para uso doméstico e pessoal
-
-<=250
-
-Fabricação de artigos de material plástico para embalagem e acondicionamento, impressos ou não impressos Fabricação de artigos diversos de material plástico (fitas, flâmulas, dísticos, brindes, objetos de adorno, artigos de escritório) Fabricação de manilhas, canos, tubos e conexões de material plástico para todos os fins
-
-<=250
-
-Fabricação de artigos de material plástico, não especificados ou não classificados, inclusive artefatos de acrílico e de fiber glass INDÚSTRIA TÊXTIL E CORRELATOS Beneficiamento de fibras têxteis vegetais
-
-<=250
-
-Beneficiamento de fibras têxteis artificiais/sintéticas
-
-<=250
-
-Beneficiamento de matérias têxteis de origem animal
-
-<=250
-
-Fabricação de estopa/material para estofo/recuperação de resíduo têxtil
-
-<=250
-
-Fiação ou tecelagem com tingimento
-
-<=250
-
-Fiação ou tecelagem sem tingimento
-
-<=250
-
-INDÚSTRIA DE CALÇADOS, VESTUÁRIO, ARTEFATOS DE TECIDOS E CORRELATOS Tingimento de roupa/peça/artefato de tecido/tecido
-
-<=250
-
-Estamparia/outro acabamento em roupa/peça/artefato de tecido/tecido
-
-<=250
-
-<=250 <=250
-
-<=250
-
-Malharia (não inclui confecções com áreas inferiores a 1.000m )
-
-<=250
-
-Fabricação de calçados
-
-<=250
-
-Fabricação de artefatos/componentes para calçados sem galvanoplastia
-
-<=250
-
-Fabricação de artefatos/componentes para calçados com galvanoplastia
-
-<=250
-
-INDÚSTRIA DE PRODUTOS ALIMENTARES, BEBIDAS E CORRELATOS Beneficiamento/secagem/moagem/torrefação de grãos
-
-<=250 145
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-baixo
-
->50000
-
-baixo
-
->50000
-
-médio
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-baixo
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-alto
-
->250 e
-
->1000 e
-
->5000 e
-
->50000
-
-médio
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Engenho com parboilização
-
-<=250
-
-Engenho sem parboilização
-
-<=250
-
-Matadouros/abatedouros
-
-<=250
-
-Frigoríficos sem abate e fabricação de derivados de origem animal
-
-<=250
-
-Fabricação de conservas
-
-<=250
-
-Preparação de pescado/fabricação de derivados de origem animal
-
-<=250
-
-Preparação de leite e resfriamento
-
-<=250
-
-Beneficiamento e industrialização de leite e seus derivados
-
-<=250
-
-Fabricação/refino de açúcar
-
-<=250
-
-Refino/preparação de óleo/gordura vegetal/animal/manteiga de cacau
-
-<=250
-
-Fabricação de fermentos e leveduras
-
-<=250
-
-Fabricação de ração balanceada para animais/farinha de osso/pena com cozimento ou com digestão Fabricação de ração balanceada para animais/farinha de osso/pena sem cozer e sem digerir (apenas mistura) Refeições conservadas e fábrica de doces
-
-<=250
-
-Fabricação de sorvetes, bolos e tortas geladas/coberturas
-
-<=250
-
-Preparação de sal de cozinha
-
-<=250
-
-Fabricação de balas/caramelo/pastilha/dropes/bombom/chocolate/gomas
-
-<=250
-
-Fabricação industrial de massas alimentícias/biscoitos com forno elétrico ou a gás
-
-<=250
-
-Fabricação industrial de massas alimentícias/biscoitos com forno a outros combustíveis
-
-<=250
-
-Fabricação de proteína texturizada de soja
-
-<=250
-
-INDÚSTRIA DE BEBIDAS E CORRELATOS 146
-
-<=250 <=250
-
-<=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
-<=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
-<=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-alto
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Fabricação de vinhos
-
-<=250
-
-Cantina rural
-
-<=250
-
-Fabricação de vinagre
-
-<=250
-
-Fabricação de aguardente/licores/outras bebidas alcoólicas
-
-<=250
-
-Fabricação de cerveja/chope/malte
-
-<=250
-
-Fabricação de bebida não alcoólica/engarrafamento e gaseificação de água mineral com lavagem de garrafas Fabricação de concentrado de suco de fruta
-
-<=250
-
-Fabricação de refrigerante
-
-<=250
-
-INDÚSTRIA DE FUMO E CORRELATOS Preparação do fumo/fábrica de cigarro/charuto/cigarrilha/etc. INDÚSTRIA EDITORIAL, GRÁFICA E CORRELATOS Impressão de material escolar, material para uso industrial e comercial, para propaganda e outros fins, inclusive litografado Execução de serviços gráficos diversos, impressão litográfica e off set, em folhas metálicas, papel, papelão, cartolina, madeira, couro, plástico, tecido, etc. Produção de matrizes para impressão, pautação, encadernação, douração, plastificação e execução de trabalhos similares Execução de serviços gráficos para embalagem em papel, papelão, cartolina e material plástico edição e impressão e serviços gráficos de jornais e outros periódicos, livros e manuais Indústria editorial e gráfica sem galvanoplastia
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-alto
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-alto
-
->50000
-
-médio
-
-<=250
-
->250 e <=1000
-
->1000 e <=5000
-
->5000 e <=50000
-
->50000
-
-médio
-
-<=250
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-médio
-
->250 e <=1000 >250 e <=1000 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000
-
->50000
-
-alto
-
->50000
-
-médio
-
->50000
-
-médio
-
-<=250
-
-<=250 <=250 <=250 <=250
-
-Indústria editorial e gráfica com galvanoplastia
-
-<=250
-
-Execução de serviços gráficos não especificados ou não classificados
-
-<=250
-
-INDÚSTRIAS DIVERSAS Fabricação de máquinas, aparelhos e equipamentos industriais, para instalações hidráulicas, térmicas de ventilação e refrigeração, inclusive peças e acessórios Fabricação de artigos de cutelaria, armas, ferramentas manuais e artigos de metal para escritório, inclusive ferramentas para máquinas Fabricação de instrumentos, utensílios e aparelhos de medida, não elétricos, para usos técnicos e profissionais 147
-
-<=250 <=250 <=250
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Fabricação de aparelhos, instrumentos e material ortopédico (inclusive cadeiras de roda), odontológico e laboratorial Fabricação de aparelhos, instrumentos e materiais fotográficos e ótica
-
-<=250
-
-Fabricação de jóias/bijuterias com galvanoplastia
-
-<=50
-
->250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >250 e <=1000 >50 e <=500
-
-Lapidação de pedras preciosas e semipreciosas e fabricação de artigos de ourivessaria e joalheria
-
-<=250
-
-Fabricação de jóias/bijuterias sem galvanoplastia
-
-<=50
-
->50 e <=500
-
-Fabricação de gelo (exceto gelo seco)
-
-<=250
-
-<=250
-
-Fabricação de Instrumentos musicais, gravação de matrizes e reprodução de discos para fonógrafos <=250 e fitas magnéticas Revelação, copiagem, corte, montagem, gravação, dublagem, sonorização e outros trabalhos <=250 concernentes à produção de películas cinematográficas Fabricação de aparelhos, instrumentos e materiais fotográficos e ótica <=250
-
->250 e <=1000 <=250 >250 e <=1000 <=250 >250 e <=1000 <=50 >50 e <=500
-
-Fabricação de espelhos Fabricação de escovas, brochas, pincéis, vassouras, espanadores, etc. Fabricação de brinquedos Fabricação de artigos de caça e pesca, desporto e jogos recreativos, exceto armas de fogo e munições Fabricação de artefatos de papel, inclusive embalagens, não associada à produção do papel
-
-<=50
-
->50 e <=500
-
-<=50
-
->50 e <=500
-
-Fabricação de artefatos de papelão, cartolina e cartão, inclusive embalagens, impressos ou não, simples ou plastificados, não associada à produção de papelão, cartolina e cartão Fabricação de artigos de papelão, cartolina e cartão para revestimento, não associada à produção de papel, papelão, cartolina e cartão Indústrias vinculadas à extração de matéria-prima local
-
-<=50
-
->50 e <=500
-
-<=50
-
->50 e <=500
-
-<=250
-
-Artesanatos vinculados à extração de matéria-prima local
-
-<=50
-
->250 e <=1000 >50 e <=500
-
-Usina de produção de concreto
-
-<=250
-
-Usina de asfalto e concreto asfáltico
-
-<=50
-
-Lavanderia para roupas e artefatos industriais
-
-<=250 148
-
->250 e <=1000 >50 e <=100 >250 e <=1000
-
->1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >500 e <=1000 >500 e <=1000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000 >500 e <=1000 >500 e <=1000 >500 e <=1000 >500 e <=1000 >500 e <=1000 >1000 e <=5000 >500 e <=1000 >1000 e <=5000 >100 e <= 500 >1000 e <=5000
-
->5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >1000 e <=25000 >1000 e <=25000 >5000 e <=50000 >5000 e <=50000 >5000 e <=50000 >1000 e <=25000 >1000 e <=25000 >1000 e <=25000 >1000 e <=25000 >1000 e <=25000 >5000 e <=50000 >1000 e <=25000 >5000 e <=50000 >500 e <=25000 >5000 e <=50000
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-médio
-
->25000
-
-alto
-
->25000
-
-baixo
-
->50000
-
-médio
-
->50000
-
-médio
-
->50000
-
-médio
-
->25000
-
-médio
-
->25000
-
-médio
-
->25000
-
-médio
-
->25000
-
-médio
-
->25000
-
-médio
-
->50000
-
-alto
-
->25000
-
-médio
-
->50000
-
-médio
-
->25000
-
-alto
-
->50000
-
-alto
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Lavanderia para roupas e artefatos de uso doméstico (a partir de 500m )
-
-<=250 3
-
-Fornos de carvão vegetal (somente em zona rural) (volume de produção: m /dia) OBRAS CIVIS E CORRELATAS (todas em km) Rodovias (implantação/alteração de traçado/ampliação de pista de rolamento de rodovias municipais) Diques Canais para drenagem Retificação/canalização de cursos d'água Abertura de barras, embocaduras Pontes e outras obras de arte (viadutos, paisagismo, anfiteatro, etc.) Abertura de vias urbanas Molhes Ancoradouros Obras de urbanização (muros/calçadão/acessos/etc.) SERVIÇOS DE UTILIDADE PÚBLICA, DE INFRAESTRUTURA E CORRELATOS Estação rádio base de telefonia celular (EIRP em dBm) Transmissão de energia elétrica (m) Sistema de abastecimento de água (população atendida)
-
->1000 e <=5000 >5 e <=10
-
->5000 e <=50000 >10 e <=50
-
->50000
-
-alto
-
-<=1
-
->250 e <=1000 >1 e <=5
-
->50
-
-médio
-
-<=15
-
->15 e <=30 >30 e <=100
-
->100 e <=200 >5 e <=10
-
->200
-
-alto
-
->10
-
-alto
-
-<=0,25
-
->0,25 e >0,5 e <=5 <=0,5 <=1 >1 e <=2 >2 e <=10 >10 e <=20 <=0,25 >0,25 e >0,5 e <=5 >5 e <=10 <=0,5 <=1 >1 e <=2 >2 e <=5 >5 e <=10 <=0,1 >0,1 e <=0,5 >0,5 e <=1 >1 e <=5 <=0,5 >0,5 e <=1 >1 e <=5 >5 e <=10 <=0,1 >0,1 e <=0,2 >0,2 e <=0,5 >0,5 e <=1 <=0,1 >0,1 e <=0,2 >0,2 e <=0,5 >0,5 e <=1 <=0,5 >0,5 e <=1 >1 e <=50 >50 e <=100
-
->20 >10
-
-alto alto
-
->10 >5 >10 >1 >1 >100
-
-alto médio médio médio baixo médio
-
-<= 30
-
->60
-
-médio
-
->100 >250000
-
-baixo médio
-
->100 >15000
-
-médio baixo
-
->250000
-
-alto
-
->15000
-
-alto
-
->20 >15000
-
-médio alto
-
->20
-
-médio
-
->5000
-
-baixo
-
->5000
-
-baixo
-
->5000
-
-baixo
-
->30 e <= 40 >40 e <= 50 >50 e <= 60
-
-<=10 >10 e <=20 >20 e <=50 >50 e <=100 <=25000 >25000 e >50000 e >150000 e <=50000 <=150000 <=250000 <=10 >10 e <=20 >20 e <=50 >50 e <=100 <=500 >500 e >1000 e >7500 e <=1000 <=7500 <=15000 <=25000 >25000 e >50000 e >150000 e <=50000 <=150000 <=250000 <=500 >500 e >1000 e >7500 e <=1000 <=7500 <=15000 <=0,5 >0,5 e <=1 >1 e <=10 >10 e <=20 <=250 >250 e >500 e >5000 e <=500 <=5000 <=15000 <=0,5 >0,5 e <=1 >1 e <=10 >10 e <=20
-
-Rede de distribuição de água (m) 2 3 Estação de tratamento de água (m ) (vazão efluente m /dia) Sistemas de esgoto sanitário (população atendida) 3
-
-Coleta/tratamento centralizado de efluente líquido industrial (vazão afluente m /dia) Limpeza ou dragagem de cursos d'água correntes (m) 2 Limpeza ou dragagem de cursos d'água dormentes (m ) Limpeza de canais urbanos (m) RESÍDUOS SÓLIDOS A - Resíduos sólidos industriais (conforme Normas da ABNT) 3 Destinação final de resíduos sólidos industriais classe I (m /mês)
-
-<=75
-
->75 e <=300
-
-<=250
-
-Beneficiamento de resíduos sólidos industriais classe IIB (m /mês)
-
-<=75
-
->250 e <=500 >75 e <=150
-
-Classificação/seleção de resíduos sólidos industriais classe IIB (m ) 3
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| Fabricação de laminados plásticos sem galvanoplastia com/sem lavagem de matéria-prima | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| --- | --- | --- | --- | --- | --- | --- |
+| Fabricação de laminados plásticos com galvanoplastia com/sem lavagem de matéria-prima | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de artigos de material plástico para uso doméstico e pessoal | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de artigos de material plástico para embalagem e acondicionamento, impressos ou não impressos | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de artigos diversos de material plástico (fitas, flâmulas, dísticos, brindes, objetos de adorno, artigos de escritório) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de manilhas, canos, tubos e conexões de material plástico para todos os fins | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de artigos de material plástico, não especificados ou não classificados, inclusive artefatos de acrílico e de fiber glass | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA TÊXTIL E CORRELATOS |  |  |  |  |  |  |
+| Beneficiamento de fibras têxteis vegetais | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Beneficiamento de fibras têxteis artificiais/sintéticas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Beneficiamento de matérias têxteis de origem animal | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de estopa/material para estofo/recuperação de resíduo têxtil | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fiação ou tecelagem com tingimento | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fiação ou tecelagem sem tingimento | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| INDÚSTRIA DE CALÇADOS, VESTUÁRIO, ARTEFATOS DE TECIDOS E CORRELATOS |  |  |  |  |  |  |
+| Tingimento de roupa/peça/artefato de tecido/tecido | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Estamparia/outro acabamento em roupa/peça/artefato de tecido/tecido | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Malharia (não inclui confecções com áreas inferiores a 1.000m2) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de calçados | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de artefatos/componentes para calçados sem galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de artefatos/componentes para calçados com galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| INDÚSTRIA DE PRODUTOS ALIMENTARES, BEBIDAS E CORRELATOS |  |  |  |  |  |  |
+| Beneficiamento/secagem/moagem/torrefação de grãos | &lt;=250 | &gt;250 e | &gt;1000 e | &gt;5000 e | &gt;50000 | médio |
+
+145
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+|  |  | &lt;=1000 | &lt;=5000 | &lt;=50000 |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Engenho com parboilização | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Engenho sem parboilização | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Matadouros/abatedouros | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Frigoríficos sem abate e fabricação de derivados de origem animal | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de conservas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Preparação de pescado/fabricação de derivados de origem animal | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Preparação de leite e resfriamento | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Beneficiamento e industrialização de leite e seus derivados | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação/refino de açúcar | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Refino/preparação de óleo/gordura vegetal/animal/manteiga de cacau | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de fermentos e leveduras | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de ração balanceada para animais/farinha de osso/pena com cozimento ou com digestão | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de ração balanceada para animais/farinha de osso/pena sem cozer e sem digerir (apenas mistura) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Refeições conservadas e fábrica de doces | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de sorvetes, bolos e tortas geladas/coberturas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Preparação de sal de cozinha | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de balas/caramelo/pastilha/dropes/bombom/chocolate/gomas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação industrial de massas alimentícias/biscoitos com forno elétrico ou a gás | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação industrial de massas alimentícias/biscoitos com forno a outros combustíveis | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de proteína texturizada de soja | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| INDÚSTRIA DE BEBIDAS E CORRELATOS |  |  |  |  |  |  |
+
+146
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| Fabricação de vinhos | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| --- | --- | --- | --- | --- | --- | --- |
+| Cantina rural | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de vinagre | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de aguardente/licores/outras bebidas alcoólicas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de cerveja/chope/malte | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de bebida não alcoólica/engarrafamento e gaseificação de água mineral com lavagem de garrafas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de concentrado de suco de fruta | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de refrigerante | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA DE FUMO E CORRELATOS |  |  |  |  |  |  |
+| Preparação do fumo/fábrica de cigarro/charuto/cigarrilha/etc. | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIA EDITORIAL, GRÁFICA E CORRELATOS |  |  |  |  |  |  |
+| Impressão de material escolar, material para uso industrial e comercial, para propaganda e outros fins, inclusive litografado | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Execução de serviços gráficos diversos, impressão litográfica e off set, em folhas metálicas, papel, papelão, cartolina, madeira, couro, plástico, tecido, etc. | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Produção de matrizes para impressão, pautação, encadernação, douração, plastificação e execução de trabalhos similares | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Execução de serviços gráficos para embalagem em papel, papelão, cartolina e material plástico edição e impressão e serviços gráficos de jornais e outros periódicos, livros e manuais | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Indústria editorial e gráfica sem galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Indústria editorial e gráfica com galvanoplastia | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Execução de serviços gráficos não especificados ou não classificados | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| INDÚSTRIAS DIVERSAS |  |  |  |  |  |  |
+| Fabricação de máquinas, aparelhos e equipamentos industriais, para instalações hidráulicas, térmicas de ventilação e refrigeração, inclusive peças e acessórios | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Fabricação de artigos de cutelaria, armas, ferramentas manuais e artigos de metal para escritório, inclusive ferramentas para máquinas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de instrumentos, utensílios e aparelhos de medida, não elétricos, para usos técnicos e profissionais | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+
+147
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| Fabricação de aparelhos, instrumentos e material ortopédico (inclusive cadeiras de roda), odontológico e laboratorial | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| --- | --- | --- | --- | --- | --- | --- |
+| Fabricação de aparelhos, instrumentos e materiais fotográficos e ótica | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Lapidação de pedras preciosas e semipreciosas e fabricação de artigos de ourivessaria e joalheria | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Fabricação de Instrumentos musicais, gravação de matrizes e reprodução de discos para fonógrafos e fitas magnéticas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Revelação, copiagem, corte, montagem, gravação, dublagem, sonorização e outros trabalhos concernentes à produção de películas cinematográficas | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de aparelhos, instrumentos e materiais fotográficos e ótica | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de jóias/bijuterias com galvanoplastia | &lt;=50 | &gt;50 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=25000 | &gt;25000 | alto |
+| Fabricação de jóias/bijuterias sem galvanoplastia | &lt;=50 | &gt;50 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=25000 | &gt;25000 | baixo |
+| Fabricação de gelo (exceto gelo seco) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de espelhos | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de escovas, brochas, pincéis, vassouras, espanadores, etc. | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Fabricação de brinquedos | &lt;=50 | &gt;50 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=25000 | &gt;25000 | médio |
+| Fabricação de artigos de caça e pesca, desporto e jogos recreativos, exceto armas de fogo e munições | &lt;=50 | &gt;50 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=25000 | &gt;25000 | médio |
+| Fabricação de artefatos de papel, inclusive embalagens, não associada à produção do papel | &lt;=50 | &gt;50 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=25000 | &gt;25000 | médio |
+| Fabricação de artefatos de papelão, cartolina e cartão, inclusive embalagens, impressos ou não, simples ou plastificados, não associada à produção de papelão, cartolina e cartão | &lt;=50 | &gt;50 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=25000 | &gt;25000 | médio |
+| Fabricação de artigos de papelão, cartolina e cartão para revestimento, não associada à produção de papel, papelão, cartolina e cartão | &lt;=50 | &gt;50 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=25000 | &gt;25000 | médio |
+| Indústrias vinculadas à extração de matéria-prima local | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| Artesanatos vinculados à extração de matéria-prima local | &lt;=50 | &gt;50 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=25000 | &gt;25000 | médio |
+| Usina de produção de concreto | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | médio |
+| Usina de asfalto e concreto asfáltico | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;= 500 | &gt;500 e &lt;=25000 | &gt;25000 | alto |
+| Lavanderia para roupas e artefatos industriais | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+
+148
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| Lavanderia para roupas e artefatos de uso doméstico (a partir de 500m2) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | alto |
+| --- | --- | --- | --- | --- | --- | --- |
+| Fornos de carvão vegetal (somente em zona rural) (volume de produção: m3/dia) | &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 | médio |
+| OBRAS CIVIS E CORRELATAS (todas em km) |  |  |  |  |  |  |
+| Rodovias (implantação/alteração de traçado/ampliação de pista de rolamento de rodovias municipais) | &lt;=15 | &gt;15 e &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=200 | &gt;200 | alto |
+| Diques | &lt;=0,25 | &gt;0,25 e &lt;=0,5 | &gt;0,5 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 | alto |
+| Canais para drenagem | &lt;=1 | &gt;1 e &lt;=2 | &gt;2 e &lt;=10 | &gt;10 e &lt;=20 | &gt;20 | alto |
+| Retificação/canalização de cursos d'água | &lt;=0,25 | &gt;0,25 e &lt;=0,5 | &gt;0,5 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 | alto |
+| Abertura de barras, embocaduras | &lt;=1 | &gt;1 e &lt;=2 | &gt;2 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 | alto |
+| Pontes e outras obras de arte (viadutos, paisagismo, anfiteatro, etc.) | &lt;=0,1 | &gt;0,1 e &lt;=0,5 | &gt;0,5 e &lt;=1 | &gt;1 e &lt;=5 | &gt;5 | médio |
+| Abertura de vias urbanas | &lt;=0,5 | &gt;0,5 e &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 | médio |
+| Molhes | &lt;=0,1 | &gt;0,1 e &lt;=0,2 | &gt;0,2 e &lt;=0,5 | &gt;0,5 e &lt;=1 | &gt;1 | médio |
+| Ancoradouros | &lt;=0,1 | &gt;0,1 e &lt;=0,2 | &gt;0,2 e &lt;=0,5 | &gt;0,5 e &lt;=1 | &gt;1 | baixo |
+| Obras de urbanização (muros/calçadão/acessos/etc.) | &lt;=0,5 | &gt;0,5 e &lt;=1 | &gt;1 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| SERVIÇOS DE UTILIDADE PÚBLICA, DE INFRAESTRUTURA E CORRELATOS |  |  |  |  |  |  |
+| Estação rádio base de telefonia celular (EIRP em dBm) | &lt;= 30 | &gt;30 e &lt;= 40 | &gt;40 e &lt;= 50 | &gt;50 e &lt;= 60 | &gt;60 | médio |
+| Transmissão de energia elétrica (m) | &lt;=10 | &gt;10 e &lt;=20 | &gt;20 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | baixo |
+| Sistema de abastecimento de água (população atendida) | &lt;=25000 | &gt;25000 e &lt;=50000 | &gt;50000 e &lt;=150000 | &gt;150000 e &lt;=250000 | &gt;250000 | médio |
+| Rede de distribuição de água (m) | &lt;=10 | &gt;10 e &lt;=20 | &gt;20 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| Estação de tratamento de água (m2) (vazão efluente m3/dia) | &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=7500 | &gt;7500 e &lt;=15000 | &gt;15000 | baixo |
+| Sistemas de esgoto sanitário (população atendida) | &lt;=25000 | &gt;25000 e &lt;=50000 | &gt;50000 e &lt;=150000 | &gt;150000 e &lt;=250000 | &gt;250000 | alto |
+| Coleta/tratamento centralizado de efluente líquido industrial (vazão afluente m3/dia) | &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=7500 | &gt;7500 e &lt;=15000 | &gt;15000 | alto |
+| Limpeza ou dragagem de cursos d'água correntes (m) | &lt;=0,5 | &gt;0,5 e &lt;=1 | &gt;1 e &lt;=10 | &gt;10 e &lt;=20 | &gt;20 | médio |
+| Limpeza ou dragagem de cursos d'água dormentes (m2) | &lt;=250 | &gt;250 e &lt;=500 | &gt;500 e &lt;=5000 | &gt;5000 e &lt;=15000 | &gt;15000 | alto |
+| Limpeza de canais urbanos (m) | &lt;=0,5 | &gt;0,5 e &lt;=1 | &gt;1 e &lt;=10 | &gt;10 e &lt;=20 | &gt;20 | médio |
+| RESÍDUOS SÓLIDOS |  |  |  |  |  |  |
+| A - Resíduos sólidos industriais (conforme Normas da ABNT) |  |  |  |  |  |  |
+| Destinação final de resíduos sólidos industriais classe I (m3/mês) | &lt;=75 | &gt;75 e &lt;=300 | &gt;300 e &lt;=3000 | &gt;3000 e &lt;=5000 | &gt;5000 | baixo |
+| Classificação/seleção de resíduos sólidos industriais classe IIB (m2) | &lt;=250 | &gt;250 e &lt;=500 | &gt;500 e &lt;=2500 | &gt;2500 e &lt;=5000 | &gt;5000 | baixo |
+| Beneficiamento de resíduos sólidos industriais classe IIB (m3/mês) | &lt;=75 | &gt;75 e &lt;=150 | &gt;150 e | &gt;3000 e | &gt;5000 | baixo |
 
 149
 
->300 e <=3000 >500 e <=2500 >150 e
-
->3000 e <=5000 >2500 e <=5000 >3000 e
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Recuperação de área degradada por resíduos sólidos industriais classe IIB (m )
-
-<=3000 >500 e <=1000 >500 e <=1000 >500 e <=1000
-
-<=5000 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->5000 e >50000 e <=50000 <=100000 <=250 >250 e >500 e <=500 <=2500 <=37,5 >37,5 e >375 e <=375 <=750 <=30 >30 e <=100 >100 e <=250 <=200 >200 e >500 e <=500 <=1000
-
-<=200
-
-Armazenamento/comércio de resíduos sólidos industriais classe IIB (m )
-
-<=200 2
-
-Monitoramento de área degradada por resíduos sólidos industriais classe IIB (m )
-
-<=200
-
-B - Resíduos sólidos urbanos 3 Tratamento ou destinação final de resíduos sólidos urbanos (m /mês)
-
-<=5000
-
-Classificação/seleção de resíduos sólidos urbanos (m ) Beneficiamento/tratamento de resíduos sólidos urbanos (exceto qualquer processo industrial) 3 (m /mês) 3 Destinação de resíduos proveniente de fossas (m ) 2
-
-Recuperação de área degradada por resíduos sólidos urbanos (m )
-
->200 e <=500 >200 e <=500 >200 e <=500
-
->5000
-
-baixo
-
->5000
-
-alto
-
->5000
-
-médio
-
->100000 e <=200000 >2500 e <=10000 >750 e <=1500 >250 e <=500 >1000 e <=5000
-
->200000
-
-alto
-
->10000
-
-médio
-
->1500
-
-médio
-
->500
-
-alto
-
->5000
-
-médio
-
-C - Resíduos sólidos de serviços de saúde Destinação final de resíduos sólidos de serviços de saúde (kg/dia)
-
-<=20
-
->20 e <=100
-
->100 e <=300
-
->300 e <=750
-
->750
-
-alto
-
-D - Resíduos Sólidos da Construção Civil 3 Aterro de Resíduos Sólidos da Construção Civil – RSCC (m /dia)
-
-<=25
-
->25 e <=100
-
-baixo
-
->25 e <=100
-
->1000
-
-médio
-
-<=25
-
->25 e <=100
-
->1000
-
-médio
-
-Central de triagem e aterro de RSCC com beneficiamento (m /dia)
-
-<=25
-
->25 e <=100
-
->1000
-
-médio
-
-<=25
-
->25 e <=100
-
->1000
-
-baixo
-
-<=25
-
->25 e <=100
-
->1000
-
-baixo
-
-<=25
-
->25 e <=100
-
->1000
-
-baixo
-
-<=25
-
->25 e <=100
-
->1000
-
-médio
-
-<=25
-
->25 e <=100
-
->1000
-
-médio
-
-<=25
-
->25 e <=100
-
->300 e <=1000 >300 e <=1000 >300 e <=1000 >300 e <=1000 >300 e <=1000 >300 e <=1000 >300 e <=1000 >300 e <=1000 >300 e <=1000 >300 e <=1000
-
->1000
-
-<=25
-
->100 e <=300 >100 e <=300 >100 e <=300 >100 e <=300 >100 e <=300 >100 e <=300 >100 e <=300 >100 e <=300 >100 e <=300 >100 e <=300
-
->1000
-
-baixo
-
-Aterro de RSCC com beneficiamento (m /dia) 3
-
-Central de triagem com beneficiamento de RSCC (m /dia) 3
-
-Central de triagem de RSCC (m /dia) 3
-
-Central de triagem com aterro de RSCC (m /dia) 3
-
-Estação de transbordo de RSCC (m /dia) 3
-
-Estação de transbordo de RSCC com beneficiamento (m /dia) Outra forma de destinação de RSCC com beneficiamento não especificada (m /dia) Outra forma de destinação de RSCC sem beneficiamento não especificada (m /dia) 150
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Remediação de área degradada por disposição de RSCC (m )
-
-<=200 2
-
->1000 e <=5000 >1000 e <=5000 >15 e <=40
-
->5000
-
-baixo
-
->5000
-
-baixo
-
->40
-
-baixo
-
->1000 e >5000 e <=5000 <=10000 >1000 e >5000 e <=5000 <=10000 >250 e >1000 e <=1000 <=5000 <=50 >50 e <=100 >100 e >300 e <=300 <=500 <=100 >100 e >500 e >1000 e <=500 <=1000 <=10000 <=100 >100 e >500 e >1000 e <=500 <=1000 <=10000 <=50 >50 e <=100 >100 e >1000 e <=1000 <=5000 <=100 >100 e >500 e >1000 e <=500 <=1000 <=10000 <=100 >100 e >500 e >1000 e <=500 <=1000 <=10000 <=20 >20 e <=100 >100 e >300 e <=300 <=750 <=20 >20 e <=100 >100 e >300 e <=300 <=750 <=1000 >1000 e >5000 e >10000 e <=5000 <=10000 <=20000 <=100 >100 e >500 e >1000 e <=500 <=1000 <=10000 <=15 >15 e <=30 >30 e <=60 >60 e <=100 <=15 >15 e <=30 >30 e <=60 >60 e <=100
-
->10000
-
-alto
-
->10000
-
-médio
-
->5000
-
-médio
-
->500
-
-médio
-
->10000
-
-médio
-
->10000
-
-alto
-
->5000
-
-médio
-
->10000
-
-baixo
-
->10000
-
-médio
-
->750
-
-baixo
-
->750
-
-alto
-
->20000
-
-alto
-
->10000
-
-alto
-
->100 >100
-
-alto alto
-
->100 >100 >100 >25 >25 >25
-
-médio médio médio alto alto alto
-
-Monitoramento de área remediada por disposição de RSCC (m )
-
-<=200
-
-Transporte de RSCC Classes A, B e C (nº de veículos) TRANSPORTE, TERMINAIS, DEPÓSITOS E CORRELATOS 2 Terminal portuário em geral (m )
-
-<=4
-
->200 e <=500 >200 e <=500 >4 e <=8
-
->500 e <= 1000 >500 e <= 1000 >8 e <=15
-
-<=250
-
->250 e <=1000 <=250 >250 e <=1000 <=50 >50 e <=250
-
-Marina (m ) Teleférico (m) 2
-
-Heliporto (m ) 2
-
-Depósito de produtos químicos (matérias-primas) sem manipulação (m ) 2
-
-Depósito de explosivos (m ) Depósito de produtos de origem mineral em bruto (areia/calcário/etc.), exceto os localizados em lojas de venda de materiais de construção a varejo. 2 Depósito de cereais a granel (m ) 2
-
-Depósito de adubos a granel (m ) 2
-
-Depósito de sucata (m ) 2
-
-Depósito/comércio de óleos usados (m ) 2
-
-Depósito/comércio atacadista de combustíveis (base de distribuição) (m ) 2
-
-Depósito/comércio varejista de combustível (posto gasolina) (m ) 3
-
-Depósito/comércio transportador - revendedor - retalhista (TRR) (m ) 3 Instalação/remoção/desativação de sistemas de armazenamento subterrâneo de combustíveis (m ) TURISMO E ATIVIDADES CORRELATAS Complexo turístico e de lazer, inclusive parque temático (ha) Campo de golfe (ha) Hipódromo (ha) Autódromo (ha) Cartódromo (ha) Pista de motocross (ha) 151
-
-<=5 <=5 <=5 <=1 <=1 <=1
-
->5 e <=10 >5 e <=10 >5 e <=10 >1 e <=5 >1 e <=5 >1 e <=5
-
->10 e <=50 >50 e <=100 >10 e <=50 >50 e <=100 >10 e <=50 >50 e <=100 >5 e <=10 >10 e <=25 >5 e <=10 >10 e <=25 >5 e <=10 >10 e <=25
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Local para camping (ha) Parque náutico (ha) Parque de diversão (ha) Estádio (ha) ATIVIDADES DIVERSAS Loteamento residencial (ha) Condomínios por unidades autônomas de habitação unifamiliar e multifamiliar e demais edificações 2 2 (m ), a partir de 5.000m Distrito/loteamento industrial (ha) 2 Berçário/incubadora de microempresas (m ) 2
-
-Shopping Center/Centro Comercial (m ) Cemitério (ha) 2 Crematório (m ) 2 Complexo científico e tecnológico (m ) Estabelecimento prisional (ha) 2 Posto de lavagem de veículos (m ) 2
-
-Hospital, clínica médica, casas de saúde (m ) 2
-
-Hospital e clínica veterinária, exceto alojamentos veterinários (m ), a partir de 2.000m 2
-
-Laboratório de análises físico-químicas (m ) 2
-
-Laboratório de análises biológicas (m ) 2
-
-Laboratório de análises clínicas (m ) 2
-
-Laboratório de radiologia e demais serviços de diagnóstico por imagem (m ) 2
-
-Farmácia de manipulação e similares (m ), a partir de 100m² 2
-
-Laboratório industrial ou de testes (m )
-
-<=5 <=5 <=5 <=5
-
->5 e <=10 >5 e <=10 >5 e <=10 >5 e <=10
-
->10 e <=50 >10 e <=50 >10 e <=50 >10 e <=50
-
->50 e <=100 >50 e <=100 >50 e <=100 >50 e <=100
-
->100 >100 >100 >100
-
-médio médio médio médio
-
-<=0,1 >0,1 e <=0,5 >0,5 e <=2 >2 e <=10 <=1000 >1000 e >5000 e >10000 e <=5000 <=10000 <=20000 <=0,5 >0,5 e <=1 >1 e <=5 >5 e <=10 <=250 >250 e >1000 e >5000 e <=1000 <=5000 <=50000 <=2000 >2000 e >10000 e >25000 e <=10000 <=25000 <=50000 <=1 >1 e <=5 >5 e <=20 >20 e <=100 <=2 >2 e <=5 >5 e <=10 >10 e <=20 <=2000 >2000 e >10000 e >25000 e <=10000 <=25000 <=50000 <=5 >5 e <=10 >10 e <=50 >50 e <=100 <=100 >100 e >500 e >1000 e <=500 <=1000 <=2500 <=2500 >2500 e >5000 e >10000 e <=5000 <=10000 <=50000 <=2500 >2500 e >5000 e >10000 e <=5000 <=10000 <=50000 <=100 >100 e >250 e >500 e <=250 <=500 <=5000 <=100 >100 e >250 e >500 e <=250 <=500 <=5000 <=100 >100 e >250 e >500 e <=250 <=500 <=5000 <=100 >100 e >250 e >500 e <=250 <=500 <=5000 <=50 >50 e <=100 >100 e >500 e <=500 <=1000 <=100 >100 e >250 e >500 e <=250 <=500 <=5000
-
->10 >20000
-
-médio médio
-
->10 >50000
-
-alto baixo
-
->50000
-
-alto
-
->100 >20 >50000
-
-médio alto alto
-
->100 >2500
-
-alto médio
-
->50000
-
-alto
-
->50000
-
-alto
-
->5000
-
-médio
-
->5000
-
-médio
-
->5000
-
-médio
-
->5000
-
-médio
-
->1000
-
-médio
-
->5000
-
-médio
-
->500
-
-alto
-
->500
-
-médio
-
-ATIVIDADE AGROPECUÁRIAS E CORRELATAS Área potencial a ser irrigada (arroz) (ha)
-
-<=20
-
->20 e <=50 >50 e <=250
-
-Área potencial a ser irrigada (outras culturas) (ha)
-
-<=20
-
->20 e <=50 >50 e <=250
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+|  |  |  | &lt;=3000 | &lt;=5000 |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Recuperação de área degradada por resíduos sólidos industriais classe IIB (m2) | &lt;=200 | &gt;200 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 | baixo |
+| Armazenamento/comércio de resíduos sólidos industriais classe IIB (m2) | &lt;=200 | &gt;200 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 | alto |
+| Monitoramento de área degradada por resíduos sólidos industriais classe IIB (m2) | &lt;=200 | &gt;200 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 | médio |
+| B - Resíduos sólidos urbanos |  |  |  |  |  |  |
+| Tratamento ou destinação final de resíduos sólidos urbanos (m3/mês) | &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 e &lt;=100000 | &gt;100000 e &lt;=200000 | &gt;200000 | alto |
+| Classificação/seleção de resíduos sólidos urbanos (m2) | &lt;=250 | &gt;250 e &lt;=500 | &gt;500 e &lt;=2500 | &gt;2500 e &lt;=10000 | &gt;10000 | médio |
+| Beneficiamento/tratamento de resíduos sólidos urbanos (exceto qualquer processo industrial) (m3/mês) | &lt;=37,5 | &gt;37,5 e &lt;=375 | &gt;375 e &lt;=750 | &gt;750 e &lt;=1500 | &gt;1500 | médio |
+| Destinação de resíduos proveniente de fossas (m3) | &lt;=30 | &gt;30 e &lt;=100 | &gt;100 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 | alto |
+| Recuperação de área degradada por resíduos sólidos urbanos (m2) | &lt;=200 | &gt;200 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 | médio |
+| C - Resíduos sólidos de serviços de saúde |  |  |  |  |  |  |
+| Destinação final de resíduos sólidos de serviços de saúde (kg/dia) | &lt;=20 | &gt;20 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=750 | &gt;750 | alto |
+| D - Resíduos Sólidos da Construção Civil |  |  |  |  |  |  |
+| Aterro de Resíduos Sólidos da Construção Civil – RSCC (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | baixo |
+| Aterro de RSCC com beneficiamento (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | médio |
+| Central de triagem com beneficiamento de RSCC (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | médio |
+| Central de triagem e aterro de RSCC com beneficiamento (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | médio |
+| Central de triagem de RSCC (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | baixo |
+| Central de triagem com aterro de RSCC (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | baixo |
+| Estação de transbordo de RSCC (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | baixo |
+| Estação de transbordo de RSCC com beneficiamento (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | médio |
+| Outra forma de destinação de RSCC com beneficiamento não especificada (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | médio |
+| Outra forma de destinação de RSCC sem beneficiamento não especificada (m3/dia) | &lt;=25 | &gt;25 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=1000 | &gt;1000 | baixo |
+
+150
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| Remediação de área degradada por disposição de RSCC (m2) | &lt;=200 | &gt;200 e &lt;=500 | &gt;500 e &lt;= 1000 | &gt;1000 e &lt;=5000 | &gt;5000 | baixo |
+| --- | --- | --- | --- | --- | --- | --- |
+| Monitoramento de área remediada por disposição de RSCC (m2) | &lt;=200 | &gt;200 e &lt;=500 | &gt;500 e &lt;= 1000 | &gt;1000 e &lt;=5000 | &gt;5000 | baixo |
+| Transporte de RSCC Classes A, B e C (nº de veículos) | &lt;=4 | &gt;4 e &lt;=8 | &gt;8 e &lt;=15 | &gt;15 e &lt;=40 | &gt;40 | baixo |
+| TRANSPORTE, TERMINAIS, DEPÓSITOS E CORRELATOS |  |  |  |  |  |  |
+| Terminal portuário em geral (m2) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=10000 | &gt;10000 | alto |
+| Marina (m2) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=10000 | &gt;10000 | médio |
+| Teleférico (m) | &lt;=50 | &gt;50 e &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 | médio |
+| Heliporto (m2) | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=500 | &gt;500 | médio |
+| Depósito de produtos químicos (matérias-primas) sem manipulação (m2) | &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=10000 | &gt;10000 | médio |
+| Depósito de explosivos (m2) | &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=10000 | &gt;10000 | alto |
+| Depósito de produtos de origem mineral em bruto (areia/calcário/etc.), exceto os localizados em lojas de venda de materiais de construção a varejo. | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 | médio |
+| Depósito de cereais a granel (m2) | &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=10000 | &gt;10000 | baixo |
+| Depósito de adubos a granel (m2) | &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=10000 | &gt;10000 | médio |
+| Depósito de sucata (m2) | &lt;=20 | &gt;20 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=750 | &gt;750 | baixo |
+| Depósito/comércio de óleos usados (m2) | &lt;=20 | &gt;20 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 e &lt;=750 | &gt;750 | alto |
+| Depósito/comércio atacadista de combustíveis (base de distribuição) (m2) | &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=10000 | &gt;10000 e &lt;=20000 | &gt;20000 | alto |
+| Depósito/comércio varejista de combustível (posto gasolina) (m2) | &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=10000 | &gt;10000 | alto |
+| Depósito/comércio transportador - revendedor - retalhista (TRR) (m3) | &lt;=15 | &gt;15 e &lt;=30 | &gt;30 e &lt;=60 | &gt;60 e &lt;=100 | &gt;100 | alto |
+| Instalação/remoção/desativação de sistemas de armazenamento subterrâneo de combustíveis (m3) | &lt;=15 | &gt;15 e &lt;=30 | &gt;30 e &lt;=60 | &gt;60 e &lt;=100 | &gt;100 | alto |
+| TURISMO E ATIVIDADES CORRELATAS |  |  |  |  |  |  |
+| Complexo turístico e de lazer, inclusive parque temático (ha) | &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| Campo de golfe (ha) | &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| Hipódromo (ha) | &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| Autódromo (ha) | &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=25 | &gt;25 | alto |
+| Cartódromo (ha) | &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=25 | &gt;25 | alto |
+| Pista de motocross (ha) | &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=25 | &gt;25 | alto |
+
+151
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| Local para camping (ha) | &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| --- | --- | --- | --- | --- | --- | --- |
+| Parque náutico (ha) | &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| Parque de diversão (ha) | &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| Estádio (ha) | &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| ATIVIDADES DIVERSAS |  |  |  |  |  |  |
+| Loteamento residencial (ha) | &lt;=0,1 | &gt;0,1 e &lt;=0,5 | &gt;0,5 e &lt;=2 | &gt;2 e &lt;=10 | &gt;10 | médio |
+| Condomínios por unidades autônomas de habitação unifamiliar e multifamiliar e demais edificações (m2), a partir de 5.000m2 | &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=10000 | &gt;10000 e &lt;=20000 | &gt;20000 | médio |
+| Distrito/loteamento industrial (ha) | &lt;=0,5 | &gt;0,5 e &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 | alto |
+| Berçário/incubadora de microempresas (m2) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=50000 | &gt;50000 | baixo |
+| Shopping Center/Centro Comercial (m2) | &lt;=2000 | &gt;2000 e &lt;=10000 | &gt;10000 e &lt;=25000 | &gt;25000 e &lt;=50000 | &gt;50000 | alto |
+| Cemitério (ha) | &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=20 | &gt;20 e &lt;=100 | &gt;100 | médio |
+| Crematório (m2) | &lt;=2 | &gt;2 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=20 | &gt;20 | alto |
+| Complexo científico e tecnológico (m2) | &lt;=2000 | &gt;2000 e &lt;=10000 | &gt;10000 e &lt;=25000 | &gt;25000 e &lt;=50000 | &gt;50000 | alto |
+| Estabelecimento prisional (ha) | &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | alto |
+| Posto de lavagem de veículos (m2) | &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=2500 | &gt;2500 | médio |
+| Hospital, clínica médica, casas de saúde (m2) | &lt;=2500 | &gt;2500 e &lt;=5000 | &gt;5000 e &lt;=10000 | &gt;10000 e &lt;=50000 | &gt;50000 | alto |
+| Hospital e clínica veterinária, exceto alojamentos veterinários (m2), a partir de 2.000m2 | &lt;=2500 | &gt;2500 e &lt;=5000 | &gt;5000 e &lt;=10000 | &gt;10000 e &lt;=50000 | &gt;50000 | alto |
+| Laboratório de análises físico-químicas (m2) | &lt;=100 | &gt;100 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 e &lt;=5000 | &gt;5000 | médio |
+| Laboratório de análises biológicas (m2) | &lt;=100 | &gt;100 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 e &lt;=5000 | &gt;5000 | médio |
+| Laboratório de análises clínicas (m2) | &lt;=100 | &gt;100 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 e &lt;=5000 | &gt;5000 | médio |
+| Laboratório de radiologia e demais serviços de diagnóstico por imagem (m2) | &lt;=100 | &gt;100 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 e &lt;=5000 | &gt;5000 | médio |
+| Farmácia de manipulação e similares (m2), a partir de 100m² | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 | médio |
+| Laboratório industrial ou de testes (m2) | &lt;=100 | &gt;100 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 e &lt;=5000 | &gt;5000 | médio |
+| ATIVIDADE AGROPECUÁRIAS E CORRELATAS |  |  |  |  |  |  |
+| Área potencial a ser irrigada (arroz) (ha) | &lt;=20 | &gt;20 e &lt;=50 | &gt;50 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 | alto |
+| Área potencial a ser irrigada (outras culturas) (ha) | &lt;=20 | &gt;20 e &lt;=50 | &gt;50 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 | médio |
 
 152
 
->250 e <=500 >250 e <=500
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
 
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-Barragem/açude de irrigação (ha)
-
-<=5
-
-Canais de irrigação ou drenagem (km) Limpeza/manutenção de canais de irrigação ou drenagem (km) Diques para irrigação (km) Retificação de curso d'água para fins de irrigação (km)
-
-<=1 <=1 <=1 <=0,5
-
->5 e <=50 >50 e <=100
-
->100 e <=300 >7 e <=10 >7 e <=10 >7 e <=10 >5 e <=10
-
->1 e <=5 >5 e <=7 >1 e <=5 >5 e <=7 >1 e <=5 >5 e <=7 >0,5 e >2,5 e <=5 <=2,5 <=2,5 >2,5 e <=5 >5 e <=7 >7 e <=10 <=2,5 >2,5 e <=5 >5 e <=7 >7 e <=10 <=200 >200 e >500 e >1000 e <=500 <=1000 <=5000 <=200 >200 e >500 e >1000 e <=500 <=1000 <=5000 <=3000 >3000 e >6000 e >12000 e <=6000 <=12000 <=60000 <=6000 >6000 e >12000 e >36000 e <=12000 <=36000 <=60000 <=30000 >30000 e >60000 e >100000 e <= 60000 <=100000 <=160000 <=80 >80 e >400 e >1600 e <=400 <=1600 <=4000 <=80 >80 e >400 e >1600 e <=400 <=1600 <=4000 <=80 >80 e >400 e >1600 e <=400 <=1600 <=4000 <=80 >80 e >400 e >1600 e <=400 <=1600 <=4000 <=80 >80 e >400 e >1600 e <=400 <=1600 <=4000 <=100 >100 e >200 e >500 e <=200 <=500 <=2000 <=2 >2 e <=5 >5 e <=10 >10 e <=50 <=5 >5 e <=25 >25 e <=50 >50 e <=100 <=1 >1 e <=2,5 >2,5 e <=5 >5 e <=10 <=1000 >1000 e >2000 e >5000 e <=2000 <=5000 <=10000 <=0,5 >0,5 e <=1 >1 e <=2 >2 e <=5 <=20 >20 e <=50 >50 e <=250 >250 e <=500 <=20 >20 e <=50 >50 e <=250 >250 e <=500
-
-Canalização (revestimento de canais) (km) Arruamentos de propriedades (km) 2 Instalações de aviação em aeroportos (m ) 2
-
-Instalações de aviação agrícola em propriedades (m ) Criação de pequenos animais (cunicultura, etc.) (número de cabeças) Avicultura (capacidade instalada) (número de cabeças) Incubatório (aves de postura) (número de cabeças) Criação de suínos (ciclo completo) (número de cabeças) Criação de suínos (crecheiro) (número de cabeças) Criação de suínos (unidade de produção de leitões) (número de matrizes) Criação de suínos (em terminação) (número de cabeças) Criação de animais de médio porte (confinado) (número de cabeças) Criação de animais de grande porte (confinado) (número de cabeças) Piscicultura, sistema semi-intensivo (exceto produção de alevinos) (ha) Piscicultura, sistema extensivo (exceto produção de alevinos) (ha) Carcinicultura, malacocultura e outras (ha) 2 Ranicultura (m ) Unidades de produção de alevinos (ha) Poço de abastecimento de água para pulverização (ha) Projeto de assentamento e de colonização (ha)
+| Barragem/açude de irrigação (ha) | &lt;=5 | &gt;5 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=300 | &gt;300 | alto |
+| --- | --- | --- | --- | --- | --- | --- |
+| Canais de irrigação ou drenagem (km) | &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=7 | &gt;7 e &lt;=10 | &gt;10 | alto |
+| Limpeza/manutenção de canais de irrigação ou drenagem (km) | &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=7 | &gt;7 e &lt;=10 | &gt;10 | médio |
+| Diques para irrigação (km) | &lt;=1 | &gt;1 e &lt;=5 | &gt;5 e &lt;=7 | &gt;7 e &lt;=10 | &gt;10 | alto |
+| Retificação de curso d'água para fins de irrigação (km) | &lt;=0,5 | &gt;0,5 e &lt;=2,5 | &gt;2,5 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 | alto |
+| Canalização (revestimento de canais) (km) | &lt;=2,5 | &gt;2,5 e &lt;=5 | &gt;5 e &lt;=7 | &gt;7 e &lt;=10 | &gt;10 | alto |
+| Arruamentos de propriedades (km) | &lt;=2,5 | &gt;2,5 e &lt;=5 | &gt;5 e &lt;=7 | &gt;7 e &lt;=10 | &gt;10 | médio |
+| Instalações de aviação em aeroportos (m2) | &lt;=200 | &gt;200 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 | alto |
+| Instalações de aviação agrícola em propriedades (m2) | &lt;=200 | &gt;200 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 | alto |
+| Criação de pequenos animais (cunicultura, etc.) (número de cabeças) | &lt;=3000 | &gt;3000 e &lt;=6000 | &gt;6000 e &lt;=12000 | &gt;12000 e &lt;=60000 | &gt;60000 | médio |
+| Avicultura (capacidade instalada) (número de cabeças) | &lt;=6000 | &gt;6000 e &lt;=12000 | &gt;12000 e &lt;=36000 | &gt;36000 e &lt;=60000 | &gt;60000 | médio |
+| Incubatório (aves de postura) (número de cabeças) | &lt;=30000 | &gt;30000 e &lt;= 60000 | &gt;60000 e &lt;=100000 | &gt;100000 e &lt;=160000 | &gt;160000 | médio |
+| Criação de suínos (ciclo completo) (número de cabeças) | &lt;=80 | &gt;80 e &lt;=400 | &gt;400 e &lt;=1600 | &gt;1600 e &lt;=4000 | &gt;4000 | médio |
+| Criação de suínos (crecheiro) (número de cabeças) | &lt;=80 | &gt;80 e &lt;=400 | &gt;400 e &lt;=1600 | &gt;1600 e &lt;=4000 | &gt;4000 | médio |
+| Criação de suínos (unidade de produção de leitões) (número de matrizes) | &lt;=80 | &gt;80 e &lt;=400 | &gt;400 e &lt;=1600 | &gt;1600 e &lt;=4000 | &gt;4000 | médio |
+| Criação de suínos (em terminação) (número de cabeças) | &lt;=80 | &gt;80 e &lt;=400 | &gt;400 e &lt;=1600 | &gt;1600 e &lt;=4000 | &gt;4000 | médio |
+| Criação de animais de médio porte (confinado) (número de cabeças) | &lt;=80 | &gt;80 e &lt;=400 | &gt;400 e &lt;=1600 | &gt;1600 e &lt;=4000 | &gt;4000 | médio |
+| Criação de animais de grande porte (confinado) (número de cabeças) | &lt;=100 | &gt;100 e &lt;=200 | &gt;200 e &lt;=500 | &gt;500 e &lt;=2000 | &gt;2000 | médio |
+| Piscicultura, sistema semi-intensivo (exceto produção de alevinos) (ha) | &lt;=2 | &gt;2 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 e &lt;=50 | &gt;50 | médio |
+| Piscicultura, sistema extensivo (exceto produção de alevinos) (ha) | &lt;=5 | &gt;5 e &lt;=25 | &gt;25 e &lt;=50 | &gt;50 e &lt;=100 | &gt;100 | médio |
+| Carcinicultura, malacocultura e outras (ha) | &lt;=1 | &gt;1 e &lt;=2,5 | &gt;2,5 e &lt;=5 | &gt;5 e &lt;=10 | &gt;10 | médio |
+| Ranicultura (m2) | &lt;=1000 | &gt;1000 e &lt;=2000 | &gt;2000 e &lt;=5000 | &gt;5000 e &lt;=10000 | &gt;10000 | médio |
+| Unidades de produção de alevinos (ha) | &lt;=0,5 | &gt;0,5 e &lt;=1 | &gt;1 e &lt;=2 | &gt;2 e &lt;=5 | &gt;5 | médio |
+| Poço de abastecimento de água para pulverização (ha) | &lt;=20 | &gt;20 e &lt;=50 | &gt;50 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 | alto |
+| Projeto de assentamento e de colonização (ha) | &lt;=20 | &gt;20 e &lt;=50 | &gt;50 e &lt;=250 | &gt;250 e &lt;=500 | &gt;500 | alto |
 
 153
 
->300
-
-alto
-
->10 >10 >10 >10
-
-alto médio alto alto
-
->10 >10 >5000
-
-alto médio alto
-
->5000
-
-alto
-
->60000
-
-médio
-
->60000
-
-médio
-
->160000
-
-médio
-
->4000
-
-médio
-
->4000
-
-médio
-
->4000
-
-médio
-
->4000
-
-médio
-
->4000
-
-médio
-
->2000
-
-médio
-
->50 >100 >10 >10000
-
-médio médio médio médio
-
->5 >500
-
-médio alto
-
->500
-
-alto
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN
-
-Lei Complementar nº 7/73
-
-VEÍCULOS DE DIVULGAÇÃO E SIMILARES Letreiro (m²) Painel (m²) Painel eletrônico, triface e similares (m²) Tabuleta (outdoor) (m²) Anúncio em mobiliário urbano (m²) COMÉRCIO VAREJISTA E CORRELATOS COMÉRCIO DE ALIMENTOS E BEBIDAS E CORRELATOS 2 Supermercado/Hipermercado, a partir de 1.000m
-
-<=1000
-
->1000 e <=2500
-
->2500 e <=5000
-
->5000 e <=10000
-
->10000
-
-médio
-
-SERVIÇOS DE REPARAÇÃO, MANUTENÇÃO E OFICINAS CORRELATAS 2 Artigos de madeira, do mobiliário (imóveis, persianas, estofados, colchões, etc.) (m )
-
-<=100
-
->100 e <=500 >100 e <=500 >50 e <=100 >50 e <=100
-
->500 e <=1000 >500 e <=1000 >100 e <=500 >100 e <=500
-
->1000 e <=2500 >1000 e <=2500 >500 e <=2500 >500 e <=2500
-
->2500
-
-médio
-
->2500
-
-médio
-
->2500
-
-médio
-
->2500
-
-alto
-
->50 e <=100 >50 e <=100 >50 e <=100 >50 e <=100 >250 e <=1000 >250 e <=1000 >250 e <=1000
-
->100 e <=500 >100 e <=500 >100 e <=500 >100 e <=500 >1000 e <=5000 >1000 e <=5000 >1000 e <=5000
-
->500 e <=2500 >500 e <=2500 >500 e <=2500 >500 e <=2500 >5000 e <=40000 >5000 e <=40000 >5000 e <=40000
-
->2500
-
-médio
-
->2500
-
-médio
-
->2500
-
-médio
-
->2500
-
-médio
-
->40000
-
-alto
-
->40000
-
-alto
-
->40000
-
-alto
-
-<= 6
-
-<= 1
-
-Artigos de borracha (pneus, câmaras de ar e outros artigos) (m )
-
-<=100 2
-
-Veículos, inclusive caminhões, tratores e máquinas de terraplanagem (oficina mecânica) (m )
-
-<=50
-
-Reparação, manutenção e conservação que utilize processos ou operação de cobertura de superfícies metálicas e não metálicas, bem como de pintura ou galvanotécnicos (chapeação e 2 pintura) (m ) 2 Retificação de motores (m )
-
-<=50
-
-Reparação e manutenção de máquinas, aparelhos e equipamentos industriais, agrícolas e 2 máquinas de terraplanagem (m ) 2 Pintura de placas e letreiros (serviços de reparação e conservação) (m )
-
-<=50
-
-Lavagem e lubrificação (m )
-
-<=50
-
-<=50 <=50
-
-Recuperação de baterias (m )
-
-<=250 2
-
-Recuperação de produtos químicos (m )
-
-<=250
-
-Recuperação de metais (m )
-
-<=250
+UNIDADE I ASPECTOS GERAIS DO ISSQN Lei Complementar nº 7/73
+
+| VEÍCULOS DE DIVULGAÇÃO E SIMILARES |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Letreiro (m²) | &lt;= 6 | &gt; 6 e &lt;=15 | &gt;15 e &lt;=30 |  |  | baixo |
+| Painel (m²) |  |  | todos |  |  | baixo |
+| Painel eletrônico, triface e similares (m²) |  |  | todos |  |  | baixo |
+| Tabuleta (outdoor) (m²) |  |  | todos |  |  | baixo |
+| Anúncio em mobiliário urbano (m²) | &lt;= 1 | &gt; 1 e &lt;=2 | &gt;2 |  |  | baixo |
+| COMÉRCIO VAREJISTA E CORRELATOS |  |  |  |  |  |  |
+| COMÉRCIO DE ALIMENTOS E BEBIDAS E CORRELATOS |  |  |  |  |  |  |
+| Supermercado/Hipermercado, a partir de 1.000m2 | &lt;=1000 | &gt;1000 e &lt;=2500 | &gt;2500 e &lt;=5000 | &gt;5000 e &lt;=10000 | &gt;10000 | médio |
+| SERVIÇOS DE REPARAÇÃO, MANUTENÇÃO E OFICINAS CORRELATAS |  |  |  |  |  |  |
+| Artigos de madeira, do mobiliário (imóveis, persianas, estofados, colchões, etc.) (m2) | &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=2500 | &gt;2500 | médio |
+| Artigos de borracha (pneus, câmaras de ar e outros artigos) (m2) | &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=1000 | &gt;1000 e &lt;=2500 | &gt;2500 | médio |
+| Veículos, inclusive caminhões, tratores e máquinas de terraplanagem (oficina mecânica) (m2) | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=2500 | &gt;2500 | médio |
+| Reparação, manutenção e conservação que utilize processos ou operação de cobertura de superfícies metálicas e não metálicas, bem como de pintura ou galvanotécnicos (chapeação e pintura) (m2) | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=2500 | &gt;2500 | alto |
+| Retificação de motores (m2) | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=2500 | &gt;2500 | médio |
+| Reparação e manutenção de máquinas, aparelhos e equipamentos industriais, agrícolas e máquinas de terraplanagem (m2) | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=2500 | &gt;2500 | médio |
+| Pintura de placas e letreiros (serviços de reparação e conservação) (m2) | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=2500 | &gt;2500 | médio |
+| Lavagem e lubrificação (m2) | &lt;=50 | &gt;50 e &lt;=100 | &gt;100 e &lt;=500 | &gt;500 e &lt;=2500 | &gt;2500 | médio |
+| Recuperação de baterias (m2) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=40000 | &gt;40000 | alto |
+| Recuperação de produtos químicos (m2) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=40000 | &gt;40000 | alto |
+| Recuperação de metais (m2) | &lt;=250 | &gt;250 e &lt;=1000 | &gt;1000 e &lt;=5000 | &gt;5000 e &lt;=40000 | &gt;40000 | alto |
 
 154
 
-> 6 e <=15 >15 e <=30 todos todos todos > 1 e <=2 >2
-
-baixo baixo baixo baixo baixo
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-Tabela VI 703 Valores Anuais em Unidade Financeira Municipal (UFM), para Serviços de Licenciamento Ambiental no Município de Porto Alegre
-
-Tipo de Licença Licença Única Licença Prévia Licença de Instalação Licença de Operação
-
-Porte Mínimo B M A 40 45 X
-
-Porte e Grau de Poluição (B= Baixo; M= Médio; A= Alto) Porte Pequeno Porte Médio Porte Grande Porte Excepcional B M A B M A B M A B M A 90 120 X X X X X X X X X X
-
-20
-
-20
-
-25
-
-32
-
-40
-
-92
-
-115
-
-165
-
-230
-
-220
-
-330
-
-380
-
-315
-
-380
-
-605
-
-45
-
-55
-
-70
-
-90
-
-110
-
-250
-
-320
-
-455
-
-630
-
-610
-
-930 1050
-
-900
-
-1070
-
-1660
-
-25
-
-40
-
-60
-
-45
-
-75
-
-220
-
-160
-
-625
-
-600
-
-370
-
-800 1530
-
-580
-
-1410
-
-3050
-
-Tabela VII 704 Taxa de Autorizações Ambientais Diversas Tipo de Serviço Valor em UFM Declaração 30 Autorização 100 Termo de Recebimento 50
-
-Tabela VIII 705 Taxa de Fiscalização de Abertura do Pavimento das Vias Públicas e das Calçadas Faixas em m² Valor por Licença em UFMs 0 – 100 100 101 – 200 200 201 – 300 300 301 – 400 400 401 – 500 500 501 – 1000 1.000 1001 – acima 2.000
-
-703
-
-Tabela VI – Incluída pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016. 704 Tabela VII – Incluída pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. 705 Tabela VIII – Incluída pelo art. 2º da Lei Complementar nº 786/2015 (DOPA, 28/12/2015, Publicação em 29/12/2015) – Vigência a partir de 28/03/2016, conforme art. 3º da LC 786/2015. 155
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-Tabela IX 706 Tabela para lançamento do imposto predial, nos termos do § 1° do art. 5° da Lei Complementar 07/73. Espécie
-
-Predial
-
-Uso Residencial, exceto espaços de estacionamento individualizado em condomínios verticais ou horizontais
-
-Espaços de estacionamento individualizado de uso residencial em condomínios verticais ou horizontais
-
-Não Residencial, exceto espaços de estacionamento individualizado em condomínios verticais ou horizontais Espaços de estacionamento individualizado de uso não residencial em condomínios verticais ou horizontais
-
-Valor venal (UFM) menor ou igual a 14.946
-
-Alíquota (%) -
-
-maior que 14.946 e menor ou igual a 24.910
-
-0,40
-
-maior que 24.910 e menor ou igual a 74.729
-
-0,47
-
-maior que 74.729 e menor ou igual a 124.549
-
-0,55
-
-maior que 124.549 e menor ou igual a 186.823
-
-0,62
-
-maior que 186.823 e menor ou igual a 249.097
-
-0,70
-
-maior que 249.097 e menor ou igual a 747.291
-
-0,77
-
-maior que 747.291
-
-0,85
-
-menor ou igual a 2.490
-
-maior que 2.490 e menor ou igual a 24.910
-
-0,40
-
-maior que 24.910 e menor ou igual a 74.729
-
-0,47
-
-maior que 74.729 e menor ou igual a 124.549
-
-0,55
-
-maior que 124.549 e menor ou igual a 186.823
-
-0,62
-
-maior que 186.823 e menor ou igual a 249.097
-
-0,70
-
-maior que 249.097 e menor ou igual a 747.291
-
-0,77
-
-maior que 747.291
-
-0,85
-
-menor ou igual a 14.946 maior que 14.946
-
-0,80 707 Redação anterior: 1,00
-
-menor ou igual a 2.490 maior que 2.490
-
-0,80 708 Redação anterior: 1,00
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+Tabela VI 703
+
+Valores Anuais em Unidade Financeira Municipal (UFM), para Serviços de Licenciamento
+
+Ambiental no Município de Porto Alegre
+
+| Tipo de Licença | Porte e Grau de Poluição (B= Baixo; M= Médio; A= Alto) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Porte Mínimo |  |  | Porte Pequeno |  |  | Porte Médio |  |  | Porte Grande |  |  | Porte Excepcional |  |  |
+|  | B | M | A | B | M | A | B | M | A | B | M | A | B | M | A |
+| Licença Única | 40 | 45 | X | 90 | 120 | X | X | X | X | X | X | X | X | X | X |
+| Licença Prévia | 20 | 20 | 25 | 32 | 40 | 92 | 115 | 165 | 230 | 220 | 330 | 380 | 315 | 380 | 605 |
+| Licença de Instalação | 45 | 55 | 70 | 90 | 110 | 250 | 320 | 455 | 630 | 610 | 930 | 1050 | 900 | 1070 | 1660 |
+| Licença de Operação | 25 | 40 | 60 | 45 | 75 | 220 | 160 | 625 | 600 | 370 | 800 | 1530 | 580 | 1410 | 3050 |
+
+Tabela VII 704
+
+Taxa de Autorizações Ambientais Diversas
+
+| Tipo de Serviço | Valor em UFM |
+| --- | --- |
+| Declaração | 30 |
+| Autorização | 100 |
+| Termo de Recebimento | 50 |
+
+Tabela VIII 705
+
+Taxa de Fiscalização de Abertura do Pavimento das Vias Públicas e das Calçadas
+
+| Faixas em m² | Valor por Licença em UFMs |
+| --- | --- |
+| 0 – 100 | 100 |
+| 101 – 200 | 200 |
+| 201 – 300 | 300 |
+| 301 – 400 | 400 |
+| 401 – 500 | 500 |
+| 501 – 1000 | 1.000 |
+| 1001 – acima | 2.000 |
+
+703 Tabela VI – Incluída pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. A LC 760/15 alterou a vigência da LC 755, passando a ser 01-01-2016. 704 Tabela VII – Incluída pela LC 755/14, divulgada no DOPA de 31-12-14 e republicada no DOPA de 14-01-15. A republicação foi tornada sem efeito no DOPA do dia 22-01-15. 705 Tabela VIII – Incluída pelo art. 2º da Lei Complementar nº 786/2015 (DOPA, 28/12/2015, Publicação em 29/12/2015) – Vigência a partir de 28/03/2016, conforme art. 3º da LC 786/2015.
+
+155
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+Tabela IX 706
+
+Tabela para lançamento do imposto predial,
+
+nos termos do § 1° do art. 5° da Lei Complementar 07/73.
+
+| Espécie | Uso | Valor venal (UFM) | Alíquota (%) |
+| --- | --- | --- | --- |
+| Predial | Residencial, exceto espaços de estacionamento individualizado em condomínios verticais ou horizontais | menor ou igual a 14.946 | - |
+|  |  | maior que 14.946 e menor ou igual a 24.910 | 0,40 |
+|  |  | maior que 24.910 e menor ou igual a 74.729 | 0,47 |
+|  |  | maior que 74.729 e menor ou igual a 124.549 | 0,55 |
+|  |  | maior que 124.549 e menor ou igual a 186.823 | 0,62 |
+|  |  | maior que 186.823 e menor ou igual a 249.097 | 0,70 |
+|  |  | maior que 249.097 e menor ou igual a 747.291 | 0,77 |
+|  |  | maior que 747.291 | 0,85 |
+|  | Espaços de estacionamento individualizado de uso residencial em condomínios verticais ou horizontais | menor ou igual a 2.490 | - |
+|  |  | maior que 2.490 e menor ou igual a 24.910 | 0,40 |
+|  |  | maior que 24.910 e menor ou igual a 74.729 | 0,47 |
+|  |  | maior que 74.729 e menor ou igual a 124.549 | 0,55 |
+|  |  | maior que 124.549 e menor ou igual a 186.823 | 0,62 |
+|  |  | maior que 186.823 e menor ou igual a 249.097 | 0,70 |
+|  |  | maior que 249.097 e menor ou igual a 747.291 | 0,77 |
+|  |  | maior que 747.291 | 0,85 |
+|  | Não Residencial, exceto espaços de estacionamento individualizado em condomínios verticais ou horizontais | menor ou igual a 14.946 | - |
+|  |  | maior que 14.946 | 0,80 707 Redação anterior: 1,00 |
+|  | Espaços de estacionamento individualizado de uso não residencial em condomínios verticais ou horizontais | menor ou igual a 2.490 | - |
+|  |  | maior que 2.490 | 0,80 708 Redação anterior: 1,00 |
 
 Outras disposições: LC 859/2019:
 
-**Art. 14.** O valor do IPTU, calculado de acordo com o disposto nesta Lei Complementar, não poderá ter acréscimo superior à correção monetária aplicável somada aos valores percentuais abaixo, sendo:
+Art. 14. O valor do IPTU, calculado de acordo com o disposto nesta Lei Complementar, não poderá ter acréscimo superior à correção monetária aplicável somada aos valores percentuais abaixo, sendo:
 
 I – 30% (trinta por cento) para o ano de 2020;
 
@@ -10207,63 +7550,46 @@ IV – 20% (vinte por cento) para o ano de 2023;
 
 V – 20% (vinte por cento) para o ano de 2024; e
 
-VI – 20% (vinte por cento) para o ano de 2025. 706
+VI – 20% (vinte por cento) para o ano de 2025.
 
-Tabela IX – Incluída pelo art. 10 da Lei Complementar nº 859/2019. Alíquota não residencial – Redação dada pela Lei Complementar nº 912/2021. 708 Alíquota espaço de estacionamento não residencial – Redação dada pela Lei Complementar nº 912/2021. 156 707
+706 Tabela IX – Incluída pelo art. 10 da Lei Complementar nº 859/2019. 707 Alíquota não residencial – Redação dada pela Lei Complementar nº 912/2021. 708 Alíquota espaço de estacionamento não residencial – Redação dada pela Lei Complementar nº 912/2021.
 
-UNIDADE I
+156
 
-ASPECTOS GERAIS DO ISSQN E TFLF
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
 
-Lei Complementar nº 7/73
+§ 1º A referência para o acréscimo é o valor do imposto lançado no exercício imediatamente anterior.
 
-**§ 1º** A referência para o acréscimo é o valor do imposto lançado no exercício imediatamente anterior.
+§ 2º Caso haja alteração de dados cadastrais do imóvel nos exercícios a que se referem os incs. I a VI do caput deste artigo, o valor utilizado para apuração do crédito tributário calculado para o exercício anterior corresponderá ao valor obtido considerando-se a nova situação cadastral.
 
-**§ 2º** Caso haja alteração de dados cadastrais do imóvel nos exercícios a que se referem os incs. I a VI do caput deste artigo, o valor utilizado para apuração do crédito tributário calculado para o exercício anterior corresponderá ao valor obtido considerando-se a nova situação cadastral.
+§ 3º A partir de 2026, inclusive, não serão mais aplicados os limites de acréscimo dispostos nos incs. I a VI do caput deste artigo, ocasião em que o valor do tributo passará a ser o resultado da multiplicação do valor venal do imóvel pelas alíquotas correspondentes, nos termos dos arts. 5º a 10 da Lei Complementar nº 7, de 1973.
 
-**§ 3º** A partir de 2026, inclusive, não serão mais aplicados os limites de acréscimo dispostos nos incs. I a VI do caput deste artigo, ocasião em que o valor do tributo passará a ser o resultado da multiplicação do valor venal do imóvel pelas alíquotas correspondentes, nos termos dos arts. 5º a 10 da Lei Complementar nº 7, de 1973.
-
-**Art. 15.** A alíquota para a faixa de valor venal maior que 14.946 (quatorze mil, novecentas e quarenta e seis) UFMs do IPTU dos imóveis prediais não residenciais, constante na Tabela IX anexa à Lei Complementar nº 7, de 1973, será de:
+Art. 15. A alíquota para a faixa de valor venal maior que 14.946 (quatorze mil, novecentas e quarenta e seis) UFMs do IPTU dos imóveis prediais não residenciais, constante na Tabela IX anexa à Lei Complementar nº 7, de 1973, será de:
 
 I – 0,8% (zero vírgula oito por cento) para os anos de 2020, 2021 e 2022; e
 
 II – 0,9% (zero vírgula nove por cento) para os anos de 2023, 2024 e 2025.
 
-**Art. 16.** Para os imóveis prediais não residenciais utilizados exclusivamente como hotéis e localizados nos bairros Centro Histórico, Floresta, São Geraldo, Navegantes, Humaitá e Farrapos, a alíquota para a faixa de valor venal maior que 14.946 (quatorze mil, novecentas e quarenta e seis) UFMs, constante na Tabela IX anexa à Lei Complementar nº 7, de 1973, será de 0,6% (zero vírgula seis por cento) para os anos de 2020 a 2025.
+Art. 16. Para os imóveis prediais não residenciais utilizados exclusivamente como hotéis e localizados nos bairros Centro Histórico, Floresta, São Geraldo, Navegantes, Humaitá e Farrapos, a alíquota para a faixa de valor venal maior que 14.946 (quatorze mil, novecentas e quarenta e seis) UFMs, constante na Tabela IX anexa à Lei Complementar nº 7, de 1973, será de 0,6% (zero vírgula seis por cento) para os anos de 2020 a 2025.
 
-Tabela X 709 Tabela para lançamento do imposto territorial, nos termos do § 3° do art. 5° da Lei Complementar 07/73. Espécie
+Tabela X 709
 
-Divisão Fiscal 1
+Tabela para lançamento do imposto territorial,
 
-Territorial
+nos termos do § 3° do art. 5° da Lei Complementar 07/73.
 
-2 3
-
-Valor venal (UFM)
-
-Alíquota (%)
-
-menor ou igual a 14.946
-
-maior que 14.946
-
-3,00
-
-menor ou igual a 14.946
-
-maior que 14.946
-
-2,00
-
-menor ou igual a 14.946
-
-maior que 14.946
-
-1,00
+| Espécie | Divisão Fiscal | Valor venal (UFM) | Alíquota (%) |
+| --- | --- | --- | --- |
+| Territorial | 1 | menor ou igual a 14.946 | - |
+|  |  | maior que 14.946 | 3,00 |
+|  | 2 | menor ou igual a 14.946 | - |
+|  |  | maior que 14.946 | 2,00 |
+|  | 3 | menor ou igual a 14.946 | - |
+|  |  | maior que 14.946 | 1,00 |
 
 Outras disposições: LC 859/2019:
 
-**Art. 14.** O valor do IPTU, calculado de acordo com o disposto nesta Lei Complementar, não poderá ter acréscimo superior à correção monetária aplicável somada aos valores percentuais abaixo, sendo:
+Art. 14. O valor do IPTU, calculado de acordo com o disposto nesta Lei Complementar, não poderá ter acréscimo superior à correção monetária aplicável somada aos valores percentuais abaixo, sendo:
 
 I – 30% (trinta por cento) para o ano de 2020;
 
@@ -10275,345 +7601,498 @@ IV – 20% (vinte por cento) para o ano de 2023;
 
 V – 20% (vinte por cento) para o ano de 2024; e
 
-VI – 20% (vinte por cento) para o ano de 2025. 709
+VI – 20% (vinte por cento) para o ano de 2025.
 
-Tabela X – Incluída pelo art. 10 da Lei Complementar nº 859/2019. 157
+709 Tabela X – Incluída pelo art. 10 da Lei Complementar nº 859/2019.
 
-UNIDADE I
+157
 
-ASPECTOS GERAIS DO ISSQN E TFLF
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
 
-Lei Complementar nº 7/73
+§ 1º A referência para o acréscimo é o valor do imposto lançado no exercício imediatamente anterior.
 
-**§ 1º** A referência para o acréscimo é o valor do imposto lançado no exercício imediatamente anterior.
+§ 2º Caso haja alteração de dados cadastrais do imóvel nos exercícios a que se referem os incs. I a VI do caput deste artigo, o valor utilizado para apuração do crédito tributário calculado para o exercício anterior corresponderá ao valor obtido considerando-se a nova situação cadastral.
 
-**§ 2º** Caso haja alteração de dados cadastrais do imóvel nos exercícios a que se referem os incs. I a VI do caput deste artigo, o valor utilizado para apuração do crédito tributário calculado para o exercício anterior corresponderá ao valor obtido considerando-se a nova situação cadastral.
+§ 3º A partir de 2026, inclusive, não serão mais aplicados os limites de acréscimo dispostos nos incs. I a VI do caput deste artigo, ocasião em que o valor do tributo passará a ser o resultado da multiplicação do valor venal do imóvel pelas alíquotas correspondentes, nos termos dos arts. 5º a 10 da Lei Complementar nº 7, de 1973.
 
-**§ 3º** A partir de 2026, inclusive, não serão mais aplicados os limites de acréscimo dispostos nos incs. I a VI do caput deste artigo, ocasião em que o valor do tributo passará a ser o resultado da multiplicação do valor venal do imóvel pelas alíquotas correspondentes, nos termos dos arts. 5º a 10 da Lei Complementar nº 7, de 1973.
+Tabela XI 710
 
-Tabela XI 710 Redução do valor venal das construções, de acordo com o ano-base de construção.
+Redução do valor venal das construções, de acordo com o ano-base de construção.
 
-Idade (anos)
-
-Faixa de Idade
-
-% de redução Madeira
-
-Demais Tipos Construtivos, exceto Madeira
-
-Até 5
-
-6 a 15
-
-20
-
-16 a 25
-
-35
-
-15
-
-26 a 40
-
-45
-
-25
-
-41 a 60
-
-55
-
-35
-
-Mais de 60
-
-65
-
-45
+| Idade (anos) | Faixa de Idade | % de redução |  |
+| --- | --- | --- | --- |
+|  |  | Madeira | Demais Tipos Construtivos, exceto Madeira |
+| Até 5 | 1 | 0 | 0 |
+| 6 a 15 | 2 | 20 | 5 |
+| 16 a 25 | 3 | 35 | 15 |
+| 26 a 40 | 4 | 45 | 25 |
+| 41 a 60 | 5 | 55 | 35 |
+| Mais de 60 | 6 | 65 | 45 |
 
 Tabela XII 711
 
-Item/Subi tem 1 1.01 1.02 1.03
-
-1.04
-
-1.05 710 711
-
-Descrição do Serviço
-
-Alíquota (5%, se não previsto)
-
-Serviços de informática e congêneres. Análise e desenvolvimento de sistemas. 2% Programação. 2% Processamento, armazenamento ou hospedagem de Processamento de dados, textos, imagens, vídeos, páginas eletrônicas, dados e outros aplicativos e sistemas de informação, entre outros serviços de formatos, e congêneres. processamento: 5% Demais serviços: 2% Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será 2% executado, incluindo tablets, smartphones e congêneres. Licenciamento ou cessão de direito de uso de 2%
-
-Tabela XI – Incluída pelo art. 10 da Lei Complementar nº 859/2019. Tabela XII – Incluída pela LC 966/2022. Vigência a partir de 01.01.2023. 158
-
-UNIDADE I
-
-1.06 1.07 1.08 1.09
-
-2 2.01
-
-3 3.02 3.03
-
-3.04
-
-3.05
-
-4 4.01 4.02
-
-4.03
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-programas de computação. Assessoria e consultoria em informática. 2% Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de 2% computação e bancos de dados. Planejamento, confecção, manutenção e atualização 2% de páginas eletrônicas. Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de conteúdos pelas prestadoras 2% de Serviço de Acesso Condicionado, de que trata a Lei Federal nº 12.485, de 12 de setembro de 2011, sujeita ao ICMS) Serviços de pesquisas e desenvolvimento de qualquer natureza. Serviços de pesquisas e desenvolvimento de qualquer Regra geral: 5% natureza. Serviços de pesquisas e desenvolvimento na área de tecnologia em saúde, devidamente certificados: 2%, até 31 de dezembro de 2022 Serviços prestados mediante locação, cessão de direito de uso e congêneres. Cessão de direito de uso de marcas e de sinais de 5% propaganda. Exploração de salões de festas, centro de convenções, Regra geral: 5% escritórios virtuais, stands, quadras esportivas, Serviços prestados estádios, ginásios, auditórios, casas de espetáculos, exclusivamente na parques de diversões, canchas e congêneres, para realização de realização de eventos ou negócios de qualquer eventos: 2%, até natureza. 31 de dezembro de 2036 Locação, sublocação, arrendamento, direito de 2% até 31 de passagem ou permissão de uso, compartilhado ou não, dezembro de 2036 de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. Cessão de andaimes, palcos, coberturas e outras Regra geral: 5% Serviços ligados estruturas de uso temporário. exclusivamente a eventos, não abrangendo serviços ligados à construção civil: 2% até 31 de dezembro de 2036 Serviços de saúde, assistência médica e congêneres. Medicina e biomedicina. 2% Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultra-sonografia, 2% ressonância magnética, radiologia, tomografia e congêneres. Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, 2% 159
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-ambulatórios e congêneres. 4.04 4.05 4.06 4.07 4.08 4.09 4.10 4.11 4.12 4.13 4.14 4.15 4.16 4.17 4.18 4.19 4.20 4.21 4.22 4.23
-
-5 5.01 5.02 5.03 5.04 5.05 5.06 5.07 5.08 5.09 6 6.01 6.02 6.03
-
-Instrumentação cirúrgica. 2% Acupuntura. 2% Enfermagem, inclusive serviços auxiliares. 2% Serviços farmacêuticos. 2% Terapia ocupacional, fisioterapia e fonoaudiologia. 2% Terapias de qualquer espécie, destinadas ao 2% tratamento físico, orgânico e mental. Nutrição. 2% Obstetrícia. 2% Odontologia. 2% Ortóptica. 2% Próteses sob encomenda. 2% Psicanálise. 2% Psicologia. 2% Casas de repouso e de recuperação, creches, asilos e 2% congêneres. Inseminação artificial, fertilização "in vitro" e 2% congêneres. Bancos de sangue, leite, pele, olhos, óvulos, sêmen e 2% congêneres. Coleta de sangue, leite, tecidos, sêmen, órgãos e 2% materiais biológicos de qualquer espécie. Unidade de atendimento, assistência ou tratamento 2% móvel e congêneres. Planos de medicina de grupo ou individual e convênios 3,5% para prestação de assistência médica, hospitalar, odontológica e congêneres. Outros planos de saúde que se cumpram por meio de serviços de terceiros contratados, credenciados, 3,5% cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário. Serviços de medicina e assistência veterinária e congêneres. Medicina veterinária e zootecnia. 5% Hospitais, clínicas, ambulatórios, prontos-socorros e 5% congêneres na área veterinária. Laboratórios de análises na área veterinária. 5% Inseminação artificial, fertilização "in vitro" e 2%, até 31 de congêneres. dezembro de 2036 Bancos de sangue e de órgãos e congêneres. 2%, até 31 de dezembro de 2036 Coleta de sangue, leite, tecidos, sêmen, órgãos e 2% até 31 de materiais biológicos de qualquer espécie. dezembro de 2036 Unidade de atendimento, assistência ou tratamento 2%, até 31 de dezembro de 2036 móvel e congêneres. Guarda, tratamento, amestramento, embelezamento, 5% alojamento e congêneres. Planos de atendimento e assistência médico5% veterinária. Serviços de cuidados pessoais, estética, atividades físicas e congêneres. Barbearia, cabeleireiros, manicuros, pedicuros e 5% congêneres. Esteticistas, tratamento de pele, depilação e 5% congêneres. Banhos, duchas, sauna, massagens e congêneres. 2%, até 31 de dezembro de 2036 160
-
-UNIDADE I
-
-6.04 6.05 6.06 7 7.01 7.02
-
-7.03
-
-7.04 7.05
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-Ginástica, dança, esportes, natação, artes marciais e 3% demais atividades físicas. Centros de emagrecimento, spa e congêneres. 5% Aplicação de tatuagens, piercings e congêneres. 2%, até 31 de dezembro de 2036 Serviços relativos a engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres. Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres. 5% Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive 4% sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem 2,5% até 31 de e a instalação e montagem de produtos, peças e dezembro de 2038 712 (vigência a partir equipamentos (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços fora do local da de 01.06.2024) prestação dos serviços, que fica sujeito ao ICMS). Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de 2% anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia. Demolição. 4% Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o 4% fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, 2,5% até 31 de que fica sujeito ao ICMS). dezembro de 2038 713
-
-(vigência a partir de 01.06.2024)
-
-7.06
-
-7.07 7.08 7.09 7.10
-
-7.11 7.12 712 713
-
-Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, 5% divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço. Recuperação, raspagem, polimento e lustração de 2%, até 31 de pisos e congêneres. dezembro de 2036 Calafetação. 2%, até 31 de dezembro de 2036 Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, 5% rejeitos e outros resíduos quaisquer. Limpeza, manutenção e conservação de vias e Limpeza de vias e logradouros públicos, imóveis, chaminés, piscinas, logradouros parques, jardins e congêneres. públicos, parques, jardins, imóveis, chaminés, piscinas e congêneres: 2,5% Demais serviços: 5% Decoração e jardinagem, inclusive corte e poda de 5% árvores. Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos. 5%
-
-Alíquota do subitem 7.02 – alterada pela LC 998/2023 (Vigência a partir de 01.06.2024). Alíquota do subitem 7.05 – alterada pela LC 998/2023 (Vigência a partir de 01.06.2024). 161
-
-UNIDADE I
-
-7.13 7.16
-
-7.17 7.18 7.19 7.20
-
-7.21
-
-7.22 8 8.01
-
-8.02 9 9.01
-
-9.02 9.03 10 10.01
-
-10.02
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres. 5% Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e serviços congêneres indissociáveis da 5% formação, da manutenção e da colheita de florestas, para quaisquer fins e por quaisquer meios. Escoramento, contenção de encostas e serviços 5% congêneres. Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres. 5% Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo. 2% Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, 2% batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres. Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, 2%, até 31 de estimulação e outros serviços relacionados com a dezembro de 2036 exploração e explotação de petróleo, gás natural e de outros recursos minerais. Nucleação e bombardeamento de nuvens e 2%, até 31 de congêneres. dezembro de 2036 Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza. Ensino regular pré-escolar, fundamental, médio e 4,5% em 2023 e superior. 4% a partir de 2024 até 31 de dezembro de 2036 Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer 5% natureza. Serviços relativos à hospedagem, turismo, viagens e congêneres. Hospedagem de qualquer natureza em hotéis, "apartservice" condominiais, flat, apart-hotéis, hotéis residência, "residence-service", "suite service", hotelaria marítima, motéis, pensões e congêneres; 5% ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços). Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, 5% viagens, excursões, hospedagens e congêneres. Guias de turismo. 2%, até 31 de dezembro de 2036 Serviços de intermediação e congêneres. Agenciamento, corretagem ou intermediação de Serviços de câmbio, de seguros, de cartões de crédito, de planos agenciamento, de saúde e de planos de previdência privada. corretagem e intermediação de seguros, inclusive estipulante: 3%. Demais serviços: 5% Agenciamento, corretagem ou intermediação de títulos 162
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-em geral, valores mobiliários e contratos quaisquer. 10.03 10.04 10.05
-
-10.06 10.07 10.08 10.09 10.10 11 11.01 11.02 11.03 11.04 11.05
-
-12 12.01 12.02
-
-12.03 12.04
-
-Lei Complementar nº 7/73
-
-5%
-
-Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária. 5% Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de 5% franquia (franchising) e de faturização (factoring). Agenciamento, corretagem ou intermediação de bens Serviços de móveis ou imóveis, não abrangidos em outros itens ou agenciamento, subitens, inclusive aqueles realizados no âmbito de corretagem ou Bolsas de Mercadorias e Futuros, por quaisquer meios. intermediação na compra, venda e aluguel de bens imóveis não abrangidos em outros itens ou subitens: 4%. Demais serviços: 5%. Agenciamento marítimo. 5% Agenciamento de notícias. 5% Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. 3% Representação de qualquer natureza, inclusive Regra geral: 5% comercial. Representação comercial: 2% Distribuição de bens de terceiros. 2%, até 31 de dezembro de 2036 Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres. Guarda e estacionamento de veículos terrestres 5% automotores, de aeronaves e de embarcações. Vigilância, segurança ou monitoramento de bens, 2,5% pessoas e semoventes. Escolta, inclusive de veículos e cargas. 5% Armazenamento, depósito, carga, descarga, arrumação 5% e guarda de bens de qualquer espécie. Serviços relacionados ao monitoramento e ao rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, 5% inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza. Serviços de diversões, lazer, entretenimento e congêneres. Espetáculos teatrais. 2%, até 31 de dezembro de 2036 Exibições cinematográficas. Regra geral: 5% Serviços de cinemas prestados em locais com até 04 (quatro) salas de exibição: 3% Espetáculos circenses. 2%, até 31 de dezembro de 2036 Programas de auditório. 2%, até 31 de dezembro de 2036 163
-
-UNIDADE I
-
-12.05 12.06 12.07
-
-12.08 12.09 12.10 12.11 12.12 12.13
-
-12.14 12.15 12.16 12.17 13 13.02 13.03 13.04 13.05
-
-14 14.01
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Parques de diversões, centros de lazer e congêneres.
-
-Lei Complementar nº 7/73
-
-2%, até 31 de dezembro de 2036 Boates, "taxi-dancing" e congêneres. 5% Shows, "ballet", danças, desfiles, bailes, óperas, Shows, ballet, concertos, recitais, festivais e congêneres. danças, desfiles, bailes, óperas, concertos e recitais quando realizados em locais com capacidade para até 2.000 (dois mil) espectadores: 2% Demais serviços: 2%, até 31 de dezembro de 2036 Feiras, exposições, congressos e congêneres. 2% até 31 de dezembro de 2036 Bilhares, boliches e diversões eletrônicas ou não. 5% Corridas e competições de animais. 2% até 31 de dezembro de 2036 Competições esportivas ou de destreza física ou 2% até 31 de intelectual, com ou sem a participação do espectador dezembro de 2036 Execução de música. 2%, até 31 de dezembro de 2036 Produção, mediante ou sem encomenda prévia, de 2%, até 31 de eventos, espetáculos, entrevistas, shows, "ballet", dezembro de 2036 danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. Fornecimento de música para ambientes fechados ou 2% até 31 de não, mediante transmissão por qualquer processo. dezembro de 2036 Desfiles de blocos carnavalescos ou folclóricos, trios 2% até 31 de elétricos e congêneres. dezembro de 2036 Exibição de filmes, entrevistas, musicais, espetáculos, 5% shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. Recreação e animação, inclusive em festas e eventos 2% até 31 de de qualquer natureza. dezembro de 2036 Serviços relativos a fonografia, fotografia, cinematografia e reprografia. Fonografia ou gravação de sons, inclusive trucagem, 5% dublagem, mixagem e congêneres. Fotografia e cinematografia, inclusive revelação, 5% ampliação, cópia, reprodução, trucagem e congêneres. Reprografia, microfilmagem e digitalização. 5% Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer 2,5% forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. Serviços relativos a bens de terceiros. Lubrificação, limpeza, lustração, revisão, carga e Regra geral: 5% recarga, conserto, restauração, blindagem, Manutenção de manutenção e conservação de máquinas, veículos, aeronaves e seus 164
-
-UNIDADE I
-
-14.02 14.03 14.04 14.05
-
-14.06
-
-14.07 14.08 14.09 14.10 14.11 14.12 14.13 14.14 15 15.01
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-aparelhos, equipamentos, motores, elevadores ou de componentes: 2% qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). Assistência técnica. 5% Recondicionamento de motores (exceto peças e partes 2%, até 31 de empregadas, que ficam sujeitas ao ICMS). dezembro de 2036 Recauchutagem ou regeneração de pneus. 3% Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, 5% plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer. Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, 5% prestados ao usuário final, exclusivamente com material por ele fornecido. Colocação de molduras e congêneres. 2%, até 31 de dezembro de 2036 Encadernação, gravação e douração de livros, revistas 2%, até 31 de e congêneres. dezembro de 2036 Alfaiataria e costura, quando o material for fornecido 2%, até 31 de pelo usuário final, exceto aviamento. dezembro de 2036 Tinturaria e lavanderia. 5% Tapeçaria e reforma de estofamentos em geral. 2%, até 31 de dezembro de 2036 Funilaria e lanternagem. 5% Carpintaria e serralheria. 2%, até 31 de dezembro de 2036 Guincho intramunicipal, guindaste e içamento. 2%, até 31 de dezembro de 2036 Serviços relacionados ao setor bancário ou financeiro, inclusive aqueles prestados por instituições financeiras autorizadas a funcionar pela União ou por quem de direito. Administração de fundos quaisquer, de consórcio, de 3% em 2024, 2,5% cartão de crédito ou débito e congêneres, de carteira de 1º de janeiro a de clientes, de cheques pré-datados e congêneres. 31 de dezembro de 2025 e 2% a partir de 1º de janeiro de 2026. 714 Redação anterior: 5%
-
-15.02
-
-15.03 15.04 15.05
-
-714
-
-Abertura de contas em geral, inclusive conta-corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a 5% manutenção das referidas contas ativas e inativas. Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de 5% bens e equipamentos em geral. Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de 5% capacidade financeira e congêneres. Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no 5% Cadastro de Emitentes de Cheques sem Fundos - CCF ou em quaisquer outros bancos cadastrais.
-
-Subitem 15.01 – alíquotas alteradas pela LC 995/2023. Vigência a partir de 01.01.2024. 165
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-15.06
-
-Emissão, reemissão e fornecimento de avisos, 3% em 2024, 2,5% comprovantes e documentos em geral; abono de de 1º de janeiro a firmas; coleta e entrega de documentos, bens e 31 de dezembro valores; comunicação com outra agência ou com a de 2025 e 2% a administração central; licenciamento eletrônico de partir de 1º de veículos; transferência de veículos; agenciamento janeiro de 2026. 715 fiduciário ou depositário; devolução de bens em Redação anterior: custódia.
-
-15.07
-
-Acesso, movimentação, atendimento e consulta a 5% contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo. Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, 5% concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins. Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de 2% contrato, e demais serviços relacionados ao arrendamento mercantil (leasing). Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; 5% fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral. Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de 5% títulos, e demais serviços a eles relacionados. Custódia em geral, inclusive de títulos e valores 5% mobiliários. Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, 5% cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio. Fornecimento, emissão, reemissão, renovação e 3% em 2024, 2,5% manutenção de cartão magnético, cartão de crédito, de 1º de janeiro a cartão de débito, cartão-salário e congêneres. 31 de dezembro de 2025 e 2% a
-
-5%
-
-15.08
-
-15.09
-
-15.10
-
-15.11 15.12 15.13
-
-15.14
-
-715
-
-Subitem 15.06 – alíquotas alteradas pela LC 995/2023. Vigência a partir de 01.01.2024. 166
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-partir de 1º de janeiro de 2026. 716 Redação anterior: 5%
-
-15.15
-
-Compensação de cheques e títulos quaisquer; serviços 3% em 2024, 2,5% relacionados a depósito, inclusive depósito identificado, de 1º de janeiro a a saque de contas quaisquer, por qualquer meio ou 31 de dezembro processo, inclusive em terminais eletrônicos e de de 2025 e 2% a atendimento. partir de 1º de janeiro de 2026. 717 Redação anterior: 5%
-
-15.16
-
-15.17 15.18
-
-16 16.01
-
-16.02 17 17.01
-
-17.02
-
-716 717
-
-Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; 5% serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, 5% avulso ou por talão. Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e 5% renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. Serviços de transporte de natureza municipal. Serviços de transporte coletivo municipal rodoviário, Regra geral: 5% metroviário, ferroviário e aquaviário de passageiros. Serviços metroviários e aquaviários de transporte de pessoas e serviço de transporte seletivo (lotação): 2,5% Outros serviços de transporte de natureza municipal. 5% Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres. Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados 5% e informações de qualquer natureza, inclusive cadastro e similares. Datilografia, digitação, estenografia, expediente, Regra geral: 5% secretaria em geral, resposta audível, redação, edição, Serviços interpretação, revisão, tradução, apoio e infra-estrutura realizados pelos administrativa e congêneres. centros de contato (contact centers), com a interveniência do usuário ou do destinatário final
-
-Subitem 15.14 – alíquotas alteradas pela LC 995/2023. Vigência a partir de 01.01.2024. Subitem 15.15 – alíquotas alteradas pela LC 995/2023. Vigência a partir de 01.01.2024. 167
-
-UNIDADE I
-
-17.03 17.04 17.05
-
-17.06
-
-17.08 17.09 17.10 17.11 17.12
-
-17.13 17.14 17.15 17.16 17.17 17.18 17.19 17.20 17.21 17.22
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-do serviço, tais como atendimento ao cliente, televendas, telemarketing, pesquisas de mercado, suporte técnico, ouvidoria, recuperação de créditos e confirmação de cadastro, por meio de contato telefônico, da web, de chat ou de email: 2%, até 31 de dezembro de 2036 ou 5%
-
-Planejamento, coordenação, programação organização técnica, financeira ou administrativa. Recrutamento, agenciamento, seleção e colocação de 5% mão-de-obra. Fornecimento de mão-de-obra, mesmo em caráter Regra geral: 5% temporário, inclusive de empregados ou trabalhadores, Serviços de avulsos ou temporários, contratados pelo prestador de portaria e serviço. recepção: 2,5% Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de 3% publicidade, elaboração de desenhos, textos e demais materiais publicitários. Franquia (franchising). 3%, até 31 de dezembro de 2036 Perícias, laudos, exames técnicos e análises técnicas. 5% Planejamento, organização e administração de feiras, 2%, até 31 de exposições, congressos e congêneres. dezembro de 2036 Organização de festas e recepções; bufê (exceto o 2%, até 31 de fornecimento de alimentação e bebidas, que fica sujeito dezembro de 2036 ao ICMS). Administração em geral, inclusive de bens e negócios Regra geral: 5% de terceiros. Administração de imóveis e de condomínios: 4% Leilão e congêneres. 2%, até 31 de dezembro de 2036 Advocacia. 5% Arbitragem de qualquer espécie, inclusive jurídica. 2%, até 31 de dezembro de 2036 Auditoria. 5% Análise de Organização e Métodos. 2%, até 31 de dezembro de 2036 Atuária e cálculos técnicos de qualquer natureza. 5% Contabilidade, inclusive serviços técnicos e auxiliares. 5% Consultoria e assessoria econômica ou financeira. 5% Estatística. 2%, até 31 de dezembro de 2036 Cobrança em geral. Regra geral: 5% Cobrança em geral realizada por 168
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-centro de contato (contact center): 2%, até 31 de dezembro de 2036 17.23
-
-17.24 17.25
-
-18 18.01
-
-19
-
-19.01
-
-20 20.01
-
-20.02
-
-20.03
-
-21 21.01 22 22.01
-
-Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em 5% geral, relacionados a operações de faturização (factoring). Apresentação de palestras, conferências, seminários e 5% congêneres. Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio (exceto em livros, jornais e periódicos e nas modalidades de 5% serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita). Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e 5% gerência de riscos seguráveis e congêneres. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes 5% de títulos de capitalização e congêneres. Serviços portuários, aeroportuários, ferroportuários, de terminais rodoviários, ferroviários e metroviários. Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços 5% acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres. Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de 5% aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres. Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, 5% mercadorias, inclusive suas operações, logística e congêneres. Serviços de registros públicos, cartorários e notariais. Serviços de registros públicos, cartorários e notariais. 5% Serviços de exploração de rodovia. Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e 5% 169
-
-UNIDADE I
-
-23 23.01 24 24.01 25 25.01
-
-25.02 25.03 25.04 25.05 26 26.01
-
-27 27.01 28 28.01 29 29.01 30 30.01 31 31.01 32 32.01 33 33.01 34 34.01
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. Serviços de programação e comunicação visual, desenho industrial e congêneres. Serviços de programação e comunicação visual, 5% desenho industrial e congêneres. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, "banners", adesivos e congêneres. Serviços de chaveiros, confecção de carimbos, placas, 2%, até 31 de sinalização visual, "banners", adesivos e congêneres. dezembro de 2036 Serviços funerários. Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; 5% fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. Translado intramunicipal e cremação de corpos e 5% partes de corpos cadavéricos. Planos ou convênios funerários. 5% Manutenção e conservação de jazigos e cemitérios. 2%, até 31 de dezembro de 2036 Cessão de uso de espaços em cemitérios para 2%, até 31 de sepultamento. dezembro de 2036 Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; "courrier" e congêneres. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou 5% valores, inclusive pelos correios e suas agências franqueadas; "courrier" e congêneres. Serviços de assistência social. Serviços de assistência social. 2%, até 31 de dezembro de 2036 Serviços de avaliação de bens e serviços de qualquer natureza. Serviços de avaliação de bens e serviços de qualquer 5% natureza. Serviços de biblioteconomia. Serviços de biblioteconomia. 2%, até 31 de dezembro de 2036 Serviços de biologia, biotecnologia e química. Serviços de biologia, biotecnologia e química. 5% Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e 5% congêneres. Serviços de desenhos técnicos. Serviços de desenhos técnicos. 5% Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. Serviços de desembaraço aduaneiro, comissários, 5% despachantes e congêneres. Serviços de investigações particulares, detetives e congêneres. Serviços de investigações particulares, detetives e 2%, até 31 de 170
-
-UNIDADE I
-
-35 35.01 36 36.01 37 37.01 38 38.01 39 39.01 40 40.01
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Lei Complementar nº 7/73
-
-congêneres. dezembro de 2036 Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. Serviços de reportagem, assessoria de imprensa, 5% jornalismo e relações públicas. Serviços de meteorologia. Serviços de meteorologia. 2%, até 31 de dezembro de 2036 Serviços de artistas, atletas, modelos e manequins. Serviços de artistas, atletas, modelos e manequins. 2%, até 31 de dezembro de 2036 Serviços de museologia. Serviços de museologia. 2%, até 31 de dezembro de 2036 Serviços de ourivesaria e lapidação. Serviços de ourivesaria e lapidação (quando o material 2%, até 31 de for fornecido pelo tomador do serviço). dezembro de 2036 Serviços relativos a obras de arte sob encomenda. Serviços relativos a obras de arte sob encomenda. 2%, até 31 de dezembro de 2036
+|  | Item/Subi |  | Descrição do Serviço |  |  | Alíquota (5%, se |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | tem |  |  |  |  | não previsto) |  |
+|  | 1 |  |  | Serviços de informática e congêneres. |  |  |  |
+| 1.01 |  |  | Análise e desenvolvimento de sistemas. |  | 2% |  |  |
+| 1.02 |  |  | Programação. |  | 2% |  |  |
+| 1.03 |  |  | Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres. |  |  | Processamento de |  |
+|  |  |  |  |  |  | dados e outros |  |
+|  |  |  |  |  |  | serviços de |  |
+|  |  |  |  |  |  | processamento: |  |
+|  |  |  |  |  |  | 5% |  |
+|  |  |  |  |  |  | Demais serviços: |  |
+|  |  |  |  |  |  | 2% |  |
+| 1.04 |  |  | Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres. |  | 2% |  |  |
+| 1.05 |  |  | Licenciamento ou cessão de direito de uso de |  | 2% |  |  |
+
+710 Tabela XI – Incluída pelo art. 10 da Lei Complementar nº 859/2019. 711 Tabela XII – Incluída pela LC 966/2022. Vigência a partir de 01.01.2023.
+
+158
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+|  | programas de computação. |  |  |  |
+| --- | --- | --- | --- | --- |
+| 1.06 | Assessoria e consultoria em informática. | 2% |  |  |
+| 1.07 | Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados. | 2% |  |  |
+| 1.08 | Planejamento, confecção, manutenção e atualização de páginas eletrônicas. | 2% |  |  |
+| 1.09 | Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de conteúdos pelas prestadoras de Serviço de Acesso Condicionado, de que trata a Lei Federal nº 12.485, de 12 de setembro de 2011, sujeita ao ICMS) | 2% |  |  |
+| 2 | Serviços de pesquisas e desenvolvimento de qualquer natureza. |  |  |  |
+| 2.01 | Serviços de pesquisas e desenvolvimento de qualquer natureza. |  | Regra geral: 5% |  |
+|  |  |  | Serviços de |  |
+|  |  |  | pesquisas e |  |
+|  |  |  | desenvolvimento |  |
+|  |  |  | na área de |  |
+|  |  |  | tecnologia em |  |
+|  |  |  | saúde, |  |
+|  |  |  | devidamente |  |
+|  |  |  | certificados: 2%, |  |
+|  |  |  | até 31 de |  |
+|  |  |  | dezembro de 2022 |  |
+| 3 | Serviços prestados mediante locação, cessão de direito de uso e congêneres. |  |  |  |
+| 3.02 | Cessão de direito de uso de marcas e de sinais de propaganda. | 5% |  |  |
+| 3.03 | Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza. |  | Regra geral: 5% |  |
+|  |  |  | Serviços prestados |  |
+|  |  |  | exclusivamente na |  |
+|  |  |  | realização de |  |
+|  |  |  | eventos: 2%, até |  |
+|  |  |  | 31 de dezembro |  |
+|  |  |  | de 2036 |  |
+| 3.04 | Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. | 2% até 31 de dezembro de 2036 |  |  |
+| 3.05 | Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário. |  | Regra geral: 5% |  |
+|  |  |  | Serviços ligados |  |
+|  |  |  | exclusivamente a |  |
+|  |  |  | eventos, não |  |
+|  |  |  | abrangendo |  |
+|  |  |  | serviços ligados à |  |
+|  |  |  | construção civil: |  |
+|  |  |  | 2% até 31 de |  |
+|  |  |  | dezembro de 2036 |  |
+| 4 | Serviços de saúde, assistência médica e congêneres. |  |  |  |
+| 4.01 | Medicina e biomedicina. | 2% |  |  |
+| 4.02 | Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultra-sonografia, ressonância magnética, radiologia, tomografia e congêneres. | 2% |  |  |
+| 4.03 | Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, | 2% |  |  |
+
+159
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+|  |  | ambulatórios e congêneres. |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | 4.04 | Instrumentação cirúrgica. | 2% |  |  |  |
+|  | 4.05 | Acupuntura. | 2% |  |  |  |
+|  | 4.06 | Enfermagem, inclusive serviços auxiliares. | 2% |  |  |  |
+|  | 4.07 | Serviços farmacêuticos. | 2% |  |  |  |
+|  | 4.08 | Terapia ocupacional, fisioterapia e fonoaudiologia. | 2% |  |  |  |
+|  | 4.09 | Terapias de qualquer espécie, destinadas ao tratamento físico, orgânico e mental. | 2% |  |  |  |
+|  | 4.10 | Nutrição. | 2% |  |  |  |
+|  | 4.11 | Obstetrícia. | 2% |  |  |  |
+|  | 4.12 | Odontologia. | 2% |  |  |  |
+|  | 4.13 | Ortóptica. | 2% |  |  |  |
+|  | 4.14 | Próteses sob encomenda. | 2% |  |  |  |
+|  | 4.15 | Psicanálise. | 2% |  |  |  |
+|  | 4.16 | Psicologia. | 2% |  |  |  |
+|  | 4.17 | Casas de repouso e de recuperação, creches, asilos e congêneres. | 2% |  |  |  |
+|  | 4.18 | Inseminação artificial, fertilização "in vitro" e congêneres. | 2% |  |  |  |
+|  | 4.19 | Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres. | 2% |  |  |  |
+|  | 4.20 | Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. | 2% |  |  |  |
+|  | 4.21 | Unidade de atendimento, assistência ou tratamento móvel e congêneres. | 2% |  |  |  |
+|  | 4.22 | Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres. | 3,5% |  |  |  |
+|  | 4.23 | Outros planos de saúde que se cumpram por meio de serviços de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário. | 3,5% |  |  |  |
+|  | 5 | Serviços de medicina e assistência veterinária e congêneres. |  |  |  |  |
+|  | 5.01 | Medicina veterinária e zootecnia. | 5% |  |  |  |
+|  | 5.02 | Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres na área veterinária. | 5% |  |  |  |
+|  | 5.03 | Laboratórios de análises na área veterinária. | 5% |  |  |  |
+|  | 5.04 | Inseminação artificial, fertilização "in vitro" e congêneres. |  | 2%, até 31 de |  |  |
+|  |  |  |  | dezembro de 2036 |  |  |
+|  | 5.05 | Bancos de sangue e de órgãos e congêneres. |  | 2%, até 31 de |  |  |
+|  |  |  |  | dezembro de 2036 |  |  |
+|  | 5.06 | Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. |  | 2% até 31 de |  |  |
+|  |  |  |  | dezembro de 2036 |  |  |
+|  | 5.07 | Unidade de atendimento, assistência ou tratamento móvel e congêneres. |  | 2%, até 31 de |  |  |
+|  |  |  |  | dezembro de 2036 |  |  |
+|  | 5.08 | Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres. | 5% |  |  |  |
+|  | 5.09 | Planos de atendimento e assistência médico- veterinária. | 5% |  |  |  |
+|  | 6 | Serviços de cuidados pessoais, estética, atividades físicas e congêneres. |  |  |  |  |
+|  | 6.01 | Barbearia, cabeleireiros, manicuros, pedicuros e congêneres. | 5% |  |  |  |
+|  | 6.02 | Esteticistas, tratamento de pele, depilação e congêneres. | 5% |  |  |  |
+|  | 6.03 | Banhos, duchas, sauna, massagens e congêneres. | 2%, até 31 de dezembro de 2036 |  |  |  |
+
+160
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+| 6.04 | Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas. |  |  | 3% |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6.05 | Centros de emagrecimento, spa e congêneres. |  |  | 5% |  |  |
+| 6.06 | Aplicação de tatuagens, piercings e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 7 | Serviços relativos a engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres. |  |  |  |  |  |
+| 7.01 | Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres. |  |  |  |  |  |
+|  |  |  |  |  | 5% |  |
+| 7.02 |  | Execução, por administração, empreitada ou |  | 4% 2,5% até 31 de dezembro de 2038 712 (vigência a partir de 01.06.2024) |  |  |
+|  |  | subempreitada, de obras de construção civil, hidráulica |  |  |  |  |
+|  |  | ou elétrica e de outras obras semelhantes, inclusive |  |  |  |  |
+|  |  | sondagem, perfuração de poços, escavação, drenagem |  |  |  |  |
+|  |  | e irrigação, terraplanagem, pavimentação, concretagem |  |  |  |  |
+|  |  | e a instalação e montagem de produtos, peças e |  |  |  |  |
+|  |  | equipamentos (exceto o fornecimento de mercadorias |  |  |  |  |
+|  |  | produzidas pelo prestador de serviços fora do local da |  |  |  |  |
+|  |  | prestação dos serviços, que fica sujeito ao ICMS). |  |  |  |  |
+| 7.03 | Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia. |  |  | 2% |  |  |
+| 7.04 | Demolição. |  |  | 4% |  |  |
+| 7.05 | Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS). |  |  | 4% 2,5% até 31 de dezembro de 2038 713 (vigência a partir de 01.06.2024) |  |  |
+| 7.06 | Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço. |  |  | 5% |  |  |
+| 7.07 | Recuperação, raspagem, polimento e lustração de pisos e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 7.08 | Calafetação. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 7.09 | Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer. |  |  | 5% |  |  |
+| 7.10 | Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres. |  |  |  | Limpeza de vias e |  |
+|  |  |  |  |  | logradouros |  |
+|  |  |  |  |  | públicos, parques, |  |
+|  |  |  |  |  | jardins, imóveis, |  |
+|  |  |  |  |  | chaminés, piscinas |  |
+|  |  |  |  |  | e congêneres: |  |
+|  |  |  |  |  | 2,5% |  |
+|  |  |  |  |  | Demais serviços: |  |
+|  |  |  |  |  | 5% |  |
+| 7.11 | Decoração e jardinagem, inclusive corte e poda de árvores. |  |  | 5% |  |  |
+| 7.12 | Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos. |  |  | 5% |  |  |
+
+712 Alíquota do subitem 7.02 – alterada pela LC 998/2023 (Vigência a partir de 01.06.2024). 713 Alíquota do subitem 7.05 – alterada pela LC 998/2023 (Vigência a partir de 01.06.2024).
+
+161
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+| 7.13 | Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres. |  |  | 5% |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 7.16 |  | Florestamento, reflorestamento, semeadura, adubação, |  | 5% |  |  |
+|  |  | reparação de solo, plantio, silagem, colheita, corte e |  |  |  |  |
+|  |  | descascamento de árvores, silvicultura, exploração |  |  |  |  |
+|  |  | florestal e serviços congêneres indissociáveis da |  |  |  |  |
+|  |  | formação, da manutenção e da colheita de florestas, |  |  |  |  |
+|  |  | para quaisquer fins e por quaisquer meios. |  |  |  |  |
+| 7.17 | Escoramento, contenção de encostas e serviços congêneres. |  |  | 5% |  |  |
+| 7.18 | Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres. |  |  | 5% |  |  |
+| 7.19 | Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo. |  |  | 2% |  |  |
+| 7.20 | Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres. |  |  | 2% |  |  |
+| 7.21 | Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 7.22 | Nucleação e bombardeamento de nuvens e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 8 | Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza. |  |  |  |  |  |
+| 8.01 | Ensino regular pré-escolar, fundamental, médio e superior. |  |  | 4,5% em 2023 e 4% a partir de 2024 até 31 de dezembro de 2036 |  |  |
+| 8.02 | Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza. |  |  | 5% |  |  |
+| 9 | Serviços relativos à hospedagem, turismo, viagens e congêneres. |  |  |  |  |  |
+| 9.01 | Hospedagem de qualquer natureza em hotéis, "apart- service" condominiais, flat, apart-hotéis, hotéis residência, "residence-service", "suite service", hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços). |  |  | 5% |  |  |
+| 9.02 | Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres. |  |  | 5% |  |  |
+| 9.03 | Guias de turismo. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 10 | Serviços de intermediação e congêneres. |  |  |  |  |  |
+| 10.01 | Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada. |  |  |  | Serviços de |  |
+|  |  |  |  |  | agenciamento, |  |
+|  |  |  |  |  | corretagem e |  |
+|  |  |  |  |  | intermediação de |  |
+|  |  |  |  |  | seguros, inclusive |  |
+|  |  |  |  |  | estipulante: 3%. |  |
+|  |  |  |  |  | Demais serviços: |  |
+|  |  |  |  |  | 5% |  |
+| 10.02 | Agenciamento, corretagem ou intermediação de títulos |  |  |  |  |  |
+
+162
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+|  |  | em geral, valores mobiliários e contratos quaisquer. | 5% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | 10.03 | Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária. |  |  |  |  |
+|  |  |  |  | 5% |  |  |
+|  | 10.04 | Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring). | 5% |  |  |  |
+|  | 10.05 | Agenciamento, corretagem ou intermediação de bens móveis ou imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios. |  | Serviços de |  |  |
+|  |  |  |  | agenciamento, |  |  |
+|  |  |  |  | corretagem ou |  |  |
+|  |  |  |  | intermediação na |  |  |
+|  |  |  |  | compra, venda e |  |  |
+|  |  |  |  | aluguel de bens |  |  |
+|  |  |  |  | imóveis não |  |  |
+|  |  |  |  | abrangidos em |  |  |
+|  |  |  |  | outros itens ou |  |  |
+|  |  |  |  | subitens: 4%. |  |  |
+|  |  |  |  | Demais serviços: |  |  |
+|  |  |  |  | 5%. |  |  |
+|  | 10.06 | Agenciamento marítimo. | 5% |  |  |  |
+|  | 10.07 | Agenciamento de notícias. | 5% |  |  |  |
+|  | 10.08 | Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. | 3% |  |  |  |
+|  | 10.09 | Representação de qualquer natureza, inclusive comercial. |  | Regra geral: 5% |  |  |
+|  |  |  |  | Representação |  |  |
+|  |  |  |  | comercial: 2% |  |  |
+|  | 10.10 | Distribuição de bens de terceiros. | 2%, até 31 de dezembro de 2036 |  |  |  |
+|  | 11 | Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres. |  |  |  |  |
+|  | 11.01 | Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações. | 5% |  |  |  |
+|  | 11.02 | Vigilância, segurança ou monitoramento de bens, pessoas e semoventes. | 2,5% |  |  |  |
+|  | 11.03 | Escolta, inclusive de veículos e cargas. | 5% |  |  |  |
+|  | 11.04 | Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie. | 5% |  |  |  |
+|  | 11.05 | Serviços relacionados ao monitoramento e ao rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza. | 5% |  |  |  |
+|  | 12 | Serviços de diversões, lazer, entretenimento e congêneres. |  |  |  |  |
+|  | 12.01 | Espetáculos teatrais. |  | 2%, até 31 de |  |  |
+|  |  |  |  | dezembro de 2036 |  |  |
+|  | 12.02 | Exibições cinematográficas. |  | Regra geral: 5% |  |  |
+|  |  |  |  | Serviços de |  |  |
+|  |  |  |  | cinemas prestados |  |  |
+|  |  |  |  | em locais com até |  |  |
+|  |  |  |  | 04 (quatro) salas |  |  |
+|  |  |  |  | de exibição: 3% |  |  |
+|  | 12.03 | Espetáculos circenses. | 2%, até 31 de dezembro de 2036 |  |  |  |
+|  | 12.04 | Programas de auditório. | 2%, até 31 de dezembro de 2036 |  |  |  |
+
+163
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+| 12.05 | Parques de diversões, centros de lazer e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12.06 | Boates, "taxi-dancing" e congêneres. |  |  | 5% |  |  |
+| 12.07 | Shows, "ballet", danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres. |  |  |  | Shows, ballet, |  |
+|  |  |  |  |  | danças, desfiles, |  |
+|  |  |  |  |  | bailes, óperas, |  |
+|  |  |  |  |  | concertos e |  |
+|  |  |  |  |  | recitais quando |  |
+|  |  |  |  |  | realizados em |  |
+|  |  |  |  |  | locais com |  |
+|  |  |  |  |  | capacidade para |  |
+|  |  |  |  |  | até 2.000 (dois mil) |  |
+|  |  |  |  |  | espectadores: 2% |  |
+|  |  |  |  |  | Demais serviços: |  |
+|  |  |  |  |  | 2%, até 31 de |  |
+|  |  |  |  |  | dezembro de 2036 |  |
+| 12.08 | Feiras, exposições, congressos e congêneres. |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 12.09 | Bilhares, boliches e diversões eletrônicas ou não. |  |  | 5% |  |  |
+| 12.10 | Corridas e competições de animais. |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 12.11 | Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 12.12 | Execução de música. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 12.13 | Produção, mediante ou sem encomenda prévia, de eventos, espetáculos, entrevistas, shows, "ballet", danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 12.14 | Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo. |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 12.15 | Desfiles de blocos carnavalescos ou folclóricos, trios elétricos e congêneres. |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 12.16 | Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. |  |  | 5% |  |  |
+| 12.17 | Recreação e animação, inclusive em festas e eventos de qualquer natureza. |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 13 | Serviços relativos a fonografia, fotografia, cinematografia e reprografia. |  |  |  |  |  |
+| 13.02 | Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres. |  |  | 5% |  |  |
+| 13.03 |  | Fotografia e cinematografia, inclusive revelação, |  | 5% |  |  |
+|  |  | ampliação, cópia, reprodução, trucagem e congêneres. |  |  |  |  |
+| 13.04 | Reprografia, microfilmagem e digitalização. |  |  |  | 5% |  |
+| 13.05 | Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. |  |  | 2,5% |  |  |
+| 14 | Serviços relativos a bens de terceiros. |  |  |  |  |  |
+| 14.01 | Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, |  |  |  | Regra geral: 5% |  |
+|  |  |  |  |  | Manutenção de |  |
+|  |  |  |  |  | aeronaves e seus |  |
+
+164
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+|  | aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). | componentes: 2% |  |  |
+| --- | --- | --- | --- | --- |
+| 14.02 | Assistência técnica. |  | 5% |  |
+| 14.03 | Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). | 2%, até 31 de dezembro de 2036 |  |  |
+| 14.04 | Recauchutagem ou regeneração de pneus. | 3% |  |  |
+| 14.05 | Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer. | 5% |  |  |
+| 14.06 | Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido. | 5% |  |  |
+| 14.07 | Colocação de molduras e congêneres. | 2%, até 31 de dezembro de 2036 |  |  |
+| 14.08 | Encadernação, gravação e douração de livros, revistas e congêneres. | 2%, até 31 de dezembro de 2036 |  |  |
+| 14.09 | Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento. | 2%, até 31 de dezembro de 2036 |  |  |
+| 14.10 | Tinturaria e lavanderia. | 5% |  |  |
+| 14.11 | Tapeçaria e reforma de estofamentos em geral. | 2%, até 31 de dezembro de 2036 |  |  |
+| 14.12 | Funilaria e lanternagem. | 5% |  |  |
+| 14.13 | Carpintaria e serralheria. | 2%, até 31 de dezembro de 2036 |  |  |
+| 14.14 | Guincho intramunicipal, guindaste e içamento. | 2%, até 31 de dezembro de 2036 |  |  |
+| 15 | Serviços relacionados ao setor bancário ou financeiro, inclusive aqueles prestados por instituições financeiras autorizadas a funcionar pela União ou por quem de direito. |  |  |  |
+| 15.01 | Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres. | 3% em 2024, 2,5% de 1º de janeiro a 31 de dezembro de 2025 e 2% a partir de 1º de janeiro de 2026. 714 Redação anterior: 5% |  |  |
+| 15.02 | Abertura de contas em geral, inclusive conta-corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas. | 5% |  |  |
+| 15.03 | Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral. | 5% |  |  |
+| 15.04 | Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres. | 5% |  |  |
+| 15.05 | Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no Cadastro de Emitentes de Cheques sem Fundos - CCF ou em quaisquer outros bancos cadastrais. | 5% |  |  |
+
+714 Subitem 15.01 – alíquotas alteradas pela LC 995/2023. Vigência a partir de 01.01.2024.
+
+165
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+| 15.06 | Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia. | 3% em 2024, 2,5% de 1º de janeiro a 31 de dezembro de 2025 e 2% a partir de 1º de janeiro de 2026. 715 Redação anterior: 5% |
+| --- | --- | --- |
+| 15.07 | Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo. | 5% |
+| 15.08 | Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins. | 5% |
+| 15.09 | Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing). | 2% |
+| 15.10 | Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral. | 5% |
+| 15.11 | Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de títulos, e demais serviços a eles relacionados. | 5% |
+| 15.12 | Custódia em geral, inclusive de títulos e valores mobiliários. | 5% |
+| 15.13 | Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio. | 5% |
+| 15.14 | Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão-salário e congêneres. | 3% em 2024, 2,5% de 1º de janeiro a 31 de dezembro de 2025 e 2% a |
+
+715 Subitem 15.06 – alíquotas alteradas pela LC 995/2023. Vigência a partir de 01.01.2024.
+
+166
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+|  |  | partir de 1º de janeiro de 2026. 716 Redação anterior: 5% |
+| --- | --- | --- |
+| 15.15 | Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento. | 3% em 2024, 2,5% de 1º de janeiro a 31 de dezembro de 2025 e 2% a partir de 1º de janeiro de 2026. 717 Redação anterior: 5% |
+| 15.16 | Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. | 5% |
+| 15.17 | Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão. | 5% |
+| 15.18 | Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. | 5% |
+| 16 | Serviços de transporte de natureza municipal. |  |
+| 16.01 | Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros. | Regra geral: 5% Serviços metroviários e aquaviários de transporte de pessoas e serviço de transporte seletivo (lotação): 2,5% |
+| 16.02 | Outros serviços de transporte de natureza municipal. | 5% |
+| 17 | Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres. |  |
+| 17.01 | Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares. | 5% |
+| 17.02 | Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infra-estrutura administrativa e congêneres. | Regra geral: 5% Serviços realizados pelos centros de contato (contact centers), com a interveniência do usuário ou do destinatário final |
+
+716 Subitem 15.14 – alíquotas alteradas pela LC 995/2023. Vigência a partir de 01.01.2024. 717 Subitem 15.15 – alíquotas alteradas pela LC 995/2023. Vigência a partir de 01.01.2024.
+
+167
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+|  |  | do serviço, tais como atendimento ao cliente, televendas, telemarketing, pesquisas de mercado, suporte técnico, ouvidoria, recuperação de créditos e confirmação de cadastro, por meio de contato telefônico, da web, de chat ou de e- mail: 2%, até 31 de dezembro de 2036 |  |  |
+| --- | --- | --- | --- | --- |
+| 17.03 | Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa. | 5% |  |  |
+| 17.04 | Recrutamento, agenciamento, seleção e colocação de mão-de-obra. | 5% |  |  |
+| 17.05 | Fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço. |  | Regra geral: 5% |  |
+|  |  |  | Serviços de |  |
+|  |  |  | portaria e |  |
+|  |  |  | recepção: 2,5% |  |
+| 17.06 | Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários. | 3% |  |  |
+| 17.08 | Franquia (franchising). | 3%, até 31 de dezembro de 2036 |  |  |
+| 17.09 | Perícias, laudos, exames técnicos e análises técnicas. | 5% |  |  |
+| 17.10 | Planejamento, organização e administração de feiras, exposições, congressos e congêneres. | 2%, até 31 de dezembro de 2036 |  |  |
+| 17.11 | Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS). | 2%, até 31 de dezembro de 2036 |  |  |
+| 17.12 | Administração em geral, inclusive de bens e negócios de terceiros. |  | Regra geral: 5% |  |
+|  |  |  | Administração de |  |
+|  |  |  | imóveis e de |  |
+|  |  |  | condomínios: 4% |  |
+| 17.13 | Leilão e congêneres. | 2%, até 31 de dezembro de 2036 |  |  |
+| 17.14 | Advocacia. |  | 5% |  |
+| 17.15 | Arbitragem de qualquer espécie, inclusive jurídica. |  | 2%, até 31 de |  |
+|  |  |  | dezembro de 2036 |  |
+| 17.16 | Auditoria. |  | 5% |  |
+| 17.17 | Análise de Organização e Métodos. | 2%, até 31 de dezembro de 2036 |  |  |
+| 17.18 | Atuária e cálculos técnicos de qualquer natureza. | 5% |  |  |
+| 17.19 | Contabilidade, inclusive serviços técnicos e auxiliares. |  | 5% |  |
+| 17.20 | Consultoria e assessoria econômica ou financeira. |  | 5% |  |
+| 17.21 | Estatística. |  | 2%, até 31 de |  |
+|  |  |  | dezembro de 2036 |  |
+| 17.22 | Cobrança em geral. |  | Regra geral: 5% |  |
+|  |  |  | Cobrança em geral |  |
+|  |  |  | realizada por |  |
+
+168
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+|  |  |  |  |  | centro de contato |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | (contact center): |  |
+|  |  |  |  |  | 2%, até 31 de |  |
+|  |  |  |  |  | dezembro de 2036 |  |
+| 17.23 |  | Assessoria, análise, avaliação, atendimento, consulta, |  | 5% |  |  |
+|  |  | cadastro, seleção, gerenciamento de informações, |  |  |  |  |
+|  |  | administração de contas a receber ou a pagar e em |  |  |  |  |
+|  |  | geral, relacionados a operações de faturização |  |  |  |  |
+|  |  | (factoring). |  |  |  |  |
+| 17.24 | Apresentação de palestras, conferências, seminários e congêneres. |  |  | 5% |  |  |
+| 17.25 | Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio (exceto em livros, jornais e periódicos e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita). |  |  | 5% |  |  |
+| 18 | Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. |  |  |  |  |  |
+| 18.01 | Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. |  |  | 5% |  |  |
+| 19 |  | Serviços de distribuição e venda de bilhetes e demais produtos de |  |  |  |  |
+|  |  | loteria, bingos, cartões, pules ou cupons de apostas, sorteios, |  |  |  |  |
+|  |  | prêmios, inclusive os decorrentes de títulos de capitalização e |  |  |  |  |
+|  |  | congêneres. |  |  |  |  |
+| 19.01 |  | Serviços de distribuição e venda de bilhetes e demais |  | 5% |  |  |
+|  |  | produtos de loteria, bingos, cartões, pules ou cupons |  |  |  |  |
+|  |  | de apostas, sorteios, prêmios, inclusive os decorrentes |  |  |  |  |
+|  |  | de títulos de capitalização e congêneres. |  |  |  |  |
+| 20 |  | Serviços portuários, aeroportuários, ferroportuários, de terminais |  |  |  |  |
+|  |  | rodoviários, ferroviários e metroviários. |  |  |  |  |
+| 20.01 | Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres. |  |  | 5% |  |  |
+| 20.02 | Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres. |  |  | 5% |  |  |
+| 20.03 | Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres. |  |  | 5% |  |  |
+| 21 | Serviços de registros públicos, cartorários e notariais. |  |  |  |  |  |
+| 21.01 | Serviços de registros públicos, cartorários e notariais. |  |  | 5% |  |  |
+| 22 | Serviços de exploração de rodovia. |  |  |  |  |  |
+| 22.01 | Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e |  |  | 5% |  |  |
+
+169
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+|  |  | segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. |  |  |
+| --- | --- | --- | --- | --- |
+|  | 23 | Serviços de programação e comunicação visual, desenho industrial e congêneres. |  |  |
+|  | 23.01 | Serviços de programação e comunicação visual, desenho industrial e congêneres. | 5% |  |
+|  | 24 | Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, "banners", adesivos e congêneres. |  |  |
+|  | 24.01 | Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, "banners", adesivos e congêneres. | 2%, até 31 de dezembro de 2036 |  |
+|  | 25 | Serviços funerários. |  |  |
+|  | 25.01 | Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. | 5% |  |
+|  | 25.02 | Translado intramunicipal e cremação de corpos e partes de corpos cadavéricos. | 5% |  |
+|  | 25.03 | Planos ou convênios funerários. | 5% |  |
+|  | 25.04 | Manutenção e conservação de jazigos e cemitérios. | 2%, até 31 de dezembro de 2036 |  |
+|  | 25.05 | Cessão de uso de espaços em cemitérios para sepultamento. | 2%, até 31 de dezembro de 2036 |  |
+|  | 26 | Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; "courrier" e congêneres. |  |  |
+|  | 26.01 | Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; "courrier" e congêneres. | 5% |  |
+|  | 27 | Serviços de assistência social. |  |  |
+|  | 27.01 | Serviços de assistência social. | 2%, até 31 de dezembro de 2036 |  |
+|  | 28 | Serviços de avaliação de bens e serviços de qualquer natureza. |  |  |
+|  | 28.01 | Serviços de avaliação de bens e serviços de qualquer natureza. | 5% |  |
+|  | 29 | Serviços de biblioteconomia. |  |  |
+|  | 29.01 | Serviços de biblioteconomia. | 2%, até 31 de dezembro de 2036 |  |
+|  | 30 | Serviços de biologia, biotecnologia e química. |  |  |
+|  | 30.01 | Serviços de biologia, biotecnologia e química. | 5% |  |
+|  | 31 | Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. |  |  |
+|  | 31.01 | Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. | 5% |  |
+|  | 32 | Serviços de desenhos técnicos. |  |  |
+|  | 32.01 | Serviços de desenhos técnicos. | 5% |  |
+|  | 33 | Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. |  |  |
+|  | 33.01 | Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. | 5% |  |
+|  | 34 | Serviços de investigações particulares, detetives e congêneres. |  |  |
+|  | 34.01 | Serviços de investigações particulares, detetives e | 2%, até 31 de |  |
+
+170
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Lei Complementar nº 7/73
+
+|  | congêneres. | dezembro de 2036 |
+| --- | --- | --- |
+| 35 | Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. |  |
+| 35.01 | Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. | 5% |
+| 36 | Serviços de meteorologia. |  |
+| 36.01 | Serviços de meteorologia. | 2%, até 31 de dezembro de 2036 |
+| 37 | Serviços de artistas, atletas, modelos e manequins. |  |
+| 37.01 | Serviços de artistas, atletas, modelos e manequins. | 2%, até 31 de dezembro de 2036 |
+| 38 | Serviços de museologia. |  |
+| 38.01 | Serviços de museologia. | 2%, até 31 de dezembro de 2036 |
+| 39 | Serviços de ourivesaria e lapidação. |  |
+| 39.01 | Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador do serviço). | 2%, até 31 de dezembro de 2036 |
+| 40 | Serviços relativos a obras de arte sob encomenda. |  |
+| 40.01 | Serviços relativos a obras de arte sob encomenda. | 2%, até 31 de dezembro de 2036 |
 
 171
 
@@ -15977,301 +13456,441 @@ ASPECTOS GERAIS DO ISSQN E TFLF
 
 Decreto 15.416/2006
 
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-ANEXO VI – Tabela de alíquotas
-
-1052
-
-Item/Subitem
-
-Descrição do Serviço
-
-1 1.01 1.02 1.03
-
-Serviços de informática e congêneres. Análise e desenvolvimento de sistemas. Programação. Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres.
-
-1.04
-
-Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será 2% executado, incluindo tablets, smartphones e congêneres. Licenciamento ou cessão de direito de uso de 2% programas de computação. Assessoria e consultoria em informática. 2% Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de 2% computação e bancos de dados. Planejamento, confecção, manutenção e atualização 2% de páginas eletrônicas. Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de conteúdos pelas prestadoras 2% de Serviço de Acesso Condicionado, de que trata a Lei Federal nº 12.485, de 12 de setembro de 2011, sujeita ao ICMS) Serviços de pesquisas e desenvolvimento de qualquer natureza. Serviços de pesquisas e desenvolvimento de qualquer Regra geral: 5% natureza. Serviços de pesquisas e desenvolvimento na área de tecnologia em saúde, devidamente certificados: 2%, até 31 de dezembro de 2022 Serviços prestados mediante locação, cessão de direito de uso e congêneres. Cessão de direito de uso de marcas e de sinais de 5% propaganda. Exploração de salões de festas, centro de convenções, Regra geral: 5% escritórios virtuais, stands, quadras esportivas, Serviços prestados estádios, ginásios, auditórios, casas de espetáculos, exclusivamente na de parques de diversões, canchas e congêneres, para realização
-
-1.05 1.06 1.07
-
-1.08 1.09
-
-2 2.01
-
-3 3.02 3.03
-
-1052
-
-Decreto 15.416/2006
-
-Anexo VI – Incluído pelo Decreto nº 21.997/2023. Entrada em vigor em 01.01.2023. 272
-
-Alíquota (5%, se não previsto) 2% 2% Processamento de dados e outros serviços de processamento: 5% Demais serviços: 2%
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Decreto 15.416/2006
-
-realização de eventos ou negócios de qualquer eventos: 2%, até 31 natureza. de dezembro de 2036 3.04
-
-3.05
-
-4 4.01 4.02
-
-4.03
-
-4.04 4.05 4.06 4.07 4.08 4.09 4.10 4.11 4.12 4.13 4.14 4.15 4.16 4.17 4.18 4.19 4.20 4.21 4.22
-
-Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário.
-
-2% até 31 de dezembro de 2036
-
-Regra geral: 5% Serviços ligados exclusivamente a eventos, não abrangendo serviços ligados à construção civil: 2% até 31 de dezembro de 2036
-
-Serviços de saúde, assistência médica e congêneres. Medicina e biomedicina. 2% Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultra-sonografia, 2% ressonância magnética, radiologia, tomografia e congêneres. Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, 2% ambulatórios e congêneres. Instrumentação cirúrgica. 2% Acupuntura. 2% Enfermagem, inclusive serviços auxiliares. 2% Serviços farmacêuticos. 2% Terapia ocupacional, fisioterapia e fonoaudiologia. 2% Terapias de qualquer espécie, destinadas ao 2% tratamento físico, orgânico e mental. Nutrição. 2% Obstetrícia. 2% Odontologia. 2% Ortóptica. 2% Próteses sob encomenda. 2% Psicanálise. 2% Psicologia. 2% Casas de repouso e de recuperação, creches, asilos e 2% congêneres. Inseminação artificial, fertilização "in vitro" e 2% congêneres. Bancos de sangue, leite, pele, olhos, óvulos, sêmen e 2% congêneres. Coleta de sangue, leite, tecidos, sêmen, órgãos e 2% materiais biológicos de qualquer espécie. Unidade de atendimento, assistência ou tratamento 2% móvel e congêneres. Planos de medicina de grupo ou individual e convênios 3,5% para prestação de assistência médica, hospitalar, odontológica e congêneres. 273
-
-UNIDADE I 4.23
-
-5 5.01 5.02 5.03 5.04 5.05 5.06 5.07 5.08 5.09 6 6.01 6.02 6.03 6.04 6.05 6.06 7
-
-7.01 7.02
-
-7.03
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Decreto 15.416/2006
-
-Outros planos de saúde que se cumpram por meio de serviços de terceiros contratados, credenciados, 3,5% cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário. Serviços de medicina e assistência veterinária e congêneres. Medicina veterinária e zootecnia. 5% Hospitais, clínicas, ambulatórios, prontos-socorros e 5% congêneres na área veterinária. Laboratórios de análises na área veterinária. 5% Inseminação artificial, fertilização "in vitro" e 2%, até 31 de congêneres. dezembro de 2036 Bancos de sangue e de órgãos e congêneres. 2%, até 31 de dezembro de 2036 Coleta de sangue, leite, tecidos, sêmen, órgãos e 2% até 31 de materiais biológicos de qualquer espécie. dezembro de 2036 Unidade de atendimento, assistência ou tratamento 2%, até 31 de móvel e congêneres. dezembro de 2036 Guarda, tratamento, amestramento, embelezamento, 5% alojamento e congêneres. Planos de atendimento e assistência médico5% veterinária. Serviços de cuidados pessoais, estética, atividades físicas e congêneres. Barbearia, cabeleireiros, manicuros, pedicuros e 5% congêneres. Esteticistas, tratamento de pele, depilação e 5% congêneres. Banhos, duchas, sauna, massagens e congêneres. 2%, até 31 de dezembro de 2036 Ginástica, dança, esportes, natação, artes marciais e 3% demais atividades físicas. Centros de emagrecimento, spa e congêneres. 5% Aplicação de tatuagens, piercings e congêneres. 2%, até 31 de dezembro de 2036 Serviços relativos a engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres. Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres. 5% Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e 4% equipamentos (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços fora do local da prestação dos serviços, que fica sujeito ao ICMS). Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de 2% anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia. 274
-
-UNIDADE I 7.04 7.05
-
-7.06
-
-7.07 7.08 7.09
-
-7.10
-
-7.11 7.12 7.13 7.16
-
-7.17 7.18 7.19 7.20
-
-7.21
-
-7.22
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Decreto 15.416/2006
-
-Demolição. 4% Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador 4% dos serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS). Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, 5% divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço. Recuperação, raspagem, polimento e lustração de 2%, até 31 de pisos e congêneres. dezembro de 2036 Calafetação. 2%, até 31 de dezembro de 2036 Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, 5% rejeitos e outros resíduos quaisquer. Limpeza, manutenção e conservação de vias e Limpeza de vias e logradouros públicos, imóveis, chaminés, piscinas, logradouros públicos, parques, jardins e congêneres. parques, jardins, imóveis, chaminés, piscinas e congêneres: 2,5% Demais serviços: 5% Decoração e jardinagem, inclusive corte e poda de 5% árvores. Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos. 5% Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres. 5% Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e serviços congêneres indissociáveis da 5% formação, da manutenção e da colheita de florestas, para quaisquer fins e por quaisquer meios. Escoramento, contenção de encostas e serviços 5% congêneres. Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres. 5% Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo. 2% Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, 2% batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres. Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, 2%, até 31 de estimulação e outros serviços relacionados com a dezembro de 2036 exploração e explotação de petróleo, gás natural e de outros recursos minerais. Nucleação e bombardeamento de nuvens e 2%, até 31 de 275
-
-UNIDADE I
-
-8 8.01
-
-8.02
-
-9 9.01
-
-9.02
-
-9.03 10 10.01
-
-10.02 10.03 10.04
-
-10.05
-
-10.06 10.07 10.08 10.09
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Decreto 15.416/2006
-
-congêneres. dezembro de 2036 Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza. Ensino regular pré-escolar, fundamental, médio e 4,5% em 2023 e 4% a superior. partir de 2024 até 31 de dezembro de 2036 Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer 5% natureza. Serviços relativos à hospedagem, turismo, viagens e congêneres. Hospedagem de qualquer natureza em hotéis, "apartservice" condominiais, flat, apart-hotéis, hotéis residência, "residence-service", "suite service", hotelaria marítima, motéis, pensões e congêneres; 5% ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços). Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, 5% viagens, excursões, hospedagens e congêneres. Guias de turismo. 2%, até 31 de dezembro de 2036 Serviços de intermediação e congêneres. Agenciamento, corretagem ou intermediação de Serviços de câmbio, de seguros, de cartões de crédito, de planos agenciamento, de saúde e de planos de previdência privada. corretagem e intermediação de seguros, inclusive estipulante: 3%. Demais serviços: 5% Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contratos quaisquer. 5% Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária. 5% Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de 5% franquia (franchising) e de faturização (factoring). Agenciamento, corretagem ou intermediação de bens Serviços de móveis ou imóveis, não abrangidos em outros itens ou agenciamento, ou subitens, inclusive aqueles realizados no âmbito de corretagem na Bolsas de Mercadorias e Futuros, por quaisquer meios. intermediação compra, venda e aluguel de bens imóveis não abrangidos em outros itens ou subitens: 4%. Demais serviços: 5%. Agenciamento marítimo. 5% Agenciamento de notícias. 5% Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. 3% Representação de qualquer natureza, inclusive Regra geral: 5% 276
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF comercial.
-
-10.10 11 11.01 11.02 11.03 11.04 11.05
-
-12 12.01 12.02
-
-12.03 12.04 12.05 12.06 12.07
-
-12.08 12.09
-
-Decreto 15.416/2006
-
-Representação comercial: 2% Distribuição de bens de terceiros. 2%, até 31 de dezembro de 2036 Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres. Guarda e estacionamento de veículos terrestres 5% automotores, de aeronaves e de embarcações. Vigilância, segurança ou monitoramento de bens, 2,5% pessoas e semoventes. Escolta, inclusive de veículos e cargas. 5% Armazenamento, depósito, carga, descarga, arrumação 5% e guarda de bens de qualquer espécie. Serviços relacionados ao monitoramento e ao rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, 5% inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza. Serviços de diversões, lazer, entretenimento e congêneres. Espetáculos teatrais. 2%, até 31 de dezembro de 2036 Exibições cinematográficas. Regra geral: 5% Serviços de cinemas prestados em locais com até 04 (quatro) salas de exibição: 3% Espetáculos circenses. 2%, até 31 de dezembro de 2036 Programas de auditório. 2%, até 31 de dezembro de 2036 Parques de diversões, centros de lazer e congêneres. 2%, até 31 de dezembro de 2036 Boates, "taxi-dancing" e congêneres. 5% Shows, "ballet", danças, desfiles, bailes, óperas, Shows, ballet, danças, desfiles, concertos, recitais, festivais e congêneres. bailes, óperas, concertos e recitais quando realizados em locais com capacidade para até 2.000 (dois mil) espectadores: 2% Demais serviços: 2%, até 31 de dezembro de 2036 Feiras, exposições, congressos e congêneres. 2% até 31 de dezembro de 2036 Bilhares, boliches e diversões eletrônicas ou não. 5% 277
-
-UNIDADE I 12.10 12.11 12.12 12.13
-
-12.14 12.15 12.16
-
-12.17 13 13.02 13.03 13.04 13.05
-
-14 14.01
-
-14.02 14.03 14.04 14.05
-
-14.06
-
-ASPECTOS GERAIS DO ISSQN E TFLF Corridas e competições de animais.
-
-Decreto 15.416/2006
-
-2% até 31 de dezembro de 2036 Competições esportivas ou de destreza física ou 2% até 31 de intelectual, com ou sem a participação do espectador dezembro de 2036 Execução de música. 2%, até 31 de dezembro de 2036 Produção, mediante ou sem encomenda prévia, de 2%, até 31 de eventos, espetáculos, entrevistas, shows, "ballet", dezembro de 2036 danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. Fornecimento de música para ambientes fechados ou 2% até 31 de não, mediante transmissão por qualquer processo. dezembro de 2036 Desfiles de blocos carnavalescos ou folclóricos, trios 2% até 31 de elétricos e congêneres. dezembro de 2036 Exibição de filmes, entrevistas, musicais, espetáculos, 5% shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. Recreação e animação, inclusive em festas e eventos 2% até 31 de de qualquer natureza. dezembro de 2036 Serviços relativos a fonografia, fotografia, cinematografia e reprografia. Fonografia ou gravação de sons, inclusive trucagem, 5% dublagem, mixagem e congêneres. Fotografia e cinematografia, inclusive revelação, 5% ampliação, cópia, reprodução, trucagem e congêneres. Reprografia, microfilmagem e digitalização. 5% Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer 2,5% forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. Serviços relativos a bens de terceiros. Lubrificação, limpeza, lustração, revisão, carga e Regra geral: 5% recarga, conserto, restauração, blindagem, Manutenção de manutenção e conservação de máquinas, veículos, aeronaves e seus aparelhos, equipamentos, motores, elevadores ou de componentes: 2% qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). Assistência técnica. 5% Recondicionamento de motores (exceto peças e partes 2%, até 31 de empregadas, que ficam sujeitas ao ICMS). dezembro de 2036 Recauchutagem ou regeneração de pneus. 3% Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, 5% plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer. Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, 5% 278
-
-UNIDADE I
-
-14.07 14.08 14.09 14.10 14.11 14.12 14.13 14.14 15
-
-15.01
-
-15.02
-
-15.03
-
-15.04
-
-15.05
-
-15.06
-
-15.07
-
-ASPECTOS GERAIS DO ISSQN E TFLF prestados ao usuário final, exclusivamente material por ele fornecido. Colocação de molduras e congêneres.
-
-Decreto 15.416/2006 com
-
-2%, até 31 de dezembro de 2036 Encadernação, gravação e douração de livros, revistas 2%, até 31 de e congêneres. dezembro de 2036 Alfaiataria e costura, quando o material for fornecido 2%, até 31 de pelo usuário final, exceto aviamento. dezembro de 2036 Tinturaria e lavanderia. 5% Tapeçaria e reforma de estofamentos em geral. 2%, até 31 de dezembro de 2036 Funilaria e lanternagem. 5% Carpintaria e serralheria. 2%, até 31 de dezembro de 2036 Guincho intramunicipal, guindaste e içamento. 2%, até 31 de dezembro de 2036 Serviços relacionados ao setor bancário ou financeiro, inclusive aqueles prestados por instituições financeiras autorizadas a funcionar pela União ou por quem de direito. Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira 5% de clientes, de cheques pré-datados e congêneres. Abertura de contas em geral, inclusive conta-corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a 5% manutenção das referidas contas ativas e inativas. Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de 5% bens e equipamentos em geral. Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de 5% capacidade financeira e congêneres. Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no 5% Cadastro de Emitentes de Cheques sem Fundos - CCF ou em quaisquer outros bancos cadastrais. Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a 5% administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia. Acesso, movimentação, atendimento e consulta a 5% contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo. 279
-
-UNIDADE I 15.08
-
-15.09
-
-15.10
-
-15.11
-
-15.12 15.13
-
-15.14
-
-15.15
-
-15.16
-
-15.17
-
-ASPECTOS GERAIS DO ISSQN E TFLF Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, 5% concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins. Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de 2% contrato, e demais serviços relacionados ao arrendamento mercantil (leasing). Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; 5% fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral. Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de 5% títulos, e demais serviços a eles relacionados. Custódia em geral, inclusive de títulos e valores 5% mobiliários. Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, 5% cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio. Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, 5% cartão de débito, cartão-salário e congêneres. Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, 5% a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento. Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; 5% serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, 5% avulso ou por talão.
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
+
+ANEXO VI – Tabela de alíquotas 1052
+
+| Item/Subitem |  |  | Descrição do Serviço |  |  | Alíquota (5%, se não |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | previsto) |  |
+|  | 1 |  |  | Serviços de informática e congêneres. |  |  |  |
+| 1.01 |  |  | Análise e desenvolvimento de sistemas. |  | 2% |  |  |
+| 1.02 |  |  | Programação. |  | 2% |  |  |
+| 1.03 |  |  | Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres. |  |  | Processamento de |  |
+|  |  |  |  |  |  | dados e outros |  |
+|  |  |  |  |  |  | serviços de |  |
+|  |  |  |  |  |  | processamento: 5% |  |
+|  |  |  |  |  |  | Demais serviços: 2% |  |
+| 1.04 |  |  | Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres. |  | 2% |  |  |
+| 1.05 |  |  | Licenciamento ou cessão de direito de uso de programas de computação. |  | 2% |  |  |
+| 1.06 |  |  | Assessoria e consultoria em informática. |  | 2% |  |  |
+| 1.07 |  |  | Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados. |  | 2% |  |  |
+| 1.08 |  |  | Planejamento, confecção, manutenção e atualização de páginas eletrônicas. |  | 2% |  |  |
+| 1.09 |  |  | Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de conteúdos pelas prestadoras de Serviço de Acesso Condicionado, de que trata a Lei Federal nº 12.485, de 12 de setembro de 2011, sujeita ao ICMS) |  | 2% |  |  |
+| 2 |  |  | Serviços de pesquisas e desenvolvimento de qualquer natureza. |  |  |  |  |
+| 2.01 |  |  | Serviços de pesquisas e desenvolvimento de qualquer natureza. |  |  | Regra geral: 5% |  |
+|  |  |  |  |  |  | Serviços de |  |
+|  |  |  |  |  |  | pesquisas e |  |
+|  |  |  |  |  |  | desenvolvimento na |  |
+|  |  |  |  |  |  | área de tecnologia em |  |
+|  |  |  |  |  |  | saúde, devidamente |  |
+|  |  |  |  |  |  | certificados: 2%, até |  |
+|  |  |  |  |  |  | 31 de dezembro de |  |
+|  |  |  |  |  |  | 2022 |  |
+| 3 |  |  | Serviços prestados mediante locação, cessão de direito de uso e congêneres. |  |  |  |  |
+| 3.02 |  |  | Cessão de direito de uso de marcas e de sinais de propaganda. |  | 5% |  |  |
+| 3.03 |  |  | Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para |  |  | Regra geral: 5% |  |
+|  |  |  |  |  |  | Serviços prestados |  |
+|  |  |  |  |  |  | exclusivamente na |  |
+|  |  |  |  |  |  | realização de |  |
+
+1052 Anexo VI – Incluído pelo Decreto nº 21.997/2023. Entrada em vigor em 01.01.2023.
+
+272
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
+
+|  | realização de eventos ou negócios de qualquer natureza. | eventos: 2%, até 31 de dezembro de 2036 |  |  |
+| --- | --- | --- | --- | --- |
+| 3.04 | Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. | 2% até 31 de dezembro de 2036 |  |  |
+| 3.05 | Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário. |  | Regra geral: 5% |  |
+|  |  |  | Serviços ligados |  |
+|  |  |  | exclusivamente a |  |
+|  |  |  | eventos, não |  |
+|  |  |  | abrangendo serviços |  |
+|  |  |  | ligados à construção |  |
+|  |  |  | civil: 2% até 31 de |  |
+|  |  |  | dezembro de 2036 |  |
+| 4 | Serviços de saúde, assistência médica e congêneres. |  |  |  |
+| 4.01 | Medicina e biomedicina. | 2% |  |  |
+| 4.02 | Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultra-sonografia, ressonância magnética, radiologia, tomografia e congêneres. | 2% |  |  |
+| 4.03 | Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres. | 2% |  |  |
+| 4.04 | Instrumentação cirúrgica. | 2% |  |  |
+| 4.05 | Acupuntura. | 2% |  |  |
+| 4.06 | Enfermagem, inclusive serviços auxiliares. | 2% |  |  |
+| 4.07 | Serviços farmacêuticos. | 2% |  |  |
+| 4.08 | Terapia ocupacional, fisioterapia e fonoaudiologia. | 2% |  |  |
+| 4.09 | Terapias de qualquer espécie, destinadas ao tratamento físico, orgânico e mental. | 2% |  |  |
+| 4.10 | Nutrição. | 2% |  |  |
+| 4.11 | Obstetrícia. | 2% |  |  |
+| 4.12 | Odontologia. | 2% |  |  |
+| 4.13 | Ortóptica. | 2% |  |  |
+| 4.14 | Próteses sob encomenda. | 2% |  |  |
+| 4.15 | Psicanálise. | 2% |  |  |
+| 4.16 | Psicologia. | 2% |  |  |
+| 4.17 | Casas de repouso e de recuperação, creches, asilos e congêneres. | 2% |  |  |
+| 4.18 | Inseminação artificial, fertilização "in vitro" e congêneres. | 2% |  |  |
+| 4.19 | Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres. | 2% |  |  |
+| 4.20 | Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. | 2% |  |  |
+| 4.21 | Unidade de atendimento, assistência ou tratamento móvel e congêneres. | 2% |  |  |
+| 4.22 | Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres. | 3,5% |  |  |
+
+273
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
+
+|  | 4.23 | Outros planos de saúde que se cumpram por meio de serviços de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário. |  |  | 3,5% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 5 | Serviços de medicina e assistência veterinária e congêneres. |  |  |  |  |  |  |
+|  | 5.01 | Medicina veterinária e zootecnia. |  |  | 5% |  |  |  |
+|  | 5.02 | Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres na área veterinária. |  |  | 5% |  |  |  |
+|  | 5.03 | Laboratórios de análises na área veterinária. |  |  | 5% |  |  |  |
+|  | 5.04 | Inseminação artificial, fertilização "in vitro" e congêneres. |  |  |  | 2%, até 31 de |  |  |
+|  |  |  |  |  |  | dezembro de 2036 |  |  |
+|  | 5.05 | Bancos de sangue e de órgãos e congêneres. |  |  |  | 2%, até 31 de |  |  |
+|  |  |  |  |  |  | dezembro de 2036 |  |  |
+|  | 5.06 | Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. |  |  |  | 2% até 31 de |  |  |
+|  |  |  |  |  |  | dezembro de 2036 |  |  |
+|  | 5.07 | Unidade de atendimento, assistência ou tratamento móvel e congêneres. |  |  |  | 2%, até 31 de |  |  |
+|  |  |  |  |  |  | dezembro de 2036 |  |  |
+|  | 5.08 | Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres. |  |  | 5% |  |  |  |
+|  | 5.09 | Planos de atendimento e assistência médico- veterinária. |  |  | 5% |  |  |  |
+|  | 6 | Serviços de cuidados pessoais, estética, atividades físicas e congêneres. |  |  |  |  |  |  |
+|  | 6.01 | Barbearia, cabeleireiros, manicuros, pedicuros e congêneres. |  |  | 5% |  |  |  |
+|  | 6.02 | Esteticistas, tratamento de pele, depilação e congêneres. |  |  | 5% |  |  |  |
+|  | 6.03 | Banhos, duchas, sauna, massagens e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |  |
+|  | 6.04 | Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas. |  |  | 3% |  |  |  |
+|  | 6.05 | Centros de emagrecimento, spa e congêneres. |  |  | 5% |  |  |  |
+|  | 6.06 | Aplicação de tatuagens, piercings e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |  |
+|  | 7 | Serviços relativos a engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres. |  |  |  |  |  |  |
+|  | 7.01 | Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres. |  |  |  |  |  |  |
+|  |  |  |  |  |  | 5% |  |  |
+|  | 7.02 |  | Execução, por administração, empreitada ou |  | 4% |  |  |  |
+|  |  |  | subempreitada, de obras de construção civil, hidráulica |  |  |  |  |  |
+|  |  |  | ou elétrica e de outras obras semelhantes, inclusive |  |  |  |  |  |
+|  |  |  | sondagem, perfuração de poços, escavação, drenagem |  |  |  |  |  |
+|  |  |  | e irrigação, terraplanagem, pavimentação, concretagem |  |  |  |  |  |
+|  |  |  | e a instalação e montagem de produtos, peças e |  |  |  |  |  |
+|  |  |  | equipamentos (exceto o fornecimento de mercadorias |  |  |  |  |  |
+|  |  |  | produzidas pelo prestador de serviços fora do local da |  |  |  |  |  |
+|  |  |  | prestação dos serviços, que fica sujeito ao ICMS). |  |  |  |  |  |
+|  | 7.03 | Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia. |  |  | 2% |  |  |  |
+
+274
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
+
+| 7.04 | Demolição. |  |  | 4% |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 7.05 | Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS). |  |  | 4% |  |  |
+| 7.06 | Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço. |  |  | 5% |  |  |
+| 7.07 | Recuperação, raspagem, polimento e lustração de pisos e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 7.08 | Calafetação. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 7.09 | Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer. |  |  | 5% |  |  |
+| 7.10 | Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres. |  |  |  | Limpeza de vias e |  |
+|  |  |  |  |  | logradouros públicos, |  |
+|  |  |  |  |  | parques, jardins, |  |
+|  |  |  |  |  | imóveis, chaminés, |  |
+|  |  |  |  |  | piscinas e |  |
+|  |  |  |  |  | congêneres: 2,5% |  |
+|  |  |  |  |  | Demais serviços: 5% |  |
+| 7.11 | Decoração e jardinagem, inclusive corte e poda de árvores. |  |  | 5% |  |  |
+| 7.12 | Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos. |  |  | 5% |  |  |
+| 7.13 | Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres. |  |  | 5% |  |  |
+| 7.16 |  | Florestamento, reflorestamento, semeadura, adubação, |  | 5% |  |  |
+|  |  | reparação de solo, plantio, silagem, colheita, corte e |  |  |  |  |
+|  |  | descascamento de árvores, silvicultura, exploração |  |  |  |  |
+|  |  | florestal e serviços congêneres indissociáveis da |  |  |  |  |
+|  |  | formação, da manutenção e da colheita de florestas, |  |  |  |  |
+|  |  | para quaisquer fins e por quaisquer meios. |  |  |  |  |
+| 7.17 | Escoramento, contenção de encostas e serviços congêneres. |  |  | 5% |  |  |
+| 7.18 | Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres. |  |  | 5% |  |  |
+| 7.19 | Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo. |  |  | 2% |  |  |
+| 7.20 | Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres. |  |  | 2% |  |  |
+| 7.21 | Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 7.22 | Nucleação e bombardeamento de nuvens e |  |  | 2%, até 31 de |  |  |
+
+275
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
+
+|  |  | congêneres. | dezembro de 2036 |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | 8 | Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza. |  |  |  |  |
+|  | 8.01 | Ensino regular pré-escolar, fundamental, médio e superior. | 4,5% em 2023 e 4% a partir de 2024 até 31 de dezembro de 2036 |  |  |  |
+|  | 8.02 | Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza. | 5% |  |  |  |
+|  | 9 | Serviços relativos à hospedagem, turismo, viagens e congêneres. |  |  |  |  |
+|  | 9.01 | Hospedagem de qualquer natureza em hotéis, "apart- service" condominiais, flat, apart-hotéis, hotéis residência, "residence-service", "suite service", hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços). | 5% |  |  |  |
+|  | 9.02 | Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres. | 5% |  |  |  |
+|  | 9.03 | Guias de turismo. | 2%, até 31 de dezembro de 2036 |  |  |  |
+|  | 10 | Serviços de intermediação e congêneres. |  |  |  |  |
+|  | 10.01 | Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada. |  | Serviços de |  |  |
+|  |  |  |  | agenciamento, |  |  |
+|  |  |  |  | corretagem e |  |  |
+|  |  |  |  | intermediação de |  |  |
+|  |  |  |  | seguros, inclusive |  |  |
+|  |  |  |  | estipulante: 3%. |  |  |
+|  |  |  |  | Demais serviços: 5% |  |  |
+|  | 10.02 | Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contratos quaisquer. |  |  |  |  |
+|  |  |  |  | 5% |  |  |
+|  | 10.03 | Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária. |  |  |  |  |
+|  |  |  |  | 5% |  |  |
+|  | 10.04 | Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring). | 5% |  |  |  |
+|  | 10.05 | Agenciamento, corretagem ou intermediação de bens móveis ou imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios. |  | Serviços de |  |  |
+|  |  |  |  | agenciamento, |  |  |
+|  |  |  |  | corretagem ou |  |  |
+|  |  |  |  | intermediação na |  |  |
+|  |  |  |  | compra, venda e |  |  |
+|  |  |  |  | aluguel de bens |  |  |
+|  |  |  |  | imóveis não |  |  |
+|  |  |  |  | abrangidos em outros |  |  |
+|  |  |  |  | itens ou subitens: 4%. |  |  |
+|  |  |  |  | Demais serviços: 5%. |  |  |
+|  | 10.06 | Agenciamento marítimo. | 5% |  |  |  |
+|  | 10.07 | Agenciamento de notícias. | 5% |  |  |  |
+|  | 10.08 | Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. | 3% |  |  |  |
+|  | 10.09 | Representação de qualquer natureza, inclusive | Regra geral: 5% |  |  |  |
+
+276
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
+
+|  | comercial. |  | Representação |  |
+| --- | --- | --- | --- | --- |
+|  |  |  | comercial: 2% |  |
+| 10.10 | Distribuição de bens de terceiros. | 2%, até 31 de dezembro de 2036 |  |  |
+| 11 | Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres. |  |  |  |
+| 11.01 | Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações. | 5% |  |  |
+| 11.02 | Vigilância, segurança ou monitoramento de bens, pessoas e semoventes. | 2,5% |  |  |
+| 11.03 | Escolta, inclusive de veículos e cargas. | 5% |  |  |
+| 11.04 | Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie. | 5% |  |  |
+| 11.05 | Serviços relacionados ao monitoramento e ao rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza. | 5% |  |  |
+| 12 | Serviços de diversões, lazer, entretenimento e congêneres. |  |  |  |
+| 12.01 | Espetáculos teatrais. |  | 2%, até 31 de |  |
+|  |  |  | dezembro de 2036 |  |
+| 12.02 | Exibições cinematográficas. |  | Regra geral: 5% |  |
+|  |  |  | Serviços de cinemas |  |
+|  |  |  | prestados em locais |  |
+|  |  |  | com até 04 (quatro) |  |
+|  |  |  | salas de exibição: 3% |  |
+| 12.03 | Espetáculos circenses. | 2%, até 31 de dezembro de 2036 |  |  |
+| 12.04 | Programas de auditório. | 2%, até 31 de dezembro de 2036 |  |  |
+| 12.05 | Parques de diversões, centros de lazer e congêneres. | 2%, até 31 de dezembro de 2036 |  |  |
+| 12.06 | Boates, "taxi-dancing" e congêneres. | 5% |  |  |
+| 12.07 | Shows, "ballet", danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres. |  | Shows, ballet, |  |
+|  |  |  | danças, desfiles, |  |
+|  |  |  | bailes, óperas, |  |
+|  |  |  | concertos e recitais |  |
+|  |  |  | quando realizados em |  |
+|  |  |  | locais com |  |
+|  |  |  | capacidade para até |  |
+|  |  |  | 2.000 (dois mil) |  |
+|  |  |  | espectadores: 2% |  |
+|  |  |  | Demais serviços: 2%, |  |
+|  |  |  | até 31 de dezembro |  |
+|  |  |  | de 2036 |  |
+| 12.08 | Feiras, exposições, congressos e congêneres. | 2% até 31 de dezembro de 2036 |  |  |
+| 12.09 | Bilhares, boliches e diversões eletrônicas ou não. | 5% |  |  |
+
+277
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
+
+| 12.10 | Corridas e competições de animais. |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12.11 | Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 12.12 | Execução de música. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 12.13 | Produção, mediante ou sem encomenda prévia, de eventos, espetáculos, entrevistas, shows, "ballet", danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 12.14 | Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo. |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 12.15 | Desfiles de blocos carnavalescos ou folclóricos, trios elétricos e congêneres. |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 12.16 | Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. |  |  | 5% |  |  |
+| 12.17 | Recreação e animação, inclusive em festas e eventos de qualquer natureza. |  |  | 2% até 31 de dezembro de 2036 |  |  |
+| 13 | Serviços relativos a fonografia, fotografia, cinematografia e reprografia. |  |  |  |  |  |
+| 13.02 | Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres. |  |  | 5% |  |  |
+| 13.03 |  | Fotografia e cinematografia, inclusive revelação, |  | 5% |  |  |
+|  |  | ampliação, cópia, reprodução, trucagem e congêneres. |  |  |  |  |
+| 13.04 | Reprografia, microfilmagem e digitalização. |  |  |  | 5% |  |
+| 13.05 | Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. |  |  | 2,5% |  |  |
+| 14 | Serviços relativos a bens de terceiros. |  |  |  |  |  |
+| 14.01 | Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). |  |  | Regra geral: 5% Manutenção de aeronaves e seus componentes: 2% |  |  |
+| 14.02 | Assistência técnica. |  |  |  | 5% |  |
+| 14.03 | Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 14.04 | Recauchutagem ou regeneração de pneus. |  |  | 3% |  |  |
+| 14.05 | Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer. |  |  | 5% |  |  |
+| 14.06 | Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, |  |  | 5% |  |  |
+
+278
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
+
+|  | prestados ao usuário final, exclusivamente com material por ele fornecido. |  |
+| --- | --- | --- |
+| 14.07 | Colocação de molduras e congêneres. | 2%, até 31 de dezembro de 2036 |
+| 14.08 | Encadernação, gravação e douração de livros, revistas e congêneres. | 2%, até 31 de dezembro de 2036 |
+| 14.09 | Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento. | 2%, até 31 de dezembro de 2036 |
+| 14.10 | Tinturaria e lavanderia. | 5% |
+| 14.11 | Tapeçaria e reforma de estofamentos em geral. | 2%, até 31 de dezembro de 2036 |
+| 14.12 | Funilaria e lanternagem. | 5% |
+| 14.13 | Carpintaria e serralheria. | 2%, até 31 de dezembro de 2036 |
+| 14.14 | Guincho intramunicipal, guindaste e içamento. | 2%, até 31 de dezembro de 2036 |
+| 15 | Serviços relacionados ao setor bancário ou financeiro, inclusive aqueles prestados por instituições financeiras autorizadas a funcionar pela União ou por quem de direito. |  |
+| 15.01 | Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres. | 5% |
+| 15.02 | Abertura de contas em geral, inclusive conta-corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas. | 5% |
+| 15.03 | Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral. | 5% |
+| 15.04 | Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres. | 5% |
+| 15.05 | Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no Cadastro de Emitentes de Cheques sem Fundos - CCF ou em quaisquer outros bancos cadastrais. | 5% |
+| 15.06 | Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia. | 5% |
+| 15.07 | Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo. | 5% |
+
+279
+
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
+
+| 15.08 | Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins. | 5% |
+| --- | --- | --- |
+| 15.09 | Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing). | 2% |
+| 15.10 | Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral. | 5% |
+| 15.11 | Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de títulos, e demais serviços a eles relacionados. | 5% |
+| 15.12 | Custódia em geral, inclusive de títulos e valores mobiliários. | 5% |
+| 15.13 | Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio. | 5% |
+| 15.14 | Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão-salário e congêneres. | 5% |
+| 15.15 | Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento. | 5% |
+| 15.16 | Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. | 5% |
+| 15.17 | Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão. | 5% |
 
 280
 
-Decreto 15.416/2006
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
 
-UNIDADE I 15.18
+| 15.18 | Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. | 5% |  |  |
+| --- | --- | --- | --- | --- |
+| 16 | Serviços de transporte de natureza municipal. |  |  |  |
+| 16.01 | Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros. | Regra geral: 5% Serviços metroviários e aquaviários de transporte de pessoas e serviço de transporte seletivo (lotação): 2,5% |  |  |
+| 16.02 | Outros serviços de transporte de natureza municipal. | 5% |  |  |
+| 17 | Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres. |  |  |  |
+| 17.01 | Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares. | 5% |  |  |
+| 17.02 | Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infra-estrutura administrativa e congêneres. | Regra geral: 5% Serviços realizados pelos centros de contato (contact centers), com a interveniência do usuário ou do destinatário final do serviço, tais como atendimento ao cliente, televendas, telemarketing, pesquisas de mercado, suporte técnico, ouvidoria, recuperação de créditos e confirmação de cadastro, por meio de contato telefônico, da web, de chat ou de e- mail: 2%, até 31 de dezembro de 2036 |  |  |
+| 17.03 | Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa. | 5% |  |  |
+| 17.04 | Recrutamento, agenciamento, seleção e colocação de mão-de-obra. | 5% |  |  |
+| 17.05 | Fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de |  | Regra geral: 5% |  |
+|  |  |  | Serviços de portaria e |  |
+|  |  |  | recepção: 2,5% |  |
 
-16 16.01
+281
 
-16.02 17 17.01
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
 
-17.02
+|  | serviço. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17.06 | Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários. |  |  | 3% |  |  |
+| 17.08 | Franquia (franchising). |  |  | 3%, até 31 de dezembro de 2036 |  |  |
+| 17.09 | Perícias, laudos, exames técnicos e análises técnicas. |  |  | 5% |  |  |
+| 17.10 | Planejamento, organização e administração de feiras, exposições, congressos e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 17.11 | Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS). |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 17.12 | Administração em geral, inclusive de bens e negócios de terceiros. |  |  |  | Regra geral: 5% |  |
+|  |  |  |  |  | Administração de |  |
+|  |  |  |  |  | imóveis e de |  |
+|  |  |  |  |  | condomínios: 4% |  |
+| 17.13 | Leilão e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 17.14 | Advocacia. |  |  |  | 5% |  |
+| 17.15 | Arbitragem de qualquer espécie, inclusive jurídica. |  |  |  | 2%, até 31 de |  |
+|  |  |  |  |  | dezembro de 2036 |  |
+| 17.16 | Auditoria. |  |  |  | 5% |  |
+| 17.17 | Análise de Organização e Métodos. |  |  | 2%, até 31 de dezembro de 2036 |  |  |
+| 17.18 | Atuária e cálculos técnicos de qualquer natureza. |  |  | 5% |  |  |
+| 17.19 | Contabilidade, inclusive serviços técnicos e auxiliares. |  |  |  | 5% |  |
+| 17.20 | Consultoria e assessoria econômica ou financeira. |  |  |  | 5% |  |
+| 17.21 | Estatística. |  |  |  | 2%, até 31 de |  |
+|  |  |  |  |  | dezembro de 2036 |  |
+| 17.22 | Cobrança em geral. |  |  |  | Regra geral: 5% |  |
+|  |  |  |  |  | Cobrança em geral |  |
+|  |  |  |  |  | realizada por centro |  |
+|  |  |  |  |  | de contato (contact |  |
+|  |  |  |  |  | center): 2%, até 31 de |  |
+|  |  |  |  |  | dezembro de 2036 |  |
+| 17.23 |  | Assessoria, análise, avaliação, atendimento, consulta, |  | 5% |  |  |
+|  |  | cadastro, seleção, gerenciamento de informações, |  |  |  |  |
+|  |  | administração de contas a receber ou a pagar e em |  |  |  |  |
+|  |  | geral, relacionados a operações de faturização |  |  |  |  |
+|  |  | (factoring). |  |  |  |  |
+| 17.24 | Apresentação de palestras, conferências, seminários e congêneres. |  |  | 5% |  |  |
+| 17.25 | Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio (exceto em livros, jornais e periódicos e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita). |  |  | 5% |  |  |
+| 18 | Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. |  |  |  |  |  |
 
-17.03 17.04 17.05
+282
 
-ASPECTOS GERAIS DO ISSQN E TFLF
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
 
-Decreto 15.416/2006
+| 18.01 | Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. |  |  | 5% |  |
+| --- | --- | --- | --- | --- | --- |
+| 19 |  | Serviços de distribuição e venda de bilhetes e demais produtos de loteria, |  |  |  |
+|  |  | bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive |  |  |  |
+|  |  | os decorrentes de títulos de capitalização e congêneres. |  |  |  |
+| 19.01 |  | Serviços de distribuição e venda de bilhetes e demais |  | 5% |  |
+|  |  | produtos de loteria, bingos, cartões, pules ou cupons |  |  |  |
+|  |  | de apostas, sorteios, prêmios, inclusive os decorrentes |  |  |  |
+|  |  | de títulos de capitalização e congêneres. |  |  |  |
+| 20 |  | Serviços portuários, aeroportuários, ferroportuários, de terminais |  |  |  |
+|  |  | rodoviários, ferroviários e metroviários. |  |  |  |
+| 20.01 | Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres. |  |  | 5% |  |
+| 20.02 | Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres. |  |  | 5% |  |
+| 20.03 | Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres. |  |  | 5% |  |
+| 21 | Serviços de registros públicos, cartorários e notariais. |  |  |  |  |
+| 21.01 | Serviços de registros públicos, cartorários e notariais. |  |  | 5% |  |
+| 22 | Serviços de exploração de rodovia. |  |  |  |  |
+| 22.01 | Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. |  |  | 5% |  |
+| 23 | Serviços de programação e comunicação visual, desenho industrial e congêneres. |  |  |  |  |
+| 23.01 | Serviços de programação e comunicação visual, desenho industrial e congêneres. |  |  | 5% |  |
+| 24 | Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, "banners", adesivos e congêneres. |  |  |  |  |
+| 24.01 | Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, "banners", adesivos e congêneres. |  |  | 2%, até 31 de dezembro de 2036 |  |
+| 25 | Serviços funerários. |  |  |  |  |
 
-Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e 5% renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. Serviços de transporte de natureza municipal. Serviços de transporte coletivo municipal rodoviário, Regra geral: 5% metroviário, ferroviário e aquaviário de passageiros. Serviços metroviários e aquaviários de transporte de pessoas e serviço de transporte seletivo (lotação): 2,5% Outros serviços de transporte de natureza municipal. 5% Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres. Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados 5% e informações de qualquer natureza, inclusive cadastro e similares. Datilografia, digitação, estenografia, expediente, Regra geral: 5% secretaria em geral, resposta audível, redação, edição, Serviços realizados interpretação, revisão, tradução, apoio e infra-estrutura pelos centros de administrativa e congêneres. contato (contact centers), com a interveniência do usuário ou do destinatário final do serviço, tais como atendimento ao cliente, televendas, telemarketing, pesquisas de mercado, suporte técnico, ouvidoria, recuperação de créditos e confirmação de cadastro, por meio de contato telefônico, da web, de chat ou de email: 2%, até 31 de dezembro de 2036 Planejamento, coordenação, programação ou 5% organização técnica, financeira ou administrativa. Recrutamento, agenciamento, seleção e colocação de 5% mão-de-obra. Fornecimento de mão-de-obra, mesmo em caráter Regra geral: 5% temporário, inclusive de empregados ou trabalhadores, Serviços de portaria e avulsos ou temporários, contratados pelo prestador de recepção: 2,5% 281
+283
 
-UNIDADE I
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
 
-ASPECTOS GERAIS DO ISSQN E TFLF
+| 25.01 | Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. | 5% |
+| --- | --- | --- |
+| 25.02 | Translado intramunicipal e cremação de corpos e partes de corpos cadavéricos. | 5% |
+| 25.03 | Planos ou convênios funerários. | 5% |
+| 25.04 | Manutenção e conservação de jazigos e cemitérios. | 2%, até 31 de dezembro de 2036 |
+| 25.05 | Cessão de uso de espaços em cemitérios para sepultamento. | 2%, até 31 de dezembro de 2036 |
+| 26 | Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; "courrier" e congêneres. |  |
+| 26.01 | Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; "courrier" e congêneres. | 5% |
+| 27 | Serviços de assistência social. |  |
+| 27.01 | Serviços de assistência social. | 2%, até 31 de dezembro de 2036 |
+| 28 | Serviços de avaliação de bens e serviços de qualquer natureza. |  |
+| 28.01 | Serviços de avaliação de bens e serviços de qualquer natureza. | 5% |
+| 29 | Serviços de biblioteconomia. |  |
+| 29.01 | Serviços de biblioteconomia. | 2%, até 31 de dezembro de 2036 |
+| 30 | Serviços de biologia, biotecnologia e química. |  |
+| 30.01 | Serviços de biologia, biotecnologia e química. | 5% |
+| 31 | Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. |  |
+| 31.01 | Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. | 5% |
+| 32 | Serviços de desenhos técnicos. |  |
+| 32.01 | Serviços de desenhos técnicos. | 5% |
+| 33 | Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. |  |
+| 33.01 | Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. | 5% |
+| 34 | Serviços de investigações particulares, detetives e congêneres. |  |
+| 34.01 | Serviços de investigações particulares, detetives e congêneres. | 2%, até 31 de dezembro de 2036 |
+| 35 | Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. |  |
+| 35.01 | Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. | 5% |
+| 36 | Serviços de meteorologia. |  |
 
-Decreto 15.416/2006
+284
 
-serviço. 17.06
+UNIDADE I ASPECTOS GERAIS DO ISSQN E TFLF Decreto 15.416/2006
 
-17.08 17.09 17.10 17.11
-
-17.12
-
-17.13 17.14 17.15 17.16 17.17 17.18 17.19 17.20 17.21 17.22
-
-17.23
-
-17.24 17.25
-
-18
-
-Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de 3% publicidade, elaboração de desenhos, textos e demais materiais publicitários. Franquia (franchising). 3%, até 31 de dezembro de 2036 Perícias, laudos, exames técnicos e análises técnicas. 5% Planejamento, organização e administração de feiras, 2%, até 31 de exposições, congressos e congêneres. dezembro de 2036 Organização de festas e recepções; bufê (exceto o 2%, até 31 de fornecimento de alimentação e bebidas, que fica sujeito dezembro de 2036 ao ICMS). Administração em geral, inclusive de bens e negócios Regra geral: 5% de terceiros. Administração de imóveis e de condomínios: 4% Leilão e congêneres. 2%, até 31 de dezembro de 2036 Advocacia. 5% Arbitragem de qualquer espécie, inclusive jurídica. 2%, até 31 de dezembro de 2036 Auditoria. 5% Análise de Organização e Métodos. 2%, até 31 de dezembro de 2036 Atuária e cálculos técnicos de qualquer natureza. 5% Contabilidade, inclusive serviços técnicos e auxiliares. 5% Consultoria e assessoria econômica ou financeira. 5% Estatística. 2%, até 31 de dezembro de 2036 Cobrança em geral. Regra geral: 5% Cobrança em geral realizada por centro de contato (contact center): 2%, até 31 de dezembro de 2036 Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em 5% geral, relacionados a operações de faturização (factoring). Apresentação de palestras, conferências, seminários e 5% congêneres. Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio (exceto em livros, jornais e periódicos e nas modalidades de 5% serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita). Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. 282
-
-UNIDADE I 18.01
-
-19
-
-19.01
-
-20 20.01
-
-20.02
-
-20.03
-
-21 21.01 22 22.01
-
-23 23.01 24 24.01 25
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Decreto 15.416/2006
-
-Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e 5% gerência de riscos seguráveis e congêneres. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes 5% de títulos de capitalização e congêneres. Serviços portuários, aeroportuários, ferroportuários, de terminais rodoviários, ferroviários e metroviários. Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços 5% acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres. Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de 5% aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres. Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, 5% mercadorias, inclusive suas operações, logística e congêneres. Serviços de registros públicos, cartorários e notariais. Serviços de registros públicos, cartorários e notariais. 5% Serviços de exploração de rodovia. Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e 5% segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. Serviços de programação e comunicação visual, desenho industrial e congêneres. Serviços de programação e comunicação visual, 5% desenho industrial e congêneres. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, "banners", adesivos e congêneres. Serviços de chaveiros, confecção de carimbos, placas, 2%, até 31 de sinalização visual, "banners", adesivos e congêneres. dezembro de 2036 Serviços funerários. 283
-
-UNIDADE I 25.01
-
-25.02 25.03 25.04 25.05 26
-
-26.01
-
-27 27.01 28 28.01 29 29.01 30 30.01 31 31.01
-
-32 32.01 33 33.01 34 34.01 35 35.01 36
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Decreto 15.416/2006
-
-Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; 5% fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. Translado intramunicipal e cremação de corpos e 5% partes de corpos cadavéricos. Planos ou convênios funerários. 5% Manutenção e conservação de jazigos e cemitérios. 2%, até 31 de dezembro de 2036 Cessão de uso de espaços em cemitérios para 2%, até 31 de sepultamento. dezembro de 2036 Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; "courrier" e congêneres. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou 5% valores, inclusive pelos correios e suas agências franqueadas; "courrier" e congêneres. Serviços de assistência social. Serviços de assistência social. 2%, até 31 de dezembro de 2036 Serviços de avaliação de bens e serviços de qualquer natureza. Serviços de avaliação de bens e serviços de qualquer 5% natureza. Serviços de biblioteconomia. Serviços de biblioteconomia. 2%, até 31 de dezembro de 2036 Serviços de biologia, biotecnologia e química. Serviços de biologia, biotecnologia e química. 5% Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e 5% congêneres. Serviços de desenhos técnicos. Serviços de desenhos técnicos. 5% Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. Serviços de desembaraço aduaneiro, comissários, 5% despachantes e congêneres. Serviços de investigações particulares, detetives e congêneres. Serviços de investigações particulares, detetives e 2%, até 31 de congêneres. dezembro de 2036 Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. Serviços de reportagem, assessoria de imprensa, 5% jornalismo e relações públicas. Serviços de meteorologia. 284
-
-UNIDADE I
-
-ASPECTOS GERAIS DO ISSQN E TFLF
-
-Decreto 15.416/2006
-
-36.01
-
-Serviços de meteorologia.
-
-37 37.01
-
-Serviços de artistas, atletas, modelos e manequins. Serviços de artistas, atletas, modelos e manequins. 2%, até 31 de dezembro de 2036 Serviços de museologia. Serviços de museologia. 2%, até 31 de dezembro de 2036 Serviços de ourivesaria e lapidação. Serviços de ourivesaria e lapidação (quando o material 2%, até 31 de for fornecido pelo tomador do serviço). dezembro de 2036 Serviços relativos a obras de arte sob encomenda. Serviços relativos a obras de arte sob encomenda. 2%, até 31 de dezembro de 2036
-
-38 38.01 39 39.01 40 40.01
-
-2%, até 31 de dezembro de 2036
+| 36.01 | Serviços de meteorologia. | 2%, até 31 de dezembro de 2036 |
+| --- | --- | --- |
+| 37 | Serviços de artistas, atletas, modelos e manequins. |  |
+| 37.01 | Serviços de artistas, atletas, modelos e manequins. | 2%, até 31 de dezembro de 2036 |
+| 38 | Serviços de museologia. |  |
+| 38.01 | Serviços de museologia. | 2%, até 31 de dezembro de 2036 |
+| 39 | Serviços de ourivesaria e lapidação. |  |
+| 39.01 | Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador do serviço). | 2%, até 31 de dezembro de 2036 |
+| 40 | Serviços relativos a obras de arte sob encomenda. |  |
+| 40.01 | Serviços relativos a obras de arte sob encomenda. | 2%, até 31 de dezembro de 2036 |
 
 285
 
@@ -19035,43 +16654,40 @@ Instrução Normativa SMF 06/2007
 
 **Art. 5º** – Revogado pelo art. 5º da IN SMF nº 01/2016. 350
 
-UNIDADE IV
+UNIDADE IV DEMAIS OBRIGAÇÕES ACESSÓRIAS Instrução Normativa SMF 06/2007
 
-DEMAIS OBRIGAÇÕES ACESSÓRIAS
+Art. 5º Fica mantida a obrigação de apresentar a Declaração Mensal – escrituração eletrônica mensal do livro fiscal para aqueles contribuintes e ou substitutos tributários que com base nas Instruções Normativas nº 07/2005 SMF/GS, nº 02/2006 SMF/GS e nº 04/2007 SMF/GS tenham optado pela entrega a partir da primeira competência declarada.
 
-Instrução Normativa SMF 06/2007
+Art. 6º - (REVOGADO) 1247
 
-**Art. 5º** Fica mantida a obrigação de apresentar a Declaração Mensal – escrituração eletrônica mensal do livro fiscal para aqueles contribuintes e ou substitutos tributários que com base nas Instruções Normativas nº 07/2005 SMF/GS, nº 02/2006 SMF/GS e nº 04/2007 SMF/GS tenham optado pela entrega a partir da primeira competência declarada.
+Redação anterior: Art. 6º Fica mantido, nos casos em que houver redução na base de cálculo do ISSQN, na forma estabelecida pelo artigo 20, parágrafo 1º, alínea “h” e parágrafo 13º da Lei Complementar Municipal 7/73, até que a Secretaria Municipal da Fazenda promova as alterações necessárias no programa ISSQNDec, a obrigação de o declarante informar apenas os serviços tomados de terceiros, proceder à substituição tributária com base na legislação aplicável e manter a escrituração do Livro de Registro Especial do ISSQN – LRE-ISSQN.
 
-**Art. 6º** - (REVOGADO) 1247 Redação anterior:
+Art. 7º - Fica revogada a Instrução Normativa nº 04/2007 SMF/GS, prevalecendo os efeitos do seu artigo 7º até 1º de janeiro de 2008.
 
-**Art. 6º** Fica mantido, nos casos em que houver redução na base de cálculo do ISSQN, na forma estabelecida pelo artigo 20, parágrafo 1º, alínea “h” e parágrafo 13º da Lei Complementar Municipal 7/73, até que a Secretaria Municipal da Fazenda promova as alterações necessárias no programa ISSQNDec, a obrigação de o declarante informar apenas os serviços tomados de terceiros, proceder à substituição tributária com base na legislação aplicável e manter a escrituração do Livro de Registro Especial do ISSQN – LRE-ISSQN.
+Art. 8º - Esta Instrução Normativa entra em vigor na data de sua publicação.
 
-**Art. 7º** - Fica revogada a Instrução Normativa nº 04/2007 SMF/GS, prevalecendo os efeitos do seu artigo 7º até 1º de janeiro de 2008.
+Porto Alegre, 03 de novembro de 2007.
 
-**Art. 8º** - Esta Instrução Normativa entra em vigor na data de sua publicação. Porto Alegre, 03 de novembro de 2007. CRISTIANO TATSCH, Secretário Municipal da Fazenda DOPA, 13/11/2007
+CRISTIANO TATSCH,
+
+Secretário Municipal da Fazenda
+
+DOPA, 13/11/2007
 
 INSTRUÇÃO NORMATIVA SMF Nº 06/2007
 
-ANEXO I Competência Janeiro Fevereiro Março
+ANEXO I
 
-1247
+| Competência | Data limite para entrega |
+| --- | --- |
+| Janeiro Fevereiro Março | 15 de abril |
+| Abril Maio Junho | 15 de julho |
+| Julho Agosto Setembro | 15 de outubro |
+| Outubro Novembro Dezembro | 15 de janeiro |
 
-Data limite para entrega 15 de abril
+1247 Art. 6º – Revogado pelo art. 5º da IN SMF nº 01/2016.
 
-Abril Maio Junho
-
-15 de julho
-
-Julho Agosto Setembro
-
-15 de outubro
-
-Outubro Novembro Dezembro
-
-15 de janeiro
-
-**Art. 6º** – Revogado pelo art. 5º da IN SMF nº 01/2016. 351
+351
 
 UNIDADE IV
 
@@ -19681,81 +17297,46 @@ Decreto 14.973/2005
 
 373
 
-UNIDADE V
+UNIDADE V OUTROS DISPOSITIVOS SOBRE BENEFÍCIOS FISCAIS Decreto 14.973/2005
 
-OUTROS DISPOSITIVOS SOBRE BENEFÍCIOS FISCAIS
+ANEXO I
 
-Decreto 14.973/2005
+DECLARAÇÃO DE ISENTO IDENTIFICAÇÃO DA ENTIDADE
 
-ANEXO I DECLARAÇÃO DE ISENTO IDENTIFICAÇÃO DA ENTIDADE NOME DA ENTIDADE ENDEREÇO
+| NOME DA ENTIDADE |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ENDEREÇO |  |  | Nº | COMPLEMENTO |
+| CNPJ | INSCRIÇÃO ISSQN | ENDEREÇO ELETRÔNICO |  |  |
 
-Nº
+ENQUADRAMENTO: Artigo 71, inciso V da Lei Complementar Municipal nº 7/73 e alterações.
 
-CNPJ
+|  |  | Associação |  |  | Fundação |
+| --- | --- | --- | --- | --- | --- |
 
-INSCRIÇÃO ISSQN
+| Esportiva | Educacional | Recreativa |
+| --- | --- | --- |
+| Cultural | Classista | Assistencial |
+| Beneficente | Estudantil | Sindical |
 
-COMPLEMENTO
+ENDEREÇO DO DECLARANTE
 
-ENDEREÇO ELETRÔNICO
+| LOGRADOURO (Rua/Av.): |  |  | Nº | Complemento: |
+| --- | --- | --- | --- | --- |
+| CIDADE: | UF: | CEP: |  | Telefone |
 
-ENQUADRAMENTO: Artigo 71, inciso V da Lei Complementar Municipal nº 7/73 e alterações. Associação
+ENDEREÇO DE CORRESPONDÊNCIA
 
-Fundação
-
-Esportiva
-
-Educacional
-
-Recreativa
-
-Cultural
-
-Classista
-
-Assistencial
-
-Beneficente
-
-Estudantil
-
-Sindical
-
-ENDEREÇO DO DECLARANTE LOGRADOURO (Rua/Av.):
-
-Nº
-
-CIDADE:
-
-UF:
-
-CEP:
-
-Complemento: Telefone
-
-ENDEREÇO DE CORRESPONDÊNCIA LOGRADOURO
-
-Nº
-
-CIDADE
-
-UF
-
-CEP
-
-Complemento Telefone
+| LOGRADOURO |  |  | Nº | Complemento |
+| --- | --- | --- | --- | --- |
+| CIDADE | UF | CEP |  | Telefone |
 
 DECLARO QUE A ENTIDADE SUPRA IDENTIFICADA: Não distribuirá qualquer parcela de seu patrimônio ou de suas rendas, a qualquer título; Aplicará integralmente, no País, os seus recursos na manutenção dos seus objetivos institucionais; Manterá escrituração de suas receitas e despesas em livros revestidos de formalidades capazes de assegurar sua exatidão; Assume a responsabilidade pelos tributos que lhes caiba reter na fonte, e praticará todos os atos assecuratórios do cumprimento de obrigações tributárias por terceiros, previsto em lei.
 
-Porto Alegre,
+Porto Alegre, de de .
 
 Assinatura do Responsável
 
 374
-
-de
-
-de
 
 UNIDADE V
 
@@ -19833,47 +17414,50 @@ Art. 9º, parágrafo único – Revogado pelo Decreto nº 21.428/2022. 376
 
 DOPA de 18/03/2011, p.3
 
-UNIDADE V
-
-OUTROS DISPOSITIVOS SOBRE BENEFÍCIOS FISCAIS
-
-Decreto 16.990/2011
+UNIDADE V OUTROS DISPOSITIVOS SOBRE BENEFÍCIOS FISCAIS Decreto 16.990/2011
 
 ANEXO AO DECRETO Nº 16.990/11
 
-PREFEITURA MUNICIPAL DE PORTO ALEGRE SECRETARIA MUNICIPAL DA FAZENDA Célula de Gestão Tributária
+PREFEITURA MUNICIPAL DE PORTO ALEGRE
 
-CADASTRAMENTO DE EMPREENDIMENTO DO PROGRAMA MINHA CASA, MINHA VIDA DADOS DO EMPREITEIRO PRINCIPAL (REQUERENTE) Nome/Razão Social: CNPJ:
+SECRETARIA MUNICIPAL DA FAZENDA
 
-Inscrição ISSQN:
+Célula de Gestão Tributária
 
-Telefone
+CADASTRAMENTO DE EMPREENDIMENTO DO PROGRAMA MINHA CASA, MINHA VIDA DADOS DO EMPREITEIRO PRINCIPAL (REQUERENTE)
 
-E-mail
+| Nome/Razão Social: |  |
+| --- | --- |
+| CNPJ: | Inscrição ISSQN: |
+| Telefone | E-mail |
 
-DADOS DO EMPREENDIMENTO Nome do empreendimento
+DADOS DO EMPREENDIMENTO
 
-Número de UH
+| Nome do empreendimento |  |  | Número de UH |
+| --- | --- | --- | --- |
+| Logradouro (Rua/Av. etc) | Nº | Bairro |  |
+| Inscrição no Cadastro Imobiliário da SMF |  |  |  |
 
-Logradouro (Rua/Av. etc)
+DADOS DA OPERAÇÃO
 
-Nº
+| Valor global da operação (contrato) | Prazo de conclusão |
+| --- | --- |
 
-Bairro
+DOCUMENTOS APRESENTADOS
 
-Inscrição no Cadastro Imobiliário da SMF
+Cópia do contrato com a Caixa Econômica Federal ou outra instituição financeira autorizada a financiar o programa Minha Casa, Minha Vida
 
-DADOS DA OPERAÇÃO Valor global da operação (contrato)
+Cópia da matrícula do imóvel, com data de expedição inferior ou igual a 30 dias
 
-Prazo de conclusão
+Projeto do empreendimento, em meio digital, a ser entregue em mídia móvel
 
-DOCUMENTOS APRESENTADOS Cópia do contrato com a Caixa Econômica Federal ou outra instituição financeira autorizada a financiar o programa Minha Casa, Minha Vida Cópia da matrícula do imóvel, com data de expedição inferior ou igual a 30 dias Projeto do empreendimento, em meio digital, a ser entregue em mídia móvel Declaro que estou ciente de que a concessão de qualquer benefício no município de Porto Alegre depende da inexistência de débitos com o município. Porto Alegre,
+Declaro que estou ciente de que a concessão de qualquer benefício no município de Porto Alegre depende da inexistência de débitos com o município.
 
-de
+Porto Alegre, de de .
 
-de
+___________________________________
 
-___________________________________ Assinatura do Representante Legal
+Assinatura do Representante Legal
 
 377
 
@@ -20267,87 +17851,40 @@ Porto Alegre, .... de ....................de 20....
 
 Alterado pelo Decreto nº 16.496/2009. 387
 
-UNIDADE VI
+UNIDADE VI PROESPORTE Decreto 15.125/2006
 
-PROESPORTE
+ANEXO II
 
-Decreto 15.125/2006
-
-ANEXO II Processo admnistrativo nº 1.xxxxxx.xx.x PREFEITURA MUNICIPAL DE PORTO ALEGRE SECRETARIA MUNICIPAL DA FAZENDA CÉLULA DE GESTÃO TRIBUTÁRIA CERTIFICADO DE CRÉDITO Contribuinte Inscrição Endereço
-
-nnn Nmnmn
-
-CNPJ / CPF
-
-nmnmnmn nmnm
-
-C E R T I F I C A M O S que o Contribuinte acima identificado poderá utilizar o valor de R$
-
-(........)
-
-correspondente a INCENTIVO FISCAL concedido nos termos do artigo 10 da Lei Complementar Municipal
-
-nº
-
-530,
-
-de
-
-23
-
-de
-
-dezembro
-
-de
-
-2005,
-
-para
-
-redução
-
-nos
-
-pagamentos
-
-do
-
-IMPOSTO.........................conforme prestação de contas anexa ao presente processo. A redução acima fica limitada: Para o ISSQN tributado com base no preço do serviço ou pelo número de profissionais habilitados - em 40% (quarenta por cento) do imposto devido no mês, a partir da competência de .............................de 200_, enquanto houver saldo. Para o ISSQN tributado sob a forma de trabalho pessoal do contribuinte - 40% (quarenta por cento) do imposto devido no exercício de 200_ e subsequentes, enquanto houver saldo. Para o IPTU - 40% (quarenta por cento) do imposto devido no exercício de 200_ e subsequentes, enquanto houver saldo. Obs.: a redução acima somente poderá ser aplicada em um único imposto. Porto Alegre, ........................de 200_ Xxxxxxx (Nome Agente Fiscal) Agente Fiscal da Receita Municipal Matrícula nº.........
+| Processo admnistrativo nº 1.xxxxxx.xx.x |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | PREFEITURA MUNICIPAL DE PORTO ALEGRE SECRETARIA MUNICIPAL DA FAZENDA CÉLULA DE GESTÃO TRIBUTÁRIA |  |  |  |
+| CERTIFICADO DE CRÉDITO |  |  |  |  |
+| Contribuinte |  | nnn |  |  |
+| Inscrição |  | Nmnmn | CNPJ / CPF | nmnmnmn |
+| Endereço |  | nmnm |  |  |
+| C E R T I F I C A M O S que o Contribuinte acima identificado poderá utilizar o valor de R$ (........) correspondente a INCENTIVO FISCAL concedido nos termos do artigo 10 da Lei Complementar Municipal nº 530, de 23 de dezembro de 2005, para redução nos pagamentos do IMPOSTO.........................conforme prestação de contas anexa ao presente processo. A redução acima fica limitada: Para o ISSQN tributado com base no preço do serviço ou pelo número de profissionais habilitados - em 40% (quarenta por cento) do imposto devido no mês, a partir da competência de .............................de 200_, enquanto houver saldo. Para o ISSQN tributado sob a forma de trabalho pessoal do contribuinte - 40% (quarenta por cento) do imposto devido no exercício de 200_ e subsequentes, enquanto houver saldo. Para o IPTU - 40% (quarenta por cento) do imposto devido no exercício de 200_ e subsequentes, enquanto houver saldo. Obs.: a redução acima somente poderá ser aplicada em um único imposto. Porto Alegre, ........................de 200_ Xxxxxxx (Nome Agente Fiscal) Agente Fiscal da Receita Municipal Matrícula nº......... |  |  |  |  |
 
 388
 
-UNIDADE VI
+UNIDADE VI PROESPORTE Decreto 15.125/2006
 
-PROESPORTE
+ANEXO III 1280 DO DECRETO Nº 15.125/2006
 
-ANEXO III
+| Processo administrativo nº xx.xxxxxx.xx.x |  |
+| --- | --- |
+| PREFEITURA MUNICIPAL DE PORTO ALEGRE SECRETARIA MUNICIPAL DA FAZENDA CÉLULA DE GESTÃO TRIBUTÁRIA |  |
+| TERMO DE CESSÃO DE CRÉDITO |  |
+| Contribuinte-cedente: |  |
+| Inscrição municipal: | CNPJ / CPF: |
+| Endereço: |  |
+| Contribuinte-cessionário: |  |
+| Inscrição municipal: | CNPJ/ CPF: |
+| Endereço: |  |
+| O contribuinte-cedente declara: 1. que não utilizou e nem utilizará o crédito referido no Anexo II para redução nos pagamentos do ISS ou IPTU; 2. que transfere de forma irretratável o crédito referido no Anexo II ao contribuinte cessionário. O contribuinte-cessionário declara: 1. que reconhece a impossibilidade de ceder o crédito referido a terceiros; 2. que utilizará o crédito referido para redução do pagamento de imposto na forma e condições abaixo descritas. A autoridade fazendária certifica: 1. considerando a declaração supra do contribuinte-cedente, que o contribuinte-cessionário acima identificado poderá utilizar o valor de R$ (........) correspondente a CESSÃO DE CRÉDITO decorrente de INCENTIVO FISCAL concedido nos termos do artigo 10 da Lei Complementar Municipal nº 530, de 23 de dezembro de 2005, conforme prestação de contas anexa ao presente processo, para redução nos pagamentos do IMPOSTO......................... A redução acima fica limitada: Para o ISSQN tributado com base no preço do serviço ou pelo número de profissionais habilitados - em 40% (quarenta por cento) do imposto devido no mês, a partir da competência de .............................de 200_, enquanto houver saldo. Para o ISSQN tributado sob a forma de trabalho pessoal do contribuinte - 40% (quarenta por cento) do imposto devido no exercício de 200_ e subsequentes, enquanto houver saldo. Para o IPTU - 40% (quarenta por cento) do imposto devido no exercício de 200_ e subsequentes, enquanto houver saldo. Obs.: a redução acima somente poderá ser aplicada em um único imposto. Porto Alegre, .....de...................de 200_ Contribuinte/cedente Contribuinte/cessionário Agente Fiscal da Rec. Municipal (assinatura) (assinatura) (carimbo e assinatura) |  |
 
-1280
+1280 Anexo III incluído pelo D 16.100/2008, em vigor a contar de 21/10/2008.
 
-Decreto 15.125/2006
-
-DO DECRETO Nº 15.125/2006
-
-Processo administrativo nº xx.xxxxxx.xx.x PREFEITURA MUNICIPAL DE PORTO ALEGRE SECRETARIA MUNICIPAL DA FAZENDA CÉLULA DE GESTÃO TRIBUTÁRIA TERMO DE CESSÃO DE CRÉDITO Contribuinte-cedente: Inscrição municipal:
-
-CNPJ / CPF:
-
-Endereço: Contribuinte-cessionário: Inscrição municipal:
-
-CNPJ/ CPF:
-
-Endereço: O contribuinte-cedente declara: 1. que não utilizou e nem utilizará o crédito referido no Anexo II para redução nos pagamentos do ISS ou IPTU; 2. que transfere de forma irretratável o crédito referido no Anexo II ao contribuinte cessionário. O contribuinte-cessionário declara: 1. que reconhece a impossibilidade de ceder o crédito referido a terceiros; 2. que utilizará o crédito referido para redução do pagamento de imposto na forma e condições abaixo descritas. A autoridade fazendária certifica: 1. considerando a declaração supra do contribuinte-cedente, que o contribuinte-cessionário acima identificado poderá utilizar o valor de R$ (........) correspondente a CESSÃO DE CRÉDITO decorrente de INCENTIVO FISCAL concedido nos termos do artigo 10 da Lei Complementar Municipal nº 530, de 23 de dezembro de 2005, conforme prestação de contas anexa ao presente processo, para redução nos pagamentos do IMPOSTO......................... A redução acima fica limitada: Para o ISSQN tributado com base no preço do serviço ou pelo número de profissionais habilitados - em 40% (quarenta por cento) do imposto devido no mês, a partir da competência de .............................de 200_, enquanto houver saldo. Para o ISSQN tributado sob a forma de trabalho pessoal do contribuinte - 40% (quarenta por cento) do imposto devido no exercício de 200_ e subsequentes, enquanto houver saldo. Para o IPTU - 40% (quarenta por cento) do imposto devido no exercício de 200_ e subsequentes, enquanto houver saldo. Obs.: a redução acima somente poderá ser aplicada em um único imposto. Porto Alegre, .....de...................de 200_
-
-Contribuinte/cedente (assinatura)
-
-1280
-
-Contribuinte/cessionário (assinatura)
-
-Anexo III incluído pelo D 16.100/2008, em vigor a contar de 21/10/2008. 389
-
-Agente Fiscal da Rec. Municipal (carimbo e assinatura)
+389
 
 UNIDADE VII
 
@@ -21595,231 +19132,90 @@ FOMENTO E INCENTIVO ÀS ATIVIDADES CULTURAIS Lei Complementar nº 1.000/2023
 
 DOPA 26/12/2023.
 
-UNIDADE XI
+UNIDADE XI INDEXADORES Tabelas de UFM e UFIR
 
-INDEXADORES
+TABELA DE UFM 1994
 
-Tabelas de UFM e UFIR
+| Dia/Mês | Jan. | Fev. | Mar. | Abr. | Maio | Jun. | Jul. | Ago. | Set. | Out. | Nov. | Dez. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 187,77 | 261,32 | 365,22 | 513,49 | 728,54 | 1.068,06 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 2 | 187,77 | 261,32 | 370,63 | 513,49 | 740,63 | 1.068,06 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 3 | 187,77 | 271,05 | 376,28 | 513,49 | 752,40 | 1.086,84 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 4 | 190,64 | 276,05 | 382,02 | 524,34 | 764,36 | 1.086,84 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 5 | 193,00 | 276,05 | 382,02 | 534,40 | 776,51 | 1.086,84 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 6 | 196,51 | 276,05 | 382,02 | 544,66 | 788,85 | 1.105,95 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 7 | 199,51 | 281,15 | 387,84 | 555,11 | 788,85 | 1.125,40 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 8 | 199,51 | 286,34 | 393,75 | 565,76 | 788,85 | 1.145,19 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 9 | 199,51 | 291,63 | 399,75 | 565,76 | 801,39 | 1.165,33 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 10 | 202,56 | 297,01 | 405,94 | 565,76 | 814,47 | 1.185,82 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 11 | 205,75 | 302,49 | 412,22 | 576,48 | 827,77 | 1.185,82 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 12 | 208,99 | 302,49 | 412,22 | 587,41 | 841,40 | 1.185,82 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 13 | 212,28 | 302,49 | 412,22 | 598,54 | 855,26 | 1.206,67 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 14 | 215,62 | 302,49 | 418,60 | 609,89 | 855,26 | 1.227,89 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 15 | 215,62 | 302,49 | 425,08 | 621,45 | 855,26 | 1.249,49 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 16 | 215,62 | 308,23 | 431,66 | 621,45 | 869,35 | 1.271,46 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 17 | 219,01 | 314,08 | 438,48 | 621,45 | 883,87 | 1.293,82 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 18 | 222,47 | 320,04 | 445,41 | 633,23 | 898,64 | 1.293,82 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 19 | 225,99 | 320,04 | 445,41 | 645,23 | 913,91 | 1.293,82 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 20 | 229,56 | 320,04 | 445,41 | 657,46 | 929,44 | 1.316,75 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 21 | 233,19 | 326,11 | 452,45 | 669,92 | 929,44 | 1.340,08 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 22 | 233,19 | 332,30 | 459,60 | 669,92 | 929,44 | 1.363,83 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 23 | 233,19 | 338,61 | 467,34 | 669,92 | 945,23 | 1.388,82 | 0,5618 | 0,5911 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 24 | 236,97 | 345,04 | 475,20 | 669,92 | 961,48 | 1.414,27 | 0,5618 | 0,5919 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 25 | 240,82 | 351,59 | 483,54 | 681,82 | 978,01 | 1.414,27 | 0,5664 | 0,5927 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 26 | 244,73 | 351,59 | 483,54 | 693,44 | 994,83 | 1.414,27 | 0,5710 | 0,5936 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 27 | 248,70 | 351,59 | 483,54 | 704,95 | 1.011,93 | 1.440,19 | 0,5757 | 0,5936 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 28 | 252,84 | 358,26 | 492,46 | 716,65 | 1.011,93 | 1.465,69 | 0,5804 | 0,5936 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 29 | 252,84 |  | 502,87 | 728,54 | 1.011,93 | 1.491,65 | 0,5857 | 0,5944 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 30 | 252,84 |  | 513,49 | 728,54 | 1.029,33 | 1.518,07 | 0,5857 | 0,5953 | 0,6207 | 0,6308 | 0,6428 | 0,6618 |
+| 31 | 257,05 |  | 513,49 |  | 1.048,52 |  | 0,5857 | 0,6079 |  | 0,6308 |  | 0,6618 |
 
-TABELA DE UFM 1994 Dia/Mês 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31
+| Mês/Ano | Jan. | Fev. | Mar. | Abr. | Maio | Jun. | Jul. | Ago. | Set. | Out. | Nov. | Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1995 | 0,6767 |  |  | 0,7061 |  |  | 0,7564 |  |  | 0,7952 |  |  |
 
-Jan. Fev. Mar. Abr. 187,77 261,32 365,22 513,49 187,77 261,32 370,63 513,49 187,77 271,05 376,28 513,49 190,64 276,05 382,02 524,34 193,00 276,05 382,02 534,40 196,51 276,05 382,02 544,66 199,51 281,15 387,84 555,11 199,51 286,34 393,75 565,76 199,51 291,63 399,75 565,76 202,56 297,01 405,94 565,76 205,75 302,49 412,22 576,48 208,99 302,49 412,22 587,41 212,28 302,49 412,22 598,54 215,62 302,49 418,60 609,89 215,62 302,49 425,08 621,45 215,62 308,23 431,66 621,45 219,01 314,08 438,48 621,45 222,47 320,04 445,41 633,23 225,99 320,04 445,41 645,23 229,56 320,04 445,41 657,46 233,19 326,11 452,45 669,92 233,19 332,30 459,60 669,92 233,19 338,61 467,34 669,92 236,97 345,04 475,20 669,92 240,82 351,59 483,54 681,82 244,73 351,59 483,54 693,44 248,70 351,59 483,54 704,95 252,84 358,26 492,46 716,65 252,84 502,87 728,54 252,84 513,49 728,54 257,05 513,49
+TABELA DE UFIR
 
-Mês/Ano Jan. 1995
-
-Fev. Mar. 0,6767
-
-Abr.
-
-Maio 728,54 740,63 752,40 764,36 776,51 788,85 788,85 788,85 801,39 814,47 827,77 841,40 855,26 855,26 855,26 869,35 883,87 898,64 913,91 929,44 929,44 929,44 945,23 961,48 978,01 994,83 1.011,93 1.011,93 1.011,93 1.029,33 1.048,52
-
-Jun. Jul. Ago. Set. Out. Nov. Dez. 1.068,06 0,5618 0,5911 0,6207 0,6308 0,6428 0,6618 1.068,06 1.086,84 1.086,84 1.086,84 1.105,95 1.125,40 1.145,19 1.165,33 1.185,82 1.185,82 1.185,82 1.206,67 1.227,89 1.249,49 1.271,46 1.293,82 1.293,82 1.293,82 1.316,75 1.340,08 1.363,83 1.388,82 1.414,27 1.414,27 1.414,27 1.440,19 1.465,69 1.491,65 1.518,07
-
-Maio Jun. 0,7061
-
-Jul.
-
-0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5618 0,5664 0,5710 0,5757 0,5804 0,5857 0,5857 0,5857
-
-0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5911 0,5919 0,5927 0,5936 0,5936 0,5936 0,5944 0,5953 0,6079
-
-Ago. Set. 0,7564
-
-0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207 0,6207
-
-0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308 0,6308
-
-Out.
-
-0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428 0,6428
-
-0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618 0,6618
-
-Nov. Dez 0,7952
-
-TABELA DE UFIR Mês/Ano Jan. Fev. 1996 0,9108 1997 0,9611 1998 0,9770 1999
-
-Mar.
-
-Abr. Maio 0,8287
-
-Jun.
-
-Jul.
+| Mês/Ano | Jan. | Fev. | Mar. | Abr. | Maio |  | Jun. | Jul. | Ago. | Set. | Out. | Nov. | Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1996 | 0,8287 |  |  |  |  |  |  | 0,8847 |  |  |  |  |  |
+| 1997 | 0,9108 |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1998 | 0,9611 |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1999 | 0,9770 |  |  |  |  |  |  |  |  |  |  |  |  |
 
 420
 
-Ago.
-
-Set.
-
-Out. 0,8847
-
-Nov.
-
-Dez
-
-UNIDADE XI
-
-INDEXADORES
-
-Tabelas de UFM e UFIR
-
-TABELA DE UFM Exercício
-
-Valor da UFM (em R$)
-
-Legislação Regulamentadora
-
-2000
-
-1,0641
-
-Decreto nº 13.022, de 06.12.2000.
-
-2001
-
-1,1699
-
-Decreto nº 13.022, de 06.12.2000.
-
-2002
-
-1,2913
-
-Decreto nº 13.599, de 28.12.2001.
-
-2003
-
-1,6181
-
-Decreto nº 14.031, de 30.12.2002.
-
-2004
-
-1,7481
-
-Decreto nº 14.374, de 01.12.2003.
-
-2005
-
-1,9507
-
-Decreto nº 14.732, de 01.12.2004.
-
-2006
-
-2,0719
-
-Decreto nº 15.027, de 29.12.2005.
-
-2007
-
-2,1344
-
-Decreto nº 15.410, de 18.12.2006.
-
-2008
-
-2,2238
-
-Decreto nº 15.757, de 06.12.2007.
-
-2009
-
-2,3659
-
-Decreto nº 16.174, de 29.12.2008.
-
-2010
-
-2,4657
-
-Decreto nº 16.542, de 11.12.2009.
-
-2011
-
-2,6048
-
-Decreto nº 16.883, de 20.12.2010.
-
-2012
-
-2,7778
-
-Decreto nº 17.598, de 27.12.2011.
-
-2013
-
-2,9314
-
-Decreto nº 18.116, de 17.12.2012.
-
-2014
-
-3,1005
-
-Decreto nº 18.480, de 06.12.2013.
-
-2015
-
-3,3039
-
-Decreto n° 18.885, de 18 12 2014.
-
-2016
-
-3,6501
-
-Decreto nº 19.269, de 28.12.2015.
-
-2017
-
-3,9052
-
-Decreto nº 19.591, de 20.12.2016.
-
-2018
-
-4,0145
-
-Decreto nº 19.900, de 26.12.2017.
-
-2019
-
-4,1771
-
-Decreto nº 20.141, de 13.12.2018.
-
-2020
-
-4,2920
-
-Decreto nº 20.426, de 16.12.2019.
-
-2021
-
-4,4602
-
-Decreto nº 20.801, de 18.12. 2020.
-
-2022
-
-4,9362
-
-Decreto nº 21.276, de 13.12. 2021.
-
-2023
-
-5,2556
-
-Decreto nº 21.772, de 08.12.2022.
-
-2024
-
-5,5089
-
-Decreto nº 22.376, de 19.12.2023.
+UNIDADE XI INDEXADORES Tabelas de UFM e UFIR
+
+TABELA DE UFM
+
+| Exercício | Valor da UFM (em R$) | Legislação Regulamentadora |
+| --- | --- | --- |
+| 2000 | 1,0641 | Decreto nº 13.022, de 06.12.2000. |
+| 2001 | 1,1699 | Decreto nº 13.022, de 06.12.2000. |
+| 2002 | 1,2913 | Decreto nº 13.599, de 28.12.2001. |
+| 2003 | 1,6181 | Decreto nº 14.031, de 30.12.2002. |
+| 2004 | 1,7481 | Decreto nº 14.374, de 01.12.2003. |
+| 2005 | 1,9507 | Decreto nº 14.732, de 01.12.2004. |
+| 2006 | 2,0719 | Decreto nº 15.027, de 29.12.2005. |
+| 2007 | 2,1344 | Decreto nº 15.410, de 18.12.2006. |
+| 2008 | 2,2238 | Decreto nº 15.757, de 06.12.2007. |
+| 2009 | 2,3659 | Decreto nº 16.174, de 29.12.2008. |
+| 2010 | 2,4657 | Decreto nº 16.542, de 11.12.2009. |
+| 2011 | 2,6048 | Decreto nº 16.883, de 20.12.2010. |
+| 2012 | 2,7778 | Decreto nº 17.598, de 27.12.2011. |
+| 2013 | 2,9314 | Decreto nº 18.116, de 17.12.2012. |
+| 2014 | 3,1005 | Decreto nº 18.480, de 06.12.2013. |
+| 2015 | 3,3039 | Decreto n° 18.885, de 18 12 2014. |
+| 2016 | 3,6501 | Decreto nº 19.269, de 28.12.2015. |
+| 2017 | 3,9052 | Decreto nº 19.591, de 20.12.2016. |
+| 2018 | 4,0145 | Decreto nº 19.900, de 26.12.2017. |
+| 2019 | 4,1771 | Decreto nº 20.141, de 13.12.2018. |
+| 2020 | 4,2920 | Decreto nº 20.426, de 16.12.2019. |
+| 2021 | 4,4602 | Decreto nº 20.801, de 18.12. 2020. |
+| 2022 | 4,9362 | Decreto nº 21.276, de 13.12. 2021. |
+| 2023 | 5,2556 | Decreto nº 21.772, de 08.12.2022. |
+| 2024 | 5,5089 | Decreto nº 22.376, de 19.12.2023. |
 
 421
 
@@ -22755,235 +20151,66 @@ Ur b a no Sc hm i tt S ec r e t ár i o M u n ic i p a l d e G es tã o. DIVULGA
 
 444
 
-UNIDADE XIV
-
-CERTIDÃO NEGATIVA
-
-Decreto nº 18.913/2015
-
-ANEXO Preços públicos, em Unidade Financeira Municipal (UFM), para fins de remuneração de serviços públicos. Documentos expedidos e serviços prestados
-
-Preço Público em UFM
-
-I 1338– (REVOGADO) Redação anterior:
-
-I – Certidões de que trata o artigo 2º do Decreto nº 14.560, de 27 de maio de 2004, e alterações:
-
-a) 1339 (REVOGADO) Redação anterior:
-
-a) Certidão Geral de Débitos Tributários, quando solicitado através da Loja de Atendimentos da Secretaria Municipal da Fazenda:
-
-b)
-
-1340
-
-(REVOGADO)
-
-Redação anterior:
-
-b) Certidão de Débitos Tributários do Imóvel, quando requerida através da Loja de Atendimentos da Secretaria Municipal da Fazenda e o requerente não for o contribuinte ou se tratar de certidão positiva:
-
-(REVOGADO) anterior:
-
-Redação 2,30
-
-(REVOGADO) anterior:
-
-Redação 2,30
-
-II – Cópias de documentos e plantas em tamanho ofício ou A4 ou por meio eletrônico:
-
-a) comum, primeira unidade:
-
-0,30
-
-b) comum, por cópia adicional:
-
-0,03
-
-c) reduzida ou ampliada, primeira unidade:
-
-0,90
-
-d) reduzida ou ampliada, por cópia adicional:
-
-0,09
-
-III – Cópias Heliográficas ou por meio eletrônico:
-
-a) do Mapa com Plano Diretor de Desenvolvimento Urbano (PDDU), escala 1:15000, por quadrante:
-
-35,00
-
-b) do levantamento aerofotogramétrico de 1982/87 com PDDU, escala 1:5000, por carta:
-
-21,00
-
-c) do levantamento aerofotogramétrico de 1982/87 sem PDDU, escala 1:5000, por carta:
-
-11,00
-
-d) do levantamento aerofotogramétrico de 1982/87 sem PDDU, escala 1:1000, por carta:
-
-20,00
-
-e) dos demais documentos e plantas, por m2
-
-13,00
-
-IV – Cópias Microfilmadas ou por meio eletrônico, por unidade:
-
-a) sem montagem:
-
-2,30
-
-b) com montagem:
-
-2,50
-
-1341
-
-V - inscrição em concurso público ou processo seletivo para provimento de cargo ou emprego público ou para contratação de pessoal por tempo determinado, elaborado e realizado pelo Município de Porto Alegre ou mediante contratação dos serviços de instituição especializada: 1338
-
-Inciso I – Revogado pelo Decreto nº 20.588/2020. Vigência: 01/06/2020. Inciso I, a - Revogado pelo Decreto nº 20.588/2020. Vigência: 01/06/2020. 1340 Inciso I, b - Revogado pelo Decreto nº 20.588/2020. Vigência: 01/06/2020. 1341 Inciso V – Alterado pelo Decreto 20.736/2020. 445 1339
-
-UNIDADE XIV
-
-CERTIDÃO NEGATIVA
-
-Decreto nº 18.913/2015
-
-Redação anterior:
-
-V – inscrição em concurso público ou processo seletivo para provimento de cargo ou emprego público ou para contratação de pessoal por tempo determinado, elaborado e realizado pelo Município de Porto Alegre:
-
-a) 1342 Com exigência de Educação Escolar superior
-
-32
-
-Redação anterior:
-
-a) com exigência de educação escolar superior:
-
-32,00
-
-1343
-
-b) Com exigência de Educação Escolar superior e etapa de prova de títulos, redação ou prática
-
-35
-
-Redação anterior:
-
-b) com exigência de educação escolar superior e realização de etapa com provas prática ou de títulos:
-
-40,00
-
-c) 1344 Com exigência de Educação Básica
-
-18
-
-Redação anterior:
-
-c) com exigência de educação básica:
-
-18,00
-
-d) 1345 Com exigência de Educação Básica e etapa de prova de títulos, redação ou prática
-
-20
-
-Redação anterior:
-
-d) com exigência de educação básica e realização de etapa com provas prática ou de títulos:
-
-24,00
-
-e) 1346 Para os casos de exigência de etapas com provas ou avaliações de maior complexidade, com provas por blocos de disciplinas e necessidade de aplicação em mais de um turno, as referências das alíneas “a”, “b”, “c” e “d”, deste inciso V poderão ter acréscimo de 50% Redação anterior:
-
-e) para os casos de exigência de etapas com provas ou avaliações de maior complexidade, justificada em razão de relevante especialização técnica e assim reconhecida pela autoridade competente,
-
-As referências das als. a, b, c e d deste inc. V poderão ter acréscimo de 50%.
-
-VI 1347 – (REVOGADO) Redação anterior:
-
-VI - inscrição em concurso público ou processo seletivo para provimento de cargo ou emprego público ou para contratação de pessoal por tempo determinado, elaborado e realizado mediante contratação dos serviços de instituição especializada:
-
-a) 1348 (REVOGADO) Redação anterior:
-
-a) com exigência de educação escolar superior:
-
-b)
-
-1349
-
-48,00
-
-(REVOGADO)
-
-Redação anterior:
-
-b) com exigência de educação escolar superior e realização de etapa com provas prática ou de títulos: 1342
-
-Inciso V, a – Alterado pelo Decreto 20.736/2020. Inciso V, b – Alterado pelo Decreto 20.736/2020. 1344 Inciso V, c – Alterado pelo Decreto 20.736/2020. 1345 Inciso V, d – Alterado pelo Decreto 20.736/2020. 1346 Inciso V, e – Alterado pelo Decreto 20.736/2020. 1347 Inciso VI – Revogado pelo Decreto 20.736/2020. 1348 Inciso VI, a – Revogado pelo Decreto 20.736/2020. 1349 Inciso VI, b – Revogado pelo Decreto 20.736/2020. 1343
+UNIDADE XIV CERTIDÃO NEGATIVA Decreto nº 18.913/2015
+
+ANEXO
+
+| Preços públicos, em Unidade Financeira Municipal (UFM), para fins de remuneração de serviços públicos. |  |
+| --- | --- |
+| Documentos expedidos e serviços prestados | Preço Público em UFM |
+| I 1338– (REVOGADO) Redação anterior: I – Certidões de que trata o artigo 2º do Decreto nº 14.560, de 27 de maio de 2004, e alterações: |  |
+| a) 1339 (REVOGADO) Redação anterior: a) Certidão Geral de Débitos Tributários, quando solicitado através da Loja de Atendimentos da Secretaria Municipal da Fazenda: | (REVOGADO) Redação anterior: 2,30 |
+| b) 1340 (REVOGADO) Redação anterior: b) Certidão de Débitos Tributários do Imóvel, quando requerida através da Loja de Atendimentos da Secretaria Municipal da Fazenda e o requerente não for o contribuinte ou se tratar de certidão positiva: | (REVOGADO) Redação anterior: 2,30 |
+| II – Cópias de documentos e plantas em tamanho ofício ou A4 ou por meio eletrônico: |  |
+| a) comum, primeira unidade: | 0,30 |
+| b) comum, por cópia adicional: | 0,03 |
+| c) reduzida ou ampliada, primeira unidade: | 0,90 |
+| d) reduzida ou ampliada, por cópia adicional: | 0,09 |
+| III – Cópias Heliográficas ou por meio eletrônico: |  |
+| a) do Mapa com Plano Diretor de Desenvolvimento Urbano (PDDU), escala 1:15000, por quadrante: | 35,00 |
+| b) do levantamento aerofotogramétrico de 1982/87 com PDDU, escala 1:5000, por carta: | 21,00 |
+| c) do levantamento aerofotogramétrico de 1982/87 sem PDDU, escala 1:5000, por carta: | 11,00 |
+| d) do levantamento aerofotogramétrico de 1982/87 sem PDDU, escala 1:1000, por carta: | 20,00 |
+| e) dos demais documentos e plantas, por m2 | 13,00 |
+| IV – Cópias Microfilmadas ou por meio eletrônico, por unidade: |  |
+| a) sem montagem: | 2,30 |
+| b) com montagem: | 2,50 |
+| V 1341 - inscrição em concurso público ou processo seletivo para provimento de cargo ou emprego público ou para contratação de pessoal por tempo determinado, elaborado e realizado pelo Município de Porto Alegre ou mediante contratação dos serviços de instituição especializada: |  |
+
+1338 Inciso I – Revogado pelo Decreto nº 20.588/2020. Vigência: 01/06/2020. 1339 Inciso I, a - Revogado pelo Decreto nº 20.588/2020. Vigência: 01/06/2020. 1340 Inciso I, b - Revogado pelo Decreto nº 20.588/2020. Vigência: 01/06/2020. 1341 Inciso V – Alterado pelo Decreto 20.736/2020.
+
+445
+
+UNIDADE XIV CERTIDÃO NEGATIVA Decreto nº 18.913/2015
+
+| Redação anterior: V – inscrição em concurso público ou processo seletivo para provimento de cargo ou emprego público ou para contratação de pessoal por tempo determinado, elaborado e realizado pelo Município de Porto Alegre: |  |
+| --- | --- |
+| a) 1342 Com exigência de Educação Escolar superior Redação anterior: a) com exigência de educação escolar superior: | 32 32,00 |
+| b) 1343 Com exigência de Educação Escolar superior e etapa de prova de títulos, redação ou prática Redação anterior: b) com exigência de educação escolar superior e realização de etapa com provas prática ou de títulos: | 35 40,00 |
+| c) 1344 Com exigência de Educação Básica Redação anterior: c) com exigência de educação básica: | 18 18,00 |
+| d) 1345 Com exigência de Educação Básica e etapa de prova de títulos, redação ou prática Redação anterior: d) com exigência de educação básica e realização de etapa com provas prática ou de títulos: | 20 24,00 |
+| e) 1346 Para os casos de exigência de etapas com provas ou avaliações de maior complexidade, com provas por blocos de disciplinas e necessidade de aplicação em mais de um turno, as referências das alíneas “a”, “b”, “c” e “d”, deste inciso V poderão ter acréscimo de 50% Redação anterior: e) para os casos de exigência de etapas com provas ou avaliações de maior complexidade, justificada em razão de relevante especialização técnica e assim reconhecida pela autoridade competente, | As referências das als. a, b, c e d deste inc. V poderão ter acréscimo de 50%. |
+| VI 1347 – (REVOGADO) Redação anterior: VI - inscrição em concurso público ou processo seletivo para provimento de cargo ou emprego público ou para contratação de pessoal por tempo determinado, elaborado e realizado mediante contratação dos serviços de instituição especializada: |  |
+| a) 1348 (REVOGADO) Redação anterior: a) com exigência de educação escolar superior: | 48,00 |
+| b) 1349 (REVOGADO) Redação anterior: b) com exigência de educação escolar superior e realização de etapa com provas prática ou de títulos: | 60,00 |
+
+1342 Inciso V, a – Alterado pelo Decreto 20.736/2020. 1343 Inciso V, b – Alterado pelo Decreto 20.736/2020. 1344 Inciso V, c – Alterado pelo Decreto 20.736/2020. 1345 Inciso V, d – Alterado pelo Decreto 20.736/2020. 1346 Inciso V, e – Alterado pelo Decreto 20.736/2020. 1347 Inciso VI – Revogado pelo Decreto 20.736/2020. 1348 Inciso VI, a – Revogado pelo Decreto 20.736/2020. 1349 Inciso VI, b – Revogado pelo Decreto 20.736/2020.
 
 446
 
-60,00
+UNIDADE XIV CERTIDÃO NEGATIVA Decreto nº 18.913/2015
 
-UNIDADE XIV
+| c) 1350 (REVOGADO) Redação anterior: c) com exigência de educação básica: | 27,00 |
+| --- | --- |
+| d) 1351 (REVOGADO) Redação anterior: d) com exigência de educação básica e realização de etapa com provas prática ou de títulos: | 36,00 |
+| e) 1352 (REVOGADO) Redação anterior: e) para os casos de exigência de etapas com provas ou avaliações de maior complexidade, justificada em razão de relevante especialização técnica e assim reconhecida pela autoridade competente, | As referências das als. a, b, c e d deste inc. VI poderão ter acréscimo de 50%. |
+| VII – Publicações legais no Diário Oficial de Porto Alegre cm/col: | 4,00 |
+| VIII - Relatório Alinhamento Predial, em papel ou arquivo magnético, por exemplar: | 24,00 |
+| IX – Relatório Regime Urbanístico, em papel ou digitalizado, por exemplar: | 24,00 |
+| X – Regularização ou transferência de contrato habitacional, independentemente do tipo de financiamento, junto ao DEMHAB | Valor fixado por ato do Diretor do DEMHAB |
+| XI – Serviços de Infraestrutura em Loteamentos realizados pelo DEMHAB | Valor fixado por ato do Diretor do DEMHAB |
 
-CERTIDÃO NEGATIVA
-
-Decreto nº 18.913/2015
-
-c) 1350 (REVOGADO) Redação anterior: 27,00
-
-c) com exigência de educação básica:
-
-d) 1351 (REVOGADO) Redação anterior:
-
-d) com exigência de educação básica e realização de etapa com provas prática ou de títulos:
-
-e)
-
-1352
-
-(REVOGADO)
-
-Redação anterior:
-
-e) para os casos de exigência de etapas com provas ou avaliações de maior complexidade, justificada em razão de relevante especialização técnica e assim reconhecida pela autoridade competente,
-
-cm/col:
-
-36,00
-
-VII – Publicações legais no Diário Oficial de Porto Alegre
-
-As referências das als. a, b, c e d deste inc. VI poderão ter acréscimo de 50%.
-
-4,00
-
-VIII - Relatório Alinhamento Predial, em papel ou arquivo magnético, por exemplar:
-
-24,00
-
-IX – Relatório Regime Urbanístico, em papel ou digitalizado, por exemplar:
-
-24,00
-
-X – Regularização ou transferência de contrato habitacional, independentemente do tipo de financiamento, junto ao DEMHAB
-
-Valor fixado por ato do Diretor do DEMHAB
-
-XI – Serviços de Infraestrutura em Loteamentos realizados pelo DEMHAB
-
-Valor fixado por ato do Diretor do DEMHAB
-
-1350
-
-Inciso VI, c – Revogado pelo Decreto 20.736/2020. Inciso VI, d – Revogado pelo Decreto 20.736/2020. 1352 Inciso VI, e – Revogado pelo Decreto 20.736/2020. 1351
+1350 Inciso VI, c – Revogado pelo Decreto 20.736/2020. 1351 Inciso VI, d – Revogado pelo Decreto 20.736/2020. 1352 Inciso VI, e – Revogado pelo Decreto 20.736/2020.
 
 447
 
@@ -25377,1427 +22604,422 @@ CAPÍTULO XIV DISPOSIÇÕES FINAIS E TRANSITÓRIAS (...)
 
 498
 
-UNIDADE XVI
-
-SIMPLES NACIONAL
-
-Lei Complementar Federal 123/2006
-
-ANEXO I DA LEI COMPLEMENTAR N 123, DE 14 DE DEZEMBRO DE 2006 (Vigência: 01/01/2018) Alíquotas e Partilha do Simples Nacional – Comércio Receita Bruta em 12 Meses (em R$) a 1 Faixa Até 180.000,00 a 2 Faixa De 180.000,01 a 360.000,00 a 3 Faixa De 360.000,01 a 720.000,00 a 4 Faixa De 720.000,01 a 1.800.000,00 a 5 Faixa De 1.800.000,01 a 3.600.000,00 a 6 Faixa De 3.600.000,01 a 4.800.000,00 Faixas a
-
-1 Faixa a 2 Faixa a 3 Faixa a 4 Faixa a 5 Faixa a 6 Faixa
-
-IRPJ 5,50% 5,50% 5,50% 5,50% 5,50% 13,50%
-
-CSLL 3,50% 3,50% 3,50% 3,50% 3,50% 10,00%
-
-Alíquota Valor a Deduzir (em R$) 4,00% 7,30% 5.940,00 9,50% 13.860,00 10,70% 22.500,00 14,30% 87.300,00 19,00% 378.000,00
-
-Percentual de Repartição dos Tributos Cofins PIS/Pasep CPP 12,74% 2,76% 41,50% 12,74% 2,76% 41,50% 12,74% 2,76% 42,00% 12,74% 2,76% 42,00% 12,74% 2,76% 42,00% 28,27% 6,13%
-
-ICMS 34,00% 34,00% 33,50% 33,50% 33,50%
-
-(vigência: 01/01/2012 a 31/12/2017) Alíquotas e Partilha do Simples Nacional – Comércio Receita Bruta em 12 meses (em R$) ALÍQUOTA IRPJ CSLL COFINS PIS/PASEP CPP ICMS Até 180.000,00
-
-4,00%
-
-0,00%0,00% 0,00%
-
-0,00% 2,75% 1,25%
-
-De 180.000,01 a 360.000,00
-
-5,47%
-
-0,00%0,00% 0,86%
-
-0,00% 2,75% 1,86%
-
-De 360.000,01 a 540.000,00
-
-6,84%
-
-0,27%0,31% 0,95%
-
-0,23% 2,75% 2,33%
-
-De 540.000,01 a 720.000,00
-
-7,54%
-
-0,35%0,35% 1,04%
-
-0,25% 2,99% 2,56%
-
-De 720.000,01 a 900.000,00
-
-7,60%
-
-0,35%0,35% 1,05%
-
-0,25% 3,02% 2,58%
-
-De 900.000,01 a 1.080.000,00
-
-8,28%
-
-0,38%0,38% 1,15%
-
-0,27% 3,28% 2,82%
-
-De 1.080.000,01 a 1.260.000,00
-
-8,36%
-
-0,39%0,39% 1,16%
-
-0,28% 3,30% 2,84%
-
-De 1.260.000,01 a 1.440.000,00
-
-8,45%
-
-0,39%0,39% 1,17%
-
-0,28% 3,35% 2,87%
-
-De 1.440.000,01 a 1.620.000,00
-
-9,03%
-
-0,42%0,42% 1,25%
-
-0,30% 3,57% 3,07%
-
-De 1.620.000,01 a 1.800.000,00
-
-9,12%
-
-0,43%0,43% 1,26%
-
-0,30% 3,60% 3,10%
-
-De 1.800.000,01 a 1.980.000,00
-
-9,95%
-
-0,46%0,46% 1,38%
-
-0,33% 3,94% 3,38%
-
-De 1.980.000,01 a 2.160.000,00
-
-10,04% 0,46%0,46% 1,39%
-
-0,33% 3,99% 3,41%
-
-De 2.160.000,01 a 2.340.000,00
-
-10,13% 0,47%0,47% 1,40%
-
-0,33% 4,01% 3,45%
-
-De 2.340.000,01 a 2.520.000,00
-
-10,23% 0,47%0,47% 1,42%
-
-0,34% 4,05% 3,48%
-
-De 2.520.000,01 a 2.700.000,00
-
-10,32% 0,48%0,48% 1,43%
-
-0,34% 4,08% 3,51%
-
-De 2.700.000,01 a 2.880.000,00
-
-11,23% 0,52%0,52% 1,56%
-
-0,37% 4,44% 3,82%
-
-De 2.880.000,01 a 3.060.000,00
-
-11,32% 0,52%0,52% 1,57%
-
-0,37% 4,49% 3,85%
-
-De 3.060.000,01 a 3.240.000,00
-
-11,42% 0,53%0,53% 1,58%
-
-0,38% 4,52% 3,88%
-
-De 3.240.000,01 a 3.420.000,00
-
-11,51% 0,53%0,53% 1,60%
-
-0,38% 4,56% 3,91%
-
-De 3.420.000,01 a 3.600.000,00
-
-11,61% 0,54%0,54% 1,60%
-
-0,38% 4,60% 3,95%
+UNIDADE XVI SIMPLES NACIONAL Lei Complementar Federal 123/2006
+
+ANEXO I DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006
+
+(Vigência: 01/01/2018)
+
+Alíquotas e Partilha do Simples Nacional – Comércio
+
+| Receita Bruta em 12 Meses (em R$) |  | Alíquota | Valor a Deduzir (em R$) |
+| --- | --- | --- | --- |
+| 1a Faixa | Até 180.000,00 | 4,00% | - |
+| 2a Faixa | De 180.000,01 a 360.000,00 | 7,30% | 5.940,00 |
+| 3a Faixa | De 360.000,01 a 720.000,00 | 9,50% | 13.860,00 |
+| 4a Faixa | De 720.000,01 a 1.800.000,00 | 10,70% | 22.500,00 |
+| 5a Faixa | De 1.800.000,01 a 3.600.000,00 | 14,30% | 87.300,00 |
+| 6a Faixa | De 3.600.000,01 a 4.800.000,00 | 19,00% | 378.000,00 |
+
+| Faixas | Percentual de Repartição dos Tributos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | IRPJ | CSLL | Cofins | PIS/Pasep | CPP | ICMS |
+| 1a Faixa | 5,50% | 3,50% | 12,74% | 2,76% | 41,50% | 34,00% |
+| 2a Faixa | 5,50% | 3,50% | 12,74% | 2,76% | 41,50% | 34,00% |
+| 3a Faixa | 5,50% | 3,50% | 12,74% | 2,76% | 42,00% | 33,50% |
+| 4a Faixa | 5,50% | 3,50% | 12,74% | 2,76% | 42,00% | 33,50% |
+| 5a Faixa | 5,50% | 3,50% | 12,74% | 2,76% | 42,00% | 33,50% |
+| 6a Faixa | 13,50% | 10,00% | 28,27% | 6,13% |  |  |
+
+(vigência: 01/01/2012 a 31/12/2017)
+
+Alíquotas e Partilha do Simples Nacional – Comércio
+
+| Receita Bruta em 12 meses (em | R$)ALÍQUOTA | IRPJ | CSLL |  | COFINSIS/PASEP | CPP | ICMS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Até 180.000,00 | 4,00% | 0,00%0,00% |  | 0,00% | 0,00% | 2,75%1,25% |  |
+| De 180.000,01 a 360.000,00 | 5,47% | 0,00%0,00% |  | 0,86% | 0,00% | 2,75%1,86% |  |
+| De 360.000,01 a 540.000,00 | 6,84% | 0,27%0,31% |  | 0,95% | 0,23% | 2,75%2,33% |  |
+| De 540.000,01 a 720.000,00 | 7,54% | 0,35%0,35% |  | 1,04% | 0,25% | 2,99%2,56% |  |
+| De 720.000,01 a 900.000,00 | 7,60% | 0,35%0,35% |  | 1,05% | 0,25% | 3,02%2,58% |  |
+| De 900.000,01 a 1.080.000,00 | 8,28% | 0,38%0,38% |  | 1,15% | 0,27% | 3,28%2,82% |  |
+| De 1.080.000,01 a 1.260.000,00 | 8,36% | 0,39%0,39% |  | 1,16% | 0,28% | 3,30%2,84% |  |
+| De 1.260.000,01 a 1.440.000,00 | 8,45% | 0,39%0,39% |  | 1,17% | 0,28% | 3,35%2,87% |  |
+| De 1.440.000,01 a 1.620.000,00 | 9,03% | 0,42%0,42% |  | 1,25% | 0,30% | 3,57%3,07% |  |
+| De 1.620.000,01 a 1.800.000,00 | 9,12% | 0,43%0,43% |  | 1,26% | 0,30% | 3,60%3,10% |  |
+| De 1.800.000,01 a 1.980.000,00 | 9,95% | 0,46%0,46% |  | 1,38% | 0,33% | 3,94%3,38% |  |
+| De 1.980.000,01 a 2.160.000,00 | 10,04% | 0,46%0,46% |  | 1,39% | 0,33% | 3,99%3,41% |  |
+| De 2.160.000,01 a 2.340.000,00 | 10,13% | 0,47%0,47% |  | 1,40% | 0,33% | 4,01%3,45% |  |
+| De 2.340.000,01 a 2.520.000,00 | 10,23% | 0,47%0,47% |  | 1,42% | 0,34% | 4,05%3,48% |  |
+| De 2.520.000,01 a 2.700.000,00 | 10,32% | 0,48%0,48% |  | 1,43% | 0,34% | 4,08%3,51% |  |
+| De 2.700.000,01 a 2.880.000,00 | 11,23% | 0,52%0,52% |  | 1,56% | 0,37% | 4,44%3,82% |  |
+| De 2.880.000,01 a 3.060.000,00 | 11,32% | 0,52%0,52% |  | 1,57% | 0,37% | 4,49%3,85% |  |
+| De 3.060.000,01 a 3.240.000,00 | 11,42% | 0,53%0,53% |  | 1,58% | 0,38% | 4,52%3,88% |  |
+| De 3.240.000,01 a 3.420.000,00 | 11,51% | 0,53%0,53% |  | 1,60% | 0,38% | 4,56%3,91% |  |
+| De 3.420.000,01 a 3.600.000,00 | 11,61% | 0,54%0,54% |  | 1,60% | 0,38% | 4,60%3,95% |  |
 
 499
 
-UNIDADE XVI
-
-SIMPLES NACIONAL
-
-Lei Complementar Federal 123/2006
-
-ANEXO II DA LEI COMPLEMENTAR N 123, DE 14 DE DEZEMBRO DE 2006 (vigência: 01/01/2018) Alíquotas e Partilha do Simples Nacional – Indústria Receita Bruta em 12 Meses (em R$) a 1 Faixa Até 180.000,00 a 2 Faixa De 180.000,01 a 360.000,00 a 3 Faixa De 360.000,01 a 720.000,00 a 4 Faixa De 720.000,01 a 1.800.000,00 a 5 Faixa De 1.800.000,01 a 3.600.000,00 a 6 Faixa De 3.600.000,01 a 4.800.000,00
-
-Faixas a
-
-1 Faixa a 2 Faixa a 3 Faixa a 4 Faixa a 5 Faixa a 6 Faixa
-
-IRPJ 5,50% 5,50% 5,50% 5,50% 5,50% 8,50%
-
-Alíquota 4,50% 7,80% 10,00% 11,20% 14,70% 30,00%
-
-Valor a Deduzir (em R$) 5.940,00 13.860,00 22.500,00 85.500,00 720.000,00
-
-Percentual de Repartição dos Tributos CSLL Cofins PIS/Pasep CPP IPI 3,50% 11,51% 2,49% 37,50% 7,50% 3,50% 11,51% 2,49% 37,50% 7,50% 3,50% 11,51% 2,49% 37,50% 7,50% 3,50% 11,51% 2,49% 37,50% 7,50% 3,50% 11,51% 2,49% 37,50% 7,50% 7,50% 20,96% 4,54% 23,50% 35,00%
-
-ICMS 32,00% 32,00% 32,00% 32,00% 32,00% -
-
-(vigência: 01/01/2012 a 31/12/2017) Alíquotas e Partilha do Simples Nacional – Indústria Receita Bruta em 12 meses (em R$) ALÍQUOTA IRPJ CSLL COFINS PIS/PASEP CPP ICMS
-
-IPI
-
-Até 180.000,00
-
-4,50%
-
-0,00%0,00% 0,00%
-
-0,00%
-
-2,75% 1,25% 0,50%
-
-De 180.000,01 a 360.000,00
-
-5,97%
-
-0,00%0,00% 0,86%
-
-0,00%
-
-2,75% 1,86% 0,50%
-
-De 360.000,01 a 540.000,00
-
-7,34%
-
-0,27%0,31% 0,95%
-
-0,23%
-
-2,75% 2,33% 0,50%
-
-De 540.000,01 a 720.000,00
-
-8,04%
-
-0,35%0,35% 1,04%
-
-0,25%
-
-2,99% 2,56% 0,50%
-
-De 720.000,01 a 900.000,00
-
-8,10%
-
-0,35%0,35% 1,05%
-
-0,25%
-
-3,02% 2,58% 0,50%
-
-De 900.000,01 a 1.080.000,00
-
-8,78%
-
-0,38%0,38% 1,15%
-
-0,27%
-
-3,28% 2,82% 0,50%
-
-De 1.080.000,01 a 1.260.000,00
-
-8,86%
-
-0,39%0,39% 1,16%
-
-0,28%
-
-3,30% 2,84% 0,50%
-
-De 1.260.000,01 a 1.440.000,00
-
-8,95%
-
-0,39%0,39% 1,17%
-
-0,28%
-
-3,35% 2,87% 0,50%
-
-De 1.440.000,01 a 1.620.000,00
-
-9,53%
-
-0,42%0,42% 1,25%
-
-0,30%
-
-3,57% 3,07% 0,50%
-
-De 1.620.000,01 a 1.800.000,00
-
-9,62%
-
-0,42%0,42% 1,26%
-
-0,30%
-
-3,62% 3,10% 0,50%
-
-De 1.800.000,01 a 1.980.000,00
-
-10,45% 0,46%0,46% 1,38%
-
-0,33%
-
-3,94% 3,38% 0,50%
-
-De 1.980.000,01 a 2.160.000,00
-
-10,54% 0,46%0,46% 1,39%
-
-0,33%
-
-3,99% 3,41% 0,50%
-
-De 2.160.000,01 a 2.340.000,00
-
-10,63% 0,47%0,47% 1,40%
-
-0,33%
-
-4,01% 3,45% 0,50%
-
-De 2.340.000,01 a 2.520.000,00
-
-10,73% 0,47%0,47% 1,42%
-
-0,34%
-
-4,05% 3,48% 0,50%
-
-De 2.520.000,01 a 2.700.000,00
-
-10,82% 0,48%0,48% 1,43%
-
-0,34%
-
-4,08% 3,51% 0,50%
-
-De 2.700.000,01 a 2.880.000,00
-
-11,73% 0,52%0,52% 1,56%
-
-0,37%
-
-4,44% 3,82% 0,50%
-
-De 2.880.000,01 a 3.060.000,00
-
-11,82% 0,52%0,52% 1,57%
-
-0,37%
-
-4,49% 3,85% 0,50%
-
-De 3.060.000,01 a 3.240.000,00
-
-11,92% 0,53%0,53% 1,58%
-
-0,38%
-
-4,52% 3,88% 0,50%
-
-De 3.240.000,01 a 3.420.000,00
-
-12,01% 0,53%0,53% 1,60%
-
-0,38%
-
-4,56% 3,91% 0,50%
-
-De 3.420.000,01 a 3.600.000,00
-
-12,11% 0,54%0,54% 1,60%
-
-0,38%
-
-4,60% 3,95% 0,50%
+UNIDADE XVI SIMPLES NACIONAL Lei Complementar Federal 123/2006
+
+ANEXO II DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006
+
+(vigência: 01/01/2018)
+
+Alíquotas e Partilha do Simples Nacional – Indústria
+
+| Receita Bruta em 12 Meses (em R$) |  | Alíquota | Valor a Deduzir (em R$) |
+| --- | --- | --- | --- |
+| 1a Faixa | Até 180.000,00 | 4,50% | - |
+| 2a Faixa | De 180.000,01 a 360.000,00 | 7,80% | 5.940,00 |
+| 3a Faixa | De 360.000,01 a 720.000,00 | 10,00% | 13.860,00 |
+| 4a Faixa | De 720.000,01 a 1.800.000,00 | 11,20% | 22.500,00 |
+| 5a Faixa | De 1.800.000,01 a 3.600.000,00 | 14,70% | 85.500,00 |
+| 6a Faixa | De 3.600.000,01 a 4.800.000,00 | 30,00% | 720.000,00 |
+
+| Faixas | Percentual de Repartição dos Tributos |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | IRPJ | CSLL | Cofins | PIS/Pasep | CPP | IPI | ICMS |
+| 1a Faixa | 5,50% | 3,50% | 11,51% | 2,49% | 37,50% | 7,50% | 32,00% |
+| 2a Faixa | 5,50% | 3,50% | 11,51% | 2,49% | 37,50% | 7,50% | 32,00% |
+| 3a Faixa | 5,50% | 3,50% | 11,51% | 2,49% | 37,50% | 7,50% | 32,00% |
+| 4a Faixa | 5,50% | 3,50% | 11,51% | 2,49% | 37,50% | 7,50% | 32,00% |
+| 5a Faixa | 5,50% | 3,50% | 11,51% | 2,49% | 37,50% | 7,50% | 32,00% |
+| 6a Faixa | 8,50% | 7,50% | 20,96% | 4,54% | 23,50% | 35,00% | - |
+
+(vigência: 01/01/2012 a 31/12/2017)
+
+Alíquotas e Partilha do Simples Nacional – Indústria
+
+|  | Receita Bruta em 12 meses (em | R$)ALÍQUOTA | IRPJ | CSLL |  | COFINSPIS/PASEP | CPP | ICMS | IPI |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Até 180.000,00 | 4,50% | 0,00%0,00% |  | 0,00% | 0,00% |  | 2,75%1,25%0,50% |  |  |
+|  | De 180.000,01 a 360.000,00 | 5,97% | 0,00%0,00% |  | 0,86% | 0,00% |  | 2,75%1,86%0,50% |  |  |
+|  | De 360.000,01 a 540.000,00 | 7,34% | 0,27%0,31% |  | 0,95% | 0,23% |  | 2,75%2,33%0,50% |  |  |
+|  | De 540.000,01 a 720.000,00 | 8,04% | 0,35%0,35% |  | 1,04% | 0,25% |  | 2,99%2,56%0,50% |  |  |
+|  | De 720.000,01 a 900.000,00 | 8,10% | 0,35%0,35% |  | 1,05% | 0,25% |  | 3,02%2,58%0,50% |  |  |
+|  | De 900.000,01 a 1.080.000,00 | 8,78% | 0,38%0,38% |  | 1,15% | 0,27% |  | 3,28%2,82%0,50% |  |  |
+|  | De 1.080.000,01 a 1.260.000,00 | 8,86% | 0,39%0,39% |  | 1,16% | 0,28% |  | 3,30%2,84%0,50% |  |  |
+|  | De 1.260.000,01 a 1.440.000,00 | 8,95% | 0,39%0,39% |  | 1,17% | 0,28% |  | 3,35%2,87%0,50% |  |  |
+|  | De 1.440.000,01 a 1.620.000,00 | 9,53% | 0,42%0,42% |  | 1,25% | 0,30% |  | 3,57%3,07%0,50% |  |  |
+|  | De 1.620.000,01 a 1.800.000,00 | 9,62% | 0,42%0,42% |  | 1,26% | 0,30% |  | 3,62%3,10%0,50% |  |  |
+|  | De 1.800.000,01 a 1.980.000,00 | 10,45% | 0,46%0,46% |  | 1,38% | 0,33% |  | 3,94%3,38%0,50% |  |  |
+|  | De 1.980.000,01 a 2.160.000,00 | 10,54% | 0,46%0,46% |  | 1,39% | 0,33% |  | 3,99%3,41%0,50% |  |  |
+|  | De 2.160.000,01 a 2.340.000,00 | 10,63% | 0,47%0,47% |  | 1,40% | 0,33% |  | 4,01%3,45%0,50% |  |  |
+|  | De 2.340.000,01 a 2.520.000,00 | 10,73% | 0,47%0,47% |  | 1,42% | 0,34% |  | 4,05%3,48%0,50% |  |  |
+|  | De 2.520.000,01 a 2.700.000,00 | 10,82% | 0,48%0,48% |  | 1,43% | 0,34% |  | 4,08%3,51%0,50% |  |  |
+|  | De 2.700.000,01 a 2.880.000,00 | 11,73% | 0,52%0,52% |  | 1,56% | 0,37% |  | 4,44%3,82%0,50% |  |  |
+|  | De 2.880.000,01 a 3.060.000,00 | 11,82% | 0,52%0,52% |  | 1,57% | 0,37% |  | 4,49%3,85%0,50% |  |  |
+|  | De 3.060.000,01 a 3.240.000,00 | 11,92% | 0,53%0,53% |  | 1,58% | 0,38% |  | 4,52%3,88%0,50% |  |  |
+|  | De 3.240.000,01 a 3.420.000,00 | 12,01% | 0,53%0,53% |  | 1,60% | 0,38% |  | 4,56%3,91%0,50% |  |  |
+|  | De 3.420.000,01 a 3.600.000,00 | 12,11% | 0,54%0,54% |  | 1,60% | 0,38% |  | 4,60%3,95%0,50% |  |  |
 
 500
 
-UNIDADE XVI
+UNIDADE XVI SIMPLES NACIONAL Lei Complementar Federal 123/2006
 
-SIMPLES NACIONAL
+ANEXO III DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006
 
-Lei Complementar Federal 123/2006
+(Vigência: 01/01/2018)
 
-ANEXO III DA LEI COMPLEMENTAR N 123, DE 14 DE DEZEMBRO DE 2006 (Vigência: 01/01/2018) Alíquotas e Partilha do Simples Nacional - Receitas de locação de bens móveis e de prestação de o serviços não relacionados no § 5 -C do art. 18 desta Lei Complementar Receita Bruta em 12 Meses (em R$) 1 Faixa Até 180.000,00 a 2 Faixa De 180.000,01 a 360.000,00 a 3 Faixa De 360.000,01 a 720.000,00 a 4 Faixa De 720.000,01 a 1.800.000,00 a 5 Faixa De 1.800.000,01 a 3.600.000,00 a 6 Faixa De 3.600.000,01 a 4.800.000,00
+Alíquotas e Partilha do Simples Nacional - Receitas de locação de bens móveis e de prestação de
 
-Alíquota 6,00% 11,20% 13,50% 16,00% 21,00% 33,00%
+serviços não relacionados no § 5o-C do art. 18 desta Lei Complementar
 
-Valor a Deduzir (em R$) – 9.360,00 17.640,00 35.640,00 125.640,00 648.000,00
+| Receita Bruta em 12 Meses (em R$) |  | Alíquota | Valor a Deduzir (em R$) |
+| --- | --- | --- | --- |
+| 1a Faixa | Até 180.000,00 | 6,00% | – |
+| 2a Faixa | De 180.000,01 a 360.000,00 | 11,20% | 9.360,00 |
+| 3a Faixa | De 360.000,01 a 720.000,00 | 13,50% | 17.640,00 |
+| 4a Faixa | De 720.000,01 a 1.800.000,00 | 16,00% | 35.640,00 |
+| 5a Faixa | De 1.800.000,01 a 3.600.000,00 | 21,00% | 125.640,00 |
+| 6a Faixa | De 3.600.000,01 a 4.800.000,00 | 33,00% | 648.000,00 |
 
-Faixas
+| Faixas | Percentual de Repartição dos Tributos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | IRPJ | CSLL | Cofins | PIS/Pasep | CPP | ISS (*) |
+| 1a Faixa | 4,00% | 3,50% | 12,82% | 2,78% | 43,40% | 33,50% |
+| 2a Faixa | 4,00% | 3,50% | 14,05% | 3,05% | 43,40% | 32,00% |
+| 3a Faixa | 4,00% | 3,50% | 13,64% | 2,96% | 43,40% | 32,50% |
+| 4a Faixa | 4,00% | 3,50% | 13,64% | 2,96% | 43,40% | 32,50% |
+| 5a Faixa | 4,00% | 3,50% | 12,82% | 2,78% | 43,40% | 33,50% (*) |
+| 6a Faixa | 35,00% | 15,00% | 16,03% | 3,47% | 30,50% | – |
+| (*) O percentual efetivo máximo devido ao ISS será de 5%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5a faixa, quando a alíquota efetiva for superior a 14,92537%, a repartição será: |  |  |  |  |  |  |
+|  | IRPJ | CSLL | Cofins | PIS/Pasep | CPP | ISS |
+| 5a Faixa, com alíquota efetiva superior a 14,92537% | (Alíquota efetiva – 5%) x 6,02% | (Alíquota efetiva – 5%) x 5,26% | (Alíquota efetiva – 5%) x 19,28% | (Alíquota efetiva – 5%) x 4,18% | (Alíquota efetiva – 5%) x 65,26% | Percentual de ISS fixo em 5% |
 
-Percentual de Repartição dos Tributos IRPJ CSLL Cofins PIS/Pasep CPP ISS (*) a 1 Faixa 4,00% 3,50% 12,82% 2,78% 43,40% 33,50% a 2 Faixa 4,00% 3,50% 14,05% 3,05% 43,40% 32,00% a 3 Faixa 4,00% 3,50% 13,64% 2,96% 43,40% 32,50% a 4 Faixa 4,00% 3,50% 13,64% 2,96% 43,40% 32,50% a 5 Faixa 4,00% 3,50% 12,82% 2,78% 43,40% 33,50% (*) a 6 Faixa 35,00% 15,00% 16,03% 3,47% 30,50% – (*) O percentual efetivo máximo devido ao ISS será de 5%, transferindo-se a diferença, de forma a proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5 faixa, quando a alíquota efetiva for superior a 14,92537%, a repartição será: IRPJ CSLL Cofins PIS/Pasep CPP ISS a 5 Faixa, com (Alíquota (Alíquota (Alíquota (Alíquota (Alíquota Percentual de efetiva – efetiva – efetiva – efetiva – efetiva – ISS fixo em 5% alíquota efetiva superior a 5%) x 5%) x 5%) x 5%) x 5%) x 14,92537%
+(vigência: 01/01/2012 a 31/12/2017)
 
-6,02%
+Alíquotas e Partilha do Simples Nacional - Receitas de Locação de Bens Móveis e de Prestação de Serviços não relacionados nos §§ 5º-C e 5º-D do art. 18 desta Lei Complementar.
 
-5,26%
-
-19,28%
-
-4,18%
-
-65,26%
-
-(vigência: 01/01/2012 a 31/12/2017) Alíquotas e Partilha do Simples Nacional - Receitas de Locação de Bens Móveis e de Prestação de Serviços não relacionados nos §§ 5º-C e 5º-D do art. 18 desta Lei Complementar. Receita Bruta em 12 meses (em R$) ALÍQUOTA IRPJ CSLL COFINS PIS/PASEP CPP
-
-ISS
-
-Até 180.000,00
-
-6,00%
-
-0,00%0,00% 0,00%
-
-0,00%
-
-4,00%2,00%
-
-De 180.000,01 a 360.000,00
-
-8,21%
-
-0,00%0,00% 1,42%
-
-0,00%
-
-4,00%2,79%
-
-De 360.000,01 a 540.000,00
-
-10,26% 0,48%0,43% 1,43%
-
-0,35%
-
-4,07%3,50%
-
-De 540.000,01 a 720.000,00
-
-11,31% 0,53%0,53% 1,56%
-
-0,38%
-
-4,47%3,84%
-
-De 720.000,01 a 900.000,00
-
-11,40% 0,53%0,52% 1,58%
-
-0,38%
-
-4,52%3,87%
-
-De 900.000,01 a 1.080.000,00
-
-12,42% 0,57%0,57% 1,73%
-
-0,40%
-
-4,92%4,23%
-
-De 1.080.000,01 a 1.260.000,00
-
-12,54% 0,59%0,56% 1,74%
-
-0,42%
-
-4,97%4,26%
+| Receita Bruta em 12 meses (em | R$)ALÍQUOTA | IRPJ | CSLL |  | COFINSPIS/PASEP | CPP | ISS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Até 180.000,00 | 6,00% | 0,00%0,00% |  | 0,00% | 0,00% | 4,00%2,00% |  |
+| De 180.000,01 a 360.000,00 | 8,21% | 0,00%0,00% |  | 1,42% | 0,00% | 4,00%2,79% |  |
+| De 360.000,01 a 540.000,00 | 10,26% | 0,48%0,43% |  | 1,43% | 0,35% | 4,07%3,50% |  |
+| De 540.000,01 a 720.000,00 | 11,31% | 0,53%0,53% |  | 1,56% | 0,38% | 4,47%3,84% |  |
+| De 720.000,01 a 900.000,00 | 11,40% | 0,53%0,52% |  | 1,58% | 0,38% | 4,52%3,87% |  |
+| De 900.000,01 a 1.080.000,00 | 12,42% | 0,57%0,57% |  | 1,73% | 0,40% | 4,92%4,23% |  |
+| De 1.080.000,01 a 1.260.000,00 | 12,54% | 0,59%0,56% |  | 1,74% | 0,42% | 4,97%4,26% |  |
 
 501
 
-UNIDADE XVI
+UNIDADE XVI SIMPLES NACIONAL Lei Complementar Federal 123/2006
+
+| De 1.260.000,01 a 1.440.000,00 | 12,68% | 0,59%0,57% |  | 1,76% | 0,42% | 5,03%4,31% |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| De 1.440.000,01 a 1.620.000,00 | 13,55% | 0,63%0,61% |  | 1,88% | 0,45% | 5,37%4,61% |  |
+| De 1.620.000,01 a 1.800.000,00 | 13,68% | 0,63%0,64% |  | 1,89% | 0,45% | 5,42%4,65% |  |
+| De 1.800.000,01 a 1.980.000,00 | 14,93% | 0,69%0,69% |  | 2,07% | 0,50% | 5,98%5,00% |  |
+| De 1.980.000,01 a 2.160.000,00 | 15,06% | 0,69%0,69% |  | 2,09% | 0,50% | 6,09%5,00% |  |
+| De 2.160.000,01 a 2.340.000,00 | 15,20% | 0,71%0,70% |  | 2,10% | 0,50% | 6,19%5,00% |  |
+| De 2.340.000,01 a 2.520.000,00 | 15,35% | 0,71%0,70% |  | 2,13% | 0,51% | 6,30%5,00% |  |
+| De 2.520.000,01 a 2.700.000,00 | 15,48% | 0,72%0,70% |  | 2,15% | 0,51% | 6,40%5,00% |  |
+| De 2.700.000,01 a 2.880.000,00 | 16,85% | 0,78%0,76% |  | 2,34% | 0,56% | 7,41%5,00% |  |
+| De 2.880.000,01 a 3.060.000,00 | 16,98% | 0,78%0,78% |  | 2,36% | 0,56% | 7,50%5,00% |  |
+| De 3.060.000,01 a 3.240.000,00 | 17,13% | 0,80%0,79% |  | 2,37% | 0,57% | 7,60%5,00% |  |
+| De 3.240.000,01 a 3.420.000,00 | 17,27% | 0,80%0,79% |  | 2,40% | 0,57% | 7,71%5,00% |  |
+| De 3.420.000,01 a 3.600.000,00 | 17,42% | 0,81%0,79% |  | 2,42% | 0,57% | 7,83%5,00% |  |
+
+ANEXO IV DA LEI COMPLEMENTAR NO 123, DE 14 DE DEZEMBRO DE 2006
+
+(Vigência: 01/01/2018)
+
+Alíquotas e Partilha do Simples Nacional – Receitas decorrentes da prestação de serviços relacionados
+
+no § 5o-C do art. 18 desta Lei Complementar
+
+| Receita Bruta em 12 Meses (em R$) |  | Alíquota | Valor a Deduzir (em R$) |
+| --- | --- | --- | --- |
+| 1a Faixa | Até 180.000,00 | 4,50% | - |
+| 2a Faixa | De 180.000,01 a 360.000,00 | 9,00% | 8.100,00 |
+| 3a Faixa | De 360.000,01 a 720.000,00 | 10,20% | 12.420,00 |
+| 4a Faixa | De 720.000,01 a 1.800.000,00 | 14,00% | 39.780,00 |
+| 5a Faixa | De 1.800.000,01 a 3.600.000,00 | 22,00% | 183.780,00 |
+| 6a Faixa | De 3.600.000,01 a 4.800.000,00 | 33,00% | 828.000,00 |
+
+| Faixas | Percentual de Repartição dos Tributos |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | IRPJ | CSLL | Cofins | PIS/Pasep | ISS (*) |
+| 1a Faixa | 18,80% | 15,20% | 17,67% | 3,83% | 44,50% |
+| 2a Faixa | 19,80% | 15,20% | 20,55% | 4,45% | 40,00% |
+| 3a Faixa | 20,80% | 15,20% | 19,73% | 4,27% | 40,00% |
+| 4a Faixa | 17,80% | 19,20% | 18,90% | 4,10% | 40,00% |
+| 5a Faixa | 18,80% | 19,20% | 18,08% | 3,92% | 40,00% (*) |
+| 6a Faixa | 53,50% | 21,50% | 20,55% | 4,45% | - |
+| (*) O percentual efetivo máximo devido ao ISS será de 5%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, na 5a faixa, quando a alíquota efetiva for superior a 12,5%, a repartição será: |  |  |  |  |  |
+| Faixa | IRPJ | CSLL | Cofins | PIS/Pasep | ISS |
+| 5a Faixa, comalíquota efetiva superior a 12,5% | Alíquota efetiva – 5%) x 31,33% | (Alíquota efetiva – 5%) x 32,00% | (Alíquota efetiva – 5%) x 30,13% | Alíquota efetiva – 5%) x 6,54% | Percentual de ISS fixo em 5% |
+
+(vigência: 01/01/2012 a 31/12/2017)
+
+Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § 5º-C do
+
+art. 18 desta Lei Complementar.
+
+502
+
+UNIDADE XVI SIMPLES NACIONAL Lei Complementar Federal 123/2006
+
+| Receita Bruta em 12 meses (em R$) | Alíquota | IRPJ | CSLL |  | COFINSPIS/PASEP | ISS |
+| --- | --- | --- | --- | --- | --- | --- |
+| Até 180.000,00 | 4,50% | 0,00%1,22% |  | 1,28% | 0,00% | 2,00% |
+| De 180.000,01 a 360.000,00 | 6,54% | 0,00%1,84% |  | 1,91% | 0,00% | 2,79% |
+| De 360.000,01 a 540.000,00 | 7,70% | 0,16%1,85% |  | 1,95% | 0,24% | 3,50% |
+| De 540.000,01 a 720.000,00 | 8,49% | 0,52%1,87% |  | 1,99% | 0,27% | 3,84% |
+| De 720.000,01 a 900.000,00 | 8,97% | 0,89%1,89% |  | 2,03% | 0,29% | 3,87% |
+| De 900.000,01 a 1.080.000,00 | 9,78% | 1,25%1,91% |  | 2,07% | 0,32% | 4,23% |
+| De 1.080.000,01 a 1.260.000,00 | 10,26% | 1,62%1,93% |  | 2,11% | 0,34% | 4,26% |
+| De 1.260.000,01 a 1.440.000,00 | 10,76% | 2,00%1,95% |  | 2,15% | 0,35% | 4,31% |
+| De 1.440.000,01 a 1.620.000,00 | 11,51% | 2,37%1,97% |  | 2,19% | 0,37% | 4,61% |
+| De 1.620.000,01 a 1.800.000,00 | 12,00% | 2,74%2,00% |  | 2,23% | 0,38% | 4,65% |
+| De 1.800.000,01 a 1.980.000,00 | 12,80% | 3,12%2,01% |  | 2,27% | 0,40% | 5,00% |
+| De 1.980.000,01 a 2.160.000,00 | 13,25% | 3,49%2,03% |  | 2,31% | 0,42% | 5,00% |
+| De 2.160.000,01 a 2.340.000,00 | 13,70% | 3,86%2,05% |  | 2,35% | 0,44% | 5,00% |
+| De 2.340.000,01 a 2.520.000,00 | 14,15% | 4,23%2,07% |  | 2,39% | 0,46% | 5,00% |
+| De 2.520.000,01 a 2.700.000,00 | 14,60% | 4,60%2,10% |  | 2,43% | 0,47% | 5,00% |
+| De 2.700.000,01 a 2.880.000,00 | 15,05% | 4,90%2,19% |  | 2,47% | 0,49% | 5,00% |
+| De 2.880.000,01 a 3.060.000,00 | 15,50% | 5,21%2,27% |  | 2,51% | 0,51% | 5,00% |
+| De 3.060.000,01 a 3.240.000,00 | 15,95% | 5,51%2,36% |  | 2,55% | 0,53% | 5,00% |
+| De 3.240.000,01 a 3.420.000,00 | 16,40% | 5,81%2,45% |  | 2,59% | 0,55% | 5,00% |
+| De 3.420.000,01 a 3.600.000,00 | 16,85% | 6,12%2,53% |  | 2,63% | 0,57% | 5,00% |
+
+ANEXO V DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006.
+
+(Vigência: 01/01/2018)
+
+Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados
+
+no § 5o-I do art. 18 desta Lei Complementar
+
+| Receita Bruta em 12 Meses (em R$) |  | Alíquota | Valor a Deduzir (em R$) |
+| --- | --- | --- | --- |
+| 1a Faixa | Até 180.000,00 | 15,50% | - |
+| 2a Faixa | De 180.000,01 a 360.000,00 | 18,00% | 4.500,00 |
+| 3a Faixa | De 360.000,01 a 720.000,00 | 19,50% | 9.900,00 |
+| 4a Faixa | De 720.000,01 a 1.800.000,00 | 20,50% | 17.100,00 |
+| 5a Faixa | De 1.800.000,01 a 3.600.000,00 | 23,00% | 62.100,00 |
+| 6a Faixa | De 3.600.000,01 a 4.800.000,00 | 30,50% | 540.000,00 |
+
+| Faixas | Percentual de Repartição dos Tributos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | IRPJ | CSLL | Cofins | PIS/Pasep | CPP | ISS |
+| 1a Faixa | 25,00% | 15,00% | 14,10% | 3,05% | 28,85% | 14,00% |
+| 2a Faixa | 23,00% | 15,00% | 14,10% | 3,05% | 27,85% | 17,00% |
+| 3a Faixa | 24,00% | 15,00% | 14,92% | 3,23% | 23,85% | 19,00% |
+| 4a Faixa | 21,00% | 15,00% | 15,74% | 3,41% | 23,85% | 21,00% |
+| 5a Faixa | 23,00% | 12,50% | 14,10% | 3,05% | 23,85% | 23,50% |
+| 6a Faixa | 35,00% | 15,50% | 16,44% | 3,56% | 29,50% | - |
 
-SIMPLES NACIONAL
+(vigência: 01/01/2012 a 31/12/2017)
 
-Lei Complementar Federal 123/2006
+503
 
-De 1.260.000,01 a 1.440.000,00
+UNIDADE XVI SIMPLES NACIONAL Lei Complementar Federal 123/2006
 
-12,68% 0,59%0,57% 1,76%
+Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § 5º-D do
 
-0,42%
+art. 18 desta Lei Complementar.
 
-5,03%4,31%
+1) Será apurada a relação (r) conforme abaixo:
 
-De 1.440.000,01 a 1.620.000,00
+(r) = Folha de Salários incluídos encargos (em 12 meses)
 
-13,55% 0,63%0,61% 1,88%
+Receita Bruta (em 12 meses)
 
-0,45%
+2) Nas hipóteses em que (r) corresponda aos intervalos centesimais da Tabela V-A, onde “&lt;” significa menor que, “&gt;” significa maior que, “≤” significa igual ou menor que e “≥” significa maior ou igual que, as alíquotas do Simples Nacional relativas ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP corresponderão ao seguinte:
 
-5,37%4,61%
+TABELA V-A
 
-De 1.620.000,01 a 1.800.000,00
+| Receita Bruta em 12 meses (em R$) | (r)&lt;0,10 | 0,10≤ (r) e (r) &lt; 0,15 | 0,15≤ (r) e (r) &lt; 0,20 | 0,20≤ (r) e (r) &lt; 0,25 | 0,25≤ (r) e (r) &lt; 0,30 | 0,30≤ (r) e (r) &lt; 0,35 | 0,35≤ (r) e (r) &lt; 0,40 | (r) ≥ 0,40 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Até 180.000,00 | 17,50% | 15,70% | 13,70% | 11,82% | 10,47% | 9,97% | 8,80% | 8,00% |
+| De 180.000,01 a 360.000,00 | 17,52% | 15,75% | 13,90% | 12,60% | 12,33% | 10,72% | 9,10% | 8,48% |
+| De 360.000,01 a 540.000,00 | 17,55% | 15,95% | 14,20% | 12,90% | 12,64% | 11,11% | 9,58% | 9,03% |
+| De 540.000,01 a 720.000,00 | 17,95% | 16,70% | 15,00% | 13,70% | 13,45% | 12,00% | 10,56% | 9,34% |
+| De 720.000,01 a 900.000,00 | 18,15% | 16,95% | 15,30% | 14,03% | 13,53% | 12,40% | 11,04% | 10,06% |
+| De 900.000,01 a 1.080.000,00 | 18,45% | 17,20% | 15,40% | 14,10% | 13,60% | 12,60% | 11,60% | 10,60% |
+| De 1.080.000,01 a 1.260.000,00 | 18,55% | 17,30% | 15,50% | 14,11% | 13,68% | 12,68% | 11,68% | 10,68% |
+| De 1.260.000,01 a 1.440.000,00 | 18,62% | 17,32% | 15,60% | 14,12% | 13,69% | 12,69% | 11,69% | 10,69% |
+| De 1.440.000,01 a 1.620.000,00 | 18,72% | 17,42% | 15,70% | 14,13% | 14,08% | 13,08% | 12,08% | 11,08% |
+| De 1.620.000,01 a 1.800.000,00 | 18,86% | 17,56% | 15,80% | 14,14% | 14,09% | 13,09% | 12,09% | 11,09% |
+| De 1.800.000,01 a 1.980.000,00 | 18,96% | 17,66% | 15,90% | 14,49% | 14,45% | 13,61% | 12,78% | 11,87% |
+| De 1.980.000,01 a 2.160.000,00 | 19,06% | 17,76% | 16,00% | 14,67% | 14,64% | 13,89% | 13,15% | 12,28% |
+| De 2.160.000,01 a 2.340.000,00 | 19,26% | 17,96% | 16,20% | 14,86% | 14,82% | 14,17% | 13,51% | 12,68% |
+| De 2.340.000,01 a 2.520.000,00 | 19,56% | 18,30% | 16,50% | 15,46% | 15,18% | 14,61% | 14,04% | 13,26% |
+| De 2.520.000,01 a 2.700.000,00 | 20,70% | 19,30% | 17,45% | 16,24% | 16,00% | 15,52% | 15,03% | 14,29% |
+| De 2.700.000,01 a 2.880.000,00 | 21,20% | 20,00% | 18,20% | 16,91% | 16,72% | 16,32% | 15,93% | 15,23% |
+| De 2.880.000,01 a 3.060.000,00 | 21,70% | 20,50% | 18,70% | 17,40% | 17,13% | 16,82% | 16,38% | 16,17% |
+| De 3.060.000,01 a 3.240.000,00 | 22,20% | 20,90% | 19,10% | 17,80% | 17,55% | 17,22% | 16,82% | 16,51% |
+| De 3.240.000,01 a 3.420.000,00 | 22,50% | 21,30% | 19,50% | 18,20% | 17,97% | 17,44% | 17,21% | 16,94% |
+| De 3.420.000,01 a 3.600.000,00 | 22,90% | 21,80% | 20,00% | 18,60% | 18,40% | 17,85% | 17,60% | 17,18% |
 
-13,68% 0,63%0,64% 1,89%
+3) Somar-se-á a alíquota do Simples Nacional relativa ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP apurada na forma acima a parcela correspondente ao ISS prevista no Anexo IV a esta Lei Complementar.
 
-0,45%
+4) A partilha das receitas relativas ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP arrecadadas na forma deste Anexo será realizada com base nos parâmetros definidos na Tabela V-B, onde:
 
-5,42%4,65%
+504
 
-De 1.800.000,01 a 1.980.000,00
+UNIDADE XVI SIMPLES NACIONAL Lei Complementar Federal 123/2006
 
-14,93% 0,69%0,69% 2,07%
+(I) = pontos percentuais da partilha destinada à CPP;
 
-0,50%
+(J) = pontos percentuais da partilha destinada ao IRPJ, calculados após o resultado do fator (I);
 
-5,98%5,00%
+(K) = pontos percentuais da partilha destinada à CSLL, calculados após o resultado dos fatores (I) e (J);
 
-De 1.980.000,01 a 2.160.000,00
+(L) = pontos percentuais da partilha destinada à COFINS, calculados após o resultado dos fatores (I), (J) e (K);
 
-15,06% 0,69%0,69% 2,09%
+(M) = pontos percentuais da partilha destinada à contribuição para o PIS/Pasep, calculados após os resultados dos fatores (I), (J), (K) e (L);
 
-0,50%
+(I) + (J) + (K) + (L) + (M) = 100
 
-6,09%5,00%
+N = relação (r) dividida por 0,004, limitando-se o resultado a 100;
 
-De 2.160.000,01 a 2.340.000,00
+P = 0,1 dividido pela relação (r), limitando-se o resultado a 1.
 
-15,20% 0,71%0,70% 2,10%
+TABELA V-B:
 
-0,50%
-
-6,19%5,00%
-
-De 2.340.000,01 a 2.520.000,00
-
-15,35% 0,71%0,70% 2,13%
-
-0,51%
-
-6,30%5,00%
-
-De 2.520.000,01 a 2.700.000,00
-
-15,48% 0,72%0,70% 2,15%
-
-0,51%
-
-6,40%5,00%
-
-De 2.700.000,01 a 2.880.000,00
-
-16,85% 0,78%0,76% 2,34%
-
-0,56%
-
-7,41%5,00%
-
-De 2.880.000,01 a 3.060.000,00
-
-16,98% 0,78%0,78% 2,36%
-
-0,56%
-
-7,50%5,00%
-
-De 3.060.000,01 a 3.240.000,00
-
-17,13% 0,80%0,79% 2,37%
-
-0,57%
-
-7,60%5,00%
-
-De 3.240.000,01 a 3.420.000,00
-
-17,27% 0,80%0,79% 2,40%
-
-0,57%
-
-7,71%5,00%
-
-De 3.420.000,01 a 3.600.000,00
-
-17,42% 0,81%0,79% 2,42%
-
-0,57%
-
-7,83%5,00%
-
-ANEXO IV DA LEI COMPLEMENTAR N 123, DE 14 DE DEZEMBRO DE 2006 (Vigência: 01/01/2018) Alíquotas e Partilha do Simples Nacional – Receitas decorrentes da prestação de serviços relacionados o no § 5 -C do art. 18 desta Lei Complementar
-
-1 Faixa a 2 Faixa a 3 Faixa a 4 Faixa a 5 Faixa a 6 Faixa
-
-Receita Bruta em 12 Meses (em R$) Até 180.000,00 De 180.000,01 a 360.000,00 De 360.000,01 a 720.000,00 De 720.000,01 a 1.800.000,00 De 1.800.000,01 a 3.600.000,00 De 3.600.000,01 a 4.800.000,00
-
-Alíquota 4,50% 9,00% 10,20% 14,00% 22,00% 33,00%
-
-Valor a Deduzir (em R$) 8.100,00 12.420,00 39.780,00 183.780,00 828.000,00
-
-Faixas
-
-Percentual de Repartição dos Tributos IRPJ CSLL Cofins PIS/Pasep ISS (*) a 1 Faixa 18,80% 15,20% 17,67% 3,83% 44,50% a 2 Faixa 19,80% 15,20% 20,55% 4,45% 40,00% a 3 Faixa 20,80% 15,20% 19,73% 4,27% 40,00% a 4 Faixa 17,80% 19,20% 18,90% 4,10% 40,00% a 5 Faixa 18,80% 19,20% 18,08% 3,92% 40,00% (*) a 6 Faixa 53,50% 21,50% 20,55% 4,45% (*) O percentual efetivo máximo devido ao ISS será de 5%, transferindo-se a diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual. Sendo assim, a na 5 faixa, quando a alíquota efetiva for superior a 12,5%, a repartição será: Faixa IRPJ CSLL Cofins PIS/Pasep ISS a 5 Faixa, Alíquota (Alíquota (Alíquota Alíquota efetiva Percentual de ISS comalíquota efetiva – efetiva – efetiva – – 5%) x 6,54% fixo em 5% efetiva superior 5%) x 5%) x 5%) x a 12,5% 31,33% 32,00% 30,13% (vigência: 01/01/2012 a 31/12/2017) Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § 5º-C do art. 18 desta Lei Complementar. 502
-
-UNIDADE XVI
-
-SIMPLES NACIONAL
-
-Lei Complementar Federal 123/2006
-
-Receita Bruta em 12 meses (em R$) Alíquota IRPJ CSLL COFINS PIS/PASEP
-
-ISS
-
-Até 180.000,00
-
-4,50% 0,00%1,22% 1,28%
-
-0,00%
-
-2,00%
-
-De 180.000,01 a 360.000,00
-
-6,54% 0,00%1,84% 1,91%
-
-0,00%
-
-2,79%
-
-De 360.000,01 a 540.000,00
-
-7,70% 0,16%1,85% 1,95%
-
-0,24%
-
-3,50%
-
-De 540.000,01 a 720.000,00
-
-8,49% 0,52%1,87% 1,99%
-
-0,27%
-
-3,84%
-
-De 720.000,01 a 900.000,00
-
-8,97% 0,89%1,89% 2,03%
-
-0,29%
-
-3,87%
-
-De 900.000,01 a 1.080.000,00
-
-9,78% 1,25%1,91% 2,07%
-
-0,32%
-
-4,23%
-
-De 1.080.000,01 a 1.260.000,00
-
-10,26% 1,62%1,93% 2,11%
-
-0,34%
-
-4,26%
-
-De 1.260.000,01 a 1.440.000,00
-
-10,76% 2,00%1,95% 2,15%
-
-0,35%
-
-4,31%
-
-De 1.440.000,01 a 1.620.000,00
-
-11,51% 2,37%1,97% 2,19%
-
-0,37%
-
-4,61%
-
-De 1.620.000,01 a 1.800.000,00
-
-12,00% 2,74%2,00% 2,23%
-
-0,38%
-
-4,65%
-
-De 1.800.000,01 a 1.980.000,00
-
-12,80% 3,12%2,01% 2,27%
-
-0,40%
-
-5,00%
-
-De 1.980.000,01 a 2.160.000,00
-
-13,25% 3,49%2,03% 2,31%
-
-0,42%
-
-5,00%
-
-De 2.160.000,01 a 2.340.000,00
-
-13,70% 3,86%2,05% 2,35%
-
-0,44%
-
-5,00%
-
-De 2.340.000,01 a 2.520.000,00
-
-14,15% 4,23%2,07% 2,39%
-
-0,46%
-
-5,00%
-
-De 2.520.000,01 a 2.700.000,00
-
-14,60% 4,60%2,10% 2,43%
-
-0,47%
-
-5,00%
-
-De 2.700.000,01 a 2.880.000,00
-
-15,05% 4,90%2,19% 2,47%
-
-0,49%
-
-5,00%
-
-De 2.880.000,01 a 3.060.000,00
-
-15,50% 5,21%2,27% 2,51%
-
-0,51%
-
-5,00%
-
-De 3.060.000,01 a 3.240.000,00
-
-15,95% 5,51%2,36% 2,55%
-
-0,53%
-
-5,00%
-
-De 3.240.000,01 a 3.420.000,00
-
-16,40% 5,81%2,45% 2,59%
-
-0,55%
-
-5,00%
-
-De 3.420.000,01 a 3.600.000,00
-
-16,85% 6,12%2,53% 2,63%
-
-0,57%
-
-5,00%
-
-ANEXO V DA LEI COMPLEMENTAR N 123, DE 14 DE DEZEMBRO DE 2006. (Vigência: 01/01/2018) Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados o no § 5 -I do art. 18 desta Lei Complementar Receita Bruta em 12 Meses (em R$) a 1 Faixa Até 180.000,00 a 2 Faixa De 180.000,01 a 360.000,00 a 3 Faixa De 360.000,01 a 720.000,00 a 4 Faixa De 720.000,01 a 1.800.000,00 a 5 Faixa De 1.800.000,01 a 3.600.000,00 a 6 Faixa De 3.600.000,01 a 4.800.000,00
-
-Faixas a
-
-1 Faixa a 2 Faixa a 3 Faixa a 4 Faixa a 5 Faixa a 6 Faixa
-
-IRPJ 25,00% 23,00% 24,00% 21,00% 23,00% 35,00%
-
-Alíquota 15,50% 18,00% 19,50% 20,50% 23,00% 30,50%
-
-Valor a Deduzir (em R$) 4.500,00 9.900,00 17.100,00 62.100,00 540.000,00
-
-Percentual de Repartição dos Tributos CSLL Cofins PIS/Pasep CPP 15,00% 14,10% 3,05% 28,85% 15,00% 14,10% 3,05% 27,85% 15,00% 14,92% 3,23% 23,85% 15,00% 15,74% 3,41% 23,85% 12,50% 14,10% 3,05% 23,85% 15,50% 16,44% 3,56% 29,50%
-
-(vigência: 01/01/2012 a 31/12/2017) 503
-
-ISS 14,00% 17,00% 19,00% 21,00% 23,50% -
-
-UNIDADE XVI
-
-SIMPLES NACIONAL
-
-Lei Complementar Federal 123/2006
-
-Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § 5º-D do art. 18 desta Lei Complementar. 1) Será apurada a relação (r) conforme abaixo: (r) = Folha de Salários incluídos encargos (em 12 meses) Receita Bruta (em 12 meses) 2) Nas hipóteses em que (r) corresponda aos intervalos centesimais da Tabela V-A, onde “<” significa menor que, “>” significa maior que, “≤” significa igual ou menor que e “≥” significa maior ou igual que, as alíquotas do Simples Nacional relativas ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP corresponderão ao seguinte: TABELA V-A
-
-0,10≤ (r) 0,15≤ (r) 0,20≤ (r) 0,25≤ (r) 0,30≤ (r) 0,35≤ (r) Receita Bruta em 12 meses (em e (r)<0,10 R$) (r) 0,15
-
-< (r) 0,20
-
-< (r) 0,25
-
-< (r) 0,30
-
-< (r) 0,35
-
-< (r) 0,40
-
-(r) 0,40
-
-Até 180.000,00
-
-17,50% 15,70%
-
-13,70%
-
-11,82%
-
-10,47%
-
-9,97%
-
-8,80%
-
-8,00%
-
-De 180.000,01 a 360.000,00
-
-17,52% 15,75%
-
-13,90%
-
-12,60%
-
-12,33%
-
-10,72%
-
-9,10%
-
-8,48%
-
-De 360.000,01 a 540.000,00
-
-17,55% 15,95%
-
-14,20%
-
-12,90%
-
-12,64%
-
-11,11%
-
-9,58%
-
-9,03%
-
-De 540.000,01 a 720.000,00
-
-17,95% 16,70%
-
-15,00%
-
-13,70%
-
-13,45%
-
-12,00%
-
-10,56%
-
-9,34%
-
-De 720.000,01 a 900.000,00
-
-18,15% 16,95%
-
-15,30%
-
-14,03%
-
-13,53%
-
-12,40%
-
-11,04%
-
-10,06%
-
-De 900.000,01 a 1.080.000,00
-
-18,45% 17,20%
-
-15,40%
-
-14,10%
-
-13,60%
-
-12,60%
-
-11,60%
-
-10,60%
-
-De 1.080.000,01 a 1.260.000,00 18,55% 17,30%
-
-15,50%
-
-14,11%
-
-13,68%
-
-12,68%
-
-11,68%
-
-10,68%
-
-De 1.260.000,01 a 1.440.000,00 18,62% 17,32%
-
-15,60%
-
-14,12%
-
-13,69%
-
-12,69%
-
-11,69%
-
-10,69%
-
-De 1.440.000,01 a 1.620.000,00 18,72% 17,42%
-
-15,70%
-
-14,13%
-
-14,08%
-
-13,08%
-
-12,08%
-
-11,08%
-
-De 1.620.000,01 a 1.800.000,00 18,86% 17,56%
-
-15,80%
-
-14,14%
-
-14,09%
-
-13,09%
-
-12,09%
-
-11,09%
-
-De 1.800.000,01 a 1.980.000,00 18,96% 17,66%
-
-15,90%
-
-14,49%
-
-14,45%
-
-13,61%
-
-12,78%
-
-11,87%
-
-De 1.980.000,01 a 2.160.000,00 19,06% 17,76%
-
-16,00%
-
-14,67%
-
-14,64%
-
-13,89%
-
-13,15%
-
-12,28%
-
-De 2.160.000,01 a 2.340.000,00 19,26% 17,96%
-
-16,20%
-
-14,86%
-
-14,82%
-
-14,17%
-
-13,51%
-
-12,68%
-
-De 2.340.000,01 a 2.520.000,00 19,56% 18,30%
-
-16,50%
-
-15,46%
-
-15,18%
-
-14,61%
-
-14,04%
-
-13,26%
-
-De 2.520.000,01 a 2.700.000,00 20,70% 19,30%
-
-17,45%
-
-16,24%
-
-16,00%
-
-15,52%
-
-15,03%
-
-14,29%
-
-De 2.700.000,01 a 2.880.000,00 21,20% 20,00%
-
-18,20%
-
-16,91%
-
-16,72%
-
-16,32%
-
-15,93%
-
-15,23%
-
-De 2.880.000,01 a 3.060.000,00 21,70% 20,50%
-
-18,70%
-
-17,40%
-
-17,13%
-
-16,82%
-
-16,38%
-
-16,17%
-
-De 3.060.000,01 a 3.240.000,00 22,20% 20,90%
-
-19,10%
-
-17,80%
-
-17,55%
-
-17,22%
-
-16,82%
-
-16,51%
-
-De 3.240.000,01 a 3.420.000,00 22,50% 21,30%
-
-19,50%
-
-18,20%
-
-17,97%
-
-17,44%
-
-17,21%
-
-16,94%
-
-De 3.420.000,01 a 3.600.000,00 22,90% 21,80%
-
-20,00%
-
-18,60%
-
-18,40%
-
-17,85%
-
-17,60%
-
-17,18%
-
-3) Somar-se-á a alíquota do Simples Nacional relativa ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP apurada na forma acima a parcela correspondente ao ISS prevista no Anexo IV a esta Lei Complementar. 4) A partilha das receitas relativas ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP arrecadadas na forma deste Anexo será realizada com base nos parâmetros definidos na Tabela V-B, onde: 504
-
-UNIDADE XVI
-
-SIMPLES NACIONAL
-
-Lei Complementar Federal 123/2006
-
-(I) = pontos percentuais da partilha destinada à CPP; (J) = pontos percentuais da partilha destinada ao IRPJ, calculados após o resultado do fator (I); (K) = pontos percentuais da partilha destinada à CSLL, calculados após o resultado dos fatores (I) e (J); (L) = pontos percentuais da partilha destinada à COFINS, calculados após o resultado dos fatores (I), (J) e (K); (M) = pontos percentuais da partilha destinada à contribuição para o PIS/Pasep, calculados após os resultados dos fatores (I), (J), (K) e (L); (I) + (J) + (K) + (L) + (M) = 100 N = relação (r) dividida por 0,004, limitando-se o resultado a 100; P = 0,1 dividido pela relação (r), limitando-se o resultado a 1. TABELA V-B: CPP
-
-IRPJ
-
-CSLL
-
-COFINS
-
-PIS/PASEP
-
-Até 180.000,00
-
-Nx 0,9
-
-0,75 X (100 - I) XP
-
-0,25 X 0,75 X (100 - I) 100 - I - J - K - L (100 - I - J - K) XP
-
-De 180.000,01 a 360.000,00
-
-0,75 X Nx (100 - I) 0,875 XP
-
-0,25 X 0,75 X (100 - I) 100 - I - J - K - L (100 - I - J - K) XP
-
-De 360.000,01 a 540.000,00
-
-0,75 X Nx (100 - I) 0,85 XP
-
-0,25 X 0,75 X (100 - I) 100 - I - J - K - L (100 - I - J - K) XP
-
-De 540.000,01 a 720.000,00
-
-0,75 X Nx (100 - I) 0,825 XP
-
-0,25 X 0,75 X (100 - I) 100 - I - J - K - L (100 - I - J - K) XP
-
-De 720.000,01 a 900.000,00
-
-Nx 0,8
-
-De 900.000,01 a 1.080.000,00
-
-0,75 X 0,25 X Nx 0,75 X (100 - I) (100 - I) 100 - I - J - K - L 0,775 (100 - I - J - K) XP XP
-
-De 1.080.000,01 a 1.260.000,00
-
-Nx 0,75
-
-De 1.260.000,01 a 1.440.000,00
-
-0,75 X 0,25 X Nx 0,75 X (100 - I) (100 - I) 100 - I - J - K - L 0,725 (100 - I - J - K) XP XP
-
-De 1.440.000,01 a 1.620.000,00
-
-Nx 0,7
-
-De 1.620.000,01 a 1.800.000,00
-
-0,25 X 0,75 X Nx 0,75 X (100 - I) (100 - I) 100 - I - J - K - L 0,675 (100 - I - J - K) XP XP
-
-De 1.800.000,01 a 1.980.000,00
-
-Nx 0,65
-
-0,75 X 0,25 X 0,75 X (100 - I) (100 - I) 100 - I - J - K - L (100 - I - J - K) XP XP
-
-De 1.980.000,01 a 2.160.000,00
-
-Nx
-
-0,75 X
-
-Receita Bruta em 12 meses (em R$)
-
-0,75 X 0,25 X 0,75 X (100 - I) (100 - I) 100 - I - J - K - L (100 - I - J - K) XP XP
-
-0,75 X 0,25 X 0,75 X (100 - I) (100 - I) 100 - I - J - K - L (100 - I - J - K) XP XP
-
-0,75 X 0,25 X 0,75 X (100 - I) (100 - I) 100 - I - J - K - L (100 - I - J - K) XP XP
+| Receita Bruta em 12 meses (em R$) Até 180.000,00 | CPP | IRPJ | CSLL | COFINS | PIS/PASEP |
+| --- | --- | --- | --- | --- | --- |
+|  | I | J | K | L | M |
+|  | N x 0,9 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 180.000,01 a 360.000,00 | N x 0,875 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 360.000,01 a 540.000,00 | N x 0,85 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 540.000,01 a 720.000,00 | N x 0,825 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 720.000,01 a 900.000,00 | N x 0,8 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 900.000,01 a 1.080.000,00 | N x 0,775 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 1.080.000,01 a 1.260.000,00 | N x 0,75 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 1.260.000,01 a 1.440.000,00 | N x 0,725 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 1.440.000,01 a 1.620.000,00 | N x 0,7 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 1.620.000,01 a 1.800.000,00 | N x 0,675 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 1.800.000,01 a 1.980.000,00 | N x 0,65 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 1.980.000,01 a 2.160.000,00 | N x | 0,75 X | 0,25 X | 0,75 X | 100 - I - J - K - L |
 
 505
 
-0,25 X
+UNIDADE XVI SIMPLES NACIONAL Lei Complementar Federal 123/2006
 
-0,75 X
+| Receita Bruta em 12 meses (em R$) | CPP | IRPJ | CSLL | COFINS | PIS/PASEP |
+| --- | --- | --- | --- | --- | --- |
+|  | I | J | K | L | M |
+|  | 0,625 | (100 - I) X P | (100 - I) X P | (100 - I - J - K) |  |
+| De 2.160.000,01 a 2.340.000,00 | N x 0,6 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 2.340.000,01 a 2.520.000,00 | N x 0,575 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 2.520.000,01 a 2.700.000,00 | N x 0,55 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 2.700.000,01 a 2.880.000,00 | N x 0,525 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 2.880.000,01 a 3.060.000,00 | N x 0,5 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 3.060.000,01 a 3.240.000,00 | N x 0,475 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 3.240.000,01 a 3.420.000,00 | N x 0,45 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
+| De 3.420.000,01 a 3.600.000,00 | N x 0,425 | 0,75 X (100 - I) X P | 0,25 X (100 - I) X P | 0,75 X (100 - I - J - K) | 100 - I - J - K - L |
 
-100 - I - J - K - L
+ANEXO VI – (Revogado pela Lei Complementar nº 155, de 2016)
 
-UNIDADE XVI
+(Vigência: 1o de janeiro de 2015)
 
-SIMPLES NACIONAL
+Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § 5o-I do art. 18 desta Lei Complementar.
 
-Receita Bruta em 12 meses (em R$)
+1) Será apurada a relação (r) conforme abaixo:
 
-Lei Complementar Federal 123/2006
+(r) = Folha de Salários incluídos encargos (em 12 meses)
 
-CPP
+Receita Bruta (em 12 meses)
 
-IRPJ
+2) A partilha das receitas relativas ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP arrecadadas na forma deste Anexo será realizada com base nos parâmetros definidos na Tabela V-B do Anexo V desta Lei Complementar.
 
-CSLL
+3) Independentemente do resultado da relação (r), as alíquotas do Simples Nacional corresponderão ao seguinte:
 
-COFINS
+TABELA VI
 
-PIS/PASEP
-
-0,625 (100 - I) (100 - I) (100 - I - J - K) XP XP 0,25 X 0,75 X 0,75 X (100 - I) (100 - I) 100 - I - J - K - L (100 - I - J - K) XP XP
-
-De 2.160.000,01 a 2.340.000,00
-
-Nx 0,6
-
-De 2.340.000,01 a 2.520.000,00
-
-0,25 X 0,75 X Nx 0,75 X (100 - I) (100 - I) 100 - I - J - K - L (100 - I - J - K) 0,575 XP XP
-
-De 2.520.000,01 a 2.700.000,00
-
-Nx 0,55
-
-De 2.700.000,01 a 2.880.000,00
-
-0,75 X 0,25 X Nx 0,75 X (100 - I) (100 - I) 100 - I - J - K - L 0,525 (100 - I - J - K) XP XP
-
-De 2.880.000,01 a 3.060.000,00
-
-Nx 0,5
-
-De 3.060.000,01 a 3.240.000,00
-
-0,75 X 0,25 X Nx 0,75 X (100 - I) (100 - I) 100 - I - J - K - L 0,475 (100 - I - J - K) XP XP
-
-De 3.240.000,01 a 3.420.000,00
-
-Nx 0,45
-
-De 3.420.000,01 a 3.600.000,00
-
-0,75 X 0,25 X Nx 0,75 X (100 - I) (100 - I) 100 - I - J - K - L 0,425 (100 - I - J - K) XP XP
-
-0,75 X 0,25 X 0,75 X (100 - I) (100 - I) 100 - I - J - K - L (100 - I - J - K) XP XP
-
-0,75 X 0,25 X 0,75 X (100 - I) (100 - I) 100 - I - J - K - L (100 - I - J - K) XP XP
-
-0,75 X 0,25 X 0,75 X (100 - I) (100 - I) 100 - I - J - K - L (100 - I - J - K) XP XP
-
-ANEXO VI – (Revogado pela Lei Complementar nº 155, de 2016) o
-
-(Vigência: 1 de janeiro de 2015) Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § o 5 -I do art. 18 desta Lei Complementar. 1) Será apurada a relação (r) conforme abaixo: (r) = Folha de Salários incluídos encargos (em 12 meses) Receita Bruta (em 12 meses) 2) A partilha das receitas relativas ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP arrecadadas na forma deste Anexo será realizada com base nos parâmetros definidos na Tabela V-B do Anexo V desta Lei Complementar. 3) Independentemente do resultado da relação (r), as alíquotas do Simples Nacional corresponderão ao seguinte: TABELA VI Receita Bruta em 12 meses (em R$)
-
-Alíquota
-
-IRPJ, PIS/Pasep, CSLL, Cofins e CPP
-
-ISS
-
-Até 180.000,00
-
-16,93%
-
-14,93%
-
-2,00%
-
-De 180.000,01 a 360.000,00
-
-17,72%
-
-14,93%
-
-2,79%
-
-De 360.000,01 a 540.000,00
-
-18,43%
-
-14,93%
-
-3,50%
-
-De 540.000,01 a 720.000,00
-
-18,77%
-
-14,93%
-
-3,84%
+|  | Receita Bruta em 12 meses (em R$) | Alíquota | IRPJ, PIS/Pasep, CSLL, Cofins e CPP | ISS |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Até 180.000,00 | 16,93% | 14,93% | 2,00% |  |
+|  | De 180.000,01 a 360.000,00 | 17,72% | 14,93% | 2,79% |  |
+|  | De 360.000,01 a 540.000,00 | 18,43% | 14,93% | 3,50% |  |
+|  | De 540.000,01 a 720.000,00 | 18,77% | 14,93% | 3,84% |  |
 
 506
 
-UNIDADE XVI
-
-SIMPLES NACIONAL
-
-Lei Complementar Federal 123/2006
-
-De 720.000,01 a 900.000,00
-
-19,04%
-
-15,17%
-
-3,87%
-
-De 900.000,01 a 1.080.000,00
-
-19,94%
-
-15,71%
-
-4,23%
-
-De 1.080.000,01 a 1.260.000,00
-
-20,34%
-
-16,08%
-
-4,26%
-
-De 1.260.000,01 a 1.440.000,00
-
-20,66%
-
-16,35%
-
-4,31%
-
-De 1.440.000,01 a 1.620.000,00
-
-21,17%
-
-16,56%
-
-4,61%
-
-De 1.620.000,01 a 1.800.000,00
-
-21,38%
-
-16,73%
-
-4,65%
-
-De 1.800.000,01 a 1.980.000,00
-
-21,86%
-
-16,86%
-
-5,00%
-
-De 1.980.000,01 a 2.160.000,00
-
-21,97%
-
-16,97%
-
-5,00%
-
-De 2.160.000,01 a 2.340.000,00
-
-22,06%
-
-17,06%
-
-5,00%
-
-De 2.340.000,01 a 2.520.000,00
-
-22,14%
-
-17,14%
-
-5,00%
-
-De 2.520.000,01 a 2.700.000,00
-
-22,21%
-
-17,21%
-
-5,00%
-
-De 2.700.000,01 a 2.880.000,00
-
-22,21%
-
-17,21%
-
-5,00%
-
-De 2.880.000,01 a 3.060.000,00
-
-22,32%
-
-17,32%
-
-5,00%
-
-De 3.060.000,01 a 3.240.000,00
-
-22,37%
-
-17,37%
-
-5,00%
-
-De 3.240.000,01 a 3.420.000,00
-
-22,41%
-
-17,41%
-
-5,00%
-
-De 3.420.000,01 a 3.600.000,00
-
-22,45%
-
-17,45%
-
-5,00%
+UNIDADE XVI SIMPLES NACIONAL Lei Complementar Federal 123/2006
+
+De 720.000,01 a 900.000,00 19,04% 15,17% 3,87%
+
+| De 900.000,01 a 1.080.000,00 | 19,94% | 15,71% | 4,23% |
+| --- | --- | --- | --- |
+| De 1.080.000,01 a 1.260.000,00 | 20,34% | 16,08% | 4,26% |
+| De 1.260.000,01 a 1.440.000,00 | 20,66% | 16,35% | 4,31% |
+| De 1.440.000,01 a 1.620.000,00 | 21,17% | 16,56% | 4,61% |
+| De 1.620.000,01 a 1.800.000,00 | 21,38% | 16,73% | 4,65% |
+| De 1.800.000,01 a 1.980.000,00 | 21,86% | 16,86% | 5,00% |
+| De 1.980.000,01 a 2.160.000,00 | 21,97% | 16,97% | 5,00% |
+| De 2.160.000,01 a 2.340.000,00 | 22,06% | 17,06% | 5,00% |
+| De 2.340.000,01 a 2.520.000,00 | 22,14% | 17,14% | 5,00% |
+| De 2.520.000,01 a 2.700.000,00 | 22,21% | 17,21% | 5,00% |
+| De 2.700.000,01 a 2.880.000,00 | 22,21% | 17,21% | 5,00% |
+| De 2.880.000,01 a 3.060.000,00 | 22,32% | 17,32% | 5,00% |
+| De 3.060.000,01 a 3.240.000,00 | 22,37% | 17,37% | 5,00% |
+| De 3.240.000,01 a 3.420.000,00 | 22,41% | 17,41% | 5,00% |
+| De 3.420.000,01 a 3.600.000,00 | 22,45% | 17,45% | 5,00% |
 
 507
 

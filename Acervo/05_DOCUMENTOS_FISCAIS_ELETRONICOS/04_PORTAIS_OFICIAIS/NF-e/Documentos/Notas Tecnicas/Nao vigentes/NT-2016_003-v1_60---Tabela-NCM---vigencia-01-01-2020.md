@@ -1,6 +1,6 @@
 # NT-2016_003-v1_60---Tabela-NCM---vigencia-01-01-2020
 
-> Conversão automática do PDF original `NT-2016_003-v1_60---Tabela-NCM---vigencia-01-01-2020.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-2016_003-v1_60---Tabela-NCM---vigencia-01-01-2020.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -38,6 +38,8 @@ Histórico de Alterações / Cronograma
 
 Versão Histórico de atualizações Implantação Teste Implantação
 
+Produção
+
 | 1.60 | Alterou tabela de NCM para incluir 49 códigos e excluir outros 19, nos termos das Resoluções Camex nº 4, de 24 de outubro de 2019 e Resoluções GMC nº 7/2019 e 32/2019. | 01/12/2019 | 01/01/2020 |
 | --- | --- | --- | --- |
 | 1.50 | Altera tabela de NCM nos termos da Resolução Camex nº 58 e 71 de 2018 | 14/12/2018 | 01/01/2019 |
@@ -59,7 +61,9 @@ A “Tabela de NCM e Respectiva Utrib (Comércio Exterior)” será atualizada n
 
 2 Objetivo
 
-Divulgar a publicação da Nova “Tabela de NCM e respectiva Utrib  – Vigência a partir de 01-01-2020, no portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;, aba “Documentos”, opção “Diversos”.
+Divulgar a publicação da Nova “Tabela de NCM e respectiva Utrib – Vigência a partir de 01-01-2020, no portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;, aba “Documentos”, opção “Diversos”.
+
+Os códigos incluídos na tabela de NCM
 
 |  | publicada no Portal da NF-e estão realçados em verde com a |
 | --- | --- |
@@ -70,7 +74,7 @@ Divulgar a publicação da Nova “Tabela de NCM e respectiva Utrib  – Vigênc
 
 De forma adicional, para evitar rejeições nas autorizações de NF-e, a partir de 01/01/2020, serão publicados alertas acerca dessas alterações no Portal www.nfe.fazenda.gov,br e/ou das Administrações Tributárias Estaduais e Federal, a partir de 01/12/2019.
 
-4     Prazo de implantação
+4 Prazo de implantação
 
  Ambiente de Homologação (ambiente de testes das empresas): 01/12/2019
 

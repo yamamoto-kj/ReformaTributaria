@@ -22,51 +22,40 @@ palavras_chave:
 
 # ICPC 20 - Limite de Ativo de Benefício Definido, Requisitos de Custeio (Funding) Mínimo e sua Interação
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS INTERPRETAÇÃO TÉCNICA ICPC 20 Limite de Ativo de Benefício Definido, Requisitos de Custeio (Funding) Mínimo e sua Interação Correlação às Normas Internacionais de Contabilidade – IFRIC 14 (BV2014) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+INTERPRETAÇÃO TÉCNICA ICPC 20
+
+Limite de Ativo de Benefício Definido, Requisitos de Custeio (Funding) Mínimo e sua
+
+Interação
+
+Correlação às Normas Internacionais de Contabilidade – IFRIC 14 (BV2014)
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| CONTEXTO | 1 – 3A |
+| ALCANCE | 4 – 5 |
+| QUESTÕES | 6 |
+| CONSENSO | 7 – 26 |
+| Disponibilidade de restituição ou redução nas contribuições futuras | 7 – 10 |
+| Benefício econômico disponível como restituição | 11 – 17 |
+| Efeito de requisito de custeio (funding) mínimo sobre o benefício econômico disponível como redução nas contribuições futuras | 18 – 22 |
+| Quando um requisito de custeio (funding) mínimo pode originar um passivo | 23 – 26 |
+| EXEMPLOS ILUSTRATIVOS |  |
 
-Item
+Referências
 
-REFERÊNCIAS CONTEXTO
+• CPC 26 – Apresentação das Demonstrações Contábeis • CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro • CPC 33 – Benefícios a Empregados • CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes Contexto
 
-1 – 3A
+ICPC_20
 
-ALCANCE
-
-4–5
-
-QUESTÕES
-
-CONSENSO
-
-7 – 26
-
-Disponibilidade de restituição ou redução nas contribuições futuras
-
-7 – 10
-
-Benefício econômico disponível como restituição
-
-11 – 17
-
-Efeito de requisito de custeio (funding) mínimo sobre o benefício econômico disponível como redução nas contribuições futuras
-
-18 – 22
-
-Quando um requisito de custeio (funding) mínimo pode originar um passivo
-
-23 – 26
-
-EXEMPLOS ILUSTRATIVOS
-
-Referências • • • •
-
-CPC 26 – Apresentação das Demonstrações Contábeis CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro CPC 33 – Benefícios a Empregados CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
-
-Contexto ICPC_20 2708141
+270814 1
 
 1.
 
@@ -176,174 +165,165 @@ Exemplos ilustrativos Estes exemplos acompanham, porém não fazem parte da ICPC
 
 de qualquer superávit à entidade no final da vigência do plano. As avaliações no final de ano do Plano A estão definidas abaixo.
 
-Valor justo dos ativos
+| Valor justo dos ativos | 1.200 |
+| --- | --- |
+| Valor presente da obrigação de benefício definido de acordo com o Pronunciamento Técnico CPC 33 | (1.100) |
+| Superávit | 100 |
 
-1.200
+Aplicação de requisitos
 
-Valor presente da obrigação de benefício definido de acordo com o Pronunciamento Técnico CPC 33
+EI2. O item 24 da ICPC 20 exige que a entidade reconheça um passivo na medida em que as
 
-(1.100)
+contribuições devidas não estiverem totalmente disponíveis. O pagamento das contribuições de $ 200 aumentará o superávit conforme o Pronunciamento Técnico CPC 33 de $ 100 para $ 300. De acordo com as regras do plano, esse valor será totalmente restituível à entidade sem nenhum custo associado. Portanto, nenhum passivo é reconhecido para a obrigação de pagar as contribuições, e o ativo de benefício líquido é $ 100. Exemplo 2 – Efeito de requisito de custeio (funding) mínimo quando houver déficit conforme o Pronunciamento Técnico CPC 33 e as contribuições de custeio (funding) mínimo pagáveis não estiverem totalmente disponíveis EI3. Uma entidade tem um nível de custeio (funding) com base no requisito de custeio (funding)
 
-Superávit
+mínimo (que é mensurado de forma diferente daquele exigido no Pronunciamento Técnico CPC 33) de 77% no Plano B. De acordo com os requisitos de custeio (funding) mínimo, a entidade deve aumentar o nível de custeio (funding) para 100% imediatamente. Como resultado, a entidade tem uma obrigação estatutária no final do período das demonstrações contábeis de pagar contribuições adicionais de $ 300 ao Plano B. As regras do plano permitem a restituição máxima de 60% do superávit, conforme o Pronunciamento Técnico CPC 33, para a entidade, e a entidade não está autorizada a reduzir suas contribuições abaixo de um nível especificado que possa ser equivalente ao custo de serviço, conforme o Pronunciamento Técnico CPC 33. As avaliações no final de ano do Plano B estão definidas abaixo.
 
-100
+| Valor justo dos ativos | 1.000 |
+| --- | --- |
+| Valor presente da obrigação de benefício definido de acordo com o Pronunciamento Técnico CPC 33 | (1.100) |
+| Déficit | (100) |
 
-Aplicação de requisitos EI2. O item 24 da ICPC 20 exige que a entidade reconheça um passivo na medida em que as contribuições devidas não estiverem totalmente disponíveis. O pagamento das contribuições de $ 200 aumentará o superávit conforme o Pronunciamento Técnico CPC 33 de $ 100 para $ 300. De acordo com as regras do plano, esse valor será totalmente restituível à entidade sem nenhum custo associado. Portanto, nenhum passivo é reconhecido para a obrigação de pagar as contribuições, e o ativo de benefício líquido é $ 100. Exemplo 2 – Efeito de requisito de custeio (funding) mínimo quando houver déficit conforme o Pronunciamento Técnico CPC 33 e as contribuições de custeio (funding) mínimo pagáveis não estiverem totalmente disponíveis EI3. Uma entidade tem um nível de custeio (funding) com base no requisito de custeio (funding) mínimo (que é mensurado de forma diferente daquele exigido no Pronunciamento Técnico CPC 33) de 77% no Plano B. De acordo com os requisitos de custeio (funding) mínimo, a entidade deve aumentar o nível de custeio (funding) para 100% imediatamente. Como resultado, a entidade tem uma obrigação estatutária no final do período das demonstrações contábeis de pagar contribuições adicionais de $ 300 ao Plano B. As regras do plano permitem a restituição máxima de 60% do superávit, conforme o Pronunciamento Técnico CPC 33, para a entidade, e a entidade não está autorizada a reduzir suas contribuições abaixo de um nível especificado que possa ser equivalente ao custo de serviço, conforme o Pronunciamento Técnico CPC 33. As avaliações no final de ano do Plano B estão definidas abaixo. Valor justo dos ativos
+Aplicação de requisitos EI4. O pagamento de $ 300 mudaria o déficit conforme o Pronunciamento Técnico CPC 33 de $ 100
 
-1.000
+para um superávit de $ 200. Desse valor de $ 200, 60% ($ 120) é restituível. EI5. Portanto, das contribuições de $ 300, $ 100 elimina o déficit conforme o Pronunciamento
 
-Valor presente da obrigação de benefício definido de acordo com o Pronunciamento Técnico CPC 33
+Técnico CPC 33 e $ 120 (60% de $ 200) está disponível como benefício econômico. Os $ 80 restantes (40% de $ 200) das contribuições pagas não estão disponíveis para a entidade.
 
-(1.100)
+ICPC_20
 
-Déficit
+270814 6
 
-(100)
+EI6. O item 24 desta Interpretação requer que a entidade reconheça um passivo na medida em que
 
-Aplicação de requisitos EI4. O pagamento de $ 300 mudaria o déficit conforme o Pronunciamento Técnico CPC 33 de $ 100 para um superávit de $ 200. Desse valor de $ 200, 60% ($ 120) é restituível. EI5. Portanto, das contribuições de $ 300, $ 100 elimina o déficit conforme o Pronunciamento Técnico CPC 33 e $ 120 (60% de $ 200) está disponível como benefício econômico. Os $ 80 restantes (40% de $ 200) das contribuições pagas não estão disponíveis para a entidade.
+as contribuições adicionais pagáveis não estiverem disponíveis a ela. EI7. Portanto, o passivo de benefício definido líquido é de $ 180, compreendendo o déficit de $ 100
 
-ICPC_20 2708146
+mais o passivo adicional de $ 80 resultante dos requisitos do item 24 desta Interpretação. Nenhum outro passivo é reconhecido em relação à obrigação estatutária de pagar contribuições de $ 300. Resumo
 
-EI6. O item 24 desta Interpretação requer que a entidade reconheça um passivo na medida em que as contribuições adicionais pagáveis não estiverem disponíveis a ela. EI7. Portanto, o passivo de benefício definido líquido é de $ 180, compreendendo o déficit de $ 100 mais o passivo adicional de $ 80 resultante dos requisitos do item 24 desta Interpretação. Nenhum outro passivo é reconhecido em relação à obrigação estatutária de pagar contribuições de $ 300. Resumo Valor justo de ativos
+| Valor justo de ativos | 1.000 |
+| --- | --- |
+| Valor presente da obrigação de benefício definido de acordo com o Pronunciamento Técnico CPC 33 | (1.100) |
+| Déficit | (100) |
+| Efeito do teto do ativo | (80) |
+| Passivo de benefício definido líquido | (180) |
 
-1.000
+EI8. Quando as contribuições de $ 300 forem pagas, o ativo líquido reconhecido na demonstração
 
-Valor presente da obrigação de benefício definido de acordo com o Pronunciamento Técnico CPC 33
+da posição financeira será $ 120. Exemplo 3 – Efeito de requisito de custeio (funding) mínimo quando as contribuições pagáveis não estiverem totalmente disponíveis e o efeito sobre o benefício econômico disponível como redução nas contribuições futuras EI9. Uma entidade tem um nível de custeio (funding) com base no requisito de custeio (funding)
 
-(1.100)
+mínimo (que é mensurado de forma diferente daquele exigido no Pronunciamento Técnico CPC 33) de 95% no Plano C. Os requisitos de custeio (funding) mínimo exigem que a entidade pague contribuições para aumentar o nível de custeio (funding) para 100% ao longo dos próximos três anos. As contribuições são exigidas para sanar o déficit com base no requisito de custeio (funding) mínimo (defasagem) e para cobrir serviço futuro. EI10. O Plano C também tem um superávit, conforme o Pronunciamento Técnico CPC 33 no final do
 
-Déficit
+período das demonstrações contábeis de $ 50, que não pode ser restituído para a entidade sob nenhuma circunstância. EI11. Os valores nominais de contribuições exigidas para atender aos requisitos de custeio (funding)
 
-(100)
+mínimo em relação à defasagem e ao serviço futuro para os próximos três anos estão definidos abaixo.
 
-Efeito do teto do ativo
+| Ano | Contribuições totais para requisito de custeio (funding) mínimo | Contribuições necessárias para sanar a defasagem | Contribuições necessárias para cobrir o serviço futuro |
+| --- | --- | --- | --- |
+| 1 | 135 | 120 | 15 |
 
-(80)
+ICPC_20
 
-Passivo de benefício definido líquido
+270814 7
 
-(180)
+| 2 | 125 | 112 | 13 |
+| --- | --- | --- | --- |
+| 3 | 115 | 104 | 11 |
 
-EI8. Quando as contribuições de $ 300 forem pagas, o ativo líquido reconhecido na demonstração da posição financeira será $ 120. Exemplo 3 – Efeito de requisito de custeio (funding) mínimo quando as contribuições pagáveis não estiverem totalmente disponíveis e o efeito sobre o benefício econômico disponível como redução nas contribuições futuras EI9. Uma entidade tem um nível de custeio (funding) com base no requisito de custeio (funding) mínimo (que é mensurado de forma diferente daquele exigido no Pronunciamento Técnico CPC 33) de 95% no Plano C. Os requisitos de custeio (funding) mínimo exigem que a entidade pague contribuições para aumentar o nível de custeio (funding) para 100% ao longo dos próximos três anos. As contribuições são exigidas para sanar o déficit com base no requisito de custeio (funding) mínimo (defasagem) e para cobrir serviço futuro. EI10. O Plano C também tem um superávit, conforme o Pronunciamento Técnico CPC 33 no final do período das demonstrações contábeis de $ 50, que não pode ser restituído para a entidade sob nenhuma circunstância. EI11. Os valores nominais de contribuições exigidas para atender aos requisitos de custeio (funding) mínimo em relação à defasagem e ao serviço futuro para os próximos três anos estão definidos abaixo. Ano
+Aplicação de requisitos
 
-Contribuições totais Contribuições para requisito de necessárias para custeio (funding) sanar a defasagem mínimo 135
+EI12. A obrigação presente da entidade em relação aos serviços já recebidos inclui as contribuições
 
-120 ICPC_20 2708147
+necessárias para sanar a defasagem, mas não inclui as contribuições mínimas necessárias para cobrir serviço futuro. EI13. O valor presente da obrigação da entidade, assumindo a taxa de desconto de 6% ao ano, é
 
-Contribuições necessárias para cobrir o serviço futuro 15
+aproximadamente $ 300, calculado como segue: [$ 120/(1.06) + $ 112 /(1.06)2 + $ 104/(1.06)3].
 
-125
+EI14. Quando essas contribuições forem pagas para o plano, o superávit, conforme o Pronunciamento
 
-112
+Técnico CPC 33 (ou seja, o valor justo dos ativos menos o valor presente da obrigação de benefício definido), aumentaria de $ 50 para $ 350 ($ 300 + $ 50), com os demais elementos permanecendo inalterados. EI15. Entretanto, o superávit não é restituível, embora um ativo possa estar disponível como redução
 
-13
+nas contribuições futuras. EI16. De acordo com o item 20 da ICPC 20, o benefício econômico disponível como uma redução
 
-115
+nas contribuições futuras é a soma de:
 
-104
+(a) qualquer valor que reduza as contribuições de requisito de custeio (funding) mínimo futuro
 
-11
+para serviço futuro porque a entidade efetuou um pré-pagamento (ou seja, pagou o valor antes de ser obrigado a fazê-lo); e
 
-Aplicação de requisitos EI12. A obrigação presente da entidade em relação aos serviços já recebidos inclui as contribuições necessárias para sanar a defasagem, mas não inclui as contribuições mínimas necessárias para cobrir serviço futuro. EI13. O valor presente da obrigação da entidade, assumindo a taxa de desconto de 6% ao ano, é aproximadamente $ 300, calculado como segue: [$ 120/(1.06) + $ 112 /(1.06)2 + $ 104/(1.06)3]. EI14. Quando essas contribuições forem pagas para o plano, o superávit, conforme o Pronunciamento Técnico CPC 33 (ou seja, o valor justo dos ativos menos o valor presente da obrigação de benefício definido), aumentaria de $ 50 para $ 350 ($ 300 + $ 50), com os demais elementos permanecendo inalterados. EI15. Entretanto, o superávit não é restituível, embora um ativo possa estar disponível como redução nas contribuições futuras. EI16. De acordo com o item 20 da ICPC 20, o benefício econômico disponível como uma redução nas contribuições futuras é a soma de: (a) qualquer valor que reduza as contribuições de requisito de custeio (funding) mínimo futuro para serviço futuro porque a entidade efetuou um pré-pagamento (ou seja, pagou o valor antes de ser obrigado a fazê-lo); e (b) o custo do serviço futuro estimado em cada período de acordo com os itens 16 e 17, menos as contribuições de requisito de custeio (funding) mínimo estimado que seriam exigidas para serviço futuro nesses períodos se não houvesse pré-pagamento, conforme descrito na alínea (a). EI17. Neste exemplo, não existe pré-pagamento conforme descrito no item 20(a). Os valores disponíveis como redução em contribuições futuras ao aplicar o item 20(b) estão definidos abaixo. Ano
+(b) o custo do serviço futuro estimado em cada período de acordo com os itens 16 e 17, menos
 
-Custo de serviço conforme Pronunciamento Técnico CPC 33
+as contribuições de requisito de custeio (funding) mínimo estimado que seriam exigidas para serviço futuro nesses períodos se não houvesse pré-pagamento, conforme descrito na alínea (a). EI17. Neste exemplo, não existe pré-pagamento conforme descrito no item 20(a). Os valores
 
-Contribuições mínimas necessárias para cobrir serviço futuro
+disponíveis como redução em contribuições futuras ao aplicar o item 20(b) estão definidos abaixo.
 
-Valor disponível como redução na contribuição
+| Ano | Custo de serviço conforme Pronunciamento Técnico CPC 33 | Contribuições mínimas necessárias para cobrir serviço futuro | Valor disponível como redução na contribuição |
+| --- | --- | --- | --- |
+| 1 | 13 | 15 | (2) |
 
-13
+ICPC_20
 
-15
+270814 8
 
-(2)
+| 2 | 13 | 13 | 0 |
+| --- | --- | --- | --- |
+| 3 | 13 | 11 | 2 |
+| 4+ | 13 | 9 | 4 |
 
-ICPC_20 2708148
+EI18. Assumindo a taxa de desconto de 6%, o benefício econômico disponível como redução nas
 
-13
+contribuições futuras é, portanto, equivalente a:
 
-13
+(2)/(1.06) + 0/(1.06)2 + 2/(1.06)3 + 4/(1.06)4 + … + 4/(1.06)50 + ... = $ 56. Assim, de acordo com o item 64 do Pronunciamento Técnico CPC 33, o valor presente do benefício econômico disponível das reduções de contribuição futura está limitado a $ 56.
 
-13
+EI19. O item 24 da ICPC 20 requer que a entidade reconheça um passivo na medida em que as
 
-11
+contribuições adicionais devidas não estejam totalmente disponíveis. Portanto, o efeito do teto de ativo é de $ 294 ($ 50 + $ 300 - $ 56). EI20. A entidade deve reconhecer o passivo de benefício definido líquido de $ 244 no balanço
 
-4+
+patrimonial. Nenhum outro passivo é reconhecido em relação à obrigação de fazer contribuições para cobrir a deficiência de custeio (funding) mínimo. Resumo
 
-13
+| Superávit | 50 |
+| --- | --- |
+| Ativo de benefício definido líquido (antes de considerar o requisito de custeio (funding) mínimo) | 50 |
+| Efeito do teto de ativo | (294) |
+| Passivo de benefício definido líquido | (244) |
 
-EI18. Assumindo a taxa de desconto de 6%, o benefício econômico disponível como redução nas contribuições futuras é, portanto, equivalente a: (2)/(1.06) + 0/(1.06)2 + 2/(1.06)3 + 4/(1.06)4 + … + 4/(1.06)50 + ... = $ 56. Assim, de acordo com o item 64 do Pronunciamento Técnico CPC 33, o valor presente do benefício econômico disponível das reduções de contribuição futura está limitado a $ 56. EI19. O item 24 da ICPC 20 requer que a entidade reconheça um passivo na medida em que as contribuições adicionais devidas não estejam totalmente disponíveis. Portanto, o efeito do teto de ativo é de $ 294 ($ 50 + $ 300 - $ 56). EI20. A entidade deve reconhecer o passivo de benefício definido líquido de $ 244 no balanço patrimonial. Nenhum outro passivo é reconhecido em relação à obrigação de fazer contribuições para cobrir a deficiência de custeio (funding) mínimo. Resumo Superávit
+EI21. Quando as contribuições de $ 300 forem pagas para o plano, o ativo líquido reconhecido no
 
-50
+balanço será de $ 56 ($ 300 - $ 244). Exemplo 4 – Efeito de pré-pagamento quando um requisito de custeio (funding) mínimo excede a cobrança de serviço futuro esperado EI22. Uma entidade é obrigada a custear o Plano D de modo que não ocorra déficit com base no
 
-Ativo de benefício definido líquido (antes de considerar o requisito de custeio (funding) mínimo)
+custeio (funding) mínimo. A entidade é obrigada a pagar contribuições de requisito de custeio (funding) mínimo para cobrir o custo do serviço em cada período determinado com base no custeio (funding) mínimo. EI23. O Plano D tem um superávit, conforme o Pronunciamento Técnico CPC 33, de $ 35 no início
 
-50
+de 20X1. Este exemplo presume que a taxa de desconto e o retorno esperado sobre os ativos são de 0%, e que o plano não pode restituir o superávit à entidade em nenhuma circunstância, mas pode utilizar o superávit para reduções de contribuições futuras.
 
-Efeito do teto de ativo
+ICPC_20
 
-(294)
+270814 9
 
-Passivo de benefício definido líquido
+EI24. As contribuições mínimas exigidas para cobrir serviço futuro são de $ 15 para cada um dos
 
-(244)
+próximos cinco anos. O custo do serviço esperado, conforme o Pronunciamento Técnico CPC 33, é de $ 10 em cada ano. EI25. A entidade efetua o pré-pagamento de $ 30 no início de 20X1 referente aos anos 20X1 e 20X2,
 
-EI21. Quando as contribuições de $ 300 forem pagas para o plano, o ativo líquido reconhecido no balanço será de $ 56 ($ 300 - $ 244). Exemplo 4 – Efeito de pré-pagamento quando um requisito de custeio (funding) mínimo excede a cobrança de serviço futuro esperado EI22. Uma entidade é obrigada a custear o Plano D de modo que não ocorra déficit com base no custeio (funding) mínimo. A entidade é obrigada a pagar contribuições de requisito de custeio (funding) mínimo para cobrir o custo do serviço em cada período determinado com base no custeio (funding) mínimo. EI23. O Plano D tem um superávit, conforme o Pronunciamento Técnico CPC 33, de $ 35 no início de 20X1. Este exemplo presume que a taxa de desconto e o retorno esperado sobre os ativos são de 0%, e que o plano não pode restituir o superávit à entidade em nenhuma circunstância, mas pode utilizar o superávit para reduções de contribuições futuras.
+aumentando seu superávit no início de 20X1 para $ 65. Esse pré-pagamento reduz as contribuições futuras que ela espera fazer nos próximos dois anos, conforme abaixo:
 
-ICPC_20 2708149
+| Ano | Custo de serviço conforme o Pronunciamento Técnico CPC 33 | Contribuição de requisito de custeio (funding) mínimo antes do pré-pagamento | Contribuição de requisito de custeio (funding) mínimo após o pré-pagamento |
+| --- | --- | --- | --- |
+| 20X1 | 10 | 15 | 0 |
+| 20X2 | 10 | 15 | 0 |
+| 20X3 | 10 | 15 | 15 |
+| 20X4 | 10 | 15 | 15 |
+| 20X5 | 10 | 15 | 15 |
+| Total | 50 | 75 | 45 |
 
-EI24. As contribuições mínimas exigidas para cobrir serviço futuro são de $ 15 para cada um dos próximos cinco anos. O custo do serviço esperado, conforme o Pronunciamento Técnico CPC 33, é de $ 10 em cada ano. EI25. A entidade efetua o pré-pagamento de $ 30 no início de 20X1 referente aos anos 20X1 e 20X2, aumentando seu superávit no início de 20X1 para $ 65. Esse pré-pagamento reduz as contribuições futuras que ela espera fazer nos próximos dois anos, conforme abaixo: Ano
+Aplicação de requisitos
 
-Custo de serviço conforme o Pronunciamento Técnico CPC 33
+EI26. De acordo com os itens 20 e 22 da ICPC 20, no início de 20X1, o benefício econômico
 
-Contribuição de requisito de custeio (funding) mínimo antes do pré-pagamento
+disponível como uma redução nas contribuições futuras é a soma de: (a) $ 30, sendo o pré-pagamento das contribuições de requisito de custeio (funding) mínimo;
 
-Contribuição de requisito de custeio (funding) mínimo após o pré-pagamento
+e (b) $ zero. As contribuições de requisito de custeio (funding) mínimo estimado exigidas para
 
-20X1
+serviço futuro seriam de $ 75 se não houvesse pré-pagamento. Essas contribuições excedem o custo do serviço futuro estimado ($ 50); portanto, a entidade não pode utilizar qualquer parte do superávit de $ 35 observado no item EI23 (ver item 22). EI27. Supondo a taxa de desconto de 0%, o valor presente do benefício econômico disponível como
 
-10
+redução nas contribuições futuras é igual a $ 30. Assim, de acordo com o item 64 do Pronunciamento Técnico CPC 33, a entidade reconhece o ativo de benefício definido líquido de $ 30 (porque esse valor é inferior ao superávit, conforme o Pronunciamento Técnico CPC 33, de $ 65).
 
-15
+ICPC_20
 
-20X2
-
-10
-
-15
-
-20X3
-
-10
-
-15
-
-15
-
-20X4
-
-10
-
-15
-
-15
-
-20X5
-
-10
-
-15
-
-15
-
-Total
-
-50
-
-75
-
-45
-
-Aplicação de requisitos EI26. De acordo com os itens 20 e 22 da ICPC 20, no início de 20X1, o benefício econômico disponível como uma redução nas contribuições futuras é a soma de: (a) $ 30, sendo o pré-pagamento das contribuições de requisito de custeio (funding) mínimo; e (b) $ zero. As contribuições de requisito de custeio (funding) mínimo estimado exigidas para serviço futuro seriam de $ 75 se não houvesse pré-pagamento. Essas contribuições excedem o custo do serviço futuro estimado ($ 50); portanto, a entidade não pode utilizar qualquer parte do superávit de $ 35 observado no item EI23 (ver item 22). EI27. Supondo a taxa de desconto de 0%, o valor presente do benefício econômico disponível como redução nas contribuições futuras é igual a $ 30. Assim, de acordo com o item 64 do Pronunciamento Técnico CPC 33, a entidade reconhece o ativo de benefício definido líquido de $ 30 (porque esse valor é inferior ao superávit, conforme o Pronunciamento Técnico CPC 33, de $ 65).
-
-ICPC_20 27081410
+270814 10

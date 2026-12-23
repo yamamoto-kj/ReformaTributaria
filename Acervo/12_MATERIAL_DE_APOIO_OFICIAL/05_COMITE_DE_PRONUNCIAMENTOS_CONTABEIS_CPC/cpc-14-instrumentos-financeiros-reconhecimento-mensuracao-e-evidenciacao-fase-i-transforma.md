@@ -448,133 +448,59 @@ Em adição às contabilizações aqui apresentadas, as companhias devem, quando
 
 CPC 14
 
-Se o valor do cobre cai, o estoque de cobre da companhia diminui em valor. No entanto, ela fará um lucro compensatório na posição vendida no mercado futuro de cobre. À primeira vista, parece que esse hedge será o mais eficiente baseando-se nas características dos derivativos e dos objetos do hedge (estoque). Contudo, por ser o cobre volumoso e caro o seu transporte, o preço à vista para entrega na região da empresa ABC, distante das minas, pode ser substancialmente diferente do preço negociado no mercado futuro. Por causa disso, a análise das características do derivativo e do objeto do hedge falha em prover adequada evidência da eficácia esperada do hedge. Isto é, não é possível afirmar de antemão que o hedge será eficiente. A análise estatística, entretanto, indica que, durante o ano anterior, os preços de cobre na Bolsa (Comex) e as mudanças nos preços do cobre na região da empresa ABC têm sido altamente correlacionados. Baseando-se nessa evidência, a companhia ABC espera que o hedge seja altamente eficaz. Comportamento subseqüente dos preços Os preços à vista e os preços futuros mudaram subseqüentemente como segue: Preço à vista do cobre na região da empresa ABC (por quilo)
+Se o valor do cobre cai, o estoque de cobre da companhia diminui em valor. No entanto, ela fará um lucro compensatório na posição vendida no mercado futuro de cobre. À primeira vista, parece que esse hedge será o mais eficiente baseando-se nas características dos derivativos e dos objetos do hedge (estoque). Contudo, por ser o cobre volumoso e caro o seu transporte, o preço à vista para entrega na região da empresa ABC, distante das minas, pode ser substancialmente diferente do preço negociado no mercado futuro. Por causa disso, a análise das características do derivativo e do objeto do hedge falha em prover adequada evidência da eficácia esperada do hedge. Isto é, não é possível afirmar de antemão que o hedge será eficiente. A análise estatística, entretanto, indica que, durante o ano anterior, os preços de cobre na Bolsa (Comex) e as mudanças nos preços do cobre na região da empresa ABC têm sido altamente correlacionados. Baseando-se nessa evidência, a companhia ABC espera que o hedge seja altamente eficaz.
 
-Preço do cobre na Bolsa (Comex)
+Comportamento subseqüente dos preços
 
-Preço futuro do cobre para entrega em fevereiro
+Os preços à vista e os preços futuros mudaram subseqüentemente como segue:
 
-1º/12/20X0
+|  | Preço à vista do cobre na região da empresa ABC (por quilo) | Preço do cobre na Bolsa (Comex) | Preço futuro do cobre para entrega em fevereiro |
+| --- | --- | --- | --- |
+| 1º/12/20X0 | $ 0,800 | $ 0,790 | $ 0,795 |
+| 31/12/20X0 | $ 0,840 | $ 0,832 | $ 0,836 |
+| 19/02/20X1 | $ 0,860 | $ 0,855 | $ 0,853 |
 
-$ 0,800
+Note-se que a mudança no preço à vista do cobre na região da empresa ABC difere da mudança do preço do cobre à vista na Bolsa. Mudanças relacionadas aos custos de transporte, demanda, assim como abastecimento regional, podem causar esse tipo de efeito.
 
-$ 0,790
+Real efetividade do hedge
 
-$ 0,795
+A companhia documentou a expectativa de efetividade do hedge analisando a correlação entre os preços à vista da região da empresa e do preço da bolsa. Assim, a real efetividade do hedge deveria ser medida com base nas mudanças do preço spot do cobre:
 
-31/12/20X0
-
-$ 0,840
-
-$ 0,832
-
-$ 0,836
-
-19/02/20X1
-
-$ 0,860
-
-$ 0,855
-
-$ 0,853
-
-Note-se que a mudança no preço à vista do cobre na região da empresa ABC difere da mudança do preço do cobre à vista na Bolsa. Mudanças relacionadas aos custos de transporte, demanda, assim como abastecimento regional, podem causar esse tipo de efeito. Real efetividade do hedge A companhia documentou a expectativa de efetividade do hedge analisando a correlação entre os preços à vista da região da empresa e do preço da bolsa. Assim, a real efetividade do hedge deveria ser medida com base nas mudanças do preço spot do cobre:
+CPC 14
 
 30
 
-CPC 14
+|  | Mudança cumulativa no valor do estoque baseado no preço à vista da região da companhia ABC | Mudança cumulativa na posição futura devido a mudança no preço da bolsa | Índice de eficiência do hedge |
+| --- | --- | --- | --- |
+| 31/12/20X0 | ($ 0,840 - $ 0,800) por kg X 225.000 kg = $ 9.000,00 de ganho | ($ 0,790 - $ 0,832) por kg X 225.000 kg = $ 9.450,00 perda | $ 9.450,00/ $ 9.000,00 = 1.050 |
+| 19/02/20X1 | ($ 0,860 - $ 0,800) por kg X 225.000 kg = $ 13.500,00 de ganho | ($ 0,790 - $ 0,855) por kg X 225.000 kg = $ 14.625,00 perda | $ 14.625,00/ $ 13.500,00 = 1.083 |
 
-Mudança cumulativa no valor do estoque baseado no preço à vista da região da companhia ABC
+Dado que o índice de eficiência do hedge está na faixa entre 0,80 e 1,25, considera-se altamente efetivo o hedge durante o período em questão. Note-se que o hedge não foi perfeitamente efetivo, o que seria o caso se o delta ratio fosse igual a 1,00.
 
-Mudança cumulativa na posição futura devido a mudança no preço da bolsa
+Contabilização
 
-Índice de eficiência do hedge
+Desde que todas as condições para a contabilização do hedge foram reconhecidas, a empresa ABC conta com os contratos futuros como hedge do valor justo do cobre no estoque. O valor de custo do estoque é ajustado pela quantidade efetiva de hedge, e mudanças na posição futura não atribuível à efetividade do hedge são reconhecidas no resultado. Pelo fato de a bolsa requerer ajustes diários nas posições futuras, as mudanças no valor são realizadas mediante pagamentos em dinheiro de ou para a bolsa, e a posição futura aberta sempre tem o valor justo igual a zero. As entradas necessárias no diário, em suas devidas datas, seguem abaixo:
 
-31/12/20X0
-
-($ 0,840 - $ 0,800) por kg X 225.000 kg = $ 9.000,00 de ganho
-
-($ 0,790 - $ 0,832) por kg X 225.000 kg = $ 9.450,00 perda
-
-$ 9.450,00/ $ 9.000,00 = 1.050
-
-19/02/20X1
-
-($ 0,860 - $ 0,800) por kg X 225.000 kg = $ 13.500,00 de ganho
-
-($ 0,790 - $ 0,855) por kg X 225.000 kg = $ 14.625,00 perda
-
-$ 14.625,00/ $ 13.500,00 = 1.083
-
-Dado que o índice de eficiência do hedge está na faixa entre 0,80 e 1,25, considera-se altamente efetivo o hedge durante o período em questão. Note-se que o hedge não foi perfeitamente efetivo, o que seria o caso se o delta ratio fosse igual a 1,00. Contabilização Desde que todas as condições para a contabilização do hedge foram reconhecidas, a empresa ABC conta com os contratos futuros como hedge do valor justo do cobre no estoque. O valor de custo do estoque é ajustado pela quantidade efetiva de hedge, e mudanças na posição futura não atribuível à efetividade do hedge são reconhecidas no resultado. Pelo fato de a bolsa requerer ajustes diários nas posições futuras, as mudanças no valor são realizadas mediante pagamentos em dinheiro de ou para a bolsa, e a posição futura aberta sempre tem o valor justo igual a zero. As entradas necessárias no diário, em suas devidas datas, seguem abaixo: Data
-
-Entrada
-
-Débito 5.400
-
-Conta de commodities Caixa 1/12/20X0
-
-5.400
-
-(referente ao depósito de margem inicial de $ 600,00 por contrato futuro de nove de fevereiro de 20X1) 9.225
-
-Conta de commodities
-
-9.225
-
-Caixa 31/12/20X0
-
-Crédito
-
-(referente aos pagamentos à Bolsa na forma de ajustes diários para cobrir perdas de 225.000 x ($ 0,795 – $ 0,836) = $ 1,025 por contrato) Resultado 9.225
-
-Conta de commodities 31
+| Data | Entrada | Débito | Crédito |
+| --- | --- | --- | --- |
+| 1/12/20X0 | Conta de commodities Caixa (referente ao depósito de margem inicial de $ 600,00 por contrato futuro de nove de fevereiro de 20X1) | 5.400 | 5.400 |
+| 31/12/20X0 | Conta de commodities Caixa (referente aos pagamentos à Bolsa na forma de ajustes diários para cobrir perdas de 225.000 x ($ 0,795 – $ 0,836) = $ 1,025 por contrato) Resultado Conta de commodities | 9.225 9.225 | 9.225 |
 
 CPC 14
 
-9.225
+31
 
-(referente às perdas realizadas na posição futura por meio dos ajustes diários) Estoque de Cobre Resultado
+|  | (referente às perdas realizadas na posição futura por meio dos ajustes diários) Estoque de Cobre Resultado (ajustar o valor de custo do estoque no montante devido à mudança do preço à vista de cobre na região da empresa ABC, de $ 0,80 para $ 0,84) | 9.000 | 9.225 9.000 |
+| --- | --- | --- | --- |
+| 19/02/20X2 | Conta de commodities Caixa (referente aos pagamentos adicionais ao Comex para cobrir perdas adicionais de 25.000 x ($0,853 – $0,836) = $ 425 por contrato) Resultado Conta de commodities (referente a perdas realizadas na posição futura por meio dos ajustes diários) Estoque de cobre Resultado (ajustar o valor do estoque referente às mudanças do preço spot de cobre na região da empresa ABC, de $ 0,84 para $ 0,86) Caixa Conta de commodities (referente ao retorno do depósito de margem) | 3.825 3.825 4.500 5.400 | 3.825 3.825 4.500 5.400 |
 
-9.000
+Comentários adicionais:
 
-(ajustar o valor de custo do estoque no montante devido à mudança do preço à vista de cobre na região da empresa ABC, de $ 0,80 para $ 0,84)
+1. A companhia precisa decidir e documentar com antecedência como irá avaliar e medir a efetividade esperada do hedge. Neste exemplo, a empresa utilizou mudanças nos preços à vista. Outra forma seria medir a efetividade do hedge como a mudança no preço do cobre para entrega em fevereiro. Sob essa forma, a porção efetiva do hedge seria baseada nas mudanças seguintes dos preços. Nas normas do FASB é possível usar o shortcut que é um método que permite que a empresa assuma, se algumas condições forem atendidas, que o hedge é eficaz, sendo o teste
 
-9.000
-
-3.825 Conta de commodities
-
-3.825
-
-Caixa (referente aos pagamentos adicionais ao Comex para cobrir perdas adicionais de 25.000 x ($0,853 – $0,836) = $ 425 por contrato) 3.825
-
-Resultado
-
-3.825
-
-Conta de commodities 19/02/20X2
-
-(referente a perdas realizadas na posição futura por meio dos ajustes diários) Estoque de cobre
-
-4.500
-
-Resultado
-
-4.500
-
-(ajustar o valor do estoque referente às mudanças do preço spot de cobre na região da empresa ABC, de $ 0,84 para $ 0,86) Caixa 5.400
-
-Conta de commodities (referente ao retorno do depósito de margem)
-
-5.400
-
-Comentários adicionais: 1.
-
-A companhia precisa decidir e documentar com antecedência como irá avaliar e medir a efetividade esperada do hedge. Neste exemplo, a empresa utilizou mudanças nos preços à vista. Outra forma seria medir a efetividade do hedge como a mudança no preço do cobre para entrega em fevereiro. Sob essa forma, a porção efetiva do hedge seria baseada nas mudanças seguintes dos preços. Nas normas do FASB é possível usar o shortcut que é um método que permite que a empresa assuma, se algumas condições forem atendidas, que o hedge é eficaz, sendo o teste
+CPC 14
 
 32
-
-CPC 14
 
 de eficácia desnecessário. Nas regras do IASB isso não é possível e o teste de eficácia prospectivo é sempre necessário. 2.
 
@@ -608,225 +534,90 @@ A empresa deste exemplo não está protegendo eventuais riscos de variação cam
 
 CPC 14
 
-especificações do contrato de petróleo bruto da New York Mercantile Exchange. Por causa da quantidade e datas de entrega das posições futuras, ele espera que os contratos futuros forneçam grande efetividade na cobertura ( hedge) dos fluxos de caixa na venda do petróleo. Note-se que, se o petróleo que o produtor extrair não corresponder às especificidades da New York Mercantile Exchange, o produtor deve avaliar a expectativa de efetividade comparando as últimas movimentações nos preços pelo tipo de petróleo e pelo contrato específico de petróleo. Comportamento subseqüente do preço Preços futuros e à vista nas datas definidas são: 10/12
+especificações do contrato de petróleo bruto da New York Mercantile Exchange. Por causa da quantidade e datas de entrega das posições futuras, ele espera que os contratos futuros forneçam grande efetividade na cobertura ( hedge) dos fluxos de caixa na venda do petróleo. Note-se que, se o petróleo que o produtor extrair não corresponder às especificidades da New York Mercantile Exchange, o produtor deve avaliar a expectativa de efetividade comparando as últimas movimentações nos preços pelo tipo de petróleo e pelo contrato específico de petróleo.
 
-31/12
+Comportamento subseqüente do preço
 
-31/01
+Preços futuros e à vista nas datas definidas são:
 
-28/02
+|  | 10/12 | 31/12 | 31/01 | 28/02 | 31/03 |
+| --- | --- | --- | --- | --- | --- |
+| Preço à vista | $ 25,00 | $ 24,00 | $ 23,00 | $ 22,00 | $ 20,00 |
+| Futuro Janeiro | $ 24,90 | $ 23,95 | $ 23,00 | - | - |
+| Futuro Fevereiro | $ 24,70 | $ 23,80 | $ 22,95 | $ 22,00 | - |
+| Futuro Março | $ 24,50 | $ 23,60 | $ 22,75 | $ 21,95 | $ 20,00 |
 
-31/03
+Efetividade real do hedge
 
-Preço à vista
+Como o produtor temia, o preço à vista do petróleo caiu durante o período, assim como os preços em cada contrato futuro. Assim, o produtor está sofrendo uma perda econômica devido à queda no preço do petróleo, e isso é compensado pelos ganhos na posição vendida no mercado futuro. Em 31 de dezembro, as posições futuras tinham gerado os seguintes ganhos:
 
-$ 25,00
+| 31/01 – futuros | ($ 24,90 - $ 23,95) x 33.000 barris = $ 31.350,00 |
+| --- | --- |
+| 28/02 – futuros | ($ 24,90 - $ 23,80) x 33.000 barris = $ 29.700,00 |
+| 31/03 – futuros | ($ 24,50 - $ 23,60) x 34.000 barris = $ 30.600,00 |
+| Total | $ 91.650,00 |
 
-$ 24,00
-
-$ 23,00
-
-$ 22,00
-
-$ 20,00
-
-Futuro Janeiro
-
-$ 24,90
-
-$ 23,95
-
-$ 23,00
-
-Futuro Fevereiro
-
-$ 24,70
-
-$ 23,80
-
-$ 22,95
-
-$ 22,00
-
-Futuro Março
-
-$ 24,50
-
-$ 23,60
-
-$ 22,75
-
-$ 21,95
-
-$ 20,00
-
-Efetividade real do hedge Como o produtor temia, o preço à vista do petróleo caiu durante o período, assim como os preços em cada contrato futuro. Assim, o produtor está sofrendo uma perda econômica devido à queda no preço do petróleo, e isso é compensado pelos ganhos na posição vendida no mercado futuro. Em 31 de dezembro, as posições futuras tinham gerado os seguintes ganhos: 31/01 – futuros
-
-($ 24,90 - $ 23,95) x 33.000 barris = $ 31.350,00
-
-28/02 – futuros
-
-($ 24,90 - $ 23,80) x 33.000 barris = $ 29.700,00
-
-31/03 – futuros
-
-($ 24,50 - $ 23,60) x 34.000 barris = $ 30.600,00
-
-Total
-
-$ 91.650,00
+CPC 14
 
 35
 
-CPC 14
+Por volta de 31 de janeiro, ganhos adicionais de $ 88.300,00 ($ 179.950,00 – a quantia de 31 de dezembro de $ 91.650,00) na posição vendida no mercado futuro foram realizados:
 
-Por volta de 31 de janeiro, ganhos adicionais de $ 88.300,00 ($ 179.950,00 – a quantia de 31 de dezembro de $ 91.650,00) na posição vendida no mercado futuro foram realizados: 31/01 – futuros
-
-($ 24,90 - $ 23,00) x 33.000 barris = $ 62.700,00
-
-28/02 – futuros
-
-($ 24,70 - $ 22,95) x 33.000 barris = $ 57.750,00
-
-31/03 – futuros
-
-($ 24,50 - $ 22,75) x 34.000 barris = $ 59.500,00
-
-Total
-
-$ 179.950,00
+| 31/01 – futuros | ($ 24,90 - $ 23,00) x 33.000 barris = $ 62.700,00 |
+| --- | --- |
+| 28/02 – futuros | ($ 24,70 - $ 22,95) x 33.000 barris = $ 57.750,00 |
+| 31/03 – futuros | ($ 24,50 - $ 22,75) x 34.000 barris = $ 59.500,00 |
+| Total | $ 179.950,00 |
 
 A real efetividade do hedge é apreciada por meio da comparação da mudança cumulativa nas receitas esperadas com os ganhos ou perdas acumulados nas posições futuras em cada data. A comparação entre a mudança na expectativa das receitas (relacionada ao preço spot original de $ 25,00 o barril) e os resultados de ganhos e perdas segue abaixo:
 
-Mudança na expectativa da receita de vendas acumulada
-
-Total
-
-Lucro acumulado nos contratos futuros
-
-Índice de eficácia do hedge
-
-($ 24 – $ 25) X 34.000 barris = - $ 34.000,00
-
-$ 100.000,00
-
-$ 91.650,00
-
-0,9165
-
-($ 23 - $ 25) X 34.000 barris = - $ 68.000,00
-
-$ 200.000,00
-
-$ 179.950,00
-
-0,8997
-
-Data
-
-Petróleo de janeiro
-
-Petróleo de fevereiro
-
-Petróleo de março
-
-31/12
-
-($ 24 - $ 25) X 33.000 barris = - $ 33.000,00
-
-($ 24 - $ 25) X 33.000 barris = - $ 33.000,00
-
-31/01
-
-($ 23 - $ 25) X 33.000 barris = - $ 66.000,00
-
-($ 23 - $ 25) X 33.000 barris = - $ 66.000,00
+| Mudança na expectativa da receita de vendas acumulada |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Data | Petróleo de janeiro | Petróleo de fevereiro | Petróleo de março | Total | Lucro acumulado nos contratos futuros | Índice de eficácia do hedge |
+| 31/12 | ($ 24 - $ 25) X 33.000 barris = - $ 33.000,00 | ($ 24 - $ 25) X 33.000 barris = - $ 33.000,00 | ($ 24 – $ 25) X 34.000 barris = - $ 34.000,00 | $ 100.000,00 | $ 91.650,00 | 0,9165 |
+| 31/01 | ($ 23 - $ 25) X 33.000 barris = - $ 66.000,00 | ($ 23 - $ 25) X 33.000 barris = - $ 66.000,00 | ($ 23 - $ 25) X 34.000 barris = - $ 68.000,00 | $ 200.000,00 | $ 179.950,00 | 0,8997 |
 
 Desde que o índice de eficácia do hedge esteja entre 0,80 e 1,25 em ambas as datas, o hedge é considerado de alta efetividade.
 
-Contabilização 36
+Contabilização
 
 CPC 14
+
+36
 
 O ganho com hedge não pode ser reconhecido na conta de resultados até o momento em que o item protegido (a venda de petróleo) afete a demonstração de resultados de fato. Até isso ocorrer, o ganho fica como um componente do AAP (Ajuste de avaliação patrimonial – essa conta introduzida na contabilidade brasileira pela Lei n.º 11.638/07 apresenta as mesmas características da conta Other Comprehensive Income do US-GAAP e do IFRS). Essa quantia é limitada ao menor entre o ganho dos futuros e à mudança esperada nos fluxos de caixa; dado que o ganho com futuros é menor, o total do ganho ou perda com futuros entra no AAP. Em 31 de janeiro, o produtor fecha a posição futura de janeiro comprando 33 contratos de 1.000 barris a $ 23,00 cada, consolidando os ganhos de $ 62.700,00 na posição futura de janeiro. Os 33.000 barris de petróleo produzidos em janeiro são vendidos pelo preço spot de $ 23,00/barril, e os ganhos referentes ao hedge desta venda são reconhecidos no resultado.
 
-Data 10/12/20X0
-
-Entrada
-
-Débito
-
-Crédito
-
-75.000
-
-Conta de commodities
-
-75.000
-
-Caixa (referente ao depósito de margem inicial de $ 750,00 por contrato em 100 contratos futuros de petróleo bruto) 31/12/20X0
-
-91.650
-
-Conta de commodities
-
-91.650
-
-AAP (referente aos ganhos com posições futuras como componente do AVP) 31/01/20X1
-
-88.300
-
-Conta de commodities
-
-88.300
-
-AAP (referente aos ganhos adicionais com posições futuras como componente do AVP) Contas a receber
-
-759.000
-
-Vendas
-
-759.000
-
-(referente à venda de 33.000 barris de petróleo a $ 23,00/barril) AAP 62.700
-
-Vendas
-
-62.700
-
-(reconhecer ganhos na posição futura de janeiro) Caixa 87.450
-
-Conta de commodities (referente à retirada do ganho de $ 62.700,00 + 37
-
-87.450 CPC 14
-
-depósito de margem inicial de $ 24.750,00 da conta de commodities após fechar os 33 contratos de janeiro)
-
-Comentários adicionais: 1.
-
-A contabilização das mudanças no preço do petróleo em 28 de fevereiro e 31 de março é similar à contabilização de 31 de janeiro.
-
-2.
-
-Note-se que o efeito no resultado em janeiro é $ 821.700,00 ($ 759.000,00 + $ 62.700,00). Compare esse efeito ao do dos $ 825.000,00 que seriam alcançados se a produção de petróleo de janeiro fosse efetivamente vendida por $ 25,00/barril. A diferença de $ 3.300,00 é devida à diferença entre o spot inicial e os preços futuros.
-
-3.
-
-A contabilização mostrada assume que o componente do valor do tempo dos preços futuros (transmissão de desconto ou prêmio) não é excluído da medição da efetividade do hedge. As normas internacionais permitem que esse componente seja excluído, o que causaria a medição do desempenho do hedge baseado nas mudanças do preço à vista. Se essa opção fosse aplicada neste exemplo, o montante diferido no AAP seria exatamente igual à mudança na expectativa da receita do petróleo, e o delta ratio seria igual a 1,0. Nesse caso, os ganhos seriam cobrados pela variação do desconto ou do prêmio. Por exemplo, os lançamentos de dezembro seriam como segue abaixo: Conta de commodities
-
-91.650
-
-Ganhos
-
-8.350
-
-AAP
-
-100.000
-
-O efeito dos ganhos de $ 8.350,00 é igual à variação de $ 0,05 na transmissão do desconto nos 33.000 contratos de janeiro, mais a mudança de $ 0,10 na transmissão do desconto nos 33.000 contratos de fevereiro, mais a variação de $ 0,10 na transmissão do desconto nos 34.000 contratos de março. A opção de incluir ou excluir o componente do valor do tempo da mensuração da efetividade do hedge é uma escolha (trade-off) entre alta probabilidade de encontrar os critérios de efetividade e o impacto na demonstração do resultado quando o componente do valor do tempo é excluído. 38
+| Data | Entrada | Débito | Crédito |
+| --- | --- | --- | --- |
+| 10/12/20X0 | Conta de commodities Caixa (referente ao depósito de margem inicial de $ 750,00 por contrato em 100 contratos futuros de petróleo bruto) | 75.000 | 75.000 |
+| 31/12/20X0 | Conta de commodities AAP (referente aos ganhos com posições futuras como componente do AVP) | 91.650 | 91.650 |
+| 31/01/20X1 | Conta de commodities AAP (referente aos ganhos adicionais com posições futuras como componente do AVP) Contas a receber Vendas (referente à venda de 33.000 barris de petróleo a $ 23,00/barril) AAP Vendas (reconhecer ganhos na posição futura de janeiro) Caixa Conta de commodities (referente à retirada do ganho de $ 62.700,00 + | 88.300 759.000 62.700 87.450 | 88.300 759.000 62.700 87.450 |
 
 CPC 14
+
+37
+
+|  | depósito de margem inicial de $ 24.750,00 da conta de commodities após fechar os 33 contratos de janeiro) |  |  |
+| --- | --- | --- | --- |
+
+Comentários adicionais:
+
+1. A contabilização das mudanças no preço do petróleo em 28 de fevereiro e 31 de março é similar à contabilização de 31 de janeiro.
+
+2. Note-se que o efeito no resultado em janeiro é $ 821.700,00 ($ 759.000,00 + $ 62.700,00). Compare esse efeito ao do dos $ 825.000,00 que seriam alcançados se a produção de petróleo de janeiro fosse efetivamente vendida por $ 25,00/barril. A diferença de $ 3.300,00 é devida à diferença entre o spot inicial e os preços futuros.
+
+3. A contabilização mostrada assume que o componente do valor do tempo dos preços futuros (transmissão de desconto ou prêmio) não é excluído da medição da efetividade do hedge. As normas internacionais permitem que esse componente seja excluído, o que causaria a medição do desempenho do hedge baseado nas mudanças do preço à vista. Se essa opção fosse aplicada neste exemplo, o montante diferido no AAP seria exatamente igual à mudança na expectativa da receita do petróleo, e o delta ratio seria igual a 1,0. Nesse caso, os ganhos seriam cobrados pela variação do desconto ou do prêmio. Por exemplo, os lançamentos de dezembro seriam como segue abaixo:
+
+| Conta de commodities | 91.650 |  |
+| --- | --- | --- |
+| Ganhos | 8.350 |  |
+| AAP |  | 100.000 |
+
+O efeito dos ganhos de $ 8.350,00 é igual à variação de $ 0,05 na transmissão do desconto nos 33.000 contratos de janeiro, mais a mudança de $ 0,10 na transmissão do desconto nos 33.000 contratos de fevereiro, mais a variação de $ 0,10 na transmissão do desconto nos 34.000 contratos de março. A opção de incluir ou excluir o componente do valor do tempo da mensuração da efetividade do hedge é uma escolha (trade-off) entre alta probabilidade de encontrar os critérios de efetividade e o impacto na demonstração do resultado quando o componente do valor do tempo é excluído.
+
+CPC 14
+
+38
 
 4.
 
@@ -852,335 +643,74 @@ CPC 14
 
 CPC 14
 
-8 – A taxa variável de juros do swap não tem teto, ou chão. 9 – O intervalo entre a reprecificação das taxas variáveis de juros no swap é freqüente o suficiente para justificar que se assuma que o pagamento ou recebimento variável está na taxa de mercado (três meses). Subseqüente comportamento dos preços Durante o termo do swap, taxas de juros flutuam, conduzindo a mudanças no valor do swap. Para simplificar, neste exemplo, assumiremos que a curva é plana; isso significa que estamos assumindo que se espera que as taxas de juros em cada período futuro seja a mesma do período corrente. Uma curva plana significa dizer que (1) o pagamento líquido estimado para cada período futuro é o mesmo pagamento líquido do período corrente e (2) a taxa de desconto é a mesma em cada período futuro. Assumindo uma curva plana, as taxas de juros e o valor justo estimado do swap sobre o termo do swap são apresentados na tabela abaixo:
+8 – A taxa variável de juros do swap não tem teto, ou chão.
 
-Trimestre data final
+9 – O intervalo entre a reprecificação das taxas variáveis de juros no swap é freqüente o suficiente para justificar que se assuma que o pagamento ou recebimento variável está na taxa de mercado (três meses).
 
-Taxa flutuante: LIBOR + 25 basis point
+Subseqüente comportamento dos preços
 
-Diferença entre 6.5% de taxa fixa e taxa flutuante
+Durante o termo do swap, taxas de juros flutuam, conduzindo a mudanças no valor do swap. Para simplificar, neste exemplo, assumiremos que a curva é plana; isso significa que estamos assumindo que se espera que as taxas de juros em cada período futuro seja a mesma do período corrente. Uma curva plana significa dizer que (1) o pagamento líquido estimado para cada período futuro é o mesmo pagamento líquido do período corrente e (2) a taxa de desconto é a mesma em cada período futuro.
 
-Pagamento do swap do próximo trimestre por perna flutuante
+Assumindo uma curva plana, as taxas de juros e o valor justo estimado do swap sobre o termo do swap são apresentados na tabela abaixo:
 
-Pagamentos restantes
+| Trimestre data final | Taxa flutuante: LIBOR + 25 basis point | Diferença entre 6.5% de taxa fixa e taxa flutuante | Pagamento do swap do próximo trimestre por perna flutuante | Pagamentos restantes | NPV at LIBOR + 25 basis point | NPV variação |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01/01/X1 | 6,50% | 0 | 0 | 8 | 0 | 0 |
+| 31/03/X1 | 6,55 | [0,05]% | $ [1.250] | 7 | $ [8.204] | $ [8.204] |
+| 30/06/X1 | 6.75 | [0,25] | [6.250] | 6 | [35.381] | [27.177] |
+| 30/09/X1 | 7,00 | [0,50] | [12.500] | 5 | [59.348] | [23.967] |
+| 31/12/X1 | 6,85 | [0,35] | [8.750] | 4 | [33.551] | 25.797 |
+| 31/03/X2 | 6,70 | [0,20] | [5.000] | 3 | [14.511] | 19.040 |
+| 30/06/X2 | 6,95 | [0,45] | [11.250] | 2 | [21.926] | [7.415] |
+| 30/09/X2 | 7,15 | [0,65] | [16.250] | 1 | [15.964] | 5.962 |
+| 31/12/X2 | NA | NA | 0 | 0 | 0 | 15.964 |
 
-NPV at LIBOR + 25 basis point
-
-NPV variação
-
-01/01/X1
-
-6,50%
-
-31/03/X1
-
-6,55
-
-[0,05]%
-
-$ [1.250]
-
-$ [8.204]
-
-$ [8.204]
-
-30/06/X1
-
-6.75
-
-[0,25]
-
-[6.250]
-
-[35.381]
-
-[27.177]
-
-30/09/X1
-
-7,00
-
-[0,50]
-
-[12.500]
-
-[59.348]
-
-[23.967]
-
-31/12/X1
-
-6,85
-
-[0,35]
-
-[8.750]
-
-[33.551]
-
-25.797
-
-31/03/X2
-
-6,70
-
-[0,20]
-
-[5.000]
-
-[14.511]
-
-19.040
-
-30/06/X2
-
-6,95
-
-[0,45]
-
-[11.250]
-
-[21.926]
-
-[7.415]
-
-30/09/X2
-
-7,15
-
-[0,65]
-
-[16.250]
-
-[15.964]
-
-5.962
-
-31/12/X2
-
-NA
-
-NA
-
-15.964
+CPC 14
 
 41
 
-CPC 14
+Por exemplo, em 30 de junho de X1, a companhia fez um pagamento líquido de $ 1.250,00 baseado na taxa de juros de 6,55% aplicável ao segundo trimestre. Baseada taxa de juros de 6,75% reprecificada em junho, o pagamento esperado para o terceiro trimestre e os subseqüentes trimestres seria de $ 6.250,00, e o valor presente dos seis pagamentos restantes dessa quantia, descontados a 6,75%, seria $ 35.381,00.
 
-Por exemplo, em 30 de junho de X1, a companhia fez um pagamento líquido de $ 1.250,00 baseado na taxa de juros de 6,55% aplicável ao segundo trimestre. Baseada taxa de juros de 6,75% reprecificada em junho, o pagamento esperado para o terceiro trimestre e os subseqüentes trimestres seria de $ 6.250,00, e o valor presente dos seis pagamentos restantes dessa quantia, descontados a 6,75%, seria $ 35.381,00. Real efetividade do hedge A empresa deve realizar o teste de efetividade considerando pelo menos um cenário de variação. Contabilidade Segue dentro dos procedimentos abaixo 1 – Calcular e registrar os gastos com juros usando uma taxa combinada aplicada ao montante principal do débito de taxa fixa. Neste exemplo, a taxa combinada é LIBOR + 75 pontos base (basis points), que é o total de: (a) A diferença entre a taxa fixa a ser recebida no swap e a taxa fixa a ser paga no débito. Neste exemplo, a diferença é um pagamento líquido de 0,5% (7% de juros pagos no débito – 6,5% de juros recebidos no swap); (b) A taxa flutuante a ser paga no swap, LIBOR + 25 basis points, neste exemplo. 2 – Ajustar o swap ativo ou passivo (poderia até ser um ativo em um período e um passivo em outro) para seu estimado valor justo e ajustar o débito em uma quantia compensatória. Os lançamentos no Diário, para refletir essa contabilização, são resumidos como segue (créditos estão entre parênteses):
+Real efetividade do hedge
 
-Data 1º/01/20X1
+A empresa deve realizar o teste de efetividade considerando pelo menos um cenário de variação.
 
-Entrada Emissão da dívida
+Contabilidade
 
-Caixa
+Segue dentro dos procedimentos abaixo
 
-Swap
+1 – Calcular e registrar os gastos com juros usando uma taxa combinada aplicada ao montante principal do débito de taxa fixa. Neste exemplo, a taxa combinada é LIBOR + 75 pontos base (basis points), que é o total de:
 
-Dívida
+(a) A diferença entre a taxa fixa a ser recebida no swap e a taxa fixa a ser paga no
 
-10.000.000
+débito. Neste exemplo, a diferença é um pagamento líquido de 0,5% (7% de juros pagos no débito – 6,5% de juros recebidos no swap);
 
-[10.000.000]
+(b) A taxa flutuante a ser paga no swap, LIBOR + 25 basis points, neste exemplo.
 
-Juros da dívida Liquidação do swap
+2 – Ajustar o swap ativo ou passivo (poderia até ser um ativo em um período e um passivo em outro) para seu estimado valor justo e ajustar o débito em uma quantia compensatória. Os lançamentos no Diário, para refletir essa contabilização, são resumidos como segue (créditos estão entre parênteses):
 
-$ -
-
-[10.000.000]
-
-Saldo de 1º/01/20X1 31/03/20X1
-
-Despesas com juros
-
-[175.000]
-
-175.000
-
-Ajuste de swap e da 42
+| Data | Entrada | Caixa $ | Swap $ | Dívida $ | Despesas com juros $ |
+| --- | --- | --- | --- | --- | --- |
+| 1º/01/20X1 | Emissão da dívida Saldo de 1º/01/20X1 | 10.000.000 | - | [10.000.000] [10.000.000] | - |
+| 31/03/20X1 | Juros da dívida Liquidação do swap Ajuste de swap e da | [175.000] 0 |  |  | 175.000 0 |
 
 CPC 14
 
-dívida Saldo de 31/03/20X1 30/06/20X1
-
-[1.250]
-
-1.250 27.177
-
-[35.381]
-
-[9.964.619]
-
-176.250
-
-[175.000]
-
-175.000
-
-Liquidação do swap
-
-[6.250]
-
-6.250 [23.967]
-
-23.967
-
-[59.348]
-
-[9.940.652]
-
-181.250
-
-Juros da dívida
-
-[175.000]
-
-175.000
-
-Liquidação do swap
-
-[12.500]
-
-12.500
-
-Saldo de 31/12/20X1
-
-25.797
-
-[25.797]
-
-[33.551]
-
-[9.966.449]
-
-187.500
-
-Juros da dívida
-
-[175.000]
-
-175.000
-
-Liquidação do swap
-
-[8.750]
-
-8.750
-
-Ajuste de swap e da dívida Saldo de 31/03/20X2
-
-19.040
-
-[19.040]
-
-[14.511]
-
-[9.985.489]
-
-183.750
-
-Juros da dívida
-
-[175.000]
-
-175.000
-
-Liquidação do swap
-
-[5.000]
-
-5.000
-
-Ajuste de swap e da dívida Saldo de 30/06/20X2
-
-[7.415]
-
-7.415
-
-[21.926]
-
-[9.978.074]
-
-180.000
-
-Juros da dívida
-
-[175.000]
-
-175.000
-
-Liquidação do swap
-
-[11.250]
-
-11.250
-
-Ajuste de swap e da dívida Saldo de 30/09/20X2 31/12/20X2
-
-[27.177]
-
-Juros da dívida
-
-Ajuste de swap e da dívida
-
-30/09/20X2
-
-175.000
-
-Liquidação do swap
-
-Saldo de 30/09/20X1
-
-30/06/20X2
-
-[9.991.796]
-
-175.000
-
-Ajuste de swap e da dívida
-
-31/03/20X2
-
-[8.204] [175.000]
-
-Saldo de 30/06/20X1
-
-31/12/20X1
-
-8.204
-
-Juros da dívida Ajuste de swap e da dívida
-
-30/09/20X1
-
-[8.204]
-
-5.962
-
-[5.962]
-
-[15.964]
-
-[9.984.036]
-
-186.250
-
-Juros da dívida
-
-[175.000]
-
-175.000
-
-Liquidação do swap
-
-[16.250]
-
-16.250
-
-Ajuste de swap e da 43
+42
+
+|  | dívida Saldo de 31/03/20X1 |  | [8.204] [8.204] | 8.204 [9.991.796] | 175.000 |
+| --- | --- | --- | --- | --- | --- |
+| 30/06/20X1 | Juros da dívida Liquidação do swap Ajuste de swap e da dívida Saldo de 30/06/20X1 | [175.000] [1.250] | [27.177] [35.381] | 27.177 [9.964.619] | 175.000 1.250 176.250 |
+| 30/09/20X1 | Juros da dívida Liquidação do swap Ajuste de swap e da dívida Saldo de 30/09/20X1 | [175.000] [6.250] | [23.967] [59.348] | 23.967 [9.940.652] | 175.000 6.250 181.250 |
+| 31/12/20X1 | Juros da dívida Liquidação do swap Ajuste de swap e da dívida Saldo de 31/12/20X1 | [175.000] [12.500] | 25.797 [33.551] | [25.797] [9.966.449] | 175.000 12.500 187.500 |
+| 31/03/20X2 | Juros da dívida Liquidação do swap Ajuste de swap e da dívida Saldo de 31/03/20X2 | [175.000] [8.750] | 19.040 [14.511] | [19.040] [9.985.489] | 175.000 8.750 183.750 |
+| 30/06/20X2 | Juros da dívida Liquidação do swap Ajuste de swap e da dívida Saldo de 30/06/20X2 | [175.000] [5.000] | [7.415] [21.926] | 7.415 [9.978.074] | 175.000 5.000 180.000 |
+| 30/09/20X2 | Juros da dívida Liquidação do swap Ajuste de swap e da dívida Saldo de 30/09/20X2 | [175.000] [11.250] | 5.962 [15.964] | [5.962] [9.984.036] | 175.000 11.250 186.250 |
+| 31/12/20X2 | Juros da dívida Liquidação do swap Ajuste de swap e da | [175.000] [16.250] |  |  | 175.000 16.250 |
 
 CPC 14
+
+43
 
 dívida Reembolso da dívida
 
@@ -1220,433 +750,85 @@ CPC 14
 
 Para simplificar, assume-se que as taxas de juros em cada período futuro sejam a mesma do período corrente, ou seja, a curva é plana. As seguintes taxas de juros e os estimados valores justos do swap estão de acordo com os termos do swap:
 
-Data
+| Data | Taxa flutuante: LIBOR + 25 pontos base | Diferença entre 6.5% de taxa fixa e taxa flutuante | Pagamento do swap do próximo trimestre perna flutuante | Pagamentos restantes | NPV at LIBOR + 25 pontos base | NPV mudança |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01/01/X0 | 6,50% | 0 | 0 | 8 | 0 | 0 |
+| 31/03/X0 | 6,55 | [0,05]% | $ 1.250 | 7 | $ 8.204 | $ 8.204 |
+| 30/06/X0 | 6.75 | [0,25] | 6.250 | 6 | 35.381 | 27.177 |
+| 30/09/X0 | 7,00 | [0,50] | 12.500 | 5 | 59.348 | 23.967 |
+| 31/12/X0 | 6,85 | [0,35] | 8.750 | 4 | 33.551 | [25.797] |
+| 31/03/X1 | 6,70 | [0,20] | 5.000 | 3 | 14.511 | [19.040] |
+| 30/06/X1 | 6,95 | [0,45] | 11.250 | 2 | 21.926 | 7.415 |
+| 30/09/X1 | 7,15 | [0,65] | 16.250 | 1 | 15.964 | [5.962] |
+| 31/12/X1 | NA | NA | 0 | 0 | 0 | [15.964] |
 
-Taxa flutuante: LIBOR + 25 pontos base
+Real efetividade do hedge
 
-Diferença entre 6.5% de taxa fixa e taxa flutuante
+Devem ser realizados testes de eficácia do hedge com pelo menos um cenário de variação
 
-Pagamento do swap do próximo trimestre perna flutuante
+Contabilização/Contabilidade
 
-Pagamentos restantes
+A contabilização deve seguir os procedimentos abaixo:
 
-NPV at LIBOR + 25 pontos base
+1 – Calcular e registrar os gastos com juros usando uma taxa combinada aplicada ao montante principal do débito em taxa flutuante. A taxa combinada é de 7% neste exemplo, e refere-se à:
 
-NPV mudança
-
-01/01/X0
-
-6,50%
-
-31/03/X0
-
-6,55
-
-[0,05]%
-
-$ 1.250
-
-$ 8.204
-
-$ 8.204
-
-30/06/X0
-
-6.75
-
-[0,25]
-
-6.250
-
-35.381
-
-27.177
-
-30/09/X0
-
-7,00
-
-[0,50]
-
-12.500
-
-59.348
-
-23.967
-
-31/12/X0
-
-6,85
-
-[0,35]
-
-8.750
-
-33.551
-
-[25.797]
-
-31/03/X1
-
-6,70
-
-[0,20]
-
-5.000
-
-14.511
-
-[19.040]
-
-30/06/X1
-
-6,95
-
-[0,45]
-
-11.250
-
-21.926
-
-7.415
-
-30/09/X1
-
-7,15
-
-[0,65]
-
-16.250
-
-15.964
-
-[5.962]
-
-31/12/X1
-
-NA
-
-NA
-
-[15.964]
-
-Real efetividade do hedge Devem ser realizados testes de eficácia do hedge com pelo menos um cenário de variação Contabilização/Contabilidade A contabilização deve seguir os procedimentos abaixo: 1 – Calcular e registrar os gastos com juros usando uma taxa combinada aplicada ao montante principal do débito em taxa flutuante. A taxa combinada é de 7% neste exemplo, e refere-se à:
+CPC 14
 
 46
 
+(a) a diferença entre a taxa variável a ser recebida no swap e a taxa varável a ser paga
+
+no débito. Neste exemplo, a diferença é um pagamento de 0,5% (LIBOR + 0,75 pagos no débito menos LIBOR + 0,25 recebidos no swap);
+
+(b) a taxa fixa a ser paga no swap, 6,5%, neste exemplo.
+
+2 – Ajustar o swap ativo ou passivo para seu estimado valor justo e ajustar a conta AAP por meio de montante compensatório. Os lançamentos no Diário, para refletir essa contabilização, são resumidos como segue (créditos estão entre parênteses):
+
+| Data | Entrada | Caixa $ | Swap $ | Dívida $ | AAP | Despesas com juros $ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1º/01/20X0 | Emissão da dívida Saldo de 1º/01/20X0 | 10.000.000 | - | [10.000.000] [10.000.000] |  | - |
+| 31/03/ 20X0 | Juros da dívida [7,00%] Liquidação do swap Ajuste de swap e AAP Saldo de 31/03/20X0 | [175.000] 0 | 8.204 8.204 | [10.000.000] | [8.204] [8.204] | 175.000 0 175.000 |
+| 30/06/ 20X0 | Juros da dívida [7,05%] Liquidação do swap Ajuste de swap e AAP Saldo de 30/06/20X0 | [176.250] 1.250 | 27.177 | [10.000.000] | [27.177] | 176.250 [1.250] 175.000 |
+
 CPC 14
-
-(a) a diferença entre a taxa variável a ser recebida no swap e a taxa varável a ser paga no débito. Neste exemplo, a diferença é um pagamento de 0,5% (LIBOR + 0,75 pagos no débito menos LIBOR + 0,25 recebidos no swap); (b) a taxa fixa a ser paga no swap, 6,5%, neste exemplo. 2 – Ajustar o swap ativo ou passivo para seu estimado valor justo e ajustar a conta AAP por meio de montante compensatório. Os lançamentos no Diário, para refletir essa contabilização, são resumidos como segue (créditos estão entre parênteses): Data
-
-Entrada
-
-Caixa
-
-Swap
-
-Dívida
-
-AAP
-
-Despesas com juros $
-
-1º/01/20X0
-
-Emissão da dívida
-
-10.000.000
-
-[10.000.000]
-
-Saldo de 1º/01/20X0 [10.000.000] 31/03/ 20X0
-
-Juros dívida [7,00%]
-
-175.000
-
-da
-
-Liquidação do swap Ajuste de swap e AAP
-
-[175.000] 0
-
-Saldo de 31/03/20X0 8.204
-
-[10.000.000]
-
-Juros dívida [7,05%]
-
-175.000
-
-[8.204]
-
-8.204 30/06/ 20X0
-
-[8.204]
-
-da
-
-Liquidação do swap Ajuste de swap e AAP
-
-[176.250]
-
-176.250
-
-1.250
-
-[1.250]
-
-Saldo de 30/06/20X0 27.177
 
 47
 
-[10.000.000]
-
-[27.177]
-
-175.000
+|  |  |  | 35.381 |  | [35.381] |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30/09/20X0 | Juros da dívida [7,25%] Liquidação do swap Ajuste de swap e AAP Saldo de 30/09/20X0 | [181.250] 6.250 | 23.967 59.348 | [10.000.000] | [23.967] [59.348] | 181.250 [6.250] 175.000 |
+| 31/12/ 20X0 | Juros da dívida [7,50%] Liquidação do swap Ajuste de swap e AAP Saldo de 31/12/20X0 | [187.500] 12.500 | [25.797] 33.551 | [10.000.000] | 25.797 [33.551] | 187.500 [12.500] 175.000 |
+| 31/03/ 20X1 | Juros da dívida [7,35%] Liquidação do swap Ajuste de swap e AAP Saldo de 31/03/20X1 | [183.750] 8.750 | [19.040] 14.511 | [10.000.000] | 19.040 [14.511] | 183.750 [8.750] 175.000 |
+| 30/06/ 20X1 | Juros da dívida [7,20%] Liquidação do swap | [180.000] |  |  |  | 180.000 |
 
 CPC 14
-
-35.381 30/09/20X0
-
-Juros dívida [7,25%]
-
-[35.381]
-
-da
-
-Liquidação do swap Ajuste de swap e AAP
-
-[181.250]
-
-181.250
-
-6.250
-
-[6.250]
-
-Saldo de 30/09/20X0 23.967
-
-[10.000.000]
-
-Juros dívida [7,50%]
-
-175.000
-
-[59.348]
-
-59.348 31/12/ 20X0
-
-[23.967]
-
-da
-
-Liquidação do swap Ajuste de swap e AAP
-
-[187.500]
-
-187.500
-
-12.500
-
-[12.500]
-
-Saldo de 31/12/20X0 [25.797]
-
-[10.000.000]
-
-Juros dívida [7,35%]
-
-183.750
-
-da
-
-Liquidação do swap Ajuste de swap e AAP
-
-175.000
-
-[33.551]
-
-33.551 31/03/ 20X1
-
-25.797
-
-[8.750]
-
-[183.750] 8.750
-
-Saldo de 31/03/20X1 [19.040] 14.511 30/06/ 20X1
-
-Juros dívida [7,20%]
-
-[10.000.000]
-
-19.040
-
-175.000
-
-[14.511]
-
-da
-
-Liquidação do swap
-
-180.000
-
-[180.000]
 
 48
 
-CPC 14
+|  | Ajuste de swap e AAP Saldo de 30/06/20X1 | 5.000 | 7.415 21.926 | [10.000.000] | [7.415] [21.926] | [5.000] 175.000 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30/09/ 20X1 | Juros da dívida [7,45%] Liquidação do swap Ajuste de swap e AAP Saldo de 30/09/20X1 | [186.250] 11.250 | [5.962] 15.964 | [10.000.000] | 5.962 [15.964] | 186.250 [11.250] 175.000 |
+| 31/12/20X1 | Juros da dívida [7,65%] Liquidação do swap Ajuste de swap e AAP Reembolso da dívida Saldo de 31/12/20X1 | [191.250] 16.250 [10.000.000] | [15.964] 0 | 10.000.000 0 | 15.964 0 | 191.250 [16.250] 175.000 |
 
-Ajuste de swap e AAP
+Comentários adicionais:
 
-5.000
-
-[5.000]
-
-Saldo de 30/06/20X1 7.415
-
-[10.000.000]
-
-21.926 30/09/ 20X1
-
-Juros dívida [7,45%]
-
-[7.415] [21.926]
-
-186.250
-
-da
-
-Liquidação do swap Ajuste de swap e AAP
-
-175.000
-
-[11.250]
-
-[186.250] 11.250
-
-Saldo de 30/09/20X1 [5.962]
-
-[10.000.000]
-
-Juros dívida [7,65%]
-
-175.000
-
-[15.964]
-
-15.964 31/12/20X1
-
-5.962
-
-da
-
-Liquidação do swap Ajuste de swap e AAP
-
-[191.250]
-
-191.250
-
-16.250
-
-[16.250]
-
-Reembolso da dívida 15.964
-
-[15.964]
-
-Saldo de 31/12/20X1
-
-10.000.000
-
-[10.000.000]
-
-0 0
-
-175.000
-
-Comentários adicionais: 1. O mesmo montante é lançado como despesa financeira a cada período, consistente com a transformação do débito de taxa flutuante em débito com taxa fixa. 49
+1. O mesmo montante é lançado como despesa financeira a cada período, consistente com a transformação do débito de taxa flutuante em débito com taxa fixa.
 
 CPC 14
 
-2. Acompanhar a quantia adicionada e retirada do AAP é difícil porque as contas de swap e AAP são ajustadas ao saldo correto em uma base líquida. Em outra abordagem dos lançamentos do diário, produzem-se os mesmos saldos, mas facilita-se o monitoramento das entradas do AAP, como segue, para os primeiros dois quartos: Data
+49
 
-Entrada
+2. Acompanhar a quantia adicionada e retirada do AAP é difícil porque as contas de swap e AAP são ajustadas ao saldo correto em uma base líquida. Em outra abordagem dos lançamentos do diário, produzem-se os mesmos saldos, mas facilita-se o monitoramento das entradas do AAP, como segue, para os primeiros dois quartos:
 
-Caixa
+| Data | Entrada | Caixa $ | Swap $ | Dívida $ | AAP | Despesas com Juros $ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1º/01/20X0 | Emissão da dívida Saldo de 1º/01/20X0 | 10.000.000 | - | [10.000.000] [10.000.000] |  | - |
+| 31/03/20X0 | Juros da dívida [7,00%] Liquidação do swap Ajuste de swap e AAP Saldo de 31/03/20X0 | [175.000] 0 | $ 8.204 8.204 | [10.000.000] | [8.204] [8.204] | 175.000 0 175.000 |
+| 30/06/20X0 | Juros da dívida [7,05%] Liquidação do swap Reclassificar AAP Ajuste de swap e AAP Saldo de 30/06/20X0 | [176.250] 1.250 | [1.250] 28.427 35.381 | [10.000.000] | 1.250 [28.427] [35.381] | 176.250 [1.250] 175.000 |
 
-Swap
-
-Dívida
-
-AAP
-
-Despesas com Juros $
-
-1º/01/20X0
-
-Emissão da dívida
-
-10.000.000
-
-[10.000.000]
-
-Saldo de 1º/01/20X0 [10.000.000] 31/03/20X0
-
-Juros dívida [7,00%]
-
-175.000
-
-da
-
-Liquidação do swap Ajuste de swap e AAP
-
-[175.000] 0
-
-Saldo de 31/03/20X0 [8.204]
-
-$ 8.204 8.204 30/06/20X0
-
-Juros dívida [7,05%]
-
-[10.000.000]
-
-[8.204]
-
-175.000
-
-da
-
-Liquidação do swap Reclassificar AAP
-
-176.250
-
-[176.250] 1.250
-
-[1.250]
-
-Ajuste de swap e AAP
-
-1.250
-
-[1.250]
-
-Saldo de 30/06/20X0 [28.427]
-
-28.427 35.381
+CPC 14
 
 50
-
-[10.000.000]
-
-[35.381]
-
-175.000
-
-CPC 14
 
 3. Este exemplo tem finalidade unicamente didática, não sendo uma recomendação de operações de hedge.
 
@@ -1656,227 +838,71 @@ CPC 14
 
 CPC 14
 
-20X0, e finalmente suas obrigações foram em 9% em 1º de janeiro de 20X1. O preço dos contratos segue abaixo: Preço
+20X0, e finalmente suas obrigações foram em 9% em 1º de janeiro de 20X1. O preço dos contratos segue abaixo:
 
-Preço futuro
+| Preço | Preço futuro | Preço das opções | Preço de 94 opções put | Lucro acumulado |
+| --- | --- | --- | --- | --- |
+| 30/06/20X0 | 102 5/32 | 53/64 | $ 77.844,00 | - |
+| 30/09/20X0 | 99 24/32 | 2 39/64 | $ 245.281,00 | $ 167.437,00 |
+| 31/12/20X0 | 97 28/32 | 4 8/64 | $ 387.750,00 | $ 309.906,00 |
 
-Preço das opções
+O efeito líquido do hedge da empresa foi um ganho de $ 309,906,00, igual à mudança no valor intrínseco das opções de $ 387.750,00 menos o vencimento do valor inicial no tempo da opção de $ 77.844,00.
 
-Preço de 94 opções put
+Com um preço de exercício de 102, o valor intrínseco da opção em cada período foi como segue abaixo:
 
-Lucro acumulado
+| Preço | Preço futuro | Preço opções | Valor intrínseco [preço futuro – 102] | Valor intrínseco para os 94 contratos |
+| --- | --- | --- | --- | --- |
+| 30/06/20X0 | 102 5/32 | 53/64 | 0 | - |
+| 30/09/20X0 | 99 24/32 | 2 39/64 | 2 16/64 | $ 211.500,00 |
+| 31/12/20X0 | 97 28/32 | 4 8/64 | 4 8/64 | $ 387.750,00 |
 
-30/06/20X0
+Real efetividade do hedge
 
-102 5/32
+A companhia avalia a efetividade do hedge comparando a mudança do valor intrínseco das opções ao valor presente das mudanças na expectativa dos pagamentos de juros causadas por variações nas taxas de juros de mercado.
 
-53/64
-
-$ 77.844,00
-
-30/09/20X0
-
-99 24/32
-
-2 39/64
-
-$ 245.281,00
-
-$ 167.437,00
-
-31/12/20X0
-
-97 28/32
-
-4 8/64
-
-$ 387.750,00
-
-$ 309.906,00
-
-O efeito líquido do hedge da empresa foi um ganho de $ 309,906,00, igual à mudança no valor intrínseco das opções de $ 387.750,00 menos o vencimento do valor inicial no tempo da opção de $ 77.844,00. Com um preço de exercício de 102, o valor intrínseco da opção em cada período foi como segue abaixo:
-
-Preço
-
-Preço futuro
-
-Preço opções
-
-Valor intrínseco [preço futuro – 102]
-
-Valor intrínseco para os 94 contratos
-
-30/06/20X0
-
-102 5/32
-
-53/64
-
-30/09/20X0
-
-99 24/32
-
-2 39/64
-
-2 16/64
-
-$ 211.500,00
-
-31/12/20X0
-
-97 28/32
-
-4 8/64
-
-4 8/64
-
-$ 387.750,00
-
-Real efetividade do hedge A companhia avalia a efetividade do hedge comparando a mudança do valor intrínseco das opções ao valor presente das mudanças na expectativa dos pagamentos de juros causadas por variações nas taxas de juros de mercado.
-
-Data
-
-Taxa projetada do empréstimo para
-
-Pagamento dos juros semianuais esperado
-
-Mudança acumulada no pagamento 52
-
-NPV da variação no pagamento dos juros
-
-Variação no valor intrínseco das opções
-
-Delta ratio CPC 14
-
-1/01/20X1
-
-sobre os $10 milhões
-
-dos juros semianuais
-
-semianuais
-
-30/06/20X0
-
-8,00%
-
-$ 400.000
-
-30/09/20X0
-
-8,56%
-
-$ 428.000
-
-$ 28.000
-
-$ 227.105
-
-$ 211.500
-
-93,10%
-
-31/12/20X0
-
-9,00%
-
-$ 450.000
-
-$ 50.000
-
-$ 405.544
-
-$ 387.750
-
-95,60%
-
-Desde que o índice delta esteja dentro da faixa de 0,80 – 1,25, o hedge é considerado efetivo em 30 de setembro de 20X0 e 31 de dezembro de 20X0. Note-se que o preço de exercício das opções era 102 e que quando as opções foram adquiridas, o futuro era 102 5/32. A opção não estava exatamente no dinheiro quando foi emitida, e a diferença de 5/32 representa um risco não coberto. Esse risco descoberto, sem hedge, é a razão pela qual as opções não compensaram completamente o aumento nos pagamentos de juros. Contabilização Desde que a companhia designou as opções como hedge de fluxo de caixa, mudanças nos valores das opções representando hedge efetivo são lançadas como um componente da AAP. Quantias representando inefetividade do hedge são reconhecidas imediatamente em ganhos, e as variações do valor no tempo das opções excluídas da mensuração da efetividade do hedge reconhecidas em ganhos. Uma vez que o título de 5 anos com principal de $ 10.000.000,00, e taxa de 9% é efetivamente emitido, o saldo em AAP é reclassificado em ganhos utilizando-se o método da taxa efetiva de juros. A taxa de juros efetiva é a que amortiza o saldo do AAP e pode ser obtida achando-se a taxa interna de retorno do pagamento inicial de $ 10.387.750,00 (principal mais o saldo do AVP), 10 pagamentos semianuais de $ 450.000,00 cada, e o pagamento do principal, $ 10.000.000,00, após 5 anos. Esse cálculo pode ser resolvido usando-se a função IRR do Excel ou de calculadora financeira; este produz a taxa efetiva de juros de 8,0429%. A diferença entre juros a 8,0429% e o real 9% taxa do coupon reduz o saldo do AAP. Data 30/06/20X0
-
-Entrada
-
-Débito
-
-Opções put
-
-Crédito
-
-77.844
-
-Caixa
-
-77.844
-
-(referente à aquisição dos 94 contratos de opção) 53
+| Data | Taxa projetada do empréstimo para | Pagamento dos juros semianuais esperado | Mudança acumulada no pagamento | NPV da variação no pagamento dos juros | Variação no valor intrínseco das opções | Delta ratio |
+| --- | --- | --- | --- | --- | --- | --- |
 
 CPC 14
 
-30/09/20X0
+52
 
-Opções put
+|  | 1/01/20X1 | sobre os $10 milhões | dos juros semianuais | semianuais |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30/06/20X0 | 8,00% | $ 400.000 | - | - | - | - |
+| 30/09/20X0 | 8,56% | $ 428.000 | $ 28.000 | $ 227.105 | $ 211.500 | 93,10% |
+| 31/12/20X0 | 9,00% | $ 450.000 | $ 50.000 | $ 405.544 | $ 387.750 | 95,60% |
 
-167.437
+Desde que o índice delta esteja dentro da faixa de 0,80 – 1,25, o hedge é considerado efetivo em 30 de setembro de 20X0 e 31 de dezembro de 20X0. Note-se que o preço de exercício das opções era 102 e que quando as opções foram adquiridas, o futuro era 102 5/32. A opção não estava exatamente no dinheiro quando foi emitida, e a diferença de 5/32 representa um risco não coberto. Esse risco descoberto, sem hedge, é a razão pela qual as opções não compensaram completamente o aumento nos pagamentos de juros.
 
-Resultado
+Contabilização
 
-44.063
+Desde que a companhia designou as opções como hedge de fluxo de caixa, mudanças nos valores das opções representando hedge efetivo são lançadas como um componente da AAP. Quantias representando inefetividade do hedge são reconhecidas imediatamente em ganhos, e as variações do valor no tempo das opções excluídas da mensuração da efetividade do hedge reconhecidas em ganhos.
 
-AAP
+Uma vez que o título de 5 anos com principal de $ 10.000.000,00, e taxa de 9% é efetivamente emitido, o saldo em AAP é reclassificado em ganhos utilizando-se o método da taxa efetiva de juros.
 
-211.500
+A taxa de juros efetiva é a que amortiza o saldo do AAP e pode ser obtida achando-se a taxa interna de retorno do pagamento inicial de $ 10.387.750,00 (principal mais o saldo do AVP), 10 pagamentos semianuais de $ 450.000,00 cada, e o pagamento do principal, $ 10.000.000,00, após 5 anos. Esse cálculo pode ser resolvido usando-se a função IRR do Excel ou de calculadora financeira; este produz a taxa efetiva de juros de 8,0429%. A diferença entre juros a 8,0429% e o real 9% taxa do coupon reduz o saldo do AAP.
 
-(referente ao aumento no valor das opções de $ 77.844 para $ 245.281, com hedge efetivo lançado em AVP e mudanças do valor do tempo nas opções reconhecidas em resultados) 31/12/20X0
-
-Opções put
-
-142.219
-
-Ganhos
-
-34.031 176.250
-
-AAP (referente ao aumento no valor das opções de $ 245.281 para $ 387.750, com hedge efetivo lançado em AVP e mudanças do valor do tempo nas opções reconhecidas em resultados) Caixa
-
-387.750
-
-Opções put
-
-387.750
-
-(referente à venda das opções previamente, imediatamente antes do vencimento) 1º/01/20X1
-
-Caixa
-
-10.000.000
-
-Títulos a pagar
-
-10.000.000
-
-(emitir 9%) 30/06/20X1
-
-Despesa com juros
-
-417.738
-
-AAP
-
-32.262 450.000
-
-Caixa (referente à despesa de juros na taxa de juros efetiva de 8,0429% (8,0429% x 6/12 x $ 10.387.750; $ 10.387.750 = $ 10.000.000 + $ 387.750), ajustar AAP pela diferença entre juros efetivo e pagamento do caixa) 31/12/20X1
-
-Despesa com juros
-
-416.441
-
-AAP
-
-33.559 450.000
-
-Caixa (referente à despesa de juros na taxa de juros efetiva de 8,0429% (8,0429% x 6/12 x $ 10.355.488; $ 10.355.488 = $ 10.000.000 + $ 387.750 – $ 32.262), ajustar AAP pela diferença entre juros efetivos e pagamento do caixa)
-
-Comentários adicionais: 54
+| Data | Entrada | Débito | Crédito |
+| --- | --- | --- | --- |
+| 30/06/20X0 | Opções put Caixa (referente à aquisição dos 94 contratos de opção) | 77.844 | 77.844 |
 
 CPC 14
+
+53
+
+| 30/09/20X0 | Opções put Resultado AAP (referente ao aumento no valor das opções de $ 77.844 para $ 245.281, com hedge efetivo lançado em AVP e mudanças do valor do tempo nas opções reconhecidas em resultados) | 167.437 44.063 | 211.500 |
+| --- | --- | --- | --- |
+| 31/12/20X0 | Opções put Ganhos AAP (referente ao aumento no valor das opções de $ 245.281 para $ 387.750, com hedge efetivo lançado em AVP e mudanças do valor do tempo nas opções reconhecidas em resultados) Caixa Opções put (referente à venda das opções previamente, imediatamente antes do vencimento) | 142.219 34.031 387.750 | 176.250 387.750 |
+| 1º/01/20X1 | Caixa Títulos a pagar (emitir 9%) | 10.000.000 | 10.000.000 |
+| 30/06/20X1 | Despesa com juros AAP Caixa (referente à despesa de juros na taxa de juros efetiva de 8,0429% (8,0429% x 6/12 x $ 10.387.750; $ 10.387.750 = $ 10.000.000 + $ 387.750), ajustar AAP pela diferença entre juros efetivo e pagamento do caixa) | 417.738 32.262 | 450.000 |
+| 31/12/20X1 | Despesa com juros AAP Caixa (referente à despesa de juros na taxa de juros efetiva de 8,0429% (8,0429% x 6/12 x $ 10.355.488; $ 10.355.488 = $ 10.000.000 + $ 387.750 – $ 32.262), ajustar AAP pela diferença entre juros efetivos e pagamento do caixa) | 416.441 33.559 | 450.000 |
+
+Comentários adicionais:
+
+CPC 14
+
+54
 
 1.
 
@@ -1892,121 +918,34 @@ Designação do hedge O exportador designa o contrato a termo como hedge de flux
 
 CPC 14
 
-valor do franco sobe, por exemplo, para $ 0,56, a companhia ainda recebe $ 247.500 em vez de $ 280.000, recebidos na ausência do hedge. Subseqüente comportamento do preço As taxas à vista e a termo são cotadas subseqüentemente para entrar no contrato a termo, como segue abaixo:
+valor do franco sobe, por exemplo, para $ 0,56, a companhia ainda recebe $ 247.500 em vez de $ 280.000, recebidos na ausência do hedge.
 
-Data
+Subseqüente comportamento do preço
 
-Dólar à vista pela taxa do franco suíço
+As taxas à vista e a termo são cotadas subseqüentemente para entrar no contrato a termo, como segue abaixo:
 
-Dólar a termo pela taxa do franco suíço para entrega em 31/03/20X1
-
-1º/12/20X0
-
-$ 0,500
-
-$ 0,495
-
-31/12/20X0
-
-0,520
-
-0,516
-
-31/12/20X1
-
-0,490
-
-0,487
-
-28/02/20X1
-
-0,480
-
-0,479
-
-31/03/20X1
-
-0,470
-
-0,470
+| Data | Dólar à vista pela taxa do franco suíço | Dólar a termo pela taxa do franco suíço para entrega em 31/03/20X1 |
+| --- | --- | --- |
+| 1º/12/20X0 | $ 0,500 | $ 0,495 |
+| 31/12/20X0 | 0,520 | 0,516 |
+| 31/12/20X1 | 0,490 | 0,487 |
+| 28/02/20X1 | 0,480 | 0,479 |
+| 31/03/20X1 | 0,470 | 0,470 |
 
 Assumindo um custo adicional do empréstimo de 12% ao ano (ou 1% ao mês), o valor justo estimado do contrato a termo em cada data considerada segue abaixo:
 
-Data
-
-Taxa a termo
-
-Taxa de mercado
-
-Diferença
-
-Fluxo de caixa estimado
-
-Fator de desconto
-
-Valor justo estimado
-
-31/12/20X0
-
-$ 0,4950
-
-$ 0,5160
-
-$ [0,0210]
-
-$ [10.500]
-
-1,013=1,0303
-
-$ [10.191]
-
-31/01/20X1
-
-0,4950
-
-0,4870
-
-0,0080
-
-4.000
-
-1,012=1,0201
-
-3.921
-
-28/02/20X1
-
-0,4950
-
-0,4790
-
-0,0160
-
-8.000
-
-1,0100
-
-7.921
-
-31/03/20X1
-
-0,4950
-
-0,4700
-
-0,0250
-
-12.500
-
-1,0000
-
-12.500
+| Data | Taxa a termo | Taxa de mercado | Diferença | Fluxo de caixa estimado | Fator de desconto | Valor justo estimado |
+| --- | --- | --- | --- | --- | --- | --- |
+| 31/12/20X0 | $ 0,4950 | $ 0,5160 | $ [0,0210] | $ [10.500] | 1,013=1,0303 | $ [10.191] |
+| 31/01/20X1 | 0,4950 | 0,4870 | 0,0080 | 4.000 | 1,012=1,0201 | 3.921 |
+| 28/02/20X1 | 0,4950 | 0,4790 | 0,0160 | 8.000 | 1,0100 | 7.921 |
+| 31/03/20X1 | 0,4950 | 0,4700 | 0,0250 | 12.500 | 1,0000 | 12.500 |
 
 Real efetividade do hedge
 
-56
-
 CPC 14
+
+56
 
 A real efetividade do hedge é avaliada, neste exemplo, em cada data por meio da comparação da mudança no componente da taxa à vista do contrato a termo com a mudança no valor do recebível. Desde que o recebível seja também mensurado por meio de taxas à vista, o índice delta é 1,00, o hedge é considerado altamente efetivo. Contabilização No dia 1º de dezembro, a conta de recebíveis de vendas para exportação deve ter equivalência em reais utilizando-se uma taxa spot prevalecente. Ao contrário dos futures contracts, contratos a termo não precisam de pagamento inicial. Assim, nenhuma contabilização é necessária no dia 1º de dezembro. Em 31 de dezembro, a quantia das contas a receber é ajustada para refletir a taxa spot de 31 de dezembro, e o forward contract é ajustado para refletir a variação na taxa a termo. A mudança no contas a receber de 1º para 31 de dezembro é reconhecida imediatamente em ganhos, e a variação no valor do contrato forward é lançada como ajuste no AAP. Essa é uma exceção à regra geral de se reconhecer diretamente em resultados toda a variação não eficaz do derivativo. O modelo especial de contabilização de hedge de fluxo de caixa para ativos ou passivos em moeda estrangeira permite que a avaliação da efetividade do hedge exclua a mudança no desconto ou prêmio forward, mas não requer sejam reconhecidos imediatamente em ganhos. Fazer hedge de ativos ou passivos em moeda estrangeira é a única situação que permite esse tratamento. Também em 1º de dezembro, uma quantia é removida do AAP e reconhecida em ganhos, representando a soma destes elementos: (a) uma quantia igual ao valor do ganho ou perda no recebível; (b) um montante adicional para refletir a alocação do desconto ou prêmio inicial forward em ganhos. Esse adicional é determinado usando-se método de juros efetivos. Para determinar a taxa de juros efetiva, o montante inicial recebível é comparado ao número de reais que a companhia receberá na data da liquidação. Neste exemplo, no qual o contrato forward cobre um período de quatro meses, a taxa de juros mensal a ser usada segue abaixo: 4____________________________________ 1 - √($ 247.500,00/$ 250.000,00) = 0,25094% O mesmo procedimento (ajuste de contas a receber e de contrato forward, reclassificação das quantias do AVP) aplica-se à contabilização em 31 de janeiro, 28 de fevereiro e 31 de
 
@@ -2014,103 +953,26 @@ A real efetividade do hedge é avaliada, neste exemplo, em cada data por meio da
 
 CPC 14
 
-março de 20X1. Além disso, os recebíveis são recebidos, e o contrato a termo é liquidado em 31 de março de 20X1. Data 1º/12/20X0
+março de 20X1. Além disso, os recebíveis são recebidos, e o contrato a termo é liquidado em 31 de março de 20X1.
 
-Entradas
-
-Débito
-
-Crédito
-
-250.000
-
-Contas a receber
-
-250.000
-
-Vendas (lembrar dos Sfr. 500.000 a receber com taxa spot de $ 0,50 por franco) 31/12/20X0
-
-10.000
-
-Contas a receber
-
-10.000
-
-Resultado (ajustar os Sfr. 500.000 de contas a receber à nova taxa spot de $ 0,52, um aumento de $ 0,02 cada) AAP 10.191
-
-Contrato a termo
-
-10.191
-
-(ajustar os Sfr. 500.000 de contrato a termo ao estimado valor justo em 31 de dezembro) Resultado AAP (reclassificar AAP para compensar o efeito dos ganhos na mudança do valor das contas a receber)
-
-10.000 10.000
-
-Resultado AAP
-
-31/01/20X1
-
-(reclassificar AAP para refletir a alocação do desconto a termo inicial em ganhos usando a taxa de juros efetiva de 0,25094%. A quantia é $ 250.000 x 0,25094%)
-
-627,35
-
-Resultado
-
-15.000
-
-627,35
-
-15.000
-
-Contas a receber (ajustar Sfr. 500.000 das contas a receber à nova taxa spot de $ 0,49, um decréscimo de $ 0,03 cada, desde 31 de dezembro) Contrato a termo AAP
-
-14.112 58
+| Data | Entradas | Débito | Crédito |
+| --- | --- | --- | --- |
+| 1º/12/20X0 | Contas a receber Vendas (lembrar dos Sfr. 500.000 a receber com taxa spot de $ 0,50 por franco) | 250.000 | 250.000 |
+| 31/12/20X0 | Contas a receber Resultado (ajustar os Sfr. 500.000 de contas a receber à nova taxa spot de $ 0,52, um aumento de $ 0,02 cada) AAP Contrato a termo (ajustar os Sfr. 500.000 de contrato a termo ao estimado valor justo em 31 de dezembro) Resultado AAP (reclassificar AAP para compensar o efeito dos ganhos na mudança do valor das contas a receber) Resultado AAP (reclassificar AAP para refletir a alocação do desconto a termo inicial em ganhos usando a taxa de juros efetiva de 0,25094%. A quantia é $ 250.000 x 0,25094%) | 10.000 10.191 10.000 627,35 | 10.000 10.191 10.000 627,35 |
+| 31/01/20X1 | Resultado Contas a receber (ajustar Sfr. 500.000 das contas a receber à nova taxa spot de $ 0,49, um decréscimo de $ 0,03 cada, desde 31 de dezembro) Contrato a termo AAP | 15.000 14.112 | 15.000 |
 
 CPC 14
 
-14.112
+58
 
-(ajustar Sfr. 500.000 contrato a termo ao valor justo estimado em 31 de janeiro. O valor variou para $ 3.921 positivos de $ 10.191 negativos) AAP Resultado (reclassificar AAP para compensar o efeito dos ganhos da mudança no contas a receber)
-
-15.000 15.000
-
-Resultado AAP (reclassificar AAP para refletir a alocação do desconto a termo inicial em ganhos usando a taxa de juros efetiva de 0,25094%. A quantia é ($ 250.000 –$ 627,35) x 0,25094%) 28/02/20X1
-
-625,78 625,78 5.000
-
-Resultado
-
-5.000
-
-Contas a receber (ajustar Sfr. 500.000 das contas a receber a nova taxa spot de $ 0,48, um decréscimo de $ 0,01 por franco desde 31 de janeiro) Contrato a termo AAP
-
-4.000
-
-(ajustar Sfr. 500.000 contrato a termo ao valor justo estimado em 31 de janeiro. Valor variou para $ 7.921 positivos de $ 3.921 positivos)
-
-4.000
-
-AAP Resultado
-
-5.000
-
-(reclassificar AAP para compensar o efeito dos ganhos da mudança do valor das contas a receber)
-
-5.000
-
-Resultado AAP (reclassificar a quantia do AAP para refletir a alocação do desconto a termo inicial em ganhos usando a taxa de juros efetiva de 0,25094%. A quantia é ($ 250.000-$ 627,35-$ 625,78) x 0,25094%) 31/03/20X1
-
-Resultado
-
-624,22 624,22
-
-5.000
-
-Contas a receber
-
-5.000 59
+|  | (ajustar Sfr. 500.000 contrato a termo ao valor justo estimado em 31 de janeiro. O valor variou para $ 3.921 positivos de $ 10.191 negativos) AAP Resultado (reclassificar AAP para compensar o efeito dos ganhos da mudança no contas a receber) Resultado AAP (reclassificar AAP para refletir a alocação do desconto a termo inicial em ganhos usando a taxa de juros efetiva de 0,25094%. A quantia é ($ 250.000 –$ 627,35) x 0,25094%) | 15.000 625,78 | 14.112 15.000 625,78 |
+| --- | --- | --- | --- |
+| 28/02/20X1 | Resultado Contas a receber (ajustar Sfr. 500.000 das contas a receber a nova taxa spot de $ 0,48, um decréscimo de $ 0,01 por franco desde 31 de janeiro) Contrato a termo AAP (ajustar Sfr. 500.000 contrato a termo ao valor justo estimado em 31 de janeiro. Valor variou para $ 7.921 positivos de $ 3.921 positivos) AAP Resultado (reclassificar AAP para compensar o efeito dos ganhos da mudança do valor das contas a receber) Resultado AAP (reclassificar a quantia do AAP para refletir a alocação do desconto a termo inicial em ganhos usando a taxa de juros efetiva de 0,25094%. A quantia é ($ 250.000-$ 627,35-$ 625,78) x 0,25094%) | 5.000 4.000 5.000 624,22 | 5.000 4.000 5.000 624,22 |
+| 31/03/20X1 | Resultado Contas a receber | 5.000 | 5.000 |
 
 CPC 14
+
+59
 
 (ajustar Sfr. 500.000 das contas a receber à nova taxa spot de $ 0,47, um decréscimo de $ 0,01 por franco desde 28 de fevereiro) Contrato a termo AAP
 
@@ -2144,43 +1006,27 @@ Uma entrada para refletir o custo dos bens vendidos e um inventário da mercador
 
 CPC 14
 
-2.
+2. Uma aproximação razoável da entrada mensal para alocar desconto ou prêmio a ganhos seria simplesmente para alocar os descontos de $ 2.500,00 à $ 625,00 ao mês. Apesar das normas não seguirem a alocação exatamente, a diferença é claramente não material.
 
-Uma aproximação razoável da entrada mensal para alocar desconto ou prêmio a ganhos seria simplesmente para alocar os descontos de $ 2.500,00 à $ 625,00 ao mês. Apesar das normas não seguirem a alocação exatamente, a diferença é claramente não material.
+3. O saldo em AAP no fim de cada mês segue abaixo:
 
-3.
+| 31/12/20X0 | $ 436,35 – crédito |
+| --- | --- |
+| 31/01/20X1 | $ 174,12 – crédito |
+| 29/02/20X1 | $ 201,65 – débito |
+| 31/03/20X1 | 0 |
 
-O saldo em AAP no fim de cada mês segue abaixo:
+Se a contabilização é feita de forma correta, o saldo em AAP deveria ser zero na data da liquidação.
 
-31/12/20X0
+4. Na ausência do hedge, a demonstração de resultados mostraria um ganho de $ 10.000,00 em 20X0 e uma perda de $ 25.000,00 em 20X1 da reavaliação do recebível à taxa spot. A contabilização do recebível é a mesma independentemente da performance do hedge.
 
-$ 436,35 – crédito
+5. Cuidado deveria ser tomado ao definir apropriadamente o contrato a termo como ativo ou passivo. Por exemplo, em 31 de dezembro, o contrato a termo requer que a companhia venda cada franco por $ 0,495 em 10 de janeiro, um aumento no valor. O contrato a termo é desfavorável a empresa, então é considerado um passivo. As a check, considere que o item protegido (o recebível) aumentou seu valor, então o instrumento de hedge (o contrato a termo) deveria diminuir seu valor.
 
-31/01/20X1
-
-$ 174,12 – crédito
-
-29/02/20X1
-
-$ 201,65 – débito
-
-31/03/20X1
-
-Se a contabilização é feita de forma correta, o saldo em AAP deveria ser zero na data da liquidação. 4.
-
-Na ausência do hedge, a demonstração de resultados mostraria um ganho de $ 10.000,00 em 20X0 e uma perda de $ 25.000,00 em 20X1 da reavaliação do recebível à taxa spot. A contabilização do recebível é a mesma independentemente da performance do hedge.
-
-5.
-
-Cuidado deveria ser tomado ao definir apropriadamente o contrato a termo como ativo ou passivo. Por exemplo, em 31 de dezembro, o contrato a termo requer que a companhia venda cada franco por $ 0,495 em 10 de janeiro, um aumento no valor. O contrato a termo é desfavorável a empresa, então é considerado um passivo. As a check, considere que o item protegido (o recebível) aumentou seu valor, então o instrumento de hedge (o contrato a termo) deveria diminuir seu valor.
-
-6.
-
-Uma alternativa de tratamento contábil é ver o contrato forward como hedge do valor justo de um recebível em moeda estrangeira. Isso resultaria em reconhecimento em ganhos de todo o montante das mudanças no valor do recebível em moeda estrangeira e do contrato a termo.
-
-61
+6. Uma alternativa de tratamento contábil é ver o contrato forward como hedge do valor justo de um recebível em moeda estrangeira. Isso resultaria em reconhecimento em ganhos de todo o montante das mudanças no valor do recebível em moeda estrangeira e do contrato a termo.
 
 CPC 14
+
+61
 
 7.
 
@@ -2192,175 +1038,71 @@ Este exemplo tem finalidade didática, não se constituindo em indicação de es
 
 CPC 14
 
-Subseqüente comportamento dos preços As seguintes taxas à vista e a termo são cotadas após o início do contrato a termo:
+Subseqüente comportamento dos preços
 
-Data
+As seguintes taxas à vista e a termo são cotadas após o início do contrato a termo:
 
-Real à vista/Taxa de dólar do Zimbábue
-
-Real à vista/ Taxa do Rand
-
-Real a termo/Taxa Rand para entrega em 31/01
-
-1º/12/20X0
-
-$ 0,0300
-
-$ 0,1200
-
-$ 0,1202
-
-31/12/ 20X0
-
-0,0320
-
-0,1300
-
-0,1301
-
-31/01/20X1
-
-0,0330
-
-0,1350
-
-0,1350
+| Data | Real à vista/Taxa de dólar do Zimbábue | Real à vista/ Taxa do Rand | Real a termo/Taxa Rand para entrega em 31/01 |
+| --- | --- | --- | --- |
+| 1º/12/20X0 | $ 0,0300 | $ 0,1200 | $ 0,1202 |
+| 31/12/ 20X0 | 0,0320 | 0,1300 | 0,1301 |
+| 31/01/20X1 | 0,0330 | 0,1350 | 0,1350 |
 
 Assumindo um custo incremental de 12% ao ano (1% ao mês), o valor estimado do contrato a termo em cada data considerada segue abaixo:
 
-Diferença
+| Data | Taxa do contrato a termo | Taxa a termo de mercado | Diferença | Fluxo de caixa estimado na liquidação | Taxa de desconto | Valor justo estimado |
+| --- | --- | --- | --- | --- | --- | --- |
+| 31/12/20X0 | $ 0,1202 | $ 0,1301 | $ 0,0099 | $ 49.500 | 1,01 | $ 49.010 |
+| 31/12/20X1 | 0,1202 | 0,1350 | 0,0148 | 74.000 | 1,00 | 74.000 |
 
-Fluxo de caixa estimado na liquidação
+Real efetividade do hedge
 
-Taxa de desconto
+A efetividade real do hedge é avaliada em cada data por meio da comparação da mudança na taxa spot componente do preço a termo com a variação no valor do pagamento, consistente com a abordagem utilizada para avaliar a expectativa da efetividade do hedge.
 
-Valor justo estimado
+| Data | Variação acumulada do valor a pagar baseado no preço spot do dólar do Zimbábue | Variação acumulada do valor justo do contrato a termo | Delta ratio |
+| --- | --- | --- | --- |
+| 31/12/20X0 | [$ 0,032 –$ 0,030] por Z$ x Z$ 20.000.000 = | $ 49.010,00 | $ 49.010 / $ 40.000 = 122,5% |
 
-$ 0,1301
-
-$ 0,0099
-
-$ 49.500
-
-1,01
-
-$ 49.010
-
-0,1350
-
-0,0148
-
-74.000
-
-1,00
-
-74.000
-
-Data
-
-Taxa do contrato a termo
-
-Taxa a termo de mercado
-
-31/12/20X0
-
-$ 0,1202
-
-31/12/20X1
-
-0,1202
-
-Real efetividade do hedge A efetividade real do hedge é avaliada em cada data por meio da comparação da mudança na taxa spot componente do preço a termo com a variação no valor do pagamento, consistente com a abordagem utilizada para avaliar a expectativa da efetividade do hedge.
-
-Data 31/12/20X0
-
-Variação acumulada do valor a pagar baseado no preço spot do dólar do Zimbábue
-
-Variação acumulada do valor justo do contrato a termo
-
-[$ 0,032 –$ 0,030] por Z$ x Z$ 20.000.000 =
-
-$ 49.010,00
+CPC 14
 
 63
 
-Delta ratio $ 49.010 / $ 40.000 = 122,5% CPC 14
+|  | $ 40.000 Perda | Ganho |  |
+| --- | --- | --- | --- |
+| 31/01/20X1 | [$ 0,033 – $ 0,030] por Z$ x Z$ 20.000.000 = $ 60.000 Perda | $ 74.000,00 Ganho | $ 74.000 / $ 60.000 = 123,3% |
 
-$ 40.000 Perda 31/01/20X1
+Em cada data considerada, o delta ratio está na faixa entre 0,80 e 1,25, então o hedge é considerado altamente efetivo.
 
-Ganho
+Contabilização
 
-[$ 0,033 – $ 0,030] por Z$ x Z$ 20.000.000 = $ 60.000
+Em 1º de dezembro, o contas a pagar está em reais equivalentes à utilização da taxa spot prevalecente. Já que os contratos a termo não carecem de pagamento inicial, nenhuma contabilização precisa ser feita para o contrato a termo em 1º de dezembro.
 
-$ 74.000 / $ 60.000 = 123,3%
+Em 31 de dezembro, a quantia das contas a pagar é ajustada para refletir a taxa spot desse dia, e o contrato a termo é ajustado para refletir a variação da taxa a termo. As mudanças em ambos, valor a pagar e contrato a termo, são reconhecidas imediatamente em ganhos onde eles se compensam na medida em que o hedge é efetivo.
 
-$ 74.000,00
+O mesmo procedimento (ajuste das contas a pagar e do contrato a termo) se aplica para a contabilização de 31 de janeiro. Além disso, o pagamento é feito para cobrir as contas a receber, e o contrato a termo é liquidado.
 
-Perda Ganho
-
-Em cada data considerada, o delta ratio está na faixa entre 0,80 e 1,25, então o hedge é considerado altamente efetivo. Contabilização Em 1º de dezembro, o contas a pagar está em reais equivalentes à utilização da taxa spot prevalecente. Já que os contratos a termo não carecem de pagamento inicial, nenhuma contabilização precisa ser feita para o contrato a termo em 1º de dezembro. Em 31 de dezembro, a quantia das contas a pagar é ajustada para refletir a taxa spot desse dia, e o contrato a termo é ajustado para refletir a variação da taxa a termo. As mudanças em ambos, valor a pagar e contrato a termo, são reconhecidas imediatamente em ganhos onde eles se compensam na medida em que o hedge é efetivo. O mesmo procedimento (ajuste das contas a pagar e do contrato a termo) se aplica para a contabilização de 31 de janeiro. Além disso, o pagamento é feito para cobrir as contas a receber, e o contrato a termo é liquidado. Data 1º/12
-
-Entrada
-
-Débito
-
-Crédito
-
-600.000
-
-Compras
-
-600.000
-
-Contas a pagar (referente aos Z$ 20.000.000 a serem pagos à taxa spot de $ 0,03 cada) 31/12
-
-Resultado
-
-40.000 40.000
-
-Contas a pagar (ajustar os Z$ 20.000.000 a serem pagos à nova taxa spot de $ 0,032, um aumento de $ 0,002 em cada um) Contrato a Termo 49.010 64
+| Data | Entrada | Débito | Crédito |
+| --- | --- | --- | --- |
+| 1º/12 | Compras Contas a pagar (referente aos Z$ 20.000.000 a serem pagos à taxa spot de $ 0,03 cada) | 600.000 | 600.000 |
+| 31/12 | Resultado Contas a pagar (ajustar os Z$ 20.000.000 a serem pagos à nova taxa spot de $ 0,032, um aumento de $ 0,002 em cada um) Contrato a Termo | 40.000 49.010 | 40.000 |
 
 CPC 14
 
-Resultado
+64
 
-49.010
+|  | Resultado (ajustar o contrato a termo de 5.000.000 rand ao valor justo estimado em 31 de dezembro) |  | 49.010 |
+| --- | --- | --- | --- |
+| 31/01 | Resultado Contas a pagar (ajustar os Z$ 20.000.000 a serem pagos à nova taxa spot de $ 0,033, um aumento de $ 0,001 em cada um) Contrato a Termo Resultado (ajustar o contrato a termo de 5.000.000 rand à $ 74.000, valor justo estimado em 31 de janeiro do valor prévio de $ 49.010,00) Contas a pagar Caixa (referente ao pagamento de Z$ 20.000.000 a $ 0,033 cada) Caixa Contrato a termo (lembrar do caixa da liquidação do contrato a termo) | 20.000 24.990 660.000 74.000 | 20.000 24.990 660.000 74.000 |
 
-(ajustar o contrato a termo de 5.000.000 rand ao valor justo estimado em 31 de dezembro) 31/01
+Comentários adicionais:
 
-20.000
+1. O efeito na demonstração do resultado das mudanças nas taxas de câmbio, líquido do hedge, foi aumentar ganhos em $ 9.010,00 ($ 49.010,00 – $ 40.000,00) em 20X0 e $ 4.990,00 ($ 24.990,00 –$ 20.000,00) em 20X1. Esse efeito nas demonstrações do resultado de $ 14.000,00 pode ser observado consistindo de dois componentes: o prêmio a termo inicial de $ 1.000,00 (5.000.000 x $ 0,0002) que foi excluído da mensuração de efetividade do hedge; e a inefetividade do hedge de $ 13.000,00 por causa das variações nos valores do rand e do dólar do Zimbábue que não estavam perfeitamente correlacionadas.
 
-Resultado
-
-20.000
-
-Contas a pagar (ajustar os Z$ 20.000.000 a serem pagos à nova taxa spot de $ 0,033, um aumento de $ 0,001 em cada um) Contrato a Termo 24.990
-
-Resultado
-
-24.990
-
-(ajustar o contrato a termo de 5.000.000 rand à $ 74.000, valor justo estimado em 31 de janeiro do valor prévio de $ 49.010,00) Contas a pagar Caixa (referente ao pagamento 20.000.000 a $ 0,033 cada)
-
-de
-
-Z$
-
-660.000 660.000
-
-Caixa Contrato a termo (lembrar do caixa da liquidação do contrato a termo)
-
-74.000 74.000
-
-Comentários adicionais: 1.
-
-O efeito na demonstração do resultado das mudanças nas taxas de câmbio, líquido do hedge, foi aumentar ganhos em $ 9.010,00 ($ 49.010,00 – $ 40.000,00) em 20X0 e $ 4.990,00 ($ 24.990,00 –$ 20.000,00) em 20X1. Esse efeito nas demonstrações do resultado de $ 14.000,00 pode ser observado consistindo de dois componentes: o prêmio a termo inicial de $ 1.000,00 (5.000.000 x $ 0,0002) que foi excluído da mensuração de efetividade do hedge; e a inefetividade do hedge de $ 13.000,00 por causa das variações nos valores do rand e do dólar do Zimbábue que não estavam perfeitamente correlacionadas.
-
-2.
-
-Se o teste da real efetividade do hedge falhou (porque o delta ratio era maior que 1,25), a contabilização permanecerá inalterada; ambas as mudanças, no valor a 65
+2. Se o teste da real efetividade do hedge falhou (porque o delta ratio era maior que 1,25), a contabilização permanecerá inalterada; ambas as mudanças, no valor a
 
 CPC 14
+
+65
 
 pagar e no valor do contrato a termo, serão reconhecidas imediatamente em ganhos. Entretanto, o contrato a termo não será incluso na divulgação de hedge da nota explicativa, mas será divulgado como posição especulativa em derivativos. O único efeito real na qualificação de hedge de valor justo para ativos e passivos em moeda estrangeira relaciona-se à divulgação. 3.
 
@@ -2378,505 +1120,239 @@ Tratamento contábil para CCSs em hedges de investimentos em subsidiárias Antes
 
 CPC 14
 
-- No CCS no qual se paga fixo (pay-fixed) e se recebe variável (receive-floating), a exposição à curva da taxa de juros do dólar pode ser importante. Como resultado, poderia haver diferenças significativas entre ambas alternativas. A adoção de uma ou outra alternativa depende do entendimento particular do IFRS pela entidade dos auditores externos, uma vez que nem o US GAPP fornece uma regra. Nesse comento, o US GAAP não considera este tipo de CCS como um tipo de instrumento de hedge elegível para o hedge de investimento em subsidiária. - No CCS no qual se paga variável (pay-floating) e se recebe fixo (receive-fixed), a exposição à curva da taxa de juros do euro pode ser importante. Nossos comentários são os mesmos do CCS de pagamento fixo e recebimento variável. - No CCS no qual se paga fixo (pay-fixed) e se recebe fixo (receive-fixed), a mudança de seu valor justo devido a movimentações em ambas as curvas de taxa de juros pode ser substancial. Muitas entradas do IFRS seguem as orientações do US GAAP, que no momento reconhece equivalentemente a mudança total no valor justo do CCS. Essas entradas podem estar enfrentando o risco de reafirmar suas demonstrações financeiras se os auditores considerarem que as orientações do US GAAP não são apropriadas. Vamos assumir que a empresa decida entrar num CCS de pagamento variável e recebimento variável porque a curva de taxa de juros do dólar estava notavelmente íngreme. Quando as curvas estão muito íngremes, taxas de short-terms são bem menores do que as de long-terms. Como resultado, entradas do pagamento de taxa variável esperimentam inicialmente uma substancial poupança em relação ao pagamento de taxa fixa nos períodos iniciais de juros. Adicionalmente, assuma que a intenção da companhia era fazer hedge de USD 500 milhões, referentes a um investimento em sua subsidiária nos EUA nos próximos três anos. Os termos do CCS seguem abaixo: Termos do CCS Data do início
+-
 
-1º de janeiro de 20X0
+- No CCS no qual se paga fixo (pay-fixed) e se recebe variável (receive-floating), a exposição à curva da taxa de juros do dólar pode ser importante. Como resultado, poderia haver diferenças significativas entre ambas alternativas. A adoção de uma ou outra alternativa depende do entendimento particular do IFRS pela entidade dos auditores externos, uma vez que nem o US GAPP fornece uma regra. Nesse comento, o US GAAP não considera este tipo de CCS como um tipo de instrumento de hedge elegível para o hedge de investimento em subsidiária.
 
-Contrapartes
+- No CCS no qual se paga variável (pay-floating) e se recebe fixo (receive-fixed), a exposição à curva da taxa de juros do euro pode ser importante. Nossos comentários são os mesmos do CCS de pagamento fixo e recebimento variável.
 
-Companhia ABC e Banco XYZ
+- No CCS no qual se paga fixo (pay-fixed) e se recebe fixo (receive-fixed), a mudança de seu valor justo devido a movimentações em ambas as curvas de taxa de juros pode ser substancial. Muitas entradas do IFRS seguem as orientações do US GAAP, que no momento reconhece equivalentemente a mudança total no valor justo do CCS. Essas entradas podem estar enfrentando o risco de reafirmar suas demonstrações financeiras se os auditores considerarem que as orientações do US GAAP não são apropriadas.
 
-Vencimento
+Vamos assumir que a empresa decida entrar num CCS de pagamento variável e recebimento variável porque a curva de taxa de juros do dólar estava notavelmente íngreme. Quando as curvas estão muito íngremes, taxas de short-terms são bem menores do que as de long-terms. Como resultado, entradas do pagamento de taxa variável esperimentam inicialmente uma substancial poupança em relação ao pagamento de taxa fixa nos períodos iniciais de juros.
 
-31 de dezembro de 20X2
+Adicionalmente, assuma que a intenção da companhia era fazer hedge de USD 500 milhões, referentes a um investimento em sua subsidiária nos EUA nos próximos três anos. Os termos do CCS seguem abaixo:
 
-EUR nocional
-
-€ 400 milhões
-
-USD nocional
-
-USD 500 milhões
-
-Taxa FX implícita
-
-1,2500
-
-Pagamentos da ABC
-
-USD Libor 12 M + 10 bps A/360 basis, on the USD nominal 68
+| Termos do CCS |  |
+| --- | --- |
+| Data do início | 1º de janeiro de 20X0 |
+| Contrapartes | Companhia ABC e Banco XYZ |
+| Vencimento | 31 de dezembro de 20X2 |
+| EUR nocional | € 400 milhões |
+| USD nocional | USD 500 milhões |
+| Taxa FX implícita | 1,2500 |
+| Pagamentos da ABC | USD Libor 12 M + 10 bps A/360 basis, on the USD nominal |
 
 CPC 14
 
-Recebimentos da ABC
+68
 
-Euribor 12 M, annually A/360 basis, on the EUR nominal
+| Recebimentos da ABC | Euribor 12 M, annually A/360 basis, on the EUR nominal |
+| --- | --- |
+| Câmbio final | Na data do vencimento, há liquidação em dinheiro baseada na relação USD/EUR Quantia da liquidação = 500 mn * (1/1,25 – 1/fixado) Se a quantia da liquidação &gt; 0, ABC recebe o montante da liquidação. Se a quantia da liquidação&lt; 0, ABC paga o valor absoluto do montante da liquidação. |
 
-Câmbio final
+É importante perceber que o CCS não teve o câmbio usual do principal na data do vencimento. Em vez disso, o CCS teve uma previsão cash settlement. O motivo por trás foi que a ABC não planejava vendar a subsidiária dos EUA no vencimento do CCS, ABC não estava fazendo hedge do fluxo de caixa, mas an accounting risk. A ABC não estava interessada, no vencimento do CCS, em vender USD 500 milhões e comprar EUR 400 milhões, mas em receber (ou pagar) o equivalente à compensação da depreciação (ou apreciação) do invenstimento na subsidiária.
 
-Na data do vencimento, há liquidação em dinheiro baseada na relação USD/EUR Quantia da liquidação = 500 mn * (1/1,25 – 1/fixado) Se a quantia da liquidação > 0, ABC recebe o montante da liquidação. Se a quantia da liquidação< 0, ABC paga o valor absoluto do montante da liquidação.
+ABC designou o CCS como instrumento de hedge num investimento em subsidiária. A variação total no valor justo do CCS foi assumido como efetivo e, portanto, registrado nas variações por conversão no patrimônio líquido.
 
-É importante perceber que o CCS não teve o câmbio usual do principal na data do vencimento. Em vez disso, o CCS teve uma previsão cash settlement. O motivo por trás foi que a ABC não planejava vendar a subsidiária dos EUA no vencimento do CCS, ABC não estava fazendo hedge do fluxo de caixa, mas an accounting risk. A ABC não estava interessada, no vencimento do CCS, em vender USD 500 milhões e comprar EUR 400 milhões, mas em receber (ou pagar) o equivalente à compensação da depreciação (ou apreciação) do invenstimento na subsidiária. ABC designou o CCS como instrumento de hedge num investimento em subsidiária. A variação total no valor justo do CCS foi assumido como efetivo e, portanto, registrado nas variações por conversão no patrimônio líquido. A documentação da relação do hedge A documentação da ABC referente à relação do hedge segue abaixo: Objetivo da gestão do risco e estratégia para o hedge da empresa
+A documentação da relação do hedge
 
-O objetivo do hedge é proteger o valor de USD 500 milhões do investimento na subsidiária nos EUA quanto a indesejáveis movimentos nas taxas de câmbio de USD/EUR. Esse objetivo de hedge é consistente com o objetivo da empresa de reduzir a volatilidade do equity.
+A documentação da ABC referente à relação do hedge segue abaixo:
 
-Tipos de risco de hedge sendo cobertos por instrumentos de hedge
+| Objetivo da gestão do risco e estratégia para o hedge da empresa | O objetivo do hedge é proteger o valor de USD 500 milhões do investimento na subsidiária nos EUA quanto a indesejáveis movimentos nas taxas de câmbio de USD/EUR. Esse objetivo de hedge é consistente com o objetivo da empresa de reduzir a volatilidade do equity. |
+| --- | --- |
+| Tipos de risco de hedge sendo cobertos por instrumentos de hedge | Investimento em subsidiárias. Risco FX. A variabilidade no valor do euro do investimento na subsidiária. O CCS com número de referência 016795. A contraparte do CCS é o Banco XYZ e o risco de crédito associado a esta contraparte é considerado muito baixo. |
+| Avaliação do item hedgeado no teste | USD 500 milhões do investimento na subsidiária. |
 
-Investimento em subsidiárias. Risco FX. A variabilidade no valor do euro do investimento na subsidiária. O CCS com número de referência 016795. A contraparte do CCS é o Banco XYZ e o risco de crédito associado a esta contraparte é considerado muito baixo.
-
-Avaliação do item hedgeado no teste
-
-USD 500 milhões do investimento na subsidiária.
+CPC 14
 
 69
 
-CPC 14
+| de eficiência | A efetividade do hedge será apreciada mediante comparação entre as mudanças no valor justo do instrumento de hedge e as mudanças no valor justo de derivativo hipotético. Os termos do derivativo hipotético são os mesmos do instrumento de hedge, porém sem nenhuma exposição a risco de crédito. A apreciação da efetividade do hedge será realizada incluindo toda a variação no valor justo em ambos os instrumentos de hedge e o derivativo hipotético. Teste prospectivo Devido ao fato de os termos do instrumento de hedge e os do derivativo hipotético baterem, espera-se que o hedge seja altamente efetivo. O risco de crédito da contraparte do instrumento de hedge será monitorado constantemente. Teste retrospectivo Um teste retrospectivo será realizado em cada data reportada usando a “análise pelo índice de cobertura”. O índice vai comparar a variação acumulada desde o início do hedge no valor justo de derivativo hipotético com a variação acumulada desde o início do hedge no valor justo do instrumento de hedge. O hedge será assumido com altamente efetivo em base retrospectiva se o ratio estiver entre 80% e 125%. |
+| --- | --- |
 
-de eficiência
+Teste retrospectivo
 
-A efetividade do hedge será apreciada mediante comparação entre as mudanças no valor justo do instrumento de hedge e as mudanças no valor justo de derivativo hipotético. Os termos do derivativo hipotético são os mesmos do instrumento de hedge, porém sem nenhuma exposição a risco de crédito. A apreciação da efetividade do hedge será realizada incluindo toda a variação no valor justo em ambos os instrumentos de hedge e o derivativo hipotético. Teste prospectivo Devido ao fato de os termos do instrumento de hedge e os do derivativo hipotético baterem, espera-se que o hedge seja altamente efetivo. O risco de crédito da contraparte do instrumento de hedge será monitorado constantemente. Teste retrospectivo Um teste retrospectivo será realizado em cada data reportada usando a “análise pelo índice de cobertura”. O índice vai comparar a variação acumulada desde o início do hedge no valor justo de derivativo hipotético com a variação acumulada desde o início do hedge no valor justo do instrumento de hedge. O hedge será assumido com altamente efetivo em base retrospectiva se o ratio estiver entre 80% e 125%.
+Um teste retrospectivo foi realizado em cada data reportada e também no vencimento do instrumento de hedge. Pelo fato de haver nenhuma deterioração significante no crédito da contraparte do instrumento de hedge e pelo fato dos termos do instrumento de hedge e daqueles do derivativo hipotético baterem, a relação do hedge foi 100% efetiva.
 
-Teste retrospectivo Um teste retrospectivo foi realizado em cada data reportada e também no vencimento do instrumento de hedge. Pelo fato de haver nenhuma deterioração significante no crédito da contraparte do instrumento de hedge e pelo fato dos termos do instrumento de hedge e daqueles do derivativo hipotético baterem, a relação do hedge foi 100% efetiva.
-
-Valor justo do derivativo hipotético (EUR)
-
-Variações acumuladas no valor justo do derivativo hipotético
-
-Ratio
-
-Data
-
-Valor justo do CCS (EUR)
-
-Variações acumuladas no valor justo do CCS
-
-1/01/20X0
-
--0-
-
--0-
-
--0-
-
--0-
-
-31/12/20X0
-
-6.299.000
-
-6.299.000
-
-6.299.000
-
-6.299.000
-
-100%
-
-31/12/20X1
-
-18.321.000
-
-18.321.000
-
-18.321.000
-
-18.321.000
-
-100%
-
-31/12/20X2
-
-12.403.000
-
-12.403.000
-
-12.403.000
-
-12.403.000
-
-100%
+| Data | Valor justo do CCS (EUR) | Variações acumuladas no valor justo do CCS | Valor justo do derivativo hipotético (EUR) | Variações acumuladas no valor justo do derivativo hipotético | Ratio |
+| --- | --- | --- | --- | --- | --- |
+| 1/01/20X0 | - 0 - | - 0 - | - 0 - | - 0 - | - |
+| 31/12/20X0 | 6.299.000 | 6.299.000 | 6.299.000 | 6.299.000 | 100% |
+| 31/12/20X1 | 18.321.000 | 18.321.000 | 18.321.000 | 18.321.000 | 100% |
+| 31/12/20X2 | 12.403.000 | 12.403.000 | 12.403.000 | 12.403.000 | 100% |
 
 Outras informações relevantes
 
-70
-
 CPC 14
+
+70
 
 A tradução do investimento na subsidiária para euros em cada data relevante é a seguinte:
 
-(€)
+| Data | USD/EUR à vista | Investimento em subsidiária (USD) | Investimento em subsidiária (€) | Mudança do investimento na subsidiária em €, no período |
+| --- | --- | --- | --- | --- |
+| 1/01/20X0 | 1,2500 | 500.000.000 | 400.000.000 | - |
+| 31/12/20X0 | 1,2700 | 500.000.000 | 393.701.000 | &lt;6.299.000&gt; |
+| 31/12/20X1 | 1,3100 | 500.000.000 | 381.679.000 | &lt;12.022.000&gt; |
+| 31/12/20X2 | 1,2900 | 500.000.000 | 387.597.000 | 5.918.000 |
 
-Mudança do investimento na subsidiária em €, no período
+Neste caso, as variações no valor justo do instrumento de hedge são exatamente iguais aos do item hedgeado. Esta coincidência deve-se a dois motivos: (1) ambas estavam baseadas em em taxas variáveis e (2) as taxas de juros eram redefinidas em cada início do período de juros.
 
-500.000.000
+O fluxo dos juros que a ABC pagou durante a vida do CCS seguem abaixo:
 
-400.000.000
+| Data | USD/EUR à vista | Taxa Libor USD | Pagamento de juros em USD | Equivalente em EUR |
+| --- | --- | --- | --- | --- |
+| 31/12/20X0 | 1,2700 | 5,20% | 26.868.000 (1) | 21.156.000 (2) |
+| 31/12/20X1 | 1,3100 | 5,50% | 28.389.000 | 21.671.000 |
+| 31/12/20X2 | 1,2900 | 5,70% | 29.403.000 | 22.793.000 |
 
-1,2700
+Notas:
 
-500.000.000
+(1) Pagamento de juros = USD 500 milhões * (5,20% + 0,10%) * 365/360
 
-393.701.000
-
-<6.299.000>
-
-31/12/20X1
-
-1,3100
-
-500.000.000
-
-381.679.000
-
-<12.022.000>
-
-31/12/20X2
-
-1,2900
-
-500.000.000
-
-387.597.000
-
-5.918.000
-
-USD/EUR à vista
-
-Investimento em subsidiária (USD)
-
-1/01/20X0
-
-1,2500
-
-31/12/20X0
-
-Data
-
-Investimento em subsidiária
-
-Neste caso, as variações no valor justo do instrumento de hedge são exatamente iguais aos do item hedgeado. Esta coincidência deve-se a dois motivos: (1) ambas estavam baseadas em em taxas variáveis e (2) as taxas de juros eram redefinidas em cada início do período de juros. O fluxo dos juros que a ABC pagou durante a vida do CCS seguem abaixo: Data
-
-USD/EUR à vista
-
-Taxa Libor USD
-
-Pagamento de juros em USD
-
-Equivalente em EUR
-
-31/12/20X0
-
-1,2700
-
-5,20%
-
-26.868.000 (1)
-
-21.156.000 (2)
-
-31/12/20X1
-
-1,3100
-
-5,50%
-
-28.389.000
-
-21.671.000
-
-31/12/20X2
-
-1,2900
-
-5,70%
-
-29.403.000
-
-22.793.000
-
-Notas: (1)
-
-Pagamento de juros = USD 500 milhões * (5,20% + 0,10%) * 365/360
-
-(2)
-
-Equivalente em EUR = Pagamento de juros/ à vista = 26.868.000/1,27
+(2) Equivalente em EUR = Pagamento de juros/ à vista = 26.868.000/1,27
 
 O fluxo de juros que a ABC recebeu durante a vida do CCS segue abaixo:
 
-Data
+| Data | Taxa Euribor EUR | Juros recebidos (em EUR) |
+| --- | --- | --- |
+| 31/12/20X0 | 4,00% | 16.222.000 (1) |
+| 31/12/20X1 | 4,20% | 17.033.000 |
 
-Taxa Euribor EUR
-
-Juros recebidos (em EUR)
-
-31/12/20X0
-
-4,00%
-
-16.222.000 (1)
-
-31/12/20X1
-
-4,20%
-
-17.033.000
+CPC 14
 
 71
 
+| 31/12/20X2 | 4,40% | 17.844.000 |
+| --- | --- | --- |
+
+Nota:
+
+(1) Juros Recebidos = EUR 400 milhões * 4,00% * 365/360
+
+Lançamentos contábeis
+
+Assumindo que a empresa ABC fecha seus livros no fim do ano, os lançamentos contábeis relativos ao hedge seguem:
+
+1) Contabilizar a negociação do CCS em 1º de janeiro de 20X0:
+
+Nenhum lançamento nas demonstrações contábeis foi necessário uma vez que o valor justo do CCS era zero.
+
+2) Contabilizar o fechamento do período contábil em 31 de dezembro de 20X0:
+
+A perda no investimento na subsidiária no valor de EUR 6.299.000 durante o período quando traduzido para euros:
+
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Tradução da diferença (eqüidade) | € 6.299.000 |  |
+| Investimento em subsidiária (ativo) |  | € 6.299.000 |
+
+A mudança no valor justo do CCS desde que a última avaliação foi um ganho de € 6.299.000. Como o hedge não teve inefetividade, toda a variação também foi contabilizada na conta de tradução da diferença:
+
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Valor justo do derivativo (ativo) | € 6.299.000 |  |
+| Tradução da diferença (eqüidade) |  | € 6.299.000 |
+
 CPC 14
-
-31/12/20X2
-
-4,40%
-
-17.844.000
-
-Nota: (1)
-
-Juros Recebidos = EUR 400 milhões * 4,00% * 365/360
-
-Lançamentos contábeis Assumindo que a empresa ABC fecha seus livros no fim do ano, os lançamentos contábeis relativos ao hedge seguem: 1)
-
-Contabilizar a negociação do CCS em 1º de janeiro de 20X0:
-
-Nenhum lançamento nas demonstrações contábeis foi necessário uma vez que o valor justo do CCS era zero. 2)
-
-Contabilizar o fechamento do período contábil em 31 de dezembro de 20X0:
-
-A perda no investimento na subsidiária no valor de EUR 6.299.000 durante o período quando traduzido para euros: Lançamento
-
-Débito
-
-Tradução da diferença (eqüidade)
-
-Crédito
-
-€ 6.299.000
-
-Investimento em subsidiária (ativo)
-
-€ 6.299.000
-
-A mudança no valor justo do CCS desde que a última avaliação foi um ganho de € 6.299.000. Como o hedge não teve inefetividade, toda a variação também foi contabilizada na conta de tradução da diferença: Lançamento
-
-Débito
-
-Valor justo do derivativo (ativo)
-
-Crédito
-
-€ 6.299.000
-
-Tradução da diferença (eqüidade)
 
 72
 
-€ 6.299.000 CPC 14
+Sob o CCS, a companhia pagou em 31 de dezembro de 20X0, juros em dólares equivalentes a EUR 21.156.000, e recebeu juros em EUR no valor de EUR 16.222.000:
 
-Sob o CCS, a companhia pagou em 31 de dezembro de 20X0, juros em dólares equivalentes a EUR 21.156.000, e recebeu juros em EUR no valor de EUR 16.222.000: Lançamento
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Despesa com juros | € 21.156.000 |  |
+| Juros a pagar (passivo) |  | € 21.156.000 |
+| Juros a pagar (passivo) | € 21.156.000 |  |
+| Caixa (ativo) |  | € 21.156.000 |
+| Juros a receber (ativo) | € 16.222.000 |  |
+| Receita financeira |  | € 16.222.000 |
+| Caixa (ativo) | € 16.222.000 |  |
+| Juros a receber (ativo) |  | € 16.222.000 |
 
-Débito
+3) Contabilizar o fechamento do período contábil em 31 de dezembro de 20X1:
 
-Despesa com juros
+A perda no valor de EUR 12.022.000 no investimento na subsidiária durante o período traduzido para EUR:
 
-€ 21.156.000
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Tradução da diferença (equidade) | € 12.0222.000 |  |
+| Investimento em subsidiária (ativo) |  | € 12.0222.000 |
 
-Juros a pagar (passivo)
+A mudança no valor justo do CCS desde que a última avaliação foi um ganho de € 12.022.000. Como o hedge não teve inefetividade, toda a variação também foi contabilizada na conta de tradução da diferença:
 
-€ 21.156.000
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Valor justo do derivativo (ativo) | € 12.022.000 |  |
+| Tradução da diferença (eqüidade) |  | € 12.0222.000 |
 
-Juros a pagar (passivo)
+CPC 14
 
-€ 21.156.000
+73
 
-Caixa (ativo)
+Sob o CCS, a companhia pagou em 31 de dezembro de 20X1 juros em dólares equivalentes a EUR 21.671.000 e recebeu juros em EUR no valor de EUR 17.033.000:
 
-€ 21.156.000
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Despesa com juros | € 21.671.000 |  |
+| Juros a pagar (passivo) |  | € 21.671.000 |
+| Juros a pagar (passivo) | € 21.671.000 |  |
+| Caixa (ativo) |  | € 21.671.000 |
+| Juros a receber (ativo) | € 17.033.000 |  |
+| Receita financeira |  | € 17.033.000 |
+| Caixa (ativo) | € 17.033.000 |  |
+| Juros a receber (ativo) |  | € 17.033.000 |
 
-Juros a receber (ativo)
-
-€ 16.222.000
-
-Receita financeira
-
-€ 16.222.000
-
-Caixa (ativo)
-
-€ 16.222.000
-
-Juros a receber (ativo)
-
-3)
-
-Crédito
-
-€ 16.222.000
-
-Contabilizar o fechamento do período contábil em 31 de dezembro de 20X1:
-
-A perda no valor de EUR 12.022.000 no investimento na subsidiária durante o período traduzido para EUR: Lançamento
-
-Débito
-
-Tradução da diferença (equidade)
-
-Crédito
-
-€ 12.0222.000
-
-Investimento em subsidiária (ativo)
-
-€ 12.0222.000
-
-A mudança no valor justo do CCS desde que a última avaliação foi um ganho de € 12.022.000. Como o hedge não teve inefetividade, toda a variação também foi contabilizada na conta de tradução da diferença: Lançamento
-
-Débito
-
-Valor justo do derivativo (ativo)
-
-Crédito
-
-€ 12.022.000
-
-Tradução da diferença (eqüidade) 73
-
-€ 12.0222.000 CPC 14
-
-Sob o CCS, a companhia pagou em 31 de dezembro de 20X1 juros em dólares equivalentes a EUR 21.671.000 e recebeu juros em EUR no valor de EUR 17.033.000: Lançamento
-
-Débito
-
-Despesa com juros
-
-€ 21.671.000
-
-Juros a pagar (passivo)
-
-€ 21.671.000
-
-Juros a pagar (passivo)
-
-€ 21.671.000
-
-Caixa (ativo)
-
-€ 21.671.000
-
-Juros a receber (ativo)
-
-€ 17.033.000
-
-Receita financeira
-
-€ 17.033.000
-
-Caixa (ativo)
-
-€ 17.033.000
-
-Juros a receber (ativo)
-
-4)
-
-Crédito
-
-€ 17.033.000
-
-Contabilizar o fechamento do período contábil em 31 de dezembro de 20X2:
+4) Contabilizar o fechamento do período contábil em 31 de dezembro de 20X2:
 
 A ganho no valor de EUR 5.918.000 no investimento na subsidiária durante o período traduzido para EUR:
 
-Lançamento
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Investimento em Subsidiária (ativo) | € 5.918.000 |  |
+| Tradução da diferença (equidade) |  | € 5.918.000 |
 
-Débito
+A mudança no valor justo do CCS desde que a última avaliação foi uma perda de € 5.918.000. Como o hedge não teve inefetividade, toda a variação também foi contabilizada na conta de tradução da diferença:
 
-Investimento em Subsidiária (ativo)
-
-Crédito
-
-€ 5.918.000
-
-Tradução da diferença (equidade)
-
-€ 5.918.000
-
-A mudança no valor justo do CCS desde que a última avaliação foi uma perda de € 5.918.000. Como o hedge não teve inefetividade, toda a variação também foi contabilizada na conta de tradução da diferença: Lançamento
-
-Débito
-
-Tradução da diferença (eqüidade)
-
-Crédito
-
-€ 5.918.000 74
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Tradução da diferença (eqüidade) | € 5.918.000 |  |
 
 CPC 14
 
-Valor justo do derivativo (ativo)
+74
 
-€ 5.918.000
+| Valor justo do derivativo (ativo) |  | € 5.918.000 |
+| --- | --- | --- |
 
-Sob o CCS, a companhia pagou em 31 de dezembro de 20X2 juros em dólares equivalentes a EUR 22.793.000 e recebeu juros em EUR no valor de EUR 17.844.000: Lançamento
+Sob o CCS, a companhia pagou em 31 de dezembro de 20X2 juros em dólares equivalentes a EUR 22.793.000 e recebeu juros em EUR no valor de EUR 17.844.000:
 
-Débito
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Despesa com juros (P&amp;L) | € 22.793.000 |  |
+| Juros a pagar (passivo) |  | € 22.793.000 |
+| Juros a pagar (passivo) | € 22.793.000 |  |
+| Caixa (ativo) |  | € 22.793.000 |
+| Juros a receber (ativo) | € 17.844.000 |  |
+| Receita financeira (P&amp;L) |  | € 17.844.000 |
+| Caixa (ativo) | € 17.844.000 |  |
+| Juros a receber (ativo) |  | € 17.844.000 |
 
-Despesa com juros (P&L)
+No vencimento do CCS, a ABC recebeu um montante referente à liquidação de EUR 12.403.000:
 
-Crédito
+| Lançamento | Débito | Crédito |
+| --- | --- | --- |
+| Caixa (ativo) | € 12.403.000 |  |
+| Valor justo do derivativo (ativo) |  | € 12.403.000 |
 
-€ 22.793.000
+Comentários finais
 
-Juros a pagar (passivo)
+1. Neste caso o hedge foi muito bem. Conforme o valor do investimento declinava, devido à depreciação do dólar perante o EUR, vinha a compensação pela mudança no valor justo do CCS. Entretanto, três comentários podem ser notados:
 
-€ 22.793.000
-
-Juros a pagar (passivo)
-
-€ 22.793.000
-
-Caixa (ativo)
-
-€ 22.793.000
-
-Juros a receber (ativo)
-
-€ 17.844.000
-
-Receita financeira (P&L)
-
-€ 17.844.000
-
-Caixa (ativo)
-
-€ 17.844.000
-
-Juros a receber (ativo)
-
-€ 17.844.000
-
-No vencimento do CCS, a ABC recebeu um montante referente à liquidação de EUR 12.403.000: Lançamento
-
-Débito
-
-Caixa (ativo)
-
-Crédito
-
-€ 12.403.000
-
-Valor justo do derivativo (ativo)
-
-€ 12.403.000
-
-Comentários finais 1.
-
-Neste caso o hedge foi muito bem. Conforme o valor do investimento declinava, devido à depreciação do dólar perante o EUR, vinha a compensação pela mudança no valor justo do CCS. Entretanto, três comentários podem ser notados:
+CPC 14
 
 75
-
-CPC 14
 
 2.
 

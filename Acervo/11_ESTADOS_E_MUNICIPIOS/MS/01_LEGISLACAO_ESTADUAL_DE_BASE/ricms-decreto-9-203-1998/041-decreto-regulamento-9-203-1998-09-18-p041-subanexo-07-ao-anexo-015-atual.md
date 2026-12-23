@@ -52,6 +52,15 @@ II - modelos C e D anexos, destinados à apuração do valor do crédito a ser m
 
 III - modelo previsto pela Escrituração Fiscal Digital – EFD, instituída por meio do Ajuste SINIEF 02/09, de 3 de abril de 2009, destinado à apuração do valor do crédito a ser mensalmente apropriado, nos termos do art. 20, § 5º, da Lei Complementar n º 87, de 13 de setembro de 1996, na redação dada pela Lei Complementar n º 102, de 11 de julho de 2000. (Acrescentado pelo Decreto nº 13.022/2010. Efeitos a partir de 1º.09.2010.)
 
+<!-- figura a27d1465866b -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Texto: campos de numeração do formulário
+>
+> - ANO ______
+> - Nº ______
+
 **§ 1º** O documento fiscal relativo a bem do ativo permanente, além de sua escrituração nos livros próprios, deve ser escriturado, também, no CIAP.
 
 **§ 2º** Na hipótese do inciso II do caput deste artigo, o crédito de ICMS a que se refere este artigo:

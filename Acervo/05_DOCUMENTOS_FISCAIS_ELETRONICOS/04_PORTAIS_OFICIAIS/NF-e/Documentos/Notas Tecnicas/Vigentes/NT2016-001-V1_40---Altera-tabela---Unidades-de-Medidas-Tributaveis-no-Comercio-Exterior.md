@@ -1,6 +1,6 @@
 # NT2016-001-V1_40---Altera-tabela---Unidades-de-Medidas-Tributaveis-no-Comercio-Exterior
 
-> Conversão automática do PDF original `NT2016-001-V1_40---Altera-tabela---Unidades-de-Medidas-Tributaveis-no-Comercio-Exterior.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT2016-001-V1_40---Altera-tabela---Unidades-de-Medidas-Tributaveis-no-Comercio-Exterior.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -28,18 +28,24 @@ Versão 1.40 16 de Julho de 2018
 |  | Nota Fiscal eletrônica NT 2016.001 (Tabela de Unidades de Medidas Tributáveis no Comércio Exterior) |
 | --- | --- |
 
+1. Histórico de Alteração:
+
 | Versão 1.10 | Incluir regra de validação I14-10 e nota orientando para não diferenciar o uso de maiúsculas e minúsculas. |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Versão 1.20 | Adiar para 28/04/2017 e 03/07/2017, respectivamente, os prazos de homologação e de implantação da NT 2016.001 e NT 2016.001 – V1.10. |  |  |  |  |  |
 | Versão 1.30 |  | Divulgar nova Tabela de Unidade de Medidas Tributáveis no |  |  |  |  |
 |  |  | Comércio Exterior - Utrib, retornando as medidas usadas |  |  |  |  |
 |  |  | anteriormente para 585 códigos. |  |  |  |  |
-| Versão 1.40 |  | Alterar de Kg para M | 3 | a | Unidade de Medidas Tributáveis no |  |
+| Versão 1.40 |  | Alterar de Kg para M3 |  | a | Unidade de Medidas Tributáveis no |  |
 |  |  | Comércio Exterior – Utrib das NCMs |  |  |  | 4409.2200 e a 4409.2900. |
 
 Versão 1.40:
 
-|  | 3 | a Unidade de Medidas Tributáveis no |
+Na “Tabela NCM e respectiva Utrib (comércio exterior)”, disponível no Portal da NF-e, aba
+
+“Documentos”, opção “Diversos”, alterar de Kg para M3 Comércio Exterior – Utrib das NCMs
+
+|  |  | a Unidade de Medidas Tributáveis no |
 | --- | --- | --- |
 | 4409.2200 e 4409.2900. |  |  |
 
@@ -62,23 +68,25 @@ Mi nuta
 | no comércio exterior. Entretanto, em virtude de dificuldades relatadas pelo setor privado e |  |  |  |
 | outras ocasionadas a alguns processos –relacionados ao SISCOMEX e de responsabilidade |  |  |  |
 | da Secretaria da Receita Federal do Brasil (RFB) e da Secretaria de Comércio Exterior |  |  |  |
-| Secex), será necessário reverter 585 dos mais de 10 mil códigos da tabela para as medidas |  |  |  |
+| (Secex), será necessário reverter 585 dos mais de 10 mil códigos da tabela para as medidas |  |  |  |
 | usadas anteriormente. A nova tabela está disponível no Portal da NF-e |  |  |  |
-| www.nfe.fazenda.gov.br |  | ) na aba “Documentos”, opções “Diversos”. A tabela está com 2 |  |
+| (www.nfe.fazenda.gov.br) |  | na aba “Documentos”, opções “Diversos”. A tabela está com 2 |  |
 | planilhas: a primeira apresenta todos os NCM e respectivas Utrib a vigorar a partir de |  |  |  |
 | 03/07/2017. A segunda planilha destaca quais foram os 585 códigos que retornaram para as |  |  |  |
 | medidas usadas anteriormente. |  |  |  |
 
 |  | A RFB e a Secex trabalharão para que seja possível, em data futura, que 100% da |  |
 | --- | --- | --- |
-| abela da UME e da Utrib estejam padronizadas conforme unidades de medidas |  |  |
-| ecomendadas pela OMA. |  |  |
+| tabela da UME e da Utrib estejam padronizadas conforme unidades de medidas |  |  |
+| recomendadas pela OMA. |  |  |
 
 2. Introdução
 
-Esta nota técnica tem como objetivo adequar a NF-e ao Projeto do Portal Único do Comércio Exterior, padronizando a Tabela de Unidades de Medidas Tributáveis no Comércio Exterior, conforme o código NCM (Nomenclatura Comum do Mercosul) da
+Esta nota técnica tem como objetivo adequar a NF-e ao Projeto do Portal Único do Comércio Exterior, padronizando a Tabela de Unidades de Medidas Tributáveis no
 
-| (Nomenclatura Comum do Mercosul | ) |  |
+Comércio Exterior, conforme o código NCM da
+
+| (Nomenclatura Comum do Mercosul) |  |  |
 | --- | --- | --- |
 
 
@@ -97,30 +105,34 @@ Sua missão é melhorar a eficácia e a eficiência das Aduanas em suas atividad
 
 O Brasil é representado na OMA pela Secretaria da Receita Federal do Brasil (RFB) com o apoio do Ministério das Relações Exteriores (MRE).
 
-O SH (Sistema Harmonizado) ou Sistema Harmonizado de Designação e Codificação de Mercadoria é um sistema de classificação internacional de mercadorias, criado e mantido pela OMA, que contém uma estrutura de códigos com a descrição de características específicas dos produtos, como por exemplo, materiais que o compõe e sua aplicação, para ser utilizado pelos fabricantes, transportadores, exportadores, importadores e alfândegas, de maneira a permitir uma classificação uniformizada das mercadorias no mercado internacional. Esse sistema é utilizado por mais de 190 países para elaborar suas tarifas aduaneiras e estabelecer estatísticas comerciais internacionais. Mais de 98% das mercadorias comercializadas no mundo são classificadas com base na nomenclatura do SH.
+O SH (Sistema Harmonizado) ou Sistema Harmonizado de Designação e Codificação de
 
-| Mercadoria é um sistema de classificação internacional de mercadorias, criado e mantido pela OMA, que contém uma estrutura de códigos com a descrição de características |  | internacional | de mercadorias, criado e mantido |  |
+| Mercadoria é um sistema de classificação pela OMA, |  | internacional | de mercadorias, criado e mantido |  |
 | --- | --- | --- | --- | --- |
 |  | que contém uma estrutura de códigos com a descrição de características |  |  |  |
 | específicas dos produtos, como por exemplo, materiais que o compõe e sua aplicação, |  |  |  | para |
 
+ser utilizado pelos fabricantes, transportadores, exportadores, importadores e alfândegas, de maneira a permitir uma classificação uniformizada das mercadorias no mercado internacional. Esse sistema é utilizado por mais de 190 países para elaborar suas tarifas aduaneiras e estabelecer estatísticas comerciais internacionais. Mais de 98% das mercadorias comercializadas no mundo são classificadas com base na nomenclatura do SH.
+
 Mi nuta
 
-| O | SH | possibilita a classificação de todo e qualquer produto em um | código de 6 dígitos | . |
+| O | SH | possibilita a classificação de todo e qualquer produto em um | código de 6 dígitos. |  |
 | --- | --- | --- | --- | --- |
-
-A NCM foi criada no âmbito do Mercosul, para uso próprio do bloco, e teve como base o SH e serviu de base para a criação da tarifa aduaneira utilizada pelos países do Mercosul, denominada Tarifa Externa Comum (TEC). O código NCM é um código de 8 dígitos.
 
 | A | NCM | foi criada no âmbito do Mercosul, para uso próprio do bloco, e teve como base o |  | SH |
 | --- | --- | --- | --- | --- |
 
-| . O | código | NCM | é um | código de 8 dígitos | . |
+e serviu de base para a criação da tarifa aduaneira utilizada pelos países do Mercosul,
+
+denominada Tarifa Externa Comum (TEC).
+
+| O | código | NCM | é um | código de 8 dígitos. |  |
 | --- | --- | --- | --- | --- | --- |
 
 | Qualquer mercadoria, importada ou comprada no Brasil, deve ter um código |  |  | NCM | na sua |
 | --- | --- | --- | --- | --- |
 | documentação legal (nota fiscal, livros legais, etc.), cujo objetivo é classificar os itens de |  |  |  |  |
-| acordo com regulamentos do Mercosul | . |  |  |  |
+| acordo com regulamentos do Mercosul. |  |  |  |  |
 
 Dos 8 dígitos que compõem a NCM, os 6 primeiros são classificações do SH. Os dois últimos dígitos fazem parte das especificações próprias do Mercosul.
 
@@ -129,6 +141,22 @@ Dos 8 dígitos que compõem a NCM, os 6 primeiros são classificações do SH. O
 
 |  | Nota Fiscal eletrônica NT 2016.001 (Tabela de Unidades de Medidas Tributáveis no Comércio Exterior) |
 | --- | --- |
+
+<!-- figura be66daac9579 -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Diagrama: composição dos 8 dígitos do código NCM
+>
+> Estrutura `00 00 00 0 0`, da esquerda para a direita:
+>
+> | Parte do código | Nome | Significado |
+> |---|---|---|
+> | 1º e 2º dígitos (`00`) | Capítulo | 2 primeiros dígitos do SH |
+> | 3º e 4º dígitos (`00`) | Posição | 4 primeiros dígitos do SH |
+> | 5º e 6º dígitos (`00`) | Subposição | 6 primeiros dígitos do SH |
+> | 7º dígito (`0`) | Item | 7º dígito do NCM |
+> | 8º dígito (`0`) | Subitem | 8º dígito do NCM |
 
 3. Objeto
 
@@ -162,22 +190,29 @@ As datas de início de vigência desta Nota Técnica são:
 
 Versão 1.40:
 
-| Ambiente de Homologação: 23 | /07/2018 |
+| Ambiente de Homologação: | 23/07/2018 |
 | --- | --- |
+
+•
 
 | Ambiente de Produção: | 06/08/2018; |
 | --- | --- |
 
-Observação: A Secretaria da Receita Federal do Brasil – RFB emitirá ato normativo para regulamentar o uso da Tabela de Unidades de Medida Tributáveis no Comércio Exterior a partir de janeiro de 2017.
+•
+
+~~Observação: A Secretaria da Receita Federal do Brasil – RFB emitirá ato normativo para~~ ~~regulamentar o uso da Tabela de Unidades de Medida Tributáveis no Comércio Exterior a~~ ~~partir de janeiro de 2017.~~
 
 5. Regras de Validações de Negócio
 
 | Campo- Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| I14-10 | 55 | Validar a correspondência entre o código NCM e a unidade tributável (tag: uTrib) nas operações com o Comércio Exterior, conforme segue: - Operação de Exportação (tpNF=1-Saída e idDest=3); ou - Operações vinculadas a Mi nuta exportação, CFOP=1501, 2501, 5501, 5502, 5504, 5505, 6501, 6502, 6504 ou 6505 Observação: Tabela de Unidades Tributáveis no Comércio Exterior publicada na aba “Documentos”, opção “Diversos” do Portal Nacional da NF-e (www.nfe.fazenda.gov.br) Nota: O uso diferenciado de maiúsculas ou minúsculas não deve ser considerado na validação. | Obrig | 817 | Rej. | Rejeição: Unidade Tributável incompatível com o NCM informado na operação com Comércio Exterior [nItem:nnn] |
+| I14-10 | 55 | Validar a correspondência entre o código NCM e a unidade tributável (tag: uTrib) nas operações com o Comércio Exterior, conforme segue: - Operação de Exportação (tpNF=1-Saída e idDest=3); ou - Operações vinculadas a exportação, CFOP=1501, 2501, 5501, 5502, 5504, 5505, 6501, 6502, 6504 ou 6505 Observação: Tabela de Unidades Tributáveis no Comércio Exterior publicada na aba “Documentos”, opção “Diversos” do Portal Nacional da NF-e (www.nfe.fazenda.gov.br) Nota: O uso diferenciado de maiúsculas ou minúsculas não deve ser considerado na validação. Mi nuta | Obrig | 817 | Rej. | Rejeição: Unidade Tributável incompatível com o NCM informado na operação com Comércio Exterior [nItem:nnn] |
 
 6. Tabela de códigos de erros e descrições de mensagens de erros
 
 | Código | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- |
-| 817 | Unidade Tributável incompavel com o NCM informado na operação com Comércio Exterior [nItem:nnn] |
+| 817 | Unidade Tributável incompa vel com o NCM informado na operação com Comércio Exterior [nItem:nnn] |
+
+> **Riscado no original (texto retirado nesta versão):** Observação: A Secretaria da Receita Federal do Brasil – RFB emitirá ato normativo para · regulamentar o uso da Tabela de Unidades de Medida Tributáveis no Comércio Exterior a · partir de janeiro de 2017.
+

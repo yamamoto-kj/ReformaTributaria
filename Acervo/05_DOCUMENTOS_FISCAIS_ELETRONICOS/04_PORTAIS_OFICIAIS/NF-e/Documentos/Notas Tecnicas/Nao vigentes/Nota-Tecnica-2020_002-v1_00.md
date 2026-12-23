@@ -1,6 +1,6 @@
 # Nota-Tecnica-2020_002-v1_00
 
-> Conversão automática do PDF original `Nota-Tecnica-2020_002-v1_00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Nota-Tecnica-2020_002-v1_00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -27,7 +27,7 @@ Histórico de Alterações / Cronograma
 
 Versão Histórico de atualizações Implantação Teste Implantação
 
-Produção 1.00 Inclusão dos códigos 163,164 e 165 na tabela de enquadramento do IPI 30/05/2020 11/06/2020
+Produção
 
 | 1.00 | Inclusão dos códigos 163,164 e 165 na tabela de enquadramento do IPI | 30/05/2020 | 11/06/2020 |
 | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ Grupo I(Produtos e Serviços da NF-e)
 
 | # | ID | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 105 | I06 | EXTIPI | E | I01 | N | 0-1 | 2-3 | EX TIPI _ |
+| 105 | I06 | EXTIPI | E | I01 | N | 0-1 | 2-3 | EX_TIPI |
 
 Grupo O(Imposto sobre Produtos Industrializados)
 
@@ -238,7 +238,7 @@ Página 7 / 11
 |  |  | 9.478, de 6 de agosto de 1997 , na Lei nº 12.276, de 30 de junho de 2010, e na Lei nº 12.351, |  |  |  |  |  |  |  |  |
 |  |  | de 22 de dezembro de 2010, por fabricantes desses, beneficiários do Repetro- |  |  |  |  |  |  |  |  |
 |  |  | Industrialização, quando diretamente adquiridos por pessoa jurídica habilitada no Repetro- |  |  |  |  |  |  |  |  |
-|  |  | Sped. | - Instrução Normativa RFB nº 1901, de 17 de julho de 2019. |  |  |  |  |  |  |  |
+|  |  | Sped.- | Instrução Normativa RFB nº 1901, de 17 de julho de 2019. |  |  |  |  |  |  |  |
 |  | Suspensão | O transportador com relação aos produtos tributados que transportar desacompanhados da |  |  |  |  |  |  |  |  |
 |  |  | documentação comprobatória de sua procedência; qualquer possuidor - com relação aos |  |  |  |  |  |  |  |  |
 |  |  | produtos tributados cuja posse mantiver para fins de venda ou industrialização; o industrial ou |  |  |  |  |  |  |  |  |
@@ -246,6 +246,8 @@ Página 7 / 11
 |  |  | às saídas que promover, nas hipóteses e condições estabelecidas pela Secretaria da Receita |  |  |  |  |  |  |  |  |
 |  |  | Federal, |  | nos termos da |  | IN RFB nº 1.081/2010. |  |  |  |  |
 | 301 | Isenção | Produtos industrializados por instituições de educação ou de assistência social, destinados a uso próprio ou a distribuição gratuita a seus educandos ou assistidos - Art. 54 Inciso I do |  |  |  |  |  |  |  |  |
+
+164 165
 
 Página 8 / 11
 

@@ -1,11 +1,11 @@
 # MOC_CTe_VisaoGeral_v4.00
 
-> Conversão automática do PDF original `MOC_CTe_VisaoGeral_v4.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MOC_CTe_VisaoGeral_v4.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Conhecimento de Transporte Eletrônico  Manual de Orientação do Contribuinte
+Projeto Conhecimento de Transporte Eletrônico Manual de Orientação do Contribuinte
 
 Padrões Técnicos de Comunicação do CTe
 
@@ -187,8 +187,6 @@ Versão Publicação Descrição
 | 4.00 | 08/2022 | Versão inicial do MOC 4.00 |
 | --- | --- | --- |
 
-4.00 08/2022 Versão inicial do MOC 4.00
-
 Página 6 / 102
 
 
@@ -238,7 +236,7 @@ Projeto CTe.
 
 2.1 Conceitos
 
-2.1.1 CTe (modelo 57) e CTe Outros Serviços (Modelo 67)  O Conhecimento de Transporte Eletrônico (CTe) é um documento de existência exclusivamente digital,
+2.1.1 CTe (modelo 57) e CTe Outros Serviços (Modelo 67) O Conhecimento de Transporte Eletrônico (CTe) é um documento de existência exclusivamente digital,
 
 emitido e armazenado eletronicamente com o intuito de documentar prestações de serviço de transporte,
 
@@ -287,7 +285,7 @@ saber:
 
  Excesso de Bagagem.
 
-2.1.2 GTVe (modelo 64)  A Guia de Transporte de Valores Eletrônica (GTVe) é um documento de existência exclusivamente
+2.1.2 GTVe (modelo 64) A Guia de Transporte de Valores Eletrônica (GTVe) é um documento de existência exclusivamente
 
 digital, emitido e armazenado eletronicamente com o intuito de documentar prestações de serviço de
 
@@ -299,13 +297,13 @@ A GTVe (modelo 64) substitui a Guia de Transporte de Valores e o Extrato de Fatu
 
 empresas prestadoras de serviço de transporte de valores.
 
-2.1.3 DACTE  O DACTE (Documento Auxiliar do Conhecimento de Transporte Eletrônico) é um documento auxiliar
+2.1.3 DACTE O DACTE (Documento Auxiliar do Conhecimento de Transporte Eletrônico) é um documento auxiliar
 
 impresso em papel e sua especificação/modelos de leiaute encontram-se disponíveis no documento
 
 Anexo II: Manual de Orientações do Contribuinte – DACTE.
 
-2.1.4 Chave de Acesso do CTe  A Chave de Acesso do CTe é composta pelos seguintes campos que se encontram dispersos no
+2.1.4 Chave de Acesso do CTe A Chave de Acesso do CTe é composta pelos seguintes campos que se encontram dispersos no
 
 leiaute do CTe (vide Anexo I):
 
@@ -320,19 +318,19 @@ Código
 
 AAMM da
 
+CNPJ do Emitente
+
 Modelo
+
+Série (serie)
 
 Número
 
 Forma de
 
-DV
-
-CNPJ do Emitente
-
-Série (serie)
-
 Código Numérico
+
+DV
 
 da UF
 
@@ -373,7 +371,7 @@ O Dígito Verificador (DV) irá garantir a integridade da chave de acesso, prote
 
 contra digitações erradas.
 
-2.1.5 Chave Natural do CTe  A Chave Natural do CTe é composta pelos campos de UF, CNPJ/CPF do Emitente, Série e Número
+2.1.5 Chave Natural do CTe A Chave Natural do CTe é composta pelos campos de UF, CNPJ/CPF do Emitente, Série e Número
 
 do CTe, além do modelo do documento fiscal eletrônico e sua forma de emissão. O Sistema de
 
@@ -381,7 +379,7 @@ Autorização de Uso das SEFAZ valida a existência de um CTe previamente autori
 
 pedidos de autorização para CTe com duplicidade da Chave Natural.
 
-2.1.6 Regime Especial da Nota Fiscal Fácil (NFF)  O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de emissão de
+2.1.6 Regime Especial da Nota Fiscal Fácil (NFF) O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de emissão de
 
 documentos fiscais eletrônicos, de vendas de mercadorias e prestação de serviços de transportes,
 
@@ -454,7 +452,7 @@ o Randômico de 8 dígitos
 
  cDV - Dígito Verificador da Chave de Acesso
 
-2.1.7 Provedor de Assinatura e Autorização  O contribuinte emitente de Documento Fiscal Eletrônico, pessoa física ou Microempreendedor
+2.1.7 Provedor de Assinatura e Autorização O contribuinte emitente de Documento Fiscal Eletrônico, pessoa física ou Microempreendedor
 
 Individual - MEI, poderá utilizar os serviços de um Provedor de Assinatura e Autorização de
 
@@ -497,7 +495,7 @@ as regras de validação estabelecidas no MOC. O documento poderá ser autorizad
 
 devendo o PAA guardar o protocolo de autorização e atuar nos casos em que houver rejeição.
 
-2.1.7.1 Assinatura RSA e Geração do DFe pelo PAA  A empresa usuária do serviço de Provedor de Assinatura e Autorização deverá solicitar o vínculo a
+2.1.7.1 Assinatura RSA e Geração do DFe pelo PAA A empresa usuária do serviço de Provedor de Assinatura e Autorização deverá solicitar o vínculo a
 
 um Provedor homologado no portal da SEFAZ Virtual RS, o resultado dessa solicitação entregará
 
@@ -509,7 +507,7 @@ Com a chave privada, a aplicação do PAA deverá assinar o conteúdo do atribut
 
 SignatureValue no formato base64.
 
-A chave pública deverá ser informada no grupo RSAKeyValue no padrão XML Signature para chaves RSA.  Passos a executar:
+A chave pública deverá ser informada no grupo RSAKeyValue no padrão XML Signature para chaves RSA. Passos a executar:
 
 1. Solicitar o vínculo com o Provedor de Assinatura e Autorização no portal DFe da SVRS com CPF do responsável pelo MEI autenticado na plataforma gov.br
 
@@ -538,22 +536,22 @@ vínculo.
 
 2.1.7.2 Estrutura das informações do PAA no XML do DFe
 
-| Tag | Tag |  |  |  | Pai | Descrição | Ele | Tipo | Ocorr. | Tam. | Observação |
+|  | Tag |  |  |  | Pai | Descrição | Ele |  | TipoOcorr. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| infPAA | infPAA |  |  |  | infMDFe | Grupo de Informação do | G |  | 0 - 1 |  |  |
+|  | infPAA |  |  |  | infMDFe | Grupo de Informação do | G |  | 0 - 1 |  |  |
 |  |  |  |  |  |  | Provedor de Assinatura e |  |  |  |  |  |
 |  |  |  |  |  |  | Autorização |  |  |  |  |  |
-| CNPJPAA |  | CNPJPAA |  |  | infPAA | CNPJ do Provedor de Assinatura e | E | C | 1 - 1 | 14 |  |
+|  |  | CNPJPAA |  |  | infPAA | CNPJ do Provedor de Assinatura e | E | C | 1 - 1 | 14 |  |
 |  |  |  |  |  |  | Autorização |  |  |  |  |  |
-| PAASignature |  | PAASignature |  |  | infPAA | Assinatura RSA do Emitente para | G |  | 1 - 1 |  |  |
+|  |  | PAASignature |  |  | infPAA | Assinatura RSA do Emitente para | G |  | 1 - 1 |  |  |
 |  |  |  |  |  |  | DFe gerados por PAA |  |  |  |  |  |
-| SignatureValue |  |  | SignatureValue |  | PAASignature | Assinatura digital padrão RSA | E | B64 | 1 - 1 |  | Converter o atributo Id do DFe para array de bytes e |
+|  |  |  | SignatureValue |  | PAASignature | Assinatura digital padrão RSA | E | B64 | 1 - 1 |  | Converter o atributo Id do DFe para array de bytes e |
 |  |  |  |  |  |  |  |  |  |  |  | assinar com a chave privada do RSA com algoritmo |
 |  |  |  |  |  |  |  |  |  |  |  | SHA1 gerando um valor no formato base64. |
-| RSAKeyValue |  |  | RSAKeyValue |  | PAASignature | Chave Pública no padrão XML RSA | G |  | 1 - 1 |  |  |
+|  |  |  | RSAKeyValue |  | PAASignature | Chave Pública no padrão XML RSA | G |  | 1 - 1 |  |  |
 |  |  |  |  |  |  | Key |  |  |  |  |  |
-| Modulus |  |  |  | Modulus | RSAKeyValue |  | E | B64 | 1 - 1 |  |  |
-| Exponent |  |  |  | Exponent | RSAKeyValue |  | E | B64 | 1 - 1 |  |  |
+|  |  |  |  | Modulus | RSAKeyValue |  | E | B64 | 1 - 1 |  |  |
+|  |  |  |  | Exponent | RSAKeyValue |  | E | B64 | 1 - 1 |  |  |
 
 Página 12 / 102
 
@@ -564,9 +562,9 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 3 Arquitetura de Comunicação com Contribuinte
 
-3.1 Modelo Conceitual  O ambiente autorizador de CTe irá disponibilizar os seguintes serviços:
+3.1 Modelo Conceitual O ambiente autorizador de CTe irá disponibilizar os seguintes serviços:
 
-a) Recepção de CTe (Modelo 57); b) Recepção de CTe Outros Serviços (Modelo 67); c) Recepção de GTVe (modelo 64); d) Consulta da Situação Atual do CTe; e) Consulta do status do serviço; f) Registro de Eventos.  Para cada serviço oferecido existirá um Web Service específico. O fluxo de comunicação é sempre
+a) Recepção de CTe (Modelo 57); b) Recepção de CTe Outros Serviços (Modelo 67); c) Recepção de GTVe (modelo 64); d) Consulta da Situação Atual do CTe; e) Consulta do status do serviço; f) Registro de Eventos. Para cada serviço oferecido existirá um Web Service específico. O fluxo de comunicação é sempre
 
 iniciado pelo aplicativo do contribuinte através do envio de uma mensagem ao Web Service com a
 
@@ -582,6 +580,24 @@ serviço é concluído na mesma conexão, com a devolução de uma mensagem cont
 
 do processamento do serviço solicitado.
 
+<!-- figura fb7557faa1f1 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Diagrama: Arquitetura de Comunicação – Visão Conceitual (CT-e)
+>
+> - **Contribuinte** (contorno tracejado):
+>   - Cliente CTe (ERP ou software específico)
+>   - base de dados `CTe`
+>   - Aplicativo de Faturamento (ERP ou software específico)
+> - **Fluxo de Comunicação** por `HTTPS`: seta larga do Contribuinte para o Ambiente Autorizador.
+> - **Ambiente Autorizador** (contorno tracejado):
+>   - Web Services: Serviços Síncronos (três pontos de entrada)
+>   - Transações: seta dupla entre os Serviços Síncronos e a Aplicação CTe
+>   - Aplicação CTe, ligada por seta dupla à base de dados `CTe`
+>
+> Só há serviços síncronos: a figura não traz serviços assíncronos nem filas de mensagens.
+
 Arquitetura de Comunicação – Visão Conceitual
 
 Contribuinte Ambiente Autorizador
@@ -594,6 +610,8 @@ Web Services Transações
 Serviços Síncronos
 
 Cliente CTe
+
+Fluxo de Comunicação
 
 ( ERP ou software específico )
 
@@ -614,7 +632,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 3.2 Padrões Técnicos
 
-3.2.1 Padrão de documento XML  a) Padrão de Codificação
+3.2.1 Padrão de documento XML a) Padrão de Codificação
 
 A especificação do documento XML adotada é a recomendação W3C para XML 1.0, disponível em
 
@@ -739,7 +757,7 @@ Página 15 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-3.2.2 Padrão de Comunicação  A comunicação entre o contribuinte e a Secretaria de Fazenda Estadual será baseada em Web
+3.2.2 Padrão de Comunicação A comunicação entre o contribuinte e a Secretaria de Fazenda Estadual será baseada em Web
 
 Services disponíveis no Portal da Secretaria de Fazenda Estadual de circunscrição do contribuinte,
 
@@ -816,7 +834,7 @@ ser utilizado para assinar a chave de acesso do CTe na geração do QR Code na h
 
 emissão em contingência, conforme será descrito em item futuro deste manual.
 
-3.2.4 Padrão da Assinatura Digital  As mensagens enviadas ao Ambiente Autorizador são documentos eletrônicos elaborados no padrão
+3.2.4 Padrão da Assinatura Digital As mensagens enviadas ao Ambiente Autorizador são documentos eletrônicos elaborados no padrão
 
 XML e devem ser assinados digitalmente com um certificado digital que contenha o CNPJ do
 
@@ -863,8 +881,8 @@ http://www.w3.org/TR/xmldsig-core/, que tem o seguinte leiaute:
 | XS07 Reference G XS02 - 1-1 Grupo de Reference |  |  |  |  |  |  |
 | XS08 URI A XS07 C 1-1 Atributo URI da tag Reference |  |  |  |  |  |  |
 | XS10 Transforms G XS07 - 1-1 Grupo do algorithm de Transform |  |  |  |  |  |  |
-| XS11 unique Transf Alg RC XS10 - 1-1 Regra para o atributo Algorithm do Transform ser único. |  |  |  |  |  |  |
-| _ _ XS12 Transform G XS10 - 2-2 Grupo de Transform |  |  |  |  |  |  |
+| XS11 unique_Transf_Alg RC XS10 - 1-1 Regra para o atributo Algorithm do Transform ser único. |  |  |  |  |  |  |
+| XS12 Transform G XS10 - 2-2 Grupo de Transform |  |  |  |  |  |  |
 
 Página 17 / 102
 
@@ -932,7 +950,7 @@ Página 18 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-3.2.5 Validação da Assinatura Digital pelo Ambiente Autorizador  Para a validação da assinatura digital, seguem as regras que serão adotadas pelo Ambiente
+3.2.5 Validação da Assinatura Digital pelo Ambiente Autorizador Para a validação da assinatura digital, seguem as regras que serão adotadas pelo Ambiente
 
 Autorizador:
 
@@ -977,7 +995,7 @@ revogados disponível no momento da conferência da assinatura.
 | Padrão de certificado digital X.509 versão 3, emitido por Autoridade Certificadora credenciada pela Infra- estrutura de Chaves Públicas Brasileira – ICP-Brasil, do tipo A1 ou A3, devendo conter o CNPJ do proprietário do certificado digital. Para assinatura de mensagens, utilizar o certificado digital de estabelecimentos da empresa emissora do CTe. Para transmissão, utilizar o certificado digital do responsável pela transmissão. |  |
 | Padrão de assinatura digital XML Digital Signature, Enveloped, com certificado digital X.509 versão 3, com chave privada de 1024 bits, com padrões de criptografia assimétrica RSA, algoritmo message digest SHA-1 e utilização das transformações Enveloped e C14N. |  |
 | Validação de assinatura digital Será validada além da integridade e autoria, a cadeia de confiança com a validação das LCRs. |  |
-| Padrões de preenchimento Campos não obrigatórios do Schema que não possuam conteúdo terão suas tags XML suprimidas no arquivo XML. Máscara de números decimais e datas estão definidas no Schema XML. Nos campos numéricos inteiro, não incluir a vírgula ou ponto decimal. Nos campos numéricos com casas decimais, utilizar o “ponto decimal” na separação da parte inteira. |  |
+| Padrões de preenchimento XML Campos não obrigatórios do Schema que não possuam conteúdo terão suas tags suprimidas no arquivo XML. Máscara de números decimais e datas estão definidas no Schema XML. Nos campos numéricos inteiro, não incluir a vírgula ou ponto decimal. Nos campos numéricos com casas decimais, utilizar o “ponto decimal” na separação da parte inteira. |  |
 
 Página 19 / 102
 
@@ -986,15 +1004,28 @@ Página 19 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-3.3 Modelo Operacional  A forma de processamento das solicitações de serviços no CTe será síncrona, com o atendimento
+3.3 Modelo Operacional A forma de processamento das solicitações de serviços no CTe será síncrona, com o atendimento
 
 da solicitação de serviço realizado na mesma conexão.
 
 A seguir, o fluxo simplificado de funcionamento:
 
+<!-- figura 548a37ddc2d2 -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviço de Implementação Síncrona
+>
+> Participantes: **Contribuinte** (Aplicativo Cliente) e **Secretaria de Fazenda Estadual** (Web Service e Processamento de Serviços).
+>
+> 1. Aplicativo Cliente → Web Service: (1) Solicitação de serviço
+> 2. Web Service → Processamento de Serviços: (2) Solicitação de serviço
+> 3. Processamento de Serviços → Web Service: (3) Resultado
+> 4. Web Service → Aplicativo Cliente: (4) Resultado
+
 Serviço de Implementação Síncrona
 
-| Contribuinte Secretaria de Fazenda Estadual (1) Solicitação de serviço (2) Solicitação de serviço Processamento Aplicativo Web Service de Serviços Cliente (4) Resultado (3) Resultado |  |  |
+| Web Service Processamento de Serviços (2) Solicitação de serviço (3) Resultado Contribuinte |  |  |
 | --- | --- | --- |
 |  | Secretaria de Fazenda Estadual |  |
 
@@ -1040,12 +1071,13 @@ outra mensagem, encerra a conexão.
 
 3.4 Padrão de Mensagens dos Web Services
 
-3.4.1 Informações de controle e área de dados das mensagens  A informação armazenada na área de dados &lt;Body&gt; é um documento que deve atender o leiaute
+3.4.1 Informações de controle e área de dados das mensagens A informação armazenada na área de dados &lt;Body&gt; é um documento que deve atender o leiaute
 
 definido na documentação do Web Service acessado:
 
 Página 20 / 102
 
+> **Riscado no original (texto retirado nesta versão):** Secretaria de Fazenda Estadual
 
 <!-- página 21 -->
 
@@ -1057,9 +1089,9 @@ mensagem deverá ser compactada no padrão GZip, onde o resultado da compactaç�
 
 para Base64, reduzindo o tamanho da mensagem em aproximadamente 70%, conforme abaixo:
 
-&lt;soap12:Body&gt; &lt;cteDadosMsg xmlns="http://www.portalfiscal.inf.br/cte/wsdl/CTeRecepcaoSinc"&gt;string&lt;/cteDadosMsg&gt; &lt;/soap12:Body&gt;  Para os demais serviços a mensagem deverá utilizar XML sem compactação.
+&lt;soap12:Body&gt; &lt;cteDadosMsg xmlns="http://www.portalfiscal.inf.br/cte/wsdl/CTeRecepcaoSinc"&gt;string&lt;/cteDadosMsg&gt; &lt;/soap12:Body&gt; Para os demais serviços a mensagem deverá utilizar XML sem compactação.
 
-3.4.2 Validação da estrutura XML das Mensagens dos Web Services  As informações são enviadas ou recebidas dos Web Services através de mensagens no padrão XML
+3.4.2 Validação da estrutura XML das Mensagens dos Web Services As informações são enviadas ou recebidas dos Web Services através de mensagens no padrão XML
 
 definido na documentação de cada Web Service.
 
@@ -1089,7 +1121,7 @@ mensagens no leiaute em vigor, devendo ainda informar a versão do leiaute da es
 
 mensagem na TAG correspondente em cada mensagem.
 
-3.4.3 Schemas XML das Mensagens dos Web Services  Toda mudança de leiaute das mensagens dos Web Services implica na atualização do seu respectivo
+3.4.3 Schemas XML das Mensagens dos Web Services Toda mudança de leiaute das mensagens dos Web Services implica na atualização do seu respectivo
 
 Schema XML. A identificação da versão dos Schemas será realizada com o acréscimo do número
 
@@ -1132,7 +1164,7 @@ Técnica do ENCAT e poderão ocorrer sempre que se fizerem necessárias.
 
 3.5 Versão dos Schemas XML
 
-3.5.1 Liberação das versões dos schemas para o CTe  Os schemas válidos para o CTe serão disponibilizados no sítio nacional do Projeto
+3.5.1 Liberação das versões dos schemas para o CTe Os schemas válidos para o CTe serão disponibilizados no sítio nacional do Projeto
 
 (www.cte.fazenda.gov.br) ou no portal da SVRS (dfe-portal.svrs.rs.gov.br/cte), e serão liberados
 
@@ -1173,7 +1205,7 @@ Para identificar quais os schemas que sofreram alteração em um determinado pac
 
 se comparar o número da versão do schema deste pacote com o do pacote anterior.
 
-3.5.2 Correção de Pacote de Liberação  Em alguma situação pode surgir a necessidade de correção de um Schema XML por um erro de
+3.5.2 Correção de Pacote de Liberação Em alguma situação pode surgir a necessidade de correção de um Schema XML por um erro de
 
 implementação de regra de validação, obrigatoriedade de campo, nome de tag divergente do definido
 
@@ -1193,13 +1225,13 @@ como por exemplo: CTe_PL_4.00a.ZIP, indicando que se trata da primeira versão c
 
 CTe_PL_4.00.ZIP.
 
-3.5.3 Divulgação de novos Pacotes de Liberação  A divulgação de novos pacotes de liberação ou atualizações de pacote de liberação será realizada
+3.5.3 Divulgação de novos Pacotes de Liberação A divulgação de novos pacotes de liberação ou atualizações de pacote de liberação será realizada
 
 através da publicação de Notas Técnicas no Portal Nacional do CTe com as informações necessárias
 
 para a implementação dos novos pacotes de liberação.
 
-3.5.4 Controle de Versão  O controle de versão de cada um dos schemas válidos do CTe compreende uma definição nacional:
+3.5.4 Controle de Versão O controle de versão de cada um dos schemas válidos do CTe compreende uma definição nacional:
 
 Qual a versão vigente (versão mais atualizada)?
 
@@ -1232,13 +1264,13 @@ Mensagens recebidas com uma versão de leiaute não suportada serão rejeitadas 
 
 mensagem de erro específica na versão do leiaute de resposta mais recente em uso.
 
-3.6 Schema XML – estrutura genérica e estrutura específica do modal  A estrutura do Schema XML do CTe foi criada como sendo composta de uma parte genérica do
+3.6 Schema XML – estrutura genérica e estrutura específica do modal A estrutura do Schema XML do CTe foi criada como sendo composta de uma parte genérica do
 
 schema e uma parte específica para cada modal, com o objetivo de criar uma maior independência
 
 entre os modais, onde uma alteração no leiaute específico para um modal não repercuta nos demais.
 
-3.6.1 Parte Genérica  A estrutura genérica é a parte que possui os campos (tags) de uso comum a serem utilizados por
+3.6.1 Parte Genérica A estrutura genérica é a parte que possui os campos (tags) de uso comum a serem utilizados por
 
 todos os modais.
 
@@ -1247,6 +1279,24 @@ Para alcançar este objetivo foi criada no schema XML do CTe uma estrutura gené
 elemento do tipo any que permite a inserção do XML específico do modal, conforme demonstrado
 
 na figura a seguir:
+
+<!-- figura ee0a96d13db8 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Diagrama: Parte do grupo `infCTeNorm` do CT-e, com destaque no XML do modal
+>
+> Recorte da árvore. Uma seta vermelha aponta para o elemento `any` de `infModal`.
+>
+> - `infCTeNorm`: Grupo de informações do CT-e Normal e Substituto. Filhos em ordem:
+>   - `infCarga`: Informações da Carga do CT-e (obrigatório; tem filhos não mostrados)
+>   - `infDoc` (opcional): Informações dos documentos transportados pelo CT-e. Opcional para Redespacho Intermediario e Serviço vinculado a multimodal. (tem filhos não mostrados)
+>   - `docAnt` (opcional): Documentos de Transporte Anterior (tem filhos não mostrados)
+>   - `seg` (opcional, `0..∞`): Informações de Seguro da Carga (tem filhos não mostrados)
+>   - `infModal`: Informações do modal (obrigatório)
+>     - atributo `versaoModal`: Versão do leiaute específico para o Modal
+>     - `any` (sequência): XML do modal. Insira neste local o XML específico do modal (rodoviário, aéreo, ferroviário, aquaviário ou dutoviário).
+>   - `peri` (opcional, `0..∞`; tem filhos não mostrados)
 
 A versão do schema XML a ser utilizada na parte específica do modal será identificada com um
 
@@ -1259,7 +1309,19 @@ Página 24 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-3.6.2 Parte Específica para cada Modal  A estrutura específica é a parte que possui os campos (tags) exclusivos do modal.
+<!-- figura 9a20fa6cff98 -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Diagrama: Atributo `versaoModal` do grupo `infModal`
+>
+> Uma seta vermelha aponta para o atributo `versaoModal`.
+>
+> - `infModal`: Informações do modal
+>   - atributo `versaoModal`: Versão do leiaute específico para o Modal
+>   - `any` (sequência)
+
+3.6.2 Parte Específica para cada Modal A estrutura específica é a parte que possui os campos (tags) exclusivos do modal.
 
 A parte específica do schema XML para cada modal será distribuída no mesmo pacote de liberação
 
@@ -1285,9 +1347,9 @@ Segue exemplo de nomes de arquivos de schema XML da parte específica de cada mo
 
  cteMultiModal_v4.00.xsd (multimodal, versão 4.00).
 
-3.6.3 Parte Genérica e Parte Específica para cada Modal - Versões  Uma versão da parte genérica deverá suportar mais de uma versão da parte específica de cada
+3.6.3 Parte Genérica e Parte Específica para cada Modal - Versões Uma versão da parte genérica deverá suportar mais de uma versão da parte específica de cada
 
-modal.  Normalmente esta relação deve ser de uma para uma (1:1). Apenas em momentos de
+modal. Normalmente esta relação deve ser de uma para uma (1:1). Apenas em momentos de
 
 transição poderemos ter empresas de um modal utilizando uma versão mais atualizada, enquanto
 
@@ -1304,7 +1366,7 @@ Página 25 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-3.7 Sistema de Registro de Eventos  O Sistema de Registro de Eventos do CTe – SRE é o modelo genérico que permite o registro de
+3.7 Sistema de Registro de Eventos O Sistema de Registro de Eventos do CTe – SRE é o modelo genérico que permite o registro de
 
 evento de interesse do CTe originado a partir do próprio contribuinte ou da administração tributária.
 
@@ -1373,7 +1435,7 @@ O Pacote de Liberação de schemas do CTe deverá conter o leiaute da parte gen�
 
 Eventos e um schema para cada leiaute específico dos eventos definidos neste manual.
 
-3.7.1 Relação dos Tipos de Evento  Os eventos identificados abaixo serão construídos gradativamente pelo ambiente autorizador, assim
+3.7.1 Relação dos Tipos de Evento Os eventos identificados abaixo serão construídos gradativamente pelo ambiente autorizador, assim
 
 como novos eventos poderão ser identificados e acrescentados nesta tabela em futuras versões
 
@@ -1423,7 +1485,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | 610110 | 57 e 67 | Prestação do Serviço em Desacordo | 6-Tomador | 1=via WS Evento ou Portal da SVRS | SEFAZ Autoriz. | Sim |
 | 610111 | 57 e 67 | Cancelamento do Evento Prestação do Serviço em Desacordo | 6-Tomador | 1=via WS Evento ou Portal da SVRS | SEFAZ Autoriz. | Sim |
 
-3.7.2 Eventos de Marcação  Serão gerados eventos de marcação a partir do CTe para os casos em que o documento referenciar
+3.7.2 Eventos de Marcação Serão gerados eventos de marcação a partir do CTe para os casos em que o documento referenciar
 
 outro, seja CTe ou NFe.
 
@@ -1449,7 +1511,7 @@ São exemplos de eventos de marcação:
 
  Evento autorizado CTe de Substituição.
 
-3.8 Data e hora de emissão e outros horários  Todos os campos que representam Data e Hora no leiaute das mensagens do CTe seguem o formato
+3.8 Data e hora de emissão e outros horários Todos os campos que representam Data e Hora no leiaute das mensagens do CTe seguem o formato
 
 UTC completo com a informação do TimeZone. Este tipo de representação de dados é tecnicamente
 
@@ -1472,7 +1534,7 @@ Noronha), -03:00 (Brasília) ou -04:00 (Manaus), no horário de verão serão -0
 
 Exemplo: "2010-08-19T13:00:15-03:00".
 
-3.9 SEFAZ virtual  A Secretaria de Fazenda Estadual pode optar por não desenvolver sistema próprio de autorização
+3.9 SEFAZ virtual A Secretaria de Fazenda Estadual pode optar por não desenvolver sistema próprio de autorização
 
 do Conhecimento de Transporte Eletrônico para os contribuintes de sua circunscrição. Neste sentido,
 
@@ -1540,23 +1602,23 @@ Página 30 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.1 Regras de Validação Gerais  Os quadros a seguir representam as regras de validação genéricas para os serviços do CTe. Os
+4.1 Regras de Validação Gerais Os quadros a seguir representam as regras de validação genéricas para os serviços do CTe. Os
 
 quadros serão relacionados a cada serviço conforme a necessidade, além das regras específicas de
 
 cada Web Service.
 
-4.1.1 Grupo A: Validação do Certificado de Transmissão (protocolo TLS)  # Regra de Validação Aplic. cStat Efeito Mensagem
+4.1.1 Grupo A: Validação do Certificado de Transmissão (protocolo TLS)
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| A01 Certificado de Transmissor Inválido: Obrig. 280 Rej. Rejeição: Certificado Transmissor inválido - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" |  |  |  |  |  |
+| A01 Certificado de Transmissor Inválido: - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" Obrig. 280 Rej. Rejeição: Certificado Transmissor inválido |  |  |  |  |  |
 | A02 Validade do Certificado (data início e data fim) Obrig. 281 Rej. Rejeição: Certificado Transmissor Data Validade |  |  |  |  |  |
-| A03 Verificar a Cadeia de Certificação: Obrig. 283 Rej. Rejeição: Certificado Transmissor - erro - Certificado da AC emissora não cadastrado na Cadeia de Certificação SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado |  |  |  |  |  |
-| A04 LCR do Certificado de Transmissor Obrig. 286 Rej. Rejeição: Certificado Transmissor erro no - Falta o endereço da LCR (CRL DistributionPoint) acesso a LCR - LCR indisponível - LCR inválida |  |  |  |  |  |
+| A03 Verificar a Cadeia de Certificação: - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado Obrig. 283 Rej. Rejeição: Certificado Transmissor - erro Cadeia de Certificação |  |  |  |  |  |
+| A04 LCR do Certificado de Transmissor - Falta o endereço da LCR (CRL DistributionPoint) - LCR indisponível - LCR inválida Obrig. 286 Rej. Rejeição: Certificado Transmissor erro no acesso a LCR |  |  |  |  |  |
 | A05 Certificado do Transmissor revogado Obrig. 284 Rej. Rejeição: Certificado Transmissor revogado |  |  |  |  |  |
 | A06 Certificado Raiz difere da "ICP-Brasil" Obrig. 285 Rej. Rejeição: Certificado Transmissor difere ICP-Brasil |  |  |  |  |  |
-| A07 Falta a extensão de CNPJ no Certificado Obrig. 282 Rej. Rejeição: Certificado Transmissor sem (OtherName - OID=2.16.76.1.3.3) ou a extensão CNPJ / CPF de CPF (OtherName - OID=2.16.76.1.3.1). Observação: CPF apenas para o evento assinado pelo CPF do tomador do serviço |  |  |  |  |  |
+| A07 Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3) ou a extensão de CPF (OtherName - OID=2.16.76.1.3.1). Observação: CPF apenas para o evento assinado pelo CPF do tomador do serviço Obrig. 282 Rej. Rejeição: Certificado Transmissor sem CNPJ / CPF |  |  |  |  |  |
 
 As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo TLS e não precisam ser
 
@@ -1566,12 +1628,12 @@ existirem outros certificados digitais de Autoridade Certificadora Raiz que não
 
 repositório de certificados digitais do servidor de Web Service da SEFAZ.
 
-4.1.2 Grupo A-1: Validação do Certificado de Transmissão (NFF)  # Regra de Validação Aplic cStat Efeito Mensagem
+4.1.2 Grupo A-1: Validação do Certificado de Transmissão (NFF)
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| A08 Se a forma de emissão (tpEmis) do CTe for Regime Obrig. 900 Rej. Rejeição: CTe do Regime Especial da Especial da Nota Fiscal Fácil (3): Nota fiscal fácil deve ser transmitido No ambiente de autorização da SVRS: exclusivamente pelo e-CNPJ da SVRS Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS |  |  |  |  |  |
-| A09 Se ambiente de autorização diferente da SVRS, Obrig. 906 Rej. Rejeição: NFF autorizada apenas pela rejeitar quando a forma de emissão (tpEmis) do CTe SVRS for Regime Especial da Nota Fiscal Fácil |  |  |  |  |  |
+| A08 Se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3): No ambiente de autorização da SVRS: Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS Obrig. 900 Rej. Rejeição: CTe do Regime Especial da Nota fiscal fácil deve ser transmitido exclusivamente pelo e-CNPJ da SVRS |  |  |  |  |  |
+| A09 Se ambiente de autorização diferente da SVRS, rejeitar quando a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil Obrig. 906 Rej. Rejeição: NFF autorizada apenas pela SVRS |  |  |  |  |  |
 
 Página 31 / 102
 
@@ -1580,28 +1642,28 @@ Página 31 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.1.3 Grupo A-2: Validação do Certificado de Transmissão Eventos (NFF) # Regra de Validação Aplic cStat Efeito Mensagem
+4.1.3 Grupo A-2: Validação do Certificado de Transmissão Eventos (NFF)
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| A10 Se a forma de emissão (tpEmis) da chave de Obrig. 904 Rej. Rejeição: Evento de emitente do CTe do acesso do CTe for Regime Especial da Nota Fiscal Regime Especial da Nota fiscal fácil Fácil (3): deve ser transmitido exclusivamente Rejeitar se o certificado de transmissor for diferente pelo e-CNPJ da SVRS do certificado e-CNPJ da SEFAZ Virtual RS para os eventos de emitente (por exemplo: Cancelamento, Comprovante de entrega e Cancelamento do Comprovante de entrega) |  |  |  |  |  |
+| A10 Se a forma de emissão (tpEmis) da chave de acesso do CTe for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de transmissor for diferente do certificado e-CNPJ da SEFAZ Virtual RS para os eventos de emitente (por exemplo: Cancelamento, Comprovante de entrega e Cancelamento do Comprovante de entrega) Obrig. 904 Rej. Rejeição: Evento de emitente do CTe do Regime Especial da Nota fiscal fácil deve ser transmitido exclusivamente pelo e-CNPJ da SVRS |  |  |  |  |  |
 
-4.1.4 Grupo B-0: Validação da Compactação da Mensagem  O sistema do autorizador deverá descompactar mensagem da área de Dados.
+4.1.4 Grupo B-0: Validação da Compactação da Mensagem O sistema do autorizador deverá descompactar mensagem da área de Dados.
 
 Todas as validações serão aplicadas sobre o XML já descompactado
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| B00 Verificar compactação da mensagem da área de Obrig 244 Rej. Rejeição: Falha na descompactação da dados . área de dados |  |  |  |  |  |
+| B00 Verificar compactação da mensagem da área de dados Obrig . 244 Rej. Rejeição: Falha na descompactação da área de dados |  |  |  |  |  |
 
-4.1.5 Grupo B: Validação Inicial da Mensagem no Web Service # Regra de Validação Aplic. cStat Efeito Mensagem
+4.1.5 Grupo B: Validação Inicial da Mensagem no Web Service
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| B01 Tamanho do XML de Dados superior ao limite Obrig 214 Rej. Rejeição: Tamanho da mensagem excedeu o limite estabelecido previsto . |  |  |  |  |  |
-| B02 XML de Dados Malformado Obrig 243 Rej. Rejeição: XML Mal-formado . |  |  |  |  |  |
-| B03 Verificar se o Serviço de processamento está Obrig 108 Rej. Serviço Paralisado Momentaneamente Paralisado Momentaneamente . (curto prazo) |  |  |  |  |  |
-| B04 Verificar se o Serviço de processamento está Obrig 109 Rej. Serviço Paralisado sem Previsão Paralisado sem Previsão . |  |  |  |  |  |
+| B01 Tamanho do XML de Dados superior ao limite previsto Obrig . 214 Rej. Rejeição: Tamanho da mensagem excedeu o limite estabelecido |  |  |  |  |  |
+| B02 XML de Dados Malformado Obrig . 243 Rej. Rejeição: XML Mal-formado |  |  |  |  |  |
+| B03 Verificar se o Serviço de processamento está Paralisado Momentaneamente Obrig . 108 Rej. Serviço Paralisado Momentaneamente (curto prazo) |  |  |  |  |  |
+| B04 Verificar se o Serviço de processamento está Paralisado sem Previsão Obrig . 109 Rej. Serviço Paralisado sem Previsão |  |  |  |  |  |
 
 A mensagem será descartada se o tamanho exceder o limite previsto (512 KB) A aplicação do
 
@@ -1636,16 +1698,18 @@ Página 32 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.1.6 Grupo C: Validação da área de dados da mensagem # Regra de Validação Aplic. cStat Efeito Mensagem
+4.1.6 Grupo C: Validação da área de dados da mensagem
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
 | C01 Verificar Schema XML da Área de Dados Obrig. 215 Rej. Rejeição: Falha no schema XML |  |  |  |  |  |
-| C02 Verificar a existência de qualquer namespace Obrig. 598 Rej. Rejeição: Usar somente o namespace diverso do namespace padrão do projeto padrão do CTe (http://www.portalfiscal.inf.br/cte) |  |  |  |  |  |
-| C03 Verificar a existência de caracteres de edição no Obrig. 599 Rej. Rejeição: Não é permitida a presença início ou fim da mensagem ou entre as tags de caracteres de edição no início/fim da mensagem ou entre as tags da mensagem |  |  |  |  |  |
+| C02 Verificar a existência de qualquer namespace diverso do namespace padrão do projeto (http://www.portalfiscal.inf.br/cte) Obrig. 598 Rej. Rejeição: Usar somente o namespace padrão do CTe |  |  |  |  |  |
+| C03 Verificar a existência de caracteres de edição no início ou fim da mensagem ou entre as tags Obrig. 599 Rej. Rejeição: Não é permitida a presença de caracteres de edição no início/fim da mensagem ou entre as tags da mensagem |  |  |  |  |  |
 | C04 Verificar o uso de prefixo no namespace Obrig. 404 Rej. Rejeição: Uso de prefixo de namespace não permitido |  |  |  |  |  |
-| C05 Verificar se o XML utiliza codificação diferente de Obrig. 402 Rej. Rejeição: XML da área de dados com UTF-8 codificação diferente de UTF-8 |  |  |  |  |  |
+| C05 Verificar se o XML utiliza codificação diferente de UTF-8 Obrig. 402 Rej. Rejeição: XML da área de dados com codificação diferente de UTF-8 |  |  |  |  |  |
 | C06 Verificar se a versão do XML é suportada Obrig. 239 Rej. Rejeição: Versão informada para o CTe não suportada |  |  |  |  |  |
+
+A existência de qualquer erro na validação de forma da área de dados implica a rejeição do CTe.
 
 A validação do schema XML do CTe pela SEFAZ Autorizsdora deverá ser feita em duas etapas:
 
@@ -1657,20 +1721,22 @@ contra o schema XML definido para ele. Em caso de erro, retornar o código 215;
 
 modal. Em caso de erro, retornar o código 580.
 
-4.1.7 Grupo C-1: Validação do Ambiente de Autorização # Regra de Validação Aplic. cStat Efeito Mensagem
+4.1.7 Grupo C-1: Validação do Ambiente de Autorização
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| C07 Se ambiente de autorização Normal, verificar se a Obrig. 410 Rej. Rejeição: UF não atendida pelo UF é atendida pelo Ambiente de Autorização WebService |  |  |  |  |  |
-| C08 Se Ambiente de Autorização SVC Obrig. 513 Rej. Rejeição: UF nao atendida pela SVC- Verificar se UF é atendida na SVC-[SP/RS] [SP/RS] |  |  |  |  |  |
-| C09 Se a UF for atendida pela SVC do ambiente Obrig. 114 Rej. SVC-[SP/RS] desabilitada pela SEFAZ autorizador [SVC-RS / SVC-SP]: de Origem Verificar se SVC está ativa para a UF informada |  |  |  |  |  |
+| C07 Se ambiente de autorização Normal, verificar se a UF é atendida pelo Ambiente de Autorização Obrig. 410 Rej. Rejeição: UF não atendida pelo WebService |  |  |  |  |  |
+| C08 Se Ambiente de Autorização SVC Verificar se UF é atendida na SVC-[SP/RS] Obrig. 513 Rej. Rejeição: UF nao atendida pela SVC- [SP/RS] |  |  |  |  |  |
+| C09 Se a UF for atendida pela SVC do ambiente autorizador [SVC-RS / SVC-SP]: Verificar se SVC está ativa para a UF informada Obrig. 114 Rej. SVC-[SP/RS] desabilitada pela SEFAZ de Origem |  |  |  |  |  |
 | Observação: A validação C09 não se aplica aos serviços Consulta Situação, Recepção Eventos e Status Serviço sempre abertos independente de ativação da SVC |  |  |  |  |  |
 
+4.1.8 Grupo D: Validações do Certificado de Assinatura Digital
+
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| D01 Certificado de Assinatura Inválido: Obrig 290 Rej. Rejeição: Certificado Assinatura inválido - Certificado de Assinatura inexistente na . mensagem - Versão difere “3” - Basic Constraint = true (não pode ser Certificado de AC) - KeyUsage não define “Autenticação Cliente” |  |  |  |  |  |
-| D02 Validade do Certificado (data início e data fim) Obrig 291 Rej. Rejeição: Certificado Assinatura Data . Validade |  |  |  |  |  |
-| D03 Falta a extensão de CNPJ no Certificado Obrig 292 Rej. Rejeição: Certificado Assinatura sem (OtherName - OID=2.16.76.1.3.3) ou a extensão de . CNPJ / CPF CPF (OtherName - OID=2.16.76.1.3.1) Observação: CPF apenas para o evento assinado pelo CPF do tomador do serviço |  |  |  |  |  |
+| D01 Certificado de Assinatura Inválido: - Certificado de Assinatura inexistente na mensagem - Versão difere “3” - Basic Constraint = true (não pode ser Certificado de AC) - KeyUsage não define “Autenticação Cliente” Obrig . 290 Rej. Rejeição: Certificado Assinatura inválido |  |  |  |  |  |
+| D02 Validade do Certificado (data início e data fim) Obrig . 291 Rej. Rejeição: Certificado Assinatura Data Validade |  |  |  |  |  |
+| D03 Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3) ou a extensão de CPF (OtherName - OID=2.16.76.1.3.1) Observação: CPF apenas para o evento assinado pelo CPF do tomador do serviço Obrig . 292 Rej. Rejeição: Certificado Assinatura sem CNPJ / CPF |  |  |  |  |  |
 
 Página 33 / 102
 
@@ -1679,17 +1745,17 @@ Página 33 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-Obrig .
-
-293 Rej. Rejeição: Certificado Assinatura - erro Cadeia de Certificação
-
 D04 Verificar a Cadeia de Certificação: - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado
 
 Obrig .
 
-296 Rej. Rejeição: Certificado Assinatura erro no acesso a LCR
+293 Rej. Rejeição: Certificado Assinatura - erro Cadeia de Certificação
 
 D05 LCR do Certificado de Assinatura - Falta o endereço da LCR (CRL DistributionPoint) - Erro no acesso à LCR
+
+Obrig .
+
+296 Rej. Rejeição: Certificado Assinatura erro no acesso a LCR
 
 D06 Certificado de Assinatura revogado Obrig .
 
@@ -1703,15 +1769,15 @@ Rejeição: Certificado Assinatura difere ICP-Brasil
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| E01 Assinatura difere do padrão do Projeto: Obrig 298 Rej. Rejeição: Assinatura difere do padrão - Não assinado o atributo “ID” (falta “Reference URI” . do Projeto na assinatura) (*validado também pelo Schema) - Faltam os “Transform Algorithm” previstos na assinatura (“C14N” e “Enveloped”) Estas validações são implementadas pelo Schema XML da Signature |  |  |  |  |  |
-| E02 Valor da assinatura (SignatureValue) difere do valor Obrig 297 Rej. Rejeição: Assinatura difere do calculado calculado . |  |  |  |  |  |
-| E03 Se Certificado conter CNPJ do emitente: Obrig 213 Rej. Rejeição: CNPJ-Base do Emitente CNPJ-Base do Emitente deverá ser o mesmo . difere do CNPJ-Base do Certificado CNPJ-Base do Certificado Digital Digital Exceção: Se a forma de emissão do CTe for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS para o serviço de recepção ou para os eventos de emitente (por exemplo: Cancelamento e comprovante de entrega) Exceção 2: O evento Prestação de Serviço em desacordo poderá ser assinado pelo certificado digital da SVRS/PROCERGS quando usuário estiver identificado pela plataforma gov.br, nesse caso essa regra não deverá ser aplicada. Exceção 3: Se o CTe (modelo 57) / Evento possuir indicação de uso do Provedor de Assinatura e Autorização (grupo: infPAA) esta regra não será aplicada. |  |  |  |  |  |
+| E01 Assinatura difere do padrão do Projeto: - Não assinado o atributo “ID” (falta “Reference URI” na assinatura) (*validado também pelo Schema) - Faltam os “Transform Algorithm” previstos na assinatura (“C14N” e “Enveloped”) Estas validações são implementadas pelo Schema XML da Signature Obrig . 298 Rej. Rejeição: Assinatura difere do padrão do Projeto |  |  |  |  |  |
+| E02 Valor da assinatura (SignatureValue) difere do valor calculado Obrig . 297 Rej. Rejeição: Assinatura difere do calculado |  |  |  |  |  |
+| E03 Se Certificado conter CNPJ do emitente: CNPJ-Base do Emitente deverá ser o mesmo CNPJ-Base do Certificado Digital Exceção: Se a forma de emissão do CTe for Regime Especial da Nota Fiscal Fácil, o CNPJ de assinatura será o e-CNPJ da SVRS para o serviço de recepção ou para os eventos de emitente (por exemplo: Cancelamento e comprovante de entrega) Exceção 2: O evento Prestação de Serviço em desacordo poderá ser assinado pelo certificado digital da SVRS/PROCERGS quando usuário estiver identificado pela plataforma gov.br, nesse caso essa regra não deverá ser aplicada. Exceção 3: Se o CTe (modelo 57) / Evento possuir indicação de uso do Provedor de Assinatura e Autorização (grupo: infPAA) esta regra não será aplicada. Obrig . 213 Rej. Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital |  |  |  |  |  |
 
 4.1.10 Grupo E-1: Validações da Assinatura Digital (Regime Especial NFF)
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| E04 Se a forma de emissão (tpEmis) do CTe for Regime Obrig 901 Rej. Rejeição: CTe do Regime Especial da Especial da Nota Fiscal Fácil (3): . Nota fiscal fácil deve ser assinado Rejeitar se o certificado de assinatura for diferente exclusivamente pelo e-CNPJ da SVRS do certificado da SEFAZ Virtual RS |  |  |  |  |  |
+| E04 Se a forma de emissão (tpEmis) do CTe for Regime Especial da Nota Fiscal Fácil (3): Rejeitar se o certificado de assinatura for diferente do certificado da SEFAZ Virtual RS Obrig . 901 Rej. Rejeição: CTe do Regime Especial da Nota fiscal fácil deve ser assinado exclusivamente pelo e-CNPJ da SVRS |  |  |  |  |  |
 
 Página 34 / 102
 
@@ -1724,12 +1790,12 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| E05 Se CTe (modelo 57) / Evento for gerado por PAA Obrig 909 Rej. Rejeição: CNPJ do PAA inválido (grupo: infPAA): . O CNPJ do PAA dever ser válido (zeros, DV) |  |  |  |  |  |
-| E06 Se CTe (modelo 57) / Evento for gerado por PAA Obrig 910 Rej. Rejeição: CNPJ do PAA difere do CNPJ (grupo: infPAA): . de assinatura O CNPJ do certificado de assinatura ICP Brasil deverá ser igual ao CNPJ do PAA (tag: CNPJPAA) |  |  |  |  |  |
-| E07 Se CTe (modelo 57) / Evento for gerado por PAA Obrig 911 Rej. Rejeição: Provedor de Assinatura e (grupo: infPAA): Autorização não existe na base da SEFAZ Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT |  |  |  |  |  |
-| E08 Se CTe (modelo 57) / Evento for gerado por PAA Obrig 912 Rej. Rejeição: Emitente não associado ao (grupo: infPAA) . PAA Verificar se o CNPJ do Emitente (tag: CNPJ grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) Observação: Verificar no banco de dados de Vínculo de PAA distribuído pela SVRS |  |  |  |  |  |
-| E09 Se CTe (modelo 57) / Evento for gerado por PAA Obrig 913 Rej Rejeição: Chave RSA não corresponde (grupo: infPAA): . a relação contribuinte x PAA Verificar se a chave pública RSA (grupo: RSAKeyValue) pertence ao vínculo CNPJ do Emitente x CNPJ PAA no banco de dados de Vínculo PAA distribuído pela SVRS |  |  |  |  |  |
-| E10 Se CTe (modelo 57) / Evento for gerado por PAA Obrig 914 Rej. Rejeição: Assinatura RSA do MEI (grupo: infPAA) . inválida Validar assinatura RSA (tag:SignatureValue) com a chave pública do MEI (grupo: RSAKeyValue) |  |  |  |  |  |
+| E05 Se CTe (modelo 57) / Evento for gerado por PAA (grupo: infPAA): O CNPJ do PAA dever ser válido (zeros, DV) Obrig . 909 Rej. Rejeição: CNPJ do PAA inválido |  |  |  |  |  |
+| E06 Se CTe (modelo 57) / Evento for gerado por PAA (grupo: infPAA): O CNPJ do certificado de assinatura ICP Brasil deverá ser igual ao CNPJ do PAA (tag: CNPJPAA) Obrig . 910 Rej. Rejeição: CNPJ do PAA difere do CNPJ de assinatura |  |  |  |  |  |
+| E07 Se CTe (modelo 57) / Evento for gerado por PAA (grupo: infPAA): Verificar se o CNPJ do PAA (tag: CNPJPAA) existe na relação de Provedores de Autorização e Assinatura homologados pelo ENCAT Obrig 911 Rej. Rejeição: Provedor de Assinatura e Autorização não existe na base da SEFAZ |  |  |  |  |  |
+| E08 Se CTe (modelo 57) / Evento for gerado por PAA (grupo: infPAA) Verificar se o CNPJ do Emitente (tag: CNPJ grupo emit) possui vínculo ativo com o PAA (tag: CNPJPAA) Observação: Verificar no banco de dados de Vínculo de PAA distribuído pela SVRS Obrig . 912 Rej. Rejeição: Emitente não associado ao PAA |  |  |  |  |  |
+| E09 Se CTe (modelo 57) / Evento for gerado por PAA (grupo: infPAA): Verificar se a chave pública RSA (grupo: RSAKeyValue) pertence ao vínculo CNPJ do Emitente x CNPJ PAA no banco de dados de Vínculo PAA distribuído pela SVRS Obrig . 913 Rej Rejeição: Chave RSA não corresponde a relação contribuinte x PAA |  |  |  |  |  |
+| E10 Se CTe (modelo 57) / Evento for gerado por PAA (grupo: infPAA) Validar assinatura RSA (tag:SignatureValue) com a chave pública do MEI (grupo: RSAKeyValue) Obrig . 914 Rej. Rejeição: Assinatura RSA do MEI inválida |  |  |  |  |  |
 
 Página 35 / 102
 
@@ -1752,11 +1818,11 @@ contribuinte deve transmitir um CTe (modelo 57) através do Web Service de recep
 
 receberá o resultado do processamento na mesma conexão.
 
-Função: serviço destinado à recepção de mensagens de envio de CTe.  Processo: síncrono.  Nome Serviço: CTeRecepcaoSincV4  Método: cteRecepcao  Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
+Função: serviço destinado à recepção de mensagens de envio de CTe. Processo: síncrono. Nome Serviço: CTeRecepcaoSincV4 Método: cteRecepcao Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
 
-4.2.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML do CTe está definido no documento Anexo I: Manual de Orientações do Contribuinte – Leiaute e Regras de Validação. Schema XML: CTe_v9.99.xsd
+4.2.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML do CTe está definido no documento Anexo I: Manual de Orientações do Contribuinte – Leiaute e Regras de Validação. Schema XML: CTe_v9.99.xsd
 
-4.2.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com a mensagem do resultado do envio do CTe Schema XML: retCTe_v9.99.xsd
+4.2.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com a mensagem do resultado do envio do CTe Schema XML: retCTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1776,7 +1842,7 @@ Página 36 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.2.3 Leiaute do CTe processado # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+4.2.3 Leiaute do CTe processado
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1797,7 +1863,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | PR15 xMsg E PR13 C 1-1 1-255 Mensagem do Fisco para o contribuinte |  |  |  |  |  |  |  |
 | PR16 Signature G PR01 XML 0-1 - Assinatura XML do grupo identificado pelo atributo “ID” A decisão de assinar a mensagem fica a critério da UF interessada. |  |  |  |  |  |  |  |
 
-4.2.4 Regras de Validação Básicas do Serviço  Deverão ser aplicadas as validações gerais conforme quadro abaixo:
+4.2.4 Regras de Validação Básicas do Serviço Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 
 | Grupo | Descrição |
 | --- | --- |
@@ -1808,7 +1874,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | C | Validação da Área de Dados da mensagem |
 | C-1 | Validação do Ambiente de Autorização  Detectar UF pela UF da chave de acesso |
 
-4.2.5 Validação das regras de negócio do CTe  As regras de negócio que serão aplicadas ao CTe estão descritas Grupo G constante no item 2.1
+4.2.5 Validação das regras de negócio do CTe As regras de negócio que serão aplicadas ao CTe estão descritas Grupo G constante no item 2.1
 
 do Anexo I: Manual de Orientações do Contribuinte – Leiaute e Regras de Validação.
 
@@ -1819,7 +1885,7 @@ Página 37 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.2.6 Final do Processamento do CTe  A validação do CTe poderá resultar em:
+4.2.6 Final do Processamento do CTe A validação do CTe poderá resultar em:
 
  Rejeição – o CTe será descartado, não sendo armazenada no Banco de Dados podendo ser
 
@@ -1857,11 +1923,11 @@ formação de lotes. O contribuinte deve transmitir um CTe OS (modelo 67) atrav�
 
 de recepção de CTe OS e receberá o resultado do processamento na mesma conexão.
 
-Função: serviço destinado à recepção de mensagens de envio de CTe OS (modelo 67).  Processo: síncrono.  Nome Serviço: CTeRecepcaoOSV4  Método: cteRecepcaoOS  Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
+Função: serviço destinado à recepção de mensagens de envio de CTe OS (modelo 67). Processo: síncrono. Nome Serviço: CTeRecepcaoOSV4 Método: cteRecepcaoOS Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
 
-4.3.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML do CTe OS está definido no documento Anexo I: Manual de Orientações do Contribuinte – Leiaute e Regras de Validação. Schema XML: CTeOS_v9.99.xsd
+4.3.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML do CTe OS está definido no documento Anexo I: Manual de Orientações do Contribuinte – Leiaute e Regras de Validação. Schema XML: CTeOS_v9.99.xsd
 
-4.3.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com a mensagem do resultado do envio do CTe OS Schema XML: retCTeOS_v9.99.xsd
+4.3.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com a mensagem do resultado do envio do CTe OS Schema XML: retCTeOS_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1874,7 +1940,7 @@ Função: serviço destinado à recepção de mensagens de envio de CTe OS (mode
 | CR07 xMotivo E CR01 C 1-1 1-255 Descrição literal do status da resposta |  |  |  |  |  |  |  |
 | CR08 protCTe E CR01 G 0-1 XML Resposta ao processamento do CTe OS |  |  |  |  |  |  |  |
 
-4.3.3 Leiaute do CTe OS processado # Campo Ele Pai Tipo Ocor. Tam. Descrição/Observação
+4.3.3 Leiaute do CTe OS processado
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1891,7 +1957,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 PR04 Id A PR03 C 0-1 - Identificador da TAG a ser assinada, somente precisa ser informado se a UF assinar a resposta. Em caso de assinatura da resposta pela SEFAZ preencher o campo com o Nro do Protocolo, precedido com o literal “ID” PR05 tpAmb E PR03 N 1-1 1 Identificação do Ambiente: 1 – Produção / 2 - Homologação PR06 verAplic E PR03 C 1-1 1-20 Versão do Aplicativo que recebeu o CTe OS. PR07 chCTe E PR03 N 1-1 44 Chave de acesso do CTe OS PR08 dhRecbto E PR03 D 1-1 - Data e Hora do Processamento Formato = AAAA-MM-DDTHH:MM:SS TZD Preenchido com data e hora da gravação do CTe no Banco de Dados. Em caso de Rejeição, com data e hora do recebimento do Arquivo de CTe enviado. PR09 nProt E PR03 N 0-1 15 Número do protocolo de autorização do CTe OS PR10 digVal E PR03 C 0-1 28 Digest Value do CTe OS processado, utilizado para conferir a integridade com o CTe OS original PR11 cStat E PR03 N 1-1 3 Código do status da resposta para o CTe OS PR12 xMotivo E PR03 C 1-1 1-255 Descrição literal do status da resposta para o CTe OS PR13 infFisco G PR01 - 0-1 - Grupo reservado para envio de mensagem do Fisco para o contribuinte PR14 cMsg E PR13 N 1-1 3 Código de status da mensagem do fisco PR15 xMsg E PR13 C 1-1 1-255 Mensagem do Fisco para o contribuinte PR16 Signature G PR01 XML 0-1 - Assinatura XML do grupo identificado pelo atributo “ID” A decisão de assinar a mensagem fica a critério da UF interessada.
 
-4.3.4 Regras de Validação Básicas do Serviço  Deverão ser aplicadas as validações gerais conforme quadro abaixo:
+4.3.4 Regras de Validação Básicas do Serviço Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 
 | Grupo | Descrição |
 | --- | --- |
@@ -1901,11 +1967,11 @@ PR04 Id A PR03 C 0-1 - Identificador da TAG a ser assinada, somente precisa ser 
 | C | Validação da Área de Dados da mensagem |
 | C-1 | Validação do Ambiente de Autorização  Detectar UF pela UF da chave de acesso |
 
-4.3.5 Validação das regras de negócio do CTe OS  As regras de negócio que serão aplicadas ao CTe OS estão descritas Grupo H constante no item
+4.3.5 Validação das regras de negócio do CTe OS As regras de negócio que serão aplicadas ao CTe OS estão descritas Grupo H constante no item
 
 2.2 do Anexo I: Manual de Orientações do Contribuinte – Leiaute e Regras de Validação.
 
-4.3.6 Final do Processamento do CTe OS  A validação do CTe OS poderá resultar em:
+4.3.6 Final do Processamento do CTe OS A validação do CTe OS poderá resultar em:
 
  Rejeição – o CTe OS será descartado, não sendo armazenada no Banco de Dados podendo
 
@@ -1936,7 +2002,7 @@ Página 41 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.4 Serviço de Recepção de GTVe (Modelo 64)  O Serviço de Recepção de Guia de Transporte de Valores Eletrônica é o serviço oferecido pelos
+4.4 Serviço de Recepção de GTVe (Modelo 64) O Serviço de Recepção de Guia de Transporte de Valores Eletrônica é o serviço oferecido pelos
 
 Portais das Secretarias de Fazenda dos Estados para recepção das GTVe emitidos pelos
 
@@ -1948,11 +2014,11 @@ contribuinte deve transmitir uma GTVe (modelo 64) através do Web Service de rec
 
 receberá o resultado do processamento na mesma conexão.
 
-Função: serviço destinado à recepção de mensagens de envio de GTVe (modelo 64).  Processo: síncrono.  Nome Serviço: CTeRecepcaoGTVeV4  Método: cteRecepcaoGTVe  Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
+Função: serviço destinado à recepção de mensagens de envio de GTVe (modelo 64). Processo: síncrono. Nome Serviço: CTeRecepcaoGTVeV4 Método: cteRecepcaoGTVe Parâmetro da Mensagem da área de dados: Compactada utilizando GZip (Base64)
 
-4.4.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML da GTVe está definido ao final desta Nota técnica. Schema XML: GTVe_v9.99.xsd
+4.4.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML da GTVe está definido ao final desta Nota técnica. Schema XML: GTVe_v9.99.xsd
 
-4.4.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com a mensagem do resultado do envio da GTVe Schema XML: retGTVe_v9.99.xsd
+4.4.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com a mensagem do resultado do envio da GTVe Schema XML: retGTVe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1994,11 +2060,11 @@ Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 | C | Validação da Área de Dados da mensagem |
 | C-1 | Validação do Ambiente de Autorização  Detectar UF pela UF da chave de acesso |
 
-4.4.5 Validação das regras de negócio da GTVe  As regras de negócio que serão aplicadas a GTVe estão descritas Grupo I constante no item 2.3
+4.4.5 Validação das regras de negócio da GTVe As regras de negócio que serão aplicadas a GTVe estão descritas Grupo I constante no item 2.3
 
 do Anexo I: Manual de Orientações do Contribuinte – Leiaute e Regras de Validação.
 
-4.4.6 Final do Processamento da GTVe  A validação da GTVe poderá resultar em:
+4.4.6 Final do Processamento da GTVe A validação da GTVe poderá resultar em:
 
  Rejeição – a GTVe será descartada, não sendo armazenada no Banco de Dados podendo
 
@@ -2028,9 +2094,9 @@ Página 44 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.5 Serviço de Consulta Situação do CTe  Função: serviço destinado ao atendimento de solicitações de consulta da situação atual do CTe (modelos 57, 67 e 64) na Base de Dados do Portal da Secretaria da Fazenda.  Processo: síncrono.  Nome Serviço: CTeConsultaV4  Método: cteConsultaCT  Parâmetro da Mensagem da área de dados: XML sem compactação
+4.5 Serviço de Consulta Situação do CTe Função: serviço destinado ao atendimento de solicitações de consulta da situação atual do CTe (modelos 57, 67 e 64) na Base de Dados do Portal da Secretaria da Fazenda. Processo: síncrono. Nome Serviço: CTeConsultaV4 Método: cteConsultaCT Parâmetro da Mensagem da área de dados: XML sem compactação
 
-4.5.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML contendo a consulta por chave de acesso do CTe Schema XML: consSitCTe_v9.99.xsd
+4.5.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML contendo a consulta por chave de acesso do CTe Schema XML: consSitCTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2040,7 +2106,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | GP04 xServ E GP01 C 1-1 9 Serviço solicitado: ‘CONSULTAR’ |  |  |  |  |  |  |  |
 | GP05 chCTe E GP01 N 1-1 44 Chave de acesso do CTe |  |  |  |  |  |  |  |
 
-4.5.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com o resultado da consulta situação. Schema XML: retConsSitCTe_v9.99.xsd
+4.5.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com o resultado da consulta situação. Schema XML: retConsSitCTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2049,12 +2115,12 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | GR03 tpAmb E GR01 N 1-1 1 Identificação do Ambiente: 1 – Produção / 2 - Homologação |  |  |  |  |  |  |  |
 | GR04 verAplic E GR01 C 1-1 1-20 Versão do Aplicativo que processou a consulta |  |  |  |  |  |  |  |
 | GR05 cStat E GR01 N 1-1 3 Código do status da resposta |  |  |  |  |  |  |  |
-| GR06 xMotivo E GR01 C 1-1 1- Descrição literal do status da resposta 255 |  |  |  |  |  |  |  |
+| GR06 xMotivo E GR01 C 1-1 1- 255 Descrição literal do status da resposta |  |  |  |  |  |  |  |
 | GR07 cUF E GR01 N 1-1 2 Código da UF que atendeu à solicitação |  |  |  |  |  |  |  |
 | GR08 protCTe G GR01 XML 0-1 - Protocolo de autorização de uso do CTe |  |  |  |  |  |  |  |
 | GR09 procEventoCTe G GR01 XML 0-N - Informações dos eventos e respectivo protocolo de registro de evento. |  |  |  |  |  |  |  |
 
-4.5.3 Descrição do Processo de Web Service  Este método será responsável por receber as solicitações referentes à consulta de situação de CTe
+4.5.3 Descrição do Processo de Web Service Este método será responsável por receber as solicitações referentes à consulta de situação de CTe
 
 enviados para o Ambiente Autorizador. Seu acesso é permitido apenas pela chave única de
 
@@ -2089,7 +2155,7 @@ o CTe de Outros Serviços (67) ou GTVe (64) no caso de a SEFAZ ter optado por tr
 
 distintas.
 
-4.5.4 Regras de Validação Básicas do Serviço  Deverão ser aplicadas as validações gerais conforme quadro abaixo:
+4.5.4 Regras de Validação Básicas do Serviço Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 
 | Grupo | Descrição |
 | --- | --- |
@@ -2098,14 +2164,14 @@ distintas.
 | C | Validação da Área de Dados da mensagem |
 | C-1 | Validação do Ambiente e Autorização  Detectar UF pela UF da chave de acesso  Não aplicar a regra C09 |
 
-4.5.5 Validação das Regras de Negócio da Consulta Situação # Regra de Validação Aplic cStat Efeito Mensagem
+4.5.5 Validação das Regras de Negócio da Consulta Situação
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| L01 Tipo do ambiente informado difere do ambiente do Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Web Service Ambiente de recebimento |  |  |  |  |  |
-| L02 Verificar se o ano – mês da chave de acesso está Obrig 731 Rej. Rejeição: Consulta a uma Chave de Acesso com atraso superior a 6 meses em relação ao ano – muito antiga mês atual Observação: Essa validação poderá considerar também a data completa de emissão do CTe |  |  |  |  |  |
-| L03 - Validar chave de acesso Obrig. 236 Rej. Rejeição: Chave de Acesso inválida Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67/64, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] |  |  |  |  |  |
-| L04 Acesso BD CTe (Chave: UF, CNPJ/CPF Emit, Obrig. 217 Rej. Rejeição: CTe não consta na base de dados Modelo, Série, Nro): da SEFAZ - Verificar se CTe não existe Observação: SE o CTe não existir, deverá ser verificado em BD CTE-EVENTOS (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro obtidos na |  |  |  |  |  |
+| L01 Tipo do ambiente informado difere do ambiente do Web Service Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Ambiente de recebimento |  |  |  |  |  |
+| L02 Verificar se o ano – mês da chave de acesso está com atraso superior a 6 meses em relação ao ano – mês atual Observação: Essa validação poderá considerar também a data completa de emissão do CTe Obrig 731 Rej. Rejeição: Consulta a uma Chave de Acesso muito antiga |  |  |  |  |  |
+| L03 - Validar chave de acesso Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67/64, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX] Obrig. 236 Rej. Rejeição: Chave de Acesso inválida |  |  |  |  |  |
+| L04 Acesso BD CTe (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - Verificar se CTe não existe Observação: SE o CTe não existir, deverá ser verificado em BD CTE-EVENTOS (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro obtidos na Obrig. 217 Rej. Rejeição: CTe não consta na base de dados da SEFAZ |  |  |  |  |  |
 
 Página 46 / 102
 
@@ -2118,11 +2184,11 @@ chave de acesso do CTe): - Verificar se existe EPEC para a chave natural do CTe:
 
 Obrig. 216 Rej. Rejeição: Chave de acesso difere da cadastrada
 
-Obrig. 600 Rej. Rejeição: Chave de Acesso difere da existente em BD
-
 L06 Chave de Acesso difere da existente em BD (opcionalmente a descrição do erro, campo xMotivo, tem concatenada a Chave de Acesso, quando o autor da consulta for o emissor)
 
-4.5.6 Final do Processamento  O processamento do pedido de consulta de status de CTe pode resultar em uma mensagem de erro
+Obrig. 600 Rej. Rejeição: Chave de Acesso difere da existente em BD
+
+4.5.6 Final do Processamento O processamento do pedido de consulta de status de CTe pode resultar em uma mensagem de erro
 
 caso o CTe não seja localizado. Caso localizado, retorna a situação atual do CTe, apresentando o
 
@@ -2147,9 +2213,9 @@ Página 47 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.6 Serviço de Consulta Status do Serviço de Autorização  Função: serviço destinado à consulta do status do serviço prestado pelo Portal da Secretaria de Fazenda Estadual.  Processo: síncrono.  Nome Serviço: CTeStatusServicoV4  Método: cteStatusServicoCT  Parâmetro da Mensagem da área de dados: XML sem compactação
+4.6 Serviço de Consulta Status do Serviço de Autorização Função: serviço destinado à consulta do status do serviço prestado pelo Portal da Secretaria de Fazenda Estadual. Processo: síncrono. Nome Serviço: CTeStatusServicoV4 Método: cteStatusServicoCT Parâmetro da Mensagem da área de dados: XML sem compactação
 
-4.6.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML contendo a consulta do status do serviço Schema XML: consStatServCTe_v9.99.xsd
+4.6.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML contendo a consulta do status do serviço Schema XML: consStatServCTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2159,7 +2225,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | HP04 cUF E HP01 N 1-1 2 Código da UF para verificação do Status. Observação: em caso de UF que autoriza em modo SVC (para SVC-RS e SVC-SP) o sistema irá responder com o status da ativação da SVC |  |  |  |  |  |  |  |
 | HP05 xServ E HP01 C 1-1 6 Serviço solicitado: ‘STATUS’ |  |  |  |  |  |  |  |
 
-4.6.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com o resultado da consulta status serviço. Schema XML: retConsStatServCTe_v9.99.xsd
+4.6.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com o resultado da consulta status serviço. Schema XML: retConsStatServCTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,7 +2248,7 @@ Página 48 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.6.3 Descrição do Processo de Web Service  Este método será responsável por receber as solicitações referentes à consulta do status do serviço
+4.6.3 Descrição do Processo de Web Service Este método será responsável por receber as solicitações referentes à consulta do status do serviço
 
 do Ambiente Autorizador.
 
@@ -2198,7 +2264,7 @@ Service, deverá aguardar um tempo mínimo de 3 minutos entre uma consulta e out
 
 sobrecarga desnecessária dos servidores do Ambiente Autorizador.
 
-4.6.4 Validações Básicas do Serviço  Deverão ser aplicadas as validações gerais conforme quadro abaixo:
+4.6.4 Validações Básicas do Serviço Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 
 | Grupo | Descrição |
 | --- | --- |
@@ -2207,16 +2273,18 @@ sobrecarga desnecessária dos servidores do Ambiente Autorizador.
 | C | Validação da Área de Dados da mensagem |
 | C-1 | Validação do Ambiente de Autorização  Detectar UF pela tag cUF (se informada)  Não aplicar a regra C09 |
 
+4.6.5 Validação das Regras de Negócio da Consulta Status Serviço
+
 | # | Regra de Validação | Aplic. |  | cSt |  | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | at |  |  |  |
-| M01 Tipo do ambiente informado difere do ambiente Obrig. 252 Rej. Rejeição: Ambiente informado diverge do do Web Service Ambiente de recebimento |  |  |  |  |  |  |  |
-| M02 Verifica se o Servidor de Processamento está Obrig. 108 - Serviço Paralisado Momentaneamente Paralisado Momentaneamente (curto prazo) |  |  |  |  |  |  |  |
-| M03 Verifica se o Servidor de Processamento está Obrig. 109 - Serviço Paralisado sem Previsão Paralisado sem Previsão |  |  |  |  |  |  |  |
-| M04 Se o Ambiente de Autorização for SVC- Obrig. 113 - Serviço SVC em operação. Desativação [SP/RS] prevista para a UF em dd/mm/aa, às Caso a UF for informada pertencer a SVC e hh:mm horas estiver com o serviço de contingência ativado |  |  |  |  |  |  |  |
-| M05 Se e UF informada for atendida pela SVC do Obrig. 114 - SVC-[SP/RS] desabilitada pela SEFAZ de ambiente autorizador [SVC-RS / SVC-SP]: Origem Se a SVC estiver desativada para a UF informada |  |  |  |  |  |  |  |
+| M01 Tipo do ambiente informado difere do ambiente do Web Service Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Ambiente de recebimento |  |  |  |  |  |  |  |
+| M02 Verifica se o Servidor de Processamento está Paralisado Momentaneamente Obrig. 108 - Serviço Paralisado Momentaneamente (curto prazo) |  |  |  |  |  |  |  |
+| M03 Verifica se o Servidor de Processamento está Paralisado sem Previsão Obrig. 109 - Serviço Paralisado sem Previsão |  |  |  |  |  |  |  |
+| M04 Se o Ambiente de Autorização for SVC- [SP/RS] Caso a UF for informada pertencer a SVC e estiver com o serviço de contingência ativado Obrig. 113 - Serviço SVC em operação. Desativação prevista para a UF em dd/mm/aa, às hh:mm horas |  |  |  |  |  |  |  |
+| M05 Se e UF informada for atendida pela SVC do ambiente autorizador [SVC-RS / SVC-SP]: Se a SVC estiver desativada para a UF informada Obrig. 114 - SVC-[SP/RS] desabilitada pela SEFAZ de Origem |  |  |  |  |  |  |  |
 
-4.6.6 Final do Processamento  O processamento do pedido de consulta de status de Serviço pode resultar em uma mensagem de
+4.6.6 Final do Processamento O processamento do pedido de consulta de status de Serviço pode resultar em uma mensagem de
 
 erro ou retornar à situação atual do Servidor de Processamento, códigos de situação 107 (“Serviço
 
@@ -2244,7 +2312,7 @@ Página 50 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-4.7 Serviço de Consulta Cadastro (NFeConsultaCadastro)  Função: Serviço para consultar o cadastro de contribuintes do ICMS da unidade federada. Processo: síncrono. Método: consultaCadastro  Esse Web Service oferece a consulta pública do cadastro de contribuintes do ICMS de uma unidade
+4.7 Serviço de Consulta Cadastro (NFeConsultaCadastro) Função: Serviço para consultar o cadastro de contribuintes do ICMS da unidade federada. Processo: síncrono. Método: consultaCadastro Esse Web Service oferece a consulta pública do cadastro de contribuintes do ICMS de uma unidade
 
 federada.
 
@@ -2278,13 +2346,13 @@ retornará mensagem contendo a situação cadastral atual do contribuinte no cad
 
 do ICMS.
 
-4.7.1 Onde obter as Definições deste Web Service  As definições do Web Service de Consulta Cadastro encontram-se centralizadas no manual da Nota
+4.7.1 Onde obter as Definições deste Web Service As definições do Web Service de Consulta Cadastro encontram-se centralizadas no manual da Nota
 
 Fiscal Eletrônica. Para informações mais detalhadas, consultar o Manual de Orientações do
 
 Contribuinte da NFe, disponível em http://www.nfe.fazenda.gov.br.
 
-4.7.2 Onde obter os Schemas XML deste Web Service  Os schemas XML utilizados pelo Web Service de Consulta Cadastro encontram-se disponíveis no
+4.7.2 Onde obter os Schemas XML deste Web Service Os schemas XML utilizados pelo Web Service de Consulta Cadastro encontram-se disponíveis no
 
 endereço http://www.nfe.fazenda.gov.br.
 
@@ -2297,9 +2365,9 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 5 Sistema de Registro de Eventos (Parte Geral)
 
-Função: serviço destinado à recepção de mensagem de evento de CTe de Carga (57), Outros Serviços (67) ou GTVe (64).  Processo: síncrono.  Nome Serviço: CTeRecepcaoEventoV4  Método: cteRecepcaoEvento  Parâmetro da Mensagem da área de dados: XML sem compactação
+Função: serviço destinado à recepção de mensagem de evento de CTe de Carga (57), Outros Serviços (67) ou GTVe (64). Processo: síncrono. Nome Serviço: CTeRecepcaoEventoV4 Método: cteRecepcaoEvento Parâmetro da Mensagem da área de dados: XML sem compactação
 
-5.1.1 Leiaute Mensagem de Entrada  Entrada: Estrutura XML contendo a consulta do status do serviço Schema XML: eventoCTe_v9.99.xsd
+5.1.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML contendo a consulta do status do serviço Schema XML: eventoCTe_v9.99.xsd
 
 |  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  |  | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2319,7 +2387,7 @@ Função: serviço destinado à recepção de mensagem de evento de CTe de Carga
 | IP14 versaoEvento A IP13 N 1-1 2v2 Versão do leiaute específico do evento. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | IP15 any E IP13 XML 1-1 - XML do evento Insira neste local o XML específico do tipo de evento (cancelamento, carta de correção etc.) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | IP16 infSolicNFF G IP03 - 0 – 1 Grupo de informações do pedido de registro de eventos da Nota Fiscal Fácil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| IP17 xSolic E IP16 C 1-1 2- Solicitação do pedido de registro de evento da 2000 NFF |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| IP17 xSolic E IP16 C 1-1 2- 2000 Solicitação do pedido de registro de evento da NFF |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 52 / 102
 
@@ -2328,9 +2396,9 @@ Página 52 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-IP18 infPAA G IP03 - 0-1  Grupo de Informação do Provedor de Assinatura e Autorização IP19 CNPJPAA E IP18 N 1-1 14 CNPJ do Provedor de Assinatura e Autorização IP20 PAASignature G IP19 - 1-1  Assinatura RSA do Emitente para DFe gerados por PAA IP21 SignatureValue E IP20 Base64 1-1 - Assinatura digital padrão RSA  Observação: Converter o atributo Id do DFe para array de bytes e assinar com a chave privada do RSA com algoritmo SHA1 gerando um valor no formato base64. IP22 RSAKeyValue G IP20 - 1-1  Chave Pública no padrão XML RSA Key IP23 Modulus E IP22 Base64 1-1 -  IP24 Exponent E IP22 Base64 1-1   IP25 Signature G IP01 XML 1-1 - Assinatura XML do grupo identificado pelo atributo “Id”
+IP18 infPAA G IP03 - 0-1 Grupo de Informação do Provedor de Assinatura e Autorização IP19 CNPJPAA E IP18 N 1-1 14 CNPJ do Provedor de Assinatura e Autorização IP20 PAASignature G IP19 - 1-1 Assinatura RSA do Emitente para DFe gerados por PAA IP21 SignatureValue E IP20 Base64 1-1 - Assinatura digital padrão RSA Observação: Converter o atributo Id do DFe para array de bytes e assinar com a chave privada do RSA com algoritmo SHA1 gerando um valor no formato base64. IP22 RSAKeyValue G IP20 - 1-1 Chave Pública no padrão XML RSA Key IP23 Modulus E IP22 Base64 1-1 - IP24 Exponent E IP22 Base64 1-1 IP25 Signature G IP01 XML 1-1 - Assinatura XML do grupo identificado pelo atributo “Id”
 
-5.1.2 Leiaute Mensagem de Retorno  Retorno: Estrutura XML com o resultado do pedido de evento. Schema XML: retEventoCTe_v9.99.xsd
+5.1.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com o resultado do pedido de evento. Schema XML: retEventoCTe_v9.99.xsd
 
 | # |  | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2360,7 +2428,7 @@ Página 53 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-5.1.3 Descrição do Processo de Web Service  Este método é responsável por receber as solicitações referentes ao registro de eventos de CTe. Ao
+5.1.3 Descrição do Processo de Web Service Este método é responsável por receber as solicitações referentes ao registro de eventos de CTe. Ao
 
 receber a solicitação do transmissor, a aplicação do Ambiente Autorizador realiza o processamento
 
@@ -2376,7 +2444,7 @@ específicas de cada evento terão descrito o modelo a que se aplicam e farão a
 
 utilização com base no modelo identificado na composição da chave de acesso informada.
 
-5.1.4 Regras de Validação Básicas do Serviço  Deverão ser aplicadas as validações gerais conforme quadro abaixo:
+5.1.4 Regras de Validação Básicas do Serviço Deverão ser aplicadas as validações gerais conforme quadro abaixo:
 
 | Grupo | Descrição |
 | --- | --- |
@@ -2400,12 +2468,12 @@ As regras que irão determinar quando um evento será aceito por determinado amb
 
 autorização (Normal / SVC) serão especificadas em cada evento.
 
-5.1.5 Validação das Regras de Negócio do Serviço de Registro de Eventos  # Regra de Validação Aplic cStat Efeito Mensagem
+5.1.5 Validação das Regras de Negócio do Serviço de Registro de Eventos
 
 |  | # |  |  | Regra de Validação |  |  | Aplic |  |  | cStat |  |  | Efeito |  |  | Mensagem |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| N01 Tipo do ambiente informado difere do ambiente do Web Obrig. 252 Rej. Rejeição: Ambiente informado Service diverge do Ambiente de recebimento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| N02 Verificar se o código do órgão de recepção do Evento Obrig. 677 Rej. Rejeição: Órgão de recepção do diverge do solicitado evento inválido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N01 Tipo do ambiente informado difere do ambiente do Web Service Obrig. 252 Rej. Rejeição: Ambiente informado diverge do Ambiente de recebimento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N02 Verificar se o código do órgão de recepção do Evento diverge do solicitado Obrig. 677 Rej. Rejeição: Órgão de recepção do evento inválido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | N03 A série informada não deve estar na faixa 890-899 Obrig. 670 Rej. Rejeição: Série utilizada não |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 54 / 102
@@ -2425,9 +2493,9 @@ Exceção 1: Se o evento for de emitente (por exemplo: Cancelamento, Comprovante
 
 Exceção 2: Se for evento do Tomador existe previsão para informar a tag CPF do Autor quando o tomador for pessoa física
 
-Obrig. 905 Rej. Rejeição: CPF do autor inválido
-
 N05 Se forma de emissão da chave de acesso do CTe for Regime Especial da Nota Fiscal Fácil e o tipo de evento for do emitente ou quando for evento do Tomador e o autor for pessoa física: - Validar CPF do autor do evento (DV ou zeros)
+
+Obrig. 905 Rej. Rejeição: CPF do autor inválido
 
 N06 Validar se atributo Id corresponde à concatenação dos campos evento (“ID” + tpEvento + chCTe + nSeqEvento)
 
@@ -2443,21 +2511,21 @@ Obrig. 530 Rej. Rejeição: Se ambiente SVC, rejeitar eventos diferentes de EPEC
 
 - Rejeitar se Tipo de Evento for diferente de EPEC (110113) ou Cancelamento (110111)
 
-Obrig. 630 Rej. Rejeição: Falha no Schema XML específico para o evento
-
 N10 Verificar Schema da parte específica do Evento OBS: Utilizar o tpEvento + o atributo versaoEvento para identificar qual schema deve ser validado.
 
-Obrig. 236 Rej. Rejeição: Chave de Acesso inválida
+Obrig. 630 Rej. Rejeição: Falha no Schema XML específico para o evento
 
 N11 - Validar chave de acesso do CTe Retornar motivo da rejeição da Chave de Acesso: CNPJ/CPF zerado ou inválido, Ano &lt; 2009 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 57/67/64, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [Motivo: XXXXXXXXXXXX]
 
-Obrig. 732 Rej. Rejeição: Chave de acesso inválida (modelo diferente de 57)
+Obrig. 236 Rej. Rejeição: Chave de Acesso inválida
 
 N12 Se tipo do evento for EXCLUSIVO de CTe de Transporte de Cargas (modelo 57): Rejeitar se Chave de acesso for de modelo diferente de 57 Observação: Ver relação de tipos de evento no item 3.7.1
 
-Obrig. 721 Rej Rejeição: Chave de acesso inválida (modelo diferente de 67)
+Obrig. 732 Rej. Rejeição: Chave de acesso inválida (modelo diferente de 57)
 
 N13 Se tipo do evento for EXCLUSIVO de CTe de Outros Serviços (modelo 67): Rejeitar se Chave de acesso for de modelo diferente de 67 Observação: Ver relação de tipos de evento no item 3.7.1
+
+Obrig. 721 Rej Rejeição: Chave de acesso inválida (modelo diferente de 67)
 
 N14 Se tipo do evento for EXCLUSIVO de GTVe (modelo 64): Rejeitar se Chave de acesso for de modelo diferente de 64
 
@@ -2492,25 +2560,25 @@ Obrig. 216 Rej. Rejeição: Chave de acesso difere da cadastrada N22 Se existir 
 
 Obrig. 600 Rej. Rejeição: Chave de Acesso difere da existente em BD
 
-Obrig. 634 Rej. Rejeição: A data do evento não pode ser menor que a data de emissão do CTe
-
 N23 Data do evento não pode ser menor que a data de emissão do CTe, se existir. A SEFAZ deve tolerar uma diferença máxima de 5 minutos em função da sincronização de horário de servidores.
 
-Obrig. 637 Rej. Rejeição: A data do evento não pode ser menor que a data de autorização do CTe
+Obrig. 634 Rej. Rejeição: A data do evento não pode ser menor que a data de emissão do CTe
 
 N24 Data do evento não pode ser menor que a data de autorização do CTe, se existir A SEFAZ deve tolerar uma diferença máxima de 5 minutos em função da sincronização de horário de servidores.
 
-Obrig. 635 Rej. Rejeição: A data do evento não pode ser maior que a data do processamento
+Obrig. 637 Rej. Rejeição: A data do evento não pode ser menor que a data de autorização do CTe
 
 N25 Data do evento não pode ser maior que a data de processamento. A SEFAZ deve tolerar uma diferença máxima de 5 minutos em função da sincronização de horário de servidores.
+
+Obrig. 635 Rej. Rejeição: A data do evento não pode ser maior que a data do processamento
 
 N26 Se a forma de emissão do CTe (tpEmis) for diferente de Regime Especial da Nota Fiscal Fácil (3): - O grupo de informações do pedido de registro de evento da NFF (infSolicNFF) não pode estar preenchido
 
 Obrig. 902 Rej. Rejeição: Grupo de informações do pedido de emissão da NFF deve ser preenchido apenas para forma de emissão NFF
 
-5.1.6 Processamento das validações específicas de cada evento  Serão definidas no item 6 deste Manual correspondentes a cada evento.
+5.1.6 Processamento das validações específicas de cada evento Serão definidas no item 6 deste Manual correspondentes a cada evento.
 
-5.1.7 Final do Processamento do Evento  O processamento do evento pode resultar em:
+5.1.7 Final do Processamento do Evento O processamento do evento pode resultar em:
 
  Rejeição – o Evento será descartado, com retorno do código do status do motivo da rejeição;
 
@@ -2556,7 +2624,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 6 Sistema de Registro de Eventos (Parte Específica)
 
-6.1 Evento Prévio de Emissão em Contingência (EPEC)  Função: evento destinado ao atendimento de solicitações de emissão em contingência de CTe.  Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe.  Modelo: CTe de Transporte de Cargas (modelo 57)  Código do Tipo de Evento: 110113 (Este evento não exige CTe autorizado)  Schema XML: evEPECCTe_v9.99.xsd
+6.1 Evento Prévio de Emissão em Contingência (EPEC) Função: evento destinado ao atendimento de solicitações de emissão em contingência de CTe. Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe. Modelo: CTe de Transporte de Cargas (modelo 57) Código do Tipo de Evento: 110113 (Este evento não exige CTe autorizado) Schema XML: evEPECCTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2575,7 +2643,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | IP13 CPF CE IP09 N 1-1 11 CPF do Tomador |  |  |  |  |  |  |  |  |  |
 | IP14 IE E IP09 C 0-1 0-14 Informar a IE do tomador ou ISENTO se tomador é contribuinte do ICMS isento de inscrição no cadastro de contribuintes do ICMS. Caso o tomador não seja contribuinte do ICMS não informar o conteúdo. |  |  |  |  |  |  |  |  |  |
 | IP15 modal E IP01 N 1-1 2 Modal de transporte, preencher com: 01-Rodoviário; 02-Aéreo; 03-Aquaviário; 04-Ferroviário; 05-Dutoviário; 06-Multimodal; |  |  |  |  |  |  |  |  |  |
-| IP16 UFIni E IP01 C 1-1 UF de início da prestação 2 |  |  |  |  |  |  |  |  |  |
+| IP16 UFIni E IP01 C 1-1 2 UF de início da prestação |  |  |  |  |  |  |  |  |  |
 | IP17 UFFIm E IP01 C 1-1 2 UF de fim da prestação |  |  |  |  |  |  |  |  |  |
 | IP18 tpCTe E IP01 C 1-1 Tipo do CTe, informar obrigatoriamente CTe do Tipo Normal = 0 |  |  |  |  |  |  |  |  |  |
 | IP19 dhEmi E IP01 D 1-1 Data e hora de emissão do CTe |  |  |  |  |  |  |  |  |  |
@@ -2587,19 +2655,19 @@ Página 58 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-6.1.1 Validação das Regras Específicas do Evento # Regra de Validação Aplic cStat Efeito Mensagem
+6.1.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| O01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento permitido (=1) é maior que o permitido |  |  |  |  |  |
-| O02 Verificar se ambiente de autorização é Normal. Obrig. 653 Rej. Rejeição: Tipo de evento não é permitido OBS: Eventos EPEC somente serão aceitos em em ambiente de autorização Normal SVC. |  |  |  |  |  |
-| O03 Verificar se tipo de emissão da chave de acesso Obrig. 680 Rej. Rejeição: Tipo de Emissão diferente de é EPEC (tpEmis=4) EPEC |  |  |  |  |  |
-| O04 Verificar se Mês e Ano da chave de acesso são Obrig. 695 Rej. Rejeição: CTe com emissão anterior ao inferiores a data do Evento evento prévio (EPEC) |  |  |  |  |  |
-| O05 Emitente deve estar habilitado na base de Obrig. 203 Rej. Rejeição: Emissor não habilitado para dados para emissão do CTe emissão do CTe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB |  |  |  |  |  |
-| O06 Acesso BD CHAVES-SVC (Chave: UF, CNPJ Obrig. 638 Rej. Rejeição: Já existe CTe autorizado com Emit, Modelo, Série, Nro): esta numeração - Já existe CTe com esta numeração Observação: Buscar o CTe autorizado no ambiente normal na base de chaves naturais compartilhadas para uso da SVC. |  |  |  |  |  |
-| O07 Acesso BD Eventos CTE: Obrig. 639 Rej. Rejeição: Existe EPEC emitido há mais de - Existe evento do tipo EPEC emitido há mais de 7 dias (168h) sem a emissão do CTe no 7 dias (168h) para o mesmo CNPJ Emitente ambiente normal de autorização sem a emissão do CTe correspondente à chave de acesso no ambiente normal de autorização. Observação: Buscar na base de chaves naturais compartilhadas para uso da SVC. Recomenda-se que a SEFAZ retorne à quantidade de EPEC pendentes e a chave da EPEC mais antiga nessa situação Considerar EPEC pendente apenas se não existir evento de Manifestação do Fisco do tipo Liberação de EPEC para a Chave de acesso informada |  |  |  |  |  |
-| O08 Data/Hora de Emissão posterior à Data/Hora de Obrig. 212 Rej. Rejeição: Data de emissão CTe posterior a Recebimento data de recebimento (A SEFAZ Virtual deve considerar a hora local do emissor para a validação). A SEFAZ deve tolerar uma diferença máxima de 5 minutos quando a data/hora de emissão for maior que a data de recebimento, em função da sincronização de horário de servidores. OBS: Essa Validação deve considerar o novo formato de datas UTC com indicação do timezone. |  |  |  |  |  |
-| O09 Se IE Tomador informado: Obrig. 448 Rej. Rejeição: IE do tomador inválida - Validar IE do Tomador (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser |  |  |  |  |  |
+| O01 Verificar se o nSeqEvento é maior que o valor permitido (=1) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| O02 Verificar se ambiente de autorização é Normal. OBS: Eventos EPEC somente serão aceitos em SVC. Obrig. 653 Rej. Rejeição: Tipo de evento não é permitido em ambiente de autorização Normal |  |  |  |  |  |
+| O03 Verificar se tipo de emissão da chave de acesso é EPEC (tpEmis=4) Obrig. 680 Rej. Rejeição: Tipo de Emissão diferente de EPEC |  |  |  |  |  |
+| O04 Verificar se Mês e Ano da chave de acesso são inferiores a data do Evento Obrig. 695 Rej. Rejeição: CTe com emissão anterior ao evento prévio (EPEC) |  |  |  |  |  |
+| O05 Emitente deve estar habilitado na base de dados para emissão do CTe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do CTe |  |  |  |  |  |
+| O06 Acesso BD CHAVES-SVC (Chave: UF, CNPJ Emit, Modelo, Série, Nro): - Já existe CTe com esta numeração Observação: Buscar o CTe autorizado no ambiente normal na base de chaves naturais compartilhadas para uso da SVC. Obrig. 638 Rej. Rejeição: Já existe CTe autorizado com esta numeração |  |  |  |  |  |
+| O07 Acesso BD Eventos CTE: - Existe evento do tipo EPEC emitido há mais de 7 dias (168h) para o mesmo CNPJ Emitente sem a emissão do CTe correspondente à chave de acesso no ambiente normal de autorização. Observação: Buscar na base de chaves naturais compartilhadas para uso da SVC. Recomenda-se que a SEFAZ retorne à quantidade de EPEC pendentes e a chave da EPEC mais antiga nessa situação Considerar EPEC pendente apenas se não existir evento de Manifestação do Fisco do tipo Liberação de EPEC para a Chave de acesso informada Obrig. 639 Rej. Rejeição: Existe EPEC emitido há mais de 7 dias (168h) sem a emissão do CTe no ambiente normal de autorização |  |  |  |  |  |
+| O08 Data/Hora de Emissão posterior à Data/Hora de Recebimento (A SEFAZ Virtual deve considerar a hora local do emissor para a validação). A SEFAZ deve tolerar uma diferença máxima de 5 minutos quando a data/hora de emissão for maior que a data de recebimento, em função da sincronização de horário de servidores. OBS: Essa Validação deve considerar o novo formato de datas UTC com indicação do timezone. Obrig. 212 Rej. Rejeição: Data de emissão CTe posterior a data de recebimento |  |  |  |  |  |
+| O09 Se IE Tomador informado: - Validar IE do Tomador (erro no dígito de controle) Observação: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE se necessário. Exemplo: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser Obrig. 448 Rej. Rejeição: IE do tomador inválida |  |  |  |  |  |
 
 Página 59 / 102
 
@@ -2610,13 +2678,13 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 | padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador. |  |  |
 | --- | --- | --- |
-| O10 Se IE Tomador informada: Facult 489 Rej. Rejeição: IE do tomador não cadastrada Acessar Cadastro de Contribuinte da UF . (Chave: IE Tomador) (*1) - IE deve estar cadastrada |  |  |
-| O11 Se IE e CNPJ Tomador informados: Facult 490 Rej. Rejeição: IE do tomador não vinculada ao Acessar Cadastro de Contribuinte da UF . CNPJ (Chave: IE Tomador) (*1) - IE deve estar vinculada ao CNPJ |  |  |
-| O12 Se IE Tomador = “ISENTO” ou não informada Facult 719 Rej. Rejeição: IE do Tomador não informada Acessar Cadastro de Contribuinte da UF (*1) . - Tomador possui IE ativa na UF |  |  |
+| O10 Se IE Tomador informada: Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) - IE deve estar cadastrada Facult . 489 Rej. Rejeição: IE do tomador não cadastrada |  |  |
+| O11 Se IE e CNPJ Tomador informados: Acessar Cadastro de Contribuinte da UF (Chave: IE Tomador) (*1) - IE deve estar vinculada ao CNPJ Facult . 490 Rej. Rejeição: IE do tomador não vinculada ao CNPJ |  |  |
+| O12 Se IE Tomador = “ISENTO” ou não informada Acessar Cadastro de Contribuinte da UF (*1) - Tomador possui IE ativa na UF Facult . 719 Rej. Rejeição: IE do Tomador não informada |  |  |
 |  | (*1) Validação possível na operação interestadual ou no ambiente da SEFAZ Virtual utilizando o CCC-Cadastro Centralizado de |  |
 |  | Contribuintes |  |
 
-6.1.2 Final do Processamento  Se o evento EPEC for homologado o status de retorno deverá ser cStat=136.
+6.1.2 Final do Processamento Se o evento EPEC for homologado o status de retorno deverá ser cStat=136.
 
 Não existirá cancelamento de eventos EPEC na SVC, e uma vez emitido o evento EPEC, este será
 
@@ -2639,25 +2707,25 @@ Página 60 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-6.2 Evento de Cancelamento  Função: evento destinado ao atendimento de solicitações de cancelamento de CTe, CTeOS e GTVe.  Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe.  Modelo: CTe de Transporte de Cargas (modelo 57), Outros Serviços (modelo 67) e GTVe (modelo 64)  Código do Tipo de Evento: 110111 (Este evento exige CTe, CTeOS ou GTVe autorizada)  Schema XML: evCancCTe_v9.99.xsd
+6.2 Evento de Cancelamento Função: evento destinado ao atendimento de solicitações de cancelamento de CTe, CTeOS e GTVe. Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe. Modelo: CTe de Transporte de Cargas (modelo 57), Outros Serviços (modelo 67) e GTVe (modelo 64) Código do Tipo de Evento: 110111 (Este evento exige CTe, CTeOS ou GTVe autorizada) Schema XML: evCancCTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | IP01 | evCancCTe | G | - | - | - | - | TAG raiz |
 | IP02 descEvento E IP01 C 1-1 12 Descrição do Evento: ‘Cancelamento’ |  |  |  |  |  |  |  |
 | IP03 nProt E IP01 N 1-1 15 Informar o número do protocolo de autorização do CTe a ser cancelado |  |  |  |  |  |  |  |
-| IP04 xJust E IP01 C 1-1 1- Informar a justificativa do cancelamento 255 |  |  |  |  |  |  |  |
+| IP04 xJust E IP01 C 1-1 1- 255 Informar a justificativa do cancelamento |  |  |  |  |  |  |  |
 
-6.2.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic cStat Efeito Mensagem
+6.2.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| O01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (=1) maior que o permitido |  |  |  |  |  |
-| O02 Emitente deve estar habilitado na base de Obrig. 203 Rej. Rejeição: Emissor não habilitado para dados para emissão do CTe emissão do CTe Exceção: Esta regra não será aplicada quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB |  |  |  |  |  |
-| O03 Verificar Situação Fiscal irregular do Emitente Obrig. 240 Rej. Rejeição: Irregularidade Fiscal do Emitente Exceção: Esta regra não será aplicada quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) |  |  |  |  |  |
-| O04 Verificar se CTe já está denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado |  |  |  |  |  |
+| O01 Verificar se o nSeqEvento é maior que o valor permitido (=1) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| O02 Emitente deve estar habilitado na base de dados para emissão do CTe Exceção: Esta regra não será aplicada quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do CTe |  |  |  |  |  |
+| O03 Verificar Situação Fiscal irregular do Emitente Exceção: Esta regra não será aplicada quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) Obrig. 240 Rej. Rejeição: Irregularidade Fiscal do Emitente |  |  |  |  |  |
+| O04 Verificar se CTe já está denegado Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ |  |  |  |  |  |
 | O05 Verificar se CTe já está cancelado Obrig. 218 Rej. Rejeição: CTe já está cancelado na base de dados da SEFAZ [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| O06 Se modelo do CTe for igual a 57 (Carga) ou 67 Obrig. 220 Rej. Rejeição: CTe autorizado há mais de 7 dias (CTe OS): Verificar CTe autorizado há mais de (168 horas) 168 horas (7 dias) |  |  |  |  |  |
+| O06 Se modelo do CTe for igual a 57 (Carga) ou 67 (CTe OS): Verificar CTe autorizado há mais de 168 horas (7 dias) Obrig. 220 Rej. Rejeição: CTe autorizado há mais de 7 dias (168 horas) |  |  |  |  |  |
 
 Página 61 / 102
 
@@ -2666,13 +2734,13 @@ Página 61 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento” O07 Se modelo for igual a 64 (GTVe): Verificar se GTVe autorizada há mais de 45 dias  Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento”
+Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento” O07 Se modelo for igual a 64 (GTVe): Verificar se GTVe autorizada há mais de 45 dias Observação: Exceto se existir evento de Manifestação do Fisco do tipo “Liberação do Prazo de Cancelamento”
 
 Obrig. 876 Rej. Rejeição: GTVe autorizada há mais de 45 dias
 
-Obrig. 698 Rej. Rejeição: Evento Prévio autorizado há mais de 7 dias (168 horas)
-
 O08 Se tipo de emissão do CTe for EPEC (tpEmis=4): Verificar se Evento EPEC autorizado há mais de 168 horas (7 dias)
+
+Obrig. 698 Rej. Rejeição: Evento Prévio autorizado há mais de 7 dias (168 horas)
 
 O09 Verificar se número do Protocolo informado difere do número do Protocolo do CTe
 
@@ -2684,17 +2752,15 @@ Obrig. 574 Rej. Rejeição: Vedado o cancelamento de CTe do tipo substituição 
 
 Obrig. 576 Rej Rejeição: Vedado o cancelamento se possuir CTe de Substituição associado
 
-Obrig. 660 Rej. Rejeição: Vedado o cancelamento se possuir CTe complementar associado
-
 O13 - Se Tipo do CTe=0 (Normal): - Vedado o cancelamento se possuir CTe Complementar associado com Situação “Autorizado o Uso”.
+
+Obrig. 660 Rej. Rejeição: Vedado o cancelamento se possuir CTe complementar associado
 
 O14 Vedado o cancelamento se possuir evento de Carta de Correção associado.
 
-Obrig. 523 Rej Rejeição: Vedado cancelamento quando existir evento Carta de Correção Q15 Vedado o cancelamento se existir evento de MDF-e autorizado para o CTe  Observação: Se o MDF-e estiver cancelado deverá existir um evento de Cancelamento do MDF-e, nesse caso, o CTe poderá ser cancelado.
+Obrig. 523 Rej Rejeição: Vedado cancelamento quando existir evento Carta de Correção Q15 Vedado o cancelamento se existir evento de MDF-e autorizado para o CTe Observação: Se o MDF-e estiver cancelado deverá existir um evento de Cancelamento do MDF-e, nesse caso, o CTe poderá ser cancelado.
 
 Obrig. 528 Rej. Rejeição: Vedado cancelamento se exitir MDF-e autorizado para o CTe
-
-Obrig. 862 Rej. Rejeição: Vedado o cancelamento quando houver evento de Comprovante de Entrega associado
 
 Q16 Vedado o cancelamento se existir evento de Comprovante de entrega em situação autorizado para o CTe Observação: Eventos de comprovante de entrega podem ser cancelados pelo emitente, portanto deve-se considerar apenas os autorizados
 
@@ -2702,9 +2768,11 @@ Obrig. 862 Rej. Rejeição: Vedado o cancelamento quando houver evento de Compro
 
 Q17 Vedado o cancelamento se existir evento de Comprovante de entrega em situação autorizado para o CTe Observação: Eventos de comprovante de entrega podem ser cancelados pelo emitente, portanto deve-se considerar apenas os autorizados
 
-Obrig. 888 Rej. Rejeição: Cancelamento não permitido para GTVe com CTe OS Autorizado
+Obrig. 862 Rej. Rejeição: Vedado o cancelamento quando houver evento de Comprovante de Entrega associado
 
-Q18 Se modelo do CTe for igual a 64 (GTVe): Vedado o cancelamento se existir evento de CTe OS Autorizado em situação autorizado para a GTVe.  Observação: Se o CTe OS estiver cancelado deverá existir um evento de Cancelado CTe OS marcado na GTVe, nesse caso, a GTVe poderá ser cancelada.
+Q18 Se modelo do CTe for igual a 64 (GTVe): Vedado o cancelamento se existir evento de CTe OS Autorizado em situação autorizado para a GTVe. Observação: Se o CTe OS estiver cancelado deverá existir um evento de Cancelado CTe OS marcado na GTVe, nesse caso, a GTVe poderá ser cancelada.
+
+Obrig. 888 Rej. Rejeição: Cancelamento não permitido para GTVe com CTe OS Autorizado
 
 Página 62 / 102
 
@@ -2721,28 +2789,28 @@ O Fisco poderá liberar o cancelamento fora de prazo através do evento de Manif
 
 tipo “Liberação do Prazo de Cancelamento”
 
-6.2.2 Final do Processamento  Se o evento de cancelamento for homologado, a situação do CTe para efeito de consulta situação
+6.2.2 Final do Processamento Se o evento de cancelamento for homologado, a situação do CTe para efeito de consulta situação
 
 passará para “101 – Cancelamento homologado” e o retorno do status do evento será cStat=135.
 
-6.3 Evento de Registros do Multimodal  Função: Evento destinado a vincular informações dos serviços prestados ao CTe multimodal. Observa-se que, caso seja emitido um CTe já vinculado ao CTe multimodal, não é necessário informá-lo por este evento.
+6.3 Evento de Registros do Multimodal Função: Evento destinado a vincular informações dos serviços prestados ao CTe multimodal. Observa-se que, caso seja emitido um CTe já vinculado ao CTe multimodal, não é necessário informá-lo por este evento.
 
-Autor do Evento: O autor do evento é o emissor do CTe multimodal. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe.  Modelo: CTe de Transporte de Cargas (modelo 57)  Código do Tipo de Evento: 110160 (Este evento exige CTe multimodal autorizado)  Schema XML: evRegMultimodal_v9.99.xsd
+Autor do Evento: O autor do evento é o emissor do CTe multimodal. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe. Modelo: CTe de Transporte de Cargas (modelo 57) Código do Tipo de Evento: 110160 (Este evento exige CTe multimodal autorizado) Schema XML: evRegMultimodal_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | IP01 | evRegMultimodal | G | - | - | - | - | TAG raiz |
 | IP02 descEvento E IP01 C 1-1 19 Descrição do Evento: ‘Registro Multimodal’ |  |  |  |  |  |  |  |
-| IP03 xRegistro E IP01 C 1-1 15- Informações sobre o tipo de documento utilizado 1000 e ressalvas, se for o caso, conforme Lei 9611, de 19 de fevereiro de 1998 (Texto Livre) |  |  |  |  |  |  |  |
+| IP03 xRegistro E IP01 C 1-1 15- 1000 Informações sobre o tipo de documento utilizado e ressalvas, se for o caso, conforme Lei 9611, de 19 de fevereiro de 1998 (Texto Livre) |  |  |  |  |  |  |  |
 | IP04 nDoc E IP01 C 0-1 1-44 Número do documento lançado no CTe multimodal |  |  |  |  |  |  |  |
 
-6.3.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic cStat Efeito Mensagem
+6.3.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| O01 Verificar se o nSeqEvento é maior que o Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior valor permitido (1-20) que o permitido |  |  |  |  |  |
+| O01 Verificar se o nSeqEvento é maior que o valor permitido (1-20) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
 | O02 Verificar se o CTe é multimodal Obrig. 679 Rej. Rejeição: O modal do CTe deve ser Multimodal para Evento Registros do Multimodal |  |  |  |  |  |
-| O03 Verificar se CTe já está denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado |  |  |  |  |  |
+| O03 Verificar se CTe já está denegado Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ |  |  |  |  |  |
 | O04 Verificar se CTe já está cancelado Obrig. 218 Rej. Rejeição: CTe já está cancelado na base de dados da SEFAZ [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
 
 Página 63 / 102
@@ -2756,7 +2824,7 @@ O05 Verificar se CTe possui CTe de substituição associado
 
 Obrig. 664 Rej. Rejeição: Evento não permitido para CTe Substituído
 
-6.3.2 Final do Processamento  Os registros de multimodal não serão sobrepostos, podendo o operador OTM acrescentar novas
+6.3.2 Final do Processamento Os registros de multimodal não serão sobrepostos, podendo o operador OTM acrescentar novas
 
 ocorrências à medida que for preciso.
 
@@ -2769,9 +2837,9 @@ Página 64 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-6.4 Evento Carta de Correção eletrônica  Função: evento com objetivo de corrigir as informações do CTe.  O evento será utilizado pelo contribuinte e o alcance das alterações permitidas é definido no art. 58-B do CONVENIO SINIEF 06/89, que transcrevemos a seguir:
+6.4 Evento Carta de Correção eletrônica Função: evento com objetivo de corrigir as informações do CTe. O evento será utilizado pelo contribuinte e o alcance das alterações permitidas é definido no art. 58-B do CONVENIO SINIEF 06/89, que transcrevemos a seguir:
 
-“Art. 58-B Fica permitida a utilização de carta de correção, para regularização de erro ocorrido na emissão de documentos fiscais relativos à prestação de serviço de transporte, desde que o erro não esteja relacionado com:  I - As variáveis que determinam o valor do imposto tais como: base de cálculo, alíquota, diferença de preço, quantidade, valor da prestação;  II - A correção de dados cadastrais que implique mudança do emitente, tomador, remetente ou do destinatário;  III - a data de emissão ou de saída”  Autor do Evento: O autor do evento é o emissor do CTe multimodal. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe.  Modelo: CTe de Transporte de Cargas (modelo 57) e Outros Serviços (modelo 67)  Código do Tipo de Evento: 110110 (Este evento exige CTe autorizado)  Schema XML: evCCeCTe_v9.99.xsd
+“Art. 58-B Fica permitida a utilização de carta de correção, para regularização de erro ocorrido na emissão de documentos fiscais relativos à prestação de serviço de transporte, desde que o erro não esteja relacionado com: I - As variáveis que determinam o valor do imposto tais como: base de cálculo, alíquota, diferença de preço, quantidade, valor da prestação; II - A correção de dados cadastrais que implique mudança do emitente, tomador, remetente ou do destinatário; III - a data de emissão ou de saída” Autor do Evento: O autor do evento é o emissor do CTe multimodal. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe. Modelo: CTe de Transporte de Cargas (modelo 57) e Outros Serviços (modelo 67) Código do Tipo de Evento: 110110 (Este evento exige CTe autorizado) Schema XML: evCCeCTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2781,7 +2849,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | IP03 | infCorrecao | G | IP01 | - | 1-n | - | Grupo de Informações de Correção |  |  |
 | IP04 grupoAlterado E IP03 C 1-1 1-20 Indicar o grupo de informações que pertence o campoAlterado. Ex: ide |  |  |  |  |  |  |  |  |  |
 | IP05 campoAlterado E IP03 C 1-1 1-20 Nome do campo modificado do CTe Original. |  |  |  |  |  |  |  |  |  |
-| IP06 valorAlterado E IP03 C 1-1 1- Valor correspondente à alteração. 500 |  |  |  |  |  |  |  |  |  |
+| IP06 valorAlterado E IP03 C 1-1 1- 500 Valor correspondente à alteração. |  |  |  |  |  |  |  |  |  |
 | IP07 nroItemAlterado E IP03 N 0-1 - Preencher com o índice do item alterado caso a alteração ocorra em uma lista. OBS: O índice inicia sempre em 1 |  |  |  |  |  |  |  |  |  |
 | IP08 xCondUso E IP01 C 1-1 - Condições de uso da Carta de Correção, informar a literal: “A Carta de Correção é disciplinada pelo Art. 58- B do CONVÊNIO/SINIEF 06/89: Fica permitida a utilização de carta de correção, para regularização de erro ocorrido na emissão de documentos fiscais relativos à prestação de serviço de transporte, desde que o erro não esteja relacionado com: I - as variáveis que determinam o valor do imposto tais como: base de cálculo, alíquota, diferença de preço, quantidade, valor da prestação;II - a correção de dados cadastrais que implique mudança do emitente, tomador, remetente ou do destinatário;III - a data de emissão ou de saída.” (Texto com acentuação) Ou “A Carta de Correcao e disciplinada pelo Art. 58- B do CONVENIO/SINIEF 06/89: Fica permitida a utilizacao de carta de correcao, para |  |  |  |  |  |  |  |  |  |
 
@@ -2794,19 +2862,19 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 regularizacao de erro ocorrido na emissao de documentos fiscais relativos a prestacao de servico de transporte, desde que o erro nao esteja relacionado com: I - as variaveis que determinam o valor do imposto tais como: base de calculo, aliquota, diferenca de preco, quantidade, valor da prestacao;II - a correcao de dados cadastrais que implique mudanca do emitente, tomador, remetente ou do destinatario;III - a data de emissao ou de saida.” (Texto sem acentuação)
 
-6.4.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic cStat Efeito Mensagem
+6.4.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| O01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento é permitido (1-20) maior que o permitido |  |  |  |  |  |
-| O02 Verificar se grupoAlterado e campoAlterado Obrig. 681 Rej. Rejeição: Informação não pode ser alterada por podem ser indicados em uma carta de correção. carta de correção Ver relação de campos que não podem ser corrigidos no item 13 deste MOC. |  |  |  |  |  |
-| O03 Se informado o campo nroItemAlterado, Obrig. 522 Rej. Rejeição: Nro Item Alterado inválido. Preencher Verificar se foi preenchido com valor numérico com valor numérico (01 – 99) compreendido entre 01 e 99 |  |  |  |  |  |
-| O04 Verificar se tag informada em campoAlterado Facult. 525 Rej. Rejeição: Carta de correção inválida existe no layout e se pertence ao grupoAlterado (campo/grupo “xxxx” informado não existe no indicado na carta de correção schema do CTe ou não existe no grupo OBS: Validar layout conforme o modelo do CTe informado) (57 ou 67) |  |  |  |  |  |
-| O05 Verificar se CTe já está denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado |  |  |  |  |  |
+| O01 Verificar se o nSeqEvento é maior que o valor permitido (1-20) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| O02 Verificar se grupoAlterado e campoAlterado podem ser indicados em uma carta de correção. Ver relação de campos que não podem ser corrigidos no item 13 deste MOC. Obrig. 681 Rej. Rejeição: Informação não pode ser alterada por carta de correção |  |  |  |  |  |
+| O03 Se informado o campo nroItemAlterado, Verificar se foi preenchido com valor numérico compreendido entre 01 e 99 Obrig. 522 Rej. Rejeição: Nro Item Alterado inválido. Preencher com valor numérico (01 – 99) |  |  |  |  |  |
+| O04 Verificar se tag informada em campoAlterado existe no layout e se pertence ao grupoAlterado indicado na carta de correção OBS: Validar layout conforme o modelo do CTe (57 ou 67) Facult. 525 Rej. Rejeição: Carta de correção inválida (campo/grupo “xxxx” informado não existe no schema do CTe ou não existe no grupo informado) |  |  |  |  |  |
+| O05 Verificar se CTe já está denegado Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ |  |  |  |  |  |
 | O06 Verificar se CTe já está cancelado Obrig. 218 Rej. Rejeição: CTe já está cancelado na base de dados da SEFAZ [nProt:999999999999999][dhCanc: AAAA-MM- DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| O07 Verificar se CTe possui CTe de substituição Obrig. 664 Rej. Rejeição: Evento não permitido para CTe associado Substituído |  |  |  |  |  |
+| O07 Verificar se CTe possui CTe de substituição associado Obrig. 664 Rej. Rejeição: Evento não permitido para CTe Substituído |  |  |  |  |  |
 
-6.4.2 Final do Processamento  Se o evento Carta de Correção for homologado o status de retorno deverá ser cStat=135.
+6.4.2 Final do Processamento Se o evento Carta de Correção for homologado o status de retorno deverá ser cStat=135.
 
 Página 66 / 102
 
@@ -2815,28 +2883,28 @@ Página 66 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-6.5 Evento Prestação de Serviço em Desacordo  Função: Evento para que o tomador possa informar ao fisco que o documento CTe que o relaciona está em desacordo com a prestação de serviço.
+6.5 Evento Prestação de Serviço em Desacordo Função: Evento para que o tomador possa informar ao fisco que o documento CTe que o relaciona está em desacordo com a prestação de serviço.
 
-Autor do Evento: O autor do evento é o tomador do serviço indicado no CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do tomador do serviço do CTe, ou o CNPJ da SEFAZ Virtual RS para tomadores pessoa física identificados por login na plataforma gov.br.  Modelo: CTe de Transporte de Cargas (modelo 57) e Outros Serviços (67)  Código do Tipo de Evento: 610110 (Este evento exige CTe autorizado)  Schema XML: evPrestDesacordo_v9.99.xsd
+Autor do Evento: O autor do evento é o tomador do serviço indicado no CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do tomador do serviço do CTe, ou o CNPJ da SEFAZ Virtual RS para tomadores pessoa física identificados por login na plataforma gov.br. Modelo: CTe de Transporte de Cargas (modelo 57) e Outros Serviços (67) Código do Tipo de Evento: 610110 (Este evento exige CTe autorizado) Schema XML: evPrestDesacordo_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | IP01 | evPrestDesacordo | G | - | - | - | - | TAG raiz |
 | IP02 descEvento E IP01 C 1-1 33 Descrição do Evento: ‘Prestação do Serviço em Desacordo’ ou ‘Prestacao do Servico em Desacordo’ |  |  |  |  |  |  |  |
 | IP03 indDesacordoOper E IP01 C 1-1 1 Indicador de prestação do serviço em desacordo |  |  |  |  |  |  |  |
-| IP04 xObs E IP01 C 0-1 15- Observações do tomador 255 |  |  |  |  |  |  |  |
+| IP04 xObs E IP01 C 0-1 15- 255 Observações do tomador |  |  |  |  |  |  |  |
 
-6.5.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic cStat Efeito Mensagem
+6.5.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| O01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento permitido (1-20) é maior que o permitido |  |  |  |  |  |
-| O02 Verificar se CTe já está denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado |  |  |  |  |  |
+| O01 Verificar se o nSeqEvento é maior que o valor permitido (1-20) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| O02 Verificar se CTe já está denegado Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ |  |  |  |  |  |
 | O03 Verificar se CTe já está cancelado Obrig. 218 Rej. Rejeição: CTe já está cancelado na base de dados da SEFAZ [nProt:999999999999999][dhCanc: AAAA- MM-DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| O04 Verificar se CTe possui CTe de substituição Obrig. 664 Rej. Rejeição: Evento não permitido para CTe associado Substituído |  |  |  |  |  |
-| O05 Verificar se o CTe está com data de autorização há Obrig. 787 Rej. Rejeição: Data do evento de Prestação do mais de 45 dias Serviço em desacordo deve ocorrer em até 45 dias da autorização do CTe |  |  |  |  |  |
+| O04 Verificar se CTe possui CTe de substituição associado Obrig. 664 Rej. Rejeição: Evento não permitido para CTe Substituído |  |  |  |  |  |
+| O05 Verificar se o CTe está com data de autorização há mais de 45 dias Obrig. 787 Rej. Rejeição: Data do evento de Prestação do Serviço em desacordo deve ocorrer em até 45 dias da autorização do CTe |  |  |  |  |  |
 
-6.5.2 Final do Processamento  Se o evento de Prestação do Serviço em Desacordo for homologado o status de retorno deverá ser
+6.5.2 Final do Processamento Se o evento de Prestação do Serviço em Desacordo for homologado o status de retorno deverá ser
 
 cStat=135.
 
@@ -2847,9 +2915,9 @@ Página 67 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-6.6 Evento Cancelamento do Evento Prestação de Serviço em Desacordo  Função: Evento para que o tomador possa cancelar o evento de prestação de serviço em desacordo gerado indevidamente em um CTe
+6.6 Evento Cancelamento do Evento Prestação de Serviço em Desacordo Função: Evento para que o tomador possa cancelar o evento de prestação de serviço em desacordo gerado indevidamente em um CTe
 
-Autor do Evento: O autor do evento é o tomador do serviço indicado no CTe que registrou um evento de Prestação em Desacordo. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do tomador do serviço do CTe, ou o CNPJ da SEFAZ Virtual RS para tomadores pessoa física identificados por login na plataforma gov.br.  Modelo: CTe de Transporte de Cargas (modelo 57) e Outros Serviços (67)  Código do Tipo de Evento: 610111 (Este evento exige CTe autorizado)  Schema XML: evCancPrestDesacordo_v9.99.xsd
+Autor do Evento: O autor do evento é o tomador do serviço indicado no CTe que registrou um evento de Prestação em Desacordo. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do tomador do serviço do CTe, ou o CNPJ da SEFAZ Virtual RS para tomadores pessoa física identificados por login na plataforma gov.br. Modelo: CTe de Transporte de Cargas (modelo 57) e Outros Serviços (67) Código do Tipo de Evento: 610111 (Este evento exige CTe autorizado) Schema XML: evCancPrestDesacordo_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2857,15 +2925,15 @@ Autor do Evento: O autor do evento é o tomador do serviço indicado no CTe que 
 | IP02 descEvento E IP01 C 1-1 46 Descrição do Evento: ‘Cancelamento Prestação do Serviço em Desacordo’ ou ‘Prestacao do Servico em Desacordo’ |  |  |  |  |  |  |  |
 | IP04 nProtEvPrestDes E IP01 N 1-1 15 Informar o número do protocolo de autorização do evento de prestação de serviço em desacordo que será cancelado |  |  |  |  |  |  |  |
 
-6.6.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic cStat Efeito Mensagem
+6.6.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| O01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do evento permitido (1-20) é maior que o permitido |  |  |  |  |  |
-| O02 Verificar se CTe possui CTe de substituição Obrig. 664 Rej. Rejeição: Evento não permitido para CTe associado Substituído |  |  |  |  |  |
-| O03 Verificar se número do Protocolo do evento de Obrig. 866 Rej. Rejeição:Protocolo do evento a ser prestação em desacordo a ser cancelado existe cancelado não existe, não está associado para o CTe e encontra-se na situação autorizado ao CTe ou já está cancelado |  |  |  |  |  |
+| O01 Verificar se o nSeqEvento é maior que o valor permitido (1-20) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| O02 Verificar se CTe possui CTe de substituição associado Obrig. 664 Rej. Rejeição: Evento não permitido para CTe Substituído |  |  |  |  |  |
+| O03 Verificar se número do Protocolo do evento de prestação em desacordo a ser cancelado existe para o CTe e encontra-se na situação autorizado Obrig. 866 Rej. Rejeição:Protocolo do evento a ser cancelado não existe, não está associado ao CTe ou já está cancelado |  |  |  |  |  |
 
-6.6.2 Final do Processamento  Se o evento de Cancelamento do Evento de Prestação do Serviço em Desacordo for homologado o
+6.6.2 Final do Processamento Se o evento de Cancelamento do Evento de Prestação do Serviço em Desacordo for homologado o
 
 status de retorno deverá ser cStat=135.
 
@@ -2883,7 +2951,7 @@ Página 69 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-6.7 Evento Informações da GTV  Função: Evento para que o emitente do CTe OS do tipo de serviço Transporte de Valores possa informar as GTV relacionadas com a prestação do serviço.  Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe.  Modelo: CTe de Outros Serviços (67)  Código do Tipo de Evento: 110170 (Este evento exige CTe OS autorizado)  Schema XML: evGTV_v9.99.xsd
+6.7 Evento Informações da GTV Função: Evento para que o emitente do CTe OS do tipo de serviço Transporte de Valores possa informar as GTV relacionadas com a prestação do serviço. Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe. Modelo: CTe de Outros Serviços (67) Código do Tipo de Evento: 110170 (Este evento exige CTe OS autorizado) Schema XML: evGTV_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2917,7 +2985,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | IP27 UF E IP03 C 0-1 2 UF da placa onde o veículo está registrado |  |  |  |  |  |  |  |  |  |
 | IP28 RNTRC E IP03 C 0-1 RNTRC do transportador |  |  |  |  |  |  |  |  |  |
 
-6.7.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic. cStat Efeito Mensagem
+6.7.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic. | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
@@ -2931,7 +2999,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 O01 Verificar se o nSeqEvento é maior que o valor permitido (1-99)
 
-Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido O02 Verificar se CTe já está denegado  Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado
+Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido O02 Verificar se CTe já está denegado Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado
 
 Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ
 
@@ -2945,29 +3013,29 @@ Obrig. 890 Rej. Rejeição: Evento GTV não é permitido para CTe OS que relacio
 
 Obrig. 415 Rej. Rejeição: CNPJ do remetente inválido
 
-Obrig. 416 Rej. Rejeição: CPF do remetente inválido
-
 O08 Se CPF Remetente informado GTV (validar para cada GTV): - Validar CPF Remetente (dígito de controle, zeros)
 
-Obrig. 419 Rej. Rejeição: IE do remetente inválida
+Obrig. 416 Rej. Rejeição: CPF do remetente inválido
 
 O09 Se IE Remetente informada na GTV (validar para cada GTV): - Validar IE do Remetente (erro no dígito de controle) Obs.: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE se necessário. Ex.: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador.
 
-Obrig. 208 Rej. Rejeição: CNPJ do destinatário inválido
+Obrig. 419 Rej. Rejeição: IE do remetente inválida
 
 O10 Se CNPJ Destinatário informado na GTV (validar para cada GTV): - Validar CNPJ Remetente (dígito de controle, zeros)
 
-Obrig. 237 Rej. Rejeição: CPF do destinatário inválido
+Obrig. 208 Rej. Rejeição: CNPJ do destinatário inválido
 
 O11 Se CPF Destinatário informado GTV (validar para cada GTV): - Validar CPF Remetente (dígito de controle, zeros)
 
-Obrig. 210 Rej. Rejeição: IE do destinatário inválida
+Obrig. 237 Rej. Rejeição: CPF do destinatário inválido
 
 O12 Se IE Destinatário informada na GTV (validar para cada GTV): - Validar IE do Destinatário (erro no dígito de controle ou conteúdo diferente de “ISENTO”) Obs.: Antes da validação, a IE deverá ser normalizada, na aplicação da SEFAZ, com o acréscimo de zeros não significativos previstos na definição do formato da IE se necessário. Ex.: IE informada 130000019, formato da IE: NNNNNNNNNND, a IE deve ser padronizada para 00130000019, com o acréscimo dos zeros não significativos necessários para a validação do dígito verificador.
 
-Obrig. 618 Rej. Rejeição: GTV informada em duplicidade no evento
+Obrig. 210 Rej. Rejeição: IE do destinatário inválida
 
 Q13 Rejeitar evento se existir informação duplicada do par nDoc + id no XML do pedido de evento.
+
+Obrig. 618 Rej. Rejeição: GTV informada em duplicidade no evento
 
 Página 71 / 102
 
@@ -2976,11 +3044,11 @@ Página 71 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-Facul. 619 Rej Rejeição: GTV já informada em outro evento para o mesmo CTe
-
 Q14 Acessar base de dados de eventos do CTe - Rejeitar se existir o par nDoc + id em outra GTV vinculada ao mesmo CTe
 
-6.7.2 Final do Processamento  Se o evento de informações da GTV for homologado o status de retorno deverá ser cStat=135.
+Facul. 619 Rej Rejeição: GTV já informada em outro evento para o mesmo CTe
+
+6.7.2 Final do Processamento Se o evento de informações da GTV for homologado o status de retorno deverá ser cStat=135.
 
 Página 72 / 102
 
@@ -2989,9 +3057,9 @@ Página 72 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-6.8 Evento Comprovante de Entrega do CTe  Função: Evento para indicar a efetivação da entrega da carga pelo transportador.
+6.8 Evento Comprovante de Entrega do CTe Função: Evento para indicar a efetivação da entrega da carga pelo transportador.
 
-Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe.  Modelo: CTe de Transporte de Cargas (modelo 57)  Código do Tipo de Evento: 110180 (Este evento exige CTe autorizado)  Schema XML: evCECTe_v9.99.xsd
+Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe. Modelo: CTe de Transporte de Cargas (modelo 57) Código do Tipo de Evento: 110180 (Este evento exige CTe autorizado) Schema XML: evCECTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3005,7 +3073,7 @@ Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento
 | IP08 longitude E IP01 N 0-1 [-]3,6 Longitude do ponto da entrega (detectado pelo equipamento do transportador, exemplo: PDA, tablet, celular) |  |  |  |  |  |  |  |
 | IP09 hashEntrega E IP01 C 1-1 28 Hash (SHA1) no formato Base64 resultante da concatenação: Chave de acesso do CTe + Base64 da imagem capturada da entrega (Exemplo: imagem capturada da assinatura eletrônica, digital do recebedor, foto, etc) Nota 1: A critério do autor deste evento, este campo pode ser utilizado como índice para acesso as informações do Comprovante de entrega. Nota 2: A SEFAZ não tem nenhum controle sobre a informação deste campo. Observação: 28 caracteres são representados no schema como 20 bytes do tipo base64Binary |  |  |  |  |  |  |  |
 | IP10 dhHashEntrega E IP01 D 1-1 - Data e hora da geração do hash da entrega Formato = AAAA-MM-DDTHH:MM:SS TZD |  |  |  |  |  |  |  |
-| IP11 infEntrega G IP01 - 0- - Grupo de informações das entregas. Informar 2000 apenas para CTe com tipo de serviço Normal |  |  |  |  |  |  |  |
+| IP11 infEntrega G IP01 - 0- 2000 - Grupo de informações das entregas. Informar apenas para CTe com tipo de serviço Normal |  |  |  |  |  |  |  |
 | IP12 chNFe E IP11 C 1-1 44 Chave de acesso da NFe que está sendo entregue |  |  |  |  |  |  |  |
 
 Página 73 / 102
@@ -3015,23 +3083,23 @@ Página 73 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-6.8.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic cStat Efeito Mensagem
+6.8.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic | cStat | Efeito | Mensagem |
 | --- | --- | --- | --- | --- | --- |
-| O01 Verificar se o nSeqEvento é maior que o valor Obrig. 636 Rej. Rejeição: O número sequencial do permitido (1-999) evento é maior que o permitido |  |  |  |  |  |
-| O02 Verificar se CTe já está denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base Observação: Regra mantida para garantir de dados da SEFAZ compatibilidade com CTe antigos que possam estar na situação denegado |  |  |  |  |  |
+| O01 Verificar se o nSeqEvento é maior que o valor permitido (1-999) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| O02 Verificar se CTe já está denegado Observação: Regra mantida para garantir compatibilidade com CTe antigos que possam estar na situação denegado Obrig. 205 Rej. Rejeição: CTe está denegado na base de dados da SEFAZ |  |  |  |  |  |
 | O03 Verificar se CTe já está cancelado Obrig. 218 Rej. Rejeição: CTe já está cancelado na base de dados da SEFAZ [nProt:999999999999999][dhCanc: AAAA-MM-DDTHH:MM:SS TZD]. |  |  |  |  |  |
-| O04 Verificar se número do Protocolo informado difere do Obrig. 222 Rej. Rejeição: Protocolo de Autorização de número do Protocolo do CTe Uso difere do cadastrado |  |  |  |  |  |
+| O04 Verificar se número do Protocolo informado difere do número do Protocolo do CTe Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
 | O05 Rejeitar se CTe for do tipo Complemento de Valores Obrig. 869 Rej. Rejeição: Evento não permitido para CTe Complementar |  |  |  |  |  |
-| O06 Rejeitar se a data/hora da entrega for inferior a data de Obrig. 872 Rej. Rejeição: Data e hora da entrega emissão do CTe ou superior a data/hora atual inválida |  |  |  |  |  |
-| O07 Rejeitar se a data/hora do hash do comprovante da Obrig. 873 Rej. Rejeição: Data e hora do hash do entrega for inferior a data de emissão do CTe ou comprovante de entrega inválida superior a data/hora atual |  |  |  |  |  |
-| O08 Se o CTe não possuir indicador de CTe globalizado Obrig. 870 Rej. Rejeição: Não é permitido mais de um informado: comprovante de entrega para CTe Rejeitar se existir outro evento de Comprovante de (exceto CTe Globalizado) Entrega na situação autorizado (não possui cancelamento do comprovante de entrega) para este CTe |  |  |  |  |  |
-| O09 Se CTe for do tipo de serviço Normal e possuir Obrig. 865 Rej. Rejeição: Comprovante de entrega preenchido o grupo infNFe: deve relacionar NFe para CTe de tipo O grupo infEntrega deve ser informado de serviço Normal |  |  |  |  |  |
-| O10 Se o CTe for do tipo de serviço diferente de Normal Obrig. 871 Rej. Rejeição: Comprovante de entrega O grupo infEntrega não deve ser informado não pode informar NFe para CTe de Exceção: Esta regra não será aplicada quando a forma tipo de serviço diferente de Normal de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) e o CTe for de Subcontratação |  |  |  |  |  |
-| O11 Se informada NFe, para cada uma das NFe Obrig. 860 Rej. Rejeição: Chave de acesso da NFe relacionadas: indicada no comprovante de entrega - Validar chave de acesso da NFe inválida Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; 2005 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 55, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chNFe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX] |  |  |  |  |  |
-| O12 Se informada NFe, para cada uma das NFe Facult. 661 Rej. Rejeição: NFe inexistente na base de relacionadas: dados da SEFAZ - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe deve existir Exceção: NFe em contingência fica dispensada dessa validação (verificar tpEmis da chave de acesso da NFe) Retornar a primeira chave de NFe inexistente |  |  |  |  |  |
-| O13 Se informada NFe, para cada uma das NFe Facult. 662 Rej. Rejeição: NFe com diferença de relacionadas: Chave de Acesso - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe não pode existir com diferença de chave de acesso Retornar a primeira chave de NFe com chave divergente |  |  |  |  |  |
+| O06 Rejeitar se a data/hora da entrega for inferior a data de emissão do CTe ou superior a data/hora atual Obrig. 872 Rej. Rejeição: Data e hora da entrega inválida |  |  |  |  |  |
+| O07 Rejeitar se a data/hora do hash do comprovante da entrega for inferior a data de emissão do CTe ou superior a data/hora atual Obrig. 873 Rej. Rejeição: Data e hora do hash do comprovante de entrega inválida |  |  |  |  |  |
+| O08 Se o CTe não possuir indicador de CTe globalizado informado: Rejeitar se existir outro evento de Comprovante de Entrega na situação autorizado (não possui cancelamento do comprovante de entrega) para este CTe Obrig. 870 Rej. Rejeição: Não é permitido mais de um comprovante de entrega para CTe (exceto CTe Globalizado) |  |  |  |  |  |
+| O09 Se CTe for do tipo de serviço Normal e possuir preenchido o grupo infNFe: O grupo infEntrega deve ser informado Obrig. 865 Rej. Rejeição: Comprovante de entrega deve relacionar NFe para CTe de tipo de serviço Normal |  |  |  |  |  |
+| O10 Se o CTe for do tipo de serviço diferente de Normal O grupo infEntrega não deve ser informado Exceção: Esta regra não será aplicada quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) e o CTe for de Subcontratação Obrig. 871 Rej. Rejeição: Comprovante de entrega não pode informar NFe para CTe de tipo de serviço diferente de Normal |  |  |  |  |  |
+| O11 Se informada NFe, para cada uma das NFe relacionadas: - Validar chave de acesso da NFe Retornar a primeira chave inválida e o motivo da rejeição da Chave de Acesso: CNPJ / CPF zerado ou inválido, Ano &lt; 2005 ou maior que atual, Mês inválido (0 ou &gt; 12), Modelo diferente de 55, Número zerado, Tipo de emissão inválido, UF inválida ou DV inválido) [chNFe: 99999999999999999999999999999999999999999999] [Motivo: XXXXXXXXXXXX] Obrig. 860 Rej. Rejeição: Chave de acesso da NFe indicada no comprovante de entrega inválida |  |  |  |  |  |
+| O12 Se informada NFe, para cada uma das NFe relacionadas: - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe deve existir Exceção: NFe em contingência fica dispensada dessa validação (verificar tpEmis da chave de acesso da NFe) Retornar a primeira chave de NFe inexistente Facult. 661 Rej. Rejeição: NFe inexistente na base de dados da SEFAZ |  |  |  |  |  |
+| O13 Se informada NFe, para cada uma das NFe relacionadas: - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe não pode existir com diferença de chave de acesso Retornar a primeira chave de NFe com chave divergente Facult. 662 Rej. Rejeição: NFe com diferença de Chave de Acesso |  |  |  |  |  |
 
 Página 74 / 102
 
@@ -3040,23 +3108,23 @@ Página 74 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-Facult. 652 Rej. Rejeição: NFe não pode estar cancelada ou denegada
-
 O14 Se informada NFe, para cada uma das NFe relacionadas: - Acessar BD CHAVES NFE (Chave: UF, CNPJ/CPF Emit, Modelo, Série, Nro): - A NFe não pode estar cancelada ou denegada Retornar a primeira chave de NFe com situação inválida
 
-Facult. 861 Rej. Rejeição: NFe em duplicidade no evento comprovante de entrega
+Facult. 652 Rej. Rejeição: NFe não pode estar cancelada ou denegada
 
 O15 Se informada NFe, para cada uma das NFe relacionadas: A NFe não pode estar duplicada no grupo infEntrega Retornar a primeira chave de NFe em duplicidade no grupo entrega
 
-Facult. 863 Rej. Rejeição: NFe já possui comprovante de entrega para este CTe
+Facult. 861 Rej. Rejeição: NFe em duplicidade no evento comprovante de entrega
 
 O16 Se informada NFe, para cada uma das NFe relacionadas: A NFe não pode estar vinculada em outro evento de Comprovante de Entrega para o mesmo CTe na situação autorizado (não possui cancelamento do comprovante de entrega) Retornar a primeira chave de NFe com evento pré- existente
 
-Facult. 864 Rej. Rejeição: NFe não possui relação com este CTe
+Facult. 863 Rej. Rejeição: NFe já possui comprovante de entrega para este CTe
 
 O17 Se informada NFe, para cada uma das NFe relacionadas: A NFe deve estar relacionada nos documentos transportados do CTe Retornar a primeira chave de NFe que não está relacionada ao CTe
 
-6.8.2 Final do Processamento  Se o evento de Comprovante de entrega do CTe for homologado o status de retorno deverá ser
+Facult. 864 Rej. Rejeição: NFe não possui relação com este CTe
+
+6.8.2 Final do Processamento Se o evento de Comprovante de entrega do CTe for homologado o status de retorno deverá ser
 
 cStat=135.
 
@@ -3071,9 +3139,9 @@ Página 75 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-6.9 Evento Cancelamento Comprovante de Entrega do CTe  Função: Evento para indicar o cancelamento de um evento da entrega da carga pelo transportador nas ocasiões em que ocorrer erro na geração do evento de entrega.
+6.9 Evento Cancelamento Comprovante de Entrega do CTe Função: Evento para indicar o cancelamento de um evento da entrega da carga pelo transportador nas ocasiões em que ocorrer erro na geração do evento de entrega.
 
-Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe.  Modelo: CTe de Transporte de Cargas (modelo 57)  Código do Tipo de Evento: 110181 (Este evento exige CTe autorizado)  Schema XML: evCancCECTe_v9.99.xsd
+Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor do CTe. Modelo: CTe de Transporte de Cargas (modelo 57) Código do Tipo de Evento: 110181 (Este evento exige CTe autorizado) Schema XML: evCancCECTe_v9.99.xsd
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3082,15 +3150,15 @@ Autor do Evento: O autor do evento é o emissor do CTe. A mensagem XML do evento
 | IP03 nProt E IP01 N 1-1 15 Informar o número do protocolo de autorização do CTe |  |  |  |  |  |  |  |
 | IP04 nProtCE E IP01 N 1-1 15 Informar o número do protocolo de autorização do evento de Comprovante de entrega que será cancelado |  |  |  |  |  |  |  |
 
-6.9.1 Validação das Regras Específicas do Evento  # Regra de Validação Aplic cStat Efeito
+6.9.1 Validação das Regras Específicas do Evento
 
 | # | Regra de Validação | Aplic | cStat | Efeito |  |
 | --- | --- | --- | --- | --- | --- |
-| O01 Verificar se o nSeqEvento é maior que o valor permitido Obrig. 636 Rej. Rejeição: O número sequencial do (1-999) evento é maior que o permitido |  |  |  |  |  |
-| O02 Verificar se número do Protocolo informado difere do Obrig. 222 Rej. Rejeição: Protocolo de Autorização de número do Protocolo do CTe Uso difere do cadastrado |  |  |  |  |  |
-| O03 Verificar se número do Protocolo do evento de Obrig. 866 Rej. Rejeição:Protocolo do evento a ser comprovante de entrega a ser cancelado existe para o cancelado não existe, não está CTe e encontra-se na situação autorizado associado ao CTe ou já está cancelado |  |  |  |  |  |
+| O01 Verificar se o nSeqEvento é maior que o valor permitido (1-999) Obrig. 636 Rej. Rejeição: O número sequencial do evento é maior que o permitido |  |  |  |  |  |
+| O02 Verificar se número do Protocolo informado difere do número do Protocolo do CTe Obrig. 222 Rej. Rejeição: Protocolo de Autorização de Uso difere do cadastrado |  |  |  |  |  |
+| O03 Verificar se número do Protocolo do evento de comprovante de entrega a ser cancelado existe para o CTe e encontra-se na situação autorizado Obrig. 866 Rej. Rejeição:Protocolo do evento a ser cancelado não existe, não está associado ao CTe ou já está cancelado |  |  |  |  |  |
 
-6.9.2 Final do Processamento  Se o evento de Cancelamento do Comprovante de entrega do CTe for homologado o status de
+6.9.2 Final do Processamento Se o evento de Cancelamento do Comprovante de entrega do CTe for homologado o status de
 
 retorno deverá ser cStat=135.
 
@@ -3107,7 +3175,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 7 Web Services – Informações Adicionais
 
-7.1 Ambiente de Homologação / Produção  O Ambiente de autorização da SEFAZ deverá manter dois ambientes para recepção de CTe. O
+7.1 Ambiente de Homologação / Produção O Ambiente de autorização da SEFAZ deverá manter dois ambientes para recepção de CTe. O
 
 ambiente de homologação é específico para a realização de testes e integração das aplicações do
 
@@ -3123,7 +3191,7 @@ performance de seu sistema de emissão de CTe no ambiente de homologação. Uma 
 
 os testes em homologação, pode o contribuinte habilitar-se ao ambiente de produção.
 
-7.1.1 Sobre as condições de teste para as empresas  O ambiente de homologação deve ser usado para que as empresas possam efetuar os testes
+7.1.1 Sobre as condições de teste para as empresas O ambiente de homologação deve ser usado para que as empresas possam efetuar os testes
 
 necessários nas suas aplicações, antes de passar a consumir os serviços no ambiente de produção.
 
@@ -3137,7 +3205,7 @@ podem disparar os mecanismos de controle de uso indevido, causando bloqueios adm
 
 utilização dos serviços.
 
-7.2 Tratamento de caracteres especiais no texto de XML  Todos os textos de um documento XML passam por uma análise do “parser” específico da
+7.2 Tratamento de caracteres especiais no texto de XML Todos os textos de um documento XML passam por uma análise do “parser” específico da
 
 linguagem. Alguns caracteres afetam o funcionamento deste “parser”, não podendo aparecer no
 
@@ -3180,7 +3248,7 @@ para não afetar o funcionamento do "parser".
 | " &amp;quot; |  |
 | ' &amp;#39; |  |
 
-7.3 Cálculo do dígito verificador da chave de acesso do CTe  O dígito verificador da chave de acesso do CTe é baseado em um cálculo do módulo 11. O módulo
+7.3 Cálculo do dígito verificador da chave de acesso do CTe O dígito verificador da chave de acesso do CTe é baseado em um cálculo do módulo 11. O módulo
 
 11 de um número é calculado multiplicando-se cada algarismo pela sequência de multiplicadores
 
@@ -3229,7 +3297,7 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | 13-Amazonas 14-Roraima 15-Pará 16-Amapá 17-Tocantins | 23-Ceará 24-Rio Grande do Norte 25-Paraíba 26-Pernambuco 27-Alagoas 28-Sergipe 29-Bahia | 33-Rio de Janeiro 35-São Paulo | 43-Rio Grande do Sul | 52-Goiás 53-Distrito Federal |
 | --- | --- | --- | --- | --- |
 
-7.5 Número do protocolo  O número do protocolo é gerado pelo Portal da Secretaria da Fazenda para identificar univocamente
+7.5 Número do protocolo O número do protocolo é gerado pelo Portal da Secretaria da Fazenda para identificar univocamente
 
 as transações realizadas de autorização de uso e registro de eventos do CTe.
 
@@ -3239,7 +3307,7 @@ A regra de formação do número do protocolo é:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tipo de Autorizador | Código da UF |  | Ano |  | Sequencial de 10 posições |  |  |  |  |  |  |  |  |  |
 
- 1 posição com o Tipo de Autorizador (1=SEFAZ normal, 2=SITE ALTERNATIVO DO AUTORIZADOR, 3=SEFAZ VIRTUAL-RS, 5=SEFAZ VIRTUAL-SP; 7 = SVC-RS; 8 = SVC-SP);  2 posições para o código da UF do IBGE;  2 posições para o ano;  10 posições numéricas sequenciais no ano.  A geração do número de protocolo deverá ser única, sendo utilizada por todos os Web Services que
+ 1 posição com o Tipo de Autorizador (1=SEFAZ normal, 2=SITE ALTERNATIVO DO AUTORIZADOR, 3=SEFAZ VIRTUAL-RS, 5=SEFAZ VIRTUAL-SP; 7 = SVC-RS; 8 = SVC-SP);  2 posições para o código da UF do IBGE;  2 posições para o ano;  10 posições numéricas sequenciais no ano. A geração do número de protocolo deverá ser única, sendo utilizada por todos os Web Services que
 
 precisam atribuir um número de protocolo para o resultado do processamento, independente do
 
@@ -3247,7 +3315,7 @@ modelo de CTe ser de transporte de carga (57) ou de outros serviços (67).
 
 Juntamente ao protocolo, no DACTE aparecerá a data (DD/MM/AAAA) e hora (hh:mm:ss).
 
-7.6 Tempo médio de resposta  O tempo médio de resposta é um indicador que mede a performance do serviço de processamento
+7.6 Tempo médio de resposta O tempo médio de resposta é um indicador que mede a performance do serviço de processamento
 
 dos CTe nos últimos 5 minutos.
 
@@ -3288,7 +3356,7 @@ de sucessivas tentativas de busca de registros já disponibilizados anteriorment
 
 As novas tentativas serão rejeitadas com o erro “678–Rejeição: Consumo Indevido”.
 
-8.1 Erros e problemas comuns  O erro e problema mais comum encontrado nos ambientes de autorização é o envio repetido (em
+8.1 Erros e problemas comuns O erro e problema mais comum encontrado nos ambientes de autorização é o envio repetido (em
 
 looping) de requisições para os Web Services dos sistemas autorizadores de documentos fiscais
 
@@ -3320,18 +3388,18 @@ Página 80 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-8.2 Regras de Validação de Consumo Indevido Autorização de CTe
+8.2 Regras de Validação de Consumo Indevido
 
 | Autorização de CTe |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| CTe enviado com mais de 30* rejeições iguais: - Contribuinte ficará com o WS de autorização recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma) * hora o contribuinte envie novamente o mesmo CTe e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 678 por até 1 (uma) * hora, e isso se repetirá até ele parar de enviar o CTe com a mesma rejeição. CI01 Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá Facult.. 678 Rej. ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente. Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 678 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. |  |  |  |  |
+| CI01 CTe enviado com mais de 30* rejeições iguais: - Contribuinte ficará com o WS de autorização recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma) * hora o contribuinte envie novamente o mesmo CTe e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 678 por até 1 (uma) * hora, e isso se repetirá até ele parar de enviar o CTe com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente. Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 678 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. Facult.. 678 Rej. |  |  |  |  |
 | Consulta Situação |  |  |  |  |
-| CTe consultado mais de 10* vezes em 1 (uma) * hora: - Contribuinte ficará com o WS de Consulta Protocolo recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Após o tempo de 1 (uma) * hora o contribuinte poderá fazer novamente mais 10* consultas da mesma chave de acesso. CI02 Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá Facult. 678 Rej. ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. |  |  |  |  |
+| CI02 CTe consultado mais de 10* vezes em 1 (uma) * hora: - Contribuinte ficará com o WS de Consulta Protocolo recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Após o tempo de 1 (uma) * hora o contribuinte poderá fazer novamente mais 10* consultas da mesma chave de acesso. Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. Facult. 678 Rej. |  |  |  |  |
 | Registro de Eventos |  |  |  |  |
-| Evento enviado com mais de 20 * rejeições iguais: - Contribuinte ficará com o WS de Eventos recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma) * hora o contribuinte envie novamente o mesmo Evento e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 678 por até 1 (uma) * hora, e isso se repetirá até ele parar de enviar o Evento com a mesma rejeição. CI03 Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser Facult. 678 Rej. feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do autor. Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 678 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. |  |  |  |  |
+| CI03 Evento enviado com mais de 20 * rejeições iguais: - Contribuinte ficará com o WS de Eventos recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma) * hora o contribuinte envie novamente o mesmo Evento e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 678 por até 1 (uma) * hora, e isso se repetirá até ele parar de enviar o Evento com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 678 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do autor. Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 678 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. Facult. 678 Rej. |  |  |  |  |
 | Outros Serviços |  |  |  |  |
-| Se for verificado algum tipo de envio em looping (mais de 60* envios repetidos) no período de 5 minutos em outro Web Service que gere erro ou onere o sistema autorizador: - Contribuinte ficará com o Web Service recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. CI04 Observação 1: A verificação do contribuinte para receber a rejeição 678 poderá ser Facult. 678 Rej. feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. |  |  |  |  |
+| CI04 Se for verificado algum tipo de envio em looping (mais de 60* envios repetidos) no período de 5 minutos em outro Web Service que gere erro ou onere o sistema autorizador: - Contribuinte ficará com o Web Service recebendo a rejeição 678 por até 1 (uma) * hora para todas as requisições. Observação 1: A verificação do contribuinte para receber a rejeição 678 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. Facult. 678 Rej. |  |  |  |  |
 
 * A parametrização dos valores definidos como referência para a rejeição 678 poderão ser alterados a qualquer
 
@@ -3362,6 +3430,22 @@ Binário (8 bits): 2.953
 
 O QR Code a ser impresso no CTe seguirá o padrão internacional ISO/IEC 18004.
 
+<!-- figura 98db6bd29331 -->
+
+> **[Figura, página 82, descrita em texto a partir da imagem]**
+>
+> Diagrama: partes da imagem do QR Code
+>
+> QR Code de exemplo com as partes coloridas e a legenda:
+>
+> 1. Version Information (azul): dois blocos, um à esquerda do quadrado de posição do alto à direita e outro acima do quadrado de posição de baixo à esquerda.
+> 2. Format Information (vermelho): faixas ao lado dos três quadrados de posição.
+> 3. Data and Error Correction Keys (cinza): o resto da imagem.
+> 4. Required Patterns:
+>    - 4.1. Position: três quadrados grandes, nos cantos do alto à esquerda, do alto à direita e de baixo à esquerda.
+>    - 4.2. Alignment: quadrado menor, perto do canto de baixo à direita.
+>    - 4.3. Timing: linhas de módulos alternados entre os quadrados de posição.
+
 Padrão da imagem do QR Code – Fonte: Wikipédia
 
 O QR Code deverá existir no DACTE relativo à emissão em operação normal ou em contingência,
@@ -3380,6 +3464,16 @@ Esta tecnologia tem sido amplamente difundida e é de crescente utilização com
 
 comunicação.
 
+<!-- figura a2ae4c051ad5 -->
+
+> **[Figura, página 82, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta do CT-e pelo QR Code do DACTE
+>
+> 1. DACTE: o usuário fotografa o QR Code impresso ("foto QRCode")
+> 2. Celular: decodifica o QR Code ("Decodificando")
+> 3. Celular: abre a página de consulta ("Site")
+
 Processo de leitura do QR Code (adaptado)
 
 Página 82 / 102
@@ -3389,13 +3483,13 @@ Página 82 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-9.1 Licença  O uso do código QR é livre, sendo definido e publicado como um padrão ISO. Os direitos de patente
+9.1 Licença O uso do código QR é livre, sendo definido e publicado como um padrão ISO. Os direitos de patente
 
 pertencem a Denso Wave, mas a empresa escolheu não os exercer, sendo que o termo QR Code é
 
 uma marca registrada da Denso WaveIncorporated.
 
-9.2 Imagem do QR Code para CTe  A imagem do QR Code, que será impressa no DACTE conterá uma URL composta com as seguintes
+9.2 Imagem do QR Code para CTe A imagem do QR Code, que será impressa no DACTE conterá uma URL composta com as seguintes
 
 informações:
 
@@ -3463,9 +3557,17 @@ deve ser adicionado aos demais usando um caractere “&amp;” como separador.
 
 Gerar o QR Code com as concatenações das três partes (URL + parâmetros + assinatura):
 
-9.3 Configurações para QR Code  O QR Code permite algumas configurações adicionais conforme descrito a seguir:
+<!-- figura 95cdc74122dd -->
 
-9.3.1 Capacidade de armazenamento  As configurações para capacidade de armazenamento de caracteres do QR Code:
+> **[Figura, página 84, descrita em texto a partir da imagem]**
+>
+> Modelo: Exemplo de QR Code
+>
+> QR Code de exemplo, sem texto junto.
+
+9.3 Configurações para QR Code O QR Code permite algumas configurações adicionais conforme descrito a seguir:
+
+9.3.1 Capacidade de armazenamento As configurações para capacidade de armazenamento de caracteres do QR Code:
 
 1 - Numérica - máx. 7089 caracteres
 
@@ -3484,7 +3586,7 @@ Página 84 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-9.3.2 Capacidade de correção de erros  Seguem as configurações para correções de erros do QR Code:
+9.3.2 Capacidade de correção de erros Seguem as configurações para correções de erros do QR Code:
 
  Nível L (Low) 7% das palavras do código podem ser recuperadas;
 
@@ -3498,7 +3600,7 @@ Fonte: http://en.wikipedia.org/wiki/QR_code
 
 Para o QR Code do DACTE será utilizado Nível M.
 
-9.3.3 Tipo de caracteres  Existem dois padrões de caracteres que podem ser configurados na geração do QR Code, conforme
+9.3.3 Tipo de caracteres Existem dois padrões de caracteres que podem ser configurados na geração do QR Code, conforme
 
 visto abaixo:
 
@@ -3557,7 +3659,7 @@ estar figurando entre um dos atores relacionados no arquivo XML do CTe (emitente
 
 remetente, expedidor, recebedor, tomador ou relacionados no grupo autXML).
 
-10.1 Consulta Pública Resumida de CTe via Digitação de Chave de Acesso  O endereço que deve estar impresso no DACTE destinado à consulta utilizando a chave de acesso,
+10.1 Consulta Pública Resumida de CTe via Digitação de Chave de Acesso O endereço que deve estar impresso no DACTE destinado à consulta utilizando a chave de acesso,
 
 está indicado no Portal da SVRS do CTe (http://dfe-portal.svrs.rs.gov.br/cte).
 
@@ -3569,7 +3671,7 @@ Como resultado da consulta pública, deverá ser apresentado ao usuário na tela
 
 informações resumidas.
 
-10.2 Consulta Pública Resumida de CTe via QR Code  A aplicação de consulta pública resumida de CTe via QR Code será disponibilizada pelo Portal das
+10.2 Consulta Pública Resumida de CTe via QR Code A aplicação de consulta pública resumida de CTe via QR Code será disponibilizada pelo Portal das
 
 Secretarias de Fazenda e efetuará validações do conteúdo de informações constantes do QR Code
 
@@ -3590,6 +3692,16 @@ de interpretar a imagem e efetuar a consulta do CTe da URL recuperada no Portal 
 
 Unidade Federada da emissão do documento.
 
+<!-- figura 03852af8976c -->
+
+> **[Figura, página 87, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta pelo QR Code impresso no documento auxiliar
+>
+> 1. Documento impresso: o usuário fotografa o QR Code ("foto QRCode")
+> 2. Celular: decodifica o QR Code ("Decodificando")
+> 3. Celular: abre a página de consulta ("Site")
+
 Figura 7: Processo de leitura do QR Code
 
 Como resultado da consulta QR Code, deverá ser apresentado ao usuário do serviço na tela do
@@ -3608,7 +3720,7 @@ Assim, será apresentado na tela ao usuário o código do erro e uma mensagem de
 
 genérica.
 
-10.3 Tabela padronizada com os códigos e mensagens na consulta do CTe  A tabela a seguir relaciona todas as mensagens de validações utilizadas na consulta de CTe seja
+10.3 Tabela padronizada com os códigos e mensagens na consulta do CTe A tabela a seguir relaciona todas as mensagens de validações utilizadas na consulta de CTe seja
 
 por digitação em tela ou via QR Code. Estas mensagens somente serão utilizadas na implementação
 
@@ -3616,12 +3728,12 @@ da consulta pelo Portal Nacional do CTe.
 
 |  | Relação de mensagens de validações na consulta de CTe |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Código | Código | Regra de Validação |  |  | Exibir na Consulta | Exibir na Consulta |  |
+|  | Código | Regra de Validação |  |  |  | Exibir na Consulta |  |
 | 201 |  |  | Se a Chave de Acesso do CTe não preenchida ou com menos de |  |  | Problemas no preenchimento da Chave |  |
 |  |  |  | 44 caracteres. |  |  | de Acesso do CTe |  |
-| 202 |  | Se dígito verificador da Chave de Acesso do CTe inválido | Se dígito verificador da Chave de Acesso do CTe inválido |  |  | Problemas na Chave de Acesso do CTe |  |
+| 202 |  |  | Se dígito verificador da Chave de Acesso do CTe inválido |  |  | Problemas na Chave de Acesso do CTe |  |
 |  |  |  |  |  |  | (dígito verificador inválido) |  |
-| 203 |  |  | Se o modelo constante da Chave de Acesso difere de 57/67/64 |  | Problemas na Chave de Acesso do CTe (modelo ou CNPJ ou UF inválido) | Problemas na Chave de Acesso do CTe |  |
+| 203 |  |  | Se o modelo constante da Chave de Acesso difere de 57/67/64 |  |  | Problemas na Chave de Acesso do CTe |  |
 |  |  |  | (CTe) ou CNPJ/CPF do emitente constante na Chave de Acesso |  |  | (modelo ou CNPJ ou UF inválido) |  |
 |  |  |  | com dígito verificador inválido ou UF da chave de acesso |  |  |  |  |
 |  |  |  | diferente do código da UF da consulta. |  |  |  |  |
@@ -3649,13 +3761,13 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 | 209 | Se CTe possuir Complemento de Valores |  | O CTe foi complementado |  |
 |  |  |  | Exibir consulta |  |
 
-10.4 Padronização dos endereços das consultas públicas  Os endereços de consulta pública resumida e completa por chave de acesso e a consulta QR Code
+10.4 Padronização dos endereços das consultas públicas Os endereços de consulta pública resumida e completa por chave de acesso e a consulta QR Code
 
 deverão seguir uma padronização visando facilitar seu acesso pelo contribuinte.
 
 Os endereços disponibilizados deverão seguir a seguinte estrutura:
 
-http(s)://dfe-portal.svrs.rs.gov.br/CTe/consulta http(s):// dfe-portal.svrs.rs.gov.br/CTe/qrcode  A relação de endereços dos serviços de consulta encontra-se no Portal da SVRS do CTe (https://dfe- portal.svrs.rs.gov.br/CTe/Servicos)
+http(s)://dfe-portal.svrs.rs.gov.br/CTe/consulta http(s):// dfe-portal.svrs.rs.gov.br/CTe/qrcode A relação de endereços dos serviços de consulta encontra-se no Portal da SVRS do CTe (https://dfe- portal.svrs.rs.gov.br/CTe/Servicos)
 
 Página 88 / 102
 
@@ -3674,7 +3786,7 @@ Destaca-se, ainda, as diferenças entre os dois tipos de formulários de seguran
 
 a impressão do DACTE
 
-11.1 Definição  CTe emitido em contingência: CTe emitido durante o estado de contingência diferencia-se dos
+11.1 Definição CTe emitido em contingência: CTe emitido durante o estado de contingência diferencia-se dos
 
 demais CTe por apresentar o valor “4”, “5”, “7” ou “8” no campo tpEmis, o que significa “Contingência”
 
@@ -3682,7 +3794,7 @@ na emissão de Conhecimento de Transporte Eletrônico de Carga (modelo 57), Outr
 
 (modelo 67) e GTVe (modelo 64).
 
-11.2 Modelo Operacional de Emissão do Conhecimento de Transporte Eletrônico - CTe  O Projeto do CTe é baseado no conceito de documento fiscal eletrônico: um arquivo eletrônico com
+11.2 Modelo Operacional de Emissão do Conhecimento de Transporte Eletrônico - CTe O Projeto do CTe é baseado no conceito de documento fiscal eletrônico: um arquivo eletrônico com
 
 as informações fiscais da prestação de serviço de transporte que tenha a assinatura digital do
 
@@ -3722,6 +3834,19 @@ Página 89 / 102
 <!-- página 90 -->
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
+
+<!-- figura 116ce6049a73 -->
+
+> **[Figura, página 90, descrita em texto a partir da imagem]**
+>
+> Diagrama: Modalidades de emissão de CT-e
+>
+> "Emissão", no centro, tem quatro setas, uma para cada modalidade:
+>
+> - Normal (acima)
+> - FS-DA (à direita)
+> - SVC (abaixo)
+> - EPEC (à esquerda)
 
 Atualmente existem as seguintes modalidades de emissão de CTe:
 
@@ -3810,7 +3935,7 @@ deverá enviar o CTe normal para a sua SEFAZ Autorizadora.
 
 Aplicável ao modelo 57.
 
-11.3 Modalidades de Emissão de CTe  O AJUSTE SINIEF 09/07 e as legislações específicas de cada UF disciplinam e detalham as
+11.3 Modalidades de Emissão de CTe O AJUSTE SINIEF 09/07 e as legislações específicas de cada UF disciplinam e detalham as
 
 modalidades de emissão do CTe que serão descritos de forma simplificada a seguir.
 
@@ -3826,7 +3951,7 @@ Como não existe precedência ou hierarquia nas modalidades de emissão do CTe e
 
 o emissor pode adotar uma ou não as adotar.
 
-11.3.1 Emissão Normal  O processo de emissão normal é a situação desejada e mais adequada para o emissor, pois é a
+11.3.1 Emissão Normal O processo de emissão normal é a situação desejada e mais adequada para o emissor, pois é a
 
 situação em que todos os recursos necessários para a emissão do CTe estão operacionais e a
 
@@ -3843,7 +3968,21 @@ Página 91 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
-11.3.2 Contingência em Formulário de Segurança para Impressão do DACTE – FS-DA  Este procedimento de contingência será adotado pelos emissores que adquirirem o Formulário de
+<!-- figura 666521da270e -->
+
+> **[Figura, página 92, descrita em texto a partir da imagem]**
+>
+> Fluxo: Emissão de CT-e – Modalidade Normal
+>
+> Participantes: Contribuinte (operador, servidor e impressora) e SEFAZ Autorizadora.
+>
+> 1. Contribuinte: gera o CT-e (operador → servidor)
+> 2. Contribuinte → SEFAZ Autorizadora: transmite o CT-e
+> 3. Contribuinte: imprime o DACTE (servidor → impressora)
+>
+> DACTE impresso em PAPEL COMUM.
+
+11.3.2 Contingência em Formulário de Segurança para Impressão do DACTE – FS-DA Este procedimento de contingência será adotado pelos emissores que adquirirem o Formulário de
 
 Segurança para impressão de Documento Auxiliar – FS-DA.
 
@@ -3861,7 +4000,7 @@ em Contingência - impresso em decorrência de problemas técnicos”, tendo as 
 
 destinação:
 
-I - Uma das vias permitirá o trânsito dos veículos do prestador do serviço de transporte e deverá ser mantida em arquivo pelo destinatário pelo prazo estabelecido na legislação tributária para a guarda de documentos fiscais;  II - Outra via deverá ser mantida em arquivo pelo emitente pelo prazo estabelecido na legislação tributária para a guarda dos documentos fiscais;  III - Sendo o Tomador diverso do destinatário deverá existir uma terceira via, que será remetida a este para efeito de registros contábeis e fiscais, pois somente esta via do FS-DA dará direito ao crédito.   Transmitir os CTe imediatamente após a cessação dos problemas técnicos que impediam a
+I - Uma das vias permitirá o trânsito dos veículos do prestador do serviço de transporte e deverá ser mantida em arquivo pelo destinatário pelo prazo estabelecido na legislação tributária para a guarda de documentos fiscais; II - Outra via deverá ser mantida em arquivo pelo emitente pelo prazo estabelecido na legislação tributária para a guarda dos documentos fiscais; III - Sendo o Tomador diverso do destinatário deverá existir uma terceira via, que será remetida a este para efeito de registros contábeis e fiscais, pois somente esta via do FS-DA dará direito ao crédito.  Transmitir os CTe imediatamente após a cessação dos problemas técnicos que impediam a
 
 transmissão do CTe inicialmente, observando o prazo limite de sete dias a partir da emissão do
 
@@ -3878,7 +4017,21 @@ Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
 pendentes de retorno.
 
-11.3.3 SVC – Sistema Virtual de Contingência  Para uso dos serviços de recepção e autorização da SVC, a empresa deve adotar os seguintes
+<!-- figura 0e97afbdb346 -->
+
+> **[Figura, página 93, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência FS-DA – Formulário de Segurança Documento Auxiliar
+>
+> Participantes: Contribuinte (operador, servidor e impressora) e SEFAZ Autorizadora. O caminho até a SEFAZ está marcado como bloqueado (sinal de proibido).
+>
+> 1. Contribuinte: gera o CT-e
+> 2. Contribuinte: imprime o DACTE
+> 3. Contribuinte → SEFAZ Autorizadora: transmite o CT-e após superados os problemas técnicos
+>
+> DACTE impresso em FS-DA.
+
+11.3.3 SVC – Sistema Virtual de Contingência Para uso dos serviços de recepção e autorização da SVC, a empresa deve adotar os seguintes
 
 procedimentos:
 
@@ -3888,7 +4041,7 @@ resultado do Web Service de Consulta Status do Serviço, descrito anteriormente;
 
  Geração de novo arquivo XML do CTe com a seguinte alteração:
 
-Campo tpEmis alterado para “7” (SVC-RS) ou “8” (SVC-SP), conforme a SVC prevista para atender determinada SEFAZ;   Transmissão do CTe para a SVC-XX e obtenção da autorização de uso;
+Campo tpEmis alterado para “7” (SVC-RS) ou “8” (SVC-SP), conforme a SVC prevista para atender determinada SEFAZ;  Transmissão do CTe para a SVC-XX e obtenção da autorização de uso;
 
  Impressão do DACTE em papel comum;
 
@@ -3905,13 +4058,27 @@ Página 93 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
+<!-- figura 2134b693c908 -->
+
+> **[Figura, página 94, descrita em texto a partir da imagem]**
+>
+> Fluxo: SVC – SEFAZ Virtual de Contingência
+>
+> Participantes: Contribuinte (operador, servidor e impressora), SEFAZ Autorizadora (marcada com sinal de proibido, fora do ar) e SVC.
+>
+> 1. Contribuinte: gera o CT-e
+> 2. Contribuinte → SVC: transmite o CT-e
+> 3. Contribuinte: imprime o DACTE
+>
+> DACTE impresso em PAPEL COMUM.
+
 Os endereços dos Web Services do Ambiente de Homologação (Testes) e Produção da SVC estão
 
 disponível no Portal Nacional do CTe (www.cte.fazenda.gov.br) e no Portal da SVRS do CTe (dfe-
 
 portal.svrs.rs.gov.br/cte)
 
-11.3.4  EPEC – Evento Prévio de Emissão em Contingência (Apenas modelo 57)  Para uso dos serviços de recepção e autorização do EPEC na SVC-XX, após identificar problemas
+11.3.4 EPEC – Evento Prévio de Emissão em Contingência (Apenas modelo 57) Para uso dos serviços de recepção e autorização do EPEC na SVC-XX, após identificar problemas
 
 técnicos, a empresa deve adotar os seguintes procedimentos:
 
@@ -3942,6 +4109,21 @@ Página 94 / 102
 
 Projeto Conhecimento de Transporte Eletrônico MOC 4.00
 
+<!-- figura d597578a8ec1 -->
+
+> **[Figura, página 95, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência EPEC – Evento Prévio de Emissão em Contingência
+>
+> Participantes: Contribuinte (operador, servidor e impressora), SEFAZ Autorizadora e Evento - EPEC (SVC-XX). O caminho até a SEFAZ Autorizadora está marcado como bloqueado (sinal de proibido).
+>
+> 1. Contribuinte: gera o CT-e com `tpEmis=4`
+> 2. Contribuinte → SVC-XX: gera e transmite o Evento EPEC
+> 3. Contribuinte: imprime o DACTE
+> 4. Contribuinte → SEFAZ Autorizadora: transmite o CT-e após superados os problemas técnicos
+>
+> DACTE impresso em PAPEL COMUM.
+
 É vedada a reutilização, em contingência, de número de CTe transmitido com tipo de emissão
 
 ‘Normal’.
@@ -3968,7 +4150,7 @@ técnica, sendo que o uso de forma contínua poderá ser bloqueado por regra de 
 
 restritiva.
 
-11.4 Documento Auxiliar do Conhecimento de Transporte Eletrônico - DACTE  O DACTE é um documento auxiliar que tem a finalidade de acobertar a realização da prestação de
+11.4 Documento Auxiliar do Conhecimento de Transporte Eletrônico - DACTE O DACTE é um documento auxiliar que tem a finalidade de acobertar a realização da prestação de
 
 serviço de transporte e não se confunde com o CTe do qual é mera representação gráfica. A sua
 
@@ -3987,19 +4169,19 @@ As especificações técnicas do DACTE para emissão em contingência em formul�
 
 (FS-DA) estarão descritas no Anexo II – Manual DACTE.
 
-11.5 Ações que devem ser tomadas após a recuperação da falha  A emissão do CTe em contingência é um procedimento de exceção e existem algumas ações que
+11.5 Ações que devem ser tomadas após a recuperação da falha A emissão do CTe em contingência é um procedimento de exceção e existem algumas ações que
 
 devem ser tomadas após a recuperação da falha, a principal delas é a transmissão dos CTe emitidos
 
 em contingência para que sejam autorizados.
 
-11.5.1 Transmissão dos CTe Emitidos em Contingência  Os conhecimentos de transportes emitidos em contingência em FS-DA devem ser transmitidos
+11.5.1 Transmissão dos CTe Emitidos em Contingência Os conhecimentos de transportes emitidos em contingência em FS-DA devem ser transmitidos
 
 imediatamente após a cessação dos problemas técnicos que impediam a transmissão do CTe,
 
 observando o prazo limite de 168 horas a partir da emissão do documento.
 
-11.5.2 Rejeição de CTe Emitidos em Contingência  Caso ocorra a rejeição de algum CTe emitido em contingência, o contribuinte deverá:
+11.5.2 Rejeição de CTe Emitidos em Contingência Caso ocorra a rejeição de algum CTe emitido em contingência, o contribuinte deverá:
 
 1. Gerar novamente o arquivo com a mesma numeração e série, sanando a irregularidade desde
 
@@ -4027,7 +4209,7 @@ nos termos do item III, caso a geração saneadora da irregularidade do CTe tenh
 
 alguma alteração no DACTE.
 
-11.5.3 CTe pendentes de retorno  Quando ocorrer uma falha, seja ela no ambiente do Contribuinte, no ambiente da SEFAZ origem ou
+11.5.3 CTe pendentes de retorno Quando ocorrer uma falha, seja ela no ambiente do Contribuinte, no ambiente da SEFAZ origem ou
 
 no ambiente SVC, há a probabilidade de existirem CTe transmitidos pelo contribuinte e para as quais
 

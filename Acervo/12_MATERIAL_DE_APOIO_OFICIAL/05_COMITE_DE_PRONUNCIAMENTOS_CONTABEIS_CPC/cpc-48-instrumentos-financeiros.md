@@ -22,149 +22,72 @@ palavras_chave:
 
 # CPC 48 - Instrumentos Financeiros
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 48 INSTRUMENTOS FINANCEIROS Correlação às Normas Internacionais de Contabilidade – IFRS 9 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 48
+
+INSTRUMENTOS FINANCEIROS
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 9 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-1 OBJETIVO
-
-1.1
-
-2 ALCANCE
-
-2.1
-
-3 RECONHECIMENTO E DESRECONHECIMENTO
-
-3.1.1
-
-3.1 Reconhecimento inicial
-
-3.1.1
-
-3.2 Desreconhecimento de ativo financeiro
-
-3.2.1
-
-3.3 Desreconhecimento de passivo financeiro
-
-3.3.1
-
-4 CLASSIFICAÇÃO
-
-4.1.1
-
-4.1 Classificação de ativo financeiro
-
-4.1.1
-
-4.2 Classificação de passivo financeiro
-
-4.2.1
-
-4.3 Derivativo embutido
-
-4.3.1
-
-4.4 Reclassificação
-
-4.4.1
-
-5 MENSURAÇÃO
-
-5.1.1
-
-5.1 Mensuração inicial
-
-5.1.1
-
-5.2 Mensuração subsequente de ativo financeiro
-
-5.2.1
-
-5.3 Mensuração subsequente de passivo financeiro
-
-5.3.1
-
-5.4 Mensuração ao custo amortizado
-
-5.4.1
-
-5.5 Redução ao valor recuperável
-
-5.5.1
-
-5.6 Reclassificação de ativo financeiro
-
-5.6.1
-
-5.7 Ganhos e perdas
-
-5.7.1
-
-6 CONTABILIZAÇÃO DE HEDGE
-
-6.1.1
-
-6.1 Objetivo e alcance da contabilização de hedge
-
-6.1.1
-
-6.2 Instrumento de hedge
-
-6.2.1
-
-6.3 Item protegido (hedged)
-
-6.3.1
-
-6.4 Critérios de qualificação para contabilização de hedge
-
-6.4.1
+| Sumário | Item |
+| --- | --- |
+| 1 OBJETIVO | 1.1 |
+| 2 ALCANCE | 2.1 |
+| 3 RECONHECIMENTO E DESRECONHECIMENTO | 3.1.1 |
+| 3.1 Reconhecimento inicial | 3.1.1 |
+| 3.2 Desreconhecimento de ativo financeiro | 3.2.1 |
+| 3.3 Desreconhecimento de passivo financeiro | 3.3.1 |
+| 4 CLASSIFICAÇÃO | 4.1.1 |
+| 4.1 Classificação de ativo financeiro | 4.1.1 |
+| 4.2 Classificação de passivo financeiro | 4.2.1 |
+| 4.3 Derivativo embutido | 4.3.1 |
+| 4.4 Reclassificação | 4.4.1 |
+| 5 MENSURAÇÃO | 5.1.1 |
+| 5.1 Mensuração inicial | 5.1.1 |
+| 5.2 Mensuração subsequente de ativo financeiro | 5.2.1 |
+| 5.3 Mensuração subsequente de passivo financeiro | 5.3.1 |
+| 5.4 Mensuração ao custo amortizado | 5.4.1 |
+| 5.5 Redução ao valor recuperável | 5.5.1 |
+| 5.6 Reclassificação de ativo financeiro | 5.6.1 |
+| 5.7 Ganhos e perdas | 5.7.1 |
+| 6 CONTABILIZAÇÃO DE HEDGE | 6.1.1 |
+| 6.1 Objetivo e alcance da contabilização de hedge | 6.1.1 |
+| 6.2 Instrumento de hedge | 6.2.1 |
+| 6.3 Item protegido (hedged) | 6.3.1 |
+| 6.4 Critérios de qualificação para contabilização de hedge | 6.4.1 |
 
 CPC48_rev_21
 
-6.5 Contabilização de relação de proteção que se qualifica
+| 6.5 Contabilização de relação de proteção que se qualifica | 6.5.1 |
+| --- | --- |
+| 6.6 Hedge de grupo de itens | 6.6.1 |
+| 6.7 Opção de designar a exposição de crédito como mensurada ao valor justo por meio do resultado | 6.7.1 |
+| 7 DATA DE VIGÊNCIA E TRANSIÇÃO | 7.1.1 |
+| 7.1 Data de vigência | 7.1.1 |
+| 7.2 Transição | 7.2.1 |
+| 7.3 Eliminado | 7.3.1 |
+| APÊNDICES |  |
+| A Definição de termos |  |
+| B Orientação de aplicação |  |
 
-6.5.1
+Capítulo 1 – Objetivo 1.1 O objetivo deste pronunciamento é estabelecer princípios para os relatórios financeiros de ativos financeiros e passivos financeiros que devem apresentar informações pertinentes e úteis aos usuários de demonstrações contábeis para a sua avaliação dos valores, época e incerteza dos fluxos de caixa futuros da entidade. Capítulo 2 – Alcance 2.1 Este pronunciamento deve ser aplicado por todas as entidades a todos os tipos de instrumentos financeiros, exceto: (a) participações em controladas, coligadas ou empreendimentos controlados em
 
-6.6 Hedge de grupo de itens
+conjunto que devem ser contabilizadas de acordo com o CPC 36 – Demonstrações Consolidadas, o CPC 35 – Demonstrações Separadas ou o CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto. Entretanto, em alguns casos, o CPC 36, o CPC 35 ou o CPC 18 exigem ou permitem que a entidade contabilize sua participação em controlada, coligada ou empreendimento controlado em conjunto de acordo com alguns, ou todos, requisitos deste pronunciamento. As entidades devem também aplicar este pronunciamento a derivativos em participação em controlada, coligada ou empreendimento controlado em conjunto, exceto se o derivativo atender à definição de instrumento patrimonial da entidade no CPC 39 – Instrumentos Financeiros: Apresentação; (b) direitos e obrigações previstos em arrendamentos aos quais deve ser aplicado o
 
-6.6.1
+CPC 06 – Operações de Arrendamento Mercantil. Entretanto: (b) direitos e obrigações previstos em arrendamentos aos quais deve ser aplicado o
 
-6.7 Opção de designar a exposição de crédito como mensurada ao valor justo por meio do resultado
+CPC 06 – Arrendamentos. Entretanto: (Alterada pela Revisão CPC 14) (i) os recebíveis de arrendamento reconhecidos por arrendador estão sujeitos
 
-6.7.1
+aos requisitos de desreconhecimento e de redução ao valor recuperável deste pronunciamento; (i) os recebíveis de arrendamento financeiro (ou seja, investimentos líquidos
 
-7 DATA DE VIGÊNCIA E TRANSIÇÃO
+em arrendamento financeiro) e recebíveis de arrendamento operacional reconhecidos por arrendador estão sujeitos aos requisitos de desreconhecimento e de redução ao valor recuperável deste pronunciamento; (Alterado pela Revisão CPC 13) (ii) as contas a pagar de arrendamento financeiro reconhecidas por arrendatário
 
-7.1.1
+estão sujeitas aos requisitos de desreconhecimento deste pronunciamento; e
 
-7.1 Data de vigência
-
-7.1.1
-
-7.2 Transição
-
-7.2.1
-
-7.3 Eliminado
-
-7.3.1
-
-APÊNDICES A Definição de termos B Orientação de aplicação
-
-Capítulo 1 – Objetivo 1.1
-
-O objetivo deste pronunciamento é estabelecer princípios para os relatórios financeiros de ativos financeiros e passivos financeiros que devem apresentar informações pertinentes e úteis aos usuários de demonstrações contábeis para a sua avaliação dos valores, época e incerteza dos fluxos de caixa futuros da entidade.
-
-Capítulo 2 – Alcance 2.1
-
-Este pronunciamento deve ser aplicado por todas as entidades a todos os tipos de instrumentos financeiros, exceto: (a) participações em controladas, coligadas ou empreendimentos controlados em conjunto que devem ser contabilizadas de acordo com o CPC 36 – Demonstrações Consolidadas, o CPC 35 – Demonstrações Separadas ou o CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto. Entretanto, em alguns casos, o CPC 36, o CPC 35 ou o CPC 18 exigem ou permitem que a entidade contabilize sua participação em controlada, coligada ou empreendimento controlado em conjunto de acordo com alguns, ou todos, requisitos deste pronunciamento. As entidades devem também aplicar este pronunciamento a derivativos em participação em controlada, coligada ou empreendimento controlado em conjunto, exceto se o derivativo atender à definição de instrumento patrimonial da entidade no CPC 39 – Instrumentos Financeiros: Apresentação; (b) direitos e obrigações previstos em arrendamentos aos quais deve ser aplicado o CPC 06 – Operações de Arrendamento Mercantil. Entretanto: (b) direitos e obrigações previstos em arrendamentos aos quais deve ser aplicado o CPC 06 – Arrendamentos. Entretanto: (Alterada pela Revisão CPC 14) (i) os recebíveis de arrendamento reconhecidos por arrendador estão sujeitos aos requisitos de desreconhecimento e de redução ao valor recuperável deste pronunciamento; (i) os recebíveis de arrendamento financeiro (ou seja, investimentos líquidos em arrendamento financeiro) e recebíveis de arrendamento operacional reconhecidos por arrendador estão sujeitos aos requisitos de desreconhecimento e de redução ao valor recuperável deste pronunciamento; (Alterado pela Revisão CPC 13) (ii) as contas a pagar de arrendamento financeiro reconhecidas por arrendatário estão sujeitas aos requisitos de desreconhecimento deste pronunciamento; e CPC48_rev_19
+CPC48_rev_19
 
 (ii) passivos de arrendamento reconhecidos por arrendatário estão sujeitos aos requisitos de desreconhecimento do item 3.3.1 deste pronunciamento; e (Alterado pela Revisão CPC 13)
 
@@ -486,6 +409,33 @@ CPC48_rev_19
 
 Desreconhecimento de ativos financeiros (Seção 3.2) B3.2.1 O fluxograma abaixo ilustra a avaliação da condição e a extensão no qual o ativo financeiro deve ser desreconhecido. Consolidar todas as controladas (item 3.2.1)
 
+<!-- figura f12e046ca8bf -->
+
+> **[Figura, página 49, descrita em texto a partir da imagem]**
+>
+> Fluxo: Desreconhecimento de ativos financeiros (NBC TG 48, item B3.2.1, Seção 3.2)
+>
+> 1. Consolidar todas as controladas (item 3.2.1) → passo 2.
+> 2. Determinar se os princípios de baixa abaixo são aplicados à totalidade ou parte do ativo (ou grupo de ativos similares) (item 3.2.2) → passo 3.
+> 3. Os direitos aos fluxos de caixa do ativo expiraram? (item 3.2.3(a))
+>    - Sim → **Desreconhecer o ativo**. (fim)
+>    - Não → passo 4.
+> 4. A entidade transferiu seus direitos de receber os fluxos de caixa do ativo? [item 3.2.4(a)]
+>    - Sim → passo 6 (a seta curva à esquerda pula o passo 5).
+>    - Não → passo 5.
+> 5. A entidade assumiu a obrigação de pagar os fluxos de caixa do ativo que atende às condições do item 3.2.5? (item 3.2.4(b))
+>    - Não → **Continuar a reconhecer o ativo**. (fim)
+>    - Sim → passo 6.
+> 6. A entidade transferiu substancialmente todos os riscos e benefícios? [item 3.2.6(a)]
+>    - Sim → **Desreconhecer o ativo**. (fim)
+>    - Não → passo 7.
+> 7. A entidade reteve substancialmente todos os riscos e benefícios? (item 3.2.6(b))
+>    - Sim → **Continuar a reconhecer o ativo**. (fim)
+>    - Não → passo 8.
+> 8. A entidade reteve o controle do ativo? (item 3.2.6(c))
+>    - Não → **Desreconhecer o ativo**. (fim)
+>    - Sim → **Continuar a reconhecer o ativo na medida do envolvimento contínuo da entidade**. (fim)
+
 Determinar se os princípios de baixa abaixo são aplicados à totalidade ou parte do ativo (ou grupo de ativos similares) (item 3.2.2)
 
 Os direitos aos fluxos de caixa do ativo expiraram? (item 3.2.3(a))
@@ -578,11 +528,10 @@ Análise Embora a entidade considere, entre outras informações, os valores jus
 
 CPC48_rev_21
 
-Exemplo Exemplo 2 O modelo de negócios da entidade é comprar carteiras de ativos financeiros, tais como empréstimos. Essas carteiras podem ou não incluir ativos financeiros que apresentam problemas de recuperação de crédito. Se o pagamento dos empréstimos não for feito de forma tempestiva, a entidade tenta realizar os fluxos de caixa contratuais por vários meios – por exemplo, entrando em contato com o devedor por correio, telefone ou outros métodos. O objetivo da entidade é receber fluxos de caixa contratuais e a entidade não gerencia quaisquer dos empréstimos nessa carteira com o objetivo de realizar fluxos de caixa por meio da venda deles. Em alguns casos, a entidade realiza transações de swap de taxa de juros para trocar a taxa de juros de ativos financeiros específicos da carteira de taxa variável para taxa fixa. Exemplo 3 A entidade tem um modelo de negócios com o objetivo de conceder empréstimos a clientes e, posteriormente, vendê-los a um veículo de securitização. O veículo de securitização emite instrumentos a investidores. A entidade concedente controla o veículo de securitização e, assim, consolida-o. O veículo de securitização recebe os fluxos de caixa contratuais dos empréstimos e os repassa a seus investidores. Presume-se, para fins deste exemplo, que os empréstimos continuam a ser reconhecidos no balanço patrimonial consolidado porque não são desreconhecidos pelo veículo de securitização.
-
-Análise O objetivo do modelo de negócios da entidade é manter os ativos financeiros a fim de receber os fluxos de caixa contratuais. A mesma análise seria aplicável mesmo que a entidade não esperasse receber todos os fluxos de caixa contratuais (por exemplo, alguns dos ativos financeiros apresentam problemas de recuperação de crédito no reconhecimento inicial). Além disso, o fato de que a entidade realiza transações com derivativos, para modificar os fluxos de caixa da carteira, não modifica por si só o modelo de negócios da entidade.
-
-O grupo consolidado originou os empréstimos com o objetivo de mantêlos para receber os fluxos de caixa contratuais. Contudo, a entidade concedente tem por objetivo realizar os fluxos de caixa da carteira de empréstimos por meio da venda desses empréstimos ao veículo de securitização. Assim, para fins de suas demonstrações contábeis separadas, ela não seria considerada como estando gerenciando essa carteira a fim de receber os fluxos de caixa contratuais.
+| Exemplo | Análise |
+| --- | --- |
+| Exemplo 2 O modelo de negócios da entidade é comprar carteiras de ativos financeiros, tais como empréstimos. Essas carteiras podem ou não incluir ativos financeiros que apresentam problemas de recuperação de crédito. Se o pagamento dos empréstimos não for feito de forma tempestiva, a entidade tenta realizar os fluxos de caixa contratuais por vários meios – por exemplo, entrando em contato com o devedor por correio, telefone ou outros métodos. O objetivo da entidade é receber fluxos de caixa contratuais e a entidade não gerencia quaisquer dos empréstimos nessa carteira com o objetivo de realizar fluxos de caixa por meio da venda deles. Em alguns casos, a entidade realiza transações de swap de taxa de juros para trocar a taxa de juros de ativos financeiros específicos da carteira de taxa variável para taxa fixa. | O objetivo do modelo de negócios da entidade é manter os ativos financeiros a fim de receber os fluxos de caixa contratuais. A mesma análise seria aplicável mesmo que a entidade não esperasse receber todos os fluxos de caixa contratuais (por exemplo, alguns dos ativos financeiros apresentam problemas de recuperação de crédito no reconhecimento inicial). Além disso, o fato de que a entidade realiza transações com derivativos, para modificar os fluxos de caixa da carteira, não modifica por si só o modelo de negócios da entidade. |
+| Exemplo 3 A entidade tem um modelo de negócios com o objetivo de conceder empréstimos a clientes e, posteriormente, vendê-los a um veículo de securitização. O veículo de securitização emite instrumentos a investidores. A entidade concedente controla o veículo de securitização e, assim, consolida-o. O veículo de securitização recebe os fluxos de caixa contratuais dos empréstimos e os repassa a seus investidores. Presume-se, para fins deste exemplo, que os empréstimos continuam a ser reconhecidos no balanço patrimonial consolidado porque não são desreconhecidos pelo veículo de securitização. | O grupo consolidado originou os empréstimos com o objetivo de mantê- los para receber os fluxos de caixa contratuais. Contudo, a entidade concedente tem por objetivo realizar os fluxos de caixa da carteira de empréstimos por meio da venda desses empréstimos ao veículo de securitização. Assim, para fins de suas demonstrações contábeis separadas, ela não seria considerada como estando gerenciando essa carteira a fim de receber os fluxos de caixa contratuais. |
 
 CPC48_rev_19
 
@@ -598,13 +547,16 @@ Análise O objetivo do modelo de negócios é atingido, tanto pelo recebimento d
 
 CPC48_rev_19
 
-Exemplo Exemplo 6 Uma instituição financeira detém ativos financeiros para atender a suas necessidades diárias de liquidez. A entidade busca minimizar os custos de gerenciar essas necessidades de liquidez e, portanto, gerencia ativamente o retorno sobre a carteira. Esse retorno consiste em receber pagamentos contratuais, bem como ganhos e perdas da venda de ativos financeiros. Como resultado, a entidade detém ativos financeiros para receber fluxos de caixa contratuais e vende ativos financeiros para reinvestir em ativos financeiros com rendimentos mais elevados ou para combinar melhor a duração de seus passivos. No passado, essa estratégia resultou em atividade frequente de vendas, e essas vendas foram significativas em valor. Espera-se que a atividade continue no futuro. Exemplo 7 Uma seguradora detém ativos financeiros para custear passivos de contratos de seguro. A seguradora utiliza os proventos dos fluxos de caixa contratuais dos ativos financeiros para liquidar passivos de contratos de seguros à medida que vencem. Para garantir que os fluxos de caixa contratuais dos ativos financeiros sejam suficientes para liquidar esses passivos, a seguradora realiza atividade significativa de compra e venda regularmente para reequilibrar sua carteira de ativos e atender às necessidades de fluxo de caixa, conforme surgirem.
+| Exemplo | Análise |
+| --- | --- |
+| Exemplo 6 Uma instituição financeira detém ativos financeiros para atender a suas necessidades diárias de liquidez. A entidade busca minimizar os custos de gerenciar essas necessidades de liquidez e, portanto, gerencia ativamente o retorno sobre a carteira. Esse retorno consiste em receber pagamentos contratuais, bem como ganhos e perdas da venda de ativos financeiros. Como resultado, a entidade detém ativos financeiros para receber fluxos de caixa contratuais e vende ativos financeiros para reinvestir em ativos financeiros com rendimentos mais elevados ou para combinar melhor a duração de seus passivos. No passado, essa estratégia resultou em atividade frequente de vendas, e essas vendas foram significativas em valor. Espera-se que a atividade continue no futuro. | O objetivo do modelo de negócios é maximizar o retorno sobre a carteira para atender às necessidades diárias de liquidez, e a entidade alcança esse objetivo, tanto pelo recebimento de fluxos de caixa contratuais, quanto pela venda de ativos financeiros. Em outras palavras, tanto o recebimento de fluxos de caixa contratuais, quanto a venda de ativos financeiros, são partes integrantes do cumprimento do objetivo do modelo de negócios. |
+| Exemplo 7 Uma seguradora detém ativos financeiros para custear passivos de contratos de seguro. A seguradora utiliza os proventos dos fluxos de caixa contratuais dos ativos financeiros para liquidar passivos de contratos de seguros à medida que vencem. Para garantir que os fluxos de caixa contratuais dos ativos financeiros sejam suficientes para liquidar esses passivos, a seguradora realiza atividade significativa de compra e venda regularmente para reequilibrar sua carteira de ativos e atender às necessidades de fluxo de caixa, conforme surgirem. | O objetivo do modelo de negócios é custear os passivos de contratos de seguro. Para alcançar esse objetivo, a entidade recebe fluxos de caixa contratuais à medida que vencem e vende ativos financeiros para manter o perfil desejado da carteira de ativos. Dessa forma, tanto o recebimento de fluxos de caixa contratuais, quanto a venda de ativos financeiros, são partes integrantes do cumprimento do objetivo do modelo de negócios. |
 
-Análise O objetivo do modelo de negócios é maximizar o retorno sobre a carteira para atender às necessidades diárias de liquidez, e a entidade alcança esse objetivo, tanto pelo recebimento de fluxos de caixa contratuais, quanto pela venda de ativos financeiros. Em outras palavras, tanto o recebimento de fluxos de caixa contratuais, quanto a venda de ativos financeiros, são partes integrantes do cumprimento do objetivo do modelo de negócios.
+Outros modelos de negócios B4.1.5 Ativos financeiros devem ser mensurados ao valor justo por meio do resultado, se não
 
-O objetivo do modelo de negócios é custear os passivos de contratos de seguro. Para alcançar esse objetivo, a entidade recebe fluxos de caixa contratuais à medida que vencem e vende ativos financeiros para manter o perfil desejado da carteira de ativos. Dessa forma, tanto o recebimento de fluxos de caixa contratuais, quanto a venda de ativos financeiros, são partes integrantes do cumprimento do objetivo do modelo de negócios.
+forem mantidos dentro de modelo de negócios, cujo objetivo seja manter ativos para receber fluxos de caixa contratuais, ou dentro de modelo de negócios, cujo objetivo seja alcançado, tanto pelo recebimento de fluxos de caixa contratuais, quanto pela venda de ativos financeiros (porém, ver também o item 5.7.5). O modelo de negócios que resulta em mensuração ao valor justo por meio do resultado é aquele no qual a entidade gerencia os ativos financeiros com o objetivo de realizar fluxos de caixa pela venda dos ativos. A entidade deve tomar decisões com base nos valores justos dos ativos e gerenciar os ativos para realizar esses valores justos. Nesse caso, o objetivo da entidade normalmente resulta em compra e venda ativas. Mesmo que a entidade receba fluxos de caixa contratuais enquanto detém os ativos financeiros, o objetivo desse modelo de
 
-Outros modelos de negócios B4.1.5 Ativos financeiros devem ser mensurados ao valor justo por meio do resultado, se não forem mantidos dentro de modelo de negócios, cujo objetivo seja manter ativos para receber fluxos de caixa contratuais, ou dentro de modelo de negócios, cujo objetivo seja alcançado, tanto pelo recebimento de fluxos de caixa contratuais, quanto pela venda de ativos financeiros (porém, ver também o item 5.7.5). O modelo de negócios que resulta em mensuração ao valor justo por meio do resultado é aquele no qual a entidade gerencia os ativos financeiros com o objetivo de realizar fluxos de caixa pela venda dos ativos. A entidade deve tomar decisões com base nos valores justos dos ativos e gerenciar os ativos para realizar esses valores justos. Nesse caso, o objetivo da entidade normalmente resulta em compra e venda ativas. Mesmo que a entidade receba fluxos de caixa contratuais enquanto detém os ativos financeiros, o objetivo desse modelo de CPC48_rev_21
+CPC48_rev_21
 
 negócios não é alcançado, tanto pelo recebimento de fluxos de caixa contratuais, quanto pela venda de ativos financeiros. Isso ocorre porque o recebimento de fluxos de caixa contratuais não faz parte do cumprimento do objetivo do modelo de negócios, e, em vez disso, é incidental a ele. B4.1.6 A carteira de ativos financeiros que é gerenciada e cujo desempenho é avaliado com base no valor justo (conforme descrito no item 4.2.2(b)) não é mantida para receber fluxos de caixa contratuais, tampouco para receber fluxos de caixa contratuais e para vender ativos financeiros. A entidade está fundamentalmente focada em informações sobre o valor justo e utiliza essas informações para avaliar o desempenho dos ativos e para tomar decisões. Além disso, a carteira de ativos financeiros, que atende à definição de mantidos para negociação, não é mantida para receber fluxos de caixa contratuais nem tampouco para receber fluxos de caixa contratuais e para vender ativos financeiros. Para essas carteiras, o recebimento de fluxos de caixa contratuais é apenas incidental ao cumprimento do objetivo do modelo de negócios. Consequentemente, essas carteiras de ativos financeiros devem ser mensuradas ao valor justo por meio do resultado. Fluxos de caixa contratuais que constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto B4.1.7 O item 4.1.1(b) exige que a entidade classifique um ativo financeiro com base em suas características de fluxos de caixa contratuais, se o ativo financeiro for mantido em modelo de negócios, cujo objetivo seja manter ativos para receber fluxos de caixa contratuais ou, em modelo de negócios, cujo objetivo seja alcançado, tanto pelo recebimento de fluxos de caixa contratuais, quanto pela venda de ativos financeiros, a menos que o item 4.1.5 seja aplicável. Para isso, a condição, descrita nos itens 4.1.2(b) e 4.1.2A(b), exige que a entidade determine se os fluxos de caixa contratuais do ativo sejam exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto. B4.1.7A Fluxos de caixa contratuais, que constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto, são consistentes com um acordo de empréstimo básico. No acordo de empréstimo básico, a contraprestação pelo valor do dinheiro no tempo (ver itens B4.1.9A a B4.1.9E) e o risco de crédito, normalmente, são os elementos mais significativos dos juros. Entretanto, nesse acordo, os juros também podem incluir contraprestação por outros riscos básicos de empréstimo (por exemplo, risco de liquidez) e custos (por exemplo, custos administrativos) associados à detenção do ativo financeiro por período de tempo específico. Além disso, os juros podem incluir uma margem de lucro consistente com o acordo de empréstimo básico. Em circunstâncias econômicas extremas, os juros podem ser negativos se, por exemplo, o titular do ativo financeiro paga, seja expressa ou implicitamente, pelo depósito de seu dinheiro por período de tempo específico (e essa tarifa supera a contraprestação que o titular recebe pelo valor do dinheiro no tempo, o risco de crédito e outros riscos e custos básicos de empréstimo). Contudo, os termos contratuais, que introduzem exposição a riscos ou volatilidade nos fluxos de caixa contratuais não relacionados ao acordo de empréstimo básico, tais como exposição a alterações nos preços de instrumentos patrimoniais ou preços de commodities, não dão origem a fluxos de caixa contratuais, que são exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto. O ativo financeiro comprado ou concedido pode ser um acordo de empréstimo básico, independentemente de ser um empréstimo em sua forma legal. B4.1.7B De acordo com o item 4.1.3(a), o principal é o valor justo do ativo financeiro no reconhecimento inicial. Contudo, esse valor do principal pode mudar ao longo da vida do ativo financeiro (por exemplo, se houver restituição do principal). B4.1.8 A entidade deve avaliar se os fluxos de caixa contratuais constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto na moeda em que os ativos financeiros estão denominados. CPC48_rev_19
 
@@ -620,33 +572,33 @@ determinada somente no reconhecimento inicial, e então pode ser fixada) e por o
 
 CPC48_rev_21
 
-Instrumento Instrumento A O instrumento A é título de dívida com data de vencimento específica. Pagamentos de principal e de juros sobre o valor do principal em aberto estão atrelados ao índice de inflação na moeda em que o instrumento é emitido. O atrelamento à inflação não é alavancado e o principal é protegido.
-
-Instrumento B O instrumento B é um instrumento com taxa de juros variável e data de vencimento específica que permite ao mutuário escolher continuamente a taxa de juros de mercado. Por exemplo, em cada data de reajuste da taxa de juros, o mutuário pode escolher pagar a Libor de três meses pelo prazo de três meses ou a Libor de um mês pelo prazo de um mês.
-
-Análise Os fluxos de caixa contratuais constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto. Atrelar pagamentos de principal e de juros sobre o valor do principal em aberto ao índice de inflação não alavancado reajusta o valor do dinheiro no tempo ao nível corrente. Em outras palavras, a taxa de juros que incide sobre o instrumento reflete os juros “reais”. Desse modo, os valores de juros constituem a contraprestação pelo valor do dinheiro no tempo sobre o valor do principal em aberto. Contudo, se os pagamentos de juros estavam indexados a outra variável, como o desempenho do devedor (por exemplo, o lucro líquido do devedor) ou índice de patrimônio, os fluxos de caixa contratuais não constituem pagamentos de principal e de juros sobre o valor do principal em aberto (salvo se a indexação ao desempenho do devedor resultar no ajuste que somente remunera o titular pelas alterações no risco de crédito do instrumento, de modo que os fluxos de caixa contratuais sejam exclusivamente pagamentos de principal e de juros). Isso porque os fluxos de caixa contratuais refletem um retorno inconsistente com o acordo de empréstimo básico (ver item B4.1.7A). Os fluxos de caixa contratuais constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto desde que os juros pagos ao longo do prazo de vida do instrumento reflitam a contraprestação pelo valor do dinheiro no tempo, pelo risco de crédito associado ao instrumento e por outros custos e riscos básicos de empréstimo, bem como pela margem de lucro (ver item B4.1.7A). O fato de que a taxa de juros Libor é reajustada durante o prazo de vida do instrumento por si só não o desqualifica. Entretanto, se o mutuário puder escolher pagar a taxa de juros de um mês reajustada a cada três meses, a taxa de juros é reajustada com uma frequência que não corresponde ao prazo até o vencimento da taxa de juros. Consequentemente, o elemento de valor do dinheiro no tempo é modificado. Similarmente, se o instrumento possui a taxa de juros contratual baseada em prazo que exceda a vida remanescente do instrumento (por exemplo, se o instrumento com vencimento de cinco anos paga a taxa variável que é reajustada periodicamente, mas sempre reflete o vencimento de cinco anos), o elemento de valor do dinheiro no tempo é modificado. Isso porque os juros devidos em cada período estão desvinculados do período de juros.
+| Instrumento | Análise |
+| --- | --- |
+| Instrumento A O instrumento A é título de dívida com data de vencimento específica. Pagamentos de principal e de juros sobre o valor do principal em aberto estão atrelados ao índice de inflação na moeda em que o instrumento é emitido. O atrelamento à inflação não é alavancado e o principal é protegido. | Os fluxos de caixa contratuais constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto. Atrelar pagamentos de principal e de juros sobre o valor do principal em aberto ao índice de inflação não alavancado reajusta o valor do dinheiro no tempo ao nível corrente. Em outras palavras, a taxa de juros que incide sobre o instrumento reflete os juros “reais”. Desse modo, os valores de juros constituem a contraprestação pelo valor do dinheiro no tempo sobre o valor do principal em aberto. Contudo, se os pagamentos de juros estavam indexados a outra variável, como o desempenho do devedor (por exemplo, o lucro líquido do devedor) ou índice de patrimônio, os fluxos de caixa contratuais não constituem pagamentos de principal e de juros sobre o valor do principal em aberto (salvo se a indexação ao desempenho do devedor resultar no ajuste que somente remunera o titular pelas alterações no risco de crédito do instrumento, de modo que os fluxos de caixa contratuais sejam exclusivamente pagamentos de principal e de juros). Isso porque os fluxos de caixa contratuais refletem um retorno inconsistente com o acordo de empréstimo básico (ver item B4.1.7A). |
+| Instrumento B O instrumento B é um instrumento com taxa de juros variável e data de vencimento específica que permite ao mutuário escolher continuamente a taxa de juros de mercado. Por exemplo, em cada data de reajuste da taxa de juros, o mutuário pode escolher pagar a Libor de três meses pelo prazo de três meses ou a Libor de um mês pelo prazo de um mês. | Os fluxos de caixa contratuais constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto desde que os juros pagos ao longo do prazo de vida do instrumento reflitam a contraprestação pelo valor do dinheiro no tempo, pelo risco de crédito associado ao instrumento e por outros custos e riscos básicos de empréstimo, bem como pela margem de lucro (ver item B4.1.7A). O fato de que a taxa de juros Libor é reajustada durante o prazo de vida do instrumento por si só não o desqualifica. Entretanto, se o mutuário puder escolher pagar a taxa de juros de um mês reajustada a cada três meses, a taxa de juros é reajustada com uma frequência que não corresponde ao prazo até o vencimento da taxa de juros. Consequentemente, o elemento de valor do dinheiro no tempo é modificado. Similarmente, se o instrumento possui a taxa de juros contratual baseada em prazo que exceda a vida remanescente do instrumento (por exemplo, se o instrumento com vencimento de cinco anos paga a taxa variável que é reajustada periodicamente, mas sempre reflete o vencimento de cinco anos), o elemento de valor do dinheiro no tempo é modificado. Isso porque os juros devidos em cada período estão desvinculados do período de juros. |
 
 CPC48_rev_19
 
-Instrumento
-
-Instrumento C O instrumento C é um título de dívida com data de vencimento específica que paga taxa de juros de mercado variável. Essa taxa de juros variável é limitada.
-
-Instrumento D O instrumento D é empréstimo com recurso total e com garantia real.
-
-Análise Nesses casos, a entidade deve avaliar, qualitativa ou quantitativamente, os fluxos de caixa contratuais em relação àqueles em instrumento que seja idêntico em todos os aspectos, exceto se a taxa de juros corresponder ao período dos juros, para determinar se os fluxos de caixa são exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto (porém, ver item B4.1.9E para orientação sobre taxas de juros reguladas). Por exemplo, ao avaliar um título de dívida com prazo de cinco anos que paga a taxa variável reajustada a cada seis meses, mas sempre reflete o vencimento de cinco anos, a entidade deve considerar os fluxos de caixa contratuais em instrumento, que é reajustado a cada seis meses pela taxa de juros de seis meses, mas que, por outro lado, é idêntico. A mesma análise deve ser aplicada se o mutuário pudesse escolher entre as diversas taxas de juros publicadas do credor (por exemplo, o mutuário pode escolher entre a taxa de juros variável de um mês publicada pelo credor e a taxa de juros variável de três meses publicada pelo credor). Os fluxos de caixa contratuais: (a) tanto de instrumento que tenha taxa de juros fixa; (b) quanto de instrumento que tenha taxa de juros variável constituem pagamentos de principal e de juros sobre o valor do principal em aberto, desde que os juros reflitam a contraprestação pelo valor do dinheiro no tempo, pelo risco de crédito associado ao instrumento durante o prazo do instrumento e por outros custos e riscos básicos de empréstimo, bem como pela margem de lucro (ver item B4.1.7A). Consequentemente, o instrumento que seja uma combinação de (a) e (b) (por exemplo, título de dívida com limite de taxa de juros) pode ter fluxos de caixa contratuais que constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto. Esse termo contratual pode reduzir a variabilidade dos fluxos de caixa ao estabelecer o limite sobre a taxa de juros variável (por exemplo, teto ou piso de taxa de juros) ou aumentar a variabilidade dos fluxos de caixa, uma vez que a taxa fixa se torna variável. O fato de que o empréstimo com recurso total é garantido não afeta por si só a análise de se os fluxos de caixa contratuais constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto.
+| Instrumento | Análise |
+| --- | --- |
+|  | Nesses casos, a entidade deve avaliar, qualitativa ou quantitativamente, os fluxos de caixa contratuais em relação àqueles em instrumento que seja idêntico em todos os aspectos, exceto se a taxa de juros corresponder ao período dos juros, para determinar se os fluxos de caixa são exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto (porém, ver item B4.1.9E para orientação sobre taxas de juros reguladas). Por exemplo, ao avaliar um título de dívida com prazo de cinco anos que paga a taxa variável reajustada a cada seis meses, mas sempre reflete o vencimento de cinco anos, a entidade deve considerar os fluxos de caixa contratuais em instrumento, que é reajustado a cada seis meses pela taxa de juros de seis meses, mas que, por outro lado, é idêntico. A mesma análise deve ser aplicada se o mutuário pudesse escolher entre as diversas taxas de juros publicadas do credor (por exemplo, o mutuário pode escolher entre a taxa de juros variável de um mês publicada pelo credor e a taxa de juros variável de três meses publicada pelo credor). |
+| Instrumento C O instrumento C é um título de dívida com data de vencimento específica que paga taxa de juros de mercado variável. Essa taxa de juros variável é limitada. | Os fluxos de caixa contratuais: (a) tanto de instrumento que tenha taxa de juros fixa; (b) quanto de instrumento que tenha taxa de juros variável constituem pagamentos de principal e de juros sobre o valor do principal em aberto, desde que os juros reflitam a contraprestação pelo valor do dinheiro no tempo, pelo risco de crédito associado ao instrumento durante o prazo do instrumento e por outros custos e riscos básicos de empréstimo, bem como pela margem de lucro (ver item B4.1.7A). Consequentemente, o instrumento que seja uma combinação de (a) e (b) (por exemplo, título de dívida com limite de taxa de juros) pode ter fluxos de caixa contratuais que constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto. Esse termo contratual pode reduzir a variabilidade dos fluxos de caixa ao estabelecer o limite sobre a taxa de juros variável (por exemplo, teto ou piso de taxa de juros) ou aumentar a variabilidade dos fluxos de caixa, uma vez que a taxa fixa se torna variável. |
+| Instrumento D O instrumento D é empréstimo com recurso total e com garantia real. | O fato de que o empréstimo com recurso total é garantido não afeta por si só a análise de se os fluxos de caixa contratuais constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto. |
 
 CPC48_rev_21
 
-Instrumento Instrumento E O instrumento E é emitido por banco regulamentado e possui data de vencimento específica. O instrumento paga taxa de juros fixa e todos os fluxos de caixa contratuais não são discricionários. Entretanto, o emitente está sujeito à legislação que permite ou exige que a autoridade nacional reguladora imponha perdas aos titulares de determinados instrumentos, incluindo o instrumento E, em determinadas circunstâncias. Por exemplo, a autoridade nacional solucionadora tem o poder de reduzir o valor nominal do instrumento E ou de convertê-lo em número fixo de ações ordinárias do emitente se a autoridade nacional solucionadora determinar que o emitente está passando por graves dificuldades financeiras, necessita de capital regulatório adicional ou está “falindo”.
+| Instrumento | Análise |
+| --- | --- |
+| Instrumento E O instrumento E é emitido por banco regulamentado e possui data de vencimento específica. O instrumento paga taxa de juros fixa e todos os fluxos de caixa contratuais não são discricionários. Entretanto, o emitente está sujeito à legislação que permite ou exige que a autoridade nacional reguladora imponha perdas aos titulares de determinados instrumentos, incluindo o instrumento E, em determinadas circunstâncias. Por exemplo, a autoridade nacional solucionadora tem o poder de reduzir o valor nominal do instrumento E ou de convertê-lo em número fixo de ações ordinárias do emitente se a autoridade nacional solucionadora determinar que o emitente está passando por graves dificuldades financeiras, necessita de capital regulatório adicional ou está “falindo”. | O titular analisa os termos contratuais do instrumento financeiro para determinar se eles dão origem a fluxos de caixa que são exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto e, dessa forma, são consistentes com o acordo de empréstimo básico. A análise não deve considerar os pagamentos que ocorrem somente como resultado do poder da autoridade nacional solucionadora de impor perdas aos titulares do instrumento E. Isso porque esse poder, e os pagamentos resultantes, não são termos contratuais do instrumento financeiro. Por outro lado, os fluxos de caixa contratuais não seriam somente pagamentos de principal e de juros sobre o valor do principal em aberto se os termos contratuais do instrumento financeiro permitirem ou exigirem que o emitente ou outra entidade imponha perdas ao titular (por exemplo, reduzindo o valor nominal ou convertendo o instrumento em número fixo de ações ordinárias do emitente), desde que esses termos contratuais sejam autênticos, mesmo se a probabilidade de essa perda ser imposta for remota. |
 
-Análise O titular analisa os termos contratuais do instrumento financeiro para determinar se eles dão origem a fluxos de caixa que são exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto e, dessa forma, são consistentes com o acordo de empréstimo básico. A análise não deve considerar os pagamentos que ocorrem somente como resultado do poder da autoridade nacional solucionadora de impor perdas aos titulares do instrumento E. Isso porque esse poder, e os pagamentos resultantes, não são termos contratuais do instrumento financeiro. Por outro lado, os fluxos de caixa contratuais não seriam somente pagamentos de principal e de juros sobre o valor do principal em aberto se os termos contratuais do instrumento financeiro permitirem ou exigirem que o emitente ou outra entidade imponha perdas ao titular (por exemplo, reduzindo o valor nominal ou convertendo o instrumento em número fixo de ações ordinárias do emitente), desde que esses termos contratuais sejam autênticos, mesmo se a probabilidade de essa perda ser imposta for remota.
+B4.1.14 Os exemplos a seguir ilustram fluxos de caixa contratuais que não consistem
 
-B4.1.14 Os exemplos a seguir ilustram fluxos de caixa contratuais que não consistem exclusivamente, em pagamentos de principal e de juros sobre o valor do principal em aberto. A lista de exemplos não é exaustiva. Instrumento Instrumento F O instrumento F é título de dívida conversível em número fixo de instrumentos patrimoniais do emitente.
+exclusivamente, em pagamentos de principal e de juros sobre o valor do principal em aberto. A lista de exemplos não é exaustiva.
 
-Instrumento G O instrumento G é empréstimo que paga taxa de juros flutuante inversa (ou seja, a taxa de juros tem relação inversa com as taxas de juros de mercado).
-
-Análise O titular deve analisar o título de dívida conversível em sua totalidade. Os fluxos de caixa contratuais não são pagamentos de principal e de juros sobre o valor do principal em aberto porque refletem um retorno inconsistente com o acordo de empréstimo básico (ver item B4.1.7A); ou seja, o retorno está associado ao valor do patrimônio líquido do emitente. Os fluxos de caixa contratuais não constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto. Os valores de juros não constituem a contraprestação pelo valor do dinheiro no tempo sobre o valor do principal em aberto.
+| Instrumento | Análise |
+| --- | --- |
+| Instrumento F O instrumento F é título de dívida conversível em número fixo de instrumentos patrimoniais do emitente. | O titular deve analisar o título de dívida conversível em sua totalidade. Os fluxos de caixa contratuais não são pagamentos de principal e de juros sobre o valor do principal em aberto porque refletem um retorno inconsistente com o acordo de empréstimo básico (ver item B4.1.7A); ou seja, o retorno está associado ao valor do patrimônio líquido do emitente. |
+| Instrumento G O instrumento G é empréstimo que paga taxa de juros flutuante inversa (ou seja, a taxa de juros tem relação inversa com as taxas de juros de mercado). | Os fluxos de caixa contratuais não constituem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto. Os valores de juros não constituem a contraprestação pelo valor do dinheiro no tempo sobre o valor do principal em aberto. |
 
 CPC48_rev_19
 

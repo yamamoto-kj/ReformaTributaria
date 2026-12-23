@@ -1,6 +1,6 @@
 # NT2013-008_v1-00_Cancelamento_NFe
 
-> Conversão automática do PDF original `NT2013-008_v1-00_Cancelamento_NFe.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT2013-008_v1-00_Cancelamento_NFe.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -26,7 +26,7 @@ Nota Fiscal eletrônica
 
 NT 2013.008 (Cancelamento NF-e)
 
-01. Resumo  O Evento de Cancelamento da NF-e é encaminhado pela Empresa para a SEFAZ Autorizadora, que verifica as regras vinculadas com a autorização deste Evento. Com a implementação recente dos novos eventos da NF-e, as regras que permitem ou impedem o cancelamento devem ser revistas e é este o objetivo desta Nota Técnica.  De forma geral, segue abaixo o prazo previsto para entrada em vigência das alterações:
+01. Resumo O Evento de Cancelamento da NF-e é encaminhado pela Empresa para a SEFAZ Autorizadora, que verifica as regras vinculadas com a autorização deste Evento. Com a implementação recente dos novos eventos da NF-e, as regras que permitem ou impedem o cancelamento devem ser revistas e é este o objetivo desta Nota Técnica. De forma geral, segue abaixo o prazo previsto para entrada em vigência das alterações:
 
 • Ambiente de Homologação (ambiente de teste das empresas): 02/01/14; • Ambiente de Produção: 03/02/14.
 
@@ -35,7 +35,11 @@ Pág. 2 / 4
 
 <!-- página 3 -->
 
+Nota Fiscal eletrônica
+
 NT 2013.008 (Cancelamento NF-e)
+
+02. Evento de Cancelamento 02.1 Validação das Regras de Negócio específicas do Evento (item 4.9.8 do MOC, conforme NT 2011/006)
 
 | # | Regra de validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -46,76 +50,12 @@ NT 2013.008 (Cancelamento NF-e)
 | GA13 | *Eventos da Suframa - Existe evento “990900 - Vistoria Suframa” ou o evento “990910 - Internalização Suframa” para a NF-e | Obrig. | 304 | Rej. | Rejeição: Pedido de Cancelamento para NF-e com evento da Suframa |
 | GA14 | *Evento Manifesto Eletrônico de Documentos Fiscais (Manifesto de Carga) (*2) - Existe evento “610610 - MDF-e Autorizado” para a NF-e Exceção: Uma NF-e pode participar de diferentes MDF-e. Permitir o Cancelamento da NF-e se todos os eventos de “MDF-e Autorizado” tiverem o correspondente evento de “610611 - MDF-e Cancelado”. | Obrig. | 690 | Rej. | Rejeição: Pedido de Cancelamento para NF-e com CT-e ou MDF-e |
 
-# Regra de validação Aplic. Msg Efeito Descrição Erro
-
-- Existe evento “210200 - Confirmação da Operação” para a NF-e
-
-Exceção: Uma NF-e pode ter vários Registros de Passagem.
-
-- Existe evento “610500 - Registro Passagem NF-e” para a NF-e
-
-Exceção: Uma NF-e pode ter mais de uma Manifestação do
-
-manifestação. Permitir o Cancelamento da NF-e se após o
-
-Permitir o Cancelamento da NF-e se todos os eventos de
-
-Permitir o Cancelamento da NF-e se todos os eventos de
-
-Permitir o Cancelamento da NF-e se todos os eventos de
-
-Exceção: Uma NF-e pode participar de diferentes MDF-e.
-
-“MDF-e Autorizado” tiverem o correspondente evento de
-
-“Registro de Passagem NF-e” tiverem o correspondente
-
-- Existe evento “610610 - MDF-e Autorizado” para a NF-e
-
-evento de “Confirmação” existir um dos eventos abaixo:
-
-Exceção: Uma NF-e pode participar de diferentes CT-e.
-
-“CT-e Autorizado” tiverem o correspondente evento de
-
-- Existe evento “990900 - Vistoria Suframa” ou o evento
-
-- Existe evento “610600 - CT-e Autorizado” para a NF-e
-
-Destinatário, uma de cada tipo, prevalecendo a última
-
-evento “610501-Registro Passagem NF-e Cancelado”
-
-GA14 *Evento Manifesto Eletrônico de Documentos Fiscais
-
-GA12 *Evento Conhecimento de Transporte Autorizado
-
-GA09 Acessar ao BD de Eventos para a Chave de Acesso:
-
-“990910 - Internalização Suframa” para a NF-e
-
-- “210240 - Desconhecimento da Operação”.
-
-- “210220 - Operação não Realizada”;
-
-*Evento Manifestação do Destinatário
-
-GA10 *Evento Registro de Passagem NF-e
-
-02. Evento de Cancelamento
-
-“610611 - MDF-e Cancelado”.
-
-“610601 - CT-e Cancelado”.
-
-(Manifesto de Carga) (*2)
-
-GA13 *Eventos da Suframa
-
-Nota Fiscal eletrônica
+Pág. 3 / 4
 
 
 <!-- página 4 -->
+
+Nota Fiscal eletrônica
 
 NT 2013.008 (Cancelamento NF-e)
 
@@ -123,17 +63,11 @@ NT 2013.008 (Cancelamento NF-e)
 | --- | --- | --- | --- | --- | --- |
 | GA15 | *Evento Registro de Passagem NF-e RFID (*3) - Existe evento “610550 - Registro Passagem NF-e RFID” para a NF-e | Obrig. | 219 | Rej. | Rejeição: Circulação da NF-e verificada |
 
-Passagem, foi eliminada a validação “642 - Rejeição: Falha na Consulta do Registro de Passagem, tente novamente após 5 minutos“.
+Nota (*1): Na forma anterior, a verificação da existência do Registro de Passagem era feita acessando uma base de dados nacional que mantinha o
 
-Rejeição: Circulação da NF-e verificada
+registro da passagem da NF-e nos Postos Fiscais existentes. No novo modelo de eventos, o Registro de Passagem é automaticamente distribuído para o ambiente de cada SEFAZ, eliminando a necessidade de consumo de Web Service do Ambiente Nacional. Portanto, para o Registro de Passagem, foi eliminada a validação “642 - Rejeição: Falha na Consulta do Registro de Passagem, tente novamente após 5 minutos“. Nota (*2): Evento da NF-e em processo de implantação. Nota (*3): Evento da NF-e em processo de implantação, com a leitura da etiqueta RFID (Radio-Frequency IDentification) vinculada ao Manifesto
 
-Obs.: Alterada a descrição da mensagem de erro 690, já existente, incluindo no final da descrição a referência ao “MDF-e”.
-
-Eletrônico de Documentos Fiscais e consequente registro de passagem para as NF-e vinculadas a este MDF-e.
-
-# Regra de validação Aplic. Msg Efeito Descrição Erro
-
-91. Tabela de códigos de erros e descrições de mensagens de erros
+Eletrônico de Documentos Fiscais e consequente registro de passagem para as NF-e vinculadas a este MDF-e. 90. Documentacional 91. Tabela de códigos de erros e descrições de mensagens de erros
 
 | Código | RESULTADO DO PROCESSAMENTO DA SOLICITAÇÃO |
 | --- | --- |
@@ -143,30 +77,6 @@ Eletrônico de Documentos Fiscais e consequente registro de passagem para as NF-
 | 642 | Rejeição: Falha na Consulta do Registro de Passagem, tente novamente após 5 minutos |
 | 690 | Rejeição: Pedido de Cancelamento para NF-e com CT-e ou MDF-e |
 
-642 Rejeição: Falha na Consulta do Registro de Passagem, tente novamente após 5 minutos
+Obs.: Alterada a descrição da mensagem de erro 690, já existente, incluindo no final da descrição a referência ao “MDF-e”.
 
 Pág. 4 / 4
-
-Obrig.
-
-Código RESULTADO DO PROCESSAMENTO DA SOLICITAÇÃO
-
-304 Rejeição: Pedido de Cancelamento para NF-e com evento da Suframa
-
-690 Rejeição: Pedido de Cancelamento para NF-e com CT-e ou MDF-e
-
-- Existe evento “610550 - Registro Passagem NF-e RFID” para
-
-221 Rejeição: Confirmado o recebimento da NF-e pelo destinatário
-
-Nota (*2): Evento da NF-e em processo de implantação.
-
-GA15 *Evento Registro de Passagem NF-e RFID (*3)
-
-219 Rejeição: Circulação da NF-e verificada
-
-90. Documentacional
-
-Nota Fiscal eletrônica
-
-a NF-e

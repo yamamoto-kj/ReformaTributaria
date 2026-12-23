@@ -1,11 +1,11 @@
 # MDFe_Nota_Tecnica_2023_01_v1.00
 
-> Conversão automática do PDF original `MDFe_Nota_Tecnica_2023_01_v1.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `MDFe_Nota_Tecnica_2023_01_v1.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Manifesto Eletrônico de Documentos Fiscais  Nota Técnica 2023.001
+Projeto Manifesto Eletrônico de Documentos Fiscais Nota Técnica 2023.001
 
 Permitir Encerramento e Consulta Não Encerrados independente da
 
@@ -46,8 +46,6 @@ Versão Publicação Descrição
 | 1.00 | 03/2023 | Versão inicial da NT |
 | --- | --- | --- |
 
-1.00 03/2023 Versão inicial da NT
-
 Página 3 / 6
 
 
@@ -57,9 +55,9 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2023.001 v1.00
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -100,7 +98,7 @@ Com essa modificação, o MDFe busca trazer simplificação para as empresas de 
 
 encerramento
 
-K05 Emitente deve estar habilitado na base de dados para emissão do MDFe  Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3)  Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+K05 ~~Emitente deve estar habilitado na base de~~ ~~dados para emissão do MDFe~~ ~~Exceção: Esta regra não será aplicada quando~~ ~~a forma de emissão do MDFe (tpEmis) for~~ ~~Regime Especial da Nota Fiscal Fácil (3)~~ ~~Observação: Se evento gerado por PAA (grupo:~~ ~~infPAA) verificar se o CNPJ do emitente está em~~ ~~situação ativa no cadastro do CNPJ MEI da RFB~~
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
@@ -108,12 +106,13 @@ Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 consulta MDFe não encerrados
 
-H06 Emitente não credenciado a emissão de MDFe  Exceção: Esta regra não se aplica a CNPJ Emitente que possui vínculo ativo no cadastro de PAA da SVRS
+H06 ~~Emitente não credenciado a emissão de MDFe~~ ~~Exceção: Esta regra não se aplica a CNPJ~~ ~~Emitente que possui vínculo ativo no cadastro de~~ ~~PAA da SVRS~~
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 Página 5 / 6
 
+> **Riscado no original (texto retirado nesta versão):** K05 · Emitente deve estar habilitado na base de · dados para emissão do MDFe · Exceção: Esta regra não será aplicada quando · a forma de emissão do MDFe (tpEmis) for · Regime Especial da Nota Fiscal Fácil (3) · Observação: Se evento gerado por PAA (grupo: · infPAA) verificar se o CNPJ do emitente está em · situação ativa no cadastro do CNPJ MEI da RFB · Obrig. · 203 · Rej. · Rejeição: Emissor não habilitado para · emissão do MDFe · H06 · Emitente não credenciado a emissão de MDFe · Exceção: Esta regra não se aplica a CNPJ · Emitente que possui vínculo ativo no cadastro de · PAA da SVRS · Obrig. · 203 · Rej. · Rejeição: Emissor não habilitado para · emissão do MDFe
 
 <!-- página 6 -->
 
@@ -123,12 +122,12 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2023.001 v1.00
 
 tamanho do campo placa no modal rodoviário
 
-Corrige-se no MOC Anexo I 3.00b a definição do tamanho do campo placa do veículo de tração e carretas para o tamanho de 7 caracteres:  Grupo veicTracao
+Corrige-se no MOC Anexo I 3.00b a definição do tamanho do campo placa do veículo de tração e carretas para o tamanho de 7 caracteres: Grupo veicTracao
 
 | 51 |  | placa | 2 | Placa do veículo | E | C | 1 - 1 | 7 |  |  | ER40 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-51 placa 2 Placa do veículo E C 1 - 1 7 ER40  Grupo veicReboque
+Grupo veicReboque
 
 | 72 |  | placa | 2 | Placa do veículo | E | C | 1 - 1 |  | 7 |  | ER40 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

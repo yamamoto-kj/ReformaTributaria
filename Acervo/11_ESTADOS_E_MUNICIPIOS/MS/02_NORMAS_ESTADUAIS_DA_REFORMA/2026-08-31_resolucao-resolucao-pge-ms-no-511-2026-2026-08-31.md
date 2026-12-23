@@ -51,87 +51,104 @@ ATOS NORMATIVOS DA ADMINISTRAÇÃO DIRETA Secretaria de Estado de Fazenda TRIBUN
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-1 de setembro de 2026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 3
 
-Diário Oficial Eletrônico n. 12.267
+Procuradoria-Geral do Estado
 
-Página 3
+ATO CGPGE/MS/Nº 45, DE 31 DE AGOSTO DE 2026.
 
-Procuradoria-Geral do Estado ATO CGPGE/MS/Nº 45, DE 31 DE AGOSTO DE 2026. Fixa data para a realização de Correição Ordinária no órgão de atuação da Procuradoria-Geral do Estado de Mato Grosso do Sul mencionado, e dá outras providências. A CORREGEDORA-GERAL DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições conferidas pelo art. 14, I, V e § 4º, da Lei Complementar nº 95, de 26 de dezembro de 2001, com redação dada pela Lei Complementar nº 288, de 13 de dezembro de 2021, e pelos arts. 71 a 74, do Regimento Interno da Corregedoria-Geral da Procuradoria-Geral do Estado de Mato Grosso do Sul, RESOLVE:
+Fixa data para a realização de Correição Ordinária no órgão de atuação da Procuradoria-Geral do Estado de Mato Grosso do Sul mencionado, e dá outras providências.
 
-**Art. 1º** Realizar correição ordinária no órgão de atuação da Procuradoria-Geral do Estado de Mato Grosso do Sul, na data especificada no quadro abaixo: ANO 2026 Município Campo Grande
+A CORREGEDORA-GERAL DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições conferidas pelo art. 14, I, V e § 4º, da Lei Complementar nº 95, de 26 de dezembro de 2001, com redação dada pela Lei Complementar nº 288, de 13 de dezembro de 2021, e pelos arts. 71 a 74, do Regimento Interno da Corregedoria-Geral da Procuradoria-Geral do Estado de Mato Grosso do Sul,
 
-Órgão Correicionado
+RESOLVE:
 
-Mês
+Art. 1º Realizar correição ordinária no órgão de atuação da Procuradoria-Geral do Estado de Mato Grosso do Sul, na data especificada no quadro abaixo:
 
-Coordenadoria Jurídica da Procuradoria-Geral do Estado no Departamento Estadual de Trânsito de Mato Grosso do Sul (CJUR/ Setembro DETRAN), situada na Rodovia MS 80, Km 10, s/n, Conjunto José Abrão, Campo Grande / MS – CEP: 79114-901.
+| ANO 2026 |  |  |  |
+| --- | --- | --- | --- |
+| Município | Órgão Correicionado | Mês | Dia(s) da Visita: |
+| Campo Grande | Coordenadoria Jurídica da Procuradoria-Geral do Estado no Departamento Estadual de Trânsito de Mato Grosso do Sul (CJUR/ DETRAN), situada na Rodovia MS 80, Km 10, s/n, Conjunto José Abrão, Campo Grande / MS – CEP: 79114-901. | Setembro | 22/09/2026 |
 
-Dia(s) da Visita: 22/09/2026
+Art. 2º Divulgar às autoridades e à população em geral que estará à disposição dos interessados na respectiva data, na sede do órgão acima, para receber informações sobre os seus serviços prestados.
 
-**Art. 2º** Divulgar às autoridades e à população em geral que estará à disposição dos interessados na respectiva data, na sede do órgão acima, para receber informações sobre os seus serviços prestados.
+Art. 3º As informações das autoridades e da população em geral acerca dos serviços prestados pelo órgão acima identificado poderão, também, ser recebidas pelo telefone (67) 3348-5676, pelo e-mail corregedoria@pge. ms.gov.br e pela Plataforma Integrada de Ouvidoria e Acesso à Informação Fala.BR (https://falabr.cgu.gov.br/ web/home).
 
-**Art. 3º** As informações das autoridades e da população em geral acerca dos serviços prestados pelo órgão acima identificado poderão, também, ser recebidas pelo telefone (67) 3348-5676, pelo e-mail corregedoria@pge. ms.gov.br e pela Plataforma Integrada de Ouvidoria e Acesso à Informação Fala.BR (https://falabr.cgu.gov.br/ web/home). Campo Grande/MS, 31 de agosto de 2026.
+Campo Grande/MS, 31 de agosto de 2026.
 
 Fabíola Marquetti Sanches Rahim Corregedora-Geral da Procuradoria-Geral do Estado.
 
-RESOLUÇÃO PGE/MS/ Nº 510, DE 31 DE AGOSTO DE 2026. Divulga lista de Residentes Jurídicos que concluíram o Programa de Residência Jurídica na Procuradoria-Geral do Estado, conforme Lei Estadual nº 4.510, de 3 de abril de 2014. O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições conferidas pelo art. 8°, incisos I e XXIII, da Lei Complementar nº 95, de 26 de dezembro de 2001, RESOLVE:
+RESOLUÇÃO PGE/MS/ Nº 510, DE 31 DE AGOSTO DE 2026.
 
-**Art. 1º** Divulgar os nomes dos Residentes Jurídicos que concluíram o Programa de Residência Jurídica da Procuradoria-Geral do Estado, conforme art. 26 da Resolução PGE/MS n. 446, de 05 de abril de 2024: Nome
+Divulga lista de Residentes Jurídicos que concluíram o Programa de Residência Jurídica na Procuradoria-Geral do Estado, conforme Lei Estadual nº 4.510, de 3 de abril de 2014.
 
-Período no Programa
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições conferidas pelo art. 8°, incisos I e XXIII, da Lei Complementar nº 95, de 26 de dezembro de 2001,
 
-Carga Horária
+RESOLVE:
 
-GITANA DE AVILA RODRIGUES
+Art. 1º Divulgar os nomes dos Residentes Jurídicos que concluíram o Programa de Residência Jurídica da Procuradoria-Geral do Estado, conforme art. 26 da Resolução PGE/MS n. 446, de 05 de abril de 2024:
 
-13/08/2024 a 13/08/2026
+| Nome | Período no Programa | Carga Horária |
+| --- | --- | --- |
+| GITANA DE AVILA RODRIGUES | 13/08/2024 a 13/08/2026 | 2.285 h |
+| PAULA SUEMI ANZOU DIAS | 13/08/2024 a 13/08/2026 | 2.062 h |
+| LARISSA NATALLY SOARES NORONHA | 13/08/2024 a 13/08/2026 | 1.874 h |
+| ÉLMA FRANCINE DE ARRUDA LEMOS | 13/08/2024 a 13/08/2026 | 1.960 h |
 
-2.285 h
+Art. 2º Os Residentes Jurídicos listados no art. 1º desta Resolução ficam dispensados de apresentar comprovação de prática jurídica no caso de ingresso na carreira de Procurador do Estado, nos termos do art. 6º
 
-PAULA SUEMI ANZOU DIAS
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-13/08/2024 a 13/08/2026
-
-2.062 h
-
-LARISSA NATALLY SOARES NORONHA
-
-13/08/2024 a 13/08/2026
-
-1.874 h
-
-ÉLMA FRANCINE DE ARRUDA LEMOS
-
-13/08/2024 a 13/08/2026
-
-1.960 h
-
-**Art. 2º** Os Residentes Jurídicos listados no art. 1º desta Resolução ficam dispensados de apresentar comprovação de prática jurídica no caso de ingresso na carreira de Procurador do Estado, nos termos do art. 6º A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
-
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 4
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 4
 
 da Resolução PGE/MS n. 446, de 05 de abril de 2024.
 
-**Art. 3º** Esta Resolução entra em vigor na data de sua publicação. Campo Grande (MS), 31 de agosto de 2026. Márcio André Batista de Arruda Procurador-Geral do Estado RESOLUÇÃO PGE/MS/N° 511, DE 31 DE AGOSTO DE 2026. Institui Grupo de Trabalho para elaborar proposta de orientação aos órgãos e entidades do Estado de Mato Grosso do Sul para implementação do art. 374 da Lei Complementar Federal nº 214, de 16 de janeiro de 2025.
+Art. 3º Esta Resolução entra em vigor na data de sua publicação.
 
-O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições conferidas pela Lei Complementar nº 95, de 26 de dezembro de 2001, CONSIDERANDO a Lei Complementar Federal nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), e estabelece normas relativas à tributação sobre o consumo; CONSIDERANDO o art. 374 da Lei Complementar Federal nº 214/2025, segundo o qual os contratos vigentes na entrada em vigor da Lei Complementar, celebrados pela Administração Pública direta ou indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive concessões públicas, serão ajustados para assegurar o restabelecimento do equilíbrio econômico-financeiro em razão da alteração da carga tributária efetiva suportada pela contratada em decorrência do impacto da instituição do IBS e da CBS, nos casos em que o desequilíbrio for comprovado; CONSIDERANDO a necessidade de orientar os órgãos e entidades da Administração Pública do Estado de Mato Grosso do Sul quanto aos procedimentos necessários à aplicação do art. 374 da Lei Complementar Federal nº 214/2025; RESOLVE:
+Campo Grande (MS), 31 de agosto de 2026.
 
-**Art. 1º** Instituir Grupo de Trabalho com a finalidade de elaborar proposta de orientação aos órgãos e entidades da Administração Pública do Estado de Mato Grosso do Sul para implementação do art. 374 da Lei Complementar Federal nº 214/2025.
+Márcio André Batista de Arruda
 
-**Art. 2º** Designar os seguintes Procuradores para comporem o Grupo de Trabalho, sob a coordenação da primeira: PROCURADOR(A) DO ESTADO Priscilla de Siqueira Gomes Vanessa de Mesquita e Sá Suleimar Sousa Schröder Rosa Rômulo Augustus Sugihara Miranda Carlo Fabrizio Campanile Braga Fernando César Caurim Zanele
+Procurador-Geral do Estado
 
-MATRÍCULA 499017021 121954022 89337021 33582021 95728021 35749021
+RESOLUÇÃO PGE/MS/N° 511, DE 31 DE AGOSTO DE 2026.
 
-**Art. 3º** O Grupo de Trabalho terá o prazo de 60 (sessenta) dias, contado da publicação desta Resolução, para concluir seus trabalhos e apresentar ao Gabinete da Procuradoria-Geral do Estado proposta de orientação aos órgãos e entidades da Administração Pública do Estado de Mato Grosso do Sul para a implementação do art. 374 da Lei Complementar Federal nº 214, de 16 de janeiro de 2025.
+Institui Grupo de Trabalho para elaborar proposta de orientação aos órgãos e entidades do Estado de Mato Grosso do Sul para implementação do art. 374 da Lei Complementar Federal nº 214, de 16 de janeiro de 2025.
 
-**Art. 4º** A participação no Grupo de Trabalho será considerada serviço público relevante e não será remunerada.
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições conferidas pela Lei Complementar nº 95, de 26 de dezembro de 2001,
 
-**Art. 5º** Esta Resolução entra em vigor na data de sua publicação. Campo Grande (MS), 31 de agosto de 2026. Márcio André Batista de Arruda Procurador-Geral do Estado
+CONSIDERANDO a Lei Complementar Federal nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), e estabelece normas relativas à tributação sobre o consumo;
+
+CONSIDERANDO o art. 374 da Lei Complementar Federal nº 214/2025, segundo o qual os contratos vigentes na entrada em vigor da Lei Complementar, celebrados pela Administração Pública direta ou indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive concessões públicas, serão ajustados para assegurar o restabelecimento do equilíbrio econômico-financeiro em razão da alteração da carga tributária efetiva suportada pela contratada em decorrência do impacto da instituição do IBS e da CBS, nos casos em que o desequilíbrio for comprovado;
+
+CONSIDERANDO a necessidade de orientar os órgãos e entidades da Administração Pública do Estado de Mato Grosso do Sul quanto aos procedimentos necessários à aplicação do art. 374 da Lei Complementar Federal nº 214/2025;
+
+RESOLVE:
+
+Art. 1º Instituir Grupo de Trabalho com a finalidade de elaborar proposta de orientação aos órgãos e entidades da Administração Pública do Estado de Mato Grosso do Sul para implementação do art. 374 da Lei Complementar Federal nº 214/2025.
+
+Art. 2º Designar os seguintes Procuradores para comporem o Grupo de Trabalho, sob a coordenação da primeira:
+
+| PROCURADOR(A) DO ESTADO | MATRÍCULA |
+| --- | --- |
+| Priscilla de Siqueira Gomes | 499017021 |
+| Vanessa de Mesquita e Sá | 121954022 |
+| Suleimar Sousa Schröder Rosa | 89337021 |
+| Rômulo Augustus Sugihara Miranda | 33582021 |
+| Carlo Fabrizio Campanile Braga | 95728021 |
+| Fernando César Caurim Zanele | 35749021 |
+
+Art. 3º O Grupo de Trabalho terá o prazo de 60 (sessenta) dias, contado da publicação desta Resolução, para concluir seus trabalhos e apresentar ao Gabinete da Procuradoria-Geral do Estado proposta de orientação aos órgãos e entidades da Administração Pública do Estado de Mato Grosso do Sul para a implementação do art. 374 da Lei Complementar Federal nº 214, de 16 de janeiro de 2025.
+
+Art. 4º A participação no Grupo de Trabalho será considerada serviço público relevante e não será remunerada.
+
+Art. 5º Esta Resolução entra em vigor na data de sua publicação.
+
+Campo Grande (MS), 31 de agosto de 2026.
+
+Márcio André Batista de Arruda
+
+Procurador-Geral do Estado
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -177,65 +194,58 @@ O Secretário de Estado de Saúde de Mato Grosso do Sul, no uso de suas atribui�
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 7
 
-Município
+| Município | CNPJ do Município e CNPJ do Fundo Municipal | Processo | Objeto | Valor R$ |
+| --- | --- | --- | --- | --- |
+| PEDRO GOMES-MS | 03.352.986/0001-57 10.693.916/0001-28 | 27.013.051-2026 2026TR003014 | Ações e Serviços em Saúde na Atenção Especializada. | R$ 80.000,00 (Custeio) |
 
-CNPJ do Município e CNPJ do Fundo Municipal
+Art. 2º O Município beneficiário deverá executar os recursos transferidos em conformidade com o Plano de Trabalho devidamente aprovado em observância à Resolução SES/MS Nº 536, de 10 de março de 2026.
 
-PEDRO GOMES-MS
+Art. 3º A execução do objeto deverá ocorrer no prazo de até 12 (doze) meses, contados a partir da data do recebimento da primeira parcela do recurso, podendo ser prorrogado uma única vez, por até 12 meses, mediante justificativa aprovada pelo Secretário de Estado de Saúde.
 
-03.352.986/0001-57 10.693.916/0001-28
+Art. 4º Concluída a execução, o saldo remanescente deverá ser restituído ao Fundo Especial de Saúde no prazo de até 30 dias
 
-1 de setembro de 2026
+Art. 5º Esta Resolução entrará em vigor na data de sua publicação.
 
-Processo
+MAURÍCIO SIMÕES CORRÊA
 
-27.013.051-2026 2026TR003014
+Secretário de Estado de Saúde
 
-Página 7
+Mato Grosso do Sul
 
-Objeto
-
-Valor R$
-
-Ações e Serviços em Saúde na Atenção Especializada.
-
-R$ 80.000,00 (Custeio)
-
-**Art. 2º** O Município beneficiário deverá executar os recursos transferidos em conformidade com o Plano de Trabalho devidamente aprovado em observância à Resolução SES/MS Nº 536, de 10 de março de 2026.
-
-**Art. 3º** A execução do objeto deverá ocorrer no prazo de até 12 (doze) meses, contados a partir da data do recebimento da primeira parcela do recurso, podendo ser prorrogado uma única vez, por até 12 meses, mediante justificativa aprovada pelo Secretário de Estado de Saúde.
-
-**Art. 4º** Concluída a execução, o saldo remanescente deverá ser restituído ao Fundo Especial de Saúde no prazo de até 30 dias
-
-**Art. 5º** Esta Resolução entrará em vigor na data de sua publicação. MAURÍCIO SIMÕES CORRÊA Secretário de Estado de Saúde Mato Grosso do Sul RESOLUÇÃO CIB/SES Nº 1361, 28 DE AGOSTO DE 2026.
+RESOLUÇÃO CIB/SES Nº 1361, 28 DE AGOSTO DE 2026.
 
 Homologar as decisões da Comissão Intergestores Bipartite
 
-O SECRETÁRIO DE ESTADO DE SAÚDE DE MATO GROSSO DO SUL, no uso de suas atribuições legais e considerando as decisões da 399ª reunião ordinária da Comissão Intergestores Bipartite, realizada no dia 18 de agosto de 2026; RESOLVE:
+O SECRETÁRIO DE ESTADO DE SAÚDE DE MATO GROSSO DO SUL, no uso de suas atribuições legais e considerando as decisões da 399ª reunião ordinária da Comissão Intergestores Bipartite, realizada no dia 18 de agosto de 2026;
 
-**Art. 1°** Aprovar o pedido de implantação do Laboratório de Fronteira (LAFRON), no município de Porto MurtinhoMS, destinado ao fortalecimento das Ações de Vigilância em Saúde no âmbito do próprio município.
+RESOLVE:
 
-**Art. 2º** Esta resolução entra em vigor na data da sua publicação. MAURICIO SIMÕES CORRÊA Secretário de Estado de Saúde Mato Grosso do Sul JANSSEN PORTELA GALHARDO Presidente do COSEMS
+Art. 1° Aprovar o pedido de implantação do Laboratório de Fronteira (LAFRON), no município de Porto Murtinho- MS, destinado ao fortalecimento das Ações de Vigilância em Saúde no âmbito do próprio município. Art. 2º Esta resolução entra em vigor na data da sua publicação.
 
-Resolução N. 1035/SES/MS
+MAURICIO SIMÕES CORRÊA
 
-28 de agosto de 2026. Autorizar a transferência de recursos do Fundo Especial de Saúde para o Fundo Municipal de Saúde.
+Secretário de Estado de Saúde
 
-O Secretário de Estado de Saúde de Mato Grosso do Sul, no uso de suas atribuições legais e considerando o disposto na Resolução SES/MS Nº 536, de 10 de março de 2026. RESOLVE:
+Mato Grosso do Sul
 
-**Art. 1º** Autorizar a transferência de recursos destinados a despesas, do Fundo Especial de Saúde para o Fundo Municipal de Saúde, conforme abaixo relacionado:
+JANSSEN PORTELA GALHARDO
 
-Município
+Presidente do COSEMS
 
-CNPJ do Município e CNPJ do Fundo Municipal
+Resolução N. 1035/SES/MS 28 de agosto de 2026.
 
-Processo
+Autorizar a transferência de recursos do Fundo Especial de Saúde para o Fundo Municipal de Saúde.
 
-Objeto
+O Secretário de Estado de Saúde de Mato Grosso do Sul, no uso de suas atribuições legais e considerando o disposto na Resolução SES/MS Nº 536, de 10 de março de 2026.
 
-Valor R$
+RESOLVE:
+
+Art. 1º Autorizar a transferência de recursos destinados a despesas, do Fundo Especial de Saúde para o Fundo Municipal de Saúde, conforme abaixo relacionado:
+
+| Município | CNPJ do Município e CNPJ do Fundo Municipal | Processo | Objeto | Valor R$ |
+| --- | --- | --- | --- | --- |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -321,47 +331,87 @@ Integral (OCI) como estratégia prioritária para ampliar o acesso oportuno às 
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 11
 
-1 de setembro de 2026
+Secretaria de Estado de Assistência Social e dos Direitos Humanos
 
-Página 11
+DELIBERAÇÃO CEDCA/MS N. 65, DE 06 DE AGOSTO DE 2026.
 
-Secretaria de Estado de Assistência Social e dos Direitos Humanos DELIBERAÇÃO CEDCA/MS N. 65, DE 06 DE AGOSTO DE 2026. DISPÕE SOBRE A RETIFICAÇÃO DA DATA DA DELIBERAÇÃO CEDCA/ MS Nº 62, DE 12 DE JUNHO DE 2026, E A ALTERAÇÃO DOS INCISOS I E II DO ART. 2º E DO CRONOGRAMA, E DÁ OUTRAS PROVIDÊNCIAS. O CONSELHO ESTADUAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE DO ESTADO DE MATO GROSSO DO SUL (CEDCA-MS), no uso das atribuições que lhe são conferidas pela Lei nº 3.435, de 19 de novembro de 2007, e pelo Regimento Interno do CEDCA/MS, CONSIDERANDO a competência do Conselho Estadual dos Direitos da Criança e do Adolescente de Mato Grosso do Sul – CEDCA/MS para deliberar sobre as diretrizes e ações relacionadas à política de promoção, proteção e defesa dos direitos da criança e do adolescente no âmbito do Estado; CONSIDERANDO a Deliberação CEDCA/MS nº 62, publicada no Diário Oficial Eletrônico nº 12.187, de 17 de junho de 2026, que dispõe sobre a realização da 12ª Conferência Estadual dos Direitos da Criança e do Adolescente e estabelece, em seu art. 2º, os períodos destinados às Conferências Livres e Temáticas e às Conferências Municipais, Territoriais ou Regionais, bem como o respectivo cronograma; CONSIDERANDO a Resolução nº 285, de 16 de julho de 2026, do Conselho Nacional dos Direitos da Criança e do Adolescente – CONANDA; CONSIDERANDO a necessidade de adequação do cronograma das etapas da 12ª Conferência Estadual dos Direitos da Criança e do Adolescente ao calendário estabelecido pelo Conselho Nacional dos Direitos da Criança e do Adolescente – CONANDA, nos termos da Resolução nº 285, de 16 de julho de 2026; CONSIDERANDO, ainda, a necessidade de retificar erro material constante da data da Deliberação CEDCA/MS nº 62, publicada como “12 de julho de 2026”, quando o correto é “12 de junho de 2026”; DELIBERA:
+DISPÕE SOBRE A RETIFICAÇÃO DA DATA DA DELIBERAÇÃO CEDCA/ MS Nº 62, DE 12 DE JUNHO DE 2026, E A ALTERAÇÃO DOS INCISOS I E II DO ART. 2º E DO CRONOGRAMA, E DÁ OUTRAS PROVIDÊNCIAS.
 
-**Art. 1º** Retificar a data da Deliberação CEDCA/MS nº 62, publicada no Diário Oficial Eletrônico nº 12.187, de 17 de junho de 2026, para que, onde se lê “12 de julho de 2026”, leia-se “12 de junho de 2026”.
+O CONSELHO ESTADUAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE DO ESTADO DE MATO GROSSO DO SUL (CEDCA-MS), no uso das atribuições que lhe são conferidas pela Lei nº 3.435, de 19 de novembro de 2007, e pelo Regimento Interno do CEDCA/MS,
 
-**Art. 2º** Alterar os incisos I e II do art. 2º da Deliberação CEDCA/MS nº 62, de 12 de junho de 2026, publicada no Diário Oficial Eletrônico nº 12.187, de 17 de junho de 2026, páginas 132 a 134, que passam a vigorar com a seguinte redação: [...]
+CONSIDERANDO a competência do Conselho Estadual dos Direitos da Criança e do Adolescente de Mato Grosso do Sul – CEDCA/MS para deliberar sobre as diretrizes e ações relacionadas à política de promoção, proteção e defesa dos direitos da criança e do adolescente no âmbito do Estado;
+
+CONSIDERANDO a Deliberação CEDCA/MS nº 62, publicada no Diário Oficial Eletrônico nº 12.187, de 17 de junho de 2026, que dispõe sobre a realização da 12ª Conferência Estadual dos Direitos da Criança e do Adolescente e estabelece, em seu art. 2º, os períodos destinados às Conferências Livres e Temáticas e às Conferências Municipais, Territoriais ou Regionais, bem como o respectivo cronograma;
+
+CONSIDERANDO a Resolução nº 285, de 16 de julho de 2026, do Conselho Nacional dos Direitos da Criança e do Adolescente – CONANDA;
+
+CONSIDERANDO a necessidade de adequação do cronograma das etapas da 12ª Conferência Estadual dos Direitos da Criança e do Adolescente ao calendário estabelecido pelo Conselho Nacional dos Direitos da Criança e do Adolescente – CONANDA, nos termos da Resolução nº 285, de 16 de julho de 2026;
+
+CONSIDERANDO, ainda, a necessidade de retificar erro material constante da data da Deliberação CEDCA/MS nº 62, publicada como “12 de julho de 2026”, quando o correto é “12 de junho de 2026”;
+
+DELIBERA:
+
+Art. 1º Retificar a data da Deliberação CEDCA/MS nº 62, publicada no Diário Oficial Eletrônico nº 12.187, de 17 de junho de 2026, para que, onde se lê “12 de julho de 2026”, leia-se “12 de junho de 2026”.
+
+Art. 2º Alterar os incisos I e II do art. 2º da Deliberação CEDCA/MS nº 62, de 12 de junho de 2026, publicada no Diário Oficial Eletrônico nº 12.187, de 17 de junho de 2026, páginas 132 a 134, que passam a vigorar com a seguinte redação:
+
+[...]
 
 I – Conferências Livres e Temáticas: de fevereiro a 3 de julho de 2026 e de novembro de 2026 a março de 2027;
 
-II – Conferências Municipais, Territoriais ou Regionais: de fevereiro a 3 de julho de 2026 e de novembro de 2026 a março de 2027. [...]
+II – Conferências Municipais, Territoriais ou Regionais: de fevereiro a 3 de julho de 2026 e de novembro de 2026 a março de 2027.
 
-**Art. 3º** Alterar o cronograma da 12ª Conferência Estadual dos Direitos da Criança e do Adolescente, constante da Deliberação CEDCA/MS nº 62, de 12 de junho de 2026, que passa a vigorar na forma do Anexo desta Deliberação.
+[...]
 
-**Art. 4º** Ficam mantidas as demais disposições da Deliberação CEDCA/MS nº 62, de 12 de junho de 2026, que não tenham sido expressamente alteradas por esta Deliberação.
+Art. 3º Alterar o cronograma da 12ª Conferência Estadual dos Direitos da Criança e do Adolescente, constante da Deliberação CEDCA/MS nº 62, de 12 de junho de 2026, que passa a vigorar na forma do Anexo desta Deliberação.
 
-**Art. 5º** Esta Deliberação entra em vigor na data de sua publicação. Campo Grande/MS, 31 de agosto de 2026. Lucineide de Fátima Belintano Vice-Presidente do Conselho Estadual dos Direitos da Criança e do Adolescente/CEDCA MS
+Art. 4º Ficam mantidas as demais disposições da Deliberação CEDCA/MS nº 62, de 12 de junho de 2026, que não tenham sido expressamente alteradas por esta Deliberação.
 
-ANEXO CRONOGRAMA DA 12ª CONFERÊNCIA ESTADUAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE CRONOGRAMA Conferências Municipais, Territoriais ou Regionais Conferências Livres e Temáticas Envio dos Relatórios das Conferências Municipais
+Art. 5º Esta Deliberação entra em vigor na data de sua publicação.
 
-Até 31/03/2027 Até 31/03/2027 Até 09/04/2027
+Campo Grande/MS, 31 de agosto de 2026. Lucineide de Fátima Belintano Vice-Presidente do Conselho Estadual dos Direitos da Criança e do Adolescente/CEDCA MS
+
+ANEXO
+
+CRONOGRAMA DA 12ª CONFERÊNCIA ESTADUAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE
+
+| CRONOGRAMA |  |
+| --- | --- |
+| Conferências Municipais, Territoriais ou Regionais | Até 31/03/2027 |
+| Conferências Livres e Temáticas | Até 31/03/2027 |
+| Envio dos Relatórios das Conferências Municipais | Até 09/04/2027 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 12
 
-1 de setembro de 2026
+| Envio dos Relatórios das Conferências Livres e Temáticas, quando cabível | Até 09/04/2027 |
+| --- | --- |
+| Envio da relação dos delegados e delegadas eleitos para a etapa estadual | Até 09/04/2027 |
+| Realização da 12ª Conferência Estadual | 13 e 14/07/2027 |
+| Realização da 13ª Conferência Nacional | Outubro/2027 |
 
-Envio dos Relatórios das Conferências Livres e Temáticas, quando cabível Envio da relação dos delegados e delegadas eleitos para a etapa estadual Realização da 12ª Conferência Estadual Realização da 13ª Conferência Nacional
+DECISÃO
 
-Página 12
+Considerando o Edital de Chamamento Público SEAD nº 001/2025; Considerando que a OSC Associação Multicultural Dunamis de Dourados e Região, no Processos SIAFIC nºs. 2025TR005693 (Campo da Assistência Social) e 2025TR005700 (Campo da Criança e do Adolescente) não atendeu à notificação da Superintendência do Terceiro Setor (SUTES) para, no prazo de 05 (cinco) dias úteis, apresentar, em complementação documental, certificações/inscrições vigentes emitidas pelo Conselho Municipal de Assistência Social/CMAS (2025TR005693) e pelo Conselho Municipal dos Direitos da Criança e do Adolescente/ CMDCA (2025TR005700), consoante exigidas pelos itens 5.5, 9.2, incisos IV e VI, do Edital; Considerando o posicionamento técnico da SUTES pela desclassificação das propostas (fls. 74-76, do Processo Administrativo n. 81.001.878-2025) Considerando que, em face do princípio da vinculação ao instrumento convocatório, as obrigações editalícias são intransigíveis para a viabilidade jurídica das propostas parcerias; e a ausência das certidões e registros mencionados constitui impedimento absoluta à formalização das parcerias;
 
-Até 09/04/2027 Até 09/04/2027 13 e 14/07/2027 Outubro/2027
+DECIDO:
 
-DECISÃO Considerando o Edital de Chamamento Público SEAD nº 001/2025; Considerando que a OSC Associação Multicultural Dunamis de Dourados e Região, no Processos SIAFIC nºs. 2025TR005693 (Campo da Assistência Social) e 2025TR005700 (Campo da Criança e do Adolescente) não atendeu à notificação da Superintendência do Terceiro Setor (SUTES) para, no prazo de 05 (cinco) dias úteis, apresentar, em complementação documental, certificações/inscrições vigentes emitidas pelo Conselho Municipal de Assistência Social/CMAS (2025TR005693) e pelo Conselho Municipal dos Direitos da Criança e do Adolescente/ CMDCA (2025TR005700), consoante exigidas pelos itens 5.5, 9.2, incisos IV e VI, do Edital; Considerando o posicionamento técnico da SUTES pela desclassificação das propostas (fls. 74-76, do Processo Administrativo n. 81.001.878-2025) Considerando que, em face do princípio da vinculação ao instrumento convocatório, as obrigações editalícias são intransigíveis para a viabilidade jurídica das propostas parcerias; e a ausência das certidões e registros mencionados constitui impedimento absoluta à formalização das parcerias; DECIDO: 1. Pelo acolhimento integral da Manifestação Técnica da SUTES às fls. 74-76, do Processo Administrativo n. 81.001.878-2025; 2. Pela desclassificação da OSC Associação Multicultural Dunamis de Dourados e Região nos Processos SIAFIC nºs 2025TR005693 e 2025TR005700, com fulcro nos itens 5.5, 9.2, incisos IV e VI e 10.2, do Edital de Chamamento Público SEAD nº 001/2025 e Lei Federal n. 13.019/2014; restando, por conseguinte, prejudicadas as respectivas propostas; 3. Pela notificação da OSC no Sistema Transfere-MS (plataforma SIAFIC) desta Decisão; e 4. Pela publicação da Decisão no DOE. Campo Grande-MS, 21 de agosto de 2026. Patrícia Elias Cozzolino de Oliveira Secretária de Estado de Assistência Social e dos Direitos Humanos
+1. Pelo acolhimento integral da Manifestação Técnica da SUTES às fls. 74-76, do Processo Administrativo n. 81.001.878-2025; 2. Pela desclassificação da OSC Associação Multicultural Dunamis de Dourados e Região nos Processos SIAFIC nºs 2025TR005693 e 2025TR005700, com fulcro nos itens 5.5, 9.2, incisos IV e VI e 10.2, do Edital de Chamamento Público SEAD nº 001/2025 e Lei Federal n. 13.019/2014; restando, por conseguinte, prejudicadas as respectivas propostas; 3. Pela notificação da OSC no Sistema Transfere-MS (plataforma SIAFIC) desta Decisão; e 4. Pela publicação da Decisão no DOE.
 
-Extrato do Contrato 026/2026/SEAD/FEAS Nº Cadastral 31203 Processo: 81/001.504/2025 Partes: Estado do Mato Grosso do Sul, por meio da Secretaria de Estado de Assistência Social e dos Direitos HumanosSEAD, com recursos do Fundo Estadual de Assistência Social/FEAS, e a Empresa C O M TECNOLOGIA HOSPITALAR E ODONTOLOGICA LTDA. Objeto: Aquisição de materiais permanentes - mobiliário, conforme especificações e quantitativos estabelecidos no Termo de Referência e na Proposta de Preços, anexos do Edital. Dotação Orçamentária: Funcional Programática n. 20.81902.08.245.2201.6276.0010-SIGTV/Casa AbrigoPort. Nº 88/2023-NUP-Convênios:473, Natureza da Despesa n. 449052, Item da Despesa n. 44905242-MOBILIÁRIO EM GERAL, Fonte n. 0266076361. Valor: R$ 19.000,00 (dezenove mil reais) Do Prazo: 12 (doze) meses, contados da data da assinatura do contrato. Amparo Legal: Lei n. 14.133, de 1o de abril de 2021, pelo Decreto n. 15.938, de 26 de maio de 2022. Ordenador de Despesas: TACIANA AFONSO SILVESTRINI ARANTES Data da Assinatura: 10/08/2026 Assinam: TACIANA AFONSO SILVESTRINI ARANTES e Leonardo Cardozo Gonçalves Extrato do Contrato 027/2026/SEAD/FEAS Nº Cadastral 31204 Processo: 81/001.504/2025 Partes: Estado do Mato Grosso do Sul, por meo da Secretaria de Estado de Assistência Social e dos Direitos HumanosSEAD, com recursos do Fundo Estadual de Assistência Social/FEAS e a Empresa MAP COMÉRCIO E SERVIÇOS LTDA Objeto: Aquisição de Materiais permanentes - imobiliário, conforme especificações e quantitativos estabelecidos no Termo de Referência e na Proposta de Preços, anexos do Edital.
+Campo Grande-MS, 21 de agosto de 2026.
+
+Patrícia Elias Cozzolino de Oliveira Secretária de Estado de Assistência Social e dos Direitos Humanos
+
+Extrato do Contrato 026/2026/SEAD/FEAS Nº Cadastral 31203
+
+Processo: 81/001.504/2025 Partes: Estado do Mato Grosso do Sul, por meio da Secretaria de Estado de Assistência Social e dos Direitos Humanos- SEAD, com recursos do Fundo Estadual de Assistência Social/FEAS, e a Empresa C O M TECNOLOGIA HOSPITALAR E ODONTOLOGICA LTDA. Objeto: Aquisição de materiais permanentes - mobiliário, conforme especificações e quantitativos estabelecidos no Termo de Referência e na Proposta de Preços, anexos do Edital. Dotação Orçamentária: Funcional Programática n. 20.81902.08.245.2201.6276.0010-SIGTV/Casa Abrigo- Port. Nº 88/2023-NUP-Convênios:473, Natureza da Despesa n. 449052, Item da Despesa n. 44905242-MOBILIÁRIO EM GERAL, Fonte n. 0266076361. Valor: R$ 19.000,00 (dezenove mil reais) Do Prazo: 12 (doze) meses, contados da data da assinatura do contrato. Amparo Legal: Lei n. 14.133, de 1o de abril de 2021, pelo Decreto n. 15.938, de 26 de maio de 2022. Ordenador de Despesas: TACIANA AFONSO SILVESTRINI ARANTES Data da Assinatura: 10/08/2026 Assinam: TACIANA AFONSO SILVESTRINI ARANTES e Leonardo Cardozo Gonçalves
+
+Extrato do Contrato 027/2026/SEAD/FEAS Nº Cadastral 31204
+
+Processo: 81/001.504/2025 Partes: Estado do Mato Grosso do Sul, por meo da Secretaria de Estado de Assistência Social e dos Direitos Humanos- SEAD, com recursos do Fundo Estadual de Assistência Social/FEAS e a Empresa MAP COMÉRCIO E SERVIÇOS LTDA Objeto: Aquisição de Materiais permanentes - imobiliário, conforme especificações e quantitativos estabelecidos no Termo de Referência e na Proposta de Preços, anexos do Edital.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -411,55 +461,49 @@ III - Instituições de Ensino Superior no Estado de MS.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 15
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 15
 
 Rua Padre João Crippa, 3.115 - Bairro São Francisco – 3ª Andar – Campo Grande - MS, devendo dar entrada até o último dia assinalado no artigo 1º deste Edital, das 07h30min às 16h30 min.
 
-**Art. 7º.** Recebido o requerimento e a documentação exigida, será aberto um Processo para cada entidade, no qual todos os documentos referentes ao pleito serão anexados e, após, encaminhados à Comissão Eleitoral para análise e publicação do resultado;
+Art. 7º. Recebido o requerimento e a documentação exigida, será aberto um Processo para cada entidade, no qual todos os documentos referentes ao pleito serão anexados e, após, encaminhados à Comissão Eleitoral para análise e publicação do resultado;
 
-**§1º.** Não serão aceitas inscrições realizadas fora do prazo estabelecido.
+§1º. Não serão aceitas inscrições realizadas fora do prazo estabelecido.
 
-**§2º.** A inscrição realizada em desconformidade com o presente Edital, a ausência de documentos ou documentação ilegível acarretará a exclusão da Entidade do processo eleitoral.
+§2º. A inscrição realizada em desconformidade com o presente Edital, a ausência de documentos ou documentação ilegível acarretará a exclusão da Entidade do processo eleitoral.
 
-**Art. 8º.** A Comissão Eleitoral avaliará os requerimentos e publicará no Diário Oficial, a relação das Entidades da Sociedade Civil, habilitadas e inabilitadas a participarem do processo eleitoral, no dia 29 de setembro de 2026.
+Art. 8º. A Comissão Eleitoral avaliará os requerimentos e publicará no Diário Oficial, a relação das Entidades da Sociedade Civil, habilitadas e inabilitadas a participarem do processo eleitoral, no dia 29 de setembro de 2026.
 
-**Art. 9º.** Da inabilitação cabe recurso à Comissão Eleitoral, de 29 a 30 de setembro de 2026.
+Art. 9º. Da inabilitação cabe recurso à Comissão Eleitoral, de 29 a 30 de setembro de 2026.
 
-**Art. 10º.** A Comissão Eleitoral publicará a relação definitiva das Entidades Habilitadas, o resultado dos Recursos, se houver, no dia 06 de outubro de 2026. Parágrafo único. É definitiva a decisão da Comissão Eleitoral, após apreciação do Recurso.
+Art. 10º. A Comissão Eleitoral publicará a relação definitiva das Entidades Habilitadas, o resultado dos Recursos, se houver, no dia 06 de outubro de 2026. Parágrafo único. É definitiva a decisão da Comissão Eleitoral, após apreciação do Recurso.
 
-**Art. 11º.** A Assembleia de Eleição será realizada, de forma hibrida no dia 09 de outubro, às 08h30min, nas dependências da Coordenadoria de Apoio aos Órgãos Colegiados (CAORC), situada à Rua Padre João Crippa, 3.115 - Bairro São Francisco – 3ª Andar – Campo Grande – MS, ou através do link que será encaminhado, via e-mail, 30 minutos antes da reunião.
+Art. 11º. A Assembleia de Eleição será realizada, de forma hibrida no dia 09 de outubro, às 08h30min, nas dependências da Coordenadoria de Apoio aos Órgãos Colegiados (CAORC), situada à Rua Padre João Crippa, 3.115 - Bairro São Francisco – 3ª Andar – Campo Grande – MS, ou através do link que será encaminhado, via e-mail, 30 minutos antes da reunião.
 
-**Art. 12º.** Os trabalhos terão início às 8h30min, sendo que as entidades inscritas e habilitadas deverão comparecer com tolerância máxima de 15 minutos.
+Art. 12º. Os trabalhos terão início às 8h30min, sendo que as entidades inscritas e habilitadas deverão comparecer com tolerância máxima de 15 minutos.
 
-**Art. 13º.** O processo eleitoral seguirá o seguinte cronograma: Ord. Etapa 1. Prazo para inscrição 2. Publicação de resultado preliminar das Organizações habilitadas e inabilitadas 3. Prazo para interposição de recurso administrativo contra o resultado preliminar 4. Publicação da decisão dos recursos e da relação de Organizações habilitadas a participarem do pleito 5. Assembleia de Eleição
+Art. 13º. O processo eleitoral seguirá o seguinte cronograma:
 
-Prazo 01/09/2026 a 21/09/2026 29/09/2026 29/09 a 30/09/2026 06/10/2026 (se houver) 09/10/2026
+| Ord. | Etapa | Prazo |
+| --- | --- | --- |
+| 1. | Prazo para inscrição | 01/09/2026 a 21/09/2026 |
+| 2. | Publicação de resultado preliminar das Organizações habilitadas e inabilitadas | 29/09/2026 |
+| 3. | Prazo para interposição de recurso administrativo contra o resultado preliminar | 29/09 a 30/09/2026 |
+| 4. | Publicação da decisão dos recursos e da relação de Organizações habilitadas a participarem do pleito | 06/10/2026 (se houver) |
+| 5. | Assembleia de Eleição | 09/10/2026 |
 
-**Art. 14º.** Do resultado preliminar caberá recurso dirigido à Comissão Eleitoral, no prazo estabelecido no art. 9º, deste Edital. §1º. O recurso deverá ser encaminhado na forma do art. 6º do presente Edital. §2º. É definitiva a decisão da Comissão Eleitoral que apreciará o Recurso.
+Art. 14º. Do resultado preliminar caberá recurso dirigido à Comissão Eleitoral, no prazo estabelecido no art. 9º, deste Edital. §1º. O recurso deverá ser encaminhado na forma do art. 6º do presente Edital. §2º. É definitiva a decisão da Comissão Eleitoral que apreciará o Recurso.
 
-**Art. 15º.** A Eleição será realizada durante a Assembleia, na qual poderão votar os titulares indicados pela instituição, na sua ausência os suplentes.
+Art. 15º. A Eleição será realizada durante a Assembleia, na qual poderão votar os titulares indicados pela instituição, na sua ausência os suplentes.
 
-**Art. 16º.** A votação será direta, nominal e aberta, e ocorrerá em ordem alfabética das instituições habilitadas para a eleição.
+Art. 16º. A votação será direta, nominal e aberta, e ocorrerá em ordem alfabética das instituições habilitadas para a eleição. §1º. A apuração dos votos será contabilizada pela presidente da comissão eleitoral do CETRAP/MS. §2º. Serão consideradas eleitas as Organizações da Sociedade Civil que obtiverem os maiores números de votos, em ordem decrescente. §3º. Em caso de empate para a ocupação da terceira vaga, será realizada nova votação pela Assembleia de Eleição, podendo ser votadas somente as Organizações da Sociedade Civil empatadas nesta condição. §4º. Os representantes das nove Organizações da Sociedade Civil aptas na última eleição, irão votar no dia da eleição. §5º. Persistindo o empate serão realizadas na sequência quantas votações forem necessárias, até o desempate. §6º. Se o número de Organizações da Sociedade Civil inscritas for igual ou inferior ao número de vagas disponíveis, a eleição será realizada por aclamação. Entendendo-se por aclamação a manifestação unânime da assembleia, por meio de aplausos, sem realização de escrutínio ou votação individual.
 
-**§1º.** A apuração dos votos será contabilizada pela presidente da comissão eleitoral do CETRAP/MS.
+Art. 17º. O extrato da ata de Assembleia de Eleição com a relação das Organizações da Sociedade Civil será publicado no Diário Oficial de Mato Grosso do Sul. §1º. Do resultado da eleição não caberá recurso.
 
-**§2º.** Serão consideradas eleitas as Organizações da Sociedade Civil que obtiverem os maiores números de votos, em ordem decrescente.
+Art. 18º. A Comissão Eleitoral informará, por meio de ofício, a data da posse dos eleitos.
 
-**§3º.** Em caso de empate para a ocupação da terceira vaga, será realizada nova votação pela Assembleia de Eleição, podendo ser votadas somente as Organizações da Sociedade Civil empatadas nesta condição. §4º. Os representantes das nove Organizações da Sociedade Civil aptas na última eleição, irão votar no dia da eleição.
+Art. 19º. Comitê de Enfrentamento ao Tráfico de Pessoas de Mato Grosso do Sul (CETRAP/MS) não custeará nem reembolsará quaisquer despesas das Organizações da Sociedade Civil, das Instituições de Ensino Superior ou das Entidades Representativas de classe para participarem do processo eleitoral.
 
-**§5º.** Persistindo o empate serão realizadas na sequência quantas votações forem necessárias, até o desempate.
-
-**§6º.** Se o número de Organizações da Sociedade Civil inscritas for igual ou inferior ao número de vagas disponíveis, a eleição será realizada por aclamação. Entendendo-se por aclamação a manifestação unânime da assembleia, por meio de aplausos, sem realização de escrutínio ou votação individual.
-
-**Art. 17º.** O extrato da ata de Assembleia de Eleição com a relação das Organizações da Sociedade Civil será publicado no Diário Oficial de Mato Grosso do Sul. §1º. Do resultado da eleição não caberá recurso.
-
-**Art. 18º.** A Comissão Eleitoral informará, por meio de ofício, a data da posse dos eleitos.
-
-**Art. 19º.** Comitê de Enfrentamento ao Tráfico de Pessoas de Mato Grosso do Sul (CETRAP/MS) não custeará nem reembolsará quaisquer despesas das Organizações da Sociedade Civil, das Instituições de Ensino Superior ou das Entidades Representativas de classe para participarem do processo eleitoral. A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
 Diário Oficial Eletrônico n. 12.267
 
@@ -591,41 +635,65 @@ Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul Ex
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 Objeto e Valor:
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 26
 
-Dotação Orçamentária:
+| Aquisição de materiais de consumo laboratoriais destinados à coleta, acondicionamento, identificação, preservação, transporte e análise físico-química e microbiológica de amostras de água, bem como ao gerenciamento dos resíduos gerados nas atividades do laboratório móvel da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul AGEMS. |  |  |
+| --- | --- | --- |
+| QUALITY CIENTIFICA LTDA - C N P J : 12.666.139/0001-58 | 1200 unidades - Frasco coletor - Uso: para leitura em fluorescência, testes de ausência/ presença de coliformes em amostras água; Requisito: com tiossulfato de sódio para neutralizar pelo menos 15 mg/L de cloro em 100ml de amostra, com linha de marcação de 100 mL e faixa retrátil inviolável; Capacidade mínima: 120 ml. | Valor total: R$ 9.360,00 |
+| U L T R A L A B O R COMÉRCIO DE MATERIAIS PARA LABORATÓRIO - C N P J : 47.047.225/0001-67 | 1200 unidades - Frasco coletor - Uso: coleta, armazenamento e transporte de amostras líquidas; Material: polietileno de alta densidade; Capacidade mínima: 500 ml. | Valor total: R$ 9.480,00 |
+|  | 40 frascos (500 ml) - Água - Tipo: ultrapura; Caracteristíca: livre de nucleases, de dnase, e rnase; Utilização: em biologia molecular e PCR; | Valor total: R$ 7.160,00 |
+| MEDLAB PRODUTOS PARA LABORATÓRIO LTDA - CNPJ: 03.201.601/0001-50 | 24 embalagens com 1250 unidades - Papel - Tipo: toalha; Medida: 23 x 27 cm (L x C); Material: 100% celulose virgem, não reciclado; Apresentação: 3 dobras, interfolhado; | Valor total: R$ 1.543,20 |
+|  | 01 unidade - Lâmpada - Tipo: UV Portátil; Potência: 4 watts; Aplicação: inspeção por fluorescência e atividades laboratoriais. | Valor total: R$ 239,39 |
+|  | 10 unidades - Etiqueta - Tipo: impermeável ; Material: BOPP; Medida Mínima: 80x50 mm; Requisito: no mínimo 566 etiquetas por rolo. | Valor total: R$ 669,20 |
+|  | 20 frascos (1 l) - Álcool – tipo: isopropílico; porcentagem: 99%; Apresentação: líquido límpido, incolor, odor característico; Requisito: P.A | Valor total: R$ 1.327,20 |
+|  | 02 embalagens com 100 unidades - Saco - Uso: para descarte de resíduos hospitalares infectantes; Material: polietileno de baixa densidade (PEBD) e pigmento; Capacidade: 30 litros; Requisito: com identificação e simbologia de resíduo infectante 6.2; conforme norma ABNT e ANVISA, acondicionamento de resíduos líquidos hospitalares; | Valor total: R$ 295,74 |
+| MRA COMÉRCIO E SOLUÇÕES INTEGRADAS LTDA - C N P J : 49.784.863/0001-96 | 04 unidades - Caixa - Tipo: térmica; Requisito: termômetro; Uso: transporte de material biológico; Capacidade em litro: 26 | Valor total: R$ 2.726,56 |
+| As despesas decorrentes da contratação correrão à conta da funcional programática 10.51201.04.122.0034.6083.0001, natureza da despesa n. 339030, item da despesa n. 35 e 16, fonte n. 0179981521. |  |  |
+| O prazo de vigência da contratação é de um ano, contados a partir da data de assinatura da nota de empenho, na forma do artigo 105 da Lei n° 14.133, de 2021. |  |  |
+| Artigo 75, inciso II, da Lei 14.133, de 1° de abril de 2021 |  |  |
+| José Erick Maldonado Coene |  |  |
+| 27/08/2026 |  |  |
 
-Do Prazo: Amparo Legal: Ordenador de Despesas: Data da Assinatura:
+Objeto e Valor:
 
-1 de setembro de 2026
-
-Página 26
-
-Aquisição de materiais de consumo laboratoriais destinados à coleta, acondicionamento, identificação, preservação, transporte e análise físico-química e microbiológica de amostras de água, bem como ao gerenciamento dos resíduos gerados nas atividades do laboratório móvel da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul AGEMS. 1200 unidades - Frasco coletor - Uso: para leitura em fluorescência, testes de ausência/ QUALITY CIENTIFICA presença de coliformes em amostras água; Requisito: com tiossulfato de sódio para Valor total: LTDA C N P J : neutralizar pelo menos 15 mg/L de cloro em R$ 9.360,00 12.666.139/0001-58 100ml de amostra, com linha de marcação de 100 mL e faixa retrátil inviolável; Capacidade mínima: 120 ml. 1200 unidades - Frasco coletor - Uso: coleta, U L T R A L A B O R armazenamento e transporte de amostras Valor total: COMÉRCIO DE líquidas; Material: polietileno de alta R$ 9.480,00 MATERIAIS PARA densidade; Capacidade mínima: 500 ml. 40 frascos (500 ml) - Água - Tipo: ultrapura; LABORATÓRIO C N P J : Caracteristíca: livre de nucleases, de dnase, Valor total: 47.047.225/0001-67 e rnase; Utilização: em biologia molecular e R$ 7.160,00 PCR; 24 embalagens com 1250 unidades - Papel - Tipo: toalha; Medida: 23 x 27 cm (L x C); Valor total: Material: 100% celulose virgem, não reciclado; R$ 1.543,20 Apresentação: 3 dobras, interfolhado; 01 unidade - Lâmpada - Tipo: UV Portátil; Valor total: Potência: 4 watts; Aplicação: inspeção por R$ 239,39 fluorescência e atividades laboratoriais. 10 unidades - Etiqueta - Tipo: impermeável ; Valor total: Material: BOPP; Medida Mínima: 80x50 mm; R$ 669,20 MEDLAB PRODUTOS Requisito: no mínimo 566 etiquetas por rolo. PARA LABORATÓRIO 20 frascos (1 l) - Álcool – tipo: isopropílico; LTDA CNPJ: porcentagem: 99%; Apresentação: líquido Valor total: 03.201.601/0001-50 límpido, incolor, odor característico; Requisito: R$ 1.327,20 P.A 02 embalagens com 100 unidades - Saco Uso: para descarte de resíduos hospitalares infectantes; Material: polietileno de baixa densidade (PEBD) e pigmento; Capacidade: Valor total: 30 litros; Requisito: com identificação e R$ 295,74 simbologia de resíduo infectante 6.2; conforme norma ABNT e ANVISA, acondicionamento de resíduos líquidos hospitalares; MRA COMÉRCIO E SOLUÇÕES 04 unidades - Caixa - Tipo: térmica; Requisito: Valor total: INTEGRADAS LTDA - termômetro; Uso: transporte de material R$ 2.726,56 C N P J : biológico; Capacidade em litro: 26 49.784.863/0001-96 As despesas decorrentes da contratação correrão à conta da funcional programática 10.51201.04.122.0034.6083.0001, natureza da despesa n. 339030, item da despesa n. 35 e 16, fonte n. 0179981521. O prazo de vigência da contratação é de um ano, contados a partir da data de assinatura da nota de empenho, na forma do artigo 105 da Lei n° 14.133, de 2021. Artigo 75, inciso II, da Lei 14.133, de 1° de abril de 2021 José Erick Maldonado Coene 27/08/2026
+Dotação Orçamentária: Do Prazo: Amparo Legal: Ordenador de Despesas: Data da Assinatura:
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 27
 
-1 de setembro de 2026
+Extrato do Instrumento Contratual 020/2026/AGEMS Nº Cadastral 31297
 
-Página 27
+| 51/007.144/2025 |  |  |
+| --- | --- | --- |
+| Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul- AGEMS e MEDLAB PRODUTOS PARA LABORATÓRIO LTDA.; MRA COMÉRCIO E SOLUÇÕES INTEGRADAS LTDA. |  |  |
+| Aquisição de Equipamentos de Proteção Individual (EPIs), Kits de Atendimento Pré- Hospitalar (APH) e materiais de consumo destinados à proteção da saúde e da segurança dos servidores que atuam nas atividades de fiscalização, regulação, inspeção e análises de campo, para atender às demandas da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul AGEMS |  |  |
+| MEDLAB PRODUTOS PARA LABORATÓRIO LTDA - CNPJ: 03.201.601/0001-50 | 17 unidades - Kit primeiros socorros - Tipo: Kit para atendimento pré-hospitalar tático (APH Tático); Requisito: conter, no mínimo, 01 (um) torniquete tático; 01 (um) marcador permanente; 01 (uma) caixa de luvas de procedimento nitrílicas; 01 (uma) bandagem tática compressiva; 01 (um) selo torácico valvulado; 01 (uma) gaze hemostática; 01 (uma) tesoura de ponta romba; 01 (um) porta- torniquete; 01 (um) bolso porta-APH compatível com colete tático modular; 01 (uma) cânula nasofaríngea; e 01 (uma) manta térmica. | Valor total R$ 14.450,00 |
+|  | 30 caixas com 50 unidades - Luva - Tipo: descartável; Uso: único; Material: látex de borracha 100% natural; Tamanho: M; Cor: natural; Características adicionais: Ambidestra, Sem Pó, Não Estéril e Punho com acabamento enrolado para facilitar a colocação e remoção. | Valor total R$ 1.017,00 |
+|  | 30 caixas com 100 unides - Máscara - Tipo: descartável; Dados complementares: com elástico para fixação nas orelhas e clipe nasal; Material: tecido não tecido (TNT) com no mínimo camadas triplas; Embalagem: no mínimo 50 unidades. | Valor total R$ 270,00 |
+|  | 11 unidades - Capacete - Tipo: de segurança; Material: polietileno de alta densidade (pead); Cor: Branca; Dados complementares: com regulagem de tamanho; Uso: para serviços de engenharia. | Valor total R$ 445,72 |
+|  | 04 unidades -Colete - Material: poliéster ou PVC; Tipo: identificação; Dados complementares: com velcros para regulagem; | Valor total R$ 158,80 |
 
-Extrato do Instrumento Contratual 020/2026/AGEMS Nº Cadastral 31297 Processo: 51/007.144/2025 Partes: Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do SulAGEMS e MEDLAB PRODUTOS PARA LABORATÓRIO LTDA.; MRA COMÉRCIO E SOLUÇÕES INTEGRADAS LTDA. Objeto e Valor: Aquisição de Equipamentos de Proteção Individual (EPIs), Kits de Atendimento PréHospitalar (APH) e materiais de consumo destinados à proteção da saúde e da segurança dos servidores que atuam nas atividades de fiscalização, regulação, inspeção e análises de campo, para atender às demandas da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul AGEMS 17 unidades - Kit primeiros socorros - Tipo: Kit para atendimento pré-hospitalar tático (APH Tático); Requisito: conter, no mínimo, 01 (um) torniquete tático; 01 (um) marcador permanente; 01 (uma) caixa de luvas de procedimento nitrílicas; 01 Valor total (uma) bandagem tática R$ 14.450,00 compressiva; 01 (um) selo torácico valvulado; 01 (uma) gaze hemostática; 01 (uma) tesoura de ponta romba; 01 (um) portatorniquete; 01 (um) bolso porta-APH compatível com colete tático modular; 01 (uma) cânula nasofaríngea; e 01 (uma) manta térmica. 30 caixas com 50 unidades - Luva - Tipo: descartável; MEDLAB PRODUTOS PARA Uso: único; Material: látex LABORATÓRIO LTDA de borracha 100% natural; CNPJ: 03.201.601/0001-50 Tamanho: M; Cor: natural; Valor total Características adicionais: R$ 1.017,00 Ambidestra, Sem Pó, Não Estéril e Punho com acabamento enrolado para facilitar a colocação e remoção. 30 caixas com 100 unides Máscara Tipo: descartável; Dados complementares: com elástico para fixação nas Valor total orelhas e clipe nasal; R$ 270,00 Material: tecido não tecido (TNT) com no mínimo camadas triplas; Embalagem: no mínimo 50 unidades. 11 unidades - Capacete Tipo: de segurança; Material: polietileno de alta densidade (pead); Cor: Valor total Branca; Dados R$ 445,72 complementares: com regulagem de tamanho; Uso: para serviços de engenharia. 04 unidades -Colete Material: poliéster ou PVC; Valor total Tipo: identificação; Dados R$ 158,80 complementares: com velcros para regulagem;
+Processo: Partes: Objeto e Valor:
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 28
 
-Dotação Orçamentária:
+|  | Modelo: refletivo; Tamanho: P, M, G e XG; Formato: Em " X " ou " XH"; |  |
+| --- | --- | --- |
+|  | 24 unidades - Perneira - Material: sintético; Cor: Preta ou marrom; Especificação: Bidin 4 mm (mínimo), forrada internamente, em peça única, contendo 03 talas de aço na parte frontal, 3 furos nas laterais e velcro para a fixação da perneira; Certificação: Deve possuir Certificado de Aprovação (C.A); Tipo: Perneira de Segurança; | Valor total R$ 1.656,00 |
+|  | 06 unidades - Equipamentos de Proteção Individual (EPI) - Tipo: Óculos de proteção; Certificação: Deve possuir Certificado de Aprovação (C.A); Uso: segurança; Material da armação: Confeccionado em peça única de policarbonato; Material da lente: policarbonato incolor; Dados complementares: Proteção lateral com sistema de ventilação indireta; Tratamento : Antirrisco e Antiembaçante; Hastes: Espátula Maleável; Cor de Lentes: Incolor; | Valor total R$ 181.56 |
+|  | 04 pares - Calçado - Modelo: bota; Cor: Branca; Material: PVC impermeável; Cano: longo, com no mínimo 32cm de comprimento; Solado: antiderrapante; Requisito: resistente a abrasão, sangue, ácidos graxos; Forro Interno: poliéster; | Valor total R$ 316.20 |
+| MRA COMÉRCIO E SOLUÇÕES INTEGRADAS LTDA - CNPJ: 49.784.863/0001- 96 | 126 unidades - Protetor - Uso: solar; Fator: mínimo de 50 FPS; Tipo: protetor solar facial stick; Embalagem: mínimo 16g; | Valor total R$ 1.260,00 |
+|  | 126 unidades - Protetor - Uso: solar; Fator: mínimo de 50 FPS; Tipo: protetor solar toque seco; Embalagem: mínimo 200ml; | Valor total R$ 9.123,66 |
+| As despesas decorrentes da contratação correrão à conta da funcional programática 10.51201.04.122.0034.6083.0001, natureza da despesa n. 339030, item da despesa n. 28, fonte n. 0179981521. |  |  |
+| O prazo de vigência da contratação é de um ano contados da assinatura da nota de empenho, na forma do artigo 105 da Lei n° 14.133, de 2021. |  |  |
+| Artigo 75, inciso II, da Lei nº 14.133/2021 |  |  |
+| José Erick Maldonado Coene |  |  |
+| 27/08/2026 |  |  |
 
-Do Prazo: Amparo Legal: Ordenador de Despesas: Data da Assinatura:
-
-1 de setembro de 2026
-
-Página 28
-
-Modelo: refletivo; Tamanho: P, M, G e XG; Formato: Em " X " ou " XH"; 24 unidades - Perneira Material: sintético; Cor: Preta ou marrom; Especificação: Bidin 4 mm (mínimo), forrada internamente, em peça única, contendo 03 talas de Valor total aço na parte frontal, 3 R$ 1.656,00 furos nas laterais e velcro para a fixação da perneira; Certificação: Deve possuir Certificado de Aprovação (C.A); Tipo: Perneira de Segurança; 06 unidades Equipamentos de Proteção Individual (EPI) - Tipo: Óculos de proteção; Certificação: Deve possuir Certificado de Aprovação (C.A); Uso: segurança; Material da armação: Confeccionado em peça Valor total única de policarbonato; R$ 181.56 Material da lente: policarbonato incolor; Dados complementares: Proteção lateral com sistema de ventilação indireta; Tratamento : Antirrisco e Antiembaçante; Hastes: Espátula Maleável; Cor de Lentes: Incolor; 04 pares - Calçado Modelo: bota; Cor: Branca; Material: PVC impermeável; Cano: longo, com no mínimo 32cm de Valor total comprimento; Solado: R$ 316.20 antiderrapante; Requisito: resistente a abrasão, sangue, ácidos graxos; Forro Interno: poliéster; 126 unidades - Protetor Uso: solar; Fator: mínimo MRA COMÉRCIO E de 50 FPS; Tipo: protetor Valor total R$ 1.260,00 SOLUÇÕES INTEGRADAS solar facial stick; LTDA Embalagem: mínimo 16g; - CNPJ: 49.784.863/0001126 unidades - Protetor - Valor total 96 Uso: solar; Fator: mínimo R$ 9.123,66 de 50 FPS; Tipo: protetor solar toque seco; Embalagem: mínimo 200ml; As despesas decorrentes da contratação correrão à conta da funcional programática 10.51201.04.122.0034.6083.0001, natureza da despesa n. 339030, item da despesa n. 28, fonte n. 0179981521. O prazo de vigência da contratação é de um ano contados da assinatura da nota de empenho, na forma do artigo 105 da Lei n° 14.133, de 2021. Artigo 75, inciso II, da Lei nº 14.133/2021 José Erick Maldonado Coene 27/08/2026
+Dotação Orçamentária: Do Prazo: Amparo Legal: Ordenador de Despesas: Data da Assinatura:
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -661,1273 +729,356 @@ Fundação de Cultura de Mato Grosso do Sul Extrato do Contrato 801/2026/FCMS N�
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 Amparo Legal: Ordenador de Despesas: Data da Assinatura: Assinam:
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 31
 
-1 de setembro de 2026
+Amparo Legal: O presente Contrato será regido pela Lei Federal nº 14.133, de 1º de abril de 2021, pelo Decreto nº 15.938, de 26 de maio de 2022, pelo Decreto nº 16.119, de 6 de março de 2023 e pelo Decreto n° 16.189, de 17 de maio de 2023. Ordenador de Despesas: Eduardo Mendes Pinto Data da Assinatura: 28/08/2026 Assinam: Eduardo Mendes Pinto e Carlos Eduardo da Silva
 
-Página 31
+Extrato do Contrato 802/2026/FCMS Nº Cadastral 31548
 
-O presente Contrato será regido pela Lei Federal nº 14.133, de 1º de abril de 2021, pelo Decreto nº 15.938, de 26 de maio de 2022, pelo Decreto nº 16.119, de 6 de março de 2023 e pelo Decreto n° 16.189, de 17 de maio de 2023. Eduardo Mendes Pinto 28/08/2026 Eduardo Mendes Pinto e Carlos Eduardo da Silva
+Processo: 85/006.625/2026 Partes: Fundação de Cultura de Mato Grosso do Sul- FCMS e FE PRODUCÕES LTDA Objeto: O objeto do presente contrato é a apresentação artística do grupo “Bom Balanço”, contratado através de seu empresário exclusivo FE Produções LTDA, a ser realizada no evento “Festa de Santa Rosa de Lima”, na Chácara Santa Cruz, em Bela Vista/ MS, no dia 30 de agosto de 2026, a partir das 10 horas, com 01 hora e 20 minutos de duração, sob a supervisão e realização da Fundação de Cultura de Mato Grosso do Sul, com preços praticados de acordo com o mercado artístico, conforme artigo 74, inciso II, §2º, da Lei nº 14.133/21, obedecendo aos preceitos no artigo 72 da mesma Lei que rege as Licitações Públicas, a presente contratação atende o Ofício nº 313/2026/GB Prefeito. Dotação Orçamentária: As despesas decorrentes do fornecimento correrão à conta do Programa de Trabalho n° 13.392.2223.6226.0001, Natureza da Despesa n° 339039, Item da Despesa n° 33903905, Fonte n° 0150000001. Valor: O valor total da contratação é de R$ 9.000,00 (Nove mil reais) e será fixo e irreajustável no prazo de um ano contado da data da proposta juntada ao processo. Do Prazo: O contrato vigerá da data de sua assinatura até 30 dias após execução do objeto. Amparo Legal: O presente Contrato será regido pela Lei Federal nº 14.133, de 1º de abril de 2021, pelo Decreto nº 15.938, de 26 de maio de 2022, pelo Decreto nº 16.119, de 6 de março de 2023 e pelo Decreto n° 16.189, de 17 de maio de 2023. Ordenador de Despesas: Eduardo Mendes Pinto Data da Assinatura: 28/08/2026 Assinam: Eduardo Mendes Pinto e André Cristaldo
 
-Extrato do Contrato 802/2026/FCMS Nº Cadastral 31548 Processo: 85/006.625/2026 Partes: Fundação de Cultura de Mato Grosso do SulFCMS e FE PRODUCÕES LTDA Objeto: O objeto do presente contrato é a apresentação artística do grupo “Bom Balanço”, contratado através de seu empresário exclusivo FE Produções LTDA, a ser realizada no evento “Festa de Santa Rosa de Lima”, na Chácara Santa Cruz, em Bela Vista/ MS, no dia 30 de agosto de 2026, a partir das 10 horas, com 01 hora e 20 minutos de duração, sob a supervisão e realização da Fundação de Cultura de Mato Grosso do Sul, com preços praticados de acordo com o mercado artístico, conforme artigo 74, inciso II, §2º, da Lei nº 14.133/21, obedecendo aos preceitos no artigo 72 da mesma Lei que rege as Licitações Públicas, a presente contratação atende o Ofício nº 313/2026/GB Prefeito. Dotação Orçamentária: As despesas decorrentes do fornecimento correrão à conta do Programa de Trabalho n° 13.392.2223.6226.0001, Natureza da Despesa n° 339039, Item da Despesa n° 33903905, Fonte n° 0150000001. Valor: O valor total da contratação é de R$ 9.000,00 (Nove mil reais) e será fixo e irreajustável no prazo de um ano contado da data da proposta juntada ao processo. Do Prazo: O contrato vigerá da data de sua assinatura até 30 dias após execução do objeto. Amparo Legal: O presente Contrato será regido pela Lei Federal nº 14.133, de 1º de abril de 2021, pelo Decreto nº 15.938, de 26 de maio de 2022, pelo Decreto nº 16.119, de 6 de março de 2023 e pelo Decreto n° 16.189, de 17 de maio de 2023. Ordenador de Despesas: Eduardo Mendes Pinto Data da Assinatura: 28/08/2026 Assinam: Eduardo Mendes Pinto e André Cristaldo EDITAL DE CHAMAMENTO PÚBLICO Nº 23/2026 - AGENDA PÚBLICA PARA A UTILIZAÇÃO DO ESTÚDIO AUDIOVISUAL DO MIS – PROJETO ROTA CINE MS RESULTADO FINAL NOME
+EDITAL DE CHAMAMENTO PÚBLICO Nº 23/2026 - AGENDA PÚBLICA PARA A UTILIZAÇÃO DO
 
-NOME ARTISTICO
+ESTÚDIO AUDIOVISUAL DO MIS – PROJETO ROTA CINE MS
 
-TITULO DO PROJETO
+RESULTADO FINAL
 
-STATUS
-
-Ricardo Guedes Kumm
-
-Ricardo Guedes Kumm
-
-Movimento dissidentes
-
-Aprovado
-
-Mauricio Tetsuo Arakaki
-
-Cantor Mauricio Arakaki
-
-Videoclipe oficial Mauricio Arakaki
-
-Associação dos Produtores de Soja de Mato Grosso do Sul
-
-Aprosoja/MS
-
-Conexão Agro
-
-Temily Elias Comar
-
-Temily Elias Comar
-
-Podcast Trama Criativa
-
-Aprovado
-
-Aprovado
-
-Aprovado
-
-Aprovado Zenon Balduino de Figueiredo Filho
-
-Zenon Balduino
-
-Eita Pêga Podcast
+| NOME | NOME ARTISTICO | TITULO DO PROJETO | STATUS |
+| --- | --- | --- | --- |
+| Ricardo Guedes Kumm | Ricardo Guedes Kumm | Movimento dissidentes | Aprovado |
+| Mauricio Tetsuo Arakaki | Cantor Mauricio Arakaki | Videoclipe oficial - Mauricio Arakaki | Aprovado |
+| Associação dos Produtores de Soja de Mato Grosso do Sul | Aprosoja/MS | Conexão Agro | Aprovado |
+| Temily Elias Comar | Temily Elias Comar | Podcast Trama Criativa | Aprovado |
+| Zenon Balduino de Figueiredo Filho | Zenon Balduino | Eita Pêga Podcast | Aprovado |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 32
 
-1 de setembro de 2026
-
-Emy Mateus santos
-
-Afro Queer
-
-Podcast - Babado da onça
-
-União Brasileira de Escritores de Mato Grosso do Sul
-
-UBE - MS
-
-Conversas Literárias
-
-Instage eventos e artistas ltda
-
-INSTAGE
-
-Arquivo Backstage
-
-Emanuella Moreira dos Santos Komiyama
-
-Manu Komiyama
-
-K7 Tape
-
-Página 32 Aprovado
-
-Aprovado
-
-Aprovado
-
-Aprovado
+| Emy Mateus santos | Afro Queer | Podcast - Babado da onça | Aprovado |
+| --- | --- | --- | --- |
+| União Brasileira de Escritores de Mato Grosso do Sul | UBE - MS | Conversas Literárias | Aprovado |
+| Instage eventos e artistas ltda | INSTAGE | Arquivo Backstage | Aprovado |
+| Emanuella Moreira dos Santos Komiyama | Manu Komiyama | K7 Tape | Aprovado |
 
 EDUARDO MENDES PINTO Diretor-Presidente da Fundação de Cultura de MS
 
-Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia do Estado de Mato Grosso do Sul Chamada Fundect/CNPq/CAPES n. 14/2026 Programa de Apoio à Fixação de Doutores no Brasil (PROFIX-CB) A Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia do Estado de Mato Grosso do Sul (Fundect) torna pública a lista final de propostas enquadradas e não enquadradas da Chamada Fundect/ CNPq/CAPES n. 14/2026 - Programa de Apoio à Fixação de Doutores no Brasil (PROFIX-CB). Quadro 01 – Resultado dos pedidos de reconsideração quanto ao não enquadramento:
-
-Proponente
-
-Protocolo Sigfundect
-
-Motivo do Não Enquadramento Desacordo com Item(s)
-
-Recurso
-
-Almir de Sousa Martins
-
-000.271.FUNDECT.06082026
-
-7.6f
-
-Indeferido
-
-Ana Paula Ferreira Leal
-
-000.258.FUNDECT.05082026
-
-7.5b
-
-Indeferido
-
-André Almagro
-
-000.227.FUNDECT.05082026
-
-7.6b
-
-Indeferido
-
-Daniela Granja Arakaki
-
-000.267.FUNDECT.06082026
-
-7.6a e 7.6d
-
-Indeferido
-
-Danieli Fernanda Buccini
-
-000.289.FUNDECT.06082026
-
-7.5b
-
-Indeferido
-
-Ernesto Manuel Martell Huguet
-
-000.279.FUNDECT.06082026
-
-7.6d
-
-Deferido
-
-Igor Gabriel Silva Oliveira
-
-000.105.FUNDECT.28072026
-
-7.6e
-
-Indeferido
-
-Ismail Shahid
-
-000.123.FUNDECT.30072026
-
-7.6a
-
-Indeferido
-
-Jeferson Vidart Ramos
-
-000.046.FUNDECT.16072026
-
-7.5b
-
-Indeferido
-
-Laura Raquel Rios Ribeiro
-
-000.102.FUNDECT.28072026
-
-7.5b
-
-Indeferido
-
-Lívia M. P. Rosalem
-
-000.039.FUNDECT.15072026
-
-7.5b
-
-Indeferido
-
-Priscila Leocadia Rosa Dourado
-
-000.240.FUNDECT.05082026
-
-7.5b e 7.6b
-
-Indeferido
-
-Priscila Santana Pereira
-
-000.092.FUNDECT.27072026
-
-7.5b, 7.5c e 7.6f
-
-Indeferido
-
-Priscila Silva Figueiredo
-
-000.173.FUNDECT.03082026
-
-7.5b e 7.6d
-
-Indeferido
-
-Rodrigo de Mello
-
-000.145.FUNDECT.01082026
-
-7.5c, 7.6a, 7.6e e 7.6f
-
-Indeferido
-
-Romuald Teguia Doumbi
-
-000.127.FUNDECT.30072026
-
-7.5b e 7.6a
-
-Deferido Parcialmente
-
-Valdeir Junio Vaz Moreira
-
-000.139.FUNDECT.31072026
-
-7.5a e 7.6f
-
-Indeferido
-
-Vanessa Aparecida de Moraes Weber
-
-000.291.FUNDECT.06082026
-
-6.5b
-
-Indeferido
+Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia
+
+do Estado de Mato Grosso do Sul
+
+Chamada Fundect/CNPq/CAPES n. 14/2026 Programa de Apoio à Fixação de Doutores no Brasil (PROFIX-CB) A Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia do Estado de Mato Grosso do Sul (Fundect) torna pública a lista final de propostas enquadradas e não enquadradas da Chamada Fundect/ CNPq/CAPES n. 14/2026 - Programa de Apoio à Fixação de Doutores no Brasil (PROFIX-CB).
+
+Quadro 01 – Resultado dos pedidos de reconsideração quanto ao não enquadramento:
+
+| Proponente | Protocolo Sigfundect | Motivo do Não Enquadramento - Desacordo com Item(s) | Recurso |
+| --- | --- | --- | --- |
+| Almir de Sousa Martins | 000.271.FUNDECT.06082026 | 7.6f | Indeferido |
+| Ana Paula Ferreira Leal | 000.258.FUNDECT.05082026 | 7.5b | Indeferido |
+| André Almagro | 000.227.FUNDECT.05082026 | 7.6b | Indeferido |
+| Daniela Granja Arakaki | 000.267.FUNDECT.06082026 | 7.6a e 7.6d | Indeferido |
+| Danieli Fernanda Buccini | 000.289.FUNDECT.06082026 | 7.5b | Indeferido |
+| Ernesto Manuel Martell Huguet | 000.279.FUNDECT.06082026 | 7.6d | Deferido |
+| Igor Gabriel Silva Oliveira | 000.105.FUNDECT.28072026 | 7.6e | Indeferido |
+| Ismail Shahid | 000.123.FUNDECT.30072026 | 7.6a | Indeferido |
+| Jeferson Vidart Ramos | 000.046.FUNDECT.16072026 | 7.5b | Indeferido |
+| Laura Raquel Rios Ribeiro | 000.102.FUNDECT.28072026 | 7.5b | Indeferido |
+| Lívia M. P. Rosalem | 000.039.FUNDECT.15072026 | 7.5b | Indeferido |
+| Priscila Leocadia Rosa Dourado | 000.240.FUNDECT.05082026 | 7.5b e 7.6b | Indeferido |
+| Priscila Santana Pereira | 000.092.FUNDECT.27072026 | 7.5b, 7.5c e 7.6f | Indeferido |
+| Priscila Silva Figueiredo | 000.173.FUNDECT.03082026 | 7.5b e 7.6d | Indeferido |
+| Rodrigo de Mello | 000.145.FUNDECT.01082026 | 7.5c, 7.6a, 7.6e e 7.6f | Indeferido |
+| Romuald Teguia Doumbi | 000.127.FUNDECT.30072026 | 7.5b e 7.6a | Deferido Parcialmente |
+| Valdeir Junio Vaz Moreira | 000.139.FUNDECT.31072026 | 7.5a e 7.6f | Indeferido |
+| Vanessa Aparecida de Moraes Weber | 000.291.FUNDECT.06082026 | 6.5b | Indeferido |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 33
-
-Quadro 02 – Propostas não enquadradas: Proponente
-
-Protocolo Sigfundect
-
-Motivo do Não Enquadramento Desacordo com Item(s)
-
-Almir de Sousa Martins
-
-000.271.FUNDECT.06082026
-
-7.6f
-
-Alvaro Francisco Lopes de Sousa
-
-000.270.FUNDECT.06082026
-
-7.5b
-
-Ana Paula Ferreira Leal
-
-000.258.FUNDECT.05082026
-
-7.5b
-
-André Almagro
-
-000.227.FUNDECT.05082026
-
-7.6b
-
-Daniel Mungo Brasil
-
-000.303.FUNDECT.06082026
-
-7.6a
-
-Daniela Granja Arakaki
-
-000.267.FUNDECT.06082026
-
-7.6a e 7.6d
-
-Danieli Fernanda Buccini
-
-000.289.FUNDECT.06082026
-
-7.5b
-
-Edson Cabral da Silva
-
-000.156.FUNDECT.03082026
-
-7.6a
-
-Félix Matias
-
-000.268.FUNDECT.06082026
-
-7.6b, 7.6c, 7.6d e 7.5b
-
-Igor Gabriel Silva Oliveira
-
-000.105.FUNDECT.28072026
-
-7.6e
-
-Ismail Shahid
-
-000.123.FUNDECT.30072026
-
-7.6a
-
-Jeferson Vidart Ramos
-
-000.046.FUNDECT.16072026
-
-7.5b
-
-Laura Raquel Rios Ribeiro
-
-000.102.FUNDECT.28072026
-
-7.5b
-
-Lívia M. P. Rosalem
-
-000.039.FUNDECT.15072026
-
-7.5b
-
-Lucas de Alcântara Sica de Toledo
-
-000.185.FUNDECT.04082026
-
-7.5b
-
-Luis Alberto Schwind Pedroso Stussi da Silva Pereira
-
-000.223.FUNDECT.05082026
-
-7.5b
-
-Márcia Regina Pereira Cabral
-
-000.199.FUNDECT.04082026
-
-7.6e
-
-Nilmar Silva Camilo
-
-000.103.FUNDECT.28072026
-
-7.6a
-
-Priscila Leocadia Rosa Dourado
-
-000.240.FUNDECT.05082026
-
-7.5b e 7.6b
-
-Priscila Santana Pereira
-
-000.092.FUNDECT.27072026
-
-7.5b, 7.5c e 7.6f
-
-Priscila Silva Figueiredo
-
-000.173.FUNDECT.03082026
-
-7.5b e 7.6d
-
-Rodrigo de Mello
-
-000.145.FUNDECT.01082026
-
-7.5c, 7.6a, 7.6e e 7.6f
-
-Romuald Teguia Doumbi
-
-000.127.FUNDECT.30072026
-
-7.5b e 7.6a
-
-Rosa Helena da Silva
-
-000.311.FUNDECT.06082026
-
-7.5b e 7.6e
-
-Valdeir Junio Vaz Moreira
-
-000.139.FUNDECT.31072026
-
-7.5a e 7.6f
-
-Vanessa Aparecida de Moraes Weber
-
-000.291.FUNDECT.06082026
-
-6.5b
-
-Quadro 03 – Propostas enquadradas: Proponente
-
-Protocolo Sigfundect
-
-Adriana de Oliveira França
-
-000.096.FUNDECT.28072026
-
-Ailson Maciel de Almeida
-
-000.094.FUNDECT.28072026
-
-Alanah Garcia da Silva
-
-000.247.FUNDECT.05082026
-
-Alejandro Omar Loyola Bartra
-
-000.050.FUNDECT.17072026
-
-Alene Cortes de Queiroz Ferreira
-
-000.251.FUNDECT.05082026
-
-Alessandro Minillo
-
-000.153.FUNDECT.02082026
-
-Alex Montecino
-
-000.158.FUNDECT.03082026
-
-Alexandre Borges Santos
-
-000.222.FUNDECT.05082026
-
-Alexandre Ferraro Antunes
-
-000.121.FUNDECT.29072026
-
-Alexandre Honig Gonçalves
-
-000.128.FUNDECT.30072026
-
-Aline Carla Inada
-
-000.101.FUNDECT.28072026
-
-Aline Janaina Giunco
-
-000.211.FUNDECT.05082026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 33
+
+Quadro 02 – Propostas não enquadradas:
+
+| Proponente | Protocolo Sigfundect | Motivo do Não Enquadramento - Desacordo com Item(s) |
+| --- | --- | --- |
+| Almir de Sousa Martins | 000.271.FUNDECT.06082026 | 7.6f |
+| Alvaro Francisco Lopes de Sousa | 000.270.FUNDECT.06082026 | 7.5b |
+| Ana Paula Ferreira Leal | 000.258.FUNDECT.05082026 | 7.5b |
+| André Almagro | 000.227.FUNDECT.05082026 | 7.6b |
+| Daniel Mungo Brasil | 000.303.FUNDECT.06082026 | 7.6a |
+| Daniela Granja Arakaki | 000.267.FUNDECT.06082026 | 7.6a e 7.6d |
+| Danieli Fernanda Buccini | 000.289.FUNDECT.06082026 | 7.5b |
+| Edson Cabral da Silva | 000.156.FUNDECT.03082026 | 7.6a |
+| Félix Matias | 000.268.FUNDECT.06082026 | 7.6b, 7.6c, 7.6d e 7.5b |
+| Igor Gabriel Silva Oliveira | 000.105.FUNDECT.28072026 | 7.6e |
+| Ismail Shahid | 000.123.FUNDECT.30072026 | 7.6a |
+| Jeferson Vidart Ramos | 000.046.FUNDECT.16072026 | 7.5b |
+| Laura Raquel Rios Ribeiro | 000.102.FUNDECT.28072026 | 7.5b |
+| Lívia M. P. Rosalem | 000.039.FUNDECT.15072026 | 7.5b |
+| Lucas de Alcântara Sica de Toledo | 000.185.FUNDECT.04082026 | 7.5b |
+| Luis Alberto Schwind Pedroso Stussi da Silva Pereira | 000.223.FUNDECT.05082026 | 7.5b |
+| Márcia Regina Pereira Cabral | 000.199.FUNDECT.04082026 | 7.6e |
+| Nilmar Silva Camilo | 000.103.FUNDECT.28072026 | 7.6a |
+| Priscila Leocadia Rosa Dourado | 000.240.FUNDECT.05082026 | 7.5b e 7.6b |
+| Priscila Santana Pereira | 000.092.FUNDECT.27072026 | 7.5b, 7.5c e 7.6f |
+| Priscila Silva Figueiredo | 000.173.FUNDECT.03082026 | 7.5b e 7.6d |
+| Rodrigo de Mello | 000.145.FUNDECT.01082026 | 7.5c, 7.6a, 7.6e e 7.6f |
+| Romuald Teguia Doumbi | 000.127.FUNDECT.30072026 | 7.5b e 7.6a |
+| Rosa Helena da Silva | 000.311.FUNDECT.06082026 | 7.5b e 7.6e |
+| Valdeir Junio Vaz Moreira | 000.139.FUNDECT.31072026 | 7.5a e 7.6f |
+| Vanessa Aparecida de Moraes Weber | 000.291.FUNDECT.06082026 | 6.5b |
+
+Quadro 03 – Propostas enquadradas:
+
+| Proponente | Protocolo Sigfundect |
+| --- | --- |
+| Adriana de Oliveira França | 000.096.FUNDECT.28072026 |
+| Ailson Maciel de Almeida | 000.094.FUNDECT.28072026 |
+| Alanah Garcia da Silva | 000.247.FUNDECT.05082026 |
+| Alejandro Omar Loyola Bartra | 000.050.FUNDECT.17072026 |
+| Alene Cortes de Queiroz Ferreira | 000.251.FUNDECT.05082026 |
+| Alessandro Minillo | 000.153.FUNDECT.02082026 |
+| Alex Montecino | 000.158.FUNDECT.03082026 |
+| Alexandre Borges Santos | 000.222.FUNDECT.05082026 |
+| Alexandre Ferraro Antunes | 000.121.FUNDECT.29072026 |
+| Alexandre Honig Gonçalves | 000.128.FUNDECT.30072026 |
+| Aline Carla Inada | 000.101.FUNDECT.28072026 |
+| Aline Janaina Giunco | 000.211.FUNDECT.05082026 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 34
-
-Proponente
-
-Protocolo Sigfundect
-
-Amanda Costa Rodrigues
-
-000.241.FUNDECT.05082026
-
-Ana Carla Pinheiro Lima
-
-000.209.FUNDECT.04082026
-
-Ana Claudia Souza Rodrigues
-
-000.250.FUNDECT.05082026
-
-Ana Cristina Jacobowski
-
-000.054.FUNDECT.19072026
-
-Ana Kely Rufino Souza
-
-000.015.FUNDECT.07072026
-
-Ana Paula da Fonseca Machado
-
-000.051.FUNDECT.18072026
-
-Ana Paula de Araújo Boleti
-
-000.197.FUNDECT.04082026
-
-Ana Paula Lemke
-
-000.201.FUNDECT.04082026
-
-Anderson Ramires Candido
-
-000.232.FUNDECT.05082026
-
-Andreia Cristina Lopes Correa
-
-000.244.FUNDECT.05082026
-
-Andressa Caroline Foresti
-
-000.297.FUNDECT.06082026
-
-Anelise Samara Nazari Formagio
-
-000.253.FUNDECT.05082026
-
-Aramis Jose Pereira
-
-000.106.FUNDECT.28072026
-
-Ari Rogerio Ferra Junior
-
-000.296.FUNDECT.06082026
-
-Augusto Ventura dos Santos
-
-000.083.FUNDECT.26072026
-
-Breno Emanuel Farias Frihling
-
-000.306.FUNDECT.06082026
-
-Bruno Corrêa Barbosa
-
-000.061.FUNDECT.20072026
-
-Bruno de Souza Lima
-
-000.134.FUNDECT.31072026
-
-Bruno Henrique dos Santos Ferreira
-
-000.183.FUNDECT.04082026
-
-Bruno Zoccaratto Favarin
-
-000.234.FUNDECT.05082026
-
-Camila Silveira de Souza
-
-000.281.FUNDECT.06082026
-
-Carla Cristina de Souza
-
-000.058.FUNDECT.20072026
-
-Carla Fernanda Burguez Floriano
-
-000.084.FUNDECT.26072026
-
-Carlos Henrique Lopes Liborio
-
-000.048.FUNDECT.17072026
-
-Carolina Marques Costa Araújo
-
-000.114.FUNDECT.29072026
-
-Caroline Gaglieri
-
-000.097.FUNDECT.28072026
-
-Cinthia Rodrigues Zanata Santos
-
-000.116.FUNDECT.29072026
-
-Claudinei Araújo dos Santos
-
-000.068.FUNDECT.21072026
-
-Claudio Yamamoto Morassuti
-
-000.072.FUNDECT.22072026
-
-Clayton Peixoto Souza
-
-000.135.FUNDECT.31072026
-
-Clitor Júnior Fernandes de Souza
-
-000.110.FUNDECT.29072026
-
-Cristiane Rebouças Barbosa
-
-000.206.FUNDECT.04082026
-
-Cynthia Mantovani
-
-000.308.FUNDECT.06082026
-
-Cynthia Suzyelen Albuquerque Caires
-
-000.282.FUNDECT.06082026
-
-Daiane Mugnol Dresch
-
-000.049.FUNDECT.17072026
-
-Dality Keffelen de Barros Rodrigues
-
-000.080.FUNDECT.24072026
-
-Daniel Guerra Franco
-
-000.176.FUNDECT.03082026
-
-Davidson Gomes Nogueira
-
-000.182.FUNDECT.04082026
-
-Denise Caroline Luiz Soares Basilio
-
-000.189.FUNDECT.04082026
-
-Diego Luciano do Nascimento
-
-000.246.FUNDECT.05082026
-
-Diogo Nunes Gonçalves
-
-000.163.FUNDECT.03082026
-
-Dthenifer Cordeiro Santana
-
-000.204.FUNDECT.04082026
-
-Edilson Osmar dos Santos Baessa
-
-000.098.FUNDECT.28072026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 34
+
+| Proponente | Protocolo Sigfundect |
+| --- | --- |
+| Amanda Costa Rodrigues | 000.241.FUNDECT.05082026 |
+| Ana Carla Pinheiro Lima | 000.209.FUNDECT.04082026 |
+| Ana Claudia Souza Rodrigues | 000.250.FUNDECT.05082026 |
+| Ana Cristina Jacobowski | 000.054.FUNDECT.19072026 |
+| Ana Kely Rufino Souza | 000.015.FUNDECT.07072026 |
+| Ana Paula da Fonseca Machado | 000.051.FUNDECT.18072026 |
+| Ana Paula de Araújo Boleti | 000.197.FUNDECT.04082026 |
+| Ana Paula Lemke | 000.201.FUNDECT.04082026 |
+| Anderson Ramires Candido | 000.232.FUNDECT.05082026 |
+| Andreia Cristina Lopes Correa | 000.244.FUNDECT.05082026 |
+| Andressa Caroline Foresti | 000.297.FUNDECT.06082026 |
+| Anelise Samara Nazari Formagio | 000.253.FUNDECT.05082026 |
+| Aramis Jose Pereira | 000.106.FUNDECT.28072026 |
+| Ari Rogerio Ferra Junior | 000.296.FUNDECT.06082026 |
+| Augusto Ventura dos Santos | 000.083.FUNDECT.26072026 |
+| Breno Emanuel Farias Frihling | 000.306.FUNDECT.06082026 |
+| Bruno Corrêa Barbosa | 000.061.FUNDECT.20072026 |
+| Bruno de Souza Lima | 000.134.FUNDECT.31072026 |
+| Bruno Henrique dos Santos Ferreira | 000.183.FUNDECT.04082026 |
+| Bruno Zoccaratto Favarin | 000.234.FUNDECT.05082026 |
+| Camila Silveira de Souza | 000.281.FUNDECT.06082026 |
+| Carla Cristina de Souza | 000.058.FUNDECT.20072026 |
+| Carla Fernanda Burguez Floriano | 000.084.FUNDECT.26072026 |
+| Carlos Henrique Lopes Liborio | 000.048.FUNDECT.17072026 |
+| Carolina Marques Costa Araújo | 000.114.FUNDECT.29072026 |
+| Caroline Gaglieri | 000.097.FUNDECT.28072026 |
+| Cinthia Rodrigues Zanata Santos | 000.116.FUNDECT.29072026 |
+| Claudinei Araújo dos Santos | 000.068.FUNDECT.21072026 |
+| Claudio Yamamoto Morassuti | 000.072.FUNDECT.22072026 |
+| Clayton Peixoto Souza | 000.135.FUNDECT.31072026 |
+| Clitor Júnior Fernandes de Souza | 000.110.FUNDECT.29072026 |
+| Cristiane Rebouças Barbosa | 000.206.FUNDECT.04082026 |
+| Cynthia Mantovani | 000.308.FUNDECT.06082026 |
+| Cynthia Suzyelen Albuquerque Caires | 000.282.FUNDECT.06082026 |
+| Daiane Mugnol Dresch | 000.049.FUNDECT.17072026 |
+| Dality Keffelen de Barros Rodrigues | 000.080.FUNDECT.24072026 |
+| Daniel Guerra Franco | 000.176.FUNDECT.03082026 |
+| Davidson Gomes Nogueira | 000.182.FUNDECT.04082026 |
+| Denise Caroline Luiz Soares Basilio | 000.189.FUNDECT.04082026 |
+| Diego Luciano do Nascimento | 000.246.FUNDECT.05082026 |
+| Diogo Nunes Gonçalves | 000.163.FUNDECT.03082026 |
+| Dthenifer Cordeiro Santana | 000.204.FUNDECT.04082026 |
+| Edilson Osmar dos Santos Baessa | 000.098.FUNDECT.28072026 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 35
-
-Proponente
-
-Protocolo Sigfundect
-
-Elias Soares Gomes
-
-000.177.FUNDECT.03082026
-
-Ernesto Manuel Martell Huguet
-
-000.279.FUNDECT.06082026
-
-Édson dos Santos Pereira
-
-000.252.FUNDECT.05082026
-
-Elisangela de Souza Miranda Muynarsk
-
-000.088.FUNDECT.27072026
-
-Eliza Miranda Ramos
-
-000.288.FUNDECT.06082026
-
-Elizabete de Souza Candido
-
-000.265.FUNDECT.05082026
-
-Ellen Patricia Souza
-
-000.266.FUNDECT.05082026
-
-Emilia Zoppas de Albuquerque
-
-000.141.FUNDECT.31072026
-
-Eveline Terra Bezerra
-
-000.260.FUNDECT.05082026
-
-Fabíola Lucini
-
-000.104.FUNDECT.28072026
-
-Fabiana Pereira de Sousa
-
-000.200.FUNDECT.04082026
-
-Fabiane Silva Ferreira
-
-000.312.FUNDECT.06082026
-
-Fabrício Ely Gossler
-
-000.129.FUNDECT.30072026
-
-Fernanda Davi Marques
-
-000.300.FUNDECT.06082026
-
-Fernanda Moreira Gianasi
-
-000.168.FUNDECT.03082026
-
-Fernanda Rasch Czermainski
-
-000.305.FUNDECT.06082026
-
-Fernando Henrique Moreira dos Santos
-
-000.275.FUNDECT.06082026
-
-Franciele Garcia Baveloni
-
-000.151.FUNDECT.02082026
-
-Francisco Valente Neto
-
-000.038.FUNDECT.15072026
-
-Gabriela Corrêa Carvalho
-
-000.149.FUNDECT.02082026
-
-Genivaldo Alves da Silva
-
-000.047.FUNDECT.16072026
-
-George Henrique de Moura Cunha
-
-000.115.FUNDECT.29072026
-
-Gisele Walter da Silva Barbosa
-
-000.231.FUNDECT.05082026
-
-Gleice Kelli Ayardes de Melo
-
-000.082.FUNDECT.26072026
-
-Grasiela Edith de Oliveira Porfirio Petry
-
-000.071.FUNDECT.22072026
-
-Hanae Caroline Quintana Shiota
-
-000.302.FUNDECT.06082026
-
-Henrique Fernandes de Magalhaes
-
-000.033.FUNDECT.14072026
-
-Henrique Safady Maffei
-
-000.099.FUNDECT.28072026
-
-Heron Fernandes Vieira Torquato
-
-000.217.FUNDECT.05082026
-
-Hilbaty Estephany Rodrigues da Silva
-
-000.021.FUNDECT.09072026
-
-Ingrid Batista Pinto
-
-000.309.FUNDECT.06082026
-
-Jéssica Gomes Rodrigues
-
-000.274.FUNDECT.06082026
-
-Jair Zandoná
-
-000.065.FUNDECT.21072026
-
-Jaqueline da Silva Santos
-
-000.147.FUNDECT.01082026
-
-Jaqueline Santos Vargas Plaça
-
-000.216.FUNDECT.05082026
-
-Jeniffer Meyer Moreira
-
-000.118.FUNDECT.29072026
-
-João Bosco Vilela Campos
-
-000.295.FUNDECT.06082026
-
-João Luiz de Caires Souza
-
-000.235.FUNDECT.05082026
-
-João Paulo Vinicios Rodrigues
-
-000.165.FUNDECT.03082026
-
-Jorge Luiz Nunes dos Santos Junior
-
-000.233.FUNDECT.05082026
-
-José Alberto Monteiro Martins
-
-000.124.FUNDECT.30072026
-
-José Severiano Carneiro Neto
-
-000.236.FUNDECT.05082026
-
-José Antonio Vega Serrano
-
-000.225.FUNDECT.05082026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 35
+
+| Proponente | Protocolo Sigfundect |
+| --- | --- |
+| Elias Soares Gomes | 000.177.FUNDECT.03082026 |
+| Ernesto Manuel Martell Huguet | 000.279.FUNDECT.06082026 |
+| Édson dos Santos Pereira | 000.252.FUNDECT.05082026 |
+| Elisangela de Souza Miranda Muynarsk | 000.088.FUNDECT.27072026 |
+| Eliza Miranda Ramos | 000.288.FUNDECT.06082026 |
+| Elizabete de Souza Candido | 000.265.FUNDECT.05082026 |
+| Ellen Patricia Souza | 000.266.FUNDECT.05082026 |
+| Emilia Zoppas de Albuquerque | 000.141.FUNDECT.31072026 |
+| Eveline Terra Bezerra | 000.260.FUNDECT.05082026 |
+| Fabíola Lucini | 000.104.FUNDECT.28072026 |
+| Fabiana Pereira de Sousa | 000.200.FUNDECT.04082026 |
+| Fabiane Silva Ferreira | 000.312.FUNDECT.06082026 |
+| Fabrício Ely Gossler | 000.129.FUNDECT.30072026 |
+| Fernanda Davi Marques | 000.300.FUNDECT.06082026 |
+| Fernanda Moreira Gianasi | 000.168.FUNDECT.03082026 |
+| Fernanda Rasch Czermainski | 000.305.FUNDECT.06082026 |
+| Fernando Henrique Moreira dos Santos | 000.275.FUNDECT.06082026 |
+| Franciele Garcia Baveloni | 000.151.FUNDECT.02082026 |
+| Francisco Valente Neto | 000.038.FUNDECT.15072026 |
+| Gabriela Corrêa Carvalho | 000.149.FUNDECT.02082026 |
+| Genivaldo Alves da Silva | 000.047.FUNDECT.16072026 |
+| George Henrique de Moura Cunha | 000.115.FUNDECT.29072026 |
+| Gisele Walter da Silva Barbosa | 000.231.FUNDECT.05082026 |
+| Gleice Kelli Ayardes de Melo | 000.082.FUNDECT.26072026 |
+| Grasiela Edith de Oliveira Porfirio Petry | 000.071.FUNDECT.22072026 |
+| Hanae Caroline Quintana Shiota | 000.302.FUNDECT.06082026 |
+| Henrique Fernandes de Magalhaes | 000.033.FUNDECT.14072026 |
+| Henrique Safady Maffei | 000.099.FUNDECT.28072026 |
+| Heron Fernandes Vieira Torquato | 000.217.FUNDECT.05082026 |
+| Hilbaty Estephany Rodrigues da Silva | 000.021.FUNDECT.09072026 |
+| Ingrid Batista Pinto | 000.309.FUNDECT.06082026 |
+| Jéssica Gomes Rodrigues | 000.274.FUNDECT.06082026 |
+| Jair Zandoná | 000.065.FUNDECT.21072026 |
+| Jaqueline da Silva Santos | 000.147.FUNDECT.01082026 |
+| Jaqueline Santos Vargas Plaça | 000.216.FUNDECT.05082026 |
+| Jeniffer Meyer Moreira | 000.118.FUNDECT.29072026 |
+| João Bosco Vilela Campos | 000.295.FUNDECT.06082026 |
+| João Luiz de Caires Souza | 000.235.FUNDECT.05082026 |
+| João Paulo Vinicios Rodrigues | 000.165.FUNDECT.03082026 |
+| Jorge Luiz Nunes dos Santos Junior | 000.233.FUNDECT.05082026 |
+| José Alberto Monteiro Martins | 000.124.FUNDECT.30072026 |
+| José Severiano Carneiro Neto | 000.236.FUNDECT.05082026 |
+| José Antonio Vega Serrano | 000.225.FUNDECT.05082026 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 36
-
-Proponente
-
-Protocolo Sigfundect
-
-Juliana de Mendonça Casadei
-
-000.230.FUNDECT.05082026
-
-Juliane Francielle Tutija
-
-000.142.FUNDECT.01082026
-
-Jullian Souza Sone
-
-000.150.FUNDECT.02082026
-
-Karla Regina Warszawski Oliveira
-
-000.198.FUNDECT.04082026
-
-Karolina Rafrana da Silva de Araújo
-
-000.262.FUNDECT.05082026
-
-Katiuscia Moreno Galhera
-
-000.107.FUNDECT.28072026
-
-Katyuce de Souza Farias
-
-000.020.FUNDECT.09072026
-
-Kristiane Fanti Del Pino Santos
-
-000.256.FUNDECT.05082026
-
-Laís Azevedo Rodrigues
-
-000.159.FUNDECT.03082026
-
-Laí­s Domingues Fujiyama
-
-000.160.FUNDECT.03082026
-
-Leandro Alves Freitas
-
-000.137.FUNDECT.31072026
-
-Leandro da Silva Sauer
-
-000.239.FUNDECT.05082026
-
-Leandro Oliveira Araujo
-
-000.214.FUNDECT.05082026
-
-Leticia Machado Alencar
-
-000.226.FUNDECT.05082026
-
-Lilian Franco Belussi
-
-000.095.FUNDECT.28072026
-
-Lisset Ortiz Zamora
-
-000.169.FUNDECT.03082026
-
-Louise Nex Spica
-
-000.257.FUNDECT.05082026
-
-Luan Marlon Ribeiro
-
-000.070.FUNDECT.22072026
-
-Luana Janaí­na de Campos
-
-000.170.FUNDECT.03082026
-
-Luane Aparecida do Amaral
-
-000.076.FUNDECT.23072026
-
-Lucas Barreto Rodrigues
-
-000.136.FUNDECT.31072026
-
-Lucas Coutinho Reis
-
-000.221.FUNDECT.05082026
-
-Lucas de Oliveira Brasileiro
-
-000.069.FUNDECT.21072026
-
-Lucas Noboru Fatori Trevizan
-
-000.269.FUNDECT.06082026
-
-Lucas Rannier Melo de Andrade
-
-000.059.FUNDECT.20072026
-
-Luiz Eduardo Gomes
-
-000.202.FUNDECT.04082026
-
-Marcelo Augusto de Souza Costa
-
-000.208.FUNDECT.04082026
-
-Marco Antonio Moreira Puga
-
-000.179.FUNDECT.04082026
-
-Marcos Silva Tavares
-
-000.188.FUNDECT.04082026
-
-Marcos Vinicius Campelo Junior
-
-000.301.FUNDECT.06082026
-
-Maria do Socorro Mascarenhas
-
-000.152.FUNDECT.02082026
-
-Maria Elisa Vicentini
-
-000.243.FUNDECT.05082026
-
-Maria Helena Verdan
-
-000.292.FUNDECT.06082026
-
-Maria Lua Marques de Mendonça
-
-000.248.FUNDECT.05082026
-
-Mariah Leite Tibcherani
-
-000.143.FUNDECT.01082026
-
-Mariana Nunes Menegat
-
-000.191.FUNDECT.04082026
-
-Mariane Gabriela Cesar Ribeiro Ferreira
-
-000.273.FUNDECT.06082026
-
-Marine Dubos Raoul
-
-000.075.FUNDECT.23072026
-
-Marly Montero Munoz
-
-000.276.FUNDECT.06082026
-
-Mary Cristina Olimpio Pinheiro
-
-000.052.FUNDECT.18072026
-
-Matheus Vieira Machado
-
-000.126.FUNDECT.30072026
-
-Mauricio Jonas Ferreira
-
-000.022.FUNDECT.10072026
-
-Maxwell da Rosa Oliveira
-
-000.278.FUNDECT.06082026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 36
+
+| Proponente | Protocolo Sigfundect |
+| --- | --- |
+| Juliana de Mendonça Casadei | 000.230.FUNDECT.05082026 |
+| Juliane Francielle Tutija | 000.142.FUNDECT.01082026 |
+| Jullian Souza Sone | 000.150.FUNDECT.02082026 |
+| Karla Regina Warszawski Oliveira | 000.198.FUNDECT.04082026 |
+| Karolina Rafrana da Silva de Araújo | 000.262.FUNDECT.05082026 |
+| Katiuscia Moreno Galhera | 000.107.FUNDECT.28072026 |
+| Katyuce de Souza Farias | 000.020.FUNDECT.09072026 |
+| Kristiane Fanti Del Pino Santos | 000.256.FUNDECT.05082026 |
+| Laís Azevedo Rodrigues | 000.159.FUNDECT.03082026 |
+| Laí­s Domingues Fujiyama | 000.160.FUNDECT.03082026 |
+| Leandro Alves Freitas | 000.137.FUNDECT.31072026 |
+| Leandro da Silva Sauer | 000.239.FUNDECT.05082026 |
+| Leandro Oliveira Araujo | 000.214.FUNDECT.05082026 |
+| Leticia Machado Alencar | 000.226.FUNDECT.05082026 |
+| Lilian Franco Belussi | 000.095.FUNDECT.28072026 |
+| Lisset Ortiz Zamora | 000.169.FUNDECT.03082026 |
+| Louise Nex Spica | 000.257.FUNDECT.05082026 |
+| Luan Marlon Ribeiro | 000.070.FUNDECT.22072026 |
+| Luana Janaí­na de Campos | 000.170.FUNDECT.03082026 |
+| Luane Aparecida do Amaral | 000.076.FUNDECT.23072026 |
+| Lucas Barreto Rodrigues | 000.136.FUNDECT.31072026 |
+| Lucas Coutinho Reis | 000.221.FUNDECT.05082026 |
+| Lucas de Oliveira Brasileiro | 000.069.FUNDECT.21072026 |
+| Lucas Noboru Fatori Trevizan | 000.269.FUNDECT.06082026 |
+| Lucas Rannier Melo de Andrade | 000.059.FUNDECT.20072026 |
+| Luiz Eduardo Gomes | 000.202.FUNDECT.04082026 |
+| Marcelo Augusto de Souza Costa | 000.208.FUNDECT.04082026 |
+| Marco Antonio Moreira Puga | 000.179.FUNDECT.04082026 |
+| Marcos Silva Tavares | 000.188.FUNDECT.04082026 |
+| Marcos Vinicius Campelo Junior | 000.301.FUNDECT.06082026 |
+| Maria do Socorro Mascarenhas | 000.152.FUNDECT.02082026 |
+| Maria Elisa Vicentini | 000.243.FUNDECT.05082026 |
+| Maria Helena Verdan | 000.292.FUNDECT.06082026 |
+| Maria Lua Marques de Mendonça | 000.248.FUNDECT.05082026 |
+| Mariah Leite Tibcherani | 000.143.FUNDECT.01082026 |
+| Mariana Nunes Menegat | 000.191.FUNDECT.04082026 |
+| Mariane Gabriela Cesar Ribeiro Ferreira | 000.273.FUNDECT.06082026 |
+| Marine Dubos Raoul | 000.075.FUNDECT.23072026 |
+| Marly Montero Munoz | 000.276.FUNDECT.06082026 |
+| Mary Cristina Olimpio Pinheiro | 000.052.FUNDECT.18072026 |
+| Matheus Vieira Machado | 000.126.FUNDECT.30072026 |
+| Mauricio Jonas Ferreira | 000.022.FUNDECT.10072026 |
+| Maxwell da Rosa Oliveira | 000.278.FUNDECT.06082026 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 37
-
-Proponente
-
-Protocolo Sigfundect
-
-Mesaque Carvalho França
-
-000.215.FUNDECT.05082026
-
-Micaella Lima Nogueira
-
-000.237.FUNDECT.05082026
-
-Michele Aparecida dos Santos Nobrega
-
-000.290.FUNDECT.06082026
-
-Mirela Brochado Souza Cáceres
-
-000.249.FUNDECT.05082026
-
-Montcharles da Silva Pontes
-
-000.205.FUNDECT.04082026
-
-Monyque Palagano da Rocha
-
-000.067.FUNDECT.21072026
-
-Murilo Teodoro Martinez
-
-000.213.FUNDECT.05082026
-
-Mychelle Vianna Pereira Companhoni
-
-000.131.FUNDECT.30072026
-
-Nézio Nery de Andrade Filho
-
-000.280.FUNDECT.06082026
-
-Naelmo de Souza Oliveira
-
-000.157.FUNDECT.03082026
-
-Nairon Nicolas da Silva Gomes
-
-000.218.FUNDECT.05082026
-
-Núbia Michelle Vieira da Silva
-
-000.085.FUNDECT.26072026
-
-Nashla Aline Dahás Gomozias
-
-000.079.FUNDECT.24072026
-
-Nayara Yoshie Sano
-
-000.111.FUNDECT.29072026
-
-Paola Dias de Oliveira
-
-000.304.FUNDECT.06082026
-
-Paola Vicentini Boni
-
-000.285.FUNDECT.06082026
-
-Patricia Sarai da Silva Berger
-
-000.224.FUNDECT.05082026
-
-Paula Cristina Petriz Monteiro
-
-000.284.FUNDECT.06082026
-
-Paulo Sérgio Loubet Filho
-
-000.133.FUNDECT.30072026
-
-Pedro Filho Noronha de Souza
-
-000.172.FUNDECT.03082026
-
-Pedro Henrique de Oliveira Cardoso
-
-000.130.FUNDECT.30072026
-
-Priscila Sabioni Cavalheri
-
-000.148.FUNDECT.01082026
-
-Priscilla Dutra Teixeira Borges
-
-000.186.FUNDECT.04082026
-
-Rafael Martins Brito
-
-000.283.FUNDECT.06082026
-
-Rafaela Flores Kuff Paiva
-
-000.229.FUNDECT.05082026
-
-Raquel Marcela Quigua Orozco
-
-000.193.FUNDECT.04082026
-
-Rebeca Maria Sousa
-
-000.245.FUNDECT.05082026
-
-Regiane Godoy de Lima
-
-000.166.FUNDECT.03082026
-
-Renata do Nascimento Santos
-
-000.242.FUNDECT.05082026
-
-Ricardo Eduardo Vicente
-
-000.078.FUNDECT.24072026
-
-Rodrigo Bahia Pereira
-
-000.238.FUNDECT.05082026
-
-Rosiane Araujo Rodrigues Nass
-
-000.255.FUNDECT.05082026
-
-Ruana Carolina Cabral da Silva
-
-000.144.FUNDECT.01082026
-
-Samilla Beatriz de Rezende
-
-000.109.FUNDECT.28072026
-
-Sidnei Gregório Tavares
-
-000.120.FUNDECT.29072026
-
-Sidney Mariano dos Santos
-
-000.164.FUNDECT.03082026
-
-Silvia Cordeiro das Neves
-
-000.277.FUNDECT.06082026
-
-Simone Yasuda Yasuda
-
-000.203.FUNDECT.04082026
-
-Tatiane do Nascimento Medeiros Rodrigues
-
-000.155.FUNDECT.03082026
-
-Tatiane Tagliatti Maciel
-
-000.192.FUNDECT.04082026
-
-Thais Cremon
-
-000.263.FUNDECT.05082026
-
-Thiago Rodrigues da Silva
-
-000.044.FUNDECT.16072026
-
-Thierry Delmond
-
-000.254.FUNDECT.05082026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 37
+
+| Proponente | Protocolo Sigfundect |
+| --- | --- |
+| Mesaque Carvalho França | 000.215.FUNDECT.05082026 |
+| Micaella Lima Nogueira | 000.237.FUNDECT.05082026 |
+| Michele Aparecida dos Santos Nobrega | 000.290.FUNDECT.06082026 |
+| Mirela Brochado Souza Cáceres | 000.249.FUNDECT.05082026 |
+| Montcharles da Silva Pontes | 000.205.FUNDECT.04082026 |
+| Monyque Palagano da Rocha | 000.067.FUNDECT.21072026 |
+| Murilo Teodoro Martinez | 000.213.FUNDECT.05082026 |
+| Mychelle Vianna Pereira Companhoni | 000.131.FUNDECT.30072026 |
+| Nézio Nery de Andrade Filho | 000.280.FUNDECT.06082026 |
+| Naelmo de Souza Oliveira | 000.157.FUNDECT.03082026 |
+| Nairon Nicolas da Silva Gomes | 000.218.FUNDECT.05082026 |
+| Núbia Michelle Vieira da Silva | 000.085.FUNDECT.26072026 |
+| Nashla Aline Dahás Gomozias | 000.079.FUNDECT.24072026 |
+| Nayara Yoshie Sano | 000.111.FUNDECT.29072026 |
+| Paola Dias de Oliveira | 000.304.FUNDECT.06082026 |
+| Paola Vicentini Boni | 000.285.FUNDECT.06082026 |
+| Patricia Sarai da Silva Berger | 000.224.FUNDECT.05082026 |
+| Paula Cristina Petriz Monteiro | 000.284.FUNDECT.06082026 |
+| Paulo Sérgio Loubet Filho | 000.133.FUNDECT.30072026 |
+| Pedro Filho Noronha de Souza | 000.172.FUNDECT.03082026 |
+| Pedro Henrique de Oliveira Cardoso | 000.130.FUNDECT.30072026 |
+| Priscila Sabioni Cavalheri | 000.148.FUNDECT.01082026 |
+| Priscilla Dutra Teixeira Borges | 000.186.FUNDECT.04082026 |
+| Rafael Martins Brito | 000.283.FUNDECT.06082026 |
+| Rafaela Flores Kuff Paiva | 000.229.FUNDECT.05082026 |
+| Raquel Marcela Quigua Orozco | 000.193.FUNDECT.04082026 |
+| Rebeca Maria Sousa | 000.245.FUNDECT.05082026 |
+| Regiane Godoy de Lima | 000.166.FUNDECT.03082026 |
+| Renata do Nascimento Santos | 000.242.FUNDECT.05082026 |
+| Ricardo Eduardo Vicente | 000.078.FUNDECT.24072026 |
+| Rodrigo Bahia Pereira | 000.238.FUNDECT.05082026 |
+| Rosiane Araujo Rodrigues Nass | 000.255.FUNDECT.05082026 |
+| Ruana Carolina Cabral da Silva | 000.144.FUNDECT.01082026 |
+| Samilla Beatriz de Rezende | 000.109.FUNDECT.28072026 |
+| Sidnei Gregório Tavares | 000.120.FUNDECT.29072026 |
+| Sidney Mariano dos Santos | 000.164.FUNDECT.03082026 |
+| Silvia Cordeiro das Neves | 000.277.FUNDECT.06082026 |
+| Simone Yasuda Yasuda | 000.203.FUNDECT.04082026 |
+| Tatiane do Nascimento Medeiros Rodrigues | 000.155.FUNDECT.03082026 |
+| Tatiane Tagliatti Maciel | 000.192.FUNDECT.04082026 |
+| Thais Cremon | 000.263.FUNDECT.05082026 |
+| Thiago Rodrigues da Silva | 000.044.FUNDECT.16072026 |
+| Thierry Delmond | 000.254.FUNDECT.05082026 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 38
 
-1 de setembro de 2026
+| Proponente | Protocolo Sigfundect |
+| --- | --- |
+| Thomáz da Silva Guerreiro Botelho | 000.171.FUNDECT.03082026 |
+| Vanessa Maria Dantas Pedrosa | 000.178.FUNDECT.03082026 |
+| Vanessa Souza | 000.212.FUNDECT.05082026 |
+| Victoria Simões Bernardo | 000.112.FUNDECT.29072026 |
+| Vitor Abrahão Cabral Bexiga | 000.174.FUNDECT.03082026 |
+| Vitor Hugo dos Santos Brito Salentim | 000.286.FUNDECT.06082026 |
+| Vivian Aparecida Rios de Castilho Heiss | 000.077.FUNDECT.24072026 |
+| Waldenio Antônio de Araújo | 000.138.FUNDECT.31072026 |
+| Wasim Al Shebli | 000.294.FUNDECT.06082026 |
+| Wellington Santos Fava | 000.037.FUNDECT.15072026 |
+| Wesley Arruda Gimenes Nantes | 000.117.FUNDECT.29072026 |
 
-Página 38
+Campo Grande (MS), 31 de agosto de 2026.
 
-Proponente
+Cristiano Marcelo Espinola Carvalho
 
-Protocolo Sigfundect
+Diretor-Presidente da FUNDECT
 
-Thomáz da Silva Guerreiro Botelho
+Fundação de Desporto e Lazer de Mato Grosso do Sul
 
-000.171.FUNDECT.03082026
+Extrato do III Termo Aditivo ao Contrato 002/2023 /FUNDESPORTE N° Cadastral 22250.2
 
-Vanessa Maria Dantas Pedrosa
+Processo: 51/000.300/2022 Partes: O Estado do Mato Grosso do Sul por intermédio da Fundação de Desporto e Lazer de Mato Grosso do Sul - MS e PRINT &amp; COPY EQUIPAMENTOS E SERVICOS LTDA. Objeto: O objeto do presente aditivo é a prorrogação do prazo de vigência constante na Cláusula Décima Segunda – Da Vigência do contrato, passando a fazer parte integrante do contrato nº 002/2023, no stermos do art. 57, II, da Lei 8.666/1993. Dotação Orçamentária: Funcional Programática 27812004261130001, Fonte de Recurso 0150000001, Natureza da Despesa 33903912 Amparo Legal: Lei n 8.666/93 Ordenador de Despesas: Paulo Ricardo Martins Nunez Do Prazo: 09/08/2026 a 08/08/2027 Data da Assinatura: 06/08/2026 Assinam: Paulo Ricardo Martins Nunez e Nelson Miranda dos Santos
 
-000.178.FUNDECT.03082026
+Fundação Serviços de Saúde de Mato Grosso do Sul
 
-Vanessa Souza
+Extrato do Contrato 068/2026/FUNSAU Nº Cadastral 31505
 
-000.212.FUNDECT.05082026
-
-Victoria Simões Bernardo
-
-000.112.FUNDECT.29072026
-
-Vitor Abrahão Cabral Bexiga
-
-000.174.FUNDECT.03082026
-
-Vitor Hugo dos Santos Brito Salentim
-
-000.286.FUNDECT.06082026
-
-Vivian Aparecida Rios de Castilho Heiss
-
-000.077.FUNDECT.24072026
-
-Waldenio Antônio de Araújo
-
-000.138.FUNDECT.31072026
-
-Wasim Al Shebli
-
-000.294.FUNDECT.06082026
-
-Wellington Santos Fava
-
-000.037.FUNDECT.15072026
-
-Wesley Arruda Gimenes Nantes
-
-000.117.FUNDECT.29072026
-
-Campo Grande (MS), 31 de agosto de 2026. Cristiano Marcelo Espinola Carvalho Diretor-Presidente da FUNDECT
-
-Fundação de Desporto e Lazer de Mato Grosso do Sul Extrato do III Termo Aditivo ao Contrato 002/2023 /FUNDESPORTE N° Cadastral 22250.2 Processo: 51/000.300/2022 Partes: O Estado do Mato Grosso do Sul por intermédio da Fundação de Desporto e Lazer de Mato Grosso do Sul - MS e PRINT & COPY EQUIPAMENTOS E SERVICOS LTDA. Objeto: O objeto do presente aditivo é a prorrogação do prazo de vigência constante na Cláusula Décima Segunda – Da Vigência do contrato, passando a fazer parte integrante do contrato nº 002/2023, no stermos do art. 57, II, da Lei 8.666/1993. Dotação Orçamentária: Funcional Programática 27812004261130001, Fonte de Recurso 0150000001, Natureza da Despesa 33903912 Amparo Legal: Lei n 8.666/93 Ordenador de Despesas: Paulo Ricardo Martins Nunez Do Prazo: 09/08/2026 a 08/08/2027 Data da Assinatura: 06/08/2026 Assinam: Paulo Ricardo Martins Nunez e Nelson Miranda dos Santos
-
-Fundação Serviços de Saúde de Mato Grosso do Sul Extrato do Contrato 068/2026/FUNSAU Nº Cadastral 31505 Processo: 27/017.056/2026 Partes: O Estado de Mato Grosso do Sul, por meio da Fundação Serviços de Saúde de MSFUNSAU e PROMEFARMA MEDICAMENTOS E PRODUTOS HOSPITALARES LTDA Objeto: O objeto do presente Contrato é a Aquisição Emergencial de Medicamento (Dipirona -500 mg/ml - Solução Injetável) para atender a demanda do HRMS, conforme condições, quantidades, especificações e exigências estabelecidas no Termo de Referência fls. 436/471), na Autorização de Compra nº. 1333/2026 (fl. 646/647) e na Proposta de Preços da contratada, os quais integram este instrumento, independente de transcrição. Dotação Orçamentária: As despesas decorrentes do fornecimento correrão à conta do Programa de Trabalho n. 20.27901.10.302.2200.6010.0157 FUNSAU - EPF - PT. 8.325/25 - Incremento temporário MAC, Natureza da Despesa n. 339030, Item da Despesa n. 33903009, Fonte n. 0260031201. Valor: O valor total da contratação é de R$ 113.100,00 (cento e treze mil e cem reais). Do Prazo: O prazo de vigência do contrato emergencial é de 12 (DOZE) MESES, contados da contados da assinatura do contrato, ou até a conclusão do procedimento administrativo licitatório regular.
+Processo: 27/017.056/2026 Partes: O Estado de Mato Grosso do Sul, por meio da Fundação Serviços de Saúde de MS- FUNSAU e PROMEFARMA MEDICAMENTOS E PRODUTOS HOSPITALARES LTDA Objeto: O objeto do presente Contrato é a Aquisição Emergencial de Medicamento (Dipirona -500 mg/ml - Solução Injetável) para atender a demanda do HRMS, conforme condições, quantidades, especificações e exigências estabelecidas no Termo de Referência fls. 436/471), na Autorização de Compra nº. 1333/2026 (fl. 646/647) e na Proposta de Preços da contratada, os quais integram este instrumento, independente de transcrição. Dotação Orçamentária: As despesas decorrentes do fornecimento correrão à conta do Programa de Trabalho n. 20.27901.10.302.2200.6010.0157 FUNSAU - EPF - PT. 8.325/25 - Incremento temporário MAC, Natureza da Despesa n. 339030, Item da Despesa n. 33903009, Fonte n. 0260031201. Valor: O valor total da contratação é de R$ 113.100,00 (cento e treze mil e cem reais). Do Prazo: O prazo de vigência do contrato emergencial é de 12 (DOZE) MESES, contados da contados da assinatura do contrato, ou até a conclusão do procedimento administrativo licitatório regular.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -1949,25 +1100,36 @@ I - Resultado dos Recursos. Dourados - MS, 31 de agosto de 2026. Profa. Dra. Ér
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 40
 
-1 de setembro de 2026
+ANEXO I -Edital 077/2026 – DEX/PROEC/UEMS –
 
-Página 40
+RESULTADO DOS RECURSOS
 
-ANEXO I -Edital 077/2026 – DEX/PROEC/UEMS – RESULTADO DOS RECURSOS 1.1 Relação dos discentes que interpuseram recurso tempestivamente e após análise, houve o DEFERIMENTO do Recurso: Nº 1
+1.1 Relação dos discentes que interpuseram recurso tempestivamente e após análise, houve o DEFERIMENTO do Recurso:
 
-Nome do(a) Candidato(a) Vinícius Antunes Santos
+| Nº | Nome do(a) Candidato(a) | Resultado dos Recursos |
+| --- | --- | --- |
+| 1 | Vinícius Antunes Santos | Deferido |
 
-Resultado dos Recursos Deferido
+1.2 Relação dos discentes que interpuseram recurso tempestivamente e após análise, houve o INDEFERIMENTO do Recurso:
 
-1.2 Relação dos discentes que interpuseram recurso tempestivamente e após análise, houve o INDEFERIMENTO do Recurso: Nº 1 2
+| Nº | Nome do(a) Candidato(a) | Resultado dos Recursos |
+| --- | --- | --- |
+| 1 | Renata Liscano Florenciano | Indeferido |
+| 2 | Roberta Marçal Leite | Indeferido |
 
-Nome do(a) Candidato(a) Renata Liscano Florenciano Roberta Marçal Leite
+Extrato do Contrato 2085/2026/UEMS Nº Cadastral 31470
 
-Resultado dos Recursos Indeferido Indeferido
+Processo: 29/030.968/2026 Partes: FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL e G&amp;D PRODUTOS EM GERAL LTDA. Objeto: O objeto do presente Contrato é a Aquisição de pneus para os veículos oficiais da UEMS, conforme especificações e quantitativos estabelecidos no Termo de Referência, itens 2, 3, 6 e 8, e na Proposta de Preços, anexos do Edital, e na Nota de Empenho 2026NE001905 ao qual este Contrato está vinculado, objetivando atender as necessidades da UEMS. Dotação Orçamentária: Funcional Programática: 10.29204.12.122.0032.6022.0001 - Custeio administrativo. Fonte: 0150010011 - CORDFINANC - Educação-Recursos Vinculados de Impostos. Natureza de Despesa: 339030 – Material de Consumo, Item da Despesa: 33903039 – Material para Manutenção de Veículos. Valor: R$ 58.490,00 (cinquenta e oito mil e quatrocentos e noventa reais) Do Prazo: O prazo de vigência do contrato será de 12 (doze) meses, contados da data de sua assinatura. A prorrogação poderá ser realizada, mediante termo aditivo, devidamente justificado por escrito e previamente autorizado pelo ordenador de despesa, em conformidade com o artigo 105 da Lei n.º 14.133/2021. Amparo Legal: Lei n.º 14.133/2021 Ordenador de Despesas: Laercio Alves de Carvalho Data da Assinatura: 28/08/2026 Assinam: Laercio Alves de Carvalho e David Henrique Barthimann Pereira
 
-Extrato do Contrato 2085/2026/UEMS Nº Cadastral 31470 Processo: 29/030.968/2026 Partes: FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL e G&D PRODUTOS EM GERAL LTDA. Objeto: O objeto do presente Contrato é a Aquisição de pneus para os veículos oficiais da UEMS, conforme especificações e quantitativos estabelecidos no Termo de Referência, itens 2, 3, 6 e 8, e na Proposta de Preços, anexos do Edital, e na Nota de Empenho 2026NE001905 ao qual este Contrato está vinculado, objetivando atender as necessidades da UEMS. Dotação Orçamentária: Funcional Programática: 10.29204.12.122.0032.6022.0001 - Custeio administrativo. Fonte: 0150010011 - CORDFINANC - Educação-Recursos Vinculados de Impostos. Natureza de Despesa: 339030 – Material de Consumo, Item da Despesa: 33903039 – Material para Manutenção de Veículos. Valor: R$ 58.490,00 (cinquenta e oito mil e quatrocentos e noventa reais) Do Prazo: O prazo de vigência do contrato será de 12 (doze) meses, contados da data de sua assinatura. A prorrogação poderá ser realizada, mediante termo aditivo, devidamente justificado por escrito e previamente autorizado pelo ordenador de despesa, em conformidade com o artigo 105 da Lei n.º 14.133/2021. Amparo Legal: Lei n.º 14.133/2021 Ordenador de Despesas: Laercio Alves de Carvalho Data da Assinatura: 28/08/2026 Assinam: Laercio Alves de Carvalho e David Henrique Barthimann Pereira Extrato do Contrato 2087/2026/UEMS Nº Cadastral 31473 Processo: 29/030.968/2026 Partes: FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL e JB PNEUS & ACESSÓRIOS LTDA. Objeto: O objeto do presente Contrato é a Aquisição de pneus para os veículos oficiais da UEMS, conforme especificações e quantitativos estabelecidos no Termo de Referência, item 4, e na Proposta de Preços, anexos do Edital, e na Nota de Empenho 2026NE001904 ao qual este Contrato está vinculado, objetivando atender as necessidades da UEMS. Dotação Orçamentária: Funcional Programática: 10.29204.12.122.0032.6022.0001 - Custeio administrativo. Fonte: 0150010011 - CORDFINANC - Educação-Recursos Vinculados de Impostos. Natureza de Despesa: 339030 – Material de Consumo, Item da Despesa: 33903039 – Material para Manutenção de Veículos. Valor: R$ 9.516,00 (nove mil e quinhentos e dezesseis reais) Do Prazo: O prazo de vigência do contrato será de 12 (doze) meses, contados da data de sua assinatura. A prorrogação poderá ser realizada, mediante termo aditivo, devidamente justificado por escrito e previamente autorizado pelo ordenador de despesa, em conformidade com o artigo 105 da Lei n.º 14.133/2021. Amparo Legal: Lei n.º 14.133/2021. Ordenador de Despesas: Laercio Alves de Carvalho Data da Assinatura: 28/08/2026 Assinam: Laercio Alves de Carvalho e Jorge Bruno Araujo Extrato do V Termo Aditivo ao Contrato 1796/2022/UEMS N° Cadastral 20166 Processo: 29/003.369/2022 Partes: FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL e M. V COMUNICACAO E PLANEJAMENTO LTDA
+Extrato do Contrato 2087/2026/UEMS Nº Cadastral 31473
+
+Processo: 29/030.968/2026 Partes: FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL e JB PNEUS &amp; ACESSÓRIOS LTDA. Objeto: O objeto do presente Contrato é a Aquisição de pneus para os veículos oficiais da UEMS, conforme especificações e quantitativos estabelecidos no Termo de Referência, item 4, e na Proposta de Preços, anexos do Edital, e na Nota de Empenho 2026NE001904 ao qual este Contrato está vinculado, objetivando atender as necessidades da UEMS. Dotação Orçamentária: Funcional Programática: 10.29204.12.122.0032.6022.0001 - Custeio administrativo. Fonte: 0150010011 - CORDFINANC - Educação-Recursos Vinculados de Impostos. Natureza de Despesa: 339030 – Material de Consumo, Item da Despesa: 33903039 – Material para Manutenção de Veículos. Valor: R$ 9.516,00 (nove mil e quinhentos e dezesseis reais) Do Prazo: O prazo de vigência do contrato será de 12 (doze) meses, contados da data de sua assinatura. A prorrogação poderá ser realizada, mediante termo aditivo, devidamente justificado por escrito e previamente autorizado pelo ordenador de despesa, em conformidade com o artigo 105 da Lei n.º 14.133/2021. Amparo Legal: Lei n.º 14.133/2021. Ordenador de Despesas: Laercio Alves de Carvalho Data da Assinatura: 28/08/2026 Assinam: Laercio Alves de Carvalho e Jorge Bruno Araujo
+
+Extrato do V Termo Aditivo ao Contrato 1796/2022/UEMS N° Cadastral 20166
+
+Processo: 29/003.369/2022 Partes: FUNDAÇÃO UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL e M. V COMUNICACAO E PLANEJAMENTO LTDA
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -2029,57 +1191,61 @@ ATA N. 03/CSP/PMMS/2026 CURSO SUPERIOR DE POLÍCIA – CSP/2026 A Comissão nome
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 1.
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 44
 
-1 de setembro de 2026
+1. OS CANDIDATOS RELACIONADOS NESTE ITEM APRESENTARAM A DOCUMENTAÇÃO
 
-Página 44
+EXIGIDA E CUMPREM OS REQUISITOS PARA MATRÍCULA NO CSP
 
-OS CANDIDATOS RELACIONADOS NESTE ITEM APRESENTARAM A DOCUMENTAÇÃO EXIGIDA E CUMPREM OS REQUISITOS PARA MATRÍCULA NO CSP
+| ORD. | MATRÍCULA | POSTO/QUADRO | NOME |
+| --- | --- | --- | --- |
+| 1 | 101826021 | TEN CEL QOPM | WILLIAM SCARAMUZZI TEIXEIRA |
+| 2 | 125787021 | TEN CEL QOPM | NELSON VIEIRA TOLOTTI |
 
-ORD.
+Quartel da APM/PMMS em Campo Grande - MS, 31 de agosto de 2026.
 
-MATRÍCULA
+DANIELLE PERETE DE FREITAS NEVES - MAJ QOPM
 
-POSTO/QUADRO
+Presidente
 
-101826021
+FELIPE RAMOS GONÇALVES DE ALMEIDA - 1° TEN QOPM
 
-125787021
+Membro
 
-TEN CEL QOPM TEN CEL QOPM
+JÉSSICA PEREIRA GOMES - 2° TEN QOPM
 
-NOME WILLIAM SCARAMUZZI TEIXEIRA NELSON VIEIRA TOLOTTI
+Membro
 
-Quartel da APM/PMMS em Campo Grande - MS, 31 de agosto de 2026. DANIELLE PERETE DE FREITAS NEVES - MAJ QOPM Presidente FELIPE RAMOS GONÇALVES DE ALMEIDA - 1° TEN QOPM Membro JÉSSICA PEREIRA GOMES - 2° TEN QOPM Membro
+Fundação Escola de Governo de Mato Grosso do Sul
 
-Fundação Escola de Governo de Mato Grosso do Sul Edital de Convocação n. 12/2026 - ESCOLAGOV PROCESSO SELETIVO PARA CREDENCIAMENTO DE PROFISSIONAIS A DIRETORA-PRESIDENTE DA FUNDAÇÃO ESCOLA DE GOVERNO DE MATO GROSSO DO SUL/MS, no uso de suas atribuições legais e de acordo com o Edital n. 1/2021 – Escolagov/MS, de 12 de fevereiro de 2021, torna público, para conhecimento dos interessados, as convocações dos credenciados para atuarem como prestadores de serviços, nas Ações a serem desenvolvidas pela Fundação Escola de Governo do Estado de Mato Grosso do Sul, constante na tabela abaixo, para tomarem conhecimento das atividades programadas em suas respectivas áreas, para o mês de setembro de 2026.
+Edital de Convocação n. 12/2026 - ESCOLAGOV
 
-ÁREA DE ATUAÇÃO Design Thinking Organização de Eventos Públicos e Cerimonial Media Training Excel Intermediário
+PROCESSO SELETIVO PARA CREDENCIAMENTO DE PROFISSIONAIS
 
-NOME Jailson Sena Brites
+A DIRETORA-PRESIDENTE DA FUNDAÇÃO ESCOLA DE GOVERNO DE MATO GROSSO DO SUL/MS, no
 
-MUNICIPIO Campo Grande – MS
+uso de suas atribuições legais e de acordo com o Edital n. 1/2021 – Escolagov/MS, de 12 de fevereiro de 2021,
 
-FUNÇÃO Instrutor
+torna público, para conhecimento dos interessados, as convocações dos credenciados para atuarem como
 
-Lindsei Chaves Ramos Lourenço Mayra Beatriz Cunha Franceschini Pereira Victor Manuel Lopes Figueiras
+prestadores de serviços, nas Ações a serem desenvolvidas pela Fundação Escola de Governo do Estado de
 
-Campo Grande – MS
+Mato Grosso do Sul, constante na tabela abaixo, para tomarem conhecimento das atividades programadas
 
-Instrutora
+em suas respectivas áreas, para o mês de setembro de 2026.
 
-Campo Grande – MS
-
-Instrutora
-
-Campo Grande – MS
-
-Instrutor
+| ÁREA DE ATUAÇÃO | NOME | MUNICIPIO | FUNÇÃO |
+| --- | --- | --- | --- |
+| Design Thinking | Jailson Sena Brites | Campo Grande – MS | Instrutor |
+| Organização de Eventos Públicos e Cerimonial | Lindsei Chaves Ramos Lourenço | Campo Grande – MS | Instrutora |
+| Media Training | Mayra Beatriz Cunha Franceschini Pereira | Campo Grande – MS | Instrutora |
+| Excel Intermediário | Victor Manuel Lopes Figueiras | Campo Grande – MS | Instrutor |
 
 CAMPO GRANDE, 31 de agosto de 2026.
 
-ANA PAULA MARTINS PEREIRA DE ASSUNÇÃO Diretora-Presidente Fundação Escola de Governo de Mato Grosso do Sul
+ANA PAULA MARTINS PEREIRA DE ASSUNÇÃO
+
+Diretora-Presidente Fundação Escola de Governo de Mato Grosso do Sul
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -2113,127 +1279,71 @@ IVcomprovante de proficiência em Língua Portuguesa (os estrangeiros de países
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 46
 
-1 de setembro de 2026
+2.3.1. O pagamento da taxa de inscrição deverá ser efetuado até o dia 13/11/2026, em qualquer banco, bem como nas Casas Lotéricas e Correios, obedecendo aos critérios estabelecidos nesses correspondentes bancários.
 
-Página 46
+2.4. São de inteira e exclusiva responsabilidade do candidato as informações e a documentação por ele fornecidas para a inscrição no processo seletivo, as quais não poderão ser alteradas ou complementadas em nenhuma hipótese. Não será permitida inserção de documentação após o prazo previsto para inscrição.
 
-2.3.1. O pagamento da taxa de inscrição deverá ser efetuado até o dia 13/11/2026, em qualquer banco, bem como nas Casas Lotéricas e Correios, obedecendo aos critérios estabelecidos nesses correspondentes bancários. 2.4. São de inteira e exclusiva responsabilidade do candidato as informações e a documentação por ele fornecidas para a inscrição no processo seletivo, as quais não poderão ser alteradas ou complementadas em nenhuma hipótese. Não será permitida inserção de documentação após o prazo previsto para inscrição. 3. Do Processo Seletivo e Admissão 3.1. A organização e execução do processo seletivo serão de responsabilidade da Comissão do Processo Seletivo (CPS), composta por docentes do quadro permanente do Programa, designada pelo Colegiado do Programa. 3.2. A seleção se dará em duas etapas classificatórias, conforme cronograma que segue: Cronograma
+3. Do Processo Seletivo e Admissão 3.1. A organização e execução do processo seletivo serão de responsabilidade da Comissão do Processo Seletivo (CPS), composta por docentes do quadro permanente do Programa, designada pelo Colegiado do Programa. 3.2. A seleção se dará em duas etapas classificatórias, conforme cronograma que segue:
 
-Datas
+| Cronograma | Datas |
+| --- | --- |
+| Período de Inscrições | 01/09 a 13/11/2026 |
+| Período de solicitação de isenção do pagamento da taxa de inscrição | 01/09 a 30/10/2026 |
+| Divulgação do resultado da análise de isenção do pagamento da taxa de inscrição | Até 03/11/2026 |
+| Período de recurso ao resultado da análise de isenção do pagamento da taxa de inscrição | 04 e 05/11/2026 |
+| Resultado da análise dos recursos de isenções do pagamento da taxa de inscrição | 06/11/2026 |
+| Período para Pagamento da Taxa de Inscrição | 01/09 a 13/11/2027 |
+| Divulgação das inscrições deferidas e indeferidas | 16/11/2026 |
+| Recursos ao indeferimento de inscrições | 17 e 18/11/2026 |
+| Resultados dos recursos a indeferimentos | 19/11/2026 |
+| Etapa 1: Análise do Currículo Lattes Documentado (Peso 50%) | 23 e 24/11/2026 |
+| Etapa 2: Pontuação do Histórico Escolar da Graduação (Peso 50%) | 23 e 24/11/2026 |
+| Resultado das Etapas 1 e 2 | Até 25/11/2026 |
+| Recurso Referente as Etapas 1 e 2 | 26 e 27/11/2026 |
+| Resultados dos Recursos | 30/11/2026 |
+| Divulgação: candidatos aprovados em ampla concorrência e cotistas (para Banca Verificação Fenotípica) | 30/11/2026 |
+| Banca Verificação Fenotípica – Negros (pretos e pardos) | 01/12/2026 |
+| Divulgação do resultado da Banca Verificação Fenotípica Negros (pretos e pardos) | 01/12/2026 |
+| Recurso Banca Verificação Fenotípica – Negros (pretos e pardos) | 02 e 03/12/2026 |
+| Banca recursal da Banca Verificação Fenotípica – Negros (pretos e pardos) | 04/12/2026 |
+| Divulgação do resultado do recurso de Banca Verificação Fenotípica Negros (pretos e pardos) | 04/12/2026 |
+| Publicação do Resultado preliminar do Processo Seletivo | 07/12/2026 |
+| Período para recebimento de Recurso do resultado preliminar do Processo Seletivo | 08 e 09/12/2026 |
+| Publicação do Resultado Final | 10/12/2026 |
+| Matrícula | De 01 a 05/02/2027 |
+| Início das aulas | Fevereiro/Março de 2027 |
 
-Período de Inscrições
+3.3. Das Etapas de Seleção: 3.3.1. Etapa 1 – Análise da Pontuação do Currículo Lattes Documentado (P1) – (Peso 50%) 3.3.1.1. O candidato deverá preencher a Planilha de Pontuação do Currículo Lattes, disponível no endereço eletrônico: https://www.uems.br/ppg/pgac/Processo-Seletivo, e enviar juntamente com todos os documentos comprobatórios. 3.3.1.2. Serão consideradas apenas as atividades realizadas a partir de 2023. 3.3.1.3. Todos os documentos comprobatórios do Currículo Lattes devem ser organizados e enumerados de forma sequencial, conforme a ordem constante na Planilha de Pontuação. 3.3.1.4. Entende-se como “documentos comprobatórios” a apresentação das cópias que comprovem todas as atividades do candidato registradas na Planilha de Pontuação do Currículo Lattes. A produção bibliográfica oriunda de trabalho em anais de congressos deve vir acompanhada do trabalho completo, resumo expandido ou resumo simples e do certificado; 3.3.1.5. Serão desconsiderados os documentos fora de ordem ou em duplicidade. 3.3.1.6. A planilha de Pontuação do Currículo Lattes e os documentos comprobatórios serão analisados e a
 
-01/09 a 13/11/2026
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Período de solicitação de isenção do pagamento da taxa de inscrição
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 47
 
-01/09 a 30/10/2026
+pontuação será conferida pela CPS. 3.3.1.7. Ao Currículo de maior Pontuação será atribuída nota dez (10,0), e aos demais, as notas serão proporcionais ao de maior pontuação.
 
-Divulgação do resultado da análise de isenção do pagamento da taxa de inscrição Período de recurso ao resultado da análise de isenção do pagamento da taxa de inscrição Resultado da análise dos recursos de isenções do pagamento da taxa de inscrição Período para Pagamento da Taxa de Inscrição Divulgação das inscrições deferidas e indeferidas
+3.3.2. Etapa 2 – Pontuação do Histórico Escolar da Graduação (P2) – (Peso 50%) 3.3.2.1. A pontuação do Histórico Escolar será equivalente à média geral das notas de todas as disciplinas cursadas pelo candidato durante o Curso de Graduação.
 
-Até 03/11/2026 04 e 05/11/2026 06/11/2026 01/09 a 13/11/2027 16/11/2026
+4. Dos Resultados 4.1 Os resultados de todas as etapas serão publicados na página do Programa https://www.uems.br/ppg/pgac/ Processo-Seletivo 4.2. O resultado final do Processo Seletivo será expresso pela Pontuação Final (PF), calculada a partir equação PF = [(P1 × 0,5) + (P2 × 0,5)], e serão classificados os candidatos em ordem decrescente, de acordo com o número de vagas disponíveis no Programa. 4.3. Em caso de empate entre candidatos, será utilizada como critério de desempate a nota obtida na seguinte ordem: Pontuação do Currículo Lattes e Histórico Escolar de Graduação. 4.4. Os candidatos que obtiverem Pontuação Final (PF) inferior a 3,5 (três e meio) serão desclassificados do processo seletivo. 4.5. A divulgação do resultado final será publicada no Diário Oficial do Estado de Mato Grosso do Sul e disponibilizada na Homepage do Programa de Pós-Graduação em Agronomia, no endereço: https://www.uems.br/ppg/pgac/ Processo-Seletivo
 
-Recursos ao indeferimento de inscrições
+5. Dos Recursos 5.1. Caberá recurso aos resultados de todas as etapas do processo seletivo, mediante solicitação por escrito de reavaliação, devidamente fundamentado, a ser encaminhado via correio eletrônico, para o e-mail selecaopgac@ uems.br, conforme cronograma estabelecido em 3.2. Nos casos específicos da concorrência a partir da Política de Ações Afirmativas (cotas), as bancas de recursos já estão previstas nos itens 7.7 e 7.7.1 deste edital. 5.2 Ao resultado das inscrições indeferidas e resultado final caberá recurso, devidamente fundamentado, enviado para CPS, conforme cronograma estabelecido em 3.2. 5.3. A documentação do recurso deverá ser enviada, exclusivamente, via e-mail selecaopgac@uems.br para a CPS do Programa de Pós-Graduação em Agronomia – Sustentabilidade na Agricultura, Unidade Universitária de Cassilândia. 5.4. A CPS, no prazo de até dois dias úteis proferirá sua decisão por escrito e de forma fundamentada, indicando os motivos que acolhem ou não os argumentos levantados pelo candidato. A decisão da CPS será enviada por e-mail e publicada na HomePage do Programa. 5.5. Da decisão da CPS que não acolher os argumentos levantados pelo candidato, não caberá pedido de recurso à autoridade hierárquica, salvo se houver denúncia de que ela não foi proferida na forma escrita ou deixou de ser fundamentada, hipótese em que será interposto na forma de pedido de reconsideração, e dirigida a Coordenação do Programa. 5.6. O pedido de reconsideração que buscar rediscutir os argumentos propostos no recurso será indeferido pela CPS em razão da perda do direito de recorrer. 5.7. Ao constatar que a CPS não proferiu sua decisão de forma escrita ou deixou de fundamentá-la, a Coordenação do Programa encaminhará o pedido de reconsideração para a CPS proferir sua decisão no modo descrito no item 5.4.
 
-17 e 18/11/2026
+6. Das Vagas e Classificação 6.1. Será ofertado o quantitativo de até 16 (dezesseis) vagas, as quais serão preenchidas por ordem decrescente de classificação final, atendidas as normas institucionais em relação ao regime de cotas adotado pela Política de Ações Afirmativas, na forma do quadro abaixo:
 
-Resultados dos recursos a indeferimentos
+| Total de vagas | Ampla Concorrência | Indígenas (10%) | Negros/ as (20%) | Pessoas com deficiência (5%) | Quilombolas (5%) | Travestis/ Transexuais (5%) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 16 | 10 | 2 | 3 | 1 | 1 | 1 |
 
-19/11/2026
+6.2. O preenchimento das vagas está condicionado à pontuação obtida pelos candidatos no processo seletivo. 6.3. As vagas não preenchidas em uma modalidade poderão ser remanejadas para as outras, exceto as sobrevagas destinadas aos(às) candidatos(as) Quilombolas e Travestis/Transexuais.
 
-Etapa 1: Análise do Currículo Lattes Documentado (Peso 50%)
+7. Da Política de Ações Afirmativas
 
-23 e 24/11/2026
+7.1. O presente processo seletivo reger-se-á pela política de ações afirmativas para pessoas negras (pretas e pardas), indígenas, com deficiência, quilombolas, travestis e transexuais, nos termos da Deliberação CPPG/CEPE- UEMS Nº 231, de 28 de agosto de 2018 e suas alterações.
 
-Etapa 2: Pontuação do Histórico Escolar da Graduação (Peso 50%)
+Do total das vagas oferecidas no presente edital, reservar-se-ão vagas, nas seguintes proporções: I – 20% (vinte por cento) para candidatos(as) negros(as); II – 10% (dez por cento) para candidatos(as) indígenas; III – 5% (cinco por cento) para candidatos(as) com deficiência;
 
-23 e 24/11/2026
-
-Resultado das Etapas 1 e 2
-
-Até 25/11/2026
-
-Recurso Referente as Etapas 1 e 2
-
-26 e 27/11/2026
-
-Resultados dos Recursos
-
-30/11/2026
-
-Divulgação: candidatos aprovados em ampla concorrência e cotistas (para Banca Verificação Fenotípica) Banca Verificação Fenotípica – Negros (pretos e pardos)
-
-30/11/2026
-
-Divulgação do resultado da Banca Verificação Fenotípica Negros (pretos e pardos) Recurso Banca Verificação Fenotípica – Negros (pretos e pardos)
-
-01/12/2026 02 e 03/12/2026
-
-Banca recursal da Banca Verificação Fenotípica – Negros (pretos e pardos)
-
-04/12/2026
-
-Divulgação do resultado do recurso de Banca Verificação Fenotípica Negros (pretos e pardos) Publicação do Resultado preliminar do Processo Seletivo
-
-04/12/2026
-
-Período para recebimento de Recurso do resultado preliminar do Processo Seletivo Publicação do Resultado Final
-
-08 e 09/12/2026
-
-Matrícula
-
-De 01 a 05/02/2027 Fevereiro/Março de 2027
-
-Início das aulas
-
-01/12/2026
-
-07/12/2026
-
-10/12/2026
-
-3.3. Das Etapas de Seleção: 3.3.1. Etapa 1 – Análise da Pontuação do Currículo Lattes Documentado (P1) – (Peso 50%) 3.3.1.1. O candidato deverá preencher a Planilha de Pontuação do Currículo Lattes, disponível no endereço eletrônico: https://www.uems.br/ppg/pgac/Processo-Seletivo, e enviar juntamente com todos os documentos comprobatórios. 3.3.1.2. Serão consideradas apenas as atividades realizadas a partir de 2023. 3.3.1.3. Todos os documentos comprobatórios do Currículo Lattes devem ser organizados e enumerados de forma sequencial, conforme a ordem constante na Planilha de Pontuação. 3.3.1.4. Entende-se como “documentos comprobatórios” a apresentação das cópias que comprovem todas as atividades do candidato registradas na Planilha de Pontuação do Currículo Lattes. A produção bibliográfica oriunda de trabalho em anais de congressos deve vir acompanhada do trabalho completo, resumo expandido ou resumo simples e do certificado; 3.3.1.5. Serão desconsiderados os documentos fora de ordem ou em duplicidade. 3.3.1.6. A planilha de Pontuação do Currículo Lattes e os documentos comprobatórios serão analisados e a A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
-
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 47
-
-pontuação será conferida pela CPS. 3.3.1.7. Ao Currículo de maior Pontuação será atribuída nota dez (10,0), e aos demais, as notas serão proporcionais ao de maior pontuação. 3.3.2. Etapa 2 – Pontuação do Histórico Escolar da Graduação (P2) – (Peso 50%) 3.3.2.1. A pontuação do Histórico Escolar será equivalente à média geral das notas de todas as cursadas pelo candidato durante o Curso de Graduação.
-
-disciplinas
-
-4. Dos Resultados 4.1 Os resultados de todas as etapas serão publicados na página do Programa https://www.uems.br/ppg/pgac/ Processo-Seletivo 4.2. O resultado final do Processo Seletivo será expresso pela Pontuação Final (PF), calculada a partir equação PF = [(P1 × 0,5) + (P2 × 0,5)], e serão classificados os candidatos em ordem decrescente, de acordo com o número de vagas disponíveis no Programa. 4.3. Em caso de empate entre candidatos, será utilizada como critério de desempate a nota obtida na seguinte ordem: Pontuação do Currículo Lattes e Histórico Escolar de Graduação. 4.4. Os candidatos que obtiverem Pontuação Final (PF) inferior a 3,5 (três e meio) serão desclassificados do processo seletivo. 4.5. A divulgação do resultado final será publicada no Diário Oficial do Estado de Mato Grosso do Sul e disponibilizada na Homepage do Programa de Pós-Graduação em Agronomia, no endereço: https://www.uems.br/ppg/pgac/ Processo-Seletivo 5. Dos Recursos 5.1. Caberá recurso aos resultados de todas as etapas do processo seletivo, mediante solicitação por escrito de reavaliação, devidamente fundamentado, a ser encaminhado via correio eletrônico, para o e-mail selecaopgac@ uems.br, conforme cronograma estabelecido em 3.2. Nos casos específicos da concorrência a partir da Política de Ações Afirmativas (cotas), as bancas de recursos já estão previstas nos itens 7.7 e 7.7.1 deste edital. 5.2 Ao resultado das inscrições indeferidas e resultado final caberá recurso, devidamente fundamentado, enviado para CPS, conforme cronograma estabelecido em 3.2. 5.3. A documentação do recurso deverá ser enviada, exclusivamente, via e-mail selecaopgac@uems.br para a CPS do Programa de Pós-Graduação em Agronomia – Sustentabilidade na Agricultura, Unidade Universitária de Cassilândia. 5.4. A CPS, no prazo de até dois dias úteis proferirá sua decisão por escrito e de forma fundamentada, indicando os motivos que acolhem ou não os argumentos levantados pelo candidato. A decisão da CPS será enviada por e-mail e publicada na HomePage do Programa. 5.5. Da decisão da CPS que não acolher os argumentos levantados pelo candidato, não caberá pedido de recurso à autoridade hierárquica, salvo se houver denúncia de que ela não foi proferida na forma escrita ou deixou de ser fundamentada, hipótese em que será interposto na forma de pedido de reconsideração, e dirigida a Coordenação do Programa. 5.6. O pedido de reconsideração que buscar rediscutir os argumentos propostos no recurso será indeferido pela CPS em razão da perda do direito de recorrer. 5.7. Ao constatar que a CPS não proferiu sua decisão de forma escrita ou deixou de fundamentá-la, a Coordenação do Programa encaminhará o pedido de reconsideração para a CPS proferir sua decisão no modo descrito no item 5.4. 6. Das Vagas e Classificação 6.1. Será ofertado o quantitativo de até 16 (dezesseis) vagas, as quais serão preenchidas por ordem decrescente de classificação final, atendidas as normas institucionais em relação ao regime de cotas adotado pela Política de Ações Afirmativas, na forma do quadro abaixo: Total de vagas 16
-
-Ampla Concorrência 10
-
-Indígenas (10%) 2
-
-Negros/ as
-
-Pessoas com deficiência
-
-(20%) 3
-
-(5%) 1
-
-Quilombolas (5%)
-
-Travestis/ Transexuais
-
-(5%) 1
-
-6.2. O preenchimento das vagas está condicionado à pontuação obtida pelos candidatos no processo seletivo. 6.3. As vagas não preenchidas em uma modalidade poderão ser remanejadas para as outras, exceto as sobrevagas destinadas aos(às) candidatos(as) Quilombolas e Travestis/Transexuais. 7. Da Política de Ações Afirmativas 7.1. O presente processo seletivo reger-se-á pela política de ações afirmativas para pessoas negras (pretas e pardas), indígenas, com deficiência, quilombolas, travestis e transexuais, nos termos da Deliberação CPPG/CEPEUEMS Nº 231, de 28 de agosto de 2018 e suas alterações. Do total das vagas oferecidas no presente edital, reservar-se-ão vagas, nas seguintes proporções:
-
-I – 20% (vinte por cento) para candidatos(as) negros(as);
-
-II – 10% (dez por cento) para candidatos(as) indígenas;
-
-III – 5% (cinco por cento) para candidatos(as) com deficiência; A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
 Diário Oficial Eletrônico n. 12.267
 
@@ -2281,323 +1391,213 @@ d) o candidato deverá apresentar documento comprobatório expedido pela Justiç
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 50
 
-1 de setembro de 2026
+10. Das Disposições Finais
 
-Página 50
+10.1 O/A candidato/a autoriza o tratamento de seus dados e informações de acordo com o que dispõe a Lei Federal nº. 13.709/2018 - Lei Geral de Proteção de Dados Pessoais (LGPD).
 
-10. Das Disposições Finais 10.1 O/A candidato/a autoriza o tratamento de seus dados e informações de acordo com o que dispõe a Lei Federal nº. 13.709/2018 - Lei Geral de Proteção de Dados Pessoais (LGPD). 10.2. A qualquer tempo poder-se-á cancelar a inscrição e a matrícula do/a candidato/a, caso seja comprovada qualquer falsidade nas declarações e/ou a utilização de meios ilícitos nos documentos apresentados. 10.3. É de inteira responsabilidade dos/as candidatos/as a consulta dos resultados, o cumprimento dos prazos estabelecidos neste edital, bem como, o acompanhamento de eventuais alterações por meio da página do Programa, no endereço eletrônico https://www.uems.br/ppg/pgac/Processo-Seletivo 10.4. Quaisquer dúvidas e informações suplementares poderão ser respondidas pela Secretaria Acadêmica do Programa de Pós-Graduação em Agronomia – Sustentabilidade na Agricultura através do e-mail: selecaopgac@uems.br ou pelo Telefone /WhatsApp (67) 3596-7608. 10.5. Os casos omissos, neste edital, serão resolvidos pela Comissão do Processo Seletivo (CPS). Cassilândia-MS, 01 de setembro de 2026. Prof. Dr. Edilson Costa Presidente da Comissão do Processo Seletivo
+10.2. A qualquer tempo poder-se-á cancelar a inscrição e a matrícula do/a candidato/a, caso seja comprovada qualquer falsidade nas declarações e/ou a utilização de meios ilícitos nos documentos apresentados.
 
-ANEXO I – FORMULÁRIO DE INSCRIÇÃO – Edital nº 21/2026 – PGAC/UEMS 1. DADOS PESSOAIS Nome: Filiação: Data de Nascimento: __/__/____ Local do nascimento: RG: Órgão Emissor/Estado: Data de Exp.__/__/____ Estado civil: CPF: Título de eleitor: N°: Zona: Seção: Inscrição para concorrer: ( ) Vagas Gerais – Ampla Concorrência ( ) Regime de Cotas No caso de inscrição para o Regime de Cotas, especificar: 1. Negro ( ) pretos ( ) pardos 2. ( ) Indígena 3. ( ) Quilombola 4. ( ) Transexuais e Travestis 5. Pessoa com Deficiência ( ) Deficiência Física (paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia, amputação ou ausência de membro, paralisia cerebral, nanismo, membros com deformidade congênita ou adquirida); ( ) Deficiência Visual (cegueira, baixa visão); ( ) Deficiência auditiva (perda bilateral, parcial ou total); ( ) Deficiência Surdocegueira; ( ) Deficiência Múltipla; ( ) Pessoas com transtornos globais do desenvolvimento (Transtorno do espectro autista); ( ) Pessoas com altas habilidades/superdotação. 2. ENDEREÇO Rua/Av.: Bairro: Cidade: Estado: CEP: DDD/Tel. Fixo: (__) _________ DDD/Tel. Cel.: (__) _________ E-mail: 3. ATIVIDADE PROFISSIONAL ATUAL Trabalha? ( ) Não ( ) Sim Cargo: Empresa/Instituição: Telefone: Endereço: Cidade/Estado/País: CEP: Se selecionado, manterá vínculo empregatício? ( ) Sim ( ) Não Liberação: ( ) Parcial ( ) Integral 4. BOLSA DE ESTUDOS Solicito a inscrição para concorrer a uma Bolsa de Estudos do Programa ( )Sim ( ) Não
+10.3. É de inteira responsabilidade dos/as candidatos/as a consulta dos resultados, o cumprimento dos prazos estabelecidos neste edital, bem como, o acompanhamento de eventuais alterações por meio da página do Programa, no endereço eletrônico https://www.uems.br/ppg/pgac/Processo-Seletivo
+
+10.4. Quaisquer dúvidas e informações suplementares poderão ser respondidas pela Secretaria Acadêmica do Programa de Pós-Graduação em Agronomia – Sustentabilidade na Agricultura através do e-mail: selecaopgac@uems.br ou pelo Telefone /WhatsApp (67) 3596-7608.
+
+10.5. Os casos omissos, neste edital, serão resolvidos pela Comissão do Processo Seletivo (CPS).
+
+Cassilândia-MS, 01 de setembro de 2026.
+
+Prof. Dr. Edilson Costa Presidente da Comissão do Processo Seletivo
+
+| ANEXO I – FORMULÁRIO DE INSCRIÇÃO – Edital nº 21/2026 – PGAC/UEMS |  |
+| --- | --- |
+| 1. DADOS PESSOAIS |  |
+| Nome: |  |
+| Filiação: |  |
+| Data de Nascimento: __/__/____ Local do nascimento: |  |
+| RG: Órgão Emissor/Estado: Data de Exp.__/__/____ |  |
+| Estado civil: CPF: |  |
+| Título de eleitor: N°: Zona: Seção: |  |
+| Inscrição para concorrer: |  |
+| ( ) Vagas Gerais – Ampla Concorrência ( ) Regime de Cotas |  |
+| No caso de inscrição para o Regime de Cotas, especificar: 1. Negro ( ) pretos ( ) pardos 2. ( ) Indígena 3. ( ) Quilombola 4. ( ) Transexuais e Travestis 5. Pessoa com Deficiência ( ) Deficiência Física (paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia, amputação ou ausência de membro, paralisia cerebral, nanismo, membros com deformidade congênita ou adquirida); ( ) Deficiência Visual (cegueira, baixa visão); ( ) Deficiência auditiva (perda bilateral, parcial ou total); ( ) Deficiência Surdocegueira; ( ) Deficiência Múltipla; ( ) Pessoas com transtornos globais do desenvolvimento (Transtorno do espectro autista); ( ) Pessoas com altas habilidades/superdotação. |  |
+| 2. ENDEREÇO |  |
+| Rua/Av.: Bairro: |  |
+| Cidade: Estado: CEP: |  |
+| DDD/Tel. Fixo: (__) _________ DDD/Tel. Cel.: (__) _________ |  |
+| E-mail: |  |
+| 3. ATIVIDADE PROFISSIONAL ATUAL |  |
+| Trabalha? ( ) Não ( ) Sim | Cargo: |
+| Empresa/Instituição: | Telefone: |
+| Endereço: |  |
+| Cidade/Estado/País: | CEP: |
+| Se selecionado, manterá vínculo empregatício? ( ) Sim ( ) Não |  |
+| Liberação: ( ) Parcial ( ) Integral |  |
+| 4. BOLSA DE ESTUDOS |  |
+| Solicito a inscrição para concorrer a uma Bolsa de Estudos do Programa ( )Sim ( ) Não |  |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 51
 
-1 de setembro de 2026
+O candidato que optar por solicitar bolsa de estudo DECLARA estar ciente de que deverá cumprir as normas vigentes do Programa de Demanda Social da CAPES/DS, dos demais órgãos de fomento e as normas vigentes que regem a distribuição de Bolsas do Programa de Pós-Graduação Stricto Sensu em Agronomia – Sustentabilidade na Agricultura. 5. ORIENTADOR PRETENDIDO* 1º Opção: 2º Opção: *O candidato deverá sugerir dois possíveis orientadores. OBS: O candidato pode obter maiores informações, bem como acessar o currículo na Plataforma Lattes dos possíveis orientadores no seguinte endereço eletrônico: https://www.uems.br/ppg/pgac/Corpo- Docente
 
-Página 51
+Docentes orientadores: Prof. Dr. Carlos Eduardo da Silva Oliveira Prof. Dr. Cássio de Castro Seron Prof. Dr. Edilson Costa Prof. Dr. Eduardo Pradi Vendruscolo Profª. Drª. Eliana Duarte Cardoso Binotti Profª. Drª. Fernanda Pacheco de Almeida Prado Bortolheiro Prof. Dr. Flávio Ferreira da Silva Binotti Prof. Dr. Gustavo Haralampidou da Costa Vieira Prof. Dr. Jorge González Aguilera Prof. Dr. Murilo Battistuzzi Martins Prof. Dr. Renato Lustosa Sobrinho Prof. Dr. Rogério Soares de Freitas Prof. Dr. Sebastião Ferreira de Lima Prof. Dr. Sérgio Roberto Rodrigues Prof. Dr. Tiago Zoz Prof. Dr. Wellingthon da Silva Guimarães Júnnyor
 
-O candidato que optar por solicitar bolsa de estudo DECLARA estar ciente de que deverá cumprir as normas vigentes do Programa de Demanda Social da CAPES/DS, dos demais órgãos de fomento e as normas vigentes que regem a distribuição de Bolsas do Programa de Pós-Graduação Stricto Sensu em Agronomia – Sustentabilidade na Agricultura. 5. ORIENTADOR PRETENDIDO* 1º Opção: 2º Opção: *O candidato deverá sugerir dois possíveis orientadores. OBS: O candidato pode obter maiores informações, bem como acessar o currículo na Plataforma Lattes dos possíveis orientadores no seguinte endereço eletrônico: https://www.uems.br/ppg/pgac/CorpoDocente Docentes orientadores: Prof. Dr. Carlos Eduardo da Silva Oliveira Prof. Dr. Cássio de Castro Seron Prof. Dr. Edilson Costa Prof. Dr. Eduardo Pradi Vendruscolo Profª. Drª. Eliana Duarte Cardoso Binotti Profª. Drª. Fernanda Pacheco de Almeida Prado Bortolheiro Prof. Dr. Flávio Ferreira da Silva Binotti Prof. Dr. Gustavo Haralampidou da Costa Vieira Prof. Dr. Jorge González Aguilera Prof. Dr. Murilo Battistuzzi Martins Prof. Dr. Renato Lustosa Sobrinho Prof. Dr. Rogério Soares de Freitas Prof. Dr. Sebastião Ferreira de Lima Prof. Dr. Sérgio Roberto Rodrigues Prof. Dr. Tiago Zoz Prof. Dr. Wellingthon da Silva Guimarães Júnnyor O solicitante declara formalmente que está ciente do disposto nos artigos 297 e 299 do Código Penal Brasileiro (http://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado). Li e estou de acordo com a declaração acima e com o Edital nº 21/2026/PGAC/UEMS de 01 de setembro de 2026. 7. DECLARAÇÃO Declaro estar ciente e de acordo com os termos do Edital nº 21/2026 – PGAC/UEMS e que, em caso de reprovação, os documentos exigidos para inscrição deverão ser retirados junto à Secretaria do PGAC, no prazo de 60 dias após a divulgação do resultado final, uma vez que após o prazo estipulado os documentos serão descartados. Declaro, ainda, ciência de que em hipótese alguma haverá reembolso ou devolução da taxa de inscrição.
+O solicitante declara formalmente que está ciente do disposto nos artigos 297 e 299 do Código Penal Brasileiro (http://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado). Li e estou de acordo com a declaração acima e com o Edital nº 21/2026/PGAC/UEMS de 01 de setembro de 2026. 7. DECLARAÇÃO Declaro estar ciente e de acordo com os termos do Edital nº 21/2026 – PGAC/UEMS e que, em caso de reprovação, os documentos exigidos para inscrição deverão ser retirados junto à Secretaria do PGAC, no prazo de 60 dias após a divulgação do resultado final, uma vez que após o prazo estipulado os documentos serão descartados. Declaro, ainda, ciência de que em hipótese alguma haverá reembolso ou devolução da taxa de inscrição.
 
 XXXXX-MS, _____ de ____________ de 202___.
 
-__________________________________ Assinatura do (a) candidato (a)
+__________________________________
 
-ANEXO II – Pontuação do Curriculum Lattes UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL
+Assinatura do (a) candidato (a)
 
-UNIDADE UNIVERSITÁRIA DE CASSILÂNDIA PROGRAMA DE PÓS-GRADUAÇÃO EM AGRONOMIA SUSTENTABILIDADE NA AGRICULTURA Planilha de Pontuação do Currículo Lattes - Seleção de Candidato Serão consideradas apenas as atividades realizadas a partir de 2023 Nome: CPF R.G.
+ANEXO II – Pontuação do Curriculum Lattes
 
-Data
-
-Instrução: Preencher somente os campos em branco ITEM
-
-PRODUÇÃO BIBLIOGRÁFICA
-
-QUANTIDADE
-
-PESO
-
-PONTOS
+| UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL UNIDADE UNIVERSITÁRIA DE CASSILÂNDIA PROGRAMA DE PÓS-GRADUAÇÃO EM AGRONOMIA SUSTENTABILIDADE NA AGRICULTURA |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Planilha de Pontuação do Currículo Lattes - Seleção de Candidato |  |  |  |  |
+| Serão consideradas apenas as atividades realizadas a partir de 2023 |  |  |  |  |
+| Nome: |  |  |  |  |
+| CPF |  |  |  |  |
+| R.G. |  |  | Data |  |
+| Instrução: Preencher somente os campos em branco |  |  |  |  |
+| ITEM | PRODUÇÃO BIBLIOGRÁFICA | QUANTIDADE | PESO | PONTOS |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-1 de setembro de 2026
-
-Diário Oficial Eletrônico n. 12.267
-
-Página 52
-
-Artigos Completos Publicados em Periódicos com Percentis Web of Science ou Scopus (Ano base 2025) 1.1
-
-Percentis ≥ 87,5
-
-8.00
-
-0.0
-
-1.2
-
-Percentis ≥ 75,0 a < 87,5
-
-7.00
-
-0.0
-
-1.3
-
-Percentis ≥ 62,5 a < 75,0
-
-6.00
-
-0.0
-
-1.4
-
-Percentis ≥ 50,0 a < 62,5
-
-5.00
-
-0.0
-
-1.5
-
-Percentis ≥ 37,5 a < 50,0
-
-4.00
-
-0.0
-
-1.6
-
-Percentis ≥ 25,0 a < 37,5
-
-3.00
-
-0.0
-
-1.7
-
-Percentis ≥ 12,5 a < 25,0
-
-2.00
-
-0.0
-
-1.8
-
-Percentis ≥ 0,1 a < 12,5
-
-1.00
-
-0.0
-
-Livros e Capitulos de Livros publicados 2.1
-
-Capítulos de Livros na Área de Ciências Agrárias
-
-0.70
-
-0.0
-
-2.2
-
-Autoria de Livros na Área de Ciências Agrárias
-
-1.50
-
-0.0
-
-3.1
-
-Trabalhos em Congressos Científicos
-
-0.40
-
-0.00
-
-3.2
-
-Trabalhos em outros Eventos Científicos: Simpósios, Encontros, Semana Acadêmicas, etc...
-
-0.20
-
-0.00
-
-1.00
-
-0.00
-
-5.00
-
-0.00
-
-Trabalhos em Anais de Congresso
-
-Outras produções bibliográficas 4.1
-
-Autoria de boletins técnicos, apostilas ou afins (na área) PRODUÇÃO TÉCNICA Produções e Patentes
-
-5.1
-
-Inovação Tecnológica (Patentes, softwares, desenvolvimento de produtos e processos) Curso ou Palestra Ministrados
-
-6.1
-
-Palestra ou Seminário Proferido na Área de Ciências Agrárias
-
-0.50
-
-0.00
-
-6.2
-
-Curso Técnico Ministrado na Área de Ciências Agrárias
-
-1.00
-
-0.00
-
-EVENTOS 7.1
-
-Participação em Cursos Técnicos de Curta Duração na Área (mínimo de 10 horas) (OUVINTE)
-
-0.50
-
-0.00
-
-7.2
-
-Participação em Palestra (OUVINTE)
-
-0.20
-
-0.00
-
-7.3
-
-Participação em Congressos Científicos na Área (OUVINTE)
-
-0.50
-
-0.00
-
-1.00
-
-0.00
-
-Eventos
-
-Técnico-
-
-BANCAS 8.1
-
-Participação em Bancas Examinadoras (Graduação) TREINAMENTOS E ATUAÇÃO PROFISSIONAL Pesquisa
-
-9.1
-
-Iniciação Científica ou Inovação Tecnológica com Bolsa (Certificada pela Instituição, por Ano)
-
-2.00
-
-0.00
-
-9.2
-
-Iniciação Científica ou Inovação Tecnológica sem Bolsa (Certificada pela Instiruição, por Ano)
-
-1.00
-
-0.00
-
-9.3
-
-Curso de Especialização “Latu sensu”
-
-2.00
-
-0.00
-
-9.4
-
-Disciplinas Cursadas como Aluno Especial em Programas de Pós-Graduação em Agronomia e areas afins
-
-1.00
-
-0.00
-
-1.00
-
-0.00
-
-Ensino e Extensão 10.1
-
-Bolsista de Extensão (Certificado pela Instituição, por Ano)
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 52
+
+| Artigos Completos Publicados em Periódicos com Percentis Web of Science ou Scopus (Ano base 2025) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| 1.1 | Percentis ≥ 87,5 |  | 8.00 | 0.0 |
+| 1.2 | Percentis ≥ 75,0 a &lt; 87,5 |  | 7.00 | 0.0 |
+| 1.3 | Percentis ≥ 62,5 a &lt; 75,0 |  | 6.00 | 0.0 |
+| 1.4 | Percentis ≥ 50,0 a &lt; 62,5 |  | 5.00 | 0.0 |
+| 1.5 | Percentis ≥ 37,5 a &lt; 50,0 |  | 4.00 | 0.0 |
+| 1.6 | Percentis ≥ 25,0 a &lt; 37,5 |  | 3.00 | 0.0 |
+| 1.7 | Percentis ≥ 12,5 a &lt; 25,0 |  | 2.00 | 0.0 |
+| 1.8 | Percentis ≥ 0,1 a &lt; 12,5 |  | 1.00 | 0.0 |
+| Livros e Capitulos de Livros publicados |  |  |  |  |
+| 2.1 | Capítulos de Livros na Área de Ciências Agrárias |  | 0.70 | 0.0 |
+| 2.2 | Autoria de Livros na Área de Ciências Agrárias |  | 1.50 | 0.0 |
+| Trabalhos em Anais de Congresso |  |  |  |  |
+| 3.1 | Trabalhos em Congressos Científicos |  | 0.40 | 0.00 |
+| 3.2 | Trabalhos em outros Eventos Científicos: Simpósios, Encontros, Semana Acadêmicas, etc... |  | 0.20 | 0.00 |
+| Outras produções bibliográficas |  |  |  |  |
+| 4.1 | Autoria de boletins técnicos, apostilas ou afins (na área) |  | 1.00 | 0.00 |
+| PRODUÇÃO TÉCNICA |  |  |  |  |
+| Produções e Patentes |  |  |  |  |
+| 5.1 | Inovação Tecnológica (Patentes, softwares, desenvolvimento de produtos e processos) |  | 5.00 | 0.00 |
+| Curso ou Palestra Ministrados |  |  |  |  |
+| 6.1 | Palestra ou Seminário Proferido na Área de Ciências Agrárias |  | 0.50 | 0.00 |
+| 6.2 | Curso Técnico Ministrado na Área de Ciências Agrárias |  | 1.00 | 0.00 |
+| EVENTOS |  |  |  |  |
+| 7.1 | Participação em Cursos Técnicos de Curta Duração na Área (mínimo de 10 horas) (OUVINTE) |  | 0.50 | 0.00 |
+| 7.2 | Participação em Palestra (OUVINTE) |  | 0.20 | 0.00 |
+| 7.3 | Participação em Congressos e Eventos Técnico- Científicos na Área (OUVINTE) |  | 0.50 | 0.00 |
+| BANCAS |  |  |  |  |
+| 8.1 | Participação em Bancas Examinadoras (Graduação) |  | 1.00 | 0.00 |
+| TREINAMENTOS E ATUAÇÃO PROFISSIONAL |  |  |  |  |
+| Pesquisa |  |  |  |  |
+| 9.1 | Iniciação Científica ou Inovação Tecnológica com Bolsa (Certificada pela Instituição, por Ano) |  | 2.00 | 0.00 |
+| 9.2 | Iniciação Científica ou Inovação Tecnológica sem Bolsa (Certificada pela Instiruição, por Ano) |  | 1.00 | 0.00 |
+| 9.3 | Curso de Especialização “Latu sensu” |  | 2.00 | 0.00 |
+| 9.4 | Disciplinas Cursadas como Aluno Especial em Programas de Pós-Graduação em Agronomia e areas afins |  | 1.00 | 0.00 |
+| Ensino e Extensão |  |  |  |  |
+| 10.1 | Bolsista de Extensão (Certificado pela Instituição, por Ano) |  | 1.00 | 0.00 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 53
 
-1 de setembro de 2026
-
-Página 53
-
-10.2
-
-Monitoria Acadêmica (Certificada pela Instituição, por Semestre)
-
-0.50
-
-0.00
-
-10.3
-
-Estágio não Curricular em Instituição/Empresa de Pesquisa
-
-1.00
-
-0.00
-
-TOTAL
-
-0.00
+| 10.2 | Monitoria Acadêmica (Certificada pela Instituição, por Semestre) |  | 0.50 | 0.00 |
+| --- | --- | --- | --- | --- |
+| 10.3 | Estágio não Curricular em Instituição/Empresa de Pesquisa |  | 1.00 | 0.00 |
+|  |  |  | TOTAL 0.00 |  |
 
 Local e Data
 
 Assinatura do candidato
 
-ANEXO III - AUTODECLARAÇÃO - vagas reservadas para transexuais e travestis Nome do(a) candidato(a): __________________________________________________________ CPFnº: ____________________________ Declaro, para os fins de concorrer às vagas reservadas para transexuais e travestis no Processo Seletivo do Programa de Pós-Graduação em Agronomia (PGAC), Área de Concentração: Sustentabilidade na Agricultura, Unidade Universitária de Cassilândia – ingresso no 1º semestre de 2027, que estou ciente de que as informações prestadas nesta declaração são de minha inteira responsabilidade e, se for detectada inveracidade na declaração, serei eliminado do Processo Seletivo, sem excluir outras responsabilidades. ______________________________________ Assinatura do(a) candidato(a) EDITAL Nº 280/2026 – PRODHS/UEMS CONVOCAÇÃO PARA CONTRATAÇÃO TEMPORÁRIA DE PROFESSOR DE ENSINO SUPERIOR A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL DA UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL, no uso de suas atribuições legais, CONVOCA os candidatos aprovados no Processo Seletivo para contratação para o cargo de Professor de Ensino Superior, homologado através dos Editais, conforme anexo, para contratação temporária. O candidato deverá remeter os documentos, relacionados no link https://www.uems.br/pro-reitoria/prodhs/Divisao-de-Recursos-Humanos/Setor-de-Contratos-Docentes, nos endereços estabelecidos e prazo acordado pela Pró-Reitoria de Desenvolvimento Humano e Social (PRODHS) - Dourados. Se o candidato não cumprir o estabelecido, entende-se que não tem interesse em assumir as aulas. DOS REQUISITOS PARA CONTRATAÇÃO: São requisitos exigidos para a contratação: a) ser brasileiro nato ou naturalizado; b) se do sexo masculino, estar quite com as obrigações militares; c) estar quite com as obrigações eleitorais; d) gozar de boa saúde e estar capacitado física e mentalmente para o exercício das atribuições do cargo e) possuir a formação acadêmica solicitada; f) se estrangeiro, possuir passaporte atualizado com visto de permanência que permita o exercício de atividade laborativa no Brasil. DOS IMPEDIMENTOS À CONTRATAÇÃO: Estão impedidos de serem convocados os candidatos: a) ocupantes de cargo, de emprego, ou de função pública federal, estadual, municipal, ou do Distrito Federal, abrangendo autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo Poder Público, em licença para tratamento de interesses particulares ou licença semelhante; b) servidor aposentado em dois cargos, por invalidez, ou por aposentadoria compulsória (federal, estadual ou municipal); c) ocupantes de cargo, emprego ou função em regime de dedicação exclusiva; d) que mantenham dois vínculos com o serviço público, independentemente da soma das cargas horárias decorrentes desses vínculos; e) militar na ativa; f) que na soma dos contratos ultrapasse 2 anos de vínculo, ininterrupto de 6 meses, com a UEMS (exceto por motivo de licença maternidade). Dourados, 31 de agosto de 2026. VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social – UEMS
+ANEXO III - AUTODECLARAÇÃO - vagas reservadas para transexuais e travestis
+
+Nome do(a) candidato(a): __________________________________________________________ CPFnº: ____________________________
+
+Declaro, para os fins de concorrer às vagas reservadas para transexuais e travestis no Processo Seletivo do Programa de Pós-Graduação em Agronomia (PGAC), Área de Concentração: Sustentabilidade na Agricultura, Unidade Universitária de Cassilândia – ingresso no 1º semestre de 2027, que estou ciente de que as informações prestadas nesta declaração são de minha inteira responsabilidade e, se for detectada inveracidade na declaração, serei eliminado do Processo Seletivo, sem excluir outras responsabilidades.
+
+______________________________________
+
+Assinatura do(a) candidato(a)
+
+EDITAL Nº 280/2026 – PRODHS/UEMS CONVOCAÇÃO PARA CONTRATAÇÃO TEMPORÁRIA DE PROFESSOR DE ENSINO SUPERIOR A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL DA UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL, no uso de suas atribuições legais, CONVOCA os candidatos aprovados no Processo Seletivo para con- tratação para o cargo de Professor de Ensino Superior, homologado através dos Editais, conforme anexo, para contratação temporária. O candidato deverá remeter os documentos, relacionados no link https://www.uems.br/pro-reitoria/prodhs/Di- visao-de-Recursos-Humanos/Setor-de-Contratos-Docentes, nos endereços estabelecidos e prazo acordado pela Pró-Reitoria de Desenvolvimento Humano e Social (PRODHS) - Dourados. Se o candidato não cumprir o estabe- lecido, entende-se que não tem interesse em assumir as aulas. DOS REQUISITOS PARA CONTRATAÇÃO: São requisitos exigidos para a contratação: a) ser brasileiro nato ou naturalizado; b) se do sexo masculino, estar quite com as obrigações militares; c) estar quite com as obrigações eleitorais; d) gozar de boa saúde e estar capacitado física e mentalmente para o exercício das atribuições do cargo e) possuir a formação acadêmica so- licitada; f) se estrangeiro, possuir passaporte atualizado com visto de permanência que permita o exercício de atividade laborativa no Brasil. DOS IMPEDIMENTOS À CONTRATAÇÃO: Estão impedidos de serem convocados os candidatos: a) ocupantes de cargo, de emprego, ou de função públi- ca federal, estadual, municipal, ou do Distrito Federal, abrangendo autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo Poder Público, em licença para tratamento de interesses particulares ou licença semelhante; b) servidor aposentado em dois cargos, por invalidez, ou por aposentadoria compulsória (federal, estadual ou municipal); c) ocupantes de cargo, emprego ou função em regime de dedicação exclusiva; d) que mantenham dois vínculos com o serviço público, independentemente da soma das cargas horárias decorrentes desses vínculos; e) militar na ativa; f) que na soma dos contratos ultrapasse 2 anos de vínculo, ininterrupto de 6 meses, com a UEMS (exceto por motivo de licença maternidade).
+
+Dourados, 31 de agosto de 2026.
+
+VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social – UEMS
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 54
 
-1 de setembro de 2026
+ANEXO I – EDITAL Nº 280/2026 – PRODHS/UEMS – CONTRATAÇÃO TEMPORÁRIA PRODHS – Encaminhar documentos via e-mail até: 02 de setembro de 2026
 
-Página 54
+EDITAL de Seleção nº. 92/2025 – PRODHS/PROE, de 06/10/2025 – D.O. nº 11.958 de 07/10/2025, p. 211; EDITAL de Homologação nº. 73/2025 – RTR/UEMS, de 27/11/2025 – D.O. nº 12.012 de 03/12/2025, p. 144.
 
-ANEXO I – EDITAL Nº 280/2026 – PRODHS/UEMS – CONTRATAÇÃO TEMPORÁRIA PRODHS – Encaminhar documentos via e-mail até: 02 de setembro de 2026 EDITAL de Seleção nº. 92/2025 – PRODHS/PROE, de 06/10/2025 – D.O. nº 11.958 de 07/10/2025, p. 211; EDITAL de Homologação nº. 73/2025 – RTR/UEMS, de 27/11/2025 – D.O. nº 12.012 de 03/12/2025, p. 144. CANDIDATO(A) Área Curso/Unidade CH TATIANA SOUZA DO AMARAL Ciências BiCiências Biológicas / Substituir: LILIAN GIACOMINI CRUZ ZUCCHINI / Motivo: LI18h ológicas Campo Grande CENÇA SAÚDE; Período: 02/09/26 a 30/09/26 Edital nº 46/2026-RTR/UEMS Homologa o Resultado Final da Seleção de Docentes, destinada à contratação temporária. O Reitor da Universidade Estadual de Mato Grosso do Sul, no uso de suas atribuições, e consoante ao disposto no item 7.3 do Edital nº 39/2026 - PRODHS/PROE/UEMS, de 03 de agosto de 2026, Unidade Universitária de Cassilândia, conforme segue: RESOLVE:
+CANDIDATO(A) Área Curso/Unidade CH TATIANA SOUZA DO AMARAL Substituir: LILIAN GIACOMINI CRUZ ZUCCHINI / Motivo: LI- CENÇA SAÚDE; Período: 02/09/26 a 30/09/26
 
-**Art. 1°** Homologar o Resultado Final da Seleção de Docentes, destinada à contratação, para atribuição de aulas temporárias, aberta pelo Edital Nº 39/2026 - PRODHS/PROE/UEMS, publicado no Diário Oficial Eletrônico nº 12.238 de 04 de agosto de 2026, páginas 198 a 210, Unidade Universitária de Cassilândia, conforme segue: ÁREA DE CONHECIMENTO: Zootecnia
+Ciências Bi-
 
-Letícia Zamberlan Pistillo
+Ciências Biológicas /
 
-Nome
+Campo Grande 18h
 
-Nota final 12,35
+ológicas
 
-Classificação 1º
+Edital nº 46/2026-RTR/UEMS
 
-**Art. 2°** A nota final é a soma das notas da prova didática e de títulos em conformidade com o item 11.1 do Edital nº 39/2026 – PRODHS/PROE/UEMS, de 03 de agosto de 2026, da Unidade Universitária de Cassilândia.
+Homologa o Resultado Final da Seleção de Docentes, destinada à contratação temporária.
 
-**Art. 3°** A chamada do candidato será efetivada pela Pró-Reitoria de Desenvolvimento Humano e Social – PRODHS quando do surgimento de vagas.
+O Reitor da Universidade Estadual de Mato Grosso do Sul, no uso de suas atribuições, e consoante ao disposto no item 7.3 do Edital nº 39/2026 - PRODHS/PROE/UEMS, de 03 de agosto de 2026, Unidade Universitária de Cassilândia, conforme segue:
 
-**Art. 4°** A presente seleção será válida para o ano letivo de 2026, podendo no interesse da UEMS, ser prorrogada por mais um ano letivo.
+RESOLVE:
 
-**Art. 5°** Este Edital entra em vigor na data de sua publicação. Dourados, MS, 31 de agosto de 2026. LAÉRCIO ALVES DE CARVALHO Reitor - UEMS EDITAL Nº 02/2026 - COMISSÃO ORGANIZADORA DE SELEÇÃO DE DOCENTES SELEÇÃO DE DOCENTES DESTINADA À CONTRATAÇÃO TEMPORÁRIA DA UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL A Comissão Organizadora da Seleção de Docentes, destinada à contratação temporária, constituída pela PORTARIA “P”/ UEMS no. 1177, de 03 de outubro de 2025, torna público o seguinte: para conhecimento dos interessados, a convocação à banca de verificação fenotípica. 1. FICAM CONVOCADOS(AS) os(as) candidatos(as), referentes aos editais abaixo relacionados, a comparecer virtualmente, na data, horário (oficial do Estado de Mato Grosso do Sul) e endereço estabelecido para a realização da banca de verificação fenotípica. O não comparecimento implicará a eliminação do(a) candidato(a) ao pleito da reserva de vaga para negro da Seleção Docente. CANDIDATO(A) Mariana Conceição de Souza Tiago Paula da Silva
+Art. 1° Homologar o Resultado Final da Seleção de Docentes, destinada à contratação, para atribuição de aulas temporárias, aberta pelo Edital Nº 39/2026 - PRODHS/PROE/UEMS, publicado no Diário Oficial Eletrônico nº 12.238 de 04 de agosto de 2026, páginas 198 a 210, Unidade Universitária de Cassilândia, conforme segue:
 
-EDITAL 40/2026-PRODHS/PROE/UEMS
+ÁREA DE CONHECIMENTO: Zootecnia
+
+| Nome | Nota final | Classificação |
+| --- | --- | --- |
+| Letícia Zamberlan Pistillo | 12,35 | 1º |
+
+Art. 2° A nota final é a soma das notas da prova didática e de títulos em conformidade com o item 11.1 do Edital nº 39/2026 – PRODHS/PROE/UEMS, de 03 de agosto de 2026, da Unidade Universitária de Cassilândia.
+
+Art. 3° A chamada do candidato será efetivada pela Pró-Reitoria de Desenvolvimento Humano e Social – PRODHS quando do surgimento de vagas.
+
+Art. 4° A presente seleção será válida para o ano letivo de 2026, podendo no interesse da UEMS, ser prorrogada por mais um ano letivo.
+
+Art. 5° Este Edital entra em vigor na data de sua publicação.
+
+Dourados, MS, 31 de agosto de 2026.
+
+LAÉRCIO ALVES DE CARVALHO
+
+Reitor - UEMS
+
+EDITAL Nº 02/2026 - COMISSÃO ORGANIZADORA DE SELEÇÃO DE DOCENTES
+
+SELEÇÃO DE DOCENTES DESTINADA À CONTRATAÇÃO TEMPORÁRIA DA UNIVERSIDADE ESTADUAL DE MATO
+
+GROSSO DO SUL
+
+A Comissão Organizadora da Seleção de Docentes, destinada à contratação temporária, constituída pela PORTARIA “P”/ UEMS no. 1177, de 03 de outubro de 2025, torna público o seguinte: para conhecimento dos interessados, a convocação à banca de verificação fenotípica.
+
+1. FICAM CONVOCADOS(AS) os(as) candidatos(as), referentes aos editais abaixo relacionados, a comparecer virtualmente, na data, horário (oficial do Estado de Mato Grosso do Sul) e endereço estabelecido para a realização da banca de verificação fenotípica. O não comparecimento implicará a eliminação do(a) candidato(a) ao pleito da reserva de vaga para negro da Seleção Docente.
+
+| CANDIDATO(A) | EDITAL |
+| --- | --- |
+| Mariana Conceição de Souza | 40/2026-PRODHS/PROE/UEMS |
+| Tiago Paula da Silva |  |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -2633,71 +1633,148 @@ Edital nº 018/2026 PGRN/UEMS, de 31 de agosto de 2026. ABERTURA DE INSCRIÇÕES
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 56
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 56
 
 e monitoramento de recursos naturais. Para tanto, o PGRN está estruturado em quatro linhas de pesquisa:
 
-a) Ecologia e Conservação da Biodiversidade;
+a) Ecologia e Conservação da Biodiversidade; b) Bioprospecção, Biotecnologia e Desenvolvimento de Bioprodutos; c) Tecnologias e Inovação em Recursos Naturais; d) Sociedade, Cultura e Recursos Naturais.
 
-b) Bioprospecção, Biotecnologia e Desenvolvimento de Bioprodutos;
+As descrições das linhas de pesquisa estão disponíveis no site PGRN, menu “PROGRAMA”, opção “Linhas de Pesquisa” (https://www.uems.br/ppg/pgrn/ESTRUTURA-DO-PGRN/Linhas-de-Pesquisa).
 
-c) Tecnologias e Inovação em Recursos Naturais;
+1. Das Vagas, da capacidade de orientação e da Classificação 1.1. Serão disponibilizadas até 21 (vinte e uma) vagas para ingresso no Mestrado e até 21 (vinte e uma) vagas para ingresso no Doutorado, distribuídas conforme detalhamento no item 1.1.1.
 
-d) Sociedade, Cultura e Recursos Naturais. As descrições das linhas de pesquisa estão disponíveis no site PGRN, menu “PROGRAMA”, opção “Linhas de Pesquisa” (https://www.uems.br/ppg/pgrn/ESTRUTURA-DO-PGRN/Linhas-de-Pesquisa). 1. Das Vagas, da capacidade de orientação e da Classificação 1.1. Serão disponibilizadas até 21 (vinte e uma) vagas para ingresso no Mestrado e até 21 (vinte e uma) vagas para ingresso no Doutorado, distribuídas conforme detalhamento no item 1.1.1. 1.1.1. Quantitativo limite de vagas por cotas Vagas
+1.1.1. Quantitativo limite de vagas por cotas
 
-Nível
+| Nível | Vagas |  |  |  | Total | Sobrevagas |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Ampla concorrência | Negros | Indígenas | Pessoas com deficiência |  | Quilombolas | Travestis / transexuais |
+|  |  | 20% | 10% | 5% |  | 5% | 5% |
+| Mestrado | 9 | 3 | 2 | 1 | 15 | 1 | 1 |
+| Doutorado | 9 | 3 | 2 | 1 | 15 | 1 | 1 |
 
-Ampla concorrência
+1.1.2. O preenchimento efetivo e a convocação para matrícula até o limite máximo de vagas indicado no item 1.1.1 ficam condicionados à existência de disponibilidade orçamentária, institucional e de infraestrutura de pesquisa do PGRN/UEMS para o primeiro semestre letivo de 2027, não gerando a simples aprovação ou a publicação deste Edital o direito automático à convocação de todos os classificados.
 
-Mestrado Doutorado
+1.2. Quantitativo limite de vagas para o mestrado e o doutorado, por orientador:
 
-9 9
+| Orientador | Mestrado | Doutorado |
+| --- | --- | --- |
+| Antonio Rogério Fiorucci | 1 | 2 |
+| Claudia Andrea Lima Cardoso | 1 | 1 |
+| Elaine Antoniassi Luiz Kashiwaqui | 1 | 1 |
+| Etenaldo Felipe Santiago | 1 | 1 |
+| Euclésio Simionatto | 1 | 1 |
+| Gilberto José de Arruda | 2 | 2 |
+| Junior Reis Silva | 1 | 2 |
+| Laércio Alves de Carvalho | 1 | 1 |
+| Luis Humberto da Cunha Andrade | 1 | 1 |
+| Marcelo Leandro Bueno | 0 | 1 |
+| Márcia Maria de Medeiros | 1 | 1 |
+| Sandro Marcio Lima | 3 | 0 |
+| Sidnei Eduardo Lima Junior | 1 | 1 |
+| Tânia Regina Zimmermann | 1 | 1 |
+| Vinicius de Oliveira Ribeiro | 2 | 2 |
+| William Fernando Antonialli Junior | 1 | 1 |
+| Yzel Rondon Súarez | 2 | 2 |
 
-Sobrevagas Pessoas Travestis / Negros Indígenas com Total Quilombolas transexuais deficiência 20% 10% 5% 5% 5% 3 2 1 15 1 1 3 2 1 15 1 1
+1.2.1. O quantitativo indicado no quadro do item 1.2 representa o teto de vagas que cada docente poderá orientar neste processo seletivo, não havendo obrigatoriedade de preenchimento integral na ausência de candidatos aprovados ou com disponibilidade do orientador.
 
-1.1.2. O preenchimento efetivo e a convocação para matrícula até o limite máximo de vagas indicado no item 1.1.1 ficam condicionados à existência de disponibilidade orçamentária, institucional e de infraestrutura de pesquisa do PGRN/UEMS para o primeiro semestre letivo de 2027, não gerando a simples aprovação ou a publicação deste Edital o direito automático à convocação de todos os classificados. 1.2. Quantitativo limite de vagas para o mestrado e o doutorado, por orientador: Orientador Antonio Rogério Fiorucci Claudia Andrea Lima Cardoso Elaine Antoniassi Luiz Kashiwaqui Etenaldo Felipe Santiago Euclésio Simionatto Gilberto José de Arruda Junior Reis Silva Laércio Alves de Carvalho Luis Humberto da Cunha Andrade Marcelo Leandro Bueno Márcia Maria de Medeiros Sandro Marcio Lima Sidnei Eduardo Lima Junior Tânia Regina Zimmermann Vinicius de Oliveira Ribeiro William Fernando Antonialli Junior Yzel Rondon Súarez
+1.2.2. As informações sobre os docentes podem ser obtidas mediante consulta ao site PGRN, menu “PROGRAMA”, opção “Docentes” (https://www.uems.br/ppg/pgrn/ESTRUTURA-DO-PGRN/Corpo-Docente).
 
-Mestrado 1 1 1 1 1 2 1 1 1 0 1 3 1 1 2 1 2
+1.3. O(A) candidato(a) aprovado(a) será convocado(a) para a matrícula a partir da data prevista no calendário (Item 2 deste Edital).
 
-Doutorado 2 1 1 1 1 2 2 1 1 1 1 0 1 1 2 1 2
+1.3.1. No ato da matrícula, o(a) candidato(a) convocado(a) que esteja impossibilitado(a) de comprovar a documentação relativa à conclusão do curso exigido, de acordo com o nível ao qual está concorrendo, será deslocado(a) para a última colocação na lista de classificação.
 
-1.2.1. O quantitativo indicado no quadro do item 1.2 representa o teto de vagas que cada docente poderá orientar neste processo seletivo, não havendo obrigatoriedade de preenchimento integral na ausência de candidatos aprovados ou com disponibilidade do orientador. 1.2.2. As informações sobre os docentes podem ser obtidas mediante consulta ao site PGRN, menu “PROGRAMA”, opção “Docentes” (https://www.uems.br/ppg/pgrn/ESTRUTURA-DO-PGRN/Corpo-Docente). 1.3. O(A) candidato(a) aprovado(a) será convocado(a) para a matrícula a partir da data prevista no calendário (Item 2 deste Edital). 1.3.1. No ato da matrícula, o(a) candidato(a) convocado(a) que esteja impossibilitado(a) de comprovar a documentação relativa à conclusão do curso exigido, de acordo com o nível ao qual está concorrendo, será deslocado(a) para a última colocação na lista de classificação. 1.3.2. Os candidatos aprovados serão classificados em ordem decrescente da Pontuação Final em listas distintas: uma de Classificação Geral (Ampla Concorrência) e listas específicas para cada modalidade de Ações Afirmativas previstas no item 1.1.1.
+1.3.2. Os candidatos aprovados serão classificados em ordem decrescente da Pontuação Final em listas distintas: uma de Classificação Geral (Ampla Concorrência) e listas específicas para cada modalidade de Ações Afirmativas previstas no item 1.1.1.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 57
 
-1 de setembro de 2026
+1.3.2.1. O preenchimento das vagas por orientador (item 1.2) seguirá a ordem de classificação dos candidatos em suas respectivas modalidades de concorrência, sendo as vagas e sobrevagas de ações afirmativas prioritárias e vinculadas ao docente indicado pelo candidato cotista aprovado.
 
-Página 57
+1.3.2.2. Caso o preenchimento de vaga por candidato aprovado nas Ações Afirmativas esgote o limite de vagas disponibilizado pelo orientador indicado, o candidato subsequente da Ampla Concorrência para o mesmo docente será posicionado em Lista de Espera.
 
-1.3.2.1. O preenchimento das vagas por orientador (item 1.2) seguirá a ordem de classificação dos candidatos em suas respectivas modalidades de concorrência, sendo as vagas e sobrevagas de ações afirmativas prioritárias e vinculadas ao docente indicado pelo candidato cotista aprovado. 1.3.2.2. Caso o preenchimento de vaga por candidato aprovado nas Ações Afirmativas esgote o limite de vagas disponibilizado pelo orientador indicado, o candidato subsequente da Ampla Concorrência para o mesmo docente será posicionado em Lista de Espera. 1.3.3. O candidato aprovado cuja pontuação não tenha sido suficiente para o preenchimento imediato das vagas do orientador indicado — seja por esgotamento de vagas na Ampla Concorrência ou pelo preenchimento prioritário por candidatos cotistas — figurará em Lista de Espera vinculada ao referido docente, podendo participar do procedimento de remanejamento para vagas ociosas, conforme as regras e critérios estabelecidos no Item 12 deste Edital. 2. Do cronograma 2.1. A Seleção se dará conforme cronograma a seguir: Evento
+1.3.3. O candidato aprovado cuja pontuação não tenha sido suficiente para o preenchimento imediato das vagas do orientador indicado — seja por esgotamento de vagas na Ampla Concorrência ou pelo preenchimento prioritário por candidatos cotistas — figurará em Lista de Espera vinculada ao referido docente, podendo participar do procedimento de remanejamento para vagas ociosas, conforme as regras e critérios estabelecidos no Item 12 deste Edital.
 
-Datas e horário* 04 a 30/09/2026
+2. Do cronograma 2.1. A Seleção se dará conforme cronograma a seguir:
 
-Período de Inscrição Procedimentos relacionados à isenção da taxa de inscrição Divulgação do resultado da análise documental (inscrições deferidas e indeferidas) Período para apresentação de recurso referente à análise documental Resultado dos recursos (se houver) Avaliação do Currículo Lattes (Peso 1) Convocação para a Entrevista Entrevista (Peso 2) Realização das Entrevistas
+| Evento | Datas e horário* |
+| --- | --- |
+| Período de Inscrição | 04 a 30/09/2026 (no último dia de inscrições, o horário limite para inscrição e geração de boletos no Portal da Pós- Graduação é até as 10h) |
+| Procedimentos relacionados à isenção da taxa de inscrição | (conforme item 2.1.1) |
+| Divulgação do resultado da análise documental (inscrições deferidas e indeferidas) | Até 05/10/2026 |
+| Período para apresentação de recurso referente à análise documental | 1 dia útil após a divulgação do resultado |
+| Resultado dos recursos (se houver) | Até 09/10/2026 |
+| Avaliação do Currículo Lattes (Peso 1) |  |
+| Convocação para a Entrevista | Até 09/10/2026 |
+| Entrevista (Peso 2) |  |
+| Realização das Entrevistas | 04/11/2026 a 11/11/2026 (dias úteis, períodos matutino e vespertino) |
+| Resultado da Avaliação do Currículo Lattes e da Entrevista | Até 16/11/2026 |
+| Recursos referentes Avaliação do Currículo Lattes e à Entrevista | 1 dia útil após a divulgação dos resultados |
+| Resultado dos Recursos à Avaliação do Currículo Lattes e à Entrevista | Até 23/11/2026 |
+| Procedimentos relacionados à Política de Ações Afirmativas | (conforme item 2.1.2) |
+| Homologação do Resultado Final, Convocação para matrícula e divulgação de lista de espera para remanejamento de candidatos entre as vagas de orientadores | Até 10/12/2026 |
+| Recursos referentes ao remanejamento de vagas | 1 dia útil após a divulgação dos resultados |
+| Resultado do remanejamento de vagas e convocação dos candidatos remanejados para matrícula (se houver) | Até 16/12/2026 |
+| Previsão de período para Matrícula | 22 a 24/02/2027 |
 
-(no último dia de inscrições, o horário limite para inscrição e geração de boletos no Portal da PósGraduação é até as 10h) (conforme item 2.1.1) Até 05/10/2026 1 dia útil após a divulgação do resultado Até 09/10/2026 Até 09/10/2026 04/11/2026 a 11/11/2026 (dias úteis, períodos matutino e vespertino) Até 16/11/2026
+* O horário se refere ao horário oficial do Estado de Mato Grosso do Sul (MS).
 
-Resultado da Avaliação do Currículo Lattes e da Entrevista Recursos referentes Avaliação do Currículo Lattes e à 1 dia útil após a divulgação dos resultados Entrevista Resultado dos Recursos à Avaliação do Currículo Lattes e à Até 23/11/2026 Entrevista Procedimentos relacionados à Política de Ações Afirmativas (conforme item 2.1.2) Homologação do Resultado Final, Convocação para matrícula e divulgação de lista de espera para remanejamento de Até 10/12/2026 candidatos entre as vagas de orientadores Recursos referentes ao remanejamento de vagas 1 dia útil após a divulgação dos resultados Resultado do remanejamento de vagas e convocação dos Até 16/12/2026 candidatos remanejados para matrícula (se houver) Previsão de período para Matrícula 22 a 24/02/2027 * O horário se refere ao horário oficial do Estado de Mato Grosso do Sul (MS). 2.1.1. Procedimentos relacionados à isenção da taxa de inscrição:
+2.1.1. Procedimentos relacionados à isenção da taxa de inscrição:
 
-Evento Data Período para envio da documentação para isenção da taxa de inscrição 04 a 11/09/2026 Resultado preliminar do pedido de isenção da taxa de inscrição Até 15/09/2026 Prazo para recursos ao resultado preliminar do pedido de isenção da taxa 1 dia útil após a divulgação do de inscrição resultado Resultado final do pedido de isenção da taxa de inscrição Até 18/09/2026 2.1.2. Procedimentos relacionados à Política de Ações Afirmativas: Evento Data Divulgação de candidatos com inscrição deferida em ampla concorrência e cotistas (para Banca de Verificação Fenotípica – candidatos negros (pretos e pardos), e para conferência da documentação – candidatos indígenas / pessoas com deficiência / quilombolas / travestis/transexuais
+| Evento | Data |
+| --- | --- |
+| Período para envio da documentação para isenção da taxa de inscrição | 04 a 11/09/2026 |
+| Resultado preliminar do pedido de isenção da taxa de inscrição | Até 15/09/2026 |
+| Prazo para recursos ao resultado preliminar do pedido de isenção da taxa de inscrição | 1 dia útil após a divulgação do resultado |
+| Resultado final do pedido de isenção da taxa de inscrição | Até 18/09/2026 |
 
-Até 23/11/2026
+2.1.2. Procedimentos relacionados à Política de Ações Afirmativas:
+
+| Evento | Data |
+| --- | --- |
+| Divulgação de candidatos com inscrição deferida em ampla concorrência e cotistas (para Banca de Verificação Fenotípica – candidatos negros (pretos e pardos), e para conferência da documentação – candidatos indígenas / pessoas com deficiência / quilombolas / travestis/transexuais | Até 23/11/2026 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 58
 
-1 de setembro de 2026
+| Evento | Data |
+| --- | --- |
+| Período de entrega ou envio (por parte dos candidatos) da documentação comprobatória para concorrer às vagas da Política de Ações Afirmativas (candidatos cotistas: indígenas / pessoas com deficiência / quilombolas / travestis/transexuais) | 25 a 27/11/2026 |
+| Banca de Verificação Fenotípica para Política de Ações Afirmativas (candidatos cotistas: negros – pretos e pardos) | 30/11/2026 |
+| Divulgação de resultado de Verificação Fenotípica para Política de Ações Afirmativas (candidatos cotistas: negros – pretos e pardos) e de conferência da documentação (candidatos cotistas: indígenas / pessoas com deficiência / quilombolas / travestis/transexuais) | Até 02/12/2026 |
+| Prazo para recurso referente ao resultado da Banca de Verificação Fenotípica para Política de Ações Afirmativas (candidatos cotistas: negros – pretos e pardos) e ao resultado da conferência da documentação (candidatos cotistas: indígenas / pessoas com deficiência / quilombolas / travestis/transexuais) | 1 dia útil após a divulgação do resultado |
+| Banca Recursal de Verificação Fenotípica para Política de Ações Afirmativas (cotistas negros – pretos e pardos), se houver recursos | 04/12/2026 |
+| Divulgação de resultado de Banca Recursal de Verificação Fenotípica e dos recursos ao resultado da conferência da documentação para vagas da Política de Ações Afirmativas pela CPPS | Até 09/12/2026 |
 
-Página 58
+3. Da Inscrição 3.1. Poderão se inscrever no processo seletivo os candidatos com graduação em cursos vinculados a uma das seguintes áreas: Ciências Agrárias, ou Ciências Biológicas, ou Ciências da Saúde, ou Ciências Exatas e da Terra, ou Ciências Humanas, ou Ciências Sociais Aplicadas, ou Engenharias, ou os cursos de Ciência e Tecnologia dos Alimentos, ou Tecnologia em Gestão Ambiental ou Tecnologia Ambiental.
 
-Evento Data Período de entrega ou envio (por parte dos candidatos) da documentação comprobatória para concorrer às vagas da Política de Ações Afirmativas 25 a 27/11/2026 (candidatos cotistas: indígenas / pessoas com deficiência / quilombolas / travestis/transexuais) Banca de Verificação Fenotípica para Política de Ações Afirmativas (candidatos 30/11/2026 cotistas: negros – pretos e pardos) Divulgação de resultado de Verificação Fenotípica para Política de Ações Afirmativas (candidatos cotistas: negros – pretos e pardos) e de conferência Até 02/12/2026 da documentação (candidatos cotistas: indígenas / pessoas com deficiência / quilombolas / travestis/transexuais) Prazo para recurso referente ao resultado da Banca de Verificação Fenotípica para Política de Ações Afirmativas (candidatos cotistas: negros – pretos e 1 dia útil após a divulgação do pardos) e ao resultado da conferência da documentação (candidatos cotistas: resultado indígenas / pessoas com deficiência / quilombolas / travestis/transexuais) Banca Recursal de Verificação Fenotípica para Política de Ações Afirmativas 04/12/2026 (cotistas negros – pretos e pardos), se houver recursos Divulgação de resultado de Banca Recursal de Verificação Fenotípica e dos recursos ao resultado da conferência da documentação para vagas da Política Até 09/12/2026 de Ações Afirmativas pela CPPS 3. Da Inscrição 3.1. Poderão se inscrever no processo seletivo os candidatos com graduação em cursos vinculados a uma das seguintes áreas: Ciências Agrárias, ou Ciências Biológicas, ou Ciências da Saúde, ou Ciências Exatas e da Terra, ou Ciências Humanas, ou Ciências Sociais Aplicadas, ou Engenharias, ou os cursos de Ciência e Tecnologia dos Alimentos, ou Tecnologia em Gestão Ambiental ou Tecnologia Ambiental. 3.2. A documentação exigida para a inscrição (item 4) deverá ser enviada no período de 4 a 30 de setembro de 2026, ao endereço eletrônico pgrn@uems.br. 3.2.1. O(A) candidato(a) tem total responsabilidade sobre as informações e a documentação por ele(a) fornecidas para a inscrição no processo seletivo, as quais não poderão ser alteradas ou complementadas, em nenhuma hipótese ou a qualquer título, findo o prazo de envio. 3.3. Durante o período de inscrições, o(a) candidato(a) deverá acessar o Portal da Pós-Graduação UEMS por meio do endereço eletrônico https://sigpos.uems.br/uems-sigpos/portal, para realizar a inscrição no Processo Seletivo. 3.3.1. O comprovante de inscrição gerado via Portal da Pós-Graduação deverá ser anexado à documentação exigida para a inscrição. 3.3.1.1. Os candidatos de nacionalidade estrangeira estão dispensados da apresentação do comprovante de inscrição gerado via Portal da Pós-Graduação. 3.4. O Boleto Bancário para pagamento da taxa de inscrição no valor de R$ 100,00 (cem reais) será gerado após o (a) candidato(a) se cadastrar no site da Fundação de Apoio ao Ensino, Pesquisa e Extensão (FUNAEPE), ao qual será redirecionado a partir do Portal da Pós-Graduação UEMS. 3.4.1. O valor recolhido referente à taxa de inscrição não será devolvido, em nenhuma hipótese. 3.4.2. O Portal da Pós-Graduação estará disponível para cadastro/geração de boletos a partir das 0h do primeiro dia de início das inscrições, e encerrará às 10h do último dia de inscrições, sendo considerado o horário oficial do Estado de Mato Grosso do Sul. 3.4.3. O pagamento da taxa de inscrição deverá ser efetuado até o dia 30 de setembro de 2026, em qualquer banco/agência bancária, bem como em casas lotéricas e nos Correios, obedecendo aos critérios estabelecidos nesses correspondentes bancários, ou por meio de aplicativos bancários. 3.4.4 O comprovante de pagamento da taxa de inscrição deverá ser anexado à documentação de inscrição. O comprovante de agendamento do pagamento não será aceito como comprovação de pagamento da taxa de inscrição. 3.4.5. A CPPS não se responsabilizará por inscrições via correio eletrônico não recebidas por motivo de ordem técnica dos computadores, falhas de comunicação, bem como por outros fatores de ordem técnica que impossibilitem a transferência de dados e o não recebimento da documentação. 4. Da Isenção da taxa de inscrição 4.1. O(A) candidato(a) poderá requerer a isenção da taxa de inscrição deste Processo Seletivo caso se enquadre em pelo menos uma das situações listadas abaixo: A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+3.2. A documentação exigida para a inscrição (item 4) deverá ser enviada no período de 4 a 30 de setembro de 2026, ao endereço eletrônico pgrn@uems.br.
+
+3.2.1. O(A) candidato(a) tem total responsabilidade sobre as informações e a documentação por ele(a) fornecidas para a inscrição no processo seletivo, as quais não poderão ser alteradas ou complementadas, em nenhuma hipótese ou a qualquer título, findo o prazo de envio.
+
+3.3. Durante o período de inscrições, o(a) candidato(a) deverá acessar o Portal da Pós-Graduação UEMS por meio do endereço eletrônico https://sigpos.uems.br/uems-sigpos/portal, para realizar a inscrição no Processo Seletivo.
+
+3.3.1. O comprovante de inscrição gerado via Portal da Pós-Graduação deverá ser anexado à documentação exigida para a inscrição.
+
+3.3.1.1. Os candidatos de nacionalidade estrangeira estão dispensados da apresentação do comprovante de inscrição gerado via Portal da Pós-Graduação.
+
+3.4. O Boleto Bancário para pagamento da taxa de inscrição no valor de R$ 100,00 (cem reais) será gerado após o (a) candidato(a) se cadastrar no site da Fundação de Apoio ao Ensino, Pesquisa e Extensão (FUNAEPE), ao qual será redirecionado a partir do Portal da Pós-Graduação UEMS.
+
+3.4.1. O valor recolhido referente à taxa de inscrição não será devolvido, em nenhuma hipótese.
+
+3.4.2. O Portal da Pós-Graduação estará disponível para cadastro/geração de boletos a partir das 0h do primeiro dia de início das inscrições, e encerrará às 10h do último dia de inscrições, sendo considerado o horário oficial do Estado de Mato Grosso do Sul.
+
+3.4.3. O pagamento da taxa de inscrição deverá ser efetuado até o dia 30 de setembro de 2026, em qualquer banco/agência bancária, bem como em casas lotéricas e nos Correios, obedecendo aos critérios estabelecidos nesses correspondentes bancários, ou por meio de aplicativos bancários.
+
+3.4.4 O comprovante de pagamento da taxa de inscrição deverá ser anexado à documentação de inscrição. O comprovante de agendamento do pagamento não será aceito como comprovação de pagamento da taxa de inscrição.
+
+3.4.5. A CPPS não se responsabilizará por inscrições via correio eletrônico não recebidas por motivo de ordem técnica dos computadores, falhas de comunicação, bem como por outros fatores de ordem técnica que impossibilitem a transferência de dados e o não recebimento da documentação.
+
+4. Da Isenção da taxa de inscrição 4.1. O(A) candidato(a) poderá requerer a isenção da taxa de inscrição deste Processo Seletivo caso se enquadre em pelo menos uma das situações listadas abaixo:
+
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
 Diário Oficial Eletrônico n. 12.267
 
@@ -2803,21 +1880,50 @@ IV - vagas em ampla concorrência. 6.3.4.1. Na hipótese descrita no item 6.3.4.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 62
 
-1 de setembro de 2026
+8.3.1.3. Serão consideradas apenas as atividades realizadas no período compreendido de 2022 até a data de recebimento da inscrição.
 
-Página 62
+8.3.1.4. As atividades que constituem títulos (cursos de especialização e dissertação) ocorridos em período anterior ao mencionado no item 8.3.1.3 serão contabilizadas.
 
-8.3.1.3. Serão consideradas apenas as atividades realizadas no período compreendido de 2022 até a data de recebimento da inscrição. 8.3.1.4. As atividades que constituem títulos (cursos de especialização e dissertação) ocorridos em período anterior ao mencionado no item 8.3.1.3 serão contabilizadas. 8.3.1.5. A CPPS poderá requerer os certificados e comprovantes declarados no Currículo Lattes do(a) candidato(a) a qualquer momento, durante ou após o processo seletivo ou matrícula. Caso sejam constatadas inconsistências na certificação das informações declaradas, tanto a CPPS quanto a Coordenação do Programa poderão indeferir a inscrição ou a matrícula do(a) candidato(a) por descumprimento das condições previstas neste Edital. 8.3.1.6. Os artigos serão classificados de acordo com o fator de impacto (JCR) da Web of Science ou percentil da base Scopus. 8.3.1.7. Ao currículo com maior Pontuação do Currículo Lattes (PCL) será atribuída nota 10,00 (dez), e aos demais, as notas serão normalizadas proporcionalmente. 8.3.1.8. Eventuais empates serão resolvidos com base no ANEXO IV deste edital, na seguinte ordem:
+8.3.1.5. A CPPS poderá requerer os certificados e comprovantes declarados no Currículo Lattes do(a) candidato(a) a qualquer momento, durante ou após o processo seletivo ou matrícula. Caso sejam constatadas inconsistências na certificação das informações declaradas, tanto a CPPS quanto a Coordenação do Programa poderão indeferir a inscrição ou a matrícula do(a) candidato(a) por descumprimento das condições previstas neste Edital.
 
-a) O(A) candidato(a) com maior produção qualificada entre os itens 3.1 e 3.5 do ANEXO IV em ordem crescente por item;
+8.3.1.6. Os artigos serão classificados de acordo com o fator de impacto (JCR) da Web of Science ou percentil da base Scopus.
 
-b) O(A) candidato(a) com maior pontuação no item 2.4 do ANEXO IV. 8.3.1.9. O resultado da Avaliação do Currículo Lattes será disponibilizado até 16 de novembro de 2026, na página oficial PGRN: https://www.uems.br/ppg/pgrn, menu “INGRESSO”, opção “Mestrado” ou “Doutorado”. 8.3.2. Entrevista (eliminatória e classificatória) 8.3.2.1. As entrevistas serão realizadas em dias úteis, no período de 4 a 11 de novembro de 2026, por meio remoto, em plataforma virtual, com link disponibilizado previamente. 8.3.2.1.1. A listagem dos candidatos convocados, bem como as datas e horários serão estabelecidos posteriormente, no edital de convocação para a entrevista. 8.3.2.2. O(A) candidato(a) receberá, no e-mail informado pelo(a) candidato(a) no ANEXO I, o link da sala virtual na qual ocorrerá a entrevista com os membros da banca. 8.3.2.3. O(A) candidato(a) deverá responder ao e-mail mencionado no item 8.3.2.2., confirmando o recebimento do link para a participação na entrevista. 8.3.2.4. O(A) presidente da banca de entrevista dará ao(à) candidato(a) uma tolerância de atraso de no máximo 10 (dez) minutos do horário divulgado para acesso à sala virtual, ficando o(a) candidato(a) desclassificado(a) caso não compareça neste tempo. 8.3.2.4.1. A desclassificação tratada no item anterior poderá ser reconsiderada pela CPPS caso o(a) candidato(a) comunique o problema de conexão, via e-mail pgrn@uems.br dentro do limite estabelecido de 6h a partir do horário de sua entrevista. 8.3.2.5. O(A) candidato(a) deverá demonstrar argumentação analítica, clareza e coerência ao responder questões sobre o Currículo Lattes, a formação acadêmica e suas pretensões no Programa, relativas a três quesitos principais, cujas notas máximas na composição da nota final são as seguintes: Quesitos Formação e experiência prévia Expectativas e disponibilidade Projeto de Pesquisa Total
+8.3.1.7. Ao currículo com maior Pontuação do Currículo Lattes (PCL) será atribuída nota 10,00 (dez), e aos demais, as notas serão normalizadas proporcionalmente.
 
-Nota 1 6 3 10
+8.3.1.8. Eventuais empates serão resolvidos com base no ANEXO IV deste edital, na seguinte ordem: a) O(A) candidato(a) com maior produção qualificada entre os itens 3.1 e 3.5 do ANEXO IV em ordem crescente por item; b) O(A) candidato(a) com maior pontuação no item 2.4 do ANEXO IV.
 
-8.3.2.8. A entrevista será integralmente gravada, sendo vedada a sua transmissão ao público. 8.3.2.9. Com base na tabela apresentada no item 8.3.2.7., o(a) candidato(a) será avaliado(a) com nota de 0,0 (zero) a 10,0 (dez) por cada entrevistador e a Pontuação da Entrevista (PE) será obtida pela média simples das notas apontadas pelos entrevistadores. 8.3.2.10. Após o início da entrevista não serão permitidas interrupções durante a sua realização, exceto quando se tratar de problemas de ordem técnica relacionados à conexão. 8.3.2.11. Aos entrevistadores será facultativo permanecer com as câmeras e microfones abertos durante as entrevistas, para efeito de redução da instabilidade no sistema virtual.
+8.3.1.9. O resultado da Avaliação do Currículo Lattes será disponibilizado até 16 de novembro de 2026, na página oficial PGRN: https://www.uems.br/ppg/pgrn, menu “INGRESSO”, opção “Mestrado” ou “Doutorado”.
+
+8.3.2. Entrevista (eliminatória e classificatória) 8.3.2.1. As entrevistas serão realizadas em dias úteis, no período de 4 a 11 de novembro de 2026, por meio remoto, em plataforma virtual, com link disponibilizado previamente.
+
+8.3.2.1.1. A listagem dos candidatos convocados, bem como as datas e horários serão estabelecidos posteriormente, no edital de convocação para a entrevista.
+
+8.3.2.2. O(A) candidato(a) receberá, no e-mail informado pelo(a) candidato(a) no ANEXO I, o link da sala virtual na qual ocorrerá a entrevista com os membros da banca.
+
+8.3.2.3. O(A) candidato(a) deverá responder ao e-mail mencionado no item 8.3.2.2., confirmando o recebimento do link para a participação na entrevista.
+
+8.3.2.4. O(A) presidente da banca de entrevista dará ao(à) candidato(a) uma tolerância de atraso de no máximo 10 (dez) minutos do horário divulgado para acesso à sala virtual, ficando o(a) candidato(a) desclassificado(a) caso não compareça neste tempo.
+
+8.3.2.4.1. A desclassificação tratada no item anterior poderá ser reconsiderada pela CPPS caso o(a) candidato(a) comunique o problema de conexão, via e-mail pgrn@uems.br dentro do limite estabelecido de 6h a partir do horário de sua entrevista.
+
+8.3.2.5. O(A) candidato(a) deverá demonstrar argumentação analítica, clareza e coerência ao responder questões sobre o Currículo Lattes, a formação acadêmica e suas pretensões no Programa, relativas a três quesitos principais, cujas notas máximas na composição da nota final são as seguintes:
+
+| Quesitos | Nota |
+| --- | --- |
+| Formação e experiência prévia | 1 |
+| Expectativas e disponibilidade | 6 |
+| Projeto de Pesquisa | 3 |
+| Total | 10 |
+
+8.3.2.8. A entrevista será integralmente gravada, sendo vedada a sua transmissão ao público.
+
+8.3.2.9. Com base na tabela apresentada no item 8.3.2.7., o(a) candidato(a) será avaliado(a) com nota de 0,0 (zero) a 10,0 (dez) por cada entrevistador e a Pontuação da Entrevista (PE) será obtida pela média simples das notas apontadas pelos entrevistadores.
+
+8.3.2.10. Após o início da entrevista não serão permitidas interrupções durante a sua realização, exceto quando se tratar de problemas de ordem técnica relacionados à conexão.
+
+8.3.2.11. Aos entrevistadores será facultativo permanecer com as câmeras e microfones abertos durante as entrevistas, para efeito de redução da instabilidade no sistema virtual.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -2917,305 +2023,432 @@ II – Esgotada a lista de candidatos do referido orientador (ou caso os remanes
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 67
 
-1 de setembro de 2026
+ANEXO I do Edital nº 018/2026 - PGRN/UEMS
 
-Página 67
+FORMULÁRIO DE INSCRIÇÃO - MESTRADO
 
-ANEXO I do Edital nº 018/2026 - PGRN/UEMS FORMULÁRIO DE INSCRIÇÃO 1. DADOS PESSOAIS NOME COMPLETO ESTADO CIVIL RG
+1. DADOS PESSOAIS
 
-- MESTRADO E-MAIL
+| NOME COMPLETO |  |  |  |  |  | E-MAIL |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ESTADO CIVIL |  | NACIONALIDADE |  | NATURALIDADE (Cidade / Estado) |  |  | DATA DE NASCIMENTO |
+| RG | ÓRGÃO EXPEDIDOR |  | CPF |  | PASSAPORTE / PAÍS DE ORIGEM (para estrangeiros) |  |  |
 
-NACIONALIDADE
+2. ENDEREÇO
 
-NATURALIDADE (Cidade / Estado)
+| ENDEREÇO RESIDENCIAL (RUA/AVENIDA, NÚMERO, BLOCO, APTO., SALA, ETC.) |  |  | BAIRRO |
+| --- | --- | --- | --- |
+| TELEFONE FIXO ( ) | CELULAR ( ) | CIDADE | CEP |
+| ESTADO |  | PAÍS |  |
 
-DATA DE NASCIMENTO
+3. ESCOLARIDADE
 
-PASSAPORTE / PAÍS DE ORIGEM (para estrangeiros)
+| GRADUAÇÃO | ANO DE CONCLUSÃO |
+| --- | --- |
+| INSTITUIÇÃO |  |
 
-ÓRGÃO EXPEDIDOR CPF
+4. Você já cursou anteriormente o nível ao qual está concorrendo no PGRN? ( ) Não ( ) Sim, concluído ( ) Sim, mas não concluído
 
-2. ENDEREÇO ENDEREÇO RESIDENCIAL (RUA/AVENIDA, NÚMERO, BLOCO, APTO., SALA, ETC.) BAIRRO TELEFONE FIXO ( ) ESTADO
+4.1. Caso tenha respondido “Sim” à questão anterior, responda: Durante o nível cursado anteriormente, você recebeu bolsa:
 
-CELULAR ( )
+( ) Sim, por _____ meses ( ) Não
 
-CIDADE
+5. Inscrição para concorrer (selecionar apenas uma opção): ( ) Vagas gerais – ampla concorrência ( ) Política de Ações Afirmativas (Negro, Indígena, Pessoa com Deficiência, Quilombola, Travesti/Transexual)
 
-CEP
+5.1. No caso de inscrição para as vagas da Política de Ações Afirmativas, especificar (selecionar apenas uma opção): ( ) Negro
 
-PAÍS
+( ) Indígena
 
-3. ESCOLARIDADE GRADUAÇÃO
+( ) Deficiência Física ( ) Deficiência Visual ( ) Deficiência auditiva ( ) Deficiência Intelectual ( ) Deficiência Múltipla ( ) Transtorno do espectro autista Necessita de alguma medida específica para a realização da entrevista?
 
-ANO DE CONCLUSÃO
+( ) Pessoa com Deficiência
 
-INSTITUIÇÃO 4. Você já cursou anteriormente o nível ao qual está concorrendo no PGRN? ( ) Não ( ) Sim, concluído ( ) Sim, mas não concluído 4.1. Caso tenha respondido “Sim” à questão anterior, responda: Durante o nível cursado anteriormente, você recebeu bolsa: ( ) Sim, por _____ meses ( ) Não 5. Inscrição para concorrer (selecionar apenas uma opção): ( ) Vagas gerais – ampla concorrência ( ) Política de Ações Afirmativas (Negro, Indígena, Pessoa com Deficiência, Quilombola, Travesti/Transexual) 5.1. No caso de inscrição para as vagas da Política de Ações Afirmativas, especificar (selecionar apenas uma opção): ( ) Negro (
+( ) sim ( ) não Qual? ____________________________________________ _______________________ ___________________________
 
-) Indígena
+( ) Quilombola
 
-( ) Deficiência Física ( ) Deficiência Visual ( ) Deficiência auditiva ( ) Deficiência Intelectual ( ) Pessoa com( ) Deficiência Múltipla Deficiência ( ) Transtorno do espectro autista Necessita de alguma medida específica para a realização da entrevista? ( ) sim ( ) não Qual? ____________________________________________ _______________________ ___________________________ (
+( ) travesti ( ) transexual
 
-) Quilombola
+( ) Travesti / Transexual
 
-( ) travesti ( ) transexual ( ) Travesti / Transexual *Itens de classificação de identidade de gênero consoante definição da Associação Nacional de Travestis e Transexuais (ANTRA). 6. CURRÍCULO LATTES COLE AQUI O LINK DE ACESSO PÚBLICO AO SEU CURRÍCULO LATTES; IMPORTANTE: Antes do envio da documentação por e-mail, certifique-se de que todas as atividades lançadas em seu currículo Lattes constem na versão pública do currículo, pois no momento de recebimento da inscrição, uma cópia do currículo será salva para posterior conferência pela CPPS, não sendo admitidas inclusões posteriores. 7. Resumo abordando os seguintes tópicos: perfil acadêmico; experiência em estágio, e/ou iniciação científica, projeto e/ou pesquisa; justificativa da escolha da linha/sublinha, motivação para ingresso no PGRN e expectativas com relação ao curso: A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+*Itens de classificação de identidade de gênero consoante definição da Associação Nacional de Travestis e Transexuais (ANTRA).
 
-Diário Oficial Eletrônico n. 12.267
+6. CURRÍCULO LATTES
 
-1 de setembro de 2026
+COLE AQUI O LINK DE ACESSO PÚBLICO AO SEU CURRÍCULO LATTES;
 
-Página 68
+IMPORTANTE: Antes do envio da documentação por e-mail, certifique-se de que todas as atividades lançadas em seu currículo Lattes constem na versão pública do currículo, pois no momento de recebimento da inscrição, uma cópia do currículo será salva para posterior conferência pela CPPS, não sendo admitidas inclusões posteriores.
 
-8. Orientador de interesse (Mestrado): ______________________________ 8.1. Você aceitaria um remanejamento para outro(a) orientador(a), se não houver vaga disponível para o(a) orientador(a) indicado acima? ( ) Sim ( ) Não Docentes com disponibilidade de orientação no Mestrado neste Edital Docente Unidade Universitária Antonio Rogério Fiorucci Dourados Claudia Andrea Lima Cardoso Dourados Elaine Antoniassi Luiz Kashiwaqui Mundo Novo Etenaldo Felipe Santiago Dourados Euclésio Simionatto Naviraí Gilberto José de Arruda Dourados Junior Reis Silva Dourados Laércio Alves de Carvalho Dourados Luis Humberto da Cunha Andrade Dourados Márcia Maria de Medeiros Dourados Sandro Marcio Lima Dourados Sidnei Eduardo Lima Junior Dourados Tânia Regina Zimmermann Dourados Vinicius de Oliveira Ribeiro Dourados William Fernando Antonialli Junior Dourados Yzel Rondon Súarez Dourados * Informações sobre os docentes podem ser obtidas mediante consulta ao site PGRN, menu “PROGRAMA”, opção “Docentes” (https://www.uems.br/ppg/pgrn/ESTRUTURA-DO-PGRN/Corpo-Docente). 9. Idioma de preferência para a realização da entrevista (candidatos estrangeiros) ( ) Português ( ) Espanhol ( ) Inglês 10. DECLARAÇÃO Declaro, sob as penas da lei, que não há nenhum impedimento para participar na seleção, pois satisfaço às exigências do Edital nº 018/2026 - PGRN/UEMS de 31 de agosto de 2026 e aceito todas as regras que lhe são pertinentes. LOCAL: _________________ DATA: _____/____/_____ ASSINATURA: ______________
-
-ANEXO I do Edital nº 018/2026 - PGRN/UEMS FORMULÁRIO DE INSCRIÇÃO - DOUTORADO 1. DADOS PESSOAIS NOME COMPLETO ESTADO CIVIL RG
-
-E-MAIL NACIONALIDADE
-
-NATURALIDADE (Cidade / Estado)
-
-DATA DE NASCIMENTO
-
-PASSAPORTE / PAÍS DE ORIGEM (para estrangeiros)
-
-ÓRGÃO EXPEDIDOR CPF
-
-2. ENDEREÇO ENDEREÇO RESIDENCIAL (RUA/AVENIDA, NÚMERO, BLOCO, APTO., SALA, ETC.)BAIRRO TELEFONE FIXO ( ) 3. ESCOLARIDADE GRADUAÇÃO
-
-CELULAR ( )
-
-CIDADE
-
-ESTADO CEP
-
-ANO DE CONCLUSÃO
-
-INSTITUIÇÃO MESTRADO
-
-ANO DE CONCLUSÃO
-
-INSTITUIÇÃO
+7. Resumo abordando os seguintes tópicos: perfil acadêmico; experiência em estágio, e/ou iniciação científica, projeto e/ou pesquisa; justificativa da escolha da linha/sublinha, motivação para ingresso no PGRN e expectativas com relação ao curso:
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 68
 
-1 de setembro de 2026
+8. Orientador de interesse (Mestrado): ______________________________
 
-Página 69
+8.1. Você aceitaria um remanejamento para outro(a) orientador(a), se não houver vaga disponível para o(a) orientador(a) indicado acima?
 
-4. Você já cursou anteriormente o nível ao qual está concorrendo no PGRN? ( ) Não ( ) Sim, concluído ( ) Sim, mas não concluído 4.1. Caso tenha respondido “Sim” à questão anterior, responda: Durante o nível cursado anteriormente, você recebeu bolsa: ( ) Sim, por _____ meses ( ) Não 5. Inscrição para concorrer (selecionar apenas uma opção): ( ) Vagas gerais – ampla concorrência ( ) Política de Ações Afirmativas (Negro, Indígena, Pessoa com Deficiência, Quilombola, Travesti/ Transexual) 5.1. No caso de inscrição para as vagas da Política de Ações Afirmativas, especificar (selecionar apenas uma opção): (
+( ) Sim ( ) Não
 
-) Negro
+| Docentes com disponibilidade de orientação no Mestrado neste Edital |  |
+| --- | --- |
+| Docente | Unidade Universitária |
+| Antonio Rogério Fiorucci | Dourados |
+| Claudia Andrea Lima Cardoso | Dourados |
+| Elaine Antoniassi Luiz Kashiwaqui | Mundo Novo |
+| Etenaldo Felipe Santiago | Dourados |
+| Euclésio Simionatto | Naviraí |
+| Gilberto José de Arruda | Dourados |
+| Junior Reis Silva | Dourados |
+| Laércio Alves de Carvalho | Dourados |
+| Luis Humberto da Cunha Andrade | Dourados |
+| Márcia Maria de Medeiros | Dourados |
+| Sandro Marcio Lima | Dourados |
+| Sidnei Eduardo Lima Junior | Dourados |
+| Tânia Regina Zimmermann | Dourados |
+| Vinicius de Oliveira Ribeiro | Dourados |
+| William Fernando Antonialli Junior | Dourados |
+| Yzel Rondon Súarez | Dourados |
 
-) Indígena
+* Informações sobre os docentes podem ser obtidas mediante consulta ao site PGRN, menu “PROGRAMA”, opção “Docentes” (https://www.uems.br/ppg/pgrn/ESTRUTURA-DO-PGRN/Corpo-Docente).
 
-( ) Deficiência Física ( ) Deficiência Visual ( ) Deficiência auditiva ( ) Deficiência Intelectual ( ) Pessoa com( ) Deficiência Múltipla ( ) Transtorno do espectro autista Deficiência Necessita de alguma medida específica para a realização da entrevista? ( ) sim ( ) não Qual? ____________________________________________ _______________________ ___________________________ (
+9. Idioma de preferência para a realização da entrevista (candidatos estrangeiros) ( ) Português ( ) Espanhol ( ) Inglês
 
-) Quilombola
+10. DECLARAÇÃO Declaro, sob as penas da lei, que não há nenhum impedimento para participar na seleção, pois satisfaço às exigências do Edital nº 018/2026 - PGRN/UEMS de 31 de agosto de 2026 e aceito todas as regras que lhe são pertinentes.
 
-( ) travesti ( ) transexual ( ) Travesti / Transexual *Itens de classificação de identidade de gênero consoante definição da Associação Nacional de Travestis e Transexuais (ANTRA). 6. CURRÍCULO LATTES COLE AQUI O LINK DE ACESSO PÚBLICO AO SEU CURRÍCULO LATTES; IMPORTANTE: Antes do envio da documentação por e-mail, certifique-se de que todas as atividades lançadas em seu currículo Lattes constem na versão pública do currículo, pois no momento de recebimento da inscrição, uma cópia do currículo será salva para posterior conferência pela CPPS, não sendo admitidas inclusões posteriores. 7. Resumo abordando os seguintes tópicos: perfil acadêmico; experiência em estágio, e/ou iniciação científica, projeto e/ou pesquisa; justificativa da escolha da linha/sublinha, motivação para ingresso no PGRN e expectativas com relação ao curso: 8. Orientador de interesse (Doutorado): Nome do(a) orientador(a): ______________________________ 8.1. Você aceitaria um remanejamento para outro(a) orientador(a), caso não houver vaga disponível para o(a) orientador(a) indicado acima? ( ) Sim ( ) Não Docentes com disponibilidade de orientação no Doutorado neste Edital Docente Unidade Universitária Antonio Rogério Fiorucci Dourados Claudia Andrea Lima Cardoso Dourados Elaine Antoniassi Luiz Kashiwaqui Mundo Novo Etenaldo Felipe Santiago Dourados Euclésio Simionatto Naviraí Gilberto José de Arruda Dourados Junior Reis Silva Dourados Laércio Alves de Carvalho Dourados Luis Humberto da Cunha Andrade Dourados Marcelo Leandro Bueno Mundo Novo Márcia Maria de Medeiros Dourados
+LOCAL: _________________ DATA: _____/____/_____
+
+ASSINATURA: ______________
+
+ANEXO I do Edital nº 018/2026 - PGRN/UEMS
+
+FORMULÁRIO DE INSCRIÇÃO - DOUTORADO
+
+1. DADOS PESSOAIS
+
+| NOME COMPLETO |  |  |  |  |  | E-MAIL |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ESTADO CIVIL |  | NACIONALIDADE |  | NATURALIDADE (Cidade / Estado) |  |  | DATA DE NASCIMENTO |
+| RG | ÓRGÃO EXPEDIDOR |  | CPF |  | PASSAPORTE / PAÍS DE ORIGEM (para estrangeiros) |  |  |
+
+2. ENDEREÇO
+
+| ENDEREÇO RESIDENCIAL (RUA/AVENIDA, NÚMERO, BLOCO, APTO., SALA, |  |  | ETC.)BAIRRO |  |
+| --- | --- | --- | --- | --- |
+| TELEFONE FIXO ( ) | CELULAR ( ) | CIDADE | ESTADO | CEP |
+
+3. ESCOLARIDADE
+
+| GRADUAÇÃO | ANO DE CONCLUSÃO |
+| --- | --- |
+| INSTITUIÇÃO |  |
+
+| MESTRADO | ANO DE CONCLUSÃO |
+| --- | --- |
+| INSTITUIÇÃO |  |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 69
 
-1 de setembro de 2026
+4. Você já cursou anteriormente o nível ao qual está concorrendo no PGRN? ( ) Não ( ) Sim, concluído ( ) Sim, mas não concluído
 
-Página 70
+4.1. Caso tenha respondido “Sim” à questão anterior, responda: Durante o nível cursado anteriormente, você recebeu bolsa:
 
-Sidnei Eduardo Lima Junior Dourados Tânia Regina Zimmermann Dourados Vinicius de Oliveira Ribeiro Dourados William Fernando Antonialli Junior Dourados Yzel Rondon Súarez Dourados * Informações sobre os docentes podem ser obtidas mediante consulta ao site PGRN, menu “PROGRAMA”, opção “Docentes” (https://www.uems.br/ppg/pgrn/ESTRUTURA-DO-PGRN/Corpo-Docente). 9. Idioma de preferência para a realização da entrevista (candidatos estrangeiros) ( ) Português ( ) Espanhol ( ) Inglês 10. DECLARAÇÃO Declaro, sob as penas da lei, que não há nenhum impedimento para participar na seleção, pois satisfaço às exigências do Edital nº 018/2026 - PGRN/UEMS de 31 de agosto de 2026 e aceito todas as regras que lhe são pertinentes. LOCAL: _________________ DATA: _____/____/_____ ASSINATURA: ______________
+( ) Sim, por _____ meses ( ) Não
 
-ANEXO II do Edital nº 018/2026 - PGRN/UEMS DECLARAÇÃO DE PREVISÃO DE CONCLUSÃO DE CURSO DE GRADUAÇÃO (Obrigatório somente aos candidatos ao Mestrado que ainda não concluíram o curso de Graduação) Eu, ___________________________________________, CPF nº _________________, curso de Graduação __ _________________________________________ na Instituição ____________________________________ _________________, declaro ainda não ter concluído o curso de Graduação no ato da inscrição deste Processo Seletivo, com previsão de conclusão para __________________. Caso selecionado(a) para matrícula como Aluno(a) Regular de Mestrado pelo Programa de Pós-graduação em Recursos Naturais, declaro estar ciente da data de 24 de fevereiro de 2027 (ou data final para matrícula que constar no Edital de convocação, caso seja convocado(a) para matrícula em vaga remanescente) como prazo final para apresentação do diploma, ou certificado de conclusão do curso de graduação. Declaro ter plena ciência de que o direito ao deslocamento para a última colocação na lista de classificação, conforme previsto no item 13.4 deste Edital, se dará única e exclusivamente se eu proceder ao envio regular de todos os demais documentos exigidos para a matrícula dentro do prazo estabelecido, e que o não envio da documentação de matrícula no período regular ensejará a perda automática do direito à vaga, nos termos do item 13.3. Por estar de acordo com esta declaração, assino-a. Dourados/MS, ___ de ___________ de 2026. ______________________________ (Nome e assinatura do(a) candidato(a)
+5. Inscrição para concorrer (selecionar apenas uma opção): ( ) Vagas gerais – ampla concorrência ( ) Política de Ações Afirmativas (Negro, Indígena, Pessoa com Deficiência, Quilombola, Travesti/ Transexual)
 
-ANEXO II do Edital nº 018/2026 - PGRN/UEMS DECLARAÇÃO DE PREVISÃO DE CONCLUSÃO DE CURSO MESTRADO (Obrigatório somente aos candidatos ao Doutorado que ainda não concluíram o Mestrado) Eu, ___________________________________________, CPF nº _________________, curso de Mestrado ___ ________________________________________, declaro ainda não ter concluído o curso de Mestrado no ato da inscrição deste Processo Seletivo, com previsão de conclusão para __________________. Caso selecionado(a) para matrícula como Aluno(a) Regular pelo Programa de Pós-graduação em Recursos Naturais, declaro estar ciente da data de 24 de fevereiro de 2027 (ou data final para matrícula que constar no Edital de convocação, caso seja convocado(a) para matrícula em vaga remanescente) como prazo final para apresentação do diploma, ou certificado de conclusão do curso de Mestrado, ou ata de defesa de dissertação e declaração de conclusão de todas as atividades do mestrado, que comprove a conclusão do curso de mestrado, ambas expedidas pela Instituição de Ensino Superior. Declaro ter plena ciência de que o direito ao deslocamento para a última colocação na lista de classificação, conforme previsto no item 13.5 deste Edital, se dará única e exclusivamente se eu proceder ao envio regular de todos os demais documentos exigidos para a matrícula dentro do prazo estabelecido, e que o não envio da documentação de matrícula no período regular ensejará a perda automática do direito à vaga, nos
+5.1. No caso de inscrição para as vagas da Política de Ações Afirmativas, especificar (selecionar apenas uma opção):
+
+( ) Negro
+
+( ) Indígena
+
+( ) Deficiência Física ( ) Deficiência Visual ( ) Deficiência auditiva ( ) Deficiência Intelectual ( ) Deficiência Múltipla ( ) Transtorno do espectro autista Necessita de alguma medida específica para a realização da entrevista?
+
+( ) Pessoa com Deficiência
+
+( ) sim ( ) não Qual? ____________________________________________ _______________________ ___________________________
+
+( ) Quilombola
+
+( ) travesti ( ) transexual
+
+( ) Travesti / Transexual
+
+*Itens de classificação de identidade de gênero consoante definição da Associação Nacional de Travestis e Transexuais (ANTRA).
+
+6. CURRÍCULO LATTES COLE AQUI O LINK DE ACESSO PÚBLICO AO SEU CURRÍCULO LATTES;
+
+IMPORTANTE: Antes do envio da documentação por e-mail, certifique-se de que todas as atividades lançadas em seu currículo Lattes constem na versão pública do currículo, pois no momento de recebimento da inscrição, uma cópia do currículo será salva para posterior conferência pela CPPS, não sendo admitidas inclusões posteriores.
+
+7. Resumo abordando os seguintes tópicos: perfil acadêmico; experiência em estágio, e/ou iniciação científica, projeto e/ou pesquisa; justificativa da escolha da linha/sublinha, motivação para ingresso no PGRN e expectativas com relação ao curso:
+
+8. Orientador de interesse (Doutorado): Nome do(a) orientador(a): ______________________________
+
+8.1. Você aceitaria um remanejamento para outro(a) orientador(a), caso não houver vaga disponível para o(a) orientador(a) indicado acima?
+
+( ) Sim ( ) Não
+
+| Docentes com disponibilidade de orientação no Doutorado neste Edital |  |
+| --- | --- |
+| Docente | Unidade Universitária |
+| Antonio Rogério Fiorucci | Dourados |
+| Claudia Andrea Lima Cardoso | Dourados |
+| Elaine Antoniassi Luiz Kashiwaqui | Mundo Novo |
+| Etenaldo Felipe Santiago | Dourados |
+| Euclésio Simionatto | Naviraí |
+| Gilberto José de Arruda | Dourados |
+| Junior Reis Silva | Dourados |
+| Laércio Alves de Carvalho | Dourados |
+| Luis Humberto da Cunha Andrade | Dourados |
+| Marcelo Leandro Bueno | Mundo Novo |
+| Márcia Maria de Medeiros | Dourados |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 70
 
-1 de setembro de 2026
+| Sidnei Eduardo Lima Junior | Dourados |
+| --- | --- |
+| Tânia Regina Zimmermann | Dourados |
+| Vinicius de Oliveira Ribeiro | Dourados |
+| William Fernando Antonialli Junior | Dourados |
+| Yzel Rondon Súarez | Dourados |
 
-Página 71
+* Informações sobre os docentes podem ser obtidas mediante consulta ao site PGRN, menu “PROGRAMA”, opção “Docentes” (https://www.uems.br/ppg/pgrn/ESTRUTURA-DO-PGRN/Corpo-Docente).
 
-termos do item 13.3. Por estar de acordo com esta declaração, assino-a. Dourados/MS, ___ de ___________ de 2026. ______________________________ (Nome e assinatura do(a) candidato(a)
+9. Idioma de preferência para a realização da entrevista (candidatos estrangeiros) ( ) Português ( ) Espanhol ( ) Inglês
 
-ANEXO III do Edital nº 018/2026 - PGRN/UEMS CARTA DE ACEITE DE ORIENTAÇÃO (obrigatória apenas para candidatos ao Doutorado) Declaro, para os fins que se fizerem necessários, que me disponho a orientar o(a) candidato(a) ______________ _____________________________________________________________, CPF nº ____________________, caso seja aprovado(a) no Processo Seletivo para Aluno(a) Regular de Doutorado em Recursos Naturais da UEMS, para ingresso em 2027, se convocado(a) para matrícula, respeitando a ordem de classificação e o número de vagas que tenho disponível neste processo, nos termos do Edital nº 018/2026 – PGRN/UEMS. Título provisório do projeto de pesquisa: _________________________________________________________________________________________ _________________________________________________________________________________________ _________________________________________________. Dourados/MS, _____ de ___________ de 2026. ____________________________________________ (Nome e assinatura do(a) orientador(a) pretendido(a)) Nome do(a) candidato(a): _______________________________________________
+10. DECLARAÇÃO Declaro, sob as penas da lei, que não há nenhum impedimento para participar na seleção, pois satisfaço às exigências do Edital nº 018/2026 - PGRN/UEMS de 31 de agosto de 2026 e aceito todas as regras que lhe são pertinentes.
+
+LOCAL: _________________ DATA: _____/____/_____
+
+ASSINATURA: ______________
+
+ANEXO II do Edital nº 018/2026 - PGRN/UEMS
+
+DECLARAÇÃO DE PREVISÃO DE CONCLUSÃO DE CURSO DE GRADUAÇÃO (Obrigatório somente aos candidatos ao Mestrado que ainda não concluíram o curso de Graduação)
+
+Eu, ___________________________________________, CPF nº _________________, curso de Graduação __ _________________________________________ na Instituição ____________________________________ _________________, declaro ainda não ter concluído o curso de Graduação no ato da inscrição deste Processo Seletivo, com previsão de conclusão para __________________.
+
+Caso selecionado(a) para matrícula como Aluno(a) Regular de Mestrado pelo Programa de Pós-graduação em Recursos Naturais, declaro estar ciente da data de 24 de fevereiro de 2027 (ou data final para matrícula que constar no Edital de convocação, caso seja convocado(a) para matrícula em vaga remanescente) como prazo final para apresentação do diploma, ou certificado de conclusão do curso de graduação.
+
+Declaro ter plena ciência de que o direito ao deslocamento para a última colocação na lista de classificação, conforme previsto no item 13.4 deste Edital, se dará única e exclusivamente se eu proceder ao envio regular de todos os demais documentos exigidos para a matrícula dentro do prazo estabelecido, e que o não envio da documentação de matrícula no período regular ensejará a perda automática do direito à vaga, nos termos do item 13.3.
+
+Por estar de acordo com esta declaração, assino-a.
+
+Dourados/MS, ___ de ___________ de 2026. ______________________________ (Nome e assinatura do(a) candidato(a)
+
+ANEXO II do Edital nº 018/2026 - PGRN/UEMS
+
+DECLARAÇÃO DE PREVISÃO DE CONCLUSÃO DE CURSO MESTRADO (Obrigatório somente aos candidatos ao Doutorado que ainda não concluíram o Mestrado)
+
+Eu, ___________________________________________, CPF nº _________________, curso de Mestrado ___ ________________________________________, declaro ainda não ter concluído o curso de Mestrado no ato da inscrição deste Processo Seletivo, com previsão de conclusão para __________________.
+
+Caso selecionado(a) para matrícula como Aluno(a) Regular pelo Programa de Pós-graduação em Recursos Naturais, declaro estar ciente da data de 24 de fevereiro de 2027 (ou data final para matrícula que constar no Edital de convocação, caso seja convocado(a) para matrícula em vaga remanescente) como prazo final para apresentação do diploma, ou certificado de conclusão do curso de Mestrado, ou ata de defesa de dissertação e declaração de conclusão de todas as atividades do mestrado, que comprove a conclusão do curso de mestrado, ambas expedidas pela Instituição de Ensino Superior.
+
+Declaro ter plena ciência de que o direito ao deslocamento para a última colocação na lista de classificação, conforme previsto no item 13.5 deste Edital, se dará única e exclusivamente se eu proceder ao envio regular de todos os demais documentos exigidos para a matrícula dentro do prazo estabelecido, e que o não envio da documentação de matrícula no período regular ensejará a perda automática do direito à vaga, nos
+
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 71
+
+termos do item 13.3.
+
+Por estar de acordo com esta declaração, assino-a.
+
+Dourados/MS, ___ de ___________ de 2026.
+
+______________________________ (Nome e assinatura do(a) candidato(a)
+
+ANEXO III do Edital nº 018/2026 - PGRN/UEMS
+
+CARTA DE ACEITE DE ORIENTAÇÃO (obrigatória apenas para candidatos ao Doutorado)
+
+Declaro, para os fins que se fizerem necessários, que me disponho a orientar o(a) candidato(a) ______________ _____________________________________________________________, CPF nº ____________________, caso seja aprovado(a) no Processo Seletivo para Aluno(a) Regular de Doutorado em Recursos Naturais da UEMS, para ingresso em 2027, se convocado(a) para matrícula, respeitando a ordem de classificação e o número de vagas que tenho disponível neste processo, nos termos do Edital nº 018/2026 – PGRN/UEMS.
+
+Título provisório do projeto de pesquisa: _________________________________________________________________________________________ _________________________________________________________________________________________ _________________________________________________.
+
+Dourados/MS, _____ de ___________ de 2026.
+
+____________________________________________
+
+(Nome e assinatura do(a) orientador(a) pretendido(a))
+
+Nome do(a) candidato(a): _______________________________________________
 
 ANEXO IV do Edital nº 018/2026 – PGRN/UEMS
 
-TABELA PARA PONTUAÇÃO DO CURRÍCULO LATTES (Pede-se ao(à) candidato(a) que considere apenas as atividades realizadas no período de 2022 a 2026 (até a data de realização de inscrição), com exceção aos cursos de especialização, que poderão ser anteriores ao período mencionado): Ord. 1. 1.1 1.2 2. 2.1 2.2
+TABELA PARA PONTUAÇÃO DO CURRÍCULO LATTES (Pede-se ao(à) candidato(a) que considere apenas as atividades realizadas no período de 2022 a 2026 (até a data de realização de inscrição), com exceção aos cursos de especialização, que poderão ser anteriores ao
 
-2.3
+período mencionado):
 
-2.4
-
-Item avaliado Cursos Curso de mestrado concluído Curso de especialização em uma das áreas descritas no item 3.1 desse Edital, com no mínimo 360 horas (colocar o quantitativo de horas no Lattes) Bolsas e Atividades Profissionais Docência no Ensino Superior (Detalhar no Lattes mês de início e
-
-Condição
-
-Unidade
-
-Aluno
-
-Curso
-
-20
-
-Aluno
-
-Curso
-
-5 (limitado a 10 pontos
-
-Docente
-
-Ano
-
-10 (limitado a 30 pontos)
-
-Ano
-
-2 (limitado a 30 pontos)
-
-Ano
-
-10 (limitado a 30 pontos)
-
-Ano
-
-de fim) Docência em outros níveis de ensino (Detalhar no Lattes mês de início e Docente de fim) Coordenador de projeto (pesquisa, ensino ou extensão) - não considerar projeto de dissertação ou tese Coordenador (Detalhar no Lattes mês de início e de fim) Bolsa de Desenvolvimento Tecnológico e Industrial (DTI) e Apoio Técnico de Nível Superior (ATNS) para graduados. (Detalhar no Lattes mês de início e de fim).
-
-Bolsista
-
-Pontuação Quantidade
-
-Sub-total
+| Ord. | Item avaliado | Condição | Unidade | Pontuação | Quantidade | Sub-total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. | Cursos |  |  |  |  |  |
+| 1.1 | Curso de mestrado concluído | Aluno | Curso | 20 |  |  |
+| 1.2 | Curso de especialização em uma das áreas descritas no item 3.1 desse Edital, com no mínimo 360 horas (colocar o quantitativo de horas no Lattes) | Aluno | Curso | 5 (limitado a 10 pontos |  |  |
+| 2. | Bolsas e Atividades Profissionais |  |  |  |  |  |
+| 2.1 | Docência no Ensino Superior (Detalhar no Lattes mês de início e de fim) | Docente | Ano | 10 (limitado a 30 pontos) |  |  |
+| 2.2 | Docência em outros níveis de ensino (Detalhar no Lattes mês de início e de fim) | Docente | Ano | 2 (limitado a 30 pontos) |  |  |
+| 2.3 | Coordenador de projeto (pesquisa, ensino ou extensão) - não considerar projeto de dissertação ou tese (Detalhar no Lattes mês de início e de fim) | Coordenador | Ano | 10 (limitado a 30 pontos) |  |  |
+| 2.4 | Bolsa de Desenvolvimento Tecnológico e Industrial (DTI) e Apoio Técnico de Nível Superior (ATNS) para graduados. (Detalhar no Lattes mês de início e de fim). | Bolsista | Ano | 5 |  |  |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 72
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 72
 
 ANEXO IV do Edital nº 018/2026 – PGRN/UEMS
 
-TABELA PARA PONTUAÇÃO DO CURRÍCULO LATTES (Pede-se ao(à) candidato(a) que considere apenas as atividades realizadas no período de 2022 a 2026 (até a data de realização de inscrição), com exceção aos cursos de especialização, que poderão ser anteriores ao período mencionado): Ord.
+TABELA PARA PONTUAÇÃO DO CURRÍCULO LATTES (Pede-se ao(à) candidato(a) que considere apenas as atividades realizadas no período de 2022 a 2026 (até a data de realização de inscrição), com exceção aos cursos de especialização, que poderão ser anteriores ao
 
-Item avaliado
+período mencionado):
 
-Condição
+| Ord. | Item avaliado | Condição |  | Unidade | Pontuação | Quantidade | Sub-total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2.5 | Iniciação Científica com bolsa (Detalhar no Lattes mês de início e de fim). | Aluno |  | Ano | 10 |  |  |
+| 2.6 | Iniciação Científica sem bolsa, (Detalhar no Lattes mês de início e de fim). | Aluno |  | Ano | 5 |  |  |
+| 2.7 | Bolsas PIBID, PIBEX, Ensino, Monitoria (Detalhar no Lattes mês de início e de fim) | Aluno |  | Ano | 3 |  |  |
+| 2.8 | Mobilidade internacional para fins acadêmicos (Detalhar no Lattes mês de início e de fim) | Aluno |  | unidade | 5 |  |  |
+| 3. | Artigos Publicados em periódicos científicos indexados com Fator de Impacto (JCR) da Web of Science ou de acordo com a Base SCOPUS em função do percentil |  |  |  |  |  |  |
+| 3.1 | JCR &gt; 3,75 (87,51% - 100%) | Autor |  | Artigo | 50 |  |  |
+| 3.2 | 2,75 &lt; JCR ≤ 3,75 (75,01% - 87,51%) | Autor |  | Artigo | 45 |  |  |
+| 3.3 | 1,75 &lt; JCR ≤ 2,75 (62,51%- 75,01%) | Autor |  | Artigo | 40 |  |  |
+| 3.4 | 0,75 &lt; JCR ≤ 1,75 (50,01% - 62,51%) | Autor |  | Artigo | 35 |  |  |
+| 3.5 | 0,55 &lt; JCR ≤ 0,75 (37,51% - 50,01%) | Autor |  | Artigo | 30 |  |  |
+| 3.6 | 0,35 &lt; JCR ≤ 0,55 (25,01% - 37,51%) | Autor |  | Artigo | 25 |  |  |
+| 3.7 | 0,15 &lt; JCR ≤ 0,35 (12,51% - 25,01%) | Autor |  | Artigo | 20 |  |  |
+| 3.8 | 0,01 &lt; JCR ≤ 0,15 (0,01% - 12,51%) | Autor |  | Artigo | 15 |  |  |
+| 4. | Resumos publicados em Anais de Eventos Científicos |  |  |  |  |  |  |
+| 4.1 | Internacionais | Autor |  | Resumo | 2,5 (limitado a 25 pontos) |  |  |
+| 4.2 | Nacionais | Autor |  | Resumo | 1,5 (limitado a 15 pontos) |  |  |
+| 4.3 | Regionais / locais | Autor |  | Resumo | 1,0 (limitado a 10 pontos) |  |  |
+| 5. | Participação em eventos científicos |  |  |  |  |  |  |
+| 5.1 | Participação de eventos científicos. (Detalhar no Lattes mês de início e de fim). | Participação |  | Evento | 1 (limitado a 10 pontos) |  |  |
+| 6. | Livros ou capítulos de livros |  |  |  |  |  |  |
+| 6.1 | Capítulos de livros | Autor |  | Capítulo | 10 |  |  |
+| 6.2 | Autoria de livros | Autor |  | Livro | 20 |  |  |
+| 7. | Produtos e Patentes |  |  |  |  |  |  |
+| 7.1 | Inovação Tecnológica (Patentes, softwares, desenvolvimento de produtos e processos) | Autor | Patente |  | 10 |  |  |
+| Pontuação Total |  |  |  |  |  |  |  |
 
-Unidade
+ANEXO V – Edital nº 018/2026 PGRN/UEMS, de 31/08/2026
 
-Pontuação Quantidade
-
-Sub-total
-
-Iniciação Científica com bolsa (Detalhar no Lattes mês de início e Aluno Ano 10 de fim). Iniciação Científica sem bolsa, 2.6 (Detalhar no Lattes mês de início e Aluno Ano 5 de fim). Bolsas PIBID, PIBEX, Ensino, 2.7 Monitoria (Detalhar no Lattes mês Aluno Ano 3 de início e de fim) Mobilidade internacional para fins 2.8 acadêmicos (Detalhar no Lattes mês Aluno unidade 5 de início e de fim) Artigos Publicados em periódicos científicos indexados com Fator de Impacto (JCR) da Web of 3. Science ou de acordo com a Base SCOPUS em função do percentil 3.1 JCR > 3,75 (87,51% - 100%) Autor Artigo 50 2,75 < JCR ≤ 3,75 (75,01% 3.2 Autor Artigo 45 87,51%) 1,75 < JCR ≤ 2,75 (62,51%Autor Artigo 40 3.3 75,01%) 0,75 < JCR ≤ 1,75 (50,01% Autor Artigo 35 3.4 62,51%) 0,55 < JCR ≤ 0,75 (37,51% 3.5 Autor Artigo 30 50,01%) 0,35 < JCR ≤ 0,55 (25,01% 3.6 Autor Artigo 25 37,51%) 0,15 < JCR ≤ 0,35 (12,51% 3.7 Autor Artigo 20 25,01%) 0,01 < JCR ≤ 0,15 (0,01% 3.8 Autor Artigo 15 12,51%) 4. Resumos publicados em Anais de Eventos Científicos 2,5 4.1 Internacionais Autor Resumo (limitado a 25 pontos) 1,5 4.2 Nacionais Autor Resumo (limitado a 15 pontos) 1,0 4.3 Regionais / locais Autor Resumo (limitado a 10 pontos) 5. Participação em eventos científicos Participação de eventos científicos. 1 5.1 (Detalhar no Lattes mês de início e Participação Evento (limitado a 10 de fim). pontos) 6. Livros ou capítulos de livros 6.1 Capítulos de livros Autor Capítulo 10 6.2 Autoria de livros Autor Livro 20 7. Produtos e Patentes Inovação Tecnológica (Patentes, 7.1 softwares, desenvolvimento de Autor Patente 10 produtos e processos) Pontuação Total 2.5
-
-ANEXO V – Edital nº 018/2026 PGRN/UEMS, de 31/08/2026 REQUERIMENTO DE ISENÇÃO DE TAXA DE INSCRIÇÃO
-
-A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
-
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 73
-
-O(A) candidato(a) abaixo identificado, tendo em vista o disposto no Decreto Estadual nº 11.232, de 27/5/2003, e Decreto Federal nº 11.016, de 29/03/2022 e suas alterações, bem como na Lei Estadual nº 2.557, de 13/12/2002, Lei Estadual nº 3.201, de 18/4/2006, Lei Estadual nº 2.887, de 21/09/2004, Lei Estadual nº 4.827, de 10/03/2016 e alterações pela Lei Estadual nº 5.129, de 27/12/2017, Lei Estadual nº 5.386, de 30/08/2019, Lei Estadual nº 6.003, de 15/12/2022, e Deliberação CA/COUNI-UEMS nº 013, de 08/09/2009, requer que lhe seja concedida a isenção do pagamento da taxa de inscrição no PROCESSO SELETIVO DE INSCRIÇÕES PARA ALUNO REGULAR DO PROGRAMA DE PÓS-GRADUAÇÃO STRICTO SENSU EM RECURSOS NATURAIS (MESTRADO E DOUTORADO) DA UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL, regido pelo Edital nº 018/2026 PGRN/UEMS, de 31 de agosto de 2026. Nome: Estado Civil: Endereço Residencial: Cidade: Telefone Residencial:
-
-DADOS PESSOAIS DO(A) CANDIDATO(A) Data de Nascimento:
-
-Celular:
-
-RG n.: UF:
-
-CPF:
-
-E-mail:
-
-CEP:
-
-Já foi beneficiado(a) com isenção de taxa de inscrição em Concurso Público/Processo Seletivo promovido pela Administração Pública Estadual nos últimos 12 meses? ( ) Não ( ) Sim (relacionar em quais): 1)________________________________________________________ 2)________________________________________________________ 3)________________________________________________________ Solicita isenção por qual situação? (assinalar somente uma das opções abaixo) Estiver, concomitantemente, desempregado e com renda per capita familiar igual ou inferior
-
-a) ( ) a meio salário-mínimo (nacional): Decreto Estadual nº 11.232/2003 e Decreto Federal nº 11.016/2022 e suas alterações, realizadas até a data de abertura do edital. possuir renda bruta até 3 (três) salários-mínimos (nacional), e que não tenha usufruído da
-
-b) ( ) isenção nos últimos 12 (doze) meses em outros 3 (três) concursos: Lei Estadual nº 2.557/2002, com alteração dada pela Lei Estadual nº 3.201/2006; for doador(a) voluntário de sangue, coletado por instituição autorizada pela Hemorrede MS: Lei
-
-c) ( ) Estadual nº 2.887, de 21 de setembro de 2004; for doador(a) de medula óssea efetivo (com comprovação de doação), pela Rede Hemosul-MS:
-
-d) ( ) Lei nº 4.827, de 10 de março de 2016 e alterações pela Lei Estadual nº 5.129/2017; for eleitor(a) convocado(a) e nomeado(a) para servir à Justiça Eleitoral do Estado de Mato Grosso do Sul (necessária a comprovação, mediante documento expedido pela Justiça Eleitoral,
-
-e) ( ) do serviço prestado por, no mínimo, dois eventos eleitorais (eleição, plebiscito ou referendo), consecutivos ou não): Lei nº 5.386, de 30 de agosto de 2019; for jurado e compuser o Conselho de Sentença nas Varas do Tribunal do Júri de Mato Grosso
-
-f) ( ) do Sul, tendo participado do Conselho de Sentença nos últimos dois anos que antecedem a inscrição: Lei nº 6.003, de 15 de dezembro de 2022; for servidor(a) do quadro efetivo da UEMS (necessária a comprovação do vínculo efetivo mediante
-
-g) ( ) apresentação de cópia do holerite ou uma declaração emitida pelo Setor de Registro Funcional da Universidade): Deliberação CA/COUNI-UEMS nº 013, de 08/09/2009;
-
-h) ( ) for candidato de nacionalidade estrangeira (comprovação mediante cópia do passaporte) Anexar a documentação comprobatória exigida para a opção assinalada, conforme norma(s) listada(s) acima. Não serão aceitas solicitações de isenção sem comprovação. Quantidade de folhas anexadas a este requerimento: ___________ ATENÇÃO! Caso tenha selecionado a opção a), responder: Quantidade de pessoas que residem com o(a) candidato(a): ________ E preencher os dados econômicos da família abaixo: DADOS ECONÔMICOS DA FAMÍLIA (Preencher a lista abaixo com as suas informações e as informações de todas as pessoas que moram na mesma residência) * Parentesco: Indicar o próprio candidato e o cônjuge, pai, mãe, avó, avô, tios, irmãos, filhos, netos, etc. Nome Fonte Pagadora Parentesco* Salário Mensal
+REQUERIMENTO DE ISENÇÃO DE TAXA DE INSCRIÇÃO
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 73
 
-1 de setembro de 2026
-
-Página 74
-
-O(A) candidato(a) declara, sob as penas da lei e da perda dos direitos decorrentes da sua inscrição, serem verdadeiras as informações, os dados e os documentos apresentados, prontificando-se a fornecer outros documentos comprobatórios, sempre que solicitados pela Comissão Permanente de Processo Seletivo. Local e Data: ______________________________, ________ de __________ de 2026. Assinatura do(a) Candidato(a)
-
-ANEXO VI do Edital nº 018/2026 - PGRN/UEMS AUTODECLARAÇÃO Nome do(a) candidato(a): _________________________________________ CPF nº: ________________________ Declaro, para os fins de concorrer às vagas reservadas para (selecionar apenas uma opção abaixo, de acordo com a opção de vaga informada no ANEXO I): ( ) negros (pretos ou pardos) ( ) indígenas ( ) pessoas com deficiência ( ) quilombolas ( ) transexuais e travestis no processo seletivo do Programa de Pós-Graduação em Recursos Naturais da UEMS / Unidade Universitária de Dourados – ingresso no 1º semestre de 2027, que estou ciente que as informações prestadas nesta declaração são de minha inteira responsabilidade, e que em hipótese de constatação de declaração falsa, o meu pedido de matrícula como cotista será indeferido, conforme previsto nas Normativas mencionadas no item 6.1 do presente Edital, e que estarei sujeito(a) à penalidade prevista no item 11.4 deste Edital. __________/__, _____ de ___________ de 2026. ___________________________________ Assinatura do(a) candidato(a) EDITAL Nº 078/2026 – DEX/PROEC/UEMS PROCESSO SELETIVO SIMPLIFICADO DIVULGAÇÃO DO RESULTADO DA SELEÇÃO E CONVOCAÇÃO Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS N° 027/2024, de 15 de outubro de 2024, a Pró-Reitoria de Extensão, Cultura e Assuntos Comunitários (PROEC), no uso de suas atribuições legais, torna público, para conhecimento da comunidade acadêmica da Universidade Estadual de Mato Grosso do Sul (UEMS), o Edital 078/2026 – DEX/PROEC/UEMS, com a Divulgação do resultado da seleção e convocação para implementação da bolsa, de acordo com o Edital nº 062/2026– DEX/PROEC/UEMS, referente a Seleção de bolsistas para atendimento das atividades administrativas do CONVÊNIO N. 2026TR001364, PROCESSO N. 79.0001.769-2026, AGÊNCIA DE HABITAÇÃO POPULAR DE MATO GROSSO DO SUL – AGEHAB. 1. DA LISTA FINAL DA SELEÇÃO 1.1 Classificação final da seleção dos(as) candidatos(as) abaixo relacionados(as), em ordem decrescente de média final: Nº 1 2 3 4 5 6 7 8
-
-Nome do(a) Candidato(a) Wilker Silva Braga Glenda Fernanda dos Santos Marcondes Pedro Henrique da Silva Murilo de Castro Ferreira Vinícius Antunes Santos Roberta Marçal Leite José Nilton da Conceição Gabriela Lucena Avalos
-
-Currículo 9,0 8,0 5,0 4,5 9,5 10,0 2,0 3,5
-
-Entrevista 6,5 7,0 9,5 9,5 3,5 2,5 9,0 7,0
-
-Média 7,75 7,5 7,25 7,0 6,5 6,25 5,5 5,25
-
-Resultado CONVOCADO CONVOCADO CONVOCADO CONVOCADO LISTA DE ESPERA LISTA DE ESPERA LISTA DE ESPERA LISTA DE ESPERA
+| O(A) candidato(a) abaixo identificado, tendo em vista o disposto no Decreto Estadual nº 11.232, de 27/5/2003, e Decreto Federal nº 11.016, de 29/03/2022 e suas alterações, bem como na Lei Estadual nº 2.557, de 13/12/2002, Lei Estadual nº 3.201, de 18/4/2006, Lei Estadual nº 2.887, de 21/09/2004, Lei Estadual nº 4.827, de 10/03/2016 e alterações pela Lei Estadual nº 5.129, de 27/12/2017, Lei Estadual nº 5.386, de 30/08/2019, Lei Estadual nº 6.003, de 15/12/2022, e Deliberação CA/COUNI-UEMS nº 013, de 08/09/2009, requer que lhe seja concedida a isenção do pagamento da taxa de inscrição no PROCESSO SELETIVO DE INSCRIÇÕES PARA ALUNO REGULAR DO PROGRAMA DE PÓS-GRADUAÇÃO STRICTO SENSU EM RECURSOS NATURAIS (MESTRADO E DOUTORADO) DA UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL, regido pelo Edital nº 018/2026 PGRN/UEMS, de 31 de agosto de 2026. |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DADOS PESSOAIS DO(A) CANDIDATO(A) |  |  |  |  |  |  |  |  |  |  |
+| Nome: |  |  |  |  |  |  |  |  |  |  |
+| Estado Civil: |  |  | Data de Nascimento: |  |  | RG n.: |  |  | CPF: |  |
+| Endereço Residencial: |  |  |  |  |  |  |  |  |  |  |
+| Cidade: |  |  |  |  |  | UF: |  |  | CEP: |  |
+| Telefone Residencial: |  |  |  | Celular: |  |  | E-mail: |  |  |  |
+| Já foi beneficiado(a) com isenção de taxa de inscrição em Concurso Público/Processo Seletivo promovido pela Administração Pública Estadual nos últimos 12 meses? ( ) Não ( ) Sim (relacionar em quais): 1)________________________________________________________ 2)________________________________________________________ 3)________________________________________________________ |  |  |  |  |  |  |  |  |  |  |
+| Solicita isenção por qual situação? (assinalar somente uma das opções abaixo) |  |  |  |  |  |  |  |  |  |  |
+| a) | ( ) | Estiver, concomitantemente, desempregado e com renda per capita familiar igual ou inferior a meio salário-mínimo (nacional): Decreto Estadual nº 11.232/2003 e Decreto Federal nº 11.016/2022 e suas alterações, realizadas até a data de abertura do edital. |  |  |  |  |  |  |  |  |
+| b) | ( ) | possuir renda bruta até 3 (três) salários-mínimos (nacional), e que não tenha usufruído da isenção nos últimos 12 (doze) meses em outros 3 (três) concursos: Lei Estadual nº 2.557/2002, com alteração dada pela Lei Estadual nº 3.201/2006; |  |  |  |  |  |  |  |  |
+| c) | ( ) | for doador(a) voluntário de sangue, coletado por instituição autorizada pela Hemorrede MS: Lei Estadual nº 2.887, de 21 de setembro de 2004; |  |  |  |  |  |  |  |  |
+| d) | ( ) | for doador(a) de medula óssea efetivo (com comprovação de doação), pela Rede Hemosul-MS: Lei nº 4.827, de 10 de março de 2016 e alterações pela Lei Estadual nº 5.129/2017; |  |  |  |  |  |  |  |  |
+| e) | ( ) | for eleitor(a) convocado(a) e nomeado(a) para servir à Justiça Eleitoral do Estado de Mato Grosso do Sul (necessária a comprovação, mediante documento expedido pela Justiça Eleitoral, do serviço prestado por, no mínimo, dois eventos eleitorais (eleição, plebiscito ou referendo), consecutivos ou não): Lei nº 5.386, de 30 de agosto de 2019; |  |  |  |  |  |  |  |  |
+| f) | ( ) | for jurado e compuser o Conselho de Sentença nas Varas do Tribunal do Júri de Mato Grosso do Sul, tendo participado do Conselho de Sentença nos últimos dois anos que antecedem a inscrição: Lei nº 6.003, de 15 de dezembro de 2022; |  |  |  |  |  |  |  |  |
+| g) | ( ) | for servidor(a) do quadro efetivo da UEMS (necessária a comprovação do vínculo efetivo mediante apresentação de cópia do holerite ou uma declaração emitida pelo Setor de Registro Funcional da Universidade): Deliberação CA/COUNI-UEMS nº 013, de 08/09/2009; |  |  |  |  |  |  |  |  |
+| h) | ( ) | for candidato de nacionalidade estrangeira (comprovação mediante cópia do passaporte) |  |  |  |  |  |  |  |  |
+| Anexar a documentação comprobatória exigida para a opção assinalada, conforme norma(s) listada(s) acima. Não serão aceitas solicitações de isenção sem comprovação. Quantidade de folhas anexadas a este requerimento: ___________ |  |  |  |  |  |  |  |  |  |  |
+| ATENÇÃO! Caso tenha selecionado a opção a), responder: Quantidade de pessoas que residem com o(a) candidato(a): ________ E preencher os dados econômicos da família abaixo: |  |  |  |  |  |  |  |  |  |  |
+| DADOS ECONÔMICOS DA FAMÍLIA (Preencher a lista abaixo com as suas informações e as informações de todas as pessoas que moram na mesma residência) * Parentesco: Indicar o próprio candidato e o cônjuge, pai, mãe, avó, avô, tios, irmãos, filhos, netos, etc. |  |  |  |  |  |  |  |  |  |  |
+| Nome |  |  |  |  | Fonte Pagadora |  |  | Parentesco* |  | Salário Mensal |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 9 10 11 12 13 14 15
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 74
 
-Mariany Andrezza Gonçalves Correa Regielen Castilho Paim Raynara Fonseca da Silva Fernando Araujo da Cruz Junior Renata Liscano Florenciano Max Willian Gauna da Silva Sandra da Silva Falconieri
+| O(A) candidato(a) declara, sob as penas da lei e da perda dos direitos decorrentes da sua inscrição, serem verdadeiras as informações, os dados e os documentos apresentados, prontificando-se a fornecer outros documentos comprobatórios, sempre que solicitados pela Comissão Permanente de Processo Seletivo. Local e Data: ______________________________, ________ de __________ de 2026. |  |  |  |
+| --- | --- | --- | --- |
+| Assinatura do(a) Candidato(a) |  |  |  |
 
-1 de setembro de 2026 1,0 3,0 0,0 1,5 3,5 0,0 2,0
+ANEXO VI do Edital nº 018/2026 - PGRN/UEMS
 
-9,0 6,5 9,5 6,0 4,0 6,0 3,0
+AUTODECLARAÇÃO
 
-5,0 4,75 4,75 3,75 3,75 3,0 2,5
+Nome do(a) candidato(a): _________________________________________ CPF nº: ________________________
 
-Página 75 LISTA DE ESPERA LISTA DE ESPERA LISTA DE ESPERA LISTA DE ESPERA LISTA DE ESPERA LISTA DE ESPERA LISTA DE ESPERA
+Declaro, para os fins de concorrer às vagas reservadas para (selecionar apenas uma opção abaixo, de acordo com a opção de vaga informada no ANEXO I):
 
-2. DA DOCUMENTAÇÃO PARA IMPLANTAÇÃO DA BOLSA O candidato classificado com resultado CONVOCADO, deve providenciar e preencher a documentação de implantação da bolsa, conforme listagem abaixo: 01TERMO DE COMPROMISSO, Anexo I, preenchido e assinado; 02 - Atestado de matrícula atualizado; 03 - Cópia legível do RG do bolsista; 04 - Cópia legível do CPF do bolsista; 05 - Cópia legível do cartão ou extrato bancário do bolsista - com chave PIX cadastrada em CPF. Os formulários, preenchidos e assinados digitalmente (conta GOV), deverão ser encaminhados ao e-mail: cefront@ uems.br até 04/09/2026. Dourados, 31 de agosto de 2026. Profa. Dra. Érika Kaneta Ferri Pró-reitora de Extensão, Cultura e Assuntos Comunitários PROEC/ UEMS COMISSÃO DO PROCESSO SELETIVO Prof Dr Fábio Martins Ayres - UEMS Tatiana da Costa Moreno Gama Lopes - UEMS Márcia Aparecida de Castro Burgedurf Silveira Ferreira - Cefront Humberto Cesar Motta Maciel - Cefront Anexo I – Edital 078/2026 – PROCESSO SELETIVO SIMPLIFICADO – DEX/PROEC/UEMS TERMO DE COMPROMISSO Eu, _____________________________________________________________, brasileiro(a), portador(a) do RG nº e do CPF nº , residente e domiciliado(a) à Rua ____________________________________________________________, nº _____________, na cidade de Campo Grande/MS bolsista do projeto intitulado “PERIFERIA VIVA - LOTEAMENTO NOVA SAMAMBAIA”, aprovado no edital nº 000/2026, COMPROMETO-ME a respeitar as seguintes condições para recebimento da bolsa:
+( ) negros (pretos ou pardos) ( ) indígenas ( ) pessoas com deficiência ( ) quilombolas ( ) transexuais e travestis
 
-I – dedicar 20 (vinte) horas semanais às atividades do projeto;
+no processo seletivo do Programa de Pós-Graduação em Recursos Naturais da UEMS / Unidade Universitária de Dourados – ingresso no 1º semestre de 2027, que estou ciente que as informações prestadas nesta declaração são de minha inteira responsabilidade, e que em hipótese de constatação de declaração falsa, o meu pedido de matrícula como cotista será indeferido, conforme previsto nas Normativas mencionadas no item 6.1 do presente Edital, e que estarei sujeito(a) à penalidade prevista no item 11.4 deste Edital.
 
-II – comprovar desempenho por meio de relatório assinado em conjunto com o Coordenador do projeto;
+__________/__, _____ de ___________ de 2026.
 
-III – não receber remuneração em quaisquer outros Programas Institucionais, com exceção do Programa Institucional de Bolsas de Iniciação Científica (PIBIC), podendo acumular estas bolsas com apenas uma bolsa proveniente da UEMS, além dos auxílios do Programa Institucional de Assistência Estudantil da UEMS (PIAE/ UEMS) e Programa Institucional de Monitoria da UEMS (PIM);
+___________________________________
 
-IV – Manter a frequência requerida pelo coordenador;
+Assinatura do(a) candidato(a)
 
-V– responsabilizar-se em devolver à UEMS, em valores atualizados, das bolsas recebida(s) indevidamente, caso os requisitos e compromissos estabelecidos não sejam cumpridos ou solidamente justificados;
+EDITAL Nº 078/2026 – DEX/PROEC/UEMS
 
-VI – Não possuir vínculo familiar até o terceiro grau com o coordenador;
+PROCESSO SELETIVO SIMPLIFICADO
 
-VII – Não estar vinculado a outras atividades que sobrepõe a carga horária do projeto;
+DIVULGAÇÃO DO RESULTADO DA SELEÇÃO E CONVOCAÇÃO
 
-VIII - Fazer referência ao apoio recebido pela bolsa, quando da publicação dos resultados;
+Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS N° 027/2024, de 15 de outubro de 2024, a Pró-Reitoria de Extensão, Cultura e Assuntos Comunitários (PROEC), no uso de suas atribuições legais, torna público, para conhecimento da comunidade acadêmica da Universidade Estadual de Mato Grosso do Sul (UEMS), o Edital 078/2026 – DEX/PROEC/UEMS, com a Divulgação do resultado da seleção e convocação para implementação da bolsa, de acordo com o Edital nº 062/2026– DEX/PROEC/UEMS, referente a Seleção de bolsistas para atendimento das atividades administrativas do CONVÊNIO N. 2026TR001364, PROCESSO N. 79.0001.769-2026, AGÊNCIA DE HABITAÇÃO POPULAR DE MATO GROSSO DO SUL – AGEHAB.
 
-IX - Todo conteúdo proveniente de resultados dos projetos de bolsa selecionados neste Edital publicado ou postado em vídeos, fotos e/ou atividades, nos sites e nos perfis do Instagram, Facebook, Rede X, Youtube entre outras redes sociais, deverão registrar como marcador as hashtags #UEMS e #PROEC.
+1. DA LISTA FINAL DA SELEÇÃO
 
-X - O(A) discente contemplado(a) com a bolsa, AUTORIZA o uso de seus dados e imagem em todo e qualquer material entre imagens de vídeo, fotos e documentos, para ser utilizada nos materiais informativos e midiáticos produzidos pela UEMS. A presente autorização é concedida a título gratuito, abrangendo o uso da imagem acima mencionada em todo território nacional, das seguintes formas: (I) home page; (II) mídias (jornal, facebook, instagram e outras mídias sociais). Fica ainda autorizada, de livre e espontânea vontade, para os mesmos fins, a cessão de direitos da veiculação das imagens não recebendo para tanto qualquer tipo de remuneração. Assinatura Nome completo do bolsista
+1.1 Classificação final da seleção dos(as) candidatos(as) abaixo relacionados(as), em ordem decrescente de média final:
+
+| Nº | Nome do(a) Candidato(a) | Currículo | Entrevista | Média | Resultado |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Wilker Silva Braga | 9,0 | 6,5 | 7,75 | CONVOCADO |
+| 2 | Glenda Fernanda dos Santos Marcondes | 8,0 | 7,0 | 7,5 | CONVOCADO |
+| 3 | Pedro Henrique da Silva | 5,0 | 9,5 | 7,25 | CONVOCADO |
+| 4 | Murilo de Castro Ferreira | 4,5 | 9,5 | 7,0 | CONVOCADO |
+| 5 | Vinícius Antunes Santos | 9,5 | 3,5 | 6,5 | LISTA DE ESPERA |
+| 6 | Roberta Marçal Leite | 10,0 | 2,5 | 6,25 | LISTA DE ESPERA |
+| 7 | José Nilton da Conceição | 2,0 | 9,0 | 5,5 | LISTA DE ESPERA |
+| 8 | Gabriela Lucena Avalos | 3,5 | 7,0 | 5,25 | LISTA DE ESPERA |
+
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 75
+
+| 9 | Mariany Andrezza Gonçalves Correa | 1,0 | 9,0 | 5,0 | LISTA DE ESPERA |
+| --- | --- | --- | --- | --- | --- |
+| 10 | Regielen Castilho Paim | 3,0 | 6,5 | 4,75 | LISTA DE ESPERA |
+| 11 | Raynara Fonseca da Silva | 0,0 | 9,5 | 4,75 | LISTA DE ESPERA |
+| 12 | Fernando Araujo da Cruz Junior | 1,5 | 6,0 | 3,75 | LISTA DE ESPERA |
+| 13 | Renata Liscano Florenciano | 3,5 | 4,0 | 3,75 | LISTA DE ESPERA |
+| 14 | Max Willian Gauna da Silva | 0,0 | 6,0 | 3,0 | LISTA DE ESPERA |
+| 15 | Sandra da Silva Falconieri | 2,0 | 3,0 | 2,5 | LISTA DE ESPERA |
+
+2. DA DOCUMENTAÇÃO PARA IMPLANTAÇÃO DA BOLSA O candidato classificado com resultado CONVOCADO, deve providenciar e preencher a documentação de implantação da bolsa, conforme listagem abaixo: 01- TERMO DE COMPROMISSO, Anexo I, preenchido e assinado; 02 - Atestado de matrícula atualizado; 03 - Cópia legível do RG do bolsista; 04 - Cópia legível do CPF do bolsista; 05 - Cópia legível do cartão ou extrato bancário do bolsista - com chave PIX cadastrada em CPF. Os formulários, preenchidos e assinados digitalmente (conta GOV), deverão ser encaminhados ao e-mail: cefront@ uems.br até 04/09/2026.
+
+Dourados, 31 de agosto de 2026.
+
+Profa. Dra. Érika Kaneta Ferri Pró-reitora de Extensão, Cultura e Assuntos Comunitários
+
+PROEC/ UEMS
+
+COMISSÃO DO PROCESSO SELETIVO
+
+Prof Dr Fábio Martins Ayres - UEMS Tatiana da Costa Moreno Gama Lopes - UEMS Márcia Aparecida de Castro Burgedurf Silveira Ferreira - Cefront
+
+Humberto Cesar Motta Maciel - Cefront
+
+Anexo I – Edital 078/2026 – PROCESSO SELETIVO SIMPLIFICADO – DEX/PROEC/UEMS
+
+TERMO DE COMPROMISSO Eu, _____________________________________________________________, brasileiro(a), portador(a) do RG nº e do CPF nº , residente e domiciliado(a) à Rua ____________________________________________________________, nº _____________, na cidade de Campo Grande/MS bolsista do projeto intitulado “PERIFERIA VIVA - LOTEAMENTO NOVA SAMAMBAIA”, aprovado no edital nº 000/2026, COMPROMETO-ME a respeitar as seguintes condições para recebimento da bolsa: I – dedicar 20 (vinte) horas semanais às atividades do projeto; II – comprovar desempenho por meio de relatório assinado em conjunto com o Coordenador do projeto; III – não receber remuneração em quaisquer outros Programas Institucionais, com exceção do Programa Institucional de Bolsas de Iniciação Científica (PIBIC), podendo acumular estas bolsas com apenas uma bolsa proveniente da UEMS, além dos auxílios do Programa Institucional de Assistência Estudantil da UEMS (PIAE/ UEMS) e Programa Institucional de Monitoria da UEMS (PIM); IV – Manter a frequência requerida pelo coordenador; V– responsabilizar-se em devolver à UEMS, em valores atualizados, das bolsas recebida(s) indevidamente, caso os requisitos e compromissos estabelecidos não sejam cumpridos ou solidamente justificados; VI – Não possuir vínculo familiar até o terceiro grau com o coordenador; VII – Não estar vinculado a outras atividades que sobrepõe a carga horária do projeto; VIII - Fazer referência ao apoio recebido pela bolsa, quando da publicação dos resultados; IX - Todo conteúdo proveniente de resultados dos projetos de bolsa selecionados neste Edital publicado ou postado em vídeos, fotos e/ou atividades, nos sites e nos perfis do Instagram, Facebook, Rede X, Youtube entre outras redes sociais, deverão registrar como marcador as hashtags #UEMS e #PROEC. X - O(A) discente contemplado(a) com a bolsa, AUTORIZA o uso de seus dados e imagem em todo e qualquer material entre imagens de vídeo, fotos e documentos, para ser utilizada nos materiais informativos e midiáticos produzidos pela UEMS. A presente autorização é concedida a título gratuito, abrangendo o uso da imagem acima mencionada em todo território nacional, das seguintes formas: (I) home page; (II) mídias (jornal, facebook, instagram e outras mídias sociais). Fica ainda autorizada, de livre e espontânea vontade, para os mesmos fins, a cessão de direitos da veiculação das imagens não recebendo para tanto qualquer tipo de remuneração.
+
+Assinatura Nome completo do bolsista
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -3341,253 +2574,98 @@ REMUNERAÇÃO R$ 1.100,00(mil e cem reais)
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 81
 
-1 de setembro de 2026
+ANEXO I – CRONOGRAMA EDITAL Nº 064/2026 PROE/DED/UEMS, DE 31 DE AGOSTO DE 2026
 
-Página 81
+O Cronograma deste edital e seus atos relacionados constarão nos endereços eletrônicos: http://ead4.uems.br e https://www.uems.br/Editais.
 
-ANEXO I – CRONOGRAMA EDITAL Nº 064/2026 PROE/DED/UEMS, DE 31 DE AGOSTO DE 2026 O Cronograma deste edital e seus atos relacionados constarão nos endereços eletrônicos: http://ead4.uems.br e https://www.uems.br/Editais. Etapas
+| Etapas | Data/Período | Horário |
+| --- | --- | --- |
+| Período de Inscrições (Conforme Item 2 deste Edital) | 01/09/2026 a 15/09/2026 | A partir das 8h de 01/09/2026 até 23h59 de 15/09/2026 |
+| Divulgação das Inscrições Deferidas e Indeferidas | 16/09/2026 | a partir das 16h |
+| Período de Recurso das inscrições INDEFERIDAS | 17/09/2026 | A partir das 8h às 23h59 de 17/09/2026 |
+| Resultado da análise dos recursos e Homologação das inscrições | 18/09/2026 | a partir das 16h |
+| Divulgação do Resultado Preliminar da Análise Curricular e de Títulos | 18/09/2026 | a partir das 16h |
+| Período de recurso à divulgação do Resultado Preliminar da Análise Curricular e de Títulos | 19/09/2026 a 20/09/2026 | A partir das 8h de 19/09/2026 até 23h59 de 20/09/2026 |
+| Publicação do Edital de Convocação para Banca de Verificação Fenotípica | 18/09/2026 | a partir das 16h |
+| Realização das Bancas de Verificação Fenotípica | 21/09/2026 | Período matutino. Conforme Edital. |
+| Divulgação do resultado preliminar das Bancas de Verificação Fenotípica | 21/09/2026 | a partir das 16h |
+| Banca Recursal de Verificação Fenotípica | 23/09/2026 | Período matutino. Conforme Edital. |
+| Homologação das Bancas de Verificação Fenotípica | 23/09/2026 | a partir das 16h |
+| Resultado da análise dos recursos e Homologação da Análise Curricular e de Títulos | 21/09/2026 | a partir das 16h |
+| Divulgação da Lista Preliminar do Resultado Final | 21/09/2026 | a partir das 16h |
+| Período de recurso à divulgação da Lista Preliminar do Resultado Final | 22/09/2026 a 23/09/2026 | A partir das 8h de 22/09/2026 até 23h59 de 23/09/2026 |
+| Resultado da análise dos recursos e Homologação do Resultado Final | 24/09/2026 | a partir das 16h |
+| Publicação do Edital de Convocação | 24/09/2026 | a partir das 16h |
 
-Data/Período
+ANEXO II - VAGAS E REQUISITOS EDITAL Nº 064/2026 PROE/DED/UEMS, DE 31 DE AGOSTO DE 2026
 
-Horário
+1. Os requisitos para habilitação dos candidatos às vagas estão discriminados no quadro abaixo, sendo cumulativos.
 
-Período de Inscrições (Conforme Item 2 deste Edital)
+2. As vagas imediatas são distribuídas entre Ampla Concorrência e Cotas (Reserva de Vagas), nos termos do item 3, conforme quadro detalhado.
 
-01/09/2026 a 15/09/2026
-
-A partir das 8h de 01/09/2026 até 23h59 de 15/09/2026
-
-Divulgação das Inscrições Deferidas e Indeferidas
-
-16/09/2026
-
-a partir das 16h
-
-Período de Recurso das inscrições INDEFERIDAS
-
-17/09/2026
-
-A partir das 8h às 23h59 de 17/09/2026
-
-Resultado da análise dos recursos e Homologação das inscrições
-
-18/09/2026
-
-a partir das 16h
-
-Divulgação do Resultado Preliminar da Análise Curricular e de Títulos
-
-18/09/2026
-
-a partir das 16h
-
-Período de recurso à divulgação do Resultado Preliminar da Análise Curricular e de Títulos
-
-19/09/2026 a 20/09/2026
-
-A partir das 8h de 19/09/2026 até 23h59 de 20/09/2026
-
-Publicação do Edital de Convocação para Banca de Verificação Fenotípica
-
-18/09/2026
-
-a partir das 16h
-
-Realização das Bancas de Verificação Fenotípica
-
-21/09/2026
-
-Período matutino. Conforme Edital.
-
-Divulgação do resultado preliminar das Bancas de Verificação Fenotípica
-
-21/09/2026
-
-a partir das 16h
-
-Banca Recursal de Verificação Fenotípica
-
-23/09/2026
-
-Período matutino. Conforme Edital.
-
-Homologação das Bancas de Verificação Fenotípica
-
-23/09/2026
-
-a partir das 16h
-
-Resultado da análise dos recursos e Homologação da Análise Curricular e de Títulos
-
-21/09/2026
-
-a partir das 16h
-
-Divulgação da Lista Preliminar do Resultado Final
-
-21/09/2026
-
-a partir das 16h
-
-Período de recurso à divulgação da Lista Preliminar do Resultado Final
-
-22/09/2026 a 23/09/2026
-
-A partir das 8h de 22/09/2026 até 23h59 de 23/09/2026
-
-Resultado da análise dos recursos e Homologação do Resultado Final
-
-24/09/2026
-
-a partir das 16h
-
-Publicação do Edital de Convocação
-
-24/09/2026
-
-a partir das 16h
-
-ANEXO II - VAGAS E REQUISITOS EDITAL Nº 064/2026 PROE/DED/UEMS, DE 31 DE AGOSTO DE 2026 1. Os requisitos para habilitação dos candidatos às vagas estão discriminados no quadro abaixo, sendo cumulativos. 2. As vagas imediatas são distribuídas entre Ampla Concorrência e Cotas (Reserva de Vagas), nos termos do item 3, conforme quadro detalhado. 3. O Cadastro de Reserva não constitui garantia de provimento, nem se confunde com as vagas reservadas (cotas). Destina-se à formação de lista de excedentes para eventual chamamento futuro, observada a ordem de classificação.
+3. O Cadastro de Reserva não constitui garantia de provimento, nem se confunde com as vagas reservadas (cotas). Destina-se à formação de lista de excedentes para eventual chamamento futuro, observada a ordem de classificação.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 82
 
-1 de setembro de 2026
+Quadro 1 - Requisitos e vagas imediatas por área
 
-Página 82
+| ÁREA | REQUISITOS PARA ATUAÇÃO | VAGAS IMEDIATAS | CADASTRO RESERVA |
+| --- | --- | --- | --- |
+| Ciências Sociais | - Graduação em Ciências Sociais; E - Pós-graduação Lato Sensu (Especialização) na área do curso; OU - Mestrado ou Doutorado na área do curso ou em área correlata; E - Experiência mínima de 1 (um) ano no magistério da Educação Básica ou Ensino Superior. | 2 | 20 |
+| Pedagogia | - Graduação em Pedagogia; E - Pós-graduação Lato Sensu (Especialização) na área do curso; OU - Mestrado ou Doutorado na área do curso ou em área correlata; E - Experiência mínima de 1 (um) ano no magistério da Educação Básica ou Ensino Superior. | - | 20 |
 
-Quadro 1 - Requisitos e vagas imediatas por área ÁREA
+Quadro 2 - Distribuição das vagas imediatas e cadastro de reserva
 
-Ciências Sociais
+| ÁREA | Ampla Concorrência | Reserva de Vagas (conforme item 3) | Cadastro de Reserva | Total de Vagas (incluindo o cadastro reserva) |
+| --- | --- | --- | --- | --- |
+| Ciências Sociais | 2 | 6 | 14 | 22 |
+| Pedagogia | - | 6 | 14 | 20 |
 
-Pedagogia
+ANEXO III - FICHA DE ANÁLISE CURRICULAR E DE TÍTULOS EDITAL Nº 064/2026 PROE/DED/UEMS, DE 31 DE AGOSTO DE 2026
 
-REQUISITOS PARA ATUAÇÃO
+Orientações:
 
-VAGAS IMEDIATAS
+1. O(a) candidato(a) deverá preencher a Ficha de Avaliação Curricular indicando, nas colunas específicas, a pontuação declarada para cada item e a respectiva página do documento comprobatório no arquivo PDF. Após o preenchimento, deverá imprimir, assinar e digitalizar o documento. 2. Os documentos comprobatórios deverão ser organizados na sequência dos itens da tabela, com os dados essenciais devidamente destacados (ex.: nome do candidato, período de experiência, data de publicação), sob pena de não contabilização da pontuação correspondente. 3. Para efeito de pontuação das experiências e publicações, serão considerados exclusivamente os 05 (cinco) últimos anos, contados da data de publicação do Edital de Abertura das Inscrições. 4. O resultado preliminar e o resultado final da Análise Curricular e de Títulos serão publicados nas datas estabelecidas no ANEXO I - CRONOGRAMA. 5. Para a correlação entre as áreas de conhecimento, será adotada como referência a Tabela de Áreas de Conhecimento da CAPES. 6. A pontuação referente à Formação Acadêmica não é cumulativa, sendo considerada uma única vez a pontuação correspondente à maior titulação do(a) candidato(a). 7. O diploma de graduação, utilizado como requisito de habilitação na área para fins de inscrição, não será pontuado na Análise Curricular e de Títulos. 8. Diplomas e certificados expedidos no exterior somente serão aceitos se revalidados por instituição de ensino superior no Brasil, nos termos do Art. 48 da Lei nº 9.394/1996 e da Resolução CNE/CES nº 01/2001. 9. Não será caracterizada como experiência docente a ministração de disciplinas ou cursos com duração inferior a um semestre letivo (ex.: cursos de 1 semana, 15 dias ou 30 dias). 10. Os pontos que excederem o valor máximo estabelecido para cada item serão desconsiderados. 11. Não será admitida a contagem concomitante de experiência em docência em níveis distintos. 12. Não será admitida a utilização do mesmo documento comprobatório para pontuação em critérios diferentes. 13. Não serão pontuados títulos que não atendam rigorosamente ao disposto neste Edital. 14. Para comprovação de publicações, o(a) candidato(a) deverá anexar cópia digitalizada dos seguintes documentos:
 
-CADASTRO RESERVA
-
-20
-
-20
-
-- Graduação em Ciências Sociais; E - Pós-graduação Lato Sensu (Especialização) na área do curso; OU - Mestrado ou Doutorado na área do curso ou em área correlata; E - Experiência mínima de 1 (um) ano no magistério da Educação Básica ou Ensino Superior. - Graduação em Pedagogia; E - Pós-graduação Lato Sensu (Especialização) na área do curso; OU - Mestrado ou Doutorado na área do curso ou em área correlata; E - Experiência mínima de 1 (um) ano no magistério da Educação Básica ou Ensino Superior.
-
-Quadro 2 - Distribuição das vagas imediatas e cadastro de reserva Total de Vagas
-
-ÁREA
-
-Ampla Concorrência
-
-Reserva de Vagas (conforme item 3)
-
-Cadastro de Reserva
-
-(incluindo o cadastro reserva)
-
-Ciências Sociais
-
-14
-
-22
-
-Pedagogia
-
-14
-
-20
-
-ANEXO III - FICHA DE ANÁLISE CURRICULAR E DE TÍTULOS EDITAL Nº 064/2026 PROE/DED/UEMS, DE 31 DE AGOSTO DE 2026 Orientações: 1. O(a) candidato(a) deverá preencher a Ficha de Avaliação Curricular indicando, nas colunas específicas, a pontuação declarada para cada item e a respectiva página do documento comprobatório no arquivo PDF. Após o preenchimento, deverá imprimir, assinar e digitalizar o documento. 2. Os documentos comprobatórios deverão ser organizados na sequência dos itens da tabela, com os dados essenciais devidamente destacados (ex.: nome do candidato, período de experiência, data de publicação), sob pena de não contabilização da pontuação correspondente. 3. Para efeito de pontuação das experiências e publicações, serão considerados exclusivamente os 05 (cinco) últimos anos, contados da data de publicação do Edital de Abertura das Inscrições. 4. O resultado preliminar e o resultado final da Análise Curricular e de Títulos serão publicados nas datas estabelecidas no ANEXO I - CRONOGRAMA. 5. Para a correlação entre as áreas de conhecimento, será adotada como referência a Tabela de Áreas de Conhecimento da CAPES. 6. A pontuação referente à Formação Acadêmica não é cumulativa, sendo considerada uma única vez a pontuação correspondente à maior titulação do(a) candidato(a). 7. O diploma de graduação, utilizado como requisito de habilitação na área para fins de inscrição, não será pontuado na Análise Curricular e de Títulos. 8. Diplomas e certificados expedidos no exterior somente serão aceitos se revalidados por instituição de ensino superior no Brasil, nos termos do Art. 48 da Lei nº 9.394/1996 e da Resolução CNE/CES nº 01/2001. 9. Não será caracterizada como experiência docente a ministração de disciplinas ou cursos com duração inferior a um semestre letivo (ex.: cursos de 1 semana, 15 dias ou 30 dias). 10. Os pontos que excederem o valor máximo estabelecido para cada item serão desconsiderados. 11. Não será admitida a contagem concomitante de experiência em docência em níveis distintos. 12. Não será admitida a utilização do mesmo documento comprobatório para pontuação em critérios diferentes. 13. Não serão pontuados títulos que não atendam rigorosamente ao disposto neste Edital. 14. Para comprovação de publicações, o(a) candidato(a) deverá anexar cópia digitalizada dos seguintes documentos: 14.1 Livro de autoria: capa e ficha catalográfica; 14.2 Capítulo de livro ou organização de livro: capa, ficha catalográfica, índice/sumário e primeira página do capítulo de autoria; 14.3 Artigo em periódico: primeira página do artigo de autoria; 14.4 Artigo completo em evento científico: capa dos Anais, índice/sumário e primeira página do artigo de autoria.
+14.1 Livro de autoria: capa e ficha catalográfica; 14.2 Capítulo de livro ou organização de livro: capa, ficha catalográfica, índice/sumário e primeira página do capítulo de autoria; 14.3 Artigo em periódico: primeira página do artigo de autoria; 14.4 Artigo completo em evento científico: capa dos Anais, índice/sumário e primeira página do artigo de autoria.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-1 de setembro de 2026
-
-Diário Oficial Eletrônico n. 12.267
-
-Página 83
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 83
 
 Esta ficha é utilizada apenas para referência, não precisa ser assinada. A Ficha não deve ser enviada, junto com as cópias dos comprovantes.
 
-Áreas
+| Áreas | Item | Descrição | Pont. por item | Pont. Máx. |
+| --- | --- | --- | --- | --- |
+| Formação Acadêmica | 1 | Doutorado na área do Curso | 200 | 200 |
+|  | 2 | Doutorado em área afim do Curso | 180 |  |
+|  | 3 | Doutorado (em andamento) na área do Curso ou afim | 150 |  |
+|  | 4 | Mestrado na área do Curso | 120 |  |
+|  | 5 | Mestrado em área afim do Curso | 100 |  |
+|  | 6 | Mestrado (em andamento) na área do Curso ou afim | 80 |  |
+|  | 7 | Especialização Lato-sensu na área do Curso | 50 |  |
+| Experiência em Docência Presencial | 8 | Magistério na Educação Superior na área do curso | 5/mês | 300 |
+|  | 9 | Magistério na Educação Superior em área afim do curso | 3/mês |  |
+|  | 10 | Magistério na Educação Básica | 1/mês |  |
 
-Formação Acadêmica
+ANEXO IV - FICHA DE SOLICITAÇÃO DE RECURSO EDITAL Nº 064/2026 PROE/DED/UEMS, DE 31 DE AGOSTO DE 2026
 
-Experiência em Docência Presencial
-
-Item
-
-Descrição
-
-Pont. por item
-
-Doutorado na área do Curso
-
-200
-
-Doutorado em área afim do Curso
-
-180
-
-Doutorado (em andamento) na área do Curso ou afim
-
-150
-
-Mestrado na área do Curso
-
-120
-
-Mestrado em área afim do Curso
-
-100
-
-Mestrado (em andamento) na área do Curso ou afim
-
-80
-
-Especialização Lato-sensu na área do Curso
-
-50
-
-Magistério na Educação Superior na área do curso
-
-5/mês
-
-Magistério na Educação Superior em área afim do curso
-
-3/mês
-
-10
-
-Magistério na Educação Básica
-
-1/mês
-
-Pont. Máx.
-
-200
-
-300
-
-ANEXO IV - FICHA DE SOLICITAÇÃO DE RECURSO EDITAL Nº 064/2026 PROE/DED/UEMS, DE 31 DE AGOSTO DE 2026 FORMULÁRIO DE RECURSO (Preencher, Assinar e Digitalizar) Nome Completo (sem abreviações): Nº Documento de Identificação: Órgão Expedidor: CPF: Telefone Principal:
-
-E-mail Principal:
-
-Telefone de Contato:
-
-Tipo de Inscrição: ( ) Servidor ou Colaborador UEMS ( ) Público Externo
-
-E-mail Secundário:
-
-À Comissão Permanente de Seleção de Bolsistas UEMS/UAB, O(A) candidato(a) acima identificado(a), concorrendo a uma vaga no Processo Seletivo para a função abaixo indicada: Função: ( ) Mediação Pedagógica - Curso: Vem, por meio desta, requerer a V.Sª. a revisão do(a): ( ) Divulgação das Inscrições Deferidas e Indeferidas ( ) Resultado Preliminar da Análise Curricular e de Títulos ( ) Lista Preliminar do Resultado Final Justificativa fundamentada:
-
-Solicitação (o que você pretende que seja considerado):
-
-Lista de documentos anexos:
+| FORMULÁRIO DE RECURSO (Preencher, Assinar e Digitalizar) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Nome Completo (sem abreviações): |  |  |  |  |  |
+| Nº Documento de Identificação: |  | Órgão Expedidor: |  |  | CPF: |
+| Telefone Principal: | Telefone de Contato: |  |  | Tipo de Inscrição: ( ) Servidor ou Colaborador UEMS ( ) Público Externo |  |
+| E-mail Principal: |  |  | E-mail Secundário: |  |  |
+| À Comissão Permanente de Seleção de Bolsistas UEMS/UAB, O(A) candidato(a) acima identificado(a), concorrendo a uma vaga no Processo Seletivo para a função abaixo indicada: |  |  |  |  |  |
+| Função: ( ) Mediação Pedagógica - Curso: |  |  |  |  |  |
+| Vem, por meio desta, requerer a V.Sª. a revisão do(a): ( ) Divulgação das Inscrições Deferidas e Indeferidas ( ) Resultado Preliminar da Análise Curricular e de Títulos ( ) Lista Preliminar do Resultado Final |  |  |  |  |  |
+| Justificativa fundamentada: |  |  |  |  |  |
+| Solicitação (o que você pretende que seja considerado): |  |  |  |  |  |
+| Lista de documentos anexos: |  |  |  |  |  |
 
 _______________________________, ____/____/2026.
 
@@ -3595,935 +2673,216 @@ Assinatura do(a) Candidato(a)
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 84
 
-1 de setembro de 2026
+ATOS DE LICITAÇÃO
 
-Página 84
+Secretaria de Estado de Administração
 
-ATOS DE LICITAÇÃO Secretaria de Estado de Administração EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº277/SAD/2026 PROCESSO Nº 77/000.007/2026 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 016/2026-1 OBJETO: REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE GÊNEROS ALIMENTÍCIOS II FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026. VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”. PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E COMERCIAL DE ALIMENTOS BETANIA LTDA. TIPO
+EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº277/SAD/2026 PROCESSO Nº 77/000.007/2026 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 016/2026-1 OBJETO: REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE GÊNEROS ALIMENTÍCIOS II
 
-Item
+FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026. VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”.
 
-Item
+PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E COMERCIAL DE ALIMENTOS BETANIA LTDA.
 
-Item
-
-Item
-
-Item
-
-SEQ.
-
-10
-
-22
-
-22.1
-
-CÓDIGO
-
-DESCRIÇÃO
-
-0009630
-
-Bebida - Tipo: UHT ,enriquecido com vitaminas; Sabor: chocolate; Requisito: láctea, embalagem tetra pak com no minimo 200ml .
-
-1 Un.
-
-0010614
-
-Ervilha - Tipo: em conserva; Requisito: 1° qualidade .
-
-Emb 170 g
-
-0001635
-
-0002811
-
-0002811
-
-Margarina vegetal - Tipo: com sal; Requisito da embalagem: 500 g. Suco - Tipo: fruta; Requisito: a base de soja, isento de colesterol e lactose; Quantidade mínima: 200 ml; Dados Complementares: pronto para o consumo. Suco - Tipo: fruta; Requisito: a base de soja, isento de colesterol e lactose; Quantidade mínima: 200 ml; Dados Complementares: pronto para o consumo.
-
-UNID.
-
-1 Un.
-
-1 Un.
-
-1 Un.
-
-MARCA
-
-FORNECEDOR
-
-CNPJ/CPF
-
-QUANT.
-
-VALOR UNIT
-
-VALOR TOTAL
-
-italac
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-1200
-
-R$ 2,00
-
-R$ 2.400,00
-
-23.890.972/000102
-
-420
-
-R$ 3,95
-
-R$ 1.659,00
-
-23.890.972/000102
-
-460
-
-R$ 7,90
-
-R$ 3.634,00
-
-ades
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-33981
-
-R$ 3,50
-
-R$ 118.933,50
-
-ades
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-11327
-
-R$ 3,50
-
-R$ 39.644,50
-
-COMERCIAL DE ALIMENbonare TOS BETANIA LTDA - EPP. COMERCIAL DE ALIMENcremosy TOS BETANIA LTDA - EPP.
+| TIPO | SEQ. | CÓDIGO | DESCRIÇÃO | UNID. | MARCA | FORNECE- DOR | CNPJ/CPF | QUANT. | VALOR UNIT | VALOR TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Item | 2 | 0009630 | Bebida - Tipo: UHT ,enriquecido com vitaminas; Sabor: choco- late; Requisito: láctea, embal- agem tetra pak com no minimo 200ml . | 1 Un. | italac | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 1200 | R$ 2,00 | R$ 2.400,00 |
+| Item | 5 | 0010614 | Ervilha - Tipo: em conserva; Requisito: 1° qualidade . | Emb 170 g | bonare | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 420 | R$ 3,95 | R$ 1.659,00 |
+| Item | 10 | 0001635 | Margarina veg- etal - Tipo: com sal; Requisito da embalagem: 500 g. | 1 Un. | cremosy | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 460 | R$ 7,90 | R$ 3.634,00 |
+| Item | 22 | 0002811 | Suco - Tipo: fruta; Requisito: a base de soja, isento de coles- terol e lactose; Quantidade mínima: 200 ml; Dados Com- plementares: pronto para o consumo. | 1 Un. | ades | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 33981 | R$ 3,50 | R$ 118.933,50 |
+| Item | 22.1 | 0002811 | Suco - Tipo: fruta; Requisito: a base de soja, isento de coles- terol e lactose; Quantidade mínima: 200 ml; Dados Com- plementares: pronto para o consumo. | 1 Un. | ades | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 11327 | R$ 3,50 | R$ 39.644,50 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 85
 
-Item
-
-Item
-
-Item
-
-Item
-
-23
-
-25
-
-26
-
-27
-
-0002202
-
-0002225
-
-0002237
-
-0002245
-
-Suco - Tipo: fruta; Sabor: abacaxi; Porcentagem: 100 % natural; Rendimento: diluição 1 parte de suco por 3 partes de água.; Quantidade mínima: 500 ml; Dados Complementares: não fermentado, enriquecido... Suco - Tipo: fruta; Sabor: caju; Porcentagem: 100 % natural; Rendimento: diluição 1 parte de suco por 9 partes de água; Quantidade mínima: 500 ml; Dados Complementares: não fermentado, enriquecido com... Suco - Tipo: fruta; Sabor: goiaba; Porcentagem: 100 % natural; Rendimento: diluição 1 parte de suco por 3 partes de água.; Quantidade mínima: 500 ml; Dados Complementares: não fermentado, enriquecido ... Suco - Tipo: fruta; Sabor: manga; Porcentagem: 100 % natural; Rendimento: diluição 1 parte de suco por 2 partes de água.; Quantidade mínima: 500 ml; Dados Complementares: não fermentado, enriquecido c...
-
-1 Un.
-
-1 Un.
-
-1 Un.
-
-1 Un.
-
-1 de setembro de 2026
-
-Página 85
-
-dafruta
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-740
-
-R$ 6,50
-
-R$ 4.810,00
-
-dafruta
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-1232
-
-R$ 6,00
-
-R$ 7.392,00
-
-dafruta
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-716
-
-R$ 6,50
-
-R$ 4.654,00
-
-dafruta
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-668
-
-R$ 6,50
-
-R$ 4.342,00
+| Item | 23 | 0002202 | Suco - Tipo: fruta; Sabor: abacaxi; Por- centagem: 100 % natural; Rendimento: diluição 1 parte de suco por 3 partes de água.; Quantidade mínima: 500 ml; Dados Comple- mentares: não fermentado, enriquecido... | 1 Un. | dafruta | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 740 | R$ 6,50 | R$ 4.810,00 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Item | 25 | 0002225 | Suco - Tipo: fru- ta; Sabor: caju; Porcentagem: 100 % natural; Rendimento: diluição 1 parte de suco por 9 partes de água; Quantidade mínima: 500 ml; Dados Comple- mentares: não fermentado, en- riquecido com... | 1 Un. | dafruta | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 1232 | R$ 6,00 | R$ 7.392,00 |
+| Item | 26 | 0002237 | Suco - Tipo: fruta; Sabor: goiaba; Porcent- agem: 100 % natural; Rendi- mento: diluição 1 parte de suco por 3 partes de água.; Quanti- dade mínima: 500 ml; Dados Complementar- es: não fermen- tado, enriquec- ido ... | 1 Un. | dafruta | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 716 | R$ 6,50 | R$ 4.654,00 |
+| Item | 27 | 0002245 | Suco - Tipo: fruta; Sabor: manga; Porcent- agem: 100 % natural; Rendi- mento: diluição 1 parte de suco por 2 partes de água.; Quanti- dade mínima: 500 ml; Dados Complementar- es: não fermen- tado, enriqueci- do c... | 1 Un. | dafruta | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 668 | R$ 6,50 | R$ 4.342,00 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 86
 
-Item
+| Item | 29 | 0002318 | Suco - Tipo: fru- ta; Sabor: uva; Porcentagem: 100 % natural; Rendimento: diluição 1 parte de suco por 2 partes de água.; Quantidade mínima: 500 ml; Dados Comple- mentares: não fermentado, en- riquecido com... | 1 Un. | dafruta | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 1004 | R$ 6,50 | R$ 6.526,00 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Item | 30 | 0029035 | Suco - Tipo: fruta; Sabor: variado; Requi- sito: Néctar com 30% a 50% de suco de fruta; Quantidade mínima: 200 ml; Dados comple- mentares: não fermentado, pronto para consumo; Dados complementares 1: Com ... | 1 Un. | maratá | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 34089 | R$ 2,20 | R$ 74.995,80 |
+| Item | 30.1 | 0029035 | Suco - Tipo: fruta; Sabor: variado; Requi- sito: Néctar com 30% a 50% de suco de fruta; Quantidade mínima: 200 ml; Dados comple- mentares: não fermentado, pronto para consumo; Dados complementares 1: Com ... | 1 Un. | maratá | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 11363 | R$ 2,20 | R$ 24.998,60 |
+| Item | 31 | 0010199 | Vinagre - Tipo: tinto ou branco; Embalagem: pet. | Emb 750 Ml. | chemim | COMERCIAL DE ALIMEN- TOS BETA- NIA LTDA - EPP. | 23.890.972/0001- 02 | 340 | R$ 3,90 | R$ 1.326,00 |
+|  |  |  |  |  |  |  |  |  | Valor Total | R$ 295.315,40 |
 
-Item
+Campo Grande, (data assinatura digital)
 
-Item
+RODOLPHO SOUSA MORAES OLIVEIRA Secretário-Executivo de Licitações
 
-Item
+EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº278/SAD/2026 PROCESSO Nº 77/000.007/2026 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 016/2026-1 OBJETO: REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE GÊNEROS ALIMENTÍCIOS II
 
-29
-
-30
-
-30.1
-
-31
-
-0002318
-
-0029035
-
-0029035
-
-0010199
-
-Suco - Tipo: fruta; Sabor: uva; Porcentagem: 100 % natural; Rendimento: diluição 1 parte de suco por 2 partes de água.; Quantidade mínima: 500 ml; Dados Complementares: não fermentado, enriquecido com... Suco - Tipo: fruta; Sabor: variado; Requisito: Néctar com 30% a 50% de suco de fruta; Quantidade mínima: 200 ml; Dados complementares: não fermentado, pronto para consumo; Dados complementares 1: Com ... Suco - Tipo: fruta; Sabor: variado; Requisito: Néctar com 30% a 50% de suco de fruta; Quantidade mínima: 200 ml; Dados complementares: não fermentado, pronto para consumo; Dados complementares 1: Com ...
-
-1 de setembro de 2026
-
-Página 86
-
-dafruta
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-1004
-
-R$ 6,50
-
-R$ 6.526,00
-
-maratá
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-34089
-
-R$ 2,20
-
-R$ 74.995,80
-
-maratá
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-11363
-
-R$ 2,20
-
-R$ 24.998,60
-
-Vinagre - Tipo: Emb 750 tinto ou branco; chemim Ml. Embalagem: pet.
-
-COMERCIAL DE ALIMENTOS BETANIA LTDA - EPP.
-
-23.890.972/000102
-
-340
-
-R$ 3,90
-
-R$ 1.326,00
-
-Valor Total
-
-R$ 295.315,40
-
-1 Un.
-
-1 Un.
-
-1 Un.
-
-Campo Grande, (data assinatura digital) RODOLPHO SOUSA MORAES OLIVEIRA Secretário-Executivo de Licitações EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº278/SAD/2026 PROCESSO Nº 77/000.007/2026 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 016/2026-1 OBJETO: REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE GÊNEROS ALIMENTÍCIOS II FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026 VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”.
+FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026 VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 87
-
-PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E DJE COMERCIAL DE ALIMENTOS E SERVIÇOS LTDA TIPO
-
-Item
-
-Item
-
-Item
-
-Item
-
-Item
-
-SEQ.
-
-CÓDIGO
-
-0009749
-
-0010543
-
-0029027
-
-0002264
-
-0002280
-
-DESCRIÇÃO
-
-UNID.
-
-Coco - Tipo: ralado; RequisiEmb 100 to: úmido e sem Grs. açúcar . Extrato - Tipo: de tomate; Requisito: polpa pura, 1° qualidade. Leite - Origem: vaca; Apresentação: integral longa vida (UHT), líquido homogêneo, branco leitoso; Requisito: isento de lactose (abaixo de 100 mg a cada 100 ml). Leite - Origem: vaca; Apresentação: integral longa vida (UHT), líquido homogêneo, branco leitoso. Leite - Origem: vaca; Apresentação: desnatado longa vida (UHT), líquido homogêneo, branco leitoso.
-
-Emb 340 g
-
-1L
-
-1L
-
-1L
-
-Item
-
-11
-
-0005535
-
-Milho - Tipo: verde; ApresenEmb 200 tação: em conGrs. serva .
-
-Item
-
-13
-
-0004852
-
-Óleo - Tipo: Emb 900 soja; Requisito: Mls. refinado.
-
-0006615
-
-Pó - Uso: para refresco; Requisito: aromatizado artificialmente, isento de glúten, adoçado, sabores variados, rendimento mínimo de 50 porções.
-
-Emb 1 Kg
-
-Lt. 125 Grs.
-
-Lt. 125 Grs.
-
-Item
-
-19
-
-Item
-
-20
-
-0006605
-
-Sardinha - Tipo: molho de tomate; Requisito: 1º qualidade.
-
-Item
-
-21
-
-0006604
-
-Sardinha - Tipo: de óleo; Requisito: 1º qualidade.
-
-MARCA
-
-QUANT.
-
-VALOR UNIT
-
-VALOR TOTAL
-
-160
-
-R$ 7,65
-
-R$ 1.224,00
-
-1080
-
-R$ 4,10
-
-R$ 4.428,00
-
-ITALAC
-
-DJE COMERCIAL 16.539.531/0001DE ALIMENTOS 97 E SERVICOS LTDA.
-
-392
-
-R$ 7,84
-
-R$ 3.073,28
-
-ITALAC
-
-DJE COMERCIAL 16.539.531/0001DE ALIMENTOS 97 E SERVICOS LTDA.
-
-6080
-
-R$ 6,34
-
-R$ 38.547,20
-
-ITALAC
-
-DJE COMERCIAL 16.539.531/0001DE ALIMENTOS 97 E SERVICOS LTDA.
-
-920
-
-R$ 6,84
-
-R$ 6.292,80
-
-520
-
-R$ 5,20
-
-R$ 2.704,00
-
-2360
-
-R$ 7,34
-
-R$ 17.322,40
-
-50
-
-R$ 15,90
-
-R$ 795,00
-
-788
-
-R$ 7,98
-
-R$ 6.288,24
-
-500
-
-R$ 7,48
-
-R$ 3.740,00
-
-MENINA
-
-FUGINI
-
-BONARE
-
-COAMO
-
-FORNECEDOR CNPJ/CPF DJE COMERCIAL 16.539.531/0001DE ALIMENTOS 97 E SERVICOS LTDA. DJE COMERCIAL 16.539.531/0001DE ALIMENTOS 97 E SERVICOS LTDA.
-
-DJE COMERCIAL 16.539.531/0001DE ALIMENTOS 97 E SERVICOS LTDA. DJE COMERCIAL 16.539.531/0001DE ALIMENTOS 97 E SERVICOS LTDA.
-
-DJE COMERCIAL 16.539.531/0001QUALIMAX DE ALIMENTOS 97 E SERVICOS LTDA.
-
-DJE COMERCIAL 16.539.531/0001PALMEIRA DE ALIMENTOS 97 E SERVICOS LTDA. DJE COMERCIAL 16.539.531/0001PALMEIRA DE ALIMENTOS 97 E SERVICOS LTDA.
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 87
+
+PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E DJE COMERCIAL DE ALIMENTOS E SERVIÇOS LTDA
+
+| TIPO | SEQ. | CÓDIGO | DESCRIÇÃO | UNID. | MARCA | FORNECEDOR | CNPJ/CPF | QUANT. | VALOR UNIT | VALOR TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Item | 3 | 0009749 | Coco - Tipo: ralado; Requisi- to: úmido e sem açúcar . | Emb 100 Grs. | MENINA | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 160 | R$ 7,65 | R$ 1.224,00 |
+| Item | 6 | 0010543 | Extrato - Tipo: de tomate; Requisito: polpa pura, 1° quali- dade. | Emb 340 g | FUGINI | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 1080 | R$ 4,10 | R$ 4.428,00 |
+| Item | 7 | 0029027 | Leite - Origem: vaca; Apresen- tação: integral longa vida (UHT), líquido homogêneo, branco leitoso; Requisito: is- ento de lactose (abaixo de 100 mg a cada 100 ml). | 1 L | ITALAC | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 392 | R$ 7,84 | R$ 3.073,28 |
+| Item | 8 | 0002264 | Leite - Origem: vaca; Apresen- tação: integral longa vida (UHT), líquido homogêneo, branco leitoso. | 1 L | ITALAC | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 6080 | R$ 6,34 | R$ 38.547,20 |
+| Item | 9 | 0002280 | Leite - Origem: vaca; Apresen- tação: desnat- ado longa vida (UHT), líquido homogêneo, branco leitoso. | 1 L | ITALAC | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 920 | R$ 6,84 | R$ 6.292,80 |
+| Item | 11 | 0005535 | Milho - Tipo: verde; Apresen- tação: em con- serva . | Emb 200 Grs. | BONARE | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 520 | R$ 5,20 | R$ 2.704,00 |
+| Item | 13 | 0004852 | Óleo - Tipo: soja; Requisito: refinado. | Emb 900 Mls. | COAMO | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 2360 | R$ 7,34 | R$ 17.322,40 |
+| Item | 19 | 0006615 | Pó - Uso: para refresco; Req- uisito: aroma- tizado artificial- mente, isento de glúten, adoçado, sabores varia- dos, rendimento mínimo de 50 porções. | Emb 1 Kg | QUALIMAX | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 50 | R$ 15,90 | R$ 795,00 |
+| Item | 20 | 0006605 | Sardinha - Tipo: molho de to- mate; Requisito: 1º qualidade. | Lt. 125 Grs. | PALMEIRA | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 788 | R$ 7,98 | R$ 6.288,24 |
+| Item | 21 | 0006604 | Sardinha - Tipo: de óleo; Requisi- to: 1º qualidade. | Lt. 125 Grs. | PALMEIRA | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 500 | R$ 7,48 | R$ 3.740,00 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 88
 
-Item
+| Item | 24 | 0002211 | Suco - Tipo: fruta; Sabor: acerola; Porcent- agem: 100 % natural; Rendi- mento: diluição 1 parte de suco por 3 partes de água.; Quanti- dade mínima: 500 ml; Dados Complementar- es: não fermen- tado, enriquec- ido... | 1 Un. | DA FRUTA | DJE COMERCIAL DE ALIMENTOS E SERVICOS LTDA. | 16.539.531/0001- 97 | 308 | R$ 13,75 | R$ 4.235,00 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  | Valor Total | R$ 88.649,92 |
 
-24
+Campo Grande, (data assinatura digital) RODOLPHO SOUSA MORAES OLIVEIRA Secretário-Executivo de Licitações
 
-0002211
+EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº279/SAD/2026 PROCESSO Nº 77/000.007/2026 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 016/2026-1 OBJETO: REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE GÊNEROS ALIMENTÍCIOS II
 
-Suco - Tipo: fruta; Sabor: acerola; Porcentagem: 100 % natural; Rendimento: diluição 1 parte de suco por 3 partes de água.; Quantidade mínima: 500 ml; Dados Complementares: não fermentado, enriquecido...
+FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026 VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”.
 
-1 Un.
+PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E MOSKO LTDA - EPP
 
-1 de setembro de 2026
+| TIPO | SEQ. | CÓDIGO | DESCRIÇÃO | UNID. | MARCA | FORNECE- DOR | CNPJ/CPF | QUANT. | VALOR UNIT | VALOR TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Item | 1 | 0009129 | Água - Tipo: min- eral; Dados Com- plementares: não incluso vasilhame; Embalagem: plástica; Galão plástico transpar- ente: 20 litros; PH: mínimo de 6,0 e máximo de 8,0. | 1 Un. | Por do Sol | MOSKO LTDA - EPP. | 12.977.901/0001- 17 | 1450 | R$ 19,00 | R$ 27.550,00 |
+|  |  |  |  |  |  |  |  |  | Valor Total | R$ 27.550,00 |
 
-DJE COMERCIAL 16.539.531/0001DA FRUTA DE ALIMENTOS 97 E SERVICOS LTDA.
+Campo Grande, (data assinatura digital).
 
-Página 88
+RODOLPHO SOUSA MORAES OLIVEIRA Secretário-Executivo de Licitações
 
-308
+EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº276/SAD/2026 PROCESSO Nº 77/011.196/2025 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 009/2026-1 OBJETO: REGISTRO DE PRECOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS QUIMIOTERÁPICOS 2025OUT07
 
-R$ 13,75
+FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026
 
-R$ 4.235,00
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Valor Total
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 89
 
-R$ 88.649,92
+VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”.
 
-Campo Grande, (data assinatura digital) RODOLPHO SOUSA MORAES OLIVEIRA Secretário-Executivo de Licitações EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº279/SAD/2026 PROCESSO Nº 77/000.007/2026 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 016/2026-1 OBJETO: REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE GÊNEROS ALIMENTÍCIOS II FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026 VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”. PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E MOSKO LTDA - EPP TIPO
+PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E UNIQUE DISTRIBUIDORA DE MEDICAMENTOS LTDA
 
-Item
+| TIPO | SEQ. | CÓDIGO | DESCRIÇÃO | UNID. | MARCA | FORNECE- DOR | CNPJ/CPF | QUANT. | VALOR UNIT | VALOR TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Item | 8 | 0000809 | Vinorelbina - Dosagem: 10 mg / ml; Apresentação: solução in- jetável; Embala- gem: frasco-am- pola com 5 ml. | 1 Un. | EURO- FARMA | UNIQUE DISTRIBUI- DORA DE MEDICA- MENTOS LTDA | 23.864.942/0001- 13 | 126 | R$ 519,00 | R$ 65.394,00 |
+|  |  |  |  |  |  |  |  |  | Valor Total | R$ 65.394,00 |
 
-SEQ.
+Campo Grande, (data assinatura digital). RODOLPHO SOUSA MORAES OLIVEIRA Secretário-Executivo de Licitações
 
-CÓDIGO
+EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº274/SAD/2026 PROCESSO Nº 77/011.196/2025 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 009/2026-1 OBJETO: REGISTRO DE PRECOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS QUIMIOTERÁPICOS 2025OUT07
 
-DESCRIÇÃO
+FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026 VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”.
 
-UNID.
+PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E BRISTOL MYERS SQUIBB FARMACÊUTICA LTDA
 
-MARCA
-
-CNPJ/CPF
-
-QUANT.
-
-VALOR UNIT
-
-VALOR TOTAL
-
-0009129
-
-Água - Tipo: mineral; Dados Complementares: não incluso vasilhame; Embalagem: plástica; Galão plástico transparente: 20 litros; PH: mínimo de 6,0 e máximo de 8,0.
-
-FORNECEDOR
-
-1 Un.
-
-Por do Sol
-
-MOSKO LTDA EPP.
-
-12.977.901/000117
-
-1450
-
-R$ 19,00
-
-R$ 27.550,00
-
-Valor Total
-
-R$ 27.550,00
-
-Campo Grande, (data assinatura digital). RODOLPHO SOUSA MORAES OLIVEIRA Secretário-Executivo de Licitações EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº276/SAD/2026 PROCESSO Nº 77/011.196/2025 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 009/2026-1 OBJETO: REGISTRO DE PRECOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS QUIMIOTERÁPICOS 2025OUT07 FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
-
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 89
-
-VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”. PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E UNIQUE DISTRIBUIDORA DE MEDICAMENTOS LTDA TIPO
-
-Item
-
-SEQ.
-
-CÓDIGO
-
-DESCRIÇÃO
-
-0000809
-
-Vinorelbina - Dosagem: 10 mg / ml; Apresentação: solução injetável; Embalagem: frasco-ampola com 5 ml.
-
-UNID.
-
-1 Un.
-
-MARCA
-
-FORNECEDOR
-
-EUROFARMA
-
-UNIQUE DISTRIBUIDORA DE 23.864.942/0001MEDICA13 MENTOS LTDA
-
-CNPJ/CPF
-
-QUANT.
-
-VALOR UNIT
-
-VALOR TOTAL
-
-126
-
-R$ 519,00
-
-R$ 65.394,00
-
-Valor Total
-
-R$ 65.394,00
-
-Campo Grande, (data assinatura digital). RODOLPHO SOUSA MORAES OLIVEIRA Secretário-Executivo de Licitações EXTRATO DA ATA DE REGISTRO DE PREÇOS Nº274/SAD/2026 PROCESSO Nº 77/011.196/2025 PROCEDIMENTO LICITATÓRIO: Pregão Eletrônico nº 009/2026-1 OBJETO: REGISTRO DE PRECOS PARA FUTURA E EVENTUAL COMPRA DE MEDICAMENTOS QUIMIOTERÁPICOS 2025OUT07 FUNDAMENTAÇÃO LEGAL: Lei Federal n.º 14.133/2021, bem como, pelos Decretos Estaduais nº 16.118/2023 e nº 16.122/2023 e pelas condições no Edital. DATA ASSINATURA DA ATA: 31 de agosto de 2026 VIGÊNCIA: 01 (um) ano, a contar da data da publicação do extrato da Ata de Registro de Preços. Maiores informações sobre a Ata de Registro de Preços poderão ser obtidas no site www.compras.ms.gov.br, link “Atas de Registros de Preços”. PARTES: SECRETARIA EXECUTIVA DE LICITAÇÕES/SEL/SAD E BRISTOL MYERS SQUIBB FARMACÊUTICA LTDA TIPO
-
-Item
-
-Item
-
-SEQ.
-
-14
-
-CÓDIGO
-
-0033936
-
-0034429
-
-DESCRIÇÃO Medicamentos - Ação Judicial - Princípio Ativo (ou Fármaco): Pomalidomida; Dosagem: 4 mg; Apresentação: cápsula, comprimido ou drágea. MEDICAMENTOS - Ação Judicial - Princípio Ativo (ou Fármaco): Ipilimumabe; Dosagem: 5 mg / ml; Apresentação: solução injetável; Embalagem: frasco-ampola com 10 ml.
-
-UNID.
-
-1 Un.
-
-1 Un.
-
-MARCA
-
-FORNECEDOR
-
-CNPJ/CPF
-
-QUANT.
-
-VALOR UNIT
-
-VALOR TOTAL
-
-Pomalyst
-
-BRISTOL MYERS SQUIBB FARMACÊUTICA LTDA
-
-56.998.982/003122
-
-84
-
-R$ 770,23
-
-R$ 64.699,32
-
-Yervoy
-
-BRISTOL MYERS SQUIBB FARMACÊUTICA LTDA
-
-56.998.982/003122
-
-60
-
-R$ 16.188,17
-
-R$ 971.290,20
-
-Valor Total
-
-R$ 1.035.989,52
+| TIPO | SEQ. | CÓDIGO | DESCRIÇÃO | UNID. | MARCA | FORNECE- DOR | CNPJ/CPF | QUANT. | VALOR UNIT | VALOR TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Item | 7 | 0033936 | Medicamentos - Ação Judicial - Princípio Ativo (ou Fármaco): Pomalidomida; Dosagem: 4 mg; Apresen- tação: cápsula, comprimido ou drágea. | 1 Un. | Pomalyst | BRISTOL MYERS SQUIBB FAR- MACÊU- TICA LTDA | 56.998.982/0031- 22 | 84 | R$ 770,23 | R$ 64.699,32 |
+| Item | 14 | 0034429 | MEDICAMENTOS - Ação Judicial - Princípio Ativo (ou Fármaco): Ipilimumabe; Dosagem: 5 mg / ml; Apresen- tação: solução injetável; Em- balagem: fras- co-ampola com 10 ml. | 1 Un. | Yervoy | BRISTOL MYERS SQUIBB FAR- MACÊU- TICA LTDA | 56.998.982/0031- 22 | 60 | R$ 16.188,17 | R$ 971.290,20 |
+|  |  |  |  |  |  |  |  |  | Valor Total | R$ 1.035.989,52 |
 
 Campo Grande, (data assinatura digital) RODOLPHO SOUSA MORAES OLIVEIRA Secretário-Executivo de Licitações
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 90
 
-1 de setembro de 2026
+RESULTADO DE LICITAÇÃO
 
-Página 90
+A Agente de Contratação da Fase Externa, no exercício da competência conferida pela Resolução “P” SAD nº 365, de 25 de fevereiro de 2026, por intermédio da Coordenadoria da Fase Externa - SUOC/SEL/SAD, torna público o resultado parcial da licitação abaixo:
 
-RESULTADO DE LICITAÇÃO A Agente de Contratação da Fase Externa, no exercício da competência conferida pela Resolução “P” SAD nº 365, de 25 de fevereiro de 2026, por intermédio da Coordenadoria da Fase Externa - SUOC/SEL/SAD, torna público o resultado parcial da licitação abaixo: OBJETO: REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE KIT PARA CIRURGIA BARIÁTRICA PREGÃO ELETRÔNICO: 021/2026 PROCESSO: 27/012.852/2026 VALOR UNITÁRIO ITEM EMPRESA VENCEDORA DO ITEM (R$) QUALITY COMERCIAL DE PRODUTOS MEDICOS 1 3.927,00 HOSPITALARES LTDA Demais informações, acessar o link: https://www.compras.ms.gov.br/ Campo Grande/MS, 31 de agosto de 2026. Rozeli Morais Leite Agente de Contratação da Fase Externa COFEX/SUOC/SEL/SAD
+OBJETO: REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL COMPRA DE KIT PARA CIRURGIA BARIÁTRICA PREGÃO ELETRÔNICO: 021/2026 PROCESSO: 27/012.852/2026
 
-RESULTADO DE CREDENCIAMENTO Edital N º 0002/2026/SES/MS PROCESSO 27/002.340/2026 A Secretaria de Estado de Saúde de MS / SES através da Comissão Especial para Avaliação de Credenciamento, por meio do Diário Oficial Eletrônico instituído como veículo oficial de publicação do Estado e conforme a Lei 3.394/2007 comunica aos interessados o resultado parcial do Edital de Credenciamento N. 0002/2026 – SES/ MS. Do Objeto: Credenciamento de pessoas físicas para atuarem na Escola Técnica do SUS “Professora Ena de Araújo Galvão” Processo: 27/002.340/2026 A relação disposta refere-se aos candidatos avaliados até 31 de agosto de 2026. CANDIDATO HABILITADO DIEGO PATRIK ALVES CARNEIRO DIEGO PATRIK ALVES CARNEIRO DIEGO PATRIK ALVES CARNEIRO DIEGO PATRIK ALVES CARNEIRO DIEGO PATRIK ALVES CARNEIRO DIEGO PATRIK ALVES CARNEIRO SANDRA REGINA IMADA AKIMURA SANDRA REGINA IMADA AKIMURA MICHELE BATISTON BORSOI MICHELE BATISTON BORSOI ANA PAULA BATISTA DOS SANTOS
+| ITEM | EMPRESA VENCEDORA | VALOR UNITÁRIO DO ITEM (R$) |
+| --- | --- | --- |
+| 1 | QUALITY COMERCIAL DE PRODUTOS MEDICOS HOSPITALARES LTDA | 3.927,00 |
 
-CIDADE
+Demais informações, acessar o link: https://www.compras.ms.gov.br/
 
-GRADUAÇÃO
+Campo Grande/MS, 31 de agosto de 2026.
 
-FUNÇÃO
+Rozeli Morais Leite Agente de Contratação da Fase Externa COFEX/SUOC/SEL/SAD
 
-Limeira/Sp
+RESULTADO DE CREDENCIAMENTO
 
-1.3.14. Odontologia
+Edital N º 0002/2026/SES/MS
 
-Limeira/Sp
+PROCESSO 27/002.340/2026
 
-1.3.14. Odontologia
+A Secretaria de Estado de Saúde de MS / SES através da Comissão Especial para Avaliação de Credenciamento, por meio do Diário Oficial Eletrônico instituído como veículo oficial de publicação do Estado e conforme a Lei 3.394/2007 comunica aos interessados o resultado parcial do Edital de Credenciamento N. 0002/2026 – SES/ MS.
 
-C.C-1.3.14 - Consultor Conteudista C.E-1.3.14 - Consultor - Eventos
+Do Objeto: Credenciamento de pessoas físicas para atuarem na Escola Técnica do SUS “Professora Ena de Araújo Galvão” Processo: 27/002.340/2026
 
-Limeira/Sp
+A relação disposta refere-se aos candidatos avaliados até 31 de agosto de 2026.
 
-1.3.14. Odontologia
-
-I.G1-1.3.14 - Instrutor Geral
-
-Limeira/Sp
-
-1.3.14. Odontologia
-
-I.G2-1.3.14 - InstrutorGeral 2
-
-Limeira/Sp
-
-1.3.14. Odontologia
-
-I.G3-1.3.14 - InstrutorGeral 3
-
-Limeira/Sp
-
-1.3.14. Odontologia
-
-T.G1-1.3.14 - Tutor Geral 1
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-C.L-1.3.14 - Coordenador de Curso Local I.G1-1.3.14 - Instrutor Geral
-
-Campo Grande/ Ms Campo Grande/ Ms
-
-1.3.6.Enfermagem
-
-Dourados/MS
-
-1.3.6.Enfermagem 1.3.6.Enfermagem
-
-C.C-1.3.6 - Consultor Conteudista T.1.3.6-APS - Tutor (Formação ou experiência na Atenção Primária em Saúde) I.APS-1.3.6 - Instrutor (Formação ou experiência na Atenção Primária em Saúde)
+| CANDIDATO HABILITADO | CIDADE | GRADUAÇÃO | FUNÇÃO |
+| --- | --- | --- | --- |
+| DIEGO PATRIK ALVES CARNEIRO | Limeira/Sp | 1.3.14. Odontologia | C.C-1.3.14 - Consultor Conteudista |
+| DIEGO PATRIK ALVES CARNEIRO | Limeira/Sp | 1.3.14. Odontologia | C.E-1.3.14 - Consultor - Eventos |
+| DIEGO PATRIK ALVES CARNEIRO | Limeira/Sp | 1.3.14. Odontologia | I.G1-1.3.14 - Instrutor Geral |
+| DIEGO PATRIK ALVES CARNEIRO | Limeira/Sp | 1.3.14. Odontologia | I.G2-1.3.14 - Instrutor- Geral 2 |
+| DIEGO PATRIK ALVES CARNEIRO | Limeira/Sp | 1.3.14. Odontologia | I.G3-1.3.14 - Instrutor- Geral 3 |
+| DIEGO PATRIK ALVES CARNEIRO | Limeira/Sp | 1.3.14. Odontologia | T.G1-1.3.14 - Tutor Geral 1 |
+| SANDRA REGINA IMADA AKIMURA | Dourados/MS | 1.3.14. Odontologia | C.L-1.3.14 - Coordenador de Curso Local |
+| SANDRA REGINA IMADA AKIMURA | Dourados/MS | 1.3.14. Odontologia | I.G1-1.3.14 - Instrutor Geral |
+| MICHELE BATISTON BORSOI | Campo Grande/ Ms | 1.3.6.Enfermagem | C.C-1.3.6 - Consultor Conteudista |
+| MICHELE BATISTON BORSOI | Campo Grande/ Ms | 1.3.6.Enfermagem | T.1.3.6-APS - Tutor (Formação ou experiência na Atenção Primária em Saúde) |
+| ANA PAULA BATISTA DOS SANTOS | Dourados/MS | 1.3.6.Enfermagem | I.APS-1.3.6 - Instrutor (Formação ou experiência na Atenção Primária em Saúde) |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 91
-
-MAURÍCIO HIDEMI SHIMADA JAQUELINE ASSIS FERNANDES FABIO DOMINGUES
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-I.G1-1.3.14 - Instrutor Geral
-
-Dourados/MS
-
-1.3.18. Serviço Social
-
-T.G1-1.3.18 - Tutor Geral 1
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-ELIZANDRA DE QUEIROZ VENANCIO ELIZANDRA DE QUEIROZ VENANCIO
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-I.APS-1.3.14 - Instrutor (Formação ou experiência na Atenção Primária em Saúde) I.G1-1.3.14 - Instrutor Geral
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-ELIZANDRA DE QUEIROZ VENANCIO
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-ELIZANDRA DE QUEIROZ VENANCIO ELIZANDRA DE QUEIROZ VENANCIO ELIZANDRA DE QUEIROZ VENANCIO WALEN DOS SANTOS SENA FABIO DOMINGUES
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-T.G3-1.3.14 - Tutor Geral 3
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-I.G2-1.3.14 - InstrutorGeral 2
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-I.G3-1.3.14 - InstrutorGeral 3
-
-Campo Grande/ Ms Dourados/MS
-
-1.3.9.Fisioterapia
-
-T.G1-1.3.9 - Tutor Geral 1
-
-1.3.14. Odontologia
-
-I.G1-1.3.14 - Instrutor Geral
-
-DIEGO SILVA DE CASTRO EVERTON STRINGHETA JUNIOR JAQUELINE SANTOS ALMEIDA HLAWENSKY FABIANE MÜLLER DEZAN
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-I.G1-1.3.14 - Instrutor Geral
-
-Dourados/MS
-
-1.3.15.Psicologia
-
-I.G1-1.3.15 - Instrutor Geral
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-I.G1-1.3.14 - Instrutor Geral
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-XÊNIA ROSEMARIE DE CAMPOS
-
-Dourados/MS
-
-1.3.15.Psicologia
-
-I.APS-1.3.14 - Instrutor (Formação ou experiência na Atenção Primária em Saúde) I.G1-1.3.15 - Instrutor Geral
-
-CANDIDATO INDEFERIDO DIEGO PATRIK ALVES CARNEIRO DIEGO PATRIK ALVES CARNEIRO PRICILA ALVES CARNEIRO PRICILA ALVES CARNEIRO ANA PAULA BATISTA DOS SANTOS FABRICIO SILVA
-
-CIDADE
-
-GRADUAÇÃO
-
-FUNÇÃO
-
-LIMEIRA/SP
-
-1.3.14. Odontologia
-
-T.G2-1.3.14 - Tutor Geral 2
-
-LIMEIRA/SP
-
-1.3.14. Odontologia
-
-T.G3-1.3.14 - Tutor Geral 3
-
-LIMEIRA/SP
-
-1.3.14. Odontologia
-
-LIMEIRA/SP
-
-1.3.14. Odontologia
-
-C.C-1.3.14 - Consultor Conteudista I.G1-1.3.14 - Instrutor Geral
-
-Dourados/MS
-
-1.3.6.Enfermagem
-
-I.G1-1.3.6 - Instrutor Geral
-
-Dourados/MS
-
-1.3.19.Outros
-
-I.G1-1.3.19 - Instrutor Geral
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-I.G2-1.3.14 - InstrutorGeral 2
-
-Dourados/MS
-
-1.3.14. Odontologia
-
-I.APS-1.3.14 - Instrutor (Formação ou experiência na Atenção Primária em Saúde)
-
-DIEGO SILVA DE CASTRO SERGIO HENRIQUE MARTINS ROAS
-
-I.APS-1.3.14 - Instrutor (Formação ou experiência na Atenção Primária em Saúde) T.1.3.14-APS - Tutor (Formação ou experiência na Atenção Primária em Saúde)
-
-Os candidatos indeferidos poderão submeter recurso em um prazo de 48 horas a contar da divulgação desse resultado e conforme orientações do Edital N º 0002/2026/SES/MS, onde a Comissão de Credenciamento avaliará cada caso. L O C A L : h t t p s : / / c r e d e n c i a m e n t o e t s u s m s . s a u d e . m s . g o v . b r / Campo Grande (MS), 31 de agosto de 2026. Comissão de Credenciamento RESOLUÇÃO “P” SES N° 263, DE 30 DE MARÇO DE 2026.
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 91
+
+| MAURÍCIO HIDEMI SHIMADA | Dourados/MS | 1.3.14. Odontologia | I.G1-1.3.14 - Instrutor Geral |
+| --- | --- | --- | --- |
+| JAQUELINE ASSIS FERNANDES | Dourados/MS | 1.3.18. Serviço Social | T.G1-1.3.18 - Tutor Geral 1 |
+| FABIO DOMINGUES | Dourados/MS | 1.3.14. Odontologia | I.APS-1.3.14 - Instrutor (Formação ou experiência na Atenção Primária em Saúde) |
+| ELIZANDRA DE QUEIROZ VENANCIO | Dourados/MS | 1.3.14. Odontologia | I.G1-1.3.14 - Instrutor Geral |
+| ELIZANDRA DE QUEIROZ VENANCIO | Dourados/MS | 1.3.14. Odontologia | I.APS-1.3.14 - Instrutor (Formação ou experiência na Atenção Primária em Saúde) |
+| ELIZANDRA DE QUEIROZ VENANCIO | Dourados/MS | 1.3.14. Odontologia | T.1.3.14-APS - Tutor (Formação ou experiência na Atenção Primária em Saúde) |
+| ELIZANDRA DE QUEIROZ VENANCIO | Dourados/MS | 1.3.14. Odontologia | T.G3-1.3.14 - Tutor Geral 3 |
+| ELIZANDRA DE QUEIROZ VENANCIO | Dourados/MS | 1.3.14. Odontologia | I.G2-1.3.14 - Instrutor- Geral 2 |
+| ELIZANDRA DE QUEIROZ VENANCIO | Dourados/MS | 1.3.14. Odontologia | I.G3-1.3.14 - Instrutor- Geral 3 |
+| WALEN DOS SANTOS SENA | Campo Grande/ Ms | 1.3.9.Fisioterapia | T.G1-1.3.9 - Tutor Geral 1 |
+| FABIO DOMINGUES | Dourados/MS | 1.3.14. Odontologia | I.G1-1.3.14 - Instrutor Geral |
+| DIEGO SILVA DE CASTRO | Dourados/MS | 1.3.14. Odontologia | I.G1-1.3.14 - Instrutor Geral |
+| EVERTON STRINGHETA JUNIOR | Dourados/MS | 1.3.15.Psicologia | I.G1-1.3.15 - Instrutor Geral |
+| JAQUELINE SANTOS ALMEIDA HLAWENSKY | Dourados/MS | 1.3.14. Odontologia | I.G1-1.3.14 - Instrutor Geral |
+| FABIANE MÜLLER DEZAN | Dourados/MS | 1.3.14. Odontologia | I.APS-1.3.14 - Instrutor (Formação ou experiência na Atenção Primária em Saúde) |
+| XÊNIA ROSEMARIE DE CAMPOS | Dourados/MS | 1.3.15.Psicologia | I.G1-1.3.15 - Instrutor Geral |
+
+| CANDIDATO INDEFERIDO | CIDADE | GRADUAÇÃO | FUNÇÃO |
+| --- | --- | --- | --- |
+| DIEGO PATRIK ALVES CARNEIRO | LIMEIRA/SP | 1.3.14. Odontologia | T.G2-1.3.14 - Tutor Geral 2 |
+| DIEGO PATRIK ALVES CARNEIRO | LIMEIRA/SP | 1.3.14. Odontologia | T.G3-1.3.14 - Tutor Geral 3 |
+| PRICILA ALVES CARNEIRO | LIMEIRA/SP | 1.3.14. Odontologia | C.C-1.3.14 - Consultor Conteudista |
+| PRICILA ALVES CARNEIRO | LIMEIRA/SP | 1.3.14. Odontologia | I.G1-1.3.14 - Instrutor Geral |
+| ANA PAULA BATISTA DOS SANTOS | Dourados/MS | 1.3.6.Enfermagem | I.G1-1.3.6 - Instrutor Geral |
+| FABRICIO SILVA | Dourados/MS | 1.3.19.Outros | I.G1-1.3.19 - Instrutor Geral |
+| DIEGO SILVA DE CASTRO | Dourados/MS | 1.3.14. Odontologia | I.G2-1.3.14 - Instrutor- Geral 2 |
+| SERGIO HENRIQUE MARTINS ROAS | Dourados/MS | 1.3.14. Odontologia | I.APS-1.3.14 - Instrutor (Formação ou experiência na Atenção Primária em Saúde) |
+
+Os candidatos indeferidos poderão submeter recurso em um prazo de 48 horas a contar da divulgação desse resultado e conforme orientações do Edital N º 0002/2026/SES/MS, onde a Comissão de Credenciamento avaliará cada caso.
+
+L O C A L : h t t p s : / / c r e d e n c i a m e n t o e t s u s m s . s a u d e . m s . g o v . b r /
+
+Campo Grande (MS), 31 de agosto de 2026. Comissão de Credenciamento RESOLUÇÃO “P” SES N° 263, DE 30 DE MARÇO DE 2026.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -4537,33 +2896,41 @@ Secretaria de Estado de Educação RESULTADO DE PREGÃO PRESENCIAL O(a) Presiden
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 93
 
-1 de setembro de 2026
+- Empresa (6): GALETO LTDA, CNPJ N. 23.190.666/0001-55, vencedora dos itens: 1, 9, 27, 28, totalizando o contrato no valor de R$ 20.922,03 (vinte mil e novecentos e vinte e dois reais e três centavos); - Empresa (7): LATICINIOS CAMBY LTDA, CNPJ N. 37.564.739/0001-36, vencedora dos itens: 3, 20, 31, totalizando o contrato no valor de R$ 18.234,85 (dezoito mil e duzentos e trinta e quatro reais e oitenta e cinco centavos). IVINHEMA/MS, 31 de agosto de 2026.
 
-Página 93
+IZABEL MACEDO DE ARAÚJO CASTRO Presidente da UEx. do(a) Escola Estadual SEN. FILINTO MULLER
 
-- Empresa (6): GALETO LTDA, CNPJ N. 23.190.666/0001-55, vencedora dos itens: 1, 9, 27, 28, totalizando o contrato no valor de R$ 20.922,03 (vinte mil e novecentos e vinte e dois reais e três centavos); - Empresa (7): LATICINIOS CAMBY LTDA, CNPJ N. 37.564.739/0001-36, vencedora dos itens: 3, 20, 31, totalizando o contrato no valor de R$ 18.234,85 (dezoito mil e duzentos e trinta e quatro reais e oitenta e cinco centavos). IVINHEMA/MS, 31 de agosto de 2026. IZABEL MACEDO DE ARAÚJO CASTRO Presidente da UEx. do(a) Escola Estadual SEN. FILINTO MULLER CPF n. xxx.408.381-xx AVISO DE LICITAÇÃO A Unidade Executora do(a) ESCOLA ESTADUAL DR. ARTHUR DE VASCONCELLOS DIAS, por meio de seu(sua) Presidente, ao final assinado, torna público que, por intermédio da Equipe de Licitação, designada em Ato, realizará o processo licitatório, na modalidade Pregão Presencial. OBJETIVO: Aquisição de gêneros alimentícios para atendimento do Programa Nacional de Alimentação Escolar – PNAE no(a) ESCOLA ESTADUAL DR. ARTHUR DE VASCONCELLOS DIAS. PREGÃO PRESENCIAL N. 02/2026 PROCESSO N. 29.057.433-2026 ABERTURA DA SESSÃO: às 14 horas, do dia 18 de setembro de 2026 ENDEREÇO DA ABERTURA DA SESSÃO: Escola Estadual Dr. Arthur De Vasconcellos Dias - Rua Dr. Jivago, 744, Conjunto Estrela Do Sul., CAMPO GRANDE/MS O Edital e demais informações encontram-se à disposição dos interessados na sede da UEx. do(a) ESCOLA ESTADUAL DR. ARTHUR DE VASCONCELLOS DIAS, situada à Rua Dr. Jivago Nº 744, Bairro Estrela Do Sul, Cep 79.013-820 CAMPO GRANDE/MS, 31 de agosto de 2026. EMYLCE MARIA DO CARMO SALES Presidente da UEx do(a) ESCOLA ESTADUAL DR. ARTHUR DE VASCONCELLOS DIAS CPF N. xxx.297.281-xx
+CPF n. xxx.408.381-xx
 
-Secretaria de Estado de Saúde RATIFICO Ratifico a Dispensa de Licitação, conforme justificativa no processo de Aquisição de medicamento para atender Ação Judicial: Levomalato de Cabozantinibe; Dosagem: 60 mg, em favor da(s) empresa(s) abaixo relacionada(s): Processo: 27/019.678/2026 Amparo Legal: Nos termos do Artigo 75, inciso VIII, Lei n° 14.133/21. Fonte de Recurso: 0150010021 FAVORECIDO
+AVISO DE LICITAÇÃO A Unidade Executora do(a) ESCOLA ESTADUAL DR. ARTHUR DE VASCONCELLOS DIAS, por meio de seu(sua) Presidente, ao final assinado, torna público que, por intermédio da Equipe de Licitação, designada em Ato, realizará o processo licitatório, na modalidade Pregão Presencial. OBJETIVO: Aquisição de gêneros alimentícios para atendimento do Programa Nacional de Alimentação Escolar – PNAE no(a) ESCOLA ESTADUAL DR. ARTHUR DE VASCONCELLOS DIAS. PREGÃO PRESENCIAL N. 02/2026 PROCESSO N. 29.057.433-2026 ABERTURA DA SESSÃO: às 14 horas, do dia 18 de setembro de 2026 ENDEREÇO DA ABERTURA DA SESSÃO: Escola Estadual Dr. Arthur De Vasconcellos Dias - Rua Dr. Jivago, 744, Conjunto Estrela Do Sul., CAMPO GRANDE/MS O Edital e demais informações encontram-se à disposição dos interessados na sede da UEx. do(a) ESCOLA ESTADUAL DR. ARTHUR DE VASCONCELLOS DIAS, situada à Rua Dr. Jivago Nº 744, Bairro Estrela Do Sul, Cep 79.013-820 CAMPO GRANDE/MS, 31 de agosto de 2026.
 
-CNPJ
+EMYLCE MARIA DO CARMO SALES Presidente da UEx do(a) ESCOLA ESTADUAL DR. ARTHUR DE VASCONCELLOS DIAS
 
-Item
+CPF N. xxx.297.281-xx
 
-Valor Total
+Secretaria de Estado de Saúde
 
-ONCO PROD DISTR. DE PROD HOSP. E ONCO. LTDA (ES)
+RATIFICO
 
-04.307.650/0012-98
+Ratifico a Dispensa de Licitação, conforme justificativa no processo de Aquisição de medicamento para atender Ação Judicial: Levomalato de Cabozantinibe; Dosagem: 60 mg, em favor da(s) empresa(s) abaixo relacionada(s):
 
-001
+Processo: 27/019.678/2026 Amparo Legal: Nos termos do Artigo 75, inciso VIII, Lei n° 14.133/21. Fonte de Recurso: 0150010021
 
-479.965,20
+| FAVORECIDO | CNPJ | Item | Valor Total |
+| --- | --- | --- | --- |
+| ONCO PROD DISTR. DE PROD HOSP. E ONCO. LTDA (ES) | 04.307.650/0012-98 | 001 | 479.965,20 |
 
-ORDENADOR/RATIFICO ANTONIO CESAR NAGLIS 31/08/2026
+ORDENADOR/RATIFICO ANTONIO CESAR NAGLIS
 
-Agência Estadual de Gestão de Empreendimentos AVISO DE REABERTURA DE SESSÃO DIVULGAÇÃO DE HABILITAÇÃO/INABILITAÇÃO EDITAL: 100/2026 - DLO/AGESUL PROCESSO ADMINISTRATIVO Nº: 79.006.895-2026 MODALIDADE: CONCORRÊNCIA ELETRÔNICA OBJETO: OBRA DE INFRAESTRUTURA URBANA - PAVIMENTAÇÃO ASFÁLTICA E DRENAGEM DE ÁGUAS PLUVIAIS, NO LOTEAMENTO CIDADE NOVA E RUA DAS ORQUÍDEAS, NO MUNICÍPIO DE NOVO HORIZONTE DO SUL/MS. CONVOCADAS: EMPRESAS QUE PARTICIPAM DA LICITAÇÃO CITADA. FINALIDADE: DIVULGAÇÃO DAS EMPRESAS HABILITADAS/INABILITADAS. DATA: 02.09.2026, ÀS 09:30 HORAS. ENDEREÇO PARA PROSSEGUIMENTO DA SESSÃO: HTTPS://WWW.EKRONOS.MS.GOV.BR/LICITACAO_AGESUL/PUBLICO/CONSULTA_LICITACOES.ASPX
+31/08/2026
+
+Agência Estadual de Gestão de Empreendimentos
+
+AVISO DE REABERTURA DE SESSÃO DIVULGAÇÃO DE HABILITAÇÃO/INABILITAÇÃO
+
+EDITAL: 100/2026 - DLO/AGESUL PROCESSO ADMINISTRATIVO Nº: 79.006.895-2026 MODALIDADE: CONCORRÊNCIA ELETRÔNICA OBJETO: OBRA DE INFRAESTRUTURA URBANA - PAVIMENTAÇÃO ASFÁLTICA E DRENAGEM DE ÁGUAS PLUVIAIS, NO LOTEAMENTO CIDADE NOVA E RUA DAS ORQUÍDEAS, NO MUNICÍPIO DE NOVO HORIZONTE DO SUL/MS. CONVOCADAS: EMPRESAS QUE PARTICIPAM DA LICITAÇÃO CITADA. FINALIDADE: DIVULGAÇÃO DAS EMPRESAS HABILITADAS/INABILITADAS. DATA: 02.09.2026, ÀS 09:30 HORAS. ENDEREÇO PARA PROSSEGUIMENTO DA SESSÃO: HTTPS://WWW.EKRONOS.MS.GOV.BR/LICITACAO_AGESUL/PUBLICO/CONSULTA_LICITACOES.ASPX
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -4603,401 +2970,537 @@ Processo: 85/006.631/2026 Ratifico a inexigibilidade de licitação por inviabil
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 96
 
-1 de setembro de 2026
+Alexandre de nome artístico “Arthur Vilalva”, para que realize 01 (um) Show Musical, no evento “41ª Festa Clube de Laço Recanto Dos Amigos”, dia 05 de setembro de 2026, a partir das 19 horas no Centro Esportivo Osvaldo Cardoso, no município de Maracaju/MS, com 01 hora e 30 minutos de duração, pelo Projeto Ações Culturais Para o Fortalecimento de Mato Grosso do Sul.
 
-Página 96
-
-Alexandre de nome artístico “Arthur Vilalva”, para que realize 01 (um) Show Musical, no evento “41ª Festa Clube de Laço Recanto Dos Amigos”, dia 05 de setembro de 2026, a partir das 19 horas no Centro Esportivo Osvaldo Cardoso, no município de Maracaju/MS, com 01 hora e 30 minutos de duração, pelo Projeto Ações Culturais Para o Fortalecimento de Mato Grosso do Sul. O valor da contratação é de R$ 10.000,00 (Dez mil reais), para cada apresentação realização. EDUARDO MENDES PINTO Ordenador de Despesas Fundação de Cultura de Mato Grosso do Sul Processo: 85/006.628/2026 Ratifico a inexigibilidade de licitação por inviabilidade de competição, de acordo com o artigo 74, inciso II, da Lei nº 14.133, de 1º de abril de 2021, e suas alterações, para a contratação de JH EB Produções Artísticas LTDA, nome fantasia “João Haroldo e Betinho”, inscrita no CNPJ nº 46.324.805/0001-91, na condição de empresária exclusiva da dupla “João Haroldo e Betinho”, para a realização de 01 (um) show musical, com duração de 1h30min, no evento “EXPONAN RODEIO SHOW 2026”, a ser realizado no dia 03 de setembro de 2026, a partir das 22h, no Parque de Exposições Henrique Martins, no município de Nova Andradina/MS, pelo Projeto “Ações Culturais para o Fortalecimento de Mato Grosso do Sul”. O valor da contratação é R$ 35.000,00 (Trinta e cinco mil reais) para realização da apresentação.
+O valor da contratação é de R$ 10.000,00 (Dez mil reais), para cada apresentação realização.
 
 EDUARDO MENDES PINTO Ordenador de Despesas Fundação de Cultura de Mato Grosso do Sul
 
-Fundação Serviços de Saúde de Mato Grosso do Sul RESULTADO DE DISPENSA DE LICITAÇÃO DESPACHO DO ORDENADOR DE DESPESAS Ratifico a Dispensa por Inexigibilidade conforme justificativa constante no processo abaixo relacionado: Amparo Legal: Dispensa por Inexigibilidade de Licitação, art. 74, inciso I da lei 14.133/2021. Fonte: 0265980011 Elemento de Despesa: 33903917 Processo Objeto Favorecido Item Valor Total Contratação de empresa especializada na prestação de serviços de manutenção MIGUITA COMERCIO E 27/017.883/2025 preventiva e corretiva, incluindo 001 R$ 32.400,00 REPRESENTACAO LTDA o fornecimento de peças para equipamentos hospitalares da marca da BRASMEDICAL
+Processo: 85/006.628/2026
 
-Em 25 de agosto de 2026. Assinou: Marielle Alves Corrêa Esgalha Ordenadora de Despesas FUNSAU/MS
+Ratifico a inexigibilidade de licitação por inviabilidade de competição, de acordo com o artigo 74, inciso II, da Lei nº 14.133, de 1º de abril de 2021, e suas alterações, para a contratação de JH EB Produções Artísticas LTDA, nome fantasia “João Haroldo e Betinho”, inscrita no CNPJ nº 46.324.805/0001-91, na condição de empresária exclusiva da dupla “João Haroldo e Betinho”, para a realização de 01 (um) show musical, com duração de 1h30min, no evento “EXPONAN RODEIO SHOW 2026”, a ser realizado no dia 03 de setembro de 2026, a partir das 22h, no Parque de Exposições Henrique Martins, no município de Nova Andradina/MS, pelo Projeto “Ações Culturais para o Fortalecimento de Mato Grosso do Sul”.
 
-A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+O valor da contratação é R$ 35.000,00 (Trinta e cinco mil reais) para realização da apresentação.
 
-1 de setembro de 2026
+EDUARDO MENDES PINTO Ordenador de Despesas Fundação de Cultura de Mato Grosso do Sul
 
-Diário Oficial Eletrônico n. 12.267
+Fundação Serviços de Saúde de Mato Grosso do Sul
 
-Página 97
+RESULTADO DE DISPENSA DE LICITAÇÃO
 
-ATOS DE PESSOAL DO PODER EXECUTIVO Atos do Governador DECRETO “P” Nº 847, DE 31 DE AGOSTO DE 2026. resolve:
+DESPACHO DO ORDENADOR DE DESPESAS Ratifico a Dispensa por Inexigibilidade conforme justificativa constante no processo abaixo relacionado: Amparo Legal: Dispensa por Inexigibilidade de Licitação, art. 74, inciso I da lei 14.133/2021. Fonte: 0265980011 Elemento de Despesa: 33903917
 
-O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
+| Processo | Objeto | Favorecido | Item | Valor Total |
+| --- | --- | --- | --- | --- |
+| 27/017.883/2025 | Contratação de empresa especializada na prestação de serviços de manutenção preventiva e corretiva, incluindo o fornecimento de peças para equipamentos hospitalares da marca da BRASMEDICAL | MIGUITA COMERCIO E REPRESENTACAO LTDA | 001 | R$ 32.400,00 |
 
-TORNAR SEM EFEITO o Decreto “P” nº 839, de 25 de agosto de 2026, publicado no Diário Oficial Eletrônico nº 12.265, de 31 de agosto de 2026, página 83, de designação da servidora REJANE AMORIM MONTEIRO MISHIMA, matrícula nº 427704027, para desempenhar a função de Diretora-Presidente da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. EDUARDO CORRÊA RIEDEL Governador do Estado DECRETO “P” Nº 849, DE 31 DE AGOSTO DE 2026. O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 2º da Lei Estadual nº 1.152, de 21 de junho de 1991, e suas alterações, R E S O L V E: Exonerar o representante abaixo especificado da função de membro do Conselho Estadual de Saúde de Mato Grosso do Sul (CES/MS), conforme especificação constante do quadro: MEMBRO EXONERADO
+Em 25 de agosto de 2026. Assinou:
 
-SEGMENTO
+Marielle Alves Corrêa Esgalha
 
-REPRESENTAÇÃO
+Ordenadora de Despesas
 
-Douglas Barros de Figueiredo - Suplente
-
-Usuários do SUS
-
-Rede de Atenção aos Egressos do Sistema Prisional de Mato Grosso do Sul (RAESP/MS)
-
-Campo Grande, 31 de agosto de 2026. EDUARDO CORRÊA RIEDEL Governador do Estado DECRETO “P” Nº 850, DE 31 DE AGOSTO DE 2026. O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 2º da Lei Estadual nº 1.152, de 21 de junho de 1991, e suas alterações, R E S O L V E: Nomear a representante abaixo nominada para, em complementação do mandato de 3 (três) anos, referente ao período 2025-2028, com encerramento em 26 de julho de 2028, exercer a função de membro do Conselho Estadual de Saúde de Mato Grosso do Sul (CES/MS), conforme especificação constante no quadro: MEMBRO NOMEADA
-
-SEGMENTO
-
-REPRESENTAÇÃO
-
-Marianny Alves - Suplente
-
-Usuários do SUS
-
-Rede de Atenção aos Egressos do Sistema Prisional de Mato Grosso do Sul (RAESP/MS)
-
-EM SUBSTITUIÇÃO A Douglas Barros Figueiredo - Suplente
-
-Campo Grande, 31 de agosto de 2026. EDUARDO CORRÊA RIEDEL Governador do Estado
+FUNSAU/MS
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-de
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 97
 
-Diário Oficial Eletrônico n. 12.267
+ATOS DE PESSOAL DO PODER EXECUTIVO
 
-1 de setembro de 2026
+Atos do Governador
 
-Página 98
+DECRETO “P” Nº 847, DE 31 DE AGOSTO DE 2026.
 
-DECRETO “P” Nº 851, DE 31 DE AGOSTO DE 2026. O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 2º da Lei Estadual nº 1.152, de 21 de junho de 1991, e suas alterações, R E S O L V E: Exonerar os representantes abaixo nominados da função de membro do Conselho Estadual de Saúde de Mato Grosso do Sul (CES/MS), conforme especificação constante do quadro: MEMBROS EXONERADOS André Vinícius Batista de Assis - Titular
+O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-SEGMENTO Gestores do SUS
+TORNAR SEM EFEITO o Decreto “P” nº 839, de 25 de agosto de 2026, publicado no Diário Oficial Eletrônico nº 12.265, de 31 de agosto de 2026, página 83, de designação da servidora REJANE AMORIM MONTEIRO MISHIMA, matrícula nº 427704027, para desempenhar a função de Diretora-Presidente da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul.
 
-Edelma Lene Peixoto Tibúrcio - Suplente
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-REPRESENTAÇÃO Secretaria de Estado de Saúde
+EDUARDO CORRÊA RIEDEL
 
-Campo Grande, 31 de agosto de 2026. EDUARDO CORRÊA RIEDEL Governador do Estado DECRETO “P” Nº 852, DE 31 DE AGOSTO DE 2026. O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 2º da Lei Estadual nº 1.152, de 21 de junho de 1991, e suas alterações, R E S O L V E: Nomear os representantes abaixo nominados para, em complementação do mandato de 3 (três) anos, referente ao período 2025-2028, com encerramento em 26 de julho de 2028, exercerem a função de membros do Conselho Estadual de Saúde de Mato Grosso do Sul (CES/MS), conforme especificação constante no quadro: MEMBROS NOMEADOS Edelma -Titular
+Governador do Estado
 
-Lene
+DECRETO “P” Nº 849, DE 31 DE AGOSTO DE 2026.
 
-Peixoto
+O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 2º da Lei Estadual nº 1.152, de 21 de junho de 1991, e suas alterações,
 
-Tibúrcio
+R E S O L V E:
 
-SEGMENTO
+Exonerar o representante abaixo especificado da função de membro do Conselho Estadual de Saúde de Mato Grosso do Sul (CES/MS), conforme especificação constante do quadro:
 
-REPRESENTAÇÃO
+| MEMBRO EXONERADO | SEGMENTO | REPRESENTAÇÃO |
+| --- | --- | --- |
+| Douglas Barros de Figueiredo - Suplente | Usuários do SUS | Rede de Atenção aos Egressos do Sistema Prisional de Mato Grosso do Sul (RAESP/MS) |
 
-EM SUBSTITUIÇÃO A
+Campo Grande, 31 de agosto de 2026.
 
-Gestores do SUS
+EDUARDO CORRÊA RIEDEL
 
-Secretaria de Estado de Saúde
+Governador do Estado
 
-André Vinícius Batista de Assis - Titular
+DECRETO “P” Nº 850, DE 31 DE AGOSTO DE 2026.
 
-André Vinícius Batista de Assis Suplente
+O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 2º da Lei Estadual nº 1.152, de 21 de junho de 1991, e suas alterações,
 
-Edelma Lene Peixoto Tibúrcio - Suplente
+R E S O L V E:
 
-Campo Grande, 31 de agosto de 2026. EDUARDO CORRÊA RIEDEL Governador do Estado Republica-se por incorreção. Publicado no Diário Oficial nº 12.265, de 31 de agosto de 2026, páginas 76 a 79. DECRETO “P” Nº 845, DE 28 DE AGOSTO DE 2026. O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 7º do Regulamento para Outorga, Cerimonial e Entrega e Uso de Condecorações da Polícia Militar de Mato Grosso do Sul, provado pelo Decreto nº 1.089, de 12 de junho de 1981; no art. 6º do Decreto nº 1.540, de 25 de fevereiro de 1982, e homologando proposta do Comandante-Geral da Polícia Militar, nos termos da ATA Nº 004/CAM/PMMS/2026, de 17 de agosto de 2026, acostada ao NUP nº 31.155.774-2026, de 29 de julho de 2026, R E S O L V E: Conceder a MEDALHA DO MÉRITO, criada pelo Decreto nº 1.540, de 25 de fevereiro de 1982, às autoridades civis e militares nominadas nas Tabelas I e II, por terem prestado relevantes serviços a Polícia Militar deste Estado: TABELA I - MEDALHA DO MÉRITO ÀS AUTORIDADES CIVIS E MILITARES DE OUTRAS FORÇAS
+Nomear a representante abaixo nominada para, em complementação do mandato de 3 (três) anos, referente ao período 2025-2028, com encerramento em 26 de julho de 2028, exercer a função de membro do Conselho Estadual de Saúde de Mato Grosso do Sul (CES/MS), conforme especificação constante no quadro:
+
+| MEMBRO NOMEADA | SEGMENTO | REPRESENTAÇÃO | EM SUBSTITUIÇÃO A |
+| --- | --- | --- | --- |
+| Marianny Alves - Suplente | Usuários do SUS | Rede de Atenção aos Egressos do Sistema Prisional de Mato Grosso do Sul (RAESP/MS) | Douglas Barros de Figueiredo - Suplente |
+
+Campo Grande, 31 de agosto de 2026.
+
+EDUARDO CORRÊA RIEDEL
+
+Governador do Estado
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 ORD. 1
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 98
 
-NOME ALCIDES VALERIANO DE FARIA JÚNIOR
+DECRETO “P” Nº 851, DE 31 DE AGOSTO DE 2026.
 
-2 3
+O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 2º da Lei Estadual nº 1.152, de 21 de junho de 1991, e suas alterações,
 
-ALESSANDRO VISACRO ALEXANDRE ROSA LUZ
+R E S O L V E:
 
-ANDREIA LUTZ CABRAL GARNES
+Exonerar os representantes abaixo nominados da função de membro do Conselho Estadual de Saúde de Mato Grosso do Sul (CES/MS), conforme especificação constante do quadro:
 
-CARLOS EDUARDO GIRÃO DE ARRUDA
+| MEMBROS EXONERADOS | SEGMENTO | REPRESENTAÇÃO |
+| --- | --- | --- |
+| André Vinícius Batista de Assis - Titular Edelma Lene Peixoto Tibúrcio - Suplente | Gestores do SUS | Secretaria de Estado de Saúde |
 
-CARLOS ROLEMBERG
+Campo Grande, 31 de agosto de 2026.
 
-CLÁDIO THOMAZ COELHO DE SOUZA
+EDUARDO CORRÊA RIEDEL
 
-CLEIDE BARCELOS DOS REIS RODRIGUES
+Governador do Estado
 
-9 10
+DECRETO “P” Nº 852, DE 31 DE AGOSTO DE 2026.
 
-DJALMA ROMUALDO SOUSA BRITO GALVÃO DORIVAL RENATO PAVAN
+O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 2º da Lei Estadual nº 1.152, de 21 de junho de 1991, e suas alterações,
 
-11
+R E S O L V E:
 
-EMERSON AUGUSTO SERAFIM
+Nomear os representantes abaixo nominados para, em complementação do mandato de 3 (três) anos, referente ao período 2025-2028, com encerramento em 26 de julho de 2028, exercerem a função de membros do Conselho Estadual de Saúde de Mato Grosso do Sul (CES/MS), conforme especificação constante no quadro:
 
-12 13
+| MEMBROS NOMEADOS | SEGMENTO | REPRESENTAÇÃO | EM SUBSTITUIÇÃO A |
+| --- | --- | --- | --- |
+| Edelma Lene Peixoto Tibúrcio -Titular André Vinícius Batista de Assis - Suplente | Gestores do SUS | Secretaria de Estado de Saúde | André Vinícius Batista de Assis - Titular Edelma Lene Peixoto Tibúrcio - Suplente |
 
-ERIVELTO MOYSES TORRICO ALENCAR FÁBIO PEREIRA DE LIMA
+Campo Grande, 31 de agosto de 2026.
 
-14 15
+EDUARDO CORRÊA RIEDEL
 
-FELIPE BLOS ORSI GLAUBER ILTON DE SOUSA SOUTO
+Governador do Estado
 
-16
+Republica-se por incorreção. Publicado no Diário Oficial nº 12.265, de 31 de agosto de 2026, páginas 76 a 79.
 
-GLAUCE ANSELMO CAVALLI
+DECRETO “P” Nº 845, DE 28 DE AGOSTO DE 2026.
 
-17 18 19
+O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 7º do Regulamento para Outorga, Cerimonial e Entrega e Uso de Condecorações da Polícia Militar de Mato Grosso do Sul, provado pelo Decreto nº 1.089, de 12 de junho de 1981; no art. 6º do Decreto nº 1.540, de 25 de fevereiro de 1982, e homologando proposta do Comandante-Geral da Polícia Militar, nos termos da ATA Nº 004/CAM/PMMS/2026, de 17 de agosto de 2026, acostada ao NUP nº 31.155.774-2026, de 29 de julho de 2026,
 
-JANINE DE LIMA BRUNO JEFERSON FERNANDO GOMES PIO JOSE CARLOS HERCULANO GONÇALVES
+R E S O L V E:
 
-20
+Conceder a MEDALHA DO MÉRITO, criada pelo Decreto nº 1.540, de 25 de fevereiro de 1982, às autoridades civis e militares nominadas nas Tabelas I e II, por terem prestado relevantes serviços a Polícia Militar deste Estado:
 
-JOSÉ RONILDO DE SOUZA DA SILVA
-
-21 22
-
-KRISTIAM GOMES SIMÕES LAÉRCIO ALVES DE CARVALHO
-
-23
-
-LETÍCIA OLIVEIRA DA SILVA MELLO
-
-24
-
-LILIANE LACERDA
-
-25
-
-LUIGI GUSTAVO SOARES PEREIRA
-
-26 27 28
-
-LUÍS CÉSAR CLARO FREITAS LUIZ TADEU BARBOSA SILVA MARCELO GUIMARÃES MARQUES
-
-29
-
-MARCIO ALLAN RODRIGUES ASSUNCAO
-
-30
-
-MARCIO VASQUES THIBAU DE ALMEIDA
-
-31 32
-
-MARCOS ANDRÉ SANT ANA CARDOSO MARLIZE MARTINS DERKOSKI
-
-33
-
-RAFAEL ANTONIO MAUÁ TIMÓTEO
-
-34
-
-RAUL AUGUSTO APARECIDO SÁ RAMALHO
-
-35
-
-RICARDO BEVILAQUA MENDES
-
-36
-
-RIODO LOPES RUBIM
-
-1 de setembro de 2026
-
-Página 99
-
-FUNÇÃO/INSTITUIÇÃO GENERAL DO EXÉRCITO BRASILEIRO - COMANDANTE DO COMANDO MILITAR D’OESTE CORONEL RR EXÉRCITO BRASILEIRO PROMOTOR DE JUSTIÇA - 2ª PROMOTORIA DE JUSTIÇA DE RIO BRILHANTE/MPMS PRESIDENTE DO FUNDO DE ASSISTÊNCIA FEMININA (FAF) CONTROLADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL (CGE-MS) CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE SERGIPE CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO TOCANTINS CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MINAS GERAIS TC PM DO RIO GRANDE DO NORTE DESEMBARGADOR PRESIDENTE DO TRIBUNAL DE JUSTIÇA MS COMANDANTE - CONTRA-ALMIRANTE DO 6º DISTRITO NAVAL (COM6ºDN) - LADÁRIO/MS MARINHA DO BRASIL SUPERINTENDENTE-ADJUNTO DA RECEITA FEDERAL TC QOBM - COMANDANTE DO 6º GRUPAMENTO DE BOMBEIROS MILITAR PROMOTOR DE JUSTIÇA - MPMS CORONEL COMANDANTE GERAL DA POLICIA MILITAR DO ESTADO DE RONDÔNIA CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE SÃO PAULO ASSESSOR NO DETRAN-MS CAP QOPM PMBA - SUB CMT CIPE CERRADO 2º TEN QOBM - COMANDANTE 1º SGBM - 6º GBM CBMMS CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DA PARAÍBA PROMOTOR DE JUSTIÇA REITOR DA UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL (UEMS) VICE-PRESIDENTE DO FUNDO DE ASSISTÊNCIA FEMININA (FAF) DIRETORA EXECUTIVA DO INSTITUTO DAS ÁGUAS DA SERRA DA BODOQUENA CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO RIO GRANDE DO SUL FUNCIONÁRIO CIVIL LOTADO NA DGPL/PMMS DESEMBARGADOR DO TRIBUNAL DE JUSTIÇA-MS JUIZ DE DIREITO DA 2ª VARA CRIMINAL EM NAVIRAÍ-MS CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO AMAPÁ DESEMBARGADOR DO TRIBUNAL REGIONAL DO TRABALHO DA 24ª REGIÃO PROMOTOR DE JUSTIÇA - MPMS 3º SGT QPBM ASSESSORA DE GABINETE DO SECRETÁRIO-ADJUNTO DA SEJUSP PROCURADOR DO ESTADO - COORDENADOR JURÍDICO DA CJUR-SEJUSP DIRETOR DA COLÔNIA PENAL AGRÍCOLA DE TRÊS LAGOAS-MS CORONEL AVIADOR - COMANDANTE DA BASE AÉREA DE CAMPO GRANDE (BACG) CORONEL - COMANDANTE DA POLÍCIA MILITAR DO ESTADO DO ESPÍRITO SANTO
+TABELA I - MEDALHA DO MÉRITO ÀS AUTORIDADES CIVIS E MILITARES DE OUTRAS FORÇAS
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-1 de setembro de 2026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 99
 
-Diário Oficial Eletrônico n. 12.267 37
-
-ROMÃO AVILA MILHAN JUNIOR
-
-38
-
-ROSALINA CRUZ CAVAGNOLL
-
-39 40
-
-SANDRA REGINA DA SILVA RIBEIRO ARTIOLI SERGIO RICARDO NEVES DE ALMEIDA
-
-41
-
-SYLVIO RICARDO CIUFFO GUERRA
-
-42
-
-TIAGO MACEDO DOS SANTOS
-
-43
-
-VALDEANE ALVES OLIVEIRA
-
-44
-
-WALLACE GLEYDISON AMORIM DE SOUSA
-
-45
-
-ZUMILSON CUSTÓDIO DA SILVA
-
-Página 100
-
-PROCURADOR-GERAL DE JUSTIÇA DO MINISTÉRIO PÚBLICO DE MATO GROSSO DO SUL (MPMS) PROMOTORA DE JUSTIÇA - MINISTÉRIO PUBLICO MS DESEMBARGADORA DO TJMS CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO PARÁ CORONEL QOPM - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO RIO DE JANEIRO DELEGADO DE POLÍCIA DE CLASSE ESPECIAL E SUPERINTENDENTE DE SEGURANÇA PÚBLICA DE MS CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE RORAIMA CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO MARANHÃO DELEGADO DA ALFÂNDEGA - RECEITA FEDERAL CG MS
-
-TABELA II - MEDALHA DO MÉRITO AOS MILITARES ESTADUAIS DA CORPORAÇÃO PMMS ORD. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41
-
-MAT. 8671026 105583021 92239021 99041021 25934021 100584023 10442022 43213021 7034021 132310021 115962021 91038021 83020021 96583021 33581022 78707021 118053021 19993021 556760-23 70073021 87861021 118781021 76007021 90636021 34345021 114717022 122144021 105078021 7804021 110210021 80046021 110818021 114823021 20056021 112702021 20482021 122214021 130690021 111832021 117787021 128048021
-
-POSTO/GRAD. CEL QOPM CONV TC QOPM TC QOPM TC QOPM TC QOPM TC QOPM TC QOPM MAJ QOPM MAJ QOPM MAJ QOPM MAJ QOPM CAP QAOPM 1º TEN QAOPM 1º TEN QAOPM 1º TEN QAOPM 1º TEN QAOPM 1º TEN QAOPM 2º TEN QOPM 2º TEN CONV 2º TEN QAOPM 2º TEN QAOPM CONV ST QPPM ST QPPM DESIG ST QPPM ST QPPM ST QPPM ST QPE 1/MUS ST QPPM ST QPPM ST QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM
-
-NOME JULIO CESAR KOMIYAMA EVANDRO PEREIRA FREIRE FERRAZ JIDEVALDO DE SOUZA LIMA JUCILENE SALES DA SILVA ORTALE LUCIANO RODRIGO BARBOSA NOGUEIRA DE OLIVEIRA MARIA APARECIDA ELEUTERIO DE ARRUDA RENATO BAMBIL IMAI DANIELLE PERETE DE FREITAS NEVES NICKOLAS PERALTA BARROS DE ARAUJO RAFAEL FERREIRA CAVALCANTE THAMARA DE BRITO MOURA ANDERSON ORTIZ DIAS ELSON SALINAS DE ARAGAO EVENY CRISTIANE LINO PARRELLA LUIZ CARLOS PEREIRA VIEIRA PATRICIA ALESSANDRA DE ALMEIDA FREIRES KOMIYAMA VALDINEIA SIQUEIRA DOS SANTOS CICERO FABRINI DIAS ALMEIDA CLÓVIS LIMA BORGES LUIZ ROGERIO SELASCO MARCELINO BAEZ ALZENIR ARCE ROMEIRO ANDRE APARECIDO BARBOSA EXEVERRIA CLEITON DA SILVA LIMA GILSON CONTRIM DORVAL LUIZ ANTONIO DE ARAUJO MARCELO PINTO DOS SANTOS SIMONE RAIMUNDO ALEXANDRE STEFANY LEWANDOVSKI GIMENES VIVIAN FERREIRA GONCALVES BENTO MAZUY ABELARDO MACIA NETO ADEMARCIO NOGUEIRA MORAES ALEXANDRO DOS SANTOS ANDERSON MEADO DA SILVA ANTONIO MARCOS EUFLAUSINO CAETANO BRUNA PEREIRA GOMES CESAR EMANUEL FERREIRA SILVA CLEBER DANIEL DE OLIVEIRA ELENO CORREA DA SILVA ELISANGELA SOARES DA SILVA ELISEU AFONSO SOARES
+| ORD. | NOME | FUNÇÃO/INSTITUIÇÃO |
+| --- | --- | --- |
+| 1 | ALCIDES VALERIANO DE FARIA JÚNIOR | GENERAL DO EXÉRCITO BRASILEIRO - COMANDANTE DO COMANDO MILITAR D’OESTE |
+| 2 | ALESSANDRO VISACRO | CORONEL RR EXÉRCITO BRASILEIRO |
+| 3 | ALEXANDRE ROSA LUZ | PROMOTOR DE JUSTIÇA - 2ª PROMOTORIA DE JUSTIÇA DE RIO BRILHANTE/MPMS |
+| 4 | ANDREIA LUTZ CABRAL GARNES | PRESIDENTE DO FUNDO DE ASSISTÊNCIA FEMININA (FAF) |
+| 5 | CARLOS EDUARDO GIRÃO DE ARRUDA | CONTROLADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL (CGE-MS) |
+| 6 | CARLOS ROLEMBERG | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE SERGIPE |
+| 7 | CLÁDIO THOMAZ COELHO DE SOUZA | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO TOCANTINS |
+| 8 | CLEIDE BARCELOS DOS REIS RODRIGUES | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MINAS GERAIS |
+| 9 | DJALMA ROMUALDO SOUSA BRITO GALVÃO | TC PM DO RIO GRANDE DO NORTE |
+| 10 | DORIVAL RENATO PAVAN | DESEMBARGADOR PRESIDENTE DO TRIBUNAL DE JUSTIÇA MS |
+| 11 | EMERSON AUGUSTO SERAFIM | COMANDANTE - CONTRA-ALMIRANTE DO 6º DISTRITO NAVAL (COM6ºDN) - LADÁRIO/MS - MARINHA DO BRASIL |
+| 12 | ERIVELTO MOYSES TORRICO ALENCAR | SUPERINTENDENTE-ADJUNTO DA RECEITA FEDERAL |
+| 13 | FÁBIO PEREIRA DE LIMA | TC QOBM - COMANDANTE DO 6º GRUPAMENTO DE BOMBEIROS MILITAR |
+| 14 | FELIPE BLOS ORSI | PROMOTOR DE JUSTIÇA - MPMS |
+| 15 | GLAUBER ILTON DE SOUSA SOUTO | CORONEL COMANDANTE GERAL DA POLICIA MILITAR DO ESTADO DE RONDÔNIA |
+| 16 | GLAUCE ANSELMO CAVALLI | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE SÃO PAULO |
+| 17 | JANINE DE LIMA BRUNO | ASSESSOR NO DETRAN-MS |
+| 18 | JEFERSON FERNANDO GOMES PIO | CAP QOPM PMBA - SUB CMT CIPE CERRADO |
+| 19 | JOSE CARLOS HERCULANO GONÇALVES | 2º TEN QOBM - COMANDANTE 1º SGBM - 6º GBM CBMMS |
+| 20 | JOSÉ RONILDO DE SOUZA DA SILVA | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DA PARAÍBA |
+| 21 | KRISTIAM GOMES SIMÕES | PROMOTOR DE JUSTIÇA |
+| 22 | LAÉRCIO ALVES DE CARVALHO | REITOR DA UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL (UEMS) |
+| 23 | LETÍCIA OLIVEIRA DA SILVA MELLO | VICE-PRESIDENTE DO FUNDO DE ASSISTÊNCIA FEMININA (FAF) |
+| 24 | LILIANE LACERDA | DIRETORA EXECUTIVA DO INSTITUTO DAS ÁGUAS DA SERRA DA BODOQUENA |
+| 25 | LUIGI GUSTAVO SOARES PEREIRA | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO RIO GRANDE DO SUL |
+| 26 | LUÍS CÉSAR CLARO FREITAS | FUNCIONÁRIO CIVIL LOTADO NA DGPL/PMMS |
+| 27 | LUIZ TADEU BARBOSA SILVA | DESEMBARGADOR DO TRIBUNAL DE JUSTIÇA-MS |
+| 28 | MARCELO GUIMARÃES MARQUES | JUIZ DE DIREITO DA 2ª VARA CRIMINAL EM NAVIRAÍ-MS |
+| 29 | MARCIO ALLAN RODRIGUES ASSUNCAO | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO AMAPÁ |
+| 30 | MARCIO VASQUES THIBAU DE ALMEIDA | DESEMBARGADOR DO TRIBUNAL REGIONAL DO TRABALHO DA 24ª REGIÃO |
+| 31 | MARCOS ANDRÉ SANT ANA CARDOSO | PROMOTOR DE JUSTIÇA - MPMS |
+| 32 | MARLIZE MARTINS DERKOSKI | 3º SGT QPBM ASSESSORA DE GABINETE DO SECRETÁRIO-ADJUNTO DA SEJUSP |
+| 33 | RAFAEL ANTONIO MAUÁ TIMÓTEO | PROCURADOR DO ESTADO - COORDENADOR JURÍDICO DA CJUR-SEJUSP |
+| 34 | RAUL AUGUSTO APARECIDO SÁ RAMALHO | DIRETOR DA COLÔNIA PENAL AGRÍCOLA DE TRÊS LAGOAS-MS |
+| 35 | RICARDO BEVILAQUA MENDES | CORONEL AVIADOR - COMANDANTE DA BASE AÉREA DE CAMPO GRANDE (BACG) |
+| 36 | RIODO LOPES RUBIM | CORONEL - COMANDANTE DA POLÍCIA MILITAR DO ESTADO DO ESPÍRITO SANTO |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-1 de setembro de 2026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 100
 
-Diário Oficial Eletrônico n. 12.267 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89
+| 37 | ROMÃO AVILA MILHAN JUNIOR | PROCURADOR-GERAL DE JUSTIÇA DO MINISTÉRIO PÚBLICO DE MATO GROSSO DO SUL (MPMS) |
+| --- | --- | --- |
+| 38 | ROSALINA CRUZ CAVAGNOLL | PROMOTORA DE JUSTIÇA - MINISTÉRIO PUBLICO - MS |
+| 39 | SANDRA REGINA DA SILVA RIBEIRO ARTIOLI | DESEMBARGADORA DO TJMS |
+| 40 | SERGIO RICARDO NEVES DE ALMEIDA | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO PARÁ |
+| 41 | SYLVIO RICARDO CIUFFO GUERRA | CORONEL QOPM - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO RIO DE JANEIRO |
+| 42 | TIAGO MACEDO DOS SANTOS | DELEGADO DE POLÍCIA DE CLASSE ESPECIAL E SUPERINTENDENTE DE SEGURANÇA PÚBLICA DE MS |
+| 43 | VALDEANE ALVES OLIVEIRA | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE RORAIMA |
+| 44 | WALLACE GLEYDISON AMORIM DE SOUSA | CORONEL - COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DO MARANHÃO |
+| 45 | ZUMILSON CUSTÓDIO DA SILVA | DELEGADO DA ALFÂNDEGA - RECEITA FEDERAL CG MS |
 
-89579021 95140021 104468021 110058021 79516021 117229021 88278021 121033021 118864021 115632023 89666021 84044021 94212021 83539021 121505022 102725021 116245022 75275021 121534021 70568021 106397021 126731021 130889021 6424021 113983021 27291021 28050021 123778021 122185021 41544021 114848021 43957024 105198021 114303021 115900021 102906021 83339021 17751021 112206021 117360021 120168023 96833021 104541021 10526021 426937021 425352021 427386021 814053021
+TABELA II - MEDALHA DO MÉRITO AOS MILITARES ESTADUAIS DA CORPORAÇÃO PMMS
 
-1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM DESIG 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 3º SGT QPPM 3º SGT QPPM DESIG 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM CB QPPM CB QPPM CB QPPM SD QPPM (IN MEMORIAM)
-
-Página 101
-
-ELIZIANO FERREIRA ROCHA ENI JUSSIANE CABRAL MORAES TOMI GEORGE SANTOS DA SILVA JANINE VIEIRA CASTILHA JOÃO BARBOSA DE MORAIS FILHO JOÃO VICENTE PEREIRA JUNIOR LUIZ CARLOS DA SILVA LOPES LUIZ OCTAVIO BITTENCOURT DE CALAIS MILENA FLEITAS OJEDA NILDO JESUS DE SOUZA PAULO ROBERTO GAVILAN GARCIA WELLINGTON ANTONIO DE SOUSA ZILMAR MOYA EVERALDO PEREIRA AMADEU FREITAS BRITO BRUNA MARTINS DA SILVA ERISVALDO FALCAO DE OLIVEIRA GILSON MARCONES MATOS JAMES AMERICO DOS SANTOS JAQUELINE DE LIMA SILVA VALENCOELA JOSE APARECIDO DOS SANTOS XAVIER KARISSA SCARAMAL ALVES LUCAS MARCEL COMIM FONTES LUIS ANTONIO BOMFIM DOS REIS MARCELO FARIA FERNANDES DE SOUZA NATALINO VAZ DA SILVA PAULA MELINA DOS SANTOS FERRI SILVANA GOMES DE REZENDE LACERDA TIAGO BENITO FRIGOTTO SEGANFREDO VANDERLAN DA SILVA AMARAL ANDERSON SIQUEIRA APARECIDO LEMES RESENDE AURILIO SIMAO DE OLIVEIRA CELSO HENRIQUE YAMAZAKI CRISTIAN DAVID COLMAN LIMA CRISTIANE MERELES GONCALVES FABIANA LIMA DE OLIVEIRA FARIAS GUIDSON DE ALMEIDA SILVEIRA JOEL ALVES OSTEMBERG JOSÉ DENIVALDO DO NASCIMENTO ROQUE KLEBER DA SILVA FERREIRA LUIZ ALEXANDRE SANTANA FARIAS SIMONI MASCARENHAS MONTORO NOALE WAGNER FONSECA ALINE CARVALHO JERONYMO ANA PAULA PAZETO DA SILVA JACQUES ARUA GIARETA MONTOVANI MARCELO PIMENTA DA SILVA
-
-Campo Grande, 28 de agosto de 2026. EDUARDO CORRÊA RIEDEL Governador do Estado Republica-se por incorreção. Publicado no Diário Oficial nº 12.265, de 31 de agosto de 2026, páginas 79 a 82. DECRETO “P” Nº 846, DE 28 DE AGOSTO DE 2026. O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 7º do Regulamento para Outorga, Cerimonial e Entrega e Uso de Condecorações da Polícia Militar de Mato Grosso do Sul, provado pelo Decreto nº 1.089, de 12 de junho de 1981; no art. 6º do Decreto nº 1.540, de 25 de fevereiro de 1982, e homologando proposta do Comandante-Geral da Polícia Militar,
+| ORD. | MAT. | POSTO/GRAD. | NOME |
+| --- | --- | --- | --- |
+| 1 | 8671026 | CEL QOPM CONV | JULIO CESAR KOMIYAMA |
+| 2 | 105583021 | TC QOPM | EVANDRO PEREIRA FREIRE FERRAZ |
+| 3 | 92239021 | TC QOPM | JIDEVALDO DE SOUZA LIMA |
+| 4 | 99041021 | TC QOPM | JUCILENE SALES DA SILVA ORTALE |
+| 5 | 25934021 | TC QOPM | LUCIANO RODRIGO BARBOSA NOGUEIRA DE OLIVEIRA |
+| 6 | 100584023 | TC QOPM | MARIA APARECIDA ELEUTERIO DE ARRUDA |
+| 7 | 10442022 | TC QOPM | RENATO BAMBIL IMAI |
+| 8 | 43213021 | MAJ QOPM | DANIELLE PERETE DE FREITAS NEVES |
+| 9 | 7034021 | MAJ QOPM | NICKOLAS PERALTA BARROS DE ARAUJO |
+| 10 | 132310021 | MAJ QOPM | RAFAEL FERREIRA CAVALCANTE |
+| 11 | 115962021 | MAJ QOPM | THAMARA DE BRITO MOURA |
+| 12 | 91038021 | CAP QAOPM | ANDERSON ORTIZ DIAS |
+| 13 | 83020021 | 1º TEN QAOPM | ELSON SALINAS DE ARAGAO |
+| 14 | 96583021 | 1º TEN QAOPM | EVENY CRISTIANE LINO PARRELLA |
+| 15 | 33581022 | 1º TEN QAOPM | LUIZ CARLOS PEREIRA VIEIRA |
+| 16 | 78707021 | 1º TEN QAOPM | PATRICIA ALESSANDRA DE ALMEIDA FREIRES KOMIYAMA |
+| 17 | 118053021 | 1º TEN QAOPM | VALDINEIA SIQUEIRA DOS SANTOS |
+| 18 | 19993021 | 2º TEN QOPM | CICERO FABRINI DIAS ALMEIDA |
+| 19 | 556760-23 | 2º TEN CONV | CLÓVIS LIMA BORGES |
+| 20 | 70073021 | 2º TEN QAOPM | LUIZ ROGERIO SELASCO |
+| 21 | 87861021 | 2º TEN QAOPM CONV | MARCELINO BAEZ |
+| 22 | 118781021 | ST QPPM | ALZENIR ARCE ROMEIRO |
+| 23 | 76007021 | ST QPPM DESIG | ANDRE APARECIDO BARBOSA EXEVERRIA |
+| 24 | 90636021 | ST QPPM | CLEITON DA SILVA LIMA |
+| 25 | 34345021 | ST QPPM | GILSON CONTRIM DORVAL |
+| 26 | 114717022 | ST QPPM | LUIZ ANTONIO DE ARAUJO |
+| 27 | 122144021 | ST QPE 1/MUS | MARCELO PINTO DOS SANTOS |
+| 28 | 105078021 | ST QPPM | SIMONE RAIMUNDO ALEXANDRE |
+| 29 | 7804021 | ST QPPM | STEFANY LEWANDOVSKI GIMENES |
+| 30 | 110210021 | ST QPPM | VIVIAN FERREIRA GONCALVES BENTO MAZUY |
+| 31 | 80046021 | 1º SGT QPPM | ABELARDO MACIA NETO |
+| 32 | 110818021 | 1º SGT QPPM | ADEMARCIO NOGUEIRA MORAES |
+| 33 | 114823021 | 1º SGT QPPM | ALEXANDRO DOS SANTOS |
+| 34 | 20056021 | 1º SGT QPPM | ANDERSON MEADO DA SILVA |
+| 35 | 112702021 | 1º SGT QPPM | ANTONIO MARCOS EUFLAUSINO CAETANO |
+| 36 | 20482021 | 1º SGT QPPM | BRUNA PEREIRA GOMES |
+| 37 | 122214021 | 1º SGT QPPM | CESAR EMANUEL FERREIRA SILVA |
+| 38 | 130690021 | 1º SGT QPPM | CLEBER DANIEL DE OLIVEIRA |
+| 39 | 111832021 | 1º SGT QPPM | ELENO CORREA DA SILVA |
+| 40 | 117787021 | 1º SGT QPPM | ELISANGELA SOARES DA SILVA |
+| 41 | 128048021 | 1º SGT QPPM | ELISEU AFONSO SOARES |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 101
 
-1 de setembro de 2026
+| 42 | 89579021 | 1º SGT QPPM | ELIZIANO FERREIRA ROCHA |
+| --- | --- | --- | --- |
+| 43 | 95140021 | 1º SGT QPPM | ENI JUSSIANE CABRAL MORAES TOMI |
+| 44 | 104468021 | 1º SGT QPPM | GEORGE SANTOS DA SILVA |
+| 45 | 110058021 | 1º SGT QPPM DESIG | JANINE VIEIRA CASTILHA |
+| 46 | 79516021 | 1º SGT QPPM | JOÃO BARBOSA DE MORAIS FILHO |
+| 47 | 117229021 | 1º SGT QPPM | JOÃO VICENTE PEREIRA JUNIOR |
+| 48 | 88278021 | 1º SGT QPPM | LUIZ CARLOS DA SILVA LOPES |
+| 49 | 121033021 | 1º SGT QPPM | LUIZ OCTAVIO BITTENCOURT DE CALAIS |
+| 50 | 118864021 | 1º SGT QPPM | MILENA FLEITAS OJEDA |
+| 51 | 115632023 | 1º SGT QPPM | NILDO JESUS DE SOUZA |
+| 52 | 89666021 | 1º SGT QPPM | PAULO ROBERTO GAVILAN GARCIA |
+| 53 | 84044021 | 1º SGT QPPM | WELLINGTON ANTONIO DE SOUSA |
+| 54 | 94212021 | 1º SGT QPPM | ZILMAR MOYA |
+| 55 | 83539021 | 1º SGT QPPM | EVERALDO PEREIRA |
+| 56 | 121505022 | 2º SGT QPPM | AMADEU FREITAS BRITO |
+| 57 | 102725021 | 2º SGT QPPM | BRUNA MARTINS DA SILVA |
+| 58 | 116245022 | 2º SGT QPPM | ERISVALDO FALCAO DE OLIVEIRA |
+| 59 | 75275021 | 2º SGT QPPM | GILSON MARCONES MATOS |
+| 60 | 121534021 | 2º SGT QPPM | JAMES AMERICO DOS SANTOS |
+| 61 | 70568021 | 2º SGT QPPM | JAQUELINE DE LIMA SILVA VALENCOELA |
+| 62 | 106397021 | 2º SGT QPPM | JOSE APARECIDO DOS SANTOS XAVIER |
+| 63 | 126731021 | 2º SGT QPPM | KARISSA SCARAMAL ALVES |
+| 64 | 130889021 | 2º SGT QPPM | LUCAS MARCEL COMIM FONTES |
+| 65 | 6424021 | 2º SGT QPPM | LUIS ANTONIO BOMFIM DOS REIS |
+| 66 | 113983021 | 2º SGT QPPM | MARCELO FARIA FERNANDES DE SOUZA |
+| 67 | 27291021 | 2º SGT QPPM | NATALINO VAZ DA SILVA |
+| 68 | 28050021 | 2º SGT QPPM | PAULA MELINA DOS SANTOS FERRI |
+| 69 | 123778021 | 2º SGT QPPM | SILVANA GOMES DE REZENDE LACERDA |
+| 70 | 122185021 | 2º SGT QPPM | TIAGO BENITO FRIGOTTO SEGANFREDO |
+| 71 | 41544021 | 2º SGT QPPM | VANDERLAN DA SILVA AMARAL |
+| 72 | 114848021 | 3º SGT QPPM | ANDERSON SIQUEIRA |
+| 73 | 43957024 | 3º SGT QPPM DESIG | APARECIDO LEMES RESENDE |
+| 74 | 105198021 | 3º SGT QPPM | AURILIO SIMAO DE OLIVEIRA |
+| 75 | 114303021 | 3º SGT QPPM | CELSO HENRIQUE YAMAZAKI |
+| 76 | 115900021 | 3º SGT QPPM | CRISTIAN DAVID COLMAN LIMA |
+| 77 | 102906021 | 3º SGT QPPM | CRISTIANE MERELES GONCALVES |
+| 78 | 83339021 | 3º SGT QPPM | FABIANA LIMA DE OLIVEIRA FARIAS |
+| 79 | 17751021 | 3º SGT QPPM | GUIDSON DE ALMEIDA SILVEIRA |
+| 80 | 112206021 | 3º SGT QPPM | JOEL ALVES OSTEMBERG |
+| 81 | 117360021 | 3º SGT QPPM | JOSÉ DENIVALDO DO NASCIMENTO ROQUE |
+| 82 | 120168023 | 3º SGT QPPM | KLEBER DA SILVA FERREIRA |
+| 83 | 96833021 | 3º SGT QPPM | LUIZ ALEXANDRE SANTANA FARIAS |
+| 84 | 104541021 | 3º SGT QPPM | SIMONI MASCARENHAS MONTORO NOALE |
+| 85 | 10526021 | 3º SGT QPPM | WAGNER FONSECA |
+| 86 | 426937021 | CB QPPM | ALINE CARVALHO JERONYMO |
+| 87 | 425352021 | CB QPPM | ANA PAULA PAZETO DA SILVA JACQUES |
+| 88 | 427386021 | CB QPPM | ARUA GIARETA MONTOVANI |
+| 89 | 814053021 | SD QPPM (IN MEMORIAM) | MARCELO PIMENTA DA SILVA |
 
-Página 102
+Campo Grande, 28 de agosto de 2026.
 
-nos termos da ATA Nº 004/CAM/PMMS/2026, de 17 de agosto de 2026, acostada ao NUP nº 31.155.774-2026, de 29 de julho de 2026, R E S O L V E: Conceder a MEDALHA DA INSÍGNIA DO MÉRITO, criada pelo Decreto nº 1.540, de 25 de fevereiro de 1982, às autoridades civis e militares nominadas nas Tabelas I e II, por terem prestado relevantes serviços a Polícia Militar deste Estado: TABELA I - MEDALHA INSÍGNIA DO MÉRITO ÀS AUTORIDADES CIVIS E MILITARES DE OUTRAS FORÇAS ORD. 1 2 3
+EDUARDO CORRÊA RIEDEL
 
-NOME ALBINO COIMBRA NETO ALEXSANDRO PEREIRA DE CARVALHO ANDRÉ KIYOSHI HARADA
+Governador do Estado
 
-CARLOS ALBERTO PEREIRA
+Republica-se por incorreção. Publicado no Diário Oficial nº 12.265, de 31 de agosto de 2026, páginas 79 a 82.
 
-5 6 7
+DECRETO “P” Nº 846, DE 28 DE AGOSTO DE 2026.
 
-EDUARDO RODRIGUES MENDES MACIEL ÉLCIO FÉLIX D’ANGELO ELIVELTO DE OLIVEIRA DA SILVA
+O GOVERNADOR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, e tendo em vista o disposto no art. 7º do Regulamento para Outorga, Cerimonial e Entrega e Uso de Condecorações da Polícia Militar de Mato Grosso do Sul, provado pelo Decreto nº 1.089, de 12 de junho de 1981; no art. 6º do Decreto nº 1.540, de 25 de fevereiro de 1982, e homologando proposta do Comandante-Geral da Polícia Militar,
 
-ELTON ALVES DE SÁ JUNIOR
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-ERICK ANDRÉS CALVIMONTES DÍAZ
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 102
 
-10
+nos termos da ATA Nº 004/CAM/PMMS/2026, de 17 de agosto de 2026, acostada ao NUP nº 31.155.774-2026, de 29 de julho de 2026,
 
-FÁBIO TAVANO DONATO
+R E S O L V E:
 
-11
+Conceder a MEDALHA DA INSÍGNIA DO MÉRITO, criada pelo Decreto nº 1.540, de 25 de fevereiro de 1982, às autoridades civis e militares nominadas nas Tabelas I e II, por terem prestado relevantes serviços a Polícia Militar deste Estado:
 
-FABRICIO DIAS DOS SANTOS
+TABELA I - MEDALHA INSÍGNIA DO MÉRITO ÀS AUTORIDADES CIVIS E MILITARES DE OUTRAS FORÇAS
 
-12 13
-
-FELIPE DOS SANTOS SIQUEIRA STERSA FILLIPE ARAUJO IZÍDIO PEREIRA
-
-14
-
-HÉLIO AUGUSTO POLI DE SOUZA
-
-15
-
-JHONNY ENRIQUE COCA GUAMAN
-
-16 17
-
-JULIANO LUIZ PEREIRA LAURA ALVES LAGROTA
-
-18 19
-
-LENNON SABINO DE LIMA LIMBERT ROJAS TOLEDO
-
-20
-
-LUIZ TIBÉRIO PEREIRA LEITE
-
-21
-
-MARCOS ALEX VERA DE OLIVEIRA
-
-22 23
-
-MIGUEL FERREIRA LIMA FILHO MILBEN HIGOR LARA QUINTEROS
-
-24
-
-OROZIMBO DE PAULA JUNIOR
-
-25
-
-PAULO SÉRGIO VITAL DA CRUZ
-
-26 27
-
-PEDRO GUIMARÃES RAMALHO PRISCILA GONÇALVES SEGOVIA HERCULANO
-
-28 29
-
-VICTOR HUGO SELESQUE COSTA WALTER BRENO SALAZAR
-
-FUNÇÃO/INSTITUIÇÃO JUIZ AUDITOR DA AUDITORIA MILITAR DELEGADO DE POLÍCIA FEDERAL – POLÍCIA FEDERAL PERITO CRIMINAL DE CLASSE ESPECIAL - SEJUSP/CGP - UNIDADE REGIONAL DE PERÍCIAS E IDENTIFICAÇÃO DE DOURADOS PÁROCO DA PARÓQUIA IMACULADO CORAÇÃO DE MARIA AGENTE DE POLÍCIA FEDERAL PROMOTOR DE JUSTIÇA PRESIDENTE DO CONSELHO DE SEGURANÇA DE ANGÉLICA-MS DELEGADO TITULAR DAIJI - POLÍCIA CIVIL DE CORUMBA-MS DIRECTOR REGIONAL FELCC (FUERZA ESPECIAL DE LUCHA CONTRA EL CRIMEN - POLICIA BOLIVIANA SUPERINTENDENTE E CHEFE DO CERIMONIAL DO GOVERNO DO ESTADO DE MS (SEGOV) DELEGADO REGIONAL - POLÍCIA CIVIL DE CORUMBÁMS AGENTE DE POLÍCIA FEDERAL - CORUMBÁ MS DELEGADO TITULAR 1ª DP - POLÍCIA CIVIL DE CORUMBÁ-MS TC EB COMANDANTE DO 9º BE CMB - 9º BATALHÃO DE ENGENHARIA DE COMBATE CNL. MSC. CAD. - DIRECTOR DPTAL. FUERZA ESPECIAL DE LUCHA CONTRA EL CRIMEN. SC FUERZA ESPECIAL DE LUCHA CONTRA EL CRIMEN JUIZ DE DIREITO - TJMS PROMOTORA PÚBLICA - 1ª PROMOTORIA DE JUSTIÇA DE JARDIM-MS CAP BM CHEFE DA 1ª SEÇÃO / EM / 6º GBM - CBMMS INVESTIGADOR DEL D.A.C.I. FELCC - FUERZA ESPECIAL DE LUCHA CONTRA EL CRIMEN CEL PMPB DIRETOR DEPARTAMENTO DE INTELIGÊNCIA PROCURADOR DE JUSTIÇA - COORD. ATIV. DE SEGURANÇA INSTITUCIONAL - MPMS PADRE/PÁROCO DA PARÓQUIA CRISTO BOM PASTOR CORONEL MSC. CAD (COMANDO Y ALTA DIRECCIÓN) OMANDANTE DE FRONTERA POLICIAL POLICIA BOLIVIANA PADRE/PÁROCO DA PARÓQUIA NOSSA SENHORA AUXILIADORA PÁROCO - SANTUÁRIO NOSSA SENHORA DA ABADIA CG - MS DELEGADO DE POLÍCIA - PC MS TEN BM - ANALISTA - DIRETORIA DE APOIO LOGÍSTICO - CBMMS AGENTE DE POLÍCIA CIENTÍFICA - CORUMBÁ-MS PERITO MÉDICO LEGISTA - POLÍCIA CIENTÍFICA DE CORUMBÁ-MS
+| ORD. | NOME | FUNÇÃO/INSTITUIÇÃO |
+| --- | --- | --- |
+| 1 | ALBINO COIMBRA NETO | JUIZ AUDITOR DA AUDITORIA MILITAR |
+| 2 | ALEXSANDRO PEREIRA DE CARVALHO | DELEGADO DE POLÍCIA FEDERAL – POLÍCIA FEDERAL |
+| 3 | ANDRÉ KIYOSHI HARADA | PERITO CRIMINAL DE CLASSE ESPECIAL - SEJUSP/CGP - UNIDADE REGIONAL DE PERÍCIAS E IDENTIFICAÇÃO DE DOURADOS |
+| 4 | CARLOS ALBERTO PEREIRA | PÁROCO DA PARÓQUIA IMACULADO CORAÇÃO DE MARIA |
+| 5 | EDUARDO RODRIGUES MENDES MACIEL | AGENTE DE POLÍCIA FEDERAL |
+| 6 | ÉLCIO FÉLIX D’ANGELO | PROMOTOR DE JUSTIÇA |
+| 7 | ELIVELTO DE OLIVEIRA DA SILVA | PRESIDENTE DO CONSELHO DE SEGURANÇA DE ANGÉLICA-MS |
+| 8 | ELTON ALVES DE SÁ JUNIOR | DELEGADO TITULAR DAIJI - POLÍCIA CIVIL DE CORUMBA-MS |
+| 9 | ERICK ANDRÉS CALVIMONTES DÍAZ | DIRECTOR REGIONAL FELCC (FUERZA ESPECIAL DE LUCHA CONTRA EL CRIMEN - POLICIA BOLIVIANA |
+| 10 | FÁBIO TAVANO DONATO | SUPERINTENDENTE E CHEFE DO CERIMONIAL DO GOVERNO DO ESTADO DE MS (SEGOV) |
+| 11 | FABRICIO DIAS DOS SANTOS | DELEGADO REGIONAL - POLÍCIA CIVIL DE CORUMBÁ- MS |
+| 12 | FELIPE DOS SANTOS SIQUEIRA STERSA | AGENTE DE POLÍCIA FEDERAL - CORUMBÁ MS |
+| 13 | FILLIPE ARAUJO IZÍDIO PEREIRA | DELEGADO TITULAR 1ª DP - POLÍCIA CIVIL DE CORUMBÁ-MS |
+| 14 | HÉLIO AUGUSTO POLI DE SOUZA | TC EB COMANDANTE DO 9º BE CMB - 9º BATALHÃO DE ENGENHARIA DE COMBATE |
+| 15 | JHONNY ENRIQUE COCA GUAMAN | CNL. MSC. CAD. - DIRECTOR DPTAL. FUERZA ESPECIAL DE LUCHA CONTRA EL CRIMEN. SC - FUERZA ESPECIAL DE LUCHA CONTRA EL CRIMEN |
+| 16 | JULIANO LUIZ PEREIRA | JUIZ DE DIREITO - TJMS |
+| 17 | LAURA ALVES LAGROTA | PROMOTORA PÚBLICA - 1ª PROMOTORIA DE JUSTIÇA DE JARDIM-MS |
+| 18 | LENNON SABINO DE LIMA | CAP BM CHEFE DA 1ª SEÇÃO / EM / 6º GBM - CBMMS |
+| 19 | LIMBERT ROJAS TOLEDO | INVESTIGADOR DEL D.A.C.I. FELCC - FUERZA ESPECIAL DE LUCHA CONTRA EL CRIMEN |
+| 20 | LUIZ TIBÉRIO PEREIRA LEITE | CEL PMPB DIRETOR - DEPARTAMENTO DE INTELIGÊNCIA |
+| 21 | MARCOS ALEX VERA DE OLIVEIRA | PROCURADOR DE JUSTIÇA - COORD. ATIV. DE SEGURANÇA INSTITUCIONAL - MPMS |
+| 22 | MIGUEL FERREIRA LIMA FILHO | PADRE/PÁROCO DA PARÓQUIA CRISTO BOM PASTOR |
+| 23 | MILBEN HIGOR LARA QUINTEROS | CORONEL MSC. CAD (COMANDO Y ALTA DIRECCIÓN) OMANDANTE DE FRONTERA POLICIAL POLICIA BOLIVIANA |
+| 24 | OROZIMBO DE PAULA JUNIOR | PADRE/PÁROCO DA PARÓQUIA NOSSA SENHORA AUXILIADORA |
+| 25 | PAULO SÉRGIO VITAL DA CRUZ | PÁROCO - SANTUÁRIO NOSSA SENHORA DA ABADIA CG - MS |
+| 26 | PEDRO GUIMARÃES RAMALHO | DELEGADO DE POLÍCIA - PC MS |
+| 27 | PRISCILA GONÇALVES SEGOVIA HERCULANO | TEN BM - ANALISTA - DIRETORIA DE APOIO LOGÍSTICO - CBMMS |
+| 28 | VICTOR HUGO SELESQUE COSTA | AGENTE DE POLÍCIA CIENTÍFICA - CORUMBÁ-MS |
+| 29 | WALTER BRENO SALAZAR | PERITO MÉDICO LEGISTA - POLÍCIA CIENTÍFICA DE CORUMBÁ-MS |
 
 TABELA II - MEDALHA INSÍGNIA DO MÉRITO AOS MILITARES ESTADUAIS DA CORPORAÇÃO PMMS
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 ORD. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 103
 
-MAT. 47207022 36844021 127470021 54014021 31701021 96784021 129629021 20748021 13087021 102215021 128319021 121936021 485314021 123044021 10323021 485854021 40297021 485489021 484591021 47718021 120135021 121612021 156024 431942023 484650021 400771022 106821021 468056023 424825021 484552021 485755021 457925021 483802021 425561021 134174021 97045021 490575021 102047022 107738021 131514021 132572021 122097021 127090022 77813021 98363021 109718021 121049022 125664021 118411021 30901021 126588022 120019021 89059021 87723021 117632021
-
-POSTO/GRAD. TC QOPM CONV TC QOPM MAJ QOPM CAP QOPM CAP QOPM CAP QOPM CAP QOPM CAP QOPM CAP QOPM CAP QOPM CAP QOPM CAP QOPM CAP QOS-1 M&O CAP QOPM CAP QOPM 1º TEN QOS-2/MPR 1º TEN QOPM 1º TEN QOPM 1º TEN QOPM 1º TEN QOPM 1º TEN QAOPM 1º TEN QOPM 1º TEN QOPM 1º TEN QOPM 1º TEN QOPM 1º TEN QOPM 1º TEN QAOPM 1º TEN QOPM 1º TEN QOPM 1º TEN QOPM 1º TEN QOS-1 M&O 2º TEN QOPM 2º TEN QOPM 2º TEN QOPM 2º TEN QOPM 2º TEN QOPM 2º TEN QOPM ST QPPM AGREG ST QPPM ST QPPM ST QPPM ST QPPM ST QPPM ST QPPM ST QPPM ST QPPM ST QPPM ST QPPM ST QPPM ST QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM
-
-1 de setembro de 2026
-
-Página 103
-
-NOME AMAVEL BRANDAO JUNIOR WELLINGTON LOPES LAFAYETTE JULIAO MAYCON POSTAL BRUNO TORMIN DE FREITAS LEMES CLEYTON ALAN CLEMENTE JOÃO BATISTA MOREIRA JOELSON NOBRE LIMEIRA LAZZARI LETICIA MICHELE ESCOBAR DO ESPIRITO SANTO LUIZ GUSTAVO MORANDI MARCELA COCA GONÇALVES MIRNA GREFF LILI ALMEIDA RODINEY RIBEIRO DE VASCONCELLOS VICTOR GREVE GOES WELLINGTON LUIZ PERALTA CUENCA WILLIAN DOS SANTOS GARCIA BEATRIZ RAMOS BERTOZZO EDMAR MIANI BATISTA ELEOMAR PEREIRA DE SOUSA FILHO ENEU SILVEIRA FETT DE MAGALHÃES JULIEN MARCOS BONFA DE JESUS LAURA RODRIGUES VEIGA LAURO AUGUSTO SANTANNA DE SOUZA MAIKE MIKIO NAGATOMO PEDRO HENRIQUE POGGIO QUARESMA NUNES VIDAL PRISCILA RODIGUERO RAUNI DA SILVA PIRES ROBERSON DE OLIVEIRA SOUZA THAIS LECHUGA GUIMARÃES MUNHOZ THIAGO RODRIGO DE SAUL TÚLIO FERNANDES ALVARENGA VITOR HUGO KUSSUMOTO JESSICA DE LURDES NASCIMENTO JÉSSICA DE MOURA MARTINS LUIZ BERTINE ALVES FILHO MARCELO ROSARIO GARCIA NICKY FELIX CAVANA RODOLFO SIQUEIRA CARDOSO ALASSON LUIZ INACIO DE ALVARENGA ANTONIO DE OLIVEIRA ARIANE ZANIRATO CONTINI CARLOS JOSE DE OLIVEIRA JUNIOR CAROLINA DE OLIVEIRA CURI ELIZALDO MARCIO FRANCO SILVA FERNANDA CARDOSO DE ARANTES MACEDO FERNANDO SANTOS DE MELO IRAN CORREA VIGUE MARCOS TOSHIO MIKURI PAULO SERGIO FRANCA JUNIOR RODRIGO GAMARRA THIAGO FRANCISCO BARBOZA DE MELLO ANDREY DA CRUZ MILAN CLEITON DELMONDE DE SOUZA EDSON APARECIDO CEZAR EDUARDO GUEDES DA SILVA EMERSON LOPES CATELAN
+| ORD. | MAT. | POSTO/GRAD. | NOME |
+| --- | --- | --- | --- |
+| 1 | 47207022 | TC QOPM CONV | AMAVEL BRANDAO JUNIOR |
+| 2 | 36844021 | TC QOPM | WELLINGTON LOPES LAFAYETTE JULIAO |
+| 3 | 127470021 | MAJ QOPM | MAYCON POSTAL |
+| 4 | 54014021 | CAP QOPM | BRUNO TORMIN DE FREITAS LEMES |
+| 5 | 31701021 | CAP QOPM | CLEYTON ALAN CLEMENTE |
+| 6 | 96784021 | CAP QOPM | JOÃO BATISTA MOREIRA |
+| 7 | 129629021 | CAP QOPM | JOELSON NOBRE LIMEIRA LAZZARI |
+| 8 | 20748021 | CAP QOPM | LETICIA MICHELE ESCOBAR DO ESPIRITO SANTO |
+| 9 | 13087021 | CAP QOPM | LUIZ GUSTAVO MORANDI |
+| 10 | 102215021 | CAP QOPM | MARCELA COCA GONÇALVES |
+| 11 | 128319021 | CAP QOPM | MIRNA GREFF LILI ALMEIDA |
+| 12 | 121936021 | CAP QOPM | RODINEY RIBEIRO DE VASCONCELLOS |
+| 13 | 485314021 | CAP QOS-1 M&amp;O | VICTOR GREVE GOES |
+| 14 | 123044021 | CAP QOPM | WELLINGTON LUIZ PERALTA CUENCA |
+| 15 | 10323021 | CAP QOPM | WILLIAN DOS SANTOS GARCIA |
+| 16 | 485854021 | 1º TEN QOS-2/MPR | BEATRIZ RAMOS BERTOZZO |
+| 17 | 40297021 | 1º TEN QOPM | EDMAR MIANI BATISTA |
+| 18 | 485489021 | 1º TEN QOPM | ELEOMAR PEREIRA DE SOUSA FILHO |
+| 19 | 484591021 | 1º TEN QOPM | ENEU SILVEIRA FETT DE MAGALHÃES |
+| 20 | 47718021 | 1º TEN QOPM | JULIEN MARCOS BONFA DE JESUS |
+| 21 | 120135021 | 1º TEN QAOPM | LAURA RODRIGUES VEIGA |
+| 22 | 121612021 | 1º TEN QOPM | LAURO AUGUSTO SANTANNA DE SOUZA |
+| 23 | 156024 | 1º TEN QOPM | MAIKE MIKIO NAGATOMO |
+| 24 | 431942023 | 1º TEN QOPM | PEDRO HENRIQUE POGGIO QUARESMA NUNES VIDAL |
+| 25 | 484650021 | 1º TEN QOPM | PRISCILA RODIGUERO |
+| 26 | 400771022 | 1º TEN QOPM | RAUNI DA SILVA PIRES |
+| 27 | 106821021 | 1º TEN QAOPM | ROBERSON DE OLIVEIRA SOUZA |
+| 28 | 468056023 | 1º TEN QOPM | THAIS LECHUGA GUIMARÃES MUNHOZ |
+| 29 | 424825021 | 1º TEN QOPM | THIAGO RODRIGO DE SAUL |
+| 30 | 484552021 | 1º TEN QOPM | TÚLIO FERNANDES ALVARENGA |
+| 31 | 485755021 | 1º TEN QOS-1 M&amp;O | VITOR HUGO KUSSUMOTO |
+| 32 | 457925021 | 2º TEN QOPM | JESSICA DE LURDES NASCIMENTO |
+| 33 | 483802021 | 2º TEN QOPM | JÉSSICA DE MOURA MARTINS |
+| 34 | 425561021 | 2º TEN QOPM | LUIZ BERTINE ALVES FILHO |
+| 35 | 134174021 | 2º TEN QOPM | MARCELO ROSARIO GARCIA |
+| 36 | 97045021 | 2º TEN QOPM | NICKY FELIX CAVANA |
+| 37 | 490575021 | 2º TEN QOPM | RODOLFO SIQUEIRA CARDOSO |
+| 38 | 102047022 | ST QPPM AGREG | ALASSON LUIZ INACIO DE ALVARENGA |
+| 39 | 107738021 | ST QPPM | ANTONIO DE OLIVEIRA |
+| 40 | 131514021 | ST QPPM | ARIANE ZANIRATO CONTINI |
+| 41 | 132572021 | ST QPPM | CARLOS JOSE DE OLIVEIRA JUNIOR |
+| 42 | 122097021 | ST QPPM | CAROLINA DE OLIVEIRA CURI |
+| 43 | 127090022 | ST QPPM | ELIZALDO MARCIO FRANCO SILVA |
+| 44 | 77813021 | ST QPPM | FERNANDA CARDOSO DE ARANTES MACEDO |
+| 45 | 98363021 | ST QPPM | FERNANDO SANTOS DE MELO |
+| 46 | 109718021 | ST QPPM | IRAN CORREA VIGUE |
+| 47 | 121049022 | ST QPPM | MARCOS TOSHIO MIKURI |
+| 48 | 125664021 | ST QPPM | PAULO SERGIO FRANCA JUNIOR |
+| 49 | 118411021 | ST QPPM | RODRIGO GAMARRA |
+| 50 | 30901021 | ST QPPM | THIAGO FRANCISCO BARBOZA DE MELLO |
+| 51 | 126588022 | 1º SGT QPPM | ANDREY DA CRUZ MILAN |
+| 52 | 120019021 | 1º SGT QPPM | CLEITON DELMONDE DE SOUZA |
+| 53 | 89059021 | 1º SGT QPPM | EDSON APARECIDO CEZAR |
+| 54 | 87723021 | 1º SGT QPPM | EDUARDO GUEDES DA SILVA |
+| 55 | 117632021 | 1º SGT QPPM | EMERSON LOPES CATELAN |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 104
 
-19602021 74048021 94022021 132435021 122419021 49924025 130241021 84676021 124710021 120857021 77948021 119112021 98202021 129745022 128308021 124304022 48037021 77093021 75494021 5960021 106974022 27083021 83998021 113113021 80041021 19352021 112124021 113765021 118059021 59049021 126698021 78638021 6903021 113097023 26309021 5616021 26152021 133226021 128271021 129799021 96693021 120609022 6464021 26999021 127235021 130083021 102858021 106425021 130740021 11840021 45645021 17354021 434069021 86450021 101074021 126436021
-
-1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM 1º SGT QPPM DESIG 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM AGREG 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 2º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM 3º SGT QPPM CB QPPM CB QPPM CB QPPM CB QPPM CB QPPM
-
-1 de setembro de 2026
-
-Página 104
-
-JOSIMAR KUHN MAURICIO VILALBA DE OLIVEIRA MILTON CESAR MACHADO RODRIGO CALDERAO DA SILVA ROSANA ARAUJO FIGUEIREDO ROSANGELA APARECIDA DE SOUZA ADRIANO JOSÉ DA SILVA ARAÚJO ALEX SANDER FERREIRA DE SOUZA ANDERSON VEIRA RAMOS ANTONIO BARBOSA DOS REIS ANTÔNIO VANDERLEI FERREIRA DE OLIVEIRA ARNALDO HENRIQUE VIEIRA ASSIS TRINDADE DA CUNHA JUNIOR CARLOS ROGERIO DA SILVA OLIVEIRA CLEBER GOULART ATHAYDE CLEYTON PEREIRA CARDOSO FERNANDA CHAVES DA SILVA GELSON VIEIRA BATISTA JUNIOR GUSTAVO DE ANDRADE BELTRÃO IRAN RODRIGUES GONZAGA JÚNIOR JEFFERSON DE SOUZA SIRIANO LUIZ RENATO BARBOSA DE OLIVEIRA MARCIA CECILIA DOS SANTOS MARCIANO SOARES DE LIMA ORLANDO JUNIOR DE SOUZA FRANCA RODOLFO BACH DE SANTANA RODRIGO PEREIRA DE FREITAS RONALD DE SOUZA GOMES DA SILVA VINICIUS DE OLIVEIRA WALDINEIS FERNANDES AFONSO ADEILSON DO AMARAL PIRES ALESSANDRO LUIZ MORAES CARLA ALINE SANTOS AGUIAR CARLOS IDELFONSO DA SILVA DIAMES QUINTANA DIEGO GUSMÃO GEDRO DIEGO ROBERTO ROSSI EVA IRIS CRISTOVAO DE SOUZA GARCIA JACY GERALDO QUEIROZ JOCIMARA ROSALIA SEVERINO JOSE ROBERTO DA CRUZ ARAUJO KLEBER GOMES DE SOUZA LUÍS WILLIAN RODRIGUES DE ALMEIDA MEIRA LUIZ ALBERTO ANTONIETO MARCOS MAURICIO PEREIRA DA SILVA MIGUEL TOMICHAS NETO NAERCIO NEVES MONTOVANI PAULO CEZAR DOS SANTOS MAIDANA ROBERTO GUIMARAES VIEIRA RODRIGO PLAZZA DOS ANJOS TIAGO HENRIQUE JACOBS ALEXSANDRO RICARDO ALMEIDA DANIELI DE OLIVEIRA SILVA HIGOR ANDRÉ QUEIROZ ALVES ITAMAR DE JESUS MONTEIRO JANAÍNA MATIAS DE OLIVEIRA
+| 56 | 19602021 | 1º SGT QPPM | JOSIMAR KUHN |
+| --- | --- | --- | --- |
+| 57 | 74048021 | 1º SGT QPPM | MAURICIO VILALBA DE OLIVEIRA |
+| 58 | 94022021 | 1º SGT QPPM | MILTON CESAR MACHADO |
+| 59 | 132435021 | 1º SGT QPPM | RODRIGO CALDERAO DA SILVA |
+| 60 | 122419021 | 1º SGT QPPM | ROSANA ARAUJO FIGUEIREDO |
+| 61 | 49924025 | 1º SGT QPPM DESIG | ROSANGELA APARECIDA DE SOUZA |
+| 62 | 130241021 | 2º SGT QPPM | ADRIANO JOSÉ DA SILVA ARAÚJO |
+| 63 | 84676021 | 2º SGT QPPM | ALEX SANDER FERREIRA DE SOUZA |
+| 64 | 124710021 | 2º SGT QPPM | ANDERSON VEIRA RAMOS |
+| 65 | 120857021 | 2º SGT QPPM | ANTONIO BARBOSA DOS REIS |
+| 66 | 77948021 | 2º SGT QPPM AGREG | ANTÔNIO VANDERLEI FERREIRA DE OLIVEIRA |
+| 67 | 119112021 | 2º SGT QPPM | ARNALDO HENRIQUE VIEIRA |
+| 68 | 98202021 | 2º SGT QPPM | ASSIS TRINDADE DA CUNHA JUNIOR |
+| 69 | 129745022 | 2º SGT QPPM | CARLOS ROGERIO DA SILVA OLIVEIRA |
+| 70 | 128308021 | 2º SGT QPPM | CLEBER GOULART ATHAYDE |
+| 71 | 124304022 | 2º SGT QPPM | CLEYTON PEREIRA CARDOSO |
+| 72 | 48037021 | 2º SGT QPPM | FERNANDA CHAVES DA SILVA |
+| 73 | 77093021 | 2º SGT QPPM | GELSON VIEIRA BATISTA JUNIOR |
+| 74 | 75494021 | 2º SGT QPPM | GUSTAVO DE ANDRADE BELTRÃO |
+| 75 | 5960021 | 2º SGT QPPM | IRAN RODRIGUES GONZAGA JÚNIOR |
+| 76 | 106974022 | 2º SGT QPPM | JEFFERSON DE SOUZA SIRIANO |
+| 77 | 27083021 | 2º SGT QPPM | LUIZ RENATO BARBOSA DE OLIVEIRA |
+| 78 | 83998021 | 2º SGT QPPM | MARCIA CECILIA DOS SANTOS |
+| 79 | 113113021 | 2º SGT QPPM | MARCIANO SOARES DE LIMA |
+| 80 | 80041021 | 2º SGT QPPM | ORLANDO JUNIOR DE SOUZA FRANCA |
+| 81 | 19352021 | 2º SGT QPPM | RODOLFO BACH DE SANTANA |
+| 82 | 112124021 | 2º SGT QPPM | RODRIGO PEREIRA DE FREITAS |
+| 83 | 113765021 | 2º SGT QPPM | RONALD DE SOUZA GOMES DA SILVA |
+| 84 | 118059021 | 2º SGT QPPM | VINICIUS DE OLIVEIRA |
+| 85 | 59049021 | 2º SGT QPPM | WALDINEIS FERNANDES AFONSO |
+| 86 | 126698021 | 3º SGT QPPM | ADEILSON DO AMARAL PIRES |
+| 87 | 78638021 | 3º SGT QPPM | ALESSANDRO LUIZ MORAES |
+| 88 | 6903021 | 3º SGT QPPM | CARLA ALINE SANTOS AGUIAR |
+| 89 | 113097023 | 3º SGT QPPM | CARLOS IDELFONSO DA SILVA |
+| 90 | 26309021 | 3º SGT QPPM | DIAMES QUINTANA |
+| 91 | 5616021 | 3º SGT QPPM | DIEGO GUSMÃO GEDRO |
+| 92 | 26152021 | 3º SGT QPPM | DIEGO ROBERTO ROSSI |
+| 93 | 133226021 | 3º SGT QPPM | EVA IRIS CRISTOVAO DE SOUZA GARCIA |
+| 94 | 128271021 | 3º SGT QPPM | JACY GERALDO QUEIROZ |
+| 95 | 129799021 | 3º SGT QPPM | JOCIMARA ROSALIA SEVERINO |
+| 96 | 96693021 | 3º SGT QPPM | JOSE ROBERTO DA CRUZ ARAUJO |
+| 97 | 120609022 | 3º SGT QPPM | KLEBER GOMES DE SOUZA |
+| 98 | 6464021 | 3º SGT QPPM | LUÍS WILLIAN RODRIGUES DE ALMEIDA MEIRA |
+| 99 | 26999021 | 3º SGT QPPM | LUIZ ALBERTO ANTONIETO |
+| 100 | 127235021 | 3º SGT QPPM | MARCOS MAURICIO PEREIRA DA SILVA |
+| 101 | 130083021 | 3º SGT QPPM | MIGUEL TOMICHAS NETO |
+| 102 | 102858021 | 3º SGT QPPM | NAERCIO NEVES MONTOVANI |
+| 103 | 106425021 | 3º SGT QPPM | PAULO CEZAR DOS SANTOS MAIDANA |
+| 104 | 130740021 | 3º SGT QPPM | ROBERTO GUIMARAES VIEIRA |
+| 105 | 11840021 | 3º SGT QPPM | RODRIGO PLAZZA DOS ANJOS |
+| 106 | 45645021 | 3º SGT QPPM | TIAGO HENRIQUE JACOBS |
+| 107 | 17354021 | CB QPPM | ALEXSANDRO RICARDO ALMEIDA |
+| 108 | 434069021 | CB QPPM | DANIELI DE OLIVEIRA SILVA |
+| 109 | 86450021 | CB QPPM | HIGOR ANDRÉ QUEIROZ ALVES |
+| 110 | 101074021 | CB QPPM | ITAMAR DE JESUS MONTEIRO |
+| 111 | 126436021 | CB QPPM | JANAÍNA MATIAS DE OLIVEIRA |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-1 de setembro de 2026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 105
 
-Diário Oficial Eletrônico n. 12.267 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127
+| 112 | 425219021 | CB QPPM | JOSE FERNANDO RODA GOMES |
+| --- | --- | --- | --- |
+| 113 | 426077021 | CB QPPM | LUCILENE BARROS DOS SANTOS |
+| 114 | 64094021 | CB QPPM | LUIZ ROBERTO DA SILVA FERREIRA |
+| 115 | 126457023 | CB QPPM | RICARDO SOUSA CABRAL |
+| 116 | 23594021 | CB QPPM | RUBENS DE OLIVEIRA BARBOSA |
+| 117 | 43404021 | CB QPPM | STEFAGNER VICENTE DA SILVA |
+| 118 | 3318021 | CB QPPM | THIAGO DA SILVA NEVES |
+| 119 | 29416023 | CB QPPM | WESLEY DA SILVA RIBAS |
+| 120 | 484065021 | SD QPPM | CLAUDECIR SCHEFFER DE OLIVEIRA |
+| 121 | 509258021 | SD QPPM | GABRIELLE FERREIRA DIAS |
+| 122 | 483906021 | SD QPPM | JULIO CESAR MACHADO |
+| 123 | 485521021 | SD QPPM | MICHAEL DOUGLAS BENITES RODRIGUES |
+| 124 | 431287022 | SD QPPM | MICHAEL DOUGLAS DE LIMA OLIVEIRA |
+| 125 | 509039021 | SD QPPM | PATRÍCIA APARECIDA DAPPER FREITAS |
+| 126 | 509263021 | SD QPPM | RANIEL RIBEIRO DE ANDRADE |
+| 127 | 306643021 | SD QPPM | RENATA HERTAL MOREIRA SOUZA |
 
-425219021 426077021 64094021 126457023 23594021 43404021 3318021 29416023 484065021 509258021 483906021 485521021 431287022 509039021 509263021 306643021
+Campo Grande, 28 de agosto de 2026.
 
-CB QPPM CB QPPM CB QPPM CB QPPM CB QPPM CB QPPM CB QPPM CB QPPM SD QPPM SD QPPM SD QPPM SD QPPM SD QPPM SD QPPM SD QPPM SD QPPM
+EDUARDO CORRÊA RIEDEL
 
-Página 105
+Governador do Estado
 
-JOSE FERNANDO RODA GOMES LUCILENE BARROS DOS SANTOS LUIZ ROBERTO DA SILVA FERREIRA RICARDO SOUSA CABRAL RUBENS DE OLIVEIRA BARBOSA STEFAGNER VICENTE DA SILVA THIAGO DA SILVA NEVES WESLEY DA SILVA RIBAS CLAUDECIR SCHEFFER DE OLIVEIRA GABRIELLE FERREIRA DIAS JULIO CESAR MACHADO MICHAEL DOUGLAS BENITES RODRIGUES MICHAEL DOUGLAS DE LIMA OLIVEIRA PATRÍCIA APARECIDA DAPPER FREITAS RANIEL RIBEIRO DE ANDRADE RENATA HERTAL MOREIRA SOUZA
+Secretaria de Estado de Governo e Gestão Estratégica
 
-Campo Grande, 28 de agosto de 2026. EDUARDO CORRÊA RIEDEL Governador do Estado
+RESOLUÇÃO “P” SEGOV Nº 856, DE 31 DE AGOSTO DE 2026.
 
-Secretaria de Estado de Governo e Gestão Estratégica RESOLUÇÃO “P” SEGOV Nº 856, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE GOVERNO E GESTÃO ESTRATÉGICA, no uso de suas atribuições legais, e tendo em vista o disposto no parágrafo único do art. 1º do Decreto nº 14.903, de 27 de dezembro de 2017, com redação dada pelo Decreto nº 16.079, de 2 de janeiro de 2023, resolve: EXONERAR, a pedido, JULIANA MARTINS DE MATOS LEAL, matrícula nº 508512021, do cargo em comissão de Gestão e Assistência, símbolo CCA-14, na função de Assistente III, na Procuradoria-Geral do Estado, reconduzindo-a, se for o caso, ao respectivo cargo efetivo do Quadro Permanente de Pessoal do Poder Executivo Estadual, a contar de 17 de agosto de 2026. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
+O SECRETÁRIO DE ESTADO DE GOVERNO E GESTÃO ESTRATÉGICA, no uso de suas atribuições legais, e tendo em vista o disposto no parágrafo único do art. 1º do Decreto nº 14.903, de 27 de dezembro de 2017, com redação dada pelo Decreto nº 16.079, de 2 de janeiro de 2023, resolve:
+
+EXONERAR, a pedido, JULIANA MARTINS DE MATOS LEAL, matrícula nº 508512021, do cargo em comissão de Gestão e Assistência, símbolo CCA-14, na função de Assistente III, na Procuradoria-Geral do Estado, reconduzindo-a, se for o caso, ao respectivo cargo efetivo do Quadro Permanente de Pessoal do Poder Executivo Estadual, a contar de 17 de agosto de 2026.
+
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
 RODRIGO PEREZ RAMOS Secretário de Estado de Governo e Gestão Estratégica
 
-RESOLUÇÃO “P” SEGOV Nº 857, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE GOVERNO E GESTÃO ESTRATÉGICA, no uso de suas atribuições legais, e tendo em vista o disposto no parágrafo único do art. 1º do Decreto nº 14.903, de 27 de dezembro de 2017, com redação dada pelo Decreto nº 16.079, de 2 de janeiro de 2023, resolve: NOMEAR CINARA GOMES D’AVILA para exercer o cargo em comissão de Direção Gerencial e Assessoramento, símbolo CCA-11, na função de Assessor V, na Secretaria de Estado de Governo e Gestão Estratégica, em conformidade com o estabelecido no anexo II da Lei nº 6.036, de 1º de janeiro de 2023, e alterações, com efeito a partir da data da publicação, em vaga decorrente da exoneração de Laura Saturnino Figueiro Leal, por meio da Resolução “P” Segov nº 777, de 30 de julho de 2026. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. RODRIGO PEREZ RAMOS Secretário de Estado de Governo e Gestão Estratégica
+RESOLUÇÃO “P” SEGOV Nº 857, DE 31 DE AGOSTO DE 2026.
+
+O SECRETÁRIO DE ESTADO DE GOVERNO E GESTÃO ESTRATÉGICA, no uso de suas atribuições legais, e tendo em vista o disposto no parágrafo único do art. 1º do Decreto nº 14.903, de 27 de dezembro de 2017, com redação dada pelo Decreto nº 16.079, de 2 de janeiro de 2023, resolve:
+
+NOMEAR CINARA GOMES D’AVILA para exercer o cargo em comissão de Direção Gerencial e Assessoramento, símbolo CCA-11, na função de Assessor V, na Secretaria de Estado de Governo e Gestão Estratégica, em conformidade com o estabelecido no anexo II da Lei nº 6.036, de 1º de janeiro de 2023, e alterações, com efeito a partir da data da publicação, em vaga decorrente da exoneração de Laura Saturnino Figueiro Leal, por meio da Resolução “P” Segov nº 777, de 30 de julho de 2026.
+
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
+
+RODRIGO PEREZ RAMOS Secretário de Estado de Governo e Gestão Estratégica
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -5023,103 +3526,53 @@ Página 107
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 108
 
-1 de setembro de 2026
+Complementar nº 274, de 21 de maio de 2020 e DECISÃO PGE/MS/GAB/Nº 147/2023:
 
-Página 108
+| Matrícula nº | Servidores | Cargo | Validade | Processo nº |
+| --- | --- | --- | --- | --- |
+| 47597023 | Aparecida Martins dos Santos | Agente de Atividades Educacionais | 28/6/2026 | 29/046143/2026 |
+| 53580021 | Clarisse Pereira de Oliveira | Agente de Atividades Educacionais | 14/7/2024 | 29/056160/2026 |
+| 61155022 | Cleusa Maria Sarturi Pereira | Professor | 10/7/2026 | 29/052191/2026 |
+| 64493021 | Gelenir Aparecida Lima Wommer | Agente de Atividades Educacionais | 6/7/2026 | 29/052302/2026 |
+| 72452021 | Iracema Batista dos Santos Valensuelo | Auxiliar de Atividades Educacionais | 7/8/2026 | 29/055708/2026 |
+| 31983022 | Jose Bento de Arruda | Professor | 21/3/2026 | 29/023926/2026 |
+| 57741021 | Laurinda Aparecida Fernandes | Agente de Atividades Educacionais | 10/8/2026 | 29/053978/2026 |
+| 104930021 | Marilu Cordeiro de Oliveira | Agente de Atividades Educacionais | 27/7/2025 | 29/052190/2026 |
+| 48368021 | Marionir Soares de Souza | Agente de Atividades Educacionais | 18/5/2026 | 29/052208/2026 |
+| 32536021 | Messias Nantes Camelo | Agente de Atividades Educacionais | 1º/11/2024 | 29/056162/2026 |
+| 94924021 | Neide Pereira dos Santos Lima | Agente de Atividades Educacionais | 18/7/2026 | 29/052024/2026 |
+| 67444021 | Vania Lucia Gonçalves Franco de Castro | Agente de Atividades Educacionais | 27/7/2026 | 29/050693/2026 |
+| 118769021 | Yara Maria Silva Garcia | Agente de Atividades Educacionais | 16/8/2024 | 29/055945/2026 |
 
-Complementar nº 274, de 21 de maio de 2020 e DECISÃO PGE/MS/GAB/Nº 147/2023: Matrícula nº
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-Servidores
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-47597023
+Secretário de Estado de Administração
 
-Aparecida Martins dos Santos
+RESOLUÇÃO “P” SAD Nº 1.630, DE 28 DE AGOSTO DE 2026.
 
-53580021
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência à servidora TEREZA FATIMA DOS SANTOS, matrícula nº 34893022, ocupante do cargo de Agente de Atividades Educacionais, cód.60016, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Educação (SED), com fulcro nos art. 41-A e art. 75, da Lei nº 3.150, de 22 de dezembro de 2005 c/c o art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020 e Decisão PGE/GAB/Nº 147/2023 e Decreto Federal nº 20.910/32, a contar de 5 de agosto de 2021 (Processo nº 29/052254/2026).
 
-Clarisse Pereira de Oliveira
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-61155022
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-Cleusa Maria Sarturi Pereira Gelenir Aparecida Lima Wommer Iracema Batista dos Santos Valensuelo Jose Bento de Arruda Laurinda Aparecida Fernandes
+Secretário de Estado de Administração
 
-64493021 72452021 31983022 57741021 104930021
+RESOLUÇÃO “P” SAD Nº 1.631, DE 28 DE AGOSTO DE 2026.
 
-Marilu Cordeiro de Oliveira
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve:
 
-48368021
+CONCEDER abono de permanência à servidora TAMY INGRID REZENDE, matrícula nº 84799021, ocupante do cargo de Policial Penal, código 40390, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Agência Estadual de Administração do Sistema Penitenciário (Agepen), com fulcro nos art. 10, §2º e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020 c/c o artigo 75 da Lei nº 3.150, de 22 de dezembro de 2005, combinado com os artigos 31-B, §5º, inciso II e art. 31-C, inciso da Constituição do Estado de Mato Grosso do Sul, de 5 de outubro de 1989, alterados pela Emenda Constitucional Estadual nº 82/2019 e Decisão PGE/GAB/Nº 147/2023, a contar de 21 de agosto de 2026 (Processo nº 31/172226/2026).
 
-Marionir Soares de Souza
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-32536021
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-Messias Nantes Camelo
-
-94924021 67444021 118769021
-
-Neide Pereira dos Santos Lima Vania Lucia Gonçalves Franco de Castro Yara Maria Silva Garcia
-
-Cargo Agente de Atividades Educacionais Agente de Atividades Educacionais Professor Agente de Atividades Educacionais Auxiliar de Atividades Educacionais Professor Agente de Atividades Educacionais Agente de Atividades Educacionais Agente de Atividades Educacionais Agente de Atividades Educacionais Agente de Atividades Educacionais Agente de Atividades Educacionais Agente de Atividades Educacionais
-
-Validade
-
-Processo nº
-
-28/6/2026
-
-29/046143/2026
-
-14/7/2024
-
-29/056160/2026
-
-10/7/2026
-
-29/052191/2026
-
-6/7/2026
-
-29/052302/2026
-
-7/8/2026
-
-29/055708/2026
-
-21/3/2026
-
-29/023926/2026
-
-10/8/2026
-
-29/053978/2026
-
-27/7/2025
-
-29/052190/2026
-
-18/5/2026
-
-29/052208/2026
-
-1º/11/2024
-
-29/056162/2026
-
-18/7/2026
-
-29/052024/2026
-
-27/7/2026
-
-29/050693/2026
-
-16/8/2024
-
-29/055945/2026
-
-CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração RESOLUÇÃO “P” SAD Nº 1.630, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência à servidora TEREZA FATIMA DOS SANTOS, matrícula nº 34893022, ocupante do cargo de Agente de Atividades Educacionais, cód.60016, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Educação (SED), com fulcro nos art. 41-A e art. 75, da Lei nº 3.150, de 22 de dezembro de 2005 c/c o art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020 e Decisão PGE/GAB/Nº 147/2023 e Decreto Federal nº 20.910/32, a contar de 5 de agosto de 2021 (Processo nº 29/052254/2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração RESOLUÇÃO “P” SAD Nº 1.631, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência à servidora TAMY INGRID REZENDE, matrícula nº 84799021, ocupante do cargo de Policial Penal, código 40390, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Agência Estadual de Administração do Sistema Penitenciário (Agepen), com fulcro nos art. 10, §2º e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020 c/c o artigo 75 da Lei nº 3.150, de 22 de dezembro de 2005, combinado com os artigos 31-B, §5º, inciso II e art. 31-C, inciso da Constituição do Estado de Mato Grosso do Sul, de 5 de outubro de 1989, alterados pela Emenda Constitucional Estadual nº 82/2019 e Decisão PGE/GAB/Nº 147/2023, a contar de 21 de agosto de 2026 (Processo nº 31/172226/2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração
+Secretário de Estado de Administração
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -5143,1221 +3596,651 @@ RESOLUÇÃO “P” SAD Nº 1.636, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE EST
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 111
 
-1 de setembro de 2026
+RESOLUÇÃO “P” SAD Nº 1.640, DE 28 DE AGOSTO DE 2026.
 
-Página 111
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve:
 
-RESOLUÇÃO “P” SAD Nº 1.640, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência à servidora ROSIMAIRE DUTRA JORGE, matrícula nº 27476021, ocupante do cargo de Agente Fiscal Agropecuário, código 70283, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Agência Estadual de Defesa Sanitária Animal e Vegetal (Iagro), com fulcro nos art. 41-A e 75, todos da Lei nº 3.150, de 22 de dezembro de 2005, na redação dada pela Lei Complementar nº 274, de 21 de maio de 2020 e Decisão PGE/MS/GAB/Nº 147/2023, a contar de 10 de julho de 2026 (Processo 83/038500/2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração RESOLUÇÃO “P” SAD Nº 1.641, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência aos servidores abaixo relacionados, pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Saúde -SES, com fulcro nos art. 11 e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020, combinado com o art. 75, da Lei nº 3.150, de 22 de dezembro de 2005, com o art. 20, da Emenda Constitucional nº 103, de 12 de novembro de 2019 e Decisão PGE/MS/GAB/Nº 147/2023: Matrícula nº 73165021 66359024
+CONCEDER abono de permanência à servidora ROSIMAIRE DUTRA JORGE, matrícula nº 27476021, ocupante do cargo de Agente Fiscal Agropecuário, código 70283, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Agência Estadual de Defesa Sanitária Animal e Vegetal (Iagro), com fulcro nos art. 41-A e 75, todos da Lei nº 3.150, de 22 de dezembro de 2005, na redação dada pela Lei Complementar nº 274, de 21 de maio de 2020 e Decisão PGE/MS/GAB/Nº 147/2023, a contar de 10 de julho de 2026 (Processo 83/038500/2026).
 
-Servidores Francisca Aparecida do Nascimento Osnei Okumoto
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-Cargo Assistente de Serviços de Saúde Especialista de Serviços de Saúde
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-Validade
+Secretário de Estado de Administração
 
-Processo nº
+RESOLUÇÃO “P” SAD Nº 1.641, DE 28 DE AGOSTO DE 2026.
 
-24/12/2025
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve:
 
-27/021184/2026
+CONCEDER abono de permanência aos servidores abaixo relacionados, pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Saúde -SES, com fulcro nos art. 11 e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020, combinado com o art. 75, da Lei nº 3.150, de 22 de dezembro de 2005, com o art. 20, da Emenda Constitucional nº 103, de 12 de novembro de 2019 e Decisão PGE/MS/GAB/Nº 147/2023:
 
-26/11/2025
+| Matrícula nº | Servidores | Cargo | Validade | Processo nº |
+| --- | --- | --- | --- | --- |
+| 73165021 | Francisca Aparecida do Nascimento | Assistente de Serviços de Saúde | 24/12/2025 | 27/021184/2026 |
+| 66359024 | Osnei Okumoto | Especialista de Serviços de Saúde | 26/11/2025 | 27/021057/2026 |
 
-27/021057/2026
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração RESOLUÇÃO “P” SAD Nº 1.642, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência aos servidores abaixo relacionados, pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Educação (SED), com fulcro no art. 2º, inciso IV, §4º, incisos I, II, III e IV e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020, combinado com o art. 75, da Lei nº 3.150, de 22 de dezembro de 2005, com o art. 40, §1º, inciso III e §5º, da Constituição Federal, na redação dada pelo art.1º da Emenda Constitucional nº 103, de 12 de novembro de 2019 e Decisão PGE/MS/GAB/Nº147/2023: Matrícula nº 74872030 65284022 50090021 77189021 33270021 96087021
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-Servidores Dalva Ezenir Bambil Martins Izabel de Freitas Santos Pinheiro Maria Rosa Alonso de Oliveira Marcelino Felício Faria Milton Zimermann Pinto Paulo Fernando Zorzanello
+Secretário de Estado de Administração
 
-Cargo Professor Professor Professor Professor Professor Professor
+RESOLUÇÃO “P” SAD Nº 1.642, DE 28 DE AGOSTO DE 2026.
 
-Validade 1º/4/2026 6/6/2026 23/1/2024 28/7/2026 8/5/2023 27/6/2025
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência aos servidores abaixo relacionados, pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Educação (SED), com fulcro no art. 2º, inciso IV, §4º, incisos I, II, III e IV e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020, combinado com o art. 75, da Lei nº 3.150, de 22 de dezembro de 2005, com o art. 40, §1º, inciso III e §5º, da Constituição Federal, na redação dada pelo art.1º da Emenda Constitucional nº 103, de 12 de novembro de 2019 e Decisão PGE/MS/GAB/Nº147/2023:
 
-Processo nº 29/029994/2026 29/053557/2026 29/050362/2026 29/050806/2026 29/051159/2026 29/053530/2026
+| Matrícula nº | Servidores | Cargo | Validade | Processo nº |
+| --- | --- | --- | --- | --- |
+| 74872030 | Dalva Ezenir Bambil Martins | Professor | 1º/4/2026 | 29/029994/2026 |
+| 65284022 | Izabel de Freitas Santos Pinheiro | Professor | 6/6/2026 | 29/053557/2026 |
+| 50090021 | Maria Rosa Alonso de Oliveira | Professor | 23/1/2024 | 29/050362/2026 |
+| 77189021 | Marcelino Felício Faria | Professor | 28/7/2026 | 29/050806/2026 |
+| 33270021 | Milton Zimermann Pinto | Professor | 8/5/2023 | 29/051159/2026 |
+| 96087021 | Paulo Fernando Zorzanello | Professor | 27/6/2025 | 29/053530/2026 |
 
-CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
+
+ROBERTO GURGEL DE OLIVEIRA FILHO
+
+Secretário de Estado de Administração
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 112
 
-1 de setembro de 2026
+RESOLUÇÃO “P” SAD Nº 1.643, DE 28 DE AGOSTO DE 2026.
 
-Página 112
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve:
 
-RESOLUÇÃO “P” SAD Nº 1.643, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência aos servidores abaixo relacionados, pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Saúde (SES), com fulcro nos art. 11 e art.18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020 c/c o artigo 75, da Lei n° 3.150, de 22 de dezembro de 2005 e Decisão PGE/GAB/Nº 147/2023: Matrícula nº
+CONCEDER abono de permanência aos servidores abaixo relacionados, pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Saúde (SES), com fulcro nos art. 11 e art.18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020 c/c o artigo 75, da Lei n° 3.150, de 22 de dezembro de 2005 e Decisão PGE/GAB/Nº 147/2023:
 
-Servidores
+| Matrícula nº | Servidores | Cargo | Validade | Processo nº |
+| --- | --- | --- | --- | --- |
+| 74097023 | Cintia Dutra Araújo de Oliveira | Auxiliar de Serviços de Saúde | 10/7/2026 | 27/013692/2026 |
+| 52833021 | João Batista Bezerra | Assistente de Serviços de Saúde | 4/10/2024 | 27/016852/2025 |
+| 59649021 | Vera Regina Dalla Vechia Biolchi Oliveira | Assistente de Serviços de Saúde | 10/5/2026 | 27/021142/2026 |
 
-74097023
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-Cintia Dutra Araújo de Oliveira
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-52833021
+Secretário de Estado de Administração
 
-João Batista Bezerra
+RESOLUÇÃO “P” SAD Nº 1.644, DE 28 DE AGOSTO DE 2026.
 
-59649021
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência aos servidores abaixo relacionados, pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Educação (SED), com fulcro nos art. 11 e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020, combinado com o art. 75, da Lei nº 3.150, de 22 de dezembro de 2005, com o art.20 da Emenda Constitucional nº 103, de 12 de novembro de 2019 e com a Decisão PGE/MS/GAB/Nº 147/2023:
 
-Vera Regina Dalla Vechia Biolchi Oliveira
+| Matrícula nº | Servidores | Cargo | Validade | Processo nº |
+| --- | --- | --- | --- | --- |
+| 49729021 | Carlos Alberto Jorge Leite | Professor | 7/1/2026 | 29/051924/2026 |
+| 76704021 | Claudio Miranda | Professor | 15/12/2024 | 29/050857/2026 |
+| 73008021 | Denise Rosa Samaniego | Professor | 1º/4/2026 | 29/0518102026 |
+| 64302021 | Eva Alves de Freitas | Agente de Atividades Educacionais | 22/7/2026 | 29/050776/2026 |
+| 59728021 | Maria Lenice da Nobrega | Assistente de Atividades Educacionais | 5/6/2026 | 29/045204/2026 |
+| 79702021 | Maria Mical Ferreira Vidal | Professor | 15/2/2026 | 29/053195/2026 |
+| 70552021 | Marina Conceição de Oliveira Thiemes | Agente de Atividades Educacionais | 13/7/2026 | 29/051490/2026 |
+| 82415021 | Regiane de Jesus Ramos | Professor | 16/2/2026 | 29/053648/2026 |
+| 85583021 | Rita Elaine Alves de Arruda Honorato | Professor | 10/8/2026 | 29/053247/2026 |
+| 116993021 | Suzana Cristina Souza da Silva | Professor | 21/7/2026 | 29/049940/2026 |
 
-Cargo Auxiliar de Serviços de Saúde Assistente de Serviços de Saúde Assistente de Serviços de Saúde
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-Validade
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-Processo nº
+Secretário de Estado de Administração
 
-10/7/2026
+RESOLUÇÃO “P” SAD Nº 1.645, DE 28 DE AGOSTO DE 2026.
 
-27/013692/2026
-
-4/10/2024
-
-27/016852/2025
-
-10/5/2026
-
-27/021142/2026
-
-CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração RESOLUÇÃO “P” SAD Nº 1.644, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência aos servidores abaixo relacionados, pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Educação (SED), com fulcro nos art. 11 e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020, combinado com o art. 75, da Lei nº 3.150, de 22 de dezembro de 2005, com o art.20 da Emenda Constitucional nº 103, de 12 de novembro de 2019 e com a Decisão PGE/MS/GAB/Nº 147/2023: Matrícula nº 49729021 76704021 73008021
-
-Servidores Carlos Alberto Jorge Leite Claudio Miranda Denise Rosa Samaniego
-
-64302021
-
-Eva Alves de Freitas
-
-59728021
-
-Maria Lenice da Nobrega
-
-79702021
-
-Maria Mical Ferreira Vidal Marina Conceição de Oliveira Thiemes Regiane de Jesus Ramos Rita Elaine Alves de Arruda Honorato Suzana Cristina Souza da Silva
-
-70552021 82415021 85583021 116993021
-
-Cargo Professor Professor Professor Agente de Atividades Educacionais Assistente de Atividades Educacionais Professor Agente de Atividades Educacionais Professor
-
-Validade 7/1/2026 15/12/2024 1º/4/2026
-
-Processo nº 29/051924/2026 29/050857/2026 29/0518102026
-
-22/7/2026
-
-29/050776/2026
-
-5/6/2026
-
-29/045204/2026
-
-15/2/2026
-
-29/053195/2026
-
-13/7/2026
-
-29/051490/2026
-
-16/2/2026
-
-29/053648/2026
-
-Professor
-
-10/8/2026
-
-29/053247/2026
-
-Professor
-
-21/7/2026
-
-29/049940/2026
-
-CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração RESOLUÇÃO “P” SAD Nº 1.645, DE 28 DE AGOSTO DE 2026. resolve:
-
-O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas 93625atribuições legais,
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas 93625atribuições legais, resolve:
 
 CONCEDER abono de permanência aos servidores abaixo relacionados, pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Educação (SED), com fulcro no artigo 18 da Lei Complementar Estadual nº 274, de 21 de maio de 2020, c/c os artigos 41-A e 75 da Lei Estadual n° 3.150, de 22 de dezembro de 2005 e DECISÃO PGE/MS/GAB/Nº 147/2023:
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 Matrícula nº 93625022
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 113
 
-Servidores Aparecida dos Anjos de Jesus Garcia
+| Matrícula nº | Servidores | Cargo | Validade | Processo nº |
+| --- | --- | --- | --- | --- |
+| 93625022 | Aparecida dos Anjos de Jesus Garcia | Agente de Atividades Educacionais | 30/9/2025 | 29/048564/2026 |
+| 106305021 | Maria Madalena Almada | Agente de Atividades Educacionais | 27/5/2026 | 29/050124/2026 |
+| 23711021 | Marlene de Fátima Lodi | Agente de Atividades Educacionais | 20/1/2026 | 29/039501/2026 |
+| 13954021 | Marizete de Souza | Agente de Atividades Educacionais | 10/11/2023 | 29/050538/2026 |
+| 9105021 | Rita Pereira Acosta | Agente de Atividades Educacionais | 3/3/2023 | 29/051664/2026 |
+| 61681021 | Salete Maria Balbinot | Agente de Atividades Educacionais | 27/11/2023 | 29/050458/2026 |
+| 14743021 | Selma Conceição da Silva Santana | Assistente de Atividades Educacionais | 17/12/2022 | 29/048435/2026 |
 
-106305021
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-Maria Madalena Almada
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-23711021
+Secretário de Estado de Administração
 
-Marlene de Fátima Lodi
+RESOLUÇÃO “P” SAD Nº 1.646, DE 28 DE AGOSTO DE 2026.
 
-13954021
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve:
 
-Marizete de Souza
+CONCEDER abono de permanência à servidora KEYLE CRISTINE SEMELER RODRIGUES PEREIRA, matrícula nº 69208021, ocupante do cargo de Técnico Fazendário, cód.80015, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Fazenda (Sefaz), com fulcro nos art. 11 e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020, combinado com o art. 75, da Lei nº 3.150, de 22 de dezembro de 2005, com o art.20, da Emenda Constitucional nº 103, de 12 de novembro de 2019 e Decisão PGE/MS/GAB/Nº 147/2023, a contar de 1º de maio de 2026 (Processo nº 11/007468/2026).
 
-9105021
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-Rita Pereira Acosta
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-61681021
+Secretário de Estado de Administração
 
-Salete Maria Balbinot
+RESOLUÇÃO “P” SAD Nº 1.647, DE 28 DE AGOSTO DE 2026.
 
-14743021
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve:
 
-Selma Conceição da Silva Santana
+CONCEDER abono de permanência ao servidor ALCIDES CLAUDIO DE SOUZA JUNIOR, matrícula nº 57840024, ocupante do cargo de Técnico Organizacional, código 80105, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotado na Secretaria de Estado de Administração (SAD), com fulcro nos artigos 11 e 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020 c/c o artigo 75, da Lei n° 3.150, de 22 de dezembro de 2005, com o art. 20, da Emenda Constitucional nº 103, de 12 de novembro de 2019 e com a Decisão PGE/GAB/Nº 147/2023, a contar de 10 de julho de 2026 (Processo nº 77/008729/2026).
 
-1 de setembro de 2026 Cargo Agente de Atividades Educacionais Agente de Atividades Educacionais Agente de Atividades Educacionais Agente de Atividades Educacionais Agente de Atividades Educacionais Agente de Atividades Educacionais Assistente de Atividades Educacionais
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-Página 113
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-Validade
+Secretário de Estado de Administração
 
-Processo nº
+RESOLUÇÃO “P” SAD Nº 1.648, DE 28 DE AGOSTO DE 2026.
 
-30/9/2025
-
-29/048564/2026
-
-27/5/2026
-
-29/050124/2026
-
-20/1/2026
-
-29/039501/2026
-
-10/11/2023
-
-29/050538/2026
-
-3/3/2023
-
-29/051664/2026
-
-27/11/2023
-
-29/050458/2026
-
-17/12/2022
-
-29/048435/2026
-
-CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração RESOLUÇÃO “P” SAD Nº 1.646, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência à servidora KEYLE CRISTINE SEMELER RODRIGUES PEREIRA, matrícula nº 69208021, ocupante do cargo de Técnico Fazendário, cód.80015, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Fazenda (Sefaz), com fulcro nos art. 11 e art. 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020, combinado com o art. 75, da Lei nº 3.150, de 22 de dezembro de 2005, com o art.20, da Emenda Constitucional nº 103, de 12 de novembro de 2019 e Decisão PGE/MS/GAB/Nº 147/2023, a contar de 1º de maio de 2026 (Processo nº 11/007468/2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração
-
-RESOLUÇÃO “P” SAD Nº 1.647, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência ao servidor ALCIDES CLAUDIO DE SOUZA JUNIOR, matrícula nº 57840024, ocupante do cargo de Técnico Organizacional, código 80105, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotado na Secretaria de Estado de Administração (SAD), com fulcro nos artigos 11 e 18, da Lei Complementar Estadual nº 274, de 21 de maio de 2020 c/c o artigo 75, da Lei n° 3.150, de 22 de dezembro de 2005, com o art. 20, da Emenda Constitucional nº 103, de 12 de novembro de 2019 e com a Decisão PGE/GAB/Nº 147/2023, a contar de 10 de julho de 2026 (Processo nº 77/008729/2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração
-
-RESOLUÇÃO “P” SAD Nº 1.648, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência à servidora ROSANGELA FERREIRA, matrícula nº 41151021, ocupante do cargo de Assistente de Ações Sociais, cód. 70041, pertencente ao Quadro Permanente de Pessoal
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: CONCEDER abono de permanência à servidora ROSANGELA FERREIRA, matrícula nº 41151021, ocupante do cargo de Assistente de Ações Sociais, cód. 70041, pertencente ao Quadro Permanente de Pessoal
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 114
 
-1 de setembro de 2026
+do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Assistência Social e dos Direitos Humanos (SEAD), com fulcro nos artigos 41-A e 75, todos da Lei n° 3.150, de 22 de dezembro de 2005, na redação dada pela Lei Complementar nº 274, de 21 de maio de 2020 e DECISÃO PGE/MS/GAB/Nº 147/2023, com validade a contar de 27 de fevereiro de 2026 (Processo nº 81/007136/2026).
 
-Página 114
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Assistência Social e dos Direitos Humanos (SEAD), com fulcro nos artigos 41-A e 75, todos da Lei n° 3.150, de 22 de dezembro de 2005, na redação dada pela Lei Complementar nº 274, de 21 de maio de 2020 e DECISÃO PGE/MS/GAB/Nº 147/2023, com validade a contar de 27 de fevereiro de 2026 (Processo nº 81/007136/2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração RESOLUÇÃO “P” SAD Nº 1.649, DE 28 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: REVOGAR a Resolução “P” SAD nº 426, de 1º de março de 2023, publicada no Diário Oficial Eletrônico nº 11.095, de 7 de março de 2023, na parte referente à servidora AUDREY DAMÁRIS DE CARVALHO SILVA, matrícula nº 130932025, ocupante do cargo de Policial Penal, lotada na Agência Estadual de Administração do Sistema Penitenciário (Agepen), a ter exercício de suas funções na Secretaria de Estado de Justiça e Segurança Pública (Sejusp), com validade a partir da data da publicação (NUP: 311669792026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. ROBERTO GURGEL DE OLIVEIRA FILHO Secretário de Estado de Administração
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-Procuradoria-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 258, DE 28 DE AGOSTO DE 2026.
+Secretário de Estado de Administração
 
-resolve:
+RESOLUÇÃO “P” SAD Nº 1.649, DE 28 DE AGOSTO DE 2026.
 
-O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
+O SECRETÁRIO DE ESTADO DE ADMINISTRAÇÃO, no uso de suas atribuições legais, resolve: REVOGAR a Resolução “P” SAD nº 426, de 1º de março de 2023, publicada no Diário Oficial Eletrônico nº 11.095, de 7 de março de 2023, na parte referente à servidora AUDREY DAMÁRIS DE CARVALHO SILVA, matrícula nº 130932025, ocupante do cargo de Policial Penal, lotada na Agência Estadual de Administração do Sistema Penitenciário (Agepen), a ter exercício de suas funções na Secretaria de Estado de Justiça e Segurança Pública (Sejusp), com validade a partir da data da publicação (NUP: 311669792026).
 
-CONCEDER à Procuradora do Estado abaixo afastamento para participar do XIX Congresso Argentino de Estradas e Trânsito (CAVyT), conforme informações constantes no Ofício nº 36/DAP/PGE/2026, no período de 15 a 18 de setembro de 2026, nos termos do art. 80, I, da Lei Complementar n. 95, de 26 de dezembro de 2001. Nome Suleimar Sousa Schroder Rosa
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-Matrícula 89337021
+ROBERTO GURGEL DE OLIVEIRA FILHO
 
-CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. MARCIO ANDRE BATISTA DE ARRUDA Procurador-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 259, DE 28 DE AGOSTO DE 2026. resolve:
+Secretário de Estado de Administração
 
-O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
+Procuradoria-Geral do Estado
 
-DESIGNAR os Procuradores do Estado para o exercício de substituição, sem prejuízo de suas funções, nos termos do art. 74-A da Lei Complementar n. 95, de 2001, pelos motivos abaixo: Nome
+RESOLUÇÃO “P” PGE/MS/N. 258, DE 28 DE AGOSTO DE 2026.
 
-Matrícula
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-Setor
+CONCEDER à Procuradora do Estado abaixo afastamento para participar do XIX Congresso Argentino de Estradas e Trânsito (CAVyT), conforme informações constantes no Ofício nº 36/DAP/PGE/2026, no período de 15 a 18 de setembro de 2026, nos termos do art. 80, I, da Lei Complementar n. 95, de 26 de dezembro de 2001.
 
-Fernando Rodrigues de Sousa
+| Nome | Matrícula |
+| --- | --- |
+| Suleimar Sousa Schroder Rosa | 89337021 |
 
-28809022
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-PCS
+MARCIO ANDRE BATISTA DE ARRUDA
 
-Natalie Brito Garcia
+Procurador-Geral do Estado
 
-482696021
+RESOLUÇÃO “P” PGE/MS/N. 259, DE 28 DE AGOSTO DE 2026.
 
-PCS
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-Sarah Filgueiras Monte Alegre de Andrade Silva
+DESIGNAR os Procuradores do Estado para o exercício de substituição, sem prejuízo de suas funções, nos termos do art. 74-A da Lei Complementar n. 95, de 2001, pelos motivos abaixo:
 
-19539021
-
-PCS
-
-Sérgio Wilian Annibal
-
-46948021
-
-PCS
-
-Wilson Maingue Neto
-
-28679021
-
-PCS
-
-Tipo de Afastamento Conclusão de Curso Conclusão de Curso Conclusão de Curso Conclusão de Curso Conclusão de Curso
-
-Período de Substituição 25/08/2026 a 29/08/2026 30/08/2026 a 03/09/2026 04/09/2026 a 08/09/2026 09/09/2026 a 13/09/2026 14/09/2026 a 18/09/2026
-
-Dias
-
-Substituído
-
-Matrícula Substituído
-
-Beatriz Silva Schiller
-
-502526021
-
-Beatriz Silva Schiller
-
-502526021
-
-Beatriz Silva Schiller
-
-502526021
-
-Beatriz Silva Schiller
-
-502526021
-
-Beatriz Silva Schiller
-
-502526021
+| Nome | Matrícula | Setor | Tipo de Afastamento | Período de Substituição | Dias | Substituído | Matrícula Substituído |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Fernando Rodrigues de Sousa | 28809022 | PCS | Conclusão de Curso | 25/08/2026 a 29/08/2026 | 5 | Beatriz Silva Schiller | 502526021 |
+| Natalie Brito Garcia | 482696021 | PCS | Conclusão de Curso | 30/08/2026 a 03/09/2026 | 5 | Beatriz Silva Schiller | 502526021 |
+| Sarah Filgueiras Monte Alegre de Andrade Silva | 19539021 | PCS | Conclusão de Curso | 04/09/2026 a 08/09/2026 | 5 | Beatriz Silva Schiller | 502526021 |
+| Sérgio Wilian Annibal | 46948021 | PCS | Conclusão de Curso | 09/09/2026 a 13/09/2026 | 5 | Beatriz Silva Schiller | 502526021 |
+| Wilson Maingue Neto | 28679021 | PCS | Conclusão de Curso | 14/09/2026 a 18/09/2026 | 5 | Beatriz Silva Schiller | 502526021 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 Renato Woolley de Carvalho Martins Leonardo da Matta Lavorato Schafflör Guerra
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 115
 
-1 de setembro de 2026
+| Renato Woolley de Carvalho Martins | 105528021 | PCS | Conclusão de Curso | 19/09/2026 a 23/09/2026 | 5 | Beatriz Silva Schiller | 502526021 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Leonardo da Matta Lavorato Schafflör Guerra | 499012021 | PS | Licença para Casamento | 17/08/2026 a 24/08/2026 | 8 | Jean Santos Pinto | 499008021 |
 
-Página 115
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-105528021
+MARCIO ANDRE BATISTA DE ARRUDA
 
-PCS
+Procurador-Geral do Estado
 
-Conclusão de Curso
+RESOLUÇÃO “P” PGE/MS/N. 260, DE 28 DE AGOSTO 2026.
 
-19/09/2026 a 23/09/2026
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-Beatriz Silva Schiller
+PROMOVER, por merecimento, Gabriel José Reis Nunes, ocupante do cargo efetivo de Procurador do Estado, matrícula n. 504710021, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, da Categoria Inicial para Terceira Categoria, a contar de 24 de agosto de 2026, conforme deliberação do Conselho Superior da Procuradoria-Geral do Estado, em reunião extraordinária realizada na referida data (Processo PGE n. 15.007.251-2026).
 
-502526021
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-499012021
+MARCIO ANDRE BATISTA DE ARRUDA
 
-PS
+Procurador-Geral do Estado
 
-Licença para Casamento
+RESOLUÇÃO “P” PGE/MS/N. 261, DE 28 DE AGOSTO DE 2026.
 
-17/08/2026 a 24/08/2026
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-Jean Santos Pinto
+PROMOVER, por antiguidade, Diene Figueiral Lacerda, ocupante do cargo efetivo de Procurador do Estado, matrícula n. 502553021, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, da Categoria Inicial para Terceira Categoria, a contar de 24 de agosto de 2026, conforme deliberação do Conselho Superior da Procuradoria-Geral do Estado, em reunião extraordinária realizada na referida data (Processo PGE n. 15.007.259-2026).
 
-499008021
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. MARCIO ANDRE BATISTA DE ARRUDA Procurador-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 260, DE 28 DE AGOSTO 2026. resolve:
+MARCIO ANDRE BATISTA DE ARRUDA
 
-O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
+Procurador-Geral do Estado
 
-PROMOVER, por merecimento, Gabriel José Reis Nunes, ocupante do cargo efetivo de Procurador do Estado, matrícula n. 504710021, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, da Categoria Inicial para Terceira Categoria, a contar de 24 de agosto de 2026, conforme deliberação do Conselho Superior da Procuradoria-Geral do Estado, em reunião extraordinária realizada na referida data (Processo PGE n. 15.007.251-2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. MARCIO ANDRE BATISTA DE ARRUDA Procurador-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 261, DE 28 DE AGOSTO DE 2026. resolve:
+RESOLUÇÃO “P” PGE/MS/N. 262, DE 28 DE AGOSTO DE 2026.
 
-O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-PROMOVER, por antiguidade, Diene Figueiral Lacerda, ocupante do cargo efetivo de Procurador do Estado, matrícula n. 502553021, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, da Categoria Inicial para Terceira Categoria, a contar de 24 de agosto de 2026, conforme deliberação do Conselho Superior da Procuradoria-Geral do Estado, em reunião extraordinária realizada na referida data (Processo PGE n. 15.007.259-2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. MARCIO ANDRE BATISTA DE ARRUDA Procurador-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 262, DE 28 DE AGOSTO DE 2026. resolve:
+PROMOVER, por antiguidade, Claudia Elaine Novaes Assumpção Paniago, ocupante do cargo efetivo de Procurador do Estado, matrícula n. 9804021, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, da Primeira Categoria para Categoria Especial, a contar de 24 de agosto de 2026, conforme deliberação do Conselho Superior da Procuradoria-Geral do Estado, em reunião extraordinária realizada na referida data (Processo PGE n. 15.007.267-2026).
 
-O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-PROMOVER, por antiguidade, Claudia Elaine Novaes Assumpção Paniago, ocupante do cargo efetivo de Procurador do Estado, matrícula n. 9804021, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, da Primeira Categoria para Categoria Especial, a contar de 24 de agosto de 2026, conforme deliberação do Conselho Superior da Procuradoria-Geral do Estado, em reunião extraordinária realizada na referida data (Processo PGE n. 15.007.267-2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. MARCIO ANDRE BATISTA DE ARRUDA Procurador-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 263, DE 28 DE AGOSTO DE 2026. resolve:
+MARCIO ANDRE BATISTA DE ARRUDA
 
-O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, PROMOVER, por antiguidade, Patrícia Figueiredo Teles, ocupante do cargo efetivo de Procurador
+Procurador-Geral do Estado
+
+RESOLUÇÃO “P” PGE/MS/N. 263, DE 28 DE AGOSTO DE 2026.
+
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
+
+PROMOVER, por antiguidade, Patrícia Figueiredo Teles, ocupante do cargo efetivo de Procurador
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 116
 
-1 de setembro de 2026
+do Estado, matrícula n. 113231021, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, da Segunda Categoria para Primeira Categoria, a contar de 24 de agosto de 2026, conforme deliberação do Conselho Superior da Procuradoria-Geral do Estado, em reunião extraordinária realizada na referida data (Processo PGE n. 15.007.272-2026).
 
-Página 116
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026.
 
-do Estado, matrícula n. 113231021, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, da Segunda Categoria para Primeira Categoria, a contar de 24 de agosto de 2026, conforme deliberação do Conselho Superior da Procuradoria-Geral do Estado, em reunião extraordinária realizada na referida data (Processo PGE n. 15.007.272-2026). CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026. MARCIO ANDRE BATISTA DE ARRUDA Procurador-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 264, DE 31 DE AGOSTO DE 2026. O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
+MARCIO ANDRE BATISTA DE ARRUDA
 
-resolve:
+Procurador-Geral do Estado
 
-AUTORIZAR gozo de férias aos Procuradores do Estado abaixo, nos termos do art. 75 da Lei Complementar n. 95, de 26 de dezembro de 2001, c/c com art. 24 do Regimento Interno/PGE - Resolução PGE/ MS/n. 194/2010. Período de Aquisitivo Início / Final
+RESOLUÇÃO “P” PGE/MS/N. 264, DE 31 DE AGOSTO DE 2026.
 
-Usufruir
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-Período de Gozo Início / Final
+AUTORIZAR gozo de férias aos Procuradores do Estado abaixo, nos termos do art. 75 da Lei Complementar n. 95, de 26 de dezembro de 2001, c/c com art. 24 do Regimento Interno/PGE - Resolução PGE/ MS/n. 194/2010.
 
-31/03/2025 a 30/03/2026
+| Matrícula | Setor | Nome | Período de Aquisitivo Início / Final | Usufruir | Período de Gozo Início / Final |
+| --- | --- | --- | --- | --- | --- |
+| 41785021 | CASC | Adriano Aparecido Arrias de Lima | 31/03/2025 a 30/03/2026 | 10 | 28/09/2026 a 07/10/2026 |
+| 52449022 | CJUR-PROCON | Carla Cardoso Nunes da Cunha | 29/07/2025 a 28/07/2026 | 10 | 06/09/2026 a 15/09/2026 |
+| 112286021 | CIGE / UPD | Cristiane Muller Dantas | 06/11/2023 a 05/11/2024 | 10 | 30/09/2026 a 09/10/2026 |
+| 502553021 | PAT | Diene Figueiral Lacerda | 06/01/2024 a 05/01/2025 | 10 | 30/09/2026 a 09/10/2026 |
+| 127821021 | PCS | Fábio Hilário Martinez de Oliveira | 22/02/2025 a 21/02/2026 | 20 | 08/09/2026 a 27/09/2026 |
+| 472919021 | PAG | Jordana Pereira Lopes Goulart | 04/12/2023 a 03/12/2024 | 10 | 08/09/2026 a 17/09/2026 |
+| 117764021 | CGPGE | Judith Amaral Lageano | 08/05/2023 a 07/05/2024 | 10 | 30/09/2026 a 09/10/2026 |
+| 507203021 | PAT | Luisa Garcia Stehling | 12/09/2025 a 11/09/2026 | 10 | 28/09/2026 a 07/10/2026 |
+| 35447021 | CJUR-SED | Maria Sueni de Oliveira | 09/11/2024 a 08/11/2025 | 10 | 08/09/2026 a 17/09/2026 |
+| 472911021 | PAG | Mariana Andrade Vieira | 04/12/2023 a 03/12/2024 | 10 | 21/09/2026 a 30/09/2026 |
+| 87940021 | PS | Mario Akatsuka Junior | 06/11/2023 a 05/11/2024 | 10 | 08/09/2026 a 17/09/2026 |
+| 87587022 | CJUR- RESIDUAL III | Nilton Kiyoshi Kurachi | 10/09/2024 a 09/09/2025 | 10 | 21/09/2026 a 30/09/2026 |
+| 28972021 | CJUR- RESIDUAL II | Norton Riffel Camatte | 18/07/2023 a 17/07/2024 | 10 | 08/09/2026 a 17/09/2026 |
+| 118397021 | PAT | Rafael Saad Peron | 15/06/2023 a 14/06/2024 | 10 | 08/09/2026 a 17/09/2026 |
+| 33582021 | CJUR-AGEMS | Rômulo Augustus Sugihara Miranda | 06/11/2023 a 05/11/2024 | 10 | 21/09/2026 a 30/09/2026 |
+| 19539021 | PCS | Sarah Filgueiras Monte Alegre de Andrade Silva | 23/09/2025 a 22/09/2026 | 10 | 23/09/2026 a 02/10/2026 |
 
-10
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-28/09/2026 a 07/10/2026
+MARCIO ANDRE BATISTA DE ARRUDA
 
-29/07/2025 a 28/07/2026
+Procurador-Geral do Estado
 
-10
+RESOLUÇÃO “P” PGE/MS/N. 265, DE 31 DE AGOSTO DE 2026.
 
-06/09/2026 a 15/09/2026
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-Cristiane Muller Dantas
+DESIGNAR os Procuradores do Estado abaixo para responderem pelas respectivas Chefias, por motivo de férias dos Titulares.
 
-06/11/2023 a 05/11/2024
-
-10
-
-30/09/2026 a 09/10/2026
-
-PAT
-
-Diene Figueiral Lacerda
-
-06/01/2024 a 05/01/2025
-
-10
-
-30/09/2026 a 09/10/2026
-
-127821021
-
-PCS
-
-Fábio Hilário Martinez de Oliveira
-
-22/02/2025 a 21/02/2026
-
-20
-
-08/09/2026 a 27/09/2026
-
-472919021
-
-PAG
-
-Jordana Pereira Lopes Goulart
-
-04/12/2023 a 03/12/2024
-
-10
-
-08/09/2026 a 17/09/2026
-
-117764021
-
-CGPGE
-
-Judith Amaral Lageano
-
-08/05/2023 a 07/05/2024
-
-10
-
-30/09/2026 a 09/10/2026
-
-507203021
-
-PAT
-
-Luisa Garcia Stehling
-
-12/09/2025 a 11/09/2026
-
-10
-
-28/09/2026 a 07/10/2026
-
-35447021
-
-CJUR-SED
-
-Maria Sueni de Oliveira
-
-09/11/2024 a 08/11/2025
-
-10
-
-08/09/2026 a 17/09/2026
-
-472911021
-
-PAG
-
-Mariana Andrade Vieira
-
-04/12/2023 a 03/12/2024
-
-10
-
-21/09/2026 a 30/09/2026
-
-PS
-
-Mario Akatsuka Junior
-
-06/11/2023 a 05/11/2024
-
-10
-
-08/09/2026 a 17/09/2026
-
-Nilton Kiyoshi Kurachi
-
-10/09/2024 a 09/09/2025
-
-10
-
-21/09/2026 a 30/09/2026
-
-Norton Riffel Camatte
-
-18/07/2023 a 17/07/2024
-
-10
-
-08/09/2026 a 17/09/2026
-
-Rafael Saad Peron
-
-15/06/2023 a 14/06/2024
-
-10
-
-08/09/2026 a 17/09/2026
-
-06/11/2023 a 05/11/2024
-
-10
-
-21/09/2026 a 30/09/2026
-
-23/09/2025 a 22/09/2026
-
-10
-
-23/09/2026 a 02/10/2026
-
-Matrícula
-
-Setor
-
-41785021
-
-CASC
-
-52449022
-
-CJUR-PROCON
-
-112286021
-
-CIGE / UPD
-
-502553021
-
-87940021 87587022 28972021
-
-CJURRESIDUAL III CJURRESIDUAL II
-
-118397021
-
-PAT
-
-33582021
-
-CJUR-AGEMS
-
-19539021
-
-PCS
-
-Nome Adriano Aparecido Arrias de Lima Carla Cardoso Nunes da Cunha
-
-Rômulo Augustus Sugihara Miranda Sarah Filgueiras Monte Alegre de Andrade Silva
-
-CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. MARCIO ANDRE BATISTA DE ARRUDA Procurador-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 265, DE 31 DE AGOSTO DE 2026. resolve:
-
-O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
-
-DESIGNAR os Procuradores do Estado abaixo para responderem pelas respectivas Chefias, por motivo de férias dos Titulares. Nome
-
-Matrícula
-
-Setor
-
-José Wilson Ramos Costa Júnior
-
-125416021
-
-CASC
-
-Período de Substituição 28/09/2026 a 07/10/2026
-
-Dias
-
-Substituído
-
-Matrícula Substituído
-
-10
-
-Adriano Aparecido Arrias de Lima
-
-41785021
+| Nome | Matrícula | Setor | Período de Substituição | Dias | Substituído | Matrícula Substituído |
+| --- | --- | --- | --- | --- | --- | --- |
+| José Wilson Ramos Costa Júnior | 125416021 | CASC | 28/09/2026 a 07/10/2026 | 10 | Adriano Aparecido Arrias de Lima | 41785021 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 117
 
-1 de setembro de 2026
+| Rafael Henrique Silva Brasil | 433676021 | CJUR-PROCON | 06/09/2026 a 15/09/2026 | 10 | Carla Cardoso Nunes da Cunha | 52449022 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Jordana Pereira Lopes Goulart | 472919021 | CIGE | 30/09/2026 a 09/10/2026 | 10 | Cristiane Muller Dantas | 112286021 |
+| Mariana Andrade Vieira | 472911021 | PAG | 08/09/2026 a 15/09/2026 | 8 | Jordana Pereira Lopes Goulart | 472919021 |
+| Priscilla de Siqueira Gomes | 499017021 | PAG | 16/09/2026 a 17/09/2026 | 2 | Jordana Pereira Lopes Goulart | 472919021 |
+| Rafael Henrique Silva Brasil | 433676021 | CJUR- RESIDUAL III | 21/09/2026 a 30/09/2026 | 10 | Nilton Kiyoshi Kurachi | 87587022 |
+| Wagner Moreira Garcia | 124695021 | CJUR- RESIDUAL II | 08/09/2026 a 17/09/2026 | 10 | Norton Riffel Camatte | 28972021 |
+| Priscilla de Siqueira Gomes | 499017021 | CJUR-AGEMS | 21/09/2026 a 30/09/2026 | 10 | Rômulo Augustus Sugihara Miranda | 33582021 |
 
-Rafael Henrique Silva Brasil Jordana Pereira Lopes Goulart
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-06/09/2026 a 15/09/2026 30/09/2026 a 09/10/2026 08/09/2026 a 15/09/2026 16/09/2026 a 17/09/2026 21/09/2026 a 30/09/2026 08/09/2026 a 17/09/2026 21/09/2026 a 30/09/2026
+MARCIO ANDRE BATISTA DE ARRUDA
 
-433676021
+Procurador-Geral do Estado
 
-CJUR-PROCON
+RESOLUÇÃO “P” PGE/MS/N. 266, DE 31 DE AGOSTO DE 2026.
 
-472919021
+O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-CIGE
+DESIGNAR os Procuradores do Estado abaixo para responderem pelas respectivas Chefias, por motivo de recesso dos Titulares.
 
-Mariana Andrade Vieira
+| Nome | Matrícula | Setor | Período de Substituição | Dias | Substituído | Matrícula Substituído |
+| --- | --- | --- | --- | --- | --- | --- |
+| Henri Dhouglas Ramalho | 482698021 | CJUR-AGEPEN | 22/09/2026 a 25/09/2026 | 4 | Bruno Cesar dos Santos Pereira | 499015021 |
+| Lidiane Cristina Cornaccini Sallesse Lorenzoni | 25507021 | PP | 21/09/2026 a 25/09/2026 | 5 | Christiana Puga de Barcelos | 104430021 |
 
-472911021
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-PAG
+MARCIO ANDRE BATISTA DE ARRUDA
 
-Priscilla de Siqueira Gomes
+Procurador-Geral do Estado
 
-499017021
+RESOLUÇÃO “P” PGE/MS/N. 267, DE 31 DE AGOSTO DE 2026.
 
-PAG
+O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve:
 
-Rafael Henrique Silva Brasil
+AUTORIZAR Maurycio Gyovanni da Silva, ocupante de cargo efetivo, matrícula n. 119495023, lotado na Diretoria de Suporte, Infraestrutura e Segurança em Tecnologia da Informação - DISIST/COPGE, a usufruir 15 (quinze) dias de férias, referentes ao período aquisitivo de 27 de fevereiro de 2024 a 26 de fevereiro de 2025, no período de 25 de setembro de 2026 a 9 de outubro de 2026, e 3 (três) dias adquiridos por doação de sangue de 13 de outubro de 2026 a 15 de outubro de 2026.
 
-433676021
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-Wagner Moreira Garcia
+RAFAEL KOEHLER SANSON
 
-124695021
+Procurador do Estado Chefe da COPGE
 
-Priscilla de Siqueira Gomes
+RESOLUÇÃO “P” PGE/MS/N. 268, DE 31 DE AGOSTO DE 2026.
 
-499017021
+O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve:
 
-CJURRESIDUAL III CJURRESIDUAL II CJUR-AGEMS
+AUTORIZAR gozo de férias aos servidores abaixo, ocupantes de cargos em comissão, nos termos do art. 123 da Lei n. 1.102, de 10 de outubro de 1990.
 
-Página 117
-
-10
-
-Carla Cardoso Nunes da Cunha
-
-52449022
-
-10
-
-Cristiane Muller Dantas
-
-112286021
-
-8 2
-
-Jordana Pereira Lopes Goulart Jordana Pereira Lopes Goulart
-
-472919021 472919021
-
-10
-
-Nilton Kiyoshi Kurachi
-
-87587022
-
-10
-
-Norton Riffel Camatte
-
-28972021
-
-10
-
-Rômulo Augustus Sugihara Miranda
-
-33582021
-
-CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. MARCIO ANDRE BATISTA DE ARRUDA Procurador-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 266, DE 31 DE AGOSTO DE 2026. resolve:
-
-O PROCURADOR-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
-
-DESIGNAR os Procuradores do Estado abaixo para responderem pelas respectivas Chefias, por motivo de recesso dos Titulares. Nome
-
-Matrícula
-
-Henri Dhouglas Ramalho Lidiane Cristina Cornaccini Sallesse Lorenzoni
-
-Setor
-
-482698021 CJUR-AGEPEN 25507021
-
-Período de Substituição 22/09/2026 a 25/09/2026 21/09/2026 a 25/09/2026
-
-PP
-
-Dias
-
-Substituído
-
-Matrícula Substituído
-
-Bruno Cesar dos Santos Pereira
-
-499015021
-
-Christiana Puga de Barcelos
-
-104430021
-
-CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. MARCIO ANDRE BATISTA DE ARRUDA Procurador-Geral do Estado RESOLUÇÃO “P” PGE/MS/N. 267, DE 31 DE AGOSTO DE 2026. O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve: AUTORIZAR Maurycio Gyovanni da Silva, ocupante de cargo efetivo, matrícula n. 119495023, lotado na Diretoria de Suporte, Infraestrutura e Segurança em Tecnologia da Informação - DISIST/COPGE, a usufruir 15 (quinze) dias de férias, referentes ao período aquisitivo de 27 de fevereiro de 2024 a 26 de fevereiro de 2025, no período de 25 de setembro de 2026 a 9 de outubro de 2026, e 3 (três) dias adquiridos por doação de sangue de 13 de outubro de 2026 a 15 de outubro de 2026. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. RAFAEL KOEHLER SANSON Procurador do Estado Chefe da COPGE RESOLUÇÃO “P” PGE/MS/N. 268, DE 31 DE AGOSTO DE 2026. O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve: AUTORIZAR gozo de férias aos servidores abaixo, ocupantes de cargos em comissão, nos termos do art. 123 da Lei n. 1.102, de 10 de outubro de 1990. Matrícula
-
-Setor
-
-479757022
-
-CIGE
-
-Nome Adailton Baldomir Batista Neto
-
-Período de Aquisitivo Início / Final
-
-Usufruir
-
-Período de Gozo Início / Final
-
-07/01/2025 a 06/01/2026
-
-15
-
-08/09/2026 a 22/09/2026
+| Matrícula | Setor | Nome | Período de Aquisitivo Início / Final | Usufruir | Período de Gozo Início / Final |
+| --- | --- | --- | --- | --- | --- |
+| 479757022 | CIGE | Adailton Baldomir Batista Neto | 07/01/2025 a 06/01/2026 | 15 | 08/09/2026 a 22/09/2026 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 118
-
-Adrielli Costa de Oliveira Lopes
-
-06/06/2025 a 05/06/2026
-
-10
-
-08/09/2026 a 17/09/2026
-
-PS
-
-Anailu Roza Denis
-
-01/08/2025 a 31/07/2026
-
-30
-
-01/09/2026 a 30/09/2026
-
-474003027
-
-PAG
-
-Andressa Rodrigues Figale
-
-29/08/2024 a 28/08/2025
-
-10
-
-30/09/2026 a 09/10/2026
-
-320306022
-
-PP
-
-Bianca da Silva Sanches
-
-17/11/2024 a 16/11/2025
-
-10
-
-21/09/2026 a 30/09/2026
-
-474603022
-
-CJUR-SEC
-
-Caroline Chamorro de Souza
-
-07/08/2024 a 06/08/2025
-
-20
-
-08/09/2026 a 27/09/2026 (28/09/2026 - Doação de Sangue)
-
-404167022
-
-LAB
-
-Christian Antunes Nilles
-
-01/01/2025 a 31/12/2025
-
-20
-
-08/09/2026 a 27/09/2026
-
-432316022
-
-PCDA
-
-Conelly da Silva Yamada
-
-01/01/2025 a 31/12/2025
-
-10
-
-08/09/2026 a 17/09/2026
-
-511952021
-
-PRD
-
-02/05/2025 a 01/05/2026
-
-10
-
-08/09/2026 a 17/09/2026
-
-434721025
-
-PITCD
-
-12/03/2025 a 11/03/2026
-
-10
-
-08/09/2026 a 17/09/2026
-
-506135021
-
-CJUR-SEJUSP
-
-Eduardo de Oliveira Nishi
-
-24/08/2024 a 23/08/2025
-
-10
-
-08/09/2026 a 17/09/2026
-
-819774021
-
-LAB
-
-Eduardo Henrique Alves
-
-02/09/2025 a 01/09/2026
-
-10
-
-02/09/2026 a 11/09/2026
-
-130419027
-
-PAG
-
-Elcia Tatiane Pazeto Puks Campos
-
-13/04/2025 a 12/04/2026
-
-10
-
-30/09/2026 a 09/10/2026
-
-87999023
-
-PDR
-
-Ellen Rocha dos Santos
-
-22/03/2025 a 21/03/2026
-
-15
-
-08/09/2026 a 22/09/2026
-
-441318024
-
-PCDA
-
-Emilly Mendonça Albuquerque Xavier
-
-07/02/2025 a 06/02/2026
-
-10
-
-08/09/2026 a 17/09/2026 (18/09/2026 e 21/09/2026 - Doação de Sangue)
-
-120262024
-
-PAG
-
-Fernanda França Fortuna
-
-01/04/2025 a 31/03/2026
-
-10
-
-08/09/2026 a 17/09/2026
-
-478746023
-
-PCS
-
-Gabriel Aristides Soares de Souza
-
-01/01/2025 a 31/12/2025
-
-15
-
-08/09/2026 a 22/09/2026
-
-67799023
-
-PAT
-
-Jaci Faustino da Fonseca
-
-01/01/2025 a 31/12/2025
-
-15
-
-14/09/2026 a 28/09/2026
-
-815090022
-
-LAB
-
-Jorge Fernando da Silva Cecatto
-
-24/10/2024 a 23/10/2025
-
-10
-
-14/09/2026 a 23/09/2026
-
-467075023
-
-CJUR-AGESUL
-
-José Renato Ferreira da Silva
-
-01/01/2025 a 31/12/2025
-
-10
-
-21/09/2026 a 30/09/2026
-
-503862021
-
-CJUR-SEL
-
-Juliana Rodrigues Bessa
-
-03/04/2025 a 02/04/2026
-
-20
-
-14/09/2026 a 03/10/2026
-
-814588021
-
-PJ
-
-Julio de Miranda Bastos Neto
-
-24/09/2024 a 23/09/2025
-
-10
-
-08/09/2026 a 17/09/2026
-
-488407021
-
-CJUR-SEGOV
-
-Kamila Rezende Suenaga
-
-18/03/2025 a 17/03/2026
-
-15
-
-01/09/2026 a 15/09/2026
-
-477943024
-
-PCDA
-
-Karolina Oliveira da Silva
-
-01/10/2024 a 30/09/2025
-
-10
-
-08/09/2026 a 17/09/2026 (18/09/2026 - Doação de Sangue)
-
-498645024
-
-PJ
-
-14/03/2025 a 13/03/2026
-
-10
-
-21/09/2026 a 30/09/2026
-
-118744025
-
-PJ
-
-01/01/2025 a 31/12/2025
-
-10
-
-28/09/2026 a 07/10/2026
-
-512273021
-
-PPREV
-
-Marina de Lima Betfuer
-
-08/05/2025 a 07/05/2026
-
-10
-
-08/09/2026 a 17/09/2026
-
-489036023
-
-PCS
-
-Nathalia Figueiredo Martinez
-
-01/01/2025 a 31/12/2025
-
-10
-
-14/09/2026 a 23/09/2026
-
-486770025
-
-PEL
-
-Paloma da Silva Coimbra
-
-16/02/2025 a 15/02/2026
-
-10
-
-16/09/2026 a 25/09/2026
-
-492799023
-
-PRB
-
-Petronio Augusto Carvalho Olivieri Filho
-
-01/08/2025 a 31/07/2026
-
-15
-
-16/09/2026 a 30/09/2026
-
-468558021
-
-PAT
-
-Priscilla de Souza Matozo
-
-09/01/2025 a 08/01/2026
-
-10
-
-08/09/2026 a 17/09/2026
-
-507972022
-
-PS
-
-Regiane dos Santos Arruda
-
-17/10/2024 a 16/10/2025
-
-15
-
-24/09/2026 a 08/10/2026
-
-507984023
-
-PCDA
-
-Vinicius Kayke da Silva de Souza
-
-07/02/2025 a 06/02/2026
-
-15
-
-14/09/2026 a 28/09/2026
-
-489793023
-
-PCDA
-
-Yasmin Oliveira Franca
-
-01/08/2024 a 31/07/2025
-
-10
-
-08/09/2026 a 17/09/2026
-
-497887021
-
-CJUR-IMASUL
-
-813500021
-
-Daniele Pereira Aguiar Teixeira Denise Ferreira de Araujo Nogueira
-
-Katiuscia Haralampidis Carneiro da Costa da Fonseca Marcus Vinicius Sampaio de Brum
-
-CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. RAFAEL KOEHLER SANSON Procurador do Estado Chefe da COPGE
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 118
+
+| 497887021 | CJUR-IMASUL | Adrielli Costa de Oliveira Lopes | 06/06/2025 a 05/06/2026 | 10 | 08/09/2026 a 17/09/2026 |
+| --- | --- | --- | --- | --- | --- |
+| 813500021 | PS | Anailu Roza Denis | 01/08/2025 a 31/07/2026 | 30 | 01/09/2026 a 30/09/2026 |
+| 474003027 | PAG | Andressa Rodrigues Figale | 29/08/2024 a 28/08/2025 | 10 | 30/09/2026 a 09/10/2026 |
+| 320306022 | PP | Bianca da Silva Sanches | 17/11/2024 a 16/11/2025 | 10 | 21/09/2026 a 30/09/2026 |
+| 474603022 | CJUR-SEC | Caroline Chamorro de Souza | 07/08/2024 a 06/08/2025 | 20 | 08/09/2026 a 27/09/2026 (28/09/2026 - Doação de Sangue) |
+| 404167022 | LAB | Christian Antunes Nilles | 01/01/2025 a 31/12/2025 | 20 | 08/09/2026 a 27/09/2026 |
+| 432316022 | PCDA | Conelly da Silva Yamada | 01/01/2025 a 31/12/2025 | 10 | 08/09/2026 a 17/09/2026 |
+| 511952021 | PRD | Daniele Pereira Aguiar Teixeira | 02/05/2025 a 01/05/2026 | 10 | 08/09/2026 a 17/09/2026 |
+| 434721025 | PITCD | Denise Ferreira de Araujo Nogueira | 12/03/2025 a 11/03/2026 | 10 | 08/09/2026 a 17/09/2026 |
+| 506135021 | CJUR-SEJUSP | Eduardo de Oliveira Nishi | 24/08/2024 a 23/08/2025 | 10 | 08/09/2026 a 17/09/2026 |
+| 819774021 | LAB | Eduardo Henrique Alves | 02/09/2025 a 01/09/2026 | 10 | 02/09/2026 a 11/09/2026 |
+| 130419027 | PAG | Elcia Tatiane Pazeto Puks Campos | 13/04/2025 a 12/04/2026 | 10 | 30/09/2026 a 09/10/2026 |
+| 87999023 | PDR | Ellen Rocha dos Santos | 22/03/2025 a 21/03/2026 | 15 | 08/09/2026 a 22/09/2026 |
+| 441318024 | PCDA | Emilly Mendonça Albuquerque Xavier | 07/02/2025 a 06/02/2026 | 10 | 08/09/2026 a 17/09/2026 (18/09/2026 e 21/09/2026 - Doação de Sangue) |
+| 120262024 | PAG | Fernanda França Fortuna | 01/04/2025 a 31/03/2026 | 10 | 08/09/2026 a 17/09/2026 |
+| 478746023 | PCS | Gabriel Aristides Soares de Souza | 01/01/2025 a 31/12/2025 | 15 | 08/09/2026 a 22/09/2026 |
+| 67799023 | PAT | Jaci Faustino da Fonseca | 01/01/2025 a 31/12/2025 | 15 | 14/09/2026 a 28/09/2026 |
+| 815090022 | LAB | Jorge Fernando da Silva Cecatto | 24/10/2024 a 23/10/2025 | 10 | 14/09/2026 a 23/09/2026 |
+| 467075023 | CJUR-AGESUL | José Renato Ferreira da Silva | 01/01/2025 a 31/12/2025 | 10 | 21/09/2026 a 30/09/2026 |
+| 503862021 | CJUR-SEL | Juliana Rodrigues Bessa | 03/04/2025 a 02/04/2026 | 20 | 14/09/2026 a 03/10/2026 |
+| 814588021 | PJ | Julio de Miranda Bastos Neto | 24/09/2024 a 23/09/2025 | 10 | 08/09/2026 a 17/09/2026 |
+| 488407021 | CJUR-SEGOV | Kamila Rezende Suenaga | 18/03/2025 a 17/03/2026 | 15 | 01/09/2026 a 15/09/2026 |
+| 477943024 | PCDA | Karolina Oliveira da Silva | 01/10/2024 a 30/09/2025 | 10 | 08/09/2026 a 17/09/2026 (18/09/2026 - Doação de Sangue) |
+| 498645024 | PJ | Katiuscia Haralampidis Carneiro da Costa da Fonseca | 14/03/2025 a 13/03/2026 | 10 | 21/09/2026 a 30/09/2026 |
+| 118744025 | PJ | Marcus Vinicius Sampaio de Brum | 01/01/2025 a 31/12/2025 | 10 | 28/09/2026 a 07/10/2026 |
+| 512273021 | PPREV | Marina de Lima Betfuer | 08/05/2025 a 07/05/2026 | 10 | 08/09/2026 a 17/09/2026 |
+| 489036023 | PCS | Nathalia Figueiredo Martinez | 01/01/2025 a 31/12/2025 | 10 | 14/09/2026 a 23/09/2026 |
+| 486770025 | PEL | Paloma da Silva Coimbra | 16/02/2025 a 15/02/2026 | 10 | 16/09/2026 a 25/09/2026 |
+| 492799023 | PRB | Petronio Augusto Carvalho Olivieri Filho | 01/08/2025 a 31/07/2026 | 15 | 16/09/2026 a 30/09/2026 |
+| 468558021 | PAT | Priscilla de Souza Matozo | 09/01/2025 a 08/01/2026 | 10 | 08/09/2026 a 17/09/2026 |
+| 507972022 | PS | Regiane dos Santos Arruda | 17/10/2024 a 16/10/2025 | 15 | 24/09/2026 a 08/10/2026 |
+| 507984023 | PCDA | Vinicius Kayke da Silva de Souza | 07/02/2025 a 06/02/2026 | 15 | 14/09/2026 a 28/09/2026 |
+| 489793023 | PCDA | Yasmin Oliveira Franca | 01/08/2024 a 31/07/2025 | 10 | 08/09/2026 a 17/09/2026 |
+
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
+
+RAFAEL KOEHLER SANSON
+
+Procurador do Estado
+
+Chefe da COPGE
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 119
 
-1 de setembro de 2026
+RESOLUÇÃO “P” PGE/MS/N. 269, DE 31 DE AGOSTO DE 2026.
 
-Página 119
+O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve:
 
-RESOLUÇÃO “P” PGE/MS/N. 269, DE 31 DE AGOSTO DE 2026. O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve: DESIGNAR Regiane dos Santos Arruda, ocupante do cargo em comissão de Direção Intermediária e Assessoramento, matrícula n. 507972022, para responder pela Chefia da Unidade de Apoio da Procuradoria de Saúde - UA PSP, sem prejuízo de suas funções, por motivo de férias da Titular Anailu Roza Denis, ocupante do cargo em comissão de Direção Especial e Assessoramento, matrícula n. 813500021, no período de 27 de agosto de 2026 a 30 de setembro de 2026. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. RAFAEL KOEHLER SANSON Procurador do Estado Chefe da COPGE RESOLUÇÃO “P” PGE/MS/N. 270, DE 31 DE AGOSTO DE 2026. O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve: TORNAR PÚBLICA a relação dos servidores desta Procuradoria-Geral do Estado que apresentaram atestados médicos, nos meses de julho e agosto de 2026: Nome Adriann Cáceres Vegas Bruna Karoline Rosa do Amaral Cácyla Aparecida Baur Arfux Daniela Pereira Diogo Douglas Barbosa Felipe Fabiane Ferreira London Gilmar Rodrigues Da Silva Julio Cesar Ayusso de Carvalho Julio Cesar Ayusso de Carvalho Julio Cesar Ayusso de Carvalho Lidia Morro Silveira Patricia Feitosa de Oliveira Chaves Patricia Souza de Paiva Priscilla de Souza Matozo Victor Silveira Farias
+DESIGNAR Regiane dos Santos Arruda, ocupante do cargo em comissão de Direção Intermediária e Assessoramento, matrícula n. 507972022, para responder pela Chefia da Unidade de Apoio da Procuradoria de Saúde - UA PSP, sem prejuízo de suas funções, por motivo de férias da Titular Anailu Roza Denis, ocupante do cargo em comissão de Direção Especial e Assessoramento, matrícula n. 813500021, no período de 27 de agosto de 2026 a 30 de setembro de 2026.
 
-Matrícula 813499021 433626026 468571021 370218021 500623022 481331023 39143029 120350024 120350024 120350024 365052025 477937022 74303022 468558021 487448023
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-Atestado Médico/Bim Atestado Atestado Atestado Atestado Atestado Atestado Atestado Atestado Atestado Atestado Atestado Atestado Atestado Atestado Atestado
+RAFAEL KOEHLER SANSON
 
-Período 07/07/2026 24/08/2026 a 30/08/2026 03/07/2026 a 16/07/2026 12/07/2026 a 14/07/2026 11/07/2026 a 24/07/2026 10/08/2026 11/08/2026 a 20/08/2026 14/07/2026 a 28/07/2026 12/08/2026 21/08/2026 08/07/2026 15/07/2026 a 24/07/2026 03/08/2026 20/08/2026 a 02/09/2026 18/07/2026 a 22/07/2026
+Procurador do Estado
 
-CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. RAFAEL KOEHLER SANSON Procurador do Estado Chefe da COPGE RESOLUÇÃO “P” PGE/MS/N. 271, DE 31 DE AGOSTO DE 2026. O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve: DESIGNAR Emilly Sales de Oliveira, ocupante do cargo em comissão de Gestão e Assistência, matrícula n. 506194022, para responder pela Chefia da Assessoria Técnica do Gabinete - ASTEC/GAB, sem prejuízo de suas funções, por motivo de Licença saúde da Titular Bruna Karoline Rosa do Amaral, ocupante do cargo em comissão de Direção Gerencial Especial e Assessoramento, matrícula n. 433626026, no período de 24 de agosto de 2026 a 30 de agosto de 2026. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. RAFAEL KOEHLER SANSON Procurador do Estado Chefe da COPGE
+Chefe da COPGE
+
+RESOLUÇÃO “P” PGE/MS/N. 270, DE 31 DE AGOSTO DE 2026.
+
+O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve:
+
+TORNAR PÚBLICA a relação dos servidores desta Procuradoria-Geral do Estado que apresentaram atestados médicos, nos meses de julho e agosto de 2026:
+
+| Nome | Matrícula | Atestado Médico/Bim | Período |
+| --- | --- | --- | --- |
+| Adriann Cáceres Vegas | 813499021 | Atestado | 07/07/2026 |
+| Bruna Karoline Rosa do Amaral | 433626026 | Atestado | 24/08/2026 a 30/08/2026 |
+| Cácyla Aparecida Baur Arfux | 468571021 | Atestado | 03/07/2026 a 16/07/2026 |
+| Daniela Pereira Diogo | 370218021 | Atestado | 12/07/2026 a 14/07/2026 |
+| Douglas Barbosa Felipe | 500623022 | Atestado | 11/07/2026 a 24/07/2026 |
+| Fabiane Ferreira London | 481331023 | Atestado | 10/08/2026 |
+| Gilmar Rodrigues Da Silva | 39143029 | Atestado | 11/08/2026 a 20/08/2026 |
+| Julio Cesar Ayusso de Carvalho | 120350024 | Atestado | 14/07/2026 a 28/07/2026 |
+| Julio Cesar Ayusso de Carvalho | 120350024 | Atestado | 12/08/2026 |
+| Julio Cesar Ayusso de Carvalho | 120350024 | Atestado | 21/08/2026 |
+| Lidia Morro Silveira | 365052025 | Atestado | 08/07/2026 |
+| Patricia Feitosa de Oliveira Chaves | 477937022 | Atestado | 15/07/2026 a 24/07/2026 |
+| Patricia Souza de Paiva | 74303022 | Atestado | 03/08/2026 |
+| Priscilla de Souza Matozo | 468558021 | Atestado | 20/08/2026 a 02/09/2026 |
+| Victor Silveira Farias | 487448023 | Atestado | 18/07/2026 a 22/07/2026 |
+
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
+
+RAFAEL KOEHLER SANSON
+
+Procurador do Estado Chefe da COPGE
+
+RESOLUÇÃO “P” PGE/MS/N. 271, DE 31 DE AGOSTO DE 2026.
+
+O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve:
+
+DESIGNAR Emilly Sales de Oliveira, ocupante do cargo em comissão de Gestão e Assistência, matrícula n. 506194022, para responder pela Chefia da Assessoria Técnica do Gabinete - ASTEC/GAB, sem prejuízo de suas funções, por motivo de Licença saúde da Titular Bruna Karoline Rosa do Amaral, ocupante do cargo em comissão de Direção Gerencial Especial e Assessoramento, matrícula n. 433626026, no período de 24 de agosto de 2026 a 30 de agosto de 2026.
+
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
+
+RAFAEL KOEHLER SANSON
+
+Procurador do Estado
+
+Chefe da COPGE
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 120
 
-1 de setembro de 2026
+RESOLUÇÃO “P” PGE/MS/N. 272, DE 31 DE AGOSTO DE 2026.
 
-Página 120
+O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve:
 
-RESOLUÇÃO “P” PGE/MS/N. 272, DE 31 DE AGOSTO DE 2026. O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve: DESIGNAR Luzinete Balan Feitoza, ocupante do cargo efetivo de Procuradora de Entidades Públicas, matrícula n. 58059022, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, para exercer função de Gerenciamento de unidade e atividades na Coordenadoria Jurídica da Procuradoria-Geral do Estado na Agência Estadual de Administração do Sistema Penitenciário = CJUR/AGEPEN, sem prejuízo de suas funções, durante a LICENÇA MÉDICA por motivo de doença em pessoa da família da Titular Valeska Maria Alves Pires, matrícula n. 116386022, no período de 17 de agosto de 2026 a 20 de agosto de 2026, nos termos do art. 12, inciso V, “a”, da Lei n. 6.179, de 21 de dezembro de 2023. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. RAFAEL KOEHLER SANSON Procurador do Estado Chefe da COPGE RESOLUÇÃO “P” PGE/MS/N. 273, DE 31 DE AGOSTO DE 2026. O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve: DESIGNAR Roger Amaro, ocupante do cargo em comissão de Direção Intermediária e Assessoramento, matrícula n. 434355026, para responder pela Chefia da Diretoria de Planejamento, Orçamento e Controle Interno - DPLAN/COPGE, sem prejuízo de suas funções, por motivo de LICENÇA MÉDICA do Titular Gilmar Rodrigues da Silva, ocupante do cargo em comissão de Direção Executiva e Assessoramento, matrícula n. 39143029, no período de 11 de agosto de 2026 a 20 de agosto de 2026. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. RAFAEL KOEHLER SANSON Procurador do Estado Chefe da COPGE
+DESIGNAR Luzinete Balan Feitoza, ocupante do cargo efetivo de Procuradora de Entidades Públicas, matrícula n. 58059022, integrante do Quadro Permanente do Estado de Mato Grosso do Sul, para exercer função de Gerenciamento de unidade e atividades na Coordenadoria Jurídica da Procuradoria-Geral do Estado na Agência Estadual de Administração do Sistema Penitenciário = CJUR/AGEPEN, sem prejuízo de suas funções, durante a LICENÇA MÉDICA por motivo de doença em pessoa da família da Titular Valeska Maria Alves Pires, matrícula n. 116386022, no período de 17 de agosto de 2026 a 20 de agosto de 2026, nos termos do art. 12, inciso V, “a”, da Lei n. 6.179, de 21 de dezembro de 2023.
 
-Secretaria de Estado de Educação APOSTILA DO SECRETÁRIO DE ESTADO DE EDUCAÇÃO APOSTILAR a Resolução abaixo identificada, na parte que concede Readaptação Provisória à servidora MARIA ZELBA MEDEIROS DO NASCIMENTO, matrícula n. 5685021, ocupante do cargo de Agente de Atividades Educacionais, conforme especificação abaixo, para fins de regularização de vida funcional (Processo n. 290589672025 - CODIF/SED/2026). Resolução/data RESOLUÇÃO “P” SED n. 2.268, de 10 de agosto de 2026.
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-Diário Oficial n./data/página Diário Oficial n. 12.246, de 11 de agosto de 2026, página 105.
+RAFAEL KOEHLER SANSON
 
-Onde consta 21/6/2026 a 27/12/2026
+Procurador do Estado
 
-Passe a constar 21/6/2026 a 17/12/2026
+Chefe da COPGE
 
-CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026. HELIO QUEIROZ DAHER Secretário de Estado de Educação RESOLUÇÃO “P” SED N. 2.475, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve: CONCEDER à servidora CONCEIÇÃO FERREIRA DE ARAÚJO, matrícula n. 465808029, ocupante do cargo de Professor, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Educação, em exercício na Escola Estadual Cívico-Militar Coronel Lima de Figueiredo, no município de Maracaju/MS, 8 (oito) dias de afastamento do serviço, em virtude de casamento/Licença Gala, com fulcro no art. 171, inciso III, alínea “a” da Lei n. 1.102, de 10 de outubro de 1990, no período de 20 a 27 de agosto de 2026 (Processo n. 290573612026 – CODIF/SED/2026).
+RESOLUÇÃO “P” PGE/MS/N. 273, DE 31 DE AGOSTO DE 2026.
+
+O COORDENADOR DA PROCURADORIA-GERAL DO ESTADO DE MATO GROSSO DO SUL, no uso de sua atribuição delegada, resolve:
+
+DESIGNAR Roger Amaro, ocupante do cargo em comissão de Direção Intermediária e Assessoramento, matrícula n. 434355026, para responder pela Chefia da Diretoria de Planejamento, Orçamento e Controle Interno - DPLAN/COPGE, sem prejuízo de suas funções, por motivo de LICENÇA MÉDICA do Titular Gilmar Rodrigues da Silva, ocupante do cargo em comissão de Direção Executiva e Assessoramento, matrícula n. 39143029, no período de 11 de agosto de 2026 a 20 de agosto de 2026.
+
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
+
+RAFAEL KOEHLER SANSON
+
+Procurador do Estado
+
+Chefe da COPGE
+
+Secretaria de Estado de Educação
+
+APOSTILA DO SECRETÁRIO DE ESTADO DE EDUCAÇÃO
+
+APOSTILAR a Resolução abaixo identificada, na parte que concede Readaptação Provisória à servidora MARIA ZELBA MEDEIROS DO NASCIMENTO, matrícula n. 5685021, ocupante do cargo de Agente de Atividades Educacionais, conforme especificação abaixo, para fins de regularização de vida funcional (Processo n. 290589672025 - CODIF/SED/2026).
+
+| Resolução/data | Diário Oficial n./data/página | Onde consta | Passe a constar |
+| --- | --- | --- | --- |
+| RESOLUÇÃO “P” SED n. 2.268, de 10 de agosto de 2026. | Diário Oficial n. 12.246, de 11 de agosto de 2026, página 105. | 21/6/2026 a 27/12/2026 | 21/6/2026 a 17/12/2026 |
+
+CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026.
+
+HELIO QUEIROZ DAHER Secretário de Estado de Educação
+
+RESOLUÇÃO “P” SED N. 2.475, DE 31 DE AGOSTO DE 2026.
+
+O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve:
+
+CONCEDER à servidora CONCEIÇÃO FERREIRA DE ARAÚJO, matrícula n. 465808029, ocupante do cargo de Professor, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Educação, em exercício na Escola Estadual Cívico-Militar Coronel Lima de Figueiredo, no município de Maracaju/MS, 8 (oito) dias de afastamento do serviço, em virtude de casamento/Licença Gala, com fulcro no art. 171, inciso III, alínea “a” da Lei n. 1.102, de 10 de outubro de 1990, no período de 20 a 27 de agosto de 2026 (Processo n. 290573612026 – CODIF/SED/2026).
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 121
 
-1 de setembro de 2026
+CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026.
 
-Página 121
+HELIO QUEIROZ DAHER Secretário de Estado de Educação
 
-CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026. HELIO QUEIROZ DAHER Secretário de Estado de Educação RESOLUÇÃO “P” SED N. 2.476, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve: CONCEDER à servidora MAGALY CORONEL DA SILVA, matrícula n. 133358031, ocupante do cargo de Professor, do Quadro Temporário de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Educação, em exercício na Escola Estadual Marechal Deodoro da Fonseca, no município de Aquidauana/ MS, 3 (três) dias de afastamento do serviço, em virtude de casamento/Licença Gala, com fulcro no art. 22, inciso IX da Lei Complementar n. 87, de 31 de janeiro de 2000, no período de 25 a 27 de agosto de 2026 (Processo n. 290574862026 – CODIF/SED/2026). CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026. HELIO QUEIROZ DAHER Secretário de Estado de Educação RESOLUÇÃO “P” SED N. 2.477, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve: CONCEDER ao servidor CLAUDIO NERIS BAES FERNANDES, matrícula n. 104731021, ocupante do cargo de Professor, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotado na Secretaria de Estado de Educação, em exercício na Escola Estadual Marechal Deodoro da Fonseca, no município de Aquidauana/MS, 8 (oito) dias de afastamento do serviço, em virtude de casamento/Licença Gala, com fulcro no art. 171, inciso III, alínea “a” da Lei n. 1.102, de 10 de outubro de 1990, no período de 25 de agosto a 1º de setembro de 2026 (Processo n. 290574852026 - CODIF/SED/2026). CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026. HELIO QUEIROZ DAHER Secretário de Estado de Educação RESOLUÇÃO “P” SED N. 2.478, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve: CONCEDER Progressão Funcional por Grau de Habilitação para as referências constantes da relação abaixo, aos Servidores pertencentes a carreira de Apoio à Educação Básica, lotados na Secretaria de Estado de Educação, nos termos da Lei Complementar n. 087, de 31 de janeiro de 2000 com a redação dada pela Lei Complementar n. 342, de 17 de dezembro de 2024, c/c o Decreto n. 16.758, de 1º de abril de 2026 Processo n. 290573702026 – CVPEB/SED/2026). Cargo: AGENTE DE ATIVIDADES EDUCACIONAIS Função: AGENTE DE ATIVIDADES EDUCACIONAIS Matrícula 42578021 84762021 72522021 113664021 122876021 90876021 82211021 83516021 87620021
+RESOLUÇÃO “P” SED N. 2.476, DE 31 DE AGOSTO DE 2026.
 
-Nome Divaci da Silva Eudalice Gomes dos Santos Fernandes Francisco Marques de Brito Ivanildo Ferreira dos Santos Junior Ligia Andrea Menegati Costa Nilza Maria da Silva Sandra Maria Lopes Ferreira Ferraciolli Vanildo de Almeida Borges Walkiria Orgeda de Moraes Vieira
+O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve:
 
-Referência Da Para 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3
+CONCEDER à servidora MAGALY CORONEL DA SILVA, matrícula n. 133358031, ocupante do cargo de Professor, do Quadro Temporário de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Educação, em exercício na Escola Estadual Marechal Deodoro da Fonseca, no município de Aquidauana/ MS, 3 (três) dias de afastamento do serviço, em virtude de casamento/Licença Gala, com fulcro no art. 22, inciso IX da Lei Complementar n. 87, de 31 de janeiro de 2000, no período de 25 a 27 de agosto de 2026 (Processo n. 290574862026 – CODIF/SED/2026).
 
-Validade 07/05/2026 29/05/2026 11/06/2026 26/06/2026 13/05/2026 10/05/2026 10/05/2026 15/08/2026 15/05/2026
+CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026.
+
+HELIO QUEIROZ DAHER Secretário de Estado de Educação
+
+RESOLUÇÃO “P” SED N. 2.477, DE 31 DE AGOSTO DE 2026.
+
+O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve:
+
+CONCEDER ao servidor CLAUDIO NERIS BAES FERNANDES, matrícula n. 104731021, ocupante do cargo de Professor, pertencente ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotado na Secretaria de Estado de Educação, em exercício na Escola Estadual Marechal Deodoro da Fonseca, no município de Aquidauana/MS, 8 (oito) dias de afastamento do serviço, em virtude de casamento/Licença Gala, com fulcro no art. 171, inciso III, alínea “a” da Lei n. 1.102, de 10 de outubro de 1990, no período de 25 de agosto a 1º de setembro de 2026 (Processo n. 290574852026 - CODIF/SED/2026).
+
+CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026.
+
+HELIO QUEIROZ DAHER Secretário de Estado de Educação
+
+RESOLUÇÃO “P” SED N. 2.478, DE 31 DE AGOSTO DE 2026.
+
+O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve:
+
+CONCEDER Progressão Funcional por Grau de Habilitação para as referências constantes da relação abaixo, aos Servidores pertencentes a carreira de Apoio à Educação Básica, lotados na Secretaria de Estado de Educação, nos termos da Lei Complementar n. 087, de 31 de janeiro de 2000 com a redação dada pela Lei Complementar n. 342, de 17 de dezembro de 2024, c/c o Decreto n. 16.758, de 1º de abril de 2026 Processo n. 290573702026 – CVPEB/SED/2026).
+
+Cargo: AGENTE DE ATIVIDADES EDUCACIONAIS Função: AGENTE DE ATIVIDADES EDUCACIONAIS
+
+| Matrícula | Nome | Referência |  | Validade |
+| --- | --- | --- | --- | --- |
+|  |  | Da | Para |  |
+| 42578021 | Divaci da Silva | 2 | 3 | 07/05/2026 |
+| 84762021 | Eudalice Gomes dos Santos Fernandes | 2 | 3 | 29/05/2026 |
+| 72522021 | Francisco Marques de Brito | 2 | 3 | 11/06/2026 |
+| 113664021 | Ivanildo Ferreira dos Santos Junior | 2 | 3 | 26/06/2026 |
+| 122876021 | Ligia Andrea Menegati Costa | 2 | 3 | 13/05/2026 |
+| 90876021 | Nilza Maria da Silva | 2 | 3 | 10/05/2026 |
+| 82211021 | Sandra Maria Lopes Ferreira Ferraciolli | 2 | 3 | 10/05/2026 |
+| 83516021 | Vanildo de Almeida Borges | 2 | 3 | 15/08/2026 |
+| 87620021 | Walkiria Orgeda de Moraes Vieira | 2 | 3 | 15/05/2026 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 122
 
-1 de setembro de 2026
+Cargo: AGENTE DE ATIVIDADES EDUCACIONAIS Função: AGENTE DE MERENDA
 
-Página 122
+| Matrícula | Nome | Referência |  | Validade |
+| --- | --- | --- | --- | --- |
+|  |  | Da | Para |  |
+| 104547021 | Aparecida Michelle da Silva Souza | 2 | 3 | 26/06/2026 |
+| 482981021 | Fabiola Vidal Rosa Duarte | 2 | 3 | 15/05/2026 |
+| 426394021 | Zeneide Maria Arakaki de Sa | 2 | 3 | 10/07/2026 |
 
-Cargo: AGENTE DE ATIVIDADES EDUCACIONAIS Função: AGENTE DE MERENDA Matrícula
+Cargo: ASSISTENTE DE ATIVIDADES EDUCACIONAIS Função: ASSISTENTE DE ATIVIDADES EDUCACIONAIS
 
-Nome
+| Matrícula | Nome | Referência |  | Validade |
+| --- | --- | --- | --- | --- |
+|  |  | Da | Para |  |
+| 90628021 | Alessandra Roque Cabanhas da Silva | 2 | 3 | 15/05/2026 |
+| 82481021 | Cassia Regina Teixeira | 2 | 3 | 07/05/2026 |
+| 113443021 | Cristiana Oliveira da Silva | 2 | 3 | 07/05/2026 |
+| 116167021 | Debora Kummer de Avila | 2 | 3 | 07/05/2026 |
+| 131302021 | Edna dos Santos Oliveira Silva | 2 | 3 | 14/05/2026 |
+| 111377021 | Elizangela Alves da Silva | 2 | 3 | 21/06/2026 |
+| 54242021 | Euripes Charao Barbosa | 2 | 3 | 14/06/2026 |
+| 24145021 | Fabiana da Silva Leite | 2 | 3 | 10/06/2026 |
+| 72828027 | Franciele Gonçalves de Oliveira | 2 | 3 | 06/05/2026 |
+| 504955021 | Graciela Candia | 2 | 3 | 10/05/2026 |
+| 80388021 | Helaine Scramin Braga Bezerra | 2 | 3 | 10/06/2026 |
+| 84987021 | Jorge Portilho de Sosa | 2 | 3 | 07/05/2026 |
+| 12220021 | José Gilberto da Silva Prado | 2 | 3 | 17/05/2026 |
+| 488068021 | Mychelly Pereira da Silva | 2 | 3 | 14/05/2026 |
+| 84154021 | Naurelino Soares de Assumpção | 2 | 3 | 09/05/2026 |
+| 25695021 | Neide Roman | 2 | 3 | 07/05/2026 |
+| 29808021 | Neuza Santana | 2 | 3 | 23/05/2026 |
+| 83183023 | Reginaldo Gonçalves | 2 | 3 | 05/06/2026 |
+| 108616021 | Rosilene Doracy Vilamaior | 2 | 3 | 07/05/2026 |
+| 66146021 | Rosilene Dourisboure Marques | 2 | 3 | 15/05/2026 |
+| 90857021 | Rosilene Fernandes | 2 | 3 | 17/05/2026 |
+| 79736021 | Rubia Elaine Coradini de Oliveira | 2 | 3 | 17/05/2026 |
+| 83459023 | Sebastião Rogerio Costa Soares | 2 | 3 | 06/05/2026 |
+| 77129021 | Sirlene Aparecida Machado | 2 | 3 | 19/06/2026 |
+| 491631021 | Suelen Soares de Carvalho | 2 | 3 | 06/05/2026 |
+| 42456022 | Vanessa Mier Rodrigues | 2 | 3 | 14/05/2026 |
 
-104547021 482981021 426394021
+CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026.
 
-Aparecida Michelle da Silva Souza Fabiola Vidal Rosa Duarte Zeneide Maria Arakaki de Sa
+HELIO QUEIROZ DAHER Secretário de Estado de Educação
 
-Referência Da Para 2 3 2 3 2 3
+RESOLUÇÃO “P” SED N. 2.479, DE 31 DE AGOSTO DE 2026.
 
-Validade 26/06/2026 15/05/2026 10/07/2026
+O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve:
 
-Cargo: ASSISTENTE DE ATIVIDADES EDUCACIONAIS Função: ASSISTENTE DE ATIVIDADES EDUCACIONAIS Matrícula 90628021 82481021 113443021 116167021 131302021 111377021 54242021 24145021 72828027 504955021 80388021 84987021 12220021 488068021 84154021 25695021 29808021 83183023 108616021 66146021 90857021 79736021 83459023 77129021 491631021 42456022
+CONCEDER Progressão Funcional por Grau de Habilitação, para as referências constantes da relação abaixo, aos Professores pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Educação, com fundamento nos artigos 25 e 26, ambos da Lei Complementar n. 87, de 31 de janeiro de 2000, com redação dada pela Lei Complementar n. 277 de 15 de outubro de 2020 (Processo n. 290573752026 – CVPEB/SED/2026).
 
-Referência Da Para 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3 2 3
+| Matrícula | Servidor | Cargo | Cl/Ref. | Validade |
+| --- | --- | --- | --- | --- |
+| 91116021 | Adriani Denisia Martini de Barros | Professor | E-4 | 27/05/2026 |
+| 468457021 | Ana Rubia Delfin Avila | Professor | B-4 | 21/06/2026 |
+| 468457023 | Ana Rubia Delfin Avila | Professor | A-4 | 21/06/2026 |
+| 79101022 | Pedro Aprigio dos Santos | Professor | B-4 | 15/05/2026 |
 
-Nome Alessandra Roque Cabanhas da Silva Cassia Regina Teixeira Cristiana Oliveira da Silva Debora Kummer de Avila Edna dos Santos Oliveira Silva Elizangela Alves da Silva Euripes Charao Barbosa Fabiana da Silva Leite Franciele Gonçalves de Oliveira Graciela Candia Helaine Scramin Braga Bezerra Jorge Portilho de Sosa José Gilberto da Silva Prado Mychelly Pereira da Silva Naurelino Soares de Assumpção Neide Roman Neuza Santana Reginaldo Gonçalves Rosilene Doracy Vilamaior Rosilene Dourisboure Marques Rosilene Fernandes Rubia Elaine Coradini de Oliveira Sebastião Rogerio Costa Soares Sirlene Aparecida Machado Suelen Soares de Carvalho Vanessa Mier Rodrigues
+CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026.
 
-Validade 15/05/2026 07/05/2026 07/05/2026 07/05/2026 14/05/2026 21/06/2026 14/06/2026 10/06/2026 06/05/2026 10/05/2026 10/06/2026 07/05/2026 17/05/2026 14/05/2026 09/05/2026 07/05/2026 23/05/2026 05/06/2026 07/05/2026 15/05/2026 17/05/2026 17/05/2026 06/05/2026 19/06/2026 06/05/2026 14/05/2026
-
-CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026. HELIO QUEIROZ DAHER Secretário de Estado de Educação RESOLUÇÃO “P” SED N. 2.479, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve: CONCEDER Progressão Funcional por Grau de Habilitação, para as referências constantes da relação abaixo, aos Professores pertencentes ao Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, lotados na Secretaria de Estado de Educação, com fundamento nos artigos 25 e 26, ambos da Lei Complementar n. 87, de 31 de janeiro de 2000, com redação dada pela Lei Complementar n. 277 de 15 de outubro de 2020 (Processo n. 290573752026 – CVPEB/SED/2026). Matrícula 91116021 468457021 468457023 79101022
-
-Servidor Adriani Denisia Martini de Barros Ana Rubia Delfin Avila Ana Rubia Delfin Avila Pedro Aprigio dos Santos
-
-Cargo Professor Professor Professor Professor
-
-Cl/Ref. E-4 B-4 A-4 B-4
-
-Validade 27/05/2026 21/06/2026 21/06/2026 15/05/2026
-
-CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026. HELIO QUEIROZ DAHER Secretário de Estado de Educação
+HELIO QUEIROZ DAHER Secretário de Estado de Educação
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -6389,37 +4272,60 @@ Estado de Mato Grosso do Sul, para responder pela função gratificada de Secret
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 126
 
-1 de setembro de 2026
+LOTAR a servidora NEOCI FERREIRA DOS SANTOS, matrícula n. 106662021, ocupante do cargo de Professor, do Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, nas escolas estaduais abaixo especificadas, todas localizadas no município de Glória de Dourados/MS, com validade a partir de 1º de janeiro de 2024, por retorno de readaptação, para regularização da vida funcional (Processo n. 290567912026 - CORLOT/SED/2026).
 
-Página 126
+Escola Estadual Profª. Eufrosina Pinto
 
-LOTAR a servidora NEOCI FERREIRA DOS SANTOS, matrícula n. 106662021, ocupante do cargo de Professor, do Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, nas escolas estaduais abaixo especificadas, todas localizadas no município de Glória de Dourados/MS, com validade a partir de 1º de janeiro de 2024, por retorno de readaptação, para regularização da vida funcional (Processo n. 290567912026 CORLOT/SED/2026). Escola Estadual Profª. Eufrosina Pinto Componente Curricular Matemática
+| Componente Curricular | Etapa | C/H | Turno |
+| --- | --- | --- | --- |
+| Matemática | EF | 8 | matutino |
 
-Etapa EF
+Escola Estadual Profª Vania Medeiros Lopes
 
-C/H 8
+| Componente Curricular | Etapa | C/H | Turno |
+| --- | --- | --- | --- |
+| Matemática | EF | 1 | integral |
+| Unidade Curricular | Etapa | C/H | Turno |
+| Matemática | EM | 3 | integral |
 
-Turno matutino
+Escola Estadual Weimar Torres
 
-Etapa EF Etapa EM
+| Componente Curricular | Etapa | C/H | Turnos |
+| --- | --- | --- | --- |
+| Matemática | EF | 4 | matutino |
+| Matemática | EF | 12 | vespertino |
+| Unidade Curricular | Etapa | C/H | Turno |
+| Matemática | EM | 4 | vespertino |
 
-C/H 1 C/H 3
+CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026.
 
-Turno integral Turno integral
+HELIO QUEIROZ DAHER Secretário de Estado de Educação
 
-Etapa EF EF Etapa EM
+RESOLUÇÃO “P” SED N. 2.492, DE 31 DE AGOSTO DE 2026.
 
-C/H 4 12 C/H 4
+O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve:
 
-Turnos matutino vespertino Turno vespertino
+REMOVER, a pedido, a servidora KELLY DE CARVALHO CÁCERES, matrícula n. 494015021, ocupante do cargo de Agente de Atividades Educacionais na função de Agente de Limpeza, do Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, da Escola Estadual General Malan, para a Escola Estadual Maria Constança Barros Machado, ambas localizadas no município de Campo Grande/MS, com carga horária de 40 horas semanais, fundamentado no inciso I do art. 39 da Lei Complementar n. 87, de 31 de janeiro de 2000, com validade a partir de 14 de agosto de 2026 (Processo n. 290573412026 – CORLOT/SED/2026).
 
-Escola Estadual Profª Vania Medeiros Lopes Componente Curricular Matemática Unidade Curricular Matemática Escola Estadual Weimar Torres Componente Curricular Matemática Matemática Unidade Curricular Matemática
+CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026.
 
-CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026. HELIO QUEIROZ DAHER Secretário de Estado de Educação
+HELIO QUEIROZ DAHER Secretário de Estado de Educação
 
-RESOLUÇÃO “P” SED N. 2.492, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve: REMOVER, a pedido, a servidora KELLY DE CARVALHO CÁCERES, matrícula n. 494015021, ocupante do cargo de Agente de Atividades Educacionais na função de Agente de Limpeza, do Quadro Permanente de Pessoal do Estado de Mato Grosso do Sul, da Escola Estadual General Malan, para a Escola Estadual Maria Constança Barros Machado, ambas localizadas no município de Campo Grande/MS, com carga horária de 40 horas semanais, fundamentado no inciso I do art. 39 da Lei Complementar n. 87, de 31 de janeiro de 2000, com validade a partir de 14 de agosto de 2026 (Processo n. 290573412026 – CORLOT/SED/2026). CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026. HELIO QUEIROZ DAHER Secretário de Estado de Educação RESOLUÇÃO “P” SED N. 2.493, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve: TORNAR SEM EFEITO a Resolução ”P” SED n. 1.862, de 26 de junho de 2026, publicada no Diário Oficial n. 12.201, de 29 de junho de 2026, página 236, na parte que concede Readaptação Provisória, do período de 24/2/2026 a 22/8/2026, à servidora EROILDE ROBERTA BENITES, matrícula n. 95009021, lotada no município de Caarapó/MS (Processo n. 290589672025 - CODIF/SED/2026). CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026. HELIO QUEIROZ DAHER Secretário de Estado de Educação RESOLUÇÃO “P” SED N. 2.494, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve:
+RESOLUÇÃO “P” SED N. 2.493, DE 31 DE AGOSTO DE 2026.
+
+O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve:
+
+TORNAR SEM EFEITO a Resolução ”P” SED n. 1.862, de 26 de junho de 2026, publicada no Diário Oficial n. 12.201, de 29 de junho de 2026, página 236, na parte que concede Readaptação Provisória, do período de 24/2/2026 a 22/8/2026, à servidora EROILDE ROBERTA BENITES, matrícula n. 95009021, lotada no município de Caarapó/MS (Processo n. 290589672025 - CODIF/SED/2026).
+
+CAMPO GRANDE/MS, 31 DE AGOSTO DE 2026.
+
+HELIO QUEIROZ DAHER Secretário de Estado de Educação
+
+RESOLUÇÃO “P” SED N. 2.494, DE 31 DE AGOSTO DE 2026.
+
+O SECRETÁRIO DE ESTADO DE EDUCAÇÃO, no uso de suas atribuições legais, e com fundamento no artigo 3º do Decreto n. 14.903, de 27 de dezembro de 2017, resolve:
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -6435,589 +4341,492 @@ Secretaria de Estado de Saúde RESOLUÇÃO “P” SES N. 597, DE 31 DE AGOSTO D
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-1 de setembro de 2026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 128
 
-Diário Oficial Eletrônico n. 12.267
+RESOLUÇÃO “P” SES n.592, DE 27 DE AGOSTO DE 2026.
 
-Página 128
+O SECRETÁRIO DE ESTADO DE SAÚDE, no uso de suas atribuições legais, resolve:
 
-RESOLUÇÃO “P” SES n.592, DE 27 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE SAÚDE, no uso de suas atribuições legais, resolve: CONCEDER à servidora relacionada abaixo, pertencente ao Quadro Permanente do Estado de Mato Grosso do Sul, no percentual e a partir da data mencionada, o Adicional por Tempo de Serviço, relativo a matrícula discriminada, com fulcro no art. 111, da Lei n. 1.102, de 10 de outubro de 1990, com redação dada pelo art. 4o, da Lei n. 2.157, de 26 de outubro de 2000, em conformidade com a Lei Complementar Federal n. 173, de 27 de maio de 2020, posteriormente alterada pela Lei Complementar Federal n. 191, de 08 de março de 2022. Matrícula
+CONCEDER à servidora relacionada abaixo, pertencente ao Quadro Permanente do Estado de Mato Grosso do Sul, no percentual e a partir da data mencionada, o Adicional por Tempo de Serviço, relativo a matrícula discriminada, com fulcro no art. 111, da Lei n. 1.102, de 10 de outubro de 1990, com redação dada pelo art. 4o, da Lei n. 2.157, de 26 de outubro de 2000, em conformidade com a Lei Complementar Federal n. 173, de 27 de maio de 2020, posteriormente alterada pela Lei Complementar Federal n. 191, de 08 de março de 2022.
 
-Servidora
+| Matrícula | Servidora | % | Anos | Período Aquisitivo | N° Processo | Data de Início |
+| --- | --- | --- | --- | --- | --- | --- |
+| 64470025 | Cleide Francisca Medeiro | 05 | 25 | 27/07/2021 a 25/07/2026 | 27.004.198-2008 | 26/07/2026 |
 
-Anos Período Aquisitivo
+Maurício Simões Corrêa Secretário de Estado de Saúde
 
-64470025
+DESPACHO DO SECRETÁRIO DE ESTADO DE SAÚDE Assunto: Auxílio-Funeral Interessada: Samila Fernanda Zanardo Meira Servidora falecida: Vera Lucia Zanardo Machado Processo nº: 27.022.346-2026 Decisão: Defiro o pedido, com fundamento na Manifestação ATE/SES nº 689/2026 e no art. 7º da Lei Estadual nº 2.590, de 26 de dezembro de 2002.
 
-Cleide Francisca Medeiro
+Campo Grande-MS, 27 de agosto de 2026.
 
-05
+Maurício Simões Corrêa Secretário de Estado de Saúde
 
-25
+TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR DE CONTRATO
 
-27/07/2021 a 25/07/2026
+Processo 27/022.472/2026 O SECRETÁRIO DE ESTADO DE SAÚDE DE MATO GROSSO DO SUL, no uso de suas atribuições legais, considerando a Lei n. 14.133/21 e no Decreto Estadual n. 15.938/2022, designa os servidores para exercerem a função de fiscal e gestor do Contrato, conforme dados abaixo mencionados: Dados do contrato:
 
-N° Processo
+| Dados do Contrato |  | 130/2026 | Identificador: 31511 |
+| --- | --- | --- | --- |
+| Partes | Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde |  |  |
+|  | Empresa Easycred Serviços de Crédito e Turismo Ltda. |  |  |
+| Objeto | O objeto do presente Contrato é a aquisição de passagens aéreas aéreas (nacionais e internacionais) e terrestres (estadual e interestadual) para atender as demandas da Coordenadoria de Demandas em Saúde - CDS/SRI/SES/MS, conforme especificações e quantitativos estabelecidos no Termo de Referência e na Proposta de Preços, anexos do Edital. |  |  |
+| Setor solicitante | Coordenadoria de Demandas em Saúde - CDS/SRI/SES/MS |  |  |
 
-Data de Início
+Dados dos servidores
 
-27.004.198-2008
+| Gestor do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Lígia Fernandes Lima Nantes | 96470023 |
+| SUBSTITUTO | Saniely Alexandre de Souza dos Santos | 508825021 |
 
-26/07/2026
-
-Maurício Simões Corrêa Secretário de Estado de Saúde DESPACHO DO SECRETÁRIO DE ESTADO DE SAÚDE Assunto: Auxílio-Funeral Interessada: Samila Fernanda Zanardo Meira Servidora falecida: Vera Lucia Zanardo Machado Processo nº: 27.022.346-2026 Decisão: Defiro o pedido, com fundamento na Manifestação ATE/SES nº 689/2026 e no art. 7º da Lei Estadual nº 2.590, de 26 de dezembro de 2002. Campo Grande-MS, 27 de agosto de 2026. Maurício Simões Corrêa Secretário de Estado de Saúde
-
-TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR DE CONTRATO Processo 27/022.472/2026 O SECRETÁRIO DE ESTADO DE SAÚDE DE MATO GROSSO DO SUL, no uso de suas atribuições legais, considerando a Lei n. 14.133/21 e no Decreto Estadual n. 15.938/2022, designa os servidores para exercerem a função de fiscal e gestor do Contrato, conforme dados abaixo mencionados: Dados do contrato: Dados do Contrato 130/2026 Identificador: 31511 Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde Partes Empresa Easycred Serviços de Crédito e Turismo Ltda. O objeto do presente Contrato é a aquisição de passagens aéreas aéreas (nacionais e internacionais) e terrestres (estadual e interestadual) para atender as demandas da Objeto Coordenadoria de Demandas em Saúde - CDS/SRI/SES/MS, conforme especificações e quantitativos estabelecidos no Termo de Referência e na Proposta de Preços, anexos do Edital. Setor solicitante Coordenadoria de Demandas em Saúde - CDS/SRI/SES/MS
-
-Dados dos servidores Gestor do Contrato
-
-Matrícula
-
-TITULAR
-
-Lígia Fernandes Lima Nantes
-
-96470023
-
-SUBSTITUTO
-
-Saniely Alexandre de Souza dos Santos
-
-508825021
-
-Fiscal do Contrato
-
-Matrícula
-
-TITULAR
-
-Bruna Mayara dos Santos Lourenço
-
-425979022
-
-UBSTITUTO
-
-Franciane Magna Batista Martins
-
-493081022
+| Fiscal do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Bruna Mayara dos Santos Lourenço | 425979022 |
+| UBSTITUTO | Franciane Magna Batista Martins | 493081022 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 129
 
-1 de setembro de 2026
-
-Página 129
-
-1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas.
-
-Obrigações gerais
+| Obrigações gerais | 1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. |
+| --- | --- |
 
 Mauricio Simões Corrêa Secretário de Estado de Saúde
 
-TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR Processo: 27/021.574/2026 Trata-se de designação de servidores para acompanhamento e fiscalização da execução de contratação, nos termos da Lei nº 14.133/2021 e Decreto n° 15.938 de 26 de maio de 2022, resolve: Dados do Processo
+TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR
 
-27/021.574/2026 Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde.
+Processo: 27/021.574/2026 Trata-se de designação de servidores para acompanhamento e fiscalização da execução de contratação, nos termos da Lei nº 14.133/2021 e Decreto n° 15.938 de 26 de maio de 2022, resolve:
 
-Partes
+| Dados do Processo | 27/021.574/2026 |
+| --- | --- |
+| Partes | Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde. |
+|  | Empresa: PROMEFARMA MEDICAMENTOS E PRODUTOS HOSPITALARES LTDA |
+| Objeto | Aqusição de medicamento para atender a demanda da Gerência de Assistência Farmacêutica Especializada. |
+| Setor solicitante | GEAFE/CAF/SRI/SES/MS. |
 
-Empresa: PROMEFARMA MEDICAMENTOS E PRODUTOS HOSPITALARES LTDA
+Dados dos servidores
 
-Objeto
+| Gestor do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Patrícia Veiga Carrilho Olszewski | 116534024 |
+| SUBSTITUTO | Alessandra Salvatori | 99350021 |
 
-Aqusição de medicamento para atender a demanda da Gerência de Assistência Farmacêutica Especializada.
+| Fiscal do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Elaine Ferreira da Silva | 478549021 |
+| SUBSTITUTO | Juliana Conegero | 500139021 |
 
-Setor solicitante
+| Obrigações gerais | 1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. 5. Os fiscais e gestores deste processo declaram possuir acesso ao sistema e- contratos. |
+| --- | --- |
 
-GEAFE/CAF/SRI/SES/MS.
+Mauricio Simões Corrêa
 
-Dados dos servidores Gestor do Contrato
-
-Matrícula
-
-TITULAR
-
-Patrícia Veiga Carrilho Olszewski
-
-116534024
-
-SUBSTITUTO
-
-Alessandra Salvatori
-
-99350021
-
-Fiscal do Contrato
-
-Matrícula
-
-TITULAR
-
-Elaine Ferreira da Silva
-
-478549021
-
-SUBSTITUTO
-
-Juliana Conegero
-
-500139021
-
-Obrigações gerais
-
-1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. 5. Os fiscais e gestores deste processo declaram possuir acesso ao sistema econtratos. Mauricio Simões Corrêa Matrícula: 502397021 Secretário de Estado de Saúde
+Matrícula: 502397021 Secretário de Estado de Saúde
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 130
 
-1 de setembro de 2026
+TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR
 
-Página 130
+Processo: 27/022.314/2026 Trata-se de designação de servidores para acompanhamento e fiscalização da execução de contratação, nos termos da Lei nº 14.133/2021 e Decreto n° 15.938 de 26 de maio de 2022, resolve:
 
-TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR Processo: 27/022.314/2026 Trata-se de designação de servidores para acompanhamento e fiscalização da execução de contratação, nos termos da Lei nº 14.133/2021 e Decreto n° 15.938 de 26 de maio de 2022, resolve: Dados do Processo
+| Dados do Processo | 27/022.314/2026 |
+| --- | --- |
+| Partes | Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde. |
+|  | Empresa: PROMEFARMA MEDICAMENTOS E PRODUTOS HOSPITALARES LTDA |
+| Objeto | Aqusição de medicamento para atender a demanda da Gerência de Assistência Farmacêutica Especializada. |
+| Setor solicitante | GEAFE/CAF/SRI/SES/MS. |
 
-27/022.314/2026
+Dados dos servidores
 
-Partes
+| Gestor do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Patrícia Veiga Carrilho Olszewski | 116534024 |
+| SUBSTITUTO | Alessandra Salvatori | 99350021 |
 
-Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde. Empresa: PROMEFARMA MEDICAMENTOS E PRODUTOS HOSPITALARES LTDA
+| Fiscal do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Beatriz Garcia Gomes | 128172021 |
+| SUBSTITUTO | Elaine Ferreira da Silva | 478549021 |
 
-Objeto Setor solicitante
+| Obrigações gerais | 1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. 5. Os fiscais e gestores deste processo declaram possuir acesso ao sistema e- contratos. |
+| --- | --- |
 
-Aqusição de medicamento para atender a demanda da Gerência de Assistência Farmacêutica Especializada. GEAFE/CAF/SRI/SES/MS.
+Mauricio Simões Corrêa
 
-Dados dos servidores Gestor do Contrato
+Matrícula: 502397021 Secretário de Estado de Saúde
 
-Matrícula
+TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR DE CONTRATO
 
-TITULAR
+Processo 27/021.654/2026 O SECRETÁRIO DE ESTADO DE SAÚDE DE MATO GROSSO DO SUL, no uso de suas atribuições legais, considerando a Lei n. 14.133/21 e no Decreto Estadual n. 15.938/2022, designa os servidores para exercerem a função de fiscal e gestor do Contrato, conforme dados abaixo mencionados: Dados do contrato:
 
-Patrícia Veiga Carrilho Olszewski
-
-116534024
-
-SUBSTITUTO
-
-Alessandra Salvatori
-
-99350021
-
-Fiscal do Contrato
-
-Matrícula
-
-TITULAR
-
-Beatriz Garcia Gomes
-
-128172021
-
-SUBSTITUTO
-
-Elaine Ferreira da Silva
-
-478549021
-
-Obrigações gerais
-
-1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. 5. Os fiscais e gestores deste processo declaram possuir acesso ao sistema econtratos.
-
-Mauricio Simões Corrêa Matrícula: 502397021 Secretário de Estado de Saúde TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR DE CONTRATO Processo 27/021.654/2026 O SECRETÁRIO DE ESTADO DE SAÚDE DE MATO GROSSO DO SUL, no uso de suas atribuições legais, considerando a Lei n. 14.133/21 e no Decreto Estadual n. 15.938/2022, designa os servidores para exercerem a função de fiscal e gestor do Contrato, conforme dados abaixo mencionados: Dados do contrato: Dados do Contrato 126/2026 Identificador: 31407 Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde Partes Empresa: Easycred Serviços de Crédito e Turismo Ltda. O objeto do presente Contrato é a aquisição de passagens rodoviárias para atender as demandas da Superintendência de Vigilância em Saúde - SVS/SES/MS, Objeto conforme especificações e quantitativos estabelecidos no Termo de Referência e na Proposta de Preços, anexos do Edital. Setor solicitante SVS/SES/MS
+| Dados do Contrato |  | 126/2026 | Identificador: 31407 |
+| --- | --- | --- | --- |
+| Partes | Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde |  |  |
+|  | Empresa: Easycred Serviços de Crédito e Turismo Ltda. |  |  |
+| Objeto | O objeto do presente Contrato é a aquisição de passagens rodoviárias para atender as demandas da Superintendência de Vigilância em Saúde - SVS/SES/MS, conforme especificações e quantitativos estabelecidos no Termo de Referência e na Proposta de Preços, anexos do Edital. |  |  |
+| Setor solicitante | SVS/SES/MS |  |  |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 131
 
-1 de setembro de 2026
+Dados dos servidores
 
-Página 131
+| Gestor do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Danielle Galindo Martins Tebet | 126393022 |
+| SUBSTITUTO | Carlos Augusto da Silva Fontoura | 94290022 |
 
-Dados dos servidores Gestor do Contrato
+| Fiscal do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Tatiane dos Santos Fernandes | 818969021 |
+| SUBSTITUTO | João Paulo dos Santos | 818988021 |
 
-Matrícula
+| Obrigações Gerais | 1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. |
+| --- | --- |
 
-TITULAR
+Mauricio Simões Corrêa Secretário de Estado de Saúde
 
-Danielle Galindo Martins Tebet
+TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR Processo: 27/022.443/2026- PEDIDO 0001/SES/2026 Trata-se de designação de servidores para acompanhamento e fiscalização da execução de contratação, nos termos da Lei nº 14.133/2021 e Decreto n° 15.938 de 26 de maio de 2022, resolve:
 
-126393022
+| Dados do Processo | 27/022.443/2026- PEDIDO 0001/SES/2026 |
+| --- | --- |
+| Partes | Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde. |
+|  | Empresa : ONCO PROD DIST. DE PROD. HOSP. LTDA (DF) |
+| Objeto | Aqusição de medicamento para atender a demanda da Gerência de Assistência Farmacêutica Especializada. |
+| Setor solicitante | GEAFE/CAF/SRI/SES/MS. |
 
-SUBSTITUTO
+Dados dos servidores
 
-Carlos Augusto da Silva Fontoura
+| Gestor do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Patrícia Veiga Carrilho Olszewski | 116534024 |
+| SUBSTITUTO | Alessandra Salvatori | 99350021 |
 
-94290022
-
-Fiscal do Contrato
-
-Matrícula
-
-TITULAR
-
-Tatiane dos Santos Fernandes
-
-818969021
-
-SUBSTITUTO
-
-João Paulo dos Santos
-
-818988021
-
-Obrigações Gerais
-
-1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas.
-
-Mauricio Simões Corrêa Secretário de Estado de Saúde TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR Processo: 27/022.443/2026PEDIDO 0001/SES/2026 Trata-se de designação de servidores para acompanhamento e fiscalização da execução de contratação, nos termos da Lei nº 14.133/2021 e Decreto n° 15.938 de 26 de maio de 2022, resolve: Dados do Processo
-
-27/022.443/2026PEDIDO 0001/SES/2026
-
-Partes
-
-Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde. Empresa : ONCO PROD DIST. DE PROD. HOSP. LTDA (DF)
-
-Objeto Setor solicitante
-
-Aqusição de medicamento para atender a demanda da Gerência de Assistência Farmacêutica Especializada. GEAFE/CAF/SRI/SES/MS.
-
-Dados dos servidores Gestor do Contrato
-
-Matrícula
-
-TITULAR
-
-Patrícia Veiga Carrilho Olszewski
-
-116534024
-
-SUBSTITUTO
-
-Alessandra Salvatori
-
-99350021
-
-Fiscal do Contrato
-
-Matrícula
-
-TITULAR
-
-Beatriz Garcia Gomes
-
-128172021
-
-SUBSTITUTO
-
-Elaine Ferreira da Silva
-
-478549021
+| Fiscal do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Beatriz Garcia Gomes | 128172021 |
+| SUBSTITUTO | Elaine Ferreira da Silva | 478549021 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 132
 
-Obrigações gerais
+| Obrigações gerais | 1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. 5. Os fiscais e gestores deste processo declaram possuir acesso ao sistema e- contratos. |
+| --- | --- |
 
-1 de setembro de 2026
+Mauricio Simões Corrêa Matrícula: 502397021 Secretário de Estado de Saúde
 
-Página 132
+TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR DE CONTRATO
 
-1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando-se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. 5. Os fiscais e gestores deste processo declaram possuir acesso ao sistema econtratos. Mauricio Simões Corrêa Matrícula: 502397021 Secretário de Estado de Saúde
+Processo 27/006.980/2023 O SECRETÁRIO DE ESTADO DE SAÚDE, no uso de suas atribuições legais, considerando o art. 58, inciso III e art. 67, ambos da Lei n. 8.666/1993 e Decreto n. 15.530, de 08/10/2020, resolve:
 
-TERMO DE DESIGNAÇÃO DE FISCAL E GESTOR DE CONTRATO Processo 27/006.980/2023 O SECRETÁRIO DE ESTADO DE SAÚDE, no uso de suas atribuições legais, considerando o art. 58, inciso III e art. 67, ambos da Lei n. 8.666/1993 e Decreto n. 15.530, de 08/10/2020, resolve: DESIGNAR os servidores relacionados abaixo para as funções de GESTOR e FISCAL dos Contratos celebrados entre a Secretaria de Estado de Saúde e credenciados, com recursos do Fundo Especial de Saúde, Processo 27/006.980/2023, conforme segue:
+DESIGNAR os servidores relacionados abaixo para as funções de GESTOR e FISCAL dos Contratos celebrados entre a Secretaria de Estado de Saúde e credenciados, com recursos do Fundo Especial de Saúde, Processo 27/006.980/2023, conforme segue:
 
-Partes
+| Partes | Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde |  |  |
+| --- | --- | --- | --- |
+|  | CONTRATO N. | CONTRATADO/CREDENCIADO | Identificador |
+|  | 94/2026 | Josiane França Peralta Dan | 31218 |
+|  | 95/2026 | Sirlei Tavares Antunes | 31220 |
+|  | 96/2026 | Lilian Mara Basilio Schmeing | 31221 |
+|  | 97/2026 | Lucélia Corrêa da Silva | 31227 |
+|  | 98/2026 | Liara Ferreira dos Santos | 31229 |
+|  | 99/2026 | Elza Brandina de Souza Silva | 31287 |
+|  | 100/2026 | Wesley Gomes da Silva | 31230 |
+|  | 101/2026 | Esthefani Guimarães Uchoa Prado | 31231 |
+|  | 102/2026 | Pryscilla Kathiana Maia Freitas da Silveira Redigolo | 31235 |
+|  | 103/2026 | Lefebvre Luz de Saboya | 31236 |
+|  | 104/2026 | Heidy Macena Cardoso Pereira | 31237 |
+|  | 105/2026 | Sara Beatriz Macedo da Silva | 31243 |
+|  | 106/2026 | Gustavo Domingues | 31244 |
+| Objeto | O presente contrato tem por objeto a contratação de pessoa física, para atuar na Escola Técnica do SUS “Professora Ena de Araújo Galvão”, vinculada a Superintendência de Gestão do Trabalho e Educação na Saúde/SES-MS, observando as regras estabelecidas no Edital de Credenciamento n. 0001/2026, partes integrantes do presente Contrato, independente de transcrições. |  |  |
+| Setor solicitante | ETSUS/SGTES/SES/MS |  |  |
 
-Objeto Setor solicitante
+| Gestor do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Denise Rodrigues Fortes | 116411021 |
+| SUBSTITUTO | Janete Pereira de Aquino | 499020021 |
 
-Estado de Mato Grosso do Sul, por intermédio da Secretaria de Estado de Saúde de Mato Grosso do Sul, com recursos do Fundo Especial de Saúde CONTRATO N. CONTRATADO/CREDENCIADO Identificador 94/2026 Josiane França Peralta Dan 31218 95/2026 Sirlei Tavares Antunes 31220 96/2026 Lilian Mara Basilio Schmeing 31221 97/2026 Lucélia Corrêa da Silva 31227 98/2026 Liara Ferreira dos Santos 31229 99/2026 Elza Brandina de Souza Silva 31287 100/2026 Wesley Gomes da Silva 31230 101/2026 Esthefani Guimarães Uchoa Prado 31231 102/2026 Pryscilla Kathiana Maia Freitas da 31235 Silveira Redigolo 103/2026 Lefebvre Luz de Saboya 31236 104/2026 Heidy Macena Cardoso Pereira 31237 105/2026 Sara Beatriz Macedo da Silva 31243 106/2026 Gustavo Domingues 31244 O presente contrato tem por objeto a contratação de pessoa física, para atuar na Escola Técnica do SUS “Professora Ena de Araújo Galvão”, vinculada a Superintendência de Gestão do Trabalho e Educação na Saúde/SES-MS, observando as regras estabelecidas no Edital de Credenciamento n. 0001/2026, partes integrantes do presente Contrato, independente de transcrições. ETSUS/SGTES/SES/MS
-
-Gestor do Contrato
-
-Matrícula
-
-TITULAR
-
-Denise Rodrigues Fortes
-
-116411021
-
-SUBSTITUTO
-
-Janete Pereira de Aquino
-
-499020021
-
-Fiscal do Contrato
-
-Matrícula
-
-TITULAR
-
-Gabriela de Assis Pael Bregolin
-
-43655023
-
-SUBSTITUTO
-
-Ricardo Alexandre Soares do Amaral
-
-90249021
+| Fiscal do Contrato |  | Matrícula |
+| --- | --- | --- |
+| TITULAR | Gabriela de Assis Pael Bregolin | 43655023 |
+| SUBSTITUTO | Ricardo Alexandre Soares do Amaral | 90249021 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 133
 
-Obrigações Gerais
+| Obrigações Gerais | 1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportando- se à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. |
+| --- | --- |
 
-1 de setembro de 2026
+Mauricio Simões Corrêa Secretário de Estado de Saúde
 
-Página 133
+Secretaria de Estado de Assistência Social e dos Direitos Humanos
 
-1. Estar ciente das suas obrigações em conformidade com a legislação mencionada neste ato designatório; 2. Compete ao gestor, o serviço geral de gerenciamento de contrato, realizado a partir de sua designação até o término do contrato. 3. Compete ao fiscal do contrato, o acompanhamento e a fiscalização do fornecimento do objeto do contrato, a fim de que as normas que regulam o instrumento contratual sejam devidamente observadas, anotando em registro próprio todas as ocorrências e reportandose à autoridade competente quando necessária providência pertinente àquela. 4. A negligência de fiscal da Administração, na fiscalização e acompanhamento do contrato, atrai para si a responsabilidade por eventuais danos que poderiam ter sido evitados, bem como às penalidades que por ventura vierem a ser aplicadas. Mauricio Simões Corrêa Secretário de Estado de Saúde
+RESOLUÇÃO “P” SEAD Nº 473, DE 28 DE AGOSTO DE 2026.
 
-Secretaria de Estado de Assistência Social e dos Direitos Humanos RESOLUÇÃO “P” SEAD Nº 473, DE 28 DE AGOSTO DE 2026. A Secretária de Estado de Assistência Social e dos Direitos Humanos, no uso de suas atribuições legais, considerando o disposto no artigo 7º, V, do Decreto n. º 14.494, de 02 de junho de 2016, RESOLVE: Substituir os Gestores designados pela Resolução “P” SEAD, pela servidora abaixo relacionada, para acompanhar, controlar e fiscalizar a execução dos Termos de Parcerias (Fomento) assinados com: Entidade
+A Secretária de Estado de Assistência Social e dos Direitos Humanos, no uso de suas atribuições legais, considerando o disposto no artigo 7º, V, do Decreto n. º 14.494, de 02 de junho de 2016, RESOLVE:
 
-Processo/Termo
+Substituir os Gestores designados pela Resolução “P” SEAD, pela servidora abaixo relacionada, para acompanhar, controlar e fiscalizar a execução dos Termos de Parcerias (Fomento) assinados com:
 
-Associação dos Amigos das Crianças com Câncer, em Campo Grande/MS Associação de Reabilitação Parceiros da Vida
+| Entidade | Processo/Termo | Gestor anterior | Resolução “P” | Publicação | Gestor Atual |
+| --- | --- | --- | --- | --- | --- |
+| Associação dos Amigos das Crianças com Câncer, em Campo Grande/MS | 65.008.955-2022 | Titular: Gislaine Brufato de Queiroz Matrícula: 469694022 | SEDHAST N° 167, De 30 de maio de 2022 | DOE. N°10.847, de 1 de junho de 2022, pág.314 | Titular: Lúcia Aparecida Pereira Gavilan Matrícula:65059025 Lotação: CAOSC/ SUTES/SEDH/SEAD |
+| Associação de Reabilitação Parceiros da Vida | 65.008.876-2022 | T i t u l a r : J a c k e l i n e Espindola de Lima M a t r í c u l a : 15293023 | SEDHAST Nº. 345, de 27 de setembro de 2022 | DOE.Nº10.955, de 30 de setembro de 2022, pág.234 | Titular: Adriano Gamarra de Matos Matrícula:512709022 Lotação: CAOSC/ SUTES/SEDH/SEAD |
 
-65.008.955-2022
+Esta Resolução entra em vigor na data de sua publicação.
 
-65.008.876-2022
+Campo Grande/MS, data da assinatura 28 de agosto de 2026.
 
-Gestor anterior
+PATRÍCIA ELIAS COZZOLINO DE OLIVEIRA Secretária de Estado de Assistência Social e dos Direitos Humanos
 
-Resolução “P”
+RESOLUÇÃO “P” SEAD Nº 474, DE 28 DE AGOSTO DE 2026
 
-Publicação
+A Secretária de Estado de Assistência Social e dos Direitos Humanos/SEAD, no uso de suas atribuições legais, considerando o disposto no artigo 7º,V, do Decreto nº 14.494, de 02 de junho de 2016,
 
-Gestor Atual
+RESOLVE:
 
-Titular: Gislaine Brufato de Queiroz Matrícula: 469694022
+Designar os servidores abaixo relacionados, como GESTORES, para acompanhar, controlar e fiscalizar as execuções dos Termos de Parceria (Fomento) a serem assinados com:
 
-SEDHAST N° 167, De 30 de maio de 2022
-
-DOE. N°10.847, de 1 de junho de 2022, pág.314
-
-Titular: Lúcia Aparecida Pereira Gavilan
-
-T i t u l a r : J a c ke l i n e Espindola de Lima Matrícula: 15293023
-
-SEDHAST Nº. 345, de 27 de setembro de 2022
-
-DOE.Nº10.955, de 30 de setembro de 2022, pág.234
-
-Matrícula:65059025 Lotação: CAOSC/ SUTES/SEDH/SEAD Titular: Adriano Gamarra de Matos Matrícula:512709022 Lotação: CAOSC/ SUTES/SEDH/SEAD
-
-Esta Resolução entra em vigor na data de sua publicação. Campo Grande/MS, data da assinatura 28 de agosto de 2026. PATRÍCIA ELIAS COZZOLINO DE OLIVEIRA Secretária de Estado de Assistência Social e dos Direitos Humanos
-
-RESOLUÇÃO “P” SEAD Nº 474, DE 28 DE AGOSTO DE 2026 A Secretária de Estado de Assistência Social e dos Direitos Humanos/SEAD, no uso de suas atribuições legais, considerando o disposto no artigo 7º,V, do Decreto nº 14.494, de 02 de junho de 2016, RESOLVE: Designar os servidores abaixo relacionados, como GESTORES, para acompanhar, controlar e fiscalizar as execuções dos Termos de Parceria (Fomento) a serem assinados com: Entidade
-
-Processo/Termo nº
-
-Gestores/ Matrícula/Lotação
-
-Atendimento
+| Entidade | Processo/Termo nº | Gestores/ Matrícula/Lotação | Atendimento |
+| --- | --- | --- | --- |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 134
 
-ACA - ASSOCIAÇAO AMIGOS DA CRIANÇA/ ADOLESCENT
+| ACA - ASSOCIAÇAO AMIGOS DA CRIANÇA/ ADOLESCENT | 2026TR004045 | Titular: Izete Fonseca Rodrigues Matrícula: 53359025 Lotação: CAOSC/SUTES/SEDH/SEAD Suplente: Isabela de Moraes Matrícula: 431114024 Lotação:CAOSC/SUTES/SEDH/SEAD | CHAMAMENTO PÚBLICO Nº 01/2026/SEAD FEINAD – Eixo II |
+| --- | --- | --- | --- |
+| Associação Cristã Casa da Esperança | 2026TR004102 | Titular: Lúcia Aparecida Pereira Gavilan Matrícula:65059025 Lotação: CAOSC/SUTES/SEDH/SEAD Suplente: Adriano Gamarra de Matos Matrícula: 512709022 Lotação: CAOSC/SUTES/SEDH/SEAD | CHAMAMENTO PÚBLICO Nº 01/2026/SEAD FEINAD – Eixo II |
 
-Associação Cristã Casa da Esperança
+Esta resolução entra em vigor na data de sua publicação.
 
-2026TR004045
+Campo Grande/MS, data da assinatura 28 de agosto de 2026.
 
-1 de setembro de 2026 Titular: Izete Fonseca Rodrigues Matrícula: 53359025 Lotação: CAOSC/SUTES/SEDH/SEAD Suplente: Isabela de Moraes Matrícula: 431114024 Lotação:CAOSC/SUTES/SEDH/SEAD Titular: Lúcia Aparecida Pereira Gavilan Matrícula:65059025 Lotação: CAOSC/SUTES/SEDH/SEAD
+PATRÍCIA ELIAS COZZOLINO DE OLIVEIRA Secretária de Estado de Assistência Social e dos Direitos Humanos
 
-2026TR004102
+Secretaria de Estado de Infraestrutura e Logística
 
-Suplente: Adriano Gamarra de Matos Matrícula: 512709022 Lotação: CAOSC/SUTES/SEDH/SEAD
+RESOLUÇÃO “P” SEILOG N. 33, DE 31 DE AGOSTO DE 2026.
 
-Página 134 CHAMAMENTO PÚBLICO Nº 01/2026/SEAD FEINAD – Eixo II CHAMAMENTO PÚBLICO Nº 01/2026/SEAD FEINAD – Eixo II
+O SECRETÁRIO DE ESTADO DE INFRAESTRUTURA E LOGÍSTICA, no uso de suas atribuições legais, resolve,
 
-Esta resolução entra em vigor na data de sua publicação. Campo Grande/MS, data da assinatura 28 de agosto de 2026. PATRÍCIA ELIAS COZZOLINO DE OLIVEIRA Secretária de Estado de Assistência Social e dos Direitos Humanos
+AUTORIZAR o afastamento em virtude de licença-maternidade a servidora KATIANE DUTRA CELETINO, matrícula 505918024, ocupante do cargo comissionado de Direção Especial e Assessoramento, função de Assessor III, pertencente ao Quadro de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Infraestrutura e Logística de Mato Grosso do Sul, por 120 (cento e vinte) dias, no período de 23 de agosto de 2026 a 20 de dezembro de 2026, com fundamento nos artigos 130, inciso III e 147, ambos da Lei n. 1.102,de 10 de outubro de 1990.
 
-Secretaria de Estado de Infraestrutura e Logística RESOLUÇÃO “P” SEILOG N. 33, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE INFRAESTRUTURA E LOGÍSTICA, no uso de suas atribuições legais, resolve, AUTORIZAR o afastamento em virtude de licença-maternidade a servidora KATIANE DUTRA CELETINO, matrícula 505918024, ocupante do cargo comissionado de Direção Especial e Assessoramento, função de Assessor III, pertencente ao Quadro de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Infraestrutura e Logística de Mato Grosso do Sul, por 120 (cento e vinte) dias, no período de 23 de agosto de 2026 a 20 de dezembro de 2026, com fundamento nos artigos 130, inciso III e 147, ambos da Lei n. 1.102,de 10 de outubro de 1990. GUILHERME ALCANTARA DE CARVALHO Secretário de Estado de Infraestrutura e Logística RESOLUÇÃO “P” SEILOG N. 34, DE 31 DE AGOSTO DE 2026. O SECRETÁRIO DE ESTADO DE INFRAESTRUTURA E LOGÍSTICA, no uso de suas atribuições legais, resolve, AUTORIZAR a prorrogação por 60 (sessenta) dias da licença maternidade a servidora KATIANE DUTRA CELETINO, matrícula 505918024, ocupante do cargo comissionado de Direção Especial e Assessoramento, função de Assessor III, pertencente ao Quadro de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Infraestrutura e Logística de Mato Grosso do Sul, no período de 21 de dezembro de 2026 a 18 de fevereiro de 2027, com fundamento no artigo 1º da Lei n. 3.855, de 30 de março de 2010. GUILHERME ALCANTARA DE CARVALHO Secretário de Estado de Infraestrutura e Logística
+GUILHERME ALCANTARA DE CARVALHO Secretário de Estado de Infraestrutura e Logística
 
-Secretaria de Estado de Justiça e Segurança Pública RESOLUÇÃO “P” SEJUSP/MS/N° 497/2026 – de 20 de agosto de 2026 O Secretário-Adjunto de Estado de Justiça e Segurança Pública, no uso das atribuições que lhe foram delegadas pela Resolução “P” SEJUSP/MS nº 003, de 3 de janeiro de 2023, R E S O L V E: Conceder LICENÇA NOJO, ao servidor constante no anexo a esta Resolução, pertencente ao A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+RESOLUÇÃO “P” SEILOG N. 34, DE 31 DE AGOSTO DE 2026.
 
-1 de setembro de 2026
+O SECRETÁRIO DE ESTADO DE INFRAESTRUTURA E LOGÍSTICA, no uso de suas atribuições legais, resolve,
 
-Diário Oficial Eletrônico n. 12.267
+AUTORIZAR a prorrogação por 60 (sessenta) dias da licença maternidade a servidora KATIANE DUTRA CELETINO, matrícula 505918024, ocupante do cargo comissionado de Direção Especial e Assessoramento, função de Assessor III, pertencente ao Quadro de Pessoal do Estado de Mato Grosso do Sul, lotada na Secretaria de Estado de Infraestrutura e Logística de Mato Grosso do Sul, no período de 21 de dezembro de 2026 a 18 de fevereiro de 2027, com fundamento no artigo 1º da Lei n. 3.855, de 30 de março de 2010.
 
-Página 135
+GUILHERME ALCANTARA DE CARVALHO Secretário de Estado de Infraestrutura e Logística
 
-Quadro Permanente do Estado de Mato Grosso do Sul, de acordo com o art. 122, da Lei Complementar nº 114, de 19 de dezembro de 2005, para fim de regularização funcional. Campo Grande/MS, 20 de agosto de 2026 ARY CARLOS BARBOSA Secretário-Adjunto de Estado de Justiça e Segurança Pública
+Secretaria de Estado de Justiça e Segurança Pública
 
-ANEXO DA RESOLUÇÃO “P” SEJUSP/MS/N°497/ 2026 – de 20 de agosto de 2026 Matrícula
+RESOLUÇÃO “P” SEJUSP/MS/N° 497/2026 – de 20 de agosto de 2026
 
-Nome
+O Secretário-Adjunto de Estado de Justiça e Segurança Pública, no uso das atribuições que lhe foram delegadas pela Resolução “P” SEJUSP/MS nº 003, de 3 de janeiro de 2023,
 
-2861022
+R E S O L V E:
 
-Felipe Rodrigues Garcez
-
-Cargo PERITO OFICIAL FORENSE
-
-Período Processo Parentesco 06/07/2026 A 31.159.689-2026 Avó 13/07/2026
-
-RESOLUÇÃO “P” SEJUSP/MS/N° 506– de 28 de agosto de 2026 O Secretário-Adjunto de Estado de Justiça e Segurança Pública, no uso de suas atribuições legais, as quais lhe foram delegados conforme Resolução “P” SEJUSP/MS/Nº 003/2023 de 03 de janeiro de 2023, R E S O L V E: Conceder 08 (OITO) DIAS DE LICENÇA-CASAMENTO, aos servidores constantes no anexo a esta Resolução, pertencentes ao Quadro Permanente do Estado de Mato Grosso do Sul, de acordo com o artigo 122, da Lei Complementar nº 114, de 19 de dezembro de 2005, para fim de regularização funcional. Campo Grande, 28 de agosto de 2026 ARY CARLOS BARBOSA Secretário-Adjunto de Justiça e Segurança Pública/MS
-
-ANEXO DA RESOLUÇÃO “P” SEJUSP/MS/N° 506 – de 28 de agosto de 2026 Matrícula
-
-Nome
-
-423120022
-
-Elidiane Ferreira Betini
-
-495759022
-
-Keila Leticia Teixeira Rodrigues
-
-424213022
-
-Natalia Esteves de Mello
-
-495760022
-
-Willian Nassar Moreira Eduardo
-
-CARGO AGENTE DE POLÍCIA JUDICIÁRIA PERITO OFICIAL FORENSE AGENTE DE POLÍCIA JUDICIÁRIA PERITO OFICIAL FORENSE
-
-NUP 31.177.054-2026 31.177.054-2026 31. 177.054-2026 31. 177.054-2026
-
-Período 29/07/2026 A 05/08/2026 13/06/2026 A 20/06/2026 12/08/2026 A 19/08/2026 13/05/2026 A 20/05/2026
-
-Polícia Militar de Mato Grosso do Sul PORTARIA “P” SUBCMDG/PMMS N. 058, DE 28 DE AGOSTO DE 2026. A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o artigo 12, inciso V, § 2º, da Portaria N°147/PM-1/EMG/PMMS, de 25 de outubro 2022, publicada no Boletim do Comando-Geral (BCG) nº 203, de 04 de Novembro de 2022, Suplemento lll, resolve: Suspender a fruição de 15 (quinze) dias de férias regulamentares, em virtude de extrema necessidade do serviço, do CB QPPM SARA HELEN BIAZUSSI CUNHA, matrícula 424992021, referentes ao período aquisitivo 22/09/2024 - 21/09/2025, conforme alteração de fruição publicado no BCG n° 051, de 18/03/2026, previstas para fruição de 01/09/2026 ao dia 15/09/2026. Nos termos do Artigo 12°, §§ 4º e 5º, da Portaria nº 147/2022, após cessado o motivo que justificou a suspensão, deverá ser providenciado o gozo do referido período aquisitivo, de uma só vez. (Solução ao NUP 31.172.638-2026) Campo Grande -MS, 31 de agosto de 2026. NEIDY NUNES BARBOSA CENTURIÃO – CEL QOPM Subcomandante-Geral da PMMS
-
-PORTARIA “P” SUBCMDG/PMMS N. 059, DE 28 DE AGOSTO DE 2026. A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o artigo 12, inciso V, § 2º, da Portaria N°147/PM-1/EMG/PMMS, de 25 de outubro 2022, publicada no Boletim do Comando-Geral (BCG) nº 203, de 04 de Novembro de 2022, Suplemento lll, resolve: A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
-
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 136
-
-Suspender a fruição de 15 (quinze) dias de férias regulamentares, em virtude de extrema necessidade do serviço, do CB QPPM RAFAEL LIMA DE CARVALHO, matrícula 424966021, referentes ao período aquisitivo 22/09/2024 - 21/09/2025, conforme plano de férias publicado no BCG n° 189, de 13/10/2025, previstas para fruição de 05/09/2026 ao dia 04/10/2026. Nos termos do Artigo 12°, §§ 4º e 5º, da Portaria nº 147/2022, após cessado o motivo que justificou a suspensão, deverá ser providenciado o gozo do referido período aquisitivo, de uma só vez. (Solução ao NUP 31.172.638-2026) Campo Grande -MS, 31 de agosto de 2026. NEIDY NUNES BARBOSA CENTURIÃO – CEL QOPM Subcomandante-Geral da PMMS PORTARIA “P” N. 008/DEIP/PMMS, DE 31 DE AGOSTO DE 2026 O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o art. 10 da Lei Complementar n. 190, de 4 de abril de 2014, resolve: 1. Tornar público e homologar, para conhecimento dos interessados, a publicação da PORTARIA nº 001/ APM/PMMS, de 31 de agosto de 2026 (Anexo I). Campo Grande - MS, 31 de agosto de 2026. RENATO DOS ANJOS GARNES – CORONEL QOPM Comandante-Geral da PMMS
-
-ANEXO I À PORTARIA “P” N. 008/DEIP/PMMS, DE 31 DE AGOSTO DE 2026. PORTARIA nº 001/APM/PMMS de 31 de agosto de 2026. O COMANDANTE DA ACADEMIA DE POLÍCIA MILITAR no uso de suas atribuições que lhe conferem o art. 63, da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024, e considerando o disposto no inciso II do art. 53 da Lei 3.808, de 18 de dezembro de 2009, alterada pela Lei nº 5.432, de 06 de novembro de 2019, RESOLVE: I. DESLIGAR a contar do dia 31 de agosto de 2026 o candidato abaixo relacionado do 4º Curso de Formação de Oficiais da Polícia Militar de Mato Grosso do Sul (4º CFO/PMMS), rematriculado de acordo com a Portaria nº 014/ APM/PMMS de 06 de setembro de 2024, publicada no Diário Oficial do Estado nº 11.610 de 11 de setembro de 2024, em virtude de reprovação no Trabalho de Conclusão de Curso, após a análise dos recursos, em conformidade com o art. 64, inciso I, art. 151, inciso III, art. 153, art. 172, inciso II, e art. 173 da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024. ORD. 17
-
-INSCRIÇÃO 944478
-
-NOME LINCOLN ARIEL CARVALHO NUNES
-
-II. Apresentar o militar na sua unidade de origem, 10º BPM/CPM, e informar ao Gabinete da Senhora Subcomandante Comandante-Geral para publicação de sua transferência. III. Encaminhe-se ao Senhor Diretor da DEIP para ciência e anuência do Excelentíssimo Senhor ComandanteGeral. IV. Publique-se com decisão. Campo Grande-MS, 31 de agosto 2026. LUIS ANTONIO SÁ BRAGA – CEL QOPM Comandante da APM/PMMS Matr. 80105021 PORTARIA “P” N. 009/DEIP/PMMS, DE 31 DE AGOSTO DE 2026 O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o art. 10 da Lei Complementar n. 190, de 4 de abril de 2014 c/c art. 171, da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024, resolve:
-
-**Art. 1º** Tornar público e homologar, para conhecimento dos interessados, a publicação da ATA Nº 001/CFO/ PMMS/2026 - CONCLUSÃO DO CURSO 4º CURSO DE FORMAÇÃO DE OFICIAIS DA POLÍCIA MILITAR DE MATO GROSSO DO SUL (4º CFO/PMMS). (Anexo). Campo Grande - MS, 31 de agosto de 2026.
+Conceder LICENÇA NOJO, ao servidor constante no anexo a esta Resolução, pertencente ao
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-1 de setembro de 2026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 135
 
-Diário Oficial Eletrônico n. 12.267
+Quadro Permanente do Estado de Mato Grosso do Sul, de acordo com o art. 122, da Lei Complementar nº 114, de 19 de dezembro de 2005, para fim de regularização funcional.
 
-Página 137
+Campo Grande/MS, 20 de agosto de 2026
 
-RENATO DOS ANJOS GARNES – CORONEL QOPM Comandante-Geral da PMMS
+ARY CARLOS BARBOSA Secretário-Adjunto de Estado de Justiça e Segurança Pública
 
-ANEXO I À PORTARIA “P” N. 008/DEIP/PMMS, DE 31 DE AGOSTO DE 2026 ATA Nº 001/CFO/PMMS/2026 - CONCLUSÃO DO CURSO 4º CURSO DE FORMAÇÃO DE OFICIAIS (4º CFO/PMMS) Às onze horas do dia trinta e um de agosto de dois mil e vinte e seis, na sala da Seção de Ensino da Academia de Polícia Militar de Mato Grosso do Sul (APM/PMMS), reuniu-se a comissão composta pela MAJ QOPM DANIELLE PERETE DE FREITAS NEVES, matr. 43213021, como presidente; a 2º TEN QOPM JÉSSICA PEREIRA GOMES - matr. 20600022, como membro e relatora e a Subtenente QPPM MARIA APARECIDA DOS SANTOS PEREIRA – matr 40425021, como escrivã, para elaborar a Ata de Conclusão do 4º Curso de Formação de Oficiais da Polícia Militar de Mato Grosso do Sul – 4º CFO/PMMS, em conformidade com o art. 174 da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024, publicada no Suplemento II, do Boletim do Comando-Geral nº 171, de 12 de setembro de 2024, para apurar as notas da Média Geral Final (MGF), a que foram submetidos os alunos do 4º Curso de Formação de Oficiais, nos termos dos artigos 78, 150, 165, 168 e 169, todos da Diretriz de Ensino referida. O Curso de Formação de Oficiais foi regido pelo Edital n. 1/2022 - SAD/SEJUSP/PMMS/CFO, publicado no DOEMS n. 10.948, de 23 de setembro de 2022, sendo que os alunos foram matriculados por meio da Portaria n. 016/APM/PMMS, de 30 de outubro de 2024, publicada no DOEMS n. 11.657, de 31 de outubro de 2024, Portaria n. 019/APM/PMMS, de 12 de novembro de 2024, publicada no publicada no DOEMS n. 11.668, 18 de novembro de 2024 e Portaria nº 020/APM/PMMS, de 21 de novembro de 2024, publicada no publicada no DOEMS n. 11.673, de 22 de novembro de 2024. O curso foi realizado no período de 04 de novembro de 2024 a 2 de setembro de 2026, com um total de 3.637 (três mil seiscentos e trinta e sete) horas-aula. Foram apurados os seguintes resultados: 1. Concluíram, com aproveitamento, o 4º Curso de Formação de Oficiais, os policiais militares abaixo relacionados: ORD.
+ANEXO DA RESOLUÇÃO “P” SEJUSP/MS/N°497/ 2026 – de 20 de agosto de 2026
 
-MATRICULA
+| Matrícula | Nome | Cargo | Período | Processo | Parentesco |
+| --- | --- | --- | --- | --- | --- |
+| 2861022 | Felipe Rodrigues Garcez | PERITO OFICIAL FORENSE | 06/07/2026 A 13/07/2026 | 31.159.689-2026 | Avó |
 
-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22
+RESOLUÇÃO “P” SEJUSP/MS/N° 506– de 28 de agosto de 2026
 
-485089024 509450021 485852021 509109021 436841026 814167021 423598021 5467021 425009021 13533021 815656021 512404022 505056021 425078021 509587021 122920021 814183021 62300021 363393021 509143021 495334023 509005021
+O Secretário-Adjunto de Estado de Justiça e Segurança Pública, no uso de suas atribuições legais, as quais lhe foram delegados conforme Resolução “P” SEJUSP/MS/Nº 003/2023 de 03 de janeiro de 2023,
 
-NOME COMPLETO SINDY CRISTINA RIBEIRO SILVA EMILLY FERREIRA DA SILVA SAKURAI LUCAS VINÍCIUS DE SOUZA SILVA AMANDA MACHADO DA SILVA FELIPE VIVIAN SOUZA IGOR LIMA DA SILVA ELIEBER MACHADO DOS SANTOS ALEXANDRE DE CARVALHO SANTOS BRUNO DANIEL ALEGRE RIBEIRO JEDIELSON SANTANA DE LIMA THIAGO FILLIPE BRASIL MAGALHÃES JOÃO MATHEUS TRELHA DE OLIVEIRA CAMILA APARECIDA GOMES DE OLIVEIRA MOURA PAULO RICARDO DE BRITO LUANA DE OLIVEIRA CASANOVA RONNEY MIRANDA HEBERLE ISADORA GREGÓRIO DE SOUZA WELLINGTON DA SILVA OLIVEIRA GABRIELA LORRAYNE BONATTO DE SOUZA LUIS HENRIQUE CUSTODIO DA SILVA GABRIEL FLORES ARCARI RENAN NAON DAROLT REBELO
+R E S O L V E: Conceder 08 (OITO) DIAS DE LICENÇA-CASAMENTO, aos servidores constantes no anexo a esta Resolução, pertencentes ao Quadro Permanente do Estado de Mato Grosso do Sul, de acordo com o artigo 122, da Lei Complementar nº 114, de 19 de dezembro de 2005, para fim de regularização funcional. Campo Grande, 28 de agosto de 2026
 
-MÉDIA GERAL FINAL 9,87446 9,83510 9,83078 9,82099 9,81675 9,80101 9,78495 9,78138 9,77060 9,76877 9,75188 9,72705 9,71764 9,71565 9,69052 9,68858 9,68134 9,67384 9,63266 9,58972 9,55075 9,53132
+ARY CARLOS BARBOSA Secretário-Adjunto de Justiça e Segurança Pública/MS
 
-2. Concluiu, com aproveitamento, o 4º Curso de Formação de Oficiais a policial militar abaixo relacionada, após a cessação das situações previstas nos arts. 51, 52, 53 (§ 3º) e 54 da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024, e no art. 35-B da Lei nº 3.808/2009. Ressalta-se que a policial militar abaixo foi admitida no Concurso para o Curso de Formação de Oficiais, conforme Edital n. 1/2023/SAD/ SEJUSP/PMMS/MATRÍCULA/CFO, publicado no DOE 11.346, de 11 de dezembro de 2023. ORD.
+ANEXO DA RESOLUÇÃO “P” SEJUSP/MS/N° 506 – de 28 de agosto de 2026
 
-MATRICULA
+| Matrícula | Nome | CARGO | NUP | Período |
+| --- | --- | --- | --- | --- |
+| 423120022 | Elidiane Ferreira Betini | AGENTE DE POLÍCIA JUDICIÁRIA | 31.177.054-2026 | 29/07/2026 A 05/08/2026 |
+| 495759022 | Keila Leticia Teixeira Rodrigues | PERITO OFICIAL FORENSE | 31.177.054-2026 | 13/06/2026 A 20/06/2026 |
+| 424213022 | Natalia Esteves de Mello | AGENTE DE POLÍCIA JUDICIÁRIA | 31. 177.054-2026 | 12/08/2026 A 19/08/2026 |
+| 495760022 | Willian Nassar Moreira Eduardo | PERITO OFICIAL FORENSE | 31. 177.054-2026 | 13/05/2026 A 20/05/2026 |
 
-NOME COMPLETO
+Polícia Militar de Mato Grosso do Sul
 
-505056021
+PORTARIA “P” SUBCMDG/PMMS N. 058, DE 28 DE AGOSTO DE 2026.
 
-CAMILA APARECIDA GOMES DE OLIVEIRA MOURA
+A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o artigo 12, inciso V, § 2º, da Portaria N°147/PM-1/EMG/PMMS, de 25 de outubro 2022, publicada no Boletim do Comando-Geral (BCG) nº 203, de 04 de Novembro de 2022, Suplemento lll, resolve: Suspender a fruição de 15 (quinze) dias de férias regulamentares, em virtude de extrema necessidade do serviço, do CB QPPM SARA HELEN BIAZUSSI CUNHA, matrícula 424992021, referentes ao período aquisitivo 22/09/2024 - 21/09/2025, conforme alteração de fruição publicado no BCG n° 051, de 18/03/2026, previstas para fruição de 01/09/2026 ao dia 15/09/2026. Nos termos do Artigo 12°, §§ 4º e 5º, da Portaria nº 147/2022, após cessado o motivo que justificou a suspensão, deverá ser providenciado o gozo do referido período aquisitivo, de uma só vez. (Solução ao NUP 31.172.638-2026)
 
-ATO ADMINISTRATIVO Portaria n. 01/APM/PMMS, de 10 de janeiro de 2024 (DOEMS n. 11.381, de 12/01/2024). Portaria n. 003/APM/PMMS, de 25 de janeiro de 2024 (DOEMS 11.403, de 01/02/2024). Portaria n. 016/APM/PMMS, de 30 de outubro de 2024 (DOEMS n. 11.657, de 31/10/2024).
+Campo Grande -MS, 31 de agosto de 2026.
+
+NEIDY NUNES BARBOSA CENTURIÃO – CEL QOPM Subcomandante-Geral da PMMS
+
+PORTARIA “P” SUBCMDG/PMMS N. 059, DE 28 DE AGOSTO DE 2026.
+
+A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o artigo 12, inciso V, § 2º, da Portaria N°147/PM-1/EMG/PMMS, de 25 de outubro 2022, publicada no Boletim do Comando-Geral (BCG) nº 203, de 04 de Novembro de 2022, Suplemento lll, resolve:
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 136
 
-1 de setembro de 2026
+Suspender a fruição de 15 (quinze) dias de férias regulamentares, em virtude de extrema necessidade do serviço, do CB QPPM RAFAEL LIMA DE CARVALHO, matrícula 424966021, referentes ao período aquisitivo 22/09/2024 - 21/09/2025, conforme plano de férias publicado no BCG n° 189, de 13/10/2025, previstas para fruição de 05/09/2026 ao dia 04/10/2026. Nos termos do Artigo 12°, §§ 4º e 5º, da Portaria nº 147/2022, após cessado o motivo que justificou a suspensão, deverá ser providenciado o gozo do referido período aquisitivo, de uma só vez. (Solução ao NUP 31.172.638-2026)
 
-Página 138
+Campo Grande -MS, 31 de agosto de 2026.
 
-3. Concluiu, com aproveitamento, o 4º Curso de Formação de Oficiais o policial militar abaixo relacionado, em cumprimento à decisão judicial definitiva proferida nos autos 0801242-86.2021.8.12.0010, de acordo com a orientação para cumprimento à decisão judicial PGE/MS/PP/N.000250/2024 de 11JUL24. Ressalta-se que o policial militar abaixo foi admitido no Concurso para o Curso de Formação de Oficiais, Edital n. 5/2024 DRSP/ PMMS/CFO QOPM – 2ª TURMA, publicado no DOE 11.650, de 24 de outubro de 2024. ORD.
+NEIDY NUNES BARBOSA CENTURIÃO – CEL QOPM Subcomandante-Geral da PMMS
 
-MATRICULA
+PORTARIA “P” N. 008/DEIP/PMMS, DE 31 DE AGOSTO DE 2026
 
-NOME COMPLETO
+O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o art. 10 da Lei Complementar n. 190, de 4 de abril de 2014, resolve:
 
-62300021
+1. Tornar público e homologar, para conhecimento dos interessados, a publicação da PORTARIA nº 001/ APM/PMMS, de 31 de agosto de 2026 (Anexo I).
 
-WELLINGTON DA SILVA OLIVEIRA
+Campo Grande - MS, 31 de agosto de 2026.
 
-ATO ADMINISTRATIVO Decisão judicial definitiva de Autos n. 080124286.2021.8.12.0010, e Orientação para Cumprimento de Decisão Judicial PGE/MS/ PP/N. 000250/2024, de 11 de julho de 2024.
+RENATO DOS ANJOS GARNES – CORONEL QOPM
 
-4. Deixou de concluir o 4º Curso de Formação de Oficiais, o policial militar abaixo relacionado, em virtude de reprovação, em conformidade com o art. 64, inciso I, art. 151, inciso III, art. 153, art. 172, inciso II, e art. 173 da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024. ORD. 1
+Comandante-Geral da PMMS
 
-INSCRIÇÃO 944478
+ANEXO I À PORTARIA “P” N. 008/DEIP/PMMS, DE 31 DE AGOSTO DE 2026.
 
-LINCOLN ARIEL CARVALHO NUNES
+PORTARIA nº 001/APM/PMMS de 31 de agosto de 2026.
 
-NOME
+O COMANDANTE DA ACADEMIA DE POLÍCIA MILITAR no uso de suas atribuições que lhe conferem o art. 63, da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024, e considerando o disposto no inciso II do art. 53 da Lei 3.808, de 18 de dezembro de 2009, alterada pela Lei nº 5.432, de 06 de novembro de 2019, RESOLVE:
 
-5. Deixaram de concluir o 4º Curso de Formação de Oficiais, os policiais militares abaixo relacionados, por terem sido desligados, a pedido, durante o desenvolvimento das atividades escolares: ORD.
+I. DESLIGAR a contar do dia 31 de agosto de 2026 o candidato abaixo relacionado do 4º Curso de Formação de Oficiais da Polícia Militar de Mato Grosso do Sul (4º CFO/PMMS), rematriculado de acordo com a Portaria nº 014/ APM/PMMS de 06 de setembro de 2024, publicada no Diário Oficial do Estado nº 11.610 de 11 de setembro de 2024, em virtude de reprovação no Trabalho de Conclusão de Curso, após a análise dos recursos, em conformidade com o art. 64, inciso I, art. 151, inciso III, art. 153, art. 172, inciso II, e art. 173 da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024.
 
-INSCRIÇÃO
+| ORD. | INSCRIÇÃO | NOME |
+| --- | --- | --- |
+| 17 | 944478 | LINCOLN ARIEL CARVALHO NUNES |
 
-NOME COMPLETO
+II. Apresentar o militar na sua unidade de origem, 10º BPM/CPM, e informar ao Gabinete da Senhora Subcomandante Comandante-Geral para publicação de sua transferência. III. Encaminhe-se ao Senhor Diretor da DEIP para ciência e anuência do Excelentíssimo Senhor Comandante- Geral. IV. Publique-se com decisão.
 
-1051094
+Campo Grande-MS, 31 de agosto 2026.
 
-MATEUS INSFRAN AMATE
+LUIS ANTONIO SÁ BRAGA – CEL QOPM
 
-988095
+Comandante da APM/PMMS
 
-FELIPE LOUREIRO DE BARROS
+Matr. 80105021
 
-938291
+PORTARIA “P” N. 009/DEIP/PMMS, DE 31 DE AGOSTO DE 2026
 
-DEYBER DOS SANTOS GOMES
+O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o art. 10 da Lei Complementar n. 190, de 4 de abril de 2014 c/c art. 171, da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024, resolve:
 
-951915
+Art. 1º Tornar público e homologar, para conhecimento dos interessados, a publicação da ATA Nº 001/CFO/ PMMS/2026 - CONCLUSÃO DO CURSO 4º CURSO DE FORMAÇÃO DE OFICIAIS DA POLÍCIA MILITAR DE MATO GROSSO DO SUL (4º CFO/PMMS). (Anexo).
 
-ARTHUR BERNARDES DOS SANTOS
+Campo Grande - MS, 31 de agosto de 2026.
 
-987282
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-RAUL PEDRO RIBEIRO NUNES
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 137
 
-985869
+RENATO DOS ANJOS GARNES – CORONEL QOPM
 
-NEWMAR ARAÚJO DA SILVEIRA
+Comandante-Geral da PMMS
 
-ATO ADMINISTRATIVO Portaria nº 017/APM/PMMS de 19 de novembro de 2024 (DOEMS n. 11.673, de 22/11/2024). Portaria nº 018/APM/PMMS de 19 de novembro de 2024 (DOEMS n. 11.673, de 22/11/2024). Portaria nº 001/APM/PMMS de 24 de fevereiro de 2025 (DOEMS 11.759, de 28/02/2025). Portaria nº 002/APM/PMMS de 24 de fevereiro de 2025 (DOEMS 11.759, de 28/02/2025). Portaria nº 005/APM/PMMS de 12 de maio de 2025, (DOEMS 11.829, de 15/05/2025). Portaria nº 004/APM/PMMS de 07 de maio de 2025 (DOEMS 11.832, DE 19/05/2025).
+ANEXO I À PORTARIA “P” N. 008/DEIP/PMMS, DE 31 DE AGOSTO DE 2026
 
-6. Deixou de concluir o 4º Curso de Formação de Oficiais, o policial militar abaixo relacionado, por ter sido declarado Aspirante-a-Oficial, em razão de ter realizado e concluído, com aproveitamento, o Curso de Formação de Oficiais na Academia de Polícia Militar do Estado de São Paulo: ORD. 1
+ATA Nº 001/CFO/PMMS/2026 - CONCLUSÃO DO CURSO
 
-MATRICULA 814463021
+4º CURSO DE FORMAÇÃO DE OFICIAIS (4º CFO/PMMS)
 
-NOME COMPLETO LEONARDO MATHEUS HICKMANN
+Às onze horas do dia trinta e um de agosto de dois mil e vinte e seis, na sala da Seção de Ensino da Academia de Polícia Militar de Mato Grosso do Sul (APM/PMMS), reuniu-se a comissão composta pela MAJ QOPM DANIELLE PERETE DE FREITAS NEVES, matr. 43213021, como presidente; a 2º TEN QOPM JÉSSICA PEREIRA GOMES - matr. 20600022, como membro e relatora e a Subtenente QPPM MARIA APARECIDA DOS SANTOS PEREIRA – matr 40425021, como escrivã, para elaborar a Ata de Conclusão do 4º Curso de Formação de Oficiais da Polícia Militar de Mato Grosso do Sul – 4º CFO/PMMS, em conformidade com o art. 174 da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024, publicada no Suplemento II, do Boletim do Comando-Geral nº 171, de 12 de setembro de 2024, para apurar as notas da Média Geral Final (MGF), a que foram submetidos os alunos do 4º Curso de Formação de Oficiais, nos termos dos artigos 78, 150, 165, 168 e 169, todos da Diretriz de Ensino referida. O Curso de Formação de Oficiais foi regido pelo Edital n. 1/2022 - SAD/SEJUSP/PMMS/CFO, publicado no DOEMS n. 10.948, de 23 de setembro de 2022, sendo que os alunos foram matriculados por meio da Portaria n. 016/APM/PMMS, de 30 de outubro de 2024, publicada no DOEMS n. 11.657, de 31 de outubro de 2024, Portaria n. 019/APM/PMMS, de 12 de novembro de 2024, publicada no publicada no DOEMS n. 11.668, 18 de novembro de 2024 e Portaria nº 020/APM/PMMS, de 21 de novembro de 2024, publicada no publicada no DOEMS n. 11.673, de 22 de novembro de 2024. O curso foi realizado no período de 04 de novembro de 2024 a 2 de setembro de 2026, com um total de 3.637 (três mil seiscentos e trinta e sete) horas-aula. Foram apurados os seguintes resultados:
 
-ATO ADMINISTRATIVO Portaria “P” n. 034/DRSP-4/PMMS, de 28 de novembro de 2024 (DOEMS n. 11.680, de 29/11/2024). Campo Grande/MS, 31 de agosto de 2026.
+1. Concluíram, com aproveitamento, o 4º Curso de Formação de Oficiais, os policiais militares abaixo relacionados:
 
-LUIS ANTONIO SÁ BRAGA – CEL QOPM Comandante da APM/PMMS Matr. 80105021 PORTARIA “P” SUBCMDG/PMMS N. 060, DE 31 DE AGOSTO DE 2026. A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o artigo 12, inciso V, § 2º, da Portaria N°147/PM-1/EMG/PMMS, de 25 de outubro 2022, publicada no Boletim do Comando-Geral (BCG) nº 203, de 04 de Novembro de 2022, Suplemento lll, resolve: Suspender a fruição de 30 (trinta) dias de férias regulamentares por motivo de LTS, do CB QPPM ENISLEI NOGUEIRA PICININ, matrícula 7932021, referentes ao período aquisitivo 01/10/2024 a 30/09/2025, conforme plano de férias publicado no BCG n° 179, SUP – IV, de 26/09/2025, previstas para fruição de 05/09/2026 a 04/10/2026. Nos termos do Artigo 12°, §§ 4º e 5º, da Portaria nº 147/2022, após o término da Licença para Tratar de Saúde, deverá ser providenciado o gozo do referido período aquisitivo, de uma só vez. (Solução ao NUP 31.175.449-2026) Campo Grande -MS, 31 de agosto de 2026.
+| ORD. | MATRICULA | NOME COMPLETO | MÉDIA GERAL FINAL |
+| --- | --- | --- | --- |
+| 1 | 485089024 | SINDY CRISTINA RIBEIRO SILVA | 9,87446 |
+| 2 | 509450021 | EMILLY FERREIRA DA SILVA SAKURAI | 9,83510 |
+| 3 | 485852021 | LUCAS VINÍCIUS DE SOUZA SILVA | 9,83078 |
+| 4 | 509109021 | AMANDA MACHADO DA SILVA | 9,82099 |
+| 5 | 436841026 | FELIPE VIVIAN SOUZA | 9,81675 |
+| 6 | 814167021 | IGOR LIMA DA SILVA | 9,80101 |
+| 7 | 423598021 | ELIEBER MACHADO DOS SANTOS | 9,78495 |
+| 8 | 5467021 | ALEXANDRE DE CARVALHO SANTOS | 9,78138 |
+| 9 | 425009021 | BRUNO DANIEL ALEGRE RIBEIRO | 9,77060 |
+| 10 | 13533021 | JEDIELSON SANTANA DE LIMA | 9,76877 |
+| 11 | 815656021 | THIAGO FILLIPE BRASIL MAGALHÃES | 9,75188 |
+| 12 | 512404022 | JOÃO MATHEUS TRELHA DE OLIVEIRA | 9,72705 |
+| 13 | 505056021 | CAMILA APARECIDA GOMES DE OLIVEIRA MOURA | 9,71764 |
+| 14 | 425078021 | PAULO RICARDO DE BRITO | 9,71565 |
+| 15 | 509587021 | LUANA DE OLIVEIRA CASANOVA | 9,69052 |
+| 16 | 122920021 | RONNEY MIRANDA HEBERLE | 9,68858 |
+| 17 | 814183021 | ISADORA GREGÓRIO DE SOUZA | 9,68134 |
+| 18 | 62300021 | WELLINGTON DA SILVA OLIVEIRA | 9,67384 |
+| 19 | 363393021 | GABRIELA LORRAYNE BONATTO DE SOUZA | 9,63266 |
+| 20 | 509143021 | LUIS HENRIQUE CUSTODIO DA SILVA | 9,58972 |
+| 21 | 495334023 | GABRIEL FLORES ARCARI | 9,55075 |
+| 22 | 509005021 | RENAN NAON DAROLT REBELO | 9,53132 |
+
+2. Concluiu, com aproveitamento, o 4º Curso de Formação de Oficiais a policial militar abaixo relacionada, após a cessação das situações previstas nos arts. 51, 52, 53 (§ 3º) e 54 da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024, e no art. 35-B da Lei nº 3.808/2009. Ressalta-se que a policial militar abaixo foi admitida no Concurso para o Curso de Formação de Oficiais, conforme Edital n. 1/2023/SAD/ SEJUSP/PMMS/MATRÍCULA/CFO, publicado no DOE 11.346, de 11 de dezembro de 2023.
+
+| ORD. | MATRICULA | NOME COMPLETO | ATO ADMINISTRATIVO |
+| --- | --- | --- | --- |
+| 1 | 505056021 | CAMILA APARECIDA GOMES DE OLIVEIRA MOURA | Portaria n. 01/APM/PMMS, de 10 de janeiro de 2024 (DOEMS n. 11.381, de 12/01/2024). Portaria n. 003/APM/PMMS, de 25 de janeiro de 2024 (DOEMS 11.403, de 01/02/2024). Portaria n. 016/APM/PMMS, de 30 de outubro de 2024 (DOEMS n. 11.657, de 31/10/2024). |
+
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 138
+
+3. Concluiu, com aproveitamento, o 4º Curso de Formação de Oficiais o policial militar abaixo relacionado, em cumprimento à decisão judicial definitiva proferida nos autos 0801242-86.2021.8.12.0010, de acordo com a orientação para cumprimento à decisão judicial PGE/MS/PP/N.000250/2024 de 11JUL24. Ressalta-se que o policial militar abaixo foi admitido no Concurso para o Curso de Formação de Oficiais, Edital n. 5/2024 DRSP/ PMMS/CFO QOPM – 2ª TURMA, publicado no DOE 11.650, de 24 de outubro de 2024.
+
+| ORD. | MATRICULA | NOME COMPLETO | ATO ADMINISTRATIVO |
+| --- | --- | --- | --- |
+| 1 | 62300021 | WELLINGTON DA SILVA OLIVEIRA | Decisão judicial definitiva de Autos n. 0801242- 86.2021.8.12.0010, e Orientação para Cumprimento de Decisão Judicial PGE/MS/ PP/N. 000250/2024, de 11 de julho de 2024. |
+
+4. Deixou de concluir o 4º Curso de Formação de Oficiais, o policial militar abaixo relacionado, em virtude de reprovação, em conformidade com o art. 64, inciso I, art. 151, inciso III, art. 153, art. 172, inciso II, e art. 173 da Diretriz de Ensino aprovada pela Portaria nº 161/PM-1/EM/PMMS, de 12 de setembro de 2024.
+
+| ORD. | INSCRIÇÃO | NOME |
+| --- | --- | --- |
+| 1 | 944478 | LINCOLN ARIEL CARVALHO NUNES |
+
+5. Deixaram de concluir o 4º Curso de Formação de Oficiais, os policiais militares abaixo relacionados, por terem sido desligados, a pedido, durante o desenvolvimento das atividades escolares:
+
+| ORD. | INSCRIÇÃO | NOME COMPLETO | ATO ADMINISTRATIVO |
+| --- | --- | --- | --- |
+| 1 | 1051094 | MATEUS INSFRAN AMATE | Portaria nº 017/APM/PMMS de 19 de novembro de 2024 (DOEMS n. 11.673, de 22/11/2024). |
+| 2 | 988095 | FELIPE LOUREIRO DE BARROS | Portaria nº 018/APM/PMMS de 19 de novembro de 2024 (DOEMS n. 11.673, de 22/11/2024). |
+| 3 | 938291 | DEYBER DOS SANTOS GOMES | Portaria nº 001/APM/PMMS de 24 de fevereiro de 2025 (DOEMS 11.759, de 28/02/2025). |
+| 4 | 951915 | ARTHUR BERNARDES DOS SANTOS | Portaria nº 002/APM/PMMS de 24 de fevereiro de 2025 (DOEMS 11.759, de 28/02/2025). |
+| 5 | 987282 | RAUL PEDRO RIBEIRO NUNES | Portaria nº 005/APM/PMMS de 12 de maio de 2025, (DOEMS 11.829, de 15/05/2025). |
+| 6 | 985869 | NEWMAR ARAÚJO DA SILVEIRA | Portaria nº 004/APM/PMMS de 07 de maio de 2025 (DOEMS 11.832, DE 19/05/2025). |
+
+6. Deixou de concluir o 4º Curso de Formação de Oficiais, o policial militar abaixo relacionado, por ter sido declarado Aspirante-a-Oficial, em razão de ter realizado e concluído, com aproveitamento, o Curso de Formação de Oficiais na Academia de Polícia Militar do Estado de São Paulo:
+
+| ORD. | MATRICULA | NOME COMPLETO | ATO ADMINISTRATIVO |
+| --- | --- | --- | --- |
+| 1 | 814463021 | LEONARDO MATHEUS HICKMANN | Portaria “P” n. 034/DRSP-4/PMMS, de 28 de novembro de 2024 (DOEMS n. 11.680, de 29/11/2024). |
+
+Campo Grande/MS, 31 de agosto de 2026.
+
+LUIS ANTONIO SÁ BRAGA – CEL QOPM
+
+Comandante da APM/PMMS
+
+Matr. 80105021
+
+PORTARIA “P” SUBCMDG/PMMS N. 060, DE 31 DE AGOSTO DE 2026.
+
+A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o artigo 12, inciso V, § 2º, da Portaria N°147/PM-1/EMG/PMMS, de 25 de outubro 2022, publicada no Boletim do Comando-Geral (BCG) nº 203, de 04 de Novembro de 2022, Suplemento lll, resolve: Suspender a fruição de 30 (trinta) dias de férias regulamentares por motivo de LTS, do CB QPPM ENISLEI NOGUEIRA PICININ, matrícula 7932021, referentes ao período aquisitivo 01/10/2024 a 30/09/2025, conforme plano de férias publicado no BCG n° 179, SUP – IV, de 26/09/2025, previstas para fruição de 05/09/2026 a 04/10/2026. Nos termos do Artigo 12°, §§ 4º e 5º, da Portaria nº 147/2022, após o término da Licença para Tratar de Saúde, deverá ser providenciado o gozo do referido período aquisitivo, de uma só vez. (Solução ao NUP 31.175.449-2026) Campo Grande -MS, 31 de agosto de 2026.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -7039,237 +4848,140 @@ Página 140
 
 PORTARIA “P” DGP-1/DGP/PMMS N. 387, DE 31 DE AGOSTO DE 2026. O DIRETOR DE GESTÃO DE PESSOAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o Art 27, inciso II, § 2º da Lei Complementar nº 190, de 04 Abr 14, c/c Portaria nº 012/Gab Cmt G/PMMS, de 16 Mai 14, publicada no Diário Oficial nº 8686, de 30 Mai 14, Resolve: Autorizar, o afastamento do SD QPPM RAFAEL MACHADO IZIDORIO, Mat. 483941021, lotado no BPMChoque, para entrar em gozo de Licença para Tratar de Interesse Particular (LTIP), com fulcro no artigo 61, letra “b” e artigo 64 e artigo 65, todos da Lei Complementar nº 053, de 30 de agosto de 1990 (Estatuto da PMMS), no período de 1º de setembro de 2026 a 31 de julho de 2028, devendo apresentar-se na sua OPM de lotação, pronto para o serviço em 1º de agosto de 2028. (Solução ao Processo nº 311722452026). CAMPO GRANDEMS, 31 DE AGOSTO DE 2026. FRANCO ALAN DA SILVA AMORIM– Cel QOPM Diretor de Gestão de Pessoal da PMMS Mat. 110271021 PORTARIA “P” DGP-1/DGP/PMMS N. 388, DE 31 DE AGOSTO DE 2026. O DIRETOR DE GESTÃO DE PESSOAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o Art 27, inciso II, § 2º da Lei Complementar nº 190, de 04 Abr 14, c/c Portaria nº 009/Gab Cmt G/PMMS, de 03 Set 15, publicada no Diário Oficial nº 8998, de 04 Set 15, Resolve: Agregar, o SD QPPM RAFAEL MACHADO IZIDORIO, Mat. 483941021, lotado no BPMChoque, por entrar em gozo de Licença para Tratar de Interesse Particular (LTIP), com fulcro no artigo 76, § 1º, letra “c”, item 3, da Lei Complementar nº 053, de 30 de agosto de 1990 (Estatuto da PMMS), no período de 1º de setembro de 2026 a 31 de julho de 2028. (Solução ao Processo nº 311722452026). CAMPO GRANDEMS, 31 DE AGOSTO DE 2026. FRANCO ALAN DA SILVA AMORIM– Cel QOPM Diretor de Gestão de Pessoal da PMMS Mat. 110271021 PORTARIA “P” DGP-1/DGP/PMMS N. 389, DE 31 DE AGOSTO DE 2026. O DIRETOR DE GESTÃO DE PESSOAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o Art 27, inciso II, § 2º da Lei Complementar nº 190, de 4 de abril de 2014, c/c Portaria nº 009/Gab Cmt G/PMMS, de 3 de setembro de 2015, publicada no Diário Oficial n. 8.998, de 4 de setembro de 2015, resolve: Agregar, o CB QPPM FERNANDO NAVARROS DE SOUZA, Mat. 425247021, lotado na DGPME/PME, em razão de Licença para Tratamento de Saúde (LTS), por ter sido julgado incapaz temporariamente para o serviço Policial Militar, a contar de 18 de julho de 2026, conforme Atas de Inspeção de Saúde Sessão n. 23/JISO/2026 e 67/ JISO/2026, com fulcro no artigo 76, § 1º, alínea “c”, item 1, da Lei Complementar n.º 53, de 30 de agosto de 1990 (Estatuto da PMMS), para fins de regularização funcional. (Solução ao Processo n. 311737622026). CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. FRANCO ALAN DA SILVA AMORIM– Cel QOPM Diretor de Gestão de Pessoal da PMMS Mat. 110271021 PORTARIA “P” DGP-1/DGP/PMMS N. 390, DE 31 DE AGOSTO DE 2026 O DIRETOR DE GESTÃO DE PESSOAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o art. 27, inciso II, § 2º, da Lei Complementar nº 190, de 4 de abril de 2014, c/c a Portaria nº 009/Gab Cmt G/PMMS, de 3 de setembro de 2015, publicada no Diário Oficial nº 8.998, de 4 de setembro de 2015, resolve: Descontar, para todos os efeitos legais, do tempo de efetivo serviço do 2º Sgt QPPM DAVID FIGUEIREDO RUIZ, matrícula n. 82576021, período de 12 de agosto de 2025 a 9 de dezembro de 2025, correspondente a 120 (cento e vinte) dias, em decorrência de Sentença proferida nos Autos de Execução n. 6004449-12.2025.8.12.0001, nos A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 141
 
-1 de setembro de 2026
+termos do art. 76, § 1º, alínea “c”, item 7 c/c o Art 131, § 3º, alinea d), da Lei Complementar nº 53, de 30 de agosto de 1990 (Estatuto da PMMS).
 
-Página 141
+(Solução ao Processo n. 311582682026).
 
-termos do art. 76, § 1º, alínea “c”, item 7 c/c o Art 131, § 3º, alinea d), da Lei Complementar nº 53, de 30 de agosto de 1990 (Estatuto da PMMS). (Solução ao Processo n. 311582682026). CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. FRANCO ALAN DA SILVA AMORIM – Cel QOPM Diretor de Gestão de Pessoal da PMMS Mat. 110271021 PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 670, DE 31 DE AGOSTO DE 2026. O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições que lhe confere o Art 1º, do Decreto n. 1.148, de 13 de julho de 1981, c/c Art 2°, Art. 5º, § 1º alínea “d” e § 2º, alínea “d” item 2, do Decreto n. 1.093, de 12 de Junho de 1981, Art 10, c/c inciso XIX da Lei Complementar n. 190, de 4 de abril de 2014, resolve: Designar, o CEL QOPM MARCUS VINICIUS POLLET – Mat. 87020021, para responder pela função de confiança de Comandante do Comando de Policiamento de Fronteiras Bioceânica (CPA-7) e pelo Comando de Policiamento da Fronteira Pantanal (CPA-3), em substituição, durante o afastamento do titular das funções, o CEL QOPM ANDERSON LUIZ ALVES AVELAR – Mat. 83977021, por motivo de férias regulamentares, no período de 08 a 22 de setembro de 2026, conforme artigo 24 da Lei Complementar n. 127, de 15 de maio de 2008. (Solução ao NUP 311778392026). Campo Grande-MS, 31 de agosto de 2026. RENATO DOS ANJOS GARNES - CEL QOPM Comandante-Geral da PMMS
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 671, DE 31 DE AGOSTO DE 2026. O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições que lhe confere o Art 1º, do Decreto n. 1.148, de 13 de julho de 1981, c/c Art 2°, Art. 5º, § 1º alínea “d” e § 2º, alínea “d” item 2, do Decreto n. 1.093, de 12 de Junho de 1981, Art 10, c/c inciso XIX da Lei Complementar n. 190, de 4 de abril de 2014, resolve: Designar, o CEL QOPM HELBERT DAVYSON ROMEIRO DE SOUZA – Mat. 55199021, para responder pela função de confiança de Comandante do Comando de Policiamento de Divisas – Sudeste (CPA-5), em substituição, durante o afastamento do titular da função, CEL QOPM GUILHERME DANTAS LOPES – Mat. 109043021, por motivo de dispensa por recompensa, no período de 06 a 13 de setembro de 2026, conforme artigo 24 da Lei Complementar n. 127, de 15 de maio de 2008. (Solução ao NUP 311752362026). Campo Grande-MS, 31 de agosto de 2026. RENATO DOS ANJOS GARNES - CEL QOPM Comandante-Geral da PMMS
+FRANCO ALAN DA SILVA AMORIM – Cel QOPM Diretor de Gestão de Pessoal da PMMS Mat. 110271021
 
-PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 672, DE 31 DE AGOSTO DE 2026. O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições legais que lhe confere o inciso XIX do Art. 10 da Lei Complementar n° 190, de 04 de abril de 2014 c/c
+PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 670, DE 31 DE AGOSTO DE 2026.
 
-**§ 4°** do artigo 23 da Lei Complementar n° 127 de 15/05/2008, resolve: 1. Dispensar, os policiais militares abaixo relacionados, da função de confiança de suas respectivas OPM’s, conforme discriminado a seguir: Grad. 3º SGT PM
+O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições que lhe confere o Art 1º, do Decreto n. 1.148, de 13 de julho de 1981, c/c Art 2°, Art. 5º, § 1º alínea “d” e § 2º, alínea “d” item 2, do Decreto n. 1.093, de 12 de Junho de 1981, Art 10, c/c inciso XIX da Lei Complementar n. 190, de 4 de abril de 2014, resolve:
 
-Matrícula
+Designar, o CEL QOPM MARCUS VINICIUS POLLET – Mat. 87020021, para responder pela função de confiança de Comandante do Comando de Policiamento de Fronteiras Bioceânica (CPA-7) e pelo Comando de Policiamento da Fronteira Pantanal (CPA-3), em substituição, durante o afastamento do titular das funções, o CEL QOPM ANDERSON LUIZ ALVES AVELAR – Mat. 83977021, por motivo de férias regulamentares, no período de 08 a 22 de setembro de 2026, conforme artigo 24 da Lei Complementar n. 127, de 15 de maio de 2008. (Solução ao NUP 311778392026).
 
-Nome
+Campo Grande-MS, 31 de agosto de 2026.
 
-Função
+RENATO DOS ANJOS GARNES - CEL QOPM Comandante-Geral da PMMS
 
-DOE
+PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 671, DE 31 DE AGOSTO DE 2026.
 
-A contar de
+O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições que lhe confere o Art 1º, do Decreto n. 1.148, de 13 de julho de 1981, c/c Art 2°, Art. 5º, § 1º alínea “d” e § 2º, alínea “d” item 2, do Decreto n. 1.093, de 12 de Junho de 1981, Art 10, c/c inciso XIX da Lei Complementar n. 190, de 4 de abril de 2014, resolve:
 
-Solução ao NUP
+Designar, o CEL QOPM HELBERT DAVYSON ROMEIRO DE SOUZA – Mat. 55199021, para responder pela função de confiança de Comandante do Comando de Policiamento de Divisas – Sudeste (CPA-5), em substituição, durante o afastamento do titular da função, CEL QOPM GUILHERME DANTAS LOPES – Mat. 109043021, por motivo de dispensa por recompensa, no período de 06 a 13 de setembro de 2026, conforme artigo 24 da Lei Complementar n. 127, de 15 de maio de 2008. (Solução ao NUP 311752362026).
 
-45338021
+Campo Grande-MS, 31 de agosto de 2026.
 
-THIAGO STAUB STRAIOTO
+RENATO DOS ANJOS GARNES - CEL QOPM Comandante-Geral da PMMS
 
-CMT GU / EQ SV no 2º BPM / CPA2 / Três Lagoas MS
+PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 672, DE 31 DE AGOSTO DE 2026.
 
-11966
+O COMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições legais que lhe confere o inciso XIX do Art. 10 da Lei Complementar n° 190, de 04 de abril de 2014 c/c § 4° do artigo 23 da Lei Complementar n° 127 de 15/05/2008, resolve:
 
-31/08/2026
+1. Dispensar, os policiais militares abaixo relacionados, da função de confiança de suas respectivas OPM’s, conforme discriminado a seguir:
 
-311616372026
+| Grad. | Matrícula | Nome | Função | DOE | A contar de | Solução ao NUP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3º SGT PM | 45338021 | THIAGO STAUB STRAIOTO | CMT GU / EQ SV no 2º BPM / CPA- 2 / Três Lagoas - MS | 11966 | 31/08/2026 | 311616372026 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-1 de setembro de 2026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 142
 
-Diário Oficial Eletrônico n. 12.267 CB PM
+| CB PM | 426779021 | DIEGO VINICIUS DA SILVA PEREIRA | CMT GU / EQ SV no 8º BPM / CPA-5 / Nova Andradina - MS | 12158 | 31/08/2026 | 311616372026 |
+| --- | --- | --- | --- | --- | --- | --- |
+| SD PM | 484402021 | MATHEUS DIAS DORNELES | CMT GU / EQ SV na 6ª CIPM / Campo Grande - MS | 11835 | 11/08/2026 | 311764492026 |
+| ST PM | 131511021 | FABIO MILKI DA SILVA | CMT GU / EQ SV na 11ª CIPM / Campo Grande - MS | 12173 | 14/08/2026 | 311744732026 |
 
-426779021
+2. Designar, o policial militar abaixo relacionado, para exercer a função de confiança de sua respectiva OPM, com fulcro no inciso VI, do artigo 23 da Lei Complementar n° 127 de 15/05/2008, conforme discriminado a seguir:
 
-DIEGO VINICIUS DA SILVA PEREIRA
+| Grad. | Matrícula | Nome | Função | Solução ao NUP |
+| --- | --- | --- | --- | --- |
+| SD PM | 509023021 | RAFAEL UCHOA FLORENCIO | CMT GU / EQ SV na 6ª CIPM / Campo Grande - MS | 311764492026 |
 
-SD PM
+3. Dispensar, o policial militar abaixo relacionado, da função de confiança de sua respectiva OPM, conforme segue, com efeitos a contar de 14/08/2026:
 
-484402021
+| Grad. | Matrícula | Nome | Função | DOE | Solução ao NUP |
+| --- | --- | --- | --- | --- | --- |
+| ST PM | 863000211 | JOSE GOMES FONSECA FILHO | Comandante do 2º GPM / 4º PEL / 11ª CIPM / CPM / Corguinho - MS | 10890 | 311744732026 |
 
-MATHEUS DIAS DORNELES
+4. Designar, o policial militar abaixo relacionado, para exercer a função de confiança, com fulcro no inciso V, do artigo 23 da Lei Complementar n° 127 de 15/05/2008, conforme segue, com efeitos a contar de 14/08/2026:
 
-ST PM
+| Grad. | Matrícula | Nome | Função | Solução ao NUP |
+| --- | --- | --- | --- | --- |
+| ST PM | 131511021 | FABIO MILKI DA SILVA | Comandante do 2º GPM / 4º PEL / 11ª CIPM / CPM / Corguinho - MS | 311744732026 |
 
-131511021
+Campo Grande – MS, 31 de agosto de 2026.
 
-FABIO MILKI DA SILVA
+RENATO DOS ANJOS GARNES – CEL QOPM Comandante-Geral da PMMS
 
-CMT GU / EQ SV no 8º BPM / CPA-5 / Nova Andradina - MS CMT GU / EQ SV na 6ª CIPM / Campo Grande MS CMT GU / EQ SV na 11ª CIPM / Campo Grande MS
+PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 673, DE 31 DE AGOSTO DE 2026.
 
-Página 142
+A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o Art 12, inciso VI da Lei Complementar n. 190, de 4 de abril de 2014, c/c Art 16, inciso IX, do Decreto n. 1.093, de 12 de junho de 1981, resolve:
 
-12158
+Transferir, por interesse próprio, os policiais militares, de suas OPMs de origem para as OPMs de destino, conforme discriminado a seguir:
 
-31/08/2026
-
-311616372026
-
-11835
-
-11/08/2026
-
-311764492026
-
-12173
-
-14/08/2026
-
-311744732026
-
-2. Designar, o policial militar abaixo relacionado, para exercer a função de confiança de sua respectiva OPM, com fulcro no inciso VI, do artigo 23 da Lei Complementar n° 127 de 15/05/2008, conforme discriminado a seguir: Grad.
-
-Matrícula
-
-Nome
-
-Função
-
-Solução ao NUP
-
-SD PM
-
-509023021
-
-RAFAEL UCHOA FLORENCIO
-
-CMT GU / EQ SV na 6ª CIPM / Campo Grande - MS
-
-311764492026
-
-3. Dispensar, o policial militar abaixo relacionado, da função de confiança de sua respectiva OPM, conforme segue, com efeitos a contar de 14/08/2026: Grad. ST PM
-
-Matrícula
-
-Nome
-
-863000211
-
-JOSE GOMES FILHO
-
-FONSECA
-
-Função
-
-DOE
-
-Solução ao NUP
-
-Comandante do 2º GPM / 4º PEL / 11ª CIPM / CPM / Corguinho - MS
-
-10890
-
-311744732026
-
-4. Designar, o policial militar abaixo relacionado, para exercer a função de confiança, com fulcro no inciso V, do artigo 23 da Lei Complementar n° 127 de 15/05/2008, conforme segue, com efeitos a contar de 14/08/2026: Grad.
-
-Matrícula
-
-Nome
-
-Função
-
-Solução ao NUP
-
-ST PM
-
-131511021
-
-FABIO MILKI DA SILVA
-
-Comandante do 2º GPM / 4º PEL / 11ª CIPM / CPM / Corguinho - MS
-
-311744732026
-
-Campo Grande – MS, 31 de agosto de 2026. RENATO DOS ANJOS GARNES – CEL QOPM Comandante-Geral da PMMS
-
-PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 673, DE 31 DE AGOSTO DE 2026. A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o Art 12, inciso VI da Lei Complementar n. 190, de 4 de abril de 2014, c/c Art 16, inciso IX, do Decreto n. 1.093, de 12 de junho de 1981, resolve: Transferir, por interesse próprio, os policiais militares, de suas OPMs de origem para as OPMs de destino, conforme discriminado a seguir: Grad. 3º SGT PM
-
-Matrícula
-
-Nome
-
-45338021
-
-THIAGO STAUB STRAIOTO
-
-CB PM
-
-426779021
-
-DIEGO VINICIUS DA SILVA PEREIRA
-
-OPM Origem 2º BPM / CPA-2 / Três Lagoas-MS 8º BPM / CPA-5 / Nova Andradina - MS
-
-OPM Destino 7ª CIPM / CPA-5 / Bataguassu – MS 2º BPM / CPA-2 / Três Lagoas-MS
+| Grad. | Matrícula | Nome | OPM Origem | OPM Destino |
+| --- | --- | --- | --- | --- |
+| 3º SGT PM | 45338021 | THIAGO STAUB STRAIOTO | 2º BPM / CPA-2 / Três Lagoas-MS | 7ª CIPM / CPA-5 / Bataguassu – MS |
+| CB PM | 426779021 | DIEGO VINICIUS DA SILVA PEREIRA | 8º BPM / CPA-5 / Nova Andradina - MS | 2º BPM / CPA-2 / Três Lagoas-MS |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 SD PM
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 143
 
-814118021
-
-1 de setembro de 2026
-
-WÉVERTTON CRISTIANO ANJOS DOS SANTOS
-
-7ª CIPM / CPA-5 / Bataguassu – MS
+| SD PM | 814118021 | WÉVERTTON CRISTIANO ANJOS DOS SANTOS | 7ª CIPM / CPA-5 / Bataguassu – MS | 8º BPM / CPA-5 / Nova Andradina - MS |
+| --- | --- | --- | --- | --- |
 
 (Solução ao NUP 311616372026)
 
-Página 143
+Campo Grande-MS, 31 de agosto de 2026.
 
-8º BPM / CPA-5 / Nova Andradina - MS
+NEIDY NUNES BARBOSA CENTURIÃO – CEL QOPM
 
-Campo Grande-MS, 31 de agosto de 2026. NEIDY NUNES BARBOSA CENTURIÃO – CEL QOPM Subcomandante-Geral da PMMS
+Subcomandante-Geral da PMMS
 
-PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 674, DE 31 DE AGOSTO DE 2026. A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o Art 12, inciso VI da Lei Complementar n. 190, de 4 de abril de 2014, c/c Art 17, do Decreto n. 1.093, de 12 de junho de 1981, resolve: Transferir, por necessidade do serviço, os policiais militares, de suas OPM’s de origem para as OPM’s de destino, conforme discriminado a seguir: Grad.
+PORTARIA “P” SECMOV/GABCMTG/PMMS Nº 674, DE 31 DE AGOSTO DE 2026.
 
-Matrícula
+A SUBCOMANDANTE-GERAL DA POLÍCIA MILITAR DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere o Art 12, inciso VI da Lei Complementar n. 190, de 4 de abril de 2014, c/c Art 17, do Decreto n. 1.093, de 12 de junho de 1981, resolve:
 
-Nome
+Transferir, por necessidade do serviço, os policiais militares, de suas OPM’s de origem para as OPM’s de destino, conforme discriminado a seguir:
 
-ST PM Desig.
-
-99632021 21
-
-EDUARDO AUGUSTO MACHADO DOMINGUES
-
-CB PM
-
-419225021
-
-JEAN SANTOS
-
-2º BPM / CPA-2 – Três Lagoas-MS
-
-BPMRv / CP-Rv / Campo Grande MS
-
-CB PM
-
-127143021
-
-DANIEL DE SOUZA SILVA
-
-BPMRv / CP-Rv / Campo Grande MS
-
-2º BPM / CPA-2 – Três Lagoas-MS
+| Grad. | Matrícula | Nome | OPM Origem | OPM Destino |
+| --- | --- | --- | --- | --- |
+| ST PM Desig. | 99632021 21 | EDUARDO AUGUSTO MACHADO DOMINGUES | BPMRv / CP-Rv / Campo Grande - MS | 13º BPM / CPA-2 / Cassilândia-MS |
+| CB PM | 419225021 | JEAN SANTOS | 2º BPM / CPA-2 – Três Lagoas-MS | BPMRv / CP-Rv / Campo Grande - MS |
+| CB PM | 127143021 | DANIEL DE SOUZA SILVA | BPMRv / CP-Rv / Campo Grande - MS | 2º BPM / CPA-2 – Três Lagoas-MS |
 
 (Solução do NUP: 311779762026).
 
-OPM Origem BPMRv / CP-Rv / Campo Grande MS
+Campo Grande-MS, 31 de agosto de 2026.
 
-OPM Destino 13º BPM / CPA-2 / Cassilândia-MS
+NEIDY NUNES BARBOSA CENTURIÃO – CEL QOPM
 
-Campo Grande-MS, 31 de agosto de 2026. NEIDY NUNES BARBOSA CENTURIÃO – CEL QOPM Subcomandante-Geral da PMMS
+Subcomandante-Geral da PMMS
 
-Delegacia-Geral da Polícia Civil de Mato Grosso do Sul PORTARIA “P” DGPC/MS Nº 793, DE 28 DE AGOSTO DE 2026. O DELEGADO-GERAL DA POLÍCIA CIVIL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve: Designar ALANA TISSIA LIMA DOS SANTOS WERNECK, Delegada de Polícia, Quarta Classe, matrícula nº 495592023, Delegada Adjunta da Delegacia de Atendimento a Mulher de Dourados/MS, para responder, sem prejuízo de suas funções habituais, nos termos do artigo 13, incisos IX e X e c/c o artigo 127, inciso IV da Lei Complementar nº 114/05, pelo expediente da mesma Unidade Policial, no período de 16 de novembro a 5 de dezembro de 2026, em razão de gozo de férias de Ariana Gomes Albé. Campo Grande, MS, 28 de agosto de 2026. LUPERSIO DEGERONE LUCIO DELEGADO GERAL DA POLÍCIA CIVIL
+Delegacia-Geral da Polícia Civil de Mato Grosso do Sul
 
-PORTARIA “P” DGPC/MS Nº 794, DE 28 DE AGOSTO DE 2026. O DELEGADO-GERAL DA POLÍCIA CIVIL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve: Designar DANIEL WOLLZ MARQUES, Delegado de Polícia, Segunda Classe, matrícula nº 474678023, Delegado Titular da Primeira Delegacia de Polícia Civil de Bataguassu/MS, para responder, sem prejuízo de suas funções
+PORTARIA “P” DGPC/MS Nº 793, DE 28 DE AGOSTO DE 2026.
+
+O DELEGADO-GERAL DA POLÍCIA CIVIL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
+
+Designar ALANA TISSIA LIMA DOS SANTOS WERNECK, Delegada de Polícia, Quarta Classe, matrícula nº 495592023, Delegada Adjunta da Delegacia de Atendimento a Mulher de Dourados/MS, para responder, sem prejuízo de suas funções habituais, nos termos do artigo 13, incisos IX e X e c/c o artigo 127, inciso IV da Lei Complementar nº 114/05, pelo expediente da mesma Unidade Policial, no período de 16 de novembro a 5 de dezembro de 2026, em razão de gozo de férias de Ariana Gomes Albé.
+
+Campo Grande, MS, 28 de agosto de 2026.
+
+LUPERSIO DEGERONE LUCIO DELEGADO GERAL DA POLÍCIA CIVIL
+
+PORTARIA “P” DGPC/MS Nº 794, DE 28 DE AGOSTO DE 2026.
+
+O DELEGADO-GERAL DA POLÍCIA CIVIL DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
+
+Designar DANIEL WOLLZ MARQUES, Delegado de Polícia, Segunda Classe, matrícula nº 474678023, Delegado Titular da Primeira Delegacia de Polícia Civil de Bataguassu/MS, para responder, sem prejuízo de suas funções
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -7303,87 +5015,103 @@ EDITAL/CSPC/SEJUSP/MS/N° 07/2026 ATOS DAS COMISSÕES PERMANENTES DE AVALIAÇÃO
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 146
 
-1 de setembro de 2026
+Campo Grande/MS, 31 de agosto de 2026.
 
-Página 146
+LUPÉRSIO DEGERONE LÚCIO Delegado de Polícia Presidente do Conselho Superior da Polícia Civil/CSPC
 
-Campo Grande/MS, 31 de agosto de 2026. LUPÉRSIO DEGERONE LÚCIO Delegado de Polícia Presidente do Conselho Superior da Polícia Civil/CSPC Anexo I – Relação dos servidores HABILITADOS em Ordem Alfabética EDITAL/CSPC/SEJUSP/MS/N° 07/2026 Função/ TS TS TS Aval. Estável Curso Classe Classe Desc. Líquido Desempenho BRAYNER Perito AIME Papiloscopista 423479022 Sim 1097 0 1097 96.0 % SIM CRUZ Primeira Classe ROCHA - Ref. 04 Matrícula
+Anexo I – Relação dos servidores HABILITADOS em Ordem Alfabética
 
-Servidor
+EDITAL/CSPC/SEJUSP/MS/N° 07/2026
 
-Punição NÃO
+| Matrícula | Servidor | Função/ Classe | Estável | TS Classe | TS Desc. | TS Líquido | Aval. Desempenho | Curso | Punição |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 423479022 | BRAYNER AIME CRUZ ROCHA | Perito Papiloscopista Primeira Classe - Ref. 04 | Sim | 1097 | 0 | 1097 | 96.0 % | SIM | NÃO |
 
-Agência de Habitação Popular do Estado de Mato Grosso do Sul PORTARIA “P” AGEHAB N. 123, DE 31 DE AGOSTO DE 2026. A Diretora-Presidente da Agência de Habitação Popular do Estado de Mato Grosso do Sul AGEHAB, no uso de suas atribuições legais que lhe confere o artigo 7º, inciso XIV, do Decreto nº 16.171, de 26 de abril de 2023, RESOLVE: Designar os servidores abaixo relacionados para exercerem as funções especificadas, nos termos do art. 6º, §1º, do Decreto n. 15.938, de 26 de maio de 2022, no Contrato n. 041/2026, Processo Administrativo n. 79/010.034/2026, celebrado entre a Agência de Habitação Popular do Estado de Mato Grosso do Sul – AGEHAB e a empresa Coferpol Industria e Comercio de Tubos e Aço Ltda: GESTOR Titular: Substituto: FISCAL Titular: Substituto: FISCAL RESPONSÁVEL PELO RECEBIMENTO DEFINITIVO Titular:
+Agência de Habitação Popular do Estado de Mato Grosso do Sul
 
-SERVIDOR Vania Ferreira Fiore Marcos Figueira SERVIDOR Max Sander Gamarra da Silva Thayanne Couto Morel
+PORTARIA “P” AGEHAB N. 123, DE 31 DE AGOSTO DE 2026.
 
-MATRÍCULA 66740027 131127022 MATRÍCULA 435338021 344298024
+A Diretora-Presidente da Agência de Habitação Popular do Estado de Mato Grosso do Sul - AGEHAB, no uso de suas atribuições legais que lhe confere o artigo 7º, inciso XIV, do Decreto nº 16.171, de 26 de abril de 2023,
 
-CARGO Direção Especial e Assessoramento Técnico de Programas Habitacionais CARGO Fiscal de Obras Habitacionais Direção Especial e Assessoramento
+RESOLVE:
 
-SERVIDOR
+Designar os servidores abaixo relacionados para exercerem as funções especificadas, nos termos do art. 6º, §1º, do Decreto n. 15.938, de 26 de maio de 2022, no Contrato n. 041/2026, Processo Administrativo n. 79/010.034/2026, celebrado entre a Agência de Habitação Popular do Estado de Mato Grosso do Sul – AGEHAB e a empresa Coferpol Industria e Comercio de Tubos e Aço Ltda:
 
-MATRÍCULA
+| GESTOR | SERVIDOR | MATRÍCULA | CARGO |
+| --- | --- | --- | --- |
+| Titular: | Vania Ferreira Fiore | 66740027 | Direção Especial e Assessoramento |
+| Substituto: | Marcos Figueira | 131127022 | Técnico de Programas Habitacionais |
+| FISCAL | SERVIDOR | MATRÍCULA | CARGO |
+| Titular: | Max Sander Gamarra da Silva | 435338021 | Fiscal de Obras Habitacionais |
+| Substituto: | Thayanne Couto Morel | 344298024 | Direção Especial e Assessoramento |
+| FISCAL RESPONSÁVEL PELO RECEBIMENTO DEFINITIVO | SERVIDOR | MATRÍCULA | CARGO |
+| Titular: | Luiz Eduardo Lourençoni | 61980021 | Fiscal de Obras Públicas |
 
-CARGO
+Compete ao gestor do contrato o exercício de atividades gerenciais, técnicas e operacionais relacionadas à gestão da execução do contrato, em especial o disposto nos incisos do art. 15 do Decreto n. 15.938/2022. Compete ao fiscal do contrato a fiscalização e o acompanhamento da execução do objeto contratual, em especial o disposto nos incisos do art. 16 do Decreto n. 15.938/2022.
 
-Luiz Eduardo Lourençoni
+Compete ao fiscal, responsável pelo recebimento definitivo, a emissão de termo detalhado assinado pelas partes, que comprove a adequação do objeto aos termos contratuais, observado o disposto no artigo 140 da Lei Federal n. 14.133/2021 e normas que regulam o instrumento contratual e em especial as disposições do Decreto n. 15.938/2022, reportando-se à autoridade competente quando necessária providência pertinente.
 
-61980021
+Esta Portaria entra em vigor na data de sua publicação.
 
-Fiscal de Obras Públicas
+Campo Grande/MS, 31 de agosto de 2026.
 
-Compete ao gestor do contrato o exercício de atividades gerenciais, técnicas e operacionais relacionadas à gestão da execução do contrato, em especial o disposto nos incisos do art. 15 do Decreto n. 15.938/2022. Compete ao fiscal do contrato a fiscalização e o acompanhamento da execução do objeto contratual, em especial o disposto nos incisos do art. 16 do Decreto n. 15.938/2022. Compete ao fiscal, responsável pelo recebimento definitivo, a emissão de termo detalhado assinado pelas partes, que comprove a adequação do objeto aos termos contratuais, observado o disposto no artigo 140 da Lei Federal n. 14.133/2021 e normas que regulam o instrumento contratual e em especial as disposições do Decreto n. 15.938/2022, reportando-se à autoridade competente quando necessária providência pertinente. Esta Portaria entra em vigor na data de sua publicação. Campo Grande/MS, 31 de agosto de 2026. MARIA DO CARMO AVESANI LOPEZ Diretora-Presidente da AGEHAB
+MARIA DO CARMO AVESANI LOPEZ
+
+Diretora-Presidente da AGEHAB
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 147
 
-1 de setembro de 2026
+Agência Estadual de Regulação de Serviços Públicos
 
-Página 147
+de Mato Grosso do Sul
 
-Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul PORTARIA “P” AGEMS N. 102, DE 31 DE AGOSTO DE 2026. O DIRETOR-PRESIDENTE DA AGÊNCIA ESTADUAL DE REGULAÇÃO DE SERVIÇOS PÚBLICOS DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve: DESIGNAR o servidor Paulo Cesar Dias Franchim, matrícula n. 113998023, ocupante do cargo de Direção Gerencial e Assessoramento, para, acumulando suas funções, desempenhar a função de Coordenador da Câmara Técnica de Energia e Mineração, da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul, no período de 8 a 22 de setembro de 2026, em substituição ao coordenador Paulo Patrício da Silva, matrícula n. 20672021, durante suas férias regulamentares. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. CARLOS ALBERTO DE ASSIS Diretor-Presidente da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul PORTARIA “P” AGEMS N. 103, DE 31 DE AGOSTO DE 2026. O DIRETOR-PRESIDENTE DA AGÊNCIA ESTADUAL DE REGULAÇÃO DE SERVIÇOS PÚBLICOS DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve: DESIGNAR os servidores abaixo relacionados, para, acumulando as suas funções comporem o Comitê de Drenagem e Manejo de Águas Pluviais Urbanas (CODREMS), no âmbito da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul, conforme art. 3°, inciso I, da Portaria AGEMS n° 304, de 30 de setembro de 2025, publicada no Diário Oficial Eletrônico n. 12.202, de 30 de junho de 2026: Matrícula n.
+PORTARIA “P” AGEMS N. 102, DE 31 DE AGOSTO DE 2026.
 
-Cargo
+O DIRETOR-PRESIDENTE DA AGÊNCIA ESTADUAL DE REGULAÇÃO DE SERVIÇOS PÚBLICOS DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-Servidor
+DESIGNAR o servidor Paulo Cesar Dias Franchim, matrícula n. 113998023, ocupante do cargo de Direção Gerencial e Assessoramento, para, acumulando suas funções, desempenhar a função de Coordenador da Câmara Técnica de Energia e Mineração, da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul, no período de 8 a 22 de setembro de 2026, em substituição ao coordenador Paulo Patrício da Silva, matrícula n. 20672021, durante suas férias regulamentares.
 
-Função
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-Valter Almeida da Silva
+CARLOS ALBERTO DE ASSIS Diretor-Presidente da Agência Estadual de Regulação
 
-Analista de Regulação
+de Serviços Públicos de Mato Grosso do Sul
 
-Coordenador-Geral
+PORTARIA “P” AGEMS N. 103, DE 31 DE AGOSTO DE 2026.
 
-44490023
+O DIRETOR-PRESIDENTE DA AGÊNCIA ESTADUAL DE REGULAÇÃO DE SERVIÇOS PÚBLICOS DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
 
-Elisa Conceição Paes
+DESIGNAR os servidores abaixo relacionados, para, acumulando as suas funções comporem o Comitê de Drenagem e Manejo de Águas Pluviais Urbanas (CODREMS), no âmbito da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul, conforme art. 3°, inciso I, da Portaria AGEMS n° 304, de 30 de setembro de 2025, publicada no Diário Oficial Eletrônico n. 12.202, de 30 de junho de 2026:
 
-Analista de Regulação
+| Matrícula n. | Servidor | Cargo | Função |
+| --- | --- | --- | --- |
+| 52879021 | Valter Almeida da Silva | Analista de Regulação | Coordenador-Geral |
+| 44490023 | Elisa Conceição Paes | Analista de Regulação | Coordenadora Adjunta |
+| 104847021 | Tatiana Rodrigues de Souza | Técnico de Regulação | Secretária Executiva |
 
-Coordenadora Adjunta
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026.
 
-104847021
+CARLOS ALBERTO DE ASSIS Diretor-Presidente da Agência Estadual de Regulação
 
-Tatiana Rodrigues de Souza
+de Serviços Públicos de Mato Grosso do Sul
 
-Técnico de Regulação
+Agência Estadual de Administração do Sistema Penitenciário
 
-Secretária Executiva
+PORTARIA AGEPEN “P” Nº 975, de 31 de agosto de 2026
 
-52879021
+O DIRETOR-PRESIDENTE DA AGÊNCIA ESTADUAL DE ADMINISTRAÇÃO DO SISTEMA PENITENCIÁRIO DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
 
-CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026. CARLOS ALBERTO DE ASSIS Diretor-Presidente da Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul
+DESIGNAR o Procurador de Entidades Públicas, Jader Roberto de Freitas, matrícula nº 620630222 e os policiais penais, André Luiz Mariano de Oliveira, matrícula nº 129106023, e Samer Rolim Amira Malacarne, matrícula nº 971023; para constituírem a Comissão Processante, para sob a Presidência do(a) primeiro(a) dar continuidade aos trabalhos apuratórios iniciados com a designação realizada por meio da PORTARIA AGEPEN “P” Nº 761, de 25/08/2023, publicada na página 232 do Diário Oficial nº 11.252, de 28/08/2023, no interesse do Processo Administrativo Disciplinar nº 31/055.685/2023, ficando estabelecido o prazo de 90 (noventa) dias, a contar da publicação desta portaria, para a conclusão dos trabalhos com apresentação do respectivo relatório, observando o prazo prescricional. Campo Grande, MS, 31 de agosto de 2026.
 
-Agência Estadual de Administração do Sistema Penitenciário PORTARIA AGEPEN “P” Nº 975, de 31 de agosto de 2026 O DIRETOR-PRESIDENTE DA AGÊNCIA ESTADUAL DE ADMINISTRAÇÃO DO PENITENCIÁRIO DO ESTADO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
+RODRIGO ROSSI MAIORCHINI
 
-SISTEMA
+Diretor-Presidente
 
-DESIGNAR o Procurador de Entidades Públicas, Jader Roberto de Freitas, matrícula nº 620630222 e os policiais penais, André Luiz Mariano de Oliveira, matrícula nº 129106023, e Samer Rolim Amira Malacarne, matrícula nº 971023; para constituírem a Comissão Processante, para sob a Presidência do(a) primeiro(a) dar continuidade aos trabalhos apuratórios iniciados com a designação realizada por meio da PORTARIA AGEPEN “P” Nº 761, de 25/08/2023, publicada na página 232 do Diário Oficial nº 11.252, de 28/08/2023, no interesse do Processo Administrativo Disciplinar nº 31/055.685/2023, ficando estabelecido o prazo de 90 (noventa) dias, a contar da publicação desta portaria, para a conclusão dos trabalhos com apresentação do respectivo relatório, observando o prazo prescricional. Campo Grande, MS, 31 de agosto de 2026. RODRIGO ROSSI MAIORCHINI Diretor-Presidente Mat. 64973022
+Mat. 64973022
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -7567,515 +5295,296 @@ PORTARIA “P” IAGRO N. 264, DE 28 AGOSTO DE 2026 O DIRETOR PRESIDENTE DA AGÊ
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 163
 
-1 de setembro de 2026
+PORTARIA “P” IAGRO N.186, DE 3 DE JULHO DE 2026 O DIRETOR PRESIDENTE DA AGÊNCIA ESTADUAL DE DEFESA SANITÁRIA ANIMAL E VEGETAL - IAGRO, no uso de suas atribuições legais;
 
-Página 163
+RESOLVE:
 
-PORTARIA “P” IAGRO N.186, DE 3 DE JULHO DE 2026 O DIRETOR PRESIDENTE DA AGÊNCIA ESTADUAL DE DEFESA SANITÁRIA ANIMAL E VEGETAL - IAGRO, no uso de suas atribuições legais; RESOLVE: Conceder ao servidor abaixo relacionado, pertencente ao Quadro de Pessoal Permanente, desta Agência, PROGRESSÃO FUNCIONAL, com base no parágrafo único do artigo 40 da Lei n. 4.196, de 23 de maio de 2012, com redação dada pela Lei 4.890, de 26 de julho de 2016 (Processo N. 83.007.525-2025). CARGO: Gestor Estadual Agropecuário Matrícula
+Conceder ao servidor abaixo relacionado, pertencente ao Quadro de Pessoal Permanente, desta Agência, PROGRESSÃO FUNCIONAL, com base no parágrafo único do artigo 40 da Lei n. 4.196, de 23 de maio de 2012, com redação dada pela Lei 4.890, de 26 de julho de 2016 (Processo N. 83.007.525-2025).
 
-Nome
+CARGO: Gestor Estadual Agropecuário
 
-De
+| Matrícula | Nome | De | Para | A contar de: |
+| --- | --- | --- | --- | --- |
+| 117896024 | Agostinho Pereira Giacomelli | IV | V | 1/7/2026 |
+| 94736022 | Breno Del Stefano Albuquerque Damasceno | IV | V | 1/7/2026 |
+| 133973024 | Fabricio de Lima Weber | IV | V | 1/7/2026 |
 
-Para
+CARGO: Fiscal Estadual Agropecuário
 
-A contar de:
+| Matrícula | Nome | De | Para | A contar de: |
+| --- | --- | --- | --- | --- |
+| 25581022 | Regiani Aparecida Alexandre Ohland | IV | V | 1/7/2026 |
 
-117896024
+Campo Grande – MS, 3 de julho de 2026.
 
-Agostinho Pereira Giacomelli
+Daniel de Barbosa Ingold
 
-IV
+Diretor-Presidente
 
-1/7/2026
+PORTARIA “P” IAGRO N.265, DE 31 DE AGOSTO DE 2026 O DIRETOR PRESIDENTE DA AGÊNCIA ESTADUAL DE DEFESA SANITÁRIA ANIMAL E VEGETAL - IAGRO, no uso de suas atribuições legais;
 
-94736022
+RESOLVE:
 
-Breno Del Stefano Albuquerque Damasceno
+Conceder ao servidor abaixo relacionado, pertencente ao Quadro de Pessoal Permanente, desta Agência, PROGRESSÃO FUNCIONAL, com base no parágrafo único do artigo 40 da Lei n. 4.196, de 23 de maio de 2012, com redação dada pela Lei 4.890, de 26 de julho de 2016 (Processo N. 83.007.525-2025).
 
-IV
+CARGO: Gestor Estadual Agropecuário
 
-1/7/2026
+| Matrícula | Nome | De | Para | A contar de: |
+| --- | --- | --- | --- | --- |
+| 125696022 | Alex Sander de Araújo Mendes | IV | V | 30/8/2026 |
 
-133973024
+CARGO: Agente Fiscal Agropecuário
 
-Fabricio de Lima Weber
+| Matrícula | Nome | De | Para | A contar de: |
+| --- | --- | --- | --- | --- |
+| 27476021 | Rosimaire Dutra Jorge | IV | V | 22/8/2026 |
 
-IV
+Campo Grande – MS, 31 de agosto de 2026.
 
-1/7/2026
+Daniel de Barbosa Ingold
 
-De
+Diretor-Presidente
 
-Para
+Departamento Estadual de Trânsito de Mato Grosso do Sul
 
-A contar de:
+PORTARIA “P” DETRAN Nº 499 DE 28 DE AGOSTO DE 2026
 
-IV
+O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
 
-1/7/2026
+R E S O L V E:
 
-CARGO: Fiscal Estadual Agropecuário Matrícula 25581022
-
-Nome Regiani Aparecida Alexandre Ohland
-
-Campo Grande – MS, 3 de julho de 2026. Daniel de Barbosa Ingold Diretor-Presidente PORTARIA “P” IAGRO N.265, DE 31 DE AGOSTO DE 2026 O DIRETOR PRESIDENTE DA AGÊNCIA ESTADUAL DE DEFESA SANITÁRIA ANIMAL E VEGETAL - IAGRO, no uso de suas atribuições legais; RESOLVE: Conceder ao servidor abaixo relacionado, pertencente ao Quadro de Pessoal Permanente, desta Agência, PROGRESSÃO FUNCIONAL, com base no parágrafo único do artigo 40 da Lei n. 4.196, de 23 de maio de 2012, com redação dada pela Lei 4.890, de 26 de julho de 2016 (Processo N. 83.007.525-2025). CARGO: Gestor Estadual Agropecuário Matrícula 125696022
-
-Nome Alex Sander de Araújo Mendes
-
-De
-
-Para
-
-A contar de:
-
-IV
-
-30/8/2026
-
-De
-
-Para
-
-A contar de:
-
-IV
-
-22/8/2026
-
-CARGO: Agente Fiscal Agropecuário Matrícula 27476021
-
-Nome Rosimaire Dutra Jorge
-
-Campo Grande – MS, 31 de agosto de 2026. Daniel de Barbosa Ingold Diretor-Presidente
-
-Departamento Estadual de Trânsito de Mato Grosso do Sul PORTARIA “P” DETRAN Nº 499 DE 28 DE AGOSTO DE 2026 O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, R E S O L V E: DESIGNAR os servidores abaixo relacionados para responderem pelas respectivas chefias do Departamento
+DESIGNAR os servidores abaixo relacionados para responderem pelas respectivas chefias do Departamento
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 164
 
-1 de setembro de 2026
+Estadual de Trânsito – DETRAN/MS em virtude de férias dos titulares.
 
-Página 164
+| Matrícula | Substituto | Agência/Setor | Período | Matrícula | Titular |
+| --- | --- | --- | --- | --- | --- |
+| 429044021 | Diego Alves Terra | Agência de Trânsito Shopping Bosque dos Ipês | 21/09/26 a 10/10/26 | 30394027 | Rosilda da Silva Melo |
+| 467542021 | José Daniel Barbeiro de Souza | Agência de Trânsito de Nioaque | 13/07/26 a 27/07/26 | 122197024 | Wildson de Andrea Ferraz |
+| 505356021 | Nattaly Freitas da Fonseca Maggioni | Agência de Trânsito de Rio Verde de Mato Grosso | 21/09/26 a 05/10/26 | 430701022 | Rodrigo de Miranda Monteiro |
+| 429164021 | Patricia Custodio Finoto | Setor de Atendimento de CNH – Naviraí | 08/09/26 a 27/09/26 | 4910021 | Sandra Mara Vasques Moreira |
+| 429156021 | Robson Pagno Haach | Agência de Trânsito de Chapadão do Sul | 14/09/26 a 28/09/26 | 66468022 | Iracema Silva Rodrigues |
+| 15349021 | Rodrigo da Cruz Rodrigues | Agência de Trânsito de Amambai | 08/09/26 a 17/09/26 | 54320021 | Ramão dos Santos Fernandes |
 
-Estadual de Trânsito – DETRAN/MS em virtude de férias dos titulares. Matrícula
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026
 
-Substituto
+RUDEL ESPÍNDOLA TRINDADE JÚNIOR
 
-429044021
+Diretor Presidente
 
-Diego Alves Terra
+PORTARIA “P” DETRAN Nº 500 DE 28 DE AGOSTO DE 2026
 
-467542021
+O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
 
-José Daniel Barbeiro de Souza
+R E S O L V E:
 
-505356021
+PRORROGAR, por 30 (trinta) dias, o prazo para a conclusão dos trabalhos dos Processos Administrativos Disciplinares nº 31.098.639-2026, 31.088.737-2026 e 31.048.207-2026.
 
-Nattaly Freitas Fonseca Maggioni
+CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026
 
-429164021
+RUDEL ESPÍNDOLA TRINDADE JÚNIOR
 
-Patricia Custodio Finoto
+Diretor Presidente
 
-429156021
+PORTARIA “P” DETRAN Nº 501 DE 31 DE AGOSTO DE 2026
 
-Robson Pagno Haach
+O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
 
-15349021
+R E S O L V E:
 
-Rodrigo Rodrigues
+RETIFICAR a Portaria “P” DETRAN nº 469, de 13 de agosto de 2026, publicada no Diário Oficial Eletrônico nº 12.251, de 17 de agosto de 2026, página 108, referente à designação da servidora Karina Amaya, matrícula nº 439121021, para responder pelo expediente do Setor de Execução Financeira, onde constou “no período de 28/07/2026 a 14/08/2026”, passe a constar “nos períodos de 28/07/2026 a 09/08/2026 e de 12/08/2026 a 14/08/2026”.
 
-da
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026
 
-da
+RUDEL ESPÍNDOLA TRINDADE JÚNIOR
 
-Cruz
+Diretor Presidente
 
-Agência/Setor Agência de Trânsito Shopping Bosque dos Ipês Agência de Trânsito de Nioaque Agência de Trânsito de Rio Verde de Mato Grosso Setor de Atendimento de CNH – Naviraí Agência de Trânsito de Chapadão do Sul Agência de Trânsito de Amambai
+PORTARIA “P” DETRAN Nº 502 DE 31 DE AGOSTO DE 2026
 
-Período 21/09/26 10/10/26
+O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
 
-13/07/26 27/07/26
+R E S O L V E:
 
-21/09/26 05/10/26
-
-08/09/26 27/09/26 14/09/26 28/09/26 08/09/26 17/09/26
-
-a a a
-
-Matrícula
-
-Titular
-
-30394027
-
-Rosilda da Silva Melo
-
-122197024
-
-Wildson Ferraz
-
-de
-
-Andrea
-
-430701022
-
-Rodrigo de Monteiro
-
-Miranda
-
-4910021 66468022 54320021
-
-Sandra Mara Vasques Moreira Iracema Silva Rodrigues Ramão dos Santos Fernandes
-
-CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026 RUDEL ESPÍNDOLA TRINDADE JÚNIOR Diretor Presidente PORTARIA “P” DETRAN Nº 500 DE 28 DE AGOSTO DE 2026 O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, R E S O L V E: PRORROGAR, por 30 (trinta) dias, o prazo para a conclusão dos trabalhos dos Processos Administrativos Disciplinares nº 31.098.639-2026, 31.088.737-2026 e 31.048.207-2026. CAMPO GRANDE-MS, 28 DE AGOSTO DE 2026 RUDEL ESPÍNDOLA TRINDADE JÚNIOR Diretor Presidente PORTARIA “P” DETRAN Nº 501 DE 31 DE AGOSTO DE 2026 O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, R E S O L V E: RETIFICAR a Portaria “P” DETRAN nº 469, de 13 de agosto de 2026, publicada no Diário Oficial Eletrônico nº 12.251, de 17 de agosto de 2026, página 108, referente à designação da servidora Karina Amaya, matrícula nº 439121021, para responder pelo expediente do Setor de Execução Financeira, onde constou “no período de 28/07/2026 a 14/08/2026”, passe a constar “nos períodos de 28/07/2026 a 09/08/2026 e de 12/08/2026 a 14/08/2026”. CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026 RUDEL ESPÍNDOLA TRINDADE JÚNIOR Diretor Presidente PORTARIA “P” DETRAN Nº 502 DE 31 DE AGOSTO DE 2026 O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, R E S O L V E: DISPENSAR da Função Gratificada os servidores abaixo relacionados, lotados na Gerência Especial de Fiscalização e Patrulhamento Viário do Departamento Estadual de Trânsito de Mato Grosso do Sul – DETRAN/MS, com validade a contar de 1º de agosto de 2026. (Processo nº 31.166.574-2026)
+DISPENSAR da Função Gratificada os servidores abaixo relacionados, lotados na Gerência Especial de Fiscalização e Patrulhamento Viário do Departamento Estadual de Trânsito de Mato Grosso do Sul – DETRAN/MS, com validade a contar de 1º de agosto de 2026. (Processo nº 31.166.574-2026)
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 165
 
-1 de setembro de 2026
+| Matrícula | Nome | Função |
+| --- | --- | --- |
+| 133096 | Augusto Gonzales Oliver | Agente de Fiscalização de Trânsito |
+| 33225021 | Eric Gustavo Tofano | Coordenador de Equipe de Fiscalização de Trânsito |
 
-Matrícula 133096 33225021
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026
 
-Função Agente de Fiscalização de Trânsito Coordenador de Equipe de Fiscalização de Trânsito
+RUDEL ESPÍNDOLA TRINDADE JÚNIOR
 
-Nome Augusto Gonzales Oliver Eric Gustavo Tofano
+Diretor Presidente
 
-Página 165
+PORTARIA “P” DETRAN Nº 503 DE 31 DE AGOSTO DE 2026
 
-CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026 RUDEL ESPÍNDOLA TRINDADE JÚNIOR Diretor Presidente
+O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais,
 
-PORTARIA “P” DETRAN Nº 503 DE 31 DE AGOSTO DE 2026 O DIRETOR PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, R E S O L V E: CONCEDER Função Gratificada aos servidores abaixo relacionados, lotados na Gerência Especial de Fiscalização e Patrulhamento Viário do Departamento Estadual de Trânsito de Mato Grosso do Sul – DETRAN/MS, com validade a contar de 1º de agosto de 2026. (Processo nº 31.166.574-2026) Matrícula 133096 33225021
+R E S O L V E:
 
-Nome Augusto Gonzales Oliver Eric Gustavo Tofano
+CONCEDER Função Gratificada aos servidores abaixo relacionados, lotados na Gerência Especial de Fiscalização e Patrulhamento Viário do Departamento Estadual de Trânsito de Mato Grosso do Sul – DETRAN/MS, com validade a contar de 1º de agosto de 2026. (Processo nº 31.166.574-2026)
 
-Função Coordenador de Equipe de Fiscalização de Trânsito Agente de Fiscalização de Trânsito
+| Matrícula | Nome | Função |
+| --- | --- | --- |
+| 133096 | Augusto Gonzales Oliver | Coordenador de Equipe de Fiscalização de Trânsito |
+| 33225021 | Eric Gustavo Tofano | Agente de Fiscalização de Trânsito |
 
-CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026 RUDEL ESPÍNDOLA TRINDADE JÚNIOR Diretor Presidente
+CAMPO GRANDE-MS, 31 DE AGOSTO DE 2026
 
-Fundação Serviços de Saúde de Mato Grosso do Sul EDITAL DE CONVOCAÇÃO Convocamos o servidor NOEL DA SILVA, ocupante do cargo de Auxiliar Técnico de Serviços Hospitalares, função Auxiliar de Serviços Hospitalares, matrícula 109294022, a comparecer no Recursos Humanos, desta Fundação Serviços de Saúde de MS, na Av. Eng. Luthero Lopes, 36 – Aero Rancho Setor IV, no prazo de 03 (três) dias úteis, a contar da data da publicação deste Edital, no horário das 08:00 às 16:00 horas, para tratar de assuntos referentes a sua vida funcional. O não comparecimento no prazo estabelecido importará na aplicação de medidas administrativas cabíveis. Campo Grande/MS, 27 de agosto de 2026. MELISSA CAROLINA DURAU RODRIGUES MACEDO Diretora Administrativa MARIELLE ALVES CORRÊA ESGALHA Diretora-Presidente
+RUDEL ESPÍNDOLA TRINDADE JÚNIOR
+
+Diretor Presidente
+
+Fundação Serviços de Saúde de Mato Grosso do Sul
+
+EDITAL DE CONVOCAÇÃO
+
+Convocamos o servidor NOEL DA SILVA, ocupante do cargo de Auxiliar Técnico de Serviços Hospitalares, função Auxiliar de Serviços Hospitalares, matrícula 109294022, a comparecer no Recursos Humanos, desta Fundação Serviços de Saúde de MS, na Av. Eng. Luthero Lopes, 36 – Aero Rancho Setor IV, no prazo de 03 (três) dias úteis, a contar da data da publicação deste Edital, no horário das 08:00 às 16:00 horas, para tratar de assuntos referentes a sua vida funcional. O não comparecimento no prazo estabelecido importará na aplicação de medidas administrativas cabíveis.
+
+Campo Grande/MS, 27 de agosto de 2026.
+
+MELISSA CAROLINA DURAU RODRIGUES MACEDO
+
+Diretora Administrativa
+
+MARIELLE ALVES CORRÊA ESGALHA
+
+Diretora-Presidente
 
 Extrato de celebração de Termo de Ajustamento de Conduta – TAC Processo: 27.010.963-2025 Partes: Fundação Serviços de Saúde de Mato Grosso do Sul e D.S. Objeto: Reconhecimento do comportamento inadequado, falta disciplinar prevista no art. 218, inciso I, da Lei Estadual n° 1.102/90, sendo considerado o baixo potencial ofensivo das irregularidades apresentadas, inexistindo indícios de crime contra a Administração Pública. O compromissário declara reconhecer a inadequação da sua conduta e compromete-se a observar e a cumprir o elenco de deveres e proibições a que está sujeito enquanto servidor público, notadamente os previstos na Lei n° 1.102/90 e Código de Ética da FUNSAU (Portaria “N” FUNSAU n° 06, de 28 de novembro de 2025). O compromissário assume o dever de doravante, em situação similar, agir dentro das cautelas e formalidades exigidas pela disciplina e pela ética e, em caso de dúvida, buscar a devida orientação.
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 166
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 166
 
 Vigência: O prazo de cumprimento do presente TAC é de 1 (um) mês, a contar da data da assinatura. Data da Assinatura: 28/08/2026 Assinam: D.S. Servidor Compromissário Marielle Alves Corrêa Esgalha Diretora-Presidente
 
-Fundação do Trabalho de Mato Grosso do Sul PORTARIA “P” FUNTRAB Nº. 71, DE 31 DE AGOSTO DE 2026. A DIRETORA-PRESIDENTE DA FUNDAÇÃO DO TRABALHO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve: DIVULGAR a relação abaixo, dos servidores pertencentes ao Quadro de Pessoal do Estado de Mato Grosso do Sul, lotados na Fundação do Trabalho de Mato Grosso do Sul, com gozo de férias no período de Setembro/2026, com fulcro no art. 123, da Lei nº 1.102, de 10 de outubro de 1990, com redação dada pela Lei nº 2.964, de 23 de dezembro de 2004: Matrícula
-
-Nome
-
-Período Aquisitivo
-
-Período de Gozo
-
-Total de Dias
-
-817477022
-
-Alcides Martins Carrijo Junior
-
-24/03/2025 23/03/2026
-
-30/09/2026 a 09/10/2026
-
-10 (3ª etapa)
-
-438556023
-
-Alex da Silva Valenzuela
-
-27/01/2025 26/01/2026
-
-08/09/2026 a 17/09/2026
-
-10 (2ª etapa)
-
-84381028
-
-Andrea Paula Martine Moreira
-
-01/08/2025 31/07/2026
-
-16/09/2026 a 23/09/2026
-
-8 (2ª etapa)
-
-11401021
-
-Claudia Yuri Sakemi
-
-16/03/2025 15/03/2026
-
-25/09/2026 a 09/10/2026
-
-15 (1ª etapa)
-
-503106022
-
-Clecio Tina
-
-01/02/2025 31/01/2026
-
-04/09/2026 a 03/10/2026
-
-30 (Integral)
-
-93932028
-
-Dioneia Alessandra Pinheiro
-
-01/04/2025 31/03/2026
-
-30/09/2026 a 09/10/2026
-
-10 (3ª etapa)
-
-62212022
-
-Francisco Gamarra
-
-05/06/2025 04/06/2026
-
-08/09/2026 a 27/09/2026
-
-20 (2ª etapa)
-
-505679022
-
-Gabriel Nogueira Ferreira
-
-08/05/2025 07/05/2026
-
-08/09/2026 a 22/09/2026
-
-15 (1ª etapa)
-
-42486024
-
-Jose Barboni da Silva
-
-01/08/2025 31/07/2026
-
-08/09/2026 a 07/10/2026
-
-30 (Integral)
-
-474334024
-
-Juliana Barbosa Paracampos
-
-15/03/2025 14/03/2026
-
-08/09/2026 a 07/10/2026
-
-30 (Integral)
-
-815004022
-
-Juliana Pompeu Zanlorenzi Tolfo
-
-17/10/2024 16/10/2025
-
-08/09/2026 a 17/09/2026
-
-10 (3ª etapa)
-
-119537022
-
-Leila dos Santos Horta
-
-06/08/2025 05/08/2026
-
-28/09/2026 a 07/10/2026
-
-10 (1ª etapa)
-
-504769021
-
-Maria de Fatima Cereali
-
-15/04/2025 14/04/2026
-
-08/09/2026 a 07/10/2026
-
-30 (Integral)
-
-430996025
-
-Maria Lucimar de Almeida Franca
-
-01/01/2025 31/12/2025
-
-08/09/2026 a 17/09/2026
-
-10 (2ª etapa)
-
-42477022
-
-Maria Zilda da Silva Lourenço
-
-01/06/2025 31/05/2026
-
-14/09/2026 a 28/09/2026
-
-15 (1ª etapa)
-
-53314021
-
-Nancineide Cacia da Silva Gonçalves
-
-08/04/2024 07/04/2025
-
-08/09/2026 a 07/10/2026
-
-30 (Integral)
-
-56756022
-
-Roberto Carlos Ovelar da Silva
-
-06/08/2025 05/08/2026
-
-08/09/2026 a 22/09/2026
-
-15 (1ª etapa)
-
-122728030
-
-Rony de Oliveira
-
-01/04/2025 31/03/2026
-
-23/09/2026 a 02/10/2026
-
-10 (2ª etapa)
+Fundação do Trabalho de Mato Grosso do Sul
+
+PORTARIA “P” FUNTRAB Nº. 71, DE 31 DE AGOSTO DE 2026.
+
+A DIRETORA-PRESIDENTE DA FUNDAÇÃO DO TRABALHO DE MATO GROSSO DO SUL, no uso de suas atribuições legais, resolve:
+
+DIVULGAR a relação abaixo, dos servidores pertencentes ao Quadro de Pessoal do Estado de Mato Grosso do Sul, lotados na Fundação do Trabalho de Mato Grosso do Sul, com gozo de férias no período de Setembro/2026, com fulcro no art. 123, da Lei nº 1.102, de 10 de outubro de 1990, com redação dada pela Lei nº 2.964, de 23 de dezembro de 2004:
+
+| Matrícula | Nome | Período Aquisitivo | Período de Gozo | Total de Dias |
+| --- | --- | --- | --- | --- |
+| 817477022 | Alcides Martins Carrijo Junior | 24/03/2025 23/03/2026 | 30/09/2026 a 09/10/2026 | 10 (3ª etapa) |
+| 438556023 | Alex da Silva Valenzuela | 27/01/2025 26/01/2026 | 08/09/2026 a 17/09/2026 | 10 (2ª etapa) |
+| 84381028 | Andrea Paula Martine Moreira | 01/08/2025 31/07/2026 | 16/09/2026 a 23/09/2026 | 8 (2ª etapa) |
+| 11401021 | Claudia Yuri Sakemi | 16/03/2025 15/03/2026 | 25/09/2026 a 09/10/2026 | 15 (1ª etapa) |
+| 503106022 | Clecio Tina | 01/02/2025 31/01/2026 | 04/09/2026 a 03/10/2026 | 30 (Integral) |
+| 93932028 | Dioneia Alessandra Pinheiro | 01/04/2025 31/03/2026 | 30/09/2026 a 09/10/2026 | 10 (3ª etapa) |
+| 62212022 | Francisco Gamarra | 05/06/2025 04/06/2026 | 08/09/2026 a 27/09/2026 | 20 (2ª etapa) |
+| 505679022 | Gabriel Nogueira Ferreira | 08/05/2025 07/05/2026 | 08/09/2026 a 22/09/2026 | 15 (1ª etapa) |
+| 42486024 | Jose Barboni da Silva | 01/08/2025 31/07/2026 | 08/09/2026 a 07/10/2026 | 30 (Integral) |
+| 474334024 | Juliana Barbosa Paracampos | 15/03/2025 14/03/2026 | 08/09/2026 a 07/10/2026 | 30 (Integral) |
+| 815004022 | Juliana Pompeu Zanlorenzi Tolfo | 17/10/2024 16/10/2025 | 08/09/2026 a 17/09/2026 | 10 (3ª etapa) |
+| 119537022 | Leila dos Santos Horta | 06/08/2025 05/08/2026 | 28/09/2026 a 07/10/2026 | 10 (1ª etapa) |
+| 504769021 | Maria de Fatima Cereali | 15/04/2025 14/04/2026 | 08/09/2026 a 07/10/2026 | 30 (Integral) |
+| 430996025 | Maria Lucimar de Almeida Franca | 01/01/2025 31/12/2025 | 08/09/2026 a 17/09/2026 | 10 (2ª etapa) |
+| 42477022 | Maria Zilda da Silva Lourenço | 01/06/2025 31/05/2026 | 14/09/2026 a 28/09/2026 | 15 (1ª etapa) |
+| 53314021 | Nancineide Cacia da Silva Gonçalves | 08/04/2024 07/04/2025 | 08/09/2026 a 07/10/2026 | 30 (Integral) |
+| 56756022 | Roberto Carlos Ovelar da Silva | 06/08/2025 05/08/2026 | 08/09/2026 a 22/09/2026 | 15 (1ª etapa) |
+| 122728030 | Rony de Oliveira | 01/04/2025 31/03/2026 | 23/09/2026 a 02/10/2026 | 10 (2ª etapa) |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 167
 
-1 de setembro de 2026
+| 505706021 | Rosemary Bevilaqua da Silva Faustino Dias | 19/07/2025 18/07/2026 | 21/09/2026 a 20/10/2026 | 30 (Integral) |
+| --- | --- | --- | --- | --- |
+| 509603022 | Rosimar Rosa Vieira | 09/02/2025 08/02/2026 | 01/09/2026 a 30/09/2026 | 30 (Integral) |
+| 130319021 | Silvia Medeiros Ocampos | 12/09/2025 11/09/2026 | 30/09/2026 a 09/10/2026 | 10 (1ª etapa) |
 
-Página 167
+CAMPO GRANDE - MS, 31 DE AGOSTO DE 2026.
 
-505706021
+MARINA HOJAIJ CARVALHO DOBASHI
 
-Rosemary Bevilaqua da Silva Faustino Dias
+Diretora-Presidente da FUNTRAB
 
-19/07/2025 18/07/2026
+Fundação Universidade Estadual de Mato Grosso do Sul
 
-21/09/2026 a 20/10/2026
+PORTARIA “P”/UEMS nº. 1116, de 31 de agosto de 2026.
 
-30 (Integral)
+Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS nº. 027/2024, de 15 de outubro de 2024, A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL, no uso de suas atribuições legais e considerando o inciso XXIII do art. 21, do Estatuto e o art. 1º, combinado com o parágrafo único do art. 2º, ambos da Lei nº. 2.583, de 23 de dezembro de 2002,
 
-509603022
+RESOLVE:
 
-Rosimar Rosa Vieira
+Conceder aos servidores a seguir relacionados, o Adicional por Tempo de Serviço, de que trata o artigo 111, da Lei nº 1.102, de 10 de outubro de 1990, alterada pelos dispositivos da Lei nº 2.157, de 26 de outubro de 2000.
 
-09/02/2025 08/02/2026
+| Nome Matrícula | Cargo Classe/Nível/Código Processo nº | Período Aquisitivo | Percentual Tempo de serviço A partir de |
+| --- | --- | --- | --- |
+| Ana Francisca Gomes da Silva 86451022 | Professor de Ensino Superior VI/60082 133002281999 | 13/09/2021 a 11/09/2026 | +5% 35 anos 12/09/2026 |
+| Ederson Carlos de Aguiar 467062021 | Professor de Ensino Superior V/60082 290631972021 | 19/09/2021 a 17/09/2026 | +5% 10 anos 18/09/2026 |
+| Marcelo Salles Batarce 32891021 | Professor de Ensino Superior VI/60082 412014742006 | 15/09/2021 a 13/09/2026 | +5% 25 anos 14/09/2026 |
+| Marcio Antonio de Souza Maciel 94317021 | Professor de Ensino Superior VI/60082 412010462006 | 23/09/2021 a 21/09/2026 | +5% 25 anos 22/09/2026 |
+| Mercia Ikarugi Bomfim Celoto 36426022 | Professor de Ensino Superior V/60082 290632152021 | 25/09/2021 a 23/09/2026 | +5% 10 anos 24/09/2026 |
+| Sinomar Ferreira do Rio 6819021 | Professor de Ensino Superior V/60082 295007772016 | 09/09/2021 a 07/09/2026 | +5% 15 anos 08/09/2026 |
+| Wagner Lopes Klein 67159022 | Professor de Ensino Superior IV/60082 412007302004 | 26/09/2021 a 24/09/2026 | +5% 30 anos 25/09/2026 |
 
-01/09/2026 a 30/09/2026
+VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social – PRODHS/UEMS
 
-30 (Integral)
+PORTARIA “P”/UEMS nº. 1117, de 31 de agosto de 2026.
 
-130319021
+Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS nº. 027/2024, de 15 de outubro de 2024, A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL, no uso de suas atribuições legais e considerando o inciso XXIII do art. 21, do Estatuto e o art. 1º, combinado com o parágrafo único do art. 2º, ambos da Lei nº. 2.583, de 23 de dezembro de 2002,
 
-Silvia Medeiros Ocampos
+RESOLVE:
 
-12/09/2025 11/09/2026
-
-30/09/2026 a 09/10/2026
-
-10 (1ª etapa)
-
-CAMPO GRANDE - MS, 31 DE AGOSTO DE 2026. MARINA HOJAIJ CARVALHO DOBASHI Diretora-Presidente da FUNTRAB
-
-Fundação Universidade Estadual de Mato Grosso do Sul PORTARIA “P”/UEMS nº. 1116, de 31 de agosto de 2026. Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS nº. 027/2024, de 15 de outubro de 2024, A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL, no uso de suas atribuições legais e considerando o inciso XXIII do art. 21, do Estatuto e o art. 1º, combinado com o parágrafo único do art. 2º, ambos da Lei nº. 2.583, de 23 de dezembro de 2002, RESOLVE: Conceder aos servidores a seguir relacionados, o Adicional por Tempo de Serviço, de que trata o artigo 111, da Lei nº 1.102, de 10 de outubro de 1990, alterada pelos dispositivos da Lei nº 2.157, de 26 de outubro de 2000.
-
-Nome Matrícula
-
-Cargo Classe/Nível/Código Processo nº
-
-Professor de Ensino Superior VI/60082 133002281999 Professor de Ensino Superior Ederson Carlos de Aguiar V/60082 467062021 290631972021 Professor de Ensino Superior Marcelo Salles Batarce VI/60082 32891021 412014742006 Professor de Ensino Superior Marcio Antonio de Souza Maciel VI/60082 94317021 412010462006 Professor de Ensino Superior Mercia Ikarugi Bomfim Celoto V/60082 36426022 290632152021 Professor de Ensino Superior Sinomar Ferreira do Rio V/60082 6819021 295007772016 Professor de Ensino Superior Wagner Lopes Klein IV/60082 67159022 412007302004 VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social – PRODHS/UEMS Ana Francisca Gomes da Silva 86451022
-
-Período Aquisitivo 13/09/2021 a 11/09/2026 19/09/2021 a 17/09/2026 15/09/2021 a 13/09/2026 23/09/2021 a 21/09/2026 25/09/2021 a 23/09/2026 09/09/2021 a 07/09/2026 26/09/2021 a 24/09/2026
-
-Percentual Tempo de serviço A partir de +5% 35 anos 12/09/2026 +5% 10 anos 18/09/2026 +5% 25 anos 14/09/2026 +5% 25 anos 22/09/2026 +5% 10 anos 24/09/2026 +5% 15 anos 08/09/2026 +5% 30 anos 25/09/2026
-
-PORTARIA “P”/UEMS nº. 1117, de 31 de agosto de 2026. Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS nº. 027/2024, de 15 de outubro de 2024, A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL, no uso de suas atribuições legais e considerando o inciso XXIII do art. 21, do Estatuto e o art. 1º, combinado com o parágrafo único do art. 2º, ambos da Lei nº. 2.583, de 23 de dezembro de 2002, RESOLVE: Conceder ao servidor a seguir relacionado, ocupante do cargo de Professor de Ensino Superior, nível IV, do Quadro
+Conceder ao servidor a seguir relacionado, ocupante do cargo de Professor de Ensino Superior, nível IV, do Quadro
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 168
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 168
 
 Permanente da Universidade Estadual de Mato Grosso do Sul, Progressão Funcional para o nível V, por atender a todos os requisitos, com fulcro na Resolução COUNI-UEMS nº. 462, de 16 de setembro de 2015, alterada pela Resolução COUNI-UEMS nº. 517, de 09 de abril de 2018.
 
-Matrícula
+| Matrícula | Nome do Servidor | Processo nº. | A partir de |
+| --- | --- | --- | --- |
+| 121773021 | Carlos Eduardo Malinowski | 290574242026 | 14/09/2026 |
 
-Nome do Servidor
+VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social – PRODHS/UEMS
 
-Processo nº.
+PORTARIA “P”/UEMS nº. 1118, de 31 de agosto de 2026.
 
-A partir de
+Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS nº. 027/2024, de 15 de outubro de 2024, A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL, no uso de suas atribuições legais e considerando o inciso XXIII do art. 21, do Estatuto e o art. 1º, combinado com o parágrafo único do art. 2º, ambos da Lei nº. 2.583, de 23 de dezembro de 2002,
 
-121773021
+RESOLVE:
 
-Carlos Eduardo Malinowski
+Conceder aos servidores a seguir relacionados, Progressão Funcional, de que trata o artigo 45, da Lei Estadual n. 5.779, de 9 de dezembro de 2021, que altera a redação e acrescenta dispositivos na Lei Estadual n. 2.230, de 2 de maio de 2001.
 
-290574242026
+| Nome Matrícula | Cargo Código/Classe/Referência Processo nº | Período Aquisitivo | Do nível | Para o nível | Percentual Tempo de serviço A partir de |
+| --- | --- | --- | --- | --- | --- |
+| Alisson Fernandes Carneiro 113427022 | Técnico de Nível Superior 60096/D2/IV 295005882011 | 08/09/2021 a 06/09/2026 | IV | V | +5% 20 anos 07/09/2026 |
+| Anderson Roberto de Lima 126045021 | Assistente Técnico de Nível Médio 60097/D4/IV 295005892011 | 08/09/2021 a 06/09/2026 | IV | V | +5% 20 anos 07/09/2026 |
+| Erica Nacimento 77712021 | Assistente Técnico de Nível Médio 60097/E1/IV 295006622011 | 29/09/2021 a 27/09/2026 | IV | V | +5% 20 anos 28/09/2026 |
+| Josiane dos Santos Vieira Rodrigues 346856021 | Assistente Técnico de Nível Médio 60097/B4/IV 295005992015 | 10/09/2021 a 08/09/2026 | IV | V | +5% 20 anos 09/09/2026 |
+| Kleber Cristiano dos Reis Leal Fernandes 125754024 | Técnico de Nível Superior 60096/E4/IV 295000932011 | 18/04/2021 a 16/04/2026 | IV | V | +5% 20 anos 17/04/2026 |
+| Monica de Fatima Berno 119674021 | Técnico de Nível Superior 60096/E3/V 412010442006 | 07/09/2021 a 05/09/2026 | V | VI | +5% 25 anos 06/09/2026 |
+| Valdirene Fonseca de Souza Teixeira 66112021 | Técnico de Nível Superior 60096/F2/VI 293007862002 | 04/09/2021 a 02/09/2026 | VI | VII | +5% 30 anos 03/09/2026 |
 
-14/09/2026
+VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social - PRODHS/UEMS
 
-VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social – PRODHS/UEMS PORTARIA “P”/UEMS nº. 1118, de 31 de agosto de 2026. Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS nº. 027/2024, de 15 de outubro de 2024, A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL, no uso de suas atribuições legais e considerando o inciso XXIII do art. 21, do Estatuto e o art. 1º, combinado com o parágrafo único do art. 2º, ambos da Lei nº. 2.583, de 23 de dezembro de 2002, RESOLVE: Conceder aos servidores a seguir relacionados, Progressão Funcional, de que trata o artigo 45, da Lei Estadual n. 5.779, de 9 de dezembro de 2021, que altera a redação e acrescenta dispositivos na Lei Estadual n. 2.230, de 2 de maio de 2001. Nome Matrícula Alisson Fernandes Carneiro 113427022 Anderson Roberto de Lima 126045021 Erica Nacimento 77712021 Josiane dos Santos Vieira Rodrigues 346856021 Kleber Cristiano dos Reis Leal Fernandes 125754024 Monica de Fatima Berno 119674021 Valdirene Fonseca de Souza Teixeira 66112021
+PORTARIA “P”/UEMS nº. 1119, de 31 de agosto de 2026.
 
-Cargo Código/Classe/Referência Processo nº
+Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS nº. 027/2024, de 15 de outubro de 2024, A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL, no uso de suas atribuições legais e considerando o inciso XXIII do art. 21, do Estatuto e o art. 1º, combinado com o parágrafo único do art. 2º, ambos da Lei nº. 2.583, de 23 de dezembro de 2002,
 
-Período Aquisitivo
+RESOLVE: Revogar, a partir de 01 de setembro de 2026, a Portaria “P”/UEMS nº. 1577, de 14 de dezembro de 2023, publicada no Diário Oficial nº. 11.352, de 15 de dezembro de 2023, à página 164, que concedeu a IRIS BUCKER FROES MENIN, matrícula nº. 100910023, ocupante do cargo de Professor de Ensino Superior, função Docente, nível III, código 60073, lotada na Universidade Estadual de Mato Grosso do Sul, afastamento integral no período de 01 de fevereiro de 2024 a 31 de março de 2027, para fins de Capacitação em Doutorado, no Programa de Pós-Graduação em Doenças Infecto Parasitárias, na Universidade Federal de Mato Grosso do Sul (UFMS), com remuneração referente ao seu regime de trabalho e demais vantagens do cargo, com fulcro no artigo 64, da Lei nº 2.230, de 2 de maio de 2001 e nas Resoluções Conjuntas COUNI/CEPE nº 48 e 49, de 19 de novembro de 2009 (Processo nº. 29/080602/2023).
 
-Técnico de Nível Superior 60096/D2/IV 295005882011 Assistente Técnico de Nível Médio 60097/D4/IV 295005892011 Assistente Técnico de Nível Médio 60097/E1/IV 295006622011 Assistente Técnico de Nível Médio 60097/B4/IV 295005992015 Técnico de Nível Superior 60096/E4/IV 295000932011 Técnico de Nível Superior 60096/E3/V 412010442006 Técnico de Nível Superior 60096/F2/VI 293007862002
-
-08/09/2021 a 06/09/2026 08/09/2021 a 06/09/2026 29/09/2021 a 27/09/2026 10/09/2021 a 08/09/2026 18/04/2021 a 16/04/2026 07/09/2021 a 05/09/2026 04/09/2021 a 02/09/2026
-
-Do nível
-
-Para o nível
-
-IV
-
-IV
-
-IV
-
-IV
-
-IV
-
-VI
-
-VI
-
-VII
-
-Percentual Tempo de serviço A partir de +5% 20 anos 07/09/2026 +5% 20 anos 07/09/2026 +5% 20 anos 28/09/2026 +5% 20 anos 09/09/2026 +5% 20 anos 17/04/2026 +5% 25 anos 06/09/2026 +5% 30 anos 03/09/2026
-
-VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social - PRODHS/UEMS PORTARIA “P”/UEMS nº. 1119, de 31 de agosto de 2026. Por delegação de competência do Magnífico Reitor da UEMS, conforme Portaria UEMS nº. 027/2024, de 15 de outubro de 2024, A PRÓ-REITORA DE DESENVOLVIMENTO HUMANO E SOCIAL, no uso de suas atribuições legais e considerando o inciso XXIII do art. 21, do Estatuto e o art. 1º, combinado com o parágrafo único do art. 2º, ambos da Lei nº. 2.583, de 23 de dezembro de 2002, RESOLVE: Revogar, a partir de 01 de setembro de 2026, a Portaria “P”/UEMS nº. 1577, de 14 de dezembro de 2023, publicada no Diário Oficial nº. 11.352, de 15 de dezembro de 2023, à página 164, que concedeu a IRIS BUCKER FROES MENIN, matrícula nº. 100910023, ocupante do cargo de Professor de Ensino Superior, função Docente, nível III, código 60073, lotada na Universidade Estadual de Mato Grosso do Sul, afastamento integral no período de 01 de fevereiro de 2024 a 31 de março de 2027, para fins de Capacitação em Doutorado, no Programa de Pós-Graduação em Doenças Infecto Parasitárias, na Universidade Federal de Mato Grosso do Sul (UFMS), com remuneração referente ao seu regime de trabalho e demais vantagens do cargo, com fulcro no artigo 64, da Lei nº 2.230, de 2 de maio de 2001 e nas Resoluções Conjuntas COUNI/CEPE nº 48 e 49, de 19 de novembro de 2009 (Processo nº. 29/080602/2023). VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social – PRODHS/UEMS
+VANIA PEREIRA MORASSUTTI BENATTI Pró-Reitora de Desenvolvimento Humano e Social – PRODHS/UEMS
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -8099,173 +5608,101 @@ Página 170
 
 EDITAL CGDP Nº 004/2026 - CONVOCAÇÃO A CORREGEDORA-GERAL DA DEFENSORIA PÚBLICA DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições legais conferidas pelo artigo 23, inciso VIII, da Lei Complementar nº 111/2005, combinado com o artigo 97, parágrafo único, do Regimento Interno da Corregedoria da Defensoria Pública do Estado de Mato Grosso do Sul, CONVOCA as Defensoras Públicas e os Defensores Públicos em estágio probatório para comparecerem à sede da Escola Superior da Defensoria Pública, no dia 11 de setembro de 2026, a fim de participarem da reunião de trabalho com a Comissão de Avaliação, das 8h às 11hs. Campo Grande/MS, 31 de agosto de 2026. SALETE DE FÁTIMA DO NASCIMENTO Corregedora-Geral da Defensoria Pública EXTRATO DE DECISÃO Processo SEI n. 33/004043/2026 Assunto: Contratação da empresa “ContaGov Ltda” para disponibilização de 3 (três) inscrições no Congresso Brasileiro de Contadores Públicos – CBCP 2026, destinado à capacitação de servidores da DPE/MS, a ser realizado de 14 a 17 de setembro de 2026, na modalidade presencial, em Foz do Iguaçu/PR. Decisão: Acolho, na integralidade e por seus próprios fundamentos, o Parecer Jurídico n. 223/2026/ASSEJUR, emitido pela Analista de Defensoria Thainan Pimenta Viana Viveiros (matrícula n. 55377181) e, preservado o princípio da legalidade e observado o interesse público, com fundamento no art. 74, inciso III, alínea “f” da Lei Federal nº 14.133/2021, AUTORIZO contratação direta, por meio da Inexigibilidade de Licitação n. 024/ DPGE/2026, da empresa ContaGOV Ltda, inscrita no CNPJ n. 52.281.385/0001-06, visando à aquisição de 3 (três) inscrições para o Congresso Brasileiro de Contadores Públicos (CBCP) - edição 2026, destinadas a servidores da Secretaria de Finanças da DPE/MS, que se realizará de 14 a 17 de setembro de 2026, na modalidade presencial, em Foz do Iguaçu/PR. Campo Grande/MS, 28 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado EXTRATO DE DECISÃO Processo SEI n. 22.0.000002392-6 Interessados: DPGE/MS e a empresa Softplan Planejamento e Sistemas S.A Assunto: Termo Aditivo – prorrogação da vigência e reajuste do valor do Contrato n. 015/DPGE/2023 Decisão: Acolho, na integralidade e por seus próprios fundamentos, o Parecer Jurídico n. 213/2026/ASSEJUR, emitido pela Analista de Defensoria Giovanna Espindola Melgarejo (matrícula n. 55325701) e o Relatório da Controladoria Interna (doc. SEI 0502355) e, observado o princípio da legalidade e preservado o interesse público, com fundamento no art. 57, II, art. 55, III e art. 65, § 8º, todos da Lei n. 8.666, de 1993 e alterações, no art. 2º, inciso V e art. 5º, inciso I, ambos da Resolução DPGE n. 012, de 2007, no art. 7º, §6, inciso II da Lei Complementar n. 111, de 2005, previsão contratual do item 5.1 da Cláusula Quinta e, por fim, no item 8.1 da Cláusula Oitava, AUTORIZO a formalização do Termo Aditivo n. 003/DPGE/2026 ao Contrato n. 015/DPGE/2023, celebrado entre a DPGE-MS e a empresa Softplan Planejamento e Sistemas S.A., a fim de prorrogar a vigência por mais 12 (doze) meses, com início em 03/09/2026 e término em 02/09/2027, bem como alterar o valor total, em razão da aplicação de índice de reajuste, para R$ 1.349.624,79 (um milhão, trezentos e quarenta e nove mil, seiscentos e vinte e quatro reais e setenta e nove centavos). Campo Grande/MS, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado EXTRATO DE DECISÃO Processo SEI n. 33/003444/2026. Interessados: Defensoria Pública do Estado de Mato Grosso do Sul – DPGE/MS e Fundação Universidade Federal de Mato Grosso do Sul – UFMS. Assunto: Formalização de Convênio de Concessão de Estágio Obrigatório. Decisão: Acolho, na integralidade e por seus próprios fundamentos, o Parecer Jurídico n. 228/2026/ASSEJUR, emitido pela Analista de Defensoria Mayara da Silva da Rocha de Lima (matrícula n. 5538150), preservados o princípio da legalidade e o interesse público, com fundamento na Lei Federal n. 11.788/2008, na Lei Federal n. 14.133/2021, na Lei Complementar Estadual n. 111/2005, atualizada, c/c o Regimento Interno da Defensoria Pública, aprovado pela Resolução DPGE n. 060/2013, AUTORIZO celebração do Convênio de Concessão de Estágio entre a Defensoria Pública-Geral do Estado de Mato Grosso do Sul – DPGE/MS e a Fundação Universidade Federal de Mato Grosso do Sul – UFMS, tendo por objeto oportunizar estágio obrigatório aos acadêmicos matriculados nos cursos de graduação presencial e a distância da UFMS. Campo Grande/MS, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 171
 
-1 de setembro de 2026
+ATO/CGDP nº 016/2026, de 31 de agosto de 2026.
 
-Página 171
+A CORREGEDORA-GERAL DA DEFENSORIA PÚBLICA DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições legais que lhe confere o artigo 105, I, da Lei Complementar Federal nº 80, de 12 de janeiro de 1994, bem como o artigo 23, II, da Lei Complementar Estadual nº 111, de 17 de outubro de 2005;
 
-ATO/CGDP nº 016/2026, de 31 de agosto de 2026. A CORREGEDORA-GERAL DA DEFENSORIA PÚBLICA DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições legais que lhe confere o artigo 105, I, da Lei Complementar Federal nº 80, de 12 de janeiro de 1994, bem como o artigo 23, II, da Lei Complementar Estadual nº 111, de 17 de outubro de 2005; CONSIDERANDO que a atividade funcional das Defensoras Públicas e Defensores Públicos está sujeita a correição ordinária, realizada anualmente pela Corregedora-Geral e por seus auxiliares, para verificar a regularidade e eficiência dos serviços; CONSIDERANDO que segundo o artigo 37 da Deliberação CSDP nº 014, de 6 de março de 2015, as Defensoras Públicas e os Defensores Públicos que se candidatam aos concursos de Promoção e Remoção dentro da carreira devem passar pelo procedimento de correição dentro dos doze meses anteriores à data de abertura do certame de interesse; R E S O L V E:
+CONSIDERANDO que a atividade funcional das Defensoras Públicas e Defensores Públicos está sujeita a correição ordinária, realizada anualmente pela Corregedora-Geral e por seus auxiliares, para verificar a regularidade e eficiência dos serviços;
 
-**Art. 1º** Comunicar às Defensoras Públicas e aos Defensores Públicos do Estado de Mato Grosso do Sul, Juízas e Juízes de Direito, Promotoras e Promotores de Justiça, Delegadas e Delegados de Polícia, serventuárias e serventuários da Justiça, advogadas e advogados, e à população em geral que nos dias abaixo indicados serão realizadas CORREIÇÕES ORDINÁRIAS nos seguintes órgãos de execução integrantes desta Instituição: Data
+CONSIDERANDO que segundo o artigo 37 da Deliberação CSDP nº 014, de 6 de março de 2015, as Defensoras Públicas e os Defensores Públicos que se candidatam aos concursos de Promoção e Remoção dentro da carreira devem passar pelo procedimento de correição dentro dos doze meses anteriores à data de abertura do certame de interesse;
 
-Horário
+R E S O L V E:
 
-Órgão de Atuação
+Art. 1º Comunicar às Defensoras Públicas e aos Defensores Públicos do Estado de Mato Grosso do Sul, Juízas e Juízes de Direito, Promotoras e Promotores de Justiça, Delegadas e Delegados de Polícia, serventuárias e serventuários da Justiça, advogadas e advogados, e à população em geral que nos dias abaixo indicados serão realizadas CORREIÇÕES ORDINÁRIAS nos seguintes órgãos de execução integrantes desta Instituição:
 
-Defensores
+| Data | Horário | Órgão de Atuação | Defensores | Endereço |
+| --- | --- | --- | --- | --- |
+| 14 de setembro de 2026 | 07h às 12h | Defensoria Pública de Água Clara | STEBBIN ATHAIDES ROBERTO DA SILVA | Rua Francisco Vieira, s/n - Fórum Cep: 79680-000 Água Clara/MS |
+| 14 de setembro de 2026 | 12h às 19h | 1ª Defensoria Pública Cível de Paranaíba | RAPHAELA DA SILVA NASCIMENTO | Rua Ermindo Leal, 555 – Bairro: Ypê Branco Cep: 79500-000 Paranaíba/MS |
+| 14 de setembro de 2026 | 12h às 19h | 2ª Defensoria Pública Cível de Paranaíba | GUSTAVO PERES DE OLIVEIRA TERRA | Rua Ermindo Leal, 555 – Bairro: Ypê Branco Cep: 79500-000 Paranaíba/MS |
+| 15 de setembro de 2026 | 07h às 12h | 1ª Defensoria Pública Criminal de Paranaíba | FERNANDA APARECIDA ASTOLPHI RIBEIRO | Rua Ermindo Leal, 555 – Bairro: Ypê Branco Cep: 79500-000 Paranaíba/MS |
 
-Endereço
+Art. 2º Para possibilitar à Corregedoria-Geral o exame de peças jurídicas, o(a) correcionado(a), exceto quem estiver em estágio probatório, deverá enviar para o e-mail corregedoria-dpge@defensoria.ms.def.br, em até 48 (quarenta e oito) horas contados da publicação do Ato/CGDP de correição, os prints da tela do e-SAJ indicando as petições iniciais e intermediárias protocoladas nos últimos 30 (trinta) dias. O caminho para isso é: www.tjms.jus.br→ Esaj portal de serviços → peticionamento eletrônico → consulta de petições de 1º Grau → busca avançada → situação (protocolada) → tipo (inicial e intermediária) → período (selecione a data final como sendo a da publicação do ato de correição e a data inicial como sendo 30 dias antes disso) → consultar.
 
-14 de setembro de 2026
+Art. 3º A Corregedoria-Geral estará à disposição da população das Comarcas, nos horários e endereços acima indicados para receber reclamações, sugestões e manifestações elogiosas relativas ao desempenho funcional e à conduta das Defensoras Públicas e dos Defensores Públicos submetidos ao procedimento correcional.
 
-07h às 12h
+Art. 4º As Defensoras e Defensores nominados no artigo 1º deverão afixar cópia deste ato na recepção da Defensoria Pública da comarca e no átrio do Fórum da cidade, colhida a autorização do respectivo Juiz Diretor do Foro.
 
-Defensoria Pública de Água Clara
+Campo Grande/MS, 31 de agosto de 2026.
 
-STEBBIN ATHAIDES ROBERTO DA SILVA
-
-Rua Francisco Vieira, s/n Fórum
-
-14 de setembro de 2026
-
-12h às 19h
-
-14 de setembro de 2026
-
-12h às 19h
-
-15 de setembro de 2026
-
-07h às 12h
-
-Cep: 79680-000 1ª Defensoria Pública Cível de Paranaíba
-
-RAPHAELA DA SILVA NASCIMENTO
-
-Água Clara/MS Rua Ermindo Leal, 555 – Bairro: Ypê Branco Cep: 79500-000
-
-2ª Defensoria Pública Cível de Paranaíba
-
-GUSTAVO PERES DE OLIVEIRA TERRA
-
-Paranaíba/MS Rua Ermindo Leal, 555 – Bairro: Ypê Branco Cep: 79500-000
-
-1ª Defensoria Pública Criminal de Paranaíba
-
-FERNANDA APARECIDA ASTOLPHI RIBEIRO
-
-Paranaíba/MS Rua Ermindo Leal, 555 – Bairro: Ypê Branco Cep: 79500-000 Paranaíba/MS
-
-**Art. 2º** Para possibilitar à Corregedoria-Geral o exame de peças jurídicas, o(a) correcionado(a), exceto quem estiver em estágio probatório, deverá enviar para o e-mail corregedoria-dpge@defensoria.ms.def.br, em até 48 (quarenta e oito) horas contados da publicação do Ato/CGDP de correição, os prints da tela do e-SAJ indicando as petições iniciais e intermediárias protocoladas nos últimos 30 (trinta) dias. O caminho para isso é: www.tjms.jus.br→ Esaj portal de serviços → peticionamento eletrônico → consulta de petições de 1º Grau → busca avançada → situação (protocolada) → tipo (inicial e intermediária) → período (selecione a data final como sendo a da publicação do ato de correição e a data inicial como sendo 30 dias antes disso) → consultar.
-
-**Art. 3º** A Corregedoria-Geral estará à disposição da população das Comarcas, nos horários e endereços acima indicados para receber reclamações, sugestões e manifestações elogiosas relativas ao desempenho funcional e à conduta das Defensoras Públicas e dos Defensores Públicos submetidos ao procedimento correcional.
-
-**Art. 4º** As Defensoras e Defensores nominados no artigo 1º deverão afixar cópia deste ato na recepção da Defensoria Pública da comarca e no átrio do Fórum da cidade, colhida a autorização do respectivo Juiz Diretor do Foro. Campo Grande/MS, 31 de agosto de 2026. SALETE DE FÁTIMA DO NASCIMENTO Corregedora-Geral da Defensoria Pública
+SALETE DE FÁTIMA DO NASCIMENTO Corregedora-Geral da Defensoria Pública
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 172
 
-1 de setembro de 2026
+ATO/CGDP nº 017/2026, de 31 de agosto de 2026.
 
-Página 172
+A CORREGEDORA-GERAL DA DEFENSORIA PÚBLICA DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições legais que lhe confere o artigo 105, I, da Lei Complementar Federal nº 80, de 12 de janeiro de 1994, bem como o artigo 23, II, da Lei Complementar Estadual nº 111, de 17 de outubro de 2005;
 
-ATO/CGDP nº 017/2026, de 31 de agosto de 2026. A CORREGEDORA-GERAL DA DEFENSORIA PÚBLICA DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições legais que lhe confere o artigo 105, I, da Lei Complementar Federal nº 80, de 12 de janeiro de 1994, bem como o artigo 23, II, da Lei Complementar Estadual nº 111, de 17 de outubro de 2005; CONSIDERANDO que a atividade funcional das Defensoras Públicas e Defensores Públicos está sujeita a correição ordinária, realizada anualmente pela Corregedora-Geral e por seus auxiliares, para verificar a regularidade e eficiência dos serviços; CONSIDERANDO que segundo o artigo 37 da Deliberação CSDP nº 014, de 6 de março de 2015, as Defensoras Públicas e os Defensores Públicos que se candidatam aos concursos de Promoção e Remoção dentro da carreira devem passar pelo procedimento de correição dentro dos doze meses anteriores à data de abertura do certame de interesse; R E S O L V E:
+CONSIDERANDO que a atividade funcional das Defensoras Públicas e Defensores Públicos está sujeita a correição ordinária, realizada anualmente pela Corregedora-Geral e por seus auxiliares, para verificar a regularidade e eficiência dos serviços;
 
-**Art. 1º** Comunicar às Defensoras Públicas e aos Defensores Públicos do Estado de Mato Grosso do Sul, Juízas e Juízes de Direito, Promotoras e Promotores de Justiça, Delegadas e Delegados de Polícia, serventuárias e serventuários da Justiça, advogadas e advogados, e à população em geral que nos dias abaixo indicados serão realizadas CORREIÇÕES ORDINÁRIAS nos seguintes órgãos de execução integrantes desta Instituição:
+CONSIDERANDO que segundo o artigo 37 da Deliberação CSDP nº 014, de 6 de março de 2015, as Defensoras Públicas e os Defensores Públicos que se candidatam aos concursos de Promoção e Remoção dentro da carreira devem passar pelo procedimento de correição dentro dos doze meses anteriores à data de abertura do certame de interesse;
 
-Data
+R E S O L V E:
 
-Horário
+Art. 1º Comunicar às Defensoras Públicas e aos Defensores Públicos do Estado de Mato Grosso do Sul, Juízas e Juízes de Direito, Promotoras e Promotores de Justiça, Delegadas e Delegados de Polícia, serventuárias e serventuários da Justiça, advogadas e advogados, e à população em geral que nos dias abaixo indicados serão realizadas CORREIÇÕES ORDINÁRIAS nos seguintes órgãos de execução integrantes desta Instituição:
 
-15 de setembro de 2026
+| Data | Horário | Órgão de Atuação | Defensores | Endereço |
+| --- | --- | --- | --- | --- |
+| 15 de setembro de 2026 | 12h às 19h | 3ª Defensoria Pública de Atenção à Saúde 3ª DPAS | ARTHUR DEMLEITNER CAFURE | Rua Barão de Melgaço, 128 Centro CEP: 79002-090 Campo Grande/MS |
+| 15 de setembro de 2026 | 12h às 19h | 6ª Defensoria Pública Criminal de Campo Grande 6ª DPCRIM | IGOR CÉSAR DE MANZANO LINJARDI | Rua da Paz, 14 Jardim dos Estados CEP: 79002-919 Campo Grande/MS |
 
-12h às 19h
+Art. 2º Para possibilitar à Corregedoria-Geral o exame de peças jurídicas, o(a) correcionado(a), exceto quem estiver em estágio probatório, deverá enviar para o e-mail corregedoria-dpge@defensoria.ms.def.br, em até 48 (quarenta e oito) horas contados da publicação do Ato/CGDP de correição, os prints da tela do e-SAJ indicando as petições iniciais e intermediárias protocoladas nos últimos 30 (trinta) dias. O caminho para isso é: www.tjms.jus.br→ Esaj portal de serviços → peticionamento eletrônico → consulta de petições de 1º Grau → busca avançada → situação (protocolada) → tipo (inicial e intermediária) → período (selecione a data final como sendo a da publicação do ato de correição e a data inicial como sendo 30 dias antes disso) → consultar.
 
-Órgão de Atuação
+Art. 3º A Corregedoria-Geral estará à disposição da população das Comarcas, nos horários e endereços acima indicados para receber reclamações, sugestões e manifestações elogiosas relativas ao desempenho funcional e à conduta das Defensoras Públicas e dos Defensores Públicos submetidos ao procedimento correcional.
 
-Defensores
+Art. 4º As Defensoras e Defensores nominados no artigo 1º deverão afixar cópia deste ato na recepção da Defensoria Pública da comarca e no átrio do Fórum da cidade, colhida a autorização do respectivo Juiz Diretor do Foro.
 
-3ª Defensoria Pública de Atenção à Saúde
+Campo Grande/MS, 31 de agosto de 2026.
 
-ARTHUR DEMLEITNER CAFURE
+SALETE DE FÁTIMA DO NASCIMENTO
 
-3ª DPAS
+Corregedora-Geral da Defensoria Pública
 
-Endereço Rua Barão de Melgaço, 128 Centro CEP: 79002-090 Campo Grande/MS
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-15 de setembro de 2026
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 173
 
-12h às 19h
+ATO/CGDP nº 018/2026, de 31 de agosto de 2026.
 
-6ª Defensoria Pública Criminal de Campo Grande 6ª DPCRIM
+A CORREGEDORA-GERAL DA DEFENSORIA PÚBLICA DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições legais que lhe confere o artigo 105, I, da Lei Complementar Federal nº 80, de 12 de janeiro de 1994, bem como o artigo 23, II, da Lei Complementar Estadual nº 111, de 17 de outubro de 2005;
 
-IGOR CÉSAR DE MANZANO LINJARDI
+CONSIDERANDO que a atividade funcional das Defensoras Públicas e Defensores Públicos está sujeita a correição ordinária, realizada anualmente pela Corregedora-Geral e por seus auxiliares, para verificar a regularidade e eficiência dos serviços;
 
-Rua da Paz, 14 Jardim dos Estados CEP: 79002-919 Campo Grande/MS
+CONSIDERANDO que segundo o artigo 37 da Deliberação CSDP nº 014, de 6 de março de 2015, as Defensoras Públicas e os Defensores Públicos que se candidatam aos concursos de Promoção e Remoção dentro da carreira devem passar pelo procedimento de correição dentro dos doze meses anteriores à data de abertura do certame de interesse;
 
-**Art. 2º** Para possibilitar à Corregedoria-Geral o exame de peças jurídicas, o(a) correcionado(a), exceto quem estiver em estágio probatório, deverá enviar para o e-mail corregedoria-dpge@defensoria.ms.def.br, em até 48 (quarenta e oito) horas contados da publicação do Ato/CGDP de correição, os prints da tela do e-SAJ indicando as petições iniciais e intermediárias protocoladas nos últimos 30 (trinta) dias. O caminho para isso é: www.tjms.jus.br→ Esaj portal de serviços → peticionamento eletrônico → consulta de petições de 1º Grau → busca avançada → situação (protocolada) → tipo (inicial e intermediária) → período (selecione a data final como sendo a da publicação do ato de correição e a data inicial como sendo 30 dias antes disso) → consultar.
+R E S O L V E:
 
-**Art. 3º** A Corregedoria-Geral estará à disposição da população das Comarcas, nos horários e endereços acima indicados para receber reclamações, sugestões e manifestações elogiosas relativas ao desempenho funcional e à conduta das Defensoras Públicas e dos Defensores Públicos submetidos ao procedimento correcional.
+Art. 1º Comunicar às Defensoras Públicas e aos Defensores Públicos do Estado de Mato Grosso do Sul, Juízas e Juízes de Direito, Promotoras e Promotores de Justiça, Delegadas e Delegados de Polícia, serventuárias e serventuários da Justiça, advogadas e advogados, e à população em geral que nos dias abaixo indicados serão realizadas CORREIÇÕES ORDINÁRIAS nos seguintes órgãos de execução integrantes desta Instituição:
 
-**Art. 4º** As Defensoras e Defensores nominados no artigo 1º deverão afixar cópia deste ato na recepção da Defensoria Pública da comarca e no átrio do Fórum da cidade, colhida a autorização do respectivo Juiz Diretor do Foro. Campo Grande/MS, 31 de agosto de 2026.
+| Data | Horário | Órgão de Atuação | Defensores | Endereço |
+| --- | --- | --- | --- | --- |
+| 23 de setembro de 2026 | 07h às 12h | 3ª Defensoria Pública Cível Residual de Dourados | ALEX BATISTA DE SOUZA | Rua Albino Torraca, 1255 Vila Progresso CEP: 79825-010 Dourados/MS |
+| 23 de setembro de 2026 | 07h às 12h | 1ª Defensoria Pública Criminal de Dourados | VITOR PLENAMENTE DE CALAZANS RAMOS | Rua Firmino Vieira de Matos, 1297 Vila Progresso CEP: 79825-050 Dourados/MS |
+| 23 de setembro de 2026 | 12h às 19h | 2ª Defensoria Pública Cível de Sidrolândia | MARCOS BRAGA DA FONSECA | Rua Distrito Federal, 986 Centro CEP: 79170-000 Sidrolândia/MS |
 
-SALETE DE FÁTIMA DO NASCIMENTO Corregedora-Geral da Defensoria Pública A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+Art. 2º Para possibilitar à Corregedoria-Geral o exame de peças jurídicas, o(a) correcionado(a), exceto quem estiver em estágio probatório, deverá enviar para o e-mail corregedoria-dpge@defensoria.ms.def.br, em até 48 (quarenta e oito) horas contados da publicação do Ato/CGDP de correição, os prints da tela do e-SAJ indicando as petições iniciais e intermediárias protocoladas nos últimos 30 (trinta) dias. O caminho para isso é: www.tjms.jus.br→ Esaj portal de serviços → peticionamento eletrônico → consulta de petições de 1º Grau → busca avançada → situação (protocolada) → tipo (inicial e intermediária) → período (selecione a data final como sendo a da publicação do ato de correição e a data inicial como sendo 30 dias antes disso) → consultar.
 
-Diário Oficial Eletrônico n. 12.267
+Art. 3º A Corregedoria-Geral estará à disposição da população das Comarcas, nos horários e endereços acima indicados para receber reclamações, sugestões e manifestações elogiosas relativas ao desempenho funcional e à conduta das Defensoras Públicas e dos Defensores Públicos submetidos ao procedimento correcional.
 
-1 de setembro de 2026
+Art. 4º As Defensoras e Defensores nominados no artigo 1º deverão afixar cópia deste ato na recepção da Defensoria Pública da comarca e no átrio do Fórum da cidade, colhida a autorização do respectivo Juiz Diretor do Foro.
 
-Página 173
+Campo Grande/MS, 31 de agosto de 2026.
 
-ATO/CGDP nº 018/2026, de 31 de agosto de 2026. A CORREGEDORA-GERAL DA DEFENSORIA PÚBLICA DO ESTADO DE MATO GROSSO DO SUL, no uso das atribuições legais que lhe confere o artigo 105, I, da Lei Complementar Federal nº 80, de 12 de janeiro de 1994, bem como o artigo 23, II, da Lei Complementar Estadual nº 111, de 17 de outubro de 2005; CONSIDERANDO que a atividade funcional das Defensoras Públicas e Defensores Públicos está sujeita a correição ordinária, realizada anualmente pela Corregedora-Geral e por seus auxiliares, para verificar a regularidade e eficiência dos serviços; CONSIDERANDO que segundo o artigo 37 da Deliberação CSDP nº 014, de 6 de março de 2015, as Defensoras Públicas e os Defensores Públicos que se candidatam aos concursos de Promoção e Remoção dentro da carreira devem passar pelo procedimento de correição dentro dos doze meses anteriores à data de abertura do certame de interesse; R E S O L V E:
-
-**Art. 1º** Comunicar às Defensoras Públicas e aos Defensores Públicos do Estado de Mato Grosso do Sul, Juízas e Juízes de Direito, Promotoras e Promotores de Justiça, Delegadas e Delegados de Polícia, serventuárias e serventuários da Justiça, advogadas e advogados, e à população em geral que nos dias abaixo indicados serão realizadas CORREIÇÕES ORDINÁRIAS nos seguintes órgãos de execução integrantes desta Instituição: Data
-
-Horário
-
-Órgão de Atuação
-
-Defensores
-
-Endereço
-
-23 de setembro de 2026
-
-07h às 12h
-
-3ª Defensoria Pública Cível Residual de Dourados
-
-ALEX BATISTA DE SOUZA
-
-Rua Albino Torraca, 1255
-
-23 de setembro de 2026
-
-07h às 12h
-
-1ª Defensoria Pública Criminal de Dourados
-
-VITOR PLENAMENTE DE CALAZANS RAMOS
-
-Vila Progresso CEP: 79825-010 Dourados/MS Rua Firmino Vieira de Matos, 1297 Vila Progresso CEP: 79825-050
-
-23 de setembro de 2026
-
-12h às 19h
-
-2ª Defensoria Pública Cível de Sidrolândia
-
-MARCOS BRAGA DA FONSECA
-
-Dourados/MS Rua Distrito Federal, 986 Centro CEP: 79170-000 Sidrolândia/MS
-
-**Art. 2º** Para possibilitar à Corregedoria-Geral o exame de peças jurídicas, o(a) correcionado(a), exceto quem estiver em estágio probatório, deverá enviar para o e-mail corregedoria-dpge@defensoria.ms.def.br, em até 48 (quarenta e oito) horas contados da publicação do Ato/CGDP de correição, os prints da tela do e-SAJ indicando as petições iniciais e intermediárias protocoladas nos últimos 30 (trinta) dias. O caminho para isso é: www.tjms.jus.br→ Esaj portal de serviços → peticionamento eletrônico → consulta de petições de 1º Grau → busca avançada → situação (protocolada) → tipo (inicial e intermediária) → período (selecione a data final como sendo a da publicação do ato de correição e a data inicial como sendo 30 dias antes disso) → consultar.
-
-**Art. 3º** A Corregedoria-Geral estará à disposição da população das Comarcas, nos horários e endereços acima indicados para receber reclamações, sugestões e manifestações elogiosas relativas ao desempenho funcional e à conduta das Defensoras Públicas e dos Defensores Públicos submetidos ao procedimento correcional.
-
-**Art. 4º** As Defensoras e Defensores nominados no artigo 1º deverão afixar cópia deste ato na recepção da Defensoria Pública da comarca e no átrio do Fórum da cidade, colhida a autorização do respectivo Juiz Diretor do Foro. Campo Grande/MS, 31 de agosto de 2026. SALETE DE FÁTIMA DO NASCIMENTO Corregedora-Geral da Defensoria Pública
+SALETE DE FÁTIMA DO NASCIMENTO Corregedora-Geral da Defensoria Pública
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -8313,371 +5750,249 @@ Atos de Pessoal PORTARIA “D” DPGE n. 1.203/2026, DE 31 DE AGOSTO DE 2026. O 
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 178
 
-1 de setembro de 2026
+PORTARIA “D” DPGE n. 1.205/2026, DE 31 DE AGOSTO DE 2026.
 
-Página 178
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência que lhe confere o inciso XI do artigo 16 da Lei Complementar n. 111, de 17 de outubro de 2005 c/c artigo 96, da Lei Estadual n. 3.150, de 22 de dezembro de 2005, considerando o Parecer PGE/MS/CJUR-SAD n. 022/2026, aprovado pela Decisão PGE/MS/GAB n. 173/2026, e o Parecer Técnico/Jurídico n. 2522/2026/DIRB/AGEPREV e DECISÃO/DIPRES/AGEPREV/MS N. 1863/2026, resolve:
 
-PORTARIA “D” DPGE n. 1.205/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência que lhe confere o inciso XI do artigo 16 da Lei Complementar n. 111, de 17 de outubro de 2005 c/c artigo 96, da Lei Estadual n. 3.150, de 22 de dezembro de 2005, considerando o Parecer PGE/MS/CJUR-SAD n. 022/2026, aprovado pela Decisão PGE/MS/GAB n. 173/2026, e o Parecer Técnico/Jurídico n. 2522/2026/DIRB/AGEPREV e DECISÃO/DIPRES/AGEPREV/MS N. 1863/2026, resolve: CONCEDER aposentadoria voluntária por tempo de contribuição e idade, com proventos integrais e paridade, ao Defensor Público ELIAS CESAR KESROUANI, integrante da classe de Defensor Público de Segunda Instância, símbolo DP-26, matrícula n. 4985801, lotado na 3ª Defensoria Pública Criminal de Segunda Instância, da comarca de Campo Grande/MS, do Quadro de Pessoal da Defensoria Pública do Estado de Mato Grosso do Sul, com fulcro no artigo 11 incisos I, II, III, IV, §2º, inciso I e §3º inciso I, da Lei Complementar n. 274, de 21 de maio de 2020, combinado com o artigo 20, incisos I, II, III e IV, §2º, inciso I e §3º, inciso I, da Emenda Constitucional Federal n. 103, de 12 de novembro de 2019. (Processo 33/003108/2026 e NUP 77006713/2026) Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado. PORTARIA “D” DPGE n. 1.206/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XVIII, da Lei Complementar n. 111, de 17 de outubro de 2005, resolve: DESIGNAR as Defensoras Públicas e o Defensor Público nominados neste ato, integrantes do Quadro da Defensoria Pública do Estado de Mato Grosso do Sul, para, sem prejuízo das suas funções, atuarem no Projeto Justiça em Movimento – Carreta da Justiça, conforme especificado no quadro abaixo: (Processo SEI n. 33/007139/2025 - Portaria n. 3.177, de 24/10/2025 – TJMS) MATRÍCULAS
+CONCEDER aposentadoria voluntária por tempo de contribuição e idade, com proventos integrais e paridade, ao Defensor Público ELIAS CESAR KESROUANI, integrante da classe de Defensor Público de Segunda Instância, símbolo DP-26, matrícula n. 4985801, lotado na 3ª Defensoria Pública Criminal de Segunda Instância, da comarca de Campo Grande/MS, do Quadro de Pessoal da Defensoria Pública do Estado de Mato Grosso do Sul, com fulcro no artigo 11 incisos I, II, III, IV, §2º, inciso I e §3º inciso I, da Lei Complementar n. 274, de 21 de maio de 2020, combinado com o artigo 20, incisos I, II, III e IV, §2º, inciso I e §3º, inciso I, da Emenda Constitucional Federal n. 103, de 12 de novembro de 2019. (Processo 33/003108/2026 e NUP 77006713/2026)
 
-DEFENSORES PÚBLICOS
+Campo Grande, 31 de agosto de 2026.
 
-DATAS
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado.
 
-MUNICÍPIOS
+PORTARIA “D” DPGE n. 1.206/2026, DE 31 DE AGOSTO DE 2026.
 
-55314001
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XVIII, da Lei Complementar n. 111, de 17 de outubro de 2005, resolve:
 
-BIANCA REITMANN PAGLIARINI
+DESIGNAR as Defensoras Públicas e o Defensor Público nominados neste ato, integrantes do Quadro da Defensoria Pública do Estado de Mato Grosso do Sul, para, sem prejuízo das suas funções, atuarem no Projeto Justiça em Movimento – Carreta da Justiça, conforme especificado no quadro abaixo: (Processo SEI n. 33/007139/2025 - Portaria n. 3.177, de 24/10/2025 – TJMS)
 
-15/09/2026
+| MATRÍCULAS | DEFENSORES PÚBLICOS | DATAS | MUNICÍPIOS |
+| --- | --- | --- | --- |
+| 55314001 | BIANCA REITMANN PAGLIARINI | 15/09/2026 | Paranhos/MS |
+| 55077901 | HAROLDO HERMENEGILDO RIBEIRO | 17/09/2026 | Vicentina/MS |
+| 55173961 | POLLYANA SIQUEIRA DE OLIVEIRA | 18/09/2026 |  |
 
-Paranhos/MS
+Campo Grande, 31 de agosto de 2026.
 
-55077901
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
-HAROLDO HERMENEGILDO RIBEIRO
+PORTARIA “D” DPGE n. 1.207/2026, DE 31 DE AGOSTO DE 2026.
 
-17/09/2026
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XVIII, da Lei Complementar Estadual n. 111, de 17 de outubro de 2005, resolve:
 
-55173961
+DESIGNAR o Defensor Público GUSTAVO PERES DE OLIVEIRA TERRA, matrícula n. 55077821, integrante da Classe de Defensor Público de Segunda Entrância, símbolo DP-24, titular da 2ª Defensoria Pública Cível da comarca de Paranaíba/MS, para atuar como Coordenador da 7ª Regional de Paranaíba (Paranaíba, Aparecida do Taboado e Inocência), no período de 31 de agosto a 04 de setembro de 2026, com fundamento no artigo 30, § 2º, da Resolução DPGE n. 339, de 28 de dezembro de 2023. (Processo SEI n. 33/000534/2026)
 
-POLLYANA SIQUEIRA DE OLIVEIRA
+Campo Grande, 31 de agosto de 2026.
 
-18/09/2026
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
-Vicentina/MS
+PORTARIA “D” DPGE n. 1.208/2026, DE 31 DE AGOSTO DE 2026.
 
-Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “D” DPGE n. 1.207/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XVIII, da Lei Complementar Estadual n. 111, de 17 de outubro de 2005, resolve: DESIGNAR o Defensor Público GUSTAVO PERES DE OLIVEIRA TERRA, matrícula n. 55077821, integrante da Classe de Defensor Público de Segunda Entrância, símbolo DP-24, titular da 2ª Defensoria Pública Cível da comarca de Paranaíba/MS, para atuar como Coordenador da 7ª Regional de Paranaíba (Paranaíba, Aparecida do Taboado e Inocência), no período de 31 de agosto a 04 de setembro de 2026, com fundamento no artigo 30, § 2º, da Resolução DPGE n. 339, de 28 de dezembro de 2023. (Processo SEI n. 33/000534/2026) Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “D” DPGE n. 1.208/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XVIII, da Lei Complementar n. 111, de 17 de outubro de 2005, c/c artigo 78, inciso III, alínea “a” da Resolução DPGE n. 339, de 28 de dezembro de 2023, com alterações da Resolução DPGE n. 378, de 18 de dezembro de 2025, resolve:
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XVIII, da Lei Complementar n. 111, de 17 de outubro de 2005, c/c artigo 78, inciso III, alínea “a” da Resolução DPGE n. 339, de 28 de dezembro de 2023, com alterações da Resolução DPGE n. 378, de 18 de dezembro de 2025, resolve:
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 179
 
-1 de setembro de 2026
+AUTORIZAR, para fins de regularização funcional, o registro do afastamento da comarca da defensora Pública nominada neste ato, que, sem prejuízo das funções, e a convite da Promotoria de Justiça de Nioaque, representou a Defensoria Pública do Estado de Mato Grosso do Sul no evento Campanha Agosto Lilás – Você Merece um Amor Leve, realizado no dia 18 de agosto de 2026, na comarca de Nioaque/MS, incluindo-se o tempo necessário ao deslocamento/retorno para comparecimento ao ato. (Processo SEI n. 33/004573/2026)
 
-Página 179
+| MATRÍCULA | DEFENSORA PÚBLICA |
+| --- | --- |
+| 55352521 | STEPHANY OLIVEIRA GIARDINI FONSECA Titular da 1ª Defensoria Pública Criminal da comarca de Aquidauana/MS |
 
-AUTORIZAR, para fins de regularização funcional, o registro do afastamento da comarca da defensora Pública nominada neste ato, que, sem prejuízo das funções, e a convite da Promotoria de Justiça de Nioaque, representou a Defensoria Pública do Estado de Mato Grosso do Sul no evento Campanha Agosto Lilás – Você Merece um Amor Leve, realizado no dia 18 de agosto de 2026, na comarca de Nioaque/MS, incluindo-se o tempo necessário ao deslocamento/retorno para comparecimento ao ato. (Processo SEI n. 33/004573/2026) MATRÍCULA 55352521
+Campo Grande, 31 de agosto de 2026.
 
-DEFENSORA PÚBLICA STEPHANY OLIVEIRA GIARDINI FONSECA Titular da 1ª Defensoria Pública Criminal da comarca de Aquidauana/MS
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
-Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE nº 1.072/2026, DE 31 DE AGOSTO 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência Institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve:
+PORTARIA “S” DPGE nº 1.072/2026, DE 31 DE AGOSTO 2026.
 
-Dias
-
-Prorrogações
-
-Concessões
-
-Protocolos
-
-Alinne dos Santos Lima
-
-Analista de Defensoria
-
-24/08/2026 a 30/08/2026
-
-Não
-
-Atestado
-
-Nr Requerimento: 01823/2026
-
-55252803
-
-Ayslan Costa Teixeira
-
-Assessor de DP de 1ª Instância
-
-26/08/2026 a 08/09/2026
-
-14
-
-Não
-
-Atestado
-
-Nr Requerimento: 01844/2026
-
-55126803
-
-Jessica da Silva Dias Satél
-
-Assessor de DP de 1ª Instância
-
-24/08/2026 a 28/08/2026
-
-Não
-
-Atestado
-
-Nr Requerimento: 01827/2026
-
-55126803
-
-Jessica da Silva Dias Satél
-
-Assessor de DP de 1ª Instância
-
-29/08/2026 a 04/09/2026
-
-Sim
-
-Atestado
-
-Nr Requerimento: 01863/2026
-
-55390141
-
-Leonardo Francisco Rosa Mateus
-
-Analista de Defensoria
-
-25/08/2026
-
-Não
-
-Atestado
-
-Nr Requerimento: 01841/2026
-
-55212303
-
-Natália dos Santos Pedrozo
-
-Assessor de DP de 1ª Instância
-
-24/08/2026 a 28/08/2026
-
-Não
-
-Atestado
-
-Nr Requerimento: 01847/2026
-
-Períodos
-
-Servidores
-
-55358821
-
-Cargos
-
-Matrículas
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência Institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve:
 
 AUTORIZAR, para fins de regularização funcional, o registro do afastamento para tratamento de saúde dos servidores nominados neste ato, do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, com fundamento no artigo 130, inciso I, e artigo 136, ambos da Lei nº. 1.102, de 10 de outubro de 1990, observado o que estabelece o artigo 33 da Lei nº. 5.761, de 30 de novembro de 2021, e os artigos 53, 54 e 55 da Lei nº. 3.150, de 22 de dezembro de 2005.
 
-Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
+| Matrículas | Servidores | Cargos | Períodos | Dias | Prorrogações | Concessões | Protocolos |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55358821 | Alinne dos Santos Lima | Analista de Defensoria | 24/08/2026 a 30/08/2026 | 7 | Não | Atestado | Nr Requerimento: 01823/2026 |
+| 55252803 | Ayslan Costa Teixeira | Assessor de DP de 1ª Instância | 26/08/2026 a 08/09/2026 | 14 | Não | Atestado | Nr Requerimento: 01844/2026 |
+| 55126803 | Jessica da Silva Dias Satél | Assessor de DP de 1ª Instância | 24/08/2026 a 28/08/2026 | 5 | Não | Atestado | Nr Requerimento: 01827/2026 |
+| 55126803 | Jessica da Silva Dias Satél | Assessor de DP de 1ª Instância | 29/08/2026 a 04/09/2026 | 7 | Sim | Atestado | Nr Requerimento: 01863/2026 |
+| 55390141 | Leonardo Francisco Rosa Mateus | Analista de Defensoria | 25/08/2026 | 1 | Não | Atestado | Nr Requerimento: 01841/2026 |
+| 55212303 | Natália dos Santos Pedrozo | Assessor de DP de 1ª Instância | 24/08/2026 a 28/08/2026 | 5 | Não | Atestado | Nr Requerimento: 01847/2026 |
+
+Campo Grande, 31 de agosto de 2026.
+
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 180
 
-1 de setembro de 2026
+PORTARIA “S” DPGE nº 1.073/2026, DE 31 DE AGOSTO DE 2026.
 
-Página 180
-
-PORTARIA “S” DPGE nº 1.073/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência Institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº 111, de 17 de outubro de 2005, resolve:
-
-Períodos
-
-Dias
-
-Prorrogações
-
-Concessões
-
-Protocolos
-
-55174143
-
-Flávio Braga Cânepa
-
-Assessor de DP de 1ª Instância
-
-24/08/2026
-
-Não
-
-Atestados
-
-Nr Requerimento: 01837/2026
-
-55063603
-
-Francieli Gudóski Buzzachera
-
-Assessor de DP de 1ª Instância
-
-21/08/2026
-
-Não
-
-Atestado
-
-Nr Requerimento: 01813/2026
-
-Matrículas
-
-Servidores
-
-Cargos
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência Institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº 111, de 17 de outubro de 2005, resolve:
 
 AUTORIZAR, para fins de regularização funcional, o registro do afastamento dos servidores nominados neste ato, do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, para acompanhar pessoa da família no tratamento de saúde, com fundamento no artigo 130, inciso II, e artigo 136, ambos da Lei n. 1.102, de 10 de outubro de 1990, observado o que estabelece o artigo 33 da Lei n. 5.761, de 30 de novembro de 2021, e os artigos 53, 54 e 55 da Lei n. 3.150, de 22 de dezembro de 2005.
 
-Campo Grande, 31 de agosto 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE nº. 1.074/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve: AUTORIZAR, para fins de regularização funcional, o registro de afastamento para tratamento odontológico do servidor ALTAIR DIAS SIQUEIRA, matrícula funcional nº. 55361161, ocupante do cargo efetivo de Técnico de Defensoria, símbolo TECDP, do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, de 2 (dois) dias, no período de 20/08/2026 a 21/08/2026, com fundamento no artigo 54, inciso I, do Decreto Estadual nº. 15.855, de 11 de janeiro de 2022. (Nr Requerimento: 01821/2026). Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE nº. 1.075/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve: AUTORIZAR, para fins de regularização funcional, o registro de afastamento para tratamento odontológico da servidora THAILLA SOUZA SILVA, matrícula funcional nº. 55366203, ocupante do cargo em comissão de Assessor Administrativo I, símbolo DPDA-3, do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, de 3 (três) dias, no período de 12/08/2026 a 14/08/2026, com fundamento no artigo 54, inciso I, do Decreto Estadual nº. 15.855, de 11 de janeiro de 2022. (Nr Requerimento: 01855/2026). Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
+| Matrículas | Servidores | Cargos | Períodos | Dias | Prorrogações | Concessões | Protocolos |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55174143 | Flávio Braga Cânepa | Assessor de DP de 1ª Instância | 24/08/2026 | 1 | Não | Atestados | Nr Requerimento: 01837/2026 |
+| 55063603 | Francieli Gudóski Buzzachera | Assessor de DP de 1ª Instância | 21/08/2026 | 1 | Não | Atestado | Nr Requerimento: 01813/2026 |
+
+Campo Grande, 31 de agosto 2026.
+
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
+
+PORTARIA “S” DPGE nº. 1.074/2026, DE 31 DE AGOSTO DE 2026.
+
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve:
+
+AUTORIZAR, para fins de regularização funcional, o registro de afastamento para tratamento odontológico do servidor ALTAIR DIAS SIQUEIRA, matrícula funcional nº. 55361161, ocupante do cargo efetivo de Técnico de Defensoria, símbolo TECDP, do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, de 2 (dois) dias, no período de 20/08/2026 a 21/08/2026, com fundamento no artigo 54, inciso I, do Decreto Estadual nº. 15.855, de 11 de janeiro de 2022. (Nr Requerimento: 01821/2026).
+
+Campo Grande, 31 de agosto de 2026.
+
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
+
+PORTARIA “S” DPGE nº. 1.075/2026, DE 31 DE AGOSTO DE 2026.
+
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve:
+
+AUTORIZAR, para fins de regularização funcional, o registro de afastamento para tratamento odontológico da servidora THAILLA SOUZA SILVA, matrícula funcional nº. 55366203, ocupante do cargo em comissão de Assessor Administrativo I, símbolo DPDA-3, do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, de 3 (três) dias, no período de 12/08/2026 a 14/08/2026, com fundamento no artigo 54, inciso I, do Decreto Estadual nº. 15.855, de 11 de janeiro de 2022. (Nr Requerimento: 01855/2026).
+
+Campo Grande, 31 de agosto de 2026.
+
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 181
 
-1 de setembro de 2026
+PORTARIA “S” DPGE nº 1.076/2026, DE 31 DE AGOSTO 2026.
 
-Página 181
-
-PORTARIA “S” DPGE nº 1.076/2026, DE 31 DE AGOSTO 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência Institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve:
-
-HEMOSUL/ Centro Hemat. Hemo. MSJosé Scaff
-
-2026/2027
-
-Protocolo
-
-14/08/2026
-
-P e r í o d o Aquisitivo
-
-Auxiliar de Atendimento II
-
-Ó r g ã o Coletor
-
-Leandro Roncisvalle Gonçalves
-
-Período Doação
-
-Servidor
-
-55290783
-
-Cargo
-
-Matrícula
-
-da
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência Institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve:
 
 AUTORIZAR, para fins de regularização funcional, o abono da falta e registro do acréscimo de 1 (um) dia de férias ao servidor nominado neste ato, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, por motivo da doação voluntária de sangue, com fundamento no artigo 171, inciso I, da Lei nº 1.102, de 10 de outubro de 1990, observado o que estabelece o artigo 1º, § 2º, do Decreto nº 11.591, de 23 de abril de 2004, e o artigo 33 da Lei nº 5.761, de 30 de novembro de 2021.
 
-Nr Requerimento: 001815/2026
+| Matrícula | Servidor | Cargo | Período da Doação | Ó r g ã o Coletor | P e r í o d o Aquisitivo | Protocolo |
+| --- | --- | --- | --- | --- | --- | --- |
+| 55290783 | Leandro Roncisvalle Gonçalves | Auxiliar de Atendimento II | 14/08/2026 | HEMOSUL/ Centro Hemat. Hemo. MS- José Scaff | 2026/2027 | Nr Requerimento: 001815/2026 |
 
-Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE nº. 1.077/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve: AUTORIZAR, para fins de regularização funcional, o registro de acréscimo de 1 (um) dia de férias ao servidor SÉRGIO DA ROCHA BASTOS, matrícula funcional nº 55244883, ocupante do cargo Controlador Interno, símbolo DPDA-2, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, por motivo da doação voluntária de sangue ao HEMOSUL – Centro Hemat. Hemo. MS-Jose Scaff, em 22.07.2026, referente ao período aquisitivo de 2026/2027, com fundamento no artigo 171, inciso I, da Lei nº. 1.102, de 10 de outubro de 1990, observado o que estabelecem o artigo 1º, § 2º, inciso I, do Decreto nº. 11.591, de 23 de abril de 2004, e o artigo 33 da Lei nº. 5.761, de 30 de novembro de 2021. (Nr Requerimento: 01840/2026). Campo Grande, 31 de agosto 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE n. 1.078/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XXXV, da Lei Complementar n. 111, de 17 de outubro de 2005, resolve: DESIGNAR os servidores nominados neste ato, ocupantes do cargo de Assessor de Defensor Público de Primeira Instância, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, para assessorar o Defensor Público designado para atuar no Projeto Justiça em Movimento – Carreta da Justiça, conforme especificado no quadro abaixo: (Processo SEI n. 33/007139/2025 - Portaria n. 3.177, de 24/10/2025 – TJMS) MATRÍCULAS
+Campo Grande, 31 de agosto de 2026.
 
-SERVIDORES
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
-DATAS
+PORTARIA “S” DPGE nº. 1.077/2026, DE 31 DE AGOSTO DE 2026.
 
-MUNICÍPIOS
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar Estadual nº. 111, de 17 de outubro de 2005, resolve:
 
-55318323
+AUTORIZAR, para fins de regularização funcional, o registro de acréscimo de 1 (um) dia de férias ao servidor SÉRGIO DA ROCHA BASTOS, matrícula funcional nº 55244883, ocupante do cargo Controlador Interno, símbolo DPDA-2, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, por motivo da doação voluntária de sangue ao HEMOSUL – Centro Hemat. Hemo. MS-Jose Scaff, em 22.07.2026, referente ao período aquisitivo de 2026/2027, com fundamento no artigo 171, inciso I, da Lei nº. 1.102, de 10 de outubro de 1990, observado o que estabelecem o artigo 1º, § 2º, inciso I, do Decreto nº. 11.591, de 23 de abril de 2004, e o artigo 33 da Lei nº. 5.761, de 30 de novembro de 2021. (Nr Requerimento: 01840/2026).
 
-JEANDERSON FERREIRA
+Campo Grande, 31 de agosto 2026.
 
-15/09/2026
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
-Paranhos/MS
+PORTARIA “S” DPGE n. 1.078/2026, DE 31 DE AGOSTO DE 2026.
 
-55101963
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XXXV, da Lei Complementar n. 111, de 17 de outubro de 2005, resolve:
 
-ROBSON OLIARI TOLAZZI
+DESIGNAR os servidores nominados neste ato, ocupantes do cargo de Assessor de Defensor Público de Primeira Instância, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, para assessorar o Defensor Público designado para atuar no Projeto Justiça em Movimento – Carreta da Justiça, conforme especificado no quadro abaixo: (Processo SEI n. 33/007139/2025 - Portaria n. 3.177, de 24/10/2025 – TJMS)
 
-17/09/2026
-
-55305543
-
-PEDRO ANTÔNIO SANTOS ALENCAR
-
-18/09/2026
-
-Vicentina/MS
+| MATRÍCULAS | SERVIDORES | DATAS | MUNICÍPIOS |
+| --- | --- | --- | --- |
+| 55318323 | JEANDERSON FERREIRA | 15/09/2026 | Paranhos/MS |
+| 55101963 | ROBSON OLIARI TOLAZZI | 17/09/2026 | Vicentina/MS |
+| 55305543 | PEDRO ANTÔNIO SANTOS ALENCAR | 18/09/2026 |  |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 182
 
-1 de setembro de 2026
+Campo Grande, 31 de agosto de 2026.
 
-Página 182
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
-Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE n. 1.079/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, incisos I e XXXV, da Lei Complementar n. 111, de 17 de outubro de 2005 c/c artigo 71, § 2º, da Resolução DPGE n. 339, de 28 de dezembro de 2023, alterada pela Resolução DPGE n. 378/2025, de 18 de dezembro de 2025, resolve: DESIGNAR, para fins de regularização funcional, os servidores nominados neste ato, ocupantes do cargo de Assessor de Defensor Público de Primeira Instância, integrante do Quadro de Pessoal de Apoio TécnicoAdministrativo da Defensoria Pública do Estado de Mato Grosso do Sul, que auxiliaram os Defensores Públicos plantonistas nos dias não úteis, conforme especificado no quadro abaixo: (Processo SEI n. 33/006602/2025) ASSESSORES DE DEFENSOR NAYARA DUARTE MIRANDA
+PORTARIA “S” DPGE n. 1.079/2026, DE 31 DE AGOSTO DE 2026.
 
-CLEITON DE ALMEIDA FONSECA ESTER GONDIM POLIANA FONSECA DA SILVA
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, incisos I e XXXV, da Lei Complementar n. 111, de 17 de outubro de 2005 c/c artigo 71, § 2º, da Resolução DPGE n. 339, de 28 de dezembro de 2023, alterada pela Resolução DPGE n. 378/2025, de 18 de dezembro de 2025, resolve:
 
-DATAS
+DESIGNAR, para fins de regularização funcional, os servidores nominados neste ato, ocupantes do cargo de Assessor de Defensor Público de Primeira Instância, integrante do Quadro de Pessoal de Apoio Técnico- Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, que auxiliaram os Defensores Públicos plantonistas nos dias não úteis, conforme especificado no quadro abaixo: (Processo SEI n. 33/006602/2025)
 
-DEFENSORES PLANTONISTAS
+| ASSESSORES DE DEFENSOR | DATAS | DEFENSORES PLANTONISTAS |
+| --- | --- | --- |
+| NAYARA DUARTE MIRANDA | 01 e 02/08/2026 | NILTON MARCELO DE CAMARGO |
+| CLEITON DE ALMEIDA FONSECA | 08, 09 e 10/08/2026 | CARMEN SILVIA ALMEIDA GARCIA |
+| ESTER GONDIM | 11/08/2026 | MARITZA BRANDÃO |
+| POLIANA FONSECA DA SILVA | 15 e 16/08/2026 | MARITZA BRANDÃO |
+| LETÍCIA MICAELLA DE ABREU SILVA | 22/08/2026 | MARIANE VIEIRA RIZZO |
+| JULIE HELLEN DA SILVA | 23/08/2026 | MARIANE VIEIRA RIZZO |
+| ANA KAROLINE BIELECKI SANTANA | 29 e 30/08/2026 | MARCUS VINICIUS CARROMEU DIAS |
 
-01 e 02/08/2026
+Campo Grande, 31 de agosto de 2026.
 
-NILTON MARCELO DE CAMARGO
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
-08, 09 e 10/08/2026
+PORTARIA “S” DPGE n. 1.080/2026, DE 31 DE AGOSTO DE 2026.
 
-CARMEN SILVIA ALMEIDA GARCIA
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, incisos I e XXXV, da Lei Complementar n. 111, de 17 de outubro de 2005, combinado com o artigo 78, inciso III, alínea “a” da Resolução DPGE n. 339, de 28 de dezembro de 2023, alterado pela Resolução DPGE n. 378/2025, de 18 de dezembro de 2025, resolve:
 
-11/08/2026
+DESIGNAR o servidor nominado neste ato, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, que participou do evento Campanha Agosto Lilás – Você Merece um Amor Leve, realizado no dia 18 de agosto de 2026, na comarca de Nioaque/MS, incluindo- se o tempo necessário ao deslocamento/retorno para comparecimento ao ato. (Processo SEI n. 33/004573/2026)
 
-MARITZA BRANDÃO
+| MATRÍCULA | SERVIDOR |
+| --- | --- |
+| 55357203 | WELLINGTON DE OLIVEIRA VIEIRA Assessoramento/Defensoria Pública de Nioaque |
 
-15 e 16/08/2026
+Campo Grande, 31 de agosto de 2026.
 
-MARITZA BRANDÃO
-
-LETÍCIA MICAELLA DE ABREU SILVA
-
-22/08/2026
-
-MARIANE VIEIRA RIZZO
-
-JULIE HELLEN DA SILVA
-
-23/08/2026
-
-MARIANE VIEIRA RIZZO
-
-ANA KAROLINE BIELECKI SANTANA
-
-29 e 30/08/2026
-
-MARCUS VINICIUS CARROMEU DIAS
-
-Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE n. 1.080/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, incisos I e XXXV, da Lei Complementar n. 111, de 17 de outubro de 2005, combinado com o artigo 78, inciso III, alínea “a” da Resolução DPGE n. 339, de 28 de dezembro de 2023, alterado pela Resolução DPGE n. 378/2025, de 18 de dezembro de 2025, resolve: DESIGNAR o servidor nominado neste ato, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, que participou do evento Campanha Agosto Lilás – Você Merece um Amor Leve, realizado no dia 18 de agosto de 2026, na comarca de Nioaque/MS, incluindose o tempo necessário ao deslocamento/retorno para comparecimento ao ato. (Processo SEI n. 33/004573/2026) MATRÍCULA 55357203
-
-SERVIDOR WELLINGTON DE OLIVEIRA VIEIRA Assessoramento/Defensoria Pública de Nioaque
-
-Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 183
 
-1 de setembro de 2026
+PORTARIA “S” DPGE n. 1.081/2026, DE 31 DE AGOSTO DE 2026.
 
-Página 183
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XXXV, da Lei Complementar n. 111, de 17 de outubro de 2005, resolve:
 
-PORTARIA “S” DPGE n. 1.081/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XXXV, da Lei Complementar n. 111, de 17 de outubro de 2005, resolve: AUTORIZAR, para fins de regularização funcional, o registro de frequência nos assentamentos funcionais do servidor nominado neste ato, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, com lotação na Secretaria de Finanças - SF, conforme especificado no quadro: (Processo SEI n. 33/004329/2026) MATRÍCULA
+AUTORIZAR, para fins de regularização funcional, o registro de frequência nos assentamentos funcionais do servidor nominado neste ato, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, com lotação na Secretaria de Finanças - SF, conforme especificado no quadro: (Processo SEI n. 33/004329/2026)
 
-SERVIDOR
+| MATRÍCULA | SERVIDOR | DATA |
+| --- | --- | --- |
+| 55280523 | WASHINGTON CARNEIRO DE CARVALHO NETO | 10/08/2026 |
 
-DATA
+Campo Grande, 31 de agosto de 2026.
 
-55280523
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
-WASHINGTON CARNEIRO DE CARVALHO NETO
+PORTARIA “S” DPGE n. 1.082/2026, DE 31 DE AGOSTO DE 2026.
 
-10/08/2026
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar n. 111, de 17 de outubro de 2005 combinado com os artigos 84 e 85 da Resolução DPGE n. 286, de 14 de setembro de 2022, resolve:
 
-Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE n. 1.082/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XI, da Lei Complementar n. 111, de 17 de outubro de 2005 combinado com os artigos 84 e 85 da Resolução DPGE n. 286, de 14 de setembro de 2022, resolve: DESIGNAR o servidor GUILHERME HENRIQUE DA SILVA, matrícula nº 5517288-3, ocupante do cargo em comissão de Assessor Administrativo II, símbolo DPDA-4, integrante do Quadro de Pessoal de Apoio TécnicoAdministrativo da Defensoria Pública de Mato Grosso do Sul, para, sem prejuízo das suas funções, responder pelo expediente da Divisão de Comunicação e Imprensa, no período de 8 a 22 de setembro de 2026, em virtude de férias da titular. (Processo SEI n. 33/000798/2026) Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE n. 1.083/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso X, da Lei Complementar n. 111, de 17 de outubro de 2005, e o artigo 4º, § 9º, da Lei n. 5.761, de 30 de novembro de 2021, resolve: NOMEAR HALANA THAIS NUNES MARTINS, para exercer o cargo em comissão de Assessor de Defensor Público de Primeira Instância, símbolo DPDA-3, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, previsto no Anexo III da Lei n. 5.761, de 30 de novembro de 2021, a partir de 1º de setembro de 2026. (Processo SEI n. 33/004839/2026). Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado PORTARIA “S” DPGE n. 1.084/2026, DE 31 DE AGOSTO DE 2026. O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XII, da Lei Complementar n. 111, de 17 de outubro de 2005, c/c o artigo 4º, § 9º da Lei n. 5.761, de 30 de novembro de 2021, resolve: EXONERAR, a pedido, ESTER GONDIM, matrícula nº 55380423, do cargo em comissão de Assessor de Defensor Público de Primeira Instância, símbolo DPDA-3, integrante do Quadro de Pessoal de Apoio TécnicoAdministrativo da Defensoria Pública do Estado de Mato Grosso do Sul, a partir de 1º de setembro de 2026. (33/004931/2026) Campo Grande, 31 de agosto de 2026. PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
+DESIGNAR o servidor GUILHERME HENRIQUE DA SILVA, matrícula nº 5517288-3, ocupante do cargo em comissão de Assessor Administrativo II, símbolo DPDA-4, integrante do Quadro de Pessoal de Apoio Técnico- Administrativo da Defensoria Pública de Mato Grosso do Sul, para, sem prejuízo das suas funções, responder pelo expediente da Divisão de Comunicação e Imprensa, no período de 8 a 22 de setembro de 2026, em virtude de férias da titular. (Processo SEI n. 33/000798/2026)
+
+Campo Grande, 31 de agosto de 2026.
+
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
+
+PORTARIA “S” DPGE n. 1.083/2026, DE 31 DE AGOSTO DE 2026.
+
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso X, da Lei Complementar n. 111, de 17 de outubro de 2005, e o artigo 4º, § 9º, da Lei n. 5.761, de 30 de novembro de 2021, resolve:
+
+NOMEAR HALANA THAIS NUNES MARTINS, para exercer o cargo em comissão de Assessor de Defensor Público de Primeira Instância, símbolo DPDA-3, integrante do Quadro de Pessoal de Apoio Técnico-Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, previsto no Anexo III da Lei n. 5.761, de 30 de novembro de 2021, a partir de 1º de setembro de 2026. (Processo SEI n. 33/004839/2026).
+
+Campo Grande, 31 de agosto de 2026.
+
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
+
+PORTARIA “S” DPGE n. 1.084/2026, DE 31 DE AGOSTO DE 2026.
+
+O DEFENSOR PÚBLICO-GERAL DO ESTADO DE MATO GROSSO DO SUL, no exercício da competência institucional que lhe confere o artigo 16, inciso XII, da Lei Complementar n. 111, de 17 de outubro de 2005, c/c o artigo 4º, § 9º da Lei n. 5.761, de 30 de novembro de 2021, resolve:
+
+EXONERAR, a pedido, ESTER GONDIM, matrícula nº 55380423, do cargo em comissão de Assessor de Defensor Público de Primeira Instância, símbolo DPDA-3, integrante do Quadro de Pessoal de Apoio Técnico- Administrativo da Defensoria Pública do Estado de Mato Grosso do Sul, a partir de 1º de setembro de 2026. (33/004931/2026)
+
+Campo Grande, 31 de agosto de 2026.
+
+PEDRO PAULO GASPARINI Defensor Público-Geral do Estado
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
@@ -8702,6 +6017,16 @@ Página 185
 Prefeitura Municipal de Camapuã EDITAL DE PEDIDO DE REGISTRO DE LOTEAMENTO
 
 (Art. 19 da Lei n. 6.766/1979) O Oficial do Registro de Imóveis da Comarca de Camapuã, Estado de Mato Grosso do Sul, VALDEVIR ROBERTO ZANARDI, faz saber, para conhecimento dos interessados, que o MUNICÍPIO DE CAMAPUÃ/MS, inscrito no CNPJ sob o n. 03.501.517/0001-52, com sede na Rua Bonfim, n. 441, Centro, em Camapuã/MS, requereu o registro do loteamento denominado LOTEAMENTO VALE DAS MONÇÕES I, com as seguintes características: 1. Imóvel: A área objeto do loteamento possui superfície de 36.646,668 m², inserida em uma área maior de 75.000,000 m², localizada na área urbana desta cidade, à margem direita do Córrego Garimpinho e na face da Rua Jerônimo Alves Ferreira, havida conforme o R.04 da Matrícula n. 22.539 deste Serviço Registral. 2. Aprovação: O projeto de loteamento foi devidamente aprovado pela Prefeitura Municipal de Camapuã/MS, por meio do Processo n. 02.119/2026, em 19 de maio de 2026. 3. Memorial Descritivo e Planta: O memorial descritivo, o cronograma e os projetos aprovados encontram-se depositados neste Cartório de Registro de Imóveis, à disposição dos interessados para exame. 4. Desenho de localização:
+
+<!-- figura 8468f7baf7c3 -->
+
+> **[Figura, página 185, descrita em texto a partir da imagem]**
+>
+> Gráfico: planta de situação (loteamentos e quadras)
+>
+> "PLANTA DE SITUAÇÃO - ESC. 1:10.000", com norte/sul. Mapa de quadras (Q-1, Q-2...) e ruas; a área hachurada marcada "LOCAL" indica o imóvel, ao lado da Rua Jerônimo Alves Ferreira.
+> Bairros e loteamentos: Bento (cortado), Loteamento Vale do Sol, Jardim dos Palmares, Vila Diamantina, Residencial Dona Eunice, Jardim do Édem, Vila Francisco Faustino, Vila Nova, Assentamento Pedro Luiz Amorim, Loteamento Bartira, Bairro São Francisco.
+> Ruas legíveis (entre outras): Campo Grande, Cuiabá, Marechal Rondon, Brasil, Jerônimo Alves Ferreira, Nestor Basílio de Paula, João da Mota, Ferreira da Cunha, Antônio Inácio Barbosa. Áreas "A", "B", "C" e "Área Reservada".
 
 Prazo de Impugnação: Nos termos do parágrafo único do art. 19 da Lei n. 6.766/1979, a publicação deste edital abre o prazo de 15 (quinze) dias para que os interessados apresentem impugnação fundamentada contra o registro do loteamento, contados da data da última publicação. Camapuã - MS, 20 de agosto de 2026.
 
@@ -8865,877 +6190,147 @@ PUBLICAÇÕES A PEDIDO EDITAL SACRAMENTO AGROPASTORIAL LTDA torna público que s
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-Página 196
-
-AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO – PREGÃO ELETRÔNICO Nº 23/2026 – COMPRASGOV N° 29/2026 A Fundação de Apoio à Pesquisa, ao Ensino e à Cultura – FAPEC, por intermédio da Comissão de Licitações, torna público que, conforme Processo Administrativo nº 000.349/2026, referente ao PREGÃO ELETRÔNICO Nº 23/2026, COMPRASGOV Nº 29/2026, e nos termos da legislação vigente, foi adjudicado e homologado o seu resultado no dia 25/08/2026, pela Autoridade Competente, cujo objeto é a aquisição de material de consumo, especificamente materiais de informática, para atender às demandas do Projeto 409-UFMS – Contrato nº 138/2023 – Formação de Profissionais da Educação Infantil no âmbito do Compromisso Nacional Criança Alfabetizada com foco na oralidade, leitura e escrita, sob a Coordenação da Prof.ª Larissa da Silva Barcelos, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos, sendo as seguintes empresas vencedoras dos itens da licitação epigrafada: 34.528.599 RAFAEL DE SOUZA ROCHA, CNPJ 34.528.599/0001-52, arrematante do item 1, pelo valor total de R$ 1.072,00; ELETROQUIP COMÉRCIO E LICITAÇÕES LTDA, CNPJ 05.854.663/0001-97, arrematante do item 2, pelo valor total de R$ 1.159,96; MAX QUALITY COMÉRCIO LTDA, CNPJ 42.810.782/0001-74, arrematante dos itens 3, 4 e 17, pelo valor total de R$ 1.616,41; LUMOS CONSULTORIA EM TECNOLOGIA, CNPJ 51.382.835/0001-94, arrematante do item 5, pelo valor total de R$ 2.112,00; FULL TIME EMPREENDIMENTOS LTDA, CNPJ 17.991.542/0001-76, arrematante do item 6, pelo valor total de R$ 989,90; VS LICITANTES LTDA, CNPJ 63.620.292/0001-85, arrematante do item 7, pelo valor total de R$ 1.451,52; DARLU INDÚSTRIA TÊXTIL LTDA, CNPJ 40.223.106/0001-79, arrematante do item 8, pelo valor total de R$ 3.107,00; e CAIAN LTDA, CNPJ 53.211.921/0001-60, arrematante do item 12, pelo valor total de R$ 4.375,80. O valor global da aquisição é de R$ 15.884,59 (Quinze mil, oitocentos e oitenta e quatro reais e cinquenta e nove centavos). Outras informações, a partir dos dados gerais desse pregão, nos portais www.gov.br/compras/pt-br/ e fundacaofapec.org.br/licitacao.Campo Grande/MS, 31 de agosto de 2026. Jeanete VegaPregoeira EDITAL N. 002/2026 – TESOURARIA (Edital de Notificação) O Conselho Regional de Psicologia 14ª Região MS (CRP14/MS), no uso de suas atribuições legais e regimentais, que lhe são conferidas pela Lei n. 5.766, de 20 de dezembro de 1971 e pela Resolução CFP n. 29/2001 de 01 de dezembro de 2001, NOTIFICA pelo presente as/os Psicólogas/os, bem como as/os responsáveis técnicos(as) das pessoas jurídicas abaixo relacionadas, para que compareçam no prazo de 30 (trinta) dias a contar da presente, na sede deste Conselho, sito á Av. Fernando Corrêa da Costa, 2044, Bairro Joselito, em Campo Grande/MS, no horário das 08:00 às 17:00hrs, de segunda à sexta-feira, ou que nos contate através do endereço eletrônico secretaria@crpms.org.br, para tratar de assunto relevante e de seu interesse, uma vez que se encontra em lugar incerto e não sabido:
-
-ANDRESSA PASQUALI DELAZZARI
-
-09001-8
-
-RAFAELA DE OLIVEIRA DA SILVA
-
-N. Registro 07855-4
-
-ANDRIÉLY PRISCILA CARDOSO
-
-07069-0
-
-RAFAELA LAZARINI
-
-05533-7
-
-DEIZE ROSSATT DOMINGUES
-
-01275-1
-
-RAFAELA TEIXEIRA COSTA
-
-08198-1
-
-FABIANA MARIA DA SILVA
-
-05391-9
-
-RAISSA NARA VANZATO CHAMA DE FREITAS
-
-06557-2
-
-FÁBIO AUGUSTO ZEFERINO RAMIRO
-
-08650-9
-
-RANNY SILVA DOS SANTOS
-
-10832
-
-9463
-
-RAQUEL CASTILHO BRUM
-
-03232-2
-
-Nome
-
-N. Registro
-
-FABRICIO ALVES ESPINDOLA
-
-Nome
-
-GABRIELA NARA NICOLATTI
-
-05482-8
-
-RAQUEL DE JESUS QUEIROZ MEIRELES
-
-HAROLDO DE BARROS LOPES
-
-06078-1
-
-RAQUEL RECH
-
-04843-5
-
-HEBLISA PINHEIRO DE MELLO
-
-08807-2
-
-RAQUEL SANDRA DE SANTANA MAIA
-
-02332-4
-
-HEMILY CAROLINE DANIEL OSELAME
-
-11171
-
-RAYANNA OLIVEIRA MOTTA
-
-08344-5
-
-ÍCARO DE ALMEIDA VIEIRA
-
-08324-5
-
-REBECA DAPHINI MENDONÇA NARCIZO
-
-06093-6
-
-REGINA CELIA DE SOUZA DIAS
-
-07218-1
-
-INGRID FERNANDA PANÁ BARBOSA
-
-9598
-
-9704
-
-JANAINA LOBO DIAS NERES DE LIMA JAQUELINE VIANNA BENTTENMÜLLER BRITTO JOÃO PAULO COELHO DE MORAES NETO
-
-05109-0
-
-RENATA DE OLIVEIRA BAIS DE PAULA
-
-10014
-
-05673-6
-
-RENATA DE OLIVEIRA VIEGAS
-
-07903-6
-
-05768-0
-
-RENATA PEREIRA FURTADO
-
-08756-3
-
-KELLEN GIULIANA RIBEIRO LEPRI
-
-03160-0
-
-RENATO ALVES ORRICO
-
-08823-6
-
-KELLY TALHARI DOS SANTOS
-
-03221-6
-
-RHEID NIZ LAGUILHON NOSELLA
-
-05641-8
-
-KENZO CORREA MOCHIZUKE LARISSA TEIXEIRA GUIMARÃES STIVANELLI MAIARA FLORES FELIX DA SILVA
-
-06111-8
-
-RICARDO SANTOS DE OLIVEIRA
-
-07363-6
-
-04303-9
-
-RICARDO TIOSSO PANASSIOL
-
-07139-0
-
-07188-1
-
-RITA HILDEBRAND ALMEIDA
-
-06338-1
-
-MAISA SUEVELYN FREITAS FOGACA
-
-06685-4
-
-RITA LUCIANA DOMINGUES
-
-02089-8
-
-MANUELLA VIEIRA FERREIRA
-
-06208-1
-
-ROBERSON SOUZA DAS NEVES SANTOS
-
-02852-6
-
-MARAIZA FAUSTINO MENDES
-
-03640-3
-
-ROBERTA BRAGA GAVILÓN
-
-MARBELIS YULIMAR MONROY RIVAS
-
-09228-1
-
-ROBERTO FRANCISCO DOS SANTOS
-
-9473 06179-0
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 196
+
+AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO – PREGÃO ELETRÔNICO Nº 23/2026 – COMPRASGOV N° 29/2026 A Fundação de Apoio à Pesquisa, ao Ensino e à Cultura – FAPEC, por intermédio da Comissão de Licitações, torna público que, conforme Processo Administrativo nº 000.349/2026, referente ao PREGÃO ELETRÔNICO Nº 23/2026, COMPRASGOV Nº 29/2026, e nos termos da legislação vigente, foi adjudicado e homologado o seu resultado no dia 25/08/2026, pela Autoridade Competente, cujo objeto é a aquisição de material de consumo, especificamente materiais de informática, para atender às demandas do Projeto 409-UFMS – Contrato nº 138/2023 – Formação de Profissionais da Educação Infantil no âmbito do Compromisso Nacional Criança Alfabetizada com foco na oralidade, leitura e escrita, sob a Coordenação da Prof.ª Larissa da Silva Barcelos, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos, sendo as seguintes empresas vencedoras dos itens da licitação epigrafada: 34.528.599 RAFAEL DE SOUZA ROCHA, CNPJ 34.528.599/0001-52, arrematante do item 1, pelo valor total de R$ 1.072,00; ELETROQUIP COMÉRCIO E LICITAÇÕES LTDA, CNPJ 05.854.663/0001-97, arrematante do item 2, pelo valor total de R$ 1.159,96; MAX QUALITY COMÉRCIO LTDA, CNPJ 42.810.782/0001-74, arrematante dos itens 3, 4 e 17, pelo valor total de R$ 1.616,41; LUMOS CONSULTORIA EM TECNOLOGIA, CNPJ 51.382.835/0001-94, arrematante do item 5, pelo valor total de R$ 2.112,00; FULL TIME EMPREENDIMENTOS LTDA, CNPJ 17.991.542/0001-76, arrematante do item 6, pelo valor total de R$ 989,90; VS LICITANTES LTDA, CNPJ 63.620.292/0001-85, arrematante do item 7, pelo valor total de R$ 1.451,52; DARLU INDÚSTRIA TÊXTIL LTDA, CNPJ 40.223.106/0001-79, arrematante do item 8, pelo valor total de R$ 3.107,00; e CAIAN LTDA, CNPJ 53.211.921/0001-60, arrematante do item 12, pelo valor total de R$ 4.375,80. O valor global da aquisição é de R$ 15.884,59 (Quinze mil, oitocentos e oitenta e quatro reais e cinquenta e nove centavos). Outras informações, a partir dos dados gerais desse pregão, nos portais www.gov.br/compras/pt-br/ e fundacaofapec.org.br/licitacao.Campo Grande/MS, 31 de agosto de 2026. Jeanete Vega- Pregoeira
+
+EDITAL N. 002/2026 – TESOURARIA (Edital de Notificação) O Conselho Regional de Psicologia 14ª Região MS (CRP14/MS), no uso de suas atribuições legais e regimentais, que lhe são conferidas pela Lei n. 5.766, de 20 de dezembro de 1971 e pela Resolução CFP n. 29/2001 de 01 de dezembro de 2001, NOTIFICA pelo presente as/os Psicólogas/os, bem como as/os responsáveis técnicos(as) das pessoas jurídicas abaixo relacionadas, para que compareçam no prazo de 30 (trinta) dias a contar da presente, na sede deste Conselho, sito á Av. Fernando Corrêa da Costa, 2044, Bairro Joselito, em Campo Grande/MS, no horário das 08:00 às 17:00hrs, de segunda à sexta-feira, ou que nos contate através do endereço eletrônico secretaria@crpms.org.br, para tratar de assunto relevante e de seu interesse, uma vez que se encontra em lugar incerto e não sabido:
+
+| Nome | N. Registro | Nome | N. Registro |
+| --- | --- | --- | --- |
+| ANDRESSA PASQUALI DELAZZARI | 09001-8 | RAFAELA DE OLIVEIRA DA SILVA | 07855-4 |
+| ANDRIÉLY PRISCILA CARDOSO | 07069-0 | RAFAELA LAZARINI | 05533-7 |
+| DEIZE ROSSATT DOMINGUES | 01275-1 | RAFAELA TEIXEIRA COSTA | 08198-1 |
+| FABIANA MARIA DA SILVA | 05391-9 | RAISSA NARA VANZATO CHAMA DE FREITAS | 06557-2 |
+| FÁBIO AUGUSTO ZEFERINO RAMIRO | 08650-9 | RANNY SILVA DOS SANTOS | 10832 |
+| FABRICIO ALVES ESPINDOLA | 9463 | RAQUEL CASTILHO BRUM | 03232-2 |
+| GABRIELA NARA NICOLATTI | 05482-8 | RAQUEL DE JESUS QUEIROZ MEIRELES | 9704 |
+| HAROLDO DE BARROS LOPES | 06078-1 | RAQUEL RECH | 04843-5 |
+| HEBLISA PINHEIRO DE MELLO | 08807-2 | RAQUEL SANDRA DE SANTANA MAIA | 02332-4 |
+| HEMILY CAROLINE DANIEL OSELAME | 11171 | RAYANNA OLIVEIRA MOTTA | 08344-5 |
+| ÍCARO DE ALMEIDA VIEIRA | 08324-5 | REBECA DAPHINI MENDONÇA NARCIZO | 06093-6 |
+| INGRID FERNANDA PANÁ BARBOSA | 9598 | REGINA CELIA DE SOUZA DIAS | 07218-1 |
+| JANAINA LOBO DIAS NERES DE LIMA | 05109-0 | RENATA DE OLIVEIRA BAIS DE PAULA | 10014 |
+| JAQUELINE VIANNA BENTTENMÜLLER BRITTO | 05673-6 | RENATA DE OLIVEIRA VIEGAS | 07903-6 |
+| JOÃO PAULO COELHO DE MORAES NETO | 05768-0 | RENATA PEREIRA FURTADO | 08756-3 |
+| KELLEN GIULIANA RIBEIRO LEPRI | 03160-0 | RENATO ALVES ORRICO | 08823-6 |
+| KELLY TALHARI DOS SANTOS | 03221-6 | RHEID NIZ LAGUILHON NOSELLA | 05641-8 |
+| KENZO CORREA MOCHIZUKE | 06111-8 | RICARDO SANTOS DE OLIVEIRA | 07363-6 |
+| LARISSA TEIXEIRA GUIMARÃES STIVANELLI | 04303-9 | RICARDO TIOSSO PANASSIOL | 07139-0 |
+| MAIARA FLORES FELIX DA SILVA | 07188-1 | RITA HILDEBRAND ALMEIDA | 06338-1 |
+| MAISA SUEVELYN FREITAS FOGACA | 06685-4 | RITA LUCIANA DOMINGUES | 02089-8 |
+| MANUELLA VIEIRA FERREIRA | 06208-1 | ROBERSON SOUZA DAS NEVES SANTOS | 02852-6 |
+| MARAIZA FAUSTINO MENDES | 03640-3 | ROBERTA BRAGA GAVILÓN | 9473 |
+| MARBELIS YULIMAR MONROY RIVAS | 09228-1 | ROBERTO FRANCISCO DOS SANTOS | 06179-0 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267 MARCELA SANTANDER BRANDÃO DE ANDRADE MARCELLA MENEZES CORREA
-
-1 de setembro de 2026
-
-Página 197
-
-05249-1
-
-RODRIGO PROENÇA RICARDO
-
-04316-3
-
-06394-5
-
-RONALD FERREIRA DE OLIVEIRA
-
-06604-5
-
-MARCELLA PAPA NOGUEIRA MARTINS
-
-07392-7
-
-RONALDO COSTA DA CONCEIÇÃO
-
-04982-0
-
-MARCIA AUGUSTA TEODOROWIC REIS MARCIA HELENA DOURADO FERREIRA DE MORAES MARCOS ANTONIO DE ALMEIDA CAMPOS MARCOS COSTA MARTINELLE MARCOS EDUARDO MOREIRA NISHIYAMA MARCOS VINICIUS BERNARDO DO AMARAL MARGARETH ARAUJO E SILVA COSTA
-
-01353-4
-
-RONALDO MENDES
-
-04578-6
-
-00400-2
-
-ROSA ELENA DE S. OLIVEIRA DE REZENDE
-
-02998-5
-
-08103-6
-
-ROSANA GOMES DA SILVA PAES DA COSTA
-
-05892-6
-
-08530-9
-
-ROSANGELA DA COSTA CORDEIRO
-
-05514-6
-
-10356
-
-ROSANI HACKBARTH TOMASONI
-
-02629-7
-
-07439-0
-
-ROSELEILA MARTINS CORRÊA
-
-08286-3
-
-03737-5
-
-ROSEMEIRE DE SOUZA RIBEIRO
-
-08202-7
-
-MARGARETH RODRIGUES DA CRUZ
-
-00963-0
-
-ROSILENE FERREIRA SILVA GISOATO
-
-00977-4
-
-MARIA APARECIDA ALMEIDA ROCHA
-
-00530-0
-
-ROSIMARA BALDUINO DE OLIVEIRA
-
-02182-0
-
-MARIA CECÍLIA CARDOSO FREITAS
-
-10800
-
-ROSSANA DA SILVA SANTOS FLORENTINO
-
-06853-6
-
-MARIA EDUARDA OLIVEIRA DE ARAUJO
-
-08674-5
-
-ROZELI DOS SANTOS LISBOA FERREIRA
-
-07857-2
-
-MARIA EDUARDA OLIVEIRA DE SOUZA MARIA EMILIA BENEVOLO FERNANDES BARBOSA MARIA FRANCISCA TEIXEIRA BOGAMIL
-
-10153
-
-ROZIANE FARIAS CUEVAS
-
-05848-0
-
-06379-0
-
-ROZINEI DA SILVA BARBOSA ABREU
-
-03656-5
-
-00583-3
-
-RUANA BROWN CARDOZO
-
-08477-2
-
-MARIA HELENA DE OLIVEIRA
-
-09069-0
-
-RUBENS NUNES DA MOTA
-
-06770-9
-
-MARIA LUIZA BAIRROS SANTOS
-
-06937-2
-
-RUTE DA SILVA FERRAZ ESTIGARRIVIO
-
-9617
-
-MARIA NOEMIA ARAUJO RODRIGUES
-
-01781-0
-
-RUTHIELY THAIANE CAMBIAGHI DA SILVA
-
-10955
-
-MARIA R. APARECIDA DE LIMA
-
-10807
-
-SABRINA DOS SANTOS DA SILVA
-
-05901-7
-
-MARIA RAQUEL CARDOSO PIMENTEL MARIALVA PEREIRA DOMINGUES GONCALVES MARIANA ALMEIDA SANTOS DE FREITAS DUTRA MARIANA BOMILCAR DE FARIA
-
-07137-2
-
-SAMARA KEISY SILVA DE CAMPOS
-
-08288-1
-
-00756-8
-
-SÂMARA MOREIRA GOMES
-
-05830-8
-
-08970-9
-
-SANDRA MARA OLIVEIRA CAIMAR
-
-04911-0
-
-01340-0
-
-SANDRA REGINA ROCHA DE LIMA
-
-08494-5
-
-MARIANA BORGES MARTINS CORREA
-
-06378-1
-
-SARA EMILY OLIVEIRA NARCISO
-
-07004-5
-
-MARIANA BRAGA BEZERRA
-
-07868-1
-
-SARA FRANQUEIRO DE C. SILVA AMORIM
-
-MARIZA MARTINS BARROS
-
-06992-7
-
-SARA LOPES VIEIRA ROJA
-
-07480-9
-
-9940
-
-MAXCIENE SOARES DA SILVA
-
-10133
-
-SARAH CRISTINA DE MACEDO MARTINS
-
-09077-2
-
-MAYARA ARRUDA REZENDE
-
-09149-0
-
-SARHA FILGUEIRA RONCAGLIO FERNANDES
-
-11281
-
-MAYARA CHRISTINE DUARTE
-
-06501-8
-
-SERGINALDO JOSE DOS SANTOS
-
-05211-8
-
-MAYARA CRISTINA RIBEIRO ANDRADE
-
-06651-8
-
-SÉRGIO FELIPE BARBÃO BRAGA
-
-10013
-
-MAYARA D’AGOSTINI
-
-04416-9
-
-SHAMYA AHMAD HAMDALLA
-
-03498-1
-
-MAYARA FERNANDA GOMES PAIVA
-
-05405-5
-
-SILVANA SIQUEIRA PIUNA DE SOUZA
-
-02130-5
-
-MAYARA GABRIELLI DE SOUZA
-
-09021-8
-
-01455-8
-
-MAYARA GAZOLA RAMOS
-
-09265-4
-
-MAYARA PEREIRA FELIZARDO
-
-06383-6
-
-SILVIA GUIMARÃES DIAS SILVIA HELENA TORRES DA ROCHA POZZOBOM SIMONE DE MOURA GRISOLIA
-
-MELANIA ARAUJO
-
-05543-7
-
-SIMONE DO NASCIMENTO
-
-08290-9
-
-MEURY LOPES DIAS
-
-06895-4
-
-SIMONE LEONARDO CARDOSO
-
-02686-3
-
-MICHELA SAYURI WAGATUMA
-
-09068-1
-
-SIRLEIDE DE OLIVEIRA BARBOZA
-
-08010-9
-
-MICHELE MARIKO SHIRAISHI
-
-05729-9
-
-SIRLEY DOS SANTOS GUEIROS BERNARDO
-
-06502-7
-
-MICHELE SCARPIN RAMOS
-
-04717-4
-
-SOFIA FERREIRA CAMACHO
-
-10063
-
-MICHELLE ALENCAR ANTUNES
-
-02936-3
-
-STEPHANY NOGUEIRA DE OLIVEIRA
-
-10106
-
-MICHELY DA SILVA CAMARGO
-
-05076-3
-
-SUELEN FERREIRA TAQUES
-
-05562-8
-
-MIREILLE D’ARC DE SOUZA VICENTE MIRELA AZEVEDO NOGUEIRA CAVALCANTI MIRIÃ CASTILHO VIEIRA
-
-01726-1
-
-SUELEN SILVA ARGUELO
-
-05784-4
-
-03228-0
-
-SUELI CEZARIO DA FONSECA
-
-01532-1
-
-9511
-
-TALYSSA GONÇALVES ROCHA
-
-06095-4
-
-02714-0 01926-2
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 197
+
+| MARCELA SANTANDER BRANDÃO DE ANDRADE | 05249-1 | RODRIGO PROENÇA RICARDO | 04316-3 |
+| --- | --- | --- | --- |
+| MARCELLA MENEZES CORREA | 06394-5 | RONALD FERREIRA DE OLIVEIRA | 06604-5 |
+| MARCELLA PAPA NOGUEIRA MARTINS | 07392-7 | RONALDO COSTA DA CONCEIÇÃO | 04982-0 |
+| MARCIA AUGUSTA TEODOROWIC REIS | 01353-4 | RONALDO MENDES | 04578-6 |
+| MARCIA HELENA DOURADO FERREIRA DE MORAES | 00400-2 | ROSA ELENA DE S. OLIVEIRA DE REZENDE | 02998-5 |
+| MARCOS ANTONIO DE ALMEIDA CAMPOS | 08103-6 | ROSANA GOMES DA SILVA PAES DA COSTA | 05892-6 |
+| MARCOS COSTA MARTINELLE | 08530-9 | ROSANGELA DA COSTA CORDEIRO | 05514-6 |
+| MARCOS EDUARDO MOREIRA NISHIYAMA | 10356 | ROSANI HACKBARTH TOMASONI | 02629-7 |
+| MARCOS VINICIUS BERNARDO DO AMARAL | 07439-0 | ROSELEILA MARTINS CORRÊA | 08286-3 |
+| MARGARETH ARAUJO E SILVA COSTA | 03737-5 | ROSEMEIRE DE SOUZA RIBEIRO | 08202-7 |
+| MARGARETH RODRIGUES DA CRUZ | 00963-0 | ROSILENE FERREIRA SILVA GISOATO | 00977-4 |
+| MARIA APARECIDA ALMEIDA ROCHA | 00530-0 | ROSIMARA BALDUINO DE OLIVEIRA | 02182-0 |
+| MARIA CECÍLIA CARDOSO FREITAS | 10800 | ROSSANA DA SILVA SANTOS FLORENTINO | 06853-6 |
+| MARIA EDUARDA OLIVEIRA DE ARAUJO | 08674-5 | ROZELI DOS SANTOS LISBOA FERREIRA | 07857-2 |
+| MARIA EDUARDA OLIVEIRA DE SOUZA | 10153 | ROZIANE FARIAS CUEVAS | 05848-0 |
+| MARIA EMILIA BENEVOLO FERNANDES BARBOSA | 06379-0 | ROZINEI DA SILVA BARBOSA ABREU | 03656-5 |
+| MARIA FRANCISCA TEIXEIRA BOGAMIL | 00583-3 | RUANA BROWN CARDOZO | 08477-2 |
+| MARIA HELENA DE OLIVEIRA | 09069-0 | RUBENS NUNES DA MOTA | 06770-9 |
+| MARIA LUIZA BAIRROS SANTOS | 06937-2 | RUTE DA SILVA FERRAZ ESTIGARRIVIO | 9617 |
+| MARIA NOEMIA ARAUJO RODRIGUES | 01781-0 | RUTHIELY THAIANE CAMBIAGHI DA SILVA | 10955 |
+| MARIA R. APARECIDA DE LIMA | 10807 | SABRINA DOS SANTOS DA SILVA | 05901-7 |
+| MARIA RAQUEL CARDOSO PIMENTEL | 07137-2 | SAMARA KEISY SILVA DE CAMPOS | 08288-1 |
+| MARIALVA PEREIRA DOMINGUES GONCALVES | 00756-8 | SÂMARA MOREIRA GOMES | 05830-8 |
+| MARIANA ALMEIDA SANTOS DE FREITAS DUTRA | 08970-9 | SANDRA MARA OLIVEIRA CAIMAR | 04911-0 |
+| MARIANA BOMILCAR DE FARIA | 01340-0 | SANDRA REGINA ROCHA DE LIMA | 08494-5 |
+| MARIANA BORGES MARTINS CORREA | 06378-1 | SARA EMILY OLIVEIRA NARCISO | 07004-5 |
+| MARIANA BRAGA BEZERRA | 07868-1 | SARA FRANQUEIRO DE C. SILVA AMORIM | 9940 |
+| MARIZA MARTINS BARROS | 06992-7 | SARA LOPES VIEIRA ROJA | 07480-9 |
+| MAXCIENE SOARES DA SILVA | 10133 | SARAH CRISTINA DE MACEDO MARTINS | 09077-2 |
+| MAYARA ARRUDA REZENDE | 09149-0 | SARHA FILGUEIRA RONCAGLIO FERNANDES | 11281 |
+| MAYARA CHRISTINE DUARTE | 06501-8 | SERGINALDO JOSE DOS SANTOS | 05211-8 |
+| MAYARA CRISTINA RIBEIRO ANDRADE | 06651-8 | SÉRGIO FELIPE BARBÃO BRAGA | 10013 |
+| MAYARA D’AGOSTINI | 04416-9 | SHAMYA AHMAD HAMDALLA | 03498-1 |
+| MAYARA FERNANDA GOMES PAIVA | 05405-5 | SILVANA SIQUEIRA PIUNA DE SOUZA | 02130-5 |
+| MAYARA GABRIELLI DE SOUZA | 09021-8 | SILVIA GUIMARÃES DIAS | 01455-8 |
+| MAYARA GAZOLA RAMOS | 09265-4 | SILVIA HELENA TORRES DA ROCHA POZZOBOM | 02714-0 |
+| MAYARA PEREIRA FELIZARDO | 06383-6 | SIMONE DE MOURA GRISOLIA | 01926-2 |
+| MELANIA ARAUJO | 05543-7 | SIMONE DO NASCIMENTO | 08290-9 |
+| MEURY LOPES DIAS | 06895-4 | SIMONE LEONARDO CARDOSO | 02686-3 |
+| MICHELA SAYURI WAGATUMA | 09068-1 | SIRLEIDE DE OLIVEIRA BARBOZA | 08010-9 |
+| MICHELE MARIKO SHIRAISHI | 05729-9 | SIRLEY DOS SANTOS GUEIROS BERNARDO | 06502-7 |
+| MICHELE SCARPIN RAMOS | 04717-4 | SOFIA FERREIRA CAMACHO | 10063 |
+| MICHELLE ALENCAR ANTUNES | 02936-3 | STEPHANY NOGUEIRA DE OLIVEIRA | 10106 |
+| MICHELY DA SILVA CAMARGO | 05076-3 | SUELEN FERREIRA TAQUES | 05562-8 |
+| MIREILLE D’ARC DE SOUZA VICENTE | 01726-1 | SUELEN SILVA ARGUELO | 05784-4 |
+| MIRELA AZEVEDO NOGUEIRA CAVALCANTI | 03228-0 | SUELI CEZARIO DA FONSECA | 01532-1 |
+| MIRIÃ CASTILHO VIEIRA | 9511 | TALYSSA GONÇALVES ROCHA | 06095-4 |
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
-Diário Oficial Eletrônico n. 12.267
-
-1 de setembro de 2026
-
-MIRIAM DA SILVA FURQUIM CERUTTI
-
-07191-8
-
-TAMARA DE OLIVEIRA
-
-08764-5
-
-MIRIAM PEREIRA SANTOS FRANCISCO
-
-08004-5
-
-TAMYRES DA SILVA CUELLAR
-
-05860-8
-
-MISAEL MACEDO FERRO
-
-06087-2
-
-TÂNIA MABEL LADISLAU L. DE AQUINO
-
-09275-4
-
-MONICA AUGUSTO PEREIRA VARGAS MONICA PATRICIA FERREIRA ALVARENGA MONIKE CHAVES
-
-08487-2
-
-TANIA MARIA ASSIS TRAD
-
-03006-6
-
-05558-2
-
-TANIA REGINA MOREIRA BITTENCOURT
-
-01821-1
-
-07962-7
-
-TATIANA QUINTANA SAMPER LOVATTO
-
-04317-2
-
-MORAIMA BATISTA PORELLO
-
-00676-9
-
-TATIANE CARVALHO CASTRO
-
-06097-2
-
-NÁGILA RAYANE TURCHIELLO
-
-06177-2
-
-TATIANE FERREIRA DE MELO
-
-03764-0
-
-NAILA DE MATTOS IORIO
-
-02703-3
-
-TATIANE SORDI ARANEGA
-
-03701-9
-
-NARTILA GARCIA VITORIA
-
-05872-6
-
-TAYNARA DA ANUNCIAÇÃO CAMPOÇANO
-
-06140-9
-
-NATALIA APARECIDA OLIVEIRA DA LUZ
-
-08277-2
-
-TAYZA DA ROSA SARMENTO CAVASSA
-
-06120-9
-
-NATALIA DE BARROS PALHETA
-
-05730-8
-
-TELMA CANDIDA CORDEIRO
-
-10745
-
-NATALIA YOSHIMI YAMAMOTO
-
-06256-3
-
-TEREZA ALVES TOBIAS
-
-04913-9
-
-NATALIE ESPINDOLA DE CARVALHO
-
-05265-5
-
-00794-0
-
-NATANA BRAGA CANEPA
-
-06210-9
-
-NATASHA STEFANY ARCE BRITO NATHALIA CRISTINA MARQUES
-
-06943-6
-
-TEREZINHA CRISTINA VIEGAS THAINARA FERNANDA MARQUES DOS SANTOS THAIS CAVALCANTI QUEIROZ
-
-07195-4
-
-THAIS CRISTINE FIGUEIREDO DE OLIVEIRA
-
-05536-4
-
-NOGUEIRA NATIELLY SOUZA MACHADO
-
-Página 198
-
-07722-7 10011
-
-9666
-
-THAÍS DA SILVA CAMPOS
-
-03011-8
-
-NATYENNE KELLY LOPES FERREIRA
-
-07048-1
-
-THAIS NOBRE DE MIRANDA
-
-07402-7
-
-NAURILETH FRANCO DA SILVA LIMA
-
-9587
-
-THALITA GABÍNIO E SOUZA
-
-03574-6
-
-NAYARA BRANDÃO MOURA
-
-06998-1
-
-THALITA GONÇALVES BERGAMO
-
-11139
-
-NAYARA SOUZA NASCIMENTO
-
-06386-3
-
-07221-8
-
-NELCI SILVA FERREIRA
-
-02705-1
-
-THALITA SARAMAGO DE SOUZA THAMIRES FERREIRA DE SOUZA L. DOS
-
-NILMA BIANCA CAMACHO BRAGA
-
-07711-8
-
-SANTOS THAYNÁ CARVALHO XIMENES
-
-NILMA NEIDE NUNES CARVALHO
-
-06387-2
-
-THAYS BARROS DOS SANTOS
-
-07066-3
-
-NILTON SILVA FREITAS
-
-03799-7
-
-THEREZA CRISTINA FREITAS D’AVILA
-
-05586-4
-
-NIVIA MARA ARGERIN ROSSATTO
-
-00500-8
-
-THIAGO DE BRITO RIBEIRO
-
-07067-2
-
-ODISSEA PEREZ BARROS
-
-00160-0
-
-TIAGO MANOEL LOPES
-
-06758-1
-
-PALOMA PINHEIRO BUENO
-
-03508-1
-
-VALDENICE MARIA DE OLIVEIRA CELERI
-
-06567-2
-
-PATRICIA ANDREA ENCISO DUARTE PATRICIA DA SILVA VOLPE
-
-05206-3
-
-WALDETY STÉFFANY F. FLORES
-
-09293-6
-
-02212-4
-
-WALDILEIA IRIARTE MERCADO
-
-05230-9
-
-08063-6
-
-WALDIR CARDOSO
-
-10273
-
-08627-2
-
-WANESSA NONATO DOS SANTOS
-
-04917-5
-
-09155-4
-
-WELINTON DE ANDRADE JARA
-
-03929-7
-
-08776-3
-
-WILMA MACHADO DE OLIVEIRA
-
-10193
-
-PAULA LIDIANE RIBEIRO
-
-08438-1
-
-YARA CRISTHYNA ALVES LIMA
-
-07451-8
-
-PAULA ROBERTA DA SILVA SANTOS
-
-06116-3
-
-YARA MARTINS DIAS DA SILVA
-
-06002-5
-
-PAULINA PEREIRA DE ANDRADE
-
-06851-8
-
-05787-1
-
-PEDRO RODRIGUES DOS SANTOS FILHO
-
-07487-2
-
-YASMIM MARANA MARQUES DE ARAUJO YASMIN MARTINS DA ROCHA SILVA
-
-POLLYANA VIEIRA ROCHA PRISCILA BIANCHI MARTINS
-
-05152-7
-
-DOURADO ZENAIDE BEATRIZ ARNONE DA SILVA
-
-06155-4
-
-ZILDA ADELAIDE MACEDO DA ROSA
-
-00600-3
-
-08196-3
-
-ZILDA MARIA BORGES
-
-02957-7
-
-PRISCILA SIMÕES MOTA
-
-08503-6
-
-ZOLY REYNAUD
-
-00696-3
-
-RAFAELA ALVES DE SOUZA
-
-9818
-
-BAUERMEISTER PATRICIA OLIVEIRA MARTINS PATRICK DA SILVA DO NASCIMENTO PAULA BEATRIZ XAVIER DIOGO DE ARAÚJO PAULA DE CILLO DOS SANTOS
-
-JAROSZEWSKI PRISCILA NUNES DE ANDRADE
-
-07140-9 10746
-
-06953-6 9365
-
-Campo Grande/MS, 31 de agosto de 2026. Camilla Fernandes Marques Cons. Presidenta * CRP 14ª Região MS A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+Diário Oficial Eletrônico n. 12.267 1 de setembro de 2026 Página 198
+
+| MIRIAM DA SILVA FURQUIM CERUTTI | 07191-8 | TAMARA DE OLIVEIRA | 08764-5 |
+| --- | --- | --- | --- |
+| MIRIAM PEREIRA SANTOS FRANCISCO | 08004-5 | TAMYRES DA SILVA CUELLAR | 05860-8 |
+| MISAEL MACEDO FERRO | 06087-2 | TÂNIA MABEL LADISLAU L. DE AQUINO | 09275-4 |
+| MONICA AUGUSTO PEREIRA VARGAS | 08487-2 | TANIA MARIA ASSIS TRAD | 03006-6 |
+| MONICA PATRICIA FERREIRA ALVARENGA | 05558-2 | TANIA REGINA MOREIRA BITTENCOURT | 01821-1 |
+| MONIKE CHAVES | 07962-7 | TATIANA QUINTANA SAMPER LOVATTO | 04317-2 |
+| MORAIMA BATISTA PORELLO | 00676-9 | TATIANE CARVALHO CASTRO | 06097-2 |
+| NÁGILA RAYANE TURCHIELLO | 06177-2 | TATIANE FERREIRA DE MELO | 03764-0 |
+| NAILA DE MATTOS IORIO | 02703-3 | TATIANE SORDI ARANEGA | 03701-9 |
+| NARTILA GARCIA VITORIA | 05872-6 | TAYNARA DA ANUNCIAÇÃO CAMPOÇANO | 06140-9 |
+| NATALIA APARECIDA OLIVEIRA DA LUZ | 08277-2 | TAYZA DA ROSA SARMENTO CAVASSA | 06120-9 |
+| NATALIA DE BARROS PALHETA | 05730-8 | TELMA CANDIDA CORDEIRO | 10745 |
+| NATALIA YOSHIMI YAMAMOTO | 06256-3 | TEREZA ALVES TOBIAS | 04913-9 |
+| NATALIE ESPINDOLA DE CARVALHO | 05265-5 | TEREZINHA CRISTINA VIEGAS | 00794-0 |
+| NATANA BRAGA CANEPA | 06210-9 | THAINARA FERNANDA MARQUES DOS SANTOS | 07722-7 |
+| NATASHA STEFANY ARCE BRITO | 06943-6 | THAIS CAVALCANTI QUEIROZ | 10011 |
+| NATHALIA CRISTINA MARQUES NOGUEIRA | 07195-4 | THAIS CRISTINE FIGUEIREDO DE OLIVEIRA | 05536-4 |
+| NATIELLY SOUZA MACHADO | 9666 | THAÍS DA SILVA CAMPOS | 03011-8 |
+| NATYENNE KELLY LOPES FERREIRA | 07048-1 | THAIS NOBRE DE MIRANDA | 07402-7 |
+| NAURILETH FRANCO DA SILVA LIMA | 9587 | THALITA GABÍNIO E SOUZA | 03574-6 |
+| NAYARA BRANDÃO MOURA | 06998-1 | THALITA GONÇALVES BERGAMO | 11139 |
+| NAYARA SOUZA NASCIMENTO | 06386-3 | THALITA SARAMAGO DE SOUZA | 07221-8 |
+| NELCI SILVA FERREIRA | 02705-1 | THAMIRES FERREIRA DE SOUZA L. DOS SANTOS | 07140-9 |
+| NILMA BIANCA CAMACHO BRAGA | 07711-8 | THAYNÁ CARVALHO XIMENES | 10746 |
+| NILMA NEIDE NUNES CARVALHO | 06387-2 | THAYS BARROS DOS SANTOS | 07066-3 |
+| NILTON SILVA FREITAS | 03799-7 | THEREZA CRISTINA FREITAS D’AVILA | 05586-4 |
+| NIVIA MARA ARGERIN ROSSATTO | 00500-8 | THIAGO DE BRITO RIBEIRO | 07067-2 |
+| ODISSEA PEREZ BARROS | 00160-0 | TIAGO MANOEL LOPES | 06758-1 |
+| PALOMA PINHEIRO BUENO | 03508-1 | VALDENICE MARIA DE OLIVEIRA CELERI | 06567-2 |
+| PATRICIA ANDREA ENCISO DUARTE | 05206-3 | WALDETY STÉFFANY F. FLORES | 09293-6 |
+| PATRICIA DA SILVA VOLPE BAUERMEISTER | 02212-4 | WALDILEIA IRIARTE MERCADO | 05230-9 |
+| PATRICIA OLIVEIRA MARTINS | 08063-6 | WALDIR CARDOSO | 10273 |
+| PATRICK DA SILVA DO NASCIMENTO | 08627-2 | WANESSA NONATO DOS SANTOS | 04917-5 |
+| PAULA BEATRIZ XAVIER DIOGO DE ARAÚJO | 09155-4 | WELINTON DE ANDRADE JARA | 03929-7 |
+| PAULA DE CILLO DOS SANTOS | 08776-3 | WILMA MACHADO DE OLIVEIRA | 10193 |
+| PAULA LIDIANE RIBEIRO | 08438-1 | YARA CRISTHYNA ALVES LIMA | 07451-8 |
+| PAULA ROBERTA DA SILVA SANTOS | 06116-3 | YARA MARTINS DIAS DA SILVA | 06002-5 |
+| PAULINA PEREIRA DE ANDRADE | 06851-8 | YASMIM MARANA MARQUES DE ARAUJO | 05787-1 |
+| PEDRO RODRIGUES DOS SANTOS FILHO | 07487-2 | YASMIN MARTINS DA ROCHA SILVA DOURADO | 06953-6 |
+| POLLYANA VIEIRA ROCHA | 05152-7 | ZENAIDE BEATRIZ ARNONE DA SILVA | 9365 |
+| PRISCILA BIANCHI MARTINS JAROSZEWSKI | 06155-4 | ZILDA ADELAIDE MACEDO DA ROSA | 00600-3 |
+| PRISCILA NUNES DE ANDRADE | 08196-3 | ZILDA MARIA BORGES | 02957-7 |
+| PRISCILA SIMÕES MOTA | 08503-6 | ZOLY REYNAUD | 00696-3 |
+| RAFAELA ALVES DE SOUZA | 9818 |  |  |
+
+Campo Grande/MS, 31 de agosto de 2026.
+
+Camilla Fernandes Marques Cons. Presidenta * CRP 14ª Região MS
+
+A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
 
 Diário Oficial Eletrônico n. 12.267
 
@@ -9770,3 +6365,33 @@ Diário Oficial Eletrônico n. 12.267
 Página 202
 
 A autenticidade deste documento pode ser verificada no endereço www.diariooficial.ms.gov.br/
+
+<!-- figura 13d69a68e4c1 -->
+
+> **[Figura, página 201, descrita em texto a partir da imagem]**
+>
+> Texto: edital de loteamento Jardim Água Branca (Diário Oficial de MS, página 201)
+>
+> EDITAL DE LOTEAMENTO
+>
+> Planta com norte: área hachurada "LOTEAMENTO JARDIM ÁGUA BRANCA", cercada por Jd. Santa Felicidade, Chácara Novo Horizonte, José Maksoud e Chácara Santa Abadia, com quadras e lotes numerados.
+>
+> (dado de exemplo), Oficial do Registro de Imóveis da 1ª Circunscrição desta Comarca, no uso das atribuições que lhes são conferidas pela Lei nº 6.766/79, torna público que a empresa ÁGUA BRANCA EMPREENDIMENTOS IMOBILIÁRIOS SPE LTDA., inscrita no CNPJ/MF sob nº (dado de exemplo), com sede na rua São Miguel, nº 1021, bairro Vila Progresso, Campo Grande, MS, representada por (dado de exemplo), veio a esta Serventia requerer o registro do LOTEAMENTO JARDIM ÁGUA BRANCA, Tipo L1, aprovado pela Secretaria Municipal de Meio Ambiente, Gestão Urbana e Desenvolvimento Econômico, Turístico e Sustentável – SEMADES, sob nº 05/2026, em 31.07.2026, a ser implantado no imóvel denominado LOTE S, com área de 457.320,88 m², localizado no lado ímpar da rua Ivatuva, a 58,48 metros da travessa Tigre, no bairro Moreninha, objeto da matrícula nº 5.226, com os seguintes limites e confrontações: norte, entre os marcos 1 ao 2 com a Chácara São Domingos, matrícula 6.316 da 1ª CRI e com a área S3 e entre os marcos 2 ao 3 com a área S3; sul, entre os marcos 6 ao 7 com imóvel de matrícula 36.788 da 1ª CRI e entre os marcos 8 ao 10 com o imóvel de matrícula 212.980 da 1ª CRI; leste, entre os marcos 3 ao 4 com a área S3, entre os marcos 4 ao 5 com a rua Sonei Tomi e lote 1 da quadra 7 do loteamento José Maksoud, entre os marcos 5 ao 6 com o imóvel de matrícula 9.294 da 1ª CRI e entre os marcos 7 ao 8 com parte do imóvel de matrícula 36.788 da 1ª CRI; oeste, entre os marcos 10 ao 11 com a rua Ivatuva e entre os marcos 11 ao 1 com a rua Ivatuva e com parte do lote 2K. Esta publicação é feita para efeito de, decorridos 15 (quinze dias) da data da última publicação do presente edital e, na ausência de qualquer impugnação de terceiros, proceder-se-á ao registro de que trata o parágrafo 1º, do artigo 19, da citada lei, e Lei Complementar Municipal nº 74/2005 e suas alterações.
+>
+> Campo Grande, 28 de agosto de 2026.
+> (dado de exemplo), Registradora Substituta
+
+<!-- figura eba7c84a77b9 -->
+
+> **[Figura, página 202, descrita em texto a partir da imagem]**
+>
+> Texto: edital de loteamento Verano (Diário Oficial Eletrônico de MS n. 12.267, 1 de setembro de 2026, página 202)
+>
+> EDITAL DE LOTEAMENTO
+>
+> Planta de ruas do Jardim Veraneio / Veraneio com o lote hachurado entre a Rua Canto do Rio Vermelho e a Rua Rio Doce; ruas legíveis: Lise Rose, Delegado Júlio César da Fonte Nogueira, Avenida Carlinda Pereira Contar, Desem. Leão Neto do Carmo, Edison Pires de Almeida, Pres. Manoel Ferraz de Campos Salles, João Kussarev [?], Rio Comprido, Rita Penelo.
+>
+> (dado de exemplo), Oficial do Registro de Imóveis da 1ª Circunscrição desta Comarca, no uso das atribuições que lhes são conferidas pela Lei nº 6.766/79, torna público que a empresa TERRAS ALTAS EMPREENDIMENTOS IMOBILIÁRIOS LTDA, inscrita no CNPJ/MF nº (dado de exemplo), com sede na Rua Hélio Yoshiaki Ikeziri nº 34, loja 03, bairro Royal Park, Campo Grande, MS, veio a esta Serventia requerer o registro do LOTEAMENTO VERANO, Tipo L3, aprovado pela Secretaria Municipal de Meio Ambiente, Gestão Urbana e Desenvolvimento Econômico, Turístico e Sustentável – SEMADES, sob nº 07/2026, em 13.08.2026, a ser implantado Lote 3A2 da Quadra 20 do Parcelamento Jardim Veraneio, situado no Bairro Veraneio, com frente para a Rua Rio Doce, lado ímpar, a 77,00 metros da Avenida Carlinda Pereira Contar, com a seguintes Confrontações: frente, entre os marcos 1 e 2, com a Rua Rio Doce; fundos, entre os marcos 3 e 4, com o lote 7U2, com o lote 7U1, com o lote 8 e com o lote 9B2; lado direito, entre os marcos 2 e 3, com o lote 5; lado esquerdo, entre os marcos 4 e 1, com os lotes 1A e 1J, e área total: 30.030,00 m². Esta publicação é feita para efeito de, decorridos 15 (quinze dias) da data da última publicação do presente edital e, na ausência de qualquer impugnação de terceiros, proceder-se-á ao registro de que trata o parágrafo 1º, do artigo 19, da citada lei, e Lei Complementar Municipal nº 74/2005 e suas alterações.
+>
+> Campo Grande, MS, 27 de Agosto de 2026.
+> (dado de exemplo), Registradora Substituta

@@ -9211,3 +9211,145 @@ NOTA FISCAL - OPERAÇÃO EM BOLSA (BANCO DO BRASIL S.A.)
 ../MODELOS/Anexo13/APENDICE_XX_Operacao_Banco_Brasil.doc
 
 (Anexo XIII, art. 52, § 3º)
+
+## Modelos (arquivos de Excel da página oficial)
+
+### Modelo: APENDICE II Relacao Despacho Ferrovia
+
+Campos do formulário em branco, linha por linha:
+
+- RELAÇÃO DE DESPACHOS - FERROVIA
+- ANEXO DA NOTA FISCAL
+- ( Nome da empresa emitente); ( NOME DA FILIAL DO EMITENTE; ); DE SERVIÇO DE TRANSPORTE
+- ( Endereço da Matriz); ( endereço da filial; )
+- ( " "; ); SÉRIE Nº
+- )
+- SEDE:; ( endereço da matriz; ); ( " "; )
+- ( '' ''; ); ( endereço da filial; ); NOME DO TOMADOR:
+- ( '' '' ); )
+- ( endereço da matriz; ); DATA DA EMISSÃO:
+- DESPACHO; ORIGEM; DESTINO; PESO; VALOR NÃO TRIBUTÁVEL; VALOR TRIBUTÁVEL; VALOR
+- NÚMERO; DATA; ESTAÇÃO; UF; ESTAÇÃO; UF; EXATO; A COBRAR; SERVIÇOS; SERV+ENCARGOS; SERVIÇOS; SERV+ENCARGOS; TOTAL
+
+### Modelo: APENDICE IV DCICMS
+
+Campos do formulário em branco, linha por linha:
+
+- DEMONSTRATIVO DE APURAÇÃO DO COMPLEMENTO ICMS (DCICMS) - FERROVIA
+- (Anexo XIII, art. 1º, VIII, "b")
+- DEMONSTRATIVO DE APURAÇÃO DO COMPLEMENTO ICMS (DCICMS) - FERROVIA
+- FIRMA-FERROVIA; :; CÓDIGO DE VALORES FISCAIS
+- INSC. ESTADUAL; :; CCG/MF; :; 1 - OPER C/CR IMPOSTO
+- 2 - OPER S/CR IMPOSTO-ISENT/NÃO-TRIBUT
+- FOLHA; :; MÊS OU PERÍODO / ANO; :; 3 - OPER S/CR IMPOSTO-OUTRAS
+- DOCUMENTOS FISCAIS; VALORES FISCAIS
+- N; LANC; DT; ENTR; ESP; SSB; NÚMERO; DT; DOCUM; CÓD; EMITENTE; VALOR CONTÁBIL; C; FIS; CÓD; BASE CÁLCULO; ALÍQ; COMPLEM; ICMS
+- TOTAL
+
+### Modelo: APENDICE VIII Relatorio Emissao Conh Aereo
+
+Campos do formulário em branco, linha por linha:
+
+- NOME DA EMPRESA; RELATÓRIO DE EMISSÃO DE CONHECIMENTOS AÉREOS; Nº
+- LOCALIDADE; PERÍODO DE VENDAS; EMISSOR; CÓDIGO LOCALIDADE
+- CÓDIGO IATA; COMPL.; CK; ALFA; NUMÉRICO
+- AGENTE; DE ...... A....... / ........../ ........
+- NÚMERO DO CONHECIMENTO; CÓDIGO
+- DE; ATÉ; FISCAL
+- AUTENTICAÇÃO MECÂNICA E VISTO DO CAIXA
+- Formato não inferior a 25,0 cm x 21,0 cm
+
+### Modelo: APENDICE VII Despacho Cargas Sim Ferr
+
+Campos do formulário em branco, linha por linha:
+
+- NOME DA FERROVIA EMITENTE; DATA EMISSÃO; SÉRIE:
+- INSCR. ESTADUAL; ______ / ______ / ______; Nº:
+- CONHECIMENTO; CONDIÇÃO DO FRETE; CORRENTISTA; TRÁFEGO; PROCEDÊNCIA
+- À ORDEM; AO PORTADOR; PRÓPRIO; MÚTUO
+- NOME DO REMETENTE; ENDEREÇO REMETENTE; DESTINO
+- NOME DO DESTINATÁRIO; ENDEREÇO DESTINATÁRIO; VIAS DE ENCAMINHAMENTO
+- QUANTIDADE; ESPÉCIE
+- VOLUMES; VOLUMES
+- FERROVIA; PESO
+- CÓDIGO; SIGLA; DISTÂNCIA; EXATO; A COBRAR
+- T O T A I S; T O T A L F R E T E; (R$)
+- VALOR POR EXTENSO; TAXAS
+- T O T A L A P A G A R ( R$ ) :
+- OBSERVAÇÕES
+- DATA ENTREGA; ASSINATURA CONSIGNATÁRIO/RECIBO; RESPONSÁVEL EMISSÃO; MATRÍCULA
+- ______ / ______ / ______
+
+### Modelo: APENDICE VI Despacho Carga Lotacao Ferrovia
+
+Campos do formulário em branco, linha por linha:
+
+- CGC/MF; SÉRIE; 1 - MODALIDADE DO TRANSPORTE
+- Nº
+- 2. Conhecimento
+- À ORDEM
+- NÃO À ORDEM
+- CÓD. MERC.
+
+### Modelo: APENDICE V DSICMS
+
+Campos do formulário em branco, linha por linha:
+
+- DEMONSTRATIVO DE CONTRIBUINTE SUBSTITUTO DO ICMS (DSICMS) - FERROVIA
+- ESTADO ARRECADADOR:; MÊS:; ANO:; PAG:
+- FERROVIA SUBSTITUTA; :; FERROVIA SUBSTITUÍDA
+- ENDEREÇO; :; ENDEREÇO
+- CGC/MF; :; CGC/MF
+- INSCRIÇÃO ESTADUAL; :; INSCRIÇÃO ESTADUAL
+- ORIGEM DO SERVIÇO; DEST.; DESPACHO; NF - FATURA; VALOR TRIBUTÁVEL; I C M S
+- MUNICÍPIO; UF; ESTAÇÃO; UF; Nº; DATA; Nº; DATA; SERVIÇOS; SERV+ENCARGO; Alíq.; VALOR
+
+### Modelo: APENDICE X Rel Embarque Pass Aereo
+
+Campos do formulário em branco, linha por linha:
+
+- RELATÓRIO DE EMBARQUE DE PASSAGEIROS
+- NOME DA EMPRESA; Nº
+- ENDEREÇO
+- CGC/ MF
+- LOCAL; LOCAL DE EMBARQUE
+- BILHETE DE PASSAGEM E EXCESSO DE BAGAGEM; BILHETE DE PASSAGEM E EXCESSO DE BAGAGEM; BILHETE DE PASSAGEM E EXCESSO DE BAGAGEM
+- EMP.; FORM.; NÚMERO; DEST.; CLAS.; PASG.; EMP.; FORM.; NÚMERO; DEST.; CLAS.; PASG.; EMP.; FORM.; NÚMERO; DEST.; CLAS.; PASG.
+
+### Modelo: modelo 21
+
+Campos do formulário em branco, linha por linha:
+
+- NOME DO EMITENTE; (AUTENTICAÇÃO)
+- ENDEREÇO; NOTA FISCAL DE SERVIÇO DE COMUNICAÇÃO
+- Nº 000.000 SÉRIE(SUB-SÉRIE) _______ - ___ ____ª VIA
+- CGC/MF E INSC. ESTADUAL; NATUREZA DA PRESTAÇÃO: ___________________CÓD.:____________
+- DATA DA EMISSÃO: _______ / _______ / _______
+- USUÁRIO:
+- ENDEREÇO:
+- MUNICÍPIO:
+- DISCRIMINAÇÃO DO SERVIÇO; VALOR
+- VALOR TOTAL DA PRESTAÇÃO
+- BASE DE CÁLCULO DO ICMS; ALÍQUOTA; VALOR DO ICMS; DATA OU PERÍODO DA PRESTAÇÃO
+
+### Modelo: modelo 22
+
+Campos do formulário em branco, linha por linha:
+
+- Nome do Emitente; NOTA FISCAL DE SERVIÇO DE TELECOMUNICAÇÃO
+- Endereço; Nº 000.000 - Série _______ - _______ (Subsérie)
+- CGC/MF e Insc. Estadual
+- CLASSE; Nº APARELHO; FOLHA
+- CONTRATO
+- Endereço:
+- Município:; UF:; VENCIMENTO; LOCAL DE PAGAMENTO
+- CGC/MF:; / /
+- SERVIÇO MEDIDO; DISCRIMINAÇÃO
+- Data; Hora; Dest. Cód.; Telefone Chamado; Classe; Duração; Valor; TIPO; R$
+- Assinatura
+- Impulsos
+- Interurbanos
+- Diversos
+- DATA LEIT. ANT.; VALOR DO ICMS
+- Nome, endereço e inscrição estadual e no CGC/MF do impressor; nº da AIDF, data e quantidade de impressão;
+- nº de ordem do 1º e do último documento impresso e sua série e subsérie.

@@ -1,13 +1,13 @@
 # Manual-de-Orientacao-ao-Contribuinte---MOC---versao-7.0---NF-e-e-NFC-e
 
-> Conversão automática do PDF original `Manual-de-Orientacao-ao-Contribuinte---MOC---versao-7.0---NF-e-e-NFC-e.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Manual-de-Orientacao-ao-Contribuinte---MOC---versao-7.0---NF-e-e-NFC-e.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
 Sistema Nota Fiscal Eletrônica
 
-Manual de Orientação do Contribuinte Visão Geral  Versão 7.00 – Novembro de 2020
+Manual de Orientação do Contribuinte Visão Geral Versão 7.00 – Novembro de 2020
 
 
 <!-- página 2 -->
@@ -20,7 +20,7 @@ Sumário .......................................................................
 
 2.1. Objetivos do Projeto ...................................................................................................................... 16 2.2. Conceitos ....................................................................................................................................... 17
 
-2.2.1. NF-e (Modelo 55) ...................................................................................................................... 17 2.2.2. NFA-e – Nota Fiscal Avulsa Eletrônica (Modelo 55) ..................................................................... 17 2.2.3. NFC-e (modelo 65).................................................................................................................... 18 2.2.4. DANFE ..................................................................................................................................... 18 2.2.5. DANFE  NFC-e ......................................................................................................................... 18 2.2.6. Chave de Acesso ...................................................................................................................... 18
+2.2.1. NF-e (Modelo 55) ...................................................................................................................... 17 2.2.2. NFA-e – Nota Fiscal Avulsa Eletrônica (Modelo 55) ..................................................................... 17 2.2.3. NFC-e (modelo 65).................................................................................................................... 18 2.2.4. DANFE ..................................................................................................................................... 18 2.2.5. DANFE NFC-e ......................................................................................................................... 18 2.2.6. Chave de Acesso ...................................................................................................................... 18
 
 2.2.6.1. Versão 4.00 da NF-e ................................................................................................................................................. 19 2.2.6.2. Cálculo do Dígito Verificador da Chave de Acesso da NF-e ......................................................................................... 19 2.2.6.3. Versões anteriores ao leiaute 4.00 da NF-e................................................................................................................. 20
 
@@ -447,7 +447,7 @@ por Substituição .............................................................
 
 Correção ................................................................................................................... 110 Tabela 5-40 – Regras de Validação Específicas do Evento Carta de Correção................................. 111 Tabela 5-41 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – Manifestação
 
-do Destinatário .......................................................................................................... 113 Tabela 5-42 – Regras de Validação da Específicas do Evento Manifestação do Destinatário .......... 113 Tabela 5-43 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – EPEC ........ 114 Tabela 5-44 – Leiaute Mensagem de Retorno  do Web Service NFeRecepcaoEvento – EPEC ....... 115 Tabela 5-45 – Regras de Validação Específicas do Evento Prévio de Emissão em Contingência .... 115 Tabela 5-46 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – Pedido de
+do Destinatário .......................................................................................................... 113 Tabela 5-42 – Regras de Validação da Específicas do Evento Manifestação do Destinatário .......... 113 Tabela 5-43 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – EPEC ........ 114 Tabela 5-44 – Leiaute Mensagem de Retorno do Web Service NFeRecepcaoEvento – EPEC ....... 115 Tabela 5-45 – Regras de Validação Específicas do Evento Prévio de Emissão em Contingência .... 115 Tabela 5-46 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – Pedido de
 
 Prorrogação .............................................................................................................. 118 Tabela 5-47 – Regras de Validação Específicas do Evento Pedido de Prorrogação ......................... 118 Tabela 6-1 – Exemplo de Estrutura de Dados Sobre Logística de Circulação de Mercadorias ......... 124 Tabela 6-2 – Leiaute de Distribuição da NF-e (proc) ........................................................................... 125 Tabela 7-1 – Leiaute de Distribuição: Evento da NF-e ........................................................................ 127 Tabela 8-1 –Tabela de Código de UF do IBGE ................................................................................... 129 Tabela 8-2 – Brasília e Capitais de Estado na Tabela de Código de Município do IBGE .................. 129 Tabela 8-3 – Exemplos de Códigos de País na Tabela do BACEN .................................................... 131 Tabela 8-4 – Tabela do Artigo 149 do RIPI/2002 (Decreto nº 4.544 de 26.12.2002 D.O.U: 27.12.2002)135 Tabela 8-5 – Codificação utilizada no Ato Declaratório Executivo COFIS Nº 8, de 31 de março de
 
@@ -472,6 +472,8 @@ Página 12 / 150
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Controle de Versões
+
+Tabela 1-1 – Controle de Versões deste Manual
 
 | Versão | Publicação | Descrição |
 | --- | --- | --- |
@@ -530,17 +532,17 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 1. Introdução
 
-Este documento tem por objetivo a definição das especificações e critérios técnicos necessários para a integração entre os sistemas das Secretarias de Fazendas dos Estados e os sistemas de informações das empresas emissoras de Nota Fiscal Eletrônica – NF-e e de Nota Fiscal do Consumidor Eletrônica – NFC-e.  O Manual de Orientação do Contribuinte 7.0 é composto pelos seguintes documentos:
+Este documento tem por objetivo a definição das especificações e critérios técnicos necessários para a integração entre os sistemas das Secretarias de Fazendas dos Estados e os sistemas de informações das empresas emissoras de Nota Fiscal Eletrônica – NF-e e de Nota Fiscal do Consumidor Eletrônica – NFC-e. O Manual de Orientação do Contribuinte 7.0 é composto pelos seguintes documentos:
 
-• MOC – Visão Geral • MOC – Anexo I – Leiaute NF-e/NFC-e e Regras de Validação • MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras • MOC – Anexo III – Manual de Contingência NF-e • MOC – Anexo IV – Manual de Contingência NFC-e  As informações do DANFE NFC-e estão publicadas no Manual de Especificações Técnicas do DANFE NFC-e e QR Code, disponível no Portal Nacional da NFC-e
+• MOC – Visão Geral • MOC – Anexo I – Leiaute NF-e/NFC-e e Regras de Validação • MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras • MOC – Anexo III – Manual de Contingência NF-e • MOC – Anexo IV – Manual de Contingência NFC-e As informações do DANFE NFC-e estão publicadas no Manual de Especificações Técnicas do DANFE NFC-e e QR Code, disponível no Portal Nacional da NFC-e
 
 2. Considerações Iniciais
 
-A Nota Fiscal Eletrônica (NF-e) e a Nota Fiscal de Consumidor Eletrônica (NFC-e) foram desenvolvidas de forma integrada, pelas Secretarias de Fazenda dos Estados e Secretaria da Receita Federal do Brasil, a partir da assinatura do Protocolo ENAT 03/2005 (27/08/2005), que atribui ao Encontro Nacional de Coordenadores e Administradores Tributários Estaduais (ENCAT) a coordenação e a responsabilidade pelo desenvolvimento e implantação do Projeto NF-e.  Para instituir a NF-e, modelo 55, foi celebrado o Ajuste SINIEF 07/2005, pelos Estados, Distrito Federal e União, juntamente com a legislação complementar contida no Ato COTEPE 72/05, de 22/12/2005. Ambas as legislações sofreram modificações e atualizações, resultado da evolução ocorrida desde o início da fase de massificação.  Quanto à NFC-e, modelo 65, o Ajuste SINIEF 19/2016 trata da legislação base deste documento, delineia as principais regras e identifica quais os documentos em papel podem ser por ela substituídos.  Ao longo deste documento o acrônimo NF-e é utilizado para todas as situações que se aplicam indistintamente a ambos os modelos de Nota Fiscal Eletrônica (55 e 65). Sempre que é necessário identificar um dos dois modelos em particular, a diferenciação é feita pela expressão respectiva: NF-e modelo 55 ou NFC-e modelo 65.
+A Nota Fiscal Eletrônica (NF-e) e a Nota Fiscal de Consumidor Eletrônica (NFC-e) foram desenvolvidas de forma integrada, pelas Secretarias de Fazenda dos Estados e Secretaria da Receita Federal do Brasil, a partir da assinatura do Protocolo ENAT 03/2005 (27/08/2005), que atribui ao Encontro Nacional de Coordenadores e Administradores Tributários Estaduais (ENCAT) a coordenação e a responsabilidade pelo desenvolvimento e implantação do Projeto NF-e. Para instituir a NF-e, modelo 55, foi celebrado o Ajuste SINIEF 07/2005, pelos Estados, Distrito Federal e União, juntamente com a legislação complementar contida no Ato COTEPE 72/05, de 22/12/2005. Ambas as legislações sofreram modificações e atualizações, resultado da evolução ocorrida desde o início da fase de massificação. Quanto à NFC-e, modelo 65, o Ajuste SINIEF 19/2016 trata da legislação base deste documento, delineia as principais regras e identifica quais os documentos em papel podem ser por ela substituídos. Ao longo deste documento o acrônimo NF-e é utilizado para todas as situações que se aplicam indistintamente a ambos os modelos de Nota Fiscal Eletrônica (55 e 65). Sempre que é necessário identificar um dos dois modelos em particular, a diferenciação é feita pela expressão respectiva: NF-e modelo 55 ou NFC-e modelo 65.
 
 2.1. Objetivos do Projeto
 
-O Projeto NF-e teve como objetivo a implantação de um modelo nacional de documento fiscal eletrônico, identificado pelo modelo 55, visando a substituir a sistemática de emissão do documento fiscal em papel, no caso as notas fiscais modelos 1 e 1A, com validade jurídica garantida pela assinatura digital do emitente, simplificando as obrigações acessórias dos contribuintes e permitindo, ao mesmo tempo, o acompanhamento em tempo real das operações comerciais pelo Fisco.  O final do processo de implantação das diversas obrigatoriedades de uso da NF-e com alcance nacional, em dezembro de 2010, marcou o fim do Projeto, e a NF-e assumiu o status de um sistema nacional de documento fiscal eletrônico, compartilhado entre as unidades da Federação e a Receita
+O Projeto NF-e teve como objetivo a implantação de um modelo nacional de documento fiscal eletrônico, identificado pelo modelo 55, visando a substituir a sistemática de emissão do documento fiscal em papel, no caso as notas fiscais modelos 1 e 1A, com validade jurídica garantida pela assinatura digital do emitente, simplificando as obrigações acessórias dos contribuintes e permitindo, ao mesmo tempo, o acompanhamento em tempo real das operações comerciais pelo Fisco. O final do processo de implantação das diversas obrigatoriedades de uso da NF-e com alcance nacional, em dezembro de 2010, marcou o fim do Projeto, e a NF-e assumiu o status de um sistema nacional de documento fiscal eletrônico, compartilhado entre as unidades da Federação e a Receita
 
 Página 16 / 150
 
@@ -549,17 +551,17 @@ Página 16 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-Federal do Brasil. A evolução da NF-e trouxe a possibilidade de substituir também a sistemática da Nota Fiscal de Produtor, modelo 4.  Posteriormente, a critério de cada unidade federada, foi introduzida a possibilidade de substituir-se a sistemática da nota fiscal modelo 2 e dos cupons fiscais. Nesta última situação a NF-e é identificada pelo modelo 65 e chamada de Nota Fiscal Eletrônica de Venda a Consumidor Final – NFC-e.
+Federal do Brasil. A evolução da NF-e trouxe a possibilidade de substituir também a sistemática da Nota Fiscal de Produtor, modelo 4. Posteriormente, a critério de cada unidade federada, foi introduzida a possibilidade de substituir-se a sistemática da nota fiscal modelo 2 e dos cupons fiscais. Nesta última situação a NF-e é identificada pelo modelo 65 e chamada de Nota Fiscal Eletrônica de Venda a Consumidor Final – NFC-e.
 
 2.2. Conceitos
 
 2.2.1. NF-e (Modelo 55)
 
-A Nota Fiscal Eletrônica (NF-e) é um documento de existência exclusivamente digital, emitido e armazenado eletronicamente, com o intuito de documentar uma operação de circulação de mercadorias ou prestação de serviços, nos campos de incidência do Imposto sobre Operações relativas à Circulação de Mercadorias e Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS) e do Imposto Sobre Produtos Industrializados (IPI), cuja validade jurídica é garantida por duas condições necessárias: a assinatura digital do emitente e a Autorização de Uso fornecida pela administração tributária do domicílio do contribuinte, que poderá ser utilizada em substituição:  I – à Nota Fiscal, modelo 1 ou 1-A; II – à Nota Fiscal de Produtor, modelo 4.
+A Nota Fiscal Eletrônica (NF-e) é um documento de existência exclusivamente digital, emitido e armazenado eletronicamente, com o intuito de documentar uma operação de circulação de mercadorias ou prestação de serviços, nos campos de incidência do Imposto sobre Operações relativas à Circulação de Mercadorias e Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS) e do Imposto Sobre Produtos Industrializados (IPI), cuja validade jurídica é garantida por duas condições necessárias: a assinatura digital do emitente e a Autorização de Uso fornecida pela administração tributária do domicílio do contribuinte, que poderá ser utilizada em substituição: I – à Nota Fiscal, modelo 1 ou 1-A; II – à Nota Fiscal de Produtor, modelo 4.
 
 2.2.2. NFA-e – Nota Fiscal Avulsa Eletrônica (Modelo 55)
 
-Na hipótese de a NF-e ser emitida por sistema eletrônico disponibilizado pelas administrações tributárias das unidades federadas em seus correspondentes endereços eletrônicos, contendo a assinatura digital da respectiva administração tributária, passa a receber a denominação de Nota Fiscal Avulsa eletrônica – NFA-e, modelo 55.  A emissão da NFA-e – Modelo 55 segue o padrão da NF-e emitida pelas empresas, com as seguintes diferenças:
+Na hipótese de a NF-e ser emitida por sistema eletrônico disponibilizado pelas administrações tributárias das unidades federadas em seus correspondentes endereços eletrônicos, contendo a assinatura digital da respectiva administração tributária, passa a receber a denominação de Nota Fiscal Avulsa eletrônica – NFA-e, modelo 55. A emissão da NFA-e – Modelo 55 segue o padrão da NF-e emitida pelas empresas, com as seguintes diferenças:
 
 • Dados do Emitente: Os campos de identificação do emitente (grupo “emit”, id1:C01) são preenchidos com os dados do remetente da NF-e. • Os dados de identificação do Fisco são informados em grupo específico (grupo “avulsa”, id:D01). • Chave de Acesso e Série da NFA-e: Conforme pode ser visto na Tabela 2-4, a série utilizada (campo “serie”, id:B07), define se na Chave de Acesso2 da NFA-e é informado o número de inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ) que consta no cadastro da Secretaria Estadual de Fazenda, Finanças ou Tributação (SEFAZ), o CNPJ do Emitente, ou o número de inscrição no Cadastro Nacional de Pessoas Físicas (CPF) do Emitente (atributo “Id”, id:A03). • Número da NFA-e: O número da NFA-e deve ser controlado pela SEFAZ de forma a garantir a sua unicidade. A numeração pode ser feita, a critério da SEFAZ autorizadora, de forma sequencial para todas as NFA-e da unidade federada (UF), ou sequencial conforme o CNPJ / CPF do Emitente (campo “nNF”, id:B08).
 
@@ -578,15 +580,15 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 2.2.3. NFC-e (modelo 65)
 
-Considera-se Nota Fiscal de Consumidor Eletrônica – NFC-e o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida pela assinatura digital do emitente e autorização de uso pela administração tributária da unidade federada do contribuinte, antes da ocorrência do fato gerador, que poderá ser utilizada, a critério das unidades federadas, pelos contribuintes do ICMS em substituição:  I – à Nota Fiscal de Venda a Consumidor, modelo 2; II – ao Cupom Fiscal emitido por equipamento Emissor de Cupom Fiscal (ECF); III – ao Cupom Fiscal Eletrônico – SAT (CF-e-SAT).
+Considera-se Nota Fiscal de Consumidor Eletrônica – NFC-e o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida pela assinatura digital do emitente e autorização de uso pela administração tributária da unidade federada do contribuinte, antes da ocorrência do fato gerador, que poderá ser utilizada, a critério das unidades federadas, pelos contribuintes do ICMS em substituição: I – à Nota Fiscal de Venda a Consumidor, modelo 2; II – ao Cupom Fiscal emitido por equipamento Emissor de Cupom Fiscal (ECF); III – ao Cupom Fiscal Eletrônico – SAT (CF-e-SAT).
 
 2.2.4. DANFE
 
-O DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) é um documento fiscal auxiliar, que pode ser impresso em papel; sua especificação e modelos de leiaute encontram-se disponíveis no documento MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras.  O DANFE não é nota fiscal, nem a substitui, servindo apenas como instrumento auxiliar para consulta da NF-e, pois contém a chave de acesso da NF-e, que permite ao detentor desse documento confirmar, através das páginas da Secretaria de Fazenda Estadual ou da Receita Federal do Brasil (RFB), a efetiva existência de uma NF-e que tenha tido seu uso regularmente autorizado.
+O DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) é um documento fiscal auxiliar, que pode ser impresso em papel; sua especificação e modelos de leiaute encontram-se disponíveis no documento MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras. O DANFE não é nota fiscal, nem a substitui, servindo apenas como instrumento auxiliar para consulta da NF-e, pois contém a chave de acesso da NF-e, que permite ao detentor desse documento confirmar, através das páginas da Secretaria de Fazenda Estadual ou da Receita Federal do Brasil (RFB), a efetiva existência de uma NF-e que tenha tido seu uso regularmente autorizado.
 
-2.2.5. DANFE  NFC-e
+2.2.5. DANFE NFC-e
 
-O DANFE NFC-e é um documento fiscal auxiliar, sendo apenas uma representação simplificada da transação de venda no varejo, que pode ser impressa, de forma a facilitar a consulta do documento fiscal eletrônico, no ambiente da SEFAZ, pelo consumidor final.  A impressão do DANFE NFC-e é efetuada diretamente pelo aplicativo do contribuinte em impressora comum (não fiscal), com base nas informações do arquivo eletrônico XML da NFC-e, conforme especificação/modelos de leiaute disponíveis no documento MOC – Anexo III – Manual de Especificações Técnicas do DANFE NFC-e e QR Code.
+O DANFE NFC-e é um documento fiscal auxiliar, sendo apenas uma representação simplificada da transação de venda no varejo, que pode ser impressa, de forma a facilitar a consulta do documento fiscal eletrônico, no ambiente da SEFAZ, pelo consumidor final. A impressão do DANFE NFC-e é efetuada diretamente pelo aplicativo do contribuinte em impressora comum (não fiscal), com base nas informações do arquivo eletrônico XML da NFC-e, conforme especificação/modelos de leiaute disponíveis no documento MOC – Anexo III – Manual de Especificações Técnicas do DANFE NFC-e e QR Code.
 
 2.2.6. Chave de Acesso
 
@@ -601,7 +603,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 2.2.6.1. Versão 4.00 da NF-e A Chave de Acesso de identificação da Nota Fiscal eletrônica é um conjunto de 44 caracteres numéricos, formado pela concatenação de campos que se encontram no leiaute da NF-e, seguindo a estrutura que pode ser vista na Tabela 2-1.
 
-Tabela 2-1 – Chave de Acesso da Versão 4.00 da NF-e Posição Informação Caracteres Campo Id 1 Código da UF do emitente do Documento Fiscal 02 cUF B02 2 Ano e Mês de emissão da NF-e 04 AAMM Extraídos de B09 3 CNPJ/CPF do emitente 14 CNPJ/CPF C02/C02a 4 Modelo do Documento Fiscal 02 mod B06 5 Série do Documento Fiscal 03 serie B07 6 Número do Documento Fiscal 09 nNF B08 7 forma de emissão da NF-e 01 tpEmis B22 8 Código Numérico que compõe a Chave de Acesso 08 cNF B03 9 Dígito Verificador da Chave de Acesso 01 cDV B23  O Dígito Verificador (DV) garante a integridade da chave de acesso, protegendo-a principalmente contra digitações erradas.  Originalmente, na Chave de Acesso da NF-e deveria ser informado o CNPJ da empresa emitente da NF-e, ou o CNPJ da SEFAZ no caso da Nota Fiscal Avulsa. Esta realidade foi alterada a partir da versão 4.00 do leiaute da NF-e (NT 2018.001), permitindo, a critério da UF, a identificação na Chave de Acesso também de emitente pessoa física (CPF).  Também foi alterado o processo de assinatura da NF-e, que anteriormente somente podia ser feito utilizando um Certificado Digital tipo “e-CNPJ”. No caso do Emitente Pessoa Física:
+Tabela 2-1 – Chave de Acesso da Versão 4.00 da NF-e
 
 |  | Posição |  |  | Informação |  | Caracteres |  | Campo |  |  | Id |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -615,6 +617,8 @@ Tabela 2-1 – Chave de Acesso da Versão 4.00 da NF-e Posição Informação Ca
 | 8 |  |  | Código Numérico que compõe a Chave de Acesso |  | 08 |  |  | cNF |  | B03 |  |
 | 9 |  |  | Dígito Verificador da Chave de Acesso |  | 01 |  |  | cDV |  | B23 |  |
 
+O Dígito Verificador (DV) garante a integridade da chave de acesso, protegendo-a principalmente contra digitações erradas. Originalmente, na Chave de Acesso da NF-e deveria ser informado o CNPJ da empresa emitente da NF-e, ou o CNPJ da SEFAZ no caso da Nota Fiscal Avulsa. Esta realidade foi alterada a partir da versão 4.00 do leiaute da NF-e (NT 2018.001), permitindo, a critério da UF, a identificação na Chave de Acesso também de emitente pessoa física (CPF). Também foi alterado o processo de assinatura da NF-e, que anteriormente somente podia ser feito utilizando um Certificado Digital tipo “e-CNPJ”. No caso do Emitente Pessoa Física:
+
 • O CPF deverá constar na Chave de Acesso, precedido por zeros, completando 14 posições; • Conforme pode ser visto na Tabela 2-4, está reservada uma faixa do campo Série da NF-e, como forma de identificação do Emitente pessoa física (CPF); • A NF-e deverá ser assinada com o Certificado Digital do Emitente, do tipo “e-CPF”.
 
 Com exceção do Código Numérico, todas as demais informações que compõem a Chave de Acesso podem ser deduzidas por qualquer pessoa, o que representa um risco importante para a segurança das consultas aos dados das NF-e. Para minimizar este risco, o Código Numérico deve ser uma sequência totalmente aleatória.
@@ -623,7 +627,7 @@ Com exceção do Código Numérico, todas as demais informações que compõem a
 
 DV = 11 - (resto da divisão)
 
-Quando o resto da divisão for 0 (zero) ou 1 (um), o DV deverá ser igual a 0 (zero).  Exemplo:
+Quando o resto da divisão for 0 (zero) ou 1 (um), o DV deverá ser igual a 0 (zero). Exemplo:
 
 Consideremos uma chave de acesso com a seguinte sequência de caracteres:
 
@@ -640,16 +644,14 @@ Página 19 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-| C. PONDERAÇÃO (A*B) | 20 | 6 | 0 | 54 | 0 2 | 8 18 | 15 | 0 | 0 | 18 | 81 | 8 | 7 | 0 | 0 | 8 | 15 | 0 | 54 | 40 | 35 | 0 | 5 | 8 | 0 | 0 | 0 0 | 0 | 0 | 35 | 32 | 0 | 0 | 18 | 48 | 49 | 18 | 0 | 4 | 18 | 2 |
+| C. PONDERAÇÃO (A*B) | 20 | 6 | 0 | 54 | 0 28 | 18 | 15 | 0 | 0 | 18 | 81 | 8 | 7 | 0 | 0 | 8 | 15 | 0 | 54 | 40 | 35 | 0 | 5 | 8 | 0 | 0 | 0 0 | 0 | 0 | 35 | 32 | 0 | 0 | 18 | 48 | 49 | 18 | 0 | 4 | 18 | 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-C. PONDERAÇÃO (A*B) 20 6 0 54 0 28 18 15 0 0 18 81 8 7 0 0 8 15 0 54 40 35 0 5 8 0 0 0 0 0 0 35 32 0 0 18 48 49 18 0 4 18 2
-
-Somatória das ponderações = 644 Dividindo a somatória das ponderações por 11 teremos 644 / 11 = 58 restando 6. DV = 11 - (resto da divisão) = 11 - 6 = 5  Neste caso o DV da chave de acesso da NF-e é igual a "5", valor este que deverá compor a chave de
+Somatória das ponderações = 644 Dividindo a somatória das ponderações por 11 teremos 644 / 11 = 58 restando 6. DV = 11 - (resto da divisão) = 11 - 6 = 5 Neste caso o DV da chave de acesso da NF-e é igual a "5", valor este que deverá compor a chave de
 
 acesso, formando uma sequência de 44 caracteres.
 
-2.2.6.3. Versões anteriores ao leiaute 4.00 da NF-e  Até a versão 1.10 do leiaute da NF-e, a Chave de Acesso da Nota Fiscal Eletrônica foi composta pela caracteres numéricos exposta na Tabela 2-2.
+2.2.6.3. Versões anteriores ao leiaute 4.00 da NF-e Até a versão 1.10 do leiaute da NF-e, a Chave de Acesso da Nota Fiscal Eletrônica foi composta pela caracteres numéricos exposta na Tabela 2-2.
 
 Tabela 2-2 – Chave de Acesso da Versão 1.10 da NF-e
 
@@ -673,7 +675,7 @@ A legislação determina que a identificação única de uma nota fiscal para ef
 
 • NF-e: UF, CNPJ ou CPF do Emitente, Série e Número da NF-e, modelo do documento fiscal eletrônico e ambiente de autorização. • NFC-e: UF, CNPJ do Emitente, Série e Número da NF-e, modelo do documento fiscal eletrônico e tipo de emissão.
 
-Estes subconjuntos recebem a denominação de “chave natural” (NT 2018.001), sendo que o ambiente de autorização e o tipo de emissão aparecem no campo tpEmis (id: B22).  O Sistema de Autorização de Uso da SEFAZ valida a existência de uma NF-e previamente autorizada e rejeita novos pedidos de autorização para NF-e caso seja identificada duplicidade de Chave Natural.
+Estes subconjuntos recebem a denominação de “chave natural” (NT 2018.001), sendo que o ambiente de autorização e o tipo de emissão aparecem no campo tpEmis (id: B22). O Sistema de Autorização de Uso da SEFAZ valida a existência de uma NF-e previamente autorizada e rejeita novos pedidos de autorização para NF-e caso seja identificada duplicidade de Chave Natural.
 
 Página 20 / 150
 
@@ -684,7 +686,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 2.2.8. Série Reservadas da NF-e
 
-O campo Série da NF-e (id:B07) também é utilizado para auxiliar, juntamente com o campo procEmi (id: B26),  no controle das emissões e identificação do processo de emissão, conforme descrito na Tabela 2-4.
+O campo Série da NF-e (id:B07) também é utilizado para auxiliar, juntamente com o campo procEmi (id: B26), no controle das emissões e identificação do processo de emissão, conforme descrito na Tabela 2-4.
+
+Tabela 2-4 – Faixas de Série Reservadas
 
 | Emit | Processo Emissão | Assinatura | Série | Ch Acesso | Numeração |
 | --- | --- | --- | --- | --- | --- |
@@ -696,7 +700,7 @@ O campo Série da NF-e (id:B07) também é utilizado para auxiliar, juntamente c
 | CPF | Site SEFAZ | e-CNPJ da SEFAZ (procEmi=1), ou e-CPF do Emitente (procEmi=2) | 910- 919 | CPF do Emitente | Sequencial pelo CPF, controlado pela SEFAZ |
 | CPF | Aplicativo da Empresa | e-CPF do Emitente (procEmi&lt;&gt;1,2) | 920- 969 | CPF do Emitente | Sequencial por CPF, controlado pelo emitente |
 
-Importante comentar que normalmente o CNPJ define um único estabelecimento (uma única filial da empresa na UF), com um único endereço e uma única Inscrição Estadual.  No caso do Produtor Primário isto muda, e podem existir casos onde o mesmo CNPJ participa de vários Estabelecimentos (várias Inscrições Estaduais). Nestes casos, o CNPJ na Chave de Acesso pode não identificar uma única Inscrição Estadual na UF.  O mesmo ocorre para o Produtor Primário identificado pelo seu CPF, sendo mais comum ainda a participação do mesmo CPF em diferentes estabelecimentos (várias Inscrições Estaduais de Produtor Primário) na mesma UF.  Numeração da NF-e por Estabelecimento Rural (Inscrição Estadual)  No caso de Produtor Primário, Pessoa Física, na Chave de Acesso consta o CPF do Emitente, mas não consta a Inscrição Estadual.  Esta realidade traz uma dificuldade para poder gerenciar a numeração das NF-e por Inscrição Estadual, caso o CPF participe em vários estabelecimentos rurais.
+Importante comentar que normalmente o CNPJ define um único estabelecimento (uma única filial da empresa na UF), com um único endereço e uma única Inscrição Estadual. No caso do Produtor Primário isto muda, e podem existir casos onde o mesmo CNPJ participa de vários Estabelecimentos (várias Inscrições Estaduais). Nestes casos, o CNPJ na Chave de Acesso pode não identificar uma única Inscrição Estadual na UF. O mesmo ocorre para o Produtor Primário identificado pelo seu CPF, sendo mais comum ainda a participação do mesmo CPF em diferentes estabelecimentos (várias Inscrições Estaduais de Produtor Primário) na mesma UF. Numeração da NF-e por Estabelecimento Rural (Inscrição Estadual) No caso de Produtor Primário, Pessoa Física, na Chave de Acesso consta o CPF do Emitente, mas não consta a Inscrição Estadual. Esta realidade traz uma dificuldade para poder gerenciar a numeração das NF-e por Inscrição Estadual, caso o CPF participe em vários estabelecimentos rurais.
 
 Exemplificando, para o mesmo CPF, a NF-e número 1 pode ser autorizada por uma determinada Inscrição
 
@@ -717,9 +721,9 @@ Página 21 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-O GTIN é um padrão único internacional criado e administrado pela GS1, uma organização internacional multissetorial, neutra, sem fins lucrativos, que desenvolve e mantém padrões globais utilizados na comunicação empresarial. A GS1 é responsável a nível mundial pelo gerenciamento destes códigos, garantindo sua unicidade  Os GTIN são atribuídos para qualquer produto que pode ser precificado, pedido ou faturado em qualquer ponto da cadeia de suprimentos. O GTIN é utilizado para recuperar informação pré-definida e abrange desde as matérias primas até produtos acabados; podem ter o tamanho de 8, 12, 13 ou 14 dígitos, podem ser construídos utilizando uma destas quatro estruturas de numeração, que dependem da aplicação que será dada à codificação.
+O GTIN é um padrão único internacional criado e administrado pela GS1, uma organização internacional multissetorial, neutra, sem fins lucrativos, que desenvolve e mantém padrões globais utilizados na comunicação empresarial. A GS1 é responsável a nível mundial pelo gerenciamento destes códigos, garantindo sua unicidade Os GTIN são atribuídos para qualquer produto que pode ser precificado, pedido ou faturado em qualquer ponto da cadeia de suprimentos. O GTIN é utilizado para recuperar informação pré-definida e abrange desde as matérias primas até produtos acabados; podem ter o tamanho de 8, 12, 13 ou 14 dígitos, podem ser construídos utilizando uma destas quatro estruturas de numeração, que dependem da aplicação que será dada à codificação.
 
-2.2.9.1. Cadastro Centralizado de GTIN  O Cadastro Centralizado de GTIN (CCG) (NT 2017.001) é um banco de dados contendo um conjunto reduzido de informações dos produtos que possuem código GTIN, e funciona de forma integrada com o Cadastro Nacional de Produtos da GS1 (CNP), que é o cadastro mantido por esta organização.  Os produtos em circulação no mercado que possuem GTIN informado na NF-e terão esta informação validada contra o CCG, de acordo com o cronograma previsto na legislação. Portanto, os donos das marcas dos produtos que possuem GTIN deverão manter atualizados os dados cadastrais de seus produtos junto ao CNP (em cnp.gs1br.org/), de forma a manter atualizado o Cadastro Centralizado de GTIN.  As informações obrigatórias que devem estar no CCG são:
+2.2.9.1. Cadastro Centralizado de GTIN O Cadastro Centralizado de GTIN (CCG) (NT 2017.001) é um banco de dados contendo um conjunto reduzido de informações dos produtos que possuem código GTIN, e funciona de forma integrada com o Cadastro Nacional de Produtos da GS1 (CNP), que é o cadastro mantido por esta organização. Os produtos em circulação no mercado que possuem GTIN informado na NF-e terão esta informação validada contra o CCG, de acordo com o cronograma previsto na legislação. Portanto, os donos das marcas dos produtos que possuem GTIN deverão manter atualizados os dados cadastrais de seus produtos junto ao CNP (em cnp.gs1br.org/), de forma a manter atualizado o Cadastro Centralizado de GTIN. As informações obrigatórias que devem estar no CCG são:
 
 I. GTIN II. Marca III. Tipo GTIN (8, 12, 13 ou 14 posições) IV. Descrição do Produto V. Dados da classificação do produto (Segmento, Família, Classe e Subclasse/Bloco) VI. País – Principal Mercado de Destino VII. CEST (quando existir) VIII. NCM IX. Peso Bruto X. Unidade de Medida do Peso Bruto XI. Foto do produto
 
@@ -727,7 +731,9 @@ Caso o GTIN cadastrado seja de um agrupamento de produtos homogêneos (GTIN-14, 
 
 I. GTIN de nível inferior, também denominado GTIN contido ou item comercial contido II. Quantidade de Itens Contidos
 
-2.2.9.2. Manutenção do Cadastro Centralizado de GTIN  Os Ajustes SINIEF 07/05 e 19/16 dispõem que os sistemas autorizadores da NF-e e NFC-e deverão validar as informações de GTIN, devendo as notas serem rejeitadas quando não estiverem em conformidade com o CCG.  A Tabela 2-5 apresenta as principais validações efetuadas no CCG, que poderão levar à necessidade de correção, pelos donos de marca, do cadastro de GTIN no CNP-GS1:
+2.2.9.2. Manutenção do Cadastro Centralizado de GTIN Os Ajustes SINIEF 07/05 e 19/16 dispõem que os sistemas autorizadores da NF-e e NFC-e deverão validar as informações de GTIN, devendo as notas serem rejeitadas quando não estiverem em conformidade com o CCG. A Tabela 2-5 apresenta as principais validações efetuadas no CCG, que poderão levar à necessidade de correção, pelos donos de marca, do cadastro de GTIN no CNP-GS1:
+
+Tabela 2-5 – Principais Validações Efetuadas no CCG
 
 |  | Campo |  |  | Validação |  |
 | --- | --- | --- | --- | --- | --- |
@@ -751,9 +757,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 2.2.10. Responsável Técnico
 
-Responsável Técnico (NT 2018.005) é a empresa desenvolvedora ou a empresa responsável tecnicamente pelo sistema (software) de emissão de NF-e/NFC-e utilizado pelo contribuinte emitente. Essa informação será utilizada pelas Administrações Tributárias, principalmente na identificação de uso indevido3 do ambiente de autorização, viabilizando eventual contato das SEFAZ com os responsáveis técnicos.  Em caso de sistema emissão de NF-e de desenvolvimento próprio o responsável técnico é o próprio contribuinte.  Código de Segurança do Responsável Técnico – CSRT  A critério da UF, para os estados que exigem o credenciamento de software emissor de DF-e, poderá ser exigido um código de segurança para a empresa desenvolvedora do software, denominado Código de Segurança do Responsável Técnico –  CSRT.  O CSRT corresponde a um código de segurança alfanumérico (16 a 36 bytes) de conhecimento apenas da Secretaria da Fazenda da Unidade Federada do emitente e da empresa responsável pelo sistema emissor de DF-e.  A fim de garantir maior segurança no processo de emissão da NF-e e NFC-e, foi incluído o campo “hashCSRT” no grupo de identificação do responsável técnico. Este hash é gerado a partir da concatenação do CSRT da empresa com a chave de acesso da NF-e/NFC-e. Desta forma será possível garantir a autoria do software emissor da NF-e/NFC-e, pois, somente a empresa desenvolvedora do software e o Fisco conhecem o valor válido do CSRT utilizado para a geração do “hashCSRT”.  Deverá ser utilizado o algoritmo SHA-1 para a geração do hash.
+Responsável Técnico (NT 2018.005) é a empresa desenvolvedora ou a empresa responsável tecnicamente pelo sistema (software) de emissão de NF-e/NFC-e utilizado pelo contribuinte emitente. Essa informação será utilizada pelas Administrações Tributárias, principalmente na identificação de uso indevido3 do ambiente de autorização, viabilizando eventual contato das SEFAZ com os responsáveis técnicos. Em caso de sistema emissão de NF-e de desenvolvimento próprio o responsável técnico é o próprio contribuinte. Código de Segurança do Responsável Técnico – CSRT A critério da UF, para os estados que exigem o credenciamento de software emissor de DF-e, poderá ser exigido um código de segurança para a empresa desenvolvedora do software, denominado Código de Segurança do Responsável Técnico – CSRT. O CSRT corresponde a um código de segurança alfanumérico (16 a 36 bytes) de conhecimento apenas da Secretaria da Fazenda da Unidade Federada do emitente e da empresa responsável pelo sistema emissor de DF-e. A fim de garantir maior segurança no processo de emissão da NF-e e NFC-e, foi incluído o campo “hashCSRT” no grupo de identificação do responsável técnico. Este hash é gerado a partir da concatenação do CSRT da empresa com a chave de acesso da NF-e/NFC-e. Desta forma será possível garantir a autoria do software emissor da NF-e/NFC-e, pois, somente a empresa desenvolvedora do software e o Fisco conhecem o valor válido do CSRT utilizado para a geração do “hashCSRT”. Deverá ser utilizado o algoritmo SHA-1 para a geração do hash.
 
-2.2.10.1. Fornecimento do CSRT  O processo de fornecimento do CSRT para o Responsável Técnico será feito por meio de página web específica da Secretaria da Fazenda da UF de cada emissor. Por meio desta página, o Responsável Técnico deverá solicitar, consultar ou revogar o CSRT. A critério da UF, poderá o CSRT ser fornecido também por Web Service. Cada unidade federada que tenha a intenção de utilizar este código deverá publicar como os contribuintes nela estabelecidos deverão obtê-lo.
+2.2.10.1. Fornecimento do CSRT O processo de fornecimento do CSRT para o Responsável Técnico será feito por meio de página web específica da Secretaria da Fazenda da UF de cada emissor. Por meio desta página, o Responsável Técnico deverá solicitar, consultar ou revogar o CSRT. A critério da UF, poderá o CSRT ser fornecido também por Web Service. Cada unidade federada que tenha a intenção de utilizar este código deverá publicar como os contribuintes nela estabelecidos deverão obtê-lo.
 
 3 Item 4.3.8.
 
@@ -766,11 +772,11 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Será possível solicitar somente cinco CSRT por UF. Todavia, se a empresa necessitar de um sexto CSRT deverá indicar, previamente, qual dos outros CSRT válidos deseja revogar, uma vez que a empresa desenvolvedora do software poderá ter simultaneamente, no máximo, 5 CSRT válidos.
 
-2.2.10.2. Geração do hashCSRT  Os passos para a geração do “hashCSRT” estão descritos a seguir:  Passo 1: Concatenar o CSRT com a chave de acesso da NF-e/NFC-e que está sendo emitida. Passo 2: Aplicar o algoritmo SHA-1 sobre o resultado da concatenação do passo 1, resultando em um string de 20 bytes hexadecimais. Passo 3: Converter o resultado do passo anterior para Base64, resultando em uma string de 28 caracteres Passo 4: Montar o grupo de identificação da empresa desenvolvedora do software (tag: infRespTec), com a tag “idCSRT” o identificador
+2.2.10.2. Geração do hashCSRT Os passos para a geração do “hashCSRT” estão descritos a seguir: Passo 1: Concatenar o CSRT com a chave de acesso da NF-e/NFC-e que está sendo emitida. Passo 2: Aplicar o algoritmo SHA-1 sobre o resultado da concatenação do passo 1, resultando em um string de 20 bytes hexadecimais. Passo 3: Converter o resultado do passo anterior para Base64, resultando em uma string de 28 caracteres Passo 4: Montar o grupo de identificação da empresa desenvolvedora do software (tag: infRespTec), com a tag “idCSRT” o identificador
 
 do CSRT utilizado para a geração do hash e a tag “hashCSRT” o resultado do passo 3
 
-2.2.10.3. Exemplo do hashCSRT  Considere a situação hipotética de emissão de uma NF-e, e os parâmetros a serem utilizado no cálculo do “hashCSRT” são:
+2.2.10.3. Exemplo do hashCSRT Considere a situação hipotética de emissão de uma NF-e, e os parâmetros a serem utilizado no cálculo do “hashCSRT” são:
 
 • Chave de Acesso: 41180678393592000146558900000006041028190697 • CSRT: G8063VRTNDMO886SFNK5LDUDEI24XJ22YIPO • idCSRT: 01
 
@@ -778,7 +784,7 @@ o Passo 1: Concatenar o CSRT com a chave de acesso da NF-e/NFC-e que está sendo
 
 emitida.
 
-Resultado: G8063VRTNDMO886SFNK5LDUDEI24XJ22YIPO41180678393592000146558900000006041028190697   o Passo 2: Aplicar o algoritmo SHA-1 sobre o resultado da concatenação do passo 1, gerando
+Resultado: G8063VRTNDMO886SFNK5LDUDEI24XJ22YIPO41180678393592000146558900000006041028190697 o Passo 2: Aplicar o algoritmo SHA-1 sobre o resultado da concatenação do passo 1, gerando
 
 uma string de 40 caracteres em hexadecimal.
 
@@ -811,11 +817,11 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Considerando a necessidade de atualizações constantes que virão durante e depois da COVID-19 as UF que utilizam essa tabela e respectivas Regras de Validação, disponibilizarão endereços eletrônicos em suas páginas contendo as respectivas tabelas para download, a partir da data de publicação dessa versão da NT 2019.001.
 
-2.2.11.1. Arquivo no Portal Nacional da NF-e contendo os endereços das tabelas de “cBenef x CST” das UF:  Na área “Diversos” da aba “Documentos” no Portal Nacional da NF-e, consta o arquivo contendo os endereços onde estão disponibilizadas as Tabelas de “cBenef x CST” nos portais das Secretarias de Fazenda que implantaram o código de benefício fiscal.
+2.2.11.1. Arquivo no Portal Nacional da NF-e contendo os endereços das tabelas de “cBenef x CST” das UF: Na área “Diversos” da aba “Documentos” no Portal Nacional da NF-e, consta o arquivo contendo os endereços onde estão disponibilizadas as Tabelas de “cBenef x CST” nos portais das Secretarias de Fazenda que implantaram o código de benefício fiscal.
 
 2.2.12. Cadastro Centralizado de Contribuintes (CCC)
 
-As SEFAZ mantêm um cadastrado centralizado de todos os contribuintes da sua UF, no qual é possível cadastrar não somente contribuintes pessoa jurídica, com seu CNPJ e a respectiva Inscrição Estadual, mas também contribuintes pessoa física, com seu CPF e a respectiva Inscrição Estadual.  O CCC é utilizado para:
+As SEFAZ mantêm um cadastrado centralizado de todos os contribuintes da sua UF, no qual é possível cadastrar não somente contribuintes pessoa jurídica, com seu CNPJ e a respectiva Inscrição Estadual, mas também contribuintes pessoa física, com seu CPF e a respectiva Inscrição Estadual. O CCC é utilizado para:
 
 • Verificação se a IE do destinatário existe na UF de destino (operação interestadual), se o contribuinte está habilitado e se o CNPJ informado está vinculado com a IE informada, para qualquer um dos ambientes de autorização (SEFAZ Autorizadora ou SEFAZ Virtual);
 
@@ -827,7 +833,7 @@ Este cadastro do CCC é utilizado também como local único de informações sob
 
 2.3.1. Autorização de Uso
 
-A empresa emissora de NF-e gera um arquivo eletrônico contendo as informações da operação comercial, o qual deverá ser assinado digitalmente, transformando este arquivo em um documento eletrônico nos termos da legislação brasileira, de maneira a garantir a integridade dos dados e a autoria do emissor.  Este arquivo eletrônico será transmitido pela Internet para a Secretaria de Fazenda, Finanças ou Tributação da unidade federada de jurisdição do contribuinte emitente, a qual, após verificar a integridade formal, devolverá um protocolo de recebimento denominado “Autorização de Uso”, sem o qual não poderá haver o trânsito da mercadoria, ressalvados os casos previstos na legislação para a hipótese de haver problemas técnicos na comunicação do contribuinte com aplicação autorizadora.  Após a Autorização de Uso, que transforma o documento eletrônico no Documento Fiscal denominado Nota Fiscal Eletrônica, a Secretaria de Fazenda Estadual disponibilizará consulta, através da Internet, para o destinatário e outros legítimos interessados, que conheçam a chave de acesso do documento eletrônico.  Este mesmo arquivo da NF-e será ainda transmitido para:
+A empresa emissora de NF-e gera um arquivo eletrônico contendo as informações da operação comercial, o qual deverá ser assinado digitalmente, transformando este arquivo em um documento eletrônico nos termos da legislação brasileira, de maneira a garantir a integridade dos dados e a autoria do emissor. Este arquivo eletrônico será transmitido pela Internet para a Secretaria de Fazenda, Finanças ou Tributação da unidade federada de jurisdição do contribuinte emitente, a qual, após verificar a integridade formal, devolverá um protocolo de recebimento denominado “Autorização de Uso”, sem o qual não poderá haver o trânsito da mercadoria, ressalvados os casos previstos na legislação para a hipótese de haver problemas técnicos na comunicação do contribuinte com aplicação autorizadora. Após a Autorização de Uso, que transforma o documento eletrônico no Documento Fiscal denominado Nota Fiscal Eletrônica, a Secretaria de Fazenda Estadual disponibilizará consulta, através da Internet, para o destinatário e outros legítimos interessados, que conheçam a chave de acesso do documento eletrônico. Este mesmo arquivo da NF-e será ainda transmitido para:
 
 • a Receita Federal, que é o repositório nacional de todas as NF-e emitidas com modelo 55;
 
@@ -844,13 +850,13 @@ Para acompanhar o trânsito da mercadoria deve ser impressa a representação gr
 
 2.3.2. Modalidades de Emissão
 
-Os Ajustes SINIEF 07/05 e 19/16 e as legislações específicas de cada UF disciplinam e detalham as modalidades de emissão de NF-e que serão descritos de forma simplificada a seguir.  Em um cenário de falha que impossibilite a emissão da NF-e na modalidade normal, o emissor poderá escolher a modalidade de emissão de contingência que lhe for mais conveniente, ou aguardar a regularização da situação para voltar a emitir a NF-e na modalidade normal.  Como não existe precedência ou hierarquia nas modalidades de emissão da NF-e em contingência, o emissor pode adotar uma, algumas ou todas as modalidades que tiver à sua disposição, ou não adotá-las.
+Os Ajustes SINIEF 07/05 e 19/16 e as legislações específicas de cada UF disciplinam e detalham as modalidades de emissão de NF-e que serão descritos de forma simplificada a seguir. Em um cenário de falha que impossibilite a emissão da NF-e na modalidade normal, o emissor poderá escolher a modalidade de emissão de contingência que lhe for mais conveniente, ou aguardar a regularização da situação para voltar a emitir a NF-e na modalidade normal. Como não existe precedência ou hierarquia nas modalidades de emissão da NF-e em contingência, o emissor pode adotar uma, algumas ou todas as modalidades que tiver à sua disposição, ou não adotá-las.
 
-2.3.2.1. Emissão Normal  O processo de emissão normal é a situação desejada e mais adequada para o emissor, pois é a situação em que todos os recursos necessários para a emissão da NF-e estão operacionais e a autorização de uso da NF-e é concedida normalmente pela SEFAZ.  Nesta situação a emissão das NF-e é realizada normalmente, sendo que os respectivos documentos auxiliares somente podem ser gerados após o o contribuinte ter recebido a autorização de uso.
+2.3.2.1. Emissão Normal O processo de emissão normal é a situação desejada e mais adequada para o emissor, pois é a situação em que todos os recursos necessários para a emissão da NF-e estão operacionais e a autorização de uso da NF-e é concedida normalmente pela SEFAZ. Nesta situação a emissão das NF-e é realizada normalmente, sendo que os respectivos documentos auxiliares somente podem ser gerados após o o contribuinte ter recebido a autorização de uso.
 
-2.3.2.2. Contingência  A obtenção da autorização de uso da NF-e é um processo que envolve diversos recursos de infraestrutura, hardware e software. O mau funcionamento ou a indisponibilidade de qualquer um destes recursos pode prejudicar o processo de autorização da NF-e, com reflexos nos negócios do emissor da NF-e, que fica impossibilitado de obter a prévia autorização de uso da NF-e exigida na legislação para a emissão do DANFE para acompanhar a circulação da mercadoria.  A alta disponibilidade é uma das premissas básicas do sistema da NF-e e os sistemas de recepção de NF-e das UF foram construídos para funcionar em regime de 24x7. Contudo, existem diversos outros componentes do sistema que podem apresentar falhas e comprometer a disponibilidade dos serviços, exigindo alternativas de emissão da NF-e em contingência.  As opções de contingência variam de acordo com o modelo do documento e estão detalhadas em manuais específicos:
+2.3.2.2. Contingência A obtenção da autorização de uso da NF-e é um processo que envolve diversos recursos de infraestrutura, hardware e software. O mau funcionamento ou a indisponibilidade de qualquer um destes recursos pode prejudicar o processo de autorização da NF-e, com reflexos nos negócios do emissor da NF-e, que fica impossibilitado de obter a prévia autorização de uso da NF-e exigida na legislação para a emissão do DANFE para acompanhar a circulação da mercadoria. A alta disponibilidade é uma das premissas básicas do sistema da NF-e e os sistemas de recepção de NF-e das UF foram construídos para funcionar em regime de 24x7. Contudo, existem diversos outros componentes do sistema que podem apresentar falhas e comprometer a disponibilidade dos serviços, exigindo alternativas de emissão da NF-e em contingência. As opções de contingência variam de acordo com o modelo do documento e estão detalhadas em manuais específicos:
 
-• MOC – Anexo IV – Manual de Contingência NF-e • MOC – Anexo V  – Manual de Contingência NFC-e
+• MOC – Anexo IV – Manual de Contingência NF-e • MOC – Anexo V – Manual de Contingência NFC-e
 
 Página 26 / 150
 
@@ -861,7 +867,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 3. Eventos
 
-Um evento é o registro de uma ocorrência relacionada com um documento fiscal eletrônico.  O evento pode modificar a situação do documento (por exemplo autorização de uso, cancelamento) ou simplesmente dar ciência sobre um acontecimento relacionado com o documento, sem modificar a sua situação (por exemplo carta de correção, registro de passagem).  O Sistema de Registro de Eventos da NF-e (SRE) é o modelo genérico que permite o registro da ocorrência por ator que pratica ou recepciona qualquer ocorrência que tenha vinculação ou interesse para a NF-e. A autorização de uso também é considerada um evento da NF-e, ainda que sua estrutura seja diferente dos demais eventos.  Os eventos são mensagens no formato XML gerados pela aplicação do contribuinte, por meio dos serviços oferecidos no Portal da Secretaria de Fazenda interessada ou por órgão público que realize atos relacionados com uma NF-e. O autor da assinatura da mensagem XML do evento pode ser o emissor da NF-e, o destinatário da NF-e ou o órgão que gerou o evento.  Os serviços para registro de eventos que não sejam de geração automática pelo sistema da NF-e são disponibilizados pelo Ambientes Autorizadores através de Web Service de processamento síncrono, e um evento é propagado automaticamente para os demais atores relacionados com este evento pelo mecanismo dos Fiscos de compartilhamento de documentos fiscais eletrônicos descrito no Capítulo 6.  Existe um único Web Service com a funcionalidade de tratar eventos de forma genérica, para facilitar a criação de novos eventos sem a necessidade de criação de novos serviços, e com poucas alterações na aplicação de Registro de Eventos do Ambiente Autorizador.  O registro de um evento normalmente requer a existência no Ambiente Autorizador da NF-e à qual o evento se refere; contudo, alguns tipos de eventos podem ser registrados sem que exista a NF-e na base de dados do autorizador, em conformidade com as regras de negócio estabelecidas para estes eventos (por exemplo, o evento prévio de emissão em contingência evidentemente deve poder ser registrado para uma NF-e que ainda não tenha sido transmitida).  O modelo de mensagem de registro de evento possui o seguinte conjunto mínimo de informações comuns:
+Um evento é o registro de uma ocorrência relacionada com um documento fiscal eletrônico. O evento pode modificar a situação do documento (por exemplo autorização de uso, cancelamento) ou simplesmente dar ciência sobre um acontecimento relacionado com o documento, sem modificar a sua situação (por exemplo carta de correção, registro de passagem). O Sistema de Registro de Eventos da NF-e (SRE) é o modelo genérico que permite o registro da ocorrência por ator que pratica ou recepciona qualquer ocorrência que tenha vinculação ou interesse para a NF-e. A autorização de uso também é considerada um evento da NF-e, ainda que sua estrutura seja diferente dos demais eventos. Os eventos são mensagens no formato XML gerados pela aplicação do contribuinte, por meio dos serviços oferecidos no Portal da Secretaria de Fazenda interessada ou por órgão público que realize atos relacionados com uma NF-e. O autor da assinatura da mensagem XML do evento pode ser o emissor da NF-e, o destinatário da NF-e ou o órgão que gerou o evento. Os serviços para registro de eventos que não sejam de geração automática pelo sistema da NF-e são disponibilizados pelo Ambientes Autorizadores através de Web Service de processamento síncrono, e um evento é propagado automaticamente para os demais atores relacionados com este evento pelo mecanismo dos Fiscos de compartilhamento de documentos fiscais eletrônicos descrito no Capítulo 6. Existe um único Web Service com a funcionalidade de tratar eventos de forma genérica, para facilitar a criação de novos eventos sem a necessidade de criação de novos serviços, e com poucas alterações na aplicação de Registro de Eventos do Ambiente Autorizador. O registro de um evento normalmente requer a existência no Ambiente Autorizador da NF-e à qual o evento se refere; contudo, alguns tipos de eventos podem ser registrados sem que exista a NF-e na base de dados do autorizador, em conformidade com as regras de negócio estabelecidas para estes eventos (por exemplo, o evento prévio de emissão em contingência evidentemente deve poder ser registrado para uma NF-e que ainda não tenha sido transmitida). O modelo de mensagem de registro de evento possui o seguinte conjunto mínimo de informações comuns:
 
 • Identificação do autor do registro; • Identificação do evento; • Identificação da NF-e vinculada; • Informações específicas do evento; • Assinatura digital da mensagem.
 
@@ -878,13 +884,15 @@ O Pacote de Liberação de schemas da NF-e4 contém o leiaute da parte genérica
 
 3.1. Tipos de Evento
 
-Os eventos da NF-e modelo 55 encontram-se regrados na Cláusula décima quinta-A do Ajuste SINIEF 07/05. Destes, a Cláusula décima terceira do Ajuste SINIEF 19/16 regra para a NFC-e modelo 65 somente o Cancelamento e o Evento Prévio de Emissão em Contingência.  Os eventos atualmente implementados no sistema da NF-e, divididos conforme a responsabilidade pelo seu respectivo registro são:
+Os eventos da NF-e modelo 55 encontram-se regrados na Cláusula décima quinta-A do Ajuste SINIEF 07/05. Destes, a Cláusula décima terceira do Ajuste SINIEF 19/16 regra para a NFC-e modelo 65 somente o Cancelamento e o Evento Prévio de Emissão em Contingência. Os eventos atualmente implementados no sistema da NF-e, divididos conforme a responsabilidade pelo seu respectivo registro são:
 
 • Eventos Registrados pelo Emitente; • Eventos Registrados pelo Destinatário; • Eventos Registrados pelo Fisco Emitente; • Eventos Registrados como resultado da propagação de informações resultantes de eventos registrados em outros documentos; e • Eventos Registrados por Outros Órgãos.
 
-Os itens a seguir na presente seção detalham mais informações sobre cada um dos eventos da NF-e modelo 55, sendo que os eventos que necessitam um detalhamento mais específico são tratados em seções separadas do presente capítulo.  Novos eventos poderão ser criados por meio de Notas Técnicas, antes de serem inseridos em uma próxima versão deste Manual.
+Os itens a seguir na presente seção detalham mais informações sobre cada um dos eventos da NF-e modelo 55, sendo que os eventos que necessitam um detalhamento mais específico são tratados em seções separadas do presente capítulo. Novos eventos poderão ser criados por meio de Notas Técnicas, antes de serem inseridos em uma próxima versão deste Manual.
 
 3.1.1. Eventos Registrados pelo Emitente
+
+Tabela 3-1 – Eventos Registrados pelo Emitente
 
 | Tipo | Nome | * | Descrição | Criado por | Seção |
 | --- | --- | --- | --- | --- | --- |
@@ -910,11 +918,13 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | 111503 | Cancelamento de Pedido de Prorrogação 2º prazo |  | Cancelamento do evento 111501 • Implementação a critério da UF |  |  |
 | 110150 | Ator interessado na NF-e – Transportador |  | Permite que o Emitente informe a identificação do Transportador a qualquer momento, como uma das pessoas autorizadas a acessar o XML da NF-e. | NT 2020.007 | - |
 
-* Inciso do parágrafo I da Cláusula décima quinta-A do Ajuste SINIEF 07/05.  O evento “Registro de Saída”, previsto no Inc. VIII do parágrafo I da Cláusula décima quinta-A do Ajuste SINIEF 07/05, não é mais utilizado, tendo sua funcionalidade sido substituída pelos diversos outros eventos que evidenciam a circulação efetiva da mercadoria.
+* Inciso do parágrafo I da Cláusula décima quinta-A do Ajuste SINIEF 07/05. O evento “Registro de Saída”, previsto no Inc. VIII do parágrafo I da Cláusula décima quinta-A do Ajuste SINIEF 07/05, não é mais utilizado, tendo sua funcionalidade sido substituída pelos diversos outros eventos que evidenciam a circulação efetiva da mercadoria.
 
 3.1.2. Eventos Registrados pelo Destinatário
 
 Qualquer destinatário pode manifestar-se com respeito às informações registradas em uma NF-e; o item 3.2.3 apresenta o detalhamento das operações em que existe a obrigatoriedade para o destinatário registrar sua manifestação.
+
+Tabela 3-2 – Eventos Registrados pelo Destinatário
 
 | Tipo | Nome | * | Descrição | Criado por | Seção |
 | --- | --- | --- | --- | --- | --- |
@@ -926,6 +936,8 @@ Qualquer destinatário pode manifestar-se com respeito às informações registr
 * Inciso do parágrafo I da Cláusula décima quinta-A do Ajuste SINIEF 07/05.
 
 3.1.3. Eventos Registrados pelo Fisco
+
+Tabela 3-3 – Eventos Registrados pelo Fisco
 
 | Tipo | Nome | * | Descrição | Criado por |
 | --- | --- | --- | --- | --- |
@@ -960,9 +972,13 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | 500101 | Cancelamento Evento Fisco 500100 | XV | Cancelamento Evento Fisco 500100 | BT 2016.003 |
 | 500105 | Cancelamento Evento Fisco 500104 | XV | Cancelamento Evento Fisco 500104 | BT 2016.003 |
 
+* Inciso do parágrafo I da Cláusula décima quinta-A do Ajuste SINIEF 07/05.
+
 3.1.4. Eventos Propagados Automaticamente
 
 Os eventos listados na Tabela 3-4 são registrados automaticamente pelo Ambiente Nacional da NF- e, para propagar informações resultantes de eventos registrados em outros documentos.
+
+Tabela 3-4 – Eventos Registrados Automaticamente pelo Ambiente Nacional
 
 | Tipo | Nome | * | Descrição | Criado por |
 | --- | --- | --- | --- | --- |
@@ -972,10 +988,11 @@ Os eventos listados na Tabela 3-4 são registrados automaticamente pelo Ambiente
 | 610511 | Cancelamento Registro de Passagem MDF-e |  | Cancelamento do evento 610511 |  |
 | 610514 | Registro de Passagem MDF-e com CT-e |  | Registro de Passagem do MDF-e no Posto Fiscal, propagado pelo Ambiente Nacional. • A Chave de Acesso da NF-e está vinculada a um CT-e citado no MDF-e |  |
 | 610515 | Cancelamento Registro de Passagem MDF-e com CT- e |  | Cancelamento do evento 610514 |  |
-| 610550 | Registro Passagem NF-e BRId |  | Registro de Passagem do MDF-e, capturado por antenas do Projeto Brasil ID. • Evento eliminado (BT 2017.002), substituído pelo Registro de Passagem Automático MDF-e | BT 2013.003 BT 2014.003 BT 2017.002 |
+| 610550 | Registro Passagem NF-e BRId |  | ~~Registro de Passagem do MDF-e, capturado por~~ ~~antenas do Projeto Brasil ID.~~ • Evento eliminado (BT 2017.002), substituído pelo Registro de Passagem Automático MDF-e | ~~BT 2013.003~~ ~~BT 2014.003~~ BT 2017.002 |
 
 Página 30 / 150
 
+> **Riscado no original (texto retirado nesta versão):** 610550 Registro Passagem NF-e BRId · Registro de Passagem do MDF-e, capturado por · antenas do Projeto Brasil ID. · BT 2013.003 · BT 2014.003
 
 <!-- página 31 -->
 
@@ -992,7 +1009,11 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | 610614 | MDF-e Autorizado com CT-e | XIV | Evento que documenta na NF-e a ocorrência de MDF-e autorizado. • A Chave de Acesso da NF-e está vinculada a um CT-e citado no MDF-e. | BT 2017.002 |
 | 610615 | Cancelamento do MDF-e Autorizado com CT-e |  | Cancelamento do evento 610615 |  |
 
+* Inciso do parágrafo I da Cláusula décima quinta-A do Ajuste SINIEF 07/05.
+
 3.1.5. Eventos Registrados por Outros Órgãos
+
+Tabela 3-5 – Eventos Registrados por Outros Órgãos
 
 | Tipo | Nome |  | Descrição | Criado por |
 | --- | --- | --- | --- | --- |
@@ -1009,7 +1030,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Os eventos de manifestação do destinatário são:
 
-3.2.1.1. Confirmação da Operação  O evento de “Confirmação da Operação” pelo destinatário confirma a operação e o recebimento da mercadoria (para as operações com circulação de mercadoria). Se ocorrer a devolução total ou parcial das mercadorias, além do procedimento atual de geração da Nota Fiscal de devolução, também poderá ser comandado o evento da “Confirmação da Operação”.
+3.2.1.1. Confirmação da Operação O evento de “Confirmação da Operação” pelo destinatário confirma a operação e o recebimento da mercadoria (para as operações com circulação de mercadoria). Se ocorrer a devolução total ou parcial das mercadorias, além do procedimento atual de geração da Nota Fiscal de devolução, também poderá ser comandado o evento da “Confirmação da Operação”.
 
 Página 31 / 150
 
@@ -1018,15 +1039,15 @@ Página 31 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-O registro deste evento libera a possibilidade da empresa efetuar o download da NF-e, conforme especificado no “Serviço de Distribuição”.  Nota: Após a Confirmação da Operação pelo destinatário, a empresa emitente fica automaticamente impedida de cancelar a NF-e.
+O registro deste evento libera a possibilidade da empresa efetuar o download da NF-e, conforme especificado no “Serviço de Distribuição”. Nota: Após a Confirmação da Operação pelo destinatário, a empresa emitente fica automaticamente impedida de cancelar a NF-e.
 
-3.2.1.2. Desconhecimento da Operação  Uma empresa pode ficar sabendo das operações destinadas a um determinado CNPJ/CPF consultando o “Serviço de Consulta da Relação de Documentos Destinados” ao seu CNPJ/CPF. O evento de “Desconhecimento da Operação” permite ao destinatário informar o seu desconhecimento de uma determinada operação que conste nesta relação, por exemplo.
+3.2.1.2. Desconhecimento da Operação Uma empresa pode ficar sabendo das operações destinadas a um determinado CNPJ/CPF consultando o “Serviço de Consulta da Relação de Documentos Destinados” ao seu CNPJ/CPF. O evento de “Desconhecimento da Operação” permite ao destinatário informar o seu desconhecimento de uma determinada operação que conste nesta relação, por exemplo.
 
-3.2.1.3. Operação não Realizada  Em algumas situações, a empresa destinatária informa que a operação não foi realizada (com Recusa de Recebimento da mercadoria e outros motivos), não cabendo neste caso a emissão de uma Nota Fiscal de devolução. Este evento permite o registro da declaração de Operação não Realizada pelo destinatário, permitindo também a informação complementar da justificativa desta informação.
+3.2.1.3. Operação não Realizada Em algumas situações, a empresa destinatária informa que a operação não foi realizada (com Recusa de Recebimento da mercadoria e outros motivos), não cabendo neste caso a emissão de uma Nota Fiscal de devolução. Este evento permite o registro da declaração de Operação não Realizada pelo destinatário, permitindo também a informação complementar da justificativa desta informação.
 
-3.2.1.4. Evento de “Ciência da Operação ou Ciência da Emissão”  Neste evento, o destinatário declara ter ciência sobre uma determinada operação destinada ao seu CNPJ ou CPF, mas não possui elementos suficientes para apresentar a sua manifestação conclusiva sobre a operação citada.  O evento de “Ciência da Emissão” é um evento opcional e pode ser evitado, já que normalmente o destinatário da NF-e deve possuir o arquivo XML da NF-e enviado e/ou disponibilizado pelo emitente.  Após um período determinado, todas as operações com “Ciência da Emissão” deverão obrigatoriamente ter a manifestação final do destinatário declarada em um dos eventos de Confirmação da Operação, Desconhecimento ou Operação não Realizada.
+3.2.1.4. Evento de “Ciência da Operação ou Ciência da Emissão” Neste evento, o destinatário declara ter ciência sobre uma determinada operação destinada ao seu CNPJ ou CPF, mas não possui elementos suficientes para apresentar a sua manifestação conclusiva sobre a operação citada. O evento de “Ciência da Emissão” é um evento opcional e pode ser evitado, já que normalmente o destinatário da NF-e deve possuir o arquivo XML da NF-e enviado e/ou disponibilizado pelo emitente. Após um período determinado, todas as operações com “Ciência da Emissão” deverão obrigatoriamente ter a manifestação final do destinatário declarada em um dos eventos de Confirmação da Operação, Desconhecimento ou Operação não Realizada.
 
-3.2.1.5. Sobre a mudança da Manifestação do Destinatário  O destinatário poderá enviar uma única mensagem de Confirmação da Operação, Desconhecimento da Operação ou Operação não Realizada, valendo apenas a última mensagem registrada. Exemplo: o destinatário pode desconhecer uma operação que havia confirmado inicialmente ou confirmar uma operação que havia desconhecido inicialmente.  O evento de “Ciência da Emissão” não configura a manifestação final do destinatário, portanto não cabe o registro deste evento após a manifestação final do destinatário.  Os demais eventos representam uma manifestação conclusiva do destinatário sobre a operação representada pela NF-e.
+3.2.1.5. Sobre a mudança da Manifestação do Destinatário O destinatário poderá enviar uma única mensagem de Confirmação da Operação, Desconhecimento da Operação ou Operação não Realizada, valendo apenas a última mensagem registrada. Exemplo: o destinatário pode desconhecer uma operação que havia confirmado inicialmente ou confirmar uma operação que havia desconhecido inicialmente. O evento de “Ciência da Emissão” não configura a manifestação final do destinatário, portanto não cabe o registro deste evento após a manifestação final do destinatário. Os demais eventos representam uma manifestação conclusiva do destinatário sobre a operação representada pela NF-e.
 
 3.2.2. Como operacionalizar a Manifestação do Destinatário
 
@@ -1039,9 +1060,24 @@ Página 32 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-3.2.2.1. Por Meio de Web Services  A NT 2012.002 especifica a possibilidade de Manifestação do Destinatário utilizando os diferentes serviços (Web Services) disponibilizados para este fim.  Com esta alternativa, uma empresa destinatária pode automatizar seus processos de controle, recebendo a relação de Chaves de Acesso destinadas à sua empresa, podendo também registrar os seus eventos de Manifestação do Destinatário de forma automatizada.  Se for de seu interesse, a empresa pode também buscar de forma automática o XML da NF-e em que ela é destinatária.  Nota: Estes Web Services estão disponibilizados no Ambiente Nacional para todas as UF.
+3.2.2.1. Por Meio de Web Services A NT 2012.002 especifica a possibilidade de Manifestação do Destinatário utilizando os diferentes serviços (Web Services) disponibilizados para este fim. Com esta alternativa, uma empresa destinatária pode automatizar seus processos de controle, recebendo a relação de Chaves de Acesso destinadas à sua empresa, podendo também registrar os seus eventos de Manifestação do Destinatário de forma automatizada. Se for de seu interesse, a empresa pode também buscar de forma automática o XML da NF-e em que ela é destinatária. Nota: Estes Web Services estão disponibilizados no Ambiente Nacional para todas as UF.
 
-3.2.2.2. Por Meio de Consulta no Portal Nacional  O Portal Nacional da NF-e (https://www.nfe.fazenda.gov.br) viabiliza também o serviço de consulta às Chaves de Acesso destinadas a uma empresa, dando a possibilidade de manifestação do destinatário para cada Chave de Acesso relacionada.  A consulta deve ser feita com o Certificado Digital da empresa no menu “Serviços”, na operação de “Manifestação Destinatário”.  Como citado acima, no No menu “Serviços”, “Manifestação Destinatário” do Portal Nacional da NF-e (https://www.nfe.fazenda.gov.br) é disponibilizada a opção de realizar a manifestação por chave de acesso ou por NSU (Número Sequencial Único), sendo obrigatório o uso de Certificado Digital do destinatário. Nas telas a seguir será acrescida também a opção de informar o CPF para permitir a manifestação por Pessoa Física.  Tela 1: Manifestação do destinatário por chave de acesso
+3.2.2.2. Por Meio de Consulta no Portal Nacional O Portal Nacional da NF-e (https://www.nfe.fazenda.gov.br) viabiliza também o serviço de consulta às Chaves de Acesso destinadas a uma empresa, dando a possibilidade de manifestação do destinatário para cada Chave de Acesso relacionada. A consulta deve ser feita com o Certificado Digital da empresa no menu “Serviços”, na operação de “Manifestação Destinatário”. Como citado acima, no No menu “Serviços”, “Manifestação Destinatário” do Portal Nacional da NF-e (https://www.nfe.fazenda.gov.br) é disponibilizada a opção de realizar a manifestação por chave de acesso ou por NSU (Número Sequencial Único), sendo obrigatório o uso de Certificado Digital do destinatário. Nas telas a seguir será acrescida também a opção de informar o CPF para permitir a manifestação por Pessoa Física. Tela 1: Manifestação do destinatário por chave de acesso
+
+<!-- figura f002609771bc -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Tela: Manifestação do Destinatário com a chave de acesso, certificado de CNPJ
+>
+> "Escolha uma opção abaixo para realizar a Manifestação do Destinatário."
+>
+> - Opções: "Tenho a Chave de Acesso" (marcada) e "Não tenho a Chave de Acesso".
+> - CNPJ: `99999999` / `9999-99` (dois campos, preenchidos e bloqueados).
+> - Chave de Acesso: campo vazio.
+> - Realizar manifestação: lista, em "Selecione uma opção".
+> - Justificativa: campo vazio.
+> - Botão OK.
 
 Tela 2: Manifestação do destinatário por NSU (Número Sequencial Único)
 
@@ -1052,9 +1088,73 @@ Página 33 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
+<!-- figura 145ffeadfca3 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Manifestação do Destinatário, consulta sem a chave de acesso
+>
+> Tela do portal para localizar NF-e e realizar a Manifestação do Destinatário, com a opção "Não tenho a Chave de Acesso" marcada.
+>
+> Texto do alto: "Escolha uma opção abaixo para realizar a Manifestação do Destinatário."
+>
+> Campos, em ordem:
+>
+> - Opção (marcar uma): "Tenho a Chave de Acesso" ou "Não tenho a Chave de Acesso" (marcada).
+> - CNPJ: dois campos separados por "/".
+> - NSU: campo de texto.
+> - Pesquisar: lista, com "Todas as NF-e" selecionada.
+> - Emissor da NF-e: lista, com "Todos os emitentes" selecionada.
+>
+> Botão: "Pesquisar".
+>
+> Observações:
+>
+> 1. O resultado desta consulta contempla apenas as NF-e destinadas ao CNPJ informado que foram emitidas nos últimos 15 dias.
+
 Tela 3: Opções de manifestação do destinatário por chave de acesso
 
+<!-- figura 2ac5d0bf6a20 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Manifestação do Destinatário, lista "Realizar manifestação" aberta
+>
+> Parte da tela de Manifestação do Destinatário usada quando se tem a chave de acesso, com a lista de manifestações aberta.
+>
+> Campos:
+>
+> - Chave de Acesso: campo de texto.
+> - Realizar manifestação: lista aberta, com as opções:
+>   - Selecione uma opção (destacada)
+>   - Ciencia da Operacao
+>   - Confirmacao da Operacao
+>   - Desconhecimento da Operacao
+>   - Operacao nao Realizada
+>
+> Atrás da lista aberta aparece parte de outro campo de texto; o rótulo dele está encoberto.
+
 Tela 4: Opções de manifestação do destinatário por NSU
+
+<!-- figura 614ae6db7cdf -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Manifestação do Destinatário, lista "Pesquisar" aberta
+>
+> Parte da tela de Manifestação do Destinatário, com a opção "Não tenho a Chave de Acesso" marcada e a lista "Pesquisar" aberta.
+>
+> Campos, em ordem:
+>
+> - Opção (marcar uma): "Tenho a Chave de Acesso" ou "Não tenho a Chave de Acesso" (marcada).
+> - CNPJ: dois campos separados por "/".
+> - NSU: campo de texto.
+> - Pesquisar: lista aberta, com as opções:
+>   - Todas as NF-e (destacada)
+>   - Apenas NF-e sem manifestação de Confirmação, Desconhecimento ou Não Realizada.
+>   - Apenas NF-e sem manifestação de Ciência, Confirmação, Desconhecimento ou Não Realizada.
+>
+> Botão: "Pesquisar".
 
 Tela 5: Permite escolher para todos os emitentes.
 
@@ -1065,17 +1165,34 @@ Página 34 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-3.2.2.3. Por Meio do Programa Manifestador  No menu “Downloads”, “Manifestador de NF-e” do Portal Nacional da NF-e (https://www.nfe.fazenda.gov.br) foi disponibilizado software desenvolvido pela Sefaz-SP que viabiliza exclusivamente a manifestação do destinatário pessoa jurídica, sendo obrigatório o uso de Certificado Digital do destinatário.
+<!-- figura 71205e7f7cf8 -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Tela: Manifestação do Destinatário, lista "Emissor da NF-e" aberta
+>
+> Parte da tela de Manifestação do Destinatário, com a lista "Emissor da NF-e" aberta.
+>
+> Campos, em ordem:
+>
+> - CNPJ: dois campos separados por "/".
+> - NSU: campo de texto.
+> - Pesquisar: lista, com "Todas as NF-e" selecionada.
+> - Emissor da NF-e: lista aberta, com as opções:
+>   - Todos os emitentes (destacada)
+>   - Excluir emitentes da mesma empresa (mesmo CNPJ base)
+
+3.2.2.3. Por Meio do Programa Manifestador No menu “Downloads”, “Manifestador de NF-e” do Portal Nacional da NF-e (https://www.nfe.fazenda.gov.br) foi disponibilizado software desenvolvido pela Sefaz-SP que viabiliza exclusivamente a manifestação do destinatário pessoa jurídica, sendo obrigatório o uso de Certificado Digital do destinatário.
 
 3.2.3. Obrigatoriedade de Manifestação
 
-A cláusula décima-quinta-B do Ajuste SINIEF 7/2005 prevê a obrigatoriedade do registro pelo destinatário da NF-e dos eventos de confirmação da operação, operação não realizada e desconhecimento da operação nos prazos especificados naquele Ajuste.  Também está obrigado a realizar a manifestação, de acordo com o Anexo II do Ajuste SINIEF 7/2005, o destinatário de toda NF-e que:
+A cláusula décima-quinta-B do Ajuste SINIEF 7/2005 prevê a obrigatoriedade do registro pelo destinatário da NF-e dos eventos de confirmação da operação, operação não realizada e desconhecimento da operação nos prazos especificados naquele Ajuste. Também está obrigado a realizar a manifestação, de acordo com o Anexo II do Ajuste SINIEF 7/2005, o destinatário de toda NF-e que:
 
 I – seja exigido o preenchimento do Grupo Detalhamento específico de Combustíveis, como nos casos de mercadoria destinada a:
 
-a) estabelecimentos distribuidores de combustíveis, a partir de 1º de março de 2013; b) postos de combustíveis e transportadores revendedores retalhistas, a partir de 1º de julho de 2013;  II - acoberte operações com álcool para fins não-combustíveis, transportado a granel, a partir de 1º de julho de 2014;  III – acoberte, nos casos em que o destinatário for um estabelecimento distribuidor ou atacadista, a partir de 1º de agosto de 2015, a circulação de:
+a) estabelecimentos distribuidores de combustíveis, a partir de 1º de março de 2013; b) postos de combustíveis e transportadores revendedores retalhistas, a partir de 1º de julho de 2013; II - acoberte operações com álcool para fins não-combustíveis, transportado a granel, a partir de 1º de julho de 2014; III – acoberte, nos casos em que o destinatário for um estabelecimento distribuidor ou atacadista, a partir de 1º de agosto de 2015, a circulação de:
 
-a) cigarros; b) bebidas alcoólicas, inclusive cervejas e chopes; c) refrigerantes e água mineral.   Obs:
+a) cigarros; b) bebidas alcoólicas, inclusive cervejas e chopes; c) refrigerantes e água mineral. Obs:
 
 • a NT 2012/003 (item 03.1), publicada em Agosto/2012, define quais são os CFOP que obrigam a informação do Grupo de Combustível na NF-e. Os CFOP citados estão relacionados com as operações que envolvem “Combustível derivado ou não de Petróleo e Lubrificantes”.
 
@@ -1090,7 +1207,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 3.3. Evento Prévio de Emissão em Contingência (EPEC)
 
-O EPEC permite à empresa solicitar o registro do "Evento Prévio de Emissão em Contingência" anterior à emissão do documento em si com um leiaute mínimo de informações. O EPEC deve ser enviado para o Ambiente Nacional (AN), utilizando-se o Web Service de Eventos genérico, criado para este fim.  Os principais benefícios deste tipo de contingência são:
+O EPEC permite à empresa solicitar o registro do "Evento Prévio de Emissão em Contingência" anterior à emissão do documento em si com um leiaute mínimo de informações. O EPEC deve ser enviado para o Ambiente Nacional (AN), utilizando-se o Web Service de Eventos genérico, criado para este fim. Os principais benefícios deste tipo de contingência são:
 
 • Reduzir custo da emissão em Formulário de Segurança (FS-DA); • Prover uma rota alternativa em caso de falha da infraestrutura de internet para acesso a SEFAZ Autorizadora, não tendo sido ativada a SEFAZ Virtual de Contingência para a UF; • A geração de arquivo pequeno, com melhores condições de transmissão, em função de possível problema de largura de banda e outras restrições na transmissão (uso de linha discada, rede de celular, etc.).
 
@@ -1098,7 +1215,37 @@ O EPEC permite à empresa solicitar o registro do "Evento Prévio de Emissão em
 
 Figura 3-1 – Visão Geral do Evento Prévio de Emissão em Contingência
 
+<!-- figura c83a00180585 -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Fluxo: Visão Geral do Evento Prévio de Emissão em Contingência (EPEC)
+>
+> Figura 3-1. Título do quadro: "EPEC – visão geral".
+>
+> Participantes: Empresa Emitente de NF-e; SEFAZ Autorizadora para a UF; Web Service de Registro de Eventos - Ambiente Nacional -.
+>
+> 1. A Empresa Emitente gera a NF-e.
+> 2. A seta da NF-e para a SEFAZ Autorizadora para a UF está partida ao meio: "Impossibilidade de transmissão SEFAZ".
+> 3. A partir da NF-e, a empresa passa a "Gerar EPEC".
+> 4. "Transmissão do Evento EPEC": seta do EPEC para o Web Service de Registro de Eventos - Ambiente Nacional -. Sobre a seta há desenhos de computador de mão, celular e telefone.
+
 EPEC – visão geral
+
+<!-- figura 9d0752ad33bf -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Fluxo: EPEC – visão geral (NF-e)
+>
+> Legenda: "Figura 3-1 – Visão Geral do Evento Prévio de Emissão em Contingência".
+>
+> Participantes: Empresa Emitente de NF-e, SEFAZ Autorizadora para a UF e Web Service de Registro de Eventos - Ambiente Nacional -.
+>
+> 1. Empresa Emitente de NF-e → gera a NF-e.
+> 2. NF-e → SEFAZ Autorizadora para a UF: seta interrompida, "Impossibilidade de transmissão SEFAZ".
+> 3. Como a transmissão não é possível, a partir da NF-e: "Gerar EPEC".
+> 4. EPEC → Web Service de Registro de Eventos - Ambiente Nacional -: "Transmissão do Evento EPEC" (sobre a seta há desenhos de celulares e de um telefone fixo).
 
 NF-e
 
@@ -1135,13 +1282,13 @@ Página 36 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-• Impressão do DANFE da NF-e que consta do EPEC, em papel comum, constando no corpo a expressão “DANFE impresso em contingência –  EPEC regularmente recebida pela Receita Federal do Brasil”.
+• Impressão do DANFE da NF-e que consta do EPEC, em papel comum, constando no corpo a expressão “DANFE impresso em contingência – EPEC regularmente recebida pela Receita Federal do Brasil”.
 
-Obtida a autorização do Evento (Número do Protocolo: 891xxxxxxxxxxxx), a exemplo do que ocorre com outros eventos da NF-e, este evento também será distribuído para as UF envolvidas na operação, inclusive para a própria UF do emitente.  Após a cessação dos problemas técnicos que impediam a transmissão da NF-e para UF de origem, a NF-e que deu origem a necessidade de uso da Contingência Eletrônica “EPEC” deverá ser transmitida para a SEFAZ de origem, observando o prazo limite de transmissão na legislação, bem como outros procedimentos constantes na legislação caso ocorra rejeição na autorização de uso.  Nota: A Chave de Acesso desta NF-e é exatamente a mesma Chave de Acesso do EPEC autorizado anteriormente.
+Obtida a autorização do Evento (Número do Protocolo: 891xxxxxxxxxxxx), a exemplo do que ocorre com outros eventos da NF-e, este evento também será distribuído para as UF envolvidas na operação, inclusive para a própria UF do emitente. Após a cessação dos problemas técnicos que impediam a transmissão da NF-e para UF de origem, a NF-e que deu origem a necessidade de uso da Contingência Eletrônica “EPEC” deverá ser transmitida para a SEFAZ de origem, observando o prazo limite de transmissão na legislação, bem como outros procedimentos constantes na legislação caso ocorra rejeição na autorização de uso. Nota: A Chave de Acesso desta NF-e é exatamente a mesma Chave de Acesso do EPEC autorizado anteriormente.
 
 3.3.2. Endereço dos Web Services
 
-O endereço do Web Service de Eventos do Ambiente Nacional está publicado no Portal da NF-e (http://www . nfe.fazenda.gov . br/porta l), no link "Serviços" / "Relação de Serviços Web".  Idem para o ambiente de homologação, no Portal de Homologação (http://hom.nfe.fazenda.gov.br/porta l)
+O endereço do Web Service de Eventos do Ambiente Nacional está publicado no Portal da NF-e (http://www . nfe.fazenda.gov . br/porta l), no link "Serviços" / "Relação de Serviços Web". Idem para o ambiente de homologação, no Portal de Homologação (http://hom.nfe.fazenda.gov.br/porta l)
 
 3.3.3. Entrada em Contingência
 
@@ -1149,7 +1296,7 @@ A decisão da empresa de começar a usar a contingência do EPEC é tomada quand
 
 3.3.4. Impressão do DANFE
 
-Deverá ser impresso no DANFE o número do Protocolo de Autorização do Evento de EPEC, além do motivo e a hora da entrada em contingência.  O DANFE deverá ser impresso em duas vias que terão a seguinte destinação:
+Deverá ser impresso no DANFE o número do Protocolo de Autorização do Evento de EPEC, além do motivo e a hora da entrada em contingência. O DANFE deverá ser impresso em duas vias que terão a seguinte destinação:
 
 • Uma via permite o trânsito das mercadorias e deverá ser mantida pelo destinatário; • A outra via deverá ser mantida pelo emitente.
 
@@ -1168,7 +1315,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 3.3.6. Controle do Ambiente de Contingência do EPEC
 
-As notas fiscais emitidas em contingência, com a autorização do "Evento Prévio de Emissão em Contingência (EPEC)", devem ser transmitidas imediatamente após a cessação dos problemas técnicos que impediam a transmissão da NF-e, observado o prazo limite definido na legislação.  Neste modelo de contingência serão estabelecidos controles para identificar a existência de EPEC sem o envio da NF-e correspondente. Passado o prazo previsto na legislação para o envio da NF-e, será bloqueada a autorização de novos EPEC para o Contribuinte Emitente, sem prejuízo das demais ações relacionadas com a ausência da NF-e para os EPEC pendentes de conciliação.
+As notas fiscais emitidas em contingência, com a autorização do "Evento Prévio de Emissão em Contingência (EPEC)", devem ser transmitidas imediatamente após a cessação dos problemas técnicos que impediam a transmissão da NF-e, observado o prazo limite definido na legislação. Neste modelo de contingência serão estabelecidos controles para identificar a existência de EPEC sem o envio da NF-e correspondente. Passado o prazo previsto na legislação para o envio da NF-e, será bloqueada a autorização de novos EPEC para o Contribuinte Emitente, sem prejuízo das demais ações relacionadas com a ausência da NF-e para os EPEC pendentes de conciliação.
 
 3.3.7. Controle de EPEC Pendente de Conciliação
 
@@ -1217,17 +1364,17 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 3.3.9. Relação de EPEC Pendente de Conciliação
 
-É responsabilidade da empresa obter a autorização de uso da NF-e com Chave de Acesso idêntica ao EPEC previamente autorizado.  A critério de cada UF poderá ser disponibilizada no Portal da SEFAZ, em área restrita, uma Consulta de EPEC Pendente de Conciliação, onde o operador informa o CNPJ ou CPF do Emitente, obtendo as informações de:
+É responsabilidade da empresa obter a autorização de uso da NF-e com Chave de Acesso idêntica ao EPEC previamente autorizado. A critério de cada UF poderá ser disponibilizada no Portal da SEFAZ, em área restrita, uma Consulta de EPEC Pendente de Conciliação, onde o operador informa o CNPJ ou CPF do Emitente, obtendo as informações de:
 
-• UF, CNPJ ou CPF consultado e Nome da Empresa; • Relação dos EPEC Pendente de Conciliação, na ordem de Data de Autorização do EPEC, mostrando também as informações destes EPEC.  Os EPEC pendentes de conciliação poderão ser visíveis para o CNPJ ou CPF do emitente ou para o CNPJ ou CPF do destinatário que constam do leiaute do respectivo EPEC.
+• UF, CNPJ ou CPF consultado e Nome da Empresa; • Relação dos EPEC Pendente de Conciliação, na ordem de Data de Autorização do EPEC, mostrando também as informações destes EPEC. Os EPEC pendentes de conciliação poderão ser visíveis para o CNPJ ou CPF do emitente ou para o CNPJ ou CPF do destinatário que constam do leiaute do respectivo EPEC.
 
 3.3.10. Adaptação nos Serviços de Autorização de Uso
 
-A SEFAZ Autorizadora mantém controle da numeração das NF-e já autorizadas, evitando a duplicidade de autorização de uso para a mesma Chave Natural (campos de: Modelo, UF, CNPJ ou CPF do Emitente, Série e Número da NF-e).  O EPEC autorizado pelo Ambiente Nacional é compartilhado com a SEFAZ do emitente e deverá ser armazenado na UF como um evento normal. A Chave Natural da NF-e constante no EPEC autorizado deverá também ser registrada no banco de dados de controle de numeração das NF-e autorizadas.
+A SEFAZ Autorizadora mantém controle da numeração das NF-e já autorizadas, evitando a duplicidade de autorização de uso para a mesma Chave Natural (campos de: Modelo, UF, CNPJ ou CPF do Emitente, Série e Número da NF-e). O EPEC autorizado pelo Ambiente Nacional é compartilhado com a SEFAZ do emitente e deverá ser armazenado na UF como um evento normal. A Chave Natural da NF-e constante no EPEC autorizado deverá também ser registrada no banco de dados de controle de numeração das NF-e autorizadas.
 
 3.3.11. Serviço de Autorização de NF-e
 
-Conforme citado anteriormente, o Emitente do EPEC deve obter a Autorização de Uso para a NF-e correspondente ao EPEC autorizado.  Caso a NF-e com tipo de emissão 4 (EPEC) seja autorizada ou denegada, o ambiente nacional no Serpro assinará o EPEC como conciliado, conforme o item de "Controle de EPEC Pendente de Conciliação" tratado anteriormente. No caso da NF-e ter sido "Denegada", o ambiente nacional no Serpro assinará para avaliação a posteriori pela SEFAZ, já que o EPEC autorizado pode ter acobertado a circulação da mercadoria.  Como os dados do EPEC são obtidos a partir da NF-e que não conseguiu ser transmitida por problemas técnicos, quando for transmitida, esta NF-e deverá possuir os mesmos dados do EPEC autorizado anteriormente.
+Conforme citado anteriormente, o Emitente do EPEC deve obter a Autorização de Uso para a NF-e correspondente ao EPEC autorizado. Caso a NF-e com tipo de emissão 4 (EPEC) seja autorizada ou denegada, o ambiente nacional no Serpro assinará o EPEC como conciliado, conforme o item de "Controle de EPEC Pendente de Conciliação" tratado anteriormente. No caso da NF-e ter sido "Denegada", o ambiente nacional no Serpro assinará para avaliação a posteriori pela SEFAZ, já que o EPEC autorizado pode ter acobertado a circulação da mercadoria. Como os dados do EPEC são obtidos a partir da NF-e que não conseguiu ser transmitida por problemas técnicos, quando for transmitida, esta NF-e deverá possuir os mesmos dados do EPEC autorizado anteriormente.
 
 Página 39 / 150
 
@@ -1238,7 +1385,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 3.3.12. Serviço de Registro de Evento: Cancelamento de NF-e
 
-Não existe o cancelamento de um EPEC autorizado, portanto o pedido de cancelamento da NF-e somente é possível se existir a NF-e.  No caso da empresa ter autorizado o evento de EPEC, mas decidir pelo cancelamento da operação, deverá proceder como segue:
+Não existe o cancelamento de um EPEC autorizado, portanto o pedido de cancelamento da NF-e somente é possível se existir a NF-e. No caso da empresa ter autorizado o evento de EPEC, mas decidir pelo cancelamento da operação, deverá proceder como segue:
 
 • Obter a autorização de uso da NF-e relacionada com o EPEC autorizado; • Cancelar a NF-e recém autorizada.
 
@@ -1258,7 +1405,7 @@ A validação do pedido de inutilização deverá considerar a existência do EP
 
 3.3.16. Serviço de Consulta Situação da NF-e (Web Service: NfeConsulta2)
 
-Caso a NF-e referente ao evento EPEC já tenha sido autorizada, a Consulta da Situação da NF-e deverá retornar normalmente o protocolo de autorização de uso da NF-e e os dados dos eventos, da mesma forma que acontece para qualquer NF-e com evento.  Caso exista unicamente o EPEC, a Consulta da Situação da NF-e deverá retornar os dados do evento EPEC, com a mensagem abaixo:
+Caso a NF-e referente ao evento EPEC já tenha sido autorizada, a Consulta da Situação da NF-e deverá retornar normalmente o protocolo de autorização de uso da NF-e e os dados dos eventos, da mesma forma que acontece para qualquer NF-e com evento. Caso exista unicamente o EPEC, a Consulta da Situação da NF-e deverá retornar os dados do evento EPEC, com a mensagem abaixo:
 
 • "124 - EPEC Autorizado".
 
@@ -1275,9 +1422,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 A NF-e e o EPEC são autorizados em ambientes de autorização diferentes e existe um processo de compartilhamento de informações entre as SEFAZ e o Ambiente Nacional mantido pela Secretaria Especial da Receita Federal, que se encarrega de sincronizar estas informações. Portanto:
 
-• A NF-e autorizada em uma SEFAZ Autorizadora é compartilhada com o Ambiente Nacional; • O EPEC autorizado no Ambiente Nacional é compartilhado com a SEFAZ Autorizadora.  Este processo de compartilhamento acontece também para a UF de destino da operação e para todas as demais UF citadas no documento fiscal.
+• A NF-e autorizada em uma SEFAZ Autorizadora é compartilhada com o Ambiente Nacional; • O EPEC autorizado no Ambiente Nacional é compartilhado com a SEFAZ Autorizadora. Este processo de compartilhamento acontece também para a UF de destino da operação e para todas as demais UF citadas no documento fiscal.
 
-3.3.17.2. Sincronismo das Informações  O processo de compartilhamento das informações entre os diferentes ambientes de autorização demora algum tempo para ser efetuado (poucos minutos) e durante este tempo podem ocorrer algumas situações de exceção, conforme segue:
+3.3.17.2. Sincronismo das Informações O processo de compartilhamento das informações entre os diferentes ambientes de autorização demora algum tempo para ser efetuado (poucos minutos) e durante este tempo podem ocorrer algumas situações de exceção, conforme segue:
 
 A. Autorização Simultânea: EPEC e NF-e
 
@@ -1287,7 +1434,7 @@ Neste caso a Empresa emitente autoriza simultaneamente, ou com um pequeno atraso
 
 Federal;
 
-• NF-e: Autorizada na SEFAZ Autorizadora, com a mesma Chave Natural do EPEC, mas com o Tipo de Emissão diferente de 4-EPEC.  O documento de EPEC será compartilhado com a SEFAZ do Emitente, causando uma duplicidade de Chave Natural que deverá ser tratada.  Ocorrida esta situação, a Empresa não conseguirá autorizar uma NF-e com uma Chave de Acesso idêntica à Chave de Acesso do EPEC, resultando em um EPEC pendente de conciliação. Decorrido o prazo, o ambiente de contingência EPEC será bloqueado para este emitente. A empresa deverá rever seus processos internos, evitando ocorrências deste tipo.  Para liberar o uso do Ambiente de Contingência EPEC, a empresa deverá contatar a SEFAZ da sua circunscrição, informando a Chave de Acesso do EPEC pendente de conciliação. Analisado o caso, a SEFAZ poderá decidir por desconsiderar a necessidade de conciliação para este EPEC específico, comandando esta liberação no Ambiente de Contingência EPEC.
+• NF-e: Autorizada na SEFAZ Autorizadora, com a mesma Chave Natural do EPEC, mas com o Tipo de Emissão diferente de 4-EPEC. O documento de EPEC será compartilhado com a SEFAZ do Emitente, causando uma duplicidade de Chave Natural que deverá ser tratada. Ocorrida esta situação, a Empresa não conseguirá autorizar uma NF-e com uma Chave de Acesso idêntica à Chave de Acesso do EPEC, resultando em um EPEC pendente de conciliação. Decorrido o prazo, o ambiente de contingência EPEC será bloqueado para este emitente. A empresa deverá rever seus processos internos, evitando ocorrências deste tipo. Para liberar o uso do Ambiente de Contingência EPEC, a empresa deverá contatar a SEFAZ da sua circunscrição, informando a Chave de Acesso do EPEC pendente de conciliação. Analisado o caso, a SEFAZ poderá decidir por desconsiderar a necessidade de conciliação para este EPEC específico, comandando esta liberação no Ambiente de Contingência EPEC.
 
 B. Autorização Simultânea: EPEC e Inutilização de Numeração
 
@@ -1308,11 +1455,11 @@ Página 41 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-O documento de EPEC será compartilhado com a SEFAZ do Emitente, causando uma duplicidade de Chave Natural que deverá ser tratada.  Ocorrida esta situação, a Empresa poderá não conseguir autorizar uma NF-e com uma Chave de Acesso idêntica à Chave de Acesso do EPEC, resultando em um EPEC pendente de conciliação. Decorrido o prazo, o ambiente de contingência EPEC será bloqueado para este emitente. A empresa deverá rever seus processos internos, evitando ocorrências deste tipo.  Para liberar o uso do Ambiente de Contingência EPEC, a empresa deverá contatar a SEFAZ de sua circunscrição, informando a Chave de Acesso do EPEC pendente de conciliação. Analisado o caso, a SEFAZ poderá decidir por desconsiderar a necessidade de conciliação para este EPEC específico, comandando esta liberação no Ambiente de Contingência EPEC.
+O documento de EPEC será compartilhado com a SEFAZ do Emitente, causando uma duplicidade de Chave Natural que deverá ser tratada. Ocorrida esta situação, a Empresa poderá não conseguir autorizar uma NF-e com uma Chave de Acesso idêntica à Chave de Acesso do EPEC, resultando em um EPEC pendente de conciliação. Decorrido o prazo, o ambiente de contingência EPEC será bloqueado para este emitente. A empresa deverá rever seus processos internos, evitando ocorrências deste tipo. Para liberar o uso do Ambiente de Contingência EPEC, a empresa deverá contatar a SEFAZ de sua circunscrição, informando a Chave de Acesso do EPEC pendente de conciliação. Analisado o caso, a SEFAZ poderá decidir por desconsiderar a necessidade de conciliação para este EPEC específico, comandando esta liberação no Ambiente de Contingência EPEC.
 
 3.4. Pedidos de Prorrogação de Suspensão ICMS em Remessas Interestaduais
 
-(NT 2015.001)  O Evento de pedido de prorrogação da suspensão do Imposto sobre Operações Relativas à Circulação de Mercadorias nas remessas interestaduais de produtos destinados a conserto, reparo ou industrialização, desde que as mesmas retornem ao estabelecimento de origem, substitui uma petição do contribuinte para o Fisco, que era feita em papel, por um arquivo xml assinado.  O evento será utilizado pelo contribuinte e o alcance das alterações permitidas é definido no CONVÊNIO AE-15/74:
+(NT 2015.001) O Evento de pedido de prorrogação da suspensão do Imposto sobre Operações Relativas à Circulação de Mercadorias nas remessas interestaduais de produtos destinados a conserto, reparo ou industrialização, desde que as mesmas retornem ao estabelecimento de origem, substitui uma petição do contribuinte para o Fisco, que era feita em papel, por um arquivo xml assinado. O evento será utilizado pelo contribuinte e o alcance das alterações permitidas é definido no CONVÊNIO AE-15/74:
 
 “Os Secretários de Fazenda dos Estados e do Distrito Federal, reunidos em Brasília, DF, no dia 11 de dezembro de 1974, resolvem celebrar o seguinte CONVÊNIO.
 
@@ -1345,9 +1492,23 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 3.4.1. Pedido de Prorrogação
 
-A saída com a suspensão de ICMS (nos casos previstos em legislação) independe da emissão de eventos na NFe. Na necessidade de prorrogação deste prazo, o pedido de prorrogação se dá por eventos vinculados à NFe indicando o item e a quantidade que se pretende prorrogar.  A suspensão do ICMS é prorrogável por mais 180 dias após o primeiro período de prorrogação. Neste caso, a empresa solicita uma nova prorrogação com o evento de  2º prazo de prorrogação.  No exemplo da Figura 3-2, uma saída de 5 itens teve a suspensão prorrogada por 180 dias para os itens 1 e 2 nas quantidades 10 e 3, respectivamente. Em seguida, a empresa pediu a prorrogação da suspensão novamente para o item 2. Como já havia pedido a prorrogação para 3 unidades do item 2, está limitada a este no valor na 2ª prorrogação. No exemplo acima, pediu para apenas uma 1 unidade.  Como a suspensão pode ser prorrogável por até 2 períodos de 180 dias, há dois pedidos de prorrogação: um para o primeiro período de 180 dias (tpEvento = 111500) e outro para o segundo período de 180 dias (tpEvento = 111501).
+A saída com a suspensão de ICMS (nos casos previstos em legislação) independe da emissão de eventos na NFe. Na necessidade de prorrogação deste prazo, o pedido de prorrogação se dá por eventos vinculados à NFe indicando o item e a quantidade que se pretende prorrogar. A suspensão do ICMS é prorrogável por mais 180 dias após o primeiro período de prorrogação. Neste caso, a empresa solicita uma nova prorrogação com o evento de 2º prazo de prorrogação. No exemplo da Figura 3-2, uma saída de 5 itens teve a suspensão prorrogada por 180 dias para os itens 1 e 2 nas quantidades 10 e 3, respectivamente. Em seguida, a empresa pediu a prorrogação da suspensão novamente para o item 2. Como já havia pedido a prorrogação para 3 unidades do item 2, está limitada a este no valor na 2ª prorrogação. No exemplo acima, pediu para apenas uma 1 unidade. Como a suspensão pode ser prorrogável por até 2 períodos de 180 dias, há dois pedidos de prorrogação: um para o primeiro período de 180 dias (tpEvento = 111500) e outro para o segundo período de 180 dias (tpEvento = 111501).
 
 Figura 3-2 – Exemplo de Pedido de Prorrogação
+
+<!-- figura fc897ddee1f2 -->
+
+> **[Figura, página 43, descrita em texto a partir da imagem]**
+>
+> Exemplo: pedido de prorrogação da suspensão do ICMS com solicitação parcial
+>
+> Linha do tempo com três períodos:
+>
+> | Período | Documento | Itens (qtde) |
+> |---|---|---|
+> | Suspensão de 180 dias após a saída | NFe | Item 1 (10), Item 2 (5), Item 3 (6), Item 4 (8), Item 5 (11) |
+> | 1º prazo de prorrogação | Pedido de Prorrogação 1º prazo, `tpEvento = 111500` | Item 1 (10), Item 2 (3) |
+> | 2º prazo de prorrogação | Pedido de Prorrogação 2º prazo, `tpEvento = 111501` | Item 2 (1) |
 
 3.4.2. Cancelamento do Pedido de Prorrogação
 
@@ -1364,19 +1525,53 @@ Página 43 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-1 -  Solicitar evento de Cancelamento de Pedido de Prorrogação 2º prazo e, após deferimento deste;
+1 - Solicitar evento de Cancelamento de Pedido de Prorrogação 2º prazo e, após deferimento deste;
 
 Figura 3-3 – Exemplo de Cancelamento de Pedido de Prorrogação 2º prazo
 
-2 -  Solicitar evento de Cancelamento de Pedido de Prorrogação 1º prazo
+<!-- figura c8e4dd301f76 -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Exemplo: cancelamento do pedido de prorrogação do 2º prazo
+>
+> 1. Pedido de Prorrogação 2º prazo:
+>    - `dhEvento`: 01/07/2015
+>    - nProt do evento = DEF
+>    - `tpEvento = 111501`
+>    - Item 2, qtde 1
+> 2. Cancelamento de pedido 2º prazo, ligado ao pedido acima:
+>    - `dhEvento`: 05/08/2015
+>    - nProt do pedido a ser cancelado = DEF
+>    - nProt do pedido de cancelamento = GHI
+>    - `tpEvento = 111503`
+
+2 - Solicitar evento de Cancelamento de Pedido de Prorrogação 1º prazo
 
 Figura 3-4 – Exemplo de Cancelamento de Pedido de Prorrogação 1º prazo
+
+<!-- figura 809738dcc36b -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Exemplo: cancelamento do pedido de prorrogação do 1º prazo
+>
+> 1. Pedido de Prorrogação 1º prazo:
+>    - `dhEvento`: 01/06/2015
+>    - nProt do evento = ABC
+>    - `tpEvento = 111500`
+>    - Item 1, qtde 10; Item 2, qtde 3
+> 2. Cancelamento de pedido 1º prazo, ligado ao pedido acima:
+>    - `dhEvento`: 06/08/2015
+>    - nProt do pedido a ser cancelado = ABC
+>    - nProt do pedido de cancelamento = JKL
+>    - `tpEvento = 111502`
 
 O evento de cancelamento, além de vinculado à NFe de remessa, também está vinculado ao evento de prorrogação que se pretende cancelar. Este vínculo ocorre pelo ID do evento e pelo protocolo de registro do evento.
 
 3.4.3. Deferimento dos pedidos de prorrogação e de cancelamento pela SEFAZ
 
-Todos os eventos de pedido de prorrogação e cancelamento são síncronos. A obtenção de um protocolo de registro na NFe não implica o deferimento pelo fisco como ocorre no registro de cancelamento de NFe, por exemplo.  O deferimento pela Sefaz depende de um evento (tp – 411500, 411501, 411502 ou 411503) assinado com certificado da Fazenda responsável pela empresa emitente da NFe de remessa. Este evento traz o posicionamento da Sefaz frente o pedido e a motivação no caso de indeferimento.  Para cada item, a Sefaz defere/indefere o pedido e justifica a resposta.  O evento do fisco está vinculado à NFe de remessa e ao pedido de prorrogação pelo ID do evento e pelo protocolo de registro do evento na NFe.
+Todos os eventos de pedido de prorrogação e cancelamento são síncronos. A obtenção de um protocolo de registro na NFe não implica o deferimento pelo fisco como ocorre no registro de cancelamento de NFe, por exemplo. O deferimento pela Sefaz depende de um evento (tp – 411500, 411501, 411502 ou 411503) assinado com certificado da Fazenda responsável pela empresa emitente da NFe de remessa. Este evento traz o posicionamento da Sefaz frente o pedido e a motivação no caso de indeferimento. Para cada item, a Sefaz defere/indefere o pedido e justifica a resposta. O evento do fisco está vinculado à NFe de remessa e ao pedido de prorrogação pelo ID do evento e pelo protocolo de registro do evento na NFe.
 
 Página 44 / 150
 
@@ -1387,9 +1582,33 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Figura 3-5 – Exemplo de Pedido de Prorrogação
 
-A empresa pediu a prorrogação de 8 unidades do item 2. Porém, a NFe de remessa contém apenas 5 unidades do item 2. O evento de resposta para o pedido de prorrogação com  nProt = ABC autoriza a prorrogação de prazo para 10 unidades do item 1 e indefere o pedido de prorrogação para o item 2.
+<!-- figura 7ce16d633b8a -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Exemplo: pedido de prorrogação do 1º prazo, solicitação parcial, com quantidade acima da NF-e
+>
+> | Período | Documento | Itens (qtde) |
+> |---|---|---|
+> | Suspensão de 180 dias após a saída | NFe | Item 1 (10), Item 2 (5), Item 3 (6), Item 4 (8), Item 5 (11) |
+> | 1º prazo de prorrogação | Pedido de Prorrogação 1º prazo, nProt = ABC, `tpEvento = 111500` | Item 1 (10), Item 2 (8) |
+
+A empresa pediu a prorrogação de 8 unidades do item 2. Porém, a NFe de remessa contém apenas 5 unidades do item 2. O evento de resposta para o pedido de prorrogação com nProt = ABC autoriza a prorrogação de prazo para 10 unidades do item 1 e indefere o pedido de prorrogação para o item 2.
 
 Figura 3-6 – Exemplo Resposta do Fisco ao Pedido de Prorrogação
+
+<!-- figura 3173abbf2d64 -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Exemplo: resposta do fisco ao pedido de prorrogação, solicitação parcial
+>
+> Resposta do fisco para pedido de prorrogação; nProt do pedido de prorrogação = ABC.
+>
+> | item | status | justificativa |
+> |---|---|---|
+> | Item 1 | deferido | Autorizado pelo fisco |
+> | Item 2 | indeferido | Quantidade inconsistente com a quantidade do item |
 
 A empresa pode pedir para cancelar um pedido de prorrogação depois da manifestação do fisco (deferindo ou indeferindo o cancelamento).
 
@@ -1402,7 +1621,22 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Figura 3-7 – Exemplo de Cancelamento de Pedido de Prorrogação
 
-O deferimento de um pedido de cancelamento de um pedido de prorrogação que tenha sido aprovado anteriormente gera um novo evento do fisco revertendo todos os deferimentos.  Em situações que estejam fora do controle do fisco, por exemplo, uma ordem judicial em virtude de um mandado de segurança, determinando a reversão de uma resposta do fisco, há a possibilidade do fisco emitir novo evento revertendo sua posição.  Assim, um evento de prorrogação pode ter mais de um evento de resposta do fisco ao longo do tempo. A resposta do fisco que prevalece é sempre a última.
+<!-- figura b517b9f6ce2a -->
+
+> **[Figura, página 46, descrita em texto a partir da imagem]**
+>
+> Exemplo: cancelamento do pedido do 1º prazo e resposta do fisco
+>
+> 1. Cancelamento de pedido 1º prazo:
+>    - nProt do pedido a ser cancelado = ABC
+>    - nProt do pedido de cancelamento = DEF
+>    - `tpEvento = 111502`
+> 2. Resposta do fisco para cancelamento 1º prazo:
+>    - `tpEvento = 411502`
+>    - nProt do pedido de cancelamento = DEF
+>    - status: deferido; justificativa: Autorizado pelo fisco
+
+O deferimento de um pedido de cancelamento de um pedido de prorrogação que tenha sido aprovado anteriormente gera um novo evento do fisco revertendo todos os deferimentos. Em situações que estejam fora do controle do fisco, por exemplo, uma ordem judicial em virtude de um mandado de segurança, determinando a reversão de uma resposta do fisco, há a possibilidade do fisco emitir novo evento revertendo sua posição. Assim, um evento de prorrogação pode ter mais de um evento de resposta do fisco ao longo do tempo. A resposta do fisco que prevalece é sempre a última.
 
 Página 46 / 150
 
@@ -1413,13 +1647,38 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Figura 3-8 – Exemplo Resposta do Fisco ao Cancelamento de Pedido de Prorrogação
 
-Exemplo de sequência de eventos no tempo e seu relacionamento:  (1) emissão da NFe de remessa ................................................... 01/02/2015 (2) pedido de prorrogação 1º prazo ............................................... 01/07/2015 (3) resposta do fisco para prorrogação 1º prazo ............................. 02/07/2015 (4) cancelamento pela empresa para prorrogação 1º prazo ............ 05/08/2015 (5) resposta do fisco para o cancelamento 1º prazo ....................... 06/08/2015 (6) resposta do fisco para prorrogação 1° prazo............................. 06/08/2015
+<!-- figura 60b1db20acb6 -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Exemplo: resposta do fisco ao pedido de prorrogação antes e depois do cancelamento, solicitação parcial
+>
+> 1. Pedido de 1ª Prorrogação:
+>    - `dhEvento`: 01/02/2015
+>    - nProt do evento = ABC
+>    - `tpEvento = 111500`
+>    - Item 1, qtde 10; Item 2, qtde 8
+> 2. **Antes do cancelamento.** Resposta do fisco para pedido de 1ª prorrogação; `dhEvento`: 01/02/2015; nProt do pedido de prorrogação = ABC:
+>
+> | item | status | justificativa |
+> |---|---|---|
+> | Item 1 | deferido | Autorizado pelo fisco |
+> | Item 2 | indeferido | Quantidade inconsistente com a quantidade do item |
+>
+> 3. **Após o cancelamento.** Resposta do fisco para pedido de 1ª prorrogação; `dhEvento`: 01/02/2015; nProt do pedido de prorrogação = ABC:
+>
+> | item | status | justificativa |
+> |---|---|---|
+> | Item 1 | indeferido | Pedido de prorrogação cancelado pelo contribuinte |
+> | Item 2 | indeferido | Quantidade inconsistente com a quantidade do item |
+
+Exemplo de sequência de eventos no tempo e seu relacionamento: (1) emissão da NFe de remessa ................................................... 01/02/2015 (2) pedido de prorrogação 1º prazo ............................................... 01/07/2015 (3) resposta do fisco para prorrogação 1º prazo ............................. 02/07/2015 (4) cancelamento pela empresa para prorrogação 1º prazo ............ 05/08/2015 (5) resposta do fisco para o cancelamento 1º prazo ....................... 06/08/2015 (6) resposta do fisco para prorrogação 1° prazo............................. 06/08/2015
 
 3.5. Cancelamento por Substituição
 
-(NT 2018.004)  O Ajuste SINIEF 07/18, que alterou o ajuste SINIEF 19/16, trouxe a seguinte disposição, para viabilizar o cancelamento de uma NFC-e que tenha sido emitida em duplicidade:
+(NT 2018.004) O Ajuste SINIEF 07/18, que alterou o ajuste SINIEF 19/16, trouxe a seguinte disposição, para viabilizar o cancelamento de uma NFC-e que tenha sido emitida em duplicidade:
 
-“Cláusula décima quinta-A  Na hipótese prevista no inciso I da cláusula décima segunda, o emitente poderá solicitar o cancelamento da NFC-e, desde que tenha sido emitida uma outra NFC-e em contingência para acobertar a mesma operação, em prazo não superior a 168 horas, podendo ser reduzido a critério de cada unidade federada, contado do momento em que foi concedida a Autorização de Uso da NFC-e, de que trata o inciso I da cláusula oitava.”.
+“Cláusula décima quinta-A Na hipótese prevista no inciso I da cláusula décima segunda, o emitente poderá solicitar o cancelamento da NFC-e, desde que tenha sido emitida uma outra NFC-e em contingência para acobertar a mesma operação, em prazo não superior a 168 horas, podendo ser reduzido a critério de cada unidade federada, contado do momento em que foi concedida a Autorização de Uso da NFC-e, de que trata o inciso I da cláusula oitava.”.
 
 A emissão em duplicidade ocorre quando um contribuinte solicita a autorização de uso de uma NFC- e (NFC-e 1), porém, por algum motivo, não obtém a resposta a esta solicitação. Para acobertar a operação e fornecer o DANFE NFC-e para o consumidor, emite uma outra NFC-e (NFC-e 2), em contingência.
 
@@ -1430,11 +1689,11 @@ Página 47 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-Ao se restabelecer a comunicação normal entre o sistema de emissão do contribuinte e o sistema de autorização da Sefaz  verifica-se que a “NFC-e 1” havia sido regularmente autorizada; como consequência, existem duas NFC-e acobertando a mesma operação.  Nesta situação o contribuinte poderá solicitar o cancelamento, em prazo não superior a 168 horas, da NFC-e emitida em duplicidade e que não acobertou a operação (NFC-e 1, emitida em operação normal), devendo referenciar a NFC-e que substituiu aquela que está sendo cancelada (NFC-2, emitida em contringência).
+Ao se restabelecer a comunicação normal entre o sistema de emissão do contribuinte e o sistema de autorização da Sefaz verifica-se que a “NFC-e 1” havia sido regularmente autorizada; como consequência, existem duas NFC-e acobertando a mesma operação. Nesta situação o contribuinte poderá solicitar o cancelamento, em prazo não superior a 168 horas, da NFC-e emitida em duplicidade e que não acobertou a operação (NFC-e 1, emitida em operação normal), devendo referenciar a NFC-e que substituiu aquela que está sendo cancelada (NFC-2, emitida em contringência).
 
 3.6. Evento Ator Interessado na NF-e – Transportador
 
-Um dos grandes desafios do projeto Nota Fiscal Eletrônica é prover para os atores envolvidos nos processos da NF-e informações de seu interesse de forma eficiente e confiável.  No momento da emissão da NF-e, muitas vezes o emitente ainda não definiu o Transportador que ficará responsável pela entrega da mercadoria, impedindo, portanto, que essa informação conste em campo específico da NF-e (tag: CNPJ/CPF, id: X04/X05), ou mesmo no grupo de pessoas autorizadas a acessar o XML da NF-e (tag: autXML, Id: GA01). Em vários outros casos, o responsável pelo transporte é o destinatário e, nesses casos, o Emitente não tem condições de informar o Transportador no XML da NF-e.  O objetivo deste evento, publicado na NT 2020.007, é permitir que o Emitente informe a identificação do Transportador a qualquer momento, como uma das pessoas autorizadas a acessar o XML da NF- e.  No caso em que o transporte não é de responsabilidade do Emitente, o Destinatário poderá gerar o evento, com o mesmo objetivo de autorizar que o Transportador fique autorizado a acessar o XML da NF-e.  Nos casos de Redespacho ou Subcontratação, definido o transportador contratado, este poderá também autorizar outro transportador participante da mesma operação de transporte a acessar o XML da NF-e.  O Transportador precisa dos dados da NF-e para instrumentalizar seus processos de transporte e, a partir da geração deste evento, possibilita o transportador em buscar o XML da NF-e no Ambiente Nacional, por meio do Web Service de Distribuição de DF-e de Interesse dos Atores da NF-e conforme documentado na NT2014.002.
+Um dos grandes desafios do projeto Nota Fiscal Eletrônica é prover para os atores envolvidos nos processos da NF-e informações de seu interesse de forma eficiente e confiável. No momento da emissão da NF-e, muitas vezes o emitente ainda não definiu o Transportador que ficará responsável pela entrega da mercadoria, impedindo, portanto, que essa informação conste em campo específico da NF-e (tag: CNPJ/CPF, id: X04/X05), ou mesmo no grupo de pessoas autorizadas a acessar o XML da NF-e (tag: autXML, Id: GA01). Em vários outros casos, o responsável pelo transporte é o destinatário e, nesses casos, o Emitente não tem condições de informar o Transportador no XML da NF-e. O objetivo deste evento, publicado na NT 2020.007, é permitir que o Emitente informe a identificação do Transportador a qualquer momento, como uma das pessoas autorizadas a acessar o XML da NF- e. No caso em que o transporte não é de responsabilidade do Emitente, o Destinatário poderá gerar o evento, com o mesmo objetivo de autorizar que o Transportador fique autorizado a acessar o XML da NF-e. Nos casos de Redespacho ou Subcontratação, definido o transportador contratado, este poderá também autorizar outro transportador participante da mesma operação de transporte a acessar o XML da NF-e. O Transportador precisa dos dados da NF-e para instrumentalizar seus processos de transporte e, a partir da geração deste evento, possibilita o transportador em buscar o XML da NF-e no Ambiente Nacional, por meio do Web Service de Distribuição de DF-e de Interesse dos Atores da NF-e conforme documentado na NT2014.002.
 
 Página 48 / 150
 
@@ -1451,9 +1710,29 @@ As Secretarias de Fazenda Estaduais disponibilizam os seguintes serviços:
 
 • Recepção de NF-e; • Recepção de Lote; • Consulta Processamento de Lote; • Inutilização de numeração de NF-e; • Consulta da situação atual da NF-e; • Consulta do status do serviço; • Consulta cadastro; • Registro de eventos.
 
-Para cada serviço oferecido existe um Web Service específico. O fluxo de comunicação é sempre iniciado pelo aplicativo do contribuinte através do envio de uma mensagem ao Web Service com a solicitação do serviço desejado.  O Web Service devolve uma mensagem de resposta confirmando o recebimento da solicitação de serviço ao aplicativo do contribuinte na mesma conexão.  A Figura 4-1 ilustra o fluxo conceitual de comunicação entre o aplicativo do contribuinte e o Sistema da Secretaria de Fazenda Estadual.
+Para cada serviço oferecido existe um Web Service específico. O fluxo de comunicação é sempre iniciado pelo aplicativo do contribuinte através do envio de uma mensagem ao Web Service com a solicitação do serviço desejado. O Web Service devolve uma mensagem de resposta confirmando o recebimento da solicitação de serviço ao aplicativo do contribuinte na mesma conexão. A Figura 4-1 ilustra o fluxo conceitual de comunicação entre o aplicativo do contribuinte e o Sistema da Secretaria de Fazenda Estadual.
 
 Figura 4-1 – Arquitetura de Comunicação: Visão Conceitual
+
+<!-- figura b379117db2c8 -->
+
+> **[Figura, página 49, descrita em texto a partir da imagem]**
+>
+> Diagrama: Arquitetura de Comunicação (NF-e)
+>
+> Legenda: "Figura 4-1 – Arquitetura de Comunicação: Visão Conceitual".
+>
+> - **Contribuinte** (contorno tracejado):
+>   - Cliente NFe (ERP ou software específico)
+>   - base de dados "Notas Fiscais"
+>   - Aplicativo de Faturamento (ERP ou software específico)
+> - **Fluxo de Comunicação** por `HTTPS`: seta larga do Contribuinte para a Secretaria de Fazenda Estadual.
+> - **Secretaria de Fazenda Estadual** (contorno tracejado):
+>   - **Web Services**, em dois blocos: Serviços Síncronos e Serviços Assíncronos
+>   - **Transações**:
+>     - Serviços Síncronos ↔ Aplicação NFE (seta dupla direta)
+>     - Serviços Assíncronos → fila → Aplicação NFE, e Aplicação NFE → outra fila → Serviços Assíncronos ("Filas de Msgs")
+>   - Aplicação NFE ↔ base de dados `NFEs`
 
 Contribuinte Secretaria de Fazenda Estadual
 
@@ -1462,11 +1741,13 @@ Web Services Transações
 | HTTPS |  |
 | --- | --- |
 
-Cliente NFe ( ERP ou software específico )
-
 Serviços Síncronos
 
-Aplicação  NFE
+Cliente NFe ( ERP ou software específico )
+
+Fluxo de Comunicação
+
+Aplicação NFE
 
 Serviços Assíncronos
 
@@ -1482,7 +1763,7 @@ NFEs
 
 4.2.1. Padrão de Documento XML
 
-4.2.1.1. Padrão de Codificação  A especificação do documento XML adotada é a recomendação W3C para XML 1.0, disponível em www.w3.org/TR/REC-xml e a codificação dos caracteres é UTF-8; assim, todos os documentos XML devem iniciar com a seguinte declaração:
+4.2.1.1. Padrão de Codificação A especificação do documento XML adotada é a recomendação W3C para XML 1.0, disponível em www.w3.org/TR/REC-xml e a codificação dos caracteres é UTF-8; assim, todos os documentos XML devem iniciar com a seguinte declaração:
 
 Página 49 / 150
 
@@ -1495,11 +1776,13 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Cada arquivo XML somente poderá ter uma única declaração &lt;?xml version="1.0" encoding="UTF-8"?&gt;. Nas situações em que um documento XML pode conter outros documentos XML, como ocorre com o documento XML de lote de envio de NF-e, deve-se tomar cuidado para que exista uma única declaração no início do lote.
 
-4.2.1.2. Declaração namespace  O documento XML deverá ter uma única declaração de namespace no elemento raiz do documento com o seguinte padrão:
+4.2.1.2. Declaração namespace O documento XML deverá ter uma única declaração de namespace no elemento raiz do documento com o seguinte padrão:
 
 &lt;enviNFe xmlns=”http://www.portalfiscal.inf.br/nfe”&gt;
 
 (exemplo para o XML de envio de Lote de NF-e)
+
+É vedado o uso de declaração namespace diferente do padrão estabelecido. Não é permitida a utilização de prefixos de namespace. Essa restrição visa otimizar o tamanho do arquivo XML. Assim, ao invés da declaração &lt;NFe xmlns:nfe=http://www.portalfiscal.inf.br/nfe&gt; (exemplo para o XML de NF-e com prefixo nfe), deverá ser adotada a declaração: &lt;NFe xmlns =”http://www.portalfiscal.inf.br/nfe” &gt;. A declaração do namespace da assinatura digital deverá ser realizada na própria tag &lt;Signature&gt;, conforme exemplo abaixo.
 
 |  | &lt;?xml version="1.0" encoding="UTF-8"?&gt; |  |
 | --- | --- | --- |
@@ -1525,7 +1808,7 @@ Cada arquivo XML somente poderá ter uma única declaração &lt;?xml version="1
 |  | &lt;/NFe&gt; |  |
 |  | &lt;/enviNFe&gt; |  |
 
-4.2.1.3. Otimização na Montagem do Arquivo  Na geração do arquivo XML da NF-e, excetuados os campos identificados como obrigatórios no modelo, não deverá ser incluída a TAG de campo com conteúdo zero (para campos tipo numérico) ou vazio (para campos tipo caractere).  A regra constante do parágrafo anterior deverá estender-se para os campos onde não há indicação de obrigatoriedade e que, no entanto, seu preenchimento torna-se obrigatório por estar condicionado à legislação específica ou ao negócio do contribuinte. Neste caso, deverá constar a TAG com o valor correspondente e, para os demais campos, deverão ser eliminadas as TAG.
+4.2.1.3. Otimização na Montagem do Arquivo Na geração do arquivo XML da NF-e, excetuados os campos identificados como obrigatórios no modelo, não deverá ser incluída a TAG de campo com conteúdo zero (para campos tipo numérico) ou vazio (para campos tipo caractere). A regra constante do parágrafo anterior deverá estender-se para os campos onde não há indicação de obrigatoriedade e que, no entanto, seu preenchimento torna-se obrigatório por estar condicionado à legislação específica ou ao negócio do contribuinte. Neste caso, deverá constar a TAG com o valor correspondente e, para os demais campos, deverão ser eliminadas as TAG.
 
 Página 50 / 150
 
@@ -1542,9 +1825,9 @@ Para reduzir o tamanho final do arquivo XML da NF-e alguns cuidados de programa�
 
 • não incluir "zeros não significativos" para campos numéricos; • não incluir "espaços" no início ou no final de campos numéricos e alfanuméricos; • não incluir comentários no arquivo XML; • não incluir anotação e documentação no arquivo XML (TAG annotation e TAG documentation); • não incluir caracteres de formatação no arquivo XML ("line-feed", "carriage return", "tab", caractere de "espaço" entre as TAGs); • não incluir prefixo no namespace das tags de NFe.
 
-4.2.1.4. Validação de Schema  Para garantir minimamente a integridade das informações prestadas e a correta formação dos arquivos XML, o contribuinte deverá, antes de seu envio, submeter o arquivo da NF-e e as demais mensagens XML para validação pelo Schema do XML (XSD – XML Schema Definition), disponibilizado pela Secretaria de Fazenda Estadual.  Os Schemas estão disponíveis na URL: https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=/fwLvLUSmU8=
+4.2.1.4. Validação de Schema Para garantir minimamente a integridade das informações prestadas e a correta formação dos arquivos XML, o contribuinte deverá, antes de seu envio, submeter o arquivo da NF-e e as demais mensagens XML para validação pelo Schema do XML (XSD – XML Schema Definition), disponibilizado pela Secretaria de Fazenda Estadual. Os Schemas estão disponíveis na URL: https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=/fwLvLUSmU8=
 
-4.2.1.5. Tratamento de Caracteres Especiais no Texto de XML  Todos os textos de um documento XML passam por uma análise do “parser” específico da linguagem. Alguns caracteres afetam o funcionamento deste “parser”, não podendo aparecer no texto de uma forma não controlada.  Os caracteres que afetam o “parser” podem ser encontrados na Tabela 4-1.  Alguns destes caracteres podem aparecer especialmente no campo de Razão Social, Endereço e Informação Adicional. Para resolver esses casos, é recomendável o uso de uma sequência de “escape” em substituição ao caractere que causa o problema.
+4.2.1.5. Tratamento de Caracteres Especiais no Texto de XML Todos os textos de um documento XML passam por uma análise do “parser” específico da linguagem. Alguns caracteres afetam o funcionamento deste “parser”, não podendo aparecer no texto de uma forma não controlada. Os caracteres que afetam o “parser” podem ser encontrados na Tabela 4-1. Alguns destes caracteres podem aparecer especialmente no campo de Razão Social, Endereço e Informação Adicional. Para resolver esses casos, é recomendável o uso de uma sequência de “escape” em substituição ao caractere que causa o problema.
 
 • Ex. a denominação: DIAS &amp; DIAS LTDA deve ser informada como: DIAS &amp;amp; DIAS LTDA no XML para não afetar o funcionamento do "parser".
 
@@ -1569,7 +1852,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 4.2.2. Padrão de Comunicação
 
-A comunicação será baseada em Web Services disponibilizados pelo Sistema de Recepção de Nota Fiscal eletrônica.  O meio físico de comunicação utilizado será a Internet, com o uso do protocolo TLS 1.2 ou superior, com autenticação mútua, que além de garantir um duto de comunicação seguro na Internet, permite a identificação do servidor e do cliente através de certificados digitais, eliminando a necessidade de identificação do usuário através de nome ou código de usuário e senha.  O modelo de comunicação segue o padrão de Web Services definido pelo WS-I Basic Profile.  A troca de mensagens entre os Web Services do ambiente do Sistema de Recepção da NF-e e o aplicativo da empresa será realizada no padrão SOAP versão 1.2, com troca de mensagens XML no padrão Style/Enconding: Document/Literal.  A chamada de diferentes Web Services é realizada com o envio de uma mensagem XML através do parâmetro nfeDadosMsg.  A versão do leiaute da mensagem XML contida no parâmetro nfeDadosMsg será informada no elemento versaoDados do tipo string localizado no elemento nfeCabecMsg do SOAP Header. Exemplo de uma mensagem requisição padrão SOAP:  &lt;?xml version="1.0" encoding="utf-8"?&gt; &lt;soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+A comunicação será baseada em Web Services disponibilizados pelo Sistema de Recepção de Nota Fiscal eletrônica. O meio físico de comunicação utilizado será a Internet, com o uso do protocolo TLS 1.2 ou superior, com autenticação mútua, que além de garantir um duto de comunicação seguro na Internet, permite a identificação do servidor e do cliente através de certificados digitais, eliminando a necessidade de identificação do usuário através de nome ou código de usuário e senha. O modelo de comunicação segue o padrão de Web Services definido pelo WS-I Basic Profile. A troca de mensagens entre os Web Services do ambiente do Sistema de Recepção da NF-e e o aplicativo da empresa será realizada no padrão SOAP versão 1.2, com troca de mensagens XML no padrão Style/Enconding: Document/Literal. A chamada de diferentes Web Services é realizada com o envio de uma mensagem XML através do parâmetro nfeDadosMsg. A versão do leiaute da mensagem XML contida no parâmetro nfeDadosMsg será informada no elemento versaoDados do tipo string localizado no elemento nfeCabecMsg do SOAP Header. Exemplo de uma mensagem requisição padrão SOAP:
 
 |  | &lt;?xml version="1.0" encoding="utf-8"?&gt; |  |
 | --- | --- | --- |
@@ -1586,6 +1869,8 @@ A comunicação será baseada em Web Services disponibilizados pelo Sistema de R
 |  | &lt;nfeDadosMsg xmlns="http://www.portalfiscal.inf.br/nfe/wsdl/NfeRecepcao2"&gt; xml&lt;/nfeDadosMsg&gt; |  |
 |  | &lt;/soap12:Body&gt; |  |
 |  | &lt;/soap12:Envelope&gt; |  |
+
+Exemplo de uma mensagem de retorno padrão SOAP:
 
 |  | &lt;soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" |  |
 | --- | --- | --- |
@@ -1631,15 +1916,15 @@ respeitando a Política do Certificado.
 
 As mensagens enviadas ao Portal da Secretaria de Fazenda Estadual são documentos eletrônicos elaborados no padrão XML e devem ser assinados digitalmente com um certificado digital que contenha o CNPJ de um dos estabelecimentos da empresa emissora da NF-e objeto do pedido. Alguns elementos estão presentes dentro do Certificado do contribuinte tornando desnecessária a sua representação individualizada no arquivo XML. Portanto, o arquivo XML não deve conter os elementos:
 
-&lt;X509SubjectName&gt; &lt;X509IssuerSerial&gt; &lt;X509IssuerName&gt; &lt;X509SerialNumber&gt; &lt;X509SKI&gt;  Deve-se evitar o uso das TAG abaixo, pois as informações serão obtidas a partir do Certificado do emitente:
+&lt;X509SubjectName&gt; &lt;X509IssuerSerial&gt; &lt;X509IssuerName&gt; &lt;X509SerialNumber&gt; &lt;X509SKI&gt; Deve-se evitar o uso das TAG abaixo, pois as informações serão obtidas a partir do Certificado do emitente:
 
-&lt;KeyValue&gt; &lt;RSAKeyValue&gt; &lt;Modulus&gt; &lt;Exponent&gt;  A NF-e utiliza um subconjunto do padrão de assinatura XML definido pelo http://www.w3.org/TR/xmldsig-core/, com o seguinte leiaute:  Schema XML: xmldsig-core-schema_v1.01.xsd
+&lt;KeyValue&gt; &lt;RSAKeyValue&gt; &lt;Modulus&gt; &lt;Exponent&gt; A NF-e utiliza um subconjunto do padrão de assinatura XML definido pelo http://www.w3.org/TR/xmldsig-core/, com o seguinte leiaute: Schema XML: xmldsig-core-schema_v1.01.xsd
 
-| # | Campo | Ele | _ Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
+| # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | XS01 | Signature | Raiz | - |  | - | - | - |  |
 | XS02 | SignedInfo | G | XS01 |  | - | 1-1 |  | Grupo da Informação da assinatura |
-| XS03 | Canonicalization Method | G | XS02 | - | - | 1-1 |  | Grupo do Método de Canonicalização |
+| XS03 | Canonicalization Method | G | XS02 |  | - | 1-1 |  | Grupo do Método de Canonicalização |
 | XS04 | Algorithm | A | XS03 | C |  | 1-1 |  | Atributo Algorithm de CanonicalizationMethod: http://www.w3.org/TR/2001/REC-xml-c14n-20010315 |
 | XS05 | SignatureMethod | G | XS02 |  | - | 1-1 |  | Grupo do Método de Assinatura |
 | XS06 | Algorithm | A | XS05 | C |  | 1-1 |  | Atributo Algorithm de SignatureMethod: http://www.w3.org/2000/09/xmldsig#rsa-sha1 |
@@ -1656,7 +1941,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| XS11 | unique Transf Alg _ _ | RC | XS10 | - |  | 1-1 |  | Regra para o atributo Algorithm do Transform ser único. |
+| XS11 | unique_Transf_Alg | RC | XS10 | - |  | 1-1 |  | Regra para o atributo Algorithm do Transform ser único. |
 | XS12 | Transform | G | XS10 |  | - | 2-2 |  | Grupo de Transform |
 | XS13 | Algorithm | A | XS12 | C |  | 1-1 |  | Atributos válidos Algorithm do Transform: http://www.w3.org/TR/2001/REC-xml-c14n-20010315 http://www.w3.org/2000/09/xmldsig#enveloped- signature |
 | XS14 | XPath | E | XS12 | C |  | 0-N |  | XPath |
@@ -1667,6 +1952,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | XS19 | KeyInfo | G | XS01 |  | - | 1-1 |  | Grupo do KeyInfo |
 | XS20 | X509Data | G | XS19 |  | - | 1-1 |  | Grupo X509 |
 | XS21 | X509Certificate | E | XS20 | C |  | 1-1 |  | Certificado Digital X509 em Base64 |
+
+A assinatura do Contribuinte na NF-e será feita na TAG &lt;infNFe&gt; identificada pelo atributo Id, cujo conteúdo deverá ser um identificador único (chave de acesso) precedido do literal ‘NFe’ para cada NF-e conforme leiaute descrito no documento MOC – Anexo I – Leiaute NF-e/NFC-e . O identificador único precedido do literal ‘#NFe’ deverá ser informado no atributo URI da TAG &lt;Reference&gt;. Para as demais mensagens a serem assinadas, o processo é o mesmo mantendo sempre um identificador único para o atributo Id na TAG a ser assinada. Segue abaixo um exemplo:
 
 | &lt;NFe xmlns="http://www.portalfiscal.inf.br/nfe" &gt; |  |
 | --- | --- |
@@ -1695,8 +1982,14 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | &lt;/Signature&gt; |  |
 | &lt;/NFe&gt; |  |
 
+Para o processo de assinatura o contribuinte não deve fornecer a Lista de Certificados Revogados, já que a mesma será montada e validada por cada Portal da Secretaria de Fazenda Estadual no momento da conferência da assinatura digital. A assinatura digital do documento eletrônico deverá atender aos seguintes padrões adotados descritos na Tabela 4-2.
+
+Tabela 4-2 – Padrões de Assinatura Digital
+
 | Parâmtero |  |  | Padrão |  |
 | --- | --- | --- | --- | --- |
+
+Padrão de assinatura “XML Digital Signature”, utilizando o formato “Enveloped” (http://www.w3.org/TR/xmldsig-
 
 core/) Certificado digital Emitido por AC credenciada no ICP-Brasil (http://www.w3.org/2000/09/xmldsig#X509Data) Cadeia de Certificação EndCertOnly (Incluir na assinatura apenas o certificado do usuário final) Tipo do certificado A1 ou A3
 
@@ -1710,11 +2003,11 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 |  | Parâmtero |  |  | Padrão |  |
 | --- | --- | --- | --- | --- | --- |
 
-Parâmtero Padrão Tamanho da Chave Criptográfica Compatível com os certificados A1 e A3 (1024 bits) Função criptográfica assimétrica RSA (http://www.w3.org/2000/09/xmldsig#rsa-sha1) Função de “message digest” SHA-1 (http://www.w3.org/2000/09/xmldsig#sha1) Codificação Base64 (http://www.w3.org/2000/09/xmldsig#base64) Transformações exigidas Útil para realizar a canonicalização do XML enviado para realizar a validação correta da
+Tamanho da Chave Criptográfica Compatível com os certificados A1 e A3 (1024 bits) Função criptográfica assimétrica RSA (http://www.w3.org/2000/09/xmldsig#rsa-sha1) Função de “message digest” SHA-1 (http://www.w3.org/2000/09/xmldsig#sha1) Codificação Base64 (http://www.w3.org/2000/09/xmldsig#base64) Transformações exigidas Útil para realizar a canonicalização do XML enviado para realizar a validação correta da
 
 Assinatura Digital. São elas: • Enveloped (http://www.w3.org/2000/09/xmldsig#enveloped-signature) • C14N (http://www.w3.org/TR/2001/REC-xml-c14n-20010315)
 
-4.2.4.1. Assinatura Digital com Certificado e-CPF  O Manual de Orientação do Contribuinte (MOC) define que o certificado digital será emitido dentro do padrão ICP-Brasil, devendo conter o CNPJ da pessoa jurídica titular do certificado digital na extensão “Nome Alternativo para o Requerente” (“OtherName”), com o OID = 2.16.76.1.3.3.  Isso se mantém, incluindo a partir da NT 2018.001 a possibilidade de utilização do certificado digital do tipo “e-CPF”, com o CPF da pessoa física na mesma extensão do certificado, com o OID = 2.16.76.1.3.1. Da mesma forma que o certificado digital para pessoa jurídica, o “e-CPF” poderá ser usado na transmissão dos dados e/ou na assinatura dos documentos. No caso da assinatura de documentos XML, o CPF constante no certificado digital deverá coincidir com o CPF do emitente da NF-e.
+4.2.4.1. Assinatura Digital com Certificado e-CPF O Manual de Orientação do Contribuinte (MOC) define que o certificado digital será emitido dentro do padrão ICP-Brasil, devendo conter o CNPJ da pessoa jurídica titular do certificado digital na extensão “Nome Alternativo para o Requerente” (“OtherName”), com o OID = 2.16.76.1.3.3. Isso se mantém, incluindo a partir da NT 2018.001 a possibilidade de utilização do certificado digital do tipo “e-CPF”, com o CPF da pessoa física na mesma extensão do certificado, com o OID = 2.16.76.1.3.1. Da mesma forma que o certificado digital para pessoa jurídica, o “e-CPF” poderá ser usado na transmissão dos dados e/ou na assinatura dos documentos. No caso da assinatura de documentos XML, o CPF constante no certificado digital deverá coincidir com o CPF do emitente da NF-e.
 
 4.2.5. Validação de Assinatura Digital pela Secretaria de Fazenda Estadual
 
@@ -1731,6 +2024,8 @@ A forma de conferência da LCR fica a critério de cada Secretaria de Fazenda Es
 4.2.6. Resumo dos Padrões Técnicos
 
 A Tabela 4-3 resume os principais padrões de tecnologia utilizados:
+
+Tabela 4-3 – Resumo dos Padrões Técnicos
 
 |  | Parâmetro |  |  | Padrão |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1759,6 +2054,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 As colunas utilizadas nas tabelas que definem as mensagens XML contêm informações conforme descrito na Tabela 4-4.
 
+Tabela 4-4 – Colunas das Tabelas de Leiaute de Mensagens
+
 |  | Nome da Coluna |  |  | Informação contida |  |
 | --- | --- | --- | --- | --- | --- |
 | # |  |  | Número de referência da tag XML |  |  |
@@ -1769,6 +2066,8 @@ As colunas utilizadas nas tabelas que definem as mensagens XML contêm informaç
 | Ocor. |  |  | Quantidade de ocorrências • 1-1: elemento obrigatório com no máximo uma ocorrência • 0-1: elemento opcional com no máximo uma ocorrência • 1-n: elemento obrigatório com no máximo “n” ocorrências • 0-n: elemento opcional com no máximo “n” ocorrências |  |  |
 | Tam. |  |  | Tamanhos aceito, conforme notação e exemplos vistos na Tabela 4-5 |  |  |
 | Descrição/ Observação |  |  | Comentários explicativos desta tag XML |  |  |
+
+Tabela 4-5 – Notação e Exemplos de Tamanhos de Elementos em Tabelas de Leiaute XML
 
 |  | Tam |  |  | Observação |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1807,6 +2106,8 @@ Tabela 4-6 – Forma de Implementação dos Serviços Web
 | Consulta cadastro |  |  | Síncrona |  |  |
 | Registro de eventos |  |  | Síncrona |  |  |
 
+Os Web Services disponibilizam os serviços que serão utilizados pelos aplicativos dos contribuintes. O mecanismo de utilização dos Web Services segue as seguintes premissas:
+
 a) É disponibilizado um Web Service por serviço, existindo um método para cada tipo de serviço,
 
 com exceção do registro de eventos, que poderão ser atendidos por Web Services diferentes conforme o tipo de evento; b) Para os serviços síncronos, o envio da solicitação e a obtenção do retorno serão realizados
@@ -1838,11 +2139,24 @@ As solicitações de serviços de implementação síncrona são processadas ime
 
 Figura 4-2 – Serviço de Implementação Síncrona
 
-| Contribuinte Secretaria de Fazenda Estadual (1) Solicitação de serviço (2) Solicitação de serviço Processamento Aplicativo Web Service de Serviços Cliente (3) Resultado (4) Resultado |  |  |
+<!-- figura 5f333f28c368 -->
+
+> **[Figura, página 58, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviço de implementação síncrona
+>
+> Participantes: **Contribuinte** (Aplicativo Cliente) e **Secretaria de Fazenda Estadual** (Web Service e Processamento de Serviços).
+>
+> 1. Aplicativo Cliente → Web Service: (1) Solicitação de serviço
+> 2. Web Service → Processamento de Serviços: (2) Solicitação de serviço
+> 3. Processamento de Serviços → Web Service: (3) Resultado
+> 4. Web Service → Aplicativo Cliente: (4) Resultado
+
+| Web Service Processamento de Serviços (2) Solicitação de serviço (3) Resultado Contribuinte |  |  |
 | --- | --- | --- |
 |  | Secretaria de Fazenda Estadual |  |
 
-| Aplicativo Cliente | ( | 1) Solicitação de serviço |  |
+| Aplicativo Cliente |  | (1) Solicitação de serviço |  |
 | --- | --- | --- | --- |
 |  |  | (4) Resultado |  |
 
@@ -1877,6 +2191,25 @@ Figura 4-3 – Serviço de Implementação Assíncrona
 
 Serviço de Implementação assíncrona
 
+<!-- figura 864f7d5e95a9 -->
+
+> **[Figura, página 59, descrita em texto a partir da imagem]**
+>
+> Fluxo: serviço de implementação assíncrona
+>
+> Participantes: **Contribuinte** e **Secretaria de Fazenda Estadual**.
+>
+> 1. Contribuinte (Envio de Solicitação de Serviços) → SEFAZ (Web Service "Recebe Solicitação de Serviços"): (1) Solicitação de serviço.
+> 2. Web Service → Fila de serviços solicitados: (2) Solicitação de serviço.
+> 3. Web Service → Contribuinte: (3) Recibo.
+> 4. (4) Envio de Solicitação → Fila de recibos (no contribuinte).
+> 5. (5) Fila de serviços solicitados → Processamento de Serviços.
+> 6. (6) Processamento de Serviços → Fila de serviços processados.
+> 7. (7) Fila de recibos → Consulta Recibo.
+> 8. Consulta Recibo → Web Service "Consulta recibo": (8) Consulta recibo.
+> 9. Fila de serviços processados → Web Service "Consulta recibo": (9) Resultado processamento.
+> 10. Web Service → Contribuinte: (10) Resultado processamento.
+
 Contribuinte Secretaria de Fazenda Estadual
 
 Web Service
@@ -1885,13 +2218,13 @@ Fila de serviços solicitados
 
 Envio de Solicitação de Serviços
 
-| (1 |  | ) Solicitação de serviç |  |
+| (1) |  | Solicitação de serviço |  |
 | --- | --- | --- | --- |
 |  |  | (3) Recibo |  |
 |  |  | (8) Consulta recibo |  |
-|  |  | (10) Resultado processame | nto |
+|  |  | (10) Resultado processamento |  |
 
-(1) Solicitação de serviço (2) Solicitação de serviço
+(2) Solicitação de serviço
 
 Recebe Solicitação
 
@@ -1940,9 +2273,22 @@ Página 59 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-As mensagens de solicitações de serviços no processamento assíncrono são armazenadas em uma fila de entrada.  Para ilustrar como as filas armazenam as informações, observe o diagrama exposto na Figura 4-4.
+As mensagens de solicitações de serviços no processamento assíncrono são armazenadas em uma fila de entrada. Para ilustrar como as filas armazenam as informações, observe o diagrama exposto na Figura 4-4.
 
 Figura 4-4 – Exemplo de Fila de Armazenamento
+
+<!-- figura 867265db2e54 -->
+
+> **[Figura, página 60, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura de um item da fila
+>
+> Título: "Estrutura de um item da fila:". Um item da pilha (fila) é ampliado em uma estrutura com duas áreas:
+>
+> | Área | Campos, em ordem |
+> |---|---|
+> | Área de controle | CNPJ do Transmissor; Número do Recibo; data e hora recebimento |
+> | Área de mensagem | XML de Cabeçalho; XML de Dados |
 
 Estrutura de um item da fila:
 
@@ -1954,7 +2300,7 @@ A estrutura de um item é composta pela área de controle (identificador) e pela
 
 • CNPJ do transmissor: CNPJ da empresa que enviou a mensagem que não necessita estar vinculado ao CNPJ do estabelecimento emissor da NF-e. Somente o transmissor da mensagem terá acesso ao resultado do processamento das mensagens de solicitação de serviços; • Recibo de entrega: Número sequencial único atribuído para a mensagem pela Secretaria de Fazenda Estadual. Este atributo identifica a mensagem de solicitação de serviços na fila de mensagem; • Data e hora de recebimento da mensagem: Data e hora local do instante de recebimento da mensagem atribuída pela Secretaria de Fazenda Estadual. Este atributo é importante como parâmetro de desempenho do sistema, eliminação de mensagens, adoção do regime de contingência, etc. O tempo médio de resposta é calculado com base neste atributo.
 
-A área de mensagem contém uma área de cabeçalho e a área de dados em formato XML.  Para processar as mensagens de solicitações de serviços, a aplicação da NF-e irá retirar a mensagem da fila de entrada de acordo com a ordem de chegada, devendo armazenar o resultado do processamento da solicitação de serviço em uma fila de saída.  A fila de saída terá a mesma estrutura da fila de entrada, sendo a única diferença o conteúdo do detalhe da mensagem, que contém o resultado do processamento da solicitação de serviço em formato XML.  O tempo médio de resposta que mede a performance do serviço de processamento dos lotes é calculado com base no tempo decorrido entre o momento de recebimento da mensagem e o momento de armazenamento do resultado do processamento da solicitação de serviço na fila de saída.  Nota: O termo fila é utilizado apenas para designar um repositório de recibos emitidos. A implementação da fila poderá ser feita através de Banco de Dados ou qualquer outra forma, sendo transparente ao contribuinte que realizará a consulta do processamento efetuado (processos assíncronos).
+A área de mensagem contém uma área de cabeçalho e a área de dados em formato XML. Para processar as mensagens de solicitações de serviços, a aplicação da NF-e irá retirar a mensagem da fila de entrada de acordo com a ordem de chegada, devendo armazenar o resultado do processamento da solicitação de serviço em uma fila de saída. A fila de saída terá a mesma estrutura da fila de entrada, sendo a única diferença o conteúdo do detalhe da mensagem, que contém o resultado do processamento da solicitação de serviço em formato XML. O tempo médio de resposta que mede a performance do serviço de processamento dos lotes é calculado com base no tempo decorrido entre o momento de recebimento da mensagem e o momento de armazenamento do resultado do processamento da solicitação de serviço na fila de saída. Nota: O termo fila é utilizado apenas para designar um repositório de recibos emitidos. A implementação da fila poderá ser feita através de Banco de Dados ou qualquer outra forma, sendo transparente ao contribuinte que realizará a consulta do processamento efetuado (processos assíncronos).
 
 4.3.4. Número do Recibo de Lote
 
@@ -1971,6 +2317,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 • 1 posição com o Tipo de Autorizador (0 ou 1=SEFAZ normal, 2=Contingência SCAN-RFB, 3=SEFAZ VIRTUAL-RS, 4=SEFAZ VIRTUAL-RFB); • 12 posições numéricas sequenciais.
 
+Tabela 4-7 – Estrutura do Recibo do Lote
+
 |  | Campo |  |  | Código da UF |  |  | Tipo Autorizador |  |  | Sequencial |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Quantidade de caracteres |  |  | 02 (Tabela 8-1) |  |  | 01 |  |  | 12 |  |  |
@@ -1978,6 +2326,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 4.3.5. Número do Protocolo
 
 O número do protocolo (nProt) é gerado pelo Portal da Secretaria da Fazenda Estadual ou da Secretaria da Receita Federal do Brasil para identificar univocamente as transações realizadas de autorização de uso, denegação de uso, cancelamento de NF-e e inutilização de numeração de NF-e. A regra de formação do número do protocolo pode ser vista na Tabela 4-8.
+
+Tabela 4-8 – Estrutura do Número do Protocolo
 
 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1993,7 +2343,7 @@ A geração do número de protocolo é única, e é utilizada por todos os Web S
 
 4.3.6. Tempo Médio de Resposta
 
-O tempo médio de resposta é um indicador que mede a performance do serviço de processamento dos lotes dos últimos 5 minutos.  O tempo médio de processamento de uma NF-e é obtido pela divisão do tempo decorrido entre o recebimento da mensagem e o momento de armazenamento da mensagem de processamento do lote pela quantidade de NF-e existentes no lote.  O tempo médio de resposta é a média dos tempos médios de processamento de uma NF-e dos últimos 5 minutos.  Caso o tempo médio de resposta fique abaixo de 1 (um) segundo, o tempo será informado como 1 segundo. Arredondar as frações de segundos para cima.
+O tempo médio de resposta é um indicador que mede a performance do serviço de processamento dos lotes dos últimos 5 minutos. O tempo médio de processamento de uma NF-e é obtido pela divisão do tempo decorrido entre o recebimento da mensagem e o momento de armazenamento da mensagem de processamento do lote pela quantidade de NF-e existentes no lote. O tempo médio de resposta é a média dos tempos médios de processamento de uma NF-e dos últimos 5 minutos. Caso o tempo médio de resposta fique abaixo de 1 (um) segundo, o tempo será informado como 1 segundo. Arredondar as frações de segundos para cima.
 
 4.3.7. Ambientes de Homologação e de Produção
 
@@ -2006,15 +2356,15 @@ Página 61 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-A autorização de uso de NF-e no ambiente de produção, nos termos das cláusulas quarta e quinta do Ajuste SINIEF 07/05, de 30 de setembro de 2005, tem o efeito de permitir que o arquivo da NF-e seja utilizado como documento fiscal.  A utilização pelo contribuinte de qualquer um dos dois ambientes fica condicionada a prévia autorização da Secretaria de Fazenda, Finanças ou Tributação de sua UF, através do respectivo processo de credenciamento.  O acesso a cada um dos ambientes será concedido mediante prévia requisição do contribuinte ou de ofício, caso seja de interesse da Administração Tributária.  A relação dos Web Services em operação está disponível no Portal Nacional:  WS de Homologação: http://hom.nfe.fazenda.gov.br/portal/webServices.aspx?tipoConteudo=Wak0FwB7dKs=  WS de Produção: https://www.nfe.fazenda.gov.br/portal/webServices.aspx?tipoConteudo=Wak0FwB7dKs=  A documentação do WSDL pode ser obtida na internet acessando o endereço do Web Service desejado.
+A autorização de uso de NF-e no ambiente de produção, nos termos das cláusulas quarta e quinta do Ajuste SINIEF 07/05, de 30 de setembro de 2005, tem o efeito de permitir que o arquivo da NF-e seja utilizado como documento fiscal. A utilização pelo contribuinte de qualquer um dos dois ambientes fica condicionada a prévia autorização da Secretaria de Fazenda, Finanças ou Tributação de sua UF, através do respectivo processo de credenciamento. O acesso a cada um dos ambientes será concedido mediante prévia requisição do contribuinte ou de ofício, caso seja de interesse da Administração Tributária. A relação dos Web Services em operação está disponível no Portal Nacional: WS de Homologação: http://hom.nfe.fazenda.gov.br/portal/webServices.aspx?tipoConteudo=Wak0FwB7dKs= WS de Produção: https://www.nfe.fazenda.gov.br/portal/webServices.aspx?tipoConteudo=Wak0FwB7dKs= A documentação do WSDL pode ser obtida na internet acessando o endereço do Web Service desejado.
 
 • Exemplificando, para obter o WSDL de cada um dos Web Services acione o navegador Web (Internet Explorer, por exemplo) e digite o endereço desejado seguido do literal ‘?WSDL’.
 
-Sobre as Condições de Teste para as Empresas  O ambiente de homologação deve ser usado para que as empresas possam efetuar os testes necessários nas suas aplicações, antes de passar a consumir os serviços no ambiente de produção.  Em relação à massa de dados para que os testes possam ser efetuados, lembramos que podem ser geradas NF-e no ambiente de homologação à critério da empresa (NF-e sem valor fiscal). As NF-e no ambiente de homologação podem ser geradas por aplicativo da própria empresa, ou usando o Programa Emissor Público, com a mesma finalidade.  Os testes no ambiente de produção, quando liberado este ambiente, por falha da aplicação da empresa podem disparar os mecanismos de controle de uso indevido5, impedindo, por exemplo, uma nova Consulta a Relação de Documentos Destinados para documentos que já foram consultados anteriormente.
+Sobre as Condições de Teste para as Empresas O ambiente de homologação deve ser usado para que as empresas possam efetuar os testes necessários nas suas aplicações, antes de passar a consumir os serviços no ambiente de produção. Em relação à massa de dados para que os testes possam ser efetuados, lembramos que podem ser geradas NF-e no ambiente de homologação à critério da empresa (NF-e sem valor fiscal). As NF-e no ambiente de homologação podem ser geradas por aplicativo da própria empresa, ou usando o Programa Emissor Público, com a mesma finalidade. Os testes no ambiente de produção, quando liberado este ambiente, por falha da aplicação da empresa podem disparar os mecanismos de controle de uso indevido5, impedindo, por exemplo, uma nova Consulta a Relação de Documentos Destinados para documentos que já foram consultados anteriormente.
 
 4.3.8. Uso Indevido
 
-(NT 2018.002)  A análise do comportamento atual das aplicações das empresas (“aplicação cliente”) permite identificar algumas situações de uso indevido nos ambientes autorizadores. Atualmente, várias UF autorizadoras de documentos fiscais eletrônicos estão tendo seus serviços utilizados de forma indevida por alguns contribuintes. Esse uso indevido pode comprometer a estabilidade dos Web
+(NT 2018.002) A análise do comportamento atual das aplicações das empresas (“aplicação cliente”) permite identificar algumas situações de uso indevido nos ambientes autorizadores. Atualmente, várias UF autorizadoras de documentos fiscais eletrônicos estão tendo seus serviços utilizados de forma indevida por alguns contribuintes. Esse uso indevido pode comprometer a estabilidade dos Web
 
 5 Item 4.3.8.
 
@@ -2025,7 +2375,9 @@ Página 62 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-Services e resultar na saturação dos recursos, deixando o ambiente autorizador inoperante, podendo também ser interpretadas como ataques aos recursos de processamento, rede e armazenamento.  Portanto, para preservar os sistemas autorizadores, observado um comportamento indevido da aplicação de alguma empresa no consumo dos diversos Web Services, a Sefaz autorizadora, a seu critério, poderá implantar as regras de validação de Consumo Indevido.  O contribuinte que estiver utilizando indevidamente os sistemas poderá sofrer as penalidades definidas na legislação de cada UF.  Como exemplo maior do mau uso do ambiente, ressalta-se a falta de controle de algumas aplicações que entram em “loop”, consumindo recursos de forma indevida, sobrecarregando principalmente o canal de comunicação com a Internet, além da capacidade de processamento dos serviços expostos pelas Sefaz.  Existem controles para identificar as situações de uso indevido de sucessivas tentativas de busca de registros já disponibilizados anteriormente.  As novas tentativas serão rejeitadas com o erro “656–Rejeição: Consumo Indevido”.  O erro e problema mais comum encontrado pelas Sefaz é o envio repetido (em loop) de requisições para os Web Services dos sistemas autorizadores de documentos fiscais eletrônicos. Normalmente isso ocorre devido algum erro na aplicação do emissor de documentos fiscais eletrônicos ou má utilização do usuário.  Após o envio de uma requisição para o sistema autorizador, essa requisição pode ser autorizada ou rejeitada. Caso ela seja rejeitada, o usuário do sistema deverá verificar o motivo da rejeição e corrigi- la, se assim desejar, ou caso a rejeição seja indevida (o sistema autorizador rejeitou de forma equivocada) deverá entrar em contato com a SEFAZ autorizadora.  A Tabela 4-9 apresenta alguns exemplos de Consumo Indevido dos Web Services existentes:
+Services e resultar na saturação dos recursos, deixando o ambiente autorizador inoperante, podendo também ser interpretadas como ataques aos recursos de processamento, rede e armazenamento. Portanto, para preservar os sistemas autorizadores, observado um comportamento indevido da aplicação de alguma empresa no consumo dos diversos Web Services, a Sefaz autorizadora, a seu critério, poderá implantar as regras de validação de Consumo Indevido. O contribuinte que estiver utilizando indevidamente os sistemas poderá sofrer as penalidades definidas na legislação de cada UF. Como exemplo maior do mau uso do ambiente, ressalta-se a falta de controle de algumas aplicações que entram em “loop”, consumindo recursos de forma indevida, sobrecarregando principalmente o canal de comunicação com a Internet, além da capacidade de processamento dos serviços expostos pelas Sefaz. Existem controles para identificar as situações de uso indevido de sucessivas tentativas de busca de registros já disponibilizados anteriormente. As novas tentativas serão rejeitadas com o erro “656–Rejeição: Consumo Indevido”. O erro e problema mais comum encontrado pelas Sefaz é o envio repetido (em loop) de requisições para os Web Services dos sistemas autorizadores de documentos fiscais eletrônicos. Normalmente isso ocorre devido algum erro na aplicação do emissor de documentos fiscais eletrônicos ou má utilização do usuário. Após o envio de uma requisição para o sistema autorizador, essa requisição pode ser autorizada ou rejeitada. Caso ela seja rejeitada, o usuário do sistema deverá verificar o motivo da rejeição e corrigi- la, se assim desejar, ou caso a rejeição seja indevida (o sistema autorizador rejeitou de forma equivocada) deverá entrar em contato com a SEFAZ autorizadora. A Tabela 4-9 apresenta alguns exemplos de Consumo Indevido dos Web Services existentes:
+
+Tabela 4-9 – Exemplos de Consumo Indevido de Web Services
 
 |  | Web Services |  |  | Aplicação com erro/problema |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2051,14 +2403,42 @@ As chamadas dos Web Services disponibilizados pelos Web Service da NF-e e os res
 
 Figura 4-5 – Padrão de Mensagem de Chamada/Retorno de Web Service
 
+<!-- figura 97c1aa7ace97 -->
+
+> **[Figura, página 64, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão de Mensagem de Chamada/Retorno de Web Service (NF-e)
+>
+> Legenda: "Figura 4-5 – Padrão de Mensagem de Chamada/Retorno de Web Service".
+>
+> Mensagem em blocos, da esquerda para a direita:
+>
+> | Parte | Conteúdo |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do Web Service |
+
 | versaoDados |  | Estrutura XML definida na documentação do Web Service |
 | --- | --- | --- |
+
+<!-- figura 3a192607dc20 -->
+
+> **[Figura, página 64, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão da mensagem de chamada e retorno do Web Service
+>
+> Barra única com dois blocos, da esquerda para a direita:
+>
+> | Parte da mensagem | Conteúdo |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do *Web Service* |
 
 Elemento nfeCabecMsg (SOAP Header) Área de dados (SOAP Body)
 
 4.4.1. Informação de Controle e Área de Dados das Mensagens
 
-A criação das variáveis de “Código da UF” e “Versão dos Dados” no SOAP Header (ou “Área de Cabeçalho”) foi uma decisão inicial do Projeto NF-e, quando ainda não se tinha muitas informações sobre a capacidade de processamentos dos Web Services pelas SEFAZ. Na época, esta decisão foi tomada para conseguir rejeitar previamente as mensagens enviadas para um ambiente de autorização diferente do previsto, sem precisar “abrir” os dados da mensagem.  As variáveis do SOAP Header (“cabeçalho”) constam também na mensagem enviado pela Empresa e observado que, a cada troca de versão do leiaute XML, este controle tem atrapalhado, já que as empresas montam corretamente a mensagem, mas algumas vezes esquecem-se de alterar os dados do cabeçalho.  Na versão 4.0 do leiaute da NF-e foi eliminado o uso de variáveis no SOAP Header (eliminada a “Área de Cabeçalho”) na requisição enviada para todos os Web Services previstos no Sistema NFE.  Portanto, foram eliminadas também as regras de validação relacionadas com o controle da chamada ao Web Service que usam estas variáveis do SOAP Header. Exemplo do SOAP Header que não será mais necessário:  &lt;soap12:Header&gt; &lt;nfeCabecMsg xmlns="http://www.portalfiscal.inf.br/nfe/wsdl/nfeAutorizacao"&gt; &lt;versaoDados&gt;string&lt;/versaoDados&gt; &lt;cUF&gt;string&lt;/cUF&gt; &lt;/nfeCabecMsg&gt; &lt;/soap12:Header&gt;  A informação armazenada na área de dados é um documento XML que deve atender o leiaute definido na documentação do Web Service acessado:  &lt;soap12:Body&gt; &lt;nfeAutorizacaoResponse xmlns="http://www.portalfiscal.inf.br/nfe/wsdl/nfeAutorizacao"&gt; &lt;nfeRetornoMsg&gt;xml&lt;/nfeRetornoMsg&gt; &lt;/nfeAutorizacaoResponse&gt;
+A criação das variáveis de “Código da UF” e “Versão dos Dados” no SOAP Header (ou “Área de Cabeçalho”) foi uma decisão inicial do Projeto NF-e, quando ainda não se tinha muitas informações sobre a capacidade de processamentos dos Web Services pelas SEFAZ. Na época, esta decisão foi tomada para conseguir rejeitar previamente as mensagens enviadas para um ambiente de autorização diferente do previsto, sem precisar “abrir” os dados da mensagem. As variáveis do SOAP Header (“cabeçalho”) constam também na mensagem enviado pela Empresa e observado que, a cada troca de versão do leiaute XML, este controle tem atrapalhado, já que as empresas montam corretamente a mensagem, mas algumas vezes esquecem-se de alterar os dados do cabeçalho. Na versão 4.0 do leiaute da NF-e foi eliminado o uso de variáveis no SOAP Header (eliminada a “Área de Cabeçalho”) na requisição enviada para todos os Web Services previstos no Sistema NFE. Portanto, foram eliminadas também as regras de validação relacionadas com o controle da chamada ao Web Service que usam estas variáveis do SOAP Header. Exemplo do SOAP Header que não será mais necessário:
 
 |  | &lt;soap12:Header&gt; |  |
 | --- | --- | --- |
@@ -2067,6 +2447,8 @@ A criação das variáveis de “Código da UF” e “Versão dos Dados” no S
 |  | &lt;cUF&gt;string&lt;/cUF&gt; |  |
 |  | &lt;/nfeCabecMsg&gt; |  |
 |  | &lt;/soap12:Header&gt; |  |
+
+A informação armazenada na área de dados é um documento XML que deve atender o leiaute definido na documentação do Web Service acessado:
 
 |  | &lt;soap12:Body&gt; |  |
 | --- | --- | --- |
@@ -2083,11 +2465,11 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 4.4.2. Validação da Estrutura XML das Mensagens dos Web Services
 
-As informações são enviadas ou recebidas dos Web Services através de mensagens no padrão XML definido na documentação de cada Web Service.  As alterações de leiaute e da estrutura de dados XML realizadas nas mensagens são controladas através da atribuição de um número de versão para a mensagem.  Um Schema XML é uma linguagem que define o conteúdo do documento XML, descrevendo os seus elementos e a sua organização, além de estabelecer regras de preenchimento de conteúdo e de obrigatoriedade de cada elemento ou grupo de informação.  A validação da estrutura XML da mensagem é realizada por um analisador sintático (parser) que verifica se a mensagem atende as definições e regras de seu Schema XML.  Qualquer divergência da estrutura XML da mensagem em relação ao seu Schema XML provoca um erro de validação do Schema XML.  A primeira condição para que a mensagem seja validada com sucesso é que ela seja submetida com êxito ao Schema XML correspondente.  Assim, os aplicativos do contribuinte devem estar preparados para gerar as mensagens no leiaute em vigor, devendo ainda informar a versão do leiaute da estrutura XML da mensagem no campo versaoDados da área de cabeçalho da mensagem.
+As informações são enviadas ou recebidas dos Web Services através de mensagens no padrão XML definido na documentação de cada Web Service. As alterações de leiaute e da estrutura de dados XML realizadas nas mensagens são controladas através da atribuição de um número de versão para a mensagem. Um Schema XML é uma linguagem que define o conteúdo do documento XML, descrevendo os seus elementos e a sua organização, além de estabelecer regras de preenchimento de conteúdo e de obrigatoriedade de cada elemento ou grupo de informação. A validação da estrutura XML da mensagem é realizada por um analisador sintático (parser) que verifica se a mensagem atende as definições e regras de seu Schema XML. Qualquer divergência da estrutura XML da mensagem em relação ao seu Schema XML provoca um erro de validação do Schema XML. A primeira condição para que a mensagem seja validada com sucesso é que ela seja submetida com êxito ao Schema XML correspondente. Assim, os aplicativos do contribuinte devem estar preparados para gerar as mensagens no leiaute em vigor, devendo ainda informar a versão do leiaute da estrutura XML da mensagem no campo versaoDados da área de cabeçalho da mensagem.
 
 4.4.3. Schemas XML das Mensagens dos Web Services
 
-Toda mudança de leiaute das mensagens dos Web Services implica na atualização do seu respectivo Schema XML.  A identificação da versão dos Schemas será realizada com o acréscimo do número da versão no nome do arquivo precedida do literal ‘_v’, conforme os exemplos a seguir:
+Toda mudança de leiaute das mensagens dos Web Services implica na atualização do seu respectivo Schema XML. A identificação da versão dos Schemas será realizada com o acréscimo do número da versão no nome do arquivo precedida do literal ‘_v’, conforme os exemplos a seguir:
 
 • enviNFe_v1.03.xsd
 
@@ -2097,7 +2479,7 @@ o Schema XML de Envio de NF-e, versão 1.03
 
 o Schema XML dos tipos básicos da NF-e, versão 10.15
 
-A maioria dos Schemas XML da NF-e utilizam as definições de tipos básicos ou tipos complexos que estão definidos em outros Schemas XML (ex.: tiposBasico_v1.00.xsd, etc.), nestes casos, a modificação de versão do Schema básico será repercutida no Schema principal.  Por exemplo, o tipo numérico de 15 posições com 2 decimais é definido no Schema tiposBasico_v1.00.xsd, caso ocorra alguma modificação na definição deste tipo, todos os Schemas que utilizam este tipo básico devem ter a sua versão atualizada e as declarações “import” ou “include” devem ser atualizadas com o nome do Schema básico atualizado.  Exemplo de Schema XML:  &lt;?xml version="1.0" encoding="UTF-8"?&gt; &lt;xs:schema xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+A maioria dos Schemas XML da NF-e utilizam as definições de tipos básicos ou tipos complexos que estão definidos em outros Schemas XML (ex.: tiposBasico_v1.00.xsd, etc.), nestes casos, a modificação de versão do Schema básico será repercutida no Schema principal. Por exemplo, o tipo numérico de 15 posições com 2 decimais é definido no Schema tiposBasico_v1.00.xsd, caso ocorra alguma modificação na definição deste tipo, todos os Schemas que utilizam este tipo básico devem ter a sua versão atualizada e as declarações “import” ou “include” devem ser atualizadas com o nome do Schema básico atualizado. Exemplo de Schema XML:
 
 |  | &lt;?xml version="1.0" encoding="UTF-8"?&gt; |  |
 | --- | --- | --- |
@@ -2114,15 +2496,15 @@ Página 65 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-|  | schema v1.01.xsd"/&gt; |  |
+|  | schema_v1.01.xsd"/&gt; |  |
 | --- | --- | --- |
-|  | _ &lt;xs:include schemaLocation="tiposBasico v1.00.xsd"/&gt; |  |
-|  | _ &lt;xs:element name="NFe"&gt; |  |
+|  | &lt;xs:include schemaLocation="tiposBasico_v1.00.xsd"/&gt; |  |
+|  | &lt;xs:element name="NFe"&gt; |  |
 |  | &lt;xs:annotation&gt; |  |
 |  | &lt;xs:documentation&gt;Nota Fiscal Eletrônica&lt;/xs:documentation&gt; |  |
 |  | &lt;/xs:annotation&gt; |  |
 
-schema_v1.01.xsd"/&gt; &lt;xs:include schemaLocation="tiposBasico_v1.00.xsd"/&gt; &lt;xs:element name="NFe"&gt; &lt;xs:annotation&gt; &lt;xs:documentation&gt;Nota Fiscal Eletrônica&lt;/xs:documentation&gt; &lt;/xs:annotation&gt;  As modificações de leiaute das mensagens dos Web Services podem ser causadas por necessidades técnicas ou em razão da modificação de alguma legislação. As modificações decorrentes de alteração da legislação deverão ser implementadas nos prazos previstos no ato normativo que introduziu a alteração. As modificações de ordem técnica serão divulgadas pela Coordenação Técnica do Sistema e poderão ocorrer sempre que se fizerem necessárias.
+As modificações de leiaute das mensagens dos Web Services podem ser causadas por necessidades técnicas ou em razão da modificação de alguma legislação. As modificações decorrentes de alteração da legislação deverão ser implementadas nos prazos previstos no ato normativo que introduziu a alteração. As modificações de ordem técnica serão divulgadas pela Coordenação Técnica do Sistema e poderão ocorrer sempre que se fizerem necessárias.
 
 4.5. Versão dos Schemas
 
@@ -2132,11 +2514,11 @@ O controle de versão de cada um dos schemas válidos para o Sistema Nota Fiscal
 
 • qual a versão vigente (versão mais atualizada); • quais são as versões anteriores ainda suportadas por todas as SEFAZ.
 
-Este controle de versões permite a adaptação dos sistemas de informática das empresas participantes do Sistema em diferentes datas; desta forma, algumas empresas poderão estar com uma versão de leiaute mais atualizada, enquanto outras empresas poderão ainda estar operando com mensagens em um leiaute anterior.  Não existem mudanças frequentes de leiaute de mensagens e as empresas dispõem de um prazo razoável para implementar as mudanças necessárias, conforme acordo operacional estabelecido. Mensagens recebidas com uma versão de leiaute não suportada serão rejeitadas com uma mensagem de erro específica na versão do leiaute de resposta mais antiga em uso.
+Este controle de versões permite a adaptação dos sistemas de informática das empresas participantes do Sistema em diferentes datas; desta forma, algumas empresas poderão estar com uma versão de leiaute mais atualizada, enquanto outras empresas poderão ainda estar operando com mensagens em um leiaute anterior. Não existem mudanças frequentes de leiaute de mensagens e as empresas dispõem de um prazo razoável para implementar as mudanças necessárias, conforme acordo operacional estabelecido. Mensagens recebidas com uma versão de leiaute não suportada serão rejeitadas com uma mensagem de erro específica na versão do leiaute de resposta mais antiga em uso.
 
 4.5.2. Liberação das Versões dos Schemas para o Sistema da NF Eletrônica
 
-Os schemas válidos para o Sistema da Nota Fiscal Eletrônica são disponibilizados no Portal Nacional da NF-e (www.nfe.fazenda.gov.br), após terem sido liberados pela Coordenação Técnica do Sistema.  A cada nova liberação é disponibilizado um arquivo compactado contendo o conjunto de schemas a serem utilizados pelas empresas para a geração dos arquivos XML.  Este arquivo é denominado “Pacote de Liberação”, e numerado sequencialmente. Os pacotes de liberação são identificados pelas letras “PL”, seguida do número do pacote.
+Os schemas válidos para o Sistema da Nota Fiscal Eletrônica são disponibilizados no Portal Nacional da NF-e (www.nfe.fazenda.gov.br), após terem sido liberados pela Coordenação Técnica do Sistema. A cada nova liberação é disponibilizado um arquivo compactado contendo o conjunto de schemas a serem utilizados pelas empresas para a geração dos arquivos XML. Este arquivo é denominado “Pacote de Liberação”, e numerado sequencialmente. Os pacotes de liberação são identificados pelas letras “PL”, seguida do número do pacote.
 
 Exemplo: O pacote PL_001.zip é o “Pacote de Liberação” nº 1 de schemas da Nota Fiscal Eletrônica.
 
@@ -2153,19 +2535,21 @@ Para identificar quais os schemas que sofreram alteração em um determinado pac
 
 Tabela 4-10 – Exemplo de Identificação de Schema Alterado em um Pacote de Liberação
 
-|  | PACOTE |  | PL 001.ZIP _ |  |  | PL 002.ZIP _ |  |
+|  | PACOTE |  | PL_001.ZIP |  |  | PL_002.ZIP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | DATA LIBERAÇÃO |  |  | 01/04/2006 |  | 01/06/2006 |  |  |
-| SCHEMAS |  |  | enviNFe v1.00.xsd _ |  | enviNFe v1.30.xsd _ |  |  |
-|  |  |  | inutNFe v1.00.xsd _ |  | inutNFe v1.00.xsd _ |  |  |
-|  |  |  | cancNFe v1.00.xsd _ |  | cancNFe v1.00.xsd _ |  |  |
-|  |  |  | tiposBasico v1.00.xsd _ |  | tiposBasico v1.01.xsd _ |  |  |
+| SCHEMAS |  |  | enviNFe_v1.00.xsd |  | enviNFe_v1.30.xsd |  |  |
+|  |  |  | inutNFe_v1.00.xsd |  | inutNFe_v1.00.xsd |  |  |
+|  |  |  | cancNFe_v1.00.xsd |  | cancNFe_v1.00.xsd |  |  |
+|  |  |  | tiposBasico_v1.00.xsd |  | tiposBasico_v1.01.xsd |  |  |
 
-PACOTE PL_001.ZIP PL_002.ZIP DATA LIBERAÇÃO 01/04/2006 01/06/2006 SCHEMAS enviNFe_v1.00.xsd enviNFe_v1.30.xsd inutNFe_v1.00.xsd inutNFe_v1.00.xsd cancNFe_v1.00.xsd cancNFe_v1.00.xsd tiposBasico_v1.00.xsd tiposBasico_v1.01.xsd  Para as atualizações de versões que decorrem de correção de regra de validação, modificação da obrigatoriedade de campo, etc., que não modificam a estrutura do Schema através da inclusão ou exclusão de campos, serão liberados novos pacotes de liberação sem a atualização do número do pacote.  Nestas situações os pacotes mais recentes serão identificados com o acréscimo de letras minúscula do alfabeto, como por exemplo: PL_002a.ZIP, indicando que se trata da primeira versão corrigida do PL_002.ZIP.
+Para as atualizações de versões que decorrem de correção de regra de validação, modificação da obrigatoriedade de campo, etc., que não modificam a estrutura do Schema através da inclusão ou exclusão de campos, serão liberados novos pacotes de liberação sem a atualização do número do pacote. Nestas situações os pacotes mais recentes serão identificados com o acréscimo de letras minúscula do alfabeto, como por exemplo: PL_002a.ZIP, indicando que se trata da primeira versão corrigida do PL_002.ZIP.
 
 4.5.3. Schemas e Seus Pacotes de Liberação
 
 A Tabela 4-11 lista os Web Services do Sistema NF-e, juntamente com seus métodos e respectivas funções.
+
+Tabela 4-11 – Relação de Web Services do Sistema NF-e
 
 | Serviço |  |  | Função |  |  | Web Service |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2178,7 +2562,9 @@ A Tabela 4-11 lista os Web Services do Sistema NF-e, juntamente com seus método
 | Distribuição aos interessados |  | Distribuição de informações resumidas e documentos fiscais eletrônicos de interesse de um ator. (NT 2014.002) |  |  | NFeDistribuicaoDFe |  |  |
 | Registro de Evento |  | Recepção de mensagem de Evento da NF-e |  |  | NFeRecepcaoEvento |  |  |
 
-Registro de Evento Recepção de mensagem de Evento da NF-e NFeRecepcaoEvento  A Tabela 4-12 apresenta os schemas XML utilizados nos serviços listados na Tabela 4-11, suas versões e a seção ou item do capítulo 5 que detalha o Web Service.
+A Tabela 4-12 apresenta os schemas XML utilizados nos serviços listados na Tabela 4-11, suas versões e a seção ou item do capítulo 5 que detalha o Web Service.
+
+Tabela 4-12 – Schemas e Pacotes de Liberação
 
 | WS | S | Schema | PL | vers | Observação |
 | --- | --- | --- | --- | --- | --- |
@@ -2222,14 +2608,16 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 |  | Erro! Font e de refer ência não enco ntra da. | envRemIndus | J | 1.00 | Mensagem de solicitação de registro de evento de pedido relacionado com a prorrogação do prazo de retorno de produtos de uma NF-e de remessa para industrialização por encomenda com suspensão do ICMS |
 |  |  | retEnvRemIndus | J | 1.00 | Mensagem de retorno da solicitação de registro de evento relacionado com a pedido de prorrogação do prazo de retorno de produtos de uma NF-e de remessa para industrialização por encomenda com suspensão do ICMS |
 
-WS ..... Nome do Web Service S ........ Seção ou item do capítulo 5 que detalha o Web Service PL....... Linha da Tabela 4-13 que contém mais informações sobre o respectivo pacote de liberação vers.... versão do último schema publicado  A Tabela 4-13 apresenta informações sobre a publicação dos pacotes de liberação (PL) citados na Tabela 4-12 e na Tabela 4-14.
+WS ..... Nome do Web Service S ........ Seção ou item do capítulo 5 que detalha o Web Service PL....... Linha da Tabela 4-13 que contém mais informações sobre o respectivo pacote de liberação vers.... versão do último schema publicado A Tabela 4-13 apresenta informações sobre a publicação dos pacotes de liberação (PL) citados na Tabela 4-12 e na Tabela 4-14.
+
+Tabela 4-13 – Pacotes de Liberação Referenciados na Tabela 4-12 e na Tabela 4-14
 
 |  | PL | Nome do Pacote | Publicado Por |  | At |  | Hom | Prod |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | A | PL 009 V4 00 NT 2019 001 v1.20a _ _ _ _ _ _ _ | NT 2019.001 | 20/08/2019 |  | 26/08/2019 |  | 02/09/2019 |
-|  | B | PL ConsCad v2.00 _ _ | NT 2020.002 | 30/05/2014 |  | 15/07/2014 |  | 01/08/2014 |
-|  | C | PL nfeDistDFe 102 _ _ | NT 2014.002 | 25/10/2016 |  | 05/12/2016 |  | 09/01/2017 |
-|  | D | Evento Generico PL v1.01 _ _ _ | NT 2014.004 | 05/08/2014 |  | 15/07/2014 |  | 01/08/2014 |
+|  | A | PL_009_V4_00_NT_2019_001_v1.20a | NT 2019.001 | 20/08/2019 |  | 26/08/2019 |  | 02/09/2019 |
+|  | B | PL_ConsCad_v2.00 | NT 2020.002 | 30/05/2014 |  | 15/07/2014 |  | 01/08/2014 |
+|  | C | PL_nfeDistDFe_102 | NT 2014.002 | 25/10/2016 |  | 05/12/2016 |  | 09/01/2017 |
+|  | D | Evento_Generico_PL_v1.01 | NT 2014.004 | 05/08/2014 |  | 15/07/2014 |  | 01/08/2014 |
 
 Página 68 / 150
 
@@ -2240,14 +2628,16 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 | PL |  | Nome do Pacote | Publicado Por |  | At |  | Hom | Prod |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| E | Evento Canc PL v1.01 _ _ _ |  | NT 2018.004 | 21/12/2018 |  | 25/02/2019 |  | 29/04/2019 |
-| F | Evento CancSubst v1.01 _ _ |  | NT 2018.004 | 21/12/2018 |  | 25/02/2019 |  | 29/04/2019 |
-| G | Evento CCe PL v1.01 _ _ _ |  | NT 2014.004 | 30/05/2014 |  | 15/07/2014 |  | 01/08/2014 |
-| H | Evento ManifestaDest PL v1.01 _ _ _ |  | NT 2014.004 | 30/05/2014 |  | 15/07/2014 |  | 01/08/2014 |
-| I | Evento EPEC PL v1.01 _ _ _ |  | NT 2014.004 | 30/05/2014 |  | 15/07/2014 |  | 01/08/2014 |
-| J | Evento Prorrog Indust 1.0 _ _ _ |  | NT 2015.001 | 20/03/2015 |  | 26/10/2015 |  | 30/11/2015 |
+| E | Evento_Canc_PL_v1.01 |  | NT 2018.004 | 21/12/2018 |  | 25/02/2019 |  | 29/04/2019 |
+| F | Evento_CancSubst_v1.01 |  | NT 2018.004 | 21/12/2018 |  | 25/02/2019 |  | 29/04/2019 |
+| G | Evento_CCe_PL_v1.01 |  | NT 2014.004 | 30/05/2014 |  | 15/07/2014 |  | 01/08/2014 |
+| H | Evento_ManifestaDest_PL_v1.01 |  | NT 2014.004 | 30/05/2014 |  | 15/07/2014 |  | 01/08/2014 |
+| I | Evento_EPEC_PL_v1.01 |  | NT 2014.004 | 30/05/2014 |  | 15/07/2014 |  | 01/08/2014 |
+| J | Evento_Prorrog_Indust_1.0 |  | NT 2015.001 | 20/03/2015 |  | 26/10/2015 |  | 30/11/2015 |
 
-PL Nome do Pacote Publicado Por At Hom Prod E Evento_Canc_PL_v1.01 NT 2018.004 21/12/2018 25/02/2019 29/04/2019 F Evento_CancSubst_v1.01 NT 2018.004 21/12/2018 25/02/2019 29/04/2019 G Evento_CCe_PL_v1.01 NT 2014.004 30/05/2014 15/07/2014 01/08/2014 H Evento_ManifestaDest_PL_v1.01 NT 2014.004 30/05/2014 15/07/2014 01/08/2014 I Evento_EPEC_PL_v1.01 NT 2014.004 30/05/2014 15/07/2014 01/08/2014 J Evento_Prorrog_Indust_1.0 NT 2015.001 20/03/2015 26/10/2015 30/11/2015 At ........Última Atualização Hom ....Data de entrada em ambiente de homologação Prod ....Data de entrada em ambiente de produção  A Tabela 4-14 apresenta outros schemas XML que fazem parte dos pacotes de liberação referidos na Tabela 4-13, e que são utilizados pelos demais schemas, ou que são utilizados para montar pacotes de compartilhamentos de informação.
+At ........Última Atualização Hom ....Data de entrada em ambiente de homologação Prod ....Data de entrada em ambiente de produção A Tabela 4-14 apresenta outros schemas XML que fazem parte dos pacotes de liberação referidos na Tabela 4-13, e que são utilizados pelos demais schemas, ou que são utilizados para montar pacotes de compartilhamentos de informação.
+
+Tabela 4-14 – Outros Schemas
 
 | PL | Schema | vers | Observação |
 | --- | --- | --- | --- |
@@ -2324,6 +2714,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | J | tiposBasico | 1.03 | Tipos de dados utilizados no leiaute dos eventos relacionados com Pedido de Prorrogação |
 | J | xmldsig-core-schema | 1.01 | Definições de assinatura digital para registro dos eventos relacionados com Pedido de Prorrogação |
 
+WS ..... Nome do Web Service PL....... Linha da Tabela 4-13 que contém mais informações sobre o respectivo pacote de liberação vers.... versão do último schema publicado Notas técnicas futuras que contiverem alterações de schemas também conterão as alterações correspondentes nas tabelas presentes neste item deste manual.
+
 Página 70 / 150
 
 
@@ -2339,6 +2731,21 @@ Função: serviço destinado à recepção de mensagens de lote de NF-e. Process
 
 Figura 5-1 – Fluxo do Web Service nfeAutorizacaoLote (Recepção de Lote de NF-e)
 
+<!-- figura b8a84db6154d -->
+
+> **[Figura, página 71, descrita em texto a partir da imagem]**
+>
+> Fluxo: Lote de NF-e (Web Service NfeAutorizacao)
+>
+> Legenda: "Figura 5-1 – Fluxo do Web Service nfeAutorizacaoLote (Recepção de Lote de NF-e)".
+>
+> Participantes: **Contribuinte** (Cliente NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeAutorizacao`, método `nfeAutorizacaoLote`; Filas de Entrada; Aplicação NF-e, com o bloco Processamento).
+>
+> 1. Cliente NFe → Web Service **NfeAutorizacao**, método `nfeAutorizacaoLote`: "Envio do lote de NF-e".
+> 2. Web Service → Filas de Entrada (duas filas): `msgs`.
+> 3. Filas de Entrada → Aplicação NF-e, bloco Processamento: `Proc.`
+> 4. Secretaria de Fazenda Estadual → Cliente NFe: "Recibo". A seta sai da borda da Secretaria, abaixo do Web Service, e não do Processamento.
+
 Lote de NF - e
 
 Contribuinte
@@ -2349,26 +2756,26 @@ Web Service : NfeAutorizacao
 
 Filas de Entrada .
 
-nfeAutorizacaoLote
-
-msgs Proc .
-
-Processamento Envio do lote de NF- e
-
-|  | Envio do lote de NF- |  |
+|  | Envio do lote de NF- e |  |
 | --- | --- | --- |
 |  | Recibo |  |
 
 |  | Processamento |
 | --- | --- |
 
+nfeAutorizacaoLote
+
+msgs Proc .
+
 Cliente NFe
 
-Aplicação  NF- e
+Aplicação NF- e
 
 5.1.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML com as notas fiscais enviadas.  Schema XML: enviNFe_v4.00.xsd
+Entrada: Estrutura XML com as notas fiscais enviadas. Schema XML: enviNFe_v4.00.xsd
+
+Tabela 5-1 – Leiaute Mensagem de Entrada do Web Service nfeAutorizacao
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2391,15 +2798,17 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 |  |  |  |  |  |  |  | – Leiaute e Regras de Validação da NF-e e da |
 |  |  |  |  |  |  |  | NFC-e. |
 
-seguindo definição do documento MOC – Anexo I –  Leiaute e Regras de Validação da NF-e e da NFC-e.  O tamanho médio da NF-e é de aproximadamente 10 KB (dependendo da quantidade de itens), necessitando de um dimensionamento correto da rede interna e do canal de Internet das empresas e da SEFAZ.  Para minimizar a necessidade de uma maior infraestrutura de rede, a mensagem de envio de Lote de NF-e poderá ser compactada, a critério da empresa (estima-se que a compactação da mensagem de Lote irá reduzir aproximadamente em 70% o tamanho desta mensagem), por meio das seguintes especificações:
+O tamanho médio da NF-e é de aproximadamente 10 KB (dependendo da quantidade de itens), necessitando de um dimensionamento correto da rede interna e do canal de Internet das empresas e da SEFAZ. Para minimizar a necessidade de uma maior infraestrutura de rede, a mensagem de envio de Lote de NF-e poderá ser compactada, a critério da empresa (estima-se que a compactação da mensagem de Lote irá reduzir aproximadamente em 70% o tamanho desta mensagem), por meio das seguintes especificações:
 
 • Nome do Web Service: “nfeAutorizacao”, conforme descrito neste item; • Nome do Método: NfeAutorizacaoLoteZip;
 
-O novo método tem unicamente o parâmetro “nfeDadosMsgZip”, contendo a mensagem “enviNFe” compactada no padrão GZip, onde o resultado da compactação é convertido para Base64.  A aplicação da SEFAZ irá descompactar a mensagem recebida, seguindo o procedimento normal do tratamento do Lote descompactado. Em caso de falha no processo de descompactação será retornado o erro “416 –  Rejeição: Falha na descompactação da área de dados”.
+O novo método tem unicamente o parâmetro “nfeDadosMsgZip”, contendo a mensagem “enviNFe” compactada no padrão GZip, onde o resultado da compactação é convertido para Base64. A aplicação da SEFAZ irá descompactar a mensagem recebida, seguindo o procedimento normal do tratamento do Lote descompactado. Em caso de falha no processo de descompactação será retornado o erro “416 – Rejeição: Falha na descompactação da área de dados”.
 
 5.1.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML com a mensagem do resultado da transmissão.  Schema XML: retEnviNFe_v4.00.xsd
+Retorno: Estrutura XML com a mensagem do resultado da transmissão. Schema XML: retEnviNFe_v4.00.xsd
+
+Tabela 5-2 – Leiaute Mensagem de Retorno do Web Service nfeAutorizacao
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2439,11 +2848,11 @@ No caso do processamento assíncrono, o processamento do Lote de NF-e recepciona
 
 • a identificação do ambiente; • a versão do aplicativo; • o código e a respectiva mensagem de erro, segundo a estrutura da Tabela 4-7.
 
-5.1.4.2. Processamento Assíncrono  No caso de processamento assíncrono do Lote de NF-e, não existindo qualquer problema nas validações acima referidas, o aplicativo poderá gerar um número de recibo e gravar a mensagem, juntamente com o número do recibo e o CNPJ do transmissor. O número do recibo gerado pelo Portal da Secretaria de Fazenda Estadual será a chave de consulta do serviço de consulta ao resultado do processamento do lote.  Após a gravação da mensagem na fila de entrada será retornada uma mensagem de confirmação de recebimento para o transmissor, com as seguintes informações:
+5.1.4.2. Processamento Assíncrono No caso de processamento assíncrono do Lote de NF-e, não existindo qualquer problema nas validações acima referidas, o aplicativo poderá gerar um número de recibo e gravar a mensagem, juntamente com o número do recibo e o CNPJ do transmissor. O número do recibo gerado pelo Portal da Secretaria de Fazenda Estadual será a chave de consulta do serviço de consulta ao resultado do processamento do lote. Após a gravação da mensagem na fila de entrada será retornada uma mensagem de confirmação de recebimento para o transmissor, com as seguintes informações:
 
 • a identificação do ambiente; • a versão do aplicativo; • o código 103 e o literal “Lote recebido com Sucesso”; • o código da UF que atendeu a solicitação; • o Número do Recibo de Lote de que trata o item 4.3.4, com data, hora local de recebimento da mensagem; • Tempo Médio de Resposta do serviço de processamento dos lotes nos últimos 5 minutos, tratado no item 4.3.6.
 
-5.1.4.3. Processamento Síncrono  No caso de processamento síncrono do Lote de NF-e, as validações da NF-e serão feitas na sequência, sem a geração de um Número de Recibo.
+5.1.4.3. Processamento Síncrono No caso de processamento síncrono do Lote de NF-e, as validações da NF-e serão feitas na sequência, sem a geração de um Número de Recibo.
 
 Página 73 / 150
 
@@ -2456,6 +2865,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Serão aplicadas as regras de validação genéricas conforme os grupos citados na Tabela 5-3, detalhados na Seção 4.1 do documento Anexo I – Leiaute e Regras de Validação da NF-e e da NFC- e.
 
+Tabela 5-3 – Regras de Validação do Web Service nfeAutorizacao
+
 |  | Grupo |  |  | Descrição |  |
 | --- | --- | --- | --- | --- | --- |
 | A |  |  | Validação do Certificado de Transmissão (protocolo TLS) |  |  |
@@ -2464,9 +2875,11 @@ Serão aplicadas as regras de validação genéricas conforme os grupos citados 
 | E |  |  | Validação do Certificado Digital de Assinatura |  |  |
 | F |  |  | Validação da Assinatura Digital |  |  |
 
+As regras de validação específicas deste WS estão descritas na Seção 4.1 do documento Anexo I – Leiaute e Regras de Validação da NF-e e da NFC-e.
+
 5.1.6. Final do Processamento do Lote
 
-A validação da NF-e poderá resultar em:
+~~A validação da NF-e poderá resultar em:~~
 
 • Rejeição – a NF-e será descartada, não sendo armazenada no Banco de Dados podendo ser corrigida e novamente transmitida; • Autorização de uso – a NF-e será armazenada no Banco de Dados; • Denegação de uso – a NF-e será armazenada no Banco de Dados com esse status nos casos de irregularidade fiscal do emitente.
 
@@ -2474,16 +2887,19 @@ Ou seja:
 
 | Validação |  | Consequência |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| NF-e | Emitente | Situação da NF-e | Uso como Doc Fiscal | Para o contribuinte | Banco de Dados |
-| Inválida | Irrelevante | Rejeição | Vedado | Corrigir NF-e | Não gravar |
+| NF-e | Emitente | Situação da NF-e | ~~Uso como Doc Fiscal~~ | Para o contribuinte | Banco de Dados |
+|  | Irrelevante | Rejeição | Vedado | Corrigir NF-e | Não gravar |
+| Inválida |  |  |  |  |  |
 | Válida | Irregular | Denegação de uso | Vedado | A operação não poderá ser realizada | Gravar |
-| Válida | Regular | Autorização de uso | Permitido | A operação está autorizada | Gravar |
+| Válida | Regular | Autorização de uso | ~~Permitido~~ | ~~A operação está autorizada~~ | Gravar |
 
 A validação da NF-e poderá resultar em (NT 2017.001):
 
 • Rejeição sem avisos – a NF-e será descartada, não sendo armazenada no Banco de Dados podendo ser corrigida e novamente transmitida; • Rejeição com avisos – a NF-e será descartada, não sendo armazenada no Banco de Dados podendo ser corrigida e novamente transmitida a solucionar a origem do(s) avisos; • Autorização de uso sem avisos – a NF-e será armazenada no Banco de Dados; • Autorização de uso com avisos – a NF-e será armazenada no Banco de Dados, e não poderá ser corrigida e novamente transmitida para solucionar a origem do(s) avisos; • Denegação de uso – caso o emitente ou o destinatário estejam situação irregular de acordo com o Cadastro Centralizado de Contribuintes (CCC), a NF-e será armazenada no Banco de Dados com esse status, independente dos demais resultados de aplicação de regras de validação.
 
 Ou seja:
+
+Tabela 5-4 – Posíveis Resultados do Web Service nfeAutorizacao
 
 | Validação |  | Consequências |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2495,6 +2911,7 @@ Ou seja:
 
 Página 74 / 150
 
+> **Riscado no original (texto retirado nesta versão):** A validação da NF-e poderá resultar em: · Ou seja: · Validação · Consequência · NF-e · Emitente · Situação da NF-e · Uso como Doc Fiscal · Para o contribuinte · Banco de Dados · Inválida Irrelevante · Rejeição · Vedado · Corrigir NF-e · Não gravar · Válida · Irregular · Denegação de uso · Vedado · A operação não poderá ser realizada · Gravar · Válida · Regular · Autorização de uso · Permitido · A operação está autorizada · Gravar
 
 <!-- página 75 -->
 
@@ -2507,7 +2924,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | Válida | Ambos regulares | Autorização de uso com avisos | Permitido | A operação está autorizada, a NF-e não poderá ser corrigida | Gravar |
 | Válida | Ambos regulares | Autorização de uso sem avisos | Permitido | A operação está autorizada | Gravar |
 
-Para cada NF-e autorizada ou denegada será atribuído o Número de Protocolo da Secretaria de Fazenda, seguindo o disposto no item 4.3.5.  O resultado do processamento do lote será disponibilizado na fila de saída e conterá o resultado da validação de cada NF-e contida no lote.  O resultado do processamento do lote deve ficar disponível na fila de saída por um período mínimo de 24 horas.
+Para cada NF-e autorizada ou denegada será atribuído o Número de Protocolo da Secretaria de Fazenda, seguindo o disposto no item 4.3.5. O resultado do processamento do lote será disponibilizado na fila de saída e conterá o resultado da validação de cada NF-e contida no lote. O resultado do processamento do lote deve ficar disponível na fila de saída por um período mínimo de 24 horas.
 
 5.2. Web Service – NfeRetAutorizacao
 
@@ -2515,9 +2932,24 @@ Função: serviço destinado a retornar o resultado do processamento do lote de 
 
 Figura 5-2 – Fluxo do Web Service nfeRetAutorizacao (Consulta Processamento de Lote de NF-e)
 
+<!-- figura 0cc6e554ebeb -->
+
+> **[Figura, página 75, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Processamento de Lote de NF-e (Web Service NfeRetRecepcao)
+>
+> Participantes: Contribuinte (Client NFe) e Secretaria de Fazenda Estadual (Web Service `NfeRetRecepcao`, método `nfeRetRecepcao`; Aplicação NF-e, com o módulo Consulta Processamento).
+>
+> 1. O Client NFe envia a "Consulta Lote de Nota Fiscal" ao método `nfeRetRecepcao` do Web Service `NfeRetRecepcao`.
+> 2. O Web Service repassa a mensagem ("Proc.") ao módulo Consulta Processamento da Aplicação NF-e.
+> 3. O módulo devolve a resposta ("Ret") ao Web Service.
+> 4. A Secretaria de Fazenda Estadual devolve o "Retorno" ao Client NFe.
+
 5.2.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML contendo o número do recibo que identifica a mensagem de envio de lotes de NF-e.  Schema XML: consReciNFe_v4.00.xsd
+Entrada: Estrutura XML contendo o número do recibo que identifica a mensagem de envio de lotes de NF-e. Schema XML: consReciNFe_v4.00.xsd
+
+Tabela 5-5 – Leiaute Mensagem de Entrada do Web Service nfeRetAutorizacao
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2538,7 +2970,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.2.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML com o resultado do processamento da mensagem de envio de lote de NF-e.  Schema XML: retConsReciNFe_v4.00.xsd
+Retorno: Estrutura XML com o resultado do processamento da mensagem de envio de lote de NF-e. Schema XML: retConsReciNFe_v4.00.xsd
+
+Tabela 5-6 – Leiaute Mensagem de Retorno do Web Service nfeRetAutorizacao
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2557,6 +2991,8 @@ Retorno: Estrutura XML com o resultado do processamento da mensagem de envio de 
 |  |  |  |  |  |  |  | (vide leiaute abaixo). |
 |  |  |  |  |  |  |  | Estas informações são retornadas apenas para o código |
 |  |  |  |  |  |  |  | do status do lote = 104 (Lote processado) |
+
+* Para cada Protocolo de uma NF-e processada teremos o seguinte leiaute: (Atualizado NT 2018.005)
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2594,7 +3030,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.2.3. Descrição do Processo de Web Service
 
-Este método oferece a consulta do resultado do processamento de um lote de NF-e.  O aplicativo do Contribuinte deve ser construído de forma a aguardar um tempo mínimo de 15 segundos entre o envio do Lote de NF-e para processamento e a consulta do resultado deste processamento, evitando a obtenção desnecessária do status de erro 105 –  "Lote em Processamento".
+Este método oferece a consulta do resultado do processamento de um lote de NF-e. O aplicativo do Contribuinte deve ser construído de forma a aguardar um tempo mínimo de 15 segundos entre o envio do Lote de NF-e para processamento e a consulta do resultado deste processamento, evitando a obtenção desnecessária do status de erro 105 – "Lote em Processamento".
 
 5.2.4. Regras de Validação
 
@@ -2607,6 +3043,10 @@ Tabela 5-7 – Regras de Validação Genéricas do Web Service nfeRetAutorizacao
 | A |  |  | Validação do Certificado de Transmissão (protocolo TLS) |  |  |
 | B |  |  | Validação Inicial da Mensagem no Web Service |  |  |
 | D |  |  | Validação da Área de Dados |  |  |
+
+As regras de validação específicas deste WS podem ser vistas na Tabela 5-8.
+
+Tabela 5-8 – Regras de Validação Específicas do Web Service nfeRetAutorizacao
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -2631,7 +3071,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 A mensagem de retorno poderá ser:
 
-• Lote processado –  cStat=104, com os resultados individuais de processamento das NF-e; • Lote em processamento – cStat=105, o aplicativo do contribuinte deverá fazer uma nova consulta; • Lote não localizado – cStat=106, o aplicativo do contribuinte deverá providenciar o reenvio da mensagem; • Recibo ou CNPJ do requisitante com problemas –  cStat= 248 ou 223, o aplicativo do contribuinte deverá sanar o problema;
+• Lote processado – cStat=104, com os resultados individuais de processamento das NF-e; • Lote em processamento – cStat=105, o aplicativo do contribuinte deverá fazer uma nova consulta; • Lote não localizado – cStat=106, o aplicativo do contribuinte deverá providenciar o reenvio da mensagem; • Recibo ou CNPJ do requisitante com problemas – cStat= 248 ou 223, o aplicativo do contribuinte deverá sanar o problema;
 
 5.2.6. Canal de Comunicação com Contribuinte
 
@@ -2643,9 +3083,24 @@ Função: serviço destinado ao atendimento de solicitações de inutilização 
 
 Figura 5-3 – Fluxo do Web Service nfeInutilizacaoNF
 
+<!-- figura 89c5f503654c -->
+
+> **[Figura, página 78, descrita em texto a partir da imagem]**
+>
+> Fluxo: Inutilização de numeração de NF-e (NfeInutilizacao)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual**.
+>
+> 1. Client NFe → Web Service **NfeInutilizacao**, método `nfeInutilizacaoNF`: Inutilização de Numeração
+> 2. Web Service → Aplicação NF-e, bloco Inutilização: `Proc.`
+> 3. Aplicação NF-e → Web Service: `Ret`
+> 4. Web Service → Client NFe: Retorno
+
 5.3.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML contendo a mensagem de solicitação de inutilização.  Schema XML: inutNFe_v4.00.xsd
+Entrada: Estrutura XML contendo a mensagem de solicitação de inutilização. Schema XML: inutNFe_v4.00.xsd
+
+Tabela 5-9 – Leiaute Mensagem de Entrada do Web Service NFeInutilizacao
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2661,7 +3116,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DP02 | versao | A | DP01 | N |  | 1-1 | 1-2v2 | Versão do leiaute |
-| DP03 | infInut | G | DP01 | - | - | 1-1 | - | Dados do Pedido |
+| DP03 | infInut | G | DP01 |  | - | 1-1 | - | Dados do Pedido |
 |  |  |  |  |  |  |  |  | TAG a ser assinada |
 | DP04 | Id | ID | DP03 | C |  | 1-1 | 43 | Identificador da TAG a ser assinada formada com Código da UF + Ano (2 posições) + CNPJ + modelo + série + número inicial e número final precedida do literal “ID” |
 | DP05 | tpAmb | E | DP03 | N |  | 1-1 | 1 | Identificação do Ambiente: 1=Produção/2=Homologação |
@@ -2674,12 +3129,14 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | DP12 | nNFIni | E | DP03 | N |  | 1-1 | 1-9 | Número da NF-e inicial a ser inutilizada |
 | DP13 | nNFFin | E | DP03 | N |  | 1-1 | 1-9 | Número da NF-e final a ser inutilizada |
 | DP14 | xJust | E | DP03 | C |  | 1-1 | 15-255 | Informar a justificativa do pedido de inutilização |
-| DP15 | Signature | G | DP01 | xml | xml | 1-1 | - | Assinatura XML do grupo identificado pelo atributo |
+| DP15 | Signature | G | DP01 |  | xml | 1-1 | - | Assinatura XML do grupo identificado pelo atributo |
 |  |  |  |  |  |  |  |  | “Id” |
 
 5.3.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML contendo a mensagem do resultado da solicitação de inutilização:  Schema XML: retInutNFe_v4.00.xsd
+Retorno: Estrutura XML contendo a mensagem do resultado da solicitação de inutilização: Schema XML: retInutNFe_v4.00.xsd
+
+Tabela 5-10 – Leiaute Mensagem de Retorno do Web Service NFeInutilizacao
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2712,16 +3169,16 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DR17 | nProt | E | DR03 | N |  | 0-1 | 15 | Número do Protocolo de Inutilização, conforme item 4.3.5 |
-| DR18 | Signature | G | DR01 | xml | xml | 0-1 | - | Assinatura XML do grupo identificado pelo atributo |
+| DR18 | Signature | G | DR01 |  | xml | 0-1 | - | Assinatura XML do grupo identificado pelo atributo |
 |  |  |  |  |  |  |  |  | “Id” |
 |  |  |  |  |  |  |  |  | A decisão de assinar a mensagem fica a critério da UF |
 |  |  |  |  |  |  |  |  | interessada. |
 
-interessada. Nota: A resposta da SEFAZ pode ser assinada e neste caso deve ser preenchido o atributo "Id' (PR04). Este atributo é opcional e não deve ser informado pela SEFAZ caso a mensagem de resposta não seja assinada.
+Nota: A resposta da SEFAZ pode ser assinada e neste caso deve ser preenchido o atributo "Id' (PR04). Este atributo é opcional e não deve ser informado pela SEFAZ caso a mensagem de resposta não seja assinada.
 
 5.3.3. Descrição do Processo de Web Service
 
-Este método será responsável por receber as solicitações referentes à inutilização de faixas de numeração de notas fiscais eletrônicas. Ao receber a solicitação, a aplicação NFE realiza o processamento da solicitação e devolve o resultado do processamento para o aplicativo do transmissor.  A mensagem de pedido de inutilização de numeração de NF-e é um documento eletrônico e deve ser assinado digitalmente pelo emitente da NF-e.
+Este método será responsável por receber as solicitações referentes à inutilização de faixas de numeração de notas fiscais eletrônicas. Ao receber a solicitação, a aplicação NFE realiza o processamento da solicitação e devolve o resultado do processamento para o aplicativo do transmissor. A mensagem de pedido de inutilização de numeração de NF-e é um documento eletrônico e deve ser assinado digitalmente pelo emitente da NF-e.
 
 5.3.4. Regras de Validação
 
@@ -2736,6 +3193,10 @@ Tabela 5-11 – Regras de Validação Genéricas do Web Service NFeInutilizacao
 | D |  |  | Validação da Área de Dados |  |  |
 | E |  |  | Validação do Certificado Digital de Assinatura |  |  |
 | F |  |  | Validação da Assinatura Digital |  |  |
+
+As regras de validação específicas deste WS podem ser vistas na Tabela 5-12.
+
+Tabela 5-12 – Regras de Validação Específicas do Web Service NFeInutilizacao
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -2768,13 +3229,26 @@ Para cada inutilização de numeração de NF-e homologada é criado um novo pro
 
 5.3.5. Final do Processamento
 
-No caso de homologação da Inutilização retornar o cStat = 102.  É verificada a existência de um Pedido de Inutilização de Numeração em duplicidade (mesma faixa de numeração a ser inutilizada), rejeitando o novo Pedido de Inutilização com o erro “563-Rejeição: Já existe pedido de Inutilização com a mesma faixa de inutilização”. Para esta rejeição, será informado na resposta o Número do Protocolo de Autorização do Pedido de Inutilização anteriormente autorizado (tag: retInutNFe/infInut/nProt). (NT 2015.002)
+No caso de homologação da Inutilização retornar o cStat = 102. É verificada a existência de um Pedido de Inutilização de Numeração em duplicidade (mesma faixa de numeração a ser inutilizada), rejeitando o novo Pedido de Inutilização com o erro “563-Rejeição: Já existe pedido de Inutilização com a mesma faixa de inutilização”. Para esta rejeição, será informado na resposta o Número do Protocolo de Autorização do Pedido de Inutilização anteriormente autorizado (tag: retInutNFe/infInut/nProt). (NT 2015.002)
 
 5.4. Web Service – NfeConsultaProtocolo
 
 Função: serviço destinado ao atendimento de solicitações de consulta da situação atual da NF-e na Base de Dados do Portal da Secretaria de Fazenda Estadual. Processo: síncrono. Método: nfeConsulta
 
 Figura 5-4 – Fluxo do Web Service nfeConsultaProtocolo
+
+<!-- figura 45ebb1f63af3 -->
+
+> **[Figura, página 81, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta situação atual da NF-e (Web Service NfeConsulta)
+>
+> Participantes: Contribuinte (Client NFe) e Secretaria de Fazenda Estadual (Web Service `NfeConsulta`, método `nfeConsultaNF`; Aplicação NF-e, com o módulo Consulta NF-e).
+>
+> 1. O Client NFe envia a "Consulta NF-e" ao método `nfeConsultaNF` do Web Service `NfeConsulta`.
+> 2. O Web Service repassa a mensagem ("Proc.") ao módulo Consulta NF-e da Aplicação NF-e.
+> 3. O módulo devolve a resposta ("Ret") ao Web Service.
+> 4. A Secretaria de Fazenda Estadual devolve o "Retorno" ao Client NFe.
 
 Página 81 / 150
 
@@ -2785,7 +3259,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.4.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML contendo a chave de acesso da NF-e.  Schema XML: consSitNFe_4.00.xsd
+Entrada: Estrutura XML contendo a chave de acesso da NF-e. Schema XML: consSitNFe_4.00.xsd
+
+Tabela 5-13 – Leiaute Mensagem de Entrada do Web Service nfeConsultaProtocolo
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2797,7 +3273,9 @@ Entrada: Estrutura XML contendo a chave de acesso da NF-e.  Schema XML: consSitN
 
 5.4.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML contendo a mensagem do resultado da consulta de protocolo:  Schema XML: retConsSitNFe_v4.00.xsd
+Retorno: Estrutura XML contendo a mensagem do resultado da consulta de protocolo: Schema XML: retConsSitNFe_v4.00.xsd
+
+Tabela 5-14 – Leiaute Mensagem de Retorno do Web Service nfeConsultaProtocolo
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2810,16 +3288,16 @@ Retorno: Estrutura XML contendo a mensagem do resultado da consulta de protocolo
 | ER07 | cUF | E | ER01 | N |  | 1-1 | 2 | Código da UF que atendeu a solicitação. |
 | ER07a | dhRecbto | E | ER01 | D |  | 1-1 |  | Preenchido com a data e hora do processamento. Formato: “AAAA-MM-DDThh:mm:ssTZD” (UTC – Universal Coordinated Time). |
 | ER07b | chNFe | E | ER01 | N |  | 1-1 | 44 | Chave de Acesso da NF-e consultada. |
-| ER08 | protNFe | G | ER01 | xml | xml | 0-1 | - | Protocolo de autorização ou denegação de uso do NF- |
+| ER08 | protNFe | G | ER01 |  | xml | 0-1 | - | Protocolo de autorização ou denegação de uso do NF- |
 |  |  |  |  |  |  |  |  | e, conforme descrito no item 5.2.2. |
 |  |  |  |  |  |  |  |  | • Informar se localizada uma NF-e com cStat = 100- |
 |  |  |  |  |  |  |  |  | uso autorizado, 150-uso autorizado fora de prazo ou |
 |  |  |  |  |  |  |  |  | 110-uso denegado. (NT 2012.003) |
-| ER09 | retCancNFe | G | ER01 | xml | xml | 0-1 | - | Protocolo de homologação de cancelamento de NF-e |
+| ER09 | retCancNFe | G | ER01 |  | xml | 0-1 | - | Protocolo de homologação de cancelamento de NF-e |
 |  |  |  |  |  |  |  |  | (vide item 4.3.2). Informar se localizada uma |
 |  |  |  |  |  |  |  |  | NF-e com cStat = 101-cancelado ou 151- |
 |  |  |  |  |  |  |  |  | cancelado fora de prazo. (NT 2012.003) |
-| ER10 | procEventoNFe | G | ER01 | xml | xml | 0-N | - | Informação do evento e respectivo Protocolo de |
+| ER10 | procEventoNFe | G | ER01 |  | xml | 0-N | - | Informação do evento e respectivo Protocolo de |
 |  |  |  |  |  |  |  |  | registro de Evento |
 
 5.4.3. Descrição do Processo de Web Service
@@ -2833,7 +3311,7 @@ Página 82 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-O aplicativo do contribuinte envia a solicitação para o Web Service da Secretaria de Fazenda Estadual. Ao receber a solicitação a aplicação do Portal da Secretaria de Fazenda Estadual processará a solicitação de consulta, validando a Chave de Acesso da NF-e, e retornará mensagem contendo a situação atual da NF-e na Base de Dados.  Na resposta do Web Service de Consulta Situação da Nota Fiscal deverão ser retornados unicamente os Eventos de Cancelamento, Carta de Correção e EPEC, reduzindo o tamanho da mensagem de resposta da SEFAZ Autorizadora e reduzindo também o tempo de resposta para esta consulta. Ainda no processamento da requisição das consultas deste Web Service, será limitado o período de consulta para 180 dias da data de emissão da Nota Fiscal6.
+O aplicativo do contribuinte envia a solicitação para o Web Service da Secretaria de Fazenda Estadual. Ao receber a solicitação a aplicação do Portal da Secretaria de Fazenda Estadual processará a solicitação de consulta, validando a Chave de Acesso da NF-e, e retornará mensagem contendo a situação atual da NF-e na Base de Dados. Na resposta do Web Service de Consulta Situação da Nota Fiscal deverão ser retornados unicamente os Eventos de Cancelamento, Carta de Correção e EPEC, reduzindo o tamanho da mensagem de resposta da SEFAZ Autorizadora e reduzindo também o tempo de resposta para esta consulta. Ainda no processamento da requisição das consultas deste Web Service, será limitado o período de consulta para 180 dias da data de emissão da Nota Fiscal6.
 
 5.4.4. Regras de Validação
 
@@ -2848,6 +3326,10 @@ Tabela 5-15 – Regras de Genéricas Validação do Web Service nfeConsultaProto
 | D |  |  | Validação da Área de Dados |  |  |
 | E |  |  | Validação do Certificado Digital de Assinatura |  |  |
 | F |  |  | Validação da Assinatura Digital |  |  |
+
+As regras de validação específicas deste WS podem ser vistas na Tabela 5-16.
+
+Tabela 5-16 – Regras de Validação Específicas do Web Service nfeConsultaProtocolo
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -2880,7 +3362,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.4.5. Final do Processamento
 
-O processamento do pedido de consulta de status de NF-e pode resultar em uma mensagem de erro ou retornar à situação atual da NF-e consultada.  No caso de localização da NF-e retornar o cStat com os valores “100-Autorizado o Uso”, “101- Cancelamento de NF-e Homologado” ou “110-Uso Denegado”.
+O processamento do pedido de consulta de status de NF-e pode resultar em uma mensagem de erro ou retornar à situação atual da NF-e consultada. No caso de localização da NF-e retornar o cStat com os valores “100-Autorizado o Uso”, “101- Cancelamento de NF-e Homologado” ou “110-Uso Denegado”.
 
 5.5. Web Service – NfeStatusServico
 
@@ -2895,9 +3377,24 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Figura 5-5 – Fluxo do Web Service nfeStatusServico
 
+<!-- figura b032e9b8ccd1 -->
+
+> **[Figura, página 85, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Status do Serviço (NfeStatusServico)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual**.
+>
+> 1. Client NFe → Web Service **NfeStatusServico**, método `nfeStatusServicoNF`: Consulta Status
+> 2. Web Service → Aplicação NF-e, bloco Consulta Status: `Proc.`
+> 3. Aplicação NF-e → Web Service: `Ret`
+> 4. Web Service → Client NFe: Retorno
+
 5.5.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML para a consulta do status do serviço.  Schema XML: consStatServ_v4.00.xsd
+Entrada: Estrutura XML para a consulta do status do serviço. Schema XML: consStatServ_v4.00.xsd
+
+Tabela 5-17 – Leiaute Mensagem de Entrada do Web Service nfeStatusServico
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2909,7 +3406,9 @@ Entrada: Estrutura XML para a consulta do status do serviço.  Schema XML: consS
 
 5.5.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML contendo a mensagem do resultado da consulta do status do serviço:  Schema XML: retConsStatServ_4.00.xsd
+Retorno: Estrutura XML contendo a mensagem do resultado da consulta do status do serviço: Schema XML: retConsStatServ_4.00.xsd
+
+Tabela 5-18 – Leiaute Mensagem de Retorno do Web Service nfeStatusServico
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2937,7 +3436,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.5.3. Descrição do Processo de Web Service
 
-Este método é responsável por receber as solicitações referentes à consulta do status do serviço do Portal da Secretaria de Fazenda Estadual.  O aplicativo do contribuinte envia a solicitação para o Web Service da Secretaria de Fazenda Estadual.  Ao receber a solicitação a aplicação do Portal da Secretaria de Fazenda Estadual processa a solicitação de consulta, e retorna mensagem contendo a status do serviço.  As empresas que construírem um aplicativo que se mantenha em "loop" permanente de consulta a este Web Service, devem aguardar um tempo mínimo de 3 minutos entre cada consulta, evitando sobrecarregar desnecessariamente os servidores da SEFAZ.
+Este método é responsável por receber as solicitações referentes à consulta do status do serviço do Portal da Secretaria de Fazenda Estadual. O aplicativo do contribuinte envia a solicitação para o Web Service da Secretaria de Fazenda Estadual. Ao receber a solicitação a aplicação do Portal da Secretaria de Fazenda Estadual processa a solicitação de consulta, e retorna mensagem contendo a status do serviço. As empresas que construírem um aplicativo que se mantenha em "loop" permanente de consulta a este Web Service, devem aguardar um tempo mínimo de 3 minutos entre cada consulta, evitando sobrecarregar desnecessariamente os servidores da SEFAZ.
 
 5.5.4. Regras de Validação
 
@@ -2950,6 +3449,10 @@ Tabela 5-19 – Regras de Validação Genéricas do Web Service nfeStatusServico
 | A |  |  | Validação do Certificado de Transmissão (protocolo TLS) |  |  |
 | B |  |  | Validação Inicial da Mensagem no Web Service |  |  |
 | D |  |  | Validação da Área de Dados |  |  |
+
+As regras de validação específicas deste WS podem ser vistas na Tabela 5-20.
+
+Tabela 5-20 – Regras de Validação Específicas do Web Service nfeStatusServico
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -2975,9 +3478,24 @@ Função: Serviço para consultar o cadastro de contribuintes do ICMS da unidade
 
 Figura 5-6 – Fluxo do Web Service NfeConsultaCadastro
 
+<!-- figura 35449933b1f6 -->
+
+> **[Figura, página 87, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Cadastro (Web Service NfeConsultaCadastro)
+>
+> Participantes: Contribuinte (Cliente NFe) e Secretaria de Fazenda Estadual (Web Service `NfeConsultaCadastro`, método `consultaCadastro`; Cadastro de Contribuintes, com o módulo Consulta).
+>
+> 1. O Cliente NFe envia a "Consulta Cadastro" ao método `consultaCadastro` do Web Service `NfeConsultaCadastro`.
+> 2. O Web Service repassa a mensagem ("Proc.") ao módulo Consulta do Cadastro de Contribuintes.
+> 3. O módulo devolve a resposta ("Re", rótulo cortado na figura) ao Web Service.
+> 4. A Secretaria de Fazenda Estadual devolve o "Retorno" ao Cliente NFe.
+
 5.6.1. Leiaute da Mensagem de Entrada
 
-Entrada: Estrutura XML para consulta ao cadastro de contribuintes ICMS.  Schema XML: consCad_v2.00.xsd
+Entrada: Estrutura XML para consulta ao cadastro de contribuintes ICMS. Schema XML: consCad_v2.00.xsd
+
+Tabela 5-21 – Leiaute Mensagem de Entrada do Web Service NfeConsultaCadastro
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observações |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2992,7 +3510,9 @@ Entrada: Estrutura XML para consulta ao cadastro de contribuintes ICMS.  Schema 
 
 5.6.2. Leiaute da Mensagem de Retorno
 
-Retorno: Estrutura XML com o retorno da consulta ao cadastro de contribuintes do ICMS.  Schema XML: retConsCad_v2.00.xsd
+Retorno: Estrutura XML com o retorno da consulta ao cadastro de contribuintes do ICMS. Schema XML: retConsCad_v2.00.xsd
+
+Tabela 5-22 – Leiaute Mensagem de Retorno do Web Service NfeConsultaCadastro
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observações |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3018,7 +3538,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | GR06d | CPF | CE | GP03 | N |  | 1-1 | 3-11 | CPF consultado |
 | GR06e | dhCons | E | GR03 | D |  | 1-1 |  | Data e hora de processamento da consulta Formato = AAAA-MM-DDTHH:MM:SS |
 | GR06f | cUF | E | GR03 | N |  | 1-1 | 2 | Código da UF que atendeu a solicitação. |
-| GR07 | infCad | G | GR03 | - | - | 0-N | - | Dados da situação cadastral |
+| GR07 | infCad | G | GR03 |  | - | 0-N | - | Dados da situação cadastral |
 |  |  |  |  |  |  |  |  | Esta estrutura existe somente para as consultas |
 |  |  |  |  |  |  |  |  | realizadas com sucesso cStat=111, com |
 |  |  |  |  |  |  |  |  | possibilidade de múltiplas ocorrências (Ex.: |
@@ -3062,7 +3582,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.6.3. Descrição do Processo de Web Service
 
-Este Web Service oferece a consulta pública do cadastro de contribuintes do ICMS de uma unidade federada.  O Web Service poderá ser oferecido por qualquer UF, sendo de oferecimento obrigatório para as UF que autorizam a emissão de qualquer espécie de Documento Fiscal eletrônico –  DF-e.  Apenas as empresas autorizadas a emitir Documentos Fiscais eletrônicos poderão utilizar este serviço. A UF que oferecer o Web Service deverá verificar se o CNPJ da empresa solicitante consta do cadastro nacional de emissores de Documentos Fiscais eletrônicos –  DF-e.  A identificação da empresa solicitante do serviço será realizada através do CNPJ contido na extensão otherName – OID=2.16.76.1.3.3 do certificado digital utilizado na conexão TLS.  Importante ressaltar que este Web Service não tem a mesma disponibilidade dos demais Web Services da NF-e.  O aplicativo do contribuinte envia a solicitação para o Web Service da Secretaria de Fazenda Estadual. Ao receber a solicitação a aplicação do Portal da Secretaria de Fazenda Estadual processará a solicitação de consulta, validando o argumento de pesquisa informado (CNPJ ou CPF ou IE), e retornará mensagem contendo a situação cadastral atual do contribuinte no cadastro de contribuintes do ICMS.
+Este Web Service oferece a consulta pública do cadastro de contribuintes do ICMS de uma unidade federada. O Web Service poderá ser oferecido por qualquer UF, sendo de oferecimento obrigatório para as UF que autorizam a emissão de qualquer espécie de Documento Fiscal eletrônico – DF-e. Apenas as empresas autorizadas a emitir Documentos Fiscais eletrônicos poderão utilizar este serviço. A UF que oferecer o Web Service deverá verificar se o CNPJ da empresa solicitante consta do cadastro nacional de emissores de Documentos Fiscais eletrônicos – DF-e. A identificação da empresa solicitante do serviço será realizada através do CNPJ contido na extensão otherName – OID=2.16.76.1.3.3 do certificado digital utilizado na conexão TLS. Importante ressaltar que este Web Service não tem a mesma disponibilidade dos demais Web Services da NF-e. O aplicativo do contribuinte envia a solicitação para o Web Service da Secretaria de Fazenda Estadual. Ao receber a solicitação a aplicação do Portal da Secretaria de Fazenda Estadual processará a solicitação de consulta, validando o argumento de pesquisa informado (CNPJ ou CPF ou IE), e retornará mensagem contendo a situação cadastral atual do contribuinte no cadastro de contribuintes do ICMS.
 
 5.6.4. Regras de Validação
 
@@ -3075,6 +3595,10 @@ Tabela 5-23 – Regras de Validação Genéricas do Web Service NfeConsultaCadas
 | A |  |  | Validação do Certificado de Transmissão (protocolo TLS) |  |  |
 | B |  |  | Validação Inicial da Mensagem no Web Service |  |  |
 | D |  |  | Validação da Área de Dados |  |  |
+
+As regras de validação específicas deste WS podem ser vistas na Tabela 5-24.
+
+Tabela 5-24 – Regras de Validação Específicas do Web Service NfeConsultaCadastro
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -3089,7 +3613,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| K02 | Se Certificado de Transmissão = e-CNPJ: • Acessar Cadastro Centralizado de Contribuionte (CCC): • Acessar Cadastro Nacional de Emissores (CNE): o Verificar CNPJ do Certificado Digital é emitente de NF-e (NT 2018.001) (Alterada na NT 2018.001 v 1.10) | Obrig . | 257 | Rej. | Rejeição: Solicitante não habilitado para emissão da NF-e |
+| K02 | Se Certificado de Transmissão = e-CNPJ: • Acessar Cadastro Centralizado de Contribuionte (CCC): ~~• Acessar Cadastro Nacional de Emissores~~ (CNE): o Verificar CNPJ do Certificado Digital é emitente de NF-e (NT 2018.001) (Alterada na NT 2018.001 v 1.10) | Obrig . | 257 | Rej. | Rejeição: Solicitante não habilitado para emissão da NF-e |
 | K02a | Se Certificado de Transmissão = e-CPF: • Acessar Cadastro Centralizado de Contribuintes (CCC): o Verificar CPF do Certificado Digital é emitente de NF-e (NT 2018.001) | Obrig. | 257 | Rej. | Rejeição: Solicitante não habilitado para emissão da NF-e |
 | K03 | Se informado CNPJ: Verificar dígito controle, ou zeros | Obrig. | 258 | Rej. | Rejeição: CNPJ da consulta inválido |
 | K04 | Se informado CNPJ: Acessar Cadastro Contribuinte por CNPJ Não encontrado Contribuinte | Obrig. | 259 | Rej. | Rejeição: CNPJ da consulta não cadastrado como contribuinte na UF |
@@ -3103,7 +3627,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 A consulta com sucesso poderá resultar:
 
-• cStat = 111 –  consulta cadastro com uma ocorrência; • cStat = 112 –  consulta cadastro com mais de uma ocorrência, existe mais de um estabelecimento para o argumento pesquisado –  ex.: consulta por IE de contribuinte com diversos estabelecimentos e inscrição estadual única.
+• cStat = 111 – consulta cadastro com uma ocorrência; • cStat = 112 – consulta cadastro com mais de uma ocorrência, existe mais de um estabelecimento para o argumento pesquisado – ex.: consulta por IE de contribuinte com diversos estabelecimentos e inscrição estadual única.
 
 5.7. Web Service – NfeDistribuicaoDFe
 
@@ -3111,16 +3635,30 @@ Função: Serviço destinado à distribuição de informações resumidas e docu
 
 Figura 5-7 – Fluxo do Web Service nfeDistribuicaoDFe
 
+<!-- figura 7405e481c140 -->
+
+> **[Figura, página 90, descrita em texto a partir da imagem]**
+>
+> Fluxo: Distribuição de DF-e de interesse (Web Service NFeDistribuicaoDFe)
+>
+> Participantes: Ator da NF-e (Cliente) e WS do Ambiente Nacional da NF-e (Web Service `NFeDistribuicaoDFe`, método `nfeDistDFeInteresse`; Aplicação NF-e, com o módulo Distribui documentos).
+>
+> 1. O Cliente envia a "Consulta DF-e de interesse" ao método `nfeDistDFeInteresse` do Web Service `NFeDistribuicaoDFe`.
+> 2. O Web Service repassa a mensagem ("Req.") ao módulo Distribui documentos da Aplicação NF-e.
+> 3. O módulo devolve a resposta ("Ret.") ao Web Service.
+> 4. O Ambiente Nacional devolve o "Retorno" ao Cliente.
+
 Este serviço permite que um ator da NF-e tenha acesso aos documentos fiscais eletrônicos (DF-e) e informações resumidas que não tenham sido gerados por ele e que sejam de seu interesse. Pode ser
 
 Página 90 / 150
 
+> **Riscado no original (texto retirado nesta versão):** • Acessar Cadastro Nacional de Emissores · (CNE):
 
 <!-- página 91 -->
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-consumido por qualquer ator de NF-e, Pessoa Jurídica ou Pessoa Física, que possua um certificado digital de PJ ou PF. No caso de Pessoa Jurídica, a empresa será autenticada pelo CNPJ base e poderá realizar a consulta com qualquer CNPJ da empresa desde que o CNPJ base consultado seja o mesmo do certificado digital.  Os documentos fiscais eletrônicos e informações resumidas estarão disponíveis para distribuição por até 3 meses após sua recepção pelo Ambiente Nacional da NF-e. A distribuição ocorrerá para os atores que desempenham papéis de emitente, destinatário, transportador e terceiros (informado na tag autXML) conforme a Tabela 5-25.
+consumido por qualquer ator de NF-e, Pessoa Jurídica ou Pessoa Física, que possua um certificado digital de PJ ou PF. No caso de Pessoa Jurídica, a empresa será autenticada pelo CNPJ base e poderá realizar a consulta com qualquer CNPJ da empresa desde que o CNPJ base consultado seja o mesmo do certificado digital. Os documentos fiscais eletrônicos e informações resumidas estarão disponíveis para distribuição por até 3 meses após sua recepção pelo Ambiente Nacional da NF-e. A distribuição ocorrerá para os atores que desempenham papéis de emitente, destinatário, transportador e terceiros (informado na tag autXML) conforme a Tabela 5-25.
 
 Tabela 5-25 – Leiaute Mensagem de Entrada do Web Service nfeAutorizacao
 
@@ -3143,7 +3681,7 @@ Tabela 5-25 – Leiaute Mensagem de Entrada do Web Service nfeAutorizacao
 
 1 Os documentos fiscais e resumos de eventos estarão disponíveis somente se o destinatário se manifestar dando "Ciência da Operação", “Operação não Realizada” ou "Confirmação de Operação" para a NF-e, exceto para o Evento de Cancelamento, que será disponibilizado mesmo sem a manifestação do destinatário. Antes da manifestação ficará disponível para o destinatário somente a estrutura XML de “Resumo de NF-e” e o cancelamento de NF-e.
 
-2 A NF-e estará disponível somente para o transportador identificado no grupo X03.  3 A NF-e estará disponível para terceiros somente cujo CNPJ ou CPF estiver informado na tag autXML. 4 Eventos de Pedido de Prorrogação de Prazo da NT 2015.001: EPP1 e EPP2 (Evento Pedido de Prorrogação 1º e 2º Prazo), ECPP1 e ECPP2 (Evento Cancelamento Pedido de Prorrogação 1º e 2º Prazo). 5 Eventos do Fisco em Resposta ao Pedido de Prorrogação de Prazo da NT 2015.001: EFPP1 e EFPP2 (Evento Fisco Resposta ao Pedido de Prorrogação 1º e 2º Prazo), EFCPP1 e EFCPP2 (Evento Fisco Resposta ao Cancelamento de Prorrogação 1º e 2º Prazo).
+2 A NF-e estará disponível somente para o transportador identificado no grupo X03. 3 A NF-e estará disponível para terceiros somente cujo CNPJ ou CPF estiver informado na tag autXML. 4 Eventos de Pedido de Prorrogação de Prazo da NT 2015.001: EPP1 e EPP2 (Evento Pedido de Prorrogação 1º e 2º Prazo), ECPP1 e ECPP2 (Evento Cancelamento Pedido de Prorrogação 1º e 2º Prazo). 5 Eventos do Fisco em Resposta ao Pedido de Prorrogação de Prazo da NT 2015.001: EFPP1 e EFPP2 (Evento Fisco Resposta ao Pedido de Prorrogação 1º e 2º Prazo), EFCPP1 e EFCPP2 (Evento Fisco Resposta ao Cancelamento de Prorrogação 1º e 2º Prazo).
 
 6 Os Eventos de Averbação serão distribuídos a partir da implantação da BT 2017.001 v1.0.
 
@@ -3151,7 +3689,9 @@ Tabela 5-25 – Leiaute Mensagem de Entrada do Web Service nfeAutorizacao
 
 5.7.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML com o pedido de distribuição de DF-e de interesse do ator  Schema XML: distDFeInt_v9.99.xsd
+Entrada: Estrutura XML com o pedido de distribuição de DF-e de interesse do ator Schema XML: distDFeInt_v9.99.xsd
+
+Tabela 5-26 – Leiaute Mensagem de Entrada do Web Service nfeDistribuicaoDFe
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3181,7 +3721,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.7.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML com os documentos de interesse do ator (qtde máxima=50).  Schema XML: retDistDFeInt _v9.99.xsd
+Retorno: Estrutura XML com os documentos de interesse do ator (qtde máxima=50). Schema XML: retDistDFeInt _v9.99.xsd
+
+Tabela 5-27 – Leiaute Mensagem de Retorno do Web Service nfeDistribuicaoDFe
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3198,7 +3740,7 @@ Retorno: Estrutura XML com os documentos de interesse do ator (qtde máxima=50).
 |  |  |  |  |  |  |  | eletrônicos de interesse da pessoa física ou empresa. |
 | B11 | docZip | E | B10 | B64 | 1-50 |  | Informação resumida ou documento fiscal eletrônico de interesse da ou empresa. O conteúdo desta tag estará compactado no padrão gZip. O tipo do campo é base64Binary. |
 | B12 | NSU | A | B11 | N | 1-1 | 1-15 | NSU do document fiscal |
-| B13 | schema | A | B11 | C | 1-1 | - | Identificação do Schema XML que será utilizado para validar o XML existente no campo seguinte. Vai identificar o tipo do documento e sua versão. Exemplos: resNFe v1.00.xsd; procNFe v3.10.xsd, resEvento 1.00.xsd _ _ _ - procEventoNFe v1.00.xsd _ |
+| B13 | schema | A | B11 | C | 1-1 | - | Identificação do Schema XML que será utilizado para validar o XML existente no campo seguinte. Vai identificar o tipo do documento e sua versão. Exemplos: resNFe_v1.00.xsd; procNFe_v3.10.xsd, resEvento_1.00.xsd - procEventoNFe_v1.00.xsd |
 
 5.7.3. Mensagem de Retorno Compactada
 
@@ -3211,15 +3753,15 @@ Página 92 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-Para minimizar necessidades de infraestrutura de rede cada documento contido na mensagem de retorno da solicitação será compactado (tag:docZip). Estima-se que a compactação reduzirá o tamanho da mensagem de retorno em aproximadamente 60%.  A aplicação do Ambiente Nacional irá compactar individualmente cada documento da mensagem de retorno e a aplicação cliente deverá descompactá-lo e seguir o procedimento normal do tratamento do documento descompactado.  O padrão de compactação adotado para o projeto será o Gzip (GNU zip) que é implementado nas plataformas Java e .NET.
+Para minimizar necessidades de infraestrutura de rede cada documento contido na mensagem de retorno da solicitação será compactado (tag:docZip). Estima-se que a compactação reduzirá o tamanho da mensagem de retorno em aproximadamente 60%. A aplicação do Ambiente Nacional irá compactar individualmente cada documento da mensagem de retorno e a aplicação cliente deverá descompactá-lo e seguir o procedimento normal do tratamento do documento descompactado. O padrão de compactação adotado para o projeto será o Gzip (GNU zip) que é implementado nas plataformas Java e .NET.
 
 5.7.4. Descrição do Processo de Distribuição de DF-e de Interesse
 
-Este serviço pode ser consumido por atores que desempenham papel na NF-e de emitente, destinatário, transportador ou terceiro, Pessoa Física ou Jurídica, que possua um certificado digital com, respectivamente, seu CPF ou seu CNPJ.  O Ambiente Nacional gera um número sequencial único (NSU) para cada interessado nos documentos fiscais. Os documentos recuperados deverão conter uma sequência de numeração sem intervalos em sua base de dados.
+Este serviço pode ser consumido por atores que desempenham papel na NF-e de emitente, destinatário, transportador ou terceiro, Pessoa Física ou Jurídica, que possua um certificado digital com, respectivamente, seu CPF ou seu CNPJ. O Ambiente Nacional gera um número sequencial único (NSU) para cada interessado nos documentos fiscais. Os documentos recuperados deverão conter uma sequência de numeração sem intervalos em sua base de dados.
 
-5.7.4.1. Geração do pedido de distribuição  O XML do pedido de distribuição suporta três tipos de consultas que são definidas de acordo com a tag informada no XML. As tags são distNSU, consNSU e consChNFe.  a) distNSU – Distribuição de Conjunto de DF-e a Partir do NSU Informado  A aplicação cliente do WS deve informar o último número sequencial único (ultNSU) que possui. Caso o NSU informado seja menor que o primeiro NSU disponível para distribuição, a aplicação do Ambiente Nacional deverá fornecer os documentos a partir do primeiro disponível para consulta.  b) consNSU – Consulta DF-e Vinculado ao NSU Informado  Este processo de consulta DF-e a partir de um NSU permite que o interessado nos documentos fiscais consulte de maneira pontual um NSU que foi identificado como faltante em sua base de dados.  A aplicação cliente do WS deve informar o número sequencial único (NSU) identificado como faltante em sua base de dados  c) consChNFe – Consulta de NF-e por Chave de Acesso Informada  Este processo de consulta a partir de uma chave de acesso permite que o interessado na NF-e consulte de maneira pontual uma chave de acesso e obtenha o documento relativo à esta chave. A aplicação cliente do WS deve informar uma chave de acesso válida para recuperar a NF-e.
+5.7.4.1. Geração do pedido de distribuição O XML do pedido de distribuição suporta três tipos de consultas que são definidas de acordo com a tag informada no XML. As tags são distNSU, consNSU e consChNFe. a) distNSU – Distribuição de Conjunto de DF-e a Partir do NSU Informado A aplicação cliente do WS deve informar o último número sequencial único (ultNSU) que possui. Caso o NSU informado seja menor que o primeiro NSU disponível para distribuição, a aplicação do Ambiente Nacional deverá fornecer os documentos a partir do primeiro disponível para consulta. b) consNSU – Consulta DF-e Vinculado ao NSU Informado Este processo de consulta DF-e a partir de um NSU permite que o interessado nos documentos fiscais consulte de maneira pontual um NSU que foi identificado como faltante em sua base de dados. A aplicação cliente do WS deve informar o número sequencial único (NSU) identificado como faltante em sua base de dados c) consChNFe – Consulta de NF-e por Chave de Acesso Informada Este processo de consulta a partir de uma chave de acesso permite que o interessado na NF-e consulte de maneira pontual uma chave de acesso e obtenha o documento relativo à esta chave. A aplicação cliente do WS deve informar uma chave de acesso válida para recuperar a NF-e.
 
-5.7.4.2. CNPJ ou CPF do Interessado no DF-e  Informar o CPF da pessoa física ou CNPJ da empresa para recuperação de DF-e de seu interesse. Este campo possibilita que uma empresa consiga recuperar os DF-e de qualquer um de seus estabelecimentos utilizando somente um certificado digital PJ.
+5.7.4.2. CNPJ ou CPF do Interessado no DF-e Informar o CPF da pessoa física ou CNPJ da empresa para recuperação de DF-e de seu interesse. Este campo possibilita que uma empresa consiga recuperar os DF-e de qualquer um de seus estabelecimentos utilizando somente um certificado digital PJ.
 
 Página 93 / 150
 
@@ -3228,19 +3770,19 @@ Página 93 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-5.7.4.3. Envio das Informações  O pedido de distribuição será enviado por Web Service, sendo necessário o uso de um certificado digital de PJ ou PF válido.  O WS do Ambiente Nacional é acionado pela aplicação cliente do interessado que deve enviar uma mensagem que atenda os padrões estabelecidos neste manual.
+5.7.4.3. Envio das Informações O pedido de distribuição será enviado por Web Service, sendo necessário o uso de um certificado digital de PJ ou PF válido. O WS do Ambiente Nacional é acionado pela aplicação cliente do interessado que deve enviar uma mensagem que atenda os padrões estabelecidos neste manual.
 
-5.7.4.4. Processamento da Requisição de Distribuição de Conjunto de DF-e a Partir do NSU Informado (distNSU)  O Web Service deverá gerar lotes com até 50 documentos ao interessado com informações resumidas ou documentos fiscais eletrônicos que tenham o número sequencial único (NSU) superior ao NSU informado.  Caso o NSU informado seja menor que o primeiro NSU disponível para distribuição, a aplicação do Ambiente Nacional deverá fornecer os documentos a partir do primeiro disponível para consulta.  A criação do lote de documentos deverá observar as seguintes regras:
+5.7.4.4. Processamento da Requisição de Distribuição de Conjunto de DF-e a Partir do NSU Informado (distNSU) O Web Service deverá gerar lotes com até 50 documentos ao interessado com informações resumidas ou documentos fiscais eletrônicos que tenham o número sequencial único (NSU) superior ao NSU informado. Caso o NSU informado seja menor que o primeiro NSU disponível para distribuição, a aplicação do Ambiente Nacional deverá fornecer os documentos a partir do primeiro disponível para consulta. A criação do lote de documentos deverá observar as seguintes regras:
 
 • Ordem crescente de NSU • O lote poderá conter qualquer tipo de documento válido e seu respectivo NSU • Quantidade máxima de documentos no lote: 50 documentos
 
-Documentos emitidos pela própria empresa não estarão disponíveis para consulta.  Importante ressaltar que o processo de recepção e sincronização não será realizado em ordem cronológica de emissão ou autorização de uso, uma vez que a geração do NSU dos documentos será organizada por ordem cronológica de recepção pelo Ambiente Nacional.  Não existe necessidade de o Ambiente Nacional estar sincronizado em tempo real com todos os documentos fiscais autorizados. Como a geração do NSU será organizada por ordem de inserção de documentos, a empresa ou pessoa física conseguirá recuperar todos os documentos de seu interesse tão logo estes sejam recebidos pelo Ambiente Nacional da NF-e.  É conveniente manter um controle do primeiro NSU válido para consulta. A resposta do WS do Ambiente Nacional poderá ser:
+Documentos emitidos pela própria empresa não estarão disponíveis para consulta. Importante ressaltar que o processo de recepção e sincronização não será realizado em ordem cronológica de emissão ou autorização de uso, uma vez que a geração do NSU dos documentos será organizada por ordem cronológica de recepção pelo Ambiente Nacional. Não existe necessidade de o Ambiente Nacional estar sincronizado em tempo real com todos os documentos fiscais autorizados. Como a geração do NSU será organizada por ordem de inserção de documentos, a empresa ou pessoa física conseguirá recuperar todos os documentos de seu interesse tão logo estes sejam recebidos pelo Ambiente Nacional da NF-e. É conveniente manter um controle do primeiro NSU válido para consulta. A resposta do WS do Ambiente Nacional poderá ser:
 
-• Rejeição –  com a devolução da mensagem com o motivo da falha informado no cStat; • Nenhum documento localizado – não existe documentos fiscais para o CNPJ/CPF informado – cStat=”137-Nenhum documento localizado”; • Documento localizado – com a devolução dos documentos fiscais encontrados – cStat=”138- Documento(s) localizado(s)”.
+• Rejeição – com a devolução da mensagem com o motivo da falha informado no cStat; • Nenhum documento localizado – não existe documentos fiscais para o CNPJ/CPF informado – cStat=”137-Nenhum documento localizado”; • Documento localizado – com a devolução dos documentos fiscais encontrados – cStat=”138- Documento(s) localizado(s)”.
 
 A empresa deverá aguardar um tempo mínimo de uma hora para efetuar uma nova solicitação de distribuição caso receba a indicação que não existem mais documentos a serem pesquisados na base de dados do Ambiente Nacional. Se o NSU informado (tag:ultNSU) for igual ao maior NSU do Ambiente Nacional (tag:maxNSU), então não existem mais documentos a serem pesquisados no momento.
 
-5.7.4.5. Processamento da Requisição de Consulta DF-e Vinculado ao NSU Informado (consNSU)  Considerando que o Ambiente Nacional gera NSU sem lacunas, o processo de distribuição de conjunto de DF-e a partir do NSU informado (tag:distNSU) disponibiliza para o interessado uma
+5.7.4.5. Processamento da Requisição de Consulta DF-e Vinculado ao NSU Informado (consNSU) Considerando que o Ambiente Nacional gera NSU sem lacunas, o processo de distribuição de conjunto de DF-e a partir do NSU informado (tag:distNSU) disponibiliza para o interessado uma
 
 Página 94 / 150
 
@@ -3249,13 +3791,13 @@ Página 94 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-sequência de numeração ordenada de forma ascendente. A identificação de alguma lacuna na base de dados do interessado indica que houve alguma falha no processo de distribuição dos documentos.  Neste caso, o interessado deve consultar pontualmente os NSU identificados como faltantes em sua base de dados através do método nfeDistDFeInteresse do Web Service nfeDistribuicaoDFe informando o NSU desejado no conteúdo da tag consNSU no XML de requisição A resposta do WS poderá ser:
+sequência de numeração ordenada de forma ascendente. A identificação de alguma lacuna na base de dados do interessado indica que houve alguma falha no processo de distribuição dos documentos. Neste caso, o interessado deve consultar pontualmente os NSU identificados como faltantes em sua base de dados através do método nfeDistDFeInteresse do Web Service nfeDistribuicaoDFe informando o NSU desejado no conteúdo da tag consNSU no XML de requisição A resposta do WS poderá ser:
 
-• Rejeição –  com a devolução da mensagem com o motivo da falha informado no cStat; • Nenhum documento localizado – indicando que o Ambiente Nacional não gerou o NSU e o interessado deve desconsiderá-lo – cStat=”137-Nenhum documento localizado”; • Documento localizado – com a devolução do documento fiscal encontrado – cStat=”138- Documento localizado.
+• Rejeição – com a devolução da mensagem com o motivo da falha informado no cStat; • Nenhum documento localizado – indicando que o Ambiente Nacional não gerou o NSU e o interessado deve desconsiderá-lo – cStat=”137-Nenhum documento localizado”; • Documento localizado – com a devolução do documento fiscal encontrado – cStat=”138- Documento localizado.
 
-5.7.4.6. Processamento da Requisição de Consulta de NF-e por Chave de Acesso Informada (consChNFe)  O processo de consulta por chave de acesso (tag: chNFe) permite ao interessado consultar pontualmente uma NF-e pela chave de acesso. A chave de acesso informada deve ser válida, existir no Ambiente Nacional e estar vinculada ao interessado como destinatário, transportador ou terceiro.  Caso a consulta seja realizada pelo destinatário o Ambiente Nacional irá verificar a existência de sua manifestação (“Ciência da Operação”, “Operação não Realizada” ou “Confirmação de Operação”). Em caso da existência da manifestação do destinatário a NF-e será retornada para o destinatário. Caso contrário, será retornado apenas o resumo da NF-e. Com o resumo o destinatário terá as informações necessárias para realizar a manifestação.  Para transportador e terceiros a NF-e estará disponível integralmente na consulta. Para o emitente a NF-e não será disponibilizada nesta consulta.  Assim como nas demais consultas disponibilizadas pelo Web Service nfeDistribuicaoDFe, a consulta por chave de acesso estará disponível para documentos recebidos pelo Ambiente Nacional nos últimos 90 dias. Após este período não será possível recuperar a NF-e.  A resposta do WS poderá ser:
+5.7.4.6. Processamento da Requisição de Consulta de NF-e por Chave de Acesso Informada (consChNFe) O processo de consulta por chave de acesso (tag: chNFe) permite ao interessado consultar pontualmente uma NF-e pela chave de acesso. A chave de acesso informada deve ser válida, existir no Ambiente Nacional e estar vinculada ao interessado como destinatário, transportador ou terceiro. Caso a consulta seja realizada pelo destinatário o Ambiente Nacional irá verificar a existência de sua manifestação (“Ciência da Operação”, “Operação não Realizada” ou “Confirmação de Operação”). Em caso da existência da manifestação do destinatário a NF-e será retornada para o destinatário. Caso contrário, será retornado apenas o resumo da NF-e. Com o resumo o destinatário terá as informações necessárias para realizar a manifestação. Para transportador e terceiros a NF-e estará disponível integralmente na consulta. Para o emitente a NF-e não será disponibilizada nesta consulta. Assim como nas demais consultas disponibilizadas pelo Web Service nfeDistribuicaoDFe, a consulta por chave de acesso estará disponível para documentos recebidos pelo Ambiente Nacional nos últimos 90 dias. Após este período não será possível recuperar a NF-e. A resposta do WS poderá ser:
 
-• Rejeição –  com a devolução da mensagem com o motivo da falha informado no cStat; • Nenhum documento localizado – indicando que o Ambiente Nacional não possui a NF-e consultada – cStat= “137-Nenhum documento localizado”; • Documento localizado – com a devolução do documento fiscal encontrado – cStat= “138- Documento localizado”.
+• Rejeição – com a devolução da mensagem com o motivo da falha informado no cStat; • Nenhum documento localizado – indicando que o Ambiente Nacional não possui a NF-e consultada – cStat= “137-Nenhum documento localizado”; • Documento localizado – com a devolução do documento fiscal encontrado – cStat= “138- Documento localizado”.
 
 5.7.5. Regras de Validação
 
@@ -3277,6 +3819,8 @@ Página 95 / 150
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 As regras de validação específicas deste WS podem ser vistas na Tabela 5-29.
+
+Tabela 5-29 – Regras de Validação Específicas do Web Service nfeDistribuicaoDFe
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -3300,13 +3844,13 @@ As regras de validação específicas deste WS podem ser vistas na Tabela 5-29.
 | H182 | NF-e Cancelada, arquivo NF-e indisponível para download | Obrig. | 653 | Rej. | Rejeição: NF-e Cancelada, arquivo indisponível para download |
 | H192 | NF-e Denegada, arquivo NF-e indisponível para download | Obrig. | 654 | Rej. | Rejeição: NF-e Denegada, arquivo indisponível para download |
 
-download 1 ........ Validação aplicada para os tipos de consulta distNSU e consNSU. 2 ........ Validações aplicadas somente para o tipo de consulta consChNFe.
+1 ........ Validação aplicada para os tipos de consulta distNSU e consNSU. 2 ........ Validações aplicadas somente para o tipo de consulta consChNFe.
 
 5.7.6. Leiautes Resumidos
 
 Para possibilitar o compartilhamento de informações relevantes para o ator de forma a manter o sigilo da informação, foram criados dois novos leiautes contendo informações resumidas das NF-e e informações resumidas dos eventos.
 
-5.7.6.1. Leiaute Resumo da NF-e  Descrição: Estrutura XML gerada pelo Ambiente Nacional com o conjunto de informações resumidas da NF-e. Este documento será distribuído para os destinatários possibilitando sua manifestação na operação acobertada pela Nota Fiscal eletrônica emitida para o seu CNPJ.
+5.7.6.1. Leiaute Resumo da NF-e Descrição: Estrutura XML gerada pelo Ambiente Nacional com o conjunto de informações resumidas da NF-e. Este documento será distribuído para os destinatários possibilitando sua manifestação na operação acobertada pela Nota Fiscal eletrônica emitida para o seu CNPJ.
 
 Página 96 / 150
 
@@ -3317,9 +3861,11 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Schema XML: resNFe_v1.01.xsd
 
+Tabela 5-30 – Leiaute Mensagem de Resumo da NF-e
+
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observações |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| C01 | resNFe | G | - | - | - | - | - | TAG raíz com o conjunto de informações resumidas da |
+| C01 | resNFe | G | - |  | - | - | - | TAG raíz com o conjunto de informações resumidas da |
 |  |  |  |  |  |  |  |  | NF-e. Este conjunto de informação será gerado |
 |  |  |  |  |  |  |  |  | quando a NF-e for autorizada ou denegada. |
 | C02 | versao | A | C01 | N |  | 1-1 | 2v2 | Versão do leiaute |
@@ -3336,7 +3882,9 @@ Schema XML: resNFe_v1.01.xsd
 | C13 | nProt | E | C01 | N |  | 1-1 | 15 | Número de protocolo da NF-e, conforme item 4.3.5 |
 | C14 | cSitNFe | E | C01 | N |  | 1-1 | 1 | Situação da NF-e: 1=Uso autorizado; 2=Uso denegado; 3=NF-e Cancelada; |
 
-5.7.6.2. Leiaute Resumo de Evento de NF-e  Descrição: Estrutura XML gerada pelo Ambiente Nacional com o conjunto de informações resumidas de um evento de NF-e.  Schema XML: resEvento_ v1.01.xsd
+5.7.6.2. Leiaute Resumo de Evento de NF-e Descrição: Estrutura XML gerada pelo Ambiente Nacional com o conjunto de informações resumidas de um evento de NF-e. Schema XML: resEvento_ v1.01.xsd
+
+Tabela 5-31 – Leiaute Mensagem de Resumo de Evento da NF-e
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observações |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3366,6 +3914,37 @@ O modelo de distribuição de documentos é baseado na geração de um número s
 
 Figura 5-8 – Visão Geral do Modelo de Distribuição
 
+<!-- figura 4578c5659f95 -->
+
+> **[Figura, página 98, descrita em texto a partir da imagem]**
+>
+> Fluxo: Geração de NSU e distribuição de DF-e entre Emitente, Ambiente Nacional e Destinatário
+>
+> Participantes (colunas): Emitente, Ambiente Nacional e Destinatário. Os números são os das caixas na figura.
+>
+> 1. Emitente: "Emite NF-e". Envia a "NF-e" ao Ambiente Nacional (caixa 2).
+> 2. Ambiente Nacional: "Gera NSU para o **destinatário** com o **resumo da NF-e**". Seta "Resumo NF-e – NSU 1" para o Destinatário (caixa 3).
+> 3. Destinatário: "Consulta NFeDistribuicaoDFe".
+> 4. Destinatário: "Gera evento de destinatário (Ex. Manifestação)". Envia o "Evento Destinatário" ao Ambiente Nacional (caixa 5).
+> 5. Ambiente Nacional: "Gera NSU para o **emitente** com o **evento do destinatário**". Seta "Evento Destinatário – NSU 1" para o Emitente (caixa 7).
+> 6. Ambiente Nacional: "Gera NSU para o **destinatário** com a **NF-e**". Seta "NF-e – NSU 2" para o Destinatário (caixa 8).
+> 7. Emitente: "Consulta NFeDistribuicaoDFe".
+> 8. Destinatário: "Consulta NFeDistribuicaoDFe".
+> 9. Emitente: "Gerar evento de emitente". Envia o "Evento Emitente" ao Ambiente Nacional (caixa 10).
+> 10. Ambiente Nacional: "Gera NSU para o **destinatário** com o **evento do emitente**". Seta "Evento Emitente – NSU 3" para o Destinatário (caixa 11).
+> 11. Destinatário: "Consulta NFeDistribuicaoDFe".
+> 12. Ambiente Nacional: "**Evento do fisco** gera NSU para **emitente** e **destinatário**". Seta "Evento Fisco – NSU 2" para o Emitente e seta "Evento Fisco – NSU 4" para o Destinatário (as duas caixas de número 13).
+> 13. Emitente e Destinatário (duas caixas com o número 13): "Consulta NFeDistribuicaoDFe".
+>
+> Sequência de NSU de cada um, segundo as setas:
+>
+> | NSU | Emitente | Destinatário |
+> |---|---|---|
+> | 1 | Evento Destinatário | Resumo NF-e |
+> | 2 | Evento Fisco | NF-e |
+> | 3 |  | Evento Emitente |
+> | 4 |  | Evento Fisco |
+
 A consulta no Web Service nfeDistribuicaoDFe poderá ser realizada a qualquer instante pela empresa ou pessoa física. O Ambiente Nacional disponibilizará para consulta os documentos de interesse de cada ator. Seguem os passos do fluxo exemplificado:
 
 (1) O emitente gera e transmite uma NF-e que será autorizada pela Sefaz e compartilhada com o Ambiente Nacional; (2) O Ambiente Nacional gera um NSU para o destinatário do resumo da NF-e e o disponibiliza para consulta; (3) O destinatário consulta o WS nfeDistribuicaoDFe a partir do último NSU recebido e recupera o resumo da NF-e; (4) O destinatário, de posse do resumo da NF-e, gera um evento de NF-e (Ex. evento de manifestação do destinatário); (5) O Ambiente Nacional gera um NSU do evento gerado pelo destinatário para o emitente e o disponibiliza para consulta; (6) Caso seja um evento de manifestação do destinatário diferente do tipo “desconhecimento da operação”, o Ambiente Nacional gera um NSU para o destinatário com a NF-e (liberação do download); (7) O emitente consulta o WS nfeDistribuicaoDFe a partir do último NSU recebido e recupera o evento gerado pelo destinatário; (8) O destinatário consulta o WS nfeDistribuicaoDFe a partir do último NSU recebido e recupera a NF-e; (9) O emitente gera um evento de sua NF-e (ex.: evento de cancelamento de NF-e, caso não exista outro evento que impeça este cancelamento) que será compartilhado pela Sefaz com o Ambiente Nacional; (10) O Ambiente Nacional gera um NSU para o destinatário do evento gerado pelo emitente e o disponibiliza
@@ -3385,7 +3964,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 (13) Tanto o emitente quanto o destinatário consultam o WS nfeDistribuicaoDFe a partir do último NSU
 
-recebido e recuperam o evento gerado pelo fisco;  O fluxo exemplificado resulta nos seguintes NSU para emitente e destinatário:
+recebido e recuperam o evento gerado pelo fisco; O fluxo exemplificado resulta nos seguintes NSU para emitente e destinatário:
 
 |  | NSU Emitente |  |  | Documento |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3397,11 +3976,11 @@ recebido e recuperam o evento gerado pelo fisco;  O fluxo exemplificado resulta 
 |  | 3 |  | Evento do Emitente |  |  |
 |  | 4 |  | Evento do Fisco |  |  |
 
-4 Evento do Fisco  Este novo modelo permitirá ao emitente a consulta dos eventos manifestados pelos destinatários de suas NF-e. Também será disponibilizado para o destinatário da NF-e qualquer evento gerado pelo emitente. Além disso, os eventos gerados pelo fisco serão disponibilizados tanto para o emitente quanto para o destinatário da NF-e.  O modelo simplifica o processo de download da NF-e uma vez que a partir da manifestação do destinatário o Ambiente Nacional gera automaticamente um NSU referenciando a NF-e e permitindo sua recuperação a partir do WS nfeDistribuicaoDFe.
+Este novo modelo permitirá ao emitente a consulta dos eventos manifestados pelos destinatários de suas NF-e. Também será disponibilizado para o destinatário da NF-e qualquer evento gerado pelo emitente. Além disso, os eventos gerados pelo fisco serão disponibilizados tanto para o emitente quanto para o destinatário da NF-e. O modelo simplifica o processo de download da NF-e uma vez que a partir da manifestação do destinatário o Ambiente Nacional gera automaticamente um NSU referenciando a NF-e e permitindo sua recuperação a partir do WS nfeDistribuicaoDFe.
 
-5.7.7.1. Recomendações Para Evitar o Uso Indevido  A análise do comportamento atual das aplicações das empresas (“aplicação cliente”) permite identificar algumas situações de “uso indevido” nos ambientes autorizadores.  Como exemplo maior do mau uso do ambiente, ressalta-se a falta de controle de algumas aplicações que entram em “loop”, consumindo recursos de forma indevida, sobrecarregando principalmente o canal de comunicação com a Internet.  Para este Web Service serão mantidos controles para identificar as situações de uso indevido de sucessivas tentativas de busca de registros já disponibilizados anteriormente.  As novas tentativas serão rejeitadas com o erro “656–Rejeição: Consumo Indevido”.
+5.7.7.1. Recomendações Para Evitar o Uso Indevido A análise do comportamento atual das aplicações das empresas (“aplicação cliente”) permite identificar algumas situações de “uso indevido” nos ambientes autorizadores. Como exemplo maior do mau uso do ambiente, ressalta-se a falta de controle de algumas aplicações que entram em “loop”, consumindo recursos de forma indevida, sobrecarregando principalmente o canal de comunicação com a Internet. Para este Web Service serão mantidos controles para identificar as situações de uso indevido de sucessivas tentativas de busca de registros já disponibilizados anteriormente. As novas tentativas serão rejeitadas com o erro “656–Rejeição: Consumo Indevido”.
 
-5.7.7.2. Endereços dos Web Services  Os endereços dos Web Services de Distribuição do Ambiente Nacional estão publicados no Portal da NF- e (http://www.nfe.fazenda.gov.br/portal), e no Portal de Homologação (http://hom.nfe.fazenda.gov.br/ portal) no menu “Serviços” / “Relação de Serviços Web”.
+5.7.7.2. Endereços dos Web Services Os endereços dos Web Services de Distribuição do Ambiente Nacional estão publicados no Portal da NF- e (http://www.nfe.fazenda.gov.br/portal), e no Portal de Homologação (http://hom.nfe.fazenda.gov.br/ portal) no menu “Serviços” / “Relação de Serviços Web”.
 
 5.8. Web Service – NFeRecepcaoEvento – Parte Geral
 
@@ -3416,9 +3995,24 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Figura 5-9 – Fluxo do Web Service NFeRecepcaoEvento
 
+<!-- figura b60149facf2d -->
+
+> **[Figura, página 100, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Registro de Eventos, emissor da NF-e (Web Service RecepcaoEvento)
+>
+> Participantes: Emissor NF-e (Cliente SRE) e WS da Fazenda (Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`; Aplicação SRE, com o módulo Recepção).
+>
+> 1. O Cliente SRE faz o "Envio de Evento da NF-e" ao método `nfeRecepcaoEvento` do Web Service `RecepcaoEvento`.
+> 2. O Web Service repassa a mensagem ("Proc.") ao módulo Recepção da Aplicação SRE.
+> 3. O módulo devolve a resposta ("Ret") ao Web Service.
+> 4. O WS da Fazenda devolve o "Retorno" ao Cliente SRE.
+
 5.8.1. Leiaute Mensagem de Entrada (Parte Geral)
 
-O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue abaixo o leiaute da parte geral da mensagem de entrada para os eventos.  Schema XML: envEvento_v1.00.xsd
+O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue abaixo o leiaute da parte geral da mensagem de entrada para os eventos. Schema XML: envEvento_v1.00.xsd
+
+Tabela 5-32 – Leiaute Mensagem de Entrada de Evento, Parte Geral
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor | Tam | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3456,7 +4050,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.8.2. Leiaute Mensagem de Retorno (Parte Geral)
 
-Retorno: Estrutura XML com a mensagem do resultado da transmissão.  Schema XML: retEnvEvento_v1.00.xsd
+Retorno: Estrutura XML com a mensagem do resultado da transmissão. Schema XML: retEnvEvento_v1.00.xsd
+
+Tabela 5-33 – Leiaute Mensagem de Retorno de Evento, Parte Geral
 
 | # | Campo | Ele | Pai | Tipo | Ocorr | Tam | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3505,7 +4101,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.8.3. Descrição do Processo de Web Service
 
-O WS de Eventos é acionado pelo interessado emissor da NF-e que deve enviar mensagem de registro de evento.  O processo de Registro de Eventos recebe eventos em uma estrutura de lotes, que podem conter de 1 a 20 eventos.
+O WS de Eventos é acionado pelo interessado emissor da NF-e que deve enviar mensagem de registro de evento. O processo de Registro de Eventos recebe eventos em uma estrutura de lotes, que podem conter de 1 a 20 eventos.
 
 5.8.4. Regras de Validação Genéricas Para Todos os Eventos
 
@@ -3521,7 +4117,9 @@ Tabela 5-34 – Regras de Validação Genéricas do Web Service NFeRecepcaoEvent
 | E | Validação do Certificado Digital de Assinatura |
 | F | Validação da Assinatura Digital |
 
-Grupo Descrição A Validação do Certificado de Transmissão (protocolo TLS) B Validação Inicial da Mensagem no Web Service D Validação da Área de Dados E Validação do Certificado Digital de Assinatura F Validação da Assinatura Digital  A validação do Schema XML é realizada em toda mensagem de entrada, mas como existe uma parte da mensagem que é variável pode ocorrer erro de falha de Schema XML da parte específica da mensagem que será identificado posteriormente.  As regras de validação da parte geral deste WS podem ser vistas na Tabela 5-35 (NT 2018.004); as regras de validação específicas para cada evento estão tratadas nas seções relativas a cada um deles.
+A validação do Schema XML é realizada em toda mensagem de entrada, mas como existe uma parte da mensagem que é variável pode ocorrer erro de falha de Schema XML da parte específica da mensagem que será identificado posteriormente. As regras de validação da parte geral deste WS podem ser vistas na Tabela 5-35 (NT 2018.004); as regras de validação específicas para cada evento estão tratadas nas seções relativas a cada um deles.
+
+Tabela 5-35 – Regras de Validação da Parte Geral do Web Service NFeRecepcaoEvento
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -3580,11 +4178,13 @@ o Recebido pelo Sistema de Registro de Eventos – vinculação do evento à res
 
 e prejudicada – o Evento será armazenado no repositório do Sistema de Registro de Eventos, a vinculação do evento à respectiva NF-e fica prejudicada face à inexistência da NF- e no momento do recebimento do Evento (cStat=136);
 
-A UF que recepcionar o Evento deve enviá-lo para o Sistema de Compartilhamento do AN – Ambiente Nacional – para que o Evento seja distribuído para todos os interessados.  A resposta da SEFAZ pode ser assinada e neste caso deve ser preenchido o atributo "Id' (HR12). Este atributo é opcional e não deve ser informado pela SEFAZ caso a mensagem de resposta não seja assinada. Esta orientação é válida para todos os tipos de evento.
+A UF que recepcionar o Evento deve enviá-lo para o Sistema de Compartilhamento do AN – Ambiente Nacional – para que o Evento seja distribuído para todos os interessados. A resposta da SEFAZ pode ser assinada e neste caso deve ser preenchido o atributo "Id' (HR12). Este atributo é opcional e não deve ser informado pela SEFAZ caso a mensagem de resposta não seja assinada. Esta orientação é válida para todos os tipos de evento.
 
 5.8.6. Armazenamento e Disponibilização do Evento
 
-O arquivo digital do Evento, com a respectiva informação do Registro de Evento da SEFAZ, deve ser mantido pelo emissor e disponibilizado para o destinatário, na forma da Tabela 5-36.  Schema XML: procEventoNFe_v1.00.xsd
+O arquivo digital do Evento, com a respectiva informação do Registro de Evento da SEFAZ, deve ser mantido pelo emissor e disponibilizado para o destinatário, na forma da Tabela 5-36. Schema XML: procEventoNFe_v1.00.xsd
+
+Tabela 5-36 – Leiaute da Informação do Registro de Evento
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Dec. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3595,9 +4195,27 @@ O arquivo digital do Evento, com a respectiva informação do Registro de Evento
 | YR05 | retEvento | G | ZR01 |  | - | 1-1 | - | - |  |
 | YR06 | (dados) | - | - | - |  | - | - | - | Dados do registro do Evento (mensagem de saída) |
 
-saída)
-
 Figura 5-10 – Diagrama Simplificado do procEventoNFe
+
+<!-- figura 9c681c1c60e8 -->
+
+> **[Figura, página 104, descrita em texto a partir da imagem]**
+>
+> Diagrama: estrutura XML de ProcEvento (evento mais o retorno)
+>
+> - `ProcEvento` (procEvento)
+>   - atributo `versao`
+>   - em ordem:
+>     - `evento`, tipo `TEvento`
+>       - atributos (não abertos na figura)
+>       - em ordem:
+>         - `infEvento` (não aberto na figura)
+>         - `ds:Signature`, tipo `ds:SignatureType`
+>     - `retEvento`, tipo `TretEvento`
+>       - atributos (não abertos na figura)
+>       - em ordem:
+>         - `infEvento` (não aberto na figura)
+>         - `ds:Signature`, tipo `ds:SignatureType`, opcional
 
 Página 104 / 150
 
@@ -3608,13 +4226,15 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.9. Web Service – NFeRecepcaoEvento – Cancelamento / Cancelamento por substituição
 
-(Atualizado pela NT 2018.004)  Função: evento destinado ao atendimento de solicitações de cancelamento de NF-e/NFC-e. O evento de cancelamento por substituição é específico para NFC-e.  Autor do Evento: O autor do evento é o emissor da NF-e e a NF-e deve existir no banco de dados da SEFAZ. A mensagem XML do evento será assinada com o certificado digital do emitente da NF-e. No caso do emitente pessoa jurídica, poderá ser usado o certificado digital da matriz ou de qualquer filial da empresa (mesmo CNPJ-Base)”.  Códigos dos Eventos:
+(Atualizado pela NT 2018.004) Função: evento destinado ao atendimento de solicitações de cancelamento de NF-e/NFC-e. O evento de cancelamento por substituição é específico para NFC-e. Autor do Evento: O autor do evento é o emissor da NF-e e a NF-e deve existir no banco de dados da SEFAZ. A mensagem XML do evento será assinada com o certificado digital do emitente da NF-e. No caso do emitente pessoa jurídica, poderá ser usado o certificado digital da matriz ou de qualquer filial da empresa (mesmo CNPJ-Base)”. Códigos dos Eventos:
 
 • 110111 – “Cancelamento” • 110112 – “Cancelamento por substituição”
 
 5.9.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8.  Schema XML: envEventoCancNFe_v1.00.xsd (tpEvento=110111) Schema XML: envEventoCancSubst_v1.00.xsd (tpEvento=110112)
+Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8. Schema XML: envEventoCancNFe_v1.00.xsd (tpEvento=110111) Schema XML: envEventoCancSubst_v1.00.xsd (tpEvento=110112)
+
+Tabela 5-37 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – Cancelamento
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3629,7 +4249,7 @@ Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag det
 
 5.9.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2.  Descrição do resultado do processamento do evento (xEvento): “Cancelamento homologado”
+Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2. Descrição do resultado do processamento do evento (xEvento): “Cancelamento homologado”
 
 Página 105 / 150
 
@@ -3638,7 +4258,7 @@ Página 105 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-Schema XML: retEnvEventoCancNFe_v1.00.xsd (tpEvento=110111) Schema XML: retEventoCancSubst_v1.00.xsd (tpEvento=110112)  O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
+Schema XML: retEnvEventoCancNFe_v1.00.xsd (tpEvento=110111) Schema XML: retEventoCancSubst_v1.00.xsd (tpEvento=110112) O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
 
 5.9.3. Regras de Validação
 
@@ -3690,7 +4310,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | 2P23-10 | • Número do Protocolo informado diverge do número do Protocolo da NF-e | Obrig. | 222 | Rej. | Rejeição: Protocolo de Autorização de Uso difere do cadastrado |
 | *** Banco de Dados: Evento |  |  |  |  |  |
 | 3P15-10 | Acesso BD de Eventos (Chave: Chave de Acesso, tpEvento, nSeqEvento): • Duplicidade do evento (tpEvento + chNFe + nSeqEvento) (*1) | Obrig. | 573 | Rej. | Rejeição: Duplicidade de Evento |
-| *** Banco de Dados: Evento 2 _ |  |  |  |  |  |
+| *** Banco de Dados: Evento_2 |  |  |  |  |  |
 
 Página 107 / 150
 
@@ -3703,9 +4323,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | --- | --- | --- | --- | --- | --- |
 | 4P15-14 | Se NF-e (Modelo 55): Acesso ao BD de Eventos (Chave: Chave de Acesso, tag:chNFe): • Existe evento de Manifestação do Destinatário o tpEvento = “210220-Confirmação da Operação” Exceção: A NF-e pode ter mais de um tipo de Manifestação do Destinatário, prevalecendo a última manifestação. Permitir o cancelamento se após o evento de “Confirmação” existir um dos eventos abaixo: o “210220 – Desconhecimento da Operação” o “210240 – Operação não Realizada”. | Obrig. | 221 | Rej. | Rejeição: Confirmado o recebimento da NF-e pelo destinatário |
 | 4P15-18 | • Existe evento de Conhecimento de Transporte ou MDF-e Autorizado, tpEvento: o “610600 – CT-e Autorizado” (Cancelamento: 610601) o “610610 – MDF-e Autorizado” (Cancelamento: 610611) o “610614 – MDF-e Autorizado com CT-e” (Canc: 610615) Exceção: Uma NF-e pode participar de vários CT-e / MDF-e. Permitir o cancelamento se todos os eventos deste tipo tiverem o correspondente evento de cancelamento. | Obrig. | 690 | Rej. | Rejeição: Pedido de Cancelamento para NF-e com CT- e / MDF-e |
-| 4P15-22 | • Existe evento de Registro de Passagem, tpEvento: o “610500 – Registro de Passagem NF-e” (Canc: 610501); o “610510 – Registro de Passagem MDF-e” (Canc: 610511) o “610514 – Registro Passagem MDF-e com CT- e” (Canc: 610515) o “610550 – Registro Passagem NF-e BRId” o “610552 – Registro Passagem Automático MDF-e” o “610554 – Registro Passagem Automático MDF-e com CT-e” Exceção: Uma NF-e pode ter vários Registros de Passagem. Permitir o cancelamento se todos os eventos deste tipo tiverem o correspondente evento de cancelamento. | Obrig. | 219 | Rej. | Rejeição: Circulação da NF-e verificada |
+| 4P15-22 | • Existe evento de Registro de Passagem, tpEvento: o “610500 – Registro de Passagem NF-e” (Canc: 610501); o “610510 – Registro de Passagem MDF-e” (Canc: 610511) o “610514 – Registro Passagem MDF-e com CT- e” (Canc: 610515) ~~o “610550 – Registro Passagem NF-e BRId”~~ o “610552 – Registro Passagem Automático MDF-e” o “610554 – Registro Passagem Automático MDF-e com CT-e” Exceção: Uma NF-e pode ter vários Registros de Passagem. Permitir o cancelamento se todos os eventos deste tipo tiverem o correspondente evento de cancelamento. | Obrig. | 219 | Rej. | Rejeição: Circulação da NF-e verificada |
 | 4P15-26 | • Existe evento da Suframa, tpEvento: o “990900 – Vistoria SUFRAMA”; o “9910910 – Internalização SUFRAMA”; | Obrig. | 304 | Rej. | Rejeição: Pedido de Cancelamento para NF-e com evento da Suframa |
-| *** Banco de Dados: NF-e 2 _ |  |  |  |  |  |
+| *** Banco de Dados: NF-e_2 |  |  |  |  |  |
 | 5P31-10 | Se tpEvento=110112 (Cancelamento por Substituição): Acesso BD NFE (Chave: Chave de Acesso Substituta, tag:chNFeRef): • Chave Acesso Substituta inexistente | Obrig. | 912 | Rej. | Rejeição: NF-e Substituta inexistente |
 | 5P31-14 | • Situação da NF-e = Denegada ou Cancelada | Obrig. | 913 | Rej. | Rejeição: NF-e Substituta Denegada ou Cancelada |
 | 5P31-20 | • Data de emissão da NF-e substituta (chNFeRef) maior que 2 horas da data de emissão da NF-e a ser cancelada (chNFe) | Obrig. | 914 | Rej. | Rejeição: Data de emissão da NF-e Substituta maior que 2 horas da data de emissão da NF-e a ser cancelada |
@@ -3714,6 +4334,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Página 108 / 150
 
+> **Riscado no original (texto retirado nesta versão):** o “610550 – Registro Passagem NF-e BRId”
 
 <!-- página 109 -->
 
@@ -3725,16 +4346,16 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 | 5P31-36 | • Quantidade de Itens da NF-e substituta (chNFeRef) difere da quantidade de itens da NF-e a ser cancelada (chNFe). | Obrig. | 918 | Rej. | Rejeição: Quantidade de itens da NF-e Substituta difere da quantidade de itens da NF-e a ser cancelada. |
 | 5P31-40 | • Verificar se o item da NF-e substituta (chNFeRef) difere do respectivo item da NF-e a ser cancelada (chNFe). Nota: Verificar divergência para os campos cProd, cEAN, xProd, NCM, CFOP, uCom, qCom, vUnCom, vProd, indTot | Obrig. | 919 | Rej. | Rejeição: Item da NF-e Substituta difere do mesmo item da NF-e a ser cancelada. |
 | 5P31-44 | • Se tpEvento=110112 e chave da NF-e substituta com Tipo de Emissão igual a 1-Normal | Obrig. | 921 | Rej. | Rejeição: Tipo de emissão da NF-e substituta deve ser de contingência |
-| *** Banco de Dados: NF-e 2 _ |  |  |  |  |  |
+| *** Banco de Dados: NF-e_2 |  |  |  |  |  |
 |  | Pedido de Prorrogação deferido impede o cancelamento da NF-e (NT 2015.001) | Obrig. | 811 | Rej. | Rejeição: Pedido de Prorrogação deferido impede o cancelamento da NF-e |
 
 5.9.4. Final do Processamento do Lote
 
-O resultado do processamento do lote está especificado na seção Web Service de Registro de Eventos – Parte Geral, item 5.8.5.  A SEFAZ autorizadora poderá aceitar o cancelamento fora de prazo, mantendo um código de retorno diferente para estes casos: status “155-Cancelamento homologado fora de prazo”.  No caso do Evento de Cancelamento para a NFC-e, o pedido de cancelamento fora do prazo é rejeitado com o código de erro 501 “Rejeição: Prazo de cancelamento superior ao previsto na Legislação”.  Será observada uma tolerância na comparação do horário informado no evento e o horário da autorização da Nota Fiscal, devido ao sincronismo de horário entre o servidor da Empresa e o servidor da SEFAZ Autorizadora.  Deverá ser impedido o cancelamento da NF-e caso exista pelo menos um item do Pedido de Prorrogação de Prazo deferido pelo Fisco (tpEvento=411500 ou 411501, com statPedido=1).  No caso de rejeição do Pedido de Cancelamento da NF-e recebido pela empresa, o fisco usará o código de rejeição “811-Pedido de Prorrogação deferido impede o cancelamento da NF-e”.  Nota: Como o mesmo Pedido da Empresa (tag:”idPedido”) pode ter diferentes respostas pelo Fisco, deve ser considerada a resposta do Fisco com maior “nSeqEvento” de resposta do Fisco.
+O resultado do processamento do lote está especificado na seção Web Service de Registro de Eventos – Parte Geral, item 5.8.5. A SEFAZ autorizadora poderá aceitar o cancelamento fora de prazo, mantendo um código de retorno diferente para estes casos: status “155-Cancelamento homologado fora de prazo”. No caso do Evento de Cancelamento para a NFC-e, o pedido de cancelamento fora do prazo é rejeitado com o código de erro 501 “Rejeição: Prazo de cancelamento superior ao previsto na Legislação”. Será observada uma tolerância na comparação do horário informado no evento e o horário da autorização da Nota Fiscal, devido ao sincronismo de horário entre o servidor da Empresa e o servidor da SEFAZ Autorizadora. Deverá ser impedido o cancelamento da NF-e caso exista pelo menos um item do Pedido de Prorrogação de Prazo deferido pelo Fisco (tpEvento=411500 ou 411501, com statPedido=1). No caso de rejeição do Pedido de Cancelamento da NF-e recebido pela empresa, o fisco usará o código de rejeição “811-Pedido de Prorrogação deferido impede o cancelamento da NF-e”. Nota: Como o mesmo Pedido da Empresa (tag:”idPedido”) pode ter diferentes respostas pelo Fisco, deve ser considerada a resposta do Fisco com maior “nSeqEvento” de resposta do Fisco.
 
 5.10. Web Service – NFeRecepcaoEvento – Carta de Correção
 
-Função: evento destinado à correção de informações da NF-e.  A Carta de Correção é um evento para corrigir as informações da NF-e, prevista na cláusula décima quarta-A do Ajuste SINIEF 07/05. O evento será utilizado pelo contribuinte e o alcance das alterações permitidas é definido no § 1º do art. 7º do Convênio SINIEF s/n de 1970:
+Função: evento destinado à correção de informações da NF-e. A Carta de Correção é um evento para corrigir as informações da NF-e, prevista na cláusula décima quarta-A do Ajuste SINIEF 07/05. O evento será utilizado pelo contribuinte e o alcance das alterações permitidas é definido no § 1º do art. 7º do Convênio SINIEF s/n de 1970:
 
 “Art. 7º Os documentos fiscais referidos nos incisos I a V do artigo anterior deverão ser extraídos por decalque a carbono ou em papel carbonado, devendo ser preenchidos a máquina ou manuscritos a tinta ou a lápis-tinta, devendo ainda os seus dizeres e indicações estar bem legíveis, em todas as vias.
 
@@ -3755,11 +4376,13 @@ II - a correção de dados cadastrais que implique mudança do remetente ou do d
 
 III - a data de emissão ou de saída.”
 
-O registro de uma nova Carta de Correção substitui a Carta de Correção anterior, assim a nova Carta de Correção deve conter todas as correções a serem consideradas.  Autor do Evento: O autor do evento é o emissor da NF-e e a NF-e deve existir no banco de dados da SEFAZ. A mensagem XML do evento será assinada com o certificado digital do emitente da NF-e. No caso do emitente pessoa jurídica, poderá ser usado o certificado digital da matriz ou de qualquer filial da empresa (mesmo CNPJ-Base)”.  Código do Evento: 110110
+O registro de uma nova Carta de Correção substitui a Carta de Correção anterior, assim a nova Carta de Correção deve conter todas as correções a serem consideradas. Autor do Evento: O autor do evento é o emissor da NF-e e a NF-e deve existir no banco de dados da SEFAZ. A mensagem XML do evento será assinada com o certificado digital do emitente da NF-e. No caso do emitente pessoa jurídica, poderá ser usado o certificado digital da matriz ou de qualquer filial da empresa (mesmo CNPJ-Base)”. Código do Evento: 110110
 
 5.10.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8.  Schema XML: envCCe_v9.99.xsd
+Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8. Schema XML: envCCe_v9.99.xsd
+
+Tabela 5-39 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – Carta Correção
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3777,11 +4400,13 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.10.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2.  Descrição do resultado do processamento do evento (xEvento): Carta de Correção registrada  Schema XML: retEnvCCe_v9.99.xsd  O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
+Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2. Descrição do resultado do processamento do evento (xEvento): Carta de Correção registrada Schema XML: retEnvCCe_v9.99.xsd O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
 
 5.10.3. Regras de Validação
 
-Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 e as regras de negócio específicas que podem ser vistas na  Tabela 5-40(NT 2018.004).
+Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 e as regras de negócio específicas que podem ser vistas na Tabela 5-40(NT 2018.004).
+
+Tabela 5-40 – Regras de Validação Específicas do Evento Carta de Correção
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -3806,19 +4431,32 @@ Página 111 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-5.11.  Web Service – NFeRecepcaoEvento – Manifestação do Destinatário
+5.11. Web Service – NFeRecepcaoEvento – Manifestação do Destinatário
+
+<!-- figura fb0bb3db1fad -->
+
+> **[Figura, página 112, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Registro de Eventos, destinatário da NF-e (Web Service RecepcaoEvento)
+>
+> Participantes: Destinatário da NF-e (Cliente) e WS da Fazenda (Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`; Aplicação SRE, com o módulo Recepção).
+>
+> 1. O Cliente do Destinatário faz o "Envio de Evento da NF-e" ao método `nfeRecepcaoEvento` do Web Service `RecepcaoEvento`.
+> 2. O Web Service repassa a mensagem ("Proc.") ao módulo Recepção da Aplicação SRE.
+> 3. O módulo devolve a resposta ("Ret") ao Web Service.
+> 4. O WS da Fazenda devolve o "Retorno" ao Cliente.
 
 Processo: síncrono. Método: nfeRecepcaoEvento Função: permite que o destinatário da Nota Fiscal eletrônica confirme a sua participação na operação acobertada pela Nota Fiscal eletrônica emitida para o seu CNPJ/CPF, através do envio da mensagem de:
 
 • Confirmação da Operação – confirmando a ocorrência da operação e o recebimento da mercadoria (para as operações com circulação de mercadoria); • Desconhecimento da Operação – declarando o desconhecimento da operação; • Operação Não Realizada – declarando que a operação não foi realizada (com recusa do Recebimento da mercadoria e outros) e a justificativa do porquê a operação não se realizou; • Ciência da Emissão (ou Ciência da Operação) – declarando ter ciência da operação destinada ao CNPJ, mas ainda não possuir elementos suficientes para apresentar uma manifestação conclusiva, como as acima citadas. Este evento era chamado de Ciência da Operação.
 
-Uma listagem destes eventos pode ser encontrada no item 3.2.1.  Autor do Evento: destinatário da NF-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ-Base (8 primeiras posições do CNPJ) ou CPF do Destinatário da NF-e. A ciência da emissão é um evento opcional que pode ser utilizado pelo destinatário para declarar que tem ciência da existência da operação, mas ainda não tem elementos suficientes para apresentar uma manifestação conclusiva. O destinatário deve apresentar uma manifestação conclusiva dentro de um prazo máximo definido, contados a partir da data de autorização da NF-e.  Código do Tipo de Evento:
+Uma listagem destes eventos pode ser encontrada no item 3.2.1. Autor do Evento: destinatário da NF-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ-Base (8 primeiras posições do CNPJ) ou CPF do Destinatário da NF-e. A ciência da emissão é um evento opcional que pode ser utilizado pelo destinatário para declarar que tem ciência da existência da operação, mas ainda não tem elementos suficientes para apresentar uma manifestação conclusiva. O destinatário deve apresentar uma manifestação conclusiva dentro de um prazo máximo definido, contados a partir da data de autorização da NF-e. Código do Tipo de Evento:
 
 • 210200 – Confirmação da Operação • 210210 – Ciência da Emissão • 210220 – Desconhecimento da Operação • 210240 – Operação não Realizada
 
 5.11.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8.  Schema XML: envConfRecebto_v9.99.xsd
+Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8. Schema XML: envConfRecebto_v9.99.xsd
 
 Página 112 / 150
 
@@ -3826,6 +4464,8 @@ Página 112 / 150
 <!-- página 113 -->
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
+
+Tabela 5-41 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – Manifestação do Destinatário
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. |  | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3835,13 +4475,15 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.11.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2.  Descrição do resultado do processamento do evento (xEvento):
+Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2. Descrição do resultado do processamento do evento (xEvento):
 
-• Confirmacao de Operacao registrada • Ciencia da Operacao registrada • Desconhecimento da Operacao registrada • Operacao nao Realizada registrada  Schema XML: retEnvConfRecebto _v9.99.xsd  O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
+• Confirmacao de Operacao registrada • Ciencia da Operacao registrada • Desconhecimento da Operacao registrada • Operacao nao Realizada registrada Schema XML: retEnvConfRecebto _v9.99.xsd O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
 
 5.11.3. Regras de Validação
 
 Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 e as regras de negócio específicas que podem ser vistas na Tabela 5-42.
+
+Tabela 5-42 – Regras de Validação da Específicas do Evento Manifestação do Destinatário
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -3866,11 +4508,13 @@ O resultado do processamento do lote está especificado na seção Web Service d
 
 5.12. Web Service – NFeRecepcaoEvento – EPEC
 
-Função: permite à empresa solicitar o registro do "Evento Prévio de Emissão em Contingência" anterior à emissão do documento em si com um leiaute mínimo de informações. A seção 3.2.3 apresenta uma visão geral desse evento.  Autor do Evento: O autor do evento é o emissor da NF-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor da NF-e.  Código do Tipo de Evento: 110140
+Função: permite à empresa solicitar o registro do "Evento Prévio de Emissão em Contingência" anterior à emissão do documento em si com um leiaute mínimo de informações. A seção 3.2.3 apresenta uma visão geral desse evento. Autor do Evento: O autor do evento é o emissor da NF-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor da NF-e. Código do Tipo de Evento: 110140
 
 5.12.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8.  Schema XML: envEPEC_v1.00.xsd
+Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8. Schema XML: envEPEC_v1.00.xsd
+
+Tabela 5-43 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – EPEC
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3902,18 +4546,22 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.12.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2.  Descrição do resultado do processamento do evento (xEvento): EPEC autorizado  Schema XML: retEnvEPEC_v1.00  No caso de evento registrado com sucesso, serão retornados campos opcionais listados na Tabela 5-44, seguindo a mensagem geral de retorno descrita na Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
+Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2. Descrição do resultado do processamento do evento (xEvento): EPEC autorizado Schema XML: retEnvEPEC_v1.00 No caso de evento registrado com sucesso, serão retornados campos opcionais listados na Tabela 5-44, seguindo a mensagem geral de retorno descrita na Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
+
+Tabela 5-44 – Leiaute Mensagem de Retorno do Web Service NFeRecepcaoEvento – EPEC
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | R22 | cOrgaoAutor | E | HR11 | N | 0-1 | 2 | Idem a mensagem de entrada. |
 | R32 | chNFePend | E | R11 | N | 0-50 | 44 | Relação de Chaves de Acesso de EPEC pendentes de conciliação, existentes no AN. |
 
-conciliação, existentes no AN.  A relação de Chaves de Acesso pendentes de conciliação (tag:chNFePend) será disponibilizada sempre que o ambiente de autorização do EPEC estiver bloqueado para o CNPJ do emitente (Rejeição “142-Ambiente de Contingência EPEC bloqueado para o Emitente”.
+A relação de Chaves de Acesso pendentes de conciliação (tag:chNFePend) será disponibilizada sempre que o ambiente de autorização do EPEC estiver bloqueado para o CNPJ do emitente (Rejeição “142-Ambiente de Contingência EPEC bloqueado para o Emitente”.
 
 5.12.3. Regras de Validação
 
 Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 e as regras de negócio específicas que podem ser vistas na Tabela 5-45.
+
+Tabela 5-45 – Regras de Validação Específicas do Evento Prévio de Emissão em Contingência
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -3927,7 +4575,7 @@ Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 e as
 | P23-10 | Data de Emissão posterior a data de recebimento | Obrig. | 212 | Rej. | Rejeição: Data de emissão NF-e posterior a data de recebimento |
 | P23-20 | Data de Emissão ocorrida há mais de 1 dia | Obrig. | 228 | Rej. | Rejeição: Data de Emissão muito atrasada |
 | P23-30 | Data de Emissão maior do que a data do evento (dhEvento) | Obrig. | 577 | Rej. | Rejeição: A data do evento não pode ser menor que a data de emissão da NF-e |
-| P23-40 | Ano-Mês da Data de Emissão (dhEmi) diverge do Ano-Mês da Chave de Acesso | Obrig. | 659 | Rej. | Rejeição: Ano-Mês da Data de Emissão diverge do Ano Mês da Chave de Acesso _ |
+| P23-40 | Ano-Mês da Data de Emissão (dhEmi) diverge do Ano-Mês da Chave de Acesso | Obrig. | 659 | Rej. | Rejeição: Ano-Mês da Data de Emissão diverge do Ano_Mês da Chave de Acesso |
 | P25-10 | Validação da IE do Emitente: IE Emitente com zeros ou nulo | Obrig. | 229 | Rej. | Rejeição: IE do emitente não informada |
 | P25-20 | IE inválida para a UF: erro no tamanho, composição ou dígito verificador (*2) | Obrig. | 209 | Rej. | Rejeição: IE do emitente inválida |
 
@@ -3966,6 +4614,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Página 116 / 150
 
+> **Riscado no original (texto retirado nesta versão):** CNE
 
 <!-- página 117 -->
 
@@ -3995,7 +4644,7 @@ que utiliza o CCC para validar o destinatário somente poderá efetuar as valida
 
 5.12.4. Final do Processamento do Lote
 
-O resultado do processamento do lote está especificado na seção Web Service de Registro de Eventos – Parte Geral, item 5.8.5.  No caso do evento de EPEC, não existe a possibilidade do retorno "135 – Evento registrado e vinculado a NF-e" porque este evento somente é autorizado se não existir uma NF-e para a mesma Nota Fiscal (mesma UF, CNPJ emitente, Série e Número).
+O resultado do processamento do lote está especificado na seção Web Service de Registro de Eventos – Parte Geral, item 5.8.5. No caso do evento de EPEC, não existe a possibilidade do retorno "135 – Evento registrado e vinculado a NF-e" porque este evento somente é autorizado se não existir uma NF-e para a mesma Nota Fiscal (mesma UF, CNPJ emitente, Série e Número).
 
 5.13. Web Service – NFeRecepcaoEvento – Pedido de Prorrogação
 
@@ -4012,13 +4661,15 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 O registro de um novo Pedido de Prorrogação não substitui o Pedido de Prorrogação anterior, ou seja, serão eventos cumulativos. Recomenda-se agrupar a maior quantidade de itens em cada Pedido de Prorrogação.
 
-A seção 3.4 apresenta o fluxo operacional destes eventos.  Autor do Evento: O autor do evento é o emissor da NF-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor da NF-e.  Códigos dos eventos:
+A seção 3.4 apresenta o fluxo operacional destes eventos. Autor do Evento: O autor do evento é o emissor da NF-e. A mensagem XML do evento será assinada com o certificado digital que tenha o CNPJ base do Emissor da NF-e. Códigos dos eventos:
 
 • 111500 – Pedido de Prorrogação 1º prazo • 111501 – Pedido de Prorrogação 2º prazo
 
 5.13.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8.  Schema XML: envRemIndus_v1.0.xsd
+Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8. Schema XML: envRemIndus_v1.0.xsd
+
+Tabela 5-46 – Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – Pedido de Prorrogação
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4033,11 +4684,13 @@ Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag det
 
 5.13.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2.  Descrição do resultado do processamento do evento (xEvento): Pedido de Prorrogação registrado  Schema XML: retEnvRemIndus_v1.0.xsd  O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
+Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2. Descrição do resultado do processamento do evento (xEvento): Pedido de Prorrogação registrado Schema XML: retEnvRemIndus_v1.0.xsd O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à Schema XML: retEnvEvento_v1.00.xsd Tabela 5-33.
 
 5.13.3. Regras de Validação
 
 Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 e as regras de negócio específicas que podem ser vistas na Tabela 5-47 (NT 2015.001).
+
+Tabela 5-47 – Regras de Validação Específicas do Evento Pedido de Prorrogação
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -4062,7 +4715,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.13.4. Final do Processamento do Lote
 
-O resultado do processamento do lote está especificado na seção Web Service de Registro de Eventos – Parte Geral, item 5.8.5.  Deverá ser impedido o cancelamento da NF-e caso exista pelo menos um item do Pedido de Prorrogação de Prazo deferido pelo Fisco (tpEvento=411500 ou 411501, com statPedido=1).  No caso de rejeição do Pedido de Cancelamento da NF-e recebido pela empresa, o fisco usará o código de rejeição “811-Pedido de Prorrogação deferido impede o cancelamento da NF-e”.  Nota: Como o mesmo Pedido da Empresa (tag:”idPedido”) pode ter diferentes respostas pelo Fisco, deve ser considerada a resposta do Fisco com maior “nSeqEvento” de resposta do Fisco.
+O resultado do processamento do lote está especificado na seção Web Service de Registro de Eventos – Parte Geral, item 5.8.5. Deverá ser impedido o cancelamento da NF-e caso exista pelo menos um item do Pedido de Prorrogação de Prazo deferido pelo Fisco (tpEvento=411500 ou 411501, com statPedido=1). No caso de rejeição do Pedido de Cancelamento da NF-e recebido pela empresa, o fisco usará o código de rejeição “811-Pedido de Prorrogação deferido impede o cancelamento da NF-e”. Nota: Como o mesmo Pedido da Empresa (tag:”idPedido”) pode ter diferentes respostas pelo Fisco, deve ser considerada a resposta do Fisco com maior “nSeqEvento” de resposta do Fisco.
 
 5.14. Web Service – NFeRecepcaoEvento – Ator Interessado na NF-e - Transportador
 
@@ -4083,9 +4736,11 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.14.1. Leiaute Mensagem de Entrada
 
-Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8.  Schema XML: envEventoAtorInteressado_v1.00.xsd
+Entrada: Estrutura XML da parte específica do evento, a ser inserida na tag detEvento (P17) da Parte Geral do Web Service de Registro de Eventos especificada na seção 5.8. Schema XML: envEventoAtorInteressado_v1.00.xsd
 
-Tabela 5–48 -  Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – Ator Interessado na NF-e -
+Tabela 5–48 - Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento – Ator Interessado na NF-e -
+
+Transportador
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4101,11 +4756,9 @@ Tabela 5–48 -  Leiaute Mensagem de Entrada do Web Service NFeRecepcaoEvento �
 | P27 | xCondUso | E | P17 | C |  | 0-1 | - | Condição de uso do tipo de autorização para o transportador: O emitente ou destinatário da NF- e, declara que permite o transportador declarado no campo CNPJ/CPF deste evento a autorizar os transportadores subcontratados ou redespachados a terem acesso ao download da NF- |
 | P91 | Signature | G | P04 | XML |  | 1-1 | - | Assinatura Digital do documento XML, a assinatura deverá ser aplicada no elemento infEvento. |
 
-deverá ser aplicada no elemento infEvento.
-
 5.14.2. Leiaute Mensagem de Retorno
 
-Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2.  Descrição do resultado do processamento do evento (xEvento): Ator Interessado na NF-e - Transportador  Schema XML: retEnvEventoAtorInteressado_v1.00.xsd  O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à
+Retorno: Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado no item 5.8.2. Descrição do resultado do processamento do evento (xEvento): Ator Interessado na NF-e - Transportador Schema XML: retEnvEventoAtorInteressado_v1.00.xsd O leiaute desta mensagem de retorno não apresenta nenhuma diferença com relação à
 
 Schema XML: retEnvEvento_v1.00.xsd
 
@@ -4120,7 +4773,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 5.14.3. Regras de Validação
 
-Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 e as regras de negócio específicas que podem ser vistas na  (NT 2020.007).
+Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 e as regras de negócio específicas que podem ser vistas na (NT 2020.007).
 
 | # | Regra de Validação | Aplic. | Msg | Descrição Erro |
 | --- | --- | --- | --- | --- |
@@ -4203,17 +4856,19 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 6. Distribuição dos Documentos com Autorização pela SEFAZ
 
-Conforme previsto na cláusula décima do Ajuste SINIEF 07/05, de 30 de setembro de 2005, o emitente e o destinatário deverão manter em arquivo digital as Notas Fiscais eletrônicas pelo prazo estabelecido na legislação tributária para a guarda dos documentos fiscais, devendo ser apresentadas à administração tributária, quando solicitado.  O emissor da Nota Fiscal Eletrônica deve enviar o arquivo digital da NF-e para o destinatário, seja de forma eletrônica ou por qualquer outro meio que possibilite o destinatário ter acesso ao arquivo digital.  O DANFE é um Documento Auxiliar da Nota Fiscal Eletrônica e, ainda que hábil para acompanhar o trânsito de mercadorias, não substitui o arquivo da Nota Fiscal.  Os destinatários que não sejam credenciados para operar com a NF-e poderão escriturar a NF-e com base nas informações contidas no DANFE, que neste caso deverá ser mantido pelo prazo decadencial para apresentação à Administração Tributária quando solicitado.
+Conforme previsto na cláusula décima do Ajuste SINIEF 07/05, de 30 de setembro de 2005, o emitente e o destinatário deverão manter em arquivo digital as Notas Fiscais eletrônicas pelo prazo estabelecido na legislação tributária para a guarda dos documentos fiscais, devendo ser apresentadas à administração tributária, quando solicitado. O emissor da Nota Fiscal Eletrônica deve enviar o arquivo digital da NF-e para o destinatário, seja de forma eletrônica ou por qualquer outro meio que possibilite o destinatário ter acesso ao arquivo digital. O DANFE é um Documento Auxiliar da Nota Fiscal Eletrônica e, ainda que hábil para acompanhar o trânsito de mercadorias, não substitui o arquivo da Nota Fiscal. Os destinatários que não sejam credenciados para operar com a NF-e poderão escriturar a NF-e com base nas informações contidas no DANFE, que neste caso deverá ser mantido pelo prazo decadencial para apresentação à Administração Tributária quando solicitado.
 
 6.1. Processo de Distribuição
 
 A modalidade tecnológica de intercâmbio do documento eletrônico entre o emissor e receptor deve ser acordada entre ambos, respeitando o sigilo fiscal e o padrão de conteúdo de dados definido neste item. As formas mais comuns de troca de informações entre as empresas no comércio eletrônico (B2B) são:
 
-• troca de mensagens em sistema específico, baseado em WEB ou rede privativa; • troca de arquivos  via EDI (Intercambio Eletrônico de Dados), baseado em WEB ou rede privada, ou outros protocolos de troca de arquivos rastreáveis; • troca de mensagens via e-mail; • disponibilização de informações em portais, com acesso sob demanda e autenticação de acesso.
+• troca de mensagens em sistema específico, baseado em WEB ou rede privativa; • troca de arquivos via EDI (Intercambio Eletrônico de Dados), baseado em WEB ou rede privada, ou outros protocolos de troca de arquivos rastreáveis; • troca de mensagens via e-mail; • disponibilização de informações em portais, com acesso sob demanda e autenticação de acesso.
 
 6.2. Distribuição de Documentos Autorizados e Informações de B2B
 
-No próximo item, é definida a forma de compartilhamentos dos documentos autorizados pela SEFAZ (NF-e, Cancelamento e Evento).  É possível também a distribuição de informações unicamente em um padrão B2B mais amplo, incluindo informações relacionadas com a logística de entrega, transporte e armazenamento das mercadorias que estão sendo transitadas entre os diferentes entes. Na adoção deste modelo mais amplo, é aconselhável evitar a definição de padrões específicos de determinada empresa, tentando adotar padrões setoriais, nacionais ou internacionais, que atendam um maior número de empresas emitentes ou destinatárias de NF-e, diminuindo o custo de customizações específicas.  De uma forma geral, esta estrutura de dados que engloba as informações dos documentos autorizados e as informações de logística da circulação de mercadorias entre as empresas, obedece a um padrão, conforme exemplo apresentado na Tabela 6-1
+No próximo item, é definida a forma de compartilhamentos dos documentos autorizados pela SEFAZ (NF-e, Cancelamento e Evento). É possível também a distribuição de informações unicamente em um padrão B2B mais amplo, incluindo informações relacionadas com a logística de entrega, transporte e armazenamento das mercadorias que estão sendo transitadas entre os diferentes entes. Na adoção deste modelo mais amplo, é aconselhável evitar a definição de padrões específicos de determinada empresa, tentando adotar padrões setoriais, nacionais ou internacionais, que atendam um maior número de empresas emitentes ou destinatárias de NF-e, diminuindo o custo de customizações específicas. De uma forma geral, esta estrutura de dados que engloba as informações dos documentos autorizados e as informações de logística da circulação de mercadorias entre as empresas, obedece a um padrão, conforme exemplo apresentado na Tabela 6-1
+
+Tabela 6-1 – Exemplo de Estrutura de Dados Sobre Logística de Circulação de Mercadorias
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4221,7 +4876,7 @@ No próximo item, é definida a forma de compartilhamentos dos documentos autori
 | VR02 | nfeProc | G | VR01 |  | xml | 1-1 | - | Estrutura de dados da distribuição |
 | VR03 | NFe | G | VR02 |  | xml | 1-1 | - |  |
 | VR04 | (dados) | - | - | - |  | - | - | Dados da NFe, inclusive com os dados da assinatura |
-| VR05 | protNfe | G | VR02 | xml | xml | 1-1 | - | Protocolo de autorização ou denegação de uso do NF- |
+| VR05 | protNfe | G | VR02 |  | xml | 1-1 | - | Protocolo de autorização ou denegação de uso do NF- |
 |  |  |  |  |  |  |  |  | e, conforme descrito no item 5.2.2. |
 
 Página 124 / 150
@@ -4242,7 +4897,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 6.3. Leiaute da Distribuição: NF-e
 
-Deverá ser disponibilizado para o destinatário o mesmo conteúdo da NF-e enviada para a SEFAZ, complementada com a informação da Autorização de Uso.  Schema XML: procNFe_v3.10.xsd
+Deverá ser disponibilizado para o destinatário o mesmo conteúdo da NF-e enviada para a SEFAZ, complementada com a informação da Autorização de Uso. Schema XML: procNFe_v3.10.xsd
+
+Tabela 6-2 – Leiaute de Distribuição da NF-e (proc)
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4253,7 +4910,7 @@ Deverá ser disponibilizado para o destinatário o mesmo conteúdo da NF-e envia
 | XR05 | protNfe | G | XR01 | - | 1-1 | - | Protocolo de autorização ou denegação de uso do NF-e, conforme descrito no item 5.2.2. |
 | XR06 | (dados) | - | - | - | - | - |  |
 
-conforme descrito no item 5.2.2. XR06 (dados) - - - - -   No caso de troca de arquivo entre as empresas, é sugerida a adoção do nome do arquivo como segue:  &lt;999...999&gt;-procNFe.xml  Onde:
+No caso de troca de arquivo entre as empresas, é sugerida a adoção do nome do arquivo como segue: &lt;999...999&gt;-procNFe.xml Onde:
 
 • &lt;999...999&gt;: corresponde a Chave de Acesso da NF-e; • “-procNFe”: identifica o processamento do documento autorizado.
 
@@ -4268,7 +4925,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 7.1. Consulta Completa da NF-e
 
-A Consulta Completa, individualmente realizada através da Internet nos portais das Administrações Tributárias, retornará todo o conteúdo da NF-e, exclusivamente aos participantes da operação comercial descritos no documento eletrônico, que desempenham papéis de emitente, destinatário, transportador e terceiros citados no XML da NF-e (informado na tag autXML), por meio do acesso identificado do consulente ao portal da administração tributária.  Estas restrições não se aplicarão às NF-e emitidas para os seguintes destinatários: pessoa física (CPF) sem inscrição estadual e pessoa jurídica (CNPJ) sem inscrição estadual.
+A Consulta Completa, individualmente realizada através da Internet nos portais das Administrações Tributárias, retornará todo o conteúdo da NF-e, exclusivamente aos participantes da operação comercial descritos no documento eletrônico, que desempenham papéis de emitente, destinatário, transportador e terceiros citados no XML da NF-e (informado na tag autXML), por meio do acesso identificado do consulente ao portal da administração tributária. Estas restrições não se aplicarão às NF-e emitidas para os seguintes destinatários: pessoa física (CPF) sem inscrição estadual e pessoa jurídica (CNPJ) sem inscrição estadual.
 
 7.2. Consulta Resumida da NF-e
 
@@ -4276,7 +4933,7 @@ Para as situações não enquadradas na Consulta Completa, o acesso aos dados da
 
 7.3. Exibição de EPEC na Consulta Pública
 
-7.3.1.  Evento EPEC com a Respectiva NF-e
+7.3.1. Evento EPEC com a Respectiva NF-e
 
 Caso a NF-e referente ao EPEC já tenha sido autorizada, a Consulta Pública da NF-e deverá ser visualizada normalmente, mostrando também a existência do evento de emissão em contingência.
 
@@ -4289,6 +4946,55 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 Figura 7-1 – Visualização de um Evento Prévio de Emissão em Contingência
 
+<!-- figura 072d262a4fd7 -->
+
+> **[Figura, página 127, descrita em texto a partir da imagem]**
+>
+> Tela: Dados da NF-e na consulta, nota emitida em contingência EPEC
+>
+> Tela de consulta de uma NF-e autorizada, com os eventos vinculados. Várias partes estão cobertas por tarjas azuis no original; aqui aparecem como `(coberto)`.
+>
+> Dados da NF-e:
+>
+> | Modelo | Série | Número | Data de Emissão | Data/Hora de Saída ou da Entrada | Valor Total da Nota Fiscal |
+> |---|---|---|---|---|---|
+> | 55 | 602 | 30157 | (coberto) 14:10:25-03:00 | (coberto) 14:17:37-03:00 | 14.875,00 |
+>
+> Emitente:
+>
+> | CNPJ | Nome / Razão Social | Inscrição Estadual | UF |
+> |---|---|---|---|
+> | (coberto) | (coberto) LTDA | (coberto) | (coberto) |
+>
+> Destinatário:
+>
+> | CPF | Nome / Razão Social | Inscrição Estadual | UF |
+> |---|---|---|---|
+> | (coberto) | (coberto) | (coberto) | (coberto) |
+>
+> | Destino da operação | Consumidor final | Presença do Comprador |
+> |---|---|---|
+> | 1 - Operação Interna | 0 - Normal | 9 - Operação não presencial (outros) |
+>
+> Emissão:
+>
+> | Processo | Versão do Processo | Tipo de Emissão | Finalidade |
+> |---|---|---|---|
+> | 0 - com aplicativo do Contribuinte | V 1.10 N:19.3.1 | 4 - Contingência EPEC | 1 - Normal |
+>
+> | Natureza da Operação | Tipo da Operação | Forma de Pagamento | Digest Value da NF-e |
+> |---|---|---|---|
+> | REMESSA INSUMOS P/PARCEIROS. | 1 - Saída |  | (coberto) a26N4= |
+>
+> Situação Atual: AUTORIZADA (Ambiente de autorização: produção)
+>
+> | Eventos da NF-e | Protocolo | Data Autorização | Data Inclusão BD |
+> |---|---|---|---|
+> | Autorização de Uso | (coberto) | (coberto) 18:20:12-03:00 | (coberto) 18:20:12 |
+> | EPEC-Emissão em Contingência (Órgão Autor: (coberto) | (coberto) | (coberto) 17:50:11-03:00 | (coberto) 17:57:00 |
+> | CT-e Autorizado (Órgão Autor: (coberto) | (coberto) | (coberto) 18:12:36-03:00 | (coberto) 18:14:34 |
+> | MDF-e Autorizado com CT-e (Órgão Autor: (coberto) | (coberto) | (coberto) 18:20:39-03:00 | (coberto) 18:22:02 |
+
 7.3.2. Evento EPEC sem a Respectiva NF-e
 
 Caso exista unicamente o EPEC, a Consulta Pública da NF-e deverá mostrar os dados do EPEC, visualizando unicamente a Aba NF-e, com as informações existentes.
@@ -4296,6 +5002,8 @@ Caso exista unicamente o EPEC, a Consulta Pública da NF-e deverá mostrar os da
 7.4. Leiaute de Distribuição: Evento da NF-e
 
 Deverão ser disponibilizados para o destinatário os dados do Evento enviados para a SEFAZ, acrescentados os dados da homologação deste Evento.
+
+Tabela 7-1 – Leiaute de Distribuição: Evento da NF-e
 
 | # | Campo | Ele | Pai |  | Tipo | Ocor. | Tam. |  | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4306,6 +5014,8 @@ Deverão ser disponibilizados para o destinatário os dados do Evento enviados p
 | ZR05 | retEvento | G | ZR01 |  | xml | 1-1 | - |  |  |
 | ZR06 | (dados) | - | - | - |  | - | - | Dados da homologação do Evento |  |
 
+No caso de troca de arquivo entre as empresas, é sugerida a adoção do nome do arquivo como segue:
+
 Página 127 / 150
 
 
@@ -4313,7 +5023,7 @@ Página 127 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-&lt;999...999&gt;_&lt;888888&gt;-procEventoNFe.xml  Onde:
+&lt;999...999&gt;_&lt;888888&gt;-procEventoNFe.xml Onde:
 
 • &lt;999...999&gt;: corresponde a Chave de Acesso da NF-e; • &lt;888888&gt;: identifica o tipo de evento (CC-e=110110, Cancelamento=110111, etc.) • “-procEventoNFe”: identifica o processamento do documento autorizado.
 
@@ -4328,7 +5038,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 8.1. Tabela de Código de UF do IBGE
 
-A NF-e utiliza a codificação adotada pelo  Instituto Brasileiro de Geografia e Estatística (IBGE) para representar o código da UF, como pode ser visto na Tabela 8-1.
+A NF-e utiliza a codificação adotada pelo Instituto Brasileiro de Geografia e Estatística (IBGE) para representar o código da UF, como pode ser visto na Tabela 8-1.
+
+Tabela 8-1 –Tabela de Código de UF do IBGE
 
 |  | Região Norte |  |  | Região Nordeste |  | Região Sudeste |  |  | Região Sul |  |  | Região Centro-Oeste |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4336,7 +5048,7 @@ A NF-e utiliza a codificação adotada pelo  Instituto Brasileiro de Geografia e
 
 8.2. Tabela de Código de Município do IBGE
 
-A NF-e utiliza a codificação adotada pelo  Instituto Brasileiro de Geografia e Estatística (IBGE) para representar o código de município. Este código é composto de 7 dígitos numéricos, com as duas primeiras representando a UF. Os códigos de município das capitais dos estados podem ser encontrados na Tabela 8-2. Os códigos dos demais municípios podem ser encontrados na página daquele Instituto na Internet (https://www.ibge.gov.br).
+A NF-e utiliza a codificação adotada pelo Instituto Brasileiro de Geografia e Estatística (IBGE) para representar o código de município. Este código é composto de 7 dígitos numéricos, com as duas primeiras representando a UF. Os códigos de município das capitais dos estados podem ser encontrados na Tabela 8-2. Os códigos dos demais municípios podem ser encontrados na página daquele Instituto na Internet (https://www.ibge.gov.br).
 
 Tabela 8-2 – Brasília e Capitais de Estado na Tabela de Código de Município do IBGE
 
@@ -4377,7 +5089,7 @@ Página 129 / 150
 
 Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
-Informar o código 9999999 e o nome do município “EXTERIOR” para as operações que envolvam localidades do exterior.  Quando a operação envolver regiões administrativas (Ex. Cidades-satélites do DF), deve ser considerado o município sede como localidade da operação.
+Informar o código 9999999 e o nome do município “EXTERIOR” para as operações que envolvam localidades do exterior. Quando a operação envolver regiões administrativas (Ex. Cidades-satélites do DF), deve ser considerado o município sede como localidade da operação.
 
 8.2.1. Validação do Código de Município
 
@@ -4432,6 +5144,8 @@ O código de Município do IBGE dos seguintes Municípios na tabela do IBGE tem 
 
 Para o preenchimento dos campos de códigos de países deve ser utilizada a Tabela de País do Banco Central do Brasil, disponibilizada no Portal Nacional da Nota Fiscal Eletrônica (www.nfe.fazenda.gov.br), aba “Documentos”, opção “Diversos”.
 
+Tabela 8-3 – Exemplos de Códigos de País na Tabela do BACEN
+
 |  | País |  |  | código |  |  | País |  |  | código |  |  | País |  |  | código |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Brasil |  |  | 1058 |  |  | Espanha |  |  | 2453 |  |  | Estados Unidos |  |  | 2496 |  |  |
@@ -4440,7 +5154,7 @@ Para o preenchimento dos campos de códigos de países deve ser utilizada a Tabe
 | Paraguai |  |  | 5860 |  |  | Portugal |  |  | 6076 |  |  | Formosa |  |  | 1619 |  |  |
 | Uruguai |  |  | 8451 |  |  | Reino Unido |  |  | 6289 |  |  | Japão |  |  | 3999 |  |  |
 
-Paraguai 5860 Portugal 6076 Formosa 1619 Uruguai 8451 Reino Unido 6289 Japão 3999  A validação do país deve considerar a data de emissão da NF-e para verificar se o país é válido.
+A validação do país deve considerar a data de emissão da NF-e para verificar se o país é válido.
 
 8.3.1. Validação do Código de País do BACEN
 
@@ -4482,6 +5196,8 @@ Exemplo 2 – Código País = 586 (Paraguai):
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | B. PESOS |  |  | 4 |  | 3 |  | 2 |
 | C. PRODUTOS (A * B) |  |  | 20 |  | 24 |  | 12 |
+
+O somatório dos produtos é: 20 + 24 + 12 = 56
 
 • Dividindo o somatório por 11 teremos: 56 / 11 = 5, com resto valendo 1 • Considerar: 11 – (resto da divisão), portanto: 11 – 1 = 10 • Neste caso, o Dígito Verificador = 0
 
@@ -4566,7 +5282,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 • mm: Mês válido, não pode ser maior do que o Ano-Mês atual • dd: Dia válido para o ano-mês do timestamp • HHMMSS: Hora, minuto, segundos válidos • DD: Dígitos verificadores, módulo 11
 
-o DV-1:  Módulo 11, Pesos de 1 a 18 (caso o resto da divisão por 11 seja 0 ou 1, DV = 0) o DV-2:  Módulo 11, Pesos de 1 a 19, considerando o D1 calculado acima (caso o resto da
+o DV-1: Módulo 11, Pesos de 1 a 18 (caso o resto da divisão por 11 seja 0 ou 1, DV = 0) o DV-2: Módulo 11, Pesos de 1 a 19, considerando o D1 calculado acima (caso o resto da
 
 divisão por 11 seja 0 ou 1, DV = 0)
 
@@ -4592,7 +5308,7 @@ Cálculo do DV-2: Repetir o processo anterior, usando agora os 19 dígitos exist
 
 8.6. Identificador: Nomenclatura de Valor Aduaneiro e Estatística
 
-A Receita Federal definiu a codificação da "NVE – Nomenclatura de Valor Aduaneiro e Estatística", com o objetivo de identificar a mercadoria submetida a despacho aduaneiro de importação, para efeito de valoração aduaneira, e aprimorar os dados estatísticos de comércio exterior.  Em julho de 2013 existiam 1.315 códigos NCM com detalhamento pelo NVE, totalizando 5.414 codificações NVE.
+A Receita Federal definiu a codificação da "NVE – Nomenclatura de Valor Aduaneiro e Estatística", com o objetivo de identificar a mercadoria submetida a despacho aduaneiro de importação, para efeito de valoração aduaneira, e aprimorar os dados estatísticos de comércio exterior. Em julho de 2013 existiam 1.315 códigos NCM com detalhamento pelo NVE, totalizando 5.414 codificações NVE.
 
 8.6.1. Composição
 
@@ -4618,6 +5334,8 @@ Exemplo de codificação para Camisa de Malha de Uso Masculino: Tabela NCM:
 | 6105.10.00 | - De algodão |
 | 6105.20.00 | - De fibras sintéticas ou artificiais |
 | 6105.90.00 | - De outras matérias têxteis |
+
+Codificação NVE:
 
 23.28. Posição 6105 Camisas de malha, de uso masculino. 23.28.1. Subitem 61051000 -De algodão Atributos e Especificações de Nível 'U' 23.28.1.1. Atributo AA COMPOSIÇÃO 0001 - 100% Algodão 0002 - De 99% até 90% algodão 0003 - De 89% até 80% algodão 0004 - De 79% até 70% algodão ... 23.28.1.2. Atributo AB TAMANHO 0001 - Infanto-juvenil (até 32) 0002 - Adulto (superior a 32) 23.28.1.3. Atributo AC MANGA 0001 - Sem 0002 - Curta (que não cubra o cotovelo) 0003 - Longa 0004 - 3/4 ... 23.29. Subitem 61052000 -De fibras sintéticas ou artificiais Atributos e Especificações de Nível 'U' 23.29.1. Atributo AA COMPOSIÇÃO 0001 - 100% Poliéster 0004 - De 99% até 90% poliéster 0005 - De 89% até 80% poliéster
 
@@ -4656,8 +5374,6 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 |  | 4. Vinhos de mesa finos ou nobres e especiais produzidos com uvas viníferas, incluídos os frisantes com gaseificação máxima de 2 atmosferas e mínima de meia atmosfera e graduação alcoólica não superior a 13 G.L. | C a E | E a F | G a I | H a J |
 |  | 5. Outros vinhos | C a I | E a M | G a P | H a Q |
 
-5. Outros vinhos C a I E a M G a P H a Q
-
 8.8. Código do Selo
 
 A informação do código de selo, quando aplicável, deve ser informada utilizando a codificação prevista nos Atos Normativos editados pela Receita Federal, conforme o exemplo que pode ser visto na Tabela 8-5.
@@ -4688,6 +5404,8 @@ Tabela 8-5 – Codificação utilizada no Ato Declaratório Executivo COFIS Nº 
 | Aguardente Violeta |  |  | 9745-13 |  |  |
 
 8.9. Código de Enquadramento Legal do IPI
+
+Tabela 8-6 – Código de Enquadramento Legal do IPI
 
 |  | Cód |  |  | GrupoCST |  |  | Descrição Enquadramento Legal do IPI |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4903,6 +5621,8 @@ Os códigos de produtos ANP devem ser verificados diretamente nas tabelas public
 
 8.11.2. Produtos da ANP com Obrigatoriedade de informação do Transportador7
 
+Tabela 8-7 – Produtos da ANP com Obrigatoriedade de informação do Transportador
+
 |  | Código ANP |  |  | Descrição do Produto |  |
 | --- | --- | --- | --- | --- | --- |
 | 210101001 |  |  | GÁS COMBUSTÍVEL |  |  |
@@ -5045,6 +5765,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 8.12. NCM Específicos
 
 8.12.1. NCM Tipos de Papel (Vinculado ao RECOPI, #128 NCM)
+
+Tabela 8-8 – NCM Tipos de Papel Vinculados ao RECOPI
 
 |  | NCM |  |  | Descrição |  |
 | --- | --- | --- | --- | --- | --- |
@@ -5209,6 +5931,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 8.12.2. NCM Especiais Definidos pela RFB para Permitir Uso no Registro de Exportação
 
+Tabela 8-9 – NCM Especiais para Uso no Registro de Exportação
+
 |  | NCM Especial |  |  | Descrição |  |
 | --- | --- | --- | --- | --- | --- |
 | 9998.01.01 |  |  | CONSUMO DE BORDO - COMBUSTÍVEIS E LUBRIFICANTES.P/ EMBARCAÇÕES |  |  |
@@ -5218,7 +5942,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Visão Geral
 
 8.12.3. Tabela NCM e Unidade Tributável (comércio exterior)
 
-A Tabela de Unidades de Medidas Tributáveis no Comércio Exterior relaciona, para cada código NCM, a unidade de medida, que deverá ser obrigatoriamente utilizada na emissão de documentos fiscais, para quantificar os produtos a que se refiram, nos campos relativos à Unidade Tributável (uTrib) e Quantidade Tributável (qTrib) da Nota Fiscal Eletrônica – NF-e.  As unidades de medida relacionadas na tabela “Unidades de Medidas Tributáveis no Comércio Exterior” se baseiam em recomendação da OMA e são idênticas àquelas utilizadas no Sistema Integrado de Comércio Exterior para registro das operações de exportação e importação brasileiras.  O campo uTrib (Unidade Tributável) (06 caracteres) da NF-e deve ser preenchido com uma das opções apresentadas na coluna “uTrib (Abreviatura)” da “Tabela de NCM e respectiva Utrib (comércio exterior)”, publicada na aba “Documentos”, opção “Diversos”, do Portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;.   (NT 2016.001 / NT 2016.003)
+A Tabela de Unidades de Medidas Tributáveis no Comércio Exterior relaciona, para cada código NCM, a unidade de medida, que deverá ser obrigatoriamente utilizada na emissão de documentos fiscais, para quantificar os produtos a que se refiram, nos campos relativos à Unidade Tributável (uTrib) e Quantidade Tributável (qTrib) da Nota Fiscal Eletrônica – NF-e. As unidades de medida relacionadas na tabela “Unidades de Medidas Tributáveis no Comércio Exterior” se baseiam em recomendação da OMA e são idênticas àquelas utilizadas no Sistema Integrado de Comércio Exterior para registro das operações de exportação e importação brasileiras. O campo uTrib (Unidade Tributável) (06 caracteres) da NF-e deve ser preenchido com uma das opções apresentadas na coluna “uTrib (Abreviatura)” da “Tabela de NCM e respectiva Utrib (comércio exterior)”, publicada na aba “Documentos”, opção “Diversos”, do Portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;. (NT 2016.001 / NT 2016.003)
 
 Página 147 / 150
 

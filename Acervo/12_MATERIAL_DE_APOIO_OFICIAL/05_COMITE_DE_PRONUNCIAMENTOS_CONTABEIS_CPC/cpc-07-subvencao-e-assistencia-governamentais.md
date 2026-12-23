@@ -22,67 +22,35 @@ palavras_chave:
 
 # CPC 07 - Subvenção e Assistência Governamentais
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 07 (R1) Subvenção e Assistência Governamentais Correlação às Normas Internacionais de Contabilidade – IAS 20 (BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 07 (R1)
+
+Subvenção e Assistência Governamentais
+
+Correlação às Normas Internacionais de Contabilidade – IAS 20 (BV2010)
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
-
-Item
-
-ALCANCE
-
-1–2
-
-DEFINIÇÕES
-
-3–6
-
-SUBVENÇÃO GOVERNAMENTAL
-
-7 – 33
-
-Ativo não monetário obtido como subvenção governamental
-
-23
-
-Apresentação da subvenção no balanço patrimonial
-
-24 – 28
-
-Apresentação da subvenção na demonstração do resultado
-
-29 – 31
-
-Perda da subvenção governamental
-
-32 – 33
-
-ASSISTÊNCIA GOVERNAMENTAL
-
-34 – 38
-
-APLICAÇÃO DE PARCELA DO IMPOSTO DE RENDA DEVIDO EM FUNDOS DE INVESTIMENTO REGIONAIS
-
-38A – 38C
-
-REDUÇÃO OU ISENÇÃO DE TRIBUTO EM ÁREA INCENTIVADA
-
-38D – 38E
-
-DIVULGAÇÃO
-
-39
-
-DISPOSIÇÕES TRANSITÓRIAS
-
-40
-
-REVOGAÇÃO DE OUTRO PRONUNCIAMENTO
-
-41 – 43
-
-INTERPRETAÇÃO TÉCNICA – ASSISTÊNCIA GOVERNAMENTAL SEM RELAÇÃO ESPECÍFICA COM AS ATIVIDADES OPERACIONAIS NOTA EXPLICATIVA AO PRONUNCIAMENTO
+| Sumário | Item |
+| --- | --- |
+| ALCANCE | 1 – 2 |
+| DEFINIÇÕES | 3 – 6 |
+| SUBVENÇÃO GOVERNAMENTAL | 7 – 33 |
+| Ativo não monetário obtido como subvenção governamental | 23 |
+| Apresentação da subvenção no balanço patrimonial | 24 – 28 |
+| Apresentação da subvenção na demonstração do resultado | 29 – 31 |
+| Perda da subvenção governamental | 32 – 33 |
+| ASSISTÊNCIA GOVERNAMENTAL | 34 – 38 |
+| APLICAÇÃO DE PARCELA DO IMPOSTO DE RENDA DEVIDO EM FUNDOS DE INVESTIMENTO REGIONAIS | 38A – 38C |
+| REDUÇÃO OU ISENÇÃO DE TRIBUTO EM ÁREA INCENTIVADA | 38D – 38E |
+| DIVULGAÇÃO | 39 |
+| DISPOSIÇÕES TRANSITÓRIAS | 40 |
+| REVOGAÇÃO DE OUTRO PRONUNCIAMENTO | 41 – 43 |
+| INTERPRETAÇÃO TÉCNICA – ASSISTÊNCIA GOVERNAMENTAL SEM RELAÇÃO ESPECÍFICA COM AS ATIVIDADES OPERACIONAIS |  |
+| NOTA EXPLICATIVA AO PRONUNCIAMENTO |  |
 
 CPC_07(R1)
 

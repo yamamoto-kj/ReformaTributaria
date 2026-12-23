@@ -1,6 +1,6 @@
 # NT-004--SE-CGNFSe---Novo-Layout---RTC-v1.1
 
-> Conversão automática do PDF original `NT-004--SE-CGNFSe---Novo-Layout---RTC-v1.1.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-004--SE-CGNFSe---Novo-Layout---RTC-v1.1.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -30,7 +30,7 @@ Sumário
 
 2.1.1 Grupo de Informações Relativas ao Destinatário ........................................................................ 7
 
-2.1.2 (REMOVIDO)Grupo de Informações Relativas ao Adquirente ................................................... 8
+2.1.2 (REMOVIDO)Grupo de Informações Relati~~vas ao Adquirente~~ ................................................... 8
 
 2.1.2 Grupo de Informações de Operações Relacionadas a Bens Imóveis, Exceto Obras .................... 9
 
@@ -50,6 +50,7 @@ Sumário
 
 2
 
+> **Riscado no original (texto retirado nesta versão):** .1.2 · Grupo de Informações Relat · vas ao Adquirente
 
 <!-- página 3 -->
 
@@ -114,11 +115,25 @@ calculados pela plataforma.
 
 <!-- página 4 -->
 
+<!-- figura a5786323155c -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Fluxo: Emissão da NFS-e a partir da DPS
+>
+> Participantes: Emissor e "Sefin Nacional".
+>
+> 1. Emissor: preenche e envia a DPS.
+> 2. "Sefin Nacional": validação; emite a NFS-e.
+> 3. Emissor: recebe a NFS-e.
+>
+> Composição (embaixo): Declaração de Prestação de Serviço (DPS) **+** Tributos devidos (ISS, IBS, CBS...), chave da nota etc **=** NFS-e, que contém os tributos devidos (ISS, IBS, CBS...), chave da nota etc e a DPS.
+
 Junto a esta nota técnica, foram também publicados dois anexos na seção de documentação
 
 técnica do portal da NFS-e (https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica):
 
-• AnexoVI-LeiautesRN_RTC_IBSCBS-V1.01.01.xlsx Composto por três tabelas, este anexo possui o layout da NFS-e com os novos grupos referentes ao IBS e à CBS (“Leiaute DPS_NFS-e - RT”) e as primeiras regras de negócio do grupo “IBSCBS” da DPS (“RN DPS - RTC_IBSCBS”) e da NFS-e (“RN NFS-e - RTC_IBSCBS”);  • AnexoVII-IndOp_IBSCBS_V1.00.00-.xlsx Composto por uma tabela com os códigos indicadores da operação que serão referenciados no campo “cIndOp” da DPS. A tabela foi baseada no art. 11 da Lei Complementar – LC Nº 214, de 16 de janeiro de 2025.
+• AnexoVI-LeiautesRN_RTC_IBSCBS-V1.01.01.xlsx Composto por três tabelas, este anexo possui o layout da NFS-e com os novos grupos referentes ao IBS e à CBS (“Leiaute DPS_NFS-e - RT”) e as primeiras regras de negócio do grupo “IBSCBS” da DPS (“RN DPS - RTC_IBSCBS”) e da NFS-e (“RN NFS-e - RTC_IBSCBS”); • AnexoVII-IndOp_IBSCBS_V1.00.00-.xlsx Composto por uma tabela com os códigos indicadores da operação que serão referenciados no campo “cIndOp” da DPS. A tabela foi baseada no art. 11 da Lei Complementar – LC Nº 214, de 16 de janeiro de 2025.
 
 2. Layout NFS-e: Novos Grupos no Contexto da EC nº 132/2023
 
@@ -260,8 +275,37 @@ publicada na Nota Técnica SE/CGNFS-e nº 003, de 04 de julho de 2025.
 |  |  |  |  |  |  | Para administração pública direta e suas autarquias e |
 |  |  |  |  |  |  | fundações: |
 
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/DPS/infDPS/
+
+Indicador da finalidade da emissão de NFS-e
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
+0 = NFS-e regular ~~1 = NFS-e de crédito~~ ~~2 = NFS-e de débito~~
+
+Indica operação de uso ou consumo pessoal.
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
+0=Não 1=Sim
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/ Código indicador da operação de fornecimento, conforme tabela
+
+“código indicador de operação”
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/ Grupo de NFS-e referenciadas.
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/gRefNFSe/ Chave da NFS-e referenciada.
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
 6
 
+> **Riscado no original (texto retirado nesta versão):** 1 = NFS-e de crédito · 2 = NFS-e de débito
 
 <!-- página 7 -->
 
@@ -270,27 +314,30 @@ publicada na Nota Técnica SE/CGNFS-e nº 003, de 04 de julho de 2025.
 |  |  |  |  |  |  | 2 = Estado |
 |  |  |  |  |  |  | 3 = Distrito Federal |
 |  |  |  |  |  |  | 4 = Município |
-|  |  |  |  |  |  | 9 = Outro |
-| xTpEnteGov | E | C | 0-1 | 100 |  | Se tpEnteGov informado for igual a 9 = outro, este campo deve |
-|  |  |  |  |  |  | informar qual a descrição do ente. Exemplo: "Comitê Gestor do |
+|  |  |  |  |  |  | ~~9 = Outro~~ |
+| ~~xTpEnteGov~~ | E | C | 0-1 | 100 |  |  |
+|  |  |  |  |  |  | ~~Se tpEnteGov informado for igual a 9 = outro, este campo deve~~ |
+|  |  |  |  |  |  | ~~informar qual a descrição do ente. Exemplo: "Comitê Gestor do~~ |
 |  |  |  |  |  |  | IBS". |
-| indPessoas indDest | E | N | 1-1 | 1 |  | A respeito do Destinatário dos serviços: |
+| ~~indPessoas~~ indDest | E | N | 1-1 | 1 |  | A respeito do Destinatário dos serviços: |
 |  |  |  |  |  |  | 0 – o destinatário é o próprio tomador/adquirente identificado |
 |  |  |  |  |  |  | na NFS-e (tomador=adquirente=destinatário); |
 |  |  |  |  |  |  | 1 – o destinatário não é o próprio adquirente, podendo ser |
 |  |  |  |  |  |  | outra pessoa, física ou jurídica (ou equiparada), ou um |
 |  |  |  |  |  |  | estabelecimento diferente do indicado como tomador |
 |  |  |  |  |  |  | (tomador=adquirente≠destinatário); |
-|  |  |  |  |  |  | 2 - O adquirente e o destinatário são a mesma pessoa, mas |
-|  |  |  |  |  |  | diferente do tomador de serviços; (tomador ≠ adquirente = |
+|  |  |  |  |  |  | ~~2 - O adquirente e o destinatário são a mesma pessoa, mas~~ |
+|  |  |  |  |  |  | ~~diferente do tomador de serviços; (tomador ≠ adquirente =~~ |
 |  |  |  |  |  |  | destinatário) |
-|  |  |  |  |  |  | 3 - O tomador e o destinatário são a mesma pessoa, diferente |
-|  |  |  |  |  |  | do adquirente; (tomador = destinatário ≠ adquirente) |
-|  |  |  |  |  |  | 4 - O tomador, o adquirente e o destinatário são pessoas |
-|  |  |  |  |  |  | distintas que devem ser identificadas. (tomador ≠ adquirente ≠ |
+|  |  |  |  |  |  | ~~3 - O tomador e o destinatário são a mesma pessoa, diferente~~ |
+|  |  |  |  |  |  | ~~do adquirente; (tomador = destinatário ≠ adquirente)~~ |
+|  |  |  |  |  |  | ~~4 - O tomador, o adquirente e o destinatário são pessoas~~ |
+|  |  |  |  |  |  | ~~distintas que devem ser identificadas. (tomador ≠ adquirente ≠~~ |
 |  |  |  |  |  |  | destinatário) |
 
-NFSe/infNFSe/DPS/infDPS/IBSCBS/ indPessoas
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
 
 Algumas observações importantes acerca dos campos acima:
 
@@ -331,6 +378,7 @@ necessidade da criação desse campo.
 
 7
 
+> **Riscado no original (texto retirado nesta versão):** 9 = Outro · NFSe/infNFSe/DPS/infDPS/IBSCBS/ · xTpEnteGov · E · C · 0-1 · 100 · Se tpEnteGov informado for igual a 9 = outro, este campo deve · informar qual a descrição do ente. Exemplo: "Comitê Gestor do · IBS". · indPessoas · 2 - O adquirente e o destinatário são a mesma pessoa, mas · diferente do tomador de serviços; (tomador ≠ adquirente = · destinatário) · 3 - O tomador e o destinatário são a mesma pessoa, diferente · do adquirente; (tomador = destinatário ≠ adquirente) · 4 - O tomador, o adquirente e o destinatário são pessoas · distintas que devem ser identificadas. (tomador ≠ adquirente ≠ · destinatário)
 
 <!-- página 8 -->
 
@@ -347,9 +395,7 @@ necessidade da criação desse campo.
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/dest/ | fone | E | N | 0-1 | 6-20 | Número do telefone do destinatário. (Preencher com o Código DDD + número do telefone. Nas operações com exterior é permitido informar o código do país + código da localidade + número do telefone) |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/dest/ | email | E | C | 0-1 | 1-80 | E-mail do destinatário. |  |
 
-NFSe/infNFSe/DPS/infDPS/IBSCBS/dest/ email E C 0-1 1-80 E-mail do destinatário.
-
-2.1.2 (REMOVIDO) Grupo de Informações Relativas ao Adquirente
+2.1.2 (REMOVIDO) ~~Grupo de Informações Relativas ao Adquirente~~
 
 Para o padrão da NFS-e nacional, o Tomador de Serviços (conceito da Lei Complementar nº 116, de 31 de julho de 2003) e o Adquirente (conceito da Lei Complementar nº 214, de 16 de janeiro de 2025) são identificados como a mesma pessoa, pois é quem:
 
@@ -361,66 +407,65 @@ Dessa forma, o grupo “adq” em “NFSe/infNFSe/DPS/infDPS/IBSCBS/” foi supr
 
 O Tomador/Adquirente pode ser também o próprio destinatário. O Destinatário é a pessoa a quem é fornecido o bem ou o serviço.
 
-| CAMINHO NO XML | CAMPO | ELE | TIPO | OCOR. | TAM. | DESCRIÇÃO |  |
+| ~~CAMINHO NO XML~~ | CAMPO | ELE | TIPO | OCOR. | TAM. | ~~DESCRIÇÃO~~ |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/ | adq | G | - | 0-1 | - | Grupo de informações relativas ao Adquirente |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | CNPJ | CE | N | 1-1 | 14 | Número da inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) do adquirente de serviço |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | CPF | CE | N | 1-1 | 11 | Número da inscrição no Cadastro de Pessoa Física (CPF) do adquirente do serviço |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | NIF | CE | C | 1-1 | 40 | Número de identificação fiscal fornecido por órgão de administração tributária no exterior |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | cNaoNIF | CE | N | 1-1 | 1 | Motivo para não informação do NIF: |  |
-|  |  |  |  |  |  | 0 - Não informado na nota de origem; |  |
-|  |  |  |  |  |  | 1 - Dispensado do NIF; |  |
-|  |  |  |  |  |  | 2 - Não exigência do NIF; |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | CAEPF | E | N | 0-1 | 14 | Número do Cadastro de Atividade Econômica da Pessoa Física (CAEPF) do adquirente do serviço. |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/ | adq | G | - | 0-1 | - | ~~Grupo de informações relativas ao Adquirente~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | CNPJ | CE | N | 1-1 | 14 | ~~Número da inscrição no Cadastro Nacional de Pessoa~~ ~~Jurídica (CNPJ) do adquirente de serviço~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | CPF | CE | N | 1-1 | 11 | ~~Número da inscrição no Cadastro de Pessoa Física~~ ~~(CPF) do adquirente do serviço~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | NIF | CE | C | 1-1 | 40 | ~~Número de identificação fiscal fornecido por órgão de~~ ~~administração tributária no exterior~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | cNaoNIF | CE | N | 1-1 | 1 | ~~Motivo para não informação do NIF:~~ |  |
+|  |  |  |  |  |  | ~~0 - Não informado na nota de origem;~~ |  |
+|  |  |  |  |  |  | ~~1 - Dispensado do NIF;~~ |  |
+|  |  |  |  |  |  | ~~2 - Não exigência do NIF;~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | CAEPF | E | N | 0-1 | 14 | ~~Número do Cadastro de Atividade Econômica da~~ ~~Pessoa Física (CAEPF) do adquirente do serviço.~~ |  |
 
 8
 
+> **Riscado no original (texto retirado nesta versão):** 2.1.2 · Grupo de Informações Relativas ao Adquirente · CAMINHO NO XML · CAMPO · ELE · TIPO · OCOR. · TAM. · DESCRIÇÃO · NFSe/infNFSe/DPS/infDPS/IBSCBS/ · adq · G · 0-1 · Grupo de informações relativas ao Adquirente · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ · CNPJ · CE · N · 1-1 · 14 · Número da inscrição no Cadastro Nacional de Pessoa · Jurídica (CNPJ) do adquirente de serviço · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ · CPF · CE · N · 1-1 · 11 · Número da inscrição no Cadastro de Pessoa Física · (CPF) do adquirente do serviço · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ · NIF · CE · C · 1-1 · 40 · Número de identificação fiscal fornecido por órgão de · administração tributária no exterior · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ · cNaoNIF · CE · N · 1-1 · 1 · Motivo para não informação do NIF: · 0 - Não informado na nota de origem; · 1 - Dispensado do NIF; · 2 - Não exigência do NIF; · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ · CAEPF · E · N · 0-1 · 14 · Número do Cadastro de Atividade Econômica da · Pessoa Física (CAEPF) do adquirente do serviço.
 
 <!-- página 9 -->
 
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | xNome | E | C | 1-1 | 150 |  | Nome / Nome Empresarial do adquirente |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | xNome | E | C | 1-1 | 150 |  | ~~Nome / Nome Empresarial do adquirente~~ |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | end | G | - | 0-1 | - |  |  |  |
-|  |  |  |  |  |  |  | Grupo de informações do endereço do adquirente do |  |
+|  |  |  |  |  |  |  | ~~Grupo de informações do endereço do adquirente do~~ |  |
 |  |  |  |  |  |  |  | serviço. |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | endNac | CG | - | 1-1 | - |  | Grupo de informações do endereço nacional. |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/ | cMun | E | N | 1-1 | 7 |  | Código do município do endereço do adquirente do |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | endNac | CG | - | 1-1 | - |  | ~~Grupo de informações do endereço nacional.~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/ | cMun | E | N | 1-1 | 7 |  | ~~Código do município do endereço do adquirente do~~ |  |
 |  |  |  |  |  |  |  | serviço. |  |
-|  |  |  |  |  |  |  | (Tabela do IBGE) |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/ | CEP | E | C | 1-1 | 8 |  | Código numérico do Endereçamento Postal nacional |  |
+|  |  |  |  |  |  |  | ~~(Tabela do IBGE)~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/ | CEP | E | C | 1-1 | 8 |  | ~~Código numérico do Endereçamento Postal nacional~~ |  |
 |  |  |  |  |  |  |  | (CEP) |  |
 |  |  |  |  |  |  |  | do endereço do adquirente do serviço. |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | endExt | CG | - | 1-1 | - |  | Grupo de informações do endereço no exterior. |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | cPais | E | C | 1-1 | 2 |  | Código do país do endereço do adquirente do |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | endExt | CG | - | 1-1 | - |  | ~~Grupo de informações do endereço no exterior.~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | cPais | E | C | 1-1 | 2 |  | ~~Código do país do endereço do adquirente do~~ |  |
 |  |  |  |  |  |  |  | serviço. |  |
-|  |  |  |  |  |  |  | (Tabela de Países ISO) |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | cEndPost | E | C | 1-1 | 1-11 |  | Código alfanumérico do Endereçamento Postal no |  |
-|  |  |  |  |  |  |  | exterior do adquirente do serviço. |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | xCidade | E | C | 1-1 | 1-60 |  | Nome da cidade no exterior do adquirente do |  |
+|  |  |  |  |  |  |  | ~~(Tabela de Países ISO)~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | cEndPost | E | C | 1-1 | 1-11 |  | ~~Código alfanumérico do Endereçamento Postal no~~ |  |
+|  |  |  |  |  |  |  | ~~exterior do adquirente do serviço.~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | xCidade | E | C | 1-1 | 1-60 |  | ~~Nome da cidade no exterior do adquirente do~~ |  |
 |  |  |  |  |  |  |  | serviço. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | xEstProvReg | E | C | 1-1 | 1-60 |  |  |  |
-|  |  |  |  |  |  |  | Estado, província ou região da cidade no exterior do |  |
+|  |  |  |  |  |  |  | ~~Estado, província ou região da cidade no exterior do~~ |  |
 |  |  |  |  |  |  |  | adquirente do serviço. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xLgr | E | C | 1-1 | 1- |  | Tipo e nome do logradouro do endereço do |  |
 |  |  |  |  |  | 255 |  | adquirente do serviço. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | nro | E | C | 1-1 | 1-60 |  |  |  |
-|  |  |  |  |  |  |  | Número no logradouro do endereço do adquirente do |  |
+|  |  |  |  |  |  |  | ~~Número no logradouro do endereço do adquirente do~~ |  |
 |  |  |  |  |  |  |  | serviço. |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xCpl | E | C | 0-1 | 1- |  | Complemento do endereço do adquirente do serviço. |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xCpl | E | C | 0-1 | 1- |  | ~~Complemento do endereço do adquirente do serviço.~~ |  |
 |  |  |  |  |  | 156 |  |  |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xBairro | E | C | 1-1 | 1-60 |  | Bairro do endereço do adquirente do serviço. |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | fone | E | N | 0-1 | 6-20 |  | Número do telefone do adquirente do serviço. |  |
-|  |  |  |  |  |  |  | (Preencher com o Código DDD + número do |  |
-|  |  |  |  |  |  |  | telefone. Nas operações com exterior é permitido |  |
-|  |  |  |  |  |  |  | informar o código do país + código da localidade + |  |
-|  |  |  |  |  |  |  | número do telefone) |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | email | E | C | 0-1 | 1-80 |  | E-mail do adquirente. |  |
-
-NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ email E C 0-1 1-80 E-mail do adquirente.
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xBairro | E | C | 1-1 | 1-60 |  | ~~Bairro do endereço do adquirente do serviço.~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | fone | E | N | 0-1 | 6-20 |  | ~~Número do telefone do adquirente do serviço.~~ |  |
+|  |  |  |  |  |  |  | ~~(Preencher com o Código DDD + número do~~ |  |
+|  |  |  |  |  |  |  | ~~telefone. Nas operações com exterior é permitido~~ |  |
+|  |  |  |  |  |  |  | ~~informar o código do país + código da localidade +~~ |  |
+|  |  |  |  |  |  |  | ~~número do telefone)~~ |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | email | E | C | 0-1 | 1-80 |  | ~~E-mail do adquirente.~~ |  |
 
 2.1.2 Grupo de Informações de Operações Relacionadas a Bens Imóveis, Exceto Obras
 
-| CAMINHO NO XML |  | CAMPO | ELE | TIPO | OCOR. | TAM. | DESCRIÇÃO |  |  |
+|  |  | CAMPO | ELE | TIPO | OCOR. | TAM. | DESCRIÇÃO |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | CAMINHO NO XML |  |  |  |  |  |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/ |  | imovel | G | - | 0-1 | - |  | Grupo de informações de operações |  |
@@ -440,6 +485,7 @@ NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ email E C 0-1 1-80 E-mail do adquirente.
 
 9
 
+> **Riscado no original (texto retirado nesta versão):** NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ · xNome · E · C · 1-1 · 150 · Nome / Nome Empresarial do adquirente · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ · end · G · 0-1 · Grupo de informações do endereço do adquirente do · serviço. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ · endNac · CG · 1-1 · Grupo de informações do endereço nacional. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/ · cMun · E · N · 1-1 · 7 · Código do município do endereço do adquirente do · serviço. · (Tabela do IBGE) · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/ · CEP · E · C · 1-1 · 8 · Código numérico do Endereçamento Postal nacional · (CEP) · do endereço do adquirente do serviço. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ · endExt · CG · 1-1 · Grupo de informações do endereço no exterior. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ · cPais · E · C · 1-1 · 2 · Código do país do endereço do adquirente do · serviço. · (Tabela de Países ISO) · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ · cEndPost · E · C · 1-1 · 1-11 · Código alfanumérico do Endereçamento Postal no · exterior do adquirente do serviço. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ · xCidade · E · C · 1-1 · 1-60 · Nome da cidade no exterior do adquirente do · serviço. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ · xEstProvReg · E · C · 1-1 · 1-60 · Estado, província ou região da cidade no exterior do · adquirente do serviço. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ · xLgr · E · C · 1-1 · 1- · 255 · Tipo e nome do logradouro do endereço do · adquirente do serviço. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ · nro · E · C · 1-1 · 1-60 · Número no logradouro do endereço do adquirente do · serviço. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ · xCpl · E · C · 0-1 · 1- · 156 · Complemento do endereço do adquirente do serviço. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ · xBairro · E · C · 1-1 · 1-60 · Bairro do endereço do adquirente do serviço. · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ · fone · E · N · 0-1 · 6-20 · Número do telefone do adquirente do serviço. · (Preencher com o Código DDD + número do · telefone. Nas operações com exterior é permitido · informar o código do país + código da localidade + · número do telefone) · NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ · email · E · C · 0-1 · 1-80 · E-mail do adquirente.
 
 <!-- página 10 -->
 
@@ -454,7 +500,7 @@ tratar de um serviço de obra.
 
 2.1.3 Grupo de Informações Relativas ao Serviço Prestado para IBS e CBS
 
-| CAMINHO NO XML |  |  | CAMPO | ELE | TIPO |  | OCO |  | TAM. | DESCRIÇÃO |  |
+|  |  |  | CAMPO | ELE | TIPO |  | OCO |  | TAM. | DESCRIÇÃO |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | CAMINHO NO XML |  |  |  |  |  | R. |  |  |  |  |
 |  | NFSe/infNFSe/DPS/infDPS/ |  | valores | G | - | 1-1 |  |  | - |  | Grupo de informações relativas aos valores do |
@@ -492,6 +538,42 @@ tratar de um serviço de obra.
 | NFSe/infNFSe/DPS/infDPS/IBSC BS/valores/gReeRepRes/docume ntos/fornec/ |  |  | CNPJ | CE | N | 1-1 |  |  | 14 |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSC BS/valores/gReeRepRes/docume ntos/fornec/ |  |  | CPF | CE | N | 1-1 |  |  | 11 |  |  |
 
+Documento fiscal a que se refere a chaveDfe que seja
+
+um dos documentos do Repositório Nacional:
+
+1 = NFS-e 2 = NF-e 3 = CT-e 9 = Outro
+
+Descrição da DF-e a que se refere a chaveDfe que
+
+seja um dos documentos do Repositório Nacional. Deve ser preenchido apenas quando tipoChaveDFe =
+
+9 (Outro).
+
+Chave do Documento Fiscal eletrônico do repositório
+
+nacional referenciado para os casos de operações já
+
+tributadas.
+
+Código do município emissor do documento fiscal que
+
+não se encontra no repositório nacional
+
+Número do documento fiscal que não se encontra no
+
+repositório nacional
+
+Descrição do documento fiscal
+
+Número do documento não fiscal.
+
+Descrição do documento não fiscal.
+
+Número da inscrição federal (CNPJ) do fornecedor.
+
+Número da inscrição federal (CPF) do fornecedor.
+
 10
 
 
@@ -525,12 +607,88 @@ tratar de um serviço de obra.
 | NFSe/infNFSe/DPS/infDPS/IBSC BS/valores/trib/gIBSCBS/gDif/ |  |  | pDifMun | E | N | 1-1 | 1- 3V2 |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSC BS/valores/trib/gIBSCBS/gDif/ |  |  | pDifCBS | E | N | 1-1 | 1- 3V2 |  |  |  |
 
+Este elemento só deverá ser preenchido para
+
+fornecedores não residentes no Brasil.
+
+Motivo para não informação do NIF:
+
+0 - Não informado na nota de origem; 1 - Dispensado do NIF; 2 - Não exigência do NIF;
+
+Nome / Razão Social do fornecedor.
+
+Data da emissão do documento dedutível.
+
+Ano, mês e dia (AAAA-MM-DD)
+
+Data da competência do documento dedutível.
+
+Ano, mês e dia (AAAA-MM-DD)
+
+Tipo de valor incluído neste documento, recebido por
+
+motivo de estarem relacionadas a operações de
+
+terceiros, objeto de reembolso, repasse ou ressarcimento pelo recebedor, já tributados e aqui
+
+referenciados
+
+01 = Repasse de remuneração por intermediação de
+
+imóveis a demais corretores envolvidos na operação 02 = Repasse de valores a fornecedor relativo a
+
+fornecimento intermediado por
+
+agência de turismo 03 = Reembolso ou ressarcimento recebido por
+
+agência de propaganda e publicidade por valores pagos relativos a
+
+serviços de produção externa por conta
+
+e ordem de terceiro 04 = Reembolso ou ressarcimento recebido por
+
+agência de propaganda e publicidade por valores pagos relativos a
+
+serviços de mídia por conta e ordem de terceiro 99 = Outros reembolsos ou ressarcimentos
+
+recebidos por valores pagos relativos a operações por conta e ordem de terceiro
+
+Descrição do reembolso ou ressarcimento quando a opção é "99 – Outros reembolsos ou ressarcimentos recebidos por valores pagos relativos a operações por
+
+conta e ordem de terceiro".
+
+Valor monetário (total ou parcial, conforme documento informado) utilizado para não inclusão na
+
+base de cálculo do ISS e do IBS e da CBS da NFS-e
+
+que está sendo emitida (R$).
+
+Código de Situação Tributária do
+
+IBS e da CBS Código de Classificação Tributária
+
+do IBS e da CBS Código e classificação do crédito presumido: IBS e
+
+CBS.
+
+Código de Situação Tributária do IBS e da CBS de tributação regular
+
+Código da Classificação Tributária do
+
+IBS e da CBS de tributação regular
+
+Percentual de diferimento para o IBS estadual.
+
+Percentual de diferimento para o IBS municipal.
+
+Percentual de diferimento para a CBS.
+
 11
 
 
 <!-- página 12 -->
 
-2.2 Novos Grupos na NFS-e    Nos novos grupos que constam na NFS-e, fora dos limites da DPS, os campos aqui
+2.2 Novos Grupos na NFS-e Nos novos grupos que constam na NFS-e, fora dos limites da DPS, os campos aqui
 
 apresentados são os que deverão ser parametrizados pelos Estados, pelos Municípios e pela
 
@@ -556,7 +714,9 @@ publicada na Nota Técnica SE/CGNFS-e nº 002, de 28 de fevereiro de 2025.
 | IBSCBS | G | - | 1-1 |  | Grupo de informações geradas pelo sistema referentes ao IBS e à CBS |
 |  |  |  |  | - |  |
 
-referentes ao IBS e à CBS
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/
 
 2.2.1 Grupo de Informações Comuns Relativas ao IBS e à CBS
 
@@ -567,8 +727,24 @@ referentes ao IBS e à CBS
 |  | xLocalidadeIncid |  | E |  | C |  | 1-1 |  |  |  | 600 |  |
 | xIndOp |  |  | E |  | C |  | 1-1 |  |  | 500 |  |  |
 | xCST |  |  | E |  | C |  | 1-1 |  |  | 600 |  |  |
-| xCClassTrib |  |  | E |  | C |  | 1-1 |  |  | 600 |  |  |
+| ~~xCClassTrib~~ |  |  | E |  | C |  | 1-1 |  |  | 600 |  |  |
 | pRedutor |  |  | E |  | C |  | 1-1 |  |  | 1-2V2 |  |  |
+
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/ Grupo de informações geradas pelo sistema referentes ao IBS e à CBS
+
+NFSe/infNFSe/IBSCBS/ Código IBGE da localidade de incidência do IBS/CBS (local da operação).
+
+NFSe/infNFSe/IBSCBS/ Nome da localidade de incidência do IBS/CBS.
+
+NFSe/infNFSe/IBSCBS/ ~~Descrição do código indicador da operação de fornecimento,~~ ~~conforme tabela “código indicador de operação”~~
+
+NFSe/infNFSe/IBSCBS/ ~~Descrição do Código de Situação Tributária do IBS/CBS.~~
+
+NFSe/infNFSe/IBSCBS/ ~~Descrição do Código de Classificação Tributária do IBS/CBS~~
+
+NFSe/infNFSe/IBSCBS/ Percentual de redução de aliquota em compra governamental.
 
 2.2.2 Grupo de Informações de Valores Brutos Relativos ao IBS e à CBS
 
@@ -578,8 +754,25 @@ referentes ao IBS e à CBS
 |  |  |  |  |  |  |  |  |  | CBS |
 | vBC |  |  | E |  | N | 1-1 |  | 1-15V2 |  |
 
+CAMINHO NO XML
+
+NFSe/infNFSe/IBSCBS/
+
+Valor da base de cálculo (BC) do IBS/CBS antes das
+
+reduções para cálculo do tributo bruto.
+
+vBC = vServ - descIncond – vCalcReeRepRes – vISSQN –
+
+NFSe/infNFSe/IBSCBS/valores/
+
+vPIS - vCOFINS (até 2026)
+
+ou
+
 12
 
+> **Riscado no original (texto retirado nesta versão):** NFSe/infNFSe/IBSCBS/ · xIndOp · E · C · 1-1 · 500 · Descrição do código indicador da operação de fornecimento, · conforme tabela “código indicador de operação” · NFSe/infNFSe/IBSCBS/ · xCST · E · C · 1-1 · 600 · Descrição do Código de Situação Tributária do IBS/CBS. · NFSe/infNFSe/IBSCBS/ · xCClassTrib · E · C · 1-1 · 600 · Descrição do Código de Classificação Tributária do IBS/CBS
 
 <!-- página 13 -->
 
@@ -610,6 +803,64 @@ referentes ao IBS e à CBS
 | pAliqEfetCBS | E |  | 1-1 | 1-2V2 |  |  |  |
 |  |  | N |  |  |  |  |  |
 
+vBC = vServ - descIncond – vCalcReeRepRes – vISSQN
+
+(até 2032)
+
+Valor monetário (R$) total relativo ao fornecimento próprio de bens materiais ou relacionados a operações
+
+de terceiros, objeto de reembolso, repasse ou ressarcimento pelo recebedor, já tributados e aqui referenciados e que não integram da base de cálculo
+
+NFSe/infNFSe/IBSCBS/valores/
+
+(BC) do ISSQN, do IBS e da CBS.
+
+NFSe/infNFSe/IBSCBS/valores/
+
+NFSe/infNFSe/IBSCBS/valores/uf/
+
+NFSe/infNFSe/IBSCBS/valores/uf/
+
+pAliqEfetUF = pIBSUF x (1 - pRedAliqUF) x (1 - pRedutor)
+
+NFSe/infNFSe/IBSCBS/valores/uf/
+
+Se pRedAliqUF não for informado na DPS, então
+
+pAliqEfetUF é a própria pIBSUF.
+
+NFSe/infNFSe/IBSCBS/valores/
+
+NFSe/infNFSe/IBSCBS/valores/mun/
+
+NFSe/infNFSe/IBSCBS/valores/mun/
+
+pAliqEfetMun = pIBSMun x (1 - pRedAliqMun) x (1 -
+
+pRedutor)
+
+NFSe/infNFSe/IBSCBS/valores/mun/
+
+Se pRedAliqMun não for informado na DPS, então
+
+pAliqEfetMun é a própria pIBSMun.
+
+NFSe/infNFSe/IBSCBS/valores/
+
+NFSe/infNFSe/IBSCBS/valores/fed/
+
+NFSe/infNFSe/IBSCBS/valores/fed/
+
+pAliqEfetCBS = pCBS x (1 - pRedAliqCBS) x (1 -
+
+pRedutor)
+
+NFSe/infNFSe/IBSCBS/valores/fed/
+
+Se pRedAliqCBS não for informado na DPS, então
+
+pAliqEfetCBS é a própria pCBS.
+
 2.2.3 Grupos Totalizadores
 
 | CAMPO | ELE | TIPO | OCOR. | TAM. |  |
@@ -617,6 +868,10 @@ referentes ao IBS e à CBS
 | totCIBS | G | - | 1-1 | - |  |
 | vTotNF | E | N | 1-1 | 1-15V2 |  |
 | gTribRegular | G | - | 0-1 | - |  |
+
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/IBSCBS/ Grupo de Totalizadores
 
 Valor Total da NF considerando os impostos
 
@@ -626,6 +881,8 @@ valores devem ser adicionados ao valor
 
 total da NF.
 
+NFSe/infNFSe/IBSCBS/totCIBS/
+
 vTotNF = vLiq (em 2026)
 
 vTotNF = vLiq + vCBS + vIBSTot (a partir
@@ -633,6 +890,8 @@ vTotNF = vLiq + vCBS + vIBSTot (a partir
 de 2027)
 
 Grupo de informações de tributação
+
+NFSe/infNFSe/IBSCBS/totCIBS/
 
 regular
 
@@ -657,11 +916,17 @@ regular
 | pCBS | E | N | 1-1 | 1-2V2 |  |
 | vCBS | E | N | 1-1 | 1-15V2 |  |
 
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/ Alíquota efetiva de tributação regular do
+
 IBS estadual
 
 Valor da tributação regular do IBS estadual.
 
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/
+
 vTribRegIBSUF = vBC x pAliqEfeRegIBSUF
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/ Alíquota efetiva de tributação regular do
 
 IBS municipal
 
@@ -669,23 +934,43 @@ Valor da tributação regular do IBS
 
 municipal.
 
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/
+
 vTribRegIBSMun = vBC x
 
 pAliqEfeRegIBSMun
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/ Alíquota efetiva de tributação regular da
 
 CBS
 
 Valor da tributação regular da CBS.
 
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/
+
 vTribRegCBS = vBC x pAliqEfeRegCBS
 
 Grupo de informações da composição do valor do IBS e da CBS em compras
 
+NFSe/infNFSe/IBSCBS/totCIBS/
+
 governamentais
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Alíquota do IBS de competência do Estado
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Valor do Tributo do IBS da UF calculado
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Alíquota do IBS de competência do
 
 Município
 
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Valor do Tributo do IBS do Município
+
 calculado
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Alíquota da CBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Valor do Tributo da CBS calculado
 
 2.2.3.1 Grupo de Informações Relativas às Totalizações do IBS
 
@@ -700,13 +985,31 @@ calculado
 | vDifUF | E | N | 1-1 | 1- 15V2 |  |
 | vIBSUF | E | N | 1-1 | 1- 15V2 |  |
 
-Valor total do IBS.  vIBSTot = vIBSUF + vIBSMun
+CAMINHO NO XML DESCRIÇÃO
 
-Valor do Crédito Presumido para o IBS  vCredPresIBS = vBC x pCredPresIBS
+NFSe/infNFSe/IBSCBS/totCIBS/ Grupo de totalizadores referentes ao IBS
 
-Total do Diferimento do IBS estadual.  vDifUF = vIBSUF x pDifUF
+Valor total do IBS. vIBSTot = vIBSUF + vIBSMun
 
-Total valor do IBS estadual.  vIBSUF = vBC x (pIBSUF ou pAliqEfetUF)
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/ Grupo de valores referentes ao crédito presumido para IBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSCredPres/ Alíquota do crédito presumido para o IBS
+
+Valor do Crédito Presumido para o IBS vCredPresIBS = vBC x pCredPresIBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSCredPres/
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/ Grupo de valores referentes ao IBS Estadual
+
+Total do Diferimento do IBS estadual. vDifUF = vIBSUF x pDifUF
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSUFTot/
+
+Total valor do IBS estadual. vIBSUF = vBC x (pIBSUF ou pAliqEfetUF)
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSUFTot/
 
 14
 
@@ -718,9 +1021,15 @@ Total valor do IBS estadual.  vIBSUF = vBC x (pIBSUF ou pAliqEfetUF)
 | vDifMun | E | N | 1-1 | 1- 15V2 |
 | vIBSMun | E | N | 1-1 | 1- 15V2 |
 
-Total do Diferimento do IBS municipal.  vDifMun = vIBSMun x pDifMun
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/ Grupo de valores referentes ao IBS Municipal
 
-Total valor do IBS municipal.  vIBSMun = vBC x (pIBSMun ou pAliqEfetMun)
+Total do Diferimento do IBS municipal. vDifMun = vIBSMun x pDifMun
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSMunTot/
+
+Total valor do IBS municipal. vIBSMun = vBC x (pIBSMun ou pAliqEfetMun)
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSMunTot/
 
 2.2.3.2 Grupo de Informações Relativas às Totalizações da CBS
 
@@ -733,11 +1042,25 @@ Total valor do IBS municipal.  vIBSMun = vBC x (pIBSMun ou pAliqEfetMun)
 | vDifCBS |  |  | E |  |  | N |  |  | 1-1 |  |  | 1- 15V2 |  |  |  |
 | vCBS |  |  | E |  |  | N |  |  | 1-1 |  |  | 1- 15V2 |  |  |  |
 
-Valor do Crédito Presumido da CBS.  vCredPresCBS = vBC x pCredPresCBS
+CAMINHO NO XML DESCRIÇÃO
 
-Total do Diferimento CBS.  vDifCBS = vCBS x pDifCBS
+NFSe/infNFSe/IBSCBS/totCIBS/ Grupo de valores referentes à CBS
 
-Total valor da CBS da União.  vCBS = vBC x (pCBS ou pAliqEfetCBS)
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/ Grupo de valores referentes ao crédito presumido para CBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/gCBSCredPres/ Alíquota do crédito presumido para a CBS
+
+Valor do Crédito Presumido da CBS. vCredPresCBS = vBC x pCredPresCBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/gCBSCredPres/
+
+Total do Diferimento CBS. vDifCBS = vCBS x pDifCBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/
+
+Total valor da CBS da União. vCBS = vBC x (pCBS ou pAliqEfetCBS)
+
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/
 
 SAMUEL KRUGER Auditor-Fiscal da Receita Federal do Brasil Secretário-Executivo da Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço
 

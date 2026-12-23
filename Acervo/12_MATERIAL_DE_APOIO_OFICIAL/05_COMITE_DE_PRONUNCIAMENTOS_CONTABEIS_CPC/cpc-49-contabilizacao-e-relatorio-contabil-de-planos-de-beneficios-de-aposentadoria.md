@@ -22,65 +22,31 @@ palavras_chave:
 
 # CPC 49 - Contabilização e Relatório Contábil de Planos de Benefícios de Aposentadoria
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 49 Contabilização e Relatório Contábil de Planos de Benefícios de Aposentadoria Correlação às Normas Internacionais de Contabilidade – IAS 26 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 49
+
+Contabilização e Relatório Contábil de Planos de Benefícios de Aposentadoria
+
+Correlação às Normas Internacionais de Contabilidade – IAS 26 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| ALCANCE | 1 – 7 |
+| DEFINIÇÕES | 8 – 12 |
+| PLANO DE CONTRIBUIÇÃO DEFINIDA | 13 – 16 |
+| PLANO DE BENEFÍCIO DEFINIDO | 17 – 31 |
+| Valor presente atuarial dos benefícios de aposentadoria prometidos | 23 – 26 |
+| Frequência de avaliação atuarial | 27 |
+| Conteúdo das demonstrações contábeis | 28 – 31 |
+| TODOS OS PLANOS | 32 – 36 |
+| Avaliação dos ativos do plano | 32 – 33 |
+| Divulgação | 34 – 36 |
+| VIGÊNCIA | 37 |
 
-Item
-
-ALCANCE
-
-1–7
-
-DEFINIÇÕES
-
-8 – 12
-
-PLANO DE CONTRIBUIÇÃO DEFINIDA
-
-13 – 16
-
-PLANO DE BENEFÍCIO DEFINIDO
-
-17 – 31
-
-Valor presente atuarial dos benefícios de aposentadoria prometidos
-
-23 – 26
-
-Frequência de avaliação atuarial
-
-27
-
-Conteúdo das demonstrações contábeis
-
-28 – 31
-
-TODOS OS PLANOS
-
-32 – 36
-
-Avaliação dos ativos do plano
-
-32 – 33
-
-Divulgação
-
-34 – 36
-
-VIGÊNCIA
-
-37
-
-Alcance 1.
-
-Este pronunciamento deve ser aplicado nas demonstrações contábeis de planos de benefícios de aposentadoria para os quais sejam elaboradas essas demonstrações contábeis.
-
-2.
-
-Os planos de benefícios de aposentadoria algumas vezes são referidos por vários outros nomes, tais como “planos de benefício previdenciário”, “planos de pensão”, “planos de aposentadoria” ou “planos de benefício de aposentadoria”. Este pronunciamento considera um plano de benefícios de aposentadoria como a entidade que reporta separada dos empregadores/instituidores dos participantes no plano. Todos os outros pronunciamentos emitidos pelo CPC devem ser aplicados às demonstrações contábeis de planos de benefícios de aposentadoria na medida em que não forem substituídos por este pronunciamento.
+Alcance 1. Este pronunciamento deve ser aplicado nas demonstrações contábeis de planos de benefícios de aposentadoria para os quais sejam elaboradas essas demonstrações contábeis. 2. Os planos de benefícios de aposentadoria algumas vezes são referidos por vários outros nomes, tais como “planos de benefício previdenciário”, “planos de pensão”, “planos de aposentadoria” ou “planos de benefício de aposentadoria”. Este pronunciamento considera um plano de benefícios de aposentadoria como a entidade que reporta separada dos empregadores/instituidores dos participantes no plano. Todos os outros pronunciamentos emitidos pelo CPC devem ser aplicados às demonstrações contábeis de planos de benefícios de aposentadoria na medida em que não forem substituídos por este pronunciamento.
 
 CPC_49_Rev_20
 

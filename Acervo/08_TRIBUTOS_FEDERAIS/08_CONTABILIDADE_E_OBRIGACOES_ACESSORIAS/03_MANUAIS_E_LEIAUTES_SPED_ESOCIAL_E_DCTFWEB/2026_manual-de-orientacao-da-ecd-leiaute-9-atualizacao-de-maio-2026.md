@@ -982,7 +982,35 @@ Anexo ao Ato Declaratório Executivo Cofis n o 01/2026
 
 Manual de Orientação do Leiaute 9 da ECD Atualização: maio de 2026
 
+<!-- figura 29ab79f2bbba -->
+
+> **[Figura, página 42, descrita em texto a partir da imagem]**
+>
+> Tela: Assistente de Importação de Texto - etapa 1 de 3 (planilha)
+>
+> "O assistente de texto especificou os dados como Largura fixa. Se estiver correto, escolha 'Avançar' ou escolha o tipo que melhor descreva seus dados."
+> Tipo de dados originais - "Escolha o tipo de campo que melhor descreva seus dados:" **Delimitado** (selecionado) - Caracteres como vírgulas ou tabulações separam cada campo; Largura fixa - Campos são alinhados em colunas com espaços entre cada campo.
+
+<!-- figura 777709e319db -->
+
+> **[Figura, página 43, descrita em texto a partir da imagem]**
+>
+> Tela: Assistente de Importação de Texto - etapa 3 de 3
+>
+> "Esta tela permite que você selecione cada coluna e defina o formato dos dados."
+> Formato dos dados da coluna: **Geral** (selecionado), Texto, Data: DMA, Não importar coluna (ignorar). "'Geral' converte valores numéricos em números, valores de data em datas e todos os valores restantes em texto." Botões: Avançado..., Cancelar, < Voltar, Avançar > (desabilitado), Concluir.
+> Visualização dos dados: colunas "Geral", com linhas de registros 0000 (LECD, 01012018, 31122018), 0001 (0), 0007 (00), 0150, 0180 (05); o restante está apagado/coberto.
+
 6 – Aparecerá a segunda janela, chamada “Assistente de Importação de Texto – etapa 2 de 3”. Nessa segunda etapa, deve ser marcada somente a opção “Outros” e deve ser colocado o “|” (pipe) no campo ao lado do nome “Outros”, conforme abaixo:
+
+<!-- figura eba4fc20c628 -->
+
+> **[Figura, página 42, descrita em texto a partir da imagem]**
+>
+> Tela: Assistente de Importação de Texto - etapa 2 de 3
+>
+> "Esta tela permite que você defina os delimitadores contidos em seus dados. Você pode ver como seu texto é afetado na visualização abaixo."
+> Delimitadores (caixas): Tabulação, Ponto e vírgula, Vírgula, Espaço (desmarcados); **Outros** (marcado) com o caractere `|`. Caixa "Considerar delimitadores consecutivos como um só" (desmarcada). Qualificador de texto: `"`.
 
 7 – Ao clicar em “Avançar”, aparecerá a última janela, chamada “Assistente de Importação de Texto – etapa 3 de 3”. Basta clicar no botão “Concluir”.
 
@@ -995,6 +1023,14 @@ Anexo ao Ato Declaratório Executivo Cofis n o 01/2026
 Manual de Orientação do Leiaute 9 da ECD Atualização: maio de 2026
 
 8 – A partir daí, o arquivo da ECD em formato .txt será aberto no Excel por colunas. É possível utilizar a opção do filtro, no menu “Dados” (figura abaixo) e trabalhar os registros separadamente, fazendo somas, cálculos diversos, utilizando funções do Excel, etc. Ao salvar o arquivo, também é possível a migração para diversos formatos, entre eles, o próprio formato do Excel (.xlsm).
+
+<!-- figura 968b6b3d3aee -->
+
+> **[Figura, página 43, descrita em texto a partir da imagem]**
+>
+> Tela: faixa do Excel, aba Dados, grupo "Classificar e Filtrar"
+>
+> Abas: **Dados** (ativa), Revisão, Exibir, Ajuda. Botões: ordenar A-Z, ordenar Z-A, Classificar, Filtro, Limpar e Reaplicar (desabilitados), Avançado.
 
 1.32. Recuperação da ECD Anterior O objetivo da recuperação da ECD do período imediatamente anterior é realizar a consistência aritmética de contas contábeis. Especificamente, é verificar se o saldo final das contas/centro de custos do período imediatamente anterior é igual ao saldo inicial das contas/centros de custos do período atual, caso não tenha ocorrido mudança de plano de contas (nesta situação, deve ser utilizado o registro I157). A funcionalidade “Recuperar ECD Anterior” nem sempre está habilitada no menu da ECD atual (a ECD a partir da qual se recupera). Para a funcionalidade estar habilitada na ECD atual as seguintes condições devem ser atendidas: 1.
 

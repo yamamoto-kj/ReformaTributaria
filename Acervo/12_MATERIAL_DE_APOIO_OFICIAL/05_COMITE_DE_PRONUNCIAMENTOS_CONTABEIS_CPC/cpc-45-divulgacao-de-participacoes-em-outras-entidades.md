@@ -22,79 +22,37 @@ palavras_chave:
 
 # CPC 45 - Divulgação de Participações em outras Entidades
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 45 Divulgação de Participações em Outras Entidades Correlação às Normas Internacionais de Contabilidade – IFRS 12 (IASB – BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 45
+
+Divulgação de Participações em Outras Entidades
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 12 (IASB – BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 4 |
+| Atingindo o objetivo | 2 |
+| ALCANCE | 5 – 6 |
+| JULGAMENTOS E PREMISSAS SIGNIFICATIVOS | 7 – 9 |
+| Condição de entidade de investimento | 9A – 9B |
+| PARTICIPAÇÃO EM CONTROLADAS | 10 – 19 |
+| Participação de não controladores nas atividades e nos fluxos de caixa do grupo econômico | 12 |
+| Natureza e extensão de restrições significativas | 13 |
+| Natureza dos riscos associados às participações de entidade em entidades estruturadas consolidadas | 14 – 17 |
+| Mudança na participação societária de controladora em controlada que não resulta na perda de controle | 18 |
+| Perda de controle de controlada durante o período de reporte | 19 |
+| Participações em controladas não consolidadas (entidades de investimento) | 19A – 19G |
+| PARTICIPAÇÃO EM NEGÓCIOS EM CONJUNTO E EM COLIGADAS | 20 – 23 |
+| Natureza, extensão e efeitos financeiros das participações de entidade em negócios em conjunto e em coligadas | 21 – 22 |
+| Riscos associados às participações da entidade em empreendimentos controlados em conjunto (joint ventures) e em coligadas | 23 |
+| PARTICIPAÇÃO EM ENTIDADES ESTRUTURADAS NÃO CONSOLIDADAS | 24 – 31 |
+| Natureza das participações | 26 – 28 |
 
-Item
-
-OBJETIVO
-
-1–4
-
-Atingindo o objetivo
-
-ALCANCE
-
-5–6
-
-JULGAMENTOS E PREMISSAS SIGNIFICATIVOS
-
-7–9
-
-Condição de entidade de investimento
-
-9A – 9B
-
-PARTICIPAÇÃO EM CONTROLADAS
-
-10 – 19
-
-Participação de não controladores nas atividades e nos fluxos de caixa do grupo econômico
-
-12
-
-Natureza e extensão de restrições significativas
-
-13
-
-Natureza dos riscos associados às participações de entidade em entidades estruturadas consolidadas
-
-14 – 17
-
-Mudança na participação societária de controladora em controlada que não resulta na perda de controle
-
-18
-
-Perda de controle de controlada durante o período de reporte
-
-19
-
-Participações em controladas não consolidadas (entidades de investimento)
-
-19A – 19G
-
-PARTICIPAÇÃO EM NEGÓCIOS EM CONJUNTO E EM COLIGADAS
-
-20 – 23
-
-Natureza, extensão e efeitos financeiros das participações de entidade em negócios em conjunto e em coligadas
-
-21 – 22
-
-Riscos associados às participações da entidade em empreendimentos controlados em conjunto (joint ventures) e em coligadas
-
-23
-
-PARTICIPAÇÃO EM ENTIDADES ESTRUTURADAS NÃO CONSOLIDADAS
-
-24 – 31
-
-Natureza das participações
-
-26 – 28 CPC_45_rev 12
+CPC_45_rev 12
 
 Natureza dos riscos
 

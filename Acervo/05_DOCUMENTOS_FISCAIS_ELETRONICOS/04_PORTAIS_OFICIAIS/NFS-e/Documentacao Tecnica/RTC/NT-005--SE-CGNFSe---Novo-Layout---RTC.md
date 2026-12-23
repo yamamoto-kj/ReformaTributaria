@@ -1,6 +1,6 @@
 # NT-005--SE-CGNFSe---Novo-Layout---RTC
 
-> Conversão automática do PDF original `NT-005--SE-CGNFSe---Novo-Layout---RTC.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-005--SE-CGNFSe---Novo-Layout---RTC.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -120,11 +120,25 @@ calculados pela plataforma.
 
 <!-- página 4 -->
 
+<!-- figura a5786323155c -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Fluxo: Emissão da NFS-e a partir da DPS
+>
+> Participantes: Emissor e "Sefin Nacional".
+>
+> 1. Emissor: preenche e envia a DPS.
+> 2. "Sefin Nacional": validação; emite a NFS-e.
+> 3. Emissor: recebe a NFS-e.
+>
+> Composição (embaixo): Declaração de Prestação de Serviço (DPS) **+** Tributos devidos (ISS, IBS, CBS...), chave da nota etc **=** NFS-e, que contém os tributos devidos (ISS, IBS, CBS...), chave da nota etc e a DPS.
+
 Junto a esta nota técnica, foram também publicados dois anexos na seção de documentação
 
 técnica do portal da NFS-e (https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica):
 
-• AnexoVI-LeiautesRN_RTC_IBSCBS-V1.02.01.xlsx Composto por três tabelas, este anexo possui o layout da NFS-e com os novos grupos referentes ao IBS e à CBS (“Leiaute DPS_NFS-e - RT”) e as primeiras regras de negócio do grupo “IBSCBS” da DPS (“RN DPS - RTC_IBSCBS”) e da NFS-e (“RN NFS-e - RTC_IBSCBS”);  • AnexoVII-IndOp_IBSCBS_V1.00.00-.xlsx Composto por uma tabela com os códigos indicadores da operação que serão referenciados no campo “cIndOp” da DPS. A tabela foi baseada no art. 11 da Lei Complementar – LC Nº 214, de 16 de janeiro de 2025.
+• AnexoVI-LeiautesRN_RTC_IBSCBS-V1.02.01.xlsx Composto por três tabelas, este anexo possui o layout da NFS-e com os novos grupos referentes ao IBS e à CBS (“Leiaute DPS_NFS-e - RT”) e as primeiras regras de negócio do grupo “IBSCBS” da DPS (“RN DPS - RTC_IBSCBS”) e da NFS-e (“RN NFS-e - RTC_IBSCBS”); • AnexoVII-IndOp_IBSCBS_V1.00.00-.xlsx Composto por uma tabela com os códigos indicadores da operação que serão referenciados no campo “cIndOp” da DPS. A tabela foi baseada no art. 11 da Lei Complementar – LC Nº 214, de 16 de janeiro de 2025.
 
 2. Layout NFS-e: Novos Grupos no Contexto da EC nº 132/2023
 
@@ -251,7 +265,7 @@ relação à versão anterior, publicada na NT SE/CGNFS-e nº 004, de 19 de agos
 | IBSCBS | G | - | 0-1 | - |  | Grupo de informações declaradas pelo emitente |
 |  |  |  |  |  |  | referentes ao IBS e à CBS |
 | finNFSe | E | N | 1-1 | 1 |  |  |
-| indFinal | E | N | 1-1 | 1 |  | Indica operação de uso ou consumo pessoal. |
+| ~~indFinal~~ | E | N | 1-1 | 1 |  | ~~Indica operação de uso ou consumo pessoal.~~ |
 |  |  |  |  |  |  | 0=Não |
 |  |  |  |  |  |  | 1=Sim |
 | cIndOp | E | N | 1-1 | 6 |  |  |
@@ -262,8 +276,59 @@ relação à versão anterior, publicada na NT SE/CGNFS-e nº 004, de 19 de agos
 | indDoacao | E | N | 0-1 | 1 |  |  |
 | indDest | E | N | 1-1 | 1 |  |  |
 
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/DPS/infDPS/
+
+Indicador da finalidade da emissão de NFS-e
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
+0 = NFS-e regular ~~1 = NFS-e de crédito~~ ~~2 = NFS-e de débito~~
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/ Código indicador da operação de fornecimento, conforme tabela
+
+“código indicador de operação”
+
+Tipo de Operação com Entes Governanementais ou outros
+
+serviços sobre bens imóveis:
+
+1 – Fornecimento com pagamento posterior; 2 - Recebimento do pagamento com fornecimento já realizado; 3 – Fornecimento com pagamento já realizado; 4 – Recebimento do pagamento com fornecimento posterior; 5 – Fornecimento e recebimento do pagamento concomitantes.
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/ Grupo de NFS-e referenciadas.
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/gRefNFSe/ Chave da NFS-e referenciada.
+
+Tipo de ente governamental
+
+Para administração pública direta e suas autarquias e
+
+fundações:
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
+1 = União 2 = Estado 3 = Distrito Federal 4 = Município
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/ Indica uma Operação de Doação
+
+A respeito do Destinatário dos serviços:
+
+0 – o destinatário é o próprio tomador/adquirente identificado na NFS-e (tomador=adquirente=destinatário); 1 – o destinatário não é o próprio adquirente, podendo ser outra pessoa, física ou jurídica (ou equiparada), ou um
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/
+
+estabelecimento diferente do indicado como tomador
+
+(tomador=adquirente≠destinatário);
+
 6
 
+> **Riscado no original (texto retirado nesta versão):** 1 = NFS-e de crédito · 2 = NFS-e de débito · NFSe/infNFSe/DPS/infDPS/IBSCBS/ · indFinal · E · N · 1-1 · 1 · Indica operação de uso ou consumo pessoal. · 0=Não · 1=Sim
 
 <!-- página 7 -->
 
@@ -341,8 +406,6 @@ AnexoVI e as regras de negócio correspondentes para uma melhor compreensão.
 |  |  |  |  |  |  | informar o código do país + código da localidade + |  |
 |  |  |  |  |  |  | número do telefone) |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/dest/ | email | E | C | 0-1 | 1-80 | E-mail do destinatário. |  |
-
-NFSe/infNFSe/DPS/infDPS/IBSCBS/dest/ email E C 0-1 1-80 E-mail do destinatário.
 
 2.1.2 Grupo de Informações de Operações Relacionadas a Bens Imóveis, Exceto Obras
 
@@ -471,15 +534,49 @@ publicados no portal da NFS-e.
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /gReeRepRes/documentos/docFiscalOutro/ |  |  | cMunDocFiscal | E | N | 1-1 | 7 |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /gReeRepRes/documentos/docFiscalOutro/ |  |  | nDocFiscal | E | C | 1-1 | 1-255 |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /gReeRepRes/documentos/docFiscalOutro/ |  |  | xDocFiscal | E | C | 1-1 | 1-255 |  |  |  |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/ | v | docOutro | CG | - | 1-1 | - |  | Grupo de informações de documento não |  |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/v |  | docOutro | CG | - | 1-1 | - |  | Grupo de informações de documento não |  |
 |  | alores/gReeRepRes/documentos/ |  |  |  |  |  |  |  | fiscal. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /gReeRepRes/documentos/docOutro/ |  |  | nDoc | E | C | 1-1 | 1-255 |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /gReeRepRes/documentos/docOutro/ |  |  | xDoc | E | C | 1-1 | 1-255 |  |  |  |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/ | v | fornec | G | - | 0-1 | - |  | Grupo de informações do fornecedor do |  |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/v |  | fornec | G | - | 0-1 | - |  | Grupo de informações do fornecedor do |  |
 |  | alores/gReeRepRes/documentos/ |  |  |  |  |  |  |  | documento referenciado |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /gReeRepRes/documentos/fornec/ |  |  | CNPJ | CE | N | 1-1 | 14 |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /gReeRepRes/documentos/fornec/ |  |  | CPF | CE | N | 1-1 | 11 |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /gReeRepRes/documentos/fornec/ |  |  | NIF | CE | C | 1-1 | 40 |  |  |  |
+
+Documento fiscal a que se refere a chaveDfe que seja um dos documentos do Repositório Nacional:
+
+1 = NFS-e 2 = NF-e 3 = CT-e 9 = Outro
+
+Descrição da DF-e a que se refere a chaveDfe que
+
+seja um dos documentos do Repositório Nacional.
+
+Deve ser preenchido apenas quando
+
+tipoChaveDFe = 9 (Outro).
+
+Chave do Documento Fiscal eletrônico do repositório nacional referenciado para os casos de
+
+operações já tributadas.
+
+Código do município emissor do documento fiscal
+
+que não se encontra no repositório nacional Número do documento fiscal que não se encontra
+
+no repositório nacional Descrição do documento fiscal
+
+Número do documento não fiscal.
+
+Descrição do documento não fiscal.
+
+Número da inscrição federal (CNPJ) do
+
+fornecedor. Número da inscrição federal (CPF) do fornecedor.
+
+Este elemento só deverá ser preenchido para
+
+fornecedores não residentes no Brasil.
 
 10
 
@@ -522,11 +619,67 @@ publicados no portal da NFS-e.
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /gDedRedIBSCBS/ |  |  | vlrDedRedIBSCBS | E | N | 1-1 | 1-15V2 |  | Valor monetário (total ou parcial) utilizado para |  |
 |  |  |  |  |  |  |  |  |  | não inclusão na base de cálculo do IBS e da CBS |  |
 |  |  |  |  |  |  |  |  |  | da NFS-e que está sendo emitida (R$). |  |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/ | v | trib | G | - | 1-1 | - |  | Grupo de informações relacionados aos |  |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/v |  | trib | G | - | 1-1 | - |  | Grupo de informações relacionados aos |  |
 |  | alores/ |  |  |  |  |  |  |  | tributos IBS e CBS |  |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/ | v | gIBSCBS | G | - | 1-1 | - |  | Grupo de informações relacionadas ao IBS e |  |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/v |  | gIBSCBS | G | - | 1-1 | - |  | Grupo de informações relacionadas ao IBS e |  |
 |  | alores/trib/ |  |  |  |  |  |  |  | à CBS |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /trib/gIBSCBS/ |  |  | CST | E | N | 1-1 | 3 |  |  |  |
+
+Motivo para não informação do NIF:
+
+0 - Não informado na nota de origem; 1 - Dispensado do NIF; 2 - Não exigência do NIF; Nome / Razão Social do fornecedor.
+
+Data da emissão do documento dedutível.
+
+Ano, mês e dia (AAAA-MM-DD) Data da competência do documento dedutível.
+
+Ano, mês e dia (AAAA-MM-DD)
+
+Tipo de valor incluído neste documento, recebido
+
+por motivo de estarem relacionadas a operações
+
+de terceiros, objeto de reembolso, repasse ou ressarcimento pelo recebedor, já tributados e aqui
+
+referenciados
+
+01 = Repasse de remuneração por intermediação de imóveis a demais corretores
+
+envolvidos na operação 02 = Repasse de valores a fornecedor relativo a
+
+fornecimento intermediado por
+
+agência de turismo 03 = Reembolso ou ressarcimento recebido por
+
+agência de propaganda e publicidade por valores pagos relativos a
+
+serviços de produção externa por conta
+
+e ordem de terceiro 04 = Reembolso ou ressarcimento recebido por
+
+agência de propaganda e publicidade por valores pagos relativos a
+
+serviços de mídia por conta e ordem de terceiro 99 = Outros reembolsos ou ressarcimentos
+
+recebidos por valores pagos relativos a operações por conta e ordem de terceiro
+
+Descrição do reembolso ou ressarcimento quando
+
+a opção é "99 – Outros reembolsos ou ressarcimentos recebidos por valores pagos
+
+relativos a operações por conta e ordem de
+
+terceiro".
+
+Valor monetário (total ou parcial, conforme documento informado) utilizado para não inclusão
+
+na base de cálculo do ISS e do IBS e da CBS da
+
+NFS-e que está sendo emitida (R$).
+
+Código de Situação Tributária do
+
+IBS e da CBS
 
 11
 
@@ -540,25 +693,39 @@ publicados no portal da NFS-e.
 |  | EL/valores/trib/gIBSCBS/ |  |  |  |  |  |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBSSEL/val ores/trib/gIBSCBS/gTribRegular/ |  |  | CSTReg | E | N | 1-1 | 3 |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBSSEL/val ores/trib/gIBSCBS/gTribRegular/ |  |  | cClassTribReg | E | N | 1-1 | 6 |  |  |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/ | v | gDif | G | - | 0-1 | - |  | Grupo de informações relacionadas ao |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/v |  | gDif | G | - | 0-1 | - |  | Grupo de informações relacionadas ao |
 |  | alores/trib/gIBSCBS/ |  |  |  |  |  |  |  | diferimento para IBS e CBS |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /trib/gIBSCBS/gDif/ |  |  | pDifUF | E | N | 1-1 | 1-3V2 |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /trib/gIBSCBS/gDif/ |  |  | pDifMun | E | N | 1-1 | 1-3V2 |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores /trib/gIBSCBS/gDif/ |  |  | pDifCBS | E | N | 1-1 | 1-3V2 |  |  |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/ | v | gEstornoCred | G | - | 0-1 | - |  | Grupo de informações relacionadas aos |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/v |  | gEstornoCred | G | - | 0-1 | - |  | Grupo de informações relacionadas aos |
 |  | alores/trib/gIBSCBS/ |  |  |  |  |  |  |  | estornos de créditos do IBS e da CBS. |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/valore | s | vIBSEstCred | E | N | 1-1 | 1-15V2 | Valor do IBS a ser estornado. |  |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores |  | vIBSEstCred | E | N | 1-1 | 1-15V2 | Valor do IBS a ser estornado. |  |
 |  | /trib/gIBSCBS/gEstornoCred/ |  |  |  |  |  |  |  |  |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/valore | s | vCBSEstCred | E | N | 1-1 | 1-15V2 | Valor da CBS a ser estornado. |  |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores |  | vCBSEstCred | E | N | 1-1 | 1-15V2 | Valor da CBS a ser estornado. |  |
 |  | /trib/gIBSCBS/gEstornoCred/ |  |  |  |  |  |  |  |  |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/ | v | gPagAntecipado | G | - | 0-1 | - |  | Grupo de referenciamento das NFS-e de |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/v |  | gPagAntecipado | G | - | 0-1 | - |  | Grupo de referenciamento das NFS-e de |
 |  | alores/trib/gIBSCBS/ |  |  |  |  |  |  |  | pagamento antecipado para abatimento. |
-|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/valore | s | refNFSe | E | C | 1-99 | 50 |  | Chave da NFS-e de pagamento antecipado |
+|  | NFSe/infNFSe/DPS/infDPS/IBSCBS/valores |  | refNFSe | E | C | 1-99 | 50 |  | Chave da NFS-e de pagamento antecipado |
 |  | /trib/gIBSCBS/gPagAntecipado/ |  |  |  |  |  |  |  | referenciada. |
 
-referenciada.
+Código de Classificação Tributária
 
-2.2 Novos Grupos na NFS-e    Nos novos grupos que constam na NFS-e, fora dos limites da DPS, os campos aqui
+do IBS e da CBS Código e classificação do crédito presumido: IBS
+
+e CBS.
+
+Código de Situação Tributária do IBS e da CBS de tributação regular Código da Classificação Tributária do
+
+IBS e da CBS de tributação regular
+
+Percentual de diferimento para o IBS estadual.
+
+Percentual de diferimento para o IBS municipal.
+
+Percentual de diferimento para a CBS.
+
+2.2 Novos Grupos na NFS-e Nos novos grupos que constam na NFS-e, fora dos limites da DPS, os campos aqui
 
 apresentados são os que deverão ser parametrizados pelos Estados, pelos Municípios e pela
 
@@ -583,7 +750,9 @@ na NT SE/CGNFS-e nº 004, de 19 de agosto de 2025.
 | IBSCBS | G | - | 0-1 | - |  | Grupo de informações geradas pelo sistema |
 |  |  |  |  |  |  | referentes ao IBS e à CBS |
 
-referentes ao IBS e à CBS
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/
 
 12
 
@@ -599,7 +768,15 @@ referentes ao IBS e à CBS
 |  |  | xLocalidadeIncid |  | E |  |  | C |  |  |  | 1-1 |  |  |  | 600 |  |  |
 |  | pRedutor |  |  | E |  |  | C |  |  |  | 0-1 |  |  | 1-2V2 |  |  |  |
 
-NFSe/infNFSe/IBSCBS/ pRedutor E  C 0-1 1-2V2 Percentual de redução de aliquota em compra governamental.
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/ Grupo de informações geradas pelo sistema referentes ao IBS e à CBS
+
+NFSe/infNFSe/IBSCBS/ Código IBGE da localidade de incidência do IBS/CBS (local da operação).
+
+NFSe/infNFSe/IBSCBS/ Nome da localidade de incidência do IBS/CBS.
+
+NFSe/infNFSe/IBSCBS/ Percentual de redução de aliquota em compra governamental.
 
 2.2.2 Grupo de Informações de Valores Brutos Relativos ao IBS e à CBS
 
@@ -643,6 +820,58 @@ NFSe/infNFSe/IBSCBS/ pRedutor E  C 0-1 1-2V2 Percentual de redução de aliquota
 |  |  |  |  |  |  |  |  |  |  |  | no sistema. |  |
 |  | pRedAliqCBS | E | N |  |  | 1-1 |  |  | 1-3V2 | Percentual da redução de alíquota. |  |  |
 
+CAMINHO NO XML
+
+NFSe/infNFSe/IBSCBS/
+
+NFSe/infNFSe/IBSCBS/valores/
+
+Valor monetário (R$) total relativo ao fornecimento próprio de bens materiais ou relacionados a operações
+
+de terceiros, objeto de reembolso, repasse ou ressarcimento pelo recebedor, já tributados e aqui referenciados e que não integram da base de cálculo
+
+NFSe/infNFSe/IBSCBS/valores/
+
+(BC) do ISSQN, do IBS e da CBS.
+
+NFSe/infNFSe/IBSCBS/valores/
+
+NFSe/infNFSe/IBSCBS/valores/
+
+NFSe/infNFSe/IBSCBS/valores/uf/
+
+NFSe/infNFSe/IBSCBS/valores/uf/
+
+pAliqEfetUF = pIBSUF x (1 - pRedAliqUF) x (1 - pRedutor)
+
+NFSe/infNFSe/IBSCBS/valores/uf/
+
+Se pRedAliqUF não for informado na DPS, então
+
+pAliqEfetUF é a própria pIBSUF.
+
+NFSe/infNFSe/IBSCBS/valores/
+
+NFSe/infNFSe/IBSCBS/valores/mun/
+
+NFSe/infNFSe/IBSCBS/valores/mun/
+
+pAliqEfetMun = pIBSMun x (1 - pRedAliqMun) x (1 -
+
+pRedutor)
+
+NFSe/infNFSe/IBSCBS/valores/mun/
+
+Se pRedAliqMun não for informado na DPS, então
+
+pAliqEfetMun é a própria pIBSMun.
+
+NFSe/infNFSe/IBSCBS/valores/
+
+NFSe/infNFSe/IBSCBS/valores/fed/
+
+NFSe/infNFSe/IBSCBS/valores/fed/
+
 13
 
 
@@ -654,6 +883,8 @@ NFSe/infNFSe/IBSCBS/ pRedutor E  C 0-1 1-2V2 Percentual de redução de aliquota
 pAliqEfetCBS = pCBS x (1 - pRedAliqCBS) x (1 -
 
 pRedutor)
+
+NFSe/infNFSe/IBSCBS/valores/fed/
 
 Se pRedAliqCBS não for informado na DPS, então
 
@@ -680,6 +911,10 @@ pAliqEfetCBS é a própria pCBS.
 | pCBS | E | N | 1-1 | 1-2V2 |  |
 | vCBS | E | N | 1-1 | 1-15V2 |  |
 
+CAMINHO NO XML DESCRIÇÃO
+
+NFSe/infNFSe/IBSCBS/ Grupo de Totalizadores
+
 Valor Total da NF considerando os impostos
 
 por fora: IBS e CBS. O IBS e a CBS são por fora, por isso seus
@@ -687,6 +922,8 @@ por fora: IBS e CBS. O IBS e a CBS são por fora, por isso seus
 valores devem ser adicionados ao valor
 
 total da NF.
+
+NFSe/infNFSe/IBSCBS/totCIBS/
 
 vTotNF = vLiq (em 2026)
 
@@ -696,13 +933,21 @@ de 2027)
 
 Grupo de informações de tributação
 
+NFSe/infNFSe/IBSCBS/totCIBS/
+
 regular
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/ Alíquota efetiva de tributação regular do
 
 IBS estadual
 
 Valor da tributação regular do IBS estadual.
 
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/
+
 vTribRegIBSUF = vBC x pAliqEfeRegIBSUF
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/ Alíquota efetiva de tributação regular do
 
 IBS municipal
 
@@ -710,23 +955,43 @@ Valor da tributação regular do IBS
 
 municipal.
 
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/
+
 vTribRegIBSMun = vBC x
 
 pAliqEfeRegIBSMun
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/ Alíquota efetiva de tributação regular da
 
 CBS
 
 Valor da tributação regular da CBS.
 
+NFSe/infNFSe/IBSCBS/totCIBS/gTribRegular/
+
 vTribRegCBS = vBC x pAliqEfeRegCBS
 
 Grupo de informações da composição do valor do IBS e da CBS em compras
 
+NFSe/infNFSe/IBSCBS/totCIBS/
+
 governamentais
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Alíquota do IBS de competência do Estado
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Valor do Tributo do IBS da UF calculado
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Alíquota do IBS de competência do
 
 Município
 
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Valor do Tributo do IBS do Município
+
 calculado
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Alíquota da CBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gTribCompraGov Valor do Tributo da CBS calculado
 
 14
 
@@ -749,17 +1014,41 @@ calculado
 | vDifMun | E | N | 0-1 | 1- 15V2 |  |
 | vIBSMun | E | N | 1-1 | 1- 15V2 |  |
 
-Valor total do IBS.  vIBSTot = vIBSUF + vIBSMun
+CAMINHO NO XML DESCRIÇÃO
 
-Valor do Crédito Presumido para o IBS  vCredPresIBS = vBC x pCredPresIBS
+NFSe/infNFSe/IBSCBS/totCIBS/ Grupo de totalizadores referentes ao IBS
 
-Total do Diferimento do IBS estadual.  vDifUF = vIBSUF x pDifUF
+Valor total do IBS. vIBSTot = vIBSUF + vIBSMun
 
-Total valor do IBS estadual.  vIBSUF = vBC x (pIBSUF ou pAliqEfetUF)
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/
 
-Total do Diferimento do IBS municipal.  vDifMun = vIBSMun x pDifMun
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/ Grupo de valores referentes ao crédito presumido para IBS
 
-Total valor do IBS municipal.  vIBSMun = vBC x (pIBSMun ou pAliqEfetMun)
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSCredPres/ Alíquota do crédito presumido para o IBS
+
+Valor do Crédito Presumido para o IBS vCredPresIBS = vBC x pCredPresIBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSCredPres/
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/ Grupo de valores referentes ao IBS Estadual
+
+Total do Diferimento do IBS estadual. vDifUF = vIBSUF x pDifUF
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSUFTot/
+
+Total valor do IBS estadual. vIBSUF = vBC x (pIBSUF ou pAliqEfetUF)
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSUFTot/
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/ Grupo de valores referentes ao IBS Municipal
+
+Total do Diferimento do IBS municipal. vDifMun = vIBSMun x pDifMun
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSMunTot/
+
+Total valor do IBS municipal. vIBSMun = vBC x (pIBSMun ou pAliqEfetMun)
+
+NFSe/infNFSe/IBSCBS/totCIBS/gIBS/gIBSMunTot/
 
 2.2.3.2 Grupo de Informações Relativas às Totalizações da CBS
 
@@ -772,11 +1061,25 @@ Total valor do IBS municipal.  vIBSMun = vBC x (pIBSMun ou pAliqEfetMun)
 | vDifCBS |  |  | E |  |  | N |  |  | 0-1 |  |  | 1- 15V2 |  |  |  |
 | vCBS |  |  | E |  |  | N |  |  | 1-1 |  |  | 1- 15V2 |  |  |  |
 
-Valor do Crédito Presumido da CBS.  vCredPresCBS = vBC x pCredPresCBS
+CAMINHO NO XML DESCRIÇÃO
 
-Total do Diferimento CBS.  vDifCBS = vCBS x pDifCBS
+NFSe/infNFSe/IBSCBS/totCIBS/ Grupo de valores referentes à CBS
 
-Total valor da CBS da União.  vCBS = vBC x (pCBS ou pAliqEfetCBS)
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/ Grupo de valores referentes ao crédito presumido para CBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/gCBSCredPres/ Alíquota do crédito presumido para a CBS
+
+Valor do Crédito Presumido da CBS. vCredPresCBS = vBC x pCredPresCBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/gCBSCredPres/
+
+Total do Diferimento CBS. vDifCBS = vCBS x pDifCBS
+
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/
+
+Total valor da CBS da União. vCBS = vBC x (pCBS ou pAliqEfetCBS)
+
+NFSe/infNFSe/IBSCBS/totCIBS/gCBS/
 
 CARLOS EDUARDO BURKLE Auditor Fiscal de Tributos – Londrina/PR Secretário-Executivo da Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço
 

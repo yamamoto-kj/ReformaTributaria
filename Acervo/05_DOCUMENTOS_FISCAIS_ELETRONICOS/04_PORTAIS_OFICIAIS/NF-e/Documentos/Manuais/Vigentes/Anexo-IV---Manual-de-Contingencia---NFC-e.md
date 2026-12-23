@@ -1,13 +1,13 @@
 # Anexo-IV---Manual-de-Contingencia---NFC-e
 
-> Conversão automática do PDF original `Anexo-IV---Manual-de-Contingencia---NFC-e.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Anexo-IV---Manual-de-Contingencia---NFC-e.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
 Sistema Nota Fiscal Eletrônica
 
-Manual de Orientação do Contribuinte Anexo IV – Padrões Técnicos de Contingência Off-line NFC-e  Versão 7.00 – Novembro de 2020
+Manual de Orientação do Contribuinte Anexo IV – Padrões Técnicos de Contingência Off-line NFC-e Versão 7.00 – Novembro de 2020
 
 
 <!-- página 2 -->
@@ -61,9 +61,9 @@ MOC 7.0 – Anexo IV, Padrões Técnicos de Contingência Off-line NFC-e
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -86,7 +86,7 @@ Este documento é parte integrante do Manual de Orientação do Contribuinte (MO
 
 O Manual de Orientação do Contribuinte 7.0 é composto pelos seguintes documentos:
 
-• MOC – Visão Geral • MOC – Anexo I – Leiaute NF-e/NFC-e e Regras de Validação • MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras • MOC – Anexo III – Manual de Contingência NF-e • MOC – Anexo IV – Manual de Contingência NFC-e  As informações do DANFE NFC-e estão publicadas no Manual de Especificações Técnicas do DANFE NFC-e e QR Code, disponível no Portal Nacional da NFC-e  Ao longo deste documento o acrônimo NF-e é utilizado para todas as situações que se aplicam indistintamente a ambos os modelos de NF-e (55 e 65). Sempre que é necessário identificar um dos dois modelos em particular, a diferenciação é feita pela expressão respectiva: NF-e modelo 55 ou NFC-e modelo 65.
+• MOC – Visão Geral • MOC – Anexo I – Leiaute NF-e/NFC-e e Regras de Validação • MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras • MOC – Anexo III – Manual de Contingência NF-e • MOC – Anexo IV – Manual de Contingência NFC-e As informações do DANFE NFC-e estão publicadas no Manual de Especificações Técnicas do DANFE NFC-e e QR Code, disponível no Portal Nacional da NFC-e Ao longo deste documento o acrônimo NF-e é utilizado para todas as situações que se aplicam indistintamente a ambos os modelos de NF-e (55 e 65). Sempre que é necessário identificar um dos dois modelos em particular, a diferenciação é feita pela expressão respectiva: NF-e modelo 55 ou NFC-e modelo 65.
 
 2. Conceito e Modelo Operacional da Contingência Off-line para NFC-e
 
@@ -95,6 +95,21 @@ O modelo operacional atual da NFC-e prevê a utilização de “Contingência Of
 Nesta modalidade, o contribuinte que estiver com problemas técnicos para autorização da NFC-e poderá emiti-la em contingência off-line, imprimir o DANFE NFC-e e depois de superado o problema técnico, transmitir o arquivo XML da NFC-e para autorização. O prazo estabelecido pelo Fisco, atualmente, é o final do primeiro dia útil subsequente contado a partir de sua emissão.
 
 Figura 1 – Conceito e Modelo Operacional da Contingência Off-line para NFC-e
+
+<!-- figura 8afd5eb250ae -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Fluxo: emissão da NFC-e em contingência off-line
+>
+> Participantes: Contribuinte, Administração Fazendária, consumidor e estabelecimento.
+>
+> 1. Contribuinte → Administração Fazendária: caminho interrompido (X vermelho). "Problemas técnicos de comunicação ou processamento de informações impedem a **autorização da NFC-e** em tempo real."
+> 2. O contribuinte passa à **Emissão Off-line**, que tem dois ramos:
+>    - **XML da Nota**: "Guardar XML da Nota para envio em até 24h após a emissão off-line". Depois, XML da Nota → Administração Fazendária: "Transmitir o arquivo XML da NFC-e para autorização".
+>    - **Impressão**: "Imprime DANFE NFC-e em duas vias":
+>      - DANFE NFC-e, **Via consumidor**: entregue ao consumidor.
+>      - DANFE NFC-e, **Via estabelecimento**: "Mantido no estabelecimento até transmissão e autorização".
 
 Página 5 / 12
 
@@ -144,11 +159,54 @@ MOC 7.0 – Anexo IV, Padrões Técnicos de Contingência Off-line NFC-e
 
 Figura 2 – Evento de Emissão em Contingência, Visão Geral
 
+<!-- figura 984b7597fc37 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Fluxo: EPEC da NFC-e, visão geral
+>
+> Participantes: Empresa Emitente de NFC-e, SEFAZ Autorizadora para a UF e Web Service específico de Registro de EPEC da SEFAZ Autorizadora.
+>
+> 1. Empresa Emitente de NFC-e: gera a NFC-e.
+> 2. NFC-e → SEFAZ Autorizadora para a UF: seta interrompida, "Impossibilidade de transmissão SEFAZ".
+> 3. NFC-e → EPEC: "Gerar EPEC".
+> 4. EPEC → *Web Service* específico de Registro de EPEC da SEFAZ Autorizadora: "Transmissão do Evento EPEC" (a seta traz desenhos de celulares e telefone).
+
 Na escolha de contingência off-line da NFC-e (tpEmis = 9) não é necessária a adoção de série específica ou a utilização de papel especial.Todavia, deve ser observado o prazo de envio para autorização da NFC-eaté o final do primeiro dia útil subsequente contado a partir de sua emissão em contingência..
 
 Qualquer que seja a alternativa de contingência adotada, a informação de operação em contingência deve ser impressa no DANFE NFC-e.
 
 Figura 3 - DANFE de uma NFC-e Emitida em Contingência Off-Line
+
+<!-- figura 46e65947ab3c -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e em contingência, dois leiautes (QR Code ao lado e QR Code abaixo)
+>
+>
+>
+> Os dois cupons têm o mesmo conteúdo; muda a posição do QR Code e das informações do consumidor. Blocos de cima para baixo:
+>
+> 1. Cabeçalho: logotipo NFC-e; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; "Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ"; "Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica".
+> 2. Faixa hachurada, centralizada: **EMITIDA EM CONTINGÊNCIA** / **Pendente de autorização**. Uma seta aponta para ela com a anotação "Área de mensagem fiscal -contingência-".
+> 3. Itens:
+>
+> | Código | Descrição | Qtde UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|
+> | 003277 | PRODUTO | 1 CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 LT | 30,00 | 30,00 |
+>
+> 4. Totais: Qtde. total de itens 6; Valor total R$ 138,74; Desconto R$ 8,00; Frete R$ 10,00; **Valor a Pagar R$ 140,74**.
+> 5. FORMA PAGAMENTO / VALOR PAGO R$: Dinheiro 150,74; Troco R$ 10,00.
+> 6. **Consulte pela Chave de Acesso em**, http://nfce.fazenda.rj.gov.br/consulta, chave em 11 grupos de 0000.
+> 7. Consumidor, identificação e QR Code:
+>    - Cupom da esquerda: QR Code à esquerda; à direita "**CONSUMIDOR** - CPF 000.000.000-00 - José da Silva - Rua Esperança, 100, Bairro Maré, Guarujá - SP", "**NFC-e nº 000000001 Série 001 10/03/2015 15:03:53** / **Via consumidor**" e, em letra grande, **EMITIDA EM CONTINGÊNCIA** / Pendente de autorização.
+>    - Cupom da direita: tudo centralizado e empilhado: CONSUMIDOR (mesmo texto), "NFC-e nº 000000001 Série 001 10/03/2015 15:03:53 - Via consumidor", **EMITIDA EM CONTINGÊNCIA** / Pendente de autorização, e o QR Code abaixo.
+>    - As mensagens de contingência desta parte dos dois cupons também têm setas com a anotação "Área de mensagem fiscal -contingência-".
+> 8. Rodapé: "Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62".
 
 Além disso, o QR Code impresso no DANFE daNFC-e emitida em contingência conterá a informação da data e hora de emissão do documento fiscal eletrônico. Isto possibilita que na consulta via QR Code, pelo consumidor, a SEFAZ retorne a informação de que se trata de emissão em contingência e o prazo máximo para o documento fiscal eletrônico constar da base de dados do Fisco.
 
@@ -168,6 +226,48 @@ Outro ponto importante é a recomendação de que se avance um número na sequê
 Também cabe alertar que, superado o problema técnico, na transmissão da NFC-e emitida em contingência, deve-se manter a mesma chave de acesso, inclusive com a manutenção do mesmo código numérico original (campo cNF B03).
 
 Figura 4 - DANFE de uma NFC-e Emitida em Contingência EPEC
+
+<!-- figura 906d01269d1d -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e impresso em contingência com EPEC (via consumidor)
+>
+> Blocos, de cima para baixo:
+>
+> 1. Cabeçalho: logotipo da NFC-e à esquerda; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Faixa com fundo cinza: **EMITIDA EM CONTINGÊNCIA** e, abaixo, **Pendente de autorização**.
+> 3. Itens:
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | PRODUTO | 1 | CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 | LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 | CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 | LT | 30,00 | 30,00 |
+>
+> 4. Totais e pagamento:
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 6 |
+> | Valor total R$ | 138,74 |
+> | Desconto R$ | 8,00 |
+> | Frete R$ | 10,00 |
+> | **Valor a Pagar R$** | **140,74** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Dinheiro | 150,74 |
+> | Troco R$ | 10,00 |
+>
+> 5. Centralizado: **Consulte pela Chave de Acesso em**; `http://nfce.fazenda.rj.gov.br/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 6. **CONSUMIDOR** - CPF 000.000.000-00 - (nome de exemplo) - Rua Esperança, 100, Bairro Maré, Guarujá - SP
+> 7. **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53 - Via consumidor**
+> 8. Mensagem da contingência por EPEC, centralizada, em três linhas:
+>    - **DANFE-NFC-e impresso em contingência - EPEC**
+>    - **Regularmente recebido pela administração tributária autorizadora**
+>    - Data entrada contingência: 10/03/2015 15:03:53
+> 9. QR Code, centralizado.
+> 10. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62`.
 
 4. Modelo Operacional Contingência Off-line NFC-e
 
@@ -192,7 +292,7 @@ Nessas situações é indicada a adoção da contingência off-line, em que as N
 
 A seguir detalhamos o preenchimento dos campos específicos da NFC-e no caso de emissão em contingência off-line:
 
-• Mod = 65 (NFC-e); • dhCont = data e hora de entrada em contingência; • xJust  = preencher com a justificativa da entrada em contingência; • idDest = 1 (operação interna); • tpEmis = 9 (contingência off-line); • finfe = 1 (finalidade de emissão normal); • indFinal =1 (indicador de operação com consumidor final); • indPres =1 (indicador de presença do consumidor no estabelecimento);
+• Mod = 65 (NFC-e); • dhCont = data e hora de entrada em contingência; • xJust = preencher com a justificativa da entrada em contingência; • idDest = 1 (operação interna); • tpEmis = 9 (contingência off-line); • finfe = 1 (finalidade de emissão normal); • indFinal =1 (indicador de operação com consumidor final); • indPres =1 (indicador de presença do consumidor no estabelecimento);
 
 No caso de emissão em contingência deverá constar obrigatoriamente no DANFE NFC-e a mensagem “EMITIDA EM CONTINGÊNCIA”.
 
@@ -213,6 +313,46 @@ MOC 7.0 – Anexo IV, Padrões Técnicos de Contingência Off-line NFC-e
 
 Figura 5 – Contingência Off-Line, Via do Estabelecimento
 
+<!-- figura f719bb102c79 -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE NFC-e em contingência off-line, via estabelecimento
+>
+> Blocos, de cima para baixo:
+>
+> 1. Cabeçalho: logotipo da NFC-e à esquerda; `CNPJ: 00.000.000/000-99` **Razão Social da Empresa**; `Av da Tecnologia, 030, Centro, Rio de Janeiro, RJ`; `Documento Auxiliar da Nota Fiscal de Consumidor Eletrônica`.
+> 2. Faixa com fundo cinza: **EMITIDA EM CONTINGÊNCIA** e, abaixo, **Pendente de autorização**.
+> 3. Itens:
+>
+> | Código | Descrição | Qtde | UN | Vl Unit | Vl Total |
+> |---|---|---|---|---|---|
+> | 003277 | PRODUTO | 1 | CX | 27,64 | 27,64 |
+> | 085273 | PRODUTO | 3 | LT | 22,00 | 66,00 |
+> | 807194 | PRODUTO | 1 | CX | 15,10 | 15,10 |
+> | 046281 | PRODUTO | 1 | LT | 30,00 | 30,00 |
+>
+> 4. Totais e pagamento:
+>
+> | Linha | Valor |
+> |---|---|
+> | Qtde. total de itens | 6 |
+> | Valor total R$ | 138,74 |
+> | Desconto R$ | 8,00 |
+> | Frete R$ | 10,00 |
+> | **Valor a Pagar R$** | **140,74** |
+> | FORMA PAGAMENTO | VALOR PAGO R$ |
+> | Dinheiro | 150,74 |
+> | Troco R$ | 10,00 |
+>
+> 5. Centralizado: **Consulte pela Chave de Acesso em**; `http://nfce.fazenda.rj.gov.br/consulta`; chave de acesso `0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000`.
+> 6. QR Code à esquerda e, à direita dele:
+>    - **CONSUMIDOR** - CPF 000.000.000-00 - (nome de exemplo) - Rua Esperança, 100, Bairro Maré, Guarujá - SP
+>    - **NFC-e nº 000000001 Série 001 10/03/2015 15:03:53**
+>    - **Via estabelecimento** (destacado com um círculo laranja)
+>    - **EMITIDA EM CONTINGÊNCIA** e, abaixo, Pendente de autorização
+> 7. Rodapé: `Tributos Totais Incidentes (Lei Federal 12.741/2012): R$65,62`.
+
 Para poder fazer uso desta opção de guarda eletrônica do arquivo XML emitido em contingência, o contribuinte deverá, previamente, lavrar termo no livro Registro de Utilização de Documentos Fiscais e Termos de Ocorrência - modelo 6, ou formalizar declaração de opção segundo disciplina que vier a ser estabelecida por sua Unidade Federada, assumindo total responsabilidade pela guarda do arquivo e declarando ter ciência que não poderá, posteriormente, alegar problemas técnicos para justificar a eventual perda desta informação eletrônica sob sua posse, assumindo as consequências legais por ventura cabíveis.
 
 Página 10 / 12
@@ -228,6 +368,20 @@ MOC 7.0 – Anexo IV, Padrões Técnicos de Contingência Off-line NFC-e
 
 Figura 5 – Exemplo Prático de Emissão em Contingência
 
+<!-- figura 415ec8b1d8c7 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Fluxo: NFC-e sem retorno da SEFAZ e emissão off-line com outro número
+>
+> Participantes: Contribuinte, Administração Fazendária, consumidor e estabelecimento.
+>
+> 1. **Tentativa de transmissão da NFC-e nº 20**: Contribuinte → Administração Fazendária. O caminho é interrompido (X vermelho) por "Problemas técnicos de comunicação ou processamento de informações". "Não há retorno da SEFAZ."
+> 2. **Emissão off-line da NFC-e nº 21** (número novo) pelo Contribuinte, com dois ramos:
+>    - gera o XML da Nota;
+>    - "Imprime DANFE NFC-e em duas vias": DANFE NFC-e **Via consumidor** e DANFE NFC-e **Via estabelecimento**.
+> 3. **Transmissão NFC-e**: XML da Nota (nº 21) → Administração Fazendária.
+
 Tentativa de transmissão
 
 • Há a tentativa de transmissão de uma NFC-e com numeração 20. • Há um problema técnico na comunicação ou processamento das informações. • Não há retorno da SEFAZ.
@@ -236,7 +390,7 @@ Observação: É vedada a reutilização, em contingência, de número de NFC-e 
 
 Emissão off-line
 
-A NFC-e é emitida offline com numeração diferente, n° 21, para evitar a duplicidade da nota.  Deve-se imprimir o DANFE-NFCe, em duas vias ou manter em local seguro o arquivo digital, sendo impresso para apresentar ao fisco quando solicitado
+A NFC-e é emitida offline com numeração diferente, n° 21, para evitar a duplicidade da nota. Deve-se imprimir o DANFE-NFCe, em duas vias ou manter em local seguro o arquivo digital, sendo impresso para apresentar ao fisco quando solicitado
 
 Observações:
 

@@ -2026,31 +2026,26 @@ PREFEITURA MUNICIPAL DE MACAPÁ
 
 f) características da região em que se situa o imóvel;
 
-g) média dos tamanhos mais regulares em relação aos lotes com características de chácaras;
+g) média dos tamanhos mais regulares em relação aos lotes com características de
 
-Área do lote: (m²)
+chácaras;
 
-Fator Chácara
-
-0 a 1000
-
-1000 a 10000
-
-0,6
-
-10000 a 50000
-
-0,4
-
-acima de 50000
-
-0,2
+|  | Área do lote: (m²) |  |  | Fator Chácara |  |
+| --- | --- | --- | --- | --- | --- |
+| 0 a 1000 |  |  | 1 |  |  |
+| 1000 a 10000 |  |  | 0,6 |  |  |
+| 10000 a 50000 |  |  | 0,4 |  |  |
+| acima de 50000 |  |  | 0,2 |  |  |
 
 h) outros dados informativos tecnicamente reconhecidos.
 
-IIA Tabela de Preços de Construção será calculada levando-se em conta os seguintes fatores:
+II- A Tabela de Preços de Construção será calculada levando-se em conta os
 
-a) Tipo de construção: Casa, Apartamento, Loja, Sala, Galpão, Garagem, Telheiro e outros;
+seguintes fatores:
+
+a) Tipo de construção: Casa, Apartamento, Loja, Sala, Galpão, Garagem, Telheiro
+
+e outros;
 
 b) Padrão Construtivo: Baixo, Popular, Médio, Alto e Luxo;
 
@@ -2058,11 +2053,19 @@ c) Estado de Conservação: Bom, Regular e Ruim; e
 
 d) O valor unitário do metro quadrado da construção.
 
-IIIO cálculo do valor venal do imóvel é obtido pela expressão a seguir: Quando o imóvel não for edificado deverá ser ignorada a parte correspondente a edificação:
+III- O cálculo do valor venal do imóvel é obtido pela expressão a seguir: Quando
+
+o imóvel não for edificado deverá ser ignorada a parte correspondente a edificação:
 
 Valor Venal = [(v_m² x AL) x FC] + (VUC x Aed)
 
-onde: Valor Venal = valor venal do imóvel; v_m²: é o valor de m² do terreno contido na face de quadra; 79
+onde:
+
+Valor Venal = valor venal do imóvel;
+
+v_m²: é o valor de m² do terreno contido na face de quadra;
+
+79
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
@@ -5398,93 +5401,29 @@ Autor: Poder Executivo Municipal
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-ANEXO I – LEI COMPLEMENTAR Nº 144/2021-PMM TABELA DE APLICAÇÃO DAS ALÍQUOTAS PARA COBRANÇA DO IMPOSTO PREDIAL E TERRITORIAL URBANO – IPTU
+ANEXO I – LEI COMPLEMENTAR Nº 144/2021-PMM
 
-VALOR VENAL (R$)
+TABELA DE APLICAÇÃO DAS ALÍQUOTAS PARA COBRANÇA DO IMPOSTO
 
-TIPO OU USO DO
+PREDIAL E TERRITORIAL URBANO – IPTU
 
-ALÍQUOTA %
-
-IMÓVEL
-
-DE
-
-ATÉ
-
-15.000
-
-0,00
-
-15.001
-
-30.000
-
-0,65
-
-30.001
-
-49.999
-
-0,70
-
-acima de
-
-49.999
-
-0,80
-
-4.999
-
-0,00
-
-5.000
-
-24.999
-
-0,75
-
-25.000
-
-99.999
-
-0,80
-
-acima de
-
-99.999
-
-0,85
-
-00
-
-5.000
-
-0,00
-
-5.001
-
-50.000
-
-0,90
-
-50.001
-
-100.000
-
-1,00
-
-acima de
-
-100.000
-
-1,50
-
-RESIDENCIAIS
-
-NÃO-RESIDENCIAIS
-
-NÃO-EDIFICADOS
+|  | VALOR VENAL (R$) |  |  |
+| --- | --- | --- | --- |
+| TIPO OU USO DO |  |  |  |
+|  |  |  | ALÍQUOTA % |
+| IMÓVEL | DE | ATÉ |  |
+| RESIDENCIAIS | 0 | 15.000 | 0,00 |
+|  | 15.001 | 30.000 | 0,65 |
+|  | 30.001 | 49.999 | 0,70 |
+|  | acima de | 49.999 | 0,80 |
+| NÃO-RESIDENCIAIS | 0 | 4.999 | 0,00 |
+|  | 5.000 | 24.999 | 0,75 |
+|  | 25.000 | 99.999 | 0,80 |
+|  | acima de | 99.999 | 0,85 |
+| NÃO-EDIFICADOS | 00 | 5.000 | 0,00 |
+|  | 5.001 | 50.000 | 0,90 |
+|  | 50.001 | 100.000 | 1,00 |
+|  | acima de | 100.000 | 1,50 |
 
 211
 
@@ -5496,887 +5435,265 @@ PREFEITURA MUNICIPAL DE MACAPÁ
 
 ANEXO II – LEI COMPLEMENTAR Nº 144/2021-PMM
 
-TABELA PARA COBRANÇA DA TAXA DE LICENÇA PARA FISCALIZAÇÃO, LOCALIZAÇÃO E FUNCIONAMENTO.
+TABELA PARA COBRANÇA DA TAXA DE LICENÇA PARA
 
-NATUREZA DA ATIVIDADE
+FISCALIZAÇÃO, LOCALIZAÇÃO E FUNCIONAMENTO.
 
-UFM
-
-1 – INDÚSTRIA 1.1 Indústrias Extrativas/ Transformação/ Fabricação/ Outras atividades similares relacionadas no Grupo-CNAE. Com até 5 empregados
-
-107
-
-De 6 até 15 empregados
-
-214
-
-De 16 até 30 empregados
-
-374
-
-De 31 até 50 empregados
-
-481
-
-De 51 até 100 empregados
-
-716
-
-De 101 até 250 empregados
-
-1.177
-
-De 251 até 400 empregados
-
-1.605
-
-Mais de 400 empregados
-
-2.140
-
-2 - PRODUÇÃO 2.1 Produção de agropecuária/ Agricultura/ Pecuária/ Silvicultura/ Horticultura/ Sericultura/ Apicultura/ Ranicultura/ Aquicultura/ Exploração florestal e madeira/ Pecuária/ Caça/ Pesca e outras atividades similares relacionadas no GrupoCNAE. Até 20 empregados
-
-107
-
-De 21 a 50 empregados
-
-214
-
-De 51 a 100 empregados
-
-321
+| NATUREZA DA ATIVIDADE |  | UFM |
+| --- | --- | --- |
+| 1 – INDÚSTRIA |  |  |
+| 1.1 Indústrias Extrativas/ Transformação/ Fabricação/ Outras atividades similares |  |  |
+| relacionadas no Grupo-CNAE. |  |  |
+| Com até 5 empregados | 107 |  |
+| De 6 até 15 empregados | 214 |  |
+| De 16 até 30 empregados | 374 |  |
+| De 31 até 50 empregados | 481 |  |
+| De 51 até 100 empregados | 716 |  |
+| De 101 até 250 empregados | 1.177 |  |
+| De 251 até 400 empregados | 1.605 |  |
+| Mais de 400 empregados | 2.140 |  |
+| 2 - PRODUÇÃO |  |  |
+| 2.1 Produção de agropecuária/ Agricultura/ Pecuária/ Silvicultura/ Horticultura/ |  |  |
+| Sericultura/ Apicultura/ Ranicultura/ Aquicultura/ Exploração florestal e madeira/ |  |  |
+| Pecuária/ Caça/ Pesca e outras atividades similares relacionadas no Grupo- CNAE. |  |  |
+| Até 20 empregados | 107 |  |
+| De 21 a 50 empregados | 214 |  |
+| De 51 a 100 empregados | 321 |  |
 
 213
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-mais de 100 empregados
-
-428
-
-Produção e Distribuição de eletricidade
-
-2.239
-
-Produção e Distribuição de Água/Gás/Combustível
-
-765
-
-3 – COMÉRCIO 3.1 COMÉRCIO VAREJISTA: COMERCIO VAREJISTA DE VEÍCULOS AUTOMOTORES E MOTOCICLETAS/ OUTRAS ATIVIDADES SIMILARES AO GRUPO-CNAE De 0 até 600m2
-
-734
-
-Acima de 600 m2 até 1.000m2
-
-931
-
-Acima de 1.000 m2 até 2.000m2
-
-1.665
-
-Acima de 2.000m2
-
-1.862
-
-3.1.2 COMERCIO VAREJISTA DE PEÇAS E ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES E MOTOCICLETAS, E OUTRAS ATIVIDADES SIMILARES AO GRUPO-CNAE De 0 até 100m2
-
-142
-
-Acima de 100 até 200m2
-
-265
-
-Acima de 200 até 400m2
-
-530
-
-Acima de 400m2
-
-931
-
-3.1.3 COMERCIO VAREJISTA DE MATERIAL DE CONSTRUÇÃO EM GERAL, E OUTRAS ATIVIDADES SIMILARES AO GRUPOCNAE De 0 a 600m2
-
-470
-
-Acima de 600m2 até 2.000m2
-
-721
-
-De 2.000 até 5.000m2
-
-830
-
-Acima de 5.000m2
-
-1.136
+| mais de 100 empregados | 428 |
+| --- | --- |
+| Produção e Distribuição de eletricidade | 2.239 |
+| Produção e Distribuição de Água/Gás/Combustível | 765 |
+| 3 – COMÉRCIO |  |
+| 3.1 COMÉRCIO VAREJISTA: COMERCIO VAREJISTA DE VEÍCULOS AUTOMOTORES E MOTOCICLETAS/ OUTRAS ATIVIDADES SIMILARES AO GRUPO-CNAE |  |
+| De 0 até 600m2 | 734 |
+| Acima de 600 m2 até 1.000m2 | 931 |
+| Acima de 1.000 m2 até 2.000m2 | 1.665 |
+| Acima de 2.000m2 | 1.862 |
+| 3.1.2 COMERCIO VAREJISTA DE PEÇAS E ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES E MOTOCICLETAS, E OUTRAS ATIVIDADES SIMILARES AO GRUPO-CNAE |  |
+| De 0 até 100m2 | 142 |
+| Acima de 100 até 200m2 | 265 |
+| Acima de 200 até 400m2 | 530 |
+| Acima de 400m2 | 931 |
+| 3.1.3 COMERCIO VAREJISTA DE MATERIAL DE CONSTRUÇÃO EM GERAL, E OUTRAS ATIVIDADES SIMILARES AO GRUPO- CNAE |  |
+| De 0 a 600m2 | 470 |
+| Acima de 600m2 até 2.000m2 | 721 |
+| De 2.000 até 5.000m2 | 830 |
+| Acima de 5.000m2 | 1.136 |
 
 214
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-3.1.4 COMERCIO VAREJISTA DE COMBUSTIVEL E OUTRAS ATIVIDADES SIMILARES AO GRUPO-CNAE De 0 até 600m2
-
-708
-
-Acima de 600 m2 até 1.000m2
-
-763
-
-Acima de 1000 m2 até 2.000m2
-
-1.252
-
-Acima de 2.000m2
-
-1.529
-
-3.1.5
-
-COMERCIO
-
-VAREJISTA
-
-DE
-
-TECIDOS
-
-/VESTUÁRIO
-
-/CALÇADOS/ ARTIGOS MEDICOS /PERFUMARIA/ ARMARINHO/ BRINQUEDOS/ MAQUINAS E EQUIPAMENTOS /INFORMATICA /ESCRITORIOS /BAZAR/ PAPELARIA/ DISCOS / INSTRUMENTOS MUSICAIS /MOVEIS E UTENSÍLIOS/ TAPEÇARIA / UTILIDADE DOMESTICA / FOTOGRAFICOS/ LIVROS/ JORNAIS/ REVISTAS/ OTICA/
-
-ARTIGOS
-
-ESPORTIVOS
-
-/CAÇA
-
-/PESCA/
-
-ARMAS/
-
-OBJETOS DE ARTE/ ARTIGOS DE ANIMAIS / PEÇAS PARA ELETRODOMESTICOS / FOGOS DE ARTIFÍCIOS/ REVENDA DE GAS (GLP)/ EMBARCAÇÕES E OUTROS VEÍCULOS RECREATIVO S/ARTIGOS USADOS/ E OUTROS PRODUTOS SIMILARES AO GRUPO-CNAE. DE 0 Até 50m2
-
-87
-
-Acima de 50m2 até 100m2
-
-191
-
-Acima de 100m2 até 300m2
-
-262
-
-Acima de 300m2 até 600m2
-
-398
-
-Acima de 600m2 até 1.000m2
-
-524
-
-Acima de 1.000m2 até 2.000m2
-
-663
-
-Acima de 2.000m2
-
-760
-
-3.1.5.1 FARMÁCIAS/DROGRARIAS
+| 3.1.4 COMERCIO VAREJISTA DE COMBUSTIVEL E OUTRAS ATIVIDADES SIMILARES AO GRUPO-CNAE |  |
+| --- | --- |
+| De 0 até 600m2 | 708 |
+| Acima de 600 m2 até 1.000m2 | 763 |
+| Acima de 1000 m2 até 2.000m2 | 1.252 |
+| Acima de 2.000m2 | 1.529 |
+| 3.1.5 COMERCIO VAREJISTA DE TECIDOS /VESTUÁRIO /CALÇADOS/ ARTIGOS MEDICOS /PERFUMARIA/ ARMARINHO/ BRINQUEDOS/ MAQUINAS E EQUIPAMENTOS /INFORMATICA /ESCRITORIOS /BAZAR/ PAPELARIA/ DISCOS / INSTRUMENTOS MUSICAIS /MOVEIS E UTENSÍLIOS/ TAPEÇARIA / UTILIDADE DOMESTICA / FOTOGRAFICOS/ LIVROS/ JORNAIS/ REVISTAS/ OTICA/ ARTIGOS ESPORTIVOS /CAÇA /PESCA/ ARMAS/ OBJETOS DE ARTE/ ARTIGOS DE ANIMAIS / PEÇAS PARA ELETRODOMESTICOS / FOGOS DE ARTIFÍCIOS/ REVENDA DE GAS (GLP)/ EMBARCAÇÕES E OUTROS VEÍCULOS RECREATIVO S/ARTIGOS USADOS/ E OUTROS PRODUTOS SIMILARES AO GRUPO-CNAE. |  |
+| DE 0 Até 50m2 | 87 |
+| Acima de 50m2 até 100m2 | 191 |
+| Acima de 100m2 até 300m2 | 262 |
+| Acima de 300m2 até 600m2 | 398 |
+| Acima de 600m2 até 1.000m2 | 524 |
+| Acima de 1.000m2 até 2.000m2 | 663 |
+| Acima de 2.000m2 | 760 |
+| 3.1.5.1 FARMÁCIAS/DROGRARIAS |  |
 
 215
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-DE 0 até 100m2
+| DE 0 até 100m2 | 322 |
+| --- | --- |
+| Acima de 100m2 até 250m2 | 369 |
+| Acima de 250 m2 | 691 |
+| 3.1.6 COMERCIO VAREJISTA DE PRODUTOS ALIMENTÍCIOS |  |
+| 3.1.6.1 AÇOUGUES |  |
+| Até 100m2 | 273 |
+| Acima de 100m2 até 250m2 | 364 |
+| Acima de 250m2 | 655 |
+| 3.1.6.2 MERCEARIAS/ATIVIDADES SIMILARES |  |
+| De 0 até 50m2 | 284 |
+| Acima de 50m2 a 250m2 | 414 |
+| Acima de 250m2 | 480 |
+| 3.1.6.3 PANIFICADORAS / PIZZARIAS |  |
+| De 0 Até 150m2 | 191 |
+| Acima de 150m2 até 500m2 | 328 |
+| Acima de 600m2 | 382 |
+| 3.1.6.4 BARES |  |
+| De 0 até 100 m2 | 82 |
+| Acima de 100m2 até 200m2 | 164 |
+| Acima de 200m2 até 300m2 | 231 |
+| Acima de 300m2 | 393 |
+| 3.1.6.6 LANCHONETES |  |
+| De 0 até 50m2 | 104 |
+| Acima de 50m2 até 100m2 | 175 |
 
-322
-
-Acima de 100m2 até 250m2
-
-369
-
-Acima de 250 m2
-
-691
-
-3.1.6 COMERCIO VAREJISTA DE PRODUTOS ALIMENTÍCIOS 3.1.6.1 AÇOUGUES Até 100m2
-
-273
-
-Acima de 100m2 até 250m2
-
-364
-
-Acima de 250m2
-
-655
-
-3.1.6.2 MERCEARIAS/ATIVIDADES SIMILARES De 0 até 50m2
-
-284
-
-Acima de 50m2 a 250m2
-
-414
-
-Acima de 250m2
-
-480
-
-3.1.6.3 PANIFICADORAS / PIZZARIAS De 0 Até 150m2
-
-191
-
-Acima de 150m2 até 500m2
-
-328
-
-Acima de 600m2
-
-382
-
-3.1.6.4 BARES De 0 até 100 m2
-
-82
-
-Acima de 100m2 até 200m2
-
-164
-
-Acima de 200m2 até 300m2
-
-231
-
-Acima de 300m2
-
-393
-
-3.1.6.6 LANCHONETES De 0 até 50m2
-
-104
-
-Acima de 50m2 até 100m2
-
-175 216
+216
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Acima de 100m2 até 300m2
-
-208
-
-Acima de 300m2 até 400m2
-
-262
-
-Acima de 401m2
-
-393
-
-3.1.6.7 RESTAURANTES/CHURASCÁRIAS DE 0 até 100m2
-
-375
-
-Acima de 100m2 até 250m2
-
-527
-
-Acima de 251m2
-
-558
-
-3.1.6.8-SUPERMERCADOS/MINIMERCADOS/MAGAZINES/ HIPERMERCADOS (área construída, mais área de estacionamento): De 0 até 250 m²
-
-1.058
-
-Acima de 250 m² até 1.000 m2
-
-1.389
-
-Acima de 1.000 m² até 2.000 m²,
-
-1.719
-
-Acima de 2.000 m²,
-
-2.050
-
-3.1.6.9 ARMAZENS/ EMPÓRIOS/ DISTRIBUIDORAS E OUTROS PRODUTOS VAREJISTAS ALIMENTÍCIOS De 0 até 500m2
-
-500
-
-Acima de 500m2 até 1.500m2
-
-800
-
-Acima de 1.500 até 3.000m2
-
-1.000
-
-Acima de 3.000m2 até 6.000m2
-
-1.200
-
-Acima de 6.000m2 até 12.000m2
-
-1.500
-
-Acima de 12.001m2
-
-2.000
-
-3.1.7 LOJAS DUTTY FREE DE AEREOPORTOS
-
-109
-
-3.1.8 LOJAS DE SHOPPING DE 0 Até 50m2
-
-182
+| Acima de 100m2 até 300m2 | 208 |
+| --- | --- |
+| Acima de 300m2 até 400m2 | 262 |
+| Acima de 401m2 | 393 |
+| 3.1.6.7 RESTAURANTES/CHURASCÁRIAS |  |
+| DE 0 até 100m2 | 375 |
+| Acima de 100m2 até 250m2 | 527 |
+| Acima de 251m2 | 558 |
+| 3.1.6.8-SUPERMERCADOS/MINIMERCADOS/MAGAZINES/ HIPERMERCADOS (área construída, mais área de estacionamento): |  |
+| De 0 até 250 m² | 1.058 |
+| Acima de 250 m² até 1.000 m2 | 1.389 |
+| Acima de 1.000 m² até 2.000 m², | 1.719 |
+| Acima de 2.000 m², | 2.050 |
+| 3.1.6.9 ARMAZENS/ EMPÓRIOS/ DISTRIBUIDORAS E OUTROS PRODUTOS VAREJISTAS ALIMENTÍCIOS |  |
+| De 0 até 500m2 | 500 |
+| Acima de 500m2 até 1.500m2 | 800 |
+| Acima de 1.500 até 3.000m2 | 1.000 |
+| Acima de 3.000m2 até 6.000m2 | 1.200 |
+| Acima de 6.000m2 até 12.000m2 | 1.500 |
+| Acima de 12.001m2 | 2.000 |
+| 3.1.7 LOJAS DUTTY FREE DE AEREOPORTOS | 109 |
+| 3.1.8 LOJAS DE SHOPPING |  |
+| DE 0 Até 50m2 | 182 |
 
 217
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Acima de 50m2 até 100m2
-
-322
-
-Acima de 100 m2 até 500m2
-
-507
-
-Acima de 500 m2 até 1.000m2
-
-721
-
-Acima de 1.001m2
-
-1.058
-
-3.1.9 ESCRITÓRIOS / CONDOMÍNIOS Escritórios
-
-191
-
-condomínios
-
-109
-
-3.1.10
-
-QUALQUER
-
-OUTRO
-
-RAMOS
-
-DE
-
-ATIVIDADES
-
-DO
-
-COMÉRICO VAREJISTA
-
-49
-
-3.2 COMÉRCIO ATACADISTA: COMERCIO VAREJISTA DE VEÍCULOS
-
-AUTOMOTORES
-
-MOTOCICLETAS/
-
-OUTRAS
-
-ATIVIDADES SIMILARES AO GRUPO-CNAE 3.2.1
-
-COMERCIO
-
-ATACADISTA
-
-DE:
-
-MATERIAS
-
-PRIMAS/
-
-AGRICOLAS/ ANIMAIS/ PRODUTOS ALIMENTICIOS/ FUMOS/ ARTIGOS DE USO PESSOAL E DOMESTICOS / RESÍDUOS /SUCATAS/ MAQUINAS/ APARELHOS E EQUIPAMENTOS P COMERCIO
-
-DE
-
-ESCRITÓRIOS/
-
-INDUSTRIAL/
-
-TECNICO/
-
-PROFISSIONAL/ IMPORTAÇÃO E EXPORTAÇÃO DE PRODUTOS ALIMENTÍCIOS/ MERCADORIAS E PRODUTOS EM GERAL E SIMILARES AO GRUPO-CNAE Até 100m2
-
-328
-
-Acima de 100m2 até 250m2
-
-513
-
-Acima de 250m2 até 600m2
-
-721
-
-Acima de 600m2 até 1.000m2
-
-830
-
-Acima de 1.000m2 até 1.500m2
-
-1.136
-
-Acima de 1.500 m2 até 2.000m2
-
-1.435
+| Acima de 50m2 até 100m2 | 322 |
+| --- | --- |
+| Acima de 100 m2 até 500m2 | 507 |
+| Acima de 500 m2 até 1.000m2 | 721 |
+| Acima de 1.001m2 | 1.058 |
+| 3.1.9 ESCRITÓRIOS / CONDOMÍNIOS |  |
+| Escritórios | 191 |
+| condomínios | 109 |
+| 3.1.10 QUALQUER OUTRO RAMOS DE ATIVIDADES DO COMÉRICO VAREJISTA | 49 |
+| 3.2 COMÉRCIO ATACADISTA: COMERCIO VAREJISTA DE VEÍCULOS AUTOMOTORES E MOTOCICLETAS/ OUTRAS ATIVIDADES SIMILARES AO GRUPO-CNAE |  |
+| 3.2.1 COMERCIO ATACADISTA DE: MATERIAS PRIMAS/ AGRICOLAS/ ANIMAIS/ PRODUTOS ALIMENTICIOS/ FUMOS/ ARTIGOS DE USO PESSOAL E DOMESTICOS / RESÍDUOS /SUCATAS/ MAQUINAS/ APARELHOS E EQUIPAMENTOS P COMERCIO DE ESCRITÓRIOS/ INDUSTRIAL/ TECNICO/ PROFISSIONAL/ IMPORTAÇÃO E EXPORTAÇÃO DE PRODUTOS ALIMENTÍCIOS/ MERCADORIAS E PRODUTOS EM GERAL E SIMILARES AO GRUPO-CNAE |  |
+| Até 100m2 | 328 |
+| Acima de 100m2 até 250m2 | 513 |
+| Acima de 250m2 até 600m2 | 721 |
+| Acima de 600m2 até 1.000m2 | 830 |
+| Acima de 1.000m2 até 1.500m2 | 1.136 |
+| Acima de 1.500 m2 até 2.000m2 | 1.435 |
 
 218
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Acima de 2.000m2
+| Acima de 2.000m2 | 1.744 |
+| --- | --- |
+| 3.2.2 QUALQUER OUTRO RAMO DE ATIVIDADE DO COMÉRCIO ATACADISTA | 246 |
+| 3.2.3 DEPÓSITOS DE MATERIAL DE CONSTRUÇÃO/ DEPOSITOS EM GERAL, E OUTRAS ATIVIDADES SIMILARES AO GRUPO- CNAE |  |
+| DE 0 até de 300m2 | 435 |
+| Acima de 300m2 até 500m2 | 600 |
+| Acima de 500m2 até 1.000m2 | 780 |
+| Acima de 1.000m2 | 900 |
+| 4- ESTABELECIMENTOS PRESTADORES DE SERVIÇOS / GRUPO- CNAE |  |
+| 4.1 SERVIÇOS DE INFORMÁTICA E CONGÊNERES: Análise e desenvolvimento de sistemas/Programação/Processamento de dados e congêneres/Elaboração de Programas de computadores, inclusive de jogos eletrônicos/Licenciamento ou cessão de direito de uso de programas de computação/Assessoria e consultoria em informática/Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados/Planejamento, confecção, manutenção e atualização de páginas eletrônicas | 284 |
+| 4.2 SERVIÇOS DE PESQUISAS E DESENVOLVIMENTO DE QUALQUER NATUREZA | 109 |
+| 4.3 SERVIÇOS PRESTADOS MEDIANTE LOCAÇÃO, CESSÃO DE DIREITO DE USO E CONGÊNERES: Cessão de direito de uso de marcas e de sinais de propaganda/Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza/Locação, | 246 |
 
-1.744
-
-3.2.2 QUALQUER OUTRO RAMO DE ATIVIDADE DO COMÉRCIO ATACADISTA
-
-246
-
-3.2.3 DEPÓSITOS DE MATERIAL DE CONSTRUÇÃO/ DEPOSITOS EM GERAL, E OUTRAS ATIVIDADES SIMILARES AO GRUPOCNAE DE 0 até de 300m2
-
-435
-
-Acima de 300m2 até 500m2
-
-600
-
-Acima de 500m2 até 1.000m2
-
-780
-
-Acima de 1.000m2
-
-900
-
-4ESTABELECIMENTOS PRESTADORES DE SERVIÇOS / GRUPOCNAE 4.1 SERVIÇOS DE INFORMÁTICA E CONGÊNERES: Análise e desenvolvimento de sistemas/Programação/Processamento de dados e congêneres/Elaboração de Programas de computadores, inclusive de jogos eletrônicos/Licenciamento ou cessão de direito de uso de programas de computação/Assessoria e consultoria em informática/Suporte técnico em
-
-284
-
-informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados/Planejamento, confecção, manutenção e atualização de páginas eletrônicas 4.2 SERVIÇOS DE PESQUISAS E DESENVOLVIMENTO DE QUALQUER NATUREZA
-
-109
-
-4.3 SERVIÇOS PRESTADOS MEDIANTE LOCAÇÃO, CESSÃO DE DIREITO DE USO E CONGÊNERES: Cessão de direito de uso de marcas e de sinais de propaganda/Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza/Locação, 219
-
-246
+219
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário 4.4
-
-SERVIÇOS
-
-DE
-
-SAÚDE,
-
-ASSISTÊNCIA
-
-MÉDICA
-
-CONGÊNERES: Medicina e Biomedicina/Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultrassonografia, ressonância magnética,
-
-radiologia,
-
-tomografia
-
-congêneres/Hospitais,
-
-clínicas,
-
-laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios
-
-congêneres/Instrumentação
-
-cirúrgica/Acupuntura/Enfermagem, inclusive serviços auxiliares/Serviços farmacêuticos/Terapia ocupacional, fisioterapia e fonoaudiologia/Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental/ Nutrição/ Obstetrícia/
-
-Odontologia/
-
-Ortóptica/
-
-Prótese
-
-sob
-
-encomenda/Psicanálise/Psicologia/Casas de Repouso e de recuperação, creches, asilos e congêneres/Inseminação artificial, fertilização in vitro e congêneres/Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres/Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie/Unidade de atendimento, assistência ou tratamento móvel e congêneres/Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres/Outros planos de saúde que se cumpram através de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário 4.4.1 Hospitais
-
-435
-
-4.4.2 Clinicas
-
-290
-
-4.4.3 Sanatórios, ambulatórios, prontos-socorros, casa de saúde e congêneres
-
-360
-
-4.4.4 Laboratórios de análises clinicas
-
-390
-
-4.4.5 Demais serviços neste grupo
-
-120
+| sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário |  |
+| --- | --- |
+| 4.4 SERVIÇOS DE SAÚDE, ASSISTÊNCIA MÉDICA E CONGÊNERES: Medicina e Biomedicina/Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultrassonografia, ressonância magnética, radiologia, tomografia e congêneres/Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres/Instrumentação cirúrgica/Acupuntura/Enfermagem, inclusive serviços auxiliares/Serviços farmacêuticos/Terapia ocupacional, fisioterapia e fonoaudiologia/Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental/ Nutrição/ Obstetrícia/ Odontologia/ Ortóptica/ Prótese sob encomenda/Psicanálise/Psicologia/Casas de Repouso e de recuperação, creches, asilos e congêneres/Inseminação artificial, fertilização in vitro e congêneres/Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres/Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie/Unidade de atendimento, assistência ou tratamento móvel e congêneres/Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres/Outros planos de saúde que se cumpram através de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário |  |
+| 4.4.1 Hospitais | 435 |
+| 4.4.2 Clinicas | 290 |
+| 4.4.3 Sanatórios, ambulatórios, prontos-socorros, casa de saúde e congêneres | 360 |
+| 4.4.4 Laboratórios de análises clinicas | 390 |
+| 4.4.5 Demais serviços neste grupo | 120 |
 
 220
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-4.5 SERVIÇOS DE MEDICINA E ASSISTÊNCIA VETERINÁRIA E CONGENERES:.Medicina veterinária e zootécnica/Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, na área veterinária/Laboratórios de análise na área veterinária/Inseminação artificial, fertilização in vitro e congêneres/Bancos de sangue e de órgãos e congêneres/Coleta de sangue,
-
-120
-
-leite, tecidos, sêmen, órgãos e materiais biológicos de qual quer espécie/Unidade de atendimento, assistência ou tratamento amestramento, embelezamento, alojamento e congêneres/Planos de atendimento e assistência médico-veterinária 4.6 SERVIÇOS DE CUIDADOS PESSOAIS, ESTÉTICA, ATIVIDADES FÍSICAS E CONGÊNERES: Barbearia, cabeleireiros, manicuros, pedicuros e
-
-congêneres/Esteticistas,
-
-tratamento
-
-de
-
-pele,
-
-tatuagem/depilação
-
-congêneres/Banhos, duchas, sauna, massagens e congêneres/Ginástica, dança,
-
-120
-
-esportes, natação, artes marciais e demais atividades físicas/Centros de emagrecimentos, spa e congêneres 4.7 SERVIÇOS RELATIVOS À ENGENHARIA, ARQUITETURA, GEOLOGIA, URBANISMO, CONSTRUÇÃO CIVIL, MANUTENÇÃO, LIMPEZA, MEIO AMBIENTE, SANEAMENTO E CONGÊNERES: Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres/Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e instalação e montagem de produtos, peças e equipamentos Elaboração de planos diretores,
-
-estudos de viabilidade, estudos organizacionais
-
-e outros
-
-relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos
-
-básicos
-
-projetos
-
-executivos
-
-para
-
-trabalhos
-
-de
-
-engenharia./Demolição/Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres.Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de paredes, vidros, divisórias,
+| 4.5 SERVIÇOS DE MEDICINA E ASSISTÊNCIA VETERINÁRIA E CONGENERES:.Medicina veterinária e zootécnica/Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, na área veterinária/Laboratórios de análise na área veterinária/Inseminação artificial, fertilização in vitro e congêneres/Bancos de sangue e de órgãos e congêneres/Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qual quer espécie/Unidade de atendimento, assistência ou tratamento amestramento, embelezamento, alojamento e congêneres/Planos de atendimento e assistência médico-veterinária | 120 |
+| --- | --- |
+| 4.6 SERVIÇOS DE CUIDADOS PESSOAIS, ESTÉTICA, ATIVIDADES FÍSICAS E CONGÊNERES: Barbearia, cabeleireiros, manicuros, pedicuros e congêneres/Esteticistas, tratamento de pele, tatuagem/depilação e congêneres/Banhos, duchas, sauna, massagens e congêneres/Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas/Centros de emagrecimentos, spa e congêneres | 120 |
+| 4.7 SERVIÇOS RELATIVOS À ENGENHARIA, ARQUITETURA, GEOLOGIA, URBANISMO, CONSTRUÇÃO CIVIL, MANUTENÇÃO, LIMPEZA, MEIO AMBIENTE, SANEAMENTO E CONGÊNERES: Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres/Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e instalação e montagem de produtos, peças e equipamentos Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia./Demolição/Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres.Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de paredes, vidros, divisórias, | 1.030 |
 
 221
 
-1.030
-
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-placas de gesso e congêneres, com material fornecido pelo tomador do serviço Recuperação,
-
-raspagem,
-
-polimento
-
-lustração
-
-de
-
-pisos
-
-congêneres/Calafetagem,Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer/Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres/Decoração e jardinagem, inclusive corte e poda de árvores/Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos/Dedetização, higienização,
-
-desinfecção,
-
-desratização,
-
-desinsetização,
-
-pulverização
-
-imunização,
-
-congêneres/Florestamento,
-
-reflorestamento, semeadura, adubação e congêneres/Escoramento, contenção de encostas e serviços congêneres/Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres/Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo/ Aerofotogrametria levantamentos
-
-(inclusive
-
-interpretação),
-
-cartografia,
-
-mapeamento,
-
-topográficos,
-
-batimétricos,
-
-geográficos,
-
-geodésicos,
-
-geológicos, geofísicos, e congêneres/Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração de petróleo, gás natural e de outros recursos minerais/Nucleação e bombardeamento de nuvens e congêneres 4.8
-
-SERVIÇOS
-
-DE
-
-EDUCAÇÃO,
-
-ENSINO,
-
-ORIENTAÇÃO
-
-PEDAGÓGICA E EDUCACIONAL, INSTRUÇÃO, TREINAMENTO E AVALIAÇÃO PESSOAL DE QUALQUER GRAU OU NATUREZA: 4.8.1 Ensino regular pré-escolar, fundamental
-
-370
-
-4.8.2 Médio
-
-435
-
-4.8.3 Superior
-
-855
-
-4.8.4 Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza
+| placas de gesso e congêneres, com material fornecido pelo tomador do serviço Recuperação, raspagem, polimento e lustração de pisos e congêneres/Calafetagem,Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer/Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres/Decoração e jardinagem, inclusive corte e poda de árvores/Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos/Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres/Florestamento, reflorestamento, semeadura, adubação e congêneres/Escoramento, contenção de encostas e serviços congêneres/Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres/Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo/ Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos, e congêneres/Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração de petróleo, gás natural e de outros recursos minerais/Nucleação e bombardeamento de nuvens e congêneres |  |
+| --- | --- |
+| 4.8 SERVIÇOS DE EDUCAÇÃO, ENSINO, ORIENTAÇÃO PEDAGÓGICA E EDUCACIONAL, INSTRUÇÃO, TREINAMENTO E AVALIAÇÃO PESSOAL DE QUALQUER GRAU OU NATUREZA: |  |
+| 4.8.1 Ensino regular pré-escolar, fundamental | 370 |
+| 4.8.2 Médio | 435 |
+| 4.8.3 Superior | 855 |
+| 4.8.4 Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza | 380 |
 
 222
 
-380
+PREFEITURA MUNICIPAL DE MACAPÁ
+
+| 4.9 SERVIÇOS RELATIVOS À HOSPEDAGEM, TURISMO, VIAGENS E CONGÊNERES |  |
+| --- | --- |
+| 4.9.1 Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flats, apart-hotéis, hotéis residências, residence-service, suíte service, hotelaria marítima |  |
+| Até 10 quartos ou apartamentos | 731 |
+| De 11 a 20 quartos ou apartamentos | 863 |
+| De 21 a 30 quartos ou apartamentos | 1.051 |
+| Mais de 30 quartos ou apartamentos | 1.651 |
+| Motéis e congêneres |  |
+| Até 10 quartos ou apartamentos | 256 |
+| De 11 a 20 quartos ou apartamentos | 413 |
+| Acima de 21 quartos ou apartamentos | 587 |
+| 4.9.2 Pensões e similares/ocupação por temporada com fornecimento de serviço Agenciamento, organização, promoção, intermediação e execução de programa de turismo, passeios, viagens, excursões, Guias de Turismo | 284 |
+| 4.10 SERVIÇOS DE INTERMEDIAÇÃO E CONGÊNERES: Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada/Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contrato quaisquer/Agenciamento, corretagem ou intermediação de direitos de propriedades industrial, artística ou literária/Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring)/ Agenciamento, corretagem ou intermediação de bens móveis e imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios/Agenciamento marítimo/Agenciamento de notícias/Agenciamento de | 284 |
+
+223
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-4.9 SERVIÇOS RELATIVOS À HOSPEDAGEM, TURISMO, VIAGENS E CONGÊNERES 4.9.1 Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flats, apart-hotéis, hotéis residências, residence-service, suíte service, hotelaria marítima Até 10 quartos ou apartamentos
-
-731
-
-De 11 a 20 quartos ou apartamentos
-
-863
-
-De 21 a 30 quartos ou apartamentos
-
-1.051
-
-Mais de 30 quartos ou apartamentos
-
-1.651
-
-Motéis e congêneres Até 10 quartos ou apartamentos
-
-256
-
-De 11 a 20 quartos ou apartamentos
-
-413
-
-Acima de 21 quartos ou apartamentos
-
-587
-
-4.9.2 Pensões e similares/ocupação por temporada com fornecimento de serviço Agenciamento, organização, promoção, intermediação e execução
-
-284
-
-de programa de turismo, passeios, viagens, excursões, Guias de Turismo 4.10
-
-SERVIÇOS
-
-DE
-
-INTERMEDIAÇÃO
-
-CONGÊNERES:
-
-Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada/Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contrato quaisquer/Agenciamento, corretagem ou intermediação
-
-de
-
-direitos
-
-de
-
-propriedades
-
-industrial,
-
-artística
-
-ou
-
-literária/Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring)/ Agenciamento, corretagem ou intermediação de bens móveis e imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios/Agenciamento marítimo/Agenciamento de notícias/Agenciamento de 223
-
-284
-
-PREFEITURA MUNICIPAL DE MACAPÁ
-
-publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer
-
-meios
-
-Representação
-
-de
-
-qualquer
-
-natureza,
-
-inclusive
-
-comercial/Distribuição de bens de terceiros 4.11
-
-SERVIÇOS
-
-DE
-
-GUARDA,
-
-ESTACIONAMENTO,
-
-ARMAZENAMENTO, VIGILÂNCIA E CONGÊNERES: Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações/Vigilância,
-
-segurança
-
-ou
-
-monitoramento
-
-de
-
-bens
-
-pessoas/Escolta, inclusive de veículos e cargas./Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie 4.11.1 Guarda/Armazenamento/ Estacionamento Até 300m2
-
-325
-
-Acima de 300m2
-
-473
-
-4.11.2 De vigilância
-
-524
-
-4.12 SERVIÇOS DE DIVERSÕES, LAZER, ENTRETENIMENTO E CONGÊNERES:
-
-Espetáculos
-
-teatrais
-
-Exibições
-
-cinematográficas/
-
-Espetáculos circenses/Programas de auditório Parques de diversões, centros de lazer e congêneres/Boates, táxi-dancing e congêneres/Shows, balé, danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres/Feiras, exposições, congressos e congêneres/Bilhares, boliches e diversões eletrônicas ou não/Corridas e competições de animais/Competições esportivas ou de destreza
-
-física
-
-ou
-
-intelectual,
-
-com
-
-ou
-
-sem
-
-participação
-
-do
-
-espectador/Execução de música/Produção, mediante ou sem encomenda prévia, de eventos, espetáculos , entrevistas, shows, balé, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres/Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo/Desfiles de Blocos carnavalescos ou folclóricos, trios elétricos e congêneres/Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres Recreação e animação, inclusive em festas e eventos de qualquer
+| publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios Representação de qualquer natureza, inclusive comercial/Distribuição de bens de terceiros |  |
+| --- | --- |
+| 4.11 SERVIÇOS DE GUARDA, ESTACIONAMENTO, ARMAZENAMENTO, VIGILÂNCIA E CONGÊNERES: Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações/Vigilância, segurança ou monitoramento de bens e pessoas/Escolta, inclusive de veículos e cargas./Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie |  |
+| 4.11.1 Guarda/Armazenamento/ Estacionamento |  |
+| Até 300m2 | 325 |
+| Acima de 300m2 | 473 |
+| 4.11.2 De vigilância | 524 |
+| 4.12 SERVIÇOS DE DIVERSÕES, LAZER, ENTRETENIMENTO E CONGÊNERES: Espetáculos teatrais Exibições cinematográficas/ Espetáculos circenses/Programas de auditório Parques de diversões, centros de lazer e congêneres/Boates, táxi-dancing e congêneres/Shows, balé, danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres/Feiras, exposições, congressos e congêneres/Bilhares, boliches e diversões eletrônicas ou não/Corridas e competições de animais/Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador/Execução de música/Produção, mediante ou sem encomenda prévia, de eventos, espetáculos , entrevistas, shows, balé, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres/Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo/Desfiles de Blocos carnavalescos ou folclóricos, trios elétricos e congêneres/Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres Recreação e animação, inclusive em festas e eventos de qualquer |  |
 
 224
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-natureza 4.12.1 BOATES Com capacidade até 500 pessoas
-
-470
-
-Com capacidade acima de 500 pessoas
-
-939
-
-Clubes recreativos
-
-105
-
-Outras atividades relacionadas neste grupo
-
-306
-
-4.13 SERVIÇOS RELATIVOS À FONOGRAFIA, FOTOGRAFIA, CINEMATOGRAFIA E REPROGRAFIA Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e
-
-155
-
-congêneres Reprografia, microfilmagem e digitalização Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia 4.14 SERVIÇOS RELATIVOS A BENS DE TERCEIROS Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores,
-
-elevadores
-
-ou
-
-de
-
-qualquer
-
-objeto
-
-.Assistência
-
-Técnica
-
-Recondicionamento de motores Recauchutagem ou regeneração de pneus Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos quaisquer Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido Colocação de molduras e congêneres Encadernação, gravação e douração de livros, revistas e congêneres Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento Tinturaria e lavanderia.Tapeçaria e reforma de estofamentos em geral.Funilaria e lanternagem Carpintaria e serralheria, e similares De 0 até 50m2
-
-109
+| natureza |  |
+| --- | --- |
+| 4.12.1 BOATES |  |
+| Com capacidade até 500 pessoas | 470 |
+| Com capacidade acima de 500 pessoas | 939 |
+| Clubes recreativos | 105 |
+| Outras atividades relacionadas neste grupo | 306 |
+| 4.13 SERVIÇOS RELATIVOS À FONOGRAFIA, FOTOGRAFIA, CINEMATOGRAFIA E REPROGRAFIA Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres Reprografia, microfilmagem e digitalização Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia | 155 |
+| 4.14 SERVIÇOS RELATIVOS A BENS DE TERCEIROS Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto .Assistência Técnica Recondicionamento de motores Recauchutagem ou regeneração de pneus Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos quaisquer Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido Colocação de molduras e congêneres Encadernação, gravação e douração de livros, revistas e congêneres Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento Tinturaria e lavanderia.Tapeçaria e reforma de estofamentos em geral.Funilaria e lanternagem Carpintaria e serralheria, e similares |  |
+| De 0 até 50m2 | 109 |
 
 225
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Acima de 50 até 200m2
+| Acima de 50 até 200m2 | 188 |
+| --- | --- |
+| Acima de 200m2 até 450m2 | 247 |
+| Acima de 450 m2 até 650m2 | 678 |
+| Acima de 651m2 | 1.030 |
+| 4.15 SERVIÇOS RELACIONADOS AO SETOR BANCÁRIO OU FINANCEIRO, INCLUSIVE AQUELES PRESTADOS POR INSTITUIÇÕES FINANCEIRAS AUTORIZADAS A FUNCIONAR PELA UNIÃO OU POR QUEM DE DIREITO: Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres Abertura de contas em geral, inclusive conta corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres Cadastro, elaboração de ficha cadastral, renovação cadastral e congênere, inclusão ou exclusão no Cadastro de Emitentes de cheques sem fundos – CCF ou em quaisquer outros bancos cadastrais Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicações com outra agência ou com a administração central; licenciamento eletrônico de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia Acesso, Movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e à rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise, e avaliação de operações de crédito; |  |
 
-188
-
-Acima de 200m2 até 450m2
-
-247
-
-Acima de 450 m2 até 650m2
-
-678
-
-Acima de 651m2
-
-1.030
-
-4.15 SERVIÇOS RELACIONADOS AO SETOR BANCÁRIO OU FINANCEIRO,
-
-INCLUSIVE
-
-AQUELES
-
-PRESTADOS
-
-POR
-
-INSTITUIÇÕES FINANCEIRAS AUTORIZADAS A FUNCIONAR PELA UNIÃO OU POR QUEM DE DIREITO: Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres Abertura de contas em geral, inclusive conta corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres Cadastro, elaboração de ficha cadastral, renovação cadastral e congênere, inclusão ou exclusão no Cadastro de Emitentes de cheques sem fundos – CCF ou em quaisquer outros bancos cadastrais Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicações com outra agência ou com a administração central; licenciamento eletrônico de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia Acesso, Movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e à rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise, e avaliação de operações de crédito; 226
+226
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
@@ -6386,3346 +5703,1036 @@ emissão concessão, alteração ou contratação de aval, fiança, anuência e 
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário:
+| obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário: |  |
+| --- | --- |
+| 4.15.1 Agencias Bancárias | 2.813 |
+| 4.15.2 Posto de Atendimento Bancário | 331 |
+| 4.15.3 Caixas eletrônicos | 287 |
+| 4.15.4 Agencias de seguros, financeiras, correspondentes, e congêneres relacionadas ao grupo | 1.092 |
+| 4.16 SERVIÇOS DE TRANSPORTE |  |
+| 4.16.1 Transportes Rodoviários/Metroviários | 1.100 |
+| 4.16.2 Transportes aéreos/Aquaviários | 1.496 |
+| 4.16.3 Transportes Ferroviários/Espacial/Dutoviário | 1.146 |
+| 4.16.4 Outros serviços de Transportes | 437 |
+| 4.17 SERVIÇOS DE APOIO TÉCNICO, ADMINISTRATIVO, JURÍDICO, CONTÁBIL, COMERCIAL E CONGÊNERES: Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares.Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infraestrutura administrativa e congêneres Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa Recrutamento, agenciamento, seleção e colocação de mão-de-obra.Fornecimento de mão-de- obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço. Propaganda e Publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de | 191 |
 
-4.15.1 Agencias Bancárias
-
-2.813
-
-4.15.2 Posto de Atendimento Bancário
-
-331
-
-4.15.3 Caixas eletrônicos
-
-287
-
-4.15.4 Agencias de seguros, financeiras, correspondentes, e congêneres relacionadas ao grupo
-
-1.092
-
-4.16 SERVIÇOS DE TRANSPORTE 4.16.1 Transportes Rodoviários/Metroviários
-
-1.100
-
-4.16.2 Transportes aéreos/Aquaviários
-
-1.496
-
-4.16.3 Transportes Ferroviários/Espacial/Dutoviário
-
-1.146
-
-4.16.4 Outros serviços de Transportes
-
-437
-
-4.17
-
-SERVIÇOS
-
-DE
-
-APOIO
-
-TÉCNICO,
-
-ADMINISTRATIVO,
-
-JURÍDICO, CONTÁBIL, COMERCIAL E CONGÊNERES: Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares.Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infraestrutura administrativa e congêneres Planejamento, coordenação, programação ou organização
-
-técnica,
-
-financeira
-
-ou
-
-administrativa
-
-Recrutamento,
-
-agenciamento, seleção e colocação de mão-de-obra.Fornecimento de mão-deobra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço. Propaganda
-
-Publicidade,
-
-inclusive
-
-promoção
-
-de
-
-vendas,
-
-planejamento de campanhas ou sistemas de publicidade, elaboração de 228
-
-191
+228
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-desenhos, textos e demais materiais publicitários. Franquia (franchising). Perícias, laudos, exames técnicos e análises técnicas Planejamento, organização e administração de feiras, exposições, congressos e congêneres Organização de festas e recepções; bufê .Administração em geral, inclusive de bens e negócios de terceiros Leilão e congêneres Advocacia. Arbitragem de qualquer espécie, inclusive jurídica Auditoria. Atuária e Cálculos técnicos de qualquer natureza Contabilidade, inclusive serviços técnicos e auxiliares Consultoria e assessoria econômica ou financeira Estatística Cobrança em Geral. Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção gerenciamento de informações, administração de contas ou a pagar e, em geral, relacionados a operações de faturização (Factoring). Apresentação de palestras, conferências, seminários e congêneres 4.18 SERVIÇOS DE REGULAÇÃO DE SINISTROS VINCULADOS A CONTRATOS DE SEGUROS; INSPEÇÃO E AVALIAÇÃO DE RISCOS PARA COBERTURA DE CONTRATOS DE SEGUROS; PREVENÇÃO
-
-GERÊNCIA
-
-DE
-
-RISCOS
-
-SEGURÁVEIS
-
-426
-
-CONGÊNERES: Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres 4.19 SERVIÇOS DE DISTRIBUIÇÃO E VENDA DE BILHETES E DEMAIS PRODUTOS DE LOTERIA, BINGOS, CARTÕES, PULEM OU CUPONS DE APOSTAS, SORTEIOS, PRÊMIOS, INCLUSIVES OS DECORRENTES
-
-DE
-
-TÍTULOS
-
-DE
-
-CAPITALIZAÇÃO
-
-284
-
-CONGÊNERES: Serviços de Distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive, os decorrentes de títulos de capitalização e congêneres 4.20
-
-SERVIÇOS
-
-PORTUÁRIOS,
-
-FERROPORTUÁRIOS,
-
-DE
-
-FERROVIÁRIOS
-
-METROVIÁRIOS:
-
-AEROPORTUÁRIOS,
-
-TERMINAIS
-
-RODOVIÁRIOS, Serviços
-
-portuários,
-
-ferroportuário, utilização de porto, movimentação de passageiros, reboque de
+| desenhos, textos e demais materiais publicitários. Franquia (franchising). Perícias, laudos, exames técnicos e análises técnicas Planejamento, organização e administração de feiras, exposições, congressos e congêneres Organização de festas e recepções; bufê .Administração em geral, inclusive de bens e negócios de terceiros Leilão e congêneres Advocacia. Arbitragem de qualquer espécie, inclusive jurídica Auditoria. Atuária e Cálculos técnicos de qualquer natureza Contabilidade, inclusive serviços técnicos e auxiliares Consultoria e assessoria econômica ou financeira Estatística Cobrança em Geral. Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção gerenciamento de informações, administração de contas ou a pagar e, em geral, relacionados a operações de faturização (Factoring). Apresentação de palestras, conferências, seminários e congêneres |  |
+| --- | --- |
+| 4.18 SERVIÇOS DE REGULAÇÃO DE SINISTROS VINCULADOS A CONTRATOS DE SEGUROS; INSPEÇÃO E AVALIAÇÃO DE RISCOS PARA COBERTURA DE CONTRATOS DE SEGUROS; PREVENÇÃO E GERÊNCIA DE RISCOS SEGURÁVEIS E CONGÊNERES: Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres | 426 |
+| 4.19 SERVIÇOS DE DISTRIBUIÇÃO E VENDA DE BILHETES E DEMAIS PRODUTOS DE LOTERIA, BINGOS, CARTÕES, PULEM OU CUPONS DE APOSTAS, SORTEIOS, PRÊMIOS, INCLUSIVES OS DECORRENTES DE TÍTULOS DE CAPITALIZAÇÃO E CONGÊNERES: Serviços de Distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive, os decorrentes de títulos de capitalização e congêneres | 284 |
+| 4.20 SERVIÇOS PORTUÁRIOS, AEROPORTUÁRIOS, FERROPORTUÁRIOS, DE TERMINAIS RODOVIÁRIOS, FERROVIÁRIOS E METROVIÁRIOS: Serviços portuários, ferroportuário, utilização de porto, movimentação de passageiros, reboque de | 524 |
 
 229
 
-524
+PREFEITURA MUNICIPAL DE MACAPÁ
+
+| embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves, serviços de apoio aeroportuário, serviços acessórios, movimentação de mercadorias; logística e congêneres Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres |  |
+| --- | --- |
+| 4.21 SERVIÇOS DE REGISTROS PÚBLICOS, CARTORÁRIOS E NOTARIAIS | 1.354 |
+| 4.22 SERVIÇOS DE EXPLORAÇÃO DE RODOVIAS: Serviços de exploração de rodovias mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais | 754 |
+| 4.23 SERVIÇOS DE PROGRAMAÇÃO E COMUNICAÇÃO VISUAL, DESENHO INDUSTRIAL E CONGÊNERES | 407 |
+| 4.24 SERVIÇOS DE CHAVEIROS, CONFECÇÃO DE CARIMBOS, PLACAS, SINALIZAÇÃO VISUAL, BANNERS, ADESIVOS E CONGÊNERES Serviços de chaveiros, confecções de carimbos, placas, sinalização visual, banners, adesivos e congêneres | 55 |
+| 4.25 SERVIÇOS FUNERÁRIOS: Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas, e outros paramentos, desembaraço de certidão de óbito; fornecimento de véu e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. Cremação de corpos e partes de corpos cadavéricos Planos ou convênios funerários | 300 |
+
+230
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem,
+| Manutenção e conservação de jazigos e cemitérios |  |
+| --- | --- |
+| 4.26 SERVIÇOS DE COLETA, REMESSA OU ENTREGA DE CORRESPONDÊNCIAS, DOCUMENTOS, OBJETOS, BENS OU VALORES, INCLUSIVE PELOS CORREIOS E SUAS AGÊNCIAS FRANQUEADAS; COURIER E CONGÊNERES. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courier e congêneres | 524 |
+| 4.27 SERVIÇOS DE ASSISTÊNCIA SOCIAL | 109 |
+| 4.28 SERVIÇOS DE AVALIAÇÕES DE BENS E SERVIÇOS DE QUALQUER NATUREZA | 284 |
+| 4.29 SERVIÇOS DE BIBLIOTECONOMIA | 197 |
+| 4.30 SERVIÇOS DE BIOLOGIA, BIOTECNOLOGIA E QUÍMICA | 306 |
+| 4.31 SERVIÇOS TÉCNICOS EM EDIFICAÇÕES, ELETRÔNICA, ELETROTÉCNICA, MECÂNICA, TELECOMUNICAÇÕES E CONGÊNERES | 246 |
+| 4.32 SERVIÇOS DE DESENHOS TÉCNICOS | 246 |
+| 4.33 SERVIÇO DE DESEMBARAÇO ADUANEIRO, COMISSÁRIOS, DESPACHANTES E CONGÊNERES | 207 |
+| 4.34 SERVIÇOS DE INVESTIGAÇÕES PARTICULARES, DETETIVES E CONGÊNERES | 164 |
+| 4.35 SERVIÇOS DE REPORTAGEM, ASSESSORIA DE IMPRENSA, JORNALISMO E RELAÇÕES PÚBLICAS | 917 |
+| 4.36 SERVIÇOS DE METEOROLOGIA | 109 |
+| 4.37 SERVIÇOS DE ARTISTAS, ATLETAS, MODELOS E MANEQUINS | 197 |
+| 4.38 SERVIÇOS DE MUSEOLOGIA | 262 |
 
-capatazia, armazenagem
-
-de qualquer natureza, serviços
-
-acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves,
-
-serviços
-
-de
-
-apoio
-
-aeroportuário,
-
-serviços
-
-acessórios,
-
-movimentação de mercadorias; logística e congêneres Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres 4.21 SERVIÇOS DE REGISTROS PÚBLICOS, CARTORÁRIOS E NOTARIAIS
-
-1.354
-
-4.22 SERVIÇOS DE EXPLORAÇÃO DE RODOVIAS: Serviços de exploração de rodovias mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração,
-
-754
-
-assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais 4.23 SERVIÇOS DE PROGRAMAÇÃO E COMUNICAÇÃO VISUAL, DESENHO INDUSTRIAL E CONGÊNERES
-
-407
-
-4.24 SERVIÇOS DE CHAVEIROS, CONFECÇÃO DE CARIMBOS, PLACAS,
-
-SINALIZAÇÃO
-
-VISUAL,
-
-BANNERS,
-
-ADESIVOS
-
-CONGÊNERES Serviços de chaveiros, confecções de carimbos, placas,
-
-55
-
-sinalização visual, banners, adesivos e congêneres 4.25 SERVIÇOS FUNERÁRIOS: Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas, e outros paramentos, desembaraço de certidão de
-
-óbito;
-
-fornecimento
-
-de
-
-véu
-
-outros
-
-adornos;
-
-embalsamento,
-
-embelezamento, conservação ou restauração de cadáveres. Cremação
-
-de
-
-corpos e partes de corpos cadavéricos Planos ou convênios funerários 230
-
-300
+231
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Manutenção e conservação de jazigos e cemitérios 4.26 SERVIÇOS DE COLETA, REMESSA OU ENTREGA DE CORRESPONDÊNCIAS,
-
-DOCUMENTOS, OBJETOS,
-
-BENS
-
-OU
-
-VALORES, INCLUSIVE PELOS CORREIOS E SUAS AGÊNCIAS FRANQUEADAS; COURIER E CONGÊNERES. Serviços de coleta,
-
-524
-
-remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courier e congêneres 109
-
-4.27 SERVIÇOS DE ASSISTÊNCIA SOCIAL 4.28 SERVIÇOS DE AVALIAÇÕES DE BENS E SERVIÇOS DE QUALQUER NATUREZA
-
-284
-
-4.29 SERVIÇOS DE BIBLIOTECONOMIA
-
-197
-
-4.30 SERVIÇOS DE BIOLOGIA, BIOTECNOLOGIA E QUÍMICA
-
-306
-
-4.31 SERVIÇOS TÉCNICOS EM EDIFICAÇÕES, ELETRÔNICA, ELETROTÉCNICA,
-
-MECÂNICA,
-
-TELECOMUNICAÇÕES
-
-246
-
-CONGÊNERES 246
-
-4.32 SERVIÇOS DE DESENHOS TÉCNICOS 4.33 SERVIÇO DE DESEMBARAÇO ADUANEIRO, COMISSÁRIOS, DESPACHANTES E CONGÊNERES 4.34
-
-SERVIÇOS
-
-DE
-
-INVESTIGAÇÕES
-
-PARTICULARES,
-
-DETETIVES E CONGÊNERES 4.35 SERVIÇOS DE REPORTAGEM, ASSESSORIA DE IMPRENSA, JORNALISMO E RELAÇÕES PÚBLICAS
-
-SERVIÇOS
-
-DE
-
-ARTISTAS,
-
-164
-
-917 109
-
-4.36 SERVIÇOS DE METEOROLOGIA 4.37
-
-207
-
-ATLETAS,
-
-MANEQUINS
-
-MODELOS
-
-197 262
-
-4.38 SERVIÇOS DE MUSEOLOGIA 231
-
-PREFEITURA MUNICIPAL DE MACAPÁ
-
-197
-
-4.39 SERVIÇOS DE OURIVESARIA E LAPIDAÇÃO 4.40
-
-SERVIÇOS
-
-RELATIVOS
-
-OBRAS
-
-DE
-
-ARTE
-
-SOB
-
-ENCOMENDA
-
-197
-
-ANEXO III - DA TAXA DE LICENÇA E FISCALIZAÇÃO DE PUBLICIDADE EM GERAL. (Alterado pela Lei Complementar nº 160, de 2022)
-
-TABELA PARA COBRANÇA DA TAXA DE LICENÇA E FISCALIZAÇÃO DE PUBLICIDADE EM GERAL
-
-1.
-
-Engenho Publicitário
-
-Período de Unidade Incidência taxada
-
-Taxa em UFM
-
-1.1 Painéis diversos destinados à veiculação de mensagens publicitárias localizados em estabelecimentos privados – outdoors, backlight, front-light, painéis eletrônicos, placas em materiais diversos, etc.
-
-Anual
-
-Área Visual (m²)
-
-35
-
-1.2 Painéis diversos destinados à veiculação de mensagens publicitárias localizados em logradouro público e/ou mobiliário urbano – outdoors, back-light, frontlight, painéis eletrônicos, placas em materiais previstos, etc.
-
-Anual
-
-Área Visual (m²)
-
-50,00
-
-1.3 Campanhas publicitárias temporárias e localizadas em logradouro público que se utilizem meios diversos – veículos, caixas de som, faixas, cartazes, panfletos, etc.
-
-Diária
-
-Por ponto de localização
-
-75,00
-
-1.4 Outras formas de publicidades em logradouro públicos não previstas neste Anexo.
-
-Mensal
-
-Área Visual (m²)
-
-30,00
+| 4.39 SERVIÇOS DE OURIVESARIA E LAPIDAÇÃO | 197 |
+| --- | --- |
+| 4.40 SERVIÇOS RELATIVOS A OBRAS DE ARTE SOB ENCOMENDA | 197 |
+
+ANEXO III - DA TAXA DE LICENÇA E FISCALIZAÇÃO DE PUBLICIDADE
+
+EM GERAL.
+
+(Alterado pela Lei Complementar nº 160, de 2022)
+
+TABELA PARA COBRANÇA DA TAXA DE LICENÇA E
+
+FISCALIZAÇÃO DE PUBLICIDADE EM GERAL
+
+| 1. | Engenho Publicitário |  |  | Período de Incidência | Unidade taxada | Taxa em UFM |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1.1 |  | Painéis diversos destinados à |  | Anual | Área Visual (m²) | 35 |
+|  |  | veiculação de mensagens |  |  |  |  |
+|  |  | publicitárias localizados em |  |  |  |  |
+|  |  | estabelecimentos privados – |  |  |  |  |
+|  |  | outdoors, backlight, front-light, |  |  |  |  |
+|  |  | painéis eletrônicos, placas em |  |  |  |  |
+|  |  | materiais diversos, etc. |  |  |  |  |
+| 1.2 |  | Painéis diversos destinados à |  | Anual | Área Visual (m²) | 50,00 |
+|  |  | veiculação de mensagens |  |  |  |  |
+|  |  | publicitárias localizados em |  |  |  |  |
+|  |  | logradouro público e/ou mobiliário |  |  |  |  |
+|  |  | urbano – outdoors, back-light, front- |  |  |  |  |
+|  |  | light, painéis eletrônicos, placas em |  |  |  |  |
+|  |  | materiais previstos, etc. |  |  |  |  |
+| 1.3 |  | Campanhas publicitárias temporárias |  | Diária | Por ponto de localização | 75,00 |
+|  |  | e localizadas em logradouro público |  |  |  |  |
+|  |  | que se utilizem meios diversos – |  |  |  |  |
+|  |  | veículos, caixas de som, faixas, |  |  |  |  |
+|  |  | cartazes, panfletos, etc. |  |  |  |  |
+| 1.4 |  | Outras formas de publicidades em |  | Mensal | Área Visual (m²) | 30,00 |
+|  |  | logradouro públicos não previstas |  |  |  |  |
+|  |  | neste Anexo. |  |  |  |  |
 
 232
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-ANEXO IV DA TAXA DE LICENÇA PARA APROVAÇÃO, LICENCIAMENTO E REGULARIZAÇÃO DE OBRAS PÚBLICAS OU PARTICULARES, ARRUAMENTOS, PARCELAMENTO DO SOLO URBANO, CONDOMÍNIOS HORIZONTAIS E VERTICAIS, HABITE-SE E TERMO DE VERIFICAÇÃO DE OBRA (1/2) (Alterado pela Lei Complementar nº 160, de 2022)
-
-1.
-
-Alvará de construção, reforma e ampliação
-
-Unidade Taxada
-
-UFM
-
-1.1
-
-Residencial
-
-Área Construída (m²)
-
-0,60
-
-1.2
-
-Comercial e/ou Serviços
-
-Área Construída (m²)
-
-0,70
-
-1.3
-
-Misto (residencial com comércio e/ou serviços)
-
-Área Construída (m²)
-
-0,90
-
-1.4
-
-Industrial
-
-Área Construída (m²)
-
-1,10
-
-1.5
-
-Institucional público)
-
-serviço Área Construída (m²)
-
-0,70
-
-2.
-
-Alvará de demolição
-
-Unidade Taxada
-
-UFM
-
-2.1
-
-Obras diversas
-
-Área Construída (m²)
-
-0,40
-
-3.
-
-Renovação de Alvará de Construção
-
-Unidade Taxada
-
-UFM
-
-3.1
-
-Residencial
-
-Área Construída (m²)
-
-0,30
-
-3.2
-
-Comercial e/ou Serviços
-
-Área Construída (m²)
-
-0,35
-
-3.3
-
-Misto (residencial com comércio e/ou serviços)
-
-Área Construída (m²)
-
-0,45
-
-3.4
-
-Industrial
-
-Área Construída (m²)
-
-0,55
-
-3.5
-
-Institucional público)
-
-serviço Área Construída (m²)
-
-0,70
-
-4.
-
-Regularização de Edificações
-
-4.1
-
-Edificações em conformidade com a Legislação Urbanística (Edificação Conforme)
-
-(administrativo
-
-(administrativo
-
-e/ou
-
-e/ou
+ANEXO IV
+
+DA TAXA DE LICENÇA PARA APROVAÇÃO, LICENCIAMENTO E
+
+REGULARIZAÇÃO DE OBRAS PÚBLICAS OU PARTICULARES, ARRUAMENTOS, PARCELAMENTO DO SOLO URBANO, CONDOMÍNIOS
+
+HORIZONTAIS E VERTICAIS, HABITE-SE E TERMO DE VERIFICAÇÃO
+
+DE OBRA (1/2) (Alterado pela Lei Complementar nº 160, de 2022)
+
+|  | 1. |  |  | Alvará de construção, reforma e ampliação |  |  | Unidade Taxada |  |  | UFM |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.1 |  |  | Residencial |  |  | Área Construída (m²) |  |  | 0,60 |  |  |
+| 1.2 |  |  | Comercial e/ou Serviços |  |  | Área Construída (m²) |  |  | 0,70 |  |  |
+| 1.3 |  |  | Misto (residencial com comércio e/ou serviços) |  |  | Área Construída (m²) |  |  | 0,90 |  |  |
+| 1.4 |  |  | Industrial |  |  | Área Construída (m²) |  |  | 1,10 |  |  |
+| 1.5 |  |  | Institucional (administrativo e/ou serviço público) |  |  | Área Construída (m²) |  |  | 0,70 |  |  |
+|  | 2. |  |  | Alvará de demolição |  |  | Unidade Taxada |  |  | UFM |  |
+| 2.1 |  |  | Obras diversas |  |  | Área Construída (m²) |  |  | 0,40 |  |  |
+|  | 3. |  |  | Renovação de Alvará de Construção |  |  | Unidade Taxada |  |  | UFM |  |
+| 3.1 |  |  | Residencial |  |  | Área Construída (m²) |  |  | 0,30 |  |  |
+| 3.2 |  |  | Comercial e/ou Serviços |  |  | Área Construída (m²) |  |  | 0,35 |  |  |
+| 3.3 |  |  | Misto (residencial com comércio e/ou serviços) |  |  | Área Construída (m²) |  |  | 0,45 |  |  |
+| 3.4 |  |  | Industrial |  |  | Área Construída (m²) |  |  | 0,55 |  |  |
+| 3.5 |  |  | Institucional (administrativo e/ou serviço público) |  |  | Área Construída (m²) |  |  | 0,70 |  |  |
+|  | 4. |  |  | Regularização de Edificações |  |  |  |  |  |  |  |
+| 4.1 |  |  |  | Edificações em conformidade com a Legislação Urbanística (Edificação |  |  |  |  |  |  |  |
+|  |  |  |  | Conforme) |  |  |  |  |  |  |  |
 
 233
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Será fornecido um “Alvará Especial de Regularização” e serão cobradas as taxas referentes ao Alvará de Construção, além da taxa referente ao Habite-se, com mais 20% (vinte por cento) sobre o valor das duas taxas, sem prejuízo da sanção prevista p elo art.398 deste Código. Edificações em desconformidade com a Legislação Urbanística (Edificação Desconforme) 4.2
+|  |  |  | Será fornecido um “Alvará Especial de Regularização” e serão cobradas as taxas referentes ao Alvará de Construção, além da taxa referente ao Habite-se, com mais 20% (vinte por cento) sobre o valor das duas taxas, sem prejuízo da sanção prevista p elo art.398 deste Código. |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4.2 |  |  |  | Edificações em desconformidade com a Legislação Urbanística (Edificação Desconforme) |  |  |  |  |  |  |
+|  |  |  | Será fornecido um “Alvará Especial de Regularização” onde constarão as observações referentes às condições do imóvel, e serão cobradas as taxas referentes ao Alvará de Construção, além da taxa referente ao Habite-se, acresci do de 100% (cem por cento) sobre o valor das duas taxas, sem prejuízo da sanção prevista pelo art. 398 deste Código. |  |  |  |  |  |  |  |
+|  | 5. |  |  | Habite-se |  |  | Unidade Taxada |  |  | UFM |
+| 5.1 |  |  | Residencial |  |  | Área Construída (m²) |  |  | 0,60 |  |
+| 5.2 |  |  | Comercial e/ou Serviços |  |  | Área Construída (m²) |  |  | 0,70 |  |
+| 5.3 |  |  | Misto (residencial com comércio e/ou serviços) |  |  | Área Construída (m²) |  |  | 0,90 |  |
+| 5.4 |  |  | Industrial |  |  | Área Construída (m²) |  |  | 1,10 |  |
+| 5.5 |  |  | Institucional (administrativo e/ou serviço público) |  |  | Área Construída (m²) |  |  | 0,70 |  |
+|  | 6. |  |  | Autorização para execução de arruamento |  |  | Unidade Taxada |  |  | UFM |
+| 6.1 |  |  | Execução de arruamento com infraestrutura básica |  |  | Metro Linear |  |  | 2,00 |  |
 
-Será fornecido um “Alvará Especial de Regularização” onde constarão as observações referentes às condições do imóvel, e serão cobradas as taxas referentes ao Alvará de Construção, além da taxa referente ao Habite-se, acresci do de 100% (cem por cento) sobre o valor das duas taxas, sem prejuízo da sanção prevista pelo art. 398 deste Código.
+|  | 7. |  | Parcelamento do Solo – Loteamentos |  | Unidade Taxada |  | UFM |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 7.1 |  | Parcelamentos do Solo para fins de Loteamento com área até 20.000m² (2ha). |  | Por Gleba com área até 20.000m² (2ha) |  | 750 |  |
+| 7.2 |  | Parcelamentos do Solo para fins de Loteamento acima de 20.000m² (2ha). |  | Por Gleba com área acima de 20.000m² (2ha) |  | 900 |  |
+|  | 8. |  | Parcelamento do Solo – Desmembramentos |  | Unidade Taxada |  | UFM |
+| 8.1 |  | Parcelamentos do Solo para fins de Desmembramento com área até 20.000m² (2ha). |  | Por Gleba com área até 20.000m² (2ha) |  | 600 |  |
+| 8.2 |  | Parcelamentos do Solo para fins de Desmembramento com área acima de 20.000m² (2ha). |  | Por Gleba com área acima de 20.000m² (2ha) |  | 850 |  |
+|  | 9. |  | Desdobramentos e Remembramentos |  | Unidade Taxada |  | UFM |
 
-5.
-
-Habite-se
-
-Unidade Taxada
-
-UFM
-
-5.1
-
-Residencial
-
-Área Construída (m²)
-
-0,60
-
-5.2
-
-Comercial e/ou Serviços
-
-Área Construída (m²)
-
-0,70
-
-5.3
-
-Misto (residencial com comércio e/ou serviços)
-
-Área Construída (m²)
-
-0,90
-
-5.4
-
-Industrial
-
-Área Construída (m²)
-
-1,10
-
-5.5
-
-Institucional público)
-
-serviço Área Construída (m²)
-
-0,70
-
-6.
-
-Autorização para execução de arruamento
-
-6.1
-
-Execução de arruamento com infraestrutura Metro Linear básica
-
-2,00
-
-7.
-
-Parcelamento do Solo – Loteamentos
-
-Unidade Taxada
-
-UFM
-
-Parcelamentos do Solo para fins de
-
-Por Gleba com área até 750 20.000m² (2ha)
-
-7.1
-
-7.2
-
-(administrativo
-
-e/ou
-
-Unidade Taxada
-
-Loteamento com área até 20.000m² (2ha).
-
-Parcelamentos do Solo para fins de Loteamento Por Gleba acima de 20.000m² (2ha). acima de
-
-com
-
-UFM
-
-área 900
-
-20.000m² (2ha) 8.
-
-Parcelamento do Solo – Desmembramentos
-
-8.1
-
-Parcelamentos do Solo para fins Desmembramento com área até 20.000m² (2ha).
-
-Unidade Taxada de
-
-Por Gleba com área até 600 20.000m² (2ha)
-
-8.2
-
-Parcelamentos do Solo para fins de Por Gleba com Desmembramento com área acima de 20.000m² acima de (2ha). 20.000m² (2ha)
-
-9.
-
-Desdobramentos e Remembramentos 234
-
-UFM
-
-Unidade Taxada
-
-área 850 UFM
+234
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-9.1
+| 9.1 |  | Desdobramento (Subdivisão) ou Remembramento (Junção) de lotes urbanos. |  | Taxa Única para lotes com área até 500m² |  | 105 |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Taxa Única para lotes com área acima de 500m² |  | 150 |  |
+| 9.2 |  | Desdobramento (Subdivisão) ou Remembramento (Junção) de Glebas. |  | Taxa Única para Glebas com área até 20.000m² (2ha) |  | 230 |  |
+|  |  |  |  | Taxa Única para Glebas com área acima de 20.000m² (2ha) |  | 350 |  |
+|  | 10. |  | Condomínios Horizontais |  | Unidade Taxada |  | UFM |
+| 10.1 |  | Condomínio Urbanístico |  | Condomínios com área total até 20.000m² (2ha) |  | 950 |  |
+|  |  |  |  | Condomínios com área total acima de 20.000m² (2ha) |  | 1450 |  |
+| 10.2 |  | Condomínio de Lotes |  | Condomínios com área total até 20.000m² (2ha) |  | 950 |  |
+|  |  |  |  | Condomínios com área total acima de 20.000m² (2ha) |  | 1450 |  |
+|  | 11. |  | Termo de Verificação de Obras |  | Unidade Taxada |  | UFM |
+| 11.1 |  | Loteamentos, Desmembramentos, Condomínios de Lotes, Condomínios Urbanísticos |  | TAXA ÚNICA |  | 500,00 |  |
+|  | 12. |  | Consulta Prévia e Aprovação de Projetos |  | Unidade Taxada |  | UFM |
+| 12.1 |  | Análise e Aprovação Prévia de Projetos Arquitetônicos |  | TAXA ÚNICA |  | 250 |  |
+| 12.2 |  | Consulta Prévia para aprovação de parcelamento do solo e/ou projetos urbanísticos |  | TAXA ÚNICA |  | 250 |  |
 
-9.2
+ANEXO V
 
-10.
+DA TAXA DE LICENÇA PARA OCUPAÇÃO DO SOLO NAS VIAS E
 
-Desdobramento (Subdivisão) Remembramento (Junção) de lotes urbanos.
-
-Taxa Única para lotes 105 ou com área até 500m² Taxa Única para lotes 150 com área acima de 500m² Taxa Única para Glebas com área até 20.000m² 230 (2ha)
-
-Desdobramento (Subdivisão) ou Remembramento (Junção) de Glebas.
-
-Taxa Única para Glebas com área acima de 350 20.000m² (2ha)
-
-Condomínios Horizontais
-
-Unidade Taxada
-
-UFM
-
-Condomínios com área 950 total até 20.000m² (2ha) 10.1 Condomínio Urbanístico
-
-Condomínios com área total acima de 20.000m² 1450 (2ha) Condomínios com área 950 total até 20.000m² (2ha)
-
-10.2 Condomínio de Lotes
-
-Condomínios com área total acima de 20.000m² 1450 (2ha)
-
-11.
-
-Unidade Taxada
-
-UFM
-
-Condomínios TAXA ÚNICA
-
-500,00
-
-Termo de Verificação de Obras Loteamentos, Desmembramentos,
-
-11.1 Condomínios Urbanísticos
-
-de
-
-Lotes,
-
-12.
-
-Consulta Prévia e Aprovação de Projetos
-
-Unidade Taxada
-
-UFM
-
-12.1
-
-Análise e Aprovação Prévia de Projetos TAXA ÚNICA Arquitetônicos
-
-250
-
-12.2
-
-Consulta Prévia para aprovação de parcelamento TAXA ÚNICA do solo e/ou projetos urbanísticos
-
-250
-
-ANEXO V DA TAXA DE LICENÇA PARA OCUPAÇÃO DO SOLO NAS VIAS E LOGRADOUROS PÚBLICOS (Alterado pela Lei Complementar nº 160, de 2022)
+LOGRADOUROS PÚBLICOS (Alterado pela Lei Complementar nº 160, de 2022)
 
 235
 
-PREFEITURA MUNICIPAL DE MACAPÁ Período de Incidência
+PREFEITURA MUNICIPAL DE MACAPÁ
 
-Unidade taxada
+| 1. | Uso do Solo |  | Período de |  |  | Unidade |  | UFM |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | Incidência |  |  | taxada |  |  |
+| 1.1 | Ocupação de logradouro público – eventos diversos, feiras e similares. | Diária |  |  | Área ocupada (m²) |  |  | 0,05 |
+| 1.2 | Ocupação de logradouro público – parques de diversões e similares. | Mensal |  |  | Área ocupada (m²) |  |  | 0,05 |
+| 1.3 | Ocupação de logradouro público por estabelecimentos comerciais – colocação de mesas e cadeiras. | Anual |  |  | Área ocupada (m²) |  |  | 05,00 |
+| 1.4 | Ocupação de logradouro público por mobiliário para exploração de atividade socioeconômica – trailers e similares. | Anual |  |  | Área ocupada (m²) |  |  | 50,00 |
+| 1.5 | Ocupação de logradouro público por mobiliário para exploração de atividade socioeconômica – barracas, cama-elástica, pula-pula e similares. | Anual |  |  | Área ocupada (m²) |  |  | 10,00 |
+| 1.6 | Ocupação de logradouro público – estacionamentos em vias públicas | Mensal |  |  | Área ocupada (m²) |  |  | 05,00 |
+| 1.7 | Outras formas de ocupação do logradouro público não previstas neste Anexo. | Mensal |  |  | Área ocupada (m²) |  |  | 25,00 |
 
-UFM
+ANEXO VI - LEI COMPLEMENTAR Nº 144/2021-PMM
 
-Ocupação de logradouro público – eventos diversos, feiras e similares.
+|  | TABELA PARA COBRANÇA DA TAXA DE FISCALIZAÇÃO DE |  |
+| --- | --- | --- |
+|  | VEÍCULO DE TRANSPORTE DE PASSAGEIROS |  |
 
-Diária
+|  | ITEM |  |  | DISCRIMINAÇÃO |  |  | UFM/Ano |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 1 |  |  | TAXA DE FISCALIZAÇÃO PARA TÁXI: |  |  |  |  |
+|  |  |  | - taxa de licença |  |  | 20,00 |  |  |
+|  |  |  | - taxa de fiscalização |  |  | 10,00 |  |  |
+|  | 2 |  |  | TAXA DE FISCALIZAÇÃO PARA TRANSPORTE COMPLEMENTAR |  |  |  |  |
+|  |  |  | - taxa de licença |  |  | 30,00 |  |  |
+|  |  |  | - taxa de fiscalização |  |  | 15,00 |  |  |
 
-Área ocupada (m²)
-
-0,05
-
-1.2
-
-Ocupação de logradouro público – parques de diversões e similares.
-
-Mensal
-
-Área ocupada (m²)
-
-0,05
-
-1.3
-
-Ocupação de logradouro público por estabelecimentos comerciais – colocação de mesas e cadeiras.
-
-Anual
-
-Área ocupada (m²)
-
-05,00
-
-1.4
-
-Ocupação de logradouro público por mobiliário para exploração de atividade socioeconômica – trailers e similares.
-
-Anual
-
-Área ocupada (m²)
-
-50,00
-
-1.5
-
-Ocupação de logradouro público por mobiliário para exploração de atividade socioeconômica – barracas, cama-elástica, pula-pula e similares.
-
-Anual
-
-Área ocupada (m²)
-
-10,00
-
-1.6
-
-Ocupação de logradouro público – estacionamentos em vias públicas
-
-Mensal
-
-Área ocupada (m²)
-
-05,00
-
-1.7
-
-Outras formas de ocupação do logradouro público não previstas neste Anexo.
-
-Mensal
-
-Área ocupada (m²)
-
-25,00
-
-1.
-
-Uso do Solo
-
-1.1
-
-ANEXO VI - LEI COMPLEMENTAR Nº 144/2021-PMM TABELA PARA COBRANÇA DA TAXA DE FISCALIZAÇÃO DE VEÍCULO DE TRANSPORTE DE PASSAGEIROS
-
-ITEM DISCRIMINAÇÃO 1
-
-UFM/Ano
-
-TAXA DE FISCALIZAÇÃO PARA TÁXI: - taxa de licença
-
-20,00
-
-- taxa de fiscalização
-
-10,00
-
-TAXA DE FISCALIZAÇÃO PARA TRANSPORTE COMPLEMENTAR - taxa de licença
-
-30,00
-
-- taxa de fiscalização
-
-15,00 236
+236
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-TAXA DE FISCALIZAÇÃO PARA ÔNIBUS: - taxa de licença
+|  | 3 |  |  | TAXA DE FISCALIZAÇÃO PARA ÔNIBUS: |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | - taxa de licença |  | 50,00 |  |
+|  |  |  | - taxa de fiscalização |  | 20,00 |  |
+|  | 4 |  |  | TAXA DE FISCALIZAÇÃO PARA MOTO-TAXI |  |  |
+|  |  |  | - taxa de licença |  | 15,00 |  |
+|  |  |  | - taxa de fiscalização |  | 10,00 |  |
 
-50,00
+|  | TABELA PARA COBRANÇA DOS SERVIÇOS ADMINISTRATIVOS E |  |
+| --- | --- | --- |
+|  | DE TRÂNSITO DA COMPANHIA DE TRÂNSITO E TRANSPORTE DE |  |
+|  | MACAPÁ |  |
 
-- taxa de fiscalização
-
-20,00
-
-TAXA DE FISCALIZAÇÃO PARA MOTO-TAXI - taxa de licença
-
-15,00
-
-- taxa de fiscalização
-
-10,00
-
-TABELA PARA COBRANÇA DOS SERVIÇOS ADMINISTRATIVOS E DE TRÂNSITO DA COMPANHIA DE TRÂNSITO E TRANSPORTE DE MACAPÁ
-
-ESPECIFICAÇÃO DOS SERVIÇOS
-
-QTDE
-
-Preços Administrativos
-
-UFM
-
-Taxa de Cópia de aviso de recebimento de notificação de infração
-
-Taxa de Cópia de recebimento de notificação de penalidade
-
-Taxa de cópia de Auto de infração
-
-Taxa de cópia de defesa prévia
-
-Taxa de cópia de recurso da jari
-
-Taxa de cópia de formulário de defesa de penalidade
-
-Taxa de cópia de formulário de defesa de autuação
-
-Taxa de impressão de consulta do sistema de informação
-
-Taxa de impressão de requerimento indicação de real condutor
-
-Taxa de impressão de requerimento para ressarcimento de multa
+| ESPECIFICAÇÃO DOS SERVIÇOS Preços Administrativos | QTDE UFM |
+| --- | --- |
+| Taxa de Cópia de aviso de recebimento de notificação de infração | 1 |
+| Taxa de Cópia de recebimento de notificação de penalidade | 1 |
+| Taxa de cópia de Auto de infração | 1 |
+| Taxa de cópia de defesa prévia | 2 |
+| Taxa de cópia de recurso da jari | 2 |
+| Taxa de cópia de formulário de defesa de penalidade | 1 |
+| Taxa de cópia de formulário de defesa de autuação | 1 |
+| Taxa de impressão de consulta do sistema de informação | 1 |
+| Taxa de impressão de requerimento indicação de real condutor | 1 |
+| Taxa de impressão de requerimento para ressarcimento de multa | 1 |
 
 237
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Taxa de impressão de histórico de multa (geral)
+| Taxa de impressão de histórico de multa (geral) | 2 |
+| --- | --- |
+| Taxa de impressão de foto de infração de transito ampliada | 2 |
+| Taxa de impressão de declaração de nada consta | 2 |
+| Taxa de Edital de tomada de preço | 19 |
+| Taxa de Edital de concorrência pública | 38 |
+| Taxa de requerimento | 5 |
+| Taxa de cópia reprográfica ou semelhante de processos (por folha) | 1 |
+| Remoção ou Apreensão de Veículos por Guincho Especificação do serviço |  |
+| Taxa de apreensão de Carro de mão, carroça, bicicleta, charrete, ciclomotor, motoneta, motocicleta, triciclo e quadriculo | 36 |
+| Taxa de apreensão de Automóvel, caminhonete, caminhoneta, micro-ônibus | 55 |
+| Taxa de apreensão de Caminhão, ônibus, caminhão trator, reboque e semi reboque | 460 |
+| Serviço de Transito Especificação dos Serviços |  |
+| Taxa de Interdição e/ou orientação simples de passagem ou via local, sem utilização de agentes e/ou equipamentos em dias uteis. | 7 |
+| Taxa de autorização para utilização de via para trânsitos de veículos de grande porte, bem como carga e descarga de material e de equipamentos ao dia | 28 |
+| Taxa de interdição e/ou orientação simples de passagem ou via local, sem utilização de agentes e/ou equipamentos nos domingos e feriados | 151 |
+| Taxa de interdição e/ou orientação de transito parcial ou total nas vias, locais ou colaterais, com utilização de até 04 (quatro) agentes de trânsitos e equipamentos em um período de até 06 (seis) horas | 346 |
 
-Taxa de impressão de foto de infração de transito ampliada
-
-Taxa de impressão de declaração de nada consta
-
-Taxa de Edital de tomada de preço
-
-19
-
-Taxa de Edital de concorrência pública
-
-38
-
-Taxa de requerimento
-
-Taxa de cópia reprográfica ou semelhante de processos (por folha)
-
-Remoção ou Apreensão de Veículos por Guincho Especificação do serviço Taxa de apreensão de Carro de mão, carroça, bicicleta, charrete, ciclomotor,
-
-36
-
-motoneta, motocicleta, triciclo e quadriculo Taxa de apreensão de Automóvel, caminhonete, caminhoneta, micro-ônibus
-
-55
-
-Taxa de apreensão de Caminhão, ônibus, caminhão trator, reboque e semi
-
-460
-
-reboque Serviço de Transito Especificação dos Serviços Taxa de Interdição e/ou orientação simples de passagem ou via local, sem
-
-utilização de agentes e/ou equipamentos em dias uteis. Taxa de autorização para utilização de via para trânsitos de veículos de
-
-28
-
-grande porte, bem como carga e descarga de material e de equipamentos ao dia Taxa de interdição e/ou orientação simples de passagem ou via local, sem
-
-151
-
-utilização de agentes e/ou equipamentos nos domingos e feriados Taxa de interdição e/ou orientação de transito parcial ou total nas vias, locais ou colaterais, com utilização de até 04 (quatro) agentes de trânsitos e equipamentos em um período de até 06 (seis) horas 238
-
-346
+238
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Taxa de interdição e/ou orientação de transito parcial nas vias, locais ou
-
-770
-
-colaterais, com utilização de até 07 (sete) agentes de trânsitos e equipamentos em um período de até 06 (seis) horas Taxa de interdição e/ou orientação de transito parcial ou total, para obras ou
-
-58
-
-grandes eventos, que se enquadrem nas situações anteriores, com utilização de agentes de trânsitos e equipamentos de segunda a quinta feira, agentes/hora (diurno) Taxa de interdição e/ou de transito parcial ou total, para obras ou grande
-
-75
-
-eventos, que não se enquadrem nas situações anteriores, com utilização de agentes de trânsitos e equipamentos de segunda a quinta feira. Agentes/horas noturna Taxa de interdição e/ou de transito parcial ou total, para obras ou grande
-
-80
-
-eventos, que não se enquadrem nas situações anteriores, com utilização de agentes de trânsitos e equipamentos de sexta, sábado, domingo e feriados. Agentes/horas diurna Taxa de interdição e/ou de transito parcial ou total, para obras ou grande
-
-103
-
-eventos, que não se enquadrem nas situações anteriores, com utilização de agentes de trânsitos e equipamentos de sexta, sábado, domingo e feriados. Agentes/horas noturna Taxa de Apreensão e Custodia Especificação de Serviço Taxa de multa clandestina de motocicleta
-
-454
-
-Taxa de multa clandestina de automóvel
-
-454
-
-Taxa de requerimento
-
-Taxa de liberação
-
-17
-
-Taxa de diária em deposito de carro de mão, carroça, bicicleta, charrete,
-
-ciclomotor, motoneta, motocicleta, triciclo e quadriciclo, valor diário
+| Taxa de interdição e/ou orientação de transito parcial nas vias, locais ou colaterais, com utilização de até 07 (sete) agentes de trânsitos e equipamentos em um período de até 06 (seis) horas | 770 |
+| --- | --- |
+| Taxa de interdição e/ou orientação de transito parcial ou total, para obras ou grandes eventos, que se enquadrem nas situações anteriores, com utilização de agentes de trânsitos e equipamentos de segunda a quinta feira, agentes/hora (diurno) | 58 |
+| Taxa de interdição e/ou de transito parcial ou total, para obras ou grande eventos, que não se enquadrem nas situações anteriores, com utilização de agentes de trânsitos e equipamentos de segunda a quinta feira. Agentes/horas noturna | 75 |
+| Taxa de interdição e/ou de transito parcial ou total, para obras ou grande eventos, que não se enquadrem nas situações anteriores, com utilização de agentes de trânsitos e equipamentos de sexta, sábado, domingo e feriados. Agentes/horas diurna | 80 |
+| Taxa de interdição e/ou de transito parcial ou total, para obras ou grande eventos, que não se enquadrem nas situações anteriores, com utilização de agentes de trânsitos e equipamentos de sexta, sábado, domingo e feriados. Agentes/horas noturna | 103 |
+| Taxa de Apreensão e Custodia Especificação de Serviço |  |
+| Taxa de multa clandestina de motocicleta | 454 |
+| Taxa de multa clandestina de automóvel | 454 |
+| Taxa de requerimento | 5 |
+| Taxa de liberação | 17 |
+| Taxa de diária em deposito de carro de mão, carroça, bicicleta, charrete, ciclomotor, motoneta, motocicleta, triciclo e quadriciclo, valor diário | 8 |
 
 239
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Taxa de diária em deposito de automóvel, caminhoneta, caminhonete, micro-
-
-12
-
-ônibus, valor diário Taxa de diária em deposito de caminhão, ônibus, caminhão trator, reboque
-
-32
-
-ou semi reboque, valor diário Taxa multa de mototaxista
-
-69
-
-Reincidência de clandestino de moto
-
-50
-
-Reincidência de clandestino de automóvel
-
-74
-
-Engenharia de Trânsito Especificação do Serviço Taxa de analise para implantação de sinalização de área do entorno de
-
-70
-
-estabelecimento diversos. Taxa de analise para implantação de faixa de transito em frente de
-
-70
-
-estabelecimento diversos. Taxa de analise para implantação de marcação de área de embarque e
-
-43
-
-desembarque Taxa de analise para implantação de marcação de entrada de garagem
-
-43
-
-Taxa de analise para implantação de marcação de área para carga e descarga
-
-43
-
-Taxa de solicitação de estudo para implantação de lombada
-
-43
-
-Taxa de cópia de projeto de engenharia por folha
-
-Taxa de requerimento
-
-5 Transporte Escolar Especificação do Serviço
-
-Taxa de mudança de categoria
-
-52
-
-Taxa do primeiro emplacamento
-
-52
-
-Taxa do licenciamento anual
-
-52
+| Taxa de diária em deposito de automóvel, caminhoneta, caminhonete, micro- ônibus, valor diário | 12 |
+| --- | --- |
+| Taxa de diária em deposito de caminhão, ônibus, caminhão trator, reboque ou semi reboque, valor diário | 32 |
+| Taxa multa de mototaxista | 69 |
+| Reincidência de clandestino de moto | 50 |
+| Reincidência de clandestino de automóvel | 74 |
+| Engenharia de Trânsito Especificação do Serviço |  |
+| Taxa de analise para implantação de sinalização de área do entorno de estabelecimento diversos. | 70 |
+| Taxa de analise para implantação de faixa de transito em frente de estabelecimento diversos. | 70 |
+| Taxa de analise para implantação de marcação de área de embarque e desembarque | 43 |
+| Taxa de analise para implantação de marcação de entrada de garagem | 43 |
+| Taxa de analise para implantação de marcação de área para carga e descarga | 43 |
+| Taxa de solicitação de estudo para implantação de lombada | 43 |
+| Taxa de cópia de projeto de engenharia por folha | 1 |
+| Taxa de requerimento | 5 |
+| Transporte Escolar Especificação do Serviço |  |
+| Taxa de mudança de categoria | 52 |
+| Taxa do primeiro emplacamento | 52 |
+| Taxa do licenciamento anual | 52 |
 
 240
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Taxa de recolhimento de autorização
+| Taxa de recolhimento de autorização | 52 |
+| --- | --- |
+| Taxa de renovação do recolhimento | 13 |
+| Taxa de 2ª via de documentos diversos | 9 |
+| Taxa de inclusão ou baixa de reserva de domínio | 29 |
+| Taxa de transferência de jurisdição | 25 |
+| Taxa de cadastro de transferência de placa | 79 |
+| Taxa de baixa de veículo, baixa de categoria particular | 65 |
+| Taxa de mudança de proprietário de veículo | 52 |
+| Taxa de vistoria | 39 |
+| Taxa re-vistoria | 39 |
+| Taxa de cadastro de condutor ou auxiliar de transporte escolar | 15 |
+| Taxa de renovação de cadastro de condutor ou auxiliar de transporte escolar | 15 |
+| Taxa de mudança de característica do veículo | 65 |
+| Taxa de cadastramento de autorização – cadastro de veículo | 65 |
+| Taxa de liberação de veículo que realizou transporte escolar não autorizado | 454 |
+| Taxa de cancelamento de cadastro | 10 |
+| Taxa de mensalidade | 22 |
+| Taxa de requerimento | 5 |
+| Taxa de certidão ou atestado | 22 |
+| Taxa de multa | 95 |
+| Taxa de alteração de razão social | 41 |
+| Taxa de liberação de veículo, transporte individual não autorizada | 454 |
+| Taxa de inscrição de publicidade | 4 |
+| Taxa de cadastramento de auxiliar | 13 |
 
-52
-
-Taxa de renovação do recolhimento
-
-13
-
-Taxa de 2ª via de documentos diversos
-
-Taxa de inclusão ou baixa de reserva de domínio
-
-29
-
-Taxa de transferência de jurisdição
-
-25
-
-Taxa de cadastro de transferência de placa
-
-79
-
-Taxa de baixa de veículo, baixa de categoria particular
-
-65
-
-Taxa de mudança de proprietário de veículo
-
-52
-
-Taxa de vistoria
-
-39
-
-Taxa re-vistoria
-
-39
-
-Taxa de cadastro de condutor ou auxiliar de transporte escolar
-
-15
-
-Taxa de renovação de cadastro de condutor ou auxiliar de transporte escolar
-
-15
-
-Taxa de mudança de característica do veículo
-
-65
-
-Taxa de cadastramento de autorização – cadastro de veículo
-
-65
-
-Taxa de liberação de veículo que realizou transporte escolar não autorizado
-
-454
-
-Taxa de cancelamento de cadastro
-
-10
-
-Taxa de mensalidade
-
-22
-
-Taxa de requerimento
-
-Taxa de certidão ou atestado
-
-22
-
-Taxa de multa
-
-95
-
-Taxa de alteração de razão social
-
-41
-
-Taxa de liberação de veículo, transporte individual não autorizada
-
-454
-
-Taxa de inscrição de publicidade
-
-Taxa de cadastramento de auxiliar
-
-13 241
+241
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Taxa de cadastro de condutor auxiliar
-
-13
-
-Taxa de renovação de cadastro de condutor ou auxiliar
-
-13
-
-Serviço de Moto-Taxi Especificação do Serviço Taxa de requerimento
-
-Taxa de mudança de categoria
-
-16
-
-Taxa do primeiro emplacamento
-
-16
-
-Taxa de licenciamento anual
-
-16
-
-Taxa de renovação de recolhimento de permissão
-
-16
-
-Taxa de 2ª via de documentos diversos
-
-Taxa para declaração para isento de tributos
-
-14
-
-Taxa de transferência de autorização
-
-14
-
-Taxa de inclusão ou baixa de reserva de domínio
-
-Taxa de transferência jurisdição
-
-14
-
-Taxa de baixa de veículo
-
-15
-
-Taxa de cópia de inquérito administrativo
-
-Taxa de mudança de proprietário do veículo
-
-Taxa de vistoria
-
-17
-
-Taxa de cadastramento
-
-17
-
-Taxa de liberação de veículo – transporte individual não autorizado
-
-17
-
-Taxa de inclusão de publicidade
-
-10
-
-Taxa de cadastro
-
-17
-
-Taxa de cadastro de condutor auxiliar
-
-13
-
-Taxa de renovação de cadastro de condutor ou auxiliar
-
-13
+| Taxa de cadastro de condutor auxiliar | 13 |
+| --- | --- |
+| Taxa de renovação de cadastro de condutor ou auxiliar | 13 |
+| Serviço de Moto-Taxi Especificação do Serviço |  |
+| Taxa de requerimento | 5 |
+| Taxa de mudança de categoria | 16 |
+| Taxa do primeiro emplacamento | 16 |
+| Taxa de licenciamento anual | 16 |
+| Taxa de renovação de recolhimento de permissão | 16 |
+| Taxa de 2ª via de documentos diversos | 9 |
+| Taxa para declaração para isento de tributos | 14 |
+| Taxa de transferência de autorização | 14 |
+| Taxa de inclusão ou baixa de reserva de domínio | 5 |
+| Taxa de transferência jurisdição | 14 |
+| Taxa de baixa de veículo | 15 |
+| Taxa de cópia de inquérito administrativo | 7 |
+| Taxa de mudança de proprietário do veículo | 7 |
+| Taxa de vistoria | 17 |
+| Taxa de cadastramento | 17 |
+| Taxa de liberação de veículo – transporte individual não autorizado | 17 |
+| Taxa de inclusão de publicidade | 10 |
+| Taxa de cadastro | 17 |
+| Taxa de cadastro de condutor auxiliar | 13 |
+| Taxa de renovação de cadastro de condutor ou auxiliar | 13 |
 
 242
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Serviço de Turismo e Fretamento Especificação de serviço Taxa de requerimento
+| Serviço de Turismo e Fretamento Especificação de serviço |  |
+| --- | --- |
+| Taxa de requerimento | 5 |
+| Taxa de cadastramento de autorização – cadastro de veículo | 5 |
+| Taxa de baixa de veículo | 65 |
+| Taxa de mudança de proprietário de veículo | 52 |
+| Taxa de cancelamento de cadastro | 10 |
+| Taxa de mensalidade | 22 |
+| Taxa de 2 via de documento | 9 |
+| Taxa de multa | 95 |
+| Taxa de alteração de razão social | 41 |
+| Taxa de certidão ou atestado | 22 |
+| Taxa de transferência de jurisdição | 52 |
+| Taxa de liberação | 22 |
+| Taxa de cadastro de transferência de placa | 79 |
+| Taxa de mudança de categoria | 52 |
+| Taxa de primeiro emplacamento | 52 |
+| Taxa licenciamento anual | 52 |
+| Taxa de vistoria | 65 |
+| Taxa de cadastro de condutor auxiliar | 13 |
+| Taxa de renovação de cadastro de condutor ou auxiliar | 13 |
+| Taxa de liberação de veículos que realizou transporte não autorizado | 454 |
+| Serviços de Cargas e Fretamentos Especificação de Serviço |  |
 
-Taxa de cadastramento de autorização – cadastro de veículo
-
-Taxa de baixa de veículo
-
-65
-
-Taxa de mudança de proprietário de veículo
-
-52
-
-Taxa de cancelamento de cadastro
-
-10
-
-Taxa de mensalidade
-
-22
-
-Taxa de 2 via de documento
-
-Taxa de multa
-
-95
-
-Taxa de alteração de razão social
-
-41
-
-Taxa de certidão ou atestado
-
-22
-
-Taxa de transferência de jurisdição
-
-52
-
-Taxa de liberação
-
-22
-
-Taxa de cadastro de transferência de placa
-
-79
-
-Taxa de mudança de categoria
-
-52
-
-Taxa de primeiro emplacamento
-
-52
-
-Taxa licenciamento anual
-
-52
-
-Taxa de vistoria
-
-65
-
-Taxa de cadastro de condutor auxiliar
-
-13
-
-Taxa de renovação de cadastro de condutor ou auxiliar
-
-13
-
-Taxa de liberação de veículos que realizou transporte não autorizado
-
-454
-
-Serviços de Cargas e Fretamentos Especificação de Serviço 243
+243
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-Taxa de requerimento
-
-Taxa de cadastramento de autorização – cadastro de veículo
-
-65
-
-Taxa de baixa de veículo
-
-65
-
-Taxa de mudança de proprietário de veiculo
-
-52
-
-Taxa de cancelamento de cadastro
-
-10
-
-Taxa de mensalidade
-
-22
-
-Taxa de 2ª via de documento
-
-Taxa de multa
-
-95
-
-Taxa de alteração de razão social
-
-39
-
-Taxa de transferência de jurisdição
-
-52
-
-Taxa de certidão ou atestado
-
-Taxa de liberação
-
-22
-
-Taxa de cadastro de transferência de placa
-
-79
-
-Taxa de mudança de categoria
-
-52
-
-Taxa do primeiro emplacamento
-
-52
-
-Taxa de licenciamento anual
-
-52
-
-Taxa de vistoria nos veículos de transporte de cargas com capacidade ate
-
-431
-
-15(quinze) tonelada Taxa de cadastro de condutor auxiliar
-
-13
-
-Taxa de renovação de cadastro de condutor auxiliar
-
-13
-
-Taxa de liberação de veículos que realizou transporte não autorizado
-
-454
+| Taxa de requerimento | 5 |
+| --- | --- |
+| Taxa de cadastramento de autorização – cadastro de veículo | 65 |
+| Taxa de baixa de veículo | 65 |
+| Taxa de mudança de proprietário de veiculo | 52 |
+| Taxa de cancelamento de cadastro | 10 |
+| Taxa de mensalidade | 22 |
+| Taxa de 2ª via de documento | 9 |
+| Taxa de multa | 95 |
+| Taxa de alteração de razão social | 39 |
+| Taxa de transferência de jurisdição | 52 |
+| Taxa de certidão ou atestado | 5 |
+| Taxa de liberação | 22 |
+| Taxa de cadastro de transferência de placa | 79 |
+| Taxa de mudança de categoria | 52 |
+| Taxa do primeiro emplacamento | 52 |
+| Taxa de licenciamento anual | 52 |
+| Taxa de vistoria nos veículos de transporte de cargas com capacidade ate 15(quinze) tonelada | 431 |
+| Taxa de cadastro de condutor auxiliar | 13 |
+| Taxa de renovação de cadastro de condutor auxiliar | 13 |
+| Taxa de liberação de veículos que realizou transporte não autorizado | 454 |
 
 244
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-ANEXO VII – LEI COMPLEMENTAR Nº 144/2021-PMM TABELA DA COBRANÇA DE COLETA DE RESÍDUOS SÓLIDOS URBANO
+ANEXO VII – LEI COMPLEMENTAR Nº 144/2021-PMM
 
-ÁREA DO IMÓVEL RESIDENCIAL (M2)
+TABELA DA COBRANÇA DE COLETA DE RESÍDUOS SÓLIDOS URBANO
 
-COEFICIENTE MENSAL
+| ÁREA DO IMÓVEL RESIDENCIAL (M2) |  | COEFICIENTE |  | VALOR ANUAL (UFM) |
+| --- | --- | --- | --- | --- |
+|  |  | MENSAL |  |  |
+|  |  | (UFM) |  |  |
+| 0.01 a 40,00 | 1,34 |  |  | 16,15 |
+| 40,01 a 70,00 | 2,68 |  |  | 32,24 |
+| 70,01 a 100,00 | 4,03 |  |  | 48,40 |
+| 100,01 a 200,00 | 8,06 |  |  | 96,74 |
+| 200,01 a 300,00 | 13,43 |  |  | 161,24 |
+| 300,01 a 500,00 | 18,81 |  |  | 225,80 |
+| 500,01 a 700,00 | 26,88 |  |  | 322,55 |
+| 700,01 a 1.000,00 | 35,00 |  |  | 419,30 |
+| Acima de 1.000 m2 por 100 m2 ou fração que exceder | 4,03 |  |  | 48,40 |
 
-VALOR ANUAL (UFM)
-
-(UFM) 1,34
-
-16,15
-
-40,01 a 70,00
-
-2,68
-
-32,24
-
-70,01 a 100,00
-
-4,03
-
-48,40
-
-100,01 a 200,00
-
-8,06
-
-96,74
-
-200,01 a 300,00
-
-13,43
-
-161,24
-
-300,01 a 500,00
-
-18,81
-
-225,80
-
-500,01 a 700,00
-
-26,88
-
-322,55
-
-700,01 a 1.000,00
-
-35,00
-
-419,30
-
-100 m2 ou fração que 4,03
-
-48,40
-
-0.01 a 40,00
-
-Acima de 1.000 m2 por
-
-exceder
-
-ÁREA
-
-DO
-
-NÃO
-
-RESIDENCIAL
-
-(M2)
-
-IMÓVEL
-
-COEFICIENTE MENSAL
-
-VALOR ANUAL (UFM)
-
-0,01 a 30,00
-
-4,03
-
-48,40
-
-30,01 a 50,00
-
-8,06
-
-96,74
-
-50,01 a 100,00
-
-10,75
-
-129,00
+|  | ÁREA DO IMÓVEL |  | COEFICIENTE MENSAL | VALOR ANUAL (UFM) |
+| --- | --- | --- | --- | --- |
+|  | NÃO RESIDENCIAL |  |  |  |
+|  | (M2) |  |  |  |
+| 0,01 a 30,00 |  |  | 4,03 | 48,40 |
+| 30,01 a 50,00 |  |  | 8,06 | 96,74 |
+| 50,01 a 100,00 |  |  | 10,75 | 129,00 |
 
 245
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-100,01 a 200,00
+| 100,01 a 200,00 | 13,43 | 161,24 |
+| --- | --- | --- |
+| 200,01 a 300,00 | 16,12 | 193,49 |
+| 300,01 a 500,00 | 21,50 | 258,05 |
+| 500,01 a 700,00 | 26,88 | 322,55 |
+| 700,01 a 1.000,00 | 37,62 | 451,54 |
+| Acima de 1.000 m² por 100 m² ou fração que exceder | 5,37 | 64,50 |
 
-13,43
-
-161,24
-
-200,01 a 300,00
-
-16,12
-
-193,49
-
-300,01 a 500,00
-
-21,50
-
-258,05
-
-500,01 a 700,00
-
-26,88
-
-322,55
-
-700,01 a 1.000,00
-
-37,62
-
-451,54
-
-5,37
-
-64,50
-
-Acima de 1.000 m² por 100 m² ou fração que exceder ÁREA
-
-DE
-
-IMÓVEL COEFICIENTE
-
-VALOR ANUAL (UFM)
-
-TERRITORIAL
-
-MENSAL
-
-0,01 a 200,00
-
-1,34
-
-16,15
-
-200,01 a 300,00
-
-4,03
-
-32,24
-
-300,01 a 400,00
-
-8,06
-
-96,74
-
-400,01 a 600,00
-
-13,43
-
-161,24
-
-600,01 a 1.000,00
-
-26,88
-
-322,55
+|  | ÁREA DE IMÓVEL |  |  | COEFICIENTE |  | VALOR ANUAL (UFM) |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | TERRITORIAL |  |  | MENSAL |  |  |
+| 0,01 a 200,00 |  |  | 1,34 |  |  | 16,15 |
+| 200,01 a 300,00 |  |  | 4,03 |  |  | 32,24 |
+| 300,01 a 400,00 |  |  | 8,06 |  |  | 96,74 |
+| 400,01 a 600,00 |  |  | 13,43 |  |  | 161,24 |
+| 600,01 a 1.000,00 |  |  | 26,88 |  |  | 322,55 |
 
 ANEXO VIII – LEI COMPLEMENTAR Nº 144/2021-PMM
 
 TABELA PARA COBRANÇA DA TAXA DE EXPEDIENTE
 
-ESPECIFICAÇÕES
-
-UFM
-
-I – EXPEDIENTE Atualização Cadastral – Abertura ou Transferência
-
-12
-
-Emissão de declarações e documentos técnicos, por documento
-
-a) Emissão de Termo de Cessão de Uso
+|  | ESPECIFICAÇÕES |  |  | UFM |  |
+| --- | --- | --- | --- | --- | --- |
+|  | I – EXPEDIENTE |  |  |  |  |
+| Atualização Cadastral – Abertura ou Transferência |  |  | 12 |  |  |
+| Emissão de declarações e documentos técnicos, por documento |  |  |  |  |  |
+| a) Emissão de Termo de Cessão de Uso |  |  | 12 |  |  |
 
 246
 
-12
-
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-b) Requerimento
+| b) Requerimento | 5 |
+| --- | --- |
+| Emissão de Certidões (por documento) |  |
+| a) Declaração de Qualquer Natureza | 10 |
+| b) Desarquivamento de Processo | 9 |
+| Segunda Via de Documentos e Licenças (por cada reemissão) |  |
+| Taxa de Serviço de limpeza em feiras, mercados e equivalentes. | 7 |
+| Atualização Cadastral – Abertura ou Transferência | 12 |
+| a) Emissão de declarações e documentos técnicos, por documento | 5 |
+| b) Emissão de Termo de Cessão de Uso | 12 |
+| c) Requerimento | 5 |
+| d) Emissão de Certidões (por documento) | 12 |
+| e) Declaração de Qualquer Natureza | 10 |
+| f) Desarquivamento de Processo | 9 |
+| g) Segunda Via de Documentos e Licenças (por cada reemissão) | 7 |
+| h) Taxa de Serviço de limpeza em feiras, mercados e equivalentes. | 7 |
+| i) Atualização Cadastral – Abertura ou Transferência | 12 |
 
-Emissão de Certidões (por documento)
+ANEXO IX
 
-a) Declaração de Qualquer Natureza
+DA TAXA DE SERVIÇOS DIVERSOS (1/2) (Alterado pela Lei Complementar nº 160, de 2022)
 
-10
-
-b) Desarquivamento de Processo
-
-Segunda Via de Documentos e Licenças (por cada reemissão) Taxa de Serviço de limpeza em feiras, mercados e equivalentes.
-
-Atualização Cadastral – Abertura ou Transferência
-
-12
-
-a) Emissão de declarações e documentos técnicos, por documento
-
-b) Emissão de Termo de Cessão de Uso
-
-12
-
-c) Requerimento
-
-d) Emissão de Certidões (por documento)
-
-12
-
-e) Declaração de Qualquer Natureza
-
-10
-
-f) Desarquivamento de Processo
-
-g) Segunda Via de Documentos e Licenças (por cada reemissão)
-
-h) Taxa de Serviço de limpeza em feiras, mercados e equivalentes.
-
-i) Atualização Cadastral – Abertura ou Transferência
-
-12
-
-ANEXO IX DA TAXA DE SERVIÇOS DIVERSOS (1/2) (Alterado pela Lei Complementar nº 160, de 2022) 1.
-
-Apreensão e diárias de animais
-
-1.1
-
-Animais de pequeno porte
-
-1.1.1
-
-Apreensão – por animal
-
-1.2
-
-Animais de médio porte
-
-1.2.1
-
-Apreensão
-
-UFM
-
-40,00
-
-60,00
+|  | 1. |  |  | Apreensão e diárias de animais |  |  | UFM |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.1 |  |  | Animais de pequeno porte |  |  |  |  |  |
+| 1.1.1 |  |  | Apreensão – por animal |  |  | 40,00 |  |  |
+| 1.2 |  |  | Animais de médio porte |  |  |  |  |  |
+| 1.2.1 |  |  | Apreensão |  |  | 60,00 |  |  |
 
 247
 
-PREFEITURA MUNICIPAL DE MACAPÁ 1.2.2
-
-Diárias – por dia
-
-1.3
-
-Animais de grande porte
-
-1.3.1
-
-Apreensão
-
-80,00
-
-1.3.2
-
-Diárias – por dia
-
-20,00
-
-2.
-
-Apreensão de bens móveis e semoventes
-
-UFM
-
-2.1
-
-Mercadorias ou objetos de quaisquer espécies
-
-2.1.1
-
-Apreensão até 50 kg – por apreensão
-
-40,00
-
-2.1.2
-
-Apreensão de mercadorias ou objetos excedente a 50 kg – por kg excedente
-
-2,00
-
-2.2
-
-Diárias para mercadorias ou objetos apreendidos – por dia – quilo (kg)
-
-2.2.1
-
-Até 50 kg
-
-40,00
-
-2.2.2
-
-Mercadorias ou objetos excedentes a 50 kg – por quilo (kg)
-
-10,00
-
-3.
-
-Instalação e utilização de máquinas e motores
-
-UFM
-
-3.1
-
-Motores
-
-3.1.1
-
-Potência até 10HP, por instalação
-
-10,00
-
-3.1.2
-
-Potência até 20HP, por instalação
-
-20,00
-
-3.1.3
-
-Potência até 50HP, por instalação
-
-50,00
-
-3.1.4
-
-Potência até 100HP, por instalação
-
-100,00
-
-3.1.5
-
-Potência acima de 100HP – por instalação
-
-200,00
-
-3.2
-
-Instalação de guindastes e elevadores por toneladas ou fração, por unidade
-
-40,00
-
-3.3
-
-Instalação de fornos, fornalhas ou caldeiras, por unidade
-
-30,00
-
-3.4
-
-Instalação de máquinas em geral não especificadas acima
-
-20,00
-
-4.
-
-Abate de animais sujeitos a fiscalização sanitária
-
-UFM
-
-4.1
-
-Ovino, caprino, suíno – por abate – por animal
-
-30,00
-
-4.2
-
-Aves – até 50 víveres
-
-10,00
-
-4.3
-
-Aves – aves abatidas excedentes a 50 víveres – por lote de 50
-
-2,00
-
-5.
-
-Cemitérios
-
-UFM
-
-5.1
-
-Sepultamento
-
-5.1.1
-
-Sepultamento
-
-20,00
-
-5.1.2
-
-Sepultamento em gaveta comunitária construída
-
-25,00
-
-10,00
+PREFEITURA MUNICIPAL DE MACAPÁ
+
+| 1.2.2 |  |  | Diárias – por dia |  |  | 10,00 |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.3 |  |  | Animais de grande porte |  |  |  |  |  |
+| 1.3.1 |  |  | Apreensão |  |  | 80,00 |  |  |
+| 1.3.2 |  |  | Diárias – por dia |  |  | 20,00 |  |  |
+|  | 2. |  |  | Apreensão de bens móveis e semoventes |  |  | UFM |  |
+| 2.1 |  |  | Mercadorias ou objetos de quaisquer espécies |  |  |  |  |  |
+| 2.1.1 |  |  | Apreensão até 50 kg – por apreensão |  |  | 40,00 |  |  |
+| 2.1.2 |  |  | Apreensão de mercadorias ou objetos excedente a 50 kg – por kg excedente |  |  | 2,00 |  |  |
+| 2.2 |  |  | Diárias para mercadorias ou objetos apreendidos – por dia – quilo (kg) |  |  |  |  |  |
+| 2.2.1 |  |  | Até 50 kg |  |  | 40,00 |  |  |
+| 2.2.2 |  |  | Mercadorias ou objetos excedentes a 50 kg – por quilo (kg) |  |  | 10,00 |  |  |
+|  | 3. |  |  | Instalação e utilização de máquinas e motores |  |  | UFM |  |
+| 3.1 |  |  | Motores |  |  |  |  |  |
+| 3.1.1 |  |  | Potência até 10HP, por instalação |  |  | 10,00 |  |  |
+| 3.1.2 |  |  | Potência até 20HP, por instalação |  |  | 20,00 |  |  |
+| 3.1.3 |  |  | Potência até 50HP, por instalação |  |  | 50,00 |  |  |
+| 3.1.4 |  |  | Potência até 100HP, por instalação |  |  | 100,00 |  |  |
+| 3.1.5 |  |  | Potência acima de 100HP – por instalação |  |  | 200,00 |  |  |
+| 3.2 |  |  | Instalação de guindastes e elevadores por toneladas ou fração, por unidade |  |  | 40,00 |  |  |
+| 3.3 |  |  | Instalação de fornos, fornalhas ou caldeiras, por unidade |  |  | 30,00 |  |  |
+| 3.4 |  |  | Instalação de máquinas em geral não especificadas acima |  |  | 20,00 |  |  |
+|  | 4. |  |  | Abate de animais sujeitos a fiscalização sanitária |  |  | UFM |  |
+| 4.1 |  |  | Ovino, caprino, suíno – por abate – por animal |  |  | 30,00 |  |  |
+| 4.2 |  |  | Aves – até 50 víveres |  |  | 10,00 |  |  |
+| 4.3 |  |  | Aves – aves abatidas excedentes a 50 víveres – por lote de 50 |  |  | 2,00 |  |  |
+|  | 5. |  |  | Cemitérios |  |  | UFM |  |
+| 5.1 |  |  | Sepultamento |  |  |  |  |  |
+| 5.1.1 |  |  | Sepultamento |  |  | 20,00 |  |  |
+| 5.1.2 |  |  | Sepultamento em gaveta comunitária construída |  |  | 25,00 |  |  |
 
 248
 
-PREFEITURA MUNICIPAL DE MACAPÁ 5.1.3
-
-Reabertura de Cova
-
-20,00
-
-5.2
-
-Perpetuidade
-
-5.2.1
-
-De sepultura
-
-60,00
-
-5.2.2
-
-De nicho
-
-20,00
-
-5.3
-
-Exumação
-
-5.3.1
-
-Com rebaixamento em sepultura
-
-40,00
-
-5.3.2
-
-Sem rebaixamento em sepultura
-
-30,00
-
-5.4
-
-Diversos
-
-5.4.1
-
-Autorização para construção de jazigo
-
-40,00
-
-5.4.2
-
-Transferência de Título de Perpetuidade
-
-40,00
-
-5.5
-
-Uso de Capelas – Velório
-
-30,00
-
-5.6
-
-Entrada e saída de ossos
-
-30,00
-
-5.7
-
-Construção de catacumbas, mausoléus e outras obras congêneres (toldos, telas de alambrados e capelas envidraçadas)
-
-30,00
-
-5.8
-
-Emissão de Declaração de Sepultamento
-
-15,00
-
-5.9
-
-Emissão de Termo de Cessão de Lote
-
-15,00
-
-6.
-
-Demarcação de Lotes
-
-UFM
-
-6.1
-
-Por Lote com área até 500 m² - Taxa Única
-
-40,00
-
-6.2
-
-Por Lote com área acima de 500 m² - Taxa Única
-
-90,00
-
-7.
-
-Convalidação de Memorial Descritivo de Imóveis
-
-UFM
-
-7.1
-
-Por imóvel com área até 1.000 m² - Taxa Única
-
-120,00
-
-7.2
-
-Por imóvel com área acima de 1.000 m² - Taxa Única
-
-250,00
-
-8.
-
-Cadastro Técnico Imobiliário (Fundiário)
-
-UFM
-
-8.1
-
-Transferência de Cadastro (TCI), por imóvel
-
-35,00
-
-8.2
-
-Abertura de Boletim de Cadastro (BCI), por imóvel
-
-35,00
-
-8.3
-
-Emissão de Declaração de Características do Imóvel (DCI), por imóvel
-
-35,00
-
-8.4
-
-Emissão de Planta Cadastral, por imóvel
-
-70,00
-
-9.
-
-Emissão de declarações ou documentos técnicos
-
-UFM
-
-9.1
-
-Documentos técnicos não especificados, por documento
-
-25,00
-
-9.2
-
-Certidão de Informações Técnicas
-
-50,00
+PREFEITURA MUNICIPAL DE MACAPÁ
+
+| 5.1.3 |  |  | Reabertura de Cova |  |  | 20,00 |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 5.2 |  |  | Perpetuidade |  |  |  |  |  |
+| 5.2.1 |  |  | De sepultura |  |  | 60,00 |  |  |
+| 5.2.2 |  |  | De nicho |  |  | 20,00 |  |  |
+| 5.3 |  |  | Exumação |  |  |  |  |  |
+| 5.3.1 |  |  | Com rebaixamento em sepultura |  |  | 40,00 |  |  |
+| 5.3.2 |  |  | Sem rebaixamento em sepultura |  |  | 30,00 |  |  |
+| 5.4 |  |  | Diversos |  |  |  |  |  |
+| 5.4.1 |  |  | Autorização para construção de jazigo |  |  | 40,00 |  |  |
+| 5.4.2 |  |  | Transferência de Título de Perpetuidade |  |  | 40,00 |  |  |
+| 5.5 |  |  | Uso de Capelas – Velório |  |  | 30,00 |  |  |
+| 5.6 |  |  | Entrada e saída de ossos |  |  | 30,00 |  |  |
+| 5.7 |  |  | Construção de catacumbas, mausoléus e outras obras congêneres (toldos, telas de alambrados e capelas envidraçadas) |  |  | 30,00 |  |  |
+| 5.8 |  |  | Emissão de Declaração de Sepultamento |  |  | 15,00 |  |  |
+| 5.9 |  |  | Emissão de Termo de Cessão de Lote |  |  | 15,00 |  |  |
+|  | 6. |  |  | Demarcação de Lotes |  |  | UFM |  |
+| 6.1 |  |  | Por Lote com área até 500 m² - Taxa Única |  |  | 40,00 |  |  |
+| 6.2 |  |  | Por Lote com área acima de 500 m² - Taxa Única |  |  | 90,00 |  |  |
+|  | 7. |  |  | Convalidação de Memorial Descritivo de Imóveis |  |  | UFM |  |
+| 7.1 |  |  | Por imóvel com área até 1.000 m² - Taxa Única |  |  | 120,00 |  |  |
+| 7.2 |  |  | Por imóvel com área acima de 1.000 m² - Taxa Única |  |  | 250,00 |  |  |
+|  | 8. |  |  | Cadastro Técnico Imobiliário (Fundiário) |  |  | UFM |  |
+| 8.1 |  |  | Transferência de Cadastro (TCI), por imóvel |  |  | 35,00 |  |  |
+| 8.2 |  |  | Abertura de Boletim de Cadastro (BCI), por imóvel |  |  | 35,00 |  |  |
+| 8.3 |  |  | Emissão de Declaração de Características do Imóvel (DCI), por imóvel |  |  | 35,00 |  |  |
+| 8.4 |  |  | Emissão de Planta Cadastral, por imóvel |  |  | 70,00 |  |  |
+|  | 9. |  |  | Emissão de declarações ou documentos técnicos |  |  | UFM |  |
+| 9.1 |  |  | Documentos técnicos não especificados, por documento |  |  | 25,00 |  |  |
+| 9.2 |  |  | Certidão de Informações Técnicas |  |  | 50,00 |  |  |
 
 249
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-ANEXO X – TABELA PARA COBRANÇA DA CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA (Alterado pela Lei Complementar nº 159, de 2022) TABELA PARA COBRANÇAS DA CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA AIMÓVEL COM LIGAÇÃO REGULAR DE ENERGIA ELÉTRICA 1CLASSE RESIDENCIAL URBANA E RURAL
+ANEXO X –
 
-GRUPO
+TABELA PARA COBRANÇA DA CONTRIBUIÇÃO PARA O CUSTEIO
 
-FAIXA POR KWH MÊS
+DO SERVIÇO DE ILUMINAÇÃO PÚBLICA
 
-Alíquota (% da TEIP)
+(Alterado pela Lei Complementar nº 159, de 2022)
 
-1º
-
-<30
-
-0,00%
-
-2º
-
-31-50
-
-0,00%
-
-3º
-
-51-100
-
-1,70%
-
-4º
-
-101-200
-
-3,70%
-
-5º
-
-201-300
-
-5,70%
-
-6º
-
-301-400
-
-7,30%
-
-7º
-
-401-500
-
-9,00%
-
-8º
-
-501-600
-
-9,80%
-
-9º
-
-601-750
-
-11,00%
-
-10º
-
-751-1000
-
-12,20%
-
-11º
-
->1000
-
-14,20%
-
-2 ª CLASSE - PODER PÚBLICO E SERVIÇO PÚBLICO GRUPO
-
-FAIXA POR KWH MÊS
-
-Alíquota(% da TEIP)
-
-1º
-
-<200
-
-10,20%
+| TABELA PARA COBRANÇAS DA CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA |  |  |
+| --- | --- | --- |
+| A- IMÓVEL COM LIGAÇÃO REGULAR DE ENERGIA ELÉTRICA |  |  |
+| 1- CLASSE RESIDENCIAL URBANA E RURAL |  |  |
+| GRUPO | FAIXA POR KWH MÊS | Alíquota (% da TEIP) |
+| 1º | &lt;30 | 0,00% |
+| 2º | 31-50 | 0,00% |
+| 3º | 51-100 | 1,70% |
+| 4º | 101-200 | 3,70% |
+| 5º | 201-300 | 5,70% |
+| 6º | 301-400 | 7,30% |
+| 7º | 401-500 | 9,00% |
+| 8º | 501-600 | 9,80% |
+| 9º | 601-750 | 11,00% |
+| 10º | 751-1000 | 12,20% |
+| 11º | &gt;1000 | 14,20% |
+| 2 ª CLASSE - PODER PÚBLICO E SERVIÇO PÚBLICO |  |  |
+| GRUPO | FAIXA POR KWH MÊS | Alíquota(% da TEIP) |
+| 1º | &lt;200 | 10,20% |
 
 250
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-2º
+| 2º | 201-600 | 13,40% |
+| --- | --- | --- |
+| 3º | &gt;600 | 20,40% |
+| 3 ª CLASSE - COMERCIAL, SERVIÇOS E OUTROS |  |  |
+| GRUPO | FAIXA POR KWH MÊS | Alíquota(% da TEIP) |
+| 1º | &lt;100 | 6,90% |
+| 2º | 101-200 | 8,10% |
+| 3º | 201-300 | 9,80% |
+| 4º | 301-400 | 11,00% |
+| 5º | 401-500 | 12,20% |
+| 6º | 501-600 | 15,10% |
+| 7º | 601-750 | 17,50% |
+| 8º | 751-1000 | 19,50% |
+| 9º | &gt;100 | 20,80% |
+| 4 ª CLASSE - INDUSTRIAL |  |  |
+| GRUPO | FAIXA POR KWH MÊS | Alíquota(% da TEIP) |
+| 1º | &lt;5000 | 13,40% |
+| 2º | 5001-20000 | 26,90% |
+| 3º | 20001-50000 | 40,30% |
+| 4º | 50001-110000 | 69,20% |
+| 5º | &gt;110000 | 134,40% |
+| B - IMÓVEL NÃO DOTADO DE LIGAÇÃO REGULAR DE ENERGIA ELÉTRICA |  |  |
+| Por metro Linear de testada limítrofe |  | Alíquota (%TB4a) |
+|  |  | 0,81% |
 
-201-600
+TEIP: Tarifa Convencional de Iluminação Pública
 
-13,40%
+TB4a: Tarifa Convêncional do Subgrupo B4a
 
-3º
-
->600
-
-20,40%
-
-3 ª CLASSE - COMERCIAL, SERVIÇOS E OUTROS GRUPO
-
-FAIXA POR KWH MÊS
-
-Alíquota(% da TEIP)
-
-1º
-
-<100
-
-6,90%
-
-2º
-
-101-200
-
-8,10%
-
-3º
-
-201-300
-
-9,80%
-
-4º
-
-301-400
-
-11,00%
-
-5º
-
-401-500
-
-12,20%
-
-6º
-
-501-600
-
-15,10%
-
-7º
-
-601-750
-
-17,50%
-
-8º
-
-751-1000
-
-19,50%
-
-9º
-
->100
-
-20,80%
-
-4 ª CLASSE - INDUSTRIAL GRUPO
-
-FAIXA POR KWH MÊS
-
-Alíquota(% da TEIP)
-
-1º
-
-<5000
-
-13,40%
-
-2º
-
-5001-20000
-
-26,90%
-
-3º
-
-20001-50000
-
-40,30%
-
-4º
-
-50001-110000
-
-69,20%
-
-5º
-
->110000
-
-134,40%
-
-B - IMÓVEL NÃO DOTADO DE LIGAÇÃO REGULAR DE ENERGIA ELÉTRICA
-
-Por metro Linear de testada limítrofe
-
-Alíquota (%TB4a) 0,81%
-
-TEIP: Tarifa Convencional de Iluminação Pública TB4a: Tarifa Convêncional do Subgrupo B4a 251
+251
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-ANEXO XI - LISTA DE SERVIÇOS DA LEI COMPLEMENTAR DE Nº 144/2021
+ANEXO XI - LISTA DE SERVIÇOS DA LEI COMPLEMENTAR DE Nº
 
-Cód
+144/2021
 
-ATIVIDADES
+| Cód | ATIVIDADES | Alíq. |
+| --- | --- | --- |
+| 1 | SERVIÇOS DE INFORMÁTICA E CONGÊNERES |  |
+| 1.01 | Análise e desenvolvimento de sistemas | 5% |
+| 1.02 | Programação | 5% |
+| 1.03 | Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres. | 5% |
+| 1.04 | Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres. | 5% |
+| 1.05 | Licenciamento ou cessão de direito de uso de programas de computação | 5% |
+| 1.06 | Assessoria e consultoria em informática | 5% |
+| 1.07 | Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados | 5% |
+| 1.08 | Planejamento, confecção, manutenção e atualização de páginas eletrônicas | 5% |
+| 1.09 | Disponibilização, sem cessão definitiva, de conteúdo de áudio, vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de | 5% |
 
-Alíq.
-
-SERVIÇOS DE INFORMÁTICA E CONGÊNERES
-
-1.01
-
-Análise e desenvolvimento de sistemas
-
-5%
-
-1.02
-
-Programação
-
-5%
-
-1.03
-
-Processamento, armazenamento ou hospedagem de dados, textos, 5% imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres.
-
-1.04
-
-Elaboração de programas de computadores, inclusive de jogos 5% eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres.
-
-1.05
-
-Licenciamento ou cessão de direito de uso de programas de 5% computação
-
-1.06
-
-Assessoria e consultoria em informática
-
-1.07
-
-Suporte
-
-técnico
-
-em
-
-informática,
-
-5% inclusive
-
-instalação, 5%
-
-configuração e manutenção de programas de computação e bancos de dados 1.08
-
-Planejamento, confecção, manutenção e atualização de páginas 5% eletrônicas
-
-1.09
-
-Disponibilização, sem cessão definitiva, de conteúdo de áudio, 5% vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de 252
+252
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-conteúdos pelas prestadoras de Serviço de Acesso Condicionado, de que trata a Lei no 12.485, de 12 de setembro de 2011, sujeita ao ICMS). 2
-
-SERVIÇOS DE PESQUISAS E DESENVOLVIMENTO DE QUALQUER NATUREZA.
-
-2.01
-
-Serviço de Pesquisa e desenvolvimento de qualquer natureza
-
-SERVIÇOS
-
-PRESTADOS
-
-MEDIANTE
-
-5%
-
-LOCAÇÃO,
-
-CESSÃO DE DIREITO DE USO E CONGÊNERES. 3.01
-
-VETADO
-
-3.02
-
-Cessão de direito de uso de marcas e de sinais de propaganda.
-
-3.03
-
-Exploração de salões de festas, centro de convenções, escritórios 5%
-
-5%
-
-virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza. 3.04
-
-Locação, sublocação, arrendamento, direito de passagem ou 5% permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza.
-
-3.05
-
-Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário.
-
-4.
-
-SERVIÇOS DE SAÚDE, ASSISTÊNCIA MÉDICA E CONGÊNERES.
-
-4.01
-
-Medicina e Biomedicina
-
-4.02
-
-Análises clínicas, patologia, eletricidade médica, radioterapia, 5% quimioterapia,
-
-5%
-
-ultrassonografia,
-
-ressonância
-
-magnética,
-
-radiologia, tomografia e congêneres. 4.03
-
-Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas 5%
+|  | conteúdos pelas prestadoras de Serviço de Acesso Condicionado, de que trata a Lei no 12.485, de 12 de setembro de 2011, sujeita ao ICMS). |  |
+| --- | --- | --- |
+| 2 | SERVIÇOS DE PESQUISAS E DESENVOLVIMENTO DE QUALQUER NATUREZA. |  |
+| 2.01 | Serviço de Pesquisa e desenvolvimento de qualquer natureza | 5% |
+| 3 | SERVIÇOS PRESTADOS MEDIANTE LOCAÇÃO, CESSÃO DE DIREITO DE USO E CONGÊNERES. |  |
+| 3.01 | VETADO |  |
+| 3.02 | Cessão de direito de uso de marcas e de sinais de propaganda. | 5% |
+| 3.03 | Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza. | 5% |
+| 3.04 | Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. | 5% |
+| 3.05 | Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário. |  |
+| 4. | SERVIÇOS DE SAÚDE, ASSISTÊNCIA MÉDICA E CONGÊNERES. |  |
+| 4.01 | Medicina e Biomedicina | 5% |
+| 4.02 | Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultrassonografia, ressonância magnética, radiologia, tomografia e congêneres. | 5% |
+| 4.03 | Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas | 5% |
 
 253
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-de saúde, prontos-socorros, ambulatórios e congêneres. 4.04
-
-Instrumentação cirúrgica.
-
-5%
-
-4.05
-
-Acupuntura.
-
-5%
-
-4.06
-
-Enfermagem, inclusive serviços auxiliares.
-
-5%
-
-4.07
-
-Serviços farmacêuticos.
-
-5%
-
-4.08
-
-Terapia ocupacional, fisioterapia e fonoaudiologia.
-
-5%
-
-4.09
-
-Terapias de qualquer espécie destinadas ao tratamento físico, 5% orgânico e mental.
-
-4.10
-
-Nutrição.
-
-5%
-
-4.11
-
-Obstetrícia.
-
-5%
-
-4.12
-
-Odontologia.
-
-5%
-
-4.13
-
-Ortóptica.
-
-5%
-
-4.14
-
-Prótese sob encomenda.
-
-5%
-
-4.15
-
-Psicanálise
-
-5%
-
-4.16
-
-Psicologia
-
-5%
-
-4.17
-
-Casas de Repouso e de recuperação, creches, asilos e congêneres. 5%
-
-4.18
-
-Inseminação artificial, fertilização in vitro e congêneres.
-
-4.19
-
-Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres. 5%
-
-4.20
-
-Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais 5%
-
-5%
-
-biológicos de qualquer espécie. 4.21
-
-Unidade de atendimento, assistência ou tratamento móvel e 5% congêneres.
-
-4.22
-
-Planos de medicina de grupo ou individual e convênios para 5% prestação de assistência médica, hospitalar, odontológica e congêneres.
+|  | de saúde, prontos-socorros, ambulatórios e congêneres. |  |
+| --- | --- | --- |
+| 4.04 | Instrumentação cirúrgica. | 5% |
+| 4.05 | Acupuntura. | 5% |
+| 4.06 | Enfermagem, inclusive serviços auxiliares. | 5% |
+| 4.07 | Serviços farmacêuticos. | 5% |
+| 4.08 | Terapia ocupacional, fisioterapia e fonoaudiologia. | 5% |
+| 4.09 | Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental. | 5% |
+| 4.10 | Nutrição. | 5% |
+| 4.11 | Obstetrícia. | 5% |
+| 4.12 | Odontologia. | 5% |
+| 4.13 | Ortóptica. | 5% |
+| 4.14 | Prótese sob encomenda. | 5% |
+| 4.15 | Psicanálise | 5% |
+| 4.16 | Psicologia | 5% |
+| 4.17 | Casas de Repouso e de recuperação, creches, asilos e congêneres. | 5% |
+| 4.18 | Inseminação artificial, fertilização in vitro e congêneres. | 5% |
+| 4.19 | Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres. | 5% |
+| 4.20 | Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. | 5% |
+| 4.21 | Unidade de atendimento, assistência ou tratamento móvel e congêneres. | 5% |
+| 4.22 | Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres. | 5% |
 
 254
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-4.23
-
-Outros planos de saúde que se cumpram através de terceiros 5% contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário.
-
-5.
-
-SERVIÇOS
-
-DE
-
-MEDICINA
-
-ASSISTÊNCIA
-
-VETERINÁRIA E CONGÊNERES. 5.01
-
-Medicina veterinária e zootecnia.
-
-5%
-
-5.02
-
-Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, 5% na área veterinária.
-
-5.03
-
-Laboratórios de análise na área veterinária.
-
-5%
-
-5.04
-
-Inseminação artificial, fertilização in vitro e congêneres.
-
-5%
-
-5.05
-
-Bancos de Sangue e de órgãos e congêneres.
-
-5%
-
-5.06
-
-Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais 5% biológicos de qualquer espécie.
-
-5.07
-
-Unidade de atendimento, assistência ou tratamento móvel e 5% congêneres.
-
-5.08
-
-Guarda, tratamento, amestramento, embelezamento, alojamento e 5% Congêneres.
-
-5.09
-
-Planos de atendimento e assistência médico-veterinária.
-
-6.
-
-SERVIÇOS
-
-DE
-
-CUIDADOS
-
-PESSOAIS,
-
-5%
-
-ESTÉTICA,
-
-ATIVIDADES FÍSICAS E CONGÊNERES. 6.01
-
-Barbearia, cabeleireiros, manicuros, pedicuros e congêneres.
-
-5%
-
-6.02
-
-Esteticistas, tratamento de pele, depilação e congêneres.
-
-5%
-
-6.03
-
-Banhos, duchas, sauna, massagens e congêneres.
-
-5%
-
-6.04
-
-Ginástica, dança, esportes, natação, artes marciais e demais 5% atividades físicas.
+| 4.23 | Outros planos de saúde que se cumpram através de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário. | 5% |
+| --- | --- | --- |
+| 5. | SERVIÇOS DE MEDICINA E ASSISTÊNCIA VETERINÁRIA E CONGÊNERES. |  |
+| 5.01 | Medicina veterinária e zootecnia. | 5% |
+| 5.02 | Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, na área veterinária. | 5% |
+| 5.03 | Laboratórios de análise na área veterinária. | 5% |
+| 5.04 | Inseminação artificial, fertilização in vitro e congêneres. | 5% |
+| 5.05 | Bancos de Sangue e de órgãos e congêneres. | 5% |
+| 5.06 | Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. | 5% |
+| 5.07 | Unidade de atendimento, assistência ou tratamento móvel e congêneres. | 5% |
+| 5.08 | Guarda, tratamento, amestramento, embelezamento, alojamento e Congêneres. | 5% |
+| 5.09 | Planos de atendimento e assistência médico-veterinária. | 5% |
+| 6. | SERVIÇOS DE CUIDADOS PESSOAIS, ESTÉTICA, ATIVIDADES FÍSICAS E CONGÊNERES. |  |
+| 6.01 | Barbearia, cabeleireiros, manicuros, pedicuros e congêneres. | 5% |
+| 6.02 | Esteticistas, tratamento de pele, depilação e congêneres. | 5% |
+| 6.03 | Banhos, duchas, sauna, massagens e congêneres. | 5% |
+| 6.04 | Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas. | 5% |
 
 255
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-6.05
-
-Centros de emagrecimentos, spa e congêneres.
-
-5%
-
-6.06
-
-Aplicação de tatuagens, piercings e congêneres.
-
-5%
-
-7.
-
-SERVIÇOS
-
-RELATIVOS
-
-ARQUITETURA, CONSTRUÇÃO
-
-ENGENHARIA,
-
-GEOLOGIA,
-
-URBANISMO,
-
-CIVIL,
-
-MANUTENÇÃO,
-
-LIMPEZA,
-
-MEIO AMBIENTE, SANEAMENTO E CONGÊNERES. 7.01
-
-Engenharia, agronomia, agrimensura, arquitetura, geologia, 5% urbanismo, paisagismo e congêneres.
-
-7.02
-
-Execução, por administração, empreitada ou subempreitada, de 5% obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes,
-
-inclusive
-
-sondagem,
-
-perfuração
-
-de
-
-poços,
-
-escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e instalação e montagem de produtos, peças e equipamentos (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços fora do local da prestação dos serviços, que fica sujeito ao ICMS). 7.03
-
-Elaboração de planos diretores, estudos de viabilidade, estudos 5% organizacionais e outros relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia.
-
-7.04
-
-Demolição.
-
-5%
-
-7.05
-
-Reparação, conservação e reforma de edifícios, estradas, pontes, 5% portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS).
-
-7.06
-
-Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, 5% revestimentos de paredes, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço.
+| 6.05 | Centros de emagrecimentos, spa e congêneres. | 5% |
+| --- | --- | --- |
+| 6.06 | Aplicação de tatuagens, piercings e congêneres. | 5% |
+| 7. | SERVIÇOS RELATIVOS À ENGENHARIA, ARQUITETURA, GEOLOGIA, URBANISMO, CONSTRUÇÃO CIVIL, MANUTENÇÃO, LIMPEZA, MEIO AMBIENTE, SANEAMENTO E CONGÊNERES. |  |
+| 7.01 | Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres. | 5% |
+| 7.02 | Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e instalação e montagem de produtos, peças e equipamentos (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços fora do local da prestação dos serviços, que fica sujeito ao ICMS). | 5% |
+| 7.03 | Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia. | 5% |
+| 7.04 | Demolição. | 5% |
+| 7.05 | Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS). | 5% |
+| 7.06 | Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de paredes, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço. | 5% |
 
 256
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-7.07
+| 7.07 | Recuperação, raspagem, polimento e lustração de pisos e congêneres. | 5% |
+| --- | --- | --- |
+| 7.08 | Calafetação. | 5% |
+| 7.09 | Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer. | 5% |
+| 7.10 | Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres. | 5% |
+| 7.11 | Decoração e jardinagem, inclusive corte e poda de árvores. | 5% |
+| 7.12 | Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos. | 5% |
+| 7.13 | Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres. | 5% |
+| 7.14 | VETADO |  |
+| 7.15 | VETADO |  |
+| 7.16 | Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios. | 5% |
+| 7.17 | Escoramento, contenção de encostas e serviços congêneres. | 5% |
+| 7.18 | Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres. | 5% |
+| 7.19 | Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo. | 5% |
 
-Recuperação, raspagem, polimento e lustração de pisos e 5% congêneres.
-
-7.08
-
-Calafetação.
-
-5%
-
-7.09
-
-Varrição, coleta, remoção, incineração, tratamento, reciclagem, 5% separação e destinação final de lixo, rejeitos e outros resíduos quaisquer.
-
-7.10
-
-Limpeza, manutenção e conservação de vias e logradouros 5% públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres.
-
-7.11
-
-Decoração e jardinagem, inclusive corte e poda de árvores.
-
-5%
-
-7.12
-
-Controle e tratamento de efluentes de qualquer natureza e de 5% agentes físicos, químicos e biológicos.
-
-7.13
-
-Dedetização,
-
-desinfecção,
-
-desinsetização,
-
-imunização, 5%
-
-higienização, desratização, pulverização e congêneres. 7.14
-
-VETADO
-
-7.15
-
-VETADO
-
-7.16
-
-Florestamento, reflorestamento, semeadura, adubação, reparação 5% de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios.
-
-7.17
-
-Escoramento, contenção de encostas e serviços congêneres.
-
-5%
-
-7.18
-
-Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, 5% represas, açudes e congêneres.
-
-7.19
-
-Acompanhamento e fiscalização da execução de obras de 5% engenharia, arquitetura e urbanismo. 257
+257
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-7.20
+| 7.20 | Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos, e congêneres. | 5% |
+| --- | --- | --- |
+| 7.21 | Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração de petróleo, gás natural e de outros recursos minerais. |  |
+| 7.22 | Nucleação e bombardeamento de nuvens e congêneres. |  |
+| 8. | SERVIÇOS DE EDUCAÇÃO, ENSINO, ORIENTAÇÃO PEDAGÓGICA E EDUCACIONAL, INSTRUÇÃO, TREINAMENTO E AVALIAÇÃO PESSOAL DE QUALQUER GRAU OU NATUREZA. |  |
+| 8.01 | Ensino regular pré-escolar, fundamental, médio e superior. | 5% |
+| 8.02 | Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza. | 5% |
+| 9. | SERVIÇOS RELATIVOS À HOSPEDAGEM, TURISMO, VIAGENS E CONGÊNERES. |  |
+| 9.01 | Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flats, apart-hotéis, hotéis residências, residence- service, suíte service, hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao imposto sobre Serviços). | 5% |
+| 9.02 | Agenciamento, organização, promoção, intermediação e execução de programa de turismo, passeios, viagens, excursões, hospedagens e congêneres. | 5% |
+| 9.03 | Guias de Turismo. | 5% |
+| 10. | SERVIÇOS DE INTERMEDIAÇÃO E CONGÊNERES. |  |
 
-Aerofotogrametria mapeamento,
-
-(inclusive
-
-interpretação),
-
-cartografia, 5%
-
-levantamentos
-
-topográficos,
-
-batimétricos,
-
-geográficos, geodésicos, geológicos, geofísicos, e congêneres. 7.21
-
-Pesquisa,
-
-perfuração,
-
-cimentação,
-
-mergulho,
-
-perfilagem,
-
-concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração de petróleo, gás natural e de outros recursos minerais. 7.22
-
-Nucleação e bombardeamento de nuvens e congêneres.
-
-8.
-
-SERVIÇOS DE EDUCAÇÃO, ENSINO, ORIENTAÇÃO PEDAGÓGICA
-
-TREINAMENTO
-
-EDUCACIONAL, E
-
-AVALIAÇÃO
-
-INSTRUÇÃO, PESSOAL
-
-DE
-
-QUALQUER GRAU OU NATUREZA. 8.01
-
-Ensino regular pré-escolar, fundamental, médio e superior.
-
-5%
-
-8.02
-
-Instrução, treinamento, orientação pedagógica e educacional, 5% avaliação de conhecimentos de qualquer natureza.
-
-9.
-
-SERVIÇOS RELATIVOS À HOSPEDAGEM, TURISMO, VIAGENS E CONGÊNERES.
-
-9.01
-
-Hospedagem de qualquer natureza em hotéis, apart-service 5% condominiais, flats, apart-hotéis, hotéis residências, residenceservice, suíte service, hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao imposto sobre Serviços).
-
-9.02
-
-Agenciamento,
-
-organização,
-
-promoção,
-
-intermediação
-
-e 5%
-
-execução de programa de turismo, passeios, viagens, excursões, hospedagens e congêneres. 9.03
-
-Guias de Turismo.
-
-5%
-
-10.
-
-SERVIÇOS DE INTERMEDIAÇÃO E CONGÊNERES. 258
+258
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-10.01 Agenciamento, corretagem ou intermediação de câmbio, de 5% seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada. 10.02 Agenciamento, corretagem ou intermediação de títulos em geral, 5% valores mobiliários e contrato quaisquer. 10.03 Agenciamento, corretagem ou intermediação de direitos de 5% propriedades industrial, artística ou literária. 10.04 Agenciamento, corretagem ou intermediação de contratos de 5% arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring). 10.05 Agenciamento, corretagem ou intermediação de bens móveis e 5% imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios. 10.06 Agenciamento marítimo.
+| 10.01 | Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada. | 5% |
+| --- | --- | --- |
+| 10.02 | Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contrato quaisquer. | 5% |
+| 10.03 | Agenciamento, corretagem ou intermediação de direitos de propriedades industrial, artística ou literária. | 5% |
+| 10.04 | Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring). | 5% |
+| 10.05 | Agenciamento, corretagem ou intermediação de bens móveis e imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios. | 5% |
+| 10.06 | Agenciamento marítimo. | 5% |
+| 10.07 | Agenciamento de notícias. | 5% |
+| 10.08 | Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. | 5% |
+| 10.09 | Representação de qualquer natureza, inclusive comercial. | 5% |
+| 10.10 | Distribuição de bens de terceiros. | 5% |
+| 11. | SERVIÇOS DE GUARDA, ESTACIONAMENTO, ARMAZENAMENTO, VIGILÂNCIA E CONGÊNERES. |  |
+| 11.01 | Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações. | 5% |
+| 11.02 | Vigilância, segurança ou monitoramento de bens, pessoas e semoventes. | 5% |
+| 11.03 | Escolta, inclusive de veículos e cargas. | 5% |
 
-5%
-
-10.07 Agenciamento de notícias.
-
-5%
-
-10.08 Agenciamento de publicidade e propaganda, inclusive o 5% agenciamento de veiculação por quaisquer meios. 10.09 Representação de qualquer natureza, inclusive comercial.
-
-5%
-
-10.10 Distribuição de bens de terceiros.
-
-5%
-
-11.
-
-SERVIÇOS
-
-DE
-
-GUARDA,
-
-ESTACIONAMENTO,
-
-ARMAZENAMENTO, VIGILÂNCIA E CONGÊNERES. 11.01 Guarda e estacionamento de veículos terrestres automotores, de 5% aeronaves e de embarcações. 11.02 Vigilância, segurança ou monitoramento de bens, pessoas e 5% semoventes. 11.03 Escolta, inclusive de veículos e cargas. 259
-
-5%
+259
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-11.04 Armazenamento, depósito, carga, descarga, arrumação e guarda 5% de bens de qualquer espécie. 11.05 Serviços relacionados ao monitoramento e rastreamento a 5% distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza. 12.
-
-SERVIÇOS
-
-DE
-
-DIVERSÕES,
-
-LAZER,
-
-ENTRETENIMENTO E CONGÊNERES. 12.01 Espetáculos teatrais.
-
-5%
-
-12.02 Exibições cinematográficas.
-
-5%
-
-12.03 Espetáculos circenses.
-
-5%
-
-12.04 Programas de auditório.
-
-5%
-
-12.05 Parques de diversões, centros de lazer e congêneres.
-
-5%
-
-12.06 Boates, táxi-dancing e congêneres.
-
-5%
-
-12.07 Shows, balé, danças, desfiles, bailes, óperas, concertos, recitais, 5% festivais e congêneres. 12.08 Feiras, exposições, congressos e congêneres.
-
-5%
-
-12.09 Bilhares, boliches e diversões eletrônicas ou não.
-
-5%
-
-12.10 Corridas e competições de animais.
-
-5%
-
-12.11 Competições esportivas ou de destreza física ou intelectual, com 5% ou sem a participação do espectador. 12.12 Execução de música.
-
-5%
+| 11.04 | Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie. | 5% |
+| --- | --- | --- |
+| 11.05 | Serviços relacionados ao monitoramento e rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza. | 5% |
+| 12. | SERVIÇOS DE DIVERSÕES, LAZER, ENTRETENIMENTO E CONGÊNERES. |  |
+| 12.01 | Espetáculos teatrais. | 5% |
+| 12.02 | Exibições cinematográficas. | 5% |
+| 12.03 | Espetáculos circenses. | 5% |
+| 12.04 | Programas de auditório. | 5% |
+| 12.05 | Parques de diversões, centros de lazer e congêneres. | 5% |
+| 12.06 | Boates, táxi-dancing e congêneres. | 5% |
+| 12.07 | Shows, balé, danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres. | 5% |
+| 12.08 | Feiras, exposições, congressos e congêneres. | 5% |
+| 12.09 | Bilhares, boliches e diversões eletrônicas ou não. | 5% |
+| 12.10 | Corridas e competições de animais. | 5% |
+| 12.11 | Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador. | 5% |
+| 12.12 | Execução de música. | 5% |
 
 260
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-12.13 Produção, mediante ou sem encomenda prévia, de eventos, 5% espetáculos , entrevistas, shows, balé, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. 12.14 Fornecimento de música para ambientes fechados ou não, 5% mediante transmissão por qualquer processo. 12.15 Desfiles de Blocos carnavalescos ou folclóricos, trios elétricos e 5% congêneres. 12.16 Exibição de filmes, entrevistas, musicais, espetáculos, shows, 5% concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. 12.17 Recreação e animação, inclusive em festas e eventos de qualquer 5% natureza. 13.
+| 12.13 | Produção, mediante ou sem encomenda prévia, de eventos, espetáculos , entrevistas, shows, balé, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. | 5% |
+| --- | --- | --- |
+| 12.14 | Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo. | 5% |
+| 12.15 | Desfiles de Blocos carnavalescos ou folclóricos, trios elétricos e congêneres. | 5% |
+| 12.16 | Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. | 5% |
+| 12.17 | Recreação e animação, inclusive em festas e eventos de qualquer natureza. | 5% |
+| 13. | SERVIÇOS RELATIVOS À FONOGRAFIA, FOTOGRAFIA, CINEMATOGRAFIA E REPROGRAFIA. |  |
+| 13.01 | VETADO |  |
+| 13.02 | Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres. | 5% |
+| 13.03 | Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres. | 5% |
+| 13.04 | Reprografia, microfilmagem e digitalização. | 5% |
+| 13.05 | Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. | 5% |
 
-SERVIÇOS
-
-RELATIVOS
-
-FONOGRAFIA,
-
-FOTOGRAFIA, CINEMATOGRAFIA E REPROGRAFIA. 13.01 VETADO 13.02 Fonografia ou gravação de sons, inclusive trucagem, dublagem, 5% mixagem e congêneres. 13.03 Fotografia e cinematografia, inclusive revelação, ampliação, 5% cópia, reprodução, trucagem e congêneres. 13.04 Reprografia, microfilmagem e digitalização.
-
-5%
-
-13.05 Composição gráfica, inclusive confecção de impressos gráficos, 5% fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. 261
+261
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-14.
-
-SERVIÇOS RELATIVOS A BENS DE TERCEIROS.
-
-14.01 Lubrificação, limpeza, lustração, revisão, carga e recarga, 5% conserto, restauração, blindagem, manutenção e conservação de máquinas,
-
-veículos,
-
-aparelhos,
-
-equipamentos,
-
-motores,
-
-elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). 14.02 Assistência Técnica. 14.03 Recondicionamento
-
-5% de
-
-motores
-
-(exceto
-
-peças
-
-partes 5%
-
-empregadas, que ficam sujeitas ao ICMS). 14.04 Recauchutagem ou regeneração de pneus.
-
-5%
-
-14.05 Restauração, recondicionamento, acondicionamento, pintura, 5% beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer.
-
-14.06 Instalação e montagem de aparelhos, máquinas e equipamentos, 5% inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido. 14.07 Colocação de molduras e congêneres.
-
-5%
-
-14.08 Encadernação, gravação e douração de livros, revistas e 5% congêneres. 14.09 Alfaiataria e costura, quando o material for fornecido pelo 5% usuário final, exceto aviamento. 14.10 Tinturaria e lavanderia.
-
-5%
-
-14.11 Tapeçaria e reforma de estofamentos em geral
-
-5%
-
-14.12 Funilaria e lanternagem.
-
-5%
-
-14.13 Carpintaria e serralheria.
-
-5%
+| 14. | SERVIÇOS RELATIVOS A BENS DE TERCEIROS. |  |
+| --- | --- | --- |
+| 14.01 | Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). | 5% |
+| 14.02 | Assistência Técnica. | 5% |
+| 14.03 | Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). | 5% |
+| 14.04 | Recauchutagem ou regeneração de pneus. | 5% |
+| 14.05 | Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer. | 5% |
+| 14.06 | Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido. | 5% |
+| 14.07 | Colocação de molduras e congêneres. | 5% |
+| 14.08 | Encadernação, gravação e douração de livros, revistas e congêneres. | 5% |
+| 14.09 | Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento. | 5% |
+| 14.10 | Tinturaria e lavanderia. | 5% |
+| 14.11 | Tapeçaria e reforma de estofamentos em geral | 5% |
+| 14.12 | Funilaria e lanternagem. | 5% |
+| 14.13 | Carpintaria e serralheria. | 5% |
 
 262
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-14.14 Guincho intramunicipal, guindaste e içamento.
+| 14.14 | Guincho intramunicipal, guindaste e içamento. | 5% |
+| --- | --- | --- |
+| 15. | SERVIÇOS RELACIONADOS AO SETOR BANCÁRIO OU FINANCEIRO, INCLUSIVE AQUELES PRESTADOS POR INSTITUIÇÕES FINANCEIRAS AUTORIZADAS A FUNCIONAR PELA UNIÃO OU POR QUEM DE DIREITO. |  |
+| 15.01 | Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres. | 5% |
+| 15.02 | Abertura de contas em geral, inclusive conta corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas. | 5% |
+| 15.03 | Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral. | 5% |
+| 15.04 | Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres. | 5% |
+| 15.05 | Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no Cadastro de Emitentes de cheques sem fundos – CCF ou em quaisquer outros bancos cadastrais. | 5% |
+| 15.06 | Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicações com outra agência ou com a administração central; licenciamento eletrônico de veículos; agenciamento fiduciário ou depositário; devolução de | 5% |
 
-15.
-
-5%
-
-SERVIÇOS RELACIONADOS AO SETOR BANCÁRIO OU FINANCEIRO, INCLUSIVE AQUELES PRESTADOS POR INSTITUIÇÕES FINANCEIRAS AUTORIZADAS A FUNCIONAR
-
-PELA
-
-UNIÃO
-
-OU
-
-POR
-
-QUEM
-
-DE
-
-DIREITO. 15.01 Administração de fundos quaisquer, de consórcio, de cartão de 5% crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres. 15.02 Abertura de contas em geral, inclusive conta corrente, conta de 5% investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas. 15.03 Locação e manutenção de cofres particulares, de terminais 5% eletrônicos, de terminais de atendimento e de bens e equipamentos em geral. 15.04 Fornecimento
-
-ou emissão de atestados em geral, inclusive 5%
-
-atestado de idoneidade, atestado de capacidade financeira e congêneres. 15.05 Cadastro, elaboração de ficha cadastral, renovação cadastral e 5% congêneres, inclusão ou exclusão no Cadastro de Emitentes de cheques sem fundos – CCF ou em quaisquer outros bancos cadastrais. 15.06 Emissão, reemissão e fornecimento de avisos, comprovantes e 5% documentos em geral;
-
-abono de firmas; coleta e entrega de
-
-documentos, bens e valores; comunicações com outra agência ou com a administração central; licenciamento eletrônico de veículos; agenciamento fiduciário ou depositário; devolução de 263
+263
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-bens em custódia. 15.07 Acesso, movimentação, atendimento e consulta a contas em 5% geral, por qualquer meio ou processo, inclusive por telefone, facsímile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e à rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo. 15.08 Emissão,
+|  | bens em custódia. |  |
+| --- | --- | --- |
+| 15.07 | Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac- símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e à rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo. | 5% |
+| 15.08 | Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise, e avaliação de operações de crédito; emissão concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos à abertura de crédito, para quaisquer fins. | 5% |
+| 15.09 | Arrendamento mercantil (leasing ) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing). | 5% |
+| 15.10 | Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral. | 5% |
+| 15.11 | Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de títulos e demais serviços a eles relacionados. | 5% |
+| 15.12 | Custódia em geral, inclusive de títulos e valores mobiliários. | 5% |
+| 15.13 | Serviços relacionados a operação de câmbio em geral, edição, | 5% |
 
-reemissão,
-
-alteração,
-
-cessão,
-
-substituição, 5%
-
-cancelamento e registro de contrato de crédito; estudo, análise, e avaliação de operações de crédito; emissão concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos à abertura de crédito, para quaisquer fins. 15.09 Arrendamento mercantil (leasing ) de quaisquer bens, inclusive 5% cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing). 15.10 Serviços relacionados a cobranças, recebimentos ou pagamentos 5% em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento
-
-de
-
-posição
-
-de
-
-cobrança,
-
-recebimento
-
-ou
-
-pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral. 15.11 Devolução de títulos, protesto de títulos, sustação de protesto, 5% manutenção de títulos, reapresentação de títulos e demais serviços a eles relacionados. 15.12 Custódia em geral, inclusive de títulos e valores mobiliários.
-
-5%
-
-15.13 Serviços relacionados a operação de câmbio em geral, edição, 5% 264
+264
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no Exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos à carta de crédito de importação,
-
-exportação
-
-garantias
-
-recebidas;
-
-envio
-
-recebimento de mensagens em geral relacionadas a operações de câmbio. 15.14 Fornecimento, emissão, reemissão, renovação e manutenção de 5% cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres. 15.15 Compensação
-
-de
-
-cheques
-
-títulos
-
-quaisquer;
-
-serviços 5%
-
-relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento. 15.16 Emissão, reemissão, liquidação, alteração, cancelamento e baixa 5% de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. 15.17 Emissão, fornecimento, devolução, sustação, cancelamento e 5% oposição de cheques quaisquer, avulso ou por talão. 15.18 Serviços relacionados a crédito imobiliário, avaliação e vistoria 5% de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. 16
-
-SERVIÇOS
-
-DE
-
-TRANSPORTE
-
-MUNICIPAL
+|  | alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no Exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos à carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio. |  |
+| --- | --- | --- |
+| 15.14 | Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres. | 5% |
+| 15.15 | Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento. | 5% |
+| 15.16 | Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. | 5% |
+| 15.17 | Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão. | 5% |
+| 15.18 | Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. | 5% |
+| 16 | SERVIÇOS DE TRANSPORTE DE NATUREZA MUNICIPAL |  |
 
 265
 
-DE
-
-NATUREZA
-
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-16.01 Serviços
-
-de
-
-transporte
-
-coletivo
-
-municipal
-
-rodoviário, 5%
-
-metroviário, ferroviário e aquaviário de passageiros. 16.02 Outros serviços de transporte de natureza municipal. 17
-
-5%
-
-SERVIÇOS DE APOIO TÉCNICO, ADMINISTRATIVO, JURÍDICO, CONTÁBIL, COMERCIAL E CONGÊNERES.
-
-17.01 Assessoria ou consultoria de qualquer natureza, não contida em 5% outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares. 17.02 Datilografia, digitação, estenografia, expediente, secretaria em 5% geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infraestrutura administrativa e congêneres. 17.03 Planejamento,
-
-coordenação,
-
-programação
-
-ou
-
-organização 5%
-
-técnica, financeira ou administrativa. 17.04 Recrutamento, agenciamento, seleção e colocação de mão-de5% obra. 17.05 Fornecimento de mão-de-obra, mesmo em caráter temporário, 5% inclusive
-
-de
-
-empregados
-
-ou
-
-trabalhadores,
-
-avulsos
-
-ou
-
-temporários, contratados pelo prestador de serviço. 17.06 Propaganda e Publicidade, inclusive promoção de vendas, 5% planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários. 17.07 VETADO 17.08 Franquia (franchising).
-
-5%
-
-17.09 Perícias, laudos, exames técnicos e análises técnicas.
-
-5%
-
-17.10 Planejamento, organização e administração de feiras, exposições, 5% congressos e congêneres.
+| 16.01 | Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros. | 5% |
+| --- | --- | --- |
+| 16.02 | Outros serviços de transporte de natureza municipal. | 5% |
+| 17 | SERVIÇOS DE APOIO TÉCNICO, ADMINISTRATIVO, JURÍDICO, CONTÁBIL, COMERCIAL E CONGÊNERES. |  |
+| 17.01 | Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares. | 5% |
+| 17.02 | Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infraestrutura administrativa e congêneres. | 5% |
+| 17.03 | Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa. | 5% |
+| 17.04 | Recrutamento, agenciamento, seleção e colocação de mão-de- obra. | 5% |
+| 17.05 | Fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço. | 5% |
+| 17.06 | Propaganda e Publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários. | 5% |
+| 17.07 | VETADO |  |
+| 17.08 | Franquia (franchising). | 5% |
+| 17.09 | Perícias, laudos, exames técnicos e análises técnicas. | 5% |
+| 17.10 | Planejamento, organização e administração de feiras, exposições, congressos e congêneres. | 5% |
 
 266
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-17.11 Organização de festas e recepções; bufê (exceto o fornecimento 5% de alimentação e bebidas, que fica sujeito ao ICMS). 17.12 Administração em geral, inclusive de bens e negócios de 5% terceiros. 17.13 Leilão e congêneres.
-
-5%
-
-17.14 Advocacia.
-
-5%
-
-17.15 Arbitragem de qualquer espécie, inclusive jurídica.
-
-5%
-
-17.16 Auditoria.
-
-5%
-
-17.17 Análise de Organização e Métodos.
-
-5%
-
-17.18 Atuária e Cálculos técnicos de qualquer natureza.
-
-5%
-
-17.19 Contabilidade, inclusive serviços técnicos e auxiliares.
-
-5%
-
-17.20 Consultoria e assessoria econômica ou financeira.
-
-5%
-
-17.21 Estatística.
-
-5%
-
-17.22 Cobrança em Geral
-
-5%
-
-17.23 Assessoria, análise, avaliação, atendimento, consulta, cadastro, 5% seleção gerenciamento de informações, administração de contas ou a pagar e, em geral, relacionados a operações de faturização (Factoring). 17.24 Apresentação
-
-de
-
-palestras,
-
-conferências,
-
-seminários
-
-e 5%
-
-congêneres. 17.25 Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio (exceto em livros, jornais, periódicos e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita). 18
-
-SERVIÇOS VINCULADOS
-
-DE A
-
-REGULAÇÃO
-
-DE
-
-SINISTROS
-
-CONTRATOS
-
-DE
-
-SEGUROS;
+| 17.11 | Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS). | 5% |
+| --- | --- | --- |
+| 17.12 | Administração em geral, inclusive de bens e negócios de terceiros. | 5% |
+| 17.13 | Leilão e congêneres. | 5% |
+| 17.14 | Advocacia. | 5% |
+| 17.15 | Arbitragem de qualquer espécie, inclusive jurídica. | 5% |
+| 17.16 | Auditoria. | 5% |
+| 17.17 | Análise de Organização e Métodos. | 5% |
+| 17.18 | Atuária e Cálculos técnicos de qualquer natureza. | 5% |
+| 17.19 | Contabilidade, inclusive serviços técnicos e auxiliares. | 5% |
+| 17.20 | Consultoria e assessoria econômica ou financeira. | 5% |
+| 17.21 | Estatística. | 5% |
+| 17.22 | Cobrança em Geral | 5% |
+| 17.23 | Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção gerenciamento de informações, administração de contas ou a pagar e, em geral, relacionados a operações de faturização (Factoring). | 5% |
+| 17.24 | Apresentação de palestras, conferências, seminários e congêneres. | 5% |
+| 17.25 | Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio (exceto em livros, jornais, periódicos e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita). |  |
+| 18 | SERVIÇOS DE REGULAÇÃO DE SINISTROS VINCULADOS A CONTRATOS DE SEGUROS; |  |
 
 267
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-INSPEÇÃO
-
-COBERTURA
-
-AVALIAÇÃO DE
-
-DE
-
-CONTRATOS
-
-RISCOS DE
-
-PARA
-
-SEGUROS;
-
-PREVENÇÃO E GERÊNCIA DE RISCOS SEGURÁVEIS E CONGÊNERES. 18.01 Serviços de regulação de sinistros vinculados a contratos de 5% seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. 19
-
-SERVIÇOS DE DISTRIBUIÇÃO E VENDA DE BILHETES E
-
-DEMAIS
-
-CARTÕES,
-
-PRODUTOS
-
-DE
-
-PULES
-
-CUPONS
-
-OU
-
-LOTERIA, DE
-
-BINGOS, APOSTAS,
-
-SORTEIOS, PRÊMIOS, INCLUSIVES OS DECORRENTES DE TÍTULOS DE CAPITALIZAÇÃO E CONGÊNERES. 19.01 Serviços de Distribuição e venda de bilhetes e demais produtos 5% de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive, os decorrentes de títulos de capitalização e congêneres. 20
-
-SERVIÇOS
-
-PORTUÁRIOS,
-
-AEROPORTUÁRIOS,
-
-FERROPORTUÁRIOS, DE TERMINAIS RODOVIÁRIOS, FERROVIÁRIOS E METROVIÁRIOS. 20.01 Serviços
-
-portuários,
-
-movimentação
-
-de
-
-ferroportuário, passageiros,
-
-utilização
-
-reboque
-
-de
-
-de
-
-porto, 5%
-
-embarcações,
-
-rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres. 20.02 Serviços aeroportuários, utilização de aeroporto, movimentação 5% de passageiros, armazenagem de qualquer natureza, capatazia,
+|  | INSPEÇÃO E AVALIAÇÃO DE RISCOS PARA COBERTURA DE CONTRATOS DE SEGUROS; PREVENÇÃO E GERÊNCIA DE RISCOS SEGURÁVEIS E CONGÊNERES. |  |
+| --- | --- | --- |
+| 18.01 | Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. | 5% |
+| 19 | SERVIÇOS DE DISTRIBUIÇÃO E VENDA DE BILHETES E DEMAIS PRODUTOS DE LOTERIA, BINGOS, CARTÕES, PULES OU CUPONS DE APOSTAS, SORTEIOS, PRÊMIOS, INCLUSIVES OS DECORRENTES DE TÍTULOS DE CAPITALIZAÇÃO E CONGÊNERES. |  |
+| 19.01 | Serviços de Distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive, os decorrentes de títulos de capitalização e congêneres. | 5% |
+| 20 | SERVIÇOS PORTUÁRIOS, AEROPORTUÁRIOS, FERROPORTUÁRIOS, DE TERMINAIS RODOVIÁRIOS, FERROVIÁRIOS E METROVIÁRIOS. |  |
+| 20.01 | Serviços portuários, ferroportuário, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres. | 5% |
+| 20.02 | Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, | 5% |
 
 268
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-movimentação de aeronaves, serviços de apoio aeroportuário, serviços acessórios, movimentação de mercadorias; logística e congêneres. 20.03 Serviços de terminais rodoviários, ferroviários, metroviários, 5% movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres. 21
+|  | movimentação de aeronaves, serviços de apoio aeroportuário, serviços acessórios, movimentação de mercadorias; logística e congêneres. |  |
+| --- | --- | --- |
+| 20.03 | Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres. | 5% |
+| 21 | SERVIÇOS DE REGISTROS PÚBLICOS, CARTORÁRIOS E NOTARIAIS. |  |
+| 21.01 | Serviços de registros públicos, cartórios e notariais. | 5% |
+| 22 | SERVIÇOS DE EXPLORAÇÃO DE RODOVIAS. |  |
+| 22.01 | Serviços de exploração de rodovias mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. | 5% |
+| 23 | SERVIÇOS DE PROGRAMAÇÃO E COMUNICAÇÃO VISUAL, DESENHO INDUSTRIAL E CONGÊNERES. |  |
+| 23.01 | Serviços de programação e comunicação visual, desenho industrial e congêneres. | 5% |
+| 24 | SERVIÇOS DE CHAVEIROS, CONFECÇÃO DE CARIMBOS, PLACAS, SINALIZAÇÃO VISUAL, BANNERS, ADESIVOS E CONGÊNERES. |  |
+| 24.01 | Serviços de chaveiros, confecções de carimbos, placas, sinalização visual, banners, adesivos e congêneres. | 5% |
+| 25 | SERVIÇOS FUNERÁRIOS. |  |
+| 25.01 | Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento | 5% |
 
-SERVIÇOS DE REGISTROS PÚBLICOS, CARTORÁRIOS E NOTARIAIS.
-
-21.01 Serviços de registros públicos, cartórios e notariais. 22
-
-5%
-
-SERVIÇOS DE EXPLORAÇÃO DE RODOVIAS.
-
-22.01 Serviços de exploração de rodovias mediante cobrança de preço 5% ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. 23
-
-SERVIÇOS DE PROGRAMAÇÃO E COMUNICAÇÃO VISUAL, DESENHO INDUSTRIAL E CONGÊNERES.
-
-23.01 Serviços de programação e comunicação visual, desenho 5% industrial e congêneres. 24
-
-SERVIÇOS CARIMBOS,
-
-DE
-
-CHAVEIROS,
-
-PLACAS,
-
-CONFECÇÃO
-
-SINALIZAÇÃO
-
-DE
-
-VISUAL,
-
-BANNERS, ADESIVOS E CONGÊNERES. 24.01 Serviços de chaveiros, confecções de carimbos, placas, 5% sinalização visual, banners, adesivos e congêneres. 25
-
-SERVIÇOS FUNERÁRIOS.
-
-25.01 Funerais, inclusive fornecimento de caixão, urna ou esquifes; 5% aluguel de capela; transporte do corpo cadavérico; fornecimento 269
+269
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-de flores, coroas, e outros paramentos, desembaraço de certidão de óbito; fornecimento de véu e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. 25.02 Translado intramunicipal e cremação de corpos e partes de 5% corpos cadavéricos. 25.03 Planos ou convênios funerários.
-
-5%
-
-25.04 Manutenção e conservação de jazigos e cemitérios.
-
-5%
-
-25.05 Cessão de uso de espaços em cemitérios para sepultamento .
-
-5%
-
-26
-
-SERVIÇOS DE COLETA, REMESSA OU ENTREGA DE CORRESPONDÊNCIAS,
-
-DOCUMENTOS,
-
-OBJETOS,
-
-BENS OU VALORES, INCLUSIVE PELOS CORREIOS E SUAS
-
-AGÊNCIAS
-
-FRANQUEADAS;
-
-COURIER
-
-CONGÊNERES. 26.01 Serviços de coleta, remessa ou entrega de correspondências, 5% documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courier e congêneres. 27
-
-SERVIÇOS DE ASSISTÊNCIA SOCIAL.
-
-27.01 Serviços de assistência social. 28
-
-5%
-
-SERVIÇOS DE AVALIAÇÕES DE BENS E SERVIÇOS DE QUALQUER NATUREZA.
-
-28.01 Serviços de avaliação de bens e serviços de qualquer natureza. 29
-
-5%
-
-SERVIÇOS DE BIBLIOTECONOMIA.
-
-29.01 Serviços de Biblioteconomia. 30
-
-SERVIÇOS
-
-DE
-
-5%
-
-BIOLOGIA,
-
-BIOTECNOLOGIA
-
-QUÍMICA. 30.01 Serviços de biologia, biotecnologia e química.
+|  | de flores, coroas, e outros paramentos, desembaraço de certidão de óbito; fornecimento de véu e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. |  |
+| --- | --- | --- |
+| 25.02 | Translado intramunicipal e cremação de corpos e partes de corpos cadavéricos. | 5% |
+| 25.03 | Planos ou convênios funerários. | 5% |
+| 25.04 | Manutenção e conservação de jazigos e cemitérios. | 5% |
+| 25.05 | Cessão de uso de espaços em cemitérios para sepultamento . | 5% |
+| 26 | SERVIÇOS DE COLETA, REMESSA OU ENTREGA DE CORRESPONDÊNCIAS, DOCUMENTOS, OBJETOS, BENS OU VALORES, INCLUSIVE PELOS CORREIOS E SUAS AGÊNCIAS FRANQUEADAS; COURIER E CONGÊNERES. |  |
+| 26.01 | Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courier e congêneres. | 5% |
+| 27 | SERVIÇOS DE ASSISTÊNCIA SOCIAL. |  |
+| 27.01 | Serviços de assistência social. | 5% |
+| 28 | SERVIÇOS DE AVALIAÇÕES DE BENS E SERVIÇOS DE QUALQUER NATUREZA. |  |
+| 28.01 | Serviços de avaliação de bens e serviços de qualquer natureza. | 5% |
+| 29 | SERVIÇOS DE BIBLIOTECONOMIA. |  |
+| 29.01 | Serviços de Biblioteconomia. | 5% |
+| 30 | SERVIÇOS DE BIOLOGIA, BIOTECNOLOGIA E QUÍMICA. |  |
+| 30.01 | Serviços de biologia, biotecnologia e química. | 5% |
 
 270
 
-5%
-
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-31
-
-SERVIÇOS
-
-TÉCNICOS
-
-ELETRÔNICA,
-
-EM
-
-EDIFICAÇÕES,
-
-ELETROTÉCNICA,
-
-MECÂNICA,
-
-TELECOMUNICAÇÕES E CONGÊNERES. 31.01 Serviços técnicos em edificações, eletrônica, eletrotécnica, 5% mecânica, telecomunicações e congêneres. 32
-
-SERVIÇOS DE DESENHOS TÉCNICOS.
-
-32.01 Serviços de desenhos técnicos. 33
-
-SERVIÇO
-
-DE
-
-5%
-
-DESEMBARAÇO
-
-ADUANEIRO,
-
-COMISSÁRIOS, DESPACHANTES E CONGÊNERES. 33.01 Serviços de desembaraço aduaneiro, comissários, despachantes e 5% congêneres. 34
-
-SERVIÇOS
-
-DE
-
-INVESTIGAÇÕES
-
-PARTICULARES,
-
-DETETIVES E CONGÊNERES. 34.01 Serviços de investigações particulares, detetives e congêneres. 35
-
-SERVIÇOS
-
-DE
-
-REPORTAGEM,
-
-ASSESSORIA
-
-5% DE
-
-IMPRENSA, JORNALISMO E RELAÇÕES PÚBLICAS. 35.01 Serviços de reportagem, assessoria de imprensa, jornalismo e 5% relações públicas. 36
-
-SERVIÇOS DE METEOROLOGIA.
-
-36.01 Serviços de meteorologia. 37
-
-5%
-
-SERVIÇOS DE ARTISTAS, ATLETAS, MODELOS E MANEQUINS.
-
-37.01 Serviços de artistas, atletas, modelos e manequins. 38
-
-SERVIÇOS DE MUSEOLOGIA.
-
-38.01 Serviços de museologia. 39
-
-5%
-
-5%
-
-SERVIÇOS DE OURIVESARIA E LAPIDAÇÃO.
+| 31 | SERVIÇOS TÉCNICOS EM EDIFICAÇÕES, ELETRÔNICA, ELETROTÉCNICA, MECÂNICA, TELECOMUNICAÇÕES E CONGÊNERES. |  |
+| --- | --- | --- |
+| 31.01 | Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. | 5% |
+| 32 | SERVIÇOS DE DESENHOS TÉCNICOS. |  |
+| 32.01 | Serviços de desenhos técnicos. | 5% |
+| 33 | SERVIÇO DE DESEMBARAÇO ADUANEIRO, COMISSÁRIOS, DESPACHANTES E CONGÊNERES. |  |
+| 33.01 | Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. | 5% |
+| 34 | SERVIÇOS DE INVESTIGAÇÕES PARTICULARES, DETETIVES E CONGÊNERES. |  |
+| 34.01 | Serviços de investigações particulares, detetives e congêneres. | 5% |
+| 35 | SERVIÇOS DE REPORTAGEM, ASSESSORIA DE IMPRENSA, JORNALISMO E RELAÇÕES PÚBLICAS. |  |
+| 35.01 | Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. | 5% |
+| 36 | SERVIÇOS DE METEOROLOGIA. |  |
+| 36.01 | Serviços de meteorologia. | 5% |
+| 37 | SERVIÇOS DE ARTISTAS, ATLETAS, MODELOS E MANEQUINS. |  |
+| 37.01 | Serviços de artistas, atletas, modelos e manequins. | 5% |
+| 38 | SERVIÇOS DE MUSEOLOGIA. |  |
+| 38.01 | Serviços de museologia. | 5% |
+| 39 | SERVIÇOS DE OURIVESARIA E LAPIDAÇÃO. |  |
 
 271
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-39.01 Serviços de ourivesaria e lapidação (quando o material for 5% fornecido pelo tomador de serviço). 40
-
-SERVIÇOS RELATIVOS A OBRAS DE ARTE SOB ENCOMENDA.
-
-40.01 Obras de arte sob encomenda.
-
-5%
+| 39.01 | Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador de serviço). | 5% |
+| --- | --- | --- |
+| 40 | SERVIÇOS RELATIVOS A OBRAS DE ARTE SOB ENCOMENDA. |  |
+| 40.01 | Obras de arte sob encomenda. | 5% |
 
 272

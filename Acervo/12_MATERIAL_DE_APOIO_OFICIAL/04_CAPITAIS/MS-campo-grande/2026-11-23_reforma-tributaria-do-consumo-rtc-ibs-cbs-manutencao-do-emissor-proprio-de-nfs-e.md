@@ -229,6 +229,23 @@ A revisão promovida possui caráter geral e abstrato, aplicando-se indistintame
 
 Abaixo, seguem as atividades que terão a vinculação com código de serviço removida, ou seja, não poderão ser utilizadas para emissão de notas ficais de serviço.
 
+<!-- figura d09c787b2643 -->
+
+> **[Figura, descrita em texto a partir da imagem]**
+>
+> Tabela: atividades associativas (Campo Grande)
+>
+> | Nº Atividade | Descrição |
+> |---|---|
+> | 941110001 | Atividades de organizações associativas patronais e empresariais |
+> | 941209900 | Outras atividades associativas profissionais |
+> | 942010000 | Atividades de organizações sindicais |
+> | 943080000 | Atividades de associações de defesa de direitos sociais |
+> | 949100000 | Atividades de organizações religiosas ou filosóficas |
+> | 949280000 | Atividades de organizações politicas |
+> | 949360000 | Atividades de organizações associativas ligadas a cultura e a arte |
+> | 949950000 | Atividades associativas não especificadas anteriormente |
+
 ###### Governo
 
 ###### Serviços

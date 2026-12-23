@@ -24,6 +24,16 @@ data_referencia: "2026-01-16 (PDF: data de criação)"
 
 # Cartilha Reforma Tributária (Receita Estadual do Paraná): cronograma, competência compartilhada, IBS, transição do ISS para o IBS, sistemas do IBS
 
+<!-- figura 42269d334489 -->
+
+> **[Figura, página 1, descrita em texto a partir da imagem]**
+>
+> Texto: capa de cartilha da Receita Estadual do Paraná
+>
+> CARTILHA REFORMA TRIBUTÁRIA – IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E A MISSÃO DOS MUNICÍPIOS
+>
+> Receita Estadual do Paraná; Governo do Estado do Paraná, Secretaria da Fazenda. (Foto decorativa.)
+
 <!-- página 1 -->
 1
 
@@ -204,6 +214,26 @@ IBS-M é a parcela municipal do IBS
 2. Estimativa da arrecadação pela alíquota de referência, considerando manutenção de carga tributária.
 3. % máximo do IBS que pertence ao Comitê Gestor a cada ano, conforme art. 51 da LC 227/2026.
 
+<!-- figura b327947500ff -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Tabela: ISS, IBS municipal bruto e financiamento do CGIBS por ano
+>
+> | Ano | ISS¹ (R$ bilhões) | IBS-M bruto² (R$ bilhões) | Financiamento CGIBS³ |
+> |---|---|---|---|
+> | 2025 | 150 | - | - |
+> | 2026 | 150 | 0 | - |
+> | 2027 | 150 | 0,5 | 50% |
+> | 2028 | 150 | 0,5 | 50% |
+> | 2029 | 135 | 15 | 2% |
+> | 2030 | 120 | 30 | 1% |
+> | 2031 | 105 | 45 | 0,67% |
+> | 2032 | 90 | 60 | 0,5% |
+> | 2033 | 0 | 150 | 0,2% |
+>
+> (As notas 1, 2 e 3 não aparecem na figura.)
+
 <!-- página 9 -->
 9
 COMPETÊNCIAS NO IBS
@@ -253,6 +283,23 @@ IV - 40% (quarenta por cento), em 2032.
 tivos fiscais ou financeiros relativos ao imposto serão reduzi-
 dos na mesma proporção da redução das alíquotas prevista 
 nos incisos do caput.
+
+<!-- figura d4cc9d702a87 -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Gráfico: ISS e IBS (parcela municipal) por ano, barras empilhadas em %
+>
+> | Ano | ISS | IBS (parcela municipal) |
+> |---|---|---|
+> | 2026 | 100% | 0% |
+> | 2027 | 100% | fatia mínima acima de 100% (~1%) |
+> | 2028 | 100% | fatia mínima acima de 100% (~1%) |
+> | 2029 | 90% | 10% |
+> | 2030 | 80% | 20% |
+> | 2031 | 70% | 30% |
+> | 2032 | 60% | 40% |
+> | 2033 | 0% | 100% |
 
 <!-- página 11 -->
 11
@@ -347,6 +394,68 @@ cados.
 A quantidade de Municípios no Brasil que receberá recursos do segu-
 ro-receita pode ser da ordem de 100. Essa quantidade deve aumentar
 
+<!-- figura 67ae29c8dc4d -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Gráfico: composição da receita por ano, 2028 a 2078 (barras horizontais 100% empilhadas)
+>
+> Séries: IBS-M (parcela destino), IBS-E 25%, Retorno Transição (base: média 2019-2026), ISS, ICMS 25%, Retorno do seguro-receita. Valores em % medidos pelo comprimento das barras (aproximados, ±0,3). A figura só rotula os anos pares; os ímpares são as barras intermediárias.
+>
+> | Ano | IBS-M (destino) | IBS-E 25% | Retorno Transição | ISS | ICMS 25% | Seguro-receita |
+> |---|---|---|---|---|---|---|
+> | 2028 | 0,0 | 0,0 | 0,0 | 41,4 | 58,6 | 0,0 |
+> | 2029 | 0,6 | 1,1 | 8,0 | 37,2 | 53,0 | 0,1 |
+> | 2030 | 1,4 | 2,3 | 16,2 | 33,1 | 47,0 | 0,1 |
+> | 2031 | 2,1 | 3,4 | 24,0 | 29,2 | 41,2 | 0,1 |
+> | 2032 | 2,8 | 4,5 | 32,2 | 24,9 | 35,3 | 0,3 |
+> | 2033 | 3,7 | 5,5 | 90,3 | 0,0 | 0,0 | 0,5 |
+> | 2034 | 4,5 | 6,6 | 88,3 | 0,0 | 0,0 | 0,5 |
+> | 2035 | 5,2 | 7,8 | 86,5 | 0,0 | 0,0 | 0,6 |
+> | 2036 | 6,0 | 8,9 | 84,4 | 0,0 | 0,0 | 0,6 |
+> | 2037 | 6,9 | 9,9 | 82,5 | 0,0 | 0,0 | 0,8 |
+> | 2038 | 7,5 | 11,3 | 80,3 | 0,0 | 0,0 | 0,9 |
+> | 2039 | 8,4 | 12,2 | 78,4 | 0,0 | 0,0 | 0,9 |
+> | 2040 | 9,2 | 13,4 | 76,2 | 0,0 | 0,0 | 1,1 |
+> | 2041 | 10,1 | 14,4 | 74,3 | 0,0 | 0,0 | 1,1 |
+> | 2042 | 10,7 | 15,7 | 72,2 | 0,0 | 0,0 | 1,2 |
+> | 2043 | 11,6 | 16,8 | 70,1 | 0,0 | 0,0 | 1,4 |
+> | 2044 | 12,3 | 17,8 | 68,4 | 0,0 | 0,0 | 1,4 |
+> | 2045 | 13,2 | 19,0 | 66,3 | 0,0 | 0,0 | 1,6 |
+> | 2046 | 13,8 | 20,1 | 64,4 | 0,0 | 0,0 | 1,6 |
+> | 2047 | 14,7 | 21,2 | 62,2 | 0,0 | 0,0 | 1,8 |
+> | 2048 | 15,5 | 22,3 | 60,2 | 0,0 | 0,0 | 2,0 |
+> | 2049 | 16,4 | 23,4 | 58,2 | 0,0 | 0,0 | 2,0 |
+> | 2050 | 17,0 | 24,6 | 56,3 | 0,0 | 0,0 | 2,1 |
+> | 2051 | 17,9 | 25,8 | 54,2 | 0,0 | 0,0 | 2,1 |
+> | 2052 | 18,7 | 26,7 | 52,3 | 0,0 | 0,0 | 2,3 |
+> | 2053 | 19,5 | 27,9 | 50,1 | 0,0 | 0,0 | 2,4 |
+> | 2054 | 20,2 | 29,0 | 48,2 | 0,0 | 0,0 | 2,4 |
+> | 2055 | 21,1 | 30,2 | 46,1 | 0,0 | 0,0 | 2,6 |
+> | 2056 | 21,9 | 31,3 | 44,1 | 0,0 | 0,0 | 2,6 |
+> | 2057 | 22,7 | 32,3 | 42,3 | 0,0 | 0,0 | 2,7 |
+> | 2058 | 23,3 | 33,6 | 40,1 | 0,0 | 0,0 | 2,9 |
+> | 2059 | 24,2 | 34,6 | 38,3 | 0,0 | 0,0 | 2,9 |
+> | 2060 | 25,0 | 35,7 | 36,1 | 0,0 | 0,0 | 3,1 |
+> | 2061 | 25,8 | 36,7 | 34,0 | 0,0 | 0,0 | 3,3 |
+> | 2062 | 26,5 | 38,1 | 32,0 | 0,0 | 0,0 | 3,3 |
+> | 2063 | 27,4 | 39,1 | 30,1 | 0,0 | 0,0 | 3,4 |
+> | 2064 | 28,2 | 40,3 | 28,0 | 0,0 | 0,0 | 3,4 |
+> | 2065 | 29,1 | 41,2 | 26,1 | 0,0 | 0,0 | 3,6 |
+> | 2066 | 29,7 | 42,6 | 24,0 | 0,0 | 0,0 | 3,8 |
+> | 2067 | 30,5 | 43,5 | 22,1 | 0,0 | 0,0 | 3,8 |
+> | 2068 | 31,4 | 44,8 | 19,9 | 0,0 | 0,0 | 3,9 |
+> | 2069 | 32,1 | 45,8 | 18,0 | 0,0 | 0,0 | 3,9 |
+> | 2070 | 32,9 | 47,0 | 15,9 | 0,0 | 0,0 | 4,1 |
+> | 2071 | 33,7 | 48,2 | 13,8 | 0,0 | 0,0 | 4,2 |
+> | 2072 | 34,5 | 49,1 | 12,0 | 0,0 | 0,0 | 4,2 |
+> | 2073 | 35,3 | 50,3 | 10,0 | 0,0 | 0,0 | 4,4 |
+> | 2074 | 36,0 | 51,4 | 8,1 | 0,0 | 0,0 | 4,4 |
+> | 2075 | 36,8 | 52,5 | 5,9 | 0,0 | 0,0 | 4,6 |
+> | 2076 | 37,7 | 53,6 | 3,9 | 0,0 | 0,0 | 4,8 |
+> | 2077 | 38,3 | 54,9 | 1,9 | 0,0 | 0,0 | 4,8 |
+> | 2078 | 39,2 | 55,8 | 0,0 | 0,0 | 0,0 | 5,0 |
+
 <!-- página 15 -->
 15
 com o tempo, conforme o 1.º mecanismo de compensação (transição 
@@ -369,6 +478,21 @@ O Comitê Gestor do IBS irá operacionalizar a transferência da cota-
 -parte da parcela estadual do IBS para os Municípios. Os Estados deve-
 rão informar para o Comitê Gestor os coeficientes necessários para que
 
+<!-- figura aca623490324 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Tabela: critérios da cota-parte dos municípios, ICMS x IBS
+>
+> | Critério constitucional | Cota-parte do ICMS | Cota-parte da parcela estadual do IBS |
+> |---|---|---|
+> | Valor adicionado | 65% | - |
+> | População | - | 80% |
+> | Melhoria de aprendizagem (conforme lei estadual) | 10% | 10% |
+> | Preservação ambiental (conforme lei estadual) | - | 5% |
+> | Montantes iguais para todos os Municípios do Estado | - | 5% |
+> | Critério livre (lei estadual) | 25% | - |
+
 <!-- página 16 -->
 16
 esta distribuição seja realizada de forma automática e centralizada.
@@ -384,6 +508,26 @@ A tabela traz a resposta para ambas as perguntas.
 A apuração do montante que cabe a cada Estado e Município será 
 realizada pelo Comitê Gestor. O contribuinte não enxerga essa transi-
 ção.
+
+<!-- figura e86889ee1547 -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Tabela: percentual conforme destino/população por ano
+>
+> | Ano | Percentual |
+> |---|---|
+> | 2029 | 2% conforme destino/população |
+> | 2030 | 4% |
+> | 2031 | 6% |
+> | 2032 | 8% |
+> | 2033 | 10% |
+> | ... | |
+> | 2074 | 92% |
+> | 2075 | 94% |
+> | 2076 | 96% |
+> | 2077 | 98% |
+> | 2078 | 100% conforme destino/população |
 
 <!-- página 17 -->
 17
@@ -548,6 +692,20 @@ A principal mudança para as empresas será na emissão dos docu-
 mentos fiscais
 •	 Continuarão utilizando os mesmos documentos fiscais de hoje. 
 Quem emite NFS-e continuará emitindo NFS-e;
+
+<!-- figura b7865666aca6 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Tabela: o que os municípios podem / devem fazer
+>
+> | O que os municípios podem / devem fazer? | E se não for feito? |
+> |---|---|
+> | A partir de 2026, **DEVEM** autorizar Nota Fiscal de Serviços (NFS-e) a partir do Portal Nacional, ou então adaptar seus emissores próprios com base nas Notas Técnicas da Reforma Tributária | (em vermelho) Suspensão temporária das transferências voluntárias (§ 7º do art. 62 da LC 214/2025) |
+> | **PODEM** fixar sua alíquota padrão de IBS, com vigência a partir de janeiro de 2029 | Será utilizada a alíquota de referência municipal |
+> | **PODEM** fixar percentual de *cashback* superior ao mínimo obrigatório | Será considerado o percentual mínimo de 20% |
+> | **DEVEM** verificar o preenchimento dos relatórios contábeis, especialmente o Siconfi da STN, mas também SIOPS, SIOPE, etc. As informações relativas à arrecadação de ISS e de cota-parte do ICMS são de extrema importância. | (em vermelho) Pode levar a cálculo incorreto do coeficiente de participação do Município, prejudicando o repasse do IBS da transição federativa até 2077 |
+> | **DEVEM** alterar a regulamentação do ISS, para prever redução gradual de alíquotas e benefícios fiscais a partir de 2029 | A redução já está definida no art. 128 do ADCT e no Art. 8º-B da LC 116/2003 |
 
 <!-- página 23 -->
 23

@@ -22,133 +22,60 @@ palavras_chave:
 
 # CPC 01 - Redução ao Valor Recuperável de Ativos
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 01 (R1) Redução ao Valor Recuperável de Ativos Correlação às Normas Internacionais de Contabilidade – IAS 36 (BV2010) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 01 (R1)
+
+Redução ao Valor Recuperável de Ativos
+
+Correlação às Normas Internacionais de Contabilidade – IAS 36 (BV2010)
+
+* Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 5 |
+| DEFINIÇÕES | 6 |
+| IDENTIFICAÇÃO DE ATIVO QUE PODE ESTAR DESVALORIZADO | 7 – 17 |
+| MENSURAÇÃO DO VALOR RECUPERÁVEL | 18 – 57 |
+| Mensuração do valor recuperável de ativo intangível com vida útil indefinida | 24 |
+| Valor justo líquido de despesa de venda | 25 – 29 |
+| Valor em uso | 30 – 57 |
+| Base para estimativas de fluxos de caixa futuros | 33 – 38 |
+| Composição das estimativas de fluxos de caixa futuros | 39 – 53 |
+| Fluxos de caixa futuros em moeda estrangeira | 54 |
+| Taxa de desconto | 55 – 57 |
+| RECONHECIMENTO E MENSURAÇÃO DE PERDA POR DESVALORIZAÇÃO | 58 – 64 |
+| UNIDADE GERADORA DE CAIXA E ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL) | 65 – 108 |
+| Identificação da unidade geradora de caixa à qual um ativo pertence | 66 – 73 |
+| Valor recuperável e valor contábil de unidade geradora de caixa | 74 – 103 |
 
-Item
+CPC_01(R1)
 
-OBJETIVO
+| Ágio por expectativa de rentabilidade futura (goodwill) | 80 – 99 |
+| --- | --- |
+| Alocação do ágio por expectativa de rentabilidade futura (goodwill) a unidade geradora de caixa | 80 – 87 |
+| Testando unidade geradora de caixa com ágio por expectativa de rentabilidade futura (goodwill) para redução ao valor recuperável | 88 – 95 |
+| Momento dos testes de redução ao valor recuperável | 96 – 99 |
+| Ativo corporativo | 100 – 103 |
+| Desvalorização em uma unidade geradora de caixa | 104 – 108 |
+| REVERSÃO DE PERDA POR DESVALORIZAÇÃO | 109 – 125 |
+| Reversão de perda por desvalorização para ativo individual | 117 – 121 |
+| Reversão de perda por desvalorização para uma unidade geradora de caixa | 122 – 123 |
+| Reversão de perda por desvalorização do ágio por expectativa de rentabilidade futura (goodwill) | 124 – 125 |
+| DIVULGAÇÃO | 126 – 136 |
+| Estimativas utilizadas para mensurar o valor recuperável de unidade geradora de caixa contendo ágio por expectativa de rentabilidade futura (goodwill) ou ativo intangível com vida útil indefinida | 134 – 140F |
+| DISPOSIÇÕES TRANSITÓRIAS | 141 |
+| APÊNDICES A, B e C |  |
 
-ALCANCE
-
-2–5
-
-DEFINIÇÕES
-
-IDENTIFICAÇÃO DE ATIVO QUE PODE ESTAR DESVALORIZADO
-
-7 – 17
-
-MENSURAÇÃO DO VALOR RECUPERÁVEL
-
-18 – 57
-
-Mensuração do valor recuperável de ativo intangível com vida útil indefinida
-
-24
-
-Valor justo líquido de despesa de venda
-
-25 – 29
-
-Valor em uso
-
-30 – 57
-
-Base para estimativas de fluxos de caixa futuros
-
-33 – 38
-
-Composição das estimativas de fluxos de caixa futuros
-
-39 – 53
-
-Fluxos de caixa futuros em moeda estrangeira Taxa de desconto
-
-54 55 – 57
-
-RECONHECIMENTO E MENSURAÇÃO DE PERDA POR DESVALORIZAÇÃO
-
-58 – 64
-
-UNIDADE GERADORA DE CAIXA E ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL)
-
-65 – 108
-
-Identificação da unidade geradora de caixa à qual um ativo pertence
-
-66 – 73
-
-Valor recuperável e valor contábil de unidade geradora de caixa
-
-74 – 103 CPC_01(R1)
-
-Ágio por expectativa de rentabilidade futura (goodwill)
-
-80 – 99
-
-Alocação do ágio por expectativa de rentabilidade futura (goodwill) a unidade geradora de caixa
-
-80 – 87
-
-Testando unidade geradora de caixa com ágio por expectativa de rentabilidade futura (goodwill) para redução ao valor recuperável
-
-88 – 95
-
-Momento dos testes de redução ao valor recuperável
-
-96 – 99
-
-Ativo corporativo
-
-100 – 103
-
-Desvalorização em uma unidade geradora de caixa
-
-104 – 108
-
-REVERSÃO DE PERDA POR DESVALORIZAÇÃO
-
-109 – 125
-
-Reversão de perda por desvalorização para ativo individual
-
-117 – 121
-
-Reversão de perda por desvalorização para uma unidade geradora de caixa
-
-122 – 123
-
-Reversão de perda por desvalorização do ágio por expectativa de rentabilidade futura (goodwill)
-
-124 – 125
-
-DIVULGAÇÃO
-
-126 – 136
-
-Estimativas utilizadas para mensurar o valor recuperável de unidade geradora de caixa contendo ágio por expectativa de rentabilidade futura (goodwill) ou ativo intangível com vida útil indefinida
-
-134 – 140F
-
-DISPOSIÇÕES TRANSITÓRIAS
-
-141
-
-APÊNDICES A, B e C
-
-Objetivo 1.
-
-O objetivo deste Pronunciamento Técnico é estabelecer procedimentos que a entidade deve aplicar para assegurar que seus ativos estejam registrados contabilmente por valor que não exceda seus valores de recuperação. Um ativo está registrado contabilmente por valor que excede seu valor de recuperação se o seu valor contábil exceder o montante a ser recuperado pelo uso ou pela venda do ativo. Se esse for o caso, o ativo é caracterizado como sujeito ao reconhecimento de perdas, e o Pronunciamento Técnico requer que a entidade reconheça um ajuste para perdas por desvalorização. O Pronunciamento Técnico também especifica quando a entidade deve reverter um ajuste para perdas por desvalorização e estabelece as divulgações requeridas.
-
-Alcance 2.
-
-Este pronunciamento deve ser aplicado na contabilização de ajuste para perdas por desvalorização de todos os ativos, exceto: (a) estoques (ver CPC 16 – Estoques); 2
+Objetivo 1. O objetivo deste Pronunciamento Técnico é estabelecer procedimentos que a entidade deve aplicar para assegurar que seus ativos estejam registrados contabilmente por valor que não exceda seus valores de recuperação. Um ativo está registrado contabilmente por valor que excede seu valor de recuperação se o seu valor contábil exceder o montante a ser recuperado pelo uso ou pela venda do ativo. Se esse for o caso, o ativo é caracterizado como sujeito ao reconhecimento de perdas, e o Pronunciamento Técnico requer que a entidade reconheça um ajuste para perdas por desvalorização. O Pronunciamento Técnico também especifica quando a entidade deve reverter um ajuste para perdas por desvalorização e estabelece as divulgações requeridas. Alcance 2. Este pronunciamento deve ser aplicado na contabilização de ajuste para perdas por desvalorização de todos os ativos, exceto: (a) estoques (ver CPC 16 – Estoques);
 
 CPC_01(R1)_rev_12
+
+2
 
 (b) ativos advindos de contratos de construção (ver Pronunciamento Técnico CPC 17 – Contratos de Construção); (b) ativos de contrato e ativos resultantes de custos para obter ou cumprir contratos que devem ser reconhecidos de acordo com o CPC 47 – Receita de Contrato com Cliente; (Alterada pela Revisão CPC 12)
 

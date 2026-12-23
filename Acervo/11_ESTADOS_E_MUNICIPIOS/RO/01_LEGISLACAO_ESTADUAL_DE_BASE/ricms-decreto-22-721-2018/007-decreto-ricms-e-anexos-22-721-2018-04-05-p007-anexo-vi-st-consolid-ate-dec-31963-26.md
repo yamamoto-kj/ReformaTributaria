@@ -872,2101 +872,813 @@ II - o montante dos valores de IPI, seguro, frete e de outros encargos debitados
 
 **Art. 70.** O trânsito de mercadorias promovido pelos revendedores será acobertado pelo DANFE relativo à NF-e emitida pelo sujeito passivo por substituição tributária, acompanhada de documento comprobatório da sua condição. (Convênio ICMS 45/99, cláusula quinta) (NR dada pelo Dec. 28726, de 26.12.23 – efeitos a partir de 1º.03.22) Redação anterior: Art. 70. O trânsito de mercadorias promovido pelos revendedores será acobertado pela NF-e emitida pelo sujeito passivo por substituição, acompanhada de documento comprobatório da sua condição. (Convênio ICMS 45/99, cláusula quinta)
 
-**Art. 71.** Deverá o sujeito passivo inscrito no Estado de Rondônia, que destine mercadorias a revendedores que efetuem venda porta a porta exclusivamente a consumidor final e que se utilize do sistema de marketing direto para comercialização dos seus produtos, adotar este regime de substituição tributária também para as operações internas realizadas nas mesmas condições previstas nesta Seção. (Convênio ICMS 45/99, cláusula sexta) PARTE 2 PRODUTOS SUJEITOS A SUBSTITUIÇÃO TRIBUTÁRIA TABELA I SEGMENTOS DE MERCADORIAS (Convênio ICMS 142/18, Anexo I) (NR dada pelo Dec. 23465, de 27.12.18 – efeitos a partir de 01.01.19). Redação Anterior: TABELA I SEGMENTOS DE MERCADORIAS (Convênio ICMS 52/17, Anexo I)
+Art. 71. Deverá o sujeito passivo inscrito no Estado de Rondônia, que destine mercadorias a revendedores que efetuem venda porta a porta exclusivamente a consumidor final e que se utilize do sistema de marketing direto para comercialização dos seus produtos, adotar este regime de substituição tributária também para as operações internas realizadas nas mesmas condições previstas nesta Seção. (Convênio ICMS 45/99, cláusula sexta)
 
-CÓDIGO SEGMENTO Autopeças. 01 Bebidas alcoólicas, exceto cerveja e chope. 02 Cervejas, chopes, refrigerantes, águas e outras bebidas. 03 Cigarros e outros produtos derivados do fumo. 04 Cimentos. 05 Combustíveis e lubrificantes. 06 Energia elétrica. 07 Ferramentas. 08 Lâmpadas, reatores e “starter”. 09 Materiais de construção e congêneres. 10 Materiais de limpeza. 11 Materiais elétricos. 12 Medicamentos de uso humano e outros produtos farmacêuticos para 13 uso humano ou veterinário. Papeis, plásticos, produtos cerâmicos e vidros. 14 Pneumáticos, câmaras de ar e protetores de borracha. 16 Produtos alimentícios. 17 Produtos de papelaria. 19 Produtos de perfumaria e de higiene pessoal e cosméticos. 20
+PARTE 2 PRODUTOS SUJEITOS A SUBSTITUIÇÃO TRIBUTÁRIA
 
-ITEM NOME DO SEGMENTO 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20
+| TABELA I |  |
+| --- | --- |
+| SEGMENTOS DE MERCADORIAS |  |
+| (Convênio ICMS 142/18, Anexo I) |  |
+|  | (NR dada pelo Dec. 23465, de 27.12.18 – efeitos a partir de 01.01.19). |
 
-21 22 23 24 25
+Redação Anterior: TABELA I SEGMENTOS DE MERCADORIAS
 
-REVOGADO PELO DEC. 27919/23 – EFEITOS A PARTIR DE 1º.03.23 - Produtos eletrônicos, eletroeletrônicos e eletrodomésticos. REVOGADO PELO DEC. 27547/22 – EFEITOS A PARTIR DE 1º.11.22 (Prot. ICMS 70/22) - Rações para animais domésticos.
+(Convênio ICMS 52/17, Anexo I)
 
-21
-
-Sorvetes e preparados para fabricação de sorvetes em máquinas. Tintas e vernizes. Veículos automotores. Veículos de duas e três rodas motorizados. Venda de mercadorias pelo sistema porta a porta.
-
-23 24 25 26 28
+| ITEM |  | NOME DO SEGMENTO | CÓDIGO DO SEGMENTO |  |
+| --- | --- | --- | --- | --- |
+| 01 |  | Autopeças. | 01 |  |
+| 02 |  | Bebidas alcoólicas, exceto cerveja e chope. | 02 |  |
+| 03 |  | Cervejas, chopes, refrigerantes, águas e outras bebidas. | 03 |  |
+| 04 |  | Cigarros e outros produtos derivados do fumo. | 04 |  |
+| 05 |  | Cimentos. | 05 |  |
+| 06 |  | Combustíveis e lubrificantes. | 06 |  |
+| 07 |  | Energia elétrica. | 07 |  |
+| 08 |  | Ferramentas. | 08 |  |
+| 09 |  | Lâmpadas, reatores e “starter”. | 09 |  |
+| 10 |  | Materiais de construção e congêneres. | 10 |  |
+| 11 |  | Materiais de limpeza. | 11 |  |
+| 12 |  | Materiais elétricos. | 12 |  |
+| 13 |  | Medicamentos de uso humano e outros produtos farmacêuticos para uso humano ou veterinário. | 13 |  |
+| 14 |  | Papeis, plásticos, produtos cerâmicos e vidros. | 14 |  |
+| 15 |  | Pneumáticos, câmaras de ar e protetores de borracha. | 16 |  |
+| 16 |  | Produtos alimentícios. | 17 |  |
+| 17 |  | Produtos de papelaria. | 19 |  |
+| 18 |  | Produtos de perfumaria e de higiene pessoal e cosméticos. | 20 |  |
+| 19 |  | REVOGADO PELO DEC. 27919/23 – EFEITOS A PARTIR DE 1º.03.23 - Produtos eletrônicos, eletroeletrônicos e eletrodomésticos. | 21 |  |
+| 20 |  | REVOGADO PELO DEC. 27547/22 – EFEITOS A PARTIR DE 1º.11.22 (Prot. ICMS 70/22) - Rações para animais domésticos. | 22 |  |
+| 21 |  | Sorvetes e preparados para fabricação de sorvetes em máquinas. | 23 |  |
+| 22 |  | Tintas e vernizes. | 24 |  |
+| 23 |  | Veículos automotores. | 25 |  |
+| 24 |  | Veículos de duas e três rodas motorizados. | 26 |  |
+| 25 |  | Venda de mercadorias pelo sistema porta a porta. | 28 |  |
 
 TABELA II
 
-22
-
-DO
-
 AUTOPEÇAS (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
 
-ITEM
-
-1.0
-
-2.0
-
-3.0 4.0
-
-5.0
-
-6.0
-
-7.0
-
-8.0
-
-DESCRIÇÃO Catalisadores em colmeia cerâmica ou metálica para conversão catalítica de gases de escape de veículos e outros catalisadores. Tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos. Protetores de caçamba. Reservatórios de óleo. Frisos, decalques, molduras e acabamentos. Correias de transmissão de borracha vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias. Juntas, gaxetas e outros elementos com função semelhante de vedação. Partes de veículos automóveis, tratores e
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-MVA AJUSTADA 4%
-
-7%
-
-12%
-
-MVA CORRIGIDA ALCGM
-
-01.001.00
-
-3815.12.10 3815.12.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.002.00
-
-3917
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.003.00
-
-3918.10.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.004.00
-
-3923.30.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.005.00
-
-3926.30.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.006.00
-
-4010.3 5910.00.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.007.00
-
-4016.93.00 4823.90.9
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.008.00
-
-4016.10.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-9.0
-
-10.0
-
-11.0
-
-12.0
-
-13.0
-
-14.0
-
-15.0
-
-máquinas autopropulsadas . Tapetes, revestimentos, mesmo confeccionados, batentes, buchas e coxins. Tecidos impregnados, revestidos, recobertos ou estratificados, com plástico. Mangueiras e tubos semelhantes, de matérias têxteis, mesmo com reforço ou acessórios de outras matérias. Encerados e toldos. Capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores. Guarnições de fricção (por exemplo, placas, rolos, tiras, segmentos, discos, anéis, pastilhas), não montadas, para freios, embreagens ou qualquer outro mecanismo de fricção, à base de amianto, de outras substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras matérias. Vidros de dimensões e
-
-01.009.00
-
-4016.99.90 5705.00.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.010.00
-
-5903.90.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.011.00
-
-5909.00.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.012.00
-
-6306.1
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.013.00
-
-6506.10.00
-
-30%
-
-55,03%
-
-50,19%
-
-42,11%
-
-61,49%
-
-01.014.00
-
-6813
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.015.00
-
-7007.11.00 7007.21.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-16.0
-
-17.0
-
-18.0
-
-19.0
-
-20.0
-
-21.0
-
-22.0
-
-23.0
-
-24.0
-
-25.0
-
-26.0
-
-27.0 28.0
-
-formatos que permitam aplicação automotiva. Espelhos retrovisores. Lentes de faróis, lanternas e outros utensílios. Cilindro de aço para GNV (gás natural veicular) Recipientes para gases comprimidos ou liquefeitos, de ferro fundido, ferro ou aço, exceto o descrito no item 18.0. Molas e folhas de molas, de ferro ou aço. Obras moldadas, de ferro fundido, ferro ou aço, exceto as do código 7325.91.00. Peso de chumbo para balanceamento de roda. Peso para balanceamento de roda e outros utensílios de estanho. Fechaduras e partes de fechaduras. Chaves apresentadas isoladamente. Dobradiças, guarnições, ferragens e artigos semelhantes de metais comuns. Triângulo de segurança. Motores de pistão
-
-01.016.00
-
-7009.10.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.017.00
-
-7014.00.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.018.00
-
-7311.00.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.019.00
-
-7311.00.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.020.00
-
-7320
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.021.00
-
-7325
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.022.00
-
-7806.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.023.00
-
-8007.00.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.024.00
-
-8301.20 8301.60
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.025.00
-
-8301.70
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.026.00
-
-8302.10.00 8302.30.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.027.00
-
-8310.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.028.00
-
-8407.3
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-29.0
-
-30.0
-
-31.0
-
-32.0
-
-33.0 34.0
-
-35.0
-
-36.0
-
-37.0
-
-38.0 39.0
-
-alternativo dos tipos utilizados para propulsão de veículos do Capítulo 87. Motores dos tipos utilizados para propulsão de veículos automotores. Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 8407 ou 8408. Motores hidráulicos. Bombas para combustíveis, lubrificantes ou líquidos de arrefecimento, próprias para motores de ignição por centelha ou por compressão. Bombas de vácuo Compressores e turbocompresso res de ar. Partes das bombas, compressores e turbo compressores dos CEST 01.032.00, 01.033.00 e 01.034.00. Máquinas e aparelhos de arcondicionado. Aparelhos para filtrar óleos minerais nos motores de ignição por centelha ou por compressão. Filtros a vácuo. Partes dos aparelhos para filtrar ou
-
-01.029.00
-
-8408.20
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.030.00
-
-8409.9
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.031.00
-
-8412.2
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.032.00
-
-8413.30
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.033.00
-
-8414.10.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.034.00
-
-8414.80.1 8414.80.2
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.035.00
-
-8413.91.90 8414.90.10 8414.90.3 8414.90.39
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.036.00
-
-8415.20
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.037.00
-
-8421.23.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.038.00
-
-8421.29.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.039.00
-
-8421.9
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-40.0
-
-41.0
-
-42.0
-
-43.0 44.0
-
-45.0
-
-45.1
-
-46.0
-
-47.0
-
-48.0 49.0
-
-50.0
-
-depurar líquidos ou gases. Extintores, mesmo carregados. Filtros de entrada de ar para motores de ignição por centelha ou por compressão. Depuradores por conversão catalítica de gases de escape. Macacos. Partes para macacos do CEST 01.043.00. Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias. Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias. Válvulas redutoras de pressão. Válvulas para transmissão óleo-hidráulicas ou pneumáticas. Válvulas solenoides. Rolamentos. Árvores de transmissão (incluídas as árvores de "cames" e virabrequins) e manivelas, mancais e
-
-01.040.00
-
-8424.10.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.041.00
-
-8421.31.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.042.00
-
-8421.32.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.043.00
-
-8425.42.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.044.00
-
-8431.10.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.045.00
-
-8431.49.2
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.045.01
-
-8433.90.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.046.00
-
-8481.10.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.047.00
-
-8481.2
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.048.00
-
-8481.80.92
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.049.00
-
-8482
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.050.00
-
-8483
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-51.0
-
-52.0
-
-53.0
-
-53.1
-
-"bronzes", engrenagens e rodas de fricção, eixos de esferas ou de roletes, redutores, multiplicadores, caixas de transmissão e variadores de velocidade, incluídos os conversores de torque, volantes e polias, incluídas as polias para cadernais, embreagens e dispositivos de acoplamento, incluídas as juntas de articulação Juntas metaloplásticas, jogos ou sortidos de juntas de composições diferentes, apresentados em bolsas, envelopes ou embalagens semelhantes, juntas de vedação mecânicas (selos mecânicos). Acoplamentos, embreagens, variadores de velocidade e freios, eletromagnético s. Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, exceto os classificados no CEST 01.053.01. Acumuladores
-
-01.051.00
-
-8484
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.052.00
-
-8505.20
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.053.00
-
-8507.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.053.01
-
-8507.10.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-54.0
-
-55.0
-
-56.0
-
-57.0
-
-elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, e de capacidade inferior ou igual a 20 Ah e tensão inferior ou igual a 12 V Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamosmagnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque), geradores (dínamos e alternadores, por exemplo) e conjuntoresdisjuntores utilizados com estes motores. Aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 8539), limpadores de para-brisas, degeladores e desembaçadore s (desembaciador es) elétricos e suas partes. Telefones móveis do tipo dos utilizados em veículos automóveis. Alto-falantes, amplificadores
-
-01.054.00
-
-8511
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.055.00
-
-8512.20 8512.40 8512.90.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.056.00
-
-8517.14.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.057.00
-
-8518
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-58.0
-
-59.0
-
-60.0
-
-61.0
-
-62.0
-
-62.1
-
-elétricos de audiofrequência e partes. Aparelhos elétricos de amplificação de som para veículos automotores. Aparelhos de reprodução de som. Aparelhos transmissores (emissores) de radiotelefonia ou radiotelegrafia (rádio receptor/transm issor). Aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia combinados com um aparelho de gravação ou de reprodução de som, do tipo utilizado em veículos automóveis. Outros aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia, do tipo utilizado em veículos automóveis. Outros aparelhos videofônicos de gravação ou de reprodução, mesmo incorporando um receptor de sinais videofônicos, dos tipos
-
-01.058.00
-
-8518.50.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.059.00
-
-8519.81
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.060.00
-
-8525.50.1 8525.60.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.061.00
-
-8527.21.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.062.00
-
-8527.29.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.062.01
-
-8521.90.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-63.0 64.0 65.0
-
-66.0 67.0 68.0
-
-69.0
-
-70.0
-
-71.0
-
-72.0
-
-73.0
-
-74.0
-
-75.0
-
-utilizados exclusivamente em veículos automotores. Antenas. Circuitos impressos. Interruptores e seccionadores e comutadores. Fusíveis e corta-circuitos de fusíveis. Disjuntores. Relés. Partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos dos CEST 01.065.00, 01.066.00, 01.067.00 e 01.068.00. Faróis e projetores, em unidades seladas. Lâmpadas e tubos de incandescência, exceto de raios ultravioleta ou infravermelhos. Cabos coaxiais e outros condutores elétricos coaxiais. Jogos de fios para velas de ignição e outros jogos de fios Carroçarias para os veículos automóveis das posições 8701 a 8705, incluídas as cabinas. Partes e acessórios dos veículos automóveis das posições 8701 a 8705.
-
-01.063.00
-
-8529.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.064.00
-
-8534.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.065.00
-
-8535.30 8536.50
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.066.00
-
-8536.10.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.067.00 01.068.00
-
-8536.20.00 8536.4
-
-35% 35%
-
-60,99% 60,99%
-
-55,96% 55,96%
-
-47,58% 47,58%
-
-67,70% 67,70%
-
-01.069.00
-
-8538
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.070.00
-
-8539.10
-
-60,03%
-
-90,84%
-
-84,88%
-
-74,94%
-
-98,80%
-
-01.071.00
-
-8539.2
-
-60,03%
-
-90,84%
-
-84,88%
-
-74,94%
-
-98,80%
-
-01.072.00
-
-8544.20.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.073.00
-
-8544.30.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.074.00
-
-8707
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.075.00
-
-8708
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-76.0
-
-77.0
-
-78.0
-
-79.0
-
-80.0
-
-81.0
-
-82.0
-
-83.0
-
-84.0
-
-85.0 86.0
-
-87.0
-
-Parte e acessórios de motocicletas (incluídos os ciclomotores). Engates para reboques e semirreboques. Medidores de nível, Medidores de vazão. Aparelhos para medida ou controle da pressão. Contadores, indicadores de velocidade e tacômetros, suas partes e acessórios. Amperímetros. Aparelhos digitais, de uso em veículos automóveis, para medida e indicação de múltiplas grandezas tais como: velocidade média, consumos instantâneo e médio e autonomia (computador de bordo). Controladores eletrônicos. Relógios para painéis de instrumentos e relógios semelhantes. Assentos e partes de assentos. Acendedores. Tubos de borracha vulcanizada não endurecida, mesmo providos de seus acessórios.
-
-01.076.00
-
-8714.1
-
-30%
-
-55,03%
-
-50,19%
-
-42,11%
-
-61,49%
-
-01.077.00
-
-8716.90.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.078.00
-
-9026.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.079.00
-
-9026.20
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.080.00
-
-9029
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.081.00
-
-9030.33.21
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.082.00
-
-9031.80.40
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.083.00
-
-9032.89.2
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.084.00
-
-9104.00.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.085.00
-
-9401.20.00 9401.99.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.086.00
-
-9613.80.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.087.00
-
-4009
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-88.0
-
-89.0
-
-90.0
-
-91.0 92.0
-
-93.0
-
-94.0 95.0
-
-96.0
-
-97.0 98.0
-
-Juntas de vedação de cortiça natural e de amianto Papel-diagrama para tacógrafo, em disco. Fitas, tiras, adesivos, autocolantes, de plástico, refletores, mesmo em rolos; placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, para-choques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários. Cilindros pneumáticos. Bomba elétrica de lavador de para-brisa. Bomba de assistência de direção hidráulica Motoventilador es. Filtros de pólen do arcondicionado. "Máquina" de vidro elétrico de porta. Motor de limpador de para-brisa. Bobinas de reatância e de
-
-01.088.00
-
-4504.90.00 6812.99.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.089.00
-
-4823.40.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.090.00
-
-3919.10 3919.90 8708.29.99
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.091.00
-
-8412.31.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.092.00
-
-8413.19.00 8413.50.90 8413.81.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.093.00
-
-8413.60.19 8413.70.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.094.00
-
-8414.59.10 8414.59.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.095.00
-
-8421.39.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.096.00
-
-8501.10.19
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.097.00
-
-8501.31.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.098.00
-
-8504.50.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-99.0
-
-100.0
-
-101.0
-
-102.0
-
-103.0
-
-104.0
-
-105.0 106.0
-
-107.0 108.0 109.0 111.0 112.0
-
-113.0 114.0
-
-115.0
-
-116.0
-
-117.0
-
-autoindução. Baterias de chumbo e de níquel-cádmio. Aparelhos de sinalização acústica (buzina). Instrumentos para regulação de grandezas não elétricas. Analisadores de gases ou de fumaça (sonda lambda). Perfilados de borracha vulcanizada não endurecida. Artefatos de pasta de fibra de uso automotivo. Tapetes/carpete s – náilon. Tapetes de matérias têxteis sintéticas. Forração interior capacete. Outros parabrisas. Moldura com espelho. Corrente transmissão. Outras correntes de transmissão. Condensador tubular metálico. Trocadores de calor. Partes de aparelhos mecânicos de pulverizar ou dispersar. Macacos manuais para veículos. Caçambas, pás, ganchos e tenazes para
-
-01.099.00
-
-8507.20 8507.30
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.100.00
-
-8512.30.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.101.00
-
-9032.89.8 9032.89.9
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.102.00
-
-9027.10.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.103.00
-
-4008.11.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.104.00
-
-5601.22.19
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.105.00
-
-5703.29.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.106.00
-
-5703.39.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.107.00
-
-5911.90.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.108.00
-
-6903.90.99
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.109.00
-
-7007.29.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.111.00
-
-7315.11.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.112.00
-
-7315.12.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.113.00
-
-8418.99.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.114.00
-
-8419.50
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.115.00
-
-8424.90.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.116.00
-
-8425.49.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.117.00
-
-8431.41.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-118.0
-
-119.0 120.0 121.0 122.0
-
-123.0 124.0 125.0 126.0
-
-127.0
-
-128.0
-
-999
-
-máquinas rodoviárias. Geradores de corrente alternada de potência não superior a 75 kVA. Aparelhos elétricos para alarme de uso automotivo. Bússolas. Indicadores de temperatura. Partes de indicadores de temperatura. Partes de aparelhos de medida ou controle. Termostatos. Instrumentos e aparelhos para regulação. Pressostatos. Peças para reboques e semirreboques, exceto os itens classificados no CEST 01.077.00. Geradores de ar quente a combustível líquido, com capacidade superior ou igual a 1.500 kcal/h, mas inferior ou igual a 10.400 kcal/h, do tipo dos utilizados em veículos automóveis. Outras peças, partes e acessórios para veículos automotores não relacionados nos demais itens desta Tabela.
-
-01.118.00
-
-8501.61.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.119.00
-
-8531.10.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.120.00
-
-9014.10.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.121.00
-
-9025.19.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.122.00
-
-9025.90.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.123.00
-
-9026.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.124.00
-
-9032.10.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.125.00
-
-9032.10.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.126.00
-
-9032.20.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.127.00
-
-8716.90
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.128.00
-
-7322.90.10
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
-
-01.999.00
-
-3923.50.00 3926.90.10 3926.90.21 3926.90.90 4005.10.90 4006.90.00 4008.29.00 4016.91.00 4205.00.00
-
-35%
-
-60,99%
-
-55,96%
-
-47,58%
-
-67,70%
+| ITEM | DESCRIÇÃO |  |  | CEST | NCM/SH | MVA ORIGINAL |  | MVA AJUSTADA |  |  |  |  | MVA |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | CORRIGIDA |  |
+|  |  |  |  |  |  |  | 4% |  | 7% | 12% |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | ALCGM |  |
+| 1.0 |  | Catalisadores |  | 01.001.00 | 3815.12.10 3815.12.90 | 35% | 60,99% |  | 55,96% | 47,58% |  | 67,70% |  |  |
+|  |  | em colmeia |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | cerâmica ou |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | metálica para |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | conversão |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | catalítica de |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | gases de escape |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | de veículos e |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | outros |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | catalisadores. |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2.0 |  | Tubos e seus |  | 01.002.00 | 3917 | 35% | 60,99% |  | 55,96% | 47,58% |  | 67,70% |  |  |
+|  |  | acessórios (por |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | exemplo, |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | juntas, |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | cotovelos, |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | flanges, |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | uniões), de |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | plásticos. |  |  |  |  |  |  |  |  |  |  |  |  |
+| 3.0 |  | Protetores de |  | 01.003.00 | 3918.10.00 | 35% | 60,99% |  | 55,96% | 47,58% |  | 67,70% |  |  |
+|  |  | caçamba. |  |  |  |  |  |  |  |  |  |  |  |  |
+| 4.0 |  | Reservatórios |  | 01.004.00 | 3923.30.00 | 35% | 60,99% |  | 55,96% | 47,58% |  | 67,70% |  |  |
+|  |  | de óleo. |  |  |  |  |  |  |  |  |  |  |  |  |
+| 5.0 |  | Frisos, |  | 01.005.00 | 3926.30.00 | 35% | 60,99% |  | 55,96% | 47,58% |  | 67,70% |  |  |
+|  |  | decalques, |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | molduras e |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | acabamentos. |  |  |  |  |  |  |  |  |  |  |  |  |
+| 6.0 | Correias de transmissão de borracha vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias. |  |  | 01.006.00 | 4010.3 5910.00.00 | 35% | 60,99% |  | 55,96% | 47,58% |  | 67,70% |  |  |
+| 7.0 |  | Juntas, gaxetas |  | 01.007.00 | 4016.93.00 4823.90.9 | 35% | 60,99% |  | 55,96% | 47,58% |  | 67,70% |  |  |
+|  |  | e outros |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | elementos com |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | função |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | semelhante de |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | vedação. |  |  |  |  |  |  |  |  |  |  |  |  |
+| 8.0 |  | Partes de |  | 01.008.00 | 4016.10.10 | 35% | 60,99% |  | 55,96% | 47,58% |  | 67,70% |  |  |
+|  |  | veículos |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | automóveis, |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | tratores e |  |  |  |  |  |  |  |  |  |  |  |  |
+
+|  |  | máquinas |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | autopropulsadas |  |  |  |  |  |  |  |  |  |  |
+|  |  | . |  |  |  |  |  |  |  |  |  |  |
+| 9.0 |  | Tapetes, |  | 01.009.00 | 4016.99.90 5705.00.00 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | revestimentos, |  |  |  |  |  |  |  |  |  |  |
+|  |  | mesmo |  |  |  |  |  |  |  |  |  |  |
+|  |  | confeccionados, |  |  |  |  |  |  |  |  |  |  |
+|  |  | batentes, |  |  |  |  |  |  |  |  |  |  |
+|  |  | buchas e |  |  |  |  |  |  |  |  |  |  |
+|  |  | coxins. |  |  |  |  |  |  |  |  |  |  |
+| 10.0 |  | Tecidos |  | 01.010.00 | 5903.90.00 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | impregnados, |  |  |  |  |  |  |  |  |  |  |
+|  |  | revestidos, |  |  |  |  |  |  |  |  |  |  |
+|  |  | recobertos ou |  |  |  |  |  |  |  |  |  |  |
+|  |  | estratificados, |  |  |  |  |  |  |  |  |  |  |
+|  |  | com plástico. |  |  |  |  |  |  |  |  |  |  |
+| 11.0 |  | Mangueiras e |  | 01.011.00 | 5909.00.00 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | tubos |  |  |  |  |  |  |  |  |  |  |
+|  |  | semelhantes, de |  |  |  |  |  |  |  |  |  |  |
+|  |  | matérias têxteis, |  |  |  |  |  |  |  |  |  |  |
+|  |  | mesmo com |  |  |  |  |  |  |  |  |  |  |
+|  |  | reforço ou |  |  |  |  |  |  |  |  |  |  |
+|  |  | acessórios de |  |  |  |  |  |  |  |  |  |  |
+|  |  | outras matérias. |  |  |  |  |  |  |  |  |  |  |
+| 12.0 |  | Encerados e |  | 01.012.00 | 6306.1 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | toldos. |  |  |  |  |  |  |  |  |  |  |
+| 13.0 |  | Capacetes e |  | 01.013.00 | 6506.10.00 |  |  | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  |  | artefatos de uso |  |  |  |  |  |  |  |  |  |  |
+|  |  | semelhante, de |  |  |  |  |  |  |  |  |  |  |
+|  |  | proteção, para |  |  |  |  |  |  |  |  |  |  |
+|  |  | uso em |  |  |  |  |  |  |  |  |  |  |
+|  |  | motocicletas, |  |  |  |  |  |  |  |  |  |  |
+|  |  | incluídos |  |  |  |  |  |  |  |  |  |  |
+|  |  | ciclomotores. |  |  |  |  |  |  |  |  |  |  |
+| 14.0 |  | Guarnições de |  | 01.014.00 | 6813 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | fricção (por |  |  |  |  |  |  |  |  |  |  |
+|  |  | exemplo, |  |  |  |  |  |  |  |  |  |  |
+|  |  | placas, rolos, |  |  |  |  |  |  |  |  |  |  |
+|  |  | tiras, |  |  |  |  |  |  |  |  |  |  |
+|  |  | segmentos, |  |  |  |  |  |  |  |  |  |  |
+|  |  | discos, anéis, |  |  |  |  |  |  |  |  |  |  |
+|  |  | pastilhas), não |  |  |  |  |  |  |  |  |  |  |
+|  |  | montadas, para |  |  |  |  |  |  |  |  |  |  |
+|  |  | freios, |  |  |  |  |  |  |  |  |  |  |
+|  |  | embreagens ou |  |  |  |  |  |  |  |  |  |  |
+|  |  | qualquer outro |  |  |  |  |  |  |  |  |  |  |
+|  |  | mecanismo de |  |  |  |  |  |  |  |  |  |  |
+|  |  | fricção, à base |  |  |  |  |  |  |  |  |  |  |
+|  |  | de amianto, de |  |  |  |  |  |  |  |  |  |  |
+|  |  | outras |  |  |  |  |  |  |  |  |  |  |
+|  |  | substâncias |  |  |  |  |  |  |  |  |  |  |
+|  |  | minerais ou de |  |  |  |  |  |  |  |  |  |  |
+|  |  | celulose, |  |  |  |  |  |  |  |  |  |  |
+|  |  | mesmo |  |  |  |  |  |  |  |  |  |  |
+|  |  | combinadas |  |  |  |  |  |  |  |  |  |  |
+|  |  | com têxteis ou |  |  |  |  |  |  |  |  |  |  |
+|  |  | outras matérias. |  |  |  |  |  |  |  |  |  |  |
+| 15.0 |  | Vidros de |  | 01.015.00 |  | 7007.11.00 |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | dimensões e |  |  |  | 7007.21.00 |  |  |  |  |  |  |
+
+|  |  | formatos que |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | permitam |  |  |  |  |  |  |  |  |
+|  |  | aplicação |  |  |  |  |  |  |  |  |
+|  |  | automotiva. |  |  |  |  |  |  |  |  |
+| 16.0 |  | Espelhos |  | 01.016.00 | 7009.10.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | retrovisores. |  |  |  |  |  |  |  |  |
+| 17.0 |  | Lentes de |  | 01.017.00 | 7014.00.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | faróis, lanternas |  |  |  |  |  |  |  |  |
+|  |  | e outros |  |  |  |  |  |  |  |  |
+|  |  | utensílios. |  |  |  |  |  |  |  |  |
+| 18.0 |  | Cilindro de aço |  | 01.018.00 | 7311.00.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | para GNV (gás |  |  |  |  |  |  |  |  |
+|  |  | natural |  |  |  |  |  |  |  |  |
+|  |  | veicular) |  |  |  |  |  |  |  |  |
+| 19.0 |  | Recipientes |  | 01.019.00 | 7311.00.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | para gases |  |  |  |  |  |  |  |  |
+|  |  | comprimidos |  |  |  |  |  |  |  |  |
+|  |  | ou liquefeitos, |  |  |  |  |  |  |  |  |
+|  |  | de ferro |  |  |  |  |  |  |  |  |
+|  |  | fundido, ferro |  |  |  |  |  |  |  |  |
+|  |  | ou aço, exceto o |  |  |  |  |  |  |  |  |
+|  |  | descrito no item |  |  |  |  |  |  |  |  |
+|  |  | 18.0. |  |  |  |  |  |  |  |  |
+| 20.0 |  | Molas e folhas |  | 01.020.00 | 7320 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | de molas, de |  |  |  |  |  |  |  |  |
+|  |  | ferro ou aço. |  |  |  |  |  |  |  |  |
+| 21.0 |  | Obras |  | 01.021.00 | 7325 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | moldadas, de |  |  |  |  |  |  |  |  |
+|  |  | ferro fundido, |  |  |  |  |  |  |  |  |
+|  |  | ferro ou aço, |  |  |  |  |  |  |  |  |
+|  |  | exceto as do |  |  |  |  |  |  |  |  |
+|  |  | código |  |  |  |  |  |  |  |  |
+|  |  | 7325.91.00. |  |  |  |  |  |  |  |  |
+| 22.0 |  | Peso de |  | 01.022.00 | 7806.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | chumbo para |  |  |  |  |  |  |  |  |
+|  |  | balanceamento |  |  |  |  |  |  |  |  |
+|  |  | de roda. |  |  |  |  |  |  |  |  |
+| 23.0 |  | Peso para |  | 01.023.00 | 8007.00.90 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | balanceamento |  |  |  |  |  |  |  |  |
+|  |  | de roda e outros |  |  |  |  |  |  |  |  |
+|  |  | utensílios de |  |  |  |  |  |  |  |  |
+|  |  | estanho. |  |  |  |  |  |  |  |  |
+| 24.0 |  | Fechaduras e |  | 01.024.00 | 8301.20 8301.60 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | partes de |  |  |  |  |  |  |  |  |
+|  |  | fechaduras. |  |  |  |  |  |  |  |  |
+| 25.0 |  | Chaves |  | 01.025.00 | 8301.70 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | apresentadas |  |  |  |  |  |  |  |  |
+|  |  | isoladamente. |  |  |  |  |  |  |  |  |
+| 26.0 |  | Dobradiças, |  | 01.026.00 | 8302.10.00 8302.30.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | guarnições, |  |  |  |  |  |  |  |  |
+|  |  | ferragens e |  |  |  |  |  |  |  |  |
+|  |  | artigos |  |  |  |  |  |  |  |  |
+|  |  | semelhantes de |  |  |  |  |  |  |  |  |
+|  |  | metais comuns. |  |  |  |  |  |  |  |  |
+| 27.0 |  | Triângulo de |  | 01.027.00 | 8310.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | segurança. |  |  |  |  |  |  |  |  |
+| 28.0 |  | Motores de |  | 01.028.00 | 8407.3 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | pistão |  |  |  |  |  |  |  |  |
+
+|  |  |  |  | alternativo dos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | tipos utilizados |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | para propulsão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de veículos do |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | Capítulo 87. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 29.0 |  |  |  | Motores dos |  | 01.029.00 |  |  | 8408.20 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | tipos utilizados |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | para propulsão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automotores. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 30.0 |  |  |  | Partes |  | 01.030.00 |  |  | 8409.9 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | reconhecíveis |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | como exclusiva |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinadas aos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | motores das |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | posições 8407 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou 8408. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 31.0 |  |  |  | Motores |  | 01.031.00 |  |  | 8412.2 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | hidráulicos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 32.0 |  |  |  | Bombas para |  | 01.032.00 |  |  | 8413.30 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | combustíveis, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | lubrificantes ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | líquidos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | arrefecimento, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | próprias para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | motores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ignição por |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | centelha ou por |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 33.0 |  |  |  | Bombas de |  | 01.033.00 |  |  | 8414.10.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | vácuo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 34.0 |  |  |  | Compressores e |  | 01.034.00 |  |  | 8414.80.1 8414.80.2 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | turbocompresso |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | res de ar. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 35.0 |  |  |  | Partes das |  | 01.035.00 |  |  | 8413.91.90 8414.90.10 8414.90.3 8414.90.39 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | bombas, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | compressores e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | compressores |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | dos CEST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.032.00, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.033.00 e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.034.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 36.0 |  |  |  | Máquinas e |  | 01.036.00 |  |  | 8415.20 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | aparelhos de ar- |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | condicionado. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 37.0 |  |  |  | Aparelhos para |  | 01.037.00 |  |  | 8421.23.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | filtrar óleos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | minerais nos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | motores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ignição por |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | centelha ou por |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 38.0 |  |  | Filtros a vácuo. |  |  | 01.038.00 |  |  | 8421.29.90 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 39.0 |  |  |  | Partes dos |  | 01.039.00 |  |  | 8421.9 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | aparelhos para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | filtrar ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+|  |  |  |  | depurar |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | líquidos ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | gases. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 40.0 |  |  |  | Extintores, |  | 01.040.00 |  |  | 8424.10.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | mesmo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | carregados. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 41.0 |  |  |  | Filtros de |  | 01.041.00 |  |  | 8421.31.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | entrada de ar |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | para motores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ignição por |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | centelha ou por |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 42.0 |  |  |  | Depuradores |  | 01.042.00 |  |  | 8421.32.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | por conversão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | catalítica de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | gases de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | escape. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 43.0 |  |  | Macacos. |  |  | 01.043.00 |  |  | 8425.42.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 44.0 |  |  |  | Partes para |  | 01.044.00 |  |  | 8431.10.10 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | macacos do |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | CEST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.043.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 45.0 |  |  |  | Partes |  | 01.045.00 |  |  | 8431.49.2 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | reconhecíveis |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | como exclusiva |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinadas às |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | máquinas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | agrícolas ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | rodoviárias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 45.1 |  |  |  | Partes |  | 01.045.01 |  |  | 8433.90.90 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | reconhecíveis |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | como exclusiva |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinadas às |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | máquinas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | agrícolas ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | rodoviárias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 46.0 |  |  |  | Válvulas |  | 01.046.00 |  |  | 8481.10.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | redutoras de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | pressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 47.0 |  |  |  | Válvulas para |  | 01.047.00 |  |  | 8481.2 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | transmissão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | óleo-hidráulicas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou pneumáticas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 48.0 |  |  |  | Válvulas |  | 01.048.00 |  |  | 8481.80.92 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | solenoides. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 49.0 |  |  | Rolamentos. |  |  | 01.049.00 |  |  | 8482 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 50.0 |  |  |  | Árvores de |  | 01.050.00 |  |  | 8483 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | transmissão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | (incluídas as |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | árvores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | "cames" e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | virabrequins) e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | manivelas, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | mancais e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+|  |  |  |  | "bronzes", |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | engrenagens e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | rodas de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | fricção, eixos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de esferas ou de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | roletes, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | redutores, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | multiplicadores, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | caixas de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | transmissão e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | variadores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | velocidade, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | incluídos os |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | conversores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | torque, volantes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | e polias, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | incluídas as |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | polias para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | cadernais, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | embreagens e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | dispositivos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | acoplamento, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | incluídas as |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | juntas de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | articulação |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 51.0 |  |  |  | Juntas |  | 01.051.00 |  |  | 8484 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | metaloplásticas, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | jogos ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | sortidos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | juntas de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | composições |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | diferentes, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | apresentados |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | em bolsas, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | envelopes ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | embalagens |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semelhantes, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | juntas de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | vedação |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | mecânicas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | (selos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | mecânicos). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 52.0 |  |  |  | Acoplamentos, |  | 01.052.00 |  |  | 8505.20 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | embreagens, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | variadores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | velocidade e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | freios, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | eletromagnético |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | s. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 53.0 |  |  |  | Acumuladores |  | 01.053.00 |  |  | 8507.10 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | elétricos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | chumbo, do |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | tipo utilizado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | para o arranque |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | dos motores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | pistão, exceto |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | os classificados |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | no CEST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.053.01. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 53.1 |  |  | Acumuladores |  |  | 01.053.01 |  |  | 8507.10.10 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+
+|  |  | elétricos de |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | chumbo, do |  |  |  |  |  |  |  |  |
+|  |  | tipo utilizado |  |  |  |  |  |  |  |  |
+|  |  | para o arranque |  |  |  |  |  |  |  |  |
+|  |  | dos motores de |  |  |  |  |  |  |  |  |
+|  |  | pistão, e de |  |  |  |  |  |  |  |  |
+|  |  | capacidade |  |  |  |  |  |  |  |  |
+|  |  | inferior ou igual |  |  |  |  |  |  |  |  |
+|  |  | a 20 Ah e |  |  |  |  |  |  |  |  |
+|  |  | tensão inferior |  |  |  |  |  |  |  |  |
+|  |  | ou igual a 12 V |  |  |  |  |  |  |  |  |
+| 54.0 |  | Aparelhos e |  | 01.054.00 | 8511 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | dispositivos |  |  |  |  |  |  |  |  |
+|  |  | elétricos de |  |  |  |  |  |  |  |  |
+|  |  | ignição ou de |  |  |  |  |  |  |  |  |
+|  |  | arranque para |  |  |  |  |  |  |  |  |
+|  |  | motores de |  |  |  |  |  |  |  |  |
+|  |  | ignição por |  |  |  |  |  |  |  |  |
+|  |  | centelha ou por |  |  |  |  |  |  |  |  |
+|  |  | compressão |  |  |  |  |  |  |  |  |
+|  |  | (por exemplo, |  |  |  |  |  |  |  |  |
+|  |  | magnetos, |  |  |  |  |  |  |  |  |
+|  |  | dínamos- |  |  |  |  |  |  |  |  |
+|  |  | magnetos, |  |  |  |  |  |  |  |  |
+|  |  | bobinas de |  |  |  |  |  |  |  |  |
+|  |  | ignição, velas |  |  |  |  |  |  |  |  |
+|  |  | de ignição ou |  |  |  |  |  |  |  |  |
+|  |  | de |  |  |  |  |  |  |  |  |
+|  |  | aquecimento, |  |  |  |  |  |  |  |  |
+|  |  | motores de |  |  |  |  |  |  |  |  |
+|  |  | arranque), |  |  |  |  |  |  |  |  |
+|  |  | geradores |  |  |  |  |  |  |  |  |
+|  |  | (dínamos e |  |  |  |  |  |  |  |  |
+|  |  | alternadores, |  |  |  |  |  |  |  |  |
+|  |  | por exemplo) e |  |  |  |  |  |  |  |  |
+|  |  | conjuntores- |  |  |  |  |  |  |  |  |
+|  |  | disjuntores |  |  |  |  |  |  |  |  |
+|  |  | utilizados com |  |  |  |  |  |  |  |  |
+|  |  | estes motores. |  |  |  |  |  |  |  |  |
+| 55.0 |  | Aparelhos |  | 01.055.00 | 8512.20 8512.40 8512.90.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | elétricos de |  |  |  |  |  |  |  |  |
+|  |  | iluminação ou |  |  |  |  |  |  |  |  |
+|  |  | de sinalização |  |  |  |  |  |  |  |  |
+|  |  | (exceto os da |  |  |  |  |  |  |  |  |
+|  |  | posição 8539), |  |  |  |  |  |  |  |  |
+|  |  | limpadores de |  |  |  |  |  |  |  |  |
+|  |  | para-brisas, |  |  |  |  |  |  |  |  |
+|  |  | degeladores e |  |  |  |  |  |  |  |  |
+|  |  | desembaçadore |  |  |  |  |  |  |  |  |
+|  |  | s |  |  |  |  |  |  |  |  |
+|  |  | (desembaciador |  |  |  |  |  |  |  |  |
+|  |  | es) elétricos e |  |  |  |  |  |  |  |  |
+|  |  | suas partes. |  |  |  |  |  |  |  |  |
+| 56.0 |  | Telefones |  | 01.056.00 | 8517.14.10 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | móveis do tipo |  |  |  |  |  |  |  |  |
+|  |  | dos utilizados |  |  |  |  |  |  |  |  |
+|  |  | em veículos |  |  |  |  |  |  |  |  |
+|  |  | automóveis. |  |  |  |  |  |  |  |  |
+| 57.0 |  | Alto-falantes, |  | 01.057.00 | 8518 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | amplificadores |  |  |  |  |  |  |  |  |
+
+|  |  | elétricos de |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | audiofrequência |  |  |  |  |  |  |  |  |
+|  |  | e partes. |  |  |  |  |  |  |  |  |
+| 58.0 |  | Aparelhos |  | 01.058.00 | 8518.50.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | elétricos de |  |  |  |  |  |  |  |  |
+|  |  | amplificação de |  |  |  |  |  |  |  |  |
+|  |  | som para |  |  |  |  |  |  |  |  |
+|  |  | veículos |  |  |  |  |  |  |  |  |
+|  |  | automotores. |  |  |  |  |  |  |  |  |
+| 59.0 |  | Aparelhos de |  | 01.059.00 | 8519.81 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | reprodução de |  |  |  |  |  |  |  |  |
+|  |  | som. |  |  |  |  |  |  |  |  |
+| 60.0 |  | Aparelhos |  | 01.060.00 | 8525.50.1 8525.60.10 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | transmissores |  |  |  |  |  |  |  |  |
+|  |  | (emissores) de |  |  |  |  |  |  |  |  |
+|  |  | radiotelefonia |  |  |  |  |  |  |  |  |
+|  |  | ou |  |  |  |  |  |  |  |  |
+|  |  | radiotelegrafia |  |  |  |  |  |  |  |  |
+|  |  | (rádio |  |  |  |  |  |  |  |  |
+|  |  | receptor/transm |  |  |  |  |  |  |  |  |
+|  |  | issor). |  |  |  |  |  |  |  |  |
+| 61.0 |  | Aparelhos |  | 01.061.00 | 8527.21.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | receptores de |  |  |  |  |  |  |  |  |
+|  |  | radiodifusão |  |  |  |  |  |  |  |  |
+|  |  | que só |  |  |  |  |  |  |  |  |
+|  |  | funcionem com |  |  |  |  |  |  |  |  |
+|  |  | fonte externa de |  |  |  |  |  |  |  |  |
+|  |  | energia |  |  |  |  |  |  |  |  |
+|  |  | combinados |  |  |  |  |  |  |  |  |
+|  |  | com um |  |  |  |  |  |  |  |  |
+|  |  | aparelho de |  |  |  |  |  |  |  |  |
+|  |  | gravação ou de |  |  |  |  |  |  |  |  |
+|  |  | reprodução de |  |  |  |  |  |  |  |  |
+|  |  | som, do tipo |  |  |  |  |  |  |  |  |
+|  |  | utilizado em |  |  |  |  |  |  |  |  |
+|  |  | veículos |  |  |  |  |  |  |  |  |
+|  |  | automóveis. |  |  |  |  |  |  |  |  |
+| 62.0 |  | Outros |  | 01.062.00 | 8527.29.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | aparelhos |  |  |  |  |  |  |  |  |
+|  |  | receptores de |  |  |  |  |  |  |  |  |
+|  |  | radiodifusão |  |  |  |  |  |  |  |  |
+|  |  | que só |  |  |  |  |  |  |  |  |
+|  |  | funcionem com |  |  |  |  |  |  |  |  |
+|  |  | fonte externa de |  |  |  |  |  |  |  |  |
+|  |  | energia, do tipo |  |  |  |  |  |  |  |  |
+|  |  | utilizado em |  |  |  |  |  |  |  |  |
+|  |  | veículos |  |  |  |  |  |  |  |  |
+|  |  | automóveis. |  |  |  |  |  |  |  |  |
+| 62.1 |  | Outros |  | 01.062.01 | 8521.90.90 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | aparelhos |  |  |  |  |  |  |  |  |
+|  |  | videofônicos de |  |  |  |  |  |  |  |  |
+|  |  | gravação ou de |  |  |  |  |  |  |  |  |
+|  |  | reprodução, |  |  |  |  |  |  |  |  |
+|  |  | mesmo |  |  |  |  |  |  |  |  |
+|  |  | incorporando |  |  |  |  |  |  |  |  |
+|  |  | um receptor de |  |  |  |  |  |  |  |  |
+|  |  | sinais |  |  |  |  |  |  |  |  |
+|  |  | videofônicos, |  |  |  |  |  |  |  |  |
+|  |  | dos tipos |  |  |  |  |  |  |  |  |
+
+|  |  |  |  | utilizados |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | exclusivamente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | em veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automotores. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 63.0 |  |  | Antenas. |  |  | 01.063.00 |  |  | 8529.10 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 64.0 |  |  |  | Circuitos |  | 01.064.00 |  |  | 8534.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | impressos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 65.0 |  |  |  | Interruptores e |  | 01.065.00 |  |  | 8535.30 8536.50 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | seccionadores e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | comutadores. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 66.0 |  |  |  | Fusíveis e |  | 01.066.00 |  |  | 8536.10.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | corta-circuitos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de fusíveis. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 67.0 |  |  | Disjuntores. |  |  | 01.067.00 |  |  | 8536.20.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+|  | 68.0 |  |  | Relés. |  |  | 01.068.00 |  |  | 8536.4 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 69.0 |  |  |  | Partes |  | 01.069.00 |  |  | 8538 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | reconhecíveis |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | como |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exclusivas ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinados aos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | aparelhos dos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | CEST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.065.00, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.066.00, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.067.00 e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.068.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 70.0 |  |  |  | Faróis e |  | 01.070.00 |  |  | 8539.10 |  |  | 60,03% |  |  | 90,84% |  |  | 84,88% |  |  | 74,94% |  |  | 98,80% |  |  |
+|  |  |  |  | projetores, em |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | unidades |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | seladas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 71.0 |  |  |  | Lâmpadas e |  | 01.071.00 |  |  | 8539.2 |  |  | 60,03% |  |  | 90,84% |  |  | 84,88% |  |  | 74,94% |  |  | 98,80% |  |  |
+|  |  |  |  | tubos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | incandescência, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exceto de raios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ultravioleta ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | infravermelhos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 72.0 |  |  |  | Cabos coaxiais |  | 01.072.00 |  |  | 8544.20.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | e outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | condutores |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | elétricos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | coaxiais. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 73.0 |  |  |  | Jogos de fios |  | 01.073.00 |  |  | 8544.30.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | para velas de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ignição e outros |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | jogos de fios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 74.0 |  |  |  | Carroçarias |  | 01.074.00 |  |  | 8707 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | para os veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automóveis das |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | posições 8701 a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 8705, incluídas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | as cabinas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 75.0 |  |  |  | Partes e |  | 01.075.00 |  |  | 8708 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | acessórios dos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automóveis das |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | posições 8701 a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 8705. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| 76.0 |  |  |  | Parte e |  | 01.076.00 |  |  | 8714.1 |  |  | 30% |  |  | 55,03% |  |  | 50,19% |  |  | 42,11% |  |  | 61,49% |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | acessórios de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | motocicletas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | (incluídos os |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ciclomotores). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 77.0 |  |  |  | Engates para |  | 01.077.00 |  |  | 8716.90.90 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | reboques e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semirreboques. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 78.0 |  |  |  | Medidores de |  | 01.078.00 |  |  | 9026.10 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | nível, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | Medidores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | vazão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 79.0 |  |  |  | Aparelhos para |  | 01.079.00 |  |  | 9026.20 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | medida ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | controle da |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | pressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 80.0 |  |  |  | Contadores, |  | 01.080.00 |  |  | 9029 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | indicadores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | velocidade e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | tacômetros, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | suas partes e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | acessórios. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 81.0 |  |  | Amperímetros. |  |  | 01.081.00 |  |  | 9030.33.21 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 82.0 |  |  |  | Aparelhos |  | 01.082.00 |  |  | 9031.80.40 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | digitais, de uso |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | em veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automóveis, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | para medida e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | indicação de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | múltiplas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | grandezas tais |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | como: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | velocidade |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | média, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | consumos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | instantâneo e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | médio e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | autonomia |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | (computador de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | bordo). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 83.0 |  |  |  | Controladores |  | 01.083.00 |  |  | 9032.89.2 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | eletrônicos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 84.0 |  |  |  | Relógios para |  | 01.084.00 |  |  | 9104.00.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | painéis de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | instrumentos e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | relógios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semelhantes. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 85.0 |  |  |  | Assentos e |  | 01.085.00 |  |  | 9401.20.00 9401.99.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | partes de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | assentos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 86.0 |  |  | Acendedores. |  |  | 01.086.00 |  |  | 9613.80.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 87.0 |  |  |  | Tubos de |  | 01.087.00 |  |  | 4009 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | borracha |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | vulcanizada não |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | endurecida, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | mesmo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | providos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | seus acessórios. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| 88.0 |  | Juntas de |  | 01.088.00 | 4504.90.00 6812.99.10 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | vedação de |  |  |  |  |  |  |  |  |  |  |
+|  |  | cortiça natural e |  |  |  |  |  |  |  |  |  |  |
+|  |  | de amianto |  |  |  |  |  |  |  |  |  |  |
+| 89.0 |  | Papel-diagrama |  | 01.089.00 | 4823.40.00 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | para tacógrafo, |  |  |  |  |  |  |  |  |  |  |
+|  |  | em disco. |  |  |  |  |  |  |  |  |  |  |
+| 90.0 |  | Fitas, tiras, |  | 01.090.00 | 3919.10 3919.90 8708.29.99 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | adesivos, |  |  |  |  |  |  |  |  |  |  |
+|  |  | autocolantes, de |  |  |  |  |  |  |  |  |  |  |
+|  |  | plástico, |  |  |  |  |  |  |  |  |  |  |
+|  |  | refletores, |  |  |  |  |  |  |  |  |  |  |
+|  |  | mesmo em |  |  |  |  |  |  |  |  |  |  |
+|  |  | rolos; placas |  |  |  |  |  |  |  |  |  |  |
+|  |  | metálicas com |  |  |  |  |  |  |  |  |  |  |
+|  |  | película de |  |  |  |  |  |  |  |  |  |  |
+|  |  | plástico |  |  |  |  |  |  |  |  |  |  |
+|  |  | refletora, |  |  |  |  |  |  |  |  |  |  |
+|  |  | próprias para |  |  |  |  |  |  |  |  |  |  |
+|  |  | colocação em |  |  |  |  |  |  |  |  |  |  |
+|  |  | carrocerias, |  |  |  |  |  |  |  |  |  |  |
+|  |  | para-choques |  |  |  |  |  |  |  |  |  |  |
+|  |  | de veículos de |  |  |  |  |  |  |  |  |  |  |
+|  |  | carga, |  |  |  |  |  |  |  |  |  |  |
+|  |  | motocicletas, |  |  |  |  |  |  |  |  |  |  |
+|  |  | ciclomotores, |  |  |  |  |  |  |  |  |  |  |
+|  |  | capacetes, |  |  |  |  |  |  |  |  |  |  |
+|  |  | bonés de |  |  |  |  |  |  |  |  |  |  |
+|  |  | agentes de |  |  |  |  |  |  |  |  |  |  |
+|  |  | trânsito e de |  |  |  |  |  |  |  |  |  |  |
+|  |  | condutores de |  |  |  |  |  |  |  |  |  |  |
+|  |  | veículos, |  |  |  |  |  |  |  |  |  |  |
+|  |  | atuando como |  |  |  |  |  |  |  |  |  |  |
+|  |  | dispositivos |  |  |  |  |  |  |  |  |  |  |
+|  |  | refletivos de |  |  |  |  |  |  |  |  |  |  |
+|  |  | segurança |  |  |  |  |  |  |  |  |  |  |
+|  |  | rodoviários. |  |  |  |  |  |  |  |  |  |  |
+| 91.0 |  | Cilindros |  | 01.091.00 | 8412.31.10 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | pneumáticos. |  |  |  |  |  |  |  |  |  |  |
+| 92.0 |  | Bomba elétrica |  | 01.092.00 |  | 8413.19.00 |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | de lavador de |  |  |  | 8413.50.90 |  |  |  |  |  |  |
+|  |  | para-brisa. |  |  |  | 8413.81.00 |  |  |  |  |  |  |
+| 93.0 |  | Bomba de |  | 01.093.00 | 8413.60.19 8413.70.10 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | assistência de |  |  |  |  |  |  |  |  |  |  |
+|  |  | direção |  |  |  |  |  |  |  |  |  |  |
+|  |  | hidráulica |  |  |  |  |  |  |  |  |  |  |
+| 94.0 |  | Motoventilador |  | 01.094.00 |  | 8414.59.10 |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | es. |  |  |  | 8414.59.90 |  |  |  |  |  |  |
+| 95.0 |  | Filtros de pólen |  | 01.095.00 | 8421.39.90 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | do ar- |  |  |  |  |  |  |  |  |  |  |
+|  |  | condicionado. |  |  |  |  |  |  |  |  |  |  |
+| 96.0 |  | "Máquina" de |  | 01.096.00 | 8501.10.19 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | vidro elétrico |  |  |  |  |  |  |  |  |  |  |
+|  |  | de porta. |  |  |  |  |  |  |  |  |  |  |
+| 97.0 |  | Motor de |  | 01.097.00 | 8501.31.10 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | limpador de |  |  |  |  |  |  |  |  |  |  |
+|  |  | para-brisa. |  |  |  |  |  |  |  |  |  |  |
+| 98.0 |  | Bobinas de |  | 01.098.00 | 8504.50.00 |  |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | reatância e de |  |  |  |  |  |  |  |  |  |  |
+
+|  |  | autoindução. |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 99.0 |  | Baterias de |  | 01.099.00 | 8507.20 8507.30 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | chumbo e de |  |  |  |  |  |  |  |  |
+|  |  | níquel-cádmio. |  |  |  |  |  |  |  |  |
+| 100.0 |  | Aparelhos de |  | 01.100.00 | 8512.30.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | sinalização |  |  |  |  |  |  |  |  |
+|  |  | acústica |  |  |  |  |  |  |  |  |
+|  |  | (buzina). |  |  |  |  |  |  |  |  |
+| 101.0 |  | Instrumentos |  | 01.101.00 | 9032.89.8 9032.89.9 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | para regulação |  |  |  |  |  |  |  |  |
+|  |  | de grandezas |  |  |  |  |  |  |  |  |
+|  |  | não elétricas. |  |  |  |  |  |  |  |  |
+| 102.0 |  | Analisadores de |  | 01.102.00 | 9027.10.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | gases ou de |  |  |  |  |  |  |  |  |
+|  |  | fumaça |  |  |  |  |  |  |  |  |
+|  |  | (sonda lambda). |  |  |  |  |  |  |  |  |
+| 103.0 |  | Perfilados de |  | 01.103.00 | 4008.11.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | borracha |  |  |  |  |  |  |  |  |
+|  |  | vulcanizada não |  |  |  |  |  |  |  |  |
+|  |  | endurecida. |  |  |  |  |  |  |  |  |
+| 104.0 |  | Artefatos de |  | 01.104.00 | 5601.22.19 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | pasta de fibra |  |  |  |  |  |  |  |  |
+|  |  | de uso |  |  |  |  |  |  |  |  |
+|  |  | automotivo. |  |  |  |  |  |  |  |  |
+| 105.0 |  | Tapetes/carpete |  | 01.105.00 | 5703.29.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | s – náilon. |  |  |  |  |  |  |  |  |
+| 106.0 |  | Tapetes de |  | 01.106.00 | 5703.39.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | matérias têxteis |  |  |  |  |  |  |  |  |
+|  |  | sintéticas. |  |  |  |  |  |  |  |  |
+| 107.0 |  | Forração |  | 01.107.00 | 5911.90.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | interior |  |  |  |  |  |  |  |  |
+|  |  | capacete. |  |  |  |  |  |  |  |  |
+| 108.0 |  | Outros para- |  | 01.108.00 | 6903.90.99 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | brisas. |  |  |  |  |  |  |  |  |
+| 109.0 |  | Moldura com |  | 01.109.00 | 7007.29.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | espelho. |  |  |  |  |  |  |  |  |
+| 111.0 |  | Corrente |  | 01.111.00 | 7315.11.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | transmissão. |  |  |  |  |  |  |  |  |
+| 112.0 |  | Outras |  | 01.112.00 | 7315.12.10 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | correntes de |  |  |  |  |  |  |  |  |
+|  |  | transmissão. |  |  |  |  |  |  |  |  |
+| 113.0 |  | Condensador |  | 01.113.00 | 8418.99.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | tubular |  |  |  |  |  |  |  |  |
+|  |  | metálico. |  |  |  |  |  |  |  |  |
+| 114.0 |  | Trocadores de |  | 01.114.00 | 8419.50 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | calor. |  |  |  |  |  |  |  |  |
+| 115.0 |  | Partes de |  | 01.115.00 | 8424.90.90 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | aparelhos |  |  |  |  |  |  |  |  |
+|  |  | mecânicos de |  |  |  |  |  |  |  |  |
+|  |  | pulverizar ou |  |  |  |  |  |  |  |  |
+|  |  | dispersar. |  |  |  |  |  |  |  |  |
+| 116.0 |  | Macacos |  | 01.116.00 | 8425.49.10 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | manuais para |  |  |  |  |  |  |  |  |
+|  |  | veículos. |  |  |  |  |  |  |  |  |
+| 117.0 |  | Caçambas, pás, |  | 01.117.00 | 8431.41.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  | ganchos e |  |  |  |  |  |  |  |  |
+|  |  | tenazes para |  |  |  |  |  |  |  |  |
+
+|  |  |  |  | máquinas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | rodoviárias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 118.0 |  |  |  | Geradores de |  | 01.118.00 |  |  | 8501.61.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | corrente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | alternada de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | potência não |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | superior a 75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | kVA. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 119.0 |  |  |  | Aparelhos |  | 01.119.00 |  |  | 8531.10.90 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | elétricos para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | alarme de uso |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automotivo. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 120.0 |  |  | Bússolas. |  |  | 01.120.00 |  |  | 9014.10.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 121.0 |  |  |  | Indicadores de |  | 01.121.00 |  |  | 9025.19.90 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | temperatura. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 122.0 |  |  |  | Partes de |  | 01.122.00 |  |  | 9025.90.10 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | indicadores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | temperatura. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 123.0 |  |  |  | Partes de |  | 01.123.00 |  |  | 9026.90 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | aparelhos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | medida ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | controle. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 124.0 |  |  | Termostatos. |  |  | 01.124.00 |  |  | 9032.10.10 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 125.0 |  |  |  | Instrumentos e |  | 01.125.00 |  |  | 9032.10.90 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | aparelhos para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | regulação. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 126.0 |  |  | Pressostatos. |  |  | 01.126.00 |  |  | 9032.20.00 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |
+| 127.0 |  |  |  | Peças para |  | 01.127.00 |  |  | 8716.90 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | reboques e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semirreboques, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exceto os itens |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | classificados no |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | CEST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.077.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 128.0 |  |  | Geradores de ar quente a combustível líquido, com capacidade superior ou igual a 1.500 kcal/h, mas inferior ou igual a 10.400 kcal/h, do tipo dos utilizados em veículos automóveis. |  |  | 01.128.00 |  |  | 7322.90.10 |  |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+| 999 |  |  |  | Outras peças, |  | 01.999.00 |  |  |  | 3923.50.00 |  | 35% |  |  | 60,99% |  |  | 55,96% |  |  | 47,58% |  |  | 67,70% |  |  |
+|  |  |  |  | partes e |  |  |  |  |  | 3926.90.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | acessórios para |  |  |  |  |  | 3926.90.21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 3926.90.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automotores |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4005.10.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | não |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4006.90.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | relacionados |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4008.29.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | nos demais |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4016.91.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | itens desta |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | Tabela. |  |  |  |  |  | 4205.00.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 4503.90.00 4805.40.90 4823.20.99 4823.70.00 4911.10.10 4911.10.90 5704.90.00 6812.99.20 6812.99.30 6812.99.90 6815.10.90 6909.19.90 7009.91.00 7304.31.10 7304.39.10 7304.39.20 7304.59.19 7304.90.19 7304.90.90 7306.30.00 7306.50.00 7307.11.00 7307.19.20 7307.19.90 7307.21.00 7307.22.00 7307.91.00 7307.92.00 7307.93.00 7307.99.00 7312.10.90 7315.12.90 7315.19.00 7315.20.00 7317.00.20 7317.00.90 7318.13.00 7318.14.00 7318.15.00 7318.16.00 7318.19.00 7318.21.00 7318.22.00 7318.23.00 7318.24.00 7318.29.00 7326.19.00 7326.20.00 7326.90.90 7411.10.10 7411.10.90 7411.21.10 7411.21.90 7411.22.10
 
@@ -2976,1679 +1688,338 @@ máquinas rodoviárias. Geradores de corrente alternada de potência não superi
 
 8533.31.90 8533.39.90 8533.40.19 8533.40.91 8533.40.92 8536.50.10 8536.50.20 8536.50.30 8536.50.90 8536.61.00 8536.69.90 8536.90.10 8536.90.30 8536.90.40 8536.90.90 8537.10.90 8539.39.00 8539.90.90 8542.33.19 8542.39.19 8542.39.39 8543.20.00 8543.70.99 8544.49.00 8545.20.00 8546.20.00 8546.90.00 8547.10.00 8547.20.90 8547.90.00 8706.00.20 9015.80.90 9025.11.90 9025.90.90 9026.80.00 9027.90.99 9028.20.10 9030.33.19 9030.33.29 9030.33.90 9030.89.90 9030.90.90 9031.80.11 9031.80.99 9031.90.90 9032.89.11 9032.89.19 9032.89.22 9032.90.10 9032.90.91 9032.90.99 9106.10.00 9109.10.00 9114.10.00
 
-9114.90.20 9114.90.50 9114.90.90 9401.80.00 9603.50.00 9613.90.00 Redação anterior: TABELA II AUTOPEÇAS (NR dada pelo Dec. 24837, de 05.03.20 – efeitos a partir de 1º.04.2020)
-
-ITEM
-
-1.0
-
-2.0 3.0 4.0 5.0
-
-6.0
-
-7.0 8.0
-
-9.0
-
-10.0
-
-11.0
-
-DESCRIÇÃO Catalisadores em colmeia cerâmica ou metálica para conversão catalítica de gases de escape de veículos e outros catalisadores. Tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos. Protetores de caçamba. Reservatórios de óleo. Frisos, decalques, molduras e acabamentos. Correias de transmissão de borracha vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias. Juntas, gaxetas e outros elementos com função semelhante de vedação. Partes de veículos automóveis, tratores e máquinas autopropulsadas. Tapetes, revestimentos, mesmo confeccionados, batentes, buchas e coxins. Tecidos impregnados, revestidos, recobertos ou estratificados, com plástico. Mangueiras e tubos semelhantes, de matérias têxteis, mesmo com reforço ou acessórios de outras matérias.
-
-12.0
-
-Encerados e toldos.
-
-13.0
-
-Capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores.
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-01.001.00
-
-3815.12.10 3815.12.90
-
-35,00%
-
-01.002.00
-
-3917
-
-35,00%
-
-01.003.00 01.004.00
-
-3918.10.00 3923.30.00
-
-35,00% 35,00%
-
-01.005.00
-
-3926.30.00
-
-35,00%
-
-01.006.00
-
-4010.3 5910.00.00
-
-35,00%
-
-01.007.00
-
-4016.93.00 4823.90.9
-
-35,00%
-
-01.008.00
-
-4016.10.10
-
-35,00%
-
-01.009.00
-
-4016.99.90 5705.00.00
-
-35,00%
-
-01.010.00
-
-5903.90.00
-
-35,00%
-
-01.011.00
-
-01.012.00
-
-01.013.00
-
-5909.00.00
-
-6306.1
-
-6506.10.00
-
-MVA AJUSTADA 4% 57,09%
-
-7% 52,18%
-
-12% 44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09% 57,09% 57,09%
-
-52,18% 52,18% 52,18%
-
-44% 44% 44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-35,00%
-
-35,00%
-
-35,00%
-
-14.0
-
-15.0 16.0 17.0 18.0
-
-19.0 20.0 21.0
-
-Guarnições de fricção (por exemplo, placas, rolos, tiras, segmentos, discos, aneis, pastilhas), não montadas, para freios, embreagens ou qualquer outro mecanismo de fricção, à base de amianto, de outras substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras matérias. Vidros de dimensões e formatos que permitam aplicação automotiva. Espelhos retrovisores. Lentes de farois, lanternas e outros utensílios. Cilindro de aço para GNV (gás natural veicular) Recipientes para gases comprimidos ou liquefeitos, de ferro fundido, ferro ou aço, exceto o descrito no item 18.0. Molas e folhas de molas, de ferro ou aço. Obras moldadas, de ferro fundido, ferro ou aço, exceto as do código 7325.91.00.
-
-01.014.00
-
-6813
-
-35,00%
-
-01.015.00
-
-7007.11.00 7007.21.00
-
-35,00%
-
-01.016.00
-
-7009.10.00
-
-35,00%
-
-01.017.00
-
-7014.00.00
-
-35,00%
-
-01.018.00
-
-7311.00.00
-
-35,00%
-
-01.019.00
-
-7311.00.00
-
-35,00%
-
-01.020.00
-
-7320
-
-35,00%
-
-01.021.00
-
-7325
-
-35,00%
-
-22.0
-
-Peso de chumbo para balanceamento de roda.
-
-01.022.00
-
-7806.00
-
-35,00%
-
-23.0
-
-Peso para balanceamento de roda e outros utensílios de estanho.
-
-01.023.00
-
-8007.00.90
-
-35,00%
-
-24.0
-
-Fechaduras e partes de fechaduras.
-
-01.024.00
-
-8301.20 8301.60
-
-35,00%
-
-25.0
-
-Chaves apresentadas isoladamente.
-
-01.025.00
-
-8301.70
-
-35,00%
-
-01.026.00
-
-8302.10.00 8302.30.00
-
-35,00%
-
-01.027.00
-
-8310.00
-
-35,00%
-
-01.028.00
-
-8407.3
-
-35,00%
-
-01.029.00
-
-8408.20
-
-35,00%
-
-26.0 27.0 28.0 29.0
-
-30.0
-
-Dobradiças, guarnições, ferragens e artigos semelhantes de metais comuns. Triângulo de segurança. Motores de pistão alternativo dos tipos utilizados para propulsão de veículos do Capítulo 87. Motores dos tipos utilizados para propulsão de veículos automotores. Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 8407 ou 8408.
-
-01.030.00
-
-8409.9
-
-35,00%
-
-01.031.00
-
-8412.2
-
-35,00%
-
-31.0
-
-Motores hidráulicos.
-
-32.0
-
-Bombas para combustíveis, lubrificantes ou líquidos de arrefecimento, próprias para motores de ignição por centelha ou por compressão.
-
-01.032.00
-
-8413.30
-
-35,00%
-
-33.0
-
-Bombas de vácuo
-
-01.033.00
-
-8414.10.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09% 57,09%
-
-52,18% 52,18%
-
-44% 44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-34.0
-
-Compressores e turbocompressores de ar.
-
-35.0
-
-Partes das bombas, compressores e turbo compressores dos CEST 01.032.00, 01.033.00 e 01.034.00.
-
-36.0 37.0 38.0 39.0 40.0 41.0
-
-42.0
-
-43.0 44.0
-
-Máquinas e aparelhos de ar condicionado. Aparelhos para filtrar óleos minerais nos motores de ignição por centelha ou por compressão. Filtros a vácuo. Partes dos aparelhos para filtrar ou depurar líquidos ou gases. Extintores, mesmo carregados. Filtros de entrada de ar para motores de ignição por centelha ou por compressão. Depuradores por conversão catalítica de gases de escape (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Depuradores por conversão catalítica de gases de escape. Macacos. Partes para macacos do CEST 01.043.00.
-
-01.034.00
-
-8414.80.1 8414.80.2
-
-01.035.00
-
-8413.91.90 8414.90.10 8414.90.3 8414.90.39
-
-35,00%
-
-01.036.00
-
-8415.20
-
-35,00%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09% 57,09%
-
-52,18% 52,18%
-
-44% 44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-35,00%
-
-01.038.00
-
-8421.29.90
-
-35,00%
-
-01.039.00
-
-8421.9
-
-35,00%
-
-01.040.00
-
-8424.10.00
-
-35,00%
-
-01.041.00
-
-8421.31.00
-
-35,00%
-
-01.042.00
-
-8421.32.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.042.00
-
-8421.39.20
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.043.00
-
-8425.42.00
-
-35,00%
-
-01.044.00
-
-8431.10.10
-
-35,00%
-
-57,09% 57,09%
-
-52,18% 52,18%
-
-44% 44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09% 57,09% 57,09%
-
-52,18% 52,18% 52,18%
-
-44% 44% 44%
-
-45.1
-
-01.045.01
-
-8433.90.90
-
-35,00%
-
-46.0
-
-Válvulas redutoras de pressão.
-
-01.046.00
-
-8481.10.00
-
-35,00%
-
-01.047.00
-
-8481.2
-
-35,00%
-
-01.048.00 01.049.00
-
-8481.80.92 8482
-
-35,00% 35,00%
-
-01.050.00
-
-8483
-
-35,00%
-
-50.0
-
-57,09%
-
-8421.23.00
-
-Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias.
-
-48.0 49.0
-
-44%
-
-01.037.00
-
-45.0
-
-Válvulas para transmissão óleohidráulicas ou pneumáticas. Válvulas solenoides. Rolamentos. Árvores de transmissão (incluídas as árvores de "cames" e virabrequins) e manivelas, mancais e "bronzes", engrenagens e rodas de fricção, eixos de esferas ou de roletes, redutores, multiplicadores, caixas de transmissão e variadores de velocidade, incluídos os conversores de torque, volantes e polias, incluídas as polias para cadernais, embreagens e dispositivos de acoplamento, incluídas as juntas de articulação
-
-52,18%
-
-35,00%
-
-Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias.
-
-47.0
-
-57,09%
-
-01.045.00
-
-8431.49.2
-
-35,00%
-
-51.0
-
-52.0
-
-53.0
-
-53.1
-
-Juntas metaloplásticas, jogos ou sortidos de juntas de composições diferentes, apresentados em bolsas, envelopes ou embalagens semelhantes, juntas de vedação mecânicas (selos mecânicos). Acoplamentos, embreagens, variadores de velocidade e freios, eletromagnéticos. Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, exceto os classificados no CEST 01.053.01. Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, e de capacidade inferior ou igual a 20 Ah e tensão inferior ou igual a 12 V
-
-01.051.00
-
-8484
-
-35,00%
-
-01.052.00
-
-8505.20
-
-35,00%
-
-01.053.00
-
-01.053.01
-
-8507.10
-
-8507.10.10
-
-55.0
-
-Aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 8539), limpadores de parabrisas, degeladores e desembaçadores (desembaciadores) elétricos e suas partes.
-
-01.055.00
-
-8512.20 8512.40 8512.90.00
-
-35,00%
-
-Telefones móveis do tipo dos utilizados em veículos automóveis (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-01.056.00
-
-8517.14.10
-
-35,00%
-
-Redação original: Telefones móveis do tipo dos utilizados em veículos automóveis.
-
-01.056.00
-
-8517.12.13
-
-35,00%
-
-01.057.00
-
-8518
-
-35,00%
-
-01.058.00
-
-8518.50.00
-
-35,00%
-
-56.0
-
-57.0 58.0
-
-Alto-falantes, amplificadores elétricos de audiofrequência e partes. Aparelhos elétricos de amplificação de som para veículos automotores.
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-35,00%
-
-54.0
-
-8511
-
-52,18%
-
-35,00%
-
-Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamos-magnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque), geradores (dínamos e alternadores, por exemplo) e conjuntores-disjuntores utilizados com estes motores.
-
-01.054.00
-
-57,09%
-
-35,00%
-
-59.0 60.0
-
-61.0
-
-62.0
-
-62.1
-
-63.0 64.0 65.0 66.0 67.0 68.0 69.0
-
-70.0 71.0 72.0 73.0 74.0 75.0 76.0 77.0 78.0 79.0
-
-Aparelhos de reprodução de som. Aparelhos transmissores (emissores) de radiotelefonia ou radiotelegrafia (rádio receptor/transmissor). Aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia combinados com um aparelho de gravação ou de reprodução de som, do tipo utilizado em veículos automóveis. Outros aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia, do tipo utilizado em veículos automóveis. Outros aparelhos videofônicos de gravação ou de reprodução, mesmo incorporando um receptor de sinais videofônicos, dos tipos utilizados exclusivamente em veículos automotores. Antenas (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Antenas. Circuitos impressos. Interruptores e seccionadores e comutadores. Fusíveis e corta-circuitos de fusíveis. Disjuntores. Relés. Partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos dos CEST 01.065.00, 01.066.00, 01.067.00 e 01.068.00. Farois e projetores, em unidades seladas. Lâmpadas e tubos de incandescência, exceto de raios ultravioleta ou infravermelhos. Cabos coaxiais e outros condutores elétricos coaxiais. Jogos de fios para velas de ignição e outros jogos de fios Carroçarias para os veículos automóveis das posições 8701 a 8705, incluídas as cabinas. Partes e acessórios dos veículos automóveis das posições 8701 a 8705. Parte e acessórios de motocicletas (incluídos os ciclomotores). Engates para reboques e semirreboques. Medidores de nível, Medidores de vazão. Aparelhos para medida ou controle da pressão.
-
-01.059.00
-
-8519.81
-
-01.060.00
-
-8525.50.1 8525.60.10
-
-01.061.00
-
-01.062.00
-
-8527.21.00
-
-8527.29.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-35,00%
-
-35,00%
-
-35,00%
-
-01.062.01
-
-8521.90.90
-
-35,00%
-
-01.063.00
-
-8529.10
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.063.00 01.064.00
-
-8529.10.90 8534.00 8535.30 8536.50
-
-35,00% 35,00%
-
-57,09% 57,09% 57,09%
-
-52,18% 52,18% 52,18%
-
-44% 44% 44%
-
-01.066.00
-
-8536.10.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.067.00 01.068.00
-
-8536.20.00 8536.4
-
-35,00% 35,00%
-
-57,09% 57,09% 57,09%
-
-52,18% 52,18% 52,18%
-
-44% 44% 44%
-
-01.069.00
-
-8538
-
-35,00%
-
-01.070.00
-
-8539.10
-
-60,03%
-
-86,21%
-
-80,39%
-
-70,69%
-
-01.071.00
-
-8539.2
-
-60,03%
-
-86,21%
-
-80,39%
-
-70,69%
-
-01.072.00
-
-8544.20.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.073.00
-
-8544.30.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-01.074.00
-
-8707
-
-35,00% 57,09%
-
-52,18%
-
-44%
-
-01.075.00
-
-8708
-
-35,00%
-
-01.076.00
-
-8714.1
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.077.00
-
-8716.90.90
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.078.00
-
-9026.10
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.079.00
-
-9026.20
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.065.00
-
-35,00%
-
-80.0 81.0
-
-82.0
-
-83.0 84.0
-
-85.0
-
-Contadores, indicadores de velocidade e tacômetros, suas partes e acessórios. Amperímetros.
-
-Aparelhos digitais, de uso em veículos automóveis, para medida e indicação de múltiplas grandezas tais como: velocidade média, consumos instantâneo e médio e autonomia (computador de bordo).
-
-Controladores eletrônicos. Relógios para paineis de instrumentos e relógios semelhantes. Assentos e partes de assentos (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Assentos e partes de assentos.
-
-86.0 87.0 88.0 89.0
-
-Acendedores. Tubos de borracha vulcanizada não endurecida, mesmo providos de seus acessórios. Juntas de vedação de cortiça natural e de amianto Papel-diagrama para tacógrafo, em disco.
-
-01.080.00
-
-9029
-
-35,00%
-
-01.081.00
-
-9030.33.21
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-01.082.00
-
-9031.80.40
-
-35,00%
-
-01.083.00
-
-9032.89.2
-
-35,00%
-
-01.084.00
-
-9104.00.00
-
-35,00%
-
-01.085.00
-
-9401.20.00 9401.99.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.085.00
-
-9401.20.00 9401.90.90
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.086.00
-
-9613.80.00
-
-35,00%
-
-57,09% 57,09%
-
-52,18% 52,18%
-
-44% 44%
-
-01.087.00
-
-4009
-
-35,00%
-
-01.088.00
-
-4504.90.00 6812.99.10
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.089.00
-
-4823.40.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-90.0
-
-Fitas, tiras, adesivos, autocolantes, de plástico, refletores, mesmo em rolos; placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, para-choques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Fitas, tiras, adesivos, auto-colantes, de plástico, refletores, mesmo em rolos, placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, para-choques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários.
-
-01.090.00
-
-01.090.00
-
-91.0
-
-Cilindros pneumáticos.
-
-01.091.00
-
-92.0
-
-Bomba elétrica de lavador de parabrisa.
-
-01.092.00
-
-93.0
-
-Bomba de assistência de direção hidráulica
-
-01.093.00
-
-94.0
-
-Motoventiladores.
-
-01.094.00
-
-95.0 96.0 97.0 98.0 99.0 100.0 101.0 102.0 103.0 104.0
-
-Filtros de pólen do arcondicionado. "Máquina" de vidro elétrico de porta. Motor de limpador de para-brisa. Bobinas de reatância e de autoindução. Baterias de chumbo e de níquelcádmio. Aparelhos de sinalização acústica (buzina). Instrumentos para regulação de grandezas não elétricas. Analisadores de gases ou de fumaça (sonda lambda). Perfilados de borracha vulcanizada não endurecida. Artefatos de pasta de fibra de uso automotivo.
-
-3919.10 3919.90 8708.29.99
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-3919.10.00 3919.90.00 8708.29.99
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-8412.31.10
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-57,09%
-
-52,18%
-
-44%
-
-8413.19.00 8413.50.90 8413.81.00 8413.60.19 8413.70.10 8414.59.10 8414.59.90
-
-35,00% 35,00% 35,00%
-
-01.095.00
-
-8421.39.90
-
-35,00%
-
-01.096.00
-
-8501.10.19
-
-35,00%
-
-01.097.00
-
-8501.31.10
-
-35,00%
-
-01.098.00
-
-8504.50.00
-
-35,00%
-
-01.099.00
-
-8507.20 8507.30
-
-35,00%
-
-01.100.00
-
-8512.30.00
-
-35,00%
-
-01.101.00
-
-9032.89.8 9032.89.9
-
-35,00%
-
-01.102.00
-
-9027.10.00
-
-35,00%
-
-01.103.00
-
-4008.11.00
-
-35,00%
-
-01.104.00
-
-5601.22.19
-
-35,00%
-
-Tapetes/carpetes - náilon (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-01.105.00
-
-5703.29.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.105.00
-
-5703.20.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.106.00
-
-5703.39.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-Redação original: Tapetes de matérias têxteis sintéticas.
-
-01.106.00
-
-5703.30.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-107.0 108.0 109.0 111.0
-
-Forração interior capacete. Outros para-brisas. Moldura com espelho. Corrente transmissão.
-
-01.107.00 01.108.00 01.109.00 01.111.00
-
-5911.90.00 6903.90.99 7007.29.00 7315.11.00
-
-35,00% 35,00% 35,00% 35,00%
-
-112.0
-
-Outras correntes de transmissão.
-
-01.112.00
-
-7315.12.10
-
-35,00%
-
-57,09% 57,09% 57,09% 57,09% 57,09%
-
-52,18% 52,18% 52,18% 52,18% 52,18%
-
-44% 44% 44% 44% 44%
-
-113.0 114.0
-
-Condensador tubular metálico. Trocadores de calor. Partes de aparelhos mecânicos de pulverizar ou dispersar. Macacos manuais para veículos. Caçambas, pás, ganchos e tenazes para máquinas rodoviárias. Geradores de corrente alternada de potência não superior a 75 kva. Aparelhos elétricos para alarme de uso automotivo. Bússolas. Indicadores de temperatura. Partes de indicadores de temperatura. Partes de aparelhos de medida ou controle. Termostatos. Instrumentos e aparelhos para regulação. Pressostatos. Peças para reboques e semirreboques, exceto os itens classificados no CEST 01.077.00. Geradores de ar quente a combustível líquido, com capacidade superior ou igual a 1.500 kcal/h, mas inferior ou igual a 10.400 kcal/h, do tipo dos utilizados em veículos automóveis.
-
-01.113.00 01.114.00
-
-8418.99.00 8419.50
-
-35,00% 35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.115.00
-
-8424.90.90
-
-35,00%
-
-57,09% 57,09%
-
-52,18% 52,18%
-
-44% 44%
-
-01.116.00
-
-8425.49.10
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.117.00
-
-8431.41.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.118.00
-
-8501.61.00
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.119.00
-
-8531.10.90
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.120.00 01.121.00
-
-9014.10.00 9025.19.90
-
-35,00% 35,00%
-
-01.122.00
-
-9025.90.10
-
-35,00%
-
-57,09% 57,09% 57,09%
-
-52,18% 52,18% 52,18%
-
-44% 44% 44%
-
-01.123.00
-
-9026.90
-
-35,00%
-
-57,09%
-
-52,18%
-
-44%
-
-01.124.00
-
-9032.10.10
-
-35,00%
-
-01.125.00
-
-9032.10.90
-
-35,00%
-
-57,09% 57,09%
-
-52,18% 52,18%
-
-44% 44%
-
-01.126.00
-
-9032.20.00
-
-35,00%
-
-57,09% 57,09%
-
-52,18% 52,18%
-
-44% 44%
-
-01.127.00
-
-8716.90
-
-35,00% 57,09%
-
-52,18%
-
-44%
-
-105.0
-
-Redação original: Tapetes/carpetes -nailón.
-
-106.0
-
-115.0 116.0 117.0 118.0 119.0 120.0 121.0 122.0 123.0 124.0 125.0 126.0 127.0
-
-128.0
-
-Tapetes de matérias têxteis sintéticas (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-01.128.00
-
-7322.90.10
-
-35,00%
+|  |  |  |  | 9114.90.20 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | 9114.90.50 |  |  |  |  |  |  |
+|  |  |  |  | 9114.90.90 |  |  |  |  |  |  |
+|  |  |  |  | 9401.80.00 |  |  |  |  |  |  |
+|  |  |  |  | 9603.50.00 |  |  |  |  |  |  |
+|  |  |  |  | 9613.90.00 |  |  |  |  |  |  |
+
+Redação anterior:
+
+TABELA II AUTOPEÇAS (NR dada pelo Dec. 24837, de 05.03.20 – efeitos a partir de 1º.04.2020)
+
+| ITEM |  |  | DESCRIÇÃO |  |  | CEST |  |  | NCM/SH |  |  | MVA ORIGINAL |  |  | MVA AJUSTADA |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 4% |  |  | 7% |  |  | 12% |  |
+| 1.0 |  |  |  | Catalisadores em colmeia cerâmica |  | 01.001.00 |  |  | 3815.12.10 3815.12.90 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | ou metálica para conversão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | catalítica de gases de escape de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | veículos e outros catalisadores. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2.0 |  |  |  | Tubos e seus acessórios (por |  | 01.002.00 |  |  | 3917 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | exemplo, juntas, cotovelos, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | flanges, uniões), de plásticos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.0 |  |  | Protetores de caçamba. |  |  | 01.003.00 |  |  | 3918.10.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  | 4.0 |  |  | Reservatórios de óleo. |  |  | 01.004.00 |  |  | 3923.30.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 5.0 |  |  |  | Frisos, decalques, molduras e |  | 01.005.00 |  |  | 3926.30.00 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | acabamentos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 6.0 |  |  | Correias de transmissão de borracha vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias. |  |  | 01.006.00 |  |  | 4010.3 5910.00.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 7.0 |  |  |  | Juntas, gaxetas e outros elementos |  | 01.007.00 |  |  | 4016.93.00 4823.90.9 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | com função semelhante de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | vedação. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 8.0 |  |  |  | Partes de veículos automóveis, |  | 01.008.00 |  |  | 4016.10.10 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | tratores e máquinas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | autopropulsadas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 9.0 |  |  | Tapetes, revestimentos, mesmo confeccionados, batentes, buchas e coxins. |  |  | 01.009.00 |  |  | 4016.99.90 5705.00.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 10.0 |  |  |  | Tecidos impregnados, revestidos, |  | 01.010.00 |  |  | 5903.90.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | recobertos ou estratificados, com |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | plástico. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11.0 |  |  |  | Mangueiras e tubos semelhantes, |  | 01.011.00 |  |  | 5909.00.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | de matérias têxteis, mesmo com |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | reforço ou acessórios de outras |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | matérias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 12.0 |  |  | Encerados e toldos. |  |  | 01.012.00 |  |  | 6306.1 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 13.0 |  |  | Capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores. |  |  | 01.013.00 |  |  | 6506.10.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+
+| 14.0 |  |  |  | Guarnições de fricção (por |  | 01.014.00 |  |  | 6813 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | exemplo, placas, rolos, tiras, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | segmentos, discos, aneis, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | pastilhas), não montadas, para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | freios, embreagens ou qualquer |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | outro mecanismo de fricção, à base |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de amianto, de outras substâncias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | minerais ou de celulose, mesmo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | combinadas com têxteis ou outras |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | matérias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 15.0 |  |  |  | Vidros de dimensões e formatos |  | 01.015.00 |  |  | 7007.11.00 7007.21.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | que permitam aplicação |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automotiva. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 16.0 |  |  | Espelhos retrovisores. |  |  | 01.016.00 |  |  | 7009.10.00 |  |  | 35,00% |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 17.0 |  |  |  | Lentes de farois, lanternas e outros |  | 01.017.00 |  |  | 7014.00.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | utensílios. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 18.0 |  |  |  | Cilindro de aço para GNV (gás |  | 01.018.00 |  |  | 7311.00.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | natural veicular) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 19.0 |  |  |  | Recipientes para gases |  | 01.019.00 |  |  | 7311.00.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | comprimidos ou liquefeitos, de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ferro fundido, ferro ou aço, exceto |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | o descrito no item 18.0. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 20.0 |  |  |  | Molas e folhas de molas, de ferro |  | 01.020.00 |  |  | 7320 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | ou aço. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 21.0 |  |  |  | Obras moldadas, de ferro fundido, |  | 01.021.00 |  |  | 7325 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | ferro ou aço, exceto as do código |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 7325.91.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 22.0 |  |  | Peso de chumbo para balanceamento de roda. |  |  | 01.022.00 |  |  | 7806.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 23.0 |  |  | Peso para balanceamento de roda e outros utensílios de estanho. |  |  | 01.023.00 |  |  | 8007.00.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 24.0 |  |  | Fechaduras e partes de fechaduras. |  |  | 01.024.00 |  |  |  | 8301.20 |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8301.60 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 25.0 |  |  | Chaves apresentadas isoladamente. |  |  | 01.025.00 |  |  | 8301.70 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 26.0 |  |  |  | Dobradiças, guarnições, ferragens |  | 01.026.00 |  |  | 8302.10.00 8302.30.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | e artigos semelhantes de metais |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | comuns. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 27.0 |  |  | Triângulo de segurança. |  |  | 01.027.00 |  |  | 8310.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 28.0 |  |  |  | Motores de pistão alternativo dos |  | 01.028.00 |  |  | 8407.3 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | tipos utilizados para propulsão de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | veículos do Capítulo 87. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 29.0 |  |  |  | Motores dos tipos utilizados para |  | 01.029.00 |  |  | 8408.20 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | propulsão de veículos automotores. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 30.0 |  |  |  | Partes reconhecíveis como |  | 01.030.00 |  |  | 8409.9 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | exclusiva ou principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinadas aos motores das |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | posições 8407 ou 8408. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 31.0 |  |  | Motores hidráulicos. |  |  | 01.031.00 |  |  | 8412.2 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 32.0 |  |  |  | Bombas para combustíveis, |  | 01.032.00 |  |  | 8413.30 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | lubrificantes ou líquidos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | arrefecimento, próprias para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | motores de ignição por centelha ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | por compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 33.0 |  |  | Bombas de vácuo |  |  | 01.033.00 |  |  | 8414.10.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+
+| 34.0 |  |  | Compressores e turbocompressores de ar. |  |  | 01.034.00 |  |  | 8414.80.1 8414.80.2 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 35.0 |  |  | Partes das bombas, compressores e turbo compressores dos CEST 01.032.00, 01.033.00 e 01.034.00. |  |  | 01.035.00 |  |  |  | 8413.91.90 |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8414.90.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8414.90.3 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8414.90.39 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 36.0 |  |  |  | Máquinas e aparelhos de ar |  | 01.036.00 |  |  | 8415.20 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | condicionado. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 37.0 |  |  |  | Aparelhos para filtrar óleos |  | 01.037.00 |  |  | 8421.23.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | minerais nos motores de ignição |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | por centelha ou por compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 38.0 |  |  | Filtros a vácuo. |  |  | 01.038.00 |  |  | 8421.29.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 39.0 |  |  |  | Partes dos aparelhos para filtrar ou |  | 01.039.00 |  |  | 8421.9 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | depurar líquidos ou gases. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 40.0 |  |  | Extintores, mesmo carregados. |  |  | 01.040.00 |  |  | 8424.10.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 41.0 |  |  |  | Filtros de entrada de ar para |  | 01.041.00 |  |  | 8421.31.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | motores de ignição por centelha ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | por compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 42.0 |  |  |  | Depuradores por conversão |  | 01.042.00 01.042.00 |  |  | 8421.32.00 8421.39.20 |  |  | 35,00% 35,00% |  |  | 57,09% 57,09% |  |  | 52,18% 52,18% |  |  | 44% 44% |  |  |
+|  |  |  |  | catalítica de gases de escape (NR |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | dada pelo Dec. 27156/22 – efeitos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | a partir de 02.05.22 – Conv. ICMS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 66/22) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | Redação original: Depuradores por |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | conversão catalítica de gases de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | escape. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 43.0 |  |  | Macacos. |  |  | 01.043.00 |  |  | 8425.42.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 44.0 |  |  |  | Partes para macacos do CEST |  | 01.044.00 |  |  | 8431.10.10 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | 01.043.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 45.0 |  |  | Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias. |  |  | 01.045.00 |  |  | 8431.49.2 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 45.1 |  |  |  | Partes reconhecíveis como |  | 01.045.01 |  |  | 8433.90.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | exclusiva ou principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinadas às máquinas agrícolas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou rodoviárias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 46.0 |  |  | Válvulas redutoras de pressão. |  |  | 01.046.00 |  |  | 8481.10.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 47.0 |  |  |  | Válvulas para transmissão óleo- |  | 01.047.00 |  |  | 8481.2 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | hidráulicas ou pneumáticas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 48.0 |  |  | Válvulas solenoides. |  |  | 01.048.00 |  |  | 8481.80.92 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  | 49.0 |  |  | Rolamentos. |  |  | 01.049.00 |  |  | 8482 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 50.0 |  |  |  | Árvores de transmissão (incluídas |  | 01.050.00 |  |  | 8483 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | as árvores de "cames" e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | virabrequins) e manivelas, mancais |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | e "bronzes", engrenagens e rodas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de fricção, eixos de esferas ou de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | roletes, redutores, multiplicadores, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | caixas de transmissão e variadores |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de velocidade, incluídos os |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | conversores de torque, volantes e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | polias, incluídas as polias para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | cadernais, embreagens e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | dispositivos de acoplamento, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | incluídas as juntas de articulação |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| 51.0 | Juntas metaloplásticas, jogos ou sortidos de juntas de composições diferentes, apresentados em bolsas, envelopes ou embalagens semelhantes, juntas de vedação mecânicas (selos mecânicos). |  |  | 01.051.00 | 8484 | 35,00% | 57,09% | 52,18% | 44% |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 52.0 |  | Acoplamentos, embreagens, |  | 01.052.00 | 8505.20 | 35,00% | 57,09% | 52,18% | 44% |
+|  |  | variadores de velocidade e freios, |  |  |  |  |  |  |  |
+|  |  | eletromagnéticos. |  |  |  |  |  |  |  |
+| 53.0 |  | Acumuladores elétricos de |  | 01.053.00 | 8507.10 | 35,00% | 57,09% | 52,18% | 44% |
+|  |  | chumbo, do tipo utilizado para o |  |  |  |  |  |  |  |
+|  |  | arranque dos motores de pistão, |  |  |  |  |  |  |  |
+|  |  | exceto os classificados no CEST |  |  |  |  |  |  |  |
+|  |  | 01.053.01. |  |  |  |  |  |  |  |
+| 53.1 |  | Acumuladores elétricos de |  | 01.053.01 | 8507.10.10 | 35,00% | 57,09% | 52,18% | 44% |
+|  |  | chumbo, do tipo utilizado para o |  |  |  |  |  |  |  |
+|  |  | arranque dos motores de pistão, e |  |  |  |  |  |  |  |
+|  |  | de capacidade inferior ou igual a |  |  |  |  |  |  |  |
+|  |  | 20 Ah e tensão inferior ou igual a |  |  |  |  |  |  |  |
+|  |  | 12 V |  |  |  |  |  |  |  |
+| 54.0 | Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamos-magnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque), geradores (dínamos e alternadores, por exemplo) e conjuntores-disjuntores utilizados com estes motores. |  |  | 01.054.00 | 8511 | 35,00% | 57,09% | 52,18% | 44% |
+| 55.0 |  | Aparelhos elétricos de iluminação |  | 01.055.00 | 8512.20 8512.40 8512.90.00 | 35,00% | 57,09% | 52,18% | 44% |
+|  |  | ou de sinalização (exceto os da |  |  |  |  |  |  |  |
+|  |  | posição 8539), limpadores de para- |  |  |  |  |  |  |  |
+|  |  | brisas, degeladores e |  |  |  |  |  |  |  |
+|  |  | desembaçadores |  |  |  |  |  |  |  |
+|  |  | (desembaciadores) elétricos e suas |  |  |  |  |  |  |  |
+|  |  | partes. |  |  |  |  |  |  |  |
+| 56.0 | Telefones móveis do tipo dos utilizados em veículos automóveis (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Telefones móveis do tipo dos utilizados em veículos automóveis. |  |  | 01.056.00 01.056.00 | 8517.14.10 8517.12.13 | 35,00% 35,00% | 57,09% 57,09% | 52,18% 52,18% | 44% 44% |
+| 57.0 |  | Alto-falantes, amplificadores |  | 01.057.00 | 8518 | 35,00% | 57,09% | 52,18% | 44% |
+|  |  | elétricos de audiofrequência e |  |  |  |  |  |  |  |
+|  |  | partes. |  |  |  |  |  |  |  |
+| 58.0 |  | Aparelhos elétricos de |  | 01.058.00 | 8518.50.00 | 35,00% | 57,09% | 52,18% | 44% |
+|  |  | amplificação de som para veículos |  |  |  |  |  |  |  |
+|  |  | automotores. |  |  |  |  |  |  |  |
+
+|  | 59.0 |  |  | Aparelhos de reprodução de som. |  |  | 01.059.00 |  |  | 8519.81 |  |  | 35,00% |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 60.0 |  |  |  | Aparelhos transmissores |  | 01.060.00 |  |  | 8525.50.1 8525.60.10 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | (emissores) de radiotelefonia ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | radiotelegrafia (rádio |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | receptor/transmissor). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 61.0 |  |  |  | Aparelhos receptores de |  | 01.061.00 |  |  | 8527.21.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | radiodifusão que só funcionem |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | com fonte externa de energia |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | combinados com um aparelho de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | gravação ou de reprodução de som, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | do tipo utilizado em veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automóveis. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 62.0 |  |  |  | Outros aparelhos receptores de |  | 01.062.00 |  |  | 8527.29.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | radiodifusão que só funcionem |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | com fonte externa de energia, do |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | tipo utilizado em veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automóveis. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 62.1 |  |  |  | Outros aparelhos videofônicos de |  | 01.062.01 |  |  | 8521.90.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | gravação ou de reprodução, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | mesmo incorporando um receptor |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de sinais videofônicos, dos tipos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | utilizados exclusivamente em |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | veículos automotores. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 63.0 |  |  |  | Antenas |  | 01.063.00 |  |  | 8529.10 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ICMS 66/22) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | Redação original: Antenas. |  |  | 01.063.00 |  |  | 8529.10.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  | 64.0 |  |  | Circuitos impressos. |  |  | 01.064.00 |  |  | 8534.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 65.0 |  |  |  | Interruptores e seccionadores e |  | 01.065.00 |  |  |  | 8535.30 |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | comutadores. |  |  |  |  |  | 8536.50 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 66.0 |  |  |  | Fusíveis e corta-circuitos de |  | 01.066.00 |  |  | 8536.10.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | fusíveis. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 67.0 |  |  | Disjuntores. |  |  | 01.067.00 |  |  | 8536.20.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  | 68.0 |  |  | Relés. |  |  | 01.068.00 |  |  | 8536.4 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 69.0 |  |  |  | Partes reconhecíveis como |  | 01.069.00 |  |  | 8538 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | exclusivas ou principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinados aos aparelhos dos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | CEST 01.065.00, 01.066.00, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.067.00 e 01.068.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 70.0 |  |  |  | Farois e projetores, em unidades |  | 01.070.00 |  |  | 8539.10 |  |  | 60,03% |  |  | 86,21% |  |  | 80,39% |  |  | 70,69% |  |  |
+|  |  |  |  | seladas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 71.0 |  |  |  | Lâmpadas e tubos de |  | 01.071.00 |  |  | 8539.2 |  |  | 60,03% |  |  | 86,21% |  |  | 80,39% |  |  | 70,69% |  |  |
+|  |  |  |  | incandescência, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exceto de raios ultravioleta ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | infravermelhos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 72.0 |  |  |  | Cabos coaxiais e outros condutores |  | 01.072.00 |  |  | 8544.20.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | elétricos coaxiais. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 73.0 |  |  |  | Jogos de fios para velas de ignição |  | 01.073.00 |  |  | 8544.30.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | e outros jogos de fios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 74.0 |  |  |  | Carroçarias para os veículos |  | 01.074.00 |  |  | 8707 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | automóveis das posições 8701 a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 8705, incluídas as cabinas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 75.0 |  |  |  | Partes e acessórios dos veículos |  | 01.075.00 |  |  | 8708 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | automóveis das posições 8701 a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 8705. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 76.0 |  |  |  | Parte e acessórios de motocicletas |  | 01.076.00 |  |  | 8714.1 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | (incluídos os ciclomotores). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 77.0 |  |  |  | Engates para reboques e |  | 01.077.00 |  |  | 8716.90.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | semirreboques. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 78.0 |  |  |  | Medidores de nível, Medidores de |  | 01.078.00 |  |  | 9026.10 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | vazão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 79.0 |  |  |  | Aparelhos para medida ou controle |  | 01.079.00 |  |  | 9026.20 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | da pressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| 80.0 |  |  |  | Contadores, indicadores de |  | 01.080.00 |  |  | 9029 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | velocidade e tacômetros, suas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | partes e acessórios. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 81.0 |  |  | Amperímetros. |  |  | 01.081.00 |  |  | 9030.33.21 |  |  | 35,00% |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 82.0 |  |  | Aparelhos digitais, de uso em veículos automóveis, para medida e indicação de múltiplas grandezas tais como: velocidade média, consumos instantâneo e médio e autonomia (computador de bordo). |  |  | 01.082.00 |  |  | 9031.80.40 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  | 83.0 |  |  | Controladores eletrônicos. |  |  | 01.083.00 |  |  | 9032.89.2 |  |  | 35,00% |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 84.0 |  |  |  | Relógios para paineis de |  | 01.084.00 |  |  | 9104.00.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | instrumentos e relógios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semelhantes. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 85.0 |  |  | Assentos e partes de assentos (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Assentos e partes de assentos. |  |  | 01.085.00 01.085.00 |  |  | 9401.20.00 9401.99.00 9401.20.00 9401.90.90 |  |  | 35,00% 35,00% |  |  | 57,09% 57,09% |  |  | 52,18% 52,18% |  |  | 44% 44% |  |  |
+|  | 86.0 |  |  | Acendedores. |  |  | 01.086.00 |  |  | 9613.80.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 87.0 |  |  |  | Tubos de borracha vulcanizada não |  | 01.087.00 |  |  | 4009 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | endurecida, mesmo providos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | seus acessórios. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 88.0 |  |  |  | Juntas de vedação de cortiça |  | 01.088.00 |  |  |  | 4504.90.00 |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | natural e de amianto |  |  |  |  |  | 6812.99.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 89.0 |  |  |  | Papel-diagrama para tacógrafo, em |  | 01.089.00 |  |  | 4823.40.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | disco. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| 90.0 |  |  | Fitas, tiras, adesivos, autocolantes, de plástico, refletores, mesmo em rolos; placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, para-choques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Fitas, tiras, adesivos, auto-colantes, de plástico, refletores, mesmo em rolos, placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, para-choques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários. |  |  | 01.090.00 01.090.00 |  |  | 3919.10 3919.90 8708.29.99 3919.10.00 3919.90.00 8708.29.99 |  |  | 35,00% 35,00% |  |  | 57,09% 57,09% |  |  | 52,18% 52,18% |  |  | 44% 44% |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 91.0 |  |  | Cilindros pneumáticos. |  |  | 01.091.00 |  |  | 8412.31.10 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+| 92.0 |  |  | Bomba elétrica de lavador de para- brisa. |  |  | 01.092.00 |  |  |  | 8413.19.00 |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8413.50.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8413.81.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 93.0 |  |  |  | Bomba de assistência de direção |  | 01.093.00 |  |  |  | 8413.60.19 |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | hidráulica |  |  |  |  |  | 8413.70.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 94.0 |  |  | Motoventiladores. |  |  | 01.094.00 |  |  |  | 8414.59.10 |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8414.59.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 95.0 |  |  |  | Filtros de pólen do ar- |  | 01.095.00 |  |  | 8421.39.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | condicionado. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 96.0 |  |  |  | "Máquina" de vidro elétrico de |  | 01.096.00 |  |  | 8501.10.19 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | porta. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 97.0 |  |  | Motor de limpador de para-brisa. |  |  | 01.097.00 |  |  | 8501.31.10 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 98.0 |  |  |  | Bobinas de reatância e de |  | 01.098.00 |  |  | 8504.50.00 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | autoindução. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 99.0 |  |  |  | Baterias de chumbo e de níquel- |  | 01.099.00 |  |  |  | 8507.20 |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | cádmio. |  |  |  |  |  | 8507.30 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100.0 |  |  |  | Aparelhos de sinalização acústica |  | 01.100.00 |  |  | 8512.30.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | (buzina). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 101.0 |  |  |  | Instrumentos para regulação de |  | 01.101.00 |  |  |  | 9032.89.8 |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | grandezas não elétricas. |  |  |  |  |  | 9032.89.9 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 102.0 |  |  |  | Analisadores de gases ou de |  | 01.102.00 |  |  | 9027.10.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | fumaça (sonda lambda). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 103.0 |  |  |  | Perfilados de borracha vulcanizada |  | 01.103.00 |  |  | 4008.11.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | não endurecida. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 104.0 |  |  |  | Artefatos de pasta de fibra de uso |  | 01.104.00 |  |  | 5601.22.19 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | automotivo. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| 105.0 |  |  | Tapetes/carpetes - náilon (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Tapetes/carpetes -nailón. |  |  | 01.105.00 01.105.00 |  |  | 5703.29.00 5703.20.00 |  |  | 35,00% 35,00% |  |  | 57,09% 57,09% |  |  | 52,18% 52,18% |  |  | 44% 44% |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 106.0 |  |  | Tapetes de matérias têxteis sintéticas (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Tapetes de matérias têxteis sintéticas. |  |  | 01.106.00 01.106.00 |  |  | 5703.39.00 5703.30.00 |  |  | 35,00% 35,00% |  |  | 57,09% 57,09% |  |  | 52,18% 52,18% |  |  | 44% 44% |  |  |
+|  | 107.0 |  |  | Forração interior capacete. |  |  | 01.107.00 |  |  | 5911.90.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  | 108.0 |  |  | Outros para-brisas. |  |  | 01.108.00 |  |  | 6903.90.99 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  | 109.0 |  |  | Moldura com espelho. |  |  | 01.109.00 |  |  | 7007.29.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  | 111.0 |  |  | Corrente transmissão. |  |  | 01.111.00 |  |  | 7315.11.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 112.0 |  |  | Outras correntes de transmissão. |  |  | 01.112.00 |  |  | 7315.12.10 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  | 113.0 |  |  | Condensador tubular metálico. |  |  | 01.113.00 |  |  | 8418.99.00 |  |  | 35,00% |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  | 114.0 |  |  | Trocadores de calor. |  |  | 01.114.00 |  |  | 8419.50 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 115.0 |  |  |  | Partes de aparelhos mecânicos de |  | 01.115.00 |  |  | 8424.90.90 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | pulverizar ou dispersar. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 116.0 |  |  | Macacos manuais para veículos. |  |  | 01.116.00 |  |  | 8425.49.10 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 117.0 |  |  |  | Caçambas, pás, ganchos e tenazes |  | 01.117.00 |  |  | 8431.41.00 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | para máquinas rodoviárias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 118.0 |  |  |  | Geradores de corrente alternada de |  | 01.118.00 |  |  | 8501.61.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | potência não superior a 75 kva. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 119.0 |  |  |  | Aparelhos elétricos para alarme de |  | 01.119.00 |  |  | 8531.10.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | uso automotivo. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 120.0 |  |  | Bússolas. |  |  | 01.120.00 |  |  | 9014.10.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  | 121.0 |  |  | Indicadores de temperatura. |  |  | 01.121.00 |  |  | 9025.19.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 122.0 |  |  |  | Partes de indicadores de |  | 01.122.00 |  |  | 9025.90.10 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | temperatura. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 123.0 |  |  |  | Partes de aparelhos de medida ou |  | 01.123.00 |  |  | 9026.90 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
+|  |  |  |  | controle. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 124.0 |  |  | Termostatos. |  |  | 01.124.00 |  |  | 9032.10.10 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 125.0 |  |  |  | Instrumentos e aparelhos para |  | 01.125.00 |  |  | 9032.10.90 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | regulação. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 126.0 |  |  | Pressostatos. |  |  | 01.126.00 |  |  | 9032.20.00 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+| 127.0 |  |  |  | Peças para reboques e |  | 01.127.00 |  |  | 8716.90 |  |  | 35,00% |  |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |
+|  |  |  |  | semirreboques, exceto os itens |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | classificados no CEST 01.077.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 128.0 |  |  | Geradores de ar quente a combustível líquido, com capacidade superior ou igual a 1.500 kcal/h, mas inferior ou igual a 10.400 kcal/h, do tipo dos utilizados em veículos automóveis. |  |  | 01.128.00 |  |  | 7322.90.10 |  |  | 35,00% |  |  | 57,09% |  |  | 52,18% |  |  | 44% |  |  |
 
 999
 
@@ -4728,955 +2099,374 @@ MVA AJUSTADA 4%
 
 60,00 %
 
-7.0
-
-8.0
-
-9.0
-
-10.0
-
-11.0
-
-outras matérias. Juntas, gaxetas e outros elementos com função semelhante de vedação. Partes de veículos automóveis, tratores e máquinas autopropulsadas. Tapetes, revestimentos, mesmo confeccionados, batentes, buchas e coxins. Tecidos impregnados, revestidos, recobertos ou estratificados, com plástico. Mangueiras e tubos semelhantes, de matérias têxteis, mesmo com reforço ou acessórios de outras matérias.
-
-01.007.00
-
-4016.93.00 4823.90.9
-
-50,00%
-
-01.008.00
-
-4016.10.10
-
-50,00%
-
-01.009.00
-
-4016.99.90 5705.00.00
-
-50,00%
-
-01.010.00
-
-5903.90.00
-
-50,00%
-
-01.011.00
-
-5909.00.00
-
-50,00%
-
-12.0
-
-Encerados e toldos.
-
-01.012.00
-
-6306.1
-
-50,00%
-
-13.0
-
-Capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores.
-
-01.013.00
-
-6506.10.00
-
-50,00%
-
-01.014.00
-
-6813
-
-50,00%
-
-01.015.00
-
-7007.11.00 7007.21.00
-
-50,00%
-
-01.016.00
-
-7009.10.00
-
-50,00%
-
-01.017.00
-
-7014.00.00
-
-50,00%
-
-01.018.00
-
-7311.00.00
-
-50,00%
-
-01.019.00
-
-7311.00.00
-
-50,00%
-
-01.020.00
-
-7320
-
-50,00%
-
-01.021.00
-
-7325
-
-50,00%
-
-01.022.00
-
-7806.00
-
-50,00%
-
-14.0
-
-15.0 16.0 17.0 18.0
-
-19.0
-
-20.0 21.0
-
-22.0
-
-Guarnições de fricção (por exemplo, placas, rolos, tiras, segmentos, discos, aneis, pastilhas), não montadas, para freios, embreagens ou qualquer outro mecanismo de fricção, à base de amianto, de outras substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras matérias. Vidros de dimensões e formatos que permitam aplicação automotiva. Espelhos retrovisores. Lentes de farois, lanternas e outros utensílios. Cilindro de aço para GNV (gás natural veicular) Recipientes para gases comprimidos ou liquefeitos, de ferro fundido, ferro ou aço, exceto o descrito no item 18.0. Molas e folhas de molas, de ferro ou aço. Obras moldadas, de ferro fundido, ferro ou aço, exceto as do código 7325.91.00. Peso de chumbo balanceamento de roda.
-
-para
-
-23.0
-
-Peso para balanceamento de roda e outros utensílios de estanho.
-
-01.023.00
-
-8007.00.90
-
-50,00%
-
-24.0
-
-Fechaduras fechaduras.
-
-01.024.00
-
-8301.20 8301.60
-
-50,00%
-
-01.025.00
-
-8301.70
-
-50,00%
-
-01.026.00
-
-8302.10.00 8302.30.00
-
-50,00%
-
-01.027.00
-
-8310.00
-
-50,00%
-
-01.028.00
-
-8407.3
-
-50,00%
-
-01.029.00
-
-8408.20
-
-50,00%
-
-01.030.00
-
-8409.9
-
-50,00%
-
-25.0 26.0 27.0 28.0
-
-29.0
-
-30.0
-
-partes
-
-de
-
-Chaves apresentadas isoladamente. Dobradiças, guarnições, ferragens e artigos semelhantes de metais comuns. Triângulo de segurança. Motores de pistão alternativo dos tipos utilizados para propulsão de veículos do Capítulo 87. Motores dos tipos utilizados para propulsão de veículos automotores. Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 8407 ou 8408.
-
-31.0
-
-Motores hidráulicos.
-
-01.031.00
-
-8412.2
-
-50,00%
-
-32.0
-
-Bombas para combustíveis, lubrificantes ou líquidos de arrefecimento, próprias para motores de ignição por centelha ou por compressão.
-
-01.032.00
-
-8413.30
-
-50,00%
-
-33.0
-
-Bombas de vácuo
-
-01.033.00
-
-8414.10.00
-
-50,00%
-
-34.0
-
-Compressores turbocompressores de ar.
-
-01.034.00
-
-8414.80.1 8414.80.2
-
-50,00%
-
-01.035.00
-
-8413.91.90 8414.90.10 8414.90.3 8414.90.39
-
-50,00%
-
-01.036.00
-
-8415.20
-
-50,00%
-
-01.037.00
-
-8421.23.00
-
-50,00%
-
-01.038.00
-
-8421.29.90
-
-50,00%
-
-01.039.00
-
-8421.9
-
-50,00%
-
-35.0
-
-36.0
-
-37.0 38.0 39.0
-
-Partes das bombas, compressores e turbo compressores dos CEST 01.032.00, 01.033.00 e 01.034.00. Máquinas e aparelhos de ar condicionado. Aparelhos para filtrar óleos minerais nos motores de ignição por centelha ou por compressão. Filtros a vácuo. Partes dos aparelhos para filtrar ou depurar líquidos ou gases.
-
-40.0
-
-Extintores, mesmo carregados.
-
-01.040.00
-
-8424.10.00
-
-50,00%
-
-41.0
-
-Filtros de entrada de ar para motores de ignição por centelha ou por compressão.
-
-01.041.00
-
-8421.31.00
-
-50,00%
-
-42.0
-
-Depuradores por conversão catalítica de gases de escape. Macacos. Partes para macacos do CEST 01.043.00.
-
-01.042.00
-
-8421.39.20
-
-50,00%
-
-01.043.00
-
-8425.42.00
-
-50,00%
-
-01.044.00
-
-8431.10.10
-
-50,00%
-
-45.0
-
-Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias.
-
-01.045.00
-
-8431.49.2
-
-50,00%
-
-45.1
-
-Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias.
-
-01.045.01
-
-8433.90.90
-
-50,00%
-
-46.0
-
-Válvulas redutoras de pressão.
-
-01.046.00
-
-8481.10.00
-
-50,00%
-
-01.047.00
-
-8481.2
-
-50,00%
-
-01.048.00 01.049.00
-
-8481.80.92 8482
-
-50,00% 50,00%
-
-01.050.00
-
-8483
-
-50,00%
-
-01.051.00
-
-8484
-
-50,00%
-
-01.052.00
-
-8505.20
-
-50,00%
-
-01.053.00
-
-8507.10
-
-50,00%
-
-01.053.01
-
-8507.10.10
-
-50,00%
-
-43.0 44.0
-
-47.0 48.0 49.0
-
-50.0
-
-51.0
-
-52.0
-
-53.0
-
-53.1
-
-Válvulas para transmissão óleohidráulicas ou pneumáticas. Válvulas solenoides. Rolamentos. Árvores de transmissão (incluídas as árvores de "cames" e virabrequins) e manivelas, mancais e "bronzes", engrenagens e rodas de fricção, eixos de esferas ou de roletes, redutores, multiplicadores, caixas de transmissão e variadores de velocidade, incluídos os conversores de torque, volantes e polias, incluídas as polias para cadernais, embreagens e dispositivos de acoplamento, incluídas as juntas de articulação Juntas metaloplásticas, jogos ou sortidos de juntas de composições diferentes, apresentados em bolsas, envelopes ou embalagens semelhantes, juntas de vedação mecânicas (selos mecânicos). Acoplamentos, embreagens, variadores de velocidade e freios, eletromagnéticos. Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, exceto os classificados no CEST 01.053.01. Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, e de capacidade inferior ou igual a 20 Ah e tensão
-
-inferior ou igual a 12 V
-
-54.0
-
-Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamos-magnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque), geradores (dínamos e alternadores, por exemplo) e conjuntoresdisjuntores utilizados com estes motores.
-
-01.054.00
-
-8511
-
-50,00%
-
-55.0
-
-Aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 8539), limpadores de para-brisas, degeladores e desembaçadores (desembaciadores) elétricos e suas partes.
-
-01.055.00
-
-8512.20 8512.40 8512.90.00
-
-50,00%
-
-56.0
-
-Telefones móveis do tipo dos utilizados em veículos automóveis.
-
-01.056.00
-
-8517.12.13
-
-50,00%
-
-01.057.00
-
-8518
-
-50,00%
-
-01.058.00
-
-8518.50.00
-
-50,00%
-
-01.059.00
-
-8519.81
-
-50,00%
-
-01.060.00
-
-8525.50.1 8525.60.10
-
-50,00%
-
-01.061.00
-
-8527.21.00
-
-50,00%
-
-01.062.00
-
-8527.29.00
-
-50,00%
-
-57.0
-
-58.0 59.0
-
-60.0
-
-61.0
-
-62.0
-
-Alto-falantes, amplificadores elétricos de audiofrequência e partes. Aparelhos elétricos de amplificação de som para veículos automotores. Aparelhos de reprodução de som. Aparelhos transmissores (emissores) de radiotelefonia ou radiotelegrafia (rádio receptor/transmissor). Aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia combinados com um aparelho de gravação ou de reprodução de som, do tipo utilizado em veículos automóveis. Outros aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia, do tipo utilizado em veículos automóveis.
-
-62.1
-
-63.0 64.0 65.0 66.0 67.0 68.0
-
-69.0
-
-70.0
-
-71.0
-
-72.0 73.0 74.0
-
-75.0
-
-76.0 77.0 78.0 79.0 80.0 81.0
-
-Outros aparelhos videofônicos de gravação ou de reprodução, mesmo incorporando um receptor de sinais videofônicos, dos tipos utilizados exclusivamente em veículos automotores. Antenas. Circuitos impressos. Interruptores e seccionadores e comutadores. Fusíveis e corta-circuitos de fusíveis. Disjuntores. Relés. Partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos dos CEST 01.065.00, 01.066.00, 01.067.00 e 01.068.00. Farois e projetores, em unidades seladas. Lâmpadas e tubos de incandescência, exceto de raios ultravioleta ou infravermelhos. Cabos coaxiais e outros condutores elétricos coaxiais. Jogos de fios para velas de ignição e outros jogos de fios Carroçarias para os veículos automóveis das posições 8701 a 8705, incluídas as cabinas. Partes e acessórios dos veículos automóveis das posições 8701 a 8705. Parte e acessórios de motocicletas (incluídos os ciclomotores). Engates para reboques e semirreboques. Medidores de nível, Medidores de vazão. Aparelhos para medida ou controle da pressão. Contadores, indicadores de velocidade e tacômetros, suas partes e acessórios. Amperímetros.
-
-01.062.01
-
-8521.90.90
-
-50,00%
-
-01.063.00 01.064.00
-
-8529.10.90 8534.00 8535.30 8536.50
-
-50,00% 50,00%
-
-01.066.00
-
-8536.10.00
-
-50,00%
-
-01.067.00 01.068.00
-
-8536.20.00 8536.4
-
-50,00% 50,00%
-
-01.069.00
-
-8538
-
-50,00%
-
-01.070.00
-
-8539.10
-
-60,03%
-
-86,21 %
-
-80,39 %
-
-70,69 %
-
-01.071.00
-
-8539.2
-
-60,03%
-
-86,21 %
-
-80,39 %
-
-70,69 %
-
-01.072.00
-
-8544.20.00
-
-50,00%
-
-01.073.00
-
-8544.30.00
-
-50,00%
-
-01.074.00
-
-8707
-
-50,00%
-
-01.075.00
-
-8708
-
-50,00%
-
-01.076.00
-
-8714.1
-
-50,00%
-
-01.077.00
-
-8716.90.90
-
-50,00%
-
-01.078.00
-
-9026.10
-
-50,00%
-
-01.079.00
-
-9026.20
-
-50,00%
-
-01.080.00
-
-9029
-
-50,00%
-
-01.081.00
-
-9030.33.21
-
-50,00%
-
-01.065.00
-
-50,00%
-
-82.0
-
-Aparelhos digitais, de uso em veículos automóveis, para medida e indicação de múltiplas grandezas tais como: velocidade média, consumos instantâneo e médio e autonomia (computador de bordo).
-
-01.082.00
-
-9031.80.40
-
-50,00%
-
-Controladores eletrônicos. Relógios para paineis de instrumentos e relógios semelhantes.
-
-01.083.00
-
-9032.89.2
-
-50,00%
-
-01.084.00
-
-9104.00.00
-
-50,00%
-
-85.0
-
-Assentos e partes de assentos.
-
-01.085.00
-
-86.0
-
-Acendedores. Tubos de borracha vulcanizada não endurecida, mesmo providos de seus acessórios. Juntas de vedação de cortiça natural e de amianto Papel-diagrama para tacógrafo, em disco.
-
-01.086.00
-
-9401.20.00 9401.90.90 9613.80.00
-
-01.087.00
-
-4009
-
-50,00%
-
-01.088.00
-
-4504.90.00 6812.99.10
-
-50,00%
-
-01.089.00
-
-4823.40.00
-
-50,00%
-
-90.0
-
-Fitas, tiras, adesivos, autocolantes, de plástico, refletores, mesmo em rolos, placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, parachoques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários.
-
-01.090.00
-
-3919.10.00 3919.90.00 8708.29.99
-
-50,00%
-
-91.0
-
-Cilindros pneumáticos.
-
-01.091.00
-
-8412.31.10
-
-50,00%
-
-92.0
-
-Bomba elétrica de lavador de para-brisa.
-
-01.092.00
-
-93.0
-
-Bomba de assistência direção hidráulica
-
-01.093.00
-
-94.0
-
-Motoventiladores.
-
-83.0 84.0
-
-87.0 88.0 89.0
-
-de
-
-01.094.00
-
-8413.19.00 8413.50.90 8413.81.00 8413.60.19 8413.70.10 8414.59.10 8414.59.90
-
-50,00% 50,00%
-
-50,00% 50,00% 50,00%
-
-95.0
-
-Filtros de pólen do arcondicionado. "Máquina" de vidro elétrico de porta. Motor de limpador de parabrisa. Bobinas de reatância e de autoindução.
-
-01.095.00
-
-8421.39.90
-
-50,00%
-
-01.096.00
-
-8501.10.19
-
-50,00%
-
-01.097.00
-
-8501.31.10
-
-50,00%
-
-01.098.00
-
-8504.50.00
-
-50,00%
-
-01.099.00
-
-8507.20 8507.30
-
-50,00%
-
-01.100.00
-
-8512.30.00
-
-50,00%
-
-01.101.00
-
-9032.89.8 9032.89.9
-
-50,00%
-
-01.102.00
-
-9027.10.00
-
-50,00%
-
-01.103.00
-
-4008.11.00
-
-50,00%
-
-01.104.00
-
-5601.22.19
-
-50,00%
-
-01.105.00
-
-5703.20.00
-
-50,00%
-
-01.106.00
-
-5703.30.00
-
-50,00%
-
-01.107.00 01.108.00 01.109.00
-
-5911.90.00 6903.90.99 7007.29.00
-
-50,00% 50,00% 50,00%
-
-01.110.00
-
-7314.50.00
-
-50,00%
-
-01.111.00
-
-7315.11.00
-
-50,00%
-
-01.112.00
-
-7315.12.10
-
-50,00%
-
-113.0 Condensador tubular metálico.
-
-01.113.00
-
-8418.99.00
-
-50,00%
-
-114.0 Trocadores de calor. Partes de aparelhos mecânicos 115.0 de pulverizar ou dispersar. Macacos manuais para 116.0 veículos. Caçambas, pás, ganchos e para máquinas 117.0 tenazes rodoviárias. Geradores de corrente alternada 118.0 de potência não superior a 75 kva. Aparelhos elétricos para alarme 119.0 de uso automotivo. 120.0 Bússolas. 121.0 Indicadores de temperatura. Partes de indicadores de 122.0 temperatura.
-
-01.114.00
-
-8419.50
-
-50,00%
-
-01.115.00
-
-8424.90.90
-
-50,00%
-
-01.116.00
-
-8425.49.10
-
-50,00%
-
-01.117.00
-
-8431.41.00
-
-50,00%
-
-01.118.00
-
-8501.61.00
-
-50,00%
-
-01.119.00
-
-8531.10.90
-
-50,00%
-
-01.120.00 01.121.00
-
-9014.10.00 9025.19.90
-
-50,00% 50,00%
-
-01.122.00
-
-9025.90.10
-
-50,00%
-
-96.0 97.0 98.0 99.0 100.0 101.0 102.0 103.0 104.0 105.0 106.0 107.0 108.0 109.0
-
-110.0
-
-111.0 112.0
-
-Baterias de chumbo e níquel-cádmio.
-
-de
-
-Aparelhos de sinalização acústica (buzina). Instrumentos para regulação de grandezas não elétricas. Analisadores de gases ou de fumaça (sonda lambda). Perfilados de borracha vulcanizada não endurecida. Artefatos de pasta de fibra de uso automotivo. Tapetes/carpetes -nailón. Tapetes de matérias têxteis sintéticas. Forração interior capacete. Outros para-brisas. Moldura com espelho. REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Corrente de transmissão. Corrente transmissão. Outras correntes de transmissão.
-
-123.0 124.0 125.0 126.0 127.0
-
-128.0
-
-Partes de aparelhos de medida ou controle. Termostatos. Instrumentos e aparelhos para regulação. Pressostatos. Peças para reboques e semirreboques, exceto os itens classificados no CEST 01.077.00. Geradores de ar quente a combustível líquido, com capacidade superior ou igual a 1.500 kcal/h, mas inferior ou igual a 10.400 kcal/h, do tipo dos utilizados em veículos automóveis.
-
-01.123.00
-
-9026.90
-
-50,00%
-
-01.124.00
-
-9032.10.10
-
-50,00%
-
-01.125.00
-
-9032.10.90
-
-50,00%
-
-01.126.00
-
-9032.20.00
-
-50,00%
-
-01.127.00
-
-8716.90
-
-50,00%
-
-01.128.00
-
-7322.90.10
-
-50,00%
-
-01.999.00
-
-3923.50.00 3926.90.10 3926.90.21 3926.90.90 4005.10.90 4006.90.00 4008.29.00 4016.91.00 4205.00.00 4503.90.00 4805.40.90 4823.20.99 4823.70.00 4911.10.10 4911.10.90 5704.90.00 6812.99.20 6812.99.30 6812.99.90 6815.10.90 6909.19.90 7009.91.00 7304.31.10 7304.39.10 7304.39.20 7304.59.19 7304.90.19 7304.90.90 7306.30.00 7306.50.00 7307.11.00 7307.19.20 7307.19.90 7307.21.00 7307.22.00 7307.91.00 7307.92.00
-
-50,00%
-
-999
-
-Outras peças, partes e acessórios para veículos automotores não relacionados nos demais itens desta Tabela.
+|  |  |  | outras matérias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 7.0 |  |  |  | Juntas, gaxetas e outros |  | 01.007.00 |  |  | 4016.93.00 4823.90.9 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | elementos com função |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semelhante de vedação. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 8.0 |  |  |  | Partes de veículos automóveis, |  | 01.008.00 |  |  | 4016.10.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | tratores e máquinas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | autopropulsadas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 9.0 |  |  | Tapetes, revestimentos, mesmo confeccionados, batentes, buchas e coxins. |  |  | 01.009.00 |  |  | 4016.99.90 5705.00.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| 10.0 |  |  |  | Tecidos impregnados, |  | 01.010.00 |  |  | 5903.90.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | revestidos, recobertos ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | estratificados, com plástico. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11.0 |  |  |  | Mangueiras e tubos |  | 01.011.00 |  |  | 5909.00.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semelhantes, de matérias |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | têxteis, mesmo com reforço ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | acessórios de outras matérias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 12.0 |  |  | Encerados e toldos. |  |  | 01.012.00 |  |  | 6306.1 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| 13.0 |  |  | Capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores. |  |  | 01.013.00 |  |  | 6506.10.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| 14.0 |  |  |  | Guarnições de fricção (por |  | 01.014.00 |  |  | 6813 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exemplo, placas, rolos, tiras, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | segmentos, discos, aneis, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | pastilhas), não montadas, para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | freios, embreagens ou qualquer |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | outro mecanismo de fricção, à |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | base de amianto, de outras |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | substâncias minerais ou de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | celulose, mesmo combinadas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | com têxteis ou outras matérias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 15.0 |  |  |  | Vidros de dimensões e formatos |  | 01.015.00 |  |  | 7007.11.00 7007.21.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | que permitam aplicação |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automotiva. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 16.0 |  |  | Espelhos retrovisores. |  |  | 01.016.00 |  |  | 7009.10.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 17.0 |  |  |  | Lentes de farois, lanternas e |  | 01.017.00 |  |  | 7014.00.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | outros utensílios. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 18.0 |  |  |  | Cilindro de aço para GNV (gás |  | 01.018.00 |  |  | 7311.00.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | natural veicular) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 19.0 |  |  |  | Recipientes para gases |  | 01.019.00 |  |  | 7311.00.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | comprimidos ou liquefeitos, de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ferro fundido, ferro ou aço, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exceto o descrito no item 18.0. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 20.0 |  |  |  | Molas e folhas de molas, de |  | 01.020.00 |  |  | 7320 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ferro ou aço. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 21.0 |  |  |  | Obras moldadas, de ferro |  | 01.021.00 |  |  | 7325 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | fundido, ferro ou aço, exceto as |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | do código 7325.91.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 22.0 |  |  | Peso de chumbo para balanceamento de roda. |  |  | 01.022.00 |  |  | 7806.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+
+| 23.0 |  |  |  | Peso para balanceamento de |  | 01.023.00 |  |  | 8007.00.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | roda e outros utensílios de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | estanho. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 24.0 |  |  |  | Fechaduras e partes de |  | 01.024.00 |  |  |  | 8301.20 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | fechaduras. |  |  |  |  |  | 8301.60 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 25.0 |  |  |  | Chaves apresentadas |  | 01.025.00 |  |  | 8301.70 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | isoladamente. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 26.0 |  |  |  | Dobradiças, guarnições, |  | 01.026.00 |  |  | 8302.10.00 8302.30.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ferragens e artigos semelhantes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de metais comuns. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 27.0 |  |  | Triângulo de segurança. |  |  | 01.027.00 |  |  | 8310.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 28.0 |  |  |  | Motores de pistão alternativo |  | 01.028.00 |  |  | 8407.3 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | dos tipos utilizados para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | propulsão de veículos do |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | Capítulo 87. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 29.0 |  |  |  | Motores dos tipos utilizados |  | 01.029.00 |  |  | 8408.20 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | para propulsão de veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automotores. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 30.0 |  |  |  | Partes reconhecíveis como |  | 01.030.00 |  |  | 8409.9 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exclusiva ou principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinadas aos motores das |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | posições 8407 ou 8408. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 31.0 |  |  | Motores hidráulicos. |  |  | 01.031.00 |  |  | 8412.2 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| 32.0 |  |  |  | Bombas para combustíveis, |  | 01.032.00 |  |  | 8413.30 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | lubrificantes ou líquidos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | arrefecimento, próprias para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | motores de ignição por centelha |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou por compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 33.0 |  |  | Bombas de vácuo |  |  | 01.033.00 |  |  | 8414.10.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| 34.0 |  |  | Compressores e turbocompressores de ar. |  |  | 01.034.00 |  |  | 8414.80.1 8414.80.2 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| 35.0 |  |  |  | Partes das bombas, |  | 01.035.00 |  |  | 8413.91.90 8414.90.10 8414.90.3 8414.90.39 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | compressores e turbo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | compressores dos CEST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.032.00, 01.033.00 e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.034.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 36.0 |  |  |  | Máquinas e aparelhos de ar |  | 01.036.00 |  |  | 8415.20 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | condicionado. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 37.0 |  |  |  | Aparelhos para filtrar óleos |  | 01.037.00 |  |  | 8421.23.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | minerais nos motores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ignição por centelha ou por |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 38.0 |  |  | Filtros a vácuo. |  |  | 01.038.00 |  |  | 8421.29.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 39.0 |  |  |  | Partes dos aparelhos para filtrar |  | 01.039.00 |  |  | 8421.9 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou depurar líquidos ou gases. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 40.0 |  |  | Extintores, mesmo carregados. |  |  | 01.040.00 |  |  | 8424.10.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 41.0 |  |  |  | Filtros de entrada de ar para |  | 01.041.00 |  |  | 8421.31.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | motores de ignição por centelha |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou por compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| 42.0 |  |  |  | Depuradores por conversão |  | 01.042.00 |  |  | 8421.39.20 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | catalítica de gases de escape. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 43.0 |  |  | Macacos. |  |  | 01.043.00 |  |  | 8425.42.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 44.0 |  |  |  | Partes para macacos do CEST |  | 01.044.00 |  |  | 8431.10.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.043.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 45.0 |  |  | Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias. |  |  | 01.045.00 |  |  | 8431.49.2 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| 45.1 |  |  |  | Partes reconhecíveis como |  | 01.045.01 |  |  | 8433.90.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exclusiva ou principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinadas às máquinas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | agrícolas ou rodoviárias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 46.0 |  |  | Válvulas redutoras de pressão. |  |  | 01.046.00 |  |  | 8481.10.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| 47.0 |  |  |  | Válvulas para transmissão óleo- |  | 01.047.00 |  |  | 8481.2 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | hidráulicas ou pneumáticas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 48.0 |  |  | Válvulas solenoides. |  |  | 01.048.00 |  |  | 8481.80.92 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+|  | 49.0 |  |  | Rolamentos. |  |  | 01.049.00 |  |  | 8482 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 50.0 |  |  |  | Árvores de transmissão |  | 01.050.00 |  |  | 8483 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | (incluídas as árvores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | "cames" e virabrequins) e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | manivelas, mancais e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | "bronzes", engrenagens e rodas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de fricção, eixos de esferas ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de roletes, redutores, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | multiplicadores, caixas de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | transmissão e variadores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | velocidade, incluídos os |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | conversores de torque, volantes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | e polias, incluídas as polias para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | cadernais, embreagens e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | dispositivos de acoplamento, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | incluídas as juntas de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | articulação |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 51.0 |  |  |  | Juntas metaloplásticas, jogos ou |  | 01.051.00 |  |  | 8484 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | sortidos de juntas de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | composições diferentes, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | apresentados em bolsas, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | envelopes ou embalagens |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semelhantes, juntas de vedação |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | mecânicas (selos mecânicos). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 52.0 |  |  |  | Acoplamentos, embreagens, |  | 01.052.00 |  |  | 8505.20 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | variadores de velocidade e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | freios, eletromagnéticos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 53.0 |  |  |  | Acumuladores elétricos de |  | 01.053.00 |  |  | 8507.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | chumbo, do tipo utilizado para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | o arranque dos motores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | pistão, exceto os classificados |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | no CEST 01.053.01. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 53.1 |  |  |  | Acumuladores elétricos de |  | 01.053.01 |  |  | 8507.10.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | chumbo, do tipo utilizado para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | o arranque dos motores de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | pistão, e de capacidade inferior |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ou igual a 20 Ah e tensão |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+|  | inferior ou igual a 12 V |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 54.0 | Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamos-magnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque), geradores (dínamos e alternadores, por exemplo) e conjuntores- disjuntores utilizados com estes motores. |  |  | 01.054.00 | 8511 | 50,00% |  |  |  |
+| 55.0 |  | Aparelhos elétricos de |  | 01.055.00 | 8512.20 8512.40 8512.90.00 | 50,00% |  |  |  |
+|  |  | iluminação ou de sinalização |  |  |  |  |  |  |  |
+|  |  | (exceto os da posição 8539), |  |  |  |  |  |  |  |
+|  |  | limpadores de para-brisas, |  |  |  |  |  |  |  |
+|  |  | degeladores e desembaçadores |  |  |  |  |  |  |  |
+|  |  | (desembaciadores) elétricos e |  |  |  |  |  |  |  |
+|  |  | suas partes. |  |  |  |  |  |  |  |
+| 56.0 |  | Telefones móveis do tipo dos |  | 01.056.00 | 8517.12.13 | 50,00% |  |  |  |
+|  |  | utilizados em veículos |  |  |  |  |  |  |  |
+|  |  | automóveis. |  |  |  |  |  |  |  |
+| 57.0 |  | Alto-falantes, amplificadores |  | 01.057.00 | 8518 | 50,00% |  |  |  |
+|  |  | elétricos de audiofrequência e |  |  |  |  |  |  |  |
+|  |  | partes. |  |  |  |  |  |  |  |
+| 58.0 |  | Aparelhos elétricos de |  | 01.058.00 | 8518.50.00 | 50,00% |  |  |  |
+|  |  | amplificação de som para |  |  |  |  |  |  |  |
+|  |  | veículos automotores. |  |  |  |  |  |  |  |
+| 59.0 |  | Aparelhos de reprodução de |  | 01.059.00 | 8519.81 | 50,00% |  |  |  |
+|  |  | som. |  |  |  |  |  |  |  |
+| 60.0 |  | Aparelhos transmissores |  | 01.060.00 | 8525.50.1 8525.60.10 | 50,00% |  |  |  |
+|  |  | (emissores) de radiotelefonia ou |  |  |  |  |  |  |  |
+|  |  | radiotelegrafia (rádio |  |  |  |  |  |  |  |
+|  |  | receptor/transmissor). |  |  |  |  |  |  |  |
+| 61.0 |  | Aparelhos receptores de |  | 01.061.00 | 8527.21.00 | 50,00% |  |  |  |
+|  |  | radiodifusão que só funcionem |  |  |  |  |  |  |  |
+|  |  | com fonte externa de energia |  |  |  |  |  |  |  |
+|  |  | combinados com um aparelho |  |  |  |  |  |  |  |
+|  |  | de gravação ou de reprodução |  |  |  |  |  |  |  |
+|  |  | de som, do tipo utilizado em |  |  |  |  |  |  |  |
+|  |  | veículos automóveis. |  |  |  |  |  |  |  |
+| 62.0 |  | Outros aparelhos receptores de |  | 01.062.00 | 8527.29.00 | 50,00% |  |  |  |
+|  |  | radiodifusão que só funcionem |  |  |  |  |  |  |  |
+|  |  | com fonte externa de energia, |  |  |  |  |  |  |  |
+|  |  | do tipo utilizado em veículos |  |  |  |  |  |  |  |
+|  |  | automóveis. |  |  |  |  |  |  |  |
+
+| 62.1 |  |  |  | Outros aparelhos videofônicos |  | 01.062.01 |  |  | 8521.90.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | de gravação ou de reprodução, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | mesmo incorporando um |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | receptor de sinais videofônicos, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | dos tipos utilizados |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exclusivamente em veículos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automotores. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 63.0 |  |  | Antenas. |  |  | 01.063.00 |  |  | 8529.10.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+|  | 64.0 |  |  | Circuitos impressos. |  |  | 01.064.00 |  |  | 8534.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 65.0 |  |  |  | Interruptores e seccionadores e |  | 01.065.00 |  |  |  | 8535.30 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | comutadores. |  |  |  |  |  | 8536.50 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 66.0 |  |  |  | Fusíveis e corta-circuitos de |  | 01.066.00 |  |  | 8536.10.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | fusíveis. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 67.0 |  |  | Disjuntores. |  |  | 01.067.00 |  |  | 8536.20.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+|  | 68.0 |  |  | Relés. |  |  | 01.068.00 |  |  | 8536.4 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 69.0 |  |  |  | Partes reconhecíveis como |  | 01.069.00 |  |  | 8538 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exclusivas ou principalmente |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | destinados aos aparelhos dos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | CEST 01.065.00, 01.066.00, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.067.00 e 01.068.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 70.0 |  |  |  | Farois e projetores, em |  | 01.070.00 |  |  | 8539.10 |  |  | 60,03% |  |  |  | 86,21 |  |  | 80,39 |  |  | 70,69 |  |
+|  |  |  |  | unidades seladas. |  |  |  |  |  |  |  |  |  |  |  | % |  |  | % |  |  | % |  |
+| 71.0 |  |  |  | Lâmpadas e tubos de |  | 01.071.00 |  |  | 8539.2 |  |  | 60,03% |  |  | 86,21 % |  |  | 80,39 % |  |  | 70,69 % |  |  |
+|  |  |  |  | incandescência, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | exceto de raios ultravioleta ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | infravermelhos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 72.0 |  |  |  | Cabos coaxiais e outros |  | 01.072.00 |  |  | 8544.20.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | condutores elétricos coaxiais. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 73.0 |  |  |  | Jogos de fios para velas de |  | 01.073.00 |  |  | 8544.30.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ignição e outros jogos de fios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 74.0 |  |  |  | Carroçarias para os veículos |  | 01.074.00 |  |  | 8707 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automóveis das posições 8701 a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 8705, incluídas as cabinas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 75.0 |  |  |  | Partes e acessórios dos veículos |  | 01.075.00 |  |  | 8708 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | automóveis das posições 8701 a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 8705. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 76.0 |  |  |  | Parte e acessórios de |  | 01.076.00 |  |  | 8714.1 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | motocicletas (incluídos os |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ciclomotores). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 77.0 |  |  |  | Engates para reboques e |  | 01.077.00 |  |  | 8716.90.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semirreboques. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 78.0 |  |  |  | Medidores de nível, Medidores |  | 01.078.00 |  |  | 9026.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de vazão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 79.0 |  |  |  | Aparelhos para medida ou |  | 01.079.00 |  |  | 9026.20 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | controle da pressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 80.0 |  |  |  | Contadores, indicadores de |  | 01.080.00 |  |  | 9029 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | velocidade e tacômetros, suas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | partes e acessórios. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 81.0 |  |  | Amperímetros. |  |  | 01.081.00 |  |  | 9030.33.21 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+
+| 82.0 |  |  | Aparelhos digitais, de uso em veículos automóveis, para medida e indicação de múltiplas grandezas tais como: velocidade média, consumos instantâneo e médio e autonomia (computador de bordo). |  |  | 01.082.00 |  |  | 9031.80.40 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 83.0 |  |  | Controladores eletrônicos. |  |  | 01.083.00 |  |  | 9032.89.2 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 84.0 |  |  |  | Relógios para paineis de |  | 01.084.00 |  |  | 9104.00.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | instrumentos e relógios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semelhantes. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 85.0 |  |  | Assentos e partes de assentos. |  |  | 01.085.00 |  |  |  | 9401.20.00 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 9401.90.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 86.0 |  |  | Acendedores. |  |  | 01.086.00 |  |  | 9613.80.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 87.0 |  |  |  | Tubos de borracha vulcanizada |  | 01.087.00 |  |  | 4009 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | não endurecida, mesmo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | providos de seus acessórios. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 88.0 |  |  |  | Juntas de vedação de cortiça |  | 01.088.00 |  |  |  | 4504.90.00 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | natural e de amianto |  |  |  |  |  | 6812.99.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 89.0 |  |  |  | Papel-diagrama para tacógrafo, |  | 01.089.00 |  |  | 4823.40.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | em disco. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 90.0 |  |  | Fitas, tiras, adesivos, auto- colantes, de plástico, refletores, mesmo em rolos, placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, para- choques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários. |  |  | 01.090.00 |  |  | 3919.10.00 3919.90.00 8708.29.99 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  | 91.0 |  |  | Cilindros pneumáticos. |  |  | 01.091.00 |  |  | 8412.31.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 92.0 |  |  | Bomba elétrica de lavador de para-brisa. |  |  | 01.092.00 |  |  |  | 8413.19.00 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8413.50.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8413.81.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 93.0 |  |  |  | Bomba de assistência de |  | 01.093.00 |  |  |  | 8413.60.19 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | direção hidráulica |  |  |  |  |  | 8413.70.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 94.0 |  |  | Motoventiladores. |  |  | 01.094.00 |  |  |  | 8414.59.10 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 8414.59.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| 95.0 |  |  |  | Filtros de pólen do ar- |  | 01.095.00 |  |  | 8421.39.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | condicionado. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 96.0 |  |  |  | "Máquina" de vidro elétrico de |  | 01.096.00 |  |  | 8501.10.19 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | porta. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 97.0 |  |  |  | Motor de limpador de para- |  | 01.097.00 |  |  | 8501.31.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | brisa. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 98.0 |  |  |  | Bobinas de reatância e de |  | 01.098.00 |  |  | 8504.50.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | autoindução. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 99.0 |  |  |  | Baterias de chumbo e de |  | 01.099.00 |  |  |  | 8507.20 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | níquel-cádmio. |  |  |  |  |  | 8507.30 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100.0 |  |  |  | Aparelhos de sinalização |  | 01.100.00 |  |  | 8512.30.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | acústica (buzina). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 101.0 |  |  |  | Instrumentos para regulação de |  | 01.101.00 |  |  |  | 9032.89.8 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | grandezas não elétricas. |  |  |  |  |  | 9032.89.9 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 102.0 |  |  |  | Analisadores de gases ou de |  | 01.102.00 |  |  | 9027.10.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | fumaça (sonda lambda). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 103.0 |  |  |  | Perfilados de borracha |  | 01.103.00 |  |  | 4008.11.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | vulcanizada não endurecida. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 104.0 |  |  |  | Artefatos de pasta de fibra de |  | 01.104.00 |  |  | 5601.22.19 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | uso automotivo. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 105.0 |  |  | Tapetes/carpetes -nailón. |  |  | 01.105.00 |  |  | 5703.20.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 106.0 |  |  |  | Tapetes de matérias têxteis |  | 01.106.00 |  |  | 5703.30.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | sintéticas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 107.0 |  |  | Forração interior capacete. |  |  | 01.107.00 |  |  | 5911.90.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+|  | 108.0 |  |  | Outros para-brisas. |  |  | 01.108.00 |  |  | 6903.90.99 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+|  | 109.0 |  |  | Moldura com espelho. |  |  | 01.109.00 |  |  | 7007.29.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 110.0 |  |  |  | REVOGADO PELO DEC. |  | 01.110.00 |  |  | 7314.50.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 24667, DE 10.01.20 – |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | EFEITOS A PARTIR DE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 1º.01.20 – Conv. ICMS 165/19 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | - Corrente de transmissão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 111.0 |  |  | Corrente transmissão. |  |  | 01.111.00 |  |  | 7315.11.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 112.0 |  |  |  | Outras correntes de |  | 01.112.00 |  |  | 7315.12.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | transmissão. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 113.0 |  |  | Condensador tubular metálico. |  |  | 01.113.00 |  |  | 8418.99.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+|  | 114.0 |  |  | Trocadores de calor. |  |  | 01.114.00 |  |  | 8419.50 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 115.0 |  |  |  | Partes de aparelhos mecânicos |  | 01.115.00 |  |  | 8424.90.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de pulverizar ou dispersar. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 116.0 |  |  |  | Macacos manuais para |  | 01.116.00 |  |  | 8425.49.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | veículos. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 117.0 |  |  |  | Caçambas, pás, ganchos e |  | 01.117.00 |  |  | 8431.41.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | tenazes para máquinas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | rodoviárias. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 118.0 |  |  |  | Geradores de corrente alternada |  | 01.118.00 |  |  | 8501.61.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de potência não superior a 75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | kva. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 119.0 |  |  |  | Aparelhos elétricos para alarme |  | 01.119.00 |  |  | 8531.10.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | de uso automotivo. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 120.0 |  |  | Bússolas. |  |  | 01.120.00 |  |  | 9014.10.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+|  | 121.0 |  |  | Indicadores de temperatura. |  |  | 01.121.00 |  |  | 9025.19.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 122.0 |  |  |  | Partes de indicadores de |  | 01.122.00 |  |  | 9025.90.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | temperatura. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| 123.0 |  |  |  | Partes de aparelhos de medida |  | 01.123.00 |  |  | 9026.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | ou controle. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 124.0 |  |  | Termostatos. |  |  | 01.124.00 |  |  | 9032.10.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 125.0 |  |  |  | Instrumentos e aparelhos para |  | 01.125.00 |  |  | 9032.10.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | regulação. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 126.0 |  |  | Pressostatos. |  |  | 01.126.00 |  |  | 9032.20.00 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |
+| 127.0 |  |  |  | Peças para reboques e |  | 01.127.00 |  |  | 8716.90 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | semirreboques, exceto os itens |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | classificados no CEST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 01.077.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 128.0 |  |  | Geradores de ar quente a combustível líquido, com capacidade superior ou igual a 1.500 kcal/h, mas inferior ou igual a 10.400 kcal/h, do tipo dos utilizados em veículos automóveis. |  |  | 01.128.00 |  |  | 7322.90.10 |  |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+| 999 |  |  | Outras peças, partes e acessórios para veículos automotores não relacionados nos demais itens desta Tabela. |  |  | 01.999.00 |  |  |  | 3923.50.00 |  | 50,00% |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 3926.90.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 3926.90.21 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 3926.90.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4005.10.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4006.90.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4008.29.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4016.91.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4205.00.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4503.90.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4805.40.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4823.20.99 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4823.70.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4911.10.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 4911.10.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 5704.90.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 6812.99.20 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 6812.99.30 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 6812.99.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 6815.10.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 6909.19.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7009.91.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7304.31.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7304.39.10 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7304.39.20 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7304.59.19 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7304.90.19 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7304.90.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7306.30.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7306.50.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7307.11.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7307.19.20 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7307.19.90 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7307.21.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7307.22.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7307.91.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | 7307.92.00 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 7307.93.00 7307.99.00 7312.10.90 7315.12.90 7315.19.00 7315.20.00 7317.00.20 7317.00.90 7318.13.00 7318.14.00 7318.15.00 7318.16.00 7318.19.00 7318.21.00 7318.22.00 7318.23.00 7318.24.00 7318.29.00 7326.19.00 7326.20.00 7326.90.90 7411.10.10 7411.10.90 7411.21.10 7411.21.90 7411.22.10 7411.22.90 7411.29.10 7411.29.90 7412.10.00 7412.20.00 7415.21.00 7415.29.00 7415.33.00 7415.39.00 7419.99.30 7419.99.90 7608.10.00 7608.20.10 7608.20.90 7609.00.00 7613.00.00 7616.10.00 7616.99.00 8301.50.00 8307.10.90 8307.90.00 8308.10.00 8308.20.00 8309.90.00 8407.90.00 8408.90.90 8412.31.90 8412.90.80
 
@@ -5738,741 +2528,564 @@ MVA AJUSTADA 4% 7%
 
 44%
 
-7.0
-
-8.0
-
-9.0
-
-10.0
-
-11.0
-
-12.0
-
-13.0
-
-14.0
-
-15.0 16.0 17.0
-
-vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias. Juntas, gaxetas e outros elementos com função semelhante de vedação. Partes de veículos automóveis, tratores e máquinas autopropulsadas. Tapetes, revestimentos, mesmo confeccionados, batentes, buchas e coxins. Tecidos impregnados, revestidos, recobertos ou estratificados, com plástico. Mangueiras e tubos semelhantes, de matérias têxteis, mesmo com reforço ou acessórios de outras matérias. Encerados e toldos. Capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores. Guarnições de fricção (por exemplo, placas, rolos, tiras, segmentos, discos, aneis, pastilhas), não montadas, para freios, embreagens ou qualquer outro mecanismo de fricção, à base de amianto, de outras substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras matérias. Vidros de dimensões e formatos que permitam aplicação automotiva. Espelhos retrovisores. Lentes de farois, lanternas e outros utensílios.
-
-01.007.00
-
-4016.93.00 4823.90.9
-
-35%
-
-01.008.00
-
-4016.10.10
-
-35%
-
-01.009.00
-
-4016.99.90 5705.00.00
-
-35%
-
-01.010.00
-
-5903.90.00
-
-35%
-
-01.011.00
-
-5909.00.00
-
-35%
-
-01.012.00
-
-6306.1
-
-35%
-
-01.013.00
-
-6506.10.00
-
-35%
-
-01.014.00
-
-6813
-
-35%
-
-01.015.00
-
-7007.11.00 7007.21.00
-
-35%
-
-01.016.00
-
-7009.10.00
-
-35%
-
-01.017.00
-
-7014.00.00
-
-35%
-
-18.0
-
-19.0
-
-20.0 21.0
-
-22.0
-
-23.0 24.0 25.0 26.0 27.0 28.0
-
-29.0
-
-30.0
-
-Cilindro de aço para GNV (gás natural veicular) Recipientes para gases comprimidos ou liquefeitos, de ferro fundido, ferro ou aço, exceto o descrito no item 18.0. Molas e folhas de molas, de ferro ou aço. Obras moldadas, de ferro fundido, ferro ou aço, exceto as do código 7325.91.00.
-
-01.018.00
-
-7311.00.00
-
-35%
-
-01.019.00
-
-7311.00.00
-
-35%
-
-01.020.00
-
-7320
-
-35%
-
-01.021.00
-
-7325
-
-35%
-
-Peso de chumbo para 01.022.00 balanceamento de roda.
-
-7806.00
-
-35%
-
-01.023.00
-
-8007.00.90
-
-35%
-
-01.024.00
-
-8301.20 8301.60
-
-35%
-
-01.025.00
-
-8301.70
-
-35%
-
-01.026.00
-
-8302.10.00 8302.30.00
-
-35%
-
-01.027.00
-
-8310.00
-
-35%
-
-01.028.00
-
-8407.3
-
-35%
-
-01.029.00
-
-8408.20
-
-35%
-
-01.030.00
-
-8409.9
-
-35%
-
-Peso para balanceamento de roda e outros utensílios de estanho. Fechaduras e partes de fechaduras. Chaves apresentadas isoladamente. Dobradiças, guarnições, ferragens e artigos semelhantes de metais comuns. Triângulo de segurança. Motores de pistão alternativo dos tipos utilizados para propulsão de veículos do Capítulo 87. Motores dos tipos utilizados para propulsão de veículos automotores. Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 8407 ou 8408.
-
-31.0
-
-Motores hidráulicos.
-
-01.031.00
-
-8412.2
-
-35%
-
-32.0
-
-Bombas para combustíveis, lubrificantes ou líquidos de 01.032.00 arrefecimento, próprias para motores de ignição por centelha ou por compressão.
-
-8413.30
-
-35%
-
-33.0
-
-Bombas de vácuo
-
-8414.10.00
-
-35%
-
-01.033.00
-
-34.0
-
-35.0
-
-36.0
-
-37.0 38.0 39.0 40.0 41.0
-
-42.0 43.0 44.0
-
-45.0
-
-45.1
-
-46.0 47.0 48.0 49.0
-
-Compressores turbocompressores ar.
-
-e de 01.034.00
-
-8414.80.1 8414.80.2
-
-35%
-
-01.035.00
-
-8413.91.90 8414.90.10 8414.90.3 8414.90.39
-
-35%
-
-01.036.00
-
-8415.20
-
-35%
-
-01.037.00
-
-8421.23.00
-
-35%
-
-01.038.00
-
-8421.29.90
-
-35%
-
-01.039.00
-
-8421.9
-
-35%
-
-01.040.00
-
-8424.10.00
-
-35%
-
-01.041.00
-
-8421.31.00
-
-35%
-
-01.042.00
-
-8421.39.20
-
-35%
-
-01.043.00
-
-8425.42.00
-
-35%
-
-01.044.00
-
-8431.10.10
-
-35%
-
-Partes reconhecíveis como exclusiva ou principalmente 01.045.00 destinadas às máquinas agrícolas ou rodoviárias.
-
-8431.49.2
-
-35%
-
-01.045.01
-
-8433.90.90
-
-35%
-
-01.046.00
-
-8481.10.00
-
-35%
-
-01.047.00
-
-8481.2
-
-35%
-
-01.048.00 01.049.00
-
-8481.80.92 8482
-
-35% 35%
-
-Partes das bombas, compressores e turbo compressores dos CEST 01.032.00, 01.033.00 e 01.034.00. Máquinas e aparelhos de ar condicionado. Aparelhos para filtrar óleos minerais nos motores de ignição por centelha ou por compressão. Filtros a vácuo. Partes dos aparelhos para filtrar ou depurar líquidos ou gases. Extintores, mesmo carregados. Filtros de entrada de ar para motores de ignição por centelha ou por compressão. Depuradores por conversão catalítica de gases de escape. Macacos. Partes para macacos do CEST 01.043.00.
-
-Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias. Válvulas redutoras de pressão. Válvulas para transmissão óleohidráulicas ou pneumáticas. Válvulas solenoides. Rolamentos.
-
-50.0
-
-51.0
-
-52.0
-
-53.0
-
-53.1
-
-Árvores de transmissão (incluídas as árvores de "cames" e virabrequins) e manivelas, mancais e "bronzes", engrenagens e rodas de fricção, eixos de esferas ou de roletes, redutores, multiplicadores, caixas de transmissão e variadores de velocidade, incluídos os conversores de torque, volantes e polias, incluídas as polias para cadernais, embreagens e dispositivos de acoplamento, incluídas as juntas de articulação Juntas metaloplásticas, jogos ou sortidos de juntas de composições diferentes, apresentados em bolsas, envelopes ou embalagens semelhantes, juntas de vedação mecânicas (selos mecânicos). Acoplamentos, embreagens, variadores de velocidade e freios, eletromagnéticos. Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, exceto os classificados no CEST 01.053.01. Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, e de capacidade inferior ou igual a 20 Ah e tensão inferior ou igual a 12 V
-
-01.050.00
-
-8483
-
-35%
-
-01.051.00
-
-8484
-
-35%
-
-01.052.00
-
-8505.20
-
-35%
-
-01.053.00
-
-8507.10
-
-35%
-
-01.053.01
-
-8507.10.10
-
-35%
-
-54.0
-
-55.0
-
-56.0
-
-57.0
-
-58.0 59.0
-
-60.0
-
-61.0
-
-Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamos-magnetos, bobinas de ignição, 01.054.00 velas de ignição ou de aquecimento, motores de arranque), geradores (dínamos e alternadores, por exemplo) e conjuntores-disjuntores utilizados com estes motores. Aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 8539), limpadores de para01.055.00 brisas, degeladores e desembaçadores (desembaciadores) elétricos e suas partes. Telefones móveis do tipo dos utilizados em 01.056.00 veículos automóveis. Alto-falantes, amplificadores elétricos 01.057.00 de audiofrequência e partes. Aparelhos elétricos de amplificação de som 01.058.00 para veículos automotores. Aparelhos de 01.059.00 reprodução de som. Aparelhos transmissores (emissores) de 01.060.00 radiotelefonia ou radiotelegrafia (rádio receptor/transmissor). Aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia combinados com um 01.061.00 aparelho de gravação ou de reprodução de som, do tipo utilizado em veículos automóveis.
-
-8511
-
-35%
-
-8512.20 8512.40 8512.90.00
-
-35%
-
-8517.12.13
-
-35%
-
-8518
-
-35%
-
-8518.50.00
-
-35%
-
-8519.81
-
-35%
-
-8525.50.1 8525.60.10
-
-35%
-
-8527.21.00 35%
-
-62.0
-
-62.1
-
-63.0 64.0 65.0 66.0 67.0 68.0
-
-69.0
-
-70.0
-
-71.0
-
-72.0 73.0
-
-74.0
-
-75.0
-
-76.0 77.0
-
-Outros aparelhos receptores de radiodifusão que só funcionem com fonte 01.062.00 externa de energia, do tipo utilizado em veículos automóveis. Outros aparelhos videofônicos de gravação ou de reprodução, mesmo incorporando um 01.062.01 receptor de sinais videofônicos, dos tipos utilizados exclusivamente em veículos automotores. Antenas. 01.063.00 Circuitos impressos. 01.064.00 Interruptores e seccionadores e 01.065.00 comutadores. Fusíveis e corta01.066.00 circuitos de fusíveis. Disjuntores. 01.067.00 Relés. 01.068.00 Partes reconhecíveis como exclusivas ou principalmente destinados aos 01.069.00 aparelhos dos CEST 01.065.00, 01.066.00, 01.067.00 e 01.068.00. Farois e projetores, em 01.070.00 unidades seladas. Lâmpadas e tubos de incandescência, exceto de raios 01.071.00 ultravioleta ou infravermelhos. Cabos coaxiais e outros condutores elétricos 01.072.00 coaxiais. Jogos de fios para velas de ignição e outros 01.073.00 jogos de fios Carroçarias para os veículos automóveis das posições 8701 a 01.074.00 8705, incluídas as cabinas. Partes e acessórios dos veículos automóveis 01.075.00 das posições 8701 a 8705. Parte e acessórios de motocicletas (incluídos 01.076.00 os ciclomotores). Engates para reboques 01.077.00
-
-8527.29.00 35%
-
-8521.90.90 35%
-
-8529.10.90 35% 8534.00 35% 8535.30 8536.50
-
-35%
-
-8536.10.00 35% 8536.20.00 35% 8536.4 35%
-
-8538
-
-35%
-
-8539.10
-
-60,03%
-
-86,21%
-
-80,39%
-
-70,69%
-
-8539.2
-
-60,03%
-
-86,21%
-
-80,39%
-
-70,69%
-
-8544.20.00
-
-35%
-
-8544.30.00
-
-35%
-
-8707
-
-35%
-
-8708
-
-35%
-
-8714.1
-
-35%
-
-8716.90.90
-
-35%
-
-e semirreboques. 78.0 79.0 80.0 81.0
-
-82.0
-
-83.0 84.0 85.0 86.0 87.0
-
-88.0 89.0
-
-Medidores de nível, 01.078.00 Medidores de vazão. Aparelhos para medida 01.079.00 ou controle da pressão. Contadores, indicadores de velocidade e 01.080.00 tacômetros, suas partes e acessórios. Amperímetros. 01.081.00 Aparelhos digitais, de uso em veículos automóveis, para medida e indicação de múltiplas grandezas tais 01.082.00 como: velocidade média, consumos instantâneo e médio e autonomia (computador de bordo). Controladores 01.083.00 eletrônicos. Relógios para paineis de instrumentos e 01.084.00 relógios semelhantes. Assentos e partes de 01.085.00 assentos. Acendedores. 01.086.00 Tubos de borracha vulcanizada não endurecida, mesmo 01.087.00 providos de seus acessórios. Juntas de vedação de cortiça natural e de 01.088.00 amianto Papel-diagrama para 01.089.00 tacógrafo, em disco.
-
-9026.10
-
-35%
-
-9026.20
-
-35%
-
-9029
-
-35%
-
-9030.33.21
-
-35%
-
-9031.80.40
-
-35%
-
-9032.89.2
-
-35%
-
-9104.00.00
-
-35%
-
-9401.20.00 9401.90.90 9613.80.00
-
-35% 35%
-
-4009
-
-35%
-
-4504.90.00 6812.99.10
-
-35%
-
-4823.40.00
-
-35%
-
-90.0
-
-Fitas, tiras, adesivos, auto-colantes, de plástico, refletores, mesmo em rolos, placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, parachoques de veículos de 01.090.00 carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários.
-
-3919.10.00 3919.90.00 8708.29.99
-
-35%
-
-91.0
-
-Cilindros pneumáticos.
-
-8412.31.10
-
-35%
-
-92.0
-
-Bomba elétrica de 01.092.00 lavador de para-brisa.
-
-93.0
-
-Bomba de assistência 01.093.00 de direção hidráulica
-
-94.0
-
-Motoventiladores.
-
-95.0 96.0 97.0 98.0 99.0 100.0 101.0 102.0 103.0 104.0 105.0
-
-01.091.00
-
-01.094.00
-
-Filtros de pólen do ar01.095.00 condicionado. "Máquina" de vidro 01.096.00 elétrico de porta. Motor de limpador de 01.097.00 para-brisa. Bobinas de reatância e 01.098.00 de autoindução. Baterias de chumbo e 01.099.00 de níquel-cádmio. Aparelhos de sinalização acústica 01.100.00 (buzina). Instrumentos para regulação de grandezas 01.101.00 não elétricas. Analisadores de gases ou de fumaça (sonda 01.102.00 lambda). Perfilados de borracha vulcanizada não 01.103.00 endurecida. Artefatos de pasta de fibra de uso 01.104.00 automotivo. Tapetes/carpetes 01.105.00 nailón.
-
-8413.19.00 8413.50.90 8413.81.00 8413.60.19 8413.70.10 8414.59.10 8414.59.90
-
-35% 35% 35%
-
-8421.39.90
-
-35%
-
-8501.10.19
-
-35%
-
-8501.31.10
-
-35%
-
-8504.50.00
-
-35%
-
-8507.20 8507.30
-
-35%
-
-8512.30.00
-
-35%
-
-9032.89.8 9032.89.9
-
-35%
-
-9027.10.00
-
-35%
-
-4008.11.00
-
-35%
-
-5601.22.19
-
-35%
-
-5703.20.00
-
-35%
-
-106.0 107.0 108.0 109.0 110.0 111.0 112.0 113.0 114.0 115.0 116.0 117.0 118.0 119.0 120.0 121.0 122.0 123.0 124.0 125.0 126.0 127.0
-
-128.0
-
-Tapetes de matérias 01.106.00 têxteis sintéticas. Forração interior 01.107.00 capacete. Outros para-brisas. 01.108.00 Moldura com espelho. 01.109.00 Corrente de 01.110.00 transmissão. Corrente transmissão. 01.111.00 Outras correntes de 01.112.00 transmissão. Condensador tubular 01.113.00 metálico. Trocadores de calor. 01.114.00 Partes de aparelhos mecânicos de 01.115.00 pulverizar ou dispersar. Macacos manuais para 01.116.00 veículos. Caçambas, pás, ganchos e tenazes para 01.117.00 máquinas rodoviárias. Geradores de corrente alternada de potência 01.118.00 não superior a 75 kva. Aparelhos elétricos para alarme de uso 01.119.00 automotivo. Bússolas. 01.120.00 Indicadores de 01.121.00 temperatura. Partes de indicadores 01.122.00 de temperatura. Partes de aparelhos de 01.123.00 medida ou controle. Termostatos. 01.124.00 Instrumentos e aparelhos para 01.125.00 regulação. Pressostatos. 01.126.00 Peças para reboques e semirreboques, exceto 01.127.00 os itens classificados no CEST 01.077.00. Geradores de ar quente a combustível líquido, com capacidade superior ou igual a 1.500 kcal/h, mas 01.128.00 inferior ou igual a 10.400 kcal/h, do tipo dos utilizados em veículos automóveis.
-
-5703.30.00
-
-35%
-
-5911.90.00
-
-35%
-
-6903.90.99 7007.29.00
-
-35% 35%
-
-7314.50.00
-
-35%
-
-7315.11.00
-
-35%
-
-7315.12.10
-
-35%
-
-8418.99.00
-
-35%
-
-8419.50
-
-35%
-
-8424.90.90
-
-35%
-
-8425.49.10
-
-35%
-
-8431.41.00
-
-35%
-
-8501.61.00
-
-35%
-
-8531.10.90
-
-35%
-
-9014.10.00
-
-35%
-
-9025.19.90
-
-35%
-
-9025.90.10
-
-35%
-
-9026.90
-
-35%
-
-9032.10.10
-
-35%
-
-9032.10.90
-
-35%
-
-9032.20.00
-
-35%
-
-8716.90
-
-35%
-
-7322.90.10
-
-35%
-
-999
-
-Outras peças, partes e acessórios para veículos automotores não 01.999.00 relacionados nos demais itens desta Tabela.
-
-3923.50.00 3926.90.10 3926.90.21 3926.90.90 4005.10.90 4006.90.00 4008.29.00 4016.91.00 4205.00.00 4503.90.00 4805.40.90 4823.20.99 4823.70.00 4911.10.10 4911.10.90 5704.90.00 6812.99.20 6812.99.30 6812.99.90 6815.10.90 6909.19.90 7009.91.00 7304.31.10 7304.39.10 7304.39.20 7304.59.19 7304.90.19 7304.90.90 7306.30.00 7306.50.00 7307.11.00 7307.19.20 7307.19.90 7307.21.00 7307.22.00 7307.91.00 7307.92.00 7307.93.00 7307.99.00 7312.10.90 7315.12.90 7315.19.00 7315.20.00 7317.00.20 7317.00.90 7318.13.00 7318.14.00 7318.15.00 7318.16.00 7318.19.00 7318.21.00 7318.22.00 7318.23.00 7318.24.00 7318.29.00 7326.19.00 7326.20.00 7326.90.90 7411.10.10 7411.10.90
-
-35%
+|  | vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias. |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 7.0 | Juntas, gaxetas e outros | 01.007.00 | 4016.93.00 4823.90.9 |  | 35% |  |  |  |
+|  | elementos com função |  |  |  |  |  |  |  |
+|  | semelhante de vedação. |  |  |  |  |  |  |  |
+| 8.0 | Partes de veículos | 01.008.00 | 4016.10.10 |  | 35% |  |  |  |
+|  | automóveis, tratores e |  |  |  |  |  |  |  |
+|  | máquinas |  |  |  |  |  |  |  |
+|  | autopropulsadas. |  |  |  |  |  |  |  |
+| 9.0 | Tapetes, revestimentos, | 01.009.00 | 4016.99.90 5705.00.00 |  | 35% |  |  |  |
+|  | mesmo confeccionados, |  |  |  |  |  |  |  |
+|  | batentes, buchas e |  |  |  |  |  |  |  |
+|  | coxins. |  |  |  |  |  |  |  |
+| 10.0 | Tecidos impregnados, | 01.010.00 | 5903.90.00 |  | 35% |  |  |  |
+|  | revestidos, recobertos |  |  |  |  |  |  |  |
+|  | ou estratificados, com |  |  |  |  |  |  |  |
+|  | plástico. |  |  |  |  |  |  |  |
+| 11.0 | Mangueiras e tubos | 01.011.00 | 5909.00.00 |  | 35% |  |  |  |
+|  | semelhantes, de |  |  |  |  |  |  |  |
+|  | matérias têxteis, mesmo |  |  |  |  |  |  |  |
+|  | com reforço ou |  |  |  |  |  |  |  |
+|  | acessórios de outras |  |  |  |  |  |  |  |
+|  | matérias. |  |  |  |  |  |  |  |
+| 12.0 |  | 01.012.00 | 6306.1 |  | 35% |  |  |  |
+|  | Encerados e toldos. |  |  |  |  |  |  |  |
+| 13.0 | Capacetes e artefatos de | 01.013.00 | 6506.10.00 |  | 35% |  |  |  |
+|  | uso semelhante, de |  |  |  |  |  |  |  |
+|  | proteção, para uso em |  |  |  |  |  |  |  |
+|  | motocicletas, incluídos |  |  |  |  |  |  |  |
+|  | ciclomotores. |  |  |  |  |  |  |  |
+| 14.0 | Guarnições de fricção | 01.014.00 | 6813 |  | 35% |  |  |  |
+|  | (por exemplo, placas, |  |  |  |  |  |  |  |
+|  | rolos, tiras, segmentos, |  |  |  |  |  |  |  |
+|  | discos, aneis, pastilhas), |  |  |  |  |  |  |  |
+|  | não montadas, para |  |  |  |  |  |  |  |
+|  | freios, embreagens ou |  |  |  |  |  |  |  |
+|  | qualquer outro |  |  |  |  |  |  |  |
+|  | mecanismo de fricção, |  |  |  |  |  |  |  |
+|  | à base de amianto, de |  |  |  |  |  |  |  |
+|  | outras substâncias |  |  |  |  |  |  |  |
+|  | minerais ou de celulose, |  |  |  |  |  |  |  |
+|  | mesmo combinadas |  |  |  |  |  |  |  |
+|  | com têxteis ou outras |  |  |  |  |  |  |  |
+|  | matérias. |  |  |  |  |  |  |  |
+| 15.0 | Vidros de dimensões e | 01.015.00 | 7007.11.00 7007.21.00 |  | 35% |  |  |  |
+|  | formatos que permitam |  |  |  |  |  |  |  |
+|  | aplicação automotiva. |  |  |  |  |  |  |  |
+| 16.0 | Espelhos retrovisores. | 01.016.00 |  | 7009.10.00 | 35% |  |  |  |
+| 17.0 | Lentes de farois, | 01.017.00 | 7014.00.00 |  | 35% |  |  |  |
+|  | lanternas e outros |  |  |  |  |  |  |  |
+|  | utensílios. |  |  |  |  |  |  |  |
+
+| 18.0 | Cilindro de aço para | 01.018.00 | 7311.00.00 |  | 35% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | GNV (gás natural |  |  |  |  |  |  |  |
+|  | veicular) |  |  |  |  |  |  |  |
+| 19.0 | Recipientes para gases | 01.019.00 | 7311.00.00 |  | 35% |  |  |  |
+|  | comprimidos ou |  |  |  |  |  |  |  |
+|  | liquefeitos, de ferro |  |  |  |  |  |  |  |
+|  | fundido, ferro ou aço, |  |  |  |  |  |  |  |
+|  | exceto o descrito no |  |  |  |  |  |  |  |
+|  | item 18.0. |  |  |  |  |  |  |  |
+| 20.0 | Molas e folhas de | 01.020.00 | 7320 |  | 35% |  |  |  |
+|  | molas, de ferro ou aço. |  |  |  |  |  |  |  |
+| 21.0 | Obras moldadas, de | 01.021.00 | 7325 |  | 35% |  |  |  |
+|  | ferro fundido, ferro ou |  |  |  |  |  |  |  |
+|  | aço, exceto as do |  |  |  |  |  |  |  |
+|  | código 7325.91.00. |  |  |  |  |  |  |  |
+| 22.0 |  | 01.022.00 | 7806.00 |  | 35% |  |  |  |
+|  | Peso de chumbo para |  |  |  |  |  |  |  |
+|  | balanceamento de roda. |  |  |  |  |  |  |  |
+| 23.0 | Peso para | 01.023.00 | 8007.00.90 |  | 35% |  |  |  |
+|  | balanceamento de roda |  |  |  |  |  |  |  |
+|  | e outros utensílios de |  |  |  |  |  |  |  |
+|  | estanho. |  |  |  |  |  |  |  |
+| 24.0 | Fechaduras e partes de | 01.024.00 |  | 8301.20 8301.60 | 35% |  |  |  |
+|  | fechaduras. |  |  |  |  |  |  |  |
+| 25.0 | Chaves apresentadas | 01.025.00 | 8301.70 |  | 35% |  |  |  |
+|  | isoladamente. |  |  |  |  |  |  |  |
+| 26.0 | Dobradiças, guarnições, | 01.026.00 | 8302.10.00 8302.30.00 |  | 35% |  |  |  |
+|  | ferragens e artigos |  |  |  |  |  |  |  |
+|  | semelhantes de metais |  |  |  |  |  |  |  |
+|  | comuns. |  |  |  |  |  |  |  |
+| 27.0 | Triângulo de segurança. | 01.027.00 |  | 8310.00 | 35% |  |  |  |
+| 28.0 | Motores de pistão | 01.028.00 | 8407.3 |  | 35% |  |  |  |
+|  | alternativo dos tipos |  |  |  |  |  |  |  |
+|  | utilizados para |  |  |  |  |  |  |  |
+|  | propulsão de veículos |  |  |  |  |  |  |  |
+|  | do Capítulo 87. |  |  |  |  |  |  |  |
+| 29.0 | Motores dos tipos | 01.029.00 | 8408.20 |  | 35% |  |  |  |
+|  | utilizados para |  |  |  |  |  |  |  |
+|  | propulsão de veículos |  |  |  |  |  |  |  |
+|  | automotores. |  |  |  |  |  |  |  |
+| 30.0 | Partes reconhecíveis | 01.030.00 | 8409.9 |  | 35% |  |  |  |
+|  | como exclusiva ou |  |  |  |  |  |  |  |
+|  | principalmente |  |  |  |  |  |  |  |
+|  | destinadas aos motores |  |  |  |  |  |  |  |
+|  | das posições 8407 ou |  |  |  |  |  |  |  |
+|  | 8408. |  |  |  |  |  |  |  |
+| 31.0 |  | 01.031.00 | 8412.2 |  | 35% |  |  |  |
+|  | Motores hidráulicos. |  |  |  |  |  |  |  |
+| 32.0 | Bombas para | 01.032.00 | 8413.30 |  | 35% |  |  |  |
+|  | combustíveis, |  |  |  |  |  |  |  |
+|  | lubrificantes ou |  |  |  |  |  |  |  |
+|  | líquidos de |  |  |  |  |  |  |  |
+|  | arrefecimento, próprias |  |  |  |  |  |  |  |
+|  | para motores de ignição |  |  |  |  |  |  |  |
+|  | por centelha ou por |  |  |  |  |  |  |  |
+|  | compressão. |  |  |  |  |  |  |  |
+| 33.0 |  | 01.033.00 | 8414.10.00 |  | 35% |  |  |  |
+|  | Bombas de vácuo |  |  |  |  |  |  |  |
+
+| 34.0 |  | 01.034.00 | 8414.80.1 8414.80.2 |  | 35% |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Compressores e |  |  |  |  |  |  |  |  |  |
+|  | turbocompressores de |  |  |  |  |  |  |  |  |  |
+|  | ar. |  |  |  |  |  |  |  |  |  |
+| 35.0 | Partes das bombas, | 01.035.00 | 8413.91.90 8414.90.10 8414.90.3 8414.90.39 |  | 35% |  |  |  |  |  |
+|  | compressores e turbo |  |  |  |  |  |  |  |  |  |
+|  | compressores dos |  |  |  |  |  |  |  |  |  |
+|  | CEST 01.032.00, |  |  |  |  |  |  |  |  |  |
+|  | 01.033.00 e 01.034.00. |  |  |  |  |  |  |  |  |  |
+| 36.0 | Máquinas e aparelhos | 01.036.00 | 8415.20 |  | 35% |  |  |  |  |  |
+|  | de ar condicionado. |  |  |  |  |  |  |  |  |  |
+| 37.0 | Aparelhos para filtrar | 01.037.00 | 8421.23.00 |  | 35% |  |  |  |  |  |
+|  | óleos minerais nos |  |  |  |  |  |  |  |  |  |
+|  | motores de ignição por |  |  |  |  |  |  |  |  |  |
+|  | centelha ou por |  |  |  |  |  |  |  |  |  |
+|  | compressão. |  |  |  |  |  |  |  |  |  |
+| 38.0 | Filtros a vácuo. | 01.038.00 |  | 8421.29.90 |  | 35% |  |  |  |  |
+| 39.0 | Partes dos aparelhos | 01.039.00 | 8421.9 |  | 35% |  |  |  |  |  |
+|  | para filtrar ou depurar |  |  |  |  |  |  |  |  |  |
+|  | líquidos ou gases. |  |  |  |  |  |  |  |  |  |
+| 40.0 | Extintores, mesmo | 01.040.00 | 8424.10.00 |  | 35% |  |  |  |  |  |
+|  | carregados. |  |  |  |  |  |  |  |  |  |
+| 41.0 | Filtros de entrada de ar | 01.041.00 | 8421.31.00 |  | 35% |  |  |  |  |  |
+|  | para motores de ignição |  |  |  |  |  |  |  |  |  |
+|  | por centelha ou por |  |  |  |  |  |  |  |  |  |
+|  | compressão. |  |  |  |  |  |  |  |  |  |
+| 42.0 | Depuradores por | 01.042.00 | 8421.39.20 |  | 35% |  |  |  |  |  |
+|  | conversão catalítica de |  |  |  |  |  |  |  |  |  |
+|  | gases de escape. |  |  |  |  |  |  |  |  |  |
+| 43.0 | Macacos. | 01.043.00 |  | 8425.42.00 |  | 35% |  |  |  |  |
+| 44.0 | Partes para macacos do | 01.044.00 | 8431.10.10 |  | 35% |  |  |  |  |  |
+|  | CEST 01.043.00. |  |  |  |  |  |  |  |  |  |
+| 45.0 |  | 01.045.00 | 8431.49.2 |  | 35% |  |  |  |  |  |
+|  | Partes reconhecíveis |  |  |  |  |  |  |  |  |  |
+|  | como exclusiva ou |  |  |  |  |  |  |  |  |  |
+|  | principalmente |  |  |  |  |  |  |  |  |  |
+|  | destinadas às máquinas |  |  |  |  |  |  |  |  |  |
+|  | agrícolas ou |  |  |  |  |  |  |  |  |  |
+|  | rodoviárias. |  |  |  |  |  |  |  |  |  |
+| 45.1 | Partes reconhecíveis | 01.045.01 | 8433.90.90 |  | 35% |  |  |  |  |  |
+|  | como exclusiva ou |  |  |  |  |  |  |  |  |  |
+|  | principalmente |  |  |  |  |  |  |  |  |  |
+|  | destinadas às máquinas |  |  |  |  |  |  |  |  |  |
+|  | agrícolas ou |  |  |  |  |  |  |  |  |  |
+|  | rodoviárias. |  |  |  |  |  |  |  |  |  |
+| 46.0 | Válvulas redutoras de | 01.046.00 | 8481.10.00 |  | 35% |  |  |  |  |  |
+|  | pressão. |  |  |  |  |  |  |  |  |  |
+| 47.0 | Válvulas para | 01.047.00 | 8481.2 |  | 35% |  |  |  |  |  |
+|  | transmissão óleo- |  |  |  |  |  |  |  |  |  |
+|  | hidráulicas ou |  |  |  |  |  |  |  |  |  |
+|  | pneumáticas. |  |  |  |  |  |  |  |  |  |
+| 48.0 | Válvulas solenoides. | 01.048.00 |  | 8481.80.92 |  | 35% |  |  |  |  |
+| 49.0 | Rolamentos. | 01.049.00 |  | 8482 |  | 35% |  |  |  |  |
+
+|  |  | Árvores de transmissão | 01.050.00 | 8483 | 35% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | (incluídas as árvores de |  |  |  |  |  |  |
+|  |  | "cames" e virabrequins) |  |  |  |  |  |  |
+|  |  | e manivelas, mancais e |  |  |  |  |  |  |
+|  |  | "bronzes", engrenagens |  |  |  |  |  |  |
+|  |  | e rodas de fricção, |  |  |  |  |  |  |
+|  |  | eixos de esferas ou de |  |  |  |  |  |  |
+|  |  | roletes, redutores, |  |  |  |  |  |  |
+|  |  | multiplicadores, caixas |  |  |  |  |  |  |
+| 50.0 |  | de transmissão e |  |  |  |  |  |  |
+|  |  | variadores de |  |  |  |  |  |  |
+|  |  | velocidade, incluídos os |  |  |  |  |  |  |
+|  |  | conversores de torque, |  |  |  |  |  |  |
+|  |  | volantes e polias, |  |  |  |  |  |  |
+|  |  | incluídas as polias para |  |  |  |  |  |  |
+|  |  | cadernais, embreagens |  |  |  |  |  |  |
+|  |  | e dispositivos de |  |  |  |  |  |  |
+|  |  | acoplamento, incluídas |  |  |  |  |  |  |
+|  |  | as juntas de articulação |  |  |  |  |  |  |
+|  |  | Juntas metaloplásticas, | 01.051.00 | 8484 | 35% |  |  |  |
+|  |  | jogos ou sortidos de |  |  |  |  |  |  |
+|  |  | juntas de composições |  |  |  |  |  |  |
+|  |  | diferentes, apresentados |  |  |  |  |  |  |
+| 51.0 |  | em bolsas, envelopes |  |  |  |  |  |  |
+|  |  | ou embalagens |  |  |  |  |  |  |
+|  |  | semelhantes, juntas de |  |  |  |  |  |  |
+|  |  | vedação mecânicas |  |  |  |  |  |  |
+|  |  | (selos mecânicos). |  |  |  |  |  |  |
+|  |  | Acoplamentos, | 01.052.00 | 8505.20 | 35% |  |  |  |
+|  |  | embreagens, variadores |  |  |  |  |  |  |
+| 52.0 |  |  |  |  |  |  |  |  |
+|  |  | de velocidade e freios, |  |  |  |  |  |  |
+|  |  | eletromagnéticos. |  |  |  |  |  |  |
+|  |  | Acumuladores elétricos | 01.053.00 | 8507.10 | 35% |  |  |  |
+|  |  | de chumbo, do tipo |  |  |  |  |  |  |
+|  |  | utilizado para o |  |  |  |  |  |  |
+| 53.0 |  | arranque dos motores |  |  |  |  |  |  |
+|  |  | de pistão, exceto os |  |  |  |  |  |  |
+|  |  | classificados no CEST |  |  |  |  |  |  |
+|  |  | 01.053.01. |  |  |  |  |  |  |
+|  |  | Acumuladores elétricos | 01.053.01 | 8507.10.10 | 35% |  |  |  |
+|  |  | de chumbo, do tipo |  |  |  |  |  |  |
+|  |  | utilizado para o |  |  |  |  |  |  |
+|  |  | arranque dos motores |  |  |  |  |  |  |
+| 53.1 |  |  |  |  |  |  |  |  |
+|  |  | de pistão, e de |  |  |  |  |  |  |
+|  |  | capacidade inferior ou |  |  |  |  |  |  |
+|  |  | igual a 20 Ah e tensão |  |  |  |  |  |  |
+|  |  | inferior ou igual a 12 V |  |  |  |  |  |  |
+
+| 54.0 | Aparelhos e | 01.054.00 | 8511 | 35% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | dispositivos elétricos de |  |  |  |  |  |  |
+|  | ignição ou de arranque |  |  |  |  |  |  |
+|  | para motores de ignição |  |  |  |  |  |  |
+|  | por centelha ou por |  |  |  |  |  |  |
+|  | compressão (por |  |  |  |  |  |  |
+|  | exemplo, magnetos, |  |  |  |  |  |  |
+|  | dínamos-magnetos, |  |  |  |  |  |  |
+|  | bobinas de ignição, |  |  |  |  |  |  |
+|  | velas de ignição ou de |  |  |  |  |  |  |
+|  | aquecimento, motores |  |  |  |  |  |  |
+|  | de arranque), geradores |  |  |  |  |  |  |
+|  | (dínamos e |  |  |  |  |  |  |
+|  | alternadores, por |  |  |  |  |  |  |
+|  | exemplo) e |  |  |  |  |  |  |
+|  | conjuntores-disjuntores |  |  |  |  |  |  |
+|  | utilizados com estes |  |  |  |  |  |  |
+|  | motores. |  |  |  |  |  |  |
+| 55.0 | Aparelhos elétricos de | 01.055.00 | 8512.20 8512.40 8512.90.00 | 35% |  |  |  |
+|  | iluminação ou de |  |  |  |  |  |  |
+|  | sinalização (exceto os |  |  |  |  |  |  |
+|  | da posição 8539), |  |  |  |  |  |  |
+|  | limpadores de para- |  |  |  |  |  |  |
+|  | brisas, degeladores e |  |  |  |  |  |  |
+|  | desembaçadores |  |  |  |  |  |  |
+|  | (desembaciadores) |  |  |  |  |  |  |
+|  | elétricos e suas partes. |  |  |  |  |  |  |
+| 56.0 |  | 01.056.00 | 8517.12.13 | 35% |  |  |  |
+|  | Telefones móveis do |  |  |  |  |  |  |
+|  | tipo dos utilizados em |  |  |  |  |  |  |
+|  | veículos automóveis. |  |  |  |  |  |  |
+| 57.0 | Alto-falantes, | 01.057.00 | 8518 | 35% |  |  |  |
+|  | amplificadores elétricos |  |  |  |  |  |  |
+|  | de audiofrequência e |  |  |  |  |  |  |
+|  | partes. |  |  |  |  |  |  |
+| 58.0 | Aparelhos elétricos de | 01.058.00 | 8518.50.00 | 35% |  |  |  |
+|  | amplificação de som |  |  |  |  |  |  |
+|  | para veículos |  |  |  |  |  |  |
+|  | automotores. |  |  |  |  |  |  |
+| 59.0 | Aparelhos de | 01.059.00 | 8519.81 | 35% |  |  |  |
+|  | reprodução de som. |  |  |  |  |  |  |
+| 60.0 | Aparelhos | 01.060.00 | 8525.50.1 8525.60.10 | 35% |  |  |  |
+|  | transmissores |  |  |  |  |  |  |
+|  | (emissores) de |  |  |  |  |  |  |
+|  | radiotelefonia ou |  |  |  |  |  |  |
+|  | radiotelegrafia (rádio |  |  |  |  |  |  |
+|  | receptor/transmissor). |  |  |  |  |  |  |
+| 61.0 | Aparelhos receptores de | 01.061.00 | 8527.21.00 | 35% |  |  |  |
+|  | radiodifusão que só |  |  |  |  |  |  |
+|  | funcionem com fonte |  |  |  |  |  |  |
+|  | externa de energia |  |  |  |  |  |  |
+|  | combinados com um |  |  |  |  |  |  |
+|  | aparelho de gravação |  |  |  |  |  |  |
+|  | ou de reprodução de |  |  |  |  |  |  |
+|  | som, do tipo utilizado |  |  |  |  |  |  |
+|  | em veículos |  |  |  |  |  |  |
+|  | automóveis. |  |  |  |  |  |  |
+
+| 62.0 | Outros aparelhos | 01.062.00 | 8527.29.00 |  | 35% |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | receptores de |  |  |  |  |  |  |  |  |  |
+|  | radiodifusão que só |  |  |  |  |  |  |  |  |  |
+|  | funcionem com fonte |  |  |  |  |  |  |  |  |  |
+|  | externa de energia, do |  |  |  |  |  |  |  |  |  |
+|  | tipo utilizado em |  |  |  |  |  |  |  |  |  |
+|  | veículos automóveis. |  |  |  |  |  |  |  |  |  |
+| 62.1 | Outros aparelhos | 01.062.01 | 8521.90.90 |  | 35% |  |  |  |  |  |
+|  | videofônicos de |  |  |  |  |  |  |  |  |  |
+|  | gravação ou de |  |  |  |  |  |  |  |  |  |
+|  | reprodução, mesmo |  |  |  |  |  |  |  |  |  |
+|  | incorporando um |  |  |  |  |  |  |  |  |  |
+|  | receptor de sinais |  |  |  |  |  |  |  |  |  |
+|  | videofônicos, dos tipos |  |  |  |  |  |  |  |  |  |
+|  | utilizados |  |  |  |  |  |  |  |  |  |
+|  | exclusivamente em |  |  |  |  |  |  |  |  |  |
+|  | veículos automotores. |  |  |  |  |  |  |  |  |  |
+| 63.0 | Antenas. | 01.063.00 |  | 8529.10.90 |  | 35% |  |  |  |  |
+| 64.0 | Circuitos impressos. | 01.064.00 |  | 8534.00 |  | 35% |  |  |  |  |
+| 65.0 | Interruptores e | 01.065.00 | 8535.30 8536.50 |  | 35% |  |  |  |  |  |
+|  | seccionadores e |  |  |  |  |  |  |  |  |  |
+|  | comutadores. |  |  |  |  |  |  |  |  |  |
+| 66.0 | Fusíveis e corta- | 01.066.00 | 8536.10.00 |  | 35% |  |  |  |  |  |
+|  | circuitos de fusíveis. |  |  |  |  |  |  |  |  |  |
+| 67.0 | Disjuntores. | 01.067.00 |  | 8536.20.00 |  | 35% |  |  |  |  |
+| 68.0 | Relés. | 01.068.00 |  | 8536.4 |  | 35% |  |  |  |  |
+| 69.0 | Partes reconhecíveis | 01.069.00 | 8538 |  | 35% |  |  |  |  |  |
+|  | como exclusivas ou |  |  |  |  |  |  |  |  |  |
+|  | principalmente |  |  |  |  |  |  |  |  |  |
+|  | destinados aos |  |  |  |  |  |  |  |  |  |
+|  | aparelhos dos CEST |  |  |  |  |  |  |  |  |  |
+|  | 01.065.00, 01.066.00, |  |  |  |  |  |  |  |  |  |
+|  | 01.067.00 e 01.068.00. |  |  |  |  |  |  |  |  |  |
+| 70.0 | Farois e projetores, em | 01.070.00 | 8539.10 |  | 60,03% |  |  | 86,21% | 80,39% | 70,69% |
+|  | unidades seladas. |  |  |  |  |  |  |  |  |  |
+| 71.0 | Lâmpadas e tubos de | 01.071.00 | 8539.2 |  | 60,03% |  |  | 86,21% | 80,39% | 70,69% |
+|  | incandescência, |  |  |  |  |  |  |  |  |  |
+|  | exceto de raios |  |  |  |  |  |  |  |  |  |
+|  | ultravioleta ou |  |  |  |  |  |  |  |  |  |
+|  | infravermelhos. |  |  |  |  |  |  |  |  |  |
+| 72.0 | Cabos coaxiais e outros | 01.072.00 | 8544.20.00 |  | 35% |  |  |  |  |  |
+|  | condutores elétricos |  |  |  |  |  |  |  |  |  |
+|  | coaxiais. |  |  |  |  |  |  |  |  |  |
+| 73.0 | Jogos de fios para velas | 01.073.00 | 8544.30.00 |  | 35% |  |  |  |  |  |
+|  | de ignição e outros |  |  |  |  |  |  |  |  |  |
+|  | jogos de fios |  |  |  |  |  |  |  |  |  |
+| 74.0 | Carroçarias para os | 01.074.00 | 8707 |  | 35% |  |  |  |  |  |
+|  | veículos automóveis |  |  |  |  |  |  |  |  |  |
+|  | das posições 8701 a |  |  |  |  |  |  |  |  |  |
+|  | 8705, incluídas as |  |  |  |  |  |  |  |  |  |
+|  | cabinas. |  |  |  |  |  |  |  |  |  |
+| 75.0 | Partes e acessórios dos | 01.075.00 | 8708 |  | 35% |  |  |  |  |  |
+|  | veículos automóveis |  |  |  |  |  |  |  |  |  |
+|  | das posições 8701 a |  |  |  |  |  |  |  |  |  |
+|  | 8705. |  |  |  |  |  |  |  |  |  |
+| 76.0 | Parte e acessórios de | 01.076.00 | 8714.1 |  | 35% |  |  |  |  |  |
+|  | motocicletas (incluídos |  |  |  |  |  |  |  |  |  |
+|  | os ciclomotores). |  |  |  |  |  |  |  |  |  |
+| 77.0 | Engates para reboques | 01.077.00 |  | 8716.90.90 |  | 35% |  |  |  |  |
+
+|  | e semirreboques. |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 78.0 | Medidores de nível, | 01.078.00 | 9026.10 |  | 35% |  |  |  |  |  |
+|  | Medidores de vazão. |  |  |  |  |  |  |  |  |  |
+| 79.0 | Aparelhos para medida | 01.079.00 | 9026.20 |  | 35% |  |  |  |  |  |
+|  | ou controle da pressão. |  |  |  |  |  |  |  |  |  |
+| 80.0 | Contadores, indicadores | 01.080.00 | 9029 |  | 35% |  |  |  |  |  |
+|  | de velocidade e |  |  |  |  |  |  |  |  |  |
+|  | tacômetros, suas partes |  |  |  |  |  |  |  |  |  |
+|  | e acessórios. |  |  |  |  |  |  |  |  |  |
+| 81.0 | Amperímetros. | 01.081.00 |  | 9030.33.21 |  | 35% |  |  |  |  |
+| 82.0 |  | 01.082.00 | 9031.80.40 |  | 35% |  |  |  |  |  |
+|  | Aparelhos digitais, de |  |  |  |  |  |  |  |  |  |
+|  | uso em veículos |  |  |  |  |  |  |  |  |  |
+|  | automóveis, para |  |  |  |  |  |  |  |  |  |
+|  | medida e indicação de |  |  |  |  |  |  |  |  |  |
+|  | múltiplas grandezas tais |  |  |  |  |  |  |  |  |  |
+|  | como: velocidade |  |  |  |  |  |  |  |  |  |
+|  | média, consumos |  |  |  |  |  |  |  |  |  |
+|  | instantâneo e médio e |  |  |  |  |  |  |  |  |  |
+|  | autonomia (computador |  |  |  |  |  |  |  |  |  |
+|  | de bordo). |  |  |  |  |  |  |  |  |  |
+| 83.0 | Controladores | 01.083.00 | 9032.89.2 |  | 35% |  |  |  |  |  |
+|  | eletrônicos. |  |  |  |  |  |  |  |  |  |
+| 84.0 | Relógios para paineis | 01.084.00 | 9104.00.00 |  | 35% |  |  |  |  |  |
+|  | de instrumentos e |  |  |  |  |  |  |  |  |  |
+|  | relógios semelhantes. |  |  |  |  |  |  |  |  |  |
+| 85.0 | Assentos e partes de | 01.085.00 |  | 9401.20.00 | 35% |  |  |  |  |  |
+|  | assentos. |  |  | 9401.90.90 |  |  |  |  |  |  |
+| 86.0 | Acendedores. | 01.086.00 |  | 9613.80.00 |  | 35% |  |  |  |  |
+| 87.0 | Tubos de borracha | 01.087.00 | 4009 |  | 35% |  |  |  |  |  |
+|  | vulcanizada não |  |  |  |  |  |  |  |  |  |
+|  | endurecida, mesmo |  |  |  |  |  |  |  |  |  |
+|  | providos de seus |  |  |  |  |  |  |  |  |  |
+|  | acessórios. |  |  |  |  |  |  |  |  |  |
+| 88.0 | Juntas de vedação de | 01.088.00 | 4504.90.00 6812.99.10 |  | 35% |  |  |  |  |  |
+|  | cortiça natural e de |  |  |  |  |  |  |  |  |  |
+|  | amianto |  |  |  |  |  |  |  |  |  |
+| 89.0 | Papel-diagrama para | 01.089.00 | 4823.40.00 |  | 35% |  |  |  |  |  |
+|  | tacógrafo, em disco. |  |  |  |  |  |  |  |  |  |
+
+| 90.0 |  | 01.090.00 | 3919.10.00 3919.90.00 8708.29.99 |  | 35% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Fitas, tiras, adesivos, |  |  |  |  |  |  |  |
+|  | auto-colantes, de |  |  |  |  |  |  |  |
+|  | plástico, refletores, |  |  |  |  |  |  |  |
+|  | mesmo em rolos, placas |  |  |  |  |  |  |  |
+|  | metálicas com película |  |  |  |  |  |  |  |
+|  | de plástico refletora, |  |  |  |  |  |  |  |
+|  | próprias para colocação |  |  |  |  |  |  |  |
+|  | em carrocerias, para- |  |  |  |  |  |  |  |
+|  | choques de veículos de |  |  |  |  |  |  |  |
+|  | carga, motocicletas, |  |  |  |  |  |  |  |
+|  | ciclomotores, |  |  |  |  |  |  |  |
+|  | capacetes, bonés de |  |  |  |  |  |  |  |
+|  | agentes de trânsito e de |  |  |  |  |  |  |  |
+|  | condutores de veículos, |  |  |  |  |  |  |  |
+|  | atuando como |  |  |  |  |  |  |  |
+|  | dispositivos refletivos |  |  |  |  |  |  |  |
+|  | de segurança |  |  |  |  |  |  |  |
+|  | rodoviários. |  |  |  |  |  |  |  |
+| 91.0 |  | 01.091.00 | 8412.31.10 |  | 35% |  |  |  |
+|  | Cilindros pneumáticos. |  |  |  |  |  |  |  |
+| 92.0 |  | 01.092.00 |  | 8413.19.00 | 35% |  |  |  |
+|  | Bomba elétrica de |  |  |  |  |  |  |  |
+|  |  |  |  | 8413.50.90 |  |  |  |  |
+|  | lavador de para-brisa. |  |  |  |  |  |  |  |
+|  |  |  |  | 8413.81.00 |  |  |  |  |
+| 93.0 | Bomba de assistência | 01.093.00 |  | 8413.60.19 | 35% |  |  |  |
+|  | de direção hidráulica |  |  | 8413.70.10 |  |  |  |  |
+| 94.0 |  | 01.094.00 |  | 8414.59.10 | 35% |  |  |  |
+|  | Motoventiladores. |  |  |  |  |  |  |  |
+|  |  |  |  | 8414.59.90 |  |  |  |  |
+| 95.0 | Filtros de pólen do ar- | 01.095.00 | 8421.39.90 |  | 35% |  |  |  |
+|  | condicionado. |  |  |  |  |  |  |  |
+| 96.0 | "Máquina" de vidro | 01.096.00 | 8501.10.19 |  | 35% |  |  |  |
+|  | elétrico de porta. |  |  |  |  |  |  |  |
+| 97.0 | Motor de limpador de | 01.097.00 | 8501.31.10 |  | 35% |  |  |  |
+|  | para-brisa. |  |  |  |  |  |  |  |
+| 98.0 | Bobinas de reatância e | 01.098.00 | 8504.50.00 |  | 35% |  |  |  |
+|  | de autoindução. |  |  |  |  |  |  |  |
+| 99.0 | Baterias de chumbo e | 01.099.00 |  | 8507.20 | 35% |  |  |  |
+|  | de níquel-cádmio. |  |  | 8507.30 |  |  |  |  |
+| 100.0 | Aparelhos de | 01.100.00 | 8512.30.00 |  | 35% |  |  |  |
+|  | sinalização acústica |  |  |  |  |  |  |  |
+|  | (buzina). |  |  |  |  |  |  |  |
+| 101.0 | Instrumentos para | 01.101.00 | 9032.89.8 9032.89.9 |  | 35% |  |  |  |
+|  | regulação de grandezas |  |  |  |  |  |  |  |
+|  | não elétricas. |  |  |  |  |  |  |  |
+| 102.0 | Analisadores de gases | 01.102.00 | 9027.10.00 |  | 35% |  |  |  |
+|  | ou de fumaça (sonda |  |  |  |  |  |  |  |
+|  | lambda). |  |  |  |  |  |  |  |
+| 103.0 | Perfilados de borracha | 01.103.00 | 4008.11.00 |  | 35% |  |  |  |
+|  | vulcanizada não |  |  |  |  |  |  |  |
+|  | endurecida. |  |  |  |  |  |  |  |
+| 104.0 | Artefatos de pasta de | 01.104.00 | 5601.22.19 |  | 35% |  |  |  |
+|  | fibra de uso |  |  |  |  |  |  |  |
+|  | automotivo. |  |  |  |  |  |  |  |
+| 105.0 | Tapetes/carpetes - | 01.105.00 | 5703.20.00 |  | 35% |  |  |  |
+|  | nailón. |  |  |  |  |  |  |  |
+
+|  |  | Tapetes de matérias | 01.106.00 |  | 5703.30.00 |  | 35% |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 106.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | têxteis sintéticas. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Forração interior | 01.107.00 |  | 5911.90.00 |  | 35% |  |  |  |  |  |
+| 107.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | capacete. |  |  |  |  |  |  |  |  |  |  |
+| 108.0 |  | Outros para-brisas. |  | 01.108.00 |  | 6903.90.99 |  | 35% |  |  |  |  |
+| 109.0 |  | Moldura com espelho. |  | 01.109.00 |  | 7007.29.00 |  | 35% |  |  |  |  |
+|  |  | Corrente de | 01.110.00 |  | 7314.50.00 |  | 35% |  |  |  |  |  |
+| 110.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | transmissão. |  |  |  |  |  |  |  |  |  |  |
+| 111.0 |  | Corrente transmissão. |  | 01.111.00 |  | 7315.11.00 |  | 35% |  |  |  |  |
+|  |  | Outras correntes de | 01.112.00 |  | 7315.12.10 |  | 35% |  |  |  |  |  |
+| 112.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | transmissão. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Condensador tubular | 01.113.00 |  | 8418.99.00 |  | 35% |  |  |  |  |  |
+| 113.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | metálico. |  |  |  |  |  |  |  |  |  |  |
+| 114.0 |  | Trocadores de calor. |  | 01.114.00 |  | 8419.50 |  | 35% |  |  |  |  |
+|  |  | Partes de aparelhos | 01.115.00 |  | 8424.90.90 |  | 35% |  |  |  |  |  |
+| 115.0 |  | mecânicos de |  |  |  |  |  |  |  |  |  |  |
+|  |  | pulverizar ou dispersar. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Macacos manuais para | 01.116.00 |  | 8425.49.10 |  | 35% |  |  |  |  |  |
+| 116.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | veículos. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Caçambas, pás, | 01.117.00 |  | 8431.41.00 |  | 35% |  |  |  |  |  |
+| 117.0 |  | ganchos e tenazes para |  |  |  |  |  |  |  |  |  |  |
+|  |  | máquinas rodoviárias. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Geradores de corrente | 01.118.00 |  | 8501.61.00 |  | 35% |  |  |  |  |  |
+| 118.0 |  | alternada de potência |  |  |  |  |  |  |  |  |  |  |
+|  |  | não superior a 75 kva. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Aparelhos elétricos | 01.119.00 |  | 8531.10.90 |  | 35% |  |  |  |  |  |
+| 119.0 |  | para alarme de uso |  |  |  |  |  |  |  |  |  |  |
+|  |  | automotivo. |  |  |  |  |  |  |  |  |  |  |
+| 120.0 |  | Bússolas. |  | 01.120.00 |  | 9014.10.00 |  | 35% |  |  |  |  |
+|  |  | Indicadores de | 01.121.00 |  | 9025.19.90 |  | 35% |  |  |  |  |  |
+| 121.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | temperatura. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Partes de indicadores | 01.122.00 |  | 9025.90.10 |  | 35% |  |  |  |  |  |
+| 122.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | de temperatura. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Partes de aparelhos de | 01.123.00 |  | 9026.90 |  | 35% |  |  |  |  |  |
+| 123.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | medida ou controle. |  |  |  |  |  |  |  |  |  |  |
+| 124.0 |  | Termostatos. |  | 01.124.00 |  | 9032.10.10 |  | 35% |  |  |  |  |
+|  |  | Instrumentos e | 01.125.00 |  | 9032.10.90 |  | 35% |  |  |  |  |  |
+| 125.0 |  | aparelhos para |  |  |  |  |  |  |  |  |  |  |
+|  |  | regulação. |  |  |  |  |  |  |  |  |  |  |
+| 126.0 |  | Pressostatos. |  | 01.126.00 |  | 9032.20.00 |  | 35% |  |  |  |  |
+|  |  | Peças para reboques e | 01.127.00 |  | 8716.90 |  | 35% |  |  |  |  |  |
+|  |  | semirreboques, exceto |  |  |  |  |  |  |  |  |  |  |
+| 127.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | os itens classificados no |  |  |  |  |  |  |  |  |  |  |
+|  |  | CEST 01.077.00. |  |  |  |  |  |  |  |  |  |  |
+|  | Geradores de ar quente a combustível líquido, com capacidade superior ou igual a 1.500 kcal/h, mas inferior ou igual a 10.400 kcal/h, do tipo dos utilizados em veículos automóveis. |  | 01.128.00 |  | 7322.90.10 |  | 35% |  |  |  |  |  |
+| 128.0 |  |  |  |  |  |  |  |  |  |  |  |  |
+
+|  | Outras peças, partes e acessórios para veículos automotores não relacionados nos demais itens desta Tabela. | 01.999.00 |  | 3923.50.00 | 35% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | 3926.90.10 |  |  |  |  |
+|  |  |  |  | 3926.90.21 |  |  |  |  |
+|  |  |  |  | 3926.90.90 |  |  |  |  |
+|  |  |  |  | 4005.10.90 |  |  |  |  |
+|  |  |  |  | 4006.90.00 |  |  |  |  |
+|  |  |  |  | 4008.29.00 |  |  |  |  |
+|  |  |  |  | 4016.91.00 |  |  |  |  |
+|  |  |  |  | 4205.00.00 |  |  |  |  |
+|  |  |  |  | 4503.90.00 |  |  |  |  |
+|  |  |  |  | 4805.40.90 |  |  |  |  |
+|  |  |  |  | 4823.20.99 |  |  |  |  |
+|  |  |  |  | 4823.70.00 |  |  |  |  |
+|  |  |  |  | 4911.10.10 |  |  |  |  |
+|  |  |  |  | 4911.10.90 |  |  |  |  |
+|  |  |  |  | 5704.90.00 |  |  |  |  |
+|  |  |  |  | 6812.99.20 |  |  |  |  |
+|  |  |  |  | 6812.99.30 |  |  |  |  |
+| 999 |  |  |  | 6812.99.90 |  |  |  |  |
+|  |  |  |  | 6815.10.90 |  |  |  |  |
+|  |  |  |  | 6909.19.90 |  |  |  |  |
+|  |  |  |  | 7009.91.00 |  |  |  |  |
+|  |  |  |  | 7304.31.10 |  |  |  |  |
+|  |  |  |  | 7304.39.10 |  |  |  |  |
+|  |  |  |  | 7304.39.20 |  |  |  |  |
+|  |  |  |  | 7304.59.19 |  |  |  |  |
+|  |  |  |  | 7304.90.19 |  |  |  |  |
+|  |  |  |  | 7304.90.90 |  |  |  |  |
+|  |  |  |  | 7306.30.00 |  |  |  |  |
+|  |  |  |  | 7306.50.00 |  |  |  |  |
+|  |  |  |  | 7307.11.00 |  |  |  |  |
+|  |  |  |  | 7307.19.20 |  |  |  |  |
+|  |  |  |  | 7307.19.90 |  |  |  |  |
+|  |  |  |  | 7307.21.00 |  |  |  |  |
+|  |  |  |  | 7307.22.00 |  |  |  |  |
+|  |  |  |  | 7307.91.00 |  |  |  |  |
+|  |  |  |  | 7307.92.00 |  |  |  |  |
+|  |  |  |  | 7307.93.00 |  |  |  |  |
+|  |  |  |  | 7307.99.00 |  |  |  |  |
+|  |  |  |  | 7312.10.90 |  |  |  |  |
+|  |  |  |  | 7315.12.90 |  |  |  |  |
+|  |  |  |  | 7315.19.00 |  |  |  |  |
+|  |  |  |  | 7315.20.00 |  |  |  |  |
+|  |  |  |  | 7317.00.20 |  |  |  |  |
+|  |  |  |  | 7317.00.90 |  |  |  |  |
+|  |  |  |  | 7318.13.00 |  |  |  |  |
+|  |  |  |  | 7318.14.00 |  |  |  |  |
+|  |  |  |  | 7318.15.00 |  |  |  |  |
+|  |  |  |  | 7318.16.00 |  |  |  |  |
+|  |  |  |  | 7318.19.00 |  |  |  |  |
+|  |  |  |  | 7318.21.00 |  |  |  |  |
+|  |  |  |  | 7318.22.00 |  |  |  |  |
+|  |  |  |  | 7318.23.00 |  |  |  |  |
+|  |  |  |  | 7318.24.00 |  |  |  |  |
+|  |  |  |  | 7318.29.00 |  |  |  |  |
+|  |  |  |  | 7326.19.00 |  |  |  |  |
+|  |  |  |  | 7326.20.00 |  |  |  |  |
+|  |  |  |  | 7326.90.90 |  |  |  |  |
+|  |  |  |  | 7411.10.10 |  |  |  |  |
+|  |  |  |  | 7411.10.90 |  |  |  |  |
 
 7411.21.10 7411.21.90 7411.22.10 7411.22.90 7411.29.10 7411.29.90 7412.10.00 7412.20.00 7415.21.00 7415.29.00 7415.33.00 7415.39.00 7419.99.30 7419.99.90 7608.10.00 7608.20.10 7608.20.90 7609.00.00 7613.00.00 7616.10.00 7616.99.00 8301.50.00 8307.10.90 8307.90.00 8308.10.00 8308.20.00 8309.90.00 8407.90.00 8408.90.90 8412.31.90 8412.90.80 8412.90.90 8413.20.00 8413.60.11 8413.60.90 8413.70.90 8413.92.00 8414.30.11 8414.30.91 8414.30.99 8414.80.33 8414.80.39 8414.80.90 8414.90.20 8415.82.10 8415.82.90 8415.83.00 8415.90.90 8418.69.40 8419.89.40 8424.89.90 8426.91.00 8431.20.11 8431.20.90 8431.39.00 8431.42.00 8473.30.42 8473.30.49 8481.30.00 8481.40.00
 
@@ -6482,2667 +3095,2548 @@ Outras peças, partes e acessórios para veículos automotores não 01.999.00 re
 
 TABELA III BEBIDAS ALCOÓLICAS, EXCETO CERVEJA E CHOPE
 
-(NR dada pelo Dec. 28385/23 – efeitos a partir de 1º.09.23). ITEM 1.0 2.0 3.0 4.0
-
-DESCRIÇÃO Aperitivos, amargos, bitter e similares. Batida e similares Bebida ice Cachaça e aguardentes
-
-CEST 02.001.00 02.002.00 02.003.00
-
-NCM/SH 2205 2208.90.00 2208.90.00 2208.90.00
-
-02.004.00 2207.202208.40.00
-
-MVA ORIGINAL
-
-MVA AJUSTADA 4% 7% 12%
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-53,63% 53,63%
-
-134,10% 126,78% 114,59% 134,10% 126,78% 114,59%
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-53,63% 53,63% 53,63% 53,63% 53,63% 53,63% 53,63% 53,63% 53,63% 53,63% 53,63%
-
-134,10% 126,78% 114,59% 134,10% 126,78% 114,59% 134,10% 126,78% 114,59% 134,10% 126,78% 114,59% 134,10% 126,78% 114,59% 134,10% 126,78% 114,59% 134,10% 126,78% 114,59% 134,10% 126,78% 114,59% 134,10% 126,78% 114,59% 134,10% 126,78% 114,59% 134,10% 126,78% 114,59%
-
-5.0
-
-Catuaba e similares
-
-02.005.00
-
-2205 2206.00.90 2208.90.00
-
-6.0
-
-Conhaque, brandy e similares
-
-02.006.00
-
-2208.20.00
-
-7.0
-
-Cooler
-
-02.007.00
-
-8.0
-
-Gim (gin) e genebra
-
-02.008.00
-
-9.0
-
-Jurubeba e similares
-
-02.009.00
-
-10.0 11.0 12.0 13.0 14.0 15.0 16.0 17.0 18.0 19.0 20.0
-
-02.010.00 02.011.00 02.012.00 02.013.00 02.014.00 02.015.00 02.016.00 02.017.00 02.018.00 02.019.00 02.020.00 02.021.00
-
-2208.20.00
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-22.0
-
-Licores e similares Pisco Rum Saquê Steinhaeger Tequila Uísque Vermute e similares Vodka Derivados de vodka Arak Aguardente vínica / grappa Sidra e similares
-
-2206.00.90 2208.90.00 2208.50.00 2205 2206.00.90 2208.90.00 2208.70.00 2208.20.00 2208.40.00 2206.00.90 2208.90.00 2208.90.00 2208.30 2205 2208.60.00 2208.90.00 2208.90.00
-
-02.022.00
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-23.0
-
-Sangrias e coqueteis
-
-02.023.00
-
-2206.00.10 2205 2206.00.90 2208.90.00
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-2204
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-2205 2206 2207
-
-53,63%
-
-134,10% 126,78% 114,59%
-
-21.0
-
-REVOGADO PELO DECRETO 31963/26 - EFEITOS A PARTIR DE 1º.09.2026 - Vinhos 24.0 02.024.00 de uvas frescas, incluindo os vinhos enriquecidos com álcool, mostos de uvas Outras bebidas 999.0 alcoólicas não 02.999.00 especificadas nos
-
-itens anteriores
-
-2208
-
-Redação anterior: TABELA III BEBIDAS ALCOÓLICAS, EXCETO CERVEJA E CHOPE (NR dada pelo Dec. 27919, de 14.02.23 – efeitos a partir de 01.03.23). MVA AJUSTADA
-
-ITEM
-
-DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-1.0
-
-Aperitivos, amargos, bitter e similares.
-
-02.001.00
-
-2205 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-2.0
-
-Batida e similares
-
-02.002.00 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-3.0
-
-Bebida ice
-
-02.003.00 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-4.0
-
-Cachaça e aguardentes
-
-02.004.00
-
-2207.20 2208.40.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-5.0
-
-Catuaba e similares
-
-2205 02.005.00 2206.00.90 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-6.0
-
-Conhaque, brandy e similares
-
-02.006.00 2208.20.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-7.0
-
-Cooler
-
-2206.00.90 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-8.0
-
-Gim (gin) e genebra
-
-02.008.00 2208.50.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-9.0
-
-Jurubeba e similares
-
-2205 02.009.00 2206.00.90 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-10.0
-
-Licores e similares
-
-02.010.00 2208.70.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-11.0
-
-Pisco
-
-02.011.00 2208.20.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-12.0
-
-Rum
-
-02.012.00 2208.40.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-13.0
-
-Saquê
-
-02.013.00 2206.00.90
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-14.0
-
-Steinhaeger
-
-02.014.00 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-15.0
-
-Tequila
-
-02.015.00 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-16.0
-
-Uísque
-
-02.016.00
-
-2208.30
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-17.0
-
-Vermute e similares
-
-02.017.00
-
-2205
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-18.0
-
-Vodka
-
-02.018.00 2208.60.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-19.0
-
-Derivados de vodka
-
-02.019.00 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-20.0
-
-Arak
-
-02.020.00 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-21.0
-
-Aguardente vínica / grappa
-
-02.021.00 2208.20.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-22.0
-
-Sidra e similares
-
-02.022.00 2206.00.10
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-23.0
-
-Sangrias e coqueteis
-
-2205 02.023.00 2206.00.90 2208.90.00
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-02.007.00
-
-4%
-
-7%
-
-12%
-
-24.0
-
-Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool, 02.024.00 mostos de uvas
-
-2204
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-999.0
-
-Outras bebidas alcoólicas não especificadas nos itens anteriores
-
-2205 2206 2207 2208
-
-71,70%
-
-161,64% 153,46% 139,83%
-
-02.999.00
-
-Redação original: TABELA III BEBIDAS ALCOÓLICAS, EXCETO CERVEJA E CHOPE ITEM DESCRIÇÃO
-
-CEST
-
-2.0 3.0
-
-Aperitivos, amargos, 02.001.00 bitter e similares. Batida e similares. 02.002.00 Bebida ice 02.003.00
-
-4.0
-
-Cachaça e aguardentes
-
-5.0
-
-Catuaba e similares
-
-6.0
-
-Conhaque, similares
-
-7.0
-
-Cooler
-
-02.007.00
-
-8.0
-
-Gim (gin) e genebra
-
-02.008.00
-
-9.0
-
-Jurubeba e similares
-
-02.009.00
-
-10.0 11.0 12.0 13.0 14.0 15.0 16.0 17.0 18.0 19.0 20.0
-
-02.010.00 02.011.00 02.012.00 02.013.00 02.014.00 02.015.00 02.016.00 02.017.00 02.018.00 02.019.00 02.020.00
-
-22.0
-
-Licores e similares Pisco Rum Saquê Steinhaeger Tequila Uísque Vermute e similares Vodka Derivados de vodka Arak Aguardente vínica grappa Sidra e similares
-
-23.0
-
-Sangrias e coqueteis
-
-1.0
-
-21.0
-
-24.0
-
-999.0
-
-brandy
-
-NCM/SH
-
-MVA ORIGINAL
-
-2205 2208.90.00 2208.90.00 2208.90.00 2207.20 02.004.00 2208.40.00 2205 02.005.00 2206.00.90 2208.90.00
-
-30% 30% 30% 30% 30%
-
-02.006.00 2208.20.00 2206.00.90 2208.90.00 2208.50.00 2205 2206.00.90 2208.90.00 2208.70.00 2208.20.00 2208.40.00 2206.00.90 2208.90.00 2208.90.00 2208.30 2205 2208.60.00 2208.90.00 2208.90.00
-
-30% 30% 30% 30% 30% 30% 30% 30% 30% 30% 30% 30% 30% 30% 30%
-
-02.021.00 2208.20.00
-
-30%
-
-02.022.00 2206.00.10 2205 02.023.00 2206.00.90 2208.90.00
-
-30%
-
-Vinhos de uvas frescas, incluindo os vinhos 02.024.00 2204 enriquecidos com álcool, mostos de uvas. 2205 Outras bebidas alcoólicas 2206 não especificadas nos 02.999.00 2207 itens anteriores. 2208
-
-30%
-
-30%
-
-30%
-
-MVA AJUSTADA 4% 7% 12%
-
-TABELA IV CERVEJAS, CHOPES, REFRIGERANTES, ÁGUAS E OUTRAS BEBIDAS ITEM
-
-DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL Atacado Indústria
-
-REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 29/12/2020 – CONV. ICMS 150/20 Água mineral, gasosa 03.001.00 2201.10.00 170% 1.0 ou não, ou potável, naturais, em garrafa de vidro, retornável ou não, com capacidade de até 500 ml. REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 29/12/2020 – CONV. ICMS 150/20 Água mineral, gasosa ou não, ou potável, 2.0 03.002.00 2201.10.00 70% naturais, em embalagem com capacidade igual ou superior a 5.000 ml, exceto as classificadas no CEST 03.024.00 e 03.025.00 REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Água mineral, gasosa ou não, ou potável, naturais, em 03.003.00 2201.10.00 100% embalagem de vidro descartável (NR dada pelo Dec. 25955/21 – 3.0 efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20)
-
-250%
-
-100%
-
-140%
-
-Redação original: Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro, não retornável, com capacidade de até 300 ml.
-
-REVOGADO PELO DEC. 28385/23 – 3.1 EFEITOS A PARTIR 03.003.01 2201.10.00 100% DE 1º/10/23 – Água mineral, gasosa ou não,
-
-140%
-
-MVA AJUSTADA 4% 7% 12%
-
-ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 29/12/2020 – 4.0 CONV. ICMS 150/20 03.004.00 2201.10.00 70% Água mineral, gasosa ou não, ou potável, naturais, em garrafa plástica de 1.500 ml. REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Água mineral, gasosa ou não, ou potável, naturais, em copo plástico 03.005.00 2201.10.00 100% descartável (NR dada pelo Dec. 25955/21 – 5.0 efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20)
-
-120%
-
-140%
-
-Redação original: Água mineral, gasosa ou não, ou potável, naturais, em copos plásticos e embalagem plástica com capacidade de até 500 ml.
-
-5.1
-
-5.2
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Água mineral, gasosa ou não, ou potável, naturais, 03.005.01 2201.10.00 100% adicionadas de sais, em copo plástico descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Água 03.005.02 2201.10.00 100% mineral, gasosa ou não, ou potável, naturais, em jarra descartável (AC pelo Dec. 25955/21 –
-
-140%
-
-140%
-
-5.3
-
-5.4
-
-5.5
-
-6.0
-
-efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Água mineral, gasosa ou não, ou potável, naturais, 03.005.03 2201.10.00 100% adicionadas de sais, em jarra descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Água mineral, gasosa ou não, ou potável, naturais, em 03.005.04 2201.10.00 100% demais embalagens descartáveis (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Água mineral, gasosa ou não, ou potável, naturais, 03.005.05 2201.10.00 100% adicionadas de sais, em demais embalagens descartáveis (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Outras águas minerais, gasosa 03.006.00 2201 70% ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00 (NR dada pelo Dec. 25955/21 – efeitos a partir de 03.006.00 2201.10.00 70% 1º.06.2021 – Conv. ICMS 150/20)
-
-140%
-
-140%
-
-140%
-
-140%
-
-140%
-
-Redação original: Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas, exceto as classificadas no CEST 03.024.00 e 03.025.00
-
-7.0
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Água aromatizada artificialmente, exceto os refrescos e refrigerantes (NR dada pelo Dec. 25955/21 – efeitos a partir de 03.007.00 2202.10.00 70% 1º.06.2021 – Conv. ICMS 150/20)
-
-140%
-
-Redação original: Águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes.
-
-8.0
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e 03.008.00 2202.99.00 70% refrigerantes (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20)
-
-140%
-
-Redação original: Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente.
-
-10.0
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR 03.010.00 2202.10.00 40% 2202.99.00 DE 1º/10/23 – Refrigerante em vidro descartável (NR dada 03.010.00 2202 40% pelo Dec. 25955/21 – efeitos a partir de
-
-140%
-
-140%
-
-1º.06.2021 – ICMS 150/20)
-
-Conv.
-
-Redação original: Refrigerante em garrafa com capacidade igual ou superior a 600 ml, exceto os classificados no CEST 03.011.01
-
-10.1
-
-10.2
-
-10.3
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – Refrigerante em 2202.10.00 03.010.01 40% embalagem pet (AC 2202.99.00 pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 – 2202.10.00 Refrigerante em lata 03.010.02 40% 2202.99.00 (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 26361/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 74/21 2202.10.00 Cápsula de refrigerante 03.010.03 40% 2202.99.00 (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20)
-
-140%
-
-140%
-
-140%
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Demais
-
-11.0
-
-refrigerantes, exceto os classificados no CEST 03.011.00 2202.10.00 40% 03.010.00, 03.010.01, 2202.99.00 03.010.02 e 03.011.01 (NR dada pelo Dec. 26361/21 – efeitos a partir de 1º.06.2021 – Conv. 2202.10.00 03.011.00 2202.99.00 ICMS 74/21) 40% Redação anterior: Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02, 03.010.03 e 03.011.01 (NR dada pelo Dec. 25955/21 – efeitos a 03.011.00 partir de 1º.06.2021 – Conv.
-
-2202
-
-40%
-
-140%
-
-140%
-
-140%
-
-ICMS 150/20) Redação original: Demais refrigerantes, exceto os classificados no CEST 03.010.00 e 03.011.01
-
-11.1
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR 03.011.01 2202 DE 1º/10/23 -
-
-40%
-
-140%
-
-Espumantes sem álcool
-
-12.0
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Xarope ou extrato concentrado destinados ao preparo 03.012.0 2106.90.10 100% de refrigerante em máquina “pré-mix” ou “post-mix”, exceto o classificado no CEST 03.012.01 (NR dada pelo Dec. 26361/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 74/21) 03.012.00 2106.90.10 100%
-
-140%
-
-140%
-
-Redação original: Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina "pré-mix" ou "post-mix".
-
-12.1
-
-13.0
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Cápsula de refrigerante (AC 03.012.01 2106.90.10 100% pelo Dec. 26361/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 74/21) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Bebidas energéticas em lata (NR 03.013.00 2106.90 40% dada pelo Dec. 2202.99.00 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20)
-
-140%
-
-140%
-
-Redação original: Bebidas energéticas em embalagem com capacidade inferior a 600ml
-
-13.1
-
-REVOGADO
-
-PELO 03.013.01 2106.90
-
-40%
-
-140%
-
-13.2
-
-14.0
-
-15.0
-
-DEC. 28385/23 – 2202.99.00 EFEITOS A PARTIR DE 1º/10/23 - Bebidas energéticas em embalagem pet (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Bebidas 2106.90 energéticas em vidro 03.013.02 40% 2202.99.00 (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 29/12/2020 – 2106.90 CONV. ICMS 150/20 03.014.00 40% 2202.99.00 Bebidas energéticas em embalagem com capacidade igual ou superior a 600ml REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Bebidas hidroeletrolíticas (NR dada pelo Dec. 03.015.00 2106.90 2202.99.00 40% 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) 2106.90 Redação original: Bebidas 03.015.00 2202.99.00 hidroeletrolíticas em embalagem com capacidade inferior a 600ml (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.2020 – Conv. ICMS 2106.90 120/20) 03.015.00 2202.99.00
-
-140%
-
-140%
-
-140%
-
-40%
-
-140%
-
-40%
-
-140%
-
-Redação anterior: Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade inferior a 600ml
-
-16.0
-
-REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 29/12/2020 – CONV. ICMS 150/20 03.016.00 2106.90
-
-40%
-
-140%
-
-Bebidas 2202.99.00 hidroeletrolíticas em embalagem com capacidade igual ou superior a 600ml (NR dada pelo Dec. 25851/21 – efeitos a 03.016.00 2106.90 partir de 1º.12.2020 – 2202.99.00 40% Conv. ICMS 120/20)
-
-140%
-
-Redação anterior: Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade igual ou superior a 600ml
-
-21.0
-
-Cerveja em garrafa de vidro retornável (NR 03.021.00 2203.00.00 70% dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) 03.021.00
-
-2203.00.00 70%
-
-140%
-
-140%
-
-Redação original: Cerveja.
-
-21.1
-
-21.2
-
-21.3
-
-21.4
-
-21.5
-
-21.6
-
-Cerveja em garrafa de vidro descartável (AC pelo Dec. 25955/21 – 03.021.01 2203.00.00 70% efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) Cerveja em garrafa de alumínio (AC pelo Dec. 25955/21 – efeitos a 03.021.02 2203.00.00 70% partir de 1º.06.2021 – Conv. ICMS 150/20) Cerveja em lata (AC pelo Dec. 25955/21 – efeitos a partir de 03.021.03 2203.00.00 70% 1º.06.2021 – Conv. ICMS 150/20) Cerveja em barril (AC pelo Dec. 25955/21 – efeitos a partir de 03.021.04 2203.00.00 70% 1º.06.2021 – Conv. ICMS 150/20) Cerveja em embalagem PET (AC pelo Dec. 26361/21 – efeitos a 03.021.05 2203.00.00 70% partir de 1º.06.2021 – Conv. ICMS 74/21) Cerveja em outras embalagens (AC pelo Dec. 26361/21 – efeitos 03.021.06 2203.00.00 70% a partir de 1º.06.2021 – Conv. ICMS 74/21)
-
-140%
-
-140%
-
-140%
-
-140%
-
-140%
-
-140%
-
-22.0
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Cerveja 03.022.00 2202.91.00 70% sem álcool em garrafa de vidro retornável (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) 03.022.00 2202.91.00 70%
-
-140%
-
-140%
-
-Redação original: Cerveja sem álcool.
-
-22.1
-
-22.2
-
-22.3
-
-22.4
-
-22.5
-
-REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Cerveja sem álcool em garrafa 03.022.01 2202.91.00 70% de vidro descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Cerveja sem álcool em garrafa 03.022.02 2202.91.00 70% de alumínio (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Cerveja sem álcool em lata (AC 03.022.03 2202.91.00 70% pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Cerveja sem álcool em barril 03.022.04 2202.91.00 70% (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 150/20) REVOGADO PELO DEC. 28385/23 – 03.022.05 2202.91.00 70% EFEITOS A PARTIR DE 1º/10/23 - Cerveja
-
-140%
-
-140%
-
-140%
-
-140%
-
-140%
-
-22.6
-
-23.0
-
-24.0
-
-25.0
-
-sem álcool em embalagem PET (AC pelo Dec. 26361/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 74/21) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Cerveja sem álcool em outras 03.022.06 2202.91.00 70% embalagens (AC pelo Dec. 26361/21 – efeitos a partir de 1º.06.2021 – Conv. ICMS 74/21) Chope. 03.023.00 2203.00.00 115% REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Água mineral em embalagens retornáveis com capacidade igual ou 03.024.00 2201.10.00 70% superior a 10 (dez) e inferior a 20 (vinte) litros (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01.04.18 – Conv. ICMS 204/17) REVOGADO PELO DEC. 28385/23 – EFEITOS A PARTIR DE 1º/10/23 - Água mineral em embalagens retornáveis com 03.025.00 capacidade igual ou 2201.10.00 70% superior a 20 (vinte) litros (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01.04.18 – Conv. ICMS 204/17)
-
-140%
-
-140%
-
-100%
-
-100%
-
-TABELA V CIGARROS E OUTROS PRODUTOS DERIVADOS DO FUMO ITEM 1.0 2.0
-
-DESCRIÇÃO
-
-CEST
-
-NCM/SH MVA ORIGINAL
-
-Charutos, cigarrilhas e cigarros, de tabaco ou 04.001.00 2402 dos seus sucedâneos. Tabaco para fumar, 04.002.00 2403.1
-
-50% 50%
-
-MVA AJUSTADA 4% 7% 12%
-
-mesmo contendo sucedâneos de tabaco em qualquer proporção. TABELA VI CIMENTOS (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-ITEM 1.0
-
-DESCRIÇÃO Cimento.
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-05.001.00
-
-2523
-
-20%
-
-MVA AJUSTADA 4%
-
-7%
-
-12%
-
-MVA CORRIGIDA ALCGM
-
-43,11% 38,63% 31,18%
-
-49,07%
-
-Redação anterior: TABELA VI CIMENTOS
-
-ITEM
-
-DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-1.0
-
-Cimento.
-
-05.001.00
-
-2523
-
-20%
-
-4% 39,64%
-
-MVA AJUSTADA 7% 35,27%
-
-12% 28%
-
-TABELA VII COMBUSTÍVEIS E LUBRIFICANTES ITEM
-
-CEST
-
-1.0
-
-06.001.00
-
-1.1
-
-06.001.01
-
-2.0
-
-06.002.00
-
-2.1
-
-06.002.01
-
-2.2 2.3 3.0 4.0 5.0 6.0
-
-06.002.02 06.002.03 06.003.00 06.004.00 06.005.00 06.006.00
-
-6.1
-
-06.006.01
-
-6.2
-
-06.006.02
-
-6.3
-
-06.006.03
-
-6.4
-
-06.006.04
-
-NCM/SH
-
-DESCRIÇÃO Diferido (Anexo III, Parte 2, item 17) - Álcool etílico não desnaturado, com um teor alcoólico em volume igual ou superior a 2207.10.10 80% vol - Com um teor de água igual ou inferior a 1 % vol (álcool etílico anidro combustível) PMPF (Anexo X, art. 361) - Álcool etílico não desnaturado, com um 2207.10.90 teor alcoólico em volume igual ou superior a 80% vol - Outros (álcool etílico hidratado combustível) PMPF (Anexo X, art. 361) - Gasolina automotiva A, exceto 2710.12.59 Premium PMPF (Anexo X, art. 361) - Gasolina automotiva C, exceto 2710.12.59 Premium 2710.12.59 PMPF (Anexo X, art. 361) - Gasolina automotiva A Premium 2710.12.59 PMPF (Anexo X, art. 361) - Gasolina automotiva C Premium 2710.12.51 (Anexo X, art. 363) - Gasolina de aviação 2710.19.19 (Anexo X, art. 363) - Querosenes, exceto de aviação 2710.19.11 (Anexo X, art. 360) - Querosene de aviação 2710.19.2 PMPF (Anexo X, art. 361) - Óleo diesel A, exceto S10 e Marítimo PMPF (Anexo X, art. 361) - Óleo diesel B, exceto S10 (mistura 2710.19.2 obrigatória) PMPF (Anexo X, art. 361) - Óleo diesel B, exceto S10 (misturas 2710.19.2 autorizativas) PMPF (Anexo X, art. 361) - Óleo diesel B, exceto S10 (misturas 2710.19.2 experimentais) 2710.19.2 PMPF (Anexo X, art. 361) - Óleo diesel A S10
-
-6.5
-
-06.006.05
-
-6.6
-
-06.006.06
-
-6.7
-
-06.006.07
-
-6.8
-
-06.006.08
-
-6.9
-
-06.006.09
-
-6.10 6.11 7.0
-
-06.006.10 06.006.11 06.007.00
-
-8.0
-
-06.008.00
-
-8.1
-
-06.008.01
-
-2710.19.2
-
-PMPF (Anexo X, art. 361) - Óleo diesel B S10 (mistura obrigatória) PMPF (Anexo X, art. 361) - Óleo diesel B S10 (misturas 2710.19.2 autorizativas) PMPF (Anexo X, art. 361) - Óleo diesel B S10 (misturas 2710.19.2 experimentais) 2710.19.2 PMPF (Anexo X, art. 361) - Óleo Diesel Marítimo PMPF (Anexo X, art. 361) - Outros óleos combustíveis, exceto os 2710.19.2 classificados no CEST 06.006.10 e 06.006.11 2710.19.2 PMPF (Anexo X, art. 361) - Óleo combustível derivado de xisto 2710.19.22 PMPF (Anexo X, art. 361) - Óleo combustível pesado 2710.19.3 (Anexo X, art. 360) - Óleos lubrificantes (Anexo X, art. 360) -Outros óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como 2710.19.9 constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, exceto os que contenham biodiesel, exceto os resíduos de óleos e exceto as graxas lubrificantes Graxa lubrificante (Anexo X, art. 360) (NR dada pelo Dec. 2710.19.9 30732/25 – efeitos a partir de 31.10.25) Redação anterior: Graxa lubrificante
-
-9.0
-
-06.009.00
-
-10.0
-
-06.010.00
-
-11.0
-
-06.011.00
-
-11.1
-
-06.011.01
-
-11.2
-
-06.011.02
-
-11.3
-
-06.011.03
-
-11.4
-
-06.011.04
-
-11.5
-
-06.011.05
-
-11.6
-
-06.011.06
-
-11.7
-
-06.011.07
-
-12.0 13.0 14.0
-
-06.012.00 06.013.00 06.014.00
-
-15.0
-
-06.015.00
-
-16.0
-
-06.016.00
-
-17.0
-
-06.017.00
-
-2710.9
-
-(Anexo X, art. 363) - Resíduos de óleos (Anexo X, art. 361) - Gás de petróleo e outros hidrocarbonetos 2711 gasosos, exceto GLP, GLGN, Gás Natural e Gás de xisto. PMPF (Anexo X, art. 361) - Gás liquefeito de petróleo em botijão de 2711.19.10 13 kg (GLP) PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo (GLP), 2711.19.10 exceto em botijão de 13 kg PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo em botijão de 2711.19.10 13 kg (GLGNn) PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo (GLGNn), 2711.19.10 exceto em botijão de 13 kg PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo em botijão de 2711.19.10 13 kg (GLGNi) PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo (GLGNi), 2711.19.10 exceto em botijão de 13 kg PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo em botijão de 2711.19.10 13 kg (Misturas) PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo (Misturas), 2711.19.10 exceto em botijão de 13 kg 2711.11.00 PMPF (Anexo X, art. 363) - Gás Natural Liquefeito 2711.21.00 PMPF (Anexo X, art. 363) - Gás Natural Gasoso 2711.29.90 PMPF (Anexo X, art. 363) - Gás de xisto (Anexo X, art. 363) - Coque de petróleo e outros resíduos de óleo de 2713 petróleo ou de minerais betuminosos Diferido (Anexo III, Parte 2, item 17) - Biodiesel e suas misturas, 3826.00.00 que não contenham ou que contenham menos de 70%, em peso, de óleos de petróleo ou de óleos minerais betuminosos (Anexo X, art. 363) - Preparações lubrificantes, exceto as contendo, 3403 como constituintes de base, 70% ou mais, em peso, de óleos de
-
-18.0
-
-petróleo ou de minerais betuminosos (Anexo X, art. 363) - Óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem 2710.20.00 compreendidas noutras posições, que contenham, como constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, que contenham biodiesel, exceto os resíduos de óleos (Anexo X, art. 375-G) - Naftas, exceto a Nafta petroquímica (AC 2710 pelo Dec.30730/25 – efeitos a partir de 1º.02.25)
-
-06.018.00
-
-19.0
-
-06.019.00
-
-TABELA VIII ENERGIA ELÉTRICA ITEM DESCRIÇÃO CEST NCM/SH BASE DE CÁLCULO Energia 1.0 07.001.00 2716.00.00 Art. 25 do Regulamento elétrica. TABELA X LÂMPADAS, REATORES E “STARTER” (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-ITEM
-
-DESCRIÇÃO
-
-1.0
-
-Lâmpadas elétricas. Lâmpadas eletrônicas. Reatores para lâmpadas ou tubos de descargas. “Starter”. Lâmpadas de LED (diodos emissores de luz). (NR dada pelo Dec. 27.156/22 efeitos a partir de 02/05/2022 Convênio ICMS 66/22)
-
-2.0 3.0
-
-4.0
-
-5.0
-
-MVA AJUSTADA
-
-MVA CORRI GIDA ALCGM
-
-CEST
-
-NCM/SH
-
-MVA ORIGI NAL
-
-09.001.00
-
-8539
-
-60,03%
-
-90,84%
-
-84,88%
-
-74,94%
-
-98,80%
-
-09.002.00
-
-8540
-
-102,31%
-
-141,26%
-
-133,72%
-
-121,16%
-
-151,32%
-
-09.003.00
-
-8504.10.00
-
-53,13%
-
-82,61%
-
-76,91%
-
-67,40%
-
-90,22%
-
-09.004.00
-
-8536.50
-
-102,31%
-
-141,26%
-
-133,72%
-
-121,16%
-
-151,32%
-
-09.005.00
-
-8539.52.00
-
-63,67%
-
-95,18%
-
-89,08%
-
-78,92%
-
-103,32%
-
-4%
-
-7%
-
-12%
-
-Redação anterior: TABELA X LÂMPADAS, REATORES E “STARTER”
-
-ITEM
-
-DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-1.0
-
-Lâmpadas
-
-09.001.00
-
-8539
-
-60,03%
-
-4% 86,21%
-
-MVA AJUSTADA 7% 12% 80,39% 70,69%
-
-2.0 3.0
-
-4.0
-
-5.0
-
-elétricas. Lâmpadas eletrônicas. Reatores para lâmpadas ou tubos de descargas. “Starter”. Lâmpadas de LED (diodos emissores de luz) (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.2022 – Conv. ICMS 66/22) Redação original: Lâmpadas de LED (Diodos Emissores de Luz).
-
-09.002.00
-
-8540
-
-102,31%
-
-135,41%
-
-128,05%
-
-115,79%
-
-09.003.00
-
-8504.10.00
-
-53,13%
-
-78,18%
-
-72,61%
-
-63,33%
-
-09.004.00
-
-8536.50
-
-102,31%
-
-135,41%
-
-128,05%
-
-115,79%
-
-8539.52.00
-
-63,67%
-
-90,45%
-
-84,50%
-
-74,58%
-
-8539.50.00
-
-63,67%
-
-90,45%
-
-84,50%
-
-74,58%
-
-09.005.00
-
-09.005.00
-
-TABELA XI MATERIAIS DE CONSTRUÇÃO E CONGÊNERES (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24) ITEM
-
-DESCRIÇÃO
-
-2.0
-
-Argamassas.
-
-3.0
-
-Outras argamassas. Silicones em formas primárias, para uso na construção.
-
-4.0
-
-CEST
-
-3816.00.1 3824.50.00 10.003.00 3214.90.00 10.002.00
-
-10.004.00
-
-3910.00
-
-MVA AJUSTADA
-
-MVA ORIGINAL
-
-NCM/SH
-
-4%
-
-7%
-
-12%
-
-MVA CORRIGIDA ALCGM
-
-50%
-
-78,88% 73,29% 63,98%
-
-86,34%
-
-50%
-
-78,88% 73,29% 63,98%
-
-86,34%
-
-50%
-
-78,88% 73,29% 63,98%
-
-86,34%
-
-Redação anterior: TABELA XI MATERIAIS DE CONSTRUÇÃO E CONGÊNERES MVA AJUSTADA 7% 12%
-
-ITEM
-
-DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-2.0
-
-Argamassas.
-
-10.002.00
-
-3816.00.1 3824.50.00
-
-50%
-
-74,55%
-
-69,09%
-
-60%
-
-3.0
-
-Outras argamassas. Silicones em formas primárias, para uso na construção.
-
-10.003.00
-
-3214.90.00
-
-50%
-
-74,55%
-
-69,09%
-
-60%
-
-10.004.00
-
-3910.00
-
-50%
-
-74,55%
-
-69,09%
-
-60%
-
-4.0
-
-4%
-
-TABELA XIII MATERIAIS ELÉTRICOS ITEM DESCRIÇÃO
-
-CEST
-
-NCM/SH MVA
-
-MVA AJUSTADA
-
-ORIGINAL 4%
-
-2.0
-
-3.0
-
-4.0
-
-5.0
-
-Aquecedores elétricos de água, incluídos os de imersão, chuveiros ou duchas, elétricos, torneiras elétricas, resistências de aquecimento, inclusive as de duchas e chuveiros 12.002.00 elétricos e suas partes, exceto outros fornos, fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, classificados na posição 8516.60.00. Aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, corta12.003.00 circuitos, para-raios, limitadores de tensão, eliminadores de onda, tomadas de corrente e outros conectores, caixas de junção), para tensão superior a 1.000V, exceto os de uso automotivo. Aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, cortacircuitos, eliminadores de onda, plugues e tomadas de corrente, suportes para 12.004.00 lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1.000V, conectores para fibras ópticas, feixes ou cabos de fibras ópticas, exceto "starter" classificado na subposição 8536.50 e os de uso automotivo. Partes reconhecíveis 12.005.00
-
-8516
-
-30%
-
-8535
-
-30%
-
-8536
-
-30%
-
-8538
-
-30%
-
-7%
-
-12%
-
-como exclusiva ou principalmente destinadas aos aparelhos das posições 8535 e 8536. TABELA XIV MEDICAMENTOS DE USO HUMANO E OUTROS PRODUTOS FARMACÊUTICOS PARA USO HUMANO OU VETERINÁRIO (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-ITEM
-
-1.0
-
-1.1
-
-1.2
-
-2.0
-
-2.1
-
-2.2
-
-3.0
-
-3.1
-
-3.2
-
-4.0
-
-4.1
-
-4.2
-
-5.0
-
-DESCRIÇÃO Medicamentos de referência - positiva, exceto para uso veterinário. Medicamentos de referência - negativa, exceto para uso veterinário. Medicamentos de referência - neutra, exceto para uso veterinário. Medicamentos genérico positiva, exceto para uso veterinário. Medicamentos genérico negativa, exceto para uso veterinário. Medicamentos genérico neutra, exceto para uso veterinário. Medicamentos similar positiva, exceto para uso veterinário. Medicamentos similar negativa, exceto para uso veterinário. Medicamentos similar neutra, exceto para uso veterinário. Outros tipos de medicamentos - positiva, exceto para uso veterinário. Outros tipos de medicamentos - negativa, exceto para uso veterinário. Outros tipos de medicamentos - neutra, exceto para uso veterinário. Preparações químicas contraceptivas de
-
-MVA AJUSTADA
-
-MVA CORRIGIDA ALCGM
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-13.001.00
-
-3003 3004
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.001.01
-
-3003 3004
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-13.001.02
-
-3003 3004
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-13.002.00
-
-3003 3004
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.002.01
-
-3003 3004
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-13.002.02
-
-3003 3004
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-13.003.00
-
-3003 3004
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.003.01
-
-3003 3004
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-13.003.02
-
-3003 3004
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-13.004.00
-
-3003 3004
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.004.01
-
-3003 3004
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-13.004.02
-
-3003 3004
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.005.00 3006.60.00
-
-4%
-
-7%
-
-12%
-
-5.1
-
-5.2
-
-5.3
-
-5.4
-
-5.5
-
-referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas positiva. (NR dada pelo Dec. 23.928, de 29/05/19 - efeitos a partir de 1°/07/19 - Convênio ICMS 38/19) Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas negativa. (NR dada pelo Dec. 23.928, de 29/05/19 - efeitos a partir de 1°/07/19 - Convênio ICMS 38/19) Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas positiva. (AC pelo Dec. 28066, de 20.04.23 – efeitos a partir de 1º.07.19 – Convênio ICMS 38/19) Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas negativa. (AC pelo Dec. 28.066, de 20/04/23 efeitos a partir de 1°/07/19 - Convênio ICMS 38/19) Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas positiva. (AC pelo Dec. 28.066, de 20/04/23 efeitos a partir de 1°/07/19 - Convênio ICMS 38/19) Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas negativa. (AC pelo Dec.
-
-13.005.01 3006.60.00
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-13.005.02 3006.60.00
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.005.03 3006.60.00
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-13.005.04 3006.60.00
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.005.05 3006.60.00
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-6.0
-
-7.0
-
-7.1
-
-8.0
-
-8.1
-
-9.0
-
-9.1
-
-10.0
-
-28.066, de 20/04/23 efeitos a partir de 1°/07/19 - Convênio ICMS 38/19) Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções neutra. Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - positiva. Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - negativa. Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário positiva. Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário negativa. Vacinas e produtos semelhantes, exceto para uso veterinário - positiva. Vacinas e produtos semelhantes, exceto para uso veterinário - negativa. Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Positiva.
-
-13.006.00
-
-2936
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-13.007.00
-
-3006.30
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.007.01
-
-3006.30
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-13.008.00
-
-3002
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.008.01
-
-3002
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-13.009.00
-
-3002
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-71,73%
-
-13.009.01
-
-3002
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-38,24%
-
-64,86% 59,71% 51,12%
-
-13.010.00 3005.10.10
-
-71,73%
-
-10.1
-
-11.0
-
-12.0
-
-14.0 15.0 16.0
-
-Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Negativa. Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas - Lista Neutra. Luvas cirúrgicas e luvas de procedimento – neutra. (NR dada pelo Dec. 27.156/22 - efeitos a partir de 02/05/22 Convênio ICMS 66/22) Seringas, mesmo com agulhas - neutra. Agulhas para seringas neutra. Contraceptivos (dispositivos intrauterinos - DIU) - neutra.
-
-13.010.01 3005.10.10
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-65,28%
-
-13.011.00
-
-3005
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-13.012.00
-
-4015.12.00 4015.19.00
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-13.014.00
-
-9018.31
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-13.015.00 9018.32.1
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-3926.90.90 9018.90.99
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-75,58%
-
-13.016.00
-
-Redação anterior: TABELA XIV MEDICAMENTOS DE USO HUMANO E OUTROS PRODUTOS FARMACÊUTICOS PARA USO HUMANO OU VETERINÁRIO
-
-ITEM 1.0
-
-1.1
-
-1.2
-
-2.0
-
-2.1
-
-2.2 3.0
-
-DESCRIÇÃO Medicamentos de referência positiva, exceto para uso veterinário. Medicamentos de referência negativa, exceto para uso veterinário. Medicamentos de referência neutra, exceto para uso veterinário. Medicamentos genérico positiva, exceto para uso veterinário. Medicamentos genérico negativa, exceto para uso veterinário. Medicamentos genérico neutra, exceto para uso veterinário. Medicamentos similar positiva, exceto para uso
-
-MVA AJUSTADA 4% 7% 12%
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-13.001.00
-
-3003 3004
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-13.001.01
-
-3003 3004
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-13.001.02
-
-3003 3004
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-13.002.00
-
-3003 3004
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-13.002.01
-
-3003 3004
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-13.002.02
-
-3003 3004
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-13.003.00
-
-3003 3004
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-veterinário.
-
-5.0
-
-Medicamentos similar negativa, exceto para uso veterinário. Medicamentos similar - neutra, exceto para uso veterinário. Outros tipos de medicamentos - positiva, exceto para uso veterinário. Outros tipos de medicamentos - negativa, exceto para uso veterinário. Outros tipos de medicamentos - neutra, exceto para uso veterinário. Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - positiva. (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19)
-
-5.1
-
-Redação Original: Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - positiva. Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - negativa. (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19)
-
-3.1 3.2 4.0
-
-4.1
-
-4.2
-
-5.2
-
-5.3
-
-5.4
-
-Redação Original: Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - negativa. Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - positiva. (AC pelo Dec. 28066, de 20.04.23 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - negativa. (AC pelo Dec. 28066, de 20.04.23 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou
-
-13.003.01
-
-3003 3004
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-13.003.02
-
-3003 3004
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-13.004.00
-
-3003 3004
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-13.004.01
-
-3003 3004
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-13.004.02
-
-3003 3004
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-54,82%
-
-49,98%
-
-41,92%
-
-54,82%
-
-49,98%
-
-41,92%
-
-3006.60.00 13.005.00
-
-3006.60.00 13.005.00
-
-33,05%
-
-13.005.01
-
-3006.60.00
-
-13.005.01
-
-3006.60.00
-
-13.005.02
-
-3006.60.00
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-13.005.03
-
-3006.60.00
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-13.005.04
-
-3006.60.00
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-33,05%
-
-5.5
-
-de espermicidas - positiva. (AC pelo Dec. 28066, de 20.04.23 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - negativa. (AC pelo Dec. 28066, de 20.04.23 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções - neutra. Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - positiva. Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - negativa. Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - positiva. Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - negativa. Vacinas e produtos semelhantes, exceto para uso veterinário - positiva. Vacinas e produtos semelhantes, exceto para uso veterinário - negativa.
-
-13.005.05
-
-3006.60.00
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-13.006.00
-
-2936
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-13.007.00
-
-3006.30
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-13.007.01
-
-3006.30
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-13.008.00
-
-3002
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-13.008.01
-
-3002
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-13.009.00
-
-3002
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-13.009.01
-
-3002
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-10.0
-
-Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Positiva.
-
-13.010.00
-
-3005.10.10
-
-38,24%
-
-60,86%
-
-55,83%
-
-47,46%
-
-10.1
-
-Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Negativa.
-
-13.010.01
-
-3005.10.10
-
-33,05%
-
-54,82%
-
-49,98%
-
-41,92%
-
-6.0
-
-7.0
-
-7.1
-
-8.0
-
-8.1
-
-9.0
-
-9.1
-
-11.0
-
-12.0
-
-13.0 REVOGAD O PELO DECRETO 23783, DE 01.04.19 – EFEITOS A PARTIR DE 01.04.19 14.0 15.0 16.0
-
-Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas - Lista Neutra.
-
-13.011.00
-
-3005
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-Luvas cirúrgicas e luvas de procedimento – neutra (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-13.012.00
-
-4015.12.00 4015.19.00
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-Redação original: Luvas cirúrgicas e luvas de procedimento - neutra.
-
-13.012.00
-
-4015.11.00 4015.19.00
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-Preservativo - neutra.
-
-13.013.00
-
-4014.10.00
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-13.014.00
-
-9018.31
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-13.015.00
-
-9018.32.1 3926.90.90 9018.90.99
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-41,34%
-
-64,47%
-
-59,33%
-
-50,76%
-
-Seringas, mesmo com agulhas neutra. Agulhas para seringas - neutra. Contraceptivos (dispositivos intra-uterinos - DIU) - neutra.
-
-13.016.00
-
-TABELA XVI PNEUMÁTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA
-
-ITEM
-
-DESCRIÇÃO
-
-CEST
-
-NCM/SH MVA ORIGINAL
-
-MVA AJUSTADA 4%
-
-REVOGADO PELO DEC. 28385/23 – CONV. ICMS 106/23 – EFEITOS A PARTIR DE 1º/09/23 – Pneus novos, dos tipos 1.0 16.001.00 4011.10.00 utilizados em automóveis de passageiros (incluídos os veículos de uso misto camionetas e os automóveis de corrida). REVOGADO PELO DEC. 28385/23 – CONV. ICMS 106/23 – EFEITOS A 2.0 16.002.00 4011 PARTIR DE 1º/09/23 – Pneus novos, dos tipos utilizados em caminhões
-
-7%
-
-12%
-
-42%
-
-65,24% 60,07% 51,47%
-
-32%
-
-53,60% 48,80% 40,80%
-
-MVA CORRIGIDA ALCGM
-
-(inclusive para os fora-deestrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pácarregadeira.
-
-3.0
-
-Pneus novos para motocicletas (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24) Redação original: Pneus novos para motocicletas.
-
-16.003.00 4011.40.00
-
-50%
-
-78,88% 73,29% 63,98%
-
-16.003.00
-
-60%
-
-86,18% 80,6% 70,67%
-
-32%
-
-53,60% 48,80% 40,80%
-
-30%
-
-55,03% 50,19% 42,11%
-
-4011.40.00
-
-REVOGADO PELO DEC. 28385/23 – CONV. ICMS 106/23 – EFEITOS A PARTIR DE 1º/09/23 – 4.0 16.004.00 4011 Outros tipos de pneus novos, exceto os itens classificados no CEST 16.005.00. Pneus novos de borracha dos tipos utilizados em bicicletas 16.005.00 4011.50.00 (NR dada pelo Dec. 29048/24 – efeitos a 5.0 partir de 12.01.24) 16.005.00
-
-4011.50.00
-
-35%
-
-REVOGADO PELO DEC. 28385/23 – CONV. ICMS 106/23 – EFEITOS A PARTIR DE 1º/09/23 – 7.0 16.007.00 Protetores de Borracha, exceto os itens classificados no CEST 16.007.01.
-
-4012.90
-
-45%
-
-4012.90
-
-30%
-
-Redação original: Pneus novos de borracha dos tipos utilizados em bicicletas.
-
-Protetores de borracha para 16.007.01 bicicletas (NR dada pelo Dec. 29048/24 – efeitos a 7.1 partir de 12.01.24) Redação original: Protetores de borracha para bicicletas
-
-16.007.01
-
-4012.90
-
-35%
-
-REVOGADO PELO DEC. 28385/23 – CONV. ICMS 106/23 – EFEITOS A 8.0 16.008.00 PARTIR DE 1º/09/23 – Câmaras de ar de borracha, exceto os itens
-
-4013
-
-45%
-
-86,34%
-
-61,49%
-
-68,72% 63,45% 54,66%
-
-55,03% 50,19% 42,11%
-
-68,73% 63,45% 54,67%
-
-61,49%
-
-classificados no CEST 16.009.00. Câmaras de ar de borracha dos tipos utilizados em 16.009.00 4013.20.00 bicicletas (NR dada pelo Dec. 29048/24 – efeitos a 9.0 partir de 12.01.24) Redação original: Câmaras de 16.009.00 ar de borracha dos tipos utilizados em bicicletas.
-
-55,03% 50,19% 42,11%
-
-30%
-
-4013.20.00
-
-61,49%
-
-35%
-
-TABELA XVII PRODUTOS ALIMENTÍCIOS
-
-ITEM
-
-DESCRIÇÃO
-
-CEST
-
-MVA MVA AJUSTADA MVA NCM/SH CORRIGIDA ORIGINAL 4% 7% 12% ALCGM
-
-12.0 REVOGADO PELO Leite em pó, DECRETO 0402.1 blocos ou grânulos, 23783, DE 17.012.00 0402.2 exceto creme de 01.04.19 – 0402.9 leite. EFEITOS A PARTIR DE 01.04.19 Leite “Longa Vida” (UHT “Ultra High Temperature”), em recipiente de conteúdo inferior 0401.10.10 17.016.00 16.0 ou igual a 2 0401.20.10 litros. (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-16.0
-
-Redação anterior: Leite “Longa Vida” (UHT - “Ultra High 0401.10.10 Temperature”), em 17.016.00 recipiente de 0401.20.10 conteúdo inferior ou igual a 2 litros. (AC pelo Dec. 25368/20 – efeitos a partir de 1º.09.20) 17.016.00 0401.10.10 0401.20.10 Leite “longa vida” (UHT - “Ultra High Temperature”), em
-
-15%
-
-28,40%
-
-53,12% 48,34% 40,36%
-
-28,4%
-
-49,41% 44,74% 36,96%
-
-15%
-
-33,82% 29,64% 22,67%
-
-59,50%
-
-recipiente de conteúdo inferior ou igual a 2 litros. REVOGADO PELO DECRETO 23783, DE 01.04.19 – EFEITOS A PARTIR DE 01.04.19
-
-16.1
-
-16.1
-
-Leite “Longa Vida” (UHT “Ultra High Temperature”), em recipiente de conteúdo superior 0401.10.10 a 2 litros e inferior 17.016.01 0401.20.10 ou igual a 5 litros. (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24) Leite “Longa Vida” (UHT - “Ultra High Temperature”), em recipiente de conteúdo superior a 2 litros e inferior ou igual a 5 litros. (AC pelo Dec. 25368/20 – 0401.10.10 efeitos a partir de 17.016.01 1º.09.20) 0401.20.10 Leite “longa vida” (UHT - “Ultra High Temperature”), em recipiente de 17.016.01 0401.10.10 0401.20.10 conteúdo superior a 2 litros e inferior ou igual a 5 litros. REVOGADO PELO DECRETO 23783, DE 01.04.19 – EFEITOS A PARTIR DE 01.04.19
-
-17.0 REVOGADO PELO DECRETO Leite em recipiente 23783, DE de conteúdo inferior 17.017.00 01.04.19 – ou igual a 1 litro. EFEITOS A PARTIR DE 01.04.19 17.1 REVOGADO PELO Leite em recipiente DECRETO de conteúdo superior 17.017.01 23783, DE a 1 litro e inferior ou 01.04.19 – igual a 5 litros. EFEITOS A PARTIR DE
-
-28,40%
-
-28,4%
-
-15%
-
-53,12% 48,34% 40,36%
-
-49,41%
-
-33,82%
-
-44,74% 36,96%
-
-29,64% 22,67%
-
-0401.40.10 0401.50.10
-
-15%
-
-33,82% 29,64% 22,67%
-
-0401.40.10 0401.50.10
-
-15%
-
-33,82% 29,64% 22,67%
-
-59,50%
-
-01.04.19 18.0 REVOGADO PELO Leite do tipo DECRETO pasteurizado em 23783, DE recipiente de 17.018.00 01.04.19 – conteúdo inferior ou EFEITOS A igual a 1 litro. PARTIR DE 01.04.19 18.1 REVOGADO Leite do tipo PELO pasteurizado em DECRETO recipiente de 23783, DE 17.018.01 conteúdo superior a 1 01.04.19 – litro e inferior ou EFEITOS A igual a 5 litros. PARTIR DE 01.04.19 19.0 Creme de leite, em REVOGADO recipiente de PELO conteúdo inferior ou DECRETO igual a 1 kg 17.019.00 23783, DE (AC pelo Dec. 01.04.19 – 23129, de 20.08.18 – EFEITOS A efeitos a partir de PARTIR DE 22.08.18) 01.04.19 19.1 Creme de leite, em REVOGADO recipiente de PELO conteúdo superior a 1 DECRETO kg 17.019.01 23783, DE (AC pelo Dec. 01.04.19 – 23129, de 20.08.18 – EFEITOS A efeitos a partir de PARTIR DE 22.08.18) 01.04.19 19.2 REVOGADO PELO Outros cremes de DECRETO leite, em recipiente 23783, DE 17.019.02 de conteúdo inferior 01.04.19 – ou igual a 1 kg. EFEITOS A PARTIR DE 01.04.19
-
-44.0
-
-44.1
-
-44.2
-
-0401.10.90 0401.20.90
-
-15%
-
-33,82% 29,64% 22,67%
-
-0401.10.90 0401.20.90
-
-15%
-
-33,82% 29,64% 22,67%
-
-0401.40.2 0402.21.30 0402.29.30 0402.9
-
-15%
-
-0401.40.2 0402.21.30 0402.29.30 0402.9
-
-15%
-
-0401.10 0401.20 0401.50 0402.10 0402.29.20
-
-15%
-
-Farinha de trigo especial, em embalagem 17.044.00 1101.00.10 50% inferior ou igual a 1 kg. Farinha de trigo especial, em embalagem 17.044.01 1101.00.10 100% superior a 1 kg e inferior a 5 kg. Farinha de trigo especial, em 17.044.02 1101.00.10 100% embalagem igual a 5 kg.
-
-44.3
-
-44.4
-
-Farinha de trigo especial, em embalagem 17.044.03 1101.00.10 100% superior a 5 kg e inferior ou igual a 25 kg. Farinha de trigo especial, em embalagem superior a 25 kg e inferior ou igual a 50 kg. (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22) Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida 17.044.04 1101.00.10 por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: Farinha de trigo 17.044.04 especial, em 17.044.00 embalagem superior a 25 kg e inferior ou igual a 50 kg. Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já tributados por ocasião de sua saída.
-
-1101.00.10
-
-100%
-
-100%
-
-44.5
-
-44.6
-
-44.7
-
-Farinha de trigo comum, em 17.044.05 1101.00.10 embalagem igual 100% a 5 kg. Farinha de trigo comum, em embalagem 17.044.06 1101.00.10 100% superior a 5 kg e inferior ou igual a 25 kg. Farinha de trigo comum, em embalagem superior a 25 kg e inferior ou igual a 50 kg. (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22) Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de 17.044.07 1101.00.10 100% pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: Farinha de trigo comum, em embalagem superior 17.044.07 1101.00.10 a 25 kg e inferior ou igual a 50 kg. Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e
-
-100%
-
-outros, os quais se consideram já tributados por ocasião de sua saída.
-
-44.8
-
-44.9
-
-Farinha de trigo doméstica especial, em embalagem 17.044.08 1101.00.10 100% superior a 5 kg e inferior e igual a 10 kg. Farinha de trigo doméstica com fermento, em embalagem 17.044.09 1101.00.10 100% superior a 5 kg e inferior e igual a 10 kg.
-
-Farinha de trigo especial, em embalagem superior a 50 kg. (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22)
-
-44.10
-
-Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de 17.044.10 1101.00.10 100% pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: Farinha de trigo especial, em embalagem superior a 50 kg. Nota 1: O disposto 17.044.10 1101.00.10 neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já tributados por ocasião de sua saída.
-
-44.11
-
-44.12
-
-100%
-
-Farinha de trigo comum, em embalagem 17.044.11 1101.00.10 50% inferior ou igual a 1 kg. Farinha de trigo comum, em 17.044.12 1101.00.10 100% embalagem
-
-superior a 1 kg e inferior a 5 kg. Farinha de trigo comum, em embalagem superior a 50 kg. (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22)
-
-44.13
-
-Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e 17.044.13 1101.00.10 100% estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: 17.044.13 1101.00.10 Farinha de trigo comum, em embalagem superior a 50 kg. Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já tributados por ocasião de sua saída.
-
-44.14
-
-100%
-
-Farinha de trigo doméstica especial, em 17.044.14 1101.00.10 50% embalagem inferior ou igual a 1 kg.
-
-44.15
-
-44.16
-
-44.17
-
-44.18
-
-44.19
-
-44.20
-
-44.21
-
-44.22
-
-44.23
-
-44.24
-
-44.25
-
-Farinha de trigo doméstica especial, em 17.044.15 1101.00.10 100% embalagem superior a 1 kg e inferior a 5 kg. Farinha de trigo doméstica especial, em 17.044.16 1101.00.10 100% embalagem igual a 5 kg. Farinha de trigo doméstica especial, em 17.044.17 1101.00.10 100% embalagem superior a 10 kg. Farinha de trigo doméstica com fermento, em 17.044.18 1101.00.10 50% embalagem inferior ou igual a 1 kg. Farinha de trigo doméstica com fermento, em 17.044.19 1101.00.10 100% embalagem superior a 1 kg e inferior a 5 kg. Farinha de trigo doméstica com fermento, em 17.044.20 1101.00.10 100% embalagem igual a 5 kg. Farinha de trigo doméstica com fermento, em 17.044.21 1101.00.10 100% embalagem superior a 10 kg. Outras farinhas de trigo, em embalagem 17.044.22 1101.00.10 50% inferior ou igual a 1 kg. Outras farinhas de trigo, em embalagem 17.044.23 1101.00.10 100% superior a 1 kg e inferior a 5 kg. Outras farinhas de trigo, em 17.044.24 1101.00.10 100% embalagem igual a 5 kg. Outras farinhas de trigo, em 17.044.25 1101.00.10 100% embalagem
-
-44.26
-
-superior a 5 kg e inferior ou igual a 25 kg. Outras farinhas de trigo, em embalagem superior a 25 kg e inferior ou igual a 50 kg. (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22) Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e 17.044.26 1101.00.10 100% estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: Outras farinhas de 17.044.26 1101.00.10 trigo, em embalagem superior a 25 kg e inferior ou igual a 50 kg. Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já tributados por ocasião de sua saída.
-
-100%
-
-Outras farinhas de trigo, em embalagem superior a 50 kg. (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22)
-
-44.27
-
-Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que 17.044.27 1101.00.10 100% destinada à fabricação de pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: Outras farinhas de trigo, em embalagem superior a 50 kg. Nota 1: O disposto neste item aplica-se 17.044.27 1101.00.10 também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já tributados por ocasião de sua saída.
-
-100%
-
-Farinha de mistura de trigo com centeio (méteil) (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22)
-
-45.0
-
-Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, 17.045.00 1101.00.20 100% confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: 17.045.00 1101.00.20 Farinha de mistura de trigo com centeio (méteil) Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já tributados por ocasião de sua saída.
-
-46.0
-
-46.1
-
-100%
-
-Misturas e preparações para 1901.20.00 bolos, em 17.046.00 35% 1901.90.90 embalagem inferior a 5 kg. Misturas e preparações para 1901.20.00 bolos, em 17.046.01 35% 1901.90.90 embalagem igual a 5 kg.
-
-46.2
-
-46.3
-
-Misturas e preparações para bolos, em 17.046.0 1901.20.00 embalagem 35% 2 1901.90.90 superior a 5 kg e inferior ou igual a 25 kg. Misturas e preparações para bolos, em embalagem superior a 25 kg e inferior ou igual a 50 kg. (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22) Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida 1901.20.00 por panificadora, 100% confeitaria e 17.046.03 1901.90.90 estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: Misturas e 1901.20.00 preparações para 17.046.03 1901.90.90 bolos, em embalagem superior a 25 kg e inferior ou igual a 50 kg. Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já
-
-100%
+(NR dada pelo Dec. 28385/23 – efeitos a partir de 1º.09.23).
+
+| ITEM | DESCRIÇÃO | CEST | NCM/SH | MVA ORIGINAL | MVA AJUSTADA |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | 4% | 7% | 12% |
+| 1.0 | Aperitivos, amargos, bitter e similares. | 02.001.00 | 2205 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 2.0 | Batida e similares | 02.002.00 | 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 3.0 | Bebida ice | 02.003.00 | 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 4.0 | Cachaça e aguardentes | 02.004.00 | 2207.202208.40.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 5.0 | Catuaba e similares | 02.005.00 | 2205 2206.00.90 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 6.0 | Conhaque, brandy e similares | 02.006.00 | 2208.20.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 7.0 | Cooler | 02.007.00 | 2206.00.90 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 8.0 | Gim (gin) e genebra | 02.008.00 | 2208.50.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 9.0 | Jurubeba e similares | 02.009.00 | 2205 2206.00.90 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 10.0 | Licores e similares | 02.010.00 | 2208.70.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 11.0 | Pisco | 02.011.00 | 2208.20.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 12.0 | Rum | 02.012.00 | 2208.40.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 13.0 | Saquê | 02.013.00 | 2206.00.90 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 14.0 | Steinhaeger | 02.014.00 | 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 15.0 | Tequila | 02.015.00 | 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 16.0 | Uísque | 02.016.00 | 2208.30 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 17.0 | Vermute e similares | 02.017.00 | 2205 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 18.0 | Vodka | 02.018.00 | 2208.60.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 19.0 | Derivados de vodka | 02.019.00 | 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 20.0 | Arak | 02.020.00 | 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 21.0 | Aguardente vínica / grappa | 02.021.00 | 2208.20.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 22.0 | Sidra e similares | 02.022.00 | 2206.00.10 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 23.0 | Sangrias e coqueteis | 02.023.00 | 2205 2206.00.90 2208.90.00 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 24.0 | REVOGADO PELO DECRETO 31963/26 - EFEITOS A PARTIR DE 1º.09.2026 - Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool, mostos de uvas | 02.024.00 | 2204 | 53,63% |  | 134,10%126,78%114,59% |  |
+| 999.0 | Outras bebidas alcoólicas não especificadas nos | 02.999.00 | 2205 2206 2207 | 53,63% |  | 134,10%126,78%114,59% |  |
+
+|  | itens anteriores |  | 2208 |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+Redação anterior:
+
+TABELA III BEBIDAS ALCOÓLICAS, EXCETO CERVEJA E CHOPE (NR dada pelo Dec. 27919, de 14.02.23 – efeitos a partir de 01.03.23).
+
+| ITEM | DESCRIÇÃO | CEST | NCM/SH | MVA ORIGINAL | MVA AJUSTADA |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | 4% | 7% | 12% |
+| 1.0 | Aperitivos, amargos, bitter e similares. | 02.001.00 | 2205 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 2.0 | Batida e similares | 02.002.00 | 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 3.0 | Bebida ice | 02.003.00 | 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 4.0 | Cachaça e aguardentes | 02.004.00 | 2207.20 2208.40.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 5.0 | Catuaba e similares | 02.005.00 | 2205 2206.00.90 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 6.0 | Conhaque, brandy e similares | 02.006.00 | 2208.20.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 7.0 | Cooler | 02.007.00 | 2206.00.90 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 8.0 | Gim (gin) e genebra | 02.008.00 | 2208.50.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 9.0 | Jurubeba e similares | 02.009.00 | 2205 2206.00.90 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 10.0 | Licores e similares | 02.010.00 | 2208.70.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 11.0 | Pisco | 02.011.00 | 2208.20.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 12.0 | Rum | 02.012.00 | 2208.40.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 13.0 | Saquê | 02.013.00 | 2206.00.90 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 14.0 | Steinhaeger | 02.014.00 | 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 15.0 | Tequila | 02.015.00 | 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 16.0 | Uísque | 02.016.00 | 2208.30 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 17.0 | Vermute e similares | 02.017.00 | 2205 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 18.0 | Vodka | 02.018.00 | 2208.60.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 19.0 | Derivados de vodka | 02.019.00 | 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 20.0 | Arak | 02.020.00 | 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 21.0 | Aguardente vínica / grappa | 02.021.00 | 2208.20.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 22.0 | Sidra e similares | 02.022.00 | 2206.00.10 | 71,70% | 161,64% | 153,46% | 139,83% |
+| 23.0 | Sangrias e coqueteis | 02.023.00 | 2205 2206.00.90 2208.90.00 | 71,70% | 161,64% | 153,46% | 139,83% |
+
+| 24.0 | Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool, mostos de uvas | 02.024.00 | 2204 | 71,70% | 161,64% | 153,46% | 139,83% |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 999.0 | Outras bebidas alcoólicas não especificadas nos itens anteriores | 02.999.00 | 2205 2206 2207 2208 | 71,70% | 161,64% | 153,46% | 139,83% |
+
+Redação original:
+
+TABELA III BEBIDAS ALCOÓLICAS, EXCETO CERVEJA E CHOPE
+
+|  |  |  |  |  | MVA AJUSTADA |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH | MVA ORIGINAL |  |  |  |
+|  |  |  |  |  | 4% | 7% | 12% |
+|  | Aperitivos, amargos, |  | 2205 |  |  |  |  |
+| 1.0 |  | 02.001.00 |  | 30% |  |  |  |
+|  | bitter e similares. |  | 2208.90.00 |  |  |  |  |
+| 2.0 | Batida e similares. | 02.002.00 | 2208.90.00 | 30% |  |  |  |
+| 3.0 | Bebida ice | 02.003.00 | 2208.90.00 | 30% |  |  |  |
+|  |  |  | 2207.20 |  |  |  |  |
+| 4.0 | Cachaça e aguardentes | 02.004.00 |  | 30% |  |  |  |
+|  |  |  | 2208.40.00 |  |  |  |  |
+|  |  |  | 2205 |  |  |  |  |
+| 5.0 | Catuaba e similares | 02.005.00 | 2206.00.90 | 30% |  |  |  |
+|  |  |  | 2208.90.00 |  |  |  |  |
+|  | Conhaque, brandy e |  |  |  |  |  |  |
+| 6.0 |  | 02.006.00 | 2208.20.00 | 30% |  |  |  |
+|  | similares |  |  |  |  |  |  |
+|  |  |  | 2206.00.90 |  |  |  |  |
+| 7.0 | Cooler | 02.007.00 |  | 30% |  |  |  |
+|  |  |  | 2208.90.00 |  |  |  |  |
+| 8.0 | Gim (gin) e genebra | 02.008.00 | 2208.50.00 | 30% |  |  |  |
+|  |  |  | 2205 |  |  |  |  |
+| 9.0 | Jurubeba e similares | 02.009.00 | 2206.00.90 | 30% |  |  |  |
+|  |  |  | 2208.90.00 |  |  |  |  |
+| 10.0 | Licores e similares | 02.010.00 | 2208.70.00 | 30% |  |  |  |
+| 11.0 | Pisco | 02.011.00 | 2208.20.00 | 30% |  |  |  |
+| 12.0 | Rum | 02.012.00 | 2208.40.00 | 30% |  |  |  |
+| 13.0 | Saquê | 02.013.00 | 2206.00.90 | 30% |  |  |  |
+| 14.0 | Steinhaeger | 02.014.00 | 2208.90.00 | 30% |  |  |  |
+| 15.0 | Tequila | 02.015.00 | 2208.90.00 | 30% |  |  |  |
+| 16.0 | Uísque | 02.016.00 | 2208.30 | 30% |  |  |  |
+| 17.0 | Vermute e similares | 02.017.00 | 2205 | 30% |  |  |  |
+| 18.0 | Vodka | 02.018.00 | 2208.60.00 | 30% |  |  |  |
+| 19.0 | Derivados de vodka | 02.019.00 | 2208.90.00 | 30% |  |  |  |
+| 20.0 | Arak | 02.020.00 | 2208.90.00 | 30% |  |  |  |
+|  | Aguardente vínica / |  |  |  |  |  |  |
+| 21.0 |  | 02.021.00 | 2208.20.00 | 30% |  |  |  |
+|  | grappa |  |  |  |  |  |  |
+| 22.0 | Sidra e similares | 02.022.00 | 2206.00.10 | 30% |  |  |  |
+|  |  |  | 2205 |  |  |  |  |
+| 23.0 | Sangrias e coqueteis | 02.023.00 | 2206.00.90 | 30% |  |  |  |
+|  |  |  | 2208.90.00 |  |  |  |  |
+|  | Vinhos de uvas frescas, |  |  |  |  |  |  |
+|  | incluindo os vinhos |  |  |  |  |  |  |
+| 24.0 |  | 02.024.00 | 2204 | 30% |  |  |  |
+|  | enriquecidos com álcool, |  |  |  |  |  |  |
+|  | mostos de uvas. |  |  |  |  |  |  |
+|  |  |  | 2205 |  |  |  |  |
+|  | Outras bebidas alcoólicas |  |  |  |  |  |  |
+|  |  |  | 2206 |  |  |  |  |
+| 999.0 | não especificadas nos | 02.999.00 |  | 30% |  |  |  |
+|  |  |  | 2207 |  |  |  |  |
+|  | itens anteriores. |  |  |  |  |  |  |
+|  |  |  | 2208 |  |  |  |  |
+
+| TABELA IV |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CERVEJAS, CHOPES, REFRIGERANTES, ÁGUAS E OUTRAS BEBIDAS |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | MVA ORIGINAL |  | MVA AJUSTADA |  |  |  |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  |  |  |
+|  |  |  |  | Atacado | Indústria | 4% | 7% | 12% |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |  |
+|  | DEC. 25955/21 – |  |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |  |
+|  | DE 29/12/2020 – |  |  |  |  |  |  |  |  |
+|  | CONV. ICMS 150/20 - |  |  |  |  |  |  |  |  |
+| 1.0 | Água mineral, gasosa | 03.001.00 | 2201.10.00 | 170% | 250% |  |  |  |  |
+|  | ou não, ou potável, |  |  |  |  |  |  |  |  |
+|  | naturais, em garrafa de |  |  |  |  |  |  |  |  |
+|  | vidro, retornável ou |  |  |  |  |  |  |  |  |
+|  | não, com capacidade de |  |  |  |  |  |  |  |  |
+|  | até 500 ml. |  |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |  |
+|  | DEC. 25955/21 – |  |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |  |
+|  | DE 29/12/2020 – |  |  |  |  |  |  |  |  |
+|  | CONV. ICMS 150/20 |  |  |  |  |  |  |  |  |
+|  | Água mineral, gasosa |  |  |  |  |  |  |  |  |
+|  | ou não, ou potável, |  |  |  |  |  |  |  |  |
+| 2.0 |  | 03.002.00 | 2201.10.00 | 70% | 100% |  |  |  |  |
+|  | naturais, em |  |  |  |  |  |  |  |  |
+|  | embalagem com |  |  |  |  |  |  |  |  |
+|  | capacidade igual ou |  |  |  |  |  |  |  |  |
+|  | superior a 5.000 ml, |  |  |  |  |  |  |  |  |
+|  | exceto as classificadas |  |  |  |  |  |  |  |  |
+|  | no CEST 03.024.00 e |  |  |  |  |  |  |  |  |
+|  | 03.025.00 |  |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Água |  |  |  |  |  |  |  |  |
+|  | mineral, gasosa ou não, |  |  |  |  |  |  |  |  |
+|  | ou potável, naturais, em | 03.003.00 | 2201.10.00 | 100% | 140% |  |  |  |  |
+|  | embalagem de vidro |  |  |  |  |  |  |  |  |
+|  | descartável (NR dada |  |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |  |
+| 3.0 |  |  |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |  |
+|  | Redação original: Água |  |  |  |  |  |  |  |  |
+|  | mineral, gasosa ou não, ou |  |  |  |  |  |  |  |  |
+|  | potável, naturais, em |  |  |  |  |  |  |  |  |
+|  | embalagem de vidro, não |  |  |  |  |  |  |  |  |
+|  | retornável, com capacidade |  |  |  |  |  |  |  |  |
+|  | de até 300 ml. |  |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |  |
+| 3.1 | EFEITOS A PARTIR | 03.003.01 | 2201.10.00 | 100% | 140% |  |  |  |  |
+|  | DE 1º/10/23 – Água |  |  |  |  |  |  |  |  |
+|  | mineral, gasosa ou não, |  |  |  |  |  |  |  |  |
+
+|  | ou potável, naturais, |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | adicionadas de sais, em |  |  |  |  |  |  |  |
+|  | embalagem de vidro |  |  |  |  |  |  |  |
+|  | descartável (AC pelo |  |  |  |  |  |  |  |
+|  | Dec. 25955/21 – efeitos |  |  |  |  |  |  |  |
+|  | a partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 25955/21 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 29/12/2020 – |  |  |  |  |  |  |  |
+| 4.0 | CONV. ICMS 150/20 | 03.004.00 | 2201.10.00 | 70% | 120% |  |  |  |
+|  | Água mineral, gasosa |  |  |  |  |  |  |  |
+|  | ou não, ou potável, |  |  |  |  |  |  |  |
+|  | naturais, em garrafa |  |  |  |  |  |  |  |
+|  | plástica de 1.500 ml. |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Água |  |  |  |  |  |  |  |
+|  | mineral, gasosa ou não, |  |  |  |  |  |  |  |
+|  | ou potável, naturais, em |  |  |  |  |  |  |  |
+|  |  | 03.005.00 | 2201.10.00 | 100% | 140% |  |  |  |
+|  | copo plástico |  |  |  |  |  |  |  |
+|  | descartável (NR dada |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+| 5.0 |  |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Redação original: Água |  |  |  |  |  |  |  |
+|  | mineral, gasosa ou não, ou |  |  |  |  |  |  |  |
+|  | potável, naturais, em copos |  |  |  |  |  |  |  |
+|  | plásticos e embalagem |  |  |  |  |  |  |  |
+|  | plástica com capacidade de |  |  |  |  |  |  |  |
+|  | até 500 ml. |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Água |  |  |  |  |  |  |  |
+|  | mineral, gasosa ou não, |  |  |  |  |  |  |  |
+|  | ou potável, naturais, |  |  |  |  |  |  |  |
+| 5.1 |  | 03.005.01 | 2201.10.00 | 100% | 140% |  |  |  |
+|  | adicionadas de sais, em |  |  |  |  |  |  |  |
+|  | copo plástico |  |  |  |  |  |  |  |
+|  | descartável (AC pelo |  |  |  |  |  |  |  |
+|  | Dec. 25955/21 – efeitos |  |  |  |  |  |  |  |
+|  | a partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Água |  |  |  |  |  |  |  |
+| 5.2 |  | 03.005.02 | 2201.10.00 | 100% | 140% |  |  |  |
+|  | mineral, gasosa ou não, |  |  |  |  |  |  |  |
+|  | ou potável, naturais, em |  |  |  |  |  |  |  |
+|  | jarra descartável (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Água |  |  |  |  |  |  |  |
+|  | mineral, gasosa ou não, |  |  |  |  |  |  |  |
+|  | ou potável, naturais, |  |  |  |  |  |  |  |
+| 5.3 |  | 03.005.03 | 2201.10.00 | 100% | 140% |  |  |  |
+|  | adicionadas de sais, em |  |  |  |  |  |  |  |
+|  | jarra descartável (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Água |  |  |  |  |  |  |  |
+|  | mineral, gasosa ou não, |  |  |  |  |  |  |  |
+| 5.4 | ou potável, naturais, em | 03.005.04 | 2201.10.00 | 100% | 140% |  |  |  |
+|  | demais embalagens |  |  |  |  |  |  |  |
+|  | descartáveis (AC pelo |  |  |  |  |  |  |  |
+|  | Dec. 25955/21 – efeitos |  |  |  |  |  |  |  |
+|  | a partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Água |  |  |  |  |  |  |  |
+|  | mineral, gasosa ou não, |  |  |  |  |  |  |  |
+|  | ou potável, naturais, |  |  |  |  |  |  |  |
+| 5.5 |  | 03.005.05 | 2201.10.00 | 100% | 140% |  |  |  |
+|  | adicionadas de sais, em |  |  |  |  |  |  |  |
+|  | demais embalagens |  |  |  |  |  |  |  |
+|  | descartáveis (AC pelo |  |  |  |  |  |  |  |
+|  | Dec. 25955/21 – efeitos |  |  |  |  |  |  |  |
+|  | a partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Outras |  |  |  |  |  |  |  |
+|  | águas minerais, gasosa | 03.006.00 | 2201 | 70% | 140% |  |  |  |
+|  | ou não, ou potável, |  |  |  |  |  |  |  |
+|  | naturais; exceto as |  |  |  |  |  |  |  |
+|  | classificadas no CEST |  |  |  |  |  |  |  |
+| 6.0 |  |  |  |  |  |  |  |  |
+|  | 03.003.00, 03.003.01, |  |  |  |  |  |  |  |
+|  | 03.005.00, 03.005.01 a |  |  |  |  |  |  |  |
+|  | 03.005.05, 03.024.00 e |  |  |  |  |  |  |  |
+|  | 03.025.00 (NR dada |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de | 03.006.00 | 2201.10.00 | 70% | 140% |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+
+|  | Redação original: Outras |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | águas minerais, potáveis ou |  |  |  |  |  |  |  |
+|  | naturais, gasosas ou não, |  |  |  |  |  |  |  |
+|  | inclusive gaseificadas, |  |  |  |  |  |  |  |
+|  | exceto as classificadas no |  |  |  |  |  |  |  |
+|  | CEST 03.024.00 e 03.025.00 |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Água |  |  |  |  |  |  |  |
+|  | aromatizada |  |  |  |  |  |  |  |
+|  | artificialmente, exceto |  |  |  |  |  |  |  |
+|  | os refrescos e |  |  |  |  |  |  |  |
+|  | refrigerantes (NR dada |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+| 7.0 | efeitos a partir de | 03.007.00 | 2202.10.00 | 70% | 140% |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Redação original: Águas |  |  |  |  |  |  |  |
+|  | minerais, potáveis ou |  |  |  |  |  |  |  |
+|  | naturais, gasosas ou não, |  |  |  |  |  |  |  |
+|  | inclusive gaseificadas ou |  |  |  |  |  |  |  |
+|  | aromatizadas artificialmente, |  |  |  |  |  |  |  |
+|  | exceto os refrescos e |  |  |  |  |  |  |  |
+|  | refrigerantes. |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – Outras |  |  |  |  |  |  |  |
+|  | águas minerais, gasosa |  |  |  |  |  |  |  |
+|  | ou não, ou potável, |  |  |  |  |  |  |  |
+|  | naturais, inclusive |  |  |  |  |  |  |  |
+|  | gaseificadas ou |  |  |  |  |  |  |  |
+|  | aromatizadas |  |  |  |  |  |  |  |
+|  | artificialmente, exceto |  |  |  |  |  |  |  |
+| 8.0 | os refrescos e | 03.008.00 | 2202.99.00 | 70% | 140% |  |  |  |
+|  | refrigerantes (NR dada |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Redação original: Outras |  |  |  |  |  |  |  |
+|  | águas minerais, potáveis ou |  |  |  |  |  |  |  |
+|  | naturais, gasosas ou não, |  |  |  |  |  |  |  |
+|  | inclusive gaseificadas ou |  |  |  |  |  |  |  |
+|  | aromatizadas artificialmente. |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR | 03.010.00 | 2202.10.00 | 40% | 140% |  |  |  |
+|  | DE 1º/10/23 – |  | 2202.99.00 |  |  |  |  |  |
+| 10.0 |  |  |  |  |  |  |  |  |
+|  | Refrigerante em vidro |  |  |  |  |  |  |  |
+|  | descartável (NR dada | 03.010.00 | 2202 | 40% | 140% |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Refrigerante em garrafa com |  |  |  |  |  |  |  |
+|  | capacidade igual ou superior |  |  |  |  |  |  |  |
+|  | a 600 ml, exceto os |  |  |  |  |  |  |  |
+|  | classificados no CEST |  |  |  |  |  |  |  |
+|  | 03.011.01 |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – |  |  |  |  |  |  |  |
+|  | Refrigerante em |  | 2202.10.00 |  |  |  |  |  |
+| 10.1 |  | 03.010.01 |  | 40% | 140% |  |  |  |
+|  | embalagem pet (AC |  | 2202.99.00 |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 – |  |  |  |  |  |  |  |
+|  |  |  | 2202.10.00 |  |  |  |  |  |
+| 10.2 | Refrigerante em lata | 03.010.02 |  | 40% | 140% |  |  |  |
+|  |  |  | 2202.99.00 |  |  |  |  |  |
+|  | (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 25955/21 – efeitos a |  |  |  |  |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 26361/21 – efeitos |  |  |  |  |  |  |  |
+|  | a partir de 1º.06.21 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 74/21 - |  |  |  |  |  |  |  |
+|  |  |  | 2202.10.00 |  |  |  |  |  |
+| 10.3 | Cápsula de refrigerante | 03.010.03 |  | 40% | 140% |  |  |  |
+|  |  |  | 2202.99.00 |  |  |  |  |  |
+|  | (AC pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. ICMS |  |  |  |  |  |  |  |
+|  | 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Demais |  |  |  |  |  |  |  |
+|  | refrigerantes, exceto os |  |  |  |  |  |  |  |
+|  | classificados no CEST | 03.011.00 | 2202.10.00 | 40% | 140% |  |  |  |
+|  | 03.010.00, 03.010.01, |  | 2202.99.00 |  |  |  |  |  |
+|  | 03.010.02 e 03.011.01 |  |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 26361/21 – efeitos a partir |  |  |  |  |  |  |  |
+| 11.0 |  |  |  |  |  |  |  |  |
+|  | de 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  |  |  | 2202.10.00 |  | 140% |  |  |  |
+|  | ICMS 74/21) | 03.011.00 |  |  |  |  |  |  |
+|  |  |  | 2202.99.00 | 40% |  |  |  |  |
+|  | Redação anterior: Demais refrigerantes, exceto os |  |  |  |  |  |  |  |
+|  | classificados no CEST |  |  |  |  |  |  |  |
+|  | 03.010.00, 03.010.01, |  |  |  |  |  |  |  |
+|  | 03.010.02, 03.010.03 e |  |  |  |  |  |  |  |
+|  | 03.011.01 (NR dada pelo |  | 2202 | 40% | 140% |  |  |  |
+|  | Dec. 25955/21 – efeitos a | 03.011.00 |  |  |  |  |  |  |
+|  | partir de 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Redação original: Demais |  |  |  |  |  |  |  |
+|  | refrigerantes, exceto os |  |  |  |  |  |  |  |
+|  | classificados no CEST |  |  |  |  |  |  |  |
+|  | 03.010.00 e 03.011.01 |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+| 11.1 | EFEITOS A PARTIR | 03.011.01 | 2202 | 40% | 140% |  |  |  |
+|  | DE 1º/10/23 - |  |  |  |  |  |  |  |
+|  | Espumantes sem álcool |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Xarope |  |  |  |  |  |  |  |
+|  | ou extrato concentrado |  |  |  |  |  |  |  |
+|  | destinados ao preparo | 03.012.0 | 2106.90.10 | 100% | 140% |  |  |  |
+|  | de refrigerante em |  |  |  |  |  |  |  |
+|  | máquina “pré-mix” ou |  |  |  |  |  |  |  |
+|  | “post-mix”, exceto o |  |  |  |  |  |  |  |
+|  | classificado no CEST |  |  |  |  |  |  |  |
+| 12.0 |  |  |  |  |  |  |  |  |
+|  | 03.012.01 (NR dada |  |  |  |  |  |  |  |
+|  | pelo Dec. 26361/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 74/21) | 03.012.00 | 2106.90.10 | 100% | 140% |  |  |  |
+|  | Redação original: Xarope ou |  |  |  |  |  |  |  |
+|  | extrato concentrado |  |  |  |  |  |  |  |
+|  | destinados ao preparo de |  |  |  |  |  |  |  |
+|  | refrigerante em máquina |  |  |  |  |  |  |  |
+|  | "pré-mix" ou "post-mix". |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Cápsula |  |  |  |  |  |  |  |
+| 12.1 | de refrigerante (AC | 03.012.01 | 2106.90.10 | 100% | 140% |  |  |  |
+|  | pelo Dec. 26361/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 74/21) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Bebidas |  |  |  |  |  |  |  |
+|  | energéticas em lata (NR |  |  |  |  |  |  |  |
+|  |  | 03.013.00 | 2106.90 | 40% | 140% |  |  |  |
+|  | dada pelo Dec. |  |  |  |  |  |  |  |
+|  |  |  | 2202.99.00 |  |  |  |  |  |
+| 13.0 | 25955/21 – efeitos a |  |  |  |  |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Redação original: Bebidas |  |  |  |  |  |  |  |
+|  | energéticas em embalagem |  |  |  |  |  |  |  |
+|  | com capacidade inferior a |  |  |  |  |  |  |  |
+|  | 600ml |  |  |  |  |  |  |  |
+| 13.1 | REVOGADO PELO | 03.013.01 | 2106.90 | 40% | 140% |  |  |  |
+
+|  | DEC. 28385/23 – |  | 2202.99.00 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Bebidas |  |  |  |  |  |  |  |
+|  | energéticas em |  |  |  |  |  |  |  |
+|  | embalagem pet (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Bebidas |  |  |  |  |  |  |  |
+|  |  |  | 2106.90 |  |  |  |  |  |
+| 13.2 | energéticas em vidro | 03.013.02 |  | 40% | 140% |  |  |  |
+|  |  |  | 2202.99.00 |  |  |  |  |  |
+|  | (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 25955/21 – efeitos a |  |  |  |  |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 25955/21 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 29/12/2020 – |  |  |  |  |  |  |  |
+|  |  |  | 2106.90 |  |  |  |  |  |
+| 14.0 | CONV. ICMS 150/20 | 03.014.00 |  | 40% | 140% |  |  |  |
+|  |  |  | 2202.99.00 |  |  |  |  |  |
+|  | Bebidas energéticas em |  |  |  |  |  |  |  |
+|  | embalagem com |  |  |  |  |  |  |  |
+|  | capacidade igual ou |  |  |  |  |  |  |  |
+|  | superior a 600ml |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Bebidas |  |  |  |  |  |  |  |
+|  | hidroeletrolíticas (NR |  |  |  |  |  |  |  |
+|  |  | 03.015.00 | 2106.90 |  |  |  |  |  |
+|  | dada pelo Dec. |  |  |  |  |  |  |  |
+|  |  |  |  | 40% | 140% |  |  |  |
+|  | 25955/21 – efeitos a |  | 2202.99.00 |  |  |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Redação original: Bebidas | 03.015.00 | 2106.90 |  |  |  |  |  |
+| 15.0 | hidroeletrolíticas em |  | 2202.99.00 |  |  |  |  |  |
+|  |  |  |  | 40% | 140% |  |  |  |
+|  | embalagem com capacidade |  |  |  |  |  |  |  |
+|  | inferior a 600ml |  |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 25851/21 – efeitos a partir |  |  |  |  |  |  |  |
+|  | de 1º.12.2020 – Conv. ICMS |  |  |  |  |  |  |  |
+|  |  |  | 2106.90 |  |  |  |  |  |
+|  | 120/20) |  |  | 40% | 140% |  |  |  |
+|  |  | 03.015.00 | 2202.99.00 |  |  |  |  |  |
+|  | Redação anterior: Bebidas |  |  |  |  |  |  |  |
+|  | hidroeletrolíticas |  |  |  |  |  |  |  |
+|  | (isotônicas) em embalagem |  |  |  |  |  |  |  |
+|  | com capacidade inferior a |  |  |  |  |  |  |  |
+|  | 600ml |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 25955/21 – |  |  |  |  |  |  |  |
+| 16.0 | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 29/12/2020 – |  |  |  |  |  |  |  |
+|  | CONV. ICMS 150/20 | 03.016.00 | 2106.90 | 40% | 140% |  |  |  |
+
+|  | Bebidas |  | 2202.99.00 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | hidroeletrolíticas em |  |  |  |  |  |  |  |
+|  | embalagem com |  |  |  |  |  |  |  |
+|  | capacidade igual ou |  |  |  |  |  |  |  |
+|  | superior a 600ml |  |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 25851/21 – efeitos a |  |  |  |  |  |  |  |
+|  |  | 03.016.00 | 2106.90 |  |  |  |  |  |
+|  | partir de 1º.12.2020 – |  |  |  |  |  |  |  |
+|  |  |  | 2202.99.00 | 40% | 140% |  |  |  |
+|  | Conv. ICMS 120/20) |  |  |  |  |  |  |  |
+|  | Redação anterior: Bebidas |  |  |  |  |  |  |  |
+|  | hidroeletrolíticas |  |  |  |  |  |  |  |
+|  | (isotônicas) em embalagem |  |  |  |  |  |  |  |
+|  | com capacidade igual ou |  |  |  |  |  |  |  |
+|  | superior a 600ml |  |  |  |  |  |  |  |
+|  | Cerveja em garrafa de |  |  |  |  |  |  |  |
+|  | vidro retornável (NR | 03.021.00 | 2203.00.00 | 70% | 140% |  |  |  |
+|  | dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 25955/21 – efeitos a |  |  |  |  |  |  |  |
+| 21.0 |  |  |  |  |  |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  |  | 03.021.00 | 2203.00.00 | 70% | 140% |  |  |  |
+|  | Redação original: Cerveja. |  |  |  |  |  |  |  |
+|  | Cerveja em garrafa de |  |  |  |  |  |  |  |
+|  | vidro descartável (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+| 21.1 |  | 03.021.01 | 2203.00.00 | 70% | 140% |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Cerveja em garrafa de |  |  |  |  |  |  |  |
+|  | alumínio (AC pelo Dec. |  |  |  |  |  |  |  |
+| 21.2 | 25955/21 – efeitos a | 03.021.02 | 2203.00.00 | 70% | 140% |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Cerveja em lata (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+| 21.3 | efeitos a partir de | 03.021.03 | 2203.00.00 | 70% | 140% |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Cerveja em barril (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+| 21.4 | efeitos a partir de | 03.021.04 | 2203.00.00 | 70% | 140% |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | Cerveja em embalagem |  |  |  |  |  |  |  |
+|  | PET (AC pelo Dec. |  |  |  |  |  |  |  |
+| 21.5 | 26361/21 – efeitos a | 03.021.05 | 2203.00.00 | 70% | 140% |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 74/21) |  |  |  |  |  |  |  |
+|  | Cerveja em outras |  |  |  |  |  |  |  |
+|  | embalagens (AC pelo |  |  |  |  |  |  |  |
+| 21.6 | Dec. 26361/21 – efeitos | 03.021.06 | 2203.00.00 | 70% | 140% |  |  |  |
+|  | a partir de 1º.06.2021 |  |  |  |  |  |  |  |
+|  | – Conv. ICMS 74/21) |  |  |  |  |  |  |  |
+
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  |  | 03.022.00 | 2202.91.00 | 70% | 140% |  |  |  |
+|  | DE 1º/10/23 - Cerveja |  |  |  |  |  |  |  |
+|  | sem álcool em garrafa |  |  |  |  |  |  |  |
+|  | de vidro retornável (NR |  |  |  |  |  |  |  |
+| 22.0 | dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 25955/21 – efeitos a |  |  |  |  |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  |  | 03.022.00 | 2202.91.00 | 70% | 140% |  |  |  |
+|  | Redação original: Cerveja |  |  |  |  |  |  |  |
+|  | sem álcool. |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Cerveja |  |  |  |  |  |  |  |
+|  | sem álcool em garrafa |  |  |  |  |  |  |  |
+| 22.1 |  | 03.022.01 | 2202.91.00 | 70% | 140% |  |  |  |
+|  | de vidro descartável |  |  |  |  |  |  |  |
+|  | (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 25955/21 – efeitos a |  |  |  |  |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Cerveja |  |  |  |  |  |  |  |
+| 22.2 | sem álcool em garrafa | 03.022.02 | 2202.91.00 | 70% | 140% |  |  |  |
+|  | de alumínio (AC pelo |  |  |  |  |  |  |  |
+|  | Dec. 25955/21 – efeitos |  |  |  |  |  |  |  |
+|  | a partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Cerveja |  |  |  |  |  |  |  |
+| 22.3 | sem álcool em lata (AC | 03.022.03 | 2202.91.00 | 70% | 140% |  |  |  |
+|  | pelo Dec. 25955/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Cerveja |  |  |  |  |  |  |  |
+| 22.4 | sem álcool em barril | 03.022.04 | 2202.91.00 | 70% | 140% |  |  |  |
+|  | (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 25955/21 – efeitos a |  |  |  |  |  |  |  |
+|  | partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 150/20) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+| 22.5 |  | 03.022.05 | 2202.91.00 | 70% | 140% |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Cerveja |  |  |  |  |  |  |  |
+
+|  | sem álcool em |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | embalagem PET (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. 26361/21 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.06.2021 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 74/21) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Cerveja |  |  |  |  |  |  |  |
+| 22.6 | sem álcool em outras | 03.022.06 | 2202.91.00 | 70% | 140% |  |  |  |
+|  | embalagens (AC pelo |  |  |  |  |  |  |  |
+|  | Dec. 26361/21 – efeitos |  |  |  |  |  |  |  |
+|  | a partir de 1º.06.2021 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS 74/21) |  |  |  |  |  |  |  |
+| 23.0 | Chope. | 03.023.00 | 2203.00.00 | 115% | 140% |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Água |  |  |  |  |  |  |  |
+|  | mineral em embalagens |  |  |  |  |  |  |  |
+|  | retornáveis com |  |  |  |  |  |  |  |
+|  | capacidade igual ou |  |  |  |  |  |  |  |
+| 24.0 |  | 03.024.00 | 2201.10.00 | 70% | 100% |  |  |  |
+|  | superior a 10 (dez) e |  |  |  |  |  |  |  |
+|  | inferior a 20 (vinte) |  |  |  |  |  |  |  |
+|  | litros (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 22876, de 21.05.18 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 01.04.18 – Conv. ICMS |  |  |  |  |  |  |  |
+|  | 204/17) |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DEC. 28385/23 – |  |  |  |  |  |  |  |
+|  | EFEITOS A PARTIR |  |  |  |  |  |  |  |
+|  | DE 1º/10/23 - Água |  |  |  |  |  |  |  |
+|  | mineral em embalagens |  |  |  |  |  |  |  |
+|  | retornáveis com |  |  |  |  |  |  |  |
+|  |  | 03.025.00 |  |  |  |  |  |  |
+| 25.0 | capacidade igual ou |  | 2201.10.00 | 70% | 100% |  |  |  |
+|  | superior a 20 (vinte) |  |  |  |  |  |  |  |
+|  | litros (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 22876, de 21.05.18 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 01.04.18 – Conv. ICMS |  |  |  |  |  |  |  |
+|  | 204/17) |  |  |  |  |  |  |  |
+
+| TABELA V |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CIGARROS E OUTROS PRODUTOS DERIVADOS DO FUMO |  |  |  |  |  |  |  |
+|  |  |  |  |  | MVA AJUSTADA |  |  |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH | MVA ORIGINAL |  |  |  |
+|  |  |  |  |  | 4% | 7% | 12% |
+|  | Charutos, cigarrilhas e |  |  |  |  |  |  |
+| 1.0 | cigarros, de tabaco ou | 04.001.00 | 2402 | 50% |  |  |  |
+|  | dos seus sucedâneos. |  |  |  |  |  |  |
+| 2.0 | Tabaco para fumar, | 04.002.00 | 2403.1 | 50% |  |  |  |
+
+|  | mesmo contendo |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | sucedâneos de tabaco |  |  |  |  |  |  |
+|  | em qualquer |  |  |  |  |  |  |
+|  | proporção. |  |  |  |  |  |  |
+
+TABELA VI CIMENTOS (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
+
+|  |  |  |  |  | MVA AJUSTADA |  |  | MVA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | MVA |  |  |  |  |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  | CORRIGIDA |
+|  |  |  |  | ORIGINAL | 4% | 7% | 12% |  |
+|  |  |  |  |  |  |  |  | ALCGM |
+| 1.0 | Cimento. | 05.001.00 | 2523 | 20% | 43,11% | 38,63% | 31,18% | 49,07% |
+
+Redação anterior:
+
+TABELA VI
+
+CIMENTOS
+
+| ITEM 1.0 |  |  |  |  |  |  | MVA |  | MVA AJUSTADA |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | DESCRIÇÃO |  |  | CEST |  | NCM/SH |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ORIGINAL |  | 4% | 7% |  |  |  |  | 12% |  |  |
+|  | Cimento. |  |  | 05.001.00 |  | 2523 | 20% |  | 39,64% | 35,27% |  |  |  |  | 28% |  |  |
+| TABELA VII |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| COMBUSTÍVEIS E LUBRIFICANTES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ITEM |  | CEST | NCM/SH |  | DESCRIÇÃO |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1.0 |  | 06.001.00 | 2207.10.10 |  | Diferido (Anexo III, Parte 2, item 17) - Álcool etílico não desnaturado, com um teor alcoólico em volume igual ou superior a 80% vol - Com um teor de água igual ou inferior a 1 % vol (álcool etílico anidro combustível) |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1.1 |  | 06.001.01 | 2207.10.90 |  | PMPF (Anexo X, art. 361) - Álcool etílico não desnaturado, com um teor alcoólico em volume igual ou superior a 80% vol - Outros (álcool etílico hidratado combustível) |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2.0 |  | 06.002.00 | 2710.12.59 |  | PMPF (Anexo X, art. 361) - Gasolina automotiva A, exceto Premium |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2.1 |  | 06.002.01 | 2710.12.59 |  | PMPF (Anexo X, art. 361) - Gasolina automotiva C, exceto Premium |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2.2 |  | 06.002.02 | 2710.12.59 |  | PMPF (Anexo X, art. 361) - |  |  |  | Gasolina automotiva A Premium |  |  |  |  |  |  |  |  |
+| 2.3 |  | 06.002.03 | 2710.12.59 |  | PMPF (Anexo X, art. 361) - |  |  |  | Gasolina automotiva C Premium |  |  |  |  |  |  |  |  |
+| 3.0 |  | 06.003.00 | 2710.12.51 |  | (Anexo X, art. 363) - |  |  | Gasolina de aviação |  |  |  |  |  |  |  |  |  |
+| 4.0 |  | 06.004.00 | 2710.19.19 |  | (Anexo X, art. 363) - |  |  | Querosenes, exceto de aviação |  |  |  |  |  |  |  |  |  |
+| 5.0 |  | 06.005.00 | 2710.19.11 |  | (Anexo X, art. 360) - |  |  | Querosene de aviação |  |  |  |  |  |  |  |  |  |
+| 6.0 |  | 06.006.00 | 2710.19.2 |  | PMPF (Anexo X, art. 361) - |  |  |  | Óleo diesel A, exceto S10 e Marítimo |  |  |  |  |  |  |  |  |
+| 6.1 |  | 06.006.01 | 2710.19.2 |  | PMPF (Anexo X, art. 361) - Óleo diesel B, exceto S10 (mistura obrigatória) |  |  |  |  |  |  |  |  |  |  |  |  |
+| 6.2 |  | 06.006.02 | 2710.19.2 |  | PMPF (Anexo X, art. 361) - Óleo diesel B, exceto S10 (misturas autorizativas) |  |  |  |  |  |  |  |  |  |  |  |  |
+| 6.3 |  | 06.006.03 | 2710.19.2 |  | PMPF (Anexo X, art. 361) - Óleo diesel B, exceto S10 (misturas experimentais) |  |  |  |  |  |  |  |  |  |  |  |  |
+| 6.4 |  | 06.006.04 | 2710.19.2 |  | PMPF (Anexo X, art. 361) - |  |  |  | Óleo diesel A S10 |  |  |  |  |  |  |  |  |
+
+| 6.5 | 06.006.05 | 2710.19.2 | PMPF (Anexo X, art. 361) - | Óleo diesel B S10 (mistura obrigatória) |  |
+| --- | --- | --- | --- | --- | --- |
+| 6.6 | 06.006.06 | 2710.19.2 | PMPF (Anexo X, art. 361) - Óleo diesel B S10 (misturas autorizativas) |  |  |
+| 6.7 | 06.006.07 | 2710.19.2 | PMPF (Anexo X, art. 361) - Óleo diesel B S10 (misturas experimentais) |  |  |
+| 6.8 | 06.006.08 | 2710.19.2 | PMPF (Anexo X, art. 361) - Óleo Diesel Marítimo |  |  |
+| 6.9 | 06.006.09 | 2710.19.2 | PMPF (Anexo X, art. 361) - Outros óleos combustíveis, exceto os classificados no CEST 06.006.10 e 06.006.11 |  |  |
+| 6.10 | 06.006.10 | 2710.19.2 | PMPF (Anexo X, art. 361) - Óleo combustível derivado de xisto |  |  |
+| 6.11 | 06.006.11 | 2710.19.22 | PMPF (Anexo X, art. 361) - Óleo combustível pesado |  |  |
+| 7.0 | 06.007.00 | 2710.19.3 | (Anexo X, art. 360) - Óleos lubrificantes |  |  |
+| 8.0 | 06.008.00 | 2710.19.9 | (Anexo X, art. 360) -Outros óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, exceto os que contenham biodiesel, exceto os resíduos de óleos e exceto as graxas lubrificantes |  |  |
+| 8.1 | 06.008.01 | 2710.19.9 | Graxa lubrificante (Anexo X, art. 360) (NR dada pelo Dec. 30732/25 – efeitos a partir de 31.10.25) |  |  |
+|  |  |  | Redação anterior: Graxa lubrificante |  |  |
+| 9.0 | 06.009.00 | 2710.9 | (Anexo X, art. 363) - Resíduos de óleos |  |  |
+| 10.0 | 06.010.00 | 2711 | (Anexo X, art. 361) - Gás de petróleo e outros hidrocarbonetos gasosos, exceto GLP, GLGN, Gás Natural e Gás de xisto. |  |  |
+| 11.0 | 06.011.00 | 2711.19.10 | PMPF (Anexo X, art. 361) - Gás liquefeito de petróleo em botijão de 13 kg (GLP) |  |  |
+| 11.1 | 06.011.01 | 2711.19.10 | PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo (GLP), exceto em botijão de 13 kg |  |  |
+| 11.2 | 06.011.02 | 2711.19.10 | PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo em botijão de 13 kg (GLGNn) |  |  |
+| 11.3 | 06.011.03 | 2711.19.10 | PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo (GLGNn), exceto em botijão de 13 kg |  |  |
+| 11.4 | 06.011.04 | 2711.19.10 | PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo em botijão de 13 kg (GLGNi) |  |  |
+| 11.5 | 06.011.05 | 2711.19.10 | PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo (GLGNi), exceto em botijão de 13 kg |  |  |
+| 11.6 | 06.011.06 | 2711.19.10 | PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo em botijão de 13 kg (Misturas) |  |  |
+| 11.7 | 06.011.07 | 2711.19.10 | PMPF (Anexo X, art. 363) - Gás liquefeito de petróleo (Misturas), exceto em botijão de 13 kg |  |  |
+| 12.0 | 06.012.00 | 2711.11.00 | PMPF (Anexo X, art. 363) - Gás Natural Liquefeito |  |  |
+| 13.0 | 06.013.00 | 2711.21.00 | PMPF (Anexo X, art. 363) - Gás Natural Gasoso |  |  |
+| 14.0 | 06.014.00 | 2711.29.90 | PMPF (Anexo X, art. 363) - Gás de xisto |  |  |
+| 15.0 | 06.015.00 | 2713 | (Anexo X, art. 363) - Coque de petróleo e outros resíduos de óleo de petróleo ou de minerais betuminosos |  |  |
+| 16.0 | 06.016.00 | 3826.00.00 | Diferido (Anexo III, Parte 2, item 17) - Biodiesel e suas misturas, que não contenham ou que contenham menos de 70%, em peso, de óleos de petróleo ou de óleos minerais betuminosos |  |  |
+| 17.0 | 06.017.00 | 3403 | (Anexo X, art. 363) - Preparações lubrificantes, exceto as contendo, como constituintes de base, 70% ou mais, em peso, de óleos de |  |  |
+
+|  |  |  | petróleo ou de minerais betuminosos |
+| --- | --- | --- | --- |
+| 18.0 | 06.018.00 | 2710.20.00 | (Anexo X, art. 363) - Óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70% ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, que contenham biodiesel, exceto os resíduos de óleos |
+| 19.0 | 06.019.00 | 2710 | (Anexo X, art. 375-G) - Naftas, exceto a Nafta petroquímica (AC pelo Dec.30730/25 – efeitos a partir de 1º.02.25) |
+
+| TABELA VIII |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ENERGIA ELÉTRICA |  |  |  |  |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH | BASE DE CÁLCULO |
+|  | Energia |  |  |  |
+| 1.0 |  | 07.001.00 | 2716.00.00 | Art. 25 do Regulamento |
+|  | elétrica. |  |  |  |
+
+TABELA X LÂMPADAS, REATORES E “STARTER” (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
+
+| ITEM | DESCRIÇÃO | CEST | NCM/SH | MVA ORIGI NAL | MVA AJUSTADA |  |  | MVA CORRI GIDA ALCGM |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | 4% | 7% | 12% |  |
+| 1.0 | Lâmpadas elétricas. | 09.001.00 | 8539 | 60,03% | 90,84% | 84,88% | 74,94% | 98,80% |
+| 2.0 | Lâmpadas eletrônicas. | 09.002.00 | 8540 | 102,31% | 141,26% | 133,72% | 121,16% | 151,32% |
+| 3.0 | Reatores para lâmpadas ou tubos de descargas. | 09.003.00 | 8504.10.00 | 53,13% | 82,61% | 76,91% | 67,40% | 90,22% |
+| 4.0 | “Starter”. | 09.004.00 | 8536.50 | 102,31% | 141,26% | 133,72% | 121,16% | 151,32% |
+| 5.0 | Lâmpadas de LED (diodos emissores de luz). (NR dada pelo Dec. 27.156/22 - efeitos a partir de 02/05/2022 - Convênio ICMS 66/22) | 09.005.00 | 8539.52.00 | 63,67% | 95,18% | 89,08% | 78,92% | 103,32% |
+
+Redação anterior:
+
+TABELA X LÂMPADAS, REATORES E “STARTER”
+
+| ITEM |  |  | DESCRIÇÃO |  |  | CEST |  |  | NCM/SH |  |  |  | MVA |  |  |  | MVA AJUSTADA |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | ORIGINAL |  |  |  | 4% |  |  | 7% |  |  | 12% |
+|  | 1.0 |  |  | Lâmpadas |  |  | 09.001.00 |  |  | 8539 |  |  | 60,03% |  |  |  | 86,21% |  |  | 80,39% |  |  | 70,69% |
+
+|  |  |  |  | elétricas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2.0 |  |  |  | Lâmpadas |  | 09.002.00 |  |  | 8540 |  |  | 102,31% |  |  | 135,41% |  |  | 128,05% |  | 115,79% |  |  |
+|  |  |  |  | eletrônicas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 3.0 |  |  |  | Reatores para |  | 09.003.00 |  |  | 8504.10.00 |  |  | 53,13% |  |  | 78,18% |  |  | 72,61% |  | 63,33% |  |  |
+|  |  |  |  | lâmpadas ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | tubos de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | descargas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 4.0 |  |  | “Starter”. |  |  | 09.004.00 |  |  | 8536.50 |  |  | 102,31% |  |  | 135,41% |  | 128,05% |  |  | 115,79% |  |
+| 5.0 |  |  | Lâmpadas de LED (diodos emissores de luz) (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.2022 – Conv. ICMS 66/22) Redação original: Lâmpadas de LED (Diodos Emissores de Luz). |  |  | 09.005.00 09.005.00 |  |  | 8539.52.00 8539.50.00 |  |  | 63,67% 63,67% |  |  | 90,45% 90,45% |  |  | 84,50% 84,50% |  | 74,58% 74,58% |  |  |
+
+TABELA XI MATERIAIS DE CONSTRUÇÃO E CONGÊNERES (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
+
+|  |  |  |  |  |  |  |  |  |  | MVA AJUSTADA |  |  |  |  | MVA |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  | MVA |  |  |  |  |  |  |  |  |
+| ITEM |  | DESCRIÇÃO |  |  | CEST |  | NCM/SH |  |  |  |  |  |  |  | CORRIGIDA |  |  |
+|  |  |  |  |  |  |  |  |  | ORIGINAL | 4% |  | 7% |  | 12% |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ALCGM |  |  |
+|  |  |  |  |  |  |  | 3816.00.1 |  |  |  |  |  |  |  |  |  |  |
+| 2.0 |  | Argamassas. |  |  | 10.002.00 |  |  |  | 50% | 78,88% |  | 73,29% |  | 63,98% | 86,34% |  |  |
+|  |  |  |  |  |  |  | 3824.50.00 |  |  |  |  |  |  |  |  |  |  |
+| 3.0 |  | Outras argamassas. |  |  | 10.003.00 |  | 3214.90.00 |  | 50% | 78,88% |  | 73,29% |  | 63,98% | 86,34% |  |  |
+|  |  | Silicones em formas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 4.0 |  | primárias, para uso na |  |  | 10.004.00 |  | 3910.00 |  | 50% | 78,88% |  | 73,29% |  | 63,98% | 86,34% |  |  |
+|  |  | construção. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | TABELA XI |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | MATERIAIS DE CONSTRUÇÃO E CONGÊNERES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | MVA AJUSTADA |  |  |  |  |  |  |
+|  | ITEM |  | DESCRIÇÃO | CEST |  | NCM/SH |  | MVA ORIGINAL |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | 4% |  | 7% |  |  | 12% |  |
+|  |  |  |  |  |  | 3816.00.1 |  |  |  |  |  |  |  |  |  |  |  |
+|  | 2.0 |  | Argamassas. | 10.002.00 |  |  |  | 50% |  |  | 74,55% |  | 69,09% |  |  | 60% |  |
+|  |  |  |  |  |  | 3824.50.00 |  |  |  |  |  |  |  |  |  |  |  |
+|  | 3.0 |  | Outras argamassas. | 10.003.00 |  | 3214.90.00 |  | 50% |  |  | 74,55% |  | 69,09% |  |  | 60% |  |
+|  |  |  | Silicones em formas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 4.0 |  | primárias, para uso na | 10.004.00 |  | 3910.00 |  | 50% |  |  | 74,55% |  | 69,09% |  |  | 60% |  |
+|  |  |  | construção. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+| TABELA XIII |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MATERIAIS ELÉTRICOS |  |  |  |  |  |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH | MVA | MVA AJUSTADA |
+
+|  |  |  |  | ORIGINAL | 4% | 7% | 12% |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Aquecedores elétricos de |  |  |  |  |  |  |
+|  | água, incluídos os de |  |  |  |  |  |  |
+|  | imersão, chuveiros ou |  |  |  |  |  |  |
+|  | duchas, elétricos, |  |  |  |  |  |  |
+|  | torneiras elétricas, |  |  |  |  |  |  |
+|  | resistências de |  |  |  |  |  |  |
+|  | aquecimento, inclusive as |  |  |  |  |  |  |
+| 2.0 | de duchas e chuveiros | 12.002.00 | 8516 | 30% |  |  |  |
+|  | elétricos e suas partes, |  |  |  |  |  |  |
+|  | exceto outros fornos, |  |  |  |  |  |  |
+|  | fogareiros (incluídas as |  |  |  |  |  |  |
+|  | chapas de cocção), |  |  |  |  |  |  |
+|  | grelhas e assadeiras, |  |  |  |  |  |  |
+|  | classificados na posição |  |  |  |  |  |  |
+|  | 8516.60.00. |  |  |  |  |  |  |
+|  | Aparelhos para |  |  |  |  |  |  |
+|  | interrupção, |  |  |  |  |  |  |
+|  | seccionamento, proteção, |  |  |  |  |  |  |
+|  | derivação, ligação ou |  |  |  |  |  |  |
+|  | conexão de circuitos |  |  |  |  |  |  |
+|  | elétricos (por exemplo, |  |  |  |  |  |  |
+|  | interruptores, |  |  |  |  |  |  |
+|  | comutadores, corta- |  |  |  |  |  |  |
+| 3.0 |  | 12.003.00 | 8535 | 30% |  |  |  |
+|  | circuitos, para-raios, |  |  |  |  |  |  |
+|  | limitadores de tensão, |  |  |  |  |  |  |
+|  | eliminadores de onda, |  |  |  |  |  |  |
+|  | tomadas de corrente e |  |  |  |  |  |  |
+|  | outros conectores, caixas |  |  |  |  |  |  |
+|  | de junção), para tensão |  |  |  |  |  |  |
+|  | superior a 1.000V, exceto |  |  |  |  |  |  |
+|  | os de uso automotivo. |  |  |  |  |  |  |
+|  | Aparelhos para |  |  |  |  |  |  |
+|  | interrupção, |  |  |  |  |  |  |
+|  | seccionamento, proteção, |  |  |  |  |  |  |
+|  | derivação, ligação ou |  |  |  |  |  |  |
+|  | conexão de circuitos |  |  |  |  |  |  |
+|  | elétricos (por exemplo, |  |  |  |  |  |  |
+|  | interruptores, |  |  |  |  |  |  |
+|  | comutadores, relés, corta- |  |  |  |  |  |  |
+|  | circuitos, eliminadores de |  |  |  |  |  |  |
+|  | onda, plugues e tomadas |  |  |  |  |  |  |
+| 4.0 | de corrente, suportes para | 12.004.00 | 8536 | 30% |  |  |  |
+|  | lâmpadas e outros |  |  |  |  |  |  |
+|  | conectores, caixas de |  |  |  |  |  |  |
+|  | junção), para uma tensão |  |  |  |  |  |  |
+|  | não superior a 1.000V, |  |  |  |  |  |  |
+|  | conectores para fibras |  |  |  |  |  |  |
+|  | ópticas, feixes ou cabos |  |  |  |  |  |  |
+|  | de fibras ópticas, exceto |  |  |  |  |  |  |
+|  | "starter" classificado na |  |  |  |  |  |  |
+|  | subposição 8536.50 e os |  |  |  |  |  |  |
+|  | de uso automotivo. |  |  |  |  |  |  |
+| 5.0 | Partes reconhecíveis | 12.005.00 | 8538 | 30% |  |  |  |
+
+|  | como exclusiva ou |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | principalmente destinadas |  |  |  |  |  |  |
+|  | aos aparelhos das |  |  |  |  |  |  |
+|  | posições 8535 e 8536. |  |  |  |  |  |  |
+
+TABELA XIV
+
+|  | MEDICAMENTOS DE USO HUMANO E OUTROS PRODUTOS FARMACÊUTICOS PARA |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | USO HUMANO OU VETERINÁRIO |  |  |  |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24) |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | MVA AJUSTADA |  |  | MVA |  |
+|  |  |  |  |  | MVA |  |  |  |  |  |
+| ITEM |  | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  | CORRIGIDA |  |
+|  |  |  |  |  | ORIGINAL | 4% | 7% | 12% |  |  |
+|  |  |  |  |  |  |  |  |  | ALCGM |  |
+|  |  | Medicamentos de |  |  |  |  |  |  |  |  |
+|  |  | referência - positiva, |  | 3003 |  |  |  |  |  |  |
+| 1.0 |  |  | 13.001.00 |  | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |  |
+|  |  | exceto para uso |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Medicamentos de |  |  |  |  |  |  |  |  |
+|  |  | referência - negativa, |  | 3003 |  |  |  |  |  |  |
+| 1.1 |  |  | 13.001.01 |  | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |  |
+|  |  | exceto para uso |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Medicamentos de |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3003 |  |  |  |  |  |  |
+| 1.2 |  | referência - neutra, exceto | 13.001.02 |  | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |  |
+|  |  |  |  | 3004 |  |  |  |  |  |  |
+|  |  | para uso veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Medicamentos genérico - |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3003 |  |  |  |  |  |  |
+| 2.0 |  | positiva, exceto para uso | 13.002.00 |  | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |  |
+|  |  |  |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Medicamentos genérico - |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3003 |  |  |  |  |  |  |
+| 2.1 |  | negativa, exceto para uso | 13.002.01 |  | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |  |
+|  |  |  |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Medicamentos genérico - |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3003 |  |  |  |  |  |  |
+| 2.2 |  | neutra, exceto para uso | 13.002.02 |  | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |  |
+|  |  |  |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Medicamentos similar - |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3003 |  |  |  |  |  |  |
+| 3.0 |  | positiva, exceto para uso | 13.003.00 |  | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |  |
+|  |  |  |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Medicamentos similar - |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3003 |  |  |  |  |  |  |
+| 3.1 |  | negativa, exceto para uso | 13.003.01 |  | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |  |
+|  |  |  |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Medicamentos similar - |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3003 |  |  |  |  |  |  |
+| 3.2 |  | neutra, exceto para uso | 13.003.02 |  | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |  |
+|  |  |  |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Outros tipos de |  |  |  |  |  |  |  |  |
+|  |  | medicamentos - positiva, |  | 3003 |  |  |  |  |  |  |
+| 4.0 |  |  | 13.004.00 |  | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |  |
+|  |  | exceto para uso |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Outros tipos de |  |  |  |  |  |  |  |  |
+|  |  | medicamentos - negativa, |  | 3003 |  |  |  |  |  |  |
+| 4.1 |  |  | 13.004.01 |  | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |  |
+|  |  | exceto para uso |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Outros tipos de |  |  |  |  |  |  |  |  |
+|  |  | medicamentos - neutra, |  | 3003 |  |  |  |  |  |  |
+| 4.2 |  |  | 13.004.02 |  | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |  |
+|  |  | exceto para uso |  | 3004 |  |  |  |  |  |  |
+|  |  | veterinário. |  |  |  |  |  |  |  |  |
+|  |  | Preparações químicas |  |  |  |  |  |  |  |  |
+| 5.0 |  |  | 13.005.00 | 3006.60.00 | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |  |
+|  |  | contraceptivas de |  |  |  |  |  |  |  |  |
+
+|  | referência, à base de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | hormônios, de outros |  |  |  |  |  |  |  |
+|  | produtos da posição 29.37 |  |  |  |  |  |  |  |
+|  | ou de espermicidas - |  |  |  |  |  |  |  |
+|  | positiva. (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 23.928, de 29/05/19 |  |  |  |  |  |  |  |
+|  | - efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1°/07/19 - Convênio |  |  |  |  |  |  |  |
+|  | ICMS 38/19) |  |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |  |
+|  | contraceptivas de |  |  |  |  |  |  |  |
+|  | referência, à base de |  |  |  |  |  |  |  |
+|  | hormônios, de outros |  |  |  |  |  |  |  |
+|  | produtos da posição 29.37 |  |  |  |  |  |  |  |
+| 5.1 | ou de espermicidas - | 13.005.01 | 3006.60.00 | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |
+|  | negativa. (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 23.928, de 29/05/19 |  |  |  |  |  |  |  |
+|  | - efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1°/07/19 - Convênio |  |  |  |  |  |  |  |
+|  | ICMS 38/19) |  |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |  |
+|  | contraceptivas genérico, à |  |  |  |  |  |  |  |
+|  | base de hormônios, de |  |  |  |  |  |  |  |
+|  | outros produtos da |  |  |  |  |  |  |  |
+|  | posição 29.37 ou de |  |  |  |  |  |  |  |
+| 5.2 | espermicidas - | 13.005.02 | 3006.60.00 | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |
+|  | positiva. (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 28066, de 20.04.23 – |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1º.07.19 – Convênio |  |  |  |  |  |  |  |
+|  | ICMS 38/19) |  |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |  |
+|  | contraceptivas genérico, à |  |  |  |  |  |  |  |
+|  | base de hormônios, de |  |  |  |  |  |  |  |
+|  | outros produtos da |  |  |  |  |  |  |  |
+|  | posição 29.37 ou de |  |  |  |  |  |  |  |
+| 5.3 | espermicidas - | 13.005.03 | 3006.60.00 | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |
+|  | negativa. (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 28.066, de 20/04/23 - |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1°/07/19 - Convênio |  |  |  |  |  |  |  |
+|  | ICMS 38/19) |  |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |  |
+|  | contraceptivas similar, à |  |  |  |  |  |  |  |
+|  | base de hormônios, de |  |  |  |  |  |  |  |
+|  | outros produtos da |  |  |  |  |  |  |  |
+|  | posição 29.37 ou de |  |  |  |  |  |  |  |
+| 5.4 | espermicidas - | 13.005.04 | 3006.60.00 | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |
+|  | positiva. (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 28.066, de 20/04/23 - |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1°/07/19 - Convênio |  |  |  |  |  |  |  |
+|  | ICMS 38/19) |  |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |  |
+|  | contraceptivas similar, à |  |  |  |  |  |  |  |
+|  | base de hormônios, de |  |  |  |  |  |  |  |
+| 5.5 | outros produtos da | 13.005.05 | 3006.60.00 | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |
+|  | posição 29.37 ou de |  |  |  |  |  |  |  |
+|  | espermicidas - |  |  |  |  |  |  |  |
+|  | negativa. (AC pelo Dec. |  |  |  |  |  |  |  |
+
+|  | 28.066, de 20/04/23 - |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 1°/07/19 - Convênio |  |  |  |  |  |  |  |
+|  | ICMS 38/19) |  |  |  |  |  |  |  |
+|  | Provitaminas e vitaminas, |  |  |  |  |  |  |  |
+|  | naturais ou reproduzidas |  |  |  |  |  |  |  |
+|  | por síntese (incluídos os |  |  |  |  |  |  |  |
+|  | concentrados naturais), |  |  |  |  |  |  |  |
+|  | bem como os seus |  |  |  |  |  |  |  |
+| 6.0 | derivados utilizados | 13.006.00 | 2936 | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |
+|  | principalmente como |  |  |  |  |  |  |  |
+|  | vitaminas, misturados ou |  |  |  |  |  |  |  |
+|  | não entre si, mesmo em |  |  |  |  |  |  |  |
+|  | quaisquer soluções - |  |  |  |  |  |  |  |
+|  | neutra. |  |  |  |  |  |  |  |
+|  | Preparações opacificantes |  |  |  |  |  |  |  |
+|  | (contrastantes) para |  |  |  |  |  |  |  |
+|  | exames radiográficos e |  |  |  |  |  |  |  |
+| 7.0 | reagentes de diagnóstico | 13.007.00 | 3006.30 | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |
+|  | concebidos para serem |  |  |  |  |  |  |  |
+|  | administrados ao paciente |  |  |  |  |  |  |  |
+|  | - positiva. |  |  |  |  |  |  |  |
+|  | Preparações opacificantes |  |  |  |  |  |  |  |
+|  | (contrastantes) para |  |  |  |  |  |  |  |
+|  | exames radiográficos e |  |  |  |  |  |  |  |
+| 7.1 | reagentes de diagnóstico | 13.007.01 | 3006.30 | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |
+|  | concebidos para serem |  |  |  |  |  |  |  |
+|  | administrados ao paciente |  |  |  |  |  |  |  |
+|  | - negativa. |  |  |  |  |  |  |  |
+|  | Antissoro, outras frações |  |  |  |  |  |  |  |
+|  | do sangue, produtos |  |  |  |  |  |  |  |
+|  | imunológicos |  |  |  |  |  |  |  |
+|  | modificados, mesmo |  |  |  |  |  |  |  |
+| 8.0 |  | 13.008.00 | 3002 | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |
+|  | obtidos por via |  |  |  |  |  |  |  |
+|  | biotecnológica, exceto |  |  |  |  |  |  |  |
+|  | para uso veterinário - |  |  |  |  |  |  |  |
+|  | positiva. |  |  |  |  |  |  |  |
+|  | Antissoro, outras frações |  |  |  |  |  |  |  |
+|  | do sangue, produtos |  |  |  |  |  |  |  |
+|  | imunológicos |  |  |  |  |  |  |  |
+|  | modificados, mesmo |  |  |  |  |  |  |  |
+| 8.1 |  | 13.008.01 | 3002 | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |
+|  | obtidos por via |  |  |  |  |  |  |  |
+|  | biotecnológica, exceto |  |  |  |  |  |  |  |
+|  | para uso veterinário - |  |  |  |  |  |  |  |
+|  | negativa. |  |  |  |  |  |  |  |
+|  | Vacinas e produtos |  |  |  |  |  |  |  |
+| 9.0 | semelhantes, exceto para | 13.009.00 | 3002 | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |
+|  | uso veterinário - positiva. |  |  |  |  |  |  |  |
+|  | Vacinas e produtos |  |  |  |  |  |  |  |
+| 9.1 | semelhantes, exceto para | 13.009.01 | 3002 | 33,05% | 58,67% | 53,71% | 45,45% |  |
+|  | uso veterinário - negativa. |  |  |  |  |  |  |  |
+|  | Curativos (pensos) |  |  |  |  |  |  |  |
+|  | adesivos e outros artigos |  |  |  |  |  |  |  |
+|  | com uma camada adesiva, |  |  |  |  |  |  |  |
+| 10.0 | impregnados ou | 13.010.00 | 3005.10.10 | 38,24% | 64,86% | 59,71% | 51,12% | 71,73% |
+|  | recobertos de substâncias |  |  |  |  |  |  |  |
+|  | farmacêuticas - Lista |  |  |  |  |  |  |  |
+|  | Positiva. |  |  |  |  |  |  |  |
+
+|  | Curativos (pensos) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | adesivos e outros artigos |  |  |  |  |  |  |  |
+|  | com uma camada adesiva, |  |  |  |  |  |  |  |
+| 10.1 | impregnados ou | 13.010.01 | 3005.10.10 | 33,05% | 58,67% | 53,71% | 45,45% | 65,28% |
+|  | recobertos de substâncias |  |  |  |  |  |  |  |
+|  | farmacêuticas - Lista |  |  |  |  |  |  |  |
+|  | Negativa. |  |  |  |  |  |  |  |
+|  | Algodão, atadura, |  |  |  |  |  |  |  |
+|  | esparadrapo, gazes, |  |  |  |  |  |  |  |
+|  | pensos, sinapismos, e |  |  |  |  |  |  |  |
+|  | outros, acondicionados |  |  |  |  |  |  |  |
+|  | para venda a retalho para |  |  |  |  |  |  |  |
+| 11.0 | usos medicinais, | 13.011.00 | 3005 | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |
+|  | cirúrgicos ou dentários, |  |  |  |  |  |  |  |
+|  | não impregnados ou |  |  |  |  |  |  |  |
+|  | recobertos de substâncias |  |  |  |  |  |  |  |
+|  | farmacêuticas - Lista |  |  |  |  |  |  |  |
+|  | Neutra. |  |  |  |  |  |  |  |
+|  | Luvas cirúrgicas e luvas |  |  |  |  |  |  |  |
+|  | de procedimento – |  |  |  |  |  |  |  |
+|  | neutra. (NR dada pelo |  | 4015.12.00 |  |  |  |  |  |
+| 12.0 |  | 13.012.00 |  | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |
+|  | Dec. 27.156/22 - efeitos a |  | 4015.19.00 |  |  |  |  |  |
+|  | partir de 02/05/22 - |  |  |  |  |  |  |  |
+|  | Convênio ICMS 66/22) |  |  |  |  |  |  |  |
+|  | Seringas, mesmo com |  |  |  |  |  |  |  |
+| 14.0 |  | 13.014.00 | 9018.31 | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |
+|  | agulhas - neutra. |  |  |  |  |  |  |  |
+|  | Agulhas para seringas - |  |  |  |  |  |  |  |
+| 15.0 |  | 13.015.00 | 9018.32.1 | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |
+|  | neutra. |  |  |  |  |  |  |  |
+|  | Contraceptivos |  |  |  |  |  |  |  |
+|  |  |  | 3926.90.90 |  |  |  |  |  |
+| 16.0 | (dispositivos intrauterinos | 13.016.00 |  | 41,34% | 68,55% | 63,29% | 54,51% | 75,58% |
+|  |  |  | 9018.90.99 |  |  |  |  |  |
+|  | - DIU) - neutra. |  |  |  |  |  |  |  |
+| Redação anterior: TABELA XIV MEDICAMENTOS DE USO HUMANO E OUTROS PRODUTOS FARMACÊUTICOS PARA USO HUMANO OU VETERINÁRIO |  |  |  |  |  |  |  |  |
+
+|  |  |  |  | MVA | MVA AJUSTADA |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  |
+|  |  |  |  | ORIGINAL | 4% | 7% | 12% |
+|  | Medicamentos de referência - |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 1.0 | positiva, exceto para uso | 13.001.00 |  | 38,24% | 60,86% | 55,83% | 47,46% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Medicamentos de referência - |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 1.1 | negativa, exceto para uso | 13.001.01 |  | 33,05% | 54,82% | 49,98% | 41,92% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Medicamentos de referência - |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 1.2 | neutra, exceto para uso | 13.001.02 |  | 41,34% | 64,47% | 59,33% | 50,76% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Medicamentos genérico - |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 2.0 | positiva, exceto para uso | 13.002.00 |  | 38,24% | 60,86% | 55,83% | 47,46% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Medicamentos genérico - |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 2.1 | negativa, exceto para uso | 13.002.01 |  | 33,05% | 54,82% | 49,98% | 41,92% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Medicamentos genérico - |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 2.2 | neutra, exceto para uso | 13.002.02 |  | 41,34% | 64,47% | 59,33% | 50,76% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Medicamentos similar - |  | 3003 |  |  |  |  |
+| 3.0 |  | 13.003.00 |  | 38,24% | 60,86% | 55,83% | 47,46% |
+|  | positiva, exceto para uso |  | 3004 |  |  |  |  |
+
+|  | veterinário. |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Medicamentos similar - |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 3.1 | negativa, exceto para uso | 13.003.01 |  | 33,05% | 54,82% | 49,98% | 41,92% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Medicamentos similar - neutra, |  | 3003 |  |  |  |  |
+| 3.2 |  | 13.003.02 |  | 41,34% | 64,47% | 59,33% | 50,76% |
+|  | exceto para uso veterinário. |  | 3004 |  |  |  |  |
+|  | Outros tipos de medicamentos |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 4.0 | - positiva, exceto para uso | 13.004.00 |  | 38,24% | 60,86% | 55,83% | 47,46% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Outros tipos de medicamentos |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 4.1 | - negativa, exceto para uso | 13.004.01 |  | 33,05% | 54,82% | 49,98% | 41,92% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Outros tipos de medicamentos |  |  |  |  |  |  |
+|  |  |  | 3003 |  |  |  |  |
+| 4.2 | - neutra, exceto para uso | 13.004.02 |  | 41,34% | 64,47% | 59,33% | 50,76% |
+|  |  |  | 3004 |  |  |  |  |
+|  | veterinário. |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |
+|  | contraceptivas de referência, à |  |  |  |  |  |  |
+|  | base de hormônios, de outros |  |  |  |  |  |  |
+|  | produtos da posição 29.37 ou |  |  | 38,24% | 60,86% | 55,83% | 47,46% |
+|  |  |  | 3006.60.00 |  |  |  |  |
+|  | de espermicidas - positiva. (NR |  |  |  |  |  |  |
+|  | dada pelo Dec. 23928, de |  |  |  |  |  |  |
+|  |  | 13.005.00 |  |  |  |  |  |
+|  | 29.05.19 – efeitos a partir de |  |  |  |  |  |  |
+| 5.0 |  |  |  |  |  |  |  |
+|  | 1º.07.19 – Conv. ICMS 38/19) |  |  |  |  |  |  |
+|  | Redação Original: Preparações |  | 3006.60.00 |  |  |  |  |
+|  | químicas contraceptivas à base |  |  | 38,24% | 60,86% | 55,83% | 47,46% |
+|  | de hormônios, de outros | 13.005.00 |  |  |  |  |  |
+|  | produtos da posição 29.37 ou |  |  |  |  |  |  |
+|  | de espermicidas - positiva. |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |
+|  | contraceptivas de referência, à |  |  |  |  |  |  |
+|  | base de hormônios, de outros |  |  | 33,05% |  |  |  |
+|  |  | 13.005.01 | 3006.60.00 |  |  | 49,98% | 41,92% |
+|  | produtos da posição 29.37 ou |  |  |  | 54,82% |  |  |
+|  | de espermicidas - negativa. |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 23928, de |  |  |  |  |  |  |
+|  | 29.05.19 – efeitos a partir de |  |  |  |  |  |  |
+| 5.1 |  |  |  |  |  |  |  |
+|  | 1º.07.19 – Conv. ICMS 38/19) |  |  |  |  |  |  |
+|  | Redação Original: Preparações |  |  |  |  |  |  |
+|  | químicas contraceptivas à base | 13.005.01 | 3006.60.00 |  | 54,82% | 49,98% | 41,92% |
+|  | de hormônios, de outros |  |  | 33,05% |  |  |  |
+|  | produtos da posição 29.37 ou |  |  |  |  |  |  |
+|  | de espermicidas - negativa. |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |
+|  | contraceptivas genérico, à base |  |  |  |  |  |  |
+|  | de hormônios, de outros |  |  |  |  |  |  |
+|  | produtos da posição 29.37 ou |  |  |  |  |  |  |
+| 5.2 |  | 13.005.02 | 3006.60.00 | 38,24% | 60,86% | 55,83% | 47,46% |
+|  | de espermicidas - positiva. (AC |  |  |  |  |  |  |
+|  | pelo Dec. 28066, de 20.04.23 – |  |  |  |  |  |  |
+|  | efeitos a partir de 1º.07.19 – |  |  |  |  |  |  |
+|  | Conv. ICMS 38/19) |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |
+|  | contraceptivas genérico, à base |  |  |  |  |  |  |
+|  | de hormônios, de outros |  |  |  |  |  |  |
+|  | produtos da posição 29.37 ou |  |  |  |  |  |  |
+| 5.3 |  | 13.005.03 | 3006.60.00 | 33,05% | 54,82% | 49,98% | 41,92% |
+|  | de espermicidas - negativa. |  |  |  |  |  |  |
+|  | (AC pelo Dec. 28066, de |  |  |  |  |  |  |
+|  | 20.04.23 – efeitos a partir de |  |  |  |  |  |  |
+|  | 1º.07.19 – Conv. ICMS 38/19) |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |
+|  | contraceptivas similar, à base |  |  |  |  |  |  |
+| 5.4 |  | 13.005.04 | 3006.60.00 | 38,24% | 60,86% | 55,83% | 47,46% |
+|  | de hormônios, de outros |  |  |  |  |  |  |
+|  | produtos da posição 29.37 ou |  |  |  |  |  |  |
+
+|  | de espermicidas - positiva. (AC |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | pelo Dec. 28066, de 20.04.23 – |  |  |  |  |  |  |
+|  | efeitos a partir de 1º.07.19 – |  |  |  |  |  |  |
+|  | Conv. ICMS 38/19) |  |  |  |  |  |  |
+|  | Preparações químicas |  |  |  |  |  |  |
+|  | contraceptivas similar, à base |  |  |  |  |  |  |
+|  | de hormônios, de outros |  |  |  |  |  |  |
+|  | produtos da posição 29.37 ou |  |  |  |  |  |  |
+| 5.5 |  | 13.005.05 | 3006.60.00 | 33,05% | 54,82% | 49,98% | 41,92% |
+|  | de espermicidas - negativa. |  |  |  |  |  |  |
+|  | (AC pelo Dec. 28066, de |  |  |  |  |  |  |
+|  | 20.04.23 – efeitos a partir de |  |  |  |  |  |  |
+|  | 1º.07.19 – Conv. ICMS 38/19) |  |  |  |  |  |  |
+|  | Provitaminas e vitaminas, |  |  |  |  |  |  |
+|  | naturais ou reproduzidas por |  |  |  |  |  |  |
+|  | síntese (incluídos os |  |  |  |  |  |  |
+|  | concentrados naturais), bem |  |  |  |  |  |  |
+| 6.0 | como os seus derivados | 13.006.00 | 2936 | 41,34% | 64,47% | 59,33% | 50,76% |
+|  | utilizados principalmente como |  |  |  |  |  |  |
+|  | vitaminas, misturados ou não |  |  |  |  |  |  |
+|  | entre si, mesmo em quaisquer |  |  |  |  |  |  |
+|  | soluções - neutra. |  |  |  |  |  |  |
+|  | Preparações opacificantes |  |  |  |  |  |  |
+|  | (contrastantes) para exames |  |  |  |  |  |  |
+|  | radiográficos e reagentes de |  |  |  |  |  |  |
+| 7.0 |  | 13.007.00 | 3006.30 | 38,24% | 60,86% | 55,83% | 47,46% |
+|  | diagnóstico concebidos para |  |  |  |  |  |  |
+|  | serem administrados ao |  |  |  |  |  |  |
+|  | paciente - positiva. |  |  |  |  |  |  |
+|  | Preparações opacificantes |  |  |  |  |  |  |
+|  | (contrastantes) para exames |  |  |  |  |  |  |
+|  | radiográficos e reagentes de |  |  |  |  |  |  |
+| 7.1 |  | 13.007.01 | 3006.30 | 33,05% | 54,82% | 49,98% | 41,92% |
+|  | diagnóstico concebidos para |  |  |  |  |  |  |
+|  | serem administrados ao |  |  |  |  |  |  |
+|  | paciente - negativa. |  |  |  |  |  |  |
+|  | Antissoro, outras frações do |  |  |  |  |  |  |
+|  | sangue, produtos imunológicos |  |  |  |  |  |  |
+| 8.0 | modificados, mesmo obtidos | 13.008.00 | 3002 | 38,24% | 60,86% | 55,83% | 47,46% |
+|  | por via biotecnológica, exceto |  |  |  |  |  |  |
+|  | para uso veterinário - positiva. |  |  |  |  |  |  |
+|  | Antissoro, outras frações do |  |  |  |  |  |  |
+|  | sangue, produtos imunológicos |  |  |  |  |  |  |
+| 8.1 | modificados, mesmo obtidos | 13.008.01 | 3002 | 33,05% | 54,82% | 49,98% | 41,92% |
+|  | por via biotecnológica, exceto |  |  |  |  |  |  |
+|  | para uso veterinário - negativa. |  |  |  |  |  |  |
+|  | Vacinas e produtos |  |  |  |  |  |  |
+| 9.0 | semelhantes, exceto para uso | 13.009.00 | 3002 | 38,24% | 60,86% | 55,83% | 47,46% |
+|  | veterinário - positiva. |  |  |  |  |  |  |
+|  | Vacinas e produtos |  |  |  |  |  |  |
+| 9.1 | semelhantes, exceto para uso | 13.009.01 | 3002 | 33,05% | 54,82% | 49,98% | 41,92% |
+|  | veterinário - negativa. |  |  |  |  |  |  |
+|  | Curativos (pensos) adesivos e |  |  |  |  |  |  |
+|  | outros artigos com uma |  |  |  |  |  |  |
+| 10.0 | camada adesiva, impregnados | 13.010.00 | 3005.10.10 | 38,24% | 60,86% | 55,83% | 47,46% |
+|  | ou recobertos de substâncias |  |  |  |  |  |  |
+|  | farmacêuticas - Lista Positiva. |  |  |  |  |  |  |
+|  | Curativos (pensos) adesivos e |  |  |  |  |  |  |
+|  | outros artigos com uma |  |  |  |  |  |  |
+| 10.1 | camada adesiva, impregnados | 13.010.01 | 3005.10.10 | 33,05% | 54,82% | 49,98% | 41,92% |
+|  | ou recobertos de substâncias |  |  |  |  |  |  |
+|  | farmacêuticas - Lista Negativa. |  |  |  |  |  |  |
+
+|  | Algodão, atadura, esparadrapo, |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | gazes, pensos, sinapismos, e |  |  |  |  |  |  |
+|  | outros, acondicionados para |  |  |  |  |  |  |
+|  | venda a retalho para usos |  |  |  |  |  |  |
+| 11.0 |  | 13.011.00 | 3005 | 41,34% | 64,47% | 59,33% | 50,76% |
+|  | medicinais, cirúrgicos ou |  |  |  |  |  |  |
+|  | dentários, não impregnados ou |  |  |  |  |  |  |
+|  | recobertos de substâncias |  |  |  |  |  |  |
+|  | farmacêuticas - Lista Neutra. |  |  |  |  |  |  |
+|  | Luvas cirúrgicas e luvas de |  |  |  |  |  |  |
+|  |  |  | 4015.12.00 |  |  |  |  |
+|  | procedimento – neutra (NR |  |  | 41,34% | 64,47% | 59,33% | 50,76% |
+|  | dada pelo Dec. 27156/22 – | 13.012.00 | 4015.19.00 |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – |  |  |  |  |  |  |
+| 12.0 | Conv. ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Luvas | 13.012.00 | 4015.11.00 |  |  |  |  |
+|  |  |  |  | 41,34% | 64,47% | 59,33% | 50,76% |
+|  | cirúrgicas e luvas de |  | 4015.19.00 |  |  |  |  |
+|  | procedimento - neutra. |  |  |  |  |  |  |
+| 13.0 |  |  |  |  |  |  |  |
+| REVOGAD |  |  |  |  |  |  |  |
+| O PELO |  |  |  |  |  |  |  |
+| DECRETO |  |  |  |  |  |  |  |
+| 23783, DE | Preservativo - neutra. | 13.013.00 | 4014.10.00 | 41,34% | 64,47% | 59,33% | 50,76% |
+| 01.04.19 – |  |  |  |  |  |  |  |
+| EFEITOS A |  |  |  |  |  |  |  |
+| PARTIR DE |  |  |  |  |  |  |  |
+| 01.04.19 |  |  |  |  |  |  |  |
+|  | Seringas, mesmo com agulhas - |  |  |  |  |  |  |
+| 14.0 |  | 13.014.00 | 9018.31 | 41,34% | 64,47% | 59,33% | 50,76% |
+|  | neutra. |  |  |  |  |  |  |
+| 15.0 | Agulhas para seringas - neutra. | 13.015.00 | 9018.32.1 | 41,34% | 64,47% | 59,33% | 50,76% |
+|  | Contraceptivos (dispositivos |  | 3926.90.90 |  |  |  |  |
+| 16.0 |  | 13.016.00 |  | 41,34% | 64,47% | 59,33% | 50,76% |
+|  | intra-uterinos - DIU) - neutra. |  | 9018.90.99 |  |  |  |  |
+
+|  | TABELA XVI |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | PNEUMÁTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | MVA |  |
+|  |  |  |  |  |  | MVA AJUSTADA |  |  | CORRIGIDA |  |
+| ITEM |  | DESCRIÇÃO | CEST | NCM/SH | MVA ORIGINAL |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | ALCGM |  |
+|  |  |  |  |  |  | 4% | 7% | 12% |  |  |
+|  |  | REVOGADO PELO DEC. |  |  |  |  |  |  |  |  |
+|  |  | 28385/23 – CONV. ICMS |  |  |  |  |  |  |  |  |
+|  |  | 106/23 – EFEITOS A |  |  |  |  |  |  |  |  |
+|  |  | PARTIR DE 1º/09/23 – |  |  |  |  |  |  |  |  |
+|  |  | Pneus novos, dos tipos |  |  |  |  |  |  |  |  |
+| 1.0 |  |  | 16.001.00 | 4011.10.00 | 42% | 65,24% | 60,07% | 51,47% |  |  |
+|  |  | utilizados em automóveis |  |  |  |  |  |  |  |  |
+|  |  | de passageiros (incluídos |  |  |  |  |  |  |  |  |
+|  |  | os veículos de uso misto - |  |  |  |  |  |  |  |  |
+|  |  | camionetas e os |  |  |  |  |  |  |  |  |
+|  |  | automóveis de corrida). |  |  |  |  |  |  |  |  |
+|  |  | REVOGADO PELO DEC. |  |  |  |  |  |  |  |  |
+|  |  | 28385/23 – CONV. ICMS |  |  |  |  |  |  |  |  |
+|  |  | 106/23 – EFEITOS A |  |  |  |  |  |  |  |  |
+| 2.0 |  |  | 16.002.00 | 4011 | 32% | 53,60% | 48,80% | 40,80% |  |  |
+|  |  | PARTIR DE 1º/09/23 – |  |  |  |  |  |  |  |  |
+|  |  | Pneus novos, dos tipos |  |  |  |  |  |  |  |  |
+|  |  | utilizados em caminhões |  |  |  |  |  |  |  |  |
+
+|  | (inclusive para os fora-de- |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | estrada), ônibus, aviões, |  |  |  |  |  |  |  |
+|  | máquinas de |  |  |  |  |  |  |  |
+|  | terraplenagem, de |  |  |  |  |  |  |  |
+|  | construção e conservação |  |  |  |  |  |  |  |
+|  | de estradas, máquinas e |  |  |  |  |  |  |  |
+|  | tratores agrícolas, pá- |  |  |  |  |  |  |  |
+|  | carregadeira. |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 86,34% |
+|  | Pneus novos para |  |  |  |  |  |  |  |
+|  | motocicletas |  |  |  |  |  |  |  |
+|  |  | 16.003.00 | 4011.40.00 | 50% | 78,88% | 73,29% | 63,98% |  |
+|  | (NR dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 29048/24 – efeitos a |  |  |  |  |  |  |  |
+| 3.0 |  |  |  |  |  |  |  |  |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |
+|  |  | 16.003.00 | 4011.40.00 | 60% | 86,18% | 80,6% | 70,67% |  |
+|  | Redação original: Pneus |  |  |  |  |  |  |  |
+|  | novos para motocicletas. |  |  |  |  |  |  |  |
+|  | REVOGADO PELO DEC. |  |  |  |  |  |  |  |
+|  | 28385/23 – CONV. ICMS |  |  |  |  |  |  |  |
+|  | 106/23 – EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE 1º/09/23 – |  |  |  |  |  |  |  |
+| 4.0 |  | 16.004.00 | 4011 | 32% | 53,60% | 48,80% | 40,80% |  |
+|  | Outros tipos de pneus |  |  |  |  |  |  |  |
+|  | novos, exceto os itens |  |  |  |  |  |  |  |
+|  | classificados no CEST |  |  |  |  |  |  |  |
+|  | 16.005.00. |  |  |  |  |  |  |  |
+|  | Pneus novos de borracha |  |  |  |  |  |  |  |
+|  | dos tipos utilizados em |  |  |  |  |  |  |  |
+|  | bicicletas | 16.005.00 | 4011.50.00 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | (NR dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 29048/24 – efeitos a |  |  |  |  |  |  |  |
+| 5.0 |  |  |  |  |  |  |  |  |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |
+|  |  | 16.005.00 | 4011.50.00 | 35% |  |  |  |  |
+|  | Redação original: Pneus |  |  |  |  |  |  |  |
+|  | novos de borracha dos tipos |  |  |  |  |  |  |  |
+|  | utilizados em bicicletas. |  |  |  |  |  |  |  |
+|  | REVOGADO PELO DEC. |  |  |  |  |  |  |  |
+|  | 28385/23 – CONV. ICMS |  |  |  |  |  |  |  |
+|  | 106/23 – EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE 1º/09/23 – |  |  |  |  |  |  |  |
+| 7.0 |  | 16.007.00 | 4012.90 | 45% | 68,72% | 63,45% | 54,66% |  |
+|  | Protetores de Borracha, |  |  |  |  |  |  |  |
+|  | exceto os itens |  |  |  |  |  |  |  |
+|  | classificados no CEST |  |  |  |  |  |  |  |
+|  | 16.007.01. |  |  |  |  |  |  |  |
+|  | Protetores de borracha para | 16.007.01 | 4012.90 | 30% |  |  |  |  |
+|  |  |  |  |  | 55,03% | 50,19% | 42,11% |  |
+|  | bicicletas |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 61,49% |
+|  | (NR dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 29048/24 – efeitos a |  |  |  |  |  |  |  |
+| 7.1 |  |  |  |  |  |  |  |  |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |
+|  | Redação original: Protetores |  |  |  |  |  |  |  |
+|  |  | 16.007.01 | 4012.90 | 35% |  |  |  |  |
+|  | de borracha para bicicletas |  |  |  |  |  |  |  |
+|  | REVOGADO PELO DEC. |  |  |  |  |  |  |  |
+|  | 28385/23 – CONV. ICMS |  |  |  |  |  |  |  |
+|  | 106/23 – EFEITOS A |  |  |  |  |  |  |  |
+| 8.0 |  | 16.008.00 | 4013 | 45% | 68,73% | 63,45% | 54,67% |  |
+|  | PARTIR DE 1º/09/23 – |  |  |  |  |  |  |  |
+|  | Câmaras de ar de borracha, |  |  |  |  |  |  |  |
+|  | exceto os itens |  |  |  |  |  |  |  |
+
+|  |  | classificados no CEST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 16.009.00. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Câmaras de ar de borracha |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | dos tipos utilizados em |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 16.009.00 |  | 4013.20.00 |  | 30% |  |  | 55,03% |  | 50,19% |  | 42,11% |  |  |  |
+|  |  | bicicletas |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 61,49% |  |
+|  |  | (NR dada pelo Dec. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | 29048/24 – efeitos a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 9.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | partir de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Redação original: Câmaras de |  | 16.009.00 |  | 4013.20.00 |  | 35% |  |  |  |  |  |  |  |  |  |  |
+|  |  | ar de borracha dos tipos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | utilizados em bicicletas. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | TABELA XVII |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | PRODUTOS ALIMENTÍCIOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | MVA AJUSTADA |  |  |  |  |  | MVA |  |  |
+|  |  |  |  |  |  |  |  |  | MVA |  |  |  |  |  |  |  |  |  |
+|  | ITEM |  | DESCRIÇÃO |  | CEST |  | NCM/SH |  |  |  |  |  |  |  |  | CORRIGIDA |  |  |
+|  |  |  |  |  |  |  |  |  | ORIGINAL | 4% |  | 7% |  | 12% |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ALCGM |  |  |
+|  | 12.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | PELO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Leite em pó, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | DECRETO |  |  |  |  |  | 0402.1 |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | blocos ou grânulos, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 23783, DE |  |  |  | 17.012.00 |  | 0402.2 |  | 15% |  |  |  |  |  |  |  |  |  |
+|  |  |  | exceto creme de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 01.04.19 – |  |  |  |  |  | 0402.9 |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | leite. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 01.04.19 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Leite “Longa |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Vida” (UHT - |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | “Ultra High |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Temperature”), |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | em recipiente de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | conteúdo inferior |  |  |  | 0401.10.10 |  |  |  |  |  |  |  |  |  |  |  |
+|  | 16.0 |  |  |  | 17.016.00 |  |  |  | 28,40% | 53,12% |  | 48,34% |  | 40,36% |  | 59,50% |  |  |
+|  |  |  | ou igual a 2 |  |  |  | 0401.20.10 |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | litros. (NR dada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | pelo Dec. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | 29048/24 – efeitos |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | a partir de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Redação anterior: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Leite “Longa Vida” |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | (UHT - “Ultra High |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | 0401.10.10 |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Temperature”), em |  | 17.016.00 |  |  |  | 28,4% | 49,41% |  | 44,74% |  | 36,96% |  |  |  |  |
+|  | 16.0 |  | recipiente de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | 0401.20.10 |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | conteúdo inferior ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | igual a 2 litros. (AC |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | pelo Dec. 25368/20 – |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | efeitos a partir de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | 1º.09.20) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | 0401.10.10 |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | 17.016.00 |  |  |  | 15% | 33,82% |  | 29,64% |  | 22,67% |  |  |  |  |
+|  |  |  |  |  |  |  | 0401.20.10 |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Leite “longa vida” |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | (UHT - “Ultra High |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Temperature”), em |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+|  | recipiente de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | conteúdo inferior ou |  |  |  |  |  |  |  |
+|  | igual a 2 litros. |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DECRETO 23783, |  |  |  |  |  |  |  |
+|  | DE 01.04.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 01.04.19 |  |  |  |  |  |  |  |
+|  | Leite “Longa |  |  |  |  |  |  |  |
+|  | Vida” (UHT - |  |  |  |  |  |  |  |
+|  | “Ultra High |  |  |  |  |  |  |  |
+|  | Temperature”), |  |  |  |  |  |  |  |
+|  | em recipiente de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+| 16.1 |  |  | 0401.10.10 |  |  |  |  |  |
+|  | a 2 litros e inferior | 17.016.01 |  | 28,40% | 53,12% | 48,34% | 40,36% | 59,50% |
+|  |  |  | 0401.20.10 |  |  |  |  |  |
+|  | ou igual a 5 |  |  |  |  |  |  |  |
+|  | litros. (NR dada |  |  |  |  |  |  |  |
+|  | pelo Dec. |  |  |  |  |  |  |  |
+|  | 29048/24 – efeitos |  |  |  |  |  |  |  |
+|  | a partir de |  |  |  |  |  |  |  |
+|  | 12.01.24) |  |  |  |  |  |  |  |
+|  | Leite “Longa Vida” |  |  |  |  |  |  |  |
+|  | (UHT - “Ultra High |  |  |  |  |  |  |  |
+|  | Temperature”), em |  |  |  |  |  |  |  |
+|  | recipiente de |  |  |  |  |  |  |  |
+|  | conteúdo superior a 2 |  |  |  |  |  |  |  |
+|  | litros e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 5 litros. (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. 25368/20 – |  |  |  |  |  |  |  |
+| 16.1 |  |  | 0401.10.10 |  |  |  |  |  |
+|  | efeitos a partir de | 17.016.01 |  |  | 49,41% |  |  |  |
+|  |  |  |  | 28,4% |  | 44,74% | 36,96% |  |
+|  | 1º.09.20) |  |  |  |  |  |  |  |
+|  |  |  | 0401.20.10 |  |  |  |  |  |
+|  | Leite “longa vida” |  |  |  |  |  |  |  |
+|  | (UHT - “Ultra High |  |  |  |  |  |  |  |
+|  | Temperature”), em |  |  |  |  |  |  |  |
+|  |  |  | 0401.10.10 | 15% |  | 29,64% | 22,67% |  |
+|  | recipiente de | 17.016.01 |  |  | 33,82% |  |  |  |
+|  |  |  | 0401.20.10 |  |  |  |  |  |
+|  | conteúdo superior a 2 |  |  |  |  |  |  |  |
+|  | litros e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 5 litros. |  |  |  |  |  |  |  |
+|  | REVOGADO PELO |  |  |  |  |  |  |  |
+|  | DECRETO 23783, |  |  |  |  |  |  |  |
+|  | DE 01.04.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 01.04.19 |  |  |  |  |  |  |  |
+| 17.0 |  |  |  |  |  |  |  |  |
+| REVOGADO |  |  |  |  |  |  |  |  |
+| PELO |  |  |  |  |  |  |  |  |
+| DECRETO | Leite em recipiente |  |  |  |  |  |  |  |
+|  |  |  | 0401.40.10 |  |  |  |  |  |
+| 23783, DE | de conteúdo inferior | 17.017.00 |  | 15% | 33,82% | 29,64% | 22,67% |  |
+|  |  |  | 0401.50.10 |  |  |  |  |  |
+| 01.04.19 – | ou igual a 1 litro. |  |  |  |  |  |  |  |
+| EFEITOS A |  |  |  |  |  |  |  |  |
+| PARTIR DE |  |  |  |  |  |  |  |  |
+| 01.04.19 |  |  |  |  |  |  |  |  |
+| 17.1 |  |  |  |  |  |  |  |  |
+| REVOGADO |  |  |  |  |  |  |  |  |
+| PELO | Leite em recipiente |  |  |  |  |  |  |  |
+| DECRETO | de conteúdo superior |  | 0401.40.10 |  |  |  |  |  |
+|  |  | 17.017.01 |  | 15% | 33,82% | 29,64% | 22,67% |  |
+| 23783, DE | a 1 litro e inferior ou |  | 0401.50.10 |  |  |  |  |  |
+| 01.04.19 – | igual a 5 litros. |  |  |  |  |  |  |  |
+| EFEITOS A |  |  |  |  |  |  |  |  |
+| PARTIR DE |  |  |  |  |  |  |  |  |
+
+| 01.04.19 |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 18.0 |  |  |  |  |  |  |  |  |
+| REVOGADO |  |  |  |  |  |  |  |  |
+| PELO | Leite do tipo |  |  |  |  |  |  |  |
+| DECRETO | pasteurizado em |  |  |  |  |  |  |  |
+|  |  |  | 0401.10.90 |  |  |  |  |  |
+| 23783, DE | recipiente de | 17.018.00 |  | 15% | 33,82% | 29,64% | 22,67% |  |
+|  |  |  | 0401.20.90 |  |  |  |  |  |
+| 01.04.19 – | conteúdo inferior ou |  |  |  |  |  |  |  |
+| EFEITOS A | igual a 1 litro. |  |  |  |  |  |  |  |
+| PARTIR DE |  |  |  |  |  |  |  |  |
+| 01.04.19 |  |  |  |  |  |  |  |  |
+| 18.1 |  |  |  |  |  |  |  |  |
+| REVOGADO |  |  |  |  |  |  |  |  |
+|  | Leite do tipo |  |  |  |  |  |  |  |
+| PELO |  |  |  |  |  |  |  |  |
+|  | pasteurizado em |  |  |  |  |  |  |  |
+| DECRETO |  |  |  |  |  |  |  |  |
+|  | recipiente de |  | 0401.10.90 |  |  |  |  |  |
+| 23783, DE |  | 17.018.01 |  | 15% | 33,82% | 29,64% | 22,67% |  |
+|  | conteúdo superior a 1 |  | 0401.20.90 |  |  |  |  |  |
+| 01.04.19 – |  |  |  |  |  |  |  |  |
+|  | litro e inferior ou |  |  |  |  |  |  |  |
+| EFEITOS A |  |  |  |  |  |  |  |  |
+|  | igual a 5 litros. |  |  |  |  |  |  |  |
+| PARTIR DE |  |  |  |  |  |  |  |  |
+| 01.04.19 |  |  |  |  |  |  |  |  |
+| 19.0 |  |  |  |  |  |  |  |  |
+|  | Creme de leite, em |  |  |  |  |  |  |  |
+| REVOGADO |  |  |  |  |  |  |  |  |
+|  | recipiente de |  | 0401.40.2 |  |  |  |  |  |
+| PELO |  |  |  |  |  |  |  |  |
+|  | conteúdo inferior ou |  |  |  |  |  |  |  |
+| DECRETO |  |  | 0402.21.30 |  |  |  |  |  |
+|  | igual a 1 kg |  |  |  |  |  |  |  |
+| 23783, DE |  | 17.019.00 | 0402.29.30 | 15% |  |  |  |  |
+|  | (AC pelo Dec. |  |  |  |  |  |  |  |
+| 01.04.19 – |  |  | 0402.9 |  |  |  |  |  |
+|  | 23129, de 20.08.18 – |  |  |  |  |  |  |  |
+| EFEITOS A |  |  |  |  |  |  |  |  |
+|  | efeitos a partir de |  |  |  |  |  |  |  |
+| PARTIR DE | 22.08.18) |  |  |  |  |  |  |  |
+| 01.04.19 |  |  |  |  |  |  |  |  |
+| 19.1 |  |  |  |  |  |  |  |  |
+|  | Creme de leite, em |  |  |  |  |  |  |  |
+| REVOGADO |  |  |  |  |  |  |  |  |
+|  | recipiente de |  |  |  |  |  |  |  |
+| PELO | conteúdo superior a 1 |  | 0401.40.2 |  |  |  |  |  |
+| DECRETO |  |  |  |  |  |  |  |  |
+|  | kg |  | 0402.21.30 |  |  |  |  |  |
+| 23783, DE |  | 17.019.01 |  | 15% |  |  |  |  |
+|  | (AC pelo Dec. |  | 0402.29.30 |  |  |  |  |  |
+| 01.04.19 – |  |  |  |  |  |  |  |  |
+|  | 23129, de 20.08.18 – |  | 0402.9 |  |  |  |  |  |
+| EFEITOS A |  |  |  |  |  |  |  |  |
+| PARTIR DE | efeitos a partir de |  |  |  |  |  |  |  |
+|  | 22.08.18) |  |  |  |  |  |  |  |
+| 01.04.19 |  |  |  |  |  |  |  |  |
+| 19.2 |  |  |  |  |  |  |  |  |
+| REVOGADO |  |  |  |  |  |  |  |  |
+| PELO |  |  | 0401.10 |  |  |  |  |  |
+|  | Outros cremes de |  |  |  |  |  |  |  |
+| DECRETO |  |  | 0401.20 |  |  |  |  |  |
+|  | leite, em recipiente |  |  |  |  |  |  |  |
+| 23783, DE |  | 17.019.02 | 0401.50 | 15% |  |  |  |  |
+|  | de conteúdo inferior |  |  |  |  |  |  |  |
+| 01.04.19 – |  |  | 0402.10 |  |  |  |  |  |
+|  | ou igual a 1 kg. |  |  |  |  |  |  |  |
+| EFEITOS A |  |  | 0402.29.20 |  |  |  |  |  |
+| PARTIR DE |  |  |  |  |  |  |  |  |
+| 01.04.19 |  |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | especial, em |  |  |  |  |  |  |  |
+| 44.0 | embalagem |  | 17.044.001101.00.10 | 50% |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 1 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | especial, em |  |  |  |  |  |  |  |
+| 44.1 | embalagem |  | 17.044.011101.00.10 | 100% |  |  |  |  |
+|  | superior a 1 kg e |  |  |  |  |  |  |  |
+|  | inferior a 5 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | especial, em |  |  |  |  |  |  |  |
+| 44.2 |  |  | 17.044.021101.00.10 | 100% |  |  |  |  |
+|  | embalagem igual |  |  |  |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | especial, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+| 44.3 |  |  | 17.044.031101.00.10 | 100% |  |  |  |  |
+|  | superior a 5 kg e |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 25 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | especial, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 25 kg |  |  |  |  |  |  |  |
+|  | e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 50 kg. |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida | 17.044.04 | 1101.00.10 | 100% |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+|  | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+| 44.4 | salgadinhos e |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Farinha de trigo | 17.044.04 |  |  |  |  |  |  |
+|  | especial, em | 17.044.00 | 1101.00.10 | 100% |  |  |  |  |
+|  | embalagem superior |  |  |  |  |  |  |  |
+|  | a 25 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 50 kg. |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto |  |  |  |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+|  | outros, os quais se |  |  |  |  |  |  |  |
+|  | consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua saída. |  |  |  |  |  |  |  |
+
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | comum, em |  |  |  |  |  |  |  |
+| 44.5 |  |  | 17.044.051101.00.10 |  |  |  |  |  |
+|  | embalagem igual |  |  | 100% |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | comum, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+| 44.6 |  |  | 17.044.061101.00.10 | 100% |  |  |  |  |
+|  | superior a 5 kg e |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 25 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | comum, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 25 kg |  |  |  |  |  |  |  |
+|  | e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 50 kg. |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  |  |  |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de | 17.044.07 | 1101.00.10 | 100% |  |  |  |  |
+| 44.7 | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+|  | salgadinhos e |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | comum, em |  |  |  |  |  |  |  |
+|  | embalagem superior |  |  |  |  |  |  |  |
+|  |  | 17.044.07 | 1101.00.10 | 100% |  |  |  |  |
+|  | a 25 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 50 kg. |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto |  |  |  |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+
+|  | outros, os quais se |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua saída. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | doméstica |  |  |  |  |  |  |  |
+|  | especial, em |  |  |  |  |  |  |  |
+| 44.8 | embalagem |  | 17.044.081101.00.10 | 100% |  |  |  |  |
+|  | superior a 5 kg e |  |  |  |  |  |  |  |
+|  | inferior e igual a |  |  |  |  |  |  |  |
+|  | 10 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | doméstica com |  |  |  |  |  |  |  |
+|  | fermento, em |  |  |  |  |  |  |  |
+| 44.9 | embalagem |  | 17.044.091101.00.10 | 100% |  |  |  |  |
+|  | superior a 5 kg e |  |  |  |  |  |  |  |
+|  | inferior e igual a |  |  |  |  |  |  |  |
+|  | 10 kg. |  |  |  |  |  |  |  |
+
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | especial, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 50 |  |  |  |  |  |  |  |
+|  | kg. (NR dada |  |  |  |  |  |  |  |
+|  | pelo Dec. |  |  |  |  |  |  |  |
+|  | 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  |  |  |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+|  |  | 17.044.10 | 1101.00.10 | 100% |  |  |  |  |
+|  | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+|  | salgadinhos e |  |  |  |  |  |  |  |
+| 44.10 |  |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | especial, em |  |  |  |  |  |  |  |
+|  | embalagem superior |  |  |  |  |  |  |  |
+|  | a 50 kg. |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto | 17.044.10 | 1101.00.10 | 100% |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+|  | outros, os quais se |  |  |  |  |  |  |  |
+|  | consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua saída. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | comum, em |  |  |  |  |  |  |  |
+| 44.11 | embalagem |  | 17.044.111101.00.10 | 50% |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 1 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+| 44.12 | comum, em |  | 17.044.121101.00.10 | 100% |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+
+|  | superior a 1 kg e |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | inferior a 5 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | comum, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 50 |  |  |  |  |  |  |  |
+|  | kg. |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  |  |  |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  |  | 17.044.13 | 1101.00.10 | 100% |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+|  | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+| 44.13 |  |  |  |  |  |  |  |  |
+|  | salgadinhos e |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  |  | 17.044.13 | 1101.00.10 | 100% |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | comum, em |  |  |  |  |  |  |  |
+|  | embalagem superior |  |  |  |  |  |  |  |
+|  | a 50 kg. |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto |  |  |  |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+|  | outros, os quais se |  |  |  |  |  |  |  |
+|  | consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua saída. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | doméstica |  |  |  |  |  |  |  |
+|  | especial, em |  |  |  |  |  |  |  |
+| 44.14 |  |  | 17.044.141101.00.10 | 50% |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 1 kg. |  |  |  |  |  |  |  |
+
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | doméstica |  |  |  |  |  |  |  |
+|  | especial, em |  |  |  |  |  |  |  |
+| 44.15 |  |  | 17.044.151101.00.10 | 100% |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 1 kg e |  |  |  |  |  |  |  |
+|  | inferior a 5 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | doméstica |  |  |  |  |  |  |  |
+| 44.16 | especial, em |  | 17.044.161101.00.10 | 100% |  |  |  |  |
+|  | embalagem igual |  |  |  |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | doméstica |  |  |  |  |  |  |  |
+| 44.17 | especial, em |  | 17.044.171101.00.10 | 100% |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 10 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | doméstica com |  |  |  |  |  |  |  |
+|  | fermento, em |  |  |  |  |  |  |  |
+| 44.18 |  |  | 17.044.181101.00.10 | 50% |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 1 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | doméstica com |  |  |  |  |  |  |  |
+|  | fermento, em |  |  |  |  |  |  |  |
+| 44.19 |  |  | 17.044.191101.00.10 | 100% |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 1 kg e |  |  |  |  |  |  |  |
+|  | inferior a 5 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | doméstica com |  |  |  |  |  |  |  |
+| 44.20 | fermento, em |  | 17.044.201101.00.10 | 100% |  |  |  |  |
+|  | embalagem igual |  |  |  |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+|  | Farinha de trigo |  |  |  |  |  |  |  |
+|  | doméstica com |  |  |  |  |  |  |  |
+| 44.21 | fermento, em |  | 17.044.211101.00.10 | 100% |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 10 kg. |  |  |  |  |  |  |  |
+|  | Outras farinhas |  |  |  |  |  |  |  |
+|  | de trigo, em |  |  |  |  |  |  |  |
+| 44.22 | embalagem |  | 17.044.221101.00.10 | 50% |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 1 kg. |  |  |  |  |  |  |  |
+|  | Outras farinhas |  |  |  |  |  |  |  |
+|  | de trigo, em |  |  |  |  |  |  |  |
+| 44.23 | embalagem |  | 17.044.231101.00.10 | 100% |  |  |  |  |
+|  | superior a 1 kg e |  |  |  |  |  |  |  |
+|  | inferior a 5 kg. |  |  |  |  |  |  |  |
+|  | Outras farinhas |  |  |  |  |  |  |  |
+|  | de trigo, em |  |  |  |  |  |  |  |
+| 44.24 |  |  | 17.044.241101.00.10 | 100% |  |  |  |  |
+|  | embalagem igual |  |  |  |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+|  | Outras farinhas |  |  |  |  |  |  |  |
+| 44.25 | de trigo, em |  | 17.044.251101.00.10 | 100% |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+
+|  | superior a 5 kg e |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 25 kg. |  |  |  |  |  |  |  |
+|  | Outras farinhas |  |  |  |  |  |  |  |
+|  | de trigo, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 25 kg |  |  |  |  |  |  |  |
+|  | e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 50 kg. |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  |  |  |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  |  | 17.044.26 | 1101.00.10 | 100% |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+|  | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+| 44.26 | salgadinhos e |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Outras farinhas de | 17.044.26 | 1101.00.10 | 100% |  |  |  |  |
+|  | trigo, em embalagem |  |  |  |  |  |  |  |
+|  | superior a 25 kg e |  |  |  |  |  |  |  |
+|  | inferior ou igual a 50 |  |  |  |  |  |  |  |
+|  | kg. |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto |  |  |  |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+|  | outros, os quais se |  |  |  |  |  |  |  |
+|  | consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua saída. |  |  |  |  |  |  |  |
+
+|  | Outras farinhas |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | de trigo, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 50 |  |  |  |  |  |  |  |
+|  | kg. |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  |  |  |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  |  | 17.044.27 | 1101.00.10 | 100% |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+|  | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+| 44.27 |  |  |  |  |  |  |  |  |
+|  | salgadinhos e |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Outras farinhas de |  |  |  |  |  |  |  |
+|  | trigo, em embalagem |  |  |  |  |  |  |  |
+|  | superior a 50 kg. |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto |  |  |  |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  |  | 17.044.27 | 1101.00.10 | 100% |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+|  | outros, os quais se |  |  |  |  |  |  |  |
+|  | consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua saída. |  |  |  |  |  |  |  |
+
+|  | Farinha de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | mistura de trigo |  |  |  |  |  |  |  |
+|  | com centeio |  |  |  |  |  |  |  |
+|  | (méteil) |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  |  |  |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  |  | 17.045.00 | 1101.00.20 | 100% |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+|  | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+| 45.0 |  |  |  |  |  |  |  |  |
+|  | salgadinhos e |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  |  | 17.045.00 | 1101.00.20 | 100% |  |  |  |  |
+|  | Farinha de mistura |  |  |  |  |  |  |  |
+|  | de trigo com centeio |  |  |  |  |  |  |  |
+|  | (méteil) |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto |  |  |  |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+|  | outros, os quais se |  |  |  |  |  |  |  |
+|  | consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua saída. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  |  |  | 17.046.001901.20.00 |  |  |  |  |  |
+| 46.0 | bolos, em |  |  | 35% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | inferior a 5 kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  |  |  | 17.046.011901.20.00 |  |  |  |  |  |
+| 46.1 | bolos, em |  |  | 35% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | embalagem igual |  |  |  |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+
+|  | Misturas e |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | bolos, em |  |  |  |  |  |  |  |
+|  |  | 17.046.0 | 1901.20.00 |  |  |  |  |  |
+| 46.2 | embalagem |  |  | 35% |  |  |  |  |
+|  |  | 2 | 1901.90.90 |  |  |  |  |  |
+|  | superior a 5 kg e |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 25 kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | bolos, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 25 kg e |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 50 kg. |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  |  |  |  |  |  |  |
+|  | por panificadora, |  | 1901.20.00 |  |  |  |  |  |
+|  |  |  |  | 100% |  |  |  |  |
+|  | confeitaria e | 17.046.03 | 1901.90.90 |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+|  | pães, biscoitos, |  |  |  |  |  |  |  |
+| 46.3 | bolos, |  |  |  |  |  |  |  |
+|  | salgadinhos e |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Misturas e |  | 1901.20.00 |  |  |  |  |  |
+|  |  |  |  | 100% |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  |  | 17.046.03 | 1901.90.90 |  |  |  |  |  |
+|  | bolos, em |  |  |  |  |  |  |  |
+|  | embalagem superior |  |  |  |  |  |  |  |
+|  | a 25 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 50 kg. |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto |  |  |  |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+|  | outros, os quais se |  |  |  |  |  |  |  |
+|  | consideram já |  |  |  |  |  |  |  |
 
 tributados por ocasião de sua saída.
 
-Misturas e preparações para bolos, em embalagem superior a 50 kg. (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22)
+|  | Misturas e |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | preparações |  |  |  |  |  |  |  |
+|  | para bolos, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 50 |  |  |  |  |  |  |  |
+|  | kg. |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  | 1901.20.00 |  |  |  |  |  |
+|  |  | 17.046.04 |  | 100% |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+|  | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+| 46.4 |  |  |  |  |  |  |  |  |
+|  | salgadinhos e |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  |  |  | 1901.20.00 |  |  |  |  |  |
+|  | Misturas e | 17.046.04 |  | 100% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | bolos, em |  |  |  |  |  |  |  |
+|  | embalagem superior |  |  |  |  |  |  |  |
+|  | a 50 kg. |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto |  |  |  |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+|  | outros, os quais se |  |  |  |  |  |  |  |
+|  | consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua saída. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | pães com menos |  | 17.046.051901.20.00 |  |  |  |  |  |
+| 46.5 |  |  |  | 35% |  |  |  |  |
+|  | de 80% de |  | 1901.90.90 |  |  |  |  |  |
+|  | farinha de trigo |  |  |  |  |  |  |  |
+|  | na sua |  |  |  |  |  |  |  |
 
-46.4
+|  | composição final, |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | inferior a 5 kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | pães com menos |  |  |  |  |  |  |  |
+|  | de 80% de |  |  |  |  |  |  |  |
+|  |  |  | 17.046.061901.20.00 |  |  |  |  |  |
+| 46.6 | farinha de trigo |  |  | 35% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | na sua |  |  |  |  |  |  |  |
+|  | composição final, |  |  |  |  |  |  |  |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | igual a 5 kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | pães com menos |  |  |  |  |  |  |  |
+|  | de 80% de |  |  |  |  |  |  |  |
+|  | farinha de trigo |  |  |  |  |  |  |  |
+|  |  |  | 17.046.071901.20.00 |  |  |  |  |  |
+| 46.7 | na sua |  |  | 35% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | composição final, |  |  |  |  |  |  |  |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | superior a 5 kg e |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 25 kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | pães com menos |  |  |  |  |  |  |  |
+|  | de 80% de |  |  |  |  |  |  |  |
+|  | farinha de trigo |  |  |  |  |  |  |  |
+|  |  |  | 17.046.081901.20.00 |  |  |  |  |  |
+| 46.8 | na sua |  |  |  |  |  |  |  |
+|  |  |  | 1901.90.90 | 100% |  |  |  |  |
+|  | composição final, |  |  |  |  |  |  |  |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | superior a 25 kg e |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 50 kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | pães com menos |  |  |  |  |  |  |  |
+|  | de 80% de |  |  |  |  |  |  |  |
+|  |  |  | 17.046.091901.20.00 |  |  |  |  |  |
+| 46.9 | farinha de trigo |  |  | 100% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | na sua |  |  |  |  |  |  |  |
+|  | composição final, |  |  |  |  |  |  |  |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | superior a 50 kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | pães com, no |  |  |  |  |  |  |  |
+|  | mínimo, 80% de |  |  |  |  |  |  |  |
+|  |  |  | 17.046.101901.20.00 |  |  |  |  |  |
+| 46.10 | farinha de trigo |  |  | 100% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | na sua |  |  |  |  |  |  |  |
+|  | composição final, |  |  |  |  |  |  |  |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | inferior a 5 kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  |  |  | 17.046.111901.20.00 |  |  |  |  |  |
+| 46.11 | preparações para |  |  |  |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | pães com, no |  |  | 100% |  |  |  |  |
 
-Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida 1901.20.00 por panificadora, 17.046.04 1901.90.90 100% confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: 1901.20.00 Misturas e 17.046.04 1901.90.90 preparações para bolos, em embalagem superior a 50 kg. Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já tributados por ocasião de sua saída.
-
-46.5
-
-100%
-
-Misturas e preparações para pães com menos 1901.20.00 17.046.05 35% de 80% de 1901.90.90 farinha de trigo na sua
-
-46.6
-
-46.7
-
-46.8
-
-46.9
-
-46.10
-
-46.11
-
-composição final, em embalagem inferior a 5 kg. Misturas e preparações para pães com menos de 80% de 1901.20.00 farinha de trigo 17.046.06 35% 1901.90.90 na sua composição final, em embalagem igual a 5 kg. Misturas e preparações para pães com menos de 80% de farinha de trigo 1901.20.00 na sua 17.046.07 35% 1901.90.90 composição final, em embalagem superior a 5 kg e inferior ou igual a 25 kg. Misturas e preparações para pães com menos de 80% de farinha de trigo 1901.20.00 na sua 17.046.08 1901.90.90 100% composição final, em embalagem superior a 25 kg e inferior ou igual a 50 kg. Misturas e preparações para pães com menos de 80% de 1901.20.00 farinha de trigo 17.046.09 100% 1901.90.90 na sua composição final, em embalagem superior a 50 kg. Misturas e preparações para pães com, no mínimo, 80% de 1901.20.00 farinha de trigo 17.046.10 100% 1901.90.90 na sua composição final, em embalagem inferior a 5 kg. Misturas e 1901.20.00 preparações para 17.046.11 1901.90.90 pães com, no 100%
-
-46.12
-
-46.13
-
-mínimo, 80% de farinha de trigo na sua composição final, em embalagem igual a 5 kg. Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo 1901.20.00 na sua 17.046.12 100% 1901.90.90 composição final, em embalagem superior a 5 kg e inferior ou igual a 25kg. Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 kg. (NR dada pelo 17.046.13 1901.20.00 100% Dec. 27156/22 – 1901.90.90 efeitos a partir de 11.05.22) Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos, salgadinhos e 1901.20.00 outros, os quais 17.046.13 1901.90.90 se consideram já tributados por ocasião de sua saída. Redação
-
-original:
-
-100%
+|  | mínimo, 80% de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | farinha de trigo |  |  |  |  |  |  |  |
+|  | na sua |  |  |  |  |  |  |  |
+|  | composição final, |  |  |  |  |  |  |  |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | igual a 5 kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | pães com, no |  |  |  |  |  |  |  |
+|  | mínimo, 80% de |  |  |  |  |  |  |  |
+|  | farinha de trigo |  |  |  |  |  |  |  |
+|  |  |  | 17.046.121901.20.00 |  |  |  |  |  |
+| 46.12 | na sua |  |  | 100% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | composição final, |  |  |  |  |  |  |  |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | superior a 5 kg e |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 25kg. |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações |  |  |  |  |  |  |  |
+|  | para pães com, |  |  |  |  |  |  |  |
+|  | no mínimo, 80% |  |  |  |  |  |  |  |
+|  | de farinha de |  |  |  |  |  |  |  |
+|  | trigo na sua |  |  |  |  |  |  |  |
+|  | composição |  |  |  |  |  |  |  |
+|  | final, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 25 kg |  |  |  |  |  |  |  |
+|  | e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 50 kg. |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  |  | 17.046.13 | 1901.20.00 |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  | 100% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+| 46.13 |  |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  |  |  |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+|  | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+|  | salgadinhos e |  |  |  |  |  |  |  |
+|  |  |  | 1901.20.00 |  |  |  |  |  |
+|  | outros, os quais |  |  | 100% |  |  |  |  |
+|  |  | 17.046.13 | 1901.90.90 |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
 
 Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 kg. Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já tributados por ocasião de sua saída.
 
-Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 50 kg. (NR dada pelo Dec. 27156/22 – efeitos a partir de 11.05.22)
-
-46.14
-
-Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento 17.046.14 1901.20.00 100% 1901.90.90 similar, ainda que destinada à fabricação de pães, biscoitos, bolos, salgadinhos e outros, os quais se consideram já tributados por ocasião de sua saída. Redação original: Misturas e preparações para pães com, no mínimo, 80% de 1901.20.00 farinha de trigo na 17.046.14 1901.90.90 sua composição final, em embalagem superior a 50 kg. Nota 1: O disposto neste item aplica-se também à farinha de trigo adquirida por panificadora, confeitaria e estabelecimento similar, ainda que destinada à fabricação de pães, biscoitos, bolos e outros, os quais se consideram já tributados por
-
-100%
+|  | Misturas e |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | preparações |  |  |  |  |  |  |  |
+|  | para pães com, |  |  |  |  |  |  |  |
+|  | no mínimo, 80% |  |  |  |  |  |  |  |
+|  | de farinha de |  |  |  |  |  |  |  |
+|  | trigo na sua |  |  |  |  |  |  |  |
+|  | composição |  |  |  |  |  |  |  |
+|  | final, em |  |  |  |  |  |  |  |
+|  | embalagem |  |  |  |  |  |  |  |
+|  | superior a 50 |  |  |  |  |  |  |  |
+|  | kg. |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 11.05.22) |  |  |  |  |  |  |  |
+|  | Nota 1: O |  |  |  |  |  |  |  |
+|  | disposto neste |  |  |  |  |  |  |  |
+|  | item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha |  |  |  |  |  |  |  |
+|  | de trigo adquirida |  |  |  |  |  |  |  |
+|  | por panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  |  |  | 1901.20.00 | 100% |  |  |  |  |
+|  | estabelecimento | 17.046.14 |  |  |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de |  |  |  |  |  |  |  |
+| 46.14 | pães, biscoitos, |  |  |  |  |  |  |  |
+|  | bolos, |  |  |  |  |  |  |  |
+|  | salgadinhos e |  |  |  |  |  |  |  |
+|  | outros, os quais |  |  |  |  |  |  |  |
+|  | se consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
+|  | ocasião de sua |  |  |  |  |  |  |  |
+|  | saída. |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações para |  |  |  |  |  |  |  |
+|  | pães com, no |  |  |  |  |  |  |  |
+|  | mínimo, 80% de |  |  |  |  |  |  |  |
+|  |  |  | 1901.20.00 |  |  |  |  |  |
+|  | farinha de trigo na | 17.046.14 |  |  |  |  |  |  |
+|  |  |  | 1901.90.90 | 100% |  |  |  |  |
+|  | sua composição |  |  |  |  |  |  |  |
+|  | final, em embalagem |  |  |  |  |  |  |  |
+|  | superior a 50 kg. |  |  |  |  |  |  |  |
+|  | Nota 1: O disposto |  |  |  |  |  |  |  |
+|  | neste item aplica-se |  |  |  |  |  |  |  |
+|  | também à farinha de |  |  |  |  |  |  |  |
+|  | trigo adquirida por |  |  |  |  |  |  |  |
+|  | panificadora, |  |  |  |  |  |  |  |
+|  | confeitaria e |  |  |  |  |  |  |  |
+|  | estabelecimento |  |  |  |  |  |  |  |
+|  | similar, ainda que |  |  |  |  |  |  |  |
+|  | destinada à |  |  |  |  |  |  |  |
+|  | fabricação de pães, |  |  |  |  |  |  |  |
+|  | biscoitos, bolos e |  |  |  |  |  |  |  |
+|  | outros, os quais se |  |  |  |  |  |  |  |
+|  | consideram já |  |  |  |  |  |  |  |
+|  | tributados por |  |  |  |  |  |  |  |
 
 ocasião de sua saída.
 
@@ -9150,4267 +5644,3727 @@ ocasião de sua saída.
 
 Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 19.05, 1901.20.00 exceto os 17.046.15 100% 1901.90.90 previstos nos CEST 17.046.00 a 17.046.14 e 17.046.16 (AC pelo Dec. 24667, de 10.01.20 – efeitos a partir
 
-de 1º.01.20 – Conv. ICMS 165/19)
-
-46.16
-
-65.0
-
-66.0
-
-67.0
-
-Misturas e preparações com, no mínimo, 80% de farinha de trigo na sua composição final, exceto as descritas nos CEST 17.046.10 17.046.16 1901.20.00 100% 1901.90.90 a 17.046.15. (AC pelo Dec. 24667, de 10.01.20 – efeitos a partir de 1º.01.20 – Conv. ICMS 165/19) Óleo de soja refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as 17.065.00 1507.90.11 27% embalagens individuais de conteúdo inferior ou igual a 15 mililitros. Óleo de amendoim refinado, em recipientes com capacidade inferior ou igual a 17.066.00 1508 27% 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros. Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as 17.067.00 1509 27% embalagens individuais de conteúdo inferior ou igual a 20 mililitros.
-
-67.1
-
-67.2
-
-68.0
-
-Azeites de oliva, em recipientes com capacidade igual ou superior 17.067.01 1509 a 2 litros e inferior ou igual a 5 litros. Azeites de oliva, em recipientes com capacidade 17.067.02 1509 superior a 5 litros.
-
-Outros óleos e respectivas frações, obtidos exclusivamente a partir de azeitonas, mesmo refinados, mas não quimicamente modificados, e misturas desses óleos ou frações 17.068.00 1510 com óleos ou frações da posição 15.09, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros (NR dada pelo Dec. 27156/22 – 17.068.00 1510.00.00 efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Outros óleos e respectivas frações, obtidos
-
-27%
-
-27%
-
-27%
-
-27%
-
-exclusivamente a partir de azeitonas, mesmo refinados, mas não quimicamente modificados, e misturas desses óleos ou frações com óleos ou frações da posição 15.09, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros.
-
-69.0
-
-70.0
-
-Óleo de girassol em recipientes com capacidade inferior ou igual a 5 litros, exceto as 1512.19.11 17.069.00 27% embalagens 1512.29.10 individuais de conteúdo inferior ou igual a 15 mililitros. Óleo de canola, em recipientes com capacidade inferior ou igual a 5 litros, exceto as 17.070.00 1514.1 27% embalagens individuais de conteúdo inferior ou igual a 15 mililitros.
-
-71.0
-
-72.0
-
-73.0
-
-74.0
-
-75.0
-
-76.0
-
-Óleo de linhaça refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as 17.071.00 1515.19.00 27% embalagens individuais de conteúdo inferior ou igual a 15 mililitros. Óleo de milho refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as 17.072.00 1515.29.10 27% embalagens individuais de conteúdo inferior ou igual a 15 mililitros. Outros óleos refinados, em recipientes com capacidade inferior ou igual a 5 litros, exceto as 17.073.00 1512.29.90 27% embalagens individuais de conteúdo inferior ou igual a 15 mililitros. Misturas de óleos refinados, para consumo humano, em recipientes com capacidade inferior ou igual a 17.074.00 1517.90.10 27% 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros. 1511 Outros óleos 1513 vegetais 1514 27% comestíveis não 17.075.00 1515 especificados 1516 anteriormente. 1518 Enchidos (embutidos) e 17.076.00 1601.00.00 35% produtos
-
-77.0 77.1 78.0
-
-83.0
-
-semelhantes, de carne, miudezas ou sangue, exceto salsicha, linguiça e mortadela. Salsicha e linguiça, exceto 17.077.00 1601.00.00 35% as descritas nos CEST 17.077.01 Salsicha em lata 17.077.01 1601.00.00 35% Mortadela. 17.078.00 1601.00.00 35% Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse 0210.20.00 gado submetidos 17.083.00 0210.99.00 35,00% à salga, secagem 1502 ou desidratação, exceto os descritos no CEST 17.083.01 (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) 0210.20.00 Redação Original: 17.083.00 0210.99.00 Carne de gado 1502 bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação.
-
-83.1
-
-84.0
-
-35%
-
-Charque e 17.083.01 0210.20.00 35,00% jerkedbeef (AC pelo Dec. 24684, de 15.01.20 – efeitos a partir de 15.01.2020 – Conv. ICMS 38/19) Carne de gado bovino, ovino e bufalino e demais 0201 produtos 0202 17.084.00 35% comestíveis 0204 resultantes da 0206 matança desse gado frescos,
-
-refrigerados congelados.
-
-86.0
-
-87.0
-
-ou
-
-Carnes e demais produtos comestíveis frescos, 0210.99.00 resfriados, 17.086.00 1502.10.19 30% congelados, 1502.90.00 salgados ou salmourados resultantes do abate de caprinos. Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou 0207 defumados, 0209 resultantes do abate de aves, 17.087.00 0210.99.00 30% 1501 exceto os descritos no CEST 17.087.02 (NR dada pelo Dec. 26965, de 10.03.22 - efeitos a partir 17.087.00 0207 de 11.03.2022) Redação Original: Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves, exceto os descritos no CEST 17.087.02.
-
-87.1
-
-30%
-
-0209 0210.99.00 1501
-
-Carnes e demais produtos 0203 comestíveis 0206 frescos, 0209 17.087.01 30% resfriados, 0210.1 congelados, 0210.99.00 salgados, em 1501 salmoura,
-
-41,82% 37,39% 30,00%
-
-87.2
-
-simplesmente temperados, secos ou defumados, resultantes do abate de suínos. Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas. (NR dada pelo Dec. 17.087.02 0207.1 0207.2 26965, de 10.03.22 - efeitos a partir de 17.087.02 11.03.2022) 0207.1 Redação Original: Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas.
-
-96.0
-
-96.1
-
-96.2
-
-96.3
-
-99.0
-
-0207.2
-
-Café torrado e moído, em embalagens de conteúdo inferior ou igual a 2 kg, 17.096.00 0901 exceto os classificados nos CEST 17.096.04 e 17.096.05 Café torrado e moído, em embalagens de 17.096.01 0901 conteúdo superior a 2 kg. Café torrado em grãos, em embalagens de 17.096.02 0901 conteúdo inferior ou igual a 2 kg. Café torrado em grãos, em embalagens de 17.096.03 0901 conteúdo superior a 2 kg.
-
-30% 41,82% 37,39% 30,00% 30%
-
-30%
-
-30%
-
-30%
-
-30%
-
-REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1701.1 17.099.00 40% 1º.03.19 - Açúcar 1701.99.00 refinado, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as
-
-99.1
-
-99.2
-
-100.0
-
-100.1
-
-embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1701.1 17.099.01 1º.03.19 - Açúcar 1701.99.00 refinado, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A 1701.1 PARTIR DE 17.099.02 1701.99.00 1º.03.19 - Açúcar refinado, em embalagens de conteúdo superior a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1º.03.19 - Açúcar refinado adicionado de aromatizante ou de corante em 17.100.00 embalagens de 1701.91.00 conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g. REVOGADO PELO DEC. 23626, DE 05.02.19 – 17.100.01 1701.91.00 EFEITOS A PARTIR DE 1º.03.19 - Açúcar refinado
-
-40%
-
-40%
-
-40%
-
-40%
-
-100.2
-
-101.0
-
-101.1
-
-101.2
-
-adicionado de aromatizante ou de corante em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1º.03.19 - Açúcar 17.100.02 1701.91.00 refinado adicionado de aromatizante ou de corante em embalagens de conteúdo superior a 5 kg REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1º.03.19 - Açúcar cristal, em embalagens de 1701.1 conteúdo inferior 17.101.00 1701.99.00 ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1701.1 17.101.01 1º.03.19 - Açúcar 1701.99.00 cristal, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – 1701.1 17.101.02 EFEITOS A 1701.99.00 PARTIR DE 1º.03.19 - Açúcar cristal, em
-
-40%
-
-40%
-
-40%
-
-40%
-
-102.0
-
-102.1
-
-102.2
-
-103.0
-
-embalagens de conteúdo superior a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1º.03.19 - Açúcar cristal adicionado de aromatizante ou de corante, em embalagens de 17.102.00 1701.91.00 conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1º.03.19 - Açúcar 17.102.01 1701.91.00 cristal adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1º.03.19 - Açúcar 17.102.02 1701.91 cristal adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 5 kg REVOGADO PELO DEC. 23626, DE 05.02.19 – 1701.1 EFEITOS A 17.103.00 1701.99.00 PARTIR DE 1º.03.19 - Outros tipos de açúcar, em embalagens de
-
-40%
-
-40%
-
-40%
-
-40%
-
-103.1
-
-103.2
-
-104.0
-
-104.1
-
-conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1701.1 17.103.01 1º.03.19 - Outros 1701.99.00 tipos de açúcar, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A 1701.1 PARTIR DE 17.103.02 1701.99.00 1º.03.19 - Outros tipos de açúcar, em embalagens de conteúdo superior a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1º.03.19 -Outros tipos de açúcar adicionado de aromatizante ou de corante, em 17.104.00 1701.91.00 embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g. REVOGADO PELO DEC. 23626, DE 17.104.01 1701.91.00 05.02.19 – EFEITOS A
-
-40%
-
-40%
-
-40%
-
-40%
-
-104.2
-
-105.0
-
-105.1
-
-105.2
-
-PARTIR DE 1º.03.19 - Outros tipos de açúcar adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1º.03.19 - Outros 17.104.02 1701.91.00 tipos de açúcar adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 5 kg. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 1º.03.19 - Outros açúcares em embalagens de conteúdo inferior 17.105.00 1702 ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g. REVOGADO PELO DEC. 23626, DE 05.02.19 – EFEITOS A PARTIR DE 17.105.01 1702 1º.03.19 - Outros açúcares, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg. REVOGADO PELO DEC. 23626, DE 17.105.02 1702 05.02.19 – EFEITOS A
-
-40%
-
-40%
-
-40%
-
-40%
-
-PARTIR DE 1º.03.19 - Outros açúcares, em embalagens de conteúdo superior a 5 kg.
-
-TABELA XIX PRODUTOS DE PERFUMARIA E DE HIGIENE PESSOAL E COSMÉTICOS
-
-ITEM DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-MVA AJUSTADA 4%
-
-7%
-
-12%
-
-Dentifrícios. (NR dada pelo 23.0 Dec. 29048/24 – efeitos a 20.023.00 3306.10.00 partir de 12.01.24)
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-23.0 Redação anterior: Dentifrícios.
-
-20.023.00
-
-3306.10.00
-
-33,05%
-
-54,82% 49,98% 41,92%
-
-Fios utilizados para limpar os espaços interdentais (fios 24.0 dentais). (NR dada pelo 20.024.00 3306.20.00 Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-Redação anterior: Fios utilizados para limpar os 24.0 20.024.00 espaços interdentais (fios dentais).
-
-3306.20.00
-
-33,05%
-
-54,82% 49,98% 41,92%
-
-Outras preparações para higiene bucal ou dentária. 25.0 (NR dada pelo Dec. 20.025.00 3306.90.00 29048/24 – efeitos a partir de 12.01.24)
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-Redação anterior: Outras 25.0 preparações para higiene bucal 20.025.00 ou dentária.
-
-3306.90.00
-
-33,05%
-
-54,82% 49,98% 41,92%
-
-Chupetas e bicos para mamadeiras e para chupetas, 39.0 de borracha. (NR dada pelo 20.039.00 4014.90.90 Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-Redação anterior: Chupetas e 39.0 bicos para mamadeiras e para 20.039.00 chupetas, de borracha.
-
-4014.90.90
-
-41,34%
-
-64,47% 59,33% 50,76%
-
-Chupetas e bicos para mamadeiras e para chupetas, 3924.90.00 40.0 de silicone. (NR dada pelo 20.040.00 3926.90.40 Dec. 29048/24 – efeitos a 3926.90.90 partir de 12.01.24)
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-Redação anterior: Chupetas e 40.0 bicos para mamadeiras e para 20.040.00 chupetas, de silicone.
-
-41,34%
-
-64,47% 59,33% 50,76%
-
-41,34%
-
-64,47% 59,33% 50,76%
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-41,34%
-
-64,47% 59,33% 50,76%
-
-3924.90.00 3926.90.40 3926.90.90
-
-Revogado pelo Dec. 29048/24 - efeitos a partir 48.0 de 01.05.24 - Fraldas, 20.048.00 9619.00.00 exceto os descritos no CEST 20.048.01. Tampões higiênicos. (NR dada pelo Dec. 29048/24 – 49.0 20.049.00 9619.00.00 efeitos a partir de 12.01.24) 49.0 Redação
-
-anterior:
-
-Tampões 20.049.00
-
-9619.00.00
-
-MVA CORRIGIDA ALCGM 65,28%
-
-65,28%
-
-65,28%
-
-75,58%
-
-75,58%
-
-75,58%
-
-higiênicos.
-
-Absorventes higiênicos externos. (NR dada pelo 50.0 20.050.00 9619.00.00 Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-9619.00.00
-
-41,34%
-
-64,47% 59,33% 50,76%
-
-Hastes flexíveis (uso não medicinal). (NR dada pelo 51.0 20.051.00 5601.21.90 Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-41,34%
-
-68,55% 63,29% 54,51%
-
-5601.21.90
-
-41,34%
-
-64,47% 59,33% 50,76%
-
-Escovas de dentes, incluídas as escovas para dentaduras. 58.0 (NR dada pelo Dec. 20.058.00 9603.21.00 29048/24 – efeitos a partir de 12.01.24)
-
-33,05%
-
-58,67% 53,71% 45,45%
-
-Redação anterior: Escovas de 58.0 dentes, incluídas as escovas 20.058.00 para dentaduras.
-
-33,05%
-
-54,82% 49,98% 41,92%
-
-50.0
-
-51.0
-
-Redação anterior: Absorventes 20.050.00 higiênicos externos.
-
-Redação anterior: Hastes 20.051.00 flexíveis (uso não medicinal).
-
-75,58%
-
-65,28%
-
-3923.30.90
-
-Mamadeiras 63.0
-
-9603.21.00
-
-75,58%
-
-(NR dada 3924.10.00 pelo Dec. 29846/24 – 20.063.00 3924.90.00 41,34% efeitos a partir de 01.11.22 4014.90.90 – Conv. ICMS 154/22)
-
-68,55% 63,29% 54,51% 75,58%
-
-7013
-
-3923.30.00 3924.90.00 3924.10.00 41,34% 4014.90.90 7010.20.00 3923.30.00 3924.90.00 63.0 Redação anterior: Mamadeiras. 20.063.00 3924.10.00 41,34% 4014.90.90 7010.20.00 Redação anterior: Mamadeiras. 63.0 (NR dada pelo Dec. 29048/24 20.063.00 – efeitos a partir de 12.01.24)
-
-Aparelhos e lâminas de barbear. (NR dada pelo 8212.10.20 64.0 20.064.00 Dec. 29048/24 – efeitos a 8212.20.10 partir de 12.01.24) 64.0
-
-Redação anterior: Aparelhos e 20.064.00 lâminas de barbear.
-
-8212.10.20 8212.20.10
-
-68,55% 63,29% 54,51% 75,58%
-
-64,47% 59,33% 50,76%
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-51,27% 46,55% 38,67%
-
-61,49%
-
-TABELA XX PRODUTOS ELETRÔNICOS, ELETROELETRÔNICOS E ELETRODOMÉSTICOS REVOGADA PELO DEC. 27919/23 – EFEITOS A PARTIR DE 1º.03.23. ITEM DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-1.0
-
-7321.11.00 Fogões de cozinha de uso doméstico 21.001.00 7321.81.00 e suas partes. 7321.90.00
-
-30%
-
-2.0
-
-Combinações de refrigeradores e congeladores ("freezers"), munidos 21.002.00 8418.10.00 de portas exteriores separadas.
-
-30%
-
-3.0 4.0
-
-Refrigeradores do tipo doméstico, de 21.003.00 8418.21.00 compressão. Outros refrigeradores do tipo 21.004.00 8418.29.00 doméstico.
-
-30% 30%
-
-MVA AJUSTADA 4%
-
-7%
-
-12%
-
-5.0
-
-Congeladores ("freezers") horizontais tipo arca, de capacidade 21.005.00 8418.30.00 não superior a 800 litros.
-
-30%
-
-6.0
-
-Congeladores ("freezers") verticais tipo armário, de capacidade não 21.006.00 8418.40.00 superior a 900 litros.
-
-30%
-
-7.0
-
-8.0 9.0
-
-Outros móveis (arcas, armários, vitrines, balcões e móveis semelhantes) para a conservação e 21.007.00 8418.50 exposição de produtos, que incorporem um equipamento para a produção de frio. Mini adega e similares. 21.008.00 8418.69.9
-
-30%
-
-30%
-
-Máquinas para produção de gelo. Partes dos refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros descritos nos CEST 21.002.00, 21.003.00, 21.004.00, 21.005.00, 21.006.00, 21.007.00, 21.008.00, 21.009.00 e 21.013.00. Secadoras de roupa de uso doméstico. Outras secadoras de roupas e centrífugas de uso doméstico.
-
-21.009.00 8418.69.99
-
-30%
-
-21.010.00 8418.99.00
-
-30%
-
-21.011.00 8421.12
-
-30%
-
-21.012.00 8421.19.90
-
-30%
-
-13.0
-
-Bebedouros refrigerados para água.
-
-21.013.00 8418.69.31
-
-30%
-
-14.0
-
-Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar 21.014.00 8421.9 água, descritos nos CEST 21.011.00, 21.012.00 e 21.098.00.
-
-10.0
-
-11.0 12.0
-
-15.0
-
-16.0
-
-17.0
-
-18.0
-
-19.0
-
-Máquinas de lavar louça do tipo doméstico e suas partes. Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina automática para processamento de dados ou a uma rede. Outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, capazes de ser conectados a uma máquina automática para processamento de dados ou a uma rede. Partes e acessórios de máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 8442, e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si.
-
-21.015.00
-
-8422.11.00 8422.90.10
-
-35%
-
-30%
-
-21.016.00 8443.31
-
-30%
-
-21.017.00 8443.32
-
-30%
-
-21.018.00 8443.9
-
-30%
-
-Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade não 21.019.00 8450.11.00 superior a 10 kg, em peso de roupa seca, inteiramente automáticas.
-
-30%
-
-20.0
-
-Outras máquinas de lavar roupa, mesmo com dispositivos de 21.020.00 8450.12.00 secagem, de uso doméstico, com secador centrífugo incorporado.
-
-30%
-
-21.0
-
-Outras máquinas de lavar roupa, mesmo com dispositivos de 21.021.00 8450.19.00 secagem, de uso doméstico.
-
-30%
-
-22.0
-
-Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso 21.022.00 8450.20 doméstico, de capacidade superior a 10 kg, em peso de roupa seca.
-
-30%
-
-23.0
-
-Partes de máquinas de lavar roupa, mesmo com dispositivos de 21.023.00 8450.90 secagem, de uso doméstico.
-
-35%
-
-24.0
-
-Máquinas de secar de uso doméstico de capacidade não superior a 10 kg, em peso de roupa seca. Outras máquinas de secar de uso doméstico. Partes de máquinas de secar de uso doméstico. Máquinas de costura de uso doméstico Máquinas automáticas para processamento de dados, portáteis, de peso não superior a 10 kg, contendo pelo menos uma unidade central de processamento, um teclado e uma tela.
-
-21.024.00 8451.21.00
-
-30%
-
-21.025.00 8451.29.90
-
-30%
-
-21.026.00 8451.90
-
-35%
-
-21.027.00 8452.10.00
-
-30%
-
-21.028.00 8471.30
-
-30%
-
-29.0
-
-Outras máquinas automáticas para 21.029.00 8471.4 processamento de dados.
-
-30%
-
-30.0
-
-Unidades de processamento, de pequena capacidade, exceto as das subposições 8471.41 ou 8471.49, podendo conter, no mesmo corpo, um ou dois dos seguintes tipos de unidades: unidade de memória, unidade de entrada e unidade de saída, baseadas em 21.030.00 8471.50.10 microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.70, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a US$ 12.500,00, por unidade.
-
-30%
-
-31.0
-
-Unidades de entrada, exceto as 21.031.00 8471.60.5 classificadas no código 8471.60.54.
-
-30%
-
-32.0
-
-Outras unidades de entrada ou de saída, podendo conter, no mesmo 21.032.00 8471.60.90 corpo, unidades de memória.
-
-30%
-
-25.0 26.0 27.0
-
-28.0
-
-33.0
-
-34.0
-
-Unidades de memória. 21.033.00 8471.70 Outras máquinas automáticas para processamento de dados e suas unidades, leitores magnéticos ou ópticos, máquinas para registrar 21.034.00 8471.90 dados em suporte sob forma codificada, e máquinas para processamento desses dados, não especificadas nem compreendidas
-
-30%
-
-30%
-
-em outras posições.
-
-35.0 36.0 37.0 38.0 39.0 40.0 41.0
-
-Partes e acessórios das máquinas da 21.035.00 8473.30 posição 84.71. Outros transformadores, exceto os classificados nos códigos 21.036.00 8504.3 8504.33.00 e 8504.34.00. Carregadores de acumuladores. Equipamentos de alimentação ininterrupta de energia (UPS ou "no break") Outros acumuladores. Aspiradores. Aparelhos eletromecânicos de motor elétrico incorporado, de uso doméstico e suas partes.
-
-30% 30%
-
-21.037.00 8504.40.10
-
-30%
-
-21.038.00 8504.40.40
-
-30%
-
-21.039.00 8507.80.00 21.040.00 8508
-
-40% 30%
-
-21.041.00 8509
-
-30%
-
-42.0
-
-Enceradeiras.
-
-21.042.00 8509.80.10
-
-30%
-
-43.0 44.0 45.0
-
-Chaleiras elétricas. Ferros elétricos de passar. Fornos de micro-ondas.
-
-21.043.00 8516.10.00 21.044.00 8516.40.00 21.045.00 8516.50.00
-
-30% 30% 30%
-
-46.0
-
-Outros fornos, fogareiros (incluídas as chapas de cocção), grelhas e 21.046.00 8516.60.00 assadeiras, exceto os portáteis.
-
-30%
-
-47.0
-
-Outros fornos, fogareiros (incluídas as chapas de cocção), grelhas e 21.047.00 8516.60.00 assadeiras, portáteis.
-
-30%
-
-48.0
-
-Outros aparelhos eletrotérmicos de 21.048.00 8516.71.00 uso doméstico - Cafeteiras.
-
-30%
-
-49.0
-
-Outros aparelhos eletrotérmicos de 21.049.00 8516.72.00 uso doméstico - Torradeiras.
-
-30%
-
-50.0
-
-Outros aparelhos eletrotérmicos de 21.050.00 8516.79 uso doméstico.
-
-30%
-
-51.0
-
-52.0
-
-Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos CEST 21.051.00 8516.90.00 21.043.00, 21.044.00, 21.045.00, 21.046.00, 21.047.00, 21.048.00, 21.049.00 e 21.050.00. Aparelhos telefônicos por fio com unidade auscultador - microfone sem 21.052.00 8517.11.00 fio
-
-35%
-
-30%
-
-62,91%
-
-57,82%
-
-49,33%
-
-53.0
-
-53.1
-
-54.0
-
-55.0
-
-Telefones inteligentes (smartphones) e para redes celulares, exceto por 21.053.00 8517.13.00 satélite, os de uso automotivo e os 8517.14.3 classificados nos CEST 21.053.01 (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-9%
-
-26,84%
-
-22,87%
-
-16,27%
-
-Redação original: Telefones para redes celulares, exceto por satélite, os de uso automotivo e os 21.053.00 8517.12.3 classificados no CEST 21.053.01.
-
-9%
-
-26,84%
-
-22,87%
-
-16,27%
-
-Telefones inteligentes (smartphones) e para redes celulares portáteis, 21.053.01 exceto por satélite (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-9%
-
-26,84%
-
-22,87%
-
-16,27%
-
-Redação original: Telefones para redes celulares portáteis, exceto por 21.053.01 8517.12.31 satélite.
-
-9%
-
-26,84%
-
-22,87%
-
-16,27%
-
-Outros telefones para outras redes sem fio, exceto os de uso automotivo e os classificados nos 21.054.00 8517.14 CEST 21.053.00 e 21.053.01 (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-9%
-
-26,84%
-
-22,87%
-
-16,27%
-
-Redação original: Outros telefones para outras redes sem fio, exceto para redes de celulares e os de uso 21.054.00 8517.12 automotivo.
-
-9%
-
-26,84%
-
-22,87%
-
-16,27%
-
-8517.13.00 8517.14.31
-
-Outros aparelhos telefônicos não combinados com outros aparelhos 21.055.00 8517.18.30 (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Outros aparelhos telefônicos não combinados com 21.055.00 8517.18.91 outros aparelhos.
-
-30%
-
-30%
-
-55.1
-
-Outros aparelhos telefônicos (NR dada pelo Dec. 27156/22 – efeitos a 21.055.01 8517.18.90 partir de 02.05.22 – Conv. ICMS 66/22)
-
-30%
-
-21.055.01 8517.18.99
-
-30%
-
-Redação original: Outros aparelhos telefônicos.
-
-56.0
-
-56.1
-
-57.0
-
-58.0
-
-59.0
-
-60.0
-
-61.0
-
-Outros aparelhos para transmissão ou recepção de voz, imagem ou 21.56.00 outros dados em rede com fio. (NR 8517.62.59 Nota: dada pelo Dec. 24970/20 – efeitos a Redacão partir de 1º.03.2020 – Conv. ICMS correta 240/19) 21.056.00 Redação original: Aparelhos para transmissão ou recepção de voz, imagem ou outros dados em rede com fio, exceto os classificados nos códigos 8517.62.51, 8517.62.52 e 8517.62.53. Distribuidores (“modens”) de conexões para rede (“hubs”) emoduladores/demoduladores (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Microfones e seus suportes, altofalantes, mesmo montados nos seus receptáculos, fones de ouvido (auscultadores), mesmo combinados com microfone e conjuntos ou sortidos constituídos por um microfone e um ou mais altofalantes, amplificadores elétricos de audiofrequência, aparelhos elétricos de amplificação de som, suas partes e acessórios, exceto os de uso automotivo. Aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia, aparelhos de gravação de som, aparelhos de reprodução de som, aparelhos de gravação e de reprodução de som, partes e acessórios, exceto os de uso automotivo. Outros aparelhos de gravação de som, aparelhos de reprodução de som, aparelhos de gravação e de reprodução de som, partes e acessórios, exceto os de uso automotivo. Gravador-reprodutor e editor de imagem e som, em discos, por meio magnético, óptico ou optomagnético, exceto de uso automotivo.
-
-8517.62.5
-
-30%
-
-30%
-
-21.056.00
-
-21.056.01
-
-8517.62.54
-
-30%
-
-8517.62.55
-
-21.057.00 8518
-
-30%
-
-8519 21.058.00 8522 8527.1
-
-30%
-
-21.059.00 8519.81.90
-
-30%
-
-21.060.00 8521.90.10
-
-30%
-
-Outros aparelhos videofônicos de gravação ou reprodução, mesmo incorporando um receptor de sinais 21.061.00 8521.90.90 videofônicos, exceto os de uso automotivo.
-
-30%
-
-62.0
-
-Cartões de ("memorycards").
-
-memória
-
-21.062.00 8523.51.10
-
-Cartões inteligentes (smartcards), exceto o item classificado no CEST 21.064.00 (NR dada pelo Dec. 27156/22 – 21.063.00 8523.52 efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-63.0
-
-Redação anterior: Cartões inteligentes ("smartcards"), exceto o 21.063.00 8523.52.00 item classificado no CEST 21.064.00 (Nova Redação dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Cartões inteligentes ("smartcards"). 21.063.00 8523.52.00
-
-64.0
-
-65.0
-
-66.0
-
-67.0
-
-67.1
-
-Cartões inteligentes (sim cards) (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. 21.064.00 8523.52 ICMS 66/22) Redação original: Cartões inteligentes ("sim cards"). 21.064.00 8523.52.00
-
-30%
-
-9,00%
-
-26,84%
-
-22,87%
-
-16,27%
-
-9,00%
-
-26,84%
-
-22,87%
-
-16,27%
-
-9%
-
-26,84%
-
-22,87%
-
-16,27%
-
-9,00%
-
-26,84%
-
-22,87%
-
-16,27%
-
-9%
-
-26,84%
-
-22,87%
-
-16,27%
-
-Câmeras fotográficas digitais e câmeras de vídeo (NR dada pelo Dec. 27156/22 – 21.065.00 8525.89.2 efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-30%
-
-Redação original: Câmeras fotográficas digitais e câmeras de 21.065.00 8525.80.2 vídeo e suas partes.
-
-30%
-
-Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, 21.066.00 8527.9 ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518. Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos 8528.49.90 (NR dada pelo Dec. 27156/22 – 21.067.00 8528.59.00 efeitos a partir de 02.05.22 – Conv. 8528.69 ICMS 66/22) Redação original: Monitores e 8528.49.29 projetores que não incorporem aparelhos receptores de televisão, 21.067.00 8528.59.20 8528.69 policromáticos. Projetores capazes de serem conectados diretamente a uma máquina automática para 21.067.01 processamento de dados da posição 8528.62.00 84.71 e concebidos para serem utilizados com esta máquina.
-
-30%
-
-30%
-
-30%
-
-30%
-
-68.0
-
-Outros monitores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina, policromáticos (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Outros monitores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina, policromáticos.
-
-69.0
-
-70.0
-
-71.0
-
-72.0
-
-73.0
-
-74.0
-
-75.0 76.0 77.0 78.0 79.0 80.0
-
-21.068.00 8528.52.00
-
-30%
-
-21.068.00 8528.52.20
-
-30%
-
-Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um 21.069.00 8528.7 aparelho de gravação ou reprodução de som ou de imagens - Televisores de CRT (tubo de raios catódicos). Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de LCD (Display de Cristal Líquido). Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de Plasma. Outros aparelhos receptores de televisão não dotados de monitores ou display de vídeo. Outros aparelhos receptores de televisão não relacionados nos CEST 21.069.00, 21.070.00, 21.071.00 e 21.072.00. Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão. Câmeras fotográficas para filmes de revelação e copiagem instantâneas. Aparelhos de diatermia. Aparelhos de massagem. Reguladores de voltagem eletrônicos. Consoles e máquinas de jogos de vídeo, exceto os classificados na subposição 9504.30. Multiplexadores e concentradores.
-
-30%
-
-21.070.00 8528.7
-
-30%
-
-21.071.00 8528.7
-
-30%
-
-21.072.00 8528.7
-
-30%
-
-21.073.00 8528.7
-
-30%
-
-21.074.00 9006.59
-
-30%
-
-21.075.00 9006.40.00
-
-30%
-
-21.076.00 9018.90.50 21.077.00 9019.10.00
-
-30% 30%
-
-21.078.00 9032.89.11
-
-30%
-
-21.079.00 9504.50.00
-
-30%
-
-21.080.00 8517.62.1
-
-30%
-
-Centrais automáticas privadas, de capacidade inferior ou igual a 25 ramais 21.081.00 8517.62.29 (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-30%
-
-Redação original: Centrais automáticas privadas, de capacidade 21.081.00 8517.62.22 inferior ou igual a 25 ramais.
-
-30%
-
-82.0
-
-Outros aparelhos para comutação.
-
-21.082.00 8517.62.39
-
-30%
-
-83.0
-
-Roteadores digitais, em redes com 21.083.00 8517.62.4 ou sem fio.
-
-30%
-
-Aparelhos emissores com receptor incorporado de tecnologia celular (NR dada pelo Dec. 27156/22 – 21.084.00 8517.62.62 efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-30%
-
-81.0
-
-84.0
-
-Redação original: Aparelhos emissores com receptor incorporado de sistema troncalizado ("trunking"), 21.084.00 de tecnologia celular. 8517.62.62
-
-85.0
-
-86.0
-
-Outros aparelhos de recepção, conversão e transmissão ou regeneração de voz, imagens ou 21.085.00 8517.62.9 outros dados, incluindo os aparelhos de comutação e roteamento. Antenas próprias para telefones celulares portáteis, exceto as 21.086.00 8517.71.10 telescópicas (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Antenas próprias 21.086.00 para telefones celulares portáteis, exceto as telescópicas.
-
-87.0
-
-88.0
-
-88.1
-
-89.0
-
-8517.70.21
-
-30%
-
-30%
-
-30%
-
-30%
-
-Aparelhos ou máquinas de barbear, 8214.90 máquinas de cortar o cabelo ou de 21.087.00 tosquiar e aparelhos de depilar, e 8510 suas partes.
-
-30%
-
-Ventiladores, exceto os de uso agrícola e do CEST 21.088.01 (NR dada pelo Dec. 27156/22 – 21.088.00 efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-8414.5
-
-30%
-
-Redação original: Ventiladores, 21.088.00 8414.5 exceto os de uso agrícola. Microventiladores com área de carcaça inferior a 90 cm² (AC pelo Dec. 27156/22 – efeitos a partir de 21.088.01 8414.59.10 1º.08.22 – Conv. ICMS 66/22)
-
-30%
-
-Ventiladores de uso agrícola.
-
-30%
-
-21.089.00 8414.59.90
-
-30%
-
-90.0 91.0
-
-92.0
-
-93.0
-
-Coifas com dimensão horizontal 21.090.00 8414.60.00 máxima não superior a 120 cm. Partes de ventiladores ou coifas 21.091.00 8414.90.20 aspirantes. Máquinas e aparelhos de ar condicionado contendo um ventilador motorizado e dispositivos 8415.10 próprios para modificar a 21.092.00 temperatura e a umidade, incluídos 8415.8 as máquinas e aparelhos em que a umidade não seja regulável separadamente. Aparelhos de ar-condicionado tipo Split System (sistema com elementos 21.093.00 8415.10.11 separados) com unidade externa e interna.
-
-30% 35%
-
-30%
-
-30%
-
-94.0
-
-Aparelhos de ar-condicionado com capacidade inferior ou igual a 21.094.00 8415.10.19 30.000 frigorias/hora.
-
-30%
-
-95.0
-
-Aparelhos de ar-condicionado com capacidade acima de 30.000 21.095.00 8415.10.90 frigorias/hora.
-
-30%
-
-96.0
-
-Unidades evaporadoras (internas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos 21.096.00 8415.90.10 separados), com capacidade inferior ou igual a 30.000 frigorias/hora.
-
-30%
-
-97.0
-
-98.0
-
-98.1 99.0 100.0 101.0 102.0 103.0
-
-104.0
-
-105.0
-
-Unidades condensadoras (externas) de aparelho de ar-condicionado do tipo Split System (sistema com 21.097.00 8415.90.20 elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora. Aparelhos elétricos para filtrar ou depurar água (purificadores de água 21.098.00 8421.21.00 refrigerados), exceto os itens classificados no CEST 21.098.01. Outros aparelhos elétricos para 21.098.01 8421.21.00 filtrar ou depurar água. 8424.30.10 Lavadora de alta pressão e suas 21.099.00 8424.30.90 partes. 8424.90.90 Furadeiras elétricas. 21.100.00 8467.21.00 Aparelhos elétricos para 21.101.00 8516.2 aquecimento de ambientes. Secadores de cabelo. 21.102.00 8516.31.00 Outros aparelhos para arranjos do 21.103.00 8516.32.00 cabelo. Aparelhos receptores para radiodifusão, mesmo combinados num mesmo invólucro, com um aparelho de gravação ou de 21.104.00 8527 reprodução de som, ou com um relógio, exceto os classificados na posição 8527.1, 8527.2 e 8527.9 que sejam de uso automotivo. Climatizadores de ar. 21.105.00 8479.60.00
-
-30%
-
-30%
-
-30% 30% 30% 30% 30% 30%
-
-30%
-
-30%
-
-106.0
-
-107.0
-
-Outras partes para máquinas e aparelhos de ar-condicionado que contenham um ventilador motorizado e dispositivos próprios 21.106.00 8415.90.90 para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente. Câmeras de televisão (NR dada pelo Dec. 27156/22 – 21.107.00 8525.89.1 efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Câmeras televisão e suas partes.
-
-108.0
-
-109.0
-
-110.0
-
-111.0
-
-112.0
-
-113.0
-
-114.0
-
-115.0 116.0
-
-de 21.107.00 8525.80.19
-
-Balanças de uso doméstico. Tubos e válvulas, eletrônicos, de cátodo quente, cátodo frio ou fotocátodo (por exemplo, tubos e válvulas, de vácuo, de vapor ou de gás, ampolas retificadoras de vapor de mercúrio, tubos catódicos, tubos e válvulas para câmeras de televisão). Aparelhos elétricos para telefonia, outros aparelhos para transmissão ou recepção de voz, imagens ou outros dados, incluídos os aparelhos para comunicação em redes por fio ou redes sem fio (tal como uma rede local (LAN) ou uma rede de área estendida (WAN), incluídas suas partes, exceto os de uso automotivo e os classificados nos códigos 8517.62.51, 8517.62.52 e 8517.62.53. Interfones, seus acessórios, tomadas e "plugs". Partes reconhecíveis como exclusiva ou principalmente destinadas aos aparelhos das posições 8525 a 8528, exceto as de uso automotivo. Aparelhos elétricos de sinalização acústica ou visual (por exemplo, campainhas, sirenes, quadros indicadores, aparelhos de alarme para proteção contra roubo ou incêndio), exceto os de uso automotivo e os classificados nas posições 8531.10 e 8531.80.00. Aparelhos elétricos de alarme, para proteção contra roubo ou incêndio e aparelhos semelhantes, exceto os de uso automotivo. Outros aparelhos de sinalização acústica ou visual, exceto os de uso automotivo. Circuitos impressos, exceto os de uso automotivo.
-
-21.108.00 8423.10.00
-
-30%
-
-30%
-
-30% 30%
-
-21.109.00 8540
-
-102,31%
-
-21.110.00 8517
-
-30%
-
-21.111.00 8517
-
-30%
-
-21.112.00 8529
-
-30%
-
-21.113.00 8531
-
-30%
-
-21.114.00 8531.10
-
-30%
-
-21.115.00 8531.80.00
-
-30%
-
-21.116.00 8534.00
-
-30%
-
-135,41%
-
-128,05% 115,79%
-
-117.0
-
-118.0
-
-119.0
-
-120.0
-
-121.0
-
-122.0
-
-123.0
-
-Diodos emissores de luz (LED), exceto diodos “laser” (NR dada 21.117.00 pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-8541.41.11 8541.41.21 8541.41.22
-
-30%
-
-8541.40.11 Redação original: Diodos emissores 8541.40.21 de luz (LED), exceto diodos "laser". 21.117.00 8541.40.22
-
-30%
-
-Eletrificadores de cercas eletrônicos. 21.118.00 8543.70.92
-
-30%
-
-Aparelhos e instrumentos para medida ou controle da tensão, intensidade, resistência ou da potência, sem dispositivo registrador, exceto os de uso automotivo. Analisadores lógicos de circuitos digitais, de espectro de frequência, frequencímetros, fasímetros, e outros instrumentos e aparelhos de controle de grandezas elétricas e detecção. Interruptores horários e outros aparelhos que permitam acionar um mecanismo em tempo determinado, munidos de maquinismo de aparelhos de relojoaria ou de motor síncrono. Aparelhos de iluminação (incluídos os projetores) e suas partes, não especificados nem compreendidos em outras posições, anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes, contendo uma fonte luminosa fixa permanente, e suas partes não especificadas nem compreendidas em outras posições, com exceção dos itens classificados nos CEST 21.123.00, 21.124,00 e 21.125.00.
-
-21.119.00 9030.3
-
-30%
-
-21.120.00 9030.89
-
-30%
-
-21.121.00 9107.00
-
-30%
-
-21.122.00 9405
-
-30%
-
-Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou fixados no teto ou na parede, exceto os dos tipos 21.123.00 utilizados na iluminação pública; e suas partes (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-9405.1 9405.9
-
-Redação original: Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou 9405.10 fixados no teto ou na parede, exceto 21.123.00 9405.9 os dos tipos utilizados na iluminação pública, e suas partes.
-
-30%
-
-30%
-
-Abajures de cabeceiras, de escritório e lampadários de interior, elétricos e suas partes (NR dada pelo Dec. 21.124.00 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-124.0
-
-Redação original: Abajures de cabeceiras, de escritório e lampadários de interior, elétricos e 21.124.00 suas partes.
-
-125.0
-
-126.0
-
-9405.2 9405.9
-
-30%
-
-9405.20.00 9405.9
-
-30%
-
-Outras luminárias e aparelhos de 21.125.00 iluminação, elétricos, e suas partes (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-9405.4 9405.9
-
-30%
-
-Redação original: Outros aparelhos elétricos de iluminação e suas partes. 21.125.00
-
-9405.40 9405.9
-
-30%
-
-21.126.00 8542.31.90
-
-30%
-
-Microprocessador.
-
-TABELA XXI RAÇÕES PARA ANIMAIS DOMÉSTICOS REVOGADA PELO DEC. 27547/22 – EFEITOS A PARTIR DE 1º.11.22 (Prot. ICMS 70/22) ITEM
-
-DESCRIÇÃO
-
-CEST
-
-1.0
-
-Ração tipo “pet” para animais 22.001.00 domésticos.
-
-NCM/SH
-
-MVA ORIGINAL
-
-MVA AJUSTADA 4%
-
-7%
-
-12%
-
-2309
-
-46%
-
-69,89%
-
-64,58%
-
-55,73%
-
-TABELA XXII SORVETES E PREPARADOS PARA FABRICAÇÃO DE SORVETES EM MÁQUINAS (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-ITEM DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-12%
-
-MVA CORRIGIDA ALCGM
-
-MVA AJUSTADA 4%
-
-7%
-
-1.0
-
-Sorvetes de qualquer espécie.
-
-23.001.00 2105.00
-
-70%
-
-102,73% 96,40%
-
-85,84%
-
-111,18%
-
-2.0
-
-1806 1901 2106 0404 Preparados (AC pelo para fabricação 23.002.00 Dec. de sorvete em 31961/26 máquina. – Conv. ICMS 53/23 efeitos a
-
-328%
-
-410,41% 394,46% 367,88%
-
-431,68%
-
-partir 01.06.23) Redação anterior: TABELA XXII SORVETES E PREPARADOS PARA FABRICAÇÃO DE SORVETES EM MÁQUINAS ITEM
-
-DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-1.0
-
-Sorvetes de qualquer espécie.
-
-23.001.00
-
-2.0
-
-Preparados para fabricação de 23.002.00 sorvete em máquina.
-
-2105.00 1806 1901 2106
-
-MVA ORIGINAL
-
-MVA AJUSTADA 4%
-
-7%
-
-12%
-
-70%
-
-97,82%
-
-91,64%
-
-81,33%
-
-328%
-
-398,04%
-
-382,47 %
-
-356,53%
-
-TABELA XXIII TINTAS E VERNIZES (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24) MVA AJUSTADA
-
-MVA CORRIGIDA ALCGM
-
-ITEM
-
-DESCRIÇÃO
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-1.0
-
-Tintas, vernizes.
-
-24.001.00
-
-3208 3209 3210.00
-
-35%
-
-60,99% 55,96% 47,58%
-
-67,70%
-
-35%
-
-60,99% 55,96% 47,58%
-
-67,70%
-
-35%
-
-60,99% 55,96% 47,58%
-
-67,70%
-
-2.0
-
-2.1
-
-Xadrez e pós assemelhados, em embalagem de conteúdo inferior ou igual a 1kg, exceto pigmentos a base de dióxido de 2821 titânio 24.002.00 3204.17.00 classificados no 3206 código NCM 3206.11.10. (NR dada pelo Dec. 27.156/22 efeitos a partir de 02/05/22 Convênio ICMS 66/22) Xadrez e pós assemelhados, em embalagem de conteúdo superior a 1kg, exceto pigmentos 2821 a base de dióxido 24.002.01 3204.17.00 de titânio 3206 classificados no código NCM 3206.11.10 (NR dada pelo Dec. 27.156/22 efeitos a partir
-
-4%
-
-7%
-
-12%
-
-de 02/05/22 Convênio ICMS 66/22) 3.0
-
-Corantes para aplicação em bases, tintas e vernizes.
-
-3204 3205.00.00 24.003.00 3206 32.12
-
-35%
-
-60,99% 55,96% 47,58%
-
-67,70%
-
-Redação anterior: TABELA XXIII TINTAS E VERNIZES ITEM 1.0
-
-2.0
-
-MVA AJUSTADA
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-4%
-
-7%
-
-12%
-
-24.001.00
-
-3208 3209 3210.00
-
-35%
-
-57,09%
-
-52,18%
-
-44%
-
-Xadrez e pós assemelhados, em embalagem de conteúdo inferior ou igual a 1 kg, exceto pigmentos a base de dióxido de titânio classificados no código NCM 24.002.00 3206.11.10 (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-35%
-
-57,09%
-
-52,18%
-
-2821 3204.17.00 3206
-
-DESCRIÇÃO Tintas, vernizes.
-
-Redação anterior: Xadrez e pós assemelhados, em embalagem de conteúdo inferior ou igual a 1 kg, exceto pigmentos a base de dióxido de titânio classificados no 24.002.00 código 3206.11.19. (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Redação original: Xadrez e pós assemelhados, exceto pigmentos à 24.002.00 base de dióxido de titânio classificados no código 3206.11.19.
-
-2821 3204.17.00 3206
-
-44%
-
-35%
-
-57,09%
-
-52,18%
-
-35%
-
-57,09%
-
-52,18%
-
-2821 3204.17.00 3206
-
-44%
-
-44%
-
-Xadrez e pós assemelhados, em embalagem de conteúdo superior a 1 kg, exceto pigmentos a base de dióxido de titânio classificados no código NCM 3206.11.10 (NR dada 24.002.01 pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22)
-
-2821 3204.17.00 3206
-
-35%
-
-57,09%
-
-52,18%
-
-44%
-
-35%
-
-57,09%
-
-52,18%
-
-44%
-
-2.1 Redação original: Xadrez e pós assemelhados, em embalagem de conteúdo superior a 1 kg, exceto pigmentos a base de dióxido de 24.002.01 titânio classificados no código NCM 3206.11.19. (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19)
-
-3.0
-
-Corantes para aplicação em bases, tintas e vernizes. 24.003.00
-
-2821 3204.17.00 3206
-
-3204 3205.00.00 3206 32.12
-
-35%
-
-TABELA XXIV VEÍCULOS AUTOMOTORES (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-ITEM
-
-1.0
-
-DESCRIÇÃO
-
-CEST
-
-MVA NCM/SH ORIGINAL
-
-Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, unicamente com motor de pistão, de ignição por compressão 25.001.00 8702.10.00 (diesel ou semidiesel), com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³.
-
-30%
-
-MVA AJUSTADA 4%
-
-7%
-
-12%
-
-55,03% 50,19% 42,11%
-
-MVA CORRIGIDA ALCGM
-
-2.0
-
-3.0
-
-4.0
-
-5.0
-
-Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, unicamente com motor elétrico para propulsão, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³ Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada não superior a 1000 cm³ Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1000 cm³, mas não superior a 1500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de
-
-25.002.00 8702.40.90
-
-30%
-
-55,03% 50,19% 42,11%
-
-25.003.00 8703.21.00
-
-30%
-
-55,03% 50,19% 42,11%
-
-25.004.00 8703.22.10
-
-30%
-
-55,03% 50,19% 42,11%
-
-25.005.00 8703.22.90
-
-30%
-
-55,03% 50,19% 42,11%
-
-6.0
-
-7.0
-
-8.0
-
-cilindrada superior a 1000 cm³, mas não superior a 1500 cm³, exceto carro celular Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1500 cm³, mas não superior a 3000 25.006.00 8703.23.10 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular, carro funerário e automóveis de corrida Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada 25.007.00 8703.23.90 superior a 1500 cm³, mas não superior a 3000 cm³, exceto carro celular, carro funerário e automóveis de corrida Automóveis unicamente com motor de pistão alternativo de ignição por 25.008.00 8703.24.10 centelha (faísca*), de cilindrada superior a 3000 cm³, com
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular, carro funerário e automóveis de corrida Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha 9.0 (faísca*), de 25.009.00 8703.24.90 cilindrada superior a 3000 cm³, exceto carro celular, carro funerário e automóveis de corrida Automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 1500 cm³, mas não superior a 2500 cm³, com 10.0 25.010.00 8703.32.10 capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto ambulância, carro celular e carro funerário Outros automóveis unicamente com motor diesel ou semidiesel, de cilindrada 11.0 25.011.00 8703.32.90 superior a 1500 cm³, mas não superior a 2500 cm³, exceto ambulância, carro celular e
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-carro funerário
-
-12.0
-
-13.0
-
-14.0
-
-15.0
-
-Automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 2500 cm³, com capacidade de 25.012.00 8703.33.10 transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular e carro funerário Outros automóveis unicamente com motor diesel ou semidiesel, de 25.013.00 8703.33.90 cilindrada superior a 2500 cm³, exceto carro celular e carro funerário Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, chassis 25.014.00 8704.21.10 com motor diesel ou semidiesel e cabina, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 25.015.00 8704.21.20 toneladas, com motor diesel ou semidiesel, com caixa basculante, exceto caminhão de peso em carga
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-máxima superior a 3,9 toneladas.
-
-16.0
-
-17.0
-
-18.0
-
-19.0
-
-Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, 25.016.00 8704.21.30 frigoríficos ou isotérmicos, com motor diesel ou semidiesel, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor diesel ou 25.017.00 8704.21.90 semidiesel, exceto carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 25.018.00 8704.31.10 toneladas, com motor a explosão, chassis e cabina, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de 25.019.00 8704.31.20 mercadorias, de peso em carga
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-máxima não superior a 5 toneladas, com motor explosão com caixa basculante, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 20.0 toneladas, 25.020.00 8704.31.30 frigoríficos ou isotérmicos com motor explosão, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com 21.0 25.021.00 8704.31.90 motor a explosão, exceto carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com motor de pistão, 22.0 25.022.00 8702.20.00 de ignição por compressão (diesel ou semidiesel) e um motor elétrico, com volume interno de
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-30%
-
-55,03% 50,19% 42,11%
-
-habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³ Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com motor de pistão alternativo, de ignição por centelha (faísca) 23.0 25.023.00 8702.30.00 e um motor elétrico, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³ Outros veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com volume interno 24.0 25.024.00 8702.90.00 de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³ Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo de ignição por 25.0 25.025.00 8703.40.00 centelha (faísca*) e um motor elétrico, exceto os suscetíveis de serem carregados por conexão a uma fonte
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-externa de energia elétrica, o carro celular e o carro funerário Automóveis equipados para propulsão, simultaneamente, com um motor de pistão por compressão (diesel ou semidiesel) e um motor elétrico, 26.0 25.026.00 8703.50.00 exceto os suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo de ignição por centelha (faísca*) e um motor 27.0 elétrico, 25.027.00 8703.60.00 suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo 28.0 25.028.00 8703.70.00 de ignição por centelha (faísca*) e um motor elétrico, suscetíveis de serem carregados
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário Outros veículos, equipados 29.0 unicamente com 25.029.00 8703.80.00 motor elétrico para propulsão Outros veículos para transportes de mercadorias equipados para propulsão, simultaneamente, com motor de pistão de ignição por compressão (diesel ou semidiesel) e motor elétrico de peso em carga 30.0 máxima (bruto) 25.030.00 8704.41.00 não superior a 5 toneladas, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. (AC pelo Dec. 27.156/22 efeitos a partir de 1°/08/22 Convênio ICMS 66/22) Outros veículos para transportes de mercadorias equipados para propulsão, simultaneamente, com motor de pistão de ignição 31.0 25.031.00 8704.51.00 por centelha (faísca) e motor elétrico de peso em carga máxima (bruto) não superior a 5 toneladas, exceto caminhão de
-
-30%
-
-55,03% 50,19% 42,11%
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-30%
-
-55,03% 50,19% 42,11%
-
-61,49%
-
-peso em carga máxima superior a 3,9 toneladas. (AC pelo Dec. 27.156/22 efeitos a partir de 1°/08/22 Convênio ICMS 66/22) Redação anterior: TABELA XXIV VEÍCULOS AUTOMOTORES ITEM
-
-1.0
-
-2.0
-
-3.0
-
-4.0
-
-5.0
-
-6.0
-
-DESCRIÇÃO Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, unicamente com motor de pistão, de ignição por compressão (diesel ou semidiesel), com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³. Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, unicamente com motor elétrico para propulsão, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³ Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada não superior a 1000 cm³ Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1000 cm³, mas não superior a 1500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1000 cm³, mas não superior a 1500 cm³, exceto carro celular Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1500 cm³, mas não superior a 3000 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular, carro funerário e automóveis de corrida
-
-MVA AJUSTADA 4% 7% 12%
-
-CEST
-
-NCM/SH
-
-MVA ORIGINAL
-
-25.001.00
-
-8702.10.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.002.00
-
-8702.40.90
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.003.00
-
-8703.21.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.004.00
-
-8703.22.10
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.005.00
-
-8703.22.90
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.006.00
-
-8703.23.10
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-7.0
-
-8.0
-
-9.0
-
-10.0
-
-11.0
-
-12.0
-
-13.0
-
-14.0
-
-15.0
-
-16.0
-
-Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 1500 cm³, mas não superior a 3000 cm³, exceto carro celular, carro funerário e automóveis de corrida Automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 3000 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular, carro funerário e automóveis de corrida Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha (faísca*), de cilindrada superior a 3000 cm³, exceto carro celular, carro funerário e automóveis de corrida Automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 1500 cm³, mas não superior a 2500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto ambulância, carro celular e carro funerário Outros automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 1500 cm³, mas não superior a 2500 cm³, exceto ambulância, carro celular e carro funerário Automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 2500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular e carro funerário Outros automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 2500 cm³, exceto carro celular e carro funerário Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, chassis com motor diesel ou semidiesel e cabina, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor diesel ou semidiesel, com caixa basculante, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5
-
-25.007.00
-
-8703.23.90
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.008.00
-
-8703.24.10
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.009.00
-
-8703.24.90
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.010.00
-
-8703.32.10
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.011.00
-
-8703.32.90
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.012.00
-
-8703.33.10
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.013.00
-
-8703.33.90
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.014.00
-
-8704.21.10
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.015.00
-
-8704.21.20
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.016.00
-
-8704.21.30
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-17.0
-
-18.0
-
-19.0
-
-20.0
-
-21.0
-
-22.0
-
-23.0
-
-24.0
-
-toneladas, frigoríficos ou isotérmicos, com motor diesel ou semidiesel, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor diesel ou semidiesel, exceto carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor a explosão, chassis e cabina, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor explosão com caixa basculante, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, frigoríficos ou isotérmicos com motor explosão, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor a explosão, exceto carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas. Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com motor de pistão, de ignição por compressão (diesel ou semidiesel) e um motor elétrico, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³ Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com motor de pistão alternativo, de ignição por centelha (faísca) e um motor elétrico, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³ Outros veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³
-
-25.017.00
-
-8704.21.90
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.018.00
-
-8704.31.10
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.019.00
-
-8704.31.20
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.020.00
-
-8704.31.30
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.021.00
-
-8704.31.90
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.022.00
-
-8702.20.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.023.00
-
-8702.30.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.024.00
-
-8702.90.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.0
-
-26.0
-
-27.0
-
-28.0
-
-29.0
-
-30.0
-
-31.0
-
-Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo de ignição por centelha (faísca*) e um motor elétrico, exceto os suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, o carro celular e o carro funerário Automóveis equipados para propulsão, simultaneamente, com um motor de pistão por compressão (diesel ou semidiesel) e um motor elétrico, exceto os suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo de ignição por centelha (faísca*) e um motor elétrico, suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo de ignição por centelha (faísca*) e um motor elétrico, suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário Outros veículos, equipados unicamente com motor elétrico para propulsão Outros veículos para transportes de mercadorias equipados para propulsão, simultaneamente, com motor de pistão de ignição por compressão (diesel ou semidiesel) e motor elétrico de peso em carga máxima (bruto) não superior a 5 toneladas, exceto caminhão de peso em carga máxima superior a 3,9 toneladas (AC pelo Dec. 27156/22 – efeitos a partir de 1º.08.22 – Conv. ICMS 66/22) Outros veículos para transportes de mercadorias equipados para propulsão, simultaneamente, com motor de pistão de ignição por centelha (faísca) e motor elétrico de peso em carga máxima (bruto) não superior a 5 toneladas, exceto caminhão de peso em carga máxima superior a 3,9 toneladas. (AC pelo Dec. 27156/22 – efeitos a partir de 1º.08.22 – Conv. ICMS 66/22)
-
-25.025.00
-
-8703.40.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.026.00
-
-8703.50.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.027.00
-
-8703.60.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.028.00
-
-8703.70.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.029.00
-
-8703.80.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.030.00
-
-8704.41.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-25.031.00
-
-8704.51.00
-
-30%
-
-51,27%
-
-46,55%
-
-38,67%
-
-TABELA XXV VEÍCULOS DE DUAS E TRÊS RODAS MOTORIZADOS
-
-ITEM DESCRIÇÃO
-
-CEST
-
-MVA NCM/SH ORIGINAL
-
-MVA AJUSTADA 4%
-
-7%
-
-12%
-
-1.0
-
-Motocicletas (incluídos os ciclomotores) e outros ciclos equipados com motor auxiliar, mesmo com carro lateral, exceto os 26.001.00 classificados no CEST 26.001.01; carros laterais. (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
-
-8711
-
-34%
-
-59,80%
-
-54,81%
-
-46,48%
-
-1.0
-
-Redação anterior: Motocicletas (incluídos os ciclomotores) e outros ciclos 26.001.00 equipados com motor auxiliar, mesmo com carro lateral; carros laterais.
-
-8711
-
-34%
-
-55,93%
-
-51,05%
-
-42,93%
-
-1.1
-
-Bicicletas e outros ciclos (incluídos os triciclos) com propulsão de motor elétrico auxiliar 26.001.00 assistido pela força humana. (AC pelo Dec. 29048/24 – efeitos a partir de 01.05.24)
-
-8711
-
-34%
-
-59,80%
-
-54,81%
-
-46,48%
-
-TABELA XXVI VENDA DE MERCADORIAS PELO SISTEMA PORTA A PORTA
-
-MVA CORRIGIDA ALCGM
-
-66,46%
-
-ITEM DESCRIÇÃO 1.0 2.0 3.0 4.0 5.0 6.0 7.0 8.0
-
-9.0
-
-10.0 11.0 12.0 13.0 14.0 15.0
-
-16.0
-
-CEST
-
-Perfumes (extratos). 28.001.00 Águas-de-colônia. 28.002.00 Produtos de maquiagem 28.003.00 para os lábios. Sombra, delineador, lápis 28.004.00 para sobrancelhas e rímel. Outros produtos de 28.005.00 maquiagem para os olhos. Preparações para manicuros 28.006.00 e pedicuros. Pós para maquiagem, 28.007.00 incluindo os compactos. Cremes de beleza, cremes 28.008.00 nutritivos e loções tônicas. Outros produtos de beleza ou de maquiagem preparados e preparações para conservação ou 28.009.00 cuidados da pele, exceto as preparações antissolares e os bronzeadores. Preparações antissolares e 28.010.00 os bronzeadores Xampus para o cabelo. 28.011.00 Preparações para ondulação ou alisamento, 28.012.00 permanentes, dos cabelos. Outras preparações 28.013.00 capilares. Tintura para o cabelo. 28.014.00 Preparações para barbear 28.015.00 (antes, durante ou após). Desodorantes (desodorizantes) corporais líquidos, exceto os classificados no CEST 28.016.00 28.016.01 (NR dada pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19) 28.016.00
-
-NCM/SH
-
-MVA AJUSTADA MVA ORIGINAL 4% 7% 12%
-
-3303.00.10 50% 3303.00.20 50% 3304.10.00 50% 3304.20.10 50% 3304.20.90 50% 3304.30.00 50% 3304.91.00 50% 3304.99.10 50%
-
-3304.99.90 50%
-
-3304.99.90 50% 3305.10.00 50% 3305.20.00 50% 3305.90.00 50% 3305.90.00 50% 3307.10.00 50%
-
-3307.20.10 50%
-
-3307.20.10
-
-Redação original: Desodorantes corporais e antiperspirantes, líquidos.
-
-16.1
-
-Loções e óleos desodorantes hidratantes 28.016.01 líquidos (AC pelo Dec.
-
-3307.20.10
-
-50%
-
-16.2
-
-17.0
-
-24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19) Antiperspirantes líquidos (AC pelo Dec. 24379/19 – 28.016.02 efeitos a partir de 1º.09.19 – Conv. ICMS 130/19) Outros desodorantes (desodorizantes) corporais, exceto os classificados no 28.017.00 CEST 28.017.01 (NR dada pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19)
-
-3307.20.10
-
-50%
-
-3307.20.90 50%
-
-28.017.00
-
-3307.20.90
-
-28.017.01
-
-3307.20.90 50%
-
-17.1
-
-Outras loções e óleos desodorantes hidratantes (AC pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19)
-
-3307.20.90 50%
-
-17.2
-
-Outros antiperspirantes 28.017.02 (AC pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19)
-
-Redação original: Outros desodorantes corporais e antiperspirantes.
-
-18.0 19.0
-
-20.0
-
-Outros produtos de perfumaria ou de toucador 28.018.00 preparados. Outras preparações 28.019.00 cosméticas Sabões de toucador em barras, pedaços ou figuras moldados, exceto CEST 28.020.00 28.020.01 (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Sabões de 28.020.00 toucador, em barras, pedaços ou figuras moldadas.
-
-21.0
-
-22.0
-
-Outros sabões, produtos e preparações orgânicos tensoativos, inclusive papel, pastas (ouates), 28.021.00 feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes. Sabões de toucador sob 28.022.00 outras formas.
-
-3307.90.00 50% 3307.90.00 50%
-
-3401.11.90
-
-3401.11.90
-
-50,00%
-
-50%
-
-3401.19.00 50%
-
-3401.20.10 50%
-
-23.0
-
-24.0 24.1 25.0 25.1 25.2
-
-26.0
-
-27.0
-
-27.1
-
-28.0 28.1
-
-29.0
-
-30.0
-
-Produtos e preparações orgânicos tensoativos para lavagem da pele, em forma de líquido ou de creme, 28.023.00 acondicionados para venda a retalho, mesmo contendo sabão. Lenços de papel, incluindo 28.024.00 os de desmaquiar. Toalhas de mão. 28.024.01 Apontadores de lápis para 28.025.00 maquiagem. Espátulas, abre-cartas e 28.025.01 raspadeiras. Lâminas de espátulas, de abre-cartas, de raspadeiras 28.025.02 e de apontadores de lápis. Utensílios e sortidos de utensílios de manicuros ou 28.026.00 de pedicuros (incluindo as limas para unhas). Escovas e pinceis de barba, escovas para cabelos, para cílios ou para unhas e 28.027.00 outras escovas de toucador de pessoas. Vassouras e escovas, mesmo constituindo partes de máquinas, de aparelhos ou de veículos, vassouras mecânicas de uso manual não motorizadas, pinceis e espanadores, cabeças 28.027.01 preparadas para escovas, pinceis e artigos semelhantes, bonecas e rolos para pintura, rodos de borracha ou de matérias flexíveis semelhantes, outros. Pinceis para aplicação de 28.028.00 produtos cosméticos. Pinceis e escovas, para artistas e pinceis de 28.028.01 escrever. Vaporizadores de toucador, suas armações e cabeças de 28.029.00 armações. Borlas ou esponjas para pós ou para aplicação de outros 28.030.00 cosméticos ou de produtos de toucador.
-
-3401.30.00 50%
-
-4818.20.00 50% 4818.20.00 50% 8214.10.00 50% 8214.10.00 50% 8214.10.00 50%
-
-8214.20.00 50%
-
-9603.29.00 50%
-
-9603.29.00 50%
-
-9603.30.00 50% 9603.30.00 50%
-
-9616.10.00 50%
-
-9616.20.00 50%
-
-31.0
-
-32.0
-
-33.0
-
-Malas e maletas de 28.031.00 toucador Pentes, travessas para cabelo e artigos semelhantes, grampos (alfinetes) para cabelo, 28.032.00 pinças (“pinceguiches”), onduladores, bobs (rolos) e artefatos semelhantes para penteados, e suas partes.
-
-Mamadeiras (NR dada pelo Dec. 29846/24 – efeitos a 28.033.00 partir de 01.11.22 – Conv. ICMS 154/22) 28.033.00 Redação anterior: Mamadeiras
-
-34.0
-
-35.0
-
-36.0
-
-37.0 38.0 39.0 40.0 41.0 42.0 43.0 44.0 45.0
-
-46.0 47.0
-
-Chupetas e bicos para mamadeiras e para 28.034.00 chupetas. Outras plantas e partes, para perfumaria, medicina e 28.035.00 semelhantes. Vestuário e seus acessórios, de plásticos, inclusive 28.036.00 luvas. Estatuetas e outros objetos de ornamentação, de 28.037.00 plásticos. Outras obras de plásticos. 28.038.00 Bolsas de folhas de 28.039.00 plástico. Bolsas de matérias têxteis. 28.040.00 Bolsas de outras matérias. 28.041.00 Artigos de bolsos/bolsas, de 28.042.00 outras matérias. Outros artefatos, de folhas de plásticos ou matérias 28.043.00 têxteis. Outros artefatos, de outras 28.044.00 matérias. Caixas e cartonagens, dobráveis, de papel/cartão, 28.045.00 não ondulados. Outros sacos, bolsas e cartuchos, de papel ou 28.046.00 cartão. Etiquetas de papel ou 28.047.00
-
-4202.1
-
-50%
-
-9615
-
-50%
-
-3923.30.90 3924.10.00 3924.90.00 4014.90.90 50% 7013 50% 3923.30.00 3924.90.00 3924.10.00 4014.90.9070 10.20.00
-
-4014.90.90 50%
-
-1211.90.90 50%
-
-3926.20.00 50%
-
-3926.40.00 50% 3926.90.90 50% 4202.22.10 50% 4202.22.20 50% 4202.29.00 50% 4202.39.00 50% 4202.92.00 50% 4202.99.00 50% 4819.20.00 50%
-
-4819.40.00 50% 4821.10.00 50%
-
-48.0 49.0 50.0
-
-51.0
-
-52.0 53.0
-
-54.0 55.0
-
-56.0
-
-57.0
-
-58.0
-
-59.0
-
-60.0
-
-cartão, impressas. Outros impressos publicitários, catálogos 28.048.00 comerciais e semelhantes. Outras meias de malha de 28.049.00 outras matérias têxteis. Outros acessórios confeccionados, de 28.050.00 vestuário. Roupas de toucador/cozinha, de 28.051.00 tecidos atoalhados de algodão. Outros artefatos têxteis 28.052.00 confeccionados. Chapeus e outros artefatos de outras matérias, exceto 28.053.00 de malha. Artigos para outras festas, carnaval ou outros 28.054.00 divertimentos. Produtos destinados à 28.055.00 higiene bucal. Outros produtos cosméticos e de higiene pessoal não 28.056.00 relacionados em outros itens desta tabela. Outros artigos destinados a cuidados pessoais não 28.057.00 relacionados em outros itens desta tabela. Acessórios (por exemplo, bijuterias, relógios, óculos de sol, bolsas, mochilas, frasqueiras, carteiras, portacartões, porta-documentos, 28.058.00 porta-celulares e embalagens presenteáveis (por exemplo, caixinhas de papel), entre outros itens assemelhados). Vestuário e seus acessórios, calçados, polainas e 28.059.00 artefatos semelhantes, e suas partes. Outros artigos de vestuário em geral, exceto os 28.060.00 relacionados no item anterior.
-
-4911.10.90 50% 6115.99.00 50% 6217.10.00 50%
-
-6302.60.00 50%
-
-6307.90.90 50% 6506.99.00 50%
-
-9505.90.00 50% Capítulo 33 50% Capítulos 33 e 34
-
-50%
-
-Capítulos 14, 39, 40, 44, 48, 63, 50% 64, 65, 67, 70, 82, 90 e 96
-
-Capítulos 39, 42, 48, 50% 52, 61, 71, 83, 90 e 91
-
-Capítulos 50% 61, 62 e 64 Capítulos 42, 52, 55, 50% 58, 63 e 65
-
-61.0
-
-Artigos de casa.
-
-28.061.00
-
-62.0
-
-Produtos das indústrias 28.062.00 alimentares e bebidas.
-
-63.0
-
-Produtos de limpeza conservação doméstica.
-
-64.0
-
-Artigos infantis.
-
-999.0
-
-Outros produtos comercializados pelo sistema de marketing direto porta a porta a consumidor final não relacionados em 28.999.00 outros itens desta Tabela.
-
-28.063.00
-
-28.064.00
-
-Capítulos 39, 40, 52, 56, 62, 63, 66, 69, 70, 50% 73, 76, 82, 83, 84, 91, 94 e 96 Capítulos 13 e 15 a 50% 23 Capítulos 22, 27, 28, 29, 33, 34, 50% 35, 38, 39, 63, 68, 73, 84, 85 e 96 Capítulos 39, 49, 95, 50% 96
-
-50%
-
-PARTE 3 SIGNATÁRIOS DE CONVÊNIOS E PROTOCOLOS EM RELAÇÃO ÀS TABELAS DA PARTE 2 TABELA IV CERVEJAS, CHOPES, REFRIGERANTES, ÁGUAS E OUTRAS BEBIDAS
-
-N.
-
-2 3
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 11/91) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Acre 01/06/91 Protocolo 19/18, efeitos a partir de 01/06/2018: (NR dada pelo Dec. Nas operações destinadas ao Estado do Acre, a 23128, de 20.08.18 – MVA-ST a ser aplicada é a prevista na sua efeitos a partir de legislação interna para os produtos mencionados 1º.06.18 - Prot. ICMS nesta tabela. 19/18) Redação Anterior: Acre
-
-01/06/91
-
-Alagoas Amapá
-
-18/02/97 01/11/92
-
-Amazonas
-
-01/02/00
-
-Bahia
-
-01/06/91
-
-Ceará
-
-06/02/04
-
-Nas operações destinadas ao Estado do Amazonas, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Nas operações destinadas ao Estado da Bahia, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-7 8
-
-10
-
-11 12
-
-13
-
-14 15
-
-Distrito Federal Espírito Santo Goiás (NR dada pelo Dec. 26360/21 – efeitos a partir de 1º.06.2021 – Prot. ICMS 25/21)
-
-01/01/93 01/06/91 01/09/97
-
-Goiás
-
-01/07/97
-
-Mato Grosso (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 84/19)
-
-01/06/91
-
-Redação original: Mato Grosso
-
-01/06/91
-
-Mato Grosso do Sul Maranhão Minas Gerais (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.09.18 – Prot. ICMS 36/18)
-
-01/06/91 01/02/00
-
-Redação original: Minas Gerais
-
-01/06/91
-
-Pará Paraíba
-
-01/01/92 20/12/96
-
-Paraná (NR dada pelo Dec. 26363/21 – efeitos a partir de 1º.04.21 – Prot. ICMS 12/21)
-
-01/06/91
-
-01/06/91
-
-01/06/91
-
-16 Paraná (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 19/18) Redação original: Paraná
-
-17
-
-Pernambuco (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.09.18 – Prot. ICMS 36/18) Redação original: Pernambuco
-
-01/06/91
-
-01/06/91
-
-01/07/96
-
-Protocolo ICMS 25/21, efeitos a partir de 1° de junho de 2021: Nas operações destinadas ao Estado de Goiás, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Protocolo ICMS 84/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Mato Grosso, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Protocolo 36/18, efeitos a partir de 01/09/2018: Nas operações destinadas ao Estado de Minas Gerais, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Protocolo ICMS n. 75, de 14 de dezembro de 2007: deixam de ser aplicadas para Minas Gerais as disposições relativas às operações com água mineral.
-
-Protocolo ICMS 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna. Despacho 22, de 8 de abril de 2020: Denúncia, parcial, pelo Estado do Paraná, do Protocolo ICMS 11/91, efeitos a partir de 1°/04/2020. Protocolo ICMS 12/21, efeitos a partir de 1°/04/2021: Fica o Estado do Paraná incluído nas disposições do Protocolo ICMS 11/91, de 21 de maio de 1991, em relação às operações com água mineral. Redação original: Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Protocolo 36/18, efeitos a partir de 01/09/2018: Nas operações destinadas ao Estado do Pernambuco, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-18 19 20
-
-Piauí Rio de Janeiro Rio Grande do Norte Rio Grande do Sul (NR dada pelo Dec. 25526, de 06.11.2020 – efeitos a partir de 1º.06.20 – Prot. ICMS 03/20)
-
-01/07/99 01/06/91 01/01/04 01/06/91
-
-Redação anterior: Rio Grande do Sul (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 19/18)
-
-01/06/91
-
-21
-
-Redação original: Rio Grande do Sul
-
-22
-
-1°/05/1995
-
-22
-
-Redação original: RONDÔNIA
-
-01/05/95
-
-Roraima Santa Catarina (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Prot. ICMS 84/19)
-
-Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-01/06/91
-
-Rondônia (NR dada pelo Dec. 28385/23 – efeitos a partir de 1º.10.23)
-
-23
-
-Protocolo 19/18, efeitos a partir de 1°/06/2018: Nas operações destinadas ao estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Protocolo 03/20, efeitos a partir de 1°/06/2020: As disposições do Protocolo ICMS 11/91, de 21 de maio de 1991, não se aplicam às operações com água mineral, potável ou natural, em embalagem plástica retornável com volume igual ou superior a 20 (vinte) litros destinadas ao estado do Rio Grande do Sul.
-
-01/05/00 01/06/91
-
-As disposições do Protocolo ICMS 11/91, de 21 de maio de 1991, se aplicam exclusivamente, em relação às mercadorias classificadas na posição 2203 da Nomenclatura Brasileira de Mercadorias, Sistema Harmonização - NBM/SH.
-
-Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado de Santa Catarina, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Protocolo ICMS 84/19, efeitos a partir de 1º de março de 2020: Fica o Estado de Santa Catarina excluído em relação às operações com água mineral ou potável.
-
-24
-
-Redação anterior: Santa Catarina (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 19/18) Redação original: Santa Catarina
-
-01/06/91
-
-01/06/91
-
-Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado de Santa Catarina, a MVAST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-25
-
-26 27
-
-São Paulo (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 19/18)
-
-01/06/91
-
-Redação Anterior: São Paulo
-
-01/06/91
-
-Sergipe Tocantins
-
-01/07/04 01/07/97
-
-Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado de São Paulo, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-TABELA V CIGARROS E OUTROS PRODUTOS DERIVADOS DO FUMO
-
-N. 1
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (CONVÊNIO ICMS 111/17) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Todas 01/01/18
-
-TABELA VI CIMENTOS
-
-N. 1 2 3 4 5 6 7 8 9 10
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICM 11/85) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Acre 01/07/89 Alagoas 01/01/88 Amapá 01/08/92 Bahia 01/09/85 Ceará 01/01/88 Distrito Federal 01/11/02 Espírito Santo 01/09/85 Goiás 01/05/03 Maranhão 01/11/97 Mato Grosso 01/11/97 Protocolo ICMS 19/20, efeitos a partir de (NR dada pelo Dec. 1°/10/2020: Nas operações destinadas ao estado do 25526/20 – efeitos a Mato Grosso, a MVA-ST a ser aplicada é a partir de 1º.10.2020 prevista na sua legislação interna. Prot. ICMS 19/20) Redação original: Mato Grosso
-
-11 12 13 14 15
-
-Mato Grosso do Sul Minas Gerais Pará Paraíba Paraná (NR dada pelo Dec.
-
-01/11/97
-
-01/11/85 01/09/85 01/01/92 01/06/86 01/09/85
-
-Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado do
-
-25526/20 – efeitos a partir de 1º.10.2020 Prot. ICMS 19/20) Redação original: Paraná
-
-16 17 18 19 20
-
-Pernambuco Piauí Rio de Janeiro Rio Grande do Norte Rio Grande do Sul (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 Prot. ICMS 19/20) Redação original: Rio Grande do Sul
-
-21 22 23
-
-24
-
-N. 1 2 3 4 5
-
-01/11/97 01/11/97 01/09/85 01/11/97 17/12/85
-
-Redação original: Santa Catarina
-
-01/11/92
-
-São Paulo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 Prot. ICMS 19/20)
-
-01/09/85
-
-Sergipe (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 Prot. ICMS 19/20)
-
-Tocantins
-
-Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna.
-
-17/12/85
-
-01/08/87 01/11/97 01/11/92
-
-Redação original: Sergipe
-
-26
-
-01/09/85
-
-RONDÔNIA Roraima Santa Catarina (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 Prot. ICMS 19/20)
-
-Redação original: São Paulo
-
-25
-
-Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna.
-
-Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Santa Catarina, a MVA-ST a ser aplicada é a prevista na sua legislação interna.
-
-Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de São Paulo, a MVA-ST a ser aplicada é a prevista na sua legislação interna
-
-01/09/85
-
-01/01/88
-
-Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Sergipe, a MVA-ST a ser aplicada é a prevista na sua legislação interna.
-
-01/01/88
-
-01/11/97
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 50/17) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Acre 01/01/18 Amapá 01/01/18 Amazonas 01/01/18 Distrito Federal 01/01/18 Goiás 01/01/18
-
-6 7 8 9
-
-Maranhão Mato Grosso Pará RONDÕNIA
-
-01/01/18 01/01/18 01/01/18 01/01/18
-
-TABELA X LÂMPADAS, REATORES E “STARTER”
-
-N. 1 2 3 4 5 6 7 8 9 10 11
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICM 17/85) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Acre 01/10/00 Alagoas 01/09/00 Amapá 01/06/99 Amazonas 01/09/85 Bahia 01/08/97 Ceará 01/07/96 Distrito Federal 01/01/03 Espírito Santo 01/09/98 Goiás 01/10/01 Maranhão 01/01/00 Mato Grosso (NR 01/09/00 Protocolo ICMS 95/19, efeitos a partir de 1º de dada pelo Dec. fevereiro de 2020: Nas operações destinadas ao 24970/20 – efeitos a Estado do Mato Grosso, a MVA-ST a ser aplicada partir de 1º.02.2020 – é a prevista na sua legislação interna para os Prot. ICMS 95/19) produtos mencionados nesta tabela. Redação Grosso
-
-12
-
-original:
-
-Mato
-
-Mato Grosso do Sul
-
-01/09/00
-
-01/11/85
-
-13
-
-Minas Gerais
-
-01/07/98
-
-14 15 16
-
-Pará Paraíba Paraná (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 20/18)
-
-01/01/92 01/06/86 01/01/09
-
-Redação original: Paraná
-
-01/01/09
-
-Pernambuco (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.10.18 – Prot. ICMS
-
-01/06/01
-
-17
-
-Nas operações com as mercadorias relacionadas neste capítulo destinadas a Minas Gerais, a MVAST original a ser aplicada é a prevista em sua legislação tributária interna. (Protocolo ICM 17/85, cláusula terceira, § 5º)
-
-Protocolo 20/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Protocolo 37/18, efeitos a partir de 01/09/2018: Nas operações destinadas ao Estado do Pernambuco, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-37/18) Redação Pernambuco
-
-18 19 20
-
-Anterior:
-
-Piauí Rio de Janeiro Rio Grande do Norte
-
-01/06/01
-
-01/07/00 01/09/85 01/02/01
-
-21
-
-Rio Grande do Sul
-
-01/06/99
-
-22 23 24
-
-RONDÔNIA Roraima Santa Catarina São Paulo (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 20/18)
-
-01/06/99 01/09/00 01/06/08 01/09/85
-
-Redação Anterior: São Paulo
-
-01/09/85
-
-Sergipe Tocantins
-
-01/08/97 01/01/00
-
-25
-
-26 27
-
-Fica o Estado do Rio Grande do Sul excluído da substituição tributária nas operações com reator, classificado na posição 8504.10.00 NCM/SH. (Protocolo ICM 17/85, cláusula primeira, § 3º) Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Rio Grande do Sul, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna. (Protocolo ICM 17/85, cláusula terceira, § 5º)
-
-Protocolo 20/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado de São Paulo, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Despacho n. 129 de 13/07/12: nas operações com as mercadorias relacionadas neste capítulo destinadas a São Paulo, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna. (Protocolo ICM 17/85, cláusula terceira, § 5º)
-
-TABELA XI MATERIAIS DE CONSTRUÇÃO, ACABAMENTO, BRICOLAGEM OU ADORNO
-
-N. 1 2 3 4 5
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 85/11) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Acre Ato do Poder Executivo Amapá 01/11/11 Distrito Federal Ato do Poder Executivo Goiás 01/01/12 Mato Grosso (NR Ato do Poder Nas operações destinadas ao Estado do Mato dada pelo Dec. Executivo Grosso, a MVA a ser aplicada é a prevista em 24970/20 – efeitos a sua legislação interna, para os produtos partir de 1º.02.2020 – mencionados no Anexo Único deste protocolo. Prot. ICMS 82/19) (Prot. ICMS 82/19, efeitos a partir de 01/02/2020) Redação original: Mato
-
-Grosso
-
-Mato Grosso do Sul (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 82/19)
-
-Redação original: Grosso do Sul
-
-Minas Gerais
-
-Paraíba
-
-Paraná (NR dada pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Prot. ICMS 27/19)
-
-10
-
-Mato
-
-Ato do Poder Executivo
-
-Ato do Poder Executivo Ato do Poder Executivo Ato do Poder Executivo
-
-Ato do Poder Executivo
-
-Pernambuco (NR dada pelo Dec. 24970/2020 – efeitos a partir de 1º.02.20 – Prot. ICMS 82/19)
-
-Ato do Poder Executivo
-
-Redação Pernambuco
-
-11
-
-Rio de Janeiro
-
-original:
-
-Rio Grande do Sul (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 82/19)
-
-12
-
-Redação original: Grande do Sul
-
-Rio
-
-13
-
-RONDÔNIA (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 82/19)
-
-13
-
-Redação RONDÔNIA
-
-14
-
-Sergipe
-
-15
-
-Rio Grande do Norte (AC pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 82/19)
-
-original:
-
-O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados no Estado do Mato Grosso do Sul. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020)
-
-Ato do Poder Executivo
-
-Redação Original: Paraná
-
-10
-
-12
-
-Ato do Poder Executivo
-
-Nas operações destinadas ao Estado do Paraná, a MVA a ser aplicada é a prevista em sua legislação interna, para os produtos mencionados no Anexo Único deste protocolo. (Protocolo ICMS 27/19, efeitos a partir de 01/09/2019) O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados no Estado de Pernambuco. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020)
-
-Ato do Poder Executivo
-
-Ato do Poder Executivo Ato do Poder Executivo
-
-O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados no Estado Rio Grande do Sul. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020)
-
-Ato do Poder Executivo
-
-Ato do Poder Executivo
-
-O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados no Estado de Rondônia. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020)
-
-Ato do Poder Executivo
-
-Ato do Poder Executivo Ato do Poder Executivo
-
-O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados nos Estados do Rio Grande do Norte. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020)
-
-TABELA XIII MATERIAIS ELÉTRICOS
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 84/11) UNIDADE DA EFEITOS A N. OBS.: FEDERAÇÃO PARTIR DE Ato do Poder 1 Acre Executivo 2 Amapá 01/11/11 Ato do Poder 3 Distrito Federal Executivo Denúncia a partir de 01/01/17 - Despacho n. 182, de 4 Goiás 01/01/12 27/12/17 Mato Grosso Ato do Poder Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas (NR dada pelo Dec. Executivo operações com as mercadorias relacionadas neste 23128, de 20.08.18 – capítulo destinadas ao Mato Grosso, a MVA-ST efeitos a partir de original a ser aplicada é a prevista em sua legislação 1º.07.18 Prot. ICMS tributária interna. 5 21/18) Redação Grosso
-
-Anterior:
-
-Mato Grosso do Sul (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: Grosso do Sul
-
-Minas Gerais
-
-Paraíba
-
-Mato Ato do Poder Executivo
-
-Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Mato Grosso do Sul, a MVAST original a ser aplicada é a prevista em sua legislação tributária interna.
-
-Mato Ato do Poder Executivo
-
-Paraná (NR dada pelo Dec. 24970, de 22.04.20 – efeitos a partir de 1º.02.20 Prot. ICMS 97/19) Redação original: Paraná
-
-Pernambuco (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a 10 partir de 1º.07.18 Prot. ICMS 21/18) Redação Pernambuco
-
-Ato do Poder Executivo
-
-Ato do Poder Executivo Ato do Poder Executivo Ato do Poder Executivo
-
-Protocolo ICMS 97/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Rio de Janeiro, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Ato do Poder Executivo
-
-Ato do Poder Executivo
-
-Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Pernambuco, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna.
-
-original: Ato do Poder Executivo
-
-Rio de Janeiro (NR dada pelo Dec. 24970, 11 de 22.04.20 – efeitos a partir de 1º.02.20 Prot. ICMS 97/19)
-
-Ato do Poder Executivo
-
-Ato do Poder Executivo
-
-Protocolo ICMS 97/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Rio de Janeiro, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Rio de Janeiro
-
-Rio Grande do Norte (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 12 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: Grande do Norte
-
-Ato do Poder Executivo
-
-Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Rio Grande do Sul, a MVAST original a ser aplicada é a prevista em sua legislação tributária interna.
-
-Rio Ato do Poder Executivo
-
-RONDÔNIA (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 14 1º.07.18 - Prot. ICMS 21/18) Redação RONDÔNIA
-
-Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Rio Grande do Norte, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna.
-
-Rio Ato do Poder Executivo
-
-Rio Grande do Sul (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 13 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: Grande do Sul
-
-Ato do Poder Executivo
-
-Ato do Poder Executivo
-
-Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas a RONDÔNIA, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna.
-
-Anterior: Ato do Poder Executivo
-
-Sergipe (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 15 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: Sergipe
-
-Ato do Poder Executivo
-
-Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas a Sergipe, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna.
-
-Ato do Poder Executivo
-
-TABELA XVI PNEUMÁTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA (NR dada pelo Dec. 28385/23 – efeitos a partir de 1º.09.23 – Conv. ICMS 106/23)
-
-N. 1 2
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (CONVÊNIO ICMS 102/17) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Exceto os classificados nos CEST 16.005.00, Demais Estados 1°/01/18 16.006.00, 16.007.01 e 16.009.00. Exceto os classificados nos CEST 16.001.00, Rondônia 1°/09/23 16.002.00, 16.004.00, 16.006.00, 16.007.00 e 16.008.00.
-
-Redação anterior: TABELA XVI
-
-PNEUMÁTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (CONVÊNIO ICMS 102/17) UNIDADE DA EFEITOS A PARTIR N. OBS.: FEDERAÇÃO DE Exceto os classificados nos CEST 16.005.00, 16.006.00, 1 Todas 01/01/18 16.007.01 e 16.009.00.
-
-TABELA XVII PRODUTOS ALIMENTÍCIOS
-
-N. 1 2 3 4
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 28/93) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Mato Grosso 01/10/93 Mato Grosso do Sul 01/10/93 Paraná 01/10/93 RONDÔNIA 01/10/93
-
-TABELA XIX PRODUTOS DE PERFUMARIA E DE HIGIENE PESSOAL E COSMÉTICOS
-
-N. 1 2 3 4 5 6 7 8 9 10 11 12 13
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICM 16/85) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Acre 01/10/00 Alagoas 01/09/00 Amapá 01/06/99 Amazonas 01/09/85 Bahia 01/08/97 Ceará 01/08/97 Distrito Federal 01/01/03 Espírito Santo 01/09/98 Goiás 01/08/01 Maranhão 01/01/00 Mato Grosso 01/09/00 Mato Grosso do Sul 01/11/85 Minas Gerais 01/07/98 Protocolo ICMS 20/20, efeitos a partir de (NR dada pelo Dec. 1°/10/2020: Nas operações destinadas ao estado de 25526/20 – efeitos a Minas Gerais, a MVA-ST a ser aplicada é a partir de 1º.10.2020 prevista na sua legislação interna. Prot. ICMS 20/20) Redação Gerais
-
-14 15 16
-
-original:
-
-Minas
-
-01/07/98
-
-Pará Paraíba Paraná (NR dada pelo Dec. 25526/20 – efeitos a
-
-01/01/92 01/06/86 01/01/09
-
-Protocolo ICMS 20/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado do Paraná, a MVA-ST a ser aplicada é a prevista na
-
-partir de 1º.10.2020 Prot. ICMS 20/20) Redação original: Paraná
-
-17 18 19 20 21
-
-22 23 24
-
-25 26 27
-
-sua legislação interna. 01/01/09
-
-Pernambuco Piauí Rio de Janeiro Rio Grande do Norte Rio Grande do Sul (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 Prot. ICMS 20/20)
-
-01/06/01 01/07/00 01/09/85 01/02/01 01/06/99
-
-Redação original: Grande do Sul
-
-Rio
-
-01/06/99
-
-RONDÔNIA Roraima Santa Catarina (NR dada pelo Dec. 26363/21 – efeitos a partir de 1º.03.21 Prot. ICMS 08/21)
-
-01/06/99 01/09/00 01/06/08
-
-Redação anterior: Santa Catarina (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 20/20)
-
-01/06/08
-
-Redação original: Santa Catarina
-
-01/06/08
-
-São Paulo Sergipe Tocantins
-
-01/09/85 01/08/97 01/01/00
-
-Protocolo ICMS 20/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna.
-
-Protocolo ICMS 20/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Santa Catarina, a MVA-ST a ser aplicada é a prevista na sua legislação interna. Protocolo ICMS 08/21, efeitos a partir de 1°/03/2021: Fica o Estado de Santa Catarina excluído do Protocolo ICMS 16/85, de 25 de julho de 1985. Protocolo ICMS 20/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Santa Catarina, a MVAST a ser aplicada é a prevista na sua legislação interna.
-
-TABELA XX PRODUTOS ELETRÔNICOS, ELETROELETRÔNICOS E ELETRODOMÉSTICOS REVOGADA PELO DEC. 27919/23 – EFEITOS A PARTIR DE 1º.03.23.
-
-N. 1 2 3 4 5 6 7 8 9
-
-UNIDADE DA FEDERAÇÃO Acre Alagoas Amapá Bahia Ceará Espírito Santo Goiás Maranhão Mato Grosso
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (CONVÊNIO ICMS 213/17) EFEITOS A PARTIR DE 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18
-
-OBS.:
-
-10 11 12 13 14 15 16 17
-
-18 19 20 21 22
-
-Mato Grosso do Sul Minas Gerais Pará Paraíba Paraná Piauí Rio de Janeiro Rio Grande do Norte (NR dada pelo Dec. 25095/20 – efeitos a partir de 1º.05.2020 – Conv. ICMS 24/20) Redação original: Grande do Norte Rio Grande do Sul RONDÔNIA Santa Catarina Sergipe Tocantins
-
-01/01/18 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18
-
-Exclusão: Convênio ICMS 24/20. efeitos a partir de 1°/05/2020
-
-Rio 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18 01/01/18
-
-TABELA XXI RAÇÕES PARA ANIMAIS DOMÉSTICOS REVOGADA PELO DEC. 27547/22 – EFEITOS A PARTIR DE 1º.11.22 (Prot. ICMS 70/22)
-
-N. 1
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 26/04) UNIDADE DA EFEITOS A PARTIR OBS.: FEDERAÇÃO DE Acre (NR dada pelo Dec. 01/10/04 Protocolo ICMS 35/21, efeitos a partir de 1°/09/21: Nas 26821/22 – efeitos a partir operações destinadas ao estado do Acre, a base de cálculo de 1º.09.21) será a prevista em sua legislação interna. Redação original: Acre
-
-2 3 4 5 6
-
-Alagoas Amapá Amazonas Bahia Ceará (NR dada pelo Dec. 26821/22 – efeitos a partir de 1º.09.21) Redação original: Ceará
-
-7 8 9 10
-
-11
-
-12 13 14 15
-
-Distrito Federal Espírito Santo Goiás Maranhão Mato Grosso (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 -Prot. ICMS 85/19) Redação original: Mato Grosso Mato Grosso do Sul Minas Gerais Pará Paraíba (NR dada pelo Dec. 26821/22 – efeitos a partir
-
-01/10/04 01/08/04 01/08/04 01/10/04 01/11/08 01/08/04
-
-01/08/04 01/08/04 01/08/04 01/09/11 01/08/04 01/08/04
-
-01/08/04 01/08/04 01/08/04 01/08/04 01/08/04
-
-Protocolo ICMS 35/21, efeitos a partir de 1°/09/21: Nas operações destinadas ao estado do Ceará, a base de cálculo será a prevista em sua legislação interna.
-
-Denúncia a partir de 01/01/17, Despacho 182/17. Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Mato Grosso, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Nas operações destinadas a Mato Grosso, os critérios para apuração da base de cálculo do ICMS/ST são os previstos na sua legislação.
-
-Protocolo ICMS 35/21, efeitos a partir de 1°/09/21: Nas operações destinadas ao estado da Paraíba, a base de cálculo
-
-de 1º.09.21)
-
-será a prevista em sua legislação interna.
-
-Redação original: Paraíba 16
-
-17
-
-Paraná (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 -Prot. ICMS 85/19) Redação original: Paraná Pernambuco (NR dada pelo Dec. 26821/22 – efeitos a partir de 1º.09.21) Redação original: Pernambuco
-
-18 19 20 21
-
-22 23 24
-
-25
-
-Piauí Rio de Janeiro Rio Grande do Norte Rio Grande do Sul (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 -Prot. ICMS 85/19) Redação original: Rio Grande do Sul RONDÔNIA
-
-27
-
-01/01/08 01/08/04
-
-01/08/04 01/08/04 01/08/04 01/08/04 01/01/08
-
-01/01/08 01/08/04
-
-Roraima Santa Catarina (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Prot. ICMS 85/19)
-
-01/10/04 01/04/08
-
-Redação original: Santa Catarina
-
-01/04/08
-
-São Paulo (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Prot. ICMS 85/19) Redação Paulo
-
-26
-
-01/08/04 01/01/08
-
-original:
-
-01/05/08
-
-São
-
-Sergipe (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Prot. ICMS 85/19) Redação original: Sergipe Tocantins
-
-01/05/08 01/08/04
-
-Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. A base de cálculo será a prevista em suas legislações internas para os produtos mencionados na cláusula primeira. Protocolo ICMS 35/21, efeitos a partir de 1°/09/21: Nas operações destinadas ao estado do Pernambuco, a base de cálculo será a prevista em sua legislação interna.
-
-Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-A base de cálculo será a prevista em suas legislações internas para os produtos mencionados na cláusula primeira. Protocolo ICMS 85/19, efeitos a partir de 1º de março de 2020: Fica o Estado de Santa Catarina excluído das disposições deste protocolo.
-
-Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado de São Paulo, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Despacho n. 129 de 13/07/12: nas operações destinadas a São Paulo, os critérios para apuração da base de cálculo do ICMS/ST são os previstos na sua legislação. Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado de Sergipe, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-01/08/04 01/08/04
+|  | de 1º.01.20 – |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Conv. ICMS |  |  |  |  |  |  |  |
+|  | 165/19) |  |  |  |  |  |  |  |
+|  | Misturas e |  |  |  |  |  |  |  |
+|  | preparações com, |  |  |  |  |  |  |  |
+|  | no mínimo, 80% |  |  |  |  |  |  |  |
+|  | de farinha de |  |  |  |  |  |  |  |
+|  | trigo na sua |  |  |  |  |  |  |  |
+|  | composição final, |  |  |  |  |  |  |  |
+|  | exceto as |  |  |  |  |  |  |  |
+|  | descritas nos |  |  |  |  |  |  |  |
+|  |  |  | 1901.20.00 |  |  |  |  |  |
+| 46.16 | CEST 17.046.10 | 17.046.16 |  | 100% |  |  |  |  |
+|  |  |  | 1901.90.90 |  |  |  |  |  |
+|  | a 17.046.15. |  |  |  |  |  |  |  |
+|  | (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 24667, de |  |  |  |  |  |  |  |
+|  | 10.01.20 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 1º.01.20 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS |  |  |  |  |  |  |  |
+|  | 165/19) |  |  |  |  |  |  |  |
+|  | Óleo de soja |  |  |  |  |  |  |  |
+|  | refinado, em |  |  |  |  |  |  |  |
+|  | recipientes com |  |  |  |  |  |  |  |
+|  | capacidade |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+| 65.0 | 5 litros, exceto as |  | 17.065.001507.90.11 | 27% |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 15 |  |  |  |  |  |  |  |
+|  | mililitros. |  |  |  |  |  |  |  |
+|  | Óleo de |  |  |  |  |  |  |  |
+|  | amendoim |  |  |  |  |  |  |  |
+|  | refinado, em |  |  |  |  |  |  |  |
+|  | recipientes com |  |  |  |  |  |  |  |
+|  | capacidade |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+| 66.0 |  | 17.066.001508 |  | 27% |  |  |  |  |
+|  | 5 litros, exceto as |  |  |  |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 15 |  |  |  |  |  |  |  |
+|  | mililitros. |  |  |  |  |  |  |  |
+|  | Azeites de oliva, |  |  |  |  |  |  |  |
+|  | em recipientes |  |  |  |  |  |  |  |
+|  | com capacidade |  |  |  |  |  |  |  |
+|  | inferior a 2 litros, |  |  |  |  |  |  |  |
+|  | exceto as |  |  |  |  |  |  |  |
+| 67.0 |  | 17.067.001509 |  | 27% |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 20 |  |  |  |  |  |  |  |
+|  | mililitros. |  |  |  |  |  |  |  |
+
+|  | Azeites de oliva, |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | em recipientes |  |  |  |  |  |  |  |
+|  | com capacidade |  |  |  |  |  |  |  |
+| 67.1 | igual ou superior | 17.067.011509 |  | 27% |  |  |  |  |
+|  | a 2 litros e |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 5 litros. |  |  |  |  |  |  |  |
+|  | Azeites de oliva, |  |  |  |  |  |  |  |
+|  | em recipientes |  |  |  |  |  |  |  |
+| 67.2 | com capacidade | 17.067.021509 |  | 27% |  |  |  |  |
+|  | superior a 5 |  |  |  |  |  |  |  |
+|  | litros. |  |  |  |  |  |  |  |
+|  | Outros óleos e |  |  |  |  |  |  |  |
+|  | respectivas |  |  |  |  |  |  |  |
+|  | frações, obtidos |  |  |  |  |  |  |  |
+|  | exclusivamente |  |  |  |  |  |  |  |
+|  | a partir de |  |  |  |  |  |  |  |
+|  | azeitonas, |  |  |  |  |  |  |  |
+|  | mesmo |  |  |  |  |  |  |  |
+|  | refinados, mas |  |  |  |  |  |  |  |
+|  | não |  |  |  |  |  |  |  |
+|  | quimicamente |  |  |  |  |  |  |  |
+|  | modificados, e |  |  |  |  |  |  |  |
+|  | misturas desses |  |  |  |  |  |  |  |
+|  | óleos ou frações |  |  |  |  |  |  |  |
+|  |  | 17.068.00 | 1510 | 27% |  |  |  |  |
+|  | com óleos ou |  |  |  |  |  |  |  |
+|  | frações da |  |  |  |  |  |  |  |
+|  | posição 15.09, |  |  |  |  |  |  |  |
+|  | em recipientes |  |  |  |  |  |  |  |
+| 68.0 | com capacidade |  |  |  |  |  |  |  |
+|  | inferior ou igual |  |  |  |  |  |  |  |
+|  | a 5 litros, exceto |  |  |  |  |  |  |  |
+|  | as embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo |  |  |  |  |  |  |  |
+|  | inferior ou igual |  |  |  |  |  |  |  |
+|  | a 15 mililitros |  |  |  |  |  |  |  |
+|  | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 27156/22 – | 17.068.00 | 1510.00.00 | 27% |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 02.05.22 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS |  |  |  |  |  |  |  |
+|  | 66/22) |  |  |  |  |  |  |  |
+|  | Redação original: |  |  |  |  |  |  |  |
+|  | Outros óleos e |  |  |  |  |  |  |  |
+|  | respectivas frações, |  |  |  |  |  |  |  |
+|  | obtidos |  |  |  |  |  |  |  |
+
+|  | exclusivamente a |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | partir de azeitonas, |  |  |  |  |  |  |  |
+|  | mesmo refinados, |  |  |  |  |  |  |  |
+|  | mas não |  |  |  |  |  |  |  |
+|  | quimicamente |  |  |  |  |  |  |  |
+|  | modificados, e |  |  |  |  |  |  |  |
+|  | misturas desses óleos |  |  |  |  |  |  |  |
+|  | ou frações com óleos |  |  |  |  |  |  |  |
+|  | ou frações da posição |  |  |  |  |  |  |  |
+|  | 15.09, em recipientes |  |  |  |  |  |  |  |
+|  | com capacidade |  |  |  |  |  |  |  |
+|  | inferior ou igual a 5 |  |  |  |  |  |  |  |
+|  | litros, exceto as |  |  |  |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior ou |  |  |  |  |  |  |  |
+|  | igual a 15 mililitros. |  |  |  |  |  |  |  |
+|  | Óleo de girassol |  |  |  |  |  |  |  |
+|  | em recipientes |  |  |  |  |  |  |  |
+|  | com capacidade |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 5 litros, exceto as |  | 17.069.001512.19.11 |  |  |  |  |  |
+| 69.0 |  |  |  | 27% |  |  |  |  |
+|  | embalagens |  | 1512.29.10 |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 15 |  |  |  |  |  |  |  |
+|  | mililitros. |  |  |  |  |  |  |  |
+|  | Óleo de canola, |  |  |  |  |  |  |  |
+|  | em recipientes |  |  |  |  |  |  |  |
+|  | com capacidade |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+|  | 5 litros, exceto as |  |  |  |  |  |  |  |
+| 70.0 |  | 17.070.001514.1 |  | 27% |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 15 |  |  |  |  |  |  |  |
+|  | mililitros. |  |  |  |  |  |  |  |
+
+|  | Óleo de linhaça |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | refinado, em |  |  |  |  |  |  |  |
+|  | recipientes com |  |  |  |  |  |  |  |
+|  | capacidade |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+| 71.0 | 5 litros, exceto as |  | 17.071.001515.19.00 | 27% |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 15 |  |  |  |  |  |  |  |
+|  | mililitros. |  |  |  |  |  |  |  |
+|  | Óleo de milho |  |  |  |  |  |  |  |
+|  | refinado, em |  |  |  |  |  |  |  |
+|  | recipientes com |  |  |  |  |  |  |  |
+|  | capacidade |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+| 72.0 | 5 litros, exceto as |  | 17.072.001515.29.10 | 27% |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 15 |  |  |  |  |  |  |  |
+|  | mililitros. |  |  |  |  |  |  |  |
+|  | Outros óleos |  |  |  |  |  |  |  |
+|  | refinados, em |  |  |  |  |  |  |  |
+|  | recipientes com |  |  |  |  |  |  |  |
+|  | capacidade |  |  |  |  |  |  |  |
+|  | inferior ou igual a |  |  |  |  |  |  |  |
+| 73.0 | 5 litros, exceto as |  | 17.073.001512.29.90 | 27% |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 15 |  |  |  |  |  |  |  |
+|  | mililitros. |  |  |  |  |  |  |  |
+|  | Misturas de óleos |  |  |  |  |  |  |  |
+|  | refinados, para |  |  |  |  |  |  |  |
+|  | consumo |  |  |  |  |  |  |  |
+|  | humano, em |  |  |  |  |  |  |  |
+|  | recipientes com |  |  |  |  |  |  |  |
+|  | capacidade |  |  |  |  |  |  |  |
+| 74.0 | inferior ou igual a |  | 17.074.001517.90.10 | 27% |  |  |  |  |
+|  | 5 litros, exceto as |  |  |  |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | individuais de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 15 |  |  |  |  |  |  |  |
+|  | mililitros. |  |  |  |  |  |  |  |
+|  |  |  | 1511 |  |  |  |  |  |
+|  | Outros óleos |  |  |  |  |  |  |  |
+|  |  |  | 1513 |  |  |  |  |  |
+|  | vegetais |  |  |  |  |  |  |  |
+|  |  |  | 1514 | 27% |  |  |  |  |
+| 75.0 | comestíveis não | 17.075.00 |  |  |  |  |  |  |
+|  |  |  | 1515 |  |  |  |  |  |
+|  | especificados |  |  |  |  |  |  |  |
+|  |  |  | 1516 |  |  |  |  |  |
+|  | anteriormente. |  |  |  |  |  |  |  |
+|  |  |  | 1518 |  |  |  |  |  |
+|  | Enchidos |  |  |  |  |  |  |  |
+| 76.0 | (embutidos) e |  | 17.076.001601.00.00 | 35% |  |  |  |  |
+|  | produtos |  |  |  |  |  |  |  |
+
+|  | semelhantes, de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | carne, miudezas |  |  |  |  |  |  |  |
+|  | ou sangue, exceto |  |  |  |  |  |  |  |
+|  | salsicha, linguiça |  |  |  |  |  |  |  |
+|  | e mortadela. |  |  |  |  |  |  |  |
+|  | Salsicha e |  |  |  |  |  |  |  |
+|  | linguiça, exceto |  |  |  |  |  |  |  |
+| 77.0 |  |  | 17.077.001601.00.00 | 35% |  |  |  |  |
+|  | as descritas nos |  |  |  |  |  |  |  |
+|  | CEST 17.077.01 |  |  |  |  |  |  |  |
+| 77.1 | Salsicha em lata |  | 17.077.011601.00.00 | 35% |  |  |  |  |
+| 78.0 | Mortadela. |  | 17.078.001601.00.00 | 35% |  |  |  |  |
+|  | Carne de gado |  |  |  |  |  |  |  |
+|  | bovino, ovino e |  |  |  |  |  |  |  |
+|  | bufalino e |  |  |  |  |  |  |  |
+|  | produtos |  |  |  |  |  |  |  |
+|  | comestíveis |  |  |  |  |  |  |  |
+|  | resultantes da |  |  |  |  |  |  |  |
+|  | matança desse |  |  |  |  |  |  |  |
+|  |  |  | 0210.20.00 |  |  |  |  |  |
+|  | gado submetidos |  |  | 35,00% |  |  |  |  |
+|  |  | 17.083.00 | 0210.99.00 |  |  |  |  |  |
+|  | à salga, secagem |  |  |  |  |  |  |  |
+|  |  |  | 1502 |  |  |  |  |  |
+|  | ou desidratação, |  |  |  |  |  |  |  |
+|  | exceto os |  |  |  |  |  |  |  |
+|  | descritos no |  |  |  |  |  |  |  |
+|  | CEST 17.083.01 |  |  |  |  |  |  |  |
+| 83.0 | (NR dada pelo |  |  |  |  |  |  |  |
+|  | Dec. 23928, de |  |  |  |  |  |  |  |
+|  | 29.05.19 – efeitos |  |  |  |  |  |  |  |
+|  | a partir de |  |  |  |  |  |  |  |
+|  | 1º.07.19 – Conv. |  |  |  |  |  |  |  |
+|  | ICMS 38/19) |  |  |  |  |  |  |  |
+|  |  |  | 0210.20.00 |  |  |  |  |  |
+|  | Redação Original: | 17.083.00 | 0210.99.00 | 35% |  |  |  |  |
+|  | Carne de gado |  | 1502 |  |  |  |  |  |
+|  | bovino, ovino e |  |  |  |  |  |  |  |
+|  | bufalino e produtos |  |  |  |  |  |  |  |
+|  | comestíveis |  |  |  |  |  |  |  |
+|  | resultantes da |  |  |  |  |  |  |  |
+|  | matança desse gado |  |  |  |  |  |  |  |
+|  | submetidos à salga, |  |  |  |  |  |  |  |
+|  | secagem ou |  |  |  |  |  |  |  |
+|  | desidratação. |  |  |  |  |  |  |  |
+| 83.1 | Charque e | 17.083.01 | 0210.20.00 | 35,00% |  |  |  |  |
+|  | jerkedbeef |  |  |  |  |  |  |  |
+|  | (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 24684, de |  |  |  |  |  |  |  |
+|  | 15.01.20 – |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 15.01.2020 – |  |  |  |  |  |  |  |
+|  | Conv. ICMS |  |  |  |  |  |  |  |
+|  | 38/19) |  |  |  |  |  |  |  |
+|  | Carne de gado |  |  |  |  |  |  |  |
+|  | bovino, ovino e |  |  |  |  |  |  |  |
+|  | bufalino e demais |  | 0201 |  |  |  |  |  |
+|  | produtos |  | 0202 |  |  |  |  |  |
+| 84.0 |  | 17.084.00 |  | 35% |  |  |  |  |
+|  | comestíveis |  | 0204 |  |  |  |  |  |
+|  | resultantes da |  | 0206 |  |  |  |  |  |
+|  | matança desse |  |  |  |  |  |  |  |
+|  | gado frescos, |  |  |  |  |  |  |  |
+
+|  | refrigerados ou |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | congelados. |  |  |  |  |  |  |  |  |  |
+|  | Carnes e demais |  |  |  |  |  |  |  |  |  |
+|  | produtos |  |  |  |  |  |  |  |  |  |
+|  | comestíveis |  |  |  |  |  |  |  |  |  |
+|  | frescos, |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | 0210.99.00 |  |  |  |  |  |
+|  | resfriados, |  |  |  |  |  |  |  |  |  |
+| 86.0 |  |  |  | 17.086.00 | 1502.10.19 | 30% |  |  |  |  |
+|  | congelados, |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | 1502.90.00 |  |  |  |  |  |
+|  | salgados ou |  |  |  |  |  |  |  |  |  |
+|  | salmourados |  |  |  |  |  |  |  |  |  |
+|  | resultantes do |  |  |  |  |  |  |  |  |  |
+|  | abate de caprinos. |  |  |  |  |  |  |  |  |  |
+|  | Carnes e demais |  |  |  |  |  |  |  |  |  |
+|  | produtos |  |  |  |  |  |  |  |  |  |
+|  | comestíveis |  |  |  |  |  |  |  |  |  |
+|  | frescos, |  |  |  |  |  |  |  |  |  |
+|  | resfriados, |  |  |  |  |  |  |  |  |  |
+|  | congelados, |  |  |  |  |  |  |  |  |  |
+|  | salgados, em |  |  |  |  |  |  |  |  |  |
+|  | salmoura, |  |  |  |  |  |  |  |  |  |
+|  | simplesmente |  |  |  |  |  |  |  |  |  |
+|  | temperados, |  |  |  |  |  |  |  |  |  |
+|  | secos ou |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | 0207 |  |  |  |  |  |
+|  | defumados, |  |  |  |  |  |  |  |  |  |
+|  | resultantes do |  |  |  | 0209 |  |  |  |  |  |
+|  | abate de aves, |  |  | 17.087.00 | 0210.99.00 |  |  |  |  |  |
+|  |  |  |  |  |  | 30% |  |  |  |  |
+|  | exceto os |  |  |  | 1501 |  |  |  |  |  |
+|  | descritos no |  |  |  |  |  |  |  |  |  |
+|  | CEST |  |  |  |  |  |  |  |  |  |
+| 87.0 | 17.087.02 (NR |  |  |  |  |  | 41,82% | 37,39%30,00% |  |  |
+|  | dada pelo Dec. |  |  |  |  |  |  |  |  |  |
+|  | 26965, de 10.03.22 |  |  |  |  |  |  |  |  |  |
+|  | - efeitos a partir |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | 30% |  |  |  |  |
+|  | de 11.03.2022) |  |  | 17.087.00 | 0207 |  |  |  |  |  |
+|  |  |  |  |  | 0209 |  |  |  |  |  |
+|  |  |  |  |  | 0210.99.00 |  |  |  |  |  |
+|  | Redação Original: |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | 1501 |  |  |  |  |  |
+|  | Carnes e demais |  |  |  |  |  |  |  |  |  |
+|  | produtos comestíveis |  |  |  |  |  |  |  |  |  |
+|  | frescos, resfriados, |  |  |  |  |  |  |  |  |  |
+|  | congelados, |  |  |  |  |  |  |  |  |  |
+|  | salgados, em |  |  |  |  |  |  |  |  |  |
+|  | salmoura, |  |  |  |  |  |  |  |  |  |
+|  | simplesmente |  |  |  |  |  |  |  |  |  |
+|  | temperados, secos ou |  |  |  |  |  |  |  |  |  |
+|  | defumados, |  |  |  |  |  |  |  |  |  |
+|  | resultantes do abate |  |  |  |  |  |  |  |  |  |
+|  | de aves, |  | exceto os |  |  |  |  |  |  |  |
+|  | descritos no CEST |  |  |  |  |  |  |  |  |  |
+|  | 17.087.02. |  |  |  |  |  |  |  |  |  |
+|  | Carnes e demais |  |  |  |  |  |  |  |  |  |
+|  | produtos |  |  |  | 0203 |  |  |  |  |  |
+|  | comestíveis |  |  |  | 0206 |  |  |  |  |  |
+|  | frescos, |  |  |  | 0209 |  |  |  |  |  |
+| 87.1 |  |  |  | 17.087.01 |  | 30% |  |  |  |  |
+|  | resfriados, |  |  |  | 0210.1 |  |  |  |  |  |
+|  | congelados, |  |  |  | 0210.99.00 |  |  |  |  |  |
+|  | salgados, em |  |  |  | 1501 |  |  |  |  |  |
+|  | salmoura, |  |  |  |  |  |  |  |  |  |
+
+|  | simplesmente |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | temperados, |  |  |  |  |  |  |  |
+|  | secos ou |  |  |  |  |  |  |  |
+|  | defumados, |  |  |  |  |  |  |  |
+|  | resultantes do |  |  |  |  |  |  |  |
+|  | abate de suínos. |  |  |  |  |  |  |  |
+|  | Carnes de aves |  |  |  |  |  |  |  |
+|  | inteiras e com |  |  |  |  |  |  |  |
+|  | peso unitário |  |  |  |  |  |  |  |
+|  | superior a 3 kg, |  |  |  |  |  |  |  |
+|  | temperadas. (NR |  |  |  |  |  |  |  |
+|  | dada pelo Dec. |  | 0207.1 |  |  |  |  |  |
+|  |  | 17.087.02 |  | 30% |  |  |  |  |
+|  | 26965, de |  | 0207.2 |  |  |  |  |  |
+| 87.2 |  |  |  |  | 41,82% | 37,39%30,00% |  |  |
+|  | 10.03.22 - efeitos |  |  |  |  |  |  |  |
+|  | a partir de |  |  |  |  |  |  |  |
+|  | 11.03.2022) | 17.087.02 |  |  |  |  |  |  |
+|  |  |  | 0207.1 |  |  |  |  |  |
+|  |  |  |  | 30% |  |  |  |  |
+|  | Redação Original: |  | 0207.2 |  |  |  |  |  |
+|  | Carnes de aves |  |  |  |  |  |  |  |
+|  | inteiras e com peso |  |  |  |  |  |  |  |
+|  | unitário superior a 3 |  |  |  |  |  |  |  |
+|  | kg, temperadas. |  |  |  |  |  |  |  |
+|  | Café torrado e |  |  |  |  |  |  |  |
+|  | moído, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+| 96.0 | ou igual a 2 kg, | 17.096.00 | 0901 | 30% |  |  |  |  |
+|  | exceto os |  |  |  |  |  |  |  |
+|  | classificados nos |  |  |  |  |  |  |  |
+|  | CEST 17.096.04 |  |  |  |  |  |  |  |
+|  | e 17.096.05 |  |  |  |  |  |  |  |
+|  | Café torrado e |  |  |  |  |  |  |  |
+|  | moído, em |  |  |  |  |  |  |  |
+| 96.1 | embalagens de | 17.096.010901 |  | 30% |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 2 kg. |  |  |  |  |  |  |  |
+|  | Café torrado em |  |  |  |  |  |  |  |
+|  | grãos, em |  |  |  |  |  |  |  |
+| 96.2 | embalagens de | 17.096.020901 |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  | 30% |  |  |  |  |
+|  | ou igual a 2 kg. |  |  |  |  |  |  |  |
+|  | Café torrado em |  |  |  |  |  |  |  |
+|  | grãos, em |  |  |  |  |  |  |  |
+| 96.3 | embalagens de | 17.096.030901 |  |  |  |  |  |  |
+|  | conteúdo superior |  |  | 30% |  |  |  |  |
+|  | a 2 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  | 1701.1 |  |  |  |  |  |
+| 99.0 |  | 17.099.00 |  | 40% |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  | 1701.99.00 |  |  |  |  |  |
+|  | refinado, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 2 kg, |  |  |  |  |  |  |  |
+|  | exceto as |  |  |  |  |  |  |  |
+
+|  | embalagens |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | contendo |  |  |  |  |  |  |  |
+|  | envelopes |  |  |  |  |  |  |  |
+|  | individualizados |  |  |  |  |  |  |  |
+|  | (sachês) de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 10 g. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  | 1701.1 |  |  |  |  |  |
+| 99.1 |  | 17.099.01 |  | 40% |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  | 1701.99.00 |  |  |  |  |  |
+|  | refinado, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 2 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  |  |  | 1701.1 |  |  |  |  |  |
+| 99.2 | PARTIR DE | 17.099.02 |  | 40% |  |  |  |  |
+|  |  |  | 1701.99.00 |  |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  |  |  |  |  |  |  |
+|  | refinado, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  |  |  |  |  |  |  |
+|  | refinado |  |  |  |  |  |  |  |
+|  | adicionado de |  |  |  |  |  |  |  |
+|  | aromatizante ou de |  |  |  |  |  |  |  |
+|  | corante em |  |  |  |  |  |  |  |
+| 100.0 |  | 17.100.00 |  | 40% |  |  |  |  |
+|  | embalagens de |  | 1701.91.00 |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 2 kg, |  |  |  |  |  |  |  |
+|  | exceto as |  |  |  |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | contendo |  |  |  |  |  |  |  |
+|  | envelopes |  |  |  |  |  |  |  |
+|  | individualizados |  |  |  |  |  |  |  |
+|  | (sachês) de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 10 g. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+| 100.1 |  | 17.100.01 | 1701.91.00 | 40% |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  |  |  |  |  |  |  |
+|  | refinado |  |  |  |  |  |  |  |
+
+|  | adicionado de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | aromatizante ou de |  |  |  |  |  |  |  |
+|  | corante em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 2 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  |  |  |  |  |  |  |
+| 100.2 |  | 17.100.02 | 1701.91.00 | 40% |  |  |  |  |
+|  | refinado |  |  |  |  |  |  |  |
+|  | adicionado de |  |  |  |  |  |  |  |
+|  | aromatizante ou de |  |  |  |  |  |  |  |
+|  | corante em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 5 kg |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  |  |  |  |  |  |  |
+|  | cristal, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  |  |  | 1701.1 |  |  |  |  |  |
+| 101.0 | conteúdo inferior | 17.101.00 |  | 40% |  |  |  |  |
+|  |  |  | 1701.99.00 |  |  |  |  |  |
+|  | ou igual a 2 kg, |  |  |  |  |  |  |  |
+|  | exceto as |  |  |  |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | contendo |  |  |  |  |  |  |  |
+|  | envelopes |  |  |  |  |  |  |  |
+|  | individualizados |  |  |  |  |  |  |  |
+|  | (sachês) de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 10 g. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  | 1701.1 |  |  |  |  |  |
+| 101.1 |  | 17.101.01 |  | 40% |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  | 1701.99.00 |  |  |  |  |  |
+|  | cristal, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 2 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  | 1701.1 |  |  |  |  |  |
+| 101.2 |  | 17.101.02 |  | 40% |  |  |  |  |
+|  | EFEITOS A |  | 1701.99.00 |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  |  |  |  |  |  |  |
+|  | cristal, em |  |  |  |  |  |  |  |
+
+|  | embalagens de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  |  |  |  |  |  |  |
+|  | cristal adicionado |  |  |  |  |  |  |  |
+|  | de aromatizante ou |  |  |  |  |  |  |  |
+|  | de corante, em |  |  |  |  |  |  |  |
+| 102.0 | embalagens de | 17.102.00 | 1701.91.00 | 40% |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 2 kg, |  |  |  |  |  |  |  |
+|  | exceto as |  |  |  |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | contendo |  |  |  |  |  |  |  |
+|  | envelopes |  |  |  |  |  |  |  |
+|  | individualizados |  |  |  |  |  |  |  |
+|  | (sachês) de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 10 g. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Açúcar |  |  |  |  |  |  |  |
+| 102.1 |  | 17.102.01 | 1701.91.00 | 40% |  |  |  |  |
+|  | cristal adicionado |  |  |  |  |  |  |  |
+|  | de aromatizante ou |  |  |  |  |  |  |  |
+|  | de corante, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 2 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+| 102.2 | 1º.03.19 - Açúcar | 17.102.02 | 1701.91 | 40% |  |  |  |  |
+|  | cristal adicionado |  |  |  |  |  |  |  |
+|  | de aromatizante ou |  |  |  |  |  |  |  |
+|  | de corante, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 5 kg |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  |  |  | 1701.1 |  |  |  |  |  |
+| 103.0 | EFEITOS A | 17.103.00 |  | 40% |  |  |  |  |
+|  |  |  | 1701.99.00 |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Outros |  |  |  |  |  |  |  |
+|  | tipos de açúcar, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | ou igual a 2 kg, |  |  |  |  |  |  |  |
+|  | exceto as |  |  |  |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | contendo |  |  |  |  |  |  |  |
+|  | envelopes |  |  |  |  |  |  |  |
+|  | individualizados |  |  |  |  |  |  |  |
+|  | (sachês) de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 10 g. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  | 1701.1 |  |  |  |  |  |
+| 103.1 |  | 17.103.01 |  | 40% |  |  |  |  |
+|  | 1º.03.19 - Outros |  | 1701.99.00 |  |  |  |  |  |
+|  | tipos de açúcar, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 2 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  |  |  | 1701.1 |  |  |  |  |  |
+| 103.2 | PARTIR DE | 17.103.02 |  | 40% |  |  |  |  |
+|  |  |  | 1701.99.00 |  |  |  |  |  |
+|  | 1º.03.19 - Outros |  |  |  |  |  |  |  |
+|  | tipos de açúcar, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 -Outros |  |  |  |  |  |  |  |
+|  | tipos de açúcar |  |  |  |  |  |  |  |
+|  | adicionado de |  |  |  |  |  |  |  |
+|  | aromatizante ou de |  |  |  |  |  |  |  |
+|  | corante, em |  |  |  |  |  |  |  |
+| 104.0 |  | 17.104.00 | 1701.91.00 | 40% |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 2 kg, |  |  |  |  |  |  |  |
+|  | exceto as |  |  |  |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | contendo |  |  |  |  |  |  |  |
+|  | envelopes |  |  |  |  |  |  |  |
+|  | individualizados |  |  |  |  |  |  |  |
+|  | (sachês) de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 10 g. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+| 104.1 | 23626, DE | 17.104.01 | 1701.91.00 | 40% |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+
+|  | PARTIR DE |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 1º.03.19 - Outros |  |  |  |  |  |  |  |
+|  | tipos de açúcar |  |  |  |  |  |  |  |
+|  | adicionado de |  |  |  |  |  |  |  |
+|  | aromatizante ou de |  |  |  |  |  |  |  |
+|  | corante, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 2 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Outros |  |  |  |  |  |  |  |
+| 104.2 |  | 17.104.02 | 1701.91.00 | 40% |  |  |  |  |
+|  | tipos de açúcar |  |  |  |  |  |  |  |
+|  | adicionado de |  |  |  |  |  |  |  |
+|  | aromatizante ou de |  |  |  |  |  |  |  |
+|  | corante, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+|  | 1º.03.19 - Outros |  |  |  |  |  |  |  |
+|  | açúcares em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+| 105.0 | conteúdo inferior | 17.105.00 | 1702 | 40% |  |  |  |  |
+|  | ou igual a 2 kg, |  |  |  |  |  |  |  |
+|  | exceto as |  |  |  |  |  |  |  |
+|  | embalagens |  |  |  |  |  |  |  |
+|  | contendo |  |  |  |  |  |  |  |
+|  | envelopes |  |  |  |  |  |  |  |
+|  | individualizados |  |  |  |  |  |  |  |
+|  | (sachês) de |  |  |  |  |  |  |  |
+|  | conteúdo inferior |  |  |  |  |  |  |  |
+|  | ou igual a 10 g. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+|  | 23626, DE |  |  |  |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+|  | PARTIR DE |  |  |  |  |  |  |  |
+| 105.1 |  | 17.105.01 | 1702 | 40% |  |  |  |  |
+|  | 1º.03.19 - Outros |  |  |  |  |  |  |  |
+|  | açúcares, em |  |  |  |  |  |  |  |
+|  | embalagens de |  |  |  |  |  |  |  |
+|  | conteúdo superior |  |  |  |  |  |  |  |
+|  | a 2 kg e inferior ou |  |  |  |  |  |  |  |
+|  | igual a 5 kg. |  |  |  |  |  |  |  |
+|  | REVOGADO |  |  |  |  |  |  |  |
+|  | PELO DEC. |  |  |  |  |  |  |  |
+| 105.2 | 23626, DE | 17.105.02 | 1702 | 40% |  |  |  |  |
+|  | 05.02.19 – |  |  |  |  |  |  |  |
+|  | EFEITOS A |  |  |  |  |  |  |  |
+
+|  |  | PARTIR DE |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 1º.03.19 - Outros |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | açúcares, em |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | embalagens de |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | conteúdo superior |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | a 5 kg. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| TABELA XIX |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PRODUTOS DE PERFUMARIA E DE HIGIENE PESSOAL E COSMÉTICOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | MVA |
+|  |  |  |  |  |  |  |  | MVA | MVA AJUSTADA |  |  |  |  |  | CORRIGIDA |
+| ITEM | DESCRIÇÃO |  |  | CEST |  | NCM/SH |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | ORIGINAL |  |  |  |  |  |  | ALCGM |
+|  |  |  |  |  |  |  |  |  | 4% |  | 7% |  | 12% |  |  |
+|  | Dentifrícios. (NR dada pelo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 23.0 | Dec. 29048/24 – efeitos a |  |  | 20.023.00 |  | 3306.10.00 |  | 33,05% | 58,67% |  | 53,71% |  | 45,45% |  | 65,28% |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 23.0 | Redação anterior: Dentifrícios. |  |  | 20.023.00 |  | 3306.10.00 |  | 33,05% | 54,82% |  | 49,98% |  | 41,92% |  |  |
+|  | Fios utilizados para limpar |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | os espaços interdentais (fios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 24.0 | dentais). (NR dada pelo |  |  | 20.024.00 |  | 3306.20.00 |  | 33,05% | 58,67% |  | 53,71% |  | 45,45% |  | 65,28% |
+|  | Dec. 29048/24 – efeitos a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: Fios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | utilizados para limpar os |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 24.0 |  |  |  | 20.024.00 |  | 3306.20.00 |  | 33,05% | 54,82% |  | 49,98% |  | 41,92% |  |  |
+|  | espaços interdentais (fios |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | dentais). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Outras preparações para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | higiene bucal ou dentária. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 25.0 | (NR dada pelo Dec. |  |  | 20.025.00 |  | 3306.90.00 |  | 33,05% | 58,67% |  | 53,71% |  | 45,45% |  | 65,28% |
+|  | 29048/24 – efeitos a partir |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: Outras |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 25.0 | preparações para higiene bucal |  |  | 20.025.00 |  | 3306.90.00 |  | 33,05% | 54,82% |  | 49,98% |  | 41,92% |  |  |
+|  | ou dentária. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Chupetas e bicos para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | mamadeiras e para chupetas, |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 39.0 | de borracha. (NR dada pelo |  |  | 20.039.00 |  | 4014.90.90 |  | 41,34% | 68,55% |  | 63,29% |  | 54,51% |  | 75,58% |
+|  | Dec. 29048/24 – efeitos a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: Chupetas e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 39.0 | bicos para mamadeiras e para |  |  | 20.039.00 |  | 4014.90.90 |  | 41,34% | 64,47% |  | 59,33% |  | 50,76% |  |  |
+|  | chupetas, de borracha. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Chupetas e bicos para |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | mamadeiras e para chupetas, |  |  |  |  | 3924.90.00 |  |  |  |  |  |  |  |  |  |
+| 40.0 | de silicone. (NR dada pelo |  |  | 20.040.00 |  | 3926.90.40 |  | 41,34% | 68,55% |  | 63,29% |  | 54,51% |  | 75,58% |
+|  | Dec. 29048/24 – efeitos a |  |  |  |  | 3926.90.90 |  |  |  |  |  |  |  |  |  |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: Chupetas e |  |  |  |  | 3924.90.00 |  |  |  |  |  |  |  |  |  |
+| 40.0 | bicos para mamadeiras e para |  |  | 20.040.00 |  | 3926.90.40 |  | 41,34% | 64,47% |  | 59,33% |  | 50,76% |  |  |
+|  | chupetas, de silicone. |  |  |  |  | 3926.90.90 |  |  |  |  |  |  |  |  |  |
+|  | Revogado pelo Dec. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 29048/24 - efeitos a partir |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 48.0 | de 01.05.24 - Fraldas, |  |  | 20.048.00 |  | 9619.00.00 |  | 41,34% | 64,47% |  | 59,33% |  | 50,76% |  |  |
+|  | exceto os descritos no CEST |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 20.048.01. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Tampões higiênicos. (NR |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | dada pelo Dec. 29048/24 – |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 49.0 |  |  |  | 20.049.00 |  | 9619.00.00 |  | 41,34% | 68,55% |  | 63,29% |  | 54,51% |  | 75,58% |
+|  | efeitos a partir de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 49.0 | Redação anterior: Tampões |  |  | 20.049.00 |  | 9619.00.00 |  | 41,34% | 64,47% |  | 59,33% |  | 50,76% |  |  |
+
+|  | higiênicos. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Absorventes higiênicos |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | externos. (NR dada pelo |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 50.0 |  | 20.050.00 |  | 9619.00.00 |  | 41,34% |  | 68,55% | 63,29% | 54,51% |  | 75,58% |  |  |
+|  | Dec. 29048/24 – efeitos a |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: Absorventes |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 50.0 |  | 20.050.00 |  | 9619.00.00 |  | 41,34% |  | 64,47% | 59,33% | 50,76% |  |  |  |  |
+|  | higiênicos externos. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Hastes flexíveis (uso não |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | medicinal). (NR dada pelo |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 51.0 |  | 20.051.00 |  | 5601.21.90 |  | 41,34% |  | 68,55% | 63,29% | 54,51% |  | 75,58% |  |  |
+|  | Dec. 29048/24 – efeitos a |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: Hastes |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 51.0 |  | 20.051.00 |  | 5601.21.90 |  | 41,34% |  | 64,47% | 59,33% | 50,76% |  |  |  |  |
+|  | flexíveis (uso não medicinal). |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Escovas de dentes, incluídas |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | as escovas para dentaduras. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 58.0 | (NR dada pelo Dec. | 20.058.00 |  | 9603.21.00 |  | 33,05% |  | 58,67% | 53,71% | 45,45% |  | 65,28% |  |  |
+|  | 29048/24 – efeitos a partir |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: Escovas de |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 58.0 | dentes, incluídas as escovas | 20.058.00 |  | 9603.21.00 |  | 33,05% |  | 54,82% | 49,98% | 41,92% |  |  |  |  |
+|  | para dentaduras. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3923.30.90 |  |  |  |  |  |  |  |  |  |  |
+|  | Mamadeiras (NR dada |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3924.10.00 |  |  |  |  |  |  |  |  |  |  |
+|  | pelo Dec. 29846/24 – |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 63.0 |  | 20.063.00 |  | 3924.90.00 |  | 41,34% |  | 68,55% |  | 63,29%54,51%75,58% |  |  |  |  |
+|  | efeitos a partir de 01.11.22 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 4014.90.90 |  |  |  |  |  |  |  |  |  |  |
+|  | – Conv. ICMS 154/22) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 7013 |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3923.30.00 |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: Mamadeiras. |  |  | 3924.90.00 |  |  |  |  |  |  |  |  |  |  |
+| 63.0 | (NR dada pelo Dec. 29048/24 | 20.063.00 |  | 3924.10.00 |  | 41,34% |  | 68,55% | 63,29% | 54,51% |  | 75,58% |  |  |
+|  | – efeitos a partir de 12.01.24) |  |  | 4014.90.90 |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 7010.20.00 |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3923.30.00 |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 3924.90.00 |  |  |  |  |  |  |  |  |  |  |
+| 63.0 | Redação anterior: Mamadeiras. | 20.063.00 |  | 3924.10.00 |  | 41,34% |  | 64,47% | 59,33% | 50,76% |  |  |  |  |
+|  |  |  |  | 4014.90.90 |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 7010.20.00 |  |  |  |  |  |  |  |  |  |  |
+|  | Aparelhos e lâminas de |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | barbear. (NR dada pelo |  |  | 8212.10.20 |  |  |  |  |  |  |  |  |  |  |
+| 64.0 |  | 20.064.00 |  |  |  | 30% |  | 55,03% | 50,19% | 42,11% |  | 61,49% |  |  |
+|  | Dec. 29048/24 – efeitos a |  |  | 8212.20.10 |  |  |  |  |  |  |  |  |  |  |
+|  | partir de 12.01.24) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação anterior: Aparelhos e |  |  | 8212.10.20 |  |  |  |  |  |  |  |  |  |  |
+| 64.0 |  | 20.064.00 |  |  |  | 30% |  | 51,27% | 46,55% | 38,67% |  |  |  |  |
+|  | lâminas de barbear. |  |  | 8212.20.10 |  |  |  |  |  |  |  |  |  |  |
+| TABELA XX |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PRODUTOS ELETRÔNICOS, ELETROELETRÔNICOS E ELETRODOMÉSTICOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| REVOGADA PELO DEC. 27919/23 – EFEITOS A PARTIR DE 1º.03.23. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | MVA |  | MVA AJUSTADA |  |  |  |  |  |
+| ITEM | DESCRIÇÃO |  | CEST |  | NCM/SH |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ORIGINAL |  | 4% |  | 7% |  | 12% |  |
+|  |  |  |  |  | 7321.11.00 |  |  |  |  |  |  |  |  |  |
+|  | Fogões de cozinha de uso doméstico |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1.0 |  |  | 21.001.00 |  | 7321.81.00 |  | 30% |  |  |  |  |  |  |  |
+|  | e suas partes. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | 7321.90.00 |  |  |  |  |  |  |  |  |  |
+|  | Combinações de refrigeradores e |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2.0 | congeladores ("freezers"), munidos |  | 21.002.00 |  | 8418.10.00 |  | 30% |  |  |  |  |  |  |  |
+|  | de portas exteriores separadas. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Refrigeradores do tipo doméstico, de |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 3.0 |  |  | 21.003.00 |  | 8418.21.00 |  | 30% |  |  |  |  |  |  |  |
+|  | compressão. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Outros refrigeradores do tipo |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 4.0 |  |  | 21.004.00 |  | 8418.29.00 |  | 30% |  |  |  |  |  |  |  |
+|  | doméstico. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+|  | Congeladores ("freezers") |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 5.0 | horizontais tipo arca, de capacidade | 21.005.00 | 8418.30.00 | 30% |  |  |  |
+|  | não superior a 800 litros. |  |  |  |  |  |  |
+|  | Congeladores ("freezers") verticais |  |  |  |  |  |  |
+| 6.0 | tipo armário, de capacidade não | 21.006.00 | 8418.40.00 | 30% |  |  |  |
+|  | superior a 900 litros. |  |  |  |  |  |  |
+|  | Outros móveis (arcas, armários, |  |  |  |  |  |  |
+|  | vitrines, balcões e móveis |  |  |  |  |  |  |
+|  | semelhantes) para a conservação e |  |  |  |  |  |  |
+| 7.0 |  | 21.007.00 | 8418.50 | 30% |  |  |  |
+|  | exposição de produtos, que |  |  |  |  |  |  |
+|  | incorporem um equipamento para a |  |  |  |  |  |  |
+|  | produção de frio. |  |  |  |  |  |  |
+| 8.0 | Mini adega e similares. | 21.008.00 | 8418.69.9 | 30% |  |  |  |
+| 9.0 | Máquinas para produção de gelo. | 21.009.00 | 8418.69.99 | 30% |  |  |  |
+|  | Partes dos refrigeradores, |  |  |  |  |  |  |
+|  | congeladores, mini adegas e |  |  |  |  |  |  |
+|  | similares, máquinas para produção |  |  |  |  |  |  |
+|  | de gelo e bebedouros descritos nos |  |  |  |  |  |  |
+| 10.0 |  | 21.010.00 | 8418.99.00 | 30% |  |  |  |
+|  | CEST 21.002.00, 21.003.00, |  |  |  |  |  |  |
+|  | 21.004.00, 21.005.00, 21.006.00, |  |  |  |  |  |  |
+|  | 21.007.00, 21.008.00, 21.009.00 e |  |  |  |  |  |  |
+|  | 21.013.00. |  |  |  |  |  |  |
+|  | Secadoras de roupa de uso |  |  |  |  |  |  |
+| 11.0 |  | 21.011.00 | 8421.12 | 30% |  |  |  |
+|  | doméstico. |  |  |  |  |  |  |
+|  | Outras secadoras de roupas e |  |  |  |  |  |  |
+| 12.0 |  | 21.012.00 | 8421.19.90 | 30% |  |  |  |
+|  | centrífugas de uso doméstico. |  |  |  |  |  |  |
+| 13.0 | Bebedouros refrigerados para água. | 21.013.00 | 8418.69.31 | 30% |  |  |  |
+|  | Partes das secadoras de roupas e |  |  |  |  |  |  |
+|  | centrífugas de uso doméstico e dos |  |  |  |  |  |  |
+| 14.0 | aparelhos para filtrar ou depurar | 21.014.00 | 8421.9 | 35% |  |  |  |
+|  | água, descritos nos CEST 21.011.00, |  |  |  |  |  |  |
+|  | 21.012.00 e 21.098.00. |  |  |  |  |  |  |
+|  | Máquinas de lavar louça do tipo |  | 8422.11.00 |  |  |  |  |
+| 15.0 |  | 21.015.00 |  | 30% |  |  |  |
+|  | doméstico e suas partes. |  | 8422.90.10 |  |  |  |  |
+|  | Máquinas que executem pelo menos |  |  |  |  |  |  |
+|  | duas das seguintes funções: |  |  |  |  |  |  |
+|  | impressão, cópia ou transmissão de |  |  |  |  |  |  |
+| 16.0 | telecópia (fax), capazes de ser | 21.016.00 | 8443.31 | 30% |  |  |  |
+|  | conectadas a uma máquina |  |  |  |  |  |  |
+|  | automática para processamento de |  |  |  |  |  |  |
+|  | dados ou a uma rede. |  |  |  |  |  |  |
+|  | Outras impressoras, máquinas |  |  |  |  |  |  |
+|  | copiadoras e telecopiadores (fax), |  |  |  |  |  |  |
+|  | mesmo combinados entre si, capazes |  |  |  |  |  |  |
+| 17.0 |  | 21.017.00 | 8443.32 | 30% |  |  |  |
+|  | de ser conectados a uma máquina |  |  |  |  |  |  |
+|  | automática para processamento de |  |  |  |  |  |  |
+|  | dados ou a uma rede. |  |  |  |  |  |  |
+|  | Partes e acessórios de máquinas e |  |  |  |  |  |  |
+|  | aparelhos de impressão por meio de |  |  |  |  |  |  |
+|  | blocos, cilindros e outros elementos |  |  |  |  |  |  |
+| 18.0 | de impressão da posição 8442, e de | 21.018.00 | 8443.9 | 30% |  |  |  |
+|  | outras impressoras, máquinas |  |  |  |  |  |  |
+|  | copiadoras e telecopiadores (fax), |  |  |  |  |  |  |
+|  | mesmo combinados entre si. |  |  |  |  |  |  |
+|  | Máquinas de lavar roupa, mesmo |  |  |  |  |  |  |
+|  | com dispositivos de secagem, de uso |  |  |  |  |  |  |
+| 19.0 | doméstico, de capacidade não | 21.019.00 | 8450.11.00 | 30% |  |  |  |
+|  | superior a 10 kg, em peso de roupa |  |  |  |  |  |  |
+|  | seca, inteiramente automáticas. |  |  |  |  |  |  |
+
+|  | Outras máquinas de lavar roupa, |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | mesmo com dispositivos de |  |  |  |  |  |  |
+| 20.0 |  | 21.020.00 | 8450.12.00 | 30% |  |  |  |
+|  | secagem, de uso doméstico, com |  |  |  |  |  |  |
+|  | secador centrífugo incorporado. |  |  |  |  |  |  |
+|  | Outras máquinas de lavar roupa, |  |  |  |  |  |  |
+| 21.0 | mesmo com dispositivos de | 21.021.00 | 8450.19.00 | 30% |  |  |  |
+|  | secagem, de uso doméstico. |  |  |  |  |  |  |
+|  | Máquinas de lavar roupa, mesmo |  |  |  |  |  |  |
+|  | com dispositivos de secagem, de uso |  |  |  |  |  |  |
+| 22.0 |  | 21.022.00 | 8450.20 | 30% |  |  |  |
+|  | doméstico, de capacidade superior a |  |  |  |  |  |  |
+|  | 10 kg, em peso de roupa seca. |  |  |  |  |  |  |
+|  | Partes de máquinas de lavar roupa, |  |  |  |  |  |  |
+| 23.0 | mesmo com dispositivos de | 21.023.00 | 8450.90 | 35% |  |  |  |
+|  | secagem, de uso doméstico. |  |  |  |  |  |  |
+|  | Máquinas de secar de uso doméstico |  |  |  |  |  |  |
+| 24.0 | de capacidade não superior a 10 kg, | 21.024.00 | 8451.21.00 | 30% |  |  |  |
+|  | em peso de roupa seca. |  |  |  |  |  |  |
+|  | Outras máquinas de secar de uso |  |  |  |  |  |  |
+| 25.0 |  | 21.025.00 | 8451.29.90 | 30% |  |  |  |
+|  | doméstico. |  |  |  |  |  |  |
+|  | Partes de máquinas de secar de uso |  |  |  |  |  |  |
+| 26.0 |  | 21.026.00 | 8451.90 | 35% |  |  |  |
+|  | doméstico. |  |  |  |  |  |  |
+|  | Máquinas de costura de uso |  |  |  |  |  |  |
+| 27.0 |  | 21.027.00 | 8452.10.00 | 30% |  |  |  |
+|  | doméstico |  |  |  |  |  |  |
+|  | Máquinas automáticas para |  |  |  |  |  |  |
+|  | processamento de dados, portáteis, |  |  |  |  |  |  |
+|  | de peso não superior a 10 kg, |  |  |  |  |  |  |
+| 28.0 |  | 21.028.00 | 8471.30 | 30% |  |  |  |
+|  | contendo pelo menos uma unidade |  |  |  |  |  |  |
+|  | central de processamento, um |  |  |  |  |  |  |
+|  | teclado e uma tela. |  |  |  |  |  |  |
+|  | Outras máquinas automáticas para |  |  |  |  |  |  |
+| 29.0 |  | 21.029.00 | 8471.4 | 30% |  |  |  |
+|  | processamento de dados. |  |  |  |  |  |  |
+|  | Unidades de processamento, de |  |  |  |  |  |  |
+|  | pequena capacidade, exceto as das |  |  |  |  |  |  |
+|  | subposições 8471.41 ou 8471.49, |  |  |  |  |  |  |
+|  | podendo conter, no mesmo corpo, |  |  |  |  |  |  |
+|  | um ou dois dos seguintes tipos de |  |  |  |  |  |  |
+|  | unidades: unidade de memória, |  |  |  |  |  |  |
+|  | unidade de entrada e unidade de |  |  |  |  |  |  |
+|  | saída, baseadas em |  |  |  |  |  |  |
+| 30.0 |  | 21.030.00 | 8471.50.10 | 30% |  |  |  |
+|  | microprocessadores, com |  |  |  |  |  |  |
+|  | capacidade de instalação, dentro do |  |  |  |  |  |  |
+|  | mesmo gabinete, de unidades de |  |  |  |  |  |  |
+|  | memória da subposição 8471.70, |  |  |  |  |  |  |
+|  | podendo conter múltiplos conectores |  |  |  |  |  |  |
+|  | de expansão ("slots"), e valor FOB |  |  |  |  |  |  |
+|  | inferior ou igual a US$ 12.500,00, |  |  |  |  |  |  |
+|  | por unidade. |  |  |  |  |  |  |
+|  | Unidades de entrada, exceto as |  |  |  |  |  |  |
+| 31.0 |  | 21.031.00 | 8471.60.5 | 30% |  |  |  |
+|  | classificadas no código 8471.60.54. |  |  |  |  |  |  |
+|  | Outras unidades de entrada ou de |  |  |  |  |  |  |
+| 32.0 | saída, podendo conter, no mesmo | 21.032.00 | 8471.60.90 | 30% |  |  |  |
+|  | corpo, unidades de memória. |  |  |  |  |  |  |
+| 33.0 | Unidades de memória. | 21.033.00 | 8471.70 | 30% |  |  |  |
+|  | Outras máquinas automáticas para |  |  |  |  |  |  |
+|  | processamento de dados e suas |  |  |  |  |  |  |
+|  | unidades, leitores magnéticos ou |  |  |  |  |  |  |
+|  | ópticos, máquinas para registrar |  |  |  |  |  |  |
+| 34.0 |  | 21.034.00 | 8471.90 | 30% |  |  |  |
+|  | dados em suporte sob forma |  |  |  |  |  |  |
+|  | codificada, e máquinas para |  |  |  |  |  |  |
+|  | processamento desses dados, não |  |  |  |  |  |  |
+|  | especificadas nem compreendidas |  |  |  |  |  |  |
+
+|  | em outras posições. |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Partes e acessórios das máquinas da |  |  |  |  |  |  |
+| 35.0 |  | 21.035.00 | 8473.30 | 30% |  |  |  |
+|  | posição 84.71. |  |  |  |  |  |  |
+|  | Outros transformadores, exceto os |  |  |  |  |  |  |
+| 36.0 | classificados nos códigos | 21.036.00 | 8504.3 | 30% |  |  |  |
+|  | 8504.33.00 e 8504.34.00. |  |  |  |  |  |  |
+| 37.0 | Carregadores de acumuladores. | 21.037.00 | 8504.40.10 | 30% |  |  |  |
+|  | Equipamentos de alimentação |  |  |  |  |  |  |
+| 38.0 | ininterrupta de energia (UPS ou "no | 21.038.00 | 8504.40.40 | 30% |  |  |  |
+|  | break") |  |  |  |  |  |  |
+| 39.0 | Outros acumuladores. | 21.039.00 | 8507.80.00 | 40% | 62,91% | 57,82% | 49,33% |
+| 40.0 | Aspiradores. | 21.040.00 | 8508 | 30% |  |  |  |
+|  | Aparelhos eletromecânicos de motor |  |  |  |  |  |  |
+| 41.0 | elétrico incorporado, de uso | 21.041.00 | 8509 | 30% |  |  |  |
+|  | doméstico e suas partes. |  |  |  |  |  |  |
+| 42.0 | Enceradeiras. | 21.042.00 | 8509.80.10 | 30% |  |  |  |
+| 43.0 | Chaleiras elétricas. | 21.043.00 | 8516.10.00 | 30% |  |  |  |
+| 44.0 | Ferros elétricos de passar. | 21.044.00 | 8516.40.00 | 30% |  |  |  |
+| 45.0 | Fornos de micro-ondas. | 21.045.00 | 8516.50.00 | 30% |  |  |  |
+|  | Outros fornos, fogareiros (incluídas |  |  |  |  |  |  |
+| 46.0 | as chapas de cocção), grelhas e | 21.046.00 | 8516.60.00 | 30% |  |  |  |
+|  | assadeiras, exceto os portáteis. |  |  |  |  |  |  |
+|  | Outros fornos, fogareiros (incluídas |  |  |  |  |  |  |
+| 47.0 | as chapas de cocção), grelhas e | 21.047.00 | 8516.60.00 | 30% |  |  |  |
+|  | assadeiras, portáteis. |  |  |  |  |  |  |
+|  | Outros aparelhos eletrotérmicos de |  |  |  |  |  |  |
+| 48.0 |  | 21.048.00 | 8516.71.00 | 30% |  |  |  |
+|  | uso doméstico - Cafeteiras. |  |  |  |  |  |  |
+|  | Outros aparelhos eletrotérmicos de |  |  |  |  |  |  |
+| 49.0 |  | 21.049.00 | 8516.72.00 | 30% |  |  |  |
+|  | uso doméstico - Torradeiras. |  |  |  |  |  |  |
+|  | Outros aparelhos eletrotérmicos de |  |  |  |  |  |  |
+| 50.0 |  | 21.050.00 | 8516.79 | 30% |  |  |  |
+|  | uso doméstico. |  |  |  |  |  |  |
+|  | Partes das chaleiras, ferros, fornos e |  |  |  |  |  |  |
+|  | outros aparelhos eletrotérmicos da |  |  |  |  |  |  |
+|  | posição 85.16, descritos nos CEST |  |  |  |  |  |  |
+| 51.0 |  | 21.051.00 | 8516.90.00 | 35% |  |  |  |
+|  | 21.043.00, 21.044.00, 21.045.00, |  |  |  |  |  |  |
+|  | 21.046.00, 21.047.00, 21.048.00, |  |  |  |  |  |  |
+|  | 21.049.00 e 21.050.00. |  |  |  |  |  |  |
+|  | Aparelhos telefônicos por fio com |  |  |  |  |  |  |
+| 52.0 | unidade auscultador - microfone sem | 21.052.00 | 8517.11.00 | 30% |  |  |  |
+|  | fio |  |  |  |  |  |  |
+
+|  | Telefones inteligentes (smartphones) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | e para redes celulares, exceto por | 21.053.00 | 8517.13.00 | 9% | 26,84% | 22,87% | 16,27% |
+|  | satélite, os de uso automotivo e os |  | 8517.14.3 |  |  |  |  |
+|  | classificados nos CEST 21.053.01 |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 53.0 |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Telefones para |  |  |  |  |  |  |
+|  | redes celulares, exceto por satélite, |  |  |  |  |  |  |
+|  | os de uso automotivo e os | 21.053.00 | 8517.12.3 | 9% | 26,84% | 22,87% | 16,27% |
+|  | classificados no CEST 21.053.01. |  |  |  |  |  |  |
+|  | Telefones inteligentes (smartphones) |  |  |  |  |  |  |
+|  | e para redes celulares portáteis, |  |  |  |  |  |  |
+|  | exceto por satélite | 21.053.01 |  |  |  |  |  |
+|  |  |  | 8517.13.00 | 9% | 26,84% | 22,87% | 16,27% |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  |  |  | 8517.14.31 |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 53.1 |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Telefones para |  |  |  |  |  |  |
+|  |  |  | 8517.12.31 | 9% | 26,84% | 22,87% | 16,27% |
+|  | redes celulares portáteis, exceto por | 21.053.01 |  |  |  |  |  |
+|  | satélite. |  |  |  |  |  |  |
+|  | Outros telefones para outras redes |  |  |  |  |  |  |
+|  | sem fio, exceto os de uso |  |  |  |  |  |  |
+|  | automotivo e os classificados nos | 21.054.00 | 8517.14 |  | 26,84% | 22,87% | 16,27% |
+|  | CEST 21.053.00 e 21.053.01 |  |  | 9% |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 54.0 |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Outros telefones |  |  |  |  |  |  |
+|  |  |  |  |  | 26,84% | 22,87% | 16,27% |
+|  | para outras redes sem fio, exceto |  |  | 9% |  |  |  |
+|  | para redes de celulares e os de uso | 21.054.00 | 8517.12 |  |  |  |  |
+|  | automotivo. |  |  |  |  |  |  |
+|  | Outros aparelhos telefônicos não |  |  |  |  |  |  |
+|  | combinados com outros aparelhos | 21.055.00 | 8517.18.30 | 30% |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 55.0 | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Outros aparelhos |  |  |  |  |  |  |
+|  |  | 21.055.00 | 8517.18.91 | 30% |  |  |  |
+|  | telefônicos não combinados com |  |  |  |  |  |  |
+|  | outros aparelhos. |  |  |  |  |  |  |
+
+|  | Outros aparelhos telefônicos (NR |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | dada pelo Dec. 27156/22 – efeitos a |  |  |  |  |  |  |
+|  |  | 21.055.01 | 8517.18.90 | 30% |  |  |  |
+|  | partir de 02.05.22 – Conv. ICMS |  |  |  |  |  |  |
+| 55.1 | 66/22) |  |  |  |  |  |  |
+|  |  | 21.055.01 | 8517.18.99 | 30% |  |  |  |
+|  | Redação original: Outros aparelhos |  |  |  |  |  |  |
+|  | telefônicos. |  |  |  |  |  |  |
+|  | Outros aparelhos para transmissão |  |  |  |  |  |  |
+|  | ou recepção de voz, imagem ou | 21.56.00 |  |  |  |  |  |
+|  | outros dados em rede com fio. (NR | Nota: | 8517.62.59 | 30% |  |  |  |
+|  | dada pelo Dec. 24970/20 – efeitos a | Redacão |  |  |  |  |  |
+|  | partir de 1º.03.2020 – Conv. ICMS | correta - |  |  |  |  |  |
+|  | 240/19) |  |  |  |  |  |  |
+|  |  | 21.056.00 |  |  |  |  |  |
+| 56.0 |  |  |  |  |  |  |  |
+|  | Redação original: Aparelhos para |  |  |  |  |  |  |
+|  | transmissão ou recepção de voz, |  |  |  |  |  |  |
+|  | imagem ou outros dados em rede |  |  |  |  |  |  |
+|  | com fio, exceto os classificados |  | 8517.62.5 | 30% |  |  |  |
+|  | nos códigos 8517.62.51, | 21.056.00 |  |  |  |  |  |
+|  | 8517.62.52 e 8517.62.53. |  |  |  |  |  |  |
+|  | Distribuidores (“modens”) de |  |  |  |  |  |  |
+|  | conexões para rede (“hubs”) |  |  |  |  |  |  |
+|  |  |  | 8517.62.54 |  |  |  |  |
+|  | emoduladores/demoduladores |  |  |  |  |  |  |
+| 56.1 |  | 21.056.01 |  | 30% |  |  |  |
+|  | (AC pelo Dec. 24970/20 – efeitos a |  |  |  |  |  |  |
+|  |  |  | 8517.62.55 |  |  |  |  |
+|  | partir de 1º.03.2020 – Conv. ICMS |  |  |  |  |  |  |
+|  | 240/19) |  |  |  |  |  |  |
+|  | Microfones e seus suportes, alto- |  |  |  |  |  |  |
+|  | falantes, mesmo montados nos seus |  |  |  |  |  |  |
+|  | receptáculos, fones de ouvido |  |  |  |  |  |  |
+|  | (auscultadores), mesmo combinados |  |  |  |  |  |  |
+|  | com microfone e conjuntos ou |  |  |  |  |  |  |
+|  | sortidos constituídos por um |  |  |  |  |  |  |
+| 57.0 |  | 21.057.00 | 8518 | 30% |  |  |  |
+|  | microfone e um ou mais alto- |  |  |  |  |  |  |
+|  | falantes, amplificadores elétricos de |  |  |  |  |  |  |
+|  | audiofrequência, aparelhos elétricos |  |  |  |  |  |  |
+|  | de amplificação de som, suas partes |  |  |  |  |  |  |
+|  | e acessórios, exceto os de uso |  |  |  |  |  |  |
+|  | automotivo. |  |  |  |  |  |  |
+|  | Aparelhos de radiodifusão |  |  |  |  |  |  |
+|  | suscetíveis de funcionarem sem |  |  |  |  |  |  |
+|  | fonte externa de energia, aparelhos |  |  |  |  |  |  |
+|  |  |  | 8519 |  |  |  |  |
+|  | de gravação de som, aparelhos de |  |  |  |  |  |  |
+| 58.0 |  | 21.058.00 | 8522 | 30% |  |  |  |
+|  | reprodução de som, aparelhos de |  |  |  |  |  |  |
+|  |  |  | 8527.1 |  |  |  |  |
+|  | gravação e de reprodução de som, |  |  |  |  |  |  |
+|  | partes e acessórios, exceto os de uso |  |  |  |  |  |  |
+|  | automotivo. |  |  |  |  |  |  |
+|  | Outros aparelhos de gravação de |  |  |  |  |  |  |
+|  | som, aparelhos de reprodução de |  |  |  |  |  |  |
+|  | som, aparelhos de gravação e de |  |  |  |  |  |  |
+| 59.0 |  | 21.059.00 | 8519.81.90 | 30% |  |  |  |
+|  | reprodução de som, partes e |  |  |  |  |  |  |
+|  | acessórios, exceto os de uso |  |  |  |  |  |  |
+|  | automotivo. |  |  |  |  |  |  |
+|  | Gravador-reprodutor e editor de |  |  |  |  |  |  |
+|  | imagem e som, em discos, por meio |  |  |  |  |  |  |
+| 60.0 | magnético, óptico ou | 21.060.00 | 8521.90.10 | 30% |  |  |  |
+|  | optomagnético, exceto de uso |  |  |  |  |  |  |
+|  | automotivo. |  |  |  |  |  |  |
+|  | Outros aparelhos videofônicos de |  |  |  |  |  |  |
+|  | gravação ou reprodução, mesmo |  |  |  |  |  |  |
+| 61.0 | incorporando um receptor de sinais | 21.061.00 | 8521.90.90 | 30% |  |  |  |
+|  | videofônicos, exceto os de uso |  |  |  |  |  |  |
+|  | automotivo. |  |  |  |  |  |  |
+
+|  | Cartões de memória |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 62.0 |  | 21.062.00 | 8523.51.10 | 30% |  |  |  |
+|  | ("memorycards"). |  |  |  |  |  |  |
+|  | Cartões inteligentes (smartcards), |  |  |  |  |  |  |
+|  | exceto o item classificado no CEST |  |  |  |  |  |  |
+|  | 21.064.00 |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – | 21.063.00 | 8523.52 | 9,00% | 26,84% | 22,87% | 16,27% |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação anterior: Cartões |  |  |  |  |  |  |
+| 63.0 | inteligentes ("smartcards"), exceto o |  |  | 9,00% | 26,84% | 22,87% | 16,27% |
+|  |  | 21.063.00 | 8523.52.00 |  |  |  |  |
+|  | item classificado no CEST |  |  |  |  |  |  |
+|  | 21.064.00 (Nova Redação dada pelo |  |  |  |  |  |  |
+|  | Dec. 23928, de 29.05.19 – efeitos a |  |  |  |  |  |  |
+|  | partir de 1º.07.19 – Conv. ICMS |  |  |  |  |  |  |
+|  | 38/19) |  |  |  |  |  |  |
+|  | Redação Original: Cartões |  |  |  |  |  |  |
+|  |  |  |  | 9% | 26,84% | 22,87% | 16,27% |
+|  | inteligentes ("smartcards"). | 21.063.00 | 8523.52.00 |  |  |  |  |
+|  | Cartões inteligentes (sim cards) |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. | 21.064.00 | 8523.52 | 9,00% | 26,84% | 22,87% | 16,27% |
+| 64.0 |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Cartões |  |  |  |  |  |  |
+|  | inteligentes ("sim cards"). | 21.064.00 | 8523.52.00 | 9% | 26,84% | 22,87% | 16,27% |
+|  | Câmeras fotográficas digitais e |  |  |  |  |  |  |
+|  | câmeras de vídeo |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – | 21.065.00 | 8525.89.2 | 30% |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 65.0 | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Câmeras |  |  |  |  |  |  |
+|  | fotográficas digitais e câmeras de | 21.065.00 | 8525.80.2 | 30% |  |  |  |
+|  | vídeo e suas partes. |  |  |  |  |  |  |
+|  | Outros aparelhos receptores para |  |  |  |  |  |  |
+|  | radiodifusão, mesmo combinados |  |  |  |  |  |  |
+|  | num invólucro, com um aparelho de |  |  |  |  |  |  |
+| 66.0 | gravação ou de reprodução de som, | 21.066.00 | 8527.9 | 30% |  |  |  |
+|  | ou com um relógio, inclusive caixa |  |  |  |  |  |  |
+|  | acústica para Home Theaters |  |  |  |  |  |  |
+|  | classificados na posição 8518. |  |  |  |  |  |  |
+|  | Monitores e projetores que não |  |  |  |  |  |  |
+|  | incorporem aparelhos receptores de |  |  |  |  |  |  |
+|  | televisão, policromáticos |  |  |  |  |  |  |
+|  |  |  | 8528.49.90 |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  |  | 21.067.00 | 8528.59.00 | 30% |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+|  |  |  | 8528.69 |  |  |  |  |
+| 67.0 | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Monitores e |  |  |  |  |  |  |
+|  | projetores que não incorporem |  | 8528.49.29 |  |  |  |  |
+|  | aparelhos receptores de televisão, | 21.067.00 | 8528.59.20 | 30% |  |  |  |
+|  | policromáticos. |  | 8528.69 |  |  |  |  |
+|  | Projetores capazes de serem |  |  |  |  |  |  |
+|  | conectados diretamente a uma |  |  |  |  |  |  |
+|  | máquina automática para |  |  |  |  |  |  |
+| 67.1 |  | 21.067.01 |  | 30% |  |  |  |
+|  | processamento de dados da posição |  | 8528.62.00 |  |  |  |  |
+|  | 84.71 e concebidos para serem |  |  |  |  |  |  |
+|  | utilizados com esta máquina. |  |  |  |  |  |  |
+
+|  | Outros monitores capazes de serem |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | conectados diretamente a uma |  |  |  |  |  |  |
+|  | máquina automática para |  |  |  |  |  |  |
+|  | processamento de dados da posição |  |  |  |  |  |  |
+|  | 84.71 e concebidos para serem |  |  |  |  |  |  |
+|  |  | 21.068.00 | 8528.52.00 | 30% |  |  |  |
+|  | utilizados com esta máquina, |  |  |  |  |  |  |
+|  | policromáticos |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 68.0 |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Outros monitores |  |  |  |  |  |  |
+|  | capazes de serem conectados | 21.068.00 | 8528.52.20 | 30% |  |  |  |
+|  | diretamente a uma máquina |  |  |  |  |  |  |
+|  | automática para processamento de |  |  |  |  |  |  |
+|  | dados da posição 84.71 e concebidos |  |  |  |  |  |  |
+|  | para serem utilizados com esta |  |  |  |  |  |  |
+|  | máquina, policromáticos. |  |  |  |  |  |  |
+|  | Aparelhos receptores de televisão, |  |  |  |  |  |  |
+|  | mesmo que incorporem um aparelho |  |  |  |  |  |  |
+|  | receptor de radiodifusão ou um |  |  |  |  |  |  |
+| 69.0 |  | 21.069.00 | 8528.7 | 30% |  |  |  |
+|  | aparelho de gravação ou reprodução |  |  |  |  |  |  |
+|  | de som ou de imagens - Televisores |  |  |  |  |  |  |
+|  | de CRT (tubo de raios catódicos). |  |  |  |  |  |  |
+|  | Aparelhos receptores de televisão, |  |  |  |  |  |  |
+|  | mesmo que incorporem um aparelho |  |  |  |  |  |  |
+|  | receptor de radiodifusão ou um |  |  |  |  |  |  |
+| 70.0 | aparelho de gravação ou reprodução | 21.070.00 | 8528.7 | 30% |  |  |  |
+|  | de som ou de imagens - Televisores |  |  |  |  |  |  |
+|  | de LCD (Display de Cristal |  |  |  |  |  |  |
+|  | Líquido). |  |  |  |  |  |  |
+|  | Aparelhos receptores de televisão, |  |  |  |  |  |  |
+|  | mesmo que incorporem um aparelho |  |  |  |  |  |  |
+|  | receptor de radiodifusão ou um |  |  |  |  |  |  |
+| 71.0 |  | 21.071.00 | 8528.7 | 30% |  |  |  |
+|  | aparelho de gravação ou reprodução |  |  |  |  |  |  |
+|  | de som ou de imagens - Televisores |  |  |  |  |  |  |
+|  | de Plasma. |  |  |  |  |  |  |
+|  | Outros aparelhos receptores de |  |  |  |  |  |  |
+| 72.0 | televisão não dotados de monitores | 21.072.00 | 8528.7 | 30% |  |  |  |
+|  | ou display de vídeo. |  |  |  |  |  |  |
+|  | Outros aparelhos receptores de |  |  |  |  |  |  |
+|  | televisão não relacionados nos |  |  |  |  |  |  |
+| 73.0 |  | 21.073.00 | 8528.7 | 30% |  |  |  |
+|  | CEST 21.069.00, 21.070.00, |  |  |  |  |  |  |
+|  | 21.071.00 e 21.072.00. |  |  |  |  |  |  |
+|  | Câmeras fotográficas dos tipos |  |  |  |  |  |  |
+| 74.0 | utilizadas para preparação de clichês | 21.074.00 | 9006.59 | 30% |  |  |  |
+|  | ou cilindros de impressão. |  |  |  |  |  |  |
+|  | Câmeras fotográficas para filmes de |  |  |  |  |  |  |
+| 75.0 |  | 21.075.00 | 9006.40.00 | 30% |  |  |  |
+|  | revelação e copiagem instantâneas. |  |  |  |  |  |  |
+| 76.0 | Aparelhos de diatermia. | 21.076.00 | 9018.90.50 | 30% |  |  |  |
+| 77.0 | Aparelhos de massagem. | 21.077.00 | 9019.10.00 | 30% |  |  |  |
+|  | Reguladores de voltagem |  |  |  |  |  |  |
+| 78.0 |  | 21.078.00 | 9032.89.11 | 30% |  |  |  |
+|  | eletrônicos. |  |  |  |  |  |  |
+|  | Consoles e máquinas de jogos de |  |  |  |  |  |  |
+| 79.0 | vídeo, exceto os classificados na | 21.079.00 | 9504.50.00 | 30% |  |  |  |
+|  | subposição 9504.30. |  |  |  |  |  |  |
+| 80.0 | Multiplexadores e concentradores. | 21.080.00 | 8517.62.1 | 30% |  |  |  |
+
+|  | Centrais automáticas privadas, de |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | capacidade inferior ou igual a 25 |  |  |  |  |  |  |
+|  | ramais |  |  |  |  |  |  |
+|  |  | 21.081.00 | 8517.62.29 | 30% |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 81.0 |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Centrais |  |  |  |  |  |  |
+|  |  | 21.081.00 | 8517.62.22 | 30% |  |  |  |
+|  | automáticas privadas, de capacidade |  |  |  |  |  |  |
+|  | inferior ou igual a 25 ramais. |  |  |  |  |  |  |
+| 82.0 | Outros aparelhos para comutação. | 21.082.00 | 8517.62.39 | 30% |  |  |  |
+|  | Roteadores digitais, em redes com |  |  |  |  |  |  |
+| 83.0 |  | 21.083.00 | 8517.62.4 | 30% |  |  |  |
+|  | ou sem fio. |  |  |  |  |  |  |
+|  | Aparelhos emissores com receptor |  |  |  |  |  |  |
+|  | incorporado de tecnologia celular |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  | 8517.62.62 | 30% |  |  |  |
+|  |  | 21.084.00 |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+| 84.0 |  |  |  |  |  |  |  |
+|  | Redação original: Aparelhos |  |  |  |  |  |  |
+|  | emissores com receptor incorporado |  |  |  |  |  |  |
+|  | de sistema troncalizado ("trunking"), |  |  |  |  |  |  |
+|  | de tecnologia celular. | 21.084.00 |  |  |  |  |  |
+|  |  |  | 8517.62.62 | 30% |  |  |  |
+|  | Outros aparelhos de recepção, |  |  |  |  |  |  |
+|  | conversão e transmissão ou |  |  |  |  |  |  |
+| 85.0 | regeneração de voz, imagens ou | 21.085.00 | 8517.62.9 | 30% |  |  |  |
+|  | outros dados, incluindo os aparelhos |  |  |  |  |  |  |
+|  | de comutação e roteamento. |  |  |  |  |  |  |
+|  | Antenas próprias para telefones |  |  |  |  |  |  |
+|  | celulares portáteis, exceto as |  |  |  |  |  |  |
+|  | telescópicas | 21.086.00 | 8517.71.10 | 30% |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 86.0 |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Antenas próprias | 21.086.00 | 8517.70.21 | 30% |  |  |  |
+|  | para telefones celulares portáteis, |  |  |  |  |  |  |
+|  | exceto as telescópicas. |  |  |  |  |  |  |
+|  | Aparelhos ou máquinas de barbear, |  |  |  |  |  |  |
+|  | máquinas de cortar o cabelo ou de |  | 8214.90 |  |  |  |  |
+| 87.0 |  | 21.087.00 |  | 30% |  |  |  |
+|  | tosquiar e aparelhos de depilar, e |  | 8510 |  |  |  |  |
+|  | suas partes. |  |  |  |  |  |  |
+|  | Ventiladores, exceto os de uso |  |  |  |  |  |  |
+|  | agrícola e do CEST 21.088.01 |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – | 21.088.00 | 8414.5 | 30% |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 88.0 |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Ventiladores, | 21.088.00 | 8414.5 | 30% |  |  |  |
+|  | exceto os de uso agrícola. |  |  |  |  |  |  |
+|  | Microventiladores com área de |  |  |  |  |  |  |
+|  | carcaça inferior a 90 cm² (AC pelo |  |  |  |  |  |  |
+| 88.1 | Dec. 27156/22 – efeitos a partir de | 21.088.01 | 8414.59.10 | 30% |  |  |  |
+|  | 1º.08.22 – Conv. ICMS 66/22) |  |  |  |  |  |  |
+| 89.0 | Ventiladores de uso agrícola. | 21.089.00 | 8414.59.90 | 30% |  |  |  |
+
+|  | Coifas com dimensão horizontal |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 90.0 |  | 21.090.00 | 8414.60.00 | 30% |  |  |  |
+|  | máxima não superior a 120 cm. |  |  |  |  |  |  |
+|  | Partes de ventiladores ou coifas |  |  |  |  |  |  |
+| 91.0 |  | 21.091.00 | 8414.90.20 | 35% |  |  |  |
+|  | aspirantes. |  |  |  |  |  |  |
+|  | Máquinas e aparelhos de ar |  |  |  |  |  |  |
+|  | condicionado contendo um |  |  |  |  |  |  |
+|  | ventilador motorizado e dispositivos |  |  |  |  |  |  |
+|  | próprios para modificar a |  | 8415.10 |  |  |  |  |
+| 92.0 |  | 21.092.00 |  | 30% |  |  |  |
+|  | temperatura e a umidade, incluídos |  | 8415.8 |  |  |  |  |
+|  | as máquinas e aparelhos em que a |  |  |  |  |  |  |
+|  | umidade não seja regulável |  |  |  |  |  |  |
+|  | separadamente. |  |  |  |  |  |  |
+|  | Aparelhos de ar-condicionado tipo |  |  |  |  |  |  |
+|  | Split System (sistema com elementos |  |  |  |  |  |  |
+| 93.0 |  | 21.093.00 | 8415.10.11 | 30% |  |  |  |
+|  | separados) com unidade externa e |  |  |  |  |  |  |
+|  | interna. |  |  |  |  |  |  |
+|  | Aparelhos de ar-condicionado com |  |  |  |  |  |  |
+| 94.0 | capacidade inferior ou igual a | 21.094.00 | 8415.10.19 | 30% |  |  |  |
+|  | 30.000 frigorias/hora. |  |  |  |  |  |  |
+|  | Aparelhos de ar-condicionado com |  |  |  |  |  |  |
+| 95.0 | capacidade acima de 30.000 | 21.095.00 | 8415.10.90 | 30% |  |  |  |
+|  | frigorias/hora. |  |  |  |  |  |  |
+|  | Unidades evaporadoras (internas) de |  |  |  |  |  |  |
+|  | aparelho de ar-condicionado do tipo |  |  |  |  |  |  |
+| 96.0 | Split System (sistema com elementos | 21.096.00 | 8415.90.10 | 30% |  |  |  |
+|  | separados), com capacidade inferior |  |  |  |  |  |  |
+|  | ou igual a 30.000 frigorias/hora. |  |  |  |  |  |  |
+|  | Unidades condensadoras (externas) |  |  |  |  |  |  |
+|  | de aparelho de ar-condicionado do |  |  |  |  |  |  |
+|  | tipo Split System (sistema com |  |  |  |  |  |  |
+| 97.0 |  | 21.097.00 | 8415.90.20 | 30% |  |  |  |
+|  | elementos separados), com |  |  |  |  |  |  |
+|  | capacidade inferior ou igual a |  |  |  |  |  |  |
+|  | 30.000 frigorias/hora. |  |  |  |  |  |  |
+|  | Aparelhos elétricos para filtrar ou |  |  |  |  |  |  |
+|  | depurar água (purificadores de água |  |  |  |  |  |  |
+| 98.0 |  | 21.098.00 | 8421.21.00 | 30% |  |  |  |
+|  | refrigerados), exceto os itens |  |  |  |  |  |  |
+|  | classificados no CEST 21.098.01. |  |  |  |  |  |  |
+|  | Outros aparelhos elétricos para |  |  |  |  |  |  |
+| 98.1 |  | 21.098.01 | 8421.21.00 | 30% |  |  |  |
+|  | filtrar ou depurar água. |  |  |  |  |  |  |
+|  |  |  | 8424.30.10 |  |  |  |  |
+|  | Lavadora de alta pressão e suas |  |  |  |  |  |  |
+| 99.0 |  | 21.099.00 | 8424.30.90 | 30% |  |  |  |
+|  | partes. |  |  |  |  |  |  |
+|  |  |  | 8424.90.90 |  |  |  |  |
+| 100.0 | Furadeiras elétricas. | 21.100.00 | 8467.21.00 | 30% |  |  |  |
+|  | Aparelhos elétricos para |  |  |  |  |  |  |
+| 101.0 |  | 21.101.00 | 8516.2 | 30% |  |  |  |
+|  | aquecimento de ambientes. |  |  |  |  |  |  |
+| 102.0 | Secadores de cabelo. | 21.102.00 | 8516.31.00 | 30% |  |  |  |
+|  | Outros aparelhos para arranjos do |  |  |  |  |  |  |
+| 103.0 |  | 21.103.00 | 8516.32.00 | 30% |  |  |  |
+|  | cabelo. |  |  |  |  |  |  |
+|  | Aparelhos receptores para |  |  |  |  |  |  |
+|  | radiodifusão, mesmo combinados |  |  |  |  |  |  |
+|  | num mesmo invólucro, com um |  |  |  |  |  |  |
+|  | aparelho de gravação ou de |  |  |  |  |  |  |
+| 104.0 |  | 21.104.00 | 8527 | 30% |  |  |  |
+|  | reprodução de som, ou com um |  |  |  |  |  |  |
+|  | relógio, exceto os classificados na |  |  |  |  |  |  |
+|  | posição 8527.1, 8527.2 e 8527.9 que |  |  |  |  |  |  |
+|  | sejam de uso automotivo. |  |  |  |  |  |  |
+| 105.0 | Climatizadores de ar. | 21.105.00 | 8479.60.00 | 30% |  |  |  |
+
+|  | Outras partes para máquinas e |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | aparelhos de ar-condicionado que |  |  |  |  |  |  |
+|  | contenham um ventilador |  |  |  |  |  |  |
+|  | motorizado e dispositivos próprios |  |  |  |  |  |  |
+| 106.0 |  | 21.106.00 | 8415.90.90 | 30% |  |  |  |
+|  | para modificar a temperatura e a |  |  |  |  |  |  |
+|  | umidade, incluindo as máquinas e |  |  |  |  |  |  |
+|  | aparelhos em que a umidade não |  |  |  |  |  |  |
+|  | seja regulável separadamente. |  |  |  |  |  |  |
+|  | Câmeras de televisão |  |  |  |  |  |  |
+|  |  | 21.107.00 | 8525.89.1 | 30% |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 107.0 | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Câmeras de | 21.107.00 | 8525.80.19 | 30% |  |  |  |
+|  | televisão e suas partes. |  |  |  |  |  |  |
+| 108.0 | Balanças de uso doméstico. | 21.108.00 | 8423.10.00 | 30% |  |  |  |
+|  | Tubos e válvulas, eletrônicos, de |  |  |  |  |  |  |
+|  | cátodo quente, cátodo frio ou |  |  |  |  |  |  |
+|  | fotocátodo (por exemplo, tubos e |  |  |  |  |  |  |
+|  | válvulas, de vácuo, de vapor ou de |  |  |  |  |  |  |
+| 109.0 |  | 21.109.00 | 8540 | 102,31% | 135,41% | 128,05% | 115,79% |
+|  | gás, ampolas retificadoras de vapor |  |  |  |  |  |  |
+|  | de mercúrio, tubos catódicos, tubos |  |  |  |  |  |  |
+|  | e válvulas para câmeras de |  |  |  |  |  |  |
+|  | televisão). |  |  |  |  |  |  |
+|  | Aparelhos elétricos para telefonia, |  |  |  |  |  |  |
+|  | outros aparelhos para transmissão ou |  |  |  |  |  |  |
+|  | recepção de voz, imagens ou outros |  |  |  |  |  |  |
+|  | dados, incluídos os aparelhos para |  |  |  |  |  |  |
+|  | comunicação em redes por fio ou |  |  |  |  |  |  |
+|  | redes sem fio (tal como uma rede |  |  |  |  |  |  |
+| 110.0 |  | 21.110.00 | 8517 | 30% |  |  |  |
+|  | local (LAN) ou uma rede de área |  |  |  |  |  |  |
+|  | estendida (WAN), incluídas suas |  |  |  |  |  |  |
+|  | partes, exceto os de uso automotivo |  |  |  |  |  |  |
+|  | e os classificados nos códigos |  |  |  |  |  |  |
+|  | 8517.62.51, 8517.62.52 e |  |  |  |  |  |  |
+|  | 8517.62.53. |  |  |  |  |  |  |
+|  | Interfones, seus acessórios, tomadas |  |  |  |  |  |  |
+| 111.0 |  | 21.111.00 | 8517 | 30% |  |  |  |
+|  | e "plugs". |  |  |  |  |  |  |
+|  | Partes reconhecíveis como exclusiva |  |  |  |  |  |  |
+|  | ou principalmente destinadas aos |  |  |  |  |  |  |
+| 112.0 |  | 21.112.00 | 8529 | 30% |  |  |  |
+|  | aparelhos das posições 8525 a 8528, |  |  |  |  |  |  |
+|  | exceto as de uso automotivo. |  |  |  |  |  |  |
+|  | Aparelhos elétricos de sinalização |  |  |  |  |  |  |
+|  | acústica ou visual (por exemplo, |  |  |  |  |  |  |
+|  | campainhas, sirenes, quadros |  |  |  |  |  |  |
+|  | indicadores, aparelhos de alarme |  |  |  |  |  |  |
+| 113.0 |  | 21.113.00 | 8531 | 30% |  |  |  |
+|  | para proteção contra roubo ou |  |  |  |  |  |  |
+|  | incêndio), exceto os de uso |  |  |  |  |  |  |
+|  | automotivo e os classificados nas |  |  |  |  |  |  |
+|  | posições 8531.10 e 8531.80.00. |  |  |  |  |  |  |
+|  | Aparelhos elétricos de alarme, para |  |  |  |  |  |  |
+|  | proteção contra roubo ou incêndio e |  |  |  |  |  |  |
+| 114.0 |  | 21.114.00 | 8531.10 | 30% |  |  |  |
+|  | aparelhos semelhantes, exceto os de |  |  |  |  |  |  |
+|  | uso automotivo. |  |  |  |  |  |  |
+|  | Outros aparelhos de sinalização |  |  |  |  |  |  |
+| 115.0 | acústica ou visual, exceto os de uso | 21.115.00 | 8531.80.00 | 30% |  |  |  |
+|  | automotivo. |  |  |  |  |  |  |
+|  | Circuitos impressos, exceto os de |  |  |  |  |  |  |
+| 116.0 |  | 21.116.00 | 8534.00 | 30% |  |  |  |
+|  | uso automotivo. |  |  |  |  |  |  |
+
+|  | Diodos emissores de luz (LED), |  | 8541.41.11 |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | exceto diodos “laser” (NR dada |  | 8541.41.21 | 30% |  |  |  |
+|  |  | 21.117.00 |  |  |  |  |  |
+|  | pelo Dec. 27156/22 – efeitos a |  | 8541.41.22 |  |  |  |  |
+|  | partir de 02.05.22 – Conv. ICMS |  |  |  |  |  |  |
+| 117.0 |  |  |  |  |  |  |  |
+|  | 66/22) |  |  |  |  |  |  |
+|  |  |  | 8541.40.11 |  |  |  |  |
+|  | Redação original: Diodos emissores |  | 8541.40.21 | 30% |  |  |  |
+|  | de luz (LED), exceto diodos "laser". | 21.117.00 | 8541.40.22 |  |  |  |  |
+| 118.0 | Eletrificadores de cercas eletrônicos. | 21.118.00 | 8543.70.92 | 30% |  |  |  |
+|  | Aparelhos e instrumentos para |  |  |  |  |  |  |
+|  | medida ou controle da tensão, |  |  |  |  |  |  |
+|  | intensidade, resistência ou da |  |  |  |  |  |  |
+| 119.0 |  | 21.119.00 | 9030.3 | 30% |  |  |  |
+|  | potência, sem dispositivo |  |  |  |  |  |  |
+|  | registrador, exceto os de uso |  |  |  |  |  |  |
+|  | automotivo. |  |  |  |  |  |  |
+|  | Analisadores lógicos de circuitos |  |  |  |  |  |  |
+|  | digitais, de espectro de frequência, |  |  |  |  |  |  |
+|  | frequencímetros, fasímetros, e |  |  |  |  |  |  |
+| 120.0 |  | 21.120.00 | 9030.89 | 30% |  |  |  |
+|  | outros instrumentos e aparelhos de |  |  |  |  |  |  |
+|  | controle de grandezas elétricas e |  |  |  |  |  |  |
+|  | detecção. |  |  |  |  |  |  |
+|  | Interruptores horários e outros |  |  |  |  |  |  |
+|  | aparelhos que permitam acionar um |  |  |  |  |  |  |
+|  | mecanismo em tempo determinado, |  |  |  |  |  |  |
+| 121.0 |  | 21.121.00 | 9107.00 | 30% |  |  |  |
+|  | munidos de maquinismo de |  |  |  |  |  |  |
+|  | aparelhos de relojoaria ou de motor |  |  |  |  |  |  |
+|  | síncrono. |  |  |  |  |  |  |
+|  | Aparelhos de iluminação (incluídos |  |  |  |  |  |  |
+|  | os projetores) e suas partes, não |  |  |  |  |  |  |
+|  | especificados nem compreendidos |  |  |  |  |  |  |
+|  | em outras posições, anúncios, |  |  |  |  |  |  |
+|  | cartazes ou tabuletas e placas |  |  |  |  |  |  |
+|  | indicadoras luminosos, e artigos |  |  |  |  |  |  |
+| 122.0 | semelhantes, contendo uma fonte | 21.122.00 | 9405 | 30% |  |  |  |
+|  | luminosa fixa permanente, e suas |  |  |  |  |  |  |
+|  | partes não especificadas nem |  |  |  |  |  |  |
+|  | compreendidas em outras posições, |  |  |  |  |  |  |
+|  | com exceção dos itens classificados |  |  |  |  |  |  |
+|  | nos CEST 21.123.00, 21.124,00 e |  |  |  |  |  |  |
+|  | 21.125.00. |  |  |  |  |  |  |
+|  | Lustres e outros aparelhos elétricos |  |  |  |  |  |  |
+|  | de iluminação, próprios para serem |  |  |  |  |  |  |
+|  | suspensos ou fixados no teto ou na |  |  |  |  |  |  |
+|  |  |  | 9405.1 | 30% |  |  |  |
+|  | parede, exceto os dos tipos | 21.123.00 |  |  |  |  |  |
+|  | utilizados na iluminação pública; e |  | 9405.9 |  |  |  |  |
+|  | suas partes |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |
+| 123.0 |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação original: Lustres e outros |  |  |  |  |  |  |
+|  | aparelhos elétricos de iluminação, |  |  |  |  |  |  |
+|  | próprios para serem suspensos ou |  |  |  |  |  |  |
+|  |  |  | 9405.10 | 30% |  |  |  |
+|  | fixados no teto ou na parede, exceto | 21.123.00 |  |  |  |  |  |
+|  |  |  | 9405.9 |  |  |  |  |
+|  | os dos tipos utilizados na iluminação |  |  |  |  |  |  |
+|  | pública, e suas partes. |  |  |  |  |  |  |
+
+|  | Abajures de cabeceiras, de escritório |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | e lampadários de interior, elétricos e |  |  |  |  |  |  |  |  |  |  |
+|  | suas partes (NR dada pelo Dec. |  |  | 9405.2 |  |  |  |  |  |  |  |
+|  |  |  | 21.124.00 |  |  |  |  |  |  |  |  |
+|  | 27156/22 – efeitos a partir de |  |  | 9405.9 |  | 30% |  |  |  |  |  |
+|  | 02.05.22 – Conv. ICMS 66/22) |  |  |  |  |  |  |  |  |  |  |
+| 124.0 |  |  |  |  |  |  |  |  |  |  |  |
+|  | Redação original: Abajures de |  |  |  |  |  |  |  |  |  |  |
+|  | cabeceiras, de escritório e |  |  |  |  |  |  |  |  |  |  |
+|  | lampadários de interior, elétricos e |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 9405.20.00 |  | 30% |  |  |  |  |  |
+|  | suas partes. |  | 21.124.00 |  |  |  |  |  |  |  |  |
+|  |  |  |  | 9405.9 |  |  |  |  |  |  |  |
+|  | Outras luminárias e aparelhos de |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | 21.125.00 | 9405.4 |  |  |  |  |  |  |  |
+|  | iluminação, elétricos, e suas partes |  |  |  |  | 30% |  |  |  |  |  |
+|  |  |  |  | 9405.9 |  |  |  |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – Conv. |  |  |  |  |  |  |  |  |  |  |
+| 125.0 |  |  |  |  |  |  |  |  |  |  |  |
+|  | ICMS 66/22) |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 9405.40 |  |  |  |  |  |  |  |
+|  | Redação original: Outros aparelhos |  |  |  |  | 30% |  |  |  |  |  |
+|  |  |  | 21.125.00 | 9405.9 |  |  |  |  |  |  |  |
+|  | elétricos de iluminação e suas partes. |  |  |  |  |  |  |  |  |  |  |
+| 126.0 | Microprocessador. |  | 21.126.00 | 8542.31.90 |  | 30% |  |  |  |  |  |
+| TABELA XXI |  |  |  |  |  |  |  |  |  |  |  |
+| RAÇÕES PARA ANIMAIS DOMÉSTICOS |  |  |  |  |  |  |  |  |  |  |  |
+| REVOGADA PELO DEC. 27547/22 – EFEITOS A PARTIR DE 1º.11.22 (Prot. ICMS 70/22) |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | MVA | MVA AJUSTADA |  |  |  |  |
+| ITEM |  | DESCRIÇÃO | CEST |  | NCM/SH |  |  |  |  |  |  |
+|  |  |  |  |  |  | ORIGINAL | 4% | 7% |  | 12% |  |
+|  |  | Ração tipo “pet” para animais |  |  |  |  |  |  |  |  |  |
+| 1.0 |  |  | 22.001.00 |  | 2309 | 46% | 69,89% | 64,58% |  | 55,73% |  |
+|  |  | domésticos. |  |  |  |  |  |  |  |  |  |
 
 TABELA XXII SORVETES E PREPARADOS PARA FABRICAÇÃO DE SORVETES EM MÁQUINAS
 
-N.
-
-TABELA ÚNICA - UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 20/05) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE
-
-1 2 3 4 5
-
-6 7 8 9
-
-Acre Alagoas Amapá Amazonas Bahia (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.10.18 - Prot. ICMS 38/18) Redação Anterior: Bahia
-
-01/05/07
-
-Distrito Federal Espírito Santo Maranhão Mato Grosso (NR dada pelo Dec. 24970, de 22.04.2020 – efeitos a partir de 1º.02.20 - Prot. ICMS 96/19)
-
-01/11/05 01/11/05 01/01/14 01/06/08
-
-Redação Grosso
-
-10 11
-
-15
-
-original:
-
-Protocolo 38/18, efeitos a partir de 01/10/2018: As disposições desse protocolo não se aplicam às operações interestaduais com bens e mercadorias classificados no CEST 23.002.00, quando tiverem como origem ou destino o Estado da Bahia.
-
-Protocolo ICMS 96/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Mato Grosso, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Mato 01/06/08
-
-Mato Grosso do Sul Minas Gerais (NR dada pelo Dec. 24970, de 22.04.2020 – efeitos a partir de 1º.02.20 - Prot. ICMS 96/19) Redação Gerais
-
-12 13 14
-
-01/07/13 01/01/06 01/11/05 01/09/08 01/05/07
-
-original:
-
-01/05/06 01/09/05
-
-Protocolo ICMS 96/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado de Minas Gerais, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Minas
-
-Pará Paraíba Paraná (NR dada pelo Dec. 24970, de 22.04.2020 – efeitos a partir de 1º.02.20 - Prot. ICMS 96/19)
-
-01/09/05
-
-01/10/12 01/11/05 01/09/05
-
-Redação original: Paraná
-
-01/09/05
-
-Pernambuco
-
-01/11/05
-
-16
-
-Piauí
-
-01/11/05
-
-17 18 19 20
-
-Rio de Janeiro Rio Grande do Norte Rio Grande do Sul RONDÔNIA
-
-01/09/05 01/01/06 01/11/05 01/11/05
-
-Protocolo ICMS 96/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Protocolo ICMS n. 17, de 06/07/07, efeitos a partir de 01/04/07: deixam de ser aplicadas as disposições relativas às operações com preparados para fabricação de sorvete em máquina, classificados na posição 2106.90 da NCM, destinadas ao Estado do Piauí.
-
-21 22
-
-23 24
-
-Roraima Santa Catarina (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.20 Prot. ICMS 13/20)
-
-01/09/08 01/11/05
-
-Redação Catarina
-
-01/11/05
-
-anterior:
-
-Santa
-
-São Paulo Sergipe
-
-01/09/05 01/01/06
-
-Tocantins (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.10.18 - Prot. ICMS 38/18)
-
-01/11/05
-
-25
-
-Redação Tocantins
-
-Protocolo ICMS 13/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Santa Catarina, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela.
-
-Original:
-
-Protocolo ICMS n. 74, de 26/03/10, com efeitos a partir de 01/05/10: deixam de ser aplicadas as disposições relativas às operações com preparados para fabricação de sorvete em máquina, classificados nas posições 1806, 1901 e 2106 da NCM, destinadas ao Estado do Tocantins. Protocolo 38/18, efeitos a partir de 01/10/2018: As disposições desse protocolo não se aplicam às operações interestaduais com bens e mercadorias classificados no CEST 23.002.00, quando tiverem como origem ou destino o Estado do Tocantins.” Protocolo ICMS n. 74, de 26/03/10, com efeitos a partir de 01/05/10: deixam de ser aplicadas as disposições relativas às operações com preparados para fabricação de sorvete em máquina, classificados nas posições 1806, 1901 e 2106 da NCM, destinadas ao Estado do Tocantins.
-
-01/11/05
-
-Goiás (NR dada pelo Dec. 23629, de 07.02.19 – efeitos a 01/09/18 partir de 1º.01.19 – Prot. ICMS 88/18)
-
-Protocolo 38/18, efeitos a partir de 01/10/2018. O disposto neste protocolo não se aplica às operações que destinem mercadorias a estabelecimento comercial atacadista localizado no Estado de Goiás ao qual foi atribuída a condição de substituto tributário em relação à operação interna. (Protocolo ICMS 88/18, efeitos a partir de 01/01/2019)
-
-Redação Original: Goiás (AC pelo Dec. 23128, de 20.08.18 – efeitos a partir 01/09/18 de 01.10.18 – Prot. ICMS 38/18)
-
-Protocolo 38/18, efeitos a partir de 01/10/2018.
-
-26
-
-TABELA XXIII TINTAS E VERNIZES
-
-N. 1
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (CONVÊNIO ICMS 118/17) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Todas (NR dada pelo 01/01/18 Conv. ICMS 43/19, efeitos a partir de 01/05/19: Dec. 23928, de Exclusão do Estado de Santa Catarina. 29.05.19 – efeitos a
-
-partir de 1º.05.19 – Conv. ICMS 43/19) Redação Original: Todas
-
-01/01/18
+(NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
+
+|  |  |  |  |  | MVA AJUSTADA |  |  | MVA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | MVA |  |  |  |  |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  | CORRIGIDA |
+|  |  |  |  | ORIGINAL | 4% | 7% | 12% |  |
+|  |  |  |  |  |  |  |  | ALCGM |
+|  | Sorvetes de |  |  |  |  |  |  |  |
+| 1.0 | qualquer | 23.001.00 | 2105.00 | 70% | 102,73% | 96,40% | 85,84% | 111,18% |
+|  | espécie. |  |  |  |  |  |  |  |
+|  |  |  | 1806 |  |  |  |  |  |
+|  |  |  | 1901 |  |  |  |  |  |
+|  |  |  | 2106 |  |  |  |  |  |
+|  |  |  | 0404 |  |  |  |  |  |
+|  | Preparados |  |  |  |  |  |  |  |
+|  |  |  | (AC pelo |  |  |  |  |  |
+|  | para fabricação |  |  |  |  |  |  |  |
+| 2.0 |  | 23.002.00 | Dec. | 328% | 410,41% | 394,46% | 367,88% | 431,68% |
+|  | de sorvete em |  |  |  |  |  |  |  |
+|  |  |  | 31961/26 |  |  |  |  |  |
+|  | máquina. |  |  |  |  |  |  |  |
+|  |  |  | – Conv. |  |  |  |  |  |
+|  |  |  | ICMS |  |  |  |  |  |
+|  |  |  | 53/23 - |  |  |  |  |  |
+|  |  |  | efeitos a |  |  |  |  |  |
+
+|  |  |  | partir |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 01.06.23) |  |  |  |  |  |
+
+Redação anterior: TABELA XXII SORVETES E PREPARADOS PARA FABRICAÇÃO DE SORVETES EM MÁQUINAS
+
+|  |  |  |  | MVA | MVA AJUSTADA |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  |
+|  |  |  |  | ORIGINAL | 4% | 7% | 12% |
+| 1.0 | Sorvetes de qualquer espécie. | 23.001.00 | 2105.00 | 70% | 97,82% | 91,64% | 81,33% |
+|  |  |  | 1806 |  |  |  |  |
+|  | Preparados para fabricação de |  |  |  |  |  |  |
+| 2.0 |  | 23.002.00 | 1901 | 328% | 398,04% | 382,47 % | 356,53% |
+|  | sorvete em máquina. |  |  |  |  |  |  |
+|  |  |  | 2106 |  |  |  |  |
+
+TABELA XXIII TINTAS E VERNIZES (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
+
+|  |  |  |  |  | MVA AJUSTADA |  |  | MVA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | MVA |  |  |  |  |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH | ORIGINAL | 4% | 7% | 12% | CORRIGIDA |
+|  |  |  |  |  |  |  |  | ALCGM |
+|  |  |  | 3208 |  |  |  |  |  |
+| 1.0 | Tintas, vernizes. | 24.001.00 | 3209 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  |  |  | 3210.00 |  |  |  |  |  |
+|  | Xadrez e pós |  |  |  |  |  |  |  |
+|  | assemelhados, |  |  |  |  |  |  |  |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | de conteúdo |  |  |  |  |  |  |  |
+|  | inferior ou igual |  |  |  |  |  |  |  |
+|  | a 1kg, exceto |  |  |  |  |  |  |  |
+|  | pigmentos a base |  |  |  |  |  |  |  |
+|  | de dióxido de |  |  |  |  |  |  |  |
+|  |  |  | 2821 |  |  |  |  |  |
+|  | titânio |  |  |  |  |  |  |  |
+| 2.0 |  | 24.002.00 | 3204.17.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  | classificados no |  |  |  |  |  |  |  |
+|  |  |  | 3206 |  |  |  |  |  |
+|  | código NCM |  |  |  |  |  |  |  |
+|  | 3206.11.10. (NR |  |  |  |  |  |  |  |
+|  | dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 27.156/22 - |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 02/05/22 - |  |  |  |  |  |  |  |
+|  | Convênio ICMS |  |  |  |  |  |  |  |
+|  | 66/22) |  |  |  |  |  |  |  |
+|  | Xadrez e pós |  |  |  |  |  |  |  |
+|  | assemelhados, |  |  |  |  |  |  |  |
+|  | em embalagem |  |  |  |  |  |  |  |
+|  | de conteúdo |  |  |  |  |  |  |  |
+|  | superior a 1kg, |  |  |  |  |  |  |  |
+|  | exceto pigmentos |  |  |  |  |  |  |  |
+|  |  |  | 2821 |  |  |  |  |  |
+|  | a base de dióxido | 24.002.01 |  |  |  |  |  |  |
+| 2.1 |  |  | 3204.17.00 | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  | de titânio |  |  |  |  |  |  |  |
+|  |  |  | 3206 |  |  |  |  |  |
+|  | classificados no |  |  |  |  |  |  |  |
+|  | código NCM |  |  |  |  |  |  |  |
+|  | 3206.11.10 (NR |  |  |  |  |  |  |  |
+|  | dada pelo Dec. |  |  |  |  |  |  |  |
+|  | 27.156/22 - |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+
+|  | de 02/05/22 - |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Convênio ICMS |  |  |  |  |  |  |  |
+|  | 66/22) |  |  |  |  |  |  |  |
+|  | Corantes para |  | 3204 |  |  |  |  |  |
+|  | aplicação em |  | 3205.00.00 |  |  |  |  |  |
+| 3.0 |  | 24.003.00 |  | 35% | 60,99% | 55,96% | 47,58% | 67,70% |
+|  | bases, tintas e |  | 3206 |  |  |  |  |  |
+|  | vernizes. |  | 32.12 |  |  |  |  |  |
+
+Redação anterior: TABELA XXIII
+
+TINTAS E VERNIZES
+
+|  |  |  |  | MVA | MVA AJUSTADA |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  |
+|  |  |  |  | ORIGINAL |  |  |  |
+|  |  |  |  |  | 4% | 7% | 12% |
+|  |  |  | 3208 |  |  |  |  |
+| 1.0 | Tintas, vernizes. | 24.001.00 | 3209 | 35% | 57,09% | 52,18% | 44% |
+|  |  |  | 3210.00 |  |  |  |  |
+|  | Xadrez e pós assemelhados, em |  |  |  |  |  |  |
+|  | embalagem de conteúdo inferior |  |  |  |  |  |  |
+|  | ou igual a 1 kg, exceto pigmentos |  |  | 35% | 57,09% | 52,18% |  |
+|  | a base de dióxido de titânio |  | 2821 |  |  |  | 44% |
+|  | classificados no código NCM |  | 3204.17.00 |  |  |  |  |
+|  |  | 24.002.00 |  |  |  |  |  |
+|  | 3206.11.10 |  | 3206 |  |  |  |  |
+|  | (NR dada pelo Dec. 27156/22 – |  |  |  |  |  |  |
+|  | efeitos a partir de 02.05.22 – |  |  |  |  |  |  |
+|  | Conv. ICMS 66/22) |  |  |  |  |  |  |
+|  | Redação anterior: Xadrez e pós |  |  |  |  |  |  |
+|  | assemelhados, em embalagem de |  | 2821 |  |  |  |  |
+| 2.0 |  |  |  |  |  |  |  |
+|  | conteúdo inferior ou igual a 1 kg, |  | 3204.17.00 |  |  |  |  |
+|  | exceto pigmentos a base de |  | 3206 | 35% | 57,09% | 52,18% | 44% |
+|  | dióxido de titânio classificados no |  |  |  |  |  |  |
+|  |  | 24.002.00 |  |  |  |  |  |
+|  | código 3206.11.19. (NR dada pelo |  |  |  |  |  |  |
+|  | Dec. 24970/20 – efeitos a partir de |  |  |  |  |  |  |
+|  | 1º.03.2020 – Conv. ICMS 240/19) |  |  |  |  |  |  |
+|  |  |  | 2821 |  |  |  |  |
+|  | Redação original: Xadrez e pós |  | 3204.17.00 |  |  |  |  |
+|  | assemelhados, exceto pigmentos à |  | 3206 |  |  |  | 44% |
+|  |  | 24.002.00 |  |  |  |  |  |
+|  | base de dióxido de titânio |  |  | 35% | 57,09% | 52,18% |  |
+|  | classificados no código |  |  |  |  |  |  |
+|  | 3206.11.19. |  |  |  |  |  |  |
+
+|  | Xadrez e pós assemelhados, em |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | embalagem de conteúdo superior a |  |  |  |  |  |  |
+|  | 1 kg, exceto pigmentos a base de |  |  |  |  |  |  |
+|  | dióxido de titânio classificados no |  |  |  |  |  |  |
+|  |  |  | 2821 | 35% | 57,09% | 52,18% | 44% |
+|  | código NCM 3206.11.10 (NR dada | 24.002.01 |  |  |  |  |  |
+|  |  |  | 3204.17.00 |  |  |  |  |
+|  | pelo Dec. 27156/22 – efeitos a |  |  |  |  |  |  |
+|  |  |  | 3206 |  |  |  |  |
+|  | partir de 02.05.22 – Conv. ICMS |  |  |  |  |  |  |
+|  | 66/22) |  |  |  |  |  |  |
+| 2.1 |  |  |  |  |  |  |  |
+|  | Redação original: Xadrez e pós |  |  |  |  |  |  |
+|  | assemelhados, em embalagem de |  |  |  |  |  |  |
+|  |  |  | 2821 |  |  |  |  |
+|  | conteúdo superior a 1 kg, exceto |  |  |  |  |  |  |
+|  |  |  | 3204.17.00 |  |  |  |  |
+|  | pigmentos a base de dióxido de | 24.002.01 |  |  |  |  |  |
+|  |  |  | 3206 | 35% | 57,09% | 52,18% | 44% |
+|  | titânio classificados no código |  |  |  |  |  |  |
+|  | NCM 3206.11.19. (AC pelo Dec. |  |  |  |  |  |  |
+|  | 24970/20 – efeitos a partir de |  |  |  |  |  |  |
+|  | 1º.03.2020 – Conv. ICMS 240/19) |  |  |  |  |  |  |
+|  |  |  | 3204 |  |  |  |  |
+|  | Corantes para aplicação em bases, |  |  |  |  |  |  |
+|  |  |  | 3205.00.00 |  |  |  |  |
+| 3.0 | tintas e vernizes. | 24.003.00 |  | 35% |  |  |  |
+|  |  |  | 3206 |  |  |  |  |
+|  |  |  | 32.12 |  |  |  |  |
+
+TABELA XXIV VEÍCULOS AUTOMOTORES (NR dada pelo Dec. 29048/24 – efeitos a partir de 12.01.24)
+
+|  |  |  |  |  | MVA AJUSTADA |  |  | MVA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | MVA |  |  |  |  |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  | CORRIGIDA |
+|  |  |  |  | ORIGINAL | 4% | 7% | 12% |  |
+|  |  |  |  |  |  |  |  | ALCGM |
+|  | Veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de 10 |  |  |  |  |  |  |  |
+|  | pessoas ou mais, |  |  |  |  |  |  |  |
+|  | incluindo o |  |  |  |  |  |  |  |
+|  | motorista, |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor de pistão, |  |  |  |  |  |  |  |
+|  | de ignição por |  |  |  |  |  |  |  |
+|  | compressão |  |  |  |  |  |  |  |
+| 1.0 |  | 25.001.00 | 8702.10.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | (diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel), com |  |  |  |  |  |  |  |
+|  | volume interno |  |  |  |  |  |  |  |
+|  | de habitáculo, |  |  |  |  |  |  |  |
+|  | destinado a |  |  |  |  |  |  |  |
+|  | passageiros e |  |  |  |  |  |  |  |
+|  | motorista, |  |  |  |  |  |  |  |
+|  | superior a 6 m³, |  |  |  |  |  |  |  |
+|  | mas inferior a 9 |  |  |  |  |  |  |  |
+|  | m³. |  |  |  |  |  |  |  |
+
+|  | Veículos |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de 10 |  |  |  |  |  |  |  |
+|  | pessoas ou mais, |  |  |  |  |  |  |  |
+|  | incluindo o |  |  |  |  |  |  |  |
+|  | motorista, |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor elétrico |  |  |  |  |  |  |  |
+|  | para propulsão, |  |  |  |  |  |  |  |
+| 2.0 |  | 25.002.00 | 8702.40.90 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | com volume |  |  |  |  |  |  |  |
+|  | interno de |  |  |  |  |  |  |  |
+|  | habitáculo, |  |  |  |  |  |  |  |
+|  | destinado a |  |  |  |  |  |  |  |
+|  | passageiros e |  |  |  |  |  |  |  |
+|  | motorista, |  |  |  |  |  |  |  |
+|  | superior a 6 m³, |  |  |  |  |  |  |  |
+|  | mas inferior a 9 |  |  |  |  |  |  |  |
+|  | m³ |  |  |  |  |  |  |  |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor de pistão |  |  |  |  |  |  |  |
+|  | alternativo de |  |  |  |  |  |  |  |
+|  | ignição por |  |  |  |  |  |  |  |
+| 3.0 |  | 25.003.00 | 8703.21.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | centelha |  |  |  |  |  |  |  |
+|  | (faísca*), de |  |  |  |  |  |  |  |
+|  | cilindrada não |  |  |  |  |  |  |  |
+|  | superior a 1000 |  |  |  |  |  |  |  |
+|  | cm³ |  |  |  |  |  |  |  |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor de pistão |  |  |  |  |  |  |  |
+|  | alternativo de |  |  |  |  |  |  |  |
+|  | ignição por |  |  |  |  |  |  |  |
+|  | centelha |  |  |  |  |  |  |  |
+|  | (faísca*), de |  |  |  |  |  |  |  |
+|  | cilindrada |  |  |  |  |  |  |  |
+|  | superior a 1000 |  |  |  |  |  |  |  |
+| 4.0 | cm³, mas não | 25.004.00 | 8703.22.10 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | superior a 1500 |  |  |  |  |  |  |  |
+|  | cm³, com |  |  |  |  |  |  |  |
+|  | capacidade de |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | pessoas sentadas |  |  |  |  |  |  |  |
+|  | inferior ou igual |  |  |  |  |  |  |  |
+|  | a 6, incluído o |  |  |  |  |  |  |  |
+|  | condutor, exceto |  |  |  |  |  |  |  |
+|  | carro celular |  |  |  |  |  |  |  |
+|  | Outros |  |  |  |  |  |  |  |
+|  | automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor de pistão |  |  |  |  |  |  |  |
+| 5.0 |  | 25.005.00 | 8703.22.90 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | alternativo de |  |  |  |  |  |  |  |
+|  | ignição por |  |  |  |  |  |  |  |
+|  | centelha |  |  |  |  |  |  |  |
+|  | (faísca*), de |  |  |  |  |  |  |  |
+
+|  | cilindrada |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | superior a 1000 |  |  |  |  |  |  |  |
+|  | cm³, mas não |  |  |  |  |  |  |  |
+|  | superior a 1500 |  |  |  |  |  |  |  |
+|  | cm³, exceto carro |  |  |  |  |  |  |  |
+|  | celular |  |  |  |  |  |  |  |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor de pistão |  |  |  |  |  |  |  |
+|  | alternativo de |  |  |  |  |  |  |  |
+|  | ignição por |  |  |  |  |  |  |  |
+|  | centelha |  |  |  |  |  |  |  |
+|  | (faísca*), de |  |  |  |  |  |  |  |
+|  | cilindrada |  |  |  |  |  |  |  |
+|  | superior a 1500 |  |  |  |  |  |  |  |
+|  | cm³, mas não |  |  |  |  |  |  |  |
+|  | superior a 3000 |  |  |  |  |  |  |  |
+| 6.0 |  | 25.006.00 | 8703.23.10 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | cm³, com |  |  |  |  |  |  |  |
+|  | capacidade de |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | pessoas sentadas |  |  |  |  |  |  |  |
+|  | inferior ou igual |  |  |  |  |  |  |  |
+|  | a 6, incluído o |  |  |  |  |  |  |  |
+|  | condutor, exceto |  |  |  |  |  |  |  |
+|  | carro celular, |  |  |  |  |  |  |  |
+|  | carro funerário e |  |  |  |  |  |  |  |
+|  | automóveis de |  |  |  |  |  |  |  |
+|  | corrida |  |  |  |  |  |  |  |
+|  | Outros |  |  |  |  |  |  |  |
+|  | automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor de pistão |  |  |  |  |  |  |  |
+|  | alternativo de |  |  |  |  |  |  |  |
+|  | ignição por |  |  |  |  |  |  |  |
+|  | centelha |  |  |  |  |  |  |  |
+|  | (faísca*), de |  |  |  |  |  |  |  |
+| 7.0 | cilindrada | 25.007.00 | 8703.23.90 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | superior a 1500 |  |  |  |  |  |  |  |
+|  | cm³, mas não |  |  |  |  |  |  |  |
+|  | superior a 3000 |  |  |  |  |  |  |  |
+|  | cm³, exceto carro |  |  |  |  |  |  |  |
+|  | celular, carro |  |  |  |  |  |  |  |
+|  | funerário e |  |  |  |  |  |  |  |
+|  | automóveis de |  |  |  |  |  |  |  |
+|  | corrida |  |  |  |  |  |  |  |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor de pistão |  |  |  |  |  |  |  |
+|  | alternativo de |  |  |  |  |  |  |  |
+|  | ignição por |  |  |  |  |  |  |  |
+| 8.0 |  | 25.008.00 | 8703.24.10 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | centelha |  |  |  |  |  |  |  |
+|  | (faísca*), de |  |  |  |  |  |  |  |
+|  | cilindrada |  |  |  |  |  |  |  |
+|  | superior a 3000 |  |  |  |  |  |  |  |
+|  | cm³, com |  |  |  |  |  |  |  |
+
+|  | capacidade de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | pessoas sentadas |  |  |  |  |  |  |  |
+|  | inferior ou igual |  |  |  |  |  |  |  |
+|  | a 6, incluído o |  |  |  |  |  |  |  |
+|  | condutor, exceto |  |  |  |  |  |  |  |
+|  | carro celular, |  |  |  |  |  |  |  |
+|  | carro funerário e |  |  |  |  |  |  |  |
+|  | automóveis de |  |  |  |  |  |  |  |
+|  | corrida |  |  |  |  |  |  |  |
+|  | Outros |  |  |  |  |  |  |  |
+|  | automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor de pistão |  |  |  |  |  |  |  |
+|  | alternativo de |  |  |  |  |  |  |  |
+|  | ignição por |  |  |  |  |  |  |  |
+|  | centelha |  |  |  |  |  |  |  |
+| 9.0 | (faísca*), de | 25.009.00 | 8703.24.90 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | cilindrada |  |  |  |  |  |  |  |
+|  | superior a 3000 |  |  |  |  |  |  |  |
+|  | cm³, exceto carro |  |  |  |  |  |  |  |
+|  | celular, carro |  |  |  |  |  |  |  |
+|  | funerário e |  |  |  |  |  |  |  |
+|  | automóveis de |  |  |  |  |  |  |  |
+|  | corrida |  |  |  |  |  |  |  |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel, de |  |  |  |  |  |  |  |
+|  | cilindrada |  |  |  |  |  |  |  |
+|  | superior a 1500 |  |  |  |  |  |  |  |
+|  | cm³, mas não |  |  |  |  |  |  |  |
+|  | superior a 2500 |  |  |  |  |  |  |  |
+|  | cm³, com |  |  |  |  |  |  |  |
+| 10.0 |  | 25.010.00 | 8703.32.10 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | capacidade de |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | pessoas sentadas |  |  |  |  |  |  |  |
+|  | inferior ou igual |  |  |  |  |  |  |  |
+|  | a 6, incluído o |  |  |  |  |  |  |  |
+|  | condutor, exceto |  |  |  |  |  |  |  |
+|  | ambulância, |  |  |  |  |  |  |  |
+|  | carro celular e |  |  |  |  |  |  |  |
+|  | carro funerário |  |  |  |  |  |  |  |
+|  | Outros |  |  |  |  |  |  |  |
+|  | automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel, de |  |  |  |  |  |  |  |
+|  | cilindrada |  |  |  |  |  |  |  |
+| 11.0 |  | 25.011.00 | 8703.32.90 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | superior a 1500 |  |  |  |  |  |  |  |
+|  | cm³, mas não |  |  |  |  |  |  |  |
+|  | superior a 2500 |  |  |  |  |  |  |  |
+|  | cm³, exceto |  |  |  |  |  |  |  |
+|  | ambulância, |  |  |  |  |  |  |  |
+|  | carro celular e |  |  |  |  |  |  |  |
+
+|  | carro funerário |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel, de |  |  |  |  |  |  |  |
+|  | cilindrada |  |  |  |  |  |  |  |
+|  | superior a 2500 |  |  |  |  |  |  |  |
+|  | cm³, com |  |  |  |  |  |  |  |
+| 12.0 | capacidade de | 25.012.00 | 8703.33.10 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | pessoas sentadas |  |  |  |  |  |  |  |
+|  | inferior ou igual |  |  |  |  |  |  |  |
+|  | a 6, incluído o |  |  |  |  |  |  |  |
+|  | condutor, exceto |  |  |  |  |  |  |  |
+|  | carro celular e |  |  |  |  |  |  |  |
+|  | carro funerário |  |  |  |  |  |  |  |
+|  | Outros |  |  |  |  |  |  |  |
+|  | automóveis |  |  |  |  |  |  |  |
+|  | unicamente com |  |  |  |  |  |  |  |
+|  | motor diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel, de |  |  |  |  |  |  |  |
+| 13.0 |  | 25.013.00 | 8703.33.90 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | cilindrada |  |  |  |  |  |  |  |
+|  | superior a 2500 |  |  |  |  |  |  |  |
+|  | cm³, exceto carro |  |  |  |  |  |  |  |
+|  | celular e carro |  |  |  |  |  |  |  |
+|  | funerário |  |  |  |  |  |  |  |
+|  | Veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | mercadorias, de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima não |  |  |  |  |  |  |  |
+|  | superior a 5 |  |  |  |  |  |  |  |
+| 14.0 | toneladas, chassis | 25.014.00 | 8704.21.10 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | com motor diesel |  |  |  |  |  |  |  |
+|  | ou semidiesel e |  |  |  |  |  |  |  |
+|  | cabina, exceto |  |  |  |  |  |  |  |
+|  | caminhão de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima superior |  |  |  |  |  |  |  |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |  |
+|  | Veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | mercadorias, de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima não |  |  |  |  |  |  |  |
+| 15.0 | superior a 5 | 25.015.00 | 8704.21.20 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | toneladas, com |  |  |  |  |  |  |  |
+|  | motor diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel, com |  |  |  |  |  |  |  |
+|  | caixa basculante, |  |  |  |  |  |  |  |
+|  | exceto caminhão |  |  |  |  |  |  |  |
+|  | de peso em carga |  |  |  |  |  |  |  |
+
+|  | máxima superior |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |  |
+|  | Veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | mercadorias, de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima não |  |  |  |  |  |  |  |
+|  | superior a 5 |  |  |  |  |  |  |  |
+|  | toneladas, |  |  |  |  |  |  |  |
+| 16.0 |  | 25.016.00 | 8704.21.30 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | frigoríficos ou |  |  |  |  |  |  |  |
+|  | isotérmicos, com |  |  |  |  |  |  |  |
+|  | motor diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel, |  |  |  |  |  |  |  |
+|  | exceto caminhão |  |  |  |  |  |  |  |
+|  | de peso em carga |  |  |  |  |  |  |  |
+|  | máxima superior |  |  |  |  |  |  |  |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |  |
+|  | Outros veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | mercadorias, de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima não |  |  |  |  |  |  |  |
+|  | superior a 5 |  |  |  |  |  |  |  |
+|  | toneladas, com |  |  |  |  |  |  |  |
+| 17.0 | motor diesel ou | 25.017.00 | 8704.21.90 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | semidiesel, |  |  |  |  |  |  |  |
+|  | exceto carro-forte |  |  |  |  |  |  |  |
+|  | para transporte |  |  |  |  |  |  |  |
+|  | de valores e |  |  |  |  |  |  |  |
+|  | caminhão de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima superior |  |  |  |  |  |  |  |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |  |
+|  | Veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | mercadorias, de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima não |  |  |  |  |  |  |  |
+|  | superior a 5 |  |  |  |  |  |  |  |
+| 18.0 |  | 25.018.00 | 8704.31.10 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | toneladas, com |  |  |  |  |  |  |  |
+|  | motor a explosão, |  |  |  |  |  |  |  |
+|  | chassis e cabina, |  |  |  |  |  |  |  |
+|  | exceto caminhão |  |  |  |  |  |  |  |
+|  | de peso em carga |  |  |  |  |  |  |  |
+|  | máxima superior |  |  |  |  |  |  |  |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |  |
+|  | Veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+| 19.0 | transporte de | 25.019.00 | 8704.31.20 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | mercadorias, de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+
+|  | máxima não |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | superior a 5 |  |  |  |  |  |  |  |
+|  | toneladas, com |  |  |  |  |  |  |  |
+|  | motor explosão |  |  |  |  |  |  |  |
+|  | com caixa |  |  |  |  |  |  |  |
+|  | basculante, |  |  |  |  |  |  |  |
+|  | exceto caminhão |  |  |  |  |  |  |  |
+|  | de peso em carga |  |  |  |  |  |  |  |
+|  | máxima superior |  |  |  |  |  |  |  |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |  |
+|  | Veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | mercadorias, de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima não |  |  |  |  |  |  |  |
+|  | superior a 5 |  |  |  |  |  |  |  |
+| 20.0 | toneladas, | 25.020.00 | 8704.31.30 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | frigoríficos ou |  |  |  |  |  |  |  |
+|  | isotérmicos com |  |  |  |  |  |  |  |
+|  | motor explosão, |  |  |  |  |  |  |  |
+|  | exceto caminhão |  |  |  |  |  |  |  |
+|  | de peso em carga |  |  |  |  |  |  |  |
+|  | máxima superior |  |  |  |  |  |  |  |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |  |
+|  | Outros veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de |  |  |  |  |  |  |  |
+|  | mercadorias, de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima não |  |  |  |  |  |  |  |
+|  | superior a 5 |  |  |  |  |  |  |  |
+|  | toneladas, com |  |  |  |  |  |  |  |
+| 21.0 |  | 25.021.00 | 8704.31.90 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | motor a explosão, |  |  |  |  |  |  |  |
+|  | exceto carro-forte |  |  |  |  |  |  |  |
+|  | para transporte |  |  |  |  |  |  |  |
+|  | de valores e |  |  |  |  |  |  |  |
+|  | caminhão de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima superior |  |  |  |  |  |  |  |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |  |
+|  | Veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de 10 |  |  |  |  |  |  |  |
+|  | pessoas ou mais, |  |  |  |  |  |  |  |
+|  | incluindo o |  |  |  |  |  |  |  |
+|  | motorista, com |  |  |  |  |  |  |  |
+|  | motor de pistão, |  |  |  |  |  |  |  |
+| 22.0 |  | 25.022.00 | 8702.20.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | de ignição por |  |  |  |  |  |  |  |
+|  | compressão |  |  |  |  |  |  |  |
+|  | (diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel) e um |  |  |  |  |  |  |  |
+|  | motor elétrico, |  |  |  |  |  |  |  |
+|  | com volume |  |  |  |  |  |  |  |
+|  | interno de |  |  |  |  |  |  |  |
+
+|  | habitáculo, |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | destinado a |  |  |  |  |  |  |  |
+|  | passageiros e |  |  |  |  |  |  |  |
+|  | motorista, |  |  |  |  |  |  |  |
+|  | superior a 6 m³, |  |  |  |  |  |  |  |
+|  | mas inferior a 9 |  |  |  |  |  |  |  |
+|  | m³ |  |  |  |  |  |  |  |
+|  | Veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de 10 |  |  |  |  |  |  |  |
+|  | pessoas ou mais, |  |  |  |  |  |  |  |
+|  | incluindo o |  |  |  |  |  |  |  |
+|  | motorista, com |  |  |  |  |  |  |  |
+|  | motor de pistão |  |  |  |  |  |  |  |
+|  | alternativo, de |  |  |  |  |  |  |  |
+|  | ignição por |  |  |  |  |  |  |  |
+|  | centelha (faísca) |  |  |  |  |  |  |  |
+| 23.0 |  | 25.023.00 | 8702.30.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | e um motor |  |  |  |  |  |  |  |
+|  | elétrico, com |  |  |  |  |  |  |  |
+|  | volume interno |  |  |  |  |  |  |  |
+|  | de habitáculo, |  |  |  |  |  |  |  |
+|  | destinado a |  |  |  |  |  |  |  |
+|  | passageiros e |  |  |  |  |  |  |  |
+|  | motorista, |  |  |  |  |  |  |  |
+|  | superior a 6 m³, |  |  |  |  |  |  |  |
+|  | mas inferior a 9 |  |  |  |  |  |  |  |
+|  | m³ |  |  |  |  |  |  |  |
+|  | Outros veículos |  |  |  |  |  |  |  |
+|  | automóveis para |  |  |  |  |  |  |  |
+|  | transporte de 10 |  |  |  |  |  |  |  |
+|  | pessoas ou mais, |  |  |  |  |  |  |  |
+|  | incluindo o |  |  |  |  |  |  |  |
+|  | motorista, com |  |  |  |  |  |  |  |
+|  | volume interno |  |  |  |  |  |  |  |
+| 24.0 |  | 25.024.00 | 8702.90.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | de habitáculo, |  |  |  |  |  |  |  |
+|  | destinado a |  |  |  |  |  |  |  |
+|  | passageiros e |  |  |  |  |  |  |  |
+|  | motorista, |  |  |  |  |  |  |  |
+|  | superior a 6 m³, |  |  |  |  |  |  |  |
+|  | mas inferior a 9 |  |  |  |  |  |  |  |
+|  | m³ |  |  |  |  |  |  |  |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | equipados para |  |  |  |  |  |  |  |
+|  | propulsão, |  |  |  |  |  |  |  |
+|  | simultaneamente, |  |  |  |  |  |  |  |
+|  | com um motor de |  |  |  |  |  |  |  |
+|  | pistão alternativo |  |  |  |  |  |  |  |
+|  | de ignição por |  |  |  |  |  |  |  |
+| 25.0 |  | 25.025.00 | 8703.40.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | centelha (faísca*) |  |  |  |  |  |  |  |
+|  | e um motor |  |  |  |  |  |  |  |
+|  | elétrico, exceto |  |  |  |  |  |  |  |
+|  | os suscetíveis de |  |  |  |  |  |  |  |
+|  | serem carregados |  |  |  |  |  |  |  |
+|  | por conexão a |  |  |  |  |  |  |  |
+|  | uma fonte |  |  |  |  |  |  |  |
+
+|  | externa de |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | energia elétrica, o |  |  |  |  |  |  |  |
+|  | carro celular e o |  |  |  |  |  |  |  |
+|  | carro funerário |  |  |  |  |  |  |  |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | equipados para |  |  |  |  |  |  |  |
+|  | propulsão, |  |  |  |  |  |  |  |
+|  | simultaneamente, |  |  |  |  |  |  |  |
+|  | com um motor de |  |  |  |  |  |  |  |
+|  | pistão por |  |  |  |  |  |  |  |
+|  | compressão |  |  |  |  |  |  |  |
+|  | (diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel) e um |  |  |  |  |  |  |  |
+|  | motor elétrico, |  |  |  |  |  |  |  |
+| 26.0 |  | 25.026.00 | 8703.50.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | exceto os |  |  |  |  |  |  |  |
+|  | suscetíveis de |  |  |  |  |  |  |  |
+|  | serem carregados |  |  |  |  |  |  |  |
+|  | por conexão a |  |  |  |  |  |  |  |
+|  | uma fonte |  |  |  |  |  |  |  |
+|  | externa de |  |  |  |  |  |  |  |
+|  | energia elétrica, |  |  |  |  |  |  |  |
+|  | exceto o carro |  |  |  |  |  |  |  |
+|  | celular e o carro |  |  |  |  |  |  |  |
+|  | funerário |  |  |  |  |  |  |  |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | equipados para |  |  |  |  |  |  |  |
+|  | propulsão, |  |  |  |  |  |  |  |
+|  | simultaneamente, |  |  |  |  |  |  |  |
+|  | com um motor de |  |  |  |  |  |  |  |
+|  | pistão alternativo |  |  |  |  |  |  |  |
+|  | de ignição por |  |  |  |  |  |  |  |
+|  | centelha (faísca*) |  |  |  |  |  |  |  |
+|  | e um motor |  |  |  |  |  |  |  |
+| 27.0 | elétrico, | 25.027.00 | 8703.60.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | suscetíveis de |  |  |  |  |  |  |  |
+|  | serem carregados |  |  |  |  |  |  |  |
+|  | por conexão a |  |  |  |  |  |  |  |
+|  | uma fonte |  |  |  |  |  |  |  |
+|  | externa de |  |  |  |  |  |  |  |
+|  | energia elétrica, |  |  |  |  |  |  |  |
+|  | exceto o carro |  |  |  |  |  |  |  |
+|  | celular e o carro |  |  |  |  |  |  |  |
+|  | funerário |  |  |  |  |  |  |  |
+|  | Automóveis |  |  |  |  |  |  |  |
+|  | equipados para |  |  |  |  |  |  |  |
+|  | propulsão, |  |  |  |  |  |  |  |
+|  | simultaneamente, |  |  |  |  |  |  |  |
+|  | com um motor de |  |  |  |  |  |  |  |
+|  | pistão alternativo |  |  |  |  |  |  |  |
+| 28.0 |  | 25.028.00 | 8703.70.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | de ignição por |  |  |  |  |  |  |  |
+|  | centelha (faísca*) |  |  |  |  |  |  |  |
+|  | e um motor |  |  |  |  |  |  |  |
+|  | elétrico, |  |  |  |  |  |  |  |
+|  | suscetíveis de |  |  |  |  |  |  |  |
+|  | serem carregados |  |  |  |  |  |  |  |
+
+|  | por conexão a |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | uma fonte |  |  |  |  |  |  |  |
+|  | externa de |  |  |  |  |  |  |  |
+|  | energia elétrica, |  |  |  |  |  |  |  |
+|  | exceto o carro |  |  |  |  |  |  |  |
+|  | celular e o carro |  |  |  |  |  |  |  |
+|  | funerário |  |  |  |  |  |  |  |
+|  | Outros veículos, |  |  |  |  |  |  |  |
+|  | equipados |  |  |  |  |  |  |  |
+| 29.0 | unicamente com | 25.029.00 | 8703.80.00 | 30% | 55,03% | 50,19% | 42,11% |  |
+|  | motor elétrico |  |  |  |  |  |  |  |
+|  | para propulsão |  |  |  |  |  |  |  |
+|  | Outros veículos |  |  |  |  |  |  |  |
+|  | para transportes |  |  |  |  |  |  |  |
+|  | de mercadorias |  |  |  |  |  |  |  |
+|  | equipados para |  |  |  |  |  |  |  |
+|  | propulsão, |  |  |  |  |  |  |  |
+|  | simultaneamente, |  |  |  |  |  |  |  |
+|  | com motor de |  |  |  |  |  |  |  |
+|  | pistão de ignição |  |  |  |  |  |  |  |
+|  | por compressão |  |  |  |  |  |  |  |
+|  | (diesel ou |  |  |  |  |  |  |  |
+|  | semidiesel) e |  |  |  |  |  |  |  |
+|  | motor elétrico de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+| 30.0 | máxima (bruto) | 25.030.00 | 8704.41.00 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | não superior a 5 |  |  |  |  |  |  |  |
+|  | toneladas, exceto |  |  |  |  |  |  |  |
+|  | caminhão de |  |  |  |  |  |  |  |
+|  | peso em carga |  |  |  |  |  |  |  |
+|  | máxima superior |  |  |  |  |  |  |  |
+|  | a 3,9 |  |  |  |  |  |  |  |
+|  | toneladas. (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. |  |  |  |  |  |  |  |
+|  | 27.156/22 - |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 1°/08/22 - |  |  |  |  |  |  |  |
+|  | Convênio ICMS |  |  |  |  |  |  |  |
+|  | 66/22) |  |  |  |  |  |  |  |
+|  | Outros veículos |  |  |  |  |  |  |  |
+|  | para transportes |  |  |  |  |  |  |  |
+|  | de mercadorias |  |  |  |  |  |  |  |
+|  | equipados para |  |  |  |  |  |  |  |
+|  | propulsão, |  |  |  |  |  |  |  |
+|  | simultaneamente, |  |  |  |  |  |  |  |
+|  | com motor de |  |  |  |  |  |  |  |
+|  | pistão de ignição |  |  |  |  |  |  |  |
+| 31.0 |  | 25.031.00 | 8704.51.00 | 30% | 55,03% | 50,19% | 42,11% | 61,49% |
+|  | por centelha |  |  |  |  |  |  |  |
+|  | (faísca) e motor |  |  |  |  |  |  |  |
+|  | elétrico de peso |  |  |  |  |  |  |  |
+|  | em carga máxima |  |  |  |  |  |  |  |
+|  | (bruto) não |  |  |  |  |  |  |  |
+|  | superior a 5 |  |  |  |  |  |  |  |
+|  | toneladas, exceto |  |  |  |  |  |  |  |
+|  | caminhão de |  |  |  |  |  |  |  |
+
+|  | peso em carga |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | máxima superior |  |  |  |  |  |  |  |
+|  | a 3,9 |  |  |  |  |  |  |  |
+|  | toneladas. (AC |  |  |  |  |  |  |  |
+|  | pelo Dec. |  |  |  |  |  |  |  |
+|  | 27.156/22 - |  |  |  |  |  |  |  |
+|  | efeitos a partir |  |  |  |  |  |  |  |
+|  | de 1°/08/22 - |  |  |  |  |  |  |  |
+|  | Convênio ICMS |  |  |  |  |  |  |  |
+|  | 66/22) |  |  |  |  |  |  |  |
+
+Redação anterior:
 
 TABELA XXIV VEÍCULOS AUTOMOTORES
 
-N. 1
+|  |  |  |  | MVA | MVA AJUSTADA |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  |
+|  |  |  |  | ORIGINAL | 4% | 7% | 12% |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de 10 pessoas ou mais, |  |  |  |  |  |  |
+|  | incluindo o motorista, unicamente |  |  |  |  |  |  |
+|  | com motor de pistão, de ignição |  |  |  |  |  |  |
+| 1.0 | por compressão (diesel ou | 25.001.00 | 8702.10.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | semidiesel), com volume interno |  |  |  |  |  |  |
+|  | de habitáculo, destinado a |  |  |  |  |  |  |
+|  | passageiros e motorista, superior a |  |  |  |  |  |  |
+|  | 6 m³, mas inferior a 9 m³. |  |  |  |  |  |  |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de 10 pessoas ou mais, |  |  |  |  |  |  |
+|  | incluindo o motorista, unicamente |  |  |  |  |  |  |
+|  | com motor elétrico para propulsão, |  |  |  |  |  |  |
+| 2.0 |  | 25.002.00 | 8702.40.90 | 30% | 51,27% | 46,55% | 38,67% |
+|  | com volume interno de habitáculo, |  |  |  |  |  |  |
+|  | destinado a passageiros e |  |  |  |  |  |  |
+|  | motorista, superior a 6 m³, mas |  |  |  |  |  |  |
+|  | inferior a 9 m³ |  |  |  |  |  |  |
+|  | Automóveis unicamente com |  |  |  |  |  |  |
+|  | motor de pistão alternativo de |  |  |  |  |  |  |
+| 3.0 |  | 25.003.00 | 8703.21.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | ignição por centelha (faísca*), de |  |  |  |  |  |  |
+|  | cilindrada não superior a 1000 cm³ |  |  |  |  |  |  |
+|  | Automóveis unicamente com |  |  |  |  |  |  |
+|  | motor de pistão alternativo de |  |  |  |  |  |  |
+|  | ignição por centelha (faísca*), de |  |  |  |  |  |  |
+|  | cilindrada superior a 1000 cm³, |  |  |  |  |  |  |
+| 4.0 | mas não superior a 1500 cm³, com | 25.004.00 | 8703.22.10 | 30% | 51,27% | 46,55% | 38,67% |
+|  | capacidade de transporte de |  |  |  |  |  |  |
+|  | pessoas sentadas inferior ou igual |  |  |  |  |  |  |
+|  | a 6, incluído o condutor, exceto |  |  |  |  |  |  |
+|  | carro celular |  |  |  |  |  |  |
+|  | Outros automóveis unicamente |  |  |  |  |  |  |
+|  | com motor de pistão alternativo de |  |  |  |  |  |  |
+|  | ignição por centelha (faísca*), de |  |  |  |  |  |  |
+| 5.0 |  | 25.005.00 | 8703.22.90 | 30% | 51,27% | 46,55% | 38,67% |
+|  | cilindrada superior a 1000 cm³, |  |  |  |  |  |  |
+|  | mas não superior a 1500 cm³, |  |  |  |  |  |  |
+|  | exceto carro celular |  |  |  |  |  |  |
+|  | Automóveis unicamente com |  |  |  |  |  |  |
+|  | motor de pistão alternativo de |  |  |  |  |  |  |
+|  | ignição por centelha (faísca*), de |  |  |  |  |  |  |
+|  | cilindrada superior a 1500 cm³, |  |  |  |  |  |  |
+|  | mas não superior a 3000 cm³, com |  |  |  |  |  |  |
+| 6.0 |  | 25.006.00 | 8703.23.10 | 30% | 51,27% | 46,55% | 38,67% |
+|  | capacidade de transporte de |  |  |  |  |  |  |
+|  | pessoas sentadas inferior ou igual |  |  |  |  |  |  |
+|  | a 6, incluído o condutor, exceto |  |  |  |  |  |  |
+|  | carro celular, carro funerário e |  |  |  |  |  |  |
+|  | automóveis de corrida |  |  |  |  |  |  |
 
-N. 1
+|  | Outros automóveis unicamente |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | com motor de pistão alternativo de |  |  |  |  |  |  |
+|  | ignição por centelha (faísca*), de |  |  |  |  |  |  |
+| 7.0 | cilindrada superior a 1500 cm³, | 25.007.00 | 8703.23.90 | 30% | 51,27% | 46,55% | 38,67% |
+|  | mas não superior a 3000 cm³, |  |  |  |  |  |  |
+|  | exceto carro celular, carro |  |  |  |  |  |  |
+|  | funerário e automóveis de corrida |  |  |  |  |  |  |
+|  | Automóveis unicamente com |  |  |  |  |  |  |
+|  | motor de pistão alternativo de |  |  |  |  |  |  |
+|  | ignição por centelha (faísca*), de |  |  |  |  |  |  |
+|  | cilindrada superior a 3000 cm³, |  |  |  |  |  |  |
+| 8.0 | com capacidade de transporte de | 25.008.00 | 8703.24.10 | 30% | 51,27% | 46,55% | 38,67% |
+|  | pessoas sentadas inferior ou igual |  |  |  |  |  |  |
+|  | a 6, incluído o condutor, exceto |  |  |  |  |  |  |
+|  | carro celular, carro funerário e |  |  |  |  |  |  |
+|  | automóveis de corrida |  |  |  |  |  |  |
+|  | Outros automóveis unicamente |  |  |  |  |  |  |
+|  | com motor de pistão alternativo de |  |  |  |  |  |  |
+|  | ignição por centelha (faísca*), de |  |  |  |  |  |  |
+| 9.0 |  | 25.009.00 | 8703.24.90 | 30% | 51,27% | 46,55% | 38,67% |
+|  | cilindrada superior a 3000 cm³, |  |  |  |  |  |  |
+|  | exceto carro celular, carro |  |  |  |  |  |  |
+|  | funerário e automóveis de corrida |  |  |  |  |  |  |
+|  | Automóveis unicamente com |  |  |  |  |  |  |
+|  | motor diesel ou semidiesel, de |  |  |  |  |  |  |
+|  | cilindrada superior a 1500 cm³, |  |  |  |  |  |  |
+|  | mas não superior a 2500 cm³, com |  |  |  |  |  |  |
+| 10.0 | capacidade de transporte de | 25.010.00 | 8703.32.10 | 30% | 51,27% | 46,55% | 38,67% |
+|  | pessoas sentadas inferior ou igual |  |  |  |  |  |  |
+|  | a 6, incluído o condutor, exceto |  |  |  |  |  |  |
+|  | ambulância, carro celular e carro |  |  |  |  |  |  |
+|  | funerário |  |  |  |  |  |  |
+|  | Outros automóveis unicamente |  |  |  |  |  |  |
+|  | com motor diesel ou semidiesel, de |  |  |  |  |  |  |
+|  | cilindrada superior a 1500 cm³, |  |  |  |  |  |  |
+| 11.0 |  | 25.011.00 | 8703.32.90 | 30% | 51,27% | 46,55% | 38,67% |
+|  | mas não superior a 2500 cm³, |  |  |  |  |  |  |
+|  | exceto ambulância, carro celular e |  |  |  |  |  |  |
+|  | carro funerário |  |  |  |  |  |  |
+|  | Automóveis unicamente com |  |  |  |  |  |  |
+|  | motor diesel ou semidiesel, de |  |  |  |  |  |  |
+|  | cilindrada superior a 2500 cm³, |  |  |  |  |  |  |
+| 12.0 | com capacidade de transporte de | 25.012.00 | 8703.33.10 | 30% | 51,27% | 46,55% | 38,67% |
+|  | pessoas sentadas inferior ou igual |  |  |  |  |  |  |
+|  | a 6, incluído o condutor, exceto |  |  |  |  |  |  |
+|  | carro celular e carro funerário |  |  |  |  |  |  |
+|  | Outros automóveis unicamente |  |  |  |  |  |  |
+|  | com motor diesel ou semidiesel, de |  |  |  |  |  |  |
+| 13.0 | cilindrada superior a 2500 cm³, | 25.013.00 | 8703.33.90 | 30% | 51,27% | 46,55% | 38,67% |
+|  | exceto carro celular e carro |  |  |  |  |  |  |
+|  | funerário |  |  |  |  |  |  |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de mercadorias, de peso |  |  |  |  |  |  |
+|  | em carga máxima não superior a 5 |  |  |  |  |  |  |
+| 14.0 | toneladas, chassis com motor | 25.014.00 | 8704.21.10 | 30% | 51,27% | 46,55% | 38,67% |
+|  | diesel ou semidiesel e cabina, |  |  |  |  |  |  |
+|  | exceto caminhão de peso em carga |  |  |  |  |  |  |
+|  | máxima superior a 3,9 toneladas. |  |  |  |  |  |  |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de mercadorias, de peso |  |  |  |  |  |  |
+|  | em carga máxima não superior a 5 |  |  |  |  |  |  |
+| 15.0 | toneladas, com motor diesel ou | 25.015.00 | 8704.21.20 | 30% | 51,27% | 46,55% | 38,67% |
+|  | semidiesel, com caixa basculante, |  |  |  |  |  |  |
+|  | exceto caminhão de peso em carga |  |  |  |  |  |  |
+|  | máxima superior a 3,9 toneladas. |  |  |  |  |  |  |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+| 16.0 | transporte de mercadorias, de peso | 25.016.00 | 8704.21.30 | 30% | 51,27% | 46,55% | 38,67% |
+|  | em carga máxima não superior a 5 |  |  |  |  |  |  |
 
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (CONVÊNIO ICMS 199/17) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Todas 01/01/18 FATURAMENTO DE VEÍCULOS NOVOS DIRETO AO CONSUMIDOR UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (CONVÊNIO ICMS 51/00) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Todas 20/09/00
+|  | toneladas, frigoríficos ou |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | isotérmicos, com motor diesel ou |  |  |  |  |  |  |
+|  | semidiesel, exceto caminhão de |  |  |  |  |  |  |
+|  | peso em carga máxima superior a |  |  |  |  |  |  |
+|  | 3,9 toneladas. |  |  |  |  |  |  |
+|  | Outros veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de mercadorias, de peso |  |  |  |  |  |  |
+|  | em carga máxima não superior a 5 |  |  |  |  |  |  |
+|  | toneladas, com motor diesel ou |  |  |  |  |  |  |
+| 17.0 |  | 25.017.00 | 8704.21.90 | 30% | 51,27% | 46,55% | 38,67% |
+|  | semidiesel, exceto carro-forte para |  |  |  |  |  |  |
+|  | transporte de valores e caminhão |  |  |  |  |  |  |
+|  | de peso em carga máxima superior |  |  |  |  |  |  |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de mercadorias, de peso |  |  |  |  |  |  |
+|  | em carga máxima não superior a 5 |  |  |  |  |  |  |
+| 18.0 | toneladas, com motor a explosão, | 25.018.00 | 8704.31.10 | 30% | 51,27% | 46,55% | 38,67% |
+|  | chassis e cabina, exceto caminhão |  |  |  |  |  |  |
+|  | de peso em carga máxima superior |  |  |  |  |  |  |
+|  | a 3,9 toneladas. |  |  |  |  |  |  |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de mercadorias, de peso |  |  |  |  |  |  |
+|  | em carga máxima não superior a 5 |  |  |  |  |  |  |
+| 19.0 | toneladas, com motor explosão | 25.019.00 | 8704.31.20 | 30% | 51,27% | 46,55% | 38,67% |
+|  | com caixa basculante, exceto |  |  |  |  |  |  |
+|  | caminhão de peso em carga |  |  |  |  |  |  |
+|  | máxima superior a 3,9 toneladas. |  |  |  |  |  |  |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de mercadorias, de peso |  |  |  |  |  |  |
+|  | em carga máxima não superior a 5 |  |  |  |  |  |  |
+| 20.0 | toneladas, frigoríficos ou | 25.020.00 | 8704.31.30 | 30% | 51,27% | 46,55% | 38,67% |
+|  | isotérmicos com motor explosão, |  |  |  |  |  |  |
+|  | exceto caminhão de peso em carga |  |  |  |  |  |  |
+|  | máxima superior a 3,9 toneladas. |  |  |  |  |  |  |
+|  | Outros veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de mercadorias, de peso |  |  |  |  |  |  |
+|  | em carga máxima não superior a 5 |  |  |  |  |  |  |
+|  | toneladas, com motor a explosão, |  |  |  |  |  |  |
+| 21.0 |  | 25.021.00 | 8704.31.90 | 30% | 51,27% | 46,55% | 38,67% |
+|  | exceto carro-forte para transporte |  |  |  |  |  |  |
+|  | de valores e caminhão de peso em |  |  |  |  |  |  |
+|  | carga máxima superior a 3,9 |  |  |  |  |  |  |
+|  | toneladas. |  |  |  |  |  |  |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de 10 pessoas ou mais, |  |  |  |  |  |  |
+|  | incluindo o motorista, com motor |  |  |  |  |  |  |
+|  | de pistão, de ignição por |  |  |  |  |  |  |
+| 22.0 | compressão (diesel ou semidiesel) | 25.022.00 | 8702.20.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | e um motor elétrico, com volume |  |  |  |  |  |  |
+|  | interno de habitáculo, destinado a |  |  |  |  |  |  |
+|  | passageiros e motorista, superior a |  |  |  |  |  |  |
+|  | 6 m³, mas inferior a 9 m³ |  |  |  |  |  |  |
+|  | Veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de 10 pessoas ou mais, |  |  |  |  |  |  |
+|  | incluindo o motorista, com motor |  |  |  |  |  |  |
+|  | de pistão alternativo, de ignição |  |  |  |  |  |  |
+| 23.0 | por centelha (faísca) e um motor | 25.023.00 | 8702.30.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | elétrico, com volume interno de |  |  |  |  |  |  |
+|  | habitáculo, destinado a passageiros |  |  |  |  |  |  |
+|  | e motorista, superior a 6 m³, mas |  |  |  |  |  |  |
+|  | inferior a 9 m³ |  |  |  |  |  |  |
+|  | Outros veículos automóveis para |  |  |  |  |  |  |
+|  | transporte de 10 pessoas ou mais, |  |  |  |  |  |  |
+|  | incluindo o motorista, com volume |  |  |  |  |  |  |
+| 24.0 |  | 25.024.00 | 8702.90.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | interno de habitáculo, destinado a |  |  |  |  |  |  |
+|  | passageiros e motorista, superior a |  |  |  |  |  |  |
+|  | 6 m³, mas inferior a 9 m³ |  |  |  |  |  |  |
+
+|  | Automóveis equipados para |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | propulsão, simultaneamente, com |  |  |  |  |  |  |
+|  | um motor de pistão alternativo de |  |  |  |  |  |  |
+|  | ignição por centelha (faísca*) e um |  |  |  |  |  |  |
+| 25.0 | motor elétrico, exceto os | 25.025.00 | 8703.40.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | suscetíveis de serem carregados |  |  |  |  |  |  |
+|  | por conexão a uma fonte externa |  |  |  |  |  |  |
+|  | de energia elétrica, o carro celular |  |  |  |  |  |  |
+|  | e o carro funerário |  |  |  |  |  |  |
+|  | Automóveis equipados para |  |  |  |  |  |  |
+|  | propulsão, simultaneamente, com |  |  |  |  |  |  |
+|  | um motor de pistão por |  |  |  |  |  |  |
+|  | compressão (diesel ou semidiesel) |  |  |  |  |  |  |
+| 26.0 | e um motor elétrico, exceto os | 25.026.00 | 8703.50.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | suscetíveis de serem carregados |  |  |  |  |  |  |
+|  | por conexão a uma fonte externa |  |  |  |  |  |  |
+|  | de energia elétrica, exceto o carro |  |  |  |  |  |  |
+|  | celular e o carro funerário |  |  |  |  |  |  |
+|  | Automóveis equipados para |  |  |  |  |  |  |
+|  | propulsão, simultaneamente, com |  |  |  |  |  |  |
+|  | um motor de pistão alternativo de |  |  |  |  |  |  |
+|  | ignição por centelha (faísca*) e um |  |  |  |  |  |  |
+| 27.0 | motor elétrico, suscetíveis de | 25.027.00 | 8703.60.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | serem carregados por conexão a |  |  |  |  |  |  |
+|  | uma fonte externa de energia |  |  |  |  |  |  |
+|  | elétrica, exceto o carro celular e o |  |  |  |  |  |  |
+|  | carro funerário |  |  |  |  |  |  |
+|  | Automóveis equipados para |  |  |  |  |  |  |
+|  | propulsão, simultaneamente, com |  |  |  |  |  |  |
+|  | um motor de pistão alternativo de |  |  |  |  |  |  |
+|  | ignição por centelha (faísca*) e um |  |  |  |  |  |  |
+| 28.0 | motor elétrico, suscetíveis de | 25.028.00 | 8703.70.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | serem carregados por conexão a |  |  |  |  |  |  |
+|  | uma fonte externa de energia |  |  |  |  |  |  |
+|  | elétrica, exceto o carro celular e o |  |  |  |  |  |  |
+|  | carro funerário |  |  |  |  |  |  |
+|  | Outros veículos, equipados |  |  |  |  |  |  |
+| 29.0 | unicamente com motor elétrico | 25.029.00 | 8703.80.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | para propulsão |  |  |  |  |  |  |
+|  | Outros veículos para transportes de |  |  |  |  |  |  |
+|  | mercadorias equipados para |  |  |  |  |  |  |
+|  | propulsão, simultaneamente, com |  |  |  |  |  |  |
+|  | motor de pistão de ignição por |  |  |  |  |  |  |
+|  | compressão (diesel ou semidiesel) |  |  |  |  |  |  |
+|  | e motor elétrico de peso em carga |  |  |  |  |  |  |
+| 30.0 | máxima (bruto) não superior a 5 | 25.030.00 | 8704.41.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | toneladas, exceto caminhão de |  |  |  |  |  |  |
+|  | peso em carga máxima superior a |  |  |  |  |  |  |
+|  | 3,9 toneladas |  |  |  |  |  |  |
+|  | (AC pelo Dec. 27156/22 – efeitos |  |  |  |  |  |  |
+|  | a partir de 1º.08.22 – Conv. ICMS |  |  |  |  |  |  |
+|  | 66/22) |  |  |  |  |  |  |
+|  | Outros veículos para transportes de |  |  |  |  |  |  |
+|  | mercadorias equipados para |  |  |  |  |  |  |
+|  | propulsão, simultaneamente, com |  |  |  |  |  |  |
+|  | motor de pistão de ignição por |  |  |  |  |  |  |
+|  | centelha (faísca) e motor elétrico |  |  |  |  |  |  |
+|  | de peso em carga máxima (bruto) |  |  |  |  |  |  |
+| 31.0 |  | 25.031.00 | 8704.51.00 | 30% | 51,27% | 46,55% | 38,67% |
+|  | não superior a 5 toneladas, exceto |  |  |  |  |  |  |
+|  | caminhão de peso em carga |  |  |  |  |  |  |
+|  | máxima superior a 3,9 toneladas. |  |  |  |  |  |  |
+|  | (AC pelo Dec. 27156/22 – efeitos |  |  |  |  |  |  |
+|  | a partir de 1º.08.22 – Conv. ICMS |  |  |  |  |  |  |
+|  | 66/22) |  |  |  |  |  |  |
 
 TABELA XXV VEÍCULOS DE DUAS E TRÊS RODAS MOTORIZADOS
 
-N. 1
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (CONVÊNIO ICMS 200/17) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Todas 01/01/18
+|  |  |  |  |  | MVA AJUSTADA |  |  | MVA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | MVA |  |  |  |  |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  | CORRIGIDA |
+|  |  |  |  | ORIGINAL | 4% | 7% | 12% |  |
+|  |  |  |  |  |  |  |  | ALCGM |
+|  |  |  |  | 34% 34% | 59,80% 55,93% | 54,81% 51,05% | 46,48% 42,93% |  |
+|  | Motocicletas |  |  |  |  |  |  |  |
+|  | (incluídos os |  |  |  |  |  |  |  |
+|  | ciclomotores) |  |  |  |  |  |  |  |
+|  | e outros ciclos |  |  |  |  |  |  |  |
+|  | equipados |  |  |  |  |  |  |  |
+|  | com motor |  |  |  |  |  |  |  |
+|  | auxiliar, |  |  |  |  |  |  |  |
+|  | mesmo com |  |  |  |  |  |  |  |
+|  | carro lateral, |  |  |  |  |  |  |  |
+|  | exceto os |  |  |  |  |  |  |  |
+| 1.0 |  | 26.001.00 | 8711 |  |  |  |  |  |
+|  | classificados |  |  |  |  |  |  |  |
+|  | no CEST |  |  |  |  |  |  |  |
+|  | 26.001.01; |  |  |  |  |  |  |  |
+|  | carros laterais. |  |  |  |  |  |  |  |
+|  | (NR dada |  |  |  |  |  |  |  |
+|  | pelo Dec. |  |  |  |  |  |  |  |
+|  | 29048/24 – |  |  |  |  |  |  |  |
+|  | efeitos a |  |  |  |  |  |  |  |
+|  | partir de |  |  |  |  |  |  |  |
+|  | 12.01.24) |  |  |  |  |  |  |  |
+|  | Redação anterior: |  |  |  |  |  |  |  |
+|  | Motocicletas |  |  |  |  |  |  |  |
+|  | (incluídos os |  |  |  |  |  |  |  |
+|  | ciclomotores) e |  |  |  |  |  |  |  |
+|  | outros ciclos |  |  |  |  |  |  |  |
+| 1.0 |  | 26.001.00 | 8711 |  |  |  |  |  |
+|  | equipados com |  |  |  |  |  |  |  |
+|  | motor auxiliar, |  |  |  |  |  |  |  |
+|  | mesmo com carro |  |  |  |  |  |  |  |
+|  | lateral; carros |  |  |  |  |  |  |  |
+|  | laterais. |  |  |  |  |  |  |  |
+|  |  |  |  | 34% | 59,80% | 54,81% | 46,48% | 66,46% |
+|  | Bicicletas e |  |  |  |  |  |  |  |
+|  | outros ciclos |  |  |  |  |  |  |  |
+|  | (incluídos os |  |  |  |  |  |  |  |
+|  | triciclos) com |  |  |  |  |  |  |  |
+|  | propulsão de |  |  |  |  |  |  |  |
+|  | motor elétrico |  |  |  |  |  |  |  |
+|  | auxiliar |  |  |  |  |  |  |  |
+| 1.1 |  | 26.001.00 | 8711 |  |  |  |  |  |
+|  | assistido pela |  |  |  |  |  |  |  |
+|  | força humana. |  |  |  |  |  |  |  |
+|  | (AC pelo Dec. |  |  |  |  |  |  |  |
+|  | 29048/24 – |  |  |  |  |  |  |  |
+|  | efeitos a |  |  |  |  |  |  |  |
+|  | partir de |  |  |  |  |  |  |  |
+|  | 01.05.24) |  |  |  |  |  |  |  |
 
 TABELA XXVI VENDA DE MERCADORIAS PELO SISTEMA PORTA A PORTA
 
-N. 1
+|  |  |  |  | MVA | MVA AJUSTADA |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | DESCRIÇÃO | CEST | NCM/SH |  |  |  |  |
+|  |  |  |  | ORIGINAL | 4% | 7% | 12% |
+| 1.0 | Perfumes (extratos). | 28.001.00 | 3303.00.10 | 50% |  |  |  |
+| 2.0 | Águas-de-colônia. | 28.002.00 | 3303.00.20 | 50% |  |  |  |
+| 3.0 | Produtos de maquiagem para os lábios. | 28.003.00 | 3304.10.00 | 50% |  |  |  |
+| 4.0 | Sombra, delineador, lápis para sobrancelhas e rímel. | 28.004.00 | 3304.20.10 | 50% |  |  |  |
+| 5.0 | Outros produtos de maquiagem para os olhos. | 28.005.00 | 3304.20.90 | 50% |  |  |  |
+| 6.0 | Preparações para manicuros e pedicuros. | 28.006.00 | 3304.30.00 | 50% |  |  |  |
+| 7.0 | Pós para maquiagem, incluindo os compactos. | 28.007.00 | 3304.91.00 | 50% |  |  |  |
+| 8.0 | Cremes de beleza, cremes nutritivos e loções tônicas. | 28.008.00 | 3304.99.10 | 50% |  |  |  |
+| 9.0 | Outros produtos de beleza ou de maquiagem preparados e preparações para conservação ou cuidados da pele, exceto as preparações antissolares e os bronzeadores. | 28.009.00 | 3304.99.90 | 50% |  |  |  |
+| 10.0 | Preparações antissolares e os bronzeadores | 28.010.00 | 3304.99.90 | 50% |  |  |  |
+| 11.0 | Xampus para o cabelo. | 28.011.00 | 3305.10.00 | 50% |  |  |  |
+| 12.0 | Preparações para ondulação ou alisamento, permanentes, dos cabelos. | 28.012.00 | 3305.20.00 | 50% |  |  |  |
+| 13.0 | Outras preparações capilares. | 28.013.00 | 3305.90.00 | 50% |  |  |  |
+| 14.0 | Tintura para o cabelo. | 28.014.00 | 3305.90.00 | 50% |  |  |  |
+| 15.0 | Preparações para barbear (antes, durante ou após). | 28.015.00 | 3307.10.00 | 50% |  |  |  |
+| 16.0 | Desodorantes (desodorizantes) corporais líquidos, exceto os classificados no CEST 28.016.01 (NR dada pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19) Redação original: Desodorantes corporais e antiperspirantes, líquidos. | 28.016.00 28.016.00 | 3307.20.10 3307.20.10 | 50% |  |  |  |
+| 16.1 | Loções e óleos desodorantes hidratantes líquidos (AC pelo Dec. | 28.016.01 | 3307.20.10 | 50% |  |  |  |
 
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (CONVÊNIO ICMS 45/99) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Todas (NR dada pelo 01/01/18 Conv. ICMS 49/19, efeitos a partir de 01/06/19: Dec. 23928, de “Nas operações destinadas aos Estados do Acre, 29.05.19 – efeitos a Alagoas, Amapá, Amazonas, Bahia, Ceará, partir de 1º.06.19 – Espírito Santo, Goiás, Maranhão, Mato Grosso, Conv. ICMS 49/19) Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Santa Catarina, São Paulo, Sergipe, Tocantins e ao Distrito Federal na falta do preço de venda ao consumidor constante de tabela estabelecida por órgão competente, a base de cálculo será a prevista na legislação estadual destas unidades federadas.” Redação Original: Todas
+|  | 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16.2 | Antiperspirantes líquidos (AC pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19) | 28.016.02 | 3307.20.10 | 50% |  |  |  |
+| 17.0 | Outros desodorantes (desodorizantes) corporais, exceto os classificados no CEST 28.017.01 (NR dada pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19) Redação original: Outros desodorantes corporais e antiperspirantes. | 28.017.00 28.017.00 | 3307.20.90 3307.20.90 | 50% |  |  |  |
+| 17.1 | Outras loções e óleos desodorantes hidratantes (AC pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19) | 28.017.01 | 3307.20.90 | 50% |  |  |  |
+| 17.2 | Outros antiperspirantes (AC pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Conv. ICMS 130/19) | 28.017.02 | 3307.20.90 | 50% |  |  |  |
+| 18.0 | Outros produtos de perfumaria ou de toucador preparados. | 28.018.00 | 3307.90.00 | 50% |  |  |  |
+| 19.0 | Outras preparações cosméticas | 28.019.00 | 3307.90.00 | 50% |  |  |  |
+| 20.0 | Sabões de toucador em barras, pedaços ou figuras moldados, exceto CEST 28.020.01 (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Sabões de toucador, em barras, pedaços ou figuras moldadas. | 28.020.00 28.020.00 | 3401.11.90 3401.11.90 | 50,00% 50% |  |  |  |
+| 21.0 | Outros sabões, produtos e preparações orgânicos tensoativos, inclusive papel, pastas (ouates), feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes. | 28.021.00 | 3401.19.00 | 50% |  |  |  |
+| 22.0 | Sabões de toucador sob outras formas. | 28.022.00 | 3401.20.10 | 50% |  |  |  |
 
-01/10/99
+| 23.0 | Produtos e preparações orgânicos tensoativos para lavagem da pele, em forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contendo sabão. | 28.023.00 | 3401.30.00 | 50% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 24.0 | Lenços de papel, incluindo os de desmaquiar. | 28.024.00 | 4818.20.00 | 50% |  |  |  |
+| 24.1 | Toalhas de mão. | 28.024.01 | 4818.20.00 | 50% |  |  |  |
+| 25.0 | Apontadores de lápis para maquiagem. | 28.025.00 | 8214.10.00 | 50% |  |  |  |
+| 25.1 | Espátulas, abre-cartas e raspadeiras. | 28.025.01 | 8214.10.00 | 50% |  |  |  |
+| 25.2 | Lâminas de espátulas, de abre-cartas, de raspadeiras e de apontadores de lápis. | 28.025.02 | 8214.10.00 | 50% |  |  |  |
+| 26.0 | Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluindo as limas para unhas). | 28.026.00 | 8214.20.00 | 50% |  |  |  |
+| 27.0 | Escovas e pinceis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas. | 28.027.00 | 9603.29.00 | 50% |  |  |  |
+| 27.1 | Vassouras e escovas, mesmo constituindo partes de máquinas, de aparelhos ou de veículos, vassouras mecânicas de uso manual não motorizadas, pinceis e espanadores, cabeças preparadas para escovas, pinceis e artigos semelhantes, bonecas e rolos para pintura, rodos de borracha ou de matérias flexíveis semelhantes, outros. | 28.027.01 | 9603.29.00 | 50% |  |  |  |
+| 28.0 | Pinceis para aplicação de produtos cosméticos. | 28.028.00 | 9603.30.00 | 50% |  |  |  |
+| 28.1 | Pinceis e escovas, para artistas e pinceis de escrever. | 28.028.01 | 9603.30.00 | 50% |  |  |  |
+| 29.0 | Vaporizadores de toucador, suas armações e cabeças de armações. | 28.029.00 | 9616.10.00 | 50% |  |  |  |
+| 30.0 | Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador. | 28.030.00 | 9616.20.00 | 50% |  |  |  |
 
-TABELA XXVII OPERAÇÕES COM MEDICAMENTOS DE USO HUMANO E OUTROS PRODUTOS FARMACÊUTICOS PARA USO HUMANO OU VETERINÁRIO (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01.01.18 – Prot. ICMS 48/17) (Renumerada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 22.08.18)
+| 31.0 | Malas e maletas de toucador | 28.031.00 | 4202.1 | 50% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 32.0 | Pentes, travessas para cabelo e artigos semelhantes, grampos (alfinetes) para cabelo, pinças (“pinceguiches”), onduladores, bobs (rolos) e artefatos semelhantes para penteados, e suas partes. | 28.032.00 | 9615 | 50% |  |  |  |
+| 33.0 | Mamadeiras (NR dada pelo Dec. 29846/24 – efeitos a partir de 01.11.22 – Conv. ICMS 154/22) Redação anterior: Mamadeiras | 28.033.00 28.033.00 | 3923.30.90 3924.10.00 3924.90.00 4014.90.90 7013 3923.30.00 3924.90.00 3924.10.00 4014.90.9070 10.20.00 | 50% 50% |  |  |  |
+| 34.0 | Chupetas e bicos para mamadeiras e para chupetas. | 28.034.00 | 4014.90.90 | 50% |  |  |  |
+| 35.0 | Outras plantas e partes, para perfumaria, medicina e semelhantes. | 28.035.00 | 1211.90.90 | 50% |  |  |  |
+| 36.0 | Vestuário e seus acessórios, de plásticos, inclusive luvas. | 28.036.00 | 3926.20.00 | 50% |  |  |  |
+| 37.0 | Estatuetas e outros objetos de ornamentação, de plásticos. | 28.037.00 | 3926.40.00 | 50% |  |  |  |
+| 38.0 | Outras obras de plásticos. | 28.038.00 | 3926.90.90 | 50% |  |  |  |
+| 39.0 | Bolsas de folhas de plástico. | 28.039.00 | 4202.22.10 | 50% |  |  |  |
+| 40.0 | Bolsas de matérias têxteis. | 28.040.00 | 4202.22.20 | 50% |  |  |  |
+| 41.0 | Bolsas de outras matérias. | 28.041.00 | 4202.29.00 | 50% |  |  |  |
+| 42.0 | Artigos de bolsos/bolsas, de outras matérias. | 28.042.00 | 4202.39.00 | 50% |  |  |  |
+| 43.0 | Outros artefatos, de folhas de plásticos ou matérias têxteis. | 28.043.00 | 4202.92.00 | 50% |  |  |  |
+| 44.0 | Outros artefatos, de outras matérias. | 28.044.00 | 4202.99.00 | 50% |  |  |  |
+| 45.0 | Caixas e cartonagens, dobráveis, de papel/cartão, não ondulados. | 28.045.00 | 4819.20.00 | 50% |  |  |  |
+| 46.0 | Outros sacos, bolsas e cartuchos, de papel ou cartão. | 28.046.00 | 4819.40.00 | 50% |  |  |  |
+| 47.0 | Etiquetas de papel ou | 28.047.00 | 4821.10.00 | 50% |  |  |  |
 
-N. 1 2
+|  | cartão, impressas. |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 48.0 | Outros impressos publicitários, catálogos comerciais e semelhantes. | 28.048.00 | 4911.10.90 | 50% |  |  |  |
+| 49.0 | Outras meias de malha de outras matérias têxteis. | 28.049.00 | 6115.99.00 | 50% |  |  |  |
+| 50.0 | Outros acessórios confeccionados, de vestuário. | 28.050.00 | 6217.10.00 | 50% |  |  |  |
+| 51.0 | Roupas de toucador/cozinha, de tecidos atoalhados de algodão. | 28.051.00 | 6302.60.00 | 50% |  |  |  |
+| 52.0 | Outros artefatos têxteis confeccionados. | 28.052.00 | 6307.90.90 | 50% |  |  |  |
+| 53.0 | Chapeus e outros artefatos de outras matérias, exceto de malha. | 28.053.00 | 6506.99.00 | 50% |  |  |  |
+| 54.0 | Artigos para outras festas, carnaval ou outros divertimentos. | 28.054.00 | 9505.90.00 | 50% |  |  |  |
+| 55.0 | Produtos destinados à higiene bucal. | 28.055.00 | Capítulo 33 | 50% |  |  |  |
+| 56.0 | Outros produtos cosméticos e de higiene pessoal não relacionados em outros itens desta tabela. | 28.056.00 | Capítulos 33 e 34 | 50% |  |  |  |
+| 57.0 | Outros artigos destinados a cuidados pessoais não relacionados em outros itens desta tabela. | 28.057.00 | Capítulos 14, 39, 40, 44, 48, 63, 64, 65, 67, 70, 82, 90 e 96 | 50% |  |  |  |
+| 58.0 | Acessórios (por exemplo, bijuterias, relógios, óculos de sol, bolsas, mochilas, frasqueiras, carteiras, porta- cartões, porta-documentos, porta-celulares e embalagens presenteáveis (por exemplo, caixinhas de papel), entre outros itens assemelhados). | 28.058.00 | Capítulos 39, 42, 48, 52, 61, 71, 83, 90 e 91 | 50% |  |  |  |
+| 59.0 | Vestuário e seus acessórios, calçados, polainas e artefatos semelhantes, e suas partes. | 28.059.00 | Capítulos 61, 62 e 64 | 50% |  |  |  |
+| 60.0 | Outros artigos de vestuário em geral, exceto os relacionados no item anterior. | 28.060.00 | Capítulos 42, 52, 55, 58, 63 e 65 | 50% |  |  |  |
 
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 48/17) UNIDADE DA EFEITOS A OBS.: FEDERAÇÃO PARTIR DE Paraná 01/01/18 Rondônia 01/01/18
+| 61.0 | Artigos de casa. | 28.061.00 | Capítulos 39, 40, 52, 56, 62, 63, 66, 69, 70, 73, 76, 82, 83, 84, 91, 94 e 96 | 50% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 62.0 | Produtos das indústrias alimentares e bebidas. | 28.062.00 | Capítulos 13 e 15 a 23 | 50% |  |  |  |
+| 63.0 | Produtos de limpeza e conservação doméstica. | 28.063.00 | Capítulos 22, 27, 28, 29, 33, 34, 35, 38, 39, 63, 68, 73, 84, 85 e 96 | 50% |  |  |  |
+| 64.0 | Artigos infantis. | 28.064.00 | Capítulos 39, 49, 95, 96 | 50% |  |  |  |
+| 999.0 | Outros produtos comercializados pelo sistema de marketing direto porta a porta a consumidor final não relacionados em outros itens desta Tabela. | 28.999.00 |  | 50% |  |  |  |
+
+PARTE 3 SIGNATÁRIOS DE CONVÊNIOS E PROTOCOLOS EM RELAÇÃO ÀS TABELAS DA PARTE 2
+
+TABELA IV CERVEJAS, CHOPES, REFRIGERANTES, ÁGUAS E OUTRAS BEBIDAS
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (PROTOCOLO ICMS 11/91) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Acre (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 19/18) Redação Anterior: Acre |  |  | 01/06/91 01/06/91 |  |  | Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado do Acre, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+| 2 | Alagoas |  |  | 18/02/97 |  |  |  |  |
+| 3 | Amapá |  |  | 01/11/92 |  |  |  |  |
+| 4 | Amazonas |  |  | 01/02/00 |  |  | Nas operações destinadas ao Estado do Amazonas, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+| 5 | Bahia |  |  | 01/06/91 |  |  | Nas operações destinadas ao Estado da Bahia, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+| 6 | Ceará |  |  | 06/02/04 |  |  |  |  |
+
+| 7 | Distrito Federal | 01/01/93 |  |
+| --- | --- | --- | --- |
+| 8 | Espírito Santo | 01/06/91 |  |
+| 9 | Goiás (NR dada pelo Dec. 26360/21 – efeitos a partir de 1º.06.2021 – Prot. ICMS 25/21) Goiás | 01/09/97 01/07/97 | Protocolo ICMS 25/21, efeitos a partir de 1° de junho de 2021: Nas operações destinadas ao Estado de Goiás, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+| 10 | Mato Grosso (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 84/19) Redação original: Mato Grosso | 01/06/91 01/06/91 | Protocolo ICMS 84/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Mato Grosso, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+| 11 | Mato Grosso do Sul | 01/06/91 |  |
+| 12 | Maranhão | 01/02/00 |  |
+| 13 | Minas Gerais (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.09.18 – Prot. ICMS 36/18) Redação original: Minas Gerais | 01/06/91 01/06/91 | Protocolo 36/18, efeitos a partir de 01/09/2018: Nas operações destinadas ao Estado de Minas Gerais, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Protocolo ICMS n. 75, de 14 de dezembro de 2007: deixam de ser aplicadas para Minas Gerais as disposições relativas às operações com água mineral. |
+| 14 | Pará | 01/01/92 |  |
+| 15 | Paraíba | 20/12/96 |  |
+| 16 | Paraná (NR dada pelo Dec. 26363/21 – efeitos a partir de 1º.04.21 – Prot. ICMS 12/21) Paraná (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 19/18) Redação original: Paraná | 01/06/91 01/06/91 01/06/91 | Protocolo ICMS 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna. Despacho 22, de 8 de abril de 2020: Denúncia, parcial, pelo Estado do Paraná, do Protocolo ICMS 11/91, efeitos a partir de 1°/04/2020. Protocolo ICMS 12/21, efeitos a partir de 1°/04/2021: Fica o Estado do Paraná incluído nas disposições do Protocolo ICMS 11/91, de 21 de maio de 1991, em relação às operações com água mineral. Redação original: Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+| 17 | Pernambuco (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.09.18 – Prot. ICMS 36/18) Redação original: Pernambuco | 01/06/91 01/07/96 | Protocolo 36/18, efeitos a partir de 01/09/2018: Nas operações destinadas ao Estado do Pernambuco, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+
+| 18 | Piauí | 01/07/99 |  |
+| --- | --- | --- | --- |
+| 19 | Rio de Janeiro | 01/06/91 |  |
+| 20 | Rio Grande do Norte | 01/01/04 |  |
+| 21 | Rio Grande do Sul (NR dada pelo Dec. 25526, de 06.11.2020 – efeitos a partir de 1º.06.20 – Prot. ICMS 03/20) Redação anterior: Rio Grande do Sul (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 19/18) Redação original: Rio Grande do Sul | 01/06/91 01/06/91 01/06/91 | Protocolo 19/18, efeitos a partir de 1°/06/2018: Nas operações destinadas ao estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Protocolo 03/20, efeitos a partir de 1°/06/2020: As disposições do Protocolo ICMS 11/91, de 21 de maio de 1991, não se aplicam às operações com água mineral, potável ou natural, em embalagem plástica retornável com volume igual ou superior a 20 (vinte) litros destinadas ao estado do Rio Grande do Sul. Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+| 22 22 | Rondônia (NR dada pelo Dec. 28385/23 – efeitos a partir de 1º.10.23) Redação original: RONDÔNIA | 1°/05/1995 01/05/95 | As disposições do Protocolo ICMS 11/91, de 21 de maio de 1991, se aplicam exclusivamente, em relação às mercadorias classificadas na posição 2203 da Nomenclatura Brasileira de Mercadorias, Sistema Harmonização - NBM/SH. |
+| 23 | Roraima | 01/05/00 |  |
+| 24 | Santa Catarina (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Prot. ICMS 84/19) Redação anterior: Santa Catarina (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 19/18) Redação original: Santa Catarina | 01/06/91 01/06/91 01/06/91 | Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado de Santa Catarina, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Protocolo ICMS 84/19, efeitos a partir de 1º de março de 2020: Fica o Estado de Santa Catarina excluído em relação às operações com água mineral ou potável. Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado de Santa Catarina, a MVA- ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+
+| 25 | São Paulo (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 19/18) Redação Anterior: São Paulo | 01/06/91 01/06/91 | Protocolo 19/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado de São Paulo, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+| --- | --- | --- | --- |
+| 26 | Sergipe | 01/07/04 |  |
+| 27 | Tocantins | 01/07/97 |  |
+| TABELA V |  |  |  |
+| CIGARROS E OUTROS PRODUTOS DERIVADOS DO FUMO |  |  |  |
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (CONVÊNIO ICMS 111/17) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Todas |  |  | 01/01/18 |  |  |  |  |
+
+TABELA VI CIMENTOS
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (PROTOCOLO ICM 11/85) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Acre |  |  | 01/07/89 |  |  |  |  |
+| 2 | Alagoas |  |  | 01/01/88 |  |  |  |  |
+| 3 | Amapá |  |  | 01/08/92 |  |  |  |  |
+| 4 | Bahia |  |  | 01/09/85 |  |  |  |  |
+| 5 | Ceará |  |  | 01/01/88 |  |  |  |  |
+| 6 | Distrito Federal |  |  | 01/11/02 |  |  |  |  |
+| 7 | Espírito Santo |  |  | 01/09/85 |  |  |  |  |
+| 8 | Goiás |  |  | 01/05/03 |  |  |  |  |
+| 9 | Maranhão |  |  | 01/11/97 |  |  |  |  |
+| 10 | Mato Grosso (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 19/20) Redação original: Mato Grosso |  |  | 01/11/97 01/11/97 |  |  | Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado do Mato Grosso, a MVA-ST a ser aplicada é a prevista na sua legislação interna. |  |
+| 11 | Mato Grosso do Sul |  |  | 01/11/85 |  |  |  |  |
+| 12 | Minas Gerais |  |  | 01/09/85 |  |  |  |  |
+| 13 | Pará |  |  | 01/01/92 |  |  |  |  |
+| 14 | Paraíba |  |  | 01/06/86 |  |  |  |  |
+| 15 | Paraná (NR dada pelo Dec. |  |  | 01/09/85 |  |  | Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado do |  |
+
+|  | 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 19/20) Redação original: Paraná | 01/09/85 | Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna. |
+| --- | --- | --- | --- |
+| 16 | Pernambuco | 01/11/97 |  |
+| 17 | Piauí | 01/11/97 |  |
+| 18 | Rio de Janeiro | 01/09/85 |  |
+| 19 | Rio Grande do Norte | 01/11/97 |  |
+| 20 | Rio Grande do Sul (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 19/20) Redação original: Rio Grande do Sul | 17/12/85 17/12/85 | Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna. |
+| 21 | RONDÔNIA | 01/08/87 |  |
+| 22 | Roraima | 01/11/97 |  |
+| 23 | Santa Catarina (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 19/20) Redação original: Santa Catarina | 01/11/92 01/11/92 | Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Santa Catarina, a MVA-ST a ser aplicada é a prevista na sua legislação interna. |
+| 24 | São Paulo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 19/20) Redação original: São Paulo | 01/09/85 01/09/85 | Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de São Paulo, a MVA-ST a ser aplicada é a prevista na sua legislação interna |
+| 25 | Sergipe (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 19/20) Redação original: Sergipe | 01/01/88 01/01/88 | Protocolo ICMS 19/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Sergipe, a MVA-ST a ser aplicada é a prevista na sua legislação interna. |
+| 26 | Tocantins | 01/11/97 |  |
+
+|  | UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | (PROTOCOLO ICMS 50/17) |  |  |  |  |  |  |  |  |
+| N. |  |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 |  | Acre |  |  | 01/01/18 |  |  |  |  |
+| 2 |  | Amapá |  |  | 01/01/18 |  |  |  |  |
+| 3 |  | Amazonas |  |  | 01/01/18 |  |  |  |  |
+| 4 |  | Distrito Federal |  |  | 01/01/18 |  |  |  |  |
+| 5 |  | Goiás |  |  | 01/01/18 |  |  |  |  |
+
+| 6 | Maranhão | 01/01/18 |  |
+| --- | --- | --- | --- |
+| 7 | Mato Grosso | 01/01/18 |  |
+| 8 | Pará | 01/01/18 |  |
+| 9 | RONDÕNIA | 01/01/18 |  |
+
+TABELA X LÂMPADAS, REATORES E “STARTER”
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (PROTOCOLO ICM 17/85) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Acre |  |  | 01/10/00 |  |  |  |  |
+| 2 | Alagoas |  |  | 01/09/00 |  |  |  |  |
+| 3 | Amapá |  |  | 01/06/99 |  |  |  |  |
+| 4 | Amazonas |  |  | 01/09/85 |  |  |  |  |
+| 5 | Bahia |  |  | 01/08/97 |  |  |  |  |
+| 6 | Ceará |  |  | 01/07/96 |  |  |  |  |
+| 7 | Distrito Federal |  |  | 01/01/03 |  |  |  |  |
+| 8 | Espírito Santo |  |  | 01/09/98 |  |  |  |  |
+| 9 | Goiás |  |  | 01/10/01 |  |  |  |  |
+| 10 | Maranhão |  |  | 01/01/00 |  |  |  |  |
+| 11 | Mato Grosso (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 95/19) Redação original: Mato Grosso |  |  | 01/09/00 01/09/00 |  |  | Protocolo ICMS 95/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Mato Grosso, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+| 12 | Mato Grosso do Sul |  |  | 01/11/85 |  |  |  |  |
+| 13 | Minas Gerais |  |  | 01/07/98 |  |  | Nas operações com as mercadorias relacionadas neste capítulo destinadas a Minas Gerais, a MVA- ST original a ser aplicada é a prevista em sua legislação tributária interna. (Protocolo ICM 17/85, cláusula terceira, § 5º) |  |
+| 14 | Pará |  |  | 01/01/92 |  |  |  |  |
+| 15 | Paraíba |  |  | 01/06/86 |  |  |  |  |
+| 16 | Paraná (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 20/18) Redação original: Paraná |  |  | 01/01/09 01/01/09 |  |  | Protocolo 20/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+| 17 | Pernambuco (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.10.18 – Prot. ICMS |  |  | 01/06/01 |  |  | Protocolo 37/18, efeitos a partir de 01/09/2018: Nas operações destinadas ao Estado do Pernambuco, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+
+|  | 37/18) Redação Anterior: Pernambuco | 01/06/01 |  |
+| --- | --- | --- | --- |
+| 18 | Piauí | 01/07/00 |  |
+| 19 | Rio de Janeiro | 01/09/85 |  |
+| 20 | Rio Grande do Norte | 01/02/01 |  |
+| 21 | Rio Grande do Sul | 01/06/99 | Fica o Estado do Rio Grande do Sul excluído da substituição tributária nas operações com reator, classificado na posição 8504.10.00 NCM/SH. (Protocolo ICM 17/85, cláusula primeira, § 3º) Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Rio Grande do Sul, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna. (Protocolo ICM 17/85, cláusula terceira, § 5º) |
+| 22 | RONDÔNIA | 01/06/99 |  |
+| 23 | Roraima | 01/09/00 |  |
+| 24 | Santa Catarina | 01/06/08 |  |
+| 25 | São Paulo (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.06.18 - Prot. ICMS 20/18) Redação Anterior: São Paulo | 01/09/85 01/09/85 | Protocolo 20/18, efeitos a partir de 01/06/2018: Nas operações destinadas ao Estado de São Paulo, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Despacho n. 129 de 13/07/12: nas operações com as mercadorias relacionadas neste capítulo destinadas a São Paulo, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna. (Protocolo ICM 17/85, cláusula terceira, § 5º) |
+| 26 | Sergipe | 01/08/97 |  |
+| 27 | Tocantins | 01/01/00 |  |
+
+TABELA XI MATERIAIS DE CONSTRUÇÃO, ACABAMENTO, BRICOLAGEM OU ADORNO
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (PROTOCOLO ICMS 85/11) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Acre |  |  | Ato do Poder Executivo |  |  |  |  |
+| 2 | Amapá |  |  | 01/11/11 |  |  |  |  |
+| 3 | Distrito Federal |  |  | Ato do Poder Executivo |  |  |  |  |
+| 4 | Goiás |  |  | 01/01/12 |  |  |  |  |
+| 5 | Mato Grosso (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 82/19) Redação original: Mato |  |  | Ato do Poder Executivo |  |  | Nas operações destinadas ao Estado do Mato Grosso, a MVA a ser aplicada é a prevista em sua legislação interna, para os produtos mencionados no Anexo Único deste protocolo. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020) |  |
+
+| 5 | Grosso | Ato do Poder Executivo |  |
+| --- | --- | --- | --- |
+| 6 6 | Mato Grosso do Sul (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 82/19) Redação original: Mato Grosso do Sul | Ato do Poder Executivo Ato do Poder Executivo | O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados no Estado do Mato Grosso do Sul. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020) |
+| 7 | Minas Gerais | Ato do Poder Executivo |  |
+| 8 | Paraíba | Ato do Poder Executivo |  |
+| 9 | Paraná (NR dada pelo Dec. 24379/19 – efeitos a partir de 1º.09.19 – Prot. ICMS 27/19) Redação Original: Paraná | Ato do Poder Executivo Ato do Poder Executivo | Nas operações destinadas ao Estado do Paraná, a MVA a ser aplicada é a prevista em sua legislação interna, para os produtos mencionados no Anexo Único deste protocolo. (Protocolo ICMS 27/19, efeitos a partir de 01/09/2019) |
+| 10 10 | Pernambuco (NR dada pelo Dec. 24970/2020 – efeitos a partir de 1º.02.20 – Prot. ICMS 82/19) Redação original: Pernambuco | Ato do Poder Executivo Ato do Poder Executivo | O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados no Estado de Pernambuco. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020) |
+| 11 | Rio de Janeiro | Ato do Poder Executivo |  |
+| 12 12 | Rio Grande do Sul (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 82/19) Redação original: Rio Grande do Sul | Ato do Poder Executivo Ato do Poder Executivo | O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados no Estado Rio Grande do Sul. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020) |
+| 13 13 | RONDÔNIA (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 82/19) Redação original: RONDÔNIA | Ato do Poder Executivo Ato do Poder Executivo | O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados no Estado de Rondônia. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020) |
+| 14 | Sergipe | Ato do Poder Executivo |  |
+| 15 | Rio Grande do Norte (AC pelo Dec. 24970/20 – efeitos a partir de 1º.02.2020 – Prot. ICMS 82/19) | Ato do Poder Executivo | O disposto neste protocolo não se aplica às operações interestaduais com destino a estabelecimento de contribuintes localizados nos Estados do Rio Grande do Norte. (Prot. ICMS 82/19, efeitos a partir de 01/02/2020) |
+
+TABELA XIII MATERIAIS ELÉTRICOS
+
+|  | UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | (PROTOCOLO ICMS 84/11) |  |  |  |  |  |  |  |  |
+| N. |  |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 |  | Acre |  |  | Ato do Poder Executivo |  |  |  |  |
+| 2 |  | Amapá |  |  | 01/11/11 |  |  |  |  |
+| 3 |  | Distrito Federal |  |  | Ato do Poder Executivo |  |  |  |  |
+| 4 |  | Goiás |  |  | 01/01/12 |  |  | Denúncia a partir de 01/01/17 - Despacho n. 182, de 27/12/17 |  |
+| 5 |  | Mato Grosso (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: Mato Grosso |  |  | Ato do Poder Executivo Ato do Poder Executivo |  |  | Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Mato Grosso, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna. |  |
+| 6 |  | Mato Grosso do Sul (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: Mato Grosso do Sul |  |  | Ato do Poder Executivo Ato do Poder Executivo |  |  | Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Mato Grosso do Sul, a MVA- ST original a ser aplicada é a prevista em sua legislação tributária interna. |  |
+| 7 |  | Minas Gerais |  |  | Ato do Poder Executivo |  |  |  |  |
+| 8 |  | Paraíba |  |  | Ato do Poder Executivo |  |  |  |  |
+| 9 |  | Paraná (NR dada pelo Dec. 24970, de 22.04.20 – efeitos a partir de 1º.02.20 - Prot. ICMS 97/19) Redação original: Paraná |  |  | Ato do Poder Executivo Ato do Poder Executivo |  |  | Protocolo ICMS 97/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Rio de Janeiro, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+| 10 |  | Pernambuco (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.07.18 - Prot. ICMS 21/18) Redação original: Pernambuco |  |  | Ato do Poder Executivo Ato do Poder Executivo |  |  | Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Pernambuco, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna. |  |
+| 11 |  | Rio de Janeiro (NR dada pelo Dec. 24970, de 22.04.20 – efeitos a partir de 1º.02.20 - Prot. ICMS 97/19) |  |  | Ato do Poder Executivo Ato do Poder Executivo |  |  | Protocolo ICMS 97/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Rio de Janeiro, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+
+|  | Rio de Janeiro |  |  |
+| --- | --- | --- | --- |
+| 12 | Rio Grande do Norte (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: Rio Grande do Norte | Ato do Poder Executivo Ato do Poder Executivo | Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Rio Grande do Norte, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna. |
+| 13 | Rio Grande do Sul (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: Rio Grande do Sul | Ato do Poder Executivo Ato do Poder Executivo | Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas ao Rio Grande do Sul, a MVA- ST original a ser aplicada é a prevista em sua legislação tributária interna. |
+| 14 | RONDÔNIA (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: RONDÔNIA | Ato do Poder Executivo Ato do Poder Executivo | Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas a RONDÔNIA, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna. |
+| 15 | Sergipe (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.07.18 - Prot. ICMS 21/18) Redação Anterior: Sergipe | Ato do Poder Executivo Ato do Poder Executivo | Prot. ICMS 21/18, efeitos a partir de 01.07.18. Nas operações com as mercadorias relacionadas neste capítulo destinadas a Sergipe, a MVA-ST original a ser aplicada é a prevista em sua legislação tributária interna. |
+
+TABELA XVI PNEUMÁTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA (NR dada pelo Dec. 28385/23 – efeitos a partir de 1º.09.23 – Conv. ICMS 106/23)
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (CONVÊNIO ICMS 102/17) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Demais Estados |  |  | 1°/01/18 |  |  | Exceto os classificados nos CEST 16.005.00, 16.006.00, 16.007.01 e 16.009.00. |  |
+| 2 | Rondônia |  |  | 1°/09/23 |  |  | Exceto os classificados nos CEST 16.001.00, 16.002.00, 16.004.00, 16.006.00, 16.007.00 e 16.008.00. |  |
+
+Redação anterior: TABELA XVI
+
+PNEUMÁTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (CONVÊNIO ICMS 102/17) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A PARTIR |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | DE |  |  |  |
+| 1 | Todas |  |  | 01/01/18 |  |  | Exceto os classificados nos CEST 16.005.00, 16.006.00, 16.007.01 e 16.009.00. |  |
+
+TABELA XVII PRODUTOS ALIMENTÍCIOS
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (PROTOCOLO ICMS 28/93) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Mato Grosso |  |  | 01/10/93 |  |  |  |  |
+| 2 | Mato Grosso do Sul |  |  | 01/10/93 |  |  |  |  |
+| 3 | Paraná |  |  | 01/10/93 |  |  |  |  |
+| 4 | RONDÔNIA |  |  | 01/10/93 |  |  |  |  |
+
+TABELA XIX PRODUTOS DE PERFUMARIA E DE HIGIENE PESSOAL E COSMÉTICOS
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (PROTOCOLO ICM 16/85) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Acre |  |  | 01/10/00 |  |  |  |  |
+| 2 | Alagoas |  |  | 01/09/00 |  |  |  |  |
+| 3 | Amapá |  |  | 01/06/99 |  |  |  |  |
+| 4 | Amazonas |  |  | 01/09/85 |  |  |  |  |
+| 5 | Bahia |  |  | 01/08/97 |  |  |  |  |
+| 6 | Ceará |  |  | 01/08/97 |  |  |  |  |
+| 7 | Distrito Federal |  |  | 01/01/03 |  |  |  |  |
+| 8 | Espírito Santo |  |  | 01/09/98 |  |  |  |  |
+| 9 | Goiás |  |  | 01/08/01 |  |  |  |  |
+| 10 | Maranhão |  |  | 01/01/00 |  |  |  |  |
+| 11 | Mato Grosso |  |  | 01/09/00 |  |  |  |  |
+| 12 | Mato Grosso do Sul |  |  | 01/11/85 |  |  |  |  |
+| 13 | Minas Gerais (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 20/20) Redação original: Minas Gerais |  |  | 01/07/98 01/07/98 |  |  | Protocolo ICMS 20/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Minas Gerais, a MVA-ST a ser aplicada é a prevista na sua legislação interna. |  |
+| 14 | Pará |  |  | 01/01/92 |  |  |  |  |
+| 15 | Paraíba |  |  | 01/06/86 |  |  |  |  |
+| 16 | Paraná (NR dada pelo Dec. 25526/20 – efeitos a |  |  | 01/01/09 |  |  | Protocolo ICMS 20/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado do Paraná, a MVA-ST a ser aplicada é a prevista na |  |
+
+|  | partir de 1º.10.2020 - Prot. ICMS 20/20) Redação original: Paraná | 01/01/09 | sua legislação interna. |
+| --- | --- | --- | --- |
+| 17 | Pernambuco | 01/06/01 |  |
+| 18 | Piauí | 01/07/00 |  |
+| 19 | Rio de Janeiro | 01/09/85 |  |
+| 20 | Rio Grande do Norte | 01/02/01 |  |
+| 21 | Rio Grande do Sul (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 20/20) Redação original: Rio Grande do Sul | 01/06/99 01/06/99 | Protocolo ICMS 20/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna. |
+| 22 | RONDÔNIA | 01/06/99 |  |
+| 23 | Roraima | 01/09/00 |  |
+| 24 | Santa Catarina (NR dada pelo Dec. 26363/21 – efeitos a partir de 1º.03.21 - Prot. ICMS 08/21) Redação anterior: Santa Catarina (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 - Prot. ICMS 20/20) Redação original: Santa Catarina | 01/06/08 01/06/08 01/06/08 | Protocolo ICMS 20/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Santa Catarina, a MVA-ST a ser aplicada é a prevista na sua legislação interna. Protocolo ICMS 08/21, efeitos a partir de 1°/03/2021: Fica o Estado de Santa Catarina excluído do Protocolo ICMS 16/85, de 25 de julho de 1985. Protocolo ICMS 20/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Santa Catarina, a MVA- ST a ser aplicada é a prevista na sua legislação interna. |
+| 25 | São Paulo | 01/09/85 |  |
+| 26 | Sergipe | 01/08/97 |  |
+| 27 | Tocantins | 01/01/00 |  |
+
+TABELA XX PRODUTOS ELETRÔNICOS, ELETROELETRÔNICOS E ELETRODOMÉSTICOS
+
+REVOGADA PELO DEC. 27919/23 – EFEITOS A PARTIR DE 1º.03.23.
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (CONVÊNIO ICMS 213/17) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A PARTIR |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | DE |  |  |  |
+| 1 | Acre |  |  | 01/01/18 |  |  |  |  |
+| 2 | Alagoas |  |  | 01/01/18 |  |  |  |  |
+| 3 | Amapá |  |  | 01/01/18 |  |  |  |  |
+| 4 | Bahia |  |  | 01/01/18 |  |  |  |  |
+| 5 | Ceará |  |  | 01/01/18 |  |  |  |  |
+| 6 | Espírito Santo |  |  | 01/01/18 |  |  |  |  |
+| 7 | Goiás |  |  | 01/01/18 |  |  |  |  |
+| 8 | Maranhão |  |  | 01/01/18 |  |  |  |  |
+| 9 | Mato Grosso |  |  | 01/01/18 |  |  |  |  |
+
+| 10 | Mato Grosso do Sul | 01/01/18 |  |
+| --- | --- | --- | --- |
+| 11 | Minas Gerais | 01/01/18 |  |
+| 12 | Pará | 01/01/18 |  |
+| 13 | Paraíba | 01/01/18 |  |
+| 14 | Paraná | 01/01/18 |  |
+| 15 | Piauí | 01/01/18 |  |
+| 16 | Rio de Janeiro | 01/01/18 |  |
+| 17 | Rio Grande do Norte (NR dada pelo Dec. 25095/20 – efeitos a partir de 1º.05.2020 – Conv. ICMS 24/20) Redação original: Rio Grande do Norte | 01/01/18 01/01/18 | Exclusão: Convênio ICMS 24/20. efeitos a partir de 1°/05/2020 |
+| 18 | Rio Grande do Sul | 01/01/18 |  |
+| 19 | RONDÔNIA | 01/01/18 |  |
+| 20 | Santa Catarina | 01/01/18 |  |
+| 21 | Sergipe | 01/01/18 |  |
+| 22 | Tocantins | 01/01/18 |  |
+
+TABELA XXI RAÇÕES PARA ANIMAIS DOMÉSTICOS REVOGADA PELO DEC. 27547/22 – EFEITOS A PARTIR DE 1º.11.22 (Prot. ICMS 70/22)
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (PROTOCOLO ICMS 26/04) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A PARTIR |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | DE |  |  |  |
+| 1 | Acre (NR dada pelo Dec. 26821/22 – efeitos a partir de 1º.09.21) Redação original: Acre |  |  | 01/10/04 01/10/04 |  |  | Protocolo ICMS 35/21, efeitos a partir de 1°/09/21: Nas operações destinadas ao estado do Acre, a base de cálculo será a prevista em sua legislação interna. |  |
+| 2 | Alagoas |  |  | 01/08/04 |  |  |  |  |
+| 3 | Amapá |  |  | 01/08/04 |  |  |  |  |
+| 4 | Amazonas |  |  | 01/10/04 |  |  |  |  |
+| 5 | Bahia |  |  | 01/11/08 |  |  |  |  |
+| 6 | Ceará (NR dada pelo Dec. 26821/22 – efeitos a partir de 1º.09.21) Redação original: Ceará |  |  | 01/08/04 01/08/04 |  |  | Protocolo ICMS 35/21, efeitos a partir de 1°/09/21: Nas operações destinadas ao estado do Ceará, a base de cálculo será a prevista em sua legislação interna. |  |
+| 7 | Distrito Federal |  |  | 01/08/04 |  |  |  |  |
+| 8 | Espírito Santo |  |  | 01/08/04 |  |  |  |  |
+| 9 | Goiás |  |  | 01/09/11 |  |  | Denúncia a partir de 01/01/17, Despacho 182/17. |  |
+| 10 | Maranhão |  |  | 01/08/04 |  |  |  |  |
+| 11 | Mato Grosso (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 -Prot. ICMS 85/19) Redação original: Mato Grosso |  |  | 01/08/04 01/08/04 |  |  | Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Mato Grosso, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Nas operações destinadas a Mato Grosso, os critérios para apuração da base de cálculo do ICMS/ST são os previstos na sua legislação. |  |
+| 12 | Mato Grosso do Sul |  |  | 01/08/04 |  |  |  |  |
+| 13 | Minas Gerais |  |  | 01/08/04 |  |  |  |  |
+| 14 | Pará |  |  | 01/08/04 |  |  |  |  |
+| 15 | Paraíba (NR dada pelo Dec. 26821/22 – efeitos a partir |  |  | 01/08/04 |  |  | Protocolo ICMS 35/21, efeitos a partir de 1°/09/21: Nas operações destinadas ao estado da Paraíba, a base de cálculo |  |
+
+|  | de 1º.09.21) Redação original: Paraíba | 01/08/04 | será a prevista em sua legislação interna. |  |
+| --- | --- | --- | --- | --- |
+| 16 | Paraná (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 -Prot. ICMS 85/19) Redação original: Paraná | 01/01/08 01/01/08 | Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. A base de cálculo será a prevista em suas legislações internas para os produtos mencionados na cláusula primeira. |  |
+| 17 | Pernambuco (NR dada pelo Dec. 26821/22 – efeitos a partir de 1º.09.21) Redação original: Pernambuco | 01/08/04 01/08/04 | Protocolo ICMS 35/21, efeitos a partir de 1°/09/21: Nas operações destinadas ao estado do Pernambuco, a base de cálculo será a prevista em sua legislação interna. |  |
+| 18 | Piauí | 01/08/04 |  |  |
+| 19 | Rio de Janeiro | 01/08/04 |  |  |
+| 20 | Rio Grande do Norte | 01/08/04 |  |  |
+| 21 | Rio Grande do Sul (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 -Prot. ICMS 85/19) Redação original: Rio Grande do Sul | 01/01/08 01/01/08 | Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Rio Grande do Sul, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+| 22 | RONDÔNIA | 01/08/04 |  | A base de cálculo será a prevista em suas legislações internas |
+|  |  |  |  | para os produtos mencionados na cláusula primeira. |
+| 23 | Roraima | 01/10/04 |  |  |
+| 24 | Santa Catarina (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Prot. ICMS 85/19) Redação original: Santa Catarina | 01/04/08 01/04/08 | Protocolo ICMS 85/19, efeitos a partir de 1º de março de 2020: Fica o Estado de Santa Catarina excluído das disposições deste protocolo. |  |
+| 25 | São Paulo (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Prot. ICMS 85/19) Redação original: São Paulo | 01/05/08 01/05/08 | Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado de São Paulo, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. Despacho n. 129 de 13/07/12: nas operações destinadas a São Paulo, os critérios para apuração da base de cálculo do ICMS/ST são os previstos na sua legislação. |  |
+| 26 | Sergipe (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Prot. ICMS 85/19) Redação original: Sergipe | 01/08/04 01/08/04 | Protocolo ICMS 85/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado de Sergipe, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |  |
+| 27 | Tocantins | 01/08/04 |  |  |
+| TABELA XXII |  |  |  |  |
+| SORVETES E PREPARADOS PARA FABRICAÇÃO DE SORVETES EM MÁQUINAS |  |  |  |  |
+
+| TABELA ÚNICA - UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (PROTOCOLO ICMS 20/05) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+
+| 1 | Acre | 01/07/13 |  |
+| --- | --- | --- | --- |
+| 2 | Alagoas | 01/01/06 |  |
+| 3 | Amapá | 01/11/05 |  |
+| 4 | Amazonas | 01/09/08 |  |
+| 5 | Bahia (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.10.18 - Prot. ICMS 38/18) Redação Anterior: Bahia | 01/05/07 01/05/07 | Protocolo 38/18, efeitos a partir de 01/10/2018: As disposições desse protocolo não se aplicam às operações interestaduais com bens e mercadorias classificados no CEST 23.002.00, quando tiverem como origem ou destino o Estado da Bahia. |
+| 6 | Distrito Federal | 01/11/05 |  |
+| 7 | Espírito Santo | 01/11/05 |  |
+| 8 | Maranhão | 01/01/14 |  |
+| 9 | Mato Grosso (NR dada pelo Dec. 24970, de 22.04.2020 – efeitos a partir de 1º.02.20 - Prot. ICMS 96/19) Redação original: Mato Grosso | 01/06/08 01/06/08 | Protocolo ICMS 96/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Mato Grosso, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+| 10 | Mato Grosso do Sul | 01/05/06 |  |
+| 11 | Minas Gerais (NR dada pelo Dec. 24970, de 22.04.2020 – efeitos a partir de 1º.02.20 - Prot. ICMS 96/19) Redação original: Minas Gerais | 01/09/05 01/09/05 | Protocolo ICMS 96/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado de Minas Gerais, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+| 12 | Pará | 01/10/12 |  |
+| 13 | Paraíba | 01/11/05 |  |
+| 14 | Paraná (NR dada pelo Dec. 24970, de 22.04.2020 – efeitos a partir de 1º.02.20 - Prot. ICMS 96/19) Redação original: Paraná | 01/09/05 01/09/05 | Protocolo ICMS 96/19, efeitos a partir de 1º de fevereiro de 2020: Nas operações destinadas ao Estado do Paraná, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+| 15 | Pernambuco | 01/11/05 |  |
+| 16 | Piauí | 01/11/05 | Protocolo ICMS n. 17, de 06/07/07, efeitos a partir de 01/04/07: deixam de ser aplicadas as disposições relativas às operações com preparados para fabricação de sorvete em máquina, classificados na posição 2106.90 da NCM, destinadas ao Estado do Piauí. |
+| 17 | Rio de Janeiro | 01/09/05 |  |
+| 18 | Rio Grande do Norte | 01/01/06 |  |
+| 19 | Rio Grande do Sul | 01/11/05 |  |
+| 20 | RONDÔNIA | 01/11/05 |  |
+
+| 21 | Roraima | 01/09/08 |  |
+| --- | --- | --- | --- |
+| 22 | Santa Catarina (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.20 - Prot. ICMS 13/20) Redação anterior: Santa Catarina | 01/11/05 01/11/05 | Protocolo ICMS 13/20, efeitos a partir de 1°/10/2020: Nas operações destinadas ao estado de Santa Catarina, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados nesta tabela. |
+| 23 | São Paulo | 01/09/05 |  |
+| 24 | Sergipe | 01/01/06 |  |
+| 25 | Tocantins (NR dada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 1º.10.18 - Prot. ICMS 38/18) Redação Original: Tocantins | 01/11/05 01/11/05 | Protocolo ICMS n. 74, de 26/03/10, com efeitos a partir de 01/05/10: deixam de ser aplicadas as disposições relativas às operações com preparados para fabricação de sorvete em máquina, classificados nas posições 1806, 1901 e 2106 da NCM, destinadas ao Estado do Tocantins. Protocolo 38/18, efeitos a partir de 01/10/2018: As disposições desse protocolo não se aplicam às operações interestaduais com bens e mercadorias classificados no CEST 23.002.00, quando tiverem como origem ou destino o Estado do Tocantins.” Protocolo ICMS n. 74, de 26/03/10, com efeitos a partir de 01/05/10: deixam de ser aplicadas as disposições relativas às operações com preparados para fabricação de sorvete em máquina, classificados nas posições 1806, 1901 e 2106 da NCM, destinadas ao Estado do Tocantins. |
+| 26 | Goiás (NR dada pelo Dec. 23629, de 07.02.19 – efeitos a partir de 1º.01.19 – Prot. ICMS 88/18) Redação Original: Goiás (AC pelo Dec. 23128, de 20.08.18 – efeitos a partir de 01.10.18 – Prot. ICMS 38/18) | 01/09/18 01/09/18 | Protocolo 38/18, efeitos a partir de 01/10/2018. O disposto neste protocolo não se aplica às operações que destinem mercadorias a estabelecimento comercial atacadista localizado no Estado de Goiás ao qual foi atribuída a condição de substituto tributário em relação à operação interna. (Protocolo ICMS 88/18, efeitos a partir de 01/01/2019) Protocolo 38/18, efeitos a partir de 01/10/2018. |
+
+TABELA XXIII TINTAS E VERNIZES
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (CONVÊNIO ICMS 118/17) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Todas (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a |  |  | 01/01/18 |  |  | Conv. ICMS 43/19, efeitos a partir de 01/05/19: Exclusão do Estado de Santa Catarina. |  |
+
+|  | partir de 1º.05.19 – Conv. ICMS 43/19) Redação Original: Todas | 01/01/18 |  |
+| --- | --- | --- | --- |
+
+TABELA XXIV VEÍCULOS AUTOMOTORES
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (CONVÊNIO ICMS 199/17) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Todas |  |  | 01/01/18 |  |  |  |  |
+
+| FATURAMENTO DE VEÍCULOS NOVOS DIRETO AO CONSUMIDOR |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| (CONVÊNIO ICMS 51/00) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Todas |  |  | 20/09/00 |  |  |  |  |
+
+TABELA XXV VEÍCULOS DE DUAS E TRÊS RODAS MOTORIZADOS
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (CONVÊNIO ICMS 200/17) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Todas |  |  | 01/01/18 |  |  |  |  |
+
+TABELA XXVI VENDA DE MERCADORIAS PELO SISTEMA PORTA A PORTA
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (CONVÊNIO ICMS 45/99) |  |  |  |  |  |  |  |  |
+| N. |  | UNIDADE DA |  |  | EFEITOS A |  | OBS.: |  |
+|  |  | FEDERAÇÃO |  |  | PARTIR DE |  |  |  |
+| 1 | Todas (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.06.19 – Conv. ICMS 49/19) Redação Original: Todas |  |  | 01/01/18 01/10/99 |  |  | Conv. ICMS 49/19, efeitos a partir de 01/06/19: “Nas operações destinadas aos Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Santa Catarina, São Paulo, Sergipe, Tocantins e ao Distrito Federal na falta do preço de venda ao consumidor constante de tabela estabelecida por órgão competente, a base de cálculo será a prevista na legislação estadual destas unidades federadas.” |  |
+
+TABELA XXVII OPERAÇÕES COM MEDICAMENTOS DE USO HUMANO E OUTROS PRODUTOS
+
+FARMACÊUTICOS PARA USO HUMANO OU VETERINÁRIO (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 01.01.18 – Prot. ICMS 48/17)
+
+(Renumerada pelo Dec. 23128, de 20.08.18 – efeitos a partir de 22.08.18)
+
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 48/17) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| N. |  | UNIDADE DA FEDERAÇÃO | EFEITOS A |  | OBS.: |  |
+|  |  |  | PARTIR DE |  |  |  |
+| 1 | Paraná |  | 01/01/18 |  |  |  |
+| 2 | Rondônia |  | 01/01/18 |  |  |  |
 
 TABELA XXVIII PILHA E BATERIA ELÉTRICAS (AC pelo Dec. 23128, de 20.08.18 – efeitos a partir de 01.10.18 – Prot. ICMS 46/18)
 
-N. 1 2 3 4 5 6 7 8 9
-
-10 11 12 13 14 15
-
-16
-
-17
-
-UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 18/85) UNIDADE DA EFEITOS A FEDERAÇÃO PARTIR OBS. DE Acre 01/10/00 Prot. ICMS 18/00 , efeitos a partir de 01.10.00. Alagoas 01/09/00 Prot. ICMS 26/00 , efeitos a partir de 01.09.00. Amapá 01/06/99 Prot. ICMS 03/99 , efeitos a partir de 01.06.99. Amazonas 01/09/85 Protocolo ICMS 18/85. Bahia 01/08/97 Prot. ICMS 17/97 , efeitos a partir de 01.08.97. Ceará 01/10/01 Prot. ICMS 27/01 , efeitos a partir de 01.10.01. Distrito Federal 01/01/03 Prot. ICMS 49/02 , efeitos a partir de 01.01.03. Espírito Santo 01/09/98 Prot. ICMS 29/98 , efeitos a partir de 01.09.98. Goiás 01/10/01 Prot. ICMS 27/01 , efeitos a partir de 01.10.01. Exclusão do Estado de Goiás pelo Prot. ICMS 46/18, efeitos a partir de 01.10.2018. Maranhão 01/01/00 Prot. ICMS 25/99 , efeitos a partir de 01.01.00. Mato Grosso 01/09/00 Prot. ICMS 21/00 , efeitos a partir de 01.09.00. Mato Grosso do Sul 01/11/85 Prot. ICM 26/85 , efeitos a partir de 01.11.85. Minas Gerais 01/07/98 Prot. ICMS 19/98 , efeitos a partir de 01.07.98. Pará 01/01/92 Prot. ICMS 56/9 1 , efeitos a partir de 01.01.92. Paraíba 01/06/86 Prot. ICM 04/86 , efeitos a partir de 01.06.86. Exclusão do Estado da Paraíba pelo Prot. ICMS 46/18, efeitos a partir de 01.10.2018. Paraná 01/02/99 Prot. ICMS 37/98 , efeitos a partir de 01.02.99. Exclusão do PR pelo Prot. ICMS 37 / 06 , efeitos a partir de 16.10.06. Adesão do PR pelo Prot. ICMS 131/08 , efeitos a partir de 01.01.09. Pernambuco 07/05/93 Prot. ICMS 12/93 , efeitos a partir de 07.05.93.
-
-18 19 20
-
-Piauí Rio de Janeiro Rio Grande do Norte
-
-01/07/00 01/09/85 01/11/85
-
-21 22 23 24
-
-Rio Grande do Sul RONDÔNIA Roraima Santa Catarina
-
-01/06/99 01/06/99 01/09/00 01/09/85
-
-25
-
-São Paulo
-
-01/09/85
-
-26 27
-
-Sergipe Tocantins
-
-01/08/97 01/01/00
-
-Prot. ICMS 06/00 , efeitos a partir de 01.07.00. Protocolo ICMS 18/85. Prot. ICM 38/85 , efeitos a partir de 01.11.85. Excluído RN pelo Prot. ICM 19/87 , efeitos a partir de 26.08.87. Adesão do RN pelo Prot. ICMS 49/00 , efeitos a partir de 01.02.01. Prot. ICMS 03/99 , efeitos a partir de 01.06.99. Prot. ICMS 03/99 , efeitos a partir de 01.06.99. Prot. ICMS 34/00 , efeitos a partir de 01.09.00. Prot. ICM 26/85 , efeitos a partir de 01.11.85. Excluído SC pelo Prot. ICMS 21/96 , efeitos a partir de 01.10.96. Adesão de SC pelo Prot. ICMS 34/08 , efeitos a partir de 01.06.08. Protocolo ICMS 18/85. Exclusão do Estado de São Paulo pelo Prot. ICMS 46/18, efeitos a partir de 01.10.2018. Prot. ICMS 17/97 , efeitos a partir de 01.08.97. Prot. ICMS 25/99 , efeitos a partir de 01.01.00.
-
-PARTE 4 OUTRAS TABELAS TABELA I BEM E MERCADORIA FABRICADOS EM ESCALA INDUSTRIAL NÃO RELEVANTE (Convênio ICMS 142/18, Anexo XXVII)
-
-(NR dada pelo Dec. 23465, de 27.12.18 – efeitos a partir de 01.01.19). Redação Anterior: TABELA I BEM E MERCADORIA FABRICADOS EM ESCALA INDUSTRIAL NÃO RELEVANTE (Convênio ICMS 52/17, Anexo XXVII)
-
-BEBIDAS NÃO ALCOÓLICAS CONSTANTES DAS TABELAS IV E XVII DA PARTE 2 ITEM CEST NCM/SH DESCRIÇÃO REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021 – CONV. ICMS 150/20 - Água mineral, gasosa ou não, ou 1 03.001.00 2201.10.00 potável, naturais, em garrafa de vidro, retornável ou não, com capacidade de até 500 ml REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021 – CONV. ICMS 150/20 - Água mineral, gasosa ou não, ou 2 03.002.00 2201.10.00 potável, naturais, em embalagem com capacidade igual ou superior a 5.000 ml, exceto as classificadas no CEST 03.024.00 e 03.025.00 Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável (NR dada pelo Dec. 25955/21 – efeitos a partir de 3 03.003.00 2201.10.00 1º.06.21 – Conv. ICMS 150/20) Redação original:Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro, não retornável, com capacidade de até 300 ml
-
-4 5
-
-03.004.00 2201.10.00 03.005.00 2201.10.00
-
-REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021 – CONV. ICMS 150/20 - Água mineral, gasosa ou não, ou potável, naturais, em garrafa plástica de 1.500 ml Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável (NR dada pelo Dec. 25955/21 – efeitos a partir de
-
-1º.06.21 – Conv. ICMS 150/20) 03.005.00
-
-2201.10.00 Redação original: Água mineral, gasosa ou não, ou potável, naturais, em copos plásticos e embalagem plástica com capacidade de até 500 ml
-
-03.006.00 2201 6 03.006.00
-
-2201.10.00
-
-03.007.00 2202.10.00
-
-Outras águas minerais, gasosa ou não, ou potável, naturais, exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00 (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas, exceto as classificadas no CEST 03.024.00 e 03.025.00
-
-Água aromatizada artificialmente, exceto os refrescos e refrigerantes (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Águas mineiras, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes
-
-03.008.00 2202.99.00
-
-Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente
-
-9 10
-
-03.010.00 2202 03.010.00 2202.10.00 2202.99.00
-
-Refrigerante em garrafa com capacidade igual ou superior a 600ml Refrigerante em vidro descartável (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20)
-
-03.011.00
-
-Redação original: Demais refrigerantes
-
-2202
-
-03.011.00 2202.10.00 2202.99.00
-
-11
-
-03.011.00
-
-03.012.00
-
-12
-
-Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01 (NR dada pelo Dec. 26361/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 74/21)
-
-2202.10.00 2202.99.00
-
-Redação anterior: Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02, 03.010.03 e 03.011.01 (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20)
-
-2106.90.10
-
-Redação original: Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina “pré-mix” ou “post-mix”
-
-03.013.00 2106.90 2202.99.00
-
-Bebidas energéticas em lata (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Bebidas energéticas em embalagem com capacidade inferior a 600ml
-
-15
-
-03.014.00
-
-2106.90 2202.99.00
-
-16
-
-03.015.00
-
-2106.90 2202.99.00
-
-REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021– CONV. ICMS 150/20 - Bebidas energéticas em embalagem com capacidade igual ou superior a 600ml Bebidas hidroeletrolíticas (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação anterior: Bebidas hidroeletrolíticas em embalagem com capacidade inferior a 600ml (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.20 – Conv. ICMS 120/20) Redação original: Bebidas hidroeletrolíticas (isotônicos) em embalagem com capacidade inferior a 600ml
-
-17
-
-03.016.00
-
-2106.90 2202.99.00
-
-REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021 – CONV. ICMS 150/20 - Bebidas hidroeletrolíticas em
-
-embalagem com capacidade igual ou superior a 600ml (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.20 – Conv. ICMS 120/20) Redação original: Bebidas hidroeletrolíticas (isotônicos) em embalagem com capacidade igual ou superior a 600ml
-
-18
-
-03.022.00 2202.91.00
-
-Cerveja sem álcool em garrafa de vidro retornável (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação anterior: Cerveja sem álcool
-
-19
-
-17.110.00 2202.10.00
-
-20
-
-17.111.00 2202.10.00
-
-21
-
-17.112.00 2202.99.00
-
-Refrescos e outras bebidas prontas para beber à base de chá e mate Refrescos e outras bebidas não alcoólicas, exceto os refrigerantes e as demais bebidas nos CEST 03.007.00 e 17.110.00 Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto bebidas hidroeletrolíticas e energéticos (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.20 – Conv. ICMS 120/20) Redação anterior: Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos
-
-23
-
-2101.20 2202.99.00 17.114.00 2202.99.00
-
-25
-
-17.115.00 2202.99.00
-
-26
-
-03.024.00 2201.10.00
-
-27
-
-03.025.00 2201.10.00
-
-28
-
-03.003.01 2201.10.00
-
-29
-
-03.005.01 2201.10.00
-
-30
-
-03.005.02 2201.10.00
-
-31
-
-03.005.03 2201.10.00
-
-32
-
-03.005.04 2201.10.00
-
-33
-
-03.005.05 2201.10.00
-
-34
-
-03.010.01
-
-22
-
-35
-
-17.113.00
-
-2202.10.00 2202.99.00 2202.10.00 03.010.02 2202.99.00
-
-36
-
-03.010.03
-
-2202.10.00 2202.99.00
-
-37
-
-03.013.01
-
-2106.90 2202.99.00
-
-38
-
-03.013.02
-
-2106.90
-
-Bebidas prontas à base de mate ou chá (AC Bebidas prontas à base de café Bebidas alimentares prontas à base de soja, leite ou cacau, inclusive os produtos denominados bebidas lácteas Água mineral em embalagens retornáveis com capacidade igual ou superior a 10 (dez) e inferior a 20 (vinte) litros Água mineral em embalagens retornáveis com capacidade igual ou superior a 20 (vinte) litros Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Refrigerante em embalagem pet (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Refrigerante em lata (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) REVOGADO PELO DEC. 26361/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 74/21 - Cápsula de refrigerante (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Bebidas energéticas em embalagem pet (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Bebidas energéticas em vidro (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20)
-
-2202.99.00 Cerveja sem álcool em garrafa de vidro descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Cerveja sem álcool em garrafa de alumínio (AC pelo Dec. 25955/21 – 40 03.022.02 2202.91.00 efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Cerveja sem álcool em lata (AC pelo Dec. 25955/21 – efeitos a partir 41 03.022.03 2202.91.00 de 1º.06.21 – Conv. ICMS 150/20) Cerveja sem álcool em barril (AC pelo Dec. 25955/21 – efeitos a 42 03.022.04 2202.91.00 partir de 1º.06.21 – Conv. ICMS 150/20) Cerveja sem álcool em embalagem PET (AC pelo Dec. 26361/21 – 43 03.022.05 2202.91.00 efeitos a partir de 1º.06.21 – Conv. ICMS 74/21) Cerveja sem álcool em outras embalagens (AC pelo Dec. 26361/21 – 44 03.022.06 2202.91.00 efeitos a partir de 1º.06.21 – Conv. ICMS 74/21) MASSAS ALIMENTÍCIAS CONSTANTES DATABELA XVII DA PARTE 2 Massas alimentícias tipo instantânea, exceto as descritas no CEST 17.047.00 1902.30.00 1 17047.01(NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) 39
-
-03.022.01 2202.91.00
-
-17.047.00
-
-1902.30.00
-
-1.1
-
-17.047.00 1902.30.00
-
-17.048.00 1902
-
-17.048.02 1902.20.00 17.049.00 1902.1
-
-17.049.00
-
-1902.1
-
-Redação anterior: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, exceto as descritas nos CEST 17.049.03 e 17.049.06 (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19)
-
-17.049.00
-
-1902.1
-
-Redação original: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.03
-
-17.049.01 1902.1
-
-Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20)
-
-17.049.01
-
-1902.1
-
-Redação anterior: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, exceto as descritas nos CEST 17.049.04 e 17.049.07 (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19)
-
-17.049.01
-
-1902.1
-
-Redação original: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.04
-
-17.049.02 1902.11.00
-
-Massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20)
-
-17.049.02
-
-Redação original: Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.05
-
-Redação original: Massas alimentícias tipo instantânea
-
-Massas alimentícias tipo instantânea, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo Massas alimentícias, cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, exceto as descritas nos CEST 17.047.00, 17.048.01, e 17.048.02 Massas alimentícias recheadas (mesmo cozidas ou preparadas de outro modo) Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20)
-
-1902.1
-
-17.049.03 1902.19.00
-
-Outras massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos,
-
-derivadas de farinha de trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) 17.049.03
-
-1902.19.00
-
-17.049.03
-
-1902.19.00
-
-17.049.04 1902.19.00
-
-17.049.04
-
-1902.19.00
-
-Redação original: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos
-
-Outras massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas do trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo, exceto as descritas no CEST 17.049.09 (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19)
-
-17.049.04
-
-1902.19.00
-
-Redação original: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos
-
-17.049.05 1902.19.00
-
-Outras massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20)
-
-17.049.05
-
-Redação original: Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos
-
-9 1902.19.00
-
-17.049.06 1902.11.00
-
-10
-
-Redação anterior: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo, exceto as descritas no CEST 17.049.08 (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19)
-
-17.049.06
-
-1902.1
-
-Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas de farinha de trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Redação original: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.03, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19)
-
-17.049.07 1902.11.00
-
-Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas do trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20)
-
-17.049.07
-
-Redação original: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.04, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19)
-
-11 1902.1
-
-12
-
-17.049.08
-
-1902.19.00
-
-13
-
-17.049.09
-
-1902.19.00
-
-REVOGADO PELO DEC. 25526/20 – EFEITOS A PARTIR DE 1º.10.2020 – Conv. ICMS 72/20 - Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) REVOGADO PELO DEC. 25526/20 – EFEITOS A PARTIR DE 1º.10.2020 – Conv. ICMS 72/20 - Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19)
-
-PRODUTOS LÁCTEOS CONSTANTES DA TABELA XVII DA PARTE 2 0402.1 1 17.012.00 Leite em pó, blocos ou grânulos, exceto creme de leite 0402.2
-
-2 3 4 5 6 7 8 9
-
-10
-
-11
-
-11.1 12 13
-
-0402.9 17.014.00 1901.10.10 0401.10.10 17.016.00 0401.20.10 0401.10.10 17.016.01 0401.20.10 0401.40.10 17.017.00 0401.50.10 0401.40.10 17.017.01 0401.50.10 0401.10.90 17.018.00 0401.20.90 0401.10.90 17.018.01 0401.20.90 0401.40.2 0402.21.30 17.019.00 0402.29.30 0402.9 0401.40.2 0402.21.30 17.019.01 0402.29.30 0402.9 0401.10 0401.20 17.019.02 0401.50 0402.10 0402.29.20 0401.10 0401.20 17.019.03 0401.50 0402.10 0402.29.20 17.020.00 0402.9 17.020.01 0402.9 17.021.00 0403
-
-14 17.021.00
-
-0403
-
-17.021.01 0403 15 17.021.01
-
-0403
-
-16
-
-17.022.00 0403.90.00
-
-17
-
-17.023.00 0406
-
-18
-
-17.023.01 0406
-
-19
-
-17.024.00 0406
-
-20
-
-17.024.01 0406.10.10
-
-Leite modificado para alimentação de crianças Leite “longa vida” (UHT - Ultra High Temperature), em recipiente de conteúdo inferior ou igual a 2 litros Leite “longa vida” (UHT - Ultra High Temperature), em recipiente de conteúdo superior a 2 litros e inferior ou igual a 5 litros Leite em recipiente de conteúdo inferior ou igual a 1 litro Leite em recipiente de conteúdo superior a 1 litro e inferior ou igual a 5 litros Leite do tipo pasteurizado em recipiente de conteúdo inferior ou igual a 1 litro Leite do tipo pasteurizado em recipiente de conteúdo superior a 1 litro e inferior ou igual a 5 litros Creme de leite, em recipiente de conteúdo inferior ou igual a 1 kg
-
-Creme de leite, em recipiente de conteúdo superior a 1 kg
-
-Outros cremes de leite, em recipiente de conteúdo inferior ou igual a 1kg
-
-Outros cremes de leite, em recipiente de conteúdo superior a 1kg (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Leite condensado, em recipiente de conteúdo inferior ou igual a 1 kg Leite condensado, em recipiente de conteúdo superior a 1 kg Iogurte e leite fermentado em recipiente de conteúdo inferior ou igual a 2 litros, exceto o item classificado no CEST 17.022.00 (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Iogurte e leite fermentado em recipiente de conteúdo inferior ou igual a 2 litros
-
-Iogurte e leite fermentado em recipiente de conteúdo superior a 2 litros, exceto o item classificado no CEST 17.022.00 (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Iogurte e leite fermentado em recipiente de conteúdo superior a 2 litros
-
-Coalhada Requeijão e similares, em recipiente de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g Requeijão e similares, em recipiente de conteúdo superior a 1 kg Queijos, exceto os dos CEST 17.024.01, 17.024.02, 17.024.03 e 17.024.04 Queijo muçarela
-
-21 22 23
-
-17.024.02 0406.10.90 17.024.03 0406.10.90 17.024.04 0406.10.90
-
-Queijo minas frescal Queijo ricota Queijo petit suisse Manteiga, em embalagem de conteúdo inferior ou igual a 1 kg, exceto 24 17.025.00 0405.10.00 as embalagens individuais de conteúdo inferior ou igual a 10 g 25 17.025.01 0405.10.00 Manteiga, em embalagem de conteúdo superior a 1 kg 26 17.025.02 0405.90.90 Manteiga de garrafa 27 17.029.00 1901.90.20 Doces de leite CARNES E SUAS PREPARAÇÕES CONSTANTES DA TABELA XVII DA PARTE 2 Enchidos (embutidos) e produtos semelhantes, de carne, miudezas ou 1 17.076.00 1601.00.00 sangue, exceto salsicha, linguiça e mortadela 2 17.077.00 1601.00.00 Salsicha e linguiça 3 17.078.00 1601.00.00 Mortadela Outras preparações e conservas de carne, miudezas ou de sangue, 4 17.079.00 1602 exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 Outras preparações e conservas de carne, de miudezas ou de sangue, 5 17.079.01 1602.31.00 de aves da posição 01.05: de peruas e de perus. Outras preparações e conservas de carne, de miudezas ou de sangue, 6 17.079.02 1602.32.10 de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas Outras preparações e conservas de carne, de miudezas ou de sangue, 7 17.079.03 1602.32.20 todas de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas Outras preparações e conservas de carne, de miudezas ou de sangue, 8 17.079.04 1602.41.00 da espécie suína: pernas e respectivos pedaços Outras preparações e conservas de carne, de miudezas ou de sangue, 9 17.079.05 1602.49.00 da espécie suína: outras, incluindo as misturas Outras preparações e conservas de carne, de miudezas ou de sangue, 10 17.079.06 1602.50.00 da espécie bovina Preparações e conservas de peixes, caviar e seus sucedâneos 11 17.080.00 1604 preparados a partir de ovas de peixe, exceto os descritos nos CEST 17.080.01 e 17.081.00 12 17.080.01 1604.20.10 Outras preparações e conservas de atuns 13 17.081.00 1604 Sardinha em conserva Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou 14 17.082.00 1605 em conservas 17.083.00
-
-0210.99.00 1502
-
-15 17.083.00
-
-15.1
-
-16 17
-
-0210.20.00
-
-0210.20.00 0210.99.00 1502
-
-17.083.01 0210.20.00
-
-0201 0202 17.084.00 0204 0206 17.085.00 0204
-
-Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação, exceto os descritos no CEST 17.083.01(NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação
-
-Charque e jerkedbeef (AC pelo Dec. 24684, de 15.01.20efeitos a partir de 15.01.2020 – Conv. ICMS 38/19). Carne de gado bovino, ovino e bufalino e demais produtos comestíveis resultantes da matança desse gado frescos, refrigerados ou congelados Carnes de animais das espécies caprina, frescas, refrigeradas ou
-
-congeladas 0210.99.00 Carnes e demais produtos comestíveis frescos, resfriados, congelados, 18 17.086.00 1502.10.19 salgados ou salmourados resultantes do abate de caprinos 1502.90.00 19 17.087.00 0207 Carnes e demais produtos comestíveis frescos, resfriados, congelados, 0209 salgados, em salmoura, simplesmente temperados, secos ou 0210.99.00 defumados, resultantes do abate de aves, exceto os descritos no CEST 1501 17.087.02 0203 0206 Carnes e demais produtos comestíveis frescos, resfriados, congelados, 0209 20 17.087.01 salgados, em salmoura, simplesmente temperados, secos ou 0210.1 defumados, resultantes do abate de suínos 0210.99.00 1501 21 17.087.02 0207.1 Carnes de aves inteiras e com peso unitário superior a 3 kg, 0207.2 temperadas PREPARAÇÕES A BASE DE CEREAIS CONSTANTES DATABELA XVII DA PARTE 2 1 17.013.00 1901.10.20 Farinha láctea 1901.10.90 Preparações para alimentação infantil à base de farinhas, grumos, 2 17.015.00 1901.10.30 sêmolas ou amidos e outros 1904.10.00 3 17.030.00 Produtos à base de cereais, obtidos por expansão ou torrefação 1904.90.00 Salgadinhos diversos, exceto os classificados no CEST 17.031.01 e 17.031.02 (NR dada pelo Dec. 24970/20 – efeitos a partir de 4 17.031.00 1905.90.90 1º.03.2020 – Conv. ICMS 240/19) 4
-
-17.031.00
-
-1905.90.90
-
-17.031.00
-
-1905.90.90
-
-Redação anterior: Salgadinhos diversos, exceto os classificados no CEST 17.031.01(NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Salgadinhos diversos
-
-4.2
-
-17.031.02 1905.90.90
-
-Biscoitos de polvilho (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19)
-
-1704.90.90 17.042.00 1904.20.00 Barra de cereais 1904.90.00 1806.31.20 6 17.043.00 1806.32.20 Barra de cereais contendo cacau 1806.90.00 7 17.048.01 1902.40.00 Cuscuz CHOCOLATES CONSTANTES DA TABELA XVII DA PARTE 2 Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 1 17.001.00 1704.90.10 kg, excluídos os ovos de páscoa de chocolate 1806.31.10 Chocolates contendo cacau, em embalagens de conteúdo inferior ou 2 17.002.00 1806.31.20 igual a 1 kg Chocolate em barras, tabletes ou blocos ou no estado líquido, em 1806.32.10 3 17.003.00 pasta, em pó, grânulos ou formas semelhantes, em recipientes ou 1806.32.20 embalagens imediatas de conteúdo inferior ou igual a 2 kg Chocolates e outras preparações alimentícias contendo cacau, em 4 17.004.00 1806.90.00 embalagens de conteúdo inferior ou igual a 1 kg, excluídos os achocolatados em pó e ovos de páscoa de chocolate 5 17.005.00 1704.90.10 Ovos de páscoa de chocolate branco 6 17.005.01 1806.90.00 Ovos de páscoa de chocolate Achocolatados em pó, em embalagens de conteúdo inferior ou igual a 7 17.006.00 1806.90.00 1 kg, exceto os classificados no CEST 17.006.02 5
-
-Cacau em pó, com adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg 9 17.006.02 1806.90.00 Achocolatados em pó, em cápsulas Caixas de bombons contendo cacau, em embalagens de conteúdo 10 17.007.00 1806.90.00 inferior ou igual a 1 kg 11 17.008.00 1704.90.90 Bombons, inclusive à base de chocolate branco sem cacau Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de 12 17.009.00 1806.90.00 confeitaria, contendo cacau PRODUTOS DE PADARIA E DA INDÚSTRIA DE BOLACHAS E BISCOITOS CONSTANTES DA TABELA XVII DA PARTE 2 1901.20.00 1 17.046.00 Misturas e preparações para bolos, em embalagem inferior a 5 kg 1901.90.90 1901.20.00 2 17.046.01 Misturas e preparações para bolos, em embalagem igual a 5 kg 1901.90.90 1901.20.00 Misturas e preparações para bolos, em embalagem superior a 5 kg e 3 17.046.02 1901.90.90 inferior ou igual a 25 kg 1901.20.00 Misturas e preparações para bolos, em embalagem superior a 25 kg e 4 17.046.03 1901.90.90 inferior ou igual a 50 kg 1901.20.00 5 17.046.04 Misturas e preparações para bolos, em embalagem superior a 50 kg 1901.90.90 1901.20.00 Misturas e preparações para pães com menos de 80% de farinha de 6 17.046.05 1901.90.90 trigo na sua composição final, em embalagem inferior a 5 kg 1901.20.00 Misturas e preparações para pães com menos de 80% de farinha de 7 17.046.06 1901.90.90 trigo na sua composição final, em embalagem igual a 5 kg Misturas e preparações para pães com menos de 80% de farinha de 1901.20.00 8 17.046.07 trigo na sua composição final, em embalagem superior a 5 kg e 1901.90.90 inferior ou igual a 25 kg Misturas e preparações para pães com menos de 80% de farinha de 1901.20.00 9 17.046.08 trigo na sua composição final, em embalagem superior a 25 kg e 1901.90.90 inferior ou igual a 50 kg 1901.20.00 Misturas e preparações para pães com menos de 80% de farinha de 10 17.046.09 1901.90.90 trigo na sua composição final, em embalagem superior a 50 kg 1901.20.00 Misturas e preparações para pães com, no mínimo, 80% de farinha de 11 17.046.10 1901.90.90 trigo na sua composição final, em embalagem inferior a 5 kg 1901.20.00 Misturas e preparações para pães com, no mínimo, 80% de farinha de 12 17.046.11 1901.90.90 trigo na sua composição final, em embalagem igual a 5 kg Misturas e preparações para pães com, no mínimo, 80% de farinha de 1901.20.00 13 17.046.12 trigo na sua composição final, em embalagem superior a 5 kg e 1901.90.90 inferior ou igual a 25 kg Misturas e preparações para pães com, no mínimo, 80% de farinha de 1901.20.00 14 17.046.13 trigo na sua composição final, em embalagem superior a 25 kg e 1901.90.90 inferior ou igual a 50 kg 1901.20.00 Misturas e preparações para pães com, no mínimo, 80% de farinha de 15 17.046.14 1901.90.90 trigo na sua composição final, em embalagem superior a 50 kg 8
-
-17.006.01 1806.10.00
-
-16
-
-1901.20.00 17.046.03 1901.90.90
-
-17
-
-17.046.04
-
-18
-
-17.046.05
-
-1901.20.00 1901.90.90 1901.20.00 1901.90.90
-
-REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para bolos, em embalagem superior a 25 kg e inferior ou igual a 50 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para bolos, em
-
-embalagem superior a 50 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem inferior a 5 kg
-
-19
-
-1901.20.00 17.046.06 1901.90.90
-
-20
-
-17.046.07
-
-1901.20.00 1901.90.90
-
-21
-
-17.046.08
-
-1901.20.00 1901.90.90
-
-22
-
-17.046.09
-
-1901.20.00 1901.90.90
-
-23
-
-17.046.10
-
-1901.20.00 1901.90.90
-
-24
-
-17.046.11
-
-1901.20.00 1901.90.90
-
-25
-
-17.046.12
-
-1901.20.00 1901.90.90
-
-26
-
-17.046.13
-
-1901.20.00 1901.90.90
-
-27
-
-17.046.14
-
-1901.20.00 1901.90.90
-
-28
-
-17.050.00 1905.20
-
-29 30
-
-17.051.00 1905.20.90 17.052.00 1905.20.10
-
-31
-
-17.053.00 1905.31.00
-
-32
-
-17.053.01 1905.31.00
-
-33
-
-17.053.02 1905.31.00
-
-34
-
-17.054.00 1905.31.00
-
-REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com
-
-menos de 80% de farinha de trigo na sua composição final, em embalagem igual a 5 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 5 kg e inferior ou igual a 25 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 50 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem inferior a 5 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem igual a 5 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 5 kg e inferior ou igual a 25 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 kg REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 50 kg Pães industrializados, inclusive de especiarias, exceto panetones e bolo de forma Bolo de forma, inclusive de especiarias Panetones Biscoitos e bolachas derivados de farinha de trigo, (exceto dos tipos cream cracker, "água e sal", "maisena", "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial) Biscoitos e bolachas derivados de farinha de trigo dos tipos "maisena" e "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, exceto o CEST 17.053.02 Biscoitos e bolachas derivados de farinha de trigo dos tipos cream cracker e "água e sal" de consumo popular Biscoitos e bolachas não derivados de farinha de trigo, (exceto dos tipos cream cracker, "água e sal", "maisena" e "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial)
-
-35
-
-17.054.01 1905.31.00
-
-36
-
-17.054.02 1905.31.00
-
-37
-
-17.056.00 1905.90.20
-
-38
-
-17.056.01 1905.90.20
-
-39
-
-17.056.02 1905.90.20
-
-40 41 42 43 44
-
-17.057.00 17.058.00 17.059.00 17.060.00 17.062.00 17.062.01
-
-1905.32.00 1905.32.00 1905.40.00 1905.90.10 1905.90.90 1905.90.90
-
-44.1 44.2
-
-17.062.02 1905.90.20 1905.90.90 17.062.03 1905.90.90 17.063.00 1905.10.00 17.064.00 1905.90
-
-Biscoitos e bolachas não derivados de farinha de trigo dos tipos "maisena" e "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, exceto o CEST 17.054.02 Biscoitos e bolachas não derivados de farinha de trigo dos tipos cream cracker e "água e sal" de consumo popular Biscoitos e bolachas derivados de farinha de trigo dos tipos cream cracker e "água e sal" Biscoitos e bolachas não derivados de farinha de trigo dos tipos cream cracker e "água e sal" Outras bolachas, exceto casquinhas para sorvete e os biscoitos e bolachas relacionados nos CEST 17.056.00 e 17.056.01 Waffles e wafers - sem cobertura Waffles” e wafers - com cobertura Torradas, pão torrado e produtos semelhantes torrados Outros pães de forma Outros pães, exceto o classificado no CEST 17.062.03 Outros bolos industrializados e produtos de panificação não especificados anteriormente, incluindo as pizzas, exceto os classificados nos CEST 17.062.02 e 17.062.03 Casquinhas para sorvete
-
-Pão francês até 200g Pão denominado knackebrot Demais pães industrializados Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 19.05, exceto os 1901.20.00 50 17.046.15 previstos nos CEST 17.046.00 a 17.046.14 e 17.046.16 (AC pelo Dec. 1901.90.90 24667, de 10.01.20 – efeitos a partir de 01.01.20 – Conv. ICMS 165/19) Misturas e preparações com, no mínimo, 80% de farinha de trigo na 1901.20.00 sua composição final, exceto as descritas nos CEST 17.046.10 a 51 17.046.16 1901.90.90 17.046.15. (AC pelo Dec. 24667, de 10.01.20 – efeitos a partir de 01.01.20 – Conv. ICMS 165/19) PREPARAÇÕES PARA MOLHOS E MOLHOS PREPARADOS CONSTANTES DATABELA XVII DA PARTE 2 Catchup em embalagens imediatas de conteúdo inferior ou igual a 650 1 17.034.00 2103.20.10 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g Condimentos e temperos compostos, incluindo molho de pimenta e 2103.90.21 outros molhos, em embalagens imediatas de conteúdo inferior ou igual 2 17.035.00 2103.90.91 a 1 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 3 g Molhos de soja preparados em embalagens imediatas de conteúdo 3 17.036.00 2103.10.10 inferior ou igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g Mostarda preparada em embalagens imediatas de conteúdo inferior ou 4 17.038.00 2103.30.21 igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g Maionese em embalagens imediatas de conteúdo inferior ou igual a 5 17.039.00 2103.90.11 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g 6 17.041.00 2103.20.10 Molhos de tomate em embalagens imediatas de conteúdo inferior ou 44.3 45 46
-
-igual a 1 kg PREPARAÇÕES DE PRODUTOS VEGETAIS CONSTANTES DATABELA XVII DA PARTE 2 1 17.010.00 2009 Sucos de frutas ou de produtos hortícolas, mistura de sucos 2 17.011.00 2009.8 Água de coco Margarina e creme vegetal em recipiente de conteúdo inferior ou igual 3 17.026.00 1517.10.00 a 500 g, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g Margarina e creme vegetal, em recipiente de conteúdo superior a 500 4 17.027.00 1517.10.00 g e inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g 5 17.027.01 1517.10.00 Margarina e creme vegetal, em recipiente de conteúdo superior a 1 kg Outras margarinas e cremes vegetais em recipiente de conteúdo 6 17.027.02 1517.90 inferior a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g 2005.20.00 7 17.032.00 Batata frita, inhame e mandioca fritos 2005.9 Amendoim e castanhas tipo aperitivo, em embalagem de conteúdo 8 17.033.00 2008.1 inferior ou igual a 1 kg Amendoim e castanhas tipo aperitivo, em embalagem de conteúdo 9 17.033.01 2008.1 superior a 1 kg Farinha de mostarda em embalagens de conteúdo inferior ou igual a 1 10 17.037.00 2103.30.10 kg Tomates preparados ou conservados, exceto em vinagre ou em ácido 11 17.040.00 2002 acético, em embalagens de conteúdo inferior ou igual a 1 kg Produtos hortícolas, cozidos em água ou vapor, congelados, em 12 17.088.00 0710 embalagens de conteúdo inferior ou igual a 1 kg Produtos hortícolas, cozidos em água ou vapor, congelados, em 13 17.088.01 0710 embalagens de conteúdo superior a 1 kg Frutas, não cozidas ou cozidas em água ou vapor, congeladas, mesmo 14 17.089.00 0811 adicionadas de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg Frutas, não cozidas ou cozidas em água ou vapor, congeladas, mesmo 15 17.089.01 0811 adicionadas de açúcar ou de outros edulcorantes, em embalagens de conteúdo superior a 1 kg Produtos hortícolas, frutas e outras partes comestíveis de plantas, 16 17.090.00 2001 preparados ou conservados em vinagre ou em ácido acético, em embalagens de conteúdo inferior ou igual a 1 kg Produtos hortícolas, frutas e outras partes comestíveis de plantas, 17 17.090.01 2001 preparados ou conservados em vinagre ou em ácido acético, em embalagens de conteúdo superior a 1 kg Outros produtos hortícolas preparados ou conservados, exceto em 18 17.091.00 2004 vinagre ou em ácido acético, congelados, com exceção dos produtos da posição 20.06, em embalagens de conteúdo inferior ou igual a 1 kg Outros produtos hortícolas preparados ou conservados, exceto em 19 17.091.01 2004 vinagre ou em ácido acético, congelados, com exceção dos produtos da posição 20.06, em embalagens de conteúdo superior a 1 kg Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, não congelados, com exceção dos 20 17.092.00 2005 produtos da posição 20.06, excluídos batata, inhame e mandioca fritos, em embalagens de conteúdo inferior ou igual a 1 kg Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, não congelados, com exceção dos 21 17.092.01 2005 produtos da posição 20.06, excluídos batata, inhame e mandioca fritos, em embalagens de conteúdo superior a 1 kg
-
-22
-
-17.093.00 2006.00.00
-
-23
-
-17.093.01 2006.00.00
-
-24
-
-17.094.00 2007
-
-25
-
-17.094.01 2007
-
-26
-
-17.095.00 2008
-
-27
-
-17.095.01 2008
-
-28 29
-
-0902 17.097.00 1211.90.90 2106.90.90 17.106.00 2008.19.00
-
-Produtos hortícolas, frutas, cascas de frutas e outras partes de plantas, conservados com açúcar (passados por calda, glaceados ou cristalizados), em embalagens de conteúdo inferior ou igual a 1 kg Produtos hortícolas, frutas, cascas de frutas e outras partes de plantas, conservados com açúcar (passados por calda, glaceados ou cristalizados), em embalagens de conteúdo superior a 1 kg Doces, geleias, marmelades, purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas Doces, geleias, marmelades, purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo superior a 1 kg Frutas e outras partes comestíveis de plantas, preparadas ou conservadas de outro modo, com ou sem adição de açúcar ou de outros edulcorantes ou de álcool, não especificadas nem compreendidas em outras posições, excluídos os amendoins e castanhas tipo aperitivo, da posição 2008.1, em embalagens de conteúdo inferior ou igual a 1 kg Frutas e outras partes comestíveis de plantas, preparadas ou conservadas de outro modo, com ou sem adição de açúcar ou de outros edulcorantes ou de álcool, não especificadas nem compreendidas em outras posições, excluídos os amendoins e castanhas tipo aperitivo, da posição 2008.1, em embalagens superior a 1 kg Chá, mesmo aromatizado
-
-Milho para pipoca (micro-ondas) Sementes de anis (erva-doce), badiana (anis-estrelado), funcho, coentro, cominho ou alcaravia; bagas de zimbro; fruta seca, misturas 008.13 de fruta seca ou de fruta de casa rija; quando acondicionadas em 30 17.116.00 saquinhos, especialmente, para a preparação de infusões ou de tisanas 009.09 (“chás”) (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) TELHAS E OUTROS PRODUTOS CERÂMICOS PARA CONSTRUÇÃO CONSTANTES DATABELA XI DA PARTE 2 Tijolos, placas (lajes), ladrilhos e outras peças cerâmicas de farinhas 1 10.025.00 6901.00.00 siliciosas fósseis (kieselghur, tripolita, diatomita, por exemplo) ou de terras siliciosas semelhantes Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para 2 10.026.00 6902 uso na construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes Tijolos para construção, tijoleiras, tapa-vigas e produtos semelhantes, 3 10.027.00 6904 de cerâmica Telhas, elementos de chaminés, condutores de fumaça, ornamentos 4 10.028.00 6905 arquitetônicos, de cerâmica, e outros produtos cerâmicos para uso na construção 5 10.029.00 6906.00.00 Tubos, calhas ou algerozes e acessórios para canalizações, de cerâmica Ladrilhos e placas de cerâmica, exclusivamente para pavimentação ou 6 10.030.00 6907 revestimento 7 10.030.01 6907 Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00 Pias, lavatórios, colunas para lavatórios, banheiras, bidês, sanitários, 8 10.031.00 6910 caixas de descarga, mictórios e aparelhos fixos semelhantes para usos sanitários, de cerâmica DETERGENTES CONSTANTES DATABELA XII DA PARTE 2
-
-11.004.00 3402.50.00
-
-11.004.00
-
-3402.20.00
-
-11.004.00
-
-3402.20.00
-
-11.005.00 3402.50.00 11.005.00
-
-3402.20.00
-
-11.006.00 3402.50.00
-
-11.006.00
-
-3402.20.00
-
-11.006.00
-
-3402.20.00
-
-Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação anterior: Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes (NR dada pelo Dec. 26361/21 – efeitos a partir de 1º.08.21 – Conv. ICMS 74/21)
-
-Redação original: Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes
-
-Detergentes líquidos, exceto para lavar roupa (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Detergentes líquidos, exceto para lavar roupa
-
-Detergentes líquidos para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação anterior: Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes (NR dada pelo Dec. 26361/21 – efeitos a partir de 1º.08.21 – Conv. ICMS 74/21) Redação original: Detergente líquido para lavar roupa
-
-TABELA II Base de Cálculo da substituição tributária para veículos automotores novos em que ocorra faturamento direto ao consumidor (Parte 1, Capítulo VI, Seção III)
-
-Item
-
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-i)
-
-j)
-
-k)
-
-l)
-
-m)
-
-n)
-
-o)
-
-p)
-
-q)
-
-r)
-
-s)
-
-Veículo saído das Regiões Sul e Sudeste, exclusive do Estado do Espírito Santo Base de Cálculo é o % desta coluna sobre o faturamento Alíquota do IPI direto a consumidor 0% 45,08% 5% 42,75% 10% 41,56% 15% 38,75% 20% 36,83% 25% 35,47% 35% 32,70% 9% 41,94% 14% 39,12% 16% 38,40% 13% 39,49% 6% 43,21% 7% 42,78% 11% 40,24% 12% 39,86% 8% 42,35% 18% 37,71% 1% 44,59% 3% 43,66%
-
-t)
-
-u)
-
-v)
-
-x)
-
-y)
-
-z) a.a) a.b) a.c) a.d) a.e) a.f) a.g) a.h) a.i) a.j) a.k) a.l) a.m) a.n) a.o) a.p) a.q) a.r) a.s) a.t) a.u) a.v) a.x) a.y) a.z) b.a) b.b) (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 12.03.18 – Conv. ICMS 12/18) b.c) (AC pelo Dec. 25955/21 – efeitos a partir de 29.12.2020 – Conv. ICMS 142/20) Nota: Vide art.
-
-4% 5,5% 6,5% 7,5% 1,5% 9,5% 30% 34% 37% 41% 43% 48% 55% 30% 34% 37% 41% 43% 48% 55% 31% 35,5% 36,5% 2% 3,5% 32% 33% 38% 40% 39% 17% 24% 23%
-
-43,21% 42,55% 42,12% 41,70% 44,35% 40,89% 35,51% 34,78% 32,90% 31,92% 31,45% 30,34% 28,90% 34,08% 33,00% 32,90% 31,23% 30,78% 29,68% 28,28% 33,80% 32,57% 32,32% 44,12% 43,43% 33,53% 33,26% 31,99% 31,51% 31,75% 38,05% 35,77% 36,01%
-
-19%
-
-37,42%
-
-4º do Dec. 25955/21 TABELA III Base de Cálculo da substituição tributária para veículos automotores novos em que ocorra faturamento direto ao consumidor (Parte 1, Capítulo VI, Seção III) Veículo saído das Regiões Norte, Nordeste e Centro-Oeste ou do Estado do Espírito Santo Base de Cálculo é o % desta coluna sobre o faturamento Item Alíquota do IPI direto a consumidor
-
-a) 0% 81,67%
-
-b) 5% 77,25%
-
-c) 10% 74,83%
-
-d) 15% 69,66%
-
-e) 20% 66,42%
-
-f) 25% 63,49%
-
-g) 35% 58,33%
-
-h) 9% 75,60%
-
-i) 14% 70,34%
-
-j) 16% 68,99%
-
-k) 13% 71,04%
-
-l) 6% 78,01%
-
-m) 7% 77,19%
-
-n) 11% 72,47%
-
-o) 12% 71,75%
-
-p) 8% 76,39%
-
-q) 18% 67,69%
-
-r) 1% 80,73%
-
-s) 3% 78,96%
-
-t) 4% 78,10%
-
-u) 5,5% 76,84%
-
-v) 6,5% 76,03%
-
-x) 7,5% 75,24%
-
-y) 1,5% 80,28%
-
-z) 9,5% 73,69% a.a) 30% 62,14% a.b) 34% 60,11% a.c) 37% 58,66% a.d) 41% 56,84% a.e) 43% 55,98% a.f) 48% 53,92% a.g) 55% 51,28% a.h) 30% 60,89% a.i) 34% 58,89% a.j) 37% 58,66% a.k) 41% 55,62% a.l) 43% 54,77% a.m) 48% 52,76% a.n) 55% 50,17% a.o) 31% 60,38% a.p) 35,5% 58,10% a.q) 36,5% 57,63%
-
-a.r) a.s) a.t) a.u) a.v) a.x) a.y) a.z) b.a) b.b) (AC pelo Dec. 22876/18 – efeitos a partir de 12.03.18 – Conv. ICMS 12/18) b.c) (AC pelo Dec. 25955/21 – efeitos a partir de 29.12.20 – Conv. ICMS 142/20) Nota: Vide art. 4º do Dec. 25955/21
-
-2% 3,5% 32% 33% 38% 40% 39% 17% 24% 23%
-
-79,83% 78,52% 59,88% 59,38% 57,02% 56,13% 56,57% 68,33% 64,06% 64,66%
-
-19%
-
-67,15%
-
-TABELA IV Base de Cálculo da substituição tributária para veículos automotores novos em que ocorra faturamento direto ao consumidor (Parte 1, Capítulo VI, Seção III)
-
-Item
-
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-Para as operações sujeitas à alíquota interestadual de 4% (quatro por cento) Base de Cálculo é o % desta coluna sobre o faturamento Alíquota do IPI direto a consumidor 0% 24,95% 1% 24,69% 1,5% 24,56% 2% 24,44% 3% 24,19% 3,5% 24,07% 4% 23,95% 5% 23,71%
-
-i)
-
-j)
-
-k)
-
-l)
-
-m)
-
-n)
-
-o)
-
-p)
-
-q)
-
-r)
-
-s)
-
-t)
-
-u)
-
-v)
-
-w)
-
-x)
-
-y)
-
-z) a.a) a.b) a.c) a.d) a.e) a.f) a.g) a.h) a.i) a.j) a.k) a.l) a.m) a.n) a.o) a.p) a.q) a.r) a.s) (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 12.03.18 – Conv. ICMS 12/18)
-
-5,5% 6% 6,5% 7% 7,5% 8% 9% 9,5% 10% 11% 12% 13% 14% 15% 16% 18% 20% 25% 30% 31% 32% 33% 34% 35% 35,5% 36,5% 37% 38% 40% 41% 43% 48% 55% 39% 17% 24% 23%
-
-23,6% 23,48% 23,37% 23,25% 23,14% 23,03% 22,81% 22,7% 22,59% 22,38% 22,18% 21,97% 21,77% 21,58% 21,38% 21,01% 20,65% 19,79% 19,01% 18,86% 18,71% 18,57% 18,42% 18,28% 18,21% 18,08% 18,01% 17,87% 17,61% 17,48% 17,23% 16,63% 15,86% 17,74% 21,20% 19,95% 20,13%
+| UNIDADES DA FEDERAÇÃO SIGNATÁRIAS (PROTOCOLO ICMS 18/85) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| N. | UNIDADE DA FEDERAÇÃO |  | EFEITOS A |  | OBS. |  |
+|  |  |  | PARTIR |  |  |  |
+|  |  |  | DE |  |  |  |
+| 1 | Acre | 01/10/00 |  |  | Prot. ICMS 18/00 , efeitos a partir de 01.10.00. |  |
+| 2 | Alagoas | 01/09/00 |  |  | Prot. ICMS 26/00 , efeitos a partir de 01.09.00. |  |
+| 3 | Amapá | 01/06/99 |  |  | Prot. ICMS 03/99 , efeitos a partir de 01.06.99. |  |
+| 4 | Amazonas | 01/09/85 |  |  | Protocolo ICMS 18/85. |  |
+| 5 | Bahia | 01/08/97 |  |  | Prot. ICMS 17/97 , efeitos a partir de 01.08.97. |  |
+| 6 | Ceará | 01/10/01 |  |  | Prot. ICMS 27/01 , efeitos a partir de 01.10.01. |  |
+| 7 | Distrito Federal | 01/01/03 |  |  | Prot. ICMS 49/02 , efeitos a partir de 01.01.03. |  |
+| 8 | Espírito Santo | 01/09/98 |  |  | Prot. ICMS 29/98 , efeitos a partir de 01.09.98. |  |
+| 9 | Goiás | 01/10/01 |  |  | Prot. ICMS 27/01 , efeitos a partir de 01.10.01. Exclusão do Estado de Goiás pelo Prot. ICMS 46/18, efeitos a partir de 01.10.2018. |  |
+| 10 | Maranhão | 01/01/00 |  |  | Prot. ICMS 25/99 , efeitos a partir de 01.01.00. |  |
+| 11 | Mato Grosso | 01/09/00 |  |  | Prot. ICMS 21/00 , efeitos a partir de 01.09.00. |  |
+| 12 | Mato Grosso do Sul | 01/11/85 |  |  | Prot. ICM 26/85 , efeitos a partir de 01.11.85. |  |
+| 13 | Minas Gerais | 01/07/98 |  |  | Prot. ICMS 19/98 , efeitos a partir de 01.07.98. |  |
+| 14 | Pará | 01/01/92 |  |  | Prot. ICMS 56/9 1 , efeitos a partir de 01.01.92. |  |
+| 15 | Paraíba | 01/06/86 |  |  | Prot. ICM 04/86 , efeitos a partir de 01.06.86. Exclusão do Estado da Paraíba pelo Prot. ICMS 46/18, efeitos a partir de 01.10.2018. |  |
+| 16 | Paraná | 01/02/99 |  |  | Prot. ICMS 37/98 , efeitos a partir de 01.02.99. Exclusão do PR pelo Prot. ICMS 37 / 06 , efeitos a partir de 16.10.06. Adesão do PR pelo Prot. ICMS 131/08 , efeitos a partir de 01.01.09. |  |
+| 17 | Pernambuco | 07/05/93 |  |  | Prot. ICMS 12/93 , efeitos a partir de 07.05.93. |  |
+
+| 18 | Piauí | 01/07/00 | Prot. ICMS 06/00 , efeitos a partir de 01.07.00. |
+| --- | --- | --- | --- |
+| 19 | Rio de Janeiro | 01/09/85 | Protocolo ICMS 18/85. |
+| 20 | Rio Grande do Norte | 01/11/85 | Prot. ICM 38/85 , efeitos a partir de 01.11.85. Excluído RN pelo Prot. ICM 19/87 , efeitos a partir de 26.08.87. Adesão do RN pelo Prot. ICMS 49/00 , efeitos a partir de 01.02.01. |
+| 21 | Rio Grande do Sul | 01/06/99 | Prot. ICMS 03/99 , efeitos a partir de 01.06.99. |
+| 22 | RONDÔNIA | 01/06/99 | Prot. ICMS 03/99 , efeitos a partir de 01.06.99. |
+| 23 | Roraima | 01/09/00 | Prot. ICMS 34/00 , efeitos a partir de 01.09.00. |
+| 24 | Santa Catarina | 01/09/85 | Prot. ICM 26/85 , efeitos a partir de 01.11.85. Excluído SC pelo Prot. ICMS 21/96 , efeitos a partir de 01.10.96. Adesão de SC pelo Prot. ICMS 34/08 , efeitos a partir de 01.06.08. |
+| 25 | São Paulo | 01/09/85 | Protocolo ICMS 18/85. Exclusão do Estado de São Paulo pelo Prot. ICMS 46/18, efeitos a partir de 01.10.2018. |
+| 26 | Sergipe | 01/08/97 | Prot. ICMS 17/97 , efeitos a partir de 01.08.97. |
+| 27 | Tocantins | 01/01/00 | Prot. ICMS 25/99 , efeitos a partir de 01.01.00. |
+
+PARTE 4 OUTRAS TABELAS
+
+TABELA I BEM E MERCADORIA FABRICADOS EM ESCALA INDUSTRIAL NÃO RELEVANTE
+
+(Convênio ICMS 142/18, Anexo XXVII) (NR dada pelo Dec. 23465, de 27.12.18 – efeitos a partir de 01.01.19).
+
+Redação Anterior: TABELA I BEM E MERCADORIA FABRICADOS EM ESCALA INDUSTRIAL NÃO RELEVANTE
+
+(Convênio ICMS 52/17, Anexo XXVII)
+
+| BEBIDAS NÃO ALCOÓLICAS CONSTANTES DAS TABELAS IV E XVII DA PARTE 2 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| ITEM |  | CEST | NCM/SH | DESCRIÇÃO |  |
+| 1 |  | 03.001.00 | 2201.10.00 | REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021 – CONV. ICMS 150/20 - Água mineral, gasosa ou não, ou potável, naturais, em garrafa de vidro, retornável ou não, com capacidade de até 500 ml |  |
+| 2 |  | 03.002.00 | 2201.10.00 | REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021 – CONV. ICMS 150/20 - Água mineral, gasosa ou não, ou potável, naturais, em embalagem com capacidade igual ou superior a 5.000 ml, exceto as classificadas no CEST 03.024.00 e 03.025.00 |  |
+| 3 |  | 03.003.00 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original:Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro, não retornável, com capacidade de até 300 ml |  |
+| 4 |  | 03.004.00 | 2201.10.00 | REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021 – CONV. ICMS 150/20 - Água mineral, gasosa ou não, ou potável, naturais, em garrafa plástica de 1.500 ml |  |
+| 5 |  | 03.005.00 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável (NR dada pelo Dec. 25955/21 – efeitos a partir de |  |
+
+|  | 03.005.00 | 2201.10.00 | 1º.06.21 – Conv. ICMS 150/20) Redação original: Água mineral, gasosa ou não, ou potável, naturais, em copos plásticos e embalagem plástica com capacidade de até 500 ml |
+| --- | --- | --- | --- |
+| 6 | 03.006.00 03.006.00 | 2201 2201.10.00 | Outras águas minerais, gasosa ou não, ou potável, naturais, exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00 (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas, exceto as classificadas no CEST 03.024.00 e 03.025.00 |
+| 7 | 03.007.00 | 2202.10.00 | Água aromatizada artificialmente, exceto os refrescos e refrigerantes (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Águas mineiras, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes |
+| 8 | 03.008.00 | 2202.99.00 | Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente |
+| 9 | 03.010.00 | 2202 | Refrigerante em garrafa com capacidade igual ou superior a 600ml |
+| 10 | 03.010.00 03.011.00 | 2202.10.00 2202.99.00 2202 | Refrigerante em vidro descartável (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Demais refrigerantes |
+| 11 | 03.011.00 03.011.00 03.012.00 | 2202.10.00 2202.99.00 2202.10.00 2202.99.00 2106.90.10 | Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01 (NR dada pelo Dec. 26361/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 74/21) Redação anterior: Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02, 03.010.03 e 03.011.01 (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina “pré-mix” ou “post-mix” |
+| 12 | 03.013.00 | 2106.90 2202.99.00 | Bebidas energéticas em lata (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação original: Bebidas energéticas em embalagem com capacidade inferior a 600ml |
+| 15 | 03.014.00 | 2106.90 2202.99.00 | REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021– CONV. ICMS 150/20 - Bebidas energéticas em embalagem com capacidade igual ou superior a 600ml |
+| 16 | 03.015.00 | 2106.90 2202.99.00 | Bebidas hidroeletrolíticas (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação anterior: Bebidas hidroeletrolíticas em embalagem com capacidade inferior a 600ml (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.20 – Conv. ICMS 120/20) Redação original: Bebidas hidroeletrolíticas (isotônicos) em embalagem com capacidade inferior a 600ml |
+| 17 | 03.016.00 | 2106.90 2202.99.00 | REVOGADO PELO DEC. 25955/21 – EFEITOS A PARTIR DE 1º/06/2021 – CONV. ICMS 150/20 - Bebidas hidroeletrolíticas em |
+
+|  |  |  | embalagem com capacidade igual ou superior a 600ml (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.20 – Conv. ICMS 120/20) Redação original: Bebidas hidroeletrolíticas (isotônicos) em embalagem com capacidade igual ou superior a 600ml |
+| --- | --- | --- | --- |
+| 18 | 03.022.00 | 2202.91.00 | Cerveja sem álcool em garrafa de vidro retornável (NR dada pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) Redação anterior: Cerveja sem álcool |
+| 19 | 17.110.00 | 2202.10.00 | Refrescos e outras bebidas prontas para beber à base de chá e mate |
+| 20 | 17.111.00 | 2202.10.00 | Refrescos e outras bebidas não alcoólicas, exceto os refrigerantes e as demais bebidas nos CEST 03.007.00 e 17.110.00 |
+| 21 | 17.112.00 | 2202.99.00 | Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto bebidas hidroeletrolíticas e energéticos (NR dada pelo Dec. 25851/21 – efeitos a partir de 1º.12.20 – Conv. ICMS 120/20) Redação anterior: Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos |
+| 22 | 17.113.00 | 2101.20 2202.99.00 | Bebidas prontas à base de mate ou chá (AC |
+| 23 | 17.114.00 | 2202.99.00 | Bebidas prontas à base de café |
+| 25 | 17.115.00 | 2202.99.00 | Bebidas alimentares prontas à base de soja, leite ou cacau, inclusive os produtos denominados bebidas lácteas |
+| 26 | 03.024.00 | 2201.10.00 | Água mineral em embalagens retornáveis com capacidade igual ou superior a 10 (dez) e inferior a 20 (vinte) litros |
+| 27 | 03.025.00 | 2201.10.00 | Água mineral em embalagens retornáveis com capacidade igual ou superior a 20 (vinte) litros |
+| 28 | 03.003.01 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 29 | 03.005.01 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 30 | 03.005.02 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 31 | 03.005.03 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 32 | 03.005.04 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 33 | 03.005.05 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 34 | 03.010.01 | 2202.10.00 2202.99.00 | Refrigerante em embalagem pet (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 35 | 03.010.02 | 2202.10.00 2202.99.00 | Refrigerante em lata (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 36 | 03.010.03 | 2202.10.00 2202.99.00 | REVOGADO PELO DEC. 26361/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 74/21 - Cápsula de refrigerante (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 37 | 03.013.01 | 2106.90 2202.99.00 | Bebidas energéticas em embalagem pet (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 38 | 03.013.02 | 2106.90 | Bebidas energéticas em vidro (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+
+|  |  | 2202.99.00 |  |
+| --- | --- | --- | --- |
+| 39 | 03.022.01 | 2202.91.00 | Cerveja sem álcool em garrafa de vidro descartável (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 40 | 03.022.02 | 2202.91.00 | Cerveja sem álcool em garrafa de alumínio (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 41 | 03.022.03 | 2202.91.00 | Cerveja sem álcool em lata (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 42 | 03.022.04 | 2202.91.00 | Cerveja sem álcool em barril (AC pelo Dec. 25955/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 150/20) |
+| 43 | 03.022.05 | 2202.91.00 | Cerveja sem álcool em embalagem PET (AC pelo Dec. 26361/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 74/21) |
+| 44 | 03.022.06 | 2202.91.00 | Cerveja sem álcool em outras embalagens (AC pelo Dec. 26361/21 – efeitos a partir de 1º.06.21 – Conv. ICMS 74/21) |
+| MASSAS ALIMENTÍCIAS CONSTANTES DATABELA XVII DA PARTE 2 |  |  |  |
+| 1 1 | 17.047.00 17.047.00 | 1902.30.00 1902.30.00 | Massas alimentícias tipo instantânea, exceto as descritas no CEST 17047.01(NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Redação original: Massas alimentícias tipo instantânea |
+| 1.1 | 17.047.00 | 1902.30.00 | Massas alimentícias tipo instantânea, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) |
+| 2 | 17.048.00 | 1902 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo Massas alimentícias, cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, exceto as descritas nos CEST 17.047.00, 17.048.01, e 17.048.02 |
+| 3 | 17.048.02 | 1902.20.00 | Massas alimentícias recheadas (mesmo cozidas ou preparadas de outro modo) |
+| 4 | 17.049.00 17.049.00 17.049.00 | 1902.1 1902.1 1902.1 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Redação anterior: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, exceto as descritas nos CEST 17.049.03 e 17.049.06 (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Redação original: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.03 |
+| 5 | 17.049.01 17.049.01 17.049.01 | 1902.1 1902.1 1902.1 | Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Redação anterior: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, exceto as descritas nos CEST 17.049.04 e 17.049.07 (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Redação original: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.04 |
+| 6 | 17.049.02 17.049.02 | 1902.11.00 1902.1 | Massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Redação original: Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.05 |
+| 7 | 17.049.03 | 1902.19.00 | Outras massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, |
+
+|  | 17.049.03 17.049.03 | 1902.19.00 1902.19.00 | derivadas de farinha de trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Redação anterior: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo, exceto as descritas no CEST 17.049.08 (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Redação original: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos |
+| --- | --- | --- | --- |
+| 8 | 17.049.04 17.049.04 17.049.04 | 1902.19.00 1902.19.00 1902.19.00 | Outras massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas do trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo, exceto as descritas no CEST 17.049.09 (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Redação original: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos |
+| 9 | 17.049.05 17.049.05 | 1902.19.00 1902.19.00 | Outras massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Redação original: Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos |
+| 10 | 17.049.06 17.049.06 | 1902.11.00 1902.1 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas de farinha de trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Redação original: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.03, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) |
+| 11 | 17.049.07 17.049.07 | 1902.11.00 1902.1 | Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas do trigo (NR dada pelo Dec. 25526/20 – efeitos a partir de 1º.10.2020 – Conv. ICMS 72/20) Redação original: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.04, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) |
+| 12 | 17.049.08 | 1902.19.00 | REVOGADO PELO DEC. 25526/20 – EFEITOS A PARTIR DE 1º.10.2020 – Conv. ICMS 72/20 - Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) |
+| 13 | 17.049.09 | 1902.19.00 | REVOGADO PELO DEC. 25526/20 – EFEITOS A PARTIR DE 1º.10.2020 – Conv. ICMS 72/20 - Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) |
+| PRODUTOS LÁCTEOS CONSTANTES DA TABELA XVII DA PARTE 2 |  |  |  |
+| 1 | 17.012.00 | 0402.1 0402.2 | Leite em pó, blocos ou grânulos, exceto creme de leite |
+
+|  |  | 0402.9 |  |
+| --- | --- | --- | --- |
+| 2 | 17.014.00 | 1901.10.10 | Leite modificado para alimentação de crianças |
+| 3 | 17.016.00 | 0401.10.10 0401.20.10 | Leite “longa vida” (UHT - Ultra High Temperature), em recipiente de conteúdo inferior ou igual a 2 litros |
+| 4 | 17.016.01 | 0401.10.10 0401.20.10 | Leite “longa vida” (UHT - Ultra High Temperature), em recipiente de conteúdo superior a 2 litros e inferior ou igual a 5 litros |
+| 5 | 17.017.00 | 0401.40.10 0401.50.10 | Leite em recipiente de conteúdo inferior ou igual a 1 litro |
+| 6 | 17.017.01 | 0401.40.10 0401.50.10 | Leite em recipiente de conteúdo superior a 1 litro e inferior ou igual a 5 litros |
+| 7 | 17.018.00 | 0401.10.90 0401.20.90 | Leite do tipo pasteurizado em recipiente de conteúdo inferior ou igual a 1 litro |
+| 8 | 17.018.01 | 0401.10.90 0401.20.90 | Leite do tipo pasteurizado em recipiente de conteúdo superior a 1 litro e inferior ou igual a 5 litros |
+| 9 | 17.019.00 | 0401.40.2 0402.21.30 0402.29.30 0402.9 | Creme de leite, em recipiente de conteúdo inferior ou igual a 1 kg |
+| 10 | 17.019.01 | 0401.40.2 0402.21.30 0402.29.30 0402.9 | Creme de leite, em recipiente de conteúdo superior a 1 kg |
+| 11 | 17.019.02 | 0401.10 0401.20 0401.50 0402.10 0402.29.20 | Outros cremes de leite, em recipiente de conteúdo inferior ou igual a 1kg |
+| 11.1 | 17.019.03 | 0401.10 0401.20 0401.50 0402.10 0402.29.20 | Outros cremes de leite, em recipiente de conteúdo superior a 1kg (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) |
+| 12 | 17.020.00 | 0402.9 | Leite condensado, em recipiente de conteúdo inferior ou igual a 1 kg |
+| 13 | 17.020.01 | 0402.9 | Leite condensado, em recipiente de conteúdo superior a 1 kg |
+| 14 | 17.021.00 17.021.00 | 0403 0403 | Iogurte e leite fermentado em recipiente de conteúdo inferior ou igual a 2 litros, exceto o item classificado no CEST 17.022.00 (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Iogurte e leite fermentado em recipiente de conteúdo inferior ou igual a 2 litros |
+| 15 | 17.021.01 17.021.01 | 0403 0403 | Iogurte e leite fermentado em recipiente de conteúdo superior a 2 litros, exceto o item classificado no CEST 17.022.00 (NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Iogurte e leite fermentado em recipiente de conteúdo superior a 2 litros |
+| 16 | 17.022.00 | 0403.90.00 | Coalhada |
+| 17 | 17.023.00 | 0406 | Requeijão e similares, em recipiente de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g |
+| 18 | 17.023.01 | 0406 | Requeijão e similares, em recipiente de conteúdo superior a 1 kg |
+| 19 | 17.024.00 | 0406 | Queijos, exceto os dos CEST 17.024.01, 17.024.02, 17.024.03 e 17.024.04 |
+| 20 | 17.024.01 | 0406.10.10 | Queijo muçarela |
+
+| 21 | 17.024.02 | 0406.10.90 | Queijo minas frescal |
+| --- | --- | --- | --- |
+| 22 | 17.024.03 | 0406.10.90 | Queijo ricota |
+| 23 | 17.024.04 | 0406.10.90 | Queijo petit suisse |
+| 24 | 17.025.00 | 0405.10.00 | Manteiga, em embalagem de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g |
+| 25 | 17.025.01 | 0405.10.00 | Manteiga, em embalagem de conteúdo superior a 1 kg |
+| 26 | 17.025.02 | 0405.90.90 | Manteiga de garrafa |
+| 27 | 17.029.00 | 1901.90.20 | Doces de leite |
+| CARNES E SUAS PREPARAÇÕES CONSTANTES DA TABELA XVII DA PARTE 2 |  |  |  |
+| 1 | 17.076.00 | 1601.00.00 | Enchidos (embutidos) e produtos semelhantes, de carne, miudezas ou sangue, exceto salsicha, linguiça e mortadela |
+| 2 | 17.077.00 | 1601.00.00 | Salsicha e linguiça |
+| 3 | 17.078.00 | 1601.00.00 | Mortadela |
+| 4 | 17.079.00 | 1602 | Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 |
+| 5 | 17.079.01 | 1602.31.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus. |
+| 6 | 17.079.02 | 1602.32.10 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas |
+| 7 | 17.079.03 | 1602.32.20 | Outras preparações e conservas de carne, de miudezas ou de sangue, todas de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas |
+| 8 | 17.079.04 | 1602.41.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: pernas e respectivos pedaços |
+| 9 | 17.079.05 | 1602.49.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas |
+| 10 | 17.079.06 | 1602.50.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie bovina |
+| 11 | 17.080.00 | 1604 | Preparações e conservas de peixes, caviar e seus sucedâneos preparados a partir de ovas de peixe, exceto os descritos nos CEST 17.080.01 e 17.081.00 |
+| 12 | 17.080.01 | 1604.20.10 | Outras preparações e conservas de atuns |
+| 13 | 17.081.00 | 1604 | Sardinha em conserva |
+| 14 | 17.082.00 | 1605 | Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas |
+| 15 | 17.083.00 17.083.00 | 0210.20.00 0210.99.00 1502 0210.20.00 0210.99.00 1502 | Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação, exceto os descritos no CEST 17.083.01(NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação |
+| 15.1 | 17.083.01 | 0210.20.00 | Charque e jerkedbeef (AC pelo Dec. 24684, de 15.01.20- efeitos a partir de 15.01.2020 – Conv. ICMS 38/19). |
+| 16 | 17.084.00 | 0201 0202 0204 0206 | Carne de gado bovino, ovino e bufalino e demais produtos comestíveis resultantes da matança desse gado frescos, refrigerados ou congelados |
+| 17 | 17.085.00 | 0204 | Carnes de animais das espécies caprina, frescas, refrigeradas ou |
+
+|  |  |  | congeladas |
+| --- | --- | --- | --- |
+| 18 | 17.086.00 | 0210.99.00 1502.10.19 1502.90.00 | Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados ou salmourados resultantes do abate de caprinos |
+| 19 | 17.087.00 | 0207 0209 0210.99.00 1501 | Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves, exceto os descritos no CEST 17.087.02 |
+| 20 | 17.087.01 | 0203 0206 0209 0210.1 0210.99.00 1501 | Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de suínos |
+| 21 | 17.087.02 | 0207.1 0207.2 | Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas |
+| PREPARAÇÕES A BASE DE CEREAIS CONSTANTES DATABELA XVII DA PARTE 2 |  |  |  |
+| 1 | 17.013.00 | 1901.10.20 | Farinha láctea |
+| 2 | 17.015.00 | 1901.10.90 1901.10.30 | Preparações para alimentação infantil à base de farinhas, grumos, sêmolas ou amidos e outros |
+| 3 | 17.030.00 | 1904.10.00 1904.90.00 | Produtos à base de cereais, obtidos por expansão ou torrefação |
+| 4 4 4 | 17.031.00 17.031.00 17.031.00 | 1905.90.90 1905.90.90 1905.90.90 | Salgadinhos diversos, exceto os classificados no CEST 17.031.01 e 17.031.02 (NR dada pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) Redação anterior: Salgadinhos diversos, exceto os classificados no CEST 17.031.01(NR dada pelo Dec. 23928, de 29.05.19 – efeitos a partir de 1º.07.19 – Conv. ICMS 38/19) Redação Original: Salgadinhos diversos |
+| 4.2 | 17.031.02 | 1905.90.90 | Biscoitos de polvilho (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) |
+| 5 | 17.042.00 | 1704.90.90 1904.20.00 1904.90.00 | Barra de cereais |
+| 6 | 17.043.00 | 1806.31.20 1806.32.20 1806.90.00 | Barra de cereais contendo cacau |
+| 7 | 17.048.01 | 1902.40.00 | Cuscuz |
+| CHOCOLATES CONSTANTES DA TABELA XVII DA PARTE 2 |  |  |  |
+| 1 | 17.001.00 | 1704.90.10 | Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os ovos de páscoa de chocolate |
+| 2 | 17.002.00 | 1806.31.10 1806.31.20 | Chocolates contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 3 | 17.003.00 | 1806.32.10 1806.32.20 | Chocolate em barras, tabletes ou blocos ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg |
+| 4 | 17.004.00 | 1806.90.00 | Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os achocolatados em pó e ovos de páscoa de chocolate |
+| 5 | 17.005.00 | 1704.90.10 | Ovos de páscoa de chocolate branco |
+| 6 | 17.005.01 | 1806.90.00 | Ovos de páscoa de chocolate |
+| 7 | 17.006.00 | 1806.90.00 | Achocolatados em pó, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.006.02 |
+
+| 8 | 17.006.01 | 1806.10.00 | Cacau em pó, com adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg |
+| --- | --- | --- | --- |
+| 9 | 17.006.02 | 1806.90.00 | Achocolatados em pó, em cápsulas |
+| 10 | 17.007.00 | 1806.90.00 | Caixas de bombons contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 11 | 17.008.00 | 1704.90.90 | Bombons, inclusive à base de chocolate branco sem cacau |
+| 12 | 17.009.00 | 1806.90.00 | Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau |
+| PRODUTOS DE PADARIA E DA INDÚSTRIA DE BOLACHAS E BISCOITOS CONSTANTES DA TABELA XVII DA PARTE 2 |  |  |  |
+| 1 | 17.046.00 | 1901.20.00 1901.90.90 | Misturas e preparações para bolos, em embalagem inferior a 5 kg |
+| 2 | 17.046.01 | 1901.20.00 1901.90.90 | Misturas e preparações para bolos, em embalagem igual a 5 kg |
+| 3 | 17.046.02 | 1901.20.00 1901.90.90 | Misturas e preparações para bolos, em embalagem superior a 5 kg e inferior ou igual a 25 kg |
+| 4 | 17.046.03 | 1901.20.00 1901.90.90 | Misturas e preparações para bolos, em embalagem superior a 25 kg e inferior ou igual a 50 kg |
+| 5 | 17.046.04 | 1901.20.00 1901.90.90 | Misturas e preparações para bolos, em embalagem superior a 50 kg |
+| 6 | 17.046.05 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem inferior a 5 kg |
+| 7 | 17.046.06 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem igual a 5 kg |
+| 8 | 17.046.07 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 5 kg e inferior ou igual a 25 kg |
+| 9 | 17.046.08 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 kg |
+| 10 | 17.046.09 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 50 kg |
+| 11 | 17.046.10 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem inferior a 5 kg |
+| 12 | 17.046.11 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem igual a 5 kg |
+| 13 | 17.046.12 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 5 kg e inferior ou igual a 25 kg |
+| 14 | 17.046.13 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 kg |
+| 15 | 17.046.14 | 1901.20.00 1901.90.90 | Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 50 kg |
+| 16 | 17.046.03 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para bolos, em embalagem superior a 25 kg e inferior ou igual a 50 kg |
+| 17 | 17.046.04 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para bolos, em embalagem superior a 50 kg |
+| 18 | 17.046.05 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem inferior a 5 kg |
+
+| 19 | 17.046.06 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem igual a 5 kg |
+| --- | --- | --- | --- |
+| 20 | 17.046.07 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 5 kg e inferior ou igual a 25 kg |
+| 21 | 17.046.08 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 kg |
+| 22 | 17.046.09 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem superior a 50 kg |
+| 23 | 17.046.10 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem inferior a 5 kg |
+| 24 | 17.046.11 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem igual a 5 kg |
+| 25 | 17.046.12 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 5 kg e inferior ou igual a 25 kg |
+| 26 | 17.046.13 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 25 kg e inferior ou igual a 50 kg |
+| 27 | 17.046.14 | 1901.20.00 1901.90.90 | REVOGADO PELO DEC. 24667, DE 10.01.20 – EFEITOS A PARTIR DE 1º.01.20 – Conv. ICMS 165/19 - Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem superior a 50 kg |
+| 28 | 17.050.00 | 1905.20 | Pães industrializados, inclusive de especiarias, exceto panetones e bolo de forma |
+| 29 | 17.051.00 | 1905.20.90 | Bolo de forma, inclusive de especiarias |
+| 30 | 17.052.00 | 1905.20.10 | Panetones |
+| 31 | 17.053.00 | 1905.31.00 | Biscoitos e bolachas derivados de farinha de trigo, (exceto dos tipos cream cracker, "água e sal", "maisena", "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial) |
+| 32 | 17.053.01 | 1905.31.00 | Biscoitos e bolachas derivados de farinha de trigo dos tipos "maisena" e "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, exceto o CEST 17.053.02 |
+| 33 | 17.053.02 | 1905.31.00 | Biscoitos e bolachas derivados de farinha de trigo dos tipos cream cracker e "água e sal" de consumo popular |
+| 34 | 17.054.00 | 1905.31.00 | Biscoitos e bolachas não derivados de farinha de trigo, (exceto dos tipos cream cracker, "água e sal", "maisena" e "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial) |
+
+| 35 | 17.054.01 | 1905.31.00 | Biscoitos e bolachas não derivados de farinha de trigo dos tipos "maisena" e "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, exceto o CEST 17.054.02 |
+| --- | --- | --- | --- |
+| 36 | 17.054.02 | 1905.31.00 | Biscoitos e bolachas não derivados de farinha de trigo dos tipos cream cracker e "água e sal" de consumo popular |
+| 37 | 17.056.00 | 1905.90.20 | Biscoitos e bolachas derivados de farinha de trigo dos tipos cream cracker e "água e sal" |
+| 38 | 17.056.01 | 1905.90.20 | Biscoitos e bolachas não derivados de farinha de trigo dos tipos cream cracker e "água e sal" |
+| 39 | 17.056.02 | 1905.90.20 | Outras bolachas, exceto casquinhas para sorvete e os biscoitos e bolachas relacionados nos CEST 17.056.00 e 17.056.01 |
+| 40 | 17.057.00 | 1905.32.00 | Waffles e wafers - sem cobertura |
+| 41 | 17.058.00 | 1905.32.00 | Waffles” e wafers - com cobertura |
+| 42 | 17.059.00 | 1905.40.00 | Torradas, pão torrado e produtos semelhantes torrados |
+| 43 | 17.060.00 | 1905.90.10 | Outros pães de forma |
+| 44 | 17.062.00 | 1905.90.90 | Outros pães, exceto o classificado no CEST 17.062.03 |
+| 44.1 | 17.062.01 | 1905.90.90 | Outros bolos industrializados e produtos de panificação não especificados anteriormente, incluindo as pizzas, exceto os classificados nos CEST 17.062.02 e 17.062.03 |
+| 44.2 | 17.062.02 | 1905.90.20 1905.90.90 | Casquinhas para sorvete |
+| 44.3 | 17.062.03 | 1905.90.90 | Pão francês até 200g |
+| 45 | 17.063.00 | 1905.10.00 | Pão denominado knackebrot |
+| 46 | 17.064.00 | 1905.90 | Demais pães industrializados |
+| 50 | 17.046.15 | 1901.20.00 1901.90.90 | Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 19.05, exceto os previstos nos CEST 17.046.00 a 17.046.14 e 17.046.16 (AC pelo Dec. 24667, de 10.01.20 – efeitos a partir de 01.01.20 – Conv. ICMS 165/19) |
+| 51 | 17.046.16 | 1901.20.00 1901.90.90 | Misturas e preparações com, no mínimo, 80% de farinha de trigo na sua composição final, exceto as descritas nos CEST 17.046.10 a 17.046.15. (AC pelo Dec. 24667, de 10.01.20 – efeitos a partir de 01.01.20 – Conv. ICMS 165/19) |
+| PREPARAÇÕES PARA MOLHOS E MOLHOS PREPARADOS CONSTANTES DATABELA XVII DA PARTE 2 |  |  |  |
+| 1 | 17.034.00 | 2103.20.10 | Catchup em embalagens imediatas de conteúdo inferior ou igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g |
+| 2 | 17.035.00 | 2103.90.21 2103.90.91 | Condimentos e temperos compostos, incluindo molho de pimenta e outros molhos, em embalagens imediatas de conteúdo inferior ou igual a 1 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 3 g |
+| 3 | 17.036.00 | 2103.10.10 | Molhos de soja preparados em embalagens imediatas de conteúdo inferior ou igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g |
+| 4 | 17.038.00 | 2103.30.21 | Mostarda preparada em embalagens imediatas de conteúdo inferior ou igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g |
+| 5 | 17.039.00 | 2103.90.11 | Maionese em embalagens imediatas de conteúdo inferior ou igual a 650 g, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g |
+| 6 | 17.041.00 | 2103.20.10 | Molhos de tomate em embalagens imediatas de conteúdo inferior ou |
+
+|  |  |  | igual a 1 kg |
+| --- | --- | --- | --- |
+| PREPARAÇÕES DE PRODUTOS VEGETAIS CONSTANTES DATABELA XVII DA PARTE 2 |  |  |  |
+| 1 | 17.010.00 | 2009 | Sucos de frutas ou de produtos hortícolas, mistura de sucos |
+| 2 | 17.011.00 | 2009.8 | Água de coco |
+| 3 | 17.026.00 | 1517.10.00 | Margarina e creme vegetal em recipiente de conteúdo inferior ou igual a 500 g, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g |
+| 4 | 17.027.00 | 1517.10.00 | Margarina e creme vegetal, em recipiente de conteúdo superior a 500 g e inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g |
+| 5 | 17.027.01 | 1517.10.00 | Margarina e creme vegetal, em recipiente de conteúdo superior a 1 kg |
+| 6 | 17.027.02 | 1517.90 | Outras margarinas e cremes vegetais em recipiente de conteúdo inferior a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g |
+| 7 | 17.032.00 | 2005.20.00 2005.9 | Batata frita, inhame e mandioca fritos |
+| 8 | 17.033.00 | 2008.1 | Amendoim e castanhas tipo aperitivo, em embalagem de conteúdo inferior ou igual a 1 kg |
+| 9 | 17.033.01 | 2008.1 | Amendoim e castanhas tipo aperitivo, em embalagem de conteúdo superior a 1 kg |
+| 10 | 17.037.00 | 2103.30.10 | Farinha de mostarda em embalagens de conteúdo inferior ou igual a 1 kg |
+| 11 | 17.040.00 | 2002 | Tomates preparados ou conservados, exceto em vinagre ou em ácido acético, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 12 | 17.088.00 | 0710 | Produtos hortícolas, cozidos em água ou vapor, congelados, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 13 | 17.088.01 | 0710 | Produtos hortícolas, cozidos em água ou vapor, congelados, em embalagens de conteúdo superior a 1 kg |
+| 14 | 17.089.00 | 0811 | Frutas, não cozidas ou cozidas em água ou vapor, congeladas, mesmo adicionadas de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 15 | 17.089.01 | 0811 | Frutas, não cozidas ou cozidas em água ou vapor, congeladas, mesmo adicionadas de açúcar ou de outros edulcorantes, em embalagens de conteúdo superior a 1 kg |
+| 16 | 17.090.00 | 2001 | Produtos hortícolas, frutas e outras partes comestíveis de plantas, preparados ou conservados em vinagre ou em ácido acético, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 17 | 17.090.01 | 2001 | Produtos hortícolas, frutas e outras partes comestíveis de plantas, preparados ou conservados em vinagre ou em ácido acético, em embalagens de conteúdo superior a 1 kg |
+| 18 | 17.091.00 | 2004 | Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, congelados, com exceção dos produtos da posição 20.06, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 19 | 17.091.01 | 2004 | Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, congelados, com exceção dos produtos da posição 20.06, em embalagens de conteúdo superior a 1 kg |
+| 20 | 17.092.00 | 2005 | Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, não congelados, com exceção dos produtos da posição 20.06, excluídos batata, inhame e mandioca fritos, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 21 | 17.092.01 | 2005 | Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, não congelados, com exceção dos produtos da posição 20.06, excluídos batata, inhame e mandioca fritos, em embalagens de conteúdo superior a 1 kg |
+
+| 22 | 17.093.00 | 2006.00.00 | Produtos hortícolas, frutas, cascas de frutas e outras partes de plantas, conservados com açúcar (passados por calda, glaceados ou cristalizados), em embalagens de conteúdo inferior ou igual a 1 kg |
+| --- | --- | --- | --- |
+| 23 | 17.093.01 | 2006.00.00 | Produtos hortícolas, frutas, cascas de frutas e outras partes de plantas, conservados com açúcar (passados por calda, glaceados ou cristalizados), em embalagens de conteúdo superior a 1 kg |
+| 24 | 17.094.00 | 2007 | Doces, geleias, marmelades, purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas |
+| 25 | 17.094.01 | 2007 | Doces, geleias, marmelades, purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo superior a 1 kg |
+| 26 | 17.095.00 | 2008 | Frutas e outras partes comestíveis de plantas, preparadas ou conservadas de outro modo, com ou sem adição de açúcar ou de outros edulcorantes ou de álcool, não especificadas nem compreendidas em outras posições, excluídos os amendoins e castanhas tipo aperitivo, da posição 2008.1, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 27 | 17.095.01 | 2008 | Frutas e outras partes comestíveis de plantas, preparadas ou conservadas de outro modo, com ou sem adição de açúcar ou de outros edulcorantes ou de álcool, não especificadas nem compreendidas em outras posições, excluídos os amendoins e castanhas tipo aperitivo, da posição 2008.1, em embalagens superior a 1 kg |
+| 28 | 17.097.00 | 0902 1211.90.90 2106.90.90 | Chá, mesmo aromatizado |
+| 29 | 17.106.00 | 2008.19.00 | Milho para pipoca (micro-ondas) |
+| 30 | 17.116.00 | 008.13 009.09 | Sementes de anis (erva-doce), badiana (anis-estrelado), funcho, coentro, cominho ou alcaravia; bagas de zimbro; fruta seca, misturas de fruta seca ou de fruta de casa rija; quando acondicionadas em saquinhos, especialmente, para a preparação de infusões ou de tisanas (“chás”) (AC pelo Dec. 24970/20 – efeitos a partir de 1º.03.2020 – Conv. ICMS 240/19) |
+| TELHAS E OUTROS PRODUTOS CERÂMICOS PARA CONSTRUÇÃO CONSTANTES DATABELA XI DA PARTE 2 |  |  |  |
+| 1 | 10.025.00 | 6901.00.00 | Tijolos, placas (lajes), ladrilhos e outras peças cerâmicas de farinhas siliciosas fósseis (kieselghur, tripolita, diatomita, por exemplo) ou de terras siliciosas semelhantes |
+| 2 | 10.026.00 | 6902 | Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para uso na construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes |
+| 3 | 10.027.00 | 6904 | Tijolos para construção, tijoleiras, tapa-vigas e produtos semelhantes, de cerâmica |
+| 4 | 10.028.00 | 6905 | Telhas, elementos de chaminés, condutores de fumaça, ornamentos arquitetônicos, de cerâmica, e outros produtos cerâmicos para uso na construção |
+| 5 | 10.029.00 | 6906.00.00 | Tubos, calhas ou algerozes e acessórios para canalizações, de cerâmica |
+| 6 | 10.030.00 | 6907 | Ladrilhos e placas de cerâmica, exclusivamente para pavimentação ou revestimento |
+| 7 | 10.030.01 | 6907 | Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00 |
+| 8 | 10.031.00 | 6910 | Pias, lavatórios, colunas para lavatórios, banheiras, bidês, sanitários, caixas de descarga, mictórios e aparelhos fixos semelhantes para usos sanitários, de cerâmica |
+| DETERGENTES CONSTANTES DATABELA XII DA PARTE 2 |  |  |  |
+
+| 1 |  | 11.004.00 11.004.00 11.004.00 |  | 3402.50.00 3402.20.00 3402.20.00 | Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação anterior: Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes (NR dada pelo Dec. 26361/21 – efeitos a partir de 1º.08.21 – Conv. ICMS 74/21) Redação original: Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 |  | 11.005.00 11.005.00 |  | 3402.50.00 3402.20.00 | Detergentes líquidos, exceto para lavar roupa (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação original: Detergentes líquidos, exceto para lavar roupa |  |  |  |
+| 3 |  | 11.006.00 11.006.00 11.006.00 |  | 3402.50.00 3402.20.00 3402.20.00 | Detergentes líquidos para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes (NR dada pelo Dec. 27156/22 – efeitos a partir de 02.05.22 – Conv. ICMS 66/22) Redação anterior: Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes (NR dada pelo Dec. 26361/21 – efeitos a partir de 1º.08.21 – Conv. ICMS 74/21) Redação original: Detergente líquido para lavar roupa |  |  |  |
+|  | TABELA II |  |  |  |  |  |  |  |
+|  | Base de Cálculo da substituição tributária para veículos automotores novos em que ocorra |  |  |  |  |  |  |  |
+|  | faturamento direto ao consumidor |  |  |  |  |  |  |  |
+|  | (Parte 1, Capítulo VI, Seção III) |  |  |  |  |  |  |  |
+|  | Veículo saído das Regiões Sul e Sudeste, exclusive do Estado do Espírito Santo |  |  |  |  |  |  |  |
+| Item |  |  | Alíquota do IPI |  |  |  | Base de Cálculo é o % desta coluna sobre o faturamento |  |
+|  |  |  |  |  |  |  | direto a consumidor |  |
+| a) |  |  | 0% |  |  | 45,08% |  |  |
+| b) |  |  | 5% |  |  | 42,75% |  |  |
+| c) |  |  | 10% |  |  | 41,56% |  |  |
+| d) |  |  | 15% |  |  | 38,75% |  |  |
+| e) |  |  | 20% |  |  | 36,83% |  |  |
+| f) |  |  | 25% |  |  | 35,47% |  |  |
+| g) |  |  | 35% |  |  | 32,70% |  |  |
+| h) |  |  | 9% |  |  | 41,94% |  |  |
+| i) |  |  | 14% |  |  | 39,12% |  |  |
+| j) |  |  | 16% |  |  | 38,40% |  |  |
+| k) |  |  | 13% |  |  | 39,49% |  |  |
+| l) |  |  | 6% |  |  | 43,21% |  |  |
+| m) |  |  | 7% |  |  | 42,78% |  |  |
+| n) |  |  | 11% |  |  | 40,24% |  |  |
+| o) |  |  | 12% |  |  | 39,86% |  |  |
+| p) |  |  | 8% |  |  | 42,35% |  |  |
+| q) |  |  | 18% |  |  | 37,71% |  |  |
+| r) |  |  | 1 % |  |  | 44,59% |  |  |
+| s) |  |  | 3 % |  |  | 43,66% |  |  |
+
+| t) | 4% | 43,21% |
+| --- | --- | --- |
+| u) | 5,5% | 42,55% |
+| v) | 6,5% | 42,12% |
+| x) | 7,5% | 41,70% |
+| y) | 1,5% | 44,35% |
+| z) | 9,5% | 40,89% |
+| a.a) | 30% | 35,51% |
+| a.b) | 34% | 34,78% |
+| a.c) | 37% | 32,90% |
+| a.d) | 41% | 31,92% |
+| a.e) | 43% | 31,45% |
+| a.f) | 48% | 30,34% |
+| a.g) | 55% | 28,90% |
+| a.h) | 30% | 34,08% |
+| a.i) | 34% | 33,00% |
+| a.j) | 37% | 32,90% |
+| a.k) | 41% | 31,23% |
+| a.l) | 43% | 30,78% |
+| a.m) | 48% | 29,68% |
+| a.n) | 55% | 28,28% |
+| a.o) | 31% | 33,80% |
+| a.p) | 35,5% | 32,57% |
+| a.q) | 36,5% | 32,32% |
+| a.r) | 2% | 44,12% |
+| a.s) | 3,5% | 43,43% |
+| a.t) | 32% | 33,53% |
+| a.u) | 33% | 33,26% |
+| a.v) | 38% | 31,99% |
+| a.x) | 40% | 31,51% |
+| a.y) | 39% | 31,75% |
+| a.z) | 17% | 38,05% |
+| b.a) | 24% | 35,77% |
+| b.b) (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 12.03.18 – Conv. ICMS 12/18) | 23% | 36,01% |
+| b.c) (AC pelo Dec. 25955/21 – efeitos a partir de 29.12.2020 – Conv. ICMS 142/20) Nota: Vide art. | 19% | 37,42% |
+
+| 4º do Dec. 25955/21 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | TABELA III |  |  |  |  |  |
+|  | Base de Cálculo da substituição tributária para veículos automotores novos em que ocorra |  |  |  |  |  |
+|  | faturamento direto ao consumidor |  |  |  |  |  |
+|  | (Parte 1, Capítulo VI, Seção III) |  |  |  |  |  |
+|  | Veículo saído das Regiões Norte, Nordeste e Centro-Oeste ou do Estado do Espírito Santo |  |  |  |  |  |
+| Item |  | Alíquota do IPI |  |  | Base de Cálculo é o % desta coluna sobre o faturamento |  |
+|  |  |  |  |  | direto a consumidor |  |
+| a) |  | 0% |  | 81,67% |  |  |
+| b) |  | 5% |  | 77,25% |  |  |
+| c) |  | 10% |  | 74,83% |  |  |
+| d) |  | 15% |  | 69,66% |  |  |
+| e) |  | 20% |  | 66,42% |  |  |
+| f) |  | 25% |  | 63,49% |  |  |
+| g) |  | 35% |  | 58,33% |  |  |
+| h) |  | 9% |  | 75,60% |  |  |
+| i) |  | 14% |  | 70,34% |  |  |
+| j) |  | 16% |  | 68,99% |  |  |
+| k) |  | 13% |  | 71,04% |  |  |
+| l) |  | 6% |  | 78,01% |  |  |
+| m) |  | 7% |  | 77,19% |  |  |
+| n) |  | 11% |  | 72,47% |  |  |
+| o) |  | 12% |  | 71,75% |  |  |
+| p) |  | 8% |  | 76,39% |  |  |
+| q) |  | 18% |  | 67,69% |  |  |
+| r) |  | 1 % |  | 80,73% |  |  |
+| s) |  | 3 % |  | 78,96% |  |  |
+| t) |  | 4% |  | 78,10% |  |  |
+| u) |  | 5,5% |  | 76,84% |  |  |
+| v) |  | 6,5% |  | 76,03% |  |  |
+| x) |  | 7,5% |  | 75,24% |  |  |
+| y) |  | 1,5% |  | 80,28% |  |  |
+| z) |  | 9,5% |  | 73,69% |  |  |
+| a.a) |  | 30% |  | 62,14% |  |  |
+| a.b) |  | 34% |  | 60,11% |  |  |
+| a.c) |  | 37% |  | 58,66% |  |  |
+| a.d) |  | 41% |  | 56,84% |  |  |
+| a.e) |  | 43% |  | 55,98% |  |  |
+| a.f) |  | 48% |  | 53,92% |  |  |
+| a.g) |  | 55% |  | 51,28% |  |  |
+| a.h) |  | 30% |  | 60,89% |  |  |
+| a.i) |  | 34% |  | 58,89% |  |  |
+| a.j) |  | 37% |  | 58,66% |  |  |
+| a.k) |  | 41% |  | 55,62% |  |  |
+| a.l) |  | 43% |  | 54,77% |  |  |
+| a.m) |  | 48% |  | 52,76% |  |  |
+| a.n) |  | 55% |  | 50,17% |  |  |
+| a.o) |  | 31% |  | 60,38% |  |  |
+| a.p) |  | 35,5% |  | 58,10% |  |  |
+| a.q) |  | 36,5% |  | 57,63% |  |  |
+
+| a.r) |  | 2% |  | 79,83% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a.s) |  | 3,5% |  | 78,52% |  |  |  |
+| a.t) |  | 32% |  | 59,88% |  |  |  |
+| a.u) |  | 33% |  | 59,38% |  |  |  |
+| a.v) |  | 38% |  | 57,02% |  |  |  |
+| a.x) |  | 40% |  | 56,13% |  |  |  |
+| a.y) |  | 39% |  | 56,57% |  |  |  |
+| a.z) |  | 17% |  | 68,33% |  |  |  |
+| b.a) |  | 24% |  | 64,06% |  |  |  |
+| b.b) (AC pelo Dec. 22876/18 – efeitos a partir de 12.03.18 – Conv. ICMS 12/18) |  | 23% |  | 64,66% |  |  |  |
+| b.c) (AC pelo Dec. 25955/21 – efeitos a partir de 29.12.20 – Conv. ICMS 142/20) Nota: Vide art. 4º do Dec. 25955/21 |  | 19% |  | 67,15% |  |  |  |
+|  | TABELA IV |  |  |  |  |  |  |
+|  | Base de Cálculo da substituição tributária para veículos automotores novos em que ocorra |  |  |  |  |  |  |
+|  | faturamento direto ao consumidor |  |  |  |  |  |  |
+|  | (Parte 1, Capítulo VI, Seção III) |  |  |  |  |  |  |
+|  | Para as operações sujeitas à alíquota interestadual de 4% (quatro por cento) |  |  |  |  |  |  |
+| Item |  |  | Alíquota do IPI |  |  | Base de Cálculo é o % desta coluna sobre o faturamento |  |
+|  |  |  |  |  |  | direto a consumidor |  |
+| a) |  |  | 0% |  | 24,95% |  |  |
+| b) |  |  | 1% |  | 24,69% |  |  |
+| c) |  |  | 1,5% |  | 24,56% |  |  |
+| d) |  |  | 2% |  | 24,44% |  |  |
+| e) |  |  | 3% |  | 24,19% |  |  |
+| f) |  |  | 3,5% |  | 24,07% |  |  |
+| g) |  |  | 4% |  | 23,95% |  |  |
+| h) |  |  | 5% |  | 23,71% |  |  |
+
+| i) | 5,5% | 23,6% |
+| --- | --- | --- |
+| j) | 6% | 23,48% |
+| k) | 6,5% | 23,37% |
+| l) | 7% | 23,25% |
+| m) | 7,5% | 23,14% |
+| n) | 8% | 23,03% |
+| o) | 9% | 22,81% |
+| p) | 9,5% | 22,7% |
+| q) | 10% | 22,59% |
+| r) | 11% | 22,38% |
+| s) | 12% | 22,18% |
+| t) | 13% | 21,97% |
+| u) | 14% | 21,77% |
+| v) | 15% | 21,58% |
+| w) | 16% | 21,38% |
+| x) | 18% | 21,01% |
+| y) | 20% | 20,65% |
+| z) | 25% | 19,79% |
+| a.a) | 30% | 19,01% |
+| a.b) | 31% | 18,86% |
+| a.c) | 32% | 18,71% |
+| a.d) | 33% | 18,57% |
+| a.e) | 34% | 18,42% |
+| a.f) | 35% | 18,28% |
+| a.g) | 35,5% | 18,21% |
+| a.h) | 36,5% | 18,08% |
+| a.i) | 37% | 18,01% |
+| a.j) | 38% | 17,87% |
+| a.k) | 40% | 17,61% |
+| a.l) | 41% | 17,48% |
+| a.m) | 43% | 17,23% |
+| a.n) | 48% | 16,63% |
+| a.o) | 55% | 15,86% |
+| a.p) | 39% | 17,74% |
+| a.q) | 17% | 21,20% |
+| a.r) | 24% | 19,95% |
+| a.s) (AC pelo Dec. 22876, de 21.05.18 – efeitos a partir de 12.03.18 – Conv. ICMS 12/18) | 23% | 20,13% |
 
 a.t) (AC pelo Dec. 25955/21 – efeitos a partir de 29.12.2020 – Conv. ICMS 142/20) Nota: Vide art. 4º do Dec. 25955/21
 

@@ -1,11 +1,11 @@
 # Manual-de-Boas-Praticas-NFC-e---BP-2018.001---versao-1-0
 
-> Conversão automática do PDF original `Manual-de-Boas-Praticas-NFC-e---BP-2018.001---versao-1-0.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Manual-de-Boas-Praticas-NFC-e---BP-2018.001---versao-1-0.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-BP 2018.001 - Versão 1.0  |   Maio de 2018
+BP 2018.001 - Versão 1.0 | Maio de 2018
 
 
 <!-- página 2 -->
@@ -53,9 +53,17 @@ deverá seguir os padrões definidos nos Manuais, nas Notas Técnicas e nos Esqu
 
 XML NF-e - Pacote de Liberação. Verificar últimas versões disponíveis em:
 
+<!-- figura f5ad4b116841 -->
+
+> **[Figura, página 3, descrita em texto a partir da imagem]**
+>
+> Texto: Endereço do Portal da NF-e
+>
+> Caixa com ícone de mão apontando e o texto: `http://www.nfe.fazenda.gov.br/portal/principal.aspx.`
+
 http://www.nfe.fazenda.gov.br/portal/principal.aspx.
 
-2.  Utilização do ambiente de homologação para realização de testes
+2. Utilização do ambiente de homologação para realização de testes
 
 O ambiente de homologação é disponibilizado para possibilitar a realização de testes
 
@@ -94,7 +102,7 @@ Para evitar rejeições decorrentes de cadastro de produtos realizado incorretam
 
 cadastrar novo produto, o sistema deve ter a funcionalidade de testar (de preferência de
 
-forma automática) conforme conjunto de regras existente para a NFC-e.  (autorização
+forma automática) conforme conjunto de regras existente para a NFC-e. (autorização
 
 da NFC-e, contendo tal produto, no ambiente de Homologação das SEFAZ
 
@@ -110,7 +118,7 @@ Para auxiliar o desenvolvimento e a manutenção da aplicação, o anexo único 
 
 50 maiores rejeições em um só dia.
 
-4.  Venda rápida
+4. Venda rápida
 
 A Solução Sistêmica para Emissão de NFC-e deverá permitir a venda rápida e fácil,
 
@@ -118,7 +126,7 @@ sem cadastrar o consumidor final, podendo, facultado ao consumidor final, inform
 
 apenas o CPF/CNPJ ou identificação de estrangeiro.
 
-5.  Identificar o destinatário
+5. Identificar o destinatário
 
 A Solução Sistêmica para Emissão de NFC-e deverá permitir a venda sem a
 
@@ -128,13 +136,13 @@ das Nota Técnicas e Manuais, bem como, observando os casos de obrigatoriedade
 
 definidos em legislação tributária.
 
-6.  Calcular automaticamente os tributos
+6. Calcular automaticamente os tributos
 
 A Solução Sistêmica para Emissão de NFC-e poderá preencher automaticamente os
 
 cálculos de tributos, para agilizar a venda e a emissão da NFC-e.
 
-7.  Transmissão do XML da NFC-e
+7. Transmissão do XML da NFC-e
 
 O arquivo XML da NFC-e emitida deve ser transmitido para Secretaria de Fazenda
 
@@ -142,7 +150,7 @@ Estadual assinado digitalmente, conforme o Manual de Orientação do Contribuint
 
 (MOC).
 
-8.  Suportar o certificado A1 e/ou A3
+8. Suportar o certificado A1 e/ou A3
 
 A Solução Sistêmica para Emissão de NFC-e poderá aceitar certificados de assinatura
 
@@ -161,13 +169,13 @@ certificados digitais utilizados para emissão e transmissão da NFC-e, gerando 
 
 antecipados (1 mês) sobre o futuro vencimento do certificado digital em uso.
 
-9.  Tempo para transmissão e autorização
+9. Tempo para transmissão e autorização
 
 O tempo de transmissão e autorização da NFC-e deverá respeitar o Manual de
 
 Orientação do Contribuinte (MOC).
 
-10.  Possuir histórico e Status das notas
+10. Possuir histórico e Status das notas
 
 A Solução Sistêmica para Emissão de NFC-e deverá manter os status de cada NFC-e
 
@@ -197,13 +205,21 @@ utilização de papel.
 
 Disponível em:
 
+<!-- figura e4f3c462dd36 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Texto: Caminho dos manuais no Portal da NF-e
+>
+> Caixa com ícone de mão apontando e o texto: `http://www.nfe.fazenda.gov.br/portal/principal.aspx` - Documentos - Manuais
+
 http://www.nfe.fazenda.gov.br/portal/principal.aspx - Documentos - Manuais
 
 O contribuinte deverá utilizar impressora comum (não fiscal), exceto impressora
 
 matricial pela dificuldade de impressão do QR-Code.
 
-12.  Backup
+12. Backup
 
 A Solução Sistêmica para Emissão de NFC-e deverá permitir que o usuário faça o
 
@@ -211,7 +227,7 @@ backup dos dados contidos no seu sistema, tanto de NFC-e como de cadastro de
 
 clientes e produtos.
 
-13.  Enviar a NFC-e para o e-mail do consumidor final
+13. Enviar a NFC-e para o e-mail do consumidor final
 
 A Solução Sistêmica para Emissão de NFC-e poderá permitir o envio para o destinatário
 
@@ -226,11 +242,11 @@ DANFE NFC-e poderá ter sua impressão substituída pelo envio em formato eletr�
 
 ou pelo envio da chave de acesso do documento fiscal a qual ele se refere.
 
-14.  Não emitir NFC-e sem que esteja cadastrado o CSC e seu identificador.
+14. Não emitir NFC-e sem que esteja cadastrado o CSC e seu identificador.
 
 O CSC corresponde a um código de segurança alfanumérico de conhecimento apenas
 
-da Secretaria de Fazenda do Estado do emitente e do próprio contribuinte.  O CSC (e
+da Secretaria de Fazenda do Estado do emitente e do próprio contribuinte. O CSC (e
 
 seu identificador – nº sequencial) é utilizado para cálculo do “hash do QR Code”, que é
 
@@ -238,7 +254,7 @@ um dos parâmetros do QR Code.
 
 O software deverá permitir o pré-cadastramento do CSC para ser utilizado na impressão
 
-do DANFE NFC-e.  Observar que, a critério da Unidade Federada, o CSC para uso no
+do DANFE NFC-e. Observar que, a critério da Unidade Federada, o CSC para uso no
 
 ambiente de produção difere do CSC para uso no ambiente de homologação.
 
@@ -248,7 +264,7 @@ Caso tenha dúvidas sobre o fornecimento e utilização do CSC, consulte o Manua
 
 Especificações Técnicas do DANFE NFC-e e QR Code (última versão).
 
-15.  A emissão de NFC-e em contingência off-line deve ser tratada como exceção,
+15. A emissão de NFC-e em contingência off-line deve ser tratada como exceção,
 
 sendo que a regra deve ser a emissão com autorização em tempo real.
 
@@ -270,7 +286,7 @@ Aparentemente a maior quantidade de emissão em contingência está vinculada co
 
 Provavelmente, o investimento no tratamento das falhas de comunicação pelas soluções sistêmicas vão reduzir de forma sensível a quantidade de NFC-e autorizadas em contingência.
 
-16.  O aplicativo deve transmitir as NFC-e emitidas em contingência logo após
+16. O aplicativo deve transmitir as NFC-e emitidas em contingência logo após
 
 cessados problemas técnicos.
 
@@ -285,7 +301,7 @@ obtenção da autorização de uso.
 
 7
 
-17.  Contingência off-line e autorização da nota.
+17. Contingência off-line e autorização da nota.
 
 Quando a contingência off-line for utilizada após uma solicitação de autorização de uma
 
@@ -297,7 +313,7 @@ deva ser cancelada ou não. Mais informações no Manual de Especificações da
 
 Contingência Off-line para NFC-e (última versão).
 
-18.  O software deve ser capaz de efetuar cancelamento (evento) e inutilizar
+18. O software deve ser capaz de efetuar cancelamento (evento) e inutilizar
 
 numeração não utilizada.
 
@@ -307,7 +323,7 @@ software deverá permitir a inutilização da numeração da NFC-e. Destaca-se q
 
 e emitida em contingência não pode ter sua numeração inutilizada.
 
-19.  Não possuir alternativa de controle de vendas sem a emissão de NFC-e.
+19. Não possuir alternativa de controle de vendas sem a emissão de NFC-e.
 
 O aplicativo não deve possuir nenhuma funcionalidade que permita controlar vendas
 
@@ -315,7 +331,7 @@ sem a emissão de NFC-e ou outro documento fiscal hábil, sob pena de
 
 responsabilidade tributária solidária, bem como as civil e criminal.
 
-21.  Permitir consulta de notas emitidas.
+21. Permitir consulta de notas emitidas.
 
 O software deverá permitir a consulta das NFC-e emitidas, possibilitando inclusive a
 
@@ -323,7 +339,7 @@ seleção de alguma para nova impressão do DANFE NFC-e, quando solicitada pelo
 
 consumidor.
 
-22.  Permitir a correção de erros que geraram a rejeição da nota.
+22. Permitir a correção de erros que geraram a rejeição da nota.
 
 A NFC-e pode ser rejeitada, conforme regras de validação previamente divulgadas em
 
@@ -352,13 +368,13 @@ regras deste tipo.
 
 8
 
-23.  Permitir a integração com sistemas gerenciais da empresa.
+23. Permitir a integração com sistemas gerenciais da empresa.
 
 É recomendável a integração do software emissor de NFC-e com o sistema gerencial
 
 da empresa. É uma maneira de agilizar e otimizar o trabalho do contribuinte.
 
-24.  Permitir a integração com sistema de pagamento por cartão (Transferência
+24. Permitir a integração com sistema de pagamento por cartão (Transferência
 
 Eletrônica de Fundos - TEF).
 
@@ -366,7 +382,7 @@ O programa deverá possibilitar sua integração com o sistema de autorização 
 
 pagamento com cartão de crédito ou débito (TEF) para uso opcional pelo contribuinte.
 
-25.  Permitir a exportação dos arquivos XML para o sistema de contabilidade da
+25. Permitir a exportação dos arquivos XML para o sistema de contabilidade da
 
 empresa.
 
@@ -374,7 +390,7 @@ O software deverá permitir a exportação dos arquivos XML da NFC-e, tanto o ar
 
 do documento fiscal quanto o XML da resposta da SEFAZ.
 
-26.  Permitir a exportar e importar arquivos XML.
+26. Permitir a exportar e importar arquivos XML.
 
 O contribuinte pode ter a necessidade de transmitir as NFC-e emitidas em contingência
 

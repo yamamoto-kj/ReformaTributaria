@@ -22,221 +22,74 @@ palavras_chave:
 
 # OCPC 05 - Contratos de Concessão
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS ORIENTAÇÃO OCPC 05 CONTRATOS DE CONCESSÃO Sumário
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Item
+ORIENTAÇÃO OCPC 05
 
-OBJETIVO E ALCANCE
+CONTRATOS DE CONCESSÃO
 
-1–6
-
-ASPECTOS GERAIS APLICÁVEIS À TODAS AS CONCESSÕES
-
-7 – 51
-
-Direito de outorga ou direito da concessão (concessão onerosa)
-
-10 – 15
-
-Modelo de ativo intangível e de ativo financeiro (bifurcado)
-
-16 – 20
-
-Ajuste a valor presente do ativo financeiro
-
-21
-
-Classificação do ativo financeiro no balanço patrimonial
-
-22
-
-Classificação da remuneração do ativo finaceiro na demonstração do resultado
-
-23
-
-Infraestrutura na fase de construção – classificação no modelo bifurcado
-
-24 – 27
-
-Mensuração do ativo intangível direito de outoga – contrapartida em dinheiro
-
-28
-
-Mensuração do ativo intangível direito de outorga – contrapartida em serviços de construção/melhorias
-
-29
-
-Serviços de construção que representam potencial de geração de receita adicional
-
-30
-
-Serviços de construção que não representam potencial de geração de receita adicional
-
-31 – 33
-
-Custos de empréstimos
-
-34 – 35
-
-Bens móveis recebidos do poder concedente
-
-36 – 37
-
-Bens vinculados à concessão
-
-38 – 40
-
-Adições subsequentes ao ativo intangível
-
-41
-
-Amortização do ativo intangível
-
-42
-
-Reconhecimento da receita de construção
-
-43
-
-Provisão para gastos correntes com manutenção e operação
-
-44
-
-Provisão para manutenção, reparos e substituições
-
-45 – 46
-
-Aplicação retroativa da ICPC 01, na data de transição
-
-47
-
-Aplicação da ICPC 01, na data de transição, quando impraticável a aplicação retroativa
-
-48 – 50
-
-Divulgação
-
-51
-
-CONCESSÃO DE RODOVIAS
-
-52
-
-Aplicação da ICPC 01
-
-52
-
-CONCESSÃO DE FERROVIAS
-
-53 – 62
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO E ALCANCE | 1 – 6 |
+| ASPECTOS GERAIS APLICÁVEIS À TODAS AS CONCESSÕES | 7 – 51 |
+| Direito de outorga ou direito da concessão (concessão onerosa) | 10 – 15 |
+| Modelo de ativo intangível e de ativo financeiro (bifurcado) | 16 – 20 |
+| Ajuste a valor presente do ativo financeiro | 21 |
+| Classificação do ativo financeiro no balanço patrimonial | 22 |
+| Classificação da remuneração do ativo finaceiro na demonstração do resultado | 23 |
+| Infraestrutura na fase de construção – classificação no modelo bifurcado | 24 – 27 |
+| Mensuração do ativo intangível direito de outoga – contrapartida em dinheiro | 28 |
+| Mensuração do ativo intangível direito de outorga – contrapartida em serviços de construção/melhorias | 29 |
+| Serviços de construção que representam potencial de geração de receita adicional | 30 |
+| Serviços de construção que não representam potencial de geração de receita adicional | 31 – 33 |
+| Custos de empréstimos | 34 – 35 |
+| Bens móveis recebidos do poder concedente | 36 – 37 |
+| Bens vinculados à concessão | 38 – 40 |
+| Adições subsequentes ao ativo intangível | 41 |
+| Amortização do ativo intangível | 42 |
+| Reconhecimento da receita de construção | 43 |
+| Provisão para gastos correntes com manutenção e operação | 44 |
+| Provisão para manutenção, reparos e substituições | 45 – 46 |
+| Aplicação retroativa da ICPC 01, na data de transição | 47 |
+| Aplicação da ICPC 01, na data de transição, quando impraticável a aplicação retroativa | 48 – 50 |
+| Divulgação | 51 |
+| CONCESSÃO DE RODOVIAS | 52 |
+| Aplicação da ICPC 01 | 52 |
+| CONCESSÃO DE FERROVIAS | 53 – 62 |
 
 OCPC_05
 
-Características dos contratos e aplicação da ICPC 01
+| Características dos contratos e aplicação da ICPC 01 | 53 – 61 |
+| --- | --- |
+| Tratmento da infraestrutura fora do alcance da ICPC 01 | 62 |
+| INDÚSTRIA DE ENERGIA | 63 – 130 |
+| Atividade de distribuição | 64 – 83 |
+| Características dos contratos e aplicação da ICPC 01 | 64 – 65 |
+| Modelo a ser utilizado | 66 – 69 |
+| Método de amortização do ativo intangível com vida útil definida (CPC 04, itens 97 a 99) | 70 – 73 |
+| Reconhecimento da margem da receita da construção da infraestrutura, da operação e da manutenção | 74 – 78 |
+| Obrigações especiais | 79 – 83 |
+| Atividade de transmissão | 84 – 96 |
+| Características dos contratos e aplicação da ICPC 01 | 84 - 91 |
+| Modelo a ser utilizado | 92 – 93 |
+| Considerações do modelo ativo financeiro | 94 |
+| Tratamento das adições por expansão e reforço | 95 |
+| Tratamento das adições e baixas por substituição | 96 |
+| Atividade de geração | 97 – 130 |
+| Características dos contratos e aplicação da ICPC 01 | 97 – 103 |
+| Modelo a ser utilizado no caso de se aplicar a ICPC 01 | 104 – 106 |
+| Contratos de concessão de geração fora do alcance da ICPC 01 | 107 – 108 |
+| Adoção inicial do CPC 27 | 109 – 115 |
+| Amortização dos bens integrantes da infraestrutura de geração | 116 – 117 |
+| Reconhecimento da receita dos contratos de venda de energia (PPA) pelas geradoras | 118 |
+| Registro dos custos socioambientais relacionados à construção dos empreendimentos de energia | 119 – 120 |
+| Registro dos custos de renovação das licenças ambientais após a entrada em operação comercial do empreendimento | 121 |
+| Registro de custos retardatários | 122 – 123 |
+| Despesas de manutenção | 124 |
+| Concessão onerosa | 125 – 127 |
+| Prorrogação e renovação do prazo da concessão das geradoras, transmissoras e distribuidoras | 128 – 130 |
 
-53 – 61
-
-Tratmento da infraestrutura fora do alcance da ICPC 01
-
-62
-
-INDÚSTRIA DE ENERGIA
-
-63 – 130
-
-Atividade de distribuição
-
-64 – 83
-
-Características dos contratos e aplicação da ICPC 01
-
-64 – 65
-
-Modelo a ser utilizado
-
-66 – 69
-
-Método de amortização do ativo intangível com vida útil definida (CPC 04, itens 97 a 99)
-
-70 – 73
-
-Reconhecimento da margem da receita da construção da infraestrutura, da operação e da manutenção
-
-74 – 78
-
-Obrigações especiais
-
-79 – 83
-
-Atividade de transmissão
-
-84 – 96
-
-Características dos contratos e aplicação da ICPC 01
-
-84 - 91
-
-Modelo a ser utilizado
-
-92 – 93
-
-Considerações do modelo ativo financeiro
-
-94
-
-Tratamento das adições por expansão e reforço
-
-95
-
-Tratamento das adições e baixas por substituição
-
-96 97 – 130
-
-Atividade de geração Características dos contratos e aplicação da ICPC 01
-
-97 – 103
-
-Modelo a ser utilizado no caso de se aplicar a ICPC 01
-
-104 – 106
-
-Contratos de concessão de geração fora do alcance da ICPC 01
-
-107 – 108
-
-Adoção inicial do CPC 27
-
-109 – 115
-
-Amortização dos bens integrantes da infraestrutura de geração
-
-116 – 117
-
-Reconhecimento da receita dos contratos de venda de energia (PPA) pelas geradoras Registro dos custos socioambientais empreendimentos de energia
-
-relacionados
-
-construção
-
-dos
-
-Registro dos custos de renovação das licenças ambientais após a entrada em operação comercial do empreendimento
-
-118 119 – 120 121 122 – 123
-
-Registro de custos retardatários Despesas de manutenção
-
-124
-
-Concessão onerosa
-
-125 – 127
-
-Prorrogação e renovação do prazo da concessão das geradoras, transmissoras e distribuidoras
-
-128 – 130
-
-OCPC_05
+OCPC_05 2
 
 Objetivo e alcance 1.
 

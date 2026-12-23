@@ -1,6 +1,6 @@
 # NT-2016_003---Versao-1_50-Nova-Tabela-de-NCM-e-Utrib---vigencia-01-01-2019
 
-> Conversão automática do PDF original `NT-2016_003---Versao-1_50-Nova-Tabela-de-NCM-e-Utrib---vigencia-01-01-2019.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-2016_003---Versao-1_50-Nova-Tabela-de-NCM-e-Utrib---vigencia-01-01-2019.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -50,9 +50,9 @@ Versão Publicação Descrição
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -75,21 +75,44 @@ Sistema Nota Fiscal Eletrônica NT 2016.003 – Tabelas de Medidas Tributárias 
 
 1 Resumo
 
-A “Tabela de NCM e Respecva Utrib (Comércio Exterior)” será atualizada no Portal da NF-e para incluir 9
+A “Tabela de NCM e Respec va Utrib (Comércio Exterior)” será atualizada no Portal da NF-e para incluir 9
 
-(nove) novos códigos e excluir outros 9 (nove), a parr de 01/01/2019, em função da publicação das
+(nove) novos códigos e excluir outros 9 (nove), a par r de 01/01/2019, em função da publicação das
 
 Resoluções Camex nº 58 e 71 /2018 e deﬁnição da RFB e MDIC.
 
-2 Objevo
+2 Obje vo
 
-Divulgar a publicação da Nova “Tabela de NCM e respecva Utrib  – Vigência a parr de 01-01-2019, no portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;, aba “Documentos”, opção “Diversos”.
+Divulgar a publicação da Nova “Tabela de NCM e respec va Utrib – Vigência a par r de 01-01-2019, no portal da NF-e &lt;www.nfe.fazenda.gov.br&gt;, aba “Documentos”, opção “Diversos”.
 
-Os códigos incluídos na tabela de NCM estão realçados em verde com a informação de início de vigência em 01/01/2019. Os códigos NCM exntos estão realçados em vermelho, com informação ﬁm de vigência 31/12/2018. Segue tabela com as inclusões/alterações.
+Os códigos incluídos na tabela de NCM estão realçados em verde com a informação de início de vigência em 01/01/2019. Os códigos NCM ex ntos estão realçados em vermelho, com informação ﬁm de vigência 31/12/2018. Segue tabela com as inclusões/alterações.
+
+<!-- figura ea62c7004b38 -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Tabela: NCM incluídos e excluídos (Camex 58/2018, Camex 71/2018 e extinção da Tabela X do Novoex)
+>
+> | Ato | NCM incluído | DESCRIÇÃO | NCM excluído | DESCRIÇÃO |
+> |---|---|---|---|---|
+> | Resolução Camex nº 58/2018 | 2707.50.10 | Misturas que contenham trimetilbenzenos e etiltoluenos, como componentes majoritários | 2707.50.00 | - Outras misturas de hidrocarbonetos aromáticos que destilem (incluindo as perdas) uma fração igual ou superior a 65 %, em volume, a 250 °C, segundo o método ISO 3405 (equivalente ao método ASTM D 86) |
+> | Resolução Camex nº 58/2018 | 2707.50.90 | Outras |  |  |
+> | Resolução Camex nº 58/2018 | 3105.30.00 | - Hidrogeno-ortofosfato de diamônio (fosfato diamônico ou diamoniacal) | 3105.30.10 | Que contenha 6 mg/kg ou mais de arsênio |
+> | Resolução Camex nº 58/2018 |  |  | 3105.30.90 | Outros |
+> | Resolução Camex nº 58/2018 | 3823.70.40 | Cetílico | 3823.70.30 | Outras misturas de álcoois primários alifáticos |
+> | Resolução Camex nº 71/2018 | 2909.19.20 | Sevoflurano |  |  |
+> | Resolução Camex nº 71/2018 | 3003.90.97 | Sevoflurano |  |  |
+> | Resolução Camex nº 71/2018 | 3004.90.97 | Sevoflurano |  |  |
+> | Resolução Camex nº 71/2018 | 5403.31.10 | Crus ou branqueados | 5403.31.00 | -- De raiom viscose, sem torção ou com torção não superior a 120 voltas por metro |
+> | Resolução Camex nº 71/2018 | 5403.31.90 | Outros |  |  |
+> | Decisão RFB e MDIC - extinção da Tabela X - Códigos Especiais do Novoex |  |  | 9998.01.01 | Consumo de Bordo – Combustíveis e Lubrificantes para Embarcações |
+> | Decisão RFB e MDIC - extinção da Tabela X - Códigos Especiais do Novoex |  |  | 9998.01.02 | Consumo de Bordo – Combustíveis e Lubrificantes para Aeronovaes |
+> | Decisão RFB e MDIC - extinção da Tabela X - Códigos Especiais do Novoex |  |  | 9998.02.01 | Consumo de Bordo –- Qualquer outra mercadoria para Embarcações |
+> | Decisão RFB e MDIC - extinção da Tabela X - Códigos Especiais do Novoex |  |  | 9998.02.02 | Consumo de Bordo – Qualquer outra mercadoria para Aeronaves |
 
 3 Divulgação
 
-De forma adicional, para evitar rejeições nas autorizações de NF-e, a parr de 01/01/2019, serão publicados alertas acerca dessas alterações nos portais das Administrações Tributárias Estaduais e Federal, a parr de 01/12/2018.
+De forma adicional, para evitar rejeições nas autorizações de NF-e, a par r de 01/01/2019, serão publicados alertas acerca dessas alterações nos portais das Administrações Tributárias Estaduais e Federal, a par r de 01/12/2018.
 
 4 Prazo de Implantação
 

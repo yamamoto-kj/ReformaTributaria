@@ -1,6 +1,6 @@
 # Manual_de_Orientacao_Contribuinte_v_6.00
 
-> Conversão automática do PDF original `Manual_de_Orientacao_Contribuinte_v_6.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Manual_de_Orientacao_Contribuinte_v_6.00.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -25,13 +25,13 @@ Controle de Versões
 | Versão | Data | Ato COTEPE |
 | --- | --- | --- |
 
-Versão Data Ato COTEPE 0.1.0 16/12/2005 – SC  1.0.0 06/01/2006 – SP Ato COTEPE/ICMS Nº 72, de 20.12.2005 1.0.1 11/01/2006 – GO  1.0.2 19/01/2006 – SP  1.1.0 26/01/2006 – SP  1.1.1 30/05/2006 – SP consolidação das seguintes erratas: - Errata 13-03-2006
+0.1.0 16/12/2005 – SC 1.0.0 06/01/2006 – SP Ato COTEPE/ICMS Nº 72, de 20.12.2005 1.0.1 11/01/2006 – GO 1.0.2 19/01/2006 – SP 1.1.0 26/01/2006 – SP 1.1.1 30/05/2006 – SP consolidação das seguintes erratas: - Errata 13-03-2006
 
 - Errata 21-03-2006 - Errata 05-05-2006
 
 - Errata 08-05-2006 - Errata 25-05-2006
 
-2.0.0 27/11/2006 – SP/RS  2.0.1 23.04/2007 – SP/RS/GO  2.0.2 29/06/2007 - SP/RS Ato COTEPE/ICMS Nº 14, de 12.11.2007 2.0.2a 16/06/2008 - SP Ato COTEPE/ICMS Nº 22, de 25.06.2008 3.0 16/03/2009 – SP/RS Ato COTEPE/ICMS nº 3, de 19.03.2009 4.0 21/09/2009 – SP/RS Ato COTEPE/ICMS nº 39, de 19.11.2009 4.0.1 03/11/2009 – SP/RS Errata da versão 4.0 Ato COTEPE/ICMS Nº 49, de 27.11.2009 4.0.1-NT 2009/06 Dez/2009 – com atualizações da NT 2009/006
+2.0.0 27/11/2006 – SP/RS 2.0.1 23.04/2007 – SP/RS/GO 2.0.2 29/06/2007 - SP/RS Ato COTEPE/ICMS Nº 14, de 12.11.2007 2.0.2a 16/06/2008 - SP Ato COTEPE/ICMS Nº 22, de 25.06.2008 3.0 16/03/2009 – SP/RS Ato COTEPE/ICMS nº 3, de 19.03.2009 4.0 21/09/2009 – SP/RS Ato COTEPE/ICMS nº 39, de 19.11.2009 4.0.1 03/11/2009 – SP/RS Errata da versão 4.0 Ato COTEPE/ICMS Nº 49, de 27.11.2009 4.0.1-NT 2009/06 Dez/2009 – com atualizações da NT 2009/006
 
 5.0 Março 2012 – SP/RS com atualizações das NT 2010/001, 2010/002, 2010/004, 2010/005, 2010/007, 2010/008, 2010/009, 2010/010, 2011/001, 2011/002, 2011/003, 2011/004, 2011/005, 2011/007, 2012/001
 
@@ -57,6 +57,8 @@ Identificação e vigência do Manual
 | Pacote de liberação de Schema XML |  |  |  |  |
 | Data de início de vigência no ambiente de homologação |  |  |  |  |
 | Data de início de vigência no ambiente de produção |  |  |  |  |
+
+Versões de leiautes do PL_008g
 
 | Leiaute | versão | Observação |
 | --- | --- | --- |
@@ -117,7 +119,7 @@ Manual de Orientação do Contribuinte
 
 4.9.3 Descrição do Processo de Recepção de Evento .............................................. 83 4.9.4 Validação do Certificado de Transmissão ......................................................... 83 4.9.5 Validação Inicial da Mensagem no Web Service .............................................. 83 4.9.6 Validação das informações de controle da chamada ao Web Service .............. 84 4.9.7 Validação da Área de Dados ............................................................................ 84 4.9.8 Regras de validação específica dos eventos da Manifestação do Destinatário 86 4.9.9 Final do Processamento do Lote ...................................................................... 86 4.9.10 Sobre os Eventos da Manifestação do Destinatário ...................................... 87 4.9.11 Obrigatoriedade de Manifestação do Destinatário ........................................ 88 4.10 Web Service – RecepcaoEvento – Evento Prévio de Emissão em Contingência (EPEC) da NF-e ............................................................................................................ 89
 
-4.10.1 Emissão do EPEC ........................................................................................ 90 4.10.2 Leiaute Mensagem de Entrada ..................................................................... 91 4.10.3 Leiaute Mensagem de Retorno ..................................................................... 93 4.10.4 Descrição do Processo de Recepção de Evento .......................................... 94 4.10.5 Validação do Certificado de Transmissão ..................................................... 94 4.10.6 Validação Inicial da Mensagem no Web Service .......................................... 94 4.10.7 Validação das informações de controle da chamada ao Web Service .......... 95 4.10.8 Validação da Área de Dados ........................................................................ 95 4.10.9 Regras de validação específica dos eventos de EPEC ................................. 96 4.10.10 Final do Processamento do Lote .................................................................. 98 4.10.11 Controle do Ambiente de Contingência do EPEC ......................................... 99 4.10.12 Controle de EPEC Pendente de Conciliação ................................................ 99 4.10.13 Adaptação nos Serviços de Autorização de Uso......................................... 100 4.10.14 Sincronismo dos Ambientes de Autorização: Situações de Exceção .......... 101 4.10.15 Consulta Pública da NF-e ........................................................................... 102 4.11 Web Service – NfeConsultaDest ........................................................................ 104 4.11.1 Leiaute Mensagem de Entrada ................................................................... 104 4.11.2 Leiaute Mensagem de Retorno ................................................................... 105 4.11.3 Descrição do Processo de Consulta da Relação de Documentos Destinados  106 4.11.4 Validação do Certificado de Transmissão ................................................... 107 4.11.5 Validação Inicial da Mensagem no Web Service ........................................ 107 4.11.6 Validação das informações de controle da chamada ao Web Service ........ 108 4.11.7 Validação da Área de Dados ...................................................................... 108 4.11.8 Processamento da Consulta ....................................................................... 109 4.11.9 Recomendações para evitar o uso indevido ............................................... 110 4.11.10 Recomendações para a SEFAZ ................................................................. 111 4.12 Web Service – NfeDownloadNF ......................................................................... 112 4.12.1 Leiaute Mensagem de Entrada ................................................................... 112 4.12.2 Leiaute Mensagem de Retorno ................................................................... 112 4.12.3 Descrição do Processo de Pedido de Download de NF-e ........................... 113 4.12.4 Validação do Certificado de Transmissão ................................................... 113 4.12.5 Validação Inicial da Mensagem no Web Service ........................................ 114 4.12.6 Validação das informações de controle da chamada ao Web Service ........ 114 4.12.7 Validação da Área de Dados ...................................................................... 115 4.12.8 Processamento do Pedido .......................................................................... 115 4.12.9 Recomendações para evitar o uso indevido ............................................... 117 4.12.10 Sobre o Download da NF-e ........................................................................ 117
+4.10.1 Emissão do EPEC ........................................................................................ 90 4.10.2 Leiaute Mensagem de Entrada ..................................................................... 91 4.10.3 Leiaute Mensagem de Retorno ..................................................................... 93 4.10.4 Descrição do Processo de Recepção de Evento .......................................... 94 4.10.5 Validação do Certificado de Transmissão ..................................................... 94 4.10.6 Validação Inicial da Mensagem no Web Service .......................................... 94 4.10.7 Validação das informações de controle da chamada ao Web Service .......... 95 4.10.8 Validação da Área de Dados ........................................................................ 95 4.10.9 Regras de validação específica dos eventos de EPEC ................................. 96 4.10.10 Final do Processamento do Lote .................................................................. 98 4.10.11 Controle do Ambiente de Contingência do EPEC ......................................... 99 4.10.12 Controle de EPEC Pendente de Conciliação ................................................ 99 4.10.13 Adaptação nos Serviços de Autorização de Uso......................................... 100 4.10.14 Sincronismo dos Ambientes de Autorização: Situações de Exceção .......... 101 4.10.15 Consulta Pública da NF-e ........................................................................... 102 4.11 Web Service – NfeConsultaDest ........................................................................ 104 4.11.1 Leiaute Mensagem de Entrada ................................................................... 104 4.11.2 Leiaute Mensagem de Retorno ................................................................... 105 4.11.3 Descrição do Processo de Consulta da Relação de Documentos Destinados 106 4.11.4 Validação do Certificado de Transmissão ................................................... 107 4.11.5 Validação Inicial da Mensagem no Web Service ........................................ 107 4.11.6 Validação das informações de controle da chamada ao Web Service ........ 108 4.11.7 Validação da Área de Dados ...................................................................... 108 4.11.8 Processamento da Consulta ....................................................................... 109 4.11.9 Recomendações para evitar o uso indevido ............................................... 110 4.11.10 Recomendações para a SEFAZ ................................................................. 111 4.12 Web Service – NfeDownloadNF ......................................................................... 112 4.12.1 Leiaute Mensagem de Entrada ................................................................... 112 4.12.2 Leiaute Mensagem de Retorno ................................................................... 112 4.12.3 Descrição do Processo de Pedido de Download de NF-e ........................... 113 4.12.4 Validação do Certificado de Transmissão ................................................... 113 4.12.5 Validação Inicial da Mensagem no Web Service ........................................ 114 4.12.6 Validação das informações de controle da chamada ao Web Service ........ 114 4.12.7 Validação da Área de Dados ...................................................................... 115 4.12.8 Processamento do Pedido .......................................................................... 115 4.12.9 Recomendações para evitar o uso indevido ............................................... 117 4.12.10 Sobre o Download da NF-e ........................................................................ 117
 
 5 Web Services – Informações Adicionais ...................................................................... 118 5.1 Tabela de Códigos de Erros e Descrições de Mensagens de Erros ................... 118 5.2 Tratamento de Caracteres Especiais no Texto de XML ...................................... 130 5.3 Chave de Acesso da NF-e ................................................................................. 131 5.4 Cálculo do Dígito Verificador da Chave de Acesso da NF-e ............................... 131
 
@@ -238,7 +240,7 @@ A. Contextualização ..........................................................
 
 Anexo XIII – CFOP Específicos ......................................................................................... 294
 
-Anexo XIII.01 - CFOP de Devolução de Mercadoria ...................................................... 294 Anexo XIII.02 -  CFOP de Combustível e Lubrificante .................................................... 297 Anexo XIII.03 - CFOP de Serviço de Transporte ............................................................ 299
+Anexo XIII.01 - CFOP de Devolução de Mercadoria ...................................................... 294 Anexo XIII.02 - CFOP de Combustível e Lubrificante .................................................... 297 Anexo XIII.03 - CFOP de Serviço de Transporte ............................................................ 299
 
 Pág. 11 / 299
 
@@ -348,6 +350,22 @@ conexão, havendo a devolução de uma mensagem de resposta com um recibo que ap
 
 O diagrama a seguir ilustra o fluxo conceitual de comunicação entre o aplicativo do contribuinte e o Portal da Secretaria de Fazenda Estadual:
 
+<!-- figura 69e80a33d2f6 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Diagrama: Arquitetura de Comunicação – Visão Conceitual (NF-e)
+>
+> - **Contribuinte** (contorno tracejado):
+>   - Cliente NFe (ERP ou software específico)
+>   - base de dados "Notas Fiscais"
+>   - Aplicativo de Faturamento (ERP ou software específico)
+> - **Fluxo de Comunicação** por `HTTPS`: seta larga do Contribuinte para a Secretaria de Fazenda Estadual.
+> - **Secretaria de Fazenda Estadual** (contorno tracejado):
+>   - Web Services, Serviços Síncronos (três pontos de entrada): seta dupla ("Transações") com a Aplicação NFE
+>   - Web Services, Serviços Assíncronos (três pontos de entrada): ligados à Aplicação NFE por "Filas de Msgs", uma fila de ida (Serviços Assíncronos → fila → Aplicação NFE) e outra de volta (Aplicação NFE → fila → Serviços Assíncronos)
+>   - Aplicação NFE, ligada por seta dupla à base de dados `NFEs`
+
 Arquitetura de Comunicação – Visão Conceitual
 
 Contribuinte Secretaria de Fazenda Estadual
@@ -357,11 +375,13 @@ Web Services Transações
 | HTTPS |  |
 | --- | --- |
 
-Cliente NFe ( ERP ou software específico )
-
 Serviços Síncronos
 
-Aplicação  NFE
+Cliente NFe ( ERP ou software específico )
+
+Fluxo de Comunicação
+
+Aplicação NFE
 
 Serviços Assíncronos
 
@@ -573,8 +593,8 @@ Schema XML: xmldsig-core-schema_v1.01.xsd
 | XS07 | Reference | G | XS02 | - | 1-1 |  | Grupo Reference |
 | XS08 | URI | A | XS07 | C | 1-1 |  | Atributo URI da tag Reference |
 | XS10 | Transforms | G | XS07 | - | 1-1 |  | Grupo do algorithm de Transform |
-| XS11 | unique Transf Alg | RC | XS10 | - | 1-1 |  | Regra para o atributo Algorithm do Transform ser |
-|  | _ _ |  |  |  |  |  | único. |
+| XS11 | unique_Transf_Alg | RC | XS10 | - | 1-1 |  | Regra para o atributo Algorithm do Transform ser |
+|  |  |  |  |  |  |  | único. |
 | XS12 | Transform | G | XS10 | - | 2-2 |  | Grupo de Transform |
 | XS13 | Algorithm | A | XS12 | C | 1-1 |  | Atributos válidos Algorithm do Transform: |
 |  |  |  |  |  |  |  | http://www.w3.org/TR/2001/REC-xml-c14n-20010315 |
@@ -707,14 +727,66 @@ Manual de Orientação do Contribuinte
 
 Abaixo, o fluxo simplificado de funcionamento:
 
+<!-- figura 2c7b29fadc9a -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviço de Implementação Síncrona
+>
+> Participantes: **Contribuinte** (Aplicativo Cliente) e **Secretaria de Fazenda Estadual** (Web Service e Processamento de Serviços).
+>
+> 1. Aplicativo Cliente → Web Service: (1) Solicitação de serviço
+> 2. Web Service → Processamento de Serviços: (2) Solicitação de serviço
+> 3. Processamento de Serviços → Web Service: (3) Resultado
+> 4. Web Service → Aplicativo Cliente: (4) Resultado
+
 Serviço de Implementação síncrona
 
-| Contribuinte Secretaria de Fazenda Estadual (1) Solicitação de serviço (2) Solicitação de serviço Processamento Aplicativo Web Service de Serviços Cliente (3) Resultado (4) Resultado |  |  |
+<!-- figura 67420da983e2 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviços de implementação síncrona e assíncrona
+>
+> **Serviço de Implementação síncrona** (Contribuinte | Secretaria de Fazenda Estadual)
+>
+> 1. Aplicativo Cliente → Web Service: (1) Solicitação de serviço.
+> 2. Web Service → Processamento de Serviços: (2) Solicitação de serviço.
+> 3. Processamento de Serviços → Web Service: (3) Resultado.
+> 4. Web Service → Aplicativo Cliente: (4) Resultado.
+>
+> **Serviço de Implementação assíncrona** (Contribuinte | Secretaria de Fazenda Estadual)
+>
+> 1. Envio de Solicitação de Serviços → Web Service "Recebe Solicitação de Serviços": (1) Solicitação de serviço.
+> 2. Web Service → Fila de serviços solicitados: (2) Solicitação de serviço.
+> 3. Web Service → Envio de Solicitação de Serviços: (3) Recibo.
+> 4. (4) Envio de Solicitação → Fila de recibos (no contribuinte).
+> 5. (5) Fila de serviços solicitados → Processamento de Serviços.
+> 6. (6) Processamento de Serviços → Fila de serviços processados.
+> 7. (7) Fila de recibos → Consulta Recibo.
+> 8. Consulta Recibo → Web Service "Consulta recibo": (8) Consulta recibo.
+> 9. Fila de serviços processados → Web Service "Consulta recibo": (9) Resultado processamento.
+> 10. Web Service → Consulta Recibo: (10) Resultado processamento.
+
+| Web Service Processamento de Serviços (2) Solicitação de serviço (3) Resultado Contribuinte | Secretaria de Fazenda Estadual |  |
 | --- | --- | --- |
 
 | Aplicativo Cliente |  | (1) Solicitação de serviço |  |
 | --- | --- | --- | --- |
 |  |  | (4) Resultado |  |
+
+<!-- figura 00ed1cac7b28 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviço de implementação síncrona (Aplicativo Cliente e Web Service)
+>
+> Participantes: **Contribuinte** (Aplicativo Cliente) e **Secretaria de Fazenda Estadual** (Web Service e Processamento de Serviços).
+>
+> 1. Aplicativo Cliente → Web Service: "(1) Solicitação de serviço".
+> 2. Web Service → Processamento de Serviços: "(2) Solicitação de serviço".
+> 3. Processamento de Serviços → Web Service: "(3) Resultado".
+> 4. Web Service → Aplicativo Cliente: "(4) Resultado".
 
 Etapas do processo ideal:
 
@@ -746,13 +818,13 @@ Fila de serviços solicitados
 
 Envio de Solicitação de Serviços
 
-| (1 | ) Solicitação de serviç |  |
+| (1) | Solicitação de serviço |  |
 | --- | --- | --- |
 |  | (3) Recibo |  |
 |  | (8) Consulta recibo |  |
-|  | (10) Resultado processame | nto |
+|  | (10) Resultado processamento |  |
 
-(1) Solicitação de serviço (2) Solicitação de serviço
+(2) Solicitação de serviço
 
 Recebe Solicitação
 
@@ -831,6 +903,17 @@ Estrutura de um item da fila:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | Área de controle Área de mensagem |  |  |  |  |
 
+<!-- figura 682cda6a3cbe -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura de um item de fila (área de controle e área de mensagem)
+>
+> | Área | Campos, em ordem |
+> |---|---|
+> | Área de controle | CNPJ do Transmissor; Número do Recibo; data e hora recebimento |
+> | Área de mensagem | XML de Cabeçalho; XML de Dados |
+
 A estrutura de um item é composta pela área de controle (identificador) e pela área de detalhe. As seguintes informações são adotadas como atributos de controle:
 
  CNPJ do transmissor: CNPJ da empresa que enviou a mensagem que não necessita estar vinculado ao CNPJ do estabelecimento emissor da NF-e. Somente o transmissor da mensagem terá acesso ao resultado do processamento das mensagens de solicitação de serviços;  Recibo de entrega: Número sequencial único atribuído para a mensagem pela Secretaria de Fazenda Estadual. Este atributo identifica a mensagem de solicitação de serviços na fila de mensagem;  Data e hora de recebimento da mensagem: Data e hora local do instante de recebimento da mensagem atribuída pela Secretaria de Fazenda Estadual. Este atributo é importante como parâmetro de desempenho do sistema, eliminação de mensagens, adoção do regime de contingência, etc. O tempo médio de resposta é calculado com base neste atributo.
@@ -858,10 +941,36 @@ Nota: O termo fila é utilizado apenas para designar um repositório de recibos 
 
 As chamadas dos Web Services disponibilizados pelos Web Service da NF-e e os respectivos resultados do processamento são realizadas através das mensagens com o seguinte padrão:
 
+<!-- figura a5f925c42f06 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão de Mensagem de chamada/retorno de Web Service (NF-e)
+>
+> A mensagem é uma faixa com dois blocos, lado a lado:
+>
+> | Parte da mensagem | Conteúdo do bloco |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do Web Service |
+
 Padrão de Mensagem de chamada/retorno de Web Service
 
 | versaoDados |  | Estrutura XML definida na documentação do Web Service |
 | --- | --- | --- |
+
+<!-- figura 80314537674c -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão da mensagem de chamada e retorno do Web Service
+>
+> Barra única com dois blocos, da esquerda para a direita:
+>
+> | Parte da mensagem | Conteúdo |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do *Web Service* |
 
 Elemento nfeCabecMsg (SOAP Header) Área de dados (SOAP Body)
 
@@ -933,14 +1042,14 @@ Por exemplo, o tipo numérico de 15 posições com 2 decimais é definido no Sch
 |  | targetNamespace="http://www.portalfiscal.inf.br/nfe" |  |
 |  | elementFormDefault="qualified" attributeFormDefault="unqualified"&gt; |  |
 |  | &lt;xs:import namespace="http://www.w3.org/2000/09/xmldsig#" schemaLocation="xmldsig- |  |
-|  | core-schema v1.01.xsd"/&gt; |  |
-|  | _ &lt;xs:include schemaLocation="tiposBasico v1.00.xsd"/&gt; |  |
-|  | _ &lt;xs:element name="NFe"&gt; |  |
+|  | core-schema_v1.01.xsd"/&gt; |  |
+|  | &lt;xs:include schemaLocation="tiposBasico_v1.00.xsd"/&gt; |  |
+|  | &lt;xs:element name="NFe"&gt; |  |
 |  | &lt;xs:annotation&gt; |  |
 |  | &lt;xs:documentation&gt;Nota Fiscal Eletrônica&lt;/xs:documentation&gt; |  |
 |  | &lt;/xs:annotation&gt; |  |
 
-core-schema_v1.01.xsd"/&gt; &lt;xs:include schemaLocation="tiposBasico_v1.00.xsd"/&gt; &lt;xs:element name="NFe"&gt; &lt;xs:annotation&gt; &lt;xs:documentation&gt;Nota Fiscal Eletrônica&lt;/xs:documentation&gt; &lt;/xs:annotation&gt;  As modificações de leiaute das mensagens dos Web Services podem ser causadas por necessidades técnicas ou em razão da modificação de alguma legislação. As modificações decorrentes de alteração da legislação deverão ser implementadas nos prazos previstos no ato normativo que introduziu a alteração. As modificações de ordem técnica serão divulgadas pela Coordenação Técnica do Sistema e poderão ocorrer sempre que se fizerem necessárias.
+As modificações de leiaute das mensagens dos Web Services podem ser causadas por necessidades técnicas ou em razão da modificação de alguma legislação. As modificações decorrentes de alteração da legislação deverão ser implementadas nos prazos previstos no ato normativo que introduziu a alteração. As modificações de ordem técnica serão divulgadas pela Coordenação Técnica do Sistema e poderão ocorrer sempre que se fizerem necessárias.
 
 Pág. 25 / 299
 
@@ -967,15 +1076,15 @@ Para identificar quais os schemas que sofreram alteração em um determinado pac
 
 Exemplificando:
 
-| PACOTE | PL 001.ZIP _ | PL 002.ZIP _ |
+| PACOTE | PL_001.ZIP | PL_002.ZIP |
 | --- | --- | --- |
 | DATA LIBERAÇÃO | 01/04/2006 | 01/06/2006 |
-| SCHEMAS | enviNFe v1.00.xsd | enviNFe v1.30.xsd |
-|  | _ inutNFe v1.00.xsd | _ inutNFe v1.00.xsd |
-|  | _ cancNFe v1.00.xsd | _ cancNFe v1.00.xsd |
-|  | _ tiposBasico v1.00.xsd | _ tiposBasico v1.01.xsd |
+| SCHEMAS | enviNFe_v1.00.xsd | enviNFe_v1.30.xsd |
+|  | inutNFe_v1.00.xsd | inutNFe_v1.00.xsd |
+|  | cancNFe_v1.00.xsd | cancNFe_v1.00.xsd |
+|  | tiposBasico_v1.00.xsd | tiposBasico_v1.01.xsd |
 
-DATA LIBERAÇÃO 01/04/2006 01/06/2006 SCHEMAS enviNFe_v1.00.xsd enviNFe_v1.30.xsd inutNFe_v1.00.xsd inutNFe_v1.00.xsd cancNFe_v1.00.xsd cancNFe_v1.00.xsd tiposBasico_v1.00.xsd tiposBasico_v1.01.xsd  Para as atualizações de versões que decorrem de correção de regra de validação, modificação da obrigatoriedade de campo, etc., que não modificam a estrutura do Schema através da inclusão ou exclusão de campos, serão liberados novos pacotes de liberação sem a atualização do número do pacote. Nestas situações os pacotes mais recentes serão identificados com o acréscimo de letras minúscula do alfabeto, como por exemplo: PL_002a.ZIP, indicando que se trata da primeira versão corrigida do PL_002.ZIP.
+Para as atualizações de versões que decorrem de correção de regra de validação, modificação da obrigatoriedade de campo, etc., que não modificam a estrutura do Schema através da inclusão ou exclusão de campos, serão liberados novos pacotes de liberação sem a atualização do número do pacote. Nestas situações os pacotes mais recentes serão identificados com o acréscimo de letras minúscula do alfabeto, como por exemplo: PL_002a.ZIP, indicando que se trata da primeira versão corrigida do PL_002.ZIP.
 
 3.5.2 Controle de Versão
 
@@ -1050,6 +1159,34 @@ Manual de Orientação do Contribuinte
 
 4.1 Web Service – NfeAutorizacao
 
+<!-- figura cf8e5903464b -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Fluxo: Lote de NF-e (NfeAutorizacao)
+>
+> Participantes: **Contribuinte** (Cliente NFe) e **Secretaria de Fazenda Estadual**.
+>
+> 1. Cliente NFe → Web Service **NfeAutorizacao**, método `nfeAutorizacaoLote`: Envio do lote de NF-e
+> 2. Web Service → Cliente NFe: Recibo
+> 3. Web Service → Filas de Entrada: `msgs`
+> 4. Filas de Entrada → Aplicação NF-e, bloco Processamento: `Proc.`
+>
+> **Função**: serviço destinado à recepção de mensagens de lote de NF-e.
+
+<!-- figura 764029571ed3 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Fluxo: Lote de NF-e (NfeAutorizacao)
+>
+> Participantes: **Contribuinte** (Cliente NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeAutorizacao`, método `nfeAutorizacaoLote`, Filas de Entrada e Aplicação NF-e, com o bloco "Processamento").
+>
+> 1. Cliente NFe → Web Service `NfeAutorizacao`, método `nfeAutorizacaoLote`: Envio do lote de NF-e
+> 2. Web Service → Cliente NFe: Recibo
+> 3. Web Service → Filas de Entrada: `msgs` (com um documento)
+> 4. Filas de Entrada → Aplicação NF-e, bloco "Processamento": `Proc.`
+
 Lote de NF -e
 
 Contribuinte
@@ -1060,22 +1197,28 @@ Web Service: NfeAutorizacao
 
 Filas de Entrada.
 
-msgs Proc.
-
-Processamento Envio do lote de NF - e
-
-|  | Envio do lote de NF- |  |
+|  | Envio do lote de NF - e |  |
 | --- | --- | --- |
 |  | Recibo |  |
 
 |  | Processamento |
 | --- | --- |
 
+<!-- figura d3aa0b6c33e9 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Fluxo: Processamento do lote (fragmento)
+>
+> Recorte pequeno e parcial: seta "Proc." apontando para o bloco "Processamento", dentro da Aplicação NF[-e, cortado].
+
 nfeAutorizacaoLote
 
-Aplicação  NF -e
+msgs Proc.
 
 Cliente NFe
+
+Aplicação NF -e
 
 Função: serviço destinado à recepção de mensagens de lote de NF-e.
 
@@ -1351,20 +1494,35 @@ Manual de Orientação do Contribuinte
 
 Consulta Processamento de Lote de NF-e
 
+<!-- figura 1a74ef62f12c -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Processamento de Lote de NF-e (NfeRetRecepcao)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeRetRecepcao`, método `nfeRetRecepcao`, e Aplicação NF-e, com o bloco "Consulta Processamento").
+>
+> 1. Client NFe → Web Service `NfeRetRecepcao`, método `nfeRetRecepcao`: Consulta Lote de Nota Fiscal
+> 2. Web Service → Aplicação NF-e, bloco "Consulta Processamento": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Secretaria de Fazenda Estadual
 
 Contribuinte
 
 Web Service: NfeRetRecepcao
 
-| P | Consulta rocessamento |
+|  | Consulta Processamento |
 | --- | --- |
 
 Proc. nfeRetRecepcao
 
 Consulta Lote de Nota Fiscal
 
-Aplicação  NF-e
+Ret
+
+Aplicação NF-e
 
 Client NFe
 
@@ -1601,6 +1759,19 @@ Manual de Orientação do Contribuinte
 
 4.3 Web Service – RecepcaoEvento – Cancelamento
 
+<!-- figura f23cf197bfad -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Registro de Eventos, envio de evento pelo Emissor NF-e (RecepcaoEvento)
+>
+> Participantes: **Emissor NF-e** (Cliente SRE) e **WS da Fazenda** (Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`, e Aplicação SRE, com o bloco "Recepção").
+>
+> 1. Cliente SRE → Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`: Envio de Evento da NF-e
+> 2. Web Service → Aplicação SRE, bloco "Recepção": `Proc.` (com um documento de entrada)
+> 3. Aplicação SRE → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente SRE: Retorno
+
 Sistema de Registro de Eventos
 
 Emissor NF-e
@@ -1609,13 +1780,11 @@ WS da Fazenda
 
 Web Service : RecepcaoEvento
 
-|  | Envio de Evento da NF- |  |
+|  | Envio de Evento da NF-e |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 Proc.
-
-Recepção Envio de Evento da NF-e
 
 |  | Recepção |
 | --- | --- |
@@ -1835,7 +2004,7 @@ A validação de forma da área de dados da mensagem é realizada com a aplicaç
 
 As validações D01d, D01e e D01f são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML.
 
-A validação do Schema XML é realizada em toda mensagem de entrada, mas como existe uma parte da mensagem que é variável pode ocorrer erro de falha de Schema XML da parte específica da mensagem que será identificado posteriormente.  b) Extração dos eventos do lote e validação do Schema XML do evento
+A validação do Schema XML é realizada em toda mensagem de entrada, mas como existe uma parte da mensagem que é variável pode ocorrer erro de falha de Schema XML da parte específica da mensagem que será identificado posteriormente. b) Extração dos eventos do lote e validação do Schema XML do evento
 
 A aplicação deve extrair os eventos do lote para tratar individualmente os eventos, a princípio não existe necessidade de que todos os eventos sejam do mesmo tipo.
 
@@ -1997,6 +2166,19 @@ Manual de Orientação do Contribuinte
 
 Inutilização de numeração de NF-e
 
+<!-- figura e662dc5e40a4 -->
+
+> **[Figura, página 49, descrita em texto a partir da imagem]**
+>
+> Fluxo: Inutilização de Numeração (NfeInutilizacao)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeInutilizacao`, método `nfeInutilizacaoNF`, e Aplicação NF-e, com o bloco "Inutilização").
+>
+> 1. Client NFe → Web Service `NfeInutilizacao`, método `nfeInutilizacaoNF`: Inutilização de Numeração
+> 2. Web Service → Aplicação NF-e, bloco "Inutilização": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Contribuinte
 
 Secretaria de Fazenda Estadual
@@ -2005,15 +2187,12 @@ Web Service: NfeInutilizacao
 
 Proc.
 
-|  | Inutilização de Numeraç |  |
+|  | Inutilização de Numeração |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
-|  | InInuutilt izliazçaãcoa o |
+|  | Inutilizacao Inutilização |
 | --- | --- |
-|  | InInuutilt izliazçaãcoa o |
-
-Inutilizacao Inutilização de Numeração
 
 nfeInutilizacaoNF
 
@@ -2021,7 +2200,7 @@ Ret
 
 Client NFe
 
-Aplicação  NF-e
+Aplicação NF-e
 
 Função: serviço destinado ao atendimento de solicitações de inutilização de numeração.
 
@@ -2273,6 +2452,19 @@ Manual de Orientação do Contribuinte
 
 Consulta situação atual da NF-e
 
+<!-- figura 4dc55dcac7d4 -->
+
+> **[Figura, página 55, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta NF-e (NfeConsulta)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeConsulta`, método `nfeConsultaNF`, e Aplicação NF-e, com o bloco "Consulta NF-e").
+>
+> 1. Client NFe → Web Service `NfeConsulta`, método `nfeConsultaNF`: Consulta NF-e
+> 2. Web Service → Aplicação NF-e, bloco "Consulta NF-e": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Contribuinte
 
 Secretaria de Fazenda Estadual
@@ -2288,15 +2480,13 @@ Proc.
 |  | Consulta NF-e |
 | --- | --- |
 
-Consulta NF-e Consulta NF-e
-
 nfeConsultaNF
 
 Ret
 
 Client NFe
 
-Aplicação  NF-e
+Aplicação NF-e
 
 Função: serviço destinado ao atendimento de solicitações de consulta da situação atual da NF-e na Base de Dados do Portal da Secretaria de Fazenda Estadual.
 
@@ -2501,6 +2691,19 @@ Função: serviço destinado à consulta do status do serviço prestado pelo Por
 
 Consulta Status do Serviço
 
+<!-- figura 45844fa484aa -->
+
+> **[Figura, página 60, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Status (NfeStatusServico)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeStatusServico`, método `nfeStatusServicoNF`, e Aplicação NF-e, com o bloco "Consulta Status").
+>
+> 1. Client NFe → Web Service `NfeStatusServico`, método `nfeStatusServicoNF`: Consulta Status
+> 2. Web Service → Aplicação NF-e, bloco "Consulta Status": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Contribuinte
 
 Secretaria de Fazenda Estadual
@@ -2516,15 +2719,13 @@ Proc.
 |  | Consulta Status |
 | --- | --- |
 
-Consulta Status Consulta Status
-
 nfeStatusServicoNF
 
 Ret
 
 Client NFe
 
-Aplicação  NF-e
+Aplicação NF-e
 
 Processo: síncrono.
 
@@ -2699,6 +2900,19 @@ Manual de Orientação do Contribuinte
 
 4.7 Web Service – NfeConsultaCadastro
 
+<!-- figura f7e42d6a9262 -->
+
+> **[Figura, página 64, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Cadastro (CadConsultaCadastro)
+>
+> Participantes: **Contribuinte** (Cliente NFe) e **Secretaria de Fazenda Estadual**.
+>
+> 1. Cliente NFe → Web Service **CadConsultaCadastro**, método `consultaCadastro`: Consulta Cadastro
+> 2. Web Service → Cadastro de Contribuintes, bloco Consulta: `Proc.`
+> 3. Cadastro de Contribuintes → Web Service: `Re[t]`
+> 4. Web Service → Cliente NFe: Retorno
+
 Consulta Cadastro
 
 Contribuinte
@@ -2709,16 +2923,14 @@ Web Service : NfeConsultaCadastro
 
 Proc .
 
-consultaCadastro
-
-Consulta Consulta Cadastro
-
 |  | Consulta Cadastro |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 |  | Consulta |
 | --- | --- |
+
+consultaCadastro
 
 Re
 
@@ -2742,7 +2954,7 @@ Schema XML: consCad_v2.00.xsd
 
 |  | # |  |  | Campo |  |  | Ele |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. | Descrição/Observações |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | GP01 |  | ConsCad | ConsCad |  |  | Raiz |  | - |  |  | - |  |  | - |  |  | - | TAG raiz da solicitação |  |
+|  | GP01 |  |  | ConsCad |  |  | Raiz |  | - |  |  | - |  |  | - |  |  | - | TAG raiz da solicitação |  |
 | GP02 |  |  | versao |  |  | A |  |  | GP01 |  | N |  |  | 1-1 |  |  | 1-2v2 |  | Versão do leiaute |  |
 |  | GP03 |  | infCons |  |  |  | G |  | GP01 |  |  | - |  |  | 1-1 |  |  | - | Dados da consulta |  |
 | GP04 |  |  | xServ |  |  | E |  |  | GP03 |  | C |  |  | 1-1 |  |  | 8 |  | Serviço solicitado ‘CONS-CAD’ |  |
@@ -2759,7 +2971,7 @@ Schema XML: retConsCad_v2.00.xsd
 
 |  | # |  |  | Campo |  |  | Ele |  |  | Pai |  |  | Tipo |  |  | Ocor. |  |  | Tam. |  | Descrição/Observações |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | GR01 |  | retConsCad | retConsCad |  |  | Raiz |  |  | - |  |  | - |  |  | - |  |  | - | TAG raiz da solicitação | TAG raiz da solicitação |  |
+|  | GR01 |  |  | retConsCad |  |  | Raiz |  |  | - |  |  | - |  |  | - |  |  | - |  | TAG raiz da solicitação |  |
 | GR02 |  |  | versao |  |  | A |  |  | GR01 |  |  | N |  |  | 1-1 |  |  | 1-2v2 |  | Versão do leiaute |  |  |
 |  | GR03 |  | infCons |  |  |  | G |  |  | GR01 |  |  | - |  |  | 1-1 |  |  | - | Dados da consulta |  |  |
 | GR04 |  |  | verAplic |  |  | E |  |  | GR03 |  |  | C |  |  | 1-1 |  |  | 1-20 |  | Versão do Aplicativo que processou a consulta. A versão deve ser iniciada com a sigla da UF nos casos de WS próprio ou a sigla SVAN ou SVRS nos demais casos. |  |  |
@@ -2981,6 +3193,19 @@ Manual de Orientação do Contribuinte
 
 4.8 Web Service – RecepcaoEvento – Carta de Correção
 
+<!-- figura d13bce9585e6 -->
+
+> **[Figura, página 70, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Registro de Eventos, envio de evento pelo Emissor NF-e (RecepcaoEvento)
+>
+> Participantes: **Emissor NF-e** (Cliente SRE) e **WS da Fazenda** (Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`, e Aplicação SRE, com o bloco "Recepção").
+>
+> 1. Cliente SRE → Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`: Envio de Evento da NF-e
+> 2. Web Service → Aplicação SRE, bloco "Recepção": `Proc.` (com um documento de entrada)
+> 3. Aplicação SRE → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente SRE: Retorno
+
 Sistema de Registro de Eventos
 
 Emissor NF-e
@@ -2989,13 +3214,11 @@ WS da Fazenda
 
 Web Service : RecepcaoEvento
 
-|  | Envio de Evento da NF- |  |
+|  | Envio de Evento da NF-e |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 Proc .
-
-Recepção Envio de Evento da NF-e
 
 |  | Recepção |
 | --- | --- |
@@ -3008,7 +3231,7 @@ Cliente
 
 SRE
 
-Aplicação  SRE
+Aplicação SRE
 
 Função: serviço destinado à recepção de mensagem de Evento da NF-e
 
@@ -3375,8 +3598,6 @@ Schema XML: procCCeNFe_v99.99.xsd
 | YR05 | retEvento | G | ZR01 | - | 1-1 | - | - |  |
 | YR06 | (dados) | - | - | - | - | - | - | Dados da registro da Carta de Correção (item 4.8.2) |
 
-YR06 (dados) - - - - - - Dados da registro da Carta de Correção (item 4.8.2)
-
 Pág. 78 / 299
 
 
@@ -3387,6 +3608,26 @@ Nota Fiscal Eletrônica
 Manual de Orientação do Contribuinte
 
 Diagrama simplificado do procCCeNFe
+
+<!-- figura 9c681c1c60e8 -->
+
+> **[Figura, página 79, descrita em texto a partir da imagem]**
+>
+> Diagrama: estrutura XML de ProcEvento (evento mais o retorno)
+>
+> - `ProcEvento` (procEvento)
+>   - atributo `versao`
+>   - em ordem:
+>     - `evento`, tipo `TEvento`
+>       - atributos (não abertos na figura)
+>       - em ordem:
+>         - `infEvento` (não aberto na figura)
+>         - `ds:Signature`, tipo `ds:SignatureType`
+>     - `retEvento`, tipo `TretEvento`
+>       - atributos (não abertos na figura)
+>       - em ordem:
+>         - `infEvento` (não aberto na figura)
+>         - `ds:Signature`, tipo `ds:SignatureType`, opcional
 
 O arquivo digital da Carta de Correção com a respectiva informação de Registro do Evento da SEFAZ faz parte integrante da NF-e e também deve ser disponibilizado para o destinatário e para o transportador.
 
@@ -3401,6 +3642,19 @@ Manual de Orientação do Contribuinte
 
 4.9 Web Service – RecepcaoEvento – Manifestação do Destinatário
 
+<!-- figura f49f5605e3d2 -->
+
+> **[Figura, página 80, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Registro de Eventos, envio de evento pelo Destinatário da NF-e (RecepcaoEvento)
+>
+> Participantes: **Destinatário da NF-e** (Cliente) e **WS da Fazenda** (Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`, e Aplicação SRE, com o bloco "Recepção").
+>
+> 1. Cliente → Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`: Envio de Evento da NF-e
+> 2. Web Service → Aplicação SRE, bloco "Recepção": `Proc.` (com um documento de entrada)
+> 3. Aplicação SRE → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente: Retorno
+
 Sistema de Registro de Eventos
 
 Destinatário
@@ -3409,15 +3663,15 @@ WS da Fazenda
 
 da NF-e
 
-Web Service : RecepcaoEvento
+Web Service :
 
-|  | Envio de Evento da NF- |  |
+RecepcaoEvento
+
+|  | Envio de Evento da NF-e |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 Proc.
-
-Recepção Envio de Evento da NF-e
 
 |  | Recepção |
 | --- | --- |
@@ -3428,7 +3682,7 @@ Ret
 
 Cliente
 
-Aplicação  SRE
+Aplicação SRE
 
 Função: Serviço destinado à recepção de mensagem de Evento da NF-e.
 
@@ -3865,6 +4119,17 @@ Manual de Orientação do Contribuinte
 4.10.1 Emissão do EPEC
 
 4.10.1.1 Visão Geral
+
+<!-- figura 7806f9a56de9 -->
+
+> **[Figura, página 90, descrita em texto a partir da imagem]**
+>
+> Fluxo: EPEC - visão geral
+>
+> 1. Empresa Emitente de NF-e gera a NF-e.
+> 2. NF-e → SEFAZ Autorizadora para a UF: interrompido ("Impossibilidade de transmissão SEFAZ").
+> 3. "Gerar EPEC" a partir da NF-e.
+> 4. EPEC → Web Service de Registro de Eventos: "Transmissão do Evento EPEC" (ícones de celulares e telefone sobre a seta).
 
 EPEC – visão geral
 
@@ -4475,6 +4740,25 @@ A. Evento EPEC com a Respectiva NF-e
 
 Caso a NF-e referente ao EPEC já tenha sido autorizada, a Consulta Pública da NF-e deverá ser visualizada normalmente, mostrando também a existência do evento de EPEC.
 
+<!-- figura 20502dec12e3 -->
+
+> **[Figura, página 102, descrita em texto a partir da imagem]**
+>
+> Tela: consulta da NF-e com a lista de eventos (autorização de uso e carta de correção)
+>
+> Consulta completa da NF-e, com as abas NFe (aberta), Emitente, Destinatário, Produtos e Serviços, Totais, Transporte, Cobrança e Informações Adicionais.
+>
+> - **Dados da NF-e**: Modelo 55; Série 2; Número 493; Data de Emissão 23/07/2013; Data Saída/Entrada vazia; Valor Total da Nota Fiscal 1.000,00.
+> - **Emitente**: CNPJ (dado de exemplo); Nome / Razão Social (dado de exemplo); Inscrição Estadual (dado de exemplo); UF RS.
+> - **Destinatário**: CPF (dado de exemplo); Nome / Razão Social "NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL"; Inscrição Estadual vazia; UF RS; Destino da operação, Consumidor final e Presença do Comprador vazios.
+> - **Emissão**: Processo "0 - com aplicativo do Contribuinte"; Versão do Processo (dado de exemplo); Tipo de Emissão "1 - Normal"; Finalidade "1 - Normal"; Natureza da Operação "5.101-VENDA PRODUCAO ESTABELECIMENTO"; Tipo da Operação "1 - Saída"; Forma de Pagamento "0 - À vista"; Digest Value da NF-e (dado de exemplo).
+> - **Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)**
+>
+> | Eventos da NF-e | Protocolo | Data / Hora |
+> |---|---|---|
+> | Autorização de Uso (Cód.: 110100) | (dado de exemplo) | 23/07/2013 às 08:29:26 |
+> | Carta de Correção Eletrônica (Cód.: 110110) | (dado de exemplo), com link para o evento | 23/07/2013 às 08:31:09-03:00 |
+
 Pág. 102 / 299
 
 
@@ -4499,11 +4783,24 @@ Manual de Orientação do Contribuinte
 
 4.11 Web Service – NfeConsultaDest
 
+<!-- figura 7a43c8a2c2dc -->
+
+> **[Figura, página 104, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta NF-e destinadas (NfeConsultaDest)
+>
+> Participantes: **Destinatário** (Cliente) e **Secretaria de Fazenda Estadual** (Web Service `NfeConsultaDest`, método `nfeConsultaNFDest`, e Aplicação NF-e, com o bloco "Consulta NFe Destinadas").
+>
+> 1. Cliente → Web Service `NfeConsultaDest`, método `nfeConsultaNFDest`: Consulta NF-e Dest
+> 2. Web Service → Aplicação NF-e, bloco "Consulta NFe Destinadas": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente: Retorno
+
 Consulta NF-e destinadas
 
-| Destinatário Secretaria de Fazenda Estadual Web Service: NfeConsultaDest Proc. Consulta NFe Consulta NF-e Dest nfeConsultaNFDest Ret Destinadas Cliente Aplicação NF-e Retorno Função: “Serviço de Consulta da Relação de Documentos Destinados” para um determinad CNPJ de destinatário informado na NF-e. Processo: síncrono. Método: nfeConsultaNFDest 4.11.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de consulta de NF-e Schema XML: consNFeDest v9.99.xsd _ |  |  |  |  |  |  |  |  |
+| Ret Destinatário Cliente Secretaria de Fazenda Estadual Aplicação NF-e nfeConsultaNFDest Web Service : NfeConsultaDest Proc . |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Função: “Serviço de Consulta da Relação de Documentos Destinados” para um determinad CNPJ de destinatário informado na NF-e. Processo: síncrono. Método: nfeConsultaNFDest 4.11.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de consulta de NF-e Schema XML: consNFeDest v9.99.xsd _ |  |  |  |  |  |  |  |
+|  | Função: “Serviço de Consulta da Relação de Documentos Destinados” para um determinado CNPJ de destinatário informado na NF-e. Processo: síncrono. Método: nfeConsultaNFDest 4.11.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de consulta de NF-e Schema XML: consNFeDest_v9.99.xsd |  |  |  |  |  |  |  |
 |  | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 |  | IP01 | consNFeDest | Rai | - | - | - | - | TAG raiz |
 |  |  |  | z |  |  |  |  |  |
@@ -4855,7 +5152,7 @@ Recomendado que o banco de dados consultado seja distinto do banco de dados de N
 
  NSU – Número Sequencial Único, IDENTITY da tabela;  Tipo de documento - NF-e, evento, por tipo;  Data recebimento do Documento – data de inserção da NF-e ou evento na tabela, será utilizado para limitar o escopo da consulta no prazo definido;  Identificação do Emitente: UF, CNPJ/CPF, IE; Nome/Razão Social;  Identificação do Destinatário/Remetente: UF, CNPJ/CPF, IE; Nome/Razão Social;  chNFe – Chave de Acesso da NF-e;  Dados da NF-e
 
-o dEmi: Data de emissão da NF-e; o tpNF: Tipo do Documento Fiscal: 0=Entrada; 1=Saída; o finNFe: Finalidade da NF-e: 1=NF-e Normal; 2=NF-e Complementar; 3=NF-e Ajuste; 4=Devolução de mercadoria o DigestValue: DigestValue da NF-e Autorizada; o Situação: 1=Autorizada; 2=Cancelada; 3=Denegada; o Confirmação Destinatário: 0=não confirmada; 1=confirmada; 2=desconhecida; 3=Operação não Realizada; o dhRecbto: Data e Hora de autorização de uso da NF-e  pela SEFAZ origem. o vNF: Valor total da NF-e.
+o dEmi: Data de emissão da NF-e; o tpNF: Tipo do Documento Fiscal: 0=Entrada; 1=Saída; o finNFe: Finalidade da NF-e: 1=NF-e Normal; 2=NF-e Complementar; 3=NF-e Ajuste; 4=Devolução de mercadoria o DigestValue: DigestValue da NF-e Autorizada; o Situação: 1=Autorizada; 2=Cancelada; 3=Denegada; o Confirmação Destinatário: 0=não confirmada; 1=confirmada; 2=desconhecida; 3=Operação não Realizada; o dhRecbto: Data e Hora de autorização de uso da NF-e pela SEFAZ origem. o vNF: Valor total da NF-e.
 
  Dados dos eventos
 
@@ -4876,14 +5173,27 @@ Manual de Orientação do Contribuinte
 
 Download de NF-e Confirmadas
 
-| Destinatário Secretaria de Fazenda Estadual Web Service: NfeDownloadNF Proc. Download de NFe Consulta NF-e Dest nfeDownloadNF Ret Confirmadas Cliente Aplicação NF-e Retorno |  |  |  |  |  |  |  |
+<!-- figura 4c571a78ae3f -->
+
+> **[Figura, página 112, descrita em texto a partir da imagem]**
+>
+> Fluxo: Download de NF-e Confirmadas (NfeDownloadNF)
+>
+> Participantes: **Destinatário** (Cliente) e **Secretaria de Fazenda Estadual** (Web Service `NfeDownloadNF`, método `nfeDownloadNF`, e Aplicação NF-e, com o bloco "Download de NFe Confirmadas").
+>
+> 1. Cliente → Web Service `NfeDownloadNF`, método `nfeDownloadNF`: a seta traz o rótulo "Consulta NF-e Dest"
+> 2. Web Service → Aplicação NF-e, bloco "Download de NFe Confirmadas": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente: Retorno
+
+| Ret Destinatário Cliente Secretaria de Fazenda Estadual Aplicação NF-e nfeDownloadNF Web Service : NfeDownloadNF Proc . |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Função: Serviço de Download da NF-e para uma determinada Chave de Acesso informada, para as NF-e confirmadas pelo destinatário. Processo: síncrono. Método: nfeDownloadNF 4.12.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de download de NF-e Schema XML: downloadNFe v9.99.xsd _ |  |  |  |  |  |  |  |
+| Função: Serviço de Download da NF-e para uma determinada Chave de Acesso informada, para as NF-e confirmadas pelo destinatário. Processo: síncrono. Método: nfeDownloadNF 4.12.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de download de NF-e Schema XML: downloadNFe_v9.99.xsd |  |  |  |  |  |  |  |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | JP01 | downloadNFe | Rai | - | - | - | - | TAG raiz |
 |  |  | z |  |  |  |  |  |
 | JP02 | versao | A | JP01 | N | 1-1 | 2v2 | Versão do leiaute |
-| JP03 | tpAmb | E | JP01 | N | 1-1 | 1 I | dentificação do Ambiente: 1=Produção/2=Homologação |
+| JP03 | tpAmb | E | JP01 | N | 1-1 | 1 | Identificação do Ambiente: 1=Produção/2=Homologação |
 | JP04 | xServ | E | JP01 | C | 1-1 | 12 | Serviço Solicitado ‘DOWNLOAD NFE’ |
 | JP05 | CNPJ | E | JP01 | N | 1-1 | 14 | CNPJ do destinatário da NF-e |
 | JP06 | chNFe | E | JP01 | N | 1-10 | 44 | Chave de Acesso da NF-e |
@@ -4936,7 +5246,7 @@ Manual de Orientação do Contribuinte
 |  |  |  |  |  |  |  | tipo do campo é base64Binary. |
 | JR14 | procNFe | CE | JR12 | xml | 0-1 |  | Estrutura “procNFe”, descompactada |
 | JR15 | schema | A | JR14 | C | 1-1 |  | Identificação do Schema XML Exemplo: |
-|  |  |  |  |  |  |  | procNFe v1.10.xsd. _ |
+|  |  |  |  |  |  |  | procNFe_v1.10.xsd. |
 | JR16 | &lt;any&gt; | G | JR14 | xml | 1-1 |  | Estrutura genérica do procNFe, informada com um |
 |  |  |  |  |  |  |  | XML conforme consta no atributo schema acima. |
 | JR17 | procNFeGrupoZip | CG | JR12 | G | 0-1 |  | Grupo contendo a NF-e compactada e o Protocolo de |
@@ -5091,7 +5401,7 @@ A resposta do WS da SEFAZ pode ser:
 |  | &lt;retDownloadNFe versao="1.00" xmlns="http://www.portalfiscal.inf.br/nfe"&gt; |
 | --- | --- |
 |  | &lt;tpAmb&gt;2&lt;/tpAmb&gt; |
-|  | &lt;verAplic&gt;XX v123&lt;/verAplic&gt; _ |
+|  | &lt;verAplic&gt;XX_v123&lt;/verAplic&gt; |
 |  | &lt;cStat&gt;631&lt;/cStat&gt; |
 |  | &lt;xMotivo&gt;Rejeição: CNPJ-Base do Destinatário difere do CNPJ-Base do Certificado Digital&lt;/xMotivo&gt; |
 |  | &lt;dhResp&gt;2011-11-24T10:02:46&lt;/dhResp&gt; |
@@ -5236,45 +5546,45 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 211 |  | Rejeição: IE do substituto inválida | Rejeição: IE do substituto inválida |
-|  | 212 |  | Rejeição: Data de emissão NF-e posterior a data de recebimento | Rejeição: Data de emissão NF-e posterior a data de recebimento |
-|  | 213 |  | Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital | Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital |
-|  | 214 |  | Rejeição: Tamanho da mensagem excedeu o limite estabelecido | Rejeição: Tamanho da mensagem excedeu o limite estabelecido |
-|  | 215 |  | Rejeição: Falha no schema XML | Rejeição: Falha no schema XML |
-|  | 216 |  | Rejeição: Chave de Acesso difere da cadastrada | Rejeição: Chave de Acesso difere da cadastrada |
-|  | 217 |  | Rejeição: NF-e não consta na base de dados da SEFAZ | Rejeição: NF-e não consta na base de dados da SEFAZ |
-|  | 218 |  | NF-e já está cancelada na base de dados da SEFAZ [nRec:999999999999999] | NF-e já está cancelada na base de dados da SEFAZ [nRec:999999999999999] |
-|  | 219 |  | Rejeição: Circulação da NF-e verificada | Rejeição: Circulação da NF-e verificada |
-|  | 220 |  | Rejeição: Prazo de Cancelamento superior ao previsto na Legislação | Rejeição: Prazo de Cancelamento superior ao previsto na Legislação |
-|  | 221 |  | Rejeição: Confirmado o recebimento da NF-e pelo destinatário | Rejeição: Confirmado o recebimento da NF-e pelo destinatário |
-|  | 222 |  | Rejeição: Protocolo de Autorização de Uso difere do cadastrado | Rejeição: Protocolo de Autorização de Uso difere do cadastrado |
-|  | 223 |  | Rejeição: CNPJ do transmissor do lote difere do CNPJ do transmissor da consulta | Rejeição: CNPJ do transmissor do lote difere do CNPJ do transmissor da consulta |
-|  | 224 |  | Rejeição: A faixa inicial é maior que a faixa final | Rejeição: A faixa inicial é maior que a faixa final |
-|  | 225 |  | Rejeição: Falha no Schema XML do lote de NFe | Rejeição: Falha no Schema XML do lote de NFe |
-|  | 226 |  | Rejeição: Código da UF do Emitente diverge da UF autorizadora | Rejeição: Código da UF do Emitente diverge da UF autorizadora |
-|  | 227 |  | Rejeição: Erro na Chave de Acesso - Campo Id – falta a literal NFe | Rejeição: Erro na Chave de Acesso - Campo Id – falta a literal NFe |
-|  | 228 |  | Rejeição: Data de Emissão muito atrasada | Rejeição: Data de Emissão muito atrasada |
-|  | 229 |  | Rejeição: IE do emitente não informada | Rejeição: IE do emitente não informada |
-|  | 230 |  | Rejeição: IE do emitente não cadastrada | Rejeição: IE do emitente não cadastrada |
-|  | 231 |  | Rejeição: IE do emitente não vinculada ao CNPJ | Rejeição: IE do emitente não vinculada ao CNPJ |
-|  | 232 |  | Rejeição: IE do destinatário não informada | Rejeição: IE do destinatário não informada |
-|  | 233 |  | Rejeição: IE do destinatário não cadastrada | Rejeição: IE do destinatário não cadastrada |
-|  | 234 |  | Rejeição: IE do destinatário não vinculada ao CNPJ | Rejeição: IE do destinatário não vinculada ao CNPJ |
-|  | 235 |  | Rejeição: Inscrição SUFRAMA inválida | Rejeição: Inscrição SUFRAMA inválida |
-|  | 236 |  | Rejeição: Chave de Acesso com dígito verificador inválido | Rejeição: Chave de Acesso com dígito verificador inválido |
-|  | 237 |  | Rejeição: CPF do destinatário inválido | Rejeição: CPF do destinatário inválido |
-|  | 238 |  | Rejeição: Cabeçalho - Versão do arquivo XML superior a Versão vigente | Rejeição: Cabeçalho - Versão do arquivo XML superior a Versão vigente |
-|  | 239 |  | Rejeição: Cabeçalho - Versão do arquivo XML não suportada | Rejeição: Cabeçalho - Versão do arquivo XML não suportada |
-|  | 240 |  | Rejeição: Cancelamento/Inutilização - Irregularidade Fiscal do Emitente | Rejeição: Cancelamento/Inutilização - Irregularidade Fiscal do Emitente |
-|  | 241 |  | Rejeição: Um número da faixa já foi utilizado | Rejeição: Um número da faixa já foi utilizado |
-|  | 242 |  | Rejeição: Cabeçalho - Falha no Schema XML | Rejeição: Cabeçalho - Falha no Schema XML |
-|  | 243 |  | Rejeição: XML Mal Formado | Rejeição: XML Mal Formado |
-|  | 244 |  | Rejeição: CNPJ do Certificado Digital difere do CNPJ da Matriz e do CNPJ do Emitente | Rejeição: CNPJ do Certificado Digital difere do CNPJ da Matriz e do CNPJ do Emitente |
-|  | 245 |  | Rejeição: CNPJ Emitente não cadastrado | Rejeição: CNPJ Emitente não cadastrado |
-|  | 246 |  | Rejeição: CNPJ Destinatário não cadastrado | Rejeição: CNPJ Destinatário não cadastrado |
-|  | 247 |  | Rejeição: Sigla da UF do Emitente diverge da UF autorizadora | Rejeição: Sigla da UF do Emitente diverge da UF autorizadora |
-|  | 248 |  | Rejeição: UF do Recibo diverge da UF autorizadora | Rejeição: UF do Recibo diverge da UF autorizadora |
-|  | 249 |  | Rejeição: UF da Chave de Acesso diverge da UF autorizadora | Rejeição: UF da Chave de Acesso diverge da UF autorizadora |
+|  | 211 |  |  | Rejeição: IE do substituto inválida |
+|  | 212 |  |  | Rejeição: Data de emissão NF-e posterior a data de recebimento |
+|  | 213 |  |  | Rejeição: CNPJ-Base do Emitente difere do CNPJ-Base do Certificado Digital |
+|  | 214 |  |  | Rejeição: Tamanho da mensagem excedeu o limite estabelecido |
+|  | 215 |  |  | Rejeição: Falha no schema XML |
+|  | 216 |  |  | Rejeição: Chave de Acesso difere da cadastrada |
+|  | 217 |  |  | Rejeição: NF-e não consta na base de dados da SEFAZ |
+|  | 218 |  |  | NF-e já está cancelada na base de dados da SEFAZ [nRec:999999999999999] |
+|  | 219 |  |  | Rejeição: Circulação da NF-e verificada |
+|  | 220 |  |  | Rejeição: Prazo de Cancelamento superior ao previsto na Legislação |
+|  | 221 |  |  | Rejeição: Confirmado o recebimento da NF-e pelo destinatário |
+|  | 222 |  |  | Rejeição: Protocolo de Autorização de Uso difere do cadastrado |
+|  | 223 |  |  | Rejeição: CNPJ do transmissor do lote difere do CNPJ do transmissor da consulta |
+|  | 224 |  |  | Rejeição: A faixa inicial é maior que a faixa final |
+|  | 225 |  |  | Rejeição: Falha no Schema XML do lote de NFe |
+|  | 226 |  |  | Rejeição: Código da UF do Emitente diverge da UF autorizadora |
+|  | 227 |  |  | Rejeição: Erro na Chave de Acesso - Campo Id – falta a literal NFe |
+|  | 228 |  |  | Rejeição: Data de Emissão muito atrasada |
+|  | 229 |  |  | Rejeição: IE do emitente não informada |
+|  | 230 |  |  | Rejeição: IE do emitente não cadastrada |
+|  | 231 |  |  | Rejeição: IE do emitente não vinculada ao CNPJ |
+|  | 232 |  |  | Rejeição: IE do destinatário não informada |
+|  | 233 |  |  | Rejeição: IE do destinatário não cadastrada |
+|  | 234 |  |  | Rejeição: IE do destinatário não vinculada ao CNPJ |
+|  | 235 |  |  | Rejeição: Inscrição SUFRAMA inválida |
+|  | 236 |  |  | Rejeição: Chave de Acesso com dígito verificador inválido |
+|  | 237 |  |  | Rejeição: CPF do destinatário inválido |
+|  | 238 |  |  | Rejeição: Cabeçalho - Versão do arquivo XML superior a Versão vigente |
+|  | 239 |  |  | Rejeição: Cabeçalho - Versão do arquivo XML não suportada |
+|  | 240 |  |  | Rejeição: Cancelamento/Inutilização - Irregularidade Fiscal do Emitente |
+|  | 241 |  |  | Rejeição: Um número da faixa já foi utilizado |
+|  | 242 |  |  | Rejeição: Cabeçalho - Falha no Schema XML |
+|  | 243 |  |  | Rejeição: XML Mal Formado |
+|  | 244 |  |  | Rejeição: CNPJ do Certificado Digital difere do CNPJ da Matriz e do CNPJ do Emitente |
+|  | 245 |  |  | Rejeição: CNPJ Emitente não cadastrado |
+|  | 246 |  |  | Rejeição: CNPJ Destinatário não cadastrado |
+|  | 247 |  |  | Rejeição: Sigla da UF do Emitente diverge da UF autorizadora |
+|  | 248 |  |  | Rejeição: UF do Recibo diverge da UF autorizadora |
+|  | 249 |  |  | Rejeição: UF da Chave de Acesso diverge da UF autorizadora |
 
 Pág. 119 / 299
 
@@ -5287,45 +5597,45 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 250 |  | Rejeição: UF diverge da UF autorizadora | Rejeição: UF diverge da UF autorizadora |
-|  | 251 |  | Rejeição: UF/Município destinatário não pertence a SUFRAMA | Rejeição: UF/Município destinatário não pertence a SUFRAMA |
-|  | 252 |  | Rejeição: Ambiente informado diverge do Ambiente de recebimento | Rejeição: Ambiente informado diverge do Ambiente de recebimento |
-|  | 253 |  | Rejeição: Digito Verificador da chave de acesso composta inválida | Rejeição: Digito Verificador da chave de acesso composta inválida |
-|  | 254 |  | Rejeição: NF-e complementar não possui NF referenciada | Rejeição: NF-e complementar não possui NF referenciada |
-|  | 255 |  | Rejeição: NF-e complementar possui mais de uma NF referenciada | Rejeição: NF-e complementar possui mais de uma NF referenciada |
-|  | 256 |  | Rejeição: Uma NF-e da faixa já está inutilizada na Base de dados da SEFAZ | Rejeição: Uma NF-e da faixa já está inutilizada na Base de dados da SEFAZ |
-|  | 257 |  | Rejeição: Solicitante não habilitado para emissão da NF-e | Rejeição: Solicitante não habilitado para emissão da NF-e |
-|  | 258 |  | Rejeição: CNPJ da consulta inválido | Rejeição: CNPJ da consulta inválido |
-|  | 259 |  | Rejeição: CNPJ da consulta não cadastrado como contribuinte na UF | Rejeição: CNPJ da consulta não cadastrado como contribuinte na UF |
-|  | 260 |  | Rejeição: IE da consulta inválida | Rejeição: IE da consulta inválida |
-|  | 261 |  | Rejeição: IE da consulta não cadastrada como contribuinte na UF | Rejeição: IE da consulta não cadastrada como contribuinte na UF |
-|  | 262 |  | Rejeição: UF não fornece consulta por CPF | Rejeição: UF não fornece consulta por CPF |
-|  | 263 |  | Rejeição: CPF da consulta inválido | Rejeição: CPF da consulta inválido |
-|  | 264 |  | Rejeição: CPF da consulta não cadastrado como contribuinte na UF | Rejeição: CPF da consulta não cadastrado como contribuinte na UF |
-|  | 265 |  | Rejeição: Sigla da UF da consulta difere da UF do Web Service | Rejeição: Sigla da UF da consulta difere da UF do Web Service |
-|  | 266 |  | Rejeição: Série utilizada não permitida no Web Service | Rejeição: Série utilizada não permitida no Web Service |
-|  | 267 |  | Rejeição: NF Complementar referencia uma NF-e inexistente | Rejeição: NF Complementar referencia uma NF-e inexistente |
-|  | 268 |  | Rejeição: NF Complementar referencia outra NF-e Complementar | Rejeição: NF Complementar referencia outra NF-e Complementar |
-|  | 269 |  | Rejeição: CNPJ Emitente da NF Complementar difere do CNPJ da NF Referenciada | Rejeição: CNPJ Emitente da NF Complementar difere do CNPJ da NF Referenciada |
-|  | 270 |  | Rejeição: Código Município do Fato Gerador: dígito inválido | Rejeição: Código Município do Fato Gerador: dígito inválido |
-|  | 271 |  | Rejeição: Código Município do Fato Gerador: difere da UF do emitente | Rejeição: Código Município do Fato Gerador: difere da UF do emitente |
-|  | 272 |  | Rejeição: Código Município do Emitente: dígito inválido | Rejeição: Código Município do Emitente: dígito inválido |
-|  | 273 |  | Rejeição: Código Município do Emitente: difere da UF do emitente | Rejeição: Código Município do Emitente: difere da UF do emitente |
-|  | 274 |  | Rejeição: Código Município do Destinatário: dígito inválido | Rejeição: Código Município do Destinatário: dígito inválido |
-|  | 275 |  | Rejeição: Código Município do Destinatário: difere da UF do Destinatário | Rejeição: Código Município do Destinatário: difere da UF do Destinatário |
-|  | 276 |  | Rejeição: Código Município do Local de Retirada: dígito inválido | Rejeição: Código Município do Local de Retirada: dígito inválido |
-|  | 277 |  | Rejeição: Código Município do Local de Retirada: difere da UF do Local de Retirada | Rejeição: Código Município do Local de Retirada: difere da UF do Local de Retirada |
-|  | 278 |  | Rejeição: Código Município do Local de Entrega: dígito inválido | Rejeição: Código Município do Local de Entrega: dígito inválido |
-|  | 279 |  | Rejeição: Código Município do Local de Entrega: difere da UF do Local de Entrega | Rejeição: Código Município do Local de Entrega: difere da UF do Local de Entrega |
-|  | 280 |  | Rejeição: Certificado Transmissor inválido | Rejeição: Certificado Transmissor inválido |
-|  | 281 |  | Rejeição: Certificado Transmissor Data Validade | Rejeição: Certificado Transmissor Data Validade |
-|  | 282 |  | Rejeição: Certificado Transmissor sem CNPJ | Rejeição: Certificado Transmissor sem CNPJ |
-|  | 283 |  | Rejeição: Certificado Transmissor - erro Cadeia de Certificação | Rejeição: Certificado Transmissor - erro Cadeia de Certificação |
-|  | 284 |  | Rejeição: Certificado Transmissor revogado | Rejeição: Certificado Transmissor revogado |
-|  | 285 |  | Rejeição: Certificado Transmissor difere ICP-Brasil | Rejeição: Certificado Transmissor difere ICP-Brasil |
-|  | 286 |  | Rejeição: Certificado Transmissor erro no acesso a LCR | Rejeição: Certificado Transmissor erro no acesso a LCR |
-|  | 287 |  | Rejeição: Código Município do FG - ISSQN: dígito inválido | Rejeição: Código Município do FG - ISSQN: dígito inválido |
-|  | 288 |  | Rejeição: Código Município do FG - Transporte: dígito inválido | Rejeição: Código Município do FG - Transporte: dígito inválido |
+|  | 250 |  |  | Rejeição: UF diverge da UF autorizadora |
+|  | 251 |  |  | Rejeição: UF/Município destinatário não pertence a SUFRAMA |
+|  | 252 |  |  | Rejeição: Ambiente informado diverge do Ambiente de recebimento |
+|  | 253 |  |  | Rejeição: Digito Verificador da chave de acesso composta inválida |
+|  | 254 |  |  | Rejeição: NF-e complementar não possui NF referenciada |
+|  | 255 |  |  | Rejeição: NF-e complementar possui mais de uma NF referenciada |
+|  | 256 |  |  | Rejeição: Uma NF-e da faixa já está inutilizada na Base de dados da SEFAZ |
+|  | 257 |  |  | Rejeição: Solicitante não habilitado para emissão da NF-e |
+|  | 258 |  |  | Rejeição: CNPJ da consulta inválido |
+|  | 259 |  |  | Rejeição: CNPJ da consulta não cadastrado como contribuinte na UF |
+|  | 260 |  |  | Rejeição: IE da consulta inválida |
+|  | 261 |  |  | Rejeição: IE da consulta não cadastrada como contribuinte na UF |
+|  | 262 |  |  | Rejeição: UF não fornece consulta por CPF |
+|  | 263 |  |  | Rejeição: CPF da consulta inválido |
+|  | 264 |  |  | Rejeição: CPF da consulta não cadastrado como contribuinte na UF |
+|  | 265 |  |  | Rejeição: Sigla da UF da consulta difere da UF do Web Service |
+|  | 266 |  |  | Rejeição: Série utilizada não permitida no Web Service |
+|  | 267 |  |  | Rejeição: NF Complementar referencia uma NF-e inexistente |
+|  | 268 |  |  | Rejeição: NF Complementar referencia outra NF-e Complementar |
+|  | 269 |  |  | Rejeição: CNPJ Emitente da NF Complementar difere do CNPJ da NF Referenciada |
+|  | 270 |  |  | Rejeição: Código Município do Fato Gerador: dígito inválido |
+|  | 271 |  |  | Rejeição: Código Município do Fato Gerador: difere da UF do emitente |
+|  | 272 |  |  | Rejeição: Código Município do Emitente: dígito inválido |
+|  | 273 |  |  | Rejeição: Código Município do Emitente: difere da UF do emitente |
+|  | 274 |  |  | Rejeição: Código Município do Destinatário: dígito inválido |
+|  | 275 |  |  | Rejeição: Código Município do Destinatário: difere da UF do Destinatário |
+|  | 276 |  |  | Rejeição: Código Município do Local de Retirada: dígito inválido |
+|  | 277 |  |  | Rejeição: Código Município do Local de Retirada: difere da UF do Local de Retirada |
+|  | 278 |  |  | Rejeição: Código Município do Local de Entrega: dígito inválido |
+|  | 279 |  |  | Rejeição: Código Município do Local de Entrega: difere da UF do Local de Entrega |
+|  | 280 |  |  | Rejeição: Certificado Transmissor inválido |
+|  | 281 |  |  | Rejeição: Certificado Transmissor Data Validade |
+|  | 282 |  |  | Rejeição: Certificado Transmissor sem CNPJ |
+|  | 283 |  |  | Rejeição: Certificado Transmissor - erro Cadeia de Certificação |
+|  | 284 |  |  | Rejeição: Certificado Transmissor revogado |
+|  | 285 |  |  | Rejeição: Certificado Transmissor difere ICP-Brasil |
+|  | 286 |  |  | Rejeição: Certificado Transmissor erro no acesso a LCR |
+|  | 287 |  |  | Rejeição: Código Município do FG - ISSQN: dígito inválido |
+|  | 288 |  |  | Rejeição: Código Município do FG - Transporte: dígito inválido |
 
 Pág. 120 / 299
 
@@ -5338,47 +5648,47 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 289 |  | Rejeição: Código da UF informada diverge da UF solicitada | Rejeição: Código da UF informada diverge da UF solicitada |
-|  | 290 |  | Rejeição: Certificado Assinatura inválido | Rejeição: Certificado Assinatura inválido |
-|  | 291 |  | Rejeição: Certificado Assinatura Data Validade | Rejeição: Certificado Assinatura Data Validade |
-|  | 292 |  | Rejeição: Certificado Assinatura sem CNPJ | Rejeição: Certificado Assinatura sem CNPJ |
-|  | 293 |  | Rejeição: Certificado Assinatura - erro Cadeia de Certificação | Rejeição: Certificado Assinatura - erro Cadeia de Certificação |
-|  | 294 |  | Rejeição: Certificado Assinatura revogado | Rejeição: Certificado Assinatura revogado |
-|  | 295 |  | Rejeição: Certificado Assinatura difere ICP-Brasil | Rejeição: Certificado Assinatura difere ICP-Brasil |
-|  | 296 |  | Rejeição: Certificado Assinatura erro no acesso a LCR | Rejeição: Certificado Assinatura erro no acesso a LCR |
-|  | 297 |  | Rejeição: Assinatura difere do calculado | Rejeição: Assinatura difere do calculado |
-|  | 298 |  | Rejeição: Assinatura difere do padrão do Sistema | Rejeição: Assinatura difere do padrão do Sistema |
-|  | 299 |  | Rejeição: XML da área de cabeçalho com codificação diferente de UTF-8 | Rejeição: XML da área de cabeçalho com codificação diferente de UTF-8 |
-|  | 301 |  | Uso Denegado: Irregularidade fiscal do emitente | Uso Denegado: Irregularidade fiscal do emitente |
-|  | 302 |  | Rejeição: Irregularidade fiscal do destinatário | Rejeição: Irregularidade fiscal do destinatário |
-|  | 303 |  | Uso Denegado: Destinatário não habilitado a operar na UF | Uso Denegado: Destinatário não habilitado a operar na UF |
-|  | 304 |  | Rejeição: Pedido de Cancelamento para NF-e com evento da Suframa | Rejeição: Pedido de Cancelamento para NF-e com evento da Suframa |
-|  | 321 |  | Rejeição: NF-e de devolução de mercadoria não possui documento fiscal referenciado | Rejeição: NF-e de devolução de mercadoria não possui documento fiscal referenciado |
-|  | 323 |  | Rejeição: CNPJ autorizado para download inválido | Rejeição: CNPJ autorizado para download inválido |
-|  | 324 |  | Rejeição: CNPJ do destinatário já autorizado para download | Rejeição: CNPJ do destinatário já autorizado para download |
-|  | 325 |  | Rejeição: CPF autorizado para download inválido | Rejeição: CPF autorizado para download inválido |
-|  | 326 |  | Rejeição: CPF do destinatário já autorizado para download | Rejeição: CPF do destinatário já autorizado para download |
-|  | 327 |  | Rejeição: CFOP inválido para NF-e com finalidade de devolução de mercadoria | Rejeição: CFOP inválido para NF-e com finalidade de devolução de mercadoria |
-| 328 | 328 |  |  | Rejeição: CFOP de devolução de mercadoria para NF-e que não tem finalidade de devolução de |
+|  | 289 |  |  | Rejeição: Código da UF informada diverge da UF solicitada |
+|  | 290 |  |  | Rejeição: Certificado Assinatura inválido |
+|  | 291 |  |  | Rejeição: Certificado Assinatura Data Validade |
+|  | 292 |  |  | Rejeição: Certificado Assinatura sem CNPJ |
+|  | 293 |  |  | Rejeição: Certificado Assinatura - erro Cadeia de Certificação |
+|  | 294 |  |  | Rejeição: Certificado Assinatura revogado |
+|  | 295 |  |  | Rejeição: Certificado Assinatura difere ICP-Brasil |
+|  | 296 |  |  | Rejeição: Certificado Assinatura erro no acesso a LCR |
+|  | 297 |  |  | Rejeição: Assinatura difere do calculado |
+|  | 298 |  |  | Rejeição: Assinatura difere do padrão do Sistema |
+|  | 299 |  |  | Rejeição: XML da área de cabeçalho com codificação diferente de UTF-8 |
+|  | 301 |  |  | Uso Denegado: Irregularidade fiscal do emitente |
+|  | 302 |  |  | Rejeição: Irregularidade fiscal do destinatário |
+|  | 303 |  |  | Uso Denegado: Destinatário não habilitado a operar na UF |
+|  | 304 |  |  | Rejeição: Pedido de Cancelamento para NF-e com evento da Suframa |
+|  | 321 |  |  | Rejeição: NF-e de devolução de mercadoria não possui documento fiscal referenciado |
+|  | 323 |  |  | Rejeição: CNPJ autorizado para download inválido |
+|  | 324 |  |  | Rejeição: CNPJ do destinatário já autorizado para download |
+|  | 325 |  |  | Rejeição: CPF autorizado para download inválido |
+|  | 326 |  |  | Rejeição: CPF do destinatário já autorizado para download |
+|  | 327 |  |  | Rejeição: CFOP inválido para NF-e com finalidade de devolução de mercadoria |
+|  | 328 |  |  | Rejeição: CFOP de devolução de mercadoria para NF-e que não tem finalidade de devolução de |
 |  |  |  |  | mercadoria |
-|  | 329 |  | Rejeição: Número da DI /DSI inválido | Rejeição: Número da DI /DSI inválido |
-|  | 330 |  | Rejeição: Informar o Valor da AFRMM na importação por via marítima | Rejeição: Informar o Valor da AFRMM na importação por via marítima |
-|  | 331 |  | Rejeição: Informar o CNPJ do adquirente ou do encomendante nesta forma de importação | Rejeição: Informar o CNPJ do adquirente ou do encomendante nesta forma de importação |
-|  | 332 |  | Rejeição: CNPJ do adquirente ou do encomendante da importação inválido | Rejeição: CNPJ do adquirente ou do encomendante da importação inválido |
-|  | 333 |  | Rejeição: Informar a UF do adquirente ou do encomendante nesta forma de importação | Rejeição: Informar a UF do adquirente ou do encomendante nesta forma de importação |
-|  | 334 |  | Rejeição: Número do processo de drawback não informado na importação | Rejeição: Número do processo de drawback não informado na importação |
-|  | 335 |  | Rejeição: Número do processo de drawback na importação inválido | Rejeição: Número do processo de drawback na importação inválido |
-|  | 336 |  | Rejeição: Informado o grupo de exportação no item para CFOP que não é de exportação | Rejeição: Informado o grupo de exportação no item para CFOP que não é de exportação |
-|  | 337 |  | Rejeição: Não informado o grupo de exportação no item | Rejeição: Não informado o grupo de exportação no item |
-|  | 338 |  | Rejeição: Número do processo de drawback não informado na exportação | Rejeição: Número do processo de drawback não informado na exportação |
-|  | 339 |  | Rejeição: Número do processo de drawback na exportação inválido | Rejeição: Número do processo de drawback na exportação inválido |
-|  | 340 |  | Rejeição: Não informado o grupo de exportação indireta no item | Rejeição: Não informado o grupo de exportação indireta no item |
-|  | 341 |  | Rejeição: Número do registro de exportação inválido | Rejeição: Número do registro de exportação inválido |
-|  | 342 |  | Rejeição: Chave de Acesso informada na Exportação Indireta com DV inválido | Rejeição: Chave de Acesso informada na Exportação Indireta com DV inválido |
-|  | 343 |  | Rejeição: Modelo da NF-e informada na Exportação Indireta diferente de 55 | Rejeição: Modelo da NF-e informada na Exportação Indireta diferente de 55 |
-| 344 | 344 |  |  | Rejeição: Duplicidade de NF-e informada na Exportação Indireta (Chave de Acesso informada mais |
+|  | 329 |  |  | Rejeição: Número da DI /DSI inválido |
+|  | 330 |  |  | Rejeição: Informar o Valor da AFRMM na importação por via marítima |
+|  | 331 |  |  | Rejeição: Informar o CNPJ do adquirente ou do encomendante nesta forma de importação |
+|  | 332 |  |  | Rejeição: CNPJ do adquirente ou do encomendante da importação inválido |
+|  | 333 |  |  | Rejeição: Informar a UF do adquirente ou do encomendante nesta forma de importação |
+|  | 334 |  |  | Rejeição: Número do processo de drawback não informado na importação |
+|  | 335 |  |  | Rejeição: Número do processo de drawback na importação inválido |
+|  | 336 |  |  | Rejeição: Informado o grupo de exportação no item para CFOP que não é de exportação |
+|  | 337 |  |  | Rejeição: Não informado o grupo de exportação no item |
+|  | 338 |  |  | Rejeição: Número do processo de drawback não informado na exportação |
+|  | 339 |  |  | Rejeição: Número do processo de drawback na exportação inválido |
+|  | 340 |  |  | Rejeição: Não informado o grupo de exportação indireta no item |
+|  | 341 |  |  | Rejeição: Número do registro de exportação inválido |
+|  | 342 |  |  | Rejeição: Chave de Acesso informada na Exportação Indireta com DV inválido |
+|  | 343 |  |  | Rejeição: Modelo da NF-e informada na Exportação Indireta diferente de 55 |
+|  | 344 |  |  | Rejeição: Duplicidade de NF-e informada na Exportação Indireta (Chave de Acesso informada mais |
 |  |  |  |  | de uma vez) |
-|  | 345 |  | Rejeição: Chave de Acesso informada na Exportação Indireta não consta como NF-e referenciada | Rejeição: Chave de Acesso informada na Exportação Indireta não consta como NF-e referenciada |
+|  | 345 |  |  | Rejeição: Chave de Acesso informada na Exportação Indireta não consta como NF-e referenciada |
 
 Pág. 121 / 299
 
@@ -5393,46 +5703,46 @@ Manual de Orientação do Contribuinte
 | --- | --- | --- | --- | --- |
 | 346 |  |  |  | Rejeição: Somatório das quantidades informadas na Exportação Indireta não corresponde a |
 |  |  |  |  | quantidade total do item |
-|  | 347 |  | Rejeição: Descrição do Combustível diverge da descrição adotada pela ANP | Rejeição: Descrição do Combustível diverge da descrição adotada pela ANP |
-|  | 348 |  | Rejeição: NFC-e com grupo RECOPI | Rejeição: NFC-e com grupo RECOPI |
-|  | 349 |  | Rejeição: Número RECOPI não informado | Rejeição: Número RECOPI não informado |
-|  | 350 |  | Rejeição: Número RECOPI inválido | Rejeição: Número RECOPI inválido |
-|  | 351 |  | Rejeição: Valor do ICMS da Operação no CST=51 difere do produto BC e Alíquota | Rejeição: Valor do ICMS da Operação no CST=51 difere do produto BC e Alíquota |
-| 352 | 352 |  |  | Rejeição: Valor do ICMS Diferido no CST=51 difere do produto Valor ICMS Operação e percentual |
+|  | 347 |  |  | Rejeição: Descrição do Combustível diverge da descrição adotada pela ANP |
+|  | 348 |  |  | Rejeição: NFC-e com grupo RECOPI |
+|  | 349 |  |  | Rejeição: Número RECOPI não informado |
+|  | 350 |  |  | Rejeição: Número RECOPI inválido |
+|  | 351 |  |  | Rejeição: Valor do ICMS da Operação no CST=51 difere do produto BC e Alíquota |
+|  | 352 |  |  | Rejeição: Valor do ICMS Diferido no CST=51 difere do produto Valor ICMS Operação e percentual |
 |  |  |  |  | diferimento |
 | 353 |  |  |  | Rejeição: Valor do ICMS no CST=51 não corresponde a diferença do ICMS operação e ICMS |
 |  |  |  |  | diferido |
 | 354 |  |  |  | Rejeição: Informado grupo de devolução de tributos para NF-e que não tem finalidade de |
 |  |  |  |  | devolução de mercadoria |
-|  | 355 |  | Rejeição: Informar o local de saída do Pais no caso da exportação | Rejeição: Informar o local de saída do Pais no caso da exportação |
-|  | 356 |  | Rejeição: Informar o local de saída do Pais somente no caso da exportação | Rejeição: Informar o local de saída do Pais somente no caso da exportação |
-|  | 357 |  | Rejeição: Chave de Acesso do grupo de Exportação Indireta inexistente [nRef: xxx] | Rejeição: Chave de Acesso do grupo de Exportação Indireta inexistente [nRef: xxx] |
-|  | 358 |  | Rejeição: Chave de Acesso do grupo de Exportação Indireta cancelada ou denegada [nRef: xxx] | Rejeição: Chave de Acesso do grupo de Exportação Indireta cancelada ou denegada [nRef: xxx] |
-|  | 359 |  | Rejeição: NF-e de venda a Órgão Público sem informar a Nota de Empenho | Rejeição: NF-e de venda a Órgão Público sem informar a Nota de Empenho |
-|  | 360 |  | Rejeição: NF-e com Nota de Empenho inválida para a UF. | Rejeição: NF-e com Nota de Empenho inválida para a UF. |
-|  | 361 |  | Rejeição: NF-e com Nota de Empenho inexistente na UF. | Rejeição: NF-e com Nota de Empenho inexistente na UF. |
-|  | 362 |  | Rejeição: Venda de combustível sem informação do Transportador | Rejeição: Venda de combustível sem informação do Transportador |
-|  | 364 |  | Rejeição: Total do valor da dedução do ISS difere do somatório dos itens | Rejeição: Total do valor da dedução do ISS difere do somatório dos itens |
-|  | 365 |  | Rejeição: Total de outras retenções difere do somatório dos itens | Rejeição: Total de outras retenções difere do somatório dos itens |
-|  | 366 |  | Rejeição: Total do desconto incondicionado ISS difere do somatório dos itens | Rejeição: Total do desconto incondicionado ISS difere do somatório dos itens |
-|  | 367 |  | Rejeição: Total do desconto condicionado ISS difere do somatório dos itens | Rejeição: Total do desconto condicionado ISS difere do somatório dos itens |
-|  | 368 |  | Rejeição: Total de ISS retido difere do somatório dos itens | Rejeição: Total de ISS retido difere do somatório dos itens |
-|  | 369 |  | Rejeição: Não informado o grupo avulsa na emissão pelo Fisco | Rejeição: Não informado o grupo avulsa na emissão pelo Fisco |
-|  | 370 |  | Rejeição: Nota Fiscal Avulsa com tipo de emissão inválido | Rejeição: Nota Fiscal Avulsa com tipo de emissão inválido |
-|  | 401 |  | Rejeição: CPF do remetente inválido | Rejeição: CPF do remetente inválido |
-|  | 402 |  | Rejeição: XML da área de dados com codificação diferente de UTF-8 | Rejeição: XML da área de dados com codificação diferente de UTF-8 |
-|  | 403 |  | Rejeição: O grupo de informações da NF-e avulsa é de uso exclusivo do Fisco | Rejeição: O grupo de informações da NF-e avulsa é de uso exclusivo do Fisco |
-|  | 404 |  | Rejeição: Uso de prefixo de namespace não permitido | Rejeição: Uso de prefixo de namespace não permitido |
-|  | 405 |  | Rejeição: Código do país do emitente: dígito inválido | Rejeição: Código do país do emitente: dígito inválido |
-|  | 406 |  | Rejeição: Código do país do destinatário: dígito inválido | Rejeição: Código do país do destinatário: dígito inválido |
-|  | 407 |  | Rejeição: O CPF só pode ser informado no campo emitente para a NF-e avulsa | Rejeição: O CPF só pode ser informado no campo emitente para a NF-e avulsa |
-|  | 408 |  | Rejeição: Evento não disponível para Autor pessoa física | Rejeição: Evento não disponível para Autor pessoa física |
-|  | 409 |  | Rejeição: Campo cUF inexistente no elemento nfeCabecMsg do SOAP Header | Rejeição: Campo cUF inexistente no elemento nfeCabecMsg do SOAP Header |
-|  | 410 |  | Rejeição: UF informada no campo cUF não é atendida pelo Web Service | Rejeição: UF informada no campo cUF não é atendida pelo Web Service |
-|  | 411 |  | Rejeição: Campo versaoDados inexistente no elemento nfeCabecMsg do SOAP Header | Rejeição: Campo versaoDados inexistente no elemento nfeCabecMsg do SOAP Header |
-|  | 416 |  | Rejeição: Falha na descompactação da área de dados | Rejeição: Falha na descompactação da área de dados |
-|  | 417 |  | Rejeição: Total do ICMS superior ao valor limite estabelecido | Rejeição: Total do ICMS superior ao valor limite estabelecido |
-|  | 418 |  | Rejeição: Total do ICMS ST superior ao valor limite estabelecido | Rejeição: Total do ICMS ST superior ao valor limite estabelecido |
+|  | 355 |  |  | Rejeição: Informar o local de saída do Pais no caso da exportação |
+|  | 356 |  |  | Rejeição: Informar o local de saída do Pais somente no caso da exportação |
+|  | 357 |  |  | Rejeição: Chave de Acesso do grupo de Exportação Indireta inexistente [nRef: xxx] |
+|  | 358 |  |  | Rejeição: Chave de Acesso do grupo de Exportação Indireta cancelada ou denegada [nRef: xxx] |
+|  | 359 |  |  | Rejeição: NF-e de venda a Órgão Público sem informar a Nota de Empenho |
+|  | 360 |  |  | Rejeição: NF-e com Nota de Empenho inválida para a UF. |
+|  | 361 |  |  | Rejeição: NF-e com Nota de Empenho inexistente na UF. |
+|  | 362 |  |  | Rejeição: Venda de combustível sem informação do Transportador |
+|  | 364 |  |  | Rejeição: Total do valor da dedução do ISS difere do somatório dos itens |
+|  | 365 |  |  | Rejeição: Total de outras retenções difere do somatório dos itens |
+|  | 366 |  |  | Rejeição: Total do desconto incondicionado ISS difere do somatório dos itens |
+|  | 367 |  |  | Rejeição: Total do desconto condicionado ISS difere do somatório dos itens |
+|  | 368 |  |  | Rejeição: Total de ISS retido difere do somatório dos itens |
+|  | 369 |  |  | Rejeição: Não informado o grupo avulsa na emissão pelo Fisco |
+|  | 370 |  |  | Rejeição: Nota Fiscal Avulsa com tipo de emissão inválido |
+|  | 401 |  |  | Rejeição: CPF do remetente inválido |
+|  | 402 |  |  | Rejeição: XML da área de dados com codificação diferente de UTF-8 |
+|  | 403 |  |  | Rejeição: O grupo de informações da NF-e avulsa é de uso exclusivo do Fisco |
+|  | 404 |  |  | Rejeição: Uso de prefixo de namespace não permitido |
+|  | 405 |  |  | Rejeição: Código do país do emitente: dígito inválido |
+|  | 406 |  |  | Rejeição: Código do país do destinatário: dígito inválido |
+|  | 407 |  |  | Rejeição: O CPF só pode ser informado no campo emitente para a NF-e avulsa |
+|  | 408 |  |  | Rejeição: Evento não disponível para Autor pessoa física |
+|  | 409 |  |  | Rejeição: Campo cUF inexistente no elemento nfeCabecMsg do SOAP Header |
+|  | 410 |  |  | Rejeição: UF informada no campo cUF não é atendida pelo Web Service |
+|  | 411 |  |  | Rejeição: Campo versaoDados inexistente no elemento nfeCabecMsg do SOAP Header |
+|  | 416 |  |  | Rejeição: Falha na descompactação da área de dados |
+|  | 417 |  |  | Rejeição: Total do ICMS superior ao valor limite estabelecido |
+|  | 418 |  |  | Rejeição: Total do ICMS ST superior ao valor limite estabelecido |
 
 Pág. 122 / 299
 
@@ -5445,46 +5755,46 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 420 |  | Rejeição: Cancelamento para NF-e já cancelada | Rejeição: Cancelamento para NF-e já cancelada |
-|  | 450 |  | Rejeição: Modelo da NF-e diferente de 55 | Rejeição: Modelo da NF-e diferente de 55 |
-|  | 451 |  | Rejeição: Processo de emissão informado inválido | Rejeição: Processo de emissão informado inválido |
-|  | 452 |  | Rejeição: Tipo Autorizador do Recibo diverge do Órgão Autorizador | Rejeição: Tipo Autorizador do Recibo diverge do Órgão Autorizador |
-|  | 453 |  | Rejeição: Ano de inutilização não pode ser superior ao Ano atual | Rejeição: Ano de inutilização não pode ser superior ao Ano atual |
-|  | 454 |  | Rejeição: Ano de inutilização não pode ser inferior a 2006 | Rejeição: Ano de inutilização não pode ser inferior a 2006 |
-|  | 455 |  | Rejeição: Órgão Autor do evento diferente da UF da Chave de Acesso | Rejeição: Órgão Autor do evento diferente da UF da Chave de Acesso |
-|  | 461 |  | Rejeição: Informado percentual de Gás Natural na mistura para produto diferente de GLP | Rejeição: Informado percentual de Gás Natural na mistura para produto diferente de GLP |
-|  | 465 |  | Rejeição: Número de Controle da FCI inexistente | Rejeição: Número de Controle da FCI inexistente |
-|  | 466 |  | Rejeição: Evento com Tipo de Autor incompatível | Rejeição: Evento com Tipo de Autor incompatível |
-|  | 467 |  | Rejeição: Dados da NF-e divergentes do EPEC | Rejeição: Dados da NF-e divergentes do EPEC |
-|  | 468 |  | Rejeição: NF-e com Tipo Emissão = 4, sem EPEC correspondente | Rejeição: NF-e com Tipo Emissão = 4, sem EPEC correspondente |
-|  | 471 |  | Rejeição: Informado NCM=00 indevidamente | Rejeição: Informado NCM=00 indevidamente |
-|  | 476 |  | Rejeição: Código da UF diverge da UF da primeira NF-e do Lote | Rejeição: Código da UF diverge da UF da primeira NF-e do Lote |
-|  | 477 |  | Rejeição: Código do órgão diverge do órgão do primeiro evento do Lote | Rejeição: Código do órgão diverge do órgão do primeiro evento do Lote |
-|  | 478 |  | Rejeição: Local da entrega não informado para faturamento direto de veículos novos | Rejeição: Local da entrega não informado para faturamento direto de veículos novos |
-|  | 484 |  | Rejeição: Chave de Acesso com tipo de emissão diferente de 4 (posição 35 da Chave de Acesso) | Rejeição: Chave de Acesso com tipo de emissão diferente de 4 (posição 35 da Chave de Acesso) |
-|  | 485 |  | Rejeição: Duplicidade de numeração do EPEC (Modelo, CNPJ, Série e Número) | Rejeição: Duplicidade de numeração do EPEC (Modelo, CNPJ, Série e Número) |
-|  | 489 |  | Rejeição: CNPJ informado inválido (DV ou zeros) | Rejeição: CNPJ informado inválido (DV ou zeros) |
-|  | 490 |  | Rejeição: CPF informado inválido (DV ou zeros) | Rejeição: CPF informado inválido (DV ou zeros) |
-|  | 491 |  | Rejeição: O tpEvento informado inválido | Rejeição: O tpEvento informado inválido |
-|  | 492 |  | Rejeição: O verEvento informado inválido | Rejeição: O verEvento informado inválido |
-|  | 493 |  | Rejeição: Evento não atende o Schema XML específico | Rejeição: Evento não atende o Schema XML específico |
-|  | 494 |  | Rejeição: Chave de Acesso inexistente | Rejeição: Chave de Acesso inexistente |
+|  | 420 |  |  | Rejeição: Cancelamento para NF-e já cancelada |
+|  | 450 |  |  | Rejeição: Modelo da NF-e diferente de 55 |
+|  | 451 |  |  | Rejeição: Processo de emissão informado inválido |
+|  | 452 |  |  | Rejeição: Tipo Autorizador do Recibo diverge do Órgão Autorizador |
+|  | 453 |  |  | Rejeição: Ano de inutilização não pode ser superior ao Ano atual |
+|  | 454 |  |  | Rejeição: Ano de inutilização não pode ser inferior a 2006 |
+|  | 455 |  |  | Rejeição: Órgão Autor do evento diferente da UF da Chave de Acesso |
+|  | 461 |  |  | Rejeição: Informado percentual de Gás Natural na mistura para produto diferente de GLP |
+|  | 465 |  |  | Rejeição: Número de Controle da FCI inexistente |
+|  | 466 |  |  | Rejeição: Evento com Tipo de Autor incompatível |
+|  | 467 |  |  | Rejeição: Dados da NF-e divergentes do EPEC |
+|  | 468 |  |  | Rejeição: NF-e com Tipo Emissão = 4, sem EPEC correspondente |
+|  | 471 |  |  | Rejeição: Informado NCM=00 indevidamente |
+|  | 476 |  |  | Rejeição: Código da UF diverge da UF da primeira NF-e do Lote |
+|  | 477 |  |  | Rejeição: Código do órgão diverge do órgão do primeiro evento do Lote |
+|  | 478 |  |  | Rejeição: Local da entrega não informado para faturamento direto de veículos novos |
+|  | 484 |  |  | Rejeição: Chave de Acesso com tipo de emissão diferente de 4 (posição 35 da Chave de Acesso) |
+|  | 485 |  |  | Rejeição: Duplicidade de numeração do EPEC (Modelo, CNPJ, Série e Número) |
+|  | 489 |  |  | Rejeição: CNPJ informado inválido (DV ou zeros) |
+|  | 490 |  |  | Rejeição: CPF informado inválido (DV ou zeros) |
+|  | 491 |  |  | Rejeição: O tpEvento informado inválido |
+|  | 492 |  |  | Rejeição: O verEvento informado inválido |
+|  | 493 |  |  | Rejeição: Evento não atende o Schema XML específico |
+|  | 494 |  |  | Rejeição: Chave de Acesso inexistente |
 |  | 501 |  |  | Rejeição: Pedido de Cancelamento intempestivo (NF-e autorizada a mais de 7 dias) |
-| 502 | 502 |  |  | Rejeição: Erro na Chave de Acesso - Campo Id não corresponde à concatenação dos campos |
+|  | 502 |  |  | Rejeição: Erro na Chave de Acesso - Campo Id não corresponde à concatenação dos campos |
 |  |  |  |  | correspondentes |
-|  | 503 |  | Rejeição: Série utilizada fora da faixa permitida no SCAN (900-999) | Rejeição: Série utilizada fora da faixa permitida no SCAN (900-999) |
-|  | 504 |  | Rejeição: Data de Entrada/Saída posterior ao permitido | Rejeição: Data de Entrada/Saída posterior ao permitido |
-|  | 505 |  | Rejeição: Data de Entrada/Saída anterior ao permitido | Rejeição: Data de Entrada/Saída anterior ao permitido |
-|  | 506 |  | Rejeição: Data de Saída menor que a Data de Emissão | Rejeição: Data de Saída menor que a Data de Emissão |
-|  | 507 |  | Rejeição: O CNPJ do destinatário/remetente não deve ser informado em operação com o exterior | Rejeição: O CNPJ do destinatário/remetente não deve ser informado em operação com o exterior |
-|  | 508 |  | Rejeição: CNPJ do destinatário com conteúdo nulo só é válido em operação com exterior | Rejeição: CNPJ do destinatário com conteúdo nulo só é válido em operação com exterior |
-|  | 509 |  | Rejeição: Informado código de município diferente de “9999999” para operação com o exterior | Rejeição: Informado código de município diferente de “9999999” para operação com o exterior |
-|  | 510 |  | Rejeição: Operação com Exterior e Código País destinatário é 1058 (Brasil) ou não informado | Rejeição: Operação com Exterior e Código País destinatário é 1058 (Brasil) ou não informado |
-|  | 511 |  | Rejeição: Não é de Operação com Exterior e Código País destinatário difere de 1058 (Brasil) | Rejeição: Não é de Operação com Exterior e Código País destinatário difere de 1058 (Brasil) |
-|  | 512 |  | Rejeição: CNPJ do Local de Retirada inválido | Rejeição: CNPJ do Local de Retirada inválido |
-|  | 513 |  | Rejeição: Código Município do Local de Retirada deve ser 9999999 para UF retirada = EX | Rejeição: Código Município do Local de Retirada deve ser 9999999 para UF retirada = EX |
-|  | 514 |  | Rejeição: CNPJ do Local de Entrega inválido | Rejeição: CNPJ do Local de Entrega inválido |
-|  | 515 |  | Rejeição: Código Município do Local de Entrega deve ser 9999999 para UF entrega = EX | Rejeição: Código Município do Local de Entrega deve ser 9999999 para UF entrega = EX |
+|  | 503 |  |  | Rejeição: Série utilizada fora da faixa permitida no SCAN (900-999) |
+|  | 504 |  |  | Rejeição: Data de Entrada/Saída posterior ao permitido |
+|  | 505 |  |  | Rejeição: Data de Entrada/Saída anterior ao permitido |
+|  | 506 |  |  | Rejeição: Data de Saída menor que a Data de Emissão |
+|  | 507 |  |  | Rejeição: O CNPJ do destinatário/remetente não deve ser informado em operação com o exterior |
+|  | 508 |  |  | Rejeição: CNPJ do destinatário com conteúdo nulo só é válido em operação com exterior |
+|  | 509 |  |  | Rejeição: Informado código de município diferente de “9999999” para operação com o exterior |
+|  | 510 |  |  | Rejeição: Operação com Exterior e Código País destinatário é 1058 (Brasil) ou não informado |
+|  | 511 |  |  | Rejeição: Não é de Operação com Exterior e Código País destinatário difere de 1058 (Brasil) |
+|  | 512 |  |  | Rejeição: CNPJ do Local de Retirada inválido |
+|  | 513 |  |  | Rejeição: Código Município do Local de Retirada deve ser 9999999 para UF retirada = EX |
+|  | 514 |  |  | Rejeição: CNPJ do Local de Entrega inválido |
+|  | 515 |  |  | Rejeição: Código Município do Local de Entrega deve ser 9999999 para UF entrega = EX |
 
 Pág. 123 / 299
 
@@ -5497,48 +5807,48 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 516 |  | Rejeição: Falha no schema XML – inexiste a tag raiz esperada para a mensagem | Rejeição: Falha no schema XML – inexiste a tag raiz esperada para a mensagem |
-|  | 517 |  | Rejeição: Falha no schema XML – inexiste atributo versao na tag raiz da mensagem | Rejeição: Falha no schema XML – inexiste atributo versao na tag raiz da mensagem |
-|  | 518 |  | Rejeição: CFOP de entrada para NF-e de saída | Rejeição: CFOP de entrada para NF-e de saída |
-|  | 519 |  | Rejeição: CFOP de saída para NF-e de entrada | Rejeição: CFOP de saída para NF-e de entrada |
-|  | 520 |  | Rejeição: CFOP de Operação com Exterior e UF destinatário difere de EX | Rejeição: CFOP de Operação com Exterior e UF destinatário difere de EX |
-| 521 | 521 |  |  | Rejeição: CFOP de Operação Estadual e UF do emitente difere da UF do destinatário para |
+|  | 516 |  |  | Rejeição: Falha no schema XML – inexiste a tag raiz esperada para a mensagem |
+|  | 517 |  |  | Rejeição: Falha no schema XML – inexiste atributo versao na tag raiz da mensagem |
+|  | 518 |  |  | Rejeição: CFOP de entrada para NF-e de saída |
+|  | 519 |  |  | Rejeição: CFOP de saída para NF-e de entrada |
+|  | 520 |  |  | Rejeição: CFOP de Operação com Exterior e UF destinatário difere de EX |
+|  | 521 |  |  | Rejeição: CFOP de Operação Estadual e UF do emitente difere da UF do destinatário para |
 |  |  |  |  | destinatário contribuinte do ICMS. |
 | 522 |  |  |  | Rejeição: CFOP de Operação Estadual e UF emitente difere da UF remetente para remetente |
 |  |  |  |  | contribuinte do ICMS. |
-|  | 523 |  | Rejeição: CFOP não é de Operação Estadual e UF emitente igual a UF destinatário. | Rejeição: CFOP não é de Operação Estadual e UF emitente igual a UF destinatário. |
-|  | 524 |  | Rejeição: CFOP de Operação com Exterior e não informado NCM | Rejeição: CFOP de Operação com Exterior e não informado NCM |
-|  | 525 |  | Rejeição: CFOP de Importação e não informado dados da DI | Rejeição: CFOP de Importação e não informado dados da DI |
-|  | 527 |  | Rejeição: Operação de Exportação com informação de ICMS incompatível | Rejeição: Operação de Exportação com informação de ICMS incompatível |
-|  | 528 |  | Rejeição: Valor do ICMS difere do produto BC e Alíquota | Rejeição: Valor do ICMS difere do produto BC e Alíquota |
-|  | 529 |  | Rejeição: NCM de informação obrigatória para produto tributado pelo IPI | Rejeição: NCM de informação obrigatória para produto tributado pelo IPI |
-|  | 530 |  | Rejeição: Operação com tributação de ISSQN sem informar a Inscrição Municipal | Rejeição: Operação com tributação de ISSQN sem informar a Inscrição Municipal |
-|  | 531 |  | Rejeição: Total da BC ICMS difere do somatório dos itens | Rejeição: Total da BC ICMS difere do somatório dos itens |
-|  | 532 |  | Rejeição: Total do ICMS difere do somatório dos itens | Rejeição: Total do ICMS difere do somatório dos itens |
-|  | 533 |  | Rejeição: Total da BC ICMS-ST difere do somatório dos itens | Rejeição: Total da BC ICMS-ST difere do somatório dos itens |
-|  | 534 |  | Rejeição: Total do ICMS-ST difere do somatório dos itens | Rejeição: Total do ICMS-ST difere do somatório dos itens |
-|  | 535 |  | Rejeição: Total do Frete difere do somatório dos itens | Rejeição: Total do Frete difere do somatório dos itens |
-|  | 536 |  | Rejeição: Total do Seguro difere do somatório dos itens | Rejeição: Total do Seguro difere do somatório dos itens |
-|  | 537 |  | Rejeição: Total do Desconto difere do somatório dos itens | Rejeição: Total do Desconto difere do somatório dos itens |
-|  | 538 |  | Rejeição: Total do IPI difere do somatório dos itens | Rejeição: Total do IPI difere do somatório dos itens |
-| 539 | 539 |  |  | Duplicidade de NF-e com diferença na Chave de Acesso [chNFe: |
+|  | 523 |  |  | Rejeição: CFOP não é de Operação Estadual e UF emitente igual a UF destinatário. |
+|  | 524 |  |  | Rejeição: CFOP de Operação com Exterior e não informado NCM |
+|  | 525 |  |  | Rejeição: CFOP de Importação e não informado dados da DI |
+|  | 527 |  |  | Rejeição: Operação de Exportação com informação de ICMS incompatível |
+|  | 528 |  |  | Rejeição: Valor do ICMS difere do produto BC e Alíquota |
+|  | 529 |  |  | Rejeição: NCM de informação obrigatória para produto tributado pelo IPI |
+|  | 530 |  |  | Rejeição: Operação com tributação de ISSQN sem informar a Inscrição Municipal |
+|  | 531 |  |  | Rejeição: Total da BC ICMS difere do somatório dos itens |
+|  | 532 |  |  | Rejeição: Total do ICMS difere do somatório dos itens |
+|  | 533 |  |  | Rejeição: Total da BC ICMS-ST difere do somatório dos itens |
+|  | 534 |  |  | Rejeição: Total do ICMS-ST difere do somatório dos itens |
+|  | 535 |  |  | Rejeição: Total do Frete difere do somatório dos itens |
+|  | 536 |  |  | Rejeição: Total do Seguro difere do somatório dos itens |
+|  | 537 |  |  | Rejeição: Total do Desconto difere do somatório dos itens |
+|  | 538 |  |  | Rejeição: Total do IPI difere do somatório dos itens |
+|  | 539 |  |  | Duplicidade de NF-e com diferença na Chave de Acesso [chNFe: |
 |  |  |  |  | 99999999999999999999999999999999999999999999][nRec:999999999999999] |
-|  | 540 |  | Rejeição: CPF do Local de Retirada inválido | Rejeição: CPF do Local de Retirada inválido |
-|  | 541 |  | Rejeição: CPF do Local de Entrega inválido | Rejeição: CPF do Local de Entrega inválido |
-|  | 542 |  | Rejeição: CNPJ do Transportador inválido | Rejeição: CNPJ do Transportador inválido |
-|  | 543 |  | Rejeição: CPF do Transportador inválido | Rejeição: CPF do Transportador inválido |
-|  | 544 |  | Rejeição: IE do Transportador inválida | Rejeição: IE do Transportador inválida |
-| 545 | 545 |  |  | Rejeição: Falha no schema XML – versão informada na versaoDados do SOAPHeader diverge da |
+|  | 540 |  |  | Rejeição: CPF do Local de Retirada inválido |
+|  | 541 |  |  | Rejeição: CPF do Local de Entrega inválido |
+|  | 542 |  |  | Rejeição: CNPJ do Transportador inválido |
+|  | 543 |  |  | Rejeição: CPF do Transportador inválido |
+|  | 544 |  |  | Rejeição: IE do Transportador inválida |
+|  | 545 |  |  | Rejeição: Falha no schema XML – versão informada na versaoDados do SOAPHeader diverge da |
 |  |  |  |  | versão da mensagem |
-|  | 546 |  | Rejeição: Erro na Chave de Acesso – Campo Id – falta a literal NFe | Rejeição: Erro na Chave de Acesso – Campo Id – falta a literal NFe |
-|  | 547 |  | Rejeição: Dígito Verificador da Chave de Acesso da NF-e Referenciada inválido | Rejeição: Dígito Verificador da Chave de Acesso da NF-e Referenciada inválido |
-|  | 548 |  | Rejeição: CNPJ da NF referenciada inválido. | Rejeição: CNPJ da NF referenciada inválido. |
-|  | 549 |  | Rejeição: CNPJ da NF referenciada de produtor inválido. | Rejeição: CNPJ da NF referenciada de produtor inválido. |
-|  | 550 |  | Rejeição: CPF da NF referenciada de produtor inválido. | Rejeição: CPF da NF referenciada de produtor inválido. |
-|  | 551 |  | Rejeição: IE da NF referenciada de produtor inválido. | Rejeição: IE da NF referenciada de produtor inválido. |
-|  | 552 |  | Rejeição: Dígito Verificador da Chave de Acesso do CT-e Referenciado inválido | Rejeição: Dígito Verificador da Chave de Acesso do CT-e Referenciado inválido |
-|  | 553 |  | Rejeição: Tipo autorizador do recibo diverge do Órgão Autorizador. | Rejeição: Tipo autorizador do recibo diverge do Órgão Autorizador. |
-|  | 554 |  | Rejeição: Série difere da faixa 0-899 | Rejeição: Série difere da faixa 0-899 |
+|  | 546 |  |  | Rejeição: Erro na Chave de Acesso – Campo Id – falta a literal NFe |
+|  | 547 |  |  | Rejeição: Dígito Verificador da Chave de Acesso da NF-e Referenciada inválido |
+|  | 548 |  |  | Rejeição: CNPJ da NF referenciada inválido. |
+|  | 549 |  |  | Rejeição: CNPJ da NF referenciada de produtor inválido. |
+|  | 550 |  |  | Rejeição: CPF da NF referenciada de produtor inválido. |
+|  | 551 |  |  | Rejeição: IE da NF referenciada de produtor inválido. |
+|  | 552 |  |  | Rejeição: Dígito Verificador da Chave de Acesso do CT-e Referenciado inválido |
+|  | 553 |  |  | Rejeição: Tipo autorizador do recibo diverge do Órgão Autorizador. |
+|  | 554 |  |  | Rejeição: Série difere da faixa 0-899 |
 
 Pág. 124 / 299
 
@@ -5551,51 +5861,51 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 555 |  | Rejeição: Tipo autorizador do protocolo diverge do Órgão Autorizador. | Rejeição: Tipo autorizador do protocolo diverge do Órgão Autorizador. |
-| 556 | 556 |  |  | Rejeição: Justificativa de entrada em contingência não deve ser informada para tipo de emissão |
+|  | 555 |  |  | Rejeição: Tipo autorizador do protocolo diverge do Órgão Autorizador. |
+|  | 556 |  |  | Rejeição: Justificativa de entrada em contingência não deve ser informada para tipo de emissão |
 |  |  |  |  | normal. |
-|  | 557 |  | Rejeição: A Justificativa de entrada em contingência deve ser informada. | Rejeição: A Justificativa de entrada em contingência deve ser informada. |
-|  | 558 |  | Rejeição: Data de entrada em contingência posterior a data de recebimento. | Rejeição: Data de entrada em contingência posterior a data de recebimento. |
-|  | 559 |  | Rejeição: UF do Transportador não informada | Rejeição: UF do Transportador não informada |
-|  | 560 |  | Rejeição: CNPJ base do emitente difere do CNPJ base da primeira NF-e do lote recebido | Rejeição: CNPJ base do emitente difere do CNPJ base da primeira NF-e do lote recebido |
-|  | 561 |  | Rejeição: Mês de Emissão informado na Chave de Acesso difere do Mês de Emissão da NF-e | Rejeição: Mês de Emissão informado na Chave de Acesso difere do Mês de Emissão da NF-e |
-| 562 | 562 |  |  | Rejeição: Código Numérico informado na Chave de Acesso difere do Código Numérico da NF-e |
+|  | 557 |  |  | Rejeição: A Justificativa de entrada em contingência deve ser informada. |
+|  | 558 |  |  | Rejeição: Data de entrada em contingência posterior a data de recebimento. |
+|  | 559 |  |  | Rejeição: UF do Transportador não informada |
+|  | 560 |  |  | Rejeição: CNPJ base do emitente difere do CNPJ base da primeira NF-e do lote recebido |
+|  | 561 |  |  | Rejeição: Mês de Emissão informado na Chave de Acesso difere do Mês de Emissão da NF-e |
+|  | 562 |  |  | Rejeição: Código Numérico informado na Chave de Acesso difere do Código Numérico da NF-e |
 |  |  |  |  | [chNFe:99999999999999999999999999999999999999999999] |
-|  | 563 |  | Rejeição: Já existe pedido de Inutilização com a mesma faixa de inutilização | Rejeição: Já existe pedido de Inutilização com a mesma faixa de inutilização |
-|  | 564 |  | Rejeição: Total do Produto / Serviço difere do somatório dos itens | Rejeição: Total do Produto / Serviço difere do somatório dos itens |
-|  | 565 |  | Rejeição: Falha no schema XML – inexiste a tag raiz esperada para o lote de NF-e | Rejeição: Falha no schema XML – inexiste a tag raiz esperada para o lote de NF-e |
-| 567 | 567 |  |  | Rejeição: Falha no schema XML – versão informada na versaoDados do SOAPHeader diverge da |
+|  | 563 |  |  | Rejeição: Já existe pedido de Inutilização com a mesma faixa de inutilização |
+|  | 564 |  |  | Rejeição: Total do Produto / Serviço difere do somatório dos itens |
+|  | 565 |  |  | Rejeição: Falha no schema XML – inexiste a tag raiz esperada para o lote de NF-e |
+|  | 567 |  |  | Rejeição: Falha no schema XML – versão informada na versaoDados do SOAPHeader diverge da |
 |  |  |  |  | versão do lote de NF-e |
-|  | 568 |  | Rejeição: Falha no schema XML – inexiste atributo versao na tag raiz do lote de NF-e | Rejeição: Falha no schema XML – inexiste atributo versao na tag raiz do lote de NF-e |
-|  | 569 |  | Rejeição: Data de entrada em contingência muito atrasada | Rejeição: Data de entrada em contingência muito atrasada |
-|  | 570 |  | Rejeição: Tipo de Emissão 3, 6 ou 7 só é válido nas contingências SCAN/SVC | Rejeição: Tipo de Emissão 3, 6 ou 7 só é válido nas contingências SCAN/SVC |
-|  | 571 |  | Rejeição: O tpEmis informado diferente de 3 para contingência SCAN | Rejeição: O tpEmis informado diferente de 3 para contingência SCAN |
-| 572 | 572 |  |  | Rejeição: Erro Atributo ID do evento não corresponde a concatenação dos campos (“ID” + tpEvento |
+|  | 568 |  |  | Rejeição: Falha no schema XML – inexiste atributo versao na tag raiz do lote de NF-e |
+|  | 569 |  |  | Rejeição: Data de entrada em contingência muito atrasada |
+|  | 570 |  |  | Rejeição: Tipo de Emissão 3, 6 ou 7 só é válido nas contingências SCAN/SVC |
+|  | 571 |  |  | Rejeição: O tpEmis informado diferente de 3 para contingência SCAN |
+|  | 572 |  |  | Rejeição: Erro Atributo ID do evento não corresponde a concatenação dos campos (“ID” + tpEvento |
 |  |  |  |  | + chNFe + nSeqEvento) |
-|  | 573 |  | Rejeição: Duplicidade de Evento | Rejeição: Duplicidade de Evento |
-|  | 574 |  | Rejeição: O autor do evento diverge do emissor da NF-e | Rejeição: O autor do evento diverge do emissor da NF-e |
-|  | 575 |  | Rejeição: O autor do evento diverge do destinatário da NF-e | Rejeição: O autor do evento diverge do destinatário da NF-e |
-|  | 576 |  | Rejeição: O autor do evento não é um órgão autorizado a gerar o evento | Rejeição: O autor do evento não é um órgão autorizado a gerar o evento |
-|  | 577 |  | Rejeição: A data do evento não pode ser menor que a data de emissão da NF-e | Rejeição: A data do evento não pode ser menor que a data de emissão da NF-e |
-|  | 578 |  | Rejeição: A data do evento não pode ser maior que a data do processamento | Rejeição: A data do evento não pode ser maior que a data do processamento |
-| 579 | 579 |  |  | Rejeição: A data do evento não pode ser menor que a data de autorização para NF-e não emitida |
+|  | 573 |  |  | Rejeição: Duplicidade de Evento |
+|  | 574 |  |  | Rejeição: O autor do evento diverge do emissor da NF-e |
+|  | 575 |  |  | Rejeição: O autor do evento diverge do destinatário da NF-e |
+|  | 576 |  |  | Rejeição: O autor do evento não é um órgão autorizado a gerar o evento |
+|  | 577 |  |  | Rejeição: A data do evento não pode ser menor que a data de emissão da NF-e |
+|  | 578 |  |  | Rejeição: A data do evento não pode ser maior que a data do processamento |
+|  | 579 |  |  | Rejeição: A data do evento não pode ser menor que a data de autorização para NF-e não emitida |
 |  |  |  |  | em contingência |
-|  | 580 |  | Rejeição: O evento exige uma NF-e autorizada | Rejeição: O evento exige uma NF-e autorizada |
-|  | 587 |  | Rejeição: Usar somente o namespace padrão da NF-e | Rejeição: Usar somente o namespace padrão da NF-e |
-| 588 | 588 |  |  | Rejeição: Não é permitida a presença de caracteres de edição no início/fim da mensagem ou entre |
+|  | 580 |  |  | Rejeição: O evento exige uma NF-e autorizada |
+|  | 587 |  |  | Rejeição: Usar somente o namespace padrão da NF-e |
+|  | 588 |  |  | Rejeição: Não é permitida a presença de caracteres de edição no início/fim da mensagem ou entre |
 |  |  |  |  | as tags da mensagem |
-|  | 589 |  | Rejeição: Número do NSU informado superior ao maior NSU da base de dados da SEFAZ | Rejeição: Número do NSU informado superior ao maior NSU da base de dados da SEFAZ |
-|  | 590 |  | Rejeição: Informado CST para emissor do Simples Nacional (CRT=1) | Rejeição: Informado CST para emissor do Simples Nacional (CRT=1) |
-|  | 591 |  | Rejeição: Informado CSOSN para emissor que não é do Simples Nacional (CRT diferente de 1) | Rejeição: Informado CSOSN para emissor que não é do Simples Nacional (CRT diferente de 1) |
-|  | 592 |  | Rejeição: A NF-e deve ter pelo menos um item de produto sujeito ao ICMS | Rejeição: A NF-e deve ter pelo menos um item de produto sujeito ao ICMS |
-|  | 593 |  | Rejeição: CNPJ-Base consultado difere do CNPJ-Base do Certificado Digital | Rejeição: CNPJ-Base consultado difere do CNPJ-Base do Certificado Digital |
-|  | 594 |  | Rejeição: O número de sequencia do evento informado é maior que o permitido | Rejeição: O número de sequencia do evento informado é maior que o permitido |
-|  | 595 |  | Rejeição: Obrigatória a informação da justificativa do evento. | Rejeição: Obrigatória a informação da justificativa do evento. |
-|  | 596 |  | Rejeição: Evento apresentado fora do prazo: [prazo vigente] | Rejeição: Evento apresentado fora do prazo: [prazo vigente] |
-|  | 597 |  | Rejeição: CFOP de Importação e não informado dados de IPI | Rejeição: CFOP de Importação e não informado dados de IPI |
-| 598 | 598 |  |  | Rejeição: NF-e emitida em ambiente de homologação com Razão Social do destinatário diferente |
+|  | 589 |  |  | Rejeição: Número do NSU informado superior ao maior NSU da base de dados da SEFAZ |
+|  | 590 |  |  | Rejeição: Informado CST para emissor do Simples Nacional (CRT=1) |
+|  | 591 |  |  | Rejeição: Informado CSOSN para emissor que não é do Simples Nacional (CRT diferente de 1) |
+|  | 592 |  |  | Rejeição: A NF-e deve ter pelo menos um item de produto sujeito ao ICMS |
+|  | 593 |  |  | Rejeição: CNPJ-Base consultado difere do CNPJ-Base do Certificado Digital |
+|  | 594 |  |  | Rejeição: O número de sequencia do evento informado é maior que o permitido |
+|  | 595 |  |  | Rejeição: Obrigatória a informação da justificativa do evento. |
+|  | 596 |  |  | Rejeição: Evento apresentado fora do prazo: [prazo vigente] |
+|  | 597 |  |  | Rejeição: CFOP de Importação e não informado dados de IPI |
+|  | 598 |  |  | Rejeição: NF-e emitida em ambiente de homologação com Razão Social do destinatário diferente |
 |  |  |  |  | de NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL |
-|  | 599 |  | Rejeição: CFOP de Importação e não informado dados de II | Rejeição: CFOP de Importação e não informado dados de II |
+|  | 599 |  |  | Rejeição: CFOP de Importação e não informado dados de II |
 
 Pág. 125 / 299
 
@@ -5608,19 +5918,19 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 601 |  | Rejeição: Total do II difere do somatório dos itens | Rejeição: Total do II difere do somatório dos itens |
-|  | 602 |  | Rejeição: Total do PIS difere do somatório dos itens sujeitos ao ICMS | Rejeição: Total do PIS difere do somatório dos itens sujeitos ao ICMS |
-|  | 603 |  | Rejeição: Total do COFINS difere do somatório dos itens sujeitos ao ICMS | Rejeição: Total do COFINS difere do somatório dos itens sujeitos ao ICMS |
-|  | 604 |  | Rejeição: Total do vOutro difere do somatório dos itens | Rejeição: Total do vOutro difere do somatório dos itens |
-|  | 605 |  | Rejeição: Total do vISS difere do somatório do vProd dos itens sujeitos ao ISSQN | Rejeição: Total do vISS difere do somatório do vProd dos itens sujeitos ao ISSQN |
-|  | 606 |  | Rejeição: Total do vBC do ISS difere do somatório dos itens | Rejeição: Total do vBC do ISS difere do somatório dos itens |
-|  | 607 |  | Rejeição: Total do ISS difere do somatório dos itens | Rejeição: Total do ISS difere do somatório dos itens |
-|  | 608 |  | Rejeição: Total do PIS difere do somatório dos itens sujeitos ao ISSQN | Rejeição: Total do PIS difere do somatório dos itens sujeitos ao ISSQN |
-|  | 609 |  | Rejeição: Total do COFINS difere do somatório dos itens sujeitos ao ISSQN | Rejeição: Total do COFINS difere do somatório dos itens sujeitos ao ISSQN |
-|  | 610 |  | Rejeição: Total da NF difere do somatório dos Valores compõe o valor Total da NF. |  |
+|  | 601 |  |  | Rejeição: Total do II difere do somatório dos itens |
+|  | 602 |  |  | Rejeição: Total do PIS difere do somatório dos itens sujeitos ao ICMS |
+|  | 603 |  |  | Rejeição: Total do COFINS difere do somatório dos itens sujeitos ao ICMS |
+|  | 604 |  |  | Rejeição: Total do vOutro difere do somatório dos itens |
+|  | 605 |  |  | Rejeição: Total do vISS difere do somatório do vProd dos itens sujeitos ao ISSQN |
+|  | 606 |  |  | Rejeição: Total do vBC do ISS difere do somatório dos itens |
+|  | 607 |  |  | Rejeição: Total do ISS difere do somatório dos itens |
+|  | 608 |  |  | Rejeição: Total do PIS difere do somatório dos itens sujeitos ao ISSQN |
+|  | 609 |  |  | Rejeição: Total do COFINS difere do somatório dos itens sujeitos ao ISSQN |
+|  | 610 |  |  |  |
 |  |  |  |  | Rejeição: Total da NF difere do somatório dos Valores compõe o valor Total da NF. |
-|  | 611 |  | Rejeição: cEAN inválido | Rejeição: cEAN inválido |
-|  | 612 |  | Rejeição: cEANTrib inválido | Rejeição: cEANTrib inválido |
+|  | 611 |  |  | Rejeição: cEAN inválido |
+|  | 612 |  |  | Rejeição: cEANTrib inválido |
 |  | 613 |  | Rejeição: Chave de Acesso difere da existente em BD |  |
 |  | 614 |  | Rejeição: Chave de Acesso inválida (Código UF inválido) |  |
 |  | 615 |  | Rejeição: Chave de Acesso inválida (Ano menor que 06 ou Ano maior que Ano corrente) |  |
@@ -5633,22 +5943,22 @@ Manual de Orientação do Contribuinte
 |  | 622 |  | Rejeição: IE emitente não vinculada ao CPF |  |
 |  | 623 |  | Rejeição: CPF Destinatário não cadastrado |  |
 |  | 624 |  | Rejeição: IE Destinatário não vinculada ao CPF |  |
-|  | 625 |  | Rejeição: Inscrição SUFRAMA deve ser informada na venda com isenção para ZFM | Rejeição: Inscrição SUFRAMA deve ser informada na venda com isenção para ZFM |
-|  | 626 |  | Rejeição: CFOP de operação isenta para ZFM diferente do previsto | Rejeição: CFOP de operação isenta para ZFM diferente do previsto |
-|  | 627 |  | Rejeição: O valor do ICMS desonerado deve ser informado | Rejeição: O valor do ICMS desonerado deve ser informado |
-|  | 628 |  | Rejeição: Total da NF superior ao valor limite estabelecido pela SEFAZ [Limite] | Rejeição: Total da NF superior ao valor limite estabelecido pela SEFAZ [Limite] |
+|  | 625 |  |  | Rejeição: Inscrição SUFRAMA deve ser informada na venda com isenção para ZFM |
+|  | 626 |  |  | Rejeição: CFOP de operação isenta para ZFM diferente do previsto |
+|  | 627 |  |  | Rejeição: O valor do ICMS desonerado deve ser informado |
+|  | 628 |  |  | Rejeição: Total da NF superior ao valor limite estabelecido pela SEFAZ [Limite] |
 |  | 629 |  |  | Rejeição: Valor do Produto difere do produto Valor Unitário de Comercialização e Quantidade |
 |  |  |  |  | Comercial |
-|  | 630 |  | Rejeição: Valor do Produto difere do produto Valor Unitário de Tributação e Quantidade Tributável | Rejeição: Valor do Produto difere do produto Valor Unitário de Tributação e Quantidade Tributável |
-|  | 631 |  | Rejeição: CNPJ-Base do Destinatário difere do CNPJ-Base do Certificado Digital | Rejeição: CNPJ-Base do Destinatário difere do CNPJ-Base do Certificado Digital |
-|  | 632 |  | Rejeição: Solicitação fora de prazo, a NF-e não está mais disponível para download | Rejeição: Solicitação fora de prazo, a NF-e não está mais disponível para download |
-|  | 633 |  | Rejeição: NF-e indisponível para download devido a ausência de Manifestação do Destinatário | Rejeição: NF-e indisponível para download devido a ausência de Manifestação do Destinatário |
-|  | 634 |  | Rejeição: Destinatário da NF-e não tem o mesmo CNPJ raiz do solicitante do download | Rejeição: Destinatário da NF-e não tem o mesmo CNPJ raiz do solicitante do download |
-|  | 635 |  | Rejeição: NF-e com mesmo número e série já transmitida e aguardando processamento | Rejeição: NF-e com mesmo número e série já transmitida e aguardando processamento |
-|  | 650 |  | Rejeição: Evento de "Ciência da Emissão" para NF-e Cancelada ou Denegada | Rejeição: Evento de "Ciência da Emissão" para NF-e Cancelada ou Denegada |
-|  | 651 |  | Rejeição: Evento de "Desconhecimento da Operação" para NF-e Cancelada ou Denegada | Rejeição: Evento de "Desconhecimento da Operação" para NF-e Cancelada ou Denegada |
-|  | 653 |  | Rejeição: NF-e Cancelada, arquivo indisponível para download | Rejeição: NF-e Cancelada, arquivo indisponível para download |
-|  | 654 |  | Rejeição: NF-e Denegada, arquivo indisponível para download | Rejeição: NF-e Denegada, arquivo indisponível para download |
+|  | 630 |  |  | Rejeição: Valor do Produto difere do produto Valor Unitário de Tributação e Quantidade Tributável |
+|  | 631 |  |  | Rejeição: CNPJ-Base do Destinatário difere do CNPJ-Base do Certificado Digital |
+|  | 632 |  |  | Rejeição: Solicitação fora de prazo, a NF-e não está mais disponível para download |
+|  | 633 |  |  | Rejeição: NF-e indisponível para download devido a ausência de Manifestação do Destinatário |
+|  | 634 |  |  | Rejeição: Destinatário da NF-e não tem o mesmo CNPJ raiz do solicitante do download |
+|  | 635 |  |  | Rejeição: NF-e com mesmo número e série já transmitida e aguardando processamento |
+|  | 650 |  |  | Rejeição: Evento de "Ciência da Emissão" para NF-e Cancelada ou Denegada |
+|  | 651 |  |  | Rejeição: Evento de "Desconhecimento da Operação" para NF-e Cancelada ou Denegada |
+|  | 653 |  |  | Rejeição: NF-e Cancelada, arquivo indisponível para download |
+|  | 654 |  |  | Rejeição: NF-e Denegada, arquivo indisponível para download |
 
 Pág. 126 / 299
 
@@ -5661,46 +5971,46 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 655 |  | Rejeição: Evento de Ciência da Emissão informado após a manifestação final do destinatário | Rejeição: Evento de Ciência da Emissão informado após a manifestação final do destinatário |
-|  | 656 |  | Rejeição: Consumo Indevido | Rejeição: Consumo Indevido |
+|  | 655 |  |  | Rejeição: Evento de Ciência da Emissão informado após a manifestação final do destinatário |
+|  | 656 |  |  | Rejeição: Consumo Indevido |
 | 657 |  |  | Rejeição: Código do Órgão diverge do órgão autorizador |  |
-|  | 658 |  | Rejeição: UF do destinatário da Chave de Acesso diverge da UF autorizadora | Rejeição: UF do destinatário da Chave de Acesso diverge da UF autorizadora |
+|  | 658 |  |  | Rejeição: UF do destinatário da Chave de Acesso diverge da UF autorizadora |
 |  | 660 |  | Rejeição: CFOP de Combustível e não informado grupo de combustível da NF-e |  |
 |  | 661 |  | Rejeição: NF-e já existente para o número do EPEC informado |  |
-|  | 662 |  | Rejeição: Numeração do EPEC está inutilizada na Base de Dados da SEFAZ | Rejeição: Numeração do EPEC está inutilizada na Base de Dados da SEFAZ |
-| 663 | 663 |  |  | Rejeição: Alíquota do ICMS com valor superior a 4 por cento na operação de saída interestadual |
+|  | 662 |  |  | Rejeição: Numeração do EPEC está inutilizada na Base de Dados da SEFAZ |
+|  | 663 |  |  | Rejeição: Alíquota do ICMS com valor superior a 4 por cento na operação de saída interestadual |
 |  |  |  |  | com produtos importados |
-|  | 678 |  | Rejeição: NF referenciada com UF diferente da NF-e complementar | Rejeição: NF referenciada com UF diferente da NF-e complementar |
-|  | 679 |  | Rejeição: Modelo da NF-e referenciada diferente de 55/65 | Rejeição: Modelo da NF-e referenciada diferente de 55/65 |
-|  | 680 |  | Rejeição: Duplicidade de NF-e referenciada (Chave de Acesso referenciada mais de uma vez) | Rejeição: Duplicidade de NF-e referenciada (Chave de Acesso referenciada mais de uma vez) |
-|  | 681 |  | Rejeição: Duplicidade de NF Modelo 1 referenciada (CNPJ, Modelo, Série e Número) | Rejeição: Duplicidade de NF Modelo 1 referenciada (CNPJ, Modelo, Série e Número) |
-|  | 682 |  | Rejeição: Duplicidade de NF de Produtor referenciada (IE, Modelo, Série e Número) | Rejeição: Duplicidade de NF de Produtor referenciada (IE, Modelo, Série e Número) |
-|  | 683 |  | Rejeição: Modelo do CT-e referenciado diferente de 57 | Rejeição: Modelo do CT-e referenciado diferente de 57 |
-|  | 684 |  | Rejeição: Duplicidade de Cupom Fiscal referenciado (Modelo, Número de Ordem e COO) | Rejeição: Duplicidade de Cupom Fiscal referenciado (Modelo, Número de Ordem e COO) |
-|  | 685 |  | Rejeição: Total do Valor Aproximado dos Tributos difere do somatório dos itens | Rejeição: Total do Valor Aproximado dos Tributos difere do somatório dos itens |
-|  | 686 |  | Rejeição: NF Complementar referencia uma NF-e cancelada | Rejeição: NF Complementar referencia uma NF-e cancelada |
-|  | 687 |  | Rejeição: NF Complementar referencia uma NF-e denegada | Rejeição: NF Complementar referencia uma NF-e denegada |
-|  | 688 |  | Rejeição: NF referenciada de Produtor com IE inexistente [nRef: xxx] | Rejeição: NF referenciada de Produtor com IE inexistente [nRef: xxx] |
-|  | 689 |  | Rejeição: NF referenciada de Produtor com IE não vinculada ao CNPJ/CPF informado [nRef: xxx] | Rejeição: NF referenciada de Produtor com IE não vinculada ao CNPJ/CPF informado [nRef: xxx] |
-|  | 690 |  | Rejeição: Pedido de Cancelamento para NF-e com CT-e | Rejeição: Pedido de Cancelamento para NF-e com CT-e |
-|  | 691 |  | Rejeição: Chave de Acesso da NF-e diverge da Chave de Acesso do EPEC | Rejeição: Chave de Acesso da NF-e diverge da Chave de Acesso do EPEC |
+|  | 678 |  |  | Rejeição: NF referenciada com UF diferente da NF-e complementar |
+|  | 679 |  |  | Rejeição: Modelo da NF-e referenciada diferente de 55/65 |
+|  | 680 |  |  | Rejeição: Duplicidade de NF-e referenciada (Chave de Acesso referenciada mais de uma vez) |
+|  | 681 |  |  | Rejeição: Duplicidade de NF Modelo 1 referenciada (CNPJ, Modelo, Série e Número) |
+|  | 682 |  |  | Rejeição: Duplicidade de NF de Produtor referenciada (IE, Modelo, Série e Número) |
+|  | 683 |  |  | Rejeição: Modelo do CT-e referenciado diferente de 57 |
+|  | 684 |  |  | Rejeição: Duplicidade de Cupom Fiscal referenciado (Modelo, Número de Ordem e COO) |
+|  | 685 |  |  | Rejeição: Total do Valor Aproximado dos Tributos difere do somatório dos itens |
+|  | 686 |  |  | Rejeição: NF Complementar referencia uma NF-e cancelada |
+|  | 687 |  |  | Rejeição: NF Complementar referencia uma NF-e denegada |
+|  | 688 |  |  | Rejeição: NF referenciada de Produtor com IE inexistente [nRef: xxx] |
+|  | 689 |  |  | Rejeição: NF referenciada de Produtor com IE não vinculada ao CNPJ/CPF informado [nRef: xxx] |
+|  | 690 |  |  | Rejeição: Pedido de Cancelamento para NF-e com CT-e |
+|  | 691 |  |  | Rejeição: Chave de Acesso da NF-e diverge da Chave de Acesso do EPEC |
 |  | 700 |  |  | Rejeição: Mensagem de Lote versão 3.xx. Enviar para o Web Service nfeAutorizacao |
-|  | 701 |  | Rejeição: NF-e não pode utilizar a versão 3.00 | Rejeição: NF-e não pode utilizar a versão 3.00 |
-|  | 702 |  | Rejeição: NFC-e não é aceita pela UF do Emitente | Rejeição: NFC-e não é aceita pela UF do Emitente |
-|  | 703 |  | Rejeição: Data-Hora de Emissão posterior ao horário de recebimento | Rejeição: Data-Hora de Emissão posterior ao horário de recebimento |
-|  | 704 |  | Rejeição: NFC-e com Data-Hora de emissão atrasada | Rejeição: NFC-e com Data-Hora de emissão atrasada |
-|  | 705 |  | Rejeição: NFC-e com data de entrada/saída | Rejeição: NFC-e com data de entrada/saída |
-|  | 706 |  | Rejeição: NFC-e para operação de entrada | Rejeição: NFC-e para operação de entrada |
-|  | 707 |  | Rejeição: NFC-e para operação interestadual ou com o exterior | Rejeição: NFC-e para operação interestadual ou com o exterior |
-|  | 708 |  | Rejeição: NFC-e não pode referenciar documento fiscal | Rejeição: NFC-e não pode referenciar documento fiscal |
-|  | 709 |  | Rejeição: NFC-e com formato de DANFE inválido | Rejeição: NFC-e com formato de DANFE inválido |
-|  | 710 |  | Rejeição: NF-e com formato de DANFE inválido | Rejeição: NF-e com formato de DANFE inválido |
-|  | 711 |  | Rejeição: NF-e com contingência off-line | Rejeição: NF-e com contingência off-line |
-|  | 712 |  | Rejeição: NFC-e com contingência off-line para a UF | Rejeição: NFC-e com contingência off-line para a UF |
-|  | 713 |  | Rejeição: Tipo de Emissão diferente de 6 ou 7 para contingência da SVC acessada | Rejeição: Tipo de Emissão diferente de 6 ou 7 para contingência da SVC acessada |
-|  | 714 |  | Rejeição: NFC-e com contingência DPEC inexistente | Rejeição: NFC-e com contingência DPEC inexistente |
-|  | 715 |  | Rejeição: NFC-e com finalidade inválida | Rejeição: NFC-e com finalidade inválida |
-|  | 716 |  | Rejeição: NFC-e em operação não destinada a consumidor final | Rejeição: NFC-e em operação não destinada a consumidor final |
+|  | 701 |  |  | Rejeição: NF-e não pode utilizar a versão 3.00 |
+|  | 702 |  |  | Rejeição: NFC-e não é aceita pela UF do Emitente |
+|  | 703 |  |  | Rejeição: Data-Hora de Emissão posterior ao horário de recebimento |
+|  | 704 |  |  | Rejeição: NFC-e com Data-Hora de emissão atrasada |
+|  | 705 |  |  | Rejeição: NFC-e com data de entrada/saída |
+|  | 706 |  |  | Rejeição: NFC-e para operação de entrada |
+|  | 707 |  |  | Rejeição: NFC-e para operação interestadual ou com o exterior |
+|  | 708 |  |  | Rejeição: NFC-e não pode referenciar documento fiscal |
+|  | 709 |  |  | Rejeição: NFC-e com formato de DANFE inválido |
+|  | 710 |  |  | Rejeição: NF-e com formato de DANFE inválido |
+|  | 711 |  |  | Rejeição: NF-e com contingência off-line |
+|  | 712 |  |  | Rejeição: NFC-e com contingência off-line para a UF |
+|  | 713 |  |  | Rejeição: Tipo de Emissão diferente de 6 ou 7 para contingência da SVC acessada |
+|  | 714 |  |  | Rejeição: NFC-e com contingência DPEC inexistente |
+|  | 715 |  |  | Rejeição: NFC-e com finalidade inválida |
+|  | 716 |  |  | Rejeição: NFC-e em operação não destinada a consumidor final |
 
 Pág. 127 / 299
 
@@ -5713,48 +6023,48 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 717 |  | Rejeição: NFC-e em operação não presencial | Rejeição: NFC-e em operação não presencial |
-|  | 718 |  | Rejeição: NFC-e não deve informar IE de Substituto Tributário | Rejeição: NFC-e não deve informar IE de Substituto Tributário |
-|  | 719 |  | Rejeição: NF-e sem a identificação do destinatário | Rejeição: NF-e sem a identificação do destinatário |
-|  | 720 |  | Rejeição: Na operação com Exterior deve ser informada tag idEstrangeiro | Rejeição: Na operação com Exterior deve ser informada tag idEstrangeiro |
-|  | 721 |  | Rejeição: Operação interestadual deve informar CNPJ ou CPF. | Rejeição: Operação interestadual deve informar CNPJ ou CPF. |
-|  | 723 |  | Rejeição: Operação interna com idEstrangeiro informado deve ser para consumidor final | Rejeição: Operação interna com idEstrangeiro informado deve ser para consumidor final |
-|  | 724 |  | Rejeição: NF-e sem o nome do destinatário | Rejeição: NF-e sem o nome do destinatário |
-|  | 725 |  | Rejeição: NFC-e com CFOP inválido | Rejeição: NFC-e com CFOP inválido |
-|  | 726 |  | Rejeição: NF-e sem a informação de endereço do destinatário | Rejeição: NF-e sem a informação de endereço do destinatário |
-|  | 727 |  | Rejeição: Operação com Exterior e UF diferente de EX | Rejeição: Operação com Exterior e UF diferente de EX |
-|  | 728 |  | Rejeição: NF-e sem informação da IE do destinatário | Rejeição: NF-e sem informação da IE do destinatário |
-|  | 729 |  | Rejeição: NFC-e com informação da IE do destinatário | Rejeição: NFC-e com informação da IE do destinatário |
-|  | 730 |  | Rejeição: NFC-e com Inscrição Suframa | Rejeição: NFC-e com Inscrição Suframa |
-|  | 731 |  | Rejeição: CFOP de operação com Exterior e idDest &lt;&gt; 3 | Rejeição: CFOP de operação com Exterior e idDest &lt;&gt; 3 |
-|  | 732 |  | Rejeição: CFOP de operação interestadual e idDest &lt;&gt; 2 | Rejeição: CFOP de operação interestadual e idDest &lt;&gt; 2 |
-|  | 733 |  | Rejeição: CFOP de operação interna e idDest &lt;&gt; 1 | Rejeição: CFOP de operação interna e idDest &lt;&gt; 1 |
-|  | 734 |  | Rejeição: NFC-e com Unidade de Comercialização inválida | Rejeição: NFC-e com Unidade de Comercialização inválida |
-|  | 735 |  | Rejeição: NFC-e com Unidade de Tributação inválida | Rejeição: NFC-e com Unidade de Tributação inválida |
-|  | 736 |  | Rejeição: NFC-e com grupo de Veículos novos | Rejeição: NFC-e com grupo de Veículos novos |
-|  | 737 |  | Rejeição: NFC-e com grupo de Medicamentos | Rejeição: NFC-e com grupo de Medicamentos |
-|  | 738 |  | Rejeição: NFC-e com grupo de Armamentos | Rejeição: NFC-e com grupo de Armamentos |
-|  | 739 |  | Rejeição: NFC-e com grupo de Combustível | Rejeição: NFC-e com grupo de Combustível |
-|  | 740 |  | Rejeição: NFC-e com CST 51-Diferimento | Rejeição: NFC-e com CST 51-Diferimento |
-|  | 741 |  | Rejeição: NFC-e com Partilha de ICMS entre UF | Rejeição: NFC-e com Partilha de ICMS entre UF |
-|  | 742 |  | Rejeição: NFC-e com grupo do IPI | Rejeição: NFC-e com grupo do IPI |
-|  | 743 |  | Rejeição: NFC-e com grupo do II | Rejeição: NFC-e com grupo do II |
-|  | 745 |  | Rejeição: NF-e sem grupo do PIS | Rejeição: NF-e sem grupo do PIS |
-|  | 746 |  | Rejeição: NFC-e com grupo do PIS-ST | Rejeição: NFC-e com grupo do PIS-ST |
-|  | 748 |  | Rejeição: NF-e sem grupo da COFINS | Rejeição: NF-e sem grupo da COFINS |
-|  | 749 |  | Rejeição: NFC-e com grupo da COFINS-ST | Rejeição: NFC-e com grupo da COFINS-ST |
-| 750 | 750 |  |  | Rejeição: NFC-e com valor total superior ao permitido para destinatário não identificado (Código) |
+|  | 717 |  |  | Rejeição: NFC-e em operação não presencial |
+|  | 718 |  |  | Rejeição: NFC-e não deve informar IE de Substituto Tributário |
+|  | 719 |  |  | Rejeição: NF-e sem a identificação do destinatário |
+|  | 720 |  |  | Rejeição: Na operação com Exterior deve ser informada tag idEstrangeiro |
+|  | 721 |  |  | Rejeição: Operação interestadual deve informar CNPJ ou CPF. |
+|  | 723 |  |  | Rejeição: Operação interna com idEstrangeiro informado deve ser para consumidor final |
+|  | 724 |  |  | Rejeição: NF-e sem o nome do destinatário |
+|  | 725 |  |  | Rejeição: NFC-e com CFOP inválido |
+|  | 726 |  |  | Rejeição: NF-e sem a informação de endereço do destinatário |
+|  | 727 |  |  | Rejeição: Operação com Exterior e UF diferente de EX |
+|  | 728 |  |  | Rejeição: NF-e sem informação da IE do destinatário |
+|  | 729 |  |  | Rejeição: NFC-e com informação da IE do destinatário |
+|  | 730 |  |  | Rejeição: NFC-e com Inscrição Suframa |
+|  | 731 |  |  | Rejeição: CFOP de operação com Exterior e idDest &lt;&gt; 3 |
+|  | 732 |  |  | Rejeição: CFOP de operação interestadual e idDest &lt;&gt; 2 |
+|  | 733 |  |  | Rejeição: CFOP de operação interna e idDest &lt;&gt; 1 |
+|  | 734 |  |  | Rejeição: NFC-e com Unidade de Comercialização inválida |
+|  | 735 |  |  | Rejeição: NFC-e com Unidade de Tributação inválida |
+|  | 736 |  |  | Rejeição: NFC-e com grupo de Veículos novos |
+|  | 737 |  |  | Rejeição: NFC-e com grupo de Medicamentos |
+|  | 738 |  |  | Rejeição: NFC-e com grupo de Armamentos |
+|  | 739 |  |  | Rejeição: NFC-e com grupo de Combustível |
+|  | 740 |  |  | Rejeição: NFC-e com CST 51-Diferimento |
+|  | 741 |  |  | Rejeição: NFC-e com Partilha de ICMS entre UF |
+|  | 742 |  |  | Rejeição: NFC-e com grupo do IPI |
+|  | 743 |  |  | Rejeição: NFC-e com grupo do II |
+|  | 745 |  |  | Rejeição: NF-e sem grupo do PIS |
+|  | 746 |  |  | Rejeição: NFC-e com grupo do PIS-ST |
+|  | 748 |  |  | Rejeição: NF-e sem grupo da COFINS |
+|  | 749 |  |  | Rejeição: NFC-e com grupo da COFINS-ST |
+|  | 750 |  |  | Rejeição: NFC-e com valor total superior ao permitido para destinatário não identificado (Código) |
 |  |  |  |  | [Limite] |
 | 751 |  |  |  | Rejeição: NFC-e com valor total superior ao permitido para destinatário não identificado (Nome) |
 |  |  |  |  | [Limite] |
 | 752 |  |  |  | Rejeição: NFC-e com valor total superior ao permitido para destinatário não identificado (Endereço) |
 |  |  |  |  | [Limite] |
-|  | 753 |  | Rejeição: NFC-e com Frete | Rejeição: NFC-e com Frete |
-|  | 754 |  | Rejeição: NFC-e com dados do Transportador | Rejeição: NFC-e com dados do Transportador |
-|  | 755 |  | Rejeição: NFC-e com dados de Retenção do ICMS no Transporte | Rejeição: NFC-e com dados de Retenção do ICMS no Transporte |
-|  | 756 |  | Rejeição: NFC-e com dados do veículo de Transporte | Rejeição: NFC-e com dados do veículo de Transporte |
-|  | 757 |  | Rejeição: NFC-e com dados de Reboque do veículo de Transporte | Rejeição: NFC-e com dados de Reboque do veículo de Transporte |
-|  | 758 |  | Rejeição: NFC-e com dados do Vagão de Transporte | Rejeição: NFC-e com dados do Vagão de Transporte |
+|  | 753 |  |  | Rejeição: NFC-e com Frete |
+|  | 754 |  |  | Rejeição: NFC-e com dados do Transportador |
+|  | 755 |  |  | Rejeição: NFC-e com dados de Retenção do ICMS no Transporte |
+|  | 756 |  |  | Rejeição: NFC-e com dados do veículo de Transporte |
+|  | 757 |  |  | Rejeição: NFC-e com dados de Reboque do veículo de Transporte |
+|  | 758 |  |  | Rejeição: NFC-e com dados do Vagão de Transporte |
 
 Pág. 128 / 299
 
@@ -5767,43 +6077,43 @@ Manual de Orientação do Contribuinte
 
 |  | CÓDIGO |  |  | MOTIVOS DE NÃO ATENDIMENTO DA SOLICITAÇÃO |
 | --- | --- | --- | --- | --- |
-|  | 759 |  | Rejeição: NFC-e com dados da Balsa de Transporte | Rejeição: NFC-e com dados da Balsa de Transporte |
-|  | 760 |  | Rejeição: NFC-e com dados de cobrança (Fatura, Duplicata) | Rejeição: NFC-e com dados de cobrança (Fatura, Duplicata) |
-|  | 762 |  | Rejeição: NFC-e com dados de compras (Empenho, Pedido, Contrato) | Rejeição: NFC-e com dados de compras (Empenho, Pedido, Contrato) |
-|  | 763 |  | Rejeição: NFC-e com dados de aquisição de Cana | Rejeição: NFC-e com dados de aquisição de Cana |
-|  | 764 |  | Rejeição: Solicitada resposta síncrona para Lote com mais de uma NF-e (indSinc=1) | Rejeição: Solicitada resposta síncrona para Lote com mais de uma NF-e (indSinc=1) |
-|  | 765 |  | Rejeição: Lote só poderá conter NF-e ou NFC-e | Rejeição: Lote só poderá conter NF-e ou NFC-e |
-|  | 766 |  | Rejeição: NFC-e com CST 50-Suspensão | Rejeição: NFC-e com CST 50-Suspensão |
-|  | 767 |  | Rejeição: NFC-e com somatório dos pagamentos diferente do total da Nota Fiscal | Rejeição: NFC-e com somatório dos pagamentos diferente do total da Nota Fiscal |
-|  | 768 |  | Rejeição: NF-e não deve possuir o grupo de Formas de Pagamento | Rejeição: NF-e não deve possuir o grupo de Formas de Pagamento |
-|  | 769 |  | Rejeição: A critério da UF NFC-e deve possuir o grupo de Formas de Pagamento | Rejeição: A critério da UF NFC-e deve possuir o grupo de Formas de Pagamento |
-|  | 770 |  | Rejeição: NFC-e autorizada há mais de 24 horas. | Rejeição: NFC-e autorizada há mais de 24 horas. |
-|  | 771 |  | Rejeição: Operação Interestadual e UF de destino com EX | Rejeição: Operação Interestadual e UF de destino com EX |
-|  | 772 |  | Rejeição: Operação Interestadual e UF de destino igual à UF do emitente | Rejeição: Operação Interestadual e UF de destino igual à UF do emitente |
-|  | 773 |  | Rejeição: Operação Interna e UF de destino difere da UF do emitente | Rejeição: Operação Interna e UF de destino difere da UF do emitente |
-|  | 774 |  | Rejeição: NFC-e com indicador de item não participante do total | Rejeição: NFC-e com indicador de item não participante do total |
-|  | 775 |  | Rejeição: Modelo da NFC-e diferente de 65 | Rejeição: Modelo da NFC-e diferente de 65 |
-|  | 776 |  | Rejeição: Solicitada resposta síncrona para UF que não disponibiliza este atendimento (indSinc=1) | Rejeição: Solicitada resposta síncrona para UF que não disponibiliza este atendimento (indSinc=1) |
-|  | 777 |  | Rejeição: Obrigatória a informação do NCM completo | Rejeição: Obrigatória a informação do NCM completo |
-|  | 778 |  | Rejeição: Informado NCM inexistente | Rejeição: Informado NCM inexistente |
-|  | 779 |  | Rejeição: NFC-e com NCM incompatível | Rejeição: NFC-e com NCM incompatível |
-|  | 780 |  | Rejeição: Total da NFC-e superior ao valor limite estabelecido pela SEFAZ [Limite] | Rejeição: Total da NFC-e superior ao valor limite estabelecido pela SEFAZ [Limite] |
-|  | 781 |  | Rejeição: Emissor não habilitado para emissão da NFC-e | Rejeição: Emissor não habilitado para emissão da NFC-e |
-|  | 782 |  | Rejeição: NFC-e não é autorizada pelo SCAN | Rejeição: NFC-e não é autorizada pelo SCAN |
-|  | 783 |  | Rejeição: NFC-e não é autorizada pela SVC | Rejeição: NFC-e não é autorizada pela SVC |
-|  | 784 |  | Rejeição: NFC-e não permite o evento de Carta de Correção | Rejeição: NFC-e não permite o evento de Carta de Correção |
-|  | 785 |  | Rejeição: NFC-e com entrega a domicílio não permitida pela UF | Rejeição: NFC-e com entrega a domicílio não permitida pela UF |
-|  | 786 |  | Rejeição: NFC-e de entrega a domicílio sem dados do Transportador | Rejeição: NFC-e de entrega a domicílio sem dados do Transportador |
-|  | 787 |  | Rejeição: NFC-e de entrega a domicílio sem a identificação do destinatário | Rejeição: NFC-e de entrega a domicílio sem a identificação do destinatário |
-|  | 788 |  | Rejeição: NFC-e de entrega a domicílio sem o endereço do destinatário | Rejeição: NFC-e de entrega a domicílio sem o endereço do destinatário |
-|  | 789 |  | Rejeição: NFC-e para destinatário contribuinte de ICMS | Rejeição: NFC-e para destinatário contribuinte de ICMS |
-|  | 790 |  | Rejeição: Operação com Exterior para destinatário Contribuinte de ICMS | Rejeição: Operação com Exterior para destinatário Contribuinte de ICMS |
-|  | 791 |  | Rejeição: NF-e com indicação de destinatário isento de IE, com a informação da IE do destinatário | Rejeição: NF-e com indicação de destinatário isento de IE, com a informação da IE do destinatário |
-|  | 792 |  | Rejeição: Informada a IE do destinatário para operação com destinatário no Exterior | Rejeição: Informada a IE do destinatário para operação com destinatário no Exterior |
-|  | 793 |  | Rejeição: Informado Capítulo do NCM inexistente | Rejeição: Informado Capítulo do NCM inexistente |
-|  | 794 |  | Rejeição: NF-e com indicativo de NFC-e com entrega a domicílio | Rejeição: NF-e com indicativo de NFC-e com entrega a domicílio |
-|  | 795 |  | Rejeição: Total do ICMS desonerado difere do somatório dos itens | Rejeição: Total do ICMS desonerado difere do somatório dos itens |
-|  | 796 |  | Rejeição: Empresa sem Chave de Segurança para o QR-Code | Rejeição: Empresa sem Chave de Segurança para o QR-Code |
+|  | 759 |  |  | Rejeição: NFC-e com dados da Balsa de Transporte |
+|  | 760 |  |  | Rejeição: NFC-e com dados de cobrança (Fatura, Duplicata) |
+|  | 762 |  |  | Rejeição: NFC-e com dados de compras (Empenho, Pedido, Contrato) |
+|  | 763 |  |  | Rejeição: NFC-e com dados de aquisição de Cana |
+|  | 764 |  |  | Rejeição: Solicitada resposta síncrona para Lote com mais de uma NF-e (indSinc=1) |
+|  | 765 |  |  | Rejeição: Lote só poderá conter NF-e ou NFC-e |
+|  | 766 |  |  | Rejeição: NFC-e com CST 50-Suspensão |
+|  | 767 |  |  | Rejeição: NFC-e com somatório dos pagamentos diferente do total da Nota Fiscal |
+|  | 768 |  |  | Rejeição: NF-e não deve possuir o grupo de Formas de Pagamento |
+|  | 769 |  |  | Rejeição: A critério da UF NFC-e deve possuir o grupo de Formas de Pagamento |
+|  | 770 |  |  | Rejeição: NFC-e autorizada há mais de 24 horas. |
+|  | 771 |  |  | Rejeição: Operação Interestadual e UF de destino com EX |
+|  | 772 |  |  | Rejeição: Operação Interestadual e UF de destino igual à UF do emitente |
+|  | 773 |  |  | Rejeição: Operação Interna e UF de destino difere da UF do emitente |
+|  | 774 |  |  | Rejeição: NFC-e com indicador de item não participante do total |
+|  | 775 |  |  | Rejeição: Modelo da NFC-e diferente de 65 |
+|  | 776 |  |  | Rejeição: Solicitada resposta síncrona para UF que não disponibiliza este atendimento (indSinc=1) |
+|  | 777 |  |  | Rejeição: Obrigatória a informação do NCM completo |
+|  | 778 |  |  | Rejeição: Informado NCM inexistente |
+|  | 779 |  |  | Rejeição: NFC-e com NCM incompatível |
+|  | 780 |  |  | Rejeição: Total da NFC-e superior ao valor limite estabelecido pela SEFAZ [Limite] |
+|  | 781 |  |  | Rejeição: Emissor não habilitado para emissão da NFC-e |
+|  | 782 |  |  | Rejeição: NFC-e não é autorizada pelo SCAN |
+|  | 783 |  |  | Rejeição: NFC-e não é autorizada pela SVC |
+|  | 784 |  |  | Rejeição: NFC-e não permite o evento de Carta de Correção |
+|  | 785 |  |  | Rejeição: NFC-e com entrega a domicílio não permitida pela UF |
+|  | 786 |  |  | Rejeição: NFC-e de entrega a domicílio sem dados do Transportador |
+|  | 787 |  |  | Rejeição: NFC-e de entrega a domicílio sem a identificação do destinatário |
+|  | 788 |  |  | Rejeição: NFC-e de entrega a domicílio sem o endereço do destinatário |
+|  | 789 |  |  | Rejeição: NFC-e para destinatário contribuinte de ICMS |
+|  | 790 |  |  | Rejeição: Operação com Exterior para destinatário Contribuinte de ICMS |
+|  | 791 |  |  | Rejeição: NF-e com indicação de destinatário isento de IE, com a informação da IE do destinatário |
+|  | 792 |  |  | Rejeição: Informada a IE do destinatário para operação com destinatário no Exterior |
+|  | 793 |  |  | Rejeição: Informado Capítulo do NCM inexistente |
+|  | 794 |  |  | Rejeição: NF-e com indicativo de NFC-e com entrega a domicílio |
+|  | 795 |  |  | Rejeição: Total do ICMS desonerado difere do somatório dos itens |
+|  | 796 |  |  | Rejeição: Empresa sem Chave de Segurança para o QR-Code |
 
 Pág. 129 / 299
 
@@ -5997,6 +6307,8 @@ O conjunto de caracteres representativos do Código de Barras CODE-128C encontra
 | --- | --- | --- | --- |
 
 Margem
+
+clara Margem
 
 clara
 
@@ -6496,6 +6808,8 @@ Manual de Orientação do Contribuinte
 | RESERVADO AO FISCO |  |  |  |  |  |  | Invisível |  |  |  |
 |  | RESERVADO AO FISCO |  | 3,07 | 7,62 | 13,17 | 26,33 |  |  |  |  |
 
+Obs 1: Permite-se a inclusão dos dados de duplicatas das TAG do grupo Y07 Obs 2: Detalhamento específicos de produtos/serviços (outras TAG do grupo H) Obs 3: Total Bruto (TAG) ou Líquido (Mod.1/1-A)? Obs 4: Colunas apresentadas na ordem descrita Obs 5: TAG: C03, C04, C06, C07, C08, C09, C11, C12, C13, C16 Obs 6: TAG: B11 Obs 7: TAG: B07, B08 Obs 8: TAG: X02 Obs 9: Campo utilizado exclusivamente no Modelo de Contingência
+
 7.8.2 Formulário A-4 em Modo Paisagem
 
 O eixo 0 (zero) é no início da folha no canto superior esquerdo.
@@ -6612,6 +6926,8 @@ Manual de Orientação do Contribuinte
 | RESERVADO AO FISCO |  |  |  |  |  |  |  |  |  |  |
 |  | RESERVADO AO FISCO |  | 2,94 | 7,49 | 21,97 | 17,95 |  |  |  |  |
 
+Obs 1: Permite-se a inclusão dos dados de duplicatas das TAG do grupo Y07 Obs 2: Detalhamento específicos de produtos/serviços (outras TAG do grupo H) Obs 3: Total Bruto sem desconto Obs 4: Colunas apresentadas na ordem descrita Obs 5: TAG: C03, C04, C06, C07, C08, C09, C11, C12, C13, C16 Obs 6: TAG: B11 Obs 7: TAG: B07, B08 Obs 8: TAG: X02 Obs 9 :Campo utilizado exclusivamente no Modelo de Contingência
+
 Pág. 145 / 299
 
 
@@ -6625,11 +6941,19 @@ Manual de Orientação do Contribuinte
 
 O leiaute de impressão DANFE prevê dois campos de conteúdo variável logo abaixo do local onde é impressa a chave de acesso, de acordo com a seguinte disposição:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1 1- SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1- SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  | Campo 1 de conteúdo variável |
 |  | Campo 2 de conteúdo variável |
+
+<!-- figura f86f919e1f1e -->
+
+> **[Figura, página 146, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
 
 O conteúdo destes campos é função da forma de emissão da NF-e.
 
@@ -6639,11 +6963,19 @@ A emissão de NF-e normal e a emissão com a utilização da Sefaz Virtual de Co
 
 Nestes casos, após a obtenção da autorização de uso da NF-e o emissor poderá imprimir o DANFE em papel comum, informando o número do protocolo de autorização de uso e a data e a hora de autorização no Campo 2, de acordo com a seguinte disposição:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  | Consulta de autenticidade no portal nacional da NF-e www.nfe.fazenda.gov.br/portal ou no site da Sefaz Autorizadora |
-|  | PROTOCOLO DE AUTORIZAÇÃO DE USO 11090123456789 12/03/2009 10:00:00 |
+|  | 11090123456789 12/03/2009 10:00:00 PROTOCOLO DE AUTORIZAÇÃO DE USO |
+
+<!-- figura f86f919e1f1e -->
+
+> **[Figura, página 146, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
 
 O Campo 1 conterá a mensagem informando onde pode ser consultada a autenticidade da NF-e a partir do valor da chave de acesso.
 
@@ -6662,10 +6994,19 @@ Manual de Orientação do Contribuinte
 
 Neste caso, o emissor deverá gerar o Código de Barras Adicional “Dados da NF-e” no Campo 1 e a representação numérica deste Código de Barras Adicional no Campo 2:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1 1-SAÍDA Nº 999.999.999 |  |
+<!-- figura 4ff6aaf3f6c2 -->
+
+> **[Figura, página 147, descrita em texto a partir da imagem]**
+>
+> Modelo: cabeçalho do DANFE com dois códigos de barras, sobre fundo de formulário de segurança
+>
+> - Coluna da esquerda: **DANFE**; "DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA"; "0-ENTRADA / 1-SAÍDA" com caixa preenchida com "1"; "Nº 999.999.999".
+> - Coluna da direita, de cima para baixo: código de barras (exemplo); "9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999" com o rótulo "CHAVE DE ACESSO"; segundo código de barras; campo "DADOS DA NF-E" com "9999 9999 9999 9999 9999 9999 9999 9999 9999".
+
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1-SAÍDA Nº 999.999.999 1 |  |
 | --- | --- |
 |  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
-|  | DADOS DA NF-E 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 DADOS DA NF-E |
 
 O Código de Barras Adicional dos Dados da NF-e será formado pelo seguinte conteúdo, em um total de 36 caracteres:
 
@@ -6700,11 +7041,19 @@ Manual de Orientação do Contribuinte
 
 Após o registro do EPEC o emissor poderá imprimir o DANFE em papel comum devendo consignar o número e data e hora do protocolo de autorização do EPEC no campo 2:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  | Consulta de autenticidade no portal da NF-e www.nfe.fazenda.gov.br/portal |
-|  | PROTOCOLO DE AUTORIZAÇÃO DO EPEC 11090123456789 12/03/2009 10:00:00 |
+|  | 11090123456789 12/03/2009 10:00:00 PROTOCOLO DE AUTORIZAÇÃO DO EPEC |
+
+<!-- figura f86f919e1f1e -->
+
+> **[Figura, página 148, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
 
 7.10 Outros
 
@@ -6790,6 +7139,21 @@ A alta disponibilidade é uma das premissas básicas do sistema da NF-e e os sis
 
 Atualmente existem as seguintes modalidades de emissão de NF-e:
 
+<!-- figura 5e45eb3151d3 -->
+
+> **[Figura, página 150, descrita em texto a partir da imagem]**
+>
+> Diagrama: Formas de emissão da NF-e
+>
+> No centro, **EMISSÃO**, com quatro setas para:
+>
+> - Normal
+> - FS-DA
+> - SVC
+> - EPEC
+>
+> Marca-d'água "MINUTA".
+
 Normal
 
 EMISSÃO
@@ -6844,12 +7208,28 @@ O processo de emissão normal é a situação desejada e mais adequada para o em
 
 Nesta situação a emissão das NF-e é realizada normalmente com a impressão do DANFE em papel comum, após o recebimento da autorização de uso da NF-e.
 
+<!-- figura 523f6111850c -->
+
+> **[Figura, página 152, descrita em texto a partir da imagem]**
+>
+> Fluxo: Emissão de NF-e – modalidade normal
+>
+> Participantes: Contribuinte (operador, servidor e impressora) e SEFAZ Autorizadora.
+>
+> 1. Contribuinte: gera a NF-e (operador → servidor)
+> 2. Contribuinte → SEFAZ Autorizadora: transmite a NF-e
+> 3. Contribuinte: imprime o DANFE (servidor → impressora)
+>
+> DANFE impresso em PAPEL COMUM.
+
 Emissão de NF-e – modalidade normal
 
 | (2) |  |
 | --- | --- |
 
-(1) (2)
+Contribuinte SEFAZ Autorizadora
+
+(1)
 
 (3)
 
@@ -6869,7 +7249,7 @@ Sendo identificada a existência de qualquer incidente que prejudique ou impossi
 
  atribuir novo número de NF-e para as NF-e transmitidas que estão pendentes de retorno;  alterar o campo tpEmis para “5”1;  informar o motivo de entrada em contingência com data, hora com minutos e segundos do seu início, que devem ser impressas no DANFE;  regerar o XML da NF-e com outro número e, eventualmente, outra série, caso já tenha transmitido a NF-e com o campo tpEmis com valor “1”;
 
-1 Se a empresa estiver utilizando seu estoque de FS-IA nos termos do Convênio ICMS 58/95, deverá utilizar o campo tpEmis com valor  “2”1
+1 Se a empresa estiver utilizando seu estoque de FS-IA nos termos do Convênio ICMS 58/95, deverá utilizar o campo tpEmis com valor “2”1
 
 Pág. 152 / 299
 
@@ -6884,14 +7264,36 @@ Manual de Orientação do Contribuinte
 
 o uma das vias permitirá o trânsito das mercadorias e deverá ser mantida em arquivo pelo destinatário pelo prazo estabelecido na legislação tributária para a guarda de documentos fiscais; o a outra via deverá ser mantida em arquivo pelo emitente pelo prazo estabelecido na legislação tributária para a guarda dos documentos fiscais.
 
- transmitir as NF-e imediatamente após a cessação dos problemas técnicos que impediam a transmissão da NF-e, observando o prazo limite de transmissão na legislação;  a Chave de Acesso da NF-e é a mesma Chave de Acesso do DANFE emitido em Formulário  de Segurança;  tratar as NF-e transmitidas por ocasião da ocorrência dos problemas técnicos que estão pendentes de retorno.
+ transmitir as NF-e imediatamente após a cessação dos problemas técnicos que impediam a transmissão da NF-e, observando o prazo limite de transmissão na legislação;  a Chave de Acesso da NF-e é a mesma Chave de Acesso do DANFE emitido em Formulário de Segurança;  tratar as NF-e transmitidas por ocasião da ocorrência dos problemas técnicos que estão pendentes de retorno.
+
+<!-- figura 27a386f8844e -->
+
+> **[Figura, página 153, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência FS - Formulário de Segurança
+>
+> Participantes: Contribuinte (usuário e servidor) e SEFAZ Autorizadora (o caminho até ela está bloqueado, com símbolo de proibido).
+>
+> - (1) Usuário → servidor do contribuinte.
+> - (2) Servidor → impressora: DANFE impresso em FS.
+> - (3) Servidor → SEFAZ Autorizadora: transmissão posterior.
+>
+> Quadro de passos:
+>
+> 1. Gerar NF-e;
+> 2. Imprimir DANFE;
+> 3. transmitir NF-e após superados os problemas técnicos.
+>
+> Legenda: "DANFE Impresso em FS", com miniatura de uma nota em formulário de segurança com estampa fiscal (exemplo).
 
 Contingência FS – Formulário de Segurança
 
 | (3) |  |
 | --- | --- |
 
-(1) (3)
+Contribuinte SEFAZ Autorizadora
+
+(1)
 
 (2)
 
@@ -7042,6 +7444,20 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação do Contribuinte
 
+<!-- figura 8bcfe2beb9b6 -->
+
+> **[Figura, página 157, descrita em texto a partir da imagem]**
+>
+> Fluxo: SVC – SEFAZ Virtual de Contingência
+>
+> Participantes: Contribuinte (operador, servidor e impressora), SEFAZ Autorizadora (marcada com sinal de proibido, fora do ar) e SVC-XX.
+>
+> 1. Contribuinte: gera a NF-e
+> 2. Contribuinte → SVC-XX: transmite a NF-e
+> 3. Contribuinte: imprime o DANFE
+>
+> DANFE impresso em PAPEL COMUM.
+
 Nota: No momento que a empresa detecta a indisponibilidade do ambiente de autorização normal, pode ser que tenha enviado uma NF-e e não tenha obtido o resultado deste pedido de autorização de uso. Neste caso, deve gerar outro número de NF-e, evitando que seja autorizado o mesmo número e série de NF-e no ambiente da SEFAZ autorizadora e da SVC.
 
 b) Controle do campo Tipo de Emissão (tpEmis)
@@ -7111,6 +7527,21 @@ Manual de Orientação do Contribuinte
 
 Esta modalidade de contingência é baseada no conceito de Evento Prévio de Emissão em Contingência – EPEC, que contém as principais informações da NF-e que serão emitidas em contingência, que será prestada pelo emissor para SEFAZ.
 
+<!-- figura 9257aaf75011 -->
+
+> **[Figura, página 159, descrita em texto a partir da imagem]**
+>
+> Fluxo: EPEC – visão geral (NF-e)
+>
+> Participantes: Empresa Emitente de NF-e, SEFAZ Autorizadora para a UF e o Web Service de Registro de Eventos – Ambiente Nacional.
+>
+> 1. Empresa → gera a NF-e.
+> 2. NF-e → SEFAZ Autorizadora para a UF: seta interrompida, "Impossibilidade de transmissão SEFAZ".
+> 3. NF-e → EPEC: "Gerar EPEC".
+> 4. EPEC → Web Service de Registro de Eventos – Ambiente Nacional: "Transmissão do evento EPEC" (ícones de celulares e telefone sobre a seta).
+>
+> Marca-d'água "MINUTA".
+
 EPEC – visão geral
 
 NF-e
@@ -7156,7 +7587,44 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação do Contribuinte
 
+<!-- figura fa267e6e9177 -->
+
+> **[Figura, página 160, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência EPEC – Evento Prévio de Emissão em Contingência
+>
+> Participantes: Contribuinte (operador, servidor e impressora), SEFAZ Autorizadora e EPEC (RFB). O caminho até a SEFAZ Autorizadora está marcado como bloqueado (sinal de proibido).
+>
+> 1. Contribuinte: gera a NF-e
+> 2. Contribuinte → EPEC (RFB): gera e transmite o EPEC
+> 3. Contribuinte: imprime o DANFE
+> 4. Contribuinte → SEFAZ Autorizadora: transmite a NF-e após superados os problemas técnicos
+>
+> DANFE impresso em PAPEL COMUM.
+
 Contingência EPEC – Evento Prévio de Emissão em Contingência
+
+<!-- figura 353b25961a13 -->
+
+> **[Figura, página 160, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência EPEC
+>
+> Participantes: Contribuinte (usuário e servidor), SEFAZ Autorizadora e EPEC (RFB).
+>
+> - (1) Usuário → servidor do contribuinte.
+> - (2) Servidor → EPEC (RFB): envio do EPEC.
+> - (3) Servidor → impressora: DANFE impresso em papel comum.
+> - (4) Servidor → SEFAZ Autorizadora: caminho bloqueado (símbolo de proibido); transmissão posterior.
+>
+> Quadro de passos:
+>
+> 1. Gerar NF-e;
+> 2. Gerar e Transmitir EPEC;
+> 3. Imprimir DANFE;
+> 4. Transmitir NF-e após superados os problemas técnicos
+>
+> Legenda: "DANFE impresso em PAPEL COMUM".
 
 Contribuinte SEFAZ Autorizadora
 
@@ -7185,6 +7653,52 @@ DANFE impresso em PAPEL COMUM
 8.1.5 Quadro Resumo das modalidades de emissão da NF-e
 
 A seguir resumimos os principais procedimentos necessários para adequar a NF-e para a modalidade de emissão desejada.
+
+<!-- figura d345234042b0 -->
+
+> **[Figura, página 160, descrita em texto a partir da imagem]**
+>
+> Fluxo: Quadro resumo das modalidades de emissão da NF-e
+>
+> Todas partem de "Geração NF-e Normal (tpEmis=1)" e terminam em "Despacho Mercadoria", que só ocorre depois do DANFE impresso.
+>
+> **Normal (`tpEmis=1`)**
+>
+> 1. Assinatura do XML
+> 2. Transmissão da NF-e
+> 3. DANFE Papel Comum
+> 4. Despacho Mercadoria
+>
+> **Contingência em Formulário de Segurança (`tpEmis=2`)**
+>
+> 1. Alteração Tipo de Emissão
+> 2. Assinatura do XML alterado
+> 3. Daqui saem dois caminhos:
+>    - DANFE FS → Despacho Mercadoria; e DANFE FS → Arquivar uma via
+>    - Transmissão da NF-e
+>
+> **Contingência Eletrônica (`tpEmis=4`)**
+>
+> 1. Alteração Tipo de Emissão
+> 2. Daqui saem dois caminhos:
+>    - Geração do Evento EPEC → Assinatura do XML do Evento EPEC → Transmissão do Evento EPEC → DANFE Papel Comum → Despacho Mercadoria; e DANFE Papel Comum → Arquivar uma via
+>    - Assinatura do XML alterado → Transmissão da NF-e
+>
+> **Contingência em Formulário de Segurança FS-DA (`tpEmis=5`)**
+>
+> 1. Alteração Tipo de Emissão
+> 2. Assinatura do XML alterado
+> 3. Daqui saem dois caminhos:
+>    - DANFE FS-DA → Despacho Mercadoria; e DANFE FS-DA → Arquivar uma via
+>    - Transmissão da NF-e
+>
+> **Contingência SVC-AN (`tpEmis=6`) ou SVC-RS (`tpEmis=7`)**
+>
+> 1. Alteração Tipo de Emissão
+> 2. Assinatura do XML alterado
+> 3. Transmissão da NF-e para SVC-XX
+> 4. DANFE Papel Comum
+> 5. Despacho Mercadoria
 
 Pág. 160 / 299
 
@@ -7232,6 +7746,21 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação do Contribuinte
 
+<!-- figura 9f193069a075 -->
+
+> **[Figura, página 162, descrita em texto a partir da imagem]**
+>
+> Modelo: Formulário de segurança com estampa fiscal - exemplo e Modelo Paisagem
+>
+> À esquerda, imagem de uma nota fiscal preenchida (dados de exemplo) impressa em formulário de segurança, com "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", SÉRIE BA, Nº 442339329.
+>
+> À direita, **Modelo Paisagem**:
+>
+> - Folha: 297 mm (largura) x 210 mm (altura, "com 10 mm de área branca no rodapé").
+> - Brasão da República ao fundo: largura "Aprox. 77 mm", altura "Proxim. 83 mm"; marcas "DA-e" à esquerda.
+> - Canto inferior direito: caixa de 85 mm (largura) x 40 mm (altura) com a "ESTAMPA FISCAL", "SÉRIE XX", "Nº 000000000".
+> - Abaixo, faixa de 10 mm com "IMPRESSÃO DE CÓDIGO DE BARRAS MODELO COD. 39, POR IMPRESSÃO ELETRÔNICA DE DADOS VARIÁVEIS" e um código de barras.
+
 Exemplo de FS Exemplo de FS-DA
 
 A identificação do formulário de segurança fabricado em papel de segurança não é tão evidente como é o formulário com calcografia, pois a primeira vista é um papel branco facilmente confundido com um papel comum.
@@ -7243,6 +7772,32 @@ O FS –IA possui filigrana caracterizada com o brasão de Armas da República i
 | Ex. FS com os detalhes da filigrana que só é visível contra luz. No FS-DA teremos o logotipo do Documento Auxiliar de Documentos Fiscais Eletrônicos no lugar da expressão “NOTA FISCAL”. |  |
 | --- | --- |
 
+<!-- figura dbd393050e84 -->
+
+> **[Figura, página 162, descrita em texto a partir da imagem]**
+>
+> Exemplo: Foto do mesmo formulário série FA mostrando o fundo de segurança
+>
+> Outra fotografia da nota fiscal (série FA, "Nº 030367366"), em iluminação que deixa visível o fundo de segurança impresso no papel (brasão e inscrições). Os dados preenchidos são de exemplo e não são reproduzidos.
+
+<!-- figura f5e726a4817c -->
+
+> **[Figura, página 162, descrita em texto a partir da imagem]**
+>
+> Exemplo: Foto de uma nota fiscal em papel com SÉRIE FA
+>
+> Fotografia de um formulário de Nota Fiscal preenchido. Blocos, de cima para baixo:
+>
+> - Cabeçalho: "NOTA FISCAL SÉRIE", marcação [X] SAÍDA / [ ] ENTRADA; dados do emitente, CNPJ e inscrição estadual (dado de exemplo)
+> - Destinatário/Remetente (dado de exemplo)
+> - Dados do produto (uma linha; valores [ilegível])
+> - Descrição dos serviços
+> - Cálculo do imposto (valores [ilegível])
+> - Transportador/volumes transportados
+> - Dados adicionais e "Reservado ao fisco"
+>
+> No canto inferior direito, em destaque: "SÉRIE FA" e "Nº 030367366". Na base, códigos de barras e anotação manuscrita [ilegível].
+
 Pág. 162 / 299
 
 
@@ -7252,6 +7807,14 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação do Contribuinte
 
+<!-- figura 55b072d247d1 -->
+
+> **[Figura, página 163, descrita em texto a partir da imagem]**
+>
+> Modelo: Marca "DA-e" do FS-DA
+>
+> Marca gráfica "DA-e": letras "DA" e um "e" dentro de uma elipse inclinada, sobre o mapa do Brasil, em tons de cinza.
+
 Modelo da filigrana característica do papel de segurança exclusivo para o FS-DA
 
 8.2.2 Localização da Estampa Fiscal no FS -DA
@@ -7259,6 +7822,21 @@ Modelo da filigrana característica do papel de segurança exclusivo para o FS-D
 A estampa fiscal é impressa na área reservado ao fisco que está localizada no canto inferior direito do formulário de segurança.
 
 Nesta mesma área também é impresso a série e o número de controle do impresso. Assim, o emissor deve tomar os cuidados necessários para que o recibo do canhoto de entrega não utilize o espaço de 40 mm x 85 mm do canto inferior do impresso, deslocando-o para a parte superior do formulário.
+
+<!-- figura 1857b6e6345f -->
+
+> **[Figura, página 163, descrita em texto a partir da imagem]**
+>
+> Modelo: Padrão de fundo de segurança do FS-DA (brasão e marca DA-e) com medidas
+>
+> Fundo cinza com padrão repetido de brasões da República ("REPÚBLICA FEDERATIVA DO BRASIL - 15 DE NOVEMBRO DE 1889") alternados com a marca "DA-e" sobre o mapa do Brasil. Medidas indicadas:
+>
+> - "Aprox. 128 mm": distância horizontal entre os centros de dois brasões.
+> - "Aprox. 75 mm": altura do brasão.
+> - "Aprox. 40 mm": altura da marca "DA-e".
+> - "Aprox. 52 mm": largura da marca "DA-e".
+> - "Aprox. 128 mm": distância vertical entre brasões.
+> - "Aprox. 68 mm": largura do brasão.
 
 Modelo das dimensões e posicionamento das filigranas no papel de segurança para FS-DA
 
@@ -7270,6 +7848,21 @@ Pág. 163 / 299
 Nota Fiscal Eletrônica
 
 Manual de Orientação do Contribuinte
+
+<!-- figura 8f231149b48d -->
+
+> **[Figura, página 164, descrita em texto a partir da imagem]**
+>
+> Modelo: Formulário de segurança com estampa fiscal - exemplo de DANFE e Modelo Retrato
+>
+> À esquerda, DANFE em retrato preenchido com dados de exemplo sobre o fundo de segurança: canhoto com "NF-e Nº 000.000.001 SÉRIE: 100", identificação, código de barras, destinatário, cálculo do imposto, transportador, produtos, ISSQN, dados adicionais e, no canto inferior direito, "ESTAMPA FISCAL", "SÉRIE XX", "000000000" e código de barras.
+>
+> À direita, **Modelo Retrato**:
+>
+> - Folha: 210 mm (largura) x 297 mm (altura, "com 10 mm de área branca no rodapé").
+> - Brasão da República ao fundo: largura "Aprox. 77 mm", altura "Proxim. 83 mm"; marcas "DA-e" à esquerda.
+> - Canto inferior direito: caixa de 85 mm (largura) x 40 mm (altura) com a "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", "SÉRIE XX", "Nº 000000000".
+> - Abaixo, faixa de 10 mm com "IMPRESSÃO DE CÓDIGO DE BARRAS MODELO COD. 39, POR IMPRESSÃO ELETRÔNICA DE DADOS VARIÁVEIS" e um código de barras.
 
 Ex. de DANFE com recibo deslocado para a parte superior.
 
@@ -7290,6 +7883,20 @@ O formulário de segurança pode ser utilizado para impressão do DANFE em qualq
 | em FS-IA (Convênio ICMS 58/57) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | em FS-DA (Convênio ICMS 110/08) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | DANFE regular / DANFE irregular / DANFE regular, mas requer opção do emissor |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+<!-- figura 62e32b90c63f -->
+
+> **[Figura, página 164, descrita em texto a partir da imagem]**
+>
+> Tabela: situação do DANFE por tipo de papel e modalidade de emissão da NF-e (na figura, ícones: certo verde = DANFE regular; X vermelho = DANFE irregular; polegar verde = DANFE regular, mas requer opção do emissor)
+>
+> | Impressão do DANFE | Normal | FS-IA | FS-DA | SVC ou SCAN | EPEC ou DPEC |
+> |---|---|---|---|---|---|
+> | em papel comum | regular | irregular | irregular | regular | regular |
+> | em FS-IA (Convênio ICMS 58/57) | regular, mas requer opção do emissor | regular | irregular | regular, mas requer opção do emissor | regular, mas requer opção do emissor |
+> | em FS-DA (Convênio ICMS 110/08) | regular, mas requer opção do emissor | irregular | regular | regular, mas requer opção do emissor | regular, mas requer opção do emissor |
+>
+> As colunas 4 e 5 são SVC e EPEC na versão 6.00 do manual, e SCAN e DPEC na versão 5.00.
 
 Pág. 164 / 299
 
@@ -7397,7 +8004,7 @@ Os destinatários que não sejam credenciados para operar com a NF-e poderão es
 
 A modalidade tecnológica de intercâmbio do documento eletrônico entre o emissor e receptor deve ser acordada entre ambos, respeitando o sigilo fiscal e o padrão de conteúdo de dados definido neste item. As formas mais comuns de troca de informações entre as empresas no comércio eletrônico (B2B) são:
 
- troca de mensagens em sistema específico, baseado em WEB ou rede privativa;  troca de arquivos  via EDI (Intercambio Eletrônico de Dados), baseado em WEB ou rede privada, ou outros protocolos de troca de arquivos rastreáveis;  troca de mensagens via e-mail;  disponibilização de informações em portais, com acesso sob demanda e autenticação de acesso.
+ troca de mensagens em sistema específico, baseado em WEB ou rede privativa;  troca de arquivos via EDI (Intercambio Eletrônico de Dados), baseado em WEB ou rede privada, ou outros protocolos de troca de arquivos rastreáveis;  troca de mensagens via e-mail;  disponibilização de informações em portais, com acesso sob demanda e autenticação de acesso.
 
 10.2 Distribuição de Documentos Autorizados e Informações de B2B
 
@@ -7448,7 +8055,7 @@ Schema XML: procNFe_v3.10.xsd
 | XR05 | protNfe | G | XR01 | - | 1-1 | - |  |
 | XR06 | (dados) | - | - | - | - | - | Dados do Protocolo de Autorização de Uso (item 4.2.2) |
 
-XR06 (dados) - - - - - Dados do Protocolo de Autorização de Uso (item 4.2.2) No caso de troca de arquivo entre as empresas, é sugerida a adoção do nome do arquivo como segue:
+No caso de troca de arquivo entre as empresas, é sugerida a adoção do nome do arquivo como segue:
 
 &lt;999...999&gt;-procNFe.xml, onde:
 
@@ -7622,6 +8229,51 @@ Anexo I – Leiaute da NF-e
 
 Diagrama simplificado dos grupos de informações da NF-e
 
+<!-- figura 92f58091d342 -->
+
+> **[Figura, página 174, descrita em texto a partir da imagem]**
+>
+> Diagrama: XML `NFe` - visão geral dos grupos
+>
+> - `NFe`
+>   - (sequência, em ordem)
+>     - `infNFe`
+>       - (sequência, em ordem)
+>         - `ide`
+>         - `emit`
+>         - `avulsa` (opcional)
+>         - `dest`
+>         - `retirada` (opcional)
+>         - `entrega` (opcional)
+>         - `det` (`1..990`)
+>           - (sequência, em ordem)
+>             - `prod`
+>               - (escolha, um destes; todos opcionais)
+>                 - `veicProd` (opcional)
+>                 - `med` (opcional)
+>                 - `arma` (opcional)
+>                 - `comb` (opcional)
+>             - `imposto`
+>               - (sequência, em ordem)
+>                 - (escolha, um destes)
+>                   - (sequência, em ordem)
+>                     - `ICMS`
+>                     - `IPI` (opcional)
+>                     - `II` (opcional)
+>                   - `ISSQN`
+>                 - `PIS`
+>                 - `PISST` (opcional)
+>                 - `COFINS`
+>                 - `COFINSST` (opcional)
+>         - `total`
+>         - `transp`
+>         - `cobr` (opcional)
+>         - `infAdic` (opcional)
+>         - `exporta` (opcional)
+>         - `compra` (opcional)
+>         - `cana` (opcional)
+>     - `Signature`
+
 Schema XML: nfe_v99.99.xsd
 
 Pág. 174 / 299
@@ -7644,7 +8296,7 @@ A. Dados da Nota Fiscal eletrônica
 | 1 | A01 | infNFe | Informações da NF-e | G | Raiz | - | 1-1 | - | Grupo que contém as informações da NF-e |
 | 2 | A02 | versao | Versão do leiaute | A | A01 | C | 1-1 | 1-4 | Versão do leiaute (v2.0) |
 | 3 | A03 | Id | Identificador da TAG a ser assinada | ID | A01 | C | 1-1 | 47 | Informar a Chave de Acesso precedida do literal ‘NFe’, |
-| 4 | A04 | pk nItem _ | Regra para que a numeração do item de detalhe da NF-e seja única. | RC | - | - | 1-1 |  | Regra de validação do item de detalhe da NF-e, campo de controle do Schema XML, o contribuinte não deve se preocupar com o preenchimento deste campo. |
+| 4 | A04 | pk_nItem | Regra para que a numeração do item de detalhe da NF-e seja única. | RC | - | - | 1-1 |  | Regra de validação do item de detalhe da NF-e, campo de controle do Schema XML, o contribuinte não deve se preocupar com o preenchimento deste campo. |
 
 B. Identificação da Nota Fiscal eletrônica
 
@@ -7943,7 +8595,7 @@ I. Produtos e Serviços da NF-e
 | 103 | I04 | xProd | Descrição do produto ou serviço | E | I01 | C | 1-1 | 1-120 |  |
 | 104 | I05 | NCM | Código NCM com 8 dígitos | E | I01 | N | 1-1 | 2, 8 | Obrigatória informação do NCM completo (8 dígitos). Nota: Em caso de item de serviço ou item que não tenham produto (ex. transferência de crédito, crédito do ativo imobilizado, etc.), informar o valor 00 (dois zeros). (NT 2014/004) |
 | 104a | I05a | NVE | Codificação NVE - Nomenclatura de Valor Aduaneiro e Estatística. | E | I01 | C | 0-8 | 6 | Codificação opcional que detalha alguns NCM. Formato: duas letras maiúsculas e 4 algarismos. Se a mercadoria se enquadrar em mais de uma codificação, informar até 8 codificações principais. Vide: Anexo XII.03 - Identificador NVE. |
-| 105 | I06 | EXTIPI | EX TIPI _ | E | I01 | N | 0-1 | 2-3 | Preencher de acordo com o código EX da TIPI. Em caso de serviço, não incluir a TAG. |
+| 105 | I06 | EXTIPI | EX_TIPI | E | I01 | N | 0-1 | 2-3 | Preencher de acordo com o código EX da TIPI. Em caso de serviço, não incluir a TAG. |
 | 107 | I08 | CFOP | Código Fiscal de Operações e Prestações | E | I01 | N | 1-1 | 4 | Utilizar Tabela de CFOP. |
 | 108 | I09 | uCom | Unidade Comercial | E | I01 | C | 1-1 | 1-6 | Informar a unidade de comercialização do produto. |
 | 109 | I10 | qCom | Quantidade Comercial | E | I01 | N | 1-1 | 11v0-4 | Informar a quantidade de comercialização do produto (v2.0). |
@@ -8680,6 +9332,24 @@ O. Imposto sobre Produtos Industrializados
 | 257 | O13 | pIPI | Alíquota do IPI | E | O09.1 | N | 1-1 | 3v2-4 |  |
 | 257.1 | O13.1 | -x- | Sequência XML | CG | O07 |  | 1-1 |  | Informar os campos O11 e O12 se o cálculo do IPI for de valor |
 
+<!-- figura 8c54f829a64c -->
+
+> **[Figura, página 210, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo IPITrib
+>
+> `IPITrib` — filhos em ordem:
+>
+> - `CST`: "Código da Situação Tributária do IPI: 00-Entrada com recuperação de crédito; 49 - Outras entradas; 50-Saída tributada; 99-Outras saídas"
+> - **um destes**:
+>   - sequência:
+>     - `vBC`: Valor da BC do IPI
+>     - `pIPI`: Alíquota do IPI
+>   - sequência:
+>     - `qUnid`: Quantidade total na unidade padrão para tributação
+>     - `vUnid`: Valor por Unidade Tributável. Informar o valor do imposto Pauta por unidade de medida.
+> - `vIPI`: Valor do IPI
+
 Pág. 210 / 299
 
 
@@ -8727,6 +9397,28 @@ Q. PIS
 | 269 | Q06 | CST | Código de Situação Tributária do PIS | E | Q02 | N | 1-1 | 2 | 01=Operação Tributável (base de cálculo = valor da operação alíquota normal (cumulativo/não cumulativo)); 02=Operação Tributável (base de cálculo = valor da operação (alíquota diferenciada)); |
 | 270 | Q07 | vBC | Valor da Base de Cálculo do PIS | E | Q02 | N | 1-1 | 13v2 |  |
 | 271 | Q08 | pPIS | Alíquota do PIS (em percentual) | E | Q02 | N | 1-1 | 3v2-4 |  |
+
+<!-- figura 9c6703334fbf -->
+
+> **[Figura, página 212, descrita em texto a partir da imagem]**
+>
+> Diagrama: grupo PIS da NF-e e os códigos de situação tributária de cada subgrupo
+>
+> - `nfe:PIS`: Dados do PIS. Filhos, um destes:
+>   - `nfe:PISAliq`: Código de Situação Tributária do PIS.
+>     - 01 – Operação Tributável - Base de Cálculo = Valor da Operação Alíquota Normal (Cumulativo/Não Cumulativo);
+>     - 02 - Operação Tributável - Base de Calculo = Valor da Operação (Alíquota Diferenciada);
+>   - `nfe:PISQtde`: Código de Situação Tributária do PIS.
+>     - 03 - Operação Tributável - Base de Calculo = Quantidade Vendida x Alíquota por Unidade de Produto;
+>   - `nfe:PISNT`: Código de Situação Tributária do PIS.
+>     - 04 - Operação Tributável - Tributação Monofásica - (Alíquota Zero);
+>     - 05 - Operação Tributável - Substituição Tributaria;
+>     - 06 - Operação Tributável - Alíquota Zero;
+>     - 07 - Operação Isenta da contribuição;
+>     - 08 - Operação Sem Incidência da contribuição;
+>     - 09 - Operação com suspensão da contribuição;
+>   - `nfe:PISOutr`: Código de Situação Tributária do PIS.
+>     - 99 - Outras Operações.
 
 Pág. 212 / 299
 
@@ -8802,6 +9494,28 @@ S. COFINS
 | 293 | S01 | COFINS | Grupo COFINS | G | M01 |  | 0-1 |  | Informar apenas um dos grupos S02, S03, S04 ou S04 com |
 |  |  |  |  |  |  |  |  |  | base valor atribuído ao campo de CST da COFINS |
 | 294 | S02 | COFINSAliq | Grupo COFINS tributado pela alíquota | CG | S01 |  | 1-1 |  |  |
+
+<!-- figura e65c39a0cd4c -->
+
+> **[Figura, página 215, descrita em texto a partir da imagem]**
+>
+> Diagrama: grupo COFINS da NF-e e os códigos de situação tributária de cada subgrupo
+>
+> - `nfe:COFINS`: Dados do COFINS. Filhos, um destes:
+>   - `nfe:COFINSAliq`: Código de Situação Tributária do COFINS.
+>     - 01 – Operação Tributável - Base de Cálculo = Valor da Operação Alíquota Normal (Cumulativo/Não Cumulativo);
+>     - 02 - Operação Tributável - Base de Calculo = Valor da Operação (Alíquota Diferenciada);
+>   - `nfe:COFINSQtde`: Código de Situação Tributária do COFINS.
+>     - 03 - Operação Tributável - Base de Calculo = Quantidade Vendida x Alíquota por Unidade de Produto;
+>   - `nfe:COFINSNT`: Código de Situação Tributária do COFINS.
+>     - 04 - Operação Tributável - Tributação Monofásica - (Alíquota Zero);
+>     - 05 - Operação Tributável - Substituição Tributaria;
+>     - 06 - Operação Tributável - Alíquota Zero;
+>     - 07 - Operação Isenta da contribuição;
+>     - 08 - Operação Sem Incidência da contribuição;
+>     - 09 - Operação com suspensão da contribuição;
+>   - `nfe:COFINSOutr`: Código de Situação Tributária do COFINS.
+>     - 99 - Outras Operações.
 
 Pág. 215 / 299
 
@@ -9277,6 +9991,31 @@ Nota Fiscal eletrônica
 Manual de Orientação do Contribuinte
 
 d) coluna Ele:
+
+<!-- figura 0ddd760ba5ab -->
+
+> **[Figura, página 230, descrita em texto a partir da imagem]**
+>
+> Diagrama: Exemplo de como cada tipo de elemento (A, E, G, CE, CG, ID, RC) aparece na árvore do Schema
+>
+> A figura liga as siglas da coluna "Ele" do leiaute ao desenho do Schema.
+>
+> - `E` (elemento raiz do exemplo, em cinza)
+>   - atributos (caixa `attributes`):
+>     - `A`
+>     - `ID`
+>   - sequência, em ordem:
+>     - `E`
+>     - `G`, com uma sequência de filhos:
+>       - `E`
+>       - `E`
+>     - escolha, um destes:
+>       - `CE`
+>       - `CG`, com uma sequência de filhos:
+>         - `E`
+>         - `E`
+>   - restrições (caixa `constraints`):
+>     - `keyref` `RC` (linha `refer` vazia)
 
 A - indica que o campo é um atributo do Elemento anterior;
 
@@ -10449,6 +11188,28 @@ Manual de Orientação - Contribuinte
 
 Anexo III – DANFE Tamanho A-4 em Modo Retrato, Folhas Soltas
 
+<!-- figura 51f7c816e359 -->
+
+> **[Figura, página 265, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE (retrato)
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto**: "RECEBEMOS DE (RAZÃO SOCIAL DO EMITENTE), OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO."; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; à direita: NF-e, Nº, SÉRIE:. Separado por linha de corte.
+> 2. **Cabeçalho**: LOGO; identificação do Emitente (Nome ou Razão Social, Endereço, bairro, município, UF, Telefone/Fax e CEP); quadro DANFE ("DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA", 0 - ENTRADA / 1 - SAÍDA com quadrado, Nº, SÉRIE, FOLHA); à direita, área em branco (topo), CHAVE DE ACESSO e outra área em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE**: NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA DA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA SAÍDA.
+> 6. **FATURA / DUPLICATA** (área em branco).
+> 7. **CÁLCULO DO IMPOSTO**: BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS**: NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CALC. ICMS; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN**: INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS**: INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Pág. 265 / 299
 
 
@@ -10459,6 +11220,28 @@ Nota Fiscal Eletrônica
 Manual de Orientação do Contribuinte
 
 Anexo IV – DANFE Tamanho A-4 em Modo Retrato, Formulário Contínuo
+
+<!-- figura 244e15652d0f -->
+
+> **[Figura, página 266, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE retrato em formulário contínuo
+>
+> Folha com remalina (furos) nas duas laterais. Blocos de cima para baixo:
+>
+> 1. **Canhoto:** "RECEBEMOS DE (RAZÃO SOCIAL DO EMITENTE), OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; à direita "NF-e", Nº, SÉRIE.
+> 2. **Identificação:** LOGO; "Identificação do Emitente (Nome ou Razão Social, Endereço, bairro, município, UF, Telefone/Fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco (para código de barras), CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA DA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA SAÍDA.
+> 6. **FATURA / DUPLICATA.**
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
 
 Pág. 266 / 299
 
@@ -10471,6 +11254,28 @@ Manual de Orientação do Contribuinte
 
 Anexo V – DANFE Tamanho A-4 em Modo Paisagem, Folhas Soltas
 
+<!-- figura 6e4845176a7b -->
+
+> **[Figura, página 267, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE paisagem
+>
+> A folha é mostrada girada 90 graus. Blocos, na ordem de leitura:
+>
+> 1. **Canhoto** (faixa vertical na margem esquerda): "RECEBEMOS DE RAZÃO SOCIAL DO EMITENTE, OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; "NOTA FISCAL Nº".
+> 2. **Identificação:** LOGOTIPO; "Identificação do emitente (nome ou razão social, endereço, bairro, município, UF, telefone/fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DE NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco, CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA ENTRADA / SAÍDA.
+> 6. **FATURA** (faixa em branco).
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; BASE CÁLC. ICMS SUBST. TRIB.; VALOR ICMS SUBST. TRIB.; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
+
 Pág. 267 / 299
 
 
@@ -10481,6 +11286,28 @@ Nota Fiscal Eletrônica
 Manual de Orientação do Contribuinte
 
 Anexo VI - DANFE Tamanho A-4 em Modo Paisagem, Formulário Contínuo
+
+<!-- figura 36277b61f04b -->
+
+> **[Figura, página 268, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE paisagem em formulário contínuo
+>
+> Folha com remalina (furos) em duas bordas (no alto e embaixo da imagem). A folha é mostrada girada 90 graus. Blocos, na ordem de leitura:
+>
+> 1. **Canhoto** (faixa vertical na margem esquerda): "RECEBEMOS DE RAZÃO SOCIAL DO EMITENTE, OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; "NOTA FISCAL Nº".
+> 2. **Identificação:** LOGOTIPO; "Identificação do emitente (nome ou razão social, endereço, bairro, município, UF, telefone/fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DE NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco, CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA ENTRADA / SAÍDA.
+> 6. **FATURA** (faixa em branco).
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; BASE CÁLC. ICMS SUBST. TRIB.; VALOR ICMS SUBST. TRIB.; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
 
 Pág. 268 / 299
 
@@ -11826,7 +12653,7 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação do Contribuinte
 
-Anexo XIII.02 -  CFOP de Combustível e Lubrificante5
+Anexo XIII.02 - CFOP de Combustível e Lubrificante5
 
 | CFOP | Descrição CFOP de Combustível e Lubrificante | Transp (*1) |
 | --- | --- | --- |

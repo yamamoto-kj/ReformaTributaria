@@ -1,6 +1,6 @@
 # PROD-RES-guia-emissor-publico-nacional-web-snnfse-ern-v1.4-20261124
 
-> Conversão automática do PDF original `PROD-RES-guia-emissor-publico-nacional-web-snnfse-ern-v1.4-20261124.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `PROD-RES-guia-emissor-publico-nacional-web-snnfse-ern-v1.4-20261124.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -114,7 +114,7 @@ A emissão da NFS-e Nacional é feita através de um sistema público de emissã
 
 para acesso via Web, Mobile ou API.
 
-• Emissão Web:  sistema para gerenciamento por parte do contribuinte, onde ele
+• Emissão Web: sistema para gerenciamento por parte do contribuinte, onde ele
 
 poderá se cadastrar, emitir, consultar e cancelar as NFS-e emitidas.
 
@@ -199,6 +199,19 @@ b) Acesso com certificado digital;
 
 c) Acesso via GOV.BR.
 
+<!-- figura 1a794bb1d194 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Tela: login do Portal de Gestão NFS-e - Contribuinte
+>
+> Três formas de acesso:
+> - **ACESSO COM USUÁRIO/SENHA**: campos `CPF/CNPJ` e `Senha`; botão `Entrar`; links `Fazer primeiro acesso` e `Esqueci a minha senha`.
+> - **ACESSO COM CERTIFICADO DIGITAL**: "Se você já possui certificado digital, clique na imagem abaixo" (ícone Certificado Digital); link `Saiba como obter o certificado digital`.
+> - **ACESSO VIA GOVBR**: "O GovBR é um serviço online de identificação e autenticação digital do cidadão em único meio, para acesso aos diversos serviços públicos digitais."; botão `Entrar com gov.br`; link `Saiba mais sobre GOV.BR`.
+>
+> Rodapé: Receita Federal, SEBRAE, CNM, ABRASF, SECEX.
+
 1.1.1. Acesso com Usuário/Senha
 
 Para realizar este acesso, é necessário, incialmente, fazer um cadastro para o emissor (CPF ou
@@ -208,11 +221,34 @@ CNPJ). Para isto deve-se clicar em: “Fazer primeiro acesso”.
 
 <!-- página 8 -->
 
+<!-- figura 0935a27742ce -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Tela: login do Portal de Gestão NFS-e - Contribuinte
+>
+> Três formas de acesso:
+> - **ACESSO COM USUÁRIO/SENHA**: campos `CPF/CNPJ` e `Senha`; botão `Entrar`; links `Fazer primeiro acesso` e `Esqueci a minha senha`.
+> - **ACESSO COM CERTIFICADO DIGITAL**: "Se você já possui certificado digital, clique na imagem abaixo" (ícone Certificado Digital); link `Saiba como obter o certificado digital`.
+> - **ACESSO VIA GOVBR**: "O GovBR é um serviço online de identificação e autenticação digital do cidadão em único meio, para acesso aos diversos serviços públicos digitais."; botão `Entrar com gov.br`; link `Saiba mais sobre GOV.BR`.
+>
+> Rodapé: Receita Federal, SEBRAE, CNM, ABRASF, SECEX.
+
 Na próxima tela serão solicitadas as informações conforme o tipo de contribuinte: Pessoa Física
 
 ou Jurídica.
 
 a) Pessoa Física:
+
+<!-- figura cfa66af52ccb -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - identificação (opção CPF)
+>
+> **PRIMEIRO ACESSO - IDENTIFICAÇÃO**: "Para acessar o Sistema Nacional NFS-e sem a utilização de um certificado digital é necessária a criação de uma senha pessoal. Preencha os campos ao lado para iniciar a criação desta senha. É necessário que você possua uma conta de e-mail válida para concluir este procedimento."
+>
+> Seleção `CPF` (marcada, destacada em vermelho) ou `CNPJ`; campos `CPF*`, `Data de nascimento*`; botões `Avançar`, `Cancelar`.
 
 Marcar a opção . O sistema abrirá os campos: “CPF” e “Data de nascimento”.
 
@@ -231,11 +267,31 @@ Preencher os dois campos e clicar em .
 
 A tela seguinte solicitará o número do título de eleitor para o CPF informado. Preencher o campo
 
+<!-- figura d29efbaf2691 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - validação por título de eleitor
+>
+> **PRIMEIRO ACESSO - VALIDAÇÃO**: "Por favor informe o número do seu título de eleitor. Esta informação é necessária para aumentar a segurança deste procedimento, evitando que pessoas não autorizadas tenham acesso ao Sistema Nacional NFS-e em seu nome."
+>
+> Campo `Título de Eleitor*`; botões `Avançar`, `Cancelar`.
+
 e clicar em .
 
 Caso o emissor tenha declarado imposto de renda pessoa física, será necessário informar os
 
 números dos recibos das declarações de renda dos dois últimos anos, se for o caso. Preencher os
+
+<!-- figura de06fbbbfff2 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - validação por recibos do IRPF
+>
+> **PRIMEIRO ACESSO - VALIDAÇÃO**: "Por favor informe os números de recibo do IRPF (sem os dígitos validadores) nos anos indicados. Estas informações são necessárias para aumentar a segurança deste procedimento, evitando que pessoas não autorizadas tenham acesso ao Sistema Nacional NFS-e em seu nome."
+>
+> Campos `Recibo IRPF 2026*`, `Recibo IRPF 2025*`; botões `Avançar`, `Cancelar`.
 
 campos e clicar em .
 
@@ -246,9 +302,34 @@ todo os campos e clicar em .
 
 <!-- página 10 -->
 
+<!-- figura 2fe2b437b9ae -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - e-mail e senha
+>
+> **PRIMEIRO ACESSO - E-MAIL E SENHA**: "Informe ao lado um e-mail válido e uma senha de acesso.
+> A senha deve seguir as seguintes regras:
+> - Deve conter entre 8 e 15 caracteres;
+> - Deve conter pelo menos um número;
+> - Deve conter pelo menos uma letra maiúscula;
+> - Deve conter pelo menos uma letra minúscula;"
+>
+> Campos (apontados por mãos vermelhas): `E-mail*`, `Confirme o e-mail*`, `Senha*`, `Confirme a senha*`; botões `Avançar`, `Cancelar`.
+
 Será enviado um “código de segurança” no e-mail cadastrado. Deve-se acessar o e-mail e
 
 verificar o “código de segurança” enviado. Informar o código no campo correspondente e clicar em
+
+<!-- figura f5866770071d -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - confirmação por código (imagem desfocada)
+>
+> Emissor Nacional NFS-e, **PRIMEIRO ACESSO - CONFIRMAÇÃO**: "Informe ao lado o código numérico de 6 posições que acabamos de enviar para o seu e-mail. Verifique sua caixa de entrada e também a área de spam. Caso nenhuma mensagem chegue nos próximos minutos, utilize a opção 'Reenviar código'." [?]
+>
+> Campo `Código numérico*` (destacado em vermelho); botões `Avançar` (destacado), `Reenviar código`, `Cancelar`.
 
 .
 
@@ -263,6 +344,16 @@ de nascimento”(do responsável). Preencher os três campos e clicar em .
 
 <!-- página 11 -->
 
+<!-- figura c72b2abb038d -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - identificação (opção CNPJ)
+>
+> **PRIMEIRO ACESSO - IDENTIFICAÇÃO**: "Para acessar o Sistema Nacional NFS-e sem a utilização de um certificado digital é necessária a criação de uma senha pessoal. Preencha os campos ao lado para iniciar a criação desta senha. É necessário que você possua uma conta de e-mail válida para concluir este procedimento."
+>
+> Seleção `CPF` ou `CNPJ` (marcada, destacada em vermelho); campos `CNPJ*`, `CPF do responsável*`, `Data de nascimento*`; botões `Avançar`, `Cancelar`.
+
 |  | Erro | Mensagem |
 | --- | --- | --- |
 |  | CNPJ não existente | “Não foi possível recuperar informações do Contribuinte.” |
@@ -276,9 +367,29 @@ Preencher o campo e clicar em .
 
 <!-- página 12 -->
 
+<!-- figura 0337b0b17d1c -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - validação por título de eleitor
+>
+> **PRIMEIRO ACESSO - VALIDAÇÃO**: "Por favor informe o número do seu título de eleitor. Esta informação é necessária para aumentar a segurança deste procedimento, evitando que pessoas não autorizadas tenham acesso ao Sistema Nacional NFS-e em seu nome."
+>
+> Campo `Título de Eleitor*`; botões `Avançar`, `Cancelar`.
+
 Caso o responsável pelo CNPJ tenha declarado imposto de renda pessoa física, será necessário
 
 informar os números dos recibos das declarações de renda dos dois últimos anos, se for o caso.
+
+<!-- figura f2745d952854 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - validação por recibos do IRPF
+>
+> **PRIMEIRO ACESSO - VALIDAÇÃO**: "Por favor informe os números de recibo do IRPF (sem os dígitos validadores) nos anos indicados. Estas informações são necessárias para aumentar a segurança deste procedimento, evitando que pessoas não autorizadas tenham acesso ao Sistema Nacional NFS-e em seu nome."
+>
+> Campos `Recibo IRPF 2026*`, `Recibo IRPF 2025*`; botões `Avançar`, `Cancelar`.
 
 Preencher os campos e clicar em .
 
@@ -289,9 +400,34 @@ todo os campos e clicar em .
 
 <!-- página 13 -->
 
+<!-- figura 87432fb20424 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - e-mail e senha
+>
+> **PRIMEIRO ACESSO - E-MAIL E SENHA**: "Informe ao lado um e-mail válido e uma senha de acesso.
+> A senha deve seguir as seguintes regras:
+> - Deve conter entre 8 e 15 caracteres;
+> - Deve conter pelo menos um número;
+> - Deve conter pelo menos uma letra maiúscula;
+> - Deve conter pelo menos uma letra minúscula;"
+>
+> Campos (apontados por mãos vermelhas): `E-mail*`, `Confirme o e-mail*`, `Senha*`, `Confirme a senha*`; botões `Avançar`, `Cancelar`.
+
 Será enviado um “código de segurança” no e-mail cadastrado. Deve-se acessar o e-mail e
 
 verificar o “código de segurança” enviado. Informar o código no campo correspondente e clicar em
+
+<!-- figura f5866770071d -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso - confirmação por código (imagem desfocada)
+>
+> Emissor Nacional NFS-e, **PRIMEIRO ACESSO - CONFIRMAÇÃO**: "Informe ao lado o código numérico de 6 posições que acabamos de enviar para o seu e-mail. Verifique sua caixa de entrada e também a área de spam. Caso nenhuma mensagem chegue nos próximos minutos, utilize a opção 'Reenviar código'." [?]
+>
+> Campo `Código numérico*` (destacado em vermelho); botões `Avançar` (destacado), `Reenviar código`, `Cancelar`.
 
 .
 
@@ -306,7 +442,34 @@ Preencher ambos os campos e clicar em .
 
 <!-- página 14 -->
 
+<!-- figura cde319785e51 -->
+
+> **[Figura, página 14, descrita em texto a partir da imagem]**
+>
+> Tela: login do Portal de Gestão NFS-e - Contribuinte
+>
+> Três formas de acesso:
+> - **ACESSO COM USUÁRIO/SENHA**: campos `CPF/CNPJ` e `Senha`; botão `Entrar`; links `Fazer primeiro acesso` e `Esqueci a minha senha`.
+> - **ACESSO COM CERTIFICADO DIGITAL**: "Se você já possui certificado digital, clique na imagem abaixo" (ícone Certificado Digital); link `Saiba como obter o certificado digital`.
+> - **ACESSO VIA GOVBR**: "O GovBR é um serviço online de identificação e autenticação digital do cidadão em único meio, para acesso aos diversos serviços públicos digitais."; botão `Entrar com gov.br`; link `Saiba mais sobre GOV.BR`.
+>
+> Rodapé: Receita Federal, SEBRAE, CNM, ABRASF, SECEX.
+
 1) Não foi possível criar seu usuário
+
+<!-- figura 7b1377da9942 -->
+
+> **[Figura, página 14, descrita em texto a partir da imagem]**
+>
+> Tela: aviso de falha na criação do usuário
+>
+> "**NÃO FOI POSSÍVEL CRIAR SEU USUÁRIO**
+> Os dados digitados não puderam ser validados
+> Por favor, verifique:
+> - se o usuário é um MEI que pretende emitir a NFS-e, favor utilizar o "ACESSO VIA GOVBR" Importante: o acesso pelo Gov.Br ocorrerá por seu CPF, porém a emissão será pelo CNPJ vinculado ao CPF do Microeemprendedor Individual;
+> - se o usuário não for MEI, favor veja se o Município de sua localização realizou a adesão à NFS-e Nacional e o autorizou a gerar a nota pelo Emissor Nacional."
+>
+> Botão `Fazer login`.
 
 
 <!-- página 15 -->
@@ -317,7 +480,34 @@ Outra forma de acesso é com o uso do certificado digital. Clicar sobre o ícone
 
 sistema abrirá a janela para selecionar o certificado.
 
+<!-- figura 7038349af866 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Tela: login do Portal de Gestão NFS-e - Contribuinte, com seta no link do certificado
+>
+> Três formas de acesso:
+> - **ACESSO COM USUÁRIO/SENHA**: `CPF/CNPJ`, `Senha`, botão `Entrar`, links `Fazer primeiro acesso`, `Esqueci a minha senha`.
+> - **ACESSO COM CERTIFICADO DIGITAL**: "Se você já possui certificado digital, clique na imagem abaixo"; link `Saiba como obter o certificado digital` (apontado por seta vermelha).
+> - **ACESSO VIA GOVBR**: texto sobre o GovBR; botão `Entrar com gov.br`; link `Saiba mais sobre GOV.BR`.
+
 Selecione o certificado a ser usado e informe a senha na janela seguinte.
+
+<!-- figura 6fa4e7266b8b -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Tela: caixa do navegador "Selecionar um certificado para autenticação"
+>
+> "O site certificado.nfse.gov.br:443 precisa de suas credenciais:" lista com um item "Autoridade Certificadora" (destacado em vermelho); link `Informações sobre o certificado`; botões `OK`, `Cancelar`.
+
+<!-- figura bc6bd49ee78a -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Tela: Logon do Token (SafeNet Authentication Client, gemalto)
+>
+> "Introduza a PIN do token". Campos `Nome do Token`, `PIN do token`; "Idioma atual: PT"; botões `OK`, `Cancel`.
 
 Obs.: Certificados digitais do tipo A1, instalados diretamente no computador do usuário, não
 
@@ -356,8 +546,29 @@ seja responsável legal de um CNPJ na condição de MEI, o usuário se logará n
 
 perfil desse CNPJ e não do seu CPF.
 
+<!-- figura 33e16c24d74a -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Tela: login do Portal de Gestão NFS-e - Contribuinte, com seta no link do certificado
+>
+> Três formas de acesso:
+> - **ACESSO COM USUÁRIO/SENHA**: `CPF/CNPJ`, `Senha`, botão `Entrar`, links `Fazer primeiro acesso`, `Esqueci a minha senha`.
+> - **ACESSO COM CERTIFICADO DIGITAL**: "Se você já possui certificado digital, clique na imagem abaixo"; link `Saiba como obter o certificado digital` (apontado por seta vermelha).
+> - **ACESSO VIA GOVBR**: texto sobre o GovBR; botão `Entrar com gov.br`; link `Saiba mais sobre GOV.BR`.
+
 
 <!-- página 17 -->
+
+<!-- figura 09f99c23ad4a -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Tela: identificação no gov.br
+>
+> "Identifique-se no gov.br com:" Número do CPF ("Digite seu CPF para criar ou acessar sua conta gov.br"), campo `CPF`, botão `Continuar`. Outras opções de identificação: `Login com seu banco` (selo "SUA CONTA SERÁ PRATA"), `Login com QR code`, `Seu certificado digital`, `Seu certificado digital em nuvem`. Links `Está com dúvidas e precisa de ajuda?` e `Termo de Uso e Aviso de Privacidade`. Topo: `Alto Contraste`, `VLibras`.
+>
+> Ao lado: "Uma conta gov.br garante a identificação de cada cidadão que acessa os serviços digitais do governo".
 
 2. Painel Principal
 
@@ -379,6 +590,19 @@ usuário não emitente, por exemplo, não possui rascunhos ou últimas NFS-e emi
 
 apresentadas.
 
+<!-- figura a63e523c7d96 -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Tela: página inicial (Home) do Portal Contribuinte da NFS-e
+>
+> Menu superior de ícones (início, nova NFS-e, NFS-e, perfil) e "Tempo restante da sessão: 18:47".
+> Painéis:
+> - **Rascunhos**: "A emissão de uma nova NFS-e é dividida em 4 passos: Pessoas, Serviço, Valores e Revisão/Emissão. Durante cada emissão, ao passar para o próximo passo, as informações preenchidas até o momento serão salvas e listadas aqui. Todos os rascunhos poderão ser acessados a qualquer momento até que a NFS-e seja emitida."
+> - **Últimas NFS-e emitidas nos últimos 30 dias**: "Até o momento nenhuma NFS-e foi emitida."
+> - **Meus dados**: CPF, Nome, E-mail, Telefone.
+> - **Acesso Rápido**: seis ícones.
+
 
 <!-- página 18 -->
 
@@ -387,6 +611,14 @@ O Painel Principal apresenta um menu com os módulos do sistema e o painel geren
 a seguir.
 
 2.1. Menu
+
+<!-- figura e45fee690402 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Tela: barra de menu do portal
+>
+> Quatro ícones: início (casa), nova NFS-e (documento com +, com submenu), NFS-e (documentos, com submenu) e perfil (pessoa, com submenu à direita).
 
 • Página inicial;
 
@@ -412,12 +644,41 @@ São apresentados, no Painel Principal, os painéis gerenciais:
 
 3. Configurações
 
+<!-- figura fb527e1aac7e -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Tela: menu do perfil aberto
+>
+> Itens: `Meu perfil:`, `Procuração/Representação`, `Configurações` (destacado em vermelho), `Serviços Favoritos`, `Sair com segurança`.
+
 Este módulo deve ser o primeiro a ser acessado. Ele contempla as funcionalidades de
 
 complemento das informações do emitente da NFS-e.
 
 
 <!-- página 19 -->
+
+<!-- figura f56ec48a4edf -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Tela: Configurações (informações pessoais e valor aproximado dos tributos)
+>
+> Trilha: Home :: Configurações.
+>
+> **INFORMAÇÕES PESSOAIS**
+> Aviso: "O e-mail e o telefone informados abaixo podem ser diferentes das informações cadastradas no município e/ou nas bases de dados da RFB. Por este motivo, para cada NFS-e emitida pelo Emissor Nacional Web, eles serão utilizados no grupo de informações da DPS conforme o tipo de emitente (prestador, tomador ou intermediário) e serão impressos na DANFSe somente quando forem ausentes nas fontes cadastrais oficiais."
+> Campos `E-mail`, `Telefone`.
+>
+> **VALOR APROXIMADO DOS TRIBUTOS**
+> Campo somente leitura `Opção atual no Simples Nacional*`.
+> "* A informação acima foi obtida na base do Simples Nacional na data atual (14/07/2026). Esta informação pode variar conforme alterações na base do Simples Nacional."
+> "As opções configuráveis para os valores aproximados dos tributos variam de acordo com a opção atual do Estabelecimento no Simples Nacional."
+> "Selecione abaixo a opção que melhor atende ao seu perfil. Para cada emissão de NFS-e, a opção selecionada abaixo influenciará no cálculo/exibição dos valores totais dos tributos Federais, Estaduais e Municipais."
+> Opções: `Preencher os valores monetários em cada NFS-e emitida`; `Configurar os valores percentuais correspondentes`; `Informar alíquota do Simples Nacional`.
+>
+> Botão `Salvar`.
 
 |  | O e-mail e o telefone informados podem ser diferentes das informações cadastradas no município e/ou nas bases de dados da RFB. Por este motivo, para cada NFS-e emitida pelo Emissor Nacional Web, eles serão utilizados no grupo de informações da DPS conforme o tipo de emitente (Prestador/Fornecedor, Tomador/Adquirente ou Intermediário) e serão impressos no DANFSe somente quando forem ausentes nas fontes cadastrais oficiais. |
 | --- | --- |
@@ -428,6 +689,14 @@ complemento das informações do emitente da NFS-e.
 | Telefone |  |  | Telefone para contato |  |  | Número |  |  | Opcional |  |  | Incluir um telefone |  |
 | Opção atual no Simples Nacional |  |  | Informação sobre a opção atual no Simples Nacional do emitente. |  |  | Texto |  |  | Obrigatório |  |  | Este campo é recuperado dos cadastros RFB. |  |
 | Valor aproximado dos tributos – marcar a opção que melhor atende ao perfil do emitente. Para cada emissão de NFS-e, a opção selecionada abaixo influenciará no cálculo/exibição dos valores totais dos tributos Federais, Estaduais e Municipais. A opção “Informar alíquota do Simples Nacional” será exibida somente para os optantes desse |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+<!-- figura f9e27744cb00 -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Tela: opções do valor aproximado dos tributos
+>
+> Opções (nenhuma marcada): `Preencher os valores monetários em cada NFS-e emitida`; `Configurar os valores percentuais correspondentes`; `Informar alíquota do Simples Nacional`.
 
 
 <!-- página 20 -->
@@ -440,9 +709,25 @@ referido regime, conforme o art. 9º, do Decreto 8.264/2014, que regulamenta a L
 
 Se esta for a opção marcada, nenhum preenchimento será necessário.
 
+<!-- figura c9c51f91c994 -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Tela: opção "Configurar os valores percentuais correspondentes" marcada
+>
+> Campos em %: `Federal*`, `Estadual*`, `Municipal*`.
+
 Se esta for a opção marcada, deve-se preencher os percentuais “Federal”, “Estadual” e
 
 “Municipal”.
+
+<!-- figura 6a7fdd8566fb -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Tela: opção "Informar alíquota do Simples Nacional" marcada
+>
+> Campo em %: `Alíquota do Simples Nacional*`.
 
 Se esta for a opção marcada, deve-se preencher a alíquota nominal do Simples Nacional aplicável
 
@@ -462,6 +747,14 @@ de acesso rápido, que direcionará para a Emissão Completa. A Emissão Simplif
 
 disponível apenas para o MEI.
 
+<!-- figura 07118e9ad15a -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Tela: Home do Portal Contribuinte com o menu de emissão aberto
+>
+> Menu "Tipos de emissão:" `Emissão completa`, `Emissão simplificada`, `Emissão por decisão administrativa/judicial`. Circulados em vermelho: o ícone de nova NFS-e no menu superior e o primeiro ícone do Acesso Rápido. "Tempo restante da sessão: 19:52". Ao fundo, os painéis Rascunhos, Meus dados (CPF, Nome, E-mail, Telefone) e Acesso Rápido.
+
 4.1.Emissão de NFS-e Completa (Todos Contribuintes)
 
 A Emissão Completa é obrigatória para alguns tipos de prestação de serviço, como exportação
@@ -475,6 +768,14 @@ Para emitir a nota fiscal de modo completo pelo portal web, basta clicar no íco
 
 imagem abaixo e selecionar a opção “Emissão Completa”; ou no painel de “Acesso Rápido”:
 
+<!-- figura f60fb5743cc6 -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Tela: Home do Portal Contribuinte com o menu de emissão aberto
+>
+> Menu "Tipos de emissão:" `Emissão completa`, `Emissão simplificada`, `Emissão por decisão administrativa/judicial`. Circulados em vermelho: o ícone de nova NFS-e no menu superior e o primeiro ícone do Acesso Rápido. "Tempo restante da sessão: 19:52". Ao fundo, os painéis Rascunhos, Meus dados (CPF, Nome, E-mail, Telefone) e Acesso Rápido.
+
 Para preencher e emitir uma NFS-e serão consideradas regras de acordo com as opções de cada
 
 conjunto de informações solicitadas como Pessoas, Serviço, Valores e Emitir NFS-e.
@@ -486,6 +787,14 @@ A obrigatoriedade dos campos, bem como as regras de negócio aplicadas para cada
 estão dispostas nas planilhas de leiaute DPS e RN DPS (ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe).
 
 4.1.1. PASSO 1 – Pessoas
+
+<!-- figura 7d543ef9b75d -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Tela: barra de etapas da emissão
+>
+> Etapas `Pessoas` (atual), `Serviço`, `Valores`, `Emitir NFS-e`.
 
 Nesta tela é feito o preenchimento dos dados dos participantes da NFS-e, quais sejam, emitente,
 
@@ -503,8 +812,46 @@ um deles, estão dispostas na planilha de leiaute DPS e RN DPS descrita abaixo. 
 
 preenchimento dos campos, conforme indicado, clicar em .
 
+<!-- figura 91d256a73afc -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Tela: emissão, etapa Pessoas - informações gerais
+>
+> Etapas: Pessoas, Serviço, Valores, Emitir NFS-e.
+> **INFORMAÇÕES GERAIS**
+> - `Data de Competência*`
+> - `Você irá emitir esta NFS-e como?*`: Prestador/Fornecedor; Tomador/Adquirente; Intermediário
+> - Caixa `Informar série e número da DPS`
+
 
 <!-- página 22 -->
+
+<!-- figura a3a525d3ca23 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Tela: seção EMITENTE DA NFS-E
+>
+> Campos `Município*` (lista, "Selecione..."), `Indicador Municipal`, `CPF`, `Nome` (desabilitados); botão `Exibir detalhes do emitente`.
+
+<!-- figura 281ee5ac25e3 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Tela: seções COMPRAS GOVERNAMENTAIS e TOMADOR/ADQUIRENTE DO SERVIÇO
+>
+> - "A operação se trata de uma compra governamental?": Sim; Não.
+> - "Onde está localizado o estabelecimento/domicílio?*": Brasil; Exterior; Tomador/Adquirente não informado (marcada).
+
+<!-- figura adce6d0d545f -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Tela: seções DESTINATÁRIO DO SERVIÇO e INTERMEDIÁRIO DO SERVIÇO
+>
+> - "Para fins de apuração do IBS/CBS, o destinatário é o próprio adquirente?": Sim; Não.
+> - "Onde está localizado o estabelecimento/domicílio?*": Brasil; Exterior; Intermediário não informado (marcada).
 
 |  | Campo |  |  | Descrição |  |  | Tipo |  |  | Ocorrência |  |  |  | Ação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -522,12 +869,39 @@ preenchimento dos campos, conforme indicado, clicar em .
 | DPS (Declaração de Prestação de Serviço) é um documento de posse e responsabilidade do contribuinte, que deverá ser gerado manualmente ou por alguma aplicação adquirida, possuindo uma numeração sequencial crescente e devendo ser convertido em NFS-e no prazo estipulado pela legislação tributária municipal. Este documento atende também àqueles contribuintes que, porventura, não dispõem de infraestrutura de conectividade em tempo integral, podendo gerar os documentos e enviá-los, em lote, para processamento e geração das respectivas NFS-e. Para que as DPS possam fazer parte de um lote a ser enviado para geração das NFS-e correspondentes, é necessário que o contribuinte possua uma aplicação instalada em seus computadores (desenvolvida particularmente seguindo as especificações disponibilizadas pelo Comitê Gestor da NFS-e). Mais informações sobre DPS podem ser consultadas diretamente no site O que é DPS? — Portal da Nota Fiscal de Serviço eletrônica. |  |  |  |  |  |
 | ou | O número e a série da DPS são campos | Checkbox | Opcional | Clicar se a opção for informar a DPS. |  |
 
+<!-- figura 2a6f0a17e9cd -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Tela: opção de preencher as informações IBS/CBS
+>
+> Aviso: "O Sistema Nacional da NFS-e **permite** preencher as informações de IBS/CBS na emissão de NFS-e cuja **data de competência seja igual ou posterior à 01/01/2026**.
+> **É obrigatório** preencher as informações de IBS/CBS na emissão de NFS-e cuja **data de competência seja igual ou posterior à 31/08/2026**."
+>
+> `Preencher as informações IBS/CBS?*`: Sim (marcada); Não.
+
+<!-- figura 02be699cbaf3 -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Tela: pergunta sobre o papel do emitente
+>
+> `Você irá emitir esta NFS-e como?*`: Prestador/Fornecedor; Tomador/Adquirente; Intermediário.
+
+<!-- figura 02be699cbaf3 -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Tela: pergunta sobre o papel do emitente
+>
+> `Você irá emitir esta NFS-e como?*`: Prestador/Fornecedor; Tomador/Adquirente; Intermediário.
+
 
 <!-- página 24 -->
 
 |  | obrigatórios de controle da DPS que ajudam a identificar unicamente uma DPS. Em geral, campos são gerados automaticamente pelo sistema para cada emitente de NFS-e. No entanto, existem situações em que o emitente ainda necessita controlá-los ou deverá informá- los manualmente. O sistema emissor permite que o emitente possa informar o número de série (transcrever o número de série) que foi repassado ao não emitente da NFS-e. |  |  |  |
 | --- | --- | --- | --- | --- |
-| Série | Informação sobre a série da DPS. | Numérico | Obrigatório | Incluir a série da DPS. Deve ser um número entre 80.000 e 89.999, de acordo com a regra “Faixas de utilização da série da DPS”, descrita no ANEXO I-SEFIN ADN- _ _ DPS NFSe-SNNFSe-v1.01- _ 20260209 |
+| Série | Informação sobre a série da DPS. | Numérico | Obrigatório | Incluir a série da DPS. Deve ser um número entre 80.000 e 89.999, de acordo com a regra “Faixas de utilização da série da DPS”, descrita no ANEXO_I-SEFIN_ADN- DPS_NFSe-SNNFSe-v1.01- 20260209 |
 | Número da DPS | Número da DPS | Numérico | Obrigatório | Incluir o número da DPS |
 
 
@@ -552,6 +926,18 @@ preenchimento dos campos, conforme indicado, clicar em .
 | E-mail | Informação do endereço do e- mail do emitente. | Endereço de e-mail | Opcional | Este campo é recuperado dos cadastros RFB ou CNC conforme convênio do município. Quando ausente nos cadastros oficiais, este campo é recuperado das informações complementares do emitente, preenchidas no menu Configurações |
 | CEP | Informação do número do CEP | Número | Obrigatório | Este campo é recuperado dos cadastros RFB ou CNC |
 
+<!-- figura e8726e7f38ff -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Tela: lista "Regime de Apuração dos Tributos no Simples Nacional*"
+>
+> Valor exibido: "Regime de apuração dos tributos federais e municipal pela NFS-e conforme respectivas legislações federal e municipal de cada tributo". Opções:
+> - Selecione...
+> - Regime de apuração dos tributos federais e municipal pelo Simples Nacional
+> - Regime de apuração dos tributos federais pelo Simples Nacional e o ISSQN pela NFS-e conforme respectiva legislação municipal do tributo
+> - Regime de apuração dos tributos federais e municipal pela NFS-e conforme respectivas legislações federal e municipal de cada tributo
+
 
 <!-- página 27 -->
 
@@ -565,15 +951,55 @@ preenchimento dos campos, conforme indicado, clicar em .
 | Compras Governamentais | Campo para informação de se a operação se trata de uma compra governamental | CheckBox | Obrigatório | Selecionar uma das 2 opções para o emitente: o Sim o Não |
 |  | Selecionando “Sim”, deve-se informar o tipo de ente governamental | Combo | Obrigatório | Selecionar o ente governamental, dentre as opções: o União o Estado o Distrito Federal |
 
+<!-- figura 7e92f0d6ea05 -->
+
+> **[Figura, página 27, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, seção "Compras Governamentais"
+>
+> - "A operação se trata de uma compra governamental?" (ícone de ajuda): Sim / Não (marcado: **Não**)
+
+<!-- figura a874c67f13f4 -->
+
+> **[Figura, página 27, descrita em texto a partir da imagem]**
+>
+> Tela: compra governamental e tipo de ente
+>
+> "A operação se trata de uma compra governamental?": Sim (marcada); Não. Lista `Tipo de ente governamental`: Selecione..., União, Estado, Distrito Federal, Município.
+
 
 <!-- página 28 -->
 
 |  |  |  |  | o Município |
 | --- | --- | --- | --- | --- |
-| TOMADOR/ADQUIRENTE DO SERVIÇO - Podem ser informadas 3 opções relativas à localização do Tomador/Adquirente: Brasil ou Exterior ou Tomador/Adquirente não informado. A depender da opção feita, os campos para preenchimento vão sendo ajustados. Para determinados Códigos de Tributação Nacional a serem preenchidos no passo 2 (Serviço), o preenchimento do Tomador/Adquirente do serviço é obrigatório, pois define o Local de Incidência do ISSQN (Lei Complementar 116/2003). Verificar a planilha MUN.INCID INFO.SERV. do AnexoI-LeiautesRN DPS NFSe-SNNFSe. _ _ _ Caso o emitente da NFS-e seja o Tomador/Adquirente ou Intermediário, as informações a serem prestadas serão as do PRESTADOR DO SERVIÇO. |  |  |  |  |
+| TOMADOR/ADQUIRENTE DO SERVIÇO - Podem ser informadas 3 opções relativas à localização do Tomador/Adquirente: Brasil ou Exterior ou Tomador/Adquirente não informado. A depender da opção feita, os campos para preenchimento vão sendo ajustados. Para determinados Códigos de Tributação Nacional a serem preenchidos no passo 2 (Serviço), o preenchimento do Tomador/Adquirente do serviço é obrigatório, pois define o Local de Incidência do ISSQN (Lei Complementar 116/2003). Verificar a planilha MUN.INCID_INFO.SERV. do AnexoI-LeiautesRN_DPS_NFSe-SNNFSe. Caso o emitente da NFS-e seja o Tomador/Adquirente ou Intermediário, as informações a serem prestadas serão as do PRESTADOR DO SERVIÇO. |  |  |  |  |
 |  | Opção para informar onde está localizado o estabelecimento/d omicílio do Tomador/Adquiren te. | CheckBox | Obrigatório | Marcar uma das 3 opções disponíveis. o Brasil o Exterior o Tomador/Adquirente não informado o |
 | Tomador/Adquirente não informado - Caso esta opção seja marcada, nenhum campo será exibido para preenchimento posterior. |  |  |  |  |
 | Tomador/Adquirente no Brasil – Caso esta opção seja marcada, os campos a serem disponibilizados referem-se a informações de uma pessoa física ou jurídica domiciliada no Brasil. |  |  |  |  |
+
+<!-- figura f224f9c0bfbe -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Tela: TOMADOR/ADQUIRENTE DO SERVIÇO - localização
+>
+> "Onde está localizado o estabelecimento/domicílio?*": Brasil (marcada); Exterior; Tomador/Adquirente não informado.
+
+<!-- figura f224f9c0bfbe -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Tela: TOMADOR/ADQUIRENTE DO SERVIÇO - localização
+>
+> "Onde está localizado o estabelecimento/domicílio?*": Brasil (marcada); Exterior; Tomador/Adquirente não informado.
+
+<!-- figura d0f1e537db15 -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Tela: TOMADOR/ADQUIRENTE DO SERVIÇO - localização
+>
+> "Onde está localizado o estabelecimento/domicílio?*": Brasil (marcada); Exterior; Tomador/Adquirente não informado.
 
 
 <!-- página 29 -->
@@ -584,6 +1010,14 @@ preenchimento dos campos, conforme indicado, clicar em .
 | Nome/Razão Social | Informação do nome ou Razão Social do tomador/adquiren te | Texto | Obrigatório | Este campo é recuperado dos cadastros RFB conforme convênio do município |
 | Telefone | Informação do número do telefone do tomador/adquiren te | Número | Opcional | Incluir número do telefone do tomador/adquirente |
 | E-mail | Informação do endereço do e- mail cadastrado como contato no município | Endereço de e-mail | Opcional | Incluir o endereço de e-mail do tomador/adquirente |
+
+<!-- figura 724492418925 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Tela: TOMADOR/ADQUIRENTE DO SERVIÇO no Brasil
+>
+> Opção `Brasil` marcada (Exterior; Tomador/Adquirente não informado). Campos `CPF/CNPJ*` (com botões de busca e de pessoas), `Indicador Municipal`, `Nome/Razão Social*` (desabilitado), `Telefone`, `E-mail`; caixa `Informar endereço`.
 
 
 <!-- página 30 -->
@@ -606,6 +1040,36 @@ preenchimento dos campos, conforme indicado, clicar em .
 |  | Opção para o caso de o NIF não ser informado | CheckBox | Obrigatório | Selecionar a opção “Não”. Nesse caso, deve-se informar o motivo da não informação do NIF. |
 |  | Informação sobre o motivo da não informação do NIF | Checkbox | Obrigatório | Selecionar uma das duas opções: o Dispensado do NIF ou |
 
+<!-- figura d16aa4b63fab -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, seção "Tomador/Adquirente do Serviço" (exterior)
+>
+> - "Onde está localizado o estabelecimento/domicílio?" *: Brasil / **Exterior** (marcado) / Tomador/Adquirente não informado
+> - "O NIF será informado?" * (ajuda): Sim / Não
+> - Nome/Razão Social *; Telefone; E-mail; Logradouro *; Número *; Complemento; Bairro *; Cidade *; Código de Endereçamento Postal *; Estado, província ou região *; País * (lista, Selecione...)
+
+<!-- figura 11d2eef17732 -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, pergunta sobre o NIF
+>
+> - "O NIF será informado?" * (ajuda): Sim / Não (nenhum marcado)
+
+<!-- figura 7ffd858ac36e -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, NIF não informado e motivo
+>
+> - "O NIF será informado?" * (ajuda): Sim / Não (marcado: **Não**)
+> - "Motivo da não informação do NIF" * (lista aberta):
+>   - Selecione...
+>   - Dispensado do NIF
+>   - Não exigência do NIF
+
 
 <!-- página 32 -->
 
@@ -621,6 +1085,15 @@ preenchimento dos campos, conforme indicado, clicar em .
 | Complemento | Informação do complemento do logradouro no exterior | Texto | Opcional | Preencher com o complemento do logradouro no exterior |
 | Bairro | Informação do nome do bairro no | Texto | Obrigatório | Preencher com o bairro no exterior |
 
+<!-- figura 172bd2a1d377 -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, NIF informado
+>
+> - "O NIF será informado?" * (ajuda): Sim / Não (marcado: **Sim**)
+> - `NIF` * (campo de texto, com botão de ícone de pessoas ao lado)
+
 
 <!-- página 33 -->
 
@@ -629,9 +1102,25 @@ preenchimento dos campos, conforme indicado, clicar em .
 | Cidade | Informação do nome da cidade no exterior | Texto | Obrigatório | Preencher com o nome da cidade no exterior |
 | Código de Endereçamento Postal | Informação do código de endereçamento postal do endereço no exterior | Caracter | Obrigatório | Preencher com o código de endereçamento postal do endereço no exterior |
 | Estado, província ou região | Informação do nome do Estado, província ou região no exterior | Texto | Obrigatório | Preencher com o nome do Estado, província ou região no exterior |
-| País | Informação do nome do País | Combo | Obrigatório | Selecionar um dos países da lista TAB.PAIS ISO2 do _ Anexo A-Municipio IBGE- _ _ Paises ISO2-V1.00-Snnfse- _ 20251210. |
+| País | Informação do nome do País | Combo | Obrigatório | Selecionar um dos países da lista TAB.PAIS_ISO2 do Anexo_A-Municipio_IBGE- Paises_ISO2-V1.00-Snnfse- 20251210. |
 | DESTINATÁRIO DO SERVIÇO – Podem ser informadas 2 opções: “Sim”, para quando o Destinatário do Serviço é o próprio Tomador/Adquirente; ou “Não”, para quando o Destinatário do Serviço é uma pessoa física ou jurídica diversa do Tomador/Adquirente. A depender da opção feita, os campos a serem preenchidos serão disponibilizados na tela. Se a data de competência informada for anterior a 01/01/2027, esta opção somente será habilitada quando selecionado “Sim” na informação geral “Preencher as informações IBS/CBS?” |  |  |  |  |
 |  | Opção para o caso de o Destinatário do serviço ser o próprio tomador/adquiren te informado | Combo | Obrigatório | Selecionar a opção “Sim”. Nesse caso, não há campos adicionais para preenchimento. |
+
+<!-- figura 4f4d7511c16c -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Tela: DESTINATÁRIO DO SERVIÇO
+>
+> "Para fins de apuração do IBS/CBS, o destinatário é o próprio adquirente?": Sim (marcada); Não.
+
+<!-- figura 5f0733291f76 -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, seção "Destinatário do Serviço" (destinatário é o adquirente)
+>
+> - "Para fins de apuração do IBS/CBS, o destinatário é o próprio adquirente?" (ajuda): **Sim** (marcado, com caixa vermelha) / Não
 
 
 <!-- página 34 -->
@@ -644,6 +1133,23 @@ preenchimento dos campos, conforme indicado, clicar em .
 | Nome/Razão Social | Informação do nome ou Razão Social do destinatário | Texto | Obrigatório | Este campo é recuperado dos cadastros RFB ou CNC conforme convênio do município |
 | Telefone | Informação do número do telefone do destinatário | Número | Opcional | Incluir número do telefone do destinatário |
 | E-mail | Informação do endereço do e- | Endereço de e-mail | Opcional | Incluir o endereço de e-mail do destinatário |
+
+<!-- figura e86b4d43db0b -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, seção "Destinatário do Serviço" (destinatário diferente do adquirente)
+>
+> - "Para fins de apuração do IBS/CBS, o destinatário é o próprio adquirente?" (ajuda): Sim / **Não** (marcado, com caixa vermelha)
+> - "Onde está localizado o estabelecimento/domicílio?": Brasil (marcado) / Exterior
+
+<!-- figura 001fc3f286a8 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: dados de pessoa no Brasil
+>
+> "Onde está localizado o estabelecimento/domicílio?": Brasil (marcada); Exterior. Campos `CPF/CNPJ` (botões de busca e de pessoas), `Indicador Municipal`, `Nome/Razão Social` (desabilitado), `Telefone`, `E-mail`; caixa `Informar endereço`.
 
 
 <!-- página 35 -->
@@ -667,6 +1173,34 @@ preenchimento dos campos, conforme indicado, clicar em .
 |  | Opção para o caso de o NIF não ser informado | CheckBox | Obrigatório | Selecionar a opção “Não”. Nesse caso, deve-se informar o motivo da não informação do NIF. |
 |  | Informação sobre o motivo da não informação do NIF | Checkbox | Obrigatório | Selecionar uma das duas opções: o Dispensado do NIF ou o Não exigência do NIF |
 
+<!-- figura acacc4a75f0c -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Tela: dados de pessoa no exterior
+>
+> "Onde está localizado o estabelecimento/domicílio?": Brasil; Exterior (marcada). "O NIF será informado?": Sim; Não. Campos `Nome/Razão Social`, `Telefone`, `E-mail`, `Logradouro`, `Número`, `Complemento`, `Bairro`, `Cidade`, `Código de Endereçamento Postal`, `Estado, província ou região`, `País` (lista).
+
+<!-- figura 11d2eef17732 -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, pergunta sobre o NIF
+>
+> - "O NIF será informado?" * (ajuda): Sim / Não (nenhum marcado)
+
+<!-- figura 7ffd858ac36e -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, NIF não informado e motivo
+>
+> - "O NIF será informado?" * (ajuda): Sim / Não (marcado: **Não**)
+> - "Motivo da não informação do NIF" * (lista aberta):
+>   - Selecione...
+>   - Dispensado do NIF
+>   - Não exigência do NIF
+
 
 <!-- página 37 -->
 
@@ -682,16 +1216,41 @@ preenchimento dos campos, conforme indicado, clicar em .
 | Bairro | Informação do nome do bairro no exterior | Texto | Obrigatório | Preencher com o bairro no exterior |
 | Cidade | Informação do nome da cidade no exterior | Texto | Obrigatório | Preencher com o nome da cidade no exterior |
 
+<!-- figura 172bd2a1d377 -->
+
+> **[Figura, página 37, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, NIF informado
+>
+> - "O NIF será informado?" * (ajuda): Sim / Não (marcado: **Sim**)
+> - `NIF` * (campo de texto, com botão de ícone de pessoas ao lado)
+
 
 <!-- página 38 -->
 
 | Código de Endereçamento Postal | Informação do código de endereçamento postal do endereço no exterior | Caracter | Obrigatório | Preencher com o código de endereçamento postal do endereço no exterior |
 | --- | --- | --- | --- | --- |
 | Estado, província ou região | Informação do nome do Estado, província ou região no exterior | Texto | Obrigatório | Preencher com o nome do Estado, província ou região no exterior |
-| País | Informação do nome do País | Combo | Obrigatório | Selecionar um dos países da lista TAB.PAIS ISO2 do _ Anexo A-Municipio IBGE- _ _ Paises ISO2-V1.00-Snnfse- _ 20251210. |
+| País | Informação do nome do País | Combo | Obrigatório | Selecionar um dos países da lista TAB.PAIS_ISO2 do Anexo_A-Municipio_IBGE- Paises_ISO2-V1.00-Snnfse- 20251210. |
 | INTERMEDIÁRIO DO SERVIÇO – Podem ser informadas 3 opções relativas à localização do Intermediário: Brasil, Exterior ou Intermediário não informado. A depender da opção feita, os campos a serem preenchidos serão disponibilizados na tela. Caso o emitente da NFS-e seja o Intermediário, as informações a serem prestadas serão as do TOMADOR/ADQUIRENTE DO SERVIÇO. |  |  |  |  |
 |  | Opção para informar se há um intermediário e onde ele está localizado. | CheckBox | Obrigatório | Deve-se marcar uma das 3 opções. o Brasil o Exterior o Intermediário não informado |
 | Intermediário não informado – Caso esta opção seja marcada, nenhum campo será exibido para preenchimento posterior. |  |  |  |  |
+
+<!-- figura eaf1c830fa71 -->
+
+> **[Figura, página 38, descrita em texto a partir da imagem]**
+>
+> Tela: INTERMEDIÁRIO DO SERVIÇO - localização
+>
+> "Onde está localizado o estabelecimento/domicílio?*": Brasil; Exterior; Intermediário não informado (marcada).
+
+<!-- figura eaf1c830fa71 -->
+
+> **[Figura, página 38, descrita em texto a partir da imagem]**
+>
+> Tela: INTERMEDIÁRIO DO SERVIÇO - localização
+>
+> "Onde está localizado o estabelecimento/domicílio?*": Brasil; Exterior; Intermediário não informado (marcada).
 
 
 <!-- página 39 -->
@@ -705,6 +1264,22 @@ preenchimento dos campos, conforme indicado, clicar em .
 | E-mail | Endereço do e- mail cadastrado como contato no município | Endereço de e-mail | Opcional | Preencher com o endereço de e-mail do intermediário |
 | Endereço Intermediário no Brasil Obs.: As informações dos campos a seguir são recuperadas dos cadastros RFB, quando o intermediário for um CNPJ, podendo-se alterá-las. |  |  |  |  |
 
+<!-- figura eaf1c830fa71 -->
+
+> **[Figura, página 39, descrita em texto a partir da imagem]**
+>
+> Tela: INTERMEDIÁRIO DO SERVIÇO - localização
+>
+> "Onde está localizado o estabelecimento/domicílio?*": Brasil; Exterior; Intermediário não informado (marcada).
+
+<!-- figura 21ff75d2e99d -->
+
+> **[Figura, página 39, descrita em texto a partir da imagem]**
+>
+> Tela: INTERMEDIÁRIO DO SERVIÇO no Brasil
+>
+> Opção `Brasil` marcada (Exterior; Intermediário não informado). Campos `CPF/CNPJ*` (busca e pessoas), `Indicador Municipal`, `Nome/Razão Social*` (desabilitado), `Telefone`, `E-mail`; caixa `Informar endereço`.
+
 
 <!-- página 40 -->
 
@@ -717,6 +1292,14 @@ preenchimento dos campos, conforme indicado, clicar em .
 | Complemento | Informação do complemento do logradouro | Texto | Opcional | Preencher com o complemento do logradouro |
 | Intermediário do Serviço no Exterior - Caso esta opção seja marcada, os campos a serem disponibilizados referem-se a informações específicas de outros países para uma pessoa física ou jurídica domiciliada fora do Brasil. |  |  |  |  |
 
+<!-- figura 8ef192cb8b78 -->
+
+> **[Figura, página 40, descrita em texto a partir da imagem]**
+>
+> Tela: INTERMEDIÁRIO DO SERVIÇO no exterior
+>
+> Opção `Exterior` marcada (Brasil; Intermediário não informado). "O NIF será informado?*": Sim; Não. Campos `Nome/Razão Social*`, `Telefone`, `E-mail`, `Logradouro*`, `Número*`, `Complemento`, `Bairro*`, `Cidade*`, `Código de Endereçamento Postal*`, `Estado, província ou região*`, `País*` (lista).
+
 
 <!-- página 41 -->
 
@@ -726,6 +1309,35 @@ preenchimento dos campos, conforme indicado, clicar em .
 |  | Informação sobre o motivo da não informação do NIF | Checkbox | Obrigatório | Selecionar uma das duas opções: o Dispensado do NIF ou o Não exigência do NIF |
 | NIF | Informação do número de identificação internacional | Numérico | Obrigatório | Incluir o NIF do tomador/adquirente. Pode recuperar o NIF informado dos últimos Intermediários |
 | Nome/Razão Social | Nome ou Razão Social do intermediário | Texto | Obrigatório | Preencher com o Nome/Razão Social do intermediário |
+
+<!-- figura 11d2eef17732 -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, pergunta sobre o NIF
+>
+> - "O NIF será informado?" * (ajuda): Sim / Não (nenhum marcado)
+
+<!-- figura 7ffd858ac36e -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, NIF não informado e motivo
+>
+> - "O NIF será informado?" * (ajuda): Sim / Não (marcado: **Não**)
+> - "Motivo da não informação do NIF" * (lista aberta):
+>   - Selecione...
+>   - Dispensado do NIF
+>   - Não exigência do NIF
+
+<!-- figura 172bd2a1d377 -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, NIF informado
+>
+> - "O NIF será informado?" * (ajuda): Sim / Não (marcado: **Sim**)
+> - `NIF` * (campo de texto, com botão de ícone de pessoas ao lado)
 
 
 <!-- página 42 -->
@@ -747,11 +1359,19 @@ preenchimento dos campos, conforme indicado, clicar em .
 
 | região | província ou região no exterior |  |  | no exterior |
 | --- | --- | --- | --- | --- |
-| País | Informação do nome do País | Combo | Obrigatório | Selecionar um dos países da lista TAB.PAIS ISO2 do _ Anexo A-Municipio IBGE- _ _ Paises ISO2-V1.00-Snnfse- _ 20251210. |
+| País | Informação do nome do País | Combo | Obrigatório | Selecionar um dos países da lista TAB.PAIS_ISO2 do Anexo_A-Municipio_IBGE- Paises_ISO2-V1.00-Snnfse- 20251210. |
 
 Após o preenchimento dos campos da etapa “Pessoas”, clicar em .
 
 4.1.2. PASSO 2 – Serviço
+
+<!-- figura d1cd04d062b0 -->
+
+> **[Figura, página 43, descrita em texto a partir da imagem]**
+>
+> Tela: barra de etapas da emissão
+>
+> Etapas `Pessoas` (concluída), `Serviço` (atual), `Valores`, `Emitir NFS-e`.
 
 Tela para preenchimento do(s) serviço(s) prestado(s) pela pessoa física ou jurídica emitente da
 
@@ -763,13 +1383,44 @@ um deles, estão dispostas na planilha de leiaute DPS e RN DPS descrita abaixo. 
 
 preenchimento dos campos, clicar em .
 
+<!-- figura 3eb586e6f3b0 -->
+
+> **[Figura, página 43, descrita em texto a partir da imagem]**
+>
+> Tela: emissão, etapa Serviço
+>
+> **LOCAL DO FORNECIMENTO/PRESTAÇÃO DO SERVIÇO**: `País*` (Brasil), `Município*`.
+> **SERVIÇO/FORNECIMENTO PRESTADO**:
+> - `Código de Tributação Nacional*` (lista)
+> - "O serviço/fornecimento prestado é um caso de: imunidade, exportação de serviço ou não incidência do ISSQN?*": Não; Sim
+> - `Item da NBS correspondente ao serviço/fornecimento prestado*` (lista)
+
 
 <!-- página 44 -->
+
+<!-- figura b5ed46ca54ae -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Tela: campos tributários do serviço
+>
+> `Código de Situação Tributária*`, `Código de Classificação Tributária*`, `Código indicador da operação*` (listas), `Descrição do Serviço/Fornecimento*` (texto).
+
+<!-- figura f39e185a6f69 -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, seção "Informações Complementares" (documento de referência obrigatório)
+>
+> - "Número do documento de responsabilidade técnica" (texto)
+> - "Documento de referência" * (texto)
+> - "Informações complementares" (área de texto; contador "Total de caracteres: 0 / 20[00]", cortado)
+> - "Número do Pedido, Ordem de Compra, Ordem de Serviço ou Projeto que autorize a prestação do serviço/fornecimento em operações B2B" (texto)
 
 |  | Campo |  |  | Descrição |  |  | Tipo |  |  | Ocorrência |  |  | Ação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LOCAL DO FORNECIMENTO/PRESTAÇÃO DO SERVIÇO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| País |  |  | Informação sobre o país onde ocorreu a conclusão do serviço prestado |  |  | Combo |  |  | Obrigatório |  |  | Selecionar um dos países da lista constantes da TAB.PAIS ISO2 do _ Anexo A- _ Municipio IBGE- _ Paises ISO2-V1.00- _ Snnfse-20251210. |  |  |
+| País |  |  | Informação sobre o país onde ocorreu a conclusão do serviço prestado |  |  | Combo |  |  | Obrigatório |  |  | Selecionar um dos países da lista constantes da TAB.PAIS_ISO2 do Anexo_A- Municipio_IBGE- Paises_ISO2-V1.00- Snnfse-20251210. |  |  |
 | Município |  |  | Informação sobre o município onde ocorreu a conclusão do serviço prestado, quando o serviço for prestado no Brasil. |  |  | Combo |  |  | Obrigatório |  |  | Caso o país informado para a prestação do serviço seja “Brasil”, selecionar o município (digite pelo menos 3 caracteres para realizar a busca), onde |  |  |
 
 
@@ -778,9 +1429,25 @@ preenchimento dos campos, clicar em .
 |  |  |  |  | ocorreu a conclusão do serviço prestado. |
 | --- | --- | --- | --- | --- |
 | SERVIÇO/FORNECIMENTO PRESTADO – Alguns campos relativos ao serviço/fornecimento prestado somente serão disponibilizados dependendo do Código de Tributação Nacional informado. Caso o Código de Tributação Nacional seja um dos casos de preenchimento obrigatório do Local da Prestação do serviço, deve-se informar o Tomador/Adquirente do serviço e o sistema exibirá a seguinte mensagem: Informando “Sim”, o sistema exibirá uma tela para inclusão dos dados do Tomador/Adquirente, a ser preenchido conforme explicado no passo anterior (Pessoas): |  |  |  |  |
-| Códido de Tributação Nacional | Informação sobre o Código de Tributação Nacional do serviço prestado. | Combo | Obrigatório | Selecionar o Código de Tributação Nacional constante do Anexo B- _ Nbs2- Lista Servico Nacional- _ _ Snnfse-V1.01-20260122 (digite pelo menos 3 caracteres para realizar a busca). |
+| Códido de Tributação Nacional | Informação sobre o Código de Tributação Nacional do serviço prestado. | Combo | Obrigatório | Selecionar o Código de Tributação Nacional constante do Anexo_B- Nbs2- Lista_Servico_Nacional- Snnfse-V1.01-20260122 (digite pelo menos 3 caracteres para realizar a busca). |
 | Código Complementar do Município (Caso o município tenha criado códigos complementares) | Informação sobre o Código Complementar Municipal do serviço prestado. | Combo | Obrigatório | Selecionar o código complementar dentre as opções listadas. |
 | O serviço prestado é um caso de: imunidade, exportação de serviço | Informação se o serviço prestado é um caso de: | Combo | Obrigatório | Marcar uma das opções: |
+
+<!-- figura b73f54dd560d -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Tela: caixa de confirmação sobre o tomador
+>
+> "**Confirmação**: O Código de Tributação Nacional selecionado exige que o tomador do serviço seja informado. Deseja incluir as informações do tomador do serviço?" Botões `SIM`, `NÃO`.
+
+<!-- figura dc4b8cc95dfc -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Tela: janela INCLUIR/EDITAR TOMADOR DO SERVIÇO
+>
+> "Onde está localizado o estabelecimento/domicílio?*": Brasil; Exterior. Botões `Salvar`, `Cancelar`.
 
 
 <!-- página 46 -->
@@ -793,14 +1460,63 @@ preenchimento dos campos, clicar em .
 |  | Informação se é um caso de “Imunidade” de tributação do ISSQN sobre o serviço prestado. | Combo | Obrigatório | Selecionar “Imunidade” caso seja a opção para não tributação do ISSQN sobre o serviço prestado. |
 | Selecionar uma das opções do Tipo de Imunidade para não incidência de ISSQN. |  |  |  |  |
 
+<!-- figura a5ae252efdee -->
+
+> **[Figura, página 46, descrita em texto a partir da imagem]**
+>
+> Tela: pergunta de não tributação do ISSQN, resposta Não
+>
+> "O serviço prestado é um caso de: imunidade, exportação de serviço ou não incidência do ISSQN?*": Não (marcada); Sim.
+
+<!-- figura eca2422ff12f -->
+
+> **[Figura, página 46, descrita em texto a partir da imagem]**
+>
+> Tela: pergunta de não tributação do ISSQN, resposta Sim
+>
+> "O serviço prestado é um caso de: imunidade, exportação de serviço ou não incidência do ISSQN?*": Não; Sim (marcada).
+
+<!-- figura 9fd736a83838 -->
+
+> **[Figura, página 46, descrita em texto a partir da imagem]**
+>
+> Tela: lista do motivo da não tributação do ISSQN
+>
+> "Qual o motivo da não tributação do ISSQN sobre o serviço prestado?*": Selecione..., Imunidade, Exportação de Serviço, Não incidência.
+
 
 <!-- página 47 -->
 
 |  | Informação se é um caso de “Exportação de Serviço” de tributação do ISSQN sobre o serviço prestado. | Combo | Obrigatório | Selecionar “Exportação de Serviço” caso seja a opção para não tributação do ISSQN sobre o serviço prestado. |
 | --- | --- | --- | --- | --- |
 | O sistema exibirá a seguinte mensagem no painel: |  |  |  |  |
-|  | Informação do país em que se verificou o resultado do serviço prestado | Combo | Obrigatório | Selecionar um dos países da lista constantes da TAB.PAIS ISO2 do _ Anexo A- _ Municipio IBGE- _ Paises ISO2-V1.00- _ Snnfse-20251210. |
+|  | Informação do país em que se verificou o resultado do serviço prestado | Combo | Obrigatório | Selecionar um dos países da lista constantes da TAB.PAIS_ISO2 do Anexo_A- Municipio_IBGE- Paises_ISO2-V1.00- Snnfse-20251210. |
 |  | Informação se é um caso de “Não incidência” de tributação do ISSQN sobre o serviço prestado. Esta opção somente é possível se no campo “Código de Tributação Nacional” for informado o código 99.01.01 - Serviço sem incidência de | Combo | Obrigatório | Preenchimento automático quando no campo “Código de Tributação Nacional” for informado o código 99.01.01 - Serviço sem incidência de ISSQN e ICMS ou para códigos de serviço configurados como não incidência de ISSQN no painel municipal do |
+
+<!-- figura f741565b1a90 -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Tela: lista "Tipo de imunidade*"
+>
+> Opções visíveis (há barra de rolagem):
+> - Selecione...
+> - Patrimônio, renda ou serviços, uns dos outros (CF88, Art 150, VI, "a")
+> - Templos de qualquer culto (CF88, Art 150, VI, "b")
+> - Patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei (CF88, Art 150, VI, "c")
+> - Livros, jornais, periódicos e o papel destinado a sua impressão (CF88, Art 150, VI, "d")
+
+<!-- figura 285ef05f7c7e -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Texto: quando há exportação de serviço para o ISSQN
+>
+> "Para efeitos do ISSQN, uma operação pode representar uma exportação de serviço quando:
+> a) o serviço foi concluído no exterior; ou,
+> b) o resultado dessa prestação é verificado no exterior.
+>
+> **Importante:** o prestador deverá possuir elementos de prova, a serem exibidos para o Fisco quando solicitado, de que os serviços foram executados de modo a atender uma demanda a ser satisfeita no mercado exterior, em favor do tomador que atue, como tal, naquele outro mercado."
 
 
 <!-- página 48 -->
@@ -810,10 +1526,20 @@ preenchimento dos campos, clicar em .
 | IMPORTANTE: Se o “Código de Tributação Nacional” informado não for o 99.01.01 ou algum cadastrado no respectivo município como não incidência, o sistema não permitirá esta seleção e exibirá a seguinte mensagem: |  |  |  |  |
 |  | Nome do Município de incidência do imposto. Este campo será exibido a depender do “Código de Tributação Nacional”. Por exemplo: 17.05.01 – Fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador/ fornecedor de | Texto | Obrigatório | O Sistema Nacional NFS-e identifica a localidade de incidência do ISSQN conforme regras estabelecidas na LC 116/03. Existem exceções em que o Sistema Nacional NFS-e não identifica a localidade de incidência nem haverá destaque do ISSQN na emissão da NFS-e: 1) Em caso de imunidade não existe localidade de incidência para o ISSQN; 2) Em caso de |
 
+<!-- figura c8f7acb286ec -->
+
+> **[Figura, página 48, descrita em texto a partir da imagem]**
+>
+> Tela: Mensagem do Sistema sobre Não Incidência
+>
+> "A opção "Não Incidência" para a tributação do ISSQN somente é válida quando o código de tributação nacional selecionado corresponder ao código de serviço 99.01.01 - Serviço sem incidência de ISSQN e ICMS ou para códigos de serviço configurados como não ocorrência de ISSQN."
+>
+> Botão `FECHAR`.
+
 
 <!-- página 49 -->
 
-|  | serviço. |  |  | exportação de serviço não existe localidade de incidência para o ISSQN; 3) Em caso de serviços sem a incidência de ISSQN (cTribNac igual a 990101), não existe localidade de incidência para o ISSQN; 4) Em caso de operação tributável deve existir localidade de incidência para o ISSQN. Inclusive para os serviços prestados para os subitens 03.04 e 22.01, se informado um município específico no local de prestação de serviço, conforme TAB.MUN IBGE. _ As exceções para não existir município de incidência do ISSQN nas NFS-e de serviços prestados para os subitens 03.04 e 22.01, respectivamente, são definidos abaixo: a) Em caso de Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, |
+|  | serviço. |  |  | exportação de serviço não existe localidade de incidência para o ISSQN; 3) Em caso de serviços sem a incidência de ISSQN (cTribNac igual a 990101), não existe localidade de incidência para o ISSQN; 4) Em caso de operação tributável deve existir localidade de incidência para o ISSQN. Inclusive para os serviços prestados para os subitens 03.04 e 22.01, se informado um município específico no local de prestação de serviço, conforme TAB.MUN_IBGE. As exceções para não existir município de incidência do ISSQN nas NFS-e de serviços prestados para os subitens 03.04 e 22.01, respectivamente, são definidos abaixo: a) Em caso de Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, |
 | --- | --- | --- | --- | --- |
 
 
@@ -831,9 +1557,51 @@ preenchimento dos campos, clicar em .
 | Tributária – CST | código de situação tributária aplicável ao serviço/ fornecimento |  |  | aplicável ao serviço/fornecimento |
 | --- | --- | --- | --- | --- |
 | Código de Classificação Tributária – cClassTrib | Informação sobre o código de classificação aplicável ao serviço/fornecimento | Combo | Obrigatório | Selecionar o cClassTrib aplicável ao serviço/fornecimento. Obs.: a lista de cClassTrib exibida dependerá do CST selecionado previamente |
-| Código indicador da operação (Preenchimento obrigatório para emissões com destaque de IBS/CBS) | Informação sobre o Código indicador da operação | Combo | Obrigatório | Selecionar o Código indicador da operação correspondente ao serviço prestado, conforme lista do AnexoVII- IndOp IBSCBS _ |
+| Código indicador da operação (Preenchimento obrigatório para emissões com destaque de IBS/CBS) | Informação sobre o Código indicador da operação | Combo | Obrigatório | Selecionar o Código indicador da operação correspondente ao serviço prestado, conforme lista do AnexoVII- IndOp_IBSCBS |
 | Descrição do Serviço | Descrição do serviço prestado | Texto | Obrigatório | Incluir uma descrição detalhada do serviço prestado |
 | INFORMAÇÕES DO IMÓVEL - Campos que serão exibidos quando o Serviço/Fornecimento prestado forem relacionados a imóveis – Itens 020101, 020201 e 020301 do Código indicador da operação. Obs.: Caso sejam informados os subitens 07.02 e 07.05 do Código de Tributação Nacional, ao |  |  |  |  |
+
+<!-- figura fc747d09bbb0 -->
+
+> **[Figura, página 51, descrita em texto a partir da imagem]**
+>
+> Tela: lista "Código de Situação Tributária*"
+>
+> Opções visíveis:
+> - 000 - Tributação integral
+> - 010 - Tributação com alíquotas uniformes
+> - 011 - Tributação com alíquotas uniformes reduzidas
+> - 200 - Alíquota reduzida
+> - 220 - Alíquota fixa
+> - 221 - Alíquota fixa proporcional
+
+<!-- figura 9eb329698f6e -->
+
+> **[Figura, página 51, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, lista de Código de Classificação Tributária
+>
+> - "Código de Classificação Tributária" * (ajuda), campo com lista aberta:
+>   - 000001 - Situações tributadas integralmente pelo IBS e CBS. (destacado)
+>   - 000002 - Exploração de via
+>   - 000003 - Regime automotivo - projetos incentivados (art. 311)
+>   - 000004 - Regime automotivo - projetos incentivados (art. 312)
+
+<!-- figura c876cecb5d59 -->
+
+> **[Figura, página 51, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, campo Código indicador da operação
+>
+> - "Código indicador da operação" (ajuda) *: campo de texto vazio.
+
+<!-- figura 8d676e48bdc1 -->
+
+> **[Figura, página 51, descrita em texto a partir da imagem]**
+>
+> Tela: INFORMAÇÕES DO IMÓVEL
+>
+> "Selecione uma da opções abaixo:*": Código do Cadastro Imobiliário Brasileiro - CIB; Endereço no Brasil; Endereço no exterior. Campo `Inscrição Imobiliária Fiscal`.
 
 
 <!-- página 52 -->
@@ -846,6 +1614,14 @@ preenchimento dos campos, clicar em .
 | Município | Informação do nome do município ao qual pertence a obra no Brasil | Texto | Obrigatório | O sistema recupera as informações de logradouro na tabela TOM com o CEP informado |
 | Bairro | Informação do bairro | Texto | Obrigatório | O sistema recupera as informações de logradouro na tabela TOM com o CEP informado |
 | Logradouro | Informação do nome do logradouro. | Texto | Obrigatório | O sistema recupera as informações de logradouro na tabela TOM com o CEP |
+
+<!-- figura c2f625d6a2c0 -->
+
+> **[Figura, página 52, descrita em texto a partir da imagem]**
+>
+> Tela: INFORMAÇÕES DO IMÓVEL - endereço no Brasil
+>
+> Opção `Endereço no Brasil` marcada (CIB; Endereço no exterior). Campos `CEP*` (com busca), `Município*` (desabilitado), `Bairro*`, `Logradouro*`, `Número*`, `Complemento`.
 
 
 <!-- página 53 -->
@@ -862,6 +1638,14 @@ preenchimento dos campos, clicar em .
 | Código de Endereçamento Postal | Informação do número do Código de endereçamento Postal no exterior. | Número | Obrigatório | Informar o código de endereçamento fiscal no exterior do local da obra. |
 | Estado, província ou | Informação do | Texto | Obrigatório | Informar o no exterior |
 
+<!-- figura 99e1bd809fd7 -->
+
+> **[Figura, página 53, descrita em texto a partir da imagem]**
+>
+> Tela: INFORMAÇÕES DO IMÓVEL - endereço no exterior
+>
+> Opção `Endereço no exterior` marcada (CIB; Endereço no Brasil). Campos `Bairro*`, `Logradouro*`, `Número*`, `Complemento`, `Código de Endereçamento Postal*`, `Estado, província ou região*`, `Cidade*`.
+
 
 <!-- página 54 -->
 
@@ -873,6 +1657,22 @@ preenchimento dos campos, clicar em .
 | Código da Obra - Somente permitido se a opção do Local da Prestação do Serviço for Brasil - Somente permitido se a opção do Local da Prestação do Serviço for “Brasil” | Número de identificação da obra | Texto | Obrigatório | Incluir o código de obra |
 | Código do Cadastro Imobiliário Brasileiro CIB - Somente | Código do Cadastro Imobiliário Brasileiro | Texto | Obrigatório | Incluir o CIB |
 
+<!-- figura dd5f1d48388e -->
+
+> **[Figura, página 54, descrita em texto a partir da imagem]**
+>
+> Tela: opções de identificação da obra
+>
+> "Selecione uma da opções abaixo:*": Código de obra; Código do Cadastro Imobiliário Brasileiro - CIB; Endereço no Brasil; Endereço no exterior.
+
+<!-- figura 3aaf88e0af6d -->
+
+> **[Figura, página 54, descrita em texto a partir da imagem]**
+>
+> Tela: INFORMAÇÕES PARA OBRA - código de obra
+>
+> Opção `Código de obra` marcada (CIB; Endereço no Brasil; Endereço no exterior). Campo `Código da Obra*`.
+
 
 <!-- página 55 -->
 
@@ -883,6 +1683,22 @@ preenchimento dos campos, clicar em .
 | Município | Informação do nome do município ao qual pertence a obra no Brasil | Texto | Obrigatório | O sistema recupera as informações de logradouro na tabela TOM com o CEP informado |
 | Bairro | Informação do bairro | Texto | Obrigatório | O sistema recupera as informações de logradouro na tabela TOM com o CEP informado |
 | Logradouro | Informação do nome do logradouro. | Texto | Obrigatório | O sistema recupera as informações de logradouro na tabela TOM com o CEP informado |
+
+<!-- figura 893cf26523e5 -->
+
+> **[Figura, página 55, descrita em texto a partir da imagem]**
+>
+> Tela: INFORMAÇÕES PARA OBRA - CIB
+>
+> Opção `Código do Cadastro Imobiliário Brasileiro - CIB` marcada (Código de obra; Endereço no Brasil; Endereço no exterior). Campo `Código do Cadastro Imobiliário Brasileiro*`.
+
+<!-- figura 73436487f1ff -->
+
+> **[Figura, página 55, descrita em texto a partir da imagem]**
+>
+> Tela: INFORMAÇÕES PARA OBRA - endereço no Brasil
+>
+> Opção `Endereço no Brasil` marcada (Código de obra; CIB; Endereço no exterior). Campos `CEP*` (com busca), `Município*` (desabilitado), `Bairro*`, `Logradouro*`, `Número*`, `Complemento`.
 
 
 <!-- página 56 -->
@@ -897,6 +1713,14 @@ preenchimento dos campos, clicar em .
 | Complemento | Informação do complemento do logradouro no exterior. | Texto | Opcional | Informar o complemento no exterior do local da obra. |
 | Código de Endereçamento Postal | Informação do número do Código de endereçamento Postal no exterior. | Número | Obrigatório | Informar o código de endereçamento fiscal no exterior do local da obra. |
 | Estado, província ou região | Informação do Estado, província ou | Texto | Obrigatório | Informar o no exterior Estado, província ou |
+
+<!-- figura 1f89a17e2b5d -->
+
+> **[Figura, página 56, descrita em texto a partir da imagem]**
+>
+> Tela: INFORMAÇÕES PARA OBRA - endereço no exterior
+>
+> Opção `Endereço no exterior` marcada (Código de obra; CIB; Endereço no Brasil). Campos `Bairro*`, `Logradouro*`, `Número*`, `Complemento`, `Código de Endereçamento Postal*`, `Estado, província ou região*`, `Cidade*`.
 
 
 <!-- página 57 -->
@@ -923,6 +1747,30 @@ preenchimento dos campos, clicar em .
 | Município | Informação do nome do município onde ocorreu o evento no Brasil | Texto | Obrigatório | O sistema recupera as informações de logradouro na tabela TOM com o CEP informado |
 | Bairro | Informação do bairro | Texto | Obrigatório | O sistema recupera as informações de logradouro na tabela |
 
+<!-- figura 03518ae7b509 -->
+
+> **[Figura, página 58, descrita em texto a partir da imagem]**
+>
+> Tela: opções de identificação (identificador ou endereço)
+>
+> "Selecione uma da opções abaixo:*": Identificador; Endereço no Brasil; Endereço no exterior.
+
+<!-- figura ce4d14e122c5 -->
+
+> **[Figura, página 58, descrita em texto a partir da imagem]**
+>
+> Tela: opção Identificador marcada
+>
+> `Identificador` marcado (Endereço no Brasil; Endereço no exterior). Campo `Identificação*`.
+
+<!-- figura 70a19fbda453 -->
+
+> **[Figura, página 58, descrita em texto a partir da imagem]**
+>
+> Tela: opção Endereço no Brasil marcada
+>
+> (Identificador; `Endereço no Brasil` marcado; Endereço no exterior). Campos `CEP*` (com busca), `Município*` (desabilitado), `Bairro*`, `Logradouro*`, `Número*`, `Complemento`.
+
 
 <!-- página 59 -->
 
@@ -937,6 +1785,14 @@ preenchimento dos campos, clicar em .
 | Número | Informação do número do logradouro | Texto | Obrigatório | Informar o número no exterior do local do evento. |
 | Complemento | Informação do complemento do logradouro no exterior. | Texto | Opcional | Informar o complemento no exterior do local do evento. |
 
+<!-- figura 1f7e9d6145aa -->
+
+> **[Figura, página 59, descrita em texto a partir da imagem]**
+>
+> Tela: opção Endereço no exterior marcada
+>
+> (Identificador; Endereço no Brasil; `Endereço no exterior` marcado). Campos `Bairro*`, `Logradouro*`, `Número*`, `Complemento`, `Código de Endereçamento Postal*`, `Estado, província ou região*`, `Cidade*`.
+
 
 <!-- página 60 -->
 
@@ -948,6 +1804,19 @@ preenchimento dos campos, clicar em .
 | Modo de Prestação | Informação sobre o modo de prestação do serviço, no âmbito do comércio exterior | Combo | Obrigatório | Selecionar uma das opções da lista disponibilizada: o Transfronteiriço o Consumo no Brasil o Movimento Temporário de Pessoas Físicas o Consumo no Exterior |
 | Vínculo entre as partes no negócio | Informação sobre o vínculo entre as partes no negócio | Combo | Obrigatório | Selecionar um dos vínculos do serviço prestado da lista disponibilizada. o Sem vínculo com o tomador/prestador o Controlada |
 
+<!-- figura d2da2b4d2a5a -->
+
+> **[Figura, página 60, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, lista Modo de Prestação
+>
+> - "Modo de Prestação" * (lista aberta):
+>   - Selecione...
+>   - Transfronteiriço
+>   - Consumo no Brasil
+>   - Movimento Temporário de Pessoas Físicas
+>   - Consumo no Exterior
+
 
 <!-- página 61 -->
 
@@ -958,12 +1827,48 @@ preenchimento dos campos, clicar em .
 | Valor Total da Fatura de Serviços | Valor total da fatura de serviços ou do documento que comprove a transação | Valor | Obrigatório | Expresso na moeda identificada como a da transação comercial |
 | Mecanismo de apoio/fomento ao Comércio Exterior utilizado pelo prestador do serviço/fornecimento | Descreve o mecanismo de apoio/fomento ao Comércio Exterior utilizado pelo prestador do serviço/fornecimento . | Combo | Obrigatório | Selecionar o mecanismo de apoio/fomento ao Comércio Exterior utilizado pelo prestador/fornecedor do serviço dentre as opções da lista, por exemplo: o Nenhum; o ACC – Adiantamento sobre Contrato de Câmbio – Redução a zero do IR e do IOF; |
 
+<!-- figura f2a394d46e11 -->
+
+> **[Figura, página 61, descrita em texto a partir da imagem]**
+>
+> Tela: lista "Vínculo entre as partes no negócio*"
+>
+> Opções: Selecione...; Sem vínculo com o tomador/ Prestador; Controlada; Controladora; Coligada; Matriz.
+
+<!-- figura bd161e74f03d -->
+
+> **[Figura, página 61, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, mecanismo de apoio ao comércio exterior (prestador)
+>
+> - "Mecanismo de apoio/fomento ao Comércio Exterior utilizado pelo prestador do serviço/fornecimento" * (lista aberta, com barra de rolagem):
+>   - Selecione...
+>   - Nenhum
+>   - ACC - Adiantamento sobre Contrato de Câmbio – Redução a Zero do IR e do IOF
+>   - ACE – Adiantamento sobre Cambiais Entregues - Redução a Zero do IR e do IOF
+>   - BNDES-Exim Pós-Embarque – Serviços
+>   - BNDES-Exim Pré-Embarque - Serviços
+
 
 <!-- página 62 -->
 
 |  |  |  |  | o ACE – Adiantamento sobre Cambiais Entregues – Redução a Zero do IR e do IOF; o BNDES-Exim Pós- Embarque – Serviços; o BNDES-Exim Pré- Embarque – Serviços. o FGE – Fundo de Garantia à Exportação o PROEX – Equalização o PROEX - Financiamento |
 | --- | --- | --- | --- | --- |
 | Mecanismo de apoio/fomento ao Comércio Exterior utilizado pelo tomador do serviço/fornecimento | Mecanismo de apoio/fomento ao Comércio Exterior utilizado pelo tomador do serviço/fornecimento | Combo | Obrigatório | Selecionar o mecanismo de apoio/fomento ao Comércio Exterior utilizado pelo tomador/adquirente do serviço/fornecimento dentre as opções da lista, por exemplo: o Nenhum; o Adm. Pública e Repr. Internacional; o Aluguéis e Arrend. Mercantil de máquinas, equip., embarc. E aeronaves; o Arrendamento mercantil de |
+
+<!-- figura 9f941e4dc472 -->
+
+> **[Figura, página 62, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, mecanismo de apoio ao comércio exterior (tomador)
+>
+> - "Mecanismo de apoio/fomento ao Comércio Exterior utilizado pelo tomador do serviço" * (lista aberta, com campo de busca e barra de rolagem):
+>   - Selecione...
+>   - Nenhum
+>   - Adm.Pública e Repr.Internacional
+>   - Alugueis e Arrend.Mercantil de maquinas, equip., embarc.e aeronaves
+>   - Arrendamento Mercantil de aeronave para empresa de transporte aéreo público
+>   - Comissão a agentes externos na exportação
 
 
 <!-- página 63 -->
@@ -981,6 +1886,30 @@ preenchimento dos campos, clicar em .
 | Se a opção acima for vinculada – Declaração Única de Exportação, preencher o Número da Declaração Única de Exportação (DU-E) |  |  |  |  |
 | Deseja compartilhar a NFS-e que será gerada desta DPS com o MDIC? | Informação sobre o compartilhamento da NFS-e que será gerada a partir desta | Combo | Obrigatório | Selecionar uma das opções: o Sim |
 
+<!-- figura d91181fe0008 -->
+
+> **[Figura, página 64, descrita em texto a partir da imagem]**
+>
+> Tela: lista de vínculo com movimentação temporária de bens
+>
+> "Existe vínculo da operação à movimentação temporária de bens?*": Selecione...; Não; Vinculada - Declaração de Importação; Vinculada - Declaração de Exportação.
+
+<!-- figura 5dd9b28e0714 -->
+
+> **[Figura, página 64, descrita em texto a partir da imagem]**
+>
+> Tela: movimentação temporária vinculada à importação
+>
+> "Existe vínculo da operação à movimentação temporária de bens?*": `Vinculada - Declaração de Importação`. Campo `Número da Declaração Única de Importação (DUIMP)*`.
+
+<!-- figura 69da9a5919c8 -->
+
+> **[Figura, página 64, descrita em texto a partir da imagem]**
+>
+> Tela: movimentação temporária vinculada à exportação
+>
+> "Existe vínculo da operação à movimentação temporária de bens?*": `Vinculada - Declaração de Exportação`. Campo `Número da Declaração Única de Exportação (DU-E)*`.
+
 
 <!-- página 65 -->
 
@@ -990,6 +1919,31 @@ preenchimento dos campos, clicar em .
 | TIPO DE OPERAÇÃO - Esse campo é exigido para os casos de compras governamentais ou algum dos serviços dispostos no art. 254 da LC 214/2025 (subitens 25.05, 15.09, 17.12 e 10.05, da lista de serviços). |  |  |  |  |
 | Tipo de Operação | Informação sobre Tipo de operação com entes governamentais ou outros serviços sobre bens imóveis | Combo | Obrigatório | Selecionar uma das opções da lista: 1. Fornecimento com pagamento posterior 2. Recebimento do pagamento com fornecimento já realizado 3. Fornecimento com pagamento já realizado 4. Recebimento do pagamento com fornecimento posterior 5. Fornecimento e recebimento do pagamento concomitantes |
 | Chave da NFS-e | Informação da Chave de acesso da NFS-e com fornecimento ou recebimento do pagamento realizado | Valor | Obrigatório | Informar a chave de acesso da NFS-e que acobertou o fornecimento ou recebimento do |
+
+<!-- figura 62b655d3e3ae -->
+
+> **[Figura, página 65, descrita em texto a partir da imagem]**
+>
+> Tela: seção TIPO DE OPERAÇÃO
+>
+> Aviso: "Esse campo é exigido para os casos de compras governamentais ou algum dos serviços do art. 254 da LC 214/2025 (25.05, 15.09, 17.12 e 10.05)."
+>
+> Lista `Selecione o tipo de operação*`.
+
+<!-- figura f2ff06eab968 -->
+
+> **[Figura, página 65, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, Tipo de Operação
+>
+> Título "TIPO DE OPERAÇÃO". Aviso: "Esse campo é exigido para os casos de compras governamentais ou algum dos serviços do art. 254 da LC 214/2025 (25.05, 15.09, 17.12 e 10.05)."[?]
+>
+> - "Selecione o tipo de operação" * (lista aberta; selecionado o 1):
+>   - 1 - Fornecimento com pagamento posterior
+>   - 2 - Recebimento do pagamento com fornecimento já realizado
+>   - 3 - Fornecimento com pagamento já realizado
+>   - 4 - Recebimento do pagamento com fornecimento posterior
+>   - 5 - Fornecimento e recebimento do pagamento concomitantes
 
 
 <!-- página 66 -->
@@ -1002,6 +1956,17 @@ preenchimento dos campos, clicar em .
 | Informações Complementares | Descrição de informações complementares | Texto | Opcional | Incluir informações complementares sobre o serviço. |
 | Número do Pedido, Ordem de Compra, | Informação sobre número do pedido, | Texto | Opcional | Incluir as referidas informações. |
 
+<!-- figura 0f6590896122 -->
+
+> **[Figura, página 66, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, seção "Informações Complementares"
+>
+> - "Número do documento de responsabilidade técnica" (texto)
+> - "Documento de referência" (texto)
+> - "Informações complementares" (área de texto; "Total de caracteres: 0 / 2000")
+> - "Número do Pedido, Ordem de Compra, Ordem de Serviço ou Projeto que autorize a prestação do serviço/fornecimento em operações B2B" (texto)
+
 
 <!-- página 67 -->
 
@@ -1009,9 +1974,28 @@ preenchimento dos campos, clicar em .
 | --- | --- | --- | --- | --- |
 | Incluir Item | Identificação de itens a serem incluídos no Pedido, Ordem de Compra, Ordem de Serviço ou Projeto que autorize a prestação do serviço/ fornecimento em operações B2B. | Texto | Obrigatório | Incluir os itens que compõem as referidas informações de pedidos, ordem de compra etc. |
 
+<!-- figura 25025e671cff -->
+
+> **[Figura, página 67, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, janela "Incluir Item"
+>
+> Aviso: "Lista de itens a serem incluídos no Pedido, Ordem de Compra, Ordem de Serviço ou Projeto que autorize a prestação do serviço/fornecimento em operações B2B. Informe uma identificação para o item."
+>
+> - `Item` * (texto)
+> - Botões: Incluir, Fechar
+
 Após o preenchimento dos campos da etapa “Serviço”, clicar em .
 
 4.1.3. PASSO 3 – Valores
+
+<!-- figura d2f2c3d96329 -->
+
+> **[Figura, página 67, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, barra de etapas da emissão
+>
+> Pessoas → Serviço → **Valores** (etapa atual, em azul) → Emitir NFS-e.
 
 Tela para preenchimento dos valores do(s) serviço(s) que originou a emissão da NFSe.
 
@@ -1058,6 +2042,38 @@ previamente cadastrados no Painel Municipal.
 | Tributação do ISSQN sobre o serviço prestado | Informação de que a operação é tributável. | Combo | Obrigatório | Preenchimento automático do tipo de exigibilidade do ISSQN seguindo regras conforme preenchimento de campos das telas anteriores. |
 | Regime Especial de Tributação | Relaciona os Regimes Especiais de Tributação definidos pelo Município do emitente. Somente disponível quando a operação for tributável. | Combo | Obrigatório | Selecionar umas das opções, por exemplo: o Nenhum; o Ato cooperado; |
 
+<!-- figura 03084a29ee56 -->
+
+> **[Figura, página 69, descrita em texto a partir da imagem]**
+>
+> Texto: aviso sobre Tributação Municipal no Simples Nacional
+>
+> "As informações de Tributação Municipal abaixo, exceto retenção, não podem ser alteradas pois o tributo (ISSQN) será apurado pelo Simples Nacional. Para alguns serviços, dedução/redução pode ser alterada. Confira as regras do sistema."
+
+<!-- figura ad1a9893fb77 -->
+
+> **[Figura, página 69, descrita em texto a partir da imagem]**
+>
+> Tela: campo "Tributação do ISSQN sobre o serviço prestado"
+>
+> Lista desabilitada, sem valor.
+
+<!-- figura 87bcb4d43adb -->
+
+> **[Figura, página 69, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, Tributação do ISSQN
+>
+> - "Tributação do ISSQN sobre o serviço prestado": Operação Tributável (campo desabilitado)
+
+<!-- figura ee8d56b33f16 -->
+
+> **[Figura, página 69, descrita em texto a partir da imagem]**
+>
+> Tela: lista "Regime Especial de Tributação*"
+>
+> Valor atual `Nenhum`. Opções: Selecione...; Nenhum; Ato Cooperado.
+
 
 <!-- página 70 -->
 
@@ -1071,6 +2087,33 @@ previamente cadastrados no Painel Municipal.
 | Número do processo |  | Informação do número da suspensão da exigibilidade | Valor | Obrigatório | Informar o número do processo da suspensão |
 | Retenção do ISSQN – Informação se haverá ou não retenção de ISSQN. |  |  |  |  |  |
 
+<!-- figura 3d2eb775199f -->
+
+> **[Figura, página 70, descrita em texto a partir da imagem]**
+>
+> Tela: campo "Regime Especial de Tributação*"
+>
+> Valor selecionado: `Nenhum`.
+
+<!-- figura 7ea3ed4546e1 -->
+
+> **[Figura, página 70, descrita em texto a partir da imagem]**
+>
+> Tela: pergunta de exigibilidade suspensa
+>
+> "A exigibilidade do recolhimento do ISSQN devido nesta operação está suspensa?*": Não; Sim.
+
+<!-- figura c0861dafdcca -->
+
+> **[Figura, página 70, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, lista Tipo de suspensão
+>
+> - "Tipo de suspensão" * (lista aberta):
+>   - Selecione...
+>   - Exigibilidade Suspensa por decisão judicial
+>   - Exigibilidade Suspensa por processo administrativo
+
 
 <!-- página 71 -->
 
@@ -1079,6 +2122,34 @@ previamente cadastrados no Painel Municipal.
 |  |  | Informação de que “Não” haverá retenção de ISSQN | Combo | Obrigatório | Marcar “Não”. Neste caso nenhum campo a mais será exibido |
 |  |  | Informação de que “Sim” haverá retenção de ISSQN. | Combo | Obrigatório | Marcar “Sim”. Neste caso será aberto o campo “por quem o ISSQN será retido” |
 | Opções de retenção do ISSQN |  | Informação se o ISSQN: o Retido pelo Tomador o Retido pelo Intermediário | Botão Radio | Obrigatório | Informar o tipo da retenção do ISSQN. a) Se a opção for “Retido pelo Tomador”, deve ter sido informado o tomador/adquirente de serviço na primeira tela (Pessoas). Se não foi informado, será mostrada a mensagem: Pode ser usado o botão “+Incluir Tomador”; b) Se a opção for “Retido |
+
+<!-- figura 4b846fd82b3c -->
+
+> **[Figura, página 71, descrita em texto a partir da imagem]**
+>
+> Tela: pergunta de retenção do ISSQN
+>
+> "Há retenção do ISSQN pelo Tomador ou pelo Intermediário?*": Não; Sim.
+
+<!-- figura d6b968a5952c -->
+
+> **[Figura, página 71, descrita em texto a partir da imagem]**
+>
+> Tela: Mensagem do Sistema sobre retenção
+>
+> "A retenção do ISSQN não é permitida quando houver suspensão da exigibilidade do recolhimento do imposto."
+>
+> Botão `FECHAR`.
+
+<!-- figura e153e61f826f -->
+
+> **[Figura, página 71, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, mensagem de retenção sem tomador
+>
+> "Mensagem do Sistema": "O tomador do serviço não foi informado para esta DPS. Antes de marcar este tipo de retenção, utilize a opção "Incluir Tomador" para informar um tomador cujo endereço seja no município de incidência do ISSQN."
+>
+> Botão: FECHAR
 
 
 <!-- página 72 -->
@@ -1091,6 +2162,26 @@ previamente cadastrados no Painel Municipal.
 |  | Informação do valor da alíquota de ISSQN para o prestador/ fornecedor optante pelo Simples Nacional | Valor | Obrigatório | Informe o valor da alíquota do ISSQN aplicável. |
 | Benefício Municipal - Exibe os campos relativos ao benefício municipal |  |  |  |  |
 
+<!-- figura 446a09155011 -->
+
+> **[Figura, página 72, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, mensagem de retenção sem intermediário
+>
+> "Mensagem do Sistema": "O intermediário do serviço não foi informado para esta DPS. Antes de marcar este tipo de retenção, utilize a opção "Incluir Intermediário" para informar um intermediário cujo endereço seja no município de incidência do ISSQN."
+>
+> Botão: FECHAR
+
+<!-- figura bb3664b7cfc4 -->
+
+> **[Figura, página 72, descrita em texto a partir da imagem]**
+>
+> Tela: alíquota obrigatória em retenção no Simples Nacional
+>
+> Aviso: "Para o prestador de serviço ME/EPP com apuração do ISSQN pelo simples nacional, é obrigatório informar alíquota quando há indicação de retenção do ISSQN. Neste caso é permitido informar alíquota mínima de 1,8%."
+>
+> Campo em %: `Informe o valor da alíquota*`.
+
 
 <!-- página 73 -->
 
@@ -1099,6 +2190,14 @@ previamente cadastrados no Painel Municipal.
 |  | Informação de “Sim” para amparo de benefício municipal na tributação. | Opção Sim/ Não | Obrigatório | Informar “Sim” para benefício fiscal. Alguns campos obrigatórios deverão ser preenchidos. |
 |  | Informação sobre a identificação do BM | Combo | Obrigatório | Selecionar uma das opções configuradas pelo município concedente. Caso o BM cadastrado para o serviço/contribuinte seja do tipo “Redução de Base de Cálculo”, o emitente deverá informar o valor (percentual ou monetário) da redução. |
 | Valor/Percentual para | Informação sobre o | Valor | Obrigatório | Informar o percentual/ |
+
+<!-- figura 0c4276de1f56 -->
+
+> **[Figura, página 73, descrita em texto a partir da imagem]**
+>
+> Tela: pergunta de benefício municipal
+>
+> "Este serviço prestado está amparado por algum benefício municipal?*": Não; Sim.
 
 
 <!-- página 74 -->
@@ -1110,6 +2209,35 @@ previamente cadastrados no Painel Municipal.
 |  |  | O valor deve ser menor que o valor do serviço prestado. |  |  |  |  |  |  |
 | Valor percentual |  | O valor do ajuste da BC será calculado pelo percentual informado |  | Valor |  | Obrigatório |  | Informar o valor percentual a ser utilizado como ajuste da BC. |
 
+<!-- figura affc0d0485d4 -->
+
+> **[Figura, página 74, descrita em texto a partir da imagem]**
+>
+> Tela: seção AJUSTE DA BASE DE CÁLCULO DO ISSQN E/OU IBS/CBS
+>
+> "Será aplicado algum tipo de ajuste à base de cálculo do ISSQN e/ou IBS/CBS?": Não (marcada); Sim.
+
+<!-- figura 6f1d0f66f4da -->
+
+> **[Figura, página 74, descrita em texto a partir da imagem]**
+>
+> Tela: ajuste da base de cálculo com "Sim" marcado
+>
+> **AJUSTE DA BASE DE CÁLCULO DO ISSQN E/OU IBS/CBS**
+> "Será aplicado algum tipo de ajuste à base de cálculo do ISSQN e/ou IBS/CBS?": Não; Sim (marcada).
+> "Selecione abaixo um dos tipos disponíveis": Valor monetário; Valor percentual; `Documentos` (caixa marcada).
+> Botão `+ Incluir Documento`. Campo desabilitado em R$: `Valor do Ajuste da BC IBS/CBS Comércio Exterior`.
+
+<!-- figura 950962a9de0b -->
+
+> **[Figura, página 74, descrita em texto a partir da imagem]**
+>
+> Tela: Mensagem do Sistema sobre o valor mínimo do serviço
+>
+> "O valor do serviço deve ser maior ou igual ao somatório dos valores informados para Desconto Incondicionado, Desconto Condicionado, Deduções/Reduções, Benefício Municipal, valores de tributos devidos (CP, IRRF, CSLL), e valores dos tributos se retidos (PIS, COFINS, ISSQN)."
+>
+> Botão `FECHAR`.
+
 
 <!-- página 75 -->
 
@@ -1117,6 +2245,33 @@ previamente cadastrados no Painel Municipal.
 | --- | --- | --- | --- | --- |
 | Ao clicar em , o painel abrirá a tela para inclusão das informações referentes aos documentos vinculados ao ajuste. |  |  |  |  |
 |  | Informação do tipo de ajuste a ser informado. | Combo | Obrigatório | Selecionar da lista: o Materiais o Repasse consorciado o Repasse plano de saúde o Serviços o Subempreitada de mão de obra o Profissional parceiro o Outras deduções exclusivas do ISSQN o Repasse de remuneração por intermediação de |
+
+<!-- figura 6f1d0f66f4da -->
+
+> **[Figura, página 75, descrita em texto a partir da imagem]**
+>
+> Tela: ajuste da base de cálculo com "Sim" marcado
+>
+> **AJUSTE DA BASE DE CÁLCULO DO ISSQN E/OU IBS/CBS**
+> "Será aplicado algum tipo de ajuste à base de cálculo do ISSQN e/ou IBS/CBS?": Não; Sim (marcada).
+> "Selecione abaixo um dos tipos disponíveis": Valor monetário; Valor percentual; `Documentos` (caixa marcada).
+> Botão `+ Incluir Documento`. Campo desabilitado em R$: `Valor do Ajuste da BC IBS/CBS Comércio Exterior`.
+
+<!-- figura e0cdae1a68e0 -->
+
+> **[Figura, página 75, descrita em texto a partir da imagem]**
+>
+> Tela: janela INCLUIR DOCUMENTO
+>
+> Campos: `Tipo de Ajuste da Base de Cálculo*` (lista), `Tipo de documento*` (lista), `Data da emissão`, `Data de competência`, `Valor Total do Documento*` (R$), `Valor para Ajuste da Base de Cálculo*` (R$), caixa `Identificar fornecedor`. Botões `Incluir`, `Fechar`.
+
+<!-- figura d7a219bebfbf -->
+
+> **[Figura, página 75, descrita em texto a partir da imagem]**
+>
+> Tela: lista "Tipo de Ajuste da Base de Cálculo*"
+>
+> Opções visíveis: Selecione...; 2 - Materiais; 5 - Repasse consorciado; 6 - Repasse plano de saúde; 7 - Serviços; 8 - Subempreitada de mão de obra.
 
 
 <!-- página 76 -->
@@ -1135,6 +2290,14 @@ previamente cadastrados no Painel Municipal.
 | Valor para Ajuste da Base de Cálculo | Valor monetário efetivamente utilizado para ajuste de base de cálculo do valor do serviço | Valor | Obrigatório | Deve ser menor ou igual ao valor total do documento |
 |  | Salvo exceções previstas na legislação, o ISSQN não pode ser objeto de ajuste de base de cálculo que resulte em carga tributária menor que a decorrente da aplicação da alíquota mínima de 2,0% do valor do serviço. O sistema exibirá a seguinte mensagem de alerta, para que, se for o caso, sejam feitas as correções devidas: |  |  |  |
 
+<!-- figura 896c5c50948d -->
+
+> **[Figura, página 77, descrita em texto a partir da imagem]**
+>
+> Tela: lista "Tipo de documento*"
+>
+> Opções: Selecione...; Documento Fiscal Eletrônico Nacional - DF-e; Documento Fiscal Eletrônico ou Não; Documento Não Fiscal.
+
 
 <!-- página 78 -->
 
@@ -1145,6 +2308,44 @@ previamente cadastrados no Painel Municipal.
 | Valor do Ajuste da BC IBS/CBS Comércio Exterior |  | Informação sobre o valor de ajuste monetário da BC do IBS/CBS em operações de comércio exterior. O valor pode ser positivo ou negativo. | Valor | Obrigatório | Informar o valor monetário a ser utilizado como ajuste da BC em operações de comércio exterior (Exportação/ Importação). |
 | Os campos Alíquota, BC ISSQN e Valor ISSQN, demonstrados a seguir, serão exibidos quando for escolhida a opção “Emissão por decisão administrativa/judicial”. |  |  |  |  |  |
 | Alíquota |  | Informação do percentual do imposto efetivo | Valor | Conforme Regra de Negócio | Recuperado do valor percentual informado na tela “Serviço” para o |
+
+<!-- figura 44e981d7444f -->
+
+> **[Figura, página 78, descrita em texto a partir da imagem]**
+>
+> Tela: Mensagem do Sistema sobre alíquota mínima de 2,0%
+>
+> "O ISSQN não pode ser objeto de redução de base de cálculo que resulte em carga tributária menor que a decorrente da aplicação da alíquota mínima de 2,0% do valor do serviço, exceto para os serviços a que se referem aos subitens 042201, 042301, 050901, 070201, 070202, 070501, 070502, 090201, 090202, 100101, 100102, 100103, 100104, 100105, 100201, 100202, 100301, 100401, 100402, 100403, 100501, 100502, 100601, 100701, 100801, 100901, 101001, 150101, 150102, 150103, 150104, 150105, 151001, 151002, 151003, 151004, 151005, 160101, 160102, 160103, 160104, 160201, 170501, 170601, 171001, 171002, 171101, 171102, 171201, 210101, 250301, da lista de serviços nacional do Sistema Nacional NFS-e."
+>
+> Botão `FECHAR`.
+
+<!-- figura 61edd387e4ed -->
+
+> **[Figura, página 78, descrita em texto a partir da imagem]**
+>
+> Tela: grade de documentos de ajuste da base de cálculo
+>
+> | # | Identificação | Tipo Documento | Data emissão | Valor para Ajuste de BC | Valor Total do Documento |
+> |---|---|---|---|---|---|
+> | 1 | 199 - Outros reembolsos ou ressarcimentos recebidos por valores pagos relativos a operações por conta e ordem de terceiro | Documento Fiscal Eletrônico Nacional - DF-e | - | R$ 10,00 | R$ 100,00 |
+>
+> Total Ajuste de BC: R$ 10,00. Total Documento: R$ 100,00. Cada linha tem ícones de editar e excluir.
+
+<!-- figura ec03691bfb19 -->
+
+> **[Figura, página 78, descrita em texto a partir da imagem]**
+>
+> Tela: ícone de editar documento
+>
+> Seta vermelha no ícone de lápis, com a dica "Editar documento". Valor Total do Documento R$ 100,00; Total Documento R$ 100,00.
+
+<!-- figura a0a153be3e81 -->
+
+> **[Figura, página 78, descrita em texto a partir da imagem]**
+>
+> Tela: ícone de excluir documento
+>
+> Seta vermelha no ícone X, com a dica "Excluir documento". Valor Total do Documento R$ 100,00; Total Documento R$ 100,00.
 
 
 <!-- página 79 -->
@@ -1157,6 +2358,22 @@ previamente cadastrados no Painel Municipal.
 |  | Quando o emitente tem os tributos relacionados apurados pelo Simples Nacional, as informações de Tributação Federal já estarão preenchidas e não podem ser alteradas. |  |  |  |  |
 | PIS/COFINS – Os campos a serem preenchidos dependem da opção da “Situação Tributária do PIS/COFINS” selecionada. |  |  |  |  |  |
 | Situação Tributária do PIS/COFINS |  | Informação sobre s tipo de situação tributária do PIS/COFINS | Combo | Opcional | Selecionar dentre os tipos de situação tributária da lista disponibilizada, por exemplo: o 00 – Nenhum o 01 – Operação Tributável com Alíquota Básica |
+
+<!-- figura 0947bf4b5599 -->
+
+> **[Figura, página 79, descrita em texto a partir da imagem]**
+>
+> Tela: seção OUTROS TRIBUTOS
+>
+> `Situação Tributária do PIS/COFINS`: 00 - Nenhum. `Tipo de retenção do PIS/COFINS/CSLL`: 0 - PIS/COFINS/CSLL Não Retidos. Campos em R$: `IRRF`, `Contribuições Sociais - Retidas` (desabilitado), `Contribuição Previdenciária - Retida`.
+
+<!-- figura 84f1365a61a3 -->
+
+> **[Figura, página 79, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, Situação Tributária do PIS/COFINS
+>
+> - "Situação Tributária do PIS/COFINS": lista (Selecione...)
 
 
 <!-- página 80 -->
@@ -1171,6 +2388,28 @@ previamente cadastrados no Painel Municipal.
 | Outros Tributos Federais |  |  |  |  |
 | IRRF | Valor do IRRF retido, conforme legislação | Valor | Opcional | Incluir o valor do IRRF, se aplicável |
 
+<!-- figura 16e96315a18b -->
+
+> **[Figura, página 80, descrita em texto a partir da imagem]**
+>
+> Tela: seção TRIBUTAÇÃO FEDERAL
+>
+> `Situação Tributária do PIS/COFINS`: 01 - Operação Tributável com Alíquota Básica. Campos: `BC PIS/COFINS` (R$), `PIS - Alíquota` (%), `PIS - Débito Apuração Própria` (R$, desabilitado), `COFINS - Alíquota` (%), `COFINS - Débito Apuração Própria` (R$, desabilitado).
+
+<!-- figura b4511be8ae32 -->
+
+> **[Figura, página 80, descrita em texto a partir da imagem]**
+>
+> Tela: lista "Tipo de retenção do PIS/COFINS/CSLL"
+>
+> Opções:
+> - Selecione...
+> - 0 - PIS/COFINS/CSLL Não Retidos
+> - 3 - PIS/COFINS/CSLL Retidos
+> - 4 - PIS/COFINS Retidos, CSLL Não Retido
+> - 5 - PIS Retido, COFINS/CSLL Não Retido
+> - 6 - COFINS Retido, PIS/CSLL Não Retido
+
 
 <!-- página 81 -->
 
@@ -1182,6 +2421,22 @@ previamente cadastrados no Painel Municipal.
 | Valores monetários totais para os tributos Federal, Estadual e Municipal |  |  |  |  |
 | Federal | Informação sobre o valor monetário total para os tributos Federais da NFS-e em relação ao valor do serviço. | Valor | Obrigatório | Preencher com o valor monetário total para os tributos Federais da NFS- e em relação ao valor do serviço. |
 | Estadual | Informação sobre o valor monetário total para os tributos Estaduais da NFS-e | Valor | Obrigatório | Preencher com o valor monetário total para os tributos estaduais da NFS- e em relação ao valor do |
+
+<!-- figura f9e27744cb00 -->
+
+> **[Figura, página 81, descrita em texto a partir da imagem]**
+>
+> Tela: opções do valor aproximado dos tributos
+>
+> Opções (nenhuma marcada): `Preencher os valores monetários em cada NFS-e emitida`; `Configurar os valores percentuais correspondentes`; `Informar alíquota do Simples Nacional`.
+
+<!-- figura 2cde57f648ea -->
+
+> **[Figura, página 81, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, valores monetários dos tributos
+>
+> Opção marcada: "Preencher os valores monetários em cada NFS-e emitida". Campos (R$), todos * e com ajuda: Federal; Estadual; Municipal.
 
 
 <!-- página 82 -->
@@ -1196,12 +2451,36 @@ previamente cadastrados no Painel Municipal.
 | Valor da alíquota para o regime do Simples Nacional |  |  |  |  |
 | Alíquota no Simples Nacional | Informação da alíquota nominal do Simples Nacional | Valor | Obrigatório | Informar o valor da alíquota nominal do Simples Nacional aplicável ao emitente |
 
+<!-- figura a276e5bb3356 -->
+
+> **[Figura, página 82, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, percentuais dos tributos
+>
+> Opção marcada: "Configurar os valores percentuais correspondentes". Campos (%), todos * e com ajuda: Federal; Estadual; Municipal.
+
+<!-- figura e2a6c8d016b1 -->
+
+> **[Figura, página 82, descrita em texto a partir da imagem]**
+>
+> Tela: opção "Informar alíquota do Simples Nacional" marcada
+>
+> Campo em %: `Alíquota no Simples Nacional*`.
+
 
 <!-- página 83 -->
 
 Após o preenchimento dos campos da etapa “Valores”, clicar em .
 
 4.1.4. PASSO 4 – Emitir NFS-e
+
+<!-- figura 34e6cb40baec -->
+
+> **[Figura, página 83, descrita em texto a partir da imagem]**
+>
+> Tela: etapa "Emitir NFS-e"
+>
+> Etapas Pessoas, Serviço, Valores concluídas; `Emitir NFS-e` atual. Aviso: "Por favor, revise sua Declaração de Prestação de Serviço (DPS) e confira o cálculo prévio do imposto devido. Se necessário, altere as informações prestadas nos passos anteriores. Em seguida, emita a sua Nota Fiscal de Serviço Eletrônica (NFS-e)."
 
 Será apresentado um resumo dos itens informados em cada um dos passos de preenchimento
 
@@ -1231,6 +2510,18 @@ alguma informação não esteja correta, deve clicar em “Editar Pessoas”, fa
 
 necessárias e clicar em “Avançar”.
 
+<!-- figura 91da292e0317 -->
+
+> **[Figura, página 83, descrita em texto a partir da imagem]**
+>
+> Tela: revisão da DPS - PESSOAS
+>
+> - **Informações Gerais**: Data de Competência; Preencher as informações IBS/CBS: SIM; Para fins de apuração do IBS/CBS, o destinatário é o próprio adquirente: SIM.
+> - **Informações do Emitente**: Você irá emitir esta NFS-e como: PRESTADOR/FORNECEDOR; CNPJ; Nome/Razão Social (dado de exemplo).
+> - **Tomador/Adquirente do Serviço**: CNPJ; Nome/Razão Social (dado de exemplo); CEP; Município: CUBATÃO/SP; Bairro; Logradouro; Número.
+>
+> Botão `Editar Pessoas` (destacado em vermelho).
+
 
 <!-- página 84 -->
 
@@ -1242,6 +2533,23 @@ informação não esteja correta, deve clicar em “Editar Serviço”, fazer as
 
 clicar em “Avançar”.
 
+<!-- figura 3367975f64e9 -->
+
+> **[Figura, página 84, descrita em texto a partir da imagem]**
+>
+> Tela: revisão da DPS - SERVIÇO
+>
+> **Serviço Prestado**
+> - Código completo do serviço: 14.01.01.000
+> - Descrição do serviço: Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS).
+> - Item da NBS correspondente ao serviço/fornecimento prestado: 120013110 - Serviços de manutenção e reparação de veículos rodoviários motorizados
+> - Código indicador da operação: 030101 - Serviço prestado fisicamente sobre a pessoa ou fruído presencialmente por pessoa física - Estabelecimento do fornecedor como local da prestação
+> - Local do Fornecimento/Prestação do Serviço: CUBATÃO/SP
+> - Local de Incidência do ISSQN: CUBATÃO/SP
+> - Descrição do Serviço/Fornecimento: Teste
+>
+> Botão `Editar Serviço` (destacado em vermelho).
+
 4.1.4.3. Editar Valores
 
 Os valores serão recuperados conforme os dados preenchidos nas etapas anteriores; e o usuário
@@ -1252,16 +2560,88 @@ esteja correta, deve clicar em “Editar Tributação”, fazer as alterações 
 
 “Avançar”.
 
+<!-- figura becf445c87fd -->
+
+> **[Figura, página 84, descrita em texto a partir da imagem]**
+>
+> Tela: revisão da DPS - VALORES
+>
+> - **Valores do Serviço Prestado**: Valor da operação/serviço prestado: R$ 100,00.
+> - **Tributação Municipal**: Tributação do ISSQN sobre o serviço prestado: Operação Tributável; Regime Especial de Tributação: Nenhum; A exigibilidade do recolhimento do ISSQN devido nesta operação está suspensa? Não; Há retenção do ISSQN pelo Tomador ou pelo Intermediário? Não; Este serviço prestado está amparado por algum benefício municipal? Não; Será aplicado algum tipo de Dedução/Redução à base de cálculo do ISSQN? Não.
+> - **Tributação Federal**: Situação Tributária do PIS/COFINS/CSLL: 00 - Nenhum; Descrição Contribuições Sociais PIS/COFINS/CSLL: 0 - PIS/COFINS/CSLL Não Retidos.
+> - **IBS/CBS**: Código de Situação Tributária: 000 - Tributação integral; Código de Classificação Tributária: 000001 - Situações tributadas integralmente pelo IBS e CBS.
+>
+> Botão `Editar Tributação` (destacado em vermelho).
+
 Para conferência, é exibida a tela dos valores da NFS-e:
 
 
 <!-- página 85 -->
+
+<!-- figura 163acc8d8dda -->
+
+> **[Figura, página 85, descrita em texto a partir da imagem]**
+>
+> Tela: PRÉVIA DOS VALORES DA NFS-E
+>
+> | Grupo | Item | Valor |
+> |---|---|---|
+> | ISSQN calculado | Serviço prestado | R$ 100,00 |
+> | ISSQN calculado | Base de cálculo | R$ 100,00 |
+> | ISSQN calculado | Alíquota aplicada | 2,00% |
+> | ISSQN calculado | ISSQN | R$ 2,00 |
+> | Tributação federal | PIS - Débito Apuração Própria | R$ 0,00 |
+> | Tributação federal | COFINS - Débito Apuração Própria | R$ 0,00 |
+> | Tributação federal | Imposto de Renda Retido na Fonte (IRRF) | R$ 0,00 |
+> | Tributação federal | Contribuições Sociais - Retidas | R$ 0,00 |
+> | Tributação federal | Contribuição Previdenciária - Retida | R$ 0,00 |
+> | Valor líquido da NFS-e | Serviço prestado | R$ 100,00 |
+> | Valor líquido da NFS-e | Valor total de tributos retidos | R$ 0,00 |
+> | Valor líquido da NFS-e | Valor líquido da NFS-e | R$ 100,00 |
+> | IBS/CBS | Base de Cálculo IBS/CBS | R$ 98,00 |
+> | IBS/CBS | Valor IBS Total | R$ 0,10 |
+> | IBS/CBS | Valor CBS Total | R$ 0,88 |
+> | IBS/CBS | Alíquota Efetiva CBS | 0,90% |
+> | IBS/CBS | Valor IBS Estadual | R$ 0,10 |
+> | IBS/CBS | Alíquota Efetiva IBS Estadual | 0,10% |
+> | IBS/CBS | Valor IBS Municipal | R$ 0,00 |
+> | IBS/CBS | Alíquota Efetiva IBS Municipal | 0,00% |
+>
+> "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 98., com alíquota de 0.90%."
 
 4.1.5. NFS-e Gerada com sucesso
 
 Após conferir todos os dados informados, o usuário deve clicar em . Será
 
 apresentado um resumo da NFS-e gerada, incluindo a chave de acesso à mesma.
+
+<!-- figura fda8156c7e42 -->
+
+> **[Figura, página 85, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e gerada com sucesso
+>
+> Aviso: "A NFS-e foi gerada com sucesso".
+> - Chave de Acesso: (dado de exemplo)
+> - Município Gerador da NFS-e: Cubatão/SP
+> - Data de Competência
+> - Emitente: (dado de exemplo)
+> - Tomador: (dado de exemplo)
+> - Intermediário: Não informado
+> - Serviço prestado: Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS).
+> - NBS: 120013110 - Serviços de manutenção e reparação de veículos rodoviários motorizados
+> - Valor do Serviço: R$ 100,00
+> - Tritubação do ISSQN: Operação Tributável
+> - Município de Incidência do ISSQN: Cubatão/SP
+> - Valor total das deduções: R$ 0,00
+> - Valor da base de cálculo: R$ 100,00
+> - Alíquota aplicada: 2,00%
+> - Valor do ISSQN: R$ 2,00
+> - Valor do IBS: R$ 0,10
+> - Valor do CBS: R$ 0,88
+> - Valor líquido: R$ 100,00
+>
+> Botões `Baixar XML`, `Baixar DANFSe`, `Visualizar NFS-e`, `NFS-e emitidas`, `Nova NFS-e`.
 
 Após a geração da NFS-e, o Emissor Web permite as seguintes ações:
 
@@ -1281,6 +2661,14 @@ gráfica da NFS-e com informações resumidas da nota) em formato PDF;
 • Nova NFS-e (recomeça o preenchimento da DPS para a geração de uma nova NFS-e);
 
 4.2. Emissão de NFS-e Simplificada (Contribuintes MEI)
+
+<!-- figura fe151f9fb86d -->
+
+> **[Figura, página 86, descrita em texto a partir da imagem]**
+>
+> Tela: menu de emissão com "Emissão simplificada" indicada
+>
+> Menu "Tipos de emissão:" Emissão completa; `Emissão simplificada` (apontada por seta vermelha); Emissão por decisão administrativa/judicial. "Tempo restante da sessão: 19:43".
 
 Os contribuintes enquadrados como MEI podem emitir uma versão simplificada da NFS-e, ou
 
@@ -1308,12 +2696,44 @@ Se o usuário acessar a “Emissão Simplificada” e não tiver feito as config
 
 o sistema exibirá a seguinte tela:
 
+<!-- figura 355d56e673ac -->
+
+> **[Figura, página 86, descrita em texto a partir da imagem]**
+>
+> Tela: aviso de configuração necessária para a emissão simplificada
+>
+> "**É necessário configurar algumas informações antes de utilizar a emissão simplificada de NFS-e**
+> A emissão simplificada necessita de algumas informações pré-configuradas que não foram encontradas para o seu usuário.
+> Para acessar estas configurações, acesse as opções "Configurações" e "Serviços Favoritos" no menu superior e preencha as informações de "Valor aproximado dos Tributos" e crie ao menos um serviço favorito, respectivamente.
+> Observação importante: A opção "Preencher os valores monetários em cada NFS-e emitida" disponível para o campo "Valor aproximado dos Tributos" na página de "Configurações" não é compatível com a emissão simplificada. Por favor, certifique-se de selecionar uma das outras opções disponíveis."
+
 
 <!-- página 87 -->
 
 4.2.2. Configurações no menu “Meu Perfil”:
 
+<!-- figura fb527e1aac7e -->
+
+> **[Figura, página 87, descrita em texto a partir da imagem]**
+>
+> Tela: menu do perfil aberto
+>
+> Itens: `Meu perfil:`, `Procuração/Representação`, `Configurações` (destacado em vermelho), `Serviços Favoritos`, `Sair com segurança`.
+
 O sistema exibirá a seguinte tela:
+
+<!-- figura c0a78aa70c3c -->
+
+> **[Figura, página 87, descrita em texto a partir da imagem]**
+>
+> Tela: Configurações, usuário MEI
+>
+> **INFORMAÇÕES PESSOAIS**: "O e-mail e o telefone informados abaixo podem ser diferentes das informações cadastradas no município e/ou nas bases de dados da RFB. Por este motivo, para cada NFS-e emitida pelo Emissor Nacional Web, eles serão utilizados no grupo de informações da DPS conforme o tipo de emitente (prestador, tomador ou intermediário) e serão impressos na DANFSe somente quando forem ausentes nas fontes cadastrais oficiais." Campos `E-mail`, `Telefone`.
+>
+> **VALOR APROXIMADO DOS TRIBUTOS**: `Opção atual no Simples Nacional*`: Optante - Microempreendedor Individual (MEI). "* A informação acima foi obtida na base do Simples Nacional na data atual (26/05/2025). Esta informação pode variar conforme alterações na base do Simples Nacional." "As opções configuráveis para os valores aproximados dos tributos variam de acordo com a opção atual do Estabelecimento no Simples Nacional." "Selecione abaixo a opção que melhor atende ao seu perfil. Para cada emissão de NFS-e, a opção selecionada abaixo influenciará no cálculo/exibição dos valores totais dos tributos Federais, Estaduais e Municipais."
+> Opções: Preencher os valores monetários em cada NFS-e emitida; Configurar os valores percentuais correspondentes; Não informar nenhum valor estimado para os Tributos (Decreto 8.264/2014).
+>
+> Botão `Salvar`.
 
 Informar o e-mail e telefone e marcar a opção para os cálculos/exibição dos valores totais dos
 
@@ -1323,14 +2743,35 @@ Clicar em e voltar para a emissão simplificada.
 
 4.2.3. Criando serviços favoritos
 
+<!-- figura 329e435902b6 -->
+
+> **[Figura, página 87, descrita em texto a partir da imagem]**
+>
+> Tela: menu do perfil com "Serviços Favoritos" indicado
+>
+> Menu: Meu perfil:; Procuração/Representação; Configurações; `Serviços Favoritos` (seta vermelha); Sair com segurança. Ao fundo, a Home do portal.
+
 
 <!-- página 88 -->
 
 O sistema exibirá a tela abaixo para inclusão de
 
+<!-- figura 3c0d411903e0 -->
+
+> **[Figura, página 88, descrita em texto a partir da imagem]**
+>
+> Tela: apresentação dos Serviços Favoritos
+>
+> Trilha: Home :: Serviços Favoritos.
+> "**Indique os serviços prestados com maior frequência e simplifique a emissão das NFS-e.**
+> Esta funcionalidade permite que você selecione até 10 dos serviços da lista de serviços municipal e vincule informações personalizadas individualmente à eles. No momento da emissão da NFS-e, ao selecionar um dos serviços favoritos cadastrados, o Sistema Nacional da NFS-e irá importar as informações e preencher automaticamente os campos relacionados, agilizando o processo de emissão.
+> O cadastramento de pelo menos um serviço favorito é um dos pré-requisitos para utilização do aplicativo móvel de emissão de NFS-e e também da funcionalidade "Emissão Simplificada" disponível no Portal do Contribuinte (WEB)."
+>
+> Botão `+ Novo Serviço Favorito`.
+
 Preencher os campos:
 
-1)  Apelido (termo que ajudará o emissor, posteriormente, a identificar o serviço pré-
+1) Apelido (termo que ajudará o emissor, posteriormente, a identificar o serviço pré-
 
 configurado dentro do Sistema Nacional da NFS-e. Deve ter no máximo 50 caracteres).
 
@@ -1348,6 +2789,21 @@ dentre os valores cadastrados.
 
 4) Descrição do serviço.
 
+<!-- figura 86d580b1e235 -->
+
+> **[Figura, página 88, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, "Cadastrar serviço favorito"
+>
+> - "Municípios" * (desabilitado: Petrolina/PE)
+> - "Apelido" * (ajuda)
+> - "Código de Tributação Nacional" * (lista, Selecione...)
+> - "Item da NBS correspondente ao serviço prestado" (ajuda; lista, Selecione...)
+> - "Descrição do Serviço" * (área de texto, "Total de caracteres: 0 / 2000")
+> - Botões: Salvar, Cancelar
+>
+> Texto abaixo: "[...] o preenchimento de todos os campos, clicar em [botão Salvar]."
+
 Após o preenchimento de todos os campos, clicar em .
 
 O serviço cadastrado será exibido na tela inicial, onde será possível editá-lo ou excluí-lo; ou,
@@ -1357,11 +2813,27 @@ ainda, cadastrar um novo serviço favorito.
 
 <!-- página 89 -->
 
+<!-- figura d51ad7a71131 -->
+
+> **[Figura, página 89, descrita em texto a partir da imagem]**
+>
+> Tela: lista de Serviços favoritos após cadastro
+>
+> Aviso: "O serviço favorito foi cadastrado com sucesso". Botão `+ Novo Serviço Favorito` (destacado), botão de atualizar, busca "Pesquisa por apelido e/ou descrição". Colunas `Código Serviço`, `Apelido`; linha: 01.01.01.000, serviço de tecnologia. Menu da linha (destacado): `Editar`, `Excluir`. "Total de 1 registro".
+
 4.2.4. Emitir NFS-e
 
 Após as configurações feitas acima, para os serviços cadastrados como “favoritos”, é possível a
 
 Emissão Simplificada da NFS-e.
+
+<!-- figura fe151f9fb86d -->
+
+> **[Figura, página 89, descrita em texto a partir da imagem]**
+>
+> Tela: menu de emissão com "Emissão simplificada" indicada
+>
+> Menu "Tipos de emissão:" Emissão completa; `Emissão simplificada` (apontada por seta vermelha); Emissão por decisão administrativa/judicial. "Tempo restante da sessão: 19:43".
 
 Será apresentado um formulário simplificado para preenchimento de três informações:
 
@@ -1370,6 +2842,14 @@ Identificador do cliente (o tomador/adquirente do serviço), Serviço prestado (
 Tributação Nacional do serviço, mas que será apresentado na lista conforme apelido dos “Serviços
 
 Favoritos” previamente cadastrados) e Valor do serviço prestado.
+
+<!-- figura 6a4242c7f1f6 -->
+
+> **[Figura, página 89, descrita em texto a partir da imagem]**
+>
+> Tela: emissão simplificada - INFORMAÇÕES DA DPS
+>
+> Campos `CPF/CNPJ do Cliente` (busca e pessoas), `Nome/Razão Social do Cliente` (desabilitado), `Serviço prestado*` (lista, com botão de editar), `Valor do serviço prestado*` (R$). Botão `Emitir NFS-e`.
 
 Para quase todos os serviços prestados, estes campos serão suficientes para a
 
@@ -1384,7 +2864,7 @@ obras; e datas inicial/final e o identificador ou seu local de execução no cas
 
 <!-- página 90 -->
 
-| Campo | Descrição | Descrição | Tipo | Tipo |  | Ocorrênci | Ação |
+| Campo |  | Descrição |  | Tipo |  | Ocorrênci | Ação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | a |  |
 | CPF/CNPJ do Cliente | Informação sobre o CPF/CNPJ do tomador/adquirente |  | Numérico |  | Obrigatório |  | Incluir o CPF/CNPJ do tomador/adquirente. Pode-se recuperar os dados dos últimos tomadores/ adquirentes clicando em |
@@ -1402,6 +2882,31 @@ obras; e datas inicial/final e o identificador ou seu local de execução no cas
 | Opção: Código de Obra |  |  |  |  |
 | Código da Obra | Informação sobre o número de identificação da obra | Texto | Obrigatório | Incluir o código da obra |
 
+<!-- figura 57399eb65a4d -->
+
+> **[Figura, página 91, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, serviço prestado
+>
+> - "Serviço prestado" * (ajuda): lista; ao lado, botão de lápis destacado com caixa vermelha.
+> - "Descrição do serviço" (ajuda): área de texto, "Total de caracteres: 0 / 2000".
+
+<!-- figura 92dc36087e38 -->
+
+> **[Figura, página 91, descrita em texto a partir da imagem]**
+>
+> Tela: INFORMAÇÕES PARA OBRA na emissão simplificada
+>
+> "Informe uma da opções abaixo*": Código de obra; Endereço no Brasil.
+
+<!-- figura a8f2c735c99d -->
+
+> **[Figura, página 91, descrita em texto a partir da imagem]**
+>
+> Tela: obra identificada por código
+>
+> "Informe uma da opções abaixo*": `Código de obra` (marcada); Endereço no Brasil. Campos `Código da Obra*` e `Selecione o município onde o serviço foi prestado:*` (lista).
+
 
 <!-- página 92 -->
 
@@ -1414,6 +2919,23 @@ obras; e datas inicial/final e o identificador ou seu local de execução no cas
 | Logradouro | Informação do nome do logradouro | Texto | Obrigatório | Recupera as informações de logradouro na tabela TOM com o CEP informado |
 | Número | Informação do número do logradouro | Texto | Obrigatório | Incluir o número do logradouro |
 
+<!-- figura 7f6ee2232b80 -->
+
+> **[Figura, página 92, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, dados da obra
+>
+> - "Informe uma da opções abaixo" *: **Código de obra** (marcado) / Endereço no Brasil
+> - "Código da Obra" * (texto)
+
+<!-- figura 0320ab752a5f -->
+
+> **[Figura, página 92, descrita em texto a partir da imagem]**
+>
+> Tela: obra identificada por endereço no Brasil
+>
+> "Informe uma da opções abaixo*": Código de obra; `Endereço no Brasil` (marcada). Campos `CEP*` (busca), `Município*` (desabilitado), `Bairro*`, `Logradouro*`, `Número*`, `Complemento`.
+
 
 <!-- página 93 -->
 
@@ -1425,6 +2947,30 @@ obras; e datas inicial/final e o identificador ou seu local de execução no cas
 | Opção: Identificador |  |  |  |  |
 | Identificador do Evento | Código identificador da atividade do evento determinado pela Administração Tributária | Código | Opcional | Incluir código de identificação da atividade do evento |
 
+<!-- figura 02008d8c883a -->
+
+> **[Figura, página 93, descrita em texto a partir da imagem]**
+>
+> Tela: INFORMAÇÕES PARA ATIVIDADE DE EVENTO
+>
+> Campos `Data Inicial*`, `Data Final*`, `Descrição*` ("Total de caracteres: 0 / 255"), `Município da atividade/evento` (lista). "Selecione uma da opções abaixo:*": Identificador; Endereço no Brasil; Endereço no exterior.
+
+<!-- figura 66271b0adbdf -->
+
+> **[Figura, página 93, descrita em texto a partir da imagem]**
+>
+> Tela: evento por identificador, com município
+>
+> "Informe uma da opções abaixo*": `Identificador` (marcado); Endereço no Brasil. Campos `Identificador do Evento*` e `Selecione o município onde o serviço foi prestado:*` (lista).
+
+<!-- figura 40a1874aa3fd -->
+
+> **[Figura, página 93, descrita em texto a partir da imagem]**
+>
+> Tela: evento por identificador
+>
+> "Informe uma da opções abaixo*": `Identificador` (marcado); Endereço no Brasil. Campo `Identificador do Evento*`.
+
 
 <!-- página 94 -->
 
@@ -1435,6 +2981,14 @@ obras; e datas inicial/final e o identificador ou seu local de execução no cas
 | Município | Informação do nome do município ao qual pertence a obra no Brasil | Texto | Obrigatório | Recupera as informações de Município na tabela TOM com o CEP informado |
 | Bairro | Informação do nome do bairro | Texto | Obrigatório | Recupera as informações de logradouro na tabela TOM com o CEP informado |
 | Logradouro | Informação do nome do logradouro | Texto | Obrigatório | Recupera as informações de logradouro na tabela TOM com o CEP informado |
+
+<!-- figura ca6f7ea59b5f -->
+
+> **[Figura, página 94, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, identificador ou endereço
+>
+> "Informe uma da opções abaixo" *: Identificador / **Endereço no Brasil** (marcado). Campos: CEP * (com botão de busca); Município * (desabilitado); Bairro *; Logradouro *; Número *; Complemento.
 
 
 <!-- página 95 -->
@@ -1450,6 +3004,28 @@ Após o preenchimento dos dados obrigatórios, conforme o serviço prestado, dev
 4.2.5. NFS-e Gerada com sucesso
 
 Será apresentado um resumo da NFS-e gerada, incluindo a chave de acesso à mesma.
+
+<!-- figura 5b990ae171d9 -->
+
+> **[Figura, página 95, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e emitida pela emissão simplificada
+>
+> Trilha: Home :: Emissão Simplificada. Aviso: "A NFS-e foi emitida com sucesso".
+> - Chave de Acesso: (dado de exemplo)
+> - Município Gerador da NFS-e: Cubatão/SP
+> - Município de Incidência do ISSQN: Cubatão/SP
+> - Data de Competência: 24/07/2026
+> - Data da geração: 24/07/2026
+> - Emitente: (dado de exemplo)
+> - Tomador: (dado de exemplo)
+> - Serviço prestado: Programação.
+> - Valor da base de cálculo: -
+> - Alíquota aplicada: -
+> - Valor do ISSQN: -
+> - Valor líquido: R$ 100,00
+>
+> Botões `Baixar XML`, `Baixar DANFSe`, `Visualizar NFS-e`, `NFS-e emitidas`, `Nova NFS-e`.
 
 Após a NFS-e gerada com sucesso o Emissor Web permite ações:
 
@@ -1490,13 +3066,42 @@ Para inclusão de uma nota referente a decisão administrativa ou judicial, deve
 
 opção “Emissão por decisão administrativa/judicial” existente no menu “Tipos de emissão”:
 
+<!-- figura 99a4414bcd98 -->
+
+> **[Figura, página 96, descrita em texto a partir da imagem]**
+>
+> Tela: menu de emissão com "Emissão por decisão administrativa/judicial" indicada
+>
+> Menu "Tipos de emissão:" Emissão completa; Emissão simplificada; `Emissão por decisão administrativa/judicial` (seta vermelha). "Tempo restante da sessão: 16:36".
+
 Caso o contribuinte não esteja vinculado a nenhuma decisão administrativa/judicial em nenhum
 
 município conveniado, será apresentada a tela a seguir:
 
+<!-- figura ee3f7c229af7 -->
+
+> **[Figura, página 96, descrita em texto a partir da imagem]**
+>
+> Tela: emissão por decisão administrativa/judicial não permitida
+>
+> "**A emissão de NFS-e por decisão administrativa/judicial não está disponível para seu usuário.**
+> O Sistema Nacional da NFS-e permite que determinados contribuintes em determinadas prestações de serviços possam realizar as suas emissões sem obedecerem aos ditames/regras da Lei Complementar 116/2003. Essa realidade se impõe nas administrações tributárias uma vez que, via decisões administrativas e/ou judiciais, há compreensões/interpretações distintas do que preconizam os mandamentos legais.
+> Para ter acesso à este tipo de emissão, é necessário que o município conveniado ao Sistema Nacional da NFS-e realize o devido registro da decisão administrativa/judicial, informando o(s) contribuinte(s) e serviço(s) envolvido(s).
+> No momento, o Sistema Nacional da NFS-e não possui nenhum registro para este tipo de emissão vinculado ao seu CNPJ/CPF."
+
 Caso contrário, se o usuário estiver vinculado a qualquer decisão administrativa/judicial, será
 
 exibida a tela abaixo para inclusão das informações:
+
+<!-- figura 2523c647a3af -->
+
+> **[Figura, página 96, descrita em texto a partir da imagem]**
+>
+> Tela: emissão por decisão administrativa/judicial, etapa Pessoas
+>
+> Aviso: "A emissão de NFS-e por decisão administrativa/judicial permite que determinados contribuintes em determinadas prestações de serviços possam realizar as suas emissões sem obedecerem aos ditames/regras da Lei Complementar 116/2003. Todas as informações prestadas neste tipo de emissão são de total responsabilidade do emitente da NFS-e. O Sistema Nacional da NFS-e realiza apenas validações mínimas de integridade do documento."
+> **INFORMAÇÕES GERAIS**: `Preencher as informações IBS/CBS?*` (Sim; Não); `Data de Competência*`; caixa `Informar série e número da DPS`.
+> **EMITENTE DA NFS-E**: `Você irá emitir esta NFS-e como?*`: Prestador/Fornecedor (marcado); Tomador/Adquirente; Intermediário.
 
 A prestação das informações segue o mesmo fluxo de uma emissão normal, com algumas
 
@@ -1557,6 +3162,20 @@ opção “NFS-e Emitidas” no menu “Consultas” e localizar as notas emitid
 
 identificação abaixo (ícone com detalhe azul - ):
 
+<!-- figura e499f6ae208e -->
+
+> **[Figura, página 97, descrita em texto a partir da imagem]**
+>
+> Tela: Notas emitidas, com marcação de decisão administrativa/judicial
+>
+> Trilha: Home :: NFS-e :: Emitidas. Botão `+ Nova NFS-e`, atualizar, busca "Pesquisar pessoa física ou jurídica". Colunas `Emissão`, `Emitida para`, `Competência`, `Município Emissor`, `Preço Serviço`. Linhas (todas "Tomador e Intermediário não identificados"):
+> - 18/09/2025 | 01/2025 | 20,00
+> - 15/05/2025 | 05/2025 | 100.000,00
+> - 15/05/2025 | 05/2025 | 10.000.000,00
+> - 09/04/2025 | 04/2025 | 100.000,00
+>
+> Ícones de situação destacados em vermelho (três primeiras linhas), com a dica "NFS-e emitida via decisão administrativa/judicial".
+
 4.3.3. Cancelar NFS-e emitidas por decisão administrativa / judicial
 
 Para cancelar uma nota emitida pelo fluxo de decisão administrativa/judicial, deve-se acessar
@@ -1568,9 +3187,25 @@ No menu lateral da nota desejada, selecionar a opção “Cancelar NFS-e” conf
 
 <!-- página 98 -->
 
+<!-- figura 2ac26afe2e51 -->
+
+> **[Figura, página 98, descrita em texto a partir da imagem]**
+>
+> Tela: menu de ações de uma nota emitida
+>
+> Menu (botão de três pontos destacado): Visualizar; Substituir; Cancelar NFS-e; Download XML; Download DANFS-e. Coluna Município: Belo Horizonte/MG.
+
 Preencher as informações da janela aberta e clicar em “Cancelar NFS-e”. A nota cancelada terá
 
 seu status alterado conforme a tela abaixo:
+
+<!-- figura 0151d0fcc65b -->
+
+> **[Figura, página 98, descrita em texto a partir da imagem]**
+>
+> Tela: coluna Situação com nota marcada
+>
+> Colunas `Município`, `Valor (R$)`, `Situação`; linhas de Belo Horizonte/MG com 2.000,00; 5.000,00; 3.000,00; 5.000,00; 5.000,00; 5.000,00. Destacado em vermelho o ícone de situação com X na linha de 5.000,00 (a segunda).
 
 4.3.4. Substituir NFS-e emitida por decisão administrativa / judicial
 
@@ -1579,6 +3214,14 @@ Para substituir uma nota emitida por decisão administrativa/judicial, deve-se a
 “NFS-e Emitidas” no menu “Consultas” e identificar a nota que deseja substituir.
 
 No menu lateral, selecionar a opção “Substituir”:
+
+<!-- figura 758cdff72ec4 -->
+
+> **[Figura, página 98, descrita em texto a partir da imagem]**
+>
+> Tela: menu de ações com "Substituir" destacado
+>
+> Itens: Visualizar; `Substituir` (destacado em vermelho); Cancelar NFS-e; Download XML; Download DANFS-e. Colunas ao fundo: `Preço Serviço (R$)`, `Situação`.
 
 O sistema verificará se a nota selecionada pode ser substituída por outra emitida tanto pelo
 
@@ -1589,17 +3232,46 @@ possível, será exibida uma janela para que o emitente escolha qual fluxo desej
 
 <!-- página 99 -->
 
+<!-- figura 2855de828258 -->
+
+> **[Figura, página 99, descrita em texto a partir da imagem]**
+>
+> Tela: janela SUBSTITUIÇÃO DE NFS-E
+>
+> Aviso: "O Sistema Nacional da NFS-e identificou uma decisão administrativa/judicial cadastrada em favor do emitente da NFS-e selecionada no município de emissão e data de competência correspondente. Esta NFS-e pode ser substituída utilizando o fluxo de emissão normal o utilizando o fluxo de emissão por decisão administrativa/judicial."
+> "Selecione abaixo a opção desejada e clique em "Confirmar" para iniciar a substituição da NFS-e:"
+> - Emitir nova NFS-e em substituição à NFS-e selecionada
+> - Emitir nova NFS-e por decisão administrativa/judicial em substituição à NFS-e selecionada (marcada)
+>
+> Botões `Confirmar`, `Fechar`.
+
 Após selecionar o fluxo desejado e clicar em “Confirmar”, o sistema irá direcionar para o fluxo
 
 de emissão por substituição.
 
 5. Consultas NFS-e Emitidas
 
+<!-- figura f5e7c06b1282 -->
+
+> **[Figura, página 99, descrita em texto a partir da imagem]**
+>
+> Tela: menu de consultas com "NFS-e Emitidas" indicada
+>
+> Menu "Consultas:" `NFS-e Emitidas` (seta vermelha); NFS-e Recebidas; Rascunhos. "Tempo restante da sessão: 13:15".
+
 Ao clicar no ícone “NFS-e emitidas” no menu “Consultas”, o usuário consulta as NFS-e emitidas.
 
 Na tela serão exibidos alguns campos de cada uma das NFS-e (Emissão, Emitida para,
 
 Competência, Município Emissor, Preço Serviço (R$), Situação):
+
+<!-- figura 356522c14bcd -->
+
+> **[Figura, página 99, descrita em texto a partir da imagem]**
+>
+> Tela: Notas emitidas com menu de ações aberto
+>
+> Botão `+ Nova NFS-e`, atualizar, busca. Colunas `Emissão`, `Emitida para`, `Competência`, `Município Emissor`, `Preço S[...]`. Linhas (todas "Tomador e Intermediário não identificados"): 10/04/2025 (04/2025); 10/12/2024 (12/2024), três vezes, a última com 22.000,00. "Total de 4 registros". Menu: Visualizar; Substituir; Cancelar NFS-e; Download XML; Download DANFS-e.
 
 A partir da listagem das NFS-e emitidas o emitente pode filtrar as notas conforme filtros
 
@@ -1619,6 +3291,14 @@ cada uma das linhas:
 
 
 <!-- página 100 -->
+
+<!-- figura 53949a368722 -->
+
+> **[Figura, página 100, descrita em texto a partir da imagem]**
+>
+> Tela: menu de ações da NFS-e
+>
+> Itens: Visualizar; Substituir; Cancelar NFS-e; Download XML; Download DANFS-e.
 
 • Visualizar NFS-e (visualização no navegador do emitente em formato web);
 
@@ -1642,6 +3322,14 @@ nova NFS-e.
 
 5.1. Visualizar NFS-e e Eventos Vinculados
 
+<!-- figura c968dee27d12 -->
+
+> **[Figura, página 100, descrita em texto a partir da imagem]**
+>
+> Tela: menu de ações com "Visualizar" destacado
+>
+> Itens: `Visualizar` (caixa preta); Substituir; Cancelar NFS-e; Download XML; Download DANFS-e.
+
 Permite visualizar as informações da NFS-e, além da opção de download da mesma nos
 
 formatos HTML (Transformação do XML com XSLT), XML e PDF. A visualização retorna, além das
@@ -1650,10 +3338,39 @@ informações da NFS-e, também dos eventos vinculados à NFS-e. Estes últimos,
 
 somente no formato HTML (Transformação do XML com XSLT).
 
+<!-- figura 10659cbfab83 -->
+
+> **[Figura, página 100, descrita em texto a partir da imagem]**
+>
+> Tela: botões da visualização da NFS-e
+>
+> Botões: `+ Nova NFS-e`, `Voltar`, `<>` (XML), `PDF`, `Imprimir`, `NFS-e Emitidas`.
+
 
 <!-- página 101 -->
 
+<!-- figura b6e35bd5e8bd -->
+
+> **[Figura, página 101, descrita em texto a partir da imagem]**
+>
+> Tela: visualização da NFS-e (aba NFS-e)
+>
+> **Identificação da NFS-e**: Chave de acesso (dado de exemplo); Data de geração 22/07/2026 às 15:33:18-03:00; Versão 1.01; Chave de acesso da NFS-e substituída (dado de exemplo); Motivo da substituição (vazio).
+> **Identificação do DPS**: Número 434; Série 70000; Data de emissão 22/07/2026 às 15:33:18-03:00; Versão 1.01.
+> Abas: `NFS-e` (ativa), Pessoas, Serviço, Outros Tributos.
+> - **Emitente**: Razão Social; CNPJ; Inscrição Municipal: -; Situação Perante o Simples Nacional: Não Optante; Regime Especial de Tributação: Nenhum; Endereço do Estabelecimento/Domicílio (dado de exemplo), Cubatão/SP; Telefone (00)00000-0000; Email.
+> - **Tributação Municipal**: Tributação do ISSQN: 1 - Operação Tributável; País Resultado da Prestação de Serviço: -; Município de Incidência: Cubatão/SP; Tipo de Imunidade: -; Suspensão do ISSQN: -; Número processo suspensão: -; Benefício Municipal - BM: -; Valor do Serviço R$ 300,00; Desconto incondicionado R$ 0,00; Total Deduções/Reduções R$ 0,00; Total Benefício Municipal R$ 0,00; Base de Cálculo R$ 300,00; Alíquota 2,00 %; Valor do ISSQN R$ 6,00; Retenção: 1 - Não Retido.
+> - **Outras Informações**: Versão da Aplicação; Ambiente Gerador: 2 - Sefin Nacional NFS-e; Situação da NFS-e.
+
 5.2. Substituição de NFS-e
+
+<!-- figura 9565a48ebe0e -->
+
+> **[Figura, página 101, descrita em texto a partir da imagem]**
+>
+> Tela: menu de ações com "Substituir" destacado
+>
+> Itens: Visualizar; `Substituir` (caixa preta); Cancelar NFS-e; Download XML; Download DANFS-e.
 
 O processo de substituição de uma NFS-e é o processo de emissão de uma DPS com alteração
 
@@ -1664,6 +3381,14 @@ de acesso da NFS-e existente na nova DPS, para que o sistema entenda que este en
 trata de uma substituição de NFS-e e realize todas as validações necessárias para realizar a
 
 substituição da NFS-e original pela NFS-e substituta.
+
+<!-- figura bd7deec9719f -->
+
+> **[Figura, página 101, descrita em texto a partir da imagem]**
+>
+> Tela: seção SUBSTITUIÇÃO DE NFS-E
+>
+> Campos desabilitados: `Chave de acesso da NFS-e substituída` (dado de exemplo, com botão de abrir), `Data de competência`, `Valor do serviço` (R$).
 
 
 <!-- página 102 -->
@@ -1684,6 +3409,29 @@ da emissão da DPS. Ao final é exibido um comparativo entre as informações da
 
 NFS-e substituta, por exemplo:
 
+<!-- figura 34b11074f682 -->
+
+> **[Figura, página 102, descrita em texto a partir da imagem]**
+>
+> Tela: prévia comparativa na substituição
+>
+> PRÉVIA DOS VALORES DA NFS-E. Itens que mudaram aparecem em vermelho com ícone de alerta.
+>
+> | Grupo | Item | NFS-e original | NFS-e substituta | Destacado |
+> |---|---|---|---|---|
+> | ISSQN calculado | Serviço Prestado | R$ 300,00 | R$ 500,00 | sim |
+> | ISSQN calculado | Base de cálculo | R$ 300,00 | R$ 500,00 | sim |
+> | ISSQN calculado | Alíquota aplicada | 2,00% | 2,00% | não |
+> | ISSQN calculado | ISSQN | R$ 6,00 | R$ 10,00 | sim |
+> | Tributação federal | PIS - Débito Apuração Própria | R$ 0,30 | R$ 0,50 | sim |
+> | Tributação federal | COFINS - Débito Apuração Própria | R$ 0,30 | R$ 0,50 | sim |
+> | Tributação federal | Imposto de Renda Retido na Fonte (IRRF) | R$ 0,00 | R$ 0,00 | não |
+> | Tributação federal | Contribuições Sociais - Retidas | R$ 0,00 | R$ 0,00 | não |
+> | Tributação federal | Contribuição Previdenciária - Retida | R$ 0,00 | R$ 0,00 | não |
+> | Valor líquido da NFS-e | Serviço prestado | R$ 300,00 | R$ 500,00 | sim |
+> | Valor líquido da NFS-e | Valor total dos tributos retidos | R$ 0,00 | R$ 0,00 | não |
+> | Valor líquido da NFS-e | Valor líquido da NFS-e | R$ 300,00 | R$ 500,00 | sim |
+
 .
 
 Os parâmetros para a substituição de uma NFS-e são cadastradas pelo município vinculado à
@@ -1701,6 +3449,14 @@ devem ser encaminhadas ao próprio município:
 • Se é permitido alterar as informações dos não-emitentes na NFS-e substituta.
 
 5.3. Cancelamento de NFS-e e Solicitação de Cancelamento por Análise Fiscal
+
+<!-- figura 17d7cd4cb3fb -->
+
+> **[Figura, página 102, descrita em texto a partir da imagem]**
+>
+> Tela: menu de ações com "Cancelar NFS-e" destacado
+>
+> Itens: Visualizar; Substituir; `Cancelar NFS-e` (caixa preta); Download XML; Download DANFS-e.
 
 O processo de cancelamento de uma NFS-e realiza o cancelamento da NFS-e original através
 
@@ -1751,9 +3507,27 @@ Caso o cancelamento de NFS-e não seja possível conforme as regras para cancela
 
 definidas pelo município vinculado à emissão da NFS-e, o sistema exibirá uma mensagem de alerta:
 
+<!-- figura 928b6452e157 -->
+
+> **[Figura, página 104, descrita em texto a partir da imagem]**
+>
+> Tela: confirmação de análise fiscal para cancelamento
+>
+> "**Confirmação**: O município onde a NFS-e foi emitida não permite o cancelamento de NFS-e cuja data de emissão seja anterior a 60 dias atrás. Neste caso, a NFS-e poderá ser cancelada apenas mediante análise fiscal do município. Deseja solicitar uma análise fiscal?"
+>
+> Botões `SIM`, `NÃO`.
+
 Se a resposta for “SIM”, ele permite que esta ação para cancelamento se torne um evento de
 
 Solicitação para Cancelamento de NFS-e por Análise Fiscal.
+
+<!-- figura 66bcdafa36d5 -->
+
+> **[Figura, página 104, descrita em texto a partir da imagem]**
+>
+> Tela: SOLICITAÇÃO DE ANÁLISE FISCAL PARA CANCELAMENTO DE NFS-E
+>
+> `Chave de acesso` (desabilitada, dado de exemplo); link `Exibir detalhes da NFS-e`; `Motivo do cancelamento*` (lista, "Selecione..."); `Justificativa*` (texto). Botões `Solicitar Análise Fiscal`, `Fechar`.
 
 
 <!-- página 105 -->
@@ -1764,6 +3538,14 @@ Será exibida a tela abaixo, onde deverá ser selecionado o “Motivo do Cancela
 
 5.4. Download XML
 
+<!-- figura 3c92ce1573f1 -->
+
+> **[Figura, página 105, descrita em texto a partir da imagem]**
+>
+> Tela: menu de ações com "Cancelar NFS-e" destacado
+>
+> Itens: Visualizar; Substituir; `Cancelar NFS-e` (caixa preta); Download XML; Download DANFS-e.
+
 Para fazer o download do arquivo XML da NFS-e emitida, o emitente aciona o comando
 
 “Download XML” para manter uma cópia deste arquivo no seu ambiente computacional. O sistema
@@ -1771,6 +3553,14 @@ Para fazer o download do arquivo XML da NFS-e emitida, o emitente aciona o coman
 baixará o modelo XML com os dados preenchidos da NFS-e.
 
 5.5. Download DANFSe
+
+<!-- figura a95316aa551f -->
+
+> **[Figura, página 105, descrita em texto a partir da imagem]**
+>
+> Tela: NFS-e, menu de ações da nota
+>
+> Opções: Visualizar; Substituir; Cancelar NFS-e; Download XML; **Download DANFS-e** (destacado com caixa preta).
 
 Para fazer o download do arquivo PDF do DANFSe da NFS-e emitida, o emitente aciona o
 
@@ -1781,7 +3571,60 @@ computacional. O sistema baixará o modelo XML com os dados preenchidos da NFS-e
 
 <!-- página 106 -->
 
+<!-- figura 97faf1220d3e -->
+
+> **[Figura, página 106, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFSe v2.0 (exemplo sem validade jurídica)
+>
+> Blocos de cima para baixo, separados por linhas horizontais.
+>
+> **Cabeçalho**: logo NFS-e (esquerda); centro "DANFSe v2.0 / Documento Auxiliar da NFS-e / NFS-e SEM VALIDADE JURÍDICA" (última linha em vermelho); direita "Município: Rio de Janeiro - RJ", "Ambiente Gerador: 2", "Tipo de Ambiente: 2".
+>
+> **Identificação** (QR Code no alto à direita, com o texto "A autenticidade desta NFS-e pode ser verificada pela leitura deste código QR ou pela consulta da chave de acesso no portal nacional da NFS-e"):
+> - CHAVE DE ACESSO DA NFS-e: (dado de exemplo)
+> - NÚMERO DA NFS-e: 123 | COMPETÊNCIA DA NFS-e: 23/10/2026 | DATA E HORA DA EMISSÃO DA NFS-e: 23/10/2026 16:29:05
+> - NÚMERO DA DPS: 561 | SÉRIE DA DPS: 70000 | DATA E HORA DA EMISSÃO DA DPS: 23/10/2026 16:29:05
+> - EMITENTE DA NFS-e: Prestador | SITUAÇÃO DA NFS-e: NFS-e Gerada | FINALIDADE: NFS-e regular
+>
+> **PRESTADOR / FORNECEDOR**: CNPJ / CPF / NIF (dado de exemplo) | Indicador Municipal (Inscrição): - | Telefone: (11) 1234-5678; Nome / Nome Empresarial (empresa de teste) | Município / Sigla UF: Rio de Janeiro / RJ | Código IBGE / CEP: 33.04557 / 20.020-000; Endereço: AVENIDA ERASMO BRAGA, 11, CENTRO | E-mail (dado de exemplo); Simples Nacional na Data de Competência: Não optante | Regime de Apuração Tributária pelo SN: -
+>
+> **TOMADOR / ADQUIRENTE**: CNPJ / CPF / NIF (dado de exemplo) | Indicador Municipal (Inscrição): - | Telefone: -; Nome / Nome Empresarial (empresa de teste) | Município / Sigla UF: Rio de Janeiro / RJ | Código IBGE / CEP: 33.04557 / 20.020-000; Endereço: ERASMO BRAGA, 11, CENTRO | E-mail: -
+>
+> **DESTINATÁRIO DA OPERAÇÃO**: CNPJ / CPF / NIF (dado de exemplo) | Telefone: -; Nome / Nome Empresarial (empresa de teste) | Município / Sigla UF: Fortaleza / CE | Código IBGE / CEP: 23.04400 / 60.060-070; Endereço: R RUSSAS, 11, CENTRO | E-mail: -
+>
+> Faixa centralizada: "INTERMEDIÁRIO DA OPERAÇÃO NÃO IDENTIFICADO NA NFS-e".
+>
+> **SERVIÇO PRESTADO**: Código de Tributação Nacional/Municipal: 17.05.01 / 002 | Código da NBS: 1.1501.10.00 | Local da Prestação / Sigla UF / País: Belo Horizonte / MG / -; texto "Fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço."; Descrição do Serviço: teste
+>
+> **TRIBUTAÇÃO MUNICIPAL (ISSQN)**: Tipo de Tributação do ISSQN: Operação Tributável | Município / Sigla UF / País de Incidência do ISSQN: Fortaleza / CE / -; BC ISSQN: R$ 1.000,00 | Alíquota Aplicada: 3,00 % | Retenção do ISSQN: Retido pelo Tomador | ISSQN Apurado: R$ 30,00
+>
+> **TRIBUTAÇÃO FEDERAL (EXCETO CBS)**: IRRF: - | Contribuição Previdenciária - Retida: - | Contribuições Sociais - Retidas: -; PIS - Débito Apuração Própria: - | COFINS - Débito Apuração Própria: - | Descrição Contrib. Sociais - Retidas: -
+>
+> **TRIBUTAÇÃO IBS/CBS**: CST / cClassTrib: 000 / 000001 | Indicador de Operação / Código IBGE Incidência / Município Incidência / Sigla UF: 100401 / 2304400 / Fortaleza / CE; Exclusões e Reduções da Base de Cálculo: R$ 30,00 | Base de Cálculo Após Exclusões e Reduções: R$ 970,00 | Red. Alíquota IBS / Red. Alíquota CBS: - / - / - | Alíquota - IBS UF / IBS Mun: 0,10 % / 0,00 %; Alíq. Efetiva Municipal - IBS: 0,00 % | Valor Apurado Municipal - IBS: R$ 0,00 | Alíq. Efetiva Estadual - IBS: 0,10 % | Valor Apurado Estadual - IBS: R$ 0,97; Valor Total Apurado - IBS: R$ 0,97 | Alíquota - CBS: 0,90 % | Alíquota Efetiva - CBS: 0,90 % | Valor Total Apurado - CBS: R$ 8,73
+>
+> **VALOR TOTAL DA NFS-e**: VALOR DA OPERAÇÃO / SERVIÇO: R$ 1.000,00 | Desconto Incondicionado: - | Desconto Condicionado: -; Total das Retenções (ISSQN / Federais): R$ 30,00 | VALOR LÍQUIDO DA NFS-e: R$ 970,00 | Total do IBS/CBS: R$ 9,70 | VALOR LÍQUIDO DA NFS-e + IBS/CBS: R$ 970,00
+>
+> **INFORMAÇÕES COMPLEMENTARES**: "Totais aproximados dos Tributos cfe. Lei n° 12.741/2012: Federais: 0,01 %; Estaduais: 0,01 %; Municipais: 0,01 %;"
+
 6. Consulta NFS-e Recebidas
+
+<!-- figura 1aa2a9c4e4ef -->
+
+> **[Figura, página 106, descrita em texto a partir da imagem]**
+>
+> Tela: menu de consultas com "NFS-e Recebidas" indicada
+>
+> Menu "Consultas:" NFS-e Emitidas; `NFS-e Recebidas` (seta vermelha); Rascunhos. "Tempo restante da sessão: 13:15".
+
+<!-- figura 455376b34851 -->
+
+> **[Figura, página 106, descrita em texto a partir da imagem]**
+>
+> Tela: Notas recebidas com menu de ações
+>
+> Trilha: Home :: NFS-e :: Recebidas. Botão `+ Nova NFS-e`, atualizar, busca "Pesquisar por pessoa física ou jurídica". Colunas `Emissão`, `Emitida por` (CNPJ e nome, dado de exemplo, com selo "P"), `Competência`, `Preço S[...]`. Linhas: 27/06/25 10:36 (06/2025); 16/05/25 10:58 (02/2025); 16/05/25 10:53 (02/2025); 15/05/25 15:08 (01/2025, 100,00).
+> Menu: Visualizar; Download XML; Download DANFS-e; Confirmar; Rejeitar.
 
 Nesta página é possível realizar a consulta às NFS-e emitidas por outros usuários, onde o
 
@@ -1816,9 +3659,25 @@ gráfica da NFS-e com informações resumidas da nota) em formato PDF;
 
 6.1. Visualizar NFS-e recebida
 
+<!-- figura 6252faada230 -->
+
+> **[Figura, página 107, descrita em texto a partir da imagem]**
+>
+> Tela: menu de nota recebida, "Visualizar" destacado
+>
+> Itens: `Visualizar` (destacado); Download XML; Download DANFS-e; Confirmar; Rejeitar.
+
 Apresentará a NFS-e emitida por outro usuário para o CPF/CNPJ do usuário emitente logado.
 
 6.2. Download XML
+
+<!-- figura 79de910deff5 -->
+
+> **[Figura, página 107, descrita em texto a partir da imagem]**
+>
+> Tela: menu de nota recebida, "Visualizar" destacado
+>
+> Itens: `Visualizar` (destacado); Download XML; Download DANFS-e; Confirmar; Rejeitar.
 
 Para fazer o download do arquivo XML da NFS-e emitida o, emitente aciona o comando
 
@@ -1831,15 +3690,31 @@ baixará o modelo XML com os dados preenchidos da NFS-e.
 
 6.3. Download DANFSe
 
+<!-- figura 26c25f6ff14c -->
+
+> **[Figura, página 108, descrita em texto a partir da imagem]**
+>
+> Tela: menu de nota recebida, "Download DANFS-e" destacado
+>
+> Itens: Visualizar; Download XML; `Download DANFS-e` (destacado); Confirmar; Rejeitar.
+
 Para fazer o download do arquivo PDF do DANFSe da NFS-e emitida, o emitente aciona o
 
 comando “Download DANFS-e” para manter uma cópia deste arquivo no seu ambiente
 
-computacional. O sistema fará  download de um PDF com o DANFSe da NFS-e emitida para o
+computacional. O sistema fará download de um PDF com o DANFSe da NFS-e emitida para o
 
 usuário logado.
 
 6.4. Manifestação de NFS-e
+
+<!-- figura 30998ccea593 -->
+
+> **[Figura, página 108, descrita em texto a partir da imagem]**
+>
+> Tela: menu de nota recebida, "Visualizar" destacado
+>
+> Itens: `Visualizar` (destacado); Download XML; Download DANFS-e; Confirmar; Rejeitar.
 
 O emitente da NFS-e logado no sistema poderá manifestar-se a respeito de uma NFS-e que foi
 
@@ -1872,6 +3747,14 @@ e, que será processado, armazenado e vinculado à NFS-e correspondente.
 
 6.4.1. Confirmar uma NFS-e
 
+<!-- figura 4d05a0d606aa -->
+
+> **[Figura, página 109, descrita em texto a partir da imagem]**
+>
+> Tela: menu de nota recebida, "Confirmar" destacado
+>
+> Itens: Visualizar; Download XML; Download DANFS-e; `Confirmar` (destacado); Rejeitar.
+
 Ao consultar a área de Notas Recebidas, o usuário poderá acionar o comando “Confirmar” do
 
 menu disponibilizado caso reconheça a NFS-e emitida para ele como tomador/adquirente de serviço
@@ -1886,11 +3769,20 @@ Ao clicar em “Confirmar”, o sistema exibirá uma tela com um resumo da NFS-e
 
 conforme modelo abaixo:
 
+<!-- figura a669b1ad8b22 -->
+
+> **[Figura, página 109, descrita em texto a partir da imagem]**
+>
+> Tela: MANIFESTAÇÃO DE NFS-E (CONFIRMAÇÃO DO TOMADOR)
+>
+> Campos somente leitura: Chave de Acesso (dado de exemplo); Número da DPS 8; Série da DPS 50001; Número da NFS-e 6; Data da Geração 27/06/2025; Valor do Serviço R$ 0,20; Município de Emissão São Paulo/SP; Emitido para (dado de exemplo); Serviço prestado 01.02.01 - Programação.
+> Botões `Confirmar NFS-e`, `Fechar`.
+
 Caso o usuário reconheça a NFS-e emitida para ele, deve clicar no botão .
 
 6.4.2. Rejeitar uma NFS-e
 
-Ao consultar a área de Notas Recebidas, o usuário poderá acionar o comando “Rejeitar”  do
+Ao consultar a área de Notas Recebidas, o usuário poderá acionar o comando “Rejeitar” do
 
 menu disponibilizado caso reconheça a NFS-e emitida para ele como tomador/adquirente de serviço
 
@@ -1906,6 +3798,24 @@ vinculado à NFS-e correspondente.
 Ao clicar em “Rejeitar”, o sistema exibirá uma tela com um resumo da NFS-e emitida, conforme
 
 modelo abaixo:
+
+<!-- figura 73043cc131c8 -->
+
+> **[Figura, página 110, descrita em texto a partir da imagem]**
+>
+> Tela: MANIFESTAÇÃO DE NFS-E (REJEIÇÃO DO TOMADOR)
+>
+> Campos somente leitura: Chave de Acesso (dado de exemplo); Número da DPS 8; Série da DPS 50001; Número da NFS-e 6; Data da Geração 27/06/2025; Valor do Serviço R$ 0,20; Município de Emissão São Paulo/SP; Emitido para (dado de exemplo); Serviço prestado 01.02.01 - Programação.
+> `Motivo da Rejeição*` (campo cortado, com rolagem). Botões `Rejeitar NFS-e`, `Fechar`.
+
+<!-- figura 9ba6af6c5750 -->
+
+> **[Figura, página 110, descrita em texto a partir da imagem]**
+>
+> Tela: rejeição do tomador, parte inferior da janela
+>
+> MANIFESTAÇÃO DE NFS-E (REJEIÇÃO DO TOMADOR): Data da Geração 27/06/2025; Valor do Serviço R$ 0,20; Município São Paulo/SP; Emitido para (dado de exemplo); Serviço prestado 01.02.01 - Programação.; `Motivo da Rejeição*` (lista, "Selecione..."); `Justificativa*` (texto).
+> Botões `Rejeitar NFS-e`, `Fechar`.
 
 Deve-se selecionador no campo “Motivo da Rejeição” uma das opções:
 
@@ -1931,6 +3841,14 @@ Deve-se preencher também o campo da “Justificativa”.
 Após o preenchimento deve-se clicar no botão .
 
 7. Rascunho DPS
+
+<!-- figura 1711ceda1970 -->
+
+> **[Figura, página 111, descrita em texto a partir da imagem]**
+>
+> Tela: menu de consultas com "NFS-e Emitidas" indicada
+>
+> Menu "Consultas:" `NFS-e Emitidas` (seta vermelha); NFS-e Recebidas; Rascunhos. "Tempo restante da sessão: 13:15".
 
 Esta funcionalidade permite que o emitente possa concluir o preenchimento e enviar a DPS para
 
@@ -1962,6 +3880,14 @@ passo da tela abaixo.
 
 7.1. Editar DPS
 
+<!-- figura 2e2bb6d01d7b -->
+
+> **[Figura, página 112, descrita em texto a partir da imagem]**
+>
+> Tela: Rascunhos, "Editar" destacado
+>
+> Colunas `Atualização`, `Competência`, `Emitida para`, `Valor (R$)`, `Passo`. Linha: 16/05/25 11:10 | 06/05/2025 | Tomador e Intermediário não informados | 12,34. Menu: `Editar` (destacado), `Excluir`. "Total de 1 registro".
+
 A partir do registro do rascunho listado, o emitente pode continuar a edição da DPS acionando
 
 o comando “Editar”. O sistema irá retomar o preenchimento da DPS do passo em que o
@@ -1974,6 +3900,14 @@ passos para a emissão de NFS-e demonstradas neste documento de regras de negóc
 
 7.2. Excluir DPS
 
+<!-- figura 24629c10ef34 -->
+
+> **[Figura, página 112, descrita em texto a partir da imagem]**
+>
+> Tela: Rascunhos, "Excluir" destacado
+>
+> Colunas `Atualização`, `Competência`, `Emitida para`, `Valor (R$)`, `Passo`. Linha: 16/05/25 11:10 | 06/05/2025 | Tomador e Intermediário não informados | 12,34. Menu: `Editar`, `Excluir` (destacado). "Total de 1 registro".
+
 A partir do registro do rascunho listado, o emitente pode deletar fisicamente o rascunho
 
 acionando o comando “Excluir”.
@@ -1983,11 +3917,27 @@ acionando o comando “Excluir”.
 
 8. Serviços Favoritos
 
+<!-- figura 329e435902b6 -->
+
+> **[Figura, página 113, descrita em texto a partir da imagem]**
+>
+> Tela: menu do perfil com "Serviços Favoritos" indicado
+>
+> Menu: Meu perfil:; Procuração/Representação; Configurações; `Serviços Favoritos` (seta vermelha); Sair com segurança. Ao fundo, a Home do portal.
+
 Esta funcionalidade permite ao emitente gravar informações conforme tela abaixo para facilitar
 
 o preenchimento dos campos no passo 2 do Emissor Web. Estes registros servem também ao
 
 Emissor Móvel, que os utiliza para o preenchimento de informações na DPS simplificada.
+
+<!-- figura c49c47411ab3 -->
+
+> **[Figura, página 113, descrita em texto a partir da imagem]**
+>
+> Tela: lista de Serviços favoritos
+>
+> Botão `+ Novo Serviço Favorito`, atualizar, busca "Pesquisa por apelido e/ou descrição". Colunas `Código Serviço`, `Apelido`: 01.01.01.000 serviço de tecnologia; 07.02.01.000 obra.
 
 Ao clicar o botão , o sistema exibirá a tela para o preenchimento dos seguintes
 
@@ -2011,6 +3961,14 @@ dentre os valores cadastrados.
 
 4) Descrição do serviço.
 
+<!-- figura 29361ef9eeb2 -->
+
+> **[Figura, página 113, descrita em texto a partir da imagem]**
+>
+> Tela: Cadastrar serviço favorito
+>
+> Campos: `Municípios*` (Petrolina/PE, desabilitado); `Apelido*`; `Código de Tributação Nacional*` (lista); `Item da NBS correspondente ao serviço prestado` (lista); `Descrição do Serviço*` ("Total de caracteres: 0 / 2000"). Botões `Salvar`, `Cancelar`.
+
 Após o preenchimento de todos os campos, clicar em .
 
 
@@ -2019,6 +3977,14 @@ Após o preenchimento de todos os campos, clicar em .
 O serviço cadastrado será exibido na tela inicial, onde será possível editá-lo ou excluí-lo; ou,
 
 ainda, cadastrar um novo serviço favorito.
+
+<!-- figura d51ad7a71131 -->
+
+> **[Figura, página 114, descrita em texto a partir da imagem]**
+>
+> Tela: lista de Serviços favoritos após cadastro
+>
+> Aviso: "O serviço favorito foi cadastrado com sucesso". Botão `+ Novo Serviço Favorito` (destacado), botão de atualizar, busca "Pesquisa por apelido e/ou descrição". Colunas `Código Serviço`, `Apelido`; linha: 01.01.01.000, serviço de tecnologia. Menu da linha (destacado): `Editar`, `Excluir`. "Total de 1 registro".
 
 |  | Campo |  |  | Descrição |  |  | Tipo |  |  | Ocorrência |  |  | Ação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2051,6 +4017,14 @@ exigido o preenchimento de alguns parâmetros.
 
 9.1. Consulta usando a chave de acesso da NFS-e
 
+<!-- figura 6496ff9bf2dd -->
+
+> **[Figura, página 115, descrita em texto a partir da imagem]**
+>
+> Tela: Consulta Pública da NFS-e
+>
+> "Como deseja consultar?*": Por Chave de Acesso (marcada); Por Dados da DPS. Campos `Chave de acesso da NFS-e*`, `CPF/CNPJ do Emitente*`, `Série da DPS*`, `Número da DPS*`, `Município de emissão*` (os quatro últimos desabilitados). Caixa hCaptcha "Sou humano". Botões `Consultar`, `Limpar`. Rodapé com logotipos (Receita Federal, SEBRAE, CNM, ABRASF, SECEX).
+
 A chave de acesso da NFS-e serve como um “código de identificação” da nota fiscal,
 
 permitindo que os envolvidos no processo fiscal façam as suas consultas.
@@ -2064,6 +4038,17 @@ documento.
 Exemplo de uma Chave de Acesso e sua composição:
 
 31062001251235800000112230000000173023019580208160
+
+<!-- figura 01328b08d68b -->
+
+> **[Figura, página 115, descrita em texto a partir da imagem]**
+>
+> Tabela: composição da chave de acesso da NFS-e
+>
+> | | Código do Município | Ambiente gerador | Tipo Inscrição Federal | Inscrição Federal | Número da NFSe | Ano/Mês Emissão | Código Numérico | Dígito Verificador |
+> |---|---|---|---|---|---|---|---|---|
+> | Quantidade caracteres | 7 | 1 | 1 | 14 | 13 | 4 | 9 | 1 |
+> | Chave acesso exemplo | 3106200 | 1 | 2 | (dado de exemplo) | 2300000001730 | 2301 | 958020816 | 0 |
 
 • Código do Município: Código do município do endereço do emitente. Para consultar o
 
@@ -2093,6 +4078,15 @@ pelo sistema gerador da NFS-e.
 Deve-se preencher a chave de acesso, preencher o hCaptcha e clicar em .
 
 9.2. Consulta informando os dados da DPS
+
+<!-- figura 74b4f0856cc2 -->
+
+> **[Figura, página 116, descrita em texto a partir da imagem]**
+>
+> Tela: Consulta Pública da NFS-e com erro de HCaptcha
+>
+> Aviso: "Não foi possível validar o HCaptcha. Por favor, tente novamente clicando em "Sou humano"."
+> "Como deseja consultar?*": Por Chave de Acesso; Por Dados da DPS (marcada). Campos `Chave de acesso da NFS-e*` (desabilitado), `CPF/CNPJ do Emitente*`, `Série da DPS*`, `Número da DPS*`, `Município de emissão*`. hCaptcha "Sou humano"; botões `Consultar`, `Limpar`.
 
 A Declaração de Prestação de Serviço (DPS) é um documento de posse e responsabilidade do
 
@@ -2200,13 +4194,68 @@ poderá ser o acesso ao sistema por certificado digital.
 
 Ao final, o processo de primeiro acesso realizado é registrado na tabela de log do sistema.
 
+<!-- figura a7d1f97aa6fd -->
+
+> **[Figura, página 118, descrita em texto a partir da imagem]**
+>
+> Tela: Emissor Nacional - primeiro acesso, identificação por CPF
+>
+> **PRIMEIRO ACESSO - IDENTIFICAÇÃO**: "Para acessar o Sistema Nacional da NFS-e sem a utilização de um certificado digital é necessária a criação de uma senha pessoal. Preencha os campos ao lado para iniciar a criação desta senha. É necessário que você possua uma conta de e-mail válida para concluir este procedimento."
+> CPF (marcado) ou CNPJ; campos `CPF*`, `Data de nascimento*`; botão `Avançar`.
+
+<!-- figura 49d36885144a -->
+
+> **[Figura, página 118, descrita em texto a partir da imagem]**
+>
+> Tela: Emissor Nacional - primeiro acesso, identificação por CNPJ
+>
+> Mesmo texto de PRIMEIRO ACESSO - IDENTIFICAÇÃO (senha pessoal para quem não usa certificado digital; exige e-mail válido). CPF ou CNPJ (marcado); campos `CNPJ*`, `CPF do responsável*`, `Data de nascimento*`; botão `Avançar`.
+
 
 <!-- página 119 -->
 
+<!-- figura f7f45258a193 -->
 
+> **[Figura, página 119, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso, confirmação por recibos do IRPF
+>
+> **PRIMEIRO ACESSO - CONFIRMAÇÃO**: "Por favor informe os números de recibo do IRPF (sem os dígitos validadores) nos anos indicados. Estas informações são necessárias para aumentar a segurança deste procedimento, evitando que pessoas não autorizadas tenham acesso ao Sistema em seu nome."
+> Campos `Recibo IRPF 2018*`, `Recibo IRPF 2017*`; botão `Avançar`.
+
+<!-- figura e548a45cde1b -->
+
+> **[Figura, página 119, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso, confirmação por título de eleitor
+>
+> **PRIMEIRO ACESSO - CONFIRMAÇÃO**: "Por favor informe o número do seu título de eleitor. Esta informação é necessária para aumentar a segurança deste procedimento, evitando que pessoas não autorizadas tenham acesso ao Sistema em seu nome."
+> Campo `Título de Eleitor*`; botão `Avançar`.
+
+<!-- figura ce4241dbce63 -->
+
+> **[Figura, página 119, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso, e-mail e senha (regras de 6 a 10 caracteres)
+>
+> **PRIMEIRO ACESSO - CONFIRMAÇÃO**: "Informe ao lado um e-mail válido e defina uma senha de acesso.
+> A senha deve seguir as seguintes regras:
+> - Deve conter entre 6 e 10 caracteres;
+> - São permitidos números e letras;
+> - Maiúsculas e minúsculas são diferenciadas."
+> Campos `E-mail*`, `Repita o e-mail*`, `Senha*`, `Repita a senha*`; botão `Avançar`.
 
 
 <!-- página 120 -->
+
+<!-- figura 822c7c1168b2 -->
+
+> **[Figura, página 120, descrita em texto a partir da imagem]**
+>
+> Tela: primeiro acesso, código por e-mail
+>
+> **PRIMEIRO ACESSO - CONFIRMAÇÃO**: "Informe ao lado o código numérico de 6 posições que acabamos de enviar para o seu e-mail. Verifique sua caixa de entrada e também a área de spam. Caso nenhuma mensagem chegue nos próximos minutos, utilize a opção "Reenviar código"."
+> Campo `Código numérico*`; botões `Avançar`, `Reenviar código`.
 
 10.4. Recuperar senha do usuário
 
@@ -2218,6 +4267,23 @@ o usuário já poderá acionar a recuperação de senha desde o início, sem rea
 
 pois este fluxo já foi realizado. Segue abaixo as telas para melhor entendimento.
 
+<!-- figura 3e387aae7abd -->
+
+> **[Figura, página 120, descrita em texto a partir da imagem]**
+>
+> Tela: login do Emissor Nacional NFS-e
+>
+> **ACESSO COM USUÁRIO/SENHA**: `CPF/CNPJ`, `Senha`, botão `Entrar`, links `Fazer primeiro acesso`, `Esqueci a minha senha`. **ACESSO COM CERTIFICADO DIGITAL**: "Se você já possui certificado digital, clique na imagem abaixo"; link `Saiba como obter o certificado digital`.
+
+<!-- figura 95c486190a1c -->
+
+> **[Figura, página 120, descrita em texto a partir da imagem]**
+>
+> Tela: REDEFINIR SENHA - IDENTIFICAÇÃO
+>
+> "Preencha os campos ao lado para iniciar a criação desta senha. É necessário que você possua uma conta de e-mail válida para concluir este procedimento."
+> CPF (marcado) ou CNPJ; campos `CPF*`, `Data de nascimento*`; botão `Avançar`.
+
 
 <!-- página 121 -->
 
@@ -2228,6 +4294,17 @@ apresenta a tela a seguir para que o usuário opte por realizar o login com um C
 pelo sistema ou que possa realizar todo o processo de primeiro acesso, conforme telas do item
 
 “Realizar primeiro acesso ao Sistema Nacional NFS-e” deste documento.
+
+<!-- figura cf42595f20d0 -->
+
+> **[Figura, página 121, descrita em texto a partir da imagem]**
+>
+> Tela: aviso de login inexistente
+>
+> "**LOGIN INEXISTENTE**
+> Verificamos que não existe no Sistema Nacional da NFS-e um login/senha vinculado ao CPF/CNPJ informado.
+> Em caso de dúvidas, entre em contato com a prefeitura do município onde você reside."
+> Botões `Fazer login`, `Fazer primeiro acesso`.
 
 Durante os processos de primeiro acesso e recuperação de senha de usuário, a existência dos
 
@@ -2244,6 +4321,15 @@ ao sistema, o Sistema Nacional NFS-e exibe os e-mails cadastrados vinculados ao 
 para que o usuário possa escolher qual e-mail deseja que o sistema envie o link para redefinição
 
 de senha.
+
+<!-- figura 2b2949a1e4c2 -->
+
+> **[Figura, página 121, descrita em texto a partir da imagem]**
+>
+> Tela: REDEFINIR SENHA - CONFIRMAÇÃO
+>
+> "Os e-mails exibidos ao lado foram encontrados no Cadastro Nacional de Contribuintes (CNC) vinculados ao CPF/CNPJ informado. Selecione um deles e defina uma senha para continuar. Por segurança, apenas uma parte dos e-mails é exibida sendo que os asteriscos apresentados não correspondem à quantidade de caracteres ofuscados."
+> `Selecione um dos e-mails abaixo:*` (dois e-mails mascarados, dado de exemplo); campos `Senha*`, `Repita a senha*`; botão `Avançar`.
 
 Ao final, o processo de recuperação de senha realizada é registrado na tabela de log do sistema.
 
@@ -2290,6 +4376,14 @@ Ao final, o controle de acesso por usuário/senha realizado é registrado na tab
 
 sistema.
 
+<!-- figura cf2863980c30 -->
+
+> **[Figura, página 122, descrita em texto a partir da imagem]**
+>
+> Tela: login do Emissor Nacional NFS-e
+>
+> **ACESSO COM USUÁRIO/SENHA**: `CPF/CNPJ`, `Senha`, botão `Entrar`, links `Fazer primeiro acesso`, `Esqueci a minha senha`. **ACESSO COM CERTIFICADO DIGITAL**: "Se você já possui certificado digital, clique na imagem abaixo"; link `Saiba como obter o certificado digital`.
+
 10.6.2. Controle de Acesso por Certificado Digital
 
 O acesso por certificado digital disponibiliza as funcionalidades de consultas e emissão de NFS-
@@ -2302,6 +4396,14 @@ e do Sistema Nacional da NFS-e.
 Ao final, o controle de acesso por certificado digital realizado é registrado na tabela de log do
 
 sistema.
+
+<!-- figura 9ae9e5768c34 -->
+
+> **[Figura, página 123, descrita em texto a partir da imagem]**
+>
+> Tela: seleção de certificado no navegador
+>
+> "Selecione um certificado para se autenticar no hom.nfse.fazenda.gov.br:443". Colunas `Assunto` (tarjado), `Emissor` (Autoridade Certificador...), `Serial` (dois certificados). Botões `Informações do certificado`, `OK`, `Cancelar`. Ao fundo, o login do Emissor Nacional NFS-e.
 
 10.6.3. Controle de Acesso ao Sistema Nacional NFS-e via GOV.BR
 
@@ -2407,11 +4509,27 @@ do procurador (pessoa que receberá os poderes) e definir o período de vigênci
 
 <!-- página 125 -->
 
+<!-- figura f5dc477ee664 -->
+
+> **[Figura, página 125, descrita em texto a partir da imagem]**
+>
+> Tela: Minhas Autorizações de Acesso
+>
+> Título "Minhas Autorizações de Acesso"; botão `+ Nova Autorização` (destacado em vermelho). "Consulte nas abas abaixo as autorizações de acesso que você concedeu e recebeu de outras pessoas. Para conceder novas autorizações, pressione o botão + Nova Autorização."
+
 Após informar os dados do procurador e a vigência da procuração, o usuário deverá selecionar
 
 o serviço específico da NFS-e na relação de serviços disponíveis, conforme demonstrado na imagem
 
 a seguir. Concluída a seleção, basta confirmar e assinar eletronicamente a autorização.
+
+<!-- figura 79ff6ea6b79d -->
+
+> **[Figura, página 125, descrita em texto a partir da imagem]**
+>
+> Tela: Selecionar Serviços
+>
+> Busca "NFS-e"; item com caixa de marcação "NFS-e - Nota Fiscal de Serviços Eletrônica", Cód. 00233. Botões `Cancelar`, `Confirmar`.
 
 Uma vez concedida a procuração, o procurador poderá atuar em nome do outorgante (pessoa
 
@@ -2480,16 +4598,41 @@ exibidas no canto superior direito da tela, conforme ilustrado abaixo (também f
 
 regressivo com a informação do tempo restante da sessão que foi estabelecida).
 
+<!-- figura 7969b02c0192 -->
+
+> **[Figura, página 126, descrita em texto a partir da imagem]**
+>
+> Tela: barra de menu com usuário identificado
+>
+> Ícones de início, nova NFS-e, NFS-e e perfil; nome e CPF tarjados. "Tempo restante da sessão: 19:51".
+
 Para acessar a funcionalidade de representação, clique na seta localizada à direita da
 
 identificação do usuário. Em seguida, selecione a opção "Procuração/Representação" no menu de
 
 perfil, conforme demonstrado na imagem abaixo.
 
+<!-- figura 40ea88878a39 -->
+
+> **[Figura, página 126, descrita em texto a partir da imagem]**
+>
+> Tela: menu do perfil com "Procuração/Representação" destacado
+>
+> Menu: Meu perfil:; `Procuração/Representação` (destacado em vermelho); Configurações; Serviços Favoritos; Sair com segurança. Nome e CPF tarjados.
+
 
 <!-- página 127 -->
 
 Ao selecionar a opção "Procuração/Representação", será exibida a seguinte janela:
+
+<!-- figura f81efb25d49b -->
+
+> **[Figura, página 127, descrita em texto a partir da imagem]**
+>
+> Tela: janela PROCURAÇÃO/REPRESENTAÇÃO
+>
+> "Representar:" aviso: "Se você possui autorização para utilizar o Sistema Nacional da NFS-e em nome de outra pessoa física ou jurídica (através de procuração eletrônica ou representação legal), informe abaixo o CPF ou CNPJ e clique em "Representar"."
+> Campo `Informe o CPF/CNPJ que deseja representar:*` (destacado em vermelho); botão `Representar`; "Representações recentes:" (destacado em verde) com um nome e documento (dado de exemplo); botão `Cancelar`.
 
 No campo destacado em vermelho, o procurador ou representante deverá informar o CPF ou
 
@@ -2518,6 +4661,15 @@ exibirá uma mensagem de erro semelhante à apresentada abaixo:
 
 <!-- página 128 -->
 
+<!-- figura 216332c02ef2 -->
+
+> **[Figura, página 128, descrita em texto a partir da imagem]**
+>
+> Tela: Procuração/Representação sem procuração encontrada
+>
+> Aviso: "Não foi encontrada procuração para o CPF/CNPJ 99..." (restante tarjado). "Representar:" aviso: "Se você possui autorização para utilizar o Sistema Nacional da NFS-e em nome de outra pessoa física ou jurídica (através de procuração eletrônica ou representação legal), informe abaixo o CPF ou CNPJ e clique em "Representar"."
+> Campo `Informe o CPF/CNPJ que deseja representar:*`; botão `Representar`; "Representações recentes:" (dado de exemplo); botão `Cancelar`.
+
 Quando a representação for validada com sucesso, o sistema realizará automaticamente a
 
 alteração do perfil ativo.
@@ -2529,6 +4681,14 @@ No canto superior direito da tela serão exibidos:
 • a identificação do procurador ou representante que está realizando o acesso;
 
 • um aviso em destaque informando que o usuário está atuando em nome de terceiros.
+
+<!-- figura 512b952a2569 -->
+
+> **[Figura, página 128, descrita em texto a partir da imagem]**
+>
+> Tela: Portal Contribuinte representando outra pessoa
+>
+> Cabeçalho com nome do representado, CPF e "Representado por:" (dados de exemplo, tarjados em parte). Aviso: "Você está representando (dado de exemplo)". "Tempo restante da sessão: 19:43".
 
 A partir desse momento, o procurador ou representante poderá utilizar as funcionalidades
 

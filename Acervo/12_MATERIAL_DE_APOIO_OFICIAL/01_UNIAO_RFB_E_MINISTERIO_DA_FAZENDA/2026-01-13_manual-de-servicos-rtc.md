@@ -221,6 +221,14 @@ previamente autorizados podem representar outras pessoas.
 Utilize o serviço Minhas Autorizações de Acesso para gerenciar suas autorizações, podendo 
 consultar, aceitar, rejeitar ou conceder autorizações de acesso.
 
+<!-- figura f0ee5623fa6e -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Tela: menu da conta gov.br com "Representar"
+>
+> Nome e CPF (dado de exemplo). "Sua conta é nível Ouro". Seção "Representar": campo "Digite o CPF ou CNPJ", lista "Digite um perfil de representação", botão Representar.
+
 <!-- página 7 -->
 7
 Manual RTC
@@ -249,6 +257,14 @@ momento.
  
 Como conceder a Autorização de Acesso? 
 1. Entre no site da Receita Federal e clique na opção Serviços.
+
+<!-- figura d2ad7439c470 -->
+
+> **[Figura, página 7, descrita em texto a partir da imagem]**
+>
+> Tela: página inicial da Receita Federal (gov.br)
+>
+> Banner "Reforma Tributária do Consumo - Receita Federal disponibiliza versão de testes da CBS para adaptação à Reforma Tributária do Consumo". Botão Mais Notícias. Atalhos: **Serviços** (NOVO, Portal de Serviços Digitais, apontado por seta vermelha), e-CAC, Siscomex, e-Editais.
 
 <!-- página 8 -->
 8
@@ -290,6 +306,31 @@ dará acesso aos seguintes serviços:
  Consultar Ressarcimento de CBS 
  Consultar Transferências de CBS
 
+<!-- figura af91e527af12 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Tela: portal de serviços da Receita Federal, aba "Negócios"
+>
+> Abas: Cidadão, **Negócios**, Simples Nacional, MEI, Imóveis, Certidões e Validações. Ícones: Minhas Empresas e Negócios, eSocial, DCTFWeb, Minhas Dívidas e Pendências, Gerar DARF, Minhas Negociações de Dívidas, Meus Processos, Certidões Federais (CND).
+> "Serviços para Empresas e Equiparadas": cartões CNPJ e CAEPF, Declarações, Regimes Especiais, Pagamentos e Dívidas, Processos, **Controle de Acesso** (destacado por seta vermelha: "Permita que outras pessoas ou entidades tenham acesso a seus dados fiscais por meio de procurações ou compartilhamento"), cada um com botão Acessar.
+
+<!-- figura 1f24b05624a3 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Tela: Controle de Acesso
+>
+> "Permita que outras pessoas ou entidades tenham acesso a seus dados fiscais por meio de procurações ou compartilhamento." Ícones: Compartilhar Dados Fiscais; **Minhas Autorizações de Acesso** (destacado em caixa vermelha); Solicitar Procuração Digital Sem Gov.br. Link "Voltar".
+
+<!-- figura c49d87713cc6 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Tela: ícones do portal da CBS
+>
+> Três ícones com cadeado: "Minhas Apurações Assistidas de CBS", "Consultar Transferências de CBS", "Consultar Ressarcimentos de CBS".
+
 <!-- página 9 -->
 9
 Manual RTC
@@ -328,6 +369,14 @@ utilizada pela Administração Tributária é disponibilizada à sociedade, com 
 histórico de alterações. 
  
 A Calculadora, quando executada localmente, opera fora do ambiente da Administração
+
+<!-- figura c38293bec569 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Tela: Minhas Autorizações de Acesso (Portal de Serviços da Receita)
+>
+> Cabeçalho "Receita Federal, Serviços do Contribuinte", usuário "Fulano" (CPF mascarado XXX.XXX.XXX-XX). Botão **+ Nova Autorização**. Texto: "Consulte nas abas abaixo as autorizações de acesso que você concedeu e recebeu de outras pessoas. Para conceder novas autorizações, pressione o botão + Nova Autorização."
 
 <!-- página 10 -->
 10
@@ -456,6 +505,17 @@ inclusive para conferir se a integração foi implementada de acordo com a docum
  
 Para acessar o exemplo clique aqui ou utilize o QRCode abaixo:
 
+<!-- figura ad196d95db21 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Tela: calculadora "Regime Geral"
+>
+> "Calcule os tributos devidos nas operações de consumo de bens e serviços, obtenha e valide o XML correspondente."
+> - Operação de Consumo: Data do Fato Gerador (art. 10 da LC 214/25) 13/01/2026; Opções **Bem** / Serviço; Local da Operação (art. 11 da LC 214/25): UF RS, Município Porto Alegre; NCM 84253110, Descrição "Reatores nucleares, caldeiras, máquinas, aparelhos e instrumentos mecânicos, e suas partes; Talhas, cadernais e..."
+> - Tributação (Grupo Principal): Situação Tributária (CST) "200 - Alíquota reduzida"; Classificação Tributária (cClassTrib) "200031 - Fornecimento dos dispositivos de acessibilidade pró..."; Valor da Base de Cálculo R$ 10.000,00; Quantidade 1,00; Unidade de Medida: Unidade.
+> - Botões: Importar, Exportar, URL, QR Code, PDF, XML; Voltar, Limpar, **Calcular**.
+
 <!-- página 13 -->
 13
 Manual RTC
@@ -475,6 +535,21 @@ considerando o local da operação em Porto Alegre/RS e o valor da base de cálc
 Após clicar em Calcular, o simulador processa os dados e apresenta o resultado do cálculo de 
 forma estruturada, indicando, para cada tributo, a alíquota aplicável, o percentual de redução 
 legal, o valor devido e o total da operação; no caso exemplificado, o sistema retornou a aplicação
+
+<!-- figura 054eb69136c6 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Tela: calculadora, quadro "Resultado"
+>
+> | Tributo | Alíquota | Redução | Valor |
+> |---|---|---|---|
+> | CBS | 0,9% | 60% | R$ 36,00 |
+> | IBS Estadual | 0,1% | 60% | R$ 4,00 |
+> | IBS Municipal | 0% | 60% | R$ 0,00 |
+> | Total | - | - | R$ 40,00 |
+>
+> Coluna "Info" com ícone de detalhes em cada linha.
 
 <!-- página 14 -->
 14
@@ -510,6 +585,17 @@ Importar: carrega no simulador um arquivo previamente exportado, restaurando o c
 completo. Gera um endereço de acesso ao cenário, para compartilhamento do 
 preenchimento e do resultado e permitindo visualizar entradas e saídas exatamente como 
 registradas, o que facilita a reprodução de comportamento e a análise de falhas pelas
+
+<!-- figura 0729d2c9cd3d -->
+
+> **[Figura, página 14, descrita em texto a partir da imagem]**
+>
+> Tela: calculadora "Regime Geral" (ações destacadas)
+>
+> "Calcule os tributos devidos nas operações de consumo de bens e serviços, obtenha e valide o XML correspondente."
+> - Operação de Consumo: Data do Fato Gerador (art. 10 da LC 214/25) 13/01/2026; Opções **Bem** / Serviço; Local da Operação (art. 11 da LC 214/25): UF RS, Município Porto Alegre; NCM 84253110, Descrição "Reatores nucleares, caldeiras, máquinas, aparelhos e instrumentos mecânicos, e suas partes; Talhas, cadernais e..."
+> - Tributação (Grupo Principal): Situação Tributária (CST) "200 - Alíquota reduzida"; Classificação Tributária (cClassTrib) "200031 - Fornecimento dos dispositivos de acessibilidade pró..."; Valor da Base de Cálculo R$ 10.000,00; Quantidade 1,00; Unidade de Medida: Unidade.
+> - Destacados por caixa vermelha e seta: Importar, Exportar, URL, QR Code, PDF, XML.
 
 <!-- página 15 -->
 15
@@ -553,6 +639,23 @@ pelo motor de cálculo.
 No simulador, a memória de cálculo pode ser consultada por meio do ícone de informações 
 (“Info”) exibido ao lado de cada tributo no quadro de resultados, permitindo verificar o 
 detalhamento do cálculo e o fundamento utilizado para o valor apresentado.
+
+<!-- figura 64ba5ae85bef -->
+
+> **[Figura, página 16, descrita em texto a partir da imagem]**
+>
+> Tela: resultado do cálculo e memória de cálculo
+>
+> | Tributo | Alíquota | Redução | Valor |
+> |---|---|---|---|
+> | CBS | 0,9% | 60% | R$ 36,00 |
+> | IBS Estadual | 0,1% | 60% | R$ 4,00 |
+> | IBS Municipal | 0% | 60% | R$ 0,00 |
+> | Total | - | - | R$ 40,00 |
+>
+> O ícone de "Info" da CBS está destacado (caixa vermelha e seta). Janela "Informações sobre o Cálculo do Tributo":
+> "Memória de Cálculo: Operação de consumo com enquadramento legal em Art. 132, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 10000.00, com alíquota de 0.900000%, sendo que esse regime define uma redução de 60.000000% na alíquota."
+> Grupo Principal: Base de Cálculo R$ 10.000,00; Alíquota 0,9%; Redução 60%; Alíquota Efetiva 0,36%; Tributo Devido R$ 36,00. Botão Fechar.
 
 <!-- página 16 -->
 16
@@ -712,6 +815,14 @@ Saldo atualizado:  é igual ao Resultado da Apuração até a conclusão da apur
 conclusão da apuração, o Saldo é atualizado em casos de: novos débitos, redutores de débitos, 
 pagamentos ou compensação com crédito de outras apurações.
 
+<!-- figura c80f9564745d -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Tela: Apuração Assistida (CBS)
+>
+> Etapas: **Em andamento** (atual) → Período de ajuste → Concluída. Período da apuração: JAN/2026 (situação "Em andamento"). Chave: "Tem a intenção de solicitar ressarcimento de eventual saldo credor dessa apuração?" (Não). Cartões: Resultado da apuração R$ 4.446,89 C; Saldo atualizado R$ 4.446,89 C.
+
 <!-- página 20 -->
 20
 Manual RTC
@@ -745,6 +856,21 @@ débitos e, portanto, não haverá créditos apropriados.
 Redutores de créditos de CBS apropriados: valores estornados de crédito, previstos na na Lei 
 Complementar nº 214 de 2025. Exemplo: estorno de crédito apropriado caso o bem adquirido
 
+<!-- figura 9daf7b7a331d -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Tela: apuração assistida, aba "Resultado"
+>
+> | Conta | CBS |
+> |---|---|
+> | Débitos | R$ 4.200,00 D |
+> | Redutores de débitos | R$ 0,00 |
+> | Créditos de CBS apropriados | R$ 380,00 C |
+> | Redutores de créditos de CBS apropriados | R$ 0,00 |
+> | Pagamentos utilizados | R$ 3.820,00 C |
+> | Resultado da apuração | R$ 0,00 |
+
 <!-- página 21 -->
 21
 Manual RTC
@@ -772,6 +898,29 @@ geradores ocorridos em janeiro/2026, o Saldo Atualizado só conterá informaçõ
 25/02/2026. 
  
 Débitos: valores de CBS destacados nos DFe, processados após a conclusão da apuração.
+
+<!-- figura 773ea56b71cc -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Tela: apuração assistida, aba "Saldo Atualizado"
+>
+> Abas: Resultado, **Saldo Atualizado**, Eventos, Outras Informações.
+>
+> | Conta | CBS |
+> |---|---|
+> | Resultado da apuração até a conclusão | R$ 4.446,89 C |
+> | Registros posteriores à conclusão | R$ 0,00 |
+> | Débitos | R$ 0,00 |
+> | Redutores de débitos | R$ 0,00 |
+> | Redutores de créditos de CBS apropriados | R$ 0,00 |
+> | Pagamentos utilizados | R$ 0,00 |
+> | Desfazimento da utilização do pagamento antes da conclusão | R$ 0,00 |
+> | Pedido de ressarcimento | R$ 0,00 |
+> | Saldo credor enviado à apuração subsequente | R$ 0,00 |
+> | **Saldo atualizado** | **R$ 4.446,89 C** |
+>
+> Coluna "Ações" com ícones de consulta/visualização.
 
 <!-- página 22 -->
 22
@@ -849,6 +998,21 @@ exibidas, pois a Apuração Assistida ainda não tratará de cancelamento/devolu
 Pagamentos/Recolhimentos ou Split Payment não utilizados: nesse momento, essa conta não 
 terá informações a serem exibidas, pois não haverá pagamento de débitos.
 
+<!-- figura 1a4303eea079 -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Tela: apuração assistida, aba "Outras Informações"
+>
+> | Conta | CBS |
+> |---|---|
+> | Débitos aguardando processamento | R$ 0,00 |
+> | Créditos acumulados passíveis de apropriação | R$ 3.780,00 C |
+> | Créditos inapropriáveis | R$ 0,00 |
+> | Pagamentos não utilizados | R$ 0,00 |
+> | Recolhimentos não utilizados | R$ 0,00 |
+> | Splits não utilizados | R$ 0,00 |
+
 <!-- página 24 -->
 24
 Manual RTC
@@ -883,6 +1047,14 @@ Após acessar o atendimento digital:
 2. Selecione a opção Contribuinte; 
 3. Em seguida, clique em Atendimento CBS.
 
+<!-- figura 0f3230ad8462 -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Tela: menu "Contribuinte" do portal Tributação sobre Consumo (Beta)
+>
+> **Contribuinte** (destacado): Calcular Tributos sobre Consumo; Minhas Apurações Assistidas de CBS; Consultar Ressarcimentos de CBS; Consultar Transferências de CBS; Gerar Credencial de acesso para API; **Atendimento CBS** (destacado).
+
 <!-- página 25 -->
 25
 Manual RTC
@@ -906,6 +1078,14 @@ Para registrar um novo atendimento:
 3. Será exibido um modal informativo com orientações iniciais sobre o preenchimento do 
 formulário.
 
+<!-- figura 5a2b75afbd0d -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento digital da Receita Federal
+>
+> "Seja bem-vindo ao atendimento digital da Receita Federal do Brasil". Cartões: Criar uma solicitação (+); Consultar uma solicitação (lupa).
+
 <!-- página 26 -->
 26
 Manual RTC
@@ -920,6 +1100,14 @@ Preenchimento do Formulário
  
 Preencha todos os campos indicados no formulário e descreva sua dúvida de forma clara, 
 objetiva e detalhada.
+
+<!-- figura ac4081c49a43 -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento, passo 1 "Selecionar o serviço"
+>
+> Passos: 1 Selecionar o serviço, 2 Informar dados, 3 Enviar documentos. "Selecione o serviço para o qual deseja atendimento:" cartão **Atendimento CBS**.
 
 <!-- página 27 -->
 27
@@ -939,6 +1127,14 @@ Anexação de Arquivos
 Será possível anexar até 5 arquivos nas solicitações de atendimento. Os arquivos devem auxiliar na 
 identificação da dúvida ou amparar a análise da solicitação.
 
+<!-- figura b79baef6cb0e -->
+
+> **[Figura, página 27, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento, passo 2 "Informar dados"
+>
+> Solicitação 202600027175; Serviço: Atendimento CBS; Status: Rascunho. Identificação do requerente: CPF/CNPJ*, Nome*, Papel* (autopreenchidos pelo gov.br). Dados de contato: Email, DDD, Telefone. Comentários* ("Coloque aqui suas observações, sugestões ou reclamações"; limite de até 5000 caracteres). Botões Cancelar, Voltar, Avançar.
+
 <!-- página 28 -->
 28
 Manual RTC
@@ -952,6 +1148,14 @@ informações ou substituir anexos.
  
 Após a conferência, basta finalizar o envio da solicitação.
 
+<!-- figura 3e89385e9da8 -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento, passo 3 "Enviar documentos"
+>
+> Solicitação 202600027175, Atendimento CBS, Rascunho. "Anexe os arquivos solicitados": "Telas e documentos que possam detalhar a observação, sugestão ou reclamação. Tamanho máximo por arquivo: 5 MB. Formatos permitidos: .png, .jpg, .jpeg e .pdf." Enviar até 5 arquivos. Botões Cancelar, Voltar, Avançar.
+
 <!-- página 29 -->
 29
 Manual RTC
@@ -964,6 +1168,36 @@ Como Consultar uma Solicitação?
  
 Para acompanhar solicitações já registradas, clique na opção Consultar uma Solicitação. Será 
 exibida uma lista com todas as solicitações de atendimento cadastradas pelo contribuinte.
+
+<!-- figura 169e2e0933d2 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento, passo 4 "Revisar solicitação"
+>
+> Solicitação 202600027175, Atendimento CBS, Rascunho. "Revise as informações enviadas:" Conversa:
+> - "Aviso legal: Este atendimento será gravado e armazenado por tempo indeterminado pela Receita Federal e não tem efeitos de interpretação da norma (Lei nº 9.430/96 e Decreto nº 70.235/1972). Para fazer uma consulta sobre a interpretação de uma norma, acesse o e-CAC (https://www.gov.br/pt-br/servicos/formalizar-consulta-sobre-interpretacao-da-legislacao-tributaria)." 11/01/2026 00:56
+> - "Olá! Em que posso ajudar?" 11/01/2026 00:56
+> - Requerente (dado de exemplo): CPF/CNPJ, Nome, Papel, Email, DDD, Telefone (ocultos); Comentários: teste. 11/01/2026 01:08
+> - Arquivo enviado: "20250817 RTC Empresas Versão 2.pdf", 11/01/2026 01:11
+>
+> Botões Cancelar, Voltar, Enviar para análise.
+
+<!-- figura c9a69cec67ae -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: atendimento digital, "Consultar uma solicitação" destacado
+>
+> "Seja bem-vindo ao atendimento digital da Receita Federal do Brasil". Cartões: Criar uma solicitação; **Consultar uma solicitação** (caixa vermelha).
+
+<!-- figura e1254556c427 -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: Histórico de Atendimentos
+>
+> Colunas: Número do Atendimento, Data, Serviço, Situação, Ações. Linha: 202600027175 | 09/01/2026 | Atendimento CBS | Em atendimento. Exibir 5; 1-1 de 1 itens.
 
 <!-- página 30 -->
 30
@@ -1007,6 +1241,37 @@ A ferramenta não acessa nem disponibiliza dados sigilosos. O bot não possui ne
 com os sistemas da Receita Federal. As respostas são dadas baseadas exclusivamente nos 
 documentos inseridos na sua base de conhecimento, sem a utilização de informações externas.
 
+<!-- figura 0e78c7e8657f -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Tela: página inicial da Receita Federal com o assistente "Pergunta pro Leo"
+>
+> https://www.gov.br/receitafederal/pt-br, banner da Reforma Tributária do Consumo, atalhos Serviços, e-CAC, Siscomex, e-Editais. Seta vermelha aponta o ícone "PERGUNTA PRO LEO!".
+
 <!-- página 32 -->
 32
 Manual RTC
+
+<!-- figura 5aecf71df1e0 -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Tela: portal Tributação sobre Consumo com botão de conversa
+>
+> https://consumo.tributos.gov.br, "Acesse gov.br", ícones de serviços e "Serviços para Contribuintes". Seta vermelha aponta o botão verde de chat no canto inferior.
+
+<!-- figura ab9cb98ad470 -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Tela: Assistente Virtual da RTC
+>
+> "Olá! Que bom ter você aqui! Eu sou um robô, o Assistente Virtual da RTC.
+> Eu respondo perguntas sobre conceitos básicos da Reforma Tributária do Consumo (RTC).
+> Lembre-se de que a resposta:
+> 1. Será feita por Inteligência Artificial (IA) com base somente em nosso conhecimento próprio, que está em constante evolução.
+> 2. Pode conter erros, como toda resposta gerada por IA.
+> 3. Não possui efeito vinculante, nem substitui a legislação ou os entendimentos oficiais da Receita Federal.
+> A qualquer momento, escreva Início ou Recomeçar e a gente volta para esta mensagem, ok?"
+> "Escreva abaixo a sua pergunta."

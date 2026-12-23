@@ -32,6 +32,8 @@ ANEXO XXIII
 
 NOTA FISCAL DE PRODUTOR - MODELO 4
 
+> **[Imagem que a fonte não entrega: https://www3.sefaz.es.gov.br/legislacao/doc_asset/RICMS%20-%20Dec%201090-R/08%20-%20Anexos/23%2520-%2520ANEXO%2520XXIII_arquivos/image001.png (erro 404 em 22/12/2026)]** O modelo está só na imagem; consulte a publicação original.
+
 Redação original, efeitos até 15.10.13:
 
 ANEXO XXIII
@@ -39,5 +41,7 @@ ANEXO XXIII
 (a que se refere o art. 550 do RICMS/ES)
 
 NOTA FISCAL DE PRODUTOR - MODELO 4
+
+> **[Imagem que a fonte não entrega: https://www3.sefaz.es.gov.br/legislacao/doc_asset/RICMS%20-%20Dec%201090-R/08%20-%20Anexos/23%2520-%2520ANEXO%2520XXIII_arquivos/image002.png (erro 404 em 22/12/2026)]** O modelo está só na imagem; consulte a publicação original.
 
  | 

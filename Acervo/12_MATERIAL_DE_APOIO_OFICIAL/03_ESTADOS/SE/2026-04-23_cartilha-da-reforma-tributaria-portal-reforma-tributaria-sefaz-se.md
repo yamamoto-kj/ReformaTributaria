@@ -23,6 +23,14 @@ data_referencia: "2026-04-23 (PDF: data de criação)"
 
 # Cartilha da Reforma Tributária (Portal Reforma Tributária Sefaz-SE)
 
+<!-- figura 1e2d8b8a766b -->
+
+> **[Figura, página 1, descrita em texto a partir da imagem]**
+>
+> Texto: capa "Reforma Tributária – Linha do Tempo"
+>
+> REFORMA TRIBUTÁRIA – LINHA DO TEMPO. Secretaria de Estado da Fazenda, Sergipe, Governo do Estado. (Fundo com fotos decorativas.)
+
 <!-- página 1 -->
 REFORMA TRIBUTÁRIA
 LINHA DO TEMPO
@@ -131,6 +139,85 @@ Vedada a incidência cumulativa do
 Imposto Seletivo e do IPI.
 2
 Início da transição
+
+<!-- figura e124e2325f0f -->
+
+> **[Figura, página 3, descrita em texto a partir da imagem]**
+>
+> Diagrama: Linha do tempo da reforma, 2026 a 2030 (continua na página seguinte com 2031 a 2033)
+>
+> Uma linha vertical no centro da página liga, em ordem, caixas numeradas, alternadas à esquerda e à direita.
+>
+> **1 – 2026: Início da transição**
+>
+> - Caráter educativo e orientador, com foco em segurança jurídica e na redução de custos para os contribuintes;
+> - IBS começa com alíquota teste de 0,1% (estadual);
+> - CBS começa com alíquota teste de 0,9%;
+> - PIS e COFINS continuam existindo.
+>
+> **2 – 2027**
+>
+> - IBS continua com alíquota teste reduzida, agora dividida entre Estado e Município (0,05% + 0,05%);
+> - CBS passa a ser cobrada de forma efetiva, mas a alíquota será reduzida na mesma proporção da alíquota teste do IBS, totalizando uma diminuição de 0,1%;
+> - PIS e COFINS são extintos;
+> - IPI tem alíquota zerada, exceto para produtos com industrialização incentivada na Zona Franca de Manaus, preservando sua competitividade;
+> - Início da cobrança do Imposto Seletivo;
+> - Vedada a incidência cumulativa do Imposto Seletivo e do IPI.
+>
+> **3 – 2028**
+>
+> - Continuidade do modelo iniciado em 2027;
+> - IBS segue com alíquotas teste reduzidas (0,05% + 0,05%);
+> - CBS ainda reduzida na mesma proporção da alíquota teste do IBS (redução de 0,1%);
+> - Sistema novo já substitui grande parte do modelo anterior.
+>
+> **4 – 2029**
+>
+> - Início da substituição gradual do ICMS e do ISS;
+> - Redução de 10% nas alíquotas de ICMS e de ISS e, consequentemente, dos respectivos benefícios e incentivos fiscais ou financeiros;
+> - Aumento do IBS na mesma proporção;
+> - CBS plena.
+>
+> **5 – 2030**
+>
+> - Redução acumulada de 20% nas alíquotas de ICMS e de ISS e dos respectivos benefícios e incentivos fiscais ou financeiros;
+> - Novo aumento proporcional do IBS.
+
+<!-- figura e1c537a7a962 -->
+
+> **[Figura, página 4, descrita em texto a partir da imagem]**
+>
+> Diagrama: Linha do tempo da reforma, 2031 a 2033 (continuação da página anterior)
+>
+> **6 – 2031**
+>
+> - Redução acumulada de 30% nas alíquotas de ICMS e de ISS e dos respectivos benefícios e incentivos fiscais ou financeiros;
+> - IBS continua aumentando na mesma proporção.
+>
+> **7 – 2032**
+>
+> - Redução acumulada de 40% nas alíquotas de ICMS e ISS e dos respectivos benefícios e incentivos fiscais ou financeiros;
+> - IBS continua sendo ampliado na mesma proporção.
+>
+> **8 – 2033: Fim da transição**
+>
+> - ICMS e ISS são extintos;
+> - IBS passa a ser cobrado integralmente;
+> - CBS permanece como tributo federal sobre consumo;
+> - Novo sistema entra em funcionamento completo.
+>
+> Gráfico: Transição de cada tributo, ano a ano (2026 a 2033)
+>
+> Barras horizontais, uma por tributo, sobre um eixo de anos. Duas linhas vermelhas tracejadas marcam 2027 e 2033.
+>
+> | Tributo | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 em diante |
+> |---|---|---|---|---|---|---|---|---|
+> | IS | | Integral | Integral | Integral | Integral | Integral | Integral | Integral |
+> | CBS | Alíquota teste 0,9% | Integral | Integral | Integral | Integral | Integral | Integral | Integral |
+> | IBS | Alíquota teste 0,1% | Alíquota teste 0,1% | Alíquota teste 0,1% | 10% | 20% | 30% | 40% | Integral |
+> | PIS/Cofins | em vigor (barra que se apaga até 2027) | Extinto | Extinto | Extinto | Extinto | Extinto | Extinto | Extinto |
+> | IPI | em vigor (barra que se apaga até 2027) | Alíquota zerada, exceto para produtos com industrialização incentivada na ZFM | idem | idem | idem | idem | idem | idem |
+> | ICMS e ISS | em vigor (barra cheia, sem percentual escrito) | em vigor (sem percentual escrito) | em vigor (sem percentual escrito) | 90% | 80% | 70% | 60% | Extinto |
 
 <!-- página 4 -->
 7

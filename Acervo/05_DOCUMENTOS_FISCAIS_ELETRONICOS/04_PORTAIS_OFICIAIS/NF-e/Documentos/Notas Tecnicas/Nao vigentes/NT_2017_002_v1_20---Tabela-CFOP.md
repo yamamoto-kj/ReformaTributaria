@@ -1,11 +1,11 @@
 # NT_2017_002_v1_20---Tabela-CFOP
 
-> Conversão automática do PDF original `NT_2017_002_v1_20---Tabela-CFOP.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT_2017_002_v1_20---Tabela-CFOP.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Nota Fiscal Eletrônica  Nota Técnica 2017.002
+Projeto Nota Fiscal Eletrônica Nota Técnica 2017.002
 
 Implementa nova Tabela CFOP
 
@@ -36,7 +36,7 @@ Histórico de Alterações / Cronograma ........................................
 
 4.2 CFOP incluídos ................................................................................................................ 14
 
-5      ANEXO II - Ajuste SINIEF 07/19 - Inclusões de CFOP com as respectivas notas explicativas.15
+5 ANEXO II - Ajuste SINIEF 07/19 - Inclusões de CFOP com as respectivas notas explicativas.15
 
 Página 2 / 16
 
@@ -64,16 +64,16 @@ Projeto Nota Fiscal Eletrônica NT 2017.002
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
 |  | 1.20 |  |  |  |  Insere novos registros na Tabela CFOP e respectivas Notas |  |  |  |  |  | 23/04/2019 |  |  | 01/05/2019 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | Explicativas, por meio do Ajuste SINIEF 7/19 |  |  |  |  |  |  |  |  |  |
-| 1.10 | 1.10 |  |  |  Esta versão informa a inclusão dos CFOP e alteração das Notas |  |  |  |  |  | Entre 28/08/2018 e 01/09/2018 | Entre |  | 01/09/2018 | 01/09/2018 |  |
+|  | 1.10 |  |  |  Esta versão informa a inclusão dos CFOP e alteração das Notas |  |  |  |  |  |  | Entre |  |  | 01/09/2018 |  |
 |  |  |  |  | Explicativas de alguns já existentes, por meio do Ajuste SINIEF |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  | 28/08/2018 e |  |  |  |  |
 |  |  |  |  | 11/18. |  |  |  |  |  |  |  |  |  |  |  |
@@ -105,19 +105,19 @@ Esta edição insere novos registros e indicadores na Tabela CFOP publicada no P
 
 2.1 Regras de Validação Alteradas
 
-Seguem as alterações relativas às Regras de Validação.   Grupo L. Item / Combustível
+Seguem as alterações relativas às Regras de Validação. Grupo L. Item / Combustível
 
 |  | Campo- |  | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Seq |  |  |  |  |  |  |  |
-| LA01-20 55/65 Obrigatória a informação do grupo de combustível para os CFOP Facul 660 Rej. Rejeição: CFOP de Combustível e constantes na Tabela CFOP, indComb=1 ou 2. (NT 2012/003) não informado grupo de combustível Observação: Para a NFC-e, a regra de validação é opcional, a critério [nItem:nnn] da UF. Exceção: Para a NFC-e, a regra de validação não se aplica, em produção, para Nota Fiscal com Data de Emissão anterior a 01/01/2016. | LA01-20 |  |  |  |  |  |  |  |
+| 55/65 Obrigatória a informação do grupo de combustível para os CFOP constantes na Tabela CFOP, indComb=1 ou 2. (NT 2012/003) Observação: Para a NFC-e, a regra de validação é opcional, a critério da UF. Exceção: Para a NFC-e, a regra de validação não se aplica, em produção, para Nota Fiscal com Data de Emissão anterior a 01/01/2016. Facul 660 Rej. Rejeição: CFOP de Combustível e não informado grupo de combustível [nItem:nnn] | LA01-20 |  |  |  |  |  |  |  |
 
 Grupo N. Item / Tributo: ICMS
 
 |  | Campo- |  |  | Model |  | Regra de Validação |  | Aplic |  | Msg |  | Efeit |  | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Seq |  |  | o |  |  |  | . |  |  |  | o |  |  |
-| N12-70 55 Operação com Não Contribuinte (indIEDest=9) e CST difere da Obri 508 Rej. Rejeição: CST incompatível na relação abaixo: g operação com Não Contribuinte - 00-Tributada integralmente; [nItem:999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N12-70 55 Operação com Não Contribuinte (indIEDest=9) e CST difere da relação abaixo: - 00-Tributada integralmente; Obri g 508 Rej. Rejeição: CST incompatível na operação com Não Contribuinte [nItem:999] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 5 / 16
 
@@ -143,7 +143,7 @@ Facu
 
 l.
 
-- Operação Interestadual de Saída (idDest=2 e tpNF=1); - Origem da mercadoria = 1, 2, 3 ou 8; - CST de ICMS = 00, 10, 20, 70 ou 90; - Data de Emissão igual ou superior a 01/01/2013; - Valor alíquota do ICMS  maior do que “4.00” (4 por cento). Exceção 0: Para as NF-e com Data de Emissão anterior a 01/07/2016, a regra de validação acima não se aplica para destinatário Não Contribuinte (tag:dest/indIEDest=9). Exceção 1: A regra acima não se aplica para as operações de Devolução (finNFe=4). Exceção 2: A regra de validação acima não se aplica para as operações com CFOP de Retorno de Mercadorias (Tabela CFOP, indRetor=1). Exceção 3: A regra de validação acima não se aplica na venda de veículos novos (grupo “veicProd”) se existir ao menos um item de Venda direta para grandes consumidores (tpOp=3), ou de Faturamento direto para consumidor final (tpOp=2). Exceção 4: Para as NF-e com Data de Emissão anterior a 01/07/2016, mesmo que informada a IE do destinatário, a regra de validação acima não se aplica para as operações com os CFOP 6107, 6108 (Não Contribuinte). Exceção 5: A regra de validação acima não se aplica para a NF Complementar (finNFe=2) quando: - Se referenciada uma NF-e, a NF-e referenciada tem a Data de Emissão anterior a 01/01/13; - Se referenciada uma NF modelo 1, a Data de Emissão é anterior a 1301 (tag refNF/AAMM). Exceção 6: Para as NF-e com Data de Emissão anterior a 01/07/2016, mesmo que informada a IE do destinatário, a regra de validação acima não se aplica para as operações com o CFOP 6.929 - Lançamento relativo a operação registrada em Cupom Fiscal (NT 2013/004).
+- Operação Interestadual de Saída (idDest=2 e tpNF=1); - Origem da mercadoria = 1, 2, 3 ou 8; - CST de ICMS = 00, 10, 20, 70 ou 90; - Data de Emissão igual ou superior a 01/01/2013; - Valor alíquota do ICMS maior do que “4.00” (4 por cento). Exceção 0: Para as NF-e com Data de Emissão anterior a 01/07/2016, a regra de validação acima não se aplica para destinatário Não Contribuinte (tag:dest/indIEDest=9). Exceção 1: A regra acima não se aplica para as operações de Devolução (finNFe=4). Exceção 2: A regra de validação acima não se aplica para as operações com CFOP de Retorno de Mercadorias (Tabela CFOP, indRetor=1). Exceção 3: A regra de validação acima não se aplica na venda de veículos novos (grupo “veicProd”) se existir ao menos um item de Venda direta para grandes consumidores (tpOp=3), ou de Faturamento direto para consumidor final (tpOp=2). Exceção 4: Para as NF-e com Data de Emissão anterior a 01/07/2016, mesmo que informada a IE do destinatário, a regra de validação acima não se aplica para as operações com os CFOP 6107, 6108 (Não Contribuinte). Exceção 5: A regra de validação acima não se aplica para a NF Complementar (finNFe=2) quando: - Se referenciada uma NF-e, a NF-e referenciada tem a Data de Emissão anterior a 01/01/13; - Se referenciada uma NF modelo 1, a Data de Emissão é anterior a 1301 (tag refNF/AAMM). Exceção 6: Para as NF-e com Data de Emissão anterior a 01/07/2016, mesmo que informada a IE do destinatário, a regra de validação acima não se aplica para as operações com o CFOP 6.929 - Lançamento relativo a operação registrada em Cupom Fiscal (NT 2013/004).
 
 Página 7 / 16
 
@@ -174,7 +174,7 @@ Grupo NA. Item / Tributo: ICMS para a UF de Destino
 |  | Campo- |  |  | Model |  | Regra de Validação | Aplic. | Msg |  | Efeit |  | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Seq |  |  | o |  |  |  |  |  | o |  |  |
-| NA01-20 55 Não informado grupo de ICMS para a UF de Destino Obrig 694 Rej. Rejeição: Não informado o grupo de (tag:ICMSUFDest): . ICMS para a UF de destino - Operação Interestadual (idDest=2) e [nItem:999] - Operação com Consumidor Final (indFinal=1) e - Operação com Não Contribuinte (indIEDest=9) e - Não é operação de prestação de serviços (não existe tag “ISSQN”). Exceção 1: Esse grupo não deve ser exigido se o Grupo de Partilha do ICMS (campo ICMSPart) estiver preenchido. Exceção 2: A regra de validação não se aplica, em produção, para Nota Fiscal com data de emissão anterior a 01/07/2016. Exceção 3: A regra de validação não se aplica para Devolução de Mercadoria (finNFe=4) que referencie Nota Fiscal com chave de acesso anterior a 2016. Exceção 4: A regra de validação acima não se aplica para as operações com CFOP de Retorno de Mercadorias (Tabela CFOP, indRetor=1). Exceção 5: A regra de validação acima não se aplica nas NF-e de entrada (tpNF=0). Exceção 6: A regra de validação acima não se aplica nas operações com combustíveis (tag:comb) derivados de petróleo: código ANP diferente de: 820101001, 820101010, 810102001, 810102004, 810102002, 810102003, 810101002, 810101001, 810101003, 220101003, 220101004, 220101002, 220101001, 220101005, 220101006, 560101001. Exceção 7: A regra de validação acima não se aplica se informada UF do local de entrega (tag: entrega/UF) igual à UF do emitente (tag: emit/enderEmit/UF). Exceção 8: A regra de validação acima não se aplica para as operações com CFOP de Remessa de Mercadoria (Tabela CFOP, indRemes=1). Exceção 9: A regra de validação acima não se aplica para os CFOP: - 6.552 - Transferência de bem do ativo imobilizado; - 6.922 - |  |  |  |  |  |  |  |  |  |  |  |  |
+| NA01-20 55 Não informado grupo de ICMS para a UF de Destino (tag:ICMSUFDest): - Operação Interestadual (idDest=2) e - Operação com Consumidor Final (indFinal=1) e - Operação com Não Contribuinte (indIEDest=9) e - Não é operação de prestação de serviços (não existe tag “ISSQN”). Exceção 1: Esse grupo não deve ser exigido se o Grupo de Partilha do ICMS (campo ICMSPart) estiver preenchido. Exceção 2: A regra de validação não se aplica, em produção, para Nota Fiscal com data de emissão anterior a 01/07/2016. Exceção 3: A regra de validação não se aplica para Devolução de Mercadoria (finNFe=4) que referencie Nota Fiscal com chave de acesso anterior a 2016. Exceção 4: A regra de validação acima não se aplica para as operações com CFOP de Retorno de Mercadorias (Tabela CFOP, indRetor=1). Exceção 5: A regra de validação acima não se aplica nas NF-e de entrada (tpNF=0). Exceção 6: A regra de validação acima não se aplica nas operações com combustíveis (tag:comb) derivados de petróleo: código ANP diferente de: 820101001, 820101010, 810102001, 810102004, 810102002, 810102003, 810101002, 810101001, 810101003, 220101003, 220101004, 220101002, 220101001, 220101005, 220101006, 560101001. Exceção 7: A regra de validação acima não se aplica se informada UF do local de entrega (tag: entrega/UF) igual à UF do emitente (tag: emit/enderEmit/UF). Exceção 8: A regra de validação acima não se aplica para as operações com CFOP de Remessa de Mercadoria (Tabela CFOP, indRemes=1). Exceção 9: A regra de validação acima não se aplica para os CFOP: - 6.552 - Transferência de bem do ativo imobilizado; - 6.922 - Obrig . 694 Rej. Rejeição: Não informado o grupo de ICMS para a UF de destino [nItem:999] |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Página 9 / 16
 
@@ -203,7 +203,7 @@ Grupo X. Transporte da NF-e
 |  | Campo- |  |  | Model |  | Regra de Validação |  | Aplic |  | Msg |  | Efeit |  | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Seq |  |  | o |  |  |  | . |  |  |  | o |  |  |
-| X04-10 55 Obrigatória a informação de identificação do Transportador para os Facu 362 Rej. Rejeição: Venda de combustível CFOP de venda de combustível (tag: CNPJ/CPF, id:X04/X05) com esta l sem informação do obrigatoriedade na Tabela CFOP, indComb=2. Transportador Exceção 1: A regra de validação acima se aplica somente para a Nota Fiscal com Finalidade de Emissão normal (tag:finNFe=1); Exceção 2: A regra de validação acima se aplica somente para os Códigos de Produto ANP relacionados no Anexo XI.02 do MOC; Exceção 3: A regra de validação acima não se aplica se for informada a UF do Transportador no exterior (tag:transporta/UF=”EX”, id:X10) Observação: Nos casos em que não houver circulação física de mercadoria, os dados do transportador poderão ser preenchidos com o CNPJ do próprio emitente do documento fiscal. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| X04-10 55 Obrigatória a informação de identificação do Transportador para os CFOP de venda de combustível (tag: CNPJ/CPF, id:X04/X05) com esta obrigatoriedade na Tabela CFOP, indComb=2. Exceção 1: A regra de validação acima se aplica somente para a Nota Fiscal com Finalidade de Emissão normal (tag:finNFe=1); Exceção 2: A regra de validação acima se aplica somente para os Códigos de Produto ANP relacionados no Anexo XI.02 do MOC; Exceção 3: A regra de validação acima não se aplica se for informada a UF do Transportador no exterior (tag:transporta/UF=”EX”, id:X10) Observação: Nos casos em que não houver circulação física de mercadoria, os dados do transportador poderão ser preenchidos com o CNPJ do próprio emitente do documento fiscal. Facu l 362 Rej. Rejeição: Venda de combustível sem informação do Transportador |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 3 Novos registros na Tabela CFOP
 
@@ -224,7 +224,7 @@ Projeto Nota Fiscal Eletrônica NT 2017.002
 
 A Tabela de CFOP publicada no Portal da NF-e mantém controles por CFOP para os indicadores abaixo, conforme consta na NT 2015.002:
 
-● Indicador de CFOP que pode ser utilizado na NF-e (indNFe=1); ● Indicador de CFOP de comunicação (indComunica=1); ● Indicador de CFOP de transporte (indTransp=1); ● Indicador de CFOP de devolução (indDevol=1);   Nesta NT está sendo eliminado o “Anexo III – CFOP Específicos”, constante no MOC, e a ampliação deste “Anexo III – CFOP Específicos”, constante na NT 2015.003.  Para suprir a necessidade de controle sobre os CFOP, foram incluídos novos indicadores na Tabela de CFOP, alterando as RV que citavam os anexos eliminados.  Os novos indicadores vinculados ao CFOP são:
+● Indicador de CFOP que pode ser utilizado na NF-e (indNFe=1); ● Indicador de CFOP de comunicação (indComunica=1); ● Indicador de CFOP de transporte (indTransp=1); ● Indicador de CFOP de devolução (indDevol=1); Nesta NT está sendo eliminado o “Anexo III – CFOP Específicos”, constante no MOC, e a ampliação deste “Anexo III – CFOP Específicos”, constante na NT 2015.003. Para suprir a necessidade de controle sobre os CFOP, foram incluídos novos indicadores na Tabela de CFOP, alterando as RV que citavam os anexos eliminados. Os novos indicadores vinculados ao CFOP são:
 
 ● Indicador de CFOP de retorno de mercadorias (indRetor=1); ● Indicador de CFOP de anulação de valor (indAnula=1); ● Indicador de CFOP de remessa de mercadorias (indRemes=1). ● Indicador de CFOP de combustível sem informação de transporte obrigatória (indComb=1). ● Indicador de CFOP de combustível com informação de transporte obrigatória (indComb=2).
 
@@ -303,10 +303,14 @@ Classificam-se neste código as exportações das mercadorias cuja operação an
 
 5 ANEXO II - Ajuste SINIEF 07/19 - Inclusões de CFOP com as respectivas Notas Explicativas
 
+“1.215 – Devolução de fornecimento de produção do estabelecimento de ato cooperativo
+
 | Classificam-se neste código as devoluções de fornecimentos de produtos industrializados ou produzidos pelo próprio estabelecimento |  |
 | --- | --- |
 | de cooperativa destinados a seus cooperados ou a estabelecimento de outra cooperativa, cujas saídas tenham sido classificadas no |  |
 | código 5.159 – Fornecimento de produção do estabelecimento de ato cooperativo. |  |
+
+1.216 – Devolução de fornecimento de mercadoria adquirida ou recebida de terceiros de ato cooperativo
 
 | Classificam-se neste código as devoluções de fornecimentos de mercadorias adquiridas ou recebidas de terceiros, que não tenham sido |  |
 | --- | --- |
@@ -314,10 +318,14 @@ Classificam-se neste código as exportações das mercadorias cuja operação an
 | cooperativa, cujas saídas tenham sido classificadas no código 5.160 – Fornecimento de mercadoria adquirida ou recebida de terceiros |  |
 | de ato cooperativo.”; |  |
 
+“2.215 – Devolução de fornecimento de produção do estabelecimento de ato cooperativo
+
 | Classificam-se neste código as devoluções de fornecimentos de produtos industrializados ou produzidos pelo próprio estabelecimento |  |
 | --- | --- |
 | de cooperativa destinados a seus cooperados ou a estabelecimento de outra cooperativa, cujas saídas tenham sido classificadas no |  |
 | código 6.159 – Fornecimento de produção do estabelecimento de ato cooperativo. |  |
+
+2.216 – Devolução de fornecimento de mercadoria adquirida ou recebida de terceiros de ato cooperativo
 
 Página 15 / 16
 
@@ -326,6 +334,6 @@ Página 15 / 16
 
 Projeto Nota Fiscal Eletrônica NT 2017.002
 
-Classificam-se neste código as devoluções de fornecimentos de mercadorias adquiridas ou recebidas de terceiros, que não tenham sido objeto de qualquer processo industrial no estabelecimento de cooperativa, destinados a seus cooperados ou a estabelecimento de outra cooperativa, cujas saídas tenham sido classificadas no código 6.160 – Fornecimento de mercadoria adquirida ou recebida de terceiros de ato cooperativo.”;  “5.216 – Devolução de entrada decorrente do fornecimento de produto ou mercadoria de ato cooperativo  Classificam-se neste código as devoluções de entradas decorrentes de fornecimento de produtos ou mercadorias por estabelecimento de cooperativa destinados a seus cooperados ou a estabelecimento de outra cooperativa, cujo fornecimento tenha sido classificado no código 1.159 – Entrada decorrente do fornecimento de produto ou mercadoria de ato cooperativo.”;  “6.216 – Devolução de entrada decorrente do fornecimento de produto ou mercadoria de ato cooperativo  Classificam-se neste código as devoluções de entradas decorrentes de fornecimento de produtos ou mercadorias por estabelecimento de cooperativa destinados a seus cooperados ou a estabelecimento de outra cooperativa, cujo fornecimento tenha sido classificado no código 2.159 – Entrada decorrente do fornecimento de produto ou mercadoria de ato cooperativo.”.
+Classificam-se neste código as devoluções de fornecimentos de mercadorias adquiridas ou recebidas de terceiros, que não tenham sido objeto de qualquer processo industrial no estabelecimento de cooperativa, destinados a seus cooperados ou a estabelecimento de outra cooperativa, cujas saídas tenham sido classificadas no código 6.160 – Fornecimento de mercadoria adquirida ou recebida de terceiros de ato cooperativo.”; “5.216 – Devolução de entrada decorrente do fornecimento de produto ou mercadoria de ato cooperativo Classificam-se neste código as devoluções de entradas decorrentes de fornecimento de produtos ou mercadorias por estabelecimento de cooperativa destinados a seus cooperados ou a estabelecimento de outra cooperativa, cujo fornecimento tenha sido classificado no código 1.159 – Entrada decorrente do fornecimento de produto ou mercadoria de ato cooperativo.”; “6.216 – Devolução de entrada decorrente do fornecimento de produto ou mercadoria de ato cooperativo Classificam-se neste código as devoluções de entradas decorrentes de fornecimento de produtos ou mercadorias por estabelecimento de cooperativa destinados a seus cooperados ou a estabelecimento de outra cooperativa, cujo fornecimento tenha sido classificado no código 2.159 – Entrada decorrente do fornecimento de produto ou mercadoria de ato cooperativo.”.
 
 Página 16 / 16

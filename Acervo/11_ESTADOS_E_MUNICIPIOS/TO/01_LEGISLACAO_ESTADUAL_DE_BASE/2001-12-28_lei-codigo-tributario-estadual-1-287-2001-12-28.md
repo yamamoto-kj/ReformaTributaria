@@ -4654,1222 +4654,1534 @@ III - os cartórios de registro civil de pessoas naturais, em relação aos óbi
 
 138
 
-*ANEXO I A LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001 ITEM 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+*ANEXO I A LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001
 
-SEGMENTOS DE MERCADORIAS AUTOPEÇAS BEBIDAS ALCOÓLICAS, EXCETO CERVEJA E CHOPE CERVEJAS, CHOPES, REFRIGERANTES, ÁGUAS E OUTRAS BEBIDAS CIGARROS E OUTROS PRODUTOS DERIVADOS DO FUMO CIMENTOS COMBUSTÍVEIS E LUBRIFICANTES ENERGIA ELÉTRICA FERRAMENTAS LÂMPADAS MÁQUINAS E APARELHOS MECÂNICOS, ELÉTRICOS, ELETROMECÂNICOS E AUTOMÁTICOS MATERIAIS DE CONSTRUÇÃO E CONGÊNERES MATERIAIS DE LIMPEZA MATERIAIS ELÉTRICOS MEDICAMENTOS E OUTROS PRODUTOS FARMACÊUTICOS PARA USO HUMANO OU VETERINÁRIO PNEUMÁUTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA PRODUTOS ALIMENTÍCIOS PRODUTOS DE HIGIENE PESSOAL, PERFUMARIAS, COSMÉTICOS E TERMÔMETROS PRODUTOS DE PAPELARIAS PRODUTOS ELETRÔNICOS, ELETROELETRÔNICOS E ELETRODOMÉSTICOS RAÇÕES PARA ANIMAIS DOMÉSTICOS SORVETES E PREPARADOS PARA FABRICAÇÃO DE SORVETES EM MÁQUINAS TINTAS E VERNIZES VEÍCULOS AUTOMOTORES VEÍCULOS DE DUAS E TRÊS RODAS MOTORIZADAS MERCADORIAS A VENDER PELO SISTEMA PORTA A PORTA
+| ITEM | SEGMENTOS DE MERCADORIAS |
+| --- | --- |
+| 01 | AUTOPEÇAS |
+| 02 | BEBIDAS ALCOÓLICAS, EXCETO CERVEJA E CHOPE |
+| 03 | CERVEJAS, CHOPES, REFRIGERANTES, ÁGUAS E OUTRAS BEBIDAS |
+| 04 | CIGARROS E OUTROS PRODUTOS DERIVADOS DO FUMO |
+| 05 | CIMENTOS |
+| 06 | COMBUSTÍVEIS E LUBRIFICANTES |
+| 07 | ENERGIA ELÉTRICA |
+| 08 | FERRAMENTAS |
+| 09 | LÂMPADAS |
+| 10 | MÁQUINAS E APARELHOS MECÂNICOS, ELÉTRICOS, ELETROMECÂNICOS E AUTOMÁTICOS |
+| 11 | MATERIAIS DE CONSTRUÇÃO E CONGÊNERES |
+| 12 | MATERIAIS DE LIMPEZA |
+| 13 | MATERIAIS ELÉTRICOS |
+| 14 | MEDICAMENTOS E OUTROS PRODUTOS FARMACÊUTICOS PARA USO HUMANO OU VETERINÁRIO |
+| 15 | PNEUMÁUTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA |
+| 16 | PRODUTOS ALIMENTÍCIOS |
+| 17 | PRODUTOS DE HIGIENE PESSOAL, PERFUMARIAS, COSMÉTICOS E TERMÔMETROS |
+| 18 | PRODUTOS DE PAPELARIAS |
+| 19 | PRODUTOS ELETRÔNICOS, ELETROELETRÔNICOS E ELETRODOMÉSTICOS |
+| 20 | RAÇÕES PARA ANIMAIS DOMÉSTICOS |
+| 21 | SORVETES E PREPARADOS PARA FABRICAÇÃO DE SORVETES EM MÁQUINAS |
+| 22 | TINTAS E VERNIZES |
+| 23 | VEÍCULOS AUTOMOTORES |
+| 24 | VEÍCULOS DE DUAS E TRÊS RODAS MOTORIZADAS |
+| 25 | MERCADORIAS A VENDER PELO SISTEMA PORTA A PORTA |
 
-*Anexo I com redação determinada pela Lei nº 3.019, de 30/09/2015. *Anexo I com redação determinada pela Lei nº 2006, de 17/12/2008. ”NR *Subitens 1.1 e 1.2 do item 1 revogados pela Lei nº1.418, de 28/11/2003. *Subitens 4.1,4.3,6.1, 7.6 e 11.5 com redação determinada pela Lei nº1.523, de 17/12/2004 * Subitem 11.7 e ítem 3.2 com redação determinada pela Lei nº 1.506 de 18/11/2004 e revoga o ítem 3.3. *ítem 19 acrescentado pela Lei nº1.523, de 17/12/2004 e alterado pela Lei nº 1.844, de 8/11/2007. *Item 3 e subitens, com redação determinada pela Lei nº 1.732, de 13/11/2006 *Item 20 e subitens acrescentado pela Lei nº 1.788, de 15/05/2007 e revoga o ítem 8.
-
-*Subitem 20.4 acrescentado pela Lei nº 1.802, de 22/06/2007.
+*Anexo I com redação determinada pela Lei nº 3.019, de 30/09/2015. *Anexo I com redação determinada pela Lei nº 2006, de 17/12/2008. ”NR *Subitens 1.1 e 1.2 do item 1 revogados pela Lei nº1.418, de 28/11/2003. *Subitens 4.1,4.3,6.1, 7.6 e 11.5 com redação determinada pela Lei nº1.523, de 17/12/2004 * Subitem 11.7 e ítem 3.2 com redação determinada pela Lei nº 1.506 de 18/11/2004 e revoga o ítem 3.3. *ítem 19 acrescentado pela Lei nº1.523, de 17/12/2004 e alterado pela Lei nº 1.844, de 8/11/2007. *Item 3 e subitens, com redação determinada pela Lei nº 1.732, de 13/11/2006 *Item 20 e subitens acrescentado pela Lei nº 1.788, de 15/05/2007 e revoga o ítem 8. *Subitem 20.4 acrescentado pela Lei nº 1.802, de 22/06/2007.
 
 139
 
-ANEXO II À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001 MERCADORIAS SUJEITAS À ANTECIPAÇÃO DO IMPOSTO (Art. 28, V) ITEM
+ANEXO II À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001
 
-DISCRIMINAÇÃO
+MERCADORIAS SUJEITAS À ANTECIPAÇÃO DO IMPOSTO (Art. 28, V)
 
-Brinquedos;
-
-Café em grãos, café solúvel, mistura tipo “capuccino” e derivados do café e chás;
-
-Calçados, bolsas, cintos e outros derivados de couro;
-
-Cremes e demais preparados alimentícios;
-
-Embutidos, charques e outros derivados e conservados em qualquer estado;
-
-Esquadrias de metal;
-
-Ferramentas, ferros, vergalhões, chapas, perfis, arames lisos e farpados;
-
-Gases para uso industrial;
-
-Jogos eletroeletrônicos e acessórios;
-
-10
-
-Materiais hidráulicos: tubos, conexões e outros;
-
-11
-
-Materiais para vidraçaria em geral;
-
-12
-
-Móveis de madeira, vime, junco, metais, plásticos e consorciados, vidros, fibra de vidro, acrílico;
-
-13
-
-Móveis e eletrodomésticos;
-
-14
-
-Peças e acessórios para veículos;
-
-15
-
-Pisos, azulejos, louças e materiais para acabamento e revestimento;
-
-16
-
-Plásticos, adesivos, colas, selantes e substâncias afins;
-
-17
-
-Produtos de madeira, tábuas, ripas, caibros, prensados, compensados, chapas ou placas (prensadas);
-
-18
-
-Produtos de panificação, massas alimentícias, biscoitos e bolachas e derivados da farinha de trigo;
-
-19
-
-Produtos químicos, exceto fertilizantes e adubos;
-
-20
-
-Produtos veterinários para uso doméstico;
-
-21
-
-Sabões, sabonetes, detergentes e demais produtos de limpeza;
-
-22
-
-Tecidos, confecções, cama, mesa e banho;
-
-23
-
-Vidros de qualquer espécie.
+| ITEM | DISCRIMINAÇÃO |
+| --- | --- |
+| 1 | Brinquedos; |
+| 2 | Café em grãos, café solúvel, mistura tipo “capuccino” e derivados do café e chás; |
+| 3 | Calçados, bolsas, cintos e outros derivados de couro; |
+| 4 | Cremes e demais preparados alimentícios; |
+| 5 | Embutidos, charques e outros derivados e conservados em qualquer estado; |
+| 6 | Esquadrias de metal; |
+| 7 | Ferramentas, ferros, vergalhões, chapas, perfis, arames lisos e farpados; |
+| 8 | Gases para uso industrial; |
+| 9 | Jogos eletroeletrônicos e acessórios; |
+| 10 | Materiais hidráulicos: tubos, conexões e outros; |
+| 11 | Materiais para vidraçaria em geral; |
+| 12 | Móveis de madeira, vime, junco, metais, plásticos e consorciados, vidros, fibra de vidro, |
+|  | acrílico; |
+| 13 | Móveis e eletrodomésticos; |
+| 14 | Peças e acessórios para veículos; |
+| 15 | Pisos, azulejos, louças e materiais para acabamento e revestimento; |
+| 16 | Plásticos, adesivos, colas, selantes e substâncias afins; |
+| 17 | Produtos de madeira, tábuas, ripas, caibros, prensados, compensados, chapas ou placas |
+|  | (prensadas); |
+| 18 | Produtos de panificação, massas alimentícias, biscoitos e bolachas e derivados da farinha de |
+|  | trigo; |
+| 19 | Produtos químicos, exceto fertilizantes e adubos; |
+| 20 | Produtos veterinários para uso doméstico; |
+| 21 | Sabões, sabonetes, detergentes e demais produtos de limpeza; |
+| 22 | Tecidos, confecções, cama, mesa e banho; |
+| 23 | Vidros de qualquer espécie. |
 
 *Anexo II revogado pela Lei nº 1.754, de 28/12/2006
 
 140
 
-ANEXO III À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001 TAXA JUDICIÁRIA (Art. 84) TABELA ITEM 1 2 3 4
+ANEXO III À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001
 
-ATOS DO JUDICIÁRIO
+TAXA JUDICIÁRIA (Art. 84)
 
-Alvará de suprimento de licença do pai ou tutor para fins de casamento Alvará para venda de bens de menores de valor superior a R$ 25,00 Auto de qualquer espécie, lavrado por serventuário da Justiça, por folha Carta de arrematação ou de adjudicação de bem Certidão, Translado ou Pública Forma extraído de livro, processo ou documento 5 arquivado em cartório 7 Cópia reprográfica de documento arquivado em cartório 8 Folha corrida expedida por serventuário da Justiça 9 Multa por não comparecimento de jurado 10 Registro de testamento por instrumento particular: 10.1 De valor inferior ou igual a R$ 200,00 10.2 De valor superior a R$ 200,00, por igual quantia ou fração 11 Termo de devolução de mercadoria e valores apreendidos por ordem judicial
+TABELA
 
-VALOR R$ 3,00 3,00 3,00 10,00 3,00 4,00 5,00 4,00 5,00 5,00 10,00
+| ITEM | ATOS DO JUDICIÁRIO | VALOR R$ |
+| --- | --- | --- |
+| 1 | Alvará de suprimento de licença do pai ou tutor para fins de casamento | 3,00 |
+| 2 | Alvará para venda de bens de menores de valor superior a R$ 25,00 | 3,00 |
+| 3 | Auto de qualquer espécie, lavrado por serventuário da Justiça, por folha | 3,00 |
+| 4 | Carta de arrematação ou de adjudicação de bem | 10,00 |
+| 5 | Certidão, Translado ou Pública Forma extraído de livro, processo ou documento arquivado em cartório | 3,00 |
+| 7 | Cópia reprográfica de documento arquivado em cartório | 4,00 |
+| 8 | Folha corrida expedida por serventuário da Justiça | 5,00 |
+| 9 | Multa por não comparecimento de jurado | 4,00 |
+| 10 | Registro de testamento por instrumento particular: |  |
+| 10.1 | De valor inferior ou igual a R$ 200,00 | 5,00 |
+| 10.2 | De valor superior a R$ 200,00, por igual quantia ou fração | 5,00 |
+| 11 | Termo de devolução de mercadoria e valores apreendidos por ordem judicial | 10,00 |
 
 141
 
-*ANEXO IV À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001. “ITEM
+*ANEXO IV À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001.
 
-1. 1.1 1.1.1 1.1.1.a 1.1.1.b 1.1.2 1.1.2.a 1.1.2.b 1.1.2.c 1.1.3 1.1.3.a 1.1.3.b 1.1.3.c 1.1.4 1.2 1.2.1 1.2.2 1.2.2.a 1.2.2.b 1.2.2.c 1.2.3 1.2.4 1.2.5 1.2.6
+T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)
 
-1.2.7 1.2.8 1.2.9 1.2.9.a 1.2.9.b 1.2.9.c 1.2.9.d 1.2.9.e 1.2.9.f 1.2.10 1.2.10.a 1.2.10.b 1.2.10.c 1.2.10.d 1.2.10.e 1.2.10.f 1.2.11 1.2.11.a 1.2.11.b 1.2.11.c 1.2.12 1.2.13 1.2.14
-
-T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92) DISCRIMINAÇÃO VALOR R$ ATOS RELACIONADOS À JUSTIÇA E À SEGURANÇA PÚBLICA: ATOS DE POLÍCIA TÉCNICA: Identificação: Segunda via de cédula de identidade. 25,00 Atestado de antecedentes. 10,00 Cópia fotográfica: Dimensões de até 13cm x 18cm, por unidade. 15,00 Dimensões superiores a 13cm x 18cm, por unidade. 17,00 Planta e croqui, por unidade. 20,00 Laudo, perícia ou certidão: Laudo pericial ou médico legal. 42,00 Perícia (fora do perímetro urbano, acrescer R$ 0,20 por km rodado.) 42,00 Certidão de qualquer natureza. 15,00 Retificação em assentamento ou em documento expedido pela repartição, quando 15,00 resultante de erro ou omissão do próprio interessado ATOS DE POLÍCIA ESPECIALIZADA: Vistoria veicular preventiva facultativa, por vistoria 85,00 Licença para uso de explosivo. Em caieira e pedreira 150,00 Em fábrica de cimento 170,00 Em mineração de qualquer espécie 170,00 Autorização para uso de explosivo, por mês 50,00 Alvará para industrialização e ou comercialização de explosivo e outros produtos 250,00 controlados. Alvará para industrialização e ou comercialização de fogos de artifício ou pirotécnicos. Vistoria em pedreira, caieira, fábrica de cimento, depósito de fogos de artifícios ou pirotécnicos. Artesanato de Blaster – encarregado de fogo. Termo de devolução de arma apreendida. Hotel, por mês: Cinco estrelas - luxo e superluxo. Quatro estrelas – superior. Três estrelas – turístico. Duas estrelas – econômico. Uma estrela – simples. Sem classificação. Motel, por mês: Com até 10 apartamentos. De 11 a 20 apartamentos. De 21 a 30 apartamentos. De 31 a 40 apartamentos. De 41 a 50 apartamentos. Superior a 50 apartamentos. Pensão, pousada e similares, por mês: Com até 5 quartos. De 6 a 10 quartos. Superior a 10 quartos. Boate, restaurante dançante e similares, por mês: Cinema, por mês: Clube sócio–recreativo e similar, por mês.
-
-200,00 80,00 65,00 120,00 350,00 300,00 250,00 200,00 150,00 100,00 100,00 150,00 200,00 250,00 300,00 350,00 100,00 150,00 200,00 200,00 260,00 85,00
+| “ITEM | DISCRIMINAÇÃO | VALOR R$ |
+| --- | --- | --- |
+| 1. | ATOS RELACIONADOS À JUSTIÇA E À SEGURANÇA PÚBLICA: |  |
+| 1.1 | ATOS DE POLÍCIA TÉCNICA: |  |
+| 1.1.1 | Identificação: |  |
+| 1.1.1.a | Segunda via de cédula de identidade. | 25,00 |
+| 1.1.1.b | Atestado de antecedentes. | 10,00 |
+| 1.1.2 | Cópia fotográfica: |  |
+| 1.1.2.a | Dimensões de até 13cm x 18cm, por unidade. | 15,00 |
+| 1.1.2.b | Dimensões superiores a 13cm x 18cm, por unidade. | 17,00 |
+| 1.1.2.c | Planta e croqui, por unidade. | 20,00 |
+| 1.1.3 | Laudo, perícia ou certidão: |  |
+| 1.1.3.a | Laudo pericial ou médico legal. | 42,00 |
+| 1.1.3.b | Perícia (fora do perímetro urbano, acrescer R$ 0,20 por km rodado.) | 42,00 |
+| 1.1.3.c | Certidão de qualquer natureza. | 15,00 |
+| 1.1.4 | Retificação em assentamento ou em documento expedido pela repartição, quando resultante de erro ou omissão do próprio interessado | 15,00 |
+| 1.2 | ATOS DE POLÍCIA ESPECIALIZADA: |  |
+| 1.2.1 | Vistoria veicular preventiva facultativa, por vistoria | 85,00 |
+| 1.2.2 | Licença para uso de explosivo. |  |
+| 1.2.2.a | Em caieira e pedreira | 150,00 |
+| 1.2.2.b | Em fábrica de cimento | 170,00 |
+| 1.2.2.c | Em mineração de qualquer espécie | 170,00 |
+| 1.2.3 | Autorização para uso de explosivo, por mês | 50,00 |
+| 1.2.4 | Alvará para industrialização e ou comercialização de explosivo e outros produtos controlados. | 250,00 |
+| 1.2.5 | Alvará para industrialização e ou comercialização de fogos de artifício ou pirotécnicos. | 200,00 |
+| 1.2.6 | Vistoria em pedreira, caieira, fábrica de cimento, depósito de fogos de artifícios ou pirotécnicos. | 80,00 |
+| 1.2.7 | Artesanato de Blaster – encarregado de fogo. | 65,00 |
+| 1.2.8 | Termo de devolução de arma apreendida. | 120,00 |
+| 1.2.9 | Hotel, por mês: |  |
+| 1.2.9.a | Cinco estrelas - luxo e superluxo. | 350,00 |
+| 1.2.9.b | Quatro estrelas – superior. | 300,00 |
+| 1.2.9.c | Três estrelas – turístico. | 250,00 |
+| 1.2.9.d | Duas estrelas – econômico. | 200,00 |
+| 1.2.9.e | Uma estrela – simples. | 150,00 |
+| 1.2.9.f | Sem classificação. | 100,00 |
+| 1.2.10 | Motel, por mês: |  |
+| 1.2.10.a | Com até 10 apartamentos. | 100,00 |
+| 1.2.10.b | De 11 a 20 apartamentos. | 150,00 |
+| 1.2.10.c | De 21 a 30 apartamentos. | 200,00 |
+| 1.2.10.d | De 31 a 40 apartamentos. | 250,00 |
+| 1.2.10.e | De 41 a 50 apartamentos. | 300,00 |
+| 1.2.10.f | Superior a 50 apartamentos. | 350,00 |
+| 1.2.11 | Pensão, pousada e similares, por mês: |  |
+| 1.2.11.a | Com até 5 quartos. | 100,00 |
+| 1.2.11.b | De 6 a 10 quartos. | 150,00 |
+| 1.2.11.c | Superior a 10 quartos. | 200,00 |
+| 1.2.12 | Boate, restaurante dançante e similares, por mês: | 200,00 |
+| 1.2.13 | Cinema, por mês: | 260,00 |
+| 1.2.14 | Clube sócio–recreativo e similar, por mês. | 85,00 |
 
 142
 
-1.2.16.a 1.2.16.b 1.2.17 *1.2.18 1.2.18 1.2.19 1.2.20 1.2.20.a 1.2.20.a.1 1.2.20.a.2 1.2.20.a.3 1.2.20.a.4 1.2.20.b 1.2.20.b.1 1.2.20.b.2
-
-Boliche, por pista, por mês. Garagem e pátio de estacionamento particular com cobrança de permanência, por mês: Com capacidade para até 20 veículos. Com capacidade superior a 20 veículos. Mesa de bilhar, de jogo eletrônico e similares, por mês, por unidade. Serviço de alto-falante em estabelecimentos comerciais, por mês. Serviço de alto–falante, por mês. Depósito de produtos sujeitos a fiscalização, por mês. Licença, registro e outros: Shows, festas e bailes públicos, por evento: Sem cobrança de ingresso, realizado na zona urbana. Com cobrança de ingresso, realizado na zona urbana. Sem cobrança de ingresso, na zona rural. Com cobrança de ingresso, na zona rural. Barraca em eventos, feiras, festas populares, praças e outros, por dia: Para venda de artigos pirotécnicos. Para jogos diversos - de bilheteria ou técnicos, tiro ao alvo e outros.
-
-1.2.20.b.3
-
-Para venda de alimentos, bebidas alcoólicas e outros.
-
-1.2.20.c 1.2.20.c.1 1.2.20.c.2 1.2.20.c.3 1.2.20.c.4
-
-Parque de diversões e similares, por mês: Dotado de 1 até 10 equipamentos. Dotado de 11 a 20 equipamentos. Dotado de mais de 20 equipamentos. Circo, por mês ou fração. Empresa fornecedora, locadora e ou instaladora de sistema de alarme e monitoramento.
-
-1.2.15 1.2.16
-
-1.2.20.d
-
-50,00 150,00 210,00 30,00 50,00 50,00 50,00 30,00 50,00 10,00 15,00 10,00 5,00 15,00 50,00 80,00 100,00 150,00 420,00
+| 1.2.15 | Boliche, por pista, por mês. | 50,00 |
+| --- | --- | --- |
+| 1.2.16 | Garagem e pátio de estacionamento particular com cobrança de permanência, por |  |
+|  | mês: |  |
+| 1.2.16.a | Com capacidade para até 20 veículos. | 150,00 |
+| 1.2.16.b | Com capacidade superior a 20 veículos. | 210,00 |
+| 1.2.17 | Mesa de bilhar, de jogo eletrônico e similares, por mês, por unidade. | 30,00 |
+| *1.2.18 1.2.18 | Serviço de alto-falante em estabelecimentos comerciais, por mês. Serviço de alto–falante, por mês. | 50,00 50,00 |
+| 1.2.19 | Depósito de produtos sujeitos a fiscalização, por mês. | 50,00 |
+| 1.2.20 | Licença, registro e outros: |  |
+| 1.2.20.a | Shows, festas e bailes públicos, por evento: |  |
+| 1.2.20.a.1 | Sem cobrança de ingresso, realizado na zona urbana. | 30,00 |
+| 1.2.20.a.2 | Com cobrança de ingresso, realizado na zona urbana. | 50,00 |
+| 1.2.20.a.3 | Sem cobrança de ingresso, na zona rural. | 10,00 |
+| 1.2.20.a.4 | Com cobrança de ingresso, na zona rural. | 15,00 |
+| 1.2.20.b | Barraca em eventos, feiras, festas populares, praças e outros, por dia: |  |
+| 1.2.20.b.1 | Para venda de artigos pirotécnicos. | 10,00 |
+| 1.2.20.b.2 | Para jogos diversos - de bilheteria ou técnicos, tiro ao alvo e outros. | 5,00 |
+| 1.2.20.b.3 | Para venda de alimentos, bebidas alcoólicas e outros. | 15,00 |
+| 1.2.20.c | Parque de diversões e similares, por mês: |  |
+| 1.2.20.c.1 | Dotado de 1 até 10 equipamentos. | 50,00 |
+| 1.2.20.c.2 | Dotado de 11 a 20 equipamentos. | 80,00 |
+| 1.2.20.c.3 | Dotado de mais de 20 equipamentos. | 100,00 |
+| 1.2.20.c.4 | Circo, por mês ou fração. | 150,00 |
+| 1.2.20.d | Empresa fornecedora, locadora e ou instaladora de sistema de alarme e | 420,00 |
+|  | monitoramento. |  |
 
 *Itens com redação determinada pela Lei nº 3.019, de 30/09/2015. *Itens 1.2.9 ao 1.2.20.d declarados inconstitucional pela ADI nº 0014821-21.2019.8.27.0000/TO. *Exceto o ítem nº 1.2.20.b.1. *Ítem 1.2.18 com redação determinada pela Lei 3.420,, de 9/1/2019. *Subitem 1.1.1.b revogado pela Lei 4.761, de 11/07/2025.
 
-2. 2.1 2.2 2.2.a 2.2.b 2.2.c 2.3 2.3.a 2.3.b 2.3.c 2.4 2.4.a 2.4.b 2.4.c
+| 2. | ATOS RELACIONADOS À EDUCAÇÃO E À CULTURA: |  |
+| --- | --- | --- |
+| 2.1 | Atestado de qualquer natureza. | 5,00 |
+| 2.2 | Inscrição em: |  |
+| 2.2.a | Exame supletivo de qualquer grau, por matéria. | 10,00 |
+| 2.2.b | Exame de seleção. | 10,00 |
+| 2.2.c | Exame de adaptação para efeito de revalidação de diploma. | 10,00 |
+| 2.3 | Matrícula em estabelecimento de ensino: |  |
+| 2.3.a | Nível Fundamental. | 10,00 |
+| 2.3.b | Nível Médio. | 12,00 |
+| 2.3.c | Nível Superior. | 18,00 |
+| 2.4 | Registro de: |  |
+| 2.4.a | Escola da rede privada. | 25,00 |
+| 2.4.b | Diploma de ensino de segundo grau. | 5,00 |
+| 2.4.c | Atos não especificados neste item. | 5,00 |
 
-ATOS RELACIONADOS À EDUCAÇÃO E À CULTURA: Atestado de qualquer natureza. Inscrição em: Exame supletivo de qualquer grau, por matéria. Exame de seleção. Exame de adaptação para efeito de revalidação de diploma. Matrícula em estabelecimento de ensino: Nível Fundamental. Nível Médio. Nível Superior. Registro de: Escola da rede privada. Diploma de ensino de segundo grau. Atos não especificados neste item.
-
-3 3.1 3.1.1 3.1.2 3.1.3 3.1.4 3.1.5
-
-ATOS RELACIONADOS À SAÚDE SERVIÇOS DE LICENCIAMENTO SANITÁRIO PARA: Agência transfusional, bancos de olhos e estabelecimentos afins Clínicas de diálise, oncologia, hemoterapia e hematologia Clínicas sem regime de internação Consultório odontológico Cooperativas e planos de saúde
-
-5,00 10,00 10,00 10,00 10,00 12,00 18,00 25,00 5,00 5,00
-
-300,00 500,00 300,00 200,00 200,00
+| 3 | ATOS RELACIONADOS À SAÚDE |  |
+| --- | --- | --- |
+| 3.1 | SERVIÇOS DE LICENCIAMENTO SANITÁRIO PARA: |  |
+| 3.1.1 | Agência transfusional, bancos de olhos e estabelecimentos afins | 300,00 |
+| 3.1.2 | Clínicas de diálise, oncologia, hemoterapia e hematologia | 500,00 |
+| 3.1.3 | Clínicas sem regime de internação | 300,00 |
+| 3.1.4 | Consultório odontológico | 200,00 |
+| 3.1.5 | Cooperativas e planos de saúde | 200,00 |
 
 143
 
-3.1.6
+| 3.1.6 | Distribuidora de produtos alimentícios | 300,00 |
+| --- | --- | --- |
+| 3.1.7 | Distribuidora de medicamentos, cosméticos, artigos odontológicos, médico/hospitalares e similares | 500,00 |
+| 3.1.8 | Estabelecimentos de saúde com regime de internação | 500,00 |
+| 3.1.9 | Farmácia com manipulação de fórmulas | 500,00 |
+| 3.1.10 | Indústria de alimentos, importação, exportação e congêneres | 400,00 |
+| 3.1.11 | Indústria de produtos farmacêuticos, farmoquímicos | 1.000,00 |
+| 3.1.12 | Indústria de produtos saneantes, domissanitários e cosméticos | 400,00 |
+| 3.1.13 | Laboratório de análises clínicas, patologia e similares | 300,00 |
+| 3.1.14 | Lavanderia hospitalar | 200,00 |
+| 3.1.15 | Outros estabelecimentos de grande porte não especificados | 500,00 |
+| 3.1.16 | Outros estabelecimentos de médio porte não especificados | 300,00 |
+| 3.1.17 | Outros estabelecimentos de pequeno porte não especificados | 200,00 |
+| 3.1.18 | Posto de coleta laboratorial | 200,00 |
+| 3.1.19 | Serviços auxiliares de diagnósticos e terapia por imagem | 300,00 |
+| 3.2 | OUTROS SERVIÇOS DE VIGILÂNCIA SANITÁRIA |  |
+| 3.2.1 | Abertura de livro referente à Portaria 344/1998 (físico ou digital) por livro | 30,00 |
+| 3.2.2 | Análise de projeto arquitetônico | 120,00 |
+| 3.2.3 | Certidão de baixa de responsabilidade técnica | 20,00 |
+| 3.2.4 | Certidão de encerramento da atividade comercial regulada | 20,00 |
+| 3.2.5 | Certidão, declaração, atestado ou autorização diversa não especificada em outros códigos (por página) | 20,00 |
+| 3.2.6 | Desinterdição | 50,00 |
+| 3.2.7 | Emissão de segunda via de Alvará Sanitário | 50,00 |
+| 3.2.8 | Encerramento de livro referente à Portaria 344/98 (físico ou digital) por livro | 30,00 |
+| 3.2.9 | Fotocópia de documento a ser fornecida a particulares (por folha) | 0,30 |
+| 3.2.10 | Parecer de vistoria de prédio | 100,00 |
+| 3.2.11 | Parecer de vistoria prévia | 200,00 |
+| 3.2.12 | Reanálise de manual de boas práticas de fabricação de alimentos | 100,00 |
+| 3.2.13 | Reanálise de projeto arquitetônico | 60,00 |
+| 3.2.14 | Reanálise de rotulagem de produtos após 30 dias da primeira análise (por unidade) | 20,00 |
+| 3.2.15 | Reanálise do plano de gerenciamento de resíduos | 100,00 |
+| 3.2.16 | Reemissão de Alvará Sanitário para alteração de dados cadastrais | 50,00 |
+| 3.2.17 | Retificação em documento expedido pela repartição quando por interesse do setor regulado | 50,00 |
+| 3.2.18 | Visto das relações mensais de vendas de medicamentos sujeitos ao controle especial da Portaria 344/98 – RMV | 20,00 |
+| 3.2.19 | Visto das relações mensais de vendas de notificação de receitas A, B e B2, sujeitos ao controle especial da Portaria 344/98 – RMNR | 20,00 |
+| 3.2.20 | Visto dos balanços de medicamentos psicoativos e outros sujeitos ao controle especial da Portaria 344/98 – BSPO – (trimestrais ou anuais) | 30,00 |
+| 3.2.21 | Visto dos balanços de substâncias psicoativas e outros sujeitos ao controle especial da Portaria 344/98 – BMPO (trimestrais ou anuais) | 30,00 |
+| 3.2.22 | Vistoria em veículo de transporte | 200,00 |
+| 3.3 | OUTROS SERVIÇOS |  |
+| 3.3.1 | Inscrição em concurso da Escola Técnica de Saúde | 20,00 |
 
-Distribuidora de produtos alimentícios Distribuidora de medicamentos, cosméticos, artigos odontológicos, 3.1.7 médico/hospitalares e similares 3.1.8 Estabelecimentos de saúde com regime de internação 3.1.9 Farmácia com manipulação de fórmulas 3.1.10 Indústria de alimentos, importação, exportação e congêneres 3.1.11 Indústria de produtos farmacêuticos, farmoquímicos 3.1.12 Indústria de produtos saneantes, domissanitários e cosméticos 3.1.13 Laboratório de análises clínicas, patologia e similares 3.1.14 Lavanderia hospitalar 3.1.15 Outros estabelecimentos de grande porte não especificados 3.1.16 Outros estabelecimentos de médio porte não especificados 3.1.17 Outros estabelecimentos de pequeno porte não especificados 3.1.18 Posto de coleta laboratorial 3.1.19 Serviços auxiliares de diagnósticos e terapia por imagem 3.2 OUTROS SERVIÇOS DE VIGILÂNCIA SANITÁRIA 3.2.1 Abertura de livro referente à Portaria 344/1998 (físico ou digital) por livro 3.2.2 Análise de projeto arquitetônico 3.2.3 Certidão de baixa de responsabilidade técnica 3.2.4 Certidão de encerramento da atividade comercial regulada Certidão, declaração, atestado ou autorização diversa não especificada em outros 3.2.5 códigos (por página) 3.2.6 Desinterdição 3.2.7 Emissão de segunda via de Alvará Sanitário 3.2.8 Encerramento de livro referente à Portaria 344/98 (físico ou digital) por livro 3.2.9 Fotocópia de documento a ser fornecida a particulares (por folha) 3.2.10 Parecer de vistoria de prédio 3.2.11 Parecer de vistoria prévia 3.2.12 Reanálise de manual de boas práticas de fabricação de alimentos 3.2.13 Reanálise de projeto arquitetônico 3.2.14 Reanálise de rotulagem de produtos após 30 dias da primeira análise (por unidade) 3.2.15 Reanálise do plano de gerenciamento de resíduos 3.2.16 Reemissão de Alvará Sanitário para alteração de dados cadastrais Retificação em documento expedido pela repartição quando por interesse do setor 3.2.17 regulado Visto das relações mensais de vendas de medicamentos sujeitos ao controle 3.2.18 especial da Portaria 344/98 – RMV Visto das relações mensais de vendas de notificação de receitas A, B e B2, sujeitos 3.2.19 ao controle especial da Portaria 344/98 – RMNR Visto dos balanços de medicamentos psicoativos e outros sujeitos ao controle 3.2.20 especial da Portaria 344/98 – BSPO – (trimestrais ou anuais) Visto dos balanços de substâncias psicoativas e outros sujeitos ao controle especial 3.2.21 da Portaria 344/98 – BMPO (trimestrais ou anuais) 3.2.22 Vistoria em veículo de transporte 3.3 OUTROS SERVIÇOS 3.3.1 Inscrição em concurso da Escola Técnica de Saúde *Ítem 3 com redação determinada pela Lei nº 1.546, de 30/12/04. 4 4.1
+*Ítem 3 com redação determinada pela Lei nº 1.546, de 30/12/04.
 
-ATOS RELACIONADOS À FAZENDA PÚBLICA Certidão de regularidade tributária com a Fazenda Pública Estadual.
-
-300,00 500,00 500,00 500,00 400,00 1.000,00 400,00 300,00 200,00 500,00 300,00 200,00 200,00 300,00 30,00 120,00 20,00 20,00 20,00 50,00 50,00 30,00 0,30 100,00 200,00 100,00 60,00 20,00 100,00 50,00 50,00 20,00 20,00 30,00 30,00 200,00 20,00
-
-15,00
+| 4 | ATOS RELACIONADOS À FAZENDA PÚBLICA |  |
+| --- | --- | --- |
+| 4.1 | Certidão de regularidade tributária com a Fazenda Pública Estadual. | 15,00 |
 
 144
 
-4.2 4.3 4.4 4.5 4.6 *4.7
-
-*4.8 4.9 4.9.1 4.9.2 4.9.3 4.10 4.11 4.11.1 4.11.2 4.11.3 4.11.4 4.11.5 4.11.6 4.11.7 4.11.8 4.11.9 4.11.10 4.12 4.13 4.14 4.15 4.16 *4.17
-
-Consulta formulada nos termos da legislação tributária do Estado. Requerimento de inscrição estadual, alteração, suspensão, reativação ou baixa cadastral. Emissão, renovação e segunda via de cartão de inscrição estadual - FIC. Pedido de autorização para impressão de documentos fiscais - AIDF. Pedido de autorização para escrituração de livros fiscais. *Expedição de Documento de Arrecadação de Receitas Estaduais não tributárias quando emitidos nas unidades físicas da Secretaria da Fazenda e dos demais órgãos públicos estaduais. (Redação determinada pela Lei nº 4.093. de 28/12/2022). Expedição de Documento Fiscal de Arrecadação de Receitas Estaduais – DARE. *Fornecimento de cópia ou extrato, de forma física ou em arquivo eletrônico, de documento fiscal pelo sistema tributário, de livro, documento, e/ ou processo, por folha. (Redação determinada pela Lei nº 4.093. de 28/12/2022). Fornecimento de cópia ou extrato de documento fiscal pelo sistema tributário, de livro, documento, e ou processo, por folha. Fornecimento de edital para participação em processo licitatório de material e serviço: Tomada de preço. Concorrência pública. Expedição de certificado de registro cadastral para habilitação em processo licitatório. Avaliação de imóvel para efeito de transmissão causa mortis e doação. Procedimentos relativos ao equipamento emissor de cupom fiscal – ECF (por pedido) Autorização para uso, alteração ou cessação de uso, equipamento emissor de cupom fiscal – ECF, por máquina. Autorização ou renovação da autorização para funcionamento de empresa interventora técnica em equipamento emissor de cupom fiscal. Registro, pelo fabricante ou importador de novo modelo de equipamento emissor de cupom fiscal por modelo. Registro pelo fabricante ou importador de nova versão de software básico de modelo já registrado de equipamento emissor de cupom fiscal por modelo.2. Credenciamento de empresa desenvolvedora de Programa Aplicativo Fiscal –PAFECF. Alteração dos dados cadastrais da empresa desenvolvedora do Programa Aplicativo Fiscal - PAF-ECF. Inclusão de nova versão do Programa Aplicativo Fiscal - PAF-ECF. Inclusão de novo Programa Aplicativo Fiscal - PAF-ECF. Descredenciamento voluntário da Empresa Desenvolvedora de Programa Aplicativo Fiscal – PAF-ECF. Fornecimento de lacre para uso em Equipamento Emissor de cupom Fiscal – ECF, por lote composto por cinco lacres. Requerimento de Regime Especial. Requerimento de alteração, prorrogação ou reativação de Regime Especial Emissão de Nota Fiscal Avulsa. Credenciamento de Estabelecimento Gráfico. Outros não especificados. *Fornecimento pelas unidades físicas da Secretaria da Fazenda, de arquivo XML dos documentos fiscais eletrônicos, por tipo de documento e por período mensal ou fração do período. (Acrescentado pela Lei nº 4.093. de 28/12/2022).
-
-100,00 30,00 30,00 15,00 15,00 15,00
-
-1,00
-
-77,00 125,00 25,00 30,00 15,00 100,00 100,00 30,00 150,00 30,00 30,00 100,00 25,00 10,00 150,00 100,00 15,00 30,00 30,00
+| 4.2 | Consulta formulada nos termos da legislação tributária do Estado. | 100,00 |
+| --- | --- | --- |
+| 4.3 | Requerimento de inscrição estadual, alteração, suspensão, reativação ou baixa cadastral. | 30,00 |
+| 4.4 | Emissão, renovação e segunda via de cartão de inscrição estadual - FIC. | 30,00 |
+| 4.5 | Pedido de autorização para impressão de documentos fiscais - AIDF. | 15,00 |
+| 4.6 | Pedido de autorização para escrituração de livros fiscais. | 15,00 |
+| *4.7 | *Expedição de Documento de Arrecadação de Receitas Estaduais não tributárias quando emitidos nas unidades físicas da Secretaria da Fazenda e dos demais órgãos públicos estaduais. (Redação determinada pela Lei nº 4.093. de 28/12/2022). Expedição de Documento Fiscal de Arrecadação de Receitas Estaduais – DARE. | 15,00 |
+| *4.8 | *Fornecimento de cópia ou extrato, de forma física ou em arquivo eletrônico, de documento fiscal pelo sistema tributário, de livro, documento, e/ ou processo, por folha. (Redação determinada pela Lei nº 4.093. de 28/12/2022). Fornecimento de cópia ou extrato de documento fiscal pelo sistema tributário, de livro, documento, e ou processo, por folha. | 1,00 |
+| 4.9 | Fornecimento de edital para participação em processo licitatório de material e serviço: |  |
+| 4.9.1 | Tomada de preço. | 77,00 |
+| 4.9.2 | Concorrência pública. | 125,00 |
+| 4.9.3 | Expedição de certificado de registro cadastral para habilitação em processo licitatório. | 25,00 |
+| 4.10 | Avaliação de imóvel para efeito de transmissão causa mortis e doação. | 30,00 |
+| 4.11 | Procedimentos relativos ao equipamento emissor de cupom fiscal – ECF (por pedido) |  |
+| 4.11.1 | Autorização para uso, alteração ou cessação de uso, equipamento emissor de cupom fiscal – ECF, por máquina. | 15,00 |
+| 4.11.2 | Autorização ou renovação da autorização para funcionamento de empresa interventora técnica em equipamento emissor de cupom fiscal. | 100,00 |
+| 4.11.3 | Registro, pelo fabricante ou importador de novo modelo de equipamento emissor de cupom fiscal por modelo. | 100,00 |
+| 4.11.4 | Registro pelo fabricante ou importador de nova versão de software básico de modelo já registrado de equipamento emissor de cupom fiscal por modelo.2. | 30,00 |
+| 4.11.5 | Credenciamento de empresa desenvolvedora de Programa Aplicativo Fiscal –PAF- ECF. | 150,00 |
+| 4.11.6 | Alteração dos dados cadastrais da empresa desenvolvedora do Programa Aplicativo Fiscal - PAF-ECF. | 30,00 |
+| 4.11.7 | Inclusão de nova versão do Programa Aplicativo Fiscal - PAF-ECF. | 30,00 |
+| 4.11.8 | Inclusão de novo Programa Aplicativo Fiscal - PAF-ECF. | 100,00 |
+| 4.11.9 | Descredenciamento voluntário da Empresa Desenvolvedora de Programa Aplicativo Fiscal – PAF-ECF. | 25,00 |
+| 4.11.10 | Fornecimento de lacre para uso em Equipamento Emissor de cupom Fiscal – ECF, por lote composto por cinco lacres. | 10,00 |
+| 4.12 | Requerimento de Regime Especial. | 150,00 |
+| 4.13 | Requerimento de alteração, prorrogação ou reativação de Regime Especial | 100,00 |
+| 4.14 | Emissão de Nota Fiscal Avulsa. | 15,00 |
+| 4.15 | Credenciamento de Estabelecimento Gráfico. | 30,00 |
+| 4.16 | Outros não especificados. | 30,00 |
+| *4.17 | *Fornecimento pelas unidades físicas da Secretaria da Fazenda, de arquivo XML dos documentos fiscais eletrônicos, por tipo de documento e por período mensal ou fração do período. (Acrescentado pela Lei nº 4.093. de 28/12/2022). |  |
 
 *Item 4 com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-5.1 5.2 5.3 5.4
-
-ATOS DA ADMINISTRAÇÃO GERAL: Alvará e atestado não especificados nesta tabela, expedido pela Administração Pública dos três Poderes. Certidão não especificada, inclusive pelo Poder Legislativo. Certidão não sujeita a custas, emitida a pedido da parte interessada, por página. Expedição e registro de contrato de fornecimento de bens e serviços acima de
-
-15,00 15,00 15,00 0,22%
+| 5 | ATOS DA ADMINISTRAÇÃO GERAL: |  |
+| --- | --- | --- |
+| 5.1 | Alvará e atestado não especificados nesta tabela, expedido pela Administração Pública dos três Poderes. | 15,00 |
+| 5.2 | Certidão não especificada, inclusive pelo Poder Legislativo. | 15,00 |
+| 5.3 | Certidão não sujeita a custas, emitida a pedido da parte interessada, por página. | 15,00 |
+| 5.4 | Expedição e registro de contrato de fornecimento de bens e serviços acima de | 0,22% |
 
 145
 
-5.8
-
-R$ 3.000,00, índice sobre o valor contratado. Utilização de bem público: Auditório ou assemelhado com capacidade superior a 200 espectadores. Auditório ou similar com capacidade para até 200 espectadores. Imóvel sem edificação, por m2. Sala de aulas. Inscrição em concurso para provimento de cargo público, inclusive da Magistratura, do Ministério Público e dos Poderes Judiciário e Legislativo, quando realizados diretamente pela Administração Pública: Nível elementar. Nível médio. Nível superior. Solicitação de cópias e fotocópias extraídas de livros, processos e documentos existentes nas repartições públicas estaduais, por folha. Solicitação de laudo técnico.
-
-6 6.1
-
-ATOS RELACIONADOS AO TURISMO: Oficina do Programa Nacional de Municipalização do Turismo, por município.
-
-5.5 5.5.1 5.5.2 5.5.3 5.5.4 5.6 5.6.1 5.6.2 5.6.3 5.7 *Ítem 5
-
-com redação determinada pela Lei nº 3.019, de 30/09/2015.
-
-280,00 187,00 1,90 100,00
-
-27,00 56,00 84,00 1,00 25,00
-
-1.200,00
+|  | R$ 3.000,00, índice sobre o valor contratado. |  |
+| --- | --- | --- |
+| 5.5 | Utilização de bem público: |  |
+| 5.5.1 | Auditório ou assemelhado com capacidade superior a 200 espectadores. | 280,00 |
+| 5.5.2 | Auditório ou similar com capacidade para até 200 espectadores. | 187,00 |
+| 5.5.3 | Imóvel sem edificação, por m2. | 1,90 |
+| 5.5.4 | Sala de aulas. | 100,00 |
+| 5.6 | Inscrição em concurso para provimento de cargo público, inclusive da Magistratura, do Ministério Público e dos Poderes Judiciário e Legislativo, quando realizados diretamente pela Administração Pública: |  |
+| 5.6.1 | Nível elementar. | 27,00 |
+| 5.6.2 | Nível médio. | 56,00 |
+| 5.6.3 | Nível superior. | 84,00 |
+| 5.7 | Solicitação de cópias e fotocópias extraídas de livros, processos e documentos existentes nas repartições públicas estaduais, por folha. | 1,00 |
+| 5.8 | Solicitação de laudo técnico. | 25,00 |
+| *Ítem 5 | com redação determinada pela Lei nº 3.019, de 30/09/2015. |  |
+| 6 | ATOS RELACIONADOS AO TURISMO: |  |
+| 6.1 | Oficina do Programa Nacional de Municipalização do Turismo, por município. | 1.200,00 |
 
 *Item 6 com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-7 7.1 7.1.1 7.1.2
+| 7 | ATOS RELACIONADOS A OBRAS E INFRA-ESTRUTURA: |  |
+| --- | --- | --- |
+| 7.1 | Fornecimento de edital para participação em processo licitatório de obra: |  |
+| 7.1.1 | Tomada de preços. | 234,00 |
+| 7.1.2 | Concorrência pública. | 375,00 |
 
-ATOS RELACIONADOS A OBRAS E INFRA-ESTRUTURA: Fornecimento de edital para participação em processo licitatório de obra: Tomada de preços. Concorrência pública.
-
-8 8.1 8.2 8.3 8.4 8.5 8.6 8.7 8.8 8.9 8.10 8.11 8.11.1 8.11.2 8.11.3 8.11.4 8.11.5
-
-ATOS RELACIONADOS AO ITERTINS: Abertura de processo Expedição de certidão Publicação de Portaria Realização de vistoria ocupacional Transferência de direito possessório Expedição ou renovação de carteira de credenciamento Expedição de portaria autorizativa de medição e demarcação Expedição de 2ª via de título definitivo Expedição de licença de ocupação Medição e demarcação topográfica, realizada pela administração direta, por hectare Reprodução xerográfica: A 4210 mm x 297 mm A 3297 mm x 420 mm A 2420 mm x 594 mm A 1594 mm x 840 mm A 0841 mm x 1189 mm Conferência de serviços topográficos de medição e demarcação (sobre o valor da medição)
-
-8.12
+| 8 | ATOS RELACIONADOS AO ITERTINS: |  |
+| --- | --- | --- |
+| 8.1 | Abertura de processo | 15,00 |
+| 8.2 | Expedição de certidão | 30,00 |
+| 8.3 | Publicação de Portaria | 150,00 |
+| 8.4 | Realização de vistoria ocupacional | 375,00 |
+| 8.5 | Transferência de direito possessório | 120,00 |
+| 8.6 | Expedição ou renovação de carteira de credenciamento | 225,00 |
+| 8.7 | Expedição de portaria autorizativa de medição e demarcação | 150,00 |
+| 8.8 | Expedição de 2ª via de título definitivo | 150,00 |
+| 8.9 | Expedição de licença de ocupação | 150,00 |
+| 8.10 | Medição e demarcação topográfica, realizada pela administração direta, por hectare | 8,00 |
+| 8.11 | Reprodução xerográfica: |  |
+| 8.11.1 | A 4- 210 mm x 297 mm | 1,00 |
+| 8.11.2 | A 3- 297 mm x 420 mm | 2,25 |
+| 8.11.3 | A 2- 420 mm x 594 mm | 4,50 |
+| 8.11.4 | A 1- 594 mm x 840 mm | 7,50 |
+| 8.11.5 | A 0- 841 mm x 1189 mm | 15,00 |
+| 8.12 | Conferência de serviços topográficos de medição e demarcação (sobre o valor da medição) | 10% |
 
 *Ítem 8 acrescentado pela Lei nº 1.338, de 16/10/2002.
 
-ITEM 9.1 9.2 9.3 9.4 9.5 9.6 9.7
-
-234,00 375,00 15,00 30,00 150,00 375,00 120,00 225,00 150,00 150,00 150,00 8,00 1,00 2,25 4,50 7,50 15,00 10%
-
-ATOS RELACIONADOS A AGRICULTURA E AO ABASTECIMENTO: Reclassificaçã Classificação ESPECIFICAÇÃO (Valor mínimo: R$ 6,00) o (R$/ton.) (R$/ton.) Amêndoa de babaçu 0,51 1,02 Amêndoa de caju 0,51 1,02 Amendoim beneficiado 1,96 3,92 Amendoim em casca 0,61 1,22 Arroz beneficiado 1,49 2,98 Arroz em casca 0,87 1,74 Canjica de milho 1,27 2,54
+| 9 | ATOS RELACIONADOS A AGRICULTURA E AO ABASTECIMENTO: |  |  |
+| --- | --- | --- | --- |
+| ITEM | ESPECIFICAÇÃO (Valor mínimo: R$ 6,00) | Classificação (R$/ton.) | Reclassificaçã o (R$/ton.) |
+| 9.1 | Amêndoa de babaçu | 0,51 | 1,02 |
+| 9.2 | Amêndoa de caju | 0,51 | 1,02 |
+| 9.3 | Amendoim beneficiado | 1,96 | 3,92 |
+| 9.4 | Amendoim em casca | 0,61 | 1,22 |
+| 9.5 | Arroz beneficiado | 1,49 | 2,98 |
+| 9.6 | Arroz em casca | 0,87 | 1,74 |
+| 9.7 | Canjica de milho | 1,27 | 2,54 |
 
 146
 
-9.8 9.9 9.10 9.11 9.12 9.13 9.14 9.15 9.16 9.17 9.18 9.19 9.20
+| 9.8 |  | Caroço de algodão |  | 0,61 | 1,22 |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 9.9 |  | Castanha de caju |  | 0,65 | 1,30 |  |
+| 9.10 |  | Farinha de mandioca com análise física |  | 0,76 | 1,52 |  |
+| 9.11 |  | Farinha de mandioca com análise físico química |  | 1,89 | 3,78 |  |
+| 9.12 |  | Feijão |  | 1,27 | 2,54 |  |
+| 9.13 |  | Fragmento de arroz |  | 0,87 | 1,74 |  |
+| 9.14 |  | Mamona |  | 0,91 | 1,82 |  |
+| 9.15 |  | Milho |  | 0,76 | 1,52 |  |
+| 9.16 |  | Pimenta do reino |  | 1,89 | 3,78 |  |
+| 9.17 |  | Produtos amiláceos da raiz da mandioca |  | 1,89 | 3,78 |  |
+| 9.18 |  | Soja |  | 0,76 | 1,52 |  |
+| 9.19 |  | Sorgo granífero |  | 0,76 | 1,52 |  |
+| 9.20 |  | Outros Produtos |  | 0,43 | 0,86 |  |
+|  |  | *Ítem 9 acrescentado pela Lei nº 1.338, de 16/10/2002. |  |  |  |  |
+| *9.21 | Taxa de Arrecadação da CEASA |  |  |  |  |  |
+| *9.21.1 | Entrada de mercadorias/produtos por unidade veicular |  |  |  |  | 3,50 |
+| *9.21.2 | Permissão para comercialização em boxes fixos por m2 |  |  |  |  | 8,00 |
+| *9.21.3 | Utilização e comercialização em galpão pedra por m2 |  |  |  |  | 4,50 |
+| *9.21.4 | Taxa de rateio das despesas fixas |  | Total das despesas fixas mensal Número de ocupantes mensal = Tarifa |  |  |  |
 
-Caroço de algodão Castanha de caju Farinha de mandioca com análise física Farinha de mandioca com análise físico química Feijão Fragmento de arroz Mamona Milho Pimenta do reino Produtos amiláceos da raiz da mandioca Soja Sorgo granífero Outros Produtos
+*Item 9.21 acrescentado pela Lei nº 2.006, de 17/12/2008
 
-0,61 0,65 0,76 1,89 1,27 0,87 0,91 0,76 1,89 1,89 0,76 0,76 0,43
+| 10 | ATOS RELACIONADOS AO DIÁRIO OFICIAL | UFIR |
+| --- | --- | --- |
+| 10.1 | Publicação de texto | 0,05 por caractere |
+| 10.2 | Publicação de tabela | 0,14 por célula vazia |
+| 10.3 | Página Inteira (18,6 cm x 26,5 cm) | 350 |
+| 10.4 | ½ Página (18,6cm x 13cm) | 175 |
+| 10.5 | ¼ Página (9cm x 13cm) | 88 |
 
-1,22 1,30 1,52 3,78 2,54 1,74 1,82 1,52 3,78 3,78 1,52 1,52 0,86
+*Ítem 10 com redação determinada pela Lei nº 3.619, de 18/12/2019. *Ítem 10 acrescentado pela Lei nº 1.418, de 28/11/2003.
 
-*Ítem 9 acrescentado pela Lei nº 1.338, de 16/10/2002.
+|  | TSE – TAXA DE SERVIÇOS ESTADUAIS (Art. 92) |  |
+| --- | --- | --- |
+| 10 | *ATOS RELACIONADOS AO DIÁRIO OFICIAL |  |
+| 10.1 | Assinatura semestral | 364,00 |
+| 10.2 | Assinatura semestral com remessa postal | 520,00 |
+| 10.3 | Assinatura anual | 728,00 |
+| 10.4 | Assinatura anual com remessa postal | 1.105,00 |
+| 10.5 | Publicação de matérias em coluna do jornal com 6,3 cm de largura | 8,50 por cm de altura |
+| 10.6 | Publicação de matérias em coluna do jornal com 10,2 cm de largura | 10,00 por cm de altura |
+| 10.7 | Venda de exemplar avulso | 3,60 |
+| 10.8 | Venda de exemplar avulso com remessa postal | 4,90 |
+| *Item 10 com redação determinada pela Lei nº 1.754, de 28/12/2006 *(Subitens 10.6, 10.7, 10.8 revogados pela Lei nº 3.619, de 18/12/2019). |  |  |
 
-*9.21
-
-Taxa de Arrecadação da CEASA
-
-*9.21.1
-
-Entrada de mercadorias/produtos por unidade veicular
-
-3,50
-
-*9.21.2
-
-Permissão para comercialização em boxes fixos por m2
-
-8,00
-
-*9.21.3
-
-Utilização e comercialização em galpão pedra por m2
-
-4,50
-
-*9.21.4
-
-Taxa de rateio das despesas fixas
-
-Total das despesas fixas mensal Número de ocupantes mensal
-
-= Tarifa
-
-*Item 9.21 acrescentado pela Lei nº 2.006, de 17/12/2008 10 10.1 10.2
-
-ATOS RELACIONADOS AO DIÁRIO OFICIAL Publicação de texto Publicação de tabela
-
-Página Inteira (18,6 cm x 26,5 cm) 10.3 ½ Página (18,6cm x 13cm) 10.4 ¼ Página (9cm x 13cm) 10.5 *Ítem 10 com redação determinada pela Lei nº 3.619, de 18/12/2019. *Ítem 10 acrescentado pela Lei nº 1.418, de 28/11/2003. TSE – TAXA DE SERVIÇOS ESTADUAIS (Art. 92) 10 *ATOS RELACIONADOS AO DIÁRIO OFICIAL 10.1 10.2 10.3 10.4 10.5 10.6
-
-Assinatura semestral Assinatura semestral com remessa postal Assinatura anual Assinatura anual com remessa postal Publicação de matérias em coluna do jornal com 6,3 cm de largura Publicação de matérias em coluna do jornal com 10,2 cm de largura
-
-Venda de exemplar avulso 10.7 Venda de exemplar avulso com remessa postal 10.8 *Item 10 com redação determinada pela Lei nº 1.754, de 28/12/2006 *(Subitens 10.6, 10.7, 10.8 revogados pela Lei nº 3.619, de 18/12/2019). *11
-
-*11.1
-
-UFIR 0,05 por caractere 0,14 por célula vazia 350 175 88
-
-364,00 520,00 728,00 1.105,00 8,50 por cm de altura 10,00 por cm de altura 3,60 4,90
-
-*ATOS RELACIONADOS A SERVIÇOS PRESTADOS A TERCEIROS PELA AGÊNCIA TOCANTINENSE DE TRANSPORTES E OBRAS – AGETO ATOS RELACIONADOS A SERVIÇOS PRESTADOS A TERCEIROS PELA SECRETARIA DA INFRAESTRUTURA Serviço Unidade Valor *Estadia de veículo apreendido e recolhido ao pátio da Agência Tocantinense de Transportes e Obras - AGETO, exceto quando pendente de liberação por parte da Polícia Judiciária: Estadia de veículo apreendido e recolhido ao pátio da Secretaria da Infraestrutura, exceto quando pendente de liberação por parte da Polícia Judiciária:
+| *11 | *ATOS RELACIONADOS A SERVIÇOS PRESTADOS A TERCEIROS PELA AGÊNCIA TOCANTINENSE DE TRANSPORTES E OBRAS – AGETO ATOS RELACIONADOS A SERVIÇOS PRESTADOS A TERCEIROS PELA SECRETARIA DA INFRAESTRUTURA |  |  |
+| --- | --- | --- | --- |
+|  | Serviço | Unidade | Valor |
+| *11.1 | *Estadia de veículo apreendido e recolhido ao pátio da Agência Tocantinense de Transportes e Obras - AGETO, exceto quando pendente de liberação por parte da Polícia Judiciária: Estadia de veículo apreendido e recolhido ao pátio da Secretaria da Infraestrutura, exceto quando pendente de liberação por parte da Polícia Judiciária: |  |  |
 
 147
 
-11.1.1 11.1.2 11.1.3 11.2 11.2.1 11.2.2 11.2.3 11.2.4 11.3 11.3.1 11.3.2 11.3.3 11.4 11.5 11.6 11.7 11.7.1
-
-11.7.2
-
-11.7.3
-
-11.7.4
-
-11.7.5
-
-11.7.6 11.7.7 11.7.8 11.8 11.9
-
-Carreta, cavalo mecânico e caminhão carregado um Caminhão vazio e ônibus um Automóvel utilitário e motocicleta um Reboque de veículo: um De carga >10 t e de transporte de passageiros >20 t Outros veículos um Por quilômetro rodado km Por hora trabalhada hora Recolhimento de animal apreendido, preço por: Quilômetro rodado km Estadia de animal diária Liberação de animal um Licença e fiscalização de evento em via pública Certidão de ocorrência de acidente um Autorização para utilização de via pública um Autorização para circulação de veículo ou combinação (por emissão): Comprimento: até 25 m Largura: até 3,20 m um Altura: até 4,95 m Peso: até 57 t Combinação de Veículos de Carga - CVC com comprimento acima de 19,80 m e Peso Bruto Total Combinado - PBTC até 57 um t, com projeto técnico Comprimento: acima de 25 m até 35 m Largura: acima de 3,20 m até 4,50 m um Altura: acima de 4,95 m até 5,50 m Peso: acima de 57 t até 100 t Comprimento: acima de 35,00 m Largura: acima de 4,50 m um Altura: acima de 5,50 m Peso: acima de 100 t até 150 t Comprimento: acima de 35,00 m Largura: acima de 4,50 m um Altura: acima de 5,50 m Peso: acima de 150 t Combinação de Veículos de Carga - CVC com projeto técnico de três ou mais unidades com Peso Bruto Total Combinado um PBTC até 74 t Autorização Específica - AE, para veículo utilizado no um transporte de carga líquida ou gasosa Alteração em Autorização Especial de Trânsito - AET ou um segunda via Vistoria de veículo com guincho um Alteração em Autorização Especial de Trânsito - AET de até um um ano, para transporte de passageiros em veículo de carga Vistoria de veículo para prestação de serviço de remoção um Vistoria de depósito para guarda de veículo, distância: Até 100 km um Acima de 100 km um Vistoria de depósito para guarda de animais, distância: Até 100 km um Acima de 100 km um Autorização especifica para remoção de veículo um Autorização especifica para guarda de veículo um
-
-29,55 23,63 19,70 29,55 19,70 2,36 79,26 2,36 19,70 158,52 79,26 20,38 108,14
-
-39,62
-
-272,92
-
-*39,62
-
-*99,08
-
-*158,52
-
-272,92 39,62 39,62 39,62 99,08
-
-11.10 39,62 11.11 11.11.1 99,08 11.11.2 348,41 11.12 11.12.1 99,08 11.12.2 348,41 11.13 39,62 11.14 39,62 Nota: - (*) O valor é acrescido da Taxa de Utilização da Via - TUV e da Taxa de Escolta, em se tratando de carga indivisível acima de 57 t.
+| 11.1.1 | Carreta, cavalo mecânico e caminhão carregado |  | um | 29,55 |
+| --- | --- | --- | --- | --- |
+| 11.1.2 | Caminhão vazio e ônibus |  | um | 23,63 |
+| 11.1.3 | Automóvel utilitário e motocicleta |  | um | 19,70 |
+| 11.2 | Reboque de veículo: |  |  |  |
+| 11.2.1 | De carga &gt;10 t e de transporte de passageiros &gt;20 t |  | um | 29,55 |
+| 11.2.2 | Outros veículos |  | um | 19,70 |
+| 11.2.3 | Por quilômetro rodado |  | km | 2,36 |
+| 11.2.4 | Por hora trabalhada |  | hora | 79,26 |
+| 11.3 | Recolhimento de animal apreendido, preço por: |  |  |  |
+| 11.3.1 | Quilômetro rodado |  | km | 2,36 |
+| 11.3.2 | Estadia de animal |  | diária | 19,70 |
+| 11.3.3 | Liberação de animal |  | um | 158,52 |
+| 11.4 | Licença e fiscalização de evento em via pública |  |  | 79,26 |
+| 11.5 | Certidão de ocorrência de acidente |  | um | 20,38 |
+| 11.6 | Autorização para utilização de via pública |  | um | 108,14 |
+| 11.7 | Autorização para circulação de veículo ou combinação (por emissão): |  |  |  |
+| 11.7.1 | Comprimento: até 25 m |  | um | 39,62 |
+|  | Largura: até 3,20 m |  |  |  |
+|  | Altura: até 4,95 m |  |  |  |
+|  | Peso: até 57 t |  |  |  |
+| 11.7.2 | Combinação de Veículos de Carga - CVC com comprimento acima de 19,80 m e Peso Bruto Total Combinado - PBTC até 57 t, com projeto técnico |  | um | 272,92 |
+| 11.7.3 | Comprimento: acima de 25 m até 35 m |  | um | *39,62 |
+|  | Largura: acima de 3,20 m até 4,50 m |  |  |  |
+|  | Altura: acima de 4,95 m até 5,50 m |  |  |  |
+|  | Peso: acima de 57 t até 100 t |  |  |  |
+| 11.7.4 |  | Comprimento: acima de 35,00 m | um | *99,08 |
+|  |  | Largura: acima de 4,50 m |  |  |
+|  |  | Altura: acima de 5,50 m |  |  |
+|  |  | Peso: acima de 100 t até 150 t |  |  |
+| 11.7.5 |  | Comprimento: acima de 35,00 m | um | *158,52 |
+|  |  | Largura: acima de 4,50 m |  |  |
+|  |  | Altura: acima de 5,50 m |  |  |
+|  |  | Peso: acima de 150 t |  |  |
+| 11.7.6 |  | Combinação de Veículos de Carga - CVC com projeto técnico de três ou mais unidades com Peso Bruto Total Combinado - PBTC até 74 t | um | 272,92 |
+| 11.7.7 |  | Autorização Específica - AE, para veículo utilizado no transporte de carga líquida ou gasosa | um | 39,62 |
+| 11.7.8 |  | Alteração em Autorização Especial de Trânsito - AET ou segunda via | um | 39,62 |
+| 11.8 |  | Vistoria de veículo com guincho | um | 39,62 |
+| 11.9 |  | Alteração em Autorização Especial de Trânsito - AET de até um ano, para transporte de passageiros em veículo de carga | um | 99,08 |
+| 11.10 |  | Vistoria de veículo para prestação de serviço de remoção | um | 39,62 |
+| 11.11 |  | Vistoria de depósito para guarda de veículo, distância: |  |  |
+| 11.11.1 |  | Até 100 km | um | 99,08 |
+| 11.11.2 |  | Acima de 100 km | um | 348,41 |
+| 11.12 |  | Vistoria de depósito para guarda de animais, distância: |  |  |
+| 11.12.1 |  | Até 100 km | um | 99,08 |
+| 11.12.2 |  | Acima de 100 km | um | 348,41 |
+| 11.13 |  | Autorização especifica para remoção de veículo | um | 39,62 |
+| 11.14 |  | Autorização especifica para guarda de veículo | um | 39,62 |
+| Nota: - (*) O valor é acrescido da Taxa de Utilização da Via - TUV e da Taxa de Escolta, em se tratando de carga indivisível acima de 57 t. |  |  |  |  |
 
 148
 
-11.15
-
-Taxa de Utilização da Via - TUV Distância de Faixa Fator 1 Obs. Transporte - DT 1 Até 19 km 22,47 (**) 2 De 20 a 39 km 24,72 (**) 3 De 40 a 59 km 26,96 (**) 4 De 60 a 79 km 29,22 (**) 5 De 80 a 99 km 31,46 (**) 6 De 100 a 139 km 33,71 (**) 7 De 140 a 179 km 35,95 (**) 8 De 180 a 219 km 38,21 (**) 9 De 220 a 259 km 40,45 (**) 10 De 260 a 319 km 42,70 (**) 11 De 320 a 379 km 44,94 (**) 12 De 380 a 439 km 47,19 (**) 13 De 440 a 499 km 49,44 (**) 14 De 500 a 559 km 51,68 (**) 15 De 560 a 639 km 53,94 (**) 16 De 640 a 719 km 56,18 (**) 17 De 720 a 799 km 58,43 (**) 18 De 800 a 879 km 60,67 (**) 19 De 880 a 959 km 62,93 (**) 20 De 960 a 1.039 km 65,17 (**) 21 De 1.040 a 1.119 km 67,42 (**) 22 De 1.120 a 1.199 km 69,66 (**) 23 De 1.200 a 1.279 km 71,92 (**) 24 De 1.280 a 1.359 km 74,16 (**) 25 De 1.360 a 1.439 km 76,42 (**) 26 De 1.440 a 1.519 km 78,66 (**) 27 De 1.520 a 1.599 km 80,91 (**) 28 De 1.600 a 1.679 km 83,15 (**) 29 De 1.680 a 1.759 km 85,41 (**) 11.16 Serviços de Escolta - SE Velocidade Até 10 km/h Até 20 km/h
-
-Faixa 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57
-
-Distância de Transporte - DT De 1.760 a 1.839 km De 1.840 a 1.919 km De 1.920 a 1.999 km De 2.000 a 2.079 km De 2.080 a 2.159 km De 2.160 a 2.239 km De 2.240 a 2.319 km De 2.320 a 2.399 km De 2.400 a 2.479 km De 2.480 a 2.559 km De 2.560 a 2.639 km De 2.640 a 2.719 km De 2.720 a 2.799 km De 2.800 a 2.879 km De 2.880 a 2.959 km De 2.960 a 3.039 km De 3.040 a 3.119 km De 3.120 a 3.199 km De 3.200 a 3.279 km De 3.280 a 3.359 km De 3.360 a 3.439 km De 3.440 a 3.519 km De 3.520 a 3.599 km De 3.600 a 3.679 km De 3.680 a 3.759 km De 3.760 a 3.839 km De 3.840 a 3.919 km De 3.920 a 3.999 km Fator 2 8,42 7,48
-
-Fator 1 87,65 89,90 92,14 94,38 96,64 98,88 101,13 103,38 105,63 107,87 110,13 112,37 114,62 116,86 119,12 121,36 123,61 125,85 128,11 130,35 132,60 134,85 137,10 139,34 141,58 143,84 146,08 148,33
-
-(**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**) (**)
-
-(***) (***)
-
-Até 30 km/h 6,55 (***) Até 40 km/h 5,61 (***) Até 50 km/h 4,68 (***) Até 60 km/h 3,74 (***) Acima de 60 km/h 2,80 (***) Nota: - A TUV é exigida para o transporte de carga indivisível > 57 t. - A DT é medida em quilômetro, da origem até o destino da carga. - IGP-DI - Índice Geral de Preços-Disponibilidade Interna. - (**) TUV = fator 1 x (PBTC – 57t) x IGP-DI. - (***) SE = fator 1 x fator 2 x IGP-DI x 2 (considera-se ida e volta). 11.17 Taxa de Ocupação de Faixa de Domínio de Rodovias (Revogado pela Lei nº 3.835, de 15/12/2021). Tipo de Ocupação Unidade Valor Cobrança Ocupações ligadas diretamente à pista de rolamento: (Revogado pela Lei nº 3.835, de 11.17.1 15/12/2021). 11.17.1.1 Acesso a propriedade unifamiliar um 0,00 11.17.1.2 Acesso a propriedade multifamiliar um 1.359,72 única
+| 11.15 | Taxa de Utilização da Via - TUV |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Faixa | Distância de Transporte - DT |  | Fator 1 | Obs. | Faixa | Distância de Transporte - DT |  |  |  | Fator 1 |  |  |
+| 1 | Até 19 km |  | 22,47 | (**) | 30 | De 1.760 a 1.839 km |  |  |  | 87,65 |  | (**) |
+| 2 | De 20 a 39 km |  | 24,72 | (**) | 31 | De 1.840 a 1.919 km |  |  |  | 89,90 |  | (**) |
+| 3 | De 40 a 59 km |  | 26,96 | (**) | 32 | De 1.920 a 1.999 km |  |  |  | 92,14 |  | (**) |
+| 4 | De 60 a 79 km |  | 29,22 | (**) | 33 | De 2.000 a 2.079 km |  |  |  | 94,38 |  | (**) |
+| 5 | De 80 a 99 km |  | 31,46 | (**) | 34 | De 2.080 a 2.159 km |  |  |  | 96,64 |  | (**) |
+| 6 | De 100 a 139 km |  | 33,71 | (**) | 35 | De 2.160 a 2.239 km |  |  |  | 98,88 |  | (**) |
+| 7 | De 140 a 179 km |  | 35,95 | (**) | 36 | De 2.240 a 2.319 km |  |  |  | 101,13 |  | (**) |
+| 8 | De 180 a 219 km |  | 38,21 | (**) | 37 | De 2.320 a 2.399 km |  |  |  | 103,38 |  | (**) |
+| 9 | De 220 a 259 km |  | 40,45 | (**) | 38 | De 2.400 a 2.479 km |  |  |  | 105,63 |  | (**) |
+| 10 | De 260 a 319 km |  | 42,70 | (**) | 39 | De 2.480 a 2.559 km |  |  |  | 107,87 |  | (**) |
+| 11 | De 320 a 379 km |  | 44,94 | (**) | 40 | De 2.560 a 2.639 km |  |  |  | 110,13 |  | (**) |
+| 12 | De 380 a 439 km |  | 47,19 | (**) | 41 | De 2.640 a 2.719 km |  |  |  | 112,37 |  | (**) |
+| 13 | De 440 a 499 km |  | 49,44 | (**) | 42 | De 2.720 a 2.799 km |  |  |  | 114,62 |  | (**) |
+| 14 | De 500 a 559 km |  | 51,68 | (**) | 43 | De 2.800 a 2.879 km |  |  |  | 116,86 |  | (**) |
+| 15 | De 560 a 639 km |  | 53,94 | (**) | 44 | De 2.880 a 2.959 km |  |  |  | 119,12 |  | (**) |
+| 16 | De 640 a 719 km |  | 56,18 | (**) | 45 | De 2.960 a 3.039 km |  |  |  | 121,36 |  | (**) |
+| 17 | De 720 a 799 km |  | 58,43 | (**) | 46 | De 3.040 a 3.119 km |  |  |  | 123,61 |  | (**) |
+| 18 | De 800 a 879 km |  | 60,67 | (**) | 47 | De 3.120 a 3.199 km |  |  |  | 125,85 |  | (**) |
+| 19 | De 880 a 959 km |  | 62,93 | (**) | 48 | De 3.200 a 3.279 km |  |  |  | 128,11 |  | (**) |
+| 20 | De 960 a 1.039 km |  | 65,17 | (**) | 49 | De 3.280 a 3.359 km |  |  |  | 130,35 |  | (**) |
+| 21 | De 1.040 a 1.119 km |  | 67,42 | (**) | 50 | De 3.360 a 3.439 km |  |  |  | 132,60 |  | (**) |
+| 22 | De 1.120 a 1.199 km |  | 69,66 | (**) | 51 | De 3.440 a 3.519 km |  |  |  | 134,85 |  | (**) |
+| 23 | De 1.200 a 1.279 km |  | 71,92 | (**) | 52 | De 3.520 a 3.599 km |  |  |  | 137,10 |  | (**) |
+| 24 | De 1.280 a 1.359 km |  | 74,16 | (**) | 53 | De 3.600 a 3.679 km |  |  |  | 139,34 |  | (**) |
+| 25 | De 1.360 a 1.439 km |  | 76,42 | (**) | 54 | De 3.680 a 3.759 km |  |  |  | 141,58 |  | (**) |
+| 26 | De 1.440 a 1.519 km |  | 78,66 | (**) | 55 | De 3.760 a 3.839 km |  |  |  | 143,84 |  | (**) |
+| 27 | De 1.520 a 1.599 km |  | 80,91 | (**) | 56 | De 3.840 a 3.919 km |  |  |  | 146,08 |  | (**) |
+| 28 | De 1.600 a 1.679 km |  | 83,15 | (**) | 57 | De 3.920 a 3.999 km |  |  |  | 148,33 |  | (**) |
+| 29 | De 1.680 a 1.759 km |  | 85,41 | (**) |  |  |  |  |  |  |  |  |
+| 11.16 | Serviços de Escolta - SE |  |  |  |  |  |  |  |  |  |  |  |
+| Velocidade |  |  |  |  |  | Fator 2 |  |  |  |  |  |  |
+| Até 10 km/h |  |  |  |  |  | 8,42 |  |  | (***) |  |  |  |
+| Até 20 km/h |  |  |  |  |  | 7,48 |  |  | (***) |  |  |  |
+| Até 30 km/h |  |  |  |  |  | 6,55 |  |  | (***) |  |  |  |
+| Até 40 km/h |  |  |  |  |  | 5,61 |  |  | (***) |  |  |  |
+| Até 50 km/h |  |  |  |  |  | 4,68 |  |  | (***) |  |  |  |
+| Até 60 km/h |  |  |  |  |  | 3,74 |  |  | (***) |  |  |  |
+| Acima de 60 km/h |  |  |  |  |  | 2,80 |  |  | (***) |  |  |  |
+| Nota: - A TUV é exigida para o transporte de carga indivisível &gt; 57 t. - A DT é medida em quilômetro, da origem até o destino da carga. - IGP-DI - Índice Geral de Preços-Disponibilidade Interna. - (**) TUV = fator 1 x (PBTC – 57t) x IGP-DI. - (***) SE = fator 1 x fator 2 x IGP-DI x 2 (considera-se ida e volta). |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11.17 |  | Taxa de Ocupação de Faixa de Domínio de Rodovias (Revogado pela Lei nº 3.835, de 15/12/2021). |  |  |  |  |  |  |  |  |  |  |
+|  |  | Tipo de Ocupação |  |  |  | Unidade |  | Valor |  |  | Cobrança |  |
+| 11.17.1 |  | Ocupações ligadas diretamente à pista de rolamento: (Revogado pela Lei nº 3.835, de 15/12/2021). |  |  |  |  |  |  |  |  |  |  |
+| 11.17.1.1 |  | Acesso a propriedade unifamiliar |  |  |  | um | 0,00 |  |  |  | - |  |
+| 11.17.1.2 |  | Acesso a propriedade multifamiliar |  |  |  | um | 1.359,72 |  |  |  | única |  |
 
 149
 
-11.17.2 11.17.2.1 11.17.2.2 11.17.2.3 11.17.2.4 11.17.3 11.17.3.1 11.17.3.2 11.17.3.3 11.17.4 11.17.4.1 11.17.4.2 11.17.4.3 11.17.5 11.17.5.1 11.17.5.1.1 11.17.5.1.2 11.17.5.1.3 11.17.5.2 11.17.5.2.1 11.17.5.2.2 11.17.6 11.17.6.1 11.17.6.1.1 11.17.6.1.2 11.17.6.1.3 11.17.6.2 11.17.6.2.1 11.17.6.2.2
+| 11.17.2 |  | Acesso a estabelecimento comercial, industrial ou similar: |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11.17.2.1 |  | Com testada do terreno até 50 m |  | um | 0,00 |  | - |
+| 11.17.2.2 |  | Com testada do terreno de 51 a 150 m |  | um | 1.359,72 |  | única |
+| 11.17.2.3 |  | Com testada acima de 150 m |  | um | 2.720,83 |  | única |
+| 11.17.2.4 |  | Ao pátio |  | m² | 44,03 |  | anual |
+| 11.17.3 |  | Ocupação do tipo edificação/estrutura: |  |  |  |  |  |
+| 11.17.3.1 |  | Com finalidade comercial até 25 m² |  | m² | 0,00 |  | - |
+| 11.17.3.2 |  | Com finalidade comercial acima de 25 m² |  | m² | 53,67 |  | anual |
+| 11.17.3.3 |  | De estação de rádio para telefonia celular |  | m² | 89,45 |  | anual |
+| 11.17.4 |  | Ocupação do tipo placa ou faixa: |  |  |  |  |  |
+| 11.17.4.1 |  | Engenho publicitário simples |  | m² | 88,07 |  | ano ou fração |
+| 11.17.4.2 |  | Engenho publicitário iluminado |  | m² | 110,10 |  | anual ou fração |
+| 11.17.4.3 |  | Painel eletrônico |  | m² | 110,10 |  | anual ou fração |
+| 11.17.5 |  | Ocupação longitudinal |  |  |  |  |  |
+| 11.17.5.1 |  | Enterrada/subterrânea por: |  |  |  |  |  |
+| 11.17.5.1.1 |  | Cabo óptico |  | km | 5.441,67 |  | anual |
+| 11.17.5.1.2 |  | Duto |  | km | 5.441,67 |  | anual |
+| 11.17.5.1.3 |  | Rede de distribuição de energia, telefone, televisão a cabo ou similar |  | km | 5.441,67 |  | anual |
+| 11.17.5.2 |  | Aérea/suspensa por: |  |  |  |  |  |
+| 11.17.5.2.1 |  | Duto |  | km | 5.985,29 |  | anual |
+| 11.17.5.2.2 |  | Rede de distribuição de energia, telefone, televisão a cabo ou similar |  | km | 5.985,29 |  | anual |
+| 11.17.6 |  | Ocupação transversal |  |  |  |  |  |
+| 11.17.6.1 |  | Enterrada/subterrânea por: |  |  |  |  |  |
+| 11.17.6.1.1 |  | Cabo óptico |  | um | 2.720,83 |  | anual |
+| 11.17.6.1.2 |  | Duto |  | um | 2.720,83 |  | anual |
+| 11.17.6.1.3 |  | Rede de distribuição de energia, telefone, televisão a cabo ou similar |  | um | 2.720,83 |  | anual |
+| 11.17.6.2 |  | Aérea/suspensa por: |  |  |  |  |  |
+| 11.17.6.2.1 |  | Rede de distribuição de energia, telefone, televisão a cabo ou similar |  | um | 2.991,96 |  | anual |
+| 11.17.6.2.2 |  | Rede de transmissão de energia ou similar (Revogado pela Lei nº 3.835, de 15/12/2021). |  | um | 2.991,96 |  | anual |
+| Nota: - A ocupação que não conste nesta tabela tem análise individualizada. - O preço para cada travessia é de 50% do valor de uma unidade de ocupação do mesmo tipo, sendo no sentido longitudinal. |  |  |  |  |  |  |  |
+| 11.18 | Vistoria na faixa de domínio: |  |  |  |  |  |  |
+|  | Valor Anual |  | Valor Básico - VB |  |  | Valor da Vistoria - VT |  |
+| 11.18.1 | Até 1.000,00 |  | 103,22 |  |  | (**) |  |
+| 11.18.2 | De 1.000,01 a 4.000,00 |  | 206,44 |  |  | (**) |  |
+| 11.18.3 | De 4.000,01 a 40.000,00 |  | 309,66 |  |  | (**) |  |
+| 11.18.4 | Acima de 40.000,00 |  | 412,87 |  |  | (**) |  |
+| Nota: - (**) Cálculo do Valor da Vistoria: VT = VB + (0,67 x D). - D - Distância - é a medida em km do local da vistoria em relação à sede em Palmas. |  |  |  |  |  |  |  |
 
-Acesso a estabelecimento comercial, industrial ou similar: Com testada do terreno até 50 m um Com testada do terreno de 51 a 150 m um Com testada acima de 150 m um Ao pátio m² Ocupação do tipo edificação/estrutura: Com finalidade comercial até 25 m² m² Com finalidade comercial acima de 25 m² m² De estação de rádio para telefonia celular m² Ocupação do tipo placa ou faixa: Engenho publicitário simples m² Engenho publicitário iluminado m² Painel eletrônico m² Ocupação longitudinal Enterrada/subterrânea por: Cabo óptico km Duto km Rede de distribuição de energia, telefone, km televisão a cabo ou similar Aérea/suspensa por: Duto km Rede de distribuição de energia, telefone, km televisão a cabo ou similar Ocupação transversal Enterrada/subterrânea por: Cabo óptico um Duto um Rede de distribuição de energia, telefone, um televisão a cabo ou similar Aérea/suspensa por: Rede de distribuição de energia, telefone, um televisão a cabo ou similar Rede de transmissão de energia ou similar um (Revogado pela Lei nº 3.835, de 15/12/2021).
+*Ítem 11 com redação determinada pela Lei nº 3.019, de 30/09/2015. *Ítem 11 com redação determinada pela Lei nº 1.1876, de 20/12/2007. *Ítem 11 acrescentado pela Lei nº 1.418, de 28/11/2003. *Ítem 11 e 11.1 com redação determinada pela Lei nº 3.835, de 15/12/2021.
 
-0,00 1.359,72 2.720,83 44,03
-
-única única anual
-
-0,00 53,67 89,45
-
-anual anual
-
-88,07 ano ou fração 110,10 anual ou fração 110,10 anual ou fração 5.441,67 5.441,67
-
-anual anual
-
-5.441,67
-
-anual
-
-5.985,29
-
-anual
-
-5.985,29
-
-anual
-
-2.720,83 2.720,83
-
-anual anual anual
-
-2.720,83 2.991,96
-
-anual
-
-2.991,96
-
-anual
-
-Nota: - A ocupação que não conste nesta tabela tem análise individualizada. - O preço para cada travessia é de 50% do valor de uma unidade de ocupação do mesmo tipo, sendo no sentido longitudinal. 11.18 Vistoria na faixa de domínio: Valor Anual Valor Básico - VB Valor da Vistoria - VT 11.18.1 Até 1.000,00 103,22 (**) 11.18.2 De 1.000,01 a 4.000,00 206,44 (**) 11.18.3 De 4.000,01 a 40.000,00 309,66 (**) 11.18.4 Acima de 40.000,00 412,87 (**) Nota: - (**) Cálculo do Valor da Vistoria: VT = VB + (0,67 x D). - D - Distância - é a medida em km do local da vistoria em relação à sede em Palmas.
-
-*Ítem 11 com redação determinada pela Lei nº 3.019, de 30/09/2015. *Ítem 11 com redação determinada pela Lei nº 1.1876, de 20/12/2007.
-
-*Ítem 11 acrescentado pela Lei nº 1.418, de 28/11/2003. *Ítem 11 e 11.1 com redação determinada pela Lei nº 3.835, de 15/12/2021. 12 ITEM 12.1 12.1.1
-
-ATOS RELACIONADOS À AGÊNCIA DE DEFESA AGROPECUÁRIA DO ESTADO DO TOCANTINS – ADAPEC/TOCANTINS SERVIÇO UNIDADE VALOR R$ GUIA DE TRÂNSITO ANIMAL – GTA GUIA DE TRÂNSITO ANIMAL – GTA SEM A CONTRIBUIÇÃO VOLUNTÁRIA AO FUNDEAGRO
+| 12 | ATOS RELACIONADOS À AGÊNCIA DE DEFESA AGROPECUÁRIA DO ESTADO DO TOCANTINS – ADAPEC/TOCANTINS |  |  |
+| --- | --- | --- | --- |
+| ITEM | SERVIÇO | UNIDADE | VALOR R$ |
+| 12.1 | GUIA DE TRÂNSITO ANIMAL – GTA |  |  |
+| 12.1.1 | GUIA DE TRÂNSITO ANIMAL – GTA SEM A CONTRIBUIÇÃO VOLUNTÁRIA AO FUNDEAGRO |  |  |
 
 150
 
-12.1.1.1 12.1.1.2 12.1.1.3 12.1.2 12.1.2.1 12.1.2.2 12.1.2.3 12.1.2.4 12.1.3 12.1.4 12.1.5 12.1.6 12.1.7 12.1.8 12.1.9 12.1.10 12.1.11 12.1.12 12.2 12.2.1 12.2.2 12.2.3 12.3 12.3.1 12.3.2 12.4 12.4.1 12.4.2 12.4.3 12.4.4 12.5 12.5.1 12.5.2 12.6 12.6.1 12.6.1.1 12.6.1.2
-
-Bovinos e Bubalinos documento 6,00 Trânsito por animal intraestadual animal 1,50 Trânsito por animal interestadual animal 2,00 GUIA DE TRÂNSITO ANIMAL – GTA COM A CONTRIBUIÇÃO VOLUNTÁRIA AO FUNDEAGRO Bovinos e Bubalinos documento 6,00 Trânsito por animal intraestadual animal 0,90 Trânsito por animal interestadual animal 1,20 Contribuição FUNDEAGRO animal 0,50 Retornando de leilão/exposição p/propriedade de origem documento 6,00 Diferentes propriedades/locações de um mesmo proprietário, documento 6,00 dentro do Estado Equídeos documento 15,00 Suídeos (suíno doméstico e javali), caprinos e ovinos – até 10 documento 15,00 animais Suídeos (suíno doméstico e javali), caprinos e ovinos – acima animal 2,00 de 10 animais Galinhas, pinto de um dia e ovos férteis e codorna – lote de 500 documento 3,00 unidades ou fração Aves de Produção (galinha d’angola, peru, avestruz, ema, animal 3,00 perdiz chucar), (exceto galinhas e codornas) Coelhos documento 15,00 Animais Silvestres documento 15,00 Animais Aquáticos (peixes, anfíbios, moluscos, crustáceo) e documento 15,00 demais invertebrados CERTIFICADO DE INSPEÇÃO SANITÁRIA MODELO – E (CIS-E) E OUTROS Couro, sebo, lã, chifre e outros subprodutos tonelada/fração 10,00 Certificado de Vacinação contra Brucelose - CVB animal 1,20 Serviço de vacinação Antibrucelose por animal (vacina por animal 2,00 conta do produtor) EXAMES LABORATORIAIS Exame de Imunodifusão em gel de Agar para AIE (por animal De 01 a 06 Unid. 25,00 testado) De 07 a 20 Unid. 18,00 Acima de 20 Unid. 15,00 Diagnóstico de AIE pelo método de ELISA (por animal De 01 a 06 Unid. 40,00 testado) De 07 a 20 Unid. 35,00 Acima de 20 Unid. 20,00 MATERIAIS GRÁFICOS PARA USO DE MÉDICO VETERINÁRIO AUTÔNOMO Atestado de Vacinação para Brucelose bloco 30,00 Resenha para AIE bloco 15,00 Bloco de GTA bloco 500,00 Folhas soltas para emissão de GTA on-line pacote c/ 25 500,00 unidades DESINFECÇÃO DE VEÍCULOS INGRESSANDO NO ESTADO DO TOCANTINS ORIUNDO DE ESTADOS CLASSIFICADOS COMO MÉDIO, ALTO, OU RISCO DESCONHECIDO PARA FEBRE AFTOSA Veículos transportadores de produtos e subprodutos de origem animal, ou 20,00 transportando animais vivos desprovido de qualquer tipo de cama inorgânica ou orgânica. Veículos transportadores animais vivos com qualquer tipo de cama inorgânica ou 60,00 orgânica. CONCESSÃO DE LICENÇA DE FUNCIONAMENTO Licença de funcionamento para lojas agropecuárias, Eventos Pecuários e Certificadora (SISBOV). Licença de funcionamento para Empreendedor individual Licença de funcionamento para Microempreendedor
-
-100,00 150,00
+| 12.1.1.1 | Bovinos e Bubalinos | documento | 6,00 |
+| --- | --- | --- | --- |
+| 12.1.1.2 | Trânsito por animal intraestadual | animal | 1,50 |
+| 12.1.1.3 | Trânsito por animal interestadual | animal | 2,00 |
+| 12.1.2 | GUIA DE TRÂNSITO ANIMAL – GTA COM A CONTRIBUIÇÃO VOLUNTÁRIA AO FUNDEAGRO |  |  |
+| 12.1.2.1 | Bovinos e Bubalinos | documento | 6,00 |
+| 12.1.2.2 | Trânsito por animal intraestadual | animal | 0,90 |
+| 12.1.2.3 | Trânsito por animal interestadual | animal | 1,20 |
+| 12.1.2.4 | Contribuição FUNDEAGRO | animal | 0,50 |
+| 12.1.3 | Retornando de leilão/exposição p/propriedade de origem | documento | 6,00 |
+| 12.1.4 | Diferentes propriedades/locações de um mesmo proprietário, dentro do Estado | documento | 6,00 |
+| 12.1.5 | Equídeos | documento | 15,00 |
+| 12.1.6 | Suídeos (suíno doméstico e javali), caprinos e ovinos – até 10 animais | documento | 15,00 |
+| 12.1.7 | Suídeos (suíno doméstico e javali), caprinos e ovinos – acima de 10 animais | animal | 2,00 |
+| 12.1.8 | Galinhas, pinto de um dia e ovos férteis e codorna – lote de 500 unidades ou fração | documento | 3,00 |
+| 12.1.9 | Aves de Produção (galinha d’angola, peru, avestruz, ema, perdiz chucar), (exceto galinhas e codornas) | animal | 3,00 |
+| 12.1.10 | Coelhos | documento | 15,00 |
+| 12.1.11 | Animais Silvestres | documento | 15,00 |
+| 12.1.12 | Animais Aquáticos (peixes, anfíbios, moluscos, crustáceo) e demais invertebrados | documento | 15,00 |
+| 12.2 | CERTIFICADO DE INSPEÇÃO SANITÁRIA MODELO – E (CIS-E) E OUTROS |  |  |
+| 12.2.1 | Couro, sebo, lã, chifre e outros subprodutos | tonelada/fração | 10,00 |
+| 12.2.2 | Certificado de Vacinação contra Brucelose - CVB | animal | 1,20 |
+| 12.2.3 | Serviço de vacinação Antibrucelose por animal (vacina por conta do produtor) | animal | 2,00 |
+| 12.3 | EXAMES LABORATORIAIS |  |  |
+| 12.3.1 | Exame de Imunodifusão em gel de Agar para AIE (por animal testado) | De 01 a 06 Unid. | 25,00 |
+|  |  | De 07 a 20 Unid. | 18,00 |
+|  |  | Acima de 20 Unid. | 15,00 |
+| 12.3.2 | Diagnóstico de AIE pelo método de ELISA (por animal testado) | De 01 a 06 Unid. | 40,00 |
+|  |  | De 07 a 20 Unid. | 35,00 |
+|  |  | Acima de 20 Unid. | 20,00 |
+| 12.4 | MATERIAIS GRÁFICOS PARA USO DE MÉDICO VETERINÁRIO AUTÔNOMO |  |  |
+| 12.4.1 | Atestado de Vacinação para Brucelose | bloco | 30,00 |
+| 12.4.2 | Resenha para AIE | bloco | 15,00 |
+| 12.4.3 | Bloco de GTA | bloco | 500,00 |
+| 12.4.4 | Folhas soltas para emissão de GTA on-line | pacote c/ 25 unidades | 500,00 |
+| 12.5 | DESINFECÇÃO DE VEÍCULOS INGRESSANDO NO ESTADO DO TOCANTINS ORIUNDO DE ESTADOS CLASSIFICADOS COMO MÉDIO, ALTO, OU RISCO DESCONHECIDO PARA FEBRE AFTOSA |  |  |
+| 12.5.1 | Veículos transportadores de produtos e subprodutos de origem animal, ou transportando animais vivos desprovido de qualquer tipo de cama inorgânica ou orgânica. |  | 20,00 |
+| 12.5.2 | Veículos transportadores animais vivos com qualquer tipo de cama inorgânica ou orgânica. |  | 60,00 |
+| 12.6 | CONCESSÃO DE LICENÇA DE FUNCIONAMENTO |  |  |
+| 12.6.1 | Licença de funcionamento para lojas agropecuárias, Eventos Pecuários e Certificadora (SISBOV). |  |  |
+| 12.6.1.1 | Licença de funcionamento para Empreendedor individual |  | 100,00 |
+| 12.6.1.2 | Licença de funcionamento para Microempreendedor |  | 150,00 |
 
 151
 
-12.6.1.3 12.6.1.4 12.6.1.5 12.6.1.6 12.6.1.7 12.6.1.8 12.6.1.9 12.6.1.10 12.6.2 12.6.2.1 12.6.2.2 12.7 12.7.1 12.7.2 12.7.3
-
-12.8 12.8.1 12.8.2 12.8.3 12.8.4 12.8.5 12.8.6 12.8.7 12.8.7.1 12.8.7.2 12.9 12.9.1 12.9.1.1 12.9.1.2 12.9.1.3 12.9.1.4 12.9.1.5 12.9.2 12.9.2.1 12.9.2.2 12.9.2.3 12.9.2.4
-
-Licença de funcionamento pessoa jurídica com Capital social registrado nos valores entre R$ 1.000,00 até R$ 5.000,00 Licença de funcionamento pessoa jurídica com Capital social registrado nos valores entre R$ 5.001,00 até R$ 10.000,00 Licença de funcionamento pessoa jurídica com Capital social registrado nos valores entre R$ 10.001,00 até R$ 50.000,00 Licença de funcionamento pessoa jurídica com Capital social registrado no valor acima de R$ 50.000,00 Recadastramento de lojas agropecuárias (INSUMOS AGRÍCOLAS E PECUÁRIOS) e Eventos Pecuários e Certificadora Credenciada SISBOV Atualização Cadastral Serviço Especial de Fiscalização por Eventos Pecuários Autorização para realização de Eventos Pecuários Prestador de Serviço na Aplicação de Agrotóxico Cadastro de Empresa Prestadora de serviço na aplicação de agrotóxico. Destinado a recadastramento de prestadores de serviço na aplicação de agrotóxico. EMPRESA PRODUTORA, IMPORTADORA, FORMULADORA, REGISTRADORA E OUTROS E PRODUTOS AGROTÓXICOS Cadastro para Registro de Empresa Produtora, Importadora, formuladora, registradora e outros de Agrotóxicos. Cadastro e Recadastramento de Produto Agrotóxico para o Comércio no Estado Atualização de Cadastros de Empresas Produtora, Importadora, formuladora, registradora e outros de Agrotóxicos (Mudança de Razão Social, de Titularidade de Produto, Mudança de Marca Comercial e Outros) SANIDADE VEGETAL Autorização Interna de Transporte de Mudas de Abacaxi Cadastramento de Unidade de Produção Cadastramento de Unidade de Consolidação Permissão de Trânsito de Vegetais – PTV Fornecimento de Numeração de Certificado Fitossanitário de Origem – CFO e/ou Certificado Fitossanitário de Origem Consolidado – CFOC (por bloco de 50 números) Inscrição no Curso de Habilitação de Profissional para Emissão de CFO/CFOC Atos referentes a produtores de culturas, com programa fitossanitário, conforme área plantada Até 100ha plantados Acima de 100ha plantados (acréscimo por hectare) INSPEÇÃO ANIMAL Registro de Estabelecimento Industrial (bovinos, bubalinos e quinos) De 01 a 50 animais/dia De 51 a 100 animais/dia De 101 a 300 animais/dia De 301 a 500 animais/dia Acima de 500 animais/dia Registro de Estabelecimento Industrial (suíno, caprino e ovino) De 01 a 50 animais/dia De 51 a 75 animais/dia De 76 a 100 animais/dia De 101 a 300 animais/dia
-
-180,00 240,00 426,00 600,00 142,00 42,00 700,00 200,00 426,00 142,00
-
-852,00 852,00 426,00
-
-7,00 25,00 50,00 20,00 20,00 300,00
-
-50,00 0,25
-
-282,00 423,00 564,00 705,00 987,00 141,00 211,50 282,00 352,50
+| 12.6.1.3 | Licença de funcionamento pessoa jurídica com Capital social registrado nos valores entre R$ 1.000,00 até R$ 5.000,00 |  | 180,00 |
+| --- | --- | --- | --- |
+| 12.6.1.4 | Licença de funcionamento pessoa jurídica com Capital social registrado nos valores entre R$ 5.001,00 até R$ 10.000,00 |  | 240,00 |
+| 12.6.1.5 | Licença de funcionamento pessoa jurídica com Capital social registrado nos valores entre R$ 10.001,00 até R$ 50.000,00 |  | 426,00 |
+| 12.6.1.6 | Licença de funcionamento pessoa jurídica com Capital social registrado no valor acima de R$ 50.000,00 |  | 600,00 |
+| 12.6.1.7 | Recadastramento de lojas agropecuárias (INSUMOS AGRÍCOLAS E PECUÁRIOS) e Eventos Pecuários e Certificadora Credenciada SISBOV |  | 142,00 |
+| 12.6.1.8 | Atualização Cadastral |  | 42,00 |
+| 12.6.1.9 | Serviço Especial de Fiscalização por Eventos Pecuários |  | 700,00 |
+| 12.6.1.10 | Autorização para realização de Eventos Pecuários |  | 200,00 |
+| 12.6.2 | Prestador de Serviço na Aplicação de Agrotóxico |  |  |
+| 12.6.2.1 | Cadastro de Empresa Prestadora de serviço na aplicação de agrotóxico. |  | 426,00 |
+| 12.6.2.2 | Destinado a recadastramento de prestadores de serviço na aplicação de agrotóxico. |  | 142,00 |
+| 12.7 | EMPRESA PRODUTORA, IMPORTADORA, FORMULADORA, REGISTRADORA E OUTROS E PRODUTOS AGROTÓXICOS |  |  |
+| 12.7.1 | Cadastro para Registro de Empresa Produtora, Importadora, formuladora, registradora e outros de Agrotóxicos. |  | 852,00 |
+| 12.7.2 | Cadastro e Recadastramento de Produto Agrotóxico para o Comércio no Estado |  | 852,00 |
+| 12.7.3 | Atualização de Cadastros de Empresas Produtora, Importadora, formuladora, registradora e outros de Agrotóxicos (Mudança de Razão Social, de Titularidade de Produto, Mudança de Marca Comercial e Outros) |  | 426,00 |
+| 12.8 | SANIDADE VEGETAL |  |  |
+| 12.8.1 | Autorização Interna de Transporte de Mudas de Abacaxi |  | 7,00 |
+| 12.8.2 | Cadastramento de Unidade de Produção |  | 25,00 |
+| 12.8.3 | Cadastramento de Unidade de Consolidação |  | 50,00 |
+| 12.8.4 | Permissão de Trânsito de Vegetais – PTV |  | 20,00 |
+| 12.8.5 | Fornecimento de Numeração de Certificado Fitossanitário de Origem – CFO e/ou Certificado Fitossanitário de Origem Consolidado – CFOC (por bloco de 50 números) |  | 20,00 |
+| 12.8.6 | Inscrição no Curso de Habilitação de Profissional para Emissão de CFO/CFOC |  | 300,00 |
+| 12.8.7 | Atos referentes a produtores de culturas, com programa fitossanitário, conforme área plantada |  |  |
+| 12.8.7.1 | Até 100ha plantados |  | 50,00 |
+| 12.8.7.2 | Acima de 100ha plantados (acréscimo por hectare) |  | 0,25 |
+| 12.9 | INSPEÇÃO ANIMAL |  |  |
+| 12.9.1 | Registro de Estabelecimento Industrial (bovinos, bubalinos e quinos) |  |  |
+| 12.9.1.1 | De 01 a 50 animais/dia |  | 282,00 |
+| 12.9.1.2 | De 51 a 100 animais/dia |  | 423,00 |
+| 12.9.1.3 | De 101 a 300 animais/dia |  | 564,00 |
+| 12.9.1.4 | De 301 a 500 animais/dia |  | 705,00 |
+| 12.9.1.5 | Acima de 500 animais/dia |  | 987,00 |
+| 12.9.2 | Registro de Estabelecimento Industrial (suíno, caprino e ovino) |  |  |
+| 12.9.2.1 | De 01 a 50 animais/dia |  | 141,00 |
+| 12.9.2.2 | De 51 a 75 animais/dia |  | 211,50 |
+| 12.9.2.3 | De 76 a 100 animais/dia |  | 282,00 |
+| 12.9.2.4 | De 101 a 300 animais/dia |  | 352,50 |
 
 152
 
-12.9.2.5 12.9.2.6 12.9.3 12.9.3.1 12.9.3.2 12.9.3.3 12.9.3.4 12.9.3.5 12.9.3.6 12.9.4 12.9.4.1 12.9.4.2 12.9.4.3 12.9.4.4 12.9.4.5 12.9.5 12.9.6 12.9.7 12.9.7.1 12.9.7.2 12.9.7.3 12.9.7.4 12.9.7.5 12.9.8 12.9.8.1 12.9.8.2 12.9.8.3 12.9.8.4 12.9.8.5 12.9.8.6 12.9.9 12.9.9.1 12.9.9.2 12.9.9.3 12.9.9.4 12.9.9.5 12.10 12.10.1 12.10.2 12.10.3 12.10.4 12.10.5 12.11 12.11.1 12.11.2 12.11.3 12.11.4 12.11.5 12.11.6
+| 12.9.2.5 | De 301 a 700 animais/dia |  | 493,50 |
+| --- | --- | --- | --- |
+| 12.9.2.6 | Acima de 700 animais/dia |  | 634,50 |
+| 12.9.3 | Registro de Estabelecimento Industrial de Aves (pequeno porte) |  |  |
+| 12.9.3.1 | Até 1.000 aves/dia |  | 141,00 |
+| 12.9.3.2 | 1.001 a 5.000 aves/dia |  | 211,50 |
+| 12.9.3.3 | 5.001 a 8.000 aves/dia |  | 282,00 |
+| 12.9.3.4 | 8.001 a 10.000 aves/dia |  | 352,50 |
+| 12.9.3.5 | 10.001 a 20.000 aves/dia |  | 493,50 |
+| 12.9.3.6 | Acima de 20.000 aves/dia |  | 634,50 |
+| 12.9.4 | Registro de Estabelecimento Industrial entrepostos (carne, leite, pescado) |  |  |
+| 12.9.4.1 | Até 100Kg de produto/dia |  | 141,00 |
+| 12.9.4.2 | De 101 a 500Kg de produto/dia |  | 211,50 |
+| 12.9.4.3 | De 501 a 1.000Kg de produto/dia |  | 282,00 |
+| 12.9.4.4 | De 1.001 a 10.000Kg de produto/dia |  | 352,50 |
+| 12.9.4.5 | Acima de 10.000Kg de produto/dia |  | 564,00 |
+| 12.9.5 | Entreposto de Ovos e Indústrias de Seus Derivados |  | 211,00 |
+| 12.9.6 | Entreposto de Mel e Cera de Abelha |  | 141,00 |
+| 12.9.7 | Registro de Indústrias de Beneficiamento do Leite |  |  |
+| 12.9.7.1 | Até 10.000 litros/dia |  | 282,00 |
+| 12.9.7.2 | De 10.001 a 20.000 litros/dia |  | 423,00 |
+| 12.9.7.3 | De 20.001 a 40.000 litros/dia |  | 564,00 |
+| 12.9.7.4 | De 40.001 a 80.000 litros/dia |  | 705,00 |
+| 12.9.7.5 | Acima de 80.000 litros/dia |  | 846,00 |
+| 12.9.8 | Registro de Beneficiamento de Derivados do Leite |  |  |
+| 12.9.8.1 | Até 100Kg de produto/dia |  | 141,00 |
+| 12.9.8.2 | De 100 a 200Kg de produto/dia |  | 211,50 |
+| 12.9.8.3 | De 201 a 500Kg de produto/dia |  | 282,00 |
+| 12.9.8.4 | De 501 a 1.000Kg de produto/dia |  | 352,50 |
+| 12.9.8.5 | De 1.001 a 10.000Kg de produto/dia |  | 493,50 |
+| 12.9.8.6 | Acima de 10.000Kg de produto/dia |  | 564,00 |
+| 12.9.9 | Indústrias de Outros Produtos Cárneos (conserva, defumados, embutidos) |  |  |
+| 12.9.9.1 | Até 100Kg de produto/dia |  | 211,50 |
+| 12.9.9.2 | De 101 a 500Kg de produto/dia |  | 282,00 |
+| 12.9.9.3 | De 501 a 1.000Kg de produto/dia |  | 423,00 |
+| 12.9.9.4 | De 1.001 a 10.000Kg de produto/dia |  | 564,00 |
+| 12.9.9.5 | Acima de 10.000Kg de produto/dia |  | 705,00 |
+| 12.10 | Recredenciamento de Empresas |  |  |
+| 12.10.1 | Abatedouros Matadouros e Frigoríficos |  | 169,20 |
+| 12.10.2 | Entrepostos de Carnes, Leite, Mel, ovos e outros |  | 169,20 |
+| 12.10.3 | Fábricas de Produtos Cárneos |  | 169,20 |
+| 12.10.4 | Laticínios em Geral |  | 169,20 |
+| 12.10.5 | Fábricas de Laticínios |  | 169,20 |
+| 12.11 | Serviços de Inspeção |  |  |
+| 12.11.1 | Vistorias (inicial, final, acompanhamento da construção registro de produtos) |  | 112,80 |
+| 12.11.2 | Verificação da obra (por vistoria) |  | 112,80 |
+| 12.11.3 | Aprovação de projeto industrial (90 dias do protocolo à aprovação) |  | 112,80 |
+| 12.11.4 | Alteração da Razão Social |  | 141,00 |
+| 12.11.5 | Registro de Produtos (Avaliação de Processos, Emissão de Registro) |  | 112,80 |
+| 12.11.6 | Aprovação de processo de rotulagem (90 dias do protocolo à aprovação) |  | 112,80 |
 
-De 301 a 700 animais/dia Acima de 700 animais/dia Registro de Estabelecimento Industrial de Aves (pequeno porte) Até 1.000 aves/dia 1.001 a 5.000 aves/dia 5.001 a 8.000 aves/dia 8.001 a 10.000 aves/dia 10.001 a 20.000 aves/dia Acima de 20.000 aves/dia Registro de Estabelecimento Industrial entrepostos (carne, leite, pescado) Até 100Kg de produto/dia De 101 a 500Kg de produto/dia De 501 a 1.000Kg de produto/dia De 1.001 a 10.000Kg de produto/dia Acima de 10.000Kg de produto/dia Entreposto de Ovos e Indústrias de Seus Derivados Entreposto de Mel e Cera de Abelha Registro de Indústrias de Beneficiamento do Leite Até 10.000 litros/dia De 10.001 a 20.000 litros/dia De 20.001 a 40.000 litros/dia De 40.001 a 80.000 litros/dia Acima de 80.000 litros/dia Registro de Beneficiamento de Derivados do Leite Até 100Kg de produto/dia De 100 a 200Kg de produto/dia De 201 a 500Kg de produto/dia De 501 a 1.000Kg de produto/dia De 1.001 a 10.000Kg de produto/dia Acima de 10.000Kg de produto/dia Indústrias de Outros Produtos Cárneos (conserva, defumados, embutidos) Até 100Kg de produto/dia De 101 a 500Kg de produto/dia De 501 a 1.000Kg de produto/dia De 1.001 a 10.000Kg de produto/dia Acima de 10.000Kg de produto/dia Recredenciamento de Empresas Abatedouros Matadouros e Frigoríficos Entrepostos de Carnes, Leite, Mel, ovos e outros Fábricas de Produtos Cárneos Laticínios em Geral Fábricas de Laticínios Serviços de Inspeção Vistorias (inicial, final, acompanhamento da construção registro de produtos) Verificação da obra (por vistoria) Aprovação de projeto industrial (90 dias do protocolo à aprovação) Alteração da Razão Social Registro de Produtos (Avaliação de Processos, Emissão de Registro) Aprovação de processo de rotulagem (90 dias do protocolo à aprovação)
-
-*Ítem 12 com redação determinada pela Lei nº 3.019, de 30/09/2015.
-
-*Ítem 12 acrescentado pela Lei nº 1.844, de 08/11/2007.
-
-493,50 634,50 141,00 211,50 282,00 352,50 493,50 634,50 141,00 211,50 282,00 352,50 564,00 211,00 141,00 282,00 423,00 564,00 705,00 846,00 141,00 211,50 282,00 352,50 493,50 564,00 211,50 282,00 423,00 564,00 705,00 169,20 169,20 169,20 169,20 169,20 112,80 112,80 112,80 141,00 112,80 112,80
+*Ítem 12 com redação determinada pela Lei nº 3.019, de 30/09/2015. *Ítem 12 acrescentado pela Lei nº 1.844, de 08/11/2007.
 
 153
 
-ATOS DA FUNDAÇÃO DE MEDICINA TROPICAL DO TOCANTINS *13 13.1 Evento científico para estudantes 13.2 Evento científico para profissionais 13.3 Evento científico para estudante mais um curso 13.4 Evento científico para estudante mais dois cursos 13.5 Evento científico para estudante mais três cursos 13.6 Evento científico para profissionais mais um curso 13.7 Evento científico para profissionais mais dois cursos 13.8 Evento científico para profissionais mais três cursos 13.9 Capacitação – Tipo A 13.10 Capacitação – Tipo B 13.11 Capacitação – Tipo C 13.12 Capacitação – Tipo D 13.13 Taxa de expediente 13.14 Taxa administrativa 13.15 Assessoria Técnico-científica *Ítem 13 acrescentado pela Lei nº 2006, de 17/12/2008.
-
-50,00 100,00 95,00 140,00 185,00 145,00 190,00 235,00 45,00 75,00 100,00 200,00 5,00 150,00 -
-
-*14
-
-ATOS RELACIONADOS AO DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN/TO
-
-14.1
-
-VEÍCULOS
-
-14.1.1
-
-Atraso de licenciamento
-
-36,86
-
-14.1.2
-
-Baixa de veículo
-
-57,51
-
-14.1.3
-
-Baixa/inclusão de reserva e alienação
-
-86,71
-
-14.1.4
-
-Bloqueio administrativo
-
-26,54
-
-14.1.5
-
-Certidão sobre veículos
-
-17,69
-
-14.1.6
-
-Comunicação de venda de veículo
-
-17,69
-
-14.1.7
-
-Exame técnico pericial veicular
-
-265,44
-
-14.1.8
-
-Gravação de motor (procura por cadastramento sem ônus)
-
-49,99
-
-Inclusão no RENAVAM
-
-73,74
-
-14.1.9
-
-VALOR (R$)
-
-.......................................................................................................................................................................................................... 14.1.13
-
-Inspeção veicular de segurança em motonetas e motocicletas, triciclos e quadriciclos
-
-88,48
-
-14.1.14
-
-Inspeção veicular de segurança em veículos de passeio e utilitários
-
-140,10
-
-14.1.15
-
-Inspeção veicular de segurança em veículos pesados
-
-294,94
-
-14.1.16
-
-Lacração de veículo
-
-44,25
-
-14.1.17
-
-Licenciamento anual
-
-79,63
-
-14.1.18
-
-Mudança de característica
-
-110,60
-
-14.1.19
-
-Mudança de categoria (veículos)
-
-77,13
-
-14.1.20
-
-Multa de Certificado de Registro de Veículo - CRV
-
-188,30
-
-14.1.21
-
-Multa por alteração não autorizada
-
-188,30
-
-14.1.22
-
-Multa de inspeção veicular em motocicletas
-
-132,73
-
-14.1.23
-
-Multa de inspeção veicular em veículos leves
-
-202,77
-
-14.1.24
-
-Multa de inspeção veicular em veículos pesados
-
-442,41
-
-14.1.25
-
-Placa especial (escolha dentre as placas livres)
-
-176,96
-
-14.1.26
-
-Primeiro emplacamento
-
-87,89
-
-14.1.27
-
-Regravação de chassi
-
-92,32
-
-14.1.28
-
-Segunda via de Certificado de Registro de Veículo - CRV
-
-169,59
+| *13 | ATOS DA FUNDAÇÃO DE MEDICINA TROPICAL DO TOCANTINS |  |
+| --- | --- | --- |
+| 13.1 | Evento científico para estudantes | 50,00 |
+| 13.2 | Evento científico para profissionais | 100,00 |
+| 13.3 | Evento científico para estudante mais um curso | 95,00 |
+| 13.4 | Evento científico para estudante mais dois cursos | 140,00 |
+| 13.5 | Evento científico para estudante mais três cursos | 185,00 |
+| 13.6 | Evento científico para profissionais mais um curso | 145,00 |
+| 13.7 | Evento científico para profissionais mais dois cursos | 190,00 |
+| 13.8 | Evento científico para profissionais mais três cursos | 235,00 |
+| 13.9 | Capacitação – Tipo A | 45,00 |
+| 13.10 | Capacitação – Tipo B | 75,00 |
+| 13.11 | Capacitação – Tipo C | 100,00 |
+| 13.12 | Capacitação – Tipo D | 200,00 |
+| 13.13 | Taxa de expediente | 5,00 |
+| 13.14 | Taxa administrativa | 150,00 |
+| 13.15 | Assessoria Técnico-científica | - |
+
+*Ítem 13 acrescentado pela Lei nº 2006, de 17/12/2008.
+
+| *14 | ATOS RELACIONADOS AO DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN/TO |  |
+| --- | --- | --- |
+| 14.1 | VEÍCULOS | VALOR (R$) |
+| 14.1.1 | Atraso de licenciamento | 36,86 |
+| 14.1.2 | Baixa de veículo | 57,51 |
+| 14.1.3 | Baixa/inclusão de reserva e alienação | 86,71 |
+| 14.1.4 | Bloqueio administrativo | 26,54 |
+| 14.1.5 | Certidão sobre veículos | 17,69 |
+| 14.1.6 | Comunicação de venda de veículo | 17,69 |
+| 14.1.7 | Exame técnico pericial veicular | 265,44 |
+| 14.1.8 | Gravação de motor (procura por cadastramento sem ônus) | 49,99 |
+| 14.1.9 | Inclusão no RENAVAM | 73,74 |
+| .......................................................................................................................................................................................................... |  |  |
+| 14.1.13 | Inspeção veicular de segurança em motonetas e motocicletas, triciclos e quadriciclos | 88,48 |
+| 14.1.14 | Inspeção veicular de segurança em veículos de passeio e utilitários | 140,10 |
+| 14.1.15 | Inspeção veicular de segurança em veículos pesados | 294,94 |
+| 14.1.16 | Lacração de veículo | 44,25 |
+| 14.1.17 | Licenciamento anual | 79,63 |
+| 14.1.18 | Mudança de característica | 110,60 |
+| 14.1.19 | Mudança de categoria (veículos) | 77,13 |
+| 14.1.20 | Multa de Certificado de Registro de Veículo - CRV | 188,30 |
+| 14.1.21 | Multa por alteração não autorizada | 188,30 |
+| 14.1.22 | Multa de inspeção veicular em motocicletas | 132,73 |
+| 14.1.23 | Multa de inspeção veicular em veículos leves | 202,77 |
+| 14.1.24 | Multa de inspeção veicular em veículos pesados | 442,41 |
+| 14.1.25 | Placa especial (escolha dentre as placas livres) | 176,96 |
+| 14.1.26 | Primeiro emplacamento | 87,89 |
+| 14.1.27 | Regravação de chassi | 92,32 |
+| 14.1.28 | Segunda via de Certificado de Registro de Veículo - CRV | 169,59 |
 
 154
 
-14.1.29
-
-Segunda via de Certificado de Registro de Licenciamento de Veículo - CRLV
-
-36,86
-
-14.1.30
-
-Transferência de jurisdição de veículo
-
-29,49
-
-14.1.31
-
-Transferência de propriedade
-
-110,60
-
-14.1.32
-
-Vistoria domiciliar
-
-198,80
-
-14.1.33
-
-Vistorias de regularização e transferência
-
-165,00
-
-14.1.34
-
-Vistoria lacrada em veículo
-
-198,80
-
-14.1.35
-
-Inspeção veicular (aferição de gases, poluentes e ruídos em motonetas e motocicletas, triciclos e quadriciclos)
-
-78,00
-
-14.1.36
-
-Inspeção veicular (aferição de gases, poluentes e ruídos em veículos de passeio e utilitários) Inspeção veicular (aferição de gases, poluentes e ruídos em veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares)
-
-118,00
-
-14.1.37
-
-148,00
-
-14.2
-
-CARTEIRA NACIONAL DE HABILITAÇÃO (CNH/CNH-D)
-
-14.2.1
-
-Avaliação para fins pedagógicos
-
-88,48
-
-14.2.2
-
-Certidão sobre condutores
-
-17,69
-
-14.2.3
-
-Expedição de permissão internacional para dirigir
-
-138,00
-
-14.2.4
-
-Inclusão de curso de capacitação de condutor em CNH
-
-62,40
-
-14.2.5
-
-Mudança/Adição de categoria (CNH)
-
-178,28
-
-14.2.6
-
-Primeira habilitação
-
-221,21
-
-14.2.7
-
-Prova de atualização
-
-26,54
-
-14.2.8
-
-Reconstituição de processo de CNH
-
-138,00
-
-14.2.9
-
-Renovação de CNH
-
-128,35
-
-14.2.10
-
-Reteste de CNH (prova de Legislação de Trânsito – LT e Prova de Direção – PD)
-
-44,25
-
-14.2.11
-
-Segunda via de CNH
-
-53,49
-
-14.2.12
-
-Transferência de jurisdição de candidato a CNH
-
-221,21
-
-14.2.13
-
-Transferência de jurisdição de condutor
-
-62,40
-
-14.2.14
-
-Troca para CNH definitiva
-
-58,99
-
-14.3
-
-CREDENCIAMENTO
-
-14.3.1
-
-Anual de autoescola
-
-320,89
-
-14.3.2
-
-Anual de despachante
-
-320,89
-
-14.3.3
-
-Anual de empregado de despachante de autoescola
-
-58,99
-
-14.3.4
-
-Anual de instituição financeira
-
-14.3.5
-
-1.769,63
-
-Anual de médico ou de psicólogo para realização de exame de sanidade física e mental
-
-320,89
-
-Anual para clínicas médicas e psicológicas
-
-375,00
-
-Anual para funcionamento de Centro de Formação de Condutores "A", "B" e "AB"
-
-320,89
-
-14.3.8
-
-Anual para instrutor de autoescola
-
-58,99
-
-14.3.9
-
-Anual para oficinas
-
-320,89
-
-14.3.10
-
-Anual para oficinas de desmonte
-
-320,89
-
-14.3.6 14.3.7
-
-14.3.11 14.3.12
-
-Anual para empresa prestadora de serviço de remoção, depósito e guarda de veículos Anual para empresa prestadora de serviço de vistoria eletrônica
-
-1.769,63 1.769,63
-
-14.3.13
-
-Anual para empresa prestadora de serviço em inspeção veicular ambiental
-
-1.769,63
-
-14.3.14 14.3.15 14.3.16 14.3.17
-
-Anual para empresa prestadora de serviço de remarcação, gravação e regravação de chassis de motores Anual para empresa prestadora de serviço em sucata e reciclagem Anual para empresa prestadora de serviço de ferro velho Anual para empresa do ramo de peças usadas
-
-14.4
-
-ATIVIDADES DE REBOQUE, REMOÇÃO, DEPÓSITO E GUARDA DE VEÍCULOS
-
-14.4.1
-
-Remoção de motos, motonetas, triciclos e quadriciclos
-
-320,89 320,89 320,89 320,89 150,42
+| 14.1.29 | Segunda via de Certificado de Registro de Licenciamento de Veículo - CRLV | 36,86 |
+| --- | --- | --- |
+| 14.1.30 | Transferência de jurisdição de veículo | 29,49 |
+| 14.1.31 | Transferência de propriedade | 110,60 |
+| 14.1.32 | Vistoria domiciliar | 198,80 |
+| 14.1.33 | Vistorias de regularização e transferência | 165,00 |
+| 14.1.34 | Vistoria lacrada em veículo | 198,80 |
+| 14.1.35 | Inspeção veicular (aferição de gases, poluentes e ruídos em motonetas e motocicletas, triciclos e quadriciclos) | 78,00 |
+| 14.1.36 | Inspeção veicular (aferição de gases, poluentes e ruídos em veículos de passeio e utilitários) | 118,00 |
+| 14.1.37 | Inspeção veicular (aferição de gases, poluentes e ruídos em veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares) | 148,00 |
+| 14.2 | CARTEIRA NACIONAL DE HABILITAÇÃO (CNH/CNH-D) |  |
+| 14.2.1 | Avaliação para fins pedagógicos | 88,48 |
+| 14.2.2 | Certidão sobre condutores | 17,69 |
+| 14.2.3 | Expedição de permissão internacional para dirigir | 138,00 |
+| 14.2.4 | Inclusão de curso de capacitação de condutor em CNH | 62,40 |
+| 14.2.5 | Mudança/Adição de categoria (CNH) | 178,28 |
+| 14.2.6 | Primeira habilitação | 221,21 |
+| 14.2.7 | Prova de atualização | 26,54 |
+| 14.2.8 | Reconstituição de processo de CNH | 138,00 |
+| 14.2.9 | Renovação de CNH | 128,35 |
+| 14.2.10 | Reteste de CNH (prova de Legislação de Trânsito – LT e Prova de Direção – PD) | 44,25 |
+| 14.2.11 | Segunda via de CNH | 53,49 |
+| 14.2.12 | Transferência de jurisdição de candidato a CNH | 221,21 |
+| 14.2.13 | Transferência de jurisdição de condutor | 62,40 |
+| 14.2.14 | Troca para CNH definitiva | 58,99 |
+| 14.3 | CREDENCIAMENTO |  |
+| 14.3.1 | Anual de autoescola | 320,89 |
+| 14.3.2 | Anual de despachante | 320,89 |
+| 14.3.3 | Anual de empregado de despachante de autoescola | 58,99 |
+| 14.3.4 | Anual de instituição financeira | 1.769,63 |
+| 14.3.5 | Anual de médico ou de psicólogo para realização de exame de sanidade física e mental | 320,89 |
+| 14.3.6 | Anual para clínicas médicas e psicológicas | 375,00 |
+| 14.3.7 | Anual para funcionamento de Centro de Formação de Condutores "A", "B" e "AB" | 320,89 |
+| 14.3.8 | Anual para instrutor de autoescola | 58,99 |
+| 14.3.9 | Anual para oficinas | 320,89 |
+| 14.3.10 | Anual para oficinas de desmonte | 320,89 |
+| 14.3.11 | Anual para empresa prestadora de serviço de remoção, depósito e guarda de veículos | 1.769,63 |
+| 14.3.12 | Anual para empresa prestadora de serviço de vistoria eletrônica | 1.769,63 |
+| 14.3.13 | Anual para empresa prestadora de serviço em inspeção veicular ambiental | 1.769,63 |
+| 14.3.14 | Anual para empresa prestadora de serviço de remarcação, gravação e regravação de chassis de motores | 320,89 |
+| 14.3.15 | Anual para empresa prestadora de serviço em sucata e reciclagem | 320,89 |
+| 14.3.16 | Anual para empresa prestadora de serviço de ferro velho | 320,89 |
+| 14.3.17 | Anual para empresa do ramo de peças usadas | 320,89 |
+| 14.4 | ATIVIDADES DE REBOQUE, REMOÇÃO, DEPÓSITO E GUARDA DE VEÍCULOS |  |
+| 14.4.1 | Remoção de motos, motonetas, triciclos e quadriciclos | 150,42 |
 
 155
 
-14.4.2
+| 14.4.2 | Remoção de veículos de passeio e utilitários | 214,51 |
+| --- | --- | --- |
+| 14.4.3 | Remoção de veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares | 398,17 |
+| 14.4.4 | Quilômetro excedente rodado para motos, motonetas, triciclos e quadriciclos (quando a remoção for superior a 25 km do pátio) | 5,16 |
+| 14.4.5 | Quilômetro excedente rodado para veículos de passeio e utilitários (quando a remoção for superior a 25 km do pátio) | 5,16 |
+| 14.4.6 | Quilômetro excedente rodados para veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares (quando a remoção for superior a 25 km do pátio) | 5,16 |
+| 14.4.7 | Diária de estadia para guarda de motos, motonetas, triciclos e quadriciclos | 47,19 |
+| 14.4.8 | Diária de estadia para veículos de passeio e utilitários | 69,31 |
+| 14.4.9 | Diária de estadia para veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares | 176,96 |
+| 14.5 | DIVERSOS |  |
+| 14.5.1 | Alteração no registro de entidades | 320,89 |
+| 14.5.2 | Autorização para Placa de Experiência | 88,48 |
+| 14.5.3 | Busca de documento no arquivo | 17,69 |
+| 14.5.4 | Certidão negativa de multas | 17,69 |
+| 14.5.5 | Correção de documento | 44,25 |
+| 14.5.6 | Reemissão de Guias | 7,37 |
+| 14.5.7 | Emissão de Nada Consta | 7,37 |
 
-Remoção de veículos de passeio e utilitários
+*Ítem 14 com redação determinada pela Lei nº 3.619, de 18/12/2019. *Ítem 14 acrescentado pela Lei nº 2006, de 17/12/2008. *Ítem 14 com redação determinada pela Lei nº 2.244, de 04/12/2009.
 
-214,51
-
-14.4.3
-
-Remoção de veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares
-
-398,17
-
-14.4.4
-
-Quilômetro excedente rodado para motos, motonetas, triciclos e quadriciclos (quando a remoção for superior a 25 km do pátio)
-
-5,16
-
-14.4.5
-
-Quilômetro excedente rodado para veículos de passeio e utilitários (quando a remoção for superior a 25 km do pátio)
-
-5,16
-
-14.4.6
-
-Quilômetro excedente rodados para veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares (quando a remoção for superior a 25 km do pátio)
-
-5,16
-
-14.4.7
-
-Diária de estadia para guarda de motos, motonetas, triciclos e quadriciclos
-
-47,19
-
-14.4.8
-
-Diária de estadia para veículos de passeio e utilitários
-
-69,31
-
-14.4.9
-
-Diária de estadia para veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares
-
-176,96
-
-14.5
-
-DIVERSOS
-
-14.5.1
-
-Alteração no registro de entidades
-
-320,89
-
-14.5.2
-
-Autorização para Placa de Experiência
-
-88,48
-
-14.5.3
-
-Busca de documento no arquivo
-
-17,69
-
-14.5.4
-
-Certidão negativa de multas
-
-17,69
-
-14.5.5
-
-Correção de documento
-
-44,25
-
-14.5.6
-
-Reemissão de Guias
-
-7,37
-
-14.5.7
-
-Emissão de Nada Consta
-
-7,37
-
-*Ítem 14 com redação determinada pela Lei nº 3.619, de 18/12/2019. *Ítem 14 acrescentado pela Lei nº 2006, de 17/12/2008. *Ítem 14 com redação determinada pela Lei nº 2.244, de 04/12/2009. 14 ITEM 14.1 14.1.1 14.1.2 14.1.3 14.1.4 14.1.5 14.1.6 14.1.7 14.1.8 14.1.9 14.1.10 14.1.11 14.1.12
-
-14.1.13 14.1.14 14.1.15 14.1.16 14.1.17 14.1.18 14.1.19
-
-ATOS RELACIONADOS AO DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN VEÍCULOS Atraso de licenciamento Baixa de veículo Baixa/inclusão de reserva e alienação Bloqueio administrativo Certidão sobre veículos Comunicação de venda de veículo Exame técnico pericial veicular Gravação de motor (procura por cadastramento sem ônus) Inclusão no RENAVAM Inspeção veicular (aferição de gases, poluentes e ruídos em motonetas e motocicletas, triciclos e quadriciclos) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000 Inspeção veicular (aferição de gases, poluentes e ruídos em veículos de passeio e utilitários)
-
-VALOR (R$) 29,71 46,35 69,88 21,39 14,26 14,26 213,93 40,29 59,43 142,62
-
-*Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000
-
-206,80
-
-*Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000
-
-237,70
-
-Inspeção veicular (aferição de gases, poluentes e ruídos em veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares) Inspeção veicular de segurança em motonetas e motocicletas, triciclos e quadriciclos Inspeção veicular de segurança em veículos de passeio e utilitários Inspeção veicular de segurança em veículos pesados Lacração de veículo Licenciamento anual Mudança de característica Mudança de categoria (veículos)
-
-71,31 112,91 237,70 35,66 64,18 89,14 62,16
+| 14 | ATOS RELACIONADOS AO DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN | VALOR (R$) |
+| --- | --- | --- |
+| ITEM |  |  |
+| 14.1 | VEÍCULOS |  |
+| 14.1.1 | Atraso de licenciamento | 29,71 |
+| 14.1.2 | Baixa de veículo | 46,35 |
+| 14.1.3 | Baixa/inclusão de reserva e alienação | 69,88 |
+| 14.1.4 | Bloqueio administrativo | 21,39 |
+| 14.1.5 | Certidão sobre veículos | 14,26 |
+| 14.1.6 | Comunicação de venda de veículo | 14,26 |
+| 14.1.7 | Exame técnico pericial veicular | 213,93 |
+| 14.1.8 | Gravação de motor (procura por cadastramento sem ônus) | 40,29 |
+| 14.1.9 | Inclusão no RENAVAM | 59,43 |
+| 14.1.10 | Inspeção veicular (aferição de gases, poluentes e ruídos em motonetas e motocicletas, triciclos e quadriciclos) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000 | 142,62 |
+| 14.1.11 | Inspeção veicular (aferição de gases, poluentes e ruídos em veículos de passeio e utilitários) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000 | 206,80 |
+| 14.1.12 | Inspeção veicular (aferição de gases, poluentes e ruídos em veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000 | 237,70 |
+| 14.1.13 | Inspeção veicular de segurança em motonetas e motocicletas, triciclos e quadriciclos | 71,31 |
+| 14.1.14 | Inspeção veicular de segurança em veículos de passeio e utilitários | 112,91 |
+| 14.1.15 | Inspeção veicular de segurança em veículos pesados | 237,70 |
+| 14.1.16 | Lacração de veículo | 35,66 |
+| 14.1.17 | Licenciamento anual | 64,18 |
+| 14.1.18 | Mudança de característica | 89,14 |
+| 14.1.19 | Mudança de categoria (veículos) | 62,16 |
 
 156
 
-14.1.20 14.1.21 14.1.22 14.1.23 14.1.24 14.1.25 14.1.26 14.1.27 14.1.28 14.1.29 14.1.30 14.1.31 14.1.32 14.1.33 14.1.34 14.2 14.2.1 14.2.2 14.2.3 14.2.4 14.2.5 14.2.6 14.2.7 14.2.8 14.2.9 14.2.10 14.2.11 14.2.12 14.2.13 14.3 14.3.1 14.3.2 14.3.3 14.3.4 14.3.5 14.3.6 14.3.7 14.3.8 14.3.9 14.3.10 14.3.11 14.3.12 14.3.13 14.3.14 14.3.15 14.3.16 14.3.17 14.4 14.4.1 14.4.2 14.4.3 14.4.4
-
-Multa de Certificado de Registro de Veículo - CRV 151,76 Multa por alteração não autorizada 151,76 Multa de inspeção veicular em motocicletas 106,97 Multa de inspeção veicular em veículos leves 163,42 Multa de inspeção veicular em veículos pesados 356,55 Placa especial (escolha dentre as placas livres) 142,62 Primeiro emplacamento 70,83 Regravação de chassi 74,40 Segunda via de Certificado de Registro de Veículo - CRV 136,68 Segunda via de Certificado de Registro de Licenciamento de Veículo - CRLV 29,71 Transferência de jurisdição de veículo 23,77 Transferência de propriedade 89,14 Vistoria domiciliar 142,62 Vistorias de regularização e transferência 106,97 Vistoria lacrada em veículo 142,62 CARTEIRA NACIONAL DE HABILITAÇÃO (CNH) Avaliação para fins pedagógicos 71,31 Certidão sobre condutores 14,26 Expedição de permissão internacional para dirigir 106,97 Inclusão de curso de capacitação de condutor em CNH 41,60 Mudança de categoria (CNH) 178,28 Primeira habilitação 178,28 Prova de atualização 21,39 Reconstituição de processo de CNH 95,08 Renovação de CNH 85,57 Reteste de CNH (prova de Legislação de Trânsito - LG e Prova de Direção - PD) 35,66 Segunda via de CNH 35,66 Transferência de jurisdição de candidato a CNH 178,28 Transferência de jurisdição de condutor 41,60 CREDENCIAMENTO/CONTRATAÇÃO DE SERVIÇOS Anual de autoescola 213,93 Anual de despachante 213,93 Anual de empregado de despachante, de autoescola e de clínicas 47,54 Anual de instituição financeira 1426,20 Anual de médico e psicólogo para realização de exame de sanidade física e mental e exame psicotécnico 213,93 Anual para clínicas médicas e psicológicas 250,00 Anual para funcionamento de Centro de Formação de 213,93 Condutores - categorias “A”, “B” e “AB” Anual para instrutor de autoescola 47,54 Anual para oficinas 213,93 Anual para oficinas de desmanche 213,93 Anual para empresa prestadora de serviço de remoção, depósito e guarda de veículos. 1426,20 Anual para empresa prestadora de serviço de vistoria eletrônica 1426,20 Anual para empresa prestadora de serviço em inspeção veicular ambiental 1426,20 Anual para empresa prestadora de serviço de remarcação, gravação e regravação de chassis e motores 213,93 Anual para empresa prestadora de serviço em sucatas e reciclagem 213,93 Anual para empresa prestadora de serviço de ferro velho 213,93 Anual para empresa do ramo de comércio de peças usadas 213,93 ATIVIDADE DE REBOQUE, REMOÇÃO, DEPÓSITO E GUARDA DE VEÍCULOS Remoção de motos, motonetas, triciclos e quadriciclos 121,23 Remoção de veículos de passeio e utilitários 175,30 Remoção de veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e simulares 320,90 Quilômetro excedente rodado para motos, motonetas, triciclos e quadriciclos 4,16
+| 14.1.20 | Multa de Certificado de Registro de Veículo - CRV | 151,76 |
+| --- | --- | --- |
+| 14.1.21 | Multa por alteração não autorizada | 151,76 |
+| 14.1.22 | Multa de inspeção veicular em motocicletas | 106,97 |
+| 14.1.23 | Multa de inspeção veicular em veículos leves | 163,42 |
+| 14.1.24 | Multa de inspeção veicular em veículos pesados | 356,55 |
+| 14.1.25 | Placa especial (escolha dentre as placas livres) | 142,62 |
+| 14.1.26 | Primeiro emplacamento | 70,83 |
+| 14.1.27 | Regravação de chassi | 74,40 |
+| 14.1.28 | Segunda via de Certificado de Registro de Veículo - CRV | 136,68 |
+| 14.1.29 | Segunda via de Certificado de Registro de Licenciamento de Veículo - CRLV | 29,71 |
+| 14.1.30 | Transferência de jurisdição de veículo | 23,77 |
+| 14.1.31 | Transferência de propriedade | 89,14 |
+| 14.1.32 | Vistoria domiciliar | 142,62 |
+| 14.1.33 | Vistorias de regularização e transferência | 106,97 |
+| 14.1.34 | Vistoria lacrada em veículo | 142,62 |
+| 14.2 | CARTEIRA NACIONAL DE HABILITAÇÃO (CNH) |  |
+| 14.2.1 | Avaliação para fins pedagógicos | 71,31 |
+| 14.2.2 | Certidão sobre condutores | 14,26 |
+| 14.2.3 | Expedição de permissão internacional para dirigir | 106,97 |
+| 14.2.4 | Inclusão de curso de capacitação de condutor em CNH | 41,60 |
+| 14.2.5 | Mudança de categoria (CNH) | 178,28 |
+| 14.2.6 | Primeira habilitação | 178,28 |
+| 14.2.7 | Prova de atualização | 21,39 |
+| 14.2.8 | Reconstituição de processo de CNH | 95,08 |
+| 14.2.9 | Renovação de CNH | 85,57 |
+| 14.2.10 | Reteste de CNH (prova de Legislação de Trânsito - LG e Prova de Direção - PD) | 35,66 |
+| 14.2.11 | Segunda via de CNH | 35,66 |
+| 14.2.12 | Transferência de jurisdição de candidato a CNH | 178,28 |
+| 14.2.13 | Transferência de jurisdição de condutor | 41,60 |
+| 14.3 | CREDENCIAMENTO/CONTRATAÇÃO DE SERVIÇOS |  |
+| 14.3.1 | Anual de autoescola | 213,93 |
+| 14.3.2 | Anual de despachante | 213,93 |
+| 14.3.3 | Anual de empregado de despachante, de autoescola e de clínicas | 47,54 |
+| 14.3.4 | Anual de instituição financeira | 1426,20 |
+| 14.3.5 | Anual de médico e psicólogo para realização de exame de sanidade física e mental e exame psicotécnico | 213,93 |
+| 14.3.6 | Anual para clínicas médicas e psicológicas | 250,00 |
+| 14.3.7 | Anual para funcionamento de Centro de Formação de Condutores - categorias “A”, “B” e “AB” | 213,93 |
+| 14.3.8 | Anual para instrutor de autoescola | 47,54 |
+| 14.3.9 | Anual para oficinas | 213,93 |
+| 14.3.10 | Anual para oficinas de desmanche | 213,93 |
+| 14.3.11 | Anual para empresa prestadora de serviço de remoção, depósito e guarda de veículos. | 1426,20 |
+| 14.3.12 | Anual para empresa prestadora de serviço de vistoria eletrônica | 1426,20 |
+| 14.3.13 | Anual para empresa prestadora de serviço em inspeção veicular ambiental | 1426,20 |
+| 14.3.14 | Anual para empresa prestadora de serviço de remarcação, gravação e regravação de chassis e motores | 213,93 |
+| 14.3.15 | Anual para empresa prestadora de serviço em sucatas e reciclagem | 213,93 |
+| 14.3.16 | Anual para empresa prestadora de serviço de ferro velho | 213,93 |
+| 14.3.17 | Anual para empresa do ramo de comércio de peças usadas | 213,93 |
+| 14.4 | ATIVIDADE DE REBOQUE, REMOÇÃO, DEPÓSITO E GUARDA DE VEÍCULOS |  |
+| 14.4.1 | Remoção de motos, motonetas, triciclos e quadriciclos | 121,23 |
+| 14.4.2 | Remoção de veículos de passeio e utilitários | 175,30 |
+| 14.4.3 | Remoção de veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e simulares | 320,90 |
+| 14.4.4 | Quilômetro excedente rodado para motos, motonetas, triciclos e quadriciclos | 4,16 |
 
 157
 
-14.4.5 14.4.6 14.4.7 14.4.8 14.4.9 14.5 14.5.1 14.5.2 14.5.3 14.5.4 14.5.5 14.5.6 14.5.6 15 ITEM 15.1 15.1.1 15.1.2 15.1.3 15.1.4 15.1.5 15.1.6 15.1.7 15.1.8 15.2 15.2.1 15.2.2 15.2.3
+|  | (quando a remoção for superior à 25 Km do pátio) |  |
+| --- | --- | --- |
+| 14.4.5 | Quilometro excedente rodado para veículos de passeio e utilitários (quando a remoção for superior à 25 km do pátio) | 4,16 |
+| 14.4.6 | Quilômetro excedente rodado para veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares (quando a remoção for superior à 25 km do pátio) | 4,16 |
+| 14.4.7 | Diária de estadia para guarda de motos, motonetas, triciclos e quadriciclos | 38,03 |
+| 14.4.8 | Diária de estadia para guarda de veículos de passeio e utilitários | 55,86 |
+| 14.4.9 | Diária de estadia pana guarda de veículos pesados, compreendidas as caçambas, caminhões, carretas, ónibus, micro-ônibus e similares | 142,62 |
+| 14.5 | DIVERSOS |  |
+| 14.5.1 | Alteração no registro de entidades | 213,93 |
+| 14.5.2 | Autorização para Placa de Experiência | 71,31 |
+| 14.5.3 | Busca de documento no arquivo | 14,26 |
+| 14.5.4 | Certidão negativa de multas | 14,26 |
+| 14.5.5 | Correção de documento | 35,66 |
+| 14.5.6 | Reemissão de Guias | 5,94 |
+| 14.5.6 | Emissão de Nada Consta | 5,94 |
 
-15.2.4
-
-15.2.5 15.2.6
-
-15.2.7
-
-(quando a remoção for superior à 25 Km do pátio) Quilometro excedente rodado para veículos de passeio e utilitários (quando a remoção for superior à 25 km do pátio) Quilômetro excedente rodado para veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares (quando a remoção for superior à 25 km do pátio) Diária de estadia para guarda de motos, motonetas, triciclos e quadriciclos Diária de estadia para guarda de veículos de passeio e utilitários Diária de estadia pana guarda de veículos pesados, compreendidas as caçambas, caminhões, carretas, ónibus, micro-ônibus e similares DIVERSOS Alteração no registro de entidades Autorização para Placa de Experiência Busca de documento no arquivo Certidão negativa de multas Correção de documento Reemissão de Guias Emissão de Nada Consta
-
-4,16 4,16 38,03 55,86 142,62 213,93 71,31 14,26 14,26 35,66 5,94 5,94
-
-ATOS RELACIONADOS AO INSTITUTO DE DESENVOLVIMENTO RURAL – RURALTINS DISCRIMINAÇÃO UNIDADE VALOR (R$) ASSISTÊNCIA TÉCNICA Vistoria Técnica Ocupacional Até 50.00 hectare 100,00 De 50.01 até 100.00 hectare 200,00 De 100.01 até 200.00 hectare 250,00 De 200.01 até 300.00 hectare 300,00 De 300.01 até 400.00 hectare 400,00 De 400.01 até 500.00 hectare 500,00 Acima de 500.01 hectare 600,00 SERVIÇOS VINCULADOS A CUSTEIO E INVESTIMENTO AGRÍCOLA 0,5% do valor Elaboração de projeto individual de custeio e de investimento total do agrícola Projeto(*) Elaboração, prestação de assistência técnica e 2,0% do valor acompanhamento com supervisão de projetos total do contratados Projeto(*) 0,5% do valor Estudo técnico individual (plano ou projeto), avaliação, exame total do de escrita, perícia e vistoria prévia Projeto(*) Elaboração, prestação de assistência técnica e acompanhamento com supervisão de projetos 1,5% do valor contratados do FNO/BNDES/FINAME e total do Projeto Recursos Obrigatórios Emissão de laudo, avaliação de perdas para atender o 1,0% do saldo Programa Garantia da Atividade Agropecuária devedor do PROAGRO/Seguro Agrícola projeto Elaboração e prestação de Assistência Técnica para beneficiários do PRONAF - Grupo “A” (3 parcela 500,00 parcelas) 0,01% do valor total do Levantamento Patrimonial Agropecuário levantamento patrimonial(*)
+| 15 | ATOS RELACIONADOS AO INSTITUTO DE DESENVOLVIMENTO RURAL – RURALTINS |  |  |
+| --- | --- | --- | --- |
+| ITEM | DISCRIMINAÇÃO | UNIDADE | VALOR (R$) |
+| 15.1 | ASSISTÊNCIA TÉCNICA |  |  |
+| 15.1.1 | Vistoria Técnica Ocupacional |  |  |
+| 15.1.2 | Até 50.00 | hectare | 100,00 |
+| 15.1.3 | De 50.01 até 100.00 | hectare | 200,00 |
+| 15.1.4 | De 100.01 até 200.00 | hectare | 250,00 |
+| 15.1.5 | De 200.01 até 300.00 | hectare | 300,00 |
+| 15.1.6 | De 300.01 até 400.00 | hectare | 400,00 |
+| 15.1.7 | De 400.01 até 500.00 | hectare | 500,00 |
+| 15.1.8 | Acima de 500.01 | hectare | 600,00 |
+| 15.2 | SERVIÇOS VINCULADOS A CUSTEIO E INVESTIMENTO AGRÍCOLA |  |  |
+| 15.2.1 | Elaboração de projeto individual de custeio e de investimento agrícola |  | 0,5% do valor total do Projeto(*) |
+| 15.2.2 | Elaboração, prestação de assistência técnica e acompanhamento com supervisão de projetos contratados |  | 2,0% do valor total do Projeto(*) |
+| 15.2.3 | Estudo técnico individual (plano ou projeto), avaliação, exame de escrita, perícia e vistoria prévia |  | 0,5% do valor total do Projeto(*) |
+| 15.2.4 | Elaboração, prestação de assistência técnica e acompanhamento com supervisão de projetos contratados do FNO/BNDES/FINAME e Recursos Obrigatórios |  | 1,5% do valor total do Projeto |
+| 15.2.5 | Emissão de laudo, avaliação de perdas para atender o Programa Garantia da Atividade Agropecuária PROAGRO/Seguro Agrícola |  | 1,0% do saldo devedor do projeto |
+| 15.2.6 | Elaboração e prestação de Assistência Técnica para beneficiários do PRONAF - Grupo “A” (3 parcelas) | parcela | 500,00 |
+| 15.2.7 | Levantamento Patrimonial Agropecuário |  | 0,01% do valor total do levantamento patrimonial(*) |
 
 158
 
-Emissão de Carta Limite de Crédito, Súmula Técnica, 0,3% do valor Ato da abertura do crédito - projetos de custeio e de total do Projeto investimento (*) exceto beneficiários do PRONAF, Grupo “A”, conforme Resolução 3.208, de 24 de junho de 2004, do Banco Central do Brasil 15.3 OUTROS SERVIÇOS 15.3.1 Palestras e Conferências hora 200,00 15.3.2 Emissão de Parecer Laudo Técnico un 80,00 15.3.3 Emissão de Atestado Técnico para perícia rural un 80,00 15.3.4 Assessoramento ou Consultoria Técnica hora 45,00 15.3.5 Medição, Partilha ou Divisão de Divisões e Glebas dia 112,50 15.3.6 Locação de Curvas de Nível hora 60,00 15.3.7 Levantamento da Capacidade de Manejo e Uso de Solo hora 60,00 15.3.8 Levantamento de Uso do Solo hectare 10,00 15.3.9 Levantamento Topográfico Planialtimétrico hectare 10,00 15.3.10 Avaliação mercadológica de área rural hora 112,50 15.3.11 Súmula Técnica dia 115,50 15.3.12 Levantamento com GPS em ponto de área rural individual dia 112,50 15.3.13 Memória descritiva de área rural Individual dia 112,50 15.3.14 Receituário Agronômico dia 112,50 15.3.15 Assistência à Unidade de Produção Familiar mes 146,66 CAPACITAÇÃO E DESENVOLVIMENTO SOCIAL 15.4 (CURSOS) 15.4.1 Reciclagem de Embalagens - Artesanato (40 horas) un 400,00 até 15 participantes 15.4.2 Caixas de papel decoradas(40 horas) até 15 participantes un 400,00 15.4.3 Derivados do milho (40 horas) até 15 participantes un 300,00 15.4.4 Panificação e salgados (30 horas) até 15 participantes un 600,00 15.4.5 Picles e temperos caseiros (40 horas) até 15 participantes un 350,00 15.4.6 Processamento artesanal de frutas (compotas, doces e licores) un 600,00 (40 horas) até 15 participantes 15.4.7 Processamento artesanal de mandioca un 400,00 (40 horas) até 15 participantes 15.4.8 Sabão caseiro (24 horas) até 15 participantes un 600,00 15.4.9 Processamento do pescado(40 horas) até 15 participantes un 400,00 15.4.10 Aproveitamento integral dos alimentos un 400,00 (40 horas) até 15 participantes SERVIÇOS VETERINÁRIOS EM ANIMAIS DE 15.5 PEQUENO E MÉDIO PORTE 15.5.1 Consulta un 30,00 15.5.2 Aplicação de injeção subcutânea ou intramuscular un 10,00 15.5.3 Aplicação de injeção intravenosa un 15,00 15.5.4 Atestado de saúde un 25,00 15.5.5 Tranquilização un 30,00 15.5.6 Anestesia un 50,00 15.5.7 Sutura de ferimentos cutâneos un 20,00 15.5.8 Vacinação un 10,00 15.5.9 Fluidoterapia un 30,00 15.5.10 Desverminação un 5,00 15.5.11 Castração un 70,00 15.5.12 Descorna cirúrgica un 100,00 15.5.13 Atendimento a parto distócico un 100,00 15.5.14 Cesariana un 150,00 15.5.15 Eutanásia un 30,00 15.5.16 Necropsia un 50,00 SERVIÇOS VETERINÁRIOS EM ANIMAIS DE 15.6 GRANDE PORTE 15.6.1 Consulta un 30,00 15.2.8
+| 15.2.8 | Emissão de Carta Limite de Crédito, Súmula Técnica, Ato da abertura do crédito - projetos de custeio e de investimento |  | 0,3% do valor total do Projeto |  |
+| --- | --- | --- | --- | --- |
+| (*) exceto beneficiários do PRONAF, Grupo “A”, conforme Resolução 3.208, de 24 de junho de 2004, do Banco Central do Brasil |  |  |  |  |
+| 15.3 | OUTROS SERVIÇOS |  |  |  |
+| 15.3.1 | Palestras e Conferências | hora |  | 200,00 |
+| 15.3.2 | Emissão de Parecer Laudo Técnico | un |  | 80,00 |
+| 15.3.3 | Emissão de Atestado Técnico para perícia rural | un |  | 80,00 |
+| 15.3.4 | Assessoramento ou Consultoria Técnica | hora |  | 45,00 |
+| 15.3.5 | Medição, Partilha ou Divisão de Divisões e Glebas | dia |  | 112,50 |
+| 15.3.6 | Locação de Curvas de Nível | hora |  | 60,00 |
+| 15.3.7 | Levantamento da Capacidade de Manejo e Uso de Solo | hora |  | 60,00 |
+| 15.3.8 | Levantamento de Uso do Solo | hectare |  | 10,00 |
+| 15.3.9 | Levantamento Topográfico Planialtimétrico | hectare |  | 10,00 |
+| 15.3.10 | Avaliação mercadológica de área rural | hora |  | 112,50 |
+| 15.3.11 | Súmula Técnica | dia |  | 115,50 |
+| 15.3.12 | Levantamento com GPS em ponto de área rural individual | dia |  | 112,50 |
+| 15.3.13 | Memória descritiva de área rural Individual | dia |  | 112,50 |
+| 15.3.14 | Receituário Agronômico | dia |  | 112,50 |
+| 15.3.15 | Assistência à Unidade de Produção Familiar | mes |  | 146,66 |
+| 15.4 | CAPACITAÇÃO E DESENVOLVIMENTO SOCIAL (CURSOS) |  |  |  |
+| 15.4.1 | Reciclagem de Embalagens - Artesanato (40 horas) até 15 participantes | un |  | 400,00 |
+| 15.4.2 | Caixas de papel decoradas(40 horas) até 15 participantes | un |  | 400,00 |
+| 15.4.3 | Derivados do milho (40 horas) até 15 participantes | un |  | 300,00 |
+| 15.4.4 | Panificação e salgados (30 horas) até 15 participantes | un |  | 600,00 |
+| 15.4.5 | Picles e temperos caseiros (40 horas) até 15 participantes | un |  | 350,00 |
+| 15.4.6 | Processamento artesanal de frutas (compotas, doces e licores) (40 horas) até 15 participantes | un |  | 600,00 |
+| 15.4.7 | Processamento artesanal de mandioca (40 horas) até 15 participantes | un |  | 400,00 |
+| 15.4.8 | Sabão caseiro (24 horas) até 15 participantes | un |  | 600,00 |
+| 15.4.9 | Processamento do pescado(40 horas) até 15 participantes | un |  | 400,00 |
+| 15.4.10 | Aproveitamento integral dos alimentos (40 horas) até 15 participantes | un |  | 400,00 |
+| 15.5 | SERVIÇOS VETERINÁRIOS EM ANIMAIS DE PEQUENO E MÉDIO PORTE |  |  |  |
+| 15.5.1 | Consulta | un |  | 30,00 |
+| 15.5.2 | Aplicação de injeção subcutânea ou intramuscular | un |  | 10,00 |
+| 15.5.3 | Aplicação de injeção intravenosa | un |  | 15,00 |
+| 15.5.4 | Atestado de saúde | un |  | 25,00 |
+| 15.5.5 | Tranquilização | un |  | 30,00 |
+| 15.5.6 | Anestesia | un |  | 50,00 |
+| 15.5.7 | Sutura de ferimentos cutâneos | un |  | 20,00 |
+| 15.5.8 | Vacinação | un |  | 10,00 |
+| 15.5.9 | Fluidoterapia | un |  | 30,00 |
+| 15.5.10 | Desverminação | un |  | 5,00 |
+| 15.5.11 | Castração | un |  | 70,00 |
+| 15.5.12 | Descorna cirúrgica | un |  | 100,00 |
+| 15.5.13 | Atendimento a parto distócico | un |  | 100,00 |
+| 15.5.14 | Cesariana | un |  | 150,00 |
+| 15.5.15 | Eutanásia | un |  | 30,00 |
+| 15.5.16 | Necropsia | un |  | 50,00 |
+| 15.6 | SERVIÇOS VETERINÁRIOS EM ANIMAIS DE GRANDE PORTE |  |  |  |
+| 15.6.1 | Consulta | un |  | 30,00 |
 
 159
 
-15.6.2 15.6.3 15.6.4 15.6.5 15.6.6 15.6.7 15.6.8 15.6.9 15.6.10 15.6.11 15.6.12 15.6.13 15.6.14 15.6.15 15.6.16 15.6.17 15.6.18 15.6.19 15.6.20 15.6.21 15.6.22 15.6.23 15.6.24
-
-Curativo Sutura de pele Vacinação Fluidoterapia Tranquilização Anestesia a campo Combate de ectoparasitas Corte corretivo de casco Desverminação Exame para compra e venda de animais Atestado de saúde Parto distócico Cesariana Fetotomia Tratamento de mastite Tratamento de miíase Descorna cirúrgica Descorna com termocautério em bezerros Castração (equino) Castração (bovino) Desvio de pênis Eutanásia Necropsia
+| 15.6.2 | Curativo | un | 20,00 |
+| --- | --- | --- | --- |
+| 15.6.3 | Sutura de pele | un | 30,00 |
+| 15.6.4 | Vacinação | un | 5,00 |
+| 15.6.5 | Fluidoterapia | un | 30,00 |
+| 15.6.6 | Tranquilização | un | 30,00 |
+| 15.6.7 | Anestesia a campo | un | 50,00 |
+| 15.6.8 | Combate de ectoparasitas | un | 15,00 |
+| 15.6.9 | Corte corretivo de casco | un | 50,00 |
+| 15.6.10 | Desverminação | un | 5,00 |
+| 15.6.11 | Exame para compra e venda de animais | un | 30,00 |
+| 15.6.12 | Atestado de saúde | un | 25,00 |
+| 15.6.13 | Parto distócico | un | 150,00 |
+| 15.6.14 | Cesariana | un | 200,00 |
+| 15.6.15 | Fetotomia | un | 150,00 |
+| 15.6.16 | Tratamento de mastite | un | 30,00 |
+| 15.6.17 | Tratamento de miíase | un | 15,00 |
+| 15.6.18 | Descorna cirúrgica | un | 150,00 |
+| 15.6.19 | Descorna com termocautério em bezerros | un | 60,00 |
+| 15.6.20 | Castração (equino) | un | 100,00 |
+| 15.6.21 | Castração (bovino) | un | 50,00 |
+| 15.6.22 | Desvio de pênis | un | 150,00 |
+| 15.6.23 | Eutanásia | un | 30,00 |
+| 15.6.24 | Necropsia | un | 80,00 |
 
 *Itens 10 e 11 acrescentados pela Lei nº 1.418, de 28/11/2003. *Anexo IV, itens 1, 3, 4, 5, 6, 7, 8, 11, 12, 14, modificados pela Lei 3.019, de 30/09/2015. *Item 15 do Anexo IV acrescentado pela Lei 3.019, de 30/09/2015.
 
-*16. ITEM
+| *16. | ATOS RELACIONADOS À AGÊNCIA DE MINERAÇÃO DO ESTADO DO TOCANTINS - AMETO |  |
+| --- | --- | --- |
+| ITEM | DISCRIMINAÇÃO | VALOR(R$) |
+| 16.1 | Cadastro do Minerador |  |
+| 16.1.1 | Cadastro de Minerador Pessoa Física | 15,00 |
+| 16.1.2 | Cadastro de Minerador Pessoa Jurídica | 15,00 |
+| 16.1.3 | Inclusão de Novo Processo Minerário | 10,00 |
+| 16.1.4 | Inclusão de Portaria de Lavra | 10,00 |
+| 16.1.5 | Inclusão de Guia de Utilização | 10,00 |
+| 16.1.6 | Inclusão de Permissão de Lavra Garimpeira | 10,00 |
+| 16.1.7 | Inclusão de Registro de Licença | 10,00 |
+| 16.1.8 | Inclusão de Licença Ambiental (LP, LI ou LO) | 10,00 |
+| 16.1.9 | Alteração de Cadastro | 10,00 |
+| 16.1.10 | Requerimento de Baixa do Cadastro | 10,00 |
 
-un un un un un un un un un un un un un un un un un un un un un un un
-
-20,00 30,00 5,00 30,00 30,00 50,00 15,00 50,00 5,00 30,00 25,00 150,00 200,00 150,00 30,00 15,00 150,00 60,00 100,00 50,00 150,00 30,00 80,00
-
-ATOS RELACIONADOS À AGÊNCIA DE MINERAÇÃO DO ESTADO DO TOCANTINS - AMETO
-
-16.1 16.1.1 16.1.2 16.1.3 16.1.4 16.1.5 16.1.6 16.1.7 16.1.8 16.1.9 16.1.10
-
-DISCRIMINAÇÃO Cadastro do Minerador Cadastro de Minerador Pessoa Física Cadastro de Minerador Pessoa Jurídica Inclusão de Novo Processo Minerário Inclusão de Portaria de Lavra Inclusão de Guia de Utilização Inclusão de Permissão de Lavra Garimpeira Inclusão de Registro de Licença Inclusão de Licença Ambiental (LP, LI ou LO) Alteração de Cadastro Requerimento de Baixa do Cadastro
-
-16.2 16.2.1 16.2.2 16.2.3 16.2.4 16.2.5 16.2.6 16.2.7 16.2.8 16.2.9 16.2.10 16.2.11 16.2.12 16.2.13 16.2.14
-
-PRODUTOS E SUBPRODUTOS MINERÁRIOS Substancia Unidade Calcário (corretivo de solo) t Calcário (fabricação de cimento) t Fosfato t Grafita t Grafeno t Carvão Mineral t Turfa t Terras raras t Água mineral litro Minério de Ferro t Minério de Cobre t Minério de Zinco t Minério de Chumbo t
-
-VALOR(R$) 15,00 15,00 10,00 10,00 10,00 10,00 10,00 10,00 10,00 10,00 VALOR (R$) 3,50 3,50 3,50 3,50 3,50 3,50 3,50 5,00 0,05 3,50 3,00 3,00 3,00
+| 16.2 | PRODUTOS E SUBPRODUTOS MINERÁRIOS |  |  |  |
+| --- | --- | --- | --- | --- |
+| 16.2.1 | Substancia | Unidade | VALOR (R$) |  |
+| 16.2.2 | Calcário (corretivo de solo) | t | 3,50 |  |
+| 16.2.3 | Calcário (fabricação de cimento) | t | 3,50 |  |
+| 16.2.4 | Fosfato | t | 3,50 |  |
+| 16.2.5 | Grafita | t | 3,50 |  |
+| 16.2.6 | Grafeno | t | 3,50 |  |
+| 16.2.7 | Carvão Mineral | t | 3,50 |  |
+| 16.2.8 | Turfa | t | 3,50 |  |
+| 16.2.9 | Terras raras | t | 5,00 |  |
+| 16.2.10 | Água mineral | litro | 0,05 |  |
+| 16.2.11 | Minério de Ferro | t | 3,50 |  |
+| 16.2.12 | Minério de Cobre | t | 3,00 |  |
+| 16.2.13 | Minério de Zinco | t | 3,00 |  |
+| 16.2.14 | Minério de Chumbo | t | 3,00 |  |
 
 160
 
-16.2.15 16.2.16 16.2.17 16.2.18 16.2.19 16.2.20 16.2.21 16.2.22 16.2.23 16.2.24 16.2.25 16.2.26 16.2.27 16.2.28 16.2.29 16.2.30 16.2.31 16.2.32 16.2.33 16.2.34 16.2.35 16.2.36 16.2.37 16.2.38 16.2.39 16.2.40 16.2.41 16.2.42 16.2.43 16.2.44 16.2.45 16.2.46 16.2.47 16.2.48 16.2.49 16.2.50 16.2.51 16.2.52 16.2.53 16.2.54 16.2.55 16.2.56 16.2.57 16.2.58 16.2.59 16.2.60 16.2.61 16.2.62 16.2.63 16.2.64
-
-Minério de Cobalto Minério de Alumínio/Bauxita Minério de Cromo Minério de Estanho Minério de Manganês Minério de Nióbio Minério de Níquel Ouro Minério de Platina Minério de Prata Minério de Titânio Quartzo (gema ou coleção) Berilo (gema ou coleção) Água marinha (gema ou coleção) Turmalina (gema ou coleção) Crisoberilo (gema ou coleção) Espodumênio (gema ou coleção) Coríndon (gema ou coleção) Euclásio (gema ou coleção) Granada (gema ou coleção) Esmeralda (gema ou coleção) Cianita (gema ou coleção) Topázio (gema ou coleção) Granito (revestimento) Quartzito (revestimento) Gnaisse (revestimento) Sienito (revestimento) Ardósia (revestimento) Xisto (revestimento) Serpentinito (revestimento) Mármore (revestimento) Basalto (revestimento) Esteatito (pedra sabão) Feldspato Quartzo (industrial) Caulim Filito Gipsita Talco Barita Cloreto Fluorita (industrial) Nitrato Minério de Zircão Enxofre Areia (construção civil) Cascalho (construção civil) Brita (construção civil) Argila (construção civil) Seixo (construção civil)
+| 16.2.15 | Minério de Cobalto | t | 3,00 |
+| --- | --- | --- | --- |
+| 16.2.16 | Minério de Alumínio/Bauxita | t | 3,00 |
+| 16.2.17 | Minério de Cromo | t | 3,00 |
+| 16.2.18 | Minério de Estanho | t | 3,00 |
+| 16.2.19 | Minério de Manganês | t | 3,00 |
+| 16.2.20 | Minério de Nióbio | t | 5,00 |
+| 16.2.21 | Minério de Níquel | t | 3,00 |
+| 16.2.22 | Ouro | g | 0,50 |
+| 16.2.23 | Minério de Platina | t | 3,00 |
+| 16.2.24 | Minério de Prata | t | 3,00 |
+| 16.2.25 | Minério de Titânio | t | 3,00 |
+| 16.2.26 | Quartzo (gema ou coleção) | t | 5,00 |
+| 16.2.27 | Berilo (gema ou coleção) | t | 5,00 |
+| 16.2.28 | Água marinha (gema ou coleção) | t | 5,00 |
+| 16.2.29 | Turmalina (gema ou coleção) | t | 5,00 |
+| 16.2.30 | Crisoberilo (gema ou coleção) | t | 5,00 |
+| 16.2.31 | Espodumênio (gema ou coleção) | t | 5,00 |
+| 16.2.32 | Coríndon (gema ou coleção) | t | 5,00 |
+| 16.2.33 | Euclásio (gema ou coleção) | t | 5,00 |
+| 16.2.34 | Granada (gema ou coleção) | t | 5,00 |
+| 16.2.35 | Esmeralda (gema ou coleção) | t | 5,00 |
+| 16.2.36 | Cianita (gema ou coleção) | t | 5,00 |
+| 16.2.37 | Topázio (gema ou coleção) | t | 5,00 |
+| 16.2.38 | Granito (revestimento) | t | 3,50 |
+| 16.2.39 | Quartzito (revestimento) | t | 3,50 |
+| 16.2.40 | Gnaisse (revestimento) | t | 3,50 |
+| 16.2.41 | Sienito (revestimento) | t | 3,50 |
+| 16.2.42 | Ardósia (revestimento) | t | 3,50 |
+| 16.2.43 | Xisto (revestimento) | t | 3,50 |
+| 16.2.44 | Serpentinito (revestimento) | t | 3,50 |
+| 16.2.45 | Mármore (revestimento) | t | 3,50 |
+| 16.2.46 | Basalto (revestimento) | t | 3,50 |
+| 16.2.47 | Esteatito (pedra sabão) | t | 3,50 |
+| 16.2.48 | Feldspato | t | 1,00 |
+| 16.2.49 | Quartzo (industrial) | t | 1,00 |
+| 16.2.50 | Caulim | t | 1,00 |
+| 16.2.51 | Filito | t | 1,00 |
+| 16.2.52 | Gipsita | t | 1,00 |
+| 16.2.53 | Talco | t | 1,00 |
+| 16.2.54 | Barita | t | 1,00 |
+| 16.2.55 | Cloreto | t | 1,00 |
+| 16.2.56 | Fluorita (industrial) | t | 1,00 |
+| 16.2.57 | Nitrato | t | 1,00 |
+| 16.2.58 | Minério de Zircão | t | 1,00 |
+| 16.2.59 | Enxofre | t | 1,00 |
+| 16.2.60 | Areia (construção civil) | t | 0,20 |
+| 16.2.61 | Cascalho (construção civil) | t | 0,20 |
+| 16.2.62 | Brita (construção civil) | t | 0,20 |
+| 16.2.63 | Argila (construção civil) | t | 0,20 |
+| 16.2.64 | Seixo (construção civil) | t | 0,20 |
 
 *(Ítem 16 acrescentado pela Lei nº 4.929, de 22/12/2025.)
 
-t t t t t t t g t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t
-
-3,00 3,00 3,00 3,00 3,00 5,00 3,00 0,50 3,00 3,00 3,00 5,00 5,00 5,00 5,00 5,00 5,00 5,00 5,00 5,00 5,00 5,00 5,00 3,50 3,50 3,50 3,50 3,50 3,50 3,50 3,50 3,50 3,50 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 0,20 0,20 0,20 0,20 0,20
-
 161
 
-ANEXO V À LEI Nº 1.287, DE 28 DEZEMBRO DE 2001 TAXA FLORESTAL (art. 95) ITEM 1 1.1 1.2 1.3 1.4 1.5 1.6 1.7 2 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 2.9 2.10 2.11 2.12 2.13 2.14 2.15 2.16 2.17 2.18 2.19 2.20 2.21 2.22 2.23 2.24 2.25 2.26 2.27 2.28 2.29 2.30 2.31 2.32 2.33 2.34 2.35 2.36 3 3.1 3.2
+ANEXO V À LEI Nº 1.287, DE 28 DEZEMBRO DE 2001
 
-ESPECIFICAÇÃO PRODUTOS E SUBPRODUTOS FLORESTAIS: Carvão vegetal de floresta plantada. Carvão vegetal de floresta nativa sob manejo sustentado. Carvão vegetal de floresta nativa. Carvão vegetal ativado. Lenha ou “torete” de floresta plantado. Lenha ou “torete” de floresta nativa sob manejo sustentado. Lenha ou “torete” de floresta nativa. MADEIRA EM TORAS: Amburana. Amesclado ou mangue. Angelim. Angico. Bacuri. Braúna. Caju de janeiro. Camaraçari. Cambará. Canjerana. Cascudo. Cedro rosado. Cerejeira. Eucalipto. Garapa. Gonçalo Alves. Ipê. Itaúba. Jacarandá. Jatobá. Louro amarelo ou vermelho. Maçaranduba. Madeira de lei não especificada. Mandiocão. Maria preta. Marinheiro. Marupá. Mogno. Óleo ou Pau-d'óleo. Pau-ferro. Peroba rosa. Pompo. Sucupira. Tamboril. Vazante. Outras madeiras. ACHAS OU MOURÕES: De aroeira lavrada. De candeia estacada.
+TAXA FLORESTAL (art. 95)
 
-UNIDADE
-
-VALOR (R$)
-
-m³ m³ m³ kg m³ m³ m³
-
-0,10 0,10 0,30 0,06 0,04 0,04 0,10
-
-m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³ m³
-
-1,80 1,70 2,00 1,70 1,70 1,70 1,60 1,60 1,70 1.60 1.70 5.00 5.00 1.70 1.70 1.70 2.40 1.70 2.40 2.40 1.70 1.70 1.70 1.60 1.60 1.60 1.60 5.00 1.60 1.60 1.60 1.60 1.60 1.70 1.00 1.60
-
-Dz Dz
-
-3.40 1.70
+| ITEM | ESPECIFICAÇÃO | UNIDADE | VALOR (R$) |
+| --- | --- | --- | --- |
+| 1 | PRODUTOS E SUBPRODUTOS FLORESTAIS: |  |  |
+| 1.1 | Carvão vegetal de floresta plantada. | m³ | 0,10 |
+| 1.2 | Carvão vegetal de floresta nativa sob manejo sustentado. | m³ | 0,10 |
+| 1.3 | Carvão vegetal de floresta nativa. | m³ | 0,30 |
+| 1.4 | Carvão vegetal ativado. | kg | 0,06 |
+| 1.5 | Lenha ou “torete” de floresta plantado. | m³ | 0,04 |
+| 1.6 | Lenha ou “torete” de floresta nativa sob manejo sustentado. | m³ | 0,04 |
+| 1.7 | Lenha ou “torete” de floresta nativa. | m³ | 0,10 |
+| 2 | MADEIRA EM TORAS: |  |  |
+| 2.1 | Amburana. | m³ | 1,80 |
+| 2.2 | Amesclado ou mangue. | m³ | 1,70 |
+| 2.3 | Angelim. | m³ | 2,00 |
+| 2.4 | Angico. | m³ | 1,70 |
+| 2.5 | Bacuri. | m³ | 1,70 |
+| 2.6 | Braúna. | m³ | 1,70 |
+| 2.7 | Caju de janeiro. | m³ | 1,60 |
+| 2.8 | Camaraçari. | m³ | 1,60 |
+| 2.9 | Cambará. | m³ | 1,70 |
+| 2.10 | Canjerana. | m³ | 1.60 |
+| 2.11 | Cascudo. | m³ | 1.70 |
+| 2.12 | Cedro rosado. | m³ | 5.00 |
+| 2.13 | Cerejeira. | m³ | 5.00 |
+| 2.14 | Eucalipto. | m³ | 1.70 |
+| 2.15 | Garapa. | m³ | 1.70 |
+| 2.16 | Gonçalo Alves. | m³ | 1.70 |
+| 2.17 | Ipê. | m³ | 2.40 |
+| 2.18 | Itaúba. | m³ | 1.70 |
+| 2.19 | Jacarandá. | m³ | 2.40 |
+| 2.20 | Jatobá. | m³ | 2.40 |
+| 2.21 | Louro amarelo ou vermelho. | m³ | 1.70 |
+| 2.22 | Maçaranduba. | m³ | 1.70 |
+| 2.23 | Madeira de lei não especificada. | m³ | 1.70 |
+| 2.24 | Mandiocão. | m³ | 1.60 |
+| 2.25 | Maria preta. | m³ | 1.60 |
+| 2.26 | Marinheiro. | m³ | 1.60 |
+| 2.27 | Marupá. | m³ | 1.60 |
+| 2.28 | Mogno. | m³ | 5.00 |
+| 2.29 | Óleo ou Pau-d'óleo. | m³ | 1.60 |
+| 2.30 | Pau-ferro. | m³ | 1.60 |
+| 2.31 | Peroba rosa. | m³ | 1.60 |
+| 2.32 | Pompo. | m³ | 1.60 |
+| 2.33 | Sucupira. | m³ | 1.60 |
+| 2.34 | Tamboril. | m³ | 1.70 |
+| 2.35 | Vazante. | m³ | 1.00 |
+| 2.36 | Outras madeiras. | m³ | 1.60 |
+| 3 | ACHAS OU MOURÕES: |  |  |
+| 3.1 | De aroeira lavrada. | Dz | 3.40 |
+| 3.2 | De candeia estacada. | Dz | 1.70 |
 
 162
 
-3.3 3.4 3.5 3.6 3.7 3.8 4 4.1 4.2 4.3 4.4 4.5 5 5.1 5.2 5.3 5.4 5.5 5.6 6 6.1 7 7.1 7.2 7.3 7.4
-
-De Gonçalo Alves. De maçaranduba lavrada. Outras madeiras lavradas. Outras espécies nativas. Madeiras para escoramento. Madeiras para andaime. POSTES (METRO LINEAR): De aroeira, até 9m. De aroeira, acima de 9m. De outras espécies, até 9m. De outras espécies, acima de 9m. Dormentes. OUTRAS ESPÉCIES: Bambu. Cascas em geral. Fava d’anta. Palmito. Pequi. Óleo de essências nativas. FOLHAS: Folhas de essências florestais. DERIVADOS DE BABAÇU: Óleo. Carvão. Palmitos. Torta.
+| 3.3 | De Gonçalo Alves. | Dz | 3.40 |
+| --- | --- | --- | --- |
+| 3.4 | De maçaranduba lavrada. | Dz | 3.40 |
+| 3.5 | Outras madeiras lavradas. | Dz | 3.40 |
+| 3.6 | Outras espécies nativas. | Dz | 1.40 |
+| 3.7 | Madeiras para escoramento. | Dz | 1.40 |
+| 3.8 | Madeiras para andaime. | Dz | 1.40 |
+| 4 | POSTES (METRO LINEAR): |  |  |
+| 4.1 | De aroeira, até 9m. | Un | 2,70 |
+| 4.2 | De aroeira, acima de 9m. | Un | 4,00 |
+| 4.3 | De outras espécies, até 9m. | Un | 1,35 |
+| 4.4 | De outras espécies, acima de 9m. | Un | 2,00 |
+| 4.5 | Dormentes. | Dz | 6,80 |
+| 5 | OUTRAS ESPÉCIES: |  |  |
+| 5.1 | Bambu. | T | 1.70 |
+| 5.2 | Cascas em geral. | @ | 0.06 |
+| 5.3 | Fava d’anta. | @ | 0,80 |
+| 5.4 | Palmito. | kg | 0.10 |
+| 5.5 | Pequi. | T | 6.00 |
+| 5.6 | Óleo de essências nativas. | T | 30.00 |
+| 6 | FOLHAS: |  |  |
+| 6.1 | Folhas de essências florestais. | T | 0.40 |
+| 7 | DERIVADOS DE BABAÇU: |  |  |
+| 7.1 | Óleo. | T | 30.00 |
+| 7.2 | Carvão. | m³ | 0.40 |
+| 7.3 | Palmitos. | kg | 0.10 |
+| 7.4 | Torta. | T | 4.00 |
 
 *Anexo V revogado pela Lei nº 3.019, de 30/09/2015.
 
-Dz Dz Dz Dz Dz Dz
-
-3.40 3.40 3.40 1.40 1.40 1.40
-
-Un Un Un Un Dz
-
-2,70 4,00 1,35 2,00 6,80
-
-T @ @ kg T T
-
-1.70 0.06 0,80 0.10 6.00 30.00
-
-0.40
-
-T m³ kg T
-
-30.00 0.40 0.10 4.00
-
 163
 
-ANEXO VI À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001 TABELA DE SERVIÇOS DE ATOS SUJEITOS À TAXA DE SEGURANÇA PREVENTIVA – TSP (Art. 103) 1. SERVIÇOS OPERACIONAIS EM GERAL: 1.1 serviços relativos à segurança preventiva por homem/hora em estabelecimento financeiro, unidades operacionais autárquicas, fundacionais, industriais, comerciais, eventos esportivos e ou de lazer com cobrança de ingressos (show, exposições, feiras, rodeios, circos, parques de diversões e similares) e outros prestados a sociedade em geral. VALORES EM R$ FATO GERADOR ANO MÊS DIA 1.1.1 policial militar por até uma hora 11,00 1.1.2 policial militar por seis horas 23.760,00 1.980,00 66,00 1.1.3 policial militar por oito horas 31.680,00 2.640,00 88,00 1.1.4 policial militar por doze horas 47.520,00 3.960,00 132,00 1.1.5 policial militar por vinte e quatro horas 95.040,00 79.200,00 264,00 1.2 prevenção com equipamento de alarme, comunicação, rastreamento ou similares: 1.2.1 empresa comercial de jóias, metais e pedras preciosos e 78,44 instituição financeira 1.2.2 empresa fornecedora ou instaladora de alarme residencial, por 15,69 equipamento 1.2.3 empresa fornecedora ou instaladora de alarme para veículo, por 10,98 equipamento 1.2.4 alarmes conectados em organizações policiais militares 50,00 1.2.5 policial militar por hora em escolta de valores 2. SERVIÇOS PRESTADOS PELA ORGANIZAÇÃO POLICIAL MILITAR: 2.1 extrato, por folha 2.2 cópia e formulário impresso, por folha 2.3 outros atestados 2.4 permanência de veículo apreendido em unidade operacional da Polícia Militar, após notificação do proprietário, por dia 2.5 deslocamento em decorrência de acionamento indevido de alarme 2.6 inscrição em concurso para curso de formação 2.7 inscrição em concurso de atualização, treinamento e de preparo para o público externo 2.8 avaliação psicológica 2.9 expedição de certificado e documentos diversos 3. APRESENTAÇÃO DA BANDA DE MÚSICA NO MUNICÍPIO/SEDE: 3.1 solenidade de até duas horas 3.2 solenidade de mais de duas horas até quatro horas 3.3 solenidade de mais de quatro horas até seis horas 3.4 deslocamento para outro município, por quilômetro rodado 3.5 acréscimo para pagamento de diária aos componentes da banda: 1 diária/homem 3.5.1 interior do Estado: ½ diária/homem 1 diária/homem 3.5.2 Capital: ½ diária/homem 1 diária/homem 3.5.3 interior de outro Estado: ½ diária/homem
+ANEXO VI À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001
 
-70,00 1,00 1,00 2,00 5,00 120,00 60,00 40,00 15,00 5,00 50,00 100,00 150,00 0,30 96,00 48,00 145,00 72,50 124,00 62,00
+TABELA DE SERVIÇOS DE ATOS SUJEITOS À TAXA DE SEGURANÇA PREVENTIVA – TSP (Art. 103)
+
+| 1. SERVIÇOS OPERACIONAIS EM GERAL: |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| 1.1 serviços relativos à segurança preventiva por homem/hora em estabelecimento financeiro, unidades operacionais autárquicas, fundacionais, industriais, comerciais, eventos esportivos e ou de lazer com cobrança de ingressos (show, exposições, feiras, rodeios, circos, parques de diversões e similares) e outros prestados a sociedade em geral. |  |  |  |  |
+| FATO GERADOR |  | VALORES EM R$ |  |  |
+|  |  | ANO | MÊS | DIA |
+| 1.1.1 policial militar por até uma hora |  |  |  | 11,00 |
+| 1.1.2 policial militar por seis horas |  | 23.760,00 | 1.980,00 | 66,00 |
+| 1.1.3 policial militar por oito horas |  | 31.680,00 | 2.640,00 | 88,00 |
+| 1.1.4 policial militar por doze horas |  | 47.520,00 | 3.960,00 | 132,00 |
+| 1.1.5 policial militar por vinte e quatro horas |  | 95.040,00 | 79.200,00 | 264,00 |
+| 1.2 prevenção com equipamento de alarme, comunicação, rastreamento ou similares: |  |  |  |  |
+| 1.2.1 empresa comercial de jóias, metais e pedras preciosos e instituição financeira |  |  | 78,44 |  |
+| 1.2.2 empresa fornecedora ou instaladora de alarme residencial, por equipamento |  |  | 15,69 |  |
+| 1.2.3 empresa fornecedora ou instaladora de alarme para veículo, por equipamento |  |  | 10,98 |  |
+| 1.2.4 alarmes conectados em organizações policiais militares |  |  | 50,00 |  |
+| 1.2.5 policial militar por hora em escolta de valores |  |  |  | 70,00 |
+| 2. SERVIÇOS PRESTADOS PELA ORGANIZAÇÃO POLICIAL MILITAR: |  |  |  |  |
+| 2.1 extrato, por folha |  |  |  | 1,00 |
+| 2.2 cópia e formulário impresso, por folha |  |  |  | 1,00 |
+| 2.3 outros atestados |  |  |  | 2,00 |
+| 2.4 permanência de veículo apreendido em unidade operacional da Polícia Militar, após notificação do proprietário, por dia |  |  |  | 5,00 |
+| 2.5 deslocamento em decorrência de acionamento indevido de alarme |  |  |  | 120,00 |
+| 2.6 inscrição em concurso para curso de formação |  |  |  | 60,00 |
+| 2.7 inscrição em concurso de atualização, treinamento e de preparo para o público externo |  |  |  | 40,00 |
+| 2.8 avaliação psicológica |  |  |  | 15,00 |
+| 2.9 expedição de certificado e documentos diversos |  |  |  | 5,00 |
+| 3. APRESENTAÇÃO DA BANDA DE MÚSICA NO MUNICÍPIO/SEDE: |  |  |  |  |
+| 3.1 solenidade de até duas horas |  |  |  | 50,00 |
+| 3.2 solenidade de mais de duas horas até quatro horas |  |  |  | 100,00 |
+| 3.3 solenidade de mais de quatro horas até seis horas |  |  |  | 150,00 |
+| 3.4 deslocamento para outro município, por quilômetro rodado |  |  |  | 0,30 |
+| 3.5 acréscimo para pagamento de diária aos componentes da banda: |  |  |  |  |
+| 3.5.1 interior do Estado: | 1 diária/homem |  |  | 96,00 |
+|  | ½ diária/homem |  |  | 48,00 |
+| 3.5.2 Capital: | 1 diária/homem |  |  | 145,00 |
+|  | ½ diária/homem |  |  | 72,50 |
+| 3.5.3 interior de outro Estado: | 1 diária/homem |  |  | 124,00 |
+|  | ½ diária/homem |  |  | 62,00 |
 
 164
 
-4. SERVIÇOS/ATOS PRESTADOS PELO CORPO DE BOMBEIROS DA PM-TO: 4.1 vistoria em edificação com concessão de certificado de conformidade: 4.1.1 vistoria em edificação de classe de risco “a” e “b” conforme Instituto de Resseguros do Brasil – IRB: 4.1.1.1 com área construída de até 750 m2 ou até três pavimentos 20,00 4.1.1.2 acréscimo por m2 de edificação com área superior a 750 0,05 m2 ou acima de três pavimentos 4.1.2 vistoria em edificação de classe de risco “c” conforme IRB: 4.1.2.1 com área construída de até 750 m2 ou até três pavimentos 40,00 4.1.2.2 acréscimo por m2 de edificação com área superior a 750 0,05 m2 ou acima de três pavimentos 4.1.3 vistoria em posto de revenda de GLP, edificação de classe de risco especial, conforme classificação da Agência Nacional de Petróleo – ANP: 4.1.3.1 classe I ......................................................... 20,00 4.1.3.2 classe II ........................................................ 30,00 4.1.3.3 classe III ....................................................... 40,00 4.1.3.4 classe IV ...................................................... 50,00 4.2 emissão de laudo pericial de incêndio e de sinistro 10,00 4.3 emissão de certificado de credenciamento 80,00 4.4 renovação de certificado de credenciamento 80,00 4.5 aprovação de projeto de edificação de classe de risco “a”, “b” e “c”, conforme IRB 4.5.1 com área construída de até 750 m2 ou até três pavimentos 10,00 4.5.2 acréscimo por m2 de edificação com área superior a 750 m2 0,05 ou acima de três pavimentos 4.5.3 aprovação de projeto de edificação de classe de risco especial 4.5.3.1 classe I e II .................................................. 10,00 4.5.3.2 classe III e IV ............................................... 20,00 4.6 realização de serviço especial 4.6.1 corte de árvore que esteja oferecendo risco ou perigo 10,00 iminente à segurança pública 4.6.2 içamento, arriamento ou deslocamento de objeto, 10,00 semovente, equipamento ou bem de uso particular 4.7 custo do quilômetro rodado de embarcação empregada em 0,05 evento de natureza privada 4.8 custo do quilômetro rodado de viatura empregada em evento 0,20 de natureza privada FATO GERADOR *5. RECEITAS DE ALUGUÉIS 5.1 Aluguel do auditório com som (por dia) *5.2 Aluguel do auditório com som (por dia) 5.2 Aluguel do auditório com som (por dia) 5.3 Aluguel do auditório com som e com data-show (por dia) 5.4 Aluguel do auditório com som e com data-show (por dia) 5.5 Aluguel de cantina 5.6 Aluguel de recinto para PAB (Posto de Atendimento Bancário) 5.7 Aluguel para área de caixa eletrônico 5.8 Aluguel de hall para exposição sem utilização de energia elétrica (por dia) 5.9 Aluguel de hall para exposição sem utilização de energia elétrica (por dia)
-
-PERÍODO
-
-VALOR R$
-
-Até 6 horas Acima de 6 horas Acima de 6 horas Até 6 horas Acima de 6 horas 30 dias 30 dias 30 dias Até 6 horas
-
-500,00 1.000,00 (NR)
-
-Até 12 horas
-
-50,00
-
-650,00 1.150,00 600,00 300,00 100,00 30,00
+| 4. SERVIÇOS/ATOS PRESTADOS PELO CORPO DE BOMBEIROS DA PM-TO: |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| 4.1 vistoria em edificação com concessão de certificado de conformidade: |  |  |  |  |
+| 4.1.1 vistoria em edificação de classe de risco “a” e “b” conforme Instituto de Resseguros do Brasil – IRB: |  |  |  |  |
+| 4.1.1.1 com área construída de até 750 m2 ou até três pavimentos |  |  |  | 20,00 |
+| 4.1.1.2 acréscimo por m2 de edificação com área superior a 750 m2 ou acima de três pavimentos |  |  |  | 0,05 |
+| 4.1.2 vistoria em edificação de classe de risco “c” conforme IRB: |  |  |  |  |
+| 4.1.2.1 com área construída de até 750 m2 ou até três pavimentos |  |  |  | 40,00 |
+| 4.1.2.2 acréscimo por m2 de edificação com área superior a 750 m2 ou acima de três pavimentos |  |  |  | 0,05 |
+| 4.1.3 vistoria em posto de revenda de GLP, edificação de classe de risco especial, conforme classificação da Agência Nacional de Petróleo – ANP: |  |  |  |  |
+| 4.1.3.1 classe I ......................................................... 4.1.3.2 classe II ........................................................ 4.1.3.3 classe III ....................................................... 4.1.3.4 classe IV ...................................................... |  |  |  | 20,00 30,00 40,00 50,00 |
+| 4.2 emissão de laudo pericial de incêndio e de sinistro |  |  |  | 10,00 |
+| 4.3 emissão de certificado de credenciamento |  |  |  | 80,00 |
+| 4.4 renovação de certificado de credenciamento |  |  |  | 80,00 |
+| 4.5 aprovação de projeto de edificação de classe de risco “a”, “b” e “c”, conforme IRB |  |  |  |  |
+| 4.5.1 com área construída de até 750 m2 ou até três pavimentos |  |  |  | 10,00 |
+| 4.5.2 acréscimo por m2 de edificação com área superior a 750 m2 ou acima de três pavimentos |  |  |  | 0,05 |
+| 4.5.3 aprovação de projeto de edificação de classe de risco especial |  |  |  |  |
+| 4.5.3.1 classe I e II .................................................. 4.5.3.2 classe III e IV ............................................... |  |  |  | 10,00 20,00 |
+| 4.6 realização de serviço especial |  |  |  |  |
+| 4.6.1 corte de árvore que esteja oferecendo risco ou perigo iminente à segurança pública |  |  |  | 10,00 |
+| 4.6.2 içamento, arriamento ou deslocamento de objeto, semovente, equipamento ou bem de uso particular |  |  |  | 10,00 |
+| 4.7 custo do quilômetro rodado de embarcação empregada em evento de natureza privada |  |  |  | 0,05 |
+| 4.8 custo do quilômetro rodado de viatura empregada em evento de natureza privada |  |  |  | 0,20 |
+| FATO GERADOR | PERÍODO | VALOR R$ |  |  |
+| *5. RECEITAS DE ALUGUÉIS |  |  |  |  |
+| 5.1 Aluguel do auditório com som (por dia) | Até 6 horas | 500,00 |  |  |
+| *5.2 Aluguel do auditório com som (por dia) | Acima de 6 horas | 1.000,00 (NR) |  |  |
+| 5.2 Aluguel do auditório com som (por dia) | Acima de 6 horas |  |  |  |
+| 5.3 Aluguel do auditório com som e com data-show (por dia) | Até 6 horas | 650,00 |  |  |
+| 5.4 Aluguel do auditório com som e com data-show (por dia) | Acima de 6 horas | 1.150,00 |  |  |
+| 5.5 Aluguel de cantina | 30 dias | 600,00 |  |  |
+| 5.6 Aluguel de recinto para PAB (Posto de Atendimento Bancário) | 30 dias | 300,00 |  |  |
+| 5.7 Aluguel para área de caixa eletrônico | 30 dias | 100,00 |  |  |
+| 5.8 Aluguel de hall para exposição sem utilização de energia elétrica (por dia) | Até 6 horas | 30,00 |  |  |
+| 5.9 Aluguel de hall para exposição sem utilização de energia elétrica (por dia) | Até 12 horas | 50,00 |  |  |
 
 165
 
-5.10 Aluguel de hall para exposição com utilização de energia elétrica (por dia) 5.11 Aluguel de hall para exposição com utilização de energia elétrica (por dia) 5.12 Aluguel de campo de futebol com uso de vestiários 5.13 Aluguel de campo de futebol sem uso de vestiários 5.14 Aluguel de pista de atletismo com uso de vestiários 5.15 Aluguel de pista de atletismo sem uso de vestiários *Item 4 revogado pela Lei nº 1.754, de 28/12/2006. *Itens 1,2 e 3,alterados pela Lei nº 1.844, de 8/11/2007. *Item 5 acrescentado pela Lei nº 1.844, de 8/11/2007. *Item 5.2 com redação determinada pela Lei nº 1.876, de 20/12/2007.
+| 5.10 Aluguel de hall para exposição com utilização de energia elétrica (por dia) | Até 6 horas | 50,00 |  |
+| --- | --- | --- | --- |
+| 5.11 Aluguel de hall para exposição com utilização de energia elétrica (por dia) | Até 12 horas | 80,00 |  |
+| 5.12 Aluguel de campo de futebol com uso de vestiários | Até 1 hora | 75,00 |  |
+| 5.13 Aluguel de campo de futebol sem uso de vestiários | Até 1 hora | 65,00 |  |
+| 5.14 Aluguel de pista de atletismo com uso de vestiários | Até 1 hora | 50,00 |  |
+| 5.15 Aluguel de pista de atletismo sem uso de vestiários | Até 1 hora | 40,00 |  |
 
-Até 6 horas
-
-50,00
-
-Até 12 horas
-
-80,00
-
-Até 1 hora Até 1 hora Até 1 hora Até 1 hora
-
-75,00 65,00 50,00 40,00
+*Item 4 revogado pela Lei nº 1.754, de 28/12/2006. *Itens 1,2 e 3,alterados pela Lei nº 1.844, de 8/11/2007. *Item 5 acrescentado pela Lei nº 1.844, de 8/11/2007. *Item 5.2 com redação determinada pela Lei nº 1.876, de 20/12/2007.
 
 166
 
-*ANEXO VII À LEI No 1.287, DE 28 DE DEZEMBRO DE 2001 *TABELA DE SERVIÇOS SUJEITOS À TAXA DE SERVIÇOS DE BOMBEIROS – TSB (Art. 109-A) FATO GERADOR VALOR R$ 1. SERVIÇOS PRESTADOS PELA ORGANIZAÇÃO BOMBEIRO MILITAR 1.1 – Extrato, por folha 1,00 1.2 – Cópia e formulário impresso, por folha 1,00 1.3 – Outros atestados 2,00 1.4 – Inscrição em concurso de nível médio 60,00 1.5 – Inscrição em concurso de nível superior 80,00 1.6 – Inscrição para seleção interna 40,00 1.7 – Inscrição em concurso de atualização, treinamento e de preparo para o público 40,00 externo 1.8 – Expedição de certificado e documentos diversos 6,50 1.9 – Credenciamento de empresas/ano 104,00 1.10 – Credenciamento de profissionais/ano 60,00 1.11 – Emissão de laudo pericial de incêndio e de sinistro 100,00 2. ANÁLISE DE PROJETOS DE EDIFICAÇÃO 2.1 – De área construída de até 300m² 52,00 2.2 – De acréscimo por m² de edificação com área superior a 300m² 0,07 3. ANÁLISE DE PROJETOS DE COMERCIALIZAÇÃO, ARMAZENAMENTO E ENGARRAFADORA DE GÁS LIQUEFEITO DE PETRÓLEO – GLP 3.1 – Classe I 52,00 3.2 – Classe II 65,00 3.3 – Classe III 78,00 3.4 – Classe IV 85,00 3.5 – Classe V 91,00 3.6 – Classe VI 104,00 3.7 – Classe VII 117,00 3.8 – Classe Especial acima de 7.680 botijões acréscimo por unidade P-13 ou 0,02 correspondente em Kg excedido 3.9 – Engarrafadora de GLP 200,00 4. ANÁLISE DE PROJETO PARA ÁREA DESTINADA A COMERCIALIZAÇÃO E ARMAZENAMENTO DE INFLAMÁVEIS 4.1 – Até 30m³ 39,00 4.2 – De 30 a 60m³ 52,00 4.3 – De 60 a 120m³ 65,00 4.4 – De 120 a 180m³ 91,00 4.5 – Cobrança por m³ excedido a 180m³ 0,39 5. ANÁLISE DE REGULARIZAÇÃO DE CENTRAL DE GLP E DE PROJETO DE 39,00 QUEIMA DE FOGOS DE ARTIFÍCIOS (SHOWS PIROTÉCNICOS) 6. ANÁLISE DE PROJETO DE EVENTOS TEMPORÁRIOS E DE REGULARIZAÇÃO DO SISTEMA DE PROTEÇÃO CONTRA DESCARGA ATMOSFÉRICA – SPDA 6.1 – De área construída de até 300m² 52,00 6.2 – De acréscimo por m² de edificação com área superior a 300m² 0,015 7. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETOS DE EDIFICAÇÃO, APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) 7.1 – De área construída de até 300m² 52,00 7.2 – De acréscimo por m² de edificação com área superior a 300m² 0,005 8. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETOS DE COMERCIALIZAÇÃO, ARMAZENAMENTO E ENGARRAFADORA DE GLP, APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) 8.1 – Classe I 40,00 8.2 – Classe II 42,00 8.3 – Classe III 44,00
+*ANEXO VII À LEI No 1.287, DE 28 DE DEZEMBRO DE 2001 *TABELA DE SERVIÇOS SUJEITOS À TAXA DE SERVIÇOS DE BOMBEIROS – TSB (Art. 109-A)
+
+| FATO GERADOR | VALOR R$ |
+| --- | --- |
+| 1. SERVIÇOS PRESTADOS PELA ORGANIZAÇÃO BOMBEIRO MILITAR |  |
+| 1.1 – Extrato, por folha | 1,00 |
+| 1.2 – Cópia e formulário impresso, por folha | 1,00 |
+| 1.3 – Outros atestados | 2,00 |
+| 1.4 – Inscrição em concurso de nível médio | 60,00 |
+| 1.5 – Inscrição em concurso de nível superior | 80,00 |
+| 1.6 – Inscrição para seleção interna | 40,00 |
+| 1.7 – Inscrição em concurso de atualização, treinamento e de preparo para o público externo | 40,00 |
+| 1.8 – Expedição de certificado e documentos diversos | 6,50 |
+| 1.9 – Credenciamento de empresas/ano | 104,00 |
+| 1.10 – Credenciamento de profissionais/ano | 60,00 |
+| 1.11 – Emissão de laudo pericial de incêndio e de sinistro | 100,00 |
+| 2. ANÁLISE DE PROJETOS DE EDIFICAÇÃO |  |
+| 2.1 – De área construída de até 300m² | 52,00 |
+| 2.2 – De acréscimo por m² de edificação com área superior a 300m² | 0,07 |
+| 3. ANÁLISE DE PROJETOS DE COMERCIALIZAÇÃO, ARMAZENAMENTO E ENGARRAFADORA DE GÁS LIQUEFEITO DE PETRÓLEO – GLP |  |
+| 3.1 – Classe I | 52,00 |
+| 3.2 – Classe II | 65,00 |
+| 3.3 – Classe III | 78,00 |
+| 3.4 – Classe IV | 85,00 |
+| 3.5 – Classe V | 91,00 |
+| 3.6 – Classe VI | 104,00 |
+| 3.7 – Classe VII | 117,00 |
+| 3.8 – Classe Especial acima de 7.680 botijões acréscimo por unidade P-13 ou correspondente em Kg excedido | 0,02 |
+| 3.9 – Engarrafadora de GLP | 200,00 |
+| 4. ANÁLISE DE PROJETO PARA ÁREA DESTINADA A COMERCIALIZAÇÃO E ARMAZENAMENTO DE INFLAMÁVEIS |  |
+| 4.1 – Até 30m³ | 39,00 |
+| 4.2 – De 30 a 60m³ | 52,00 |
+| 4.3 – De 60 a 120m³ | 65,00 |
+| 4.4 – De 120 a 180m³ | 91,00 |
+| 4.5 – Cobrança por m³ excedido a 180m³ | 0,39 |
+| 5. ANÁLISE DE REGULARIZAÇÃO DE CENTRAL DE GLP E DE PROJETO DE QUEIMA DE FOGOS DE ARTIFÍCIOS (SHOWS PIROTÉCNICOS) | 39,00 |
+| 6. ANÁLISE DE PROJETO DE EVENTOS TEMPORÁRIOS E DE REGULARIZAÇÃO DO SISTEMA DE PROTEÇÃO CONTRA DESCARGA ATMOSFÉRICA – SPDA |  |
+| 6.1 – De área construída de até 300m² | 52,00 |
+| 6.2 – De acréscimo por m² de edificação com área superior a 300m² | 0,015 |
+| 7. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETOS DE EDIFICAÇÃO, APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) |  |
+| 7.1 – De área construída de até 300m² | 52,00 |
+| 7.2 – De acréscimo por m² de edificação com área superior a 300m² | 0,005 |
+| 8. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETOS DE COMERCIALIZAÇÃO, ARMAZENAMENTO E ENGARRAFADORA DE GLP, APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) |  |
+| 8.1 – Classe I | 40,00 |
+| 8.2 – Classe II | 42,00 |
+| 8.3 – Classe III | 44,00 |
 
 167
 
-8.4 – Classe IV 46,00 8.5 – Classe V 48,00 8.6 – Classe VI 50,00 8.7 – Classe VII 52,00 8.8 – Classe Especial acima de 7.680 botijões acréscimo por unidade P-13 ou 0,01 correspondente em Kg excedido 8.9 – Engarrafadora de GLP 52,00 9. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETO PARA ÁREA DESTINADA A COMERCIALIZAÇÃO E ARMAZENAMENTO DE INFLAMÁVEIS, APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) 9.1 – Até 30m³ 5,00 9.2 – De 30 a 60m³ 10,00 9.3 – De 60 a 120m³ 15,00 9.4 – De 120 a 180m³ 20,00 9.5 – Cobrança por m³ excedido a 180m³ 0,10 10. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETO DE REGULARIZAÇÃO DE CENTRAL DE GLP E DE QUEIMA DE FOGOS DE 52,00 ARTIFÍCIOS (SHOWS PIROTÉCNICOS), APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) 11. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETOS DE EVENTOS TEMPORÁRIOS E DO SPDA, APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) 11.1 – De área construída de até 300m² 52,00 11.2 – De acréscimo por m² de edificação com área superior a 300m² 0,005 12 – TAXA PARA CARIMBAR NOVAS VIAS DE PROJETOS APROVADOS (SEM ALTERAÇÃO NA ESTRUTURA FÍSICA, NA OCUPAÇÃO OU NA CLASSIFICAÇÃO DE RISCO DE INCÊNDIO) 12.1 – De área construída de até 300m² 40,00 12.2 – De acréscimo por m² de edificação com área superior a 300m² 0,01 13 – SERVIÇOS OPERACIONAIS EM GERAL 13.1 – Serviços de bombeiro, por homem/hora em estabelecimentos financeiros, unidades operacionais autárquicas, fundacionais, industriais, comerciais, eventos esportivos e ou de lazer com cobrança de ingressos (shows, exposições, feiras, rodeios, circos, parques de diversões e similares). VALORES EM R$ FATO GERADOR ANO MÊS DIA 13.1.1 – Bombeiro militar por até uma hora 14,00 13.1.2 – Bombeiro militar por seis horas 30.240,00 2.520,00 84,00 13.1.3 – Bombeiro militar por oito horas 40.320,00 3.360,00 112,00 13.1.4 – Bombeiro militar por doze horas 60.480,00 5.040,00 168,00 13.1.5 – Bombeiro militar por vinte e quatro horas 120.960,00 10.080,00 336,00 FATO GERADOR VALOR R$ 14. VISTORIA EM EDIFICAÇÃO 14.1.1 – Com área construída de até 300m² 39,00 14.1.2 – Acréscimo por m² de edificação com área superior a 300m² 0,05 15. VISTORIA EM POSTO DE REVENDA, ARMAZENAMENTO E ENGARRAFADORA DE GLP 15.1 – Classe I 39,00 15.2 – Classe II 45,50 15.3 – Classe III 52,00 15.4 – Classe IV 58,00 15.5 – Classe V 65,00 15.6 – Classe VI 78,00 15.7 – Classe VII 91,00 15.8 – Classe Especial acima de 7.680 botijões acréscimo por unidade P-13 ou 0,02 correspondente em Kg excedido 15.9 – Engarrafadora de GLP 150,00 16. VISTORIA EM ÁREA DE COMÉRCIO E ARMAZENAMENTO DE INFLAMÁVEIS 16.1 – Até 30m³ 39,00 16.2 – De 30 a 60m³ 52,00
+| 8.4 – Classe IV |  |  | 46,00 |
+| --- | --- | --- | --- |
+| 8.5 – Classe V |  |  | 48,00 |
+| 8.6 – Classe VI |  |  | 50,00 |
+| 8.7 – Classe VII |  |  | 52,00 |
+| 8.8 – Classe Especial acima de 7.680 botijões acréscimo por unidade P-13 ou correspondente em Kg excedido |  |  | 0,01 |
+| 8.9 – Engarrafadora de GLP |  |  | 52,00 |
+| 9. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETO PARA ÁREA DESTINADA A COMERCIALIZAÇÃO E ARMAZENAMENTO DE INFLAMÁVEIS, APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) |  |  |  |
+| 9.1 – Até 30m³ |  |  | 5,00 |
+| 9.2 – De 30 a 60m³ |  |  | 10,00 |
+| 9.3 – De 60 a 120m³ |  |  | 15,00 |
+| 9.4 – De 120 a 180m³ |  |  | 20,00 |
+| 9.5 – Cobrança por m³ excedido a 180m³ |  |  | 0,10 |
+| 10. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETO DE REGULARIZAÇÃO DE CENTRAL DE GLP E DE QUEIMA DE FOGOS DE ARTIFÍCIOS (SHOWS PIROTÉCNICOS), APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) |  |  | 52,00 |
+| 11. TAXA DE PENDÊNCIA PARA REANÁLISE DE PROJETOS DE EVENTOS TEMPORÁRIOS E DO SPDA, APÓS A TERCEIRA ANÁLISE (INCLUINDO A ANÁLISE PRÉVIA) |  |  |  |
+| 11.1 – De área construída de até 300m² |  |  | 52,00 |
+| 11.2 – De acréscimo por m² de edificação com área superior a 300m² |  |  | 0,005 |
+| 12 – TAXA PARA CARIMBAR NOVAS VIAS DE PROJETOS APROVADOS (SEM ALTERAÇÃO NA ESTRUTURA FÍSICA, NA OCUPAÇÃO OU NA CLASSIFICAÇÃO DE RISCO DE INCÊNDIO) |  |  |  |
+| 12.1 – De área construída de até 300m² |  |  | 40,00 |
+| 12.2 – De acréscimo por m² de edificação com área superior a 300m² |  |  | 0,01 |
+| 13 – SERVIÇOS OPERACIONAIS EM GERAL |  |  |  |
+| 13.1 – Serviços de bombeiro, por homem/hora em estabelecimentos financeiros, unidades operacionais autárquicas, fundacionais, industriais, comerciais, eventos esportivos e ou de lazer com cobrança de ingressos (shows, exposições, feiras, rodeios, circos, parques de diversões e similares). |  |  |  |
+| FATO GERADOR | VALORES EM R$ |  |  |
+|  | ANO | MÊS | DIA |
+| 13.1.1 – Bombeiro militar por até uma hora |  |  | 14,00 |
+| 13.1.2 – Bombeiro militar por seis horas | 30.240,00 | 2.520,00 | 84,00 |
+| 13.1.3 – Bombeiro militar por oito horas | 40.320,00 | 3.360,00 | 112,00 |
+| 13.1.4 – Bombeiro militar por doze horas | 60.480,00 | 5.040,00 | 168,00 |
+| 13.1.5 – Bombeiro militar por vinte e quatro horas | 120.960,00 | 10.080,00 | 336,00 |
+| FATO GERADOR |  |  | VALOR R$ |
+| 14. VISTORIA EM EDIFICAÇÃO |  |  |  |
+| 14.1.1 – Com área construída de até 300m² |  |  | 39,00 |
+| 14.1.2 – Acréscimo por m² de edificação com área superior a 300m² |  |  | 0,05 |
+| 15. VISTORIA EM POSTO DE REVENDA, ARMAZENAMENTO E ENGARRAFADORA DE GLP |  |  |  |
+| 15.1 – Classe I |  |  | 39,00 |
+| 15.2 – Classe II |  |  | 45,50 |
+| 15.3 – Classe III |  |  | 52,00 |
+| 15.4 – Classe IV |  |  | 58,00 |
+| 15.5 – Classe V |  |  | 65,00 |
+| 15.6 – Classe VI |  |  | 78,00 |
+| 15.7 – Classe VII |  |  | 91,00 |
+| 15.8 – Classe Especial acima de 7.680 botijões acréscimo por unidade P-13 ou correspondente em Kg excedido |  |  | 0,02 |
+| 15.9 – Engarrafadora de GLP |  |  | 150,00 |
+| 16. VISTORIA EM ÁREA DE COMÉRCIO E ARMAZENAMENTO DE INFLAMÁVEIS |  |  |  |
+| 16.1 – Até 30m³ |  |  | 39,00 |
+| 16.2 – De 30 a 60m³ |  |  | 52,00 |
 
 168
 
-16.3 – De 60 a 120m³ 65,00 16.4 – De 120 a 180m³ 78,00 16.5 – Cobrança por m³ excedido a 180m³ 0,39 17. VISTORIA EM EVENTOS TEMPORÁRIOS 17.1 – De área de 300m² ou eventos sem fechamento 39,00 17.2 – De área de 301 a 750m² 52,00 17.3 – De área de 751 a 2000m² 65,00 17.4 – De área de 2001 a 4000m² 78,00 17.5 – De área superior a 4000m² cobrança por m² excedido 0,03 18. VISTORIA EM EVENTOS DE QUEIMA DE FOGOS DE ARTÍFICIOS (SHOWS 39,00 PIROTÉCNICOS) 19. VISTORIA PARA REGULARIZAÇÃO DE CENTRAL DE GLP 39,00 20. VISTORIA PARA REGULARIZAÇÃO DO SPDA 20.1 – De área construída de até 300m² 39,00 20.2 – De acréscimo por m² de edificação com área superior a 300m² 0,01 21. TAXA DE PENDÊNCIA DE VISTORIA DE NATUREZAS DIVERSAS 39,00 22. ATIVIDADES DE MERGULHO, DIÁRIA/HOMEM 150,00 23. ATIVIDADES TÉCNICAS E OPERACIONAIS (DIÁRIA DO MILITAR EMPREGADO FORA DO SEU MUNICÍPIO SEDE) 1 diária/homem 96,00 23.1 – Interior do Estado: ½ diária/homem 48,00 23.2 – Capital do Estado: 23.3 – Interior de outro Estado:
-
-1 diária/homem ½ diária/homem 1 diária/homem ½ diária/homem
-
-145,00 72,50 124,00 62,00
-
-24. MINISTRAÇÃO DE CURSOS COM TURMAS DE ATÉ 20 PARTICIPANTES – 39,00 HORA/AULA. 25. CORTE DE ÁRVORE QUE NÃO OFEREÇA RISCO OU PERIGO IMINENTE À SEGURANÇA PÚBLICA, ACRESCIDO POR HOMEM EMPREGADO DE ACORDO 100,00 COM ITEM 13 DESTE ANEXO 26. IÇAMENTO, ARRIAMENTO OU DESLOCAMENTO DE OBJETO, SEMOVENTE,EQUIPAMENTO OU BEM DE USO PARTICULAR, ACRESCIDO 100,00 POR HOMEM EMPREGADO DE ACORDO COM ITEM 13 DESTE ANEXO 27. TAXA DE PERMANÊNCIA DE BENS APREENDIDOS EM UNIDADE DE BOMBEIROS – POR DIA 27.1 – BOTIJÕES de GLP 27.1.1 – Abaixo de 13 kg 0,13 27.1.2 – De 13 kg 0,39 27.1.3 – Acima de 13 kg até 45 kg 0,65 27.1.4 – Acima de 45 kg 1,50 27.2 – EXTINTOR DE INCÊNDIO 27.2.1 – De até 2 kg 0,13 27.2.2 – Demais extintores portáteis 0,39 27.2.3 – Extintores sobre rodas 0,65 27.3 – LÍQUIDOS INFLAMÁVEIS 27.3.1 – Galões com capacidade de até 50 litros 0,65 27.3.2 – Galões com capacidade superior a 50 litros e até de 200 litros 1,30 28. EMPREGO DE VEÍCULOS OPERACIONAIS 28.1 – Auto-Bomba Tanque – ABT e Auto-Bomba Leve – ABS 70,00 28.2 – Auto-Salvamento – AS 50,00 28.3 – Unidade de Resgate – UR 50,00 28.4 – Ambulância Operacional – AMO 25,00 28.5 – Transporte Aquático – TAQ 25,00 28.6 – Motocicletas 15,00 28.7 – Microônibus 50,00
+| 16.3 – De 60 a 120m³ |  | 65,00 |
+| --- | --- | --- |
+| 16.4 – De 120 a 180m³ |  | 78,00 |
+| 16.5 – Cobrança por m³ excedido a 180m³ |  | 0,39 |
+| 17. VISTORIA EM EVENTOS TEMPORÁRIOS |  |  |
+| 17.1 – De área de 300m² ou eventos sem fechamento |  | 39,00 |
+| 17.2 – De área de 301 a 750m² |  | 52,00 |
+| 17.3 – De área de 751 a 2000m² |  | 65,00 |
+| 17.4 – De área de 2001 a 4000m² |  | 78,00 |
+| 17.5 – De área superior a 4000m² cobrança por m² excedido |  | 0,03 |
+| 18. VISTORIA EM EVENTOS DE QUEIMA DE FOGOS DE ARTÍFICIOS (SHOWS PIROTÉCNICOS) |  | 39,00 |
+| 19. VISTORIA PARA REGULARIZAÇÃO DE CENTRAL DE GLP |  | 39,00 |
+| 20. VISTORIA PARA REGULARIZAÇÃO DO SPDA |  |  |
+| 20.1 – De área construída de até 300m² |  | 39,00 |
+| 20.2 – De acréscimo por m² de edificação com área superior a 300m² |  | 0,01 |
+| 21. TAXA DE PENDÊNCIA DE VISTORIA DE NATUREZAS DIVERSAS |  | 39,00 |
+| 22. ATIVIDADES DE MERGULHO, DIÁRIA/HOMEM |  | 150,00 |
+| 23. ATIVIDADES TÉCNICAS E OPERACIONAIS (DIÁRIA DO MILITAR EMPREGADO FORA DO SEU MUNICÍPIO SEDE) |  |  |
+| 23.1 – Interior do Estado: | 1 diária/homem | 96,00 |
+|  | ½ diária/homem | 48,00 |
+| 23.2 – Capital do Estado: | 1 diária/homem | 145,00 |
+|  | ½ diária/homem | 72,50 |
+| 23.3 – Interior de outro Estado: | 1 diária/homem | 124,00 |
+|  | ½ diária/homem | 62,00 |
+| 24. MINISTRAÇÃO DE CURSOS COM TURMAS DE ATÉ 20 PARTICIPANTES – HORA/AULA. |  | 39,00 |
+| 25. CORTE DE ÁRVORE QUE NÃO OFEREÇA RISCO OU PERIGO IMINENTE À SEGURANÇA PÚBLICA, ACRESCIDO POR HOMEM EMPREGADO DE ACORDO COM ITEM 13 DESTE ANEXO |  | 100,00 |
+| 26. IÇAMENTO, ARRIAMENTO OU DESLOCAMENTO DE OBJETO, SEMOVENTE,EQUIPAMENTO OU BEM DE USO PARTICULAR, ACRESCIDO POR HOMEM EMPREGADO DE ACORDO COM ITEM 13 DESTE ANEXO |  | 100,00 |
+| 27. TAXA DE PERMANÊNCIA DE BENS APREENDIDOS EM UNIDADE DE BOMBEIROS – POR DIA |  |  |
+| 27.1 – BOTIJÕES de GLP |  |  |
+| 27.1.1 – Abaixo de 13 kg |  | 0,13 |
+| 27.1.2 – De 13 kg |  | 0,39 |
+| 27.1.3 – Acima de 13 kg até 45 kg |  | 0,65 |
+| 27.1.4 – Acima de 45 kg |  | 1,50 |
+| 27.2 – EXTINTOR DE INCÊNDIO |  |  |
+| 27.2.1 – De até 2 kg |  | 0,13 |
+| 27.2.2 – Demais extintores portáteis |  | 0,39 |
+| 27.2.3 – Extintores sobre rodas |  | 0,65 |
+| 27.3 – LÍQUIDOS INFLAMÁVEIS |  |  |
+| 27.3.1 – Galões com capacidade de até 50 litros |  | 0,65 |
+| 27.3.2 – Galões com capacidade superior a 50 litros e até de 200 litros |  | 1,30 |
+| 28. EMPREGO DE VEÍCULOS OPERACIONAIS |  |  |
+| 28.1 – Auto-Bomba Tanque – ABT e Auto-Bomba Leve – ABS |  | 70,00 |
+| 28.2 – Auto-Salvamento – AS |  | 50,00 |
+| 28.3 – Unidade de Resgate – UR |  | 50,00 |
+| 28.4 – Ambulância Operacional – AMO |  | 25,00 |
+| 28.5 – Transporte Aquático – TAQ |  | 25,00 |
+| 28.6 – Motocicletas |  | 15,00 |
+| 28.7 – Microônibus |  | 50,00 |
 
 169
 
-28.8 – Deslocamento de viatura para atendimento a demanda em outras localidades (por Km Rodado) FATO GERADOR PERÍODO 29. RECEITAS DE ALUGUÉIS 29.1 – Aluguel do auditório com som (por dia) Até 6 horas 29.2 – Aluguel do auditório com som (por dia) Acima de 6 horas 29.3 – Aluguel do auditório com som e com data-show Até 6 horas (por dia) 29.4 – Aluguel do auditório com som e com data-show Acima de 6 horas (por dia) 29.5 – Aluguel de cantina 30 dias 29.6 – Aluguel de recinto para Posto de Atendimento 30 dias Bancário – PAB 29.7 – Aluguel para área de caixa eletrônico 30 dias 29.8 – Aluguel de hall para exposição sem utilização de Até 6 horas energia elétrica (por dia) 29.9 – Aluguel de hall para exposição sem utilização de Até 12 horas energia elétrica (por dia) 29.10 – Aluguel de hall para exposição com utilização de Até 6 horas energia elétrica (por dia) 29.11 – Aluguel de hall para exposição com utilização de Até 12 horas energia elétrica (por dia) 29.12 – Aluguel de campo de futebol com uso de Até 1 hora vestiários 29.13 – Aluguel de campo de futebol sem uso de Até 1 hora vestiários 29.14 – Aluguel de pista de atletismo com uso de Até 1 hora vestiários 29.15 – Aluguel de pista de atletismo sem uso de Até 1 hora vestiários
+| 28.8 – Deslocamento de viatura para atendimento a demanda em outras localidades (por Km Rodado) |  | 0,52 |
+| --- | --- | --- |
+| FATO GERADOR | PERÍODO | VALOR R$ |
+| 29. RECEITAS DE ALUGUÉIS |  |  |
+| 29.1 – Aluguel do auditório com som (por dia) | Até 6 horas | 500,00 |
+| 29.2 – Aluguel do auditório com som (por dia) | Acima de 6 horas | 1.000,00 |
+| 29.3 – Aluguel do auditório com som e com data-show (por dia) | Até 6 horas | 650,00 |
+| 29.4 – Aluguel do auditório com som e com data-show (por dia) | Acima de 6 horas | 1.150,00 |
+| 29.5 – Aluguel de cantina | 30 dias | 600,00 |
+| 29.6 – Aluguel de recinto para Posto de Atendimento Bancário – PAB | 30 dias | 300,00 |
+| 29.7 – Aluguel para área de caixa eletrônico | 30 dias | 100,00 |
+| 29.8 – Aluguel de hall para exposição sem utilização de energia elétrica (por dia) | Até 6 horas | 30,00 |
+| 29.9 – Aluguel de hall para exposição sem utilização de energia elétrica (por dia) | Até 12 horas | 50,00 |
+| 29.10 – Aluguel de hall para exposição com utilização de energia elétrica (por dia) | Até 6 horas | 50,00 |
+| 29.11 – Aluguel de hall para exposição com utilização de energia elétrica (por dia) | Até 12 horas | 80,00 |
+| 29.12 – Aluguel de campo de futebol com uso de vestiários | Até 1 hora | 75,00 |
+| 29.13 – Aluguel de campo de futebol sem uso de vestiários | Até 1 hora | 65,00 |
+| 29.14 – Aluguel de pista de atletismo com uso de vestiários | Até 1 hora | 50,00 |
+| 29.15 – Aluguel de pista de atletismo sem uso de vestiários | Até 1 hora | 40,00 |
 
-*Anexo VII com redação determinada pela Lei nº 2.299, de 11/03/2010.
-
-*Anexo VII acrescentado pela Lei nº 1.754, de 28/12/2006.
-
-0,52 VALOR R$ 500,00 1.000,00 650,00 1.150,00 600,00 300,00 100,00 30,00 50,00 50,00 80,00 75,00 65,00 50,00 40,00
+*Anexo VII com redação determinada pela Lei nº 2.299, de 11/03/2010. *Anexo VII acrescentado pela Lei nº 1.754, de 28/12/2006.
 
 170
 
-*ANEXO VIII À LEI No 1.287, DE 28 DE DEZEMBRO DE 2001. TABELAS PARA CÁLCULOS DAS TAXAS DE SERVIÇOS AMBIENTAIS DO INSTITUTO NATUREZA DO TOCANTINS – NATURATINS (art. 102-A) TABELA I (AGENDAS VERDE, MARROM E AZUL): VT = (Cc x CDO) + VSA Legenda: VT: valor da taxa a ser paga; Cc: coeficiente de complexidade da análise processual agenda verde, considerando atos e tamanho das propriedades rurais, estabelecido por resolução do COEMA-TO; CDO: coeficiente calculado como 1,5 diária de técnico de nível superior acrescido de 1,5 diária de motorista de nível médio; VSA: valor cobrado pelos serviços administrativos do NATURATINS. TABELA II (AGENDA MARROM) ATO
+*ANEXO VIII À LEI No 1.287, DE 28 DE DEZEMBRO DE 2001.
 
-VT FINAL
+TABELAS PARA CÁLCULOS DAS TAXAS DE SERVIÇOS AMBIENTAIS DO INSTITUTO NATUREZA
 
-LP
+DO TOCANTINS – NATURATINS (art. 102-A)
 
-(VT x 1)
+TABELA I (AGENDAS VERDE, MARROM E AZUL):
 
-LI
+VT = (Cc x CDO) + VSA
 
-(VT x 1,5)
+Legenda:
 
-LO
+VT: valor da taxa a ser paga;
 
-(VT x 1,2)
+Cc: coeficiente de complexidade da análise processual agenda verde, considerando atos e tamanho das propriedades rurais, estabelecido por resolução do COEMA-TO;
 
-LAS
+CDO: coeficiente calculado como 1,5 diária de técnico de nível superior acrescido de 1,5 diária de motorista de nível médio; VSA: valor cobrado pelos serviços administrativos do NATURATINS.
 
-(VT x 0,8)
-
-LAC
-
-(VT x 2)
-
-AA
-
-(VT x 0,5)
-
-ATCP
-
-VT
-
-TABELA III: ATO ATP
-
-AMAS
-
-CATEGORIA
-
-VT
-
-Pescador Profissional
-
-1 x VSA
-
-Pessoa Física
-
-2 x VSA
-
-Pessoa Jurídica
-
-4,5 x VSA
-
-1 grupo faunístico
-
-5 x VSA
-
-2 a 3 grupos faunístico
-
-7 x VSA
-
-Acima de 3 grupos faunísticos
-
-9 x VSA
-
-APUC
-
-1 x VSA
-
-ACAP
-
-2 x VSA
-
-ACCP
-
-5 x VSA
-
-ATPS
-
-1 x VSA
+| TABELA II (AGENDA MARROM) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| ATO | VT FINAL |  |  |  |  |
+| LP | (VT x 1) |  |  |  |  |
+| LI | (VT x 1,5) |  |  |  |  |
+| LO | (VT x 1,2) |  |  |  |  |
+| LAS | (VT x 0,8) |  |  |  |  |
+| LAC | (VT x 2) |  |  |  |  |
+| AA | (VT x 0,5) |  |  |  |  |
+| ATCP | VT |  |  |  |  |
+| TABELA III: |  |  |  |  |  |
+| ATO |  | CATEGORIA |  | VT |  |
+| ATP |  | Pescador Profissional |  | 1 x VSA |  |
+|  |  | Pessoa Física |  | 2 x VSA |  |
+|  |  | Pessoa Jurídica |  | 4,5 x VSA |  |
+| AMAS |  | 1 grupo faunístico |  | 5 x VSA |  |
+|  |  | 2 a 3 grupos faunístico |  | 7 x VSA |  |
+|  |  | Acima de 3 grupos faunísticos |  | 9 x VSA |  |
+| APUC |  |  |  | 1 x VSA |  |
+| ACAP |  |  |  | 2 x VSA |  |
+| ACCP |  |  |  | 5 x VSA |  |
+| ATPS |  |  |  | 1 x VSA |  |
 
 171
 
-TABELA IV: ATO DLA CNDA DBA DRA DEA
+| TABELA IV: |  |  |  |
+| --- | --- | --- | --- |
+| ATO |  | VT |  |
+| DLA |  | 1 x VSA |  |
+| CNDA |  | 2 x VSA |  |
+| DBA |  | 1 x VSA |  |
+| DRA |  | 1 x VSA |  |
+| DEA |  | 3 X VSA |  |
+| TABELA V: |  |  |  |
+| ATO |  | VT |  |
+| LPA-D |  | 0,3 x VSA |  |
+| LPA-E |  | 0,8 x VSA |  |
+| TABELA VI |  |  |  |
+| ATO | CATEGORIA |  | VT |
+| PT | - |  | 2 x VSA |
+| LV | - |  | 6 x VSA |
 
-VT
-
-1 x VSA 2 x VSA 1 x VSA 1 x VSA 3 X VSA
-
-TABELA V: ATO
-
-VT
-
-LPA-D
-
-0,3 x VSA
-
-LPA-E
-
-0,8 x VSA
-
-TABELA VI ATO PT
-
-CATEGORIA -
-
-LV *Anexo VIII modificado pela Lei nº 3.019, de 30/09/2015
-
-VT 2 x VSA 6 x VSA
+*Anexo VIII modificado pela Lei nº 3.019, de 30/09/2015

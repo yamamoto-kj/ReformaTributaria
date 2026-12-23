@@ -295,6 +295,21 @@ mais R$ 490,00 por mês de renda.
 Fonte: Domingues e Cardoso (2021), com base em Borges (2019). 
 Dados correspondem ao impacto direto em 15 anos.
 
+<!-- figura 8dfd76d71ad3 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Tabela: impacto da reforma sobre variáveis macroeconômicas
+>
+> | Variáveis | Unidade | Conservador | Otimista |
+> |---|---|---|---|
+> | PIB | var. % real | 12,0 | 20,0 |
+> | Consumo famílias | var. % real | 12,6 | 24,2 |
+> | Investimento | var. % real | 20,3 | 25,0 |
+> | Exportações | var. % real | 11,7 | 17,4 |
+> | Importações | var. % real | 9,5 | 15,6 |
+> | Horas trabalhadas | var. % real | 7,5 | 12,6 |
+
 <!-- página 9 -->
 • Setorial: mesmo no cenário conservador e considerando a adoção de uma 
 alíquota padrão, sem exceções, todos os setores seriam beneficiados pela 
@@ -311,6 +326,57 @@ especialmente dos mais pobres.
  
 Fonte: Domingues e Cardoso (2021), com base em Borges (2019). 
 Dados correspondem ao impacto direto em 15 anos.
+
+<!-- figura 6d798d661ead -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Tabela: impacto da reforma sobre o PIB setorial e o poder de compra por faixa de renda
+>
+> **Impacto da Reforma sobre o PIB Setorial**
+>
+> | Setor | Conservador | Otimista |
+> |---|---|---|
+> | Agropecuária | 10,6 | 18,2 |
+> | Indústria | 16,6 | 25,7 |
+> | Serviços | 10,1 | 18,0 |
+> | Construção (dentro de Serviços) | 19,5 | 24,3 |
+> | Educação Privada (dentro de Serviços) | 5,2 | 17,9 |
+> | Saúde Privada (dentro de Serviços) | 6,2 | 17,6 |
+>
+> Fonte: Domingues e Cardoso (2021), com base em Borges (2019). Dados correspondem ao impacto direto em 15 anos. A tabela não traz a unidade; o texto acima dela cita os mesmos números em percentual (agro +10,6%).
+>
+> **Evolução do Poder de Compra por Faixa de Renda**
+>
+> | Faixa de Renda | Conservador | Otimista |
+> |---|---|---|
+> | 0-1 s.m. | 10,2% | 17,5% |
+> | 1-2 s.m. | 10,1% | 17,4% |
+> | 2-3 s.m. | 10,0% | 17,4% |
+> | 3-5 s.m. | 9,8% | 17,3% |
+> | 5-6 s.m. | 9,6% | 17,1% |
+> | 6-8 s.m. | 9,4% | 17,0% |
+> | 8-10 s.m. | 9,3% | 16,9% |
+> | 10-15 s.m. | 9,0% | 16,7% |
+> | 15-20 s.m. | 8,5% | 16,2% |
+> | 20-30 s.m. | 8,4% | 16,3% |
+> | maior 30 s.m. | 8,1% | 16,1% |
+>
+> Fonte: Domingues e Cardoso (2021), com base em Borges (2019). Dados correspondem ao impacto direto em 15 anos.
+
+<!-- figura 797b98a71072 -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Tabela: Receita per capita dos municípios
+>
+> | | Atual | Pós-reforma |
+> |---|---|---|
+> | Máximo | R$ 14.815 | R$ 6.493 |
+> | Mínimo | R$ 74 | R$ 429 |
+> | **Máx/Mín** | **200** | **15** |
+>
+> Fonte: Gobetti, Sérgio (2023). Receita de ISS e cota-parte. Dados relativos a 2021.
 
 <!-- página 10 -->
 • Federativa: a passagem da arrecadação da origem para o destino 

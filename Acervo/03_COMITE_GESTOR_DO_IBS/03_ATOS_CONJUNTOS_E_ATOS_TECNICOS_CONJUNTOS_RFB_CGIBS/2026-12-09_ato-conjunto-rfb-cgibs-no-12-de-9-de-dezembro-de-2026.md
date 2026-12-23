@@ -3734,53 +3734,42 @@ alienante deverá:
 
 
                                               82 de 88
-               I - emitir a NF-e ABI com destaque da CBS e do IBS sobre a totalidade do valor
-da operação, deduzidos, da base de cálculo, o redutor de ajuste e, quando cabível, o redutor
-social, na forma dos arts. 364 e 369 a 376 do Decreto nº 12.955, de 29 de abril de 2026, e da
-Resolução CGIBS nº 6, de 30 de abril de 2026; e
-                 II - registrar o evento Pagamento de Parcela de que trata o art. 197, caput, inciso
-II, alínea “b”, vinculado à NF-e ABI emitida na forma do inciso I, com destaque da CBS e do IBS
-sobre os acréscimos constituídos após o ato de alienação, inclusive os juros, as variações e a
-atualização monetárias de que tratam os arts. 364, § 1º, incisos I e II, do Decreto nº 12.955, de
-29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
-              Art. 195. Por ocasião da emissão do “habite-se” ou do termo de verificação de
-obra vinculada à incorporação imobiliária ou ao parcelamento do solo, o alienante deverá:
-               I - emitir a NF-e ABI do tipo “Conclusão de obra”, sem destaque da CBS e do IBS;
-e
-               II - registrar os eventos de débito e de crédito relativos ao recálculo da CBS e
-do IBS de que trata o art. 197, caput, inciso VI, em decorrência da diferença entre o valor
-estimado e o valor real das contrapartidas e da aquisição de imóvel com preço variável
-computadas como redutor de ajuste vinculado à incorporação imobiliária ou ao parcelamento
-do solo, na forma dos arts. 375, §§ 11 e 12, do Decreto nº 12.955, de 29 de abril de 2026, e da
-Resolução CGIBS nº 6, de 30 de abril de 2026.
-               Parágrafo único. O recálculo de que trata o inciso II observará, quanto ao
-recolhimento das diferenças e ao ressarcimento do valor recolhido a maior, o disposto nos
-arts. 375, § 12, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de
-30 de abril de 2026.
 
+I - emitir a NF-e ABI com destaque da CBS e do IBS sobre a totalidade do valor da operação, deduzidos, da base de cálculo, o redutor de ajuste e, quando cabível, o redutor social, na forma dos arts. 364 e 369 a 376 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026; e
 
-                                         Subseção IV
-                                  Da Substituição da NF-e ABI
+II - registrar o evento Pagamento de Parcela de que trata o art. 197, caput, inciso II, alínea “b”, vinculado à NF-e ABI emitida na forma do inciso I, com destaque da CBS e do IBS sobre os acréscimos constituídos após o ato de alienação, inclusive os juros, as variações e a atualização monetárias de que tratam os arts. 364, § 1º, incisos I e II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
+Art. 195. Por ocasião da emissão do “habite-se” ou do termo de verificação de obra vinculada à incorporação imobiliária ou ao parcelamento do solo, o alienante deverá:
 
-               Art. 196. A NF-e ABI deverá ser substituída quando houver:
-               I - erro de preenchimento do documento fiscal;
-              II - correção ou alteração superveniente de informações do negócio jurídico,
-incluindo o aumento ou redução do valor da operação, desde que mantidos o transmitente, o
-adquirente e o imóvel objeto da alienação;
-            III - alteração da unidade imobiliária, com manutenção ou readequação do fluxo
-de pagamentos, nas alienações decorrentes de incorporação ou parcelamento; e
-             IV - alteração do adquirente em virtude de cessão de direitos decorrente de
-promessa ou compromisso nas alienações decorrentes de incorporação ou parcelamento.
-                Parágrafo único. Nas hipóteses previstas nos incisos III e IV do caput deste
-artigo, a alteração deverá ser registrada mediante substituição da NF-e ABI sem destaque da
-CBS e do IBS.
+I - emitir a NF-e ABI do tipo “Conclusão de obra”, sem destaque da CBS e do IBS; e
 
+| II - |  | registrar os eventos de débito e de crédito relativos ao recálculo da CBS e |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| do IBS de que trata |  |  | o art. 197, caput, inciso VI, |  |  | em decorrência da diferença entre o valor |  |
+| estimado e o valor real das contrapartidas e da |  |  |  |  |  |  | aquisição de imóvel com preço variável |
+| computadas como redutor de ajuste vinculado à incorporação imobiliária ou ao parcelamento |  |  |  |  |  |  |  |
+| do solo, | na forma dos arts. 375, §§ 11 e 12, |  |  | do Decreto nº 12.955, de 29 de abril de 2026, e da |  |  |  |
+| Resolução CGIBS nº 6, de 30 de abril de 2026. |  |  |  |  |  |  |  |
 
+Parágrafo único. O recálculo de que trata o inciso II observará, quanto ao recolhimento das diferenças e ao ressarcimento do valor recolhido a maior, o disposto nos arts. 375, § 12, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.
 
+Subseção IV Da Substituição da NF-e ABI
 
-                                              83 de 88
-                                        Subseção V
+Art. 196. A NF-e ABI deverá ser substituída quando houver:
+
+I - erro de preenchimento do documento fiscal;
+
+II - correção ou alteração superveniente de informações do negócio jurídico, incluindo o aumento ou redução do valor da operação, desde que mantidos o transmitente, o adquirente e o imóvel objeto da alienação;
+
+III - alteração da unidade imobiliária, com manutenção ou readequação do fluxo de pagamentos, nas alienações decorrentes de incorporação ou parcelamento; e
+
+IV - alteração do adquirente em virtude de cessão de direitos decorrente de promessa ou compromisso nas alienações decorrentes de incorporação ou parcelamento.
+
+Parágrafo único. Nas hipóteses previstas nos incisos III e IV do caput deste artigo, a alteração deverá ser registrada mediante substituição da NF-e ABI sem destaque da CBS e do IBS.
+
+83 de 88
+
+Subseção V
                          Dos Eventos Fiscais Vinculados à NF-e ABI
 
 
@@ -3983,4 +3972,3 @@ Secretário Especial da Receita Federal do         Presidente do Comitê Gestor 
 
 
                                            88 de 88
-

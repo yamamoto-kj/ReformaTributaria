@@ -22,39 +22,23 @@ palavras_chave:
 
 # CPC LIQUIDAÇÃO - Entidades em Liquidação
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC PARA ENTIDADES EM LIQUIDAÇÃO
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Sumário
+PRONUNCIAMENTO TÉCNICO CPC PARA ENTIDADES EM LIQUIDAÇÃO
 
-Item
+| Sumário | Item |
+| --- | --- |
+| INTRODUÇÃO |  |
+| OBJETIVO | 1 |
+| ALCANCE | 2 – 6 |
+| DEFINIÇÕES | 7 – 20 |
+| RECONHECIMENTO E MENSURAÇÃO | 21 – 34 |
+| DIVULGAÇÃO | 39 – 54 |
+| DATA DE ADOÇÃO DESTE PRONUNCIAMENTO | 55 – 56 |
+| VIGÊNCIA | 57 |
+| Apêndice – Exemplos |  |
 
-INTRODUÇÃO OBJETIVO
-
-ALCANCE
-
-2–6
-
-DEFINIÇÕES
-
-7 – 20
-
-RECONHECIMENTO E MENSURAÇÃO
-
-21 – 34
-
-DIVULGAÇÃO
-
-39 – 54
-
-DATA DE ADOÇÃO DESTE PRONUNCIAMENTO
-
-55 – 56
-
-VIGÊNCIA
-
-57
-
-Apêndice – Exemplos INTRODUÇÃO Entidades em liquidação possuem características e necessidades especiais, de forma que as bases de elaboração das suas demonstrações contábeis devem ser distintas daquelas aplicáveis às entidades em continuidade. Os pronunciamentos contábeis emitidos pelo Comitê de Pronunciamentos Contábeis (CPC) e as IFRS, emitidas pelo IASB, estão orientados primordialmente para as Entidades que operam no pressuposto da continuidade, não obstante façam referências explícitas de que, em situações em que as demonstrações não forem elaboradas no pressuposto de continuidade, o fato deve ser divulgado juntamente com as novas bases de preparação. Nesse sentido, o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, em seu parágrafo 29, afirma especificamente que as “demonstrações contábeis devem ser elaboradas no pressuposto da continuidade, a menos que a administração tenha intenção de liquidar a entidade ou cessar seus negócios, ou ainda não possua uma alternativa realista senão a descontinuidade de suas atividades. (...) Quando as demonstrações contábeis não forem elaboradas no pressuposto da continuidade, esse fato deve ser divulgado, juntamente com as bases sobre as quais as demonstrações contábeis foram elaboradas e a razão pela qual não se pressupõe a continuidade da entidade.” (n.a.) Há também referência no mesmo sentido no Pronunciamento Técnico CPC 00 (R2) – Estrutura Conceitual para Relatório Financeiro, que em seu item 3.9, afirma: “presume-se que a entidade não tem a intenção nem a necessidade de entrar em liquidação ou deixar de negociar. Se existe essa intenção ou necessidade, as demonstrações contábeis podem ter que ser elaboradas em base diferente. Em caso afirmativo, as demonstrações contábeis descrevem a base utilizada.” (n.a.) Assim, tanto a Estrutura Conceitual quanto o CPC 26 determinam que, se o pressuposto da continuidade não estiver mais presente, podem ser utilizadas outras bases de contabilização dos eventos econômicos. Entretanto, essas são as únicas menções sobre critérios de
+INTRODUÇÃO Entidades em liquidação possuem características e necessidades especiais, de forma que as bases de elaboração das suas demonstrações contábeis devem ser distintas daquelas aplicáveis às entidades em continuidade. Os pronunciamentos contábeis emitidos pelo Comitê de Pronunciamentos Contábeis (CPC) e as IFRS, emitidas pelo IASB, estão orientados primordialmente para as Entidades que operam no pressuposto da continuidade, não obstante façam referências explícitas de que, em situações em que as demonstrações não forem elaboradas no pressuposto de continuidade, o fato deve ser divulgado juntamente com as novas bases de preparação. Nesse sentido, o Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis, em seu parágrafo 29, afirma especificamente que as “demonstrações contábeis devem ser elaboradas no pressuposto da continuidade, a menos que a administração tenha intenção de liquidar a entidade ou cessar seus negócios, ou ainda não possua uma alternativa realista senão a descontinuidade de suas atividades. (...) Quando as demonstrações contábeis não forem elaboradas no pressuposto da continuidade, esse fato deve ser divulgado, juntamente com as bases sobre as quais as demonstrações contábeis foram elaboradas e a razão pela qual não se pressupõe a continuidade da entidade.” (n.a.) Há também referência no mesmo sentido no Pronunciamento Técnico CPC 00 (R2) – Estrutura Conceitual para Relatório Financeiro, que em seu item 3.9, afirma: “presume-se que a entidade não tem a intenção nem a necessidade de entrar em liquidação ou deixar de negociar. Se existe essa intenção ou necessidade, as demonstrações contábeis podem ter que ser elaboradas em base diferente. Em caso afirmativo, as demonstrações contábeis descrevem a base utilizada.” (n.a.) Assim, tanto a Estrutura Conceitual quanto o CPC 26 determinam que, se o pressuposto da continuidade não estiver mais presente, podem ser utilizadas outras bases de contabilização dos eventos econômicos. Entretanto, essas são as únicas menções sobre critérios de
 
 reconhecimento, mensuração e divulgação de elementos patrimoniais aplicáveis a entidades em liquidação presentes no arcabouço normativo do IASB e do CPC. Já no Brasil, há somente norma específica emitida pelo Banco Central para entidades em liquidação, aplicável somente às entidades por ele reguladas. Para as demais entidades, não há norma contábil aplicável quando em situação de liquidação, seja ela forçada ou voluntária. Dessa forma, o que chegou ao conhecimento do Conselho Federal de Contabilidade e do CPC é que haveria uma diversidade de práticas entre as Entidades que ingressam em regime de não continuidade normal de atividades, em especial as em processo de liquidação e, mais especificamente, as em processo falimentar. Nesse sentido, de forma a preencher essa lacuna normativa, e sobretudo tentar obter uma desejada uniformidade na aplicação das práticas contábeis, entendeu-se por necessário dar uma resposta a essa questão em particular, por meio de uma norma específica para entidades em liquidação, que indique as bases pelas quais suas demonstrações contábeis devem ser elaboradas. Nesse contexto, o Conselho Federal de Contabilidade iniciou estudos a respeito do tema e, posteriormente, convidou o CPC para se juntar nesses esforços. Seguindo orientação contida no IAS 8/ Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, que menciona, em seu parágrafo 12, que, ao exercer os julgamentos para o desenvolvimento de políticas contábeis em situação de inexistência de norma aplicável a situações específicas, a entidade pode também “considerar as mais recentes posições técnicas assumidas por outros órgãos normatizadores contábeis que usem uma estrutura conceitual semelhante à do CPC (...) ou ainda, outra literatura contábil e práticas geralmente aceitas do setor” (n.a.). Todavia, tais políticas não devem entrar em conflito com os requisitos normativos existentes e as definições contidas na Estrutura Conceitual. Sendo assim, considerando a inexistência de norma específica emitida pelo IASB para a elaboração do presente Pronunciamento, foi tomado como ponto de partida alguns conceitos da norma específica emitida pelo FASB (Presentation of Financial Statements – Topic 205 – Liquidation Basis of Accounting), órgão normatizador norte-americano. Dentro desse contexto, o presente Pronunciamento apresenta critérios de reconhecimento, mensuração e divulgação dos elementos patrimoniais, de elaboração das demonstrações contábeis pelas entidades em liquidação e de divulgações adicionais. Por ser aplicável em situações de inexistência do pressuposto de continuidade, critérios de reconhecimento de ativos e passivos e suas bases de mensuração são, em sua maioria, distintas das aplicáveis às entidades em continuidade. Da mesma forma, as demonstrações contábeis exigidas são também diferentes daquelas realizadas pelo pressuposto da continuidade. Sendo assim, a declaração de conformidade a este Pronunciamento deixa claro para os usuários da informação que as demonstrações contábeis não estão sendo elaboradas com base nas normas para entidades em continuidade, mas sim com bases distintas de reconhecimento e mensuração, aplicáveis exclusivamente para entidades em liquidação. O conceito de que as diretrizes contábeis aplicáveis às entidades em continuidade não devem ser aplicadas àquelas entidades em liquidação está presente no mais utilizado livro de Teoria da
 
@@ -80,49 +64,37 @@ VIGÊNCIA 53. Este Pronunciamento entra em vigor a partir da determinação de c
 
 10
 
-APÊNDICE (Este Apêndice é parte integrante deste Pronunciamento) ESCRITURAÇÃO ESPECIAL A.1.
+APÊNDICE (Este Apêndice é parte integrante deste Pronunciamento)
 
-A escrituração pode ser executada conforme as normas vigentes para utilização dos Livros Diário e Razão, ou então conforme a opção descrita no item 32, levando-se em consideração o seguinte modelo, que, além de evidenciar os registros individualizados, permite que seja visualizada a movimentação individual de cada conta contábil movimentada. Esse modelo simplificado permite a visualização, ao mesmo tempo, do que seria obtido a partir dos livros Diário e Razão:
+ESCRITURAÇÃO ESPECIAL A.1. A escrituração pode ser executada conforme as normas vigentes para utilização dos Livros Diário e Razão, ou então conforme a opção descrita no item 32, levando-se em consideração o seguinte modelo, que, além de evidenciar os registros individualizados, permite que seja visualizada a movimentação individual de cada conta contábil movimentada. Esse modelo simplificado permite a visualização, ao mesmo tempo, do que seria obtido a partir dos livros Diário e Razão:
 
-Data (a)
+| Data (a) | Descrição (b) | Despesas de Manutençã o (c) | D/ C (d) | Terreno em Municípi o X (c) | D/C (d) | Bancos Conta Judicial (c) | D/C (d) | Obrigação resultante da liquidação (c) | D/C (d) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01/05/X0 | Saldo inicial | - |  | - |  | - |  | - |  |
+| 01/05/X0 | Venda de lote de terras em Município X | - |  | 10.000,0 0 | C | 10.000,0 0 | D | - |  |
+| 01/05/X0 | Pagamento de despesas de manutenção | 500,00 | D | - |  | 500,00 | C | - |  |
+| 31/5/x0 | Reconhecimento de despesa de manutenção | 50,00 | D | - |  | - | - | 50,00 | C |
+| Total do mês de maio/X0 |  | 550,00 | D | 10.000,0 0 | C | 9.500,00 | D | 50,00 | C |
 
-Descrição (b)
+Soma
 
-01/05/X0 Saldo inicial 01/05/X0 Venda de lote de terras em Município X 01/05/X0 Pagamento de despesas de manutenção 31/5/x0 Reconhecimento de despesa de manutenção Total do mês de maio/X0
+D/C
 
-Despesas D/ Terreno D/C Bancos D/C de C em (d) Conta (d) Manutençã (d) Municípi Judicial o o X (c) (c) (c) 10.000,0 C 10.000,0 D 0 0
-
-Obrigação resultante da liquidação (c) -
-
-D/C (d)
-
-0,00 0,00
-
-500,00
-
-500,00
-
-50,00
-
-50,00
-
-550,00
-
-10.000,0 0
-
-9.500,00
-
-50,00
-
-Soma D/C (e)
+(e)
 
 0,00
 
 0,00
 
-Onde: a. Data da transação b. Histórico da transação c. Conta contábil movimentada d. Natureza do lançamento contábil: devedor ou credor e. Conferência das partidas dobradas DEMONSTRAÇÕES CONTÁBEIS A.2.
+0,00
 
-As Demonstrações Contábeis descritas no corpo da presente Norma, itens 11 e 12, podem ser elaboradas levando-se em consideração os modelos abaixo. Não há a intenção de que nenhum modelo seja exaustivo e capaz de prever todas as realidades econômicas possíveis, devendo, portanto, ser adotado com as devidas adaptações.
+0,00
+
+Onde:
+
+a. Data da transação b. Histórico da transação c. Conta contábil movimentada d. Natureza do lançamento contábil: devedor ou credor e. Conferência das partidas dobradas
+
+DEMONSTRAÇÕES CONTÁBEIS A.2. As Demonstrações Contábeis descritas no corpo da presente Norma, itens 11 e 12, podem ser elaboradas levando-se em consideração os modelos abaixo. Não há a intenção de que nenhum modelo seja exaustivo e capaz de prever todas as realidades econômicas possíveis, devendo, portanto, ser adotado com as devidas adaptações.
 
 A) Modelo Geral para Entidades em Liquidação – Momento Inicial da Liquidação Demonstração dos Ativos Líquidos de Abertura - DAL
 

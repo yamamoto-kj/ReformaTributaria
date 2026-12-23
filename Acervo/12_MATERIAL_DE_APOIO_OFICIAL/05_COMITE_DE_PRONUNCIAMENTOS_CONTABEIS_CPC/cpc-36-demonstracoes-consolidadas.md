@@ -22,139 +22,81 @@ palavras_chave:
 
 # CPC 36 - Demonstrações Consolidadas
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 36 (R3) Demonstrações Consolidadas Correlação às Normas Internacionais de Contabilidade – IFRS 10 (IASB - BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 36 (R3)
+
+Demonstrações Consolidadas
+
+Correlação às Normas Internacionais de Contabilidade – IFRS 10 (IASB - BV 2012) * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brazil and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 3 |
+| Atingindo o objetivo | 2 – 3 |
+| ALCANCE | 4 – 4B |
+| CONTROLE | 5 – 19 |
+| Poder | 10 – 14 |
+| Retornos | 15 – 16 |
+| Relação entre poder e retornos | 17 – 18 |
+| REQUISITOS CONTÁBEIS | 19 – 26 |
+| Participação de não controladores | 22 – 24 |
+| Perda de controle | 25 – 26 |
+| APÊNDICE A – Definição de termos |  |
+| APÊNDICE B – Guia de aplicação | B1 – B99 |
+| Avaliação do controle | B2 – B85 |
+| Objetivo e estrutura de investida | B5 – B8 |
+| Poder | B9 – B54 |
+| Exposição a, ou direitos sobre, retornos variáveis de investida | B55 – B57 |
+| Relação entre poder e retornos | B58 – B73 |
+| Relacionamento com outras partes | B73 – B85 |
+| Controle de ativos especificados | B76 – B79 |
+| Avaliação contínua | B80 – B85 |
 
-Item
+| Requisitos contábeis | B86 – B99 |
+| --- | --- |
+| Procedimentos de consolidação | B86 |
+| Políticas contábeis uniformes | B87 |
+| Mensuração | B88 |
+| Direitos de voto potenciais | B89 – B91 |
+| Data das demonstrações contábeis | B92 – B93 |
+| Participação de não controladores | B94 – B96 |
+| Perda de controle | B97 – B99 |
+| APÊNDICE C – Data de vigência e transição |  |
 
-OBJETIVO
+Objetivo 1. O objetivo deste Pronunciamento é estabelecer princípios para a apresentação e elaboração de demonstrações consolidadas quando a entidade controla uma ou mais entidades. Atingindo o objetivo 2. Para atingir o objetivo do item 1, este pronunciamento:
 
-1–3
+(a) exige que a entidade (controladora) que controle uma ou mais entidades (controladas)
 
-Atingindo o objetivo
+apresente demonstrações consolidadas;
 
-2–3
+(b) define o princípio de controle e estabelece controle como a base para a consolidação;
 
-ALCANCE
+(c) define como aplicar o princípio de controle para identificar se um investidor controla a
 
-4 – 4B
+investida e, portanto, deve consolidá-la; e
 
-CONTROLE
+(c) define como aplicar o princípio de controle para identificar se um investidor controla a
 
-5 – 19
+investida e, portanto, deve consolidá-la; (Alterada pela Revisão CPC 04)
 
-Poder
+(d) define os requisitos contábeis para a elaboração de demonstrações consolidadas.
 
-10 – 14
+(d) define os requisitos contábeis para a elaboração de demonstrações consolidadas; e
 
-Retornos
+(Alterada pela Revisão CPC 04)
 
-15 – 16
+(e) define entidade de investimento e estabelece uma exceção para a consolidação de
 
-Relação entre poder e retornos
+controladas específicas de entidade de investimento. (Incluída pela Revisão CPC 04) 3. Este Pronunciamento não trata dos requisitos contábeis para combinação de negócios e seus efeitos sobre a consolidação, incluindo ágio por expectativa de rentabilidade futura (goodwill) resultante de combinação de negócios (ver Pronunciamento Técnico CPC 15 – Combinação de Negócios). Alcance 4. A entidade que seja controladora deve apresentar demonstrações consolidadas. Este Pronunciamento se aplica a todas essas entidades, com as seguintes exceções:
 
-17 – 18
+(a) a controladora pode deixar de apresentar as demonstrações consolidadas somente se
 
-REQUISITOS CONTÁBEIS
+satisfizer todas as condições a seguir, além do permitido legalmente:
 
-19 – 26
-
-Participação de não controladores
-
-22 – 24
-
-Perda de controle
-
-25 – 26
-
-APÊNDICE A – Definição de termos APÊNDICE B – Guia de aplicação
-
-B1 – B99
-
-Avaliação do controle
-
-B2 – B85
-
-Objetivo e estrutura de investida
-
-B5 – B8
-
-Poder
-
-B9 – B54
-
-Exposição a, ou direitos sobre, retornos variáveis de investida
-
-B55 – B57
-
-Relação entre poder e retornos
-
-B58 – B73
-
-Relacionamento com outras partes
-
-B73 – B85
-
-Controle de ativos especificados
-
-B76 – B79
-
-Avaliação contínua
-
-B80 – B85
-
-Requisitos contábeis
-
-B86 – B99
-
-Procedimentos de consolidação
-
-B86
-
-Políticas contábeis uniformes
-
-B87
-
-Mensuração
-
-B88
-
-Direitos de voto potenciais
-
-B89 – B91
-
-Data das demonstrações contábeis
-
-B92 – B93
-
-Participação de não controladores
-
-B94 – B96
-
-Perda de controle
-
-B97 – B99
-
-APÊNDICE C – Data de vigência e transição
-
-Objetivo 1.
-
-O objetivo deste Pronunciamento é estabelecer princípios para a apresentação e elaboração de demonstrações consolidadas quando a entidade controla uma ou mais entidades.
-
-Atingindo o objetivo 2.
-
-Para atingir o objetivo do item 1, este pronunciamento: (a) exige que a entidade (controladora) que controle uma ou mais entidades (controladas) apresente demonstrações consolidadas; (b) define o princípio de controle e estabelece controle como a base para a consolidação; (c) define como aplicar o princípio de controle para identificar se um investidor controla a investida e, portanto, deve consolidá-la; e (c) define como aplicar o princípio de controle para identificar se um investidor controla a investida e, portanto, deve consolidá-la; (Alterada pela Revisão CPC 04) (d) define os requisitos contábeis para a elaboração de demonstrações consolidadas. (d) define os requisitos contábeis para a elaboração de demonstrações consolidadas; e (Alterada pela Revisão CPC 04)
-
-(e) define entidade de investimento e estabelece uma exceção para a consolidação de controladas específicas de entidade de investimento. (Incluída pela Revisão CPC 04) 3.
-
-Este Pronunciamento não trata dos requisitos contábeis para combinação de negócios e seus efeitos sobre a consolidação, incluindo ágio por expectativa de rentabilidade futura (goodwill) resultante de combinação de negócios (ver Pronunciamento Técnico CPC 15 – Combinação de Negócios).
-
-Alcance 4.
-
-A entidade que seja controladora deve apresentar demonstrações consolidadas. Este Pronunciamento se aplica a todas essas entidades, com as seguintes exceções: (a) a controladora pode deixar de apresentar as demonstrações consolidadas somente se satisfizer todas as condições a seguir, além do permitido legalmente: CPC_36(R3)
+CPC_36(R3)
 
 (i) a controladora é ela própria uma controlada (integral ou parcial) de outra entidade, a qual, em conjunto com os demais proprietários, incluindo aqueles sem direito a voto, foram consultados e não fizeram objeção quanto à não apresentação das demonstrações consolidadas pela controladora; (ii) seus instrumentos de dívida ou patrimoniais não são negociados publicamente (bolsa de valores nacional ou estrangeira ou mercado de balcão, incluindo mercados locais e regionais); (iii) ela não tiver arquivado nem estiver em processo de arquivamento de suas demonstrações contábeis junto a uma Comissão de Valores Mobiliários ou outro órgão regulador, visando à distribuição pública de qualquer tipo ou classe de instrumento no mercado de capitais; e (iv) a controladora final, ou qualquer controladora intermediária da controladora, disponibiliza ao público suas demonstrações consolidadas em conformidade com os Pronunciamentos do CPC. (iv) a controladora final, ou qualquer controladora intermediária da controladora, disponibiliza ao público suas demonstrações em conformidade com os Pronunciamentos do CPC, em que as controladas são consolidadas ou são mensuradas ao valor justo por meio do resultado de acordo com este pronunciamento; (Alterada pela Revisão CPC 08) (b) planos de benefícios pós-emprego ou outros planos de benefícios de longo prazo a empregados aos quais seja aplicável o Pronunciamento Técnico CPC 33 – Benefícios a Empregados; (Eliminada pela Revisão CPC 08) (c) a entidade de investimento não precisa apresentar demonstrações consolidadas se estiver obrigada, de acordo com o item 31 deste Pronunciamento, a mensurar todas as suas controladas ao valor justo por meio do resultado. (Incluída pela Revisão CPC 04) (Eliminada pela Revisão CPC 08)
 

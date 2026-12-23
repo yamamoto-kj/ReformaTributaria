@@ -22,71 +22,34 @@ palavras_chave:
 
 # ICPC 09 - Demonstrações Contábeis Individuais, Demonstrações Separadas, Demonstrações Consolidadas e Aplicação do Método da Equivalência Patrimonial.
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS INTERPRETAÇÃO TÉCNICA ICPC 09 (R3) Demonstrações Contábeis Individuais, Demonstrações Separadas, Demonstrações Consolidadas e Aplicação do Método da Equivalência Patrimonial Sumário
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Item
+INTERPRETAÇÃO TÉCNICA ICPC 09 (R3)
 
-REFERÊNCIAS IN1 – IN4
+Demonstrações Contábeis Individuais, Demonstrações Separadas, Demonstrações
 
-CONSIDERAÇÕES INICIAIS
+Consolidadas e Aplicação do Método da Equivalência Patrimonial
 
-INTRODUÇÃO DEMONSTRAÇÕES CONTÁBEIS
-
-2–3
-
-DEMONSTRAÇÕES CONTÁBEIS INDIVIDUAIS E DEMONSTRAÇÕES CONSOLIDADAS
-
-4–8
-
-DEMONSTRAÇÕES SEPARADAS
-
-9 – 17
-
-INVESTIMENTO EM CONTROLADA E ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL) NA AQUISIÇÃO DE CONTROLADA NO RECONHECIMENTO INICIAL, NAS DEMONSTRAÇÕES CONTÁBEIS INDIVIDUAIS E CONSOLIDADAS DA CONTROLADORA
-
-18 – 34
-
-ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL) NA AQUISIÇÃO DE PARTICIPAÇÃO EM ENTIDADE COLIGADA OU EM EMPREENDIMENTO CONTROLADO EM CONJUNTO AVALIADO PELO MÉTODO DA EQUIVALÊNCIA PATRIMONIAL
-
-35 – 39
-
-EXPECTATIVA DE LUCROS FUTUROS COM PRAZO DEFINIDO; DIREITOS DE CONCESSÃO, DE EXPLORAÇÃO E ASSEMELHADOS
-
-40 – 47
-
-LUCROS NÃO REALIZADOS EM OPERAÇÕES COM COLIGADA OU EMPREENDIMENTO CONTROLADO EM CONJUNTO
-
-48 – 54
-
-LUCROS NÃO REALIZADOS EM OPERAÇÕES ENTRE CONTROLADORA E CONTROLADA E ENTRE CONTROLADAS
-
-55 – 59
-
-EQUIVALÊNCIA PATRIMONIAL SOBRE OUTROS RESULTADOS ABRANGENTES
-
-60 – 61
-
-OUTROS ASPECTOS DA EQUIVALÊNCIA PATRIMONIAL
-
-62 – 63
-
-VARIAÇÕES DE PORCENTAGEM DE PARTICIPAÇÃO EM CONTROLADAS
-
-64 – 70
-
-PERDA DE CONTROLE E ALTERAÇÕES NA PARTICIPAÇÃO EM CONTROLADA
-
-70A – 70D
-
-MÉTODO CONTÁBIL DA AQUISIÇÃO NAS OPERAÇÕES DE COMBINAÇÃO DE NEGÓCIOS
-
-70E – 75
-
-DISPOSIÇÃO SOBRE EVENTUAIS DIFERENÇAS DEMONSTRAÇÕES INDIVIDUAIS E CONSOLIDADAS DISPOSIÇÕES TRANSITÓRIAS
-
-ENTRE
-
-76 77 – 78
+| Sumário | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| CONSIDERAÇÕES INICIAIS | IN1 – IN4 |
+| INTRODUÇÃO | 1 |
+| DEMONSTRAÇÕES CONTÁBEIS | 2 – 3 |
+| DEMONSTRAÇÕES CONTÁBEIS INDIVIDUAIS E DEMONSTRAÇÕES CONSOLIDADAS | 4 – 8 |
+| DEMONSTRAÇÕES SEPARADAS | 9 – 17 |
+| INVESTIMENTO EM CONTROLADA E ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL) NA AQUISIÇÃO DE CONTROLADA NO RECONHECIMENTO INICIAL, NAS DEMONSTRAÇÕES CONTÁBEIS INDIVIDUAIS E CONSOLIDADAS DA CONTROLADORA | 18 – 34 |
+| ÁGIO POR EXPECTATIVA DE RENTABILIDADE FUTURA (GOODWILL) NA AQUISIÇÃO DE PARTICIPAÇÃO EM ENTIDADE COLIGADA OU EM EMPREENDIMENTO CONTROLADO EM CONJUNTO AVALIADO PELO MÉTODO DA EQUIVALÊNCIA PATRIMONIAL | 35 – 39 |
+| EXPECTATIVA DE LUCROS FUTUROS COM PRAZO DEFINIDO; DIREITOS DE CONCESSÃO, DE EXPLORAÇÃO E ASSEMELHADOS | 40 – 47 |
+| LUCROS NÃO REALIZADOS EM OPERAÇÕES COM COLIGADA OU EMPREENDIMENTO CONTROLADO EM CONJUNTO | 48 – 54 |
+| LUCROS NÃO REALIZADOS EM OPERAÇÕES ENTRE CONTROLADORA E CONTROLADA E ENTRE CONTROLADAS | 55 – 59 |
+| EQUIVALÊNCIA PATRIMONIAL SOBRE OUTROS RESULTADOS ABRANGENTES | 60 – 61 |
+| OUTROS ASPECTOS DA EQUIVALÊNCIA PATRIMONIAL | 62 – 63 |
+| VARIAÇÕES DE PORCENTAGEM DE PARTICIPAÇÃO EM CONTROLADAS | 64 – 70 |
+| PERDA DE CONTROLE E ALTERAÇÕES NA PARTICIPAÇÃO EM CONTROLADA | 70A – 70D |
+| MÉTODO CONTÁBIL DA AQUISIÇÃO NAS OPERAÇÕES DE COMBINAÇÃO DE NEGÓCIOS | 70E – 75 |
+| DISPOSIÇÃO SOBRE EVENTUAIS DIFERENÇAS ENTRE DEMONSTRAÇÕES INDIVIDUAIS E CONSOLIDADAS | 76 |
+| DISPOSIÇÕES TRANSITÓRIAS | 77 – 78 |
 
 Referências CPC 04 – Ativo Intangível; CPC 15 – Combinação de Negócios; CPC 18 – Investimento em Coligada e em Empreendimento Controlado em Conjunto; CPC 19 – Negócios em Conjunto; CPC 32 – Tributos sobre o Lucro; CPC 35 – Demonstrações Separadas; CPC 36 – Demonstrações Consolidadas; CPC 48 – Instrumentos Financeiros. Considerações iniciais IN1. Após a edição do Pronunciamento Técnico CPC 15 – Combinação de Negócios tornou-se necessária a emissão de determinadas orientações e interpretações a respeito, principalmente, das demonstrações contábeis individuais da entidade adquirente, uma vez que o Pronunciamento Técnico CPC 15 está basicamente voltado à elaboração e apresentação das demonstrações consolidadas. IN2. Com a edição dos Pronunciamentos Técnicos CPC 04 – Ativo Intangível, CPC 18 – Investimento em Coligada e em Empreendimento Controlado em Conjunto, CPC 19 – Negócios em Conjunto, CPC 35 – Demonstrações Separadas e CPC 36 – Demonstrações Consolidadas, diversos pontos também passaram a exigir orientações e interpretações. IN3. Esta Interpretação visa a esclarecer e orientar questões inerentes aos pronunciamentos citados em IN1 e IN2, bem como define procedimentos contábeis específicos para as demonstrações individuais das controladoras, principalmente em relação ao (à): (a) uso das demonstrações individuais, consolidadas e separadas; (b) diferenciação entre os métodos de mensuração de investimentos societários na demonstração contábil individual, na demonstração contábil separada e na demonstração contábil consolidada; (c) aplicação inicial do método da equivalência patrimonial nas demonstrações individual e consolidada; (d) alguns tópicos especiais relacionados à aplicação do método da equivalência patrimonial após o reconhecimento inicial; (e) tratamento do ágio por expectativa de rentabilidade futura (goodwill) em certas circunstâncias, inclusive incorporações e fusões; (f) algumas transações de capital entre sócios; (g) pontos relativos à vigência do Pronunciamento Técnico CPC 15; e (h) outros. IN4. A revisão da ICPC 09, concluída em 2014 (R2), introduziu duas seções específicas para tratar
 

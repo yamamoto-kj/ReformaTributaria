@@ -42,6 +42,36 @@ ANEXO II – CR´S QUE PERMITEM INCLUSÃO DIRETA DE SUSPENSÃO 135
 
 Manual da DCTFWeb – janeiro/2025 SUMÁRIO ESQUEMATIZADO ACESSAR SISTEMA
 
+<!-- figura b0ddcd6b4785 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sumário esquematizado (etapas de uso da DCTFWeb)
+>
+> Caixas ligadas por setas de cima para baixo:
+>
+> 1. **ACESSAR SISTEMA**: Procurador; FILTROS.
+> 2. ↓ **SELECIONAR SERVIÇO**:
+>    - Transmitir declaração (tela inicial)
+>    - Visualizar recibo de entrega
+>    - Visualizar declaração
+>    - Emitir documento de arrecadação
+>    - Visualizar extrato de processamento
+>    - Visualizar notificação MAED
+>    - Retificar declaração (pela aplicação)
+>    - Excluir retificação em andamento
+> 3. ↓ **EDITAR (se necessário)**:
+>    - DADOS CADASTRAIS: Contribuinte; Responsável.
+>    - RELATÓRIOS: Créditos por Documento; Resumo de Débitos; Resumo de Créditos; Débitos; Créditos.
+>    - CRÉDITOS VINCULÁVEIS (quadro à parte):
+>      - CRÉDITOS: Compensação; Exclusão; Parcelamento; Suspensão.
+>      - DEDUÇÕES: Salário-Família; Salário-Maternidade; Retenção Lei 9.711/98.
+>      - PAGAMENTO: DARF.
+>    - TABELA DE VINCULAÇÃO.
+> 4. ↓ **INCLUIR APURAÇÃO – MIT (se necessário)** (caixa vermelha): Cadastro; Débitos; Suspensões.
+> 5. ↓ **TRANSMITIR (tela de edição)**: Assinar; Download Recibo; Download XML Saída; Declaração Completa; Notificação MAED.
+> 6. → (à direita de TRANSMITIR) **EMITIR DARF**: Editar DARF; Abater Pagamentos Anteriores; Abater DComp; Emitir DARF da MAED.
+
 Procurador
 
 FILTROS SELECIONAR SERVIÇO - Transmitir declaração (tela inicial)
@@ -140,6 +170,37 @@ Roteiro para envio da DCTFWeb
 
 Nos fluxogramas abaixo são exibidos os passos necessários para a transmissão da declaração e emissão do respectivo documento de arrecadação. O segundo caminho apresentado é uma forma mais simplificada de transmissão da DCTFWeb, feita diretamente do eSocial, que será tratada no item 14.5. Envio pelo Portal e-CAC
 
+<!-- figura 6fe841d688ac -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Fluxo: Roteiro para envio da DCTFWeb (dois caminhos)
+>
+> **Caminho 1 – Envio pelo Portal e-CAC**
+>
+> 1. Começa em duas caixas, e as duas levam ao passo 2:
+>    - Encerramento do MIT
+>    - Enviar fechamento da escrituração
+> 2. Acessar a DCTFWeb → passo 3.
+> 3. Escolher a declaração. Desta caixa saem duas setas:
+>    - uma desce para a pergunta do passo 4;
+>    - outra vai direto para o passo 7 (Emitir DARF), sem passar por editar nem enviar.
+> 4. Há vinculações a editar?
+>    - Sim (seta amarela) → passo 5.
+>    - Não → passo 6.
+> 5. Editar declaração (ícone de lápis) → passo 6 (seta amarela).
+> 6. Enviar DCTFWeb (ícone de envio: seta para cima) → passo 7.
+> 7. **Emitir DARF** (ícone "GUIA"). (fim)
+>
+> **Caminho 2 – Envio direto pelo eSocial**
+>
+> 1. Enviar fechamento do eSocial → passo 2. Na seta está escrito "DCTFWeb transmitida": a declaração já sai transmitida nesse envio.
+> 2. Acessar a DCTFWeb → passo 3.
+> 3. Escolher a declaração → passo 4.
+> 4. **Emitir DARF** (a mesma caixa final do caminho 1). (fim)
+>
+> No caminho 2 não há as etapas "Editar declaração" e "Enviar DCTFWeb".
+
 Encerramento do MIT
 
 Envio direto pelo eSocial
@@ -171,6 +232,36 @@ Emitir DARF
 No envio pelo Portal e-CAC, primeiro são transmitidos os eventos de fechamento/totalização das escriturações e encerramento do MIT. Em seguida, é preciso acessar a DCTFWeb e localizar a declaração gerada a partir do envio desses eventos, que estará na situação “Em andamento”. Por fim, devese transmitir a DCTFWeb, que passará para a situação “Ativa”.
 
 Manual da DCTFWeb – janeiro/2025
+
+<!-- figura af160a17f799 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Diagrama: O que cada escrituração envia para a DCTFWeb
+>
+> Quatro quadros de origem, cada um com uma seta azul que aponta para o quadro **DCTFWeb**:
+>
+> - EFD-Reinf CP → DCTFWeb
+> - EFD-Reinf RET → DCTFWeb
+> - eSocial → DCTFWeb
+> - MIT → DCTFWeb
+>
+> | Origem | Débitos | Créditos |
+> |---|---|---|
+> | EFD-Reinf CP | Retenções feitas sobre notas fiscais – Lei 9.711/98 (serviços tomados); Aquisição Produção Rural – PF e PJ; Comercialização Prod. Rural-PJ; Patrocínio clubes de futebol; CPRB – Lei 12.546/11; Receita de Espetáculos Desportivos | Retenções sofridas sobre notas fiscais (serviços prestados) |
+> | EFD-Reinf RET | IRRF sem relação de trabalho; Retenção de IRPJ; Retenção de CSLL; Retenção de contribuição para o PIS/Pasep; Retenção de Cofins | |
+> | eSocial | Remunerações; Comercialização Prod. Rural – PF; IRRF sobre relação de trabalho; PIS/Pasep sobre folha de salário | Salário-Família; Salário-Maternidade |
+> | MIT | IRPJ; CSLL; IPI; IOF; Contribuição para o PIS/PASEP; Cofins; Cide-Combustível; Cide-Remessa; CPSS; Condecine; CS sobre aposta de quota fixa | |
+>
+> **DCTFWeb** (quadro de destino), o que ela faz:
+>
+> - Recebe e consolida as apurações enviadas pelas escriturações;
+> - Recebe outros créditos (importados ou inseridos manualmente): Exclusões, Suspensões, Parcelamentos, Compensações, Pagamentos;
+> - EFETUA A VINCULAÇÃO DOS CRÉDITOS AOS DÉBITOS (sublinhado na figura);
+> - Apura o saldo a pagar;
+> - Permite consultas e geração de relatórios;
+> - Transmite a DCTFWeb;
+> - Gera DARF, inclusive em atraso.
 
 A opção de editar a declaração deve ser acessada para: visualizar os débitos constantes da DCTFWeb; alterar a vinculação automática; ou incluir vinculação de outros créditos, como os de Suspensão. O DARF pode ser emitido assim que os débitos das diferentes origens forem recepcionados pela DCTFWeb, ainda que a declaração esteja na situação “Em andamento”. 1.2.
 
@@ -238,13 +329,54 @@ Consulta Início de Obrigatoriedade DCTFWeb
 
 Está disponibilizada na aplicação DCTFWeb, no campo Dados de Identificação do Contribuinte, a consulta ao início de obrigatoriedade da declaração. Assim, o contribuinte pode verificar a partir de qual mês (período de apuração) está obrigado a transmitir a DCTFWeb. Para fazer a consulta, o usuário deve acessar a aplicação DCTFWeb no portal e-CAC e selecionar qualquer declaração, por meio de um clique no botão editar ou visualizar .
 
+<!-- figura 8ea628e6f9e6 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Tela: Relação de Declarações (DCTFWeb retificadora em andamento e ativa)
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar | Serviços |
+> |---|---|---|---|---|---|---|---|---|
+> | 11/2021 | | Geral | eSocial | Retificadora | Em andamento | 18.500,00 | 14.800,00 | ícones editar (em caixa vermelha), excluir, transmitir |
+> | 11/2021 | 01/10/2021 11:45:23 | Geral | eSocial | Retificadora | Ativa | 18.500,00 | 14.800,00 | ícones visualizar (em caixa vermelha), recibo, documento |
+>
+> "Saldo a Pagar" em vermelho.
+
 Na sequência, deve clicar em Dados Cadastrais > Dados do Contribuinte.
 
 12
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 809eb94edcfb -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Tela: Menu "Dados Cadastrais" da DCTFWeb
+>
+> Receita Federal DCTFWEB, Versão APP: 2.0.0.812. Barra: ícones de busca e tabela, "Dados Cadastrais", "Créditos Vinculáveis", "Aplicar Vinculação". Menu aberto: **Dados do Contribuinte** (apontado por seta) e Dados do Responsável. Quadro verde: nome do contribuinte (fictício), Período de Apuração: 11/2021, Categoria: Geral.
+
 A aplicação exibe os Dados de Identificação do Contribuinte, dentre os quais está o Início da Obrigatoriedade à DCTFWeb. No exemplo a seguir, a empresa está obrigada desde o período de apuração agosto de 2018 (01-082018).
+
+<!-- figura eb04e67b1d2c -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Tela: Dados Identificação do Contribuinte
+>
+> Quadro verde: Período de Apuração: 11/2021; Categoria: Geral.
+>
+> | Campo | Valor |
+> |---|---|
+> | CNPJ/CPF | (dado de exemplo) |
+> | Nome do Contribuinte | (dado de exemplo) |
+> | Período de Apuração | 11/2021 |
+> | Início da Obrigatoriedade à DCTFWeb (em caixa vermelha) | 01-08-2018 |
+> | Classificação Tributária | 99 - Pessoas Jurídicas em Geral |
+> | Natureza Jurídica | 2062 - Sociedade Empresária Limitada |
+> | Tipo de declaração | Retificadora, Com movimento, Com débitos |
+> | Missão Diplomática ou Repartição Consular | Sem acordo |
+> | Número do Recibo da Declaração Retificada | 22282 |
 
 Mais detalhes sobre as informações de cadastro exibidas na declaração são tratados na seção 11. Dados Cadastrais. 2.2.
 
@@ -326,65 +458,110 @@ Contribuição social incidente sobre a aposta de quota fixa.
 
 14
 
-Manual da DCTFWeb – janeiro/2025 VOLTAR AO SUMÁRIO 4. COMO APRESENTAR A DECLARAÇÃO Antes de abordar temas relativos ao conteúdo da DCTFWeb, seguem informações importantes sobre a apresentação da declaração. 4.1.
+Manual da DCTFWeb – janeiro/2025
 
-Forma de apresentar
+VOLTAR AO SUMÁRIO 4. COMO APRESENTAR A DECLARAÇÃO Antes de abordar temas relativos ao conteúdo da DCTFWeb, seguem informações importantes sobre a apresentação da declaração. 4.1. Forma de apresentar A DCTFWeb pode ser editada e transmitida por meio do sistema da
 
-A DCTFWeb pode ser editada e transmitida por meio do sistema da declaração, que fica disponível no Portal e-CAC. A apresentação da DCTFWeb pelas pessoas jurídicas de direito privado em geral deve ser feita de forma centralizada, pelo estabelecimento matriz. Orientações sobre como acessar o sistema, necessidade de certificado digital e possibilidade de se usar a conta GOV.BR podem ser consultadas na seção Acesso ao sistema. Informações sobre como transmitir a DCTFWeb se encontram na seção Transmissão da DCTFWeb. 4.2.
+| declaração, que fica disponível no Portal e-CAC. |  | A apresentação da DCTFWeb |
+| --- | --- | --- |
+| pelas pessoas jurídicas de direito privado em geral deve ser feita de forma |  |  |
+| centralizada, pelo estabelecimento matriz. |  |  |
 
-Prazo para apresentar
+Orientações sobre como acessar o sistema, necessidade de certificado digital e possibilidade de se usar a conta GOV.BR podem ser consultadas na seção Acesso ao sistema. Informações sobre como transmitir a DCTFWeb se encontram na seção Transmissão da DCTFWeb. 4.2. Prazo para apresentar A DCTFWeb, de regra, tem periodicidade mensal e deve ser transmitida pela Internet até as 23h59min59s (horário de Brasília) do último dia útil do mês seguinte ao da ocorrência dos fatos geradores (Ex.: DCTFWeb de agosto deve ser apresentada até o último dia útil de setembro).
 
-A DCTFWeb, de regra, tem periodicidade mensal e deve ser transmitida pela Internet até as 23h59min59s (horário de Brasília) do último dia útil do mês seguinte ao da ocorrência dos fatos geradores (Ex.: DCTFWeb de agosto deve ser apresentada até o último dia útil de setembro). Excetuam-se da regra de periodicidade mensal: 1) DCTFWeb 13º Salário (Anual): declaração relativa à Gratificação Natalina, transmitida uma vez por ano até o dia 20 de dezembro de cada exercício, a partir de informações prestadas no eSocial; 2) DCTFWeb Espetáculo Desportivo (Diária): declaração relativa a espetáculos desportivos de que participe associação desportiva que mantém clube de futebol profissional. Deve ser transmitida pela entidade organizadora até o 2º dia útil após a realização do evento. Caso ocorra mais de um evento no mesmo dia, as informações devem ser agrupadas. Os dados que alimentam a DCTFWeb Diária são originados da EFD-Reinf; Categoria
+Excetuam-se da regra de periodicidade mensal:
 
-Prazo de Apresentação
+1) DCTFWeb 13º Salário (Anual): declaração relativa à Gratificação Natalina, transmitida uma vez por ano até o dia 20 de dezembro de cada exercício, a partir de informações prestadas no eSocial; 2) DCTFWeb Espetáculo Desportivo (Diária): declaração relativa a espetáculos desportivos de que participe associação desportiva que mantém clube de futebol profissional. Deve ser transmitida pela entidade organizadora até o 2º dia útil após a realização do evento. Caso ocorra mais de um evento no mesmo dia, as informações devem ser agrupadas. Os dados que alimentam a DCTFWeb Diária são originados da EFD-Reinf;
 
-Geral - DCTFWeb Mensal
-
-Até o último dia útil do mês seguinte
-
-13º Salário - DCTFWeb Anual
-
-Até dia 20 de dezembro
-
-Espetáculo Desportivo - DCTFWeb Diária
-
-Até 2º dia útil após evento desportivo
+| Categoria | Prazo de Apresentação |
+| --- | --- |
+| Geral - DCTFWeb Mensal | Até o último dia útil do mês seguinte |
+| 13º Salário - DCTFWeb Anual | Até dia 20 de dezembro |
+| Espetáculo Desportivo - DCTFWeb Diária | Até 2º dia útil após evento desportivo |
 
 15
 
 Manual da DCTFWeb – janeiro/2025
 
-Categoria
+| Categoria | Prazo de Apresentação |
+| --- | --- |
+| Aferição | Até o último dia útil do mês em que se realizar a aferição da obra |
+| Reclamatória Trabalhista - Mensal | Até o último dia útil do mês seguinte |
 
-Prazo de Apresentação
+4.3. Ausência de informações a serem prestadas No período de apuração em que não houver fatos geradores a declarar, a DCTFWeb deve ser gerada com o indicativo “sem movimento”. Mais detalhes sobre a DCTFWeb Sem Movimento são descritos na seção DCTFWeb Sem Movimento. 4.4. Apresentação em situações especiais A empresa incorporada, incorporadora, fusionada, cindida ou extinta deve apresentar a DCTFWeb contendo os dados referentes aos tributos cujos fatos geradores tenham ocorrido sob a sua responsabilidade. Havendo necessidade de retificação de uma declaração de empresa incorporada, fusionada, cindida ou extinta, as escriturações digitais e a respectiva DCTFWeb devem ser enviadas no CNPJ originário da empresa incorporada, fusionada, cindida ou extinta.
 
-Aferição
+As informações devem ser prestadas na mesma DCTFWeb mensal da empresa, de forma segregada por cada situação especial (se ocorrer mais de uma dentro do mês). O detalhamento da situação especial deve ser elaborado no MIT.
 
-Até o último dia útil do mês em que se realizar a aferição da obra
-
-Reclamatória Trabalhista - Mensal
-
-Até o último dia útil do mês seguinte
-
-4.3.
-
-Ausência de informações a serem prestadas
-
-No período de apuração em que não houver fatos geradores a declarar, a DCTFWeb deve ser gerada com o indicativo “sem movimento”. Mais detalhes sobre a DCTFWeb Sem Movimento são descritos na seção DCTFWeb Sem Movimento. 4.4.
-
-Apresentação em situações especiais
-
-A empresa incorporada, incorporadora, fusionada, cindida ou extinta deve apresentar a DCTFWeb contendo os dados referentes aos tributos cujos fatos geradores tenham ocorrido sob a sua responsabilidade. Havendo necessidade de retificação de uma declaração de empresa incorporada, fusionada, cindida ou extinta, as escriturações digitais e a respectiva DCTFWeb devem ser enviadas no CNPJ originário da empresa incorporada, fusionada, cindida ou extinta. As informações devem ser prestadas na mesma DCTFWeb mensal da empresa, de forma segregada por cada situação especial (se ocorrer mais de uma dentro do mês). O detalhamento da situação especial deve ser elaborado no MIT. VOLTAR AO SUMÁRIO 5. PENALIDADES E ACRÉSCIMOS LEGAIS Nesta seção, são abordadas as penalidades para o contribuinte que deixar de apresentar a DCTFWeb, que apresentá-la fora do prazo, ou que apresentá-la com incorreções ou omissões. Ao final, discorre-se sobre os acréscimos legais decorrentes do pagamento em atraso dos débitos confessados. 5.1.
-
-Multa por Atraso na Entrega da Declaração (MAED)
-
-A Multa por Atraso na Entrega da Declaração é devida quando o contribuinte que estiver obrigado a apresentar a DCTFWeb deixar de fazê-lo, ou se a enviar após o prazo estipulado. Assim que transmitir a declaração ORIGINAL em atraso, a aplicação gera automaticamente o Recibo de Entrega e a Notificação de Lançamento da multa, que pode ser visualizada por meio do serviço MAED .
+VOLTAR AO SUMÁRIO 5. PENALIDADES E ACRÉSCIMOS LEGAIS Nesta seção, são abordadas as penalidades para o contribuinte que deixar de apresentar a DCTFWeb, que apresentá-la fora do prazo, ou que apresentá-la com incorreções ou omissões. Ao final, discorre-se sobre os acréscimos legais decorrentes do pagamento em atraso dos débitos confessados. 5.1. Multa por Atraso na Entrega da Declaração (MAED) A Multa por Atraso na Entrega da Declaração é devida quando o contribuinte que estiver obrigado a apresentar a DCTFWeb deixar de fazê-lo, ou se a enviar após o prazo estipulado. Assim que transmitir a declaração ORIGINAL em atraso, a aplicação gera automaticamente o Recibo de Entrega e a Notificação de Lançamento da multa, que pode ser visualizada por meio do serviço MAED .
 
 16
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura f7600a6555a1 -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Tela: Relação de Declarações com ícone MAED
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 04/2022 | 16/09/2022 17:29:13 | Geral | eSocial | Original | Ativa | 27.799,00 | 25.299,00 |
+>
+> Serviços: ícones de visualizar, retificar, recibo, documento e **MAED** (em caixa vermelha). Botão "Emitir Guia em Lote".
+
 Ao se clicar em , o sistema baixa a notificação de lançamento na máquina do usuário. Segue um exemplo:
+
+<!-- figura cb892e376da6 -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Modelo: Notificação de Lançamento — multa por atraso na entrega da DCTFWeb (MAED)
+>
+> ```
+> MINISTÉRIO DA ECONOMIA                                   NOTIFICAÇÃO DE LANÇAMENTO
+> SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL
+>
+> MULTA POR ATRASO NA ENTREGA DA DCTF WEB
+>
+> 1 - IDENTIFICAÇÃO DO CONTRIBUINTE
+> CNPJ/CPF: (dado de exemplo)
+> Nome do Contribuinte/Ente Federativo: (dado de exemplo)
+> Jurisdição/Município: Rio De Janeiro
+> CNPJ da Unidade Gestora:
+> Nome da Unidade Gestora:
+> Jurisdição/Município:
+>
+> 2 - DADOS DA DECLARAÇÃO
+> Período de Apuração: 04/2022            N° de meses / fração em atraso: 5
+> Prazo Final Entrega: 13/05/2022         Data Entrega: 16/09/2022
+>
+> 3 - DEMONSTRATIVO DO CRÉDITO TRIBUTÁRIO
+> Multa por atraso na entrega da declaração
+>
+> Apuração de Crédito Tributário                                        Valores em Reais
+> Base de Cálculo da Multa por Atraso na Entrega da Declaração (montante dos impostos
+> e contribuições informados na DCTFWeb)                                      27.699,00
+> Percentual Aplicável: 2% x Quantidade de meses/fração de atraso limitado a 20%   10,00%
+> Valor da Multa por atraso na entrega da declaração(com redução de 50% OU multa
+> mínima)                                                                      1.384,95
+> Valor da Multa por atraso na entrega da declaração (Valor do DARF até vencimento)  692,48
+>
+> 4 - DESCRIÇÃO DOS FATOS E FUNDAMENTAÇÃO LEGAL
+> Descrição dos fatos
+> A entrega da DCTFWEB fora do prazo fixado na legislação enseja a aplicação de multa correspondente a
+> 2%(dois por cento) sobre o montante dos tributos informados na declaração, ainda que integralmente pago,
+> por mês - calendário ou fração, respeitado o percentual máximo de 20% e o valor mínimo de R$ 200,00 no
+> caso de ausência de fatos geradores e de R$ 500,00 nos demais casos. A multa cabível é reduzida em
+> cinqüenta por cento em virtude da entrega espontânea da declaração, exceto no caso da multa aplicada ter
+> sido a mínima.
+>
+> Enquadramento Legal
+> Art. 160 da Lei nº 5.172/1966; Art. 38-B e incisos I e II da Lei Complementar nº 123/2006 (incluídos pelo
+> art. 1º da Lei Complementar nº 147/2014); Art. 1º da Lei nº 9.249/1995; Art. 15, inciso I e parágrafo
+> único, e art 32-A e inciso II e parágrafos (incluídos pelo art. 26 da Lei nº 11.941/2009) da Lei nº
+> 8.212/1991.
+> ```
 
 Até o vencimento, o DARF com o valor da multa a ser paga pode ser emitido a partir da visualização da DCTFWeb original entregue em atraso. Portanto, a opção de emitir o DARF da MAED não fica disponível nas declarações retificadoras. Caso a original não seja listada, é necessário alterar o filtro na página inicial (veja item Filtros). Após o vencimento, o DARF da MAED ficará disponível para emissão na consulta à situação fiscal do contribuinte no Portal e-CAC.
 
@@ -392,7 +569,37 @@ Até o vencimento, o DARF com o valor da multa a ser paga pode ser emitido a par
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura c5c77fa20f76 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Tela: Apuração de débitos com botão "Emitir DARF da MAED"
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Deduções: Salário-Família | Deduções: Salário-Maternidade | Saldo a Pagar |
+> |---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 27.799,00 | 500,00 | 2.000,00 | 25.299,00 (marcado) |
+>
+> Cabeçalhos: DÉBITOS APURADOS, CRÉDITOS VINCULADOS, SALDO A PAGAR. Link "Editar DARF". Botões: Abater Pagamentos Anteriores, Abater DComp, **Emitir DARF da MAED** (em caixa vermelha), Emitir DARF, Voltar. "Exibir Resumo da Situação".
+
 Ao se clicar em , o DARF da multa é baixado na máquina do usuário. O código de receita utilizado é o 5440-01.
+
+<!-- figura 0dbff3172c58 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Modelo: DARF da multa por atraso na entrega da DCTFWeb (Documento de Arrecadação de Receitas Federais)
+>
+> - Cabeçalho: Receita Federal — Documento de Arrecadação de Receitas Federais.
+> - CNPJ: (dado de exemplo); Razão Social: (dado de exemplo).
+> - Período de Apuração: 16/05/2022; Data de Vencimento: 18/10/2022; Número do Documento: 07.16.22259.6588098-1; Pagar este documento até: 18/10/2022.
+> - Observações: "Multa por atraso na entrega da DCTFWeb / Nº Recibo Declaração: 24896". Valor Total do Documento: 692,48.
+>
+> Composição do Documento de Arrecadação:
+>
+> | Código | Denominação | Principal | Multa | Juros | Total |
+> |---|---|---|---|---|---|
+> | 5440 | Multa por Atraso na Entrega (Maed) da DCTFWeb — 01 MAED - DCTFWEB | 692,48 | | | 692,48 |
+> | | Totais | 692,48 | | | 692,48 |
 
 O valor da multa corresponde a 2% ao mês-calendário ou fração, incidente sobre o montante das contribuições informado na DCTFWeb, ainda que integralmente pago, limitado a 20%, e observado o valor da multa mínima. Para efeito de aplicação da MAED, é considerado como termo inicial o dia seguinte ao término do prazo originalmente fixado para a entrega da declaração. Como termo final, a data da efetiva entrega ou, no caso de nãoapresentação, a data da lavratura do auto de infração. No caso de órgão público vinculado a Ente Federado Responsável (EFR), a MAED é aplicada no CNPJ do EFR. Exemplo: se uma Câmara Municipal entregar a DCTFWeb após o prazo, a multa pelo atraso será emitida no CNPJ do Município, que é o EFR.
 
@@ -434,6 +641,24 @@ Manual da DCTFWeb – janeiro/2025 por cento), por dia de atraso, a partir do pr
 
 b) Juros de mora equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subsequente ao vencimento do prazo até o mês anterior ao do pagamento e de 1% (um por cento) no mês do pagamento. VOLTAR AO SUMÁRIO 6. ACESSO AO SISTEMA A aplicação fica disponível no Portal e-CAC. Para acessá-lo, o declarante precisa utilizar a conta GOV.BR.
 
+<!-- figura f6e874672fbf -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Tela: Acesso ao e-CAC (Centro Virtual de Atendimento) com Gov.br
+>
+> "Para cadastrar um procurador, o contribuinte pode utilizar:
+> - a opção "Procuração Eletrônica", disponível no Portal e-CAC (o contribuinte e seu procurador precisam ter Conta GovBr com nível de confiabilidade Prata ou Ouro);
+> - a opção "Solicitação de Procuração para a Receita Federal", disponível fora do Portal e-CAC (apenas o procurador precisa ter Conta GovBr com nível de confiabilidade Prata ou Ouro).
+>
+> Restrições de Acesso:
+> Visando maior estabilidade do sistema, foram adotadas medidas de controle de acesso ao e-CAC:
+> - durante o período das 8:00 às 18:00, serão permitidos acessos realizados por aplicações robotizadas que realizem volume de acesso considerados aceitável, ou seja, 500 requisições por segundo, da mesma origem;
+> - após as 18 horas, serão liberados os acessos robotizados de grande volume;
+> - acessos por humanos podem ser efetuados sem restrição de horário."
+>
+> Quadro "ACESSO GOVBR": "O GovBR é um serviço online de identificação e autenticação digital do cidadão em único meio, para acesso aos diversos serviços públicos digitais." Botão "Entrar com gov.br"; link "Saiba mais sobre GOV.BR".
+
 No e-CAC, o usuário deve fazer o seguinte caminho para entrar na DCTFWeb: •
 
 Declarações e Demonstrativos > Assinar e Transmitir DCTFWeb
@@ -441,6 +666,26 @@ Declarações e Demonstrativos > Assinar e Transmitir DCTFWeb
 20
 
 Manual da DCTFWeb – janeiro/2025
+
+<!-- figura 70dbd8c0f817 -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Tela: Menu de serviços do e-CAC
+>
+> Campo "LOCALIZAR SERVIÇO"; "Alterar perfil de acesso"; "Você tem uma nova mensagem". Botões: Cadastros, Certidões e Situação Fiscal, Cobrança e Fiscalização, **Declarações e Demonstrativos** (em caixa vermelha), Dívida Ativa da União, Legislação e Processo, Pagamentos e Parcelamentos, Restituição e Compensação, Senhas e Procurações, Outros.
+
+<!-- figura 7ed17fd4b49f -->
+
+> **[Figura, página 21, descrita em texto a partir da imagem]**
+>
+> Tela: e-CAC, aba "Declarações e Demonstrativos"
+>
+> - Consulta Rendimentos Informados por Fontes Pagadoras; Cópia de Declaração.
+> - DIPJ - Declaração de Informações Econômico-Fiscais da PJ: Extrato do Processamento da DIPJ.
+> - SPED - Sistema Público de Escrituração Digital: Acessar EFD-Reinf.
+> - DCTF – Declaração de Débitos e Créditos Tributários Federais: **Assinar e Transmitir DCTFWeb** (em caixa vermelha, com seta); Extrato do Processamento – DCTF.
+> - DIRF – Declaração do Imposto de Renda Retido na Fonte: Extrato do Processamento da DIRF.
 
 6.1.
 
@@ -452,11 +697,37 @@ A conta GOV.BR possibilita um login único para diversos serviços públicos dig
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 5c1987d7256e -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Tela: DCTFWeb — tela inicial com filtros e Relação de Declarações
+>
+> Filtros: "Sou Procurador e desejo visualizar as declarações de meus outorgantes"; Período Apuração Inicial 01/10/2021 e Final 11/02/2025; Data Transmissão Inicial 12/01/2025 e Final 11/02/2025; Categoria Declaração "6 selecionados"; Situação Declaração "Em andamento, Ativa". Botões "Módulo de Inclusão de Tributos", "Exibir Condições Adicionais", "Pesquisar". Versão APP: 2.0.0.812.
+>
+> Coluna Situação em caixa vermelha.
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 02/2025 | | Geral | REINF CP, MIT | Retificadora | Em andamento | 36.500,00 | 32.560,00 |
+> | 02/2025 | 10/02/2025 14:24:08 | Geral | MIT | Retificadora | Ativa | 27.200,00 | 24.260,00 |
+> | 01/2025 | 10/02/2025 14:47:46 | Geral | eSocial, REINF RET, MIT | Original | Ativa | 25.200,00 | 24.950,00 |
+>
+> Coluna Serviços com ícones de ação (editar/transmitir na em andamento; visualizar/recibo/documento nas ativas).
+
 Se não existir declaração “Em andamento” ou “Ativa” com saldo a pagar transmitida nos últimos 30 dias, o sistema exibirá apenas os campos com os filtros para seleção das declarações. 7.1.
 
 Filtros
 
 Por meio dos filtros de pesquisa, o usuário pode selecionar as declarações que deseja consultar, tendo por base o período de apuração, data da transmissão, categoria da declaração ou situação. Se for procurador, poderá ainda selecionar os outorgantes. Poderá ainda expandir o Filtro em “Exibir Condições Adicionais”, que apresenta seleção por número de recibo e número do processo de reclamatória trabalhista.
+
+<!-- figura 115d8f9646ca -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Tela: DCTFWeb — filtros com condições adicionais abertas
+>
+> Filtros: Período Apuração Inicial e Final; Data Transmissão Inicial e Final; Categoria Declaração "6 selecionados"; Situação Declaração "Em andamento, Ativa". "Minimizar Condições Adicionais" (botão "−" em caixa vermelha, com setas) mostra: Número de Recibo, Núm. Proc. Reclamatória, "Com saldo a pagar" (caixa de marcar). Botão "Pesquisar". Versão APP: 2.0.0.812.
 
 A situação “Faseamento” se refere às declarações relativas aos períodos de apuração anteriores à obrigatoriedade da DCTFWeb. Tais declarações serviram apenas para conferências, não podendo ser transmitidas. Por padrão, são ocultadas na Relação de Declarações, a fim de limpar a
 
@@ -464,7 +735,59 @@ A situação “Faseamento” se refere às declarações relativas aos período
 
 Manual da DCTFWeb – janeiro/2025 visualização das DCTFWeb que precisam ser transmitidas.
 
+<!-- figura 2232dd3ff437 -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Tela: DCTFWeb, filtros para visualizar todas as declarações e relação com o "Saldo a Pagar"
+>
+> > **Atenção (caixa azul):** Para visualizar todas as declarações, principalmente as transmitidas, o usuário deve preencher o período inicial e final, data de transmissão inicial e final e marcar a opção “Todas” em Categoria e Situação da declaração. Depois deve clicar em “Pesquisar”.
+>
+> **Tela de filtros** (Receita Federal, DCTFWEB, Versão APP: 2.0.0.812):
+>
+> - Período Apuração Inicial 01/01/2024 e Final 03/10/2024 (em caixa vermelha).
+> - Data Transmissão Inicial 01/01/2024 e Final 03/10/2024 (em caixa vermelha).
+> - Categoria Declaração, lista aberta com os botões "Todas" (apontado por seta amarela) e "Nenhuma": 13º Salário; 13º Salário PF; Aferição; Espetáculo Desportivo; Geral; Geral PF; Reclamatória Trabalhista. Todas marcadas (outra seta aponta as marcas).
+> - Situação Declaração, lista aberta com os botões "Todas" (apontado por seta amarela) e "Nenhuma": Em andamento; Ativa; Excluída; Retificada. Todas marcadas.
+> - Condições Adicionais: Número de Recibo; Núm. Proc. Reclamatória; Com saldo a pagar (caixa de marcar, desmarcada).
+> - Botão "Pesquisar".
+>
+> **Relação de Declarações** (coluna Saldo a Pagar em caixa vermelha; os serviços são ícones, sem nome escrito):
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar | Serviços |
+> |---|---|---|---|---|---|---|---|---|
+> | 12/2024 | 23/01/2024 15:15:02 | Geral | eSocial | Original sem movimento | Ativa | 0,00 | 0,00 | visualizar, retificar, recibo, documento |
+> | 06/2024 | 22/05/2023 09:10:08 | Geral | eSocial | Original | Ativa | 30.843,82 | 30.813,82 | visualizar, retificar, recibo, documento |
+> | 01/2024 | | Geral | eSocial | Retificadora | Em andamento | 600,00 | 580,11 | editar, excluir, transmitir |
+>
+> > **Atenção (caixa azul):** O saldo a pagar exibido na DCTFWeb não será atualizado automaticamente após o pagamento do DARF, realização de compensação ou parcelamento. É apenas um dado histórico que mostra o saldo a pagar no momento da transmissão da declaração. Portanto, não significa que o débito esteja em cobrança na RFB.
+
 Para visualizar todas as declarações, principalmente as transmitidas, o usuário deve preencher o período inicial e final, data de transmissão inicial e final e marcar a opção “Todas” em Categoria e Situação da declaração. Depois deve clicar em “Pesquisar”.
+
+<!-- figura ba353569ac58 -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Tela: DCTFWeb — filtros para visualizar todas as declarações
+>
+> Filtros: Período Apuração Inicial 01/01/2024 e Final 03/10/2024 (em caixa vermelha); Data Transmissão Inicial 01/01/2024 e Final 03/10/2024 (em caixa vermelha). Listas com os botões "Todas" (apontado por seta) e "Nenhuma":
+>
+> - Categoria Declaração: 13º Salário; 13º Salário PF; Aferição; Espetáculo Desportivo; Geral; Geral PF; Reclamatória Trabalhista (todas marcadas).
+> - Situação Declaração: Em andamento; Ativa; Excluída; Retificada (todas marcadas).
+>
+> Condições adicionais: Número de Recibo, Núm. Proc. Reclamatória, Com saldo a pagar. Botão "Pesquisar".
+
+<!-- figura 0d1084f087ea -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Tela: Relação de Declarações com Débito Apurado e Saldo a Pagar
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar (em caixa vermelha) | Serviços |
+> |---|---|---|---|---|---|---|---|---|
+> | 12/2024 | 23/01/2024 15:15:02 | Geral | eSocial | Original sem movimento | Ativa | 0,00 | 0,00 | visualizar, retificar, recibo, documento |
+> | 06/2024 | 22/05/2023 09:10:08 | Geral | eSocial | Original | Ativa | 30.843,82 | 30.813,82 | visualizar, retificar, recibo, documento |
+> | 01/2024 | | Geral | eSocial | Retificadora | Em andamento | 600,00 | 580,11 | editar, excluir, transmitir |
 
 Na coluna Débito Apurado, é exibido o valor total dos tributos apurados por declaração. Cada linha corresponde a uma DCTFWeb. Já na coluna Saldo a Pagar é apresentado o valor resultante após o aproveitamento dos créditos vinculáveis.
 
@@ -473,6 +796,14 @@ O saldo a pagar exibido na DCTFWeb não será atualizado automaticamente após o
 23
 
 Manual da DCTFWeb – janeiro/2025 ou CNPJ que tenha procuração cadastrada na RFB. Selecionada a opção, por meio de um clique, a aplicação verifica junto ao sistema Procuração Eletrônica da RFB para quais outorgantes (CPF/CNPJ) o declarante tem poderes de entregar a DCTFWeb. Essa lista é disponibilizada no campo Outorgante.
+
+<!-- figura 31c2e653d0e8 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Tela: Filtro de procurador (declarações dos outorgantes)
+>
+> "Sou Procurador e desejo visualizar as declarações de meus outorgantes" marcado (caixa vermelha e seta). Lista "Outorgante" (caixa vermelha): "Todos os outorgantes", botões "Selecionar todos" e "Cancelar seleção", itens "CNPJ - (dado de exemplo) - nome do outorgante" (dois). Demais: Período de Apuração Inicial, Período Final, "Exibir Situação da Declaração", botão Pesquisar; menu "Tabela de Vinculação".
 
 Nesse ponto, resta ao procurador selecionar os outorgantes e realizar a pesquisa, para que o sistema exiba as respectivas declarações. É possível selecionar todos os outorgantes de uma vez.
 
@@ -483,6 +814,14 @@ Para acessar o MIT, o procurador deve selecionar um único outorgante antes de c
 Serviços da declaração
 
 A seguir são listadas as funcionalidades existentes na coluna Serviços da tela inicial. Somente estarão disponíveis os serviços aplicáveis ao tipo e situação da declaração.
+
+<!-- figura 6bdf3122dce6 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Tela: Ícones da coluna "Serviços"
+>
+> Coluna Serviços (em caixa vermelha), somente ícones: 1ª linha — olho (visualizar), setas (retificar), recibo, documento; 2ª linha — lápis (editar), X (excluir), seta para cima (transmitir), "MAED". (A figura não traz legendas.)
 
 1)
 
@@ -520,6 +859,21 @@ MAED – Notificação da Multa por Atraso no Envio da DCTFWeb. VOLTAR AO SUMÁR
 
 8. CLASSIFICAÇÕES DA DCTFWEB (CATEGORIA, SITUAÇÃO E TIPO) A DCTFWeb possui diferentes classificações, de acordo com sua categoria, origem, tipo e situação.
 
+<!-- figura 69a9d2f0a53a -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Tela: Relação de Declarações com Categoria, Origem, Tipo e Situação destacados
+>
+> Colunas Categoria, Origem, Tipo e Situação em caixa vermelha.
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 01/2024 | | Geral | eSocial | Retificadora | Em andamento | 600,00 | 580,11 |
+> | 01/2024 | 27/02/2024 10:08:57 | Geral | eSocial | Retificadora | Ativa | 600,00 | 580,11 |
+> | 10/2023 | 26/02/2024 09:55:39 | Geral | eSocial | Retificadora | Ativa | 100,00 | 100,00 |
+> | 08/2023 | 27/02/2024 14:56:14 | Geral | eSocial, REINF CP, REINF RET | Retificadora | Ativa | 15.869,23 | 4.679,23 |
+
 8.1.
 
 Categorias de DCTFWeb Categoria
@@ -546,77 +900,36 @@ DCTFWeb anual – relativa à Gratificação Natalina – de empregador pessoa f
 
 Manual da DCTFWeb – janeiro/2025
 
-Espetáculo Desportivo
+| Espetáculo Desportivo | DCTFWeb Diária – relativa a evento desportivo de equipe de futebol profissional. |
+| --- | --- |
+| Aferição | DCTFWeb gerada a partir do Serviço Eletrônico para Aferição de Obras – SERO. |
+| Reclamatória Trabalhista | DCTFWeb gerada a partir do envio de reclamatória trabalhista no eSocial. |
 
-DCTFWeb Diária – relativa a evento desportivo de equipe de futebol profissional.
+8.2. Origem dos débitos e créditos
 
-Aferição
+| Origem | Definição |
+| --- | --- |
+| eSocial | Apuração recebida do eSocial, relativa a contribuições previdenciárias e de terceiros e IRRF decorrentes da relação de trabalho, inclusive débitos oriundos de reclamatórias trabalhistas (estes últimos em DCTFWeb específica). |
+| REINF CP | Apuração recebida da EFD-Reinf, relativa a contribuições previdenciárias e de terceiros substitutivas – série R-2000. |
+| REINF RET | Apuração recebida da EFD-Reinf, relativa a retenções de tributos não previdenciários – série R-4000. |
+| MIT | Apuração recebida do Módulo de Inclusão de Tributos, relativa a tributos não previdenciários |
+| Sero | Apuração recebida do Sero, relativa a contribuições previdenciárias e de terceiros apuradas para fins de regularização de obras de construção civil. |
 
-DCTFWeb gerada a partir do Serviço Eletrônico para Aferição de Obras – SERO.
+8.3. Tipos de DCTFWeb
 
-Reclamatória Trabalhista
+| Tipo | Definição |
+| --- | --- |
+| Original | Primeira declaração entregue para um determinado Período de Apuração/Categoria. |
+| Retificadora | Declaração que substitui outra declaração entregue. |
+| Exclusão | Declaração que exclui outra declaração entregue. Não aplicável às categorias Geral e 13º Salário. |
 
-DCTFWeb gerada a partir do envio de reclamatória trabalhista no eSocial.
+Ainda em relação aos tipos, a DCTFWeb original ou retificadora pode ser:
 
-8.2.
-
-Origem dos débitos e créditos Origem
-
-Definição
-
-eSocial
-
-Apuração recebida do eSocial, relativa a contribuições previdenciárias e de terceiros e IRRF decorrentes da relação de trabalho, inclusive débitos oriundos de reclamatórias trabalhistas (estes últimos em DCTFWeb específica).
-
-REINF CP
-
-Apuração recebida da EFD-Reinf, relativa a contribuições previdenciárias e de terceiros substitutivas – série R-2000.
-
-REINF RET
-
-Apuração recebida da EFD-Reinf, relativa a retenções de tributos não previdenciários – série R-4000.
-
-MIT
-
-Apuração recebida do Módulo de Inclusão de Tributos, relativa a tributos não previdenciários
-
-Sero
-
-Apuração recebida do Sero, relativa a contribuições previdenciárias e de terceiros apuradas para fins de regularização de obras de construção civil.
-
-8.3.
-
-Tipos de DCTFWeb Tipo
-
-Definição
-
-Original
-
-Primeira declaração entregue para um determinado Período de Apuração/Categoria.
-
-Retificadora
-
-Declaração que substitui outra declaração entregue.
-
-Exclusão
-
-Declaração que exclui outra declaração entregue. Não aplicável às categorias Geral e 13º Salário.
-
-Ainda em relação aos tipos, a DCTFWeb original ou retificadora pode ser: Tipo
-
-Definição
-
-Com débitos
-
-Declaração que confessa ao menos um débito, ainda que resulte em DCTFWeb sem saldo a pagar.
-
-Sem débitos (zerada)
-
-Declaração em que não são confessados débitos (zero na coluna Débito Apurado), mas houver créditos (salário-família, saláriomaternidade, retenção de 11%)
-
-Sem movimento
-
-Declaração entregue sempre que não houver débitos.
+| Tipo | Definição |
+| --- | --- |
+| Com débitos | Declaração que confessa ao menos um débito, ainda que resulte em DCTFWeb sem saldo a pagar. |
+| Sem débitos (zerada) | Declaração em que não são confessados débitos (zero na coluna Débito Apurado), mas houver créditos (salário-família, salário- maternidade, retenção de 11%) |
+| Sem movimento | Declaração entregue sempre que não houver débitos. |
 
 26
 
@@ -654,13 +967,79 @@ Declaração de PA anterior à obrigatoriedade da DCTFWeb.
 
 VOLTAR AO SUMÁRIO 9. TABELA DE VINCULAÇÃO O sistema faz uma vinculação automática dos diversos tipos de créditos aos débitos apurados nas escriturações, de acordo com o padrão definido na Tabela de Vinculação. Essas regras, entretanto, podem ser alteradas em alguns casos. Para consultar ou alterar o padrão de vinculação dos créditos, o usuário deve acessar qualquer declaração, clicando em visualizar ou editar , e depois clicar em Tabela de Vinculação, no canto superior direito da tela.
 
+<!-- figura 9cfebaf8f428 -->
+
+> **[Figura, página 27, descrita em texto a partir da imagem]**
+>
+> Tela: Apuração de débitos com menu "Tabela de Vinculação"
+>
+> Menu: Dados Cadastrais, Créditos Vinculáveis, Relatórios, **Tabela de Vinculação** (caixa vermelha e seta). Quadro verde: contribuinte (dado de exemplo), Período de Apuração: 08/2022, Categoria: Geral. "Filtros".
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 373,96 | 373,96 (marcado) |
+>
+> Link "Editar DAE". Botões: Abater Pagamentos Anteriores, Abater DComp, Emitir DAE.
+
 Ao clicar em Tabela de Vinculação, o sistema abre uma nova tela a fim de permitir o ajuste. Os créditos são representados nas colunas do grupo Créditos Vinculáveis e os débitos, nas linhas. Segue a imagem da tela:
 
 27
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 19aa04cb4652 -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Tela: Padrão para Vinculação de Créditos Tributários (Tabela de Vinculação)
+>
+> "Desloque os Tributos que constam das linhas e Créditos Vinculáveis que constam das colunas para definir a ordem para vinculação dos valores de créditos em relação aos débitos apurados."
+>
+> Setas « ‹ › » (mover colunas) e setas verdes para cima/baixo (mover linhas).
+>
+> Colunas — Débitos Apurados: Código, Grupo do Tributo, Descrição. Créditos Vinculáveis, nesta ordem: Exclusão, Suspensão, Parcelamento, Compensação, Pagamento (DARF pago), Salário Família, Salário Maternidade, Retenção Lei 9711/98 ou adiantamento de retenção (células vazias).
+>
+> | Código | Grupo do Tributo | Descrição |
+> |---|---|---|
+> | 1082-01 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - EMPREGADOS/AVULSO |
+> | 1082-02 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - TRABALHADOR RURAL CURTO PRAZO |
+> | 1082-03 (selecionada) | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - EMPREGADO DOMÉSTICO |
+> | 1082-07 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS – EMPREGADO CONTRATADO POR MEI |
+> | 1082-04 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - TRAB RURAL CURTO PRAZO P SEG ESP |
+> | 1082-05 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS – EMPREGADO CONTRATADO POR SEG ESP |
+> | 1082-21 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - EMPREGADOS/AVULSOS - 13 SALÁRIO |
+> | 1082-22 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - TRAB RURAL CURTO PRAZO - 13 SAL |
+> | 1082-23 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - EMPREGADO DOMÉSTICO - 13 SALÁRIO |
+>
+> Botões: Restabelecer Padrão de Vinculação, Confirmar, Voltar.
+
 Por padrão, o sistema vincula, em primeiro lugar, os débitos de contribuições previdenciárias descontadas dos segurados. Em seguida, os débitos do grupo contribuições patronais e, por fim, de terceiros (outras entidades e fundos). Para alterar essa ordem, basta selecionar a linha do tributo e movêla para cima ou para baixo, por meio das setas no sentido vertical, localizadas no canto esquerdo da tela. O tributo que estiver na primeira linha utilizará em primeiro lugar os créditos existentes. Caso ainda exista crédito, este será utilizado para abater o débito da segunda linha, e assim sucessivamente.
+
+<!-- figura 38deaf9b323b -->
+
+> **[Figura, página 28, descrita em texto a partir da imagem]**
+>
+> Tela: Tabela de Vinculação — como alterar a ordem dos débitos
+>
+> Padrão para Vinculação de Créditos Tributários. Anotações em vermelho: "Altera a ordem dos débitos" (setas verdes para cima/baixo à esquerda) e "Barra de rolagem". Linha 1170-01 selecionada.
+>
+> | Código | Grupo do Tributo | Descrição |
+> |---|---|---|
+> | 1654-01 | CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | CP PATRONAL - COMERCIALIZAÇÃO PRODUÇÃO RURAL PRPF |
+> | 1656-01 | CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | CP PATRONAL - AQUISIÇÃO PRODUÇÃO RURAL PF POR PJ |
+> | 1656-02 | CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | CP PATRONAL - AQUISIÇÃO PRODUÇÃO RURAL PF POR PF |
+> | 1656-03 | CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | CP PATRONAL - AQUISIÇÃO PRODUÇÃO RURAL PF POR ENTIDADE PAA |
+> | 1656-04 | CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | CP PATRONAL - AQUISIÇÃO PRODUÇÃO RURAL PJ POR ENTIDADE PAA |
+> | 1657-01 | CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | CP PATRONAL - COMERCIALIZAÇÃO PRODUÇÃO RURAL PJ |
+> | 1657-02 | CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | CP PATRONAL - COMERCIALIZAÇÃO PRODUÇÃO AGROINDÚSTRIA |
+> | 1170-01 | CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS | CP TERCEIROS - SALÁRIO EDUCAÇÃO |
+> | 1170-21 | CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS | CP TERCEIROS - SALÁRIO EDUCAÇÃO - 13º SALÁRIO |
+> | 1170-31 | CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS | CP TERCEIROS - SALÁRIO EDUCAÇÃO - AFERIÇÃO |
+> | 1176-01 | CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS | CP TERCEIROS - INCRA |
+> | 1176-02 | CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS | CP TERCEIROS - INCRA COM ADICIONAL |
+> | 1176-03 | CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS | CP TERCEIROS - INCRA - ART. 14 LEI 11.774/08 |
+>
+> Botões: Restabelecer Padrão de Vinculação, Confirmar, Voltar.
 
 Altera a ordem dos débitos
 
@@ -671,6 +1050,57 @@ Barra de rolagem
 28
 
 Manual da DCTFWeb – janeiro/2025
+
+<!-- figura 57807f55e1b3 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Tela: Tabela de Vinculação — como alterar a ordem dos créditos
+>
+> Menu: Dados Cadastrais, Créditos Vinculáveis, Aplicar Vinculação Automática, Relatórios, Tabela de Vinculação.
+>
+> Anotações em vermelho: as setas « ‹ › » "Altera a ordem dos créditos"; as colunas **Pagamento (DARF pago), Salário Família, Salário Maternidade e Retenção Lei 9711/98 ou adiantamento de retenção** "Podem ter a ordem alterada". (As demais colunas de créditos — Exclusão, Suspensão, Parcelamento, Compensação — ficam fora da caixa.) Coluna Pagamento (DARF pago) selecionada.
+>
+> Linhas visíveis (CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS): 1082-01 CP SEGURADOS - EMPREGADOS/AVULSO; 1082-02 CP SEGURADOS - TRABALHADOR RURAL CURTO PRAZO; 1082-03 CP SEGURADOS - EMPREGADO DOMÉSTICO; 1082-07 CP SEGURADOS – EMPREGADO CONTRATADO POR MEI.
+
+<!-- figura 39464db04eb9 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Tela: Padrão para Vinculação de Créditos Tributários (DCTFWeb)
+>
+> Texto da tela: "Desloque os Tributos que constam das linhas e Créditos Vinculáveis que constam das colunas para definir a ordem para vinculação dos valores de créditos em relação aos débitos apurados."
+>
+> - Botões de seta horizontais (primeiro, anterior, próximo, último), em caixa vermelha: "Altera a ordem dos créditos".
+> - Botões de seta verticais à esquerda das linhas, para mudar a ordem dos débitos.
+>
+> DÉBITOS APURADOS (linhas visíveis):
+>
+> | Código | Grupo do Tributo | Descrição |
+> |---|---|---|
+> | 1082-01 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - EMPREGADOS/AVULSO |
+> | 1082-02 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - TRABALHADOR RURAL CURTO PRAZO |
+> | 1082-03 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS - EMPREGADO DOMÉSTICO |
+> | 1082-07 | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | CP SEGURADOS – EMPREGADO CONTRATADO POR MEI |
+>
+> CRÉDITOS VINCULÁVEIS (colunas, na ordem padrão; células vazias):
+>
+> | Ordem | Coluna | Pode ter a ordem alterada? |
+> |---|---|---|
+> | 1 | Exclusão | não |
+> | 2 | Suspensão | não |
+> | 3 | Parcelamento | não |
+> | 4 | Compensação | não |
+> | 5 | Pagamento (DARF pago) (coluna selecionada) | sim |
+> | 6 | Salário Família | sim |
+> | 7 | Salário Maternidade | sim |
+> | 8 | Retenção Lei 9711/98 ou adiantamento de retenção | sim |
+>
+> As quatro últimas estão em caixa vermelha, com a nota "Podem ter a ordem alterada". A tela é rolável: há mais linhas abaixo.
+>
+> > **Atenção (caixa azul):** Os créditos relativos a Exclusão, Suspensão, Parcelamento e Compensação não podem ter a ordem de vinculação alterada, sendo os primeiros a serem aproveitados. Tais créditos guardam relação única com os débitos específicos a que se referem. Assim, somente são vinculados na linha dos respectivos débitos.
+>
+> O botão que salva a alteração, desenhado no meio do texto seguinte, é "Confirmar" (com sinal de visto).
 
 Altera a ordem dos créditos
 
@@ -694,7 +1124,35 @@ VOLTAR AO SUMÁRIO 10. EDIÇÃO DE UMA DCTFWEB A edição da DCTFWeb possibilita
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 8b2abd9b6e95 -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: DCTFWeb em andamento — ícone de editar
+>
+> Filtros: Situação Declaração "Em andamento"; Categoria "6 selecionados". Coluna Situação em caixa vermelha; ícone de editar (lápis) em caixa vermelha com seta.
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 08/2024 | | Geral | eSocial, REINF CP, REINF RET | Retificadora | Em andamento | 68.862,21 | 68.078,44 |
+>
+> Serviços: editar, transmitir. Botão "Transmitir Em Lote".
+
 O sistema exibe o total de débitos apurados na declaração, os créditos vinculados conforme padrão estabelecido na Tabela de Vinculação e o saldo a pagar. As informações podem ser detalhadas ao se clicar nos botões com o sinal “+”:
+
+<!-- figura 583ebbb2601a -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: Edição da declaração — detalhar todos os débitos
+>
+> Menu: Dados Cadastrais, Créditos Vinculáveis, Aplicar Vinculação Automática, Relatórios. Quadro verde: contribuinte (dado de exemplo), Período de Apuração: 10/2021, Categoria: Geral. Anotação em vermelho "Detalha todos os débitos" apontando o botão "+" do cabeçalho (em caixa vermelha).
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 235.000,00 | 1.000,00 | 2.000,00 | 5.000,00 | 227.000,00 |
+>
+> As três colunas de dedução ficam sob CRÉDITOS VINCULADOS / Deduções. "Exibir Resumo da Situação". Botões: Transmitir, Voltar.
 
 Detalha todos os débitos
 
@@ -708,7 +1166,54 @@ Manual da DCTFWeb – janeiro/2025 11) CSLL; 12) IPI; 13) IOF; 14) Contribuiçõ
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 76f213e7cb99 -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Tela: Débitos apurados detalhados, com informações complementares de cada débito
+>
+> Os complementos de identificação (CNPJ do prestador/incorporação/SCP, evento especial, CNPJ do débito, município, CNO) aparecem sublinhados em vermelho. Uma seta vermelha aponta a marca **Q** (no lugar da caixa de seleção) na linha 0220-01 de R$ 3.000,00.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 22.100,00 | 1.000,00 | ☑ 21.100,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 3.200,00 | 1.000,00 | ☑ 2.200,00 |
+> | 1162-01 CP PATRONAL - RETENÇÃO LEI 9.711/98 - CNPJ PREST./INCORP./SCP: (dado de exemplo) | 03/2025 | 2.000,00 | 1.000,00 | ☑ 1.000,00 |
+> | 1657-01 CP PATRONAL - COMERCIALIZAÇÃO PRODUÇÃO RURAL PJ | 03/2025 | 1.200,00 | - | ☑ 1.200,00 |
+> | Total CONTRIBUIÇÕES [coberto por tarja] | | 2.100,00 | - | ☑ 2.100,00 |
+> | 2985-01 CP PATRONAL - CPRB - ART.7º DA LEI 12.546/2011 | 03/2025 | 2.100,00 | - | ☑ 2.100,00 |
+> | Total IRPJ | | 5.000,00 | - | ☑ 5.000,00 |
+> | 0220-01 IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - EV. ESPECIAL 5 de 20/03/2025 | 1º Trimestre/2025 | 2.000,00 | - | ☑ 2.000,00 |
+> | 0220-01 IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 3.000,00 | - | Q 3.000,00 |
+> | Total CSLL | | 1.500,00 | - | ☑ 1.500,00 |
+> | 6012-01 CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 1.500,00 | - | ☑ 1.500,00 |
+> | Total IPI | | 2.200,00 | - | ☑ 2.200,00 |
+> | 0821-02 IPI - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - CNPJ DÉBITO: (dado de exemplo) - MUNICÍPIO: RIO DE JANEIRO | 03/2025 | 2.200,00 | - | ☑ 2.200,00 |
+> | Total COFINS | | 1.500,00 | - | ☑ 1.500,00 |
+> | 0760-04 COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - SCP - EV. ESPECIAL 5 de 20/03/2025 - CNPJ PREST./INCORP./SCP: (dado de exemplo) | 03/2025 | 1.500,00 | - | ☑ 1.500,00 |
+> | Total IOF | | 1.000,00 | - | ☑ 1.000,00 |
+> | 4028-02 IOF - OPERAÇÕES COM OURO - ATIVO FINANCEIRO - MUNICÍPIO: ACAJUTIBA | 3º Decêndio | 1.000,00 | - | ☑ 1.000,00 |
+> | Total RET/PAGTO UNIFICADO | | 1.600,00 | - | ☑ 1.600,00 |
+> | 1068-01 RET -INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - EV. ESPECIAL 5 de 20/03/2025 - CNPJ PREST./INCORP./SCP: (dado de exemplo) | 03/2025 | 1.600,00 | - | ☑ 1.600,00 |
+> | Total Apurado - CNO (dado de exemplo) | | 4.000,00 | - | ☑ 4.000,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 4.000,00 | - | ☑ 4.000,00 |
+> | 1162-01 CP PATRONAL - RETENÇÃO LEI 9.711/98 - CNPJ PREST./INCORP./SCP: (dado de exemplo) | 03/2025 | 4.000,00 | - | ☑ 4.000,00 |
+
 As colunas de Créditos Vinculados apresentam a forma como os créditos foram vinculados a cada débito. No exemplo utilizado, o contribuinte possui os seguintes créditos: R$1.000,00 de Salário-Família, R$2.000,00 de Salário-Maternidade e R$5.000,00 de Retenção Lei 9.711/98. O primeiro débito abatido foi o 1082-01 – CP Segurados - Empregados/Avulsos, no valor de R$3.000,00. Nesse caso, foram utilizados os créditos de Salário-Família e Salário-Maternidade.
+
+<!-- figura db2da785b738 -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Tela: Deduções de Salário-Família e Salário-Maternidade vinculadas
+>
+> Cabeçalhos "Salário-Família" e "Salário-Maternidade" em caixa vermelha; os valores 1.000,00 e 2.000,00 da linha 1082-01 circulados.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 235.000,00 | 1.000,00 | 2.000,00 | 5.000,00 | 227.000,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 5.500,00 | 1.000,00 | 2.000,00 | 2.500,00 | 0,00 |
+> | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 10/2021 | 3.000,00 | 1.000,00 | 2.000,00 | - | 0,00 |
 
 Percebe-se que, após a vinculação automática do sistema, o saldo a pagar referente ao débito 1082-01 – CP Segurados – ficou zerado. O crédito relativo à Retenção Lei 9.711/98 foi vinculado aos débitos 1099-01 e 1162-01, conforme definido na Tabela de Vinculação.
 
@@ -716,9 +1221,79 @@ Percebe-se que, após a vinculação automática do sistema, o saldo a pagar ref
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 6f3267cfb2e7 -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Tela: Vinculação da Retenção Lei 9.711/98 nos débitos
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 235.000,00 | 1.000,00 | 2.000,00 | 5.000,00 | 227.000,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 5.500,00 | 1.000,00 | 2.000,00 | 2.500,00 | 0,00 |
+> | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 10/2021 | 3.000,00 | 1.000,00 | 2.000,00 | - | 0,00 |
+> | 1099-01 - CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 10/2021 | 2.500,00 | - | - | **2.500,00** (circulado) | 0,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 158.500,00 | - | - | 2.500,00 | 156.000,00 |
+> | 1138-01 - CP PATRONAL - EMPREGADOS/AVULSOS | 10/2021 | 5.000,00 | - | - | - | 5.000,00 |
+> | 1138-04 - CP PATRONAL - CONTRIBUINTES INDIVIDUAIS | 10/2021 | 2.500,00 | - | - | - | 2.500,00 |
+> | 1141-06 - CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 - PRESTADOR SERVIÇO: (dado de exemplo) | 10/2021 | 20.000,00 | - | - | - | 20.000,00 |
+> | 1141-06 - idem, outro prestador | 10/2021 | 10.000,00 | - | - | - | 10.000,00 |
+> | 1141-06 - idem, outro prestador | 10/2021 | 20.000,00 | - | - | - | 20.000,00 |
+> | 1141-06 - idem, outro prestador | 10/2021 | 10.000,00 | - | - | - | 10.000,00 |
+> | 1151-02 - CP PATRONAL - PATROCÍNIO CLUBES DE FUTEBOL | 10/2021 | 7.000,00 | - | - | - | 7.000,00 |
+> | 1162-01 - CP PATRONAL - RETENÇÃO LEI 9.711/98 - PRESTADOR SERVIÇO: (dado de exemplo) | 10/2021 | 20.000,00 | - | - | **2.500,00** (circulado) | 17.500,00 |
+
+<!-- figura b3f9da40601d -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Texto: Débitos não são alteráveis na DCTFWeb; item 10.1 Resumo da Situação
+>
+> **Tabela da tela** (retenção 2.500,00 circulada nas linhas 1099-01 e 1162-01):
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 5.500,00 | 1.000,00 | 2.000,00 | 2.500,00 | 0,00 |
+> | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 10/2021 | 3.000,00 | 1.000,00 | 2.000,00 | - | 0,00 |
+> | 1099-01 - CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 10/2021 | 2.500,00 | - | - | **2.500,00** (circulado) | 0,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 158.500,00 | - | - | 2.500,00 | 156.000,00 |
+> | 1138-01 - CP PATRONAL - EMPREGADOS/AVULSOS | 10/2021 | 5.000,00 | - | - | - | 5.000,00 |
+> | 1138-04 - CP PATRONAL - CONTRIBUINTES INDIVIDUAIS | 10/2021 | 2.500,00 | - | - | - | 2.500,00 |
+> | 1141-06 - CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 - PRESTADOR SERVIÇO: (dado de exemplo) | 10/2021 | 20.000,00 | - | - | - | 20.000,00 |
+> | 1141-06 - idem, outro prestador | 10/2021 | 10.000,00 | - | - | - | 10.000,00 |
+> | 1141-06 - idem, outro prestador | 10/2021 | 20.000,00 | - | - | - | 20.000,00 |
+> | 1141-06 - idem, outro prestador | 10/2021 | 10.000,00 | - | - | - | 10.000,00 |
+> | 1151-02 - CP PATRONAL - PATROCÍNIO CLUBES DE FUTEBOL | 10/2021 | 7.000,00 | - | - | - | 7.000,00 |
+> | 1162-01 - CP PATRONAL - RETENÇÃO LEI 9.711/98 - PRESTADOR SERVIÇO: (dado de exemplo) | 10/2021 | 20.000,00 | - | - | **2.500,00** (circulado) | 17.500,00 |
+>
+> > **Atenção (caixa azul):** Não há possibilidade de alterar, no sistema DCTFWeb, os débitos apurados. Havendo incorreção nos valores, os ajustes devem ser feitos no eSocial, na EFD-Reinf ou no MIT.
+>
+> **10.1. Resumo da Situação**
+>
+> "O botão [+ Exibir Resumo da Situação], na tela de edição da declaração, permite verificar os totais de créditos disponíveis, as quantias vinculadas, o total de débitos apurados e o saldo a pagar. Nesse resumo o usuário pode também editar as vinculações, clicando em [Vincular]:"
+>
+> **Tela** "Minimizar Resumo da Situação" (cortada embaixo): Créditos Vinculáveis (Disponível / Vinculado) — Suspensão: 40,00 / 0,00 (sublinhada, zero circulado, botão Vincular destacado com seta); Salário-Família: 200,00 / 200,00. Quadros "Total de débitos apurados", "Total de créditos vinculados", "Saldo a pagar".
+
 Não há possibilidade de alterar, no sistema DCTFWeb, os débitos apurados. Havendo incorreção nos valores, os ajustes devem ser feitos no eSocial, na EFD-Reinf ou no MIT.
 
 10.1. Resumo da Situação O botão , na tela de edição da declaração, permite verificar os totais de créditos disponíveis, as quantias vinculadas, o total de débitos apurados e o saldo a pagar. Nesse resumo o usuário pode também editar as vinculações, clicando em :
+
+<!-- figura fb9f0dcf3fd0 -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Tela: Resumo da Situação (créditos vinculáveis)
+>
+> "Minimizar Resumo da Situação". Cada linha tem botão "Vincular". Suspensão sublinhada, vinculado 0,00 circulado e seu botão Vincular em caixa vermelha com seta.
+>
+> | Créditos Vinculáveis | Disponível | Vinculado |
+> |---|---|---|
+> | Suspensão | 40,00 | 0,00 |
+> | Salário-Família | 200,00 | 200,00 |
+> | Salário-Maternidade | 65,00 | 65,00 |
+> | Retenção Lei 9.711/98 | 150,00 | 150,00 |
+>
+> Resumo da Situação: Total de débitos apurados 770,00; Total de créditos vinculados 415,00; Saldo a pagar 355,00.
 
 VOLTAR AO SUMÁRIO 10.2. Débitos Divisíveis em Quotas Para os contribuintes que apuram o IRPJ e a CSLL trimestralmente, cuja informação dos débitos são realizadas apenas no último mês do trimestre de apuração, é possível que o seu pagamento seja dividido em até três quotas. Para isso, quando existirem códigos de receita passíveis de divisão em quotas, a aplicação exibirá, na declaração em andamento, a opção no menu
 
@@ -726,11 +1301,61 @@ VOLTAR AO SUMÁRIO 10.2. Débitos Divisíveis em Quotas Para os contribuintes qu
 
 Manual da DCTFWeb – janeiro/2025 superior em que o contribuinte poderá realizar a divisão conforme as normas vigentes.
 
+<!-- figura 95a36bacdcb2 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Menu "Quotas" da DCTFWeb
+>
+> Barra de menu: Dados Cadastrais, Créditos Vinculáveis, Aplicar Vinculação Automática, Relatórios, Tabela de Vinculação, **Quotas** (em caixa vermelha).
+
+<!-- figura b952bdd97f08 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Quotas" antes do cálculo
+>
+> Lista "Quantidade de Quotas" (vazia). Colunas: seleção, Códigos de Receita, PA Débito, Nr Cota, Valor Principal.
+>
+> | Sel. | Códigos de Receita | PA Débito | Nr Cota | Valor Principal |
+> |---|---|---|---|---|
+> | ☐ | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | | 21.000,00 |
+> | ☐ | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | | 12.000,00 |
+>
+> Botões: Calcular Quotas, Voltar.
+
 A divisão em quotas é opcional. Se o contribuinte optar por fazê-la, deve escolher 2 ou 3 quotas, respeitando o valor mínimo de R$ 1.000,00 (Um mil reais). Assim, débitos inferiores a R$ 2.000,00 devem ser pagos em única parcela junto com os demais débitos da declaração. Caso a divisão em cotas resulte em diferença entre as cotas em R$ 0,1 (um centavo), essa diferença será incluída na 1ª quota.
+
+<!-- figura 638e90b05a9d -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Quotas" com três quotas calculadas (arredondamento na 1ª)
+>
+> Lista "Quantidade de Quotas" (vazia). Valor da 1ª quota (1.666,68) sublinhado em vermelho.
+>
+> | Códigos de Receita | PA Débito | Nr Cota | Valor Principal |
+> |---|---|---|---|
+> | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 1 | 1.666,68 |
+> | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 2 | 1.666,66 |
+> | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 3 | 1.666,66 |
 
 Para fazer a divisão, selecione o código de receita, a quantidade de quotas e acione a opção
 
 e, em seguida,
+
+<!-- figura 08c66388a73f -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Quotas" — escolher quantidade e calcular
+>
+> Em caixas vermelhas: "Quantidade de Quotas: 3", a marcação da linha do IRPJ e o botão "Calcular Quotas". Também há "Voltar".
+>
+> | Sel. | Códigos de Receita | PA Débito | Nr Cota | Valor Principal |
+> |---|---|---|---|---|
+> | ☑ | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | | 21.000,00 |
+> | ☐ | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | | 12.000,00 |
 
 Havendo valores a suspender nos débitos divisíveis em quotas, a suspensão deverá preceder ao procedimento de divisão. Efetuada a divisão em quotas, a mesma poderá ser desfeita enquanto a declaração permanecer na situação “Em Andamento”, acionando a opção
 
@@ -738,9 +1363,40 @@ Havendo valores a suspender nos débitos divisíveis em quotas, a suspensão dev
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 846cd2e0e7b3 -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Quotas" calculadas — Desfazer Quotas
+>
+> | Sel. | Códigos de Receita | PA Débito | Nr Cota | Valor Principal |
+> |---|---|---|---|---|
+> | ☐ | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 1 | 7.000,00 |
+> | | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 2 | 7.000,00 |
+> | | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 3 | 7.000,00 |
+> | ☑ | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 1 | 4.000,00 |
+> | | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 2 | 4.000,00 |
+> | | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 3 | 4.000,00 |
+>
+> Botões: **Desfazer Quotas** (em caixa vermelha), Geração de Guias, Voltar.
+
 Importante observar que, após a opção pela divisão em quotas ou o desfazimento desta opção, deve salvar a operação, clicando no botão
 
 O procedimento de emissão do DARF em quotas está disposto na Seção 16.4 11. DADOS CADASTRAIS A opção Dados Cadastrais apresenta as seguintes informações: Dados do Contribuinte, Dados do Responsável e Dados do MIT.
+
+<!-- figura 0cc1f7aacbc2 -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Tela: Menu "Dados Cadastrais" com "Dados do MIT"
+>
+> Menu aberto (em caixa vermelha, com uma linha vermelha que sai para baixo, fora da figura): Dados do Contribuinte, Dados do Responsável, **Dados do MIT**. Quadro verde: contribuinte (dado de exemplo), Período de Apuração: 01/2025, Categoria: Geral.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 52.200,00 | 1.500,00 | 3.000,00 | 2.000,00 | 45.700,00 |
+>
+> Links/botões: Editar DARF, Emitir DARF, Exibir Resumo da Situação, Transmitir, Voltar.
 
 35
 
@@ -750,7 +1406,33 @@ Manual da DCTFWeb – janeiro/2025
 
 Na tela Dados do Contribuinte constam diversas informações relativas à identificação do contribuinte e da declaração, tais como: CNPJ/CPF, nome do contribuinte, período de apuração, classificação tributária, natureza jurídica, tipo de declaração, endereço, telefone e e-mail. Não há possibilidade de editar nenhum dos campos.
 
+<!-- figura 14e93a93fdba -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Tela: Dados Identificação do Contribuinte
+>
+> | Campo | Valor |
+> |---|---|
+> | CNPJ/CPF | (dado de exemplo) |
+> | Nome do Contribuinte | (dado de exemplo) |
+> | Período de Apuração | 11/2021 |
+> | Início da Obrigatoriedade à DCTFWeb | 01-08-2018 |
+> | Classificação Tributária | 99 - Pessoas Jurídicas em Geral |
+> | Natureza Jurídica | 2062 - Sociedade Empresária Limitada |
+> | Tipo de declaração | Retificadora, Com movimento, Com débitos |
+> | Missão Diplomática ou Repartição Consular | Sem acordo |
+> | Número do Recibo da Declaração Retificada | 22282 |
+
 Nos Dados de Identificação do Contribuinte, pode-se consultar o início da obrigatoriedade da DCTFWeb, conforme tratado na seção 2.1.
+
+<!-- figura 8e05ba9eb4ec -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Tela: Dados Cadastrais do Contribuinte (somente leitura)
+>
+> Campos (valores de exemplo): Logradouro, Número (1001), Complemento (QUARTO ANDAR), Bairro/Distrito (CENTRO), Município (8801 - Porto Alegre), UF (RS), CEP (90020007), Telefone (vazio), Correio Eletrônico (dado de exemplo). Botão Voltar.
 
 Os dados cadastrais são importados do cadastro da RFB. São
 
@@ -759,6 +1441,18 @@ Os dados cadastrais são importados do cadastro da RFB. São
 Manual da DCTFWeb – janeiro/2025 apenas informativos e não modificam o domicílio tributário perante a Receita Federal. Caso seja necessário atualizar o domicílio tributário, o contribuinte deve fazer a atualização de acordo com as normas estabelecidas pela RFB. O período de apuração, a classificação tributária, a natureza jurídica e o tipo da declaração são recebidos das escriturações digitais e pelo MIT. 11.2. Dados do Responsável Dados Cadastrais→Dados do Responsável
 
 Quando o declarante for uma pessoa jurídica, a tela Dados do Responsável exibe as informações da pessoa física responsável pelo contribuinte perante a Receita Federal, ou seja, o representante legal. Exibe também os dados da pessoa de contato, que é a responsável pelo preenchimento da declaração. Se o contribuinte for pessoa física, traz apenas os dados do contato. Segue um exemplo de PJ:
+
+<!-- figura 25f72a83fca3 -->
+
+> **[Figura, página 37, descrita em texto a partir da imagem]**
+>
+> Tela: Dados do Representante Legal e do Contato do Contribuinte
+>
+> **Dados do Representante Legal** (somente leitura): Nome do Representante do Contribuinte; CPF; Telefone ("-"). Valores: (dado de exemplo).
+>
+> **Dados do Contato do Contribuinte**: CPF (editável); Nome do Contato do Contribuinte (leitura); CRC (editável, "123"); UF CRC (lista, "MG"); Telefone (editável); Correio Eletrônico (editável). Valores pessoais: (dado de exemplo).
+>
+> Botões: Salvar, Voltar.
 
 Os Dados do Representante Legal são importados do cadastro da Receita Federal e não podem ser alterados na aplicação. Já os Dados do Contato do Contribuinte são importados das escriturações digitais e podem ser editados na declaração.
 
@@ -769,6 +1463,41 @@ Manual da DCTFWeb – janeiro/2025
 VOLTAR AO SUMÁRIO 11.3 Dados do MIT Dados Cadastrais→Dados do MIT
 
 Na tela Dados do MIT constam os dados iniciais informados e outros atributos relativos à apuração dos tributos, tais como Qualificação da Pessoa Jurídica, Forma de Tributação do Lucro, Critério de Reconhecimento de Variações Monetárias, Regime de Apuração do PIS/COFINS, informação sobre balanço/balancete de Suspensão/Redução e informação sobre eventos especiais.
+
+<!-- figura 13c03462e104 -->
+
+> **[Figura, página 38, descrita em texto a partir da imagem]**
+>
+> Tela: Dados do Módulo de Inclusão de Tributos (menu Dados Cadastrais → Dados do MIT)
+>
+> Tela da DCTFWeb (Versão APP: 2.0.0.812). Setas vermelhas apontam o menu "Dados Cadastrais" e o item "Dados do MIT" (os outros itens: Dados do Contribuinte, Dados do Responsável). Ao lado há o menu "Créditos Vinculáveis".
+>
+> | Campo | Valor |
+> |---|---|
+> | Qualificação da Pessoa Jurídica | PJ em geral |
+> | Forma de Tributação do Lucro | Real Anual |
+> | Critério de Reconhecimento das Variações Monetárias – CRVM | Regime de Caixa |
+> | Regime de Apuração do PIS/COFINS | Não-cumulativa |
+> | Pessoa Jurídica Levantou Balanço/Balancete de Suspensão/Redução? | Sim |
+> | Evento(s) Especial(is)? | 20/03/2025 - Cisão Parcial |
+>
+> Botão Voltar.
+>
+> Diagrama: Classes do menu "Créditos Vinculáveis"
+>
+> O menu tem três itens. Setas vermelhas ligam dois deles aos créditos que contêm:
+>
+> - Créditos →
+>   - Exclusão
+>   - Suspensão
+>   - Parcelamento (em caixa vermelha)
+>   - Compensação (em caixa vermelha)
+> - Deduções →
+>   - Salário-Família
+>   - Salário-Maternidade
+>   - Retenção Lei 9.711/98
+>   - Adiantamento de Retenção (em caixa vermelha, com uma seta para baixo, que sai da página)
+> - Pagamento (sem lista)
 
 12. CRÉDITOS VINCULÁVEIS O sistema DCTFWeb recepciona créditos informados nas diversas origens para aproveitamento junto aos débitos. Há também outros tipos de créditos que podem ser importados dos sistemas da RFB, ou podem ser inseridos manualmente na aplicação. Os créditos vinculáveis estão divididos em três classes: Deduções, Créditos (Outros Créditos) e Pagamento: Exclusão
 
@@ -793,6 +1522,18 @@ Manual da DCTFWeb – janeiro/2025
 *Apenas para declaração retificadora
 
 *Apenas para declaração anual (13º)
+
+<!-- figura c37b12e320e0 -->
+
+> **[Figura, página 39, descrita em texto a partir da imagem]**
+>
+> Tela: Menu "Créditos Vinculáveis"
+>
+> Menu aberto (em caixa vermelha): Créditos ▸, Deduções ▸, Pagamento. Declaração de 10/2021, categoria Geral.
+>
+> | Total Apurado Empresa (dado de exemplo) | Débito Apurado | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|
+> | | 235.000,00 | 1.000,00 | 2.000,00 | 5.000,00 | 227.000,00 |
 
 A classe Deduções contém os créditos de Salário-Família, SalárioMaternidade e Retenção Lei 9.711/98. Estes três tipos de crédito têm origem nas escriturações e são automaticamente vinculados aos débitos apurados.
 
@@ -834,27 +1575,57 @@ A classe Créditos contém os outros créditos que, com exceção da Suspensão,
 
 Manual da DCTFWeb – janeiro/2025
 
-Classe
+| Classe | Tipo | Origem |
+| --- | --- | --- |
+| Créditos (Outros Créditos) | Exclusão | Importado RFB Inserido manualmente |
+|  | Suspensão | eSocial (*) EFD-Reinf (*) Inserido manualmente (**) MIT |
+|  | Parcelamento | Importado RFB Inserido manualmente |
+|  | Compensação | Importado RFB Inserido manualmente |
 
-Tipo
+(*) Apesar de importado do eSocial, da EFD-Reinf ou do MIT, a vinculação do crédito de Suspensão é feita manualmente, ou seja, não ocorre de forma automática na importação das escriturações digitais (Suspensão). (**) Permitido apenas para alguns códigos de receita específicos (Incluir manualmente processo de Suspensão). Por fim, a opção Pagamento se refere aos créditos decorrentes dos documentos de arrecadação pagos.
 
-Origem
+!
 
-Importado RFB Inserido manualmente eSocial (*) EFD-Reinf (*) Suspensão Créditos Inserido manualmente (**) (Outros Créditos) MIT Importado RFB Parcelamento Inserido manualmente Importado RFB Compensação Inserido manualmente (*) Apesar de importado do eSocial, da EFD-Reinf ou do MIT, a vinculação do crédito de Suspensão é feita manualmente, ou seja, não ocorre de forma automática na importação das escriturações digitais (Suspensão). (**) Permitido apenas para alguns códigos de receita específicos (Incluir manualmente processo de Suspensão). Exclusão
+Os créditos recebidos do eSocial, da EFD-Reinf ou MIT não são passíveis de edição na DCTFWeb, exceto a suspensão zerada (12.6.4).
 
-Por fim, a opção Pagamento se refere aos créditos decorrentes dos documentos de arrecadação pagos.
+A seguir, são abordadas as funcionalidades do sistema DCTFWeb para cada tipo de crédito vinculável.
 
-Os créditos recebidos do eSocial, da EFD-Reinf ou MIT não são passíveis de edição na DCTFWeb, exceto a suspensão zerada (12.6.4). A seguir, são abordadas as funcionalidades do sistema DCTFWeb para cada tipo de crédito vinculável. VOLTAR AO SUMÁRIO 12.1. Salário-Família Créditos Vinculáveis→Deduções→Salário-Família
+VOLTAR AO SUMÁRIO 12.1. Salário-Família Créditos Vinculáveis→Deduções→Salário-Família O Salário-Família é um benefício previsto nos arts. 65 a 70 da Lei 8.213/91, pago aos trabalhadores de baixa renda das categorias empregado, inclusive doméstico, e trabalhador avulso. O valor é pago sob a forma de quotas, de acordo com o número de filhos ou equiparados que o segurado possuir. O empregador paga o benefício com o salário mensal do trabalhador e deduz o valor no pagamento das contribuições previdenciárias devidas, de forma a se ressarcir. As quotas de Salário-Família são informadas no eSocial e depois enviadas para a DCTFWeb, como créditos vinculáveis.
 
-O Salário-Família é um benefício previsto nos arts. 65 a 70 da Lei 8.213/91, pago aos trabalhadores de baixa renda das categorias empregado, inclusive doméstico, e trabalhador avulso. O valor é pago sob a forma de quotas, de acordo com o número de filhos ou equiparados que o segurado possuir. O empregador paga o benefício com o salário mensal do trabalhador e deduz o valor no pagamento das contribuições previdenciárias devidas, de forma a se ressarcir. As quotas de Salário-Família são informadas no eSocial e depois enviadas para a DCTFWeb, como créditos vinculáveis.
+!
 
-A partir do PA 09/2023, os créditos de salário-família, saláriomaternidade e retenção Lei 9.711/98 podem ser vinculados apenas aos débitos de contribuições previdenciárias e de terceiros.
+A partir do PA 09/2023, os créditos de salário-família, salário- maternidade e retenção Lei 9.711/98 podem ser vinculados apenas aos débitos de contribuições previdenciárias e de terceiros.
 
 40
 
 Manual da DCTFWeb – janeiro/2025 A aplicação vincula automaticamente o Salário-Família, de acordo com o padrão definido na Tabela de Vinculação. Se o contribuinte quiser modificar de forma manual a alocação do crédito, deve clicar em Créditos Vinculáveis→Deduções→Salário-Família.
 
+<!-- figura 0fe8dd2f7ed7 -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Créditos Vinculáveis → Deduções → Salário-Família
+>
+> "Créditos Vinculáveis" (caixa vermelha): Créditos ▸, **Deduções ▸** (caixa vermelha), Pagamento. Submenu de Deduções: Salário-Família, Salário-Maternidade, Retenção Lei 9711/98, com seta para **Salário-Família**. Ao lado: "Aplicar Vinculação Automática".
+
 A edição não permite alterar o montante dos créditos vinculáveis, mas apenas ajustar sua alocação entre os débitos. Caso o total esteja incorreto, deve-se primeiro retificar a escrituração do eSocial com o valor correto.
+
+<!-- figura 57ac1a019056 -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Tela: Vinculação do Salário-Família
+>
+> Campo "Salário-Família: 1.000,00" em caixa vermelha, com a anotação "Informado no eSocial (não editável)". Declaração 10/2021, Geral.
+>
+> Colunas: DÉBITOS APURADOS (Grupo do Tributo, Código da Receita, CNPJ Prestador Serviço, PA Débito, Débito Apurado, Saldo a Pagar) e VINCULAÇÃO (Crédito Vinculado, Serviços).
+>
+> | Grupo do Tributo | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|---|
+> | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 10/2021 | 3.000,00 | 200,00 | 1.000,00 (circulado) | desvincular (em caixa vermelha) |
+> | | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 10/2021 | 2.500,00 | 0,00 | 0,00 | |
+> | | 1138-01-CP PATRONAL - EMPREGADOS/AVULSOS | 10/2021 | 5.000,00 | 5.000,00 | 0,00 (editável) | vincular |
+> | | 1138-04-CP PATRONAL - CONTRIBUINTES INDIVIDUAIS | 10/2021 | 2.500,00 | 2.500,00 | 0,00 (editável) | vincular |
 
 Informado no eSocial (não editável)
 
@@ -870,7 +1641,32 @@ Manual da DCTFWeb – janeiro/2025
 
 A aplicação vincula automaticamente o Salário-Maternidade, de acordo com o padrão definido na Tabela de Vinculação. Se o contribuinte quiser modificar de forma manual a alocação do crédito, deve clicar em Créditos Vinculáveis→Deduções→Salário-Maternidade.
 
+<!-- figura 2e21e68fc40c -->
+
+> **[Figura, página 42, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Créditos Vinculáveis → Deduções → Salário-Maternidade
+>
+> "Créditos Vinculáveis" (caixa vermelha): Créditos ▸, **Deduções ▸** (caixa vermelha), Pagamento. Submenu de Deduções: Salário-Família, Salário-Maternidade, Retenção Lei 9711/98, com seta para **Salário-Maternidade**. Ao lado: "Aplicar Vinculação Automática".
+
 A edição não permite alterar o montante dos créditos vinculáveis, mas apenas ajustar sua distribuição entre os débitos. Caso o total esteja incorreto, deve-se primeiro retificar a escrituração do eSocial com o valor correto.
+
+<!-- figura f9dde6a1d8f2 -->
+
+> **[Figura, página 42, descrita em texto a partir da imagem]**
+>
+> Tela: Vinculação do Salário-Maternidade
+>
+> Campo "Salário-Maternidade: 2.000,00" em caixa vermelha, com a anotação "Informado no eSocial (não editável)". Declaração 10/2021, Geral.
+>
+> Colunas: DÉBITOS APURADOS (Grupo do Tributo, Código da Receita, CNPJ Prestador Serviço, PA Débito, Débito Apurado, Saldo a Pagar) e VINCULAÇÃO (Crédito Vinculado, Serviços).
+>
+> | Grupo do Tributo | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|---|
+> | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 10/2021 | 3.000,00 | 200,00 | 1.800,00 (circulado) | desvincular (destacado) |
+> | | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 10/2021 | 2.500,00 | 0,00 | 200,00 (circulado) | desvincular (destacado) |
+> | | 1138-01-CP PATRONAL - EMPREGADOS/AVULSOS | 10/2021 | 5.000,00 | 5.000,00 | 0,00 (editável) | vincular |
+> | | 1138-04-CP PATRONAL - CONTRIBUINTES INDIVIDUAIS | 10/2021 | 2.500,00 | 2.500,00 | 0,00 (editável) | vincular |
 
 Informado no eSocial (não editável)
 
@@ -888,6 +1684,17 @@ Obrigações do Tomador
 
 Com a instituição da EFD-Reinf, a empresa tomadora do serviço fica obrigada a informar em sua escrituração digital todas as retenções efetuadas. A EFD-Reinf envia essa informação para a DCTFWeb da tomadora, podendo gerar um ou dois débitos, por prestador:
 
+<!-- figura 80bef710b5d5 -->
+
+> **[Figura, página 43, descrita em texto a partir da imagem]**
+>
+> Tela: Códigos de receita de retenção com o CNPJ do prestador
+>
+> Duas linhas, com o trecho "CNPJ PREST./INCORP./SCP: (dado de exemplo)" sublinhado em vermelho:
+>
+> - 1141-06 CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 - CNPJ PREST./INCORP./SCP: (dado de exemplo)
+> - 1162-01 CP PATRONAL - RETENÇÃO LEI 9.711/98 - CNPJ PREST./INCORP./SCP: (dado de exemplo)
+
 Junto ao débito, fica a informação do CNPJ do prestador de serviços que sofreu a retenção. Portanto, na DCTFWeb da tomadora, constará ao menos um débito para cada empresa que teve valores retidos.
 
 A aplicação permite a emissão de DARF, englobando todas as retenções efetuadas no mês, juntamente com os demais débitos da empresa tomadora dos serviços. Se a retenção foi efetuada para elisão da solidariedade de que trata o inciso VI do art. 30 da Lei 8.212/1991, o CNPJ do Prestador que aparecerá vinculado ao débito de Retenção será o da matriz da empresa construtora. Nestes casos, as informações adicionais do CNO da obra e o CNPJ do estabelecimento prestador serão detalhados na escrituração EFD-Reinf enviada pela empresa contratante (tomador). O DARF é emitido pela aplicação DCTFWeb no CNPJ da empresa tomadora. A informação identificando o CNPJ de cada prestador e o respectivo valor retido constará no DARF (Composição do Documento de Arrecadação).
@@ -904,7 +1711,31 @@ Obrigações do Prestador
 
 A empresa que sofreu a retenção (prestadora dos serviços) deve informar na EFD-Reinf todas as retenções sofridas. A EFD-Reinf envia essa informação para a DCTFWeb da prestadora sob a forma de créditos vinculáveis. A aplicação DCTFWeb aloca automaticamente o crédito de Retenção Lei 9.711/98, de acordo com o padrão definido na Tabela de Vinculação. Se o contribuinte quiser modificar de forma manual o crédito, deve clicar em Créditos Vinculáveis→Deduções→Retenção Lei 9.711/98.
 
+<!-- figura 31ed14f9db58 -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Créditos Vinculáveis → Deduções → Retenção Lei 9711/98
+>
+> "Créditos Vinculáveis" (caixa vermelha): Créditos ▸, **Deduções ▸** (caixa vermelha), Pagamento. Submenu de Deduções: Salário-Família, Salário-Maternidade, Retenção Lei 9711/98, com seta para **Retenção Lei 9711/98**. Ao lado: "Aplicar Vinculação Automática".
+
 A edição não permite alterar o montante dos créditos vinculáveis, mas apenas ajustar sua distribuição entre os débitos. Caso o total esteja incorreto, deve-se primeiro entregar uma nova EFD-Reinf com o valor correto.
+
+<!-- figura 3fdad1516dbe -->
+
+> **[Figura, página 44, descrita em texto a partir da imagem]**
+>
+> Tela: Vinculação da Retenção Lei 9.711/98
+>
+> Campo "Retenção Lei 9.711/98: 5.000,00" em caixa vermelha, com a anotação "Informado na EFD-Reinf (não editável)". Declaração 10/2021, Geral.
+>
+> Colunas: DÉBITOS APURADOS (Grupo do Tributo, Código da Receita, CNPJ Prestador Serviço, PA Débito, Débito Apurado, Saldo a Pagar) e VINCULAÇÃO (Crédito Vinculado, Serviços).
+>
+> | Grupo do Tributo | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|---|
+> | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 10/2021 | 3.000,00 | 0,00 | 0,00 | |
+> | | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 10/2021 | 2.500,00 (circulado) | 0,00 | 2.300,00 | desvincular (em caixa vermelha) |
+> | | 1138-01-CP PATRONAL - EMPREGADOS/AVULSOS | 10/2021 | 5.000,00 | 5.000,00 | 0,00 (editável) | vincular |
 
 Informado na EFD-Reinf (não editável)
 
@@ -914,6 +1745,57 @@ Percebe-se, portanto, que uma mesma DCTFWeb Geral pode conter créditos e débit
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 7de68f77b90c -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Tela: DCTFWeb, vinculação da Retenção Lei 9.711/98 e menu do Adiantamento de Retenção
+>
+> **Tela 1, débitos apurados e créditos vinculados.** Os títulos "DÉBITOS APURADOS" e "CRÉDITOS VINCULADOS" estão em caixas vermelhas. Uma seta liga cada título aos valores das linhas 1141-06 e 1162-01: os débitos de 1.000,00 e 2.000,00 são abatidos pelos créditos de mesmo valor da coluna "Retenção Lei 9.711/98".
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Deduções: Salário-Família | Deduções: Salário-Maternidade | Deduções: Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 13.600,00 | 1.000,00 | 2.000,00 | 3.000,00 | 7.600,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 3.000,00 | 1.000,00 | 2.000,00 | - | 0,00 |
+> | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 10/2021 | 3.000,00 | 1.000,00 | 2.000,00 | - | 0,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 10.600,00 | - | - | 3.000,00 | 7.600,00 |
+> | 1138-01 - CP PATRONAL - EMPREGADOS/AVULSOS | 10/2021 | 5.000,00 | - | - | - | 5.000,00 |
+> | 1141-06 - CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 - PRESTADOR SERVIÇO: (dado de exemplo) | 10/2021 | 1.000,00 | - | - | 1.000,00 | 0,00 |
+> | 1162-01 - CP PATRONAL - RETENÇÃO LEI 9.711/98 - PRESTADOR SERVIÇO: (dado de exemplo) | 10/2021 | 2.000,00 | - | - | 2.000,00 | 0,00 |
+> | 1646-01 - CP PATRONAL - GILRAT AJUSTADO | 10/2021 | 2.600,00 | - | - | - | 2.600,00 |
+>
+> > **Atenção (caixa azul):** Eventual saldo de créditos com Retenção Lei 9.711/98 deve ser objeto de pedido de restituição ou compensação, por meio de PER/DCOMP.
+>
+> Ícones no texto: Vincular é um elo de corrente fechado; Desvincular, um elo partido.
+>
+> **Tela 2, menu do item 12.4 (Adiantamento de Retenção).** Barra com "Créditos Vinculáveis" (em caixa vermelha) e "Aplicar Vinculação Automática". Caminho destacado:
+>
+> - Créditos Vinculáveis
+>   - Créditos
+>   - **Deduções** (em caixa vermelha, com seta para a opção)
+>     - Salário-Maternidade
+>     - **Adiantamento de Retenção** (selecionada)
+>   - Pagamento
+
+<!-- figura 9617d99c500e -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Tela: Retenção Lei 9.711/98 vinculada aos débitos de retenção
+>
+> Cabeçalhos "DÉBITOS APURADOS" e "CRÉDITOS VINCULADOS" em caixas vermelhas, com setas: os débitos de retenção (1141-06 e 1162-01) são abatidos pela coluna "Retenção Lei 9.711/98" nas mesmas linhas.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 13.600,00 | 1.000,00 | 2.000,00 | 3.000,00 | 7.600,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 3.000,00 | 1.000,00 | 2.000,00 | - | 0,00 |
+> | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 10/2021 | 3.000,00 | 1.000,00 | 2.000,00 | - | 0,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 10.600,00 | - | - | 3.000,00 | 7.600,00 |
+> | 1138-01 - CP PATRONAL - EMPREGADOS/AVULSOS | 10/2021 | 5.000,00 | - | - | - | 5.000,00 |
+> | 1141-06 - CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 - PRESTADOR SERVIÇO: (dado de exemplo) | 10/2021 | 1.000,00 | - | - | 1.000,00 | 0,00 |
+> | 1162-01 - CP PATRONAL - RETENÇÃO LEI 9.711/98 - PRESTADOR SERVIÇO: (dado de exemplo) | 10/2021 | 2.000,00 | - | - | 2.000,00 | 0,00 |
+> | 1646-01 - CP PATRONAL - GILRAT AJUSTADO | 10/2021 | 2.600,00 | - | - | - | 2.600,00 |
+
 Eventual saldo de créditos com Retenção Lei 9.711/98 deve ser objeto de pedido de restituição ou compensação, por meio de PER/DCOMP. Detalhes sobre os serviços Vincular e Desvincular abordados na seção Vincular e Desvincular manualmente.
 
 são
@@ -922,15 +1804,55 @@ VOLTAR AO SUMÁRIO 12.4. Adiantamento de Retenção (exclusivo para DCTFWeb 13º
 
 O Adiantamento de Retenção tem a mesma natureza da Retenção Lei 9.711/98 e fica disponível apenas para a DCTFWeb 13º Salário (declaração anual). É uma opção dada ao contribuinte de antecipar a utilização dos créditos de Retenção Lei 9.711/98 referentes ao período de apuração dezembro. Em vez de vinculá-los na DCTFWeb de dezembro, a ser entregue somente em janeiro do ano seguinte, pode-se adiantar a vinculação na DCTFWeb 13º Salário, entregue até dia 20 de dezembro. O Adiantamento de Retenção é registrado diretamente no sistema DCTFWeb. Portanto, não se trata de informação originada da EFD-Reinf. Para se fazer o adiantamento, deve-se editar a DCTFWeb 13º Salário e clicar em Créditos Vinculáveis→Deduções→Adiantamento de Retenção.
 
+<!-- figura 5a1084585258 -->
+
+> **[Figura, página 45, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Créditos Vinculáveis → Deduções → Adiantamento de Retenção
+>
+> "Créditos Vinculáveis" (caixa vermelha): Créditos ▸, **Deduções ▸** (caixa vermelha), Pagamento. Submenu: Salário-Maternidade, **Adiantamento de Retenção** (apontado por seta).
+
 Em seguida, abre-se a tela com duas opções: 1) informar o total de Adiantamento de Retenção para efetuar a vinculação automática; e 2) informar
 
 45
 
 Manual da DCTFWeb – janeiro/2025 individualmente o quanto será alocado em cada débito: Opção 1
 
+<!-- figura c58bf2c84347 -->
+
+> **[Figura, página 46, descrita em texto a partir da imagem]**
+>
+> Tela: Adiantamento de Retenção (13º Salário) — duas opções de preenchimento
+>
+> Categoria: 13º Salário. "Informe o total do adiantamento de retenção para efetuar a vinculação automática [campo 0,00] **Aplicar Vinculação Automática**" — marcado em vermelho como **Opção 1**. "ou informe o valor do adiantamento de retenção por código de receita diretamente a coluna 'Crédito Vinculado'." — a coluna Crédito Vinculado (editável) é a **Opção 2**.
+>
+> | Grupo do Tributo | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado |
+> |---|---|---|---|---|---|
+> | CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | 1082-21-CP SEGURADOS - EMPREGADOS/AVULSOS - 13 SALÁRIO | 2021 | 3.000,00 | 1.000,00 | 0,00 |
+> | CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | 1138-21-CP PATRONAL - EMPREGADOS/AVULSOS - 13 SALÁRIO | 2021 | 5.000,00 | 5.000,00 | 0,00 |
+> | | 1646-21-CP PATRONAL - GILRAT AJUSTADO - 13 SALÁRIO | 2021 | 1.000,00 | 1.000,00 | 0,00 |
+> | CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS | 1170-21-CP TERCEIROS - SALÁRIO EDUCAÇÃO - 13 SALÁRIO | 2021 | 1.250,00 | 1.250,00 | 0,00 |
+> | | 1176-21-CP TERCEIROS - INCRA - 13 SALÁRIO | 2021 | 200,00 | 200,00 | 0,00 |
+> | | 1191-21-CP TERCEIROS - SENAC - 13 SALÁRIO | 2021 | 500,00 | 500,00 | 0,00 |
+> | | 1196-21-CP TERCEIROS - SESC - 13 SALÁRIO | 2021 | 750,00 | 750,00 | 0,00 |
+> | | 1200-21-CP TERCEIROS - SEBRAE - 13 SALÁRIO | 2021 | 400,00 | 400,00 | 0,00 |
+
 Opção 2
 
 Caso se opte por informar o total do Adiantamento de Retenção para efetuar a vinculação automática (opção 1), basta preencher o respectivo campo com o valor total das retenções a serem adiantadas e clicar no botão . O sistema alocará o crédito aos débitos conforme ordem estabelecida na Tabela de Vinculação.
+
+<!-- figura 35c632ef2a81 -->
+
+> **[Figura, página 46, descrita em texto a partir da imagem]**
+>
+> Tela: Adiantamento de Retenção — vinculação automática do total
+>
+> Categoria: 13º Salário. Em caixas vermelhas: campo do total do adiantamento preenchido com **7.000,00** e botão **Aplicar Vinculação Automática**. "ou informe o valor do adiantamento de retenção por código de receita diretamente a coluna 'Crédito Vinculado'."
+>
+> | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado |
+> |---|---|---|---|---|
+> | 1082-21-CP SEGURADOS - EMPREGADOS/AVULSOS - 13 SALÁRIO | 2021 | 3.000,00 | 1.000,00 | 0,00 |
+> | 1138-21-CP PATRONAL - EMPREGADOS/AVULSOS - 13 SALÁRIO | 2021 | 5.000,00 | 5.000,00 | 0,00 |
 
 A segunda opção é informar na coluna Crédito Vinculado o quanto de Adiantamento de Retenção será alocado em cada tributo e fazer a vinculação manual. Realizado o procedimento e transmitida a declaração, o contribuinte deve informar na EFD-Reinf de dezembro o total das retenções sofridas em dezembro. O valor a ser informado na EFD-Reinf deverá ser maior ou igual ao declarado na DCTFWeb Anual. Isso porque na escrituração também poderão constar eventuais retenções ocorridas após transmissão da DCTFWeb 13º Salário (até 20/dez) e que, portanto, não foram objeto de adiantamento. A DCTFWeb dezembro, entregue em janeiro, receberá da EFDReinf dezembro, enviada também em janeiro, o total de créditos de Retenção Lei 9.711/98. Entretanto estarão disponíveis para vinculação somente os créditos ainda não utilizados como Adiantamento de Retenção na declaração anual. A própria aplicação demonstra o total da retenção, quanto foi adiantado e quanto está disponível:
 
@@ -938,9 +1860,45 @@ A segunda opção é informar na coluna Crédito Vinculado o quanto de Adiantame
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura d88b7e044ca1 -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Tela: DCTFWeb de dezembro — saldo de retenção disponível após o adiantamento
+>
+> Em caixas vermelhas: a conta e o "Período de Apuração: 12/2021" (Categoria: Geral).
+>
+> `Retenção Lei 9.711/98: 10.000,00 - Adiantamento de Retenção: 7.000,00 = Disponível: 3.000,00`
+>
+> Abaixo, débitos apurados: 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO, PA 12/2021, 3.000,00.
+
 Caso o valor utilizado como Adiantamento de Retenção supere o total efetivamente retido no mês de dezembro, o sistema informará em quanto foi superado o limite e bloqueará a transmissão da DCTFWeb dezembro.
 
+<!-- figura 72bf65b5b1b5 -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Tela: DCTFWeb de dezembro — retenção disponível negativa
+>
+> Período de Apuração: 12/2021, Categoria: Geral. "Disponível" em caixa vermelha.
+>
+> `Retenção Lei 9.711/98: 5.000,00 - Adiantamento de Retenção: 7.000,00 = Disponível: -2.000,00`
+
 Ao tentar transmitir a DCTFWeb dezembro com o limite excedido, o sistema apresenta uma mensagem de erro, conforme tela abaixo:
+
+<!-- figura f21eba946704 -->
+
+> **[Figura, página 47, descrita em texto a partir da imagem]**
+>
+> Tela: Pendências de Validação — adiantamento de retenção maior que o crédito
+>
+> Declaração 12/2021, Geral. Situação da Validação: "Arquivo contém erros e avisos". Data/Hora Avaliação: 26/08/2021 03:47:28.
+>
+> | Campo | Tipo de Pendência | Descrição da Mensagem |
+> |---|---|---|
+> | A30.retLei9711 | Erro | A soma do valor da vinculação da retenção na declaração mensal de dezembro (0,00) e do adiantamento da retenção na declaração de anual de décimo terceiro (7.000,00) é superior ao valor do crédito disponível na declaração do mês de dezembro (5.000,00). Proceda à sua regularização. |
+>
+> Botão Voltar.
 
 Nesse caso, para conseguir transmitir a declaração de dezembro, será necessário retificar a DCTFWeb 13º Salário ou a EFD-Reinf de dezembro, a depender da origem do erro.
 
@@ -956,7 +1914,23 @@ Manual da DCTFWeb – janeiro/2025
 
 O crédito de Exclusão se refere aos tributos lançados de ofício, ou seja, origina-se do auto de infração ou notificação de lançamento lavrada por um Auditor-Fiscal da Receita Federal do Brasil. Tem por finalidade abater do saldo a pagar apurado na DCTFWeb os valores já lançados pela fiscalização da RFB. Dessa forma, após transmitir a declaração, o contribuinte não precisará editar o DARF a fim de descontar os tributos lançados de ofício, já que estes são cobrados por meio de processos administrativos específicos e de forma independente dos débitos confessados em declarações. Na DCTFWeb, a funcionalidade pode ser acessada, clicando-se em Créditos Vinculáveis→Créditos→Exclusão:
 
+<!-- figura 4437fef880aa -->
+
+> **[Figura, página 48, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Créditos Vinculáveis → Créditos → Exclusão
+>
+> "Créditos Vinculáveis" (caixa vermelha): **Créditos ▸** (caixa vermelha), Deduções ▸, Pagamento. Submenu: Exclusão, Suspensão, com seta para **Exclusão**.
+
 Em seguida, o sistema abre a tela com as opções de importar da RFB os dados da Exclusão , ou incluí-los manualmente :
+
+<!-- figura e2d9b066baa5 -->
+
+> **[Figura, página 48, descrita em texto a partir da imagem]**
+>
+> Tela: Exclusão — sem créditos
+>
+> Botões "Importar da RFB" e "Incluir". Declaração 10/2021, Geral. Aviso: "Nenhum crédito encontrado". Botão Voltar.
 
 Cabe destacar que, na hipótese de Exclusão de contribuições previdenciárias descontadas dos segurados ou patronais, o aproveitamento ocorrerá no Grupo de Tributos. Desse modo, a vinculação do crédito poderá ocorrer em qualquer dos débitos cujo código de receita integre o mesmo grupo. Caso se pretenda alterar a ordem padrão de aproveitamento, dentro do mesmo grupo, é necessário fazer o ajuste na Tabela de Vinculação, ou fazer a vinculação de forma individual e manual.
 
@@ -964,39 +1938,25 @@ Não podem ser objeto de exclusão os lançamentos de ofício relativos aos trib
 
 Manual da DCTFWeb – janeiro/2025
 
-VOLTAR AO SUMÁRIO Importar da RFB crédito de Exclusão
+VOLTAR AO SUMÁRIO 12.5.1. Importar da RFB crédito de Exclusão Ao clicar sobre o botão Importar da RFB ( ), o sistema pesquisa na base de dados da Receita Federal e retorna os valores lançados de ofício para o mesmo PA e código de receita objetos da apuração.
 
-12.5.1.
+Os créditos importados da RFB não são passíveis de edição. Caso o declarante não concorde com os valores importados, ou pretenda utilizar informações diferentes, pode realizar a inserção manual dos créditos.
 
-Ao clicar sobre o botão Importar da RFB ( ), o sistema pesquisa na base de dados da Receita Federal e retorna os valores lançados de ofício para o mesmo PA e código de receita objetos da apuração. Os créditos importados da RFB não são passíveis de edição. Caso o declarante não concorde com os valores importados, ou pretenda utilizar informações diferentes, pode realizar a inserção manual dos créditos.
+!
 
-Importar da RFB ( ) é a opção mais prática e segura, pois retorna as informações obtidas da base de dados da Receita Federal, dispensando a digitação no sistema DCTFWeb. Se o contribuinte declarante for órgão público estadual ou municipal vinculado a um Ente Federativo Responsável (EFR), ou o próprio EFR, a opção de importar da RFB não deve ser utilizada. Isso porque os lançamentos de ofício realizados pela auditoria fiscal da RFB são efetuados, geralmente, no CNPJ do EFR, sem relacionar precisamente quais inscrições no CNPJ foram auditadas. Nesse caso, se existir lançamento de ofício que deva ser vinculado aos débitos apurados no PA, o contribuinte precisa inserir os processos relacionados manualmente. Incluir manualmente crédito de Exclusão
+Importar da RFB ( ) é a opção mais prática e segura, pois retorna as informações obtidas da base de dados da Receita Federal, dispensando a digitação no sistema DCTFWeb.
 
-12.5.2.
+Se o contribuinte declarante for órgão público estadual ou municipal vinculado a um Ente Federativo Responsável (EFR), ou o próprio EFR, a opção de importar da RFB não deve ser utilizada. Isso porque os lançamentos de ofício realizados pela auditoria fiscal da RFB são efetuados, geralmente, no CNPJ do EFR, sem relacionar precisamente quais inscrições no CNPJ foram auditadas.
 
-Caso o declarante escolha a inclusão manual ou a importação não esteja disponível, o sistema abre uma tela para que sejam informados o número do processo administrativo do lançamento de ofício e outros dados, conforme tabela a seguir: Campo
+Nesse caso, se existir lançamento de ofício que deva ser vinculado aos débitos apurados no PA, o contribuinte precisa inserir os processos relacionados manualmente. 12.5.2. Incluir manualmente crédito de Exclusão Caso o declarante escolha a inclusão manual ou a importação não esteja disponível, o sistema abre uma tela para que sejam informados o número do processo administrativo do lançamento de ofício e outros dados, conforme tabela a seguir:
 
-Informação
-
-Número Processo
-
-Número do processo administrativo que culminou com o lançamento de ofício.
-
-Código de Receita
-
-Código do tributo que se está excluindo.
-
-Valor Lançado de Ofício
-
-Valor do tributo lançado de ofício.
-
-CNPJ Prestador
-
-CNPJ do prestador de serviço, se houver.
-
-CNO Obra
-
-CNO da obra de construção civil, se houver.
+| Campo | Informação |
+| --- | --- |
+| Número Processo | Número do processo administrativo que culminou com o lançamento de ofício. |
+| Código de Receita | Código do tributo que se está excluindo. |
+| Valor Lançado de Ofício | Valor do tributo lançado de ofício. |
+| CNPJ Prestador | CNPJ do prestador de serviço, se houver. |
+| CNO Obra | CNO da obra de construção civil, se houver. |
 
 49
 
@@ -1008,6 +1968,20 @@ Vincular Exclusão
 
 Incluídos os processos, resta ao declarante clicar em , para o sistema fazer as alocações. Caso prefira fazê-las individualmente, deve clicar em Vincular . Feita a vinculação, pode-se clicar em edição da DCTFWeb ou transmiti-la.
 
+<!-- figura dfa35ddb8da5 -->
+
+> **[Figura, página 50, descrita em texto a partir da imagem]**
+>
+> Tela: Exclusão com processo cadastrado
+>
+> Botões "Importar da RFB" e "Incluir". Declaração 10/2021, Geral.
+>
+> | Processo | Valor Lançado de Ofício | Saldo a Vincular | Serviços |
+> |---|---|---|---|
+> | 10232.123456/2018-80 | 3.000,00 | 0,00 (circulado) | vincular, excluir, editar |
+>
+> Botão Voltar.
+
 para prosseguir na
 
 VOLTAR AO SUMÁRIO 12.6. Suspensão Créditos Vinculáveis→Créditos→Suspensão
@@ -1018,7 +1992,32 @@ O crédito de Suspensão se refere a decisões judiciais ou administrativas que 
 
 Manual da DCTFWeb – janeiro/2025 O eSocial, a EFD-Reinf e o MIT enviam para a DCTFWeb todos os códigos de receita que tenham recebido informação de suspensão, com os respectivos valores suspensos. Entretanto a aplicação não faz a vinculação automática do crédito de Suspensão, diferentemente do que ocorre com os créditos de Salário-Família, Salário-Maternidade e Retenção Lei 9.711/98. Cabe ao contribuinte escolher se vai vincular ou não os créditos de Suspensão e em que momento o fará. Nesse sentido, a aplicação da DCTFWeb apenas habilita a vinculação dos créditos aos códigos de receita informados como suspensos nas escriturações digitais. O valor a ser vinculado também obedecerá ao limite informado no eSocial, na EFD-Reinf e no MIT para cada tributo. Para efetuar a vinculação, clica-se em Créditos Vinculáveis→Créditos→Suspensão.
 
+<!-- figura b1ebf39db81c -->
+
+> **[Figura, página 51, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Créditos Vinculáveis → Créditos → Suspensão
+>
+> "Créditos Vinculáveis" (caixa vermelha): **Créditos ▸** (caixa vermelha), Deduções ▸, Pagamento. Submenu: Exclusão, Suspensão, com seta para **Suspensão**.
+
 Na sequência, é aberta a tela de Suspensões e Depósitos. Nela estarão elencados os processos que foram importados das escriturações, os quais estarão precedidos de um cadeado .
+
+<!-- figura 7ff64ac388d4 -->
+
+> **[Figura, página 51, descrita em texto a partir da imagem]**
+>
+> Tela: Suspensões e Depósitos
+>
+> Botão "Incluir". Declaração 11/2021, Geral. Serviços: os processos "Com Depósito" têm os ícones de depósito ($), vincular e visualizar; os "Sem Depósito", vincular e visualizar.
+>
+> | Número do Processo | Tipo | Motivo | Autoria Ação | Indicador Depósito | Valor Suspenso | Saldo a Vincular |
+> |---|---|---|---|---|---|---|
+> | 0000368-…8401 | Judicial | Depósito judicial do montante integral | Próprio Contribuinte | Com Depósito | 30,00 | 30,00 |
+> | 0000742-…8401 | Judicial | Liminar em medida cautelar | Outros | Sem Depósito | 150,00 | 150,00 |
+> | 0024219-…6100 | Judicial | Sentença 1ª instância não transitada em julgado com efeito suspensivo | Próprio Contribuinte | Sem Depósito | 500,00 | 500,00 |
+> | 1152…/2018-81 | Administrativa | Depósito administrativo do montante integral | Próprio Contribuinte | Com Depósito | 150,00 | 150,00 |
+>
+> Botão Voltar.
 
 O cadeado significa também que não poderão ser alteradas na DCTFWeb as informações do processo. Caso seja constatado algum erro, será necessário retificar o eSocial, a EFD-Reinf ou o MIT, para que os dados corretos sejam recepcionados pela aplicação DCTFWeb. Para consultar as informações do processo, clica-se em visualizar .
 
@@ -1026,15 +2025,54 @@ O cadeado significa também que não poderão ser alteradas na DCTFWeb as inform
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura cbb785114725 -->
+
+> **[Figura, página 52, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Visualizar Suspensão"
+>
+> Tipo de Suspensão: Judicial (opções: Administrativa, Judicial); Número Processo: (dado de exemplo); Motivo Suspensão: "Depósito judicial do montante integral"; Autoria da Ação: Próprio Contribuinte (outra opção: Outros); Identificador de Depósito: Com depósito (outra: Sem depósito); Identificação de Vara Judicial: 07; UF Vara Judicial: Minas Gerais; Município Vara Judicial: Belo Horizonte; Data da Decisão: 02/01/2016.
+>
+> "Informe o Valor Suspenso para o(s) Código(s) de Receita selecionado(s)":
+>
+> | Código Receita | PA Débito | Débito Apurado | Valor Suspenso |
+> |---|---|---|---|
+> | 1200-01 - CP TERCEIROS - SEBRAE | 11/2021 | 100,00 | 30,00 |
+>
+> Anotação em vermelho sobre o Valor Suspenso: "Limite da Suspensão: não significa que já foi vinculado."
+
 Limite da Suspensão: não significa que já foi vinculado.
 
 Antes de efetuar a vinculação, é necessário observar se há informação de depósito no processo. Essa informação consta na coluna Indicador de Depósito.
+
+<!-- figura 108aebc03cb8 -->
+
+> **[Figura, página 52, descrita em texto a partir da imagem]**
+>
+> Tela: Suspensões — Indicador de Depósito e ícone de depósito
+>
+> Coluna "Indicador Depósito" e o ícone de depósito (seta com $) da 1ª linha em caixas vermelhas.
+>
+> | Número do Processo | Tipo | Motivo | Autoria Ação | Indicador Depósito | Valor Suspenso | Saldo a Vincular |
+> |---|---|---|---|---|---|---|
+> | 0000368-…8401 | Judicial | Depósito judicial do montante integral | Próprio Contribuinte | Com Depósito | 30,00 | 30,00 |
+> | 0000742-…8401 | Judicial | Liminar em medida cautelar | Outros | Sem Depósito | 150,00 | 150,00 |
+> | 0024219-…6100 | Judicial | Sentença 1ª instância não transitada em julgado com efeito suspensivo | Próprio Contribuinte | Sem Depósito | 500,00 | 500,00 |
+> | 1152…/2018-81 | Administrativa | Depósito administrativo do montante integral | Próprio Contribuinte | Com Depósito | 150,00 | 150,00 |
 
 VOLTAR AO SUMÁRIO 12.6.1.
 
 Incluir Depósitos
 
 Caso a suspensão da exigibilidade do débito tenha se dado com Depósito Judicial ou Extrajudicial à Ordem e à Disposição da Autoridade Judicial ou Administrativa Competente (DJE), deve-se primeiro clicar em e incluir os dados referentes ao depósito. Nesse caso, o usuário pode importar referidos dados diretamente dos sistemas da Receita Federal ou informá-los manualmente .
+
+<!-- figura d0d35ee660a5 -->
+
+> **[Figura, página 52, descrita em texto a partir da imagem]**
+>
+> Tela: Depósitos do processo suspenso — sem registros
+>
+> Botões "Importar da RFB" e "Incluir". Declaração 11/2021, Geral. "Número processo suspensão: (dado de exemplo)". Aviso: "Nenhum crédito encontrado". Botão Voltar.
 
 52
 
@@ -1050,9 +2088,33 @@ Incluir manualmente Depósitos
 
 Caso o declarante escolha a inclusão manual do depósito, o sistema abre uma tela para que seja selecionado o Código de Receita DJE. Ficam disponíveis para seleção apenas os códigos de depósitos compatíveis com os tributos suspensos a que se referem.
 
+<!-- figura 553b4bf39e78 -->
+
+> **[Figura, página 53, descrita em texto a partir da imagem]**
+>
+> Tela: "Incluir Depósito" — seleção do código de receita
+>
+> Número Processo: (dado de exemplo). "Minimizar seleção de Código da Receita". "Selecione o(s) Código(s) de Receita para deposito":
+>
+> - ☑ 2300 - CONTRIBUIÇÃO EMPRESA/EMPREGADOR - DEPÓSITO JUDICIAL
+>
+> Botão Selecionar.
+
 53
 
 Manual da DCTFWeb – janeiro/2025 Importante ressaltar que os códigos dos tributos depositados judicial ou administrativamente e os declarados espontaneamente em DCTFWeb não são os mesmos. Dessa forma, deve haver compatibilidade entre os dois códigos: o referente ao DJE e o informado na DCTFWeb. Exemplo: o código de receita 2226 – Contribuição Segurados – Depósito Judicial poderá ser utilizado para deduzir os códigos de receita da DCTFWeb: 1082-01 – CP Segurados – Empregados/Avulsos, ou 1099-01 – CP Segurados – Contribuintes Individuais – 11%, por exemplo. Entretanto este mesmo código 2226 não poderá ser utilizado para deduzir o código de receita da DCTFWeb: 1138-01 – CP Patronal – Empregados/Avulsos, ou o 1170-01 – CP Terceiros – Salário-Educação, por serem incompatíveis.
+
+<!-- figura ad25c4b1dec8 -->
+
+> **[Figura, página 54, descrita em texto a partir da imagem]**
+>
+> Tela: "Incluir Depósito" — dados do depósito
+>
+> Número Processo: (dado de exemplo). "Exibir seleção de Código da Receita". "Informe o Valor Principal para o(s) Código(s) de Receita selecionado(s)".
+>
+> Colunas: Código Receita; Número do depósito (em caixa vermelha); Período Apuração; CPF ou CNPJ depositante; Data Vencimento; Valor Principal; Valor Multa. Linha: 2300 - CONTRIBUIÇÃO EMPRESA/EMPREGADOR - DEPÓSITO JUDICIAL; número vazio; 11/2021; (dado de exemplo); data vazia; 0,00; 0,00.
+>
+> A barra horizontal está marcada como "Barra de rolagem". Botão Confirmar Inclusão.
 
 Barra de rolagem manual
 
@@ -1070,7 +2132,47 @@ Exemplo de identificação de DJE: 2358.280.00055123-9.
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 3a28ace1cf3b -->
+
+> **[Figura, página 55, descrita em texto a partir da imagem]**
+>
+> Modelo: DJE — Documento para Depósitos Judiciais ou Extrajudiciais
+>
+> Cabeçalho: Ministério da Fazenda — Secretaria da Receita Federal do Brasil — "Documento para Depósitos Judiciais ou Extrajudiciais à Ordem e à Disposição da Autoridade Judicial ou Administrativa Competente - DJE". CAIXA: "Pagável somente nas agências da Caixa Econômica Federal". Lateral: "Aprovado pela IN/RFB nº 736, de 2 de maio de 2007."
+>
+> Campos:
+> - 01 Identificação do depósito (em caixa vermelha)
+> - 02 Nome do contribuinte / telefone
+> - 03 Seção; 04 Vara; 05 Ação / classe
+> - 06 Autor
+> - 07 Réu
+> - 08 Base de cálculo; 09 Alíquota
+> - 10 Período de apuração
+> - 11 Número do CPF ou CNPJ do contribuinte
+> - 12 Código da receita
+> - 13 Número do processo
+> - 14 Nº de referência
+> - 15 Data de vencimento
+> - 16 Valor do principal
+> - 17 Valor da multa
+> - 18 Valor dos juros e/ou encargos D.L. 1.025/69 e/ou outros
+> - 19 Valor total
+> - 20 (campo livre)
+> - 21 Autenticação bancária
+
 Preenchidos os campos com as informações solicitadas, deve-se clicar em para concluir a operação. Assim, restará incluído o depósito, o que permitirá realizar a vinculação do crédito. Caso não haja mais depósitos a informar, basta clicar em . Há também opções de excluir ou editar o depósito incluído.
+
+<!-- figura 1d33c424a984 -->
+
+> **[Figura, página 55, descrita em texto a partir da imagem]**
+>
+> Tela: Depósitos incluídos no processo
+>
+> Botões "Importar da RFB" e "Incluir". Declaração 11/2021, Geral. "Número processo suspensão: (dado de exemplo)". Ícones de excluir e editar em caixa vermelha; seta no botão Voltar.
+>
+> | Identificação Depósito | Período de Apuração | CPF/CNPJ Depositante | Código Receita | Data Vencimento | Valor Principal | Valor Multa | Valor Juros | Valor Total |
+> |---|---|---|---|---|---|---|---|---|
+> | 1111.111.11111111-9 | 11/2021 | (dado de exemplo) | 2300 - CONTRIBUIÇÃO EMPRESA/EMPREGADOR - DEPÓSITO JUDICIAL | 20/12/2021 | 30,00 | 0,00 | 0,00 | 30,00 |
 
 Os DJE são efetuados na Caixa Econômica Federal, mediante DARF específico, conforme Lei nº 9.703, de 17 de novembro de 1998, e Decreto nº 2.850, de 27 de novembro de 1998. O modelo do DJE e as instruções de preenchimento foram aprovados pela IN SRF nº 421, de 10 de maio de 2004. Os códigos de receita DJE utilizados na DCTFWeb são aqueles atualmente previstos no Ato Declaratório Executivo (ADE) CODAC nº 24, de 13 de setembro de 2016. Portanto, a partir da obrigatoriedade da DCTFWeb, não devem ser usados outros códigos de receita DJE. VOLTAR AO SUMÁRIO
 
@@ -1082,6 +2184,21 @@ Vincular Suspensão
 
 Após a inclusão dos depósitos, passa-se à vinculação dos créditos de suspensão. Ressalta-se que, no caso de processos de suspensão sem indicação de depósito, os créditos podem ser vinculados na DCTFWeb sem necessidade de passar pela etapa descrita na seção anterior (Incluir Depósitos). A maneira mais fácil de se vincular os créditos de Suspensão é clicar em Aplicar Vinculação Automática: . Todos os processos serão automaticamente vinculados, exceto aqueles que necessitem de informação de depósito ou que tenham sido enviados pelas apurações com valor 0,00 (zero) no campo “Valor Suspenso”. Pode-se também vincular manualmente os créditos, conforme instruções a seguir.
 
+<!-- figura 0c01eea5cc73 -->
+
+> **[Figura, página 56, descrita em texto a partir da imagem]**
+>
+> Tela: Suspensões — vincular processo ou aplicar vinculação automática
+>
+> Em caixas vermelhas: menu "Aplicar Vinculação Automática", o botão "+" da 1ª linha, a coluna "Indicador Depósito" e o ícone de vincular da 1ª linha.
+>
+> | Número do Processo | Tipo | Motivo | Autoria Ação | Indicador Depósito | Valor Suspenso | Saldo a Vincular |
+> |---|---|---|---|---|---|---|
+> | 0000368-…8401 | Judicial | Depósito judicial do montante integral | Próprio Contribuinte | Com Depósito | 30,00 | 30,00 |
+> | 0000742-…8401 | Judicial | Liminar em medida cautelar | Outros | Sem Depósito | 150,00 | 150,00 |
+> | 0024219-…6100 | Judicial | Sentença 1ª instância não transitada em julgado com efeito suspensivo | Próprio Contribuinte | Sem Depósito | 500,00 | 500,00 |
+> | 1152…/2018-81 | Administrativa | Depósito administrativo do montante integral | Próprio Contribuinte | Com Depósito | 150,00 | 150,00 |
+
 12.6.2.1.
 
 Vincular manualmente processo com depósito
@@ -1092,7 +2209,35 @@ Ao se clicar em vincular , no caso de processo com indicação de depósito, o s
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura c066f4f853ff -->
+
+> **[Figura, página 57, descrita em texto a partir da imagem]**
+>
+> Tela: Processo com depósito expandido
+>
+> Processo 0000368-…8401 (Judicial, "Depósito judicial do montante integral", Próprio Contribuinte, **Com Depósito** em caixa vermelha, suspenso 30,00, saldo a vincular 30,00), botão "−" e ícone de vincular destacados. No depósito, ícone de vincular destacado com seta.
+>
+> | Identificação Depósito | Período de Apuração | Código de Receita | Data Vencimento | Valor Principal | Valor Multa | Valor Juros | Valor Total | Valor utilizado do depósito |
+> |---|---|---|---|---|---|---|---|---|
+> | 1111.111.11111111-9 | 11/2021 | 2300-CONTRIBUIÇÃO EMPRESA/EMPREGADOR - DEPÓSITO JUDICIAL | 20/12/2021 | 30,00 | 0,00 | 0,00 | 30,00 | 0,00 |
+
 O sistema abre uma nova tabela, agora com as informações dos tributos suspensos, relativos ao depósito informado. Nela são exibidos o débito apurado, valor suspenso e saldo a pagar por tributo.
+
+<!-- figura bd14e612830c -->
+
+> **[Figura, página 57, descrita em texto a partir da imagem]**
+>
+> Tela: Depósito expandido, antes de vincular
+>
+> Destaques: "Saldo a Pagar", crédito vinculado 0,00 (circulado) e ícone de vincular (com seta).
+>
+> | Identificação Depósito | Período de Apuração | Código de Receita | Data Vencimento | Valor Principal | Valor Multa | Valor Juros | Valor Total | Valor utilizado do depósito |
+> |---|---|---|---|---|---|---|---|---|
+> | 1111.111.11111111-9 | 11/2021 | 2300-CONTRIBUIÇÃO EMPRESA/EMPREGADOR - DEPÓSITO JUDICIAL | 20/12/2021 | 30,00 | 0,00 | 0,00 | 30,00 | 0,00 |
+>
+> | Código da Receita | PA Débito | Débito Apurado | Valor Suspenso | Saldo a Pagar | Crédito Vinculado |
+> |---|---|---|---|---|---|
+> | 1138-01-CP PATRONAL - EMPREGADOS/AVULSOS | 11/2021 | 5.000,00 | 30,00 | 5.000,00 | 0,00 |
 
 Na coluna Crédito Vinculado, deve ser digitado o valor que se deseja vincular, obedecendo ao limite constante nas colunas Débito Apurado e Valor Suspenso. Após, clica-se em vincular para concretizar a operação. Se a coluna Saldo a Pagar estiver com valor zerado, não será possível realizar a vinculação do crédito de Suspensão. A ausência ou redução do saldo a pagar pode ser decorrente da vinculação automática de outros tipos de créditos ao tributo suspenso. Nesse caso, é necessário primeiro desvincular os outros créditos para se vincular a Suspensão, ou utilizar a opção Aplicar Vinculação Automática, após a inserção dos dados da Suspensão/DJE. No exemplo, preencheu-se o campo Crédito Vinculado com o valor de R$30,00. Dessa forma, foi totalmente vinculada a Suspensão referente ao primeiro processo.
 
@@ -1100,11 +2245,39 @@ Na coluna Crédito Vinculado, deve ser digitado o valor que se deseja vincular, 
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 6c239b82d8e8 -->
+
+> **[Figura, página 58, descrita em texto a partir da imagem]**
+>
+> Tela: Depósito expandido, depois de vincular
+>
+> Circulados: "Valor utilizado do depósito" 30,00 e "Crédito Vinculado" 30,00. O ícone agora é o de desvincular.
+>
+> | Identificação Depósito | Período de Apuração | Código de Receita | Data Vencimento | Valor Principal | Valor Multa | Valor Juros | Valor Total | Valor utilizado do depósito |
+> |---|---|---|---|---|---|---|---|---|
+> | 1111.111.11111111-9 | 11/2021 | 2300-CONTRIBUIÇÃO EMPRESA/EMPREGADOR - DEPÓSITO JUDICIAL | 20/12/2021 | 30,00 | 0,00 | 0,00 | 30,00 | 30,00 |
+>
+> | Código da Receita | PA Débito | Débito Apurado | Valor Suspenso | Saldo a Pagar | Crédito Vinculado |
+> |---|---|---|---|---|---|
+> | 1138-01-CP PATRONAL - EMPREGADOS/AVULSOS | 11/2021 | 5.000,00 | 30,00 | 4.970,00 | 30,00 |
+
 12.6.2.2.
 
 Vincular manualmente processo sem depósito
 
 No caso de processo sem indicação de depósito, pode-se clicar em vincular para a aplicação abrir diretamente a tabela com os códigos de receita dos tributos suspensos, na qual há um campo para informar a quantia a ser vinculada. Assim, digitado o valor no campo Crédito Vinculado, resta clicar no botão , para efetivar a operação.
+
+<!-- figura a95d1b41cd9c -->
+
+> **[Figura, página 58, descrita em texto a partir da imagem]**
+>
+> Tela: Suspensão sem depósito — vinculação
+>
+> Processo 0000368-…8401 (Com Depósito, suspenso 30,00, saldo a vincular 0,00). Processo 0000742-…8401 (Judicial, Liminar em medida cautelar, Outros, **Sem Depósito** em caixa vermelha, suspenso 150,00, saldo 150,00) expandido, com ícone de vincular destacado.
+>
+> | Código da Receita | PA Débito | Débito Apurado | Valor Suspenso | Saldo a Pagar | Crédito Vinculado |
+> |---|---|---|---|---|---|
+> | 1170-01-CP TERCEIROS - SALÁRIO EDUCAÇÃO | 11/2021 | 500,00 | 150,00 | 500,00 | 0,00 (circulado) |
 
 VOLTAR AO SUMÁRIO 12.6.3.
 
@@ -1118,7 +2291,31 @@ Manual da DCTFWeb – janeiro/2025
 
 A regra é que os processos de suspensão sejam informados primeiramente na escrituração e depois sejam recepcionados pela DCTFWeb com o envio dos eventos de fechamento.
 
+<!-- figura d882454bca5b -->
+
+> **[Figura, página 59, descrita em texto a partir da imagem]**
+>
+> Tela: Suspensões e Depósitos — botão "Incluir"
+>
+> Botão "Incluir" apontado por seta. Declaração 11/2021, Geral. Uma linha: 0000368-…8401, Judicial, Depósito judicial do montante integral, Próprio Contribuinte, Com Depósito, suspenso 30,00, saldo a vincular 0,00.
+
 Na tela seguinte, a aplicação permite a inclusão dos dados relativos ao processo. Deve-se primeiramente informar se a suspensão é administrativa ou judicial, pois as demais informações solicitadas variarão de acordo com essa opção. Ressalta-se que, no caso de suspensão judicial, o número do processo deve conter 20 dígitos, conforme determina a Resolução nº 65/2008, do Conselho Nacional de Justiça - CNJ. Deve-se informar sempre o número do processo original (não informar nº da Apelação, do Recurso, do Agravo etc.).
+
+<!-- figura 31ba46732b91 -->
+
+> **[Figura, página 59, descrita em texto a partir da imagem]**
+>
+> Tela: "Incluir Suspensão" — número do processo e seleção de códigos
+>
+> Campos: Tipo de Suspensão (Administrativa / Judicial; marcado Judicial); Número Processo (dado de exemplo) + botão OK; Motivo Suspensão (lista); Autoria da Ação (Próprio Contribuinte / Outros); Identificador de Depósito (Com depósito / Sem depósito); Identificação de Vara Judicial; UF Vara Judicial; Município Vara Judicial; Data da Decisão. "Minimizar seleção de Código da Receita".
+>
+> "Selecione o(s) Código(s) de Receita para suspensão" (caixas de marcar em vermelho):
+>
+> | Código da Receita | CNO | CNPJ Prestador Serviço | PA Débito | Débito Apurado |
+> |---|---|---|---|---|
+> | 1141-01 - CP PATRONAL - ADICIONAL GILRAT | | | 11/2021 | 1.100,00 |
+> | 1141-05 - CP PATRONAL - ADICIONAL GILRAT COOP DE PRODUÇÃO | | | 11/2021 | 1.200,00 |
+> | 1141-06 - CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 | 00.000.12345/51 | 00.000.123/0001-03 | 11/2021 | 25.000,00 |
 
 No exemplo, a aplicação habilitou a seleção dos códigos de receita 1141-01, 1141-05 e 1141-06. O primeiro, 1141-01, refere-se a Contribuição Previdenciária Patronal – Adicional GILRAT, cujo débito de R$1.100,00 foi recebido do eSocial. O último, 1141-06, refere-se a Contribuição Previdenciária Patronal – Adicional Retenção Lei 9.711/98, cujo débito de R$25.000,00 foi recebido da EFD-Reinf.
 
@@ -1128,7 +2325,38 @@ Manual da DCTFWeb – janeiro/2025
 
 Preenchidos os campos e selecionados os códigos de receita, o sistema habilita a edição do campo Valor Suspenso, para que seja informada a quantia suspensa relativa a cada tributo abrangido pelo processo. Por fim, clicase em .
 
+<!-- figura 5aa68a9fa173 -->
+
+> **[Figura, página 60, descrita em texto a partir da imagem]**
+>
+> Tela: "Incluir Suspensão" preenchida
+>
+> Tipo de Suspensão: Judicial; Número Processo: (dado de exemplo); Motivo Suspensão: "Liminar em medida cautelar"; Autoria da Ação: Próprio Contribuinte; Identificador de Depósito: Sem depósito; Identificação de Vara Judicial: 07; UF: Minas Gerais; Município: Belo Horizonte; Data da Decisão: 10/07/2019. "Exibir seleção de Código da Receita".
+>
+> "Informe o Valor Suspenso para o(s) Código(s) de Receita selecionado(s)":
+>
+> | Código Receita | CNO | CNPJ Prestador Serviço | PA Débito | Débito Apurado | Valor Suspenso |
+> |---|---|---|---|---|---|
+> | 1141-01 - CP PATRONAL - ADICIONAL GILRAT | | | 11/2021 | 1.100,00 | 200,00 (circulado) |
+> | 1141-06 - CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 | 00.000.12345/51 | 00.000.123/0001-03 | 11/2021 | 25.000,00 | 1.000,00 (circulado) |
+>
+> Botão "Confirmar Inclusão" (com seta).
+
 Incluído o processo, o próximo passo é efetuar a vinculação. Assim, primeiramente, deve-se observar se o processo possui indicação de depósito. Caso positivo, segue-se o trâmite descrito na seção Incluir Depósitos. Se não houver depósito, passa-se diretamente à vinculação do crédito, conforme abordado na seção Vincular Suspensão.
+
+<!-- figura 8da07686ef1a -->
+
+> **[Figura, página 60, descrita em texto a partir da imagem]**
+>
+> Tela: Suspensões e Depósitos — suspensão recém-incluída
+>
+> Declaração 11/2021, Geral. A linha nova (0007238) está em caixa vermelha e tem ícones de vincular, excluir e editar.
+>
+> | Número do Processo | Tipo | Motivo | Autoria Ação | Indicador Depósito | Valor Suspenso | Saldo a Vincular |
+> |---|---|---|---|---|---|---|
+> | 0000368-…8401 | Judicial | Depósito judicial do montante integral | Próprio Contribuinte | Com Depósito | 30,00 | 0,00 |
+> | 0000742-…8401 | Judicial | Liminar em medida cautelar | Outros | Sem Depósito | 150,00 | 150,00 |
+> | 0007238-…3400 | Judicial | Liminar em medida cautelar | Próprio Contribuinte | Sem Depósito | 1.200,00 | 1.200,00 |
 
 Percebe-se que o processo incluído manualmente não vem precedido do cadeado , símbolo que identifica os processos importados do eSocial, da EFD-Reinf ou do MIT. Além disso, na suspensão incluída manualmente, a aplicação permite excluir ou editar o processo, o que não ocorre com aqueles originados das escriturações digitais. em voltar
 
@@ -1138,17 +2366,59 @@ Após vincular os créditos de Suspensão, o declarante pode clicar para prosseg
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura d31e1d14d0af -->
+
+> **[Figura, página 61, descrita em texto a partir da imagem]**
+>
+> Tela: Coluna "Saldo a Vincular" zerada nas suspensões
+>
+> Coluna "Saldo a Vincular" em caixa vermelha.
+>
+> | Indicador Depósito | Valor Suspenso | Saldo a Vincular | Serviços |
+> |---|---|---|---|
+> | Com Depósito | 30,00 | 0,00 | depósito, vincular, visualizar |
+> | Sem Depósito | 150,00 | 0,00 | vincular, visualizar |
+> | Sem Depósito | 1.200,00 | 0,00 | vincular, excluir, editar |
+
 VOLTAR AO SUMÁRIO 12.6.4.
 
 Suspensão recebida pela DCTFWeb com valor zero
 
 Há situações em que o valor passível de suspensão é recebido com valor zero, por não ter sido calculado pela escrituração digital. Isso ocorre, por exemplo, quando há mais de uma decisão judicial/administrativa com influência no cálculo do valor devido de um mesmo débito e numa mesma escrituração. Nessas situações, o contribuinte deverá informar na DCTFWeb o valor do débito efetivamente suspenso em relação a cada um dos processos. Os demais dados do processo, como número, data de decisão e tipo de suspensão, por exemplo, serão enviados normalmente pela escrituração.
 
+<!-- figura 45d2776f81c5 -->
+
+> **[Figura, página 61, descrita em texto a partir da imagem]**
+>
+> Tela: Suspensão com valor suspenso recebido zerado
+>
+> Declaração 10/2021, Geral. "Valor Suspenso" 0,00 circulado; ícone de editar em caixa vermelha com seta. Botão Voltar.
+>
+> | Número do Processo | Tipo | Motivo | Autoria Ação | Indicador Depósito | Valor Suspenso | Saldo a Vincular |
+> |---|---|---|---|---|---|---|
+> | 0000368-…8401 | Judicial | Depósito judicial do montante integral | Próprio Contribuinte | Com Depósito | 0,00 | 0,00 |
+
 Para informar o valor passível de suspensão, primeiramente se clica em Alterar Valor Suspenso , na tela de Suspensões e Depósitos. Na sequência, abre-se outra tela na qual é possível inserir o valor suspenso por código de receita, conforme a seguir:
 
 61
 
 Manual da DCTFWeb – janeiro/2025
+
+<!-- figura 66cee36f049e -->
+
+> **[Figura, página 62, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Alterar Valor Suspenso Recebido Zerado"
+>
+> Tipo de Suspensão: Judicial; Número Processo: (dado de exemplo); Motivo: Depósito judicial do montante integral; Autoria: Próprio Contribuinte; Identificador de Depósito: Com depósito; Vara Judicial: 07; UF: Minas Gerais; Município: Belo Horizonte; Data da Decisão: 02/01/2016 (todos bloqueados).
+>
+> "Informe o Valor Suspenso para o(s) Código(s) de Receita selecionado(s)":
+>
+> | Código Receita | PA Débito | Débito Apurado | Valor Suspenso |
+> |---|---|---|---|
+> | 1646-01 - CP PATRONAL - GILRAT AJUSTADO | 10/2021 | 3.500,00 | 0,00 (editável, circulado) |
+>
+> Botão Confirmar Alteração.
 
 Percebe-se que o débito apurado é recebido da escrituração e não pode ser alterado na DCTFWeb. Após a informação do valor suspenso, os demais procedimentos para vinculação da suspensão seguem as regras comentadas neste manual. VOLTAR AO SUMÁRIO 12.7. Parcelamento Créditos Vinculáveis→Créditos→Parcelamento
 
@@ -1162,7 +2432,23 @@ Manual da DCTFWeb – janeiro/2025
 
 O acesso à funcionalidade é feito clicando-se em Créditos Vinculáveis→Créditos→Parcelamento:
 
+<!-- figura 21f6889b0fdb -->
+
+> **[Figura, página 63, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Créditos Vinculáveis → Créditos → Parcelamento
+>
+> "Créditos Vinculáveis" (caixa vermelha): **Créditos ▸** (caixa vermelha), Deduções ▸, Pagamento. Submenu: Compensação, Exclusão, Parcelamento, Suspensão, com seta para **Parcelamento**.
+
 Em seguida, o sistema abre a tela com as opções de importar da RFB os dados do Parcelamento , ou incluí-los manualmente :
+
+<!-- figura 15d002bd2f14 -->
+
+> **[Figura, página 63, descrita em texto a partir da imagem]**
+>
+> Tela: Parcelamento — sem créditos
+>
+> Botões "Importar da RFB" e "Incluir". Declaração 03/2017, Geral. Aviso: "Nenhum crédito encontrado". Botão Voltar.
 
 VOLTAR AO SUMÁRIO 12.7.1.
 
@@ -1198,6 +2484,20 @@ Vincular Parcelamento
 
 Incluídos os processos, resta ao declarante clicar em , para o sistema fazer as alocações. Caso prefira fazê-las individualmente, deve clicar em Vincular . Feita a vinculação, pode-se clicar em edição da DCTFWeb ou transmiti-la.
 
+<!-- figura 5f744fdbcc84 -->
+
+> **[Figura, página 64, descrita em texto a partir da imagem]**
+>
+> Tela: Parcelamento com processo
+>
+> Botões "Importar da RFB" e "Incluir". Declaração 03/2017, Geral.
+>
+> | Processo | Valor Parcelado | Saldo a Vincular | Serviços |
+> |---|---|---|---|
+> | 10120.123456/9155 | 10.000,00 | 0,00 (circulado) | vincular, excluir, editar |
+>
+> Botão Voltar (em caixa vermelha).
+
 para prosseguir na
 
 VOLTAR AO SUMÁRIO 12.8. Compensação Créditos Vinculáveis→Créditos→Compensação
@@ -1214,13 +2514,43 @@ O saldo a pagar exibido na DCTFWeb não será alterado após a transmissão da D
 
 Manual da DCTFWeb – janeiro/2025 se em Créditos Vinculáveis→Créditos→Compensação:
 
+<!-- figura b53f6dfd4f06 -->
+
+> **[Figura, página 66, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Créditos Vinculáveis → Créditos → Compensação
+>
+> "Créditos Vinculáveis" (caixa vermelha): **Créditos ▸** (caixa vermelha), Deduções ▸, Pagamento. Submenu: Compensação, Exclusão, Parcelamento, Suspensão, com seta para **Compensação**.
+
 Em seguida, o sistema abre a tela com as opções de importar da RFB os dados da Compensação , ou incluí-los manualmente :
+
+<!-- figura 97b33f1acb67 -->
+
+> **[Figura, página 66, descrita em texto a partir da imagem]**
+>
+> Tela: Compensação — sem créditos
+>
+> Botões "Importar da RFB" e "Incluir". Declaração 03/2017, Geral. Aviso: "Nenhum crédito encontrado". Botão Voltar.
 
 12.8.1.
 
 Importar da RFB Compensação
 
 Ao clicar sobre o botão Importar da RFB ( ), o sistema pesquisa na base de dados da Receita Federal se há entre os débitos apurados algum que tenha sido compensado. Caso positivo, a aplicação retorna o código de receita e a quantia compensada referentes ao período de apuração da declaração. Para visualizar o detalhamento dos débitos compensados, clica-se no botão com sinal “+”:
+
+<!-- figura f113197e19f4 -->
+
+> **[Figura, página 66, descrita em texto a partir da imagem]**
+>
+> Tela: Compensação com DComp
+>
+> Botões "Importar da RFB" e "Incluir". Declaração 10/2021, Geral. O botão "+" da linha está em caixa vermelha.
+>
+> | Número | Formalização do Pedido | Valor Compensado | Saldo a Vincular | Serviços |
+> |---|---|---|---|---|
+> | 25123.45678.201820.1.3.19-7339 | DComp | 119.029,86 | 119.029,86 | vincular, excluir, visualizar |
+>
+> Botão Voltar.
 
 Os créditos importados da RFB não são passíveis de edição. Caso o declarante não concorde com os valores importados, ou pretenda utilizar
 
@@ -1233,6 +2563,29 @@ Importar da RFB ( ) é a opção mais prática e segura, pois retorna as informa
 Incluir manualmente Compensação
 
 Caso o declarante escolha a inclusão manual, o sistema abre uma tela para que seja informado o número do processo administrativo ou da DComp. Após, passa-se à escolha dos códigos de receita e respectivos valores compensados.
+
+<!-- figura 8d135d57c53f -->
+
+> **[Figura, página 67, descrita em texto a partir da imagem]**
+>
+> Tela: "Incluir Compensação" — seleção dos códigos de receita
+>
+> Filtros nas colunas: botões Filtrar e Limpar; Grupo (lista); Código Receita; CNO; CNPJ Prest./Incorp./SCP; CNPJ Débito; Município Débito; PA Débito (lista).
+>
+> | Código da Receita | CNPJ Prest./Incorp./SCP | CNPJ Débito | Município Débito | PA Débito |
+> |---|---|---|---|---|
+> | 0561-07 - IRRF - RD TRB ASSAL PAÍS/AUS NO EXT A SERV PAÍS | | | | 04/2025 |
+> | 0588-06 - IRRF - REND DO TABALHO SEM VÍNCULO EMPREGATÍCIO | | | | 04/2025 |
+> | 0610-01 - IRRF - TRANS INTER CARG-PG PJ-PF RESID PARAGUAI | | | | 04/2025 |
+> | 0691-03 - PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS | | | | 04/2025 |
+> | 0776-03 - COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS | | | | 04/2025 |
+> | 1097-05 - IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE | | (dado de exemplo) | Salvador | 04/2025 |
+> | 1099-01 - CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | | | | 04/2025 |
+> | 1138-04 - CP PATRONAL - CONTRIBUINTES INDIVIDUAIS | | | | 04/2025 |
+> | 1141-01 - CP PATRONAL - ADICIONAL GILRAT | | | | 04/2025 |
+> | 1162-01 - CP PATRONAL - RETENÇÃO LEI 9.711/98 | (dado de exemplo) | | | 04/2025 |
+>
+> Paginação 1 2 3. Botão Selecionar.
 
 Campo
 
@@ -1264,6 +2617,18 @@ Vincular Compensação
 
 Incluídas as informações, resta ao declarante clicar em , para o sistema fazer as alocações. Caso prefira fazê-las individualmente, deve clicar em Vincular . Feita a vinculação, pode-se clicar em edição da DCTFWeb ou transmiti-la.
 
+<!-- figura 290043be5ef2 -->
+
+> **[Figura, página 68, descrita em texto a partir da imagem]**
+>
+> Tela: Compensação vinculada (saldo a vincular zerado)
+>
+> Declaração 10/2021, Geral. Botões "Importar da RFB", "Incluir", "Voltar".
+>
+> | Número | Formalização do Pedido | Valor Compensado | Saldo a Vincular | Serviços |
+> |---|---|---|---|---|
+> | 39965.12345.123456.1.3.16-7899 | DComp | 300,00 | 0,00 (circulado) | vincular, excluir, editar |
+
 12.8.4.
 
 para prosseguir na
@@ -1272,13 +2637,76 @@ Abater DComp
 
 A função Abater Dcomp possibilita a emissão de DARF com abatimento das DComp enviadas pelo PERDCOMPWeb, sem que seja necessária a retificação da DCTFWeb para incluir o crédito de compensação. Fica disponível apenas nas declarações do tipo Ativa, ou seja, que já tenham sido entregues e estejam válidas.
 
+<!-- figura 401ea669e58c -->
+
+> **[Figura, página 68, descrita em texto a partir da imagem]**
+>
+> Tela: Edição da declaração — botão "Abater DComp"
+>
+> Declaração 03/2020, Geral. "Abater DComp" em caixa vermelha com seta.
+>
+> | Tributos/Códigos de Receita | Débito Apurado | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | 85.870,79 | 1.000,00 | 2.000,00 | 150,00 | 82.720,79 (marcado) |
+>
+> Link "Editar DARF". Botões: Abater Pagamentos Anteriores, Abater DComp, Emitir DARF. Paginação 1 2.
+
 O sistema busca na base de dados da RFB as DComps transmitidas e ativas que contenham débitos com os mesmos códigos de receita e período de apuração da DCTFWeb.
 
 68
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 1d58f744f1c9 -->
+
+> **[Figura, página 69, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Abater DComp"
+>
+> "Selecione a(s) DComp(s) para abatimento."
+>
+> | Abater | Data Transmissão | Número do DComp | Valor Disponível |
+> |---|---|---|---|
+> | ☑ | 20/04/2020 | 25962.12345.202003.1.3.19-7339 | 3.408,25 |
+>
+> Botões: Confirmar (em caixa vermelha), Cancelar. Seta na caixa marcada.
+
+<!-- figura 5ddff7d80fe9 -->
+
+> **[Figura, página 69, descrita em texto a partir da imagem]**
+>
+> Texto: Resultado do "Abater DComp" e 12.9 Pagamento
+>
+> (Topo: fim da janela "Abater DComp" — DComp de 20/04/2020, 25962.12345.202003.1.3.19-7339, 3.408,25, marcada; botões Confirmar e Cancelar.)
+>
+> "Após selecionar a DComp e confirmar, os valores abatidos são exibidos na coluna Compensação. O passo seguinte é emitir o DARF."
+>
+> | Tributos/Códigos de Receita | Débito Apurado | Outros Créditos: Compensação (em caixa vermelha) | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | 85.870,79 | 3.408,25 | 1.000,00 | 2.000,00 | 150,00 | 79.312,54 (marcado) |
+>
+> > **Atenção (caixa azul):** Abater DComp não grava os créditos na DCTFWeb, por não retificar a declaração. Dessa forma, ao sair e acessar de novo a DCTFWeb, o saldo a pagar volta ao valor que estava na declaração no momento de sua entrega.
+>
+> **12.9. Pagamento**
+> *Créditos Vinculáveis→Pagamento*
+>
+> "A opção Pagamento permite a inclusão de créditos decorrentes de pagamentos relativos ao período de apuração da DCTFWeb. Serve para facilitar a emissão de DARF, abatendo os valores já pagos. Fica disponível na declaração que esteja na situação “em andamento”."
+>
+> > **Atenção (caixa azul):** Não é necessário retificar a DCTFWeb apenas para informar que um débito foi pago. A funcionalidade serve somente para facilitar a emissão do DARF, já descontado dos valores pagos anteriormente.
+
 Após selecionar a DComp e confirmar, os valores abatidos são exibidos na coluna Compensação. O passo seguinte é emitir o DARF.
+
+<!-- figura b09f19934fc4 -->
+
+> **[Figura, página 69, descrita em texto a partir da imagem]**
+>
+> Tela: Valores da DComp abatidos na coluna Compensação
+>
+> | Tributos/Códigos de Receita | Débito Apurado | Outros Créditos: Compensação (em caixa vermelha) | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | 85.870,79 | 3.408,25 | 1.000,00 | 2.000,00 | 150,00 | 79.312,54 (marcado) |
+>
+> Botões: Abater Pagamentos Anteriores, Abater DComp, Emitir DARF. Link "Editar DARF".
 
 Abater DComp não grava os créditos na DCTFWeb, por não retificar a declaração. Dessa forma, ao sair e acessar de novo a DCTFWeb, o saldo a pagar volta ao valor que estava na declaração no momento de sua entrega.
 
@@ -1294,7 +2722,23 @@ Manual da DCTFWeb – janeiro/2025
 
 O acesso à funcionalidade é feito clicando-se em Créditos Vinculáveis→Pagamento:
 
+<!-- figura 284815bae2c2 -->
+
+> **[Figura, página 70, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Créditos Vinculáveis → Pagamento
+>
+> "Créditos Vinculáveis" (caixa vermelha): Créditos ▸, Deduções ▸, **Pagamento** (caixa vermelha).
+
 Em seguida, o sistema abre a tela com duas opções de importação: 1) importar da RFB todos os dados relativos ao documento de arrecadação ; ou 2) importar os dados da RFB após informar o número do documento de arrecadação :
+
+<!-- figura 60a9727f5278 -->
+
+> **[Figura, página 70, descrita em texto a partir da imagem]**
+>
+> Tela: Guias de Pagamento — sem créditos
+>
+> Botões "Importar da RFB" e "Importar da RFB por número". Declaração 02/2020, Geral. Aviso: "Nenhum crédito encontrado". Botão Voltar.
 
 12.9.1.
 
@@ -1302,11 +2746,37 @@ Importar da RFB Documento de Arrecadação
 
 Ao clicar em Importar da RFB ( ), o sistema pesquisa na base de dados da Receita Federal se há documentos de arrecadação pagos (não apenas emitidos) relativos aos débitos apurados. Caso positivo, a aplicação retorna os DARFs pagos.
 
+<!-- figura e5c85ef48338 -->
+
+> **[Figura, página 70, descrita em texto a partir da imagem]**
+>
+> Tela: Guias de Pagamento importadas
+>
+> Declaração 02/2020, Geral. Botões "Importar da RFB", "Importar da RFB por número", "Voltar".
+>
+> | Número da Guia | Data Vencimento | Data Pagamento | Código de Receita | Valor Principal | Valor Multa | Valor Juros | Valor Total | Saldo a Vincular | Serviços |
+> |---|---|---|---|---|---|---|---|---|---|
+> | 07.16.12345.3161937-0 | 20/03/2020 | 20/03/2020 | 1410 - CONTRIB PREVIDENCIÁRIA - PAGAMENTO UNIFICADO | 211.814,18 | 0,00 | 0,00 | 18.613,09 | 18.613,09 (circulado) | vincular, excluir |
+
 Após importar o DARF, deve-se vinculá-lo, a fim de abater os débitos na declaração. A maneira mais fácil de fazer isso é clicar em Aplicar Vinculação Automática: . Todos os códigos de receita serão automaticamente vinculados aos respectivos débitos na DCTFWeb. Os valores
 
 70
 
 Manual da DCTFWeb – janeiro/2025 aproveitados são exibidos na coluna Pagamentos.
+
+<!-- figura af531e43e2bf -->
+
+> **[Figura, página 71, descrita em texto a partir da imagem]**
+>
+> Tela: Pagamentos vinculados aos débitos
+>
+> Coluna "Pagamentos" em caixa vermelha.
+>
+> | Tributos/Códigos de Receita | Débito Apurado | Salário-Família | Salário-Maternidade | Pagamentos | Saldo a Pagar |
+> |---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | 26.799,00 | 500,00 | 2.000,00 | 18.613,09 | 5.685,91 |
+>
+> "Exibir Resumo da Situação". Botões: Transmitir, Voltar.
 
 Pode-se também vincular manualmente os créditos. Para mais detalhes, consulte o item Vincular e Desvincular manualmente. A vinculação somente ocorre quando débitos e créditos forem do mesmo período de apuração, código de receita, CNO (se houver), e CNPJ Prest./Incorp./SCP (se houver), CNPJ do Débito (se houver) e Município do débito (se houver). Existindo mais de um DARF para o mesmo tributo, a vinculação ocorrerá da data de recolhimento mais antiga até a mais recente.
 
@@ -1318,11 +2788,33 @@ Importar da RFB por número do Documento de Arrecadação
 
 Pode acontecer de o sistema DCTFWeb não retornar algum DARF pago, ao se tentar importar da RFB conforme descrito na seção anterior. Isso ocorre, por exemplo, com DARF pago recentemente. Nesse caso, o declarante deve acionar a opção Importar da RFB por número: .
 
+<!-- figura 3a49bc61bb88 -->
+
+> **[Figura, página 71, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Importar Guia de Pagamento por número"
+>
+> "Caso possua Guia de Pagamento não exibida pelo sistema (ex. Guia paga recentemente) digite o(s) número(s) do(s) documento(s) para efetuar a importação."
+>
+> Campo "Informe o número da Guia para importação" + botão Incluir. Tabela: Número = 07.16.12345.0043102-0 (ícone excluir). Botão Importar.
+
 Na sequência, deve-se inserir o número do DARF/DAE (Número do
 
 71
 
 Manual da DCTFWeb – janeiro/2025 Documento) e clicar em Incluir. A partir daí, fica visível o número do documento de arrecadação incluído. Por fim, clica-se em Importar ( ). Dessa forma, a aplicação importará do banco de dados de pagamentos da RFB o DARF informado pelo declarante. Depois deverá ser feita a vinculação automática ou manual. VOLTAR AO SUMÁRIO 12.10. Aplicar Vinculação Automática A opção Aplicar Vinculação Automática serve para alocar de uma só vez todos os créditos passíveis de alocação aos débitos constantes na DCTFWeb. Os créditos serão vinculados conforme ordem de aproveitamento definida na Tabela de Vinculação. A função fica disponível ao se editar uma DCTFWeb. Pode ser utilizada, por exemplo, quando se inclui na declaração créditos vinculáveis de Exclusão, Suspensão, Parcelamento, Compensação ou Pagamento, dispensando o trabalho de vincular manualmente esses créditos aos débitos específicos a que se referem. Pode também ser utilizada caso tenha sido alterada a Tabela de Vinculação e exista DCTFWeb em andamento criada antes da alteração. Assim, ao se clicar em , o novo padrão da tabela é automaticamente aplicado à declaração, desfazendo as vinculações anteriores.
+
+<!-- figura 3eb5b3787c41 -->
+
+> **[Figura, página 72, descrita em texto a partir da imagem]**
+>
+> Tela: Botão "Aplicar Vinculação Automática"
+>
+> Menu "Aplicar Vinculação Automática" em caixa vermelha. Declaração 11/2021, Geral.
+>
+> | Tributos/Códigos de Receita | Débito Apurado | Salário-Família | Salário-Maternidade | Saldo a Pagar |
+> |---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | 18.500,00 | 1.000,00 | 2.000,00 | 15.500,00 |
 
 VOLTAR AO SUMÁRIO 12.11. Vincular e Desvincular manualmente O botão Vincular aloca o crédito ao débito. Já o botão Desvincular libera o crédito para ser utilizado em outro débito. Cada operação deve ser feita individualmente, linha por linha, tanto na
 
@@ -1330,11 +2822,101 @@ VOLTAR AO SUMÁRIO 12.11. Vincular e Desvincular manualmente O botão Vincular a
 
 Manual da DCTFWeb – janeiro/2025 vinculação quanto na desvinculação. No exemplo a seguir, R$1.000,00 de Salário-Família estão alocados no débito 1082-01 – CP Segurados. Para alterar essa composição, primeiro se deve desvincular os créditos, clicando em na respectiva linha.
 
+<!-- figura 27190f043049 -->
+
+> **[Figura, página 73, descrita em texto a partir da imagem]**
+>
+> Tela: Vinculação do Salário-Família no CR 1082-01
+>
+> Salário-Família: 1.000,00. Declaração 11/2021, Geral. Grupo: Contribuição Previdenciária Segurados. Circulado o crédito 1.000,00; ícone desvincular em caixa vermelha.
+>
+> | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|
+> | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 0,00 | 1.000,00 | desvincular |
+> | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 2.500,00 | 0,00 (editável) | vincular |
+
+<!-- figura 3662a73a9fb0 -->
+
+> **[Figura, página 73, descrita em texto a partir da imagem]**
+>
+> Exemplo: desvincular e vincular créditos manualmente (DCTFWeb), em quatro telas
+>
+> As quatro telas têm as mesmas colunas e o mesmo Grupo do Tributo, CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS. As colunas de Grupo do Tributo a Saldo a Pagar ficam sob "DÉBITOS APURADOS"; Crédito Vinculado e Serviços, sob "VINCULAÇÃO". O lápis indica campo editável.
+>
+> **Tela 1, situação inicial** (o crédito de 1.000,00 está vinculado ao CR 1082-01):
+>
+> | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|
+> | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 0,00 | 1.000,00 (circulado) | Desvincular (em caixa vermelha) |
+> | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 2.500,00 | 0,00 (editável) | Vincular |
+>
+> **Tela 2, depois de desvincular** (o Saldo a Pagar do 1082-01 sobe para 1.000,00):
+>
+> | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|
+> | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 1.000,00 | 0,00 (editável, circulado) | Vincular |
+> | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 2.500,00 | 0,00 (editável) | Vincular |
+>
+> **Tela 3, valor digitado no CR 1099-01, antes de clicar em Vincular:**
+>
+> | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|
+> | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 1.000,00 | 0,00 (editável) | Vincular |
+> | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 2.500,00 | 1.000,00 (digitado, circulado) | Vincular (em caixa vermelha) |
+>
+> **Tela 4, resultado** (o Saldo a Pagar do 1099-01 cai para 1.500,00):
+>
+> | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|
+> | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 1.000,00 | 0,00 (editável) | Vincular |
+> | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 1.500,00 (circulado) | 1.000,00 | Desvincular (em caixa vermelha) |
+>
+> Ícones: Vincular é um elo de corrente fechado; Desvincular, um elo partido.
+
 Percebe-se que o saldo a pagar CR 1082-01 está zerado, sendo o débito apurado de R$3.000,00 e a vinculação apenas de R$1.000,00. Isso ocorre porque os restantes R$2.000,00 estão vinculados a outros tipos de crédito, conforme ordem estabelecida na Tabela de Vinculação. Realizada a desvinculação, a coluna Saldo a Pagar é atualizada e os créditos ficam disponíveis para serem alocados novamente.
+
+<!-- figura 96fdd7fc19f5 -->
+
+> **[Figura, página 73, descrita em texto a partir da imagem]**
+>
+> Tela: Vinculação após desvincular o CR 1082-01
+>
+> Grupo: Contribuição Previdenciária Segurados. Crédito 0,00 da 1ª linha circulado.
+>
+> | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|
+> | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 1.000,00 | 0,00 (editável) | vincular |
+> | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 2.500,00 | 0,00 (editável) | vincular |
 
 Para utilizar esse crédito no CR 1099-01, por exemplo, basta preencher a coluna Crédito Vinculado com o valor a ser vinculado e depois clicar em .
 
+<!-- figura cff2bb8d7bca -->
+
+> **[Figura, página 73, descrita em texto a partir da imagem]**
+>
+> Tela: Vinculação após desvincular o CR 1082-01
+>
+> Grupo: Contribuição Previdenciária Segurados. Crédito 0,00 da 1ª linha circulado.
+>
+> | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|
+> | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 1.000,00 | 0,00 (editável) | vincular |
+> | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 2.500,00 | 0,00 (editável) | vincular |
+
 Finalizado o procedimento, o saldo a pagar fica deduzido do valor vinculado e a aplicação exibe o botão Desvincular na última coluna.
+
+<!-- figura faae0b9b6298 -->
+
+> **[Figura, página 73, descrita em texto a partir da imagem]**
+>
+> Tela: Vinculação manual no CR 1099-01 concluída
+>
+> Saldo a Pagar 1.500,00 circulado; ícone desvincular em caixa vermelha.
+>
+> | Código da Receita | PA Débito | Débito Apurado | Saldo a Pagar | Crédito Vinculado | Serviços |
+> |---|---|---|---|---|---|
+> | 1082-01-CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 1.000,00 | 0,00 (editável) | vincular |
+> | 1099-01-CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 1.500,00 | 1.000,00 | desvincular |
 
 73
 
@@ -1343,6 +2925,14 @@ Manual da DCTFWeb – janeiro/2025
 VOLTAR AO SUMÁRIO
 
 13. RELATÓRIOS O sistema DCTFWeb disponibiliza alguns tipos de relatórios, a fim de facilitar a conferência e controle dos débitos apurados e créditos vinculados na declaração. A funcionalidade é acessada na opção Relatórios, na barra de menu. Alguns relatórios são disponibilizados apenas após a transmissão da DCTFWeb (item 13.6).
+
+<!-- figura b150e267dc43 -->
+
+> **[Figura, página 74, descrita em texto a partir da imagem]**
+>
+> Tela: Menu "Relatórios"
+>
+> "Relatórios" em caixa vermelha com seta. Itens: Crédito por Documento; Resumo de Débitos; Resumo de Créditos; Débitos; Créditos. Ao fundo, declaração 11/2021, Geral, com colunas Débitos Apurados, Créditos Vinculados (Outros Créditos: Suspensão; Deduções: Salário-Família, Salário-Maternidade) e Saldo a Pagar.
 
 Os relatórios disponibilizados pela aplicação, a qualquer momento, são os seguintes: 1) Créditos por Documento; 2) Resumo de Débitos; 3) Resumo de Créditos; 4) Débitos; 5) Créditos.
 
@@ -1358,7 +2948,36 @@ Manual da DCTFWeb – janeiro/2025 Parcelamento, Compensação e Pagamento. O pr
 
 Selecionado o crédito, passa-se à escolha do Documento. No caso de Suspensão, ficam disponíveis para seleção, no campo Documento, os processos judiciais ou administrativos que suspenderam a exigibilidade dos tributos.
 
+<!-- figura a58f09a1ce32 -->
+
+> **[Figura, página 75, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Relatório de Crédito por Documento"
+>
+> Campos: Tipo de Crédito (lista; "Suspensão"); Documento (lista; "Selecione o Documento", com um número de processo (dado de exemplo) selecionado). Botão "Exibir Relatório".
+
 Selecionado o Documento, basta clicar no botão Exibir Relatório , para o sistema DCTFWeb gerar o relatório. O relatório criado detalha, por tributo, os dados do processo, o valor dos créditos de Suspensão disponíveis, o quanto foi utilizado e o saldo disponível.
+
+<!-- figura 8c82ff9d3487 -->
+
+> **[Figura, página 75, descrita em texto a partir da imagem]**
+>
+> Modelo: Relatório de Créditos por Documento — Suspensão
+>
+> MINISTÉRIO DA ECONOMIA — SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL — RELATÓRIO DE CRÉDITOS POR DOCUMENTO - SUSPENSÃO - DCTFWeb
+>
+> | Nome do Contribuinte | (dado de exemplo) | CNPJ/CPF | (dado de exemplo) |
+> |---|---|---|---|
+> | Período de Apuração | 11/2021 | Nº do recibo | - |
+> | Data/Hora da Transmissão | - | Identificação da Apuração de Débitos | 20210827002/eSocial |
+>
+> **Documento:** (dado de exemplo) - **Tipo de Suspensão:** Processo Judicial - **Motivo da Suspensão:** Sentenca 1ª instância não transitada em julgado com efeito suspensivo - **Autoria da Ação:** Próprio Contribuinte - **Identificador de Depósito:** Com depósito - **Identificação de Vara Judicial:** 13 - **UF Vara Judicial:** MG - **Município Vara Judicial:** Belo Horizonte - **Data da Decisão:** 24/04/2015
+>
+> | Código | Descrição | PA Débito | Valor Disponível | Valor Utilizado | Saldo Disponível |
+> |---|---|---|---|---|---|
+> | 1082-01 | CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 200,00 | 0,00 | 200,00 |
+> | 1138-01 | CP PATRONAL - EMPREGADOS/AVULSOS | 11/2021 | 200,00 | 200,00 | 0,00 |
+> | 1646-01 | CP PATRONAL - GILRAT AJUSTADO | 11/2021 | 3.000,00 | 500,00 | 2.500,00 |
 
 13.2. Relatório Resumo de Débitos O Relatório Resumo de Débitos exibe o valor original dos débitos, os créditos vinculados e o saldo devedor de cada um dos tributos declarados. Os códigos de receita são segregados por grupos de tributos.
 
@@ -1366,7 +2985,64 @@ Selecionado o Documento, basta clicar no botão Exibir Relatório , para o siste
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 2bf136d3dc5d -->
+
+> **[Figura, página 76, descrita em texto a partir da imagem]**
+>
+> Modelo: Relatório Resumo de Débitos
+>
+> MINISTÉRIO DA ECONOMIA — SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL — RELATÓRIO RESUMO DE DÉBITOS - DCTFWeb
+>
+> | Nome do Contribuinte | (dado de exemplo) | CNPJ | (dado de exemplo) |
+> |---|---|---|---|
+> | Período de Apuração | 11/2021 | Número do Recibo |  |
+> | Data/Hora da Transmissão |  | Identificação da Apuração de Débitos | 20210827002 / eSocial |
+>
+> **Grupo: CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS**
+>
+> | Código | Descrição | PA Débito | Valor Original | Créditos Vinculados | Saldo Devedor |
+> |---|---|---|---|---|---|
+> | 1082-01 | CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 3.000,00 | 0,00 |
+> | 1099-01 | CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 0,00 | 2.500,00 |
+>
+> **Grupo: CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL**
+>
+> | Código | Descrição | PA Débito | Valor Original | Créditos Vinculados | Saldo Devedor |
+> |---|---|---|---|---|---|
+> | 1138-01 | CP PATRONAL - EMPREGADOS/AVULSOS | 11/2021 | 5.000,00 | 200,00 | 4.800,00 |
+> | 1138-04 | CP PATRONAL - CONTRIBUINTES INDIVIDUAIS | 11/2021 | 2.500,00 | 0,00 | 2.500,00 |
+> | 1646-01 | CP PATRONAL - GILRAT AJUSTADO | 11/2021 | 3.500,00 | 500,00 | 3.000,00 |
+>
+> **Grupo: CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS**
+>
+> | Código | Descrição | PA Débito | Valor Original | Créditos Vinculados | Saldo Devedor |
+> |---|---|---|---|---|---|
+> | 1170-01 | CP TERCEIROS - SALÁRIO EDUCAÇÃO | 11/2021 | 500,00 | 0,00 | 500,00 |
+> | 1176-01 | CP TERCEIROS - INCRA | 11/2021 | 400,00 | 0,00 | 400,00 |
+> | 1181-01 | CP TERCEIROS - SENAI | 11/2021 | 300,00 | 0,00 | 300,00 |
+> | 1184-01 | CP TERCEIROS - SESI | 11/2021 | 200,00 | 0,00 | 200,00 |
+> | 1200-01 | CP TERCEIROS - SEBRAE | 11/2021 | 600,00 | 0,00 | 600,00 |
+
 13.3. Relatório Resumo de Créditos O Relatório Resumo de Créditos exibe o valor do crédito informado ou importado, o valor vinculado a débito e o saldo disponível para cada tipo de crédito vinculável.
+
+<!-- figura 67d256ba8d88 -->
+
+> **[Figura, página 76, descrita em texto a partir da imagem]**
+>
+> Modelo: Relatório Resumo de Créditos
+>
+> MINISTÉRIO DA ECONOMIA — SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL — RELATÓRIO RESUMO DE CRÉDITOS - DCTFWeb
+>
+> | Nome do Contribuinte | (dado de exemplo) | CNPJ | (dado de exemplo) |
+> |---|---|---|---|
+> | Período de Apuração | 11/2021 | Número do Recibo |  |
+> | Data/Hora da Transmissão |  | Identificação da Apuração de Débitos | 20210827002 / eSocial |
+>
+> | Descrição | Valor Informado/Importado | Valor Vinculado a Débito | Saldo disponível |
+> |---|---|---|---|
+> | Suspensão | 3.400,00 | 700,00 | 2.700,00 |
+> | Salário Família | 1.000,00 | 1.000,00 | 0,00 |
+> | Salário Maternidade | 2.000,00 | 2.000,00 | 0,00 |
 
 13.4. Relatório de Débitos O Relatório de Débitos exibe o valor original dos débitos, os créditos vinculados e o saldo devedor de cada um dos tributos declarados. Os códigos de receita são segregados por grupos de tributos. O Relatório de Débitos exibe os créditos vinculados de forma detalhada, destinando uma coluna para cada tipo de crédito. Além disso, permite a emissão do relatório com filtros para o grupo de tributo, CNO (se houver) e CNPJ do prestador de serviço (se houver).
 
@@ -1374,7 +3050,37 @@ Manual da DCTFWeb – janeiro/2025
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 0dc295e15347 -->
+
+> **[Figura, página 77, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Relatório de Débitos"
+>
+> Filtros (listas): Grupo de Crédito Tributário ("Todos os Grupos"); CNO ("Todas as Obras"); CNPJ Prestador Serviço ("Todos os Prestadores"). Botão "Exibir Relatório".
+
 Para emitir o relatório sem filtros, basta clicar em Exibir Relatório , sem fazer nenhuma seleção. Assim, serão considerados todos os tributos constantes na declaração. No relatório a seguir, filtrou-se o campo Grupo de Crédito Tributário, sendo selecionado o grupo Contribuição para Outras Entidades e Fundos (Terceiros):
+
+<!-- figura b669812e1b6a -->
+
+> **[Figura, página 77, descrita em texto a partir da imagem]**
+>
+> Modelo: Relatório de Débitos
+>
+> MINISTÉRIO DA ECONOMIA — SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL — RELATÓRIO DE DÉBITOS - DCTFWeb
+>
+> | Nome do Contribuinte | (dado de exemplo) | CNPJ | (dado de exemplo) |
+> |---|---|---|---|
+> | Período de Apuração | 11/2021 | Número do Recibo |  |
+> | Data/Hora da Transmissão |  | Identificação da Apuração de Débitos | 20210827002 / eSocial |
+>
+> **Grupo: CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS**
+>
+> Colunas: Código; Descrição; PA Débito; Valor Original; Outros Créditos (Exclusão, Suspensão, Parcelamento, Compensação); Deduções (Salário-Família, Salário-Maternidade, Retenções); Pagamentos; Saldo a pagar.
+>
+> | Código | Descrição | PA Débito | Valor Original | Exclusão | Suspensão | Parcelamento | Compensação | Salário-Família | Salário-Maternidade | Retenções | Pagamentos | Saldo a pagar |
+> |---|---|---|---|---|---|---|---|---|---|---|---|---|
+> | 1082-01 | CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 2.000,00 | 0,00 | 0,00 | 1.000,00 |
+> | 1099-01 | CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1.000,00 | 0,00 | 0,00 | 0,00 | 1.500,00 |
 
 13.4.1.
 
@@ -1382,15 +3088,71 @@ Comprovar retenção perante prestador dos serviços
 
 O Relatório de Débitos também pode ser utilizado para demonstrar e comprovar as retenções da Lei 9.711/98 feitas em relação a determinado prestador de serviços. Para gerá-lo, utilize a opção Relatórios > Débitos e, em seguida, selecione o CNPJ Prestador Serviço, para o qual se deseja comprovar a retenção. Também é possível gerar o relatório por obra de construção civil (CNO/CEI).
 
+<!-- figura 16f0370734cc -->
+
+> **[Figura, página 77, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Relatório de Débitos" — filtro por prestador
+>
+> Grupo de Crédito Tributário: Todos os Grupos; CNO: Todas as Obras; **CNPJ Prest./Incorp./SCP** (em caixa vermelha): lista com "Todos os Prestadores" e um CNPJ (dado de exemplo). Botão "Exibir Relatório".
+
 Preenchido o campo CNPJ Prest./Incorp./SCP, ou CNO, clica-se em Exibir Relatório.
 
 77
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 4ec42cd747db -->
+
+> **[Figura, página 78, descrita em texto a partir da imagem]**
+>
+> Modelo: Relatório de Débitos por obra e prestador
+>
+> MINISTÉRIO DA ECONOMIA — SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL — RELATÓRIO DE DÉBITOS - DCTFWeb
+>
+> - Nome do Contribuinte: (dado de exemplo); CNPJ: (dado de exemplo)
+> - Período de Apuração: 03/2020; Número do Recibo: (vazio)
+> - Data/Hora da Transmissão: (vazio); Identificação da Apuração de Débitos: 3120 / eSocial; 25437553 / Reinf CP
+> - **Obra:** (dado de exemplo)/51 — **Grupo:** CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL
+>
+> | Código | Descrição | PA Débito | Valor Original | Exclusão | Suspensão | Parcelamento | Compensação | Salário-Família | Salário-Maternidade | Retenções | Pagamentos | Saldo a pagar |
+> |---|---|---|---|---|---|---|---|---|---|---|---|---|
+> | 1141-06 | CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 - Prestador Serviço: (dado de exemplo) | 03/2020 | 9.150,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1.918,04 | 150,00 | 7.081,96 | 0,00 |
+> | 1162-01 | CP PATRONAL - RETENÇÃO LEI 9.711/98 - Prestador Serviço: (dado de exemplo) | 03/2020 | 940,00 | 0,00 | 0,00 | 0,00 | 0,00 | 858,04 | 81,96 | 0,00 | 0,00 | 0,00 |
+>
+> Exclusão, Suspensão, Parcelamento e Compensação ficam sob "Outros Créditos"; Salário-Família, Salário-Maternidade e Retenções, sob "Deduções".
+
 O relatório demonstra também a forma de liquidação do débito relativo à retenção. Nesse caso, recomenda-se: 1) criar uma declaração retificadora a partir da própria aplicação DCTFWeb (botão Retificar ); 2) importar os pagamentos e compensações na nova declaração; 3) fazer a vinculação dos créditos (botão ); e 4) transmitir a DCTFWeb retificadora. Após estes procedimentos, o Relatório de Débitos que for gerado demonstrará a liquidação completa do débito. 13.5. Relatório de Créditos O Relatório de Créditos exibe a forma como os créditos estão vinculados aos débitos na declaração. Identifica cada código de receita vinculado e fornece outras informações. Além disso, permite a pesquisa por tipo de crédito.
 
+<!-- figura 5f38f4ee65e3 -->
+
+> **[Figura, página 78, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Relatório de Créditos"
+>
+> Lista "Tipo de Crédito": Todos (selecionado); Retenção Lei 9711/98; Salário-Família; Salário-Maternidade; Suspensão. Botão "Exibir Relatório".
+
 Para emitir o relatório sem filtros, basta clicar em Exibir Relatório , sem fazer nenhuma alteração. Assim, serão considerados todos os tipos de crédito constantes na declaração. No relatório a seguir, filtrou-se o campo Tipo de Crédito, sendo selecionado o tipo Suspensão:
+
+<!-- figura 834c66096274 -->
+
+> **[Figura, página 78, descrita em texto a partir da imagem]**
+>
+> Modelo: Relatório de Créditos
+>
+> MINISTÉRIO DA ECONOMIA — SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL — RELATÓRIO DE CRÉDITOS - DCTFWeb
+>
+> - Nome do Contribuinte: (dado de exemplo); CNPJ: (dado de exemplo)
+> - Período de Apuração: 12/2021; Número do Recibo: (vazio)
+> - Data/Hora da Transmissão: (vazio); Identificação da Apuração de Débitos: 20210826004 / Reinf CP; 20210827001 / eSocial
+>
+> **Relatório por Crédito - Suspensão** (Descrição do Débito: Código Receita, PA Débito, Débito Declarado; Descrição do Crédito: demais colunas)
+>
+> | Código Receita | PA Débito | Débito Declarado | Número do Processo | Tipo de Suspensão | Motivo Suspensão | Indicador Depósito | Valor Informado | Valor Utilizado | Saldo Disponível |
+> |---|---|---|---|---|---|---|---|---|---|
+> | 108201 - CP SEGURADOS - EMPREGADOS/AVULSO | 12/2021 | 3.000,00 | (dado de exemplo) | Judicial | Sentenca 1ª instância não transitada em julgado com efeito suspensivo | Sim | 200,00 | 0,00 | 200,00 |
+> | 113801 - CP PATRONAL - EMPREGADOS/AVULSOS | 12/2021 | 5.000,00 | (dado de exemplo) | Judicial | idem | Sim | 200,00 | 0,00 | 200,00 |
+> | 164601 - CP PATRONAL - GILRAT AJUSTADO | 12/2021 | 3.500,00 | (dado de exemplo) | Judicial | idem | Sim | 3.000,00 | 0,00 | 3.000,00 |
 
 78
 
@@ -1418,11 +3180,42 @@ A Notificação MAED detalha o lançamento da Multa por Atraso na Entrega da DCT
 
 Manual da DCTFWeb – janeiro/2025 assunto a ser tratado mais adiante. De regra, os contribuintes não precisarão editar a declaração, salvo se houver necessidade de vincular créditos de suspensão ou fazer ajustes nas vinculações já realizadas. Assim, poderão transmitir a DCTFWeb diretamente da tela inicial. 14.1. Transmissão a partir da tela inicial Para transmitir a declaração a partir da tela inicial, deve-se clicar no botão
 
+<!-- figura 4d39a054504c -->
+
+> **[Figura, página 80, descrita em texto a partir da imagem]**
+>
+> Tela: Relação de Declarações — transmitir pelo ícone
+>
+> Texto acima: "no botão [ícone transmitir]." Ícone de transmitir da 1ª linha em caixa vermelha com seta.
+>
+> | Período de Apuração | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | 11/2021 | Geral | eSocial, REINF CP | Original | Em andamento | 235.500,00 | 228.470,00 |
+> | 10/2021 | Geral | eSocial | Original | Em andamento | 19.000,00 | 18.350,00 |
+>
+> Serviços: editar, transmitir. Botão "Transmitir Em Lote".
+
 Em seguida, o sistema abre uma caixa com as opções de: 1) confirmar a transmissão ; 2) editar a declaração ; ou 3) cancelar a operação .
+
+<!-- figura 0135e0889da9 -->
+
+> **[Figura, página 80, descrita em texto a partir da imagem]**
+>
+> Tela: Diálogo de opção de transmissão
+>
+> "Selecione a opção desejada:" Botões: **Transmitir** (em caixa vermelha), Detalhar a DCTF e efetuar vinculações, Cancelar.
 
 Clicando-se em Transmitir, a aplicação verifica se há pendências na DCTFWeb e efetua a validação das informações prestadas. Se não houver pendências, o usuário é instado a assinar digitalmente a declaração.
 
 A assinatura digital do arquivo da DCTFWeb somente poderá ser realizada pelo próprio contribuinte, seu representante legal ou procurador constituído para este fim. Após a assinatura e transmissão da declaração, o sistema retorna mensagem informando que a operação foi efetuada com sucesso. Além disso, disponibiliza a visualização do Recibo de Entrega da DCTFWeb, cujos detalhes são abordados na seção Recibo de Entrega.
+
+<!-- figura 8088e126280b -->
+
+> **[Figura, página 80, descrita em texto a partir da imagem]**
+>
+> Tela: Mensagem de sucesso da transmissão
+>
+> "Operação efetuada com sucesso! Para visualizar o recibo da transmissão clicar no ícone [ícone de recibo]." Botão OK.
 
 80
 
@@ -1430,7 +3223,29 @@ Manual da DCTFWeb – janeiro/2025
 
 14.2. Transmissão em lote O sistema permite a transmissão de duas ou mais declarações de forma simultânea. Para tanto, primeiro é necessário selecionar as declarações a serem transmitidas, clicando no checkbox exibido na coluna Situação. Em seguida, clica-se no botão Transmitir em Lote .
 
+<!-- figura b118c91cb75a -->
+
+> **[Figura, página 81, descrita em texto a partir da imagem]**
+>
+> Tela: Transmitir em lote
+>
+> Coluna Situação em caixa vermelha; botão "Transmitir Em Lote" apontado por seta; também "Emitir Guia em Lote".
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 11/2021 | | Geral | eSocial, REINF CP | Retificadora | ☑ Em andamento | 235.500,00 | 229.850,00 |
+> | 11/2021 | 15/09/2021 18:13:25 | Geral | eSocial, REINF CP | Original | Ativa | 235.500,00 | 228.470,00 |
+> | 10/2021 | | Geral | eSocial | Original | ☑ Em andamento | 19.000,00 | 18.350,00 |
+
 ! Na transmissão em lote, serão assinadas com certificado digital apenas as declarações obrigadas a esse nível de assinatura. As declarações dispensadas de assinatura com certificado digital exibirão, no Recibo, apenas o CPF/CNPJ do responsável pelo envio. 14.3. Transmissão por Procurador O usuário que tenha procuração cadastrada na RFB para transmitir a DCTFWeb de terceiros deve inicialmente marcar a opção “Sou Procurador e desejo visualizar as declarações de meus outorgantes”.
+
+<!-- figura c391e0797a25 -->
+
+> **[Figura, página 81, descrita em texto a partir da imagem]**
+>
+> Tela: Filtros de procurador
+>
+> "Sou Procurador e desejo visualizar as declarações de meus outorgantes" marcado (seta); lista "Outorgante: Todos" (caixa vermelha); botão "Pesquisar" (caixa vermelha e seta). Filtros: Período Apuração 01/10/2021 a 12/02/2025; Data Transmissão 13/01/2025 a 12/02/2025; Categoria "6 selecionados"; Situação "Em andamento, Ativa". Botão "Módulo de Inclusão de Tributos"; "Exibir Condições Adicionais".
 
 Após marcar a opção, o sistema exibe o campo “Outorgante”, por meio do qual o usuário pode selecionar um contribuinte específico, a fim de visualizar suas declarações. Por padrão, todos os outorgantes ficam selecionados. Na sequência, clica-se em pesquisar.
 
@@ -1438,15 +3253,57 @@ Após marcar a opção, o sistema exibe o campo “Outorgante”, por meio do qu
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 37ffcedaba93 -->
+
+> **[Figura, página 82, descrita em texto a partir da imagem]**
+>
+> Tela: Procurador — transmitir declarações de vários outorgantes em lote
+>
+> Colunas "Tipo NI" e "Número de Identificação" em caixa vermelha; setas na caixa "Situação" (marcar todas) e no botão "Transmitir Em Lote".
+>
+> | Tipo NI | Número de Identificação | Período de Apuração | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|---|
+> | CPF | (dado de exemplo) | 2020 | 13º Salário PF | eSocial | Original | ☑ Em andamento | 3.417,86 | 3.417,86 |
+> | CPF | (dado de exemplo) | 12/2020 | Geral PF | eSocial | Original | ☑ Em andamento | 1.708,93 | 1.708,93 |
+> | CNPJ | (dado de exemplo) | 2020 | 13º Salário | eSocial | Retificadora | ☑ Em andamento | 14.400,00 | 0,00 |
+
 A aplicação exibe o CPF ou CNPJ dos outorgantes nas primeiras colunas. O procurador deve então selecionar as declarações a serem transmitidas, clicando no checkbox disposto na coluna Situação. Em seguida, deve clicar no botão Transmitir em Lote . As declarações podem ser transmitidas todas de uma vez, conforme demonstrado no exemplo acima. 14.4. Transmissão a partir da tela de edição A opção de transmitir a DCTFWeb também é disponibilizada na tela de edição (item10). A diferença em relação à transmissão a partir da tela inicial é basicamente a forma de acesso à funcionalidade. Para transmitir a declaração a partir da tela de edição, deve-se clicar no botão :
 
+<!-- figura ee2edde7e721 -->
+
+> **[Figura, página 82, descrita em texto a partir da imagem]**
+>
+> Tela: Edição da declaração — botão "Transmitir"
+>
+> Período de Apuração: 11/2021, Geral. "Transmitir" em caixa vermelha com seta; botão Voltar; "Exibir Resumo da Situação".
+>
+> | Tributos/Códigos de Receita | Débito Apurado | Salário-Família | Salário-Maternidade | Retenção Lei 9.711/98 | Saldo a Pagar |
+> |---|---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | 235.500,00 | 150,00 | 500,00 | 5.000,00 | 229.850,00 |
+
 Na sequência, o sistema solicita que o usuário confirme a intenção de transmitir a declaração.
+
+<!-- figura 4e34765faec1 -->
+
+> **[Figura, página 82, descrita em texto a partir da imagem]**
+>
+> Tela: Confirmação da transmissão
+>
+> "Confirma a transmissão da declaração ?" Botões: Cancelar, Sim.
 
 Confirmada a transmissão, o sistema efetua os mesmos passos já descritos na seção anterior, ou seja, verifica se há pendências na DCTFWeb e
 
 82
 
 Manual da DCTFWeb – janeiro/2025 efetua a validação das informações prestadas. Se não houver pendências, o usuário é instado a assinar digitalmente a declaração. Ao fim, é disponibilizada a visualização do Recibo de Entrega da DCTFWeb no menu Relatórios.
+
+<!-- figura 6f78cd916cea -->
+
+> **[Figura, página 83, descrita em texto a partir da imagem]**
+>
+> Tela: Mensagem de sucesso da transmissão (recibo pelo menu)
+>
+> "Operação efetuada com sucesso! Para visualizar o recibo da transmissão acessar a opção do menu **Relatórios -> Download do Recibo**." Botão OK.
 
 14.5. Transmissão Imediata da Declaração A fim de simplificar a entrega da declaração, foi disponibilizada no eSocial uma opção de transmissão automática da DCTFWeb, que ocorre com o envio do fechamento da escrituração. Em síntese, o usuário fica dispensado de acessar o Portal e-CAC para enviar a declaração. A transmissão imediata pode ser indicada no eSocial em apurações relativas a fatos geradores que ocorrerem a partir do período de apuração outubro/2021. A opção fica disponível para qualquer contribuinte obrigado à DCTFWeb. Não é possível realizar a transmissão direta caso existam débitos com exigibilidade suspensa na escrituração digital. Nesse caso, após o fechamento do eSocial, será necessário acessar a aplicação DCTFWeb para realizar a vinculação dos créditos de suspensão e transmitir a declaração. Contribuinte obrigado à EFD-Reinf também pode optar pela transmissão imediata. Para tanto, deve entregar primeiro a EFD-Reinf e depois transmitir o eSocial. Ao enviar a EFD-Reinf, será gerada a DCTFWeb na situação em andamento. Na sequência, o envio do eSocial com a opção de entrega da DCTFWeb ocasionará a consolidação das apurações e transmissão automática da DCTFWeb, se não houver situação impeditiva.
 
@@ -1456,15 +3313,46 @@ A transmissão direta não será aceita se já existir DCTFWeb em andamento com 
 
 Manual da DCTFWeb – janeiro/2025 correspondente. A DCTFWeb pode também ser transmitida diretamente na hipótese de envio do MIT para uma declaração sem movimento. VOLTAR AO SUMÁRIO 15. RECIBO DE ENTREGA O Recibo de Entrega é o documento que comprova a transmissão da DCTFWeb à Receita Federal. É gerado pela aplicação e fica disponível para download na tela inicial e no menu Relatórios. No caso de envio da DCTFWeb fora do prazo, a multa por atraso na entrega será emitida automaticamente e sua notificação constará do recibo de entrega da declaração:
 
+<!-- figura f605f502cb18 -->
+
+> **[Figura, página 84, descrita em texto a partir da imagem]**
+>
+> Texto: Aviso de declaração entregue fora do prazo
+>
+> "Esta declaração foi entregue fora de prazo. Foi emitida a Notificação de Lançamento número 00022000001775 conforme previsto no art. 11 do Decreto nº 7.574, de 29 de setembro de 2011."
+
 15.1. Acesso pela tela inicial botão
 
 O Recibo de Entrega pode ser baixado e visualizado por meio do , na coluna Serviços da tela inicial.
+
+<!-- figura 8e3614508364 -->
+
+> **[Figura, página 84, descrita em texto a partir da imagem]**
+>
+> Tela: Relação de Declarações — ícone do recibo
+>
+> Ícone de recibo em caixa vermelha com seta.
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 11/2021 | 15/09/2021 18:29:16 | Geral | eSocial, REINF CP | Retificadora | Ativa | 235.500,00 | 229.850,00 |
+> | 10/2021 | | Geral | eSocial | Original | Em andamento | 19.000,00 | 18.350,00 |
+>
+> Botões: Transmitir Em Lote, Emitir Guia em Lote.
 
 15.2. Acesso pelo menu Relatórios O Recibo de Entrega também pode ser baixado e visualizado por meio da opção Download Recibo, disponível no menu Relatórios.
 
 84
 
 Manual da DCTFWeb – janeiro/2025
+
+<!-- figura d4a950dead9a -->
+
+> **[Figura, página 85, descrita em texto a partir da imagem]**
+>
+> Tela: Menu Relatórios → Download Recibo
+>
+> Itens: Crédito por Documento; **Download Recibo** (seta); Download XML de Saída; Declaração Completa; Resumo de Débitos; Resumo de Créditos; Débitos; Créditos. Declaração 11/2021, Geral.
 
 VOLTAR AO SUMÁRIO 16. EMITIR DOCUMENTO DE ARRECADAÇÃO (DARF/DAE) O DARF Numerado e o DAE (Documento de Arrecadação do eSocial) são os documentos de arrecadação utilizados para quitar os tributos declarados na DCTFWeb ou no Portal Simplificado do eSocial (empregador doméstico, segurado especial e Microempreendedor Individual-MEI).
 
@@ -1476,7 +3364,28 @@ Manual da DCTFWeb – janeiro/2025
 
 A consulta aos pagamentos efetuados deve ser feita no e-CAC:
 
+<!-- figura 3648e941db88 -->
+
+> **[Figura, página 86, descrita em texto a partir da imagem]**
+>
+> Tela: Menu do e-CAC — Pagamentos e Parcelamentos
+>
+> "Localizar Serviço"; Consultar Acessos; Alterar perfil. Botões: Cadastros, Certidões e Situação Fiscal, Cobrança e Fiscalização, Conveniados e Parceiros, Declarações e Demonstrativos, Dívida Ativa PGF, Legislação e Processo, **Pagamentos e Parcelamentos** (em caixa vermelha), Regimes e Registros Especiais, Restituição e Compensação, Senhas e Procurações, Simples Nacional, Outros.
+
 A emissão do DAE/DARF pode ocorrer parcialmente ou nem ser emitida em caso de a declaração possuir débitos em situação de impedimento, como inscrição em dívida ativa ou de débito já parcelado. Nesse caso, é necessário consultar a situação fiscal no Portal e-CAC para gerar o documento de arrecadação para estes débitos. 16.1. Emissão de DARF a partir da tela inicial O botão Emitir Guia em Lote ( ) fica disponível na tela inicial quando há alguma DCTFWeb que tenha saldo a pagar. Serve para emitir o DARF da declaração selecionada na coluna Saldo a Pagar.
+
+<!-- figura 91a0b291792d -->
+
+> **[Figura, página 86, descrita em texto a partir da imagem]**
+>
+> Tela: Emitir Guia em Lote
+>
+> Caixa de "Saldo a Pagar" marcada (seta) e botão "Emitir Guia em Lote" (em caixa vermelha). Também "Transmitir Em Lote".
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 11/2021 | | Geral | eSocial, REINF CP | Retificadora | Em andamento | 32.455,00 | 30.455,00 |
+> | 11/2021 | 30/04/2021 17:47:21 | Geral | eSocial | Original | Ativa | 18.955,00 | ☑ 18.955,00 |
 
 Caso o contribuinte queira emitir um DARF individual, deve selecionar a declaração desejada e em seguida clicar no botão . Se houver mais de uma DCTFWeb, o procedimento precisa ser repetido para as demais.
 
@@ -1488,9 +3397,55 @@ Manual da DCTFWeb – janeiro/2025
 
 DARF em Lote
 
+<!-- figura 84fa1f819341 -->
+
+> **[Figura, página 87, descrita em texto a partir da imagem]**
+>
+> Texto: Emissão de guias em lote
+>
+> "… está na seleção das declarações, feita na coluna Saldo a Pagar."
+>
+> **Tela** (caixa de marcar do cabeçalho "Saldo a Pagar" apontada por seta; botão "Emitir Guia em Lote" destacado; também "Transmitir Em Lote"):
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 11/2021 | | Geral | eSocial, REINF CP | Retificadora | Em andamento | 32.455,00 | 30.455,00 |
+> | 11/2021 | 30/04/2021 17:47:21 | Geral | eSocial | Original | Ativa | 18.955,00 | ☑ 18.955,00 |
+> | 10/2021 | 30/04/2021 17:46:14 | Geral | eSocial | Original | Ativa | 18.955,00 | ☑ 18.955,00 |
+>
+> "Em resposta, o sistema emite o documento de arrecadação no formato PDF, o qual é baixado, em arquivo compactado (extensão zip), na pasta Downloads da máquina do usuário."
+>
+> **Mensagem:** "Guias geradas com sucesso em arquivo .zip. Verifique na pasta Downloads." [OK]
+>
+> > **Atenção (caixa azul):** O DARF em lote não poderá ser ajustado no SISTAD.
+>
+> "Se o contribuinte quiser ter a possibilidade de posteriormente …" (cortado no fim da figura).
+
 Para o usuário emitir um único DARF para mais de uma DCTFWeb (guia em lote), basta selecionar as declarações na coluna Saldo a Pagar e depois clicar em . A guia em lote também é gerada se forem selecionadas diferentes categorias de DCTFWeb (Ex: geral e 13º salário). O mesmo botão serve para emitir tanto DARF individual quanto em lote. A diferença está na seleção das declarações, feita na coluna Saldo a Pagar.
 
+<!-- figura eeed544f9c3a -->
+
+> **[Figura, página 87, descrita em texto a partir da imagem]**
+>
+> Tela: Emitir Guia em Lote — declarações selecionadas pela coluna Saldo a Pagar
+>
+> Caixa do cabeçalho "Saldo a Pagar" marcada (seta); botão "Emitir Guia em Lote" em caixa vermelha com seta; também "Transmitir Em Lote".
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 11/2021 | | Geral | eSocial, REINF CP | Retificadora | Em andamento | 32.455,00 | 30.455,00 |
+> | 11/2021 | 30/04/2021 17:47:21 | Geral | eSocial | Original | Ativa | 18.955,00 | ☑ 18.955,00 |
+> | 10/2021 | 30/04/2021 17:46:14 | Geral | eSocial | Original | Ativa | 18.955,00 | ☑ 18.955,00 |
+
 Em resposta, o sistema emite o documento de arrecadação no formato PDF, o qual é baixado, em arquivo compactado (extensão zip), na pasta Downloads da máquina do usuário.
+
+<!-- figura 058a2de38323 -->
+
+> **[Figura, página 87, descrita em texto a partir da imagem]**
+>
+> Tela: Mensagem de guias geradas
+>
+> "Guias geradas com sucesso em arquivo .zip. Verifique na pasta Downloads." Botão OK.
 
 O DARF em lote não poderá ser ajustado no SISTAD.
 
@@ -1504,7 +3459,34 @@ A função Emitir Guia em Lote também pode ser utilizada para gerar de uma só 
 
 Manual da DCTFWeb – janeiro/2025 situação, serão geradas, no arquivo compactado (extensão zip), pastas diferentes para cada identificador (CNPJ e/ou CPF).
 
+<!-- figura 2f3f6b89f21a -->
+
+> **[Figura, página 88, descrita em texto a partir da imagem]**
+>
+> Tela: Procurador — guias em lote de vários outorgantes
+>
+> Em caixas vermelhas: colunas "Tipo NI"/"Número de Identificação" e "Saldo a Pagar" (marcadas). Botão "Emitir Guia em Lote".
+>
+> | Tipo NI | Número de Identificação | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|---|---|
+> | CNPJ | (dado de exemplo) | 07/2021 | 29/09/2021 09:43:57 | Geral | eSocial, REINF CP | Retificadora | Ativa | 39.855,00 | ☑ 33.355,00 |
+> | CNPJ | (dado de exemplo) | 07/2021 | 02/06/2021 14:41:37 | Geral | eSocial, REINF CP | Retificadora | Ativa | 32.200,00 | ☑ 19.700,00 |
+
 VOLTAR AO SUMÁRIO 16.2. Emissão de DARF a partir da tela de edição ou visualização Na tela de edição da DCTFWeb, a opção de emitir DARF é disponibilizada na parte inferior direita.
+
+<!-- figura ce2edb430707 -->
+
+> **[Figura, página 88, descrita em texto a partir da imagem]**
+>
+> Tela: Botão "Emitir DARF"
+>
+> Declaração 11/2021, Geral. "Emitir DARF" em caixa vermelha com seta.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 18.955,00 | 18.955,00 (marcado) |
+>
+> Link "Editar DARF". Botões: Abater Pagamentos Anteriores, Abater DComp, Emitir DARF.
 
 A opção Emitir DARF gera o documento de arrecadação no valor constante da coluna Saldo a Pagar. Por padrão, fica selecionado o total dessa coluna, exceto os saldos dos débitos divididos em quotas, conforme disposto na Seção 16.4. Entretanto, o contribuinte pode desmarcar o valor total e selecionar os débitos que constarão no documento de arrecadação. Para tanto, deve também expandir a visualização dos tributos .
 
@@ -1512,7 +3494,35 @@ A opção Emitir DARF gera o documento de arrecadação no valor constante da co
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 32149cb07636 -->
+
+> **[Figura, página 89, descrita em texto a partir da imagem]**
+>
+> Tela: Débitos detalhados com seleção para o DARF
+>
+> Setas apontam o botão "+" do cabeçalho e a coluna de caixas de marcar (em caixa vermelha).
+>
+> | Sel. | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|
+> | ☐ | Total Apurado Empresa (dado de exemplo) | | 18.955,00 | 18.955,00 |
+> | ☑ | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 5.500,00 | 5.500,00 |
+> | ☑ | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 3.000,00 |
+> | ☑ | 1099-01 - CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 2.500,00 |
+> | ☐ | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 10.800,00 | 10.800,00 |
+> | ☐ | 1138-01 - CP PATRONAL - EMPREGADOS/AVULSOS | 11/2021 | 5.000,00 | 5.000,00 |
+> | ☐ | 1141-01 - CP PATRONAL - ADICIONAL GILRAT | 11/2021 | 1.100,00 | 1.100,00 |
+> | ☐ | 1141-05 - CP PATRONAL - ADICIONAL GILRAT COOP DE PRODUÇÃO | 11/2021 | 1.200,00 | 1.200,00 |
+> | ☐ | 1646-01 - CP PATRONAL - GILRAT AJUSTADO | 11/2021 | 3.500,00 | 3.500,00 |
+
 Feita a seleção, clica-se em para o sistema emitir o documento de arrecadação com os débitos escolhidos. O documento gerado é automaticamente baixado na máquina do usuário.
+
+<!-- figura 0c8862393a7b -->
+
+> **[Figura, página 89, descrita em texto a partir da imagem]**
+>
+> Tela: Mensagem de guias geradas
+>
+> "Guias geradas com sucesso em arquivo .zip. Verifique na pasta Downloads." Botão OK.
 
 Além da opção Emitir DARF, a aplicação disponibiliza três outras funcionalidades relativas à emissão do documento de arrecadação: Editar DARF , Abater DComp (veja item 12.8.4) e Abater Pagamentos Anteriores . 16.2.1.
 
@@ -1520,11 +3530,40 @@ Utilização de filtros para emitir DARF
 
 É possível emitir um DARF com base na origem dos débitos (Ex: eSocial), periodicidade, grupo de tributos (Ex: patronal), código de receita, CNO ou CNPJ do prestador de serviço que sofreu retenção, de uma incorporação imobiliária ou de uma SCP. Para tanto deve-se clicar no botão expandir , ao lado de Filtros, preencher os campos e clicar em Filtrar.
 
+<!-- figura 6955efb692ca -->
+
+> **[Figura, página 89, descrita em texto a partir da imagem]**
+>
+> Tela: Filtros dos débitos
+>
+> "Filtros": Origem (lista); Periodicidade (lista); Grupo (lista); Código da Receita; CNO; CNPJ Prest./Incorp./SCP. Botões Filtrar e Limpar.
+
 A aplicação retorna os débitos conforme parâmetros definidos nos filtros. Na sequência, o usuário pode clicar em Expandir Todos , a fim de visualizar os códigos de receita selecionados, para então emitir o DARF.
 
 89
 
 Manual da DCTFWeb – janeiro/2025
+
+<!-- figura cf4829cab352 -->
+
+> **[Figura, página 90, descrita em texto a partir da imagem]**
+>
+> Tela: Débitos de obra (CNO) detalhados e botão "Emitir DARF"
+>
+> Seta no botão "+" do cabeçalho; "Emitir DARF" em caixa vermelha. Todas as linhas marcadas.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|
+> | Valor Apurado Empresa (dado de exemplo) | | 105,00 | 105,00 |
+> | Valor Apurado - CNO 00.000.00123/51 | | 105,00 | 105,00 |
+> | Valor CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS | | 105,00 | 105,00 |
+> | 1170-01 - CP TERCEIROS - SALÁRIO EDUCAÇÃO | 11/2021 | 40,00 | 40,00 |
+> | 1176-01 - CP TERCEIROS - INCRA | 11/2021 | 30,00 | 30,00 |
+> | 1181-01 - CP TERCEIROS - SENAI | 11/2021 | 20,00 | 20,00 |
+> | 1184-01 - CP TERCEIROS - SESI | 11/2021 | 10,00 | 10,00 |
+> | 1200-01 - CP TERCEIROS - SEBRAE | 11/2021 | 5,00 | 5,00 |
+>
+> Link "Editar DARF". Botões: Abater Pagamentos Anteriores, Abater DComp, Emitir DARF.
 
 O usuário pode, por exemplo, emitir um DARF referente a um prestador de serviço que sofreu retenção da contribuição previdenciária (Lei 9.711/98). Nesse caso, pode preencher o campo CNPJ Prestador Serviço e fazer a filtragem. Conforme abordado no item 12.3.1. Obrigações do Tomador, essas retenções podem ser visualizadas na DCTFWeb do tomador de serviços por meio dos códigos de receita 1141-06 e 1162-01. Cabe destacar que não é necessário emitir um DARF para cada prestador de serviço. O DARF emitido na DCTFWeb é único, por padrão. Portanto, engloba todos os débitos declarados, inclusive as retenções. Caso haja necessidade de comprovar o pagamento de uma retenção, veja o item 13.4.1. Comprovar retenção perante prestador dos serviços. 16.2.2.
 
@@ -1536,9 +3575,63 @@ A edição do DARF permite alterar, no documento de arrecadação, o valor a pag
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 32e52c4aed1c -->
+
+> **[Figura, página 91, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Emissão DARF - Documento de Arrecadação de Receitas Federais" (edição de valores)
+>
+> Data de Pagamento: 29/09/2021. Valor Principal editável.
+>
+> | Códigos de Receita | PA Débito | Data Vencimento | Valor Principal |
+> |---|---|---|---|
+> | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 06/2019 | 19/07/2019 | 2.350,00 |
+> | 1099-01 - CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 06/2019 | 19/07/2019 | 1.000,00 |
+> | 1138-01 - CP PATRONAL - EMPREGADOS/AVULSOS | 06/2019 | 19/07/2019 | 5.000,00 |
+> | 1141-01 - CP PATRONAL - ADICIONAL GILRAT | 06/2019 | 19/07/2019 | 500,00 |
+> | 1141-05 - CP PATRONAL - ADICIONAL GILRAT COOP DE PRODUÇÃO | 06/2019 | 19/07/2019 | 450,00 |
+> | 1170-01 - CP TERCEIROS - SALÁRIO EDUCAÇÃO | 06/2019 | 19/07/2019 | 500,00 |
+> | 1176-01 - CP TERCEIROS - INCRA | 06/2019 | 19/07/2019 | 400,00 |
+> | 1181-01 - CP TERCEIROS - SENAI | 06/2019 | 19/07/2019 | 300,00 |
+> | 1184-01 - CP TERCEIROS - SESI | 06/2019 | 19/07/2019 | 200,00 |
+> | 1200-01 - CP TERCEIROS - SEBRAE | 06/2019 | 19/07/2019 | 100,00 |
+>
+> Paginação 1 2. Botões: Emitir DARF, Cancelar.
+
 No exemplo acima, o pagamento está em atraso e o sistema foi acessado no dia 29 de setembro de 2021. Assim, o usuário pode alterar essa data, colocando no máximo o dia 30 de setembro de 2021. A Data de Pagamento informada deve ser um dia útil. Caso o dia escolhido não siga essas regras, o sistema exibe mensagem de erro.
 
+<!-- figura 2602cd7f079f -->
+
+> **[Figura, página 91, descrita em texto a partir da imagem]**
+>
+> Tela: Emissão DARF — data de pagamento inválida
+>
+> Janela "Emissão DARF - Documento de Arrecadação de Receitas Federais". Data de Pagamento: 28/10/2021. Aviso em vermelho: "A Data de Pagamento deve ser maior ou igual a 29/09/2021 e menor ou igual a 30/09/2021."
+
 Concluída a edição, clica-se em Emitir DARF . Se os débitos estiverem vencidos, a aplicação exibe uma tela com o de detalhamento dos acréscimos legais.
+
+<!-- figura 54535c195c47 -->
+
+> **[Figura, página 91, descrita em texto a partir da imagem]**
+>
+> Tela: "Emissão DARF - Detalhamento dos acréscimos legais"
+>
+> DARF - Documento de Arrecadação de Receitas Federais:
+>
+> | Campo | Valor |
+> |---|---|
+> | Data Pagamento | 29/09/2021 |
+> | Código da Receita | 1410 - CONTRIB PREVIDENCIÁRIA - PAGAMENTO UNIFICADO |
+> | Valor Principal | 11.650,00 |
+> | Valor Multa | 2.330,00 |
+> | Valor Juros | 928,49 |
+> | Valor Total | 14.908,49 |
+>
+> | Códigos de Receita | PA Débito | Data Vencimento | Valor Principal | Valor Multa | Valor Juros | Valor Total |
+> |---|---|---|---|---|---|---|
+> | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 06/2019 | 19/07/2019 | 2.350,00 | 470,00 | 187,29 | 3.007,29 |
+>
+> (Demais linhas fora da figura.)
 
 Em seguida, clica-se em Confirmar baixado na máquina do usuário.
 
@@ -1556,21 +3649,105 @@ O saldo a pagar mostrado na lista de declarações (tela inicial) não é altera
 
 O DARF comum (preenchimento manual) não é recuperado/vinculado na DCTFWeb, mas é reconhecido pelo sistema de cobrança.
 
+<!-- figura ae0b4913306e -->
+
+> **[Figura, página 92, descrita em texto a partir da imagem]**
+>
+> Tela: Janela "Abater Pagamentos Anteriores"
+>
+> "Selecione a(s) guia(s) para abatimento." — "Ou" — "Informe o número da Guia (sem pagamento confirmado) para abatimento." (campo). Botões: Confirmar, Cancelar.
+
 Após a seleção do DARF, clica-se em para concluir a operação. O sistema abaterá do DARF a ser emitido os valores constantes no documento de arrecadação informado.
 
 92
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 1741f0c11a09 -->
+
+> **[Figura, página 93, descrita em texto a partir da imagem]**
+>
+> Tela: Mensagem de guia abatida
+>
+> "Guia abatida com sucesso. Os valores abatidos serão exibidos na coluna pagamentos." Botão OK.
+
 Conforme mensagem do sistema, pode-se conferir os valores abatidos na coluna Pagamentos. Para verificar o quanto foi abatido por código de receita, deve-se clicar em Expandir .
 
+<!-- figura 24dd11372da1 -->
+
+> **[Figura, página 93, descrita em texto a partir da imagem]**
+>
+> Tela: Coluna "Pagamentos" após abater guia
+>
+> Coluna "Pagamentos" (Créditos Vinculados) em caixa vermelha; seta no botão "+".
+>
+> | Tributos/Códigos de Receita | Débito Apurado | Pagamentos | Saldo a Pagar |
+> |---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | 18.955,00 | 5.500,00 | 13.455,00 (marcado) |
+>
+> Link "Editar DARF". Botões: Abater Pagamentos Anteriores, Abater DComp, Emitir DARF.
+
 Caso o valor pago referente a um código de receita específico supere o valor do débito declarado, o valor na coluna Pagamentos ficará em vermelho. Exemplo: após ter enviado a DCTFWeb original e ter pagado o DARF, a empresa constata um erro e retifica a escrituração, reduzindo o valor declarado no CR 1082-01.
+
+<!-- figura 9caca3340bf5 -->
+
+> **[Figura, página 93, descrita em texto a partir da imagem]**
+>
+> Tela: Pagamentos abatidos, detalhados por código
+>
+> Coluna "Pagamentos" em caixa vermelha; 3.000,00 (em vermelho) circulado.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Pagamentos | Saldo a Pagar |
+> |---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 18.955,00 | 5.500,00 | 13.455,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 5.500,00 | 5.500,00 | 0,00 |
+> | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 11/2021 | 3.000,00 | 3.000,00 | 0,00 |
+> | 1099-01 - CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 11/2021 | 2.500,00 | 2.500,00 | 0,00 |
 
 Ressalta-se que somente ocorrerá o abatimento quando coincidirem os códigos de receita, período de apuração, CNO (se houver), e CNPJ Prest./Incorp./SCP (se houver), CNPJ do Débito (se houver) e Município do débito (se houver). Nesse caso, o pagamento poderá ser ajustado no SISTAD. 16.3. Emissão de DARF pelo Sicalcweb A emissão de DARF também pode ser feita pelo Sicalcweb. Foi disponibilizada essa opção para viabilizar o pagamento de débitos cujo vencimento ocorre antes do prazo de apresentação das escriturações ou da declaração.
 
 93
 
 Manual da DCTFWeb – janeiro/2025 A inclusão na DCTFWeb dos tributos que antes eram declarados na DCTF PGD, como o IRRF, IRPJ, CSLL, IPI, IOF, retenções de PIS, Cofins, etc., fez constar na declaração mensal débitos com períodos de apurações distintos: diário, decendial, quinzenal e trimestral. Assim, na DCTFWeb 04/2024, por exemplo, poderão constar débitos com outros vencimentos além do dia 20 do mês seguinte, que inclusive podem ser inferiores ao prazo de entrega da declaração:
+
+<!-- figura c72328122728 -->
+
+> **[Figura, página 94, descrita em texto a partir da imagem]**
+>
+> Tela: Débitos com períodos de apuração diários, decendiais, quinzenais e mensais
+>
+> Coluna PA Débito em caixa vermelha. (Cabeçalho fora da figura; colunas: código, PA, débito apurado, créditos e saldo; quatro colunas de crédito vazias ("-") foram omitidas.)
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Créditos | Saldo a Pagar |
+> |---|---|---|---|---|
+> | Total IRRF | | 1.600,00 | 578,00 | 1.022,00 |
+> | 0490-05 - IRRF - APLIC FUND INV DE CONV DEBITOS EXTERNO | 1º Decêndio | 450,00 | 28,00 | 422,00 |
+> | 0916-02 - IRRF - PREM OBT EM CONCURSOS SORTEIOS | 1º Decêndio | 200,00 | - | 200,00 |
+> | 0924-03 - IRRF - DEMAIS REND CAPITAL | 2º Decêndio | 300,00 | - | 300,00 |
+> | 3426-02 - IRRF - APLICACOES FINANCEIRAS RENDA FIXA PJ | 3º Decêndio | 150,00 | 150,00 | 0,00 |
+> | 5217-01 - IRRF - PAG BENEF NAO IDENT | 08/04/2024 | 100,00 | - | 100,00 |
+> | 5936-06 - IRRF -DEC JUST TRAB, EXCETO ART 12A L 7713/88 | 04/2024 | 400,00 | 400,00 | 0,00 |
+> | Total CSRF | | 600,00 | 8,70 | 591,30 |
+> | 3746-01 - COFINS - RET FONTE - AQUISIÇÃO DE AUTOPEÇAS | 1ª Quinzena | 250,00 | 8,70 | 241,30 |
+> | 3746-01 - COFINS - RET FONTE - AQUISIÇÃO DE AUTOPEÇAS | 2ª Quinzena | 350,00 | - | 350,00 |
+
+<!-- figura 6ab15669198f -->
+
+> **[Figura, página 94, descrita em texto a partir da imagem]**
+>
+> Tela: Emissão de DARF (código 5217, período diário)
+>
+> - Código ou nome da receita*: 5217 - 01 - DI - a partir de 01/01/1995 - IRRF - Pagamento a Beneficiário não Identificado - PAGAI[cortado]
+>
+> Aviso:
+> - "Atenção: antes de efetuar o pagamento, verifique se o débito não foi inscrito em Dívida Ativa da União, por meio do Portal e-CAC, serviço Certidões e Situação Fiscal - Consulta Pendências. Se já foi inscrito, o Darf deve ser emitido no Portal Regularize (acesso autenticado), opção Emitir Guia de Pagamento"
+> - "5217 - 01 - IRRF - Pagamento a Beneficiário não Identificado - PAGAMENTO A BENEFICIARIO NAO IDENTIFICADO"
+> - "Passível de pagamento por pessoa física e matriz"
+> - "O período de apuração é diário (DI) e inicia-se em 01/01/1995"
+> - "Informe a data no formato DD/MM/AAAA (dia, mês e ano)"
+> - "O valor total não pode ser inferior a R$10,00."
+>
+> Campos: Data de Consolidação* 08/04/2024; Tipo do Período de Apuração: DI - a partir de 01/01/1995; Período de Apuração* 08/04/2024; Número de Referência (vazio). Principal: Data de Vencimento* 08/04/2024; Valor do Principal* 100,00.
 
 Deve-se ter especial atenção ao emitir DARF pelo Sicalcweb, pois caso ocorra erro de preenchimento, este DARF não poderá ser importado/abatido pela DCTFWeb ou alocado pelos sistemas de cobrança da RFB. VOLTAR AO SUMÁRIO 16.4. DARF – Quotas de IRPJ e CSLL Os contribuintes que optaram por dividir o pagamento do IRPJ ou da CSLL em quotas têm uma funcionalidade específica para emissão do DARF.
 
@@ -1580,7 +3757,43 @@ Manual da DCTFWeb – janeiro/2025
 
 Os débitos divididos em quotas não serão incluídos no DARF consolidado junto com os demais débitos da declaração. Efetuada a divisão em quotas, deverão ser emitidos DARF separados para os débitos divididos em quotas e para os demais débitos da declaração. Caso o contribuinte tenha em sua declaração débitos com códigos de receita passíveis de divisão em quotas, mas não opte pela divisão ou cancele a divisão realizada, a DCTFWeb exibirá estes débitos junto com os outros códigos de receita não passíveis de divisão em quotas e serão incluídos no DARF consolidado. Para emissão do DARF acione a opção Quotas.
 
+<!-- figura c13b2ff50a63 -->
+
+> **[Figura, página 95, descrita em texto a partir da imagem]**
+>
+> Tela: Menu "Quotas" na edição da declaração
+>
+> Menu "Quotas" em caixa vermelha. Período de Apuração: 03/2025, Geral. As linhas com quota possível mostram a marca **Q** no lugar da caixa de seleção.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 63.000,00 | ☑ 63.000,00 |
+> | Total IRPJ | | 21.000,00 | ☑ 21.000,00 |
+> | 0220-01 IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 21.000,00 | Q 21.000,00 |
+> | Total CSLL | | 12.000,00 | ☑ 12.000,00 |
+> | 6012-01 CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 12.000,00 | Q 12.000,00 |
+> | Total IPI | | 30.000,00 | ☑ 30.000,00 |
+>
+> Link "Editar DARF"; botão "Emitir DARF".
+
 Será exibido o detalhamento da divisão efetuada com informações dos códigos de receita, do trimestre ao qual o débito se refere, o número da quota e o valor principal que deve ser recolhido. Selecione a quota que deseja emitir o DARF e acione o botão
+
+<!-- figura f09fc043aae3 -->
+
+> **[Figura, página 95, descrita em texto a partir da imagem]**
+>
+> Tela: Quotas — Geração de Guias
+>
+> Caixas de seleção em vermelho (marcada a 1ª quota de cada tributo); botões Desfazer Quotas, **Geração de Guias** (em caixa vermelha), Voltar.
+>
+> | Sel. | Códigos de Receita | PA Débito | Nr Cota | Valor Principal |
+> |---|---|---|---|---|
+> | ☑ | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 1 | 7.000,00 |
+> | | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 2 | 7.000,00 |
+> | | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 3 | 7.000,00 |
+> | ☑ | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 1 | 4.000,00 |
+> | | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 2 | 4.000,00 |
+> | | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 3 | 4.000,00 |
 
 Serão exibidas todas as quotas objeto de divisão para seleção e emissão do DARF. Selecione a quota que deseja e acione a opção emitir DARF.
 
@@ -1588,7 +3801,61 @@ Serão exibidas todas as quotas objeto de divisão para seleção e emissão do 
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura b39965552337 -->
+
+> **[Figura, página 96, descrita em texto a partir da imagem]**
+>
+> Tela: Quotas — selecionar e "Emitir DARF"
+>
+> Em caixas vermelhas: as marcações da 1ª quota de cada tributo (desmarcadas) e o botão **Emitir DARF**. Também "Voltar".
+>
+> | Códigos de Receita | PA Débito | Data Vencimento | Nr Cota | Valor Principal | Valor Total |
+> |---|---|---|---|---|---|
+> | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 30/04/2025 | 1 | 7.000,00 | 7.000,00 |
+> | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 30/05/2025 | 2 | 7.000,00 | 7.000,00 |
+> | 0220-01 - IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 30/06/2025 | 3 | 7.000,00 | 7.000,00 |
+> | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 30/04/2025 | 1 | 4.000,00 | 4.000,00 |
+> | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 30/05/2025 | 2 | 4.000,00 | 4.000,00 |
+> | 6012-01 - CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL | 1º Trimestre/2025 | 30/06/2025 | 3 | 4.000,00 | 4.000,00 |
+
+<!-- figura f946fd43726a -->
+
+> **[Figura, página 96, descrita em texto a partir da imagem]**
+>
+> Modelo: DARF da 1ª quota de IRPJ e CSLL
+>
+> Receita Federal — Documento de Arrecadação de Receitas Federais.
+>
+> - CNPJ: (dado de exemplo); Razão Social: (dado de exemplo).
+> - Período de Apuração: Março/2025; Data de Vencimento: 30/04/2025; Número do Documento: 07.16.25035.6800173-4; Pagar este documento até: 30/04/2025.
+> - Observações: (vazio). Valor Total do Documento: 11.000,00.
+>
+> Composição do Documento de Arrecadação:
+>
+> | Código | Denominação | Principal | Multa | Juros | Total |
+> |---|---|---|---|---|---|
+> | 0220 | IRPJ - OB L REAL-DEMAIS BAL TRIM — 01 IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO — PA:1º Trimestre/2025 Vencimento:30/04/2025 | 7.000,00 | | | 7.000,00 |
+> | 6012 | CSLL - DEMAIS BAL TRIM — 01 CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - A — PA:1º Trimestre/2025 Vencimento:30/04/2025 | 4.000,00 | | | 4.000,00 |
+> | | Totais | 11.000,00 | | | 11.000,00 |
+
 Caso o contribuinte selecione quotas com vencimentos diferentes será emitido um único DARF com a data de pagamento igual ao vencimento mais recente. Se o usuário quiser desistir da opção de divisão em quotas, deve utilizar a função “Desfazer Quotas”.
+
+<!-- figura f130c70d5980 -->
+
+> **[Figura, página 96, descrita em texto a partir da imagem]**
+>
+> Tela: Quotas (lucro presumido) — Desfazer Quotas
+>
+> Caixas de seleção e botão **Desfazer Quotas** em vermelho. Também Geração de Guias e Voltar.
+>
+> | Sel. | Códigos de Receita | PA Débito | Nr Cota | Valor Principal |
+> |---|---|---|---|---|
+> | ☑ | 2089-01 - IRPJ - LUCRO PRESUMIDO | 1º Trimestre/2024 | 1 | 5.000,00 |
+> | | 2089-01 - IRPJ - LUCRO PRESUMIDO | 1º Trimestre/2024 | 2 | 5.000,00 |
+> | ☑ | 2372-01 - CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA | 1º Trimestre/2024 | 1 | 3.000,00 |
+> | | 2372-01 - CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA | 1º Trimestre/2024 | 2 | 3.000,00 |
+>
+> Texto abaixo: "Após clicar no botão [Desfazer Quotas], não pode esquecer de confirmar a operação, clicando no botão [Salvar Quotas]."
 
 Após clicar no botão a operação, clicando no botão
 
@@ -1598,11 +3865,39 @@ Após clicar no botão a operação, clicando no botão
 
 Manual da DCTFWeb – janeiro/2025 As opções de “Calcular Quotas” e “Desfazer Quotas” só estão disponíveis enquanto a DCTFWeb estiver “Em andamento”. Importante saber que, após confirmada a divisão em quotas, os débitos ganham um indicador “Q” e não podem mais receber vinculações, nem serão incluídos em DARF com os demais débitos. Se for necessário rever a opção de quotas, será preciso criar uma DCTFWeb retificadora no próprio sistema DCTFWeb, conforme instruções contidas no item 17.2. 16.5. Pagamento em atraso Ao gerar o DARF, o sistema verifica o período de apuração da declaração e calcula o valor da multa e dos juros de mora para cada débito, separadamente. No caso de emissão em lote, a aplicação totaliza os débitos de todas as declarações selecionadas que contenham saldo a pagar, inclusive as multas e os juros, se devidos, consolidando todos os valores em um único documento de arrecadação. 16.6. Pagamento mínimo Não é possível emitir DARF com valor inferior ao mínimo estabelecido pela legislação vigente. Atualmente esse valor é R$10,00 (dez reais). Ao tentar emitir o DARF com valor abaixo do permitido, a aplicação retorna mensagem informando a impossibilidade de realizar a operação.
 
+<!-- figura fb5c85d23e16 -->
+
+> **[Figura, página 97, descrita em texto a partir da imagem]**
+>
+> Tela: Guia em lote recusada — saldo inferior a R$ 10,00
+>
+> Aviso vermelho: "Atenção! O saldo a pagar é inferior a R$10,00. A guia de pagamento não poderá ser emitida. Verifique na relação de declarações se há valores devidos inferiores a R$10,00 que acumulados ultrapassem R$10,00 e/ou efetue o pagamento junto com o débito da declaração imediatamente posterior. Não haverá cobrança de acréscimos legais."
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 11/2021 | 29/09/2021 11:17:20 | Geral | eSocial | Original | Ativa | 10,00 | ☐ 7,00 |
+> | 10/2021 | 29/09/2021 11:17:13 | Geral | eSocial | Original | Ativa | 10,00 | ☑ 7,00 (em caixa vermelha) |
+>
+> Botão "Emitir Guia em Lote" em caixa vermelha.
+
 Assim, se uma DCTFWeb tiver saldo a pagar inferior ao valor mínimo, o contribuinte deve emitir o DARF em lote , selecionando uma ou mais declarações subsequentes até chegar à quantia mínima. Não haverá cobrança de acréscimos legais até que se possa emitir o DARF.
 
 97
 
 Manual da DCTFWeb – janeiro/2025
+
+<!-- figura 17edef2bbe51 -->
+
+> **[Figura, página 98, descrita em texto a partir da imagem]**
+>
+> Tela: Guia em lote somando saldos inferiores a R$ 10,00
+>
+> As duas marcações de "Saldo a Pagar" e o botão "Emitir Guia em Lote" em caixas vermelhas.
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 11/2021 | 29/09/2021 11:17:20 | Geral | eSocial | Original | Ativa | 10,00 | ☑ 7,00 |
+> | 10/2021 | 29/09/2021 11:17:13 | Geral | eSocial | Original | Ativa | 10,00 | ☑ 7,00 |
 
 Nas situações em que houver pagamento parcial dos débitos da DCTFWeb, restando diferença a pagar inferior a R$10,00, é necessário primeiro ajustar o “Saldo a Pagar” exibido na Relação de Declarações. Somente depois do ajuste, o DARF em lote poderá ser emitido. Nesses casos, deve-se: 1) retificar a declaração a partir do próprio portal da DCTFWeb, clicando no botão “Retificar”, caso não exista retificadora na situação “em andamento”; 2) editar a declaração retificadora; 3) importar os pagamentos por meio da função Créditos Vinculáveis > Pagamento > Importar da RFB; 4) vincular os pagamentos, clicando em “Aplicar Vinculação Automática”; 5) conferir se o saldo a pagar apresenta somente a diferença inferior a R$10,00; 6) transmitir a DCTFWeb retificadora, após os procedimentos acima; 7) emitir o DARF em lote. VOLTAR AO SUMÁRIO 17. DCTFWEB RETIFICADORA A alteração das informações prestadas na DCTFWeb, nas hipóteses em que admitida, será efetuada mediante apresentação de DCTFWeb retificadora, que deve ser elaborada com observância das normas estabelecidas para a declaração original. Na retificadora, devem constar não somente as informações retificadas, mas todos os outros dados informados na declaração original. A apresentação da declaração retificadora independe de autorização administrativa e terá a mesma natureza da declaração anteriormente apresentada, substituindo-a integralmente. Serve para declarar novos débitos, aumentar ou reduzir os valores de tributos já informados ou efetivar alteração nos créditos vinculados. O direito de retificar a DCTFWeb extingue-se em 05 (cinco) anos contados a partir do primeiro dia do exercício seguinte ao qual se refere a declaração.
 
@@ -1620,7 +3915,37 @@ Quando for feito novo fechamento da escrituração ou novo encerramento do MIT e
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 33d5a9a82448 -->
+
+> **[Figura, página 100, descrita em texto a partir da imagem]**
+>
+> Tela: Relação de Declarações — retificar e situações
+>
+> Coluna Situação em caixa vermelha; seta no ícone de retificar da 1ª linha; na última linha os ícones (visualizar, recibo, documento; sem retificar) em caixa vermelha.
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar | Serviços |
+> |---|---|---|---|---|---|---|---|---|
+> | 2021 | 26/08/2021 15:06:35 | 13º Salário | eSocial | Original | Ativa | 12.100,00 | 3.100,00 | visualizar, retificar, recibo, documento |
+> | 11/2021 | 01/10/2021 11:45:23 | Geral | eSocial | Retificadora | Ativa | 18.500,00 | 14.800,00 | visualizar, retificar, recibo, documento |
+> | 11/2021 | 01/10/2021 11:45:00 | Geral | eSocial | Original | Retificada | 18.500,00 | 14.800,00 | visualizar, recibo, documento |
+> | 10/2021 | | Geral | eSocial, REINF CP | Retificadora | Em andamento | 13.600,00 | 4.600,00 | editar, transmitir |
+> | 10/2021 | 24/08/2021 17:42:36 | Geral | eSocial, REINF CP | Original | Ativa | 235.000,00 | 227.000,00 | visualizar, recibo, documento |
+
 Ressalta-se que a opção de retificar a partir da aplicação DCTFWeb ( ) não fica disponível para as declarações ativas que tiverem retificadora “em andamento” originada pelo envio de escrituração digital. É o que ocorre, no exemplo utilizado, com a declaração do PA 10/2021. Ao clicar na opção, o sistema solicita confirmar a criação da retificadora, informando que se trata de uma réplica da DCTFWeb atual. Feita a confirmação, gera-se a nova declaração na situação “em andamento”.
+
+<!-- figura b4214b029118 -->
+
+> **[Figura, página 100, descrita em texto a partir da imagem]**
+>
+> Tela: Retificadora em andamento criada
+>
+> A linha em andamento está em caixa vermelha.
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar | Serviços |
+> |---|---|---|---|---|---|---|---|---|
+> | 11/2021 | | Geral | eSocial | Retificadora | Em andamento | 18.500,00 | 14.800,00 | editar, excluir, transmitir |
+> | 11/2021 | 01/10/2021 11:45:23 | Geral | eSocial | Retificadora | Ativa | 18.500,00 | 14.800,00 | visualizar, recibo, documento |
+> | 11/2021 | 01/10/2021 11:45:00 | Geral | eSocial | Original | Retificada | 18.500,00 | 14.800,00 | visualizar, recibo, documento |
 
 A DCTFWeb retificadora criada a partir da aplicação pode ser excluída ao se clicar no botão Excluir . Essa funcionalidade não é disponibilizada para as retificadoras originadas do eSocial, da EFD-Reinf ou do MIT. 17.3. Limitações das declarações retificadoras A retificação não produzirá efeitos quando incorrer nas situações descritas nas próximas duas seções, que se referem aos débitos enviados para cobrança judicial ou objeto de fiscalização. 17.3.1.
 
@@ -1644,7 +3969,27 @@ Manual da DCTFWeb – janeiro/2025
 
 Também é obrigatória a apresentação de DCTFWeb sem movimento nas seguintes situações: 1. Período de apuração (PA) de início de atividades, mas sem movimento; 2. PA de início da obrigatoriedade: mês em que o contribuinte passou a ser obrigado ao envio da DCTFWeb, se posterior ao PA de início de atividades, sem movimento; 3. PA seguinte àquele em que o MEI passa a ser empresa do Simples Nacional, desde que continue sem movimento; 4. PA seguinte àquele em a empresa do Simples Nacional com movimento passa a ser MEI sem movimento. Após a transmissão do eSocial sem movimento, o sistema gera automaticamente a DCTFWeb sem movimento, que fica na situação “em andamento”, na tela inicial.
 
+<!-- figura df7ba987db2d -->
+
+> **[Figura, página 102, descrita em texto a partir da imagem]**
+>
+> Tela: Declaração original sem movimento em andamento
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 03/2024 | | Geral | eSocial | Original sem movimento | Em andamento | 0,00 | 0,00 |
+>
+> Serviços: editar, transmitir. Botão "Transmitir Em Lote".
+
 Esse tipo de declaração contém somente informações cadastrais. Segue um exemplo da tela de edição:
+
+<!-- figura 861c80f48d07 -->
+
+> **[Figura, página 102, descrita em texto a partir da imagem]**
+>
+> Tela: Edição de declaração sem débitos
+>
+> Menu: Dados Cadastrais, Relatórios. Período de Apuração: 01/2022, Geral. Total Apurado Empresa (dado de exemplo): Débito Apurado 0,00; Saldo a Pagar 0,00. Botões: Transmitir, Voltar; "Exibir Resumo da Situação"; "Filtros".
 
 Transmitida a DCTFWeb sem movimento, esta terá efeito até que ocorra nova obrigatoriedade de declarar.
 
@@ -1654,6 +3999,18 @@ Manual da DCTFWeb – janeiro/2025
 
 A obrigação de enviar DCTFWeb relativa ao mês de janeiro de cada ano enquanto persistir a condição de inexistência de fato gerador a declarar foi revogada pela Instrução Normativa RFB nº 2094, de 15 de julho de 2022. O contribuinte pessoa física que entrega a sua declaração por meio de seu CPF é dispensado da apresentação de DCTFWeb sem movimento. MEI só deve apresentar DCTFWeb sem movimento se já tiver apresentado uma com movimento antes. Esta regra se aplica inclusive no caso do MEI que estava enquadrado como empresa do Simples Nacional e, nesta qualidade, tenha entregado DCTFWeb com movimento no mês anterior. Nesta situação, a declaração sem movimento deverá ser enviada no primeiro mês após o enquadramento como MEI, se o contribuinte não apresentar movimento. O mesmo ocorre com o fundo público especial (natureza jurídica 131-7, 132-5 ou 133-3): se apresentar DCTFWeb, ficará obrigado a entregar uma declaração sem movimento quando não houver mais novos fatos geradores. A DCTFWeb sem movimento originada do MIT pode ser transmitida com a conta GOV.BR (prata ou ouro) do responsável pelo CNPJ perante a RFB. Neste caso, após acessar o portal do e-CAC com o CPF do responsável pelo CNPJ, deve alterar o perfil de acesso para “Responsável Legal do CNPJ perante a RFB”. VOLTAR AO SUMÁRIO 19. DCTFWEB 13º SALÁRIO (ANUAL) A DCTFWeb 13º Salário, ou Anual, serve para declarar as contribuições previdenciárias incidentes sobre a Gratificação de Natal, instituída pela Lei 4.090/1962. É gerada a partir do envio do eSocial relativo ao 13º Salário. Essa categoria de declaração não recebe informações da EFD-Reinf ou do MIT, como ocorre com a DCTFWeb Geral.
 
+<!-- figura 95423d144248 -->
+
+> **[Figura, página 103, descrita em texto a partir da imagem]**
+>
+> Tela: Declaração 13º Salário retificadora em andamento
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 2021 | | 13º Salário | eSocial | Retificadora | Em andamento | 12.100,00 | 10.100,00 |
+>
+> Serviços: editar, transmitir. Botão "Transmitir Em Lote".
+
 No exemplo, houve a transmissão do eSocial relativo ao 13º salário do ano 2021. Dessa forma, a DCTFWeb Anual de 2021 foi automaticamente
 
 103
@@ -1661,6 +4018,20 @@ No exemplo, houve a transmissão do eSocial relativo ao 13º salário do ano 202
 Manual da DCTFWeb – janeiro/2025 criada, na situação “em andamento”.
 
 ! A DCTFWeb 13º Salário só deve ser transmitida quando houver valores a declarar, ou seja, não deve ser entregue a DCTFWeb 13º Salário sem movimento. Após a criação da DCTFWeb 13º Salário, os passos são os mesmos da DCTFWeb Geral, conforme já abordados, especialmente a partir da seção Edição de uma DCTFWeb. Assim, o contribuinte pode, por exemplo, editar a declaração para alterar as informações relativas aos créditos vinculáveis, ou mesmo transmiti-la diretamente da tela inicial do sistema. Após a entrega, fica habilitada a emissão do documento de arrecadação. Se o contribuinte quiser utilizar adiantamento de retenção, deve seguir os procedimentos descritos no item 12.4.
+
+<!-- figura 7c0473e96922 -->
+
+> **[Figura, página 104, descrita em texto a partir da imagem]**
+>
+> Tela: Edição da DCTFWeb 13º Salário
+>
+> Período de Apuração: 2021; Categoria: 13º Salário. Menu: Dados Cadastrais, Créditos Vinculáveis, Relatórios.
+>
+> | Tributos/Códigos de Receita | Débito Apurado | Outros Créditos: Suspensão | Deduções: Salário-Maternidade | Saldo a Pagar |
+> |---|---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | 12.100,00 | 1.563,88 | 2.000,00 | 8.536,12 (marcado) |
+>
+> Link "Editar DARF". Botões: Abater Pagamentos Anteriores, Abater DComp, Emitir DARF.
 
 VOLTAR AO SUMÁRIO
 
@@ -1670,6 +4041,18 @@ VOLTAR AO SUMÁRIO
 
 Manual da DCTFWeb – janeiro/2025 e símbolos, publicidade, propaganda e de transmissão de espetáculos desportivos. Fez-se a separação acima, pois a Lei define de maneira diferente a responsabilidade pela retenção do tributo, de acordo com a origem da receita bruta. Dessa forma, a DCTFWeb Espetáculo Desportivo (Diária) se aplica somente ao item 1 e será abordada na próxima seção: Obrigações da entidade promotora do evento. Quanto às receitas do item 2, os respectivos tributos previdenciários são declarados por meio de DCTFWeb Geral (Mensal), conforme tratado na seção Obrigações da empresa ou entidade que efetuar pagamentos. 20.1. Obrigações da entidade promotora do evento Cabe à entidade promotora do evento a responsabilidade de reter 5% da receita bruta decorrente do espetáculo desportivo e recolher o tributo aos cofres públicos (§7 do art. 22 da Lei nº 8.212/91). As informações devem ser prestadas e o DARF quitado no prazo de até 2 dias úteis após a realização do evento. Dessa forma, a entidade deve enviar a EFD-Reinf com o evento respectivo. A transmissão da escrituração digital gera automaticamente a DCTFWeb Espetáculo Desportivo na situação “em andamento”.
 
+<!-- figura 3304a2568260 -->
+
+> **[Figura, página 105, descrita em texto a partir da imagem]**
+>
+> Tela: Declaração de Espetáculo Desportivo em andamento
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 01/10/2021 | | Espetáculo Desportivo | REINF CP | Original | Em andamento | 3.000,00 | 3.000,00 |
+>
+> Serviços: editar, transmitir.
+
 Diferentemente da DCTFWeb Geral, a DCTFWeb Espetáculo Desportivo só recebe apurações da EFD-Reinf. Não há apuração proveniente do eSocial ou do MIT.
 
 Caso ocorra mais de um evento no mesmo dia, as informações devem ser agrupadas na DCTFWeb Espetáculo Desportivo referente a esse dia (PA). Ao editar a declaração, pode-se visualizar o código de receita relativo à retenção, que representa um débito para a entidade promotora do evento desportivo:
@@ -1678,21 +4061,99 @@ Caso ocorra mais de um evento no mesmo dia, as informações devem ser agrupadas
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura 673b5153b674 -->
+
+> **[Figura, página 106, descrita em texto a partir da imagem]**
+>
+> Tela: Declaração de Espetáculo Desportivo — débito 1151-01
+>
+> Período de Apuração: 01/10/2021; Categoria: Espetáculo Desportivo. A linha 1151-01 está em caixa vermelha.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 3.000,00 | 3.000,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 3.000,00 | 3.000,00 |
+> | 1151-01 - CP PATRONAL - RECEITA ESPETÁCULOS DESPORTIVOS | 01/10/2021 | 3.000,00 | 3.000,00 |
+>
+> Botões: Transmitir, Voltar.
+
 Transmitida a declaração, o sistema permite a emissão do DARF, assim como ocorre com os outros tipos de DCTFWeb. O documento deve ser emitido e pago até o 2º dia útil após a realização do evento. Caso o contribuinte tenha transmitido uma DCTFWeb Espetáculo Desportivo por equívoco, quando não estava obrigado a fazê-lo, deve enviar uma DCTFWeb de Exclusão a fim de retirar os débitos da cobrança. Esse assunto é tratado na seção DCTFWeb de Exclusão. 20.2. Obrigações da empresa ou entidade que efetuar pagamentos Por outro lado, também deve reter 5% a empresa ou entidade que efetuar pagamentos a associação desportiva que mantém equipe de futebol profissional a título de patrocínio, licenciamento de uso de marcas e símbolos, publicidade, propaganda e transmissão de espetáculos (§9 do art. 22 da Lei nº 8.212/91). As informações devem ser prestadas e o DARF quitado no prazo regular de cada uma dessas obrigações tributárias. Não há, portanto, prazo diferenciado, como ocorre com a retenção sobre a receita decorrente de espetáculos desportivos tratada na seção anterior. Desse modo, a empresa patrocinadora deve efetuar a retenção e entregar a EFD-Reinf com o evento correspondente, juntamente com os demais eventos mensais dessa escrituração digital. Transmitida a EFD-Reinf, a declaração que receberá esses dados será uma DCTFWeb Geral (Mensal). Conforme já salientado, a DCTFWeb Espetáculo Desportivo (Diária) não se aplica a esta situação.
 
 106
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura d1d7a81aeeb8 -->
+
+> **[Figura, página 107, descrita em texto a partir da imagem]**
+>
+> Tela: Declaração Geral retificadora em andamento
+>
+> | Período de Apuração | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|
+> | 10/2021 | Geral | eSocial, REINF CP | Retificadora | Em andamento | 17.600,00 | 7.000,00 |
+>
+> Serviços: editar, transmitir.
+
 Ao editar a DCTFWeb, pode-se visualizar o valor do débito referente à retenção no seguinte código de receita:
 
+<!-- figura 89f6f210f8e7 -->
+
+> **[Figura, página 107, descrita em texto a partir da imagem]**
+>
+> Tela: Débito de patrocínio a clubes de futebol (1151-02)
+>
+> A linha 1151-02 está em caixa vermelha. (Cabeçalho fora da figura.)
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Crédito | Saldo a Pagar |
+> |---|---|---|---|---|
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 3.000,00 | 2.000,00 | 1.000,00 |
+> | 1082-01 - CP SEGURADOS - EMPREGADOS/AVULSO | 10/2021 | 3.000,00 | 2.000,00 | 1.000,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 14.600,00 | 1.000,00 | 13.600,00 |
+> | 1138-01 - CP PATRONAL - EMPREGADOS/AVULSOS | 10/2021 | 5.000,00 | 1.000,00 | 4.000,00 |
+> | 1151-02 - CP PATRONAL - PATROCÍNIO CLUBES DE FUTEBOL | 10/2021 | 7.000,00 | - | 7.000,00 |
+> | 1646-01 - CP PATRONAL - GILRAT AJUSTADO | 10/2021 | 2.600,00 | - | 2.600,00 |
+
 A DCTFWeb Geral receberá também as informações oriundas do eSocial e deverá ser transmitida até o último dia útil do mês seguinte. Entregue a declaração, o sistema permite a emissão do DARF, da forma como ocorre com os outros tipos de DCTFWeb. O documento deve ser emitido e pago até o dia 20 do mês seguinte. VOLTAR AO SUMÁRIO 21. DCTFWEB AFERIÇÃO A DCTFWeb de Aferição é gerada e transmitida diretamente a partir do Sero – Serviço Eletrônico para Aferição de Obras. A transmissão da declaração é necessária, a fim de possibilitar a emissão da certidão negativa de débitos (CND), com vistas à averbação da obra no registro de imóveis.
+
+<!-- figura 98694707f6d4 -->
+
+> **[Figura, página 107, descrita em texto a partir da imagem]**
+>
+> Tela: Declaração de Aferição (origem SERO)
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 10/2021 | 01/10/2021 15:28:24 | Aferição - CNO 00.000.00123/51 | SERO | Original | Ativa | 1.155,00 | 1.155,00 |
+>
+> Serviços: visualizar, recibo, documento. Botão "Emitir Guia em Lote".
 
 Na aplicação DCTFWeb, é possível consultar os débitos declarados, o recibo de entrega e o extrato de processamento, além de emitir o DARF. Entretanto, não é possível retificar a declaração na própria aplicação, pois a DCTFWeb de Aferição é transmitida automaticamente a partir do Sero.
 
 107
 
 Manual da DCTFWeb – janeiro/2025
+
+<!-- figura a51c83433d31 -->
+
+> **[Figura, página 108, descrita em texto a partir da imagem]**
+>
+> Tela: Débitos de declaração de Aferição (códigos -31)
+>
+> Período de Apuração: 10/2021; Categoria: Aferição - CNO: 00.000.00123/51. Todas as linhas marcadas.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|
+> | Total Apurado CPF (dado de exemplo) | | 1.155,00 | 1.155,00 |
+> | Total Apurado - CNO 00.000.00123/51 | | 1.155,00 | 1.155,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 300,00 | 300,00 |
+> | 1082-31 - CP SEGURADOS - EMPREGADOS - AFERIÇÃO | 10/2021 | 300,00 | 300,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 750,00 | 750,00 |
+> | 1138-31 - CP PATRONAL - EMPREGADOS - AFERIÇÃO | 10/2021 | 500,00 | 500,00 |
+> | 1646-31 - CP PATRONAL - GILRAT - AFERIÇÃO | 10/2021 | 250,00 | 250,00 |
+> | Total CONTRIBUIÇÃO PARA OUTRAS ENTIDADES E FUNDOS | | 105,00 | 105,00 |
+>
+> Link "Editar DARF".
 
 DCTFWeb Aferição deve ser transmitida pelo responsável por obra de construção civil até o último dia do mês em que realizar a aferição da obra por meio do Sero. Detalhes sobre o Serviço Eletrônico para Aferição de Obras podem ser consultados no Manual do Sero. 21.1. Fluxo de informações Sero x DCTFWeb
 
@@ -1708,7 +4169,42 @@ VOLTAR AO SUMÁRIO 22. DCTFWEB DE RECLAMATÓRIA TRABALHISTA A DCTFWeb de Reclama
 
 Manual da DCTFWeb – janeiro/2025 Nesse sentido, a reclamatória trabalhista (RT) de que resulte pagamento de verbas salariais ou que reconheça vínculo empregatício aos trabalhadores reclamantes são passíveis de declaração na DCTFWeb RT Após a sua transmissão, o contribuinte deve acessar o e-CAC, a fim de emitir o DARF para recolhimento das contribuições devidas, se for o caso.
 
+<!-- figura b14ea09dca19 -->
+
+> **[Figura, página 109, descrita em texto a partir da imagem]**
+>
+> Tela: Declaração de Reclamatória Trabalhista
+>
+> "Período de Apuração" em caixa vermelha.
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|---|---|---|---|
+> | 10/2022 | 30/11/2022 15:15:15 | Reclamatória Trabalhista - Processo 123456789012345 | eSocial | Retificadora | Ativa | 1.020,00 | 1.020,00 |
+>
+> Serviços: visualizar, recibo, documento. Botão "Emitir Guia em Lote".
+
 O período de apuração da DCTFWeb de Reclamatória Trabalhista corresponde ao mês em que os valores constantes da decisão/acordo passaram a ser definitivos (liquidados). O mês/PA poderá ser aquele em que ocorrer: 1) trânsito em julgado da decisão líquida proferida no processo trabalhista; 2) homologação de acordo judicial; 3) trânsito em julgado da decisão homologatória dos cálculos de liquidação da sentença; 4) celebração do acordo celebrado perante CCP ou Ninter; ou 5) determinação judicial para cumprimento antecipado da decisão, ainda que parcial. Segue exemplo de um DARF de reclamatória trabalhista:
+
+<!-- figura 129c4a98d95d -->
+
+> **[Figura, página 109, descrita em texto a partir da imagem]**
+>
+> Modelo: DARF de Reclamatória Trabalhista (períodos diversos, com multa e juros)
+>
+> Receita Federal — Documento de Arrecadação de Receitas Federais.
+>
+> - CNPJ: (dado de exemplo); Razão Social: (dado de exemplo).
+> - Período de Apuração: Diversos; Data de Vencimento: (vazio); Número do Documento: 07.16.23058.6599473-1; Pagar este documento até: 27/02/2023.
+> - Observações: "Nº Recibo Declaração: 22000000406 / Processo: 123456789012345". Valor Total do Documento: 2.476,47.
+>
+> Composição do Documento de Arrecadação (figura cortada após a quarta linha):
+>
+> | Código | Denominação | Principal | Multa | Juros | Total |
+> |---|---|---|---|---|---|
+> | 1082 | CONTR PREV DESCONTA SEGURADO-EMPREGADO/AVULSO — 57 CP SEGURADOS - EMPREGADO CONTRATADO POR MEI - R — PA:12/2008 Vencimento:20/01/2009 | 10,00 | 2,00 | 12,35 | 24,35 |
+> | 1082 | idem — PA:01/2009 Vencimento:20/02/2009 | 50,00 | 10,00 | 61,35 | 121,35 |
+> | 1138 | CONTRIB PREVIDENCIÁRIA EMPRESA/EMPREGADOR — 57 CP PATRONAL - MEI-RT — PA:12/2008 Vencimento:20/01/2009 | 20,00 | 4,00 | 24,71 | 48,71 |
+> | 1138 | idem — PA:01/2009 Vencimento:20/02/2009 | 60,00 | 12,00 | 73,62 | 145,62 |
 
 109
 
@@ -1716,13 +4212,72 @@ Manual da DCTFWeb – janeiro/2025
 
 Poderão ser declarados na DCTFWeb de Reclamatória Trabalhista débitos decorrentes de verbas remuneratórias ou de reconhecimento de vínculo empregatício, desde que sentença transitada ou acordo homologado em ação trabalhista forem exarados a partir de 01/10/2023 e se refiram a períodos a partir do mês de dezembro de 2008. Débitos anteriores a esse PA (12/2008) devem ser pagos em GPS, mesmo se informados no eSocial. Para sentença/acordo anterior a 01/10/2023, prevalece a regra antiga: informar a GFIP de reclamatória (ex.: GFIP 650) e recolher os valores devidos de CP via GPS de reclamatória (ex.: GPS código 2909).
 
+<!-- figura a7d88b694a56 -->
+
+> **[Figura, página 110, descrita em texto a partir da imagem]**
+>
+> Tela: Débitos de Reclamatória Trabalhista
+>
+> Período de Apuração: 01/2023; Categoria: Reclamatória Trabalhista - Processo: 0000123-76.2014.4.03.6103. Todas as linhas marcadas.
+>
+> | Tributos/Códigos de Receita | PA Débito | Débito Apurado | Saldo a Pagar |
+> |---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | | 19.100,00 | 19.100,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA SEGURADOS | | 5.000,00 | 5.000,00 |
+> | 1082-57 - CP SEGURADOS - EMPREGADO CONTRATADO POR MEI - RT | 12/2017 | 5.000,00 | 5.000,00 |
+> | Total CONTRIBUIÇÃO PREVIDENCIÁRIA PATRONAL | | 6.000,00 | 6.000,00 |
+> | 1138-57 - CP PATRONAL - MEI-RT | 12/2017 | 6.000,00 | 6.000,00 |
+> | Total IRRF | | 8.100,00 | 8.100,00 |
+> | 1889-51 - IRRF - RENDIMENTO ACUMUL - ART 12-A L 7713/88 | 12/2017 | 4.000,00 | 4.000,00 |
+> | 5936-56 - IRRF -DEC JUST TRAB, EXCETO ART 12A L 7713/88 | 12/2017 | 4.100,00 | 4.100,00 |
+>
+> Link "Editar DARF". Botões: Abater Pagamentos Anteriores, Emitir DARF.
+
 Só é permitida a informação de um processo judicial ou de uma demanda submetida a CCP/NINTER por DCTFWeb RT. O detalhamento do processo ou da demanda será feito na escrituração do eSocial. Caso exista a necessidade de excluir uma DCTFWeb de Reclamatória Trabalhista, o contribuinte deve seguir as instruções contidas no item DCTFWeb de Exclusão. Os dados identificadores do processo judicial ou da demanda submetida a CCP/NINTER serão exibidos na tela seguinte, constante do menu Dados Cadastrais > Dados Identificação do Contribuinte, bem como em todos os relatórios gerados pela DCTFWeb.
 
 110
 
 Manual da DCTFWeb – janeiro/2025
 
+<!-- figura d4491974a191 -->
+
+> **[Figura, página 111, descrita em texto a partir da imagem]**
+>
+> Tela: Dados Identificação do Contribuinte (Reclamatória Trabalhista)
+>
+> Os campos da reclamatória (de "Tipo Processo" até o código da vara) estão em caixa vermelha.
+>
+> | Campo | Valor |
+> |---|---|
+> | CNPJ/CPF | (dado de exemplo) |
+> | Nome do Contribuinte | (dado de exemplo) |
+> | Período de Apuração | 01/2023 |
+> | Início da Obrigatoriedade à DCTFWeb | 01-04-2019 |
+> | Classificação Tributária | 99 - Pessoas Jurídicas em Geral |
+> | Natureza Jurídica | 2062 - Sociedade Empresária Limitada |
+> | Tipo de declaração | Original, Com movimento, Com débitos |
+> | Missão Diplomática ou Repartição Consular | Sem acordo |
+> | Tipo Processo Reclamatória Trabalhista | Processo Judicial |
+> | Número Processo/Demanda Trabalhista | 0000123-76.2014.4.03.6103 |
+> | Tipo CCP | |
+> | Data Decisão Reclamatória Trabalhista | 30/06/2021 |
+> | UF Vara Reclamatória | MG |
+> | Código Município Reclamatória IBGE | 3106200 |
+> | Código de Identificação da Vara em que o processo tramitou | 13 |
+
 Se houver necessidade de retificar a DCTFWeb de Reclamatória Trabalhista e caso já tenha ocorrido pagamentos anteriores (ou mesmo parcelamento), é possível vincular estes créditos na declaração nova. Neste caso, basta importar ou inserir os pagamentos/parcelamentos anteriores na declaração retificadora em andamento, antes da sua transmissão.
+
+<!-- figura b5d99e7b73e8 -->
+
+> **[Figura, página 111, descrita em texto a partir da imagem]**
+>
+> Tela: Crédito de Parcelamento vinculado
+>
+> Coluna "Créditos Vinculados / Outros Créditos / Parcelamento" em caixa vermelha.
+>
+> | Tributos/Códigos de Receita | Débito Apurado | Parcelamento | Saldo a Pagar |
+> |---|---|---|---|
+> | Total Apurado Empresa (dado de exemplo) | 19.100,00 | 4.000,00 | 15.100,00 |
 
 Após incluir os créditos, basta clicar em “Aplicar Vinculação Automática” para que eles sejam vinculados aos débitos e, consequentemente, diminuam o saldo a pagar da DCTFWeb. VOLTAR AO SUMÁRIO 23. DCTFWEB DE EXCLUSÃO Deverá ser apresentada uma DCTFWeb de Exclusão, quando houver necessidade de excluir totalmente uma DCTFWeb de Espetáculo Desportivo, de Aferição ou de Reclamatória Trabalhista transmitida anteriormente, em face da inexistência de obrigatoriedade de entrega. A DCTFWeb de Exclusão não é aceita pelo sistema quando implicar em excluir débito com impedimento de retificação (item 17.3) Exemplo: débito que já tenha sido inscrito em DAU ou que esteja sob procedimento de auditoria interna. Inexistindo qualquer uma dessas situações, a DCTFWeb poderá ser aceita e produzirá os efeitos dela decorrentes. Caso a declaração de exclusão não seja aceita devido à existência de impedimentos, o declarante poderá verificar junto ao atendimento da RFB as
 
@@ -1730,7 +4285,28 @@ Após incluir os créditos, basta clicar em “Aplicar Vinculação Automática�
 
 Manual da DCTFWeb – janeiro/2025 formas de sanar as pendências, quando cabível. Enviado o evento de encerramento com o indicativo de exclusão, o sistema gera uma DCTFWeb de Exclusão na situação “em andamento”. No caso de DCTFWeb de Aferição, como há transmissão imediata da declaração, não será necessário efetuar a transmissão manual.
 
+<!-- figura 139f7d791719 -->
+
+> **[Figura, página 112, descrita em texto a partir da imagem]**
+>
+> Tela: Declaração de Exclusão (Espetáculo Desportivo)
+>
+> A linha de exclusão está em caixa vermelha.
+>
+> | Período de Apuração | Data Transmissão | Categoria | Origem | Tipo | Situação | Débito Apurado | Saldo a Pagar | Serviços |
+> |---|---|---|---|---|---|---|---|---|
+> | 02/10/2021 | | Espetáculo Desportivo | REINF CP | Exclusão | Em andamento | 0,00 | 0,00 | editar, transmitir |
+> | 02/10/2021 | 01/10/2021 17:02:01 | Espetáculo Desportivo | REINF CP | Original | Ativa | 3.000,00 | 3.000,00 | visualizar, retificar, recibo, documento |
+
 Esse tipo de declaração não contém débito, mas apenas informações cadastrais.
+
+<!-- figura 605da6b28063 -->
+
+> **[Figura, página 112, descrita em texto a partir da imagem]**
+>
+> Tela: Declaração de exclusão sem débitos
+>
+> Menu: Dados Cadastrais, Relatórios. Período de Apuração: 02/10/2021; Categoria: Espetáculo Desportivo. Total Apurado Empresa (dado de exemplo): Débito Apurado 0,00; Saldo a Pagar 0,00. Botões: Transmitir, Voltar; "Exibir Resumo da Situação".
 
 Entregue a declaração de Exclusão, a respectiva DCTFWeb passa para a situação Excluída. Dessa forma, o débito anteriormente declarado deixa de ser objeto de cobrança. O período de apuração da DCTFWeb excluída retornará à situação de nenhuma declaração entregue. Se houver transmissão de nova DCTFWeb para o mesmo PA, esta será considerada “Original” para todos os efeitos, inclusive para fins de aplicação de MAED, se for o caso. VOLTAR AO SUMÁRIO
 
@@ -1738,3503 +4314,1196 @@ Entregue a declaração de Exclusão, a respectiva DCTFWeb passa para a situaç�
 
 Manual da DCTFWeb – janeiro/2025
 
-ANEXO I – TABELAS CÓDIGOS DE RECEITA As três tabelas a seguir listam os códigos de receita (CR) recebidos pela DCTFWeb a partir das informações prestadas por meio do eSocial, da EFDReinf, do Sero e do MIT. A coluna DARF/DAE evidencia o tipo de documento de arrecadação utilizado para cada CR. A última coluna mostra a categoria de DCTFWeb: Geral, 13º Salário, Espetáculo Desportivo, Aferição ou Reclamatória Trabalhista. eSocial eSocial Código de receita
+ANEXO I – TABELAS CÓDIGOS DE RECEITA As três tabelas a seguir listam os códigos de receita (CR) recebidos pela DCTFWeb a partir das informações prestadas por meio do eSocial, da EFD- Reinf, do Sero e do MIT. A coluna DARF/DAE evidencia o tipo de documento de arrecadação utilizado para cada CR. A última coluna mostra a categoria de DCTFWeb: Geral, 13º Salário, Espetáculo Desportivo, Aferição ou Reclamatória Trabalhista. eSocial
 
-1 - DARF 2 - DAE
-
-Descrição
-
-0610-01
-
-IRRF - RENDIMENTOS TRABALHO - RESID EXTERIOR IRRF - RD TRB ASSAL PAÍS/AUS NO EXT A SERV PAÍS IRRF – EMPREGADO DOMÉSTICO IRRF - EMPREGADO DOMÉSTICO - 13 SAL RESCISÃO IRRF - EMPREGADO DOMÉSTICO - 13 SALÁRIO IRRF - EMP/TRAB RUR CONTRATADO POR SEG ESPECIAL IRRF – EMP/TRAB RUR CONTRAT POR SEG ESP 13SAL IRRF–EMP/TRAB RUR CONTRAT P/ SEG ESP 13SAL RESC IRRF - RD TRB ASSAL PAÍS - RT - CCP - NINTER – ESOCIAL IRRF - REND DO TABALHO SEM VÍNCULO EMPREGATÍCIO IRRF - TRANS INTER CARG-PG PJ-PF RESID PARAGUAI
-
-1082-01
-
-CP SEGURADOS - EMPREGADOS/AVULSOS
-
-0473-01 0561-07 0561-08 0561-09 0561-10 0561-11 0561-12 0561-13 0561-52 0588-06
-
-1082-02 1082-03 1082-04 1082-05 1082-07 1082-21 1082-22 1082-23 1082-24 1082-25 1082-51 1082-52
-
-CP SEGURADOS - TRABALHADOR RURAL CURTO PRAZO CP SEGURADOS – EMPREGADO DOMÉSTICO CP SEGURADOS - TRAB RURAL CURTO PRAZO P SEG ESP CP SEGURADOS – EMPREGADO CONTRAT SEG ESP CP SEGURADOS – EMPREGADO CONTRATADO POR MEI CP SEGURADOS - EMPREGADOS/AVULSOS - 13 SALÁRIO CP SEGURADOS - TRAB RURAL CURTO PRAZO - 13 SAL CP SEGURADOS - EMPREGADO DOMÉSTICO - 13 SALÁRIO CP SEGURADOS - TRB RU CURTO PRZ P SEG ESP13SAL CP SEGURADOS – EMP CONTRATADO POR SEG ESP-13SAL CP SEGURADOS - EMPREGADOS/AVULSOS-RT CP SEGURADOS - TRABALHADOR RURAL CURTO PRAZO-RT
+|  | eSocial |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | receita |  |  |  | 2 - DAE |  |  |  |
+| 0473-01 |  |  | IRRF - RENDIMENTOS TRABALHO - RESID EXTE- RIOR | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 0561-07 |  |  | IRRF - RD TRB ASSAL PAÍS/AUS NO EXT A SERV PAÍS | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 0561-08 |  |  | IRRF – EMPREGADO DOMÉSTICO | 2 |  |  | Geral PF Doméstico |  |
+| 0561-09 |  |  | IRRF - EMPREGADO DOMÉSTICO - 13 SAL RESCI- SÃO | 2 |  |  | Geral PF Doméstico |  |
+| 0561-10 |  |  | IRRF - EMPREGADO DOMÉSTICO - 13 SALÁRIO | 2 |  |  | Geral PF Doméstico |  |
+| 0561-11 |  |  | IRRF - EMP/TRAB RUR CONTRATADO POR SEG ES- PECIAL | 2 |  |  | Geral PF Segurado Especial |  |
+| 0561-12 |  |  | IRRF – EMP/TRAB RUR CONTRAT POR SEG ESP - 13SAL | 2 |  |  | Geral PF Segurado Especial |  |
+| 0561-13 |  |  | IRRF–EMP/TRAB RUR CONTRAT P/ SEG ESP 13SAL RESC | 2 |  |  | Geral PF Segurado Especial |  |
+| 0561-52 |  |  | IRRF - RD TRB ASSAL PAÍS - RT - CCP - NINTER – ESOCIAL | 1 |  |  | Reclamatória Trabalhista |  |
+| 0588-06 |  |  | IRRF - REND DO TABALHO SEM VÍNCULO EMPRE- GATÍCIO | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 0610-01 |  |  | IRRF - TRANS INTER CARG-PG PJ-PF RESID PARA- GUAI | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1082-01 |  |  | CP SEGURADOS - EMPREGADOS/AVULSOS | 1 e 2(Mei) |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1082-02 |  |  | CP SEGURADOS - TRABALHADOR RURAL CURTO PRAZO | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1082-03 |  |  | CP SEGURADOS – EMPREGADO DOMÉSTICO | 2 |  |  | Geral PF Doméstico |  |
+| 1082-04 |  |  | CP SEGURADOS - TRAB RURAL CURTO PRAZO P SEG ESP | 2 |  |  | Geral PF Segurado Especial |  |
+| 1082-05 |  |  | CP SEGURADOS – EMPREGADO CONTRAT SEG ESP | 2 |  |  | Geral PF Segurado Especial |  |
+| 1082-07 |  |  | CP SEGURADOS – EMPREGADO CONTRATADO POR MEI | 1 e 2(Mei) |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1082-21 |  |  | CP SEGURADOS - EMPREGADOS/AVULSOS - 13 SA- LÁRIO | 1 e 2(Mei) |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1082-22 |  |  | CP SEGURADOS - TRAB RURAL CURTO PRAZO - 13 SAL | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1082-23 |  |  | CP SEGURADOS - EMPREGADO DOMÉSTICO - 13 SALÁRIO | 2 |  |  | 13º salário PF Doméstico |  |
+| 1082-24 |  |  | CP SEGURADOS - TRB RU CURTO PRZ P SEG ESP- 13SAL | 2 |  |  | 13º salário PF Segurado Espe- cial |  |
+| 1082-25 |  |  | CP SEGURADOS – EMP CONTRATADO POR SEG ESP-13SAL | 2 |  |  | 13º salário PF Segurado Espe- cial |  |
+| 1082-51 |  |  | CP SEGURADOS - EMPREGADOS/AVULSOS-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1082-52 |  |  | CP SEGURADOS - TRABALHADOR RURAL CURTO PRAZO-RT | 1 |  |  | Reclamatória Trabalhista |  |
 
 113
 
-Categoria da declaração
+Manual da DCTFWeb – janeiro/2025
 
-Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PF Doméstico
-
-Geral PF Doméstico
-
-Geral PF Doméstico
-
-Geral PF Segurado Especial
-
-Geral PF Segurado Especial
-
-Geral PF Segurado Especial
-
-Reclamatória Trabalhista
-
-1 1
-
-Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equi1 parada empresa Geral PJ ou 50 PF geral equi1 e 2(Mei) parada empresa Geral PJ ou 50 PF geral equi1 parada empresa 2 Geral PF Doméstico 1
-
-Geral PF Segurado Especial
-
-Geral PF Segurado Especial
-
-Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salá1 e 2(Mei) rio equiparada empresa 13º salário PJ ou PF 13º salá1 rio equiparada empresa 1 e 2(Mei)
-
-13º salário PF Doméstico
-
-13º salário PF Segurado Especial 13º salário PF Segurado Especial Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-2 2
-
-Manual da DCTFWeb – janeiro/2025 eSocial Código de receita 1082-53 1082-54 1082-55 1082-57 1099-01 1099-02 1099-21 1099-22 1099-51 1099-52 1138-01 1138-02 1138-03
-
-Descrição CP SEGURADOS – EMPREGADO DOMÉSTICO-RT CP SEGURADOS - TRAB RURAL CURTO PRAZO P SEG ESP-RT CP SEGURADOS – EMPREGADO CONTRAT SEG ESP-RT CP SEGURADOS - EMPREGADO CONTRATADO POR MEI - RT CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS 11% CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS 20% CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS 11% - 13 SAL CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS 20% - 13 SAL CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS 11%-RT CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS 20%-RT CP PATRONAL - EMPREGADOS/AVULSOS CP PATRONAL - ADICIONAL EMPREGADOS/AVULSOS CP PATRONAL - SIMPLES CONCOMIT - EMPREG/AVULSOS
-
-1 - DARF 2 - DAE
-
-Categoria da declaração
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equi1 e 2(Mei) parada empresa 1
-
-13º salário PJ
-
-13º salário PJ
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-1 1 1
-
-1138-04
-
-CP PATRONAL - CONTRIBUINTES INDIVIDUAIS
-
-1138-05
-
-CP PATRONAL - ADIC CONTRIBUINTES INDIVIDUAIS
-
-1138-06 1138-07
-
-CP PATRONAL - SIMPLES CONCOMIT - CONTR INDIVID CP PATRONAL - MEI
-
-Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ
-
-1 e 2(Mei) Geral PJ Geral PF Doméstico 13º salário PJ ou PF 13º salário equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa
-
-1138-27
-
-CP PATRONAL – EMPREGADO DOMÉSTICO 2 CP PATRONAL - EMPREGADOS/AVULSOS - 13 SALÁ1 RIO CP PATRONAL - ADIC EMPREG/AVULSOS - 13 SALÁ1 RIO CP PATRONAL - SIMPLES CONC - EMPREG/AV - 13 1 SAL CP PATRONAL - CONTRIBUINTES INDIVIDUAIS – 13 1 SAL CP PATRONAL - MEI - 13 SALÁRIO 1 e 2(Mei)
-
-1138-28
-
-CP PATRONAL - EMP DOMÉSTICO - 13 SALÁRIO
-
-13º salário PF Doméstico
-
-1138-51
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-1138-57
-
-CP PATRONAL - EMPREGADOS/AVULSOS-RT CP PATRONAL - ADICIONAL EMPREGADOS/AVULSOS-RT CP PATRONAL - SIMPLES CONCOMIT - EMPREG/AVULSOS-RT CP PATRONAL - CONTRIBUINTES INDIVIDUAIS-RT CP PATRONAL - ADIC CONTRIBUINTES INDIVIDUAIS-RT CP PATRONAL - SIMPLES CONCOMIT - CONTR INDIVID-RT CP PATRONAL - MEI-RT
-
-Reclamatória Trabalhista
-
-1138-58
-
-CP PATRONAL – EMPREGADO DOMÉSTICO-RT
-
-Reclamatória Trabalhista
-
-1138-08 1138-21 1138-22 1138-23 1138-24
-
-1138-52 1138-53 1138-54 1138-55 1138-56
+|  | eSocial |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | receita |  |  |  | 2 - DAE |  |  |  |
+| 1082-53 |  |  | CP SEGURADOS – EMPREGADO DOMÉSTICO-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1082-54 |  |  | CP SEGURADOS - TRAB RURAL CURTO PRAZO P SEG ESP-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1082-55 |  |  | CP SEGURADOS – EMPREGADO CONTRAT SEG ESP-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1082-57 |  |  | CP SEGURADOS - EMPREGADO CONTRATADO POR MEI - RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1099-01 |  |  | CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1099-02 |  |  | CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 20% | 1 e 2(Mei) |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1099-21 |  |  | CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11% - 13 SAL | 1 |  |  | 13º salário PJ |  |
+| 1099-22 |  |  | CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 20% - 13 SAL | 1 |  |  | 13º salário PJ |  |
+| 1099-51 |  |  | CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 11%-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1099-52 |  |  | CP SEGURADOS - CONTRIBUINTES INDIVIDUAIS - 20%-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1138-01 |  |  | CP PATRONAL - EMPREGADOS/AVULSOS | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1138-02 |  |  | CP PATRONAL - ADICIONAL EMPREGADOS/AVUL- SOS | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1138-03 |  |  | CP PATRONAL - SIMPLES CONCOMIT - EM- PREG/AVULSOS | 1 |  |  | Geral PJ |  |
+| 1138-04 |  |  | CP PATRONAL - CONTRIBUINTES INDIVIDUAIS | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1138-05 |  |  | CP PATRONAL - ADIC CONTRIBUINTES INDIVIDUAIS | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1138-06 |  |  | CP PATRONAL - SIMPLES CONCOMIT - CONTR INDI- VID | 1 |  |  | Geral PJ |  |
+| 1138-07 |  |  | CP PATRONAL - MEI | 1 e 2(Mei) |  |  | Geral PJ |  |
+| 1138-08 |  |  | CP PATRONAL – EMPREGADO DOMÉSTICO | 2 |  |  | Geral PF Doméstico |  |
+| 1138-21 |  |  | CP PATRONAL - EMPREGADOS/AVULSOS - 13 SALÁ- RIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1138-22 |  |  | CP PATRONAL - ADIC EMPREG/AVULSOS - 13 SALÁ- RIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1138-23 |  |  | CP PATRONAL - SIMPLES CONC - EMPREG/AV - 13 SAL | 1 |  |  | 13º salário PJ |  |
+| 1138-24 |  |  | CP PATRONAL - CONTRIBUINTES INDIVIDUAIS – 13 SAL | 1 |  |  | 13º salário PJ |  |
+| 1138-27 |  |  | CP PATRONAL - MEI - 13 SALÁRIO | 1 e 2(Mei) |  |  | 13º salário PJ |  |
+| 1138-28 |  |  | CP PATRONAL - EMP DOMÉSTICO - 13 SALÁRIO | 2 |  |  | 13º salário PF Doméstico |  |
+| 1138-51 |  |  | CP PATRONAL - EMPREGADOS/AVULSOS-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1138-52 |  |  | CP PATRONAL - ADICIONAL EMPREGADOS/AVUL- SOS-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1138-53 |  |  | CP PATRONAL - SIMPLES CONCOMIT - EM- PREG/AVULSOS-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1138-54 |  |  | CP PATRONAL - CONTRIBUINTES INDIVIDUAIS-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1138-55 |  |  | CP PATRONAL - ADIC CONTRIBUINTES INDIVIDU- AIS-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1138-56 |  |  | CP PATRONAL - SIMPLES CONCOMIT - CONTR INDI- VID-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1138-57 |  |  | CP PATRONAL - MEI-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1138-58 |  |  | CP PATRONAL – EMPREGADO DOMÉSTICO-RT | 1 |  |  | Reclamatória Trabalhista |  |
 
 114
 
-13º salário PJ 13º salário PJ 13º salário PJ
+Manual da DCTFWeb – janeiro/2025
 
-Manual da DCTFWeb – janeiro/2025 eSocial Código de receita
-
-Descrição
-
-1141-01
-
-CP PATRONAL - ADICIONAL GILRAT
-
-1141-02 1141-05 1141-21
-
-1 - DARF 2 - DAE
-
-CP PATRONAL - SIMPLES CONC - ADICIONAL GILRAT CP PATRONAL - ADICIONAL GILRAT COOP DE PRODUÇÃO CP PATRONAL - ADICIONAL GILRAT - 13 SALÁRIO
-
-Geral PJ ou 50 PF geral equiparada empresa
-
-Geral PJ
-
-1 1
-
-1145-01
-
-CP PATRONAL - SIMPLES CONC - ADIC GILRAT-13 SAL CP PATRONAL - ADICIONAL GILRAT-RT CP PATRONAL - SIMPLES CONC - ADICIONAL GILRAT-RT CP PATRONAL - ADICIONAL GILRAT COOP DE PRODUÇÃO-RT CP PATRONAL – COMERC PROD RUR – SEG ESP
-
-1170-01
-
-CP TERCEIROS - SALÁRIO EDUCAÇÃO
-
-1170-21
-
-CP TERCEIROS - SALÁRIO EDUCAÇÃO - 13 SALÁRIO
-
-1170-51
-
-CP TERCEIROS - SALÁRIO EDUCAÇÃO-RT
-
-1176-01
-
-CP TERCEIROS - INCRA
-
-1176-02
-
-CP TERCEIROS - INCRA COM ADICIONAL
-
-1176-21
-
-CP TERCEIROS - INCRA - 13 SALÁRIO
-
-1141-22 1141-51 1141-52 1141-55
-
-13º salário PJ
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Geral PF Segurado Especial Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista
-
-1176-51 1176-52
-
-CP TERCEIROS - INCRA COM ADICIONAL-RT
-
-1181-01
-
-CP TERCEIROS - SENAI
-
-1181-21
-
-CP TERCEIROS - SENAI - 13 SALÁRIO
-
-1181-51
-
-CP TERCEIROS - SENAI-RT
-
-1184-01
-
-CP TERCEIROS - SESI
-
-1184-21
-
-CP TERCEIROS - SESI - 13 SALÁRIO
-
-1184-51
-
-CP TERCEIROS - SESI-RT
-
-1191-01
-
-CP TERCEIROS - SENAC
-
-1191-21
-
-CP TERCEIROS - SENAC - 13 SALÁRIO
-
-1191-51
-
-CP TERCEIROS - SENAC-RT
-
-1196-01
-
-CP TERCEIROS - SESC
-
-1196-21
-
-CP TERCEIROS - SESC - 13 SALÁRIO
-
-1196-51
-
-CP TERCEIROS - SESC-RT
-
-1200-01
-
-CP TERCEIROS - SEBRAE
-
-1200-02
-
-CP TERCEIROS - SEBRAE - EMPR CONTRIBUINTE SESC
+|  | eSocial |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | receita |  |  |  | 2 - DAE |  |  |  |
+| 1141-01 |  |  | CP PATRONAL - ADICIONAL GILRAT | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1141-02 |  |  | CP PATRONAL - SIMPLES CONC - ADICIONAL GIL- RAT | 1 |  |  | Geral PJ |  |
+| 1141-05 |  |  | CP PATRONAL - ADICIONAL GILRAT COOP DE PRO- DUÇÃO | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1141-21 |  |  | CP PATRONAL - ADICIONAL GILRAT - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1141-22 |  |  | CP PATRONAL - SIMPLES CONC - ADIC GILRAT-13 SAL | 1 |  |  | 13º salário PJ |  |
+| 1141-51 |  |  | CP PATRONAL - ADICIONAL GILRAT-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1141-52 |  |  | CP PATRONAL - SIMPLES CONC - ADICIONAL GIL- RAT-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1141-55 |  |  | CP PATRONAL - ADICIONAL GILRAT COOP DE PRO- DUÇÃO-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1145-01 |  |  | CP PATRONAL – COMERC PROD RUR – SEG ESP | 2 |  |  | Geral PF Segurado Especial |  |
+| 1170-01 |  |  | CP TERCEIROS - SALÁRIO EDUCAÇÃO | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1170-21 |  |  | CP TERCEIROS - SALÁRIO EDUCAÇÃO - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1170-51 |  |  | CP TERCEIROS - SALÁRIO EDUCAÇÃO-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1176-01 |  |  | CP TERCEIROS - INCRA | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1176-02 |  |  | CP TERCEIROS - INCRA COM ADICIONAL | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1176-21 |  |  | CP TERCEIROS - INCRA - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1176-22 |  |  | CP TERCEIROS - INCRA COM ADICIONAL - 13 SALÁ- RIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1176-51 |  |  | CP TERCEIROS - INCRA-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1176-52 |  |  | CP TERCEIROS - INCRA COM ADICIONAL-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1181-01 |  |  | CP TERCEIROS - SENAI | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1181-21 |  |  | CP TERCEIROS - SENAI - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1181-51 |  |  | CP TERCEIROS - SENAI-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1184-01 |  |  | CP TERCEIROS - SESI | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1184-21 |  |  | CP TERCEIROS - SESI - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1184-51 |  |  | CP TERCEIROS - SESI-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1191-01 |  |  | CP TERCEIROS - SENAC | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1191-21 |  |  | CP TERCEIROS - SENAC - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1191-51 |  |  | CP TERCEIROS - SENAC-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1196-01 |  |  | CP TERCEIROS - SESC | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1196-21 |  |  | CP TERCEIROS - SESC - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1196-51 |  |  | CP TERCEIROS - SESC-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1200-01 |  |  | CP TERCEIROS - SEBRAE | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1200-02 |  |  | CP TERCEIROS - SEBRAE - EMPR CONTRIBUINTE SESC | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
 
 115
 
-Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa
-
-CP TERCEIROS - INCRA COM ADICIONAL - 13 SALÁRIO CP TERCEIROS - INCRA-RT
-
-1176-22
-
-Categoria da declaração
-
-1 1
-
-Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa
-
-Manual da DCTFWeb – janeiro/2025 eSocial Código de receita
-
-Descrição
-
-1200-21
-
-CP TERCEIROS - SEBRAE - 13 SALÁRIO
-
-1200-22 1200-51 1200-52
-
-1 - DARF 2 - DAE
-
-CP TERCEIROS - SEBRAE - EMPR CONTRIB SESC13SAL CP TERCEIROS - SEBRAE-RT CP TERCEIROS - SEBRAE - EMPR CONTRIBUINTE SESC-RT
-
-13º salário PJ ou PF 13º salário equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-1 1
-
-1205-01
-
-CP TERCEIROS - FDEPM
-
-1205-21
-
-CP TERCEIROS - FDEPM - 13 SALÁRIO
-
-1205-51
-
-CP TERCEIROS - FDEPM-RT
-
-1209-01
-
-CP TERCEIROS - FUNDO AEROVIÁRIO
-
-1209-21
-
-CP TERCEIROS - FUNDO AEROVIÁRIO - 13 SALÁRIO
-
-1209-51
-
-CP TERCEIROS - FUNDO AEROVIÁRIO-RT
-
-1213-01
-
-CP TERCEIROS –SENAR–COM PROD RUR SEG ESP
-
-1213-03
-
-CP TERCEIROS - SENAR - FPG PJ/AGROINDÚSTRIA
-
-1213-05
-
-CP TERCEIROS - SENAR - COML PRODUÇÃO RURAL PRPF
-
-1213-23
-
-CP TERCEIROS - SENAR - FPG PJ/AGROIND - 13 SAL
-
-1213-53
-
-CP TERCEIROS - SENAR - FPG PJ/AGROINDÚSTRIART
-
-1218-01
-
-CP TERCEIROS - SEST
-
-1218-02
-
-CP TERCEIROS - SEST - TRANSPORTADOR AUTONÔMO
-
-1218-21 1218-51 1218-52
-
-CP TERCEIROS - SEST 13 SALÁRIO CP TERCEIROS - SEST-RT CP TERCEIROS - SEST - TRANSPORTADOR AUTONÔMO-RT CP TERCEIROS - SENAT
-
-1221-02
-
-CP TERCEIROS - SENAT - TRANSPORTADOR AUTONÔMO
-
-1221-52
-
-Geral PF Segurado Especial Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista
-
-Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equi1 parada empresa 13º salário PJ ou PF 13º salá1 e 2(Mei) rio equiparada empresa 1 Reclamatória Trabalhista 1
-
-Reclamatória Trabalhista
-
-Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equi1 parada empresa 13º salário PJ ou PF 13º salá1 e 2(Mei) rio equiparada empresa 1 Reclamatória Trabalhista 1 e 2(Mei)
-
-CP TERCEIROS - SENAT - 13 SALÁRIO CP TERCEIROS - SENAT-RT CP TERCEIROS - SENAT - TRANSPORTADOR AUTONÔMO-RT
-
-1225-01
-
-CP TERCEIROS - SESCOOP
-
-1225-21
-
-CP TERCEIROS - SESCOOP - 13 SALÁRIO
-
-1225-51
-
-CP TERCEIROS - SESCOOP-RT
-
-1251-01
-
-FGTS – DEP COMPENSATÓRIO MENSAL
-
-1251-02
-
-FGTS – DEP COMPENSATÓRIO MÊS RESCISÃO
-
-1251-03
-
-FGTS – DEP COMPENSATÓRIO VERBAS INDENIZATÓRIAS FGTS - DEPÓSITO COMPENSATÓRIO DISSÍDIO/ACORDO
-
-1251-05
-
-Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista
-
-1 e 2(Mei)
-
-1221-01
-
-1221-21 1221-51
-
-Categoria da declaração
+Manual da DCTFWeb – janeiro/2025
+
+|  | eSocial |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | receita |  |  |  | 2 - DAE |  |  |  |
+| 1200-21 |  |  | CP TERCEIROS - SEBRAE - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1200-22 |  |  | CP TERCEIROS - SEBRAE - EMPR CONTRIB SESC- 13SAL | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1200-51 |  |  | CP TERCEIROS - SEBRAE-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1200-52 |  |  | CP TERCEIROS - SEBRAE - EMPR CONTRIBUINTE SESC-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1205-01 |  |  | CP TERCEIROS - FDEPM | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1205-21 |  |  | CP TERCEIROS - FDEPM - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1205-51 |  |  | CP TERCEIROS - FDEPM-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1209-01 |  |  | CP TERCEIROS - FUNDO AEROVIÁRIO | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1209-21 |  |  | CP TERCEIROS - FUNDO AEROVIÁRIO - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1209-51 |  |  | CP TERCEIROS - FUNDO AEROVIÁRIO-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1213-01 |  |  | CP TERCEIROS –SENAR–COM PROD RUR SEG ESP | 2 |  |  | Geral PF Segurado Especial |  |
+| 1213-03 |  |  | CP TERCEIROS - SENAR - FPG PJ/AGROINDÚSTRIA | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1213-05 |  |  | CP TERCEIROS - SENAR - COML PRODUÇÃO RURAL PRPF | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1213-23 |  |  | CP TERCEIROS - SENAR - FPG PJ/AGROIND - 13 SAL | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1213-53 |  |  | CP TERCEIROS - SENAR - FPG PJ/AGROINDÚSTRIA- RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1218-01 |  |  | CP TERCEIROS - SEST | 1 e 2(Mei) |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1218-02 |  |  | CP TERCEIROS - SEST - TRANSPORTADOR AU- TONÔMO | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1218-21 |  |  | CP TERCEIROS - SEST 13 SALÁRIO | 1 e 2(Mei) |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1218-51 |  |  | CP TERCEIROS - SEST-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1218-52 |  |  | CP TERCEIROS - SEST - TRANSPORTADOR AU- TONÔMO-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1221-01 |  |  | CP TERCEIROS - SENAT | 1 e 2(Mei) |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1221-02 |  |  | CP TERCEIROS - SENAT - TRANSPORTADOR AU- TONÔMO | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1221-21 |  |  | CP TERCEIROS - SENAT - 13 SALÁRIO | 1 e 2(Mei) |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1221-51 |  |  | CP TERCEIROS - SENAT-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1221-52 |  |  | CP TERCEIROS - SENAT - TRANSPORTADOR AU- TONÔMO-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1225-01 |  |  | CP TERCEIROS - SESCOOP | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1225-21 |  |  | CP TERCEIROS - SESCOOP - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1225-51 |  |  | CP TERCEIROS - SESCOOP-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1251-01 |  |  | FGTS – DEP COMPENSATÓRIO MENSAL | 2 |  |  | Geral PF Doméstico e Segu- rado Especial |  |
+| 1251-02 |  |  | FGTS – DEP COMPENSATÓRIO MÊS RESCISÃO | 2 |  |  | Geral PF Doméstico e Segu- rado Especial |  |
+| 1251-03 |  |  | FGTS – DEP COMPENSATÓRIO VERBAS INDENIZA- TÓRIAS | 2 |  |  | Geral PF Doméstico e Segu- rado Especial |  |
+| 1251-05 |  |  | FGTS - DEPÓSITO COMPENSATÓRIO DISSÍ- DIO/ACORDO | 2 |  |  | Geral PF Doméstico e Segu- rado Especial |  |
 
 116
 
-2 2
+Manual da DCTFWeb – janeiro/2025
 
-Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa 13º salário PJ ou PF 13º salário equiparada empresa Reclamatória Trabalhista Geral PF Doméstico e Segurado Especial Geral PF Doméstico e Segurado Especial Geral PF Doméstico e Segurado Especial Geral PF Doméstico e Segurado Especial
-
-Manual da DCTFWeb – janeiro/2025 eSocial Código de receita
-
-Descrição
-
-1 - DARF 2 - DAE
-
-1253-01
-
-FGTS – MULTA RESCISÓRIA 40% OU 20%
-
-1254-01
-
-FGTS – CONTRIBUIÇÃO SOCIAL 10%
-
-1646-01
-
-CP PATRONAL - GILRAT AJUSTADO
-
-1646-09
-
-CP PATRONAL - SIMPLES CONC - GILRAT AJUSTADO CP PATRONAL - GILRAT - EMPREGADO DOMÉSTICO
-
-1646-21
-
-CP PATRONAL - GILRAT AJUSTADO - 13 SALÁRIO
-
-1646-02
-
-1646-22 1646-29
-
-CP PATRONAL - SIMPLES CONC - GILRAT AJUST13SAL CP PATRONAL - GILRAT - EMP DOM - 13 SALÁRIO
-
-Categoria da declaração Geral PF Doméstico, Segurado Especial e PJ MEI Geral PF Doméstico, Segurado Especial e PJ MEI Geral PJ ou 50 PF geral equiparada empresa
-
-Geral PJ
-
-Geral PF Doméstico 13º salário PJ ou PF 13º salário equiparada empresa
-
-1 1
-
-13º salário PJ
-
-13º salário PF Doméstico
-
-CP PATRONAL - GILRAT AJUSTADO-RT CP PATRONAL - SIMPLES CONC - GILRAT AJUSTADO-RT CP PATRONAL - GILRAT - EMPREGADO DOMÉSTICO-RT CP PATRONAL –GILRAT–COM PROD RUR SEG ESP CP PATRONAL - GILRAT - COML PRODUÇÃO RURAL PRPF
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-Reclamatória Trabalhista
-
-1654-01
-
-CP PATRONAL - COML PRODUÇÃO RURAL PRPF
-
-1718-01
-
-FGTS – DEPÓSITO MENSAL
-
-1718-02
-
-FGTS – DEPÓSITO MÊS RESCISÃO
-
-FGTS – DEPÓSITO VERBAS INDENIZATÓRIAS
-
-FGTS - DEPÓSITO DISSÍDIO/ACORDO
-
-ENCARGOS DO FGTS
-
-1889-01
-
-IRRF - RENDIMENTO ACUMUL - ART 12-A L 7713/88
-
-1889-51
-
-5936-56
-
-IRRF - RENDIMENTO ACUMUL - ART 12-A L 7713/88 IRRF - APOSENT REG GERAL OU DO SERVIDOR PÚB IRRF - PARTICIPAÇÃO LUCROS OU RESULTADOS PLR IRRF -DEC JUST TRAB, EXCETO ART 12A L 7713/88
-
-8301-02
-
-PIS - FOLHA DE SALARIOS
-
-Geral PF Segurado Especial Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PF Doméstico, Segurado Especial e PJ MEI Geral PF Doméstico, Segurado Especial e PJ MEI Geral PF Doméstico, Segurado Especial e PJ MEI Geral PF Doméstico, Segurado Especial e PJ MEI Geral PF Doméstico, Segurado Especial e PJ MEI Geral PJ ou 50 PF geral equiparada empresa Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Reclamatória Trabalhista Geral PJ ou 50 PF geral equiparada empresa
-
-1646-51 1646-52 1646-59 1647-01 1653-01
-
-1718-03 1718-05 1719
-
-3533-01 3562-01
-
-1 1 1
+|  | eSocial |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | receita |  |  |  | 2 - DAE |  |  |  |
+| 1253-01 |  |  | FGTS – MULTA RESCISÓRIA 40% OU 20% | 2 |  |  | Geral PF Doméstico, Segurado Especial e PJ MEI |  |
+| 1254-01 |  |  | FGTS – CONTRIBUIÇÃO SOCIAL 10% | 2 |  |  | Geral PF Doméstico, Segurado Especial e PJ MEI |  |
+| 1646-01 |  |  | CP PATRONAL - GILRAT AJUSTADO | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1646-02 |  |  | CP PATRONAL - SIMPLES CONC - GILRAT AJUS- TADO | 1 |  |  | Geral PJ |  |
+| 1646-09 |  |  | CP PATRONAL - GILRAT - EMPREGADO DOMÉSTICO | 2 |  |  | Geral PF Doméstico |  |
+| 1646-21 |  |  | CP PATRONAL - GILRAT AJUSTADO - 13 SALÁRIO | 1 |  |  | 13º salário PJ ou PF 13º salá- rio equiparada empresa |  |
+| 1646-22 |  |  | CP PATRONAL - SIMPLES CONC - GILRAT AJUST- 13SAL | 1 |  |  | 13º salário PJ |  |
+| 1646-29 |  |  | CP PATRONAL - GILRAT - EMP DOM - 13 SALÁRIO | 2 |  |  | 13º salário PF Doméstico |  |
+| 1646-51 |  |  | CP PATRONAL - GILRAT AJUSTADO-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1646-52 |  |  | CP PATRONAL - SIMPLES CONC - GILRAT AJUS- TADO-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1646-59 |  |  | CP PATRONAL - GILRAT - EMPREGADO DOMÉS- TICO-RT | 1 |  |  | Reclamatória Trabalhista |  |
+| 1647-01 |  |  | CP PATRONAL –GILRAT–COM PROD RUR SEG ESP | 2 |  |  | Geral PF Segurado Especial |  |
+| 1653-01 |  |  | CP PATRONAL - GILRAT - COML PRODUÇÃO RURAL PRPF | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1654-01 |  |  | CP PATRONAL - COML PRODUÇÃO RURAL PRPF | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1718-01 |  |  | FGTS – DEPÓSITO MENSAL | 2 |  |  | Geral PF Doméstico, Segurado Especial e PJ MEI |  |
+| 1718-02 |  |  | FGTS – DEPÓSITO MÊS RESCISÃO | 2 |  |  | Geral PF Doméstico, Segurado Especial e PJ MEI |  |
+| 1718-03 |  |  | FGTS – DEPÓSITO VERBAS INDENIZATÓRIAS | 2 |  |  | Geral PF Doméstico, Segurado Especial e PJ MEI |  |
+| 1718-05 |  |  | FGTS - DEPÓSITO DISSÍDIO/ACORDO | 2 |  |  | Geral PF Doméstico, Segurado Especial e PJ MEI |  |
+| 1719 |  |  | ENCARGOS DO FGTS | 2 |  |  | Geral PF Doméstico, Segurado Especial e PJ MEI |  |
+| 1889-01 |  |  | IRRF - RENDIMENTO ACUMUL - ART 12-A L 7713/88 | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 1889-51 |  |  | IRRF - RENDIMENTO ACUMUL - ART 12-A L 7713/88 | 1 |  |  | Reclamatória Trabalhista |  |
+| 3533-01 |  |  | IRRF - APOSENT REG GERAL OU DO SERVIDOR PÚB | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 3562-01 |  |  | IRRF - PARTICIPAÇÃO LUCROS OU RESULTADOS - PLR | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
+| 5936-56 |  |  | IRRF -DEC JUST TRAB, EXCETO ART 12A L 7713/88 | 1 |  |  | Reclamatória Trabalhista |  |
+| 8301-02 |  |  | PIS - FOLHA DE SALARIOS | 1 |  |  | Geral PJ ou 50 PF geral equi- parada empresa |  |
 
 VOLTAR AO SUMÁRIO
 
 117
 
-Manual da DCTFWeb – janeiro/2025 EFD-Reinf CP EFD-Reinf CP Código de receita 1141-06 1151-01 1151-02 1162-01 1213-02 1213-04 1213-06 1213-07 1213-08 1213-09 1646-03 1646-04 1646-05 1646-06 1646-07 1646-08 1656-01 1656-02 1656-03 1656-04 1657-01 1657-02 2985-01 2985-04 2985-06 2991-01
+Manual da DCTFWeb – janeiro/2025
 
-Descrição CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 CP PATRONAL - RECEITA ESPETÁCULOS DESPORTIVOS CP PATRONAL - PATROCÍNIO CLUBES DE FUTEBOL CP PATRONAL - RETENÇÃO LEI 9.711/98 CP TERCEIROS - SENAR - COML PRODUÇÃO RURAL PJ CP TERCEIROS - SENAR - COML PROD AGROINDÚSTRIA CP TERCEIROS - SENAR - AQUIS PROD RUR PF POR PJ CP TERCEIROS - SENAR - AQUIS PROD RUR PF POR PF CP TERCEIROS - SENAR - AQUIS PROD RURAL PF-PAA CP TERCEIROS - SENAR - AQUIS PROD RURAL PJ-PAA CP PATRONAL - GILRAT - AQUIS PROD RURAL PF POR PJ CP PATRONAL - GILRAT - AQUIS PROD RURAL PF POR PF CP PATRONAL - GILRAT - COML PRODUÇÃO RURAL PJ CP PATRONAL - GILRAT - COML PROD AGROINDÚSTRIA CP PATRONAL - GILRAT - AQUIS PROD RURAL PF-PAA CP PATRONAL - GILRAT - AQUIS PROD RURAL PJ-PAA CP PATRONAL - AQUIS PRODUÇÃO RURAL PF POR PJ CP PATRONAL - AQUIS PRODUÇÃO RURAL PF POR PF CP PATRONAL - AQUIS PRODUÇÃO RURAL PF POR PAA CP PATRONAL - AQUIS PRODUÇÃO RURAL PJ POR PAA CP PATRONAL - COMERCIALIZAÇÃO PRODUÇÃO RURAL PJ CP PATRONAL - COML PRODUÇÃO AGROINDÚSTRIA CP PATRONAL - CPRB - ART.7º DA LEI 12.546/2011 CP PATRONAL - CPRB - C CIVIL-CEI ATÉ 30/11/2015 CP PATRONAL - CPRB - C CIVIL-CEI APÓS30/11/2015 CP PATRONALCPRB - ART. 8º DA LEI 12.546/2011
+EFD-Reinf CP
+
+|  | EFD-Reinf CP |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | de receita |  |  |  | 2 - DAE |  |  |  |
+| 1141-06 |  |  | CP PATRONAL - ADICIONAL RETENÇÃO LEI 9.711/98 | 1 e 2(Mei) |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1151-01 |  |  | CP PATRONAL - RECEITA ESPETÁCULOS DES- PORTIVOS | 1 |  |  | Espetáculo Desportivo PJ |  |
+| 1151-02 |  |  | CP PATRONAL - PATROCÍNIO CLUBES DE FUTE- BOL | 1 e 2(Mei) |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1162-01 |  |  | CP PATRONAL - RETENÇÃO LEI 9.711/98 | 1 e 2(Me)i |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1213-02 |  |  | CP TERCEIROS - SENAR - COML PRODUÇÃO RURAL PJ | 1 |  |  | Geral PJ ou PF geral equipa- rada empresa |  |
+| 1213-04 |  |  | CP TERCEIROS - SENAR - COML PROD AGROIN- DÚSTRIA | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1213-06 |  |  | CP TERCEIROS - SENAR - AQUIS PROD RUR PF POR PJ | 1 e 2(Mei) |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1213-07 |  |  | CP TERCEIROS - SENAR - AQUIS PROD RUR PF POR PF | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1213-08 |  |  | CP TERCEIROS - SENAR - AQUIS PROD RURAL PF-PAA | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1213-09 |  |  | CP TERCEIROS - SENAR - AQUIS PROD RURAL PJ-PAA | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1646-03 |  |  | CP PATRONAL - GILRAT - AQUIS PROD RURAL PF POR PJ | 1 e 2(Mei) |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1646-04 |  |  | CP PATRONAL - GILRAT - AQUIS PROD RURAL PF POR PF | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1646-05 |  |  | CP PATRONAL - GILRAT - COML PRODUÇÃO RU- RAL PJ | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1646-06 |  |  | CP PATRONAL - GILRAT - COML PROD AGROIN- DÚSTRIA | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1646-07 |  |  | CP PATRONAL - GILRAT - AQUIS PROD RURAL PF-PAA | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1646-08 |  |  | CP PATRONAL - GILRAT - AQUIS PROD RURAL PJ-PAA | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1656-01 |  |  | CP PATRONAL - AQUIS PRODUÇÃO RURAL PF POR PJ | 1 e 2(Mei) |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1656-02 |  |  | CP PATRONAL - AQUIS PRODUÇÃO RURAL PF POR PF | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1656-03 |  |  | CP PATRONAL - AQUIS PRODUÇÃO RURAL PF POR PAA | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1656-04 |  |  | CP PATRONAL - AQUIS PRODUÇÃO RURAL PJ POR PAA | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1657-01 |  |  | CP PATRONAL - COMERCIALIZAÇÃO PRODU- ÇÃO RURAL PJ | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 1657-02 |  |  | CP PATRONAL - COML PRODUÇÃO AGROINDÚS- TRIA | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 2985-01 |  |  | CP PATRONAL - CPRB - ART.7º DA LEI 12.546/2011 | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 2985-04 |  |  | CP PATRONAL - CPRB - C CIVIL-CEI ATÉ 30/11/2015 | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 2985-06 |  |  | CP PATRONAL - CPRB - C CIVIL-CEI APÓS30/11/2015 | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
+| 2991-01 |  |  | CP PATRONAL- CPRB - ART. 8º DA LEI 12.546/2011 | 1 |  |  | Geral PJ ou PF geral equiparada empresa |  |
 
 118
 
-1 - DARF 2 - DAE
-
-Categoria da declaração
-
-1 e 2(Mei)
-
-Geral PJ ou PF geral equiparada empresa
-
-1 1 e 2(Mei) 1 e 2(Me)i 1 1 1 e 2(Mei) 1 1 1 1 e 2(Mei) 1 1 1 1 1 1 e 2(Mei) 1 1 1 1 1 1 1 1 1
-
-Espetáculo Desportivo PJ Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa Geral PJ ou PF geral equiparada empresa
-
 Manual da DCTFWeb – janeiro/2025
 
-EFD-Reinf RET EFD-Reinf RET Código de receita 0026-01
+EFD-Reinf RET
 
-0039-03
-
-0422-01 0473-03 0473-04 0481-01 0490-05 0561-14 0588-07 0610-02
-
-1 - DARF 2 - DAE
-
-Descrição IRRF-RENDA E PROVENTOS DE QUALQUER NATUREZA(DE RESIDENTES E DOMICILIADOS NO EXTERIOR)-OPERAÇÕES INTRA-ORÇAMENTÁRIAS IRRF-REMUNERAÇÃO POR SERVIÇOS PRESTADOS POR PJ/SERVIÇOS DE LIMPEZA, CONSERVAÇÃO E LOCAÇÃO DE MÃO-DE-OBRA-OPERAÇÕES INTRA-ORÇAMENTÁRIAS IRRF - ROYALTIES E ASSIST TECNICA - RESID EXT IRRF - RENDIMENTOS TRABALHO - RESID EXTERIOR REND/PROV QQ NAT - REND RESID/DOM EXT EFD-REINF IRRF - JUROS E COMISSOES EM GERAL - RESID EXT IRRF - APLIC FUND INV DE CONV DEBITOS EXTERNO IRRF - RD TRB ASSAL PAÍS/AUS NO EXT A SERV PAÍS - EFD-REINF IRRF - REND DO TABALHO SEM VÍNC EMPREG EFD-REINF IRRF – TRANS INTER CARG-PG PJ-PF RESID PARAGUAI - EFD-Reinf
-
-1 e 2(Mei)
-
-Geral PJ
-
-1 e 2(Mei)
-
-Geral PJ
-
-1 1 1 1 1 1 1 1
-
-0916-02
-
-IRRF - PREM OBT EM CONCURSOS SORTEIOS
-
-0924-03
-
-IRRF - DEMAIS REND CAPITAL
-
-1605-01
-
-IRRF - FIP - ENTIDADE DE INVESTIMENTO
-
-1605-02
-
-IRRF - ETF - ENTIDADE DE INVESTIMENTO
-
-1605-03
-
-IRRF - FIDC - ENTIDADE DE INVESTIMENTO
-
-1605-04 1605-05 1605-06 1605-07 1605-08 1708-06 1889-02 1895-01 2063-01
-
-IRRF - FIP - NAO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA IRRF - ETF - NAO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA IRRF - FIDC - NAO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA IRRF - ETFRENDA FIXA (LEI Nº 13.043, DE 2014, ART. 2º) IRRF - FIM - FUNDO MULTIMERCADO (LEI Nº 14.754, DE 2023, ART. 40) IRRF - REMUNER SERV PRESTADOS POR PJ IRRF - REND ACUMUL - ART. 12-A LEI 7713/88 EFD-REINF IRRF-DEC JUST EST/DF,EXCETO ART 12A L 7713/88 IRRF - TRIBUT EXCLUSIVA S/REM INDIRETA
+|  | EFD-Reinf RET |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | de receita |  |  |  | 2 - DAE |  |  |  |
+| 0026-01 |  |  | IRRF-RENDA E PROVENTOS DE QUALQUER NA- TUREZA(DE RESIDENTES E DOMICILIADOS NO EXTERIOR)-OPERAÇÕES INTRA-ORÇAMENTÁ- RIAS | 1 e 2(Mei) |  |  | Geral PJ |  |
+| 0039-03 |  |  | IRRF-REMUNERAÇÃO POR SERVIÇOS PRESTA- DOS POR PJ/SERVIÇOS DE LIMPEZA, CONSER- VAÇÃO E LOCAÇÃO DE MÃO-DE-OBRA-OPERA- ÇÕES INTRA-ORÇAMENTÁRIAS | 1 e 2(Mei) |  |  | Geral PJ |  |
+| 0422-01 |  |  | IRRF - ROYALTIES E ASSIST TECNICA - RESID EXT | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 0473-03 |  |  | IRRF - RENDIMENTOS TRABALHO - RESID EXTE- RIOR | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 0473-04 |  |  | REND/PROV QQ NAT - REND RESID/DOM EXT - EFD-REINF | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 0481-01 |  |  | IRRF - JUROS E COMISSOES EM GERAL - RESID EXT | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 0490-05 |  |  | IRRF - APLIC FUND INV DE CONV DEBITOS EX- TERNO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 0561-14 |  |  | IRRF - RD TRB ASSAL PAÍS/AUS NO EXT A SERV PAÍS - EFD-REINF | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 0588-07 |  |  | IRRF - REND DO TABALHO SEM VÍNC EMPREG - EFD-REINF | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 0610-02 |  |  | IRRF – TRANS INTER CARG-PG PJ-PF RESID PA- RAGUAI - EFD-Reinf | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 0916-02 |  |  | IRRF - PREM OBT EM CONCURSOS SORTEIOS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 0924-03 |  |  | IRRF - DEMAIS REND CAPITAL | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1605-01 |  |  | IRRF - FIP - ENTIDADE DE INVESTIMENTO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1605-02 |  |  | IRRF - ETF - ENTIDADE DE INVESTIMENTO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1605-03 |  |  | IRRF - FIDC - ENTIDADE DE INVESTIMENTO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1605-04 |  |  | IRRF - FIP - NAO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1605-05 |  |  | IRRF - ETF - NAO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1605-06 |  |  | IRRF - FIDC - NAO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1605-07 |  |  | IRRF - ETF- RENDA FIXA (LEI Nº 13.043, DE 2014, ART. 2º) | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1605-08 |  |  | IRRF - FIM - FUNDO MULTIMERCADO (LEI Nº 14.754, DE 2023, ART. 40) | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1708-06 |  |  | IRRF - REMUNER SERV PRESTADOS POR PJ | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1889-02 |  |  | IRRF - REND ACUMUL - ART. 12-A LEI 7713/88 - EFD-REINF | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 1895-01 |  |  | IRRF-DEC JUST EST/DF,EXCETO ART 12A L 7713/88 | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 2063-01 |  |  | IRRF - TRIBUT EXCLUSIVA S/REM INDIRETA | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
 
 119
 
-Categoria da declaração
+Manual da DCTFWeb – janeiro/2025
 
-1 1 1 1 1 1 1 1 1
-
-Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa
-
-Manual da DCTFWeb – janeiro/2025 EFD-Reinf RET Código de receita
-
-1 - DARF 2 - DAE
-
-Descrição
-
-3208-06
-
-IRRF - ALUG E ROYALTIES PAGOS A PF
-
-3223-06
-
-IRRF-RESGATE PREV COMP DEF/VAR-NÃO OP TRIB EX
-
-3277-06
-
-IRRF - REND PARTES BENEF OU DE FUNDADOR
-
-3280-06 3426-02 3533-02 3540-01 3556-01 3562-02 3579-01
-
-IRRF - REM SERV PREST ASSOCIAD COOP TRABALHO IRRF - APLICACOES FINANCEIRAS RENDA FIXA PJ IRRF - PROV APOSEN/RES/ REF/ PENSÃO SERV PUB - EFD-REINF IRRF -BENEF PREV COMPL - NÃO OP TRIB EXCLUS IRRF-RESGATE PREV COMP/BEN DEF-NÃO OP TRIB EX IRRF - PARTICIP NOS LUCROS/RESULT - PLR EFD-REINF IRRF - RESGATE PREV COMPL - OP TRIB EXCLUSIVA
-
-1 1 1 1 1 1 1
-
-3699-01
-
-IRRF - APLICACOES FINANCEIRAS EM ATIVOS DE INFRAESTRUTURA - TRIBUTACAO EXCLUSIVA (ART. 1º DA Nº LEI 11.478/2007 E ARTS. 2º E 3º DA Nº LEI 12.431/2011)
-
-3746-01
-
-COFINS - RET FONTE - AQUISIÇÃO DE AUTOPEÇAS
-
-3770-01
-
-PIS - RET FONTE - AQUISIÇÃO DE AUTOPEÇAS
-
-4085-02 4397-02 4407-02 4409-02
-
-RET CONTRIBUICOES PAGT EST/DF/MUNIC BENS SERV CSLL - RET FONTE PAGT EST/DF/MUNIC BENS/SERV COFINS - RET FONTE PAGTO EST/DF/MUN BENS/SERV PIS - RET FONTE PAGTO EST/DF/MUN BENS/SERV
-
-1 1 1 1
-
-5029-01
-
-IRRF - GANHO DE CAPITAL -LEI 13043/14( ART 1)
-
-5035-01
-
-IRRF -EMPRÉSTIMO DE ATIVO-LEI 13043/14(ART 8)
-
-5035-02
-
-IRRF - DEBENTURES DE INFRAESTRUTURA FUNDOS DE INVESTIMENTO - LEI 14.801/2024 (ART. 4)
-
-5192-01 5200-01
-
-IRRF-OBRA AUDIOV CINE/VIDEOF (L8685/93)-R EXT IRRF - REND TRAB-HONORÁRIOS ADVOC SUCUMBÊNCIA
-
-1 1
-
-5204-06
-
-IRRF - JUROS INDEN LUCROS CESSANTES
-
-5217-01
-
-IRRF - PAG BENEF NAO IDENT
-
-5232-02
-
-IRRF - FUNDOS DE INVESTIMENTO IMOBILIARIO - RENDIMENTOS E GANHOS DE CAPITAL DISTRIBUIDOS SEMESTRALMENTE
+|  | EFD-Reinf RET |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | de receita |  |  |  | 2 - DAE |  |  |  |
+| 3208-06 |  |  | IRRF - ALUG E ROYALTIES PAGOS A PF | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3223-06 |  |  | IRRF-RESGATE PREV COMP DEF/VAR-NÃO OP TRIB EX | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3277-06 |  |  | IRRF - REND PARTES BENEF OU DE FUNDADOR | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3280-06 |  |  | IRRF - REM SERV PREST ASSOCIAD COOP TRA- BALHO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3426-02 |  |  | IRRF - APLICACOES FINANCEIRAS RENDA FIXA PJ | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3533-02 |  |  | IRRF - PROV APOSEN/RES/ REF/ PENSÃO SERV PUB - EFD-REINF | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3540-01 |  |  | IRRF -BENEF PREV COMPL - NÃO OP TRIB EX- CLUS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3556-01 |  |  | IRRF-RESGATE PREV COMP/BEN DEF-NÃO OP TRIB EX | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3562-02 |  |  | IRRF - PARTICIP NOS LUCROS/RESULT - PLR - EFD-REINF | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3579-01 |  |  | IRRF - RESGATE PREV COMPL - OP TRIB EX- CLUSIVA | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3699-01 |  |  | IRRF - APLICACOES FINANCEIRAS EM ATIVOS DE INFRAESTRUTURA - TRIBUTACAO EXCLU- SIVA (ART. 1º DA Nº LEI 11.478/2007 E ARTS. 2º E 3º DA Nº LEI 12.431/2011) | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3746-01 |  |  | COFINS - RET FONTE - AQUISIÇÃO DE AUTOPE- ÇAS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 3770-01 |  |  | PIS - RET FONTE - AQUISIÇÃO DE AUTOPEÇAS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 4085-02 |  |  | RET CONTRIBUICOES PAGT EST/DF/MUNIC BENS SERV | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 4397-02 |  |  | CSLL - RET FONTE PAGT EST/DF/MUNIC BENS/SERV | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 4407-02 |  |  | COFINS - RET FONTE PAGTO EST/DF/MUN BENS/SERV | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 4409-02 |  |  | PIS - RET FONTE PAGTO EST/DF/MUN BENS/SERV | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5029-01 |  |  | IRRF - GANHO DE CAPITAL -LEI 13043/14( ART 1) | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5035-01 |  |  | IRRF -EMPRÉSTIMO DE ATIVO-LEI 13043/14(ART 8) | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5035-02 |  |  | IRRF - DEBENTURES DE INFRAESTRUTURA - FUNDOS DE INVESTIMENTO - LEI 14.801/2024 (ART. 4) | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5192-01 |  |  | IRRF-OBRA AUDIOV CINE/VIDEOF (L8685/93)-R EXT | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5200-01 |  |  | IRRF - REND TRAB-HONORÁRIOS ADVOC SU- CUMBÊNCIA | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5204-06 |  |  | IRRF - JUROS INDEN LUCROS CESSANTES | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5217-01 |  |  | IRRF - PAG BENEF NAO IDENT | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5232-02 |  |  | IRRF - FUNDOS DE INVESTIMENTO IMOBILIARIO - RENDIMENTOS E GANHOS DE CAPITAL DISTRI- BUIDOS SEMESTRALMENTE | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
 
 120
 
-Categoria da declaração Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa
+Manual da DCTFWeb – janeiro/2025
 
-Manual da DCTFWeb – janeiro/2025 EFD-Reinf RET Código de receita
-
-Descrição
-
-1 - DARF 2 - DAE
-
-Categoria da declaração
-
-5232-04
-
-IRRF - FUNDOS DE INVESTIMENTO IMOBILIARIO - RESGATE OU AMORTIZACAO DE COTAS OU DISTRIBUICAO DE RENDIMENTOS
-
-Geral PJ ou 50 PF geral equiparada empresa
-
-5232-05
-
-IRRF - FUNDOS DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO (FIAGRO) - RESGATE OU AMORTIZACAO DE COTAS OU DISTRIBUICAO DE RENDIMENTOS
-
-Geral PJ ou 50 PF geral equiparada empresa
-
-5273-02
-
-IRRF - OPERACOES DE SWAP (ART 74 L 8981/95)
-
-5286-03 5286-04 5299-04 5557-02 5565-06 5706-02 5928-06 5936-06 5944-06 5952-07 5960-07
-
-IRRF - APLIC FIN RES/DOM EXT - RECOLHIM DT REMESSA IRRF - APLIC FINAN RESID/DOMICILIADO EXTERIOR IRRF - JUROS EMP EXT (DL 2303/86)
-
-1 1 1
-
-IRRF - GANHO LIQ OPER BOLSAS E ASSEMELHADOS IRRF - BENEFÍCIO PREV COMPL - OP TRIB EXCLUS IRRF - JUROS SOBRE O CAPITAL PROPRIO IRRF - DEC JUST FED, EXCETO ART 12A L 7713/88 IRRF -DEC JUST TRAB, EXCETO ART 12A L 7713/88 IRRF - PAGT DE PJ A PJ POR SERVICOS FACTORING RET DE CONTRIBUICOES PAGT PJ A PJ DE DIR PRIV COFINS - RETENCAO PAGT PJ A PJ DE DIR PRIVADO
-
-1 1 1 1 1 1 1 1
-
-5979-07
-
-PIS - RETENCAO PAGT PJ A PJ DE DIR PRIVADO
-
-5987-07
-
-CSLL - RETENCAO PAGT PJ A PJ DE DIR PRIVADO
-
-6147-05
-
-PRODUTOS-RETIDO POR ORGAO PUBLICO
-
-6147-06
-
-PRODUTOS-RETIDO POR ORGAO PUBLICO
-
-6175-05
-
-TRANSP PASSAG RETIDO POR ORGAO PUBLICO
-
-6175-06
-
-TRANSP PASSAG RETIDO POR ORGAO PUBLICO
-
-6188-05
-
-FINANCEIRAS-RETIDO POR ORGAO PUBLICO
-
-6188-06
-
-FINANCEIRAS-RETIDO POR ORGAO PUBLICO
-
-6190-05
-
-SERVICOS-RETIDO POR ORGAO PUBLICO
-
-6190-06
-
-SERVICOS-RETIDO POR ORGAO PUBLICO
-
-6228-05
-
-CSLL - RET FONTE PAGTO ORGAO PUBLICO PJ
+|  | EFD-Reinf RET |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | de receita |  |  |  | 2 - DAE |  |  |  |
+| 5232-04 |  |  | IRRF - FUNDOS DE INVESTIMENTO IMOBILIARIO - RESGATE OU AMORTIZACAO DE COTAS OU DISTRIBUICAO DE RENDIMENTOS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5232-05 |  |  | IRRF - FUNDOS DE INVESTIMENTO NAS CA- DEIAS PRODUTIVAS DO AGRONEGOCIO (FI- AGRO) - RESGATE OU AMORTIZACAO DE CO- TAS OU DISTRIBUICAO DE RENDIMENTOS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5273-02 |  |  | IRRF - OPERACOES DE SWAP (ART 74 L 8981/95) | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5286-03 |  |  | IRRF - APLIC FIN RES/DOM EXT - RECOLHIM DT REMESSA | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5286-04 |  |  | IRRF - APLIC FINAN RESID/DOMICILIADO EXTE- RIOR | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5299-04 |  |  | IRRF - JUROS EMP EXT (DL 2303/86) | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5557-02 |  |  | IRRF - GANHO LIQ OPER BOLSAS E ASSEME- LHADOS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5565-06 |  |  | IRRF - BENEFÍCIO PREV COMPL - OP TRIB EX- CLUS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5706-02 |  |  | IRRF - JUROS SOBRE O CAPITAL PROPRIO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5928-06 |  |  | IRRF - DEC JUST FED, EXCETO ART 12A L 7713/88 | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5936-06 |  |  | IRRF -DEC JUST TRAB, EXCETO ART 12A L 7713/88 | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5944-06 |  |  | IRRF - PAGT DE PJ A PJ POR SERVICOS FACTO- RING | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5952-07 |  |  | RET DE CONTRIBUICOES PAGT PJ A PJ DE DIR PRIV | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5960-07 |  |  | COFINS - RETENCAO PAGT PJ A PJ DE DIR PRI- VADO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5979-07 |  |  | PIS - RETENCAO PAGT PJ A PJ DE DIR PRIVADO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 5987-07 |  |  | CSLL - RETENCAO PAGT PJ A PJ DE DIR PRI- VADO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6147-05 |  |  | PRODUTOS-RETIDO POR ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6147-06 |  |  | PRODUTOS-RETIDO POR ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6175-05 |  |  | TRANSP PASSAG RETIDO POR ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6175-06 |  |  | TRANSP PASSAG RETIDO POR ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6188-05 |  |  | FINANCEIRAS-RETIDO POR ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6188-06 |  |  | FINANCEIRAS-RETIDO POR ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6190-05 |  |  | SERVICOS-RETIDO POR ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6190-06 |  |  | SERVICOS-RETIDO POR ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6228-05 |  |  | CSLL - RET FONTE PAGTO ORGAO PUBLICO PJ | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
 
 121
 
-Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa
+Manual da DCTFWeb – janeiro/2025
 
-Manual da DCTFWeb – janeiro/2025 EFD-Reinf RET Código de receita
-
-Descrição
-
-1 - DARF 2 - DAE
-
-6228-06
-
-CSLL - RET FONTE PAGTO ORGAO PUBLICO PJ
-
-6230-05
-
-PIS - RET FONTE PAGTO ORGAO PUBLICO A PJ
-
-6230-06
-
-PIS - RET FONTE PAGTO ORGAO PUBLICO A PJ
-
-6243-05 6243-06
-
-COFINS - RET FONTE PAGTO ORGAO PUBLICO PJ COFINS - RET FONTE PAGTO ORGAO PUBLICO PJ
-
-1 1
-
-6256-05
-
-IRPJ - PAGTO ORGAO PUBLICO
-
-6256-06
-
-IRPJ - PAGTO ORGAO PUBLICO
-
-6800-02
-
-IRRF - FUNDO DE INVESTIMENTO/RENDA FIXA E OUTROS SUJEITOS A TRIBUTACAO PERIODICA
-
-6813-02
-
-IRRF - APLICACOES FINANC F INVEST ACOES
-
-6891-06
-
-IRRF - VIDA GERADOR DE BENEFICIO LIVRE VGBL
-
-6904-06
-
-IRRF - INDENIZACAO POR DANOS MORAIS
-
-8045-06
-
-IRRF - DEMAIS RENDIMENTOS
-
-8053-02
-
-IRRF - APLICACOES FINANCEIRAS RENDA FIXA PF
-
-8468-02
-
-IRRF - DAY-TRADE-OPER EM BOLSA
-
-8673-02
-
-IRRF - BINGOS (DEC 3659/2000 ART 14 I)
-
-8739-05 8739-06 8767-05 8767-06 8850-05 8850-06 8863-05 8863-06 9060-05 9060-06 9385-02
-
-GASOL/DIESEL/GLP E ALCOOL NO VAREJO-R ORG PUB GASOL/DIESEL/GLP E ALCOOL NO VAREJO-R ORG PUB MEDICAMENTO ADQUIR DISTRIB/VAREJ-RET ORG PUBL MEDICAMENTO ADQUIR DISTRIB/VAREJ-RET ORG PUBL TRANSPORTE INTERNACIONAL PASSAGEIRO-R ORG PUB TRANSPORTE INTERNACIONAL PASSAGEIRO-R ORG PUB BENS/SERV ADQ COOPER/ASSOC PROFISS - R O PUBL BENS/SERV ADQ COOPER/ASSOC PROFISS - R O PUBL QUEROSENE AVIACAO ADQ PROD/IMP - RET ORG PUBL QUEROSENE AVIACAO ADQ PROD/IMP - RET ORG PUBL IRRF - MULTAS E VANTAGENS
-
-1 1 1 1 1 1 1 1 1 1 1
+|  | EFD-Reinf RET |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | de receita |  |  |  | 2 - DAE |  |  |  |
+| 6228-06 |  |  | CSLL - RET FONTE PAGTO ORGAO PUBLICO PJ | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6230-05 |  |  | PIS - RET FONTE PAGTO ORGAO PUBLICO A PJ | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6230-06 |  |  | PIS - RET FONTE PAGTO ORGAO PUBLICO A PJ | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6243-05 |  |  | COFINS - RET FONTE PAGTO ORGAO PUBLICO PJ | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6243-06 |  |  | COFINS - RET FONTE PAGTO ORGAO PUBLICO PJ | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6256-05 |  |  | IRPJ - PAGTO ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6256-06 |  |  | IRPJ - PAGTO ORGAO PUBLICO | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6800-02 |  |  | IRRF - FUNDO DE INVESTIMENTO/RENDA FIXA E OUTROS SUJEITOS A TRIBUTACAO PERIODICA | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6813-02 |  |  | IRRF - APLICACOES FINANC F INVEST ACOES | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6891-06 |  |  | IRRF - VIDA GERADOR DE BENEFICIO LIVRE - VGBL | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 6904-06 |  |  | IRRF - INDENIZACAO POR DANOS MORAIS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8045-06 |  |  | IRRF - DEMAIS RENDIMENTOS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8053-02 |  |  | IRRF - APLICACOES FINANCEIRAS RENDA FIXA PF 1 IRRF - DAY-TRADE-OPER EM BOLSA |  |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8468-02 |  |  |  | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8673-02 |  |  | IRRF - BINGOS (DEC 3659/2000 ART 14 I) | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8739-05 |  |  | GASOL/DIESEL/GLP E ALCOOL NO VAREJO-R ORG PUB | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8739-06 |  |  | GASOL/DIESEL/GLP E ALCOOL NO VAREJO-R ORG PUB | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8767-05 |  |  | MEDICAMENTO ADQUIR DISTRIB/VAREJ-RET ORG PUBL | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8767-06 |  |  | MEDICAMENTO ADQUIR DISTRIB/VAREJ-RET ORG PUBL | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8850-05 |  |  | TRANSPORTE INTERNACIONAL PASSAGEIRO-R ORG PUB | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8850-06 |  |  | TRANSPORTE INTERNACIONAL PASSAGEIRO-R ORG PUB | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8863-05 |  |  | BENS/SERV ADQ COOPER/ASSOC PROFISS - R O PUBL | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 8863-06 |  |  | BENS/SERV ADQ COOPER/ASSOC PROFISS - R O PUBL | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 9060-05 |  |  | QUEROSENE AVIACAO ADQ PROD/IMP - RET ORG PUBL | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 9060-06 |  |  | QUEROSENE AVIACAO ADQ PROD/IMP - RET ORG PUBL | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 9385-02 |  |  | IRRF - MULTAS E VANTAGENS | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
 
 122
 
-Categoria da declaração Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa
+Manual da DCTFWeb – janeiro/2025
 
-Manual da DCTFWeb – janeiro/2025 EFD-Reinf RET Código de receita
+|  | EFD-Reinf RET |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | de receita |  |  |  | 2 - DAE |  |  |  |
+| 9412-01 |  |  | IRRF - FRETES INTERNACIONAIS - RESID EXTE- RIOR | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 9427-01 |  |  | IRRF - REMUNERACAO DE DIREITOS - RES EXT | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 9453-02 |  |  | IRRF - JURO S/CAPITAL PROPRIO - RES EXTE- RIOR | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 9466-01 |  |  | IRRF - BENEF/RESG PREV PRIV E FAPI - RES EXT | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
+| 9478-01 |  |  | IRRF - ALUGUEL E ARRENDAMENTO - RES EXT | 1 |  |  | Geral PJ ou 50 PF geral equiparada empresa |  |
 
-Descrição
+Sero
 
-1 - DARF 2 - DAE
-
-9412-01
-
-IRRF - FRETES INTERNACIONAIS - RESID EXTERIOR
-
-9427-01
-
-IRRF - REMUNERACAO DE DIREITOS - RES EXT
-
-9453-02 9466-01 9478-01
-
-IRRF - JURO S/CAPITAL PROPRIO - RES EXTERIOR IRRF - BENEF/RESG PREV PRIV E FAPI - RES EXT IRRF - ALUGUEL E ARRENDAMENTO - RES EXT
-
-Categoria da declaração Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa Geral PJ ou 50 PF geral equiparada empresa
-
-1 1 1
-
-Sero SERO Código Descrição de receita 1082-31 CP SEGURADOS - EMPREGADOS - AFERIÇÃO 1138-31 CP PATRONAL - EMPREGADOS - AFERIÇÃO CP TERCEIROS - SALÁRIO EDUCAÇÃO - AFERI1170-31 ÇÃO 1176-31 CP TERCEIROS - INCRA - AFERIÇÃO 1181-31 CP TERCEIROS - SENAI - AFERIÇÃO 1184-31 CP TERCEIROS - SESI - AFERIÇÃO 1200-31 CP TERCEIROS - SEBRAE - AFERIÇÃO 1646-31 CP PATRONAL - GILRAT - AFERIÇÃO
-
-1 - DARF 2 - DAE 1 1
-
-Categoria da declaração Aferição Aferição
-
-Aferição
-
-1 1 1 1 1
-
-Aferição Aferição Aferição Aferição Aferição
+|  | SERO |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código |  | Descrição |  | 1 - DARF |  | Categoria da declaração |  |
+|  | de receita |  |  |  | 2 - DAE |  |  |  |
+| 1082-31 |  |  | CP SEGURADOS - EMPREGADOS - AFERIÇÃO | 1 |  |  | Aferição |  |
+| 1138-31 |  |  | CP PATRONAL - EMPREGADOS - AFERIÇÃO | 1 |  |  | Aferição |  |
+| 1170-31 |  |  | CP TERCEIROS - SALÁRIO EDUCAÇÃO - AFERI- ÇÃO | 1 |  |  | Aferição |  |
+| 1176-31 |  |  | CP TERCEIROS - INCRA - AFERIÇÃO | 1 |  |  | Aferição |  |
+| 1181-31 |  |  | CP TERCEIROS - SENAI - AFERIÇÃO | 1 |  |  | Aferição |  |
+| 1184-31 |  |  | CP TERCEIROS - SESI - AFERIÇÃO | 1 |  |  | Aferição |  |
+| 1200-31 |  |  | CP TERCEIROS - SEBRAE - AFERIÇÃO | 1 |  |  | Aferição |  |
+| 1646-31 |  |  | CP PATRONAL - GILRAT - AFERIÇÃO | 1 |  |  | Aferição |  |
 
 VOLTAR AO SUMÁRIO
 
 123
 
-Manual da DCTFWeb – janeiro/2025 MIT MIT Código de receita 0220-01 0220-08
+Manual da DCTFWeb – janeiro/2025
 
-1 - DARF Categoria da decla2 - DAE ração
+MIT
 
-Descrição IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - SCP
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-0220-10
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇAO TRIMESTRAL - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-1 e 2(Mei) Geral PJ
-
-0220-12
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-1 e 2(Mei) Geral PJ
-
-0231-01 0507-01
-
-IRPJ - GANHOS LIQUIDOS EM OPERAÇOES NA BOLSA - LUCRO PRESUMIDO OU ARBITRADO IRPJ - GANHO DE CAPITAL - ALIENAÇÃO DE ATIVOS - ME/EPP OPTANTE PELO SIMPLES NACIONAL
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-0668-03
-
-IPI - BEBIDAS (CAPITULO 22 DA TIPI)
-
-1 e 2(Mei) Geral PJ
-
-0676-02
-
-IPI - VEICULOS DAS POSIÇOES 87.03 E 87.06 DA TIPI
-
-1 e 2(Mei) Geral PJ
-
-0676-16
-
-IPI - VEICULOS DAS POSIÇOES 87.03 E 87.06 DA TIPI - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-1 e 2(Mei) Geral PJ
-
-0679-03
-
-PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS
-
-1 e 2(Mei) Geral PJ
-
-0679-04
-
-PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - SCP
-
-1 e 2(Mei) Geral PJ
-
-0691-03
-
-PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS SCP COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS
-
-1 e 2(Mei) Geral PJ
-
-COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - SCP COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS - SCP
-
-1 e 2(Mei) Geral PJ
-
-0821-02
-
-IPI - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS
-
-1 e 2(Mei) Geral PJ
-
-0838-02
-
-IPI - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS
-
-1 e 2(Mei) Geral PJ
-
-0691-04 0760-03 0760-04 0776-03 0776-04
-
-0906-01 0906-02 0929-01 0929-02 1020-05 1020-06 1068-01 1068-02
-
-PIS - REGIME ESPECIAL DE APURAÇAO E PAGAMENTO - ALCOOL PIS - REGIME ESPECIAL DE APURAÇÃO E PAGAMENTO (RECOB) - ÁLCOOL - SCP COFINS - REGIME ESPECIAL DE APURAÇAO E PAGAMENTO ALCOOL COFINS - REGIME ESPECIAL DE APURAÇÃO E PAGAMENTO (RECOB) - ÁLCOOL - SCP IPI - CIGARROS DO CÓDIGO 2402.20.00 DA TIPI IPI - REGIME ESPECIAL DE TRIBUTAÇÃO - CIGARROS DO CÓDIGO 2402.20.00 DA TIPI (ART. 17, LEI 12.546/2011) RET -INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO RET - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 0220-01 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - APURAÇÃO TRIMESTRAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0220-08 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - APURAÇÃO TRIMESTRAL - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0220-10 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - APURAÇAO TRIMESTRAL - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0220-12 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - APURAÇÃO TRIMESTRAL - DIFERENÇA APU- RADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0231-01 |  |  | IRPJ - GANHOS LIQUIDOS EM OPERAÇOES NA BOLSA - LU- CRO PRESUMIDO OU ARBITRADO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0507-01 |  |  | IRPJ - GANHO DE CAPITAL - ALIENAÇÃO DE ATIVOS - ME/EPP OPTANTE PELO SIMPLES NACIONAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0668-03 |  |  | IPI - BEBIDAS (CAPITULO 22 DA TIPI) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0676-02 |  |  | IPI - VEICULOS DAS POSIÇOES 87.03 E 87.06 DA TIPI | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0676-16 |  |  | IPI - VEICULOS DAS POSIÇOES 87.03 E 87.06 DA TIPI - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0679-03 |  |  | PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0679-04 |  |  | PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0691-03 |  |  | PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0691-04 |  |  | PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0760-03 |  |  | COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0760-04 |  |  | COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0776-03 |  |  | COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBI- DAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0776-04 |  |  | COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBI- DAS - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0821-02 |  |  | IPI - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0838-02 |  |  | IPI - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0906-01 |  |  | PIS - REGIME ESPECIAL DE APURAÇAO E PAGAMENTO - AL- COOL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0906-02 |  |  | PIS - REGIME ESPECIAL DE APURAÇÃO E PAGAMENTO (RE- COB) - ÁLCOOL - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0929-01 |  |  | COFINS - REGIME ESPECIAL DE APURAÇAO E PAGAMENTO - ALCOOL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 0929-02 |  |  | COFINS - REGIME ESPECIAL DE APURAÇÃO E PAGAMENTO (RECOB) - ÁLCOOL - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1020-05 |  |  | IPI - CIGARROS DO CÓDIGO 2402.20.00 DA TIPI | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1020-06 |  |  | IPI - REGIME ESPECIAL DE TRIBUTAÇÃO - CIGARROS DO CÓ- DIGO 2402.20.00 DA TIPI (ART. 17, LEI 12.546/2011) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1068-01 |  |  | RET -INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1068-02 |  |  | RET - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 124
 
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
+Manual da DCTFWeb – janeiro/2025
 
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita 1068-05 1068-06 1068-07
-
-1 - DARF Categoria da decla2 - DAE ração
-
-Descrição RET - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO RET - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO RET -INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - SCP
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-1097-05
-
-IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE
-
-1097-16
-
-IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS 1 e 2(Mei) Geral PJ OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-1150-02 1150-03 1150-04
-
-1 e 2(Mei) Geral PJ
-
-IOF - OPERAÇÕES DE MÚTUO - TOMADOR PESSOA JURÍDICA - ART 13 LEI 9779/99 - APURAÇÃO DA BASE DE CÁLCULO NO 1 e 2(Mei) Geral PJ ÚLTIMO DIA DO MÊS IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA JURÍ1 e 2(Mei) Geral PJ DICA IOF - OPERAÇÕES DE MÚTUO - TOMADOR PESSOA JURÍDICA 1 e 2(Mei) Geral PJ - ART. 13 LEI 9779/1999
-
-1150-05
-
-IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA JURÍDICA - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS
-
-1 e 2(Mei) Geral PJ
-
-1599-01
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - APURAÇÃO TRIMESTRAL
-
-1 e 2(Mei) Geral PJ
-
-1599-10
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - APURAÇAO TRIMESTRAL - IMPOSTO DE RENDA POS1 e 2(Mei) Geral PJ TERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-1661-01
-
-CPSS - SERVIDOR CIVIL ATIVO
-
-1 e 2(Mei) Geral PJ
-
-1684-03
-
-CPSS - SERVIDOR CIVIL LICENCIADO/AFASTADO
-
-1 e 2(Mei) Geral PJ
-
-1700-01
-
-CPSS - SERVIDOR CIVIL INATIVO
-
-1 e 2(Mei) Geral PJ
-
-1717-01
-
-CPSS - PENSIONISTA CIVIL
-
-1 e 2(Mei) Geral PJ
-
-1723-03 1730-03 1752-03 1769-01 1781-02 1781-04 1814-01 1837-04 1840-01 1840-02 1840-03
-
-CPSS - SERVIDOR CIVIL ATIVO - PRECATÓRIO JUDICIAL E REQUISIÇAÕ DE PEQUENO VALOR CPSS - SERVIDOR CIVIL INATIVO - PRECATÓRIO JUDICIAL E REQUISIÇÃO DE PEQUENO VALOR CPSS - PENSIONISTA - PRECATÓRIO JUDICIAL E REQUISIÇÃO DE PEQUENO VALOR CPSS - PATRONAL - SERVIDOR CIVIL ATIVO - OPERAÇÃO INTRA - ORÇAMENTÁRIA CPSS - PATRONAL - SERVIDOR CIVIL LICENCIADO/AFASTADO - OPERAÇÃO INTRA-ORÇAMENTÁRIA CPSS - PATRONAL - SERVIDOR CIVIL LICENCIADO CPSS - PATRONAL - SERVIDOR NO EXTERIOR - OPERAÇÃO INTRA - ORÇAMENTÁRIA CPSS - PATRONAL - PRECATÓRIO JUDCIAL - OPERAÇÃO INTRA - ORÇAMENTÁRIA COFINS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 64, LEI N. 11.196/2005) COFINS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 65, LEI N. 11.196/2005) COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 64 DA LEI Nº 11.196/2005)/SCP
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 1068-05 |  |  | RET - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCO- LAS - PAGAMENTO UNIFICADO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1068-06 |  |  | RET - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1068-07 |  |  | RET -INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1097-05 |  |  | IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1097-16 |  |  | IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDI- ÇÕES EXIGIDAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1150-02 |  |  | IOF - OPERAÇÕES DE MÚTUO - TOMADOR PESSOA JURÍDICA - ART 13 LEI 9779/99 - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1150-03 |  |  | IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA JURÍ- DICA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1150-04 |  |  | IOF - OPERAÇÕES DE MÚTUO - TOMADOR PESSOA JURÍDICA - ART. 13 LEI 9779/1999 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1150-05 |  |  | IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA JURÍ- DICA - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1599-01 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINAN- CEIRA - APURAÇÃO TRIMESTRAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1599-10 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINAN- CEIRA - APURAÇAO TRIMESTRAL - IMPOSTO DE RENDA POS- TERGADO DE PERIODOS DE APURAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1661-01 |  |  | CPSS - SERVIDOR CIVIL ATIVO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1684-03 |  |  | CPSS - SERVIDOR CIVIL LICENCIADO/AFASTADO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1700-01 |  |  | CPSS - SERVIDOR CIVIL INATIVO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1717-01 |  |  | CPSS - PENSIONISTA CIVIL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1723-03 |  |  | CPSS - SERVIDOR CIVIL ATIVO - PRECATÓRIO JUDICIAL E REQUISIÇAÕ DE PEQUENO VALOR | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1730-03 |  |  | CPSS - SERVIDOR CIVIL INATIVO - PRECATÓRIO JUDICIAL E REQUISIÇÃO DE PEQUENO VALOR | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1752-03 |  |  | CPSS - PENSIONISTA - PRECATÓRIO JUDICIAL E REQUISI- ÇÃO DE PEQUENO VALOR | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1769-01 |  |  | CPSS - PATRONAL - SERVIDOR CIVIL ATIVO - OPERAÇÃO IN- TRA - ORÇAMENTÁRIA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1781-02 |  |  | CPSS - PATRONAL - SERVIDOR CIVIL LICENCIADO/AFAS- TADO - OPERAÇÃO INTRA-ORÇAMENTÁRIA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1781-04 |  |  | CPSS - PATRONAL - SERVIDOR CIVIL LICENCIADO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1814-01 |  |  | CPSS - PATRONAL - SERVIDOR NO EXTERIOR - OPERAÇÃO INTRA - ORÇAMENTÁRIA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1837-04 |  |  | CPSS - PATRONAL - PRECATÓRIO JUDCIAL - OPERAÇÃO IN- TRA - ORÇAMENTÁRIA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1840-01 |  |  | COFINS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 64, LEI N. 11.196/2005) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1840-02 |  |  | COFINS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 65, LEI N. 11.196/2005) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1840-03 |  |  | COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRO- DUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 64 DA LEI Nº 11.196/2005)/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 125
 
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
+Manual da DCTFWeb – janeiro/2025
 
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita
-
-Descrição
-
-1 - DARF Categoria da decla2 - DAE ração
-
-1840-04
-
-COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 65 DA LEI Nº 11.196/2005)/SCP
-
-1 e 2(Mei) Geral PJ
-
-1921-01 1921-02
-
-PIS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 64, LEI N. 11.196/2005) PIS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 65, LEI N. 11.196/2005)
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-1921-03
-
-PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 64 DA LEI Nº 11.196/2005)/SCP
-
-1 e 2(Mei) Geral PJ
-
-1921-04
-
-PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 65 DA LEI Nº 11.196/2005)/SCP
-
-1 e 2(Mei) Geral PJ
-
-2030-01
-
-CSLL DAS ENTIDADES FINANCEIRAS QUE APURAM O IRPJ COM BASE NO LUCRO REAL TRIMESTRAL
-
-1 e 2(Mei) Geral PJ
-
-2030-10
-
-CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL ENTIDADE FINANCEIRA - APURAÇAO TRIMESTRAL - POSTER1 e 2(Mei) Geral PJ GADA DE PERIODOS DE APURAÇAO ANTERIORES
-
-2089-01
-
-IRPJ - LUCRO PRESUMIDO
-
-1 e 2(Mei) Geral PJ
-
-2089-02
-
-IRPJ - LUCRO PRESUMIDO - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA
-
-1 e 2(Mei) Geral PJ
-
-2089-08
-
-IRPJ - LUCRO PRESUMIDO - SCP
-
-1 e 2(Mei) Geral PJ
-
-2089-09
-
-IRPJ - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS DIFERENÇA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA - SCP
-
-1 e 2(Mei) Geral PJ
-
-2089-10 2089-12 2172-01 2172-02 2172-04
-
-IRPJ - LUCRO PRESUMIDO - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES IRPJ - LUCRO PRESUMIDO - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 COFINS - FATURAMENTO/PJ EM GERAL
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-COFINS - FATURAMENTO - EMPRESA COMERCIAL EXPORTA1 e 2(Mei) Geral PJ DORA - PRODUTOS NÃO EXPORTADOS COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO 1 e 2(Mei) Geral PJ DE CIGARROS
-
-2172-08
-
-COFINS - FATURAMENTO/PJ EM GERAL/SCP
-
-2172-09
-
-COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO 1 e 2(Mei) Geral PJ DE CIGARROS/SCP
-
-2172-16
-
-COFINS - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-1 e 2(Mei) Geral PJ
-
-2172-17
-
-COFINS - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO-SCP
-
-1 e 2(Mei) Geral PJ
-
-2319-01 2362-01
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - ESTIMATIVA MENSAL IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 1840-04 |  |  | COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRO- DUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 65 DA LEI Nº 11.196/2005)/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1921-01 |  |  | PIS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 64, LEI N. 11.196/2005) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1921-02 |  |  | PIS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 65, LEI N. 11.196/2005) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1921-03 |  |  | PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 64 DA LEI Nº 11.196/2005)/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 1921-04 |  |  | PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 65 DA LEI Nº 11.196/2005)/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2030-01 |  |  | CSLL DAS ENTIDADES FINANCEIRAS QUE APURAM O IRPJ COM BASE NO LUCRO REAL TRIMESTRAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2030-10 |  |  | CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL - ENTIDADE FINANCEIRA - APURAÇAO TRIMESTRAL - POSTER- GADA DE PERIODOS DE APURAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2089-01 |  |  | IRPJ - LUCRO PRESUMIDO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2089-02 |  |  | IRPJ - LUCRO PRESUMIDO - PJ EXCLUSIVAMENTE PRESTA- DORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTER- GADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2089-08 |  |  | IRPJ - LUCRO PRESUMIDO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2089-09 |  |  | IRPJ - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2089-10 |  |  | IRPJ - LUCRO PRESUMIDO - IMPOSTO DE RENDA POSTER- GADO DE PERIODOS DE APURAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2089-12 |  |  | IRPJ - LUCRO PRESUMIDO - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2172-01 |  |  | COFINS - FATURAMENTO/PJ EM GERAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2172-02 |  |  | COFINS - FATURAMENTO - EMPRESA COMERCIAL EXPORTA- DORA - PRODUTOS NÃO EXPORTADOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2172-04 |  |  | COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2172-08 |  |  | COFINS - FATURAMENTO/PJ EM GERAL/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2172-09 |  |  | COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2172-16 |  |  | COFINS - FATURAMENTO - PJ EM GERAL - PERDA DE ISEN- ÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCI- DÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGI- DAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2172-17 |  |  | COFINS - FATURAMENTO - PJ EM GERAL - PERDA DE ISEN- ÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCI- DÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGI- DAS PARA O BENEFÍCIO-SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2319-01 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINAN- CEIRA - ESTIMATIVA MENSAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2362-01 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - ESTIMATIVA MENSAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 126
 
-1 e 2(Mei) Geral PJ
+Manual da DCTFWeb – janeiro/2025
 
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita
-
-Descrição
-
-1 - DARF Categoria da decla2 - DAE ração
-
-2362-02
-
-IRPJ - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA DIFERENCA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB
-
-1 e 2(Mei) Geral PJ
-
-2362-08
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - SCP
-
-1 e 2(Mei) Geral PJ
-
-2362-09
-
-IRPJ - PJ EXCL. PRESTADORA DE SERVIÇOS OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - EST. MENSAL DIF. DO IR POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB -SCP
-
-1 e 2(Mei) Geral PJ
-
-2362-12
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-1 e 2(Mei) Geral PJ
-
-2372-01
-
-CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA
-
-1 e 2(Mei) Geral PJ
-
-2372-03
-
-CSLL - LUCRO ARBITRADO - ENTIDADE FINANCEIRA
-
-1 e 2(Mei) Geral PJ
-
-2372-08
-
-CSLL - LUCRO PRESUMIDO OU ARBITRADO - SCP
-
-1 e 2(Mei) Geral PJ
-
-2372-10
-
-2372-12
-
-2390-01
-
-2390-10 2401-02 2410-03 2410-04
-
-CSLL - LUCRO PRESUMIDO OU ARBITRADO - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA - DIFERENÇA APURADA EM DECORÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030 IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES IPI - BEBIDAS DO CAPÍTULO 22 DA TIPI - OPERAÇÕES INTRAORÇAMENTÁRIAS IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE OPERAÇÕES INTRA-ORÇAMENTÁRIAS IPI - DEMAIS PRODUTOS - OPERAÇÕES INTRA - ORÇAMENTÁRIAS
-
-1 e 2(Mei) Geral PJ
-
-1 e 2(Mei) Geral PJ
-
-1 e 2(Mei) Geral PJ
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-2430-01
-
-IRPJ - PJ OBRIGADA LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTO DO AJUSTE A SER PAGO EM QUOTA ÚNICA
-
-1 e 2(Mei) Geral PJ
-
-2430-08
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA - SCP
-
-1 e 2(Mei) Geral PJ
-
-2430-10
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - IMPOSTO POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-1 e 2(Mei) Geral PJ
-
-2456-01
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA
-
-1 e 2(Mei) Geral PJ
-
-2456-08
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA - SCP
-
-1 e 2(Mei) Geral PJ
-
-2456-10
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - IMPOSTO POSTERGADO DE PERÍODOS DE APU1 e 2(Mei) Geral PJ RAÇÃO ANTERIORESDE PERIODOS DE APURAÇAO ANTERIORES
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 2362-02 |  |  | IRPJ - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - DIFERENCA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2362-08 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - ESTIMATIVA MENSAL - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2362-09 |  |  | IRPJ - PJ EXCL. PRESTADORA DE SERVIÇOS OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - EST. MENSAL - DIF. DO IR POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB -SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2362-12 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - ESTIMATIVA MENSAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2372-01 |  |  | CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2372-03 |  |  | CSLL - LUCRO ARBITRADO - ENTIDADE FINANCEIRA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2372-08 |  |  | CSLL - LUCRO PRESUMIDO OU ARBITRADO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2372-10 |  |  | CSLL - LUCRO PRESUMIDO OU ARBITRADO - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2372-12 |  |  | CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA - DIFERENÇA APURADA EM DECORÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2390-01 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINAN- CEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2390-10 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINAN- CEIRA - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2401-02 |  |  | IPI - BEBIDAS DO CAPÍTULO 22 DA TIPI - OPERAÇÕES INTRA- ORÇAMENTÁRIAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2410-03 |  |  | IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE - OPERAÇÕES INTRA-ORÇAMENTÁRIAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2410-04 |  |  | IPI - DEMAIS PRODUTOS - OPERAÇÕES INTRA - ORÇAMEN- TÁRIAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2430-01 |  |  | IRPJ - PJ OBRIGADA LUCRO REAL - ENTIDADE NÃO FINAN- CEIRA - SALDO DECORRENTO DO AJUSTE A SER PAGO EM QUOTA ÚNICA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2430-08 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2430-10 |  |  | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - IMPOSTO POSTERGADO DE PERIODOS DE APU- RAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2456-01 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2456-08 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2456-10 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - IMPOSTO POSTERGADO DE PERÍODOS DE APU- RAÇÃO ANTERIORESDE PERIODOS DE APURAÇAO ANTERIO- RES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 127
 
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita 2469-01 2484-01 2484-08
+Manual da DCTFWeb – janeiro/2025
 
-1 - DARF Categoria da decla2 - DAE ração
-
-Descrição CSLL DAS ENTIDADES FINANCEIRAS QUE APURAM O IRPJ COM BASE EM ESTIMATIVA MENSAL CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - SCP
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-2484-12
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIFERENÇA APURADA EM DECORRÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030
-
-1 e 2(Mei) Geral PJ
-
-2927-02
-
-IOF - CONTRATO DE DERIVATIVOS
-
-1 e 2(Mei) Geral PJ
-
-2927-10
-
-IOF - CONTRATO DE DERIVATIVOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA 1 e 2(Mei) Geral PJ POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-3121-02
-
-PIS-OPERAÇÕES INTRA-ORÇAMENTÁRIAS
-
-3225-01 3317-01 3373-01 3373-08
-
-IRPJ - GANHOS LÍQUIDOS EM OPERAÇÕES NA BOLSA - SIMPLES NACIONAL IRPJ - GANHOS LÍQUIDOS EM OPERAÇÕES NA BOLSA - LUCRO REAL IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - SCP
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-3373-10
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - APURAÇAO TRIMESTRAL - IMPOSTO POSTERGADO DE PERIODOS DE APURAÇAO ANTERIROES
-
-1 e 2(Mei) Geral PJ
-
-3373-12
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - APURAÇÃO TRIMESTRAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-1 e 2(Mei) Geral PJ
-
-3467-02
-
-IOF - OPERAÇÕES DE SEGURO
-
-1 e 2(Mei) Geral PJ
-
-3703-01
-
-PIS/PASEP - PESSOA JURIDICA DE DIREITO PUBLICO
-
-1 e 2(Mei) Geral PJ
-
-4028-02
-
-IOF - OPERAÇÕES COM OURO - ATIVO FINANCEIRO RET - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO RET - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - SCP
-
-1 e 2(Mei) Geral PJ
-
-4095-01 4095-02
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-4112-01
-
-RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4112-02
-
-RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4112-03
-
-RET/IRPJ - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4112-05
-
-RET/IRPJ - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUS1 e 2(Mei) Geral PJ PENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4112-06
-
-RET/IRPJ - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 2469-01 |  |  | CSLL DAS ENTIDADES FINANCEIRAS QUE APURAM O IRPJ COM BASE EM ESTIMATIVA MENSAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2484-01 |  |  | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMA- TIVA MENSAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2484-08 |  |  | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMA- TIVA MENSAL - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2484-12 |  |  | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMA- TIVA MENSAL - DIFERENÇA APURADA EM DECORRÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2927-02 |  |  | IOF - CONTRATO DE DERIVATIVOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 2927-10 |  |  | IOF - CONTRATO DE DERIVATIVOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 3121-02 |  |  | PIS-OPERAÇÕES INTRA-ORÇAMENTÁRIAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 3225-01 |  |  | IRPJ - GANHOS LÍQUIDOS EM OPERAÇÕES NA BOLSA - SIM- PLES NACIONAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 3317-01 |  |  | IRPJ - GANHOS LÍQUIDOS EM OPERAÇÕES NA BOLSA - LU- CRO REAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 3373-01 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - APURAÇÃO TRIMESTRAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 3373-08 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - APURAÇÃO TRIMESTRAL - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 3373-10 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - APURAÇAO TRIMES- TRAL - IMPOSTO POSTERGADO DE PERIODOS DE APURA- ÇAO ANTERIROES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 3373-12 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - APURAÇÃO TRIMES- TRAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HA- BILITAÇÃO NO ROTA 2030 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 3467-02 |  |  | IOF - OPERAÇÕES DE SEGURO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 3703-01 |  |  | PIS/PASEP - PESSOA JURIDICA DE DIREITO PUBLICO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4028-02 |  |  | IOF - OPERAÇÕES COM OURO - ATIVO FINANCEIRO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4095-01 |  |  | RET - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFI- CADO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4095-02 |  |  | RET - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFI- CADO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4112-01 |  |  | RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNI- FICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILI- DADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4112-02 |  |  | RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4112-03 |  |  | RET/IRPJ - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4112-05 |  |  | RET/IRPJ - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ES- COLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUS- PENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4112-06 |  |  | RET/IRPJ - CONTRATO DE ALIENAÇÃO - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 128
 
-1 e 2(Mei) Geral PJ
+Manual da DCTFWeb – janeiro/2025
 
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita
-
-Descrição
-
-1 - DARF Categoria da decla2 - DAE ração
-
-4112-07
-
-RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-1 e 2(Mei) Geral PJ
-
-4112-08
-
-RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-1 e 2(Mei) Geral PJ
-
-4138-01
-
-RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE 1 e 2(Mei) Geral PJ DO CRÉDITO TRIBUTÁRIO
-
-4138-02
-
-RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4138-03
-
-RET/PIS - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4138-05
-
-RET/PIS - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUS1 e 2(Mei) Geral PJ PENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4138-06
-
-RET/PIS - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4138-07
-
-RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE 1 e 2(Mei) Geral PJ DO CRÉDITO TRIBUTÁRIO - SCP
-
-4138-08
-
-RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4153-01
-
-RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILI1 e 2(Mei) Geral PJ DADE DO CRÉDITO TRIBUTÁRIO
-
-4153-02
-
-RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4153-03
-
-RET/CSLL - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4153-05
-
-RET/CSLL - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4153-06
-
-RET/CSLL - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4153-07
-
-RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILI1 e 2(Mei) Geral PJ DADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4153-08
-
-RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-1 e 2(Mei) Geral PJ
-
-4166-01
-
-RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4166-02
-
-RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA 1 e 2(Mei) Geral PJ EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 4112-07 |  |  | RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNI- FICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILI- DADE DO CRÉDITO TRIBUTÁRIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4112-08 |  |  | RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4138-01 |  |  | RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFI- CADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4138-02 |  |  | RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4138-03 |  |  | RET/PIS - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4138-05 |  |  | RET/PIS - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ES- COLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUS- PENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4138-06 |  |  | RET/PIS - CONTRATO DE ALIENAÇÃO - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4138-07 |  |  | RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFI- CADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4138-08 |  |  | RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4153-01 |  |  | RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNI- FICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILI- DADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4153-02 |  |  | RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4153-03 |  |  | RET/CSLL - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4153-05 |  |  | RET/CSLL - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ- ESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4153-06 |  |  | RET/CSLL - CONTRATO DE ALIENAÇÃO - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4153-07 |  |  | RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNI- FICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILI- DADE DO CRÉDITO TRIBUTÁRIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4153-08 |  |  | RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4166-01 |  |  | RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILI- DADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4166-02 |  |  | RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 129
 
-1 e 2(Mei) Geral PJ
-
-1 e 2(Mei) Geral PJ
-
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita
-
-Descrição
-
-4166-03
-
-RET/COFINS - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA 1 e 2(Mei) Geral PJ EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4166-05
-
-RET/COFINS - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA 1 e 2(Mei) Geral PJ SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4166-06
-
-RET/COFINS - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-1 e 2(Mei) Geral PJ
-
-4166-07
-
-RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-1 e 2(Mei) Geral PJ
-
-4166-08
-
-RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA 1 e 2(Mei) Geral PJ EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4290-02
-
-IOF - OPERAÇÕES DE CÂMBIO - ENTRADA DE MOEDA
-
-1 e 2(Mei) Geral PJ
-
-4574-01
-
-PIS - ENTIDADES FINANCEIRAS EQUIPARADAS
-
-1 e 2(Mei) Geral PJ
-
-5110-01
-
-IPI - TABACO E SEUS SUCEDÂNEOS MANUFATURADOS, EXCETO CIGARROS CONTENDO TABACO
-
-1 e 2(Mei) Geral PJ
-
-5123-01
-
-1 - DARF Categoria da decla2 - DAE ração
-
-1 e 2(Mei) Geral PJ
-
-5220-02
-
-IPI - DEMAIS PRODUTOS IPI - DEMAIS PRODUTOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO IOF - OPERAÇÕES DE CÂMBIO - SAÍDA DE MOEDA
-
-5434-01
-
-PIS/PASEP - IMPORTAÇÃO DE SERVIÇOS
-
-1 e 2(Mei) Geral PJ
-
-5434-08
-
-PIS/PASEP - IMPORTAÇÃO DE SERVIÇOS/SCP
-
-1 e 2(Mei) Geral PJ
-
-5434-10
-
-PIS/PASEP - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-1 e 2(Mei) Geral PJ
-
-5434-11
-
-PIS/PASEP - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP
-
-1 e 2(Mei) Geral PJ
-
-5442-01
-
-COFINS - IMPORTAÇÃO DE SERVIÇOS
-
-1 e 2(Mei) Geral PJ
-
-5442-08
-
-COFINS - IMPORTAÇÃO DE SERVIÇOS/SCP
-
-1 e 2(Mei) Geral PJ
-
-5442-10
-
-COFINS - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISEÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA 1 e 2(Mei) Geral PJ POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-5442-11
-
-COFINS - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA 1 e 2(Mei) Geral PJ POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO-SCP
-
-5492-01
-
-CPSS/FCDF - SERVIDOR CIVIL ATIVO
-
-1 e 2(Mei) Geral PJ
-
-5502-01
-
-CPSS/FCDF - SERVIDOR CIVIL INATIVO/PENSIONISTA
-
-1 e 2(Mei) Geral PJ
-
-5519-01
-
-CPSS/FCDF - PATRONAL
-
-1 e 2(Mei) Geral PJ
-
-5625-01
-
-IRPJ - LUCRO ARBITRADO
-
-1 e 2(Mei) Geral PJ
-
-5123-16
+Manual da DCTFWeb – janeiro/2025
+
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 4166-03 |  |  | RET/COFINS - CONTRATO DE CONSTRUÇÃO - PMCMV - PA- GAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4166-05 |  |  | RET/COFINS - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ- ESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4166-06 |  |  | RET/COFINS - CONTRATO DE ALIENAÇÃO - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4166-07 |  |  | RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILI- DADE DO CRÉDITO TRIBUTÁRIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4166-08 |  |  | RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PMCMV - PAGA- MENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4290-02 |  |  | IOF - OPERAÇÕES DE CÂMBIO - ENTRADA DE MOEDA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 4574-01 |  |  | PIS - ENTIDADES FINANCEIRAS EQUIPARADAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5110-01 |  |  | IPI - TABACO E SEUS SUCEDÂNEOS MANUFATURADOS, EX- CETO CIGARROS CONTENDO TABACO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5123-01 |  |  | IPI - DEMAIS PRODUTOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5123-16 |  |  | IPI - DEMAIS PRODUTOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍ- CIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5220-02 |  |  | IOF - OPERAÇÕES DE CÂMBIO - SAÍDA DE MOEDA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5434-01 |  |  | PIS/PASEP - IMPORTAÇÃO DE SERVIÇOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5434-08 |  |  | PIS/PASEP - IMPORTAÇÃO DE SERVIÇOS/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5434-10 |  |  | PIS/PASEP - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISEN- ÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCI- DÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGI- DAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5434-11 |  |  | PIS/PASEP - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISEN- ÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCI- DÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGI- DAS PARA O BENEFÍCIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5442-01 |  |  | COFINS - IMPORTAÇÃO DE SERVIÇOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5442-08 |  |  | COFINS - IMPORTAÇÃO DE SERVIÇOS/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5442-10 |  |  | COFINS - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISEÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5442-11 |  |  | COFINS - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO-SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5492-01 |  |  | CPSS/FCDF - SERVIDOR CIVIL ATIVO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5502-01 |  |  | CPSS/FCDF - SERVIDOR CIVIL INATIVO/PENSIONISTA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5519-01 |  |  | CPSS/FCDF - PATRONAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5625-01 |  |  | IRPJ - LUCRO ARBITRADO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 130
 
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
+Manual da DCTFWeb – janeiro/2025
 
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita
-
-Descrição
-
-1 - DARF Categoria da decla2 - DAE ração
-
-5625-02
-
-IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTADORAS DE SERVICOS - DIFERENCA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA
-
-1 e 2(Mei) Geral PJ
-
-5625-08
-
-IRPJ - LUCRO ARBITRADO - SCP
-
-1 e 2(Mei) Geral PJ
-
-5625-09
-
-IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB - SCP
-
-1 e 2(Mei) Geral PJ
-
-5625-10
-
-IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-1 e 2(Mei) Geral PJ
-
-5625-12
-
-IRPJ - LUCRO ARBITRADO - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-1 e 2(Mei) Geral PJ
-
-5856-01
-
-COFINS - NÃO CUMULATIVA
-
-1 e 2(Mei) Geral PJ
-
-5856-08
-
-COFINS - NÃO CUMULATIVO/SCP
-
-1 e 2(Mei) Geral PJ
-
-5856-16
-
-COFINS - NAO CUMULATIVA - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-1 e 2(Mei) Geral PJ
-
-5856-17
-
-COFINS - NAO CUMULATIVA - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP
-
-1 e 2(Mei) Geral PJ
-
-5993-01
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL
-
-1 e 2(Mei) Geral PJ
-
-5993-02
-
-IRPJ - PJ EXCL. PRESTADORA DE SERV. OPTANTE PELO LUCRO REAL - ENT. NÃO FINANCEIRA - ESTIMATIVA MENSAL DIF. DO IMP. POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB
-
-1 e 2(Mei) Geral PJ
-
-5993-08
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANACEIRA - ESTIMATIVA MENSAL - SCP
-
-1 e 2(Mei) Geral PJ
-
-5993-09
-
-IRPJ - PJ EXCL. PRESTADORA DE SERVIÇOS OPTANTE PELO L. REAL - ENT. NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIF. DO IMP. POSTERGADO APURADA NO MÊS EM QUE FOR EXC. O LIMITE DE RB - SCP
-
-1 e 2(Mei) Geral PJ
-
-5993-12
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-1 e 2(Mei) Geral PJ
-
-6012-01 6012-08
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - SCP
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-6012-10
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇAO TRIMESTRAL - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES
-
-1 e 2(Mei) Geral PJ
-
-6012-12
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - DIFERENÇA APURADA EM DECORRÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030
-
-1 e 2(Mei) Geral PJ
-
-6177-01
-
-PAGAMENTO UNIFICADO - REGIME DE TRIBUTAÇÃO ESPECÍFICA DO FUTEBOL (TEF)
-
-1 e 2(Mei) Geral PJ
-
-6758-01
-
-CSLL - ENTIDADES FINANCEIRAS/DECLARACAO DE AJUSTE
-
-1 e 2(Mei) Geral PJ
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 5625-02 |  |  | IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTA- DORAS DE SERVICOS - DIFERENCA DO IMPOSTO POSTER- GADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5625-08 |  |  | IRPJ - LUCRO ARBITRADO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5625-09 |  |  | IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTA- DORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTER- GADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5625-10 |  |  | IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTA- DORA DE SERVIÇOS - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5625-12 |  |  | IRPJ - LUCRO ARBITRADO - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5856-01 |  |  | COFINS - NÃO CUMULATIVA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5856-08 |  |  | COFINS - NÃO CUMULATIVO/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5856-16 |  |  | COFINS - NAO CUMULATIVA - PERDA DE ISENÇÃO, SUSPEN- SAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BE- NEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5856-17 |  |  | COFINS - NAO CUMULATIVA - PERDA DE ISENÇÃO, SUSPEN- SAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BE- NEFÍCIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5993-01 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - ESTIMATIVA MENSAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5993-02 |  |  | IRPJ - PJ EXCL. PRESTADORA DE SERV. OPTANTE PELO LU- CRO REAL - ENT. NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIF. DO IMP. POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5993-08 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FI- NANACEIRA - ESTIMATIVA MENSAL - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5993-09 |  |  | IRPJ - PJ EXCL. PRESTADORA DE SERVIÇOS OPTANTE PELO L. REAL - ENT. NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIF. DO IMP. POSTERGADO APURADA NO MÊS EM QUE FOR EXC. O LIMITE DE RB - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 5993-12 |  |  | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FI- NANCEIRA - ESTIMATIVA MENSAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6012-01 |  |  | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURA- ÇÃO TRIMESTRAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6012-08 |  |  | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURA- ÇÃO TRIMESTRAL - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6012-10 |  |  | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURA- ÇAO TRIMESTRAL - POSTERGADA DE PERIODOS DE APURA- ÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6012-12 |  |  | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURA- ÇÃO TRIMESTRAL - DIFERENÇA APURADA EM DECORRÊN- CIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6177-01 |  |  | PAGAMENTO UNIFICADO - REGIME DE TRIBUTAÇÃO ESPECÍ- FICA DO FUTEBOL (TEF) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6758-01 |  |  | CSLL - ENTIDADES FINANCEIRAS/DECLARACAO DE AJUSTE | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 131
 
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita
-
-Descrição
-
-1 - DARF Categoria da decla2 - DAE ração
-
-6758-10
-
-CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL ENTIDADE FINANCEIRA - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES
-
-1 e 2(Mei) Geral PJ
-
-6773-01
-
-CSLL DEMAIS DECLARACAO DE AJUSTE
-
-1 e 2(Mei) Geral PJ
-
-6773-08
-
-CSLL - DEMAIS PJ QUE APURAM O IRPJ COM BASE EM ESTIMATIVA MENSAL/AJUSTE ANUAL/SCP
-
-1 e 2(Mei) Geral PJ
-
-6773-10
-
-CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL DEMAIS ENTIDADES - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES
-
-1 e 2(Mei) Geral PJ
-
-6824-01
-
-PIS - COMBUSTÍVEIS
-
-1 e 2(Mei) Geral PJ
-
-6824-08
-
-PIS/PASEP - COMBUSTÍVEIS/SCP
-
-1 e 2(Mei) Geral PJ
-
-6840-01
-
-COFINS - COMBUSTÍVEIS
-
-1 e 2(Mei) Geral PJ
-
-6840-08
-
-COFINS - COMBUSTÍVEIS/SCP
-
-1 e 2(Mei) Geral PJ
-
-6854-02
-
-IOF - APLICAÇÕES FINANCEIRAS (PORT. MF 341-A/97)
-
-1 e 2(Mei) Geral PJ
-
-6895-02
-
-IOF - FACTORING (ART. 58, LEI Nº 9.532/97)
-
-1 e 2(Mei) Geral PJ
-
-6912-01
-
-PIS/PASEP - NÃO CUMULATIVO - LEI 10.637/2002
-
-1 e 2(Mei) Geral PJ
-
-6912-08
-
-PIS/PASEP - NÃO CUMULATIVO/SCP
-
-1 e 2(Mei) Geral PJ
-
-6912-16
-
-PIS/PASEP - NAO CUMULATIVO - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-1 e 2(Mei) Geral PJ
-
-6912-17
-
-7756-01 7756-02
-
-PIS/PASEP - NAO CUMULATIVO - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP IRPJ - LUCRO REAL - APURAÇÃO TRIMESTRAL - TRANS NAVIOS IRPJ - LUCRO REAL - APURAÇÃO ANUAL - ESTIMATIVA TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-7756-03
-
-IRPJ - LUCRO REAL - AJUSTE ANUAL - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-7756-04
-
-IRPJ - LUCRO PRESUMIDO - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-7756-05
-
-IRPJ - LUCRO ARBITRADO - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-7769-01
-
-IRRF - TRABALHO ASSALARIADO - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-7769-02 7769-03
-
-IRRF - TRABALHO SEM VÍNCULO EMPREGATÍCIO - TRANS NAVIOS IRRF - REMUNERAÇÃO DE SERVIÇOS PRESTADOS POR PJ TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-7784-01
-
-COFINS - CUMULATIVA - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-7784-02
-
-COFINS - NÃO CUMULATIVA - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-7797-01
-
-PIS - CUMULATIVO - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-7797-02
-
-PIS - NÃO CUMULATIVO - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-7837-01 7837-02
-
-CSLL - LUCRO REAL - APURAÇÃO TRIMESTRAL - TRANS NAVIOS CSLL - LUCRO REAL - APURAÇÃO ANUAL - ESTIMATIVA TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-7837-03
-
-CSLL - LUCRO REAL - AJUSTE ANUAL - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
-
-7837-04
-
-CSLL - LUCRO PRESUMIDO OU ARBITRADO - TRANS NAVIOS
-
-1 e 2(Mei) Geral PJ
+Manual da DCTFWeb – janeiro/2025
+
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 6758-10 |  |  | CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL - ENTIDADE FINANCEIRA - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6773-01 |  |  | CSLL DEMAIS DECLARACAO DE AJUSTE | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6773-08 |  |  | CSLL - DEMAIS PJ QUE APURAM O IRPJ COM BASE EM ESTI- MATIVA MENSAL/AJUSTE ANUAL/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6773-10 |  |  | CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL - DEMAIS ENTIDADES - POSTERGADA DE PERIODOS DE APU- RAÇAO ANTERIORES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6824-01 |  |  | PIS - COMBUSTÍVEIS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6824-08 |  |  | PIS/PASEP - COMBUSTÍVEIS/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6840-01 |  |  | COFINS - COMBUSTÍVEIS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6840-08 |  |  | COFINS - COMBUSTÍVEIS/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6854-02 |  |  | IOF - APLICAÇÕES FINANCEIRAS (PORT. MF 341-A/97) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6895-02 |  |  | IOF - FACTORING (ART. 58, LEI Nº 9.532/97) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6912-01 |  |  | PIS/PASEP - NÃO CUMULATIVO - LEI 10.637/2002 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6912-08 |  |  | PIS/PASEP - NÃO CUMULATIVO/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6912-16 |  |  | PIS/PASEP - NAO CUMULATIVO - PERDA DE ISENÇÃO, SUS- PENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 6912-17 |  |  | PIS/PASEP - NAO CUMULATIVO - PERDA DE ISENÇÃO, SUS- PENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7756-01 |  |  | IRPJ - LUCRO REAL - APURAÇÃO TRIMESTRAL - TRANS NA- VIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7756-02 |  |  | IRPJ - LUCRO REAL - APURAÇÃO ANUAL - ESTIMATIVA - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7756-03 |  |  | IRPJ - LUCRO REAL - AJUSTE ANUAL - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7756-04 |  |  | IRPJ - LUCRO PRESUMIDO - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7756-05 |  |  | IRPJ - LUCRO ARBITRADO - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7769-01 |  |  | IRRF - TRABALHO ASSALARIADO - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7769-02 |  |  | IRRF - TRABALHO SEM VÍNCULO EMPREGATÍCIO - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7769-03 |  |  | IRRF - REMUNERAÇÃO DE SERVIÇOS PRESTADOS POR PJ - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7784-01 |  |  | COFINS - CUMULATIVA - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7784-02 |  |  | COFINS - NÃO CUMULATIVA - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7797-01 |  |  | PIS - CUMULATIVO - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7797-02 |  |  | PIS - NÃO CUMULATIVO - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7837-01 |  |  | CSLL - LUCRO REAL - APURAÇÃO TRIMESTRAL - TRANS NA- VIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7837-02 |  |  | CSLL - LUCRO REAL - APURAÇÃO ANUAL - ESTIMATIVA - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7837-03 |  |  | CSLL - LUCRO REAL - AJUSTE ANUAL - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7837-04 |  |  | CSLL - LUCRO PRESUMIDO OU ARBITRADO - TRANS NAVIOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 132
 
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita
+Manual da DCTFWeb – janeiro/2025
 
-Descrição
-
-1 - DARF Categoria da decla2 - DAE ração
-
-7893-02
-
-IOF - OPERACÕES DE MÚTUO - TOMADOR PESSOA FÍSICA ART 13 LEI 9779/99 - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS
-
-1 e 2(Mei) Geral PJ
-
-7893-03
-
-IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA FÍSICA
-
-1 e 2(Mei) Geral PJ
-
-7893-04 7893-05
-
-IOF - OPERACÕES DE MÚTUO - TOMADOR PESSOA FÍSICA 1 e 2(Mei) Geral PJ ART 13 LEI 9779/99 IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA FÍSICA 1 e 2(Mei) Geral PJ APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS
-
-7987-01
-
-COFINS - ENTIDADES FINANCEIRAS
-
-1 e 2(Mei) Geral PJ
-
-8109-02
-
-PIS - FATURAMENTO - PJ EM GERAL
-
-1 e 2(Mei) Geral PJ
-
-8109-03 8109-07
-
-PIS - FATURAMENTO - EMPRESA COMERCIAL EXPORTADORA - PRODUTOS NÃO EXPORTADOS PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-8109-08
-
-PIS/PASEP - FATURAMENTO - PJ EM GERAL - SCP
-
-1 e 2(Mei) Geral PJ
-
-8109-09
-
-PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS - SCP
-
-1 e 2(Mei) Geral PJ
-
-8109-16
-
-PIS/PASEP - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃOINCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-1 e 2(Mei) Geral PJ
-
-8109-17
-
-PIS/PASEP - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃOINCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP
-
-1 e 2(Mei) Geral PJ
-
-8301-03 8496-01 8496-08 8536-02 8645-01 8645-08
-
-PASEP - FUNDACOES - RPPS
-
-Geral PJ
-
-PIS - FABRICACAO E IMPORTACAO DE VEICULOS EM SUBS1 e 2(Mei) Geral PJ TITUICAO TRIBUTARIA PIS/PASEP - SUBSTITUIÇÃO NA FABRICAÇÃO E IMPORTAÇÃO 1 e 2(Mei) Geral PJ DE VEÍCULOS/SCP CPMF - ACAO JUDICIAL (ARTS 45 E 46 DA MP 2.037-21/00) COFINS - FABRICACAO E IMPORTACAO DE VEICULOS EM SUBSTITUICAO TRIBUTARIA COFINS - SUBSTITUIÇÃO NA FABRICAÇÃO E IMPORTAÇÃO DE VEÍCULOS/SCP
-
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-8741-01
-
-CIDE - REMESSAS AO EXTERIOR - LEI Nº 10.332/2001
-
-8741-11
-
-CIDE - REMESSAS AO EXTERIOR - LEI Nº 10.332/2001 - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU 1 e 2(Mei) Geral PJ NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-9013-01 9086-01 9197-01 9331-01
-
-CONDECINE - PGTO/CREDITO/REMESSA P/ EXTERIOR - MP 2.228-1/2001, ART.33, § 2º IRPJ - GANHOS LÍQUIDOS OPERAÇÕES BOLSA INVESTIMENTOS DE PAÍS C/ TRIBUTAÇÃO FAVORECIDA CONTRIBUIÇÃO SOBRE A RECEITA DE LOTERIA DE APOSTAS DE QUOTA FIXA CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI 10.336/2001, ART. 5º, INC.I - GASOLINA
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 7893-02 |  |  | IOF - OPERACÕES DE MÚTUO - TOMADOR PESSOA FÍSICA - ART 13 LEI 9779/99 - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7893-03 |  |  | IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA FÍSICA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7893-04 |  |  | IOF - OPERACÕES DE MÚTUO - TOMADOR PESSOA FÍSICA - ART 13 LEI 9779/99 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7893-05 |  |  | IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA FÍSICA - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 7987-01 |  |  | COFINS - ENTIDADES FINANCEIRAS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8109-02 |  |  | PIS - FATURAMENTO - PJ EM GERAL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8109-03 |  |  | PIS - FATURAMENTO - EMPRESA COMERCIAL EXPORTA- DORA - PRODUTOS NÃO EXPORTADOS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8109-07 |  |  | PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZA- ÇÃO DE CIGARROS | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8109-08 |  |  | PIS/PASEP - FATURAMENTO - PJ EM GERAL - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8109-09 |  |  | PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZA- ÇÃO DE CIGARROS - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8109-16 |  |  | PIS/PASEP - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO- INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXI- GIDAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8109-17 |  |  | PIS/PASEP - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO- INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXI- GIDAS PARA O BENEFÍCIO - SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8301-03 |  |  | PASEP - FUNDACOES - RPPS 1 PIS - FABRICACAO E IMPORTACAO DE VEICULOS EM SUBS- TITUICAO TRIBUTARIA |  |  |  | Geral PJ |  |  |
+| 8496-01 |  |  |  | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8496-08 |  |  | PIS/PASEP - SUBSTITUIÇÃO NA FABRICAÇÃO E IMPORTAÇÃO DE VEÍCULOS/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8536-02 |  |  | CPMF - ACAO JUDICIAL (ARTS 45 E 46 DA MP 2.037-21/00) | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8645-01 |  |  | COFINS - FABRICACAO E IMPORTACAO DE VEICULOS EM SUBSTITUICAO TRIBUTARIA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8645-08 |  |  | COFINS - SUBSTITUIÇÃO NA FABRICAÇÃO E IMPORTAÇÃO DE VEÍCULOS/SCP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8741-01 |  |  | CIDE - REMESSAS AO EXTERIOR - LEI Nº 10.332/2001 | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 8741-11 |  |  | CIDE - REMESSAS AO EXTERIOR - LEI Nº 10.332/2001 - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9013-01 |  |  | CONDECINE - PGTO/CREDITO/REMESSA P/ EXTERIOR - MP 2.228-1/2001, ART.33, § 2º | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9086-01 |  |  | IRPJ - GANHOS LÍQUIDOS OPERAÇÕES BOLSA INVESTIMEN- TOS DE PAÍS C/ TRIBUTAÇÃO FAVORECIDA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9197-01 |  |  | CONTRIBUIÇÃO SOBRE A RECEITA DE LOTERIA DE APOSTAS DE QUOTA FIXA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9331-01 |  |  | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI 10.336/2001, ART. 5º, INC.I - GASOLINA | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 133
 
-1 e 2(Mei) Geral PJ
+Manual da DCTFWeb – janeiro/2025
 
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-Manual da DCTFWeb – janeiro/2025 MIT Código de receita
-
-Descrição
-
-1 - DARF Categoria da decla2 - DAE ração
-
-9331-03
-
-CIDE-COMBUSTÍVEIS-MERCADO INTERNO-LEI 10.336/2001,ART.10,§ 4º-PERDA DE ISENÇÃO/SUSPENSÃO/REDUÇÃO DE ALÍQUOTAS/NÃO INCIDÊNCIA POR DESCUMPRIMENTO DAS COND. EXIGIDAS PARA O BENEFÍCIO
-
-1 e 2(Mei) Geral PJ
-
-9331-04 9331-05 9331-06 9331-07 9331-08 9331-09
-
-9331-10
-
-CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. II - DIESEL CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. III - QAV CIDE - COMBUSTÍVEIS - LEI Nº 10.336/2001, ART. 5º, INC. IV OUTROS QUEROSENES CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. V - FUEL OIL CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. VI - GLP CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. VII - ÁLCOOL CIDE-COMBUSTÍVEIS-MERCADO INTERNO-LEI 10.336/2001,ART. 10,§ 1º-PERDA DE ISENÇÃO/SUSPENSÃO/REDUÇÃO DE ALÍQUOTAS/NÃO INCIDÊNCIA POR DESCUMPRIMENTO DAS COND. EXIGIDAS PARA O BENEFÍCIO
+|  | MIT |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Código de |  | Descrição |  | 1 - DARF |  |  | Categoria da decla- |  |
+|  | receita |  |  |  | 2 - DAE |  |  | ração |  |
+| 9331-03 |  |  | CIDE-COMBUSTÍVEIS-MERCADO INTERNO-LEI 10.336/2001,ART.10,§ 4º-PERDA DE ISENÇÃO/SUSPEN- SÃO/REDUÇÃO DE ALÍQUOTAS/NÃO INCIDÊNCIA POR DES- CUMPRIMENTO DAS COND. EXIGIDAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9331-04 |  |  | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. II - DIESEL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9331-05 |  |  | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. III - QAV | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9331-06 |  |  | CIDE - COMBUSTÍVEIS - LEI Nº 10.336/2001, ART. 5º, INC. IV - OUTROS QUEROSENES | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9331-07 |  |  | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. V - FUEL OIL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9331-08 |  |  | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. VI - GLP | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9331-09 |  |  | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. VII - ÁLCOOL | 1 e 2(Mei) |  |  | Geral PJ |  |  |
+| 9331-10 |  |  | CIDE-COMBUSTÍVEIS-MERCADO INTERNO-LEI 10.336/2001,ART. 10,§ 1º-PERDA DE ISENÇÃO/SUSPEN- SÃO/REDUÇÃO DE ALÍQUOTAS/NÃO INCIDÊNCIA POR DES- CUMPRIMENTO DAS COND. EXIGIDAS PARA O BENEFÍCIO | 1 e 2(Mei) |  |  | Geral PJ |  |  |
 
 134
 
-1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ 1 e 2(Mei) Geral PJ
-
-1 e 2(Mei) Geral PJ
-
 Manual da DCTFWeb – janeiro/2025
 
-ANEXO II – CR´S QUE PERMITEM INCLUSÃO DIRETA DE SUSPENSÃO A tabela a seguir lista os códigos de receita que permitem a inclusão direta de um processo de suspensão na DCTFWeb, sem necessidade de informá-lo previamente no eSocial ou na Reinf. Este assunto é tratado no item 12.6.3. Tributos que podem ter Suspensão incluída diretamente na DCTFWeb Código de Receita
+ANEXO II – CR´S QUE PERMITEM INCLUSÃO DIRETA DE SUSPENSÃO A tabela a seguir lista os códigos de receita que permitem a inclusão direta de um processo de suspensão na DCTFWeb, sem necessidade de informá-lo previamente no eSocial ou na Reinf. Este assunto é tratado no item 12.6.3. Tributos que podem ter Suspensão incluída diretamente na DCTFWeb
 
-Descrição
-
-0026-01
-
-IRRF-RENDA E PROVENTOS DE QUALQUER NATUREZA(DE RESIDENTES E DOMICILIADOS NO EXTERIOR)-OPERAÇÕES INTRA-ORÇAMENTÁRIAS
-
-0039-03
-
-IRRF-REMUNERAÇÃO POR SERVIÇOS PRESTADOS POR PJ/SERVIÇOS DE LIMPEZA, CONSERVAÇÃO E LOCAÇÃO DE MÃO-DE-OBRA-OPERAÇÕES INTRA-ORÇAMENTÁRIAS
-
-0220-01
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL
-
-0220-08
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - SCP
-
-0220-10
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇAO TRIMESTRAL - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-0220-12
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-0231-01
-
-IRPJ - GANHOS LIQUIDOS EM OPERAÇOES NA BOLSA - LUCRO PRESUMIDO OU ARBITRADO
-
-0422-01
-
-IRRF - ROYALTIES E ASSIST TECNICA - RESID EXT
-
-0473-03
-
-IRRF - RENDIMENTOS TRABALHO - RESID EXTERIOR
-
-0473-04
-
-REND/PROV QQ NAT - REND RESID/DOM EXT - EFD-REINF
-
-0481-01
-
-IRRF - JUROS E COMISSOES EM GERAL - RESID EXT
-
-0490-05
-
-IRRF - APLIC FUND INV DE CONV DEBITOS EXTERNO
-
-0507-01
-
-IRPJ - GANHO DE CAPITAL - ALIENAÇÃO DE ATIVOS - ME/EPP OPTANTE PELO SIMPLES NACIONAL
-
-0561-14
-
-IRRF - RD TRB ASSAL PAÍS/AUS NO EXT A SERV PAÍS - EFD-REINF
-
-0588-07
-
-IRRF - REND DO TABALHO SEM VÍNC EMPREG - EFD-REINF
-
-0610-02
-
-IRRF – TRANS INTER CARG-PG PJ-PF RESID PARAGUAI - EFD-Reinf
-
-0668-03
-
-IPI - BEBIDAS (CAPITULO 22 DA TIPI)
-
-0676-02
-
-IPI - VEICULOS DAS POSIÇOES 87.03 E 87.06 DA TIPI
-
-0676-16
-
-IPI - VEICULOS DAS POSIÇOES 87.03 E 87.06 DA TIPI - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-0679-03
-
-PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS
-
-0679-04
-
-PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - SCP
-
-0691-03
-
-PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS
-
-0691-04
-
-PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS - SCP
+| Código de Receita | Descrição |
+| --- | --- |
+| 0026-01 | IRRF-RENDA E PROVENTOS DE QUALQUER NATUREZA(DE RESIDENTES E DOMICILIADOS NO EXTERIOR)-OPERAÇÕES INTRA-ORÇAMENTÁRIAS |
+| 0039-03 | IRRF-REMUNERAÇÃO POR SERVIÇOS PRESTADOS POR PJ/SERVIÇOS DE LIMPEZA, CONSER- VAÇÃO E LOCAÇÃO DE MÃO-DE-OBRA-OPERAÇÕES INTRA-ORÇAMENTÁRIAS |
+| 0220-01 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMES- TRAL |
+| 0220-08 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMES- TRAL - SCP |
+| 0220-10 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇAO TRIMES- TRAL - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES |
+| 0220-12 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMES- TRAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 |
+| 0231-01 | IRPJ - GANHOS LIQUIDOS EM OPERAÇOES NA BOLSA - LUCRO PRESUMIDO OU ARBITRADO |
+| 0422-01 | IRRF - ROYALTIES E ASSIST TECNICA - RESID EXT |
+| 0473-03 | IRRF - RENDIMENTOS TRABALHO - RESID EXTERIOR |
+| 0473-04 | REND/PROV QQ NAT - REND RESID/DOM EXT - EFD-REINF |
+| 0481-01 | IRRF - JUROS E COMISSOES EM GERAL - RESID EXT |
+| 0490-05 | IRRF - APLIC FUND INV DE CONV DEBITOS EXTERNO |
+| 0507-01 | IRPJ - GANHO DE CAPITAL - ALIENAÇÃO DE ATIVOS - ME/EPP OPTANTE PELO SIMPLES NACI- ONAL |
+| 0561-14 | IRRF - RD TRB ASSAL PAÍS/AUS NO EXT A SERV PAÍS - EFD-REINF |
+| 0588-07 | IRRF - REND DO TABALHO SEM VÍNC EMPREG - EFD-REINF |
+| 0610-02 | IRRF – TRANS INTER CARG-PG PJ-PF RESID PARAGUAI - EFD-Reinf |
+| 0668-03 | IPI - BEBIDAS (CAPITULO 22 DA TIPI) |
+| 0676-02 | IPI - VEICULOS DAS POSIÇOES 87.03 E 87.06 DA TIPI |
+| 0676-16 | IPI - VEICULOS DAS POSIÇOES 87.03 E 87.06 DA TIPI - PERDA DE ISENÇÃO, SUSPENSÃO, RE- DUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXI- GIDAS PARA O BENEFÍCIO |
+| 0679-03 | PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS |
+| 0679-04 | PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - SCP |
+| 0691-03 | PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS |
+| 0691-04 | PIS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS - SCP |
 
 135
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-0760-03
-
-COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS
-
-0760-04
-
-COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - SCP
-
-0776-03
-
-COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS
-
-0776-04
-
-COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS - SCP
-
-0821-02
-
-IPI - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS
-
-0838-02
-
-IPI - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS
-
-0906-01
-
-PIS - REGIME ESPECIAL DE APURAÇAO E PAGAMENTO - ALCOOL
-
-0906-02
-
-PIS - REGIME ESPECIAL DE APURAÇÃO E PAGAMENTO (RECOB) - ÁLCOOL - SCP
-
-0916-02
-
-IRRF - PREM OBT EM CONCURSOS SORTEIOS
-
-0924-03
-
-IRRF - DEMAIS REND CAPITAL
-
-0929-01
-
-COFINS - REGIME ESPECIAL DE APURAÇAO E PAGAMENTO - ALCOOL
-
-0929-02
-
-COFINS - REGIME ESPECIAL DE APURAÇÃO E PAGAMENTO (RECOB) - ÁLCOOL - SCP
-
-1020-05
-
-IPI - CIGARROS DO CÓDIGO 2402.20.00 DA TIPI
-
-1020-06
-
-IPI - REGIME ESPECIAL DE TRIBUTAÇÃO - CIGARROS DO CÓDIGO 2402.20.00 DA TIPI (ART. 17, LEI 12.546/2011)
-
-1068-01
-
-RET -INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO
-
-1068-02
-
-RET - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO
-
-1068-05
-
-RET - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO
-
-1068-06
-
-RET - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO
-
-1068-07
-
-RET -INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - SCP
-
-1097-05
-
-IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE
-
-1097-16
-
-IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-1138-02
-
-CP PATRONAL - ADICIONAL EMPREGADOS/AVULSOS
-
-1138-04
-
-CP PATRONAL - CONTRIBUINTES INDIVIDUAIS
-
-1138-05
-
-CP PATRONAL - ADICIONAL CONTRIBUINTES INDIVIDUAIS
-
-1138-06
-
-CP PATRONAL - SIMPLES CONCOMITANTE - CONTRIBUINTES INDIVIDUAIS
-
-1138-22
-
-CP PATRONAL - ADICIONAL EMPREGADOS/AVULSOS - 13º SALÁRIO
-
-1141-01
-
-CP PATRONAL – ADICIONAL GILRAT
-
-1141-02
-
-CP PATRONAL – SIMPLES CONCOMITANTE – ADICIONAL GILRAT
-
-1141-05
-
-CP PATRONAL – ADICIONAL COOPERATIVA DE PRODUÇÃO
-
-1141-06
-
-CP PATRONAL – ADICIONAL RETENÇÃO LEI 9.711/98
-
-1141-21
-
-CP PATRONAL – ADICIONAL GILRAT – 13º SALÁRIO
-
-1141-22
-
-CP PATRONAL – SIMPLES CONCOMITANTE – ADICIONAL GILRAT – 13º SALÁRIO
-
-1150-02
-
-IOF - OPERAÇÕES DE MÚTUO - TOMADOR PESSOA JURÍDICA - ART 13 LEI 9779/99 - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS
-
-1150-03
-
-IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA JURÍDICA
-
-1150-04
-
-IOF - OPERAÇÕES DE MÚTUO - TOMADOR PESSOA JURÍDICA - ART. 13 LEI 9779/1999
-
-1150-05
-
-IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA JURÍDICA - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS
-
-1218-02
-
-CP TERCEIROS - SEST - TRANSPORTADOR AUTONÔMO
-
-1221-02
-
-CP TERCEIROS - SENAT - TRANSPORTADOR AUTONÔMO
+| Código de Receita | Descrição |
+| --- | --- |
+| 0760-03 | COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS |
+| 0760-04 | COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS - SCP |
+| 0776-03 | COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS |
+| 0776-04 | COFINS - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS - SCP |
+| 0821-02 | IPI - TRIBUTAÇÃO DE BEBIDAS FRIAS - CERVEJAS |
+| 0838-02 | IPI - TRIBUTAÇÃO DE BEBIDAS FRIAS - DEMAIS BEBIDAS |
+| 0906-01 | PIS - REGIME ESPECIAL DE APURAÇAO E PAGAMENTO - ALCOOL |
+| 0906-02 | PIS - REGIME ESPECIAL DE APURAÇÃO E PAGAMENTO (RECOB) - ÁLCOOL - SCP |
+| 0916-02 | IRRF - PREM OBT EM CONCURSOS SORTEIOS |
+| 0924-03 | IRRF - DEMAIS REND CAPITAL |
+| 0929-01 | COFINS - REGIME ESPECIAL DE APURAÇAO E PAGAMENTO - ALCOOL |
+| 0929-02 | COFINS - REGIME ESPECIAL DE APURAÇÃO E PAGAMENTO (RECOB) - ÁLCOOL - SCP |
+| 1020-05 | IPI - CIGARROS DO CÓDIGO 2402.20.00 DA TIPI |
+| 1020-06 | IPI - REGIME ESPECIAL DE TRIBUTAÇÃO - CIGARROS DO CÓDIGO 2402.20.00 DA TIPI (ART. 17, LEI 12.546/2011) |
+| 1068-01 | RET -INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO |
+| 1068-02 | RET - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO |
+| 1068-05 | RET - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO |
+| 1068-06 | RET - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO |
+| 1068-07 | RET -INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - SCP |
+| 1097-05 | IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE |
+| 1097-16 | IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE - PERDA DE ISENÇÃO, SUSPEN- SÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDI- ÇÕES EXIGIDAS PARA O BENEFÍCIO |
+| 1138-02 | CP PATRONAL - ADICIONAL EMPREGADOS/AVULSOS |
+| 1138-04 | CP PATRONAL - CONTRIBUINTES INDIVIDUAIS |
+| 1138-05 | CP PATRONAL - ADICIONAL CONTRIBUINTES INDIVIDUAIS |
+| 1138-06 | CP PATRONAL - SIMPLES CONCOMITANTE - CONTRIBUINTES INDIVIDUAIS |
+| 1138-22 | CP PATRONAL - ADICIONAL EMPREGADOS/AVULSOS - 13º SALÁRIO |
+| 1141-01 | CP PATRONAL – ADICIONAL GILRAT |
+| 1141-02 | CP PATRONAL – SIMPLES CONCOMITANTE – ADICIONAL GILRAT |
+| 1141-05 | CP PATRONAL – ADICIONAL COOPERATIVA DE PRODUÇÃO |
+| 1141-06 | CP PATRONAL – ADICIONAL RETENÇÃO LEI 9.711/98 |
+| 1141-21 | CP PATRONAL – ADICIONAL GILRAT – 13º SALÁRIO |
+| 1141-22 | CP PATRONAL – SIMPLES CONCOMITANTE – ADICIONAL GILRAT – 13º SALÁRIO |
+| 1150-02 | IOF - OPERAÇÕES DE MÚTUO - TOMADOR PESSOA JURÍDICA - ART 13 LEI 9779/99 - APURA- ÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS |
+| 1150-03 | IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA JURÍDICA |
+| 1150-04 | IOF - OPERAÇÕES DE MÚTUO - TOMADOR PESSOA JURÍDICA - ART. 13 LEI 9779/1999 |
+| 1150-05 | IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA JURÍDICA - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS |
+| 1218-02 | CP TERCEIROS - SEST - TRANSPORTADOR AUTONÔMO |
+| 1221-02 | CP TERCEIROS - SENAT - TRANSPORTADOR AUTONÔMO |
 
 136
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-1599-01
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - APURAÇÃO TRIMESTRAL
-
-1599-10
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - APURAÇAO TRIMESTRAL IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-1605-01
-
-IRRF - FIP - ENTIDADE DE INVESTIMENTO
-
-1605-02
-
-IRRF - ETF - ENTIDADE DE INVESTIMENTO
-
-1605-03
-
-IRRF - FIDC - ENTIDADE DE INVESTIMENTO
-
-1605-04
-
-IRRF - FIP - NÃO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA
-
-1605-05
-
-IRRF - ETF - NÃO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA
-
-1605-06
-
-IRRF - FIDC - NÃO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA
-
-1605-07
-
-IRRF - ETFRENDA FIXA (LEI Nº 13.043, DE 2014, ART. 2º)
-
-1605-08
-
-IRRF - FIM - FUNDO MULTIMERCADO (LEI Nº 14.754, DE 2023, ART. 40)
-
-1661-01
-
-CPSS - SERVIDOR CIVIL ATIVO
-
-1684-03
-
-CPSS - SERVIDOR CIVIL LICENCIADO/AFASTADO
-
-1700-01
-
-CPSS - SERVIDOR CIVIL INATIVO
-
-1708-06
-
-IRRF - REMUNER SERV PRESTADOS POR PJ
-
-1717-01
-
-CPSS - PENSIONISTA CIVIL
-
-1723-03
-
-CPSS - SERVIDOR CIVIL ATIVO - PRECATÓRIO JUDICIAL E REQUISIÇAÕ DE PEQUENO VALOR
-
-1730-03
-
-CPSS - SERVIDOR CIVIL INATIVO - PRECATÓRIO JUDICIAL E REQUISIÇÃO DE PEQUENO VALOR
-
-1752-03
-
-CPSS - PENSIONISTA - PRECATÓRIO JUDICIAL E REQUISIÇÃO DE PEQUENO VALOR
-
-1769-01
-
-CPSS - PATRONAL - SERVIDOR CIVIL ATIVO - OPERAÇÃO INTRA - ORÇAMENTÁRIA
-
-1781-02
-
-CPSS - PATRONAL - SERVIDOR CIVIL LICENCIADO/AFASTADO - OPERAÇÃO INTRA-ORÇAMENTÁRIA
-
-1781-04
-
-CPSS - PATRONAL - SERVIDOR CIVIL LICENCIADO
-
-1814-01
-
-CPSS - PATRONAL - SERVIDOR NO EXTERIOR - OPERAÇÃO INTRA - ORÇAMENTÁRIA
-
-1837-04
-
-CPSS - PATRONAL - PRECATÓRIO JUDCIAL - OPERAÇÃO INTRA - ORÇAMENTÁRIA
-
-1840-01
-
-COFINS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 64, LEI N. 11.196/2005)
-
-1840-02
-
-COFINS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 65, LEI N. 11.196/2005)
-
-1840-03
-
-COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 64 DA LEI Nº 11.196/2005)/SCP
-
-1840-04
-
-COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 65 DA LEI Nº 11.196/2005)/SCP
-
-1889-02
-
-IRRF - REND ACUMUL - ART. 12-A LEI 7713/88 - EFD-REINF
-
-1895-01
-
-IRRF-DEC JUST EST/DF,EXCETO ART 12A L 7713/88
-
-1921-01
-
-PIS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 64, LEI N. 11.196/2005)
-
-1921-02
-
-PIS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 65, LEI N. 11.196/2005)
-
-1921-03
-
-PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 64 DA LEI Nº 11.196/2005)/SCP
-
-1921-04
-
-PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 65 DA LEI Nº 11.196/2005)/SCP
-
-2030-01
-
-CSLL DAS ENTIDADES FINANCEIRAS QUE APURAM O IRPJ COM BASE NO LUCRO REAL TRIMESTRAL
+| Código de Receita | Descrição |
+| --- | --- |
+| 1599-01 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - APURAÇÃO TRIMESTRAL |
+| 1599-10 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - APURAÇAO TRIMESTRAL - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES |
+| 1605-01 | IRRF - FIP - ENTIDADE DE INVESTIMENTO |
+| 1605-02 | IRRF - ETF - ENTIDADE DE INVESTIMENTO |
+| 1605-03 | IRRF - FIDC - ENTIDADE DE INVESTIMENTO |
+| 1605-04 | IRRF - FIP - NÃO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA |
+| 1605-05 | IRRF - ETF - NÃO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA |
+| 1605-06 | IRRF - FIDC - NÃO ENTIDADE DE INVESTIMENTO SUJEITO À TRIBUTAÇÃO PERIÓDICA |
+| 1605-07 | IRRF - ETF- RENDA FIXA (LEI Nº 13.043, DE 2014, ART. 2º) |
+| 1605-08 | IRRF - FIM - FUNDO MULTIMERCADO (LEI Nº 14.754, DE 2023, ART. 40) |
+| 1661-01 | CPSS - SERVIDOR CIVIL ATIVO |
+| 1684-03 | CPSS - SERVIDOR CIVIL LICENCIADO/AFASTADO |
+| 1700-01 | CPSS - SERVIDOR CIVIL INATIVO |
+| 1708-06 | IRRF - REMUNER SERV PRESTADOS POR PJ |
+| 1717-01 | CPSS - PENSIONISTA CIVIL |
+| 1723-03 | CPSS - SERVIDOR CIVIL ATIVO - PRECATÓRIO JUDICIAL E REQUISIÇAÕ DE PEQUENO VALOR |
+| 1730-03 | CPSS - SERVIDOR CIVIL INATIVO - PRECATÓRIO JUDICIAL E REQUISIÇÃO DE PEQUENO VA- LOR |
+| 1752-03 | CPSS - PENSIONISTA - PRECATÓRIO JUDICIAL E REQUISIÇÃO DE PEQUENO VALOR |
+| 1769-01 | CPSS - PATRONAL - SERVIDOR CIVIL ATIVO - OPERAÇÃO INTRA - ORÇAMENTÁRIA |
+| 1781-02 | CPSS - PATRONAL - SERVIDOR CIVIL LICENCIADO/AFASTADO - OPERAÇÃO INTRA-ORÇAMEN- TÁRIA |
+| 1781-04 | CPSS - PATRONAL - SERVIDOR CIVIL LICENCIADO |
+| 1814-01 | CPSS - PATRONAL - SERVIDOR NO EXTERIOR - OPERAÇÃO INTRA - ORÇAMENTÁRIA |
+| 1837-04 | CPSS - PATRONAL - PRECATÓRIO JUDCIAL - OPERAÇÃO INTRA - ORÇAMENTÁRIA |
+| 1840-01 | COFINS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 64, LEI N. 11.196/2005) |
+| 1840-02 | COFINS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 65, LEI N. 11.196/2005) |
+| 1840-03 | COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 64 DA LEI Nº 11.196/2005)/SCP |
+| 1840-04 | COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUOTAS DIFERENCIADAS (ART. 65 DA LEI Nº 11.196/2005)/SCP |
+| 1889-02 | IRRF - REND ACUMUL - ART. 12-A LEI 7713/88 - EFD-REINF |
+| 1895-01 | IRRF-DEC JUST EST/DF,EXCETO ART 12A L 7713/88 |
+| 1921-01 | PIS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 64, LEI N. 11.196/2005) |
+| 1921-02 | PIS - VENDAS A ZFM/SUBSTITUIÇÃO TRIBUTÁRIA (ART. 65, LEI N. 11.196/2005) |
+| 1921-03 | PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUO- TAS DIFERENCIADAS (ART. 64 DA LEI Nº 11.196/2005)/SCP |
+| 1921-04 | PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA REVENDA DE PRODUTOS SUJEITOS A ALÍQUO- TAS DIFERENCIADAS (ART. 65 DA LEI Nº 11.196/2005)/SCP |
+| 2030-01 | CSLL DAS ENTIDADES FINANCEIRAS QUE APURAM O IRPJ COM BASE NO LUCRO REAL TRI- MESTRAL |
 
 137
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-2030-10
-
-CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL - ENTIDADE FINANCEIRA - APURAÇAO TRIMESTRAL - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES
-
-2063-01
-
-IRRF - TRIBUT EXCLUSIVA S/REM INDIRETA
-
-2089-01
-
-IRPJ - LUCRO PRESUMIDO
-
-2089-02
-
-IRPJ - LUCRO PRESUMIDO - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA
-
-2089-08
-
-IRPJ - LUCRO PRESUMIDO - SCP
-
-2089-09
-
-IRPJ - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA - SCP
-
-2089-10
-
-IRPJ - LUCRO PRESUMIDO - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-2089-12
-
-IRPJ - LUCRO PRESUMIDO - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-2172-01
-
-COFINS - FATURAMENTO/PJ EM GERAL
-
-2172-02
-
-COFINS - FATURAMENTO - EMPRESA COMERCIAL EXPORTADORA - PRODUTOS NÃO EXPORTADOS
-
-2172-04
-
-COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS
-
-2172-08
-
-COFINS - FATURAMENTO/PJ EM GERAL/SCP
-
-2172-09
-
-COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS/SCP
-
-2172-16
-
-COFINS - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-2172-17
-
-COFINS - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO-SCP
-
-2319-01
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - ESTIMATIVA MENSAL
-
-2362-01
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL
-
-2362-02
-
-IRPJ - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - DIFERENCA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB
-
-2362-08
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL SCP
-
-2362-09
-
-IRPJ - PJ EXCL. PRESTADORA DE SERVIÇOS OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - EST. MENSAL - DIF. DO IR POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB -SCP
-
-2362-12
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-2372-01
-
-CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA
-
-2372-03
-
-CSLL - LUCRO ARBITRADO - ENTIDADE FINANCEIRA
-
-2372-08
-
-CSLL - LUCRO PRESUMIDO OU ARBITRADO - SCP
-
-2372-10
-
-CSLL - LUCRO PRESUMIDO OU ARBITRADO - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES
+| Código de Receita | Descrição |
+| --- | --- |
+| 2030-10 | CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL - ENTIDADE FINANCEIRA - APURA- ÇAO TRIMESTRAL - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES |
+| 2063-01 | IRRF - TRIBUT EXCLUSIVA S/REM INDIRETA |
+| 2089-01 | IRPJ - LUCRO PRESUMIDO |
+| 2089-02 | IRPJ - LUCRO PRESUMIDO - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RE- CEITA BRUTA |
+| 2089-08 | IRPJ - LUCRO PRESUMIDO - SCP |
+| 2089-09 | IRPJ - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POS- TERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA - SCP |
+| 2089-10 | IRPJ - LUCRO PRESUMIDO - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURA- ÇAO ANTERIORES |
+| 2089-12 | IRPJ - LUCRO PRESUMIDO - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 |
+| 2172-01 | COFINS - FATURAMENTO/PJ EM GERAL |
+| 2172-02 | COFINS - FATURAMENTO - EMPRESA COMERCIAL EXPORTADORA - PRODUTOS NÃO EXPOR- TADOS |
+| 2172-04 | COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS |
+| 2172-08 | COFINS - FATURAMENTO/PJ EM GERAL/SCP |
+| 2172-09 | COFINS - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS/SCP |
+| 2172-16 | COFINS - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO |
+| 2172-17 | COFINS - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO-SCP |
+| 2319-01 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - ESTIMATIVA MENSAL |
+| 2362-01 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL |
+| 2362-02 | IRPJ - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS OBRIGADA AO LUCRO REAL - ENTI- DADE NÃO FINANCEIRA - DIFERENCA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB |
+| 2362-08 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - SCP |
+| 2362-09 | IRPJ - PJ EXCL. PRESTADORA DE SERVIÇOS OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - EST. MENSAL - DIF. DO IR POSTERGADO APURADA NO MÊS EM QUE FOR EX- CEDIDO O LIMITE DE RB -SCP |
+| 2362-12 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 |
+| 2372-01 | CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA |
+| 2372-03 | CSLL - LUCRO ARBITRADO - ENTIDADE FINANCEIRA |
+| 2372-08 | CSLL - LUCRO PRESUMIDO OU ARBITRADO - SCP |
+| 2372-10 | CSLL - LUCRO PRESUMIDO OU ARBITRADO - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES |
 
 138
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-2372-12
-
-CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA - DIFERENÇA APURADA EM DECORÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030
-
-2390-01
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA
-
-2390-10
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-2401-02
-
-IPI - BEBIDAS DO CAPÍTULO 22 DA TIPI - OPERAÇÕES INTRA-ORÇAMENTÁRIAS
-
-2410-03
-
-IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE - OPERAÇÕES INTRA-ORÇAMENTÁRIAS
-
-2410-04
-
-IPI - DEMAIS PRODUTOS - OPERAÇÕES INTRA - ORÇAMENTÁRIAS
-
-2430-01
-
-IRPJ - PJ OBRIGADA LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTO DO AJUSTE A SER PAGO EM QUOTA ÚNICA
-
-2430-08
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA - SCP
-
-2430-10
-
-IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - IMPOSTO POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-2456-01
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA
-
-2456-08
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA - SCP
-
-2456-10
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - IMPOSTO POSTERGADO DE PERÍODOS DE APURAÇÃO ANTERIORESDE PERIODOS DE APURAÇAO ANTERIORES
-
-2469-01
-
-CSLL DAS ENTIDADES FINANCEIRAS QUE APURAM O IRPJ COM BASE EM ESTIMATIVA MENSAL
-
-2484-01
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL
-
-2484-08
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - SCP
-
-2484-12
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIFERENÇA APURADA EM DECORRÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030
-
-2927-02
-
-IOF - CONTRATO DE DERIVATIVOS
-
-2927-10
-
-IOF - CONTRATO DE DERIVATIVOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-3121-02
-
-PIS-OPERAÇÕES INTRA-ORÇAMENTÁRIAS
-
-3208-06
-
-IRRF - ALUG E ROYALTIES PAGOS A PF
-
-3223-06
-
-IRRF-RESGATE PREV COMP DEF/VAR-NÃO OP TRIB EX
-
-3225-01
-
-IRPJ - GANHOS LÍQUIDOS EM OPERAÇÕES NA BOLSA - SIMPLES NACIONAL
-
-3277-06
-
-IRRF - REND PARTES BENEF OU DE FUNDADOR
-
-3280-06
-
-IRRF - REM SERV PREST ASSOCIAD COOP TRABALHO
-
-3317-01
-
-IRPJ - GANHOS LÍQUIDOS EM OPERAÇÕES NA BOLSA - LUCRO REAL
-
-3373-01
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL
+| Código de Receita | Descrição |
+| --- | --- |
+| 2372-12 | CSLL - LUCRO PRESUMIDO OU ARBITRADO - ENTIDADE NÃO FINANCEIRA - DIFERENÇA APU- RADA EM DECORÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030 |
+| 2390-01 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA |
+| 2390-10 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE FINANCEIRA - IMPOSTO DE RENDA POS- TERGADO DE PERIODOS DE APURAÇAO ANTERIORES |
+| 2401-02 | IPI - BEBIDAS DO CAPÍTULO 22 DA TIPI - OPERAÇÕES INTRA-ORÇAMENTÁRIAS |
+| 2410-03 | IPI - MÁQUINAS, APARELHOS E MATERIAL DE TRANSPORTE - OPERAÇÕES INTRA-ORÇAMEN- TÁRIAS |
+| 2410-04 | IPI - DEMAIS PRODUTOS - OPERAÇÕES INTRA - ORÇAMENTÁRIAS |
+| 2430-01 | IRPJ - PJ OBRIGADA LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTO DO AJUSTE A SER PAGO EM QUOTA ÚNICA |
+| 2430-08 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA - SCP |
+| 2430-10 | IRPJ - PJ OBRIGADA AO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - IMPOSTO POSTER- GADO DE PERIODOS DE APURAÇAO ANTERIORES |
+| 2456-01 | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA |
+| 2456-08 | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - SALDO DECORRENTE DO AJUSTE A SER PAGO EM QUOTA ÚNICA - SCP |
+| 2456-10 | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - IMPOSTO POSTER- GADO DE PERÍODOS DE APURAÇÃO ANTERIORESDE PERIODOS DE APURAÇAO ANTERIO- RES |
+| 2469-01 | CSLL DAS ENTIDADES FINANCEIRAS QUE APURAM O IRPJ COM BASE EM ESTIMATIVA MEN- SAL |
+| 2484-01 | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL |
+| 2484-08 | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - SCP |
+| 2484-12 | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIFERENÇA APU- RADA EM DECORRÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030 |
+| 2927-02 | IOF - CONTRATO DE DERIVATIVOS |
+| 2927-10 | IOF - CONTRATO DE DERIVATIVOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍ- QUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO |
+| 3121-02 | PIS-OPERAÇÕES INTRA-ORÇAMENTÁRIAS |
+| 3208-06 | IRRF - ALUG E ROYALTIES PAGOS A PF |
+| 3223-06 | IRRF-RESGATE PREV COMP DEF/VAR-NÃO OP TRIB EX |
+| 3225-01 | IRPJ - GANHOS LÍQUIDOS EM OPERAÇÕES NA BOLSA - SIMPLES NACIONAL |
+| 3277-06 | IRRF - REND PARTES BENEF OU DE FUNDADOR |
+| 3280-06 | IRRF - REM SERV PREST ASSOCIAD COOP TRABALHO |
+| 3317-01 | IRPJ - GANHOS LÍQUIDOS EM OPERAÇÕES NA BOLSA - LUCRO REAL |
+| 3373-01 | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMES- TRAL |
 
 139
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-3373-08
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - SCP
-
-3373-10
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - APURAÇAO TRIMESTRAL - IMPOSTO POSTERGADO DE PERIODOS DE APURAÇAO ANTERIROES
-
-3373-12
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - APURAÇÃO TRIMESTRAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-3426-02
-
-IRRF - APLICACOES FINANCEIRAS RENDA FIXA PJ
-
-3467-02
-
-IOF - OPERAÇÕES DE SEGURO
-
-3533-02
-
-IRRF - PROV APOSEN/RES/ REF/ PENSÃO SERV PUB - EFD-REINF
-
-3540-01
-
-IRRF -BENEF PREV COMPL - NÃO OP TRIB EXCLUS
-
-3556-01
-
-IRRF-RESGATE PREV COMP/BEN DEF-NÃO OP TRIB EX
-
-3562-02
-
-IRRF - PARTICIP NOS LUCROS/RESULT - PLR - EFD-REINF
-
-3579-01
-
-IRRF - RESGATE PREV COMPL - OP TRIB EXCLUSIVA
-
-3699-01
-
-IRRF - APLICACOES FINANCEIRAS EM ATIVOS DE INFRAESTRUTURA - TRIBUTACAO EXCLUSIVA (ART. 1º DA Nº LEI 11.478/2007 E ARTS. 2º E 3º DA Nº LEI 12.431/2011)
-
-3703-01
-
-PIS/PASEP - PESSOA JURIDICA DE DIREITO PUBLICO
-
-3746-01
-
-COFINS - RET FONTE - AQUISIÇÃO DE AUTOPEÇAS
-
-3770-01
-
-PIS - RET FONTE - AQUISIÇÃO DE AUTOPEÇAS
-
-4028-02
-
-IOF - OPERAÇÕES COM OURO - ATIVO FINANCEIRO
-
-4085-02
-
-RET CONTRIBUICOES PAGT EST/DF/MUNIC BENS SERV
-
-4095-01
-
-RET - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO
-
-4095-02
-
-RET - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - SCP
-
-4112-01
-
-RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4112-02
-
-RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4112-03
-
-RET/IRPJ - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4112-05
-
-RET/IRPJ - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4112-06
-
-RET/IRPJ - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4112-07
-
-RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4112-08
-
-RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4138-01
-
-RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4138-02
-
-RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4138-03
-
-RET/PIS - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
+| Código de Receita | Descrição |
+| --- | --- |
+| 3373-08 | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMES- TRAL - SCP |
+| 3373-10 | IRPJ - PJ OPTANTE PELO LUCRO REAL - APURAÇAO TRIMESTRAL - IMPOSTO POSTERGADO DE PERIODOS DE APURAÇAO ANTERIROES |
+| 3373-12 | IRPJ - PJ OPTANTE PELO LUCRO REAL - APURAÇÃO TRIMESTRAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 |
+| 3426-02 | IRRF - APLICACOES FINANCEIRAS RENDA FIXA PJ |
+| 3467-02 | IOF - OPERAÇÕES DE SEGURO |
+| 3533-02 | IRRF - PROV APOSEN/RES/ REF/ PENSÃO SERV PUB - EFD-REINF |
+| 3540-01 | IRRF -BENEF PREV COMPL - NÃO OP TRIB EXCLUS |
+| 3556-01 | IRRF-RESGATE PREV COMP/BEN DEF-NÃO OP TRIB EX |
+| 3562-02 | IRRF - PARTICIP NOS LUCROS/RESULT - PLR - EFD-REINF |
+| 3579-01 | IRRF - RESGATE PREV COMPL - OP TRIB EXCLUSIVA |
+| 3699-01 | IRRF - APLICACOES FINANCEIRAS EM ATIVOS DE INFRAESTRUTURA - TRIBUTACAO EXCLU- SIVA (ART. 1º DA Nº LEI 11.478/2007 E ARTS. 2º E 3º DA Nº LEI 12.431/2011) |
+| 3703-01 | PIS/PASEP - PESSOA JURIDICA DE DIREITO PUBLICO |
+| 3746-01 | COFINS - RET FONTE - AQUISIÇÃO DE AUTOPEÇAS |
+| 3770-01 | PIS - RET FONTE - AQUISIÇÃO DE AUTOPEÇAS |
+| 4028-02 | IOF - OPERAÇÕES COM OURO - ATIVO FINANCEIRO |
+| 4085-02 | RET CONTRIBUICOES PAGT EST/DF/MUNIC BENS SERV |
+| 4095-01 | RET - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO |
+| 4095-02 | RET - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - SCP |
+| 4112-01 | RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4112-02 | RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4112-03 | RET/IRPJ - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4112-05 | RET/IRPJ - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFI- CADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4112-06 | RET/IRPJ - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4112-07 | RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP |
+| 4112-08 | RET/IRPJ - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP |
+| 4138-01 | RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4138-02 | RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4138-03 | RET/PIS - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
 
 140
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-4138-05
-
-RET/PIS - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4138-06
-
-RET/PIS - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4138-07
-
-RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4138-08
-
-RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4153-01
-
-RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4153-02
-
-RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4153-03
-
-RET/CSLL - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4153-05
-
-RET/CSLL - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4153-06
-
-RET/CSLL - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4153-07
-
-RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4153-08
-
-RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4166-01
-
-RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4166-02
-
-RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4166-03
-
-RET/COFINS - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4166-05
-
-RET/COFINS - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4166-06
-
-RET/COFINS - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO
-
-4166-07
-
-RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4166-08
-
-RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP
-
-4290-02
-
-IOF - OPERAÇÕES DE CÂMBIO - ENTRADA DE MOEDA
-
-4397-02
-
-CSLL - RET FONTE PAGT EST/DF/MUNIC BENS/SERV
-
-4407-02
-
-COFINS - RET FONTE PAGTO EST/DF/MUN BENS/SERV
-
-4409-02
-
-PIS - RET FONTE PAGTO EST/DF/MUN BENS/SERV
-
-4574-01
-
-PIS - ENTIDADES FINANCEIRAS EQUIPARADAS
+| Código de Receita | Descrição |
+| --- | --- |
+| 4138-05 | RET/PIS - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4138-06 | RET/PIS - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4138-07 | RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP |
+| 4138-08 | RET/PIS - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP |
+| 4153-01 | RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4153-02 | RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPA- RADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4153-03 | RET/CSLL - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPA- RADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4153-05 | RET/CSLL - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFI- CADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4153-06 | RET/CSLL - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4153-07 | RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP |
+| 4153-08 | RET/CSLL - INCORPORAÇÃO IMOBILIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPA- RADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP |
+| 4166-01 | RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4166-02 | RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPA- RADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4166-03 | RET/COFINS - CONTRATO DE CONSTRUÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPA- RADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4166-05 | RET/COFINS - CONSTRUÇÃO/REFORMA DE CRECHES E PRÉ-ESCOLAS - PAGAMENTO UNIFI- CADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4166-06 | RET/COFINS - CONTRATO DE ALIENAÇÃO - PMCMV - PAGAMENTO UNIFICADO - PJ AMPA- RADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO |
+| 4166-07 | RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PAGAMENTO UNIFICADO - PJ AMPARADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP |
+| 4166-08 | RET/COFINS - INCORPORAÇÃO IMOBLIÁRIA - PMCMV - PAGAMENTO UNIFICADO - PJ AMPA- RADA PELA SUSPENSÃO DA EXIGIBILIDADE DO CRÉDITO TRIBUTÁRIO - SCP |
+| 4290-02 | IOF - OPERAÇÕES DE CÂMBIO - ENTRADA DE MOEDA |
+| 4397-02 | CSLL - RET FONTE PAGT EST/DF/MUNIC BENS/SERV |
+| 4407-02 | COFINS - RET FONTE PAGTO EST/DF/MUN BENS/SERV |
+| 4409-02 | PIS - RET FONTE PAGTO EST/DF/MUN BENS/SERV |
+| 4574-01 | PIS - ENTIDADES FINANCEIRAS EQUIPARADAS |
 
 141
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-5029-01
-
-IRRF - GANHO DE CAPITAL -LEI 13043/14( ART 1)
-
-5035-01
-
-IRRF -EMPRÉSTIMO DE ATIVO-LEI 13043/14(ART 8)
-
-5035-02
-
-IRRF - DEBÊNTURES DE INFRAESTRUTURA - FUNDOS DE INVESTIMENTO - LEI Nº 14.801/2024 (ART. 4º)
-
-5110-01
-
-IPI - TABACO E SEUS SUCEDÂNEOS MANUFATURADOS, EXCETO CIGARROS CONTENDO TABACO
-
-5123-01
-
-IPI - DEMAIS PRODUTOS
-
-5123-16
-
-IPI - DEMAIS PRODUTOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-5192-01
-
-IRRF-OBRA AUDIOV CINE/VIDEOF (L8685/93)-R EXT
-
-5200-01
-
-IRRF - REND TRAB-HONORÁRIOS ADVOC SUCUMBÊNCIA
-
-5204-06
-
-IRRF - JUROS INDEN LUCROS CESSANTES
-
-5217-01
-
-IRRF - PAG BENEF NAO IDENT
-
-5220-02
-
-IOF - OPERAÇÕES DE CÂMBIO - SAÍDA DE MOEDA
-
-5232-02
-
-IRRF - FUNDOS DE INVESTIMENTO IMOBILIARIO - RENDIMENTOS E GANHOS DE CAPITAL DISTRIBUIDOS SEMESTRALMENTE
-
-5232-04
-
-IRRF - FUNDOS DE INVESTIMENTO IMOBILIARIO - RESGATE OU AMORTIZACAO DE COTAS OU DISTRIBUICAO DE RENDIMENTOS
-
-5232-05
-
-IRRF - FUNDOS DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO (FIAGRO) - RESGATE OU AMORTIZAÇÃO DE COTAS OU DISTRIBUIÇÃO DE RENDIMENTOS
-
-5273-02
-
-IRRF - OPERACOES DE SWAP (ART 74 L 8981/95)
-
-5286-03
-
-IRRF - APLIC FIN RES/DOM EXT - RECOLHIM DT REMESSA
-
-5286-04
-
-IRRF - APLIC FINAN RESID/DOMICILIADO EXTERIOR
-
-5299-04
-
-IRRF - JUROS EMP EXT (DL 2303/86)
-
-5434-01
-
-PIS/PASEP - IMPORTAÇÃO DE SERVIÇOS
-
-5434-08
-
-PIS/PASEP - IMPORTAÇÃO DE SERVIÇOS/SCP
-
-5434-10
-
-PIS/PASEP - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-5434-11
-
-PIS/PASEP - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP
-
-5442-01
-
-COFINS - IMPORTAÇÃO DE SERVIÇOS
-
-5442-08
-
-COFINS - IMPORTAÇÃO DE SERVIÇOS/SCP
-
-5442-10
-
-COFINS - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISEÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-5442-11
-
-COFINS - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO-SCP
-
-5492-01
-
-CPSS/FCDF - SERVIDOR CIVIL ATIVO
-
-5502-01
-
-CPSS/FCDF - SERVIDOR CIVIL INATIVO/PENSIONISTA
+| Código de Receita | Descrição |
+| --- | --- |
+| 5029-01 | IRRF - GANHO DE CAPITAL -LEI 13043/14( ART 1) |
+| 5035-01 | IRRF -EMPRÉSTIMO DE ATIVO-LEI 13043/14(ART 8) |
+| 5035-02 | IRRF - DEBÊNTURES DE INFRAESTRUTURA - FUNDOS DE INVESTIMENTO - LEI Nº 14.801/2024 (ART. 4º) |
+| 5110-01 | IPI - TABACO E SEUS SUCEDÂNEOS MANUFATURADOS, EXCETO CIGARROS CONTENDO TA- BACO |
+| 5123-01 | IPI - DEMAIS PRODUTOS |
+| 5123-16 | IPI - DEMAIS PRODUTOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO |
+| 5192-01 | IRRF-OBRA AUDIOV CINE/VIDEOF (L8685/93)-R EXT |
+| 5200-01 | IRRF - REND TRAB-HONORÁRIOS ADVOC SUCUMBÊNCIA |
+| 5204-06 | IRRF - JUROS INDEN LUCROS CESSANTES |
+| 5217-01 | IRRF - PAG BENEF NAO IDENT |
+| 5220-02 | IOF - OPERAÇÕES DE CÂMBIO - SAÍDA DE MOEDA |
+| 5232-02 | IRRF - FUNDOS DE INVESTIMENTO IMOBILIARIO - RENDIMENTOS E GANHOS DE CAPITAL DIS- TRIBUIDOS SEMESTRALMENTE |
+| 5232-04 | IRRF - FUNDOS DE INVESTIMENTO IMOBILIARIO - RESGATE OU AMORTIZACAO DE COTAS OU DISTRIBUICAO DE RENDIMENTOS |
+| 5232-05 | IRRF - FUNDOS DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO (FIAGRO) - RESGATE OU AMORTIZAÇÃO DE COTAS OU DISTRIBUIÇÃO DE RENDIMENTOS |
+| 5273-02 | IRRF - OPERACOES DE SWAP (ART 74 L 8981/95) |
+| 5286-03 | IRRF - APLIC FIN RES/DOM EXT - RECOLHIM DT REMESSA |
+| 5286-04 | IRRF - APLIC FINAN RESID/DOMICILIADO EXTERIOR |
+| 5299-04 | IRRF - JUROS EMP EXT (DL 2303/86) |
+| 5434-01 | PIS/PASEP - IMPORTAÇÃO DE SERVIÇOS |
+| 5434-08 | PIS/PASEP - IMPORTAÇÃO DE SERVIÇOS/SCP |
+| 5434-10 | PIS/PASEP - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO |
+| 5434-11 | PIS/PASEP - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP |
+| 5442-01 | COFINS - IMPORTAÇÃO DE SERVIÇOS |
+| 5442-08 | COFINS - IMPORTAÇÃO DE SERVIÇOS/SCP |
+| 5442-10 | COFINS - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISEÇÃO, SUSPENSAO, REDUÇÃO DE ALÍ- QUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO |
+| 5442-11 | COFINS - IMPORTAÇAO DE SERVIÇOS - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍ- QUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO-SCP |
+| 5492-01 | CPSS/FCDF - SERVIDOR CIVIL ATIVO |
+| 5502-01 | CPSS/FCDF - SERVIDOR CIVIL INATIVO/PENSIONISTA |
 
 142
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-5519-01
-
-CPSS/FCDF - PATRONAL
-
-5557-02
-
-IRRF - GANHO LIQ OPER BOLSAS E ASSEMELHADOS
-
-5565-06
-
-IRRF - BENEFÍCIO PREV COMPL - OP TRIB EXCLUS
-
-5625-01
-
-IRPJ - LUCRO ARBITRADO
-
-5625-02
-
-IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTADORAS DE SERVICOS - DIFERENCA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA
-
-5625-08
-
-IRPJ - LUCRO ARBITRADO - SCP
-
-5625-09
-
-IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB SCP
-
-5625-10
-
-IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES
-
-5625-12
-
-IRPJ - LUCRO ARBITRADO - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-5706-02
-
-IRRF - JUROS SOBRE O CAPITAL PROPRIO
-
-5856-01
-
-COFINS - NÃO CUMULATIVA
-
-5856-08
-
-COFINS - NÃO CUMULATIVO/SCP
-
-5856-16
-
-COFINS - NAO CUMULATIVA - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-5856-17
-
-COFINS - NAO CUMULATIVA - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP
-
-5928-06
-
-IRRF - DEC JUST FED, EXCETO ART 12A L 7713/88
-
-5936-06
-
-IRRF -DEC JUST TRAB, EXCETO ART 12A L 7713/88
-
-5944-06
-
-IRRF - PAGT DE PJ A PJ POR SERVICOS FACTORING
-
-5952-07
-
-RET DE CONTRIBUICOES PAGT PJ A PJ DE DIR PRIV
-
-5960-07
-
-COFINS - RETENCAO PAGT PJ A PJ DE DIR PRIVADO
-
-5979-07
-
-PIS - RETENCAO PAGT PJ A PJ DE DIR PRIVADO
-
-5987-07
-
-CSLL - RETENCAO PAGT PJ A PJ DE DIR PRIVADO
-
-5993-01
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL
-
-5993-02
-
-IRPJ - PJ EXCL. PRESTADORA DE SERV. OPTANTE PELO LUCRO REAL - ENT. NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIF. DO IMP. POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB
-
-5993-08
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANACEIRA - ESTIMATIVA MENSAL - SCP
-
-5993-09
-
-IRPJ - PJ EXCL. PRESTADORA DE SERVIÇOS OPTANTE PELO L. REAL - ENT. NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIF. DO IMP. POSTERGADO APURADA NO MÊS EM QUE FOR EXC. O LIMITE DE RB - SCP
-
-5993-12
-
-IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030
-
-6012-01
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL
+| Código de Receita | Descrição |
+| --- | --- |
+| 5519-01 | CPSS/FCDF - PATRONAL |
+| 5557-02 | IRRF - GANHO LIQ OPER BOLSAS E ASSEMELHADOS |
+| 5565-06 | IRRF - BENEFÍCIO PREV COMPL - OP TRIB EXCLUS |
+| 5625-01 | IRPJ - LUCRO ARBITRADO |
+| 5625-02 | IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTADORAS DE SERVICOS - DIFE- RENCA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RECEITA BRUTA |
+| 5625-08 | IRPJ - LUCRO ARBITRADO - SCP |
+| 5625-09 | IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - DIFERENÇA DO IMPOSTO POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB - SCP |
+| 5625-10 | IRPJ - LUCRO ARBITRADO - PJ EXCLUSIVAMENTE PRESTADORA DE SERVIÇOS - IMPOSTO DE RENDA POSTERGADO DE PERIODOS DE APURAÇAO ANTERIORES |
+| 5625-12 | IRPJ - LUCRO ARBITRADO - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 |
+| 5706-02 | IRRF - JUROS SOBRE O CAPITAL PROPRIO |
+| 5856-01 | COFINS - NÃO CUMULATIVA |
+| 5856-08 | COFINS - NÃO CUMULATIVO/SCP |
+| 5856-16 | COFINS - NAO CUMULATIVA - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍ- CIO |
+| 5856-17 | COFINS - NAO CUMULATIVA - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍ- CIO - SCP |
+| 5928-06 | IRRF - DEC JUST FED, EXCETO ART 12A L 7713/88 |
+| 5936-06 | IRRF -DEC JUST TRAB, EXCETO ART 12A L 7713/88 |
+| 5944-06 | IRRF - PAGT DE PJ A PJ POR SERVICOS FACTORING |
+| 5952-07 | RET DE CONTRIBUICOES PAGT PJ A PJ DE DIR PRIV |
+| 5960-07 | COFINS - RETENCAO PAGT PJ A PJ DE DIR PRIVADO |
+| 5979-07 | PIS - RETENCAO PAGT PJ A PJ DE DIR PRIVADO |
+| 5987-07 | CSLL - RETENCAO PAGT PJ A PJ DE DIR PRIVADO |
+| 5993-01 | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL |
+| 5993-02 | IRPJ - PJ EXCL. PRESTADORA DE SERV. OPTANTE PELO LUCRO REAL - ENT. NÃO FINAN- CEIRA - ESTIMATIVA MENSAL - DIF. DO IMP. POSTERGADO APURADA NO MÊS EM QUE FOR EXCEDIDO O LIMITE DE RB |
+| 5993-08 | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANACEIRA - ESTIMATIVA MENSAL - SCP |
+| 5993-09 | IRPJ - PJ EXCL. PRESTADORA DE SERVIÇOS OPTANTE PELO L. REAL - ENT. NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIF. DO IMP. POSTERGADO APURADA NO MÊS EM QUE FOR EXC. O LIMITE DE RB - SCP |
+| 5993-12 | IRPJ - PJ OPTANTE PELO LUCRO REAL - ENTIDADE NÃO FINANCEIRA - ESTIMATIVA MENSAL - DIFERENÇA APURADA PELO CANCELAMENTO DA HABILITAÇÃO NO ROTA 2030 |
+| 6012-01 | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL |
 
 143
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-6012-08
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - SCP
-
-6012-10
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇAO TRIMESTRAL - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES
-
-6012-12
-
-CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - DIFERENÇA APURADA EM DECORRÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030
-
-6147-05
-
-PRODUTOS-RETIDO POR ORGAO PUBLICO
-
-6147-06
-
-PRODUTOS-RETIDO POR ORGAO PUBLICO
-
-6175-05
-
-TRANSP PASSAG RETIDO POR ORGAO PUBLICO
-
-6175-06
-
-TRANSP PASSAG RETIDO POR ORGAO PUBLICO
-
-6177-01
-
-PAGAMENTO UNIFICADO - REGIME DE TRIBUTAÇÃO ESPECÍFICA DO FUTEBOL (TEF)
-
-6188-05
-
-FINANCEIRAS-RETIDO POR ORGAO PUBLICO
-
-6188-06
-
-FINANCEIRAS-RETIDO POR ORGAO PUBLICO
-
-6190-05
-
-SERVICOS-RETIDO POR ORGAO PUBLICO
-
-6190-06
-
-SERVICOS-RETIDO POR ORGAO PUBLICO
-
-6228-05
-
-CSLL - RET FONTE PAGTO ORGAO PUBLICO PJ
-
-6228-06
-
-CSLL - RET FONTE PAGTO ORGAO PUBLICO PJ
-
-6230-05
-
-PIS - RET FONTE PAGTO ORGAO PUBLICO A PJ
-
-6230-06
-
-PIS - RET FONTE PAGTO ORGAO PUBLICO A PJ
-
-6243-05
-
-COFINS - RET FONTE PAGTO ORGAO PUBLICO PJ
-
-6243-06
-
-COFINS - RET FONTE PAGTO ORGAO PUBLICO PJ
-
-6256-05
-
-IRPJ - PAGTO ORGAO PUBLICO
-
-6256-06
-
-IRPJ - PAGTO ORGAO PUBLICO
-
-6758-01
-
-CSLL - ENTIDADES FINANCEIRAS/DECLARACAO DE AJUSTE
-
-6758-10
-
-CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL - ENTIDADE FINANCEIRA - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES
-
-6773-01
-
-CSLL DEMAIS DECLARACAO DE AJUSTE
-
-6773-08
-
-CSLL - DEMAIS PJ QUE APURAM O IRPJ COM BASE EM ESTIMATIVA MENSAL/AJUSTE ANUAL/SCP
-
-6773-10
-
-CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL - DEMAIS ENTIDADES - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES
-
-6800-02
-
-IRRF - FUNDO DE INVESTIMENTO/RENDA FIXA E OUTROS SUJEITOS A TRIBUTACAO PERIODICA
-
-6813-02
-
-IRRF - APLICACOES FINANC F INVEST ACOES
-
-6824-01
-
-PIS - COMBUSTÍVEIS
-
-6824-08
-
-PIS/PASEP - COMBUSTÍVEIS/SCP
-
-6840-01
-
-COFINS - COMBUSTÍVEIS
-
-6840-08
-
-COFINS - COMBUSTÍVEIS/SCP
-
-6854-02
-
-IOF - APLICAÇÕES FINANCEIRAS (PORT. MF 341-A/97)
-
-6891-06
-
-IRRF - VIDA GERADOR DE BENEFICIO LIVRE - VGBL
-
-6895-02
-
-IOF - FACTORING (ART. 58, LEI Nº 9.532/97)
-
-6904-06
-
-IRRF - INDENIZACAO POR DANOS MORAIS
-
-6912-01
-
-PIS/PASEP - NÃO CUMULATIVO - LEI 10.637/2002
+| Código de Receita | Descrição |
+| --- | --- |
+| 6012-08 | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - SCP |
+| 6012-10 | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇAO TRIMESTRAL - POSTERGADA DE PERIODOS DE APURAÇAO ANTERIORES |
+| 6012-12 | CSLL - LUCRO REAL - ENTIDADE NÃO FINANCEIRA - APURAÇÃO TRIMESTRAL - DIFERENÇA APURADA EM DECORRÊNCIA DO CANCELAMENTO DA HABILITAÇÃO NO PROGRAMA ROTA 2030 |
+| 6147-05 | PRODUTOS-RETIDO POR ORGAO PUBLICO |
+| 6147-06 | PRODUTOS-RETIDO POR ORGAO PUBLICO |
+| 6175-05 | TRANSP PASSAG RETIDO POR ORGAO PUBLICO |
+| 6175-06 | TRANSP PASSAG RETIDO POR ORGAO PUBLICO |
+| 6177-01 | PAGAMENTO UNIFICADO - REGIME DE TRIBUTAÇÃO ESPECÍFICA DO FUTEBOL (TEF) |
+| 6188-05 | FINANCEIRAS-RETIDO POR ORGAO PUBLICO |
+| 6188-06 | FINANCEIRAS-RETIDO POR ORGAO PUBLICO |
+| 6190-05 | SERVICOS-RETIDO POR ORGAO PUBLICO |
+| 6190-06 | SERVICOS-RETIDO POR ORGAO PUBLICO |
+| 6228-05 | CSLL - RET FONTE PAGTO ORGAO PUBLICO PJ |
+| 6228-06 | CSLL - RET FONTE PAGTO ORGAO PUBLICO PJ |
+| 6230-05 | PIS - RET FONTE PAGTO ORGAO PUBLICO A PJ |
+| 6230-06 | PIS - RET FONTE PAGTO ORGAO PUBLICO A PJ |
+| 6243-05 | COFINS - RET FONTE PAGTO ORGAO PUBLICO PJ |
+| 6243-06 | COFINS - RET FONTE PAGTO ORGAO PUBLICO PJ |
+| 6256-05 | IRPJ - PAGTO ORGAO PUBLICO |
+| 6256-06 | IRPJ - PAGTO ORGAO PUBLICO |
+| 6758-01 | CSLL - ENTIDADES FINANCEIRAS/DECLARACAO DE AJUSTE |
+| 6758-10 | CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL - ENTIDADE FINANCEIRA - POS- TERGADA DE PERIODOS DE APURAÇAO ANTERIORES |
+| 6773-01 | CSLL DEMAIS DECLARACAO DE AJUSTE |
+| 6773-08 | CSLL - DEMAIS PJ QUE APURAM O IRPJ COM BASE EM ESTIMATIVA MENSAL/AJUSTE ANUAL/SCP |
+| 6773-10 | CSLL - PJ QUE APURA O IRPJ COM BASE NO LUCRO REAL - DEMAIS ENTIDADES - POSTER- GADA DE PERIODOS DE APURAÇAO ANTERIORES |
+| 6800-02 | IRRF - FUNDO DE INVESTIMENTO/RENDA FIXA E OUTROS SUJEITOS A TRIBUTACAO PERIO- DICA |
+| 6813-02 | IRRF - APLICACOES FINANC F INVEST ACOES |
+| 6824-01 | PIS - COMBUSTÍVEIS |
+| 6824-08 | PIS/PASEP - COMBUSTÍVEIS/SCP |
+| 6840-01 | COFINS - COMBUSTÍVEIS |
+| 6840-08 | COFINS - COMBUSTÍVEIS/SCP |
+| 6854-02 | IOF - APLICAÇÕES FINANCEIRAS (PORT. MF 341-A/97) |
+| 6891-06 | IRRF - VIDA GERADOR DE BENEFICIO LIVRE - VGBL |
+| 6895-02 | IOF - FACTORING (ART. 58, LEI Nº 9.532/97) |
+| 6904-06 | IRRF - INDENIZACAO POR DANOS MORAIS |
+| 6912-01 | PIS/PASEP - NÃO CUMULATIVO - LEI 10.637/2002 |
 
 144
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-6912-08
-
-PIS/PASEP - NÃO CUMULATIVO/SCP
-
-6912-16
-
-PIS/PASEP - NAO CUMULATIVO - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-6912-17
-
-PIS/PASEP - NAO CUMULATIVO - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP
-
-7756-01
-
-IRPJ - LUCRO REAL - APURAÇÃO TRIMESTRAL - TRANS NAVIOS
-
-7756-02
-
-IRPJ - LUCRO REAL - APURAÇÃO ANUAL - ESTIMATIVA - TRANS NAVIOS
-
-7756-03
-
-IRPJ - LUCRO REAL - AJUSTE ANUAL - TRANS NAVIOS
-
-7756-04
-
-IRPJ - LUCRO PRESUMIDO - TRANS NAVIOS
-
-7756-05
-
-IRPJ - LUCRO ARBITRADO - TRANS NAVIOS
-
-7769-01
-
-IRRF - TRABALHO ASSALARIADO - TRANS NAVIOS
-
-7769-02
-
-IRRF - TRABALHO SEM VÍNCULO EMPREGATÍCIO - TRANS NAVIOS
-
-7769-03
-
-IRRF - REMUNERAÇÃO DE SERVIÇOS PRESTADOS POR PJ - TRANS NAVIOS
-
-7784-01
-
-COFINS - CUMULATIVA - TRANS NAVIOS
-
-7784-02
-
-COFINS - NÃO CUMULATIVA - TRANS NAVIOS
-
-7797-01
-
-PIS - CUMULATIVO - TRANS NAVIOS
-
-7797-02
-
-PIS - NÃO CUMULATIVO - TRANS NAVIOS
-
-7837-01
-
-CSLL - LUCRO REAL - APURAÇÃO TRIMESTRAL - TRANS NAVIOS
-
-7837-02
-
-CSLL - LUCRO REAL - APURAÇÃO ANUAL - ESTIMATIVA - TRANS NAVIOS
-
-7837-03
-
-CSLL - LUCRO REAL - AJUSTE ANUAL - TRANS NAVIOS
-
-7837-04
-
-CSLL - LUCRO PRESUMIDO OU ARBITRADO - TRANS NAVIOS
-
-7893-02
-
-IOF - OPERACÕES DE MÚTUO - TOMADOR PESSOA FÍSICA - ART 13 LEI 9779/99 - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS
-
-7893-03
-
-IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA FÍSICA
-
-7893-04
-
-IOF - OPERACÕES DE MÚTUO - TOMADOR PESSOA FÍSICA - ART 13 LEI 9779/99
-
-7893-05
-
-IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA FÍSICA - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS
-
-7987-01
-
-COFINS - ENTIDADES FINANCEIRAS
-
-8045-06
-
-IRRF - DEMAIS RENDIMENTOS
-
-8053-02
-
-IRRF - APLICACOES FINANCEIRAS RENDA FIXA PF
-
-8109-02
-
-PIS - FATURAMENTO - PJ EM GERAL
-
-8109-03
-
-PIS - FATURAMENTO - EMPRESA COMERCIAL EXPORTADORA - PRODUTOS NÃO EXPORTADOS
-
-8109-07
-
-PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS
-
-8109-08
-
-PIS/PASEP - FATURAMENTO - PJ EM GERAL - SCP
-
-8109-09
-
-PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS - SCP
-
-8109-16
-
-PIS/PASEP - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
+| Código de Receita | Descrição |
+| --- | --- |
+| 6912-08 | PIS/PASEP - NÃO CUMULATIVO/SCP |
+| 6912-16 | PIS/PASEP - NAO CUMULATIVO - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUO- TAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BE- NEFÍCIO |
+| 6912-17 | PIS/PASEP - NAO CUMULATIVO - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUO- TAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BE- NEFÍCIO - SCP |
+| 7756-01 | IRPJ - LUCRO REAL - APURAÇÃO TRIMESTRAL - TRANS NAVIOS |
+| 7756-02 | IRPJ - LUCRO REAL - APURAÇÃO ANUAL - ESTIMATIVA - TRANS NAVIOS |
+| 7756-03 | IRPJ - LUCRO REAL - AJUSTE ANUAL - TRANS NAVIOS |
+| 7756-04 | IRPJ - LUCRO PRESUMIDO - TRANS NAVIOS |
+| 7756-05 | IRPJ - LUCRO ARBITRADO - TRANS NAVIOS |
+| 7769-01 | IRRF - TRABALHO ASSALARIADO - TRANS NAVIOS |
+| 7769-02 | IRRF - TRABALHO SEM VÍNCULO EMPREGATÍCIO - TRANS NAVIOS |
+| 7769-03 | IRRF - REMUNERAÇÃO DE SERVIÇOS PRESTADOS POR PJ - TRANS NAVIOS |
+| 7784-01 | COFINS - CUMULATIVA - TRANS NAVIOS |
+| 7784-02 | COFINS - NÃO CUMULATIVA - TRANS NAVIOS |
+| 7797-01 | PIS - CUMULATIVO - TRANS NAVIOS |
+| 7797-02 | PIS - NÃO CUMULATIVO - TRANS NAVIOS |
+| 7837-01 | CSLL - LUCRO REAL - APURAÇÃO TRIMESTRAL - TRANS NAVIOS |
+| 7837-02 | CSLL - LUCRO REAL - APURAÇÃO ANUAL - ESTIMATIVA - TRANS NAVIOS |
+| 7837-03 | CSLL - LUCRO REAL - AJUSTE ANUAL - TRANS NAVIOS |
+| 7837-04 | CSLL - LUCRO PRESUMIDO OU ARBITRADO - TRANS NAVIOS |
+| 7893-02 | IOF - OPERACÕES DE MÚTUO - TOMADOR PESSOA FÍSICA - ART 13 LEI 9779/99 - APURAÇÃO DA BASE DE CÁLCULO NO ÚLTIMO DIA DO MÊS |
+| 7893-03 | IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA FÍSICA |
+| 7893-04 | IOF - OPERACÕES DE MÚTUO - TOMADOR PESSOA FÍSICA - ART 13 LEI 9779/99 |
+| 7893-05 | IOF - OPERAÇÕES DE CRÉDITO - TOMADOR PESSOA FÍSICA - APURAÇÃO DA BASE DE CÁL- CULO NO ÚLTIMO DIA DO MÊS |
+| 7987-01 | COFINS - ENTIDADES FINANCEIRAS |
+| 8045-06 | IRRF - DEMAIS RENDIMENTOS |
+| 8053-02 | IRRF - APLICACOES FINANCEIRAS RENDA FIXA PF |
+| 8109-02 | PIS - FATURAMENTO - PJ EM GERAL |
+| 8109-03 | PIS - FATURAMENTO - EMPRESA COMERCIAL EXPORTADORA - PRODUTOS NÃO EXPORTA- DOS |
+| 8109-07 | PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS |
+| 8109-08 | PIS/PASEP - FATURAMENTO - PJ EM GERAL - SCP |
+| 8109-09 | PIS/PASEP - SUBSTITUIÇÃO TRIBUTÁRIA NA COMERCIALIZAÇÃO DE CIGARROS - SCP |
+| 8109-16 | PIS/PASEP - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO |
 
 145
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-8109-17
-
-PIS/PASEP - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP
-
-8301-02
-
-PIS - FOLHA DE SALARIOS
-
-8301-03
-
-PASEP - FUNDACOES - RPPS
-
-8468-02
-
-IRRF - DAY-TRADE-OPER EM BOLSA
-
-8496-01
-
-PIS - FABRICACAO E IMPORTACAO DE VEICULOS EM SUBSTITUICAO TRIBUTARIA
-
-8496-08
-
-PIS/PASEP - SUBSTITUIÇÃO NA FABRICAÇÃO E IMPORTAÇÃO DE VEÍCULOS/SCP
-
-8536-02
-
-CPMF - ACAO JUDICIAL (ARTS 45 E 46 DA MP 2.037-21/00)
-
-8645-01
-
-COFINS - FABRICACAO E IMPORTACAO DE VEICULOS EM SUBSTITUICAO TRIBUTARIA
-
-8645-08
-
-COFINS - SUBSTITUIÇÃO NA FABRICAÇÃO E IMPORTAÇÃO DE VEÍCULOS/SCP
-
-8673-02
-
-IRRF - BINGOS (DEC 3659/2000 ART 14 I)
-
-8739-05
-
-GASOL/DIESEL/GLP E ALCOOL NO VAREJO-R ORG PUB
-
-8739-06
-
-GASOL/DIESEL/GLP E ALCOOL NO VAREJO-R ORG PUB
-
-8741-01
-
-CIDE - REMESSAS AO EXTERIOR - LEI Nº 10.332/2001
-
-8741-11
-
-CIDE - REMESSAS AO EXTERIOR - LEI Nº 10.332/2001 - PERDA DE ISENÇÃO, SUSPENSÃO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO
-
-8767-05
-
-MEDICAMENTO ADQUIR DISTRIB/VAREJ-RET ORG PUBL
-
-8767-06
-
-MEDICAMENTO ADQUIR DISTRIB/VAREJ-RET ORG PUBL
-
-8850-05
-
-TRANSPORTE INTERNACIONAL PASSAGEIRO-R ORG PUB
-
-8850-06
-
-TRANSPORTE INTERNACIONAL PASSAGEIRO-R ORG PUB
-
-8863-05
-
-BENS/SERV ADQ COOPER/ASSOC PROFISS - R O PUBL
-
-8863-06
-
-BENS/SERV ADQ COOPER/ASSOC PROFISS - R O PUBL
-
-9013-01
-
-CONDECINE - PGTO/CREDITO/REMESSA P/ EXTERIOR - MP 2.228-1/2001, ART.33, § 2º
-
-9060-05
-
-QUEROSENE AVIACAO ADQ PROD/IMP - RET ORG PUBL
-
-9060-06
-
-QUEROSENE AVIACAO ADQ PROD/IMP - RET ORG PUBL
-
-9086-01
-
-IRPJ - GANHOS LÍQUIDOS OPERAÇÕES BOLSA INVESTIMENTOS DE PAÍS C/ TRIBUTAÇÃO FAVORECIDA
-
-9197-01
-
-CONTRIBUIÇÃO SOBRE A RECEITA DE LOTERIA DE APOSTAS DE QUOTA FIXA
-
-9331-01
-
-CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI 10.336/2001, ART. 5º, INC.I - GASOLINA
-
-9331-03
-
-CIDE-COMBUSTÍVEIS-MERCADO INTERNO-LEI 10.336/2001,ART.10,§ 4º-PERDA DE ISENÇÃO/SUSPENSÃO/REDUÇÃO DE ALÍQUOTAS/NÃO INCIDÊNCIA POR DESCUMPRIMENTO DAS COND. EXIGIDAS PARA O BENEFÍCIO
-
-9331-04
-
-CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. II - DIESEL
-
-9331-05
-
-CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. III - QAV
-
-9331-06
-
-CIDE - COMBUSTÍVEIS - LEI Nº 10.336/2001, ART. 5º, INC. IV - OUTROS QUEROSENES
-
-9331-07
-
-CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. V - FUEL OIL
-
-9331-08
-
-CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. VI - GLP
-
-9331-09
-
-CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. VII - ÁLCOOL
+| Código de Receita | Descrição |
+| --- | --- |
+| 8109-17 | PIS/PASEP - FATURAMENTO - PJ EM GERAL - PERDA DE ISENÇÃO, SUSPENSAO, REDUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXIGIDAS PARA O BENEFÍCIO - SCP |
+| 8301-02 | PIS - FOLHA DE SALARIOS |
+| 8301-03 | PASEP - FUNDACOES - RPPS |
+| 8468-02 | IRRF - DAY-TRADE-OPER EM BOLSA |
+| 8496-01 | PIS - FABRICACAO E IMPORTACAO DE VEICULOS EM SUBSTITUICAO TRIBUTARIA |
+| 8496-08 | PIS/PASEP - SUBSTITUIÇÃO NA FABRICAÇÃO E IMPORTAÇÃO DE VEÍCULOS/SCP |
+| 8536-02 | CPMF - ACAO JUDICIAL (ARTS 45 E 46 DA MP 2.037-21/00) |
+| 8645-01 | COFINS - FABRICACAO E IMPORTACAO DE VEICULOS EM SUBSTITUICAO TRIBUTARIA |
+| 8645-08 | COFINS - SUBSTITUIÇÃO NA FABRICAÇÃO E IMPORTAÇÃO DE VEÍCULOS/SCP |
+| 8673-02 | IRRF - BINGOS (DEC 3659/2000 ART 14 I) |
+| 8739-05 | GASOL/DIESEL/GLP E ALCOOL NO VAREJO-R ORG PUB |
+| 8739-06 | GASOL/DIESEL/GLP E ALCOOL NO VAREJO-R ORG PUB |
+| 8741-01 | CIDE - REMESSAS AO EXTERIOR - LEI Nº 10.332/2001 |
+| 8741-11 | CIDE - REMESSAS AO EXTERIOR - LEI Nº 10.332/2001 - PERDA DE ISENÇÃO, SUSPENSÃO, RE- DUÇÃO DE ALÍQUOTAS OU NÃO-INCIDÊNCIA POR NÃO CUMPRIMENTO DAS CONDIÇÕES EXI- GIDAS PARA O BENEFÍCIO |
+| 8767-05 | MEDICAMENTO ADQUIR DISTRIB/VAREJ-RET ORG PUBL |
+| 8767-06 | MEDICAMENTO ADQUIR DISTRIB/VAREJ-RET ORG PUBL |
+| 8850-05 | TRANSPORTE INTERNACIONAL PASSAGEIRO-R ORG PUB |
+| 8850-06 | TRANSPORTE INTERNACIONAL PASSAGEIRO-R ORG PUB |
+| 8863-05 | BENS/SERV ADQ COOPER/ASSOC PROFISS - R O PUBL |
+| 8863-06 | BENS/SERV ADQ COOPER/ASSOC PROFISS - R O PUBL |
+| 9013-01 | CONDECINE - PGTO/CREDITO/REMESSA P/ EXTERIOR - MP 2.228-1/2001, ART.33, § 2º |
+| 9060-05 | QUEROSENE AVIACAO ADQ PROD/IMP - RET ORG PUBL |
+| 9060-06 | QUEROSENE AVIACAO ADQ PROD/IMP - RET ORG PUBL |
+| 9086-01 | IRPJ - GANHOS LÍQUIDOS OPERAÇÕES BOLSA INVESTIMENTOS DE PAÍS C/ TRIBUTAÇÃO FA- VORECIDA |
+| 9197-01 | CONTRIBUIÇÃO SOBRE A RECEITA DE LOTERIA DE APOSTAS DE QUOTA FIXA |
+| 9331-01 | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI 10.336/2001, ART. 5º, INC.I - GASOLINA |
+| 9331-03 | CIDE-COMBUSTÍVEIS-MERCADO INTERNO-LEI 10.336/2001,ART.10,§ 4º-PERDA DE ISEN- ÇÃO/SUSPENSÃO/REDUÇÃO DE ALÍQUOTAS/NÃO INCIDÊNCIA POR DESCUMPRIMENTO DAS COND. EXIGIDAS PARA O BENEFÍCIO |
+| 9331-04 | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. II - DIESEL |
+| 9331-05 | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. III - QAV |
+| 9331-06 | CIDE - COMBUSTÍVEIS - LEI Nº 10.336/2001, ART. 5º, INC. IV - OUTROS QUEROSENES |
+| 9331-07 | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. V - FUEL OIL |
+| 9331-08 | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. VI - GLP |
+| 9331-09 | CIDE - COMBUSTÍVEIS - MERCADO INTERNO - LEI Nº 10.336/2001, ART. 5º, INC. VII - ÁLCOOL |
 
 146
 
 Manual da DCTFWeb – janeiro/2025
 
-Código de Receita
-
-Descrição
-
-9331-10
-
-CIDE-COMBUSTÍVEIS-MERCADO INTERNO-LEI 10.336/2001,ART. 10,§ 1º-PERDA DE ISENÇÃO/SUSPENSÃO/REDUÇÃO DE ALÍQUOTAS/NÃO INCIDÊNCIA POR DESCUMPRIMENTO DAS COND. EXIGIDAS PARA O BENEFÍCIO
-
-9385-02
-
-IRRF - MULTAS E VANTAGENS
-
-9412-01
-
-IRRF - FRETES INTERNACIONAIS - RESID EXTERIOR
-
-9427-01
-
-IRRF - REMUNERACAO DE DIREITOS - RES EXT
-
-9453-02
-
-IRRF - JURO S/CAPITAL PROPRIO - RES EXTERIOR
-
-9466-01
-
-IRRF - BENEF/RESG PREV PRIV E FAPI - RES EXT
-
-9478-01
-
-IRRF - ALUGUEL E ARRENDAMENTO - RES EXT
+| Código de Receita | Descrição |
+| --- | --- |
+| 9331-10 | CIDE-COMBUSTÍVEIS-MERCADO INTERNO-LEI 10.336/2001,ART. 10,§ 1º-PERDA DE ISEN- ÇÃO/SUSPENSÃO/REDUÇÃO DE ALÍQUOTAS/NÃO INCIDÊNCIA POR DESCUMPRIMENTO DAS COND. EXIGIDAS PARA O BENEFÍCIO |
+| 9385-02 | IRRF - MULTAS E VANTAGENS |
+| 9412-01 | IRRF - FRETES INTERNACIONAIS - RESID EXTERIOR |
+| 9427-01 | IRRF - REMUNERACAO DE DIREITOS - RES EXT |
+| 9453-02 | IRRF - JURO S/CAPITAL PROPRIO - RES EXTERIOR |
+| 9466-01 | IRRF - BENEF/RESG PREV PRIV E FAPI - RES EXT |
+| 9478-01 | IRRF - ALUGUEL E ARRENDAMENTO - RES EXT |
 
 Esta tabela está sujeita a alterações.
 

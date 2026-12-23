@@ -1,11 +1,11 @@
 # NT-NFCe-2014.001
 
-> Conversão automática do PDF original `NT-NFCe-2014.001.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NT-NFCe-2014.001.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Nota Fiscal de Consumidor Eletrônica    NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+Projeto Nota Fiscal de Consumidor Eletrônica NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
 
 Projeto Nota Fiscal de Consumidor Eletrônica
 
@@ -22,42 +22,48 @@ Página 1/9
 
 <!-- página 2 -->
 
-Projeto Nota Fiscal de Consumidor Eletrônica    NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+Projeto Nota Fiscal de Consumidor Eletrônica NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+
+Controle de Versões
 
 |  | Versão |  |  |  | Data |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+
+1.00 23/05/2014 – AM
 
 Página 2/9
 
 
 <!-- página 3 -->
 
-Projeto Nota Fiscal de Consumidor Eletrônica    NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+Projeto Nota Fiscal de Consumidor Eletrônica NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+
+Identificação e vigência do Manual
 
 | Versão do manual |  | 1.00 |  |
 | --- | --- | --- | --- |
 | Data de divulgação do manual |  | A definir |  |
-| Pacote de liberação de Schemas XML |  | PL 001a |  |
-| Data de início de vigência no ambiente de homologação |  | _ A definir |  |
+| Pacote de liberação de Schemas XML |  | PL_001a |  |
+| Data de início de vigência no ambiente de homologação |  | A definir |  |
 | Data de início de vigência no ambiente de produção |  | A definir |  |
 
 Versões de leiautes do PL_001a
 
 | Leiaute | versão | Schema XML | Observação |
 | --- | --- | --- | --- |
-| admCscNFCe | 1.00 | admCscNFCe v1.00.xsd _ | Mensagem de solicitação de consulta, geração ou revogação de número(s) de CSC NFC-e. |
-| retAdmCscNFCe | 1.00 | retAdmCscNFCe v1.00.xsd _ | Mensagem de retorno da solicitação de consulta, geração ou revogação de número(s) de CSC NFC-e. |
+| admCscNFCe | 1.00 | admCscNFCe_v1.00.xsd | Mensagem de solicitação de consulta, geração ou revogação de número(s) de CSC NFC-e. |
+| retAdmCscNFCe | 1.00 | retAdmCscNFCe_v1.00.xsd | Mensagem de retorno da solicitação de consulta, geração ou revogação de número(s) de CSC NFC-e. |
 
 Página 3/9
 
 
 <!-- página 4 -->
 
-Projeto Nota Fiscal de Consumidor Eletrônica    NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+Projeto Nota Fiscal de Consumidor Eletrônica NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
 
-1. Introdução  Este manual objetiva definir as especificações e critérios técnicos necessários para que as empresas emissoras de Nota Fiscal de Consumidor Eletrônica - NFC-e - possam efetuar o gerenciamento dos números de CSC NFC-e por meio do uso de Web Service. Esse serviço poderá ser usado como alternativa às soluções já existentes de gerenciamento do CSC NFC-e por meio de página web. O CSC NFC-e e seu respectivo número de identificação constituem informações fundamentais para a correta geração do QR-Code que deverá ser impresso no DANFE NFC-e. Mais informações sobre a forma de utilização do CSC poderão ser obtidas em manual específico.   2. Descrição Simplificada do Modelo Operacional  A empresa emissora de NFC-e deverá gerar um arquivo eletrônico em formato XML obedecendo leiaute específico. O Web Service de manutenção do CSC NFC-e oferecerá três funcionalidades distintas: consulta de códigos de segurança ativos, revogação de código de segurança ativo e requisição de novo código de segurança.  O arquivo eletrônico gerado pelo contribuinte será transmitido pela Internet, para o ambiente autorizador, que fará uma pré-validação do arquivo e devolverá uma mensagem eletrônica com o resultado da validação.  Cada contribuinte (CNPJ Raiz) poderá manter até dois CSC ativos simultaneamente. O Web Service fará o controle para garantir que esta regra seja respeitada. Na hipótese de haver dois CSC ativos, só será aceita a requisição de novo CSC após a revogação de um deles.  A funcionalidade de consulta de CSC ativos poderá ser usada a qualquer tempo sem nenhum tipo de restrição.
+1. Introdução Este manual objetiva definir as especificações e critérios técnicos necessários para que as empresas emissoras de Nota Fiscal de Consumidor Eletrônica - NFC-e - possam efetuar o gerenciamento dos números de CSC NFC-e por meio do uso de Web Service. Esse serviço poderá ser usado como alternativa às soluções já existentes de gerenciamento do CSC NFC-e por meio de página web. O CSC NFC-e e seu respectivo número de identificação constituem informações fundamentais para a correta geração do QR-Code que deverá ser impresso no DANFE NFC-e. Mais informações sobre a forma de utilização do CSC poderão ser obtidas em manual específico. 2. Descrição Simplificada do Modelo Operacional A empresa emissora de NFC-e deverá gerar um arquivo eletrônico em formato XML obedecendo leiaute específico. O Web Service de manutenção do CSC NFC-e oferecerá três funcionalidades distintas: consulta de códigos de segurança ativos, revogação de código de segurança ativo e requisição de novo código de segurança. O arquivo eletrônico gerado pelo contribuinte será transmitido pela Internet, para o ambiente autorizador, que fará uma pré-validação do arquivo e devolverá uma mensagem eletrônica com o resultado da validação. Cada contribuinte (CNPJ Raiz) poderá manter até dois CSC ativos simultaneamente. O Web Service fará o controle para garantir que esta regra seja respeitada. Na hipótese de haver dois CSC ativos, só será aceita a requisição de novo CSC após a revogação de um deles. A funcionalidade de consulta de CSC ativos poderá ser usada a qualquer tempo sem nenhum tipo de restrição.
 
-3. Modelo operacional  As funcionalidades (métodos) do Web Service de administração do CSC NFC-e obedecerão ao padrão síncrono de comunicação, ou seja, o retorno do serviço solicitado será dado ao contribuinte pela mesma conexão usada para realizar a solicitação.   Serviço Método Implementação Manutenção do CSC NFC-e Administrar CSC NFC-e Síncrona
+3. Modelo operacional As funcionalidades (métodos) do Web Service de administração do CSC NFC-e obedecerão ao padrão síncrono de comunicação, ou seja, o retorno do serviço solicitado será dado ao contribuinte pela mesma conexão usada para realizar a solicitação.
 
 |  | Serviço |  |  | Método |  |  | Implementação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -68,7 +74,7 @@ Página 4/9
 
 <!-- página 5 -->
 
-Projeto Nota Fiscal de Consumidor Eletrônica    NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+Projeto Nota Fiscal de Consumidor Eletrônica NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
 
 4. Web Service
 
@@ -89,11 +95,24 @@ Página 5/9
 
 <!-- página 6 -->
 
-Projeto Nota Fiscal de Consumidor Eletrônica    NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+Projeto Nota Fiscal de Consumidor Eletrônica NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
 
 5. Serviço de Manutenção do CSC NFC-e
 
 O Serviço de Manutenção do CSC NFC-e é o serviço oferecido pelo Web Service da SEFAZ autorizadora para atualização do repositório de CSC NFC-e. A utilização de cada uma das funcionalidades oferecidas pelo serviço deverá ser feita por meio da especificação do tipo de operação no XML de requisição.
+
+<!-- figura 517b942f23bf -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Fluxo: Web service CscNFCe (administração do CSC)
+>
+> Participantes: **Contribuinte** (Cliente NFCe) e **Secretaria de Fazenda Estadual** (Web Service `CscNFCe` e Aplicação Ambiente Autorizador).
+>
+> 1. Cliente NFCe → Web Service **CscNFCe**, método `admCscNFCe`: "Envio".
+> 2. Web Service → Aplicação Ambiente Autorizador, bloco Processamento: `Proc.`
+> 3. Aplicação Ambiente Autorizador → Web Service: `Ret.`
+> 4. Web Service → Cliente NFCe: "Retorno".
 
 Contribuinte Secretaria de Fazenda Estadual
 
@@ -140,10 +159,11 @@ Schema XML: admCscNFCe _v9.99.xsd
 
 Página 6/9
 
+> **Riscado no original (texto retirado nesta versão):** Contribuinte
 
 <!-- página 7 -->
 
-Projeto Nota Fiscal de Consumidor Eletrônica    NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+Projeto Nota Fiscal de Consumidor Eletrônica NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
 
 5.1.2. Leiaute Mensagem de Retorno
 
@@ -191,7 +211,7 @@ Página 7/9
 
 <!-- página 8 -->
 
-Projeto Nota Fiscal de Consumidor Eletrônica    NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
+Projeto Nota Fiscal de Consumidor Eletrônica NT-NFCe 2014/001 – Web Service de Gerenciamento do CSC
 
 5.1.4. Final do Processamento da Solicitação
 
@@ -257,7 +277,7 @@ Página 8/9
 |  | A20 | Rejeição: O CSC informado não pertence ao solicitante da revogação | Obrig | 804 | Rej |  |
 |  | A21 | Rejeição: O CSC informado está revogado | Obrig | 805 | Rej |  |
 
-A21 Rejeição: O CSC informado está revogado Obrig 805 Rej   6. Web Service – Informações Adicionais   6.1. Tabela de códigos e descrições das mensagens retornadas pelos serviços do Web Service de manutenção do CSC:
+6. Web Service – Informações Adicionais 6.1. Tabela de códigos e descrições das mensagens retornadas pelos serviços do Web Service de manutenção do CSC:
 
 |  | CÓDIGO |  |  | MENSAGEM |  |
 | --- | --- | --- | --- | --- | --- |

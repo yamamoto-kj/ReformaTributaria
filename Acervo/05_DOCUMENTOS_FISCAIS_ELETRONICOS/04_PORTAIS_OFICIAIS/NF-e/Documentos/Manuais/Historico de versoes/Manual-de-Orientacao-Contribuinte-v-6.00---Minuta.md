@@ -1,11 +1,22 @@
 # Manual-de-Orientacao-Contribuinte-v-6.00---Minuta
 
-> Conversão automática do PDF original `Manual-de-Orientacao-Contribuinte-v-6.00---Minuta.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `Manual-de-Orientacao-Contribuinte-v-6.00---Minuta.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
 Sistema Nota Fiscal Eletrônica
+
+<!-- figura 019f396b1526 -->
+
+> **[Figura, página 1, descrita em texto a partir da imagem]**
+>
+> Texto: Capa do Manual de Orientação do Contribuinte (minuta)
+>
+> Manual de Orientação do Contribuinte
+> Padrões Técnicos de Comunicação
+>
+> Marca-d'água: "MINUTA - 18/05/2015". Logotipos da NF-e e do ENCAT (Encontro Nacional de Coordenadores e Administradores Tributários Estaduais).
 
 Manual de Orientação do Contribuinte
 
@@ -22,16 +33,18 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
-Controle de Versões  Versão Data Ato COTEPE 0.1.0 16/12/2005 – SC  1.0.0 06/01/2006 – SP Ato COTEPE/ICMS Nº 72, de 20.12.2005 1.0.1 11/01/2006 – GO  1.0.2 19/01/2006 – SP  1.1.0 26/01/2006 – SP  1.1.1 30/05/2006 – SP consolidação das seguintes erratas: - Errata 13-03-2006
+Controle de Versões
 
 | Versão | Data | Ato COTEPE |
 | --- | --- | --- |
+
+0.1.0 16/12/2005 – SC 1.0.0 06/01/2006 – SP Ato COTEPE/ICMS Nº 72, de 20.12.2005 1.0.1 11/01/2006 – GO 1.0.2 19/01/2006 – SP 1.1.0 26/01/2006 – SP 1.1.1 30/05/2006 – SP consolidação das seguintes erratas: - Errata 13-03-2006
 
 - Errata 21-03-2006 - Errata 05-05-2006
 
 - Errata 08-05-2006 - Errata 25-05-2006
 
-2.0.0 27/11/2006 – SP/RS  2.0.1 23.04/2007 – SP/RS/GO  2.0.2 29/06/2007 - SP/RS Ato COTEPE/ICMS Nº 14, de 12.11.2007 2.0.2a 16/06/2008 - SP Ato COTEPE/ICMS Nº 22, de 25.06.2008 3.0 16/03/2009 – SP/RS Ato COTEPE/ICMS nº 3, de 19.03.2009 4.0 21/09/2009 – SP/RS Ato COTEPE/ICMS nº 39, de 19.11.2009 4.0.1 03/11/2009 – SP/RS Errata da versão 4.0 Ato COTEPE/ICMS Nº 49, de 27.11.2009 4.0.1-NT 2009/06 Dez/2009 – com atualizações da NT 2009/006
+2.0.0 27/11/2006 – SP/RS 2.0.1 23.04/2007 – SP/RS/GO 2.0.2 29/06/2007 - SP/RS Ato COTEPE/ICMS Nº 14, de 12.11.2007 2.0.2a 16/06/2008 - SP Ato COTEPE/ICMS Nº 22, de 25.06.2008 3.0 16/03/2009 – SP/RS Ato COTEPE/ICMS nº 3, de 19.03.2009 4.0 21/09/2009 – SP/RS Ato COTEPE/ICMS nº 39, de 19.11.2009 4.0.1 03/11/2009 – SP/RS Errata da versão 4.0 Ato COTEPE/ICMS Nº 49, de 27.11.2009 4.0.1-NT 2009/06 Dez/2009 – com atualizações da NT 2009/006
 
 5.0 Março 2012 – SP/RS com atualizações das NT 2010/001, 2010/002, 2010/004, 2010/005, 2010/007, 2010/008, 2010/009, 2010/010, 2011/001, 2011/002, 2011/003, 2011/004, 2011/005, 2011/007, 2012/001
 
@@ -55,6 +68,8 @@ Identificação e vigência do Manual
 |  | Pacote de liberação de Schema XML |  |  |  |
 |  | Data de início de vigência no ambiente de homologação |  |  |  |
 |  | Data de início de vigência no ambiente de produção |  |  |  |
+
+Versões de leiautes do PL_008b
 
 | Leiaute | versão | Observação |
 | --- | --- | --- |
@@ -117,7 +132,7 @@ Manual de Orientação – Contribuinte NF-e
 
 4.10.1 Emissão do EPEC ........................................................................................ 90 4.10.2 Leiaute Mensagem de Entrada ..................................................................... 91 4.10.3 Leiaute Mensagem de Retorno ..................................................................... 93 4.10.4 Descrição do Processo de Recepção de Evento .......................................... 94 4.10.5 Validação do Certificado de Transmissão ..................................................... 94 4.10.6 Validação Inicial da Mensagem no Web Service .......................................... 94 4.10.7 Validação das informações de controle da chamada ao Web Service .......... 95 4.10.8 Validação da Área de Dados ........................................................................ 95 4.10.9 Regras de validação específica dos eventos de EPEC ................................. 96 4.10.10 Final do Processamento do Lote .................................................................. 98 4.10.11 Controle do Ambiente de Contingência do EPEC ......................................... 99 4.10.12 Controle de EPEC Pendente de Conciliação ................................................ 99 4.10.13 Adaptação nos Serviços de Autorização de Uso......................................... 100 4.10.14 Sincronismo dos Ambientes de Autorização: Situações de Exceção .......... 101 4.10.15 Consulta Pública da NF-e ........................................................................... 102 4.11 Web Service – RecepcaoEvento – Evento Prévio de Emissão em Contingência (EPEC) da NFC-e ....................................................................................................... 104
 
-4.11.1 Emissão do EPEC ...................................................................................... 104 4.11.2 Leiaute Mensagem de Entrada ................................................................... 106 4.11.3 Leiaute Mensagem de Retorno ................................................................... 107 4.11.4 Descrição do Processo de Recepção de Evento ........................................ 108 4.11.5 Validação do Certificado de Transmissão ................................................... 108 4.11.6 Validação Inicial da Mensagem no Web Service ........................................ 108 4.11.7 Validação das informações de controle da chamada ao Web Service ........ 109 4.11.8 Validação da Área de Dados ...................................................................... 109 4.11.9 Regras de validação específica dos eventos de EPEC ............................... 110 4.11.10 Final do Processamento do Lote ................................................................ 112 4.11.11 Controle do Ambiente de Contingência do EPEC ....................................... 112 4.11.12 Controle de EPEC Pendente de Conciliação .............................................. 112 4.11.13 Adaptação nos Serviços de Autorização de Uso......................................... 113 4.11.14 Sincronismo dos Ambientes de Autorização: Exceções .............................. 114 4.11.15 Consulta Pública da NFC-e ........................................................................ 115 4.12 Web Service – NfeConsultaDest ........................................................................ 116 4.12.1 Leiaute Mensagem de Entrada ................................................................... 116 4.12.2 Leiaute Mensagem de Retorno ................................................................... 117 4.12.3 Descrição do Processo de Consulta da Relação de Documentos Destinados  118 4.12.4 Validação do Certificado de Transmissão ................................................... 119 4.12.5 Validação Inicial da Mensagem no Web Service ........................................ 120 4.12.6 Validação das informações de controle da chamada ao Web Service ........ 120 4.12.7 Validação da Área de Dados ...................................................................... 120 4.12.8 Processamento da Consulta ....................................................................... 121 4.12.9 Recomendações para evitar o uso indevido ............................................... 122 4.12.10 Recomendações para a SEFAZ ................................................................. 123
+4.11.1 Emissão do EPEC ...................................................................................... 104 4.11.2 Leiaute Mensagem de Entrada ................................................................... 106 4.11.3 Leiaute Mensagem de Retorno ................................................................... 107 4.11.4 Descrição do Processo de Recepção de Evento ........................................ 108 4.11.5 Validação do Certificado de Transmissão ................................................... 108 4.11.6 Validação Inicial da Mensagem no Web Service ........................................ 108 4.11.7 Validação das informações de controle da chamada ao Web Service ........ 109 4.11.8 Validação da Área de Dados ...................................................................... 109 4.11.9 Regras de validação específica dos eventos de EPEC ............................... 110 4.11.10 Final do Processamento do Lote ................................................................ 112 4.11.11 Controle do Ambiente de Contingência do EPEC ....................................... 112 4.11.12 Controle de EPEC Pendente de Conciliação .............................................. 112 4.11.13 Adaptação nos Serviços de Autorização de Uso......................................... 113 4.11.14 Sincronismo dos Ambientes de Autorização: Exceções .............................. 114 4.11.15 Consulta Pública da NFC-e ........................................................................ 115 4.12 Web Service – NfeConsultaDest ........................................................................ 116 4.12.1 Leiaute Mensagem de Entrada ................................................................... 116 4.12.2 Leiaute Mensagem de Retorno ................................................................... 117 4.12.3 Descrição do Processo de Consulta da Relação de Documentos Destinados 118 4.12.4 Validação do Certificado de Transmissão ................................................... 119 4.12.5 Validação Inicial da Mensagem no Web Service ........................................ 120 4.12.6 Validação das informações de controle da chamada ao Web Service ........ 120 4.12.7 Validação da Área de Dados ...................................................................... 120 4.12.8 Processamento da Consulta ....................................................................... 121 4.12.9 Recomendações para evitar o uso indevido ............................................... 122 4.12.10 Recomendações para a SEFAZ ................................................................. 123
 
 Pág. 6 / 311
 
@@ -234,7 +249,7 @@ A. Contextualização ..........................................................
 
 Anexo XIII – CFOP Específicos ......................................................................................... 306
 
-Anexo XIII.01 - CFOP de Devolução de Mercadoria ...................................................... 306 Anexo XIII.02 -  CFOP de Combustível e Lubrificante .................................................... 309 Anexo XIII.03 - CFOP de Serviço de Transporte ............................................................ 311
+Anexo XIII.01 - CFOP de Devolução de Mercadoria ...................................................... 306 Anexo XIII.02 - CFOP de Combustível e Lubrificante .................................................... 309 Anexo XIII.03 - CFOP de Serviço de Transporte ............................................................ 311
 
 Pág. 11 / 311
 
@@ -346,6 +361,22 @@ conexão, havendo a devolução de uma mensagem de resposta com um recibo que ap
 
 O diagrama a seguir ilustra o fluxo conceitual de comunicação entre o aplicativo do contribuinte e o Portal da Secretaria de Fazenda Estadual:
 
+<!-- figura 69e80a33d2f6 -->
+
+> **[Figura, página 15, descrita em texto a partir da imagem]**
+>
+> Diagrama: Arquitetura de Comunicação – Visão Conceitual (NF-e)
+>
+> - **Contribuinte** (contorno tracejado):
+>   - Cliente NFe (ERP ou software específico)
+>   - base de dados "Notas Fiscais"
+>   - Aplicativo de Faturamento (ERP ou software específico)
+> - **Fluxo de Comunicação** por `HTTPS`: seta larga do Contribuinte para a Secretaria de Fazenda Estadual.
+> - **Secretaria de Fazenda Estadual** (contorno tracejado):
+>   - Web Services, Serviços Síncronos (três pontos de entrada): seta dupla ("Transações") com a Aplicação NFE
+>   - Web Services, Serviços Assíncronos (três pontos de entrada): ligados à Aplicação NFE por "Filas de Msgs", uma fila de ida (Serviços Assíncronos → fila → Aplicação NFE) e outra de volta (Aplicação NFE → fila → Serviços Assíncronos)
+>   - Aplicação NFE, ligada por seta dupla à base de dados `NFEs`
+
 Arquitetura de Comunicação – Visão
 
 Contribuinte Secretaria de Fazenda Estadual
@@ -354,13 +385,13 @@ Web Services Transações
 
 HTTPS
 
-Cliente NFe ( ERP ou software específico )
-
 Serviços Síncronos
+
+Cliente NFe ( ERP ou software específico )
 
 Fluxo de Comunicação
 
-Aplicação  NFE
+Aplicação NFE
 
 Serviços Assíncronos
 
@@ -391,7 +422,7 @@ A especificação do documento XML adotada é a recomendação W3C para XML 1.0,
 
 &lt;?xml version="1.0" encoding="UTF-8"?&gt;
 
-| Cada arquivo XML somente poderá ter uma única declaração &lt;?xml version="1. encoding="UTF-8"?&gt;. Nas situações em que um documento XML pode conter outr documentos XML, como ocorre com o documento XML de lote de envio de NF-e, deve- tomar cuidado para que exista uma única declaração no início do lote. 3.2.1.2 Declaração namespace O documento XML deverá ter uma única declaração de namespace no elemento raiz documento com o seguinte padrão: &lt;enviNFe xmlns=”http://www.portalfiscal.inf.br/nfe”&gt; (exemplo para o XML de envio de Lote de NF-e) É vedado o uso de declaração namespace diferente do padrão estabelecido. A declaração do namespace da assinatura digital deverá ser realizada na própria t &lt;Signature&gt;, conforme exemplo abaixo. |  |  |
+| Cada arquivo XML somente poderá ter uma única declaração &lt;?xml version="1.0" encoding="UTF-8"?&gt;. Nas situações em que um documento XML pode conter outros documentos XML, como ocorre com o documento XML de lote de envio de NF-e, deve-se tomar cuidado para que exista uma única declaração no início do lote. 3.2.1.2 Declaração namespace O documento XML deverá ter uma única declaração de namespace no elemento raiz documento com o seguinte padrão: &lt;enviNFe xmlns=”http://www.portalfiscal.inf.br/nfe”&gt; (exemplo para o XML de envio de Lote de NF-e) É vedado o uso de declaração namespace diferente do padrão estabelecido. A declaração do namespace da assinatura digital deverá ser realizada na própria &lt;Signature&gt;, conforme exemplo abaixo. |  |  |
 | --- | --- | --- |
 |  | &lt;?xml version="1.0" encoding="UTF-8"?&gt; |  |
 |  | &lt;enviNFe xmlns="http://www.portalfiscal.inf.br/nfe" versao="1.01"&gt; |  |
@@ -415,6 +446,10 @@ A especificação do documento XML adotada é a recomendação W3C para XML 1.0,
 |  | … |  |
 |  | &lt;/NFe&gt; |  |
 |  | &lt;/enviNFe&gt; |  |
+
+do
+
+tag
 
 3.2.1.3 Otimização na montagem do arquivo
 
@@ -449,7 +484,7 @@ A comunicação será baseada em Web Services disponibilizados pelo Sistema de R
 
 O meio físico de comunicação utilizado será a Internet, com o uso do protocolo SSL versão 3.0, com autenticação mútua, que além de garantir um duto de comunicação seguro na Internet, permite a identificação do servidor e do cliente através de certificados digitais, eliminando a necessidade de identificação do usuário através de nome ou código de usuário e senha.
 
-O modelo de comunicação segue o padrão de Web Services definido pelo WS-I Basic Profile.
+O modelo de comunicação segue o padrão de Web Services definido pelo WS-I Basic
 
 | Profile. A troca de mensagens entre os Web Services do ambiente do Sistema de Recepção da NF- e e o aplicativo da empresa será realizada no padrão SOAP versão 1.2, com troca de mensagens XML no padrão Style/Enconding: Document/Literal. A chamada de diferentes Web Services é realizada com o envio de uma mensagem XML através do parâmetro nfeDadosMsg. A versão do leiaute da mensagem XML contida no parâmetro nfeDadosMsg será informada no elemento versaoDados do tipo string localizado no elemento nfeCabecMsg do SOAP Header. Exemplo de uma mensagem requisição padrão SOAP: |  |  |
 | --- | --- | --- |
@@ -498,7 +533,7 @@ Exemplo de uma mensagem de retorno padrão SOAP:
 | &lt;?xml version="1.0" encoding="utf-8"?&gt; |  |  |
 | 3.2.3 Padrão de Certificado Digital O certificado digital utilizado no Sistema Nota Fiscal eletrônica será emitido por Autoridade Certificadora credenciada pela Infraestrutura de Chaves Públicas Brasileira – ICP-Brasil, tipo A1 ou A3, devendo conter o CNPJ da pessoa jurídica titular do certificado digital no campo otherName OID =2.16.76.1.3.3. Os certificados digitais serão exigidos em 2 (dois) momentos distintos: a) Assinatura de Mensagens: O certificado digital utilizado para essa função deverá conter o CNPJ de um dos estabelecimentos da empresa emissora da NF-e. Por mensagens, entenda-se: o Pedido de Autorização de Uso (Arquivo NF-e), o Pedido de Cancelamento de NF-e, o Pedido de Inutilização de Numeração de NF-e, o Registro de Evento e demais arquivos XML que necessitem de assinatura. O certificado digital deverá ter o “uso da chave” previsto para a função de assinatura digital, respeitando a Política do Certificado. b) Transmissão (durante a transmissão das mensagens entre o servidor do contribuinte e o Portal da Secretaria de Fazenda Estadual): O certificado digital utilizado para identificação do aplicativo |  |  |
 
-da Secretaria de Fazenda Estadual): O certificado digital utilizado para identificação do aplicativo do contribuinte deverá conter o CNPJ do responsável pela transmissão das mensagens, que não será necessariamente o CNPJ da empresa emissora da NF-e, devendo ter a extensão Extended Key Usage com permissão de "Autenticação Cliente".
+do contribuinte deverá conter o CNPJ do responsável pela transmissão das mensagens, que não será necessariamente o CNPJ da empresa emissora da NF-e, devendo ter a extensão Extended Key Usage com permissão de "Autenticação Cliente".
 
 3.2.4 Padrão de Assinatura Digital
 
@@ -539,8 +574,8 @@ Schema XML: xmldsig-core-schema_v1.01.xsd
 | XS07 | Reference | G | XS02 | - | 1-1 |  | Grupo Reference |
 | XS08 | URI | A | XS07 | C | 1-1 |  | Atributo URI da tag Reference |
 | XS10 | Transforms | G | XS07 | - | 1-1 |  | Grupo do algorithm de Transform |
-| XS11 | unique Transf Alg | RC | XS10 | - | 1-1 |  | Regra para o atributo Algorithm do Transform ser |
-|  | _ _ |  |  |  |  |  | único. |
+| XS11 | unique_Transf_Alg | RC | XS10 | - | 1-1 |  | Regra para o atributo Algorithm do Transform ser |
+|  |  |  |  |  |  |  | único. |
 | XS12 | Transform | G | XS10 | - | 2-2 |  | Grupo de Transform |
 | XS13 | Algorithm | A | XS12 | C | 1-1 |  | Atributos válidos Algorithm do Transform: |
 |  |  |  |  |  |  |  | http://www.w3.org/TR/2001/REC-xml-c14n-20010315 |
@@ -555,7 +590,9 @@ Schema XML: xmldsig-core-schema_v1.01.xsd
 | XS19 | KeyInfo | G | XS01 | - | 1-1 |  | Grupo do KeyInfo |
 | XS20 | X509Data | G | XS19 | - | 1-1 |  | Grupo X509 |
 | XS21 | X509Certificate | E | XS20 | C | 1-1 |  | Certificado Digital X509 em Base64 |
-| A assinatura do Contribuinte na NF-e será feita na TAG &lt;infNFe&gt; identificada pelo atributo Id, cujo conteúdo deverá ser um identificador único (chave de acesso) precedido do literal ‘NFe’ para cada NF-e conforme leiaute descrito no Anexo I. O identificador único precedido |  |  |  |  |  |  |  |
+| A assinatura do Contribuinte na NF-e será feita na TAG &lt;infNFe&gt; identificada pelo atributo Id, cujo conteúdo deverá ser um identificador único (chave de acesso) precedido do literal ‘NFe’ para cada NF-e conforme leiaute descrito no Anexo I. O identificador único precedido do literal ‘#NFe’ deverá ser informado no atributo URI da TAG &lt;Reference&gt;. Para as demais |  |  |  |  |  |  |  |
+
+mensagens a serem assinadas, o processo é o mesmo mantendo sempre um identificador único para o atributo Id na TAG a ser assinada. Segue abaixo um exemplo:
 
 |  | &lt;NFe xmlns="http://www.portalfiscal.inf.br/nfe" &gt; |  |
 | --- | --- | --- |
@@ -640,7 +677,9 @@ A tabela a seguir resume os principais padrões de tecnologia utilizados:
 
 3.3 Modelo Operacional
 
-| ode ser síncrona, caso o atendimento da solicitação de serviço seja realizada na mesma onexão, ou assíncrona, quando o processamento do serviço solicitado não é atendido na esma conexão, nesta situação torna-se necessária a realização de mais uma conexão ara a obtenção do resultado do processamento. s solicitações de serviços que exigem processamento intenso serão executadas de forma ssíncrona e as demais solicitações de serviços de forma síncrona. ssim, os serviços da NF-e serão implementados da seguinte forma: Serviço Implementação Recepção de NF-e Assíncrona Inutilização de Numeração de NF-e Síncrona Consulta da situação atual da NF-e Síncrona Consulta do status do serviço Síncrona Consulta cadastro Síncrona Registro de evento Síncrona |  |  |
+A forma de processamento das solicitações de serviços no sistema Nota Fiscal Eletrônica
+
+| pode ser síncrona, caso o atendimento da solicitação de serviço seja realizada na mesma conexão, ou assíncrona, quando o processamento do serviço solicitado não é atendido na mesma conexão, nesta situação torna-se necessária a realização de mais uma conexão para a obtenção do resultado do processamento. As solicitações de serviços que exigem processamento intenso serão executadas de forma assíncrona e as demais solicitações de serviços de forma síncrona. Assim, os serviços da NF-e serão implementados da seguinte forma: |  |  |
 | --- | --- | --- |
 |  | Serviço | Implementação |
 |  | Recepção de NF-e | Assíncrona |
@@ -665,15 +704,67 @@ Manual de Orientação – Contribuinte NF-e
 
 Abaixo, o fluxo simplificado de funcionamento:
 
+<!-- figura 2c7b29fadc9a -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviço de Implementação Síncrona
+>
+> Participantes: **Contribuinte** (Aplicativo Cliente) e **Secretaria de Fazenda Estadual** (Web Service e Processamento de Serviços).
+>
+> 1. Aplicativo Cliente → Web Service: (1) Solicitação de serviço
+> 2. Web Service → Processamento de Serviços: (2) Solicitação de serviço
+> 3. Processamento de Serviços → Web Service: (3) Resultado
+> 4. Web Service → Aplicativo Cliente: (4) Resultado
+
 Serviço de Implementação síncrona
 
-| Contribuinte Secretaria de Fazenda Estadual (1) Solicitação de serviço (2) Solicitação de serviço Processamento Aplicativo Web Service de Serviços Cliente (3) Resultado (4) Resultado |  |  |
+<!-- figura 67420da983e2 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviços de implementação síncrona e assíncrona
+>
+> **Serviço de Implementação síncrona** (Contribuinte | Secretaria de Fazenda Estadual)
+>
+> 1. Aplicativo Cliente → Web Service: (1) Solicitação de serviço.
+> 2. Web Service → Processamento de Serviços: (2) Solicitação de serviço.
+> 3. Processamento de Serviços → Web Service: (3) Resultado.
+> 4. Web Service → Aplicativo Cliente: (4) Resultado.
+>
+> **Serviço de Implementação assíncrona** (Contribuinte | Secretaria de Fazenda Estadual)
+>
+> 1. Envio de Solicitação de Serviços → Web Service "Recebe Solicitação de Serviços": (1) Solicitação de serviço.
+> 2. Web Service → Fila de serviços solicitados: (2) Solicitação de serviço.
+> 3. Web Service → Envio de Solicitação de Serviços: (3) Recibo.
+> 4. (4) Envio de Solicitação → Fila de recibos (no contribuinte).
+> 5. (5) Fila de serviços solicitados → Processamento de Serviços.
+> 6. (6) Processamento de Serviços → Fila de serviços processados.
+> 7. (7) Fila de recibos → Consulta Recibo.
+> 8. Consulta Recibo → Web Service "Consulta recibo": (8) Consulta recibo.
+> 9. Fila de serviços processados → Web Service "Consulta recibo": (9) Resultado processamento.
+> 10. Web Service → Consulta Recibo: (10) Resultado processamento.
+
+| Processamento de Serviços (2) Solicitação de serviço (3) Resultado Contribuinte |  |  |
 | --- | --- | --- |
 |  | Secretaria de Fazenda Estadual |  |
 
-| Aplicativo Cliente | ( | 1) Solicitação de serviço |  | Web Service |
+| Aplicativo Cliente | (1) | Solicitação de serviço |  | Web Service |
 | --- | --- | --- | --- | --- |
 |  |  | (4) Resultado |  |  |
+
+<!-- figura 28dd7fc33070 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Fluxo: Serviço de implementação síncrona (Aplicativo Cliente e Web Service)
+>
+> Participantes: **Contribuinte** (Aplicativo Cliente) e **Secretaria de Fazenda Estadual** (Web Service e Processamento de Serviços).
+>
+> 1. Aplicativo Cliente → Web Service: "(1) Solicitação de serviço".
+> 2. Web Service → Processamento de Serviços: "(2) Solicitação de serviço".
+> 3. Processamento de Serviços → Web Service: "(3) Resultado".
+> 4. Web Service → Aplicativo Cliente: "(4) Resultado".
 
 Etapas do processo ideal:
 
@@ -705,13 +796,13 @@ Fila de serviços solicitados
 
 Envio de Solicitação de Serviços
 
-|  | ) Solicitação de serviç |  |
+|  | Solicitação de serviço |  |
 | --- | --- | --- |
 |  | (3) Recibo |  |
 |  | (8) Consulta recibo |  |
-|  | (10) Resultado processame | nto |
+|  | (10) Resultado processamento |  |
 
-(1) Solicitação de serviço (2) Solicitação de serviço
+(1) (2) Solicitação de serviço
 
 Recebe Solicitação
 
@@ -786,6 +877,17 @@ Para ilustrar como as filas armazenam as informações, observe o diagrama a seg
 
 Estrutura de um item da fila:
 
+<!-- figura 682cda6a3cbe -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Diagrama: Estrutura de um item de fila (área de controle e área de mensagem)
+>
+> | Área | Campos, em ordem |
+> |---|---|
+> | Área de controle | CNPJ do Transmissor; Número do Recibo; data e hora recebimento |
+> | Área de mensagem | XML de Cabeçalho; XML de Dados |
+
 |  | CNPJ do Transmissor | Número do Recibo | data e hora recebimento | XML de Cabeçalho | XML de Dados |
 | --- | --- | --- | --- | --- | --- |
 
@@ -810,22 +912,60 @@ Para processar as mensagens de solicitações de serviços, a aplicação da NF-
 
 A fila de saída terá a mesma estrutura da fila de entrada, a única diferença será no conteúdo do detalhe da mensagem que contém o resultado do processamento da solicitação de serviço em formato XML.
 
-| ensagem e o momento de armazenamento do resultado do processamento da solicitação e serviço na fila de saída. ota: O termo fila é utilizado apenas para designar um repositório de recibos mitidos. A implementação da fila poderá ser feita através de Banco de Dados ou ualquer outra forma, sendo transparente ao contribuinte que realizará a consulta do rocessamento efetuado (processos assíncronos). 4 Padrão de Mensagens dos Web Services s chamadas dos Web Services disponibilizados pelos Web Service da NF-e e os spectivos resultados do processamento são realizadas através das mensagens com o eguinte padrão: Padrão de Mensagem de chamada/retorno de Web Service |  |  |
+O tempo médio de resposta que mede a performance do serviço de processamento dos lotes é calculado com base no tempo decorrido entre o momento de recebimento da
+
+| mensagem e o momento de armazenamento do resultado do processamento da solicitação serviço na fila de saída. Nota: O termo fila é utilizado apenas para designar um repositório de recibos emitidos. A implementação da fila poderá ser feita através de Banco de Dados ou qualquer outra forma, sendo transparente ao contribuinte que realizará a consulta do processamento efetuado (processos assíncronos). 3.4 Padrão de Mensagens dos Web Services chamadas dos Web Services disponibilizados pelos Web Service da NF-e e os respectivos resultados do processamento são realizadas através das mensagens com o seguinte padrão: Padrão de Mensagem de chamada/retorno de Web Service |  |  |
 | --- | --- | --- |
 | versaoDados |  | Estrutura XML definida na documentação do Web Service |
 | Elemento nfeCabecMsg (SOAP Header) Área de dados (SOAP Body) |  |  |
 
- versaoDados: versão do leiaute da estrutura XML informado na área de dados.  Área de Dados estrutura XML variável definida na documentação do Web Service acessado.
+de
 
-|  |  | acessado. 4.1 Informação de Controle e Área identificação da versão da mensage ravés do campo versaoDados inform |  |
+As
+
+<!-- figura a5f925c42f06 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão de Mensagem de chamada/retorno de Web Service (NF-e)
+>
+> A mensagem é uma faixa com dois blocos, lado a lado:
+>
+> | Parte da mensagem | Conteúdo do bloco |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do Web Service |
+
+<!-- figura de22603c32b5 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Diagrama: Padrão da mensagem de chamada e retorno do Web Service
+>
+> Barra única com dois blocos, da esquerda para a direita:
+>
+> | Parte da mensagem | Conteúdo |
+> |---|---|
+> | Elemento `nfeCabecMsg` (SOAP Header) | `versaoDados` |
+> | Área de dados (SOAP Body) | Estrutura XML definida na documentação do *Web Service* |
+
+ versaoDados: versão do leiaute da estrutura XML informado na área de dados.  Área de Dados estrutura XML variável definida na documentação do Web Service
+
+|  |  | acessado. 3.4.1 Informação de Controle e Área identificação da versão da mensagem através do campo versaoDados informado |  |
 | --- | --- | --- | --- |
 |  |  | &lt;soap12:Header&gt; |  |
-|  |  | &lt;nfeCabecMsg xmlns="http://www.po | rtalfiscal.inf.br/nfe/wsdl/NFeRecepcao"&gt; |
-|  |  | &lt;versaoDados&gt;string&lt;/versaoDad | os&gt; |
+|  |  | &lt;nfeCabecMsg | xmlns="http://www.portalfiscal.inf.br/nfe/wsdl/NFeRecepcao"&gt; |
+|  |  | &lt;versaoDados&gt;string&lt;/versaoDados&gt; |  |
 |  |  | &lt;cUF&gt;string&lt;/cUF&gt; |  |
 |  |  | &lt;/nfeCabecMsg&gt; |  |
 |  |  | &lt;/soap12:Header&gt; |  |
-|  |  | informação armazenada na área de iaute definido na documentação do W |  |
+|  |  | informação armazenada na área de leiaute definido na documentação do Web |  |
+
+de Dados das Mensagens
+
+A XML submetida ao Web Service será realizada no elemento nfeCabecMsg do SOAP Header:
+
+A dados é um documento XML que deve atender o Service acessado:
 
 |  | &lt;soap12:Body&gt; |
 | --- | --- |
@@ -866,7 +1006,9 @@ A identificação da versão dos Schemas será realizada com o acréscimo do nú
 
 enviNFe_v1.03.xsd (Schema XML de Envio de NF-e, versão 1.03); leiauteNFe_v10.15.xsd (Schema XML dos tipos básicos da NF-e, versão 10.15).
 
-| complexos que estão definidos em outros Schemas XML (ex.: tiposBasico v1.00.xsd, etc.) _ nestes casos, a modificação de versão do Schema básico será repercutida no Schem principal. Por exemplo, o tipo numérico de 15 posições com 2 decimais é definido no Schem tiposBasico v1.00.xsd, caso ocorra alguma modificação na definição deste tipo, todos o _ Schemas que utilizam este tipo básico devem ter a sua versão atualizada e as declaraçõe “import” ou “include” devem ser atualizadas com o nome do Schema básico atualizado. |  |  |
+A maioria dos Schemas XML da NF-e utilizam as definições de tipos básicos ou tipos
+
+| complexos que estão definidos em outros Schemas XML (ex.: tiposBasico_v1.00.xsd, etc.), nestes casos, a modificação de versão do Schema básico será repercutida no Schema principal. Por exemplo, o tipo numérico de 15 posições com 2 decimais é definido no Schema tiposBasico_v1.00.xsd, caso ocorra alguma modificação na definição deste tipo, todos os Schemas que utilizam este tipo básico devem ter a sua versão atualizada e as declarações “import” ou “include” devem ser atualizadas com o nome do Schema básico atualizado. |  |  |
 | --- | --- | --- |
 |  | Exemplo de Schema XML |  |
 |  | &lt;?xml version="1.0" encoding="UTF-8"?&gt; |  |
@@ -876,14 +1018,14 @@ enviNFe_v1.03.xsd (Schema XML de Envio de NF-e, versão 1.03); leiauteNFe_v10.15
 |  | targetNamespace="http://www.portalfiscal.inf.br/nfe" |  |
 |  | elementFormDefault="qualified" attributeFormDefault="unqualified"&gt; |  |
 |  | &lt;xs:import namespace="http://www.w3.org/2000/09/xmldsig#" schemaLocation="xmldsig- |  |
-|  | core-schema v1.01.xsd"/&gt; |  |
-|  | _ &lt;xs:include schemaLocation="tiposBasico v1.00.xsd"/&gt; |  |
-|  | _ &lt;xs:element name="NFe"&gt; |  |
+|  | core-schema_v1.01.xsd"/&gt; |  |
+|  | &lt;xs:include schemaLocation="tiposBasico_v1.00.xsd"/&gt; |  |
+|  | &lt;xs:element name="NFe"&gt; |  |
 |  | &lt;xs:annotation&gt; |  |
 |  | &lt;xs:documentation&gt;Nota Fiscal Eletrônica&lt;/xs:documentation&gt; |  |
 |  | &lt;/xs:annotation&gt; |  |
 
-core-schema_v1.01.xsd"/&gt; &lt;xs:include schemaLocation="tiposBasico_v1.00.xsd"/&gt; &lt;xs:element name="NFe"&gt; &lt;xs:annotation&gt; &lt;xs:documentation&gt;Nota Fiscal Eletrônica&lt;/xs:documentation&gt; &lt;/xs:annotation&gt;  As modificações de leiaute das mensagens dos Web Services podem ser causadas por necessidades técnicas ou em razão da modificação de alguma legislação. As modificações decorrentes de alteração da legislação deverão ser implementadas nos prazos previstos no ato normativo que introduziu a alteração. As modificações de ordem técnica serão
+As modificações de leiaute das mensagens dos Web Services podem ser causadas por necessidades técnicas ou em razão da modificação de alguma legislação. As modificações decorrentes de alteração da legislação deverão ser implementadas nos prazos previstos no ato normativo que introduziu a alteração. As modificações de ordem técnica serão
 
 Pág. 25 / 311
 
@@ -912,15 +1054,15 @@ Para identificar quais os schemas que sofreram alteração em um determinado pac
 
 Exemplificando:
 
-| PACOTE | PL 001.ZIP _ | PL 002.ZIP _ |
+| PACOTE | PL_001.ZIP | PL_002.ZIP |
 | --- | --- | --- |
 | DATA LIBERAÇÃO | 01/04/2006 | 01/06/2006 |
-| SCHEMAS | enviNFe v1.00.xsd | enviNFe v1.30.xsd |
-|  | _ inutNFe v1.00.xsd | _ inutNFe v1.00.xsd |
-|  | _ cancNFe v1.00.xsd | _ cancNFe v1.00.xsd |
-|  | _ tiposBasico v1.00.xsd | _ tiposBasico v1.01.xsd |
+| SCHEMAS | enviNFe_v1.00.xsd | enviNFe_v1.30.xsd |
+|  | inutNFe_v1.00.xsd | inutNFe_v1.00.xsd |
+|  | cancNFe_v1.00.xsd | cancNFe_v1.00.xsd |
+|  | tiposBasico_v1.00.xsd | tiposBasico_v1.01.xsd |
 
-DATA LIBERAÇÃO 01/04/2006 01/06/2006 SCHEMAS enviNFe_v1.00.xsd enviNFe_v1.30.xsd inutNFe_v1.00.xsd inutNFe_v1.00.xsd cancNFe_v1.00.xsd cancNFe_v1.00.xsd tiposBasico_v1.00.xsd tiposBasico_v1.01.xsd  Para as atualizações de versões que decorrem de correção de regra de validação, modificação da obrigatoriedade de campo, etc., que não modificam a estrutura do Schema através da inclusão ou exclusão de campos, serão liberados novos pacotes de liberação sem a atualização do número do pacote. Nestas situações os pacotes mais recentes serão identificados com o acréscimo de letras minúscula do alfabeto, como por exemplo: PL_002a.ZIP, indicando que se trata da primeira versão corrigida do PL_002.ZIP.
+Para as atualizações de versões que decorrem de correção de regra de validação, modificação da obrigatoriedade de campo, etc., que não modificam a estrutura do Schema através da inclusão ou exclusão de campos, serão liberados novos pacotes de liberação sem a atualização do número do pacote. Nestas situações os pacotes mais recentes serão identificados com o acréscimo de letras minúscula do alfabeto, como por exemplo: PL_002a.ZIP, indicando que se trata da primeira versão corrigida do PL_002.ZIP.
 
 3.5.2 Controle de Versão
 
@@ -995,9 +1137,37 @@ Manual de Orientação – Contribuinte NF-e
 
 4.1 Web Service – NfeAutorizacao
 
+<!-- figura cf8e5903464b -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Fluxo: Lote de NF-e (NfeAutorizacao)
+>
+> Participantes: **Contribuinte** (Cliente NFe) e **Secretaria de Fazenda Estadual**.
+>
+> 1. Cliente NFe → Web Service **NfeAutorizacao**, método `nfeAutorizacaoLote`: Envio do lote de NF-e
+> 2. Web Service → Cliente NFe: Recibo
+> 3. Web Service → Filas de Entrada: `msgs`
+> 4. Filas de Entrada → Aplicação NF-e, bloco Processamento: `Proc.`
+>
+> **Função**: serviço destinado à recepção de mensagens de lote de NF-e.
+
+<!-- figura 764029571ed3 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Fluxo: Lote de NF-e (NfeAutorizacao)
+>
+> Participantes: **Contribuinte** (Cliente NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeAutorizacao`, método `nfeAutorizacaoLote`, Filas de Entrada e Aplicação NF-e, com o bloco "Processamento").
+>
+> 1. Cliente NFe → Web Service `NfeAutorizacao`, método `nfeAutorizacaoLote`: Envio do lote de NF-e
+> 2. Web Service → Cliente NFe: Recibo
+> 3. Web Service → Filas de Entrada: `msgs` (com um documento)
+> 4. Filas de Entrada → Aplicação NF-e, bloco "Processamento": `Proc.`
+
 Lote de NF -e
 
-| Contribuinte Secretaria de Fazenda Estadual Web Service: NfeAutorizacao Filas de Entrada. Envio do lote de NF- e nfeAutorizacaoLote msgs Proc. Processamento Cliente NFe Aplicação NF -e Recibo Função: serviço destinado à recepção de mensagens de lote de NF-e. Processo: assíncrono. Método: nfeAutorizacaoLote 4.1.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com as notas fiscais enviadas. Schema XML: enviNFe v2.00.xsd _ |  |  |  |  |  |  |  |
+| Função: serviço destinado à recepção de mensagens de lote de NF-e. Processo: assíncrono. Método: nfeAutorizacaoLote 4.1.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com as notas fiscais enviadas. Schema XML: enviNFe_v2.00.xsd Contribuinte Cliente NFe Secretaria de Fazenda Estadual Aplicação NF -e Filas de Entrada. nfeAutorizacaoLote Web Service: NfeAutorizacao msgs Proc. |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | AP01 | enviNFe | Raiz | - | - | - | - | TAG raiz |
@@ -1006,12 +1176,20 @@ Lote de NF -e
 | AP03a | indSinc | E | AP01 | N | 1-1 | 1 | 0=Não. 1=Empresa solicita processamento síncrono do Lote de NF-e (sem a geração de Recibo para consulta futura); Nota: O processamento síncrono do Lote corresponde a entrega da resposta do processamento das NF-e do Lote, sem a geração de um Recibo de Lote para consulta futura. A resposta de forma síncrona pela SEFAZ Autorizadora só ocorrerá se: - a empresa solicitar e constar unicamente uma NF- e no Lote; - a SEFAZ Autorizadora implementar o processamento síncrono para a resposta do Lote de NF-e. |
 | AP04 | NFe | G | AP01 | xml | 1-50 | - | Conjunto de NF-e transmitidas (máximo de 50 NF- e), seguindo definição do Anexo I - Leiaute da NF-e. |
 
-|  | Envio do lote de NF-e |
+|  | Envio do lote de NF - e |
 | --- | --- |
 |  | Recibo |
 
 |  | Processamento |
 | --- | --- |
+
+<!-- figura d3aa0b6c33e9 -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Fluxo: Processamento do lote (fragmento)
+>
+> Recorte pequeno e parcial: seta "Proc." apontando para o bloco "Processamento", dentro da Aplicação NF[-e, cortado].
 
 4.1.2 Leiaute Mensagem de Retorno
 
@@ -1240,20 +1418,35 @@ Manual de Orientação – Contribuinte NF-e
 
 Consulta Processamento de Lote de NF-e
 
+<!-- figura 1a74ef62f12c -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Processamento de Lote de NF-e (NfeRetRecepcao)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeRetRecepcao`, método `nfeRetRecepcao`, e Aplicação NF-e, com o bloco "Consulta Processamento").
+>
+> 1. Client NFe → Web Service `NfeRetRecepcao`, método `nfeRetRecepcao`: Consulta Lote de Nota Fiscal
+> 2. Web Service → Aplicação NF-e, bloco "Consulta Processamento": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Secretaria de Fazenda Estadual
 
 Contribuinte
 
 Web Service: NfeRetRecepcao
 
-| P | Consulta rocessamento |
+|  | Consulta Processamento |
 | --- | --- |
 
 Proc. nfeRetRecepcao
 
 Consulta Lote de Nota Fiscal
 
-Aplicação  NF-e
+Ret
+
+Aplicação NF-e
 
 Client NFe
 
@@ -1273,15 +1466,14 @@ Entrada: Estrutura XML contendo o número do recibo que identifica a mensagem de
 
 Schema XML: consReciNFe_v2.00.xsd
 
-| _ |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | BP01 | consReciNFe | Raiz | - |  | - | - | TAG raiz |
 | BP02 | versao | A | BP01 | N | 1-1 | 1-2v2 | Versão do leiaute |
 | BP03 | tpAmb | E | BP01 | N | 1-1 | 1 | Identificação do Ambiente: |
 |  |  |  |  |  |  |  | 1 – Produção/2 – Homologação |
 | BP04 | nRec | E | BP01 | N | 1-1 | 15 | Número do Recibo Número gerado pelo Portal da Secretaria de Fazenda Estadual (vide item 5.5). |
-| 4.2.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com o resultado do processamento da mensagem de envio de lote de NF-e. Schema XML: retConsReciNFe v2.00.xsd |  |  |  |  |  |  |  |
+| 4.2.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com o resultado do processamento da mensagem de envio de lote de NF-e. Schema XML: retConsReciNFe_v2.00.xsd |  |  |  |  |  |  |  |
 
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1346,7 +1538,7 @@ Manual de Orientação – Contribuinte NF-e
 | PR11 |  | cStat | E | PR03 | N | 1-1 | 3 | Código do status da resposta para a NF-e (vide item 5.2). |  |  |  |
 | PR12 |  | xMotivo | E | PR03 | C | 1-1 | 1-255 | Descrição literal do status da resposta para a NF-e. |  |  |  |
 | PR13 |  | Signature | G | PR01 | xml | 0-1 | - | Assinatura XML do grupo identificado pelo atributo “Id” A decisão de assinar a mensagem fica a critério da UF interessada. |  |  |  |
-| 4.2.3 Descrição do Processo de Web Service Este método oferece a consulta do resultado do processamento de um lote de NF-e. O aplicativo do Contribuinte deve ser construído de forma a aguardar um tempo mínimo de 15 segundos entre o envio do Lote de NF-e para processamento e a consulta do resultado deste processamento, evitando a obtenção desnecessária do status de erro 105 - "Lote em Processamento". 4.2.4 Validação do Certificado de Transmissão Validação do Certificado Digital do Transmissor (protocolo SSL) # Regra de Validação Crítica Msg Efeito A01 Certificado de Transmissor Inválido: Obrig. 280 Rej. - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" A02 Validade do Certificado (data início e data fim) Obrig. 281 Rej. A03 Verifica a Cadeia de Certificação: Obrig. 283 Rej. - Certificado da AC emissora não cadastrado na SEFAZ - Certificado de AC revogado - Certificado não assinado pela AC emissora do Certificado A04 LCR do Certificado de Transmissor Obrig. 286 Rej. - Falta o endereço da LCR (CRL DistributionPoint) - LCR indisponível - LCR inválida A05 Certificado do Transmissor revogado Obrig. 284 Rej. A06 Certificado Raiz difere da "ICP-Brasil" Obrig. 285 Rej. A07 Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3) Obrig. 282 Rej. |  |  |  |  |  |  |  |  |  |  |  |
+| 4.2.3 Descrição do Processo de Web Service Este método oferece a consulta do resultado do processamento de um lote de NF-e. O aplicativo do Contribuinte deve ser construído de forma a aguardar um tempo mínimo de 15 segundos entre o envio do Lote de NF-e para processamento e a consulta do resultado deste processamento, evitando a obtenção desnecessária do status de erro 105 - "Lote em Processamento". 4.2.4 Validação do Certificado de Transmissão |  |  |  |  |  |  |  |  |  |  |  |
 | Validação do Certificado Digital do Transmissor (protocolo SSL) |  |  |  |  |  |  |  |  |  |  |  |
 | # | Regra de Validação |  |  |  |  |  |  |  | Crítica | Msg | Efeito |
 | A01 | Certificado de Transmissor Inválido: - Certificado de Transmissor inexistente na mensagem - Versão difere "3" - Se informado, Basic Constraint deve ser true (não pode ser Certificado de AC) - KeyUsage não define "Autenticação Cliente" |  |  |  |  |  |  |  | Obrig. | 280 | Rej. |
@@ -1377,7 +1569,7 @@ Manual de Orientação – Contribuinte NF-e
 | B02 | XML de Dados Mal Formado | Facult. | 243 | Rej. |
 | B03 | Verifica se o Serviço está Paralisado Momentaneamente | Obrig. | 108 | Rej. |
 | B04 | Verifica se o Serviço está Paralisado sem Previsão | Obrig. | 109 | Rej. |
-| A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de ede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser mplementado por aplicativo teremos a devolução da mensagem de erro 214. As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado. 4.2.6 Validação das informações de controle da chamada ao Web Service |  |  |  |  |
+| A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214. As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado. 4.2.6 Validação das informações de controle da chamada ao Web Service |  |  |  |  |
 | Validação das informações de controle da chamada ao Web Service |  |  |  |  |
 | # | Regra de Validação | Aplic. | Msg | Efeito |
 | C01 | Elemento nfeCabecMsg inexistente no SOAP Header | Facult. | 242 | Rej. |
@@ -1420,7 +1612,9 @@ A ocorrência de qualquer erro na validação da área de cabeçalho da mensagem
 | D01e | Verifica a existência de caracteres de edição no início ou fim da mensagem ou entre as tags | Facul. | 588 | Rej. |
 | D02 | Verifica o uso de prefixo no namespace | Obrig. | 404 | Rej. |
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. |
-| As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno nformar a divergência entre a versão informada no SOAP Header e a versão da mensagem |  |  |  |  |
+| As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem |  |  |  |  |
+
+XML.
 
 4.2.7.2 Validação das Regras de Negócio da Consulta Recibo
 
@@ -1469,6 +1663,19 @@ Manual de Orientação – Contribuinte NF-e
 
 4.3 Web Service – RecepcaoEvento – Cancelamento
 
+<!-- figura f23cf197bfad -->
+
+> **[Figura, página 41, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Registro de Eventos, envio de evento pelo Emissor NF-e (RecepcaoEvento)
+>
+> Participantes: **Emissor NF-e** (Cliente SRE) e **WS da Fazenda** (Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`, e Aplicação SRE, com o bloco "Recepção").
+>
+> 1. Cliente SRE → Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`: Envio de Evento da NF-e
+> 2. Web Service → Aplicação SRE, bloco "Recepção": `Proc.` (com um documento de entrada)
+> 3. Aplicação SRE → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente SRE: Retorno
+
 Sistema de Registro de Eventos
 
 Emissor NF-e
@@ -1477,13 +1684,11 @@ WS da Fazenda
 
 Web Service : RecepcaoEvento
 
-|  | Envio de Evento da NF- |  |
+|  | Envio de Evento da NF-e |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 Proc.
-
-Recepção Envio de Evento da NF-e
 
 |  | Recepção |
 | --- | --- |
@@ -1514,9 +1719,8 @@ Entrada: Estrutura XML com o Evento
 
 Schema XML: envEventoCancNFe_v9.99.xsd
 
-| _ |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | HP01 | envEvento | Raiz | - | - | - | - | TAG raiz |
 | HP02 | versao | A | HP01 | N | 1-1 | 2v2 | Versão do leiaute |
 | HP03 | idLote | E | HP01 | N | 1-1 | 1-15 | Identificador de controle do Lote de envio do Evento. Número sequencial autoincremental único para identificação do Lote. A responsabilidade de gerar e controlar é exclusiva do autor do evento. O Web Service não faz qualquer uso deste identificador. |
@@ -1558,9 +1762,8 @@ Retorno: Estrutura XML com a mensagem do resultado da transmissão.
 
 Schema XML: retEnvEventoCancNFe _v9.99.xsd
 
-| _ |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | HR01 | retEnvEvento | Rai | - | - | - | - | TAG raiz do Resultado do Envio do Evento |
 |  |  | z |  |  |  |  |  |
 | HR02 | versao | A | HR01 | N | 1-1 | 2v2 | Versão do leiaute |
@@ -1695,7 +1898,7 @@ A validação de forma da área de dados da mensagem é realizada com a aplicaç
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. |
 | As validações D01d, D01e e D01f são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML. A validação do Schema XML é realizada em toda mensagem de entrada, mas como existe uma parte da mensagem que é variável pode ocorrer erro de falha de Schema XML da parte |  |  |  |  |
 
-A validação do Schema XML é realizada em toda mensagem de entrada, mas como existe uma parte da mensagem que é variável pode ocorrer erro de falha de Schema XML da parte específica da mensagem que será identificado posteriormente.  b) Extração dos eventos do lote e validação do Schema XML do evento
+específica da mensagem que será identificado posteriormente.
 
 | b) Extração dos eventos do lote e validação do Schema XML do evento A aplicação deve extrair os eventos do lote para tratar individualmente os eventos, a princípio não existe necessidade de que todos os eventos sejam do mesmo tipo. A escolha do Schema XML aplicável para o evento é realizado com base no tipo do evento tpEvento combinado com a verEvento, assim, a aplicação deve manter um controle dos tpEvento válidos e as verEvento em vigência e o respectivo Schema XML. |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1765,7 +1968,7 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
-| Validação do Registro de Eventos – Regras de Negócios – parte Geral # Regra de Validação Aplic. Msg Efeito G06 Acesso BD NFE (Chave: CNPJ Emitente, Modelo, Série e Número): Obrig. 494 Rej. - Chave Acesso inexistente para o tpEvento que exige a existência da NF-e Obs.: Caso exista uma NF-e no banco de dados com Chave de Acesso divergente, opcionalmente, deve-se concatenar a Chave de Acesso existente na descrição do erro, caso o CNPJ do Autor do evento seja o mesmo CNPJ da Chave de Acesso. G07 Acesso BD de Eventos: Obrig. 573 Rej. - Verificar duplicidade do evento (tpEvento + chNFe + nSeqEvento) G08 Se evento do emissor verificar se CNPJ do Autor diferente do CNPJ da Chave de Obrig. 574 Rej. Acesso da NF-e G11 Data do evento não pode ser menor que a data de emissão da NF-e, se existir Obrig. 577 Rej. G12 Data do evento não pode ser maior que a data de processamento (aceitar uma Obrig. 578 Rej. tolerância de até 5 minutos) G13 Data do evento não pode ser menor que a data de autorização para NF-e não Obrig. 579 Rej. emitida em contingência se a NF-e existir. 4.3.8 Regras de validação específica do evento Cancelamento de NF-e | Validação do Registro de Eventos – Regras de Negócios – parte Geral |  |  |  |  |
+| 4.3.8 Regras de validação específica do evento Cancelamento de NF-e | Validação do Registro de Eventos – Regras de Negócios – parte Geral |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | # | Regra de Validação | Aplic. | Msg | Efeito |
 |  | G06 | Acesso BD NFE (Chave: CNPJ Emitente, Modelo, Série e Número): - Chave Acesso inexistente para o tpEvento que exige a existência da NF-e Obs.: Caso exista uma NF-e no banco de dados com Chave de Acesso divergente, opcionalmente, deve-se concatenar a Chave de Acesso existente na descrição do erro, caso o CNPJ do Autor do evento seja o mesmo CNPJ da Chave de Acesso. | Obrig. | 494 | Rej. |
@@ -1804,11 +2007,11 @@ Manual de Orientação – Contribuinte NF-e
 | # | Regra de Validação | Aplic. | Msg | Efeito |
 | GA14 | *Evento Manifesto Eletrônico de Documentos Fiscais (Manifesto de Carga) (*2) - Existe evento “610610 - MDF-e Autorizado” para a NF-e Exceção: Uma NF-e pode participar de diferentes MDF-e. Permitir o Cancelamento da NF-e se todos os eventos de “MDF-e Autorizado” tiverem o correspondente evento “610611 - MDF-e Cancelado”. | Obrig. | 690 | Rej. |
 | GA15 | *Evento Registro de Passagem NF-e RFID (*3) - Existe evento “610550 - Registro Passagem NF-e RFID” para a NF-e | Obrig. | 219 | Rej. |
-| 4.3.9 Final do Processamento do Lote O processamento do lote pode resultar em:  Rejeição do Lote – por algum problema que comprometa o processamento do lote;  Processamento do Lote – o lote foi processado (cStat=128), a validação de cada evento do lote poderá resultar em: o Rejeição – o Evento será descartado, com retorno do código do status do motivo da rejeição; o Recebido pelo Sistema de Registro de Eventos, com vinculação do evento na NF-e, o Evento será armazenado no repositório do Sistema de Registro de Eventos com a vinculação do Evento à respectiva NF-e (cStat=135); o Recebido pelo Sistema de Registro de Eventos – vinculação do evento à respectiva NF-e prejudicada – o Evento será armazenado no repositório do Sistema de Registro de Eventos, a vinculação do evento à respectiva NF-e fica prejudicada face à inexistência da NF-e no momento do recebimento do Evento (cStat=136); A UF que recepcionar o Evento deve enviá-lo para o Sistema de Compartilhamento do AN – |  |  |  |  |
+| 4.3.9 Final do Processamento do Lote O processamento do lote pode resultar em:  Rejeição do Lote – por algum problema que comprometa o processamento do lote;  Processamento do Lote – o lote foi processado (cStat=128), a validação de cada evento do lote poderá resultar em: o Rejeição – o Evento será descartado, com retorno do código do status do motivo da rejeição; o Recebido pelo Sistema de Registro de Eventos, com vinculação do evento na NF-e, o Evento será armazenado no repositório do Sistema de Registro de Eventos com a vinculação do Evento à respectiva NF-e (cStat=135); o Recebido pelo Sistema de Registro de Eventos – vinculação do evento à respectiva NF-e prejudicada – o Evento será armazenado no repositório do Sistema de Registro de Eventos, a vinculação do evento à respectiva NF-e fica prejudicada face à inexistência da NF-e no momento do recebimento do Evento (cStat=136); A UF que recepcionar o Evento deve enviá-lo para o Sistema de Compartilhamento do AN – Ambiente Nacional – para que o Evento seja distribuído para todos os interessados. |  |  |  |  |
 
-A SEFAZ autorizadora poderá aceitar o cancelamento fora de prazo, mantendo um código de retorno diferente para estes casos.
+A SEFAZ autorizadora poderá aceitar o cancelamento fora de prazo, mantendo um código
 
-| Nota: Para o Web Service de Evento, no caso do Evento de Cancelamento ter sido recebido fora de prazo, deverá ser utilizado o Status “155-Cancelamento homologado fora de prazo”. 4.3.10 Armazenamento e Disponibilização do Evento de Cancelamento O arquivo digital do Evento de Cancelamento, com a respectiva informação do Registro de Evento da SEFAZ, deve ser mantido pelo emissor e disponibilizado para o destinatário, na forma que segue: Schema XML: procEventoNFe v99.99.xsd _ |  |  |  |  |  |  |  |  |
+| de retorno diferente para estes casos. Nota: Para o Web Service de Evento, no caso do Evento de Cancelamento ter sido recebido fora de prazo, deverá ser utilizado o Status “155-Cancelamento homologado fora de prazo”. 4.3.10 Armazenamento e Disponibilização do Evento de Cancelamento O arquivo digital do Evento de Cancelamento, com a respectiva informação do Registro de Evento da SEFAZ, deve ser mantido pelo emissor e disponibilizado para o destinatário, na forma que segue: Schema XML: procEventoNFe_v99.99.xsd |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Dec. | Descrição/Observação |
 | ZR01 | procEventoNFe | Raiz | - | - | - | - | - | TAG raiz |
@@ -1831,7 +2034,20 @@ Manual de Orientação – Contribuinte NF-e
 
 Inutilização de numeração de NF-e
 
-| Contribuinte Secretaria de Fazenda Estadual Web Service: NfeInutilizacao Proc. Inutilização de Numeração nfeInutilizacaoNF InInuutilt izliazçaãcoa o Ret Client NFe Retorno Aplicação NF-e Função: serviço destinado ao atendimento de solicitações de inutilização de numeração. Processo: síncrono. Método: nfeInutilizacaoNF2 4.4.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML contendo a mensagem de solicitação de inutilização. Schema XML: inutNFe v2.00.xsd _ |  |  |  |  |  |  |  |
+<!-- figura e662dc5e40a4 -->
+
+> **[Figura, página 49, descrita em texto a partir da imagem]**
+>
+> Fluxo: Inutilização de Numeração (NfeInutilizacao)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeInutilizacao`, método `nfeInutilizacaoNF`, e Aplicação NF-e, com o bloco "Inutilização").
+>
+> 1. Client NFe → Web Service `NfeInutilizacao`, método `nfeInutilizacaoNF`: Inutilização de Numeração
+> 2. Web Service → Aplicação NF-e, bloco "Inutilização": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
+| Função: serviço destinado ao atendimento de solicitações de inutilização de numeração. Processo: síncrono. Método: nfeInutilizacaoNF2 4.4.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML contendo a mensagem de solicitação de inutilização. Schema XML: inutNFe_v2.00.xsd Ret Contribuinte Client NFe Secretaria de Fazenda Estadual Aplicação NF-e nfeInutilizacaoNF Web Service: NfeInutilizacao Proc. |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | DP01 | inutNFe | Raiz | - | - | - | - | TAG raiz |
@@ -1852,13 +2068,12 @@ Inutilização de numeração de NF-e
 | DP14 | xJust | E | DP03 | C | 1-1 | 15-255 | Informar a justificativa do pedido de inutilização |
 | DP15 | Signature | G | DP01 | xml | 1-1 | - | Assinatura XML do grupo identificado pelo atributo “Id” |
 
-|  | Inutilização de Numeraç |  |
+|  | Inutilização de Numeração |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
-|  | InInuutilt izliazçaãcoa o |
+|  | Inutilizacao Inutilização |
 | --- | --- |
-|  | InInuutilt izliazçaãcoa o |
 
 Pág. 49 / 311
 
@@ -2063,6 +2278,19 @@ Manual de Orientação – Contribuinte NF-e
 
 Consulta situação atual da NF-e
 
+<!-- figura 4dc55dcac7d4 -->
+
+> **[Figura, página 55, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta NF-e (NfeConsulta)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeConsulta`, método `nfeConsultaNF`, e Aplicação NF-e, com o bloco "Consulta NF-e").
+>
+> 1. Client NFe → Web Service `NfeConsulta`, método `nfeConsultaNF`: Consulta NF-e
+> 2. Web Service → Aplicação NF-e, bloco "Consulta NF-e": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
 Contribuinte
 
 Secretaria de Fazenda Estadual
@@ -2078,15 +2306,13 @@ Proc.
 |  | Consulta NF-e |
 | --- | --- |
 
-Consulta NF-e Consulta NF-e
-
 nfeConsultaNF
 
 Ret
 
 Client NFe
 
-Aplicação  NF-e
+Aplicação NF-e
 
 Função: serviço destinado ao atendimento de solicitações de consulta da situação atual da NF-e na Base de Dados do Portal da Secretaria de Fazenda Estadual.
 
@@ -2100,9 +2326,9 @@ Entrada: Estrutura XML contendo a chave de acesso da NF-e.
 
 A versão 2.00 do Web Service será oferecida enquanto a CC-e - Carta de Correção eletrônica - não for obrigatória.
 
-A versão 2.01 do Web Service que possibilita a consulta dos eventos deve ser disponibilizada pelas SEFAZ que oferecem a CC-e - Carta de Correção eletrônica.
+A versão 2.01 do Web Service que possibilita a consulta dos eventos deve ser
 
-| Schema XML: consSitNFe v2.01.xsd (versão 2.01) _ |  |  |  |  |  |  |  |
+| disponibilizada pelas SEFAZ que oferecem a CC-e - Carta de Correção eletrônica. Schema XML: consSitNFe_v2.01.xsd (versão 2.01) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | EP01 | consSitNFe | Raiz | - | - | - | - | TAG raiz |
@@ -2111,6 +2337,7 @@ A versão 2.01 do Web Service que possibilita a consulta dos eventos deve ser di
 |  |  |  |  |  |  |  | 1 – Produção/2 - Homologação |
 | EP04 | xServ | E | EP01 | C | 1-1 | 9 | Serviço solicitado ‘CONSULTAR’ |
 | EP05 | chNFe | E | EP01 | N | 1-1 | 44 | Chave de Acesso da NF-e. |
+| 4.5.2 Leiaute Mensagem de Retorno |  |  |  |  |  |  |  |
 
 Retorno: Estrutura XML contendo a mensagem do resultado da consulta de protocolo:
 
@@ -2148,7 +2375,7 @@ Manual de Orientação – Contribuinte NF-e
 | ER10 | procEventoNFe | G | ER01 | xml | 0-N | - | Informação do evento e respectivo Protocolo de registro de Evento |
 | 4.5.3 Descrição do Processo de Web Service |  |  |  |  |  |  |  |
 
-Este método será responsável por receber as solicitações referentes à consulta de situação de notas fiscais eletrônicas enviadas para as Secretarias de Fazendas Estaduais. Seu acesso é permitido apenas pela chave única de identificação da nota fiscal.
+Este método será responsável por receber as solicitações referentes à consulta de situação de notas fiscais eletrônicas enviadas para as Secretarias de Fazendas Estaduais. Seu
 
 | acesso é permitido apenas pela chave única de identificação da nota fiscal. O aplicativo do contribuinte envia a solicitação para o Web Service da Secretaria de Fazenda Estadual. Ao receber a solicitação a aplicação do Portal da Secretaria de Fazenda Estadual processará a solicitação de consulta, validando a Chave de Acesso da NF-e, e retornará mensagem contendo a situação atual da NF-e na Base de Dados. Deverão ser realizadas as validações e procedimentos que seguem. 4.5.4 Validação do Certificado de Transmissão |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2173,6 +2400,8 @@ Manual de Orientação – Contribuinte NF-e
 | A06 | Certificado Raiz difere da "ICP-Brasil" | Obrig. | 285 | Rej. |
 | A07 | Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3) | Obrig. | 282 | Rej. |
 
+As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo SSL e não
+
 | precisam ser implementadas. A validação A06 também pode ser realizada pelo protocolo SSL, mas pode falhar se existirem outros certificados digitais de Autoridade Certificadora Raiz que não sejam “ICP-Brasil” no repositório de certificados digitais do servidor de Web Service da SEFAZ. 4.5.5 Validação Inicial da Mensagem no Web Service |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Validação Inicial da Mensagem no Web Service |  |  |  |  |
@@ -2182,7 +2411,9 @@ Manual de Orientação – Contribuinte NF-e
 | B03 | Verifica se o Serviço está Paralisado Momentaneamente | Obrig. | 108 | Rej. |
 | B04 | Verifica se o Serviço está Paralisado sem Previsão | Obrig. | 109 | Rej. |
 
-| controle do tamanho da mensagem for implementado por configurações do ambiente de ede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser mplementado por aplicativo teremos a devolução da mensagem de erro 214. As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado. 4.5.6 Validação das informações de controle da chamada ao Web Service |  |  |  |  |
+A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o
+
+| controle do tamanho da mensagem for implementado por configurações do ambiente de rede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214. As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado. 4.5.6 Validação das informações de controle da chamada ao Web Service |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Validação das informações de controle da chamada ao Web Service |  |  |  |  |
 | # | Regra de Validação | Aplic. | Msg | Efeito |
@@ -2223,7 +2454,7 @@ O campo versaoDados contém a versão do Schema XML da mensagem contida na área
 | D02 | Verifica o uso de prefixo no namespace | Obrig. | 404 | Rej. |
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. |
 
-| As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno nformar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML. 4.5.7.2 Validação das Regras de Negócios da Consulta a NF-e |  |  |  |  |
+| As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML. 4.5.7.2 Validação das Regras de Negócios da Consulta a NF-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Validação do Pedido de Consulta de situação de NF-e – Regras de Negócios |  |  |  |  |
 | # | Regra de Validação | Aplic. | Msg | Efeito |
@@ -2273,7 +2504,20 @@ Função: serviço destinado à consulta do status do serviço prestado pelo Por
 
 Consulta Status do Serviço
 
-| Contribuinte Secretaria de Fazenda Estadual Web Service: NfeStatusServico Proc. Consulta Status nfeStatusServicoNF Consulta Status Ret Client NFe Retorno Aplicação NF-e Processo: síncrono. Método: nfeStatusServicoNF2 4.6.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML para a consulta do status do serviço. Schema XML: consStatServ v2.00.xsd _ |  |  |  |  |  |  |  |
+<!-- figura 45844fa484aa -->
+
+> **[Figura, página 60, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Status (NfeStatusServico)
+>
+> Participantes: **Contribuinte** (Client NFe) e **Secretaria de Fazenda Estadual** (Web Service `NfeStatusServico`, método `nfeStatusServicoNF`, e Aplicação NF-e, com o bloco "Consulta Status").
+>
+> 1. Client NFe → Web Service `NfeStatusServico`, método `nfeStatusServicoNF`: Consulta Status
+> 2. Web Service → Aplicação NF-e, bloco "Consulta Status": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Client NFe: Retorno
+
+| Processo: síncrono. Método: nfeStatusServicoNF2 4.6.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML para a consulta do status do serviço. Schema XML: consStatServ_v2.00.xsd Ret Contribuinte Client NFe Secretaria de Fazenda Estadual Aplicação NF-e nfeStatusServicoNF Web Service: NfeStatusServico Proc. |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | FP01 | consStatServ | Raiz | - | - | - | - | TAG raiz |
@@ -2282,7 +2526,7 @@ Consulta Status do Serviço
 |  |  |  |  |  |  |  | 1 – Produção/2 - Homologação |
 | FP04 | cUF | E | FP01 | N | 1-1 | 2 | Código da UF consultada |
 | FP05 | xServ | E | FP01 | C | 1-1 | 6 | Serviço solicitado ‘STATUS’ |
-| 4.6.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML contendo a mensagem do resultado da consulta do status d serviço: Schema XML: retConsStatServ v2.00.xsd _ |  |  |  |  |  |  |  |
+| 4.6.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML contendo a mensagem do resultado da consulta do status do serviço: Schema XML: retConsStatServ_v2.00.xsd |  |  |  |  |  |  |  |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | FR01 | retConsStatServ | Raiz | - | - | - | - | TAG raiz da Resposta |
 | FR02 | versao | A | FR01 | N | 1-1 | 1-2v2 | Versão do leiaute |
@@ -2356,9 +2600,9 @@ As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo SSL e
 | B02 | XML de Dados Mal Formado | Facult. | 243 | Rej. |
 | B03 | Verifica se o Serviço está Paralisado Momentaneamente | Obrig. | 108 | Rej. |
 | B04 | Verifica se o Serviço está Paralisado sem Previsão | Obrig. | 109 | Rej. |
-| A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de ede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser mplementado por aplicativo teremos a devolução da mensagem de erro 214. |  |  |  |  |
+| A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214. As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço |  |  |  |  |
 
-As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado.
+estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver
 
 | paralisado. 4.6.6 Validação das informações de controle da chamada ao Web Service |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2401,7 +2645,9 @@ O campo versaoDados contém a versão do Schema XML da mensagem contida na área
 | D01e | Verifica a existência de caracteres de edição no início ou fim da mensagem ou entre as tags | Facul. | 588 | Rej. |
 | D02 | Verifica o uso de prefixo no namespace | Obrig. | 404 | Rej. |
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. |
-| As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno nformar a divergência entre a versão informada no SOAP Header e a versão da mensagem |  |  |  |  |
+| As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem |  |  |  |  |
+
+XML.
 
 4.6.7.2 Validação das Regras de Negócios da Consulta Status de Serviço da NF-e
 
@@ -2414,7 +2660,7 @@ O campo versaoDados contém a versão do Schema XML da mensagem contida na área
 | K04 | Verifica se o Servidor de Processamento está Paralisado sem Previsão | Obrig. | 109 | - |
 | 4.6.8 Final do Processamento O processamento do pedido de consulta de status de Serviço pode resultar em uma |  |  |  |  |
 
-O processamento do pedido de consulta de status de Serviço pode resultar em uma mensagem de erro ou retornar a situação atual do Servidor de Processamento, códigos de situação “107-Serviço em Operação”, “108-Serviço Paralisado Temporariamente” e “109- Serviço Paralisado sem Previsão”. A critério da UF o campo xObs pode ser utilizado para fornecer maiores informações ao contribuinte, como por exemplo: “manutenção programada”, “modificação de versão do aplicativo”, “previsão de retorno”, etc.
+mensagem de erro ou retornar a situação atual do Servidor de Processamento, códigos de situação “107-Serviço em Operação”, “108-Serviço Paralisado Temporariamente” e “109- Serviço Paralisado sem Previsão”. A critério da UF o campo xObs pode ser utilizado para fornecer maiores informações ao contribuinte, como por exemplo: “manutenção programada”, “modificação de versão do aplicativo”, “previsão de retorno”, etc.
 
 Pág. 63 / 311
 
@@ -2427,9 +2673,22 @@ Manual de Orientação – Contribuinte NF-e
 
 4.7 Web Service – CadConsultaCadastro2
 
+<!-- figura f7e42d6a9262 -->
+
+> **[Figura, página 64, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta Cadastro (CadConsultaCadastro)
+>
+> Participantes: **Contribuinte** (Cliente NFe) e **Secretaria de Fazenda Estadual**.
+>
+> 1. Cliente NFe → Web Service **CadConsultaCadastro**, método `consultaCadastro`: Consulta Cadastro
+> 2. Web Service → Cadastro de Contribuintes, bloco Consulta: `Proc.`
+> 3. Cadastro de Contribuintes → Web Service: `Re[t]`
+> 4. Web Service → Cliente NFe: Retorno
+
 Consulta Cadastro
 
-| Contribuinte Secretaria de Fazenda Estadual Web Service : CadConsultaCadastro Proc. Consulta Cadastro consultaCadastro Consulta Re Cliente NFe Retorno Cadastro de Contribuintes Função: Serviço para consultar o cadastro de contribuintes do ICMS da unidade federada. Processo: síncrono. Método: consultaCadastro2 4.7.1 Leiaute da Mensagem de Entrada Entrada: Estrutura XML para consulta ao cadastro de contribuintes ICMS. Schema XML: consCad v2.00.xsd _ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Função: Serviço para consultar o cadastro de contribuintes do ICMS da unidade federada. Processo: síncrono. Método: consultaCadastro2 4.7.1 Leiaute da Mensagem de Entrada Entrada: Estrutura XML para consulta ao cadastro de contribuintes ICMS. Schema XML: consCad_v2.00.xsd Contribuinte Cliente NFe Secretaria de Fazenda Estadual Cadastro de Contribuintes consultaCadastro Web Service : CadConsultaCadastro Re Proc. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | # |  |  | Campo |  |  | Ele |  |  |  |  | Pai |  |  |  | Tipo |  |  |  |  | Ocor. |  |  |  |  | Tam. |  |  |  | Descrição/Observações |  |
 |  | GP01 |  |  | ConsCad |  |  | Raiz |  |  |  |  | - |  |  |  | - |  |  |  |  | - |  |  |  |  | - |  |  |  | TAG raiz da solicitação |  |
@@ -2440,7 +2699,7 @@ Consulta Cadastro
 | GP06 |  |  | IE |  |  | CE |  |  |  |  | GP03 |  |  |  | C |  |  |  |  | 1-1 |  |  |  |  | 2-14 |  |  |  |  | Inscrição estadual do contribuinte |  |
 | GP07 |  |  | CNPJ |  |  | CE |  |  |  |  | GP03 |  |  |  | N |  |  |  |  | 1-1 |  |  |  |  | 3-14 |  |  |  |  | CNPJ do contribuinte |  |
 | GP08 |  |  | CPF |  |  | CE |  |  |  |  | GP03 |  |  |  | N |  |  |  |  | 1-1 |  |  |  |  | 3-11 |  |  |  |  | CPF do contribuinte |  |
-| 4.7.2 Leiaute da Mensagem de Retorno Retorno: Estrutura XML com o retorno da consulta ao cadastro de contribuintes do ICMS. Schema XML: retConsCad v2.00.xsd _ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 4.7.2 Leiaute da Mensagem de Retorno Retorno: Estrutura XML com o retorno da consulta ao cadastro de contribuintes do ICMS. Schema XML: retConsCad_v2.00.xsd |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | # |  |  | Campo |  |  |  |  | Ele |  |  |  | Pai |  |  |  |  | Tipo |  |  |  |  | Ocor. |  |  |  |  | Tam. |  | Descrição/Observações |  |
 |  | GR01 |  |  | retConsCad |  |  |  |  | Raiz |  |  |  | - |  |  |  |  | - |  |  |  |  | - |  |  |  |  | - |  | TAG raiz da solicitação |  |
 | GR02 |  |  | versao |  |  |  |  | A |  |  |  | GR01 |  |  |  |  | N |  |  |  |  | 1-1 |  |  |  |  | 1-2v2 |  |  | Versão do leiaute |  |
@@ -2544,9 +2803,9 @@ A identificação da empresa solicitante do serviço será realizada através do
 
 Importante ressaltar que este Web Service não tem a mesma disponibilidade dos demais Web Services da NF-e.
 
-O aplicativo do contribuinte envia a solicitação para o Web Service da Secretaria de Fazenda Estadual. Ao receber a solicitação a aplicação do Portal da Secretaria de Fazenda Estadual processará a solicitação de consulta, validando o argumento de pesquisa informado (CNPJ ou CPF ou IE), e retornará mensagem contendo a situação cadastral atual do contribuinte no cadastro de contribuintes do ICMS.
+O aplicativo do contribuinte envia a solicitação para o Web Service da Secretaria de Fazenda Estadual. Ao receber a solicitação a aplicação do Portal da Secretaria de Fazenda Estadual processará a solicitação de consulta, validando o argumento de pesquisa
 
-| nformado (CNPJ ou CPF ou IE), e retornará mensagem contendo a situação cadastral atual do contribuinte no cadastro de contribuintes do ICMS. Deverão ser realizadas as validações e procedimentos que seguem. 4.7.4 Verificação do Certificado de Transmissão |  |  |  |  |
+| informado (CNPJ ou CPF ou IE), e retornará mensagem contendo a situação cadastral atual do contribuinte no cadastro de contribuintes do ICMS. Deverão ser realizadas as validações e procedimentos que seguem. 4.7.4 Verificação do Certificado de Transmissão |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Validação do Certificado Digital do Transmissor (protocolo SSL) |  |  |  |  |
 | # | Regra de Validação | Crítica | Msg | Efeito |
@@ -2583,7 +2842,9 @@ Manual de Orientação – Contribuinte NF-e
 | B03 | Verifica se o Serviço está Paralisado Momentaneamente | Obrig. | 108 | Rej. |
 | B04 | Verifica se o Serviço está Paralisado sem Previsão | Obrig. | 109 | Rej. |
 
-| controle do tamanho da mensagem for implementado por configurações do ambiente de ede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser mplementado por aplicativo teremos a devolução da mensagem de erro 214. As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado. 4.7.6 Validação das informações de controle da chamada ao Web Service |  |  |  |  |
+A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o
+
+| controle do tamanho da mensagem for implementado por configurações do ambiente de rede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214. As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado. 4.7.6 Validação das informações de controle da chamada ao Web Service |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Validação das informações de controle da chamada ao Web Service |  |  |  |  |
 | # | Regra de Validação | Aplic. | Msg | Efeito |
@@ -2621,7 +2882,7 @@ Manual de Orientação – Contribuinte NF-e
 | D01e | Verifica a existência de caracteres de edição no início ou fim da mensagem ou entre as tags | Facul. | 588 | Rej. |
 | D02 | Verifica o uso de prefixo no namespace | Obrig. | 404 | Rej. |
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. |
-| As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno nformar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML. 4.7.7.2 Validação das Regras de Negócio da Consulta Cadastro |  |  |  |  |
+| As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML. 4.7.7.2 Validação das Regras de Negócio da Consulta Cadastro |  |  |  |  |
 | Validação do Pedido de Consulta Cadastro – Regras de Negócios |  |  |  |  |
 | # | Regra de Validação | Aplic. | Msg | Efeito |
 | K01 | UF da consulta difere da UF do Web Service | Obrig. | 265 | Rej. |
@@ -2648,6 +2909,19 @@ Manual de Orientação – Contribuinte NF-e
 
 4.8 Web Service – RecepcaoEvento – Carta de Correção
 
+<!-- figura d13bce9585e6 -->
+
+> **[Figura, página 70, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Registro de Eventos, envio de evento pelo Emissor NF-e (RecepcaoEvento)
+>
+> Participantes: **Emissor NF-e** (Cliente SRE) e **WS da Fazenda** (Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`, e Aplicação SRE, com o bloco "Recepção").
+>
+> 1. Cliente SRE → Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`: Envio de Evento da NF-e
+> 2. Web Service → Aplicação SRE, bloco "Recepção": `Proc.` (com um documento de entrada)
+> 3. Aplicação SRE → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente SRE: Retorno
+
 Sistema de Registro de Eventos
 
 Emissor NF-e
@@ -2656,13 +2930,11 @@ WS da Fazenda
 
 Web Service : RecepcaoEvento
 
-|  | Envio de Evento da NF- |  |
+|  | Envio de Evento da NF-e |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 Proc.
-
-Recepção Envio de Evento da NF-e
 
 |  | Recepção |
 | --- | --- |
@@ -2675,7 +2947,7 @@ Cliente
 
 SRE
 
-Aplicação  SRE
+Aplicação SRE
 
 Função: serviço destinado à recepção de mensagem de Evento da NF-e
 
@@ -2764,7 +3036,7 @@ Manual de Orientação – Contribuinte NF-e
 
 Retorno: Estrutura XML com a mensagem do resultado da transmissão.
 
-| Schema XML: retEnvCCe v9.99.xsd _ |  |  |  |  |  |  |  |
+| Schema XML: retEnvCCe_v9.99.xsd |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | HR01 | retEnvEvento | Raiz | - | - | - | - | TAG raiz do Resultado do Envio do Evento |
@@ -2854,6 +3126,8 @@ Manual de Orientação – Contribuinte NF-e
 | A07 | Falta a extensão de CNPJ no Certificado (OtherName - OID=2.16.76.1.3.3) | Obrig. | 282 | Rej. |
 | As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo SSL e não precisam ser implementadas. A validação A06 também pode ser realizada pelo protocolo SSL, mas pode falhar se existirem outros certificados digitais de Autoridade Certificadora |  |  |  |  |
 
+Raiz que não sejam “ICP-Brasil” no repositório de certificados digitais do servidor de Web Service do Órgão de registro.
+
 | 4.8.5 Validação Inicial da Mensagem no Web Service |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Validação Inicial da Mensagem no Web Service |  |  |  |  |
@@ -2863,7 +3137,7 @@ Manual de Orientação – Contribuinte NF-e
 | B03 | Verifica se o Servidor de Processamento está Paralisado sem Previsão | Obrig. | 109 | Rej. |
 | A mensagem será descartada se o tamanho exceder o limite previsto (500 KB). A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem retorno da mensagem de erro |  |  |  |  |
 
-A mensagem será descartada se o tamanho exceder o limite previsto (500 KB). A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem retorno da mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214.
+se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214.
 
 Caso o Web Service fique disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado.
 
@@ -3000,7 +3274,7 @@ O processamento do lote pode resultar em:
 
  Rejeição do Lote – por algum problema que comprometa o processamento do lote;  Processamento do Lote – o lote foi processado (cStat=128), a validação de cada evento do lote poderá resultar em:
 
-| o Rejeição – o Evento será descartado, com retorno do código do status do motivo da rejeição; o Recebido pelo Sistema de Registro de Eventos, com vinculação do evento na NF-e, o Evento será armazenado no repositório do Sistema de Registro de Eventos com a vinculação do Evento à respectiva NF-e (cStat=135); o Recebido pelo Sistema de Registro de Eventos – vinculação do evento à respectiva NF-e prejudicada – o Evento será armazenado no repositório do Sistema de Registro de Eventos, a vinculação do evento à respectiva NF-e fica prejudicada face à inexistência da NF-e no momento do recebimento do Evento (cStat=136); A UF que recepcionar o Evento deve enviá-lo para o Sistema de compartilhamento do AN – Ambiente Nacional para que o Evento seja distribuído para todos os interessados. 4.8.10 Armazenamento e Disponibilização da Carta de Correção O emissor deve manter o arquivo digital da Carta de Correção com a informação de Registro do Evento da SEFAZ na forma que segue: Schema XML: procCCeNFe v99.99.xsd _ |  |  |  |  |  |  |  |  |
+| o Rejeição – o Evento será descartado, com retorno do código do status do motivo da rejeição; o Recebido pelo Sistema de Registro de Eventos, com vinculação do evento na NF-e, o Evento será armazenado no repositório do Sistema de Registro de Eventos com a vinculação do Evento à respectiva NF-e (cStat=135); o Recebido pelo Sistema de Registro de Eventos – vinculação do evento à respectiva NF-e prejudicada – o Evento será armazenado no repositório do Sistema de Registro de Eventos, a vinculação do evento à respectiva NF-e fica prejudicada face à inexistência da NF-e no momento do recebimento do Evento (cStat=136); A UF que recepcionar o Evento deve enviá-lo para o Sistema de compartilhamento do AN – Ambiente Nacional para que o Evento seja distribuído para todos os interessados. 4.8.10 Armazenamento e Disponibilização da Carta de Correção O emissor deve manter o arquivo digital da Carta de Correção com a informação de Registro do Evento da SEFAZ na forma que segue: Schema XML: procCCeNFe_v99.99.xsd |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Dec. | Descrição/Observação |
 | ZR01 | procEventoNFe | Raiz | - | - | - | - | - | TAG raiz |
@@ -3021,6 +3295,26 @@ Manual de Orientação – Contribuinte NF-e
 
 Diagrama simplificado do procCCeNFe
 
+<!-- figura 9c681c1c60e8 -->
+
+> **[Figura, página 79, descrita em texto a partir da imagem]**
+>
+> Diagrama: estrutura XML de ProcEvento (evento mais o retorno)
+>
+> - `ProcEvento` (procEvento)
+>   - atributo `versao`
+>   - em ordem:
+>     - `evento`, tipo `TEvento`
+>       - atributos (não abertos na figura)
+>       - em ordem:
+>         - `infEvento` (não aberto na figura)
+>         - `ds:Signature`, tipo `ds:SignatureType`
+>     - `retEvento`, tipo `TretEvento`
+>       - atributos (não abertos na figura)
+>       - em ordem:
+>         - `infEvento` (não aberto na figura)
+>         - `ds:Signature`, tipo `ds:SignatureType`, opcional
+
 O arquivo digital da Carta de Correção com a respectiva informação de Registro do Evento da SEFAZ faz parte integrante da NF-e e também deve ser disponibilizado para o destinatário e para o transportador.
 
 Pág. 79 / 311
@@ -3034,6 +3328,19 @@ Manual de Orientação – Contribuinte NF-e
 
 4.9 Web Service – RecepcaoEvento – Manifestação do Destinatário
 
+<!-- figura f49f5605e3d2 -->
+
+> **[Figura, página 80, descrita em texto a partir da imagem]**
+>
+> Fluxo: Sistema de Registro de Eventos, envio de evento pelo Destinatário da NF-e (RecepcaoEvento)
+>
+> Participantes: **Destinatário da NF-e** (Cliente) e **WS da Fazenda** (Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`, e Aplicação SRE, com o bloco "Recepção").
+>
+> 1. Cliente → Web Service `RecepcaoEvento`, método `nfeRecepcaoEvento`: Envio de Evento da NF-e
+> 2. Web Service → Aplicação SRE, bloco "Recepção": `Proc.` (com um documento de entrada)
+> 3. Aplicação SRE → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente: Retorno
+
 Sistema de Registro de Eventos
 
 Destinatário
@@ -3042,15 +3349,28 @@ WS da Fazenda
 
 da NF-e
 
-Web Service : RecepcaoEvento
+<!-- figura 204424df964e -->
 
-|  | Envio de Evento da NF- |  |
+> **[Figura, página 80, descrita em texto a partir da imagem]**
+>
+> Fluxo: Envio de Evento da NF-e (RecepcaoEvento, cliente do destinatário)
+>
+> Participantes: **Destinatário da NF-e** (Cliente) e **WS da Fazenda** (Web Service `RecepcaoEvento` e Aplicação SRE).
+>
+> 1. Cliente → Web Service **RecepcaoEvento**, método `nfeRecepcaoEvento`: "Envio de Evento da NF-e".
+> 2. Web Service → Aplicação SRE, bloco Recepção: `Proc.`
+> 3. Aplicação SRE → Web Service: `Ret`
+> 4. Web Service → Cliente: "Retorno".
+
+Web Service :
+
+RecepcaoEvento
+
+|  | Envio de Evento da NF-e |  |
 | --- | --- | --- |
 |  | Retorno |  |
 
 Proc.
-
-Recepção Envio de Evento da NF-e
 
 |  | Recepção |
 | --- | --- |
@@ -3061,7 +3381,7 @@ Ret
 
 Cliente
 
-Aplicação  SRE
+Aplicação SRE
 
 Função: Serviço destinado à recepção de mensagem de Evento da NF-e.
 
@@ -3255,10 +3575,9 @@ Caso o Web Service fique disponível, mesmo quando o serviço estiver paralisado
 | C06 | Versão dos Dados não suportada | Obrig. | 239 | Rej. |
 | A informação da versão do leiaute do registro de evento é informada no elemento nfeCabecMsg do SOAP Header (para maiores detalhes vide item 3.4). A aplicação deverá validar o campo de versão da mensagem (versaoDados), rejeitando a solicitação recebida em caso de informações inexistentes ou inválidas. 4.9.7 Validação da Área de Dados a) Validação de forma da área de dados A validação de forma da área de dados da mensagem é realizada com a aplicação da |  |  |  |  |
 
-A validação de forma da área de dados da mensagem é realizada com a aplicação da seguinte regra:
-
-| Validação da área de dados da mensagem |  |  |  |  |
+| seguinte regra: |  |  |  |  |
 | --- | --- | --- | --- | --- |
+| Validação da área de dados da mensagem |  |  |  |  |
 | # | Regra de Validação | Aplic. | Msg | Efeito |
 | D01 | Verifica Schema XML da Área de Dados | Obrig. | 225 | Rej. |
 | D01a | Em caso de Falha de Schema, verificar se existe a tag raiz esperada para o lote | Facul. | 516 | Rej. |
@@ -3482,6 +3801,17 @@ Manual de Orientação – Contribuinte NF-e
 
 4.10.1.1 Visão Geral
 
+<!-- figura 7806f9a56de9 -->
+
+> **[Figura, página 90, descrita em texto a partir da imagem]**
+>
+> Fluxo: EPEC - visão geral
+>
+> 1. Empresa Emitente de NF-e gera a NF-e.
+> 2. NF-e → SEFAZ Autorizadora para a UF: interrompido ("Impossibilidade de transmissão SEFAZ").
+> 3. "Gerar EPEC" a partir da NF-e.
+> 4. EPEC → Web Service de Registro de Eventos: "Transmissão do Evento EPEC" (ícones de celulares e telefone sobre a seta).
+
 EPEC – visão geral
 
 NF-e
@@ -3701,6 +4031,8 @@ disponibilizada sempre que o ambiente de autorização do EPEC estiver bloqueado
 
 4.10.4 Descrição do Processo de Recepção de Evento
 
+O processo de Registro de Eventos recebe eventos em uma estrutura de lotes, que pode
+
 | conter de 1 a 20 eventos. Normalmente este evento será feito de forma on-line para cada necessidade de autorização de EPEC (lote com somente 1 ocorrência). 4.10.5 Validação do Certificado de Transmissão |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Aplic. | Msg | Efeito |
@@ -3752,7 +4084,7 @@ Caso o Web Service fique disponível, mesmo quando o serviço estiver paralisado
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. |
 | As validações D01a, D01b e D01c são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML. A validação do Schema XML é realizada em toda mensagem de entrada, mas como existe |  |  |  |  |
 
-A validação do Schema XML é realizada em toda mensagem de entrada, mas como existe uma parte da mensagem que é variável pode ocorrer erro de falha de Schema XML da parte específica da mensagem que será identificado posteriormente.
+uma parte da mensagem que é variável pode ocorrer erro de falha de Schema XML da parte específica da mensagem que será identificado posteriormente.
 
 b) Extração dos eventos do lote e validação do Schema XML do evento
 
@@ -4070,6 +4402,25 @@ A. Evento EPEC com a Respectiva NF-e
 
 Caso a NF-e referente ao EPEC já tenha sido autorizada, a Consulta Pública da NF-e deverá ser visualizada normalmente, mostrando também a existência do evento de EPEC.
 
+<!-- figura 20502dec12e3 -->
+
+> **[Figura, página 102, descrita em texto a partir da imagem]**
+>
+> Tela: consulta da NF-e com a lista de eventos (autorização de uso e carta de correção)
+>
+> Consulta completa da NF-e, com as abas NFe (aberta), Emitente, Destinatário, Produtos e Serviços, Totais, Transporte, Cobrança e Informações Adicionais.
+>
+> - **Dados da NF-e**: Modelo 55; Série 2; Número 493; Data de Emissão 23/07/2013; Data Saída/Entrada vazia; Valor Total da Nota Fiscal 1.000,00.
+> - **Emitente**: CNPJ (dado de exemplo); Nome / Razão Social (dado de exemplo); Inscrição Estadual (dado de exemplo); UF RS.
+> - **Destinatário**: CPF (dado de exemplo); Nome / Razão Social "NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL"; Inscrição Estadual vazia; UF RS; Destino da operação, Consumidor final e Presença do Comprador vazios.
+> - **Emissão**: Processo "0 - com aplicativo do Contribuinte"; Versão do Processo (dado de exemplo); Tipo de Emissão "1 - Normal"; Finalidade "1 - Normal"; Natureza da Operação "5.101-VENDA PRODUCAO ESTABELECIMENTO"; Tipo da Operação "1 - Saída"; Forma de Pagamento "0 - À vista"; Digest Value da NF-e (dado de exemplo).
+> - **Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)**
+>
+> | Eventos da NF-e | Protocolo | Data / Hora |
+> |---|---|---|
+> | Autorização de Uso (Cód.: 110100) | (dado de exemplo) | 23/07/2013 às 08:29:26 |
+> | Carta de Correção Eletrônica (Cód.: 110110) | (dado de exemplo), com link para o evento | 23/07/2013 às 08:31:09-03:00 |
+
 Pág. 102 / 311
 
 
@@ -4109,6 +4460,21 @@ Os principais benefícios deste tipo de contingência são:
 4.11.1.1 Visão Geral
 
 Esta modalidade de contingência é baseada no conceito de "Declaração Prévia" do evento EPEC, que contém as principais informações sobre a NFC-e emitida em contingência.
+
+<!-- figura 2c293eaf2d4d -->
+
+> **[Figura, página 104, descrita em texto a partir da imagem]**
+>
+> Fluxo: EPEC – visão geral (NFC-e)
+>
+> Participantes: Empresa Emitente de NFC-e, SEFAZ Autorizadora para a UF e o Web Service específico de Registro de EPEC da Sefaz Autorizadora.
+>
+> 1. Empresa → gera a NFC-e.
+> 2. NFC-e → SEFAZ Autorizadora para a UF: seta interrompida, "Impossibilidade de transmissão SEFAZ".
+> 3. NFC-e → EPEC: "Gerar EPEC".
+> 4. EPEC → Web Service específico de Registro de EPEC da Sefaz Autorizadora: "Transmissão do Evento EPEC" (ícones de celulares e telefone sobre a seta).
+>
+> Marca-d'água "MINUTA".
 
 EPEC – visão geral
 
@@ -4253,9 +4619,9 @@ Manual de Orientação – Contribuinte NF-e
 
 4.11.3 Leiaute Mensagem de Retorno
 
-O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue abaixo o leiaute da mensagem de retorno (resposta) para este evento.
+O Web Service de Registro de Evento possui uma interface genérica, complementada por uma área específica para cada tipo de evento. Segue abaixo o leiaute da mensagem de
 
-| retorno (resposta) para este evento. Schema XML: retEventoEPEC v9.99.xsd _ |  |  |  |  |  |  |  |
+| retorno (resposta) para este evento. Schema XML: retEventoEPEC_v9.99.xsd |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | R01 | retEnvEvento | Raiz | - | - | - | - | TAG raiz da mensagem de retorno |
@@ -4320,7 +4686,7 @@ Manual de Orientação – Contribuinte NF-e
 | A07 | Falta a extensão de CNPJ no Certificado (OtherName – OID=2.16.76.1.3.3) | Obrig. | 282 | Rej. |
 | As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo SSL e não precisam ser implementadas. A validação A06 também pode ser realizada pelo protocolo |  |  |  |  |
 
-As validações de A01, A02, A03, A04 e A05 são realizadas pelo protocolo SSL e não precisam ser implementadas. A validação A06 também pode ser realizada pelo protocolo SSL, mas pode falhar se existirem outros certificados digitais de Autoridade Certificadora Raiz que não sejam “ICP-Brasil” no repositório de certificados digitais do servidor de Web Service do órgão de registro.
+SSL, mas pode falhar se existirem outros certificados digitais de Autoridade Certificadora Raiz que não sejam “ICP-Brasil” no repositório de certificados digitais do servidor de Web Service do órgão de registro.
 
 4.11.6 Validação Inicial da Mensagem no Web Service
 
@@ -4355,7 +4721,9 @@ A mensagem será descartada se o tamanho exceder o limite previsto (500 KB). A a
 | C06 | Versão dos Dados não suportada | Obrig. | 239 | Rej. |
 | A informação da versão do leiaute do registro de evento é informada no elemento |  |  |  |  |
 
-A aplicação deverá validar o campo de versão da mensagem (versaoDados), rejeitando a solicitação recebida em caso de informações inexistentes ou inválidas.
+nfeCabecMsg do SOAP Header (para maiores detalhes vide item 3.4 do MOC).
+
+A aplicação deverá validar o campo de versão da mensagem (versaoDados), rejeitando a
 
 | solicitação recebida em caso de informações inexistentes ou inválidas. 4.11.8 Validação da Área de Dados a) Validação de forma da área de dados |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -4476,7 +4844,9 @@ Manual de Orientação – Contribuinte NF-e
 | 3P12-10 | Acesso ao BD de Eventos (Chave: tpEvento=110140, Modelo=65, UF, CNPJ Emitente, Série, Número da NFC-e) - Verificar se já existe EPEC para a numeração da NFC-e | Obrig. | 485 |  | Rej. |
 | 4P12-10 | Acesso ao BD NFE (Chave: Modelo=65, UF Emitente, CNPJ Emitente, Série e Número da NFC-e): - NFC-e já existente para o número do EPEC informado | Obrig. | 661 |  | Rej. |
 | 5P12-10 | Acesso ao BD de Inutilização (Chave: Modelo=65, UF Emitente, CNPJ Emitente, Série e Número): - Numeração do EPEC está inutilizada na Base de Dados da SEFAZ | Obrig. | 662 |  | Rej. |
-| Nota: (*1) Validações genéricas do Registro de Evento; (*2) Valor parametrizável, a critério da UF; (*3) No caso do ambiente de contingência EPEC bloqueado para o emitente, serão retornadas as Chaves de Acesso de até 50 EPEC pendentes de conciliação (tag:chNFePend); 4.11.10 Final do Processamento do Lote O processamento do lote pode resultar em:  Rejeição do Lote – por algum problema que comprometa o processamento do lote; |  |  |  |  |  |
+| Nota: (*1) Validações genéricas do Registro de Evento; (*2) Valor parametrizável, a critério da UF; (*3) No caso do ambiente de contingência EPEC bloqueado para o emitente, serão retornadas as Chaves de Acesso de até 50 EPEC pendentes de conciliação (tag:chNFePend); 4.11.10 Final do Processamento do Lote O processamento do lote pode resultar em:  Rejeição do Lote – por algum problema que comprometa o processamento do lote;  |  |  |  |  |  |
+
+Processamento do Lote – o lote foi processado (cStat=128), a validação de cada evento do lote poderá resultar em:
 
 o Rejeição: o Evento será rejeitado, retornando o código do status e o motivo da rejeição; o Evento autorizado sem vinculação do evento à respectiva NFC-e, devido à inexistência da NFC-e no momento do recebimento do Evento (cStat=”136-Evento registrado, mas não vinculado a NFC-e”)
 
@@ -4621,6 +4991,25 @@ A. Evento EPEC com a Respectiva NF-e
 
 Caso a NF-e referente ao EPEC já tenha sido autorizada, a Consulta Pública da NF-e deverá ser visualizada normalmente, mostrando também a existência do evento de EPEC.
 
+<!-- figura 20502dec12e3 -->
+
+> **[Figura, página 115, descrita em texto a partir da imagem]**
+>
+> Tela: consulta da NF-e com a lista de eventos (autorização de uso e carta de correção)
+>
+> Consulta completa da NF-e, com as abas NFe (aberta), Emitente, Destinatário, Produtos e Serviços, Totais, Transporte, Cobrança e Informações Adicionais.
+>
+> - **Dados da NF-e**: Modelo 55; Série 2; Número 493; Data de Emissão 23/07/2013; Data Saída/Entrada vazia; Valor Total da Nota Fiscal 1.000,00.
+> - **Emitente**: CNPJ (dado de exemplo); Nome / Razão Social (dado de exemplo); Inscrição Estadual (dado de exemplo); UF RS.
+> - **Destinatário**: CPF (dado de exemplo); Nome / Razão Social "NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL"; Inscrição Estadual vazia; UF RS; Destino da operação, Consumidor final e Presença do Comprador vazios.
+> - **Emissão**: Processo "0 - com aplicativo do Contribuinte"; Versão do Processo (dado de exemplo); Tipo de Emissão "1 - Normal"; Finalidade "1 - Normal"; Natureza da Operação "5.101-VENDA PRODUCAO ESTABELECIMENTO"; Tipo da Operação "1 - Saída"; Forma de Pagamento "0 - À vista"; Digest Value da NF-e (dado de exemplo).
+> - **Situação Atual: AUTORIZADA (Ambiente de autorização: homologação)**
+>
+> | Eventos da NF-e | Protocolo | Data / Hora |
+> |---|---|---|
+> | Autorização de Uso (Cód.: 110100) | (dado de exemplo) | 23/07/2013 às 08:29:26 |
+> | Carta de Correção Eletrônica (Cód.: 110110) | (dado de exemplo), com link para o evento | 23/07/2013 às 08:31:09-03:00 |
+
 B. Evento EPEC sem a Respectiva NF-e
 
 Caso exista unicamente o EPEC, a Consulta Pública da NFC-e deverá mostrar os dados do EPEC somente em formato DANFE – NFC-e.
@@ -4636,11 +5025,57 @@ Manual de Orientação – Contribuinte NF-e
 
 4.12 Web Service – NfeConsultaDest
 
+<!-- figura 7a43c8a2c2dc -->
+
+> **[Figura, página 116, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta NF-e destinadas (NfeConsultaDest)
+>
+> Participantes: **Destinatário** (Cliente) e **Secretaria de Fazenda Estadual** (Web Service `NfeConsultaDest`, método `nfeConsultaNFDest`, e Aplicação NF-e, com o bloco "Consulta NFe Destinadas").
+>
+> 1. Cliente → Web Service `NfeConsultaDest`, método `nfeConsultaNFDest`: Consulta NF-e Dest
+> 2. Web Service → Aplicação NF-e, bloco "Consulta NFe Destinadas": `Proc.` (com um documento de entrada)
+> 3. Aplicação NF-e → Web Service: `Ret` (com um documento de retorno)
+> 4. Web Service → Cliente: Retorno
+
 Consulta NF-e destinadas
 
-| Destinatário Secretaria de Fazenda Estadual Web Service: NfeConsultaDest Proc. Consulta NFe Consulta NF-e Dest nfeConsultaNFDest Ret Destinadas Cliente Aplicação NF-e Retorno Função: “Serviço de Consulta da Relação de Documentos Destinados” para u determinado CNPJ de destinatário informado na NF-e. Processo: síncrono. Método: nfeConsultaNFDest 4.12.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de consulta de NF-e Schema XML: consNFeDest v9.99.xsd _ |  |  |  |  |  |  |  |  |
+<!-- figura b3465aff1c84 -->
+
+> **[Figura, página 116, descrita em texto a partir da imagem]**
+>
+> Fluxo: Consulta NF-e destinadas (diagrama e leiaute de entrada)
+>
+> Participantes: **Destinatário** (Cliente) e **Secretaria de Fazenda Estadual**.
+>
+> 1. Cliente → Web Service **NfeConsultaDest**, método `nfeConsultaNFDest`: Consulta NF-e Dest
+> 2. Web Service → Aplicação NF-e, bloco Consulta NFe Destinadas: `Proc.`
+> 3. Aplicação → Web Service: `Ret`
+> 4. Web Service → Cliente: Retorno
+>
+> **Função**: "Serviço de Consulta da Relação de Documentos Destinados" para um determinado CNPJ de destinatário informado na NF-e.
+>
+> **Processo**: síncrono.
+>
+> **Método: nfeConsultaNFDest**
+>
+> ### 4.12.1 Leiaute Mensagem de Entrada
+>
+> **Entrada:** Estrutura XML com o pedido de consulta de NF-e
+>
+> **Schema XML: consNFeDest_v9.99.xsd**
+>
+> | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
+> |---|---|---|---|---|---|---|---|
+> | IP01 | consNFeDest | Raiz | - | - | - | - | TAG raiz |
+> | IP02 | versao | A | IP01 | N | 1-1 | 2v2 | Versão do leiaute |
+> | IP03 | tpAmb | E | IP01 | N | 1-1 | 1 | Identificação do Ambiente: 1=Produção/2=Homologação |
+>
+> A tabela continua fora do recorte. Marca-d'água "MINUTA - 18/05/2015".
+
+| Ret Destinatário Cliente Secretaria de Fazenda Estadual Aplicação NF-e nfeConsultaNFDest Web Service : NfeConsultaDest Proc. |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Função: “Serviço de Consulta da Relação de Documentos Destinados” para u determinado CNPJ de destinatário informado na NF-e. Processo: síncrono. Método: nfeConsultaNFDest 4.12.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de consulta de NF-e Schema XML: consNFeDest v9.99.xsd _ |  |  |  |  |  |  |  |
+|  | Função: “Serviço de Consulta da Relação de Documentos Destinados” para um determinado CNPJ de destinatário informado na NF-e. Processo: síncrono. Método: nfeConsultaNFDest 4.12.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de consulta de NF-e Schema XML: consNFeDest_v9.99.xsd |  |  |  |  |  |  |  |
 |  | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 |  | IP01 | consNFeDest | Rai | - | - | - | - | TAG raiz |
 |  |  |  | z |  |  |  |  |  |
@@ -4772,7 +5207,7 @@ Manual de Orientação – Contribuinte NF-e
 |  |  |  |  |  |  | 1000 |  |
 | IR47 | tpNF | E | IR39 | N | 1-1 | 1 | Tipo de Operação da NF-e: 0=Entrada; 1=Saída |
 | IR48 | dhRecbto | E | IR39 | D | 1-1 |  | Data de autorização da Carta de Correção |
-| 4.12.3 Descrição do Processo de Consulta da Relação de Documentos Destinados Este serviço pode ser consumido por destinatário de NF-e, Pessoa Jurídica, que possua u certificado digital de PJ com o seu CNPJ base. |  |  |  |  |  |  |  |
+| 4.12.3 Descrição do Processo de Consulta da Relação de Documentos Destinados Este serviço pode ser consumido por destinatário de NF-e, Pessoa Jurídica, que possua um certificado digital de PJ com o seu CNPJ base. |  |  |  |  |  |  |  |
 
 a) Geração do pedido de consulta
 
@@ -4801,7 +5236,7 @@ c) Indicador de NF-e
 
 O campo indNFe serve para indicar as notas fiscais que deseja consultar:
 
- 0 = todas as Chaves de Acesso do período;  1 = somente as Chaves de Acesso sem manifestação final do destinatário;  2 = somente as Chaves de Acesso sem manifestação final do destinatário e sem Ciência da Emissão.
+ 0 = todas as Chaves de Acesso do período;  1 = somente as Chaves de Acesso sem manifestação final do destinatário;
 
 |  2 = somente as Chaves de Acesso sem manifestação final do destinatário e sem Ciência da Emissão. d) Indicador do Emissor O campo indEmi serve para indicar as notas fiscais que deseja consultar:  0 = todos os emitentes;  1 = somente as NF-e emitidas por emissores que não tenham o mesmo CNPJ-Base do destinatário. e) Envio das informações O pedido de consulta será enviado por Web Service, sendo necessário o uso de um certificado digital de PJ válido. O WS da SEFAZ é acionado pela aplicação cliente do destinatário que deve enviar uma mensagem que atenda os padrões estabelecidos neste manual. 4.12.4 Validação do Certificado de Transmissão |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -4836,7 +5271,7 @@ Manual de Orientação – Contribuinte NF-e
 | B03 | Verifica se o Servidor de Processamento está Paralisado Momentaneamente | Obrig. | 108 | Rej. |
 | B04 | Verifica se o Servidor de Processamento está Paralisado sem Previsão | Obrig. | 109 | Rej. |
 
-| A mensagem será descartada se o tamanho exceder o limite previsto (10 KB). A aplicação da Secretaria de Fazenda não poderá permitir a geração de mensagem com tamanho superior a 10 KB. Caso isto ocorra, a conexão poderá ser interrompida sem retorno da mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo poderá ocorrer a devolução da mensagem de erro 214. Caso o Web Service fique disponível, mesmo quando o serviço estiver paralisado, deverão mplementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado. 4.12.6 Validação das informações de controle da chamada ao Web Service |  |  |  |  |
+| A mensagem será descartada se o tamanho exceder o limite previsto (10 KB). A aplicação da Secretaria de Fazenda não poderá permitir a geração de mensagem com tamanho superior a 10 KB. Caso isto ocorra, a conexão poderá ser interrompida sem retorno da mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo poderá ocorrer a devolução da mensagem de erro 214. Caso o Web Service fique disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado. 4.12.6 Validação das informações de controle da chamada ao Web Service |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Validação das informações de controle da chamada ao Web Service |  |  |  |  |
 | # | Regra de Validação | Aplic. | Msg | Efeito |
@@ -4846,7 +5281,7 @@ Manual de Orientação – Contribuinte NF-e
 | C04 | Campo versaoDados inexistente no elemento nfeCabecMsg do SOAP Header | Obrig. | 411 | Rej. |
 | C05 | Versão dos Dados informada é superior à versão vigente | Facult. | 238 | Rej. |
 | C06 | Versão dos Dados não suportada | Obrig. | 239 | Rej. |
-| A informação da versão do leiaute da mensagem e a UF consultada são informados no elemento nfeCabecMsg do SOAP Header (para maiores detalhes vide item 3.4). A aplicação deverá validar o código da UF requisitada (cUF) e versão da mensagem (versaoDados), rejeitando a solicitação recebida em caso de informações inexistentes ou nválidas. 4.12.7 Validação da Área de Dados a) Validação de forma da área de dados |  |  |  |  |
+| A informação da versão do leiaute da mensagem e a UF consultada são informados no elemento nfeCabecMsg do SOAP Header (para maiores detalhes vide item 3.4). A aplicação deverá validar o código da UF requisitada (cUF) e versão da mensagem (versaoDados), rejeitando a solicitação recebida em caso de informações inexistentes ou inválidas. 4.12.7 Validação da Área de Dados a) Validação de forma da área de dados |  |  |  |  |
 
 | Validação da área de dados da mensagem |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -4871,7 +5306,7 @@ Manual de Orientação – Contribuinte NF-e
 | D02 | Verifica o uso de prefixo no namespace | Obrig. | 404 | Rej. |
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. |
 
-As validações D01f, D01g e D01h são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem XML.
+As validações D01f, D01g e D01h são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01 e a SEFAZ entender oportuno informar a divergência entre a versão informada no SOAP Header e a versão da mensagem
 
 | XML. A validação do Schema XML é realizada em toda mensagem de entrada, mas como existe uma parte da mensagem que é variável pode ocorrer erro de falha de Schema XML da parte específica da mensagem que será identificado posteriormente. b) Validação de regras de negócio da Consulta |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -4881,9 +5316,9 @@ As validações D01f, D01g e D01h são de aplicação facultativa e podem ser ap
 | H02 | CNPJ da Consulta inválido (DV ou zeros) | Obrig. | 489 | Rej. |
 | H03 | CNPJ do Certificado Digital utilizado na transmissão não tem o mesmo CNPJ base do CNPJ consultado | Obrig. | 593 | Rej. |
 | H04 | Número do NSU informado superior ao maior NSU disponível para consulta | Obrig. | 589 | Rej. |
-| 4.12.8 Processamento da Consulta |  |  |  |  |
+| 4.12.8 Processamento da Consulta O WS deve gerar lotes com até 50 resumos de NF-e ou CC-e destinadas ao CNPJ |  |  |  |  |
 
-O WS deve gerar lotes com até 50 resumos de NF-e ou CC-e destinadas ao CNPJ consultado que tenham o número sequencial único – NSU superior ao NSU informado.
+consultado que tenham o número sequencial único – NSU superior ao NSU informado.
 
 Caso o NSU informado seja menor que o primeiro NSU disponível para consulta, a aplicação da SEFAZ deve começar a fornecer a relação de chaves de acesso a partir do primeiro documento disponível para consulta.
 
@@ -4963,7 +5398,7 @@ Recomendado que o banco de dados consultado seja distinto do banco de dados de N
 
  NSU – Número Sequencial Único, IDENTITY da tabela;  Tipo de documento - NF-e, evento, por tipo;  Data recebimento do Documento – data de inserção da NF-e ou evento na tabela, será utilizado para limitar o escopo da consulta no prazo definido;  Identificação do Emitente: UF, CNPJ/CPF, IE; Nome/Razão Social;  Identificação do Destinatário/Remetente: UF, CNPJ/CPF, IE; Nome/Razão Social;  chNFe – Chave de Acesso da NF-e;  Dados da NF-e
 
-o dEmi: Data de emissão da NF-e; o tpNF: Tipo do Documento Fiscal: 0=Entrada; 1=Saída; o finNFe: Finalidade da NF-e: 1=NF-e Normal; 2=NF-e Complementar; 3=NF-e Ajuste. o DigestValue: DigestValue da NF-e Autorizada; o Situação: 1=Autorizada; 2=Cancelada; 3=Denegada; o Confirmação Destinatário: 0=não confirmada; 1=confirmada; 2=desconhecida; 3=Operação não Realizada; o dhRecbto: Data e Hora de autorização de uso da NF-e  pela SEFAZ origem. o vNF: Valor total da NF-e.
+o dEmi: Data de emissão da NF-e; o tpNF: Tipo do Documento Fiscal: 0=Entrada; 1=Saída; o finNFe: Finalidade da NF-e: 1=NF-e Normal; 2=NF-e Complementar; 3=NF-e Ajuste. o DigestValue: DigestValue da NF-e Autorizada; o Situação: 1=Autorizada; 2=Cancelada; 3=Denegada; o Confirmação Destinatário: 0=não confirmada; 1=confirmada; 2=desconhecida; 3=Operação não Realizada; o dhRecbto: Data e Hora de autorização de uso da NF-e pela SEFAZ origem. o vNF: Valor total da NF-e.
 
  Dados dos eventos
 
@@ -4984,18 +5419,44 @@ Manual de Orientação – Contribuinte NF-e
 
 Download de NF-e Confirmadas
 
-| Destinatário Secretaria de Fazenda Estadual Web Service: NfeDownloadNF Proc. Download de NFe Consulta NF-e Dest nfeDownloadNF Ret Confirmadas Cliente Aplicação NF-e Retorno |  |  |  |  |  |  |  |  |  |  |
+<!-- figura ce4f8058303a -->
+
+> **[Figura, página 124, descrita em texto a partir da imagem]**
+>
+> Fluxo: Download de NF-e Confirmadas (NfeDownloadNF) e leiaute de entrada
+>
+> Participantes: **Destinatário** (Cliente) e **Secretaria de Fazenda Estadual** (Web Service `NfeDownloadNF` e Aplicação NF-e).
+>
+> 1. Cliente → Web Service **NfeDownloadNF**, método `nfeDownloadNF`: "Consulta NF-e Dest" (rótulo da seta no original).
+> 2. Web Service → Aplicação NF-e, bloco Download de NFe Confirmadas: `Proc.`
+> 3. Aplicação NF-e → Web Service: `Ret`
+> 4. Web Service → Cliente: "Retorno".
+>
+> Leiaute da mensagem de entrada (Schema XML: `downloadNFe_v9.99.xsd`):
+>
+> | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
+> |---|---|---|---|---|---|---|---|
+> | JP01 | downloadNFe | Raiz | - | - | - | - | TAG raiz |
+> | JP02 | versao | A | JP01 | N | 1-1 | 2v2 | Versão do leiaute |
+> | JP03 | tpAmb | E | JP01 | N | 1-1 | 1 | Identificação do Ambiente: 1=Produção/2=Homologação |
+> | JP04 | xServ | E | JP01 | C | 1-1 | 12 | Serviço Solicitado ‘DOWNLOAD NFE’ |
+> | JP05 | CNPJ | E | JP01 | N | 1-1 | 14 | CNPJ do destinatário da NF-e |
+> | JP06 | chNFe | E | JP01 | N | 1-10 | 44 | Chave de Acesso da NF-e |
+>
+> Marca-d'água da página: "MINUTA - 18/05/2015".
+
+| Ret Destinatário Cliente Secretaria de Fazenda Estadual Aplicação NF-e nfeDownloadNF Web Service : NfeDownloadNF Proc . |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Função: Serviço de Download da NF-e para uma determinada Chave de Acesso informada para as NF-e confirmadas pelo destinatário. Processo: síncrono. Método: nfeDownloadNF 4.13.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de download de NF-e Schema XML: downloadNFe v9.99.xsd _ |  |  |  |  |  |  |  |  |  |  |
+| Função: Serviço de Download da NF-e para uma determinada Chave de Acesso informada, para as NF-e confirmadas pelo destinatário. Processo: síncrono. Método: nfeDownloadNF 4.13.1 Leiaute Mensagem de Entrada Entrada: Estrutura XML com o pedido de download de NF-e Schema XML: downloadNFe_v9.99.xsd |  |  |  |  |  |  |  |  |  |  |
 | # | Campo | Ele |  | Pai |  | Tipo |  | Ocor. | Tam. | Descrição/Observação |
 | JP01 | downloadNFe | Rai |  | - |  | - |  | - | - | TAG raiz |
 |  |  | z |  |  |  |  |  |  |  |  |
 | JP02 | versao | A |  | JP01 |  | N |  | 1-1 | 2v2 | Versão do leiaute |
-| JP03 | tpAmb | E |  | JP01 |  | N |  | 1-1 | 1 I | dentificação do Ambiente: 1=Produção/2=Homologação |
+| JP03 | tpAmb | E |  | JP01 |  | N |  | 1-1 | 1 | Identificação do Ambiente: 1=Produção/2=Homologação |
 | JP04 | xServ | E |  | JP01 |  | C |  | 1-1 | 12 | Serviço Solicitado ‘DOWNLOAD NFE’ |
 | JP05 | CNPJ | E |  | JP01 |  | N |  | 1-1 | 14 | CNPJ do destinatário da NF-e |
 | JP06 | chNFe | E |  | JP01 |  | N |  | 1-10 | 44 | Chave de Acesso da NF-e |
-| 4.13.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com as NF-e encontradas Schema XML: retDownloadNFe v9.99.xsd _ |  |  |  |  |  |  |  |  |  |  |
+| 4.13.2 Leiaute Mensagem de Retorno Retorno: Estrutura XML com as NF-e encontradas Schema XML: retDownloadNFe_v9.99.xsd |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | Tip | Ocor. |  | Descrição/Observação |
 | # | Campo |  | Ele |  | Pai |  |  |  | Tam. |  |
 |  |  |  |  |  |  |  | o |  |  |  |
@@ -5037,7 +5498,7 @@ Manual de Orientação – Contribuinte NF-e
 |  |  |  |  |  |  |  | tipo do campo é base64Binary. |
 | JR14 | procNFe | CE | JR12 | xml | 0-1 |  | Estrutura “procNFe”, descompactada |
 | JR15 | schema | A | JR14 | C | 1-1 |  | Identificação do Schema XML Exemplo: |
-|  |  |  |  |  |  |  | procNFe v1.10.xsd. _ |
+|  |  |  |  |  |  |  | procNFe_v1.10.xsd. |
 | JR16 | &lt;any&gt; | G | JR14 | xml | 1-1 |  | Estrutura genérica do procNFe, informada com um |
 |  |  |  |  |  |  |  | XML conforme consta no atributo schema acima. |
 | JR17 | procNFeGrupoZip | CG | JR12 | G | 0-1 |  | Grupo contendo a NF-e compactada e o Protocolo de |
@@ -5170,7 +5631,7 @@ A resposta do WS da SEFAZ pode ser:
 |  | &lt;retDownloadNFe versao="1.00" xmlns="http://www.portalfiscal.inf.br/nfe"&gt; |
 | --- | --- |
 |  | &lt;tpAmb&gt;2&lt;/tpAmb&gt; |
-|  | &lt;verAplic&gt;XX v123&lt;/verAplic&gt; _ |
+|  | &lt;verAplic&gt;XX_v123&lt;/verAplic&gt; |
 |  | &lt;cStat&gt;631&lt;/cStat&gt; |
 |  | &lt;xMotivo&gt;Rejeição: CNPJ-Base do Destinatário difere do CNPJ-Base do Certificado Digital&lt;/xMotivo&gt; |
 |  | &lt;dhResp&gt;2011-11-24T10:02:46&lt;/dhResp&gt; |
@@ -5978,7 +6439,7 @@ Exemplo: consideremos que a chave de acesso tem a seguinte sequência de caracte
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | B PESOS | 4 | 3 | 2 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 |
 | C PONDERAÇÃO (A*B) | 20 | 6 | 0 | 54 | 0 | 28 | 18 | 15 | 0 | 0 | 18 | 81 | 8 | 7 | 0 | 0 | 8 | 15 | 0 | 54 | 40 | 35 | 0 | 5 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 35 | 32 | 0 | 0 | 18 | 48 | 49 | 18 | 0 | 4 | 18 | 2 |
-| Somatória das ponderações = 644 Dividindo a somatória das ponderações por 11 teremos, 644 /11 = 58 restando 6. Como o dígito verificador DV = 11 - (resto da divisão), portando 11 - 6 = 5 Neste caso o DV da chave de acesso da NF-e é igual a "5", valor este que deverá compor a chave de acesso totalizando a uma sequência de 44 caracteres. 5.5 Número do Recibo de Lote O número do Recibo do Lote deve ser gerado pelo Portal da Secretaria de Fazenda Estadual, com a seguinte regra de formação:  2 posições com o Código da UF onde foi entregue o lote (codificação do IBGE);  1 posição com o Tipo de Autorizador (0 ou 1=SEFAZ normal, 2=Contingência SCAN - RFB, 3=SEFAZ VIRTUAL-RS, 4=SEFAZ VIRTUAL-RFB);  12 posições numéricas sequenciais. campo Código da UF Tipo Autorizador sequencial Quantidade de 02 01 12 caracteres O sistema utiliza a codificação da UF definida pelo IBGE: Região Norte Região Nordeste Região Região Sul Região Centro- Sudeste Oeste 11-Rondônia 21-Maranhão 31-Minas 41-Paraná 50-Mato Grosso 12-Acre 22-Piauí Gerais 42-Santa do Sul 13-Amazonas 23-Ceará 32-Espírito Catarina 51-Mato Grosso 14-Roraima 24-Rio Grande do Santo 43-Rio Grande 52-Goiás 15-Pará Norte 33-Rio de do Sul 53-Distrito 16-Amapá 25-Paraíba Janeiro Federal 17-Tocantins 26-Pernambuco 35-São Paulo 27-Alagoas 28-Sergipe 29-Bahia |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Somatória das ponderações = 644 Dividindo a somatória das ponderações por 11 teremos, 644 /11 = 58 restando 6. Como o dígito verificador DV = 11 - (resto da divisão), portando 11 - 6 = 5 Neste caso o DV da chave de acesso da NF-e é igual a "5", valor este que deverá compor a chave de acesso totalizando a uma sequência de 44 caracteres. 5.5 Número do Recibo de Lote O número do Recibo do Lote deve ser gerado pelo Portal da Secretaria de Fazenda Estadual, com a seguinte regra de formação:  2 posições com o Código da UF onde foi entregue o lote (codificação do IBGE);  1 posição com o Tipo de Autorizador (0 ou 1=SEFAZ normal, 2=Contingência SCAN - RFB, 3=SEFAZ VIRTUAL-RS, 4=SEFAZ VIRTUAL-RFB);  12 posições numéricas sequenciais. O sistema utiliza a codificação da UF definida pelo IBGE: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 | campo | Código da UF | Tipo Autorizador | sequencial |
 | --- | --- | --- | --- |
@@ -6053,6 +6514,8 @@ O conjunto de caracteres representativos do Código de Barras CODE-128C encontra
 | --- | --- | --- | --- |
 
 Margem
+
+clara Margem
 
 clara
 
@@ -6182,7 +6645,7 @@ Poderá conter linhas divisórias internas separando as informações. Poderão 
 
 As informações adicionais de produto (TAG &lt;infAdProd&gt;) deverão constar impressas no DANFE logo abaixo do item ao qual se referirem.
 
-| empre que o conteúdo de um mesmo item for impresso utilizando-se mais de uma linha do uadro de “Dados dos Produtos/Serviços”, deverá ser aplicado um destaque divisório que entifique quais linhas foram utilizadas para cada item, a fim de distinguir com clareza um em do outro. O destaque divisório pode ser aplicado com o uso de linha (pontilhadas, ontinuas, ou tracejada), espaçamento duplo entre linhas, sombreamento ou qualquer outro curso ou efeito semelhante que resulte no destaque divisório. xemplo de destaque divisório com linha tracejada: |  |  |
+| Sempre que o conteúdo de um mesmo item for impresso utilizando-se mais de uma linha do quadro de “Dados dos Produtos/Serviços”, deverá ser aplicado um destaque divisório que identifique quais linhas foram utilizadas para cada item, a fim de distinguir com clareza um item do outro. O destaque divisório pode ser aplicado com o uso de linha (pontilhadas, continuas, ou tracejada), espaçamento duplo entre linhas, sombreamento ou qualquer outro recurso ou efeito semelhante que resulte no destaque divisório. Exemplo de destaque divisório com linha tracejada: |  |  |
 | --- | --- | --- |
 | Cód. Produto | Descrição do Produto/Serviço | NCM |
 | 123 | Camisa Social Masculina Manga Longa EAN 7890123456789 | 61099000 |
@@ -6203,15 +6666,15 @@ Exemplo de destaque divisório com espaço duplo:
 | Cód. Produto |  |  | Descrição do Produto/Serviço |  |  | NCM |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 123 124 125 |  |  | Camisa Social Masculina Manga Longa EAN 7890123456789 Camisa Social Masculina Manga Curta EAN 7890123456790 Camiseta Polo EAN 7890123456790 |  |  | 61099000 61099000 61099000 |  |  |
-| xemplo de destaque divisório com sombreamento: |  |  |  |  |  |  |  |  |
+| Exemplo de destaque divisório com sombreamento: |  |  |  |  |  |  |  |  |
 | Cód. Produto |  |  | Descrição do Produto/Serviço |  |  | NCM |  |  |
 | 123 |  |  | Camisa Social Masculina Manga Longa EAN 7890123456789 |  |  | 61099000 |  |  |
 |  | 124 |  |  | Camisa Social Masculina Manga Curta |  |  | 61099000 |  |
 |  |  |  |  | EAN 7890123456790 |  |  |  |  |
 | 125 |  |  | Camiseta Polo EAN 7890123456790 |  |  | 61099000 |  |  |
-| ssa exigência também se aplica no caso da utilização de uma mesma coluna para posição de outro campo, conforme o item 7.2. eve-se utilizar o quadro “Dados dos Produtos/Serviços” para detalhar as operações que ão caracterizem circulação de mercadorias ou prestações de serviços, e que exijam |  |  |  |  |  |  |  |  |
+| Essa exigência também se aplica no caso da utilização de uma mesma coluna para aposição de outro campo, conforme o item 7.2. Deve-se utilizar o quadro “Dados dos Produtos/Serviços” para detalhar as operações que não caracterizem circulação de mercadorias ou prestações de serviços, e que exijam |  |  |  |  |  |  |  |  |
 
-Deve-se utilizar o quadro “Dados dos Produtos/Serviços” para detalhar as operações que não caracterizem circulação de mercadorias ou prestações de serviços, e que exijam emissão de documentos fiscais (como transferência de créditos ou apropriação de incentivos fiscais, por exemplo).
+emissão de documentos fiscais (como transferência de créditos ou apropriação de incentivos fiscais, por exemplo).
 
 Nas situações em que o valor unitário comercial for diferente do valor unitário tributável, ambas as informações deverão estar expressas e identificadas no DANFE, podendo ser utilizada uma das linhas adicionais previstas, ou o campo de informações adicionais.
 
@@ -6236,10 +6699,14 @@ Deverá conter todas as Informações Adicionais da NF-e incluídas nas TAGs &lt
 
 7.1.7 Reservado ao Fisco
 
-| scal, esse quadro não estará presente. .1.8 Quadro do Transportador campo identificação da Modalidade do Frete deverá ser preenchido com um dos eguintes códigos:  0 – Emitente;  1 – Dest/Rem;  2 – Terceiros;  9 – Sem Frete; xemplo de preenchimento: |  |  |
+O contribuinte não deverá preencher este quadro, sendo seu preenchimento de uso
+
+| exclusivo do fisco. Em caso de utilização de formulário de segurança provido de estampa fiscal, esse quadro não estará presente. 7.1.8 Quadro do Transportador campo identificação da Modalidade do Frete deverá ser preenchido com um dos seguintes códigos:  0 – Emitente;  1 – Dest/Rem;  2 – Terceiros;  9 – Sem Frete; Exemplo de preenchimento: |  |  |
 | --- | --- | --- |
 | Nome / Razão Social | Frete por Conta 0 - Emitente | Código ANTT |
-| .2 Possibilidade de Uso de Uma Mesma Coluna Com Mais de Um Campo no Quadro “Dados dos Produtos/Serviços” |  |  |
+| 7.2 Possibilidade de Uso de Uma Mesma Coluna Com Mais de Um Campo no Quadro “Dados dos Produtos/Serviços” |  |  |
+
+O
 
 É permitida a utilização de uma mesma coluna para aposição de outro campo no quadro “Dados dos Produtos/Serviços” do DANFE.
 
@@ -6656,18 +7123,44 @@ Manual de Orientação – Contribuinte NF-e
 
 O leiaute de impressão DANFE prevê dois campos de conteúdo variável logo abaixo do local onde é impressa a chave de acesso, de acordo com a seguinte disposição:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1 1- SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |  |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1- SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |  |  |
 | --- | --- | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |  |  |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |  |  |
 |  |  | Campo 1 de conteúdo variável |  |
 |  |  | Campo 2 de conteúdo variável |  |
-| do destes campos é função da forma de emissão da NF-e. missão Normal da NF-e e SVC-XX ão de NF-e normal e a emissão com a utilização da Sefaz Virtual de Contingência ente Nacional (SVC-AN) ou da Sefaz Virtual de Contingência do RS (SVC-RS) são onclusivas de emissão da NF-e, pois é dada a autorização de uso para a NF-e, sem ade de posterior transmissão para a SEFAZ. asos, após a obtenção da autorização de uso da NF-e o emissor poderá imprimir o em papel comum, informando o número do protocolo de autorização de uso e a data de autorização no Campo 2, de acordo com a seguinte disposição: |  |  |  |
+| destes campos é função da forma de emissão da NF-e. Emissão Normal da NF-e e SVC-XX de NF-e normal e a emissão com a utilização da Sefaz Virtual de Contingência Nacional (SVC-AN) ou da Sefaz Virtual de Contingência do RS (SVC-RS) são conclusivas de emissão da NF-e, pois é dada a autorização de uso para a NF-e, sem de posterior transmissão para a SEFAZ. casos, após a obtenção da autorização de uso da NF-e o emissor poderá imprimir o em papel comum, informando o número do protocolo de autorização de uso e a data de autorização no Campo 2, de acordo com a seguinte disposição: |  |  |  |
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1 1-SAÍDA CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 Nº 999.999.999 SÉRIE 999 Consulta de autenticidade no portal nacional da NF-e FOLHA 01/01 www.nfe.fazenda.gov.br/portal ou no site da Sefaz Autorizadora PROTOCOLO DE AUTORIZAÇÃO DE USO 11090123456789 12/03/2009 10:00:00 Campo 1 conterá a mensagem informando onde pode ser consultada a autenticidade da F-e a partir do valor da chave de acesso. .9.2 Emissão da NF-e em Contingência com Impressão do DANFE em Formulário de Segurança | DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+<!-- figura f86f919e1f1e -->
+
+> **[Figura, página 158, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
+
+O conteúdo
+
+7.9.1
+
+A emissão do Ambiente formas necessidade
+
+Nestes DANFE e a hora
+
+| Campo 1 conterá a mensagem informando onde pode ser consultada a autenticidade da NF-e a partir do valor da chave de acesso. 7.9.2 Emissão da NF-e em Contingência com Impressão do DANFE em Formulário de Segurança | DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0- ENTRADA 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- | --- |
-|  |  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  |  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  |  | Consulta de autenticidade no portal nacional da NF-e www.nfe.fazenda.gov.br/portal ou no site da Sefaz Autorizadora |
-|  |  | PROTOCOLO DE AUTORIZAÇÃO DE USO 11090123456789 12/03/2009 10:00:00 |
+|  |  | 11090123456789 12/03/2009 10:00:00 PROTOCOLO DE AUTORIZAÇÃO DE USO |
+
+<!-- figura f86f919e1f1e -->
+
+> **[Figura, página 158, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
+
+O
 
 O uso do formulário de segurança (FS ou FS-DA) para impressão do DANFE é a forma de contingência mais simples. As NF-e devem ser transmitidas posteriormente para a SEFAZ quando cessados os problemas técnicos que impediam a transmissão.
 
@@ -6682,14 +7175,27 @@ Manual de Orientação – Contribuinte NF-e
 
 Neste caso, o emissor deverá gerar o Código de Barras Adicional “Dados da NF-e” no Campo 1 e a representação numérica deste Código de Barras Adicional no Campo 2:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 0-ENTRADA 1 CHAVE DE ACESSO 1-SAÍDA Nº 999.999.999 DADOS DA NF-E 9999 9999 9999 9999 9999 9999 9999 9999 9999 Código de Barras Adicional dos Dados da NF-e será formado pelo seguinte conteúdo, em total de 36 caracteres: cUF tpEmis CNPJ vNF ICMSp ICMSs DD DV Quantidade de caracteres 02 01 14 14 01 01 02 01  cUF = Código da UF do destinatário ou remetente do Documento Fiscal, informar 99 quando a operação for de comércio exterior;  tpEmis = Forma de Emissão da NF-e, informar 2-Contingência FS ou 5- Contingência FS- DA, conforme o Anexo I.  CNPJ = CNPJ do destinatário ou do remetente, informar zeros no caso de operação com o exterior ou o CPF caso o destinatário ou remetente seja pessoa física;  vNF = Valor Total da NF-e (sem ponto decimal, informar sempre os centavos); | DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1 1-SAÍDA Nº 999.999.999 |  |
+<!-- figura 4ff6aaf3f6c2 -->
+
+> **[Figura, página 159, descrita em texto a partir da imagem]**
+>
+> Modelo: cabeçalho do DANFE com dois códigos de barras, sobre fundo de formulário de segurança
+>
+> - Coluna da esquerda: **DANFE**; "DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA"; "0-ENTRADA / 1-SAÍDA" com caixa preenchida com "1"; "Nº 999.999.999".
+> - Coluna da direita, de cima para baixo: código de barras (exemplo); "9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999" com o rótulo "CHAVE DE ACESSO"; segundo código de barras; campo "DADOS DA NF-E" com "9999 9999 9999 9999 9999 9999 9999 9999 9999".
+
+| Código de Barras Adicional dos Dados da NF-e será formado pelo seguinte conteúdo, em total de 36 caracteres:  cUF = Código da UF do destinatário ou remetente do Documento Fiscal, informar 99 quando a operação for de comércio exterior;  tpEmis = Forma de Emissão da NF-e, informar 2-Contingência FS ou 5- Contingência FS- DA, conforme o Anexo I.  CNPJ = CNPJ do destinatário ou do remetente, informar zeros no caso de operação com o exterior ou o CPF caso o destinatário ou remetente seja pessoa física;  vNF = Valor Total da NF-e (sem ponto decimal, informar sempre os centavos); | DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1-SAÍDA Nº 999.999.999 1 |  |
 | --- | --- | --- |
 |  |  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
-|  |  | DADOS DA NF-E 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  |  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 DADOS DA NF-E |
+
+O um
 
 |  | cUF | tpEmis | CNPJ | vNF | ICMSp | ICMSs | DD | DV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Quantidade de caracteres | 02 | 01 | 14 | 14 | 01 | 01 | 02 | 01 |
+
+ ICMSp = Destaque de ICMS próprio na NF-e no seguinte formato:
 
 o 1 = há destaque de ICMS próprio; o 2 = não há destaque de ICMS próprio.
 
@@ -6716,14 +7222,34 @@ Manual de Orientação – Contribuinte NF-e
 
 Após o registro do EPEC o emissor poderá imprimir o DANFE em papel comum devendo consignar o número e data e hora do protocolo de autorização do EPEC no campo 2:
 
-| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 |  |
+| DANFE DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA 0-ENTRADA 1-SAÍDA Nº 999.999.999 SÉRIE 999 FOLHA 01/01 1 |  |
 | --- | --- |
-|  | CHAVE DE ACESSO 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 |
+|  | 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 CHAVE DE ACESSO |
 |  | Consulta de autenticidade no portal da NF-e www.nfe.fazenda.gov.br/portal |
-|  | PROTOCOLO DE AUTORIZAÇÃO DO EPEC 11090123456789 12/03/2009 10:00:00 |
-| tros arca d’Água ário poderá conter marca d’água desde que não prejudique a legibilidade dos dados s. mpressão do Número da Folha o de ordem e o número total de folhas deverão ser impressos na parte superior de a das folhas do DANFE, inclusive na primeira, mesmo que se utilize uma única imitações da Impressora rmato retrato, for necessária a utilização de uma margem superior ou inferior maior, limitações da impressora, a redução necessária poderá ser feita somente na altura |  |
+|  | 11090123456789 12/03/2009 10:00:00 PROTOCOLO DE AUTORIZAÇÃO DO EPEC |
+| Outros Marca d’Água poderá conter marca d’água desde que não prejudique a legibilidade dos dados Impressão do Número da Folha de ordem e o número total de folhas deverão ser impressos na parte superior de das folhas do DANFE, inclusive na primeira, mesmo que se utilize uma única Limitações da Impressora formato retrato, for necessária a utilização de uma margem superior ou inferior maior, limitações da impressora, a redução necessária poderá ser feita somente na altura |  |
 
-7.10 Outros
+<!-- figura f86f919e1f1e -->
+
+> **[Figura, página 160, descrita em texto a partir da imagem]**
+>
+> Exemplo: código de barras
+>
+> Apenas um código de barras de exemplo, sem texto junto.
+
+7.10
+
+7.10.1
+
+O formulário impressos.
+
+7.10.2
+
+O número cada uma folha.
+
+7.10.3
+
+Se, no devido a do quadro de “Dados dos Produtos/Serviços” deslocando os campos seguintes para cima pelo valor desta redução. Essa redução não é permitida no formato paisagem.
 
 7.10.4 Código de Barras
 
@@ -6795,6 +7321,21 @@ A alta disponibilidade é uma das premissas básicas do sistema da NF-e e os sis
 
 Atualmente existem as seguintes modalidades de emissão de NF-e:
 
+<!-- figura 5e45eb3151d3 -->
+
+> **[Figura, página 162, descrita em texto a partir da imagem]**
+>
+> Diagrama: Formas de emissão da NF-e
+>
+> No centro, **EMISSÃO**, com quatro setas para:
+>
+> - Normal
+> - FS-DA
+> - SVC
+> - EPEC
+>
+> Marca-d'água "MINUTA".
+
 Normal
 
 EMISSÃO
@@ -6849,12 +7390,28 @@ O processo de emissão normal é a situação desejada e mais adequada para o em
 
 Nesta situação a emissão das NF-e é realizada normalmente com a impressão do DANFE em papel comum, após o recebimento da autorização de uso da NF-e.
 
+<!-- figura 523f6111850c -->
+
+> **[Figura, página 164, descrita em texto a partir da imagem]**
+>
+> Fluxo: Emissão de NF-e – modalidade normal
+>
+> Participantes: Contribuinte (operador, servidor e impressora) e SEFAZ Autorizadora.
+>
+> 1. Contribuinte: gera a NF-e (operador → servidor)
+> 2. Contribuinte → SEFAZ Autorizadora: transmite a NF-e
+> 3. Contribuinte: imprime o DANFE (servidor → impressora)
+>
+> DANFE impresso em PAPEL COMUM.
+
 Emissão de NF-e – modalidade normal
 
 | (2) |  |
 | --- | --- |
 
-(1) (2)
+Contribuinte SEFAZ Autorizadora
+
+(1)
 
 (3)
 
@@ -6874,7 +7431,7 @@ Sendo identificada a existência de qualquer incidente que prejudique ou impossi
 
  atribuir novo número de NF-e para as NF-e transmitidas que estão pendentes de retorno;  alterar o campo tpEmis para “5”1;  informar o motivo de entrada em contingência com data, hora com minutos e segundos do seu início, que devem ser impressas no DANFE;  regerar o XML da NF-e com outro número e, eventualmente, outra série, caso já tenha transmitido a NF-e com o campo tpEmis com valor “1”;
 
-1 Se a empresa estiver utilizando seu estoque de FS-IA nos termos do Convênio ICMS 58/95, deverá utilizar o campo tpEmis com valor  “2”1
+1 Se a empresa estiver utilizando seu estoque de FS-IA nos termos do Convênio ICMS 58/95, deverá utilizar o campo tpEmis com valor “2”1
 
 Pág. 164 / 311
 
@@ -6889,14 +7446,36 @@ Manual de Orientação – Contribuinte NF-e
 
 o uma das vias permitirá o trânsito das mercadorias e deverá ser mantida em arquivo pelo destinatário pelo prazo estabelecido na legislação tributária para a guarda de documentos fiscais; o a outra via deverá ser mantida em arquivo pelo emitente pelo prazo estabelecido na legislação tributária para a guarda dos documentos fiscais.
 
- transmitir as NF-e imediatamente após a cessação dos problemas técnicos que impediam a transmissão da NF-e, observando o prazo limite de transmissão na legislação;  a Chave de Acesso da NF-e é a mesma Chave de Acesso do DANFE emitido em Formulário  de Segurança;  tratar as NF-e transmitidas por ocasião da ocorrência dos problemas técnicos que estão pendentes de retorno.
+ transmitir as NF-e imediatamente após a cessação dos problemas técnicos que impediam a transmissão da NF-e, observando o prazo limite de transmissão na legislação;  a Chave de Acesso da NF-e é a mesma Chave de Acesso do DANFE emitido em Formulário de Segurança;  tratar as NF-e transmitidas por ocasião da ocorrência dos problemas técnicos que estão pendentes de retorno.
+
+<!-- figura 27a386f8844e -->
+
+> **[Figura, página 165, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência FS - Formulário de Segurança
+>
+> Participantes: Contribuinte (usuário e servidor) e SEFAZ Autorizadora (o caminho até ela está bloqueado, com símbolo de proibido).
+>
+> - (1) Usuário → servidor do contribuinte.
+> - (2) Servidor → impressora: DANFE impresso em FS.
+> - (3) Servidor → SEFAZ Autorizadora: transmissão posterior.
+>
+> Quadro de passos:
+>
+> 1. Gerar NF-e;
+> 2. Imprimir DANFE;
+> 3. transmitir NF-e após superados os problemas técnicos.
+>
+> Legenda: "DANFE Impresso em FS", com miniatura de uma nota em formulário de segurança com estampa fiscal (exemplo).
 
 Contingência FS – Formulário de Segurança
 
 | (3) |  |
 | --- | --- |
 
-(1) (3)
+Contribuinte SEFAZ Autorizadora
+
+(1)
 
 (2)
 
@@ -7047,21 +7626,41 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
+<!-- figura 8bcfe2beb9b6 -->
+
+> **[Figura, página 169, descrita em texto a partir da imagem]**
+>
+> Fluxo: SVC – SEFAZ Virtual de Contingência
+>
+> Participantes: Contribuinte (operador, servidor e impressora), SEFAZ Autorizadora (marcada com sinal de proibido, fora do ar) e SVC-XX.
+>
+> 1. Contribuinte: gera a NF-e
+> 2. Contribuinte → SVC-XX: transmite a NF-e
+> 3. Contribuinte: imprime o DANFE
+>
+> DANFE impresso em PAPEL COMUM.
+
 Nota: No momento que a empresa detecta a indisponibilidade do ambiente de autorização normal, pode ser que tenha enviado uma NF-e e não tenha obtido o resultado deste pedido de autorização de uso. Neste caso, deve gerar outro número de NF-e, evitando que seja autorizado o mesmo número e série de NF-e no ambiente da SEFAZ autorizadora e da SVC.
 
 b) Controle do campo Tipo de Emissão (tpEmis)
 
-|  | so garante que duas Chaves de utorizadas na SEFAZ autorizadora nor lgumas regras de validação fora ncionamento da SVC, da forma que s |  |  |  |  |  |
+O campo “tpEmis” faz parte da Chave de Acesso desde a versão 2.0 do leiaute da NF-e e
+
+|  | isso garante que duas Chaves de autorizadas na SEFAZ autorizadora normal Algumas regras de validação foram funcionamento da SVC, da forma que |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Ambiente de Autorização |  |  |  |
-| C | ampo tpEmis |  | Normal | SVC-AN | SVC-RS | SCAN |
-| 1 | -Emissão Normal |  | OK | -x- | -x- | -x- |
-| 2 | -Contingência em Formulário de Segu | rança | OK | -x- | -x- | -x- |
-| 3 | -Contingência SCAN (desativado) |  | -x- | -x- | -x- | OK |
-| 4-Contingência EPEC | -Contingência EPEC |  | OK | -x- | -x- | -x- |
+|  | Campo tpEmis |  | Normal | SVC-AN | SVC-RS | SCAN |
+|  | 1-Emissão Normal |  | OK | -x- | -x- | -x- |
+|  | 2-Contingência em Formulário de | Segurança | OK | -x- | -x- | -x- |
+|  | 3-Contingência SCAN (desativado) |  | -x- | -x- | -x- | OK |
+|  | 4-Contingência EPEC |  | OK | -x- | -x- | -x- |
 | 5-Contingência em Formulário de Segurança FS-DA |  |  | OK | -x- | -x- | -x- |
 | 6-Contingência SVC-AN |  |  | -x- | OK | -x- | -x- |
 | 7-Contingência SVC-RS |  |  | -x- | -x- | OK | -x- |
+
+Acesso exatamente iguais não conseguirão ser e na SEFAZ Virtual de Contingência.
+
+implementadas garantindo a integridade do segue:
 
 Pág. 169 / 311
 
@@ -7113,6 +7712,21 @@ Manual de Orientação – Contribuinte NF-e
 
 Esta modalidade de contingência é baseada no conceito de Evento Prévio de Emissão em Contingência – EPEC, que contém as principais informações da NF-e que serão emitidas em contingência, que será prestada pelo emissor para SEFAZ.
 
+<!-- figura 9257aaf75011 -->
+
+> **[Figura, página 171, descrita em texto a partir da imagem]**
+>
+> Fluxo: EPEC – visão geral (NF-e)
+>
+> Participantes: Empresa Emitente de NF-e, SEFAZ Autorizadora para a UF e o Web Service de Registro de Eventos – Ambiente Nacional.
+>
+> 1. Empresa → gera a NF-e.
+> 2. NF-e → SEFAZ Autorizadora para a UF: seta interrompida, "Impossibilidade de transmissão SEFAZ".
+> 3. NF-e → EPEC: "Gerar EPEC".
+> 4. EPEC → Web Service de Registro de Eventos – Ambiente Nacional: "Transmissão do evento EPEC" (ícones de celulares e telefone sobre a seta).
+>
+> Marca-d'água "MINUTA".
+
 EPEC – visão geral
 
 NF-e
@@ -7158,7 +7772,44 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
+<!-- figura fa267e6e9177 -->
+
+> **[Figura, página 172, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência EPEC – Evento Prévio de Emissão em Contingência
+>
+> Participantes: Contribuinte (operador, servidor e impressora), SEFAZ Autorizadora e EPEC (RFB). O caminho até a SEFAZ Autorizadora está marcado como bloqueado (sinal de proibido).
+>
+> 1. Contribuinte: gera a NF-e
+> 2. Contribuinte → EPEC (RFB): gera e transmite o EPEC
+> 3. Contribuinte: imprime o DANFE
+> 4. Contribuinte → SEFAZ Autorizadora: transmite a NF-e após superados os problemas técnicos
+>
+> DANFE impresso em PAPEL COMUM.
+
 Contingência EPEC – Evento Prévio de Emissão em Contingência
+
+<!-- figura 353b25961a13 -->
+
+> **[Figura, página 172, descrita em texto a partir da imagem]**
+>
+> Fluxo: Contingência EPEC
+>
+> Participantes: Contribuinte (usuário e servidor), SEFAZ Autorizadora e EPEC (RFB).
+>
+> - (1) Usuário → servidor do contribuinte.
+> - (2) Servidor → EPEC (RFB): envio do EPEC.
+> - (3) Servidor → impressora: DANFE impresso em papel comum.
+> - (4) Servidor → SEFAZ Autorizadora: caminho bloqueado (símbolo de proibido); transmissão posterior.
+>
+> Quadro de passos:
+>
+> 1. Gerar NF-e;
+> 2. Gerar e Transmitir EPEC;
+> 3. Imprimir DANFE;
+> 4. Transmitir NF-e após superados os problemas técnicos
+>
+> Legenda: "DANFE impresso em PAPEL COMUM".
 
 Contribuinte SEFAZ Autorizadora
 
@@ -7187,6 +7838,52 @@ DANFE impresso em PAPEL COMUM
 8.1.5 Quadro Resumo das modalidades de emissão da NF-e
 
 A seguir resumimos os principais procedimentos necessários para adequar a NF-e para a modalidade de emissão desejada.
+
+<!-- figura d345234042b0 -->
+
+> **[Figura, página 172, descrita em texto a partir da imagem]**
+>
+> Fluxo: Quadro resumo das modalidades de emissão da NF-e
+>
+> Todas partem de "Geração NF-e Normal (tpEmis=1)" e terminam em "Despacho Mercadoria", que só ocorre depois do DANFE impresso.
+>
+> **Normal (`tpEmis=1`)**
+>
+> 1. Assinatura do XML
+> 2. Transmissão da NF-e
+> 3. DANFE Papel Comum
+> 4. Despacho Mercadoria
+>
+> **Contingência em Formulário de Segurança (`tpEmis=2`)**
+>
+> 1. Alteração Tipo de Emissão
+> 2. Assinatura do XML alterado
+> 3. Daqui saem dois caminhos:
+>    - DANFE FS → Despacho Mercadoria; e DANFE FS → Arquivar uma via
+>    - Transmissão da NF-e
+>
+> **Contingência Eletrônica (`tpEmis=4`)**
+>
+> 1. Alteração Tipo de Emissão
+> 2. Daqui saem dois caminhos:
+>    - Geração do Evento EPEC → Assinatura do XML do Evento EPEC → Transmissão do Evento EPEC → DANFE Papel Comum → Despacho Mercadoria; e DANFE Papel Comum → Arquivar uma via
+>    - Assinatura do XML alterado → Transmissão da NF-e
+>
+> **Contingência em Formulário de Segurança FS-DA (`tpEmis=5`)**
+>
+> 1. Alteração Tipo de Emissão
+> 2. Assinatura do XML alterado
+> 3. Daqui saem dois caminhos:
+>    - DANFE FS-DA → Despacho Mercadoria; e DANFE FS-DA → Arquivar uma via
+>    - Transmissão da NF-e
+>
+> **Contingência SVC-AN (`tpEmis=6`) ou SVC-RS (`tpEmis=7`)**
+>
+> 1. Alteração Tipo de Emissão
+> 2. Assinatura do XML alterado
+> 3. Transmissão da NF-e para SVC-XX
+> 4. DANFE Papel Comum
+> 5. Despacho Mercadoria
 
 Pág. 172 / 311
 
@@ -7234,9 +7931,55 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
+<!-- figura 8a441f9758b2 -->
+
+> **[Figura, página 174, descrita em texto a partir da imagem]**
+>
+> Modelo: nota fiscal antiga impressa em formulário de segurança (digitalização, exemplo)
+>
+> Formulário em paisagem, "NOTA FISCAL SÉRIE [ilegível]", com as marcações "SAÍDA" (marcada com X) e "ENTRADA", código de barras no alto à direita, canhoto vertical à esquerda e blocos: emitente e natureza da operação; DESTINATÁRIO / REMETENTE; DADOS DO PRODUTO; DESCRIÇÃO DOS SERVIÇOS; CÁLCULO DO IMPOSTO; TRANSPORTADOR/VOLUMES TRANSPORTADOS; DADOS ADICIONAIS; RESERVADO AO FISCO. No canto inferior direito, o selo "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", "SÉRIE BA", "Nº 442339329". Dois códigos de barras no rodapé. Os dados preenchidos (dado de exemplo) são [ilegível] em detalhe.
+
+<!-- figura 0574249bc2ce -->
+
+> **[Figura, página 174, descrita em texto a partir da imagem]**
+>
+> Modelo: Formulário de segurança com estampa fiscal - Modelo Paisagem
+>
+> - Folha: 297 mm (largura) x 210 mm (altura, "com 10 mm de área branca no rodapé").
+> - Brasão da República ao fundo, no lado esquerdo-central: largura "Aprox. 77 mm", altura "Proxim. 83 mm".
+> - Fundo com padrão de segurança e marcas "DA-e" à esquerda.
+> - Canto inferior direito: caixa de 85 mm (largura) x 40 mm (altura) com a "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", "SÉRIE XX", "Nº 000000000".
+> - Abaixo da caixa, faixa de 10 mm com a legenda "IMPRESSÃO DE CÓDIGO DE BARRAS MODELO COD. 39, POR IMPRESSÃO ELETRÔNICA DE DADOS VARIÁVEIS" seguida de um código de barras de exemplo.
+
 | Exemplo de FS Exemplo de FS-DA A identificação do formulário de segurança fabricado em papel de segurança não é tão evidente como é o formulário com calcografia, pois a primeira vista é um papel branco facilmente confundido com um papel comum. A distinção deste papel de segurança deve ser feito pela filigrana (marca d’água) existente no seu corpo; pela seriação composta por duas letras e numeração sequencial de nove números aposta no espaço normalmente reservado ao fisco; pela impressão da identificação do adquirente e pelo códigos de barras impressos no rodapé inferior. O FS –IA possui filigrana caracterizada com o brasão de Armas da República intercalada com a expressão “NOTA FISCAL”, enquanto que o FS-DA possui filigrana caracterizada pelo brasão das Armas da República intercalada com o logotipo do Documento Auxiliar de Documentos Fiscais Eletrônicos. Estas filigranas somente se tornam visíveis contra a luz, conformes exemplos e modelos reproduzidos nas figuras abaixo |  |
 | --- | --- |
 | Ex. FS com os detalhes da filigrana que só é visível contra luz. No FS-DA teremos o logotipo do Documento Auxiliar de Documentos Fiscais Eletrônicos no lugar da expressão “NOTA FISCAL”. |  |
+
+<!-- figura dbd393050e84 -->
+
+> **[Figura, página 174, descrita em texto a partir da imagem]**
+>
+> Exemplo: Foto do mesmo formulário série FA mostrando o fundo de segurança
+>
+> Outra fotografia da nota fiscal (série FA, "Nº 030367366"), em iluminação que deixa visível o fundo de segurança impresso no papel (brasão e inscrições). Os dados preenchidos são de exemplo e não são reproduzidos.
+
+<!-- figura f5e726a4817c -->
+
+> **[Figura, página 174, descrita em texto a partir da imagem]**
+>
+> Exemplo: Foto de uma nota fiscal em papel com SÉRIE FA
+>
+> Fotografia de um formulário de Nota Fiscal preenchido. Blocos, de cima para baixo:
+>
+> - Cabeçalho: "NOTA FISCAL SÉRIE", marcação [X] SAÍDA / [ ] ENTRADA; dados do emitente, CNPJ e inscrição estadual (dado de exemplo)
+> - Destinatário/Remetente (dado de exemplo)
+> - Dados do produto (uma linha; valores [ilegível])
+> - Descrição dos serviços
+> - Cálculo do imposto (valores [ilegível])
+> - Transportador/volumes transportados
+> - Dados adicionais e "Reservado ao fisco"
+>
+> No canto inferior direito, em destaque: "SÉRIE FA" e "Nº 030367366". Na base, códigos de barras e anotação manuscrita [ilegível].
 
 Pág. 174 / 311
 
@@ -7247,6 +7990,14 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
+<!-- figura 55b072d247d1 -->
+
+> **[Figura, página 175, descrita em texto a partir da imagem]**
+>
+> Modelo: Marca "DA-e" do FS-DA
+>
+> Marca gráfica "DA-e": letras "DA" e um "e" dentro de uma elipse inclinada, sobre o mapa do Brasil, em tons de cinza.
+
 Modelo da filigrana característica do papel de segurança exclusivo para o FS-DA
 
 8.2.2 Localização da Estampa Fiscal no FS -DA
@@ -7254,6 +8005,21 @@ Modelo da filigrana característica do papel de segurança exclusivo para o FS-D
 A estampa fiscal é impressa na área reservado ao fisco que está localizada no canto inferior direito do formulário de segurança.
 
 Nesta mesma área também é impresso a série e o número de controle do impresso. Assim, o emissor deve tomar os cuidados necessários para que o recibo do canhoto de entrega não utilize o espaço de 40 mm x 85 mm do canto inferior do impresso, deslocando-o para a parte superior do formulário.
+
+<!-- figura 1857b6e6345f -->
+
+> **[Figura, página 175, descrita em texto a partir da imagem]**
+>
+> Modelo: Padrão de fundo de segurança do FS-DA (brasão e marca DA-e) com medidas
+>
+> Fundo cinza com padrão repetido de brasões da República ("REPÚBLICA FEDERATIVA DO BRASIL - 15 DE NOVEMBRO DE 1889") alternados com a marca "DA-e" sobre o mapa do Brasil. Medidas indicadas:
+>
+> - "Aprox. 128 mm": distância horizontal entre os centros de dois brasões.
+> - "Aprox. 75 mm": altura do brasão.
+> - "Aprox. 40 mm": altura da marca "DA-e".
+> - "Aprox. 52 mm": largura da marca "DA-e".
+> - "Aprox. 128 mm": distância vertical entre brasões.
+> - "Aprox. 68 mm": largura do brasão.
 
 Modelo das dimensões e posicionamento das filigranas no papel de segurança para FS-DA
 
@@ -7265,6 +8031,27 @@ Pág. 175 / 311
 Nota Fiscal Eletrônica
 
 Manual de Orientação – Contribuinte NF-e
+
+<!-- figura 163555146776 -->
+
+> **[Figura, página 176, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE retrato impresso em formulário de segurança (digitalização de exemplo)
+>
+> Blocos de cima para baixo: canhoto de recebimento com quadro "NF-e Nº 000.000.001 SÉRIE: 100"; identificação do emitente, quadro **DANFE** ("Documento Auxiliar da Nota Fiscal Eletrônica", Saída 1 / Entrada 2, caixa "1", "Nº 000.000.001", "SÉRIE: 100", "Página 1 / 1") e código de barras da chave de acesso; natureza da operação (VENDA), inscrições e chave; DESTINATÁRIO/REMETENTE; FATURA; CÁLCULO DO IMPOSTO; TRANSPORTADOR/VOLUMES TRANSPORTADOS; DADOS DO PRODUTO (seis itens, produtos de pão [?]); CÁLCULO DO ISSQN; DADOS ADICIONAIS e reservado ao fisco. No canto inferior direito, o selo "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", "SÉRIE XX", "Nº 000000000", e abaixo um código de barras. Os demais valores são [ilegível].
+
+<!-- figura 5130f4b43120 -->
+
+> **[Figura, página 176, descrita em texto a partir da imagem]**
+>
+> Modelo: formulário de segurança, Modelo Retrato (medidas)
+>
+> - Título: **Modelo Retrato**.
+> - Largura: **210 mm**.
+> - Altura: **297 mm (com 10 mm de área branca no rodapé)**.
+> - Brasão de fundo (marca d'água) no centro: largura **Aprox. 77 mm**, altura **Proxim. 83 mm**.
+> - Área da estampa fiscal no canto inferior direito: **85mm** de largura por **40mm** de altura, com "ESTAMPA FISCAL - REPÚBLICA FEDERATIVA DO BRASIL", "SÉRIE XX", "Nº 000000000".
+> - Faixa de rodapé de **10mm**, com o quadro "IMPRESSÃO DE CÓDIGO DE BARRAS MODELO CÓD. 39, POR IMPRESSÃO ELETRÔNICA DE DADOS VARIÁVEIS" apontando para um código de barras.
 
 Ex. de DANFE com recibo deslocado para a parte superior.
 
@@ -7286,6 +8073,20 @@ O formulário de segurança pode ser utilizado para impressão do DANFE em qualq
 | em FS-IA (Convênio ICMS 58/57) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | em FS-DA (Convênio ICMS 110/08) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | DANFE regular / DANFE irregular / DANFE regular, mas requer opção do emissor |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+<!-- figura 62e32b90c63f -->
+
+> **[Figura, página 176, descrita em texto a partir da imagem]**
+>
+> Tabela: situação do DANFE por tipo de papel e modalidade de emissão da NF-e (na figura, ícones: certo verde = DANFE regular; X vermelho = DANFE irregular; polegar verde = DANFE regular, mas requer opção do emissor)
+>
+> | Impressão do DANFE | Normal | FS-IA | FS-DA | SVC ou SCAN | EPEC ou DPEC |
+> |---|---|---|---|---|---|
+> | em papel comum | regular | irregular | irregular | regular | regular |
+> | em FS-IA (Convênio ICMS 58/57) | regular, mas requer opção do emissor | regular | irregular | regular, mas requer opção do emissor | regular, mas requer opção do emissor |
+> | em FS-DA (Convênio ICMS 110/08) | regular, mas requer opção do emissor | irregular | regular | regular, mas requer opção do emissor | regular, mas requer opção do emissor |
+>
+> As colunas 4 e 5 são SVC e EPEC na versão 6.00 do manual, e SCAN e DPEC na versão 5.00.
 
 Pág. 176 / 311
 
@@ -7395,11 +8196,11 @@ Os destinatários que não sejam credenciados para operar com a NF-e poderão es
 
 A modalidade tecnológica de intercâmbio do documento eletrônico entre o emissor e receptor deve ser acordada entre ambos, respeitando o sigilo fiscal e o padrão de conteúdo de dados definido neste item. As formas mais comuns de troca de informações entre as empresas no comércio eletrônico (B2B) são:
 
- troca de mensagens em sistema específico, baseado em WEB ou rede privativa;  troca de arquivos  via EDI (Intercambio Eletrônico de Dados), baseado em WEB ou rede privada, ou outros protocolos de troca de arquivos rastreáveis;  troca de mensagens via e-mail;  disponibilização de informações em portais, com acesso sob demanda e autenticação de acesso.
+ troca de mensagens em sistema específico, baseado em WEB ou rede privativa;  troca de arquivos via EDI (Intercambio Eletrônico de Dados), baseado em WEB ou rede privada, ou outros protocolos de troca de arquivos rastreáveis;  troca de mensagens via e-mail;  disponibilização de informações em portais, com acesso sob demanda e autenticação de acesso.
 
 10.2 Distribuição de Documentos Autorizados e Informações de B2B
 
-| No próximo item, é definida a forma de compartilhamentos dos documentos autorizados pela SEFAZ (NF-e, Cancelamento e Evento). É possível também a distribuição de informações unicamente em um padrão B2B mais amplo, incluindo informações relacionadas com a logística de entrega, transporte e armazenamento das mercadorias que estão sendo transitadas entre os diferentes entes. Na adoção deste modelo mais amplo, é aconselhável evitar a definição de padrões específicos de determinada empresa, tentando adotar padrões setoriais, nacionais ou internacionais, que atendam um maior número de empresas emitentes ou destinatárias de NF-e diminuindo o custo de customizações específicas. De uma forma geral, esta estrutura de dados que engloba as informações dos documentos autorizados e as informações de logística da circulação de mercadorias entre as empresas, obedece a um padrão, conforme exemplo abaixo: |  |  |  |  |  |  |  |
+| No próximo item, é definida a forma de compartilhamentos dos documentos autorizados pela SEFAZ (NF-e, Cancelamento e Evento). É possível também a distribuição de informações unicamente em um padrão B2B mais amplo, incluindo informações relacionadas com a logística de entrega, transporte e armazenamento das mercadorias que estão sendo transitadas entre os diferentes entes. Na adoção deste modelo mais amplo, é aconselhável evitar a definição de padrões específicos de determinada empresa, tentando adotar padrões setoriais, nacionais ou internacionais, que atendam um maior número de empresas emitentes ou destinatárias de NF-e, diminuindo o custo de customizações específicas. De uma forma geral, esta estrutura de dados que engloba as informações dos documentos autorizados e as informações de logística da circulação de mercadorias entre as empresas, obedece a um padrão, conforme exemplo abaixo: |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Campo | Ele | Pai | Tipo | Ocor. | Tam. | Descrição/Observação |
 | VR01 | nfeProcB2B | Raiz | - | - | - | - | TAG raiz |
@@ -7425,6 +8226,10 @@ Manual de Orientação – Contribuinte NF-e
 | VR09 | xSetor | A | VR07 | C | 1-1 | 2-15 |
 | VR10 | Versão | A | VR07 | C | 1-1 | 4-5 |
 | VR11 | (dados) | - | VR07 | - | - | - |
+
+Descrição/Observação
+
+Identificador da organização, empresa ou entidade mantenedora do padrão de interface B2B. Exemplo: “ANFAVEA”, “GS1”, (...), “XYZ”. Identificador do setor ou área a que se refere o padrão B2B, mantido pelo Integrador. Exemplo: - xIntegrador=”XYZ”, xSetor=”Geral”; - xIntegrador=”XYZ”, xSetor=”Veículo”; - xIntegrador=”XYZ”, xSetor=”Medicamento” Versão do leiaute desta área/setor de padronização B2B. Exemplo: “1.00”.
 
 10.3 Leiaute da Distribuição: NF-e
 
@@ -7602,6 +8407,51 @@ Anexo I – Leiaute da NF-e
 
 Diagrama simplificado dos grupos de informações da NF-e
 
+<!-- figura 92f58091d342 -->
+
+> **[Figura, página 186, descrita em texto a partir da imagem]**
+>
+> Diagrama: XML `NFe` - visão geral dos grupos
+>
+> - `NFe`
+>   - (sequência, em ordem)
+>     - `infNFe`
+>       - (sequência, em ordem)
+>         - `ide`
+>         - `emit`
+>         - `avulsa` (opcional)
+>         - `dest`
+>         - `retirada` (opcional)
+>         - `entrega` (opcional)
+>         - `det` (`1..990`)
+>           - (sequência, em ordem)
+>             - `prod`
+>               - (escolha, um destes; todos opcionais)
+>                 - `veicProd` (opcional)
+>                 - `med` (opcional)
+>                 - `arma` (opcional)
+>                 - `comb` (opcional)
+>             - `imposto`
+>               - (sequência, em ordem)
+>                 - (escolha, um destes)
+>                   - (sequência, em ordem)
+>                     - `ICMS`
+>                     - `IPI` (opcional)
+>                     - `II` (opcional)
+>                   - `ISSQN`
+>                 - `PIS`
+>                 - `PISST` (opcional)
+>                 - `COFINS`
+>                 - `COFINSST` (opcional)
+>         - `total`
+>         - `transp`
+>         - `cobr` (opcional)
+>         - `infAdic` (opcional)
+>         - `exporta` (opcional)
+>         - `compra` (opcional)
+>         - `cana` (opcional)
+>     - `Signature`
+
 Schema XML: nfe_v99.99.xsd
 
 Pág. 186 / 311
@@ -7621,7 +8471,7 @@ Manual de Orientação – Contribuinte NF-e
 | 1 | A01 | infNFe | Informações da NF-e | G | Raiz | - | 1-1 | - | Grupo que contém as informações da NF-e |
 | 2 | A02 | versao | Versão do leiaute | A | A01 | C | 1-1 | 1-4 | Versão do leiaute (v2.0) |
 | 3 | A03 | Id | Identificador da TAG a ser assinada | ID | A01 | C | 1-1 | 47 | Informar a Chave de Acesso precedida do literal ‘NFe’, |
-| 4 | A04 | pk nItem _ | Regra para que a numeração do item de detalhe da NF-e seja única. | RC | - | - | 1-1 |  | Regra de validação do item de detalhe da NF-e, campo de controle do Schema XML, o contribuinte não deve se preocupar com o preenchimento deste campo. |
+| 4 | A04 | pk_nItem | Regra para que a numeração do item de detalhe da NF-e seja única. | RC | - | - | 1-1 |  | Regra de validação do item de detalhe da NF-e, campo de controle do Schema XML, o contribuinte não deve se preocupar com o preenchimento deste campo. |
 | B. Identificação da Nota Fiscal eletrônica |  |  |  |  |  |  |  |  |  |
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | 5 | B01 | ide | Informações de identificação da NF-e | G | A01 |  | 1-1 |  |  |
@@ -7898,7 +8748,7 @@ H. Detalhamento de Produtos e Serviços da NF-e
 | 103 | I04 | xProd | Descrição do produto ou serviço | E | I01 | C | 1-1 | 1-120 |  |
 | 104 | I05 | NCM | Código NCM com 8 dígitos | E | I01 | N | 1-1 | 2, 8 | Obrigatória informação do NCM completo (8 dígitos). Nota: Em caso de item de serviço ou item que não tenham produto (ex. transferência de crédito, crédito do ativo imobilizado, etc.), informar o valor 00 (dois zeros). (NT 2014/004) |
 | 104a | I05a | NVE | Codificação NVE - Nomenclatura de Valor Aduaneiro e Estatística. | E | I01 | C | 0-8 | 6 | Codificação opcional que detalha alguns NCM. Formato: duas letras maiúsculas e 4 algarismos. Se a mercadoria se enquadrar em mais de uma codificação, informar até 8 codificações principais. Vide: Anexo XII.03 - Identificador NVE. |
-| 105 | I06 | EXTIPI | EX TIPI _ | E | I01 | N | 0-1 | 2-3 | Preencher de acordo com o código EX da TIPI. Em caso de serviço, não incluir a TAG. |
+| 105 | I06 | EXTIPI | EX_TIPI | E | I01 | N | 0-1 | 2-3 | Preencher de acordo com o código EX da TIPI. Em caso de serviço, não incluir a TAG. |
 | 107 | I08 | CFOP | Código Fiscal de Operações e Prestações | E | I01 | N | 1-1 | 4 | Utilizar Tabela de CFOP. |
 | 108 | I09 | uCom | Unidade Comercial | E | I01 | C | 1-1 | 1-6 | Informar a unidade de comercialização do produto. |
 | 109 | I10 | qCom | Quantidade Comercial | E | I01 | N | 1-1 | 11v0-4 | Informar a quantidade de comercialização do produto (v2.0). |
@@ -8591,6 +9441,24 @@ O. Imposto sobre Produtos Industrializados
 | 257 | O13 | pIPI | Alíquota do IPI | E | O09.1 | N | 1-1 | 3v2-4 |  |
 | 257.1 | O13.1 | -x- | Sequência XML | CG | O07 |  | 1-1 |  | Informar os campos O11 e O12 se o cálculo do IPI for de valor |
 
+<!-- figura 8c54f829a64c -->
+
+> **[Figura, página 222, descrita em texto a partir da imagem]**
+>
+> Diagrama: Grupo IPITrib
+>
+> `IPITrib` — filhos em ordem:
+>
+> - `CST`: "Código da Situação Tributária do IPI: 00-Entrada com recuperação de crédito; 49 - Outras entradas; 50-Saída tributada; 99-Outras saídas"
+> - **um destes**:
+>   - sequência:
+>     - `vBC`: Valor da BC do IPI
+>     - `pIPI`: Alíquota do IPI
+>   - sequência:
+>     - `qUnid`: Quantidade total na unidade padrão para tributação
+>     - `vUnid`: Valor por Unidade Tributável. Informar o valor do imposto Pauta por unidade de medida.
+> - `vIPI`: Valor do IPI
+
 Pág. 222 / 311
 
 
@@ -8635,6 +9503,28 @@ Q. PIS
 | 269 | Q06 | CST | Código de Situação Tributária do PIS | E | Q02 | N | 1-1 | 2 | 01=Operação Tributável (base de cálculo = valor da operação alíquota normal (cumulativo/não cumulativo)); 02=Operação Tributável (base de cálculo = valor da operação (alíquota diferenciada)); |
 | 270 | Q07 | vBC | Valor da Base de Cálculo do PIS | E | Q02 | N | 1-1 | 13v2 |  |
 | 271 | Q08 | pPIS | Alíquota do PIS (em percentual) | E | Q02 | N | 1-1 | 3v2-4 |  |
+
+<!-- figura 9c6703334fbf -->
+
+> **[Figura, página 224, descrita em texto a partir da imagem]**
+>
+> Diagrama: grupo PIS da NF-e e os códigos de situação tributária de cada subgrupo
+>
+> - `nfe:PIS`: Dados do PIS. Filhos, um destes:
+>   - `nfe:PISAliq`: Código de Situação Tributária do PIS.
+>     - 01 – Operação Tributável - Base de Cálculo = Valor da Operação Alíquota Normal (Cumulativo/Não Cumulativo);
+>     - 02 - Operação Tributável - Base de Calculo = Valor da Operação (Alíquota Diferenciada);
+>   - `nfe:PISQtde`: Código de Situação Tributária do PIS.
+>     - 03 - Operação Tributável - Base de Calculo = Quantidade Vendida x Alíquota por Unidade de Produto;
+>   - `nfe:PISNT`: Código de Situação Tributária do PIS.
+>     - 04 - Operação Tributável - Tributação Monofásica - (Alíquota Zero);
+>     - 05 - Operação Tributável - Substituição Tributaria;
+>     - 06 - Operação Tributável - Alíquota Zero;
+>     - 07 - Operação Isenta da contribuição;
+>     - 08 - Operação Sem Incidência da contribuição;
+>     - 09 - Operação com suspensão da contribuição;
+>   - `nfe:PISOutr`: Código de Situação Tributária do PIS.
+>     - 99 - Outras Operações.
 
 Pág. 224 / 311
 
@@ -8704,6 +9594,28 @@ Manual de Orientação – Contribuinte NF-e
 | 293 | S01 | COFINS | Grupo COFINS | G | M01 |  | 0-1 |  | Informar apenas um dos grupos S02, S03, S04 ou S04 com |
 |  |  |  |  |  |  |  |  |  | base valor atribuído ao campo de CST da COFINS |
 | 294 | S02 | COFINSAliq | Grupo COFINS tributado pela alíquota | CG | S01 |  | 1-1 |  |  |
+
+<!-- figura e65c39a0cd4c -->
+
+> **[Figura, página 227, descrita em texto a partir da imagem]**
+>
+> Diagrama: grupo COFINS da NF-e e os códigos de situação tributária de cada subgrupo
+>
+> - `nfe:COFINS`: Dados do COFINS. Filhos, um destes:
+>   - `nfe:COFINSAliq`: Código de Situação Tributária do COFINS.
+>     - 01 – Operação Tributável - Base de Cálculo = Valor da Operação Alíquota Normal (Cumulativo/Não Cumulativo);
+>     - 02 - Operação Tributável - Base de Calculo = Valor da Operação (Alíquota Diferenciada);
+>   - `nfe:COFINSQtde`: Código de Situação Tributária do COFINS.
+>     - 03 - Operação Tributável - Base de Calculo = Quantidade Vendida x Alíquota por Unidade de Produto;
+>   - `nfe:COFINSNT`: Código de Situação Tributária do COFINS.
+>     - 04 - Operação Tributável - Tributação Monofásica - (Alíquota Zero);
+>     - 05 - Operação Tributável - Substituição Tributaria;
+>     - 06 - Operação Tributável - Alíquota Zero;
+>     - 07 - Operação Isenta da contribuição;
+>     - 08 - Operação Sem Incidência da contribuição;
+>     - 09 - Operação com suspensão da contribuição;
+>   - `nfe:COFINSOutr`: Código de Situação Tributária do COFINS.
+>     - 99 - Outras Operações.
 
 Pág. 227 / 311
 
@@ -9088,21 +10000,27 @@ Nota Fiscal eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
-| das nas colunas de cabeçalho do leiaute: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| nas colunas de cabeçalho do leiaute: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | # |  |  | ID |  |  | Campo |  |  | Descrição |  |  | Ele | Pai |  |  | Tipo |  |  | Ocorrência | tamanho |  |  | Dec |  |  | Observação |  |
 |  | 389 |  |  | Y01 |  |  | cobr |  |  | grupo de Cobrança |  |  | G | A01 |  |  |  |  |  | 0-1 |  |  |  |  |  |  |  |  |
-| r da linha da tabela; ção do campo, alguns campos relacionados com tributos podem aparecer mais de uma vez no leiaute em funçã T – Código de Tributação do ICMS. mpos de tributos relacionados com o “ICMS Normal e ST” depende do conteúdo informado no código de Tribut s seguintes valores: mente; obrança do ICMS por substituição tributária; base de cálculo; utada e com cobrança do ICMS por substituição tributária; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| da linha da tabela; do campo, alguns campos relacionados com tributos podem aparecer mais de uma vez no leiaute em função – Código de Tributação do ICMS. campos de tributos relacionados com o “ICMS Normal e ST” depende do conteúdo informado no código de Tributação seguintes valores: cobrança do ICMS por substituição tributária; base de cálculo; tributada e com cobrança do ICMS por substituição tributária; |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 OBSERVAÇÕES:
 
-a) coluna # : identificador da linha da tabela;
+1. Abreviações utilizadas
+
+a) coluna # : identificador
+
+b) coluna ID : identificação da estrutura de grupos de choice baseados no CST
 
 Exemplo:
 
-00 - Tributada integralmente; 10 - Tributada e com cobrança do ICMS por substituição tributária; 20 - Com redução de base de cálculo; 30 - Isenta ou não tributada e com cobrança do ICMS por substituição tributária; 40 - Isenta; 41 - Não tributada; 50 - Suspensão; 51 - Diferimento; 60 - ICMS cobrado anteriormente por substituição tributária; 70 - Com redução de base de cálculo e cobrança do ICMS por substituição tributária; 90 - Outros.
+O preenchimento dos do ICMS (campo N12), que pode assumir um dos
 
-| 51 - Diferimento; 60 - ICMS cobrado anteriormente por substituição tributária; 70 - Com redução de base de cálculo e cobrança do ICMS por substituição tributária; 90 - Outros. sim, conforme o código de Tributação do ICMS aplicável para a situação, o grupo de tributo “ICMS Normal e ST” deverá ter os campos assinalados com ‘S’ seguinte tabela: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+00 - Tributada integralmente; 10 - Tributada e com 20 - Com redução de 30 - Isenta ou não 40 - Isenta; 41 - Não tributada; 50 - Suspensão;
+
+| 51 - Diferimento; 60 - ICMS cobrado anteriormente por substituição tributária; 70 - Com redução de base de cálculo e cobrança do ICMS por substituição tributária; 90 - Outros. Assim, conforme o código de Tributação do ICMS aplicável para a situação, o grupo de tributo “ICMS Normal e ST” deverá ter os campos assinalados com ‘S’ seguinte tabela: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  | Tributação do ICMS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | ID |  |  | Campo |  |  | Descrição |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -9110,6 +10028,8 @@ Exemplo:
 | N11 |  |  | Orig |  |  | Origem da mercadoria |  |  | S |  |  | S |  | S |  | S |  |  | S |  | S |  | S |  |  | S |  |  | S |  |  | S |  |  | ? |  |  |
 | N12 |  |  | CST |  |  | Tributação do ICMS |  |  | S |  |  | S |  | S |  | S |  |  | S |  | S |  | S |  |  | S |  |  | S |  |  | S |  |  | ? |  |  |
 | N13 |  |  | modBC |  |  | Modalidade de determinação da BC do ICMS |  |  | S |  |  | S |  | S |  | N |  |  | N |  | N |  | N |  |  | ? |  |  | N |  |  | S |  |  | ? |  |  |
+
+ou ‘?’ da
 
 Pág. 240 / 311
 
@@ -9138,7 +10058,9 @@ Manual de Orientação – Contribuinte NF-e
 | N28 | motDesICMS | Motivo da desoneração do ICMS | N | N | N | N | N | N | N | N | N | N | ? |
 | N31 | vBCSTDest | Valor da BC do ICMS ST da UF destino | N | N | N | N | N | S | N | N | N | N | N |
 | N32 | vICMSSTDest | Valor do ICMS ST da UF destino | N | N | N | N | N | S | N | N | N | N | N |
-| * “S” – o campo deve ser informado, “N” – o campo não deve ser informado e “?” – a exigência do campo depende da situação fática. coluna campo: identificador do nome do campo, como a nomenclatura dos nomes dos campos foi padronizada. Um nome de campo é utilizado para i mpos diferentes, como por exemplo, a IE, que pode ser do emitente ou do destinatário. A diferenciação dos campos é realizada considerando as tags de gr |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| * “S” – o campo deve ser informado, “N” – o campo não deve ser informado e “?” – a exigência do campo depende da situação fática. coluna campo: identificador do nome do campo, como a nomenclatura dos nomes dos campos foi padronizada. Um nome de campo é utilizado para campos diferentes, como por exemplo, a IE, que pode ser do emitente ou do destinatário. A diferenciação dos campos é realizada considerando as tags de |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+c) identificar grupo.
 
 Pág. 241 / 311
 
@@ -9150,6 +10072,31 @@ Nota Fiscal eletrônica
 Manual de Orientação – Contribuinte NF-e
 
 d) coluna Ele:
+
+<!-- figura 0ddd760ba5ab -->
+
+> **[Figura, página 242, descrita em texto a partir da imagem]**
+>
+> Diagrama: Exemplo de como cada tipo de elemento (A, E, G, CE, CG, ID, RC) aparece na árvore do Schema
+>
+> A figura liga as siglas da coluna "Ele" do leiaute ao desenho do Schema.
+>
+> - `E` (elemento raiz do exemplo, em cinza)
+>   - atributos (caixa `attributes`):
+>     - `A`
+>     - `ID`
+>   - sequência, em ordem:
+>     - `E`
+>     - `G`, com uma sequência de filhos:
+>       - `E`
+>       - `E`
+>     - escolha, um destes:
+>       - `CE`
+>       - `CG`, com uma sequência de filhos:
+>         - `E`
+>         - `E`
+>   - restrições (caixa `constraints`):
+>     - `keyref` `RC` (linha `refer` vazia)
 
 A - indica que o campo é um atributo do Elemento anterior;
 
@@ -9691,7 +10638,7 @@ Manual de Orientação – Contribuinte NF-e
 | I12-10 | 55/65 | Se informada a TAG cEANTrib: – cEANTrib com zeros ou dígito de controle inválido (NT 2011/004) | Obrig. | 612 | Rej. | Rejeição: cEANTrib inválido |
 | I13-10 | 65 | NFC-e com Unidade de Tributação inválida (tag:uTrib não consta da tabela específica) | Obrig. | 735 | Rej. | Rejeição: NFC-e com Unidade de Tributação inválida |
 | I17b-10 | 65 | NFC-e com indicador de item não participante do total (tag:indTot=0) | Obrig. | 774 | Rej. | Rejeição: NFC-e com indicador de item não participante do total |
-| servação: as regras I05-20, I05-30, I09-10 e I13-10 possuem previsão de implementação futura, não tendo sido postas em produção até a publicação ste Manual. |  |  |  |  |  |  |
+| Observação: as regras I05-20, I05-30, I09-10 e I13-10 possuem previsão de implementação futura, não tendo sido postas em produção até a publicação deste Manual. |  |  |  |  |  |  |
 
 | I01. Produtos e Serviços / Declaração de Importação |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9714,7 +10661,7 @@ Nota Fiscal eletrônica
 
 Manual de Orientação – Contribuinte NF-e
 
-| servação: as regras I19-10 e I29a-20 possuem previsão de implementação futura, não tendo sido postas em produção até a publicação deste Manual. I03. Produtos e Serviços / Grupo de Exportação |  |  |  |  |  |  |
+| Observação: as regras I19-10 e I29a-20 possuem previsão de implementação futura, não tendo sido postas em produção até a publicação deste Manual. I03. Produtos e Serviços / Grupo de Exportação |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Campo- | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | Seq |  |  |  |  |  |  |
@@ -9745,14 +10692,14 @@ Observação: as regras I51-20 e I53-10 possuem previsão de implementação fut
 | Campo- | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | Seq |  |  |  |  |  |  |
 | I70-10 | 55/65 | Se informado o Número de Controle da FCI (tag:nFCI, id:I70): - Acessar Cadastro de FCI (Chave: nFCI) | Facult. | 465 | Rej. | Rejeição: Número de Controle da FCI inexistente |
-| servação: esta regra possui previsão de implementação futura, não tendo sido posta em produção até a publicação deste Manual. J. Item / Veículos Novos |  |  |  |  |  |  |
+| Observação: esta regra possui previsão de implementação futura, não tendo sido posta em produção até a publicação deste Manual. J. Item / Veículos Novos |  |  |  |  |  |  |
 | Campo- | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | Seq |  |  |  |  |  |  |
 | J01-10 | 65 | NFC-e com grupo de Veículos novos (tag:veicProd) | Obrig. | 736 | Rej. | Rejeição: NFC-e com grupo de Veículos novos |
 
 K. Item / Medicamentos
 
-| Campo- Modelo Regra de Validação Aplic. Msg Efeito Descrição Erro Seq K01-10 65 NFC-e com grupo de Medicamentos (tag:med) Obrig. 737 Rej. Rejeição: NFC-e com grupo de Medicamentos L. Item / Armamentos Campo- Modelo Regra de Validação Aplic. Msg Efeito Descrição Erro Seq L01-10 65 NFC-e com grupo de Armamentos (tag:arma) Obrig. 738 Rej. Rejeição: NFC-e com grupo de Armamentos LA. Item / Combustível Campo- Modelo Regra de Validação Aplic. Msg Efeito Descrição Erro Seq LA01-10 65 NFC-e com grupo de Combustível (tag:comb) Obrig. 739 Rej. Rejeição: NFC-e com grupo de Combustível LA01-20 55 Obrigatória a informação do grupo de combustível para os CFOP Facult. 660 Rej. Rejeição: CFOP de Combustível e não informado grupo constantes no Anexo XIII.02 - CFOP de Combustível e de combustível da NF-e | Campo- | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
+| L. Item / Armamentos LA. Item / Combustível | Campo- | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Seq |  |  |  |  |  |  |
 |  | K01-10 | 65 | NFC-e com grupo de Medicamentos (tag:med) | Obrig. | 737 | Rej. | Rejeição: NFC-e com grupo de Medicamentos |
@@ -9916,15 +10863,19 @@ U. Item / Tributo: ISSQN
 |  |  | – NF-e não é de devolução de tributos (NT 2013/005 v 1.20) |  |  |  | para NF-e que não tem finalidade de devolução de |
 |  |  |  |  |  |  | mercadoria |
 
-|  |  |  | ional |  |  |  |  |  |
+|  |  |  | Adicional |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Campo- | Modelo |  | Regra de Validação |  | Aplic. | Msg | Efeito | Descrição Erro |
 | Seq |  |  |  |  |  |  |  |  |
-| W03-10 | 55/65 | Total da BC | ICMS (id:W03) difere do somatório do valo | r dos itens | Facult. | 531 | Rej. | Rejeição: Total da BC ICMS difere do somatório dos |
+| W03-10 | 55/65 | Total da BC | ICMS (id:W03) difere do somatório do valor | dos itens | Facult. | 531 | Rej. | Rejeição: Total da BC ICMS difere do somatório dos |
 |  |  | (id:N15). |  |  |  |  |  | itens |
-| W04-10 | 55/65 | Total do ICM (id:N17). O CST 40, 4 | S (id:W04) difere do somatório do valor do Total não deve considerar o valor informa 1, 50. (NT 2010/007) | s itens do para os | Facult. | 532 | Rej. | Rejeição: Total do ICMS difere do somatório dos itens |
-| W04-20 | 55/65 | Valor total do (valor para | ICMS superior ao valor limite estabelecid metrizável por UF) | o pela SEFAZ | Facult. | 417 | Rej. | Rejeição: Total do ICMS superior ao valor limite estabelecido |
-| W04a-10 | 55/65 | Total do ICMS desonerado (id:W04a) difere do somatório do valor dos itens (id:N27a). | S desonerado (id:W04a) difere do somatór |  | Facult. | 795 | Rej. | Rejeição: Total do ICMS desonerado difere do somatório dos itens |
+| W04-10 | 55/65 | Total do ICMS (id:N17). O CST 40, 41, | (id:W04) difere do somatório do valor dos Total não deve considerar o valor informado 50. (NT 2010/007) | itens para os | Facult. | 532 | Rej. | Rejeição: Total do ICMS difere do somatório dos itens |
+| W04-20 | 55/65 | Valor total do (valor | ICMS superior ao valor limite estabelecido parametrizável por UF) | pela SEFAZ | Facult. | 417 | Rej. | Rejeição: Total do ICMS superior ao valor limite estabelecido |
+| W04a-10 | 55/65 | Total do ICMS do valor dos itens (id:N27a). | desonerado (id:W04a) difere do somatório |  | Facult. | 795 | Rej. | Rejeição: Total do ICMS desonerado difere do somatório dos itens |
+
+V. Item / Informação
+
+W. Total da NF-e
 
 Pág. 265 / 311
 
@@ -10101,7 +11052,7 @@ Manual de Orientação – Contribuinte NF-e
 
 1. Banco de Dados: Emitente
 
-| Campo- Modelo Regra de Validação Aplic. Msg Efeito Descrição Erro Seq 1C17-10 55/65 Se informada IE do Emitente: Obrig. 230 Rej. Rejeição: IE do emitente não cadastrada – Acessar Cadastro de Contribuinte da UF (Chave: IE Emitente) – IE Emitente não cadastrada 1C17-20 55/65 Se informada IE do Emitente: Obrig. 231 Rej. Rejeição: IE do emitente não vinculada ao CNPJ – IE Emitente não vinculada ao CNPJ (se informado CNPJ emitente, tratar Regime Especial de IE Única) 1C17-30 55/65 Se informada IE do Emitente: Obrig. 622 Rej. Rejeição: IE emitente não vinculada ao CPF – IE emitente não vinculada ao CPF (se informado CPF emitente) 1C17-34 55 Se informada IE do Emitente: Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão da NF-e – Emitente não autorizado para emissão de NF-e 1C17-38 65 Se informada IE do Emitente: Obrig. 781 Rej. Rejeição: Emissor não habilitado para emissão da – Emitente não autorizado para emissão de NFC-e NFC-e 1C17-40 55/65 Se informada IE do Emitente: Obrig. 301 Den. Uso Denegado: Irregularidade fiscal do emitente – Emitente em situação irregular perante o Fisco 1C17-50 55 Se IE do Emitente = "ISENTO" (unicamente para Nota Fiscal Obrig. 230 Rej. Rejeição: IE do emitente não cadastrada Avulsa): – Se não for NF-e Avulsa 1C17-60 55/65 Mensagens opcionais no caso de IE não vinculada ao CNPJ/CPF. Facult. 245 Rej. Rejeição: CNPJ Emitente não cadastrado - Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: – CNPJ emitente não cadastrado 1C17-70 55 Mensagens opcionais no caso de IE não vinculada ao CNPJ/CPF. Facult. 621 Rej. Rejeição: CPF Emitente não cadastrado - Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: – CPF Emitente não cadastrado (NT 2011/004) 102. Banco de Dados: NF-e Campo- Modelo Regra de Validação Aplic. Msg Efeito Descrição Erro Seq 2B08-10 55/65 Acesso BD NFE (Chave: Modelo, UF, CNPJ Emitente, Série, Facult. 539 Rej. Rejeição: Duplicidade de NF-e com diferença na Chave Número): de Acesso [chNFe: – NF-e já cadastrada, com diferença na Chave de Acesso (Código 999999999999999999999999999999999999999999 Numérico ou outras posições da Chave de Acesso). (NT 99][nRec:999999999999999] 2011/004) Observação: Na resposta assíncrona, a SEFAZ pode devolver o nREC – Número do Recibo do Lote caso tenha condições. |  |  |  |  |  |  |  |
+| 102. Banco de Dados: NF-e |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Campo- | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 |  | Seq |  |  |  |  |  |  |
@@ -10208,7 +11159,13 @@ Manual de Orientação – Contribuinte NF-e
 | Campo- | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | Seq |  |  |  |  |  |  |
 | 6C02-10 | 65 | Acessar BD de Chaves de Segurança do QR-Code (Acesso por: CNPJ-8 do Emitente): - Empresa não possui chave de segurança para o QR-Code cadastrada na UF, ou as chaves existentes foram revogadas. | Facult. | 796 | Rej. | Rejeição: Empresa sem Chave de Segurança para o QR-Code |
-| ) Não validar o dígito de controle para os Códigos de Município que seguem: 2201919 - Bom Princípio do Piauí/PI; 2202251 - Canavieira /PI; 2201988 - Brejo do Piauí/PI; 2611533 – Quixaba/PE; 3117836 - Cônego Marinho/MG; 3152131 - Ponto Chique/MG; 4305871 - Coronel Barros/RS; 5203939 - Buriti de Goiás/GO; 5203962 – Buritinópolis/GO. ) O tamanho da IE deve ser normalizado na aplicação da SEFAZ, desprezando os zeros não significativos antes da verificação do dígito de controle. ) Considerar uma tolerância de R$ 0,50 para mais ou para menos (NT 2012/003). ) O valor resultante da multiplicação deve ser arredondado para um valor numérico com duas casas decimais. Considerar uma tolerância de R$ 0,01 para mais ou para menos na validação. ) Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC-Cadastro Centralizado de Contribuintes. |  |  |  |  |  |  |
+| Não validar o dígito de controle para os Códigos de Município que seguem: 2201919 - Bom Princípio do Piauí/PI; 2202251 - Canavieira /PI; 2201988 - Brejo do Piauí/PI; 2611533 – Quixaba/PE; 3117836 - Cônego Marinho/MG; 3152131 - Ponto Chique/MG; 4305871 - Coronel Barros/RS; 5203939 - Buriti de Goiás/GO; 5203962 – Buritinópolis/GO. O tamanho da IE deve ser normalizado na aplicação da SEFAZ, desprezando os zeros não significativos antes da verificação do dígito de controle. Considerar uma tolerância de R$ 0,50 para mais ou para menos (NT 2012/003). O valor resultante da multiplicação deve ser arredondado para um valor numérico com duas casas decimais. Considerar uma tolerância de R$ 0,01 para mais ou para menos na validação. Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC-Cadastro Centralizado de Contribuintes. |  |  |  |  |  |  |
+
+(*1)
+
+(*2) (*3) (*4)
+
+(*5)
 
 Pág. 276 / 311
 
@@ -10221,6 +11178,28 @@ Manual de Orientação - Contribuinte
 
 Anexo III – DANFE Tamanho A-4 em Modo Retrato, Folhas Soltas
 
+<!-- figura 51f7c816e359 -->
+
+> **[Figura, página 277, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE (retrato)
+>
+> Blocos de cima para baixo:
+>
+> 1. **Canhoto**: "RECEBEMOS DE (RAZÃO SOCIAL DO EMITENTE), OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO."; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; à direita: NF-e, Nº, SÉRIE:. Separado por linha de corte.
+> 2. **Cabeçalho**: LOGO; identificação do Emitente (Nome ou Razão Social, Endereço, bairro, município, UF, Telefone/Fax e CEP); quadro DANFE ("DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA", 0 - ENTRADA / 1 - SAÍDA com quadrado, Nº, SÉRIE, FOLHA); à direita, área em branco (topo), CHAVE DE ACESSO e outra área em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE**: NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA DA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA SAÍDA.
+> 6. **FATURA / DUPLICATA** (área em branco).
+> 7. **CÁLCULO DO IMPOSTO**: BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS**: NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CALC. ICMS; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN**: INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS**: INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas nem tamanhos de letra.
+
 Pág. 277 / 311
 
 
@@ -10231,6 +11210,28 @@ Nota Fiscal Eletrônica
 Manual de Orientação - Contribuinte
 
 Anexo IV – DANFE Tamanho A-4 em Modo Retrato, Formulário Contínuo
+
+<!-- figura 244e15652d0f -->
+
+> **[Figura, página 278, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE retrato em formulário contínuo
+>
+> Folha com remalina (furos) nas duas laterais. Blocos de cima para baixo:
+>
+> 1. **Canhoto:** "RECEBEMOS DE (RAZÃO SOCIAL DO EMITENTE), OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; à direita "NF-e", Nº, SÉRIE.
+> 2. **Identificação:** LOGO; "Identificação do Emitente (Nome ou Razão Social, Endereço, bairro, município, UF, Telefone/Fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DA NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco (para código de barras), CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA DA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA SAÍDA.
+> 6. **FATURA / DUPLICATA.**
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
 
 Pág. 278 / 311
 
@@ -10243,6 +11244,28 @@ Manual de Orientação - Contribuinte
 
 Anexo V – DANFE Tamanho A-4 em Modo Paisagem, Folhas Soltas
 
+<!-- figura 6e4845176a7b -->
+
+> **[Figura, página 279, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE paisagem
+>
+> A folha é mostrada girada 90 graus. Blocos, na ordem de leitura:
+>
+> 1. **Canhoto** (faixa vertical na margem esquerda): "RECEBEMOS DE RAZÃO SOCIAL DO EMITENTE, OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; "NOTA FISCAL Nº".
+> 2. **Identificação:** LOGOTIPO; "Identificação do emitente (nome ou razão social, endereço, bairro, município, UF, telefone/fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DE NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco, CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA ENTRADA / SAÍDA.
+> 6. **FATURA** (faixa em branco).
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; BASE CÁLC. ICMS SUBST. TRIB.; VALOR ICMS SUBST. TRIB.; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
+
 Pág. 279 / 311
 
 
@@ -10253,6 +11276,28 @@ Nota Fiscal Eletrônica
 Manual de Orientação - Contribuinte
 
 Anexo VI - DANFE Tamanho A-4 em Modo Paisagem, Formulário Contínuo
+
+<!-- figura 36277b61f04b -->
+
+> **[Figura, página 280, descrita em texto a partir da imagem]**
+>
+> Modelo: DANFE paisagem em formulário contínuo
+>
+> Folha com remalina (furos) em duas bordas (no alto e embaixo da imagem). A folha é mostrada girada 90 graus. Blocos, na ordem de leitura:
+>
+> 1. **Canhoto** (faixa vertical na margem esquerda): "RECEBEMOS DE RAZÃO SOCIAL DO EMITENTE, OS PRODUTOS E/OU SERVIÇOS CONSTANTES DA NOTA FISCAL ELETRÔNICA INDICADA AO LADO"; DATA DE RECEBIMENTO; IDENTIFICAÇÃO E ASSINATURA DO RECEBEDOR; "NOTA FISCAL Nº".
+> 2. **Identificação:** LOGOTIPO; "Identificação do emitente (nome ou razão social, endereço, bairro, município, UF, telefone/fax e CEP)"; quadro "DANFE - DOCUMENTO AUXILIAR DE NOTA FISCAL ELETRÔNICA", "0 - ENTRADA / 1 - SAÍDA" com quadrícula, Nº, SÉRIE, FOLHA; à direita, espaço em branco, CHAVE DE ACESSO e outro espaço em branco.
+> 3. NATUREZA DA OPERAÇÃO; DADOS DA NF-e.
+> 4. INSCRIÇÃO ESTADUAL; INSCR. ESTADUAL DO SUBST. TRIBUT.; CNPJ.
+> 5. **DESTINATÁRIO / REMETENTE:** NOME / RAZÃO SOCIAL; C.N.P.J. / C.P.F.; DATA DA EMISSÃO; ENDEREÇO; BAIRRO / DISTRITO; CEP; DATA ENTRADA / SAÍDA; MUNICÍPIO; FONE / FAX; UF; INSCRIÇÃO ESTADUAL; HORA DA ENTRADA / SAÍDA.
+> 6. **FATURA** (faixa em branco).
+> 7. **CÁLCULO DO IMPOSTO:** BASE DE CÁLCULO DO I.C.M.S.; VALOR DO I.C.M.S.; BASE DE CÁLCULO I.C.M.S. ST; VALOR DO I.C.M.S. SUBSTITUIÇÃO; VALOR TOTAL DOS PRODUTOS; VALOR DO FRETE; VALOR DO SEGURO; DESCONTO; OUTRAS DESPESAS ACESSÓRIAS; VALOR TOTAL DO I.P.I.; VALOR TOTAL DA NOTA.
+> 8. **TRANSPORTADOR / VOLUMES TRANSPORTADOS:** NOME / RAZÃO SOCIAL; FRETE POR CONTA; CÓDIGO ANTT; PLACA DO VEÍCULO; UF; C.N.P.J. / C.P.F.; ENDEREÇO; MUNICÍPIO; UF; INSCRIÇÃO ESTADUAL; QUANTIDADE; ESPÉCIE; MARCA; NÚMERO; PESO BRUTO; PESO LÍQUIDO.
+> 9. **DADOS DOS PRODUTOS / SERVIÇOS** (colunas): CÓD. PROD.; DESCRIÇÃO DOS PRODUTOS / SERVIÇOS; NCM/SH; CST; CFOP; UNID.; QUANT.; VALOR UNITÁRIO; VALOR TOTAL; B.CÁLC. ICMS; BASE CÁLC. ICMS SUBST. TRIB.; VALOR ICMS SUBST. TRIB.; VALOR ICMS; VALOR I.P.I.; ALÍQUOTAS (I.C.M.S., I.P.I.).
+> 10. **CÁLCULO DO ISSQN:** INSCRIÇÃO MUNICIPAL; VALOR TOTAL DOS SERVIÇOS; BASE DE CÁLCULO DO ISSQN; VALOR DO ISSQN.
+> 11. **DADOS ADICIONAIS:** INFORMAÇÕES COMPLEMENTARES; RESERVADO AO FISCO.
+>
+> A figura não traz medidas.
 
 Pág. 280 / 311
 
@@ -10294,7 +11339,7 @@ Conjunto de caracteres representativos do Código de Barras CODE-128C
 
 Combinação de barras: B = barra preta e S = espaço (barra branca)
 
-| Valor CODE C | Combinação de Barras |  |  |  |  |  |  | Valor CODE C | Combinação de Barras |  |  |  |  |  | Valor Combinação de Barras CODE C B S B S B S 100 1 1 4 1 3 1 101 3 1 1 1 4 1 102 4 1 1 1 3 1 103 2 1 1 4 1 2 104 2 1 1 2 1 4 |
+| Valor CODE C | Combinação de Barras |  |  |  |  |  |  | Valor CODE C | Combinação de Barras |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | B | S | B | S | B | S |  |  | B | S | B | S | B | S |  |
 | 00 | 2 1 2 2 2 2 |  |  |  |  |  |  | 50 | 2 3 1 1 3 1 |  |  |  |  |  |  |
@@ -10386,16 +11431,18 @@ http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabe
 
 opção: Selecionar Tabelas Globais/Baixar UF Código - Sigla
 
-| A seguinte codificação adotada pelo IBGE deverá ser utilizada para representar o código da U |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| A seguinte codificação adotada pelo IBGE deverá ser utilizada para representar o código da UF: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Região Norte |  |  | Região Nordeste |  |  | Região |  |  | Região Sul |  |  | Região Centro- |  |
 |  |  |  |  |  |  |  | Sudeste |  |  |  |  |  | Oeste |  |
 | 11-Rondônia 12-Acre 13-Amazonas 14-Roraima 15-Pará 16-Amapá 17-Tocantins |  |  | 21-Maranhão 22-Piauí 23-Ceará 24-Rio Grande do Norte 25-Paraíba 26-Pernambuco 27-Alagoas 28-Sergipe 29-Bahia |  |  | 31-Minas Gerais 32-Espírito Santo 33-Rio de Janeiro 35-São Paulo |  |  | 41-Paraná 42-Santa Catarina 43-Rio Grande do Sul |  |  | 50-Mato Grosso do Sul 51-Mato Grosso 52-Goiás 53-Distrito Federal |  |  |
-| 2. Tabela de Código de Município do IBGE Os campos de códigos de municípios devem ser informados com a utilização da Tabela de có Município mantida pelo IBGE disponível em: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2. Tabela de Código de Município do IBGE Os campos de códigos de municípios devem ser informados com a utilização da Tabela de Município mantida pelo IBGE disponível em: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+código de
 
 http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabelasExternas.as px?CodSistema=SpedFiscal
 
-| : Selecionar Tabelas Globais/Baixar Municípios igo de município é composto de 7 dígitos numéricos, com as duas primeiras rep s códigos de município das capitais dos estados são: Município código Estado código Aracaju 2800308 Sergipe 28 Belém 1501402 Pará 15 Belo Horizonte 3106200 Minas Gerais 31 Boa Vista 1400100 Roraima 14 Brasília 5300108 Distrito Federal 53 Campo Grande 5002704 Mato Grosso do Sul 50 Cuiabá 5103403 Mato Grosso 51 Curitiba 4106902 Paraná 41 Florianópolis 4205407 Santa Catarina 42 Fortaleza 2304400 Ceará 23 Goiânia 5208707 Goiás 52 João Pessoa 2507507 Paraíba 25 Macapá 1600303 Amapá 16 Maceió 2704302 Alagoas 27 Manaus 1302603 Amazonas 13 Natal 2408102 Rio Grande do Norte 24 |  |  |  |  |  |  |  |  |  |  |  |  |
+| Selecionar Tabelas Globais/Baixar Municípios código de município é composto de 7 dígitos numéricos, com as duas primeiras Os códigos de município das capitais dos estados são: |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Município |  |  | código |  |  | Estado |  |  | código |  |
 |  | Aracaju |  |  | 2800308 |  |  | Sergipe |  |  | 28 |  |  |
@@ -10414,6 +11461,10 @@ http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabe
 |  | Maceió |  |  | 2704302 |  |  | Alagoas |  |  | 27 |  |  |
 |  | Manaus |  |  | 1302603 |  |  | Amazonas |  |  | 13 |  |  |
 |  | Natal |  |  | 2408102 |  |  | Rio Grande do Norte |  |  | 24 |  |  |
+
+opção:
+
+O representando a UF.
 
 Pág. 283 / 311
 
@@ -10452,12 +11503,24 @@ UU = Código da UF do IBGE NNNN = Número de ordem dentro da UF; D = Dígito de 
 
 Validação possível:
 
-|  Extensão máxima: 7 dígitos;  Extensão mínima: 7 dígitos;  Código da UF: deve ser válido, conforme Tabela de UF  Número de ordem dentro da UF: não pode ser zero;  Dígito de Controle: módulo 10 (pesos 2 e 1) 1: Considerar a soma dos algarismos no somatório d to for superior a 9 os dois algarismos devem ser somad : Se o resto da divisão for zero, considerar o dígito verif Exemplo de Cálculo do Dígito de Control plo 1: o Município IBGE = 355030 D (Município de São Paulo A. CÓDIGO MUN 3 5 5 0 3 0 B. PESOS 1 2 1 2 1 2 C. PONDERAÇÃO (A * B) 3 10 5 0 3 0 D. SOMA ALGARISMOS 3 1 5 0 3 0 |  |  |  |  |  |  |  |
+|  Extensão máxima: 7 dígitos;  Extensão mínima: 7 dígitos;  Código da UF: deve ser válido, conforme Tabela de UF  Número de ordem dentro da UF: não pode ser zero;  Dígito de Controle: módulo 10 (pesos 2 e 1) 1: Considerar a soma dos algarismos no somatório for superior a 9 os dois algarismos devem ser somados. 2: Se o resto da divisão for zero, considerar o dígito Exemplo de Cálculo do Dígito de Controle 1: Município IBGE = 355030 D (Município de São Paulo) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | A. CÓDIGO MUN | 3 | 5 | 5 | 0 | 3 | 0 |
 |  | B. PESOS | 1 | 2 | 1 | 2 | 1 | 2 |
 |  | C. PONDERAÇÃO (A * B) | 3 | 10 | 5 | 0 | 3 | 0 |
 |  | D. SOMA ALGARISMOS | 3 | 1 | 5 | 0 | 3 | 0 |
+
+do IBGE;
+
+Obs dos produtos dos pesos. Ou seja, se o produto
+
+Obs verificador igual a zero.
+
+2.2. do Código de Município
+
+Exemplo
+
+Código
 
 Pág. 284 / 311
 
@@ -10477,8 +11540,8 @@ Código Município IBGE = 211130 D (Município de São Luís)
 | A. CÓDIGO MUN | 2 | 1 | 1 |  | 1 | 3 | 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | B. PESOS | 1 | 2 | 1 |  | 2 | 1 | 2 |
-| C. PONDERAÇÃO (A * B) | 2 | 2 | 1 |  | 2 | 3 | 0 |
-| D. SOMA ALGARISMOS | 2 | 2 | 1 |  | 2 | 3 | 0 |
+| C. PONDERAÇÃO (A * B) | 2 | 2 |  | 1 | 2 | 3 | 0 |
+| D. SOMA ALGARISMOS | 2 | 2 |  | 1 | 2 | 3 | 0 |
 
 O somatório da soma dos algarismos é: 2 + 2 + 1 + 2 + 3 + 0 = 10 Dividindo o somatório por 10 teremos: 10 / 10 = 1, com um resto valendo 0 O dígito verificador é: DV = 10 – (resto da divisão), portanto 10 – 0 = 10 Neste caso, o Dígito Verificador = 0
 
@@ -10486,9 +11549,11 @@ O código de Município do IBGE dos seguintes Municípios tem o DV - dígito ver
 
  4305871 - Coronel Barros/RS;  2201919 - Bom Princípio do Piauí/PI;  2202251 - Canavieira /PI;  2201988 - Brejo do Piauí/PI;  2611533 - Quixaba/PE;  3117836 - Cônego Marinho/MG;  3152131 - Ponto Chique/MG;  5203939 - Buriti de Goiás/GO;  5203962 - Buritinópolis/GO;
 
-As aplicações dos Estados e dos emissores devem utilizar os códigos de município do IBGE sem validação do DV – dígito verificador, da mesma forma como consta da tabela de código de município do IBGE.
+As aplicações dos Estados e dos emissores devem utilizar os códigos de município do IBGE sem validação do DV – dígito verificador, da mesma forma como consta da tabela de código de município
 
-| GE. bela de Código de País do BACEN o preenchimento dos campos de códigos de países deve ser utilizada a Tab o Central do Brasil, disponível em: http://www.bcb.gov.br/Rex/TabPaises/Ftp/paises.txt plo de codificação: País código País código País código Brasil 1058 Espanha 2453 Estados Unidos 2496 Argentina 0639 França 2755 China, República 1600 Popular, Chile 1589 Itália 3867 Coréia, República da, 1902 Paraguai 5860 Portugal 6076 Formosa 1619 Uruguai 8451 Reino Unido 6289 Japão 3999 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+do
+
+| IBGE. Tabela de Código de País do BACEN o preenchimento dos campos de códigos de países deve ser utilizada a Tabela Central do Brasil, disponível em: http://www.bcb.gov.br/Rex/TabPaises/Ftp/paises.txt de codificação: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | País |  |  | código |  |  | País |  |  | código |  | País |  |  | código |  |
 |  | Brasil |  |  | 1058 |  |  | Espanha |  |  | 2453 |  |  | Estados Unidos |  | 2496 |  |  |
@@ -10496,6 +11561,12 @@ As aplicações dos Estados e dos emissores devem utilizar os códigos de munic�
 |  | Chile |  |  | 1589 |  |  | Itália |  |  | 3867 |  |  | Coréia, República da, |  | 1902 |  |  |
 |  | Paraguai |  |  | 5860 |  |  | Portugal |  |  | 6076 |  |  | Formosa |  | 1619 |  |  |
 |  | Uruguai |  |  | 8451 |  |  | Reino Unido |  |  | 6289 |  |  | Japão |  | 3999 |  |  |
+
+3.
+
+Para de País do Banco
+
+Exemplo
 
 Pág. 285 / 311
 
@@ -10533,10 +11604,16 @@ O somatório dos produtos é: 4 + 0 + 10 = 14 Dividindo o somatório por 11 tere
 
 Exemplo 2 – Código País = 586 D (Paraguai):
 
-| A. CÓDIGO PAÍS 5 8 6 B. PESOS 4 3 2 C. PRODUTOS (A * B) 20 24 12 O somatório dos produtos é: 20 + 24 + 12 = 56 Dividindo o somatório por 11 teremos: 56 / 11 = 5, co Considerar: 11 – (resto da divisão), portanto: 11 – 1 = Neste caso, o Dígito Verificador = 0 igo de País do BACEN dos seguintes países tem  1504 - GUERNSEY, ILHA DO CANAL (INCLUI  1508 - JERSEY, ILHA DO CANAL;  4525 - MADEIRA, ILHA DA;  3595 - MAN, ILHA DE;  4985 - MONTENEGRO;  6781 - SAINT KITTS E NEVIS; |  | A. CÓDIGO PAÍS |  |  | 5 |  |  | 8 |  |  | 6 |  |
+| O somatório dos produtos é: 20 + 24 + 12 = 56 Dividindo o somatório por 11 teremos: 56 / 11 = 5, com Considerar: 11 – (resto da divisão), portanto: 11 – 1 = Neste caso, o Dígito Verificador = 0 código de País do BACEN dos seguintes países tem  1504 - GUERNSEY, ILHA DO CANAL (INCLUI  1508 - JERSEY, ILHA DO CANAL;  4525 - MADEIRA, ILHA DA;  3595 - MAN, ILHA DE;  4985 - MONTENEGRO;  6781 - SAINT KITTS E NEVIS; |  | A. CÓDIGO PAÍS |  |  | 5 |  |  | 8 |  |  | 6 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | B. PESOS |  |  | 4 |  |  | 3 |  |  | 2 |  |  |
 |  | C. PRODUTOS (A * B) |  |  | 20 |  |  | 24 |  |  | 12 |  |  |
+
+resto valendo 1 10
+
+O o DV - dígito verificador inválido:
+
+ALDERNEY E SARK);  7370 - SERVIA;
 
 As aplicações dos Estados e dos emissores devem utilizar os códigos de País do BACEN sem validação do DV – dígito verificador, da mesma forma que consta da tabela de código de país do BACEN.
 
@@ -11174,12 +12251,16 @@ A. Contextualização
 
 A SUFRAMA mantém controle sobre as empresas com incentivo fiscal, identificando-as através de um número de "Inscrição SUFRAMA".
 
-| posição sição deste identificador é: "SS.NNNN.LLD", onde: |  |
+| Composição deste identificador é: "SS.NNNN.LLD", onde: |  |
 | --- | --- |
 | SS | Código do setor de atividade da empresa, conforme exemplos abaixo: 01 e 02=Cooperativa; 10 e 11=Comércio; 20=Indústria com Projeto Pleno; 60=Serviços |
 | NNNN | Número sequencial; |
 | LL | Código da localidade da Unidade Administrativa da Suframa que habilitou a empresa, conforme exemplos abaixo: 01=Manaus; 10=Boa Vista; 30=Porto Velho. |
 | D | Dígito Verificador. |
+
+B.
+
+A composição
 
 C. Validação Possível
 
@@ -11216,19 +12297,27 @@ Anexo XII.02 - Identificador: RECOPI
 
 A. Contextualização
 
-O CONFAZ instituiu o "Sistema de Registro e Controle das Operações com o Papel Imune Nacional", denominado RECOPI NACIONAL, de uso opcional por UF, que disciplina o credenciamento do contribuinte que realize operações com papel destinado à impressão de livro, jornal ou periódico. O contribuinte credenciado deve registrar previamente cada operação com papel destinado à impressão, obtendo o "número de registro de controle da operação", denominado de número do RECOPI nesta especificação. O Sistema RECOPI Nacional é disponibilizado pela SEFAZ-SP.
+O CONFAZ instituiu o "Sistema de Registro e Controle das Operações com o Papel Imune Nacional", denominado RECOPI NACIONAL, de uso opcional por UF, que disciplina o credenciamento do contribuinte que realize operações com papel destinado à impressão de livro, jornal ou periódico. O contribuinte credenciado deve registrar previamente cada operação com papel destinado à impressão, obtendo o "número de registro de controle da operação", denominado de número do
 
-|  |  |  | PI Nacional é disponibilizado pela SEFAZ-SP. rado pelo sistema e a composição deste iden |  |
+RECOPI nesta especificação. O Sistema RECOPI
+
+|  |  |  | Nacional é disponibilizado pela SEFAZ-SP. gerado pelo sistema e a composição deste |  |
 | --- | --- | --- | --- | --- |
-|  | aaaammdd | Ano, mês e dia da au | torização do sistema RECOPI; |  |
-|  | hhmmssffff | Hora, minuto, segund dígitos da fração de s | o da autorização do sistema RECOPI, com egundo; | mais 4 |
+|  | aaaammdd | Ano, mês e dia da | autorização do sistema RECOPI; |  |
+|  | hhmmssffff | Hora, minuto, segundo dígitos da fração de | da autorização do sistema RECOPI, com segundo; | mais 4 |
 |  | DD | Dígitos Verificadores. |  |  |
-| Campo Numérico, com 20 posições fixas; aaaa Ano maior do que o ano atual, ou menor do que 2013; mm Mês válido, não pode ser maior do que o Ano-Mês atual; dd Dia válido para o ano-mês do timestamp; HHMMSS Hora, minuto, segundos válidos; DD Dígitos verificadores, módulo 11; - DV-1: Módulo 11, Pesos de 1 a 18; (caso o resto da divisão por 11 seja 0 ou 1, DV = 0); - DV-2: Módulo 11, Pesos de 1 a 19, considerando o D1 calculado acima (caso o resto da divisão por 11 seja 0 ou 1, DV = 0). | Campo | Numérico, com 20 po | sições fixas; |  |
-|  | aaaa | Ano maior do que o ano atual, ou menor do que 2013; | no atual, ou menor do que 2013; |  |
+|  | Campo | Numérico, com 20 | posições fixas; |  |
+|  | aaaa | Ano maior do que o | ano atual, ou menor do que 2013; |  |
 |  | mm | Mês válido, não pode ser maior do que o Ano-Mês atual; |  |  |
 |  | dd | Dia válido para o ano-mês do timestamp; |  |  |
 |  | HHMMSS | Hora, minuto, segundos válidos; |  |  |
 |  | DD | Dígitos verificadores, módulo 11; - DV-1: Módulo 11, Pesos de 1 a 18; (caso o resto da divisão por 11 seja 0 ou 1, DV = 0); - DV-2: Módulo 11, Pesos de 1 a 19, considerando o D1 calculado acima (caso o resto da divisão por 11 seja 0 ou 1, DV = 0). |  |  |
+
+B. Composição
+
+O número do RECOPI contém um timestamp identificador é: "aaaammddHHMMSSffffDD", onde:
+
+C. Validação Possível
 
 Pág. 302 / 311
 
@@ -11282,11 +12371,21 @@ A. Contextualização
 
 A Receita Federal definiu originalmente a codificação da "NVE - Nomenclatura de Valor Aduaneiro e Estatística", com o objetivo de identificar a mercadoria submetida a despacho aduaneiro de importação, para efeito de valoração aduaneira, e aprimorar os dados estatísticos de comércio exterior.
 
-| posição de Julho/2013, existem 1.315 códigos NCM com detalhamento pelo NVE, alizando 5.414 codificações NVE. posição em por base a codificação do NCM - Nomenclatura Comum do MERCOSUL, acrescida de e suas especificações, identificados, respectivamente, por dois caracteres alfabéticos e uméricos. A mesma codificação NVE tem significado diferente, conforme o NCM que está etalhado. ação Possível |  |
+| posição de Julho/2013, existem 1.315 códigos NCM com detalhamento pelo NVE, totalizando 5.414 codificações NVE. Composição tem por base a codificação do NCM - Nomenclatura Comum do MERCOSUL, acrescida de e suas especificações, identificados, respectivamente, por dois caracteres alfabéticos e numéricos. A mesma codificação NVE tem significado diferente, conforme o NCM que está detalhado. Possível |  |
 | --- | --- |
 | Campo | Composto por 2 letras e 4 algarismos, com tamanho total de 6 posições; |
 | Tabela | Somente alguns códigos NCM possuem o detalhamento da NVE, conforme tabela publicada pela RFB. |
-| plo de códigos NVE |  |
+| de códigos NVE |  |
+
+Nota: Na
+
+B.
+
+A NVE atributos quatro sendo
+
+C. Validação
+
+D. Exemplo
 
 Exemplo de codificação para Camisa de Malha de Uso Masculino:
 
@@ -11494,7 +12593,7 @@ Nota Fiscal Eletrônica
 
 Manual de Orientação - Contribuinte
 
-Anexo XIII.02 -  CFOP de Combustível e Lubrificante5
+Anexo XIII.02 - CFOP de Combustível e Lubrificante5
 
 | CFOP | Descrição CFOP de Combustível e Lubrificante | Transp (*1) |
 | --- | --- | --- |
@@ -11572,7 +12671,11 @@ Manual de Orientação - Contribuinte
 | 7.651 | Venda de combustível ou lubrificante de produção do estabelecimento | Sim |
 | 7.654 | Venda de combustível ou lubrificante adquirido ou recebido de terceiros | Sim |
 | 7.667 | Venda de combustível ou lubrificante a consumidor ou usuário final. | Sim |
-| ) Identifica os CFOP de Combustível com obrigatoriedade de identificação do Transportador. ) Alterado na versão 1.10 da NT 2015/003. |  |  |
+| Identifica os CFOP de Combustível com obrigatoriedade de identificação do Transportador. Alterado na versão 1.10 da NT 2015/003. |  |  |
+
+(*1)
+
+(*2)
 
 Pág. 310 / 311
 

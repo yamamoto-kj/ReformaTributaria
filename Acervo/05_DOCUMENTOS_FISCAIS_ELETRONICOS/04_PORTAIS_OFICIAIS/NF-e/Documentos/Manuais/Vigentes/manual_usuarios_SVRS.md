@@ -1,6 +1,6 @@
 # manual_usuarios_SVRS
 
-> Conversão automática do PDF original `manual_usuarios_SVRS.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `manual_usuarios_SVRS.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
@@ -160,11 +160,11 @@ Além das informações disponíveis no Manual de Integração-Contribuinte, alg
 
 4.2.2. Conexão segura SSL: A operação do WS está configurada para utilização do SSL com autenticação mútua. Para o estabelecimento do SSL com autenticação mútua, faz-se necessário que:
 
- A empresa instale no equipamento servidor que irá estabelecer a transmissão da NF-e o certificado digital da empresa que será utilizado na comunicação;
+A empresa instale no equipamento servidor que irá estabelecer a transmissão da NF-e o certificado digital da empresa que será utilizado na comunicação;
 
- A empresa instale no equipamento servidor que irá efetuar a transmissão os Certificados de AC (Autoridade Certificadora) que emitiram o Certificado da SEFAZ-RS (incluindo o certificado raiz ICP-Brasil);
+A empresa instale no equipamento servidor que irá efetuar a transmissão os Certificados de AC (Autoridade Certificadora) que emitiram o Certificado da SEFAZ-RS (incluindo o certificado raiz ICP-Brasil);
 
- A SEFAZ autorizadora instale em seus equipamentos servidores os certificados das AC vinculadas ao certificado digital utilizado pela empresa na comunicação.
+A SEFAZ autorizadora instale em seus equipamentos servidores os certificados das AC vinculadas ao certificado digital utilizado pela empresa na comunicação.
 
 | Credenciamento como Emissor de Nota Fiscal Eletrônica v 3.1.doc | Número da Página: 5 de 20 Data da Impressão: 19/03/2008 |
 | --- | --- |
@@ -180,7 +180,7 @@ A empresa deverá possuir um certificado digital para ser usado no processo de a
 
 Outras informações sobre a conexão segura SSL poderão ser obtidas nos anexos deste manual, em tópico específico sobre Conexão SSL.
 
-4.2.3.  Assinatura Digital O Ajuste SINIEF 07/2005, que instituiu a NF-e na legislação nacional, definiu como NF-e “o documento emitido e armazenado eletronicamente (...) cuja validade jurídica é garantida pela assinatura digital do emitente e (...)”. Com isso, os arquivos XML gerados deverão ser assinados digitalmente para poderem ser autorizados pela Administração Tributária.
+4.2.3. Assinatura Digital O Ajuste SINIEF 07/2005, que instituiu a NF-e na legislação nacional, definiu como NF-e “o documento emitido e armazenado eletronicamente (...) cuja validade jurídica é garantida pela assinatura digital do emitente e (...)”. Com isso, os arquivos XML gerados deverão ser assinados digitalmente para poderem ser autorizados pela Administração Tributária.
 
 Cada NF-e deverá ser assinada digitalmente de forma individual. Antes da transmissão, a NF-e deverá ser envelopada em um lote de até 50 NF-e (ou até o limite máximo de 500KB).
 
@@ -320,9 +320,9 @@ https://hom.nfe.fazenda.gov.br/portal/
 
 8. Contatos Dúvidas ou esclarecimentos adicionais poderão ser supridos pelos endereços de contato:
 
- Contribuintes da SEFAZ/RS: nfe@sefaz.rs.gov.br;
+Contribuintes da SEFAZ/RS: nfe@sefaz.rs.gov.br;
 
- Contribuintes da Sefaz-Virtual/RS: sefazvirtual@sefaz.rs.gov.br;
+Contribuintes da Sefaz-Virtual/RS: sefazvirtual@sefaz.rs.gov.br;
 
 | Credenciamento como Emissor de Nota Fiscal Eletrônica v 3.1.doc | Número da Página: 9 de 20 Data da Impressão: 19/03/2008 |
 | --- | --- |
@@ -358,6 +358,14 @@ Como exemplo, segue abaixo uma descrição detalhada da instalação dos certifi
 
 Abrir o Internet Explorer e digitar o endereço de domínio do ambiente de testes na linha de Endereço:
 
+<!-- figura d26bbb59cc5b -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Tela: navegador com o endereço do ambiente de homologação da SEFAZ/RS
+>
+> Janela do Microsoft Internet Explorer com o título "NFe - SEFAZ/RS" e o endereço `https://homologacao.nfe.sefaz.rs.gov.br/`.
+
 .
 
 | Credenciamento como Emissor de Nota Fiscal Eletrônica v 3.1.doc | Número da Página: 10 de 20 Data da Impressão: 19/03/2008 |
@@ -370,13 +378,51 @@ Manual de Credenciamento como Emissor de Nota Fiscal Eletrônica
 
 Clicar no local indicado para baixar a cadeia de Certificados do site (Download dos Certificados):
 
+<!-- figura 2e357cb956f4 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Tela: página inicial do ambiente de homologação da SEFAZ/RS
+>
+> - Título em vermelho: "Ambiente de Homologação de Empresas".
+> - "NFe - Nota Fiscal Eletrônica SEFAZ/RS".
+> - Link: "Clique aqui para baixar a cadeia de certificados deste site".
+
 .
 
 Na janela de assistente para “Download de Arquivo”, clique em &lt;Abrir&gt;:
 
+<!-- figura b584022c0bca -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Tela: aviso de download do arquivo de certificados
+>
+> Janela "Download de Arquivo", com a pergunta "Deseja salvar ou abrir este arquivo?".
+>
+> - Nome: `Certificado_AC_SEFAZ_RS.p7b`
+> - Tipo: Certificados PKCS nº 7, 3,72 KB
+> - De: `homologacao.nfe.sefaz.rs.gov.br`
+> - Botões: Abrir, Salvar, Cancelar.
+> - Opção marcada: "Sempre perguntar antes de abrir arquivos deste tipo".
+
 .
 
 No “Console de Gerenciamento de Certificados”, expandir a estrutura até “Certificados”:
+
+<!-- figura bb49634be21b -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Tela: certificados contidos no arquivo baixado (Windows)
+>
+> Janela "Certificados" com a árvore "Certificados - usuário atual" > `C:\DOCUMENTS AND SETTINGS\` > "Certificados" e a lista:
+>
+> | Emitido para | Emitido por | Data de validade |
+> |---|---|---|
+> | Autoridade Certificadora do SERPRO Final v1 | Autoridade Certifica... | 24/10/2011 |
+> | Autoridade Certificadora do SERPRO v1 | Autoridade Certifica... | 24/10/2011 |
+> | Autoridade Certificadora Raiz Brasileira | Autoridade Certifica... | 30/11/2011 |
 
 .
 
@@ -392,9 +438,41 @@ Manual de Credenciamento como Emissor de Nota Fiscal Eletrônica
 
 Efetuar duplo-clique no Certificado desejado:
 
+<!-- figura f87a940f583e -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Tela: certificados contidos no arquivo baixado, com o primeiro selecionado (Windows)
+>
+> Janela "Certificados" com a árvore "Certificados - usuário atual" > `C:\DOCUMENTS AND SETTINGS\` > "Certificados" e a lista (nomes cortados na tela):
+>
+> | Emitido para | Emitido por | Data de validade |
+> |---|---|---|
+> | Autoridade Certificadora do SERP... (selecionado) | Autoridade Cer... | 24/10/2011 |
+> | Autoridade Certificadora do SERP... | Autoridade Cer... | 24/10/2011 |
+> | Autoridade Certificadora Raiz Bras... | Autoridade Cer... | 30/11/2011 |
+
 .
 
 No “Visualizador de Certificado” do Windows, clicar no botão “Instalar Certificado”:
+
+<!-- figura 22c5818750f3 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Tela: propriedades do certificado da autoridade certificadora (Windows)
+>
+> Janela "Certificado", com as abas Geral (aberta), Detalhes e Caminho de certificação.
+>
+> - "Informações sobre o certificado". Este certificado destina-se ao(s) seguinte(s) fim(ns):
+>   - Garante a identidade de um computador remoto
+>   - Prova a sua identidade para um computador remoto
+>   - Protege emails
+> - "* Veja a declaração da autoridade de certificação para obter detalhes"
+> - **Emitido para:** Autoridade Certificadora do SERPRO Final v1
+> - **Emitido por:** Autoridade Certificadora do SERPRO v1
+> - **Válido a partir de** 4/4/2005 **até** 24/10/2011
+> - Botões: "Instalar certificado..." e "Declaração do emissor".
 
 .
 
@@ -430,7 +508,7 @@ conectado deverão estar instalados no repositório de Certificados do equipamen
 
 Obs.: No .NET Framework, esta classe pode ser construída automaticamente a partir do WSDL, com uma ferramenta chamada WSDL.exe
 
-9.2.2. Passos do Processo 1. Declara variável (tipo string) com o conteúdo do Cabecalho da mensagem; 2. Declara variável  (tipo string) com o conteúdo do Lote NF-e (Dados da mensagem); 3. Declara o objeto principal do Web Service, via classe proxy NFeRecepcao; 4. Declara variável de certificado com conteúdo do Certificado de Transmissão (chave pública) padrão X509; 5. Adiciona o objeto certificado ao objeto Web Service; 6. Declara a variável de retorno; 7. (Invoke) Faz a chamada ao método de envio de Lote de NF-e, recebendo o resultado do processo em variável; 8. Registra o retorno no aplicativo da empresa, de acordo com o status obtido.
+9.2.2. Passos do Processo 1. Declara variável (tipo string) com o conteúdo do Cabecalho da mensagem; 2. Declara variável (tipo string) com o conteúdo do Lote NF-e (Dados da mensagem); 3. Declara o objeto principal do Web Service, via classe proxy NFeRecepcao; 4. Declara variável de certificado com conteúdo do Certificado de Transmissão (chave pública) padrão X509; 5. Adiciona o objeto certificado ao objeto Web Service; 6. Declara a variável de retorno; 7. (Invoke) Faz a chamada ao método de envio de Lote de NF-e, recebendo o resultado do processo em variável; 8. Registra o retorno no aplicativo da empresa, de acordo com o status obtido.
 
 | Credenciamento como Emissor de Nota Fiscal Eletrônica v 3.1.doc | Número da Página: 13 de 20 Data da Impressão: 19/03/2008 |
 | --- | --- |
@@ -442,13 +520,13 @@ Manual de Credenciamento como Emissor de Nota Fiscal Eletrônica
 
 9.2.3. Exemplo de Código em .NET, framework 2 (ou superior), linguagem C#
 
-// Passo 1: Declara variável (tipo string) com o conteúdo do Cabecalho da mensagem string sNFeCabecMsg = obtemCabecalho();            //Aplicativo da empresa
+// Passo 1: Declara variável (tipo string) com o conteúdo do Cabecalho da mensagem string sNFeCabecMsg = obtemCabecalho(); //Aplicativo da empresa
 
-// Passo 2: Declara variável (tipo string) com o conteúdo do Lote NF-e (Dados da //          mensagem) string sNFeDadosMsg = obtemLote_NFe();            //Aplicativo da empresa
+// Passo 2: Declara variável (tipo string) com o conteúdo do Lote NF-e (Dados da // mensagem) string sNFeDadosMsg = obtemLote_NFe(); //Aplicativo da empresa
 
 // Passo 3: Declara o objeto principal do Web Service via classe proxy NFeRecepcao NfeRecepcao oWS_NFeRecepcao = new NfeRecepcao();
 
-// Passo 4: Declara variável de certificado com conteúdo do Certificado de Transmissão //         (chave pública) padrão X509; X509Certificate oX509Cert =
+// Passo 4: Declara variável de certificado com conteúdo do Certificado de Transmissão // (chave pública) padrão X509; X509Certificate oX509Cert =
 
 X509Certificate.CreateFromCertFile(@"C:\MeuCertificado.cer");
 
@@ -456,13 +534,13 @@ X509Certificate.CreateFromCertFile(@"C:\MeuCertificado.cer");
 
 // Passo 6: Declara a variável de retorno string sNFeRecepcaoLoteResultado = string.Empty;
 
-try { // Passo 7: (Invoke) Faz a chamada ao método de envio de Lote de NF-e, recebendo o //          resultado do processo em variável. sNFeRecepcaoLoteResultado = oWS_NFeRecepcao.nfeRecepcaoLote(sNFeCabecMsg, sNFeDadosMsg);
+try { // Passo 7: (Invoke) Faz a chamada ao método de envio de Lote de NF-e, recebendo o // resultado do processo em variável. sNFeRecepcaoLoteResultado = oWS_NFeRecepcao.nfeRecepcaoLote(sNFeCabecMsg, sNFeDadosMsg);
 
-// Passo 8: Registra o retorno no aplicativo da empresa, de acordo com o status //          obtido registraEnvioLoteNFe();                       //Aplicativo da empresa }
+// Passo 8: Registra o retorno no aplicativo da empresa, de acordo com o status // obtido registraEnvioLoteNFe(); //Aplicativo da empresa }
 
 catch (Exception ex) {
 
-// Passo alternativo: Registra o retorno no sistema interno, de acordo com a //                    exceção registraERROEnvioLoteNFe();                   //Aplicativo da empresa }
+// Passo alternativo: Registra o retorno no sistema interno, de acordo com a // exceção registraERROEnvioLoteNFe(); //Aplicativo da empresa }
 
 9.2.4. Endereços Web Services do RS Todos os endereços dos Web Services da NF-e, da SEFAZ/RS, Sefaz-Virtual/RS, e dos demais Estados autorizadores, podem ser obtidos no Manual de Integração-Contribuinte, disponível no Portal Nacional da NF-e. Para facilitar, foram descritos abaixo os endereços dos ambientes de testes disponibilizados pelo RS.
 
@@ -494,10 +572,12 @@ E os endereços dos Web Services da Sefaz-Virtual/RS são:
 
 Manual de Credenciamento como Emissor de Nota Fiscal Eletrônica
 
-| Inutilização de numeração https://homologacao.nfe.sefazvirtual.rs.gov.br/ws/nfeinutilizacao/NfeInutilizacao.asmx Consulta Protocolo da NF-e https://homologacao.nfe.sefazvirtual.rs.gov.br/ws/nfeconsulta/NfeConsulta.asmx Consulta Status https://homologacao.nfe.sefazvirtual.rs.gov.br/ws/nfestatusservico/NfeStatusServico.asmx Por exigir um cadastro unificado entre as Administrações Tributárias dos contribuintes de todos os Estados participantes, a Sefaz-Virtual/RS não disponibiliza o serviço provido pelo Web Service de Consulta Cadastro, que deverá ser disponibilizado pelo Estado correspondente. Os endereços para os ambientes de produção são similares aos dos ambientes de testes, bastando retirar a literal “homologacao.” do endereço do Web Service de teste correspondente. 9.3. ANEXO 3 – O Processo de Assinatura Digital Cada NF-e deverá conter um grupo de informações (TAG xml) de assinatura digital (signature), que representará a assinatura digital daquela NF-e. Conforme descrito no item 3.2.4 do Manual de Integração-Contribuinte “A assinatura do Contribuinte na NF-e será feita na TAG &lt;infNFe&gt; identificada pelo atributo Id, cujo conteúdo deverá ser um identificador único (chave de acesso) precedido do literal ‘NFe’ para cada NF-e, conforme leiaute descrito no Anexo I. O identificador único precedido do literal ‘#NFe’ deverá ser informado no atributo URI da TAG &lt;Reference&gt;. Para as demais mensagens a serem assinadas, o processo é o mesmo mantendo sempre um identificador único para o atributo Id na TAG a ser assinada.” A chave de acesso, que irá compor as TAG &lt;infNFe&gt; e a TAG &lt;Reference URI&gt;, formando o ID único, deverá ser formada como indicado no item 5.4 do Manual de Integração-Contribuinte. No mesmo item do Manual de Integração-Contribuinte poderá ser obtido um exemplo de formação de arquivo XML com as respectivas TAG de assinatura. Antes de serem transmitidas, as NF-e (TAG xml &lt;NFe&gt;) deverão ser envelopadas em um lote de transmissão (TAG xml &lt;enviNFe&gt;). Mesmo que a empresa necessite transmitir uma única NF-e, esta deverá ser envelopada em um lote. Um exemplo de lote de NF-e pode ser encontrado abaixo: &lt;?xml version="1.0" encoding="UTF-8" ?&gt; - &lt;enviNFe xmlns="http://www.portalfiscal.inf.br/nfe" versao="1.10"&gt; &lt;idLote&gt;200802014300001&lt;/idLote&gt; - &lt;NFe xmlns="http://www.portalfiscal.inf.br/nfe"&gt; + &lt;infNFe versao="1.10" Id="NFe43080200000000000000550000000000019876543210"&gt; … + &lt;Signature xmlns="http://www.w3.org/2000/09/xmldsig#"&gt; … &lt;/NFe&gt; - &lt;NFe xmlns="http://www.portalfiscal.inf.br/nfe"&gt; + &lt;infNFe versao="1.10" Id="NFe43080200000000000000550000000000021234567890"&gt; … + &lt;Signature xmlns="http://www.w3.org/2000/09/xmldsig#"&gt; … &lt;/NFe&gt; … &lt;/enviNFe&gt; Outras informações sobre os padrões de geração da assinatura digital da NF-e podem ser obtidos no Manual de Integração-Contribuinte, especialmente nos itens 3.2.4 e 3.2.6. Também outras informações úteis poderão ser obtidas na página NF-e da SEFAZ/RS, em www.sefaz.rs.gov.br, | Inutilização de numeração | https://homologacao.nfe.sefazvirtual.rs.gov.br/ws/nfeinutilizacao/NfeInutilizacao.asmx |
+| Por exigir um cadastro unificado entre as Administrações Tributárias dos contribuintes de todos os Estados participantes, a Sefaz-Virtual/RS não disponibiliza o serviço provido pelo Web Service de Consulta Cadastro, que deverá ser disponibilizado pelo Estado correspondente. Os endereços para os ambientes de produção são similares aos dos ambientes de testes, bastando retirar a literal “homologacao.” do endereço do Web Service de teste correspondente. 9.3. ANEXO 3 – O Processo de Assinatura Digital Cada NF-e deverá conter um grupo de informações (TAG xml) de assinatura digital (signature), que representará a assinatura digital daquela NF-e. Conforme descrito no item 3.2.4 do Manual de Integração-Contribuinte “A assinatura do Contribuinte na NF-e será feita na TAG &lt;infNFe&gt; identificada pelo atributo Id, cujo conteúdo deverá ser um identificador único (chave de acesso) precedido do literal ‘NFe’ para cada NF-e, conforme leiaute descrito no Anexo I. O identificador único precedido do literal ‘#NFe’ deverá ser informado no atributo URI da TAG &lt;Reference&gt;. Para as demais mensagens a serem assinadas, o processo é o mesmo mantendo sempre um identificador único para o atributo Id na TAG a ser assinada.” A chave de acesso, que irá compor as TAG &lt;infNFe&gt; e a TAG &lt;Reference URI&gt;, formando o ID único, deverá ser formada como indicado no item 5.4 do Manual de Integração-Contribuinte. No mesmo item do Manual de Integração-Contribuinte poderá ser obtido um exemplo de formação de arquivo XML com as respectivas TAG de assinatura. Antes de serem transmitidas, as NF-e (TAG xml &lt;NFe&gt;) deverão ser envelopadas em um lote de transmissão (TAG xml &lt;enviNFe&gt;). Mesmo que a empresa necessite transmitir uma única NF-e, esta deverá ser envelopada em um lote. Um exemplo de lote de NF-e pode ser encontrado abaixo: Outras informações sobre os padrões de geração da assinatura digital da NF-e podem ser obtidos no Manual de Integração-Contribuinte, especialmente nos itens 3.2.4 e 3.2.6. Também outras informações úteis poderão ser obtidas na página NF-e da SEFAZ/RS, em www.sefaz.rs.gov.br, &lt;?xml version="1.0" encoding="UTF-8" ?&gt; - &lt;enviNFe xmlns="http://www.portalfiscal.inf.br/nfe" versao="1.10"&gt; &lt;idLote&gt;200802014300001&lt;/idLote&gt; - &lt;NFe xmlns="http://www.portalfiscal.inf.br/nfe"&gt; + &lt;infNFe versao="1.10" Id="NFe43080200000000000000550000000000019876543210"&gt; … + &lt;Signature xmlns="http://www.w3.org/2000/09/xmldsig#"&gt; … &lt;/NFe&gt; - &lt;NFe xmlns="http://www.portalfiscal.inf.br/nfe"&gt; + &lt;infNFe versao="1.10" Id="NFe43080200000000000000550000000000021234567890"&gt; … + &lt;Signature xmlns="http://www.w3.org/2000/09/xmldsig#"&gt; … &lt;/NFe&gt; … &lt;/enviNFe&gt; | Inutilização de numeração | https://homologacao.nfe.sefazvirtual.rs.gov.br/ws/nfeinutilizacao/NfeInutilizacao.asmx |
 | --- | --- | --- |
 |  | Consulta Protocolo da NF-e | https://homologacao.nfe.sefazvirtual.rs.gov.br/ws/nfeconsulta/NfeConsulta.asmx |
 |  | Consulta Status | https://homologacao.nfe.sefazvirtual.rs.gov.br/ws/nfestatusservico/NfeStatusServico.asmx |
+
+menu “Informações Gerais”, submenu “Nota Fiscal Eletrônica”, no item “Assinatura Digital (AssinadorRS)”.
 
 NOTA: Como a Sefaz necessita desenvelopar os arquivos NF-e, e este processo onera significativamente o tempo de processamento da NF-e, o ideal é que a empresa transmita lotes
 
@@ -545,6 +625,27 @@ instalado no repositório do sistema operacional do Windows, para o usuário atu
 
 Manual de Credenciamento como Emissor de Nota Fiscal Eletrônica
 
+<!-- figura 23118aceafbb -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Fluxo: assinatura digital da NF-e pela empresa e validação pela SEFAZ RS
+>
+> **Empresas (assinatura):**
+>
+> 1. NF-e XML → HASH SHA-1.
+> 2. HASH SHA-1 → Resumo1 (Digest), 20 bytes.
+> 3. Resumo1 + chave **Privada** → Algoritmo Assinatura (RSA).
+> 4. Algoritmo Assinatura (RSA) → Assinatura.
+> 5. A assinatura entra no arquivo que segue para a SEFAZ, composto por: NF-e XML, Resumo1, Assinatura e Certificado.
+>
+> **SEFAZ RS (validação):**
+>
+> 6. NF-e XML recebida → HASH SHA-1 → Resumo2 (Digest).
+> 7. Do Certificado sai a chave **Pública**; do arquivo sai a Assinatura.
+> 8. Chave Pública + Assinatura → Algoritmo Descriptografia (RSA) → Resumo3 (Digest).
+> 9. **Validação**: compara o Resumo3 com o Resumo2.
+
 No bloco de assinatura (TAG &lt;Signature&gt;) da NF-e, existem algumas informações que, em geral, serão constantes nas NF-e da empresa, como os dados que identificam os métodos de assinatura utilizados, e outras que serão variáveis de acordo com a NF-e. As informações constantes poderão ser obtidas com o uso do aplicativo AssinadorRS, disponível para download no Portal Nacional da NF-e, e alguns exemplos estão descritos no Manual de Integração- Contribuinte. A seguir descrevemos as principais informações variáveis no bloco de assinatura.
 
 No processo de assinatura, o hash-code gerado a partir da aplicação do algoritmo “SHA-1” representa um código de resumo do conteúdo do bloco NF-e. Esse resumo irá compor o conteúdo da TAG &lt;DigestValue&gt; do bloco de assinatura de cada NF-e.
@@ -559,7 +660,7 @@ Maiores detalhes sobre o bloco de assinatura poderão ser obtidos no tópico seg
 
 A. SignedInfo:
 
-CanonicalizationMethod:  Indica o algoritmo usado para normalizar os dados;
+CanonicalizationMethod: Indica o algoritmo usado para normalizar os dados;
 
 | Credenciamento como Emissor de Nota Fiscal Eletrônica v 3.1.doc | Número da Página: 17 de 20 Data da Impressão: 19/03/2008 |
 | --- | --- |
@@ -603,7 +704,7 @@ Manual de Credenciamento como Emissor de Nota Fiscal Eletrônica
 
 private void geraAssinaturaDigitalXML() { // Passo 1: Obter os objetos principais: Documento XML e Certificado digital XmlDocument oDocNFE = new XmlDocument(); oDocNFE.Load(@"C:\minhaNFe.xml");
 
-X509Certificate2 oCertificado; oCertificado = obterCertificadoRepositorio("CN=meu certificado, C=BR, ..."); if (oCertificado == null)  { throw new Exception("Certificado Digital não encontrado"); } if (!oCertificado.HasPrivateKey)  { throw new Exception("Certificado Digital deve possuir chave privada."); }
+X509Certificate2 oCertificado; oCertificado = obterCertificadoRepositorio("CN=meu certificado, C=BR, ..."); if (oCertificado == null) { throw new Exception("Certificado Digital não encontrado"); } if (!oCertificado.HasPrivateKey) { throw new Exception("Certificado Digital deve possuir chave privada."); }
 
 // Passo 2: Identificar e referenciar o "bloco" dentro do documento XML Reference oReference = new Reference(); oReference.Uri = "#NFe minha chave de acesso";
 
@@ -623,7 +724,7 @@ X509Certificate2 oCertificado; oCertificado = obterCertificadoRepositorio("CN=me
 
 oDocNFE.WriteTo(oXmlAssinado); oXmlAssinado.Close(); }
 
-// Buscar certificado no repositório do usuário atual public X509Certificate2 obterCertificadoRepositorio(string sCertificadoSubject) { X509Certificate2 oCert = null; X509Store oRepositorio = new X509Store("My", StoreLocation.CurrentUser); try { oRepositorio.Open(OpenFlags.ReadOnly | OpenFlags.OpenExistingOnly); X509Certificate2Collection oCertCollection = oRepositorio.Certificates; foreach (X509Certificate2 oCertTemp in oCertCollection) { if (oCertTemp.Subject == sCertificadoSubject) { oCert = oCertTemp; break;   } } } finally  { oRepositorio.Close(); } return oCert; }
+// Buscar certificado no repositório do usuário atual public X509Certificate2 obterCertificadoRepositorio(string sCertificadoSubject) { X509Certificate2 oCert = null; X509Store oRepositorio = new X509Store("My", StoreLocation.CurrentUser); try { oRepositorio.Open(OpenFlags.ReadOnly | OpenFlags.OpenExistingOnly); X509Certificate2Collection oCertCollection = oRepositorio.Certificates; foreach (X509Certificate2 oCertTemp in oCertCollection) { if (oCertTemp.Subject == sCertificadoSubject) { oCert = oCertTemp; break; } } } finally { oRepositorio.Close(); } return oCert; }
 
 | Credenciamento como Emissor de Nota Fiscal Eletrônica v 3.1.doc | Número da Página: 19 de 20 Data da Impressão: 19/03/2008 |
 | --- | --- |
@@ -643,7 +744,7 @@ CONFAZ ..................... Conselho Nacional de Política Fazendária
 
 DANFE ........................ Documento Auxiliar da Nota Fiscal Eletrônica
 
-DTIF  ........................... Divisão de Tecnologia e Informações Fiscais do Departamento da
+DTIF ........................... Divisão de Tecnologia e Informações Fiscais do Departamento da
 
 Receita Pública Estadual do RS
 
@@ -653,7 +754,7 @@ ICMS ........................... Imposto sobre operações relativas à circula�
 
 prestações de serviços de transporte interestadual e intermunicipal e de comunicação
 
-ICP-Brasil  ................... Infra-Estrutura de Chaves Públicas Brasileira
+ICP-Brasil ................... Infra-Estrutura de Chaves Públicas Brasileira
 
 ITI ................................ Instituto Nacional de Tecnologia de Informação
 

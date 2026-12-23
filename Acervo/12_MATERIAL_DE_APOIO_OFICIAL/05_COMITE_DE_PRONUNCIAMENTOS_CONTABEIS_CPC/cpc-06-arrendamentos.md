@@ -22,137 +22,74 @@ palavras_chave:
 
 # CPC 06 - Arrendamentos
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO CPC 06 (R2) OPERAÇÕES DE ARRENDAMENTO MERCANTIL ARRENDAMENTOS A Revisão CPC 14 alterou o título do CPC 06 (R2)
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+
+PRONUNCIAMENTO TÉCNICO CPC 06 (R2)
+
+OPERAÇÕES DE ARRENDAMENTO MERCANTIL
+
+ARRENDAMENTOS
+
+A Revisão CPC 14 alterou o título do CPC 06 (R2)
 
 Correlação às Normas Internacionais de Contabilidade – IFRS 16 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 2 |
+| ALCANCE | 3 – 4 |
+| ISENÇÃO DE RECONHECIMENTO | 5 – 8 |
+| IDENTIFICAÇÃO DE ARRENDAMENTO | 9 – 17 |
+| Separação de componentes de contrato | 12 – 17 |
+| Arrendatário | 13 – 16 |
+| Arrendador | 17 |
+| PRAZO DO ARRENDAMENTO | 18 – 21 |
+| ARRENDATÁRIO | 22 – 60 |
+| Reconhecimento | 22 |
+| Mensuração | 23 – 46 |
+| Mensuração inicial | 23 – 28 |
+| Mensuração subsequente | 29 – 46B |
+| Apresentação | 47 – 50 |
+| Divulgação | 51 – 60A |
+| ARRENDADOR | 61 – 98 |
+| Classificação de arrendamento | 61 – 66 |
+| Arrendamento financeiro | 67 – 80 |
+| Reconhecimento e mensuração | 67 – 80 |
+| Arrendamento operacional | 81 – 88 |
+| Reconhecimento e mensuração | 81 – 87 |
 
-Item
+CPC06(R2)_rev 23
 
-OBJETIVO
+| Apresentação | 88 |
+| --- | --- |
+| Divulgação | 89 – 98 |
+| Arrendamento financeiro | 93 – 94 |
+| Arrendamento operacional | 95 – 97 |
+| TRANSAÇÃO DE VENDA E RETROARRENDAMENTO (SALE AND LEASEBACK) | 98 – 103 |
+| Avaliando se a transferência do ativo é uma venda | 99 – 103 |
+| Transferência do ativo é uma venda | 100 – 102 |
+| Transferência do ativo não é uma venda | 103 |
+| Apêndice A – Definição de termos |  |
+| Apêndice B – Orientação de aplicação |  |
+| Apêndice C – Data de vigência e transição |  |
 
-1–2
+Objetivo 1. Este pronunciamento estabelece os princípios para o reconhecimento, mensuração, apresentação e divulgação de arrendamentos. O objetivo é garantir que arrendatários e arrendadores forneçam informações relevantes, de modo que representem fielmente essas transações. Essas informações fornecem a base para que usuários de demonstrações contábeis avaliem o efeito que os arrendamentos têm sobre a posição financeira, o desempenho financeiro e os fluxos de caixa da entidade.1
 
-ALCANCE
+2. A entidade deve considerar os termos e as condições de contratos e todos os fatos e circunstâncias relevantes ao aplicar este pronunciamento. A entidade deve aplicar este pronunciamento de forma consistente com contratos que tenham características similares e em circunstâncias similares. Alcance 3. A entidade deve aplicar este pronunciamento a todos os arrendamentos, incluindo arrendamentos de ativos de direito de uso em subarrendamento, exceto para: (a) arrendamentos para explorar ou usar minerais, petróleo, gás natural e recursos não
 
-3–4
+renováveis similares; (b) arrendamentos de ativos biológicos dentro do alcance do CPC 29 – Ativo Biológico e
 
-ISENÇÃO DE RECONHECIMENTO
+Produto Agrícola mantidos por arrendatário; (c) acordos de concessão de serviço dentro do alcance da ICPC 01 – Contratos de
 
-5–8
+Concessão; (d) licenças de propriedade intelectual concedidas por arrendador dentro do alcance do
 
-IDENTIFICAÇÃO DE ARRENDAMENTO
+CPC 47 – Receita de Contrato com Cliente; e (e) direitos detidos por arrendatário previstos em contratos de licenciamento dentro do
 
-9 – 17
+alcance do CPC 04 – Ativo Intangível para itens como: filmes, gravações de vídeo, reproduções, manuscritos, patentes e direitos autorais. 4. O arrendatário pode, mas não é obrigado a, aplicar este pronunciamento a arrendamentos de ativos intangíveis que não sejam aqueles descritos no item 3(e).
 
-Separação de componentes de contrato
-
-12 – 17
-
-Arrendatário
-
-13 – 16
-
-Arrendador
-
-17
-
-PRAZO DO ARRENDAMENTO
-
-18 – 21
-
-ARRENDATÁRIO
-
-22 – 60
-
-Reconhecimento
-
-22
-
-Mensuração
-
-23 – 46
-
-Mensuração inicial
-
-23 – 28
-
-Mensuração subsequente
-
-29 – 46B
-
-Apresentação
-
-47 – 50
-
-Divulgação
-
-51 – 60A
-
-ARRENDADOR
-
-61 – 98
-
-Classificação de arrendamento
-
-61 – 66
-
-Arrendamento financeiro
-
-67 – 80
-
-Reconhecimento e mensuração Arrendamento operacional Reconhecimento e mensuração
-
-67 – 80 81 – 88 81 – 87 CPC06(R2)_rev 23
-
-Apresentação
-
-88 89 – 98
-
-Divulgação Arrendamento financeiro
-
-93 – 94
-
-Arrendamento operacional
-
-95 – 97
-
-TRANSAÇÃO LEASEBACK)
-
-DE
-
-VENDA
-
-RETROARRENDAMENTO
-
-Avaliando se a transferência do ativo é uma venda Transferência do ativo é uma venda Transferência do ativo não é uma venda
-
-(SALE
-
-AND 98 – 103 99 – 103 100 – 102 103
-
-Apêndice A – Definição de termos Apêndice B – Orientação de aplicação Apêndice C – Data de vigência e transição
-
-Objetivo 1.
-
-Este pronunciamento estabelece os princípios para o reconhecimento, mensuração, apresentação e divulgação de arrendamentos. O objetivo é garantir que arrendatários e arrendadores forneçam informações relevantes, de modo que representem fielmente essas transações. Essas informações fornecem a base para que usuários de demonstrações contábeis avaliem o efeito que os arrendamentos têm sobre a posição financeira, o desempenho financeiro e os fluxos de caixa da entidade.1
-
-2.
-
-A entidade deve considerar os termos e as condições de contratos e todos os fatos e circunstâncias relevantes ao aplicar este pronunciamento. A entidade deve aplicar este pronunciamento de forma consistente com contratos que tenham características similares e em circunstâncias similares.
-
-Alcance 3.
-
-A entidade deve aplicar este pronunciamento a todos os arrendamentos, incluindo arrendamentos de ativos de direito de uso em subarrendamento, exceto para: (a) arrendamentos para explorar ou usar minerais, petróleo, gás natural e recursos não renováveis similares; (b) arrendamentos de ativos biológicos dentro do alcance do CPC 29 – Ativo Biológico e Produto Agrícola mantidos por arrendatário; (c) acordos de concessão de serviço dentro do alcance da ICPC 01 – Contratos de Concessão; (d) licenças de propriedade intelectual concedidas por arrendador dentro do alcance do CPC 47 – Receita de Contrato com Cliente; e (e) direitos detidos por arrendatário previstos em contratos de licenciamento dentro do alcance do CPC 04 – Ativo Intangível para itens como: filmes, gravações de vídeo, reproduções, manuscritos, patentes e direitos autorais.
-
-4.
-
-O arrendatário pode, mas não é obrigado a, aplicar este pronunciamento a arrendamentos de ativos intangíveis que não sejam aqueles descritos no item 3(e).
-
-O termo "arrendamentos" adotado neste Pronunciamento corresponde à tradução do termo 'leases' na língua inglesa e pode abranger contratos (mas não se limita a) de arrendamento, aluguel, locação e outros contratos que conferem à entidade que reporta o direito de uso de um ativo em troca de uma contraprestação. Incluída pela Revisão CPC 14)
+1 O termo "arrendamentos" adotado neste Pronunciamento corresponde à tradução do termo 'leases' na língua inglesa e pode abranger contratos (mas não se limita a) de arrendamento, aluguel, locação e outros contratos que conferem à entidade que reporta o direito de uso de um ativo em troca de uma contraprestação. Incluída pela Revisão CPC 14)
 
 CPC06(R2)_rev 23
 
@@ -651,6 +588,29 @@ Não
 Sim O contrato contém arrendamento
 
 O contrato não contém arrendamento
+
+<!-- figura f9554377b857 -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Fluxo: O contrato é, ou contém, arrendamento? (CPC 06)
+>
+> 1. Existe ativo identificado? Considere os itens B13 a B20.
+>    - Sim → passo 2.
+>    - Não → **O contrato não contém arrendamento**.
+> 2. O cliente tem o direito de obter substancialmente todos os benefícios econômicos do uso do ativo durante todo o período de uso? Considere os itens B21 a B23.
+>    - Sim → passo 3.
+>    - Não → **O contrato não contém arrendamento**.
+> 3. O cliente, o fornecedor, ou nenhuma das partes, têm o direito de direcionar como e para qual finalidade o ativo é usado durante todo o período de uso? Considere os itens B25 a B30.
+>    - Cliente → **O contrato contém arrendamento**.
+>    - Fornecedor → **O contrato não contém arrendamento**.
+>    - Ninguém; a forma como e para qual finalidade o ativo será usado é predeterminada → passo 4.
+> 4. O cliente tem o direito de operar o ativo durante todo o período de uso, sem o fornecedor ter o direito de alterar essas instruções operacionais? Considere o item B24(b)(i).
+>    - Sim → **O contrato contém arrendamento**.
+>    - Não → passo 5.
+> 5. O cliente projetou o ativo de modo que predetermina como e para qual finalidade o ativo será usado durante todo o período de uso? Considere o item B24(b)(ii).
+>    - Sim → **O contrato contém arrendamento**.
+>    - Não → **O contrato não contém arrendamento**.
 
 Separação dos componentes do contrato (itens 12 a 17) B32. O direito de usar o ativo subjacente é componente separado do arrendamento se: (a) o arrendatário puder beneficiar-se do uso do ativo subjacente por si só ou juntamente com outros recursos que estiverem imediatamente disponíveis ao arrendatário. Recursos imediatamente disponíveis são bens ou serviços que são vendidos ou arrendados separadamente (pelo arrendador ou outros fornecedores) ou recursos que o arrendatário já tiver obtido (do arrendador ou de outras transações ou eventos); e (b) o ativo subjacente não for altamente dependente dos outros ativos subjacentes no contrato, ou não estiver altamente inter-relacionado a esses ativos. Por exemplo, o fato de que o arrendatário poderia decidir não arrendar o ativo subjacente sem afetar significativamente seus direitos de usar outros ativos subjacentes no contrato pode indicar que o ativo subjacente não é altamente dependente dos outros ativos subjacentes ou não está altamente inter-relacionado a esses outros ativos. B33. O contrato pode incluir o valor a pagar pelo arrendatário por atividades e custos que não transferem o bem ou serviço ao arrendatário. Por exemplo, o arrendador pode incluir no valor total a pagar os encargos por tarefas administrativas ou outros custos em que incorrer associados ao arrendamento, que não transfere o bem ou serviço ao arrendatário. Esses valores a pagar não resultam em componente separado do contrato, mas devem ser considerados parte da contraprestação total que é alocada aos componentes separadamente identificáveis do contrato.
 

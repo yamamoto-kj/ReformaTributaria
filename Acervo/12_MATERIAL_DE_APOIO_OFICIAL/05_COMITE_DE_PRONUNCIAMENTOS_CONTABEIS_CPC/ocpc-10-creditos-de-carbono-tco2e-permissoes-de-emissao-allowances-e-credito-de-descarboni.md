@@ -22,121 +22,57 @@ palavras_chave:
 
 # OCPC 10 - Créditos de Carbono (tCO2e), Permissões de emissão (allowances) e Crédito de Descarbonização (CBIO)
 
-COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS ORIENTAÇÃO TÉCNICA OCPC 10 Créditos de Carbono (tCO2e), Permissões de emissão (allowances) e Crédito de Descarbonização (CBIO) Sumário
+COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-Item
+ORIENTAÇÃO TÉCNICA OCPC 10
 
-OBJETIVO
+Créditos de Carbono (tCO2e), Permissões de emissão (allowances) e Crédito de Descarbonização
 
-1-6
+(CBIO)
 
-ALCANCE
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 - 6 |
+| ALCANCE | 7 |
+| AGENTES ECONÔMICOS E MODELOS DE NEGÓCIOS | 8 - 14 |
+| MERCADO DE CRÉDITOS DE CARBONO: MERCADO COMPULSÓRIO E MERCADO VOLUNTÁRIO | 15 - 25 |
+| BASES NORMATIVAS UTILIZADAS | 26 - 29 |
+| CRÉDITOS DE CARBONO (tCO2e) | 30 - 45 |
+| Reconhecimento | 30 -37 |
+| Apresentação | 38 - 42 |
+| Mensuração inicial e subsequente | 43 |
+| Divulgação | 44 - 45 |
+| PERMISSÕES DE EMISSÃO (ALLOWANCES) | 46 - 72 |
+| Descrição do modelo observado no mercado internacional: emission trade system (ETS) | 46 - 52 |
+| Contabilização no intermediário | 53 - 56 |
+| Contabilização no usuário final | 57 - 72 |
+| CRÉDITOS DE DESCARBONIZAÇÃO (CBIO) | 72 - 112 |
+| Caso brasileiro – RenovaBio (CBIO) | 73 - 114 |
+| Contabilização no originador | 85 - 96 |
+| Reconhecimento e mensuração inicial | 88 - 92 |
+| Mensuração subsequente | 93 |
+| Desreconhecimento | 94 |
+| Divulgação | 95 - 96 |
+| Contabilização no intermediário (broker-trader) | 97 - 100 |
+| Contabilização no usuário final | 101 - 114 |
+| PASSIVO DECORRENTE DO COMPROMISSO DE COMPENSAÇÃO OU NEUTRALIZAÇÃO DE EMISSÕES DE GEE (COMPROMISSOS DE DESCARBONIZAÇÃO) | 115 - 159 |
 
-AGENTES ECONÔMICOS E MODELOS DE NEGÓCIOS MERCADO DE CRÉDITOS DE CARBONO: COMPULSÓRIO E MERCADO VOLUNTÁRIO
+1
 
-8 - 14 MERCADO
+| Aspectos gerais | 115 - 120 |
+| --- | --- |
+| Obrigações não formalizadas | 121 -125 |
+| O compromisso é uma obrigação presente | 126 - 137 |
+| A obrigação é derivada de eventos já ocorridos | 138 - 142 |
+| Obrigação cujo cumprimento se espera que resulte em saída de recursos da entidade | 143 - 145 |
+| Mensuração inicial e subsequente | 146 - 153 |
+| Apresentação e evidenciação | 154 - 155 |
+| Extinção do passivo | 156 |
+| Divulgação | 157 - 159 |
+| GLOSSÁRIO |  |
+| APÊNDICE A - EXEMPLOS DE AVALIAÇÕES DE OBRIGAÇÕES AMBIENTAIS LEGAIS E NÃO FORMALIZADAS |  |
 
-15 - 25
-
-BASES NORMATIVAS UTILIZADAS
-
-26 - 29
-
-CRÉDITOS DE CARBONO (tCO2e) Reconhecimento
-
-30 - 45
-
-Apresentação
-
-38 - 42
-
-30 -37
-
-Mensuração inicial e subsequente
-
-43
-
-Divulgação
-
-44 - 45
-
-PERMISSÕES DE EMISSÃO (ALLOWANCES)
-
-46 - 72
-
-Descrição do modelo observado no mercado internacional: emission trade system (ETS)
-
-46 - 52
-
-Contabilização no intermediário
-
-53 - 56
-
-Contabilização no usuário final CRÉDITOS DE DESCARBONIZAÇÃO (CBIO)
-
-57 - 72
-
-Caso brasileiro – RenovaBio (CBIO) Contabilização no originador
-
-72 - 112 73 - 114 85 - 96
-
-Reconhecimento e mensuração inicial
-
-88 - 92
-
-Mensuração subsequente
-
-93
-
-Desreconhecimento
-
-94
-
-Divulgação
-
-95 - 96
-
-Contabilização no intermediário (broker-trader)
-
-97 - 100
-
-Contabilização no usuário final
-
-101 - 114
-
-PASSIVO DECORRENTE DO COMPROMISSO DE COMPENSAÇÃO OU NEUTRALIZAÇÃO DE EMISSÕES DE GEE (COMPROMISSOS DE DESCARBONIZAÇÃO)
-
-115 - 159
-
-Aspectos gerais
-
-115 - 120
-
-Obrigações não formalizadas O compromisso é uma obrigação presente
-
-121 -125 126 - 137
-
-A obrigação é derivada de eventos já ocorridos
-
-138 - 142
-
-Obrigação cujo cumprimento se espera que resulte em saída de recursos da entidade
-
-143 - 145
-
-Mensuração inicial e subsequente Apresentação e evidenciação
-
-146 - 153 154 - 155
-
-Extinção do passivo
-
-156
-
-Divulgação
-
-157 - 159
-
-GLOSSÁRIO APÊNDICE A - EXEMPLOS DE AVALIAÇÕES DE OBRIGAÇÕES AMBIENTAIS LEGAIS E NÃO FORMALIZADAS
+2
 
 OBJETIVO 1.
 

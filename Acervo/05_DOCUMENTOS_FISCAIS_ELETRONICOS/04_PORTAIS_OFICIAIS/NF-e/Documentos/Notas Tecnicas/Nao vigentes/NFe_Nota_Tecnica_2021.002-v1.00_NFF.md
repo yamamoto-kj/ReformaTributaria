@@ -1,11 +1,11 @@
 # NFe_Nota_Tecnica_2021.002-v1.00_NFF
 
-> Conversão automática do PDF original `NFe_Nota_Tecnica_2021.002-v1.00_NFF.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `NFe_Nota_Tecnica_2021.002-v1.00_NFF.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
-Projeto Nota Fiscal Eletrônica  Nota Técnica 2021.002
+Projeto Nota Fiscal Eletrônica Nota Técnica 2021.002
 
 Adequações para Nota Fiscal Fácil
 
@@ -16,7 +16,7 @@ Versão 1.00 – Março 2021
 
 Projeto Nota Fiscal Eletrônica NT 2021.002
 
-Sumário  Controle de Versões ............................................................................................................................ 3
+Sumário Controle de Versões ............................................................................................................................ 3
 
 Histórico de Alterações / Cronograma .................................................................................................. 3
 
@@ -59,7 +59,7 @@ Histórico de Alterações / Cronograma
 | Versão | Histórico de atualizações |  |  |  | Implantação |  |  | Implantação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | Teste |  |  | Produção |  |
-| 1.00 |  | Geração do XML da NF-e modelo 55 a partir de solicitação de emissão emitida |  | 26/04/2021 | 26/04/2021 |  |  | 25/05/2021 |  |
+| 1.00 |  | Geração do XML da NF-e modelo 55 a partir de solicitação de emissão emitida |  |  | 26/04/2021 |  |  | 25/05/2021 |  |
 |  |  | por Produtor Primário no aplicativo da NFF |  |  |  |  |  |  |  |
 
 Página 3 / 15
@@ -71,7 +71,7 @@ Projeto Nota Fiscal Eletrônica NT 2021.002
 
 1. Resumo
 
-O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de emissão de documentos fiscais eletrônicos, de vendas de mercadorias e prestação de serviços de transportes, mais simples para os contribuintes, deixando a complexidade trazida pela legislação fiscal sob a responsabilidade de um sistema centralizado, disponível no Portal Nacional da NFF, que a partir de sua “inteligência fiscal” possibilita uma emissão fácil e completamente intuitiva do documento.  Para atingir este objetivo, as Secretarias de Fazenda dos Estados disponibilizaram um aplicativo de geração da solicitação de emissão de documentos fiscais a partir de dispositivos móveis, denominado Aplicativo Emissor de Documentos Fiscais Eletrônicos (App NFF), cuja principal funcionalidade é coletar as informações necessárias e suficientes para esta finalidade.  O objetivo desta NT é realizar as adequações necessárias no Schema XML da NF-e e nas regras de negócio nos sistemas autorizadores de NF-e a fim de receber este novo tipo de emissão de Notas Fiscais Eletrônicas.
+O objetivo do Regime Especial Nota Fiscal Fácil (NFF) é tornar o processo de emissão de documentos fiscais eletrônicos, de vendas de mercadorias e prestação de serviços de transportes, mais simples para os contribuintes, deixando a complexidade trazida pela legislação fiscal sob a responsabilidade de um sistema centralizado, disponível no Portal Nacional da NFF, que a partir de sua “inteligência fiscal” possibilita uma emissão fácil e completamente intuitiva do documento. Para atingir este objetivo, as Secretarias de Fazenda dos Estados disponibilizaram um aplicativo de geração da solicitação de emissão de documentos fiscais a partir de dispositivos móveis, denominado Aplicativo Emissor de Documentos Fiscais Eletrônicos (App NFF), cuja principal funcionalidade é coletar as informações necessárias e suficientes para esta finalidade. O objetivo desta NT é realizar as adequações necessárias no Schema XML da NF-e e nas regras de negócio nos sistemas autorizadores de NF-e a fim de receber este novo tipo de emissão de Notas Fiscais Eletrônicas.
 
 Página 4 / 15
 
@@ -92,15 +92,15 @@ AAMM da
 
 CPF Modelo
 
+Série (serie)
+
 Número
 
 Forma de
 
-DV
-
-Série (serie)
-
 Código Numérico
+
+DV
 
 da UF
 
@@ -182,8 +182,6 @@ Diversas séries da NF-e são utilizadas para colocar informações adicionais n
 | 910-919 | CPF | Site SEFAZ | e-CNPJ da SEFAZ (procEmi=1), ou e-CPF do Emitente (procEmi=2) | CPF do Emitente | Sequencial por CPF, controlado pela SEFAZ |
 | 920-969 | CPF | Aplicativo da Empresa | e-CPF do Emitente (procEmi&lt;&gt;1,2) | CPF do Emitente | Sequencial por CPF, controlado pelo emitente |
 
-CPF do Emitente Sequencial por CPF, controlado pelo emitente
-
 Página 6 / 15
 
 
@@ -199,7 +197,7 @@ O tipo de emissão “3”, antigamente utilizado para o Sistema de Contingênci
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 26 | B22 | tpEmis | Tipo de Emissão da NF-e | E | B01 | N | 1-1 | 1 | 1=Emissão normal (não em contingência); 2=Contingência FS-IA, com impressão do DANFE em Formulário de Segurança - Impressor Autônomo; 3= Regime Especial NFF (NT 2021.002)Contingência SCAN (Sistema de Contingência do Ambiente Nacional); *Desativado * NT 2015/002 4=Contingência EPEC (Evento Prévio da Emissão em Contingência); 5=Contingência FS-DA, com impressão do DANFE em Formulário de Segurança - Documento Auxiliar; 6=Contingência SVC-AN (SEFAZ Virtual de Contingência do AN); 7=Contingência SVC-RS (SEFAZ Virtual de Contingência do RS); 9=Contingência off-line da NFC-e; Observação: Para a NFC-e somente é válida a opção de contingência: 9-Contingência Off-Line e, a critério da UF, opção 4-Contingência EPEC. (NT 2015/002) |
+| 26 | B22 | tpEmis | Tipo de Emissão da NF-e | E | B01 | N | 1-1 | 1 | 1=Emissão normal (não em contingência); 2=Contingência FS-IA, com impressão do DANFE em Formulário de Segurança - Impressor Autônomo; 3= Regime Especial NFF (NT 2021.002)~~Contingência SCAN~~ ~~(Sistema de Contingência do Ambiente Nacional);~~ ~~*Desativado * NT 2015/002~~ 4=Contingência EPEC (Evento Prévio da Emissão em Contingência); 5=Contingência FS-DA, com impressão do DANFE em Formulário de Segurança - Documento Auxiliar; 6=Contingência SVC-AN (SEFAZ Virtual de Contingência do AN); 7=Contingência SVC-RS (SEFAZ Virtual de Contingência do RS); 9=Contingência off-line da NFC-e; Observação: Para a NFC-e somente é válida a opção de contingência: 9-Contingência Off-Line e, a critério da UF, opção 4-Contingência EPEC. (NT 2015/002) |
 
 3.2. Criação do Grupo I86. Informações Adicionais do Produto
 
@@ -207,14 +205,31 @@ O conjunto de campos do Grupo I86 tem o objetivo agrupar as informações de cod
 
 3.3. Criação do Grupo I87. Informações da Embalagem do Produto
 
-Este grupo permite a padronização da descrição da embalagem dos produtos da NFF e NF-e Avulsa.  A primeira versão do app NFF para a utilização por produtores primários tem por objetivo permitir a utilização em operações internas de saída de legumes, frutas e verduras, destinadas a contribuintes do ICMS.  É esperado que o aumento deste escopo em próximas versões tenha reflexos neste grupo.
+Este grupo permite a padronização da descrição da embalagem dos produtos da NFF e NF-e Avulsa. A primeira versão do app NFF para a utilização por produtores primários tem por objetivo permitir a utilização em operações internas de saída de legumes, frutas e verduras, destinadas a contribuintes do ICMS. É esperado que o aumento deste escopo em próximas versões tenha reflexos neste grupo.
 
 Página 7 / 15
 
+> **Riscado no original (texto retirado nesta versão):** Contingência SCAN · (Sistema de Contingência do Ambiente Nacional); · *Desativado * NT 2015/002
 
 <!-- página 8 -->
 
 Projeto Nota Fiscal Eletrônica NT 2021.002
+
+<!-- figura dbf29ae76074 -->
+
+> **[Figura, página 8, descrita em texto a partir da imagem]**
+>
+> Diagrama: XML `infProdNFF` e `infProdEmb` (Nota Fiscal Fácil)
+>
+> - `infProdNFF` - Informações do produto NFF
+>   - (sequência, em ordem)
+>     - `cProdFisc` (tipo: Restriction of 'TString') - Código Fiscal do Produto
+>     - `cOperNff` (tipo: xs:positiveInteger) - Código da Operação Utilizada no NFF
+> - `infProdEmb` - Informações da Embalagem do Produto
+>   - (sequência, em ordem)
+>     - `xEmb` (tipo: Restriction of 'xs:string') - Embalagem do produto
+>     - `qVolEmb` (tipo: TDec_702Opc) - Volume do produto por unidade de medida na embalagem.
+>     - `uEmb` (tipo: Restriction of 'TString') - Unidade de medida da embalagem
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -227,8 +242,6 @@ Projeto Nota Fiscal Eletrônica NT 2021.002
 | 128v-f | I87b | qVolEmb | Volume do produto na embalagem | E | I87 | N | 1-1 | 1-8,3 | Volume / quantidade do produto por unidade de medida na embalagem. Ex: Caixa com 3 KG  xEmb: caixa  qVolEmb: 3  uEmb: kg |
 | 128v-g | I87c | uEmb | Unidade de Medida da Embalagem | E | I87 | C | 1-1 | 1-8 | Exemplos: "grama"; "kg"; "ton"; "litro"; "metro"; "m3"; "m3 ester" (m3 estéreo); "m2"; "unid"; "dúzia"; |
 
-(m3 estéreo); "m2"; "unid"; "dúzia";
-
 Página 8 / 15
 
 
@@ -238,7 +251,17 @@ Projeto Nota Fiscal Eletrônica NT 2021.002
 
 3.4. Criação do Grupo ZE. Informações do Pedido de Emissão da NFF
 
-O pedido de emissão da NFF existirá somente na hipótese de tipo de emissão = 3-NFF e será gerado exclusivamente pelo aplicativo emissor, que também poderá gerar pedidos de evento.  Essa tag deverá conter todos os campos e valores gerados pelo aplicativo para integrar o pedido de emissão ou o pedido de registro de evento.  Fica adicionada a estrutura a seguir ao schema da NF-e e do pedido de Evento:
+O pedido de emissão da NFF existirá somente na hipótese de tipo de emissão = 3-NFF e será gerado exclusivamente pelo aplicativo emissor, que também poderá gerar pedidos de evento. Essa tag deverá conter todos os campos e valores gerados pelo aplicativo para integrar o pedido de emissão ou o pedido de registro de evento. Fica adicionada a estrutura a seguir ao schema da NF-e e do pedido de Evento:
+
+<!-- figura 059696d36c45 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Diagrama: XML `infSolicNFF`
+>
+> - `infSolicNFF` (opcional) - Grupo de informações do pedido de emissão da Nota Fiscal Fácil
+>   - (sequência, em ordem)
+>     - `xSolic` - Solicitação do pedido de emissão da NFF.
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -260,8 +283,8 @@ O valor “3” para tpEmis não mais identifica emissão utilizando o Sistema d
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| B09-40 | 65 | NFC-e com Tipo de Emissão=1-Normal (ou 3-SCAN (NT 2021.002), ou 6-SVC- AN, 7-SVC-RS) e Data-Hora de Emissão com atraso superior a 5 minutos em relação ao horário de recepção na SEFAZ. Exceção 1: A critério da UF, a rejeição acima pode ser efetuada para qualquer Tipo de Emissão. Exceção 2: A critério da UF, pode ser aceita a NFC-e com Data de Emissão muito atrasada, desde que tenha sido emitida em contingência (tpEmis=4, 9). A NFC-e transmitida para a SEFAZ Autorizadora após o prazo de 24 horas deve retornar cStat=”150- Autorizado Uso da NF-e, autorização fora de prazo”. Observação: A emissão da NFC-e deve ocorrer de forma on-line, real-time, com uma tolerância de até 5 minutos, devido ao sincronismo de horário do servidor da Empresa e o servidor da SEFAZ Autorizadora. (NT 2015.002) | Obrig. | 704 | Rej. | Rejeição: NFC-e com Data-Hora de emissão atrasada |
-| B22-30 | 55/65 | Na autorização pela SEFAZ:  não aceitar o conteúdo tpEmis=3-SCAN (NT 2010/004), (NT 2021.002) 6- SVC-AN ou 7-SVC-RS | Obrig. | 570 | Rej. | Rejeição: Tipo de Emissão 3, 6 ou 7 só é válido nas contingências SCAN/SVC |
+| B09-40 | 65 | NFC-e com Tipo de Emissão=1-Normal (~~ou 3-SCAN~~ (NT 2021.002), ou 6-SVC- AN, 7-SVC-RS) e Data-Hora de Emissão com atraso superior a 5 minutos em relação ao horário de recepção na SEFAZ. Exceção 1: A critério da UF, a rejeição acima pode ser efetuada para qualquer Tipo de Emissão. Exceção 2: A critério da UF, pode ser aceita a NFC-e com Data de Emissão muito atrasada, desde que tenha sido emitida em contingência (tpEmis=4, 9). A NFC-e transmitida para a SEFAZ Autorizadora após o prazo de 24 horas deve retornar cStat=”150- Autorizado Uso da NF-e, autorização fora de prazo”. Observação: A emissão da NFC-e deve ocorrer de forma on-line, real-time, com uma tolerância de até 5 minutos, devido ao sincronismo de horário do servidor da Empresa e o servidor da SEFAZ Autorizadora. (NT 2015.002) | Obrig. | 704 | Rej. | Rejeição: NFC-e com Data-Hora de emissão atrasada |
+| B22-30 | 55/65 | Na autorização pela SEFAZ:  não aceitar o conteúdo ~~tpEmis=3-SCAN (NT 2010/004),~~ (NT 2021.002) 6- SVC-AN ou 7-SVC-RS | Obrig. | 570 | Rej. | Rejeição: Tipo de Emissão 3, 6 ou 7 só é válido nas contingências SCAN/SVC |
 
 Grupo C. Identificação do Emitente (regras C02a-04, C02a-10 e C02a-14)
 
@@ -275,6 +298,7 @@ Conforme apresentado no item 2.2, tpEmis é utilizado em conjunto com a série d
 
 Página 10 / 15
 
+> **Riscado no original (texto retirado nesta versão):** ou 3-SCAN · tpEmis=3-SCAN (NT 2010/004), · 3,
 
 <!-- página 11 -->
 
@@ -284,7 +308,7 @@ Grupo E: Identificação do Destinatário (regra E04-20)
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| E04-20 | Se tag:tpAmb (id:B24) = 2: O xNome (E04) deve ser informado com a literal “NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” (NT 2011/002) Exceção: Não se aplica para tpEmis = 3-NFF (NT 2021.002) | Obrig. | 598 | Rej. | Rejeição: NF-e emitida em ambiente de homologação com Razão Social do destinatário diferente de NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL |
+| E04-20 | Se tag:tpAmb (id:B24) = 2: O xNome (E04) deve ser informado com a literal “NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL” (NT 2011/002) | Obrig. | 598 | Rej. | Rejeição: NF-e emitida em ambiente de homologação com Razão Social do destinatário diferente de NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL |
 |  | Exceção: Não se aplica para tpEmis = 3-NFF (NT 2021.002) |  |  |  |  |
 
 Grupo F: Validação da Assinatura Digital (regra F03)
@@ -301,12 +325,16 @@ O arquivo XML da NF-e será gerado pelo Portal Nacional da NFF; por este motivo,
 
 | Campo-Seq | Modelo | Regra de Validação |  | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ZD01-10 | 55/65 | Não informado o grupo de informações do responsável técnico Observação: Implementação futura, exceto as UF de AM, MS, PE, PR, SC e TO, nas quais estas regras já estão em vigor em ambiente de teste e entrarão em vigor em ambiente de produção no dia 03 de junho de 2019 (NT 2018.005 v 1.30) Exceção: Não se aplica para NFF (tpEmis = 3-NFF) , pois neste caso não é informado o grupo Informações do Responsável Técnico (NT 2021.002) |  | Facul. | 972 | Rej. | Rejeição: Obrigatória as informações do responsável técnico |
+| ZD01-10 | 55/65 | Não informado o grupo de informações do responsável técnico Observação: Implementação futura, exceto as UF de AM, MS, PE, PR, SC e TO, nas quais estas regras já estão em vigor em ambiente de teste e entrarão em vigor em ambiente de produção no dia 03 de junho de 2019 (NT 2018.005 v 1.30) |  | Facul. | 972 | Rej. | Rejeição: Obrigatória as informações do responsável técnico |
 |  |  | Exceção: Não se aplica para NFF (tpEmis = 3-NFF) , pois neste caso não é |  |  |  |  |  |
 |  |  |  | informado o grupo Informações do Responsável Técnico (NT 2021.002) |  |  |  |  |
 | ZD02-10 | 55/65 | Se informado CNPJ do responsável técnico e CNPJ inválido (NT 2021.002) |  | Facul. | 973 | Rej. | Rejeição: CNPJ do responsável técnico inválido |
-| ZD07-10 | 55/65 | Obrigatória a informação do identificador do CSRT (tag: idCSRT) e Hash do CSTR (tag: hashCSRT) Observação: Implementação futura, todas as UFs (NT 2018.005 v1.30) Exceção: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) |  | Facul. | 975 | Rej. | Rejeição: Obrigatória a informação do identificador do CSRT e do Hash do CSRT |
+| ZD07-10 | 55/65 | Obrigatória a informação do identificador do CSRT (tag: idCSRT) e Hash do CSTR (tag: hashCSRT) Observação: Implementação futura, todas as UFs (NT 2018.005 v1.30) |  | Facul. | 975 | Rej. | Rejeição: Obrigatória a informação do identificador do CSRT e do Hash do CSRT |
 |  |  | Exceção: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) |  |  |  |  |  |
+
+ CNPJ com zeros, nulo ou DV inválido Observação: Implementação futura, exceto as UF de AM, MS, PE, PR, SC e TO,
+
+nas quais estas regras já estão em vigor em ambiente de teste e entrarão em vigor em ambiente de produção no dia 03 de junho de 2019 (NT 2018.005 v 1.30)
 
 Página 11 / 15
 
@@ -317,11 +345,11 @@ Projeto Nota Fiscal Eletrônica NT 2021.002
 
 Grupo ZX. Informações Suplementares da Nota Fiscal (regra ZX02-10)
 
-(previsão para quando for possível emitir NFC-e ao abrigo da NFF)  O app NFF não gera impressão de DANFE NFC-e; portanto, não há também a geração do QR-Code correspondente.
+(previsão para quando for possível emitir NFC-e ao abrigo da NFF) O app NFF não gera impressão de DANFE NFC-e; portanto, não há também a geração do QR-Code correspondente.
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| ZX02-10 | 65 | Não informado o campo de QR-Code para a NFC-e. Exceção 1: A regra de validação não se aplica, em produção, para Nota Fiscal com Data de Emissão anterior a 01/04/2016. Não sendo informado o QR- Code não se aplicam as demais validações relacionadas com este campo. (NT 2015.002) Exceção 2: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) | Obrig. | 394 | Rej. | Rejeição: Nota Fiscal sem a informação do QR-Code |
+| ZX02-10 | 65 | Não informado o campo de QR-Code para a NFC-e. Exceção 1: A regra de validação não se aplica, em produção, para Nota Fiscal com Data de Emissão anterior a 01/04/2016. Não sendo informado o QR- Code não se aplicam as demais validações relacionadas com este campo. (NT 2015.002) | Obrig. | 394 | Rej. | Rejeição: Nota Fiscal sem a informação do QR-Code |
 |  |  | Exceção 2: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) |  |  |  |  |
 
 Grupo 1. Banco de Dados: Emitente (regras 1C17-30, 1C17-34, 1C17-40 e 1C17-70)
@@ -332,14 +360,14 @@ As condições tratadas pelas validações realizadas pelas regras 1C17-30, 1C17
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1C17-30 | 55/65 | Se informada IE do Emitente e tpEmis &lt;&gt; 3-NFF (NT 2021.002):  IE emitente não vinculada ao CPF (se informado CPF emitente) |  | Obrig. | 622 | Rej. | Rejeição: IE emitente não vinculada ao CPF |
 | 1C17-34 | 55 | Se informada IE do Emitente e tpEmis &lt;&gt; 3-NFF (NT 2021.002):  Emitente não autorizado para emissão de NF-e |  | Obrig. | 203 | Rej. | Rejeição: Emissor não habilitado para emissão da NF-e |
-| 1C17-40 | 55/65 | Se informada IE do Emitente e tpEmis &lt;&gt; 3-NFF (NT 2021.002):  Emitente em situação irregular perante o Fisco Observação: o aplicativo emissor de NFF garante que a solicitação de emissão da NF-e é realizada somente para contribuintes ativos; entretanto, como é possível que ocorra um atraso no envio do XML para o ambiente de autorização, nessa situação, de forma excepcional e transitória, poderá acontecer a autorização de uso de uma NF-e para um contribuinte que já não está mais ativo na UF (NT 2021.002) |  | Obrig. | 301 | Den. | Uso Denegado: Irregularidade fiscal do emitente |
+| 1C17-40 | 55/65 | Se informada IE do Emitente e tpEmis &lt;&gt; 3-NFF (NT 2021.002):  Emitente em situação irregular perante o Fisco |  | Obrig. | 301 | Den. | Uso Denegado: Irregularidade fiscal do emitente |
 |  |  | Observação: o aplicativo emissor de NFF garante que a solicitação de emissão |  |  |  |  |  |
 |  |  |  | da NF-e é realizada somente para contribuintes ativos; entretanto, como |  |  |  |  |
 |  |  |  | é possível que ocorra um atraso no envio do XML para o ambiente de |  |  |  |  |
 |  |  |  | autorização, nessa situação, de forma excepcional e transitória, poderá |  |  |  |  |
 |  |  |  | acontecer a autorização de uso de uma NF-e para um contribuinte que já |  |  |  |  |
 |  |  |  | não está mais ativo na UF (NT 2021.002) |  |  |  |  |
-| 1C17-70 | 55 | Mensagens opcionais no caso de IE não vinculada ao CNPJ/CPF.  Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: o CPF Emitente não cadastrado (NT 2011/004) Exceção: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) |  | Facul. | 621 | Rej. | Rejeição: CPF Emitente não cadastrado |
+| 1C17-70 | 55 | Mensagens opcionais no caso de IE não vinculada ao CNPJ/CPF.  Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: o CPF Emitente não cadastrado (NT 2011/004) |  | Facul. | 621 | Rej. | Rejeição: CPF Emitente não cadastrado |
 |  |  | Exceção: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) |  |  |  |  |  |
 
 Página 12 / 15
@@ -351,17 +379,17 @@ Projeto Nota Fiscal Eletrônica NT 2021.002
 
 5. Alterações em Regras de Validação – Registro de Eventos
 
-No caso de registro de eventos realizado em NF-e emitida ao abrigo da NFF, o CNPJ autor deve ser o da Sefaz Virtual do Rio Grande do Sul (SVRS), e não se aplicam as necessidades de verificar se o CNPJ do autor está autorizado a emitir NF-e e a  sua regularidade fiscal.
+No caso de registro de eventos realizado em NF-e emitida ao abrigo da NFF, o CNPJ autor deve ser o da Sefaz Virtual do Rio Grande do Sul (SVRS), e não se aplicam as necessidades de verificar se o CNPJ do autor está autorizado a emitir NF-e e a sua regularidade fiscal.
 
 | # | Regra de Validação |  | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| P12-44 |  CNPJ/CPF do Autor diverge do CNPJ/CPF da Chave de Acesso Nota: Considerar a Série para determinar se CNPJ/CPF na Chave de Acesso.  CNPJ: Série=[0-909], CPF: Série&lt;&gt;[0-909] Exceção: Para NFF (tpEmis = 3-NFF) CNPJ do certificado é somente o da SVRS (NT 2021.002) |  | Obrig. | 574 | Rej. | Rejeição: Autor do evento diverge do emissor da NF-e |
+| P12-44 |  CNPJ/CPF do Autor diverge do CNPJ/CPF da Chave de Acesso Nota: Considerar a Série para determinar se CNPJ/CPF na Chave de Acesso.  CNPJ: Série=[0-909], CPF: Série&lt;&gt;[0-909] |  | Obrig. | 574 | Rej. | Rejeição: Autor do evento diverge do emissor da NF-e |
 |  | Exceção: Para NFF (tpEmis = 3-NFF) CNPJ do certificado é somente o da SVRS |  |  |  |  |  |
 |  |  | (NT 2021.002) |  |  |  |  |
 | *** Banco de Dados: Emitente |  |  |  |  |  |  |
-| 1P10-10 | Acesso ao Cadastro de Contribuintes (Chave: CNPJ do Autor):  Verificar se emitente não autorizado a emitir NF-e Exceção: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) |  | Obrig. | 203 | Rej. | Rejeição: Emissor não habilitado para emissão de NF-e |
+| 1P10-10 | Acesso ao Cadastro de Contribuintes (Chave: CNPJ do Autor):  Verificar se emitente não autorizado a emitir NF-e |  | Obrig. | 203 | Rej. | Rejeição: Emissor não habilitado para emissão de NF-e |
 |  | Exceção: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) |  |  |  |  |  |
-| 1P10-20 |  Verificar situação fiscal do emitente Exceção: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) |  | Obrig. | 240 | Rej. | Rejeição: Irregularidade fiscal do emitente |
+| 1P10-20 |  Verificar situação fiscal do emitente |  | Obrig. | 240 | Rej. | Rejeição: Irregularidade fiscal do emitente |
 |  | Exceção: Não se aplica para NFF (tpEmis = 3-NFF) (NT 2021.002) |  |  |  |  |  |
 
 Página 13 / 15

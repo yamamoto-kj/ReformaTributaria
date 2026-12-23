@@ -1,13 +1,13 @@
 # ANEXO-I---Leiaute-e-Regra-de-Validacao---NF-e-e-NFC-e
 
-> Conversão automática do PDF original `ANEXO-I---Leiaute-e-Regra-de-Validacao---NF-e-e-NFC-e.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o PDF.
+> Conversão automática do PDF original `ANEXO-I---Leiaute-e-Regra-de-Validacao---NF-e-e-NFC-e.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
 
 <!-- página 1 -->
 
 Sistema Nota Fiscal Eletrônica
 
-Manual de Orientação do Contribuinte Anexo I – Leiaute e Regras de Validação da NF-e e da NFC-e  Versão 7.00 – Novembro de 2020
+Manual de Orientação do Contribuinte Anexo I – Leiaute e Regras de Validação da NF-e e da NFC-e Versão 7.00 – Novembro de 2020
 
 
 <!-- página 2 -->
@@ -32,9 +32,9 @@ Grupo B. Identificação da Nota Fiscal eletrônica ............................
 
 Grupo BA. Documento Fiscal Referenciado .................................................................................................... 11
 
-Grupo C.  Identificação do Emitente da Nota Fiscal eletrônica ....................................................................... 12
+Grupo C. Identificação do Emitente da Nota Fiscal eletrônica ....................................................................... 12
 
-Grupo D.  Identificação do Fisco Emitente da NF-e......................................................................................... 13
+Grupo D. Identificação do Fisco Emitente da NF-e......................................................................................... 13
 
 Grupo E. Identificação do Destinatário da Nota Fiscal eletrônica ................................................................... 14
 
@@ -224,9 +224,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 Histórico de Alterações / Cronograma
 
-Implantação
-
 Versão Histórico de atualizações Implantação Homologação
+
+Implantação
 
 Produção
 
@@ -264,9 +264,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 1. Introdução
 
-Este documento é parte integrante do Manual de Orientação do Contribuinte (MOC) e por objetivo a definição do leiaute da NF-e, modelos 55 e 65.  O Manual de Orientação do Contribuinte 7.0 é composto pelos seguintes documentos:
+Este documento é parte integrante do Manual de Orientação do Contribuinte (MOC) e por objetivo a definição do leiaute da NF-e, modelos 55 e 65. O Manual de Orientação do Contribuinte 7.0 é composto pelos seguintes documentos:
 
-• MOC – Visão Geral • MOC – Anexo I – Leiaute NF-e/NFC-e e Regras de Validação • MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras • MOC - Anexo III - Manual de Especificações Técnicas do DANFE NFC-e e QR Code • MOC – Anexo IV – Manual de Contingência NF-e • MOC – Anexo V – Manual de Contingência NFC-e  Ao longo deste documento o acrônimo NF-e é utilizado para todas as situações que se aplicam indistintamente a ambos os modelos de NF-e (55 e 65). Sempre que é necessário identificar um dos dois modelos em particular, a diferenciação é feita pela expressão respectiva: NF-e modelo 55 ou NFC- e modelo 65.
+• MOC – Visão Geral • MOC – Anexo I – Leiaute NF-e/NFC-e e Regras de Validação • MOC – Anexo II – Manual de Especificações Técnicas do DANFE e Código de Barras • MOC - Anexo III - Manual de Especificações Técnicas do DANFE NFC-e e QR Code • MOC – Anexo IV – Manual de Contingência NF-e • MOC – Anexo V – Manual de Contingência NFC-e Ao longo deste documento o acrônimo NF-e é utilizado para todas as situações que se aplicam indistintamente a ambos os modelos de NF-e (55 e 65). Sempre que é necessário identificar um dos dois modelos em particular, a diferenciação é feita pela expressão respectiva: NF-e modelo 55 ou NFC- e modelo 65.
 
 Página 7 / 153
 
@@ -290,7 +290,7 @@ Grupo A. Dados da Nota Fiscal eletrônica
 | 1 | A01 | infNFe | Informações da NF-e | G | Raiz | - | 1-1 |  | Grupo que contém as informações da NF-e |
 | 2 | A02 | versao | Versão do leiaute | A | A01 | C | 1-1 | 1 - 4 | Versão do leiaute (4.00) |
 | 3 | A03 | Id | Identificador da TAG a ser assinada | ID | A01 | C | 1-1 | 47 | Informar a Chave de Acesso precedida do literal ‘NFe’, |
-| 4 | A04 | pk nItem _ | Regra para que a numeração do item de detalhe da NF-e seja única. | RC | - | - | 1-1 |  | Regra de validação do item de detalhe da NF-e, campo de controle do Schema XML, o contribuinte não deve se preocupar com o preenchimento deste campo. |
+| 4 | A04 | pk_nItem | Regra para que a numeração do item de detalhe da NF-e seja única. | RC | - | - | 1-1 |  | Regra de validação do item de detalhe da NF-e, campo de controle do Schema XML, o contribuinte não deve se preocupar com o preenchimento deste campo. |
 
 Grupo B. Identificação da Nota Fiscal eletrônica
 
@@ -300,11 +300,12 @@ Grupo B. Identificação da Nota Fiscal eletrônica
 | 6 | B02 | cUF | Código da UF do emitente do Documento Fiscal | E | B01 | N | 1-1 | 2 | Código da UF do emitente do Documento Fiscal. Utilizar a Tabela do IBGE de código de unidades da federação (Seção 8.1 do MOC – Visão Geral, Tabela de UF, Município e País). |
 | 7 | B03 | cNF | Código Numérico que compõe a Chave de Acesso | E | B01 | N | 1-1 | 8 | Código numérico que compõe a Chave de Acesso. Número aleatório gerado pelo emitente para cada NF-e para evitar acessos indevidos da NF-e. (v2.0) |
 | 8 | B04 | natOp | Descrição da Natureza da Operação | E | B01 | C | 1-1 | 1 - 60 | Informar a natureza da operação de que decorrer a saída ou a entrada, tais como: venda, compra, transferência, devolução, importação, consignação, remessa (para fins de demonstração, de industrialização ou outra), conforme previsto na alínea 'i', inciso I, art. 19 do CONVÊNIO S/Nº, de 15 de dezembro de 1970. |
-| 9 | B05 | indPag | Indicador da forma de pagamento | E | B01 | N | 1-1 | 1 | 0=Pagamento à vista; 1=Pagamento a prazo; 2=Outros. (Excluído no leiaute 4.0 - NT2016.002) |
+| 9 | B05 | indPag | ~~Indicador da forma de pagamento~~ | E | B01 | N | 1-1 | 1 | ~~0=Pagamento à vista; 1=Pagamento a prazo; 2=Outros.~~ (Excluído no leiaute 4.0 - NT2016.002) |
 | 10 | B06 | mod | Código do Modelo do Documento Fiscal | E | B01 | N | 1-1 | 2 | 55=NF-e emitida em substituição ao modelo 1 ou 1A; 65=NFC-e, utilizada nas operações de venda no varejo (a critério da UF aceitar este modelo de documento). |
 
 Página 8 / 153
 
+> **Riscado no original (texto retirado nesta versão):** 9 · B05 · indPag · Indicador da forma de pagamento · E · B01 · N · 1-1 · 1 · 0=Pagamento à vista; 1=Pagamento a prazo; 2=Outros.
 
 <!-- página 9 -->
 
@@ -396,7 +397,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | 29x.22 | BA22 | nECF | Número de ordem sequencial do ECF | E | BA20 | N | 1-1 | 3 | Informar o número de ordem sequencial do ECF que emitiu o Cupom Fiscal vinculado à NF-e (v2.0). |
 | 29x.23 | BA23 | nCOO | Número do Contador de Ordem de Operação - COO | E | BA20 | N | 1-1 | 6 | Informar o Número do Contador de Ordem de Operação - COO vinculado à NF-e (v2.0). |
 
-Grupo C.  Identificação do Emitente da Nota Fiscal eletrônica
+Grupo C. Identificação do Emitente da Nota Fiscal eletrônica
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,7 +435,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | 49 | C20 | CNAE | CNAE fiscal | E | C18.1 | N | 0-1 | 7 | Campo Opcional. Pode ser informado quando a Inscrição Municipal (id:C19) for informada. |
 | 49a | C21 | CRT | Código de Regime Tributário | E | C01 | N | 1-1 | 1 | 1=Simples Nacional; 2=Simples Nacional, excesso sublimite de receita bruta; 3=Regime Normal. (v2.0). |
 
-Grupo D.  Identificação do Fisco Emitente da NF-e
+Grupo D. Identificação do Fisco Emitente da NF-e
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -602,7 +603,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | 104e | I05d | indEscala | Indicador de Escala Relevante | E | I05b | C | 0-1 | 1 | Indicador de Produção em escala relevante, conforme Cláusula 23 do Convenio ICMS 52/2017: S - Produzido em Escala Relevante; N – Produzido em Escala NÃO Relevante. Nota: preenchimento Obrig.atório para produtos com NCM relacionado no Anexo XXVII do Convenio 52/2017 (Incluído na NT2016.002) |
 | 104f | I05e | CNPJFab | CNPJ do Fabricante da Mercadoria | E | I05b | N | 0-1 | 14 | CNPJ do Fabricante da Mercadoria, obrigatório para produto em escala NÃO relevante. (Incluído na NT2016.002) |
 | 104g | I05f | cBenef | Código de Benefício Fiscal na UF aplicado ao item | E | I01 | C | 0-1 | 8,10 | Código de Benefício Fiscal utilizado pela UF, aplicado ao item. Obs.: Deve ser utilizado o mesmo código adotado na EFD e outras declarações, nas UF que o exigem. (Incluído na NT2016.002) |
-| 105 | I06 | EXTIPI | EX TIPI _ | E | I01 | N | 0-1 | 2 - 3 | Preencher de acordo com o código EX da TIPI. Em caso de serviço, não incluir a TAG. |
+| 105 | I06 | EXTIPI | EX_TIPI | E | I01 | N | 0-1 | 2 - 3 | Preencher de acordo com o código EX da TIPI. Em caso de serviço, não incluir a TAG. |
 | 107 | I08 | CFOP | Código Fiscal de Operações e Prestações | E | I01 | N | 1-1 | 4 | Utilizar Tabela de CFOP. |
 | 108 | I09 | uCom | Unidade Comercial | E | I01 | C | 1-1 | 1 - 6 | Informar a unidade de comercialização do produto. |
 | 109 | I10 | qCom | Quantidade Comercial | E | I01 | N | 1-1 | 11v0-4 | Informar a quantidade de comercialização do produto (v2.0). |
@@ -769,10 +770,10 @@ Grupo K. Detalhamento Específico de Medicamento e de matérias-primas farmacêu
 |  |  |  | farmacêuticas |  |  |  |  |  | matérias-primas farmacêuticas, permite ocorrências. |
 | 152a | K01a | cProdANVISA | Código de Produto da ANVISA | E | K01 | C | 1-1 | 6,13 | Utilizar o número do registro ANVISA ou preencher com o literal “ISENTO”, no caso de medicamento isento de registro na ANVISA. (Incluído na NT2016.002. Atualizado na NT 2018.005) |
 | 152b | K01b | xMotivoIsencao | Motivo da isenção da ANVISA | E | K01 | C | 0-1 | 1-255 | Obs.: Para medicamento isento de registro na ANVISA, informar o número da decisão que o isenta, como por exemplo o número da Resolução da Diretoria Colegiada da ANVISA (RDC). (Criado na NT 2018.005) |
-| 153 | K02 | nLote | Número do Lote de medicamentos ou de matérias-primas farmacêuticas | E | K01 | C | 1-1 | 1-20 | (Excluído no leiaute 4.0 - NT2016.002) |
-| 154 | K03 | qLote | Quantidade de produto no Lote de medicamentos ou de matérias-primas farmacêuticas | E | K01 | N | 1-1 | 8v3 | (Excluído no leiaute 4.0 - NT2016.002) |
-| 155 | K04 | dFab | Data de fabricação | E | K01 | D | 1-1 |  | Formato: “AAAA-MM-DD” (Excluído no leiaute 4.0 - NT2016.002) |
-| 156 | K05 | dVal | Data de validade | E | K01 | D | 1-1 |  | Formato: “AAAA-MM-DD” (Excluído no leiaute 4.0 - NT2016.002) |
+| 153 | K02 | nLote | ~~Número do Lote de medicamentos ou de matérias-primas~~ farmacêuticas | E | K01 | C | 1-1 | 1-20 | (Excluído no leiaute 4.0 - NT2016.002) |
+| 154 | K03 | qLote | ~~Quantidade de produto no Lote de medicamentos ou de~~ matérias-primas farmacêuticas | E | K01 | N | 1-1 | 8v3 | (Excluído no leiaute 4.0 - NT2016.002) |
+| 155 | K04 | dFab | ~~Data de fabricação~~ | E | K01 | D | 1-1 |  | Formato: “AAAA-MM-DD” (Excluído no leiaute 4.0 - NT2016.002) |
+| 156 | K05 | dVal | ~~Data de validade~~ | E | K01 | D | 1-1 |  | Formato: “AAAA-MM-DD” (Excluído no leiaute 4.0 - NT2016.002) |
 | 157 | K06 | vPMC | Preço máximo consumidor | E | K01 | N | 1-1 | 13v2 |  |
 
 Grupo L. Detalhamento Específico de Armamentos
@@ -786,6 +787,7 @@ Grupo L. Detalhamento Específico de Armamentos
 
 Página 23 / 153
 
+> **Riscado no original (texto retirado nesta versão):** 153 · K02 · nLote · Número do Lote de medicamentos ou de matérias-primas · farmacêuticas · E · K01 · C · 1-1 · 1-20 · 154 · K03 · qLote · Quantidade de produto no Lote de medicamentos ou de · matérias-primas farmacêuticas · E · K01 · N · 1-1 · 8v3 · 155 · K04 · dFab · Data de fabricação · E · K01 · D · 1-1 · Formato: “AAAA-MM-DD” · 156 · K05 · dVal · Data de validade · E · K01 · D · 1-1 · Formato: “AAAA-MM-DD”
 
 <!-- página 24 -->
 
@@ -803,7 +805,7 @@ Grupo LA. Detalhamento Específico de Combustíveis
 | 162a | LA01 | comb | Informações específicas para combustíveis líquidos e | CG | I90 |  | 1-1 |  | Informar apenas para operações com combustíveis líquidos e lubrificantes. |
 |  |  |  | lubrificantes |  |  |  |  |  |  |
 | 162b | LA02 | cProdANP | Código de produto da ANP | E | LA01 | N | 1-1 | 9 | Utilizar a codificação de produtos do Sistema de Informações de Movimentação de Produtos - SIMP (http://www.anp.gov.br/simp/). (NT 2012/003) |
-| 162b1 | LA03 | pMixGN | Percentual de Gás Natural para o produto GLP (cProdANP=210203001) | E | LA01 | N | 0-1 | 2v4 | (Excluído no leiaute 4.0 - NT2016.002) |
+| 162b1 | LA03 | pMixGN | ~~Percentual de Gás Natural para o produto GLP~~ (cProdANP=210203001) | E | LA01 | N | 0-1 | 2v4 | (Excluído no leiaute 4.0 - NT2016.002) |
 | 162b1 | LA03 | descANP | Descrição do produto conforme ANP | E | LA01 | N | 1-1 | 2-95 | Utilizar a descrição de produtos do Sistema de Informações de Movimentação de Produtos - SIMP (http://www.anp.gov.br/simp/). Incluído na NT2016.002) |
 | 162b2 | LA03a | pGLP | Percentual do GLP derivado do petróleo no produto GLP (cProdANP=210203001) | E | LA01 | N | 0-1 | 3v4 | Informar em número decimal o percentual do GLP derivado de petróleo no produto GLP. Valores de 0 a 100. (Incluído na NT2016.002) |
 | 162b3 | LA03b | pGNn | Percentual de Gás Natural Nacional – GLGNn para o produto GLP (cProdANP=210203001) | E | LA01 | N | 0-1 | 3v4 | Informar em número decimal o percentual do Gás Natural Nacional – GLGNn para o produto GLP. Valores de 0 a 100. (Incluído na NT2016.002) |
@@ -819,6 +821,7 @@ Grupo LA. Detalhamento Específico de Combustíveis
 
 Página 24 / 153
 
+> **Riscado no original (texto retirado nesta versão):** 162b1 · LA03 · pMixGN · Percentual de Gás Natural para o produto GLP · (cProdANP=210203001) · E · LA01 · N · 0-1 · 2v4
 
 <!-- página 25 -->
 
@@ -1486,9 +1489,9 @@ Grupo O. Imposto sobre Produtos Industrializados
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 246 | O01 | IPI | Grupo IPI | CG | M01 |  | 0-1 |  | Informar apenas quando o item for sujeito ao IPI |
-| 247 | O02 | clEnq | Classe de enquadramento do IPI para Cigarros e Bebidas | E | O01 | C | 0-1 | 1 - 5 | Preenchimento conforme Atos Normativos editados pela Receita Federal (Observação 2) (Excluído no leiaute 4.0 - NT2016.002) |
+| 247 | O02 | clEnq | ~~Classe de enquadramento do IPI para Cigarros e Bebidas~~ | E | O01 | C | 0-1 | 1 - 5 | ~~Preenchimento conforme Atos Normativos editados pela~~ ~~Receita Federal (Observação 2)~~ (Excluído no leiaute 4.0 - NT2016.002) |
 | 248 | O03 | CNPJProd | CNPJ do produtor da mercadoria, quando diferente do emitente. Somente para os casos de exportação direta ou indireta. | E | O01 | N | 0-1 | 14 | Informar os zeros não significativos |
-| 249 | O04 | cSelo | Código do selo de controle IPI | E | O01 | C | 0-1 | 1 - 60 | Preenchimento conforme Anexo II-A da Instrução Normativa RFB Nº 770/2007 TIPO DE SELO CÓDIGO COR DO SELO Produto Nacional 9710-01 Verde combinado com marrom Produto Nacional 9710-10 Verde Escuro para Exportação - combinado com Tipo "1" marrom Produto Nacional 9710-11 Verde Escuro para Exportação - combinado com Tipo "2" marrom Produto Nacional 9710-12 Verde Escuro para Exportação - combinado com Tipo "3" marrom Produto Estrangeiro 8610-09 Vermelho combinado com azul (Atualizado na NT2016.002) |
+| 249 | O04 | cSelo | Código do selo de controle IPI | E | O01 | C | 0-1 | 1 - 60 | Preenchimento conforme Anexo II-A da Instrução Normativa RFB Nº 770/2007 (Atualizado na NT2016.002) |
 | 250 | O05 | qSelo | Quantidade de selo de controle | E | O01 | N | 0-1 | 1 - 12 |  |
 | 251 | O06 | cEnq | Código de Enquadramento Legal do IPI | E | O01 | N | 1-1 | 1 - 3 | Preenchimento conforme seção 8.9 do MOC – Visão Geral (Tabela do Código de Enquadramento do IPI) |
 | 252 | O07 | IPITrib | Grupo do CST 00, 49, 50 e 99 | CG | O01 |  | 1-1 |  | Informar apenas um dos grupos O07 ou O08 com base |
@@ -1504,6 +1507,7 @@ Grupo O. Imposto sobre Produtos Industrializados
 
 Página 50 / 153
 
+> **Riscado no original (texto retirado nesta versão):** 247 · O02 · clEnq · Classe de enquadramento do IPI para Cigarros e Bebidas · E · O01 · C · 0-1 · 1 - 5 · Preenchimento conforme Atos Normativos editados pela · Receita Federal (Observação 2)
 
 <!-- página 51 -->
 
@@ -1728,13 +1732,13 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 325 | V01 | infAdProd I | nformações Adicionais do Produto | E | H01 | C | 0-1 | 1-500 | Norma referenciada, informações complementares, etc. |
+| 325 | V01 | infAdProd | Informações Adicionais do Produto | E | H01 | C | 0-1 | 1-500 | Norma referenciada, informações complementares, etc. |
 
 Grupo W. Total da NF-e
 
 | # | ID | Campo | Descrição | Ele |  | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 326 | W01 | total | Grupo Totais da NF-e | G | A01 | A01 |  | 1-1 |  | O grupo de valores totais da NF-e deve ser informado com o somatório do campo correspondente dos itens. |
+| 326 | W01 | total | Grupo Totais da NF-e | G |  | A01 |  | 1-1 |  | O grupo de valores totais da NF-e deve ser informado com o somatório do campo correspondente dos itens. |
 | 327 | W02 | ICMSTot | Grupo Totais referentes ao ICMS | G |  | W01 |  | 1-1 |  |  |
 | 328 | W03 | vBC | Base de Cálculo do ICMS | E | W02 |  | N | 1-1 | 13v2 |  |
 | 329 | W04 | vICMS | Valor Total do ICMS | E | W02 |  | N | 1-1 | 13v2 |  |
@@ -1889,13 +1893,13 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  | data de vencimento na ordem crescente das datas. Ex.: “2018-06-01”,”2018-07-01”, “2018-08-01”,... |
-| 398 | Y10 | vDup | Valor da Parcela | E | Y07 | N | 1-1 | 13v2 ( | NT 2012/003) |
+| 398 | Y10 | vDup | Valor da Parcela | E | Y07 | N | 1-1 | 13v2 | (NT 2012/003) |
 
 Grupo YA. Informações de Pagamento
 
 | # | ID | Campo | Descrição | Ele |  | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 398.01 | YA01 | pag | Grupo de Informações de Pagamento | G | A01 | A01 |  | 1-1 |  | Obrig.atório o preenchimento do Grupo Informações de Pagamento para NF-e e NFC-e. Para as notas com finalidade de Ajuste ou Devolução o campo Meio de Pagamento deve ser preenchido com 90=Sem Pagamento. |
+| 398.01 | YA01 | pag | Grupo de Informações de Pagamento | G |  | A01 |  | 1-1 |  | Obrig.atório o preenchimento do Grupo Informações de Pagamento para NF-e e NFC-e. Para as notas com finalidade de Ajuste ou Devolução o campo Meio de Pagamento deve ser preenchido com 90=Sem Pagamento. |
 | 398.10 | YA01a | detPag | Grupo Detalhamento do Pagamento | G |  | YA01 |  | 1-100 |  |  |
 | 398.11 | YA01b | indPag | Indicador da Forma de Pagamento | E | YA01a |  | N | 0-1 | 1 | 0= Pagamento à Vista 1= Pagamento à Prazo (Incluído na NT2016.002) |
 | 398.12 | YA02 | tPag | Meio de pagamento | E | YA01a |  | N | 1-1 | 2 | 01=Dinheiro 02=Cheque 03=Cartão de Crédito 04=Cartão de Débito 05=Crédito Loja 10=Vale Alimentação 11=Vale Refeição 12=Vale Presente 13=Vale Combustível 15=Boleto Bancário 16=Depósito Bancário 17=Pagamento Instantâneo (PIX) 18=Transferência bancária, Carteira Digital 19=Programa de fidelidade, Cashback, Crédito Virtual 90= Sem pagamento 99=Outros (Atualizado na NT2016.002, NT2020.006) |
@@ -1933,8 +1937,8 @@ Grupo Z. Informações Adicionais da NF-e
 | # | ID | Campo | Descrição | Ele | Pai | Tipo | Ocor. | Tam. | Observação |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 399 | Z01 | infAdic | Grupo de Informações Adicionais | G | A01 |  | 0-1 |  |  |
-| 400 | Z02 | infAdFisco I | nformações Adicionais de Interesse do Fisco | E | Z01 | C | 0-1 | 1 - 2000 | (v2.0) |
-| 401 | Z03 | infCpl I | nformações Complementares de interesse do Contribuinte | E | Z01 | C | 0-1 | 1 - 5000 |  |
+| 400 | Z02 | infAdFisco | Informações Adicionais de Interesse do Fisco | E | Z01 | C | 0-1 | 1 - 2000 | (v2.0) |
+| 401 | Z03 | infCpl | Informações Complementares de interesse do Contribuinte | E | Z01 | C | 0-1 | 1 - 5000 |  |
 
 Página 63 / 153
 
@@ -2017,7 +2021,7 @@ Grupo ZD. Informações do Responsável Técnico (NT 2018.005)
 | 423d | ZD05 | email |  |  | E-mail da pessoa jurídica a ser contatada | E | ZD01 | C | 1-1 | 6-60 | Informar o e-mail da pessoa a ser contatada na empresa desenvolvedora do sistema. |
 | 423e | ZD06 | fone |  |  | Telefone da pessoa jurídica/física a ser contatada | E | ZD01 | N | 1-1 | 6-14 | Informar o telefone da pessoa a ser contatada na empresa desenvolvedora do sistema. Preencher com o Código DDD + número do telefone. |
 | 423f | ZD07 | -x- |  |  | Sequência XML | G | ZD01 |  | 0-1 |  | Grupo de informações do Código de Segurança do Responsável Técnico - CSRT |
-| 423g | ZD08 | i | dCSR | T | Identificador do CSRT | E | ZD07 | N | 1-1 | 2 | Identificador do CSRT utilizado para montar o hash do CSRT |
+| 423g | ZD08 |  | idCSRT |  | Identificador do CSRT | E | ZD07 | N | 1-1 | 2 | Identificador do CSRT utilizado para montar o hash do CSRT |
 | 423h | ZD09 | hashCSRT |  |  | Hash do CSRT | E | ZD07 | C | 1-1 | 28 | O hashCSRT é o resultado da função hash (SHA-1 – Base64) do CSRT fornecido pelo fisco mais a Chave de Acesso da NFe. |
 
 Página 65 / 153
@@ -2058,7 +2062,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 389 | Y01 | cobr | grupo de Cobrança | G | A01 |  | 0-1 |  |  |
 
-# ID Campo Descrição Ele Pai Tipo Ocor. Tam. Observação 389 Y01 cobr grupo de Cobrança G A01  0-1    a) coluna # : identificador da linha da tabela; b) coluna ID : identificação do campo, alguns campos relacionados com tributos podem aparecer mais de uma vez no leiaute em função da estr utura de grupos de choice baseados no CST – Código de Tributação do ICMS. Exemplo: O preenchimento dos campos de tributos relacionados com o “ICMS Normal e ST” depende do conteúdo informado no código de Tributação do ICMS (campo N12), que pode assumir um dos seguintes valores:
+a) coluna # : identificador da linha da tabela; b) coluna ID : identificação do campo, alguns campos relacionados com tributos podem aparecer mais de uma vez no leiaute em função da estr utura de grupos de choice baseados no CST – Código de Tributação do ICMS. Exemplo: O preenchimento dos campos de tributos relacionados com o “ICMS Normal e ST” depende do conteúdo informado no código de Tributação do ICMS (campo N12), que pode assumir um dos seguintes valores:
 
 00 - Tributada integralmente; 10 - Tributada e com cobrança do ICMS por substituição tributária; 20 - Com redução de base de cálculo; 30 - Isenta ou não tributada e com cobrança do ICMS por substituição tributária; 40 - Isenta; 41 - Não tributada; 50 - Suspensão; 51 - Diferimento; 60 - ICMS cobrado anteriormente por substituição tributária; 70 - Com redução de base de cálculo e cobrança do ICMS por substituição tributária; 90 - Outros.
 
@@ -2099,7 +2103,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | N31 | vBCSTDest | Valor da BC do ICMS ST da UF destino | N |  |  | N |  |  | N |  |  | N |  |  | N |  |  | S |  |  | N |  |  | N |  |  | N |  |  | N |  |  | N |  |  |
 | N32 | vICMSSTDest | Valor do ICMS ST da UF destino | N |  |  | N |  |  | N |  |  | N |  |  | N |  |  | S |  |  | N |  |  | N |  |  | N |  |  | N |  |  | N |  |  |
 
-N31 vBCSTDest Valor da BC do ICMS ST da UF destino N N N N N S N N N N N N32 vICMSSTDest Valor do ICMS ST da UF destino N N N N N S N N N N N  * “S” – o campo deve ser informado, “N” – o campo não deve ser informado e “?” – a exigência do campo depende da situação fática. c) coluna campo: identificador do nome do campo, como a nomenclatura dos nomes dos campos foi padronizada. Um nome de campo é utilizado para identificar campos diferentes, como por exemplo, a IE, que pode ser do emitente ou do destinatário. A diferenciação dos campos é realizada considerando as tags de grupo.
+* “S” – o campo deve ser informado, “N” – o campo não deve ser informado e “?” – a exigência do campo depende da situação fática. c) coluna campo: identificador do nome do campo, como a nomenclatura dos nomes dos campos foi padronizada. Um nome de campo é utilizado para identificar campos diferentes, como por exemplo, a IE, que pode ser do emitente ou do destinatário. A diferenciação dos campos é realizada considerando as tags de grupo.
 
 d) coluna Ele:
 
@@ -2109,6 +2113,31 @@ Página 68 / 153
 <!-- página 69 -->
 
 Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da NF-e e da NFC-e
+
+<!-- figura 0ddd760ba5ab -->
+
+> **[Figura, página 69, descrita em texto a partir da imagem]**
+>
+> Diagrama: Exemplo de como cada tipo de elemento (A, E, G, CE, CG, ID, RC) aparece na árvore do Schema
+>
+> A figura liga as siglas da coluna "Ele" do leiaute ao desenho do Schema.
+>
+> - `E` (elemento raiz do exemplo, em cinza)
+>   - atributos (caixa `attributes`):
+>     - `A`
+>     - `ID`
+>   - sequência, em ordem:
+>     - `E`
+>     - `G`, com uma sequência de filhos:
+>       - `E`
+>       - `E`
+>     - escolha, um destes:
+>       - `CE`
+>       - `CG`, com uma sequência de filhos:
+>         - `E`
+>         - `E`
+>   - restrições (caixa `constraints`):
+>     - `keyref` `RC` (linha `refer` vazia)
 
 A - indica que o campo é um atributo do Elemento anterior; E - indica que o campo é um Elemento; CE – indica que o campo é um Elemento que deriva de uma Escolha
 
@@ -2141,7 +2170,7 @@ ser informados sem o separador de milhar, com uso do ponto decimal para indicar 
 | --- | --- | --- | --- |
 |  | QRCode |  |  |
 | 100 |  |  | Informar a URL da “Consulta da NFC-e via QR-Code” no site da SEFAZ, compreendendo: • Endereço do site da UF, incluindo o protocolo de comunicação (“http://” ou “https://”); • Caractere separador “?”; • Parâmetros do QR-Code, concatenados usando o “&amp;” como separador. Nota 1: Vide “Manual de Padrões Técnicos do DANFE NFC-e e QR-Code” que documenta os endereços dos sites das UF, os parâmetros do QR-Code e a fórmula de montagem e/ou cálculo dos parâmetros. Nota 2: Respeitar o uso de caracteres maiúsculos / minúsculos, conforme consta no referido Manual. Nota 3: O caractere “&amp;” é um caractere reservado do XML, portanto não pode aparecer no conteúdo da tag. Para viabilizar a informação do QR-Code, o conteúdo deste campo deve ser informado como: &lt;![CDATA[texto]]&gt; Exemplo:&lt;![CDATA[https://www.sefaz.rs.gov.br/NFCE/NFCECOM.aspx?chNFe=43150108287693000157651010000000971000001251&amp;nVersao=100&amp;tpAmb=2&amp;cDest =99999999000191&amp;dhEmi=323031352d30312d32305431373a30303a34392d30323a3030&amp;vNF=1.00&amp;vICMS=0.00&amp;digVal=2f4a703477714e6d6e4e646d3 1776b64743 936655a486b65354f513d&amp;cIdToken=000001&amp;cHashQRCode=ecc4f0e7e612456f2e3521768bd572b6f0eae240]]&gt; |
-| 2 |  |  | Informar a URL da “Consulta da NFC-e via QR-Code”, na versão 2, conforme os seguintes modelos: • Para a NFC-e emitida “on-line: https:// endereco-consulta-QRCode?p=&lt;chave acesso&gt;\|&lt;versao qrcode&gt;\|&lt;tipo ambiente&gt;\|&lt;identificador csc&gt;\|&lt;codigo hash&gt; Ou _ _ _ _ _ • http:// endereco-consulta-QRCode?p=&lt;chave acesso&gt;\|&lt;versao qrcode&gt;\|&lt;tipo ambiente&gt;\|&lt;identificador csc&gt;\|&lt;codigo hash&gt; _ _ _ _ _ • Para a NFC-e emitida em contingência “off-line: http:// endereco-consulta- QRCode?p=&lt;chave acesso&gt;\|&lt;versao qrcode&gt;\|&lt;tipo ambiente&gt;\|&lt;dia data emissao&gt;\|&lt;valor total nfce&gt;\|&lt;digVal&gt;\|&lt;identificador csc&gt;\|&lt;codigo hash&gt; Ou _ _ _ _ _ _ _ _ _ https:// endereco-consulta- QRCode?p=&lt;chave acesso&gt;\|&lt;versao qrcode&gt;\|&lt;tipo ambiente&gt;\|&lt;dia data emissao&gt;\|&lt;valor total nfce&gt;\|&lt;digVal&gt;\|&lt;identificador csc&gt;\|&lt;codigo hash&gt; _ _ _ _ _ _ _ _ _ Nota 1: Vide “Manual de Padrões Técnicos do DANFE NFC-e e QR-Code” que documenta os endereços de consulta de QR Code por UF, os parâmetros do QR-Code e a fórmula de montagem e/ou cálculo dos parâmetros. Nota 2: Respeitar o uso de caracteres maiúsculos / minúsculos, conforme consta no referido Manual. Nota 3: A forma de emissão da NFC-e está codificado no campo “tpEmis” do XML, e deve ser usado na validação dos diferentes modelos de QR-Code Nota4: Nesta nova versão do layout do qrCode não existe a necessidade de informar o conteúdo da tag qrCode dentro de uma seção CDATA. |
+| 2 |  |  | Informar a URL da “Consulta da NFC-e via QR-Code”, na versão 2, conforme os seguintes modelos: • Para a NFC-e emitida “on-line: https:// endereco-consulta-QRCode?p=&lt;chave_acesso&gt;\|&lt;versao_qrcode&gt;\|&lt;tipo_ambiente&gt;\|&lt;identificador_csc&gt;\|&lt;codigo_hash&gt; Ou • http:// endereco-consulta-QRCode?p=&lt;chave_acesso&gt;\|&lt;versao_qrcode&gt;\|&lt;tipo_ambiente&gt;\|&lt;identificador_csc&gt;\|&lt;codigo_hash&gt; • Para a NFC-e emitida em contingência “off-line: http:// endereco-consulta- QRCode?p=&lt;chave_acesso&gt;\|&lt;versao_qrcode&gt;\|&lt;tipo_ambiente&gt;\|&lt;dia_data_emissao&gt;\|&lt;valor_total_nfce&gt;\|&lt;digVal&gt;\|&lt;identificador_csc&gt;\|&lt;codigo_hash&gt; Ou https:// endereco-consulta- QRCode?p=&lt;chave_acesso&gt;\|&lt;versao_qrcode&gt;\|&lt;tipo_ambiente&gt;\|&lt;dia_data_emissao&gt;\|&lt;valor_total_nfce&gt;\|&lt;digVal&gt;\|&lt;identificador_csc&gt;\|&lt;codigo_hash&gt; Nota 1: Vide “Manual de Padrões Técnicos do DANFE NFC-e e QR-Code” que documenta os endereços de consulta de QR Code por UF, os parâmetros do QR-Code e a fórmula de montagem e/ou cálculo dos parâmetros. Nota 2: Respeitar o uso de caracteres maiúsculos / minúsculos, conforme consta no referido Manual. Nota 3: A forma de emissão da NFC-e está codificado no campo “tpEmis” do XML, e deve ser usado na validação dos diferentes modelos de QR-Code Nota4: Nesta nova versão do layout do qrCode não existe a necessidade de informar o conteúdo da tag qrCode dentro de uma seção CDATA. |
 
 Página 70 / 153
 
@@ -2186,7 +2215,7 @@ Página 71 / 153
 
 Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da NF-e e da NFC-e
 
-A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214.  As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado.
+A mensagem será descartada se o tamanho exceder o limite previsto (500 KB) A aplicação do contribuinte não poderá permitir a geração de mensagem com tamanho superior a 500 KB. Caso isto ocorra, a conexão poderá ser interrompida sem mensagem de erro se o controle do tamanho da mensagem for implementado por configurações do ambiente de rede da SEFAZ (ex.: controle no firewall). No caso do controle de tamanho ser implementado por aplicativo teremos a devolução da mensagem de erro 214. As unidades federadas que mantêm o Web Service disponível, mesmo quando o serviço estiver paralisado, deverão implementar as verificações 108 e 109. Estas validações poderão ser dispensadas se o Web Service não ficar disponível quando o serviço estiver paralisado.
 
 4.1.3. Grupo D: Validação da Área de Dados
 
@@ -2207,7 +2236,7 @@ A validação de forma da área de dados da mensagem é realizada com a aplicaç
 | D02 | Verifica o uso de prefixo no namespace | Obrig. | 404 | Rej. | Rejeição: Uso de prefixo de namespace não permitido |
 | D03 | XML utiliza codificação diferente de UTF-8 | Obrig. | 402 | Rej. | Rejeição: XML da área de dados com codificação diferente de UTF-8 |
 
-Facul. 588 Rej. Rejeição: Não é permitida a presença de caracteres de edição no início/fim da mensagem ou entre as tags da mensagem D02 Verifica o uso de prefixo no namespace Obrig. 404 Rej. Rejeição: Uso de prefixo de namespace não permitido D03 XML utiliza codificação diferente de UTF-8 Obrig. 402 Rej. Rejeição: XML da área de dados com codificação diferente de UTF-8  As validações D01a, D01b são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01.  Como a validação do Schema XML é realizada em toda mensagem de entrada, a existência de um erro em uma NF-e implica na rejeição de todo o lote.
+As validações D01a, D01b são de aplicação facultativa e podem ser aplicadas sucessivamente quando ocorrer falha na validação D01. Como a validação do Schema XML é realizada em toda mensagem de entrada, a existência de um erro em uma NF-e implica na rejeição de todo o lote.
 
 Página 72 / 153
 
@@ -2227,7 +2256,7 @@ A aplicação da SEFAZ deverá verificar se a empresa enviou um Lote solicitando
 
 DB. Extração dos eventos do lote e validação do Schema XML do evento
 
-A aplicação deve extrair os eventos do lote para tratar individualmente os eventos, a princípio não existe necessidade de que todos os eventos sejam do mesmo tipo.  A escolha do Schema XML aplicável para o evento é realizado com base no tipo do evento tpEvento combinado com a verEvento, assim, a aplicação deve manter um controle dos tpEvento válidos e as verEvento em vigência e o respectivo Schema XML.
+A aplicação deve extrair os eventos do lote para tratar individualmente os eventos, a princípio não existe necessidade de que todos os eventos sejam do mesmo tipo. A escolha do Schema XML aplicável para o evento é realizado com base no tipo do evento tpEvento combinado com a verEvento, assim, a aplicação deve manter um controle dos tpEvento válidos e as verEvento em vigência e o respectivo Schema XML.
 
 | # | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
@@ -2302,6 +2331,7 @@ B. Identificação da NF-e
 
 Página 75 / 153
 
+> **Riscado no original (texto retirado nesta versão):** /65
 
 <!-- página 76 -->
 
@@ -2453,6 +2483,7 @@ C. Identificação do Emitente
 
 Página 81 / 153
 
+> **Riscado no original (texto retirado nesta versão):** /65
 
 <!-- página 82 -->
 
@@ -2648,18 +2679,19 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | I05-30 | 65 | Informado NCM incompatível com a NFC-e | Obrig. | 779 | Rej. | Rejeição: NFC-e com NCM incompatível [nItem: 999] |
 | I05e-10 | 55/65 | Se informado indEscala=”N- não relevante” (id: I05d), deve ser informado CNPJ do Fabricante da Mercadoria (id: I05e) (NT 2016.002) | Obrig. | 879 | Rej. | Rejeição: Informado item “Produzido em Escala NÃO Relevante” e não informado CNPJ do Fabricante [nItem: 999] |
 | I05e-20 | 55/65 | Se informado CNPJFab (id: I05e) - CNPJ inválido (DV, zeros) (NT 2016.002) | Obrig. | 489 | Rej. | Rejeição: CNPJ informado inválido (DV ou zeros) [nItem: 999] |
-| I05f-10 | 55/65 | Informado código de benefício fiscal (tag: cBenef) para CST sem benefício fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada no Portal Nacional da NF-e Observação: Implementação a critério da UF, por CST e por modelo de DF-e. (NT 2019.001 v1.00, v1.50) | Facul. | 928 | Rej | Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal [nItem: nnn] |
+| I05f-10 | 55/65 | ~~Informado código de benefício fiscal (tag: cBenef) para CST sem benefício~~ ~~fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada no Portal~~ ~~Nacional da NF-e~~ ~~Observação: Implementação a critério da UF, por CST e por modelo de DF-e.~~ (NT 2019.001 v1.00, v1.50) | Facul. | 928 | Rej | ~~Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal~~ ~~[nItem: nnn]~~ |
 
 Página 90 / 153
 
+> **Riscado no original (texto retirado nesta versão):** I05f-10 · 55/65 · Informado código de benefício fiscal (tag: cBenef) para CST sem benefício · fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada no Portal · Nacional da NF-e · Observação: Implementação a critério da UF, por CST e por modelo de DF-e. · Facul. · 928 · Rej · Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal · [nItem: nnn]
 
 <!-- página 91 -->
 
 Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da NF-e e da NFC-e
 
-| I05f-20 | 55/65 | Se informado código de benefício fiscal (tag: cBenef): - verificar se tipo de código do benefício corresponde ao CST com benefício fiscal. Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de isenção. Observação 1: Implementação a critério da UF, por modelo de DF-e. Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e (NT 2019.001 v1.00, v1.50) | Facul. | 931 | Rej. | Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem: nnn] |
+| I05f-20 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com benefício~~ fiscal. ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de~~ ~~isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal~~ ~~Nacional da NF-e (~~NT 2019.001 v1.00, v1.50) | Facul. | 931 | Rej. | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem:~~ nnn] |
 | --- | --- | --- | --- | --- | --- | --- |
-| I05f-30 | 55/65 | Se informado código de benefício fiscal (tag: cBenef), Obrig.atório informar valor do ICMS desonerado (tag: vICMSDeson) e o motivo de desoneração (tag: motDesICMS) Observações: Implementação a critério da UF (NT 2019.001 v1.00, v1.50) | Facul. | 934 | Rej. | Rejeição: Não informado valor do ICMS desonerado ou o Motivo de desoneração [nItem: nnn] |
+| I05f-30 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef), Obrig.atório informar~~ ~~valor do ICMS desonerado (tag: vICMSDeson) e o motivo de~~ ~~desoneração (tag: motDesICMS)~~ ~~Observações: Implementação a critério da UF (~~NT 2019.001 v1.00, v1.50) | Facul. | 934 | Rej. | ~~Rejeição: Não informado valor do ICMS desonerado ou o Motivo de~~ ~~desoneração [nItem: nnn]~~ |
 | I08-04 | 55/65 | CFOP inexistente ou não pode ser usado na NF-e, conforme tabela de apoio publicada no Portal da NF-e (Tabela CFOP, indNFe=0) (NT 2015.002) | Obrig. | 770 | Rej. | Rejeição: CFOP Inexistente [nItem:nnn] |
 | I08-10 | 55 | CFOP de Entrada (inicia por 1, 2, 3) para NF-e de Saída (tpNF=1) | Facul. | 518 | Rej. | Rejeição: CFOP de entrada para NF-e de saída |
 | I08-20 | 55 | CFOP de Saída (inicia por 5, 6, 7) para NF-e de Entrada (tpNF=0) | Facul. | 519 | Rej. | Rejeição: CFOP de saída para NF-e de entrada |
@@ -2671,6 +2703,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 Página 91 / 153
 
+> **Riscado no original (texto retirado nesta versão):** I05f-20 · 55/65 · Se informado código de benefício fiscal (tag: cBenef): · - verificar se tipo de código do benefício corresponde ao CST com benefício · fiscal. · Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de · isenção. · Observação 1: Implementação a critério da UF, por modelo de DF-e. · Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal · Nacional da NF-e ( · Facul. · 931 · Rej. · Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem: · nnn] · I05f-30 · 55/65 · Se informado código de benefício fiscal (tag: cBenef), Obrig.atório informar · valor do ICMS desonerado (tag: vICMSDeson) e o motivo de · desoneração (tag: motDesICMS) · Observações: Implementação a critério da UF ( · Facul. · 934 · Rej. · Rejeição: Não informado valor do ICMS desonerado ou o Motivo de · desoneração [nItem: nnn]
 
 <!-- página 92 -->
 
@@ -2722,7 +2755,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | I17-10 | 55/65 | Valor do Desconto (tag:vDesc, id:I17) maior que o valor do Produto (tag:vProd, id:I11) (NT 2015.002) | Obrig. | 483 | Rej. | Rejeição: Valor do desconto maior que valor do produto [nItem: nnn] |
 | I17b-10 | 65 | NFC-e com indicador de item não participante do total (tag:indTot=0) | Obrig. | 774 | Rej. | R Rejeição: NFC-e com indicador de item não participante do total [nItem: 999] |
 
-999]  Observação: as regras I05-20, I05-30, I09-10 e I13-10 possuem previsão de implementação futura, não tendo sido postas em produção até a publicação deste Manual.
+Observação: as regras I05-20, I05-30, I09-10 e I13-10 possuem previsão de implementação futura, não tendo sido postas em produção até a publicação deste Manual.
 
 Página 94 / 153
 
@@ -2865,13 +2898,14 @@ N. Item / Tributo: ICMS
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| N07-10 | 55 | Não informados campos de valores do CST 51 (Diferimento): - modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16), vICMSOp (id: N16a), pDif (id: N16b), vICMSDif (id: N16c), vICMS (id: N17) Observações: Implementação a critério da UF (NT 2019.001 v1.10, v1.50) | Facul. | 929 | Rej. | Rejeição: Informado CST de diferimento sem as informações de diferimento [nItem: nnn] |
+| N07-10 | 55 | ~~Não informados campos de valores do CST 51 (Diferimento):~~ ~~- modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16), vICMSOp~~ ~~(id: N16a), pDif (id: N16b), vICMSDif (id: N16c), vICMS (id: N17)~~ ~~Observações: Implementação a critério da UF (~~NT 2019.001 v1.10, v1.50) | Facul. | 929 | Rej. | ~~Rejeição: Informado CST de diferimento sem as informações de diferimento~~ ~~[nItem: nnn]~~ |
 | N08-10 | 55 | Grupo ICMS60 (id:N08) informado indevidamente nas operações com os produtos combustíveis sujeitos a repasse interestadual (tag:cProdANP) igual a 210203001, 320101001, 320101002, 320102002, 320102001, 320102003, 320102005, 320201001, 320103001, 220102001, 320301001, 320103002, 820101032, 820101026, 820101027, 820101004, 820101005, 820101022, 820101031, 820101030, 820101014, 820101006, 820101016, 820101015, 820101025, 820101017, 820101018, 820101019, 820101020, 820101021, 420105001, 420101005, 420101004, 420102005, 420102004, 420104001, 820101033, 820101034, 420106001, 820101011, 820101003, 820101013, 820101012, 420106002, 830101001, 420301004, 420202001, 420301001, 420301002, 410103001, 410101001, 410102001, 430101004, 510101001, 510101002, 510102001, 510102002, 510201001, 510201003, 510301003, 510103001, 510301001 Obs.: Para CST 60 Obrig.atório o preenchimento do Grupo Repasse de ICMS ST (id:N10b) com o Campo Tributação do ICMS (id:N12) igual a 60 (NT 2016.002) | Obrig. | 858 | Rej | Rejeição: Grupo de Tributação informado indevidamente [nItem: 999] |
 | N12-10 | 55 | CFOP de Exportação (inicia por 7): – Informado CST de ICMS diferente de 41 ou CSOSN diferente de 300 (NT 2010/010) Exceção: A regra acima não se aplica para a NF-e de devolução (finNFe=4). | Facul. | 527 | Rej. | Rejeição: Operação de Exportação com informação de ICMS incompatível |
 | N12-20 | 55/65 | Informado CST (id:N12) para CRT (id:C21) igual a 1 (NT 2010/010) | Facul. | 590 | Rej. | Rejeição: Informado CST para emissor do Simples Nacional (CRT=1) |
 
 Página 99 / 153
 
+> **Riscado no original (texto retirado nesta versão):** N07-10 · 55 · Não informados campos de valores do CST 51 (Diferimento): · - modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16), vICMSOp · (id: N16a), pDif (id: N16b), vICMSDif (id: N16c), vICMS (id: N17) · Observações: Implementação a critério da UF ( · Facul. · 929 · Rej. · Rejeição: Informado CST de diferimento sem as informações de diferimento · [nItem: nnn]
 
 <!-- página 100 -->
 
@@ -2909,10 +2943,11 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | N12-80 | 55 | Operação com Contribuinte Isento de Inscrição Estadual (indIEDest=2) e CST constante na relação abaixo: - 50-Suspensão na cobrança do ICMS; - 51-Diferimento na cobrança do ICMS. Exceção 1: A regra de validação acima não se aplica para o CST=50- Suspensão, nas operações com CFOP de conserto ou reparo (CFOP 1915, 1916, 2915, 2916, 5915, 5916, 6915 e 6916) ou de remessa para demonstração dentro do Estado (CFOP 1912, 1913, 5912 e 5913). Exceção 2: A regra de validação acima não se aplica, em produção, para Nota Fiscal com data de emissão anterior a 01/07/2016. Exceção 3: A critério da UF, a regra de validação acima não se aplica para CST=51-Diferimento em operações internas (idDest=1) quando o destinatário for Pessoa Jurídica (tag:dest/CNPJ). Exceção 4: Esta regra não se aplica na emissão da NFA-e nas operações internas, a critério da UF. (NT 2017.002 / NT 2015.003) | Obrig. | 529 | Rej. | Rejeição: CST incompatível na operação com Contribuinte Isento de Inscrição Estadual [nItem: 999] |
 | N12-81 | 55/65 | Se informado CST 60 em operações que não sejam para consumidor final (tag: indFinal=0, “Normal”): - Não informada Base de Cálculo ICMS Retido na operação anterior (tag: vBCSTRet), Alíquota suportada pelo Consumidor Final (tag: pST) e Valor do ICMS ST Retido na operação anterior (tag: vICMSSTRet). Observação: Implementação opcional a critério da UF. (Atualizado NT 2018.005 v1.30) | Facul. | 938 | Rej. | Rejeição: Não informada BCST, pST e ICMSST retido na operação anterior [nItem: 999] |
 | N12-82 | 55/65 | Se Informado CST = 60 em operações a consumidor final (tag: indFinal=1, “Consumidor final”), preenchimento Obrig.atório dos campos do grupo opcional para informações do ICMS Efetivo (N33) Observação: Implementação opcional a critério da UF. (NT 2018.005) | Facul. | 906 | Rej. | Rejeição: Não informados os campos para informações do ICMS Efetivo. [nItem: nnn] |
-| N12-84 | 55/65 | Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51, 60, 70 ou 90): - Obrig.atório informar o código de benefício fiscal (tag: cBenef) Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST. Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e Exceção: Não se aplica esta regra de validação no caso de CST=90 e: - Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a zero; - e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag: pRedBCST) igual a zero e operação interna (idDest=1). (NT 2019.001 v1.10, v1.50) | Facul. | 930 | Rej. | Rejeição: CST com benefício fiscal e não informado o código de benefício fiscal [nItem: nnn] |
+| N12-84 | 55/65 | ~~Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51, 60, 70 ou~~ 90): ~~- Obrig.atório informar o código de benefício fiscal (tag: cBenef)~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal~~ ~~Nacional da NF-e~~ ~~Exceção: Não se aplica esta regra de validação no caso de CST=90 e:~~ ~~- Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a zero;~~ ~~- e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag: pRedBCST)~~ ~~igual a zero e operação interna (idDest=1). (~~NT 2019.001 v1.10, v1.50) | Facul. | 930 | Rej. | ~~Rejeição: CST com benefício fiscal e não informado o código de benefício~~ ~~fiscal [nItem: nnn]~~ |
 
 Página 102 / 153
 
+> **Riscado no original (texto retirado nesta versão):** /65 · N12-84 · 55/65 · Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51, 60, 70 ou · 90): · - Obrig.atório informar o código de benefício fiscal (tag: cBenef) · Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST. · Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal · Nacional da NF-e · Exceção: Não se aplica esta regra de validação no caso de CST=90 e: · - Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a zero; · - e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag: pRedBCST) · igual a zero e operação interna (idDest=1). ( · Facul. · 930 · Rej. · Rejeição: CST com benefício fiscal e não informado o código de benefício · fiscal [nItem: nnn]
 
 <!-- página 103 -->
 
@@ -2932,10 +2967,11 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
 | N12-86 | 55/65 | Se informado CST e informado código de benefício fiscal: - Verificar se CST não possui código de benefício fiscal, conforme tabela de código de benefício fiscal por UF publicada no Portal da Secretaria de Fazenda da respectiva UF. Observação 1: Implementação a critério da UF, por modelo de DF-e e CST. Observação 2: Para o CST informado, o sistema apenas verifica se não existe qualquer cBenef na tabela publicada no Portal da Secretaria de Fazenda da respectiva UF, sem verificar a compatibilidade. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. (NT 2019.001 v1.50) | Facul. | 928 | Rej. | Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal [nItem: nnn] |
-| N12-88 | 55/65 | Se informado código de benefício fiscal (tag: cBenef): - verificar se tipo de código do benefício corresponde ao CST com benefício fiscal. Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de isenção. Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST. Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e (NT 2019.001 v1.10, v1.50) | Facul. | 931 | Rej. | Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem: nnn] |
+| N12-88 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com benefício~~ fiscal. ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de~~ ~~isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal~~ ~~Nacional da NF-e (~~NT 2019.001 v1.10, v1.50) | Facul. | 931 | Rej. | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem:~~ nnn] |
 
 Página 104 / 153
 
+> **Riscado no original (texto retirado nesta versão):** N12-88 · 55/65 · Se informado código de benefício fiscal (tag: cBenef): · - verificar se tipo de código do benefício corresponde ao CST com benefício · fiscal. · Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de · isenção. · Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST. · Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal · Nacional da NF-e ( · Facul. · 931 · Rej. · Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem: · nnn]
 
 <!-- página 105 -->
 
@@ -2973,6 +3009,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 Página 107 / 153
 
+> **Riscado no original (texto retirado nesta versão):** /65
 
 <!-- página 108 -->
 
@@ -3058,7 +3095,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | N28-10 | 55/65 | Se informado motDesICMS = 7 (desoneração Suframa): – tag:ISUF (id:E18) deve ser informado (NT 2011/004) Exceção: Não exigir a Inscrição Suframa se informado CFOP de entrada (inicia por 1 ou 2) (NT 2012/003) | Facul. | 625 | Rej. | Rejeição: Inscrição SUFRAMA deve ser informada na venda com isenção para ZFM [nItem: 999] |
 | N28-20 | 55 | Se informado tag:motDesICMS = 7 (desoneração Suframa): – deve ser informado um dos CFOP abaixo: 1203, 1204, 1208, 1209, 2203, 2204, 2208, 2209, 5109, 5110, 5120, 5151, 5152, 5651, 5652, 5654, 5655, 5658, 5659, 5910, 6905, 6109, 6110, 6120, 6122, 6123, 6151, 6152, 6651, 6652, 6654, 6655, 6658, 6659, 6910, 6923 (NT 2012/003) (NT 2013/005 v1.10) | Facul. | 626 | Rej. | Rejeição: CFOP de operação isenta para ZFM diferente do previsto [nItem: 999] |
 | N28-30 | 55/65 | Se informado tag:motDesICMS, o vICMSDeson (id:N28a) deve ser maior que zero (NT 2011/004). Observação: O motivo da desoneração pode ocorre nos grupos de tributação do ICMS 20, 30, 40, 70 e 90. (NT 2016.002) | Facul. | 627 | Rej. | Rejeição: O valor do ICMS desonerado deve ser informado [nItem: 999] |
-| N33-10 | 55/65 | Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento Obrig.atório dos campos do grupo opcional para informações do ICMS Efetivo (N33) Observação: Implementação opcional a critério da UF. (NT 2016.002) (REMOVIDA NA NT 2018.005) | Facul. | 906 | Rej. | Rejeição: Não informados os campos do grupo opcional para informações do ICMS Efetivo, Obrig.atório quando CST = 60 ou CSOSN=500 e operação com consumidor final [nItem: nnn] |
+| N33-10 | 55/65 | ~~Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento~~ ~~Obrig.atório dos campos do grupo opcional para informações do ICMS Efetivo~~ (N33) ~~Observação: Implementação opcional a critério da UF. (NT 2016.002)~~ (REMOVIDA NA NT 2018.005) | Facul. | 906 | Rej. | ~~Rejeição: Não informados os campos do grupo opcional para informações do~~ ~~ICMS Efetivo, Obrig.atório quando CST = 60 ou CSOSN=500 e operação com~~ ~~consumidor final [nItem: nnn]~~ |
 
 Datas, Exceções e Modelos para Regras de Validação: N12-85, N12-86, N12-90, N12-94, N12-97, N12-98
 
@@ -3066,6 +3103,7 @@ Na tabela a seguir encontram-se as Unidades da Federação que implementarão as
 
 Página 113 / 153
 
+> **Riscado no original (texto retirado nesta versão):** N33-10 · 55/65 · Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento · Obrig.atório dos campos do grupo opcional para informações do ICMS Efetivo · (N33) · Observação: Implementação opcional a critério da UF. (NT 2016.002) · Facul. · 906 · Rej. · Rejeição: Não informados os campos do grupo opcional para informações do · ICMS Efetivo, Obrig.atório quando CST = 60 ou CSOSN=500 e operação com · consumidor final [nItem: nnn]
 
 <!-- página 114 -->
 
@@ -3083,9 +3121,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 |  | (E3,E4) | (E3,E4) |  |  |  | (E3,E4) |
 | Demais UF | (D*) | (D*) | (D*) | (D*) | (D*) | (D*) |
 
-Datas para aplicação das Regras de validação (D), com respectivo Modelo de DF-e: (D*) - Regra de validação não será aplicada (D1) - Aplicação a partir de 02/09/2019 (D2) - Aplicação a partir de 01/10/2019 (D3) - Aplicação a partir de 10/8/2020 em Produção (Homologação: 16/03/2020) (D4) – Aplicação a partir de 02/11/2020 em Produção (Homologação: 05/10/2020)  Aplicação aos Modelos de DF-e: (55); (65); ou (55/65)  Exceções constantes nas Regras de Validação, a critério da UF:
+Datas para aplicação das Regras de validação (D), com respectivo Modelo de DF-e: (D*) - Regra de validação não será aplicada (D1) - Aplicação a partir de 02/09/2019 (D2) - Aplicação a partir de 01/10/2019 (D3) - Aplicação a partir de 10/8/2020 em Produção (Homologação: 16/03/2020) (D4) – Aplicação a partir de 02/11/2020 em Produção (Homologação: 05/10/2020) Aplicação aos Modelos de DF-e: (55); (65); ou (55/65) Exceções constantes nas Regras de Validação, a critério da UF:
 
-(E1) - Exceção 1: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. (E2) - Exceção 2: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; (E3) - Exceção 3: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de ajuste; (E4) - Exceção 4: a RV não se aplica quando Tipo de Operação (tag: tpNF) igual a Entrada.  Observação: A Exceção 1, constante nas respectivas Regras de Validação, aplica-se a todas as UF. Assim, não necessita estar no quadro acima.
+(E1) - Exceção 1: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. (E2) - Exceção 2: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; (E3) - Exceção 3: a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de ajuste; (E4) - Exceção 4: a RV não se aplica quando Tipo de Operação (tag: tpNF) igual a Entrada. Observação: A Exceção 1, constante nas respectivas Regras de Validação, aplica-se a todas as UF. Assim, não necessita estar no quadro acima.
 
 As datas aqui definidas, juntamente com todas as demais informações a respeito das regras de validação opcionais por UF, podem ser consultadas em tabela publicada no Portal Nacional da NFC-e, na área “Regras de Validação” da aba “Desenvolvedor”.
 
@@ -3176,8 +3214,6 @@ R. Item / Tributo: PIS ST
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
 | R01-10 | 65 | NFC-e com o grupo de tributação pelo PIS-ST (id:R01) | Obrig. | 746 | Rej. | Rejeição: NFC-e com grupo do PIS-ST |
-
-Campo-Seq Modelo Regra de Validação Aplic. Msg Efeito Descrição Erro R01-10 65 NFC-e com o grupo de tributação pelo PIS-ST (id:R01) Obrig. 746 Rej. Rejeição: NFC-e com grupo do PIS-ST
 
 Página 118 / 153
 
@@ -3557,7 +3593,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1C03-10 | 55/65 | Razão Social (tag: emit\xNome) do emitente diverge do informado no cadastro da SEFAZ. Observação: Regra de validação opcional, a critério da UF. (NT 2019.001 v1.50) | Facul. | 935 | Rej. | Rejeição: Razão Social do emitente diverge do informado no cadastro da SEFAZ |
+| 1C03-10 | 55/65 | ~~Razão Social (tag: emit\xNome) do emitente diverge do informado no~~ ~~cadastro da SEFAZ.~~ ~~Observação: Regra de validação opcional, a critério da UF.~~ ~~(NT 2019.001 v1.50)~~ | Facul. | 935 | Rej. | ~~Rejeição: Razão Social do emitente diverge do informado no cadastro da~~ SEFAZ |
 | 1C17-10 | 55/65 | Se informada IE do Emitente: – Acessar Cadastro de Contribuinte da UF (Chave: IE Emitente) – IE Emitente não cadastrada | Obrig. | 230 | Rej. | Rejeição: IE do emitente não cadastrada |
 | 1C17-20 | 55/65 | Se informada IE do Emitente: – IE Emitente não vinculada ao CNPJ (se informado CNPJ emitente, tratar Regime Especial de IE Única) | Obrig. | 231 | Rej. | Rejeição: IE do emitente não vinculada ao CNPJ |
 | 1C17-30 | 55/65 | Se informada IE do Emitente: – IE emitente não vinculada ao CPF (se informado CPF emitente) | Obrig. | 622 | Rej. | Rejeição: IE emitente não vinculada ao CPF |
@@ -3565,6 +3601,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 Página 133 / 153
 
+> **Riscado no original (texto retirado nesta versão):** 1C03-10 · 55/65 · Razão Social (tag: emit\xNome) do emitente diverge do informado no · cadastro da SEFAZ. · Observação: Regra de validação opcional, a critério da UF. · (NT 2019.001 v1.50) · Facul. · 935 · Rej. · Rejeição: Razão Social do emitente diverge do informado no cadastro da · SEFAZ
 
 <!-- página 134 -->
 
@@ -3574,7 +3611,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | --- | --- | --- | --- | --- | --- | --- |
 | 1C17-38 | 65 | Se informada IE do Emitente: – Emitente não autorizado para emissão de NFC-e | Obrig. | 781 | Rej. | Rejeição: Emissor não habilitado para emissão da NFC-e |
 | 1C17-40 | 55/65 | Se informada IE do Emitente: – Emitente em situação irregular perante o Fisco | Obrig. | 301 | Den. | Uso Denegado: Irregularidade fiscal do emitente |
-| 1C17-50 | 55 | Se IE do Emitente = "ISENTO" (unicamente para Nota Fiscal Avulsa): – Se não for NF-e Avulsa (excluída na NT 2018.001) | Obrig. | 230 | Rej. | Rejeição: IE do emitente não cadastrada |
+| 1C17-50 | 55 | ~~Se IE do Emitente = "ISENTO" (unicamente para Nota Fiscal Avulsa): – Se não~~ ~~for NF-e Avulsa (excluída na NT 2018.001)~~ | Obrig. | 230 | Rej. | ~~Rejeição: IE do emitente não cadastrada~~ |
 | 1C17-60 | 55/65 | Mensagens opcionais no caso de IE não vinculada ao CNPJ/CPF. - Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: – CNPJ emitente não cadastrado | Facul. | 245 | Rej. | Rejeição: CNPJ Emitente não cadastrado |
 | 1C17-70 | 55 | Mensagens opcionais no caso de IE não vinculada ao CNPJ/CPF. - Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: – CPF Emitente não cadastrado (NT 2011/004) | Facul. | 621 | Rej. | Rejeição: CPF Emitente não cadastrado |
 
@@ -3588,6 +3625,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 Página 134 / 153
 
+> **Riscado no original (texto retirado nesta versão):** 1C17-50 · 55 · Se IE do Emitente = "ISENTO" (unicamente para Nota Fiscal Avulsa): – Se não · for NF-e Avulsa (excluída na NT 2018.001) · Obrig. · 230 · Rej. · Rejeição: IE do emitente não cadastrada
 
 <!-- página 135 -->
 
@@ -3666,6 +3704,8 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | 5E17-70 | 55 | Mensagens opcionais se informada IE do destinatário e IE não vinculada ao CNPJ/CPF. - Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: - CNPJ destinatário não cadastrado (NT 2019.001 v1.00) | Facul. | 246 | Rej. | Rejeição: CNPJ Destinatário não cadastrado |
 | 5E17-80 | 55 | CPF destinatário não cadastrado (*7) (NT 2019.001 v1.00) | Facul. | 623 | Rej. | Rejeição: CPF Destinatário não cadastrado |
 
+(*5) Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC-Cadastro Centralizado de Contribuintes. (*6) Validação possível na operação interestadual, ou no ambiente da SEFAZ Virtual, utilizando o CCC. Pesquisar todas as IE vinculadas com o CNPJ informado. (*7) Algumas UF ainda não cadastraram no CCC os Contribuintes Pessoa Física (IE e CPF). Portanto, as SEFAZ Autorizadoras que utilizam o CCC para validar o destinatário somente
+
 poderão efetuar as validações assinaladas se o Contribuinte (IE e CPF) existir no CCC.
 
 Página 137 / 153
@@ -3738,7 +3778,7 @@ para mais ou para menos na validação. (*5) Validação possível na operação
 
 4.3. Regras de Validação de Consumo Indevido (NT 2018.002)
 
-Atualmente, várias UF autorizadoras de documentos fiscais eletrônicos estão tendo seus serviços utilizados de forma indevida por alguns contribuintes. Esse uso indevido pode comprometer a estabilidade dos Web Services e resultar na saturação dos recursos, deixando o ambiente autorizador inoperante, podendo também ser interpretadas como ataques aos recursos de processamento, rede e armazenamento.  Portanto, para preservar os sistemas autorizadores, observado um comportamento indevido da aplicação de alguma empresa no consumo dos diversos Web Services, a SEFAZ autorizadora, a seu critério, poderá implantar as regras de validação de Consumo Indevido.  O contribuinte que estiver utilizando indevidamente os sistemas poderá sofrer as penalidades definidas na legislação de cada UF.
+Atualmente, várias UF autorizadoras de documentos fiscais eletrônicos estão tendo seus serviços utilizados de forma indevida por alguns contribuintes. Esse uso indevido pode comprometer a estabilidade dos Web Services e resultar na saturação dos recursos, deixando o ambiente autorizador inoperante, podendo também ser interpretadas como ataques aos recursos de processamento, rede e armazenamento. Portanto, para preservar os sistemas autorizadores, observado um comportamento indevido da aplicação de alguma empresa no consumo dos diversos Web Services, a SEFAZ autorizadora, a seu critério, poderá implantar as regras de validação de Consumo Indevido. O contribuinte que estiver utilizando indevidamente os sistemas poderá sofrer as penalidades definidas na legislação de cada UF.
 
 A critério da SEFAZ Autorizadora, as requisições enviadas em “looping” e/ou com erro poderão ser rejeitadas com o erro “656-Rejeição: Consumo indevido”, independentemente de outras medidas saneadoras do erro detectado.
 
@@ -3746,7 +3786,7 @@ A critério da SEFAZ Autorizadora, as requisições enviadas em “looping” e/
 
 | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| 55/65 | NF-e/NFC-e* enviada com mais de 30* rejeições iguais: - Contribuinte ficará com o WS de autorização recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma)* hora o contribuinte envie novamente a mesma NF-e/NFC-e* e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 656 por até 1 (uma)* hora, e isso se repetirá até ele parar de enviar a NF-e com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 656 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Quantidade de rejeições encontradas: XXX, NF-e: CHAVE ACESSO] _ |
+| 55/65 | NF-e/NFC-e* enviada com mais de 30* rejeições iguais: - Contribuinte ficará com o WS de autorização recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma)* hora o contribuinte envie novamente a mesma NF-e/NFC-e* e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 656 por até 1 (uma)* hora, e isso se repetirá até ele parar de enviar a NF-e com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 656 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Quantidade de rejeições encontradas: XXX, NF-e: CHAVE_ACESSO] |
 
 Página 140 / 153
 
@@ -3759,19 +3799,19 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| 55/65 | Recibo consultado mais de 40* vezes em 1 (uma)* hora: - Contribuinte ficará com o WS de Consulta Lote recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Após o tempo de 1 (uma)* hora o contribuinte poderá fazer novamente mais 40* consultas do número do lote. Observação 2: A verificação do contribuinte para receber a rejeição 656 será feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Número máximo de consultas excedido (40) para o recibo: NUM RECIBO] _ |
+| 55/65 | Recibo consultado mais de 40* vezes em 1 (uma)* hora: - Contribuinte ficará com o WS de Consulta Lote recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Após o tempo de 1 (uma)* hora o contribuinte poderá fazer novamente mais 40* consultas do número do lote. Observação 2: A verificação do contribuinte para receber a rejeição 656 será feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Número máximo de consultas excedido (40) para o recibo: NUM_RECIBO] |
 
 4.3.3. Inutilização de numeração de NF-e
 
 | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| 55/65 | Inutilização enviada com mais de 20* rejeições iguais: - Contribuinte (CNPJ + IP) ficará com o WS de Inutilização recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma)* hora o contribuinte envie novamente a mesma Inutilização e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 656 por até 1 (uma)* hora, e isso se repetirá até ele parar de enviar a Inutilização com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 656 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Quantidade de rejeições encontradas: XXX, Inutilização: ID INUT] _ |
+| 55/65 | Inutilização enviada com mais de 20* rejeições iguais: - Contribuinte (CNPJ + IP) ficará com o WS de Inutilização recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma)* hora o contribuinte envie novamente a mesma Inutilização e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 656 por até 1 (uma)* hora, e isso se repetirá até ele parar de enviar a Inutilização com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 656 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Quantidade de rejeições encontradas: XXX, Inutilização: ID_INUT] |
 
 4.3.4. Consulta Protocolo
 
 | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| 55/65 | NF-e consultada mais de 10* vezes em 1 (uma)* hora: - Contribuinte ficará com o WS de Consulta Protocolo recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Após o tempo de 1 (uma)* hora o contribuinte poderá fazer novamente mais 10* consultas da mesma chave de acesso. Observação 2: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Número máximo de consultas excedido (10) para a NF-e: CHAVE ACESSO] _ |
+| 55/65 | NF-e consultada mais de 10* vezes em 1 (uma)* hora: - Contribuinte ficará com o WS de Consulta Protocolo recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Após o tempo de 1 (uma)* hora o contribuinte poderá fazer novamente mais 10* consultas da mesma chave de acesso. Observação 2: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Número máximo de consultas excedido (10) para a NF-e: CHAVE_ACESSO] |
 
 Página 141 / 153
 
@@ -3784,13 +3824,13 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| 55/65 | Evento enviado com mais de 20 * rejeições iguais: - Contribuinte ficará com o WS de Eventos recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma)* hora o contribuinte envie novamente o mesmo Evento e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 656 por até 1 (uma)* hora, e isso se repetirá até ele parar de enviar o Evento com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 656 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Quantidade de rejeições encontradas: XXX, NF-e: ID EVENTO] _ |
+| 55/65 | Evento enviado com mais de 20 * rejeições iguais: - Contribuinte ficará com o WS de Eventos recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: Caso após o tempo de 1 (uma)* hora o contribuinte envie novamente o mesmo Evento e tenha a mesma rejeição, ele poderá voltar a receber a rejeição 656 por até 1 (uma)* hora, e isso se repetirá até ele parar de enviar o Evento com a mesma rejeição. Observação 2: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). Observação 3: A critério da UF, após 50* bloqueios o contribuinte poderá receber a rejeição 656 permanentemente, até entrar em contato com a UF autorizadora. (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: Quantidade de rejeições encontradas: XXX, NF-e: ID_EVENTO] |
 
 4.3.6. Outros Serviços
 
 | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- |
-| 55/65 | Se for verificado algum tipo de envio em looping (mais de 40* envios repetidos) em outro Web Service que gere erro ou onere o sistema autorizador: - Contribuinte ficará com o Web Service recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: DESC ERRO] _ |
+| 55/65 | Se for verificado algum tipo de envio em looping (mais de 40* envios repetidos) em outro Web Service que gere erro ou onere o sistema autorizador: - Contribuinte ficará com o Web Service recebendo a rejeição 656 por até 1 (uma)* hora para todas as requisições. Observação 1: A verificação do contribuinte para receber a rejeição 656 poderá ser feita em tempo de conexão pela identificação do CNPJ do certificado digital de transmissão mais o endereço IP (CNPJ + IP) ou pela identificação do CNPJ do emitente (emit/CNPJ). (*) Critérios preferenciais, parametrizáveis por ambiente autorizador. | Facul. | 656 | Rej. | Rejeição: Consumo indevido pelo aplicativo da empresa [det: DESC_ERRO] |
 
 (*) A parametrização dos valores definidos como referência para a rejeição 656 poderão ser alterados a qualquer tempo, a critério do sistema autorizador, de acordo com o comportamento identificado no sistema.
 
@@ -4265,10 +4305,10 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | 653 | Rejeição: NF-e Cancelada, arquivo indisponível para download |
 | 654 | Rejeição: NF-e Denegada, arquivo indisponível para download |
 | 655 | Rejeição: Evento de Ciência da Emissão informado após a manifestação final do destinatário |
-| 656 | Rejeição: Consumo indevido pelo aplicativo da empresa [det: DESC ERRO] _ |
+| 656 | Rejeição: Consumo indevido pelo aplicativo da empresa [det: DESC_ERRO] |
 | 657 | Rejeição: Código do Órgão diverge do órgão autorizador |
 | 658 | Rejeição: UF do destinatário da Chave de Acesso diverge da UF autorizadora |
-| 659 | Rejeição: Ano-Mês da Data de Emissão diverge do Ano Mês da Chave de Acesso _ |
+| 659 | Rejeição: Ano-Mês da Data de Emissão diverge do Ano_Mês da Chave de Acesso |
 | 660 | Rejeição: CFOP de Combustível e não informado grupo de combustível da NF-e [nItem: nnn] |
 | 661 | Rejeição: NF-e já existente para o número do EPEC informado |
 | 662 | Rejeição: Numeração do EPEC está inutilizada na Base de Dados da SEFAZ |
@@ -4516,7 +4556,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | 933 | Rejeição: Informada modalidade de determinação da BC da ST diferente de MVA e informado o campo pMVAST [nItem: nnn] [NT 2019.001] |
 | 934 | Rejeição: Não informado valor do ICMS desonerado ou o Motivo de desoneração [nItem: nnn] [NT 2019.001] |
 | 935 | Rejeição: Valor total da Base de Cálculo superior ao valor limite estabelecido [Valor Limite: R$ XXX.XXX,XX] (valor definido pela UF) [NT 2019.001] |
-| 936 | Rejeição: Razão Social do emitente diverge do informado no cadastro da SEFAZ |
+| 936 | ~~Rejeição: Razão Social do emitente diverge do informado no cadastro da SEFAZ~~ |
 | 938 | Rejeição: Não informada BCST, pST e ICMSST retido na operação anterior [nItem: 999] [NT 2018.005] |
 | 946 | Rejeição: Informado código de benefício fiscal incorreto ou inexistente na UF [nItem: nnn] |
 | 970 | Rejeição: Código de País inexistente [local de retirada/entrega] [NT 2018.005] |
@@ -4538,6 +4578,9 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | 302 | Uso Denegado: Irregularidade fiscal do destinatário |
 | 303 | Uso Denegado: Destinatário não habilitado a operar na UF |
 
-CÓD MOTIVOS DE DENEGAÇÃO DE USO 301 Uso Denegado: Irregularidade fiscal do emitente 302 Uso Denegado: Irregularidade fiscal do destinatário 303 Uso Denegado: Destinatário não habilitado a operar na UF  OBS.: 1. Recomendada a não utilização de caracteres especiais ou acentuação nos textos das mensagens de erro. 2. Recomendado que o campo xMotivo da mensagem de erro para o código 999 seja informado com a mensagem de erro do aplicativo ou do sistema que gerou a exceção não prevista.
+OBS.: 1. Recomendada a não utilização de caracteres especiais ou acentuação nos textos das mensagens de erro. 2. Recomendado que o campo xMotivo da mensagem de erro para o código 999 seja informado com a mensagem de erro do aplicativo ou do sistema que gerou a exceção não prevista.
 
 Página 153 / 153
+
+> **Riscado no original (texto retirado nesta versão):** 936 · Rejeição: Razão Social do emitente diverge do informado no cadastro da SEFAZ
+

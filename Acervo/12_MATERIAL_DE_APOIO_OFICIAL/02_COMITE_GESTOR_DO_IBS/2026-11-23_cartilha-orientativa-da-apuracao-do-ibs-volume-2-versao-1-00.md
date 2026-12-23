@@ -569,6 +569,20 @@ informações que impactam, de forma diária, o saldo da apuração.
  
 Página 10
 
+<!-- figura fb52d05930d2 -->
+
+> **[Figura, página 10, descrita em texto a partir da imagem]**
+>
+> Exemplo: devolução emitida como nota "normal", sem referência, não gera crédito
+>
+> - Momento 1: Loja → Consumidor: NF 1, Fornecimento, IBS: 1.000.
+> - Momento 2: Consumidor → Loja: NF 2, Entrada de Devolução emitida como "normal", sem referenciar NF 1, IBS: 300.
+>
+> | | DÉBITO | CRÉDITO |
+> |---|---|---|
+> | Momento 1 | 1.000 | |
+> | Momento 2 | | Sem crédito |
+
 <!-- página 11 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -606,6 +620,22 @@ termos do caput do art. 46 da Lei Complementar nº214/2025.
 1 O pagamento de que trata o inciso V do art. 27 ainda não é processado na fase atual do Piloto. 
 Página 11
 
+<!-- figura b747f5f3cbf9 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Tela: apuração de Dezembro/2025 em andamento
+>
+> Cabeçalho "Dezembro/2025", etiqueta `Em apuração` (?) com o texto "Apuração em andamento" (etiqueta destacada com caixa vermelha) e botão `Ver detalhes →`. "Saldos da apuração": R$ 0,00 "Saldo a recuperar apurado até o momento"; R$ 0,00 "Total de débitos não extintos".
+
+<!-- figura 1283de5b4873 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Tela: etapas do processo de apuração (destaque em "Apuração em Andamento")
+>
+> Janela "Entenda melhor o processo de apuração:" com quatro etapas em sequência: Apuração em Andamento → Entrega da Apuração Assistida → Realizar Ajustes → Vencimento. Só a primeira etapa está ativa (azul); as demais, cinza. Caixa vermelha em "Apuração em Andamento".
+
 <!-- página 12 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -640,6 +670,22 @@ VENCIMENTO, que consolida a última etapa da linha do tempo da apuração:
 legislação 
 2 Na fase atual do Piloto, o download do arquivo ainda não está disponível. 
 Página 12
+
+<!-- figura 9e0cafaedf17 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Tela: etapas do processo de apuração (destaque em "Entrega da Apuração Assistida")
+>
+> Janela "Entenda melhor o processo de apuração:" com quatro etapas em sequência: Apuração em Andamento → Entrega da Apuração Assistida → Realizar Ajustes → Vencimento. As três primeiras etapas estão ativas (azul); Vencimento, cinza. Caixa vermelha em "Entrega da Apuração Assistida".
+
+<!-- figura 17a5dd3375f2 -->
+
+> **[Figura, página 12, descrita em texto a partir da imagem]**
+>
+> Tela: etapas do processo de apuração (destaque em "Realizar Ajustes")
+>
+> Janela "Entenda melhor o processo de apuração:" com quatro etapas em sequência: Apuração em Andamento → Entrega da Apuração Assistida → Realizar Ajustes → Vencimento. As três primeiras etapas estão ativas (azul); Vencimento, cinza. Caixa vermelha em "Realizar Ajustes".
 
 <!-- página 13 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
@@ -677,6 +723,14 @@ legislação aplicável.
  
  
 Página 13
+
+<!-- figura 4a48ddaf886d -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Tela: etapas do processo de apuração (destaque em "Vencimento")
+>
+> Janela "Entenda melhor o processo de apuração:" com quatro etapas em sequência: Apuração em Andamento → Entrega da Apuração Assistida → Realizar Ajustes → Vencimento. As três primeiras etapas estão ativas (azul); Vencimento, cinza. Caixa vermelha em "Vencimento".
 
 <!-- página 14 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
@@ -875,6 +929,18 @@ totalizadores.
 5 https://in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-1-de-22-de-dezembro-de-2025-677624586  
 Página 17
 
+<!-- figura a99c2b714a31 -->
+
+> **[Figura, página 17, descrita em texto a partir da imagem]**
+>
+> Tela: Visão Geral da Apuração do IBS (CGIBS, ambiente de homologação)
+>
+> Menu lateral "Apuração do IBS": Visão Geral (selecionado), Demonstrativo de Apuração, Débitos em Aberto, Fornecimentos, Aquisições, Splits Transferidos, Pagamentos. Aviso no topo: "Existem débitos em aberto de referências anteriores, faça a emissão dos documentos de arrecadação e regularize seus débitos." com botão `Emitir Documento de Arrecadação`.
+>
+> Destaque em vermelho: "Apuração do IBS – Novembro/2025", etiqueta `Realizar ajustes`, "Resumo da última apuração"; "Saldos da apuração": R$ 0,00 "Total de crédito disponível para ressarcimento" e R$ 100,88 "Total de débitos não extintos"; botão `Ver detalhes →`.
+>
+> À direita, gráfico "Visão geral" com barras DÉBITO e CRÉDITO (uma barra de débito em aberto); legenda: Em aberto, Extinto, Utilizado, Não utilizado.
+
 <!-- página 18 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -909,6 +975,30 @@ O resumo da apuração em andamento exibe os saldos da apuração em andamento,
 referente ao mês em curso (EM APURAÇÃO), com os seguintes totalizadores: 
 Página 18
 
+<!-- figura 1609c9c22d1f -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Tela: saldos da apuração
+>
+> "Saldos da apuração": R$ 0,00 "Total de crédito disponível para ressarcimento"; R$ 100,88 "Total de débitos não extintos". "Gerado em 31/12/2025, 16:00:14 GMT-3". Botão `Ver detalhes →` destacado em vermelho.
+
+<!-- figura f17900c233c6 -->
+
+> **[Figura, página 18, descrita em texto a partir da imagem]**
+>
+> Tela: apuração de Dezembro/2025 na Visão Geral (ambiente de homologação)
+>
+> Menu lateral: Visão Geral (selecionado), Demonstrativo de Apuração, Débitos em Aberto, Fornecimentos, Aquisições. Bloco destacado em vermelho: "Dezembro/2025", `Em apuração`, "Apuração em andamento", botão `Ver detalhes →`; "Saldos da apuração": R$ 0,00 "Saldo a recuperar apurado até o momento"; R$ 0,00 "Total de débitos não extintos".
+
+<!-- figura 25a1e771cd5a -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Tela: apuração de Dezembro/2025 com destaque em "Ver detalhes"
+>
+> "Dezembro/2025", `Em apuração`, "Apuração em andamento". "Saldos da apuração": R$ 0,00 "Saldo a recuperar apurado até o momento"; R$ 0,00 "Total de débitos não extintos". Botão `Ver detalhes →` destacado em vermelho.
+
 <!-- página 19 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -936,6 +1026,29 @@ débitos do período, segregados em débitos extintos e débitos em aberto e o v
 dos créditos apropriados no período, segregados em créditos utilizados e não utilizados: 
  
 Página 19
+
+<!-- figura b92e773948f7 -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Tela: Demonstrativo de Apuração (filtro)
+>
+> Caminho "Apuração IBS / Demonstrativo de Apuração". Título "Demonstrativo de Apuração", "Visualize os demonstrativos por período de apuração." Listas de mês (`Dezembro`) e ano (`2025`) e botão `Buscar`.
+
+<!-- figura b57506306832 -->
+
+> **[Figura, página 19, descrita em texto a partir da imagem]**
+>
+> Gráfico: Visão geral de débito e crédito (barras empilhadas)
+>
+> Eixo de 200,00 a 1.200,00.
+>
+> | Barra | Segmentos | Total |
+> |---|---|---|
+> | DÉBITO | 800,00 (Extinto) | 800,00 |
+> | CRÉDITO | 800,00 (Utilizado) + 360,00 (Não utilizado) | 1.160,00 |
+>
+> Legenda: Em aberto, Extinto, Utilizado, Não utilizado.
 
 <!-- página 20 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
@@ -973,6 +1086,41 @@ de utilização:
  
  
 Página 20
+
+<!-- figura be32c24d6b69 -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Tela: abas da visualização detalhada da apuração
+>
+> "Visualização detalhada da apuração" com as abas `Pagamentos, recolhimentos e créditos` e `Débitos detalhados`, destacadas em vermelho.
+
+<!-- figura b8526559f6ae -->
+
+> **[Figura, página 20, descrita em texto a partir da imagem]**
+>
+> Gráfico: créditos por origem (aba Pagamentos, recolhimentos e créditos)
+>
+> Tela "Visualização detalhada da apuração". Barras (eixo até 800,00):
+>
+> | Origem | Utilizados |
+> |---|---|
+> | SPLIT | (sem barra) |
+> | RAD * | 680,00 |
+> | POR AQUISIÇÃO | 150,00 |
+> | PRESUMIDO | (sem barra) |
+>
+> Legenda: A apropriar, Utilizados, Não utilizados, Transferidos por excesso. "* RAD: Recolhimento pelo Adquirente".
+>
+> | Totais | Valor |
+> |---|---|
+> | Créditos a apropriar | 0,00 |
+> | Créditos utilizados | 830,00 |
+> | Créditos não utilizados | 0,00 |
+> | Créditos transferidos | 0,00 |
+> | **Total de créditos** | **830,00** |
+>
+> "Gerado em 31/12/2025, 16:48:07 GMT-3".
 
 <!-- página 21 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
@@ -1059,6 +1207,34 @@ selecionada, para pagamento na rede bancária:
  
 Página 22
 
+<!-- figura 0dfdef45e596 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Gráfico: débitos detalhados por operação (barras horizontais)
+>
+> Aba `Débitos detalhados`; eixo de 200,00 a 1.200,00. FORNECIMENTO: 1.160,00 (extintos). DEVOLUÇÃO: sem barra. Legenda: Em aberto, Extintos.
+>
+> | Totais | Valor |
+> |---|---|
+> | Débitos em aberto | 0,00 |
+> | Débitos extintos | 1.160,00 |
+> | **Total de débitos** | **1.160,00** |
+
+<!-- figura 02d513e052b1 -->
+
+> **[Figura, página 22, descrita em texto a partir da imagem]**
+>
+> Tela: Débitos em Aberto, emissão do documento de arrecadação
+>
+> Ambiente de homologação; empresa e CNPJ no topo (dado de exemplo). Menu: Débitos em Aberto selecionado. Botões de imprimir e `Exportar`. Aviso: "Existem débitos em aberto de referências anteriores, faça a emissão dos documentos de arrecadação e regularize seus débitos."
+>
+> "Emissão de documento de arrecadação - Débitos em aberto":
+>
+> | Mês de Referência | Débito em Aberto | Emitir Doc. |
+> |---|---|---|
+> | Novembro / 2025 | 100,88 | `Emitir` (destacado em vermelho) |
+
 <!-- página 23 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -1078,6 +1254,58 @@ pagamento simulado, com o status EM PROCESSAMENTO:
  
  
 Página 23
+
+<!-- figura d85618a1587b -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Exemplo: Documento de Arrecadação de Receitas do Comitê Gestor do IBS
+>
+> Tela "Apuração IBS / Demonstrativo" com `← Voltar`, botão `Pagar` e visualizador de PDF (1 de 1). Documento:
+>
+> - Título: "Documento de Arrecadação de Receitas | Comitê Gestor do IBS" (marca CGIBS).
+> - Contribuinte: (dado de exemplo, tarjado).
+> - Total a pagar (R$): 540,00. Pagar até: 09/01/2026.
+> - Observação do documento (vazia). Identificador do documento, data de emissão e IP: [ilegível].
+>
+> | CÓDIGO | DENOMINAÇÃO | PRINCIPAL | MULTA | JUROS | TOTAL |
+> |---|---|---|---|---|---|
+> | 2001[?] | IBS - Saldo a Recolher por Apuração. Período de Apuração: 11/2025 | 540,00 | 0,00 | 0,00 | 540,00 |
+>
+> Marca d'água parcialmente visível sobre o documento.
+
+<!-- figura 3fc7a463d0ea -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Exemplo: Documento de Arrecadação de Receitas do Comitê Gestor do IBS
+>
+> Tela "Apuração IBS / Demonstrativo" com `← Voltar`, botão `Pagar` e visualizador de PDF (1 de 1). Documento:
+>
+> - Título: "Documento de Arrecadação de Receitas | Comitê Gestor do IBS" (marca CGIBS).
+> - Contribuinte: (dado de exemplo, tarjado).
+> - Total a pagar (R$): 540,00. Pagar até: 09/01/2026.
+> - Observação do documento (vazia). Identificador do documento, data de emissão e IP: [ilegível].
+>
+> | CÓDIGO | DENOMINAÇÃO | PRINCIPAL | MULTA | JUROS | TOTAL |
+> |---|---|---|---|---|---|
+> | 2001[?] | IBS - Saldo a Recolher por Apuração. Período de Apuração: 11/2025 | 540,00 | 0,00 | 0,00 | 540,00 |
+>
+> Marca d'água parcialmente visível sobre o documento.
+
+<!-- figura cfbad077fefd -->
+
+> **[Figura, página 23, descrita em texto a partir da imagem]**
+>
+> Tela: Pagamentos (ordens de pagamento), pagamento em processamento
+>
+> Caminho "Apuração IBS / Ordens de Pagamento"; botão `Exportar`. Grupo "Dezembro, terça-feira, 30 de dez. 2025". Destaque em vermelho na linha de Novembro 2025.
+>
+> | Referência Doc. Arrecadação | Valor Pago | Valor Utilizado | Data do pagamento | Status | Detalhes |
+> |---|---|---|---|---|---|
+> | Novembro 2025 | 540,00 | 0,00 | 30/12/2025 | Em processamento | (lupa) |
+> | Dezembro 2025 | 64.200,00 | 64.200,00 | 30/12/2025 | Processado | (lupa) |
+> | Simulação Split | 64.200,00 | 64.200,00 | 30/12/2025 | Processado | (lupa) |
 
 <!-- página 24 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
@@ -1114,6 +1342,28 @@ menu próprio de consulta, a ser implantado em fase futura do Piloto.
  
 Página 24
 
+<!-- figura c633145706ec -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Tela: Pagamentos (ordens de pagamento), pagamento processado
+>
+> Caminho "Apuração IBS / Ordens de Pagamento"; botão `Exportar`. Grupo "Dezembro, terça-feira, 30 de dez. 2025". Destaque em vermelho no status "Processado" de Novembro 2025.
+>
+> | Referência Doc. Arrecadação | Valor Pago | Valor Utilizado | Data do pagamento | Status | Detalhes |
+> |---|---|---|---|---|---|
+> | Novembro 2025 | 540,00 | 540,00 | 30/12/2025 | Processado | (lupa) |
+> | Dezembro 2025 | 64.200,00 | 64.200,00 | 30/12/2025 | Processado | (lupa) |
+> | Simulação Split | 64.200,00 | 64.200,00 | 30/12/2025 | Processado | (lupa) |
+
+<!-- figura 6261c7bbdf38 -->
+
+> **[Figura, página 24, descrita em texto a partir da imagem]**
+>
+> Gráfico: Visão geral de Novembro 2025 (etiqueta Realizar Ajustes)
+>
+> Eixo de 100,00 a 600,00. DÉBITO: 540,00 (Extinto). CRÉDITO: sem barra. Legenda: Em aberto, Extinto, Utilizado, Não utilizado.
+
 <!-- página 25 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -1140,6 +1390,34 @@ de apuração:
  
 Página 25
 
+<!-- figura 758840f7ca61 -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Tela: Demonstrativos de Fornecimentos (com crédito para o adquirente)
+>
+> Ambiente de homologação (empresa e CNPJ: dado de exemplo). Menu "Fornecimentos" selecionado. Botões `Exportar` e `Filtrar` (destacado em vermelho). Bloco "JAN/2026" com as colunas: Operação, CNPJ Adquirente, Controle de débitos.
+
+<!-- figura 14bc9f1f302a -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Tela: filtro dos Demonstrativos de Fornecimentos B2B
+>
+> Título "Demostrativos de Fornecimentos B2B" (grafia da tela); botão `Exportar`. Painel "Filtro": "Chave de acesso da nota fiscal", "CNPJ", "Mês *" (`Dezembro`), "Ano *" (`2025`); botões `Limpar filtros` e `Aplicar`.
+
+<!-- figura 7799ee85a700 -->
+
+> **[Figura, página 25, descrita em texto a partir da imagem]**
+>
+> Tela: fornecimentos por adquirente (linha recolhida)
+>
+> Bloco "DEZ/2025":
+>
+> | Notas | CNPJ Adquirente | Controle de débitos |
+> |---|---|---|
+> | [+] | (dado de exemplo) | 0,00 Em aberto; 65.650,00 Extinto |
+
 <!-- página 26 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -1164,6 +1442,48 @@ CONTA CORRENTE DA OPERAÇÃO
 ocorrências associadas à nota fiscal de fornecimento: 
  
 Página 26
+
+<!-- figura 028c04bcf71f -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Tela: fornecimentos por adquirente (linha expandida, notas)
+>
+> Bloco "DEZ/2025": `[-]`, CNPJ Adquirente (dado de exemplo), Controle de débitos: 0,00 Em aberto; 65.650,00 Extinto.
+>
+> | Nro | Série | Data de emissão | Em aberto | Extinto | Detalhes |
+> |---|---|---|---|---|---|
+> | 100699 | 1 | 14/12/2025 | 0,00 | 150,00 | (lupa) |
+> | 100655 | 1 | 12/12/2025 | 0,00 | 500,00 | (lupa) |
+> | 100699 | 1 | 01/12/2025 | 0,00 | 65.000,00 | (lupa) |
+
+<!-- figura 99a34d4a34c3 -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Tela: fornecimentos por adquirente, destaque na coluna "Detalhes"
+>
+> Bloco "DEZ/2025": CNPJ Adquirente (dado de exemplo), 0,00 Em aberto; 65.650,00 Extinto. Coluna "Detalhes" (lupas) destacada em vermelho.
+>
+> | Nro | Série | Data de emissão | Em aberto | Extinto | Detalhes |
+> |---|---|---|---|---|---|
+> | 100699 | 1 | 14/12/2025 | 0,00 | 150,00 | (lupa) |
+> | 100655 | 1 | 12/12/2025 | 0,00 | 500,00 | (lupa) |
+> | 100699 | 1 | 01/12/2025 | 0,00 | 65.000,00 | (lupa) |
+
+<!-- figura cf4a39608d95 -->
+
+> **[Figura, página 26, descrita em texto a partir da imagem]**
+>
+> Tela: Detalhes da Operação (extinção por split payment)
+>
+> "Número da Nota: 4 · Série: 1 · Data de emissão: 14/12/2025".
+>
+> | Nº Nota | Série | Data | Descrição | Débito | Crédito | Saldo Devedor/Credor: Saldo | C/D |
+> |---|---|---|---|---|---|---|---|
+> | 4 | 1 | 14/12/2025 | Fornecimento | 10,00 | 0,00 | 10,00 | D |
+> | 4 | 1 | 12/12/2025 | Split provisionado esperando extinção de débitos (art. 27 LC 214/25) | 0,00 | 0,00 | 10,00 | D |
+> | 4 | 1 | 12/12/2025 | Extinção por split payment (art. 27, III, LC 214/25) | 0,00 | 10,00 | 0,00 | |
 
 <!-- página 27 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
@@ -1453,6 +1773,14 @@ da nota fiscal que deseja consultar:
  
 Página 29
 
+<!-- figura 37dd4c72afee -->
+
+> **[Figura, página 29, descrita em texto a partir da imagem]**
+>
+> Tela: Demonstrativos de Fornecimentos (sem crédito para o adquirente)
+>
+> Ambiente de homologação (empresa e CNPJ: dado de exemplo). Menu "Fornecimentos" selecionado. Botões `Exportar` e `Filtrar` (destacado em vermelho). Bloco "JAN/2026" com as colunas: Operação, (UF) Município, Controle de débitos.
+
 <!-- página 30 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -1481,6 +1809,53 @@ CONTA CORRENTE (CC) DA OPERAÇÃO:
  
  
 Página 30
+
+<!-- figura b7b385e7b44c -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: filtro de fornecimentos
+>
+> Painel "Filtro": "Chave de acesso da nota fiscal", "Mês *" (`Dezembro`), "Ano *" (`2025`); botões `Limpar filtros` e `Aplicar`.
+
+<!-- figura e4bfb475007b -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: fornecimentos por município
+>
+> Bloco "NOV/2025" (linhas recolhidas com [+]):
+>
+> | Notas | (UF) Município | Em aberto | Extinto |
+> |---|---|---|---|
+> | [+] | (RS) Nova Hartz | 0,21 | 0,00 |
+> | [+] | (RS) Novo Hamburgo | 0,41 | 0,00 |
+> | [+] | (RS) Santa Rosa | 0,00 | 0,00 |
+> | [+] | (RS) Sapucaia do Sul | 0,26 | 0,00 |
+
+<!-- figura e8786a0f1078 -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: notas de um município (fornecimentos sem crédito)
+>
+> Linha "[-] (RS) Novo Hamburgo": 0,41 Em aberto; 0,00 Extinto.
+>
+> | Nro | Série | Data de emissão | Em aberto | Extinto | Detalhes |
+> |---|---|---|---|---|---|
+> | 590028 | 30 | 14/11/2025 | `Simular Split` 0,41 | 0,00 | (lupa) |
+
+<!-- figura 5fcf646f64bb -->
+
+> **[Figura, página 30, descrita em texto a partir da imagem]**
+>
+> Tela: notas de um município, destaque em "Detalhes"
+>
+> Linha "[-] (RS) Novo Hamburgo": 0,41 Em aberto; 0,00 Extinto. Coluna "Detalhes" destacada em vermelho.
+>
+> | Nro | Série | Data de emissão | Em aberto | Extinto | Detalhes |
+> |---|---|---|---|---|---|
+> | 590028 | 30 | 14/11/2025 | `Simular Split` 0,41 | 0,00 | (lupa) |
 
 <!-- página 31 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
@@ -1511,6 +1886,55 @@ PROCESSADO:
  
 Página 31
 
+<!-- figura ca0bbfa089d4 -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Tela: Detalhes da Operação (fornecimento em aberto)
+>
+> "Número da Nota: 590028 · Série: 30 · Data de emissão: 14/11/2025". Botão `Fechar`.
+>
+> | Nº Nota | Série | Data | Descrição | Débito | Crédito | Saldo Devedor/Credor: Saldo | C/D |
+> |---|---|---|---|---|---|---|---|
+> | 590028 | 30 | 14/11/2025 | Fornecimento | 0,41 | 0,00 | 0,41 | D |
+
+<!-- figura 33f141833014 -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Tela: botão "Simular Split" na nota
+>
+> | Nro | Série | Data de emissão | Em aberto | Extinto | Detalhes |
+> |---|---|---|---|---|---|
+> | 590028 | 30 | 14/11/2025 | `Simular Split` 0,41 | 0,00 | (lupa) |
+>
+> `Simular Split` destacado em vermelho.
+
+<!-- figura c275f3731062 -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Tela: Pagamentos, simulação de split em processamento
+>
+> Caminho "Apuração IBS / Pagamentos"; botão `Exportar`. A linha de janeiro está destacada em vermelho.
+>
+> | Grupo | Referência Doc. Arrecadação | Valor Pago | Valor Utilizado | Data do pagamento | Status |
+> |---|---|---|---|---|---|
+> | Janeiro (sábado, 3 de jan. 2026) | Simulação Split | 0,41 | 0,00 | 03/01/2026 | Em processamento |
+> | Dezembro (sexta-feira, 12 de dez. 2025) | Simulação Split | 10,00 | 10,00 | 12/12/2025 | Processado |
+
+<!-- figura 139c64807249 -->
+
+> **[Figura, página 31, descrita em texto a partir da imagem]**
+>
+> Tela: Pagamentos, simulação de split processada
+>
+> "Janeiro, sábado, 3 de jan. 2026". Status "Processado" destacado em vermelho.
+>
+> | Referência Doc. Arrecadação | Valor Pago | Valor Utilizado | Data do pagamento | Status | Detalhes |
+> |---|---|---|---|---|---|
+> | Simulação Split | 0,41 | 0,41 | 03/01/2026 | Processado | (lupa) |
+
 <!-- página 32 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -1539,6 +1963,40 @@ agrupados por fornecedor:
  
  
 Página 32
+
+<!-- figura 7fb5034fd0d8 -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Tela: Demonstrativos de Aquisições
+>
+> Título "Demostrativos de Aquisições" (grafia da tela); ambiente de homologação (empresa e CNPJ: dado de exemplo). Menu "Aquisições" selecionado. Botões `Exportar` e `Filtrar` (destacado em vermelho).
+>
+> Bloco "DEZ/2025":
+>
+> | Notas | CNPJ Fornecedor | Controle de créditos |
+> |---|---|---|
+> | [+] | (dado de exemplo) | 0,00 A apropriar; 950,00 Não Utilizado; 0,00 Utilizado |
+
+<!-- figura cd1591ab59d8 -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Tela: filtro de aquisições
+>
+> Painel "Filtro": "Chave de acesso da nota fiscal", "CNPJ", "Mês *" (`Dezembro`), "Ano *" (`2025`); botões `Limpar filtros` e `Aplicar`.
+
+<!-- figura d7895f8124d2 -->
+
+> **[Figura, página 32, descrita em texto a partir da imagem]**
+>
+> Tela: aquisições por fornecedor (linha recolhida)
+>
+> Bloco "DEZ/2025":
+>
+> | Notas | CNPJ Fornecedor | Controle de créditos |
+> |---|---|---|
+> | [+] | (dado de exemplo) | 0,00 A apropriar; 950,00 Não Utilizado; 0,00 Utilizado |
 
 <!-- página 33 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
@@ -1570,6 +2028,33 @@ crédito da aquisição referente ao documento fiscal consultado:
  
 Página 33
 
+<!-- figura a1cec6d4d00e -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Tela: aquisições por fornecedor (linha expandida)
+>
+> Bloco "DEZ/2025": `[-]`, CNPJ Fornecedor (dado de exemplo); 0,00 A apropriar; 360,00 Não Utilizado; 800,00 Utilizado.
+>
+> | Nro | Série | Data de emissão | A apropriar | Apropriado: Utilizado | Apropriado: Não utilizado | Detalhes |
+> |---|---|---|---|---|---|---|
+> | 103302 | 1 | 11/12/2025 | 0,00 | 320,00 | 360,00 | (lupa) |
+> | 108802 | 1 | 11/12/2025 | 0,00 | 480,00 | 0,00 | (lupa) |
+
+<!-- figura b89cc9760b04 -->
+
+> **[Figura, página 33, descrita em texto a partir da imagem]**
+>
+> Tela: aquisições por fornecedor, destaque na coluna "Detalhes"
+>
+> Bloco "DEZ/2025": CNPJ Fornecedor (dado de exemplo); 0,00 A apropriar; 65.000,00 Não Utilizado; 650,00 Utilizado. Coluna "Detalhes" destacada em vermelho.
+>
+> | Nro | Série | Data de emissão | A apropriar | Apropriado: Utilizado | Apropriado: Não utilizado | Detalhes |
+> |---|---|---|---|---|---|---|
+> | 100655 | 1 | 12/12/2025 | 0,00 | 500,00 | 0,00 | (lupa) |
+> | 100699 | 1 | 14/12/2025 | 0,00 | 150,00 | 0,00 | (lupa) |
+> | 100699 | 1 | 01/12/2025 | 0,00 | 0,00 | 65.000,00 | (lupa) |
+
 <!-- página 34 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -1594,6 +2079,46 @@ PROCESSADO:
  
 Página 34
 
+<!-- figura 5c0a46325564 -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Detalhes da Nota (uso dos créditos)
+>
+> "Número da Nota: 100655 · Série: 1 · Data de emissão: 12/12/2025". "Saldo Inicial: R$ 500,00 · Saldo não utilizado: R$ 0,00". Botão `Fechar`.
+>
+> "Uso dos créditos":
+>
+> | Adquirente | Nro | Serie | Data de emissão | Valor |
+> |---|---|---|---|---|
+> | (dado de exemplo) | 103302 | 1 | 11/12/2025 | 500,00 |
+
+<!-- figura 09de00a1105a -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: aquisição com crédito a apropriar e botão "Pagar" (recolhimento pelo adquirente)
+>
+> Bloco "DEZ/2025": CNPJ Fornecedor (dado de exemplo); 600,00 A apropriar; 0,00 Não Utilizado; 0,00 Utilizado.
+>
+> | Nro | Série | Data de emissão | A apropriar | Apropriado: Utilizado | Apropriado: Não utilizado | Detalhes |
+> |---|---|---|---|---|---|---|
+> | 105 | 1 | 28/12/2025 | `Pagar` 600,00 (parte coberta pelo destaque) | 0,00 | 0,00 | (lupa) |
+>
+> `Pagar` destacado em vermelho.
+
+<!-- figura 03aa5b66016e -->
+
+> **[Figura, página 34, descrita em texto a partir da imagem]**
+>
+> Tela: Pagamentos, recolhimento pelo adquirente (em processamento)
+>
+> "Dezembro, terça-feira, 30 de dez. 2025"; botão `Exportar`. Destaque em vermelho na linha inteira.
+>
+> | Referência Doc. Arrecadação | Valor Pago | Valor Utilizado | Data do pagamento | Status | Detalhes |
+> |---|---|---|---|---|---|
+> | Recolhimento Pelo Adquirente | 600,00 | 0,00 | 30/12/2025 | Em processamento | (lupa) |
+
 <!-- página 35 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -1615,6 +2140,52 @@ Depois da simulação do RAD:
  
  
 Página 35
+
+<!-- figura b6486fa1bdd7 -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Tela: Pagamentos, recolhimento pelo adquirente (processado)
+>
+> "Dezembro, terça-feira, 30 de dez. 2025"; botão `Exportar`. Destaque em vermelho no status "Processado".
+>
+> | Referência Doc. Arrecadação | Valor Pago | Valor Utilizado | Data do pagamento | Status | Detalhes |
+> |---|---|---|---|---|---|
+> | Recolhimento Pelo Adquirente | 600,00 | 600,00 | 30/12/2025 | Processado | (lupa) |
+
+<!-- figura 641cefdb97e6 -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Tela: débito em aberto antes do pagamento (lista e gráfico)
+>
+> Bloco "DEZ/2025": CNPJ Adquirente (dado de exemplo); 600,00 Em aberto; 0,00 Extinto.
+>
+> | Nro | Série | Data de emissão | Em aberto | Extinto | Detalhes |
+> |---|---|---|---|---|---|
+> | 105 | 1 | 28/12/2025 | `Simular Split` 600,00 | 0,00 | (lupa) |
+>
+> Abaixo, gráfico "Dezembro 2025 (`Em apuração`) – Visão geral", eixo de 200,00 a 800,00: DÉBITO 600,00 (Em aberto); CRÉDITO sem barra. Legenda: Em aberto, Extinto, Utilizado, Não utilizado.
+
+<!-- figura 36207ceececa -->
+
+> **[Figura, página 35, descrita em texto a partir da imagem]**
+>
+> Tela: débito extinto depois do pagamento
+>
+> Bloco "DEZ/2025": CNPJ Adquirente (dado de exemplo); 0,00 Em aberto; 600,00 Extinto.
+>
+> | Nro | Série | Data de emissão | Em aberto | Extinto | Detalhes |
+> |---|---|---|---|---|---|
+> | 105 | 1 | 28/12/2025 | 0,00 | 600,00 | (lupa) |
+
+<!-- figura a5dcdcfeb3ff -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Gráfico: Visão geral de Dezembro 2025 (Em apuração), débito extinto
+>
+> Eixo de 200,00 a 800,00. DÉBITO: 600,00 (Extinto). CRÉDITO: sem barra. Legenda: Em aberto, Extinto, Utilizado, Não utilizado.
 
 <!-- página 36 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
@@ -1644,6 +2215,22 @@ funcional.
  
 Página 36
 
+<!-- figura 6378e016feaf -->
+
+> **[Figura, página 36, descrita em texto a partir da imagem]**
+>
+> Tela: Splits e RADs Transferidos
+>
+> Empresa e CNPJ no topo: dado de exemplo. Menu "Splits e RADs Transferidos" selecionado. Título "Splits e RADs Transferidos", "Visualize os splits e RADs transferidos por período de apuração."; listas `Janeiro` e `2026`, botão `Buscar`, botão `Exportar`.
+>
+> Bloco "JAN/2026":
+>
+> | Data | Por excesso | Por devolução |
+> |---|---|---|
+> | 01/01/2026 | 0,00 | 0,00 |
+> | 02/01/2026 | 0,00 | 0,00 |
+> | 03/01/2026 | 0,00 | 0,00 |
+
 <!-- página 37 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00 
@@ -1670,6 +2257,23 @@ simulação dessa modalidade de extinção.
  
  
 Página 37
+
+<!-- figura 40544534ae3a -->
+
+> **[Figura, página 37, descrita em texto a partir da imagem]**
+>
+> Tela: Pagamentos, todos processados
+>
+> Botão `Exportar`. Colunas: Referência Doc. Arrecadação, Valor Pago, Valor Utilizado, Data do pagamento, Status, Detalhes (lupa). São dois recortes empilhados.
+>
+> | Grupo | Referência Doc. Arrecadação | Valor Pago | Valor Utilizado | Data do pagamento | Status |
+> |---|---|---|---|---|---|
+> | Dezembro, terça-feira, 30 de dez. 2025 | Novembro 2025 | 540,00 | 540,00 | 30/12/2025 | Processado |
+> | Dezembro, terça-feira, 30 de dez. 2025 | Dezembro 2025 | 64.200,00 | 64.200,00 | 30/12/2025 | Processado |
+> | Dezembro, terça-feira, 30 de dez. 2025 | Simulação Split | 64.200,00 | 64.200,00 | 30/12/2025 | Processado |
+> | sábado, 27 de dez. 2025 | Simulação Split | 500,00 | 500,00 | 27/12/2025 | Processado |
+> | sábado, 27 de dez. 2025 | Dezembro 2025 | 150,00 | 150,00 | 27/12/2025 | Processado |
+> | (2º recorte) Dezembro, terça-feira, 30 de dez. 2025 | Recolhimento Pelo Adquirente | 600,00 | 600,00 | 30/12/2025 | Processado |
 
 <!-- página 38 -->
 Cartilha Orientativa da Apuração do IBS - Volume 2 - Versão 1.00

@@ -114,6 +114,21 @@ IPI
 ICMS
 ISS
 
+<!-- figura 0b2993343011 -->
+
+> **[Figura, página 5, descrita em texto a partir da imagem]**
+>
+> Tabela: Atuais tributos sobre o consumo
+>
+> Cada moeda traz a sigla do tributo e, ao lado, quem cobra e sobre o quê:
+>
+> | Tributo | Descrição |
+> |---|---|
+> | PIS e COFINS (na mesma moeda) | contribuições cobradas pela União sobre o faturamento das empresas. |
+> | IPI | imposto cobrado pela União sobre produtos industrializados. |
+> | ICMS | imposto cobrado pelos Estados sobre a venda de mercadorias e sobre a prestação de serviços de transporte intermunicipal e interestadual e de comunicação. |
+> | ISS | imposto cobrado pelos Municípios sobre a prestação de serviços. |
+
 <!-- página 6 -->
 Mudanças Promovidas 
 pela Reforma
@@ -137,6 +152,23 @@ PIS
 COFINS
 ICMS
 ISS
+
+<!-- figura eed9c820897e -->
+
+> **[Figura, página 6, descrita em texto a partir da imagem]**
+>
+> Diagrama: Mudanças promovidas pela reforma
+>
+> "Com a Reforma ocorrerá o seguinte:"
+>
+> 1. **Tributos que saem.** Três moedas, PIS/COFINS, ICMS e ISS, riscadas por uma linha vermelha: "vão ser EXTINTOS e o IPI terá suas alíquotas zeradas". O IPI não aparece entre as moedas riscadas.
+> 2. **"Vão ser criados 3 novos tributos:"** Cada saco de dinheiro traz a sigla e, ao lado, a descrição:
+>
+> | Novo tributo | Descrição |
+> |---|---|
+> | CBS | Contribuição sobre Bens e Serviços, cobrada pela União. |
+> | IBS | Imposto sobre Bens e Serviços, cobrado pelos Estados e Municípios. |
+> | Imposto Seletivo | Imposto Seletivo cobrado pela União apenas sobre a produção, a extração, a comercialização ou a importação de bens e serviços prejudiciais à saúde ou ao meio ambiente (ex. bebidas alcoólicas, cigarros, entre outros). |
 
 <!-- página 7 -->
 O IPI e a Zona Franca 
@@ -227,6 +259,22 @@ tributos cobrados da indústria para abater do valor do imposto que será devido
 ela (loja) quando fizer uma venda para seus clientes (consumidores).
 ABERTO
 
+<!-- figura 611ab9628f88 -->
+
+> **[Figura, página 9, descrita em texto a partir da imagem]**
+>
+> Exemplo: não cumulatividade de IBS+CBS na cadeia indústria → loja → consumidor
+>
+> Indústria → loja → consumidor final.
+>
+> | | Indústria | Loja |
+> |---|---|---|
+> | Produto no valor de | R$ 1.000,00 | R$ 1.600,00 |
+> | Alíquota de CBS+IBS | 25% | 25% |
+> | IBS+CBS sobre a operação | R$ 250,00 | R$ 400,00 |
+> | Crédito gerado na op. anterior | | R$ 250,00 |
+> | Valor total a pagar de IBS+CBS | | R$ 400,00 - R$ 250,00 = R$ 150,00 |
+
 <!-- página 10 -->
 Características do 
 IBS e da CBS
@@ -241,6 +289,20 @@ de evitar a guerra fiscal, ao determinar que os benefícios e incentivos somente
 poderão estar relacionados às situações previstas na Constituição, evita-se a 
 criação de inúmeras regras diferenciadas, que tornariam a legislação muito 
 mais complexa, contrariando o princípio da simplicidade.
+
+<!-- figura e2af11685a73 -->
+
+> **[Figura, página 11, descrita em texto a partir da imagem]**
+>
+> Texto: página "Split payment"
+>
+> # Split payment
+>
+> Split payment é o termo utilizado para designar as situações em que os prestadores de serviços de pagamentos eletrônicos (bancos, operadoras de cartão de crédito, entre outros) serão responsáveis por segregar e recolher os valores do IBS e da CBS incidentes na operação. Essa segregação vai ocorrer no momento da liquidação financeira da operação. Para ilustrar a situação, apontamos o seguinte exemplo:
+>
+> Um consumidor adquire uma mercadoria, no valor de R$ 100,00, junto a uma loja. A alíquota do IBS/CBS incidente nessa operação corresponde a 25%. Nesse caso, a quantia de IBS/CBS a pagar corresponde a R$ 25,00. Assim, o valor total a ser pago pelo consumidor corresponde a R$ 125,00. Caso o consumidor faça o pagamento via boleto bancário, pix ou cartão, no momento em que efetuar o pagamento desses R$ 125,00, a instituição financeira vai separar o valor de R$ 100,00 para entregar ao lojista e o valor de R$ 25,00, para entregar ao Fisco.
+>
+> Desenho: a loja (centro) com duas setas: R$ 100,00 (para o lado do cartão) e R$ 25,00 (para o lado do órgão público).
 
 <!-- página 11 -->
 Split payment
@@ -338,6 +400,21 @@ ICMS e ISS sofrerão, ano a ano, redução gradual das suas alíquotas.
  IBS terá aumento gradual, na mesma proporção da redução do ICMS 
 e do ISS.
 2033
+
+<!-- figura 8732a1c24148 -->
+
+> **[Figura, página 13, descrita em texto a partir da imagem]**
+>
+> Diagrama: Linha do tempo da reforma (2026 a 2033)
+>
+> Quatro faixas de cima para baixo. O ano de 2028 não aparece na figura.
+>
+> | Ano | O que acontece |
+> |---|---|
+> | 2026 | IBS será cobrado a uma alíquota de 0,1%<br>CBS será cobrada a uma alíquota de 0,9%<br>PIS/COFINS terão suas alíquotas reduzidas em 1% |
+> | 2027 | PIS/COFINS serão extintos<br>IBS continuará sendo cobrado a uma alíquota de 0,1%<br>CBS será instituída plenamente e cobrada pela alíquota prevista em lei (com redução de 0,1% para compensar a cobrança do IBS)<br>IPI terá suas alíquotas reduzidas a zero (exceto para produtos industrializados de concorrentes àqueles produzidos na Zona Franca de Manaus). |
+> | 2029 a 2032 | ICMS e ISS sofrerão, ano a ano, redução gradual das suas alíquotas.<br>IBS terá aumento gradual, na mesma proporção da redução do ICMS e do ISS. |
+> | 2033 | ICMS e ISS serão extintos.<br>IBS será cobrado plenamente |
 
 <!-- página 14 -->
 Já foi dito, anteriormente, que a receita do IBS pertencerá aos Estados e 

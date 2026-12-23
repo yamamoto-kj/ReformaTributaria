@@ -62,6 +62,15 @@ O princípio da neutralidade se materializa, por sua vez, a partir da aplicaçã
 trazidas pela reforma tributária, entre as quais podemos citar, exemplificativamente, as 
 seguintes:
 
+<!-- figura 5847815b35b0 -->
+
+> **[Figura, página 2, descrita em texto a partir da imagem]**
+>
+> Diagrama: duas cadeias de fornecimento (não cumulatividade)
+>
+> - Cadeia 1: árvores (matéria-prima) → Fábrica de pneus → Fábrica de veículos.
+> - Cadeia 2: Loja de pneus → Fábrica de veículos.
+
 <!-- página 2 -->
 Não cumulatividade plena: o IBS devido pelo contribuinte será compensado com o montante cobrado 
 sobre todas as operações nas quais seja adquirente de bem material ou imaterial, inclusive direito, 

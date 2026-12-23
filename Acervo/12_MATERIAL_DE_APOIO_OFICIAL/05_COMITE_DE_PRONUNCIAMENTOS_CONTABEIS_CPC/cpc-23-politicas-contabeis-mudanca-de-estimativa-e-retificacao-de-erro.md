@@ -24,71 +24,37 @@ palavras_chave:
 
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
-PRONUNCIAMENTO TÉCNICO CPC 23 POLÍTICAS CONTÁBEIS, MUDANÇA DE ESTIMATIVA E RETIFICAÇÃO DE ERRO Correlação às Normas Internacionais de Contabilidade – IAS 8 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
+PRONUNCIAMENTO TÉCNICO CPC 23
+
+POLÍTICAS CONTÁBEIS, MUDANÇA DE ESTIMATIVA E RETIFICAÇÃO DE ERRO
+
+Correlação às Normas Internacionais de Contabilidade – IAS 8 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
 
-Sumário
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 – 2 |
+| ALCANCE | 3 – 4 |
+| DEFINIÇÕES | 5 – 6 |
+| POLÍTICAS CONTÁBEIS | 7 – 31 |
+| Seleção e aplicação de políticas contábeis | 7 – 12 |
+| Uniformidade de políticas contábeis | 13 |
+| Mudança nas políticas contábeis | 14 – 31 |
+| Aplicação de mudanças de políticas contábeis | 19 – 27 |
+| Aplicação retrospectiva | 22 |
+| Limitação à aplicação retrospectiva | 23 – 27 |
+| Divulgação | 28 – 31 |
+| MUDANÇA NAS ESTIMATIVAS CONTÁBEIS | 32 – 40 |
+| Divulgação | 39 – 40 |
+| RETIFICAÇÃO DE ERRO | 41 – 49 |
+| Limitação à reapresentação retrospectiva | 43 – 48 |
+| Divulgação de erro de período anterior | 49 |
+| IMPRATICABILIDADE DA APLICAÇÃO E DA REAPRESENTAÇÃO RETROSPECTIVAS | 50 – 53 |
 
-Item
+Objetivo
 
-OBJETIVO
-
-1–2
-
-ALCANCE
-
-3–4
-
-DEFINIÇÕES
-
-5–6
-
-POLÍTICAS CONTÁBEIS
-
-7 – 31
-
-Seleção e aplicação de políticas contábeis
-
-7 – 12
-
-Uniformidade de políticas contábeis Mudança nas políticas contábeis Aplicação de mudanças de políticas contábeis Aplicação retrospectiva
-
-13 14 – 31 19 – 27 22
-
-Limitação à aplicação retrospectiva
-
-23 – 27
-
-Divulgação
-
-28 – 31
-
-MUDANÇA NAS ESTIMATIVAS CONTÁBEIS
-
-32 – 40
-
-Divulgação
-
-39 – 40
-
-RETIFICAÇÃO DE ERRO
-
-41 – 49
-
-Limitação à reapresentação retrospectiva
-
-43 – 48
-
-Divulgação de erro de período anterior
-
-49
-
-IMPRATICABILIDADE DA APLICAÇÃO E DA REAPRESENTAÇÃO RETROSPECTIVAS
-
-50 – 53
-
-Objetivo CPC_23_rev 20
+CPC_23_rev 20
 
 1.
 
