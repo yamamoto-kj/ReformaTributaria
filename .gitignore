@@ -3,3 +3,6 @@ __pycache__/
 # clones dos repositórios públicos da Receita (github.com/ReceitaFederal/calculadora-rtc-*)
 Calculadora/
 .download.tmp*
+# ficam só no computador
+claude/
+CLAUDE.md
