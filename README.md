@@ -90,7 +90,7 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 18/12 | Atos Conjuntos 19 a 23: base na importação, créditos na incorporação e no loteamento, redutor de ajuste, alíquota zero no automóvel de PCD e TEA, base dos seguros | AC 19 a 23 |
 | 21/12 | STF homologa o acordo que adia a cobrança para 01/03/2027 (falta o Plenário) | ADIs 8.053 e 8.071 |
 | 22/12 | AC 24 a 27: suspensão na exportação, valor de referência de imóveis, nafta petroquímica e novo adiamento de documentos para 01/03/2027 | AC 24 a 27 |
-| 22/12 | Simples: Anexo V refeito, 1ª faixa provisória para quem entra em 2027, ajuste das apurações assistidas | CGSN 199 |
+| 22/12 | Simples: Anexo V refeito, 1ª faixa provisória para quem sai do Simei ou tem a opção pendente efetivada em 2027, ajuste das apurações assistidas | CGSN 199 |
 | 23 e 24/12 | Preço final ao consumidor na NF-e, na NFC-e e no CT-e; cClassTrib v1.80; alíquota da CBS e redutor de compras governamentais de 2027 | NT 2026.012; NT CT-e 2027.001; IT 2025.002, 2026.002 e 2026.005 |
 | 24/12 | Comunicado conjunto sobre o período de 01/01 a 28/02/2027 | RFB e CGIBS |
 
