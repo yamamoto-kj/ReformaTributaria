@@ -93,6 +93,8 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 22/12 | Simples: Anexo V refeito, 1ª faixa provisória para quem sai do Simei ou tem a opção pendente efetivada em 2027, ajuste das apurações assistidas | CGSN 199 |
 | 23 e 24/12 | Preço final ao consumidor na NF-e, na NFC-e e no CT-e; cClassTrib v1.80; alíquota da CBS e redutor de compras governamentais de 2027 | NT 2026.012; NT CT-e 2027.001; IT 2025.002, 2026.002 e 2026.005 |
 | 24/12 | Comunicado conjunto sobre o período de 01/01 a 28/02/2027 | RFB e CGIBS |
+| 24/12 | NF-e e NFC-e ajustadas ao adiamento: até 28/02/2027 aceitam as alíquotas de 2026 e as de 2027 (IBS da UF 0,1 ou 0,05; do município 0 ou 0,05; CBS 0,9 ou 10,40), sem IBS e CBS no valor a pagar; o comunicado de 24/12 orienta usar as de 2027 desde 01/01 | NT 2025.002 v1.62 |
+| 24/12 | Crédito de CBS na devolução (evento 211122, em produção em 18/01/2027): o art. 379 da LC ainda traz 01/01/2027 no texto; depois que o STF homologou o adiamento, em 21/12, a nota passou a tratar de bens devolvidos a partir de 01/03/2027, de vendas anteriores a essa data. A nota não diz o motivo da troca, e falta o referendo do Plenário (ver "Pontos em aberto") | NT 2026.011 v1.01; ADIs 8.053 e 8.071 |
 
 ### 2027: CBS e Imposto Seletivo passam a valer
 
@@ -118,6 +120,7 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | **02/02 (01/03 pela decisão do STF)** | **Imposto Seletivo passa a produzir efeitos (NF-e e NFC-e: campos em teste desde 25/01)** | Lei 15.588 art. 40, III; NT 2026.013 |
 | 15/02 | DeRE: 1ª entrega dos eventos D-1121 e D-2102 | AC 7 |
 | 01/03 | Obrigatórios: NFS-e de plataformas digitais e subitens 1.03/1.05/1.09/16.01, NFS-e de bens imateriais, condomínio, locação, cessão e arrendamento, BP-e aéreo e metropolitano, NF-e ABI, todos os documentos do Simples sem regime regular | AC 7 e 27 |
+| 01/03 | NF-e e NFC-e: só as alíquotas de 2027; regras da CBS na tributação monofásica (UB95a-20 e UB100-10) em produção | NT 2025.002 v1.62 |
 | 01/03 | CT-e: preço final do serviço (campos novos) em produção; fim das alíquotas de 2026 e do vTotDFe sem IBS e CBS, aceitos até 28/02 | NT CT-e 2027.001 |
 | 01/03 | Novas alíquotas de CBS sobre combustíveis | Portaria MF 3.543 |
 | 15/03 | NF-e e NFC-e: preço final ao consumidor em produção, ainda facultativo (teste em 25/01) | NT 2026.012 |
@@ -178,7 +181,7 @@ Fontes: ADCT art. 128; EC arts. 12 e 13; LC art. 233. Valores dos fundos corrigi
 
 ### Pontos em aberto
 
-- **Adiamento para 01/03/2027:** falta o julgamento no Plenário presencial do STF. O comunicado de 24/12 não é norma e promete os ajustes "nos próximos dias". Sem ato novo, não se sabe como ficam o Ato Conjunto 15, o estoque de abertura de 31/12 e a IN RFB 2.356. Nas notas técnicas, só a do CT-e (2027.001) já trata de janeiro e fevereiro; a da NF-e e da NFC-e ainda não.
+- **Adiamento para 01/03/2027:** falta o julgamento no Plenário presencial do STF. O comunicado de 24/12 não é norma e promete os ajustes "nos próximos dias". Sem ato novo, não se sabe como ficam o Ato Conjunto 15, o estoque de abertura de 31/12 e a IN RFB 2.356. Nas notas técnicas, a da NF-e e da NFC-e (2025.002 v1.62) e a do CT-e (2027.001) já tratam de janeiro e fevereiro. Uma dúvida fica na NF-e: a nota diz que o IBS e a CBS não compõem o valor a pagar até 28/02, mas a regra do valor do item (VB01-10, ainda sem data para valer) só dispensa a soma em 2025 e 2026. Como a regra ainda não está em produção, ela não rejeita nota hoje.
 - **MP 1.399/2026:** a Lei 15.588 trata do mesmo Imposto Seletivo; não há no texto revogação nem conversão expressa da MP, que segue em tramitação, com prazo até 12/02/2027.
 - **LC 214 compilada:** em 22/12/2026, o próprio Planalto ainda não tinha incorporado a LC 242. Leia junto o art. 3º dela, que muda os arts. 10-A, 12, 80, 170, 170-A, 283, 284 e 287.
 - **Constituição compilada:** a EC 143 foi aplicada só na parte tributária; o arquivo indica os demais artigos alterados.
@@ -489,7 +492,7 @@ O repositório guarda o `.md`. Os originais não são versionados, salvo os das 
 
 ## Figuras, fórmulas e tabelas
 
-O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.172 figuras descritas; as 913 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
+O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.172 figuras descritas; as 914 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
 
 As tabelas que a conversão antiga tinha desmanchado em linhas soltas foram refeitas a partir do PDF.
 
