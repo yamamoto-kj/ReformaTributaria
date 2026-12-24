@@ -128,7 +128,7 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 31/03 | Fim da habilitação provisória das comerciais exportadoras com OEA | AC 24 |
 | 05/04 | NFC-e: mudanças do Ajuste Sinief 43/2026 | Ajuste 43/2026 |
 | **05/04** | **NF-e e NFC-e: preço final ao consumidor obrigatório em produção (teste em 15/03)** | NT 2026.012 |
-| 05/04 | Simples: PGDAS-D passa a exigir a autenticação gov.br | CGSN 199 |
+| 05/04 | Simples: passa a ser exigida a autenticação gov.br (nível ouro ou prata) | CGSN 199, art. 144-J; CGSN 140, art. 2º, VI |
 | 05/05 | NF-e: demais mudanças do Ajuste Sinief 41/2026 | Ajuste 41/2026 |
 | 31/05 | Executivo envia o projeto das alíquotas do IS de 2028 | Lei 15.588 art. 31 |
 | 30/06 | Fim da dispensa de habilitação à suspensão de CBS/IBS no drawback | AC 17 |
