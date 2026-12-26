@@ -1201,7 +1201,6 @@ aplicativo do contribuinte;
 
 Página 21 / 82
 
-> **Riscado no original (texto retirado nesta versão):** Secretaria de Fazenda Estadual
 
 <!-- página 22 -->
 

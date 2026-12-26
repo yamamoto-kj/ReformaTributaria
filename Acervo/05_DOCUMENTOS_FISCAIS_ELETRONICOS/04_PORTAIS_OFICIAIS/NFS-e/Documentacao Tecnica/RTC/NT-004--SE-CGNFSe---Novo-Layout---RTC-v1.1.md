@@ -30,7 +30,7 @@ Sumário
 
 2.1.1 Grupo de Informações Relativas ao Destinatário ........................................................................ 7
 
-2.1.2 (REMOVIDO)Grupo de Informações Relati~~vas ao Adquirente~~ ................................................... 8
+2.1.2 (REMOVIDO)~~Grupo de Informações Relativas ao Adquirente~~ ................................................... 8
 
 2.1.2 Grupo de Informações de Operações Relacionadas a Bens Imóveis, Exceto Obras .................... 9
 
@@ -328,14 +328,14 @@ NFSe/infNFSe/DPS/infDPS/IBSCBS/
 |  |  |  |  |  |  | (tomador=adquirente≠destinatário); |
 |  |  |  |  |  |  | ~~2 - O adquirente e o destinatário são a mesma pessoa, mas~~ |
 |  |  |  |  |  |  | ~~diferente do tomador de serviços; (tomador ≠ adquirente =~~ |
-|  |  |  |  |  |  | destinatário) |
+|  |  |  |  |  |  | ~~destinatário)~~ |
 |  |  |  |  |  |  | ~~3 - O tomador e o destinatário são a mesma pessoa, diferente~~ |
 |  |  |  |  |  |  | ~~do adquirente; (tomador = destinatário ≠ adquirente)~~ |
 |  |  |  |  |  |  | ~~4 - O tomador, o adquirente e o destinatário são pessoas~~ |
 |  |  |  |  |  |  | ~~distintas que devem ser identificadas. (tomador ≠ adquirente ≠~~ |
-|  |  |  |  |  |  | destinatário) |
+|  |  |  |  |  |  | ~~destinatário)~~ |
 
-NFSe/infNFSe/DPS/infDPS/IBSCBS/
+~~NFSe/infNFSe/DPS/infDPS/IBSCBS/~~
 
 NFSe/infNFSe/DPS/infDPS/IBSCBS/
 
@@ -429,30 +429,30 @@ O Tomador/Adquirente pode ser também o próprio destinatário. O Destinatário 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | end | G | - | 0-1 | - |  |  |  |
 |  |  |  |  |  |  |  | ~~Grupo de informações do endereço do adquirente do~~ |  |
-|  |  |  |  |  |  |  | serviço. |  |
+|  |  |  |  |  |  |  | ~~serviço.~~ |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | endNac | CG | - | 1-1 | - |  | ~~Grupo de informações do endereço nacional.~~ |  |
 | ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/~~ | cMun | E | N | 1-1 | 7 |  | ~~Código do município do endereço do adquirente do~~ |  |
-|  |  |  |  |  |  |  | serviço. |  |
+|  |  |  |  |  |  |  | ~~serviço.~~ |  |
 |  |  |  |  |  |  |  | ~~(Tabela do IBGE)~~ |  |
 | ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/~~ | CEP | E | C | 1-1 | 8 |  | ~~Código numérico do Endereçamento Postal nacional~~ |  |
 |  |  |  |  |  |  |  | (CEP) |  |
 |  |  |  |  |  |  |  | do endereço do adquirente do serviço. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | endExt | CG | - | 1-1 | - |  | ~~Grupo de informações do endereço no exterior.~~ |  |
 | ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | cPais | E | C | 1-1 | 2 |  | ~~Código do país do endereço do adquirente do~~ |  |
-|  |  |  |  |  |  |  | serviço. |  |
+|  |  |  |  |  |  |  | ~~serviço.~~ |  |
 |  |  |  |  |  |  |  | ~~(Tabela de Países ISO)~~ |  |
-| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | cEndPost | E | C | 1-1 | 1-11 |  | ~~Código alfanumérico do Endereçamento Postal no~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | ~~cEndPost~~ | E | C | 1-1 | 1-11 |  | ~~Código alfanumérico do Endereçamento Postal no~~ |  |
 |  |  |  |  |  |  |  | ~~exterior do adquirente do serviço.~~ |  |
 | ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | xCidade | E | C | 1-1 | 1-60 |  | ~~Nome da cidade no exterior do adquirente do~~ |  |
-|  |  |  |  |  |  |  | serviço. |  |
-| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | xEstProvReg | E | C | 1-1 | 1-60 |  |  |  |
+|  |  |  |  |  |  |  | ~~serviço.~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | ~~xEstProvReg~~ | E | C | 1-1 | 1-60 |  |  |  |
 |  |  |  |  |  |  |  | ~~Estado, província ou região da cidade no exterior do~~ |  |
 |  |  |  |  |  |  |  | adquirente do serviço. |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xLgr | E | C | 1-1 | 1- |  | Tipo e nome do logradouro do endereço do |  |
+| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xLgr | E | C | 1-1 | 1- |  | ~~Tipo e nome do logradouro do endereço do~~ |  |
 |  |  |  |  |  | 255 |  | adquirente do serviço. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | nro | E | C | 1-1 | 1-60 |  |  |  |
 |  |  |  |  |  |  |  | ~~Número no logradouro do endereço do adquirente do~~ |  |
-|  |  |  |  |  |  |  | serviço. |  |
+|  |  |  |  |  |  |  | ~~serviço.~~ |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xCpl | E | C | 0-1 | 1- |  | ~~Complemento do endereço do adquirente do serviço.~~ |  |
 |  |  |  |  |  | 156 |  |  |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xBairro | E | C | 1-1 | 1-60 |  | ~~Bairro do endereço do adquirente do serviço.~~ |  |
@@ -738,11 +738,11 @@ NFSe/infNFSe/IBSCBS/ Código IBGE da localidade de incidência do IBS/CBS (local
 
 NFSe/infNFSe/IBSCBS/ Nome da localidade de incidência do IBS/CBS.
 
-NFSe/infNFSe/IBSCBS/ ~~Descrição do código indicador da operação de fornecimento,~~ ~~conforme tabela “código indicador de operação”~~
+~~NFSe/infNFSe/IBSCBS/~~ ~~Descrição do código indicador da operação de fornecimento,~~ ~~conforme tabela “código indicador de operação”~~
 
-NFSe/infNFSe/IBSCBS/ ~~Descrição do Código de Situação Tributária do IBS/CBS.~~
+~~NFSe/infNFSe/IBSCBS/~~ ~~Descrição do Código de Situação Tributária do IBS/CBS.~~
 
-NFSe/infNFSe/IBSCBS/ ~~Descrição do Código de Classificação Tributária do IBS/CBS~~
+~~NFSe/infNFSe/IBSCBS/~~ ~~Descrição do Código de Classificação Tributária do IBS/CBS~~
 
 NFSe/infNFSe/IBSCBS/ Percentual de redução de aliquota em compra governamental.
 

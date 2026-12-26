@@ -1077,7 +1077,6 @@ definido na documentação do Web Service acessado:
 
 Página 20 / 102
 
-> **Riscado no original (texto retirado nesta versão):** Secretaria de Fazenda Estadual
 
 <!-- página 21 -->
 

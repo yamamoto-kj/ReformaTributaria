@@ -2855,7 +2855,7 @@ Manual de Padrões
 | 238 |  |  | NFC-e emitida ainda não consta na nossa base de dados. Favor volte a consultar em outra hora. |  |  | Regra de negócios da NFC-e |  |  |
 |  | 239 |  |  | A UF da chave de acesso está diferente do código da UF |  |  | Problemas na Chave de Acesso da NFC-e |  |
 | 240 |  |  | NFC-e CANCELADA - Documento cancelado pelo emitente. |  |  | Documento Inválido - Sem Valor Fiscal |  |  |
-|  | 241 |  |  | ~~NFC-e DENEGADA - Emitente não autorizado pelo fisco.~~ |  |  | Documento Inválido - Sem Valor Fiscal |  |
+|  | 241 |  |  | ~~NFC-e DENEGADA - Emitente não autorizado pelo fisco.~~ |  |  | ~~Documento Inválido - Sem Valor Fiscal~~ |  |
 | 242 |  |  | Dia da data de emissão informada é inválido. |  |  | Inconsistência de Informações |  |  |
 | 245 |  |  | Chave de Acesso da NFC-e inválida. |  |  | Problema na Chave de Acesso |  |  |
 | 246 |  |  | A chave de acesso informada não é de uma NFC-e (modelo 65). Verifique o modelo do documento fiscal eletrônico (DF-e). |  |  | Problema na Chave de Acesso |  |  |

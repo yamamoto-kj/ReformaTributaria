@@ -159,7 +159,6 @@ Schema XML: admCscNFCe _v9.99.xsd
 
 Página 6/9
 
-> **Riscado no original (texto retirado nesta versão):** Contribuinte
 
 <!-- página 7 -->
 

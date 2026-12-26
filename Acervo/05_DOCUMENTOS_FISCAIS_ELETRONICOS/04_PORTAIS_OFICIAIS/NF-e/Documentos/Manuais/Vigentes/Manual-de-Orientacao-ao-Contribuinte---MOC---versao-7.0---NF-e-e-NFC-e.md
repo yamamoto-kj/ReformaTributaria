@@ -2883,15 +2883,15 @@ As regras de validação específicas deste WS estão descritas na Seção 4.1 d
 
 • Rejeição – a NF-e será descartada, não sendo armazenada no Banco de Dados podendo ser corrigida e novamente transmitida; • Autorização de uso – a NF-e será armazenada no Banco de Dados; • Denegação de uso – a NF-e será armazenada no Banco de Dados com esse status nos casos de irregularidade fiscal do emitente.
 
-Ou seja:
+~~Ou seja:~~
 
-| Validação |  | Consequência |  |  |  |
+| ~~Validação~~ |  | ~~Consequência~~ |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| NF-e | Emitente | Situação da NF-e | ~~Uso como Doc Fiscal~~ | Para o contribuinte | Banco de Dados |
-|  | Irrelevante | Rejeição | Vedado | Corrigir NF-e | Não gravar |
+| NF-e | ~~Emitente~~ | ~~Situação da NF-e~~ | ~~Uso como Doc Fiscal~~ | ~~Para o contribuinte~~ | ~~Banco de Dados~~ |
+|  | Irrelevante | ~~Rejeição~~ | Vedado | ~~Corrigir NF-e~~ | ~~Não gravar~~ |
 | Inválida |  |  |  |  |  |
-| Válida | Irregular | Denegação de uso | Vedado | A operação não poderá ser realizada | Gravar |
-| Válida | Regular | Autorização de uso | ~~Permitido~~ | ~~A operação está autorizada~~ | Gravar |
+| Válida | ~~Irregular~~ | ~~Denegação de uso~~ | Vedado | ~~A operação não poderá ser realizada~~ | Gravar |
+| Válida | Regular | ~~Autorização de uso~~ | ~~Permitido~~ | ~~A operação está autorizada~~ | Gravar |
 
 A validação da NF-e poderá resultar em (NT 2017.001):
 

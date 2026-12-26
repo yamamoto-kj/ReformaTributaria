@@ -795,8 +795,8 @@ Grupo K. Detalhamento Específico de Medicamento e de matérias-primas farmacêu
 |  |  |  | farmacêuticas |  |  |  |  |  | matérias-primas farmacêuticas, permite ocorrências. |
 | 152a | K01a | cProdANVISA | Código de Produto da ANVISA | E | K01 | C | 1-1 | 6,13 | Utilizar o número do registro ANVISA ou preencher com o literal “ISENTO”, no caso de medicamento isento de registro na ANVISA. (Incluído na NT2016.002. Atualizado na NT 2018.005) |
 | 152b | K01b | xMotivoIsencao | Motivo da isenção da ANVISA | E | K01 | C | 0-1 | 1-255 | Obs.: Para medicamento isento de registro na ANVISA, informar o número da decisão que o isenta, como por exemplo o número da Resolução da Diretoria Colegiada da ANVISA (RDC). (Criado na NT 2018.005) |
-| 153 | K02 | nLote | ~~Número do Lote de medicamentos ou de matérias-primas~~ farmacêuticas | E | K01 | C | 1-1 | 1-20 | (Excluído no leiaute 4.0 - NT2016.002) |
-| 154 | K03 | qLote | ~~Quantidade de produto no Lote de medicamentos ou de~~ matérias-primas farmacêuticas | E | K01 | N | 1-1 | 8v3 | (Excluído no leiaute 4.0 - NT2016.002) |
+| 153 | K02 | nLote | ~~Número do Lote de medicamentos ou de matérias-primas~~ ~~farmacêuticas~~ | E | K01 | C | 1-1 | 1-20 | (Excluído no leiaute 4.0 - NT2016.002) |
+| 154 | K03 | qLote | ~~Quantidade de produto no Lote de medicamentos ou de~~ ~~matérias-primas farmacêuticas~~ | E | K01 | N | 1-1 | 8v3 | (Excluído no leiaute 4.0 - NT2016.002) |
 | 155 | K04 | dFab | ~~Data de fabricação~~ | E | K01 | D | 1-1 |  | ~~Formato: “AAAA-MM-DD”~~ (Excluído no leiaute 4.0 - NT2016.002) |
 | 156 | K05 | dVal | ~~Data de validade~~ | E | K01 | D | 1-1 |  | ~~Formato: “AAAA-MM-DD”~~ (Excluído no leiaute 4.0 - NT2016.002) |
 | 157 | K06 | vPMC | Preço máximo consumidor | E | K01 | N | 1-1 | 13v2 |  |
@@ -830,7 +830,7 @@ Grupo LA. Detalhamento Específico de Combustíveis
 | 162a | LA01 | comb | Informações específicas para combustíveis líquidos e | CG | I90 |  | 1-1 |  | Informar apenas para operações com combustíveis líquidos e lubrificantes. |
 |  |  |  | lubrificantes |  |  |  |  |  |  |
 | 162b | LA02 | cProdANP | Código de produto da ANP | E | LA01 | N | 1-1 | 9 | Utilizar a codificação de produtos do Sistema de Informações de Movimentação de Produtos - SIMP (http://www.anp.gov.br/simp/). (NT 2012/003) |
-| 162b1 | LA03 | pMixGN | ~~Percentual de Gás Natural para o produto GLP~~ (cProdANP=210203001) | E | LA01 | N | 0-1 | 2v4 | (Excluído no leiaute 4.0 - NT2016.002) |
+| 162b1 | LA03 | pMixGN | ~~Percentual de Gás Natural para o produto GLP~~ ~~(cProdANP=210203001)~~ | E | LA01 | N | 0-1 | 2v4 | (Excluído no leiaute 4.0 - NT2016.002) |
 | 162b1 | LA03 | descANP | Descrição do produto conforme ANP | E | LA01 | N | 1-1 | 2-95 | Utilizar a descrição de produtos do Sistema de Informações de Movimentação de Produtos - SIMP (http://www.anp.gov.br/simp/). Incluído na NT2016.002) |
 | 162b2 | LA03a | pGLP | Percentual do GLP derivado do petróleo no produto GLP (cProdANP=210203001) | E | LA01 | N | 0-1 | 3v4 | Informar em número decimal o percentual do GLP derivado de petróleo no produto GLP. Valores de 0 a 100. (Incluído na NT2016.002) |
 | 162b3 | LA03b | pGNn | Percentual de Gás Natural Nacional – GLGNn para o produto GLP (cProdANP=210203001) | E | LA01 | N | 0-1 | 3v4 | Informar em número decimal o percentual do Gás Natural Nacional – GLGNn para o produto GLP. Valores de 0 a 100. (Incluído na NT2016.002) |

@@ -286,7 +286,7 @@ NFSe/infNFSe/DPS/infDPS/IBSCBS/
 
 0 = NFS-e regular ~~1 = NFS-e de crédito~~ ~~2 = NFS-e de débito~~
 
-NFSe/infNFSe/DPS/infDPS/IBSCBS/
+~~NFSe/infNFSe/DPS/infDPS/IBSCBS/~~
 
 NFSe/infNFSe/DPS/infDPS/IBSCBS/ Código indicador da operação de fornecimento, conforme tabela
 

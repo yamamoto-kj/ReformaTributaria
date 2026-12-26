@@ -251,13 +251,13 @@ Se informado grupo de Multa e Juros do CTe: O CST e o cClassTrib do grupo IBSCBS
 
 Obrig. 1081 Rej. Rejeição: Classificação tributária do CTe referenciado deve ser a mesma do CTe de Multa e Juros
 
-Se informado grupo de Multa e Juros do CTe: ~~O tipo de CTe do CTe referenciado deve ser o mesmo~~ do CTe de Multa e Juros O tipo de CTe de Multa e Juros deve ser Normal
+Se informado grupo de Multa e Juros do CTe: ~~O tipo de CTe do CTe referenciado deve ser o mesmo~~ ~~do CTe de Multa e Juros~~ O tipo de CTe de Multa e Juros deve ser Normal
 
-Obrig. 1082 Rej. ~~Rejeição: Tipo de CTe do CTe referenciado deve~~ ser o mesmo do CTe de Multa e Juros Tipo de CTe de Multa e Juros deve ser Normal
+Obrig. 1082 Rej. ~~Rejeição: Tipo de CTe do CTe referenciado deve~~ ~~ser o mesmo do CTe de Multa e Juros~~ Tipo de CTe de Multa e Juros deve ser Normal
 
-Se informado grupo de Multa e Juros do CTe: ~~O tipo de Serviço do CTe referenciado deve ser o~~ mesmo do CTe de Multa e Juros O Modal do CTe referenciado deve ser o mesmo do CTe de Multa e Juros
+Se informado grupo de Multa e Juros do CTe: ~~O tipo de Serviço do CTe referenciado deve ser o~~ ~~mesmo do CTe de Multa e Juros~~ O Modal do CTe referenciado deve ser o mesmo do CTe de Multa e Juros
 
-Obrig. 1083 Rej. ~~Rejeição: Tipo de Serviço do CTe referenciado deve~~ ser o mesmo do CTe de Multa e Juros Rejeição: Modal do CTe referenciado deve ser o mesmo do CTe de Multa e Juros
+Obrig. 1083 Rej. ~~Rejeição: Tipo de Serviço do CTe referenciado deve~~ ~~ser o mesmo do CTe de Multa e Juros~~ Rejeição: Modal do CTe referenciado deve ser o mesmo do CTe de Multa e Juros
 
 3 Validações dos campos do IBS e CBS
 
@@ -422,7 +422,7 @@ Alteração em Regras de validação (Grupo G CTe / Grupo H CTeOS) G008 H004
 
 Rejeição: Data e Justificativa de entrada em contingência não devem ser informadas para tipo de emissão diferente de Contingência Offline FS-DA. G009 H005
 
-Se forma de emissão do CTe for diferente de 2 (Contingência OffLine) 5 (FS-DA): dhCont e xJust não devem ser informados
+Se forma de emissão do CTe for diferente de 2 (Contingência OffLine) ~~5 (FS-DA)~~: dhCont e xJust não devem ser informados
 
 Obrig. 586 Rej .
 
@@ -688,21 +688,21 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 |  | ~~(indGlobalizado):~~ |
 |  | ~~- Tomador do CTe deve ser Remetente ou Destinatário~~ |
 | G199 |  |
-|  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
+|  | ~~Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e~~ |
 |  | informado indicador de CTe globalizado |
 |  | ~~(indGlobalizado):~~ |
 |  | ~~transportados do tipo NFe (infDoc/infNFe)~~ |
 | G200 Facul. 724 Rej. ~~Rejeição: CTe Globalizado deve conter~~ ~~NFe com CNPJ diferentes para múltiplos~~ remetentes |  |
-|  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
-|  | informado indicador de CTe globalizado (indGlobalizado) |
+|  | ~~Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e~~ |
+|  | ~~informado indicador de CTe globalizado (indGlobalizado)~~ |
 |  | ~~e Tomador do Serviço for Destinatário:~~ |
 |  | ~~- O número de remetentes (CNPJ diferentes) nas chaves~~ |
 |  | ~~de acesso das NFe transportadas deve ser superior ou~~ |
 |  | ~~igual a 5.~~ |
 |  | ~~* Verificar pelo CNPJ que compõe a chave de acesso~~ |
 | G201 |  |
-|  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
-|  | informado indicador de CTe globalizado (indGlobalizado) |
+|  | ~~Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e~~ |
+|  | ~~informado indicador de CTe globalizado (indGlobalizado)~~ |
 |  | ~~e Tomador do Serviço for remetente:~~ |
 |  | ~~- Todas NFe transportadas devem ser do mesmo~~ |
 |  | emitente |
@@ -712,14 +712,14 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 |  | (indGlobalizado), Tomador do Serviço for Destinatário |
 |  | ~~ambiente for Produção:~~ |
 |  | ~~deve ser informada com a literal:~~ |
-|  | “DIVERSOS” |
+|  | ~~“DIVERSOS”~~ |
 | G203 |  |
 |  | ~~Se informado indicador de CTe globalizado~~ |
 |  | ~~(indGlobalizado), Tomador do Serviço for remetente e~~ |
 |  | ~~ambiente for Produção:~~ |
 |  | ~~- O campo razão social do Destinatário (dest/xNome)~~ |
 |  | ~~deve ser informado com a literal:~~ |
-|  | “DIVERSOS” |
+|  | ~~“DIVERSOS”~~ |
 | G204 |  |
 |  | ~~Se informado indicador de CTe globalizado~~ |
 |  | ~~(indGlobalizado), Tomador do Serviço for Destinatário:~~ |
@@ -730,8 +730,8 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 |  | ~~- O campo CNPJ do Destinatário (dest/CNPJ) deve ser~~ |
 |  | ~~informado com o CNPJ do Emitente do CTe~~ |
 | G206 |  |
-|  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
-|  | informado indicador de CTe globalizado (indGlobalizado) |
+|  | ~~Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e~~ |
+|  | ~~informado indicador de CTe globalizado (indGlobalizado)~~ |
 |  | ~~e Tomador do Serviço for remetente:~~ |
 |  | ~~- A quantidade de NFe relacionadas deve ser superior~~ |
 |  | ~~ou igual a 5~~ |
@@ -747,7 +747,7 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 
 Obrig. 1085 Rej. Rejeição: CTe Globalizado não pode ser utilizado
 
-Facul. 743 Rej. Rejeição: CTe Globalizado não pode ser ~~utilizado para operação interestadual~~
+Facul. 743 Rej. ~~Rejeição: CTe Globalizado não pode ser~~ ~~utilizado para operação interestadual~~
 
 Facul. 722 Rej. ~~Rejeição: Tomador do serviço deve ser~~ ~~remetente ou destinatário para CTe~~ Globalizado ~~- Deve existir grupo de informações de documentos~~
 
@@ -769,7 +769,7 @@ Facul. 728 Rej. ~~Rejeição: CNPJ do destinatário do CTe~~ ~~Globalizado deve 
 
 Facul. 737 Rej. ~~Rejeição: O CTe globalizado deve conter~~ ~~pelo menos 5 NFe para o mesmo emitente~~
 
-Facul. 729 Rej. ~~Rejeição: NFe de múltiplos emitentes~~ ~~informadas nos documentos transportados~~ sem indicador de CTe Globalizado
+Facul. 729 Rej. ~~Rejeição: NFe de múltiplos emitentes~~ ~~informadas nos documentos transportados~~ ~~sem indicador de CTe Globalizado~~
 
 de ~~* Verificar pelo CNPJ/CPF que compõe a chave de~~
 

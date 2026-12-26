@@ -344,7 +344,7 @@ Passo 2: Aplicar o algoritmo SHA-1 sobre o resultado da concatenação do passo 
 
 - Passo 3: Converter o resultado do passo anterior para Base64, resultando em uma string de 28 caracteres (20 bytes).
 
-Resultado: 696bfa2de10ce17eaee3ea8123639867c82b8a0c Resultado: aWv6LeEM4X6u4+qBI2OYZ8grigw=
+~~Resultado: 696bfa2de10ce17eaee3ea8123639867c82b8a0c~~ Resultado: aWv6LeEM4X6u4+qBI2OYZ8grigw=
 
 - Passo 4: Montar o grupo de identificação do responsável técnico (tag: infRespTec).
 

@@ -355,19 +355,19 @@ Projeto Manifesto Eletrônico de Documentos Fiscais NT 2021.002 v1.03
 
 As seguintes regras de validação deixam de ser aplicadas:
 
-~~Se tipo emitente informado for igual a Prestador de Serviço de Transporte (tpEmit=1)~~ ~~ou transportador que emitirá CT-e globalizado (tpEmit=3), modal = Rodoviário e~~ CNPJ do proprietário do veículo não for informado ou for igual ao CNPJ do Emitente do MDF-e: ~~A informação do tipo de transportador (tpTransp) deverá ser diferente de TAC (2)~~
+~~Se tipo emitente informado for igual a Prestador de Serviço de Transporte (tpEmit=1)~~ ~~ou transportador que emitirá CT-e globalizado (tpEmit=3), modal = Rodoviário e~~ ~~CNPJ do proprietário do veículo não for informado ou for igual ao CNPJ do Emitente~~ ~~do MDF-e:~~ ~~A informação do tipo de transportador (tpTransp) deverá ser diferente de TAC (2)~~
 
 Obrig. 457 Rej.
 
 G019
 
-~~Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2),~~ ~~modal = Rodoviário e CNPJ do proprietário do veículo não for informado ou for igual~~ ao CNPJ do Emitente do MDF-e: ~~A informação do tipo de transportador (tpTransp) não deverá ser preenchida~~
+~~Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2),~~ ~~modal = Rodoviário e CNPJ do proprietário do veículo não for informado ou for igual~~ ~~ao CNPJ do Emitente do MDF-e:~~ ~~A informação do tipo de transportador (tpTransp) não deverá ser preenchida~~
 
 Obrig. 458 Rej.
 
 G020
 
-~~Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2),~~ ~~modal = Rodoviário e CNPJ do proprietário do veículo for informado diferente do~~ CNPJ do Emitente do MDF-e: ~~A informação do tipo de transportador (tpTransp) deverá ser preenchida com TAC~~ (2)
+~~Se tipo emitente informado for igual a Transportador de Carga Própria (tpEmit=2),~~ ~~modal = Rodoviário e CNPJ do proprietário do veículo for informado diferente do~~ ~~CNPJ do Emitente do MDF-e:~~ ~~A informação do tipo de transportador (tpTransp) deverá ser preenchida com TAC~~ (2)
 
 Obrig. 454 Rej.
 

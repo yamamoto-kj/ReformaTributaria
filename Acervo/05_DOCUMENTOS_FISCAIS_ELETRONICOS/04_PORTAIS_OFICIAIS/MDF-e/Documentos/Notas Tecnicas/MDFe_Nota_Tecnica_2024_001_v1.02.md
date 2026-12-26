@@ -97,7 +97,7 @@ F89c Se modal rodoviário e tipo do rodado for igual a Cavalo Mecânico (tag: tp
 
 Obrig. 523 Rej Rejeição: Pelo menos um reboque deve ser colocado na composição em um transporte com cavalo mecânico.
 
-F113 Se modal rodoviário, UF Carregamento e ~~Descarregamento forem diferentes de Exterior e~~ ~~informado RNTRC~~ ~~Verificar se foi informado CIOT quando este for~~ ~~obrigatório para o RNTRC~~
+F113 ~~Se modal rodoviário, UF Carregamento e~~ ~~Descarregamento forem diferentes de Exterior e~~ ~~informado RNTRC~~ ~~Verificar se foi informado CIOT quando este for~~ ~~obrigatório para o RNTRC~~
 
 Facult 684 Rej ~~Rejeição: CIOT obrigatório para~~ ~~RNTRC informado.~~
 
