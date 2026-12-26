@@ -489,7 +489,7 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001 - Criação e Atualização de Re
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| B03-10 | 55/65 | Verificar formação do cNF: - cNF não pode ser igual a 00000000, 11111111, 22222222, 33333333, 44444444, 55555555, 66666666, 77777777, 88888888, 99999999, 12345678, 23456789, 34567890, 45678901, 56789012, 67890123, 78901234, 89012345, 90123456, 01234567. - cNF não pode ser igual a nNF (id: B08). | Obrig. | 897 | Rej. | Rejeição: Código numérico em formato inválido |
+| B03-10 | 55~~/65~~ | Verificar formação do cNF: - cNF não pode ser igual a 00000000, 11111111, 22222222, 33333333, 44444444, 55555555, 66666666, 77777777, 88888888, 99999999, 12345678, 23456789, 34567890, 45678901, 56789012, 67890123, 78901234, 89012345, 90123456, 01234567. - cNF não pode ser igual a nNF (id: B08). | Obrig. | 897 | Rej. | Rejeição: Código numérico em formato inválido |
 
 3.2 Grupo BA. Documento Referenciado
 
@@ -498,7 +498,7 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001 - Criação e Atualização de Re
 | BA10-40 | 55 | Contranota de Produtor referencia somente Nota Fiscal de outro emitente. Não existe nenhuma das ocorrências abaixo: - IE da NF de Produtor referenciada (tag: refNFP/IE) idêntica à IE do Emitente (tag: emit/IE) ou do Remetente (tag: dest/IE); - IE do emitente da NF referenciada (tag: emit/IE) idêntica à IE do Emitente (tag: emit/IE) ou do Remetente (tag: dest/IE). Observação 1: Identificação de Contranota de Produtor conforme Observação 1 da regra BA10-20. Observação 2: A utilização e controle da Contranota de Produtor é opcional, a critério da UF. Observação 3: A critério da UF, a validação da IE do emitente da NF referenciada (tag: emit/IE) pode ser substituída por: - CNPJ-8 do emitente da NF referenciada (tag:emit/CNPJ) idêntico ao CNPJ-8 do Emitente (tag: emit/CNPJ) ou do Remetente (tag: dest/CNPJ). | Facult. | 320 | Rej. | Rejeição: Contranota de Produtor referencia somente NF de outro emitente |
 | BA10-50 | 55 | Contranota de Produtor só pode referenciar NF-e (tag: refNFe) ou NF de Produtor Modelo 4 (tag: refNFP): Observação 1: Identificação de Contranota de Produtor conforme Observação 1 da regra BA10-20. Observação 2: Regra opcional, a critério da UF. | Facult. | 922 | Rej. | Rejeição: Contranota de Produtor só pode referenciar NF-e ou NF de Produtor Modelo 4 |
 | BA20-20 | 55 | Informado Cupom Fiscal referenciado (tag: refECF) ou informado NF modelo 1 ou 2 referenciada (tag: refNF) em NF-e de operação interestadual ou com o exterior (tag: idDest&lt;&gt;1) | Facult. | 923 | Rej. | Rejeição: Referenciado documento de operação interna em operação interestadual ou com o exterior |
-| BA20-30 | 55/65 | Informado Cupom Fiscal referenciado (tag: refECF) em UF que não permite essa referência. Observação: Regra de validação opcional, a critério da UF. | Facult. | 924 | Rej. | Rejeição: Informado Cupom Fiscal referenciado |
+| BA20-30 | 55~~/65~~ | Informado Cupom Fiscal referenciado (tag: refECF) em UF que não permite essa referência. Observação: Regra de validação opcional, a critério da UF. | Facult. | 924 | Rej. | Rejeição: Informado Cupom Fiscal referenciado |
 
 Página 15 / 26
 

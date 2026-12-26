@@ -734,13 +734,13 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 
 | Campo-Seq | Modelo | Regra de Validação |  | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| N12-81 | 55/65 | Se informado CST = 60 em operações que não sejam para consumidor final (tag: indFinal=0, “Normal”): - Não informada Base de Cálculo ICMS Retido na operação anterior (tag: vBCSTRet), Alíquota suportada pelo Consumidor Final (tag: pST) , Valor do ICMS próprio do Substituto (tag: vICMSSubstituto) e Valor do ICMS ST Retido na operação anterior (tag: vICMSSTRet). |  | Facult. | 938 | Rej. | Rejeição: Não informada vBCSTRet, pST, vICMSSubstituto e vICMSSTRet [nItem: 999] |
+| N12-81 | 55~~/65~~ | Se informado CST = 60 em operações que não sejam para consumidor final (tag: indFinal=0, “Normal”): - Não informada Base de Cálculo ICMS Retido na operação anterior (tag: vBCSTRet), Alíquota suportada pelo Consumidor Final (tag: pST) , Valor do ICMS próprio do Substituto (tag: vICMSSubstituto) e Valor do ICMS ST Retido na operação anterior (tag: vICMSSTRet). |  | Facult. | 938 | Rej. | Rejeição: Não informada vBCSTRet, pST, vICMSSubstituto e vICMSSTRet [nItem: 999] |
 |  |  | Observação: Implementação opcional a critério da UF. |  |  |  |  |  |
 | N12-82 | 55/65 | Se Informado CST = 60 em operações a consumidor final (tag: indFinal=1, |  | Facul. | 906 | Rej. | Rejeição: Não informados os campos para |
 |  |  | “Consumidor final”), preenchimento obrigatório dos campos do grupo opcional para |  |  |  |  | informações do ICMS Efetivo. [nItem: nnn] |
 |  |  | informações do ICMS Efetivo (N33) |  |  |  |  |  |
 |  |  | Observação: Implementação opcional a critério da UF. |  |  |  |  |  |
-| N12a-50 | 55/65 | Se informado CSOSN = 500 em operações que não sejam para consumidor final |  | Facult. | 938 | Rej. | Rejeição: Não informada vBCSTRet, pST, |
+| N12a-50 | 55~~/65~~ | Se informado CSOSN = 500 em operações que não sejam para consumidor final |  | Facult. | 938 | Rej. | Rejeição: Não informada vBCSTRet, pST, |
 |  |  | (tag: indFinal=0, “Normal”): |  |  |  |  | vICMSSubstituto e vICMSSTRet [nItem: |
 |  |  | - Não informada Base de Cálculo ICMS Retido na operação anterior (tag: |  |  |  |  | 999] |
 |  |  | vBCSTRet), Alíquota suportada pelo Consumidor Final (tag: pST), Valor do ICMS |  |  |  |  |  |

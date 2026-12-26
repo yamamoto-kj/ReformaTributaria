@@ -38,8 +38,11 @@ palavras_chave:
 
 | Dia | O que muda | Modelos |
 |---|---|---|
+| **31/12/2026** | Último dia para corrigir as inconsistências que o fisco comunicou em 2026 (programa de conformidade); prorrogação até 28/02/2027 prometida, ainda sem ato | todos |
 | **01/01/2027** | Perda de estoque, recusa na entrega e redução de valor só pelos procedimentos do Ajuste SINIEF 49/2025 | NF-e |
 | **01/01/2027** | Alíquotas reais no destaque, pelo comunicado de 24/12: CBS 10,4% e IBS 0,1% (0,05% + 0,05%) | NF-e, NFC-e |
+| **até 04/01/2027** | Tabela de classificação tributária (cClassTrib) atualizada | NF-e, NFC-e, CT-e e demais |
+| **até 01/2027, sem dia** | DANFE novo, com o bloco "Total do IBS/CBS/IS" e as alíquotas por item | NF-e |
 | **01/03/2027** | Começa a cobrança de CBS, IBS e Imposto Seletivo; acabam as alíquotas de 2026; o Simples sem regime regular passa a destacar | NF-e, NFC-e |
 | **15/03/2027** | NF-e de produto sujeito ao Imposto Seletivo é recusada sem o grupo dele, também na revenda (rej. 1013) | NF-e |
 | **22/03/2027** | Regras novas para devolução, perda de estoque e redução de alíquota | NF-e; algumas na NFC-e |
@@ -47,6 +50,7 @@ palavras_chave:
 | **05/04/2027** | Acaba a autorização assíncrona (rej. 129) | NF-e, NFC-e |
 | **05/04/2027** | Acaba a contingência por EPEC na NFC-e | NFC-e |
 | **26/04/2027** | Valor total do item e total da nota com IBS, CBS e IS obrigatórios (rej. 1137, 1004 e 1094) | NF-e, NFC-e |
+| **31/12/2027** | Último dia do programa de conformidade de 2027 | todos |
 
 ## Calendário completo
 
@@ -142,6 +146,7 @@ palavras_chave:
 | O que falta | Quem prometeu | Situação em 26/12/2026 |
 |---|---|---|
 | Schema (XSD) da NT 2026.012, preço final | [NT 2026.012][n12], com teste em 25/01/2027 | O último pacote, PL_010i v1.03 (21/12/2026), não tem os campos vUnComFinal, vProdFinal e vDescFinal |
+| Schema (XSD) dos eventos da NT 2026.011 de 05/04/2027 | [NT 2026.011 v1.01][n11], p. 4, com teste em 08/03/2027 | O PL_010i v1.03 (21/12/2026) não tem o arquivo de 112124, 112160, 211114, 211118, 211144, 211154, 211158, 211170, 211180 e 211190. Os de 112130, 211124 e 211110 estão lá no leiaute anterior: faltam dPerda (112130 e 211124), vIS, gEstornoCred e refNFe (112130) e xDecPag (211110). Os demais eventos alterados não foram comparados |
 | Data para recusar NF-e e NFC-e sem o grupo de IBS e CBS (UB12-10, rej. 1115) | [NT 2025.002 v1.62][n25], p. 50 | "Implementação futura" em produção; já vale em teste para o regime normal |
 | Data para recusar CT-e sem IBS e CBS (rej. 310) | [NT CT-e 2026.002 v1.01][ct2], p. 3 | "Implementação futura" em produção |
 | Conferência da soma do valor do item (VB01-10 e VB01-20, rej. 1105) e valor líquido obrigatório (I11c-10, rej. 1278) | [NT 2026.008 v1.02][n8], p. 6 a 8 | "Implementação futura" |
