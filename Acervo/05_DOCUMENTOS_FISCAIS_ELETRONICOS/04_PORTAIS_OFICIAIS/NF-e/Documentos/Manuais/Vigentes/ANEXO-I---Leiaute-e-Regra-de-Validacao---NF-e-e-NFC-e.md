@@ -2,6 +2,31 @@
 
 > Conversão automática do PDF original `ANEXO-I---Leiaute-e-Regra-de-Validacao---NF-e-e-NFC-e.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
+> **Atenção: este Anexo I é de novembro de 2020 (MOC 7.00).** Muitas regras de validação mudaram depois. Antes de usar uma regra daqui, confira nas notas técnicas posteriores: vale a mais nova.
+
+Regras deste Anexo que já se sabe que mudaram (conferência de 26/12/2026). A lista não é completa: a falta de uma regra aqui não prova que ela continue igual.
+
+| Regra | Rejeição | O que mudou | Nota técnica que vale |
+| --- | --- | --- | --- |
+| YA02-50 | 436 | Retirada | NT 2020.006 v1.31, p. 11 |
+| X03-10, X03-20 | 754, 786 | Retiradas | NT 2023.004 v1.20, p. 14 |
+| C02a-08 | 652 | Retirada | NT 2022.003 v1.11, p. 11 |
+| LA03d-10 | 856 | Retirada | NT 2023.001 v1.60, p. 29 |
+| E16a-30 | 805 | Outra lista de UF; vale também na operação interna | NT 2025.001 v1.03, p. 9 |
+| E03a-10, E12-10, E14-10, E16a-20 | 720, 727, 510, 790 | Exceções novas (CFOP 7.667, 7.552 e 7.501) | NT 2022.002 v1.30a, p. 12 |
+| X04-10 | 362 | Exceção nova (CFOP 7.667) | NT 2022.002 v1.30a, p. 13 |
+| B25c-10 | 434 | Exceção nova para CFOP de energia e comunicação | NT 2020.006 v1.31, p. 10 |
+| BA02-30 | 552 | Outras faixas de série para CNPJ e CPF | NT 2026.001 v1.02b, p. 12 |
+| I08-90 | 523 | Exceções novas (ajuste, entrega e retirada em outra UF) | NT 2020.006 v1.31, p. 10 |
+| I08-140 | 327 | CFOP e exceções da devolução | NT 2026.009 v1.00, p. 5; NT 2025.002 v1.62, p. 44 |
+| I08-150 | 725 | Outros CFOP aceitos na NFC-e, alguns só em certas UF | NT 2026.002 v1.11, p. 12 |
+| N12-40, N12a-40 | 382, 386 | Outros CFOP aceitos na NFC-e, por UF | NT 2026.002 v1.11, p. 16 |
+| N12-70 | 508 | Outros CST aceitos e exceções novas | NT 2025.002 v1.62, p. 45 e 46 |
+| N12-80 | 529 | Exceção nova para remessa para industrialização | NT 2020.005 v1.21, p. 18 |
+| N12a-70 | 600 | Exceções novas (CFOP 5.904 e 6.904; MEI) | NT 2024.003 v1.10, p. 9 e 10; NT 2024.001 v1.20, p. 13 |
+| NA01-20 | 694 | Exceções novas (nota de crédito e de débito) | NT 2025.002 v1.62, p. 46; NT 2026.007 v1.12, p. 9 |
+| NA15-10, NA17-10 | 815, 816 | Outra conta do imposto | NT 2020.005 v1.21, p. 19 |
+| YA03-10, YA04-10 | 865, 391 | No modelo 55, implementação futura | NT 2025.001 v1.03, p. 10 e 11; YA03-10 também na NT 2025.002 v1.62, p. 90 |
 
 <!-- página 1 -->
 
@@ -2679,7 +2704,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | I05-30 | 65 | Informado NCM incompatível com a NFC-e | Obrig. | 779 | Rej. | Rejeição: NFC-e com NCM incompatível [nItem: 999] |
 | I05e-10 | 55/65 | Se informado indEscala=”N- não relevante” (id: I05d), deve ser informado CNPJ do Fabricante da Mercadoria (id: I05e) (NT 2016.002) | Obrig. | 879 | Rej. | Rejeição: Informado item “Produzido em Escala NÃO Relevante” e não informado CNPJ do Fabricante [nItem: 999] |
 | I05e-20 | 55/65 | Se informado CNPJFab (id: I05e) - CNPJ inválido (DV, zeros) (NT 2016.002) | Obrig. | 489 | Rej. | Rejeição: CNPJ informado inválido (DV ou zeros) [nItem: 999] |
-| I05f-10 | 55/65 | ~~Informado código de benefício fiscal (tag: cBenef) para CST sem benefício~~ ~~fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada no Portal~~ ~~Nacional da NF-e~~ ~~Observação: Implementação a critério da UF, por CST e por modelo de DF-e.~~ (NT 2019.001 v1.00, v1.50) | Facul. | 928 | Rej | ~~Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal~~ ~~[nItem: nnn]~~ |
+| ~~I05f-10~~ | ~~55/65~~ | ~~Informado código de benefício fiscal (tag: cBenef) para CST sem benefício~~ ~~fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada no Portal~~ ~~Nacional da NF-e~~ ~~Observação: Implementação a critério da UF, por CST e por modelo de DF-e.~~ (NT 2019.001 v1.00, v1.50) | ~~Facul.~~ | ~~928~~ | ~~Rej~~ | ~~Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal~~ ~~[nItem: nnn]~~ |
 
 Página 90 / 153
 
@@ -2689,9 +2714,9 @@ Página 90 / 153
 
 Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da NF-e e da NFC-e
 
-| I05f-20 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com benefício~~ fiscal. ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de~~ ~~isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal~~ ~~Nacional da NF-e (~~NT 2019.001 v1.00, v1.50) | Facul. | 931 | Rej. | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem:~~ nnn] |
+| ~~I05f-20~~ | ~~55/65~~ | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com benefício~~ fiscal. ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de~~ ~~isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal~~ ~~Nacional da NF-e (~~NT 2019.001 v1.00, v1.50) | ~~Facul.~~ | ~~931~~ | ~~Rej.~~ | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem:~~ nnn] |
 | --- | --- | --- | --- | --- | --- | --- |
-| I05f-30 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef), Obrig.atório informar~~ ~~valor do ICMS desonerado (tag: vICMSDeson) e o motivo de~~ ~~desoneração (tag: motDesICMS)~~ ~~Observações: Implementação a critério da UF (~~NT 2019.001 v1.00, v1.50) | Facul. | 934 | Rej. | ~~Rejeição: Não informado valor do ICMS desonerado ou o Motivo de~~ ~~desoneração [nItem: nnn]~~ |
+| ~~I05f-30~~ | ~~55/65~~ | ~~Se informado código de benefício fiscal (tag: cBenef), Obrig.atório informar~~ ~~valor do ICMS desonerado (tag: vICMSDeson) e o motivo de~~ ~~desoneração (tag: motDesICMS)~~ ~~Observações: Implementação a critério da UF (~~NT 2019.001 v1.00, v1.50) | ~~Facul.~~ | ~~934~~ | ~~Rej.~~ | ~~Rejeição: Não informado valor do ICMS desonerado ou o Motivo de~~ ~~desoneração [nItem: nnn]~~ |
 | I08-04 | 55/65 | CFOP inexistente ou não pode ser usado na NF-e, conforme tabela de apoio publicada no Portal da NF-e (Tabela CFOP, indNFe=0) (NT 2015.002) | Obrig. | 770 | Rej. | Rejeição: CFOP Inexistente [nItem:nnn] |
 | I08-10 | 55 | CFOP de Entrada (inicia por 1, 2, 3) para NF-e de Saída (tpNF=1) | Facul. | 518 | Rej. | Rejeição: CFOP de entrada para NF-e de saída |
 | I08-20 | 55 | CFOP de Saída (inicia por 5, 6, 7) para NF-e de Entrada (tpNF=0) | Facul. | 519 | Rej. | Rejeição: CFOP de saída para NF-e de entrada |
@@ -2898,7 +2923,7 @@ N. Item / Tributo: ICMS
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| N07-10 | 55 | ~~Não informados campos de valores do CST 51 (Diferimento):~~ ~~- modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16), vICMSOp~~ ~~(id: N16a), pDif (id: N16b), vICMSDif (id: N16c), vICMS (id: N17)~~ ~~Observações: Implementação a critério da UF (~~NT 2019.001 v1.10, v1.50) | Facul. | 929 | Rej. | ~~Rejeição: Informado CST de diferimento sem as informações de diferimento~~ ~~[nItem: nnn]~~ |
+| ~~N07-10~~ | ~~55~~ | ~~Não informados campos de valores do CST 51 (Diferimento):~~ ~~- modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16), vICMSOp~~ ~~(id: N16a), pDif (id: N16b), vICMSDif (id: N16c), vICMS (id: N17)~~ ~~Observações: Implementação a critério da UF (~~NT 2019.001 v1.10, v1.50) | ~~Facul.~~ | ~~929~~ | ~~Rej.~~ | ~~Rejeição: Informado CST de diferimento sem as informações de diferimento~~ ~~[nItem: nnn]~~ |
 | N08-10 | 55 | Grupo ICMS60 (id:N08) informado indevidamente nas operações com os produtos combustíveis sujeitos a repasse interestadual (tag:cProdANP) igual a 210203001, 320101001, 320101002, 320102002, 320102001, 320102003, 320102005, 320201001, 320103001, 220102001, 320301001, 320103002, 820101032, 820101026, 820101027, 820101004, 820101005, 820101022, 820101031, 820101030, 820101014, 820101006, 820101016, 820101015, 820101025, 820101017, 820101018, 820101019, 820101020, 820101021, 420105001, 420101005, 420101004, 420102005, 420102004, 420104001, 820101033, 820101034, 420106001, 820101011, 820101003, 820101013, 820101012, 420106002, 830101001, 420301004, 420202001, 420301001, 420301002, 410103001, 410101001, 410102001, 430101004, 510101001, 510101002, 510102001, 510102002, 510201001, 510201003, 510301003, 510103001, 510301001 Obs.: Para CST 60 Obrig.atório o preenchimento do Grupo Repasse de ICMS ST (id:N10b) com o Campo Tributação do ICMS (id:N12) igual a 60 (NT 2016.002) | Obrig. | 858 | Rej | Rejeição: Grupo de Tributação informado indevidamente [nItem: 999] |
 | N12-10 | 55 | CFOP de Exportação (inicia por 7): – Informado CST de ICMS diferente de 41 ou CSOSN diferente de 300 (NT 2010/010) Exceção: A regra acima não se aplica para a NF-e de devolução (finNFe=4). | Facul. | 527 | Rej. | Rejeição: Operação de Exportação com informação de ICMS incompatível |
 | N12-20 | 55/65 | Informado CST (id:N12) para CRT (id:C21) igual a 1 (NT 2010/010) | Facul. | 590 | Rej. | Rejeição: Informado CST para emissor do Simples Nacional (CRT=1) |
@@ -2943,7 +2968,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | N12-80 | 55 | Operação com Contribuinte Isento de Inscrição Estadual (indIEDest=2) e CST constante na relação abaixo: - 50-Suspensão na cobrança do ICMS; - 51-Diferimento na cobrança do ICMS. Exceção 1: A regra de validação acima não se aplica para o CST=50- Suspensão, nas operações com CFOP de conserto ou reparo (CFOP 1915, 1916, 2915, 2916, 5915, 5916, 6915 e 6916) ou de remessa para demonstração dentro do Estado (CFOP 1912, 1913, 5912 e 5913). Exceção 2: A regra de validação acima não se aplica, em produção, para Nota Fiscal com data de emissão anterior a 01/07/2016. Exceção 3: A critério da UF, a regra de validação acima não se aplica para CST=51-Diferimento em operações internas (idDest=1) quando o destinatário for Pessoa Jurídica (tag:dest/CNPJ). Exceção 4: Esta regra não se aplica na emissão da NFA-e nas operações internas, a critério da UF. (NT 2017.002 / NT 2015.003) | Obrig. | 529 | Rej. | Rejeição: CST incompatível na operação com Contribuinte Isento de Inscrição Estadual [nItem: 999] |
 | N12-81 | 55~~/65~~ | Se informado CST 60 em operações que não sejam para consumidor final (tag: indFinal=0, “Normal”): - Não informada Base de Cálculo ICMS Retido na operação anterior (tag: vBCSTRet), Alíquota suportada pelo Consumidor Final (tag: pST) e Valor do ICMS ST Retido na operação anterior (tag: vICMSSTRet). Observação: Implementação opcional a critério da UF. (Atualizado NT 2018.005 v1.30) | Facul. | 938 | Rej. | Rejeição: Não informada BCST, pST e ICMSST retido na operação anterior [nItem: 999] |
 | N12-82 | 55/65 | Se Informado CST = 60 em operações a consumidor final (tag: indFinal=1, “Consumidor final”), preenchimento Obrig.atório dos campos do grupo opcional para informações do ICMS Efetivo (N33) Observação: Implementação opcional a critério da UF. (NT 2018.005) | Facul. | 906 | Rej. | Rejeição: Não informados os campos para informações do ICMS Efetivo. [nItem: nnn] |
-| N12-84 | 55/65 | ~~Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51, 60, 70 ou~~ 90): ~~- Obrig.atório informar o código de benefício fiscal (tag: cBenef)~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal~~ ~~Nacional da NF-e~~ ~~Exceção: Não se aplica esta regra de validação no caso de CST=90 e:~~ ~~- Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a zero;~~ ~~- e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag: pRedBCST)~~ ~~igual a zero e operação interna (idDest=1). (~~NT 2019.001 v1.10, v1.50) | Facul. | 930 | Rej. | ~~Rejeição: CST com benefício fiscal e não informado o código de benefício~~ ~~fiscal [nItem: nnn]~~ |
+| ~~N12-84~~ | ~~55/65~~ | ~~Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51, 60, 70 ou~~ 90): ~~- Obrig.atório informar o código de benefício fiscal (tag: cBenef)~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal~~ ~~Nacional da NF-e~~ ~~Exceção: Não se aplica esta regra de validação no caso de CST=90 e:~~ ~~- Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a zero;~~ ~~- e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag: pRedBCST)~~ ~~igual a zero e operação interna (idDest=1). (~~NT 2019.001 v1.10, v1.50) | ~~Facul.~~ | ~~930~~ | ~~Rej.~~ | ~~Rejeição: CST com benefício fiscal e não informado o código de benefício~~ ~~fiscal [nItem: nnn]~~ |
 
 Página 102 / 153
 
@@ -2967,7 +2992,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
 | N12-86 | 55/65 | Se informado CST e informado código de benefício fiscal: - Verificar se CST não possui código de benefício fiscal, conforme tabela de código de benefício fiscal por UF publicada no Portal da Secretaria de Fazenda da respectiva UF. Observação 1: Implementação a critério da UF, por modelo de DF-e e CST. Observação 2: Para o CST informado, o sistema apenas verifica se não existe qualquer cBenef na tabela publicada no Portal da Secretaria de Fazenda da respectiva UF, sem verificar a compatibilidade. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. (NT 2019.001 v1.50) | Facul. | 928 | Rej. | Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal [nItem: nnn] |
-| N12-88 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com benefício~~ fiscal. ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de~~ ~~isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal~~ ~~Nacional da NF-e (~~NT 2019.001 v1.10, v1.50) | Facul. | 931 | Rej. | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem:~~ nnn] |
+| ~~N12-88~~ | ~~55/65~~ | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com benefício~~ fiscal. ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com CST de~~ ~~isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada no Portal~~ ~~Nacional da NF-e (~~NT 2019.001 v1.10, v1.50) | ~~Facul.~~ | ~~931~~ | ~~Rej.~~ | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal [nItem:~~ nnn] |
 
 Página 104 / 153
 
@@ -3095,7 +3120,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | N28-10 | 55/65 | Se informado motDesICMS = 7 (desoneração Suframa): – tag:ISUF (id:E18) deve ser informado (NT 2011/004) Exceção: Não exigir a Inscrição Suframa se informado CFOP de entrada (inicia por 1 ou 2) (NT 2012/003) | Facul. | 625 | Rej. | Rejeição: Inscrição SUFRAMA deve ser informada na venda com isenção para ZFM [nItem: 999] |
 | N28-20 | 55 | Se informado tag:motDesICMS = 7 (desoneração Suframa): – deve ser informado um dos CFOP abaixo: 1203, 1204, 1208, 1209, 2203, 2204, 2208, 2209, 5109, 5110, 5120, 5151, 5152, 5651, 5652, 5654, 5655, 5658, 5659, 5910, 6905, 6109, 6110, 6120, 6122, 6123, 6151, 6152, 6651, 6652, 6654, 6655, 6658, 6659, 6910, 6923 (NT 2012/003) (NT 2013/005 v1.10) | Facul. | 626 | Rej. | Rejeição: CFOP de operação isenta para ZFM diferente do previsto [nItem: 999] |
 | N28-30 | 55/65 | Se informado tag:motDesICMS, o vICMSDeson (id:N28a) deve ser maior que zero (NT 2011/004). Observação: O motivo da desoneração pode ocorre nos grupos de tributação do ICMS 20, 30, 40, 70 e 90. (NT 2016.002) | Facul. | 627 | Rej. | Rejeição: O valor do ICMS desonerado deve ser informado [nItem: 999] |
-| N33-10 | 55/65 | ~~Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento~~ ~~Obrig.atório dos campos do grupo opcional para informações do ICMS Efetivo~~ (N33) ~~Observação: Implementação opcional a critério da UF. (NT 2016.002)~~ (REMOVIDA NA NT 2018.005) | Facul. | 906 | Rej. | ~~Rejeição: Não informados os campos do grupo opcional para informações do~~ ~~ICMS Efetivo, Obrig.atório quando CST = 60 ou CSOSN=500 e operação com~~ ~~consumidor final [nItem: nnn]~~ |
+| ~~N33-10~~ | ~~55/65~~ | ~~Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento~~ ~~Obrig.atório dos campos do grupo opcional para informações do ICMS Efetivo~~ (N33) ~~Observação: Implementação opcional a critério da UF. (NT 2016.002)~~ (REMOVIDA NA NT 2018.005) | ~~Facul.~~ | ~~906~~ | ~~Rej.~~ | ~~Rejeição: Não informados os campos do grupo opcional para informações do~~ ~~ICMS Efetivo, Obrig.atório quando CST = 60 ou CSOSN=500 e operação com~~ ~~consumidor final [nItem: nnn]~~ |
 
 Datas, Exceções e Modelos para Regras de Validação: N12-85, N12-86, N12-90, N12-94, N12-97, N12-98
 
@@ -3593,7 +3618,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1C03-10 | 55/65 | ~~Razão Social (tag: emit\xNome) do emitente diverge do informado no~~ ~~cadastro da SEFAZ.~~ ~~Observação: Regra de validação opcional, a critério da UF.~~ ~~(NT 2019.001 v1.50)~~ | Facul. | 935 | Rej. | ~~Rejeição: Razão Social do emitente diverge do informado no cadastro da~~ SEFAZ |
+| ~~1C03-10~~ | ~~55/65~~ | ~~Razão Social (tag: emit\xNome) do emitente diverge do informado no~~ ~~cadastro da SEFAZ.~~ ~~Observação: Regra de validação opcional, a critério da UF.~~ ~~(NT 2019.001 v1.50)~~ | ~~Facul.~~ | ~~935~~ | ~~Rej.~~ | ~~Rejeição: Razão Social do emitente diverge do informado no cadastro da~~ SEFAZ |
 | 1C17-10 | 55/65 | Se informada IE do Emitente: – Acessar Cadastro de Contribuinte da UF (Chave: IE Emitente) – IE Emitente não cadastrada | Obrig. | 230 | Rej. | Rejeição: IE do emitente não cadastrada |
 | 1C17-20 | 55/65 | Se informada IE do Emitente: – IE Emitente não vinculada ao CNPJ (se informado CNPJ emitente, tratar Regime Especial de IE Única) | Obrig. | 231 | Rej. | Rejeição: IE do emitente não vinculada ao CNPJ |
 | 1C17-30 | 55/65 | Se informada IE do Emitente: – IE emitente não vinculada ao CPF (se informado CPF emitente) | Obrig. | 622 | Rej. | Rejeição: IE emitente não vinculada ao CPF |
@@ -3611,7 +3636,7 @@ Nota Fiscal Eletrônica MOC 7.0 – Anexo I, Leiaute e Regras de Validação da 
 | --- | --- | --- | --- | --- | --- | --- |
 | 1C17-38 | 65 | Se informada IE do Emitente: – Emitente não autorizado para emissão de NFC-e | Obrig. | 781 | Rej. | Rejeição: Emissor não habilitado para emissão da NFC-e |
 | 1C17-40 | 55/65 | Se informada IE do Emitente: – Emitente em situação irregular perante o Fisco | Obrig. | 301 | Den. | Uso Denegado: Irregularidade fiscal do emitente |
-| 1C17-50 | 55 | ~~Se IE do Emitente = "ISENTO" (unicamente para Nota Fiscal Avulsa): – Se não~~ ~~for NF-e Avulsa (excluída na NT 2018.001)~~ | Obrig. | 230 | Rej. | ~~Rejeição: IE do emitente não cadastrada~~ |
+| ~~1C17-50~~ | ~~55~~ | ~~Se IE do Emitente = "ISENTO" (unicamente para Nota Fiscal Avulsa): – Se não~~ ~~for NF-e Avulsa (excluída na NT 2018.001)~~ | ~~Obrig.~~ | ~~230~~ | ~~Rej.~~ | ~~Rejeição: IE do emitente não cadastrada~~ |
 | 1C17-60 | 55/65 | Mensagens opcionais no caso de IE não vinculada ao CNPJ/CPF. - Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: – CNPJ emitente não cadastrado | Facul. | 245 | Rej. | Rejeição: CNPJ Emitente não cadastrado |
 | 1C17-70 | 55 | Mensagens opcionais no caso de IE não vinculada ao CNPJ/CPF. - Acessar Cadastro de Pessoa Jurídica ou Pessoa Física: – CPF Emitente não cadastrado (NT 2011/004) | Facul. | 621 | Rej. | Rejeição: CPF Emitente não cadastrado |
 

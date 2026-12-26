@@ -262,14 +262,14 @@ O Ajuste SINIEF 10/2023 publicou a alteração no qual exclui a denegação na N
 
 | Campo-Seq |  | Modelo |  |  | Regra de Validação |  |  |  |  | Aplic. |  |  | Msg |  |  | Efeito | Descrição Erro |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 1C17-40 |  | 55/65 |  | - Emitente em situação irregular perante o Fisco |  |  |  |  |  | Obrig. |  |  | 301 |  | Den. | Uso Denegado: Irregularidade fiscal do emitente |  |
+|  | ~~1C17-40~~ |  | 55/65 |  | - Emitente em situação irregular perante o Fisco |  |  |  |  |  | ~~Obrig.~~ |  |  | 301 |  | Den. | Uso Denegado: Irregularidade fiscal do emitente |  |
 |  |  |  |  |  | ~~Observação: o aplicativo emissor de NFF garante que a solicitação~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | ~~de emissão da NF-e é realizada somente para contribuintes ativos;~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | ~~entretanto, como é possível que ocorra um atraso no envio do XML~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | ~~para o ambiente de autorização, nessa situação, de forma~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | ~~excepcional e transitória, poderá acontecer a autorização de uso de~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | ~~uma NF-e para um contribuinte que já não está mais ativo na UF (NT~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 2021.002) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | ~~2021.002)~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Quando o emissor tiver em situação irregular deverá ter a rejeição “781 - Rejeição: Emissor não habilitado para emissão da NFC-e”, da regra 1C17-38.
 

@@ -668,7 +668,7 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 |  |  |  |  |  | “Consumidor final”), preenchimento obrigatório dos campos do grupo opcional para |  |  |  |  |  |  |  |  |  |  |  |  | informações do ICMS Efetivo. [nItem: nnn] |  |  |  |  |
 |  |  |  |  |  | informações do ICMS Efetivo (N33) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  | Observação: Implementação opcional a critério da UF. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | N33-10 |  |  | 55/65 | Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento |  |  |  |  |  | Facul. |  | 906 |  |  | Rej. |  | ~~Rejeição: Não informados os campos do~~ |  |  |  |  |
+|  | ~~N33-10~~ |  |  | ~~55/65~~ | Se Informado CST = 60 ou CSOSN=500 e indFinal=1 (id:B25a), preenchimento |  |  |  |  |  | Facul. |  | ~~906~~ |  |  | ~~Rej.~~ |  | ~~Rejeição: Não informados os campos do~~ |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ~~grupo opcional para informações do ICMS~~ |  |  |  |  |
 
 Página 20 / 25
@@ -691,12 +691,12 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | Campo-Seq |  |  | Modelo |  |  | Regra de Validação |  |  |  |  |  |  |  |  | Aplic. | Msg |  |  | Efeito |  |  | Descrição Erro |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | ZD01-10 |  |  | 55/65 |  | Não informado o grupo de informações do responsável técnico |  |  |  |  |  |  |  |  | Facult. |  | 972 |  |  | Rej. |  | Rejeição: Obrigatória as informações do |  |  |
-|  |  |  |  |  |  | Observação: Implementação a critério da UF |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | responsável técnico |  |  |
+|  |  |  |  |  |  | ~~Observação: Implementação a critério da UF~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | responsável técnico |  |  |
 |  |  |  |  |  |  | Observação: Implementação futura, exceto as UF de AL, AM, MS, PE, PR, SC e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | TO que manterão a data originariamente prevista (07/05/2019) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | ZD02-10 |  |  | 55/65 |  | Informado CNPJ do responsável técnico inválido |  |  |  |  |  |  |  |  | Facult. |  | 973 |  |  | Rej. |  | Rejeição: CNPJ do responsável técnico |  |  |
 |  |  |  |  |  |  | – CNPJ com zeros, nulo ou DV inválido |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | inválido |  |  |
-|  |  |  |  |  |  | Observação: Implementação a critério da UF |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | ~~Observação: Implementação a critério da UF~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Observação: Implementação futura, exceto as UF de AL, AM, MS, PE, PR, SC e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | TO que manterão a data originariamente prevista (07/05/2019) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | ZD07-10 |  |  | 55/65 |  | Obrigatória a informação do identificador do CSRT (tag: idCSRT) e Hash do CSTR |  |  |  |  |  |  |  |  | Facult. |  | 975 |  |  | Rej. |  | Rejeição: Obrigatória a informação do |  |  |

@@ -430,8 +430,8 @@ As condições tratadas pelas validações realizadas pelas regras 1C17-10, 1C17
 | --- | --- | --- | --- | --- | --- | --- |
 | 1C17-10 | 55/65 | Se informada IE do Emitente e tpEmis &lt;&gt; 3-NFF (NT 2021.002): – Acessar Cadastro de Contribuinte da UF (Chave: IE Emitente) – IE Emitente não cadastrada | Obrig. | 230 | Rej. | Rejeição: IE do emitente não cadastrada |
 | 1C17-20 | 55/65 | – IE Emitente não vinculada ao CNPJ (se informado CNPJ emitente, tratar Regime Especial de IE Única) | Obrig. | 231 | Rej. | Rejeição: IE do emitente não vinculada ao CNPJ |
-| 1C17-30 | 55/65 | Se informada IE do Emitente e tpEmis &lt;&gt; 3-NFF (NT 2021.002): – IE emitente não vinculada ao CPF (se informado CPF emitente) | Obrig. | 622 | Rej. | Rejeição: IE emitente não vinculada ao CPF |
-| 1C17-34 | 55 | Se informada IE do Emitente e tpEmis &lt;&gt; 3-NFF (NT 2021.002): – Emitente não autorizado para emissão de NF-e | Obrig. | 203 | Rej. | Rejeição: Emissor não habilitado para emissão da NF-e |
+| 1C17-30 | 55/65 | ~~Se informada IE do Emitente e tpEmis &lt;&gt; 3-NFF (NT 2021.002):~~ – IE emitente não vinculada ao CPF (se informado CPF emitente) | Obrig. | 622 | Rej. | Rejeição: IE emitente não vinculada ao CPF |
+| 1C17-34 | 55 | ~~Se informada IE do Emitente e tpEmis &lt;&gt; 3-NFF (NT 2021.002):~~ – Emitente não autorizado para emissão de NF-e | Obrig. | 203 | Rej. | Rejeição: Emissor não habilitado para emissão da NF-e |
 | 1C17-38 | 65 | – Emitente não autorizado para emissão de NFC-e | Obrig. | 781 | Rej. | Rejeição: Emissor não habilitado para emissão da NFC-e |
 
 Página 14 / 21

@@ -427,9 +427,9 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualizaç�
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| I05f-10 | 55/65 | ~~Informado código de benefício fiscal (tag: cBenef) para CST sem~~ ~~benefício fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada~~ ~~no Portal Nacional da NF-e~~ ~~Observação: Implementação a critério da UF, por CST e por modelo de~~ | Facul. | 928 | Rej | ~~Rejeição: Informado código de benefício fiscal para CST sem benefício~~ |
+| ~~I05f-10~~ | ~~55/65~~ | ~~Informado código de benefício fiscal (tag: cBenef) para CST sem~~ ~~benefício fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada~~ ~~no Portal Nacional da NF-e~~ ~~Observação: Implementação a critério da UF, por CST e por modelo de~~ | ~~Facul.~~ | ~~928~~ | ~~Rej~~ | ~~Rejeição: Informado código de benefício fiscal para CST sem benefício~~ |
 |  |  |  |  |  |  | ~~fiscal [nItem: nnn]~~ |
-|  |  | DF-e. |  |  |  |  |
+|  |  | ~~DF-e.~~ |  |  |  |  |
 
 > **Riscado no original (texto retirado nesta versão):** /65 · I05f-10 · 55/65 · Informado código de benefício fiscal (tag: cBenef) para CST sem · benefício fiscal (CST = 00, 10, 60), conforme Tabela de apoio publicada · no Portal Nacional da NF-e · Observação: Implementação a critério da UF, por CST e por modelo de · DF-e. · Facul. · 928 · Rej · Rejeição: Informado código de benefício fiscal para CST sem benefício · fiscal [nItem: nnn]
 
@@ -437,9 +437,9 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualizaç�
 
 Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-| I05f-20 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com~~ | Facult . | 931 | Rej. | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal~~ |
+| ~~I05f-20~~ | ~~55/65~~ | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com~~ | Facult . | ~~931~~ | ~~Rej.~~ | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal~~ |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  | [nItem: nnn] |
+|  |  |  |  |  |  | ~~[nItem: nnn]~~ |
 |  |  | ~~benefício fiscal.~~ ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com~~ |  |  |  |  |
 |  |  | ~~CST de isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada~~ ~~no Portal Nacional da NF-e~~ |  |  |  |  |
 
@@ -461,7 +461,7 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualizaç�
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| I05f-30 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef), obrigatório~~ | Facult . | 934 | Rej. | ~~Rejeição: Não informado valor do ICMS desonerado ou o Motivo de~~ |
+| ~~I05f-30~~ | ~~55/65~~ | ~~Se informado código de benefício fiscal (tag: cBenef), obrigatório~~ | Facult . | ~~934~~ | ~~Rej.~~ | ~~Rejeição: Não informado valor do ICMS desonerado ou o Motivo de~~ |
 |  |  | ~~informar valor do ICMS desonerado (tag: vICMSDeson) e o motivo de~~ |  |  |  | ~~desoneração [nItem: nnn]~~ |
 |  |  | ~~desoneração (tag: motDesICMS)~~ ~~Observações: Implementação a critério da UF~~ |  |  |  |  |
 | I08-171 | 55 | NF-e (mod=55) com os CFOP=1.933, 2.933, 5.933 e 6.933 | Obrig. | 374 | Rej | Rejeição: CFOP incompatível com o grupo de tributação |
@@ -478,10 +478,10 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualizaç�
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| N07-10 | 55 | ~~Não informados campos de valores do CST 51 (Diferimento):~~ ~~- modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16),~~ | Facult . | 929 | Rej. | ~~Rejeição: Informado CST de diferimento sem as informações de~~ |
+| ~~N07-10~~ | ~~55~~ | ~~Não informados campos de valores do CST 51 (Diferimento):~~ ~~- modBC (id: N13), pRedBC (id: N14), vBC (id: N15), pICMS (id: N16),~~ | Facult . | ~~929~~ | ~~Rej.~~ | ~~Rejeição: Informado CST de diferimento sem as informações de~~ |
 |  |  |  |  |  |  | ~~diferimento [nItem: nnn]~~ |
 |  |  | ~~vICMSOp (id: N16a), pDif (id: N16b), vICMSDif (id: N16c), vICMS (id:~~ N17) ~~Observações: Implementação a critério da UF~~ |  |  |  |  |
-| N12-84 | 55/65 | ~~Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51,~~ | Facult . | 930 | Rej. | ~~Rejeição: CST com benefício fiscal e não informado o código de~~ |
+| ~~N12-84~~ | ~~55/65~~ | ~~Se informado CST com benefício fiscal (CST = 20, 30, 40, 41, 50, 51,~~ | Facult . | ~~930~~ | ~~Rej.~~ | ~~Rejeição: CST com benefício fiscal e não informado o código de~~ |
 |  |  | ~~60, 70 ou 90):~~ ~~- Obrigatório informar o código de benefício fiscal (tag: cBenef)~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e~~ ~~por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada~~ |  |  |  | ~~benefício fiscal [nItem: nnn]~~ |
 |  |  | ~~no Portal Nacional da NF-e~~ ~~Exceção: Não se aplica esta regra de validação no caso de CST=90 e:~~ |  |  |  |  |
 |  |  | ~~- Percentual de Redução de Base de Cálculo (tag: pRedBC) igual a~~ zero; ~~- e (Percentual de Redução de Base de Cálculo do ICMS-ST (tag:~~ ~~pRedBCST) igual a zero e operação interna (idDest=1).~~ |  |  |  |  |
@@ -507,14 +507,14 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualizaç�
 
 Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualização de Regras de Validação
 
-| N12-86 | 55/65 | Se informado CST e informado código de benefício fiscal: - Verificar se CST não possui código de benefício fiscal, conforme tabela de código de benefício fiscal por UF publicada no Portal Nacional da NF-e da Fazenda da respectiva UF. Observação 1: Implementação a critério da UF, e por modelo de DF-e e CST. Observação 2: Para o CST informado, o sistema apenas verifica se não existe qualquer cBenef na tabela publicada no Portal da NF-e Fazenda da respectiva UF, sem verificar a compatibilidade. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. | Facult . | 928 | Rej. | Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal [nItem: nnn] |
+| N12-86 | 55/65 | Se informado CST e informado código de benefício fiscal: - Verificar se CST não possui código de benefício fiscal, conforme tabela de código de benefício fiscal por UF publicada no Portal ~~Nacional da NF-e~~ da Fazenda da respectiva UF. Observação 1: Implementação a critério da UF, e por modelo de DF-e e CST. Observação 2: Para o CST informado, o sistema apenas verifica se não existe qualquer cBenef na tabela publicada no Portal da NF-e Fazenda da respectiva UF, sem verificar a compatibilidade. Exceção 1: a RV não se aplica quando Finalidade de emissão da NFe (tag: finNFe) igual a Devolução de Mercadoria e Identificador de local de destino da operação (tag: idDest) igual a Operação interestadual ou com o Exterior. Exceção 2: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a Devolução de Mercadoria; Exceção 3: a critério da UF, a RV não se aplica quando Finalidade de emissão da NF-e (tag: finNFe) igual a NF-e de Ajuste; Exceção 4: a critério da UF, a RV não se aplica quando Tipo de Operação (tag: tpNF) igual à Entrada. | Facult . | 928 | Rej. | Rejeição: Informado código de benefício fiscal para CST sem benefício fiscal [nItem: nnn] |
 | --- | --- | --- | --- | --- | --- | --- |
-| N12-88 | 55/65 | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com~~ | Facult . | 931 | Rej. | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal~~ |
-|  |  |  |  |  |  | [nItem: nnn] |
+| ~~N12-88~~ | ~~55/65~~ | ~~Se informado código de benefício fiscal (tag: cBenef):~~ ~~- verificar se tipo de código do benefício corresponde ao CST com~~ | Facult . | ~~931~~ | ~~Rej.~~ | ~~Rejeição: CST não corresponde ao tipo de código de benefício fiscal~~ |
+|  |  |  |  |  |  | ~~[nItem: nnn]~~ |
 |  |  | ~~benefício fiscal.~~ ~~Exemplo: Código de benefício fiscal de isenção deve ser utilizado com~~ |  |  |  |  |
 |  |  | ~~CST de isenção.~~ ~~Observação 1: Implementação a critério da UF, por modelo de DF-e e~~ |  |  |  |  |
 |  |  | ~~por CST.~~ ~~Observação 2: Tabela de código de benefício fiscal por UF publicada~~ |  |  |  |  |
-|  |  | no Portal Nacional da NF-e |  |  |  |  |
+|  |  | ~~no Portal Nacional da NF-e~~ |  |  |  |  |
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -621,7 +621,7 @@ Nota Fiscal Eletrônica Nota Técnica 2019.001 v1.54 – Criação e Atualizaç�
 
 | Campo-Seq | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1C03-10 | 55/65 | ~~Razão Social (tag: emit\xNome) do emitente diverge do informado no~~ | Facult . | 936 | Rej | ~~Rejeição: Razão Social do emitente diverge do informado no cadastro~~ da SEFAZ |
+| ~~1C03-10~~ | ~~55/65~~ | ~~Razão Social (tag: emit\xNome) do emitente diverge do informado no~~ | Facult . | ~~936~~ | ~~Rej~~ | ~~Rejeição: Razão Social do emitente diverge do informado no cadastro~~ da SEFAZ |
 |  |  | ~~cadastro da SEFAZ.~~ ~~Observação: Regra de validação opcional, a critério da UF.~~ |  |  |  |  |
 
 3.9 Banco de Dados: Destinatário

@@ -183,7 +183,7 @@ NT 2017.001 (GTIN)
 |  |  | Portal Nacional da NF-e. |  |  |  |  |  |  |  |  |
 | I03-30 | 55/65 | GTIN (tag: cEAN) em branco, campo sem informação. |  |  |  |  | Obrig. | 883 | Rej. | Rejeição: GTIN (cEAN) sem informação [nItem:999] |
 |  |  | ~~Observação 1: Regra de validação a partir de 02/01/2018 para~~ |  |  |  |  |  |  |  |  |
-|  |  | NF-e |  |  |  |  |  |  |  |  |
+|  |  | ~~NF-e~~ |  |  |  |  |  |  |  |  |
 |  |  | Observação 2: Regra de validação a partir de 01/12/2018 |  |  |  |  |  |  |  |  |
 | I12-10 | 55/65 | Se informado GTIN da unidade tributável (tag: cEANTrib) “SEM GTIN” ou Nulo): – cEANTrib com dígito de controle inválido Observação: Cálculo do dígito verificador em www.gs1.org/check-digit-calculator |  |  |  | &lt;&gt; | Obrig. | 612 | Rej. | Rejeição: GTIN da unidade tributável (cEANTrib) inválido [nItem:999] |
 | I12-20 | 55/65 | Se informado GTIN da unidade tributável (tag: cEANTrib) “SEM GTIN” ou Nulo): - Prefixo GS1 inválido, conforme tabela de prefixos publicada no Portal da NF-e Observação: |  |  | &lt;&gt; |  | Obrig. | 884 | Rej. | Rejeição: GTIN da unidade tributável (cEANTrib) com prefixo inválido [nItem:999] |
@@ -211,7 +211,7 @@ NT 2017.001 (GTIN)
 | I12-50 | 55/65 | Informado GTIN da unidade tributável como um agrupamento de produtos homogêneos (GTIN-14, tag: cEANTrib&gt;09999999999999 Exceção: a RV não se aplica em operações com exterior (idDest=3) Nota: No GTIN-14 o primeiro dígito identifica um agrupamento homogêneo de diversas unidades do mesmo produto. O GTIN da unidade tributável deve corresponder ao GTIN da menor unidade, ou seja, a menor apresentação comercializada no varejo, não podendo ser um GTIN-14. Observação: Regra de validação a partir de 02/04/2018 | Obrig. | 887 | Rej. | Rejeição: Informado GTIN de agrupamento de produtos homogêneos (GTIN-14) no GTIN da unidade tributável [nItem:999] |
 | I12-60 | 55/65 | GTIN da unidade tributável (tag: cEANTrib) em branco, campo sem informação. | Obrig. | 888 | Rej. | Rejeição: GTIN da unidade tributável (cEANTrib) sem informação [nItem:999] |
 |  |  | ~~Observação 1: Regra de validação a partir de 01/03/2018 para~~ |  |  |  |  |
-|  |  | NF-e |  |  |  |  |
+|  |  | ~~NF-e~~ |  |  |  |  |
 |  |  | Observação 2: Regra de validação a partir de 01/12/2018 |  |  |  |  |
 
 | e | &lt;&gt; “SEM GTIN” ou Nulo): |
@@ -246,16 +246,16 @@ NT 2017.001 (GTIN)
 |  |  | e NCM conforme vigência definida no ANEXO I.01; |  |  |  |  |  |  |
 |  |  | Observação 2: Para produtos que não possuem GTIN, utilizar a |  |  |  |  |  |  |
 |  |  | informação de "SEM GTIN" |  |  |  |  |  |  |
-| 7I03-20 | 55/65 | Se informado NCM de cigarro (NCM=24022000) e CNAE do |  |  | Obrig. | 889 | Rej. | Rejeição: Obrigatória a informação do GTIN para o produto |
+| ~~7I03-20~~ | 55/65 | Se informado NCM de cigarro (NCM=24022000) e CNAE do |  |  | Obrig. | 889 | Rej. | Rejeição: Obrigatória a informação do GTIN para o produto |
 |  |  | ~~emitente for de fabricação de produtos de fumo (CNAE iniciada~~ |  |  |  |  |  | ~~[nItem:999]~~ |
 |  |  | ~~em 121 ou 122)~~ |  |  |  |  |  |  |
 |  |  | ~~- Não informado GTIN (cEAN=Nulo). ou informado GTIN igual a~~ |  |  |  |  |  |  |
 |  |  | ~~“SEM GTIN” (cEAN=”SEM GTIN”).~~ |  |  |  |  |  |  |
 |  |  | ~~Observação 3: Regra de validação a partir de 01/02/2018~~ |  |  |  |  |  |  |
-| 7I03-30 | 55/65 | Se informado grupo de medicamentos (tag: med, id: K01) e CNAE |  |  | Obrig. | 889 | Rej. | Rejeição: Obrigatória a informação do GTIN para o produto |
+| ~~7I03-30~~ | 55/65 | Se informado grupo de medicamentos (tag: med, id: K01) e CNAE |  |  | Obrig. | 889 | Rej. | Rejeição: Obrigatória a informação do GTIN para o produto |
 |  |  | ~~do emitente for de fabricação de produtos farmoquímicos e~~ |  |  |  |  |  | ~~[nItem:999]~~ |
 |  |  | ~~farmacêuticos (CNAE iniciada em 211 e 212)~~ |  |  |  |  |  |  |
-|  |  | - Não informado GTIN (cEAN=Nulo). |  |  |  |  |  |  |
+|  |  | ~~- Não informado GTIN (cEAN=Nulo).~~ |  |  |  |  |  |  |
 |  |  | ~~Observação 3: Regra de validação a partir de 01/03/2018.~~ |  |  |  |  |  |  |
 
 Observação 1: Regra de validação se aplica por grupo de CNAE conforme vigência definida no ANEXO I.01; Observação 2: Para produtos que não possuem GTIN, utilizar a informação de "SEM GTIN"

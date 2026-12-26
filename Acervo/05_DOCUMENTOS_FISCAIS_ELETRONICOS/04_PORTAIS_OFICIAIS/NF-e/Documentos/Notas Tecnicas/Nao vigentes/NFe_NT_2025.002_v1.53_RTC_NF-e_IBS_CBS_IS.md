@@ -2150,7 +2150,7 @@ Grupo VC. Referenciamento de item de outro Documento Fiscal Eletrônico - DF-e
 |  |  | - DF-e Referenciado (tag: DFeReferenciado/chaveAcesso) não informado |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | VC02-14 | 55 | Se NF-e de devolução de mercadoria (tag: finNFe = 4): |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Obrig. | 321 | Rejeição: NF-e de devolução de mercadoria não possui |  |  |
 |  |  |  | - Se não informado documento fiscal referenciado no cabeçalho (tag: refNFe): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | documento fiscal referenciado | ~~por item~~ | [nItem: 999] |
-|  |  | - Não informado documento fiscal referenciado |  |  |  | a nível de |  |  | no | item (tag: |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | - Não informado documento fiscal referenciado |  |  |  | ~~a nível de~~ |  |  | no | item (tag: |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | DFeReferenciado/chaveAcesso) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Exceção: não aplicar esta regra para os CFOP 5.921 e 6.921. (NT 2013/005 v1.20) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | ~~Observação 1: Fica proibido o referenciamento da Nota na tag “refNFe” na devolução,~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
