@@ -1,0 +1,873 @@
+---
+titulo: "NR-9: avaliação e controle das exposições a agentes físicos, químicos e biológicos"
+norma: "NR-9: avaliação e controle das exposições a agentes físicos, químicos e biológicos"
+area: "Segurança e saúde no trabalho"
+aplicacao_pratica: "Departamento pessoal, folha de pagamento, controle de ponto, contabilidade, advocacia trabalhista e previdenciária"
+otimizado_para_ia: true
+orgao: "Ministério do Trabalho e Emprego"
+fonte: "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-09-atualizada-2026.pdf"
+baixado_em: "2026-12-26"
+versao_texto: "alterada até a Portaria MTE 105/2026"
+situacao: "vigente"
+palavras_chave:
+  - norma regulamentadora
+  - agentes nocivos
+  - calor
+  - esocial s-2240
+---
+
+# NR-9: avaliação e controle das exposições a agentes físicos, químicos e biológicos
+
+<!-- página 1 -->
+
+NR-09 - AVALIAÇÃO E CONTROLE DAS EXPOSIÇÕES OCUPACIONAIS A AGENTES FÍSICOS,
+
+QUÍMICOS E BIOLÓGICOS
+
+Publicação D.O.U. Portaria MTb nº 3.214, de 08 de junho de 1978 06/07/78 Alterações/Atualizações D.O.U. Portaria SSST nº 25, de 29 de dezembro de 1994 30/12/94 Portaria MTE nº 1.297, de 13 de agosto de 2014 14/08/14 Portaria MTE nº 1.471, de 24 de setembro de 2014 25/09/14 Portaria MTb nº 1.109, de 21 de setembro de 2016 22/09/16 Portaria MTb nº 871, de 06 de julho de 2017 07/07/17 Portaria SEPRT nº 915, de 30 de julho de 2019 31/09/19 Portaria SEPRT nº 1.358, de 09 de dezembro de 2019 10/12/19 Portaria SEPRT nº 1.359, de 09 de dezembro de 2019 10/12/19 Portaria SEPRT nº 6.735, de 10 de março de 2020 12/03/20 Portaria SEPRT nº 1.295, de 02 de fevereiro de 2021 03/02/21 Portaria SEPRT nº 8.873, de 23 de julho de 2021 26/07/21 Portaria MTP nº 426, de 07 de outubro de 2021 08/10/21 Portaria MTE nº 105, de 29 de janeiro de 2026 30/01/26 (Redação dada pela Portaria SEPRT nº 6.735, de 10 de março de 2020) SUMÁRIO
+
+9.1 Objetivo
+
+9.2 Campo de Aplicação
+
+9.3 Identificação das Exposições Ocupacionais aos Agentes Físicos, Químicos e Biológicos
+
+9.4 Avaliação das Exposições Ocupacionais aos Agentes Físicos, Químicos e Biológicos
+
+9.5 Medidas de Prevenção e Controle das Exposições Ocupacionais aos Agentes Físicos, Químicos e Biológicos
+
+9.6 Disposições Transitórias
+
+Anexo I - Vibração
+
+~~Anexo II - Exposição Ocupacional ao Benzeno em Postos Revendedores de Combustíveis - PRC~~ (Revogado pela Portaria MTP nº 426, de 07 de outubro de 2021)
+
+Anexo III - Calor 9.1 Objetivo 9.1.1 Esta Norma Regulamentadora - NR estabelece os requisitos para a avaliação das exposições ocupacionais a agentes físicos, químicos e biológicos quando identificados no Programa de Gerenciamento de Riscos - PGR, previsto na NR-1, e subsidiá-lo quanto às medidas de prevenção para os riscos ocupacionais.
+
+1
+
+Este texto não substitui o publicado no DOU
+
+> **Riscado no original (texto retirado nesta versão):** Anexo II - Exposição Ocupacional ao Benzeno em Postos Revendedores de Combustíveis - PRC
+
+
+
+<!-- página 2 -->
+
+9.2 Campo de Aplicação 9.2.1 As medidas de prevenção estabelecidas nesta Norma se aplicam onde houver exposições ocupacionais aos agentes físicos, químicos e biológicos. 9.2.1.1 A abrangência e profundidade das medidas de prevenção dependem das características das exposições e das necessidades de controle. 9.2.2 Esta NR e seus anexos devem ser utilizados para fins de prevenção e controle dos riscos ocupacionais causados por agentes físicos, químicos e biológicos. 9.2.2.1 Para fins de caracterização de atividades ou operações insalubres ou perigosas, devem ser aplicadas as disposições previstas na NR-15 - Atividades e operações insalubres e NR-16 - Atividades e operações perigosas. 9.3 Identificação das Exposições Ocupacionais aos Agentes Físicos, Químicos e Biológicos 9.3.1 A identificação das exposições ocupacionais aos agentes físicos, químicos e biológicos deverá considerar:
+
+a) descrição das atividades;
+
+b) identificação do agente e formas de exposição;
+
+c) possíveis lesões ou agravos à saúde relacionados às exposições identificadas;
+
+d) fatores determinantes da exposição;
+
+e) medidas de prevenção já existentes; e
+
+f) identificação dos grupos de trabalhadores expostos. 9.4 Avaliação das Exposições Ocupacionais aos Agentes Físicos, Químicos e Biológicos 9.4.1 Deve ser realizada análise preliminar das atividades de trabalho e dos dados já disponíveis relativos aos agentes físicos, químicos e biológicos, a fim de determinar a necessidade de adoção direta de medidas de prevenção ou de realização de avaliações qualitativas ou, quando aplicáveis, de avaliações quantitativas. 9.4.2 A avaliação quantitativa das exposições ocupacionais aos agentes físicos, químicos e biológicos, quando necessária, deverá ser realizada para:
+
+a) comprovar o controle da exposição ocupacional aos agentes identificados;
+
+b) dimensionar a exposição ocupacional dos grupos de trabalhadores;
+
+c) subsidiar o equacionamento das medidas de prevenção. 9.4.2.1 A avaliação quantitativa deve ser representativa da exposição ocupacional, abrangendo aspectos organizacionais e condições ambientais que envolvam o trabalhador no exercício das suas atividades.
+
+2
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 3 -->
+
+9.4.3 Os resultados das avaliações das exposições ocupacionais aos agentes físicos, químicos e biológicos devem ser incorporados ao inventário de riscos do PGR. 9.4.4 As avaliações das exposições ocupacionais devem ser registradas pela organização, conforme os aspectos específicos constantes nos Anexos desta NR. 9.5 Medidas de Prevenção e Controle das Exposições Ocupacionais aos Agentes Físicos, Químicos e Biológicos 9.5.1 As medidas de prevenção e controle das exposições ocupacionais referentes a cada agente físico, químico e biológico estão estabelecidas nos Anexos desta NR. 9.5.2 Devem ser adotadas as medidas necessárias para a eliminação ou o controle das exposições ocupacionais relacionados aos agentes físicos, químicos e biológicos, de acordo com os critérios estabelecidos nos Anexos desta NR, em conformidade com o PGR. 9.5.3 As medidas de prevenção e controle das exposições ocupacionais integram os controles dos riscos do PGR e devem ser incorporados ao Plano de Ação. 9.6 Disposições Transitórias 9.6.1 Enquanto não forem estabelecidos os Anexos a esta Norma, devem ser adotados para fins de medidas de prevenção:
+
+a) os critérios e limites de tolerância constantes na NR-15 e seus anexos;
+
+b) como nível de ação para agentes químicos, a metade dos limites de tolerância;
+
+c) como nível de ação para o agente físico ruído, a metade da dose. 9.6.1.1 Na ausência de limites de tolerância previstos na NR-15 e seus anexos, devem ser utilizados como referência para a adoção de medidas de prevenção aqueles previstos pela American Conference of Governmental Industrial Higyenists - ACGIH. 9.6.1.2 Considera-se nível de ação, o valor acima do qual devem ser implementadas ações de controle sistemático de forma a minimizar a probabilidade de que as exposições ocupacionais ultrapassem os limites de exposição.
+
+ANEXO I da NR-09
+
+VIBRAÇÃO (Inserido pela Portaria MTP nº 426, de 07 de outubro de 2021)
+
+SUMÁRIO 1. Objetivos 2. Campo de Aplicação 3. Disposições Gerais 4. Avaliação Preliminar da Exposição
+
+3
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 4 -->
+
+5. Avaliação Quantitativa da Exposição 6. Medidas de Prevenção 1. Objetivos 1.1 Estabelecer os requisitos para a avaliação da exposição ocupacional às Vibrações em Mãos e Braços - VMB e às Vibrações de Corpo Inteiro - VCI, quando identificadas no Programa de Gerenciamento de Riscos - PGR, previsto na NR-01, e subsidiá-lo quanto às medidas de prevenção. 2. Campo de Aplicação 2.1 As disposições estabelecidas neste Anexo se aplicam onde houver exposição ocupacional às Vibrações em Mãos e Braços - VMB e às Vibrações de Corpo Inteiro - VCI. 3. Disposições Gerais 3.1 As organizações devem adotar medidas de prevenção e controle da exposição às vibrações mecânicas que possam afetar a segurança e a saúde dos trabalhadores, eliminando o risco ou, onde comprovadamente não houver tecnologia disponível, reduzindo-o aos menores níveis possíveis. 3.1.1 No processo de eliminação ou redução dos riscos relacionados à exposição às vibrações mecânicas devem ser considerados, entre outros fatores, os esforços físicos e aspectos posturais. 3.2 A organização deve comprovar, no âmbito das ações de manutenção preventiva e corretiva de veículos, máquinas, equipamentos e ferramentas, a adoção de medidas que visem o controle e a redução da exposição a vibrações. 3.3 As ferramentas manuais vibratórias que produzam acelerações superiores a 2,5 m/s2 nas mãos dos operadores devem informar junto às suas especificações técnicas a vibração emitida pelas mesmas, indicando as normas de ensaio que foram utilizadas para a medição. 4. Avaliação Preliminar da Exposição 4.1 Deve ser realizada avaliação preliminar da exposição às VMB e VCI, considerando os seguintes aspectos:
+
+a) ambientes de trabalho, processos, operações e condições de exposição;
+
+b) características das máquinas, veículos, ferramentas ou equipamentos de trabalho;
+
+c) informações fornecidas por fabricantes sobre os níveis de vibração gerados por ferramentas, veículos, máquinas ou equipamentos envolvidos na exposição, quando disponíveis;
+
+d) condições de uso e estado de conservação de veículos, máquinas, equipamentos e ferramentas, incluindo componentes ou dispositivos de isolamento e amortecimento que interfiram na exposição de operadores ou condutores;
+
+e) características da superfície de circulação, cargas transportadas e velocidades de operação, no caso de VCI;
+
+4
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 5 -->
+
+f) estimativa de tempo efetivo de exposição diária;
+
+g) constatação de condições específicas de trabalho que possam contribuir para o agravamento dos efeitos decorrentes da exposição;
+
+h) esforços físicos e aspectos posturais;
+
+i) dados de exposição ocupacional existentes; e
+
+j) informações ou registros relacionados a queixas e antecedentes médicos relacionados aos trabalhadores expostos. 4.2 Os resultados da avaliação preliminar devem subsidiar a adoção de medidas preventivas e corretivas, sem prejuízo de outras medidas previstas nas demais NR. 4.3 Se a avaliação preliminar não for suficiente para permitir a tomada de decisão quanto à necessidade de implantação de medidas preventivas e corretivas, deve-se proceder à avaliação quantitativa da exposição. 5. Avaliação Quantitativa da Exposição 5.1 A avaliação quantitativa deve ser representativa da exposição, abrangendo aspectos organizacionais e condições ambientais que envolvam o trabalhador no exercício de suas funções. 5.1.1 Os procedimentos de avaliação quantitativa para VCI e VMB, a serem adotados no âmbito deste anexo, são aqueles estabelecidos nas Normas de Higiene Ocupacional – NHO, publicadas pela FUNDACENTRO. 5.2 Avaliação quantitativa da exposição dos trabalhadores às VMB. 5.2.1 A avaliação da exposição ocupacional à vibração em mãos e braços deve ser feita utilizando-se sistemas de medição que permitam a obtenção da aceleração resultante de exposição normalizada (aren), parâmetro representativo da exposição diária do trabalhador. 5.2.2 O nível de ação para a avaliação da exposição ocupacional diária à vibração em mãos e braços corresponde a um valor de aceleração resultante de exposição normalizada (aren) de 2,5 m/s2. 5.2.3 O limite de exposição ocupacional diária à vibração em mãos e braços corresponde a um valor de aceleração resultante de exposição normalizada (aren) de 5 m/s2. 5.2.4 As situações de exposição ocupacional superior ao nível de ação, independentemente do uso de equipamentos de proteção individual, implicam obrigatória adoção de medidas de caráter preventivo, sem prejuízo do disposto no subitem 1.5.5 da NR-01 5.2.5 As situações de exposição ocupacional superior ao limite de exposição, independentemente do uso de equipamentos de proteção individual, implicam obrigatória adoção de medidas de caráter corretivo, sem prejuízo do disposto no subitem 1.5.5 da NR-01.
+
+5
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 6 -->
+
+5.3 Avaliação quantitativa da exposição dos trabalhadores às VCI. 5.3.1 A avaliação da exposição ocupacional à vibração de corpo inteiro deve ser feita utilizando-se sistemas de medição que permitam a determinação da aceleração resultante de exposição normalizada (aren) e do valor da dose de vibração resultante (VDVR), parâmetros representativos da exposição diária do trabalhador. 5.3.2 O nível de ação para a avaliação da exposição ocupacional diária à vibração de corpo inteiro corresponde a um valor da aceleração resultante de exposição normalizada (aren) de 0,5m/s2, ou ao valor da dose de vibração resultante (VDVR) de 9,1m/s1,75. 5.3.3 O limite de exposição ocupacional diária à vibração de corpo inteiro corresponde ao:
+
+a) valor da aceleração resultante de exposição normalizada (aren) de 1,1 m/s2; ou
+
+b) valor da dose de vibração resultante (VDVR) de 21,0 m/s1,75. 5.3.3.1 Para fins de caracterização da exposição, a organização deve comprovar a avaliação dos dois parâmetros acima descritos. 5.3.4 As situações de exposição ocupacional superiores ao nível de ação implicam obrigatória adoção de medidas de caráter preventivo, sem prejuízo do disposto no subitem 1.5.5 da NR-01. 5.3.5 As situações de exposição ocupacional superiores ao limite de exposição ocupacional implicam obrigatória adoção de medidas de caráter corretivo, sem prejuízo do disposto no subitem 1.5.5 da NR-01. 6. Medidas de Prevenção 6.1 As medidas de prevenção devem contemplar:
+
+a) avaliação periódica da exposição;
+
+b) orientação dos trabalhadores quanto aos riscos decorrentes da exposição à vibração e à utilização adequada dos equipamentos de trabalho, bem como quanto ao direito de comunicar aos seus superiores sobre níveis anormais de vibração observados durante suas atividades;
+
+c) vigilância da saúde dos trabalhadores focada nos efeitos da exposição à vibração; e
+
+d) adoção de procedimentos e métodos de trabalho alternativos que permitam reduzir a exposição a vibrações mecânicas. 6.1.1 As medidas de prevenção descritas neste item não excluem outras medidas que possam ser consideradas necessárias ou recomendáveis em função das particularidades de cada condição de trabalho. 6.2 As medidas de caráter corretivo devem contemplar, no mínimo, uma das medidas abaixo, obedecida a hierarquia prevista na alínea “g” do subitem 1.4.1 da NR-01:
+
+6
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 7 -->
+
+a) no caso de exposição às VMB, modificação do processo ou da operação de trabalho, podendo envolver: a substituição de ferramentas e acessórios; a reformulação ou a reorganização de bancadas e postos de trabalho; a alteração das rotinas ou dos procedimentos de trabalho; a adequação do tipo de ferramenta, do acessório utilizado e das velocidades operacionais;
+
+b) no caso de exposição às VCI, modificação do processo ou da operação de trabalho, podendo envolver: o reprojeto de plataformas de trabalho; a reformulação, a reorganização ou a alteração das rotinas ou dos procedimentos e organização do trabalho; a adequação de veículos utilizados, especialmente pela adoção de assentos antivibratórios; a melhoria das condições e das características dos pisos e pavimentos utilizados para circulação das máquinas e dos veículos;
+
+c) redução do tempo e da intensidade de exposição diária à vibração; e
+
+d) alternância de atividades ou operações que gerem exposições a níveis mais elevados de vibração com outras que não apresentem exposições ou impliquem exposições a menores níveis. 6.2.1 As medidas de caráter corretivo mencionadas não excluem outras medidas que possam ser consideradas necessárias ou recomendáveis em função das particularidades de cada condição de trabalho.
+
+ANEXO II da NR-09 ~~EXPOSIÇÃO OCUPACIONAL AO BENZENO EM POSTOS REVENDEDORES DE COMBUSTÍVEIS~~
+
+(Revogado pela Portaria MTP nº 426, de 07 de outubro de 2021) ~~Sumário:~~ ~~1. Objetivo e Campo de Aplicação~~ ~~2. Responsabilidades~~ ~~3. Dos Direitos dos Trabalhadores~~ ~~4. Da Comissão Interna de Prevenção de Acidentes - CIPA~~ ~~5. Da Capacitação dos Trabalhadores~~ ~~6. Do Programa de Controle Médico de Saúde Ocupacional - PCMSO~~ ~~7. Da Avaliação Ambiental~~ ~~8. Procedimentos Operacionais~~ ~~9. Atividades Operacionais~~ ~~10. Ambientes de Trabalho Anexos~~ ~~11. Uniformes 12. Equipamentos de Proteção Individual - EPI~~ ~~13. Sinalização referente ao Benzeno~~ ~~14. Controle Coletivo de Exposição durante o abastecimento~~ ~~1. Objetivo e Campo de Aplicação~~
+
+~~1.1 Este anexo estabelece os requisitos mínimos de segurança e saúde no trabalho para as atividades com exposição ocupacional ao benzeno em Postos Revendedores de Combustíveis - PRC contendo essa substância. Estes requisitos devem complementar as exigências e orientações já previstas na legislação de Segurança e Saúde no Trabalho - SST em vigor no Brasil.~~
+
+~~1.1.1 Para fins deste anexo, consideram-se Postos Revendedores de Combustíveis - PRC contendo benzeno o estabelecimento localizado em terra firme que revende, a varejo, combustíveis~~
+
+7
+
+Este texto não substitui o publicado no DOU
+
+> **Riscado no original (texto retirado nesta versão):** EXPOSIÇÃO OCUPACIONAL AO BENZENO EM POSTOS REVENDEDORES DE COMBUSTÍVEIS · Sumário: · 1. Objetivo e Campo de Aplicação · 2. Responsabilidades · 3. Dos Direitos dos Trabalhadores · 4. Da Comissão Interna de Prevenção de Acidentes - CIPA · 5. Da Capacitação dos Trabalhadores · 6. Do Programa de Controle Médico de Saúde Ocupacional - PCMSO · 7. Da Avaliação Ambiental · 8. Procedimentos Operacionais · 9. Atividades Operacionais · 10. Ambientes de Trabalho Anexos · 11. Uniformes 12. Equipamentos de Proteção Individual - EPI · 13. Sinalização referente ao Benzeno · 14. Controle Coletivo de Exposição durante o abastecimento · 1. Objetivo e Campo de Aplicação · 1.1 Este anexo estabelece os requisitos mínimos de segurança e saúde no trabalho para as atividades · com exposição ocupacional ao benzeno em Postos Revendedores de Combustíveis - PRC contendo · essa substância. Estes requisitos devem complementar as exigências e orientações já previstas na · legislação de Segurança e Saúde no Trabalho - SST em vigor no Brasil. · 1.1.1 Para fins deste anexo, consideram-se Postos Revendedores de Combustíveis - PRC contendo · benzeno o estabelecimento localizado em terra firme que revende, a varejo, combustíveis
+
+
+
+<!-- página 8 -->
+
+~~automotivos e abastece tanque de consumo dos veículos automotores terrestres ou em embalagens certificadas pelo INMETRO.~~
+
+~~2. Responsabilidades~~
+
+~~2.1 Cabe ao empregador~~
+
+~~2.1.1 Cumprir e fazer cumprir o presente anexo.~~
+
+~~2.1.2 Só permitir a contratação de serviços de outras empresas desde que faça constar no contrato a obrigatoriedade do cumprimento das medidas de SST previstas neste anexo.~~
+
+~~2.1.2.1 Os PRC devem adequar os contratos de prestação de serviços vigentes às disposições desta norma.~~
+
+~~2.1.3 Interromper todo e qualquer tipo de atividade que exponha os trabalhadores a condições de risco grave e iminente para a sua segurança ou saúde.~~
+
+~~2.1.4 Fornecer às empresas contratadas as informações sobre os riscos potenciais e às medidas preventivas de exposição ao benzeno, na área da instalação em que desenvolvem suas atividades.~~
+
+~~2.1.5 Prestar as informações que se fizerem necessárias, quando solicitadas formalmente pelos órgãos fiscalizadores competentes com relação às disposições objeto deste anexo.~~
+
+~~2.1.6 Informar os trabalhadores sobre os riscos potenciais de exposição ao benzeno que possam afetar sua segurança e saúde, bem como as medidas preventivas necessárias.~~
+
+~~2.1.7 Manter as Fichas com Dados de Segurança de Produto Químico dos combustíveis à disposição dos trabalhadores, em local de fácil acesso para consulta.~~
+
+~~2.1.8 Dar conhecimento sobre os procedimentos operacionais aos trabalhadores com o objetivo de informar sobre os riscos da exposição ao benzeno e as medidas de prevenção necessárias.~~
+
+~~2.2 Cabe aos trabalhadores~~
+
+~~2.2.1 Zelar pela sua segurança e saúde ou de terceiros que possam ser afetados pela exposição ao benzeno.~~
+
+~~2.2.2 Comunicar imediatamente ao seu superior hierárquico as situações que considerem representar risco grave e iminente para sua segurança e saúde ou para a de terceiros.~~
+
+~~2.2.3 Não utilizar flanela, estopa e tecidos similares para a contenção de respingos e extravasamentos, conforme previsto no item 9.7 deste anexo.~~
+
+~~2.2.4 Usar os Equipamentos de Proteção Individual - EPI apenas para a finalidade a que se destinam, responsabilizando-se pela sua guarda e conservação, devendo comunicar ao empregador qualquer alteração que o torne impróprio para o uso, bem como cumprir as determinações do empregador sobre o uso adequado.~~
+
+~~3. Dos Direitos dos Trabalhadores~~
+
+~~3.1 São direitos dos trabalhadores, além do previsto na legislação vigente~~
+
+~~3.1.1 Serem informados sobre os riscos potenciais de exposição ao benzeno que possam afetar sua segurança e saúde, bem como as medidas preventivas necessárias.~~
+
+~~3.1.2 Quando o trabalhador tiver convicção, fundamentada em sua capacitação e experiência, de que exista risco grave e iminente para a sua segurança e saúde ou para a de terceiros, deve~~
+
+8
+
+Este texto não substitui o publicado no DOU
+
+> **Riscado no original (texto retirado nesta versão):** automotivos e abastece tanque de consumo dos veículos automotores terrestres ou em embalagens · certificadas pelo INMETRO. · 2. Responsabilidades · 2.1 Cabe ao empregador · 2.1.1 Cumprir e fazer cumprir o presente anexo. · 2.1.2 Só permitir a contratação de serviços de outras empresas desde que faça constar no contrato · a obrigatoriedade do cumprimento das medidas de SST previstas neste anexo. · 2.1.2.1 Os PRC devem adequar os contratos de prestação de serviços vigentes às disposições desta · norma. · 2.1.3 Interromper todo e qualquer tipo de atividade que exponha os trabalhadores a condições de · risco grave e iminente para a sua segurança ou saúde. · 2.1.4 Fornecer às empresas contratadas as informações sobre os riscos potenciais e às medidas · preventivas de exposição ao benzeno, na área da instalação em que desenvolvem suas atividades. · 2.1.5 Prestar as informações que se fizerem necessárias, quando solicitadas formalmente pelos · órgãos fiscalizadores competentes com relação às disposições objeto deste anexo. · 2.1.6 Informar os trabalhadores sobre os riscos potenciais de exposição ao benzeno que possam · afetar sua segurança e saúde, bem como as medidas preventivas necessárias. · 2.1.7 Manter as Fichas com Dados de Segurança de Produto Químico dos combustíveis à disposição · dos trabalhadores, em local de fácil acesso para consulta. · 2.1.8 Dar conhecimento sobre os procedimentos operacionais aos trabalhadores com o objetivo de · informar sobre os riscos da exposição ao benzeno e as medidas de prevenção necessárias. · 2.2 Cabe aos trabalhadores · 2.2.1 Zelar pela sua segurança e saúde ou de terceiros que possam ser afetados pela exposição ao · benzeno. · 2.2.2 Comunicar imediatamente ao seu superior hierárquico as situações que considerem · representar risco grave e iminente para sua segurança e saúde ou para a de terceiros. · 2.2.3 Não utilizar flanela, estopa e tecidos similares para a contenção de respingos e · extravasamentos, conforme previsto no item 9.7 deste anexo. · 2.2.4 Usar os Equipamentos de Proteção Individual - EPI apenas para a finalidade a que se destinam, · responsabilizando-se pela sua guarda e conservação, devendo comunicar ao empregador qualquer · alteração que o torne impróprio para o uso, bem como cumprir as determinações do empregador · sobre o uso adequado. · 3. Dos Direitos dos Trabalhadores · 3.1 São direitos dos trabalhadores, além do previsto na legislação vigente · 3.1.1 Serem informados sobre os riscos potenciais de exposição ao benzeno que possam afetar sua · segurança e saúde, bem como as medidas preventivas necessárias. · 3.1.2 Quando o trabalhador tiver convicção, fundamentada em sua capacitação e experiência, de · que exista risco grave e iminente para a sua segurança e saúde ou para a de terceiros, deve
+
+
+
+<!-- página 9 -->
+
+~~suspender a tarefa e informar imediatamente ao seu superior hierárquico para que sejam tomadas todas as medidas de correção adequadas. Após avaliar a situação e se constatar a existência da condição de risco grave e iminente, o superior hierárquico manterá a suspensão da tarefa, até que venha a ser normalizada a referida situação.~~
+
+~~4. Da Comissão Interna de Prevenção de Acidentes - CIPA~~
+
+~~4.1 Aplicam-se aos PRC as disposições da NR-5.~~
+
+~~4.1.1 O conteúdo do treinamento referente ao item 5.33 da NR-5, dado aos membros da CIPA ou designado, nos PRC que operem com combustíveis líquidos contendo benzeno, deve enfatizar informações sobre os riscos da exposição ocupacional a essa substância, assim como as medidas preventivas, observando o conteúdo do item 5.1.1 deste anexo.~~
+
+~~5. Da Capacitação dos Trabalhadores~~
+
+~~5.1 Os trabalhadores que exerçam suas atividades com risco de exposição ocupacional ao benzeno devem receber capacitação com carga horária mínima de 4 (quatro) horas.~~
+
+~~5.1.1 O conteúdo da capacitação a que se refere o item 5.1 deve contemplar os seguintes temas:~~
+
+~~a) riscos de exposição ao benzeno e vias de absorção;~~
+
+~~b) conceitos básicos sobre monitoramento ambiental, biológico e de saúde;~~
+
+~~c) sinais e sintomas de intoxicação ocupacional por benzeno;~~
+
+~~d) medidas de prevenção; e) procedimentos de emergência;~~
+
+~~e) caracterização básica das instalações, atividades de risco e pontos de possíveis emissões de~~
+
+benzeno;
+
+f) ~~dispositivos legais sobre o benzeno.~~
+
+~~5.1.1.1 A capacitação referida no item 5.1 deve enfatizar a identificação das situações de risco de exposição ao benzeno e as medidas de prevenção nas atividades de maior risco abaixo elencadas:~~
+
+~~a) conferência do produto no caminhão-tanque no ato do descarregamento;~~
+
+~~b) coleta de amostras no caminhão-tanque com amostrador específico;~~
+
+~~c) medição volumétrica de tanque subterrâneo com régua;~~
+
+~~d) estacionamento do caminhão, aterramento e conexão via mangotes aos tanques subterrâneos;~~
+
+~~e) descarregamento de combustíveis para os tanques subterrâneos;~~
+
+~~e) desconexão dos mangotes e retirada do conteúdo residual;~~
+
+~~f) abastecimento de combustível para veículos;~~
+
+~~g) abastecimento de combustíveis em recipientes certificados;~~
+
+~~h) análises físico-químicas para o controle de qualidade dos produtos comercializados;~~
+
+~~i) limpeza de válvulas, bombas e seus compartimentos de contenção de vazamentos;~~
+
+~~j) esgotamento e limpeza de caixas separadoras;~~
+
+~~k) limpeza de caixas de passagem e canaletas;~~
+
+~~l) aferição de bombas de abastecimento;~~
+
+9
+
+Este texto não substitui o publicado no DOU
+
+> **Riscado no original (texto retirado nesta versão):** suspender a tarefa e informar imediatamente ao seu superior hierárquico para que sejam tomadas · todas as medidas de correção adequadas. Após avaliar a situação e se constatar a existência da · condição de risco grave e iminente, o superior hierárquico manterá a suspensão da tarefa, até que · venha a ser normalizada a referida situação. · 4. Da Comissão Interna de Prevenção de Acidentes - CIPA · 4.1 Aplicam-se aos PRC as disposições da NR-5. · 4.1.1 O conteúdo do treinamento referente ao item 5.33 da NR-5, dado aos membros da CIPA ou · designado, nos PRC que operem com combustíveis líquidos contendo benzeno, deve enfatizar · informações sobre os riscos da exposição ocupacional a essa substância, assim como as medidas · preventivas, observando o conteúdo do item 5.1.1 deste anexo. · 5. Da Capacitação dos Trabalhadores · 5.1 Os trabalhadores que exerçam suas atividades com risco de exposição ocupacional ao benzeno · devem receber capacitação com carga horária mínima de 4 (quatro) horas. · 5.1.1 O conteúdo da capacitação a que se refere o item 5.1 deve contemplar os seguintes temas: · a) riscos de exposição ao benzeno e vias de absorção; · b) conceitos básicos sobre monitoramento ambiental, biológico e de saúde; · c) sinais e sintomas de intoxicação ocupacional por benzeno; · d) medidas de prevenção; e) procedimentos de emergência; · e) caracterização básica das instalações, atividades de risco e pontos de possíveis emissões de · benzeno; · f) · dispositivos legais sobre o benzeno. · 5.1.1.1 A capacitação referida no item 5.1 deve enfatizar a identificação das situações de risco de · exposição ao benzeno e as medidas de prevenção nas atividades de maior risco abaixo elencadas: · a) conferência do produto no caminhão-tanque no ato do descarregamento; · b) coleta de amostras no caminhão-tanque com amostrador específico; · c) medição volumétrica de tanque subterrâneo com régua; · d) estacionamento do caminhão, aterramento e conexão via mangotes aos tanques subterrâneos; · e) descarregamento de combustíveis para os tanques subterrâneos; · e) desconexão dos mangotes e retirada do conteúdo residual; · f) abastecimento de combustível para veículos; · g) abastecimento de combustíveis em recipientes certificados; · h) análises físico-químicas para o controle de qualidade dos produtos comercializados; · i) limpeza de válvulas, bombas e seus compartimentos de contenção de vazamentos; · j) esgotamento e limpeza de caixas separadoras; · k) limpeza de caixas de passagem e canaletas; · l) aferição de bombas de abastecimento;
+
+
+
+<!-- página 10 -->
+
+~~m) manutenção operacional de bombas;~~
+
+~~n) manutenção e reforma do sistema de abastecimento subterrâneo de combustível (SASC);~~
+
+~~o) outras operações e atividades passíveis de exposição ao benzeno.~~
+
+~~5.2 A capacitação referida no item 5.1 deve ser renovada com a periodicidade de 2 (dois) anos.~~
+
+~~5.3 A capacitação referida no item 5.1 poderá ser realizada na modalidade de ensino a distância, desde que haja previsão em acordo ou convenção coletiva.~~
+
+~~6. Do Programa de Controle Médico de Saúde Ocupacional - PCMSO~~
+
+~~6.1 Aplicam-se aos PRC as disposições da NR-7 e adicionalmente o que se segue.~~
+
+~~6.2 Os trabalhadores que exerçam suas atividades com risco de exposição ocupacional ao benzeno devem realizar, com frequência mínima semestral, hemograma completo com contagem de plaquetas e reticulócitos, independentemente de outros exames previstos no PCMSO.~~
+
+~~6.2.1 Os casos de dispensa de aplicação dos exames previstos no item 6.2 devem ser justificados tecnicamente nos PPRA e PCMSO dos PRC.~~
+
+~~6.3 Os resultados dos hemogramas devem ser organizados sob a forma de séries históricas, de fácil compreensão, com vistas a facilitar a detecção precoce de alterações hematológicas.~~
+
+~~6.4 As séries históricas dos hemogramas devem ficar em poder do Médico Coordenador do PCMSO.~~
+
+~~6.5 Ao término de seus serviços, o Médico Coordenador do PCMSO, responsável pela guarda das séries históricas, deve repassá-las ao médico que o sucederá na função.~~
+
+~~6.6 Os resultados dos hemogramas semestrais e a série histórica atualizada devem ser entregues aos trabalhadores, mediante recibo, em no máximo 30 dias após a emissão dos resultados.~~
+
+~~6.7 Ao final do contrato de trabalho, a série histórica dos hemogramas deve ser entregue ao trabalhador.~~
+
+~~6.8 Aplicam-se aos trabalhadores dos PRC as disposições da Portaria n.° 776, de 28/04/2004, do Ministério da Saúde, e suas eventuais atualizações, especialmente, no que tange aos critérios de interpretação da série histórica dos hemogramas.~~
+
+~~7. Da Avaliação Ambiental~~
+
+~~7.1 Aplicam-se aos PRC as disposições da NR-9 e adicionalmente o que se segue.~~
+
+~~7.2 O documento base do PPRA, referido no item 9.2.2 da NR-9, deve conter o reconhecimento de todas as atividades, setores, áreas, operações, procedimentos e equipamentos onde possa haver exposição dos trabalhadores a combustíveis líquidos contendo benzeno, seja pela via respiratória, seja pela via cutânea, incluindo as atividades relacionadas no subitem 5.1.1.1 deste anexo, no que couber.~~
+
+~~7.2.1 As informações a serem levantadas na fase de reconhecimento devem incluir os procedimentos de operação normal, os de manutenção e os de situações de emergência.~~
+
+~~8. Procedimentos Operacionais~~
+
+~~8.1 Os PRC devem possuir procedimentos operacionais, com o objetivo de informar sobre os riscos da exposição ao benzeno e as medidas de prevenção necessárias, para as atividades que se seguem:~~
+
+10
+
+Este texto não substitui o publicado no DOU
+
+> **Riscado no original (texto retirado nesta versão):** m) manutenção operacional de bombas; · n) manutenção e reforma do sistema de abastecimento subterrâneo de combustível (SASC); · o) outras operações e atividades passíveis de exposição ao benzeno. · 5.2 A capacitação referida no item 5.1 deve ser renovada com a periodicidade de 2 (dois) anos. · 5.3 A capacitação referida no item 5.1 poderá ser realizada na modalidade de ensino a distância, · desde que haja previsão em acordo ou convenção coletiva. · 6. Do Programa de Controle Médico de Saúde Ocupacional - PCMSO · 6.1 Aplicam-se aos PRC as disposições da NR-7 e adicionalmente o que se segue. · 6.2 Os trabalhadores que exerçam suas atividades com risco de exposição ocupacional ao benzeno · devem realizar, com frequência mínima semestral, hemograma completo com contagem de · plaquetas e reticulócitos, independentemente de outros exames previstos no PCMSO. · 6.2.1 Os casos de dispensa de aplicação dos exames previstos no item 6.2 devem ser justificados · tecnicamente nos PPRA e PCMSO dos PRC. · 6.3 Os resultados dos hemogramas devem ser organizados sob a forma de séries históricas, de fácil · compreensão, com vistas a facilitar a detecção precoce de alterações hematológicas. · 6.4 As séries históricas dos hemogramas devem ficar em poder do Médico Coordenador do PCMSO. · 6.5 Ao término de seus serviços, o Médico Coordenador do PCMSO, responsável pela guarda das · séries históricas, deve repassá-las ao médico que o sucederá na função. · 6.6 Os resultados dos hemogramas semestrais e a série histórica atualizada devem ser entregues aos · trabalhadores, mediante recibo, em no máximo 30 dias após a emissão dos resultados. · 6.7 Ao final do contrato de trabalho, a série histórica dos hemogramas deve ser entregue ao · trabalhador. · 6.8 Aplicam-se aos trabalhadores dos PRC as disposições da Portaria n.° 776, de 28/04/2004, do · Ministério da Saúde, e suas eventuais atualizações, especialmente, no que tange aos critérios de · interpretação da série histórica dos hemogramas. · 7. Da Avaliação Ambiental · 7.1 Aplicam-se aos PRC as disposições da NR-9 e adicionalmente o que se segue. · 7.2 O documento base do PPRA, referido no item 9.2.2 da NR-9, deve conter o reconhecimento de · todas as atividades, setores, áreas, operações, procedimentos e equipamentos onde possa haver · exposição dos trabalhadores a combustíveis líquidos contendo benzeno, seja pela via respiratória, · seja pela via cutânea, incluindo as atividades relacionadas no subitem 5.1.1.1 deste anexo, no que · couber. · 7.2.1 As informações a serem levantadas na fase de reconhecimento devem incluir os · procedimentos de operação normal, os de manutenção e os de situações de emergência. · 8. Procedimentos Operacionais · 8.1 Os PRC devem possuir procedimentos operacionais, com o objetivo de informar sobre os riscos · da exposição ao benzeno e as medidas de prevenção necessárias, para as atividades que se seguem:
+
+
+
+<!-- página 11 -->
+
+~~a) abastecimento de veículos com combustíveis líquidos contendo benzeno;~~
+
+~~b) limpeza e manutenção operacional de:~~
+
+~~- reservatório de contenção para tanques (sump de tanque);~~
+
+~~- reservatório de contenção para bombas (sump de bombas);~~
+
+~~- canaletas de drenagem; - tanques e tubulações;~~
+
+~~- caixa separadora de água-óleo (SAO);~~
+
+~~- caixas de passagem para sistemas eletroeletrônicos;~~
+
+~~- aferição de bombas.~~
+
+~~c) de emergência em casos de extravazamento de combustíveis líquidos contendo benzeno, atingindo pisos, vestimentas dos trabalhadores e o corpo dos trabalhadores, especialmente os olhos;~~
+
+~~d) medição de tanques com régua e aferição de bombas de combustível líquido contendo benzeno;~~
+
+~~e) recebimento de combustíveis líquidos contendo benzeno, contemplando minimamente:~~
+
+~~- identificação e qualificação do profissional responsável pela operação;~~
+
+~~- isolamento da área e aterramento;~~
+
+~~- cuidados durante a abertura do tanque;~~
+
+~~- equipamentos de proteção coletiva e individual;~~
+
+~~- coleta, análise e armazenamento de amostras;~~
+
+~~- descarregamento.~~
+
+~~f) manuseio, acondicionamento e descarte de líquidos e resíduos sólidos contaminados com derivados de petróleo contendo benzeno.~~
+
+~~8.2 Os PRC devem exigir das empresas contratadas para prestação de serviços de manutenção técnica a apresentação dos procedimentos operacionais, que informem os riscos da exposição ao benzeno e as medidas de prevenção necessárias, para as atividades que se seguem:~~
+
+~~a) troca de tanques e linhas;~~
+
+~~b) manutenção preventiva e corretiva de equipamentos;~~
+
+~~c) sistema de captação e recuperação de vapores;~~
+
+~~d) teste de estanqueidade; e) investigação para análise de risco de contaminação de solo;~~
+
+~~e) remediações de solo.~~
+
+~~8.3 Os procedimentos citados nos itens 8.1 e 8.2 devem ser mantidos, por escrito, no local de trabalho, à disposição da fiscalização e para consulta dos trabalhadores.~~
+
+~~8.4 Os conteúdos dos procedimentos citados nos itens 8.1 e 8.2 podem ser incluídos no documento sobre os procedimentos operacionais exigidos pelo item 20.7.1 da NR-20.~~
+
+~~9. Atividades Operacionais~~
+
+~~9.1 Os PRC que entrarem em operação após a vigência deste item devem possuir sistema eletrônico de medição de estoque.~~
+
+11
+
+Este texto não substitui o publicado no DOU
+
+> **Riscado no original (texto retirado nesta versão):** a) abastecimento de veículos com combustíveis líquidos contendo benzeno; · b) limpeza e manutenção operacional de: · - reservatório de contenção para tanques (sump de tanque); · - reservatório de contenção para bombas (sump de bombas); · - canaletas de drenagem; - tanques e tubulações; · - caixa separadora de água-óleo (SAO); · - caixas de passagem para sistemas eletroeletrônicos; · - aferição de bombas. · c) de emergência em casos de extravazamento de combustíveis líquidos contendo benzeno, · atingindo pisos, vestimentas dos trabalhadores e o corpo dos trabalhadores, especialmente os olhos; · d) medição de tanques com régua e aferição de bombas de combustível líquido contendo benzeno; · e) recebimento de combustíveis líquidos contendo benzeno, contemplando minimamente: · - identificação e qualificação do profissional responsável pela operação; · - isolamento da área e aterramento; · - cuidados durante a abertura do tanque; · - equipamentos de proteção coletiva e individual; · - coleta, análise e armazenamento de amostras; · - descarregamento. · f) manuseio, acondicionamento e descarte de líquidos e resíduos sólidos contaminados com · derivados de petróleo contendo benzeno. · 8.2 Os PRC devem exigir das empresas contratadas para prestação de serviços de manutenção · técnica a apresentação dos procedimentos operacionais, que informem os riscos da exposição ao · benzeno e as medidas de prevenção necessárias, para as atividades que se seguem: · a) troca de tanques e linhas; · b) manutenção preventiva e corretiva de equipamentos; · c) sistema de captação e recuperação de vapores; · d) teste de estanqueidade; e) investigação para análise de risco de contaminação de solo; · e) remediações de solo. · 8.3 Os procedimentos citados nos itens 8.1 e 8.2 devem ser mantidos, por escrito, no local de · trabalho, à disposição da fiscalização e para consulta dos trabalhadores. · 8.4 Os conteúdos dos procedimentos citados nos itens 8.1 e 8.2 podem ser incluídos no documento · sobre os procedimentos operacionais exigidos pelo item 20.7.1 da NR-20. · 9. Atividades Operacionais · 9.1 Os PRC que entrarem em operação após a vigência deste item devem possuir sistema eletrônico · de medição de estoque.
+
+
+
+<!-- página 12 -->
+
+~~9.2 Os PRC em operação e que já possuem tanques de armazenamento com viabilidade técnica para instalação de sistemas de medição eletrônica devem instalar o sistema eletrônico de medição de estoque.~~
+
+~~9.2.1 Os tanques de armazenamento com viabilidade técnica para a instalação de sistemas de medição eletrônica são aqueles que possuem boca de visita e que já realizaram obras para adequação ambiental. 9.2.2 Os PRC não enquadrados nos itens 9.1 e 9.2 devem adotar o sistema eletrônico de medição de estoque quando da reforma com troca dos tanques de armazenamento.~~
+
+~~9.3 A medição de tanques com régua é admitida nas seguintes situações:~~
+
+~~a) para aferição do sistema eletrônico;~~
+
+~~b) em situações em que a medição eletrônica não puder ser realizada por pane temporária do sistema;~~
+
+~~c) para a verificação da necessidade de drenagem dos tanques;~~
+
+~~d) para fins de testes de estanqueidade.~~
+
+~~9.3.1 Nas situações em que a medição de tanques tiver que ser realizada com o uso de régua, é obrigatória a utilização dos EPIs referidos no item 12 deste anexo.~~
+
+~~9.4 Todas as bombas de abastecimento de combustíveis líquidos contendo benzeno devem estar equipadas com bicos automáticos.~~
+
+~~9.5 Ficam vedadas nos PRC as seguintes atividades envolvendo combustíveis líquidos contendo benzeno:~~
+
+~~a) transferência de combustível líquido contendo benzeno de veículo a veículo automotor ou de~~
+
+~~quaisquer recipientes para veículo automotor com uso de mangueira por sucção oral;~~
+
+~~b) transferência de combustível líquido contendo benzeno entre tanques de armazenamento por~~
+
+~~qualquer meio, salvo em situações de emergência após a adoção das medidas de prevenção necessárias e com equipamentos intrinsecamente seguros e apropriados para áreas classificadas;~~
+
+~~c) armazenamento de amostras coletadas de combustíveis líquidos contendo benzeno em áreas ou~~
+
+~~recintos fechados onde haja a presença regular de trabalhadores em quaisquer atividades;~~
+
+~~d) enchimento de tanques veiculares após o desarme do sistema automático, referido no item 9.4,~~
+
+~~exceto quando ocorrer o desligamento precoce do bico, em função de características do tanque do veículo;~~
+
+~~e) comercialização de combustíveis líquidos contendo benzeno em recipientes que não sejam~~
+
+~~certificados para o seu armazenamento;~~
+
+~~f) qualquer tipo de acesso pessoal ao interior de tanques do caminhão ou de tubulações por onde~~
+
+~~tenham circulado combustíveis líquidos contendo benzeno;~~
+
+~~g) abastecimento com a utilização de bicos que não disponham de sistema de desarme automático.~~
+
+~~9.6 Para a contenção de respingos e extravasamentos de combustíveis líquidos contendo benzeno durante o abastecimento e outras atividades com essa possibilidade, só podem ser utilizados materiais que tenham sido projetados para esta finalidade.~~
+
+12
+
+Este texto não substitui o publicado no DOU
+
+> **Riscado no original (texto retirado nesta versão):** 9.2 Os PRC em operação e que já possuem tanques de armazenamento com viabilidade técnica para · instalação de sistemas de medição eletrônica devem instalar o sistema eletrônico de medição de · estoque. · 9.2.1 Os tanques de armazenamento com viabilidade técnica para a instalação de sistemas de · medição eletrônica são aqueles que possuem boca de visita e que já realizaram obras para · adequação ambiental. 9.2.2 Os PRC não enquadrados nos itens 9.1 e 9.2 devem adotar o sistema · eletrônico de medição de estoque quando da reforma com troca dos tanques de armazenamento. · 9.3 A medição de tanques com régua é admitida nas seguintes situações: · a) para aferição do sistema eletrônico; · b) em situações em que a medição eletrônica não puder ser realizada por pane temporária do · sistema; · c) para a verificação da necessidade de drenagem dos tanques; · d) para fins de testes de estanqueidade. · 9.3.1 Nas situações em que a medição de tanques tiver que ser realizada com o uso de régua, é · obrigatória a utilização dos EPIs referidos no item 12 deste anexo. · 9.4 Todas as bombas de abastecimento de combustíveis líquidos contendo benzeno devem estar · equipadas com bicos automáticos. · 9.5 Ficam vedadas nos PRC as seguintes atividades envolvendo combustíveis líquidos contendo · benzeno: · a) transferência de combustível líquido contendo benzeno de veículo a veículo automotor ou de · quaisquer recipientes para veículo automotor com uso de mangueira por sucção oral; · b) transferência de combustível líquido contendo benzeno entre tanques de armazenamento por · qualquer meio, salvo em situações de emergência após a adoção das medidas de prevenção · necessárias e com equipamentos intrinsecamente seguros e apropriados para áreas · classificadas; · c) armazenamento de amostras coletadas de combustíveis líquidos contendo benzeno em áreas ou · recintos fechados onde haja a presença regular de trabalhadores em quaisquer atividades; · d) enchimento de tanques veiculares após o desarme do sistema automático, referido no item 9.4, · exceto quando ocorrer o desligamento precoce do bico, em função de características do tanque · do veículo; · e) comercialização de combustíveis líquidos contendo benzeno em recipientes que não sejam · certificados para o seu armazenamento; · f) qualquer tipo de acesso pessoal ao interior de tanques do caminhão ou de tubulações por onde · tenham circulado combustíveis líquidos contendo benzeno; · g) abastecimento com a utilização de bicos que não disponham de sistema de desarme automático. · 9.6 Para a contenção de respingos e extravasamentos de combustíveis líquidos contendo benzeno · durante o abastecimento e outras atividades com essa possibilidade, só podem ser utilizados · materiais que tenham sido projetados para esta finalidade.
+
+
+
+<!-- página 13 -->
+
+~~9.7 Cabe ao empregador proibir a utilização de flanela, estopa e tecidos similares para a contenção de respingos e extravasamentos nas atividades referidas no item 9.6.~~
+
+~~9.8 Para a limpeza de superfícies contaminadas com combustíveis líquidos contendo benzeno, será admitido apenas o uso de tolhas de papel absorvente, desde que o trabalhador esteja utilizando luvas impermeáveis apropriadas. 9.8.1 O material referido no item 9.8 só pode ser utilizado uma única vez, devendo, a seguir, ser acondicionado para posterior descarte em recipiente apropriado para esta finalidade, que deve estar disponível próximo à área de operação.~~
+
+~~9.9 As análises físico-químicas de combustíveis líquidos contendo benzeno devem ser realizadas em local ventilado e afastado das outras áreas de trabalho, do local de tomada de refeições e de vestiários.~~
+
+~~9.9.1 As análises em ambientes fechados devem ser realizadas sob sistema de exaustão localizada ou em capela com exaustão.~~
+
+~~10. Ambientes de Trabalho Anexos~~
+
+~~10.1 Os PRC devem dispor de área exclusiva para armazenamento de amostras coletadas de combustíveis líquidos contendo benzeno, dotada de ventilação e temperatura adequadas e afastada de outras áreas de trabalho, dos locais de tomada de refeições e de vestiários.~~
+
+~~10.2 Os PRC devem adotar medidas para garantir a qualidade do ar em seus ambientes internos anexos às áreas de abastecimentos, de descarregamento e de respiros de tanques de combustíveis líquidos contendo benzeno, como escritórios, lojas de conveniência e outros.~~
+
+~~10.2.1 Os sistemas de climatização que captam ar do ambiente externo ou outro de igual eficiência devem ser instalados de forma a evitar a contaminação dos ambientes internos por vapores de combustíveis líquidos contendo benzeno provenientes daquelas áreas.~~
+
+~~11. Uniforme~~
+
+~~11.1 Aplicam-se aos PRC as disposições da NR-24, especialmente, no que se refere à separação entre o uniforme e aquelas vestimentas de uso comum.~~
+
+~~11.2 Aos trabalhadores de PRC com atividades que impliquem em exposição ocupacional ao benzeno, serão fornecidos, gratuitamente, pelo empregador, uniforme e calçados de trabalho adequados aos riscos.~~
+
+~~11.3 A higienização dos uniformes será feita pelo empregador com frequência mínima semanal.~~
+
+~~11.4 O empregador deverá manter à disposição, nos PRC, um conjunto extra de uniforme, para pelo menos 1/3 (um terço) do efetivo dos trabalhadores em atividade expostos a combustíveis líquidos contendo benzeno, a ser disponibilizado em situações nas quais seu uniforme venha a ser contaminado por tais produtos.~~
+
+~~12. Equipamentos de Proteção Individual (EPI)~~
+
+~~12.1 Aplicam-se aos PRC as disposições da NR-6, da Instrução Normativa n° 1, de 11 de abril de 1994, e adicionalmente o que se segue.~~
+
+~~12.1.1 Os trabalhadores que realizem, direta ou indiretamente, as atividades críticas listadas no subitem 5.1.1.1, exceto as alíneas “d”, “g” e “h”, e, inclusive, no caso de atividade de descarga selada, alínea “e”, devem utilizar equipamento de proteção respiratória de face inteira, com filtro para~~
+
+13
+
+Este texto não substitui o publicado no DOU
+
+> **Riscado no original (texto retirado nesta versão):** 9.7 Cabe ao empregador proibir a utilização de flanela, estopa e tecidos similares para a contenção · de respingos e extravasamentos nas atividades referidas no item 9.6. · 9.8 Para a limpeza de superfícies contaminadas com combustíveis líquidos contendo benzeno, será · admitido apenas o uso de tolhas de papel absorvente, desde que o trabalhador esteja utilizando · luvas impermeáveis apropriadas. 9.8.1 O material referido no item 9.8 só pode ser utilizado uma · única vez, devendo, a seguir, ser acondicionado para posterior descarte em recipiente apropriado · para esta finalidade, que deve estar disponível próximo à área de operação. · 9.9 As análises físico-químicas de combustíveis líquidos contendo benzeno devem ser realizadas em · local ventilado e afastado das outras áreas de trabalho, do local de tomada de refeições e de · vestiários. · 9.9.1 As análises em ambientes fechados devem ser realizadas sob sistema de exaustão localizada · ou em capela com exaustão. · 10. Ambientes de Trabalho Anexos · 10.1 Os PRC devem dispor de área exclusiva para armazenamento de amostras coletadas de · combustíveis líquidos contendo benzeno, dotada de ventilação e temperatura adequadas e afastada · de outras áreas de trabalho, dos locais de tomada de refeições e de vestiários. · 10.2 Os PRC devem adotar medidas para garantir a qualidade do ar em seus ambientes internos · anexos às áreas de abastecimentos, de descarregamento e de respiros de tanques de combustíveis · líquidos contendo benzeno, como escritórios, lojas de conveniência e outros. · 10.2.1 Os sistemas de climatização que captam ar do ambiente externo ou outro de igual eficiência · devem ser instalados de forma a evitar a contaminação dos ambientes internos por vapores de · combustíveis líquidos contendo benzeno provenientes daquelas áreas. · 11. Uniforme · 11.1 Aplicam-se aos PRC as disposições da NR-24, especialmente, no que se refere à separação entre · o uniforme e aquelas vestimentas de uso comum. · 11.2 Aos trabalhadores de PRC com atividades que impliquem em exposição ocupacional ao · benzeno, serão fornecidos, gratuitamente, pelo empregador, uniforme e calçados de trabalho · adequados aos riscos. · 11.3 A higienização dos uniformes será feita pelo empregador com frequência mínima semanal. · 11.4 O empregador deverá manter à disposição, nos PRC, um conjunto extra de uniforme, para pelo · menos 1/3 (um terço) do efetivo dos trabalhadores em atividade expostos a combustíveis líquidos · contendo benzeno, a ser disponibilizado em situações nas quais seu uniforme venha a ser · contaminado por tais produtos. · 12. Equipamentos de Proteção Individual (EPI) · 12.1 Aplicam-se aos PRC as disposições da NR-6, da Instrução Normativa n° 1, de 11 de abril de 1994, · e adicionalmente o que se segue. · 12.1.1 Os trabalhadores que realizem, direta ou indiretamente, as atividades críticas listadas no · subitem 5.1.1.1, exceto as alíneas “d”, “g” e “h”, e, inclusive, no caso de atividade de descarga selada, · alínea “e”, devem utilizar equipamento de proteção respiratória de face inteira, com filtro para
+
+
+
+<!-- página 14 -->
+
+~~vapores orgânicos e fator de proteção não inferior a 100, assim como, equipamentos de proteção para a pele.~~
+
+~~12.1.1.1 Quando o sistema de exaustão previsto no item 9.9.1 estiver sob manutenção, deve ser utilizado o equipamento de proteção respiratória de forma provisória, atendendo à especificação do item 12.1.1.~~
+
+~~12.1.1.2 O empregador pode optar por outro equipamento de proteção respiratória, mais apropriado às características do processo de trabalho do PRC do que aquele sugerido no item 12.1.1, desde que a mudança represente uma proteção maior para o trabalhador.~~
+
+~~12.1.1.3 A substituição periódica dos filtros das máscaras é obrigatória e deve obedecer às orientações do fabricante e da IN nº 01/94 do MTE.~~
+
+~~12.2 Os trabalhadores que realizem a atividade de abastecimento de veículos, citada nas alíneas “g” e “h” do item 5.1.1.1, em função das características inerentes à própria atividade, estão dispensados do uso de equipamento de proteção respiratória.~~
+
+~~13. Sinalização referente ao Benzeno~~
+
+~~13.1 Os PRC devem manter sinalização, em local visível, na altura das bombas de abastecimento de combustíveis líquidos contendo benzeno, indicando os riscos dessa substância, nas dimensões de 20 x 14 cm com os dizeres: “A GASOLINA CONTÉM BENZENO, SUBSTÂNCIA CANCERÍGENA. RISCO À SAÚDE.”~~
+
+~~4. Controle Coletivo de Exposição durante o abastecimento~~
+
+~~14.1 Os PRC devem instalar sistema de recuperação de vapores.~~
+
+~~14.2 Para fins do presente anexo, considera-se como sistema de recuperação de vapores um sistema de captação de vapores, instalado nos bicos de abastecimento das bombas de combustíveis líquidos contendo benzeno, que direcione esses vapores para o tanque de combustível do próprio PRC ou para um equipamento de tratamento de vapores.~~
+
+~~14.3 Os PRC novos, aprovados e construídos após três anos da publicação deste anexo, devem ter instalado o sistema previsto no item 14.1.~~
+
+ANEXO III da NR-09
+
+CALOR (Inserido pela Portaria MTP nº 426, de 07 de outubro de 2021) SUMÁRIO 1. Objetivos 2. Campo de Aplicação 3. Responsabilidades da organização 4. Medidas de prevenção 5. Aclimatização 6. Procedimentos de Emergência 1. Objetivos
+
+14
+
+Este texto não substitui o publicado no DOU
+
+> **Riscado no original (texto retirado nesta versão):** vapores orgânicos e fator de proteção não inferior a 100, assim como, equipamentos de proteção · para a pele. · 12.1.1.1 Quando o sistema de exaustão previsto no item 9.9.1 estiver sob manutenção, deve ser · utilizado o equipamento de proteção respiratória de forma provisória, atendendo à especificação do · item 12.1.1. · 12.1.1.2 O empregador pode optar por outro equipamento de proteção respiratória, mais · apropriado às características do processo de trabalho do PRC do que aquele sugerido no item 12.1.1, · desde que a mudança represente uma proteção maior para o trabalhador. · 12.1.1.3 A substituição periódica dos filtros das máscaras é obrigatória e deve obedecer às · orientações do fabricante e da IN nº 01/94 do MTE. · 12.2 Os trabalhadores que realizem a atividade de abastecimento de veículos, citada nas alíneas “g” · e “h” do item 5.1.1.1, em função das características inerentes à própria atividade, estão dispensados · do uso de equipamento de proteção respiratória. · 13. Sinalização referente ao Benzeno · 13.1 Os PRC devem manter sinalização, em local visível, na altura das bombas de abastecimento de · combustíveis líquidos contendo benzeno, indicando os riscos dessa substância, nas dimensões de 20 · x 14 cm com os dizeres: “A GASOLINA CONTÉM BENZENO, SUBSTÂNCIA CANCERÍGENA. RISCO À · SAÚDE.” · 4. Controle Coletivo de Exposição durante o abastecimento · 14.1 Os PRC devem instalar sistema de recuperação de vapores. · 14.2 Para fins do presente anexo, considera-se como sistema de recuperação de vapores um sistema · de captação de vapores, instalado nos bicos de abastecimento das bombas de combustíveis líquidos · contendo benzeno, que direcione esses vapores para o tanque de combustível do próprio PRC ou · para um equipamento de tratamento de vapores. · 14.3 Os PRC novos, aprovados e construídos após três anos da publicação deste anexo, devem ter · instalado o sistema previsto no item 14.1.
+
+
+
+<!-- página 15 -->
+
+1.1 Estabelecer os requisitos para a avaliação da exposição ocupacional ao agente físico calor, quando identificado no Programa de Gerenciamento de Riscos - PGR, previsto na NR-01, e subsidiá- lo quanto às medidas de prevenção. 2. Campo de Aplicação 2.1 As disposições estabelecidas neste Anexo se aplicam onde houver exposição ocupacional ao agente físico calor. 3. Responsabilidades da organização 3.1 A organização deve adotar medidas de prevenção, de modo que a exposição ocupacional ao calor não cause efeitos adversos à saúde do trabalhador. 3.1.1 A organização deve orientar os trabalhadores especialmente quanto aos seguintes aspectos:
+
+a) fatores que influenciam os riscos relacionados à exposição ao calor;
+
+b) distúrbios relacionados ao calor, com exemplos de seus sinais e sintomas, tratamentos, entre outros;
+
+c) necessidade de informar ao superior hierárquico ou ao médico a ocorrência de sinais e sintomas relacionados ao calor;
+
+d) medidas de prevenção relacionadas à exposição ao calor, de acordo com a avalição de risco da atividade;
+
+e) informações sobre o ambiente de trabalho e suas características; e
+
+f) situações de emergência decorrentes da exposição ocupacional ao calor e condutas a serem adotadas. 3.1.2 Devem ser realizados treinamentos periódicos anuais específicos, quando indicados nas medidas de prevenção. 3.2 A avaliação preliminar da exposição ocupacional ao calor deve considerar os seguintes aspectos, quando aplicáveis:
+
+a) a identificação do perigo;
+
+b) a caracterização das fontes geradoras;
+
+c) a identificação das possíveis trajetórias e dos meios de propagação dos agentes no ambiente de trabalho;
+
+d) identificação das funções e determinação do número de trabalhadores expostos;
+
+e) a caracterização das atividades e do tipo da exposição, considerando a organização do trabalho;
+
+f) a obtenção de dados existentes na empresa, indicativos de possível comprometimento da saúde decorrente do trabalho;
+
+g) os possíveis lesões ou agravos à saúde relacionados aos perigos identificados, disponíveis na literatura técnica;
+
+15
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 16 -->
+
+h) a descrição das medidas de prevenção já existentes;
+
+i) características dos fatores ambientais e demais condições de trabalho que possam influenciar na exposição ao calor e no mecanismo de trocas térmicas entre o trabalhador e o ambiente;
+
+j) estimativas do tempo de permanência em cada atividade e situação térmica às quais o trabalhador permanece exposto ao longo da sua jornada de trabalho;
+
+k) taxa metabólica para execução das atividades com exposição ao calor; e
+
+l) registros disponíveis sobre a exposição ocupacional ao calor. 3.2.1 A avaliação preliminar deve subsidiar a adoção de medidas de prevenção, sem prejuízo de outras medidas previstas nas demais Normas Regulamentadoras. 3.2.1.1 Se as informações obtidas na avaliação preliminar não forem suficientes para permitir a tomada de decisão quanto à necessidade de implementação de medidas de prevenção, deve-se proceder à avaliação quantitativa para:
+
+a) comprovar o controle da exposição ou a inexistência de riscos identificados na etapa de avaliação preliminar;
+
+b) dimensionar a exposição dos trabalhadores; e
+
+c) subsidiar o equacionamento das medidas de prevenção. 3.3 A avaliação quantitativa do calor deverá ser realizada com base na metodologia e procedimentos descritos na Norma de Higiene Ocupacional n° 06 - NHO 06 (2ª edição - 2017) da Fundacentro, nos seguintes aspectos:
+
+a) determinação de sobrecarga térmica por meio do índice IBUTG - Índice de Bulbo Úmido Termômetro de Globo;
+
+b) equipamentos de medição e formas de montagem, posicionamento e procedimentos de uso dos mesmos nos locais avaliados;
+
+c) procedimentos quanto à conduta do avaliador; e
+
+d) medições e cálculos. 3.3.1 A taxa metabólica deve ser estimada com base na comparação da atividade realizada pelo trabalhador com as opções apresentadas no Quadro 3 deste anexo. 3.3.1.1 Caso uma atividade específica não esteja apresentada no Quadro 3 deste anexo, o valor da taxa metabólica deverá ser obtido por associação com atividade similar do referido Quadro. 3.3.1.1.1 Na impossibilidade de enquadramento por similaridade, a taxa metabólica também pode ser estimada com base em outras referências técnicas, desde que justificadas tecnicamente. 3.3.2 Para atividades em ambientes externos sem fontes artificiais de calor, alternativamente ao previsto nas alíneas “b”, “c”, e “d” do subitem 3.3, poderá ser utilizada ferramenta da Fundacentro, para estimativa do IBUTG, se disponível.
+
+16
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 17 -->
+
+4. Medidas de prevenção 4.1 Medidas preventivas 4.1.1 Sempre que os níveis de ação para exposição ocupacional ao calor, estabelecidos no Quadro 1 forem excedidos, devem ser adotadas pela organização, uma ou mais das seguintes medidas:
+
+a) disponibilizar água fresca potável (ou outro líquido de reposição adequado) e incentivar a sua ingestão; e
+
+b) programar os trabalhos mais pesados (acima de 414W - quatrocentos e quatorze watts), preferencialmente nos períodos com condições térmicas mais amenas, desde que nesses períodos não ocorram riscos adicionais. 4.1.2 Para os ambientes fechados ou com fontes artificiais de calor, além do subitem 4.1.1, o empregador deve fornecer vestimentas de trabalho adaptadas ao tipo de exposição e à natureza da atividade. 4.2 Medidas corretivas 4.2.1 As medidas corretivas visam reduzir a exposição ocupacional ao calor a valores abaixo do limite de exposição. 4.2.2 Quando ultrapassados os limites de exposição estabelecidos no Quadro 2, devem ser adotadas pela organização uma ou mais das seguintes medidas corretivas:
+
+a) adequar os processos, as rotinas ou as operações de trabalho;
+
+b) alternar operações que gerem exposições a níveis mais elevados de calor com outras que não apresentem exposições ou impliquem exposições a menores níveis, resultando na redução da exposição; e
+
+c) disponibilizar acesso a locais, inclusive naturais, termicamente mais amenos, que possibilitem pausas, permitindo a recuperação térmica nas atividades realizadas em locais abertos e distantes de quaisquer edificações ou estruturas naturais ou artificiais. (Alterada pela Portaria MTE nº 105, de 29 de janeiro de 2026) 4.2.2.1 Para os ambientes fechados ou com fontes artificiais de calor, além do subitem 4.2.2, a organização deve:
+
+a) adaptar os locais e postos de trabalho;
+
+b) reduzir a temperatura ou a emissividade das fontes de calor;
+
+c) utilizar barreiras para o calor radiante;
+
+d) adequar o sistema de ventilação do ar; e
+
+e) adequar a temperatura e a umidade relativa do ar.
+
+17
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 18 -->
+
+| 4.2.3 O Programa de Controle Médico de Saúde Ocupacional - PCMSO, previsto na Norma |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Regulamentadora nº 07, deve prever procedimentos e avaliações médicas considerando a |  |  |  |  |  |  |
+| necessidade de exames complementares e monitoramento fisiológico quando ultrapassados os |  |  |  |  |  |  |
+| limites de exposição previstos no Quadro 2 deste anexo e caracterizado risco de sobrecarga térmica |  |  |  |  |  |  |
+| e fisiológica dos trabalhadores expostos ao calor. |  |  |  |  |  |  |
+| 4.2.3.1 Fica caracterizado o risco de sobrecarga térmica e fisiológica com possibilidade de lesão grave |  |  |  |  |  |  |
+| a integridade física ou a saúde dos trabalhadores: |  |  |  |  |  |  |
+| a) quando não forem adotadas as medidas previstas no item 4 deste Anexo; ou |  |  |  |  |  |  |
+| b) quando as medidas adotadas não forem suficientes para a redução do risco. |  |  |  |  |  |  |
+| 5. Aclimatização |  |  |  |  |  |  |
+| 5.1 Para atividades de exposição ocupacional ao calor acima do nível de ação, deve ser considerada |  |  |  |  |  |  |
+| a aclimatização dos trabalhadores descrita no PCMSO. |  |  |  |  |  |  |
+| 5.2 Quando houver a necessidade de elaboração de plano de aclimatização dos trabalhadores, |  |  |  |  |  |  |
+| devem ser considerados os parâmetros previstos na NHO 06 da Fundacentro ou outras referências |  |  |  |  |  |  |
+| técnicas emitidas por organização competente. |  |  |  |  |  |  |
+| 6. Procedimentos de emergência |  |  |  |  |  |  |
+| 6.1 A organização deve possuir procedimento de emergência específico para o calor, contemplando: |  |  |  |  |  |  |
+| a) meios e recursos necessários para o primeiro atendimento ou encaminhamento do trabalhador |  |  |  |  |  |  |
+| para atendimento; e |  |  |  |  |  |  |
+| b) informação a todas as pessoas envolvidas nos cenários de emergências. |  |  |  |  |  |  |
+| Quadro 1 - Nível de Ação para Trabalhadores Aclimatizados e Limite de Exposição Ocupacional para |  |  |  |  |  |  |
+| trabalhadores não aclimatizados (Alterado pela Portaria MTE nº 105, de 29 de janeiro de 2026) |  |  |  |  |  |  |
+| 𝐌 [𝐖] | 𝐈𝐁𝐔𝐓𝐆𝐌Á𝐗[∘𝐂] | 𝐌 [𝐖] | 𝐈𝐁𝐔𝐓𝐆𝐌Á𝐗[∘𝐂] | 𝐌 [𝐖] | 𝐈𝐁𝐔𝐓𝐆𝐌Á𝐗[∘𝐂] |  |
+| 100 | 31,7 | 183 | 28,0 | 334 | 24,3 |  |
+| 101 | 31,6 | 186 | 27,9 | 340 | 24,2 |  |
+| 103 | 31,5 | 189 | 27,8 | 345 | 24,1 |  |
+| 105 | 31,4 | 192 | 27,7 | 351 | 24,0 |  |
+| 106 | 31,3 | 195 | 27,6 | 357 | 23,9 |  |
+| 108 | 31,2 | 198 | 27,5 | 363 | 23,8 |  |
+| 110 | 31,1 | 201 | 27,4 | 369 | 23,7 |  |
+| 112 | 31,0 | 205 | 27,3 | 375 | 23,6 |  |
+| 114 | 30,9 | 208 | 27,2 | 381 | 23,5 |  |
+| 115 | 30,8 | 212 | 27,1 | 387 | 23,4 |  |
+| 117 | 30,7 | 215 | 27,0 | 394 | 23,3 |  |
+| 119 | 30,6 | 219 | 26,9 | 400 | 23,2 |  |
+
+18
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 19 -->
+
+| 𝐌 [𝐖] |  | 𝐈𝐁𝐔𝐓𝐆𝐌Á𝐗[∘𝐂] | 𝐌 [𝐖] | 𝐈𝐁𝐔𝐓𝐆𝐌Á𝐗[∘𝐂] | 𝐌 [𝐖] | 𝐈𝐁𝐔𝐓𝐆𝐌Á𝐗[∘𝐂] |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 121 |  | 30,5 | 222 | 26,8 | 407 | 23,1 |  |
+| 123 |  | 30,4 | 226 | 26,7 | 414 | 23,0 |  |
+| 125 |  | 30,3 | 230 | 26,6 | 420 | 22,9 |  |
+| 127 |  | 30,2 | 233 | 26,5 | 427 | 22,8 |  |
+| 129 |  | 30,1 | 237 | 26,4 | 434 | 22,7 |  |
+| 132 |  | 30,0 | 241 | 26,3 | 442 | 22,6 |  |
+| 134 |  | 29,9 | 245 | 26,2 | 449 | 22,5 |  |
+| 136 |  | 29,8 | 249 | 26,1 | 456 | 22,4 |  |
+| 138 |  | 29,7 | 253 | 26,0 | 464 | 22,3 |  |
+| 140 |  | 29,6 | 257 | 25,9 | 479 | 22,1 |  |
+| 143 |  | 29,5 | 262 | 25,8 | 487 | 22,0 |  |
+| 145 |  | 29,4 | 266 | 25,7 | 495 | 21,9 |  |
+| 148 |  | 29,3 | 270 | 25,6 | 503 | 21,8 |  |
+| 150 |  | 29,2 | 275 | 25,5 | 511 | 21,7 |  |
+| 152 |  | 29,1 | 279 | 25,4 | 520 | 21,6 |  |
+| 155 |  | 29,0 | 284 | 25,3 | 528 | 21,5 |  |
+| 158 |  | 28,9 | 289 | 25,2 | 537 | 21,4 |  |
+| 160 |  | 28,8 | 293 | 25,1 | 546 | 21,3 |  |
+| 163 |  | 28,7 | 298 | 25,0 | 555 | 21,2 |  |
+| 165 |  | 28,6 | 303 | 24,9 | 564 | 21,1 |  |
+| 168 |  | 28,5 | 308 | 24,8 | 573 | 21,0 |  |
+| 171 |  | 28,4 | 313 | 24,7 | 583 | 20,9 |  |
+| 174 |  | 28,3 | 318 | 24,6 | 593 | 20,8 |  |
+| 177 |  | 28,2 | 324 | 24,5 | 602 | 20,7 |  |
+| 180 |  | 28,1 | 329 | 24,4 |  |  |  |
+| Quadro 2 - Limite de exposição ocupacional ao calor para trabalhadores aclimatizados |  |  |  |  |  |  |  |
+| 𝐌 [𝐖] | 𝐈𝐁𝐔𝐓𝐆𝐌Á𝐗[∘𝐂] |  | 𝐌 [𝐖] | 𝐈𝐁𝐔𝐓𝐆𝐌Á𝐗[∘𝐂] | 𝐌 [𝐖] | 𝐈𝐁𝐔𝐓𝐆𝐌Á𝐗[∘𝐂] |  |
+| 100 | 33,7 |  | 186 | 30,6 | 346 | 27,5 |  |
+| 102 | 33,6 |  | 189 | 30,5 | 353 | 27,4 |  |
+| 104 | 33,5 |  | 193 | 30,4 | 360 | 27,3 |  |
+| 106 | 33,4 |  | 197 | 30,3 | 367 | 27,2 |  |
+| 108 | 33,3 |  | 201 | 30,2 | 374 | 27,1 |  |
+| 110 | 33,2 |  | 205 | 30,1 | 382 | 27,0 |  |
+| 112 | 33,1 |  | 209 | 30,0 | 390 | 26,9 |  |
+| 115 | 33,0 |  | 214 | 29,9 | 398 | 26,8 |  |
+| 117 | 32,9 |  | 218 | 29,8 | 406 | 26,7 |  |
+| 119 | 32,8 |  | 222 | 29,7 | 414 | 26,6 |  |
+| 122 | 32,7 |  | 227 | 29,6 | 422 | 26,5 |  |
+| 124 | 32,6 |  | 231 | 29,5 | 431 | 26,4 |  |
+| 127 | 32,5 |  | 236 | 29,4 | 440 | 26,3 |  |
+| 129 | 32,4 |  | 241 | 29,3 | 448 | 26,2 |  |
+| 132 | 32,3 |  | 246 | 29,2 | 458 | 26,1 |  |
+
+19
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 20 -->
+
+| 135 | 32,2 | 251 | 29,1 | 467 | 26,0 |
+| --- | --- | --- | --- | --- | --- |
+| 137 | 32,1 | 256 | 29,0 | 476 | 25,9 |
+| 140 | 32,0 | 261 | 28,9 | 486 | 25,8 |
+| 143 | 31,9 | 266 | 28,8 | 496 | 25,7 |
+| 146 | 31,8 | 272 | 28,7 | 506 | 25,6 |
+| 149 | 31,7 | 277 | 28,6 | 516 | 25,5 |
+| 152 | 31,6 | 283 | 28,5 | 526 | 25,4 |
+| 155 | 31,5 | 289 | 28,4 | 537 | 25,3 |
+| 158 | 31,4 | 294 | 28,3 | 548 | 25,2 |
+| 161 | 31,3 | 300 | 28,2 | 559 | 25,1 |
+| 165 | 31,2 | 306 | 28,1 | 570 | 25,0 |
+| 168 | 31,1 | 313 | 28,0 | 582 | 24,9 |
+| 171 | 31,0 | 319 | 27,9 | 594 | 24,8 |
+| 175 | 30,9 | 325 | 27,8 | 606 | 24,7 |
+| 178 | 30,8 | 332 | 27,7 |  |  |
+| 182 | 30,7 | 339 | 27,6 |  |  |
+
+| Nota 1: Os limites estabelecidos são válidos apenas para trabalhadores com uso de vestimentas que |  |  |
+| --- | --- | --- |
+| não incrementem ajuste de IBUTG médio, conforme correções previstas no Quadro 4 deste anexo. |  |  |
+| Nota 2: Os limites são válidos para trabalhadores com aptidão para o trabalho, conforme avaliação |  |  |
+| médica prevista na NR-07. |  |  |
+| Quadro 3 - Taxa metabólica por tipo de atividade |  |  |
+| Atividade | Taxa metabólica (W) |  |
+| Sentado |  |  |
+| Em repouso | 100 |  |
+| Trabalho leve com as mãos | 126 |  |
+| Trabalho moderado com as mãos | 153 |  |
+| Trabalho pesado com as mãos | 171 |  |
+| Trabalho leve com um braço | 162 |  |
+| Trabalho moderado com um braço | 198 |  |
+| Trabalho pesado com um braço | 234 |  |
+| Trabalho leve com dois braços | 216 |  |
+| Trabalho moderado com dois braços | 252 |  |
+| Trabalho pesado com dois braços | 288 |  |
+| Trabalho leve com braços e pernas | 324 |  |
+| Trabalho moderado com braços e pernas | 441 |  |
+| Trabalho pesado com braços e pernas | 603 |  |
+| Em pé, agachado ou ajoelhado |  |  |
+| Em repouso | 126 |  |
+
+20
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 21 -->
+
+| Trabalho leve com as mãos | 153 |
+| --- | --- |
+| Trabalho moderado com as mãos | 180 |
+| Trabalho pesado com as mãos | 198 |
+| Trabalho leve com um braço | 189 |
+| Trabalho moderado com um braço | 225 |
+| Trabalho pesado com um braço | 261 |
+| Trabalho leve com dois braços | 243 |
+| Trabalho moderado com dois braços | 279 |
+| Trabalho pesado com dois braços | 315 |
+| Trabalho leve com o corpo | 351 |
+| Trabalho moderado com o corpo | 468 |
+| Trabalho pesado com o corpo | 630 |
+| Em pé, em movimento |  |
+| Andando no plano |  |
+| 1. Sem carga |  |
+| • 2 km/h | 198 |
+| • 3 km/h | 252 |
+| • 4 km/h | 297 |
+| • 5 km/h | 360 |
+| 2. Com carga |  |
+| • 10 kg, 4 km/h | 333 |
+| • 30 kg, 4 km/h | 450 |
+| Correndo no plano |  |
+| • 9 km/h | 787 |
+| • 12 km/h | 873 |
+| • 15 km/h | 990 |
+| Subindo rampa |  |
+| 1. Sem carga |  |
+| • com 5° de inclinação, 4 km/h | 324 |
+| • com 15° de inclinação, 3 km/h | 378 |
+| • com 25° de inclinação, 3 km/h | 540 |
+| 2. Com carga de 20 kg |  |
+| • com 15° de inclinação, 4 km/h | 486 |
+| • com 25° de inclinação, 4 km/h | 738 |
+
+21
+
+Este texto não substitui o publicado no DOU
+
+
+<!-- página 22 -->
+
+| Descendo rampa (5 km/h) sem carga |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| • com 5° de inclinação | 243 |  |  |  |
+| • com 15° de inclinação | 252 |  |  |  |
+| • com 25° de inclinação | 324 |  |  |  |
+| Subindo escada (80 degraus por minuto - altura do degrau de 0,17 m) |  |  |  |  |
+| • Sem carga | 522 |  |  |  |
+| • Com carga (20 kg) | 648 |  |  |  |
+| Descendo escada (80 degraus por minuto - altura do degrau de 0,17 m) |  |  |  |  |
+| • Sem carga | 279 |  |  |  |
+| • Com carga (20 kg) | 400 |  |  |  |
+| Trabalho moderado de braços (ex.: varrer, trabalho em almoxarifado) | 320 |  |  |  |
+| Trabalho moderado de levantar ou empurrar | 349 |  |  |  |
+| Trabalho de empurrar carrinhos de mão, no mesmo plano, com carga | 391 |  |  |  |
+| Trabalho de carregar pesos ou com movimentos vigorosos com os braços (ex.: trabalho com foice) | 495 |  |  |  |
+| Trabalho pesado de levantar, empurrar ou arrastar pesos (ex.: remoção com pá, abertura de valas) | 524 |  |  |  |
+| Quadro 4 - Incrementos de ajuste do IBUTG médio para alguns tipos de vestimentas* |  |  |  |  |
+| Tipo de roupa |  | Adição ao IBUTG [°C] |  |  |
+| Uniforme de trabalho (calça e camisa de manga comprida) |  | 0 |  |  |
+| Macacão de tecido |  | 0 |  |  |
+| Macacão de polipropileno SMS (Spun-Melt-Spun) |  | 0,5 |  |  |
+| Macacão de poliolefina |  | 2 |  |  |
+| Vestimenta ou macacão forrado (tecido duplo) |  | 3 |  |  |
+| Avental longo de manga comprida impermeável ao vapor |  | 4 |  |  |
+| Macacão impermeável ao vapor |  | 10 |  |  |
+| Macacão impermeável ao vapor sobreposto à roupa de trabalho |  | 12 |  |  |
+| *O valor do IBUTG para vestimentas com capuz deve ter seu valor acrescido em 1 °C |  |  |  |  |
+
+22
+
+Este texto não substitui o publicado no DOU

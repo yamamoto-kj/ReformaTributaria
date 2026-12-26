@@ -160,7 +160,7 @@ Prazo para a loja avisar que não reconhece uma nota emitida contra ela (evento 
 
 Os estados abaixo têm prazo, lista ou multa próprios. Prazo contado da autorização da nota, salvo onde se diz outra coisa.
 
-| UF | Quem é obrigado | Prazo do desconhecimento | Multa encontrada | Fonte |
+| UF | Quem é obrigado | Prazo da resposta (sem outra indicação, o do desconhecimento) | Multa encontrada | Fonte |
 |---|---|---|---|---|
 | AL | Lista nacional; e, desde 01/08/2018, **o distribuidor ou atacadista em toda nota**, de qualquer mercadoria ou valor | 10 dias (interna) e 15 (interestadual); confirmação e operação não realizada: 20 e 35 (70 para área incentivada). Demais casos: regra nacional | Não procurada | [Instrução Normativa SEF 27/2018][mdal], arts. 22 e 23 e Anexo II |
 | AM | Quem a legislação obrigar | Regra nacional | 10% do valor da operação, até R$ 5.000 | [LC 19/1997][mdam], art. 101, LXXXIX |
@@ -193,6 +193,7 @@ Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). 
 |---|---|---|
 | 16/12/2026 (já vale) | Jornada de até 42 horas por semana e dois dias de descanso; divisor 210 | [EC 141/2026][ec141], arts. 1º, 6º, I, e 10; [Decreto 13.173/2026][d13173] |
 | **01/01/2027** | Licença-paternidade de 10 dias, com salário-paternidade | [Lei 15.371/2026][l15371], arts. 11, I, e 14 |
+| **12/01/2027** | Banheiros e água nos locais de trabalho: sabonete em barra proibido; tampa em toda lixeira de papel higiênico, quando o papel não puder ir no vaso; água potável, filtrada e fresca e, sem bebedouro ou sistema equivalente, em recipiente portátil fechado, guardado em local apropriado; regras novas para banheiro móvel. Loja de shopping que usa o banheiro do shopping: só a água | [NR-24][nr24], itens 24.2.4 a 24.2.4.9.1, 24.3.1, "d", 24.3.4, 24.9.1 e 24.9.1.1.1; Anexo II, 2.1, "a"; Anexo III, 4.1.2. Sai o item 24.9.1.2 (vale até 11/01/2027). Dispensa em shopping: Anexo I, item 3; [Portaria MTE 1.590/2026](https://www.in.gov.br/en/web/dou/-/portaria-mte-n-1.590-de-11-de-setembro-de-2026-731640692), art. 9º |
 | **15/01/2027** | Último dia para informar no eSocial (S-2206) a jornada nova dos empregados que já trabalhavam em 16/12/2026. Só não precisa quem já estava em até 42 horas com o código de jornada 2, 7 ou 9 | [Perguntas frequentes do eSocial][esfaq], 5.9 e 5.10; [notícia do eSocial][es15] |
 | 18/01/2027 | eSocial: schemas novos em produção (S-8200) | [NT 07/2026][nt07], item 3.6 |
 | **26/02/2027** | Último dia para entregar ao empregado o informe de rendimentos de 2026; multa de R$ 41,43 por comprovante | [IN RFB 2.060/2021][in2060], arts. 3º e 5º |
@@ -349,6 +350,7 @@ Em 2027, 20/12 é segunda-feira.
 [no13]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-11-19_fgts-digital-nota-orientativa-13-2026-decimo-terceiro.md
 [mfgts]: https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica
 [mdaj7]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2005-09-30_ajuste-sinief-7-2005-nf-e-texto-consolidado.md
+[nr24]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/06_SEGURANCA_E_SAUDE_NO_TRABALHO/2026-09-11_nr-24-condicoes-sanitarias-e-de-conforto.md
 [mdal]: ../../11_ESTADOS_E_MUNICIPIOS/AL/01_LEGISLACAO_ESTADUAL_DE_BASE/2018-05-29_instrucao-normativa-sef-27-2018-eventos-da-nf-e.md
 [mdam]: ../../11_ESTADOS_E_MUNICIPIOS/AM/01_LEGISLACAO_ESTADUAL_DE_BASE/1997-12-29_lei-complementar-codigo-tribut-19-1997-12-29.md
 [mdba]: ../../11_ESTADOS_E_MUNICIPIOS/BA/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-13-780-2012/001-decreto-ricms-13-780-2012-03-16.md
