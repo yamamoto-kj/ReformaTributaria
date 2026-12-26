@@ -258,13 +258,13 @@ Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito p
 | normasinternet2.receita.fazenda.gov.br | 1 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145343/visao/original) |
 | compilação própria | 3 | [calendário de prazos até 31/12/2027](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md); [prazo de cancelamento da NFC-e por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-prazo-de-cancelamento-da-nfc-e-por-uf.md); [regras de validação facultativas por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-regras-de-validacao-facultativas-por-uf.md), com as listas de cada estado em [regras-facultativas-por-uf](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/regras-facultativas-por-uf/) |
 
-### 06_CONFAZ (86 arquivos)
+### 06_CONFAZ (91 arquivos)
 
 Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à reforma
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.confaz.fazenda.gov.br | 83 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
+| www.confaz.fazenda.gov.br | 88 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
 | www.in.gov.br | 3 | [link](https://www.in.gov.br/web/dou/-/ato-cotepe/icms-n-9-de-24-de-janeiro-de-2024-539623927) |
 
 ### 07_SIMPLES_NACIONAL (64 arquivos)
