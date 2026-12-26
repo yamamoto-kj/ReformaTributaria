@@ -8,7 +8,6 @@ ementa: "Leiautes do eSocial versão S-1.3, NT 07/2026 rev. 20/10/2026 (formato 
 orgao: "eSocial (RFB, MTE, INSS)"
 fonte: "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026-pdf.zip"
 versao_texto: "publicação oficial"
-situacao: "versão mais recente listada em 23/11/2026"
 palavras_chave:
   - manual oficial
   - leiaute
@@ -18,6 +17,8 @@ palavras_chave:
   - dctfweb
   - obrigacoes acessorias
   - manual leiaute leiautes esocial s 1 3 a6d036 null
+situacao: "não vigente"
+substituido_por: "leiautes consolidados até a NT 08/2026 (24/11/2026)"
 ---
 
 # Leiautes do eSocial versão S-1.3, NT 07/2026 rev. 20/10/2026 (formato PDF, pacote zip)

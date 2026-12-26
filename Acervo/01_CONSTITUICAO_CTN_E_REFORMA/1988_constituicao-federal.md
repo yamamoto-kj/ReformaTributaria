@@ -22,8 +22,8 @@ dispositivos_sem_nota_da_reforma_na_legis:
   - "EC 132/2023, art. 3 -> art. 239"
 aviso:
   - "Parte dos dispositivos que a reforma alterou ou revogou ainda não traz, neste texto da Legis, a nota da reforma (lista em dispositivos_sem_nota_da_reforma_na_legis). Para eles, leia junto o dispositivo da reforma em impacto_da_reforma."
-atualizado_em: "2026-12-03"
-atualizado_por: "Emenda Constitucional nº 142, de 3 de dezembro de 2026 (DOU de 3/12/2026, edição extra), aplicada a partir do texto oficial da emenda no Planalto (emc142.htm), porque o texto compilado do Planalto ainda não a incorporava"
+atualizado_em: "2026-12-26"
+atualizado_por: "Emenda Constitucional nº 142, de 3 de dezembro de 2026 (DOU de 3/12/2026, edição extra), aplicada a partir do texto oficial da emenda no Planalto (emc142.htm), porque o texto compilado do Planalto ainda não a incorporava; em 26/12/2026, art. 7º, XV, na redação da Emenda Constitucional nº 141/2026, conforme o texto compilado do Planalto"
 palavras_chave:
   - sistema tributario nacional
   - limitacoes ao poder de tributar
@@ -376,7 +376,7 @@ XIII - duração do trabalho normal não superior a 8 (oito) horas diárias e 40
 
 XIV - jornada de seis horas para o trabalho realizado em turnos ininterruptos de revezamento, salvo negociação coletiva;
 
-XV - repouso semanal remunerado, preferencialmente aos domingos; (Vide Emenda Constitucional nº 141, de 2026) (Vigência)
+XV - repouso semanal remunerado de 2 (dois) dias, um dos quais preferencialmente aos domingos; (Redação dada pela Emenda Constitucional nº 141, de 2026) (Vigência)
 
 XVI - remuneração do serviço extraordinário superior, no mínimo, em cinqüenta por cento à do normal; (Vide Del 5.452, art. 59 § 1º)
 

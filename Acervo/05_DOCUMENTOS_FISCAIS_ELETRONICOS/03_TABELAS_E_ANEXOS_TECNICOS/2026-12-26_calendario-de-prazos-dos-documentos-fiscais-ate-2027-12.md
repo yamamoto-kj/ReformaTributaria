@@ -23,6 +23,10 @@ palavras_chave:
   - regra de validacao
   - rejeicao
   - varejo
+  - departamento pessoal
+  - esocial
+  - fgts
+  - jornada
 ---
 
 # Calendário de prazos dos documentos fiscais eletrônicos até 31/12/2027
@@ -30,7 +34,8 @@ palavras_chave:
 **Última conferência nos portais: 26/12/2026.** Atualizar a cada ronda dos portais.
 
 - **Entram:** notas técnicas e informes vigentes de NF-e (55), NFC-e (65), NFS-e, CT-e (57 e 67) e MDF-e (58); atos conjuntos RFB/CGIBS, ajustes SINIEF e convênios ICMS que mudam a emissão ou o conteúdo da nota.
-- **Ficam de fora:** normas estaduais e municipais, DeRE, escriturações, recolhimento e o que já estava em produção em 26/12/2026.
+- **Ficam de fora:** normas estaduais e municipais, DeRE, escriturações, recolhimento e o que já estava em produção em 26/12/2026. Exceção: o inventário do estoque para o crédito presumido da CBS, porque a data é única.
+- **Pessoal** (folha, eSocial, FGTS e jornada) tem seção própria: [Prazos de pessoal](#prazos-de-pessoal).
 - **"Varejo"** é a loja que só revende: não fabrica, não importa e não vende combustível. "Em parte" quer dizer só na situação descrita.
 - **"Teste"** é o ambiente de homologação; "até" quer dizer que a SEFAZ pode ligar antes. **"RV"** é regra de validação e **"rej."** é o código da rejeição.
 
@@ -39,6 +44,7 @@ palavras_chave:
 | Dia | O que muda | Modelos |
 |---|---|---|
 | **31/12/2026** | Último dia para corrigir as inconsistências que o fisco comunicou em 2026 (programa de conformidade); prorrogação até 28/02/2027 prometida, ainda sem ato | todos |
+| **31/12/2026** | Inventário do estoque para o crédito presumido da CBS: feito só nesta data, uma única vez. Não atinge toda empresa (ver o calendário completo) | nenhum: Livro de Inventário |
 | **31/12/2026** | Último dia para a empresa registrar, para 2027, a opção de equiparar a transferência entre lojas a uma venda tributada, ou para sair dela; sem registro, fica como está | NF-e |
 | **01/01/2027** | Perda de estoque, recusa na entrega e redução de valor só pelos procedimentos do Ajuste SINIEF 49/2025 | NF-e |
 | **01/01/2027** | Alíquotas reais no destaque, pelo comunicado de 24/12: CBS 10,4% e IBS 0,1% (0,05% + 0,05%) | NF-e, NFC-e |
@@ -51,6 +57,7 @@ palavras_chave:
 | **05/04/2027** | Acaba a autorização assíncrona (rej. 129) | NF-e, NFC-e |
 | **05/04/2027** | Acaba a contingência por EPEC na NFC-e | NFC-e |
 | **26/04/2027** | Valor total do item e total da nota com IBS, CBS e IS obrigatórios (rej. 1137, 1004 e 1094) | NF-e, NFC-e |
+| **30/06/2027** | Último dia para apurar e apropriar o crédito presumido da CBS sobre o estoque de 31/12/2026 | nenhum: apuração da CBS |
 | **31/12/2027** | Último dia do programa de conformidade de 2027 | todos |
 | **31/12/2027** | A mesma opção da transferência entre lojas, para 2028 | NF-e |
 
@@ -60,6 +67,7 @@ palavras_chave:
 |---|---|---|---|---|---|---|
 | 28/12/2026 | teste (até) | [IT DFe 2027.001 v1.00][itdfe], p. 3 | tabela cClass | Códigos de item de ajuste técnico | NF3e, NFCom, NFAg, NFGas | Não |
 | 31/12/2026 | fim | [Ato Conjunto 5/2026][ac5], art. 2º, § 1º, III | programa de conformidade | Último dia para corrigir as inconsistências comunicadas pelo fisco em 2026. Prorrogação até 28/02/2027 prometida, ainda sem ato | todos | Sim |
+| **31/12/2026** | **data única** | [Decreto 12.955/2026][d12955], arts. 605 a 610; [Decreto 13.194/2026][d13194]; [LC 214/2025][lc214], art. 381 | inventário do estoque de abertura | Fazer o inventário "exclusivamente em 31 de dezembro de 2026", só dos bens próprios, com nota fiscal idônea. Só dão crédito os bens novos, comprados de pessoa jurídica no País ou importados, para revenda, produção ou prestação de serviço; ficam de fora os comprados com alíquota zero, isenção, suspensão ou não incidência, os de uso e consumo pessoal, o imobilizado e os imóveis (art. 607, caput e § 1º). Separar o nacional do importado, valorar pelo custo de aquisição e registrar no Livro de Inventário, por item: quantidade, valor unitário, classificação fiscal e descrição. Guardar a memória de cálculo por item por cinco anos, a contar do primeiro período de uso do crédito | nenhum | Em parte: só no regime regular da CBS e só com estoque nos casos do art. 605 (empresa no regime cumulativo de PIS/Cofins em 31/12/2026; bens com substituição tributária ou monofásicos na compra; vedação parcial de crédito) |
 | 31/12/2026 | limite | [Convênio ICMS 109/2024][cv109], cláusula sexta, § 2º, I e III | opção do contribuinte | Registrar, no livro de ocorrências de todos os estabelecimentos do titular, a opção de equiparar a transferência de mercadoria a uma operação tributada, ou a opção diversa. Vale de janeiro a dezembro de 2027, sem volta no ano. Sem novo registro, a opção já feita se renova sozinha | NF-e | Em parte: só empresa com mais de um estabelecimento |
 | 01/01/2027 | obrigatório | [Ajuste SINIEF 49/2025][aj49], cláusula 5ª-A | nota de débito 07 e 09; nota de crédito 03, 04 e 06 | Perda de estoque, redução de valor ou quantidade, recusa e destinatário não localizado: emitir pelos tipos de nota do ajuste. Vale também para o recebimento antecipado na venda para entrega futura (débito 06) | NF-e | **Sim** |
 | 01/01/2027 | orientação | [Comunicado RFB/CGIBS de 24/12/2026][com], seção A | alíquotas | Destacar as alíquotas reais: CBS 10,4% e IBS 0,1%, com os redutores. Simples sem regime regular não destaca até 28/02 | todos | **Sim** |
@@ -123,6 +131,7 @@ palavras_chave:
 | 26/04/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 84 a 86, 91 e 94 | RV VC02-02 (1328), VC02-03 (1329), VC02-72 (1330), 3VC02-10 (1343), 3VC02-20 (1344), 3BA02-20 (268), 3BA02-30 (686) | Nota referenciada tem de existir, ter chave válida e não estar cancelada; devolução não referencia devolução, nota de crédito nem de débito | NF-e | **Sim** |
 | 26/04/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 42, 44, 53, 56, 80 e 81 | RV BC01-10 (1290), I17c-10 (1306), UB18-20 (1313), UB37-20 (1314), UB122-20/30/40, UB122a-20 (1325) | Antecipação no cabeçalho, bem usado na NFC-e, alíquotas na venda a governo e crédito presumido | NF-e, NFC-e | Em parte: venda a governo |
 | 05/05/2027 | obrigatório | [Ajuste SINIEF 41/2026][aj41], cláusulas 1ª, II, 2ª e 3ª | cláusulas 12ª-A e 15ª-A do Ajuste 7/2005 | Cancelamento por substituição da NF-e com DANFE Simplificado Tipo 2: por evento, com a referência da nota em contingência, em até 168 horas (a UF pode reduzir) | NF-e | Em parte: quem usa NF-e no lugar da NFC-e |
+| **30/06/2027** | **fim** | [Decreto 12.955/2026][d12955], art. 607, §§ 3º e 4º; [LC 214/2025][lc214], art. 381, §§ 3º e 4º | crédito presumido sobre o estoque | Último dia para apurar e apropriar o crédito: 9,25% do estoque comprado no País; no importado, o PIS/Cofins-Importação pago, sem o adicional de alíquota. Uso em 12 parcelas mensais iguais, só contra a CBS | nenhum | Em parte: quem fez o inventário de 31/12/2026 |
 | 04/07/2027 | fim | [Ajuste SINIEF 38/2025][aj38], cláusula com o § 1º dado pelo Ajuste 16/2026 | escolha do modelo | Último dia para usar NF-e no lugar da NFGas, onde a UF permitir | NF-e, NFGas | Não |
 | 01/09/2027 | produção | [NT 2021.003 v1.50][n21], p. 3 | RV 9I03-10 (890), 9I12-10 (894) | GTIN 789 e 790 do Grupo V (material de construção e outros) tem de existir no cadastro de GTIN, só na venda de produção própria | NF-e | Não |
 | 31/12/2027 | fim | [Ato Conjunto 9/2026][ac9], art. 12 | programa de conformidade | Último dia do programa de conformidade de 2027 | todos | **Sim** |
@@ -143,6 +152,59 @@ palavras_chave:
 | 2031 | 30% | 8,4% | 4,9% | 2,8% |
 | 2032 | 40% | 7,2% | 4,2% | 2,4% |
 
+## Prazos de pessoal
+
+Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). Convenção ou acordo coletivo pode trazer prazo menor. Ainda não estão aqui o informe de rendimentos, a tabela do imposto de renda de 2027 e os prazos do seguro-desemprego: entram com a segunda parte da pasta.
+
+### Datas únicas
+
+| Dia | O que muda ou vence | Fonte |
+|---|---|---|
+| 16/12/2026 (já vale) | Jornada de até 42 horas por semana e dois dias de descanso; divisor 210 | [EC 141/2026][ec141], arts. 1º, 6º, I, e 10; [Decreto 13.173/2026][d13173] |
+| **01/01/2027** | Licença-paternidade de 10 dias, com salário-paternidade | [Lei 15.371/2026][l15371], arts. 11, I, e 14 |
+| **15/01/2027** | Último dia para informar no eSocial (S-2206) a jornada nova dos empregados que já trabalhavam em 16/12/2026. Só não precisa quem já estava em até 42 horas com o código de jornada 2, 7 ou 9 | [Perguntas frequentes do eSocial][esfaq], 5.9 e 5.10; [notícia do eSocial][es15] |
+| 18/01/2027 | eSocial: schemas novos em produção (S-8200) | [NT 07/2026][nt07], item 3.6 |
+| 16/03/2027 | Fim dos 90 dias de fiscalização com dupla visita sobre as 42 horas e os dois descansos. A portaria dá o prazo e o início; a data é conta deste acervo | [Portaria MTE 2.041/2026][p2041], art. 17, I |
+| **16/12/2027** | Jornada de até 40 horas por semana; divisor 200; acaba a distribuição das 42 horas em cinco dias de 8h24 | [EC 141/2026][ec141], art. 6º, II; [Portaria MTE 2.041/2026][p2041]; para as 8h24, [notícia do STF de 16/12/2026][stf5x2] e [perguntas do MTE][mte6x1], 15 |
+
+### Todo mês
+
+| Até quando | O que vence | Se cair em dia não útil | Fonte |
+|---|---|---|---|
+| 5º dia útil | Pagar o salário do mês anterior | não se aplica | [CLT][clt], art. 459, § 1º |
+| dia 15 | eSocial: folha do mês anterior e fechamento (S-1200 a S-1299) | passa para o dia útil seguinte | [MOS][mos], p. 30 |
+| dia 15 | EFD-Reinf do mês anterior | passa para o dia útil seguinte | [IN RFB 2.043/2021][in2043], art. 6º |
+| dia 20 | FGTS do mês anterior e parcela do empréstimo consignado | antecipa | [Lei 8.036/1990][l8036], art. 15; [manual do FGTS Digital v1.70][mfgts], p. 42 do PDF |
+| dia 20 | INSS da empresa e o descontado dos empregados | antecipa | [IN RFB 2.110/2022][in2110], art. 52 |
+| último dia útil até o dia 20 | Imposto de renda retido na folha | já é dia útil | [Lei 11.196/2005][l11196], art. 70, I, "e" |
+| último dia útil | DCTFWeb do mês anterior | já é dia útil | [IN RFB 2.237/2024][in2237], art. 6º |
+
+### Todo ano
+
+| Até quando | O que vence | Fonte |
+|---|---|---|
+| março e setembro | Publicar o relatório de transparência salarial (empresa com 100 empregados ou mais) | [Decreto 11.795/2023][d11795], arts. 1º e 2º, § 4º |
+| 30/11 | Adiantamento do 13º salário, pago entre fevereiro e novembro | [Lei 4.749/1965][l4749], art. 2º |
+| 20/12 | Segunda parte do 13º salário | [Lei 4.749/1965][l4749], art. 1º |
+| 20/12, ou o dia útil anterior | eSocial: folha do 13º | [MOS][mos], p. 30 |
+| 20/12, ou o dia útil anterior | INSS e DCTFWeb do 13º | [IN RFB 2.110/2022][in2110], art. 68; [IN RFB 2.237/2024][in2237], art. 7º, I |
+
+Em 2027, 20/12 é segunda-feira.
+
+### A cada acontecimento
+
+| Acontecimento | Prazo | Fonte |
+|---|---|---|
+| Admissão | eSocial (S-2190 ou S-2200) até o dia anterior ao início do trabalho | [MOS][mos], p. 212 e 214 |
+| Mudança de contrato, salário ou jornada | S-2206 até o dia 15 do mês seguinte, ou antes, até o envio da folha do mês, se mudar os totais; dia não útil passa para o seguinte | [MOS][mos], p. 238 e 239 |
+| Prorrogação de contrato com prazo em dias | S-2206 até o dia útil seguinte | [MOS][mos], p. 239 |
+| Acidente de trabalho | S-2210 até o primeiro dia útil seguinte; em caso de morte, na hora | [Lei 8.213/1991][l8213], art. 22; [MOS][mos], p. 247 |
+| Férias | Avisar com 30 dias e pagar até 2 dias antes do início | [CLT][clt], arts. 135 e 145 |
+| Licença-paternidade (desde 01/01/2027) | O empregado avisa com 30 dias de antecedência | [Lei 15.371/2026][l15371], art. 3º |
+| Desligamento | Pagar as verbas em até 10 dias do término do contrato | [CLT][clt], art. 477, § 6º |
+| Desligamento | S-2299 em até 10 dias; dia não útil antecipa | [MOS][mos], p. 283 e 284 |
+| Desligamento com direito a saque | FGTS da rescisão em até 10 dias; dia não útil antecipa | [manual do FGTS Digital v1.70][mfgts], p. 24 do PDF |
+
 ## Onde os documentos não batem
 
 | Assunto | O que cada um diz | Como está no calendário |
@@ -153,6 +215,7 @@ palavras_chave:
 | UB12-05 (rej. 1307) e 5E17-100 (rej. 1346) | O cronograma da NT 2025.002 (p. 7) traz 26/04/2027; o texto (p. 49 e 95) diz "implementação futura" em produção | Sem data |
 | 5E17-90 (rej. 1345), VC02-20 (1072), VC03-20 (1048) e 11VD03-20 | O cronograma (p. 7) traz 22/03/2027; o texto (p. 85, 86 e 95) diz "implementação futura" | Sem data |
 | Evento 211122 | O título fala em vendas anteriores a janeiro/2027; a regra e a descrição (p. 26 e 27) falam em março/2027 | Março/2027 |
+| Inventário do estoque para o crédito da CBS | O [Decreto 12.955/2026][d12955] (arts. 605 a 608) manda inventariar só em 31/12/2026, para o estoque existente em 01/01/2027; o [acordo homologado pelo STF][stf] leva a cobrança da CBS para 01/03/2027 e mantém PIS/Cofins em janeiro e fevereiro. Nem o acordo nem o [comunicado de 24/12][com] citam o estoque, e até 26/12 não foi achado ato que mude a data | 31/12/2026 e 30/06/2027, como no decreto |
 
 ## O que está prometido e ainda não saiu
 
@@ -170,7 +233,7 @@ palavras_chave:
 | Tag do tipo de regime de IBS e CBS no DANFE | [NT 2026.010 v1.10][n10], p. 5 | "A ser publicada em NT futura" |
 | Cronograma das NT 007, 009 e 011 da NFS-e | [NT 007][ns7], p. 8; [NT 009][ns9], p. 3; [NT 011][ns11], p. 4 | A publicar no portal da NFS-e |
 | Prorrogação do programa de conformidade até 28/02/2027 e ajustes dos atos ao acordo | [Comunicado de 24/12/2026][com], itens 4 e 5 | "Nos próximos dias" |
-| Referendo do acordo pelo Plenário do STF | [ADIs 8.053 e 8.071][stf] | Pendente; se não vier, as datas de 01/03/2027 podem mudar |
+| Referendo do acordo pelo Plenário do STF | [ADIs 8.053 e 8.071][stf]; andamentos no portal do STF: [8.053](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7761308) e [8.071](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7773512) | Sem data. O ministro Flávio Dino pediu destaque em 21/12/2026, com três votos a favor (Dias Toffoli, Luiz Fux e André Mendonça), e o caso vai ao Plenário presencial. Em 26/12 não estava em pauta. A homologação continua valendo; se não for confirmada, as datas de 01/03/2027 podem mudar |
 
 ## Como manter
 
@@ -195,6 +258,9 @@ palavras_chave:
 [lc87]: ../../10_NORMAS_GERAIS_DE_ICMS_ISS_E_ITCMD/01_LEIS_COMPLEMENTARES_E_DECRETO_LEI/1996-09-13_lc-87-1996-lei-kandir-icms.md
 [com]: ../../12_MATERIAL_DE_APOIO_OFICIAL/01_UNIAO_RFB_E_MINISTERIO_DA_FAZENDA/2026-12-24_comunicado-conjunto-rfb-cgibs-adiamento.md
 [stf]: ../../01_CONSTITUICAO_CTN_E_REFORMA/2026-12-21_stf-adi-8053-e-8071-homologa-acordo-adiamento-01-03-2027.md
+[lc214]: ../../01_CONSTITUICAO_CTN_E_REFORMA/2025-01-16_lc-214-2025-ibs-cbs-e-imposto-seletivo.md
+[d12955]: ../../02_REGULAMENTOS_DA_REFORMA/2026-04-29_decreto-12955-2026-regulamento-da-cbs.md
+[d13194]: ../../02_REGULAMENTOS_DA_REFORMA/2026-12-02_decreto-13194-2026-altera-regulamento-da-cbs.md
 [itdfe]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Informes%20Tecnicos/Vigentes/IT-DFe-2027.001-v.1.00---cClass-de-Ajuste-Tecnico.md
 [it2]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Informes%20Tecnicos/Vigentes/IT-2026.002-v.2.00---Tabela-de-Aliquotas-da-CBS.md
 [it4]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Informes%20Tecnicos/Vigentes/IT-2026_004-v.1.00-Tabelas_do_Imposto_Seletivo.md
@@ -221,3 +287,23 @@ palavras_chave:
 [ns7]: ../04_PORTAIS_OFICIAIS/NFS-e/Documentacao%20Tecnica/RTC/NT-007--SE-CGNFSe---V1.0.md
 [ns9]: ../04_PORTAIS_OFICIAIS/NFS-e/Documentacao%20Tecnica/RTC/NT-009---SE-CGNFSe---V1.02.md
 [ns11]: ../04_PORTAIS_OFICIAIS/NFS-e/Documentacao%20Tecnica/RTC/NT-011--SE-CGNFSe---V1.0.md
+[ec141]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/2026-10-16_emenda-constitucional-141-2026-jornada.md
+[d13173]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/2026-11-19_decreto-13173-2026-jornada-e-repouso.md
+[l15371]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/2026-03-31_lei-15371-2026-licenca-paternidade-e-salario-paternidade.md
+[mos]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/01_ESOCIAL/2026-12-02_manual-de-orientacao-do-esocial-mos-s-1-3-consolidado-ate-a-no-13-2026.md
+[esfaq]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/01_ESOCIAL/2026-12-26_perguntas-frequentes-empresas.md
+[stf5x2]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/2026-12-16_stf-noticia-plenario-mantem-inicio-da-jornada-5x2.md
+[mte6x1]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/04_MINISTERIO_DO_TRABALHO/2026-12-26_fim-da-escala-6x1-perguntas-e-respostas.md
+[es15]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/01_ESOCIAL/2026-12-26_noticia-atualizar-jornada-ate-15-01-2027.md
+[nt07]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/01_ESOCIAL/2026-10-20_nota-tecnica-esocial-s-1-3-07-2026-rev-20-10-2026.md
+[p2041]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/04_MINISTERIO_DO_TRABALHO/2026-11-19_portaria-mte-2041-2026-compilada-em-11-12-2026.md
+[clt]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/1943-05-01_clt-decreto-lei-5452-1943.md
+[l8036]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/1990-05-11_lei-8036-1990-fgts.md
+[l8213]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/1991-07-24_lei-8213-1991-beneficios-da-previdencia.md
+[l4749]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/1965-08-12_lei-4749-1965-pagamento-do-decimo-terceiro.md
+[d11795]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/2023-11-23_decreto-11795-2023-igualdade-salarial.md
+[in2043]: ../../08_TRIBUTOS_FEDERAIS/08_CONTABILIDADE_E_OBRIGACOES_ACESSORIAS/02_SPED_ESCRITURACAO_DIGITAL_E_DECLARACOES/2021-08-12_instrucao-normativa-rfb-no-2043-de-12-de-agosto-de-2021.md
+[in2237]: ../../08_TRIBUTOS_FEDERAIS/08_CONTABILIDADE_E_OBRIGACOES_ACESSORIAS/02_SPED_ESCRITURACAO_DIGITAL_E_DECLARACOES/2024-12-04_instrucao-normativa-rfb-no-2237-de-4-de-dezembro-de-2024.md
+[in2110]: ../../08_TRIBUTOS_FEDERAIS/05_CONTRIBUICOES_PREVIDENCIARIAS_E_SOBRE_A_FOLHA/2022-10-17_instrucao-normativa-rfb-no-2110-de-17-de-outubro-de-2022.md
+[l11196]: ../../08_TRIBUTOS_FEDERAIS/09_REGIMES_ESPECIAIS_E_INCENTIVOS/2005-11-21_lei-11196-2005-repes-recap-e-inovacao.md
+[mfgts]: https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica

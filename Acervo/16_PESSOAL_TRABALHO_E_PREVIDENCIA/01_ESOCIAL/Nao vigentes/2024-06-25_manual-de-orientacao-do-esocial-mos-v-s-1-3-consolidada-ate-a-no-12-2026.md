@@ -8,7 +8,6 @@ ementa: "Manual de Orientação do eSocial (MOS) v. S-1.3, consolidada até a NO
 orgao: "eSocial (RFB, MTE, INSS)"
 fonte: "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-12-2026.pdf"
 versao_texto: "publicação oficial"
-situacao: "versão mais recente listada em 23/11/2026"
 palavras_chave:
   - manual oficial
   - leiaute
@@ -18,6 +17,8 @@ palavras_chave:
   - dctfweb
   - obrigacoes acessorias
   - manual leiaute esocial mos v s 1 3 co 6d1521 null
+situacao: "não vigente"
+substituido_por: "MOS consolidado até a NO 13/2026 (02/12/2026)"
 ---
 
 # Manual de Orientação do eSocial (MOS) v. S-1.3, consolidada até a NO 12/2026

@@ -1,6 +1,6 @@
 # Reforma Tributária: fontes oficiais
 
-Este repositório reúne a legislação da reforma tributária. A URL exata de cada documento está no campo `fonte` do cabeçalho do próprio `.md`.
+Este repositório reúne a legislação da reforma tributária e os documentos oficiais das obrigações de pessoal (eSocial, FGTS, registro de ponto e jornada). A URL exata de cada documento está no campo `fonte` do cabeçalho do próprio `.md`.
 
 ## Órgãos oficiais
 
@@ -13,6 +13,8 @@ Este repositório reúne a legislação da reforma tributária. A URL exata de c
 | Comitê Gestor do IBS | https://www.cgibs.gov.br/ |
 | Receita Federal (normas) | https://normasinternet2.receita.fazenda.gov.br/ |
 | CONFAZ | https://www.confaz.fazenda.gov.br/legislacao |
+| eSocial | https://www.gov.br/esocial/pt-br |
+| Ministério do Trabalho e Emprego e FGTS Digital | https://www.gov.br/trabalho-e-emprego/pt-br |
 | Portais de documentos fiscais eletrônicos | https://www.nfe.fazenda.gov.br/portal/ e https://dfe-portal.svrs.rs.gov.br/ |
 | CARF | https://carf.economia.gov.br/ |
 | Siscomex (NCM) | https://portalunico.siscomex.gov.br/ |
@@ -278,9 +280,9 @@ Em 01_LEIS_COMPLEMENTARES, a LC 123/2006 compilada e a LC 238/2026; em 02_RESOLU
 | normas.leg.br | 2 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-10-21;238) |
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=21&data=14/06/2019&captchafield=firstAccess) |
 
-### 08_TRIBUTOS_FEDERAIS (355 arquivos)
+### 08_TRIBUTOS_FEDERAIS (353 arquivos)
 
-IR e CSLL, PIS/Cofins, IPI, IOF, contribuições previdenciárias e a terceiros, ITR, CIDEs e taxas, aduaneiro (com atos da Receita, da Secex e da Gecex), contabilidade e obrigações acessórias (Normas Brasileiras de Contabilidade do CFC, atos do SPED e manuais e leiautes da ECD, ECF, EFD, EFD-Reinf, eSocial e DCTFWeb), regimes especiais
+IR e CSLL, PIS/Cofins, IPI, IOF, contribuições previdenciárias e a terceiros, ITR, CIDEs e taxas, aduaneiro (com atos da Receita, da Secex e da Gecex), contabilidade e obrigações acessórias (Normas Brasileiras de Contabilidade do CFC, atos do SPED e manuais e leiautes da ECD, ECF, EFD, EFD-Reinf e DCTFWeb; os do eSocial estão na pasta 16), regimes especiais
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
@@ -290,7 +292,7 @@ IR e CSLL, PIS/Cofins, IPI, IOF, contribuições previdenciárias e a terceiros,
 | www.in.gov.br | 26 | [link](https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.350-de-16-de-novembro-de-2026-744958349) |
 | sped.rfb.gov.br | 9 | [link](http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%c3%a3o%202.1.2.1.pdf) |
 | www.planalto.gov.br | 10 | [link](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm) |
-| www.gov.br | 3 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026-pdf.zip) |
+| www.gov.br | 1 | [link](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-dctfweb/manual-dctfweb-atualizacao-janeiro2025_versao_final.pdf) |
 | www.confaz.fazenda.gov.br | 2 | [link](https://www.confaz.fazenda.gov.br/legislacao/ajustes/2009/AJ_002_09) |
 | pesquisa.in.gov.br | 2 | [link](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=15&data=07/12/2026&totalArquivos=47) |
 | www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2228-1-6-setembro-2001-404188-normaatualizada-pe.html) |
@@ -488,6 +490,17 @@ Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 
 | www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html) |
 | www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
 
+### 16_PESSOAL_TRABALHO_E_PREVIDENCIA (52 arquivos)
+
+Obrigações de pessoal: manuais, leiautes e schemas do eSocial, FGTS Digital, Portaria 671 (registro de ponto) e demais atos do Ministério do Trabalho, CLT e leis de base, e a Emenda Constitucional 141/2026 (jornada de 42 e 40 horas). Comece pelo [índice](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md), que traz versão, vigência, fonte, o que muda em 2027 e o que ainda falta. Os prazos estão no [calendário](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md#prazos-de-pessoal).
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| www.gov.br | 32 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-13-2026.pdf) |
+| www.planalto.gov.br | 17 | [link](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm) |
+| noticias.stf.jus.br | 2 | [link](https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/) |
+| compilação própria | 1 | [índice da pasta](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md) |
+
 ## Jurisprudência Tributária Administrativa (CARF e RFB)
 
 Pasta `Acervo/15_JURISPRUDENCIA_ADMINISTRATIVA_CARF_E_RFB/`, com roteador, catálogo e prompts próprios em `00_INSTRUCOES_E_PROMPTS/`.
@@ -500,13 +513,13 @@ O repositório guarda o `.md`. Os originais não são versionados, salvo os das 
 
 ## Figuras, fórmulas e tabelas
 
-O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.172 figuras descritas; as 914 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
+O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.189 figuras descritas; as 919 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
 
 As tabelas que a conversão antiga tinha desmanchado em linhas soltas foram refeitas a partir do PDF.
 
 ## Pendências conhecidas
 
-- 2193 de 2711 `.md` com URL têm original; faltam 518 (ver `status` no índice).
+- 2266 de 2787 `.md` com URL têm original; faltam 521 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF da IN RFB 2.356 (inclusive o Anexo X, a tabela de alíquotas de retenção) e da Portaria MF 3.709; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`). O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
