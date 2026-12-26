@@ -1,0 +1,96 @@
+# SP: regras de validação facultativas da NFC-e
+
+- **Fonte:** https://portal.fazenda.sp.gov.br/servicos/nfce/Paginas/Regras-de-validacao.aspx
+- **Data:** a página não traz data
+- **Consulta:** 26/12/2026
+- **Situação:** estado da página em 26/12/2026
+- **Observação:** a página da NFC-e ainda usa números antigos em algumas regras (por exemplo, I05f-10 com a rejeição 930).
+
+| Regra de Validação | Código de rejeição | Situação |
+|---|---|---|
+| B02 | 243 | Inativa |
+| D01a | 565 | Inativa |
+| D01a | 516 | Ativa |
+| D01b | 568 | Inativa |
+| D01b | 517 | Ativa |
+| D01d | 587 | Ativa |
+| D01e | 588 | Ativa |
+| GAP03a-2 | 776 | Ativa |
+| B06-40 | 775 | Ativa |
+| B22-20 | 712 | Ativa |
+| B22-34 | 714 | Ativa |
+| B28-30 | 558 | Ativa |
+| B28-40 | 569 | Ativa |
+| BA20-30 | 924 | Inativa |
+| C02-20 | 560 | Inativa |
+| C21-10 | 812 | Inativa |
+| E14-20 | 511 | Ativa |
+| F02-10 | 512 | Ativa |
+| F02a-10 | 540 | Ativa |
+| G02-10 | 514 | Ativa |
+| G02a-10 | 541 | Ativa |
+| I05f-10 | 930 | Inativa |
+| I11-10 | 629 | Ativa |
+| I11-20 | 630 | Ativa |
+| I70-10 | 465 | Inativa |
+| LA01-20 | 660 | Ativa |
+| LA11-10 | 378 | Inativa |
+| N12-20 | 590 | Ativa |
+| N12-81 | 938 | Inativa |
+| N12-82 | 906 | Inativa |
+| N12a-10 | 591 | Ativa |
+| N12a-50 | 938 | Inativa |
+| N12a-60 | 906 | Inativa |
+| N12-84 | 940 | Inativa |
+| N12-88 | 941 | Inativa |
+| N12-90 | 944 | Inativa |
+| N17-20 | 528 | Ativa |
+| N28-10 | 625 | Ativa |
+| N28-30 | 627 | Ativa |
+| U01-10 | 530 | Ativa |
+| U01-20 | 592 | Ativa |
+| W03-10 | 531 | Ativa |
+| W03-20 | 945 | Inativa |
+| W04-10 | 532 | Ativa |
+| W04-20 | 417 | Ativa |
+| W04a-10 | 795 | Ativa |
+| W05-10 | 533 | Ativa |
+| W06-10 | 534 | Ativa |
+| W06-20 | 418 | Inativa |
+| W07-10 | 564 | Inativa |
+| W08-10 | 535 | Ativa |
+| W09-10 | 536 | Ativa |
+| W10-10 | 537 | Ativa |
+| W13-10 | 602 | Ativa |
+| W14-10 | 603 | Ativa |
+| W15-10 | 604 | Ativa |
+| W16-10 | 610 | Ativa |
+| W16-50 | 751 | Ativa |
+| W16a-10 | 685 | Ativa |
+| W18-10 | 605 | Ativa |
+| W19-10 | 606 | Ativa |
+| W20-10 | 607 | Ativa |
+| W21-10 | 608 | Ativa |
+| W22-10 | 609 | Ativa |
+| YA03-10 | 865 | Ativa |
+| YA03-20 | 866 | Ativa |
+| YA03-30 | 904 | Inativa |
+| YA04-10 | 391 | Inativa |
+| YA04a-20 | 737 | Inativa |
+| YA05-10 | 392 | Inativa |
+| ZD01-10 | 972 | Inativa |
+| ZD02-10 | 973 | Inativa |
+| ZD07-10 | 975 | Inativa |
+| ZX03-20 | 878 | Ativa |
+| 1C03-10 | 964 | Inativa |
+| 1C17-60 | 245 | Ativa |
+| 2B08-10 | 539 | Ativa |
+| 2B08-50 | 635 | Inativa |
+| 7B09-10 | 479 | Inativa |
+| 7C10-10 | 480 | Inativa |
+| 7C21-10 | 481 | Ativa |
+| 7E10-10 | 482 | Inativa |
+| 7ZD02-10 | 974 | Inativa |
+| 7ZD08-10 | 976 | Inativa |
+| 7ZD08-20 | 977 | Inativa |
+| 7ZD09-10 | 978 | Inativa |

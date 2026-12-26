@@ -246,7 +246,7 @@ Instruções normativas, portarias, soluções de consulta e outros atos da Rece
 | www.cgibs.gov.br | 2 | [link](https://www.cgibs.gov.br/upload/arquivos/202612/18123400-sei-mgi-66617137-portaria-conjunta.zip) |
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=529&pagina=45&data=22/04/2026&captchafield=firstAccess) |
 
-### 05_DOCUMENTOS_FISCAIS_ELETRONICOS (45 arquivos)
+### 05_DOCUMENTOS_FISCAIS_ELETRONICOS (46 arquivos)
 
 Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito presumido) e resoluções dos documentos fiscais eletrônicos com IBS e CBS
 
@@ -256,7 +256,7 @@ Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito p
 | www.nfe.fazenda.gov.br | 16 | [link](https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=PVjdIcA/H2s=) |
 | dfe-portal.svrs.rs.gov.br | 5 | [link](https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.00.pdf) |
 | normasinternet2.receita.fazenda.gov.br | 1 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145343/visao/original) |
-| compilação própria | 2 | [calendário de prazos até 31/12/2027](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md); [prazo de cancelamento da NFC-e por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-prazo-de-cancelamento-da-nfc-e-por-uf.md) |
+| compilação própria | 3 | [calendário de prazos até 31/12/2027](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md); [prazo de cancelamento da NFC-e por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-prazo-de-cancelamento-da-nfc-e-por-uf.md); [regras de validação facultativas por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-regras-de-validacao-facultativas-por-uf.md), com as listas de cada estado em [regras-facultativas-por-uf](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/regras-facultativas-por-uf/) |
 
 ### 06_CONFAZ (86 arquivos)
 
