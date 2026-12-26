@@ -22,6 +22,8 @@ palavras_chave:
 
 # Decreto (Regulamento do ICMS) nº 19.714, de 2003-07-10 (MA)
 
+> **Texto riscado:** o que está ~~assim~~ foi retirado e não vale. A lista completa do que o original risca está no fim de cada página, em "Riscado no original". Quando a mesma frase aparece duas vezes na página (redação antiga e nova), a antiga pode estar sem o risco no corpo: confira nessa lista.
+
 <!-- página 1 -->
 
 ESTADO DO MARANHÃO

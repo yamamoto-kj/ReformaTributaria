@@ -162,23 +162,25 @@ Os estados abaixo têm prazo, lista ou multa próprios. Prazo contado da autoriz
 
 | UF | Quem é obrigado | Prazo do desconhecimento | Multa encontrada | Fonte |
 |---|---|---|---|---|
+| AL | Lista nacional; e, desde 01/08/2018, **o distribuidor ou atacadista em toda nota**, de qualquer mercadoria ou valor | 10 dias (interna) e 15 (interestadual); confirmação e operação não realizada: 20 e 35 (70 para área incentivada). Demais casos: regra nacional | Não procurada | [Instrução Normativa SEF 27/2018][mdal], arts. 22 e 23 e Anexo II |
 | AM | Quem a legislação obrigar | Regra nacional | 10% do valor da operação, até R$ 5.000 | [LC 19/1997][mdam], art. 101, LXXXIX |
 | AP | Lista nacional | 10 dias (interna) e 15 (interestadual) | Sem multa própria; a geral é R$ 100 | [RICMS][mdap], texto só até 13/07/2021; [Lei 400/1997][mdapl], art. 161, XL |
 | BA | Todo contribuinte, para qualquer nota | **70 dias da emissão**, desde 01/01/2016; nas mercadorias do § 14 (combustíveis, álcool, farinha de trigo e, no distribuidor ou atacadista, cigarros e bebidas), 10 dias (interna) e 15 (interestadual) | Não procurada | [RICMS][mdba], art. 89, §§ 14, 15 e 17; [Decreto 16.434/2015][mdba16], art. 1º, III |
 | ES | Lista nacional, no distribuidor, atacadista ou armazém geral; e o optante do Simples Nacional, só para desconhecimento ou operação não realizada | Simples Nacional: **60 dias**, desde 01/01/2025 | Não procurada | [RICMS][mdes], art. 543-P-A, § 6º, e art. 543-P-B, § 7º; [art. 732, § 14][mdes2] |
 | GO | Lista do art. 167-Q, § 6º | 10 dias (interna) e 15 (interestadual) | Não procurada | [Decreto 4.852/1997][mdgo], art. 167-Q, §§ 5º e 6º |
-| MA | Nota **a partir de R$ 50.000**; bebida alcoólica, energético, isotônico, refrigerante, açúcar, cigarro e combustível: interna acima de R$ 10.000 e interestadual de qualquer valor. Não vale para produtor rural pessoa física | **20 dias** (interna) e **30** (interestadual). Redação de 2015 (Resoluções Administrativas 13/15 e 19/15) | R$ 750 por infração | [RICMS][mdma], art. 231-N; [Lei 7.799/2002][mdmal], art. 80, IX, "m" |
-| PI | Lista do art. 108; e o destinatário inscrito no CAGEP, em nota **acima de R$ 200.000** | 10 dias (interna) e 15 (interestadual). Regulamento em vigor desde 08/03/2023; artigo sem nota de alteração | Sem multa própria; a geral vai de 10 a 2.000 UFR-PI | [RICMS, Anexo VI][mdpi6], art. 108; [Lei 4.257/1989][mdpil], art. 79, § 1º |
-| RJ | **Toda nota que a loja não pediu ou cuja operação não ocorreu**; a confirmação só é obrigatória em combustíveis, álcool não combustível e nota acima de R$ 100.000 | 10 dias (interna) e 15 (interestadual) | Sem multa própria; a geral é da Lei 2.657/1996 | [Resolução SEFAZ 720/2014][mdrj], redação de 2014; [Manual NF-e da SEFAZ-RJ][mdrjm], de 01/06/2026, item 1.24; [Lei 2.657/1996][mdrjl], art. 62-C, XIII |
+| MA | Nota **a partir de R$ 50.000**; bebida alcoólica, energético, isotônico, refrigerante, açúcar, cigarro e combustível: interna acima de R$ 10.000 e interestadual de qualquer valor. Não vale para produtor rural pessoa física | **20 dias** (interna) e **30** (interestadual); confirmação e operação não realizada: 30 e 60. Redação de 2015 (Resoluções Administrativas 13/15 e 19/15) | R$ 750 por infração | [RICMS][mdma], art. 231-N; [Lei 7.799/2002][mdmal], art. 80, IX, "m" |
+| PI | Lista do art. 108; e o destinatário inscrito no CAGEP, em nota **acima de R$ 200.000** | 10 dias (interna) e 15 (interestadual); confirmação e operação não realizada: 20 e 35 (70 para área incentivada). Regulamento em vigor desde 08/03/2023; artigo sem nota de alteração | Sem multa própria; a geral vai de 10 a 2.000 UFR-PI | [RICMS, Anexo VI][mdpi6], art. 108; [Lei 4.257/1989][mdpil], art. 79, § 1º |
+| RJ | **Toda nota que a loja não pediu ou cuja operação não ocorreu**; a confirmação só é obrigatória em combustíveis, álcool não combustível e nota acima de R$ 100.000 | Nota não pedida: 10 dias (interna) e 15 (interestadual). Operação que não ocorreu: 20 e 35 | Sem multa própria; a geral é da Lei 2.657/1996 | [Resolução SEFAZ 720/2014][mdrj], redação de 2014; [Manual NF-e da SEFAZ-RJ][mdrjm], de 01/06/2026, item 1.24; [Lei 2.657/1996][mdrjl], art. 62-C, XIII |
 | RN | Todo contribuinte fora da lista nacional | **Dia 25 do mês seguinte** ao da autorização. Regulamento em vigor desde 07/11/2022; parágrafo sem nota de alteração | Não procurada | [RICMS, Anexo 11][mdrn], art. 45, § 10 |
 | RO | Quem a legislação obrigar | Regra nacional | 10 UPF/RO por documento | [Lei 688/1996][mdro], art. 77, VIII, "o" e "p" |
 | SE | Lista nacional | 10 dias (interna) e 15 (interestadual) | Sem multa própria; a geral é 5 UFP/SE | [Anexos do RICMS][mdsea]; [Lei 3.796/1996][mdsel], art. 72, IX, "c" |
 
 **O que falta:**
 
-- **AL:** há indício de regra própria para distribuidor e atacadista (Instrução Normativa SEF 27/2018), lida só em cópia de terceiros. Sem fonte oficial, não entrou na tabela.
-- **RJ:** o manual de 01/06/2026 confirma quem é obrigado e manda usar a Tabela 6, mas não repete os dias; os 10 e 15 dias são da publicação de 2014. O texto consolidado de hoje está em página com captcha e não foi lido.
-- **AP:** falta o RICMS posterior a 13/07/2021.
+- **AL:** lido no Diário Oficial (2018 e 2026). O site da SEFAZ-AL recusou a conexão em 26/12/2026, e o texto consolidado oficial não foi lido.
+- **AM:** a Resolução GSEFAZ 9/2025, que também trata da manifestação, não abriu no site da SEFAZ-AM em 26/12/2026. A que a alterou, a [Resolução GSEFAZ 21/2026](http://online.sefaz.am.gov.br/doe/toPdf.asp?idPublicacao=3095) (Diário Oficial Eletrônico da SEFAZ-AM de 14/08/2026), manda seguir os prazos nacionais desde 01/09/2026.
+- **RJ:** o manual de 01/06/2026 confirma quem é obrigado e manda usar a Tabela 6, mas não repete os dias; os dias da tabela são da publicação de 2014. O texto consolidado de hoje está em página com captcha e não foi lido.
+- **AP:** o RICMS publicado hoje pela SEFAZ-AP ainda é o de 13/07/2021. Nos decretos de 2021 a 2026 da mesma página, nenhum muda este prazo.
 - **Demais estados:** a busca nos textos do acervo não achou prazo próprio. Não é prova de que não exista.
 
 ## Prazos de pessoal
@@ -347,6 +349,7 @@ Em 2027, 20/12 é segunda-feira.
 [no13]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-11-19_fgts-digital-nota-orientativa-13-2026-decimo-terceiro.md
 [mfgts]: https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica
 [mdaj7]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2005-09-30_ajuste-sinief-7-2005-nf-e-texto-consolidado.md
+[mdal]: ../../11_ESTADOS_E_MUNICIPIOS/AL/01_LEGISLACAO_ESTADUAL_DE_BASE/2018-05-29_instrucao-normativa-sef-27-2018-eventos-da-nf-e.md
 [mdam]: ../../11_ESTADOS_E_MUNICIPIOS/AM/01_LEGISLACAO_ESTADUAL_DE_BASE/1997-12-29_lei-complementar-codigo-tribut-19-1997-12-29.md
 [mdba]: ../../11_ESTADOS_E_MUNICIPIOS/BA/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-13-780-2012/001-decreto-ricms-13-780-2012-03-16.md
 [mdba16]: ../../11_ESTADOS_E_MUNICIPIOS/BA/01_LEGISLACAO_ESTADUAL_DE_BASE/2015-11-26_decreto-16-434-2015-11-26.md
