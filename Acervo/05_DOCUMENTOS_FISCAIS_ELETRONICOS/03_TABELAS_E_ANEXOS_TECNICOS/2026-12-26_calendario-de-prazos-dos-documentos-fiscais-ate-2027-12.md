@@ -29,7 +29,7 @@ palavras_chave:
 
 **Última conferência nos portais: 26/12/2026.** Atualizar a cada ronda dos portais.
 
-- **Entram:** notas técnicas e informes vigentes de NF-e (55), NFC-e (65), NFS-e, CT-e (57 e 67) e MDF-e (58); atos conjuntos RFB/CGIBS e ajustes SINIEF que mudam a emissão ou o conteúdo da nota.
+- **Entram:** notas técnicas e informes vigentes de NF-e (55), NFC-e (65), NFS-e, CT-e (57 e 67) e MDF-e (58); atos conjuntos RFB/CGIBS, ajustes SINIEF e convênios ICMS que mudam a emissão ou o conteúdo da nota.
 - **Ficam de fora:** normas estaduais e municipais, DeRE, escriturações, recolhimento e o que já estava em produção em 26/12/2026.
 - **"Varejo"** é a loja que só revende: não fabrica, não importa e não vende combustível. "Em parte" quer dizer só na situação descrita.
 - **"Teste"** é o ambiente de homologação; "até" quer dizer que a SEFAZ pode ligar antes. **"RV"** é regra de validação e **"rej."** é o código da rejeição.
@@ -39,6 +39,7 @@ palavras_chave:
 | Dia | O que muda | Modelos |
 |---|---|---|
 | **31/12/2026** | Último dia para corrigir as inconsistências que o fisco comunicou em 2026 (programa de conformidade); prorrogação até 28/02/2027 prometida, ainda sem ato | todos |
+| **31/12/2026** | Último dia para a empresa registrar, para 2027, a opção de equiparar a transferência entre lojas a uma venda tributada, ou para sair dela; sem registro, fica como está | NF-e |
 | **01/01/2027** | Perda de estoque, recusa na entrega e redução de valor só pelos procedimentos do Ajuste SINIEF 49/2025 | NF-e |
 | **01/01/2027** | Alíquotas reais no destaque, pelo comunicado de 24/12: CBS 10,4% e IBS 0,1% (0,05% + 0,05%) | NF-e, NFC-e |
 | **até 04/01/2027** | Tabela de classificação tributária (cClassTrib) atualizada | NF-e, NFC-e, CT-e e demais |
@@ -51,6 +52,7 @@ palavras_chave:
 | **05/04/2027** | Acaba a contingência por EPEC na NFC-e | NFC-e |
 | **26/04/2027** | Valor total do item e total da nota com IBS, CBS e IS obrigatórios (rej. 1137, 1004 e 1094) | NF-e, NFC-e |
 | **31/12/2027** | Último dia do programa de conformidade de 2027 | todos |
+| **31/12/2027** | A mesma opção da transferência entre lojas, para 2028 | NF-e |
 
 ## Calendário completo
 
@@ -58,6 +60,7 @@ palavras_chave:
 |---|---|---|---|---|---|---|
 | 28/12/2026 | teste (até) | [IT DFe 2027.001 v1.00][itdfe], p. 3 | tabela cClass | Códigos de item de ajuste técnico | NF3e, NFCom, NFAg, NFGas | Não |
 | 31/12/2026 | fim | [Ato Conjunto 5/2026][ac5], art. 2º, § 1º, III | programa de conformidade | Último dia para corrigir as inconsistências comunicadas pelo fisco em 2026. Prorrogação até 28/02/2027 prometida, ainda sem ato | todos | Sim |
+| 31/12/2026 | limite | [Convênio ICMS 109/2024][cv109], cláusula sexta, § 2º, I e III | opção do contribuinte | Registrar, no livro de ocorrências de todos os estabelecimentos do titular, a opção de equiparar a transferência de mercadoria a uma operação tributada, ou a opção diversa. Vale de janeiro a dezembro de 2027, sem volta no ano. Sem novo registro, a opção já feita se renova sozinha | NF-e | Em parte: só empresa com mais de um estabelecimento |
 | 01/01/2027 | obrigatório | [Ajuste SINIEF 49/2025][aj49], cláusula 5ª-A | nota de débito 07 e 09; nota de crédito 03, 04 e 06 | Perda de estoque, redução de valor ou quantidade, recusa e destinatário não localizado: emitir pelos tipos de nota do ajuste. Vale também para o recebimento antecipado na venda para entrega futura (débito 06) | NF-e | **Sim** |
 | 01/01/2027 | orientação | [Comunicado RFB/CGIBS de 24/12/2026][com], seção A | alíquotas | Destacar as alíquotas reais: CBS 10,4% e IBS 0,1%, com os redutores. Simples sem regime regular não destaca até 28/02 | todos | **Sim** |
 | 01/01/2027 | produção | [IT 2026.002 v2.00][it2], p. 3 e 4 | tabela | Alíquota da CBS de 2027: 10,4% | NF-e, NFC-e, CT-e e demais | **Sim** |
@@ -125,10 +128,20 @@ palavras_chave:
 | 31/12/2027 | fim | [Ato Conjunto 9/2026][ac9], art. 12 | programa de conformidade | Último dia do programa de conformidade de 2027 | todos | **Sim** |
 | 31/12/2027 | fim | [Ato Conjunto 12/2026][ac12], arts. 15 e 16 | nota consolidada | Último dia da NF-e mensal consolidada nas operações com produtor rural | NF-e | Em parte: quem compra de produtor rural |
 | 31/12/2027 | fim | [NT 2026.013 v1.00][n13], p. 4 | base de cálculo do IS | Último dia da base especial dos fumígenos | NF-e, NFC-e | Não: atinge o fabricante |
+| 31/12/2027 | limite | [Convênio ICMS 109/2024][cv109], cláusula sexta, § 2º, I e III | opção do contribuinte | A mesma opção, para 2028 | NF-e | Em parte: só empresa com mais de um estabelecimento |
 
 **MDF-e:** nenhuma data futura. A última, a exigência do CIOT, está em produção desde 23/11/2026 ([NT MDF-e 2026.001][md1], p. 3).
 
 **Logo depois do período, em 01/01/2028:** passam a valer os prazos de cancelamento do Ato Conjunto 12/2026 listados no art. 208.
+
+**De 01/01/2029 a 31/12/2032, as alíquotas do ICMS caem a cada ano**, as internas e as interestaduais, em relação às vigentes em 31/12/2028 ([LC 87/1996][lc87], art. 31-A, caput e § 1º, II, incluído pela LC 214/2025). Não deixe a alíquota fixa no sistema. As três últimas colunas são conta deste acervo sobre as alíquotas interestaduais de hoje:
+
+| Ano | Redução | 12% passa a | 7% passa a | 4% (importados) passa a |
+|---|---|---|---|---|
+| 2029 | 10% | 10,8% | 6,3% | 3,6% |
+| 2030 | 20% | 9,6% | 5,6% | 3,2% |
+| 2031 | 30% | 8,4% | 4,9% | 2,8% |
+| 2032 | 40% | 7,2% | 4,2% | 2,4% |
 
 ## Onde os documentos não batem
 
@@ -178,6 +191,8 @@ palavras_chave:
 [aj43]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2026-12-04_ajuste-sinief-43-2026-12-04.md
 [aj45]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2026-12-04_ajuste-sinief-45-2026-12-04.md
 [aj49]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2025-12-05_ajuste-sinief-49-2025-texto-consolidado.md
+[cv109]: ../../06_CONFAZ/04_CONVENIOS/2024-10-03_convenio-icms-109-2024-transferencia-mesma-titularidade-texto-consolidado.md
+[lc87]: ../../10_NORMAS_GERAIS_DE_ICMS_ISS_E_ITCMD/01_LEIS_COMPLEMENTARES_E_DECRETO_LEI/1996-09-13_lc-87-1996-lei-kandir-icms.md
 [com]: ../../12_MATERIAL_DE_APOIO_OFICIAL/01_UNIAO_RFB_E_MINISTERIO_DA_FAZENDA/2026-12-24_comunicado-conjunto-rfb-cgibs-adiamento.md
 [stf]: ../../01_CONSTITUICAO_CTN_E_REFORMA/2026-12-21_stf-adi-8053-e-8071-homologa-acordo-adiamento-01-03-2027.md
 [itdfe]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Informes%20Tecnicos/Vigentes/IT-DFe-2027.001-v.1.00---cClass-de-Ajuste-Tecnico.md
