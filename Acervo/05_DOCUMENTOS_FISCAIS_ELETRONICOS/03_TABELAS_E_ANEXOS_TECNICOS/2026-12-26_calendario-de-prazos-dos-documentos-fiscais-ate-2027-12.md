@@ -34,7 +34,7 @@ palavras_chave:
 **Última conferência nos portais: 26/12/2026.** Atualizar a cada ronda dos portais.
 
 - **Entram:** notas técnicas e informes vigentes de NF-e (55), NFC-e (65), NFS-e, CT-e (57 e 67) e MDF-e (58); atos conjuntos RFB/CGIBS, ajustes SINIEF e convênios ICMS que mudam a emissão ou o conteúdo da nota.
-- **Ficam de fora:** normas estaduais e municipais, DeRE, escriturações, recolhimento e o que já estava em produção em 26/12/2026. Exceção: o inventário do estoque para o crédito presumido da CBS, porque a data é única.
+- **Ficam de fora:** normas estaduais e municipais (salvo o prazo do [desconhecimento da operação](#desconhecimento-da-operação-prazo-por-estado)), DeRE, escriturações, recolhimento e o que já estava em produção em 26/12/2026. Exceção: o inventário do estoque para o crédito presumido da CBS, porque a data é única.
 - **Pessoal** (folha, eSocial, FGTS e jornada) tem seção própria: [Prazos de pessoal](#prazos-de-pessoal).
 - **"Varejo"** é a loja que só revende: não fabrica, não importa e não vende combustível. "Em parte" quer dizer só na situação descrita.
 - **"Teste"** é o ambiente de homologação; "até" quer dizer que a SEFAZ pode ligar antes. **"RV"** é regra de validação e **"rej."** é o código da rejeição.
@@ -151,6 +151,35 @@ palavras_chave:
 | 2030 | 20% | 9,6% | 5,6% | 3,2% |
 | 2031 | 30% | 8,4% | 4,9% | 2,8% |
 | 2032 | 40% | 7,2% | 4,2% | 2,4% |
+
+## Desconhecimento da operação: prazo por estado
+
+Prazo para a loja avisar que não reconhece uma nota emitida contra ela (evento da NF-e). Conferido em 26/12/2026 no texto de cada norma.
+
+**Regra nacional** ([Ajuste SINIEF 7/2005][mdaj7]): até 90 dias da autorização da nota, desde 01/06/2026 (cláusula 15ª-C). Passado o prazo sem resposta, a operação é dada como confirmada (§ 6º). Quem registra a "ciência", em até 10 dias (§ 4º), fica obrigado a dar a resposta final (§ 5º). O Anexo II traz prazo menor, do desconhecimento, para combustíveis, álcool a granel e, no distribuidor ou atacadista, cigarros, bebidas alcoólicas, refrigerantes e água mineral: 10 dias na operação interna e 15 na interestadual.
+
+Os estados abaixo têm prazo, lista ou multa próprios. Prazo contado da autorização da nota, salvo onde se diz outra coisa.
+
+| UF | Quem é obrigado | Prazo do desconhecimento | Multa encontrada | Fonte |
+|---|---|---|---|---|
+| AM | Quem a legislação obrigar | Regra nacional | 10% do valor da operação, até R$ 5.000 | [LC 19/1997][mdam], art. 101, LXXXIX |
+| AP | Lista nacional | 10 dias (interna) e 15 (interestadual) | Sem multa própria; a geral é R$ 100 | [RICMS][mdap], texto só até 13/07/2021; [Lei 400/1997][mdapl], art. 161, XL |
+| BA | Todo contribuinte, para qualquer nota | **70 dias da emissão**, desde 01/01/2016; nas mercadorias do § 14 (combustíveis, álcool, farinha de trigo e, no distribuidor ou atacadista, cigarros e bebidas), 10 dias (interna) e 15 (interestadual) | Não procurada | [RICMS][mdba], art. 89, §§ 14, 15 e 17; [Decreto 16.434/2015][mdba16], art. 1º, III |
+| ES | Lista nacional, no distribuidor, atacadista ou armazém geral; e o optante do Simples Nacional, só para desconhecimento ou operação não realizada | Simples Nacional: **60 dias**, desde 01/01/2025 | Não procurada | [RICMS][mdes], art. 543-P-A, § 6º, e art. 543-P-B, § 7º; [art. 732, § 14][mdes2] |
+| GO | Lista do art. 167-Q, § 6º | 10 dias (interna) e 15 (interestadual) | Não procurada | [Decreto 4.852/1997][mdgo], art. 167-Q, §§ 5º e 6º |
+| MA | Nota **a partir de R$ 50.000**; bebida alcoólica, energético, isotônico, refrigerante, açúcar, cigarro e combustível: interna acima de R$ 10.000 e interestadual de qualquer valor. Não vale para produtor rural pessoa física | **20 dias** (interna) e **30** (interestadual). Redação de 2015 (Resoluções Administrativas 13/15 e 19/15) | R$ 750 por infração | [RICMS][mdma], art. 231-N; [Lei 7.799/2002][mdmal], art. 80, IX, "m" |
+| PI | Lista do art. 108; e o destinatário inscrito no CAGEP, em nota **acima de R$ 200.000** | 10 dias (interna) e 15 (interestadual). Regulamento em vigor desde 08/03/2023; artigo sem nota de alteração | Sem multa própria; a geral vai de 10 a 2.000 UFR-PI | [RICMS, Anexo VI][mdpi6], art. 108; [Lei 4.257/1989][mdpil], art. 79, § 1º |
+| RJ | **Toda nota que a loja não pediu ou cuja operação não ocorreu**; a confirmação só é obrigatória em combustíveis, álcool não combustível e nota acima de R$ 100.000 | 10 dias (interna) e 15 (interestadual) | Sem multa própria; a geral é da Lei 2.657/1996 | [Resolução SEFAZ 720/2014][mdrj], redação de 2014; [Manual NF-e da SEFAZ-RJ][mdrjm], de 01/06/2026, item 1.24; [Lei 2.657/1996][mdrjl], art. 62-C, XIII |
+| RN | Todo contribuinte fora da lista nacional | **Dia 25 do mês seguinte** ao da autorização. Regulamento em vigor desde 07/11/2022; parágrafo sem nota de alteração | Não procurada | [RICMS, Anexo 11][mdrn], art. 45, § 10 |
+| RO | Quem a legislação obrigar | Regra nacional | 10 UPF/RO por documento | [Lei 688/1996][mdro], art. 77, VIII, "o" e "p" |
+| SE | Lista nacional | 10 dias (interna) e 15 (interestadual) | Sem multa própria; a geral é 5 UFP/SE | [Anexos do RICMS][mdsea]; [Lei 3.796/1996][mdsel], art. 72, IX, "c" |
+
+**O que falta:**
+
+- **AL:** há indício de regra própria para distribuidor e atacadista (Instrução Normativa SEF 27/2018), lida só em cópia de terceiros. Sem fonte oficial, não entrou na tabela.
+- **RJ:** o manual de 01/06/2026 confirma quem é obrigado e manda usar a Tabela 6, mas não repete os dias; os 10 e 15 dias são da publicação de 2014. O texto consolidado de hoje está em página com captcha e não foi lido.
+- **AP:** falta o RICMS posterior a 13/07/2021.
+- **Demais estados:** a busca nos textos do acervo não achou prazo próprio. Não é prova de que não exista.
 
 ## Prazos de pessoal
 
@@ -317,3 +346,23 @@ Em 2027, 20/12 é segunda-feira.
 [no12]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-11-16_fgts-digital-nota-orientativa-12-2026-processos-trabalhistas.md
 [no13]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-11-19_fgts-digital-nota-orientativa-13-2026-decimo-terceiro.md
 [mfgts]: https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica
+[mdaj7]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2005-09-30_ajuste-sinief-7-2005-nf-e-texto-consolidado.md
+[mdam]: ../../11_ESTADOS_E_MUNICIPIOS/AM/01_LEGISLACAO_ESTADUAL_DE_BASE/1997-12-29_lei-complementar-codigo-tribut-19-1997-12-29.md
+[mdba]: ../../11_ESTADOS_E_MUNICIPIOS/BA/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-13-780-2012/001-decreto-ricms-13-780-2012-03-16.md
+[mdba16]: ../../11_ESTADOS_E_MUNICIPIOS/BA/01_LEGISLACAO_ESTADUAL_DE_BASE/2015-11-26_decreto-16-434-2015-11-26.md
+[mdgo]: ../../11_ESTADOS_E_MUNICIPIOS/GO/01_LEGISLACAO_ESTADUAL_DE_BASE/rcte-decreto-4-852-1997/001-decreto-regulamento-do-codigo-4-852-1997-12-29.md
+[mdma]: ../../11_ESTADOS_E_MUNICIPIOS/MA/01_LEGISLACAO_ESTADUAL_DE_BASE/2003-07-10_decreto-regulamento-do-icms-19-714-2003-07-10.md
+[mdmal]: ../../11_ESTADOS_E_MUNICIPIOS/MA/01_LEGISLACAO_ESTADUAL_DE_BASE/2002-12-19_lei-sistema-tributario-7-799-2002-12-19.md
+[mdpi6]: ../../11_ESTADOS_E_MUNICIPIOS/PI/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-21-866-2023/007-anexo-06-do-regulamento-do-icms-21-866-2023-03-06.md
+[mdpil]: ../../11_ESTADOS_E_MUNICIPIOS/PI/01_LEGISLACAO_ESTADUAL_DE_BASE/1989-01-06_lei-icms-4-257-1989-01-06.md
+[mdrj]: ../../11_ESTADOS_E_MUNICIPIOS/RJ/01_LEGISLACAO_ESTADUAL_DE_BASE/2014-02-04_resolucao-sefaz-720-2014-eventos-da-nf-e.md
+[mdrjl]: ../../11_ESTADOS_E_MUNICIPIOS/RJ/01_LEGISLACAO_ESTADUAL_DE_BASE/1996-12-26_lei-ordinaria-2-657-1996-12-26.md
+[mdrn]: ../../11_ESTADOS_E_MUNICIPIOS/RN/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-31-825-2022/012-anexo-do-regulamento-do-icms-d-31-825-anexo-11-2022-08-18.md
+[mdro]: ../../11_ESTADOS_E_MUNICIPIOS/RO/01_LEGISLACAO_ESTADUAL_DE_BASE/1996-12-27_lei-icms-688-1996-12-27.md
+[mdsea]: ../../11_ESTADOS_E_MUNICIPIOS/SE/01_LEGISLACAO_ESTADUAL_DE_BASE/2002-12-10_decreto-anexos-21-400-anexos-2002-12-10.md
+[mdsel]: ../../11_ESTADOS_E_MUNICIPIOS/SE/01_LEGISLACAO_ESTADUAL_DE_BASE/1996-12-26_lei-3-796-1996-12-26.md
+[mdap]: ../../11_ESTADOS_E_MUNICIPIOS/AP/01_LEGISLACAO_ESTADUAL_DE_BASE/1998_decreto-ricms-2269-sd.md
+[mdapl]: ../../11_ESTADOS_E_MUNICIPIOS/AP/01_LEGISLACAO_ESTADUAL_DE_BASE/1997-12-22_lei-codigo-tributario-estadual-0400-1997-12-22.md
+[mdes]: ../../11_ESTADOS_E_MUNICIPIOS/ES/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-1-090-r-2002/342-decreto-regulamento-1-090-r-2002-10-25-p344-04-titulo-iii-03-cap-i-sec-ii-a.md
+[mdes2]: ../../11_ESTADOS_E_MUNICIPIOS/ES/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-1-090-r-2002/380-decreto-regulamento-1-090-r-2002-10-25-p382-04-titulo-iii-32-cap-v-sec-ii.md
+[mdrjm]: ../../11_ESTADOS_E_MUNICIPIOS/RJ/01_LEGISLACAO_ESTADUAL_DE_BASE/2026-06-01_manual-nf-e-sefaz-rj.md

@@ -316,7 +316,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1438 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1454 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -334,7 +334,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | sistemas.vitoria.es.gov.br | 21 | [link](https://sistemas.vitoria.es.gov.br/atosnormativos/arquivos/agrupadas/1/D13314.PDF) |
 | legislacao.fazenda.sp.gov.br | 15 | [link](https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx) |
 | legisladocexterno.curitiba.pr.gov.br | 14 | [link](https://legisladocexterno.curitiba.pr.gov.br/DownloadAnexo.ashx?id=67766&tipo=pdf) |
-| mbusca.sefaz.ba.gov.br | 11 | [link](http://mbusca.sefaz.ba.gov.br/DITRI/leis/leis_estaduais/legest_1996_7014_icmscomnotas.pdf) |
+| mbusca.sefaz.ba.gov.br | 12 | [link](http://mbusca.sefaz.ba.gov.br/DITRI/leis/leis_estaduais/legest_1996_7014_icmscomnotas.pdf) |
 | www.sefaz.pe.gov.br | 12 | [link](https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/44650/Para%20Download/Lei10849_92.pdf) |
 | app1.sefaz.mt.gov.br | 9 | [link](https://app1.sefaz.mt.gov.br/sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/c2e26eacd1d0d99a042573cd0040ba91?OpenDocument) |
 | sefaz.ac.gov.br | 10 | [link](https://sefaz.ac.gov.br/2021/?p=12089) |
@@ -394,7 +394,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | legislacao.fazenda.rj.gov.br | 1 | [link](https://legislacao.fazenda.rj.gov.br/portaria-supcief-no-27-de-13-de-novembro-de-2026/) |
 | diariooficial.palmas.to.gov.br | 1 | [link](https://diariooficial.palmas.to.gov.br/media/diario/3948-11-5-2026-22-52-15.pdf) |
 | www.al.sp.gov.br | 4 | [link](https://www.al.sp.gov.br/repositorio/legislacao/lei/1989/lei-6374-01.03.1989.html) |
-| arquivos.al.ma.leg.br:8443 | 4 | [link](https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7799) |
+| arquivos.al.ma.leg.br:8443 | 3 | [link](https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_8205) |
 | www2.al.ce.gov.br | 2 | [link](https://www2.al.ce.gov.br/legislativo/ementario/lc37.htm) |
 | www.al.mt.gov.br | 2 | [link](https://www.al.mt.gov.br/storage/webdisco/cp/20251021104808125200.pdf) |
 | www.almg.gov.br | 2 | [link](https://www.almg.gov.br/legislacao-mineira/texto/LEI/19990/2011/?cons=1) |
@@ -412,6 +412,10 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | bancodeleis.alepa.pa.gov.br | 1 | [link](https://bancodeleis.alepa.pa.gov.br/arquivos/lei8315_2015_34348.pdf) |
 | (sem URL) | 1 |  |
 | legis.alepe.pe.gov.br | 1 | [link](https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=1&numero=19362&complemento=0&ano=2026&tipo=) |
+| portaldalegislacao.sefaz.pi.gov.br | 12 | [link](https://portaldalegislacao.sefaz.pi.gov.br/Arquivos/ARQUIVOS_CHRONUS/ARQUIVO_PRINCIPAL_LEGISLACAO/2081/Lei_n_4.257_1989.pdf) |
+| portal-sgc.sefaz.ma.gov.br | 2 | [link](https://portal-sgc.sefaz.ma.gov.br/portal/legislacao) |
+| portal.fazenda.rj.gov.br | 1 | [link](https://portal.fazenda.rj.gov.br/dfe/wp-content/uploads/sites/17/2023/01/DF-e_NF-e.pdf) |
+| www.ioerj.com.br | 1 | [link](https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAxNDAyMDc=) |
 
 ### 12_MATERIAL_DE_APOIO_OFICIAL (218 arquivos)
 
@@ -516,15 +520,15 @@ O repositório guarda o `.md`. Os originais não são versionados, salvo os das 
 
 ## Figuras, fórmulas e tabelas
 
-O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.291 figuras descritas; as 927 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
+O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.294 figuras descritas; as 935 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
 
 As tabelas que a conversão antiga tinha desmanchado em linhas soltas foram refeitas a partir do PDF.
 
 ## Pendências conhecidas
 
-- 2305 de 2826 `.md` com URL têm original; faltam 521 (ver `status` no índice).
+- 2320 de 2841 `.md` com URL têm original; faltam 521 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
-- Fora do acervo: anexos em PDF da IN RFB 2.356 (inclusive o Anexo X, a tabela de alíquotas de retenção) e da Portaria MF 3.709; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas; Guia Prático da EFD 3.2.5.
+- Fora do acervo: anexos em PDF da IN RFB 2.356 (inclusive o Anexo X, a tabela de alíquotas de retenção) e da Portaria MF 3.709; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas; os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`). O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
 - Imagens e anexos ainda sem texto: 12 modelos do Espírito Santo e o anexo da IN RFB 2.345, que os sites não entregam mais; os 323 documentos do site de Mato Grosso, que não abre por programa; os pacotes de 2006 a 2008 e o manual da SVAN, que só têm o original. As ementas do CARF vêm de planilha, sem as figuras do acórdão.
 - Em seis documentos de Diário Oficial em duas colunas, o texto ficou o da conversão antiga, porque refeito ele saía fora de ordem. Nos dois códigos de Teresina, as tabelas refeitas estão no fim do documento. Em cerca de 40 páginas, de 21 documentos (normas do CFC, apresentações da SEFAZ do Ceará e o manual da DCTFWeb, entre outros), a tabela continua em linhas soltas.
