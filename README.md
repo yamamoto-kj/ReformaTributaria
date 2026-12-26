@@ -98,6 +98,8 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 
 ### 2027: CBS e Imposto Seletivo passam a valer
 
+Prazos dos documentos fiscais, com página, rejeição e se atingem o varejo: [calendário até 31/12/2027](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md).
+
 **PIS/Cofins extintos. IPI zerado, salvo produtos incentivados na Zona Franca de Manaus e, até as alíquotas do Imposto Seletivo produzirem efeito, os produtos sujeitos a ele. CBS = 10,4% (referência de 10,5% menos 0,1 p.p.). IBS = 0,05% estadual + 0,05% municipal (2027–2028).**
 
 | Data | Marco | Fonte |
@@ -107,6 +109,7 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 01/01 | CNPJ e documento fiscal para pessoa física contribuinte e produtor rural PF | RCBS arts. 105, 115; CGIBS 13 |
 | 01/01 | Simples: novos anexos com CBS/IBS. MEI: limite de R$ 110 mil e até 2 empregados | CGSN 190 e 198; LC 123; LC 238 |
 | 01/01 | Split payment previsto a partir de 2027; tolerância de 1% de desconformidade nos primeiros 24 meses | LC art. 471-D |
+| **01/01** | **NF-e: perda de estoque, recusa na entrega e redução de valor só pelos procedimentos do Ajuste Sinief 49/2025** | Ajuste 49/2025, cl. 5ª-A |
 | 01/01 | NFS-e: falta de IBS/CBS passa a gerar rejeição | Guia do Emissor Nacional |
 | 08/01 (calculado) | Alíquotas de CBS sobre combustíveis (Portaria MF 3.074) | Portaria MF 3.074 |
 | 01/01 | ICMS-ST: novas regras do Convênio 142/2018 | Conv. ICMS 166/2026 |
@@ -124,7 +127,8 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 01/03 | CT-e: preço final do serviço (campos novos) em produção; fim das alíquotas de 2026 e do vTotDFe sem IBS e CBS, aceitos até 28/02 | NT CT-e 2027.001 |
 | 01/03 | Novas alíquotas de CBS sobre combustíveis | Portaria MF 3.543 |
 | 15/03 | NF-e e NFC-e: preço final ao consumidor em produção, ainda facultativo (teste em 25/01) | NT 2026.012 |
-| 22/03 e 26/04 | NF-e: regras de validação da v1.60 em produção | NT 2025.002 |
+| **15/03** | **NF-e: recusada sem o grupo do Imposto Seletivo quando o NCM está na tabela NCMIS, também na revenda (UB01-30)** | NT 2026.013 |
+| 22/03 | NF-e e NFC-e: regras da v1.60 para devolução, perda de estoque e redução de alíquota | NT 2025.002 |
 | 01 a 31/03 | Simples: optar ou renunciar ao regime regular de IBS/CBS (2º semestre) | CGSN 190 |
 | 31/03 | Fim dos mandatos provisórios do CGIBS | LC227 |
 | Último dia útil de abril | Pagamento do IBS de jan a mar/2027; depois, CBS de jan a mai e IBS de abr e mai vencem no último dia útil do 2º mês seguinte, e jun a out no dia 15 do 2º mês seguinte | AC 15 |
@@ -132,11 +136,14 @@ CBS 0,9% e IBS 0,1%, sem recolhimento para quem cumpre as obrigações acessóri
 | 05/04 | NFC-e: mudanças do Ajuste Sinief 43/2026 | Ajuste 43/2026 |
 | **05/04** | **NF-e e NFC-e: preço final ao consumidor obrigatório em produção (teste em 15/03)** | NT 2026.012 |
 | 05/04 | Simples: passa a ser exigida a autenticação gov.br (nível ouro ou prata) | CGSN 199, art. 144-J; CGSN 140, art. 2º, VI |
+| **05/04** | **NF-e e NFC-e: fim da autorização assíncrona (rejeição 129)** | NT 2023.002 v1.02 |
+| **26/04** | **NF-e e NFC-e: valor total do item (vItem) e total da nota (vNFTot) obrigatórios** | NT 2025.002 |
 | 05/05 | NF-e: demais mudanças do Ajuste Sinief 41/2026 | Ajuste 41/2026 |
 | 31/05 | Executivo envia o projeto das alíquotas do IS de 2028 | Lei 15.588 art. 31 |
 | 30/06 | Fim da dispensa de habilitação à suspensão de CBS/IBS no drawback | AC 17 |
 | 30/06 | Limite para apurar o crédito presumido de CBS sobre o estoque (uso em 12 parcelas) | LC art. 381; RCBS art. 607 |
 | 31/07 | Alíquota de referência de 2028: RFB envia a proposta ao TCU (ciclo anual) | LC art. 349 |
+| 01/09 | NF-e: GTIN do Grupo V conferido no cadastro, só na venda de produção própria | NT 2021.003 v1.50 |
 | Setembro | Simples: opção anual e opção semestral do regime regular (janeiro) | LC arts. 517; LC 123 arts. 13 e 16 |
 | 31/12 | Fim da autorização tácita do IBS para transferência de bens do Reporto | AC 18 |
 
@@ -239,7 +246,7 @@ Instruções normativas, portarias, soluções de consulta e outros atos da Rece
 | www.cgibs.gov.br | 2 | [link](https://www.cgibs.gov.br/upload/arquivos/202612/18123400-sei-mgi-66617137-portaria-conjunta.zip) |
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=529&pagina=45&data=22/04/2026&captchafield=firstAccess) |
 
-### 05_DOCUMENTOS_FISCAIS_ELETRONICOS (44 arquivos)
+### 05_DOCUMENTOS_FISCAIS_ELETRONICOS (45 arquivos)
 
 Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito presumido) e resoluções dos documentos fiscais eletrônicos com IBS e CBS
 
@@ -249,7 +256,7 @@ Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito p
 | www.nfe.fazenda.gov.br | 16 | [link](https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=PVjdIcA/H2s=) |
 | dfe-portal.svrs.rs.gov.br | 5 | [link](https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.00.pdf) |
 | normasinternet2.receita.fazenda.gov.br | 1 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145343/visao/original) |
-| compilação própria | 1 | [prazo de cancelamento da NFC-e por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-prazo-de-cancelamento-da-nfc-e-por-uf.md) |
+| compilação própria | 2 | [calendário de prazos até 31/12/2027](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md); [prazo de cancelamento da NFC-e por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-prazo-de-cancelamento-da-nfc-e-por-uf.md) |
 
 ### 06_CONFAZ (86 arquivos)
 

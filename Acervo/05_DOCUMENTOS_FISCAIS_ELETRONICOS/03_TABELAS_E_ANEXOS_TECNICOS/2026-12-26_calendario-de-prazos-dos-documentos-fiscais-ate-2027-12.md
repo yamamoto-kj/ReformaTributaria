@@ -1,0 +1,203 @@
+---
+titulo: "Calendário de prazos dos documentos fiscais eletrônicos até 31/12/2027"
+norma: "Tabela de consulta: datas de teste, produção e obrigatoriedade de NF-e, NFC-e, NFS-e, CT-e e MDF-e"
+natureza: "compilação própria deste acervo; não é documento oficial"
+area: "Documentos Fiscais Eletrônicos"
+aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
+otimizado_para_ia: true
+ementa: "Uma linha por data, de 26/12/2026 a 31/12/2027: documento e página, regra ou rejeição, o que passa a ser exigido, modelos e se atinge o varejo que só revende; divergências entre os documentos e o que ainda não saiu"
+orgao: "Compilação própria, a partir dos portais da NF-e, do DF-e SVRS e da NFS-e, da RFB/CGIBS e do CONFAZ"
+fonte: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
+versao_texto: "conferido em 26/12/2026"
+situacao: "vigente"
+aviso: "Confira a nota técnica ou o ato antes de usar. A página é a do PDF original."
+palavras_chave:
+  - calendario
+  - prazos
+  - cronograma
+  - nf-e
+  - nfc-e
+  - nfs-e
+  - ct-e
+  - mdf-e
+  - regra de validacao
+  - rejeicao
+  - varejo
+---
+
+# Calendário de prazos dos documentos fiscais eletrônicos até 31/12/2027
+
+**Última conferência nos portais: 26/12/2026.** Atualizar a cada ronda dos portais.
+
+- **Entram:** notas técnicas e informes vigentes de NF-e (55), NFC-e (65), NFS-e, CT-e (57 e 67) e MDF-e (58); atos conjuntos RFB/CGIBS e ajustes SINIEF que mudam a emissão ou o conteúdo da nota.
+- **Ficam de fora:** normas estaduais e municipais, DeRE, escriturações, recolhimento e o que já estava em produção em 26/12/2026.
+- **"Varejo"** é a loja que só revende: não fabrica, não importa e não vende combustível. "Em parte" quer dizer só na situação descrita.
+- **"Teste"** é o ambiente de homologação; "até" quer dizer que a SEFAZ pode ligar antes. **"RV"** é regra de validação e **"rej."** é o código da rejeição.
+
+## Os prazos que atingem o varejo
+
+| Dia | O que muda | Modelos |
+|---|---|---|
+| **01/01/2027** | Perda de estoque, recusa na entrega e redução de valor só pelos procedimentos do Ajuste SINIEF 49/2025 | NF-e |
+| **01/01/2027** | Alíquotas reais no destaque, pelo comunicado de 24/12: CBS 10,4% e IBS 0,1% (0,05% + 0,05%) | NF-e, NFC-e |
+| **01/03/2027** | Começa a cobrança de CBS, IBS e Imposto Seletivo; acabam as alíquotas de 2026; o Simples sem regime regular passa a destacar | NF-e, NFC-e |
+| **15/03/2027** | NF-e de produto sujeito ao Imposto Seletivo é recusada sem o grupo dele, também na revenda (rej. 1013) | NF-e |
+| **22/03/2027** | Regras novas para devolução, perda de estoque e redução de alíquota | NF-e; algumas na NFC-e |
+| **05/04/2027** | Preço final ao consumidor obrigatório (rej. 1369 e 1372 a 1375) | NF-e, NFC-e |
+| **05/04/2027** | Acaba a autorização assíncrona (rej. 129) | NF-e, NFC-e |
+| **05/04/2027** | Acaba a contingência por EPEC na NFC-e | NFC-e |
+| **26/04/2027** | Valor total do item e total da nota com IBS, CBS e IS obrigatórios (rej. 1137, 1004 e 1094) | NF-e, NFC-e |
+
+## Calendário completo
+
+| Dia | Fase | Documento | Regra ou rejeição | O que passa a ser exigido | Modelos | Varejo que só revende |
+|---|---|---|---|---|---|---|
+| 28/12/2026 | teste (até) | [IT DFe 2027.001 v1.00][itdfe], p. 3 | tabela cClass | Códigos de item de ajuste técnico | NF3e, NFCom, NFAg, NFGas | Não |
+| 31/12/2026 | fim | [Ato Conjunto 5/2026][ac5], art. 2º, § 1º, III | programa de conformidade | Último dia para corrigir as inconsistências comunicadas pelo fisco em 2026. Prorrogação até 28/02/2027 prometida, ainda sem ato | todos | Sim |
+| 01/01/2027 | obrigatório | [Ajuste SINIEF 49/2025][aj49], cláusula 5ª-A | nota de débito 07 e 09; nota de crédito 03, 04 e 06 | Perda de estoque, redução de valor ou quantidade, recusa e destinatário não localizado: emitir pelos tipos de nota do ajuste. Vale também para o recebimento antecipado na venda para entrega futura (débito 06) | NF-e | **Sim** |
+| 01/01/2027 | orientação | [Comunicado RFB/CGIBS de 24/12/2026][com], seção A | alíquotas | Destacar as alíquotas reais: CBS 10,4% e IBS 0,1%, com os redutores. Simples sem regime regular não destaca até 28/02 | todos | **Sim** |
+| 01/01/2027 | produção | [IT 2026.002 v2.00][it2], p. 3 e 4 | tabela | Alíquota da CBS de 2027: 10,4% | NF-e, NFC-e, CT-e e demais | **Sim** |
+| 01/01/2027 | produção | [IT 2026.005 v1.00][it5], p. 3 | tabela | Redutor da CBS nas compras governamentais | NF-e, CT-e e demais | Em parte: só venda a governo |
+| 01/01/2027 | produção | [NT CT-e 2027.001 v1.00][ct1], p. 3 | rej. 365 | CT-e aceita as alíquotas de 2026 e de 2027; o vTotDFe segue sem IBS e CBS | CT-e, CT-e OS | Não: atinge quem emite CT-e |
+| 01/01/2027 | obrigatório | [Ato Conjunto 4/2026][ac4], art. 1º, § 2º | obrigação de emitir | NF-e com IBS e CBS nos combustíveis de tributação monofásica | NF-e | Não |
+| 01/01/2027 | obrigatório | [Ato Conjunto 4/2026][ac4], art. 1º, XIV e § 3º | obrigação de emitir | Duimp, e a NF-e com IBS e CBS na importação de bens | Duimp, NF-e | Não |
+| 01/01/2027 | obrigatório | [Ato Conjunto 7/2026][ac7], art. 1º | obrigação de emitir | NFS-e nos demais serviços (alínea "h"); NFGas e NFAg | NFS-e, NFGas, NFAg | Em parte: só se prestar serviço |
+| 01/01/2027 | produção | [Guia do Emissor Nacional da NFS-e 1.5][guia], p. 22 | validação do sistema | A falta de IBS e CBS passa a ser validada; até 31/12/2026 não rejeita | NFS-e | Em parte: só se prestar serviço |
+| 01/01/2027 | produção | [NT NFS-e 009 v1.02][ns9], p. 16 | grupo comExt | "Desconhecido" deixa de ser aceito nas notas que o município envia ao ambiente nacional | NFS-e | Não |
+| 01/01/2027 | produção | [IT DFe 2027.001 v1.00][itdfe], p. 3 | tabela cClass | Códigos de item de ajuste técnico | NF3e, NFCom, NFAg, NFGas | Não |
+| 01/01/2027 | limite | [Ajuste SINIEF 39/2026][aj39], cláusula 2ª, I | obrigação de emitir | Data máxima para a UF adiar a NFCom nos regimes especiais | NFCom | Não |
+| 04/01/2027 | teste e produção (até) | [IT 2025.002 v1.80][it25], p. 3 | tabela cClassTrib | Usar a tabela de classificação tributária atualizada | NF-e, NFC-e, CT-e e demais | **Sim** |
+| 11/01/2027 | teste (até) | [NT 2026.007 v1.12][n7], p. 3 e 6 | RV 12E02-10, 12F02-10, 12G02-10, N01-10, NA01-20, NA01-30 | Consulta ao cadastro da RFB sem filtrar por UF; novas exceções para o emitente sem IE | NF-e | Em parte: CNPJ do destinatário e dos locais de retirada e entrega |
+| 11/01/2027 | teste | [NT 2026.011 v1.01][n11], p. 4 | eventos 211122, 211134, 412150, 412154 | Novos eventos (ver 18/01) | NF-e, NFC-e | Em parte: 211122 |
+| 18/01/2027 | produção | [NT 2026.007 v1.12][n7], p. 3 e 6 | as mesmas de 11/01 | O mesmo de 11/01 | NF-e | Em parte: o mesmo de 11/01 |
+| 18/01/2027 | produção | [NT 2026.011 v1.01][n11], p. 4, 5, 26 e 27 | eventos 211122, 211134, 412150, 412154 | 211122: pedir o crédito de CBS de mercadoria devolvida, de venda anterior a março/2027 (rej. 1361 se a nota for de 03/2027 em diante). É a data do serviço, não de obrigação | NF-e, NFC-e | Em parte: 211122, em devolução |
+| 21/01/2027 | teste | [IT 2026.004 v1.00][it4], p. 3 | tabelas cClassTribIS e NCMIS | Códigos e NCM do Imposto Seletivo | NF-e, NFC-e | Em parte: quem vende produto da tabela |
+| 25/01/2027 | teste | [NT 2026.013 v1.00][n13], p. 3 | campos UB01 a UB11f; RV de 15/03 | Grupo do Imposto Seletivo e suas regras | NF-e, NFC-e | Em parte: quem vende produto da tabela |
+| 25/01/2027 | teste | [NT 2026.012 v1.00][n12], p. 3 | campos I11d a I11f, W01b a W01j; rej. 1370, 1371 e 1376 a 1405 | Campos de preço final e conferência das contas, quando informados | NF-e, NFC-e | **Sim** |
+| 01/2027 (sem dia) | produção (até) | [NT 2026.010 v1.10][n10], p. 3 a 6 | leiaute do DANFE | DANFE com bloco "Total do IBS/CBS/IS", classificação e alíquotas por item, CRT e preço comercial já com os tributos | NF-e (DANFE) | **Sim** |
+| 01/02/2027 | teste (até) | [NT 2023.002 v1.02][n23], p. 4, 6 e 7 | RV GAP03a-6, rej. 129 | Fim da autorização assíncrona (indSinc=0) | NF-e, NFC-e | **Sim** |
+| 01/02/2027 | teste | [NT 2026.008 v1.02][n8], p. 3 e 7 | RV NB01-30, rej. 1281 | ICMS previsto na nota de pagamento antecipado | NF-e | Em parte: só com recebimento antecipado |
+| 01/02/2027 | teste | [NT CT-e 2026.004 v1.02][ct4], p. 5 | rej. 1053 | ICMS previsto no pagamento antecipado ou na compra governamental | CT-e, CT-e OS | Não |
+| 02/02/2027 | produção | [IT 2026.004 v1.00][it4], p. 3 | tabelas cClassTribIS e NCMIS | Códigos e NCM do Imposto Seletivo. Para quem revende: 410003, "Operação com bem já tributado pelo IS" | NF-e, NFC-e | Em parte: quem vende produto da tabela |
+| 02/02/2027 | produção | [NT 2026.013 v1.00][n13], p. 3 | campos UB01 a UB11f | A SEFAZ passa a aceitar os campos do Imposto Seletivo; cobrança só em 01/03 | NF-e, NFC-e | Em parte: quem vende produto da tabela |
+| 08/02/2027 | teste | [NT CT-e 2027.001 v1.00][ct1], p. 3 | rej. 1113 a 1119 | Valor final da prestação e dos componentes; um CT-e por complemento | CT-e, CT-e OS | Não |
+| 22/02/2027 | teste | [NT 2025.002 v1.62][n25], p. 7 | regras de 22/03 | O mesmo de 22/03 | NF-e, NFC-e | **Sim** |
+| 28/02/2027 | fim | [NT 2025.002 v1.62][n25], p. 7 | alíquotas | Último dia das alíquotas de 2026 (CBS 0,9; IBS 0,1 e 0,0) e do IBS e da CBS fora do valor a pagar | NF-e, NFC-e | **Sim** |
+| 28/02/2027 | fim | [NT CT-e 2027.001 v1.00][ct1], p. 3 e 7 | rej. 365 | Último dia, até 23h59, das alíquotas de 2026 e do vTotDFe sem IBS e CBS | CT-e, CT-e OS | Não |
+| 01/03/2027 | cobrança | [Comunicado RFB/CGIBS de 24/12/2026][com], itens 1 a 3 | acordo homologado no STF | Começam a CBS, o IBS e o Imposto Seletivo; o destaque deixa de ser teste e o do Imposto Seletivo passa a ser obrigatório | todos | **Sim** |
+| 01/03/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 72 e 75 | alíquotas; RV UB95a-20 (rej. 1246) e UB100-10 (rej. 1258) | Só as alíquotas de 2027; CBS monofásica por unidade de medida | NF-e, NFC-e | **Sim** nas alíquotas; não na monofásica |
+| 01/03/2027 | obrigatório | [Ato Conjunto 27/2026][ac27], art. 1º (§ 1º do Ato 4) | obrigação de emitir | Simples Nacional sem regime regular passa a emitir com IBS e CBS | todos | **Sim**, se for do Simples |
+| 01/03/2027 | obrigatório | [Ato Conjunto 7/2026][ac7] e [Ato Conjunto 27/2026][ac27], art. 1º | obrigação de emitir | NFS-e de plataformas digitais, dos subitens 1.03, 1.05, 1.09 e 16.01, de bens imateriais, condomínio, locação, cessão e arrendamento; BP-e aéreo e metropolitano; NF-e ABI | NFS-e, BP-e, NF-e ABI | Em parte: só se alugar bens ou prestar esses serviços |
+| 01/03/2027 | produção | [NT 2026.008 v1.02][n8], p. 3 e 7 | RV NB01-30, rej. 1281 | ICMS previsto na nota de débito de pagamento antecipado e na venda a governo paga antes | NF-e | Em parte: só com recebimento antecipado |
+| 01/03/2027 | produção | [NT CT-e 2026.004 v1.02][ct4], p. 5 | rej. 1053 | ICMS previsto no pagamento antecipado ou na compra governamental | CT-e, CT-e OS | Não |
+| 01/03/2027 | produção | [NT CT-e 2026.005 v1.02][ct5], p. 3 | rej. 1100, 1101, 1103, 1104 e outras do Simples | Grupo do Simples Nacional no CT-e, conforme o CRT e o regime do emitente | CT-e, CT-e OS | Não |
+| 01/03/2027 | produção | [NT CT-e 2027.001 v1.00][ct1], p. 3 e 7 | rej. 365, 347 e 1113 a 1119 | Valor final da prestação; vTotDFe com IBS e CBS; alíquota zero dos outros entes na compra governamental | CT-e, CT-e OS | Não |
+| 01/03/2027 | produção | [Ajuste SINIEF 45/2026][aj45], cláusula 1ª | cláusulas 5ª a 8ª-D e 10ª do Ajuste 19/2026 | Documentos do transporte de gás natural por gasoduto | NF-e, CT-e | Não |
+| 08/03/2027 | teste | [NT 2026.011 v1.01][n11], p. 4 | eventos de 05/04 | O mesmo de 05/04 | NF-e, NFC-e | Em parte: ver 05/04 |
+| 15/03/2027 | produção | [NT 2026.013 v1.00][n13], p. 3, 8 e 9 | **RV UB01-30, rej. 1013** | A NF-e é recusada se o NCM estiver na tabela NCMIS e o grupo do Imposto Seletivo não vier. A revenda não está entre as exceções; o "65" foi riscado, então a NFC-e não é obrigada | NF-e | **Sim**, se vender bebida açucarada ou alcoólica, fumo, veículo ou outro NCM da tabela |
+| 15/03/2027 | produção | [NT 2026.013 v1.00][n13], p. 3 e 8 a 11 | RV UB01-25 (1011), UB02-10 (1014), UB02-15 (1012), UB02-20 (1016), UB03-10 (1015), UB03-20 (1017), W31-10 (1073), W31-20 (1117), W33-10 (1075) | Se o grupo vier: NCM sujeito ao imposto, códigos existentes, vigentes e coerentes, e total igual à soma | NF-e, NFC-e | Em parte: quem informa o grupo |
+| 15/03/2027 | produção | [NT 2026.012 v1.00][n12], p. 3 | rej. 1370, 1371 e 1376 a 1405 | Campos de preço final aceitos, ainda facultativos; se vierem, as contas são conferidas | NF-e, NFC-e | **Sim** |
+| 15/03/2027 | teste | [NT 2026.012 v1.00][n12], p. 3 | RV I11d-30, I15c-20, I16c-20, I17.3-20, I17h-20 | Preço final obrigatório (ver 05/04) | NF-e, NFC-e | **Sim** |
+| 22/03/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 44 e 84 a 86 | RV I08-140 (327), VC01-20 (1010), VC01-40 (1042), VC01-50 (321), VC01-60 (1326), VC02-60 (1193), VC02-70 (1194) | Devolução e retorno: CFOP próprio; nota original no cabeçalho ou no item, nunca nos dois; mesmo emitente em todos os itens | NF-e | **Sim** |
+| 22/03/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 79 e 86 | RV UB118a-20/30/40 (1319 a 1321), VC04-10 (1331), VC04-30/32/40 (1333 a 1335) | Perda de estoque: data da perda de 01/01/2027 em diante e não futura; indicador do tributo coerente com os grupos da nota | NF-e | **Sim** |
+| 22/03/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 54, 57 e 61 | RV UB26-20 (1033), UB45-20 (1074), UB64-20 (1079) | Se o CST pede redução de alíquota, os três grupos de redução têm de vir | NF-e, NFC-e | **Sim** |
+| 22/03/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 42 e 43 | RV C24-10/20, C25-10/20, E22-10/20, E23-10/20 (1291 a 1294, 1299 a 1302) | Identificação adicional: só o CNPJ de quem usa CPF, ou o CPF de quem usa CNPJ, e válido | NF-e, NFC-e | Em parte: só se informar o campo |
+| 22/03/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 42, 43, 60, 84 e 87 | RV C17-30 (554), C26-10 (1295), I07-10 (1303), UB56a-10 (1315), VC01-10 (708), VD01-10 (1146) | Recusa IE "ISENTO" do emitente; a NFC-e não aceita contranota, DPI, indicador do art. 408, documento referenciado nem antecipação de pagamento | NF-e, NFC-e | **Sim** |
+| 22/03/2027 | produção | [NT 2025.002 v1.62][n25], p. 7 | demais regras da lista | Combustíveis, produtor rural, bens de capital usados, crédito presumido e pagamento antecipado | NF-e, NFC-e | Não, salvo recebimento antecipado |
+| 29/03/2027 | teste | [NT 2025.002 v1.62][n25], p. 7 | regras de 26/04 | O mesmo de 26/04 | NF-e, NFC-e | **Sim** |
+| 31/03/2027 | fim | [Ato Técnico Conjunto 9/2026][at9], art. 17 | grupos de trabalho RFB/CGIBS | Termina o ato que organiza os trabalhos conjuntos; não muda a nota | nenhum | Não |
+| 01/04/2027 | teste | [NT 2021.003 v1.50][n21], p. 3 | RV 9I03-10 (890), 9I12-10 (894) | Grupo V de GTIN (ver 01/09) | NF-e | Não |
+| **05/04/2027** | **obrigatório** | [NT 2026.012 v1.00][n12], p. 3, 9 e 10 | **RV I11d-30 (1369), I15c-20 (1372), I16c-20 (1373), I17.3-20 (1374), I17h-20 (1375)** | Preço final (vUnComFinal e vProdFinal) em todo item, e o valor final de frete, seguro, desconto e outras despesas quando existirem. Sem exceção escrita por regime | NF-e, NFC-e | **Sim** |
+| **05/04/2027** | **obrigatório** | [NT 2023.002 v1.02][n23], p. 4, 6 e 7 | **RV GAP03a-6, rej. 129** | Só autorização síncrona: indSinc=0 é recusado | NF-e, NFC-e | **Sim** |
+| **05/04/2027** | **obrigatório** | [Ajuste SINIEF 43/2026][aj43], cláusulas 1ª a 3ª | cláusulas 11ª, 13ª e 14ª do Ajuste 19/2016 | Acaba o EPEC da NFC-e. Na contingência com geração prévia, transmitir até o primeiro dia útil seguinte à emissão | NFC-e | **Sim** |
+| 05/04/2027 | produção | [NT 2026.011 v1.01][n11], p. 4 e 5 | eventos 112124, 112160, 211114, 211118, 211144, 211154, 211158, 211170, 211180, 211190 | Novos eventos, entre eles o pagamento antecipado (112160) e o estorno genérico de crédito (211190); muda campos dos eventos 110001, 112110, 112130, 112150, 211110, 211124, 211128, 211130, 211140, 211150 e 212120. É a data do serviço, não de obrigação | NF-e, NFC-e | Em parte: quem registra esses eventos |
+| **26/04/2027** | **obrigatório** | [NT 2025.002 v1.62][n25], p. 7, 82 e 90 | **RV VB01-05 (1137), W60-05 (1004), W60-10 (1094)** | Com o grupo de IBS e CBS: valor total em cada item (vItem), total da nota (vNFTot) e total igual à soma dos itens | NF-e, NFC-e | **Sim** |
+| 26/04/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 79, 84, 86 e 87 | RV UB116-40 (1317), UB118a-10 (1318), VC01-30 (1038), VC01-70 (1327), VC04-20 (1332), VC04-50 (1336), VC04-60 (1337) | Perda de estoque: data da perda, nota de compra referenciada e indicador do tributo | NF-e | **Sim** |
+| 26/04/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 84 a 86, 91 e 94 | RV VC02-02 (1328), VC02-03 (1329), VC02-72 (1330), 3VC02-10 (1343), 3VC02-20 (1344), 3BA02-20 (268), 3BA02-30 (686) | Nota referenciada tem de existir, ter chave válida e não estar cancelada; devolução não referencia devolução, nota de crédito nem de débito | NF-e | **Sim** |
+| 26/04/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 42, 44, 53, 56, 80 e 81 | RV BC01-10 (1290), I17c-10 (1306), UB18-20 (1313), UB37-20 (1314), UB122-20/30/40, UB122a-20 (1325) | Antecipação no cabeçalho, bem usado na NFC-e, alíquotas na venda a governo e crédito presumido | NF-e, NFC-e | Em parte: venda a governo |
+| 05/05/2027 | obrigatório | [Ajuste SINIEF 41/2026][aj41], cláusulas 1ª, II, 2ª e 3ª | cláusulas 12ª-A e 15ª-A do Ajuste 7/2005 | Cancelamento por substituição da NF-e com DANFE Simplificado Tipo 2: por evento, com a referência da nota em contingência, em até 168 horas (a UF pode reduzir) | NF-e | Em parte: quem usa NF-e no lugar da NFC-e |
+| 04/07/2027 | fim | [Ajuste SINIEF 38/2025][aj38], cláusula com o § 1º dado pelo Ajuste 16/2026 | escolha do modelo | Último dia para usar NF-e no lugar da NFGas, onde a UF permitir | NF-e, NFGas | Não |
+| 01/09/2027 | produção | [NT 2021.003 v1.50][n21], p. 3 | RV 9I03-10 (890), 9I12-10 (894) | GTIN 789 e 790 do Grupo V (material de construção e outros) tem de existir no cadastro de GTIN, só na venda de produção própria | NF-e | Não |
+| 31/12/2027 | fim | [Ato Conjunto 9/2026][ac9], art. 12 | programa de conformidade | Último dia do programa de conformidade de 2027 | todos | **Sim** |
+| 31/12/2027 | fim | [Ato Conjunto 12/2026][ac12], arts. 15 e 16 | nota consolidada | Último dia da NF-e mensal consolidada nas operações com produtor rural | NF-e | Em parte: quem compra de produtor rural |
+| 31/12/2027 | fim | [NT 2026.013 v1.00][n13], p. 4 | base de cálculo do IS | Último dia da base especial dos fumígenos | NF-e, NFC-e | Não: atinge o fabricante |
+
+**MDF-e:** nenhuma data futura. A última, a exigência do CIOT, está em produção desde 23/11/2026 ([NT MDF-e 2026.001][md1], p. 3).
+
+**Logo depois do período, em 01/01/2028:** passam a valer os prazos de cancelamento do Ato Conjunto 12/2026 listados no art. 208.
+
+## Onde os documentos não batem
+
+| Assunto | O que cada um diz | Como está no calendário |
+|---|---|---|
+| Início do Imposto Seletivo | A NT 2026.013 e a IT 2026.004 trazem 02/02/2027; o comunicado de 24/12 traz destaque obrigatório só em 01/03/2027 | Campos em 02/02, cobrança em 01/03, rejeição em 15/03 |
+| Alíquotas de janeiro e fevereiro | A NT 2025.002 v1.62 aceita as de 2026 e as de 2027; o comunicado manda usar as de 2027 desde 01/01 | As duas linhas; quem usa as de 2027 atende às duas |
+| UB01-30 | Na NT 2025.002 v1.62 (p. 48) ainda é "implementação futura"; na NT 2026.013 (p. 8) essa marca está riscada. A NT 2026.013 substitui a outra nesse tema (p. 3) | Vale em 15/03/2027 |
+| UB12-05 (rej. 1307) e 5E17-100 (rej. 1346) | O cronograma da NT 2025.002 (p. 7) traz 26/04/2027; o texto (p. 49 e 95) diz "implementação futura" em produção | Sem data |
+| 5E17-90 (rej. 1345), VC02-20 (1072), VC03-20 (1048) e 11VD03-20 | O cronograma (p. 7) traz 22/03/2027; o texto (p. 85, 86 e 95) diz "implementação futura" | Sem data |
+| Evento 211122 | O título fala em vendas anteriores a janeiro/2027; a regra e a descrição (p. 26 e 27) falam em março/2027 | Março/2027 |
+
+## O que está prometido e ainda não saiu
+
+| O que falta | Quem prometeu | Situação em 26/12/2026 |
+|---|---|---|
+| Schema (XSD) da NT 2026.012, preço final | [NT 2026.012][n12], com teste em 25/01/2027 | O último pacote, PL_010i v1.03 (21/12/2026), não tem os campos vUnComFinal, vProdFinal e vDescFinal |
+| Data para recusar NF-e e NFC-e sem o grupo de IBS e CBS (UB12-10, rej. 1115) | [NT 2025.002 v1.62][n25], p. 50 | "Implementação futura" em produção; já vale em teste para o regime normal |
+| Data para recusar CT-e sem IBS e CBS (rej. 310) | [NT CT-e 2026.002 v1.01][ct2], p. 3 | "Implementação futura" em produção |
+| Conferência da soma do valor do item (VB01-10 e VB01-20, rej. 1105) e valor líquido obrigatório (I11c-10, rej. 1278) | [NT 2026.008 v1.02][n8], p. 6 a 8 | "Implementação futura" |
+| Evento de tributação do Simples Nacional (412140) | [NT 2026.005 v1.01][n5], p. 3, e [NT CT-e 2026.005][ct5], p. 3 | "Implementação futura" |
+| Datas do split payment nos documentos fiscais | [NT 2026.006 v1.02][n6], p. 3, e [NT CT-e 2026.001][ct26], p. 3 | "Prevista para 2027"; cronograma "oportunamente" |
+| Regras futuras da tributação monofásica e tabela vRefBioComb | [NT 2025.002 v1.62][n25], p. 67 a 78 | Sem data |
+| Comparação do CEST com o cadastro de GTIN (9I03-30) | [NT 2021.003 v1.50][n21], p. 4 e 12 | Sem data |
+| Tag do tipo de regime de IBS e CBS no DANFE | [NT 2026.010 v1.10][n10], p. 5 | "A ser publicada em NT futura" |
+| Cronograma das NT 007, 009 e 011 da NFS-e | [NT 007][ns7], p. 8; [NT 009][ns9], p. 3; [NT 011][ns11], p. 4 | A publicar no portal da NFS-e |
+| Prorrogação do programa de conformidade até 28/02/2027 e ajustes dos atos ao acordo | [Comunicado de 24/12/2026][com], itens 4 e 5 | "Nos próximos dias" |
+| Referendo do acordo pelo Plenário do STF | [ADIs 8.053 e 8.071][stf] | Pendente; se não vier, as datas de 01/03/2027 podem mudar |
+
+## Como manter
+
+1. A cada nota, informe, ato ou ajuste novo, leia o cronograma no PDF original e acrescente ou troque as linhas. Texto riscado não vale, inclusive a marca "implementação futura" riscada.
+2. Prazo que passou fica na tabela até o fim de 2027; prazo alterado é trocado, com a versão nova do documento.
+3. Atualize a data da última conferência, mesmo quando nada mudar.
+
+[ac4]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-07-30_ato-conjunto-rfb-cgibs-no-4-de-30-de-julho-de-2026.md
+[ac5]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-08-12_ato-conjunto-rfb-cgibs-no-5-de-12-de-agosto-de-2026.md
+[ac7]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-11-11_ato-conjunto-7-2026-11-11.md
+[ac9]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-01_ato-conjunto-rfb-cgibs-no-9-de-1o-de-dezembro-de-2026.md
+[ac12]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-09_ato-conjunto-rfb-cgibs-no-12-de-9-de-dezembro-de-2026.md
+[ac27]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-22_ato-conjunto-rfb-cgibs-no-27-de-22-de-dezembro-de-2026.md
+[at9]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-10-20_ato-tecnico-conjunto-9-2026-10-20.md
+[aj38]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2025-12-05_ajuste-sinief-38-2025-12-05.md
+[aj39]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2026-09-04_ajuste-sinief-39-2026-09-04.md
+[aj41]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2026-12-04_ajuste-sinief-41-2026-12-04.md
+[aj43]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2026-12-04_ajuste-sinief-43-2026-12-04.md
+[aj45]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2026-12-04_ajuste-sinief-45-2026-12-04.md
+[aj49]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2025-12-05_ajuste-sinief-49-2025-texto-consolidado.md
+[com]: ../../12_MATERIAL_DE_APOIO_OFICIAL/01_UNIAO_RFB_E_MINISTERIO_DA_FAZENDA/2026-12-24_comunicado-conjunto-rfb-cgibs-adiamento.md
+[stf]: ../../01_CONSTITUICAO_CTN_E_REFORMA/2026-12-21_stf-adi-8053-e-8071-homologa-acordo-adiamento-01-03-2027.md
+[itdfe]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Informes%20Tecnicos/Vigentes/IT-DFe-2027.001-v.1.00---cClass-de-Ajuste-Tecnico.md
+[it2]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Informes%20Tecnicos/Vigentes/IT-2026.002-v.2.00---Tabela-de-Aliquotas-da-CBS.md
+[it4]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Informes%20Tecnicos/Vigentes/IT-2026_004-v.1.00-Tabelas_do_Imposto_Seletivo.md
+[it5]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Informes%20Tecnicos/Vigentes/IT-2026.005-v.1.00---Tabela-de-Redutor-de-Compras-Governamentais-para-CBS.md
+[it25]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Informes%20Tecnicos/Vigentes/IT-2025.002-v.1.80---Tabelas-de-Classificacao-do-IBS-e-da-CBS.md
+[n5]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NFe_NT_2026.005_v1.01_RTC_SimplesNacional.md
+[n6]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NFe_NT_2026.006_v1.02_RTC_VinculacaoPagamento.md
+[n7]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NT2026.007_v1.12---Emissao-NF-e-sem-IE-e-RV-LCC.md
+[n8]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NFe_NT_2026.008_v1.02_RTC_ValorLiquido.md
+[n10]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NT2026.010_v1_10_DANFE-MOD-55_RTC.md
+[n11]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NT_2026.011_v1.01_Eventos_RTC_261223_1230.md
+[n12]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NT_2026.012_Preco_de_Gondola_vFinal.md
+[n13]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NT-2026.013-v.1.00---IS.md
+[n21]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NT2021.003_v1_50---Validacao-GTIN-Grupo-V.md
+[n23]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NFe_NT2023.002_v1.02.md
+[n25]: ../04_PORTAIS_OFICIAIS/NF-e/Documentos/Notas%20Tecnicas/Vigentes/NT_2025.002_v1.62_RTC_NF-e_IBS_CBS_IS_261223_1900.md
+[ct1]: ../04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas%20Tecnicas/CTe_Nota_Tecnica_2027_Preco-Final_001_v1.00.md
+[ct2]: ../04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas%20Tecnicas/CTe_Nota_Tecnica_2026_002-v1.01.md
+[ct4]: ../04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas%20Tecnicas/CTe_Nota_Tecnica_2026_004_v1.02.md
+[ct5]: ../04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas%20Tecnicas/CTe_Nota_Tecnica_2026_005_SN_v1.02.md
+[ct26]: ../04_PORTAIS_OFICIAIS/CT-e/Documentos/Notas%20Tecnicas/CTe_Nota_Tecnica_2026_001_RTC_VinculacaoPgto_v1.01.md
+[md1]: ../04_PORTAIS_OFICIAIS/MDF-e/Documentos/Notas%20Tecnicas/MDFe_Nota_Tecnica_2026_001.md
+[guia]: ../04_PORTAIS_OFICIAIS/NFS-e/Documentacao%20Tecnica/Producao/Guia-Emissor-Publico-Nacional-WEB_SNNFSe-ERN---Versao-1.5-20261209.md
+[ns7]: ../04_PORTAIS_OFICIAIS/NFS-e/Documentacao%20Tecnica/RTC/NT-007--SE-CGNFSe---V1.0.md
+[ns9]: ../04_PORTAIS_OFICIAIS/NFS-e/Documentacao%20Tecnica/RTC/NT-009---SE-CGNFSe---V1.02.md
+[ns11]: ../04_PORTAIS_OFICIAIS/NFS-e/Documentacao%20Tecnica/RTC/NT-011--SE-CGNFSe---V1.0.md
