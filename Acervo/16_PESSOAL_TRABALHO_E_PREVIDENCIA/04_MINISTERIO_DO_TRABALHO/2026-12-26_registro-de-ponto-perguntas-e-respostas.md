@@ -7,7 +7,7 @@ otimizado_para_ia: true
 orgao: "Ministério do Trabalho e Emprego"
 fonte: "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/fiscalizacao-do-trabalho/Perguntas%20e%20Respostas%20REP"
 baixado_em: "2026-12-26"
-versao_texto: "página oficial consultada em 26/12/2026"
+versao_texto: "página oficial de 28/04/2025, consultada em 26/12/2026; cita anexo já revogado"
 situacao: "vigente"
 natureza: "orientação oficial do órgão (não é norma)"
 palavras_chave:

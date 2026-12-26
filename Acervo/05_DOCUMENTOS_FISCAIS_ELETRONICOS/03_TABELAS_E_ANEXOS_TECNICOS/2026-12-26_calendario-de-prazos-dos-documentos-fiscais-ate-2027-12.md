@@ -154,7 +154,7 @@ palavras_chave:
 
 ## Prazos de pessoal
 
-Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). Convenção ou acordo coletivo pode trazer prazo menor. Ainda não estão aqui o informe de rendimentos, a tabela do imposto de renda de 2027 e os prazos do seguro-desemprego: entram com a segunda parte da pasta.
+Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). Convenção ou acordo coletivo pode trazer prazo menor. A tabela do imposto de renda de 2027 não tinha sido publicada em 26/12/2026. Os prazos do seguro-desemprego ainda não estão aqui.
 
 ### Datas únicas
 
@@ -164,7 +164,9 @@ Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). 
 | **01/01/2027** | Licença-paternidade de 10 dias, com salário-paternidade | [Lei 15.371/2026][l15371], arts. 11, I, e 14 |
 | **15/01/2027** | Último dia para informar no eSocial (S-2206) a jornada nova dos empregados que já trabalhavam em 16/12/2026. Só não precisa quem já estava em até 42 horas com o código de jornada 2, 7 ou 9 | [Perguntas frequentes do eSocial][esfaq], 5.9 e 5.10; [notícia do eSocial][es15] |
 | 18/01/2027 | eSocial: schemas novos em produção (S-8200) | [NT 07/2026][nt07], item 3.6 |
-| 16/03/2027 | Fim dos 90 dias de fiscalização com dupla visita sobre as 42 horas e os dois descansos. A portaria dá o prazo e o início; a data é conta deste acervo | [Portaria MTE 2.041/2026][p2041], art. 17, I |
+| **26/02/2027** | Último dia para entregar ao empregado o informe de rendimentos de 2026; multa de R$ 41,43 por comprovante | [IN RFB 2.060/2021][in2060], arts. 3º e 5º |
+| 16/03/2027 | Fim dos 90 dias de fiscalização com dupla visita sobre as 42 horas e os dois descansos. A portaria dá o prazo e o início; a data é conta deste acervo | [Portaria MTE 2.041/2026][p2041], art. 17, I; regra geral no [Decreto 4.552/2002][d4552], art. 23, I e § 1º |
+| 16/03/2027 | Fim dos 90 dias para empresa e sindicato renegociarem as contrapartidas dos acordos e convenções em vigor; pode ser prorrogado por protesto judicial. O STF dá o prazo e o início; a data é conta deste acervo | [notícia do STF de 16/12/2026][stf5x2]; [perguntas do MTE][mte6x1], 84 |
 | **16/12/2027** | Jornada de até 40 horas por semana; divisor 200; acaba a distribuição das 42 horas em cinco dias de 8h24 | [EC 141/2026][ec141], art. 6º, II; [Portaria MTE 2.041/2026][p2041]; para as 8h24, [notícia do STF de 16/12/2026][stf5x2] e [perguntas do MTE][mte6x1], 15 |
 
 ### Todo mês
@@ -184,6 +186,8 @@ Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). 
 | Até quando | O que vence | Fonte |
 |---|---|---|
 | março e setembro | Publicar o relatório de transparência salarial (empresa com 100 empregados ou mais) | [Decreto 11.795/2023][d11795], arts. 1º e 2º, § 4º |
+| 20/01 | FGTS da segunda parte do 13º do ano anterior | [Nota Orientativa FGTS Digital 13/2026][no13], itens 5 e 6 |
+| último dia útil de fevereiro | Informe de rendimentos do ano anterior; no desligamento, na rescisão | [IN RFB 2.060/2021][in2060], art. 3º |
 | 30/11 | Adiantamento do 13º salário, pago entre fevereiro e novembro | [Lei 4.749/1965][l4749], art. 2º |
 | 20/12 | Segunda parte do 13º salário | [Lei 4.749/1965][l4749], art. 1º |
 | 20/12, ou o dia útil anterior | eSocial: folha do 13º | [MOS][mos], p. 30 |
@@ -204,6 +208,8 @@ Em 2027, 20/12 é segunda-feira.
 | Desligamento | Pagar as verbas em até 10 dias do término do contrato | [CLT][clt], art. 477, § 6º |
 | Desligamento | S-2299 em até 10 dias; dia não útil antecipa | [MOS][mos], p. 283 e 284 |
 | Desligamento com direito a saque | FGTS da rescisão em até 10 dias; dia não útil antecipa | [manual do FGTS Digital v1.70][mfgts], p. 24 do PDF |
+| Desligamento em dezembro ou janeiro, com direito a saque | O FGTS do 13º vence junto com a rescisão, se for antes de 20/01. O FGTS Digital antecipa sozinho | [Nota Orientativa FGTS Digital 13/2026][no13], itens 5 a 7 |
+| Decisão ou acordo trabalhista desde 01/05/2026 | FGTS pelo FGTS Digital, com o S-2500 | [Nota Orientativa FGTS Digital 12/2026][no12], itens 1 e 14 a 21 |
 
 ## Onde os documentos não batem
 
@@ -306,4 +312,8 @@ Em 2027, 20/12 é segunda-feira.
 [in2237]: ../../08_TRIBUTOS_FEDERAIS/08_CONTABILIDADE_E_OBRIGACOES_ACESSORIAS/02_SPED_ESCRITURACAO_DIGITAL_E_DECLARACOES/2024-12-04_instrucao-normativa-rfb-no-2237-de-4-de-dezembro-de-2024.md
 [in2110]: ../../08_TRIBUTOS_FEDERAIS/05_CONTRIBUICOES_PREVIDENCIARIAS_E_SOBRE_A_FOLHA/2022-10-17_instrucao-normativa-rfb-no-2110-de-17-de-outubro-de-2022.md
 [l11196]: ../../08_TRIBUTOS_FEDERAIS/09_REGIMES_ESPECIAIS_E_INCENTIVOS/2005-11-21_lei-11196-2005-repes-recap-e-inovacao.md
+[in2060]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/02_RECEITA_FEDERAL/2021-12-13_instrucao-normativa-rfb-no-2060-comprovante-de-rendimentos.md
+[d4552]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/2002-12-27_decreto-4552-2002-regulamento-da-inspecao-do-trabalho.md
+[no12]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-11-16_fgts-digital-nota-orientativa-12-2026-processos-trabalhistas.md
+[no13]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-11-19_fgts-digital-nota-orientativa-13-2026-decimo-terceiro.md
 [mfgts]: https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica

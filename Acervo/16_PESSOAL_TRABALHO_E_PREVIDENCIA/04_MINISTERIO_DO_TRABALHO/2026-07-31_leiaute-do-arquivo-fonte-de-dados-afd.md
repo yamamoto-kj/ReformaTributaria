@@ -7,7 +7,7 @@ otimizado_para_ia: true
 orgao: "Ministério do Trabalho e Emprego"
 fonte: "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/fiscalizacao-do-trabalho/leiaute-do-arquivo-fonte-de-dados-afd.pdf"
 baixado_em: "2026-12-26"
-versao_texto: "31/07/2026"
+versao_texto: "sem data no arquivo; página oficial de 31/07/2026"
 situacao: "vigente"
 palavras_chave:
   - afd
