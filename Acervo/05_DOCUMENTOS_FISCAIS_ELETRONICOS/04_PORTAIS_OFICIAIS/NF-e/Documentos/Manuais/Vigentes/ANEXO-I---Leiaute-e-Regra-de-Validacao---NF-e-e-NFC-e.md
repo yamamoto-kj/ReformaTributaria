@@ -772,8 +772,8 @@ Grupo K. Detalhamento Específico de Medicamento e de matérias-primas farmacêu
 | 152b | K01b | xMotivoIsencao | Motivo da isenção da ANVISA | E | K01 | C | 0-1 | 1-255 | Obs.: Para medicamento isento de registro na ANVISA, informar o número da decisão que o isenta, como por exemplo o número da Resolução da Diretoria Colegiada da ANVISA (RDC). (Criado na NT 2018.005) |
 | 153 | K02 | nLote | ~~Número do Lote de medicamentos ou de matérias-primas~~ farmacêuticas | E | K01 | C | 1-1 | 1-20 | (Excluído no leiaute 4.0 - NT2016.002) |
 | 154 | K03 | qLote | ~~Quantidade de produto no Lote de medicamentos ou de~~ matérias-primas farmacêuticas | E | K01 | N | 1-1 | 8v3 | (Excluído no leiaute 4.0 - NT2016.002) |
-| 155 | K04 | dFab | ~~Data de fabricação~~ | E | K01 | D | 1-1 |  | Formato: “AAAA-MM-DD” (Excluído no leiaute 4.0 - NT2016.002) |
-| 156 | K05 | dVal | ~~Data de validade~~ | E | K01 | D | 1-1 |  | Formato: “AAAA-MM-DD” (Excluído no leiaute 4.0 - NT2016.002) |
+| 155 | K04 | dFab | ~~Data de fabricação~~ | E | K01 | D | 1-1 |  | ~~Formato: “AAAA-MM-DD”~~ (Excluído no leiaute 4.0 - NT2016.002) |
+| 156 | K05 | dVal | ~~Data de validade~~ | E | K01 | D | 1-1 |  | ~~Formato: “AAAA-MM-DD”~~ (Excluído no leiaute 4.0 - NT2016.002) |
 | 157 | K06 | vPMC | Preço máximo consumidor | E | K01 | N | 1-1 | 13v2 |  |
 
 Grupo L. Detalhamento Específico de Armamentos

@@ -217,31 +217,31 @@ Revogam-se as regras F76a e F76b da Autorização do MDFe.
 
 Alterada regra do evento de cancelamento:
 
-K02 Emitente deve estar habilitado na base de dados para emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando MDFe gerado por PAA Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+K02 Emitente deve estar habilitado na base de dados para emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando MDFe gerado por PAA ~~Observação: Se evento gerado por PAA (grupo:~~ ~~infPAA) verificar se o CNPJ do emitente está em~~ ~~situação ativa no cadastro do CNPJ MEI da RFB~~
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 Alterada regra do evento de encerramento:
 
-K05 Emitente deve estar habilitado na base de dados para emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando MDFe gerado por PAA Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+K05 Emitente deve estar habilitado na base de dados para emissão do MDFe Exceção: Esta regra não será aplicada quando a forma de emissão do MDFe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando MDFe gerado por PAA ~~Observação: Se evento gerado por PAA (grupo:~~ ~~infPAA) verificar se o CNPJ do emitente está em~~ ~~situação ativa no cadastro do CNPJ MEI da RFB~~
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 Alterada Regra do evento de inclusão de condutor:
 
-K02 Emitente deve estar habilitado na base de dados para emissão de MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+K02 Emitente deve estar habilitado na base de dados para emissão de MDFe ~~Observação: Se evento gerado por PAA (grupo:~~ ~~infPAA) verificar se o CNPJ do emitente está em~~ ~~situação ativa no cadastro do CNPJ MEI da RFB~~
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 Alterada regra do evento de inclusão de DFe:
 
-K02 Emitente deve estar habilitado na base de dados para emissão de MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+K02 Emitente deve estar habilitado na base de dados para emissão de MDFe ~~Observação: Se evento gerado por PAA (grupo:~~ ~~infPAA) verificar se o CNPJ do emitente está em~~ ~~situação ativa no cadastro do CNPJ MEI da RFB~~
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 
 Alterada regra do evento de pagamento da operação de transporte:
 
-K02 Emitente deve estar habilitado na base de dados para emissão de MDFe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+K02 Emitente deve estar habilitado na base de dados para emissão de MDFe ~~Observação: Se evento gerado por PAA (grupo:~~ ~~infPAA) verificar se o CNPJ do emitente está em~~ ~~situação ativa no cadastro do CNPJ MEI da RFB~~
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
 

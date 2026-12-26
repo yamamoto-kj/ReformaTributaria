@@ -141,13 +141,13 @@ Revogam-se as regras G111a, G111b e G111c da Autorização do CTe.
 
 Alterada regra do evento de cancelamento:
 
-O02 Emitente deve estar habilitado na base de dados para emissão do CTe Exceção: Esta regra não será aplicada quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando CTe gerado por PAA Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+O02 Emitente deve estar habilitado na base de dados para emissão do CTe Exceção: Esta regra não será aplicada quando a forma de emissão do CTe (tpEmis) for Regime Especial da Nota Fiscal Fácil (3) ou quando CTe gerado por PAA ~~Observação: Se evento gerado por PAA (grupo:~~ ~~infPAA) verificar se o CNPJ do emitente está em~~ ~~situação ativa no cadastro do CNPJ MEI da RFB~~
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do CTe
 
 Alterada regra do evento EPEC:
 
-O05 Emitente deve estar habilitado na base de dados para emissão do CTe Observação: Se evento gerado por PAA (grupo: infPAA) verificar se o CNPJ do emitente está em situação ativa no cadastro do CNPJ MEI da RFB
+O05 Emitente deve estar habilitado na base de dados para emissão do CTe ~~Observação: Se evento gerado por PAA (grupo:~~ ~~infPAA) verificar se o CNPJ do emitente está em~~ ~~situação ativa no cadastro do CNPJ MEI da RFB~~
 
 Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do CTe
 

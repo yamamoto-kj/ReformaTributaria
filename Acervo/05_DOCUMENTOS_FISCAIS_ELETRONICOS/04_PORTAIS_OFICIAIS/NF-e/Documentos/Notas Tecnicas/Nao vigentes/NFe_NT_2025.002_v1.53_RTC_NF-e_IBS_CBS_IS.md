@@ -192,11 +192,11 @@ Produção
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | utilização na apuração do IBS, CBS e IS |  |  |  |  |  |  |  |
 |  | 1.01 |  | Aplicação das Regras de Validação |  |  |  | 01/07/2025 |  |  | 01/2026 |  |
-| 1.10** |  |  | Implantação de novo schema com os campos para apuração do IBS, CBS e IS, com preenchimento opcional, conforme detalhamento do cronograma abaixo. |  |  |  | De 07/07/2025 |  |  | 06/10/2025 |  |
+| 1.10** |  |  | Implantação de novo schema com os campos para apuração do IBS, CBS e IS, com preenchimento opcional, conforme detalhamento do cronograma abaixo. |  |  |  | De 07/07/2025 |  |  | ~~06/10/2025~~ |  |
 |  |  |  |  |  |  |  | até 28/07/2025* |  |  |  |  |
-| 1.10** |  |  | Aplicação das regras de validação, conforme detalhamento do cronograma abaixo. |  |  |  | De 07/07/2025 |  | 06/10/2025 |  |  |
+| 1.10** |  |  | Aplicação das regras de validação, conforme detalhamento do cronograma abaixo. |  |  |  | De 07/07/2025 |  | ~~06/10/2025~~ |  |  |
 |  |  |  |  |  |  |  | até 11/08/2025* |  |  |  |  |
-|  | 1.10 |  |  | Implantação dos eventos para utilização na apuração do IBS, CBS |  |  | 25/08/2025*** |  |  | 06/10/2025 |  |
+|  | 1.10 |  |  | Implantação dos eventos para utilização na apuração do IBS, CBS |  |  | 25/08/2025*** |  |  | ~~06/10/2025~~ |  |
 |  |  |  |  | e IS. |  |  |  |  |  |  |  |
 
 Página 4 / 96

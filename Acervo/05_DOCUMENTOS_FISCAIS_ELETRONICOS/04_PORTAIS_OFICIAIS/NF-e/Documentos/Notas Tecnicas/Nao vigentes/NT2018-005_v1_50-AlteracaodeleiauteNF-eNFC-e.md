@@ -803,27 +803,27 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 7ZD02-10 | 55/65 | CNPJ do responsável técnico diverge do cadastrado para o emitente |  |  |  |  |  |  |  | Facult. | 974 | Rej. | Rejeição: CNPJ do responsável técnico |
 |  |  | (UF/CNPJ). |  |  |  |  |  |  |  |  |  |  | diverge do cadastrado |
-|  |  | Observação: Implementação a critério da UF para os estados que possuem |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | cadastro de responsável técnico, e em data futura nos ambientes de |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | Sefaz-Virtual de Contingência (SVC) |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | ~~Observação: Implementação a critério da UF para os estados que possuem~~ |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | ~~cadastro de responsável técnico, e em data futura nos ambientes de~~ |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | ~~Sefaz-Virtual de Contingência (SVC)~~ |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Observação 1: Regra válida para o PR, modelo 55, a partir de 16/09/2024 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | em homologação e |  | 01/05/2025 | em produção |  |  |  |  |  |  |  |  |
 |  |  | Observação 2: Modelo 65, implementação futura |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Exceção 1: Não se aplica para NFF (tpEmis = 3-NFF) e SVC (tpEmis = 7 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | ou 8) |  |  |  |  |  |  |  |  |  |  |  |
 | 7ZD08-10 | 55/65 | Identificador do CSRT (tag: idCSRT) não cadastrado na SEFAZ. |  |  |  |  |  |  |  | Facult. | 976 | Rej. | Rejeição: Identificador do CSRT não |
-|  |  | Observação: Implementação a critério da UF para os estados que possuem |  |  |  |  |  |  |  |  |  |  | cadastrado na SEFAZ |
-|  |  | cadastro de responsável técnico, e em data futura nos ambientes de |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | Sefaz-Virtual de Contingência (SVC) |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | ~~Observação: Implementação a critério da UF para os estados que possuem~~ |  |  |  |  |  |  |  |  |  |  | cadastrado na SEFAZ |
+|  |  | ~~cadastro de responsável técnico, e em data futura nos ambientes de~~ |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | ~~Sefaz-Virtual de Contingência (SVC)~~ |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Observação 1: Regra válida para o PR, a partir de 16/09/2024 em |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | homologação e 01/10/2024 em produção |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Observação 2: Modelo 65, implementação futura |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Exceção 1: Não se aplica para NFF (tpEmis = 3-NFF) e SVC (tpEmis = 7 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | ou 8) |  |  |  |  |  |  |  |  |  |  |  |
 | 7ZD08-20 | 55/65 | Identificador do CSRT (tag: idCSRT) revogado. |  |  |  |  |  |  |  | Facult. | 977 | Rej. | Rejeição: Identificador do CSRT revogado |
-|  |  | Observação: Implementação a critério da UF para os estados que possuem |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | cadastro de responsável técnico, e em data futura nos ambientes de |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | Sefaz-Virtual de Contingência (SVC) |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | ~~Observação: Implementação a critério da UF para os estados que possuem~~ |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | ~~cadastro de responsável técnico, e em data futura nos ambientes de~~ |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | ~~Sefaz-Virtual de Contingência (SVC)~~ |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Observação 1: Regra válida para o PR, a partir de 16/09/2024 em |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | homologação e 01/10/2024 em produção |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Observação 2: Modelo 65, implementação futura |  |  |  |  |  |  |  |  |  |  |  |

@@ -247,13 +247,13 @@ NT 2017.001 (GTIN)
 |  |  | Observação 2: Para produtos que não possuem GTIN, utilizar a |  |  |  |  |  |  |
 |  |  | informação de "SEM GTIN" |  |  |  |  |  |  |
 | 7I03-20 | 55/65 | Se informado NCM de cigarro (NCM=24022000) e CNAE do |  |  | Obrig. | 889 | Rej. | Rejeição: Obrigatória a informação do GTIN para o produto |
-|  |  | ~~emitente for de fabricação de produtos de fumo (CNAE iniciada~~ |  |  |  |  |  | [nItem:999] |
+|  |  | ~~emitente for de fabricação de produtos de fumo (CNAE iniciada~~ |  |  |  |  |  | ~~[nItem:999]~~ |
 |  |  | ~~em 121 ou 122)~~ |  |  |  |  |  |  |
 |  |  | ~~- Não informado GTIN (cEAN=Nulo). ou informado GTIN igual a~~ |  |  |  |  |  |  |
 |  |  | ~~“SEM GTIN” (cEAN=”SEM GTIN”).~~ |  |  |  |  |  |  |
 |  |  | ~~Observação 3: Regra de validação a partir de 01/02/2018~~ |  |  |  |  |  |  |
 | 7I03-30 | 55/65 | Se informado grupo de medicamentos (tag: med, id: K01) e CNAE |  |  | Obrig. | 889 | Rej. | Rejeição: Obrigatória a informação do GTIN para o produto |
-|  |  | ~~do emitente for de fabricação de produtos farmoquímicos e~~ |  |  |  |  |  | [nItem:999] |
+|  |  | ~~do emitente for de fabricação de produtos farmoquímicos e~~ |  |  |  |  |  | ~~[nItem:999]~~ |
 |  |  | ~~farmacêuticos (CNAE iniciada em 211 e 212)~~ |  |  |  |  |  |  |
 |  |  | - Não informado GTIN (cEAN=Nulo). |  |  |  |  |  |  |
 |  |  | ~~Observação 3: Regra de validação a partir de 01/03/2018.~~ |  |  |  |  |  |  |

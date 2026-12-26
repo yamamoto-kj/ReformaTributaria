@@ -442,7 +442,7 @@ Obrig 928 Rej .
 
 G103 H077
 
-Se tipo de emissão for diferente de Contingência OffLine (tpEmis=2) e EPEC (tpEmis=4): Data-Hora de Emissão com atraso superior a 168 horas em relação ao horário de recepção na SEFAZ Autorizadora. Exceção: Esta regra mantem a redação somente para SEFAZ MG Exceção: CTe com Data de Emissão muito atrasada será aceito, desde que tenha sido emitido em contingência Off-Line (tag:tpEmis=2) ou EPEC. O CTe transmitido para a SEFAZ Autorizadora após o prazo de 168 horas deve retornar: cStat=”150- Autorizado Uso de CTe, autorização fora de prazo”. Exceção 2: Essa regra não será aplicada se informado grupo de Juros e Multa (gMultaJuros) ou grupo de Antecipação de Pagamento (gPagAntecipado)
+Se tipo de emissão for diferente de Contingência OffLine (tpEmis=2) e EPEC (tpEmis=4): Data-Hora de Emissão com atraso superior a 168 horas em relação ao horário de recepção na SEFAZ Autorizadora. ~~Exceção: Esta regra mantem a redação somente para~~ ~~SEFAZ MG~~ Exceção: CTe com Data de Emissão muito atrasada será aceito, desde que tenha sido emitido em contingência Off-Line (tag:tpEmis=2) ou EPEC. O CTe transmitido para a SEFAZ Autorizadora após o prazo de 168 horas deve retornar: cStat=”150- Autorizado Uso de CTe, autorização fora de prazo”. Exceção 2: Essa regra não será aplicada se informado grupo de Juros e Multa (gMultaJuros) ou grupo de Antecipação de Pagamento (gPagAntecipado)
 
 Obrig. 228 Rej .
 
@@ -450,7 +450,7 @@ Rejeição: Data de Emissão muito atrasada
 
 G215 H131
 
-Se tipo de emissão for igual a Contingência OffLine (tpEmis=2) ou EPEC (tpEmis=4): O parâmetro sign deve informado no QR-Code Exceção: Esta regra mantem a redação somente para SEFAZ MG
+Se tipo de emissão for igual a Contingência OffLine (tpEmis=2) ou EPEC (tpEmis=4): O parâmetro sign deve informado no QR-Code ~~Exceção: Esta regra mantem a redação somente para~~ ~~SEFAZ MG~~
 
 Obrig. 853 Rej .
 
@@ -458,7 +458,7 @@ Rejeição: Parâmetro sign não informado no QR Code para emissão em contingê
 
 G217 H133
 
-Se tipo de emissão for igual Contingência OffLine (tpEmis=2) ou EPEC (tpEmis=4): Valor da assinatura (sign) do QR-Code difere do valor calculado Exceção: Esta regra mantem a redação somente para SEFAZ MG
+Se tipo de emissão for igual Contingência OffLine (tpEmis=2) ou EPEC (tpEmis=4): Valor da assinatura (sign) do QR-Code difere do valor calculado ~~Exceção: Esta regra mantem a redação somente para~~ ~~SEFAZ MG~~
 
 Obrig. 855 Rej .
 
@@ -680,59 +680,59 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 |  | (indGlobalizado) |
 | ~~Validações do CTe Globalizado~~ |  |
 | G197 |  |
-|  | Se informado indicador de CTe globalizado |
-|  | (indGlobalizado): |
+|  | ~~Se informado indicador de CTe globalizado~~ |
+|  | ~~(indGlobalizado):~~ |
 |  | ~~- UF de início deve ser igual a UF de fim da prestação~~ |
 | G198 |  |
-|  | Se informado indicador de CTe globalizado |
-|  | (indGlobalizado): |
+|  | ~~Se informado indicador de CTe globalizado~~ |
+|  | ~~(indGlobalizado):~~ |
 |  | ~~- Tomador do CTe deve ser Remetente ou Destinatário~~ |
 | G199 |  |
 |  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
 |  | informado indicador de CTe globalizado |
-|  | (indGlobalizado): |
+|  | ~~(indGlobalizado):~~ |
 |  | ~~transportados do tipo NFe (infDoc/infNFe)~~ |
-| G200 Facul. 724 Rej. Rejeição: CTe Globalizado deve conter ~~NFe com CNPJ diferentes para múltiplos~~ remetentes |  |
+| G200 Facul. 724 Rej. ~~Rejeição: CTe Globalizado deve conter~~ ~~NFe com CNPJ diferentes para múltiplos~~ remetentes |  |
 |  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
 |  | informado indicador de CTe globalizado (indGlobalizado) |
 |  | ~~e Tomador do Serviço for Destinatário:~~ |
 |  | ~~- O número de remetentes (CNPJ diferentes) nas chaves~~ |
 |  | ~~de acesso das NFe transportadas deve ser superior ou~~ |
 |  | ~~igual a 5.~~ |
-|  | * Verificar pelo CNPJ que compõe a chave de acesso |
+|  | ~~* Verificar pelo CNPJ que compõe a chave de acesso~~ |
 | G201 |  |
 |  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
 |  | informado indicador de CTe globalizado (indGlobalizado) |
-|  | e Tomador do Serviço for remetente: |
+|  | ~~e Tomador do Serviço for remetente:~~ |
 |  | ~~- Todas NFe transportadas devem ser do mesmo~~ |
 |  | emitente |
-|  | * Verificar pelo CNPJ que compõe a chave de acesso |
+|  | ~~* Verificar pelo CNPJ que compõe a chave de acesso~~ |
 | G202 |  |
-|  | Se informado indicador de CTe globalizado |
+|  | ~~Se informado indicador de CTe globalizado~~ |
 |  | (indGlobalizado), Tomador do Serviço for Destinatário |
-|  | ambiente for Produção: |
+|  | ~~ambiente for Produção:~~ |
 |  | ~~deve ser informada com a literal:~~ |
 |  | “DIVERSOS” |
 | G203 |  |
-|  | Se informado indicador de CTe globalizado |
+|  | ~~Se informado indicador de CTe globalizado~~ |
 |  | ~~(indGlobalizado), Tomador do Serviço for remetente e~~ |
-|  | ambiente for Produção: |
+|  | ~~ambiente for Produção:~~ |
 |  | ~~- O campo razão social do Destinatário (dest/xNome)~~ |
 |  | ~~deve ser informado com a literal:~~ |
 |  | “DIVERSOS” |
 | G204 |  |
-|  | Se informado indicador de CTe globalizado |
+|  | ~~Se informado indicador de CTe globalizado~~ |
 |  | ~~(indGlobalizado), Tomador do Serviço for Destinatário:~~ |
 |  | ~~- O campo CNPJ do remetente (rem/CNPJ) deve ser~~ |
 |  | ~~informado com o CNPJ do emitente do CTe~~ |
 | G205 |  |
-|  | Se informado indicador de CTe globalizado |
+|  | ~~Se informado indicador de CTe globalizado~~ |
 |  | ~~- O campo CNPJ do Destinatário (dest/CNPJ) deve ser~~ |
 |  | ~~informado com o CNPJ do Emitente do CTe~~ |
 | G206 |  |
 |  | Se Tipo do CTe= 0 (Normal) ou 3 (Substituição) e |
 |  | informado indicador de CTe globalizado (indGlobalizado) |
-|  | e Tomador do Serviço for remetente: |
+|  | ~~e Tomador do Serviço for remetente:~~ |
 |  | ~~- A quantidade de NFe relacionadas deve ser superior~~ |
 |  | ~~ou igual a 5~~ |
 | G207 |  |
@@ -743,7 +743,7 @@ Projeto Conhecimento de Transporte Eletrônico – Valor Líquido NT 2026.004 v1
 |  | - Não devem existir diversos remetentes nas chaves |
 |  | ~~acesso das NFe informadas.~~ |
 |  | acesso |
-| G208 | ~~Se não for informado indicador de CTe globalizado~~ (indGlobalizado): ~~- Rejeitar CTe se estiver informada razão social de~~ ~~remetente ou destinatário com a literal “DIVERSOS”~~ Facul. 730 Rej. ~~Rejeição: Razão Social inválida para~~ ~~remetente/destinatário sem indicador de~~ CTe Globalizado |
+| G208 | ~~Se não for informado indicador de CTe globalizado~~ ~~(indGlobalizado):~~ ~~- Rejeitar CTe se estiver informada razão social de~~ ~~remetente ou destinatário com a literal “DIVERSOS”~~ Facul. 730 Rej. ~~Rejeição: Razão Social inválida para~~ ~~remetente/destinatário sem indicador de~~ CTe Globalizado |
 
 Obrig. 1085 Rej. Rejeição: CTe Globalizado não pode ser utilizado
 
@@ -751,19 +751,19 @@ Facul. 743 Rej. Rejeição: CTe Globalizado não pode ser ~~utilizado para opera
 
 Facul. 722 Rej. ~~Rejeição: Tomador do serviço deve ser~~ ~~remetente ou destinatário para CTe~~ Globalizado ~~- Deve existir grupo de informações de documentos~~
 
-Facul. 723 Rej. Rejeição: CTe Globalizado deve conter ~~apenas NFe nos documentos~~ transportados
+Facul. 723 Rej. ~~Rejeição: CTe Globalizado deve conter~~ ~~apenas NFe nos documentos~~ transportados
 
 Facul. 744 Rej. ~~Rejeição: CTe Globalizado para tomador~~ ~~remetente com NFe de emitentes~~ diferentes
 
-Facul. 725 Rej. ~~Rejeição: Razão Social do Remetente do~~ CTe Globalizado inválido
+Facul. 725 Rej. ~~Rejeição: Razão Social do Remetente do~~ ~~CTe Globalizado inválido~~
 
 e ~~- O campo razão social do Remetente (rem/xNome)~~
 
-Facul. 726 Rej. ~~Rejeição: Razão Social do Destinatário do~~ CTe Globalizado inválido
+Facul. 726 Rej. ~~Rejeição: Razão Social do Destinatário do~~ ~~CTe Globalizado inválido~~
 
-Facul. 727 Rej. ~~Rejeição: CNPJ do remetente do CTe~~ Globalizado deve ser o mesmo do emitente do CTe
+Facul. 727 Rej. ~~Rejeição: CNPJ do remetente do CTe~~ ~~Globalizado deve ser o mesmo do emitente~~ do CTe
 
-Facul. 728 Rej. ~~Rejeição: CNPJ do destinatário do CTe~~ Globalizado deve ser o mesmo do emitente do CTe
+Facul. 728 Rej. ~~Rejeição: CNPJ do destinatário do CTe~~ ~~Globalizado deve ser o mesmo do emitente~~ do CTe
 
 ~~(indGlobalizado), Tomador do Serviço for remetente:~~
 

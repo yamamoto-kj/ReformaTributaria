@@ -66,7 +66,7 @@ Produção
 |  |  |  |  |  |  | - Regras de validação alteradas: B25-80, VB01-10, VB01-20. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | - Regras de validação removidas: UB16-10. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 1.00 |  |  |  |  | - Regra de validação incluída: NB01-30. |  |  |  |  |  |  |  |  |  |  | 01/02/2027 |  |  |  |  |  | 01/03/2027 |  |  |  |  |  |
-|  |  | 1.01 |  |  |  | - Alteração das datas de implantação em Homologação e Produção |  |  |  |  |  |  |  |  |  |  | Até 26/10/2026 |  |  |  |  |  |  | 16/11/2026 |  |  |  |  |
+|  |  | 1.01 |  |  |  | - Alteração das datas de implantação em Homologação e Produção |  |  |  |  |  |  |  |  |  |  | Até 26/10/2026 |  |  |  |  |  |  | ~~16/11/2026~~ |  |  |  |  |
 |  |  |  |  |  |  |  | (exceto RV NB01-30) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | - Retirado item “Composição do valor do produto com informações de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | IBS e CBS”. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -81,7 +81,7 @@ Produção
 
 |  | ~~03/11/2026~~ |  |
 | --- | --- | --- |
-|  | 16/11/2026 |  |
+|  | ~~16/11/2026~~ |  |
 
 |  | 1.01 |  |
 | --- | --- | --- |

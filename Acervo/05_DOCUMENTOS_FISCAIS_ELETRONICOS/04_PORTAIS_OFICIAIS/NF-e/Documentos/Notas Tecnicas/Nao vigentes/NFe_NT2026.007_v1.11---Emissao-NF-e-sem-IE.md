@@ -58,9 +58,9 @@ Histórico de Alterações / Cronograma
 | Versão |  |  | Histórico de atualizações |  | Implantação |  |  | Implantação |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | Teste |  |  | Produção |  |
-| 1.00 |  |  | - Criação e atualização campos e de Regras de Validação desta NT |  | 01/09/2026 |  |  | 03/11/2026 |  |
+| 1.00 |  |  | - Criação e atualização campos e de Regras de Validação desta NT |  | 01/09/2026 |  |  | ~~03/11/2026~~ |  |
 |  |  |  |  |  |  |  |  | 16/11/2026 |  |
-| 1.10 |  |  |  |  | ~~Até 05/10/2026~~ |  |  | 03/11/2026 |  |
+| 1.10 |  |  |  |  | ~~Até 05/10/2026~~ |  |  | ~~03/11/2026~~ |  |
 |  |  |  |  |  | Até 26/10/2026 |  |  | 16/11/2026 |  |
 |  | 1.11 |  |  |  | Até 26/10/2026 |  |  | 16/11/2026 |  |
 

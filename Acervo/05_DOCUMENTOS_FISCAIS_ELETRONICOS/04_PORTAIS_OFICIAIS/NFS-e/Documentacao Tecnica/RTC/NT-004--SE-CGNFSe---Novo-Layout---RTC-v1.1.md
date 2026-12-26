@@ -410,14 +410,14 @@ O Tomador/Adquirente pode ser também o próprio destinatário. O Destinatário 
 | ~~CAMINHO NO XML~~ | CAMPO | ELE | TIPO | OCOR. | TAM. | ~~DESCRIÇÃO~~ |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/ | adq | G | - | 0-1 | - | ~~Grupo de informações relativas ao Adquirente~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | CNPJ | CE | N | 1-1 | 14 | ~~Número da inscrição no Cadastro Nacional de Pessoa~~ ~~Jurídica (CNPJ) do adquirente de serviço~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | CPF | CE | N | 1-1 | 11 | ~~Número da inscrição no Cadastro de Pessoa Física~~ ~~(CPF) do adquirente do serviço~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | NIF | CE | C | 1-1 | 40 | ~~Número de identificação fiscal fornecido por órgão de~~ ~~administração tributária no exterior~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | cNaoNIF | CE | N | 1-1 | 1 | ~~Motivo para não informação do NIF:~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/~~ | CNPJ | CE | N | 1-1 | 14 | ~~Número da inscrição no Cadastro Nacional de Pessoa~~ ~~Jurídica (CNPJ) do adquirente de serviço~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/~~ | CPF | CE | N | 1-1 | 11 | ~~Número da inscrição no Cadastro de Pessoa Física~~ ~~(CPF) do adquirente do serviço~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/~~ | NIF | CE | C | 1-1 | 40 | ~~Número de identificação fiscal fornecido por órgão de~~ ~~administração tributária no exterior~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/~~ | cNaoNIF | CE | N | 1-1 | 1 | ~~Motivo para não informação do NIF:~~ |  |
 |  |  |  |  |  |  | ~~0 - Não informado na nota de origem;~~ |  |
 |  |  |  |  |  |  | ~~1 - Dispensado do NIF;~~ |  |
 |  |  |  |  |  |  | ~~2 - Não exigência do NIF;~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/ | CAEPF | E | N | 0-1 | 14 | ~~Número do Cadastro de Atividade Econômica da~~ ~~Pessoa Física (CAEPF) do adquirente do serviço.~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/~~ | CAEPF | E | N | 0-1 | 14 | ~~Número do Cadastro de Atividade Econômica da~~ ~~Pessoa Física (CAEPF) do adquirente do serviço.~~ |  |
 
 8
 
@@ -431,21 +431,21 @@ O Tomador/Adquirente pode ser também o próprio destinatário. O Destinatário 
 |  |  |  |  |  |  |  | ~~Grupo de informações do endereço do adquirente do~~ |  |
 |  |  |  |  |  |  |  | serviço. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | endNac | CG | - | 1-1 | - |  | ~~Grupo de informações do endereço nacional.~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/ | cMun | E | N | 1-1 | 7 |  | ~~Código do município do endereço do adquirente do~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/~~ | cMun | E | N | 1-1 | 7 |  | ~~Código do município do endereço do adquirente do~~ |  |
 |  |  |  |  |  |  |  | serviço. |  |
 |  |  |  |  |  |  |  | ~~(Tabela do IBGE)~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/ | CEP | E | C | 1-1 | 8 |  | ~~Código numérico do Endereçamento Postal nacional~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endNac/~~ | CEP | E | C | 1-1 | 8 |  | ~~Código numérico do Endereçamento Postal nacional~~ |  |
 |  |  |  |  |  |  |  | (CEP) |  |
 |  |  |  |  |  |  |  | do endereço do adquirente do serviço. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | endExt | CG | - | 1-1 | - |  | ~~Grupo de informações do endereço no exterior.~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | cPais | E | C | 1-1 | 2 |  | ~~Código do país do endereço do adquirente do~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | cPais | E | C | 1-1 | 2 |  | ~~Código do país do endereço do adquirente do~~ |  |
 |  |  |  |  |  |  |  | serviço. |  |
 |  |  |  |  |  |  |  | ~~(Tabela de Países ISO)~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | cEndPost | E | C | 1-1 | 1-11 |  | ~~Código alfanumérico do Endereçamento Postal no~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | cEndPost | E | C | 1-1 | 1-11 |  | ~~Código alfanumérico do Endereçamento Postal no~~ |  |
 |  |  |  |  |  |  |  | ~~exterior do adquirente do serviço.~~ |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | xCidade | E | C | 1-1 | 1-60 |  | ~~Nome da cidade no exterior do adquirente do~~ |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | xCidade | E | C | 1-1 | 1-60 |  | ~~Nome da cidade no exterior do adquirente do~~ |  |
 |  |  |  |  |  |  |  | serviço. |  |
-| NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/ | xEstProvReg | E | C | 1-1 | 1-60 |  |  |  |
+| ~~NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/endExt/~~ | xEstProvReg | E | C | 1-1 | 1-60 |  |  |  |
 |  |  |  |  |  |  |  | ~~Estado, província ou região da cidade no exterior do~~ |  |
 |  |  |  |  |  |  |  | adquirente do serviço. |  |
 | NFSe/infNFSe/DPS/infDPS/IBSCBS/adq/end/ | xLgr | E | C | 1-1 | 1- |  | Tipo e nome do logradouro do endereço do |  |

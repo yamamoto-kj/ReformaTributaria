@@ -324,7 +324,7 @@ Projeto Nota Fiscal Eletrônica NT 2019.001
 |  |  |  |  |  | ~~de DF-e.~~ |  |  |  |  |
 |  |  |  |  |  | ~~Observação 2: Tabela de código de benefício fiscal por UF~~ |  |  |  |  |
 |  |  |  |  |  | ~~publicada no Portal Nacional da NF-e~~ |  |  |  |  |
-| I05f-30 |  |  | 55/65 | Observações: Implementação a critério da UF | ~~Se informado código de benefício fiscal (tag: cBenef),~~ | Facult. | 934 | Rej. | ~~Rejeição: Não informado valor do ICMS desonerado ou~~ ~~o Motivo de desoneração [nItem: nnn]~~ |
+| I05f-30 |  |  | 55/65 | ~~Observações: Implementação a critério da UF~~ | ~~Se informado código de benefício fiscal (tag: cBenef),~~ | Facult. | 934 | Rej. | ~~Rejeição: Não informado valor do ICMS desonerado ou~~ ~~o Motivo de desoneração [nItem: nnn]~~ |
 |  |  |  |  |  | ~~obrigatório informar valor do ICMS desonerado (tag:~~ |  |  |  |  |
 |  |  |  |  |  | ~~vICMSDeson) e o motivo de desoneração (tag: motDesICMS)~~ |  |  |  |  |
 
@@ -333,7 +333,7 @@ Projeto Nota Fiscal Eletrônica NT 2019.001
 |  | Campo- |  | Modelo | Regra de Validação | Aplic. | Msg | Efeito | Descrição Erro |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Seq |  |  |  |  |  |  |  |
-| N07-10 |  |  | 55 | ~~Não informados campos de valores do CST 51~~ ~~(Diferimento):~~ ~~- modBC (id: N13), pRedBC (id: N14), vBC (id: N15),~~ ~~pICMS (id: N16), vICMSOp (id: N16a), pDif (id: N16b),~~ ~~vICMSDif (id: N16c), vICMS (id: N17)~~ Observações: Implementação a critério da UF | Facult. | 929 | Rej. | ~~Rejeição: Informado CST de diferimento sem as~~ ~~informações de diferimento [nItem: nnn]~~ |
+| N07-10 |  |  | 55 | ~~Não informados campos de valores do CST 51~~ ~~(Diferimento):~~ ~~- modBC (id: N13), pRedBC (id: N14), vBC (id: N15),~~ ~~pICMS (id: N16), vICMSOp (id: N16a), pDif (id: N16b),~~ ~~vICMSDif (id: N16c), vICMS (id: N17)~~ ~~Observações: Implementação a critério da UF~~ | Facult. | 929 | Rej. | ~~Rejeição: Informado CST de diferimento sem as~~ ~~informações de diferimento [nItem: nnn]~~ |
 
 11
 

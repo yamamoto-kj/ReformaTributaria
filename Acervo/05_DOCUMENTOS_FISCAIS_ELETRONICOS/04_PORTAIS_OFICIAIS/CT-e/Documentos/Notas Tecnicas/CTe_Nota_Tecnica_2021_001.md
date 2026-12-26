@@ -122,8 +122,8 @@ As seguintes regras de validação deixam de ser aplicadas, valendo o entendimen
 | Validações das Regras de Negócio CT-e |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | # | Regra de Validação | Crítica | Msg | Efeito |
-| G184 ~~Se Tipo de Emissão diferente de EPEC (tpEmis&lt;&gt;4):~~ Acessar BD CTE-Inutilização - Número do CT-e não deve estar inutilizado Obrig. 206 Rej. |  |  |  |  |
-| N107 Acessar BD CTE-Inutilização - Número do CT-e não deve estar inutilizado Obrig. 206 Rej. |  |  |  |  |
+| G184 ~~Se Tipo de Emissão diferente de EPEC (tpEmis&lt;&gt;4):~~ ~~Acessar BD CTE-Inutilização~~ ~~- Número do CT-e não deve estar inutilizado~~ Obrig. 206 Rej. |  |  |  |  |
+| N107 ~~Acessar BD CTE-Inutilização~~ ~~- Número do CT-e não deve estar inutilizado~~ Obrig. 206 Rej. |  |  |  |  |
 
 4 Alterações no Schema XML
 

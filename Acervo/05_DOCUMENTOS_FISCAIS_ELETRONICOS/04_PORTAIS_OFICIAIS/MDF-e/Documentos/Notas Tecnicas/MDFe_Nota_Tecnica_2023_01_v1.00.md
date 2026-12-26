@@ -100,7 +100,7 @@ encerramento
 
 K05 ~~Emitente deve estar habilitado na base de~~ ~~dados para emissão do MDFe~~ ~~Exceção: Esta regra não será aplicada quando~~ ~~a forma de emissão do MDFe (tpEmis) for~~ ~~Regime Especial da Nota Fiscal Fácil (3)~~ ~~Observação: Se evento gerado por PAA (grupo:~~ ~~infPAA) verificar se o CNPJ do emitente está em~~ ~~situação ativa no cadastro do CNPJ MEI da RFB~~
 
-Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
+Obrig. 203 Rej. ~~Rejeição: Emissor não habilitado para~~ emissão do MDFe
 
 3 Desativação da rejeição da Situação do Emitente no serviço de
 
@@ -108,7 +108,7 @@ consulta MDFe não encerrados
 
 H06 ~~Emitente não credenciado a emissão de MDFe~~ ~~Exceção: Esta regra não se aplica a CNPJ~~ ~~Emitente que possui vínculo ativo no cadastro de~~ ~~PAA da SVRS~~
 
-Obrig. 203 Rej. Rejeição: Emissor não habilitado para emissão do MDFe
+Obrig. 203 Rej. ~~Rejeição: Emissor não habilitado para~~ emissão do MDFe
 
 Página 5 / 6
 

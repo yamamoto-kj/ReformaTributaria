@@ -733,24 +733,24 @@ Projeto Nota Fiscal Eletrônica NT 2018.005
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 7ZD02-10 |  |  | 55/65 |  | CNPJ do responsável técnico diverge do cadastrado para o emitente |  |  |  |  |  |  |  |  | Facult. |  |  | 974 |  |  | Rej. |  | Rejeição: CNPJ do responsável técnico |  |  |  |
 |  |  |  |  |  |  | (UF/CNPJ). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | diverge do cadastrado |  |  |  |
-|  |  |  |  |  |  | Observação: Implementação a critério da UF para os estados que possuem |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | cadastro de responsável técnico, e em data futura nos ambientes de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | Sefaz-Virtual de Contingência (SVC) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | ~~Observação: Implementação a critério da UF para os estados que possuem~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ~~cadastro de responsável técnico, e em data futura nos ambientes de~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ~~Sefaz-Virtual de Contingência (SVC)~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Observação: Implementação futura |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 7ZD08-10 |  |  | 55/65 |  | Identificador do CSRT (tag: idCSRT) não cadastrado na SEFAZ. |  |  |  |  |  |  |  |  | Facult. |  |  | 976 |  |  | Rej. |  | Rejeição: Identificador do CSRT não |  |  |  |
-|  |  |  |  |  |  | Observação: Implementação a critério da UF para os estados que possuem |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | cadastrado na SEFAZ |  |  |  |
-|  |  |  |  |  |  |  | cadastro de responsável técnico, e em data futura nos ambientes de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | Sefaz-Virtual de Contingência (SVC) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | ~~Observação: Implementação a critério da UF para os estados que possuem~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | cadastrado na SEFAZ |  |  |  |
+|  |  |  |  |  |  |  | ~~cadastro de responsável técnico, e em data futura nos ambientes de~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ~~Sefaz-Virtual de Contingência (SVC)~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Observação: Implementação futura |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 7ZD08-20 |  |  | 55/65 |  | Identificador do CSRT (tag: idCSRT) revogado. |  |  |  |  |  |  |  |  | Facult. |  |  | 977 |  |  | Rej. |  | Rejeição: Identificador do CSRT revogado |  |  |  |
-|  |  |  |  |  |  | Observação: Implementação a critério da UF para os estados que possuem |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | cadastro de responsável técnico, e em data futura nos ambientes de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | Sefaz-Virtual de Contingência (SVC) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | ~~Observação: Implementação a critério da UF para os estados que possuem~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ~~cadastro de responsável técnico, e em data futura nos ambientes de~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ~~Sefaz-Virtual de Contingência (SVC)~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Observação: Implementação futura |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 7ZD09-10 |  |  | 55/65 |  | Hash do CSRT (tag: hashCSRT) diverge do calculado. |  |  |  |  |  |  |  |  | Facult. |  |  | 978 |  |  | Rej. |  | Rejeição: Hash do CSRT diverge do |  |  |  |
-|  |  |  |  |  |  | Observação: Implementação a critério da UF para os estados que possuem |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | calculado |  |  |  |
-|  |  |  |  |  |  |  | cadastro de responsável técnico, e em data futura nos ambientes de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | Sefaz-Virtual de Contingência (SVC) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | ~~Observação: Implementação a critério da UF para os estados que possuem~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | calculado |  |  |  |
+|  |  |  |  |  |  |  | ~~cadastro de responsável técnico, e em data futura nos ambientes de~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | ~~Sefaz-Virtual de Contingência (SVC)~~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | Observação: Implementação futura |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 5 Alteração do DANFE
