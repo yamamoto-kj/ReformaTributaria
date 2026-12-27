@@ -45,6 +45,7 @@ Posição em **24/12/2026**, com base no acervo deste repositório. Antes de usa
 | 31/12/2026 | Imóveis: data-base do redutor de ajuste; fim do prazo do CIB para Estados e demais Municípios | RCBS arts. 375 e 386 |
 | 31/12/2026 (será prorrogado para 28/02/2027) | Prazo para sanar inconsistências e permanecer no programa de conformidade (PNCT) 2026. A prorrogação está anunciada; falta o ato | AC 5; comunicado de 24/12 |
 | **01/01/2027** | **Destaque de CBS e IBS com as alíquotas reais (10,4% e 0,1%)**, como teste e sem recolhimento até 28/02; o Simples sem regime regular não precisa destacar | comunicado de 24/12; IT 2026.002 v2.00 |
+| 01/01/2027 | ICMS-ST: nas vendas de São Paulo para Alagoas e Mato Grosso do Sul, sai do acordo o CEST 21.051.01 (partes de fogões de cozinha) | Protocolo ICMS 156/2026 (Despacho 57) |
 
 ### 2023 a 2025: preparação
 
@@ -265,7 +266,7 @@ Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito p
 
 ### 06_CONFAZ (95 arquivos)
 
-Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à reforma. Os protocolos de substituição tributária não estão no acervo, salvo os que mudam em 2027 publicados pelos Despachos 57 e 60/2026
+Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à reforma. Os protocolos de substituição tributária não estão no acervo, salvo os publicados pelos Despachos 57 e 60/2026
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
@@ -319,7 +320,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1460 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1465 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -384,7 +385,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | diariooficial.saoluis.ma.gov.br | 1 | [link](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/13448/-Fbmxs-bX-PrYK3A5hLOEPbA8ftkvW6Z.pdf) |
 | dflegis.df.gov.br | 6 | [link](https://dflegis.df.gov.br/ato.php?p=decreto-18955-de-22-de-dezembro-de-1997) |
 | www.sinj.df.gov.br | 7 | [link](https://www.sinj.df.gov.br/sinj/Diario/f9e8f12c-41e2-3963-943a-1618b28b8d80/DODF%20221%2024-11-2025%20INTEGRA.pdf) |
-| diario.imprensaoficial.al.gov.br | 7 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
+| diario.imprensaoficial.al.gov.br | 11 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
 | diof.ro.gov.br | 2 | [link](https://diof.ro.gov.br/data/uploads/2026/11/DOE-25-11-2026.pdf) |
 | www.sefanet.pr.gov.br | 2 | [link](https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/116202602026.pdf) |
 | www.legislacao.pr.gov.br | 2 | [link](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibirImpressao&codAto=372761) |
@@ -405,7 +406,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | www.al.rn.leg.br | 2 | [link](https://www.al.rn.leg.br/storage/legislacao/2019/07/15/c090c4e0fbe64a9dec4f19456b6dcd4c.pdf) |
 | sapl.al.pb.leg.br | 1 | [link](https://sapl.al.pb.leg.br/media/sapl/public/materialegislativa/2026/154794/plo_8.171.pdf) |
 | assistenciasocial.se.gov.br | 1 | [link](https://assistenciasocial.se.gov.br/wp-content/uploads/2023/06/LEI-4731_2002-27_12_2002-LEI-DO-FUNCEP.pdf) |
-| sapl.al.al.leg.br | 1 | [link](https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3699/lei_no_9.776_de_22_de_dezembro_de_2025.pdf) |
+| sapl.al.al.leg.br | 2 | [link](https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3699/lei_no_9.776_de_22_de_dezembro_de_2025.pdf) |
 | imagens.seplag.ce.gov.br | 1 | [link](http://imagens.seplag.ce.gov.br/PDF/20191031/do20191031p01.pdf) |
 | sapl.al.rr.leg.br | 1 | [link](https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/2021/3857/lei_no_1608_de_30_de_dezembro_de_2021.pdf) |
 | al.to.leg.br | 1 | [link](https://al.to.leg.br/arquivo/56502) |
@@ -553,7 +554,7 @@ Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto fora
 
 ## Pendências conhecidas
 
-- 2368 de 2894 `.md` com URL têm original; faltam 526 (ver `status` no índice).
+- 2378 de 2899 `.md` com URL têm original; faltam 521 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) e do Maranhão (RICMS, Anexo 50) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso e o portal da SEFAZ-MA não mostrou o texto; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
