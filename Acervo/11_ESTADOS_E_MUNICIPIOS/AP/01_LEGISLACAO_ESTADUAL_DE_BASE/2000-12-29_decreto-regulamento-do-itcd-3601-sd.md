@@ -9,7 +9,9 @@ orgao: "SEFAZ-AP (SIGDoc)"
 ente: "Estado AP"
 fonte: "https://sigdoc.ap.gov.br/public/arquivo/5ccb597efcfe808fcddded7e/download"
 versao_texto: "texto consolidado da fonte oficial"
-situacao: "vigente"
+situacao: "revogado"
+aviso:
+  - "Revogado em 13/05/2025 pelo Decreto 5.541/2025, o regulamento novo do ITCMD, que está nesta pasta"
 palavras_chave:
   - legislacao tributaria estadual
   - estado ap

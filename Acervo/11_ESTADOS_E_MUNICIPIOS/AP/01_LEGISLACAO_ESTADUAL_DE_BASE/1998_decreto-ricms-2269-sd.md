@@ -10,6 +10,9 @@ ente: "Estado AP"
 fonte: "https://sigdoc.ap.gov.br/public/arquivo/35f6952d-3b86-4938-9976-4ac99906b297/download"
 versao_texto: "texto consolidado da fonte oficial até Atualizado 13.07.2021 (nome do arquivo); ultima alteradora listada: Decreto nº 1825 de 26 de maio de 2021"
 situacao: "alterado"
+aviso:
+  - "Este texto é de 13/07/2021. Faltam, entre outras, as mudanças dos Decretos 3.815/2022 (itens da substituição tributária), 5.888/2026 (prazo especial da substituição tributária) e 7.764/2026 (Ajustes SINIEF de 2024 a 2026), que estão nesta pasta"
+  - "A antecipação do ICMS na entrada sem substituição tributária ficava em decreto à parte, o 5.015/2015, revogado pelo Decreto 3.813/2022, que está nesta pasta"
 palavras_chave:
   - legislacao tributaria estadual
   - estado ap
@@ -19,6 +22,8 @@ palavras_chave:
 ---
 
 # Decreto (RICMS) nº 2269 (AP)
+
+> **Texto riscado sem marca.** O PDF original risca cerca de 144 mil palavras, em 600 das 1.016 páginas: é redação antiga ou revogada, que não vale. Aqui ela ainda aparece sem marca e parece vigente. Só o art. 19 do Anexo III (prazo do ICMS da substituição tributária) já está marcado. Antes de usar qualquer artigo, confira no PDF. Verificado em 27/12/2026.
 
 Nota: A citação das alterações não fazem parte do texto original servindo de base somente para consulta. ALTERAÇÕES: Decreto nº 3240 de 16.12.1999 Decreto nº 3448 de 31.12.1999 Decreto nº 3021 de 09.10.2000 Decreto nº 3602 de 29.12.2000 Decreto nº 0269 de 02.02.2001 Decreto nº 1573 de 08.06.2001 Decreto nº 1386 de 04 de abril de 2002 Decreto nº 6903 de 30 de dezembro de 2002 Decreto nº 7172 de 15 de outubro de 2003 Decreto nº 7897 de 29 de dezembro de 2003 Decreto nº 2293 de 16 de agosto de 2004 Decreto nº 3475 de 31 de dezembro de 2004 Decreto nº 0979 de 1º de fevereiro de 2005 Decreto nº 3057 de 17 de junho de 2005 Decreto nº 4054 de 31 de agosto de 2005 Decreto nº 0165 de 07 de fevereiro de 2006 Decreto nº 3412 de 20 de dezembro de 2006 Decreto nº 2436 de 01 de junho de 2007 (Republicado no DOE nº 4028 de 18.06.2007) Decreto nº 3678 de 11 de setembro de 2007 Decreto nº 3679 de 11 de setembro de 2007 Decreto nº 3970 de 01 de outubro de 2007 Decreto nº 4901 de 19 de dezembro de 2007 (Revogado pelo Decreto nº 5967 de 2011) Decreto nº 1027 de 10 de abril de 2008 (Republicado no DOE nº 4237 de 28.04.2008 Decreto nº 1451 de 15 de maio de 2008 Decreto nº 1517 de 29 de maio de 2008
 
@@ -17456,11 +17461,11 @@ II - ao sujeito passivo por substituição quando este não recolher, no todo ou
 
 **Art. 19.** O recolhimento do imposto devido por contribuinte que realize operações interestaduais e internas com mercadoria sujeitas à substituição tributária, não tratados no art. 17 deste Anexo, far-se-á nas seguintes formas:
 
-I - os contribuintes adimplentes com suas obrigações principal e acessórias, deverão recolher o imposto devido até o dia 10 (dez) do mês subsequente à entrada do bem e da mercadoria no Estado do Amapá; (Revogado pelo Decreto nº 4506 de 26 de novembro de 2018. (efeitos a partir de 02 de abril de 2019, Decreto nº 4961 de 2018)
+~~I - os contribuintes adimplentes com suas obrigações principal e acessórias, deverão recolher o imposto devido até o dia 10 (dez) do mês subsequente à entrada do bem e da mercadoria no Estado do Amapá;~~ (Revogado pelo Decreto nº 4506 de 26 de novembro de 2018. (efeitos a partir de 02 de abril de 2019, Decreto nº 4961 de 2018)
 
 “II – os contribuintes deverão recolher o imposto devido na entrada do bem e da mercadoria no Estado do Amapá;” (Nova Redação: Decreto nº 4506 de 26 de novembro de 2018. Efeitos a partir de 01 de janeiro de 2019) (efeitos a partir de 02 de abril de 2019)
 
-II - os contribuintes inadimplentes com suas obrigações principal e acessórias, deverão recolher o imposto devido na entrada do bem e da mercadoria no Estado do Amapá.
+~~II - os contribuintes inadimplentes com suas obrigações principal e acessórias, deverão recolher o imposto devido na entrada do bem e da mercadoria no Estado do Amapá.~~
 
 III – no caso de regime especial, a data do recolhimento será o estabelecido em Ato Declaratório.
 

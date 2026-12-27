@@ -10,6 +10,9 @@ ente: "Estado AP"
 fonte: "https://sigdoc.ap.gov.br/public/arquivo/d4fce266-e8ba-4540-a65d-940302f7d456/download"
 versao_texto: "texto consolidado da fonte oficial até CTE ATUALIZADA - LEIS 2740 E 2741 DE 2022 (cabecalho: alterada ate a Lei 2.741, de 02.07.2022)"
 situacao: "alterado"
+aviso:
+  - "Este texto para na Lei 2.741, de 02/07/2022. Faltam as mudanças das Leis 2.756 e 2.764/2022 e 2.955, 2.960 e 2.961/2023, que estão nesta pasta"
+  - "Já não valem os arts. 62 e 160 (Lei 3.150/2024, juros pela Selic desde 01/12/2024), 72 a 95 (Lei 3.149/2024, Código do ITCMD) e 96 a 110 (Lei 3.152/2024, Código do IPVA), estes dois desde 01/01/2025. As três leis estão nesta pasta"
 palavras_chave:
   - legislacao tributaria estadual
   - estado ap
@@ -19,6 +22,8 @@ palavras_chave:
 ---
 
 # Lei (Codigo Tributario Estadual) nº 0400, de 1997-12-22 (AP)
+
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF: 20 das 120 páginas.
 
 ESTADO DO AMAPÁ ASSEMBLEIA LEGISLATIVA Referente ao Projeto de Lei nº 0034/97 - GEA
 
@@ -458,7 +463,7 @@ d) Revogada. (Lei nº 1.949, de 29.10.2015)
 
 e) Revogada. (Lei nº 1.949, de 29.10.2015)
 
-f) 25% (vinte e cinco por cento) nas operações com petróleo e combustíveis líquidos ou gasosos, gás liquefeito de petróleo, óleo diesel e lubrificantes; (alterada pela Lei nº 1.949, de 29.10.2015)
+~~f) 25% (vinte e cinco por cento) nas operações com petróleo e combustíveis líquidos ou gasosos, gás liquefeito de petróleo, óleo diesel e lubrificantes; (alterada pela Lei nº 1.949, de 29.10.2015)~~
 
 f) 18% (dezoito por cento) nas operações com petróleo, combustíveis líquidos ou
 
@@ -470,7 +475,7 @@ h) 17% (dezessete por cento) para refrigerantes, classificados na posição 2202
 
 i) 18% (dezoito por cento) para as demais mercadorias e serviços; (alterada pela Lei nº 1.949, de 29.10.2015)
 
-j) 12% (doze por cento) nas operações com arroz; aves vivas, frescas, resfriadas e congeladas, classificadas nas posições 0207 da NBM/SH; café torrado e moído; açúcar de cana, classificado na posição 01701 a 01702, da NBM/SH; carnes frescas, resfriadas e congeladas, de origem bovina, bufalina, caprina, ovina e suína; carnes frescas, resfriadas e congeladas de animais silvestres amazônicos, criados em cativeiros; enchidos e semelhantes, classificados na posição 1601, NBM/SH; farinha de mandioca; leite em pó e in natura; margarina e creme vegetal; manteiga; óleos comestíveis; sabão em barra e em pó; sal comum; feijão; ovos; creme e escova dental; sabonete sólido; xampu e condicionador de cabelo, classificados nas posições 3305.10.00 e 3305.90.00, NBM/SH; desodorante antiperspirante, classificados na posição 3307.20, NBM/SH; papel higiênico; fósforo; palha de aço; pães, fubá de milho; alho; farinha de trigo; bolacha e biscoito classificados nas posições 1905.3 a 1905.90.20 da NBM/NCM; bolo, classificado na posição 1905.20.90, da NBM/SH; macarrão; sardinha e carne em lata; charque, vinagre, batata, gás liquefeito de petróleo – GLP até 13 kg, gás de cozinha derivado de gás natural – GLP/GN até 13 kg; ouro em estado bruto. (alterada pela Lei nº 0868, de 31.12.2004)
+~~j) 12% (doze por cento) nas operações com arroz; aves vivas, frescas, resfriadas e congeladas, classificadas nas posições 0207 da NBM/SH; café torrado e moído; açúcar de cana, classificado na posição 01701 a 01702, da NBM/SH; carnes frescas, resfriadas e congeladas, de origem bovina, bufalina, caprina, ovina e suína; carnes frescas, resfriadas e congeladas de animais silvestres amazônicos, criados em cativeiros; enchidos e semelhantes, classificados na posição 1601, NBM/SH; farinha de mandioca; leite em pó e in natura; margarina e creme vegetal; manteiga; óleos comestíveis; sabão em barra e em pó; sal comum; feijão; ovos; creme e escova dental; sabonete sólido; xampu e condicionador de cabelo, classificados nas posições 3305.10.00 e 3305.90.00, NBM/SH; desodorante antiperspirante, classificados na posição 3307.20, NBM/SH; papel higiênico; fósforo; palha de aço; pães, fubá de milho; alho; farinha de trigo; bolacha e biscoito classificados nas posições 1905.3 a 1905.90.20 da NBM/NCM; bolo, classificado na posição 1905.20.90, da NBM/SH; macarrão; sardinha e carne em lata; charque, vinagre, batata, gás liquefeito de petróleo – GLP até 13 kg, gás de cozinha derivado de gás natural – GLP/GN até 13 kg; ouro em estado bruto. (alterada pela Lei nº 0868, de 31.12.2004)~~
 
 j) 12% (doze por cento) nas operações com carne bovina frescas, refrigeradas ou congeladas, classificadas nas posições 0201 e 0202 da NCM/SH; manteiga, classificada na subposição 0405.10.00 da NCM/SH; creme dental, classificado na subposição 3306.10.00 da NCM/SH; escova dental, classificada na subposição 9603.21.00 da NCM/SH; sabonete sólido, classificado na subposição 3401.11 da NCM/SH; xampu e condicionador de cabelo, classificados nas subposições 3305.10.00 e 3305.90.00 da NCM/SH, excluídos os kits e cremes de pentear ou massagem ainda que sob outra denominação; desodorantes (desodorizantes) corporais e antiperspirantes líquidos, classificados na subposição 3307.20.10 da NCM/SH; papel higiênico, classificado na subposição 4818.10.00 da NCM/SH; sabão em pó, classificado nas subposições 3401.20.90 e 3402.20.00 da NCM/SH; fósforo, classificado na subposição 3605.00.00 da NCM/SH; palha de aço, classificada na subposição 7323.10.00 da NCM/SH; pães, classificados na subposição 1905.90.90 da NCM/SH; alho, classificado na subposição 0703.20.90 da NCM/SH; farinha de trigo, classificada na subposição 1101.00.10 da NCM/SH; bolo, classificado na subposição 1905.90.90 da NCM/SH; batata, classificada na subposição 0701.90.00 da NCM/SH; gás liquefeito de petróleo – GLP até 13 kg, classificado na subposição 2711.19.10 da NCM/SH; gás de cozinha derivado de gás natural – GLP/GN até 13 kg, classificado na subposição 2711.11.00 da NCM/SH. (redação dada pela Lei nº 2.326, de 09.04.2018)
 
@@ -509,24 +514,24 @@ k) 13 % (treze por cento) nas exportações de mercadorias e serviços de comuni
 |  | classificado na subposição 0210.20.00 da NCM/SH; vinagre, classificado na |  |  |  |
 |  | subposição 2209.00.00 da NCM/SH; e composto lácteo, classificado na subposição |  |  |  |
 |  | 1901.1010 da NCM/ SH. (Redação dada pela Lei n° 2.741, de 02.07.2022) |  |  |  |
-|  | l - As operações internas com os seguintes produtos que compõem a cesta básica, |  |  |  |
-|  | essenciais ao consumo popular ficam isentas de ICMS: arroz, classificado na |  |  |  |
-|  | subposição 1006 da NCM/SH, exceto para semeadura; carne de aves, classificada na |  |  |  |
-|  | posição 0207.1 NCM/SH; carne suína, classificada na posição 0203 da NCM/SH; café |  |  |  |
-|  | torrado e moído, classificado na subposição 0901.21.00 da NCM/SH; açúcar de cana |  |  |  |
-|  | de qualquer espécie ou embalagem, classificado nas subposições 1701.13.00, |  |  |  |
-|  | 1701.14.00 e 1701.99.00 da NCM/SH; carne em conserva, classificada na subposição |  |  |  |
-|  | 1602.50.00 da NCM/SH; salsicha, classificada na subposição 1601.00.00 da NCM/SH; |  |  |  |
-|  | mortadela, classificada na subposição 1601.00.00 da NCM/SH; linguiça, classificada |  |  |  |
-|  | na subposição 1601.00.00 da NCM/SH; farinha de mandioca, classificada na |  |  |  |
-|  | subposição 1106.20.00 da NCM/SH; tapioca e seus sucedâneos classificados na |  |  |  |
-|  | subposição 1903.00.00 da NCM/SH; leite em pó, classificado na posição 0402 da |  |  |  |
-|  | NCM/SH; margarina vegetal, creme vegetal e halvarina, classificados na subposição |  |  |  |
-|  | 1517.10.00 da NCM/SH; óleo comestível de soja, classificado na posição 1507.90.11 |  |  |  |
-|  | da NCM/SH; óleo comestível de algodão, classificado na posição 1512.29.10 da |  |  |  |
-|  | NCM/SH; ovos, classificados na posição 0407.2 da NCM/SH; sabão em barra, |  |  |  |
+|  | ~~l - As operações internas com os seguintes produtos que compõem a cesta básica,~~ |  |  |  |
+|  | ~~essenciais ao consumo popular ficam isentas de ICMS: arroz, classificado na~~ |  |  |  |
+|  | ~~subposição 1006 da NCM/SH, exceto para semeadura; carne de aves, classificada na~~ |  |  |  |
+|  | ~~posição 0207.1 NCM/SH; carne suína, classificada na posição 0203 da NCM/SH; café~~ |  |  |  |
+|  | ~~torrado e moído, classificado na subposição 0901.21.00 da NCM/SH; açúcar de cana~~ |  |  |  |
+|  | ~~de qualquer espécie ou embalagem, classificado nas subposições 1701.13.00,~~ |  |  |  |
+|  | ~~1701.14.00 e 1701.99.00 da NCM/SH; carne em conserva, classificada na subposição~~ |  |  |  |
+|  | ~~1602.50.00 da NCM/SH; salsicha, classificada na subposição 1601.00.00 da NCM/SH;~~ |  |  |  |
+|  | ~~mortadela, classificada na subposição 1601.00.00 da NCM/SH; linguiça, classificada~~ |  |  |  |
+|  | ~~na subposição 1601.00.00 da NCM/SH; farinha de mandioca, classificada na~~ |  |  |  |
+|  | ~~subposição 1106.20.00 da NCM/SH; tapioca e seus sucedâneos classificados na~~ |  |  |  |
+|  | ~~subposição 1903.00.00 da NCM/SH; leite em pó, classificado na posição 0402 da~~ |  |  |  |
+|  | ~~NCM/SH; margarina vegetal, creme vegetal e halvarina, classificados na subposição~~ |  |  |  |
+|  | ~~1517.10.00 da NCM/SH; óleo comestível de soja, classificado na posição 1507.90.11~~ |  |  |  |
+|  | ~~da NCM/SH; óleo comestível de algodão, classificado na posição 1512.29.10 da~~ |  |  |  |
+|  | ~~NCM/SH; ovos, classificados na posição 0407.2 da NCM/SH; sabão em barra,~~ |  |  |  |
 
-classificado na subposição 3401.19.00 da NCM/SH; sal de mesa, classificado na subposição 2501.00 da NCM/SH; feijão, classificado na subposição 0713.3 da NCM/SH, exceto para semeadura; fubá de milho, classificado na subposição 1102.20.00 da NCM/SH; biscoitos e bolachas, dos tipos "cream cracker", "água e sal", "maisena", "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, classificados na subposição 1905.31.00 da NCM/SH; macarrão e massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, classificadas na posição 1902.1 da NCM/SH; sardinha em conserva, classificada nas subposições 1604.13.10 e 1604.20.30 da NCM/SH; charque, classificado na subposição 0210.20.00 da NCM/SH; vinagre, classificado na subposição 2209.00.00 da NCM/SH; e composto lácteo, classificado na subposição 1901.1010 da NCM/SH. (incluída pela Lei nº 2.326, de 09.04.2018)
+~~classificado na subposição 3401.19.00 da NCM/SH; sal de mesa, classificado na subposição 2501.00 da NCM/SH; feijão, classificado na subposição 0713.3 da NCM/SH, exceto para semeadura; fubá de milho, classificado na subposição 1102.20.00 da NCM/SH; biscoitos e bolachas, dos tipos "cream cracker", "água e sal", "maisena", "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, classificados na subposição 1905.31.00 da NCM/SH; macarrão e massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, classificadas na posição 1902.1 da NCM/SH; sardinha em conserva, classificada nas subposições 1604.13.10 e 1604.20.30 da NCM/SH; charque, classificado na subposição 0210.20.00 da NCM/SH; vinagre, classificado na subposição 2209.00.00 da NCM/SH; e composto lácteo, classificado na subposição 1901.1010 da NCM/SH. (incluída pela Lei nº 2.326, de 09.04.2018)~~
 
 m) 17% (dezessete por cento) nas operações com óleo diesel e lubrificantes. (Acrescentado pela Lei n° 2.740, de 02.07.2022)
 
@@ -542,7 +547,7 @@ IV - da arrematação de mercadoria ou bem apreendido;
 
 V - da importação do exterior de produtos sem os benefícios fiscais previstos na Lei Federal nº 8.387/91. (alterado pela Lei nº 0775, de 30.09.2003)
 
-**§ 2º** Os produtos constantes das alíneas “b” e “j” do inciso III deste artigo poderão ter suas bases de cálculos reduzidas em até 58,80% (cinquenta e oito inteiros e oitenta centésimos por cento), conforme dispuser a legislação. (alterado pela Lei nº 1070, de 21.05.2007)
+~~**§ 2º** Os produtos constantes das alíneas “b” e “j” do inciso III deste artigo poderão ter suas bases de cálculos reduzidas em até 58,80% (cinquenta e oito inteiros e oitenta centésimos por cento), conforme dispuser a legislação. (alterado pela Lei nº 1070, de 21.05.2007)~~
 
 **§ 2º** Os produtos constantes da alínea “j” do inciso III deste artigo poderão ter sua base de cálculo reduzida em até 58,80% (cinquenta e oito inteiros e oitenta centésimos por cento), conforme dispuser a legislação. (redação dada pela Lei nº 2.326, de 09.04.2018)
 
@@ -1614,9 +1619,9 @@ LIVRO SEGUNDO TITULO I DOS REGIMES FISCAIS ESPECIAIS CAPITULO I DA IMPORTAÇÃO 
 
 SEÇÃO I DA INCIDÊNCIA
 
-**Art. 133.** O Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS incide na operação de importação de produtos estrangeiros destinados à comercialização, beneficiamento, industrialização ou consumo, inclusive por pessoa física.
+~~**Art. 133.** O Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS incide na operação de importação de produtos estrangeiros destinados à comercialização, beneficiamento, industrialização ou consumo, inclusive por pessoa física.~~
 
-**Parágrafo único.** O ICMS devido na posterior saída do produto importado será exigido na forma de antecipação.
+~~**Parágrafo único.** O ICMS devido na posterior saída do produto importado será exigido na forma de antecipação.~~
 
 **Art. 133.** O Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS incide na operação de importação de produtos diretamente do exterior, destinados à comercialização, beneficiamento, industrialização ou consumo, inclusive por pessoa física. (redação dada pela Lei nº 2217, de 23.08.2017)
 
@@ -1644,7 +1649,7 @@ III - recebimento, pelo destinatário, de serviço prestado no exterior. (acresc
 
 SEÇÃO IV DO CRÉDITO PRESUMIDO
 
-**Art. 137.** Fica concedido crédito fiscal presumido, igual ao montante que teria sido pago na origem em outras Unidades da Federação, às mercadorias, na forma de produtos industrializados, entrados na zona da Área de Livre Comércio de Macapá e Santana — ALCMS, desde que se destinem à comercialização. (NR) (alterado pela Lei nº 0602, de 30.04.2001)
+~~**Art. 137.** Fica concedido crédito fiscal presumido, igual ao montante que teria sido pago na origem em outras Unidades da Federação, às mercadorias, na forma de produtos industrializados, entrados na zona da Área de Livre Comércio de Macapá e Santana — ALCMS, desde que se destinem à comercialização. (NR) (alterado pela Lei nº 0602, de 30.04.2001)~~
 
 **Art. 137.** Fica concedido crédito fiscal presumido do ICMS, igual ao montante que teria sido pago na origem em outras Unidades da Federação, às mercadorias que se destinem à comercialização ou industrialização, na forma de produtos industrializados na Área de Livre Comércio de Macapá e Santana. (redação dada pela Lei nº 2217, de 23.08.2017)
 
@@ -1664,7 +1669,7 @@ I – a operação subsequente for beneficiada por isenção ou não tributada; 
 
 II – a operação subsequente for beneficiada com redução de base de cálculo, hipótese em que o estorno será proporcional à redução. (incluído pela Lei nº 2217, de 23.08.2017)
 
-**§ 5º** Não se exigirá o estorno de que trata o parágrafo anterior, quanto ao produto adquirido com alíquota interestadual de 7% (sete por cento) ou 4% (quatro por cento). (incluído pela Lei nº 2217, de 23.08.2017) VETADO
+~~**§ 5º** Não se exigirá o estorno de que trata o parágrafo anterior, quanto ao produto adquirido com alíquota interestadual de 7% (sete por cento) ou 4% (quatro por cento). (incluído pela Lei nº 2217, de 23.08.2017)~~ VETADO
 
 **§ 6º** Não se aplica o disposto no caput deste artigo, aos produtos industrializados destinados a consumo ou à integração no ativo fixo ou imobilizado, exceto quanto à matéria prima, insumo e ativo fixo destinado à indústria. (incluído pela Lei nº 2217, de 23.08.2017)
 
@@ -1684,7 +1689,7 @@ SEÇÃO V DA BASE DE CÁLCULO
 
 **Art. 138.** A base de cálculo do imposto é:
 
-I - na entrada de mercadoria e de bem importado do exterior, com benefícios da Lei n.º 8.387, de 30 de dezembro de 1991 e legislação complementar, ainda que destinado a uso, consumo ou ativo fixo do importador, o valor constante do documento de importação, convertido em moeda corrente pela mesma taxa cambial utilizada para o cálculo do imposto de importação, sem qualquer acréscimo ou devolução posterior, em caso de variação da taxa até o efetivo pagamento, acrescido das seguintes parcelas:
+~~I - na entrada de mercadoria e de bem importado do exterior, com benefícios da Lei n.º 8.387, de 30 de dezembro de 1991 e legislação complementar, ainda que destinado a uso, consumo ou ativo fixo do importador, o valor constante do documento de importação, convertido em moeda corrente pela mesma taxa cambial utilizada para o cálculo do imposto de importação, sem qualquer acréscimo ou devolução posterior, em caso de variação da taxa até o efetivo pagamento, acrescido das seguintes parcelas:~~
 
 I - na entrada de mercadoria e de bem importado do exterior, com benefícios da Lei nº 8.387, de 30 de dezembro de 1991 e legislação complementar, ainda que destinado a uso, consumo ou ativo fixo do importador, o valor constante do documento de importação, convertido em moeda corrente pela mesma taxa cambial utilizada para o cálculo do imposto de importação, sem qualquer acréscimo ou devolução posterior, em caso de variação da taxa até o efetivo pagamento, acrescido das despesas relativas a frete, seguro e das seguintes parcelas: (redação dada pela Lei nº 2217, de 23.08.2017)
 
@@ -1700,7 +1705,7 @@ e) o montante do próprio imposto. (incluída pela Lei nº 2217, de 23.08.2017)
 
 III - Na hipótese do inciso II do Art. 135, o valor da operação acrescido dos impostos de importação e sobre produtos industrializados e de todas as despesas cobradas ou debitadas ao adquirente.
 
-**Art. 139.** Em relação ao imposto a ser pago por antecipação o valor da base de cálculo encontrado nos termos do artigo anterior será acrescido do frete e dos seguintes percentuais: (alterado pela Lei nº 0775, de 30.09.2003)
+~~**Art. 139.** Em relação ao imposto a ser pago por antecipação o valor da base de cálculo encontrado nos termos do artigo anterior será acrescido do frete e dos seguintes percentuais: (alterado pela Lei nº 0775, de 30.09.2003)~~
 
 **Art. 139.** Em relação ao imposto a ser pago por antecipação o valor da base de cálculo encontrado nos termos do artigo anterior, será acrescido dos seguintes percentuais: (redação dada pela Lei nº 2217, de 23.08.2017)
 
@@ -1708,11 +1713,11 @@ a) de 50% (cinquenta por cento) para armas e munições; joias e outros produtos
 
 b) 140% (cento e quarenta por cento) para cerveja de malte, classificadas na posição 2203 da Nomenclatura Brasileira de Mercadorias – Sistema Harmonizado (NBM/SH) e refrigerantes, classificados na posição 2202 da Nomenclatura Brasileira de Mercadorias – Sistema Harmonizado (NBM/SH); e chope; (alterada pela Lei nº 0775, de 30.09.2003)
 
-c) 30% (trinta por cento) para os produtos de perfumaria ou de toucador preparados e preparações cosméticas, classificados nas posições 3301 a 3305 e 3307 da Nomenclatura Brasileira de Mercadorias – Sistema Harmonizado (NBM/SH); (acrescentada pela Lei nº 0493, de 21.12.1999 e alterada pela Lei nº 0775, de 30.09.2003)
+~~c) 30% (trinta por cento) para os produtos de perfumaria ou de toucador preparados e preparações cosméticas, classificados nas posições 3301 a 3305 e 3307 da Nomenclatura Brasileira de Mercadorias – Sistema Harmonizado (NBM/SH); (acrescentada pela Lei nº 0493, de 21.12.1999 e alterada pela Lei nº 0775, de 30.09.2003)~~
 
 c) 30% (trinta por cento) para os produtos de perfumaria ou de toucador, preparados e preparações cosméticas, classificados nas posições 3301 e 3302 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado (NBM/SH); (redação dada pela Lei nº 2217, de 23.08.2017)
 
-d) petróleo e combustível líquido ou gasoso, óleo diesel e lubrificante e outros produtos sujeitos ao Regime de Substituição Tributária, conforme anexo único da Lei nº 0400 de 22 de dezembro de 1997, terão sua margem de valor agregado estabelecido, conforme Convênios ou Protocolos firmados na forma da Lei Complementar nº 24/75, cujo percentual do valor agregado será fixado por Decreto do Poder Executivo; (acrescentada pela Lei nº 0493, de 21.12.1999 e alterada pela Lei nº 0775, de 30.09.2003)
+~~d) petróleo e combustível líquido ou gasoso, óleo diesel e lubrificante e outros produtos sujeitos ao Regime de Substituição Tributária, conforme anexo único da Lei nº 0400 de 22 de dezembro de 1997, terão sua margem de valor agregado estabelecido, conforme Convênios ou Protocolos firmados na forma da Lei Complementar nº 24/75, cujo percentual do valor agregado será fixado por Decreto do Poder Executivo; (acrescentada pela Lei nº 0493, de 21.12.1999 e alterada pela Lei nº 0775, de 30.09.2003)~~
 
 d) petróleo e combustível líquido ou gasoso, óleo diesel e lubrificante e outros produtos sujeitos ao Regime de Substituição Tributária terão sua margem de valor
 
@@ -1734,19 +1739,19 @@ SEÇÃO VI DA FORMA E PRAZO DE PAGAMENTO
 
 SEÇÃO VII DA ALÍQUOTA
 
-**Art. 142.** Nas operações de importação diretamente do exterior de bens e mercadorias, as alíquotas a serem aplicadas são aquelas previstas no art. 37, desta Lei. (alterado pela Lei nº 1.949, de 29.10.2015)
+~~**Art. 142.** Nas operações de importação diretamente do exterior de bens e mercadorias, as alíquotas a serem aplicadas são aquelas previstas no art. 37, desta Lei. (alterado pela Lei nº 1.949, de 29.10.2015)~~
 
-a) Revogada. (Lei nº 1.949, de 29.10.2015)
+~~a) Revogada. (Lei nº 1.949, de 29.10.2015)~~
 
-b) Revogada. (Lei nº 1.949, de 29.10.2015)
+~~b) Revogada. (Lei nº 1.949, de 29.10.2015)~~
 
-c) Revogada. (Lei nº 1.949, de 29.10.2015)
+~~c) Revogada. (Lei nº 1.949, de 29.10.2015)~~
 
-d) 12% (doze por cento) para as demais mercadorias e serviços. (alterada pela Lei nº 0775, de 30.09.2003)
+~~d) 12% (doze por cento) para as demais mercadorias e serviços. (alterada pela Lei nº 0775, de 30.09.2003)~~
 
 **Art. 142.** Nas operações de importação diretamente do exterior de bens e
 
-mercadorias, que entrarem com os benefícios da área de livre comércio de Macapá e Santana, as alíquotas são as seguintes: (alterado pela Lei nº 1.974, de 31.12.2015) a) 25% (vinte e cinco por cento) para joias e ouro, produtos de joalherias; fogos de artifícios, peleterias; artigo de antiquário, aviões de uso não comercial, asas-deltas e ultraleves, suas peças e acessórios; (alterado pela Lei nº 1.974, de 31.12.2015) b) 17% (dezessete por cento para refrigerante, classificados na posição 2202 da nomenclatura Comum do MERCOSUL (NCM) e perfumarias nas posições 3301 a 3305 e 3307 da Nomenclatura Comum do MERCOSUL (NCM) e; (alterado pela Lei nº 1.974, de 31.12.2015)
+mercadorias, que entrarem com os benefícios da área de livre comércio de Macapá e Santana, as alíquotas são as seguintes: (alterado pela Lei nº 1.974, de 31.12.2015) a) 25% (vinte e cinco por cento) para joias e ouro, produtos de joalherias; fogos de artifícios, peleterias; artigo de antiquário, aviões de uso não comercial, asas-deltas e ultraleves, suas peças e acessórios; (alterado pela Lei nº 1.974, de 31.12.2015) ~~b) 17% (dezessete por cento para refrigerante, classificados na posição 2202 da nomenclatura Comum do MERCOSUL (NCM) e perfumarias nas posições 3301 a 3305 e 3307 da Nomenclatura Comum do MERCOSUL (NCM) e; (alterado pela Lei nº 1.974, de 31.12.2015)~~
 
 b) 17% (dezessete por cento) para refrigerante, classificado na posição 2202 da Nomenclatura Comum do Mercosul (NCM) e os produtos de perfumaria ou de toucador, preparados e preparações cosméticas, classificados nas posições 3301 a 3302 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado (NBM/SH); (redação dada pela Lei nº 2217, de 23.08.2017) c) 12% (doze por cento) para as demais mercadorias e serviços. (alterado pela Lei nº 1.974, de 31.12.2015)
 
@@ -1908,9 +1913,9 @@ III - a restituição do ICMS, quando cobrado sob a modalidade de substituição
 
 IV - o direito a restituição de que trata este artigo se aplica também na hipótese de imposto pago por antecipação. (acrescentado pela Lei nº 0493, de 21.12.1999)
 
-**Art. 146-C.** O Poder Executivo poderá a qualquer momento, suspender a aplicação do Regime de Substituição Tributária em razão do descredenciamento do sujeito passivo por substituição, verificado por motivo de inadimplência em relação ao imposto retido e não recolhido nos prazos regulamentares. (acrescentado pela Lei nº 0493, de 21.12.1999) (revogado pela Lei nº 2.352, de 21.06.2018)
+~~**Art. 146-C.** O Poder Executivo poderá a qualquer momento, suspender a aplicação do Regime de Substituição Tributária em razão do descredenciamento do sujeito passivo por substituição, verificado por motivo de inadimplência em relação ao imposto retido e não recolhido nos prazos regulamentares. (acrescentado pela Lei nº 0493, de 21.12.1999)~~ (revogado pela Lei nº 2.352, de 21.06.2018)
 
-**Parágrafo único.** A responsabilidade pelo pagamento do imposto, a partir das operações ou prestações subsequentes ao descredenciamento, ficará transferida para o adquirente da mercadoria ou prestador de serviço conforme se dispuser em regulamento. (acrescentado pela Lei nº 0493, de 21.12.1999) (revogado pela Lei nº 2.352, de 21.06.2018)
+~~**Parágrafo único.** A responsabilidade pelo pagamento do imposto, a partir das operações ou prestações subsequentes ao descredenciamento, ficará transferida para o adquirente da mercadoria ou prestador de serviço conforme se dispuser em regulamento. (acrescentado pela Lei nº 0493, de 21.12.1999)~~ (revogado pela Lei nº 2.352, de 21.06.2018)
 
 **Art. 146-D.** As mercadorias sujeitas ao regime de substituição tributária são aquelas dispostas no anexo único desta Lei, podendo o Poder Executivo assinar protocolos com outras Unidades da Federação, com outras mercadorias não previstas. (acrescentado pela Lei nº 0493, de 21.12.1999)
 
@@ -1922,7 +1927,7 @@ DA ADMINISTRAÇÃO TRIBUTÁRIA
 
 CAPÍTULO I DA FISCALIZAÇÃO
 
-**Art. 147.** A fiscalização tributária compete à Secretaria de Estado da Fazenda, por meio dos órgãos próprios e, supletivamente, aos servidores concursados, ocupantes dos cargos de Auditor Fiscal da Fazenda Estadual, Fiscais de Tributos Auxiliares da Fazenda Estadual, Fiscais de Tributos e Auxiliares de Fiscais do ex-Território Federal do Amapá à disposição do Estado, mediante Mandado de Procedimento Fiscal, às demais autoridades judiciais, políticas e administrativas expressamente nomeadas em lei. (alterado pela Lei nº 0775, de 30.09.2003)
+~~**Art. 147.** A fiscalização tributária compete à Secretaria de Estado da Fazenda, por meio dos órgãos próprios e, supletivamente, aos servidores concursados, ocupantes dos cargos de Auditor Fiscal da Fazenda Estadual, Fiscais de Tributos Auxiliares da Fazenda Estadual, Fiscais de Tributos e Auxiliares de Fiscais do ex-Território Federal do Amapá à disposição do Estado, mediante Mandado de Procedimento Fiscal, às demais autoridades judiciais, políticas e administrativas expressamente nomeadas em lei. (alterado pela Lei nº 0775, de 30.09.2003)~~
 
 **Art. 147.** A fiscalização tributária compete à Secretaria de Estado da Fazenda, por meio dos órgãos próprios e, supletivamente, aos servidores concursados, ocupantes dos cargos de Auditor da Receita Estadual, Fiscal da Receita Estadual, Fiscal e Auxiliar de Fiscal do ex-Território Federal do Amapá à disposição do Estado. (redação dada pela Lei nº 2.352, de 21.06.2018)
 
@@ -2094,7 +2099,7 @@ IV - em relação ao qual o sujeito passivo houver formulado consulta nos termos
 
 **Art. 157-B.** Poderá, ainda, ser fornecida certidão positiva de tributos estaduais, que consistirá, exclusivamente, do demonstrativo das pendências do sujeito passivo, relativas a débitos e irregularidades quanto à apresentação de declarações e dados cadastrais. (AC) (acrescentado pela Lei nº 0775, de 30.09.2003)
 
-**Art. 157-C.** A Secretaria de Estado da Fazenda disponibilizará, por meio da Internet, a certidão negativa de débitos, que substituirá, para todos os fins, a certidão expedida em suas unidades. (AC) (acrescentado pela Lei nº 0775, de 30.09.2003)
+~~**Art. 157-C.** A Secretaria de Estado da Fazenda disponibilizará, por meio da Internet, a certidão negativa de débitos, que substituirá, para todos os fins, a certidão expedida em suas unidades. (AC) (acrescentado pela Lei nº 0775, de 30.09.2003)~~
 
 **Art. 157-C.** A Secretaria de Estado da Fazenda disponibilizará, por meio da Internet, a Certidão Negativa de Débitos de Tributos Estaduais e Certidão Positiva de Débitos de Tributos Estaduais, com Efeitos de Negativa. (redação dada pela Lei nº 2.352, de 21.06.2018)
 
@@ -2438,7 +2443,7 @@ III - os juros de mora, seja qual for o motivo determinante da inadimplência, s
 
 **§ 10** Não se procederá, relativamente às penalidades, contra servidor ou contribuinte que tenha agido ou pago tributo de acordo com interpretação fiscal constante de decisão de qualquer instância administrativa, mesmo que posteriormente venha a ser modificada essa interpretação. (alterado pela Lei nº 0493, de 21.12.1999)
 
-**§ 11** As multas previstas nesta Lei serão exigidas mediante notificação ou auto de infração juntamente com o imposto, quando devido, e impostas pela autoridade fiscal, sem prejuízo das sanções administrativas e criminais cabíveis. (alterado pela Lei nº 0493, de 21.12.1999)
+~~**§ 11** As multas previstas nesta Lei serão exigidas mediante notificação ou auto de infração juntamente com o imposto, quando devido, e impostas pela autoridade fiscal, sem prejuízo das sanções administrativas e criminais cabíveis. (alterado pela Lei nº 0493, de 21.12.1999)~~
 
 **§ 11** As multas previstas nesta Lei serão exigidas mediante auto de infração modelo completo ou simplificado juntamente com o imposto, quando devido, e impostas pela autoridade fiscal, sem prejuízo das sanções administrativas e criminais cabíveis. (redação dada pela Lei nº 2.352, de 21.06.2018)
 
@@ -2760,7 +2765,7 @@ II - a apreensão de mercadorias, documentos ou livros;
 
 **§ 2º** O Termo de Encerramento de Fiscalização não gera efeitos de homologação ou quitação do tributo fiscalizado.
 
-**Art. 181.** A constituição do crédito tributário se dará através da lavratura de auto de infração e notificação de lançamento, exceto aos créditos constituídos através de declaração apresentada pelo próprio contribuinte que importe em confissão de dívida tributária. (alterado pela Lei nº 1776, de 24.10.2013)
+~~**Art. 181.** A constituição do crédito tributário se dará através da lavratura de auto de infração e notificação de lançamento, exceto aos créditos constituídos através de declaração apresentada pelo próprio contribuinte que importe em confissão de dívida tributária. (alterado pela Lei nº 1776, de 24.10.2013)~~
 
 **Art. 181.** A constituição do crédito tributário se dará através da lavratura de auto de infração, exceto aos créditos constituídos através de declaração apresentada pelo próprio contribuinte que importe em confissão de dívida tributária. (redação dada pela Lei nº 2.352, de 21.06.2018)
 
@@ -2768,7 +2773,7 @@ II - a apreensão de mercadorias, documentos ou livros;
 
 **§ 2º** A formalização da exigência, nos termos do parágrafo anterior, previne a jurisdição e promove a competência da autoridade que dela primeiro conhecer.
 
-**§ 3º** A entrega de declaração pelo contribuinte reconhecendo débito fiscal constitui o crédito tributário. (acrescentado pela Lei nº 1776, de 24.10.2013)
+~~**§ 3º** A entrega de declaração pelo contribuinte reconhecendo débito fiscal constitui o crédito tributário. (acrescentado pela Lei nº 1776, de 24.10.2013)~~
 
 **§ 3º** A entrega de declaração pelo contribuinte, reconhece e constitui o crédito tributário. (redação dada pela Lei nº 2.352, de 21.06.2018)
 
@@ -2796,19 +2801,19 @@ VI - a assinatura do autuante e a indicação de seu cargo ou função e o núme
 
 **§ 2°** Prescinde de assinatura da autoridade fiscal o auto de infração simplificado emitido por processo eletrônico. (incluído pela Lei nº 2.352, de 21.06.2018)
 
-**Art. 183.** A notificação de lançamento será expedida pelo órgão que administra o tributo e conterá obrigatoriamente:
+~~**Art. 183.** A notificação de lançamento será expedida pelo órgão que administra o tributo e conterá obrigatoriamente:~~
 
 **Art. 183.** A Notificação de Lançamento será expedida para: (redação dada pela Lei nº 2.352, de 21.06.2018)
 
-I - a qualificação do notificado;
+~~I - a qualificação do notificado;~~
 
 I - cobrança de tributo declarado e não pago no vencimento, conforme dispõe o § 3º do art. 181; (redação dada pela Lei nº 2.352, de 21.06.2018)
 
-II - o valor do crédito tributário e o prazo para recolhimento ou impugnação; (alterado pela Lei nº 0493, de 21.12.1999)
+~~II - o valor do crédito tributário e o prazo para recolhimento ou impugnação; (alterado pela Lei nº 0493, de 21.12.1999)~~
 
 II - cobrança do saldo de parcelamento denunciado; (redação dada pela Lei nº 2.352, de 21.06.2018)
 
-III - a disposição legal infringida, se for o caso;
+~~III - a disposição legal infringida, se for o caso;~~
 
 III - cobrança de débito confessado espontaneamente; (redação dada pela Lei nº 2.352, de 21.06.2018)
 
@@ -2888,9 +2893,9 @@ CAPÍTULO V DA INTIMAÇÃO
 
 **Art. 195.** Far-se-á a intimação:
 
-I – pelo servidor que der início ao processo fiscal, ou por agente do órgão preparador, provada com assinatura do sujeito passivo, seu mandatário ou preposto, ou no caso de recusa, por declaração escrita de quem o intimar; (Original Lei nº 0400 de 22 de dezembro de 1997)
+~~I – pelo servidor que der início ao processo fiscal, ou por agente do órgão preparador, provada com assinatura do sujeito passivo, seu mandatário ou preposto, ou no caso de recusa, por declaração escrita de quem o intimar;~~ (Original Lei nº 0400 de 22 de dezembro de 1997)
 
-I - pessoal, pelo autor do procedimento, ou por agente do órgão preparador, na repartição, ou fora dela, provada com assinatura do sujeito passivo, seu mandatário ou preposto ou, no caso de recusa, por declaração escrita de quem o intimar; (alterado pela Lei nº 0493, de 21.12.1999)
+~~I - pessoal, pelo autor do procedimento, ou por agente do órgão preparador, na repartição, ou fora dela, provada com assinatura do sujeito passivo, seu mandatário ou preposto ou, no caso de recusa, por declaração escrita de quem o intimar; (alterado pela Lei nº 0493, de 21.12.1999)~~
 
 I – pessoal, pelo autor do procedimento, ou por agente do órgão preparador, na repartição, ou fora dela, provada; (redação dada pela Lei nº 2.352, de 21.06.2018)
 
@@ -2958,7 +2963,7 @@ CAPÍTULO VII DO JULGAMENTO EM PRIMEIRA INSTÂNCIA
 
 **Art. 205.** Da decisão caberá recurso voluntário ao CERF, total ou parcial, com efeito suspensivo, dentro de 30 (trinta) dias seguidos à ciência da decisão.
 
-**Art. 206.** Das decisões de primeira instância, contrárias, no todo ou em parte, à Fazenda Estadual, inclusive por desclassificação da infração, será interposto recurso de oficio, com efeito suspensivo, sempre que o valor do crédito tributário em litígio exceder o valor de 2.000 (duas mil) Unidade Fiscal de Referência – UFIR, vigente na data do lançamento do crédito tributário.
+~~**Art. 206.** Das decisões de primeira instância, contrárias, no todo ou em parte, à Fazenda Estadual, inclusive por desclassificação da infração, será interposto recurso de oficio, com efeito suspensivo, sempre que o valor do crédito tributário em litígio exceder o valor de 2.000 (duas mil) Unidade Fiscal de Referência – UFIR, vigente na data do lançamento do crédito tributário.~~
 
 **Art. 206.** Das decisões de primeira instância, contrárias, no todo ou em parte, à Fazenda Estadual, inclusive por desclassificação da infração, será interposto recurso de ofício, com efeito suspensivo, sempre que o valor do crédito tributário em litígio exceder o valor de 5.000 (cinco mil) Unidade Padrão Fiscal – UPF, vigente na data do lançamento do crédito tributário. (redação dada pela Lei nº 2.352, de 21.06.2018)
 
@@ -2984,11 +2989,11 @@ CAPÍTULO VIII DO JULGAMENTO DE SEGUNDA INSTÂNCIA
 
 **Art. 208.** Compete ao Conselho Estadual de Recursos Fiscais o julgamento dos processos administrativos fiscais em segunda instância, conforme dispuser seu Regimento Interno.
 
-**Art. 209.** O CERF será composto de até 7 (sete) membros efetivos, denominados conselheiros, sendo um presidente, com 4 (quatro) representantes da Fazenda Estadual e 3 (três) representantes dos contribuintes, todos nomeados pelo Governador do Estado, juntamente com seus respectivos suplentes, para mandato de 2 (dois) anos, podendo ser reconduzidos.
+~~**Art. 209.** O CERF será composto de até 7 (sete) membros efetivos, denominados conselheiros, sendo um presidente, com 4 (quatro) representantes da Fazenda Estadual e 3 (três) representantes dos contribuintes, todos nomeados pelo Governador do Estado, juntamente com seus respectivos suplentes, para mandato de 2 (dois) anos, podendo ser reconduzidos.~~
 
 **Art. 209.** O CERF será composto de até 9 (nove) membros efetivos, denominados conselheiros, sendo um presidente, com 5 (cinco) representantes da Fazenda Estadual e 4 (quatro) representantes dos contribuintes, todos nomeados pelo Governador do Estado, juntamente com seus respectivos suplentes, para mandato de 2 (dois) anos, podendo ser reconduzidos. (redação dada pela Lei nº 2.352, de 21.06.2018)
 
-**§ 1º** A indicação dos conselheiros representantes dos contribuintes será efetuada pela respectiva Federação do setor industrial, comercial e agrícola, conforme dispuser o Regimento do CERF.
+~~**§ 1º** A indicação dos conselheiros representantes dos contribuintes será efetuada pela respectiva Federação do setor industrial, comercial e agrícola, conforme dispuser o Regimento do CERF.~~
 
 **§ 1º** As indicações dos conselheiros representantes dos contribuintes serão efetuadas pelas respectivas Federações locais dos setores industrial, comercial, agrícola e de microempresas/empresas de pequeno porte, conforme dispuser o Regimento do CERF. (redação dada pela Lei nº 2.352, de 21.06.2018)
 
