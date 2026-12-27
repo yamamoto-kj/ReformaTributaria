@@ -6,7 +6,7 @@ area: "Direito do Trabalho e obrigações de pessoal"
 aplicacao_pratica: "Departamento pessoal, folha de pagamento, controle de ponto, contabilidade, advocacia trabalhista e previdenciária"
 otimizado_para_ia: true
 orgao: "Compilação própria, a partir de eSocial, MTE, FGTS Digital, Planalto e STF"
-versao_texto: "conferido em 26/12/2026"
+versao_texto: "conferido em 27/12/2026"
 situacao: "vigente"
 palavras_chave:
   - indice
@@ -19,7 +19,7 @@ palavras_chave:
 
 # Índice da pasta de pessoal, trabalho e previdência
 
-**Situação em 26/12/2026:** eSocial, DCTFWeb, EFD-Reinf, imposto de renda na folha, FGTS, consignado, registro de ponto, jornada, segurança do trabalho, DET, transparência salarial, seguro-desemprego e leis de base. São 111 documentos em vigor nesta pasta e 10 em outras pastas do acervo. O que ainda não entrou está em [O que falta](#o-que-falta). Só entram páginas públicas de órgãos oficiais.
+**Situação em 27/12/2026:** eSocial, DCTFWeb, EFD-Reinf, imposto de renda na folha, FGTS, consignado, registro de ponto, jornada, segurança do trabalho, DET, transparência salarial, seguro-desemprego e leis de base. São 112 documentos em vigor nesta pasta e 10 em outras pastas do acervo. O que ainda não entrou está em [O que falta](#o-que-falta). Só entram páginas públicas de órgãos oficiais.
 
 **Convenção e acordo coletivo ficam fora deste acervo.** Podem mudar jornada, escala, adicional, piso, banco de horas e trabalho em domingo e feriado: confira os da categoria e da cidade antes de aplicar uma regra daqui.
 
@@ -27,11 +27,13 @@ palavras_chave:
 
 | Dia | O que muda | Onde está |
 |---|---|---|
+| **01/01/2027** | Salário mínimo de R$ 1.743,00 por mês, R$ 58,10 por dia e R$ 8,30 por hora (divisor 210) | [Decreto 13.219/2026](05_BASE_LEGAL/2026-12-23_decreto-13219-2026-salario-minimo-de-2027.md), art. 1º |
 | **01/01/2027** | Licença-paternidade de 10 dias, com salário-paternidade da Previdência, pago pela empresa e reembolsado | [Lei 15.371/2026](05_BASE_LEGAL/2026-03-31_lei-15371-2026-licenca-paternidade-e-salario-paternidade.md), arts. 11 e 14 |
 | **12/01/2027** | NR-24: sabonete em barra proibido nos lavatórios; tampa em toda lixeira de papel higiênico, quando o papel não puder ir no vaso; água potável, filtrada e fresca e, sem bebedouro ou sistema equivalente, em recipiente portátil fechado, guardado em local apropriado; regras novas para banheiro móvel | [NR-24](06_SEGURANCA_E_SAUDE_NO_TRABALHO/2026-09-11_nr-24-condicoes-sanitarias-e-de-conforto.md), itens 24.2.4 a 24.2.4.9.1, 24.3.1, "d", 24.3.4, 24.9.1 e 24.9.1.1.1; Anexo II, 2.1, "a"; Anexo III, 4.1.2. Sai o item 24.9.1.2 (vale até 11/01/2027) |
 | **15/01/2027** | Último dia para informar no eSocial (S-2206) a jornada nova dos empregados que já trabalhavam em 16/12/2026. Quem já estava em até 42 horas com o código de jornada 2, 7 ou 9 não precisa | [MOS](01_ESOCIAL/2026-12-02_manual-de-orientacao-do-esocial-mos-s-1-3-consolidado-ate-a-no-13-2026.md), p. 225, para os admitidos de 01 a 15/12/2026; [perguntas frequentes](01_ESOCIAL/2026-12-26_perguntas-frequentes-empresas.md), 5.9 e 5.10, para todos |
 | **18/01/2027** | eSocial: nova versão dos schemas em produção (campo de observações no S-8200) | [NT 07/2026](01_ESOCIAL/2026-10-20_nota-tecnica-esocial-s-1-3-07-2026-rev-20-10-2026.md), item 3.6 |
 | **26/02/2027** | Último dia para entregar ao empregado o informe de rendimentos de 2026 | [IN RFB 2.060/2021](02_RECEITA_FEDERAL/2021-12-13_instrucao-normativa-rfb-no-2060-comprovante-de-rendimentos.md), art. 3º |
+| **16/12/2027** | Salário mínimo por hora passa a R$ 8,72 (divisor 200) | [Decreto 13.219/2026](05_BASE_LEGAL/2026-12-23_decreto-13219-2026-salario-minimo-de-2027.md), art. 1º, § 2º, II |
 | **16/12/2027** | Jornada máxima cai de 42 para 40 horas por semana; o divisor passa de 210 para 200 | [EC 141/2026](05_BASE_LEGAL/2026-10-16_emenda-constitucional-141-2026-jornada.md), art. 6º, II; [Decreto 13.173/2026](05_BASE_LEGAL/2026-11-19_decreto-13173-2026-jornada-e-repouso.md) |
 
 Os vencimentos de todo mês e de todo ano estão no [calendário de prazos](../05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md#prazos-de-pessoal).
@@ -226,6 +228,7 @@ A Portaria Consolidada MTE 1/2025 também traz as regras da CTPS digital, do reg
 | [STF: liminar nas ADIs 8041 e 8042 sobre a transição da jornada 5x2](05_BASE_LEGAL/2026-11-13_stf-noticia-liminar-da-jornada-5x2.md) | Supremo Tribunal Federal | notícia oficial do STF; o acórdão e o voto não foram lidos | notícia, não é a decisão | 26/12/2026 | [oficial](https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/) | 8h24 por dia sem hora extra até 15/12/2027. **Um ponto mudou no Plenário:** a liminar afastava o limite de tempo para dar os descansos; pelo [julgamento de 16/12](05_BASE_LEGAL/2026-12-16_stf-noticia-plenario-mantem-inicio-da-jornada-5x2.md), a regra geral é dar os dois na mesma semana |
 | [Decreto nº 13.173/2026 (regulamenta a EC 141: divisor, 12x36, turnos)](05_BASE_LEGAL/2026-11-19_decreto-13173-2026-jornada-e-repouso.md) | Presidência da República | publicação original (DOU de 19/11/2026, edição extra) | vigente | 26/12/2026 | [oficial](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm) | Divisor 210 passa a 200 em 16/12/2027 |
 | [STF: Plenário mantém 16/12/2026 como início da jornada 5x2 (ADIs 8041, 8042, 8051 e 8052)](05_BASE_LEGAL/2026-12-16_stf-noticia-plenario-mantem-inicio-da-jornada-5x2.md) | Supremo Tribunal Federal | notícia oficial do STF; o acórdão e o voto não foram lidos | notícia, não é a decisão | 26/12/2026 | [oficial](https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-manter-inicio-da-jornada-5x2-nesta-quarta-feira-16/) | Mantém 16/12/2027 para as 40 horas |
+| [Decreto nº 13.219/2026 (salário mínimo de 2027)](05_BASE_LEGAL/2026-12-23_decreto-13219-2026-salario-minimo-de-2027.md) | Presidência da República | publicação original (DOU de 23/12/2026, edição extra) | 01/01/2027 | 27/12/2026 | [oficial](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm) | Valor por hora passa a R$ 8,72 em 16/12/2027 |
 
 ## 06. Segurança e saúde no trabalho
 
@@ -249,14 +252,15 @@ Loja em shopping: o Anexo I da NR-24 dispensa banheiro, vestiário e refeitório
 
 ## O que falta
 
-| Assunto | Situação em 26/12/2026 |
+| Assunto | Situação em 27/12/2026 |
 |---|---|
 | Demais editais do FGTS Digital (1 e 3/2025; 3, 5 e 7/2024; 1, 3 e 4/2023) | Fora do acervo: valores de parcelamento já trocados pelo Edital 3/2026, suspensões por calamidade de 2024 e 2025, contingência e cronograma de implantação. A relação oficial está em `03_FGTS/` |
 | Portaria MTE 2.196/2026 (suspensão do FGTS em Tupanciretã, RS) | Texto não localizado no DOU por busca; o Edital SIT 4/2026, que a detalha, já entrou |
 | Cartilha operacional do empregador, da Caixa | O endereço oficial devolveu arquivo vazio |
 | EFD-Reinf: data de produção do CNPJ alfanumérico (NT 03/2026) | A nota diz "a partir de julho em data ainda a ser divulgada"; o aviso da data não foi encontrado no portal |
 | Data do fim do e-CAC | A Receita não publicou data; a procurar em toda ronda |
-| Imposto de renda na folha: tabela de 2027 | Não publicada até 26/12/2026; a procurar em toda ronda |
+| Imposto de renda na folha: tabela de 2027 | Não encontrada até 27/12/2026; a procurar em toda ronda |
+| INSS: faixas, teto e salário-família de 2027 | Dependem de portaria interministerial, não encontrada até 27/12/2026; a procurar em toda ronda |
 | Seguro-desemprego: tabela de valores de 2026 e de 2027 | A baixar; a resolução traz só a de 2022 |
 | Acórdão do STF sobre a igualdade salarial (ADC 92, ADIs 7612 e 7631) | Lido só o [Informativo STF 1.217/2026](https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_PDF/Informativo_stf_1217.pdf): em 14/05/2026, por unanimidade, a Lei 14.611/2023 e a sua regulamentação foram consideradas constitucionais |
 | Demais normas regulamentadoras (NR-10, 11, 12, 23, 35 e outras) | Fora do acervo; [relação oficial](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes) |
