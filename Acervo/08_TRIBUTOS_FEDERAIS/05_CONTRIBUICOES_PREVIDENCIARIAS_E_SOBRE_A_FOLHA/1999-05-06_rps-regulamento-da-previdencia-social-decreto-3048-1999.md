@@ -9,6 +9,8 @@ fonte: "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
 conferido_url: "https://www.planalto.gov.br/ccivil_03/decreto/d3048compilado.htm"
 conferido_fonte: "2026-11-11"
 versao_texto: "compilada (texto vigente)"
+aviso:
+  - "Em 27/12/2026 a página do Planalto ainda não tinha incorporado o Decreto 13.213/2026, que vale desde 01/01/2027 e trata do salário-paternidade: muda os arts. 19-C, 25, 30, 31, 65, 120, 167, 173, 214 e 255 e inclui os arts. 103-A a 103-R. O texto novo está no arquivo desse decreto, na pasta 16."
 palavras_chave:
   - regulamento da previdencia
   - custeio

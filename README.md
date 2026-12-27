@@ -1,6 +1,6 @@
 # Reforma Tributária: fontes oficiais
 
-Este repositório reúne a legislação da reforma tributária e os documentos oficiais das obrigações de pessoal (eSocial, DCTFWeb, EFD-Reinf, FGTS, registro de ponto e jornada). A URL exata de cada documento está no campo `fonte` do cabeçalho do próprio `.md`.
+Este repositório reúne a legislação da reforma tributária e os documentos oficiais das obrigações de pessoal (eSocial, DCTFWeb, EFD-Reinf, FGTS, registro de ponto e jornada) e da proteção de dados pessoais (LGPD e atos da ANPD). A URL exata de cada documento está no campo `fonte` do cabeçalho do próprio `.md`.
 
 ## Órgãos oficiais
 
@@ -19,6 +19,7 @@ Este repositório reúne a legislação da reforma tributária e os documentos o
 | CARF | https://carf.economia.gov.br/ |
 | Siscomex (NCM) | https://portalunico.siscomex.gov.br/ |
 | Conselho Federal de Contabilidade | https://cfc.org.br/ |
+| Agência Nacional de Proteção de Dados (ANPD) | https://www.gov.br/anpd/pt-br |
 
 ## Calendário da Reforma Tributária (IBS, CBS e Imposto Seletivo)
 
@@ -494,14 +495,14 @@ Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 
 | www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html) |
 | www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
 
-### 16_PESSOAL_TRABALHO_E_PREVIDENCIA (115 arquivos)
+### 16_PESSOAL_TRABALHO_E_PREVIDENCIA (116 arquivos)
 
 Obrigações de pessoal: manuais, leiautes e schemas do eSocial, da DCTFWeb e da EFD-Reinf, imposto de renda na folha, FGTS Digital, consignado em folha, acesso digital à Receita, DET, transparência salarial, seguro-desemprego, Portaria 671 (registro de ponto) e demais atos do Ministério do Trabalho, 11 normas regulamentadoras de segurança e saúde, CLT e leis de base, e a Emenda Constitucional 141/2026 (jornada de 42 e 40 horas). Comece pelo [índice](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md), que traz versão, vigência, fonte, o que muda em 2027 e o que ainda falta. Os prazos estão no [calendário](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md#prazos-de-pessoal).
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
 | www.gov.br | 63 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-13-2026.pdf) |
-| www.planalto.gov.br | 22 | [link](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm) |
+| www.planalto.gov.br | 23 | [link](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm) |
 | sped.rfb.gov.br | 11 | [link](http://sped.rfb.gov.br/arquivo/download/7894) |
 | www.in.gov.br | 11 | [link](https://www.in.gov.br/en/web/dou/-/portaria-mte-n-240-de-29-de-fevereiro-de-2024-546047596) |
 | noticias.stf.jus.br | 2 | [link](https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/) |
@@ -510,6 +511,17 @@ Obrigações de pessoal: manuais, leiautes e schemas do eSocial, da DCTFWeb e da
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=200&totalArquivos=320) |
 | portalfat.trabalho.gov.br | 1 | [link](https://portalfat.trabalho.gov.br/wp-content/uploads/2026/09/Resolucao-no-957-de-21-de-setembro-de-2022-Revisao-do-SD.pdf) |
 | compilação própria | 1 | [índice da pasta](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md) |
+
+### 17_PROTECAO_DE_DADOS (8 arquivos)
+
+Lei Geral de Proteção de Dados (LGPD) compilada e resoluções da ANPD: processo de fiscalização e sanção, agentes de pequeno porte, dosimetria de multas, comunicação de incidente de segurança, encarregado, transferência internacional e a Agenda Regulatória 2027-2028
+
+| Origem | Arquivos | Exemplo |
+|---|---:|---|
+| www.in.gov.br | 3 | [link](https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024) |
+| www.gov.br | 3 | [link](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022) |
+| www.planalto.gov.br | 1 | [link](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm) |
+| pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=196) |
 
 ## Jurisprudência Tributária Administrativa (CARF e RFB)
 
@@ -535,11 +547,11 @@ As duas verificações cobrem só as pastas 05 e 16, e só enxergam o `.md` com 
 
 Em 27/12/2026, a procura de texto riscado chegou às pastas 03, 08 e 11: 229 PDFs lidos (38, 124 e 67). Em 70 documentos o risco foi marcado palavra por palavra a partir do PDF, com o aviso **"Texto riscado"** no alto; quase todos são normas contábeis do CFC (pasta 08) e leis municipais (pasta 11), que mostram a redação antiga riscada ao lado da nova. O que não foi localizado no texto (menos de 1% das palavras riscadas) está numa lista no fim do documento, com a página do PDF. Em 20 desses PDFs há página escaneada, sem camada de texto (13 são assim por inteiro), em que esta procura não enxerga risco. Faltam 289 PDFs: 16 da pasta 03, 143 da 11 (entre eles as normas do Pará, cujo site não abriu nesse dia) e 130 da 12.
 
-Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto foram comparados com ela, à procura de redação dada em 2025 e 2026. Dez estavam atrasados e foram atualizados: Constituição (EC 143/2026), Leis Complementares 101, 224 e 235, Leis 9.393, 9.998, 11.941, 13.097 e 15.164 e Decreto 12.955 (com a retificação do DOU de 02/12/2026). Isso não quer dizer que as demais estejam em dia: o Planalto demora a incorporar o ato novo. Por isso os atos de 2025 e 2026 que estão no acervo também foram cruzados com as leis que eles alteram. Nove leis ainda não trazem uma mudança já publicada, ou são afetadas por outra lei que não as altera de forma expressa, e dizem isso no campo `aviso`, com o ato, o artigo e a data: Leis Complementares 123 e 214 e Leis 7.689, 8.212, 8.213, 11.033, 11.371, 11.457 e 13.097. Ficou de fora do cruzamento o ato que não está no acervo. A comparação não cobriu mudanças de anos anteriores; dois erros antigos achados no caminho foram corrigidos (CPC, art. 1.041, § 2º, e Lei 12.546, art. 7º, § 10). Na Lei Complementar 224, a nota antes do art. 4º diz desde quando vale o corte de 20% e guarda a redação anterior.
+Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto foram comparados com ela, à procura de redação dada em 2025 e 2026. Dez estavam atrasados e foram atualizados: Constituição (EC 143/2026), Leis Complementares 101, 224 e 235, Leis 9.393, 9.998, 11.941, 13.097 e 15.164 e Decreto 12.955 (com a retificação do DOU de 02/12/2026). Isso não quer dizer que as demais estejam em dia: o Planalto demora a incorporar o ato novo. Por isso os atos de 2025 e 2026 que estão no acervo também foram cruzados com as leis que eles alteram. Nove leis e dois decretos ainda não trazem uma mudança já publicada, ou são afetados por outra lei que não as altera de forma expressa, e dizem isso no campo `aviso`, com o ato, o artigo e a data: Leis Complementares 123 e 214 e Leis 7.689, 8.212, 8.213, 11.033, 11.371, 11.457 e 13.097 e Decretos 3.048 e 10.854. Ficou de fora do cruzamento o ato que não está no acervo. A comparação não cobriu mudanças de anos anteriores; dois erros antigos achados no caminho foram corrigidos (CPC, art. 1.041, § 2º, e Lei 12.546, art. 7º, § 10). Na Lei Complementar 224, a nota antes do art. 4º diz desde quando vale o corte de 20% e guarda a redação anterior.
 
 ## Pendências conhecidas
 
-- 2359 de 2880 `.md` com URL têm original; faltam 521 (ver `status` no índice).
+- 2368 de 2889 `.md` com URL têm original; faltam 521 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) e do Maranhão (RICMS, Anexo 50) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso e o portal da SEFAZ-MA não mostrou o texto; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.

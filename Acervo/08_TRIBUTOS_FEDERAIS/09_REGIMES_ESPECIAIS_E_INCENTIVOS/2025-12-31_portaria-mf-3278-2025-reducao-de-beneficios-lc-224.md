@@ -11,6 +11,7 @@ versao_texto: "publicação original"
 publicacao: "DOU de 31/12/2025, edição 249-B, seção 1 - extra B, p. 1"
 aviso:
   - "Traz o corte de 10%. A LC 239/2026 elevou o corte para 20%, com efeito em 01/01/2027 (IRPJ e Imposto de Importação) ou 01/03/2027 (CSLL, PIS/Pasep, Cofins, IPI e contribuição previdenciária patronal). Em 27/12/2026 este ato ainda não tinha sido adaptado."
+  - "A LC 239/2026 também mudou o que entra no corte (LC 224, art. 4º, § 2º, I): junto com os 20%, passa a contar o demonstrativo de gastos tributários do próprio exercício, e não mais o de 2026. E deixou de fora a compra de veículo por pessoa com deficiência ou com transtorno do espectro autista (§ 8º, XIV)."
 palavras_chave:
   - lc 224
   - reducao linear de beneficios

@@ -9,6 +9,8 @@ fonte: "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/d10854.
 baixado_em: "2026-12-26"
 versao_texto: "compilada pelo Planalto (texto vigente; as redações riscadas foram retiradas)"
 situacao: "vigente"
+aviso:
+  - "Em 27/12/2026 a página do Planalto ainda não tinha incorporado o Decreto 13.213/2026, que vale desde 01/01/2027 e muda os arts. 1º e 137 (Empresa Cidadã) e inclui os arts. 182-I a 182-L (licença-paternidade). O texto novo está no arquivo desse decreto."
 palavras_chave:
   - registro de ponto
   - vale-transporte
