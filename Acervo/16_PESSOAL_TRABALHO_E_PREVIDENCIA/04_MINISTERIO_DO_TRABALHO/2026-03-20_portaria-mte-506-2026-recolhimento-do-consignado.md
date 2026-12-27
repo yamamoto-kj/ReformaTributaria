@@ -7,9 +7,9 @@ otimizado_para_ia: true
 orgao: "Ministério do Trabalho e Emprego"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-506-de-20-de-marco-de-2026-694437095"
 baixado_em: "2026-12-26"
-versao_texto: "publicação original (DOU de 20/03/2026, edição extra B)"
+versao_texto: "publicação original (DOU de 20/03/2026, edição extra B), com a retificação de 24/03/2026"
 situacao: "vigente"
-aviso: "O órgão informa retificação em 24/03/2026, que não está neste texto."
+retificacao: "https://www.in.gov.br/web/dou/-/retificacao-694786504"
 palavras_chave:
   - consignado
   - credito do trabalhador
@@ -33,7 +33,7 @@ Art. 1º A Portaria MTE nº 435, de 20 de março de 2025, passa a vigorar com as
 
 I - Não terá efeito no FGTS Digital, caso a parcela do crédito originalmente declarada já tenha sido paga;
 
-II - Se resultar valor adicional de parcela retida e paga, o empregador deverá gerar guia com o valor da diferença a recolher, observado o § 1º do artigo 2º; e
+II - Se resultar valor adicional de parcela retida e paga, o empregador deverá gerar guia com o valor da diferença a recolher, observado o § 1º do artigo 28-A; e *(retificado no DOU de 24/03/2026, seção 1, p. 111; a publicação de 20/03/2026 dizia "§ 1º do artigo 2º")*
 
 III - Se resultar valor inferior ao da parcela já retida e recolhida, a instituição consignatária deve realizar imediatamente a devolução da diferença para o trabalhador tomador do crédito ou realizar o abatimento do saldo devedor, caso autorizado pelo trabalhador.
 

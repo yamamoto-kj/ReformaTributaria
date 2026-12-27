@@ -185,7 +185,7 @@ Os estados abaixo têm prazo, lista ou multa próprios. Prazo contado da autoriz
 
 ## Prazos de pessoal
 
-Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). Convenção ou acordo coletivo pode trazer prazo menor. A tabela do imposto de renda de 2027 não tinha sido publicada em 26/12/2026. Os prazos do seguro-desemprego ainda não estão aqui.
+Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). Convenção ou acordo coletivo pode trazer prazo menor. A tabela do imposto de renda de 2027 não tinha sido publicada em 26/12/2026.
 
 ### Datas únicas
 
@@ -196,9 +196,13 @@ Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). 
 | **12/01/2027** | Banheiros e água nos locais de trabalho: sabonete em barra proibido; tampa em toda lixeira de papel higiênico, quando o papel não puder ir no vaso; água potável, filtrada e fresca e, sem bebedouro ou sistema equivalente, em recipiente portátil fechado, guardado em local apropriado; regras novas para banheiro móvel. Loja de shopping que usa o banheiro do shopping: só a água | [NR-24][nr24], itens 24.2.4 a 24.2.4.9.1, 24.3.1, "d", 24.3.4, 24.9.1 e 24.9.1.1.1; Anexo II, 2.1, "a"; Anexo III, 4.1.2. Sai o item 24.9.1.2 (vale até 11/01/2027). Dispensa em shopping: Anexo I, item 3; [Portaria MTE 1.590/2026](https://www.in.gov.br/en/web/dou/-/portaria-mte-n-1.590-de-11-de-setembro-de-2026-731640692), art. 9º |
 | **15/01/2027** | Último dia para informar no eSocial (S-2206) a jornada nova dos empregados que já trabalhavam em 16/12/2026. Só não precisa quem já estava em até 42 horas com o código de jornada 2, 7 ou 9 | [Perguntas frequentes do eSocial][esfaq], 5.9 e 5.10; [notícia do eSocial][es15] |
 | 18/01/2027 | eSocial: schemas novos em produção (S-8200) | [NT 07/2026][nt07], item 3.6 |
+| 20/01, 19/02, 19/03 e 20/04/2027 | Só quem parcelou o FGTS suspenso de 04 a 07/2026 em Juiz de Fora, Matias Barbosa e Ubá (MG): 3ª a 6ª parcelas | [Edital SIT 2/2026][ed2], item 5 |
 | **26/02/2027** | Último dia para entregar ao empregado o informe de rendimentos de 2026; multa de R$ 41,43 por comprovante | [IN RFB 2.060/2021][in2060], arts. 3º e 5º |
 | 16/03/2027 | Fim dos 90 dias de fiscalização com dupla visita sobre as 42 horas e os dois descansos. A portaria dá o prazo e o início; a data é conta deste acervo | [Portaria MTE 2.041/2026][p2041], art. 17, I; regra geral no [Decreto 4.552/2002][d4552], art. 23, I e § 1º |
 | 16/03/2027 | Fim dos 90 dias para empresa e sindicato renegociarem as contrapartidas dos acordos e convenções em vigor; pode ser prorrogado por protesto judicial. O STF dá o prazo e o início; a data é conta deste acervo | [notícia do STF de 16/12/2026][stf5x2]; [perguntas do MTE][mte6x1], 84 |
+| 01/04 a 26/05/2027 | Só estabelecimento em Tupanciretã (RS): pedir o parcelamento do FGTS suspenso de 11/2026 a 02/2027 e do 13º de 2026 | [Edital SIT 4/2026][ed4], itens 1.2, 4 e 5 |
+| 13/06/2027 | Só estabelecimento em Tupanciretã (RS): último dia para pagar esse FGTS sem encargos, se não parcelar | [Edital SIT 4/2026][ed4], item 2.1 |
+| 18/06, 20/07, 20/08, 20/09, 20/10 e 19/11/2027 | Só quem parcelou o FGTS suspenso em Tupanciretã (RS): 1ª a 6ª parcelas | [Edital SIT 4/2026][ed4], item 5 |
 | **16/12/2027** | Jornada de até 40 horas por semana; divisor 200; acaba a distribuição das 42 horas em cinco dias de 8h24 | [EC 141/2026][ec141], art. 6º, II; [Portaria MTE 2.041/2026][p2041]; para as 8h24, [notícia do STF de 16/12/2026][stf5x2] e [perguntas do MTE][mte6x1], 15 |
 
 ### Todo mês
@@ -217,7 +221,8 @@ Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). 
 
 | Até quando | O que vence | Fonte |
 |---|---|---|
-| março e setembro | Publicar o relatório de transparência salarial (empresa com 100 empregados ou mais) | [Decreto 11.795/2023][d11795], arts. 1º e 2º, § 4º |
+| fevereiro e agosto | Responder ao questionário de igualdade salarial no Portal Emprega Brasil (empresa com 100 empregados ou mais) | [Portaria MTE 3.714/2023][p3714], art. 5º, parágrafo único; [IN GM/MTE 6/2024][in6], arts. 9º e 10, § 2º |
+| março e setembro | Publicar o relatório de transparência salarial no site, nas redes sociais ou em meio parecido (empresa com 100 empregados ou mais) | [Decreto 11.795/2023][d11795], arts. 1º e 2º, § 4º; [IN GM/MTE 6/2024][in6], arts. 5º, 13 e 14 |
 | 20/01 | FGTS da segunda parte do 13º do ano anterior | [Nota Orientativa FGTS Digital 13/2026][no13], itens 5 e 6 |
 | último dia útil de fevereiro | Informe de rendimentos do ano anterior; no desligamento, na rescisão | [IN RFB 2.060/2021][in2060], art. 3º |
 | 30/11 | Adiantamento do 13º salário, pago entre fevereiro e novembro | [Lei 4.749/1965][l4749], art. 2º |
@@ -241,7 +246,11 @@ Em 2027, 20/12 é segunda-feira.
 | Desligamento | S-2299 em até 10 dias; dia não útil antecipa | [MOS][mos], p. 283 e 284 |
 | Desligamento com direito a saque | FGTS da rescisão em até 10 dias; dia não útil antecipa | [manual do FGTS Digital v1.70][mfgts], p. 24 do PDF |
 | Desligamento em dezembro ou janeiro, com direito a saque | O FGTS do 13º vence junto com a rescisão, se for antes de 20/01. O FGTS Digital antecipa sozinho | [Nota Orientativa FGTS Digital 13/2026][no13], itens 5 a 7 |
-| Decisão ou acordo trabalhista desde 01/05/2026 | FGTS pelo FGTS Digital, com o S-2500 | [Nota Orientativa FGTS Digital 12/2026][no12], itens 1 e 14 a 21 |
+| Dispensa sem justa causa | Comunicar a dispensa pelo Empregador Web, com certificado digital, e entregar ao empregado o requerimento do seguro-desemprego e os documentos em até 10 dias do término do contrato | [CLT][clt], art. 477, § 6º; [Resolução CODEFAT 957/2022][cod957], art. 40 |
+| Dispensa sem justa causa | O empregado pede o seguro-desemprego do 7º ao 120º dia depois da dispensa | [Resolução CODEFAT 957/2022][cod957], art. 41 |
+| Decisão ou acordo trabalhista desde 01/05/2026 | FGTS pelo FGTS Digital, com o S-2500 | [Edital SIT 1/2026][ed1], itens 1 e 2; [Nota Orientativa FGTS Digital 12/2026][no12], itens 1 e 14 a 21 |
+| Mensagem da fiscalização no DET | Quem não abre é dado como ciente depois de 15 dias corridos; o prazo de resposta vem na notificação e vai até as 20h do último dia | [Portaria Consolidada MTE 1/2025][pcons], arts. 27, II e § 6º, e 29, § 1º; [manual do DET][det] |
+| Autorização de acesso aos serviços da Receita (antiga procuração do e-CAC) | O autorizado confirma em até 30 dias; vale no máximo 5 anos | [IN RFB 2.320/2026][in2320], art. 7º, § 1º, IV, e § 2º |
 
 ## Onde os documentos não batem
 
@@ -351,6 +360,15 @@ Em 2027, 20/12 é segunda-feira.
 [mfgts]: https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica
 [mdaj7]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2005-09-30_ajuste-sinief-7-2005-nf-e-texto-consolidado.md
 [nr24]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/06_SEGURANCA_E_SAUDE_NO_TRABALHO/2026-09-11_nr-24-condicoes-sanitarias-e-de-conforto.md
+[ed1]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-05-05_edital-sit-1-2026-fgts-de-processo-trabalhista.md
+[ed2]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-05-07_edital-sit-2-2026-suspensao-juiz-de-fora-matias-barbosa-e-uba.md
+[ed4]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-12-21_edital-sit-4-2026-suspensao-tupancireta.md
+[p3714]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/04_MINISTERIO_DO_TRABALHO/2023-11-24_portaria-mte-3714-2023-relatorio-de-transparencia-salarial.md
+[in6]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/04_MINISTERIO_DO_TRABALHO/2024-09-17_instrucao-normativa-gm-mte-6-2024-transparencia-salarial.md
+[cod957]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/04_MINISTERIO_DO_TRABALHO/2022-09-21_resolucao-codefat-957-2022-seguro-desemprego-compilada.md
+[det]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/04_MINISTERIO_DO_TRABALHO/2026-12-26_det-manual-do-domicilio-eletronico-trabalhista.md
+[in2320]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/02_RECEITA_FEDERAL/2026-04-06_instrucao-normativa-rfb-no-2320-acesso-digital-e-autorizacao-de-acesso.md
+[pcons]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/04_MINISTERIO_DO_TRABALHO/2025-12-17_portaria-consolidada-mte-1-2025-compilada-em-20-01-2026.md
 [mdal]: ../../11_ESTADOS_E_MUNICIPIOS/AL/01_LEGISLACAO_ESTADUAL_DE_BASE/2018-05-29_instrucao-normativa-sef-27-2018-eventos-da-nf-e.md
 [mdam]: ../../11_ESTADOS_E_MUNICIPIOS/AM/01_LEGISLACAO_ESTADUAL_DE_BASE/1997-12-29_lei-complementar-codigo-tribut-19-1997-12-29.md
 [mdba]: ../../11_ESTADOS_E_MUNICIPIOS/BA/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-13-780-2012/001-decreto-ricms-13-780-2012-03-16.md

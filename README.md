@@ -494,18 +494,21 @@ Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 
 | www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html) |
 | www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
 
-### 16_PESSOAL_TRABALHO_E_PREVIDENCIA (102 arquivos)
+### 16_PESSOAL_TRABALHO_E_PREVIDENCIA (113 arquivos)
 
-Obrigações de pessoal: manuais, leiautes e schemas do eSocial, da DCTFWeb e da EFD-Reinf, imposto de renda na folha, FGTS Digital, consignado em folha, Portaria 671 (registro de ponto) e demais atos do Ministério do Trabalho, 11 normas regulamentadoras de segurança e saúde, CLT e leis de base, e a Emenda Constitucional 141/2026 (jornada de 42 e 40 horas). Comece pelo [índice](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md), que traz versão, vigência, fonte, o que muda em 2027 e o que ainda falta. Os prazos estão no [calendário](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md#prazos-de-pessoal).
+Obrigações de pessoal: manuais, leiautes e schemas do eSocial, da DCTFWeb e da EFD-Reinf, imposto de renda na folha, FGTS Digital, consignado em folha, acesso digital à Receita, DET, transparência salarial, seguro-desemprego, Portaria 671 (registro de ponto) e demais atos do Ministério do Trabalho, 11 normas regulamentadoras de segurança e saúde, CLT e leis de base, e a Emenda Constitucional 141/2026 (jornada de 42 e 40 horas). Comece pelo [índice](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md), que traz versão, vigência, fonte, o que muda em 2027 e o que ainda falta. Os prazos estão no [calendário](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md#prazos-de-pessoal).
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.gov.br | 61 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-13-2026.pdf) |
+| www.gov.br | 62 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-13-2026.pdf) |
 | www.planalto.gov.br | 21 | [link](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm) |
 | sped.rfb.gov.br | 11 | [link](http://sped.rfb.gov.br/arquivo/download/7894) |
-| www.in.gov.br | 5 | [link](https://www.in.gov.br/en/web/dou/-/portaria-mte-n-240-de-29-de-fevereiro-de-2024-546047596) |
+| www.in.gov.br | 11 | [link](https://www.in.gov.br/en/web/dou/-/portaria-mte-n-240-de-29-de-fevereiro-de-2024-546047596) |
 | noticias.stf.jus.br | 2 | [link](https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/) |
-| normasinternet2.receita.fazenda.gov.br | 1 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122177/visao/multivigente) |
+| normasinternet2.receita.fazenda.gov.br | 2 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122177/visao/multivigente) |
+| det.sit.trabalho.gov.br | 1 | [link](https://det.sit.trabalho.gov.br/manual/) |
+| pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=200&totalArquivos=320) |
+| portalfat.trabalho.gov.br | 1 | [link](https://portalfat.trabalho.gov.br/wp-content/uploads/2026/09/Resolucao-no-957-de-21-de-setembro-de-2022-Revisao-do-SD.pdf) |
 | compilação própria | 1 | [índice da pasta](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md) |
 
 ## Jurisprudência Tributária Administrativa (CARF e RFB)
@@ -520,13 +523,13 @@ O repositório guarda o `.md`. Os originais não são versionados, salvo os das 
 
 ## Figuras, fórmulas e tabelas
 
-O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.313 figuras descritas; as 935 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
+O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.367 figuras descritas; as 935 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
 
 As tabelas que a conversão antiga tinha desmanchado em linhas soltas foram refeitas a partir do PDF.
 
 ## Pendências conhecidas
 
-- 2332 de 2853 `.md` com URL têm original; faltam 521 (ver `status` no índice).
+- 2343 de 2864 `.md` com URL têm original; faltam 521 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF da IN RFB 2.356 (inclusive o Anexo X, a tabela de alíquotas de retenção) e da Portaria MF 3.709; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`). O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.

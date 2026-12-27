@@ -9,6 +9,7 @@ fonte: "https://www.in.gov.br/en/web/dou/-/portaria-mte-n-240-de-29-de-fevereiro
 baixado_em: "2026-12-26"
 versao_texto: "publicação original (DOU de 01/03/2024); a relação oficial da legislação do FGTS Digital não traz ato que a altere, em 26/12/2026"
 situacao: "vigente"
+aviso: "Os valores do Anexo I (parcelamento) foram atualizados pelo Edital SIT 3/2026, que está nesta pasta."
 palavras_chave:
   - fgts digital
   - guia
